@@ -1,0 +1,13 @@
+name = "Quest International University"
+country = "MY"
+website = "https://qiu.edu.my/"
+
+[[offers]]
+name = "Enhanced Academic Support (EASY)"
+category = "learning"
+summary = "Extra help with lecturers, tutorials, practical sessions and preparing for assessments, offered free of charge."
+who = "Students"
+how = "Click Learn More Here on the QIU students page."
+source = "https://qiu.edu.my/students/"
+checked = 2026-12-31
+found_by = "script"

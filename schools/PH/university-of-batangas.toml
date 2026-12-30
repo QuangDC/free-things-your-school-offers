@@ -1,0 +1,14 @@
+name = "University of Batangas"
+country = "PH"
+website = "https://ub.edu.ph/"
+
+[[offers]]
+name = "Counseling and Psychological Wellness Center (CoPWell)"
+category = "health"
+summary = "Free counselling and psychological services, including testing and crisis help, for enrolled students."
+who = "Enrolled students, basic education to higher education"
+how = "Contact or email your counselor, or visit the CoPWell Center"
+limits = "Referral to an outside specialist is paid by the student"
+source = "https://ub.edu.ph/counseling-and-psychological-wellness-center-department/"
+checked = 2026-12-31
+found_by = "script"

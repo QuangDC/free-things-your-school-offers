@@ -1,0 +1,13 @@
+name = "Hamad Bin Khalifa University"
+country = "QA"
+website = "https://www.hbku.edu.qa/"
+
+[[offers]]
+name = "Printing and scanning"
+category = "printing"
+summary = "Free printing and scanning of documents on campus or remotely, provided by HBKU IT."
+who = "Students, staff and faculty"
+how = "Use the HBKU IT printing service on campus or remotely"
+source = "https://www.hbku.edu.qa/en/its"
+checked = 2026-12-31
+found_by = "script"

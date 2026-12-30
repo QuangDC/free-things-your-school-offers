@@ -1,0 +1,14 @@
+name = "Ajman University"
+country = "AE"
+website = "http://www.ajman.ac.ae/"
+
+[[offers]]
+name = "Counselling Unit support"
+category = "health"
+summary = "Free and confidential support from the Counseling Unit to help with difficulties, emotional resilience and academic and personal goals."
+who = "Students"
+how = "Through the Counseling Unit page on the Ajman University website"
+limits = "Not an emergency service"
+source = "https://www.ajman.ac.ae/en/student-life/counseling-unit"
+checked = 2026-12-31
+found_by = "script"

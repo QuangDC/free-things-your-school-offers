@@ -1,6 +1,22 @@
 {
 "opened": "2026-12-30",
 "offers": {
+"AE/ajman-university.toml#Counselling Unit support": {
+"result": "free",
+"day": "2026-12-31"
+},
+"AE/sorbonne-university-abu-dhabi.toml#Counselling Services": {
+"result": "free",
+"day": "2026-12-31"
+},
+"AE/united-arab-emirates-university.toml#Literature review help (مراجعة الأدبيات)": {
+"result": "free",
+"day": "2026-12-31"
+},
+"AE/university-of-dubai.toml#Printing quota": {
+"result": "free",
+"day": "2026-12-31"
+},
 "AT/imc-university-of-applied-sciences-krems.toml#Cloud storage (1 TB)": {
 "result": "free",
 "day": "2026-12-31"
@@ -1085,6 +1101,18 @@
 "result": "free",
 "day": "2026-12-30"
 },
+"BD/bangladesh-university-of-professionals.toml#Academic counselling": {
+"result": "free",
+"day": "2026-12-31"
+},
+"BD/international-university-of-business-agriculture-and-technology.toml#Student counselling (free, confidential)": {
+"result": "free",
+"day": "2026-12-31"
+},
+"BD/university-of-liberal-arts-bangladesh.toml#Drillbit": {
+"result": "free",
+"day": "2026-12-31"
+},
 "BR/university-of-sao-paulo.toml#BUSP bus pass to the metro": {
 "result": "free",
 "day": "2026-12-30"
@@ -1855,6 +1883,14 @@
 "day": "2026-12-31"
 },
 "CH/university-of-teacher-education-in-special-needs-hfh.toml#Microsoft 365": {
+"result": "free",
+"day": "2026-12-31"
+},
+"CY/cyprus-university-of-technology.toml#Student counselling (Κέντρο Φοιτητικής Ανάπτυξης)": {
+"result": "listed",
+"day": "2026-12-31"
+},
+"CY/eastern-mediterranean-university.toml#Psychological counselling (EMU-PDRAM)": {
 "result": "free",
 "day": "2026-12-31"
 },
@@ -3535,6 +3571,10 @@
 "result": "free",
 "day": "2026-12-30"
 },
+"GH/central-university-ghana.toml#Counselling and mental health services": {
+"result": "free",
+"day": "2026-12-31"
+},
 "HK/hong-kong-baptist-university.toml#ESET Internet Security": {
 "result": "free",
 "day": "2026-12-31"
@@ -3719,6 +3759,58 @@
 "result": "listed",
 "day": "2026-12-31"
 },
+"IL/bezalel-academy-of-art-and-design.toml#Cinema 4D": {
+"result": "free",
+"day": "2026-12-31"
+},
+"IL/bezalel-academy-of-art-and-design.toml#Microsoft 365": {
+"result": "listed",
+"day": "2026-12-31"
+},
+"IL/tel-aviv-university.toml#MATLAB": {
+"result": "free",
+"day": "2026-12-31"
+},
+"IL/tel-aviv-university.toml#Microsoft 365": {
+"result": "free",
+"day": "2026-12-31"
+},
+"IN/christ-university.toml#Student counselling and health services": {
+"result": "free",
+"day": "2026-12-31"
+},
+"IN/dr-sudhir-chandra-sur-institute-of-technology-and-sports-complex.toml#College digital library with free internet access": {
+"result": "free",
+"day": "2026-12-31"
+},
+"IN/indian-institute-of-technology-kanpur.toml#YourDOST online counselling": {
+"result": "free",
+"day": "2026-12-31"
+},
+"IN/kiet-group-of-institutions.toml#YourDOST online counselling": {
+"result": "free",
+"day": "2026-12-31"
+},
+"IN/lovely-professional-university.toml#Arts and culture society training": {
+"result": "listed",
+"day": "2026-12-31"
+},
+"IN/madras-institute-of-technology.toml#Campus health centre treatment": {
+"result": "free",
+"day": "2026-12-31"
+},
+"IN/punjab-engineering-college.toml#Student counselling cell": {
+"result": "free",
+"day": "2026-12-31"
+},
+"IN/shobhit-university-meerut.toml#Value-added courses": {
+"result": "free",
+"day": "2026-12-31"
+},
+"IN/st-joseph-s-college-of-commerce.toml#Student counselling": {
+"result": "free",
+"day": "2026-12-31"
+},
 "JP/the-university-of-tokyo.toml#MATLAB campus-wide licence": {
 "result": "listed",
 "day": "2026-12-30"
@@ -3736,6 +3828,18 @@
 "result": "free",
 "day": "2026-12-30"
 },
+"LK/sri-lanka-institute-of-information-technology-sliit.toml#Counselling and psychotherapy": {
+"result": "free",
+"day": "2026-12-31"
+},
+"LK/university-of-colombo.toml#Microsoft 365": {
+"result": "free",
+"day": "2026-12-31"
+},
+"LK/university-of-colombo.toml#Microsoft Azure for Education software downloads": {
+"result": "free",
+"day": "2026-12-31"
+},
 "MX/national-autonomous-university-of-mexico.toml#MATLAB for the UNAM community": {
 "result": "listed",
 "day": "2026-12-30"
@@ -3747,6 +3851,70 @@
 "MX/national-autonomous-university-of-mexico.toml#Pumabús campus transport": {
 "result": "blocked",
 "day": "2026-12-30"
+},
+"MY/albukhary-international-university.toml#Inter-library loan": {
+"result": "listed",
+"day": "2026-12-31"
+},
+"MY/darul-takzim-institute-of-technology.toml#Student shuttle bus": {
+"result": "free",
+"day": "2026-12-31"
+},
+"MY/imu-university.toml#Airport pick-up from KLIA": {
+"result": "free",
+"day": "2026-12-31"
+},
+"MY/imu-university.toml#Shuttle to IMU campus (accommodation)": {
+"result": "free",
+"day": "2026-12-31"
+},
+"MY/management-and-science-university.toml#Counselling sessions": {
+"result": "free",
+"day": "2026-12-31"
+},
+"MY/quest-international-university.toml#Enhanced Academic Support (EASY)": {
+"result": "free",
+"day": "2026-12-31"
+},
+"MY/university-of-cyberjaya.toml#Counselling services": {
+"result": "free",
+"day": "2026-12-31"
+},
+"MY/university-of-cyberjaya.toml#University shuttle": {
+"result": "free",
+"day": "2026-12-31"
+},
+"MY/university-of-nottingham-malaysia.toml#Mental Health Advisory service": {
+"result": "free",
+"day": "2026-12-31"
+},
+"MY/university-of-nottingham-malaysia.toml#University Counselling Service": {
+"result": "free",
+"day": "2026-12-31"
+},
+"MY/university-of-reading-malaysia.toml#Career Support": {
+"result": "free",
+"day": "2026-12-31"
+},
+"MY/university-of-reading-malaysia.toml#OneDrive for Business": {
+"result": "free",
+"day": "2026-12-31"
+},
+"MY/university-of-reading-malaysia.toml#Scanning on campus": {
+"result": "free",
+"day": "2026-12-31"
+},
+"MY/xiamen-university-malaysia.toml#Microsoft 365": {
+"result": "free",
+"day": "2026-12-31"
+},
+"NG/nnamdi-azikiwe-university.toml#Counselling": {
+"result": "free",
+"day": "2026-12-31"
+},
+"NG/university-of-maiduguri.toml#Student counselling": {
+"result": "free",
+"day": "2026-12-31"
 },
 "NL/delft-university-of-technology.toml#Microsoft 365": {
 "result": "free",
@@ -3912,6 +4080,38 @@
 "result": "free",
 "day": "2026-12-30"
 },
+"PH/centro-escolar-university.toml#Cybrary free internet hours": {
+"result": "free",
+"day": "2026-12-31"
+},
+"PH/samar-state-university.toml#E-books and e-journals (SSU Library)": {
+"result": "free",
+"day": "2026-12-31"
+},
+"PH/university-of-batangas.toml#Counseling and Psychological Wellness Center (CoPWell)": {
+"result": "free",
+"day": "2026-12-31"
+},
+"QA/hamad-bin-khalifa-university.toml#Printing and scanning": {
+"result": "free",
+"day": "2026-12-31"
+},
+"SA/alfaisal-university.toml#CareerExplorer assessment": {
+"result": "free",
+"day": "2026-12-31"
+},
+"SA/alfaisal-university.toml#Counselling and mental health support": {
+"result": "free",
+"day": "2026-12-31"
+},
+"SA/alfaisal-university.toml#Sexual and reproductive health services": {
+"result": "free",
+"day": "2026-12-31"
+},
+"SA/dar-al-hekma-university.toml#Speech, language and hearing clinic": {
+"result": "free",
+"day": "2026-12-31"
+},
 "SE/jonkoping-university.toml#Microsoft programs (Fria programvaror)": {
 "result": "free",
 "day": "2026-12-31"
@@ -3942,6 +4142,26 @@
 },
 "SG/singapore-polytechnic.toml#Software (SP software list)": {
 "result": "listed",
+"day": "2026-12-31"
+},
+"TR/beykent-university.toml#Microsoft Azure": {
+"result": "free",
+"day": "2026-12-31"
+},
+"TR/istanbul-arel-university.toml#Microsoft 365": {
+"result": "free",
+"day": "2026-12-31"
+},
+"TR/istanbul-arel-university.toml#Microsoft programs via Azure for Education": {
+"result": "free",
+"day": "2026-12-31"
+},
+"TR/istanbul-medipol-university.toml#Psychological counselling": {
+"result": "free",
+"day": "2026-12-31"
+},
+"TR/university-of-health-sciences-istanbul.toml#Psychological counselling (Psikolojik Danışmanlık)": {
+"result": "free",
 "day": "2026-12-31"
 },
 "US/a-t-still-university.toml#Free printing": {
@@ -22058,6 +22278,14 @@
 "result": "free",
 "day": "2026-12-30"
 },
+"ZA/north-west-university.toml#Course and career guidance assessment": {
+"result": "free",
+"day": "2026-12-31"
+},
+"ZA/north-west-university.toml#Thuso1777 psychological services": {
+"result": "free",
+"day": "2026-12-31"
+},
 "ZA/university-of-cape-town.toml#Microsoft 365 on up to five devices": {
 "result": "free",
 "day": "2026-12-30"
@@ -22065,6 +22293,22 @@
 "ZA/university-of-cape-town.toml#Trellix anti-virus": {
 "result": "free",
 "day": "2026-12-30"
+},
+"ZA/university-of-fort-hare.toml#Student counselling service": {
+"result": "free",
+"day": "2026-12-31"
+},
+"ZA/university-of-limpopo.toml#Counselling and mental health services (CSCD)": {
+"result": "listed",
+"day": "2026-12-31"
+},
+"ZA/university-of-the-witwatersrand.toml#ICAS-Wits crisis texting app": {
+"result": "free",
+"day": "2026-12-31"
+},
+"ZA/university-of-the-witwatersrand.toml#Microsoft 365": {
+"result": "free",
+"day": "2026-12-31"
 },
 "any-school.toml#.TECH domain": {
 "result": "free",

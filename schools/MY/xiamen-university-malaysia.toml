@@ -1,0 +1,14 @@
+name = "Xiamen University Malaysia"
+country = "MY"
+website = "https://www.xmu.edu.my/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free use of Office 365 web apps, Teams, Outlook and OneDrive for campus users."
+who = "Campus users (students included)"
+how = "Sign in at office.com with your campus email and password."
+limits = "Campus email does not work in the Office desktop app. OneDrive storage is listed as 1GB."
+source = "https://linc.xmu.edu.my/microsoft365/"
+checked = 2026-12-31
+found_by = "script"

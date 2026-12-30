@@ -3,7 +3,7 @@
 
 **Good for:** Paper pages, posters and 3D prints.
 
-157 offers · 155 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+160 offers · 158 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## United States · 132 schools
 
@@ -173,6 +173,10 @@
 - **University College Cork**: [Library 3D printing](https://libguides.ucc.ie/3D-printing)
 - **University of Galway**: [Free printing](https://library.universityofgalway.ie/studying/makerspace/) 🤖, [Makerspace and 3D printing](https://library.universityofgalway.ie/studying/makerspace/) 🤖
 
+## Malaysia · 1 school
+
+- **University of Reading Malaysia**: [Scanning on campus](https://www.reading.edu.my/student-life/student-resources/it-services) 🤖
+
 ## New Zealand · 2 schools
 
 - **Massey University**: [Library printing, copying and scanning](https://www.massey.ac.nz/study/library/campus-libraries-and-off-campus-library-services/wellington-campus-library-services/)
@@ -181,6 +185,14 @@
 ## Norway · 1 school
 
 - **Oslo National Academy of the Arts**: [Printing quota (gratiskvota)](https://khio.no/intranett/for-studenter/it-for-studentar) 🤖
+
+## Qatar · 1 school
+
+- **Hamad Bin Khalifa University**: [Printing and scanning](https://www.hbku.edu.qa/en/its) 🤖
+
+## United Arab Emirates · 1 school
+
+- **University of Dubai**: [Printing quota](https://ud.ac.ae/library/) 🤖
 
 ## Vietnam · 2 schools
 

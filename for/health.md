@@ -3,7 +3,7 @@
 
 **Good for:** Someone to talk to, check-ups, a place to exercise, period products.
 
-986 offers · 822 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+1016 offers · 850 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## United States · 689 schools
 
@@ -774,6 +774,11 @@
 
 - **Webster Vienna Private University**: [Personal counselling](https://www.webster.ac.at/campuslife/studentservices.php) 🤖
 
+## Bangladesh · 2 schools
+
+- **Bangladesh University of Professionals**: [Academic counselling](https://www.bup.edu.bd/cpc/academic-counselling) 🤖
+- **International University of Business Agriculture and Technology**: [Student counselling (free, confidential)](https://iubat.edu/student-counseling/) 🤖
+
 ## Canada · 36 schools
 
 - **Algonquin College**: [Counselling](https://www.algonquincollege.com/counselling/) 🤖
@@ -813,15 +818,33 @@
 - **Wilfrid Laurier University**: [Period products](https://students.wlu.ca/support-and-wellness/student-wellness-centre/assets/resources/menstrual-equity-program.html) 🤖
 - **Yukon University**: [Campus gym](https://www.yukonu.ca/current-students/health-wellness/athletics-recreation) 🤖, [Counselling](https://www.yukonu.ca/current-students/health-wellness/counselling-services) 🤖
 
+## Cyprus · 2 schools
+
+- **Cyprus University of Technology**: [Student counselling (Κέντρο Φοιτητικής Ανάπτυξης)](https://www.cut.ac.cy/students/advisory-and-counseling/faq/) 🤖
+- **Eastern Mediterranean University**: [Psychological counselling (EMU-PDRAM)](https://www.emu.edu.tr/en/academics/research/research-centers/psychological-counseling-guidance-research-center-pdram/719) 🤖
+
 ## Germany · 3 schools
 
 - **Constructor University**: [Counselling and life coaching](https://constructor.university/student-life/student-services/counseling-intercultural-services) 🤖
 - **Hochschule für Musik Trossingen**: [Counselling (Psychotherapeutische Beratungsstelle)](https://www.hfm-trossingen.de/infothek/beratung) 🤖
 - **Rheinische Hochschule Köln**: [Psychosocial counselling (Psychosoziale Beratung)](https://rh-koeln.de/rheinische-hochschule/servicebereiche/psychosoziale-beratung-und-study-coach) 🤖
 
+## Ghana · 1 school
+
+- **Central University, Ghana**: [Counselling and mental health services](https://ccsd.central.edu.gh) 🤖
+
 ## Hong Kong · 1 school
 
 - **The University of Hong Kong**: [Counselling and psychological services](https://www.cedars.hku.hk/mwb/mh-support/counselling), [Doctor consultations at the University Health Service](https://www.uhs.hku.hk/eligibility-student/)
+
+## India · 6 schools
+
+- **Christ University**: [Student counselling and health services](https://christuniversity.in/counselling-center) 🤖
+- **Indian Institute of Technology, Kanpur**: [YourDOST online counselling](https://iitk.ac.in/cmhw/pages/external-counselling) 🤖
+- **KIET Group of Institutions**: [YourDOST online counselling](https://www.kiet.edu/student-welfare/counselling-support/) 🤖
+- **Madras Institute of Technology**: [Campus health centre treatment](https://www.health-centre.mitindia.edu/health_centre/) 🤖
+- **Punjab Engineering College**: [Student counselling cell](https://pec.ac.in/student-counselling-cell) 🤖
+- **St. Joseph's College of Commerce**: [Student counselling](https://sjcc.edu.in/counselling_centre.php) 🤖
 
 ## Ireland · 7 schools
 
@@ -832,6 +855,12 @@
 - **University College Cork**: [Student Health appointments](https://www.ucc.ie/en/studenthealth/fees/)
 - **University College Dublin**: [Campus gym membership](https://www.ucd.ie/global/currentstudents/campuslife/)
 - **University of Galway**: [Student Health Unit visits](https://www.universityofgalway.ie/health_unit/servicesfees/), [Counselling](https://www.universityofgalway.ie/counsellors/) 🤖
+
+## Malaysia · 3 schools
+
+- **Management and Science University**: [Counselling sessions](https://www.msu.edu.my/community-wellbeing/student) 🤖
+- **University of Cyberjaya**: [Counselling services](https://www.cyberjaya.edu.my/students) 🤖
+- **University of Nottingham Malaysia**: [University Counselling Service](https://www.nottingham.edu.my/Wellbeing/Counselling/UniversityCounsellingService.aspx) 🤖, [Mental Health Advisory service](https://www.nottingham.edu.my/Wellbeing/Induction-for-new-Students/Induction.aspx) 🤖
 
 ## Netherlands · 1 school
 
@@ -847,13 +876,48 @@
 - **University of Otago**: [Puawaitanga phone and online counselling](https://ask.otago.ac.nz/knowledgebase/article/KA-10003659)
 - **University of Waikato**: [Mental health and counselling support](https://www.waikato.ac.nz/students/health-wellbeing/student-health/mental-health/)
 
+## Nigeria · 2 schools
+
+- **Nnamdi Azikiwe University**: [Counselling](https://unizik.edu.ng/student-support) 🤖
+- **University of Maiduguri**: [Student counselling](http://www.unimaid.edu.ng/Counselling_Human_Development_Centre.php) 🤖
+
+## Philippines · 1 school
+
+- **University of Batangas**: [Counseling and Psychological Wellness Center (CoPWell)](https://ub.edu.ph/counseling-and-psychological-wellness-center-department/) 🤖
+
+## Saudi Arabia · 2 schools
+
+- **Alfaisal University**: [Counselling and mental health support](https://admissions.alfaisal.edu/en/counseling-and-skills-development-unit-csdu) 🤖, [Sexual and reproductive health services](https://auwho.alfaisal.edu/health-counseling-support) 🤖
+- **Dar Al-Hekma University**: [Speech, language and hearing clinic](https://www.dah.edu.sa/en/student-life/Pages/Academic-Support-and-Wellness.aspx) 🤖
+
 ## Singapore · 1 school
 
 - **Singapore Polytechnic**: [Counselling](https://www.sp.edu.sg/student-services/pastoral-care/counselling) 🤖
 
+## South Africa · 4 schools
+
+- **North-West University**: [Thuso1777 psychological services](https://services.nwu.ac.za/student-counselling-and-development/psychological-services) 🤖
+- **University of Fort Hare**: [Student counselling service](https://www.ufh.ac.za/student/counselling-wellbeing) 🤖
+- **University of Limpopo**: [Counselling and mental health services (CSCD)](https://www.ul.ac.za/student-counselling/) 🤖
+- **University of the Witwatersrand**: [ICAS-Wits crisis texting app](https://www.wits.ac.za/ccdu/contact-us/) 🤖
+
+## Sri Lanka · 1 school
+
+- **Sri Lanka Institute of Information Technology (SLIIT)**: [Counselling and psychotherapy](https://www.sliit.lk/life-at-sliit/support-services/health-and-wellbeing) 🤖
+
 ## Switzerland · 1 school
 
 - **ETH Zurich**: [Counselling and coaching sessions](https://ethz.ch/students/en/counselling/beratung-coaching/sessions.html)
+
+## Türkiye · 2 schools
+
+- **Istanbul Medipol University**: [Psychological counselling](https://www.medipol.edu.tr/en/psychological-counseling-and-guidance-unit) 🤖
+- **University of Health Sciences, Istanbul**: [Psychological counselling (Psikolojik Danışmanlık)](https://sbu.edu.tr/ogrenci/psikolojik-danisma-merkezi/) 🤖
+
+## United Arab Emirates · 2 schools
+
+- **Ajman University**: [Counselling Unit support](https://www.ajman.ac.ae/en/student-life/counseling-unit) 🤖
+- **Sorbonne University Abu Dhabi**: [Counselling Services](https://www.sorbonne.ae/student-life-and-services/student-success-and-wellbeing) 🤖
 
 ## Vietnam · 8 schools
 

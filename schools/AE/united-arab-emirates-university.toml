@@ -1,0 +1,14 @@
+name = "United Arab Emirates University"
+country = "AE"
+website = "https://www.uaeu.ac.ae/"
+
+[[offers]]
+name = "Literature review help (مراجعة الأدبيات)"
+category = "library"
+summary = "Library support with literature reviews, including systematic reviews, journal selection and manuscript editing."
+who = "Postgraduate students (also faculty and staff)"
+how = "Contact the library at digital.library@uaeu.ac.ae"
+limits = "Only postgraduate students, faculty and staff; not undergraduates"
+source = "https://www.uaeu.ac.ae/ar/library/faqs.shtml"
+checked = 2026-12-31
+found_by = "script"

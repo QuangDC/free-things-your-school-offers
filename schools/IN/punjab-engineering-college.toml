@@ -1,0 +1,13 @@
+name = "Punjab Engineering College"
+country = "IN"
+website = "http://www.pec.ac.in/"
+
+[[offers]]
+name = "Student counselling cell"
+category = "health"
+summary = "Free individual or group counselling for students on personal, learning and career concerns."
+who = "Students"
+how = "Contact the Student Counselling Cell."
+source = "https://pec.ac.in/student-counselling-cell"
+checked = 2026-12-31
+found_by = "script"

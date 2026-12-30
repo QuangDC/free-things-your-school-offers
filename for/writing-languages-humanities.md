@@ -3,7 +3,7 @@
 
 **Good for:** Reading the news, checking your writing, citing sources, learning a language.
 
-244 offers · 194 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+245 offers · 195 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -229,6 +229,10 @@
 - **University of Auckland**: [Grammarly Pro](https://www.auckland.ac.nz/en/students/digital-tools-support/software-storage/software-applications-students.html)
 - **University of Canterbury**: [Read & Write support software](https://www.canterbury.ac.nz/study/study-support-info/study-support/assistive-technology/assistive-technologies)
 - **University of Otago**: [EndNote and Microsoft 365](https://ask.otago.ac.nz/knowledgebase/article/KA-10001984/en-us)
+
+## Saudi Arabia · 1 school
+
+- **Dar Al-Hekma University**: [Speech, language and hearing clinic](https://www.dah.edu.sa/en/student-life/Pages/Academic-Support-and-Wellness.aspx) 🤖
 
 ## Switzerland · 1 school
 

@@ -1,0 +1,34 @@
+name = "Alfaisal University"
+country = "SA"
+website = "https://www.alfaisal.edu/"
+
+[[offers]]
+name = "Counselling and mental health support"
+category = "health"
+summary = "Free counselling, mental health support, workshops and academic skills help run by the CSDU."
+who = "Alfaisal University students"
+how = "Register with the CSDU, ideally soon after admission."
+limits = "Services are provided based on documented need, decided by the CSDU office."
+source = "https://admissions.alfaisal.edu/en/counseling-and-skills-development-unit-csdu"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "CareerExplorer assessment"
+category = "career"
+summary = "Online career assessment (about 30 minutes) giving a report on strengths, personal style and suitable majors."
+who = "Alfaisal students"
+how = "Ask the Counseling Unit for the CareerExplorer assessment."
+source = "https://admissions.alfaisal.edu/en/counseling-and-skills-development-unit-csdu"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Sexual and reproductive health services"
+category = "health"
+summary = "Sexual and reproductive health information, education, online workshops and an anonymous Q&A with professionals."
+who = "Alfaisal University students"
+how = "Use the services listed on the Health Counseling & Support page."
+source = "https://auwho.alfaisal.edu/health-counseling-support"
+checked = 2026-12-31
+found_by = "script"

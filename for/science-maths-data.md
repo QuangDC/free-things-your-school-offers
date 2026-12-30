@@ -3,7 +3,7 @@
 
 **Good for:** Statistics, modelling, maps, chemistry drawings, thesis data.
 
-309 offers · 142 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+310 offers · 143 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -177,6 +177,10 @@
 
 - **University of Galway**: [SPSS Statistics](https://www.universityofgalway.ie/information-solutions-services/services-for-students/software/) 🤖, [NVivo](https://www.universityofgalway.ie/information-solutions-services/services-for-students/software/) 🤖, [Minitab](https://www.universityofgalway.ie/information-solutions-services/services-for-students/software/) 🤖
 - **University of Limerick**: [MATLAB](https://www.ul.ie/itd/student-it-services/software-for-students) 🤖, [SPSS Statistics](https://www.ul.ie/itd/student-it-services/software-for-students) 🤖
+
+## Israel · 1 school
+
+- **Tel Aviv University**: [MATLAB](https://www.tau.ac.il/students/free-digital-tools) 🤖
 
 ## Japan · 1 school
 

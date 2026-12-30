@@ -1,0 +1,24 @@
+name = "University of Cyberjaya"
+country = "MY"
+website = "https://www.cyberjaya.edu.my/"
+
+[[offers]]
+name = "University shuttle"
+category = "transport"
+summary = "Free shuttle between Mutiara Ville, D'Arc and the campus, with an evening run to MRT Cyberjaya North."
+who = "Students with a valid university ID"
+how = "Carry your valid university or college ID card when using the shuttle."
+limits = "Follow the published timetable; evening MRT link runs on weekdays."
+source = "https://www.cyberjaya.edu.my/campus-life"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling services"
+category = "health"
+summary = "Counselling and mental health support for students facing personal challenges or difficulties."
+who = "All UOC students"
+how = "Contact the counselling service listed on the students page."
+source = "https://www.cyberjaya.edu.my/students"
+checked = 2026-12-31
+found_by = "script"

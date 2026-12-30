@@ -1,0 +1,24 @@
+name = "IMU University"
+country = "MY"
+website = "http://www.imu.edu.my/"
+
+[[offers]]
+name = "Shuttle to IMU campus (accommodation)"
+category = "transport"
+summary = "Free shuttle service between the IMU-arranged Park Sky residence and IMU Main Campus for students living there."
+who = "International students living in IMU's Park Sky accommodation"
+limits = "Scheduled shuttle only; no special arrangements beyond the schedule"
+source = "https://imu.edu.my/campus-life/accommodation/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Airport pick-up from KLIA"
+category = "transport"
+summary = "IMU provides free pick-up from KLIA airport on arrival in Malaysia, taking international students to campus or their accommodation."
+who = "International students"
+how = "Information on this service is available on the IMU page linked from the accommodation page"
+limits = "From KLIA to IMU Campus or student accommodation only"
+source = "https://imu.edu.my/campus-life/accommodation/"
+checked = 2026-12-31
+found_by = "script"

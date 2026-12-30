@@ -3,7 +3,7 @@
 
 **Good for:** Cheap ways to have a good weekend.
 
-49 offers · 41 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+50 offers · 42 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## United States · 26 schools
 
@@ -61,6 +61,10 @@
 ## Germany · 1 school
 
 - **Hochschule für Künste im Sozialen, Ottersberg**: [Culture semester ticket (Kultursemesterticket)](https://www.hks-ottersberg.de/studium/Arts-and-community/) 🤖
+
+## India · 1 school
+
+- **Lovely Professional University**: [Arts and culture society training](https://www.lpu.in/campus-life/art-and-culture.php) 🤖
 
 ## Japan · 1 school
 

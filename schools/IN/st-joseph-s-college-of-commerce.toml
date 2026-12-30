@@ -1,0 +1,14 @@
+name = "St. Joseph's College of Commerce"
+country = "IN"
+website = "https://sjcc.edu.in/"
+
+[[offers]]
+name = "Student counselling"
+category = "health"
+summary = "Seven full-time counsellors help students with academic, social and personal challenges; each class has an assigned counsellor."
+who = "Students"
+how = "Visit the counselling cell during its office hours."
+limits = "Office hours 9:00 am to 4:00 pm on weekdays and 9:00 am to 1:00 pm on Saturdays."
+source = "https://sjcc.edu.in/counselling_centre.php"
+checked = 2026-12-31
+found_by = "script"

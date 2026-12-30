@@ -1,0 +1,13 @@
+name = "Dar Al-Hekma University"
+country = "SA"
+website = "https://www.dah.edu.sa/"
+
+[[offers]]
+name = "Speech, language and hearing clinic"
+category = "health"
+summary = "Free assessment and treatment for language, fluency, articulation and voice problems, provided by speech-language pathology assistants."
+who = "Dar Al-Hekma students"
+how = "Contact the Speech, Language and Hearing Clinic at Room 171, Ext. 302."
+source = "https://www.dah.edu.sa/en/student-life/Pages/Academic-Support-and-Wellness.aspx"
+checked = 2026-12-31
+found_by = "script"

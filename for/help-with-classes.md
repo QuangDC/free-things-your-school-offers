@@ -3,7 +3,7 @@
 
 **Good for:** Someone to explain a hard subject, free courses, exam practice.
 
-969 offers · 849 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+972 offers · 852 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -845,6 +845,10 @@
 - **University of Warwick**: [LinkedIn Learning](https://warwick.ac.uk/services/idg/learning-resources/knowledge/student-it-induction/) 🤖
 - **University of Westminster**: [LinkedIn Learning](https://www.westminster.ac.uk/current-students/studies/study-skills-and-training/digital-skills/linkedin-learning) 🤖
 
+## Bangladesh · 1 school
+
+- **University of Liberal Arts Bangladesh**: [Drillbit](https://library.ulab.edu.bd/library_a-z/helpdesk) 🤖
+
 ## Canada · 21 schools
 
 - **Algonquin College**: [Coaching Lab individual and group coaching](https://www.algonquincollege.com/slc/?p=1957) 🤖, [Academic skills workshops](https://www.algonquincollege.com/slc/?p=1957) 🤖
@@ -882,10 +886,18 @@
 - **Technische Hochschule Ulm**: [MathWorks free online courses (Kostenlose Online-Kurse)](https://www.thu.de/studium/im-studium/it-dienste) 🤖
 - **Universität Potsdam**: [MathWorks free workshops](https://www.uni-potsdam.de/de/zim/angebote-loesungen/software-campuslizenzen/matlab) 🤖
 
+## India · 1 school
+
+- **Shobhit University, Meerut**: [Value-added courses](https://www.shobhituniversity.ac.in/programmes/sbas/msc.php) 🤖
+
 ## Ireland · 2 schools
 
 - **Griffith College**: [LinkedIn Learning](https://www.griffith.ie/offices/it-services/information-technology-training) 🤖
 - **University of Limerick**: [LinkedIn Learning](https://www.ul.ie/brightspace/articles/sharing-linkedin-learning-content-on-your-brightspace-courses) 🤖, [Regional Writing Centre tutoring](https://ul.ie/regional-writing-centre/faqs) 🤖
+
+## Malaysia · 1 school
+
+- **Quest International University**: [Enhanced Academic Support (EASY)](https://qiu.edu.my/students/) 🤖
 
 ## New Zealand · 1 school
 

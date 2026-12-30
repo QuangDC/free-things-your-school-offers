@@ -3,7 +3,7 @@
 
 **Good for:** Textbooks, articles and databases you would otherwise pay for.
 
-29 offers · 29 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+34 offers · 34 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## United States · 9 schools
 
@@ -35,9 +35,26 @@
 - **Hochschule Hannover**: [IT-Handbücher (IT handbooks)](https://www.hs-hannover.de/ueber-uns/organisation/bibliothek/services/it-handbuecher) 🤖
 - **Ludwig-Maximilians-Universität München**: [University library e-media (UB E-Medien)](https://www.lmu.de/de/workspace-fuer-studierende/) 🤖
 
+## India · 1 school
+
+- **Dr. Sudhir Chandra Sur Institute of Technology and Sports Complex**: [College digital library with free internet access](https://www.surtech.edu.in/about-the-library.php) 🤖
+
+## Malaysia · 1 school
+
+- **Albukhary International University**: [Inter-library loan](https://library.aiu.edu.my/pages?p=interloan) 🤖
+
 ## New Zealand · 1 school
 
 - **Massey University**: [Free return post for library books](https://www.massey.ac.nz/study/library/borrowing-requesting-and-logging-in/requesting-items-from-massey-and-other-libraries/)
+
+## Philippines · 2 schools
+
+- **Centro Escolar University**: [Cybrary free internet hours](https://www.ceu.edu.ph/static/campus-life/10.html) 🤖
+- **Samar State University**: [E-books and e-journals (SSU Library)](https://www.ssu.edu.ph/2021/09/10/ssu-library-students-get-access-to-more-free-e-books-e-journals/) 🤖
+
+## United Arab Emirates · 1 school
+
+- **United Arab Emirates University**: [Literature review help (مراجعة الأدبيات)](https://www.uaeu.ac.ae/ar/library/faqs.shtml) 🤖
 
 ## Vietnam · 10 schools
 

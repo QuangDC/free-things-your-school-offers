@@ -1,0 +1,25 @@
+name = "Istanbul Arel University"
+country = "TR"
+website = "http://www.arel.edu.tr/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Office 365 desktop applications that students can install on their own computers for free."
+who = "Students in formal education"
+how = "Download the Office 365 desktop apps and activate them with your student email address and password."
+limits = "Requires a student email address."
+source = "https://arel.edu.tr/en/installation-and-use-of-ms-office-365/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Microsoft programs via Azure for Education"
+category = "software"
+summary = "Free Microsoft developer tools and software downloads through the Azure for Education portal."
+who = "Students"
+how = "Log in to the Azure Microsoft For Education portal with your student mail account, accept the agreement and download."
+limits = "Requires accepting the agreement and policy approvals."
+source = "https://arel.edu.tr/en/azure-microsoft-for-education/"
+checked = 2026-12-31
+found_by = "script"

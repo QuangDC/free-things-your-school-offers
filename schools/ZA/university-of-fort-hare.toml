@@ -1,0 +1,14 @@
+name = "University of Fort Hare"
+country = "ZA"
+website = "http://www.ufh.ac.za/"
+
+[[offers]]
+name = "Student counselling service"
+category = "health"
+summary = "Confidential counselling for emotional, social, and wellbeing problems, run by the Student Counselling Unit."
+who = "Students"
+how = "Contact the Student Counselling Unit (SCU) on your campus."
+limits = "Referrals go to the UFH Psychology Services Centre and community services when needed."
+source = "https://www.ufh.ac.za/student/counselling-wellbeing"
+checked = 2026-12-31
+found_by = "script"

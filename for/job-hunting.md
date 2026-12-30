@@ -3,7 +3,7 @@
 
 **Good for:** Clothes for the interview, photos, skills for your CV.
 
-300 offers · 276 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+303 offers · 279 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -305,6 +305,18 @@
 - **Griffith College**: [LinkedIn Learning](https://www.griffith.ie/offices/it-services/information-technology-training) 🤖
 - **University of Limerick**: [LinkedIn Learning](https://www.ul.ie/brightspace/articles/sharing-linkedin-learning-content-on-your-brightspace-courses) 🤖
 
+## Malaysia · 1 school
+
+- **University of Reading Malaysia**: [Career Support](https://www.reading.edu.my/student-life/support-wellbeing/career-support) 🤖
+
 ## Netherlands · 1 school
 
 - **Radboud University**: [Career officer advice](https://www.ru.nl/en/students/wellbeing/student-support/counsellors) 🤖
+
+## Saudi Arabia · 1 school
+
+- **Alfaisal University**: [CareerExplorer assessment](https://admissions.alfaisal.edu/en/counseling-and-skills-development-unit-csdu) 🤖
+
+## South Africa · 1 school
+
+- **North-West University**: [Course and career guidance assessment](https://services.nwu.ac.za/student-counselling-and-development/career-or-study-guidance-and-counselling) 🤖

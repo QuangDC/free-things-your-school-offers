@@ -1,0 +1,14 @@
+name = "University of Liberal Arts Bangladesh"
+country = "BD"
+website = "http://www.ulab.edu.bd/"
+
+[[offers]]
+name = "Drillbit"
+category = "learning"
+summary = "Plagiarism and AI-writing checker account provided by the library at no charge for checking thesis, project and course work."
+who = "Research students doing a thesis, internship, project or a course that needs a plagiarism check"
+how = "Contact the ULAB library to get a Drillbit account."
+limits = "Only for work that needs a plagiarism check, such as a thesis, internship, project or course."
+source = "https://library.ulab.edu.bd/library_a-z/helpdesk"
+checked = 2026-12-31
+found_by = "script"

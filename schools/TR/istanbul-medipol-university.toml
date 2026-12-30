@@ -1,0 +1,14 @@
+name = "Istanbul Medipol University"
+country = "TR"
+website = "http://www.medipol.edu.tr/"
+
+[[offers]]
+name = "Psychological counselling"
+category = "health"
+summary = "Free individual and group counselling and guidance for students, booked by appointment."
+who = "All students"
+how = "Apply with the application form, using your school email"
+limits = "Each student gets a set number of sessions"
+source = "https://www.medipol.edu.tr/en/psychological-counseling-and-guidance-unit"
+checked = 2026-12-31
+found_by = "script"

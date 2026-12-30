@@ -1,0 +1,14 @@
+name = "Darul Takzim Institute of Technology"
+country = "MY"
+website = "http://www.instedt.edu.my/"
+
+[[offers]]
+name = "Student shuttle bus"
+category = "transport"
+summary = "A free shuttle bus runs on set routes to match students' class timetables."
+who = "Students"
+how = "Ride the shuttle bus; route information and approximate times are shown on the bus."
+limits = "Monday to Friday, about 7:30 a.m. to 5:30 p.m., during term time."
+source = "https://instedt.edu.my/student-life-f-a-q/"
+checked = 2026-12-31
+found_by = "script"

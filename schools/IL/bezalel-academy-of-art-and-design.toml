@@ -1,0 +1,24 @@
+name = "Bezalel Academy of Art and Design"
+country = "IL"
+website = "https://www.bezalel.ac.il/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Office 365 web apps and cloud storage, included with a Bezalel student email account."
+who = "Students (while enrolled)"
+how = "Fill in the Bezalel email account request form, then sign in to Office 365."
+limits = "Cloud 365 services end at graduation except the email account. Local Office installs are for viewing documents only."
+source = "https://www.bezalel.ac.il/en/services/computer-labs-and-print-center/software"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Cinema 4D"
+category = "software"
+summary = "3D design and animation software that offers free licenses to design students."
+who = "Design students"
+how = "Apply for a free license through the Maxon website, or contact their Raanana representative."
+source = "https://www.bezalel.ac.il/en/services/computer-labs-and-print-center/software"
+checked = 2026-12-31
+found_by = "script"

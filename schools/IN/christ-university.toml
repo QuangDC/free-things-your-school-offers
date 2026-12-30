@@ -1,0 +1,13 @@
+name = "Christ University"
+country = "IN"
+website = "https://www.christuniversity.in/"
+
+[[offers]]
+name = "Student counselling and health services"
+category = "health"
+summary = "Confidential counselling and health support for personal, academic and social problems, offered by counsellors, doctors and a nurse."
+who = "Students"
+how = "Walk in to the Counselling Centre or get called in by your student counsellor."
+source = "https://christuniversity.in/counselling-center"
+checked = 2026-12-31
+found_by = "script"

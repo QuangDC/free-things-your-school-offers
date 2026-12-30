@@ -1,0 +1,14 @@
+name = "Central University, Ghana"
+country = "GH"
+website = "http://www.central.edu.gh/"
+
+[[offers]]
+name = "Counselling and mental health services"
+category = "health"
+summary = "Free, confidential counselling for students, including individual and group sessions, crisis help and workshops."
+who = "Central University students"
+how = "Submit the Counselling Request form on the CCSD site, or contact counselling services directly."
+limits = "Mon-Fri 8am-5pm, Saturday by appointment only; response within 24 hours."
+source = "https://ccsd.central.edu.gh"
+checked = 2026-12-31
+found_by = "script"

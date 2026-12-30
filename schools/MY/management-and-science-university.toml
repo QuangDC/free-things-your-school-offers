@@ -1,0 +1,13 @@
+name = "Management and Science University"
+country = "MY"
+website = "http://www.msu.edu.my/"
+
+[[offers]]
+name = "Counselling sessions"
+category = "health"
+summary = "Free, confidential one-to-one counselling sessions with licensed counsellors on campus, covering academic, mental health and substance issues."
+who = "All students, including undergraduates and postgraduates"
+how = "Meet the counsellors in person on campus"
+source = "https://www.msu.edu.my/community-wellbeing/student"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,25 @@
+name = "University of Colombo"
+country = "LK"
+website = "http://www.cmb.ac.lk/"
+
+[[offers]]
+name = "Microsoft Azure for Education software downloads"
+category = "software"
+summary = "Free downloads of developer and Windows software through the Azure Education Hub, using the university account."
+who = "Students of subscribed faculties and staff"
+how = "Sign in with your university Office 365 account on the Azure portal"
+limits = "Only for students and staff of subscribed faculties and departments"
+source = "https://cmb.ac.lk/noc/microsoft-for-education/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free online Word, Excel, PowerPoint, Teams and Forms through the Office 365 portal."
+who = "Full-time students and permanent staff"
+how = "Log in with the account given during course orientation"
+limits = "Available for the duration of study at the university"
+source = "https://cmb.ac.lk/noc/microsoft-office/"
+checked = 2026-12-31
+found_by = "script"

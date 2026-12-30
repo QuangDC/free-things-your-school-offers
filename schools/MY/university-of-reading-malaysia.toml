@@ -1,0 +1,34 @@
+name = "University of Reading Malaysia"
+country = "MY"
+website = "https://www.reading.edu.my/"
+
+[[offers]]
+name = "OneDrive for Business"
+category = "cloud"
+summary = "Free Microsoft cloud storage to store and share your files, on campus or at home."
+who = "All current students"
+how = "Log in at office.com with your student username"
+source = "https://www.reading.edu.my/student-life/student-resources/it-services"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Scanning on campus"
+category = "printing"
+summary = "Scan documents at campus multifunction devices and get them emailed to you at no charge."
+who = "Students"
+how = "Scan at a campus MFD; the file is sent to your email"
+limits = "Printing and copying are paid; only scanning is free"
+source = "https://www.reading.edu.my/student-life/student-resources/it-services"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Career Support"
+category = "career"
+summary = "Career events, workshops, CV and cover letter templates and other career resources."
+who = "Students"
+how = "Use the Career Events or Career Resources pages"
+source = "https://www.reading.edu.my/student-life/support-wellbeing/career-support"
+checked = 2026-12-31
+found_by = "script"

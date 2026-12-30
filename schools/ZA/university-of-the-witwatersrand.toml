@@ -1,0 +1,25 @@
+name = "University of the Witwatersrand"
+country = "ZA"
+website = "http://www.wits.ac.za/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Full Microsoft Office suite (Word, Excel, PowerPoint, OneNote and more), with OneDrive storage, for Wits students."
+who = "Wits students registered for an academic programme"
+how = "Download Office from the MyWits Office 365 page using your student email and Active Directory password."
+limits = "Install on up to 5 devices. Available only while you are a registered student."
+source = "https://www.wits.ac.za/mywits/office365/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "ICAS-Wits crisis texting app"
+category = "health"
+summary = "Free app for live chat crisis counselling and confidential support sessions from your smartphone."
+who = "Wits students"
+how = "Search for ICAS On-the-Go in the Google Play Store or Apple App Store, download it and register with the Wits company code."
+limits = "Needs network coverage. Available in South Africa."
+source = "https://www.wits.ac.za/ccdu/contact-us/"
+checked = 2026-12-31
+found_by = "script"

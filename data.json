@@ -1,5 +1,106 @@
 [
  {
+  "file": "schools/AE/ajman-university.toml",
+  "name": "Ajman University",
+  "country": "AE",
+  "website": "http://www.ajman.ac.ae/",
+  "offers": [
+   {
+    "name": "Counselling Unit support",
+    "category": "health",
+    "summary": "Free and confidential support from the Counseling Unit to help with difficulties, emotional resilience and academic and personal goals.",
+    "who": "Students",
+    "how": "Through the Counseling Unit page on the Ajman University website",
+    "limits": "Not an emergency service",
+    "source": "https://www.ajman.ac.ae/en/student-life/counseling-unit",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/AE/sorbonne-university-abu-dhabi.toml",
+  "name": "Sorbonne University Abu Dhabi",
+  "country": "AE",
+  "website": "http://www.sorbonne.ae/",
+  "offers": [
+   {
+    "name": "Counselling Services",
+    "category": "health",
+    "summary": "Free, confidential personal, social, emotional and academic counselling from licensed counsellors, in person or online.",
+    "who": "All enrolled SUAD students",
+    "how": "Register through the Success and Wellbeing team page",
+    "source": "https://www.sorbonne.ae/student-life-and-services/student-success-and-wellbeing",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/AE/united-arab-emirates-university.toml",
+  "name": "United Arab Emirates University",
+  "country": "AE",
+  "website": "https://www.uaeu.ac.ae/",
+  "offers": [
+   {
+    "name": "Literature review help (مراجعة الأدبيات)",
+    "category": "library",
+    "summary": "Library support with literature reviews, including systematic reviews, journal selection and manuscript editing.",
+    "who": "Postgraduate students (also faculty and staff)",
+    "how": "Contact the library at digital.library@uaeu.ac.ae",
+    "limits": "Only postgraduate students, faculty and staff; not undergraduates",
+    "source": "https://www.uaeu.ac.ae/ar/library/faqs.shtml",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "books-library"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/AE/university-of-dubai.toml",
+  "name": "University of Dubai",
+  "country": "AE",
+  "website": "https://www.ud.ac.ae/",
+  "offers": [
+   {
+    "name": "Printing quota",
+    "category": "printing",
+    "summary": "Each student gets a free quota of 100 printed pages per semester at the library printing service.",
+    "who": "Students",
+    "source": "https://ud.ac.ae/library/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "printing"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/AT/imc-university-of-applied-sciences-krems.toml",
   "name": "IMC University of Applied Sciences Krems",
   "country": "AT",
@@ -4947,6 +5048,83 @@
   ]
  },
  {
+  "file": "schools/BD/bangladesh-university-of-professionals.toml",
+  "name": "Bangladesh University of Professionals",
+  "country": "BD",
+  "website": "https://www.bup.edu.bd/",
+  "offers": [
+   {
+    "name": "Academic counselling",
+    "category": "other",
+    "summary": "Academic counselling support at any point in study, from first year to graduate school.",
+    "who": "All students at BUP",
+    "how": "Self-refer, or be referred by faculty, the Chairman or the Dean",
+    "source": "https://www.bup.edu.bd/cpc/academic-counselling",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/BD/international-university-of-business-agriculture-and-technology.toml",
+  "name": "International University of Business Agriculture and Technology",
+  "country": "BD",
+  "website": "http://www.iubat.edu/",
+  "offers": [
+   {
+    "name": "Student counselling (free, confidential)",
+    "category": "health",
+    "summary": "Free mental health counselling from the university's counselling and guidance centre. Confidential, one session a week, no medication.",
+    "who": "Students, faculty and staff",
+    "how": "Visit the counselling centre in room 105, Sunday to Thursday, 9.30 AM to 5.00 PM",
+    "limits": "Weekly 1 session; no medication involved",
+    "source": "https://iubat.edu/student-counseling/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/BD/university-of-liberal-arts-bangladesh.toml",
+  "name": "University of Liberal Arts Bangladesh",
+  "country": "BD",
+  "website": "http://www.ulab.edu.bd/",
+  "offers": [
+   {
+    "name": "Drillbit",
+    "category": "learning",
+    "summary": "Plagiarism and AI-writing checker account provided by the library at no charge for checking thesis, project and course work.",
+    "who": "Research students doing a thesis, internship, project or a course that needs a plagiarism check",
+    "how": "Contact the ULAB library to get a Drillbit account.",
+    "limits": "Only for work that needs a plagiarism check, such as a thesis, internship, project or course.",
+    "source": "https://library.ulab.edu.bd/library_a-z/helpdesk",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "help-with-classes"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/BR/university-of-sao-paulo.toml",
   "name": "University of São Paulo",
   "local_name": "Universidade de São Paulo",
@@ -8679,6 +8857,57 @@
     },
     "groups": [
      "other"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/CY/cyprus-university-of-technology.toml",
+  "name": "Cyprus University of Technology",
+  "country": "CY",
+  "website": "https://www.cut.ac.cy/",
+  "offers": [
+   {
+    "name": "Student counselling (Κέντρο Φοιτητικής Ανάπτυξης)",
+    "category": "health",
+    "summary": "Support from the Student Development Centre for academic, career and personal worries.",
+    "who": "All undergraduate and postgraduate students",
+    "how": "Call 25 00 24 11 or visit the centre in the Tassos Papadopoulos building",
+    "source": "https://www.cut.ac.cy/students/advisory-and-counseling/faq/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/CY/eastern-mediterranean-university.toml",
+  "name": "Eastern Mediterranean University",
+  "country": "CY",
+  "website": "http://www.emu.edu.tr/",
+  "offers": [
+   {
+    "name": "Psychological counselling (EMU-PDRAM)",
+    "category": "health",
+    "summary": "Free individual and group psychological counselling and guidance from the university's psychology centre.",
+    "who": "EMU students, academics and staff",
+    "how": "Fill in the application form or come in person, then book an appointment in advance.",
+    "limits": "Book an appointment in advance; services available during the academic year.",
+    "source": "https://www.emu.edu.tr/en/academics/research/research-centers/psychological-counseling-guidance-research-center-pdram/719",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -16820,6 +17049,32 @@
   ]
  },
  {
+  "file": "schools/GH/central-university-ghana.toml",
+  "name": "Central University, Ghana",
+  "country": "GH",
+  "website": "http://www.central.edu.gh/",
+  "offers": [
+   {
+    "name": "Counselling and mental health services",
+    "category": "health",
+    "summary": "Free, confidential counselling for students, including individual and group sessions, crisis help and workshops.",
+    "who": "Central University students",
+    "how": "Submit the Counselling Request form on the CCSD site, or contact counselling services directly.",
+    "limits": "Mon-Fri 8am-5pm, Saturday by appointment only; response within 24 hours.",
+    "source": "https://ccsd.central.edu.gh",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/HK/hong-kong-baptist-university.toml",
   "name": "Hong Kong Baptist University",
   "country": "HK",
@@ -17695,6 +17950,319 @@
   ]
  },
  {
+  "file": "schools/IL/bezalel-academy-of-art-and-design.toml",
+  "name": "Bezalel Academy of Art and Design",
+  "country": "IL",
+  "website": "https://www.bezalel.ac.il/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Office 365 web apps and cloud storage, included with a Bezalel student email account.",
+    "who": "Students (while enrolled)",
+    "how": "Fill in the Bezalel email account request form, then sign in to Office 365.",
+    "limits": "Cloud 365 services end at graduation except the email account. Local Office installs are for viewing documents only.",
+    "source": "https://www.bezalel.ac.il/en/services/computer-labs-and-print-center/software",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Cinema 4D",
+    "category": "software",
+    "summary": "3D design and animation software that offers free licenses to design students.",
+    "who": "Design students",
+    "how": "Apply for a free license through the Maxon website, or contact their Raanana representative.",
+    "source": "https://www.bezalel.ac.il/en/services/computer-labs-and-print-center/software",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/IL/tel-aviv-university.toml",
+  "name": "Tel Aviv University",
+  "country": "IL",
+  "website": "http://www.tau.ac.il/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Full Microsoft Office software suite, free to download and install on up to 5 devices.",
+    "who": "Active students",
+    "how": "Account opens automatically; install using the university installation guide",
+    "limits": "Up to 5 devices. Only while studying; ends after studies. No support. Remove old Office first.",
+    "source": "https://www.tau.ac.il/students/free-digital-tools",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "MATLAB",
+    "category": "software",
+    "summary": "MATLAB software, free for anyone with a university email account.",
+    "who": "Students with a university email",
+    "how": "Follow the licence guide from the computing department",
+    "source": "https://www.tau.ac.il/students/free-digital-tools",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/IN/christ-university.toml",
+  "name": "Christ University",
+  "country": "IN",
+  "website": "https://www.christuniversity.in/",
+  "offers": [
+   {
+    "name": "Student counselling and health services",
+    "category": "health",
+    "summary": "Confidential counselling and health support for personal, academic and social problems, offered by counsellors, doctors and a nurse.",
+    "who": "Students",
+    "how": "Walk in to the Counselling Centre or get called in by your student counsellor.",
+    "source": "https://christuniversity.in/counselling-center",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/IN/dr-sudhir-chandra-sur-institute-of-technology-and-sports-complex.toml",
+  "name": "Dr. Sudhir Chandra Sur Institute of Technology and Sports Complex",
+  "country": "IN",
+  "website": "https://www.surtech.edu.in/",
+  "offers": [
+   {
+    "name": "College digital library with free internet access",
+    "category": "library",
+    "summary": "The college library has a digital library with internet access, free of cost for students and staff.",
+    "who": "Students and staff",
+    "how": "Use the Digital Library in the College Library",
+    "source": "https://www.surtech.edu.in/about-the-library.php",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "books-library"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/IN/indian-institute-of-technology-kanpur.toml",
+  "name": "Indian Institute of Technology, Kanpur",
+  "country": "IN",
+  "website": "https://www.iitk.ac.in/",
+  "offers": [
+   {
+    "name": "YourDOST online counselling",
+    "category": "health",
+    "summary": "Free 24x7 confidential one-on-one counselling and emotional support with trained professionals, via app or website.",
+    "who": "IITK community, using an IITK email ID",
+    "how": "Sign up with your IITK email ID at yourdost.com or in the YourDOST app",
+    "source": "https://iitk.ac.in/cmhw/pages/external-counselling",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/IN/kiet-group-of-institutions.toml",
+  "name": "KIET Group of Institutions",
+  "country": "IN",
+  "website": "https://kiet.edu/",
+  "offers": [
+   {
+    "name": "YourDOST online counselling",
+    "category": "health",
+    "summary": "Free anonymous online chat with professional counsellors on academic, career and personal questions, via the YourDOST platform.",
+    "who": "KIET students",
+    "how": "Go to www.yourdost.com, sign up, verify your email, then click Chat Now.",
+    "limits": "Free when you sign up with your official @kiet.edu email; a personal email must first sign up on the college or hostel network.",
+    "source": "https://www.kiet.edu/student-welfare/counselling-support/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/IN/lovely-professional-university.toml",
+  "name": "Lovely Professional University",
+  "country": "IN",
+  "website": "http://www.lpu.in/",
+  "offers": [
+   {
+    "name": "Arts and culture society training",
+    "category": "culture",
+    "summary": "Free training in campus arts societies, such as comedy, publication and TV clubs, with professional instructors.",
+    "who": "Students",
+    "how": "Visit Block 13, Student Welfare Wing",
+    "source": "https://www.lpu.in/campus-life/art-and-culture.php",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "fun-culture"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/IN/madras-institute-of-technology.toml",
+  "name": "Madras Institute of Technology",
+  "country": "IN",
+  "website": "https://www.mitindia.edu/",
+  "offers": [
+   {
+    "name": "Campus health centre treatment",
+    "category": "health",
+    "summary": "Health centre with an inpatient ward in the hostel zone. The page says it provides free treatment alongside wellness programmes.",
+    "who": "Students, staff and their families",
+    "source": "https://www.health-centre.mitindia.edu/health_centre/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/IN/punjab-engineering-college.toml",
+  "name": "Punjab Engineering College",
+  "country": "IN",
+  "website": "http://www.pec.ac.in/",
+  "offers": [
+   {
+    "name": "Student counselling cell",
+    "category": "health",
+    "summary": "Free individual or group counselling for students on personal, learning and career concerns.",
+    "who": "Students",
+    "how": "Contact the Student Counselling Cell.",
+    "source": "https://pec.ac.in/student-counselling-cell",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/IN/shobhit-university-meerut.toml",
+  "name": "Shobhit University, Meerut",
+  "country": "IN",
+  "website": "http://www.shobhituniversity.ac.in/",
+  "offers": [
+   {
+    "name": "Value-added courses",
+    "category": "learning",
+    "summary": "Free value-added courses taught by industry experts as trainers and mentors.",
+    "who": "Students",
+    "how": "Enrol through the university's programme offerings.",
+    "source": "https://www.shobhituniversity.ac.in/programmes/sbas/msc.php",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "help-with-classes"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/IN/st-joseph-s-college-of-commerce.toml",
+  "name": "St. Joseph's College of Commerce",
+  "country": "IN",
+  "website": "https://sjcc.edu.in/",
+  "offers": [
+   {
+    "name": "Student counselling",
+    "category": "health",
+    "summary": "Seven full-time counsellors help students with academic, social and personal challenges; each class has an assigned counsellor.",
+    "who": "Students",
+    "how": "Visit the counselling cell during its office hours.",
+    "limits": "Office hours 9:00 am to 4:00 pm on weekdays and 9:00 am to 1:00 pm on Saturdays.",
+    "source": "https://sjcc.edu.in/counselling_centre.php",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/JP/the-university-of-tokyo.toml",
   "name": "The University of Tokyo",
   "local_name": "東京大学",
@@ -17777,6 +18345,77 @@
   ]
  },
  {
+  "file": "schools/LK/sri-lanka-institute-of-information-technology-sliit.toml",
+  "name": "Sri Lanka Institute of Information Technology (SLIIT)",
+  "country": "LK",
+  "website": "http://www.sliit.lk/",
+  "offers": [
+   {
+    "name": "Counselling and psychotherapy",
+    "category": "health",
+    "summary": "Free counselling and psychotherapy for stress, anxiety, relationships, academic pressure and similar concerns.",
+    "who": "Currently registered students (and staff)",
+    "how": "Book a session through the online booking link on the health and wellbeing page.",
+    "limits": "Sessions available in Tamil, Sinhala and English.",
+    "source": "https://www.sliit.lk/life-at-sliit/support-services/health-and-wellbeing",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/LK/university-of-colombo.toml",
+  "name": "University of Colombo",
+  "country": "LK",
+  "website": "http://www.cmb.ac.lk/",
+  "offers": [
+   {
+    "name": "Microsoft Azure for Education software downloads",
+    "category": "software",
+    "summary": "Free downloads of developer and Windows software through the Azure Education Hub, using the university account.",
+    "who": "Students of subscribed faculties and staff",
+    "how": "Sign in with your university Office 365 account on the Azure portal",
+    "limits": "Only for students and staff of subscribed faculties and departments",
+    "source": "https://cmb.ac.lk/noc/microsoft-for-education/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "computing",
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Free online Word, Excel, PowerPoint, Teams and Forms through the Office 365 portal.",
+    "who": "Full-time students and permanent staff",
+    "how": "Log in with the account given during course orientation",
+    "limits": "Available for the duration of study at the university",
+    "source": "https://cmb.ac.lk/noc/microsoft-office/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/MX/national-autonomous-university-of-mexico.toml",
   "name": "National Autonomous University of Mexico",
   "local_name": "Universidad Nacional Autónoma de México",
@@ -17833,6 +18472,371 @@
     },
     "groups": [
      "science-maths-data"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/MY/albukhary-international-university.toml",
+  "name": "Albukhary International University",
+  "country": "MY",
+  "website": "http://www.aiu.edu.my/",
+  "offers": [
+   {
+    "name": "Inter-library loan",
+    "category": "library",
+    "summary": "Students can ask the library to borrow hard-copy books that AIU does not have from another local library.",
+    "who": "AIU students and staff (Internal Member Group)",
+    "how": "Submit the Inter-Library Loan Request Form through the library website.",
+    "limits": "Educational use only; borrowed items follow the lending library's terms.",
+    "source": "https://library.aiu.edu.my/pages?p=interloan",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "books-library"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/MY/darul-takzim-institute-of-technology.toml",
+  "name": "Darul Takzim Institute of Technology",
+  "country": "MY",
+  "website": "http://www.instedt.edu.my/",
+  "offers": [
+   {
+    "name": "Student shuttle bus",
+    "category": "transport",
+    "summary": "A free shuttle bus runs on set routes to match students' class timetables.",
+    "who": "Students",
+    "how": "Ride the shuttle bus; route information and approximate times are shown on the bus.",
+    "limits": "Monday to Friday, about 7:30 a.m. to 5:30 p.m., during term time.",
+    "source": "https://instedt.edu.my/student-life-f-a-q/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "getting-around"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/MY/imu-university.toml",
+  "name": "IMU University",
+  "country": "MY",
+  "website": "http://www.imu.edu.my/",
+  "offers": [
+   {
+    "name": "Shuttle to IMU campus (accommodation)",
+    "category": "transport",
+    "summary": "Free shuttle service between the IMU-arranged Park Sky residence and IMU Main Campus for students living there.",
+    "who": "International students living in IMU's Park Sky accommodation",
+    "limits": "Scheduled shuttle only; no special arrangements beyond the schedule",
+    "source": "https://imu.edu.my/campus-life/accommodation/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "getting-around"
+    ]
+   },
+   {
+    "name": "Airport pick-up from KLIA",
+    "category": "transport",
+    "summary": "IMU provides free pick-up from KLIA airport on arrival in Malaysia, taking international students to campus or their accommodation.",
+    "who": "International students",
+    "how": "Information on this service is available on the IMU page linked from the accommodation page",
+    "limits": "From KLIA to IMU Campus or student accommodation only",
+    "source": "https://imu.edu.my/campus-life/accommodation/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "getting-around"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/MY/management-and-science-university.toml",
+  "name": "Management and Science University",
+  "country": "MY",
+  "website": "http://www.msu.edu.my/",
+  "offers": [
+   {
+    "name": "Counselling sessions",
+    "category": "health",
+    "summary": "Free, confidential one-to-one counselling sessions with licensed counsellors on campus, covering academic, mental health and substance issues.",
+    "who": "All students, including undergraduates and postgraduates",
+    "how": "Meet the counsellors in person on campus",
+    "source": "https://www.msu.edu.my/community-wellbeing/student",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/MY/quest-international-university.toml",
+  "name": "Quest International University",
+  "country": "MY",
+  "website": "https://qiu.edu.my/",
+  "offers": [
+   {
+    "name": "Enhanced Academic Support (EASY)",
+    "category": "learning",
+    "summary": "Extra help with lecturers, tutorials, practical sessions and preparing for assessments, offered free of charge.",
+    "who": "Students",
+    "how": "Click Learn More Here on the QIU students page.",
+    "source": "https://qiu.edu.my/students/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "help-with-classes"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/MY/university-of-cyberjaya.toml",
+  "name": "University of Cyberjaya",
+  "country": "MY",
+  "website": "https://www.cyberjaya.edu.my/",
+  "offers": [
+   {
+    "name": "University shuttle",
+    "category": "transport",
+    "summary": "Free shuttle between Mutiara Ville, D'Arc and the campus, with an evening run to MRT Cyberjaya North.",
+    "who": "Students with a valid university ID",
+    "how": "Carry your valid university or college ID card when using the shuttle.",
+    "limits": "Follow the published timetable; evening MRT link runs on weekdays.",
+    "source": "https://www.cyberjaya.edu.my/campus-life",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "getting-around"
+    ]
+   },
+   {
+    "name": "Counselling services",
+    "category": "health",
+    "summary": "Counselling and mental health support for students facing personal challenges or difficulties.",
+    "who": "All UOC students",
+    "how": "Contact the counselling service listed on the students page.",
+    "source": "https://www.cyberjaya.edu.my/students",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/MY/university-of-nottingham-malaysia.toml",
+  "name": "University of Nottingham Malaysia",
+  "country": "MY",
+  "website": "http://www.nottingham.edu.my/",
+  "offers": [
+   {
+    "name": "University Counselling Service",
+    "category": "health",
+    "summary": "Confidential counselling for personal and academic issues, registered with the Malaysian Board of Counsellors.",
+    "who": "Registered undergraduate and postgraduate students",
+    "limits": "Cannot provide counselling required as part of an academic course",
+    "source": "https://www.nottingham.edu.my/Wellbeing/Counselling/UniversityCounsellingService.aspx",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "Mental Health Advisory service",
+    "category": "health",
+    "summary": "Free confidential service giving students help with mental health issues through a range of services.",
+    "who": "Registered undergraduate and postgraduate students",
+    "source": "https://www.nottingham.edu.my/Wellbeing/Induction-for-new-Students/Induction.aspx",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/MY/university-of-reading-malaysia.toml",
+  "name": "University of Reading Malaysia",
+  "country": "MY",
+  "website": "https://www.reading.edu.my/",
+  "offers": [
+   {
+    "name": "OneDrive for Business",
+    "category": "cloud",
+    "summary": "Free Microsoft cloud storage to store and share your files, on campus or at home.",
+    "who": "All current students",
+    "how": "Log in at office.com with your student username",
+    "source": "https://www.reading.edu.my/student-life/student-resources/it-services",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Scanning on campus",
+    "category": "printing",
+    "summary": "Scan documents at campus multifunction devices and get them emailed to you at no charge.",
+    "who": "Students",
+    "how": "Scan at a campus MFD; the file is sent to your email",
+    "limits": "Printing and copying are paid; only scanning is free",
+    "source": "https://www.reading.edu.my/student-life/student-resources/it-services",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "printing"
+    ]
+   },
+   {
+    "name": "Career Support",
+    "category": "career",
+    "summary": "Career events, workshops, CV and cover letter templates and other career resources.",
+    "who": "Students",
+    "how": "Use the Career Events or Career Resources pages",
+    "source": "https://www.reading.edu.my/student-life/support-wellbeing/career-support",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "job-hunting"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/MY/xiamen-university-malaysia.toml",
+  "name": "Xiamen University Malaysia",
+  "country": "MY",
+  "website": "https://www.xmu.edu.my/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Free use of Office 365 web apps, Teams, Outlook and OneDrive for campus users.",
+    "who": "Campus users (students included)",
+    "how": "Sign in at office.com with your campus email and password.",
+    "limits": "Campus email does not work in the Office desktop app. OneDrive storage is listed as 1GB.",
+    "source": "https://linc.xmu.edu.my/microsoft365/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/NG/nnamdi-azikiwe-university.toml",
+  "name": "Nnamdi Azikiwe University",
+  "country": "NG",
+  "website": "http://www.unizik.edu.ng/",
+  "offers": [
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Confidential personal and psychological counselling, with crisis support available without an appointment.",
+    "who": "Registered students",
+    "limits": "Crisis support needs no appointment",
+    "source": "https://unizik.edu.ng/student-support",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/NG/university-of-maiduguri.toml",
+  "name": "University of Maiduguri",
+  "country": "NG",
+  "website": "http://www.unimaid.edu.ng/",
+  "offers": [
+   {
+    "name": "Student counselling",
+    "category": "health",
+    "summary": "Confidential counselling on personal, family and academic problems, plus career guidance.",
+    "who": "Students and staff",
+    "how": "Contact the Counselling and Human Development Centre",
+    "source": "http://www.unimaid.edu.ng/Counselling_Human_Development_Centre.php",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -18644,6 +19648,195 @@
   ]
  },
  {
+  "file": "schools/PH/centro-escolar-university.toml",
+  "name": "Centro Escolar University",
+  "country": "PH",
+  "website": "http://www.ceu.edu.ph/",
+  "offers": [
+   {
+    "name": "Cybrary free internet hours",
+    "category": "library",
+    "summary": "Free internet use at the library Cybrary for research and academic work.",
+    "who": "Students",
+    "how": "Log in and out at the Cybrary counter.",
+    "limits": "25 free hours per semester, 10 hours in summer. Only for research and academic use. Extra time costs PHP 0.50 per minute.",
+    "source": "https://www.ceu.edu.ph/static/campus-life/10.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "books-library"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/PH/samar-state-university.toml",
+  "name": "Samar State University",
+  "country": "PH",
+  "website": "http://www.ssu.edu.ph/",
+  "offers": [
+   {
+    "name": "E-books and e-journals (SSU Library)",
+    "category": "library",
+    "summary": "Free e-books and e-journals from many publishers, usable from home through the library's online portal.",
+    "who": "Students (the public may also register)",
+    "how": "Register on the library e-portal link given in the announcement.",
+    "limits": "Announced in September 2021; registration required.",
+    "source": "https://www.ssu.edu.ph/2021/09/10/ssu-library-students-get-access-to-more-free-e-books-e-journals/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "books-library"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/PH/university-of-batangas.toml",
+  "name": "University of Batangas",
+  "country": "PH",
+  "website": "https://ub.edu.ph/",
+  "offers": [
+   {
+    "name": "Counseling and Psychological Wellness Center (CoPWell)",
+    "category": "health",
+    "summary": "Free counselling and psychological services, including testing and crisis help, for enrolled students.",
+    "who": "Enrolled students, basic education to higher education",
+    "how": "Contact or email your counselor, or visit the CoPWell Center",
+    "limits": "Referral to an outside specialist is paid by the student",
+    "source": "https://ub.edu.ph/counseling-and-psychological-wellness-center-department/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/QA/hamad-bin-khalifa-university.toml",
+  "name": "Hamad Bin Khalifa University",
+  "country": "QA",
+  "website": "https://www.hbku.edu.qa/",
+  "offers": [
+   {
+    "name": "Printing and scanning",
+    "category": "printing",
+    "summary": "Free printing and scanning of documents on campus or remotely, provided by HBKU IT.",
+    "who": "Students, staff and faculty",
+    "how": "Use the HBKU IT printing service on campus or remotely",
+    "source": "https://www.hbku.edu.qa/en/its",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "printing"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/SA/alfaisal-university.toml",
+  "name": "Alfaisal University",
+  "country": "SA",
+  "website": "https://www.alfaisal.edu/",
+  "offers": [
+   {
+    "name": "Counselling and mental health support",
+    "category": "health",
+    "summary": "Free counselling, mental health support, workshops and academic skills help run by the CSDU.",
+    "who": "Alfaisal University students",
+    "how": "Register with the CSDU, ideally soon after admission.",
+    "limits": "Services are provided based on documented need, decided by the CSDU office.",
+    "source": "https://admissions.alfaisal.edu/en/counseling-and-skills-development-unit-csdu",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "CareerExplorer assessment",
+    "category": "career",
+    "summary": "Online career assessment (about 30 minutes) giving a report on strengths, personal style and suitable majors.",
+    "who": "Alfaisal students",
+    "how": "Ask the Counseling Unit for the CareerExplorer assessment.",
+    "source": "https://admissions.alfaisal.edu/en/counseling-and-skills-development-unit-csdu",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "job-hunting"
+    ]
+   },
+   {
+    "name": "Sexual and reproductive health services",
+    "category": "health",
+    "summary": "Sexual and reproductive health information, education, online workshops and an anonymous Q&A with professionals.",
+    "who": "Alfaisal University students",
+    "how": "Use the services listed on the Health Counseling & Support page.",
+    "source": "https://auwho.alfaisal.edu/health-counseling-support",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/SA/dar-al-hekma-university.toml",
+  "name": "Dar Al-Hekma University",
+  "country": "SA",
+  "website": "https://www.dah.edu.sa/",
+  "offers": [
+   {
+    "name": "Speech, language and hearing clinic",
+    "category": "health",
+    "summary": "Free assessment and treatment for language, fluency, articulation and voice problems, provided by speech-language pathology assistants.",
+    "who": "Dar Al-Hekma students",
+    "how": "Contact the Speech, Language and Hearing Clinic at Room 171, Ext. 302.",
+    "source": "https://www.dah.edu.sa/en/student-life/Pages/Academic-Support-and-Wellness.aspx",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "writing-languages-humanities",
+     "health"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/SE/jonkoping-university.toml",
   "name": "Jönköping University",
   "country": "SE",
@@ -18830,6 +20023,129 @@
     "how": "Contact the pastoral care counselling team via the SP counselling page.",
     "limits": "Confidentiality has exceptions for threats to life or court orders.",
     "source": "https://www.sp.edu.sg/student-services/pastoral-care/counselling",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/TR/beykent-university.toml",
+  "name": "Beykent University",
+  "country": "TR",
+  "website": "http://www.beykent.edu.tr/",
+  "offers": [
+   {
+    "name": "Microsoft Azure",
+    "category": "cloud",
+    "summary": "Microsoft's Azure cloud platform, opened free to students and academics, which also lets them download Microsoft licensed software for free.",
+    "who": "Students and academics",
+    "how": "Open the Microsoft Azure page on the Beykent e-services site.",
+    "source": "https://www.beykent.edu.tr/e-hizmetler/microsoft-azure",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "computing",
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/TR/istanbul-arel-university.toml",
+  "name": "Istanbul Arel University",
+  "country": "TR",
+  "website": "http://www.arel.edu.tr/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Office 365 desktop applications that students can install on their own computers for free.",
+    "who": "Students in formal education",
+    "how": "Download the Office 365 desktop apps and activate them with your student email address and password.",
+    "limits": "Requires a student email address.",
+    "source": "https://arel.edu.tr/en/installation-and-use-of-ms-office-365/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Microsoft programs via Azure for Education",
+    "category": "software",
+    "summary": "Free Microsoft developer tools and software downloads through the Azure for Education portal.",
+    "who": "Students",
+    "how": "Log in to the Azure Microsoft For Education portal with your student mail account, accept the agreement and download.",
+    "limits": "Requires accepting the agreement and policy approvals.",
+    "source": "https://arel.edu.tr/en/azure-microsoft-for-education/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "computing",
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/TR/istanbul-medipol-university.toml",
+  "name": "Istanbul Medipol University",
+  "country": "TR",
+  "website": "http://www.medipol.edu.tr/",
+  "offers": [
+   {
+    "name": "Psychological counselling",
+    "category": "health",
+    "summary": "Free individual and group counselling and guidance for students, booked by appointment.",
+    "who": "All students",
+    "how": "Apply with the application form, using your school email",
+    "limits": "Each student gets a set number of sessions",
+    "source": "https://www.medipol.edu.tr/en/psychological-counseling-and-guidance-unit",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/TR/university-of-health-sciences-istanbul.toml",
+  "name": "University of Health Sciences, Istanbul",
+  "country": "TR",
+  "website": "https://www.sbu.edu.tr/",
+  "offers": [
+   {
+    "name": "Psychological counselling (Psikolojik Danışmanlık)",
+    "category": "health",
+    "summary": "Voluntary counselling sessions of about 45 minutes, booked through an online form on the university website.",
+    "who": "All students",
+    "how": "Book through the counselling centre's online application form",
+    "limits": "8 to 10 sessions allowed per academic term",
+    "source": "https://sbu.edu.tr/ogrenci/psikolojik-danisma-merkezi/",
     "checked": "2026-12-31",
     "found_by": "script",
     "link": {
@@ -104612,6 +105928,50 @@
   ]
  },
  {
+  "file": "schools/ZA/north-west-university.toml",
+  "name": "North-West University",
+  "country": "ZA",
+  "website": "http://www.nwu.ac.za/",
+  "offers": [
+   {
+    "name": "Thuso1777 psychological services",
+    "category": "health",
+    "summary": "Free therapy and counselling from registered psychologists to help students cope with stress and finish their studies.",
+    "who": "Students",
+    "how": "Contact the Student Counselling and Development office at the Potchefstroom Campus.",
+    "limits": "Offered at the Potchefstroom Campus.",
+    "source": "https://services.nwu.ac.za/student-counselling-and-development/psychological-services",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "Course and career guidance assessment",
+    "category": "career",
+    "summary": "Psychometric assessment and career counselling to help students choose or change their course or career.",
+    "who": "NWU students",
+    "how": "Contact the Student Counselling and Development office.",
+    "limits": "Assessment services listed for the Potchefstroom Campus.",
+    "source": "https://services.nwu.ac.za/student-counselling-and-development/career-or-study-guidance-and-counselling",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "job-hunting"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/ZA/university-of-cape-town.toml",
   "name": "University of Cape Town",
   "country": "ZA",
@@ -104649,6 +106009,102 @@
     },
     "groups": [
      "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/ZA/university-of-fort-hare.toml",
+  "name": "University of Fort Hare",
+  "country": "ZA",
+  "website": "http://www.ufh.ac.za/",
+  "offers": [
+   {
+    "name": "Student counselling service",
+    "category": "health",
+    "summary": "Confidential counselling for emotional, social, and wellbeing problems, run by the Student Counselling Unit.",
+    "who": "Students",
+    "how": "Contact the Student Counselling Unit (SCU) on your campus.",
+    "limits": "Referrals go to the UFH Psychology Services Centre and community services when needed.",
+    "source": "https://www.ufh.ac.za/student/counselling-wellbeing",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/ZA/university-of-limpopo.toml",
+  "name": "University of Limpopo",
+  "country": "ZA",
+  "website": "http://www.ul.ac.za/",
+  "offers": [
+   {
+    "name": "Counselling and mental health services (CSCD)",
+    "category": "health",
+    "summary": "Free and confidential counselling and mental health services from registered psychologists at the CSCD.",
+    "who": "Students",
+    "how": "Contact the CSCD during its consulting hours.",
+    "limits": "Consulting hours 07h30-16h00, Monday to Friday.",
+    "source": "https://www.ul.ac.za/student-counselling/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/ZA/university-of-the-witwatersrand.toml",
+  "name": "University of the Witwatersrand",
+  "country": "ZA",
+  "website": "http://www.wits.ac.za/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Full Microsoft Office suite (Word, Excel, PowerPoint, OneNote and more), with OneDrive storage, for Wits students.",
+    "who": "Wits students registered for an academic programme",
+    "how": "Download Office from the MyWits Office 365 page using your student email and Active Directory password.",
+    "limits": "Install on up to 5 devices. Available only while you are a registered student.",
+    "source": "https://www.wits.ac.za/mywits/office365/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "ICAS-Wits crisis texting app",
+    "category": "health",
+    "summary": "Free app for live chat crisis counselling and confidential support sessions from your smartphone.",
+    "who": "Wits students",
+    "how": "Search for ICAS On-the-Go in the Google Play Store or Apple App Store, download it and register with the Wits company code.",
+    "limits": "Needs network coverage. Available in South Africa.",
+    "source": "https://www.wits.ac.za/ccdu/contact-us/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
     ]
    }
   ]

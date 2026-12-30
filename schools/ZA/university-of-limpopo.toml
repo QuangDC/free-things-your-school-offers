@@ -1,0 +1,14 @@
+name = "University of Limpopo"
+country = "ZA"
+website = "http://www.ul.ac.za/"
+
+[[offers]]
+name = "Counselling and mental health services (CSCD)"
+category = "health"
+summary = "Free and confidential counselling and mental health services from registered psychologists at the CSCD."
+who = "Students"
+how = "Contact the CSCD during its consulting hours."
+limits = "Consulting hours 07h30-16h00, Monday to Friday."
+source = "https://www.ul.ac.za/student-counselling/"
+checked = 2026-12-31
+found_by = "script"

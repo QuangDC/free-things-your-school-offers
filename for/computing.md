@@ -3,7 +3,7 @@
 
 **Good for:** Writing code, putting a site or app online, practising cloud and databases.
 
-101 offers · 31 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+104 offers · 34 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -127,3 +127,12 @@
 ## New Zealand · 1 school
 
 - **University of Canterbury**: [Microsoft Azure dev tools (CSSE papers)](https://www.canterbury.ac.nz/study/academic-study/engineering/schools-and-departments-engineering-forestry-product-design/computer-science-and-software-engineering-department/additional-resources/resources-for-students/microsoft-azure-dev-tools-for-teaching) 🤖
+
+## Sri Lanka · 1 school
+
+- **University of Colombo**: [Microsoft Azure for Education software downloads](https://cmb.ac.lk/noc/microsoft-for-education/) 🤖
+
+## Türkiye · 2 schools
+
+- **Beykent University**: [Microsoft Azure](https://www.beykent.edu.tr/e-hizmetler/microsoft-azure) 🤖
+- **Istanbul Arel University**: [Microsoft programs via Azure for Education](https://arel.edu.tr/en/azure-microsoft-for-education/) 🤖

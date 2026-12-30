@@ -1,0 +1,25 @@
+name = "North-West University"
+country = "ZA"
+website = "http://www.nwu.ac.za/"
+
+[[offers]]
+name = "Thuso1777 psychological services"
+category = "health"
+summary = "Free therapy and counselling from registered psychologists to help students cope with stress and finish their studies."
+who = "Students"
+how = "Contact the Student Counselling and Development office at the Potchefstroom Campus."
+limits = "Offered at the Potchefstroom Campus."
+source = "https://services.nwu.ac.za/student-counselling-and-development/psychological-services"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Course and career guidance assessment"
+category = "career"
+summary = "Psychometric assessment and career counselling to help students choose or change their course or career."
+who = "NWU students"
+how = "Contact the Student Counselling and Development office."
+limits = "Assessment services listed for the Potchefstroom Campus."
+source = "https://services.nwu.ac.za/student-counselling-and-development/career-or-study-guidance-and-counselling"
+checked = 2026-12-31
+found_by = "script"

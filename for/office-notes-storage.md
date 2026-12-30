@@ -3,7 +3,7 @@
 
 **Good for:** Writing essays, making slides, keeping files safe. Useful in every field.
 
-876 offers · 778 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+886 offers · 786 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -798,9 +798,19 @@
 - **University of Galway**: [Microsoft 365 Copilot](https://www.universityofgalway.ie/copilot/)
 - **University of Limerick**: [Microsoft 365](https://www.ul.ie/itd/student-it-services/software-for-students) 🤖
 
+## Israel · 2 schools
+
+- **Bezalel Academy of Art and Design**: [Microsoft 365](https://www.bezalel.ac.il/en/services/computer-labs-and-print-center/software) 🤖
+- **Tel Aviv University**: [Microsoft 365](https://www.tau.ac.il/students/free-digital-tools) 🤖
+
 ## Japan · 1 school
 
 - **The University of Tokyo**: [UTokyo Microsoft License](https://utelecon.adm.u-tokyo.ac.jp/en/oc/)
+
+## Malaysia · 2 schools
+
+- **University of Reading Malaysia**: [OneDrive for Business](https://www.reading.edu.my/student-life/student-resources/it-services) 🤖
+- **Xiamen University Malaysia**: [Microsoft 365](https://linc.xmu.edu.my/microsoft365/) 🤖
 
 ## Netherlands · 2 schools
 
@@ -820,9 +830,14 @@
 
 - **NLA University College**: [Microsoft 365](https://www.nla.no/en/for-students/it-services-and-tools/networking-and-software) 🤖, [OneDrive cloud storage](https://www.nla.no/en/for-students/it-services-and-tools/networking-and-software) 🤖
 
-## South Africa · 1 school
+## South Africa · 2 schools
 
 - **University of Cape Town**: [Microsoft 365 on up to five devices](https://icts.uct.ac.za/services-hardware-and-software-software-microsoft-software/office-365-students), [Trellix anti-virus](https://www.news.uct.ac.za/publications/campuslife/2026/04/)
+- **University of the Witwatersrand**: [Microsoft 365](https://www.wits.ac.za/mywits/office365/) 🤖
+
+## Sri Lanka · 1 school
+
+- **University of Colombo**: [Microsoft Azure for Education software downloads](https://cmb.ac.lk/noc/microsoft-for-education/) 🤖, [Microsoft 365](https://cmb.ac.lk/noc/microsoft-office/) 🤖
 
 ## Sweden · 3 schools
 
@@ -834,6 +849,11 @@
 
 - **ETH Zurich**: [Microsoft 365 and IT Shop software](https://ethz.ch/en/the-eth-zurich/education/bringyourowndevice.html)
 - **University of Teacher Education in Special Needs (HfH)**: [Microsoft 365](https://www.hfh.ch/studierendenportal/werkzeuge/software) 🤖
+
+## Türkiye · 2 schools
+
+- **Beykent University**: [Microsoft Azure](https://www.beykent.edu.tr/e-hizmetler/microsoft-azure) 🤖
+- **Istanbul Arel University**: [Microsoft 365](https://arel.edu.tr/en/installation-and-use-of-ms-office-365/) 🤖, [Microsoft programs via Azure for Education](https://arel.edu.tr/en/azure-microsoft-for-education/) 🤖
 
 ## Vietnam · 8 schools
 

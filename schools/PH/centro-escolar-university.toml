@@ -1,0 +1,14 @@
+name = "Centro Escolar University"
+country = "PH"
+website = "http://www.ceu.edu.ph/"
+
+[[offers]]
+name = "Cybrary free internet hours"
+category = "library"
+summary = "Free internet use at the library Cybrary for research and academic work."
+who = "Students"
+how = "Log in and out at the Cybrary counter."
+limits = "25 free hours per semester, 10 hours in summer. Only for research and academic use. Extra time costs PHP 0.50 per minute."
+source = "https://www.ceu.edu.ph/static/campus-life/10.html"
+checked = 2026-12-31
+found_by = "script"

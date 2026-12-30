@@ -1,0 +1,13 @@
+name = "Bangladesh University of Professionals"
+country = "BD"
+website = "https://www.bup.edu.bd/"
+
+[[offers]]
+name = "Academic counselling"
+category = "other"
+summary = "Academic counselling support at any point in study, from first year to graduate school."
+who = "All students at BUP"
+how = "Self-refer, or be referred by faculty, the Chairman or the Dean"
+source = "https://www.bup.edu.bd/cpc/academic-counselling"
+checked = 2026-12-31
+found_by = "script"

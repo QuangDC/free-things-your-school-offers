@@ -1,0 +1,13 @@
+name = "Sorbonne University Abu Dhabi"
+country = "AE"
+website = "http://www.sorbonne.ae/"
+
+[[offers]]
+name = "Counselling Services"
+category = "health"
+summary = "Free, confidential personal, social, emotional and academic counselling from licensed counsellors, in person or online."
+who = "All enrolled SUAD students"
+how = "Register through the Success and Wellbeing team page"
+source = "https://www.sorbonne.ae/student-life-and-services/student-success-and-wellbeing"
+checked = 2026-12-31
+found_by = "script"

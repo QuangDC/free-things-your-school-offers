@@ -1,0 +1,22 @@
+name = "University of Nottingham Malaysia"
+country = "MY"
+website = "http://www.nottingham.edu.my/"
+
+[[offers]]
+name = "University Counselling Service"
+category = "health"
+summary = "Confidential counselling for personal and academic issues, registered with the Malaysian Board of Counsellors."
+who = "Registered undergraduate and postgraduate students"
+limits = "Cannot provide counselling required as part of an academic course"
+source = "https://www.nottingham.edu.my/Wellbeing/Counselling/UniversityCounsellingService.aspx"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Mental Health Advisory service"
+category = "health"
+summary = "Free confidential service giving students help with mental health issues through a range of services."
+who = "Registered undergraduate and postgraduate students"
+source = "https://www.nottingham.edu.my/Wellbeing/Induction-for-new-Students/Induction.aspx"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,14 @@
+name = "Albukhary International University"
+country = "MY"
+website = "http://www.aiu.edu.my/"
+
+[[offers]]
+name = "Inter-library loan"
+category = "library"
+summary = "Students can ask the library to borrow hard-copy books that AIU does not have from another local library."
+who = "AIU students and staff (Internal Member Group)"
+how = "Submit the Inter-Library Loan Request Form through the library website."
+limits = "Educational use only; borrowed items follow the lending library's terms."
+source = "https://library.aiu.edu.my/pages?p=interloan"
+checked = 2026-12-31
+found_by = "script"

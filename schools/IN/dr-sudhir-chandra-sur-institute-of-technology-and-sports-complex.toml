@@ -1,0 +1,13 @@
+name = "Dr. Sudhir Chandra Sur Institute of Technology and Sports Complex"
+country = "IN"
+website = "https://www.surtech.edu.in/"
+
+[[offers]]
+name = "College digital library with free internet access"
+category = "library"
+summary = "The college library has a digital library with internet access, free of cost for students and staff."
+who = "Students and staff"
+how = "Use the Digital Library in the College Library"
+source = "https://www.surtech.edu.in/about-the-library.php"
+checked = 2026-12-31
+found_by = "script"

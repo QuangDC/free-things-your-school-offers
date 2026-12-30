@@ -1,0 +1,13 @@
+name = "University of Maiduguri"
+country = "NG"
+website = "http://www.unimaid.edu.ng/"
+
+[[offers]]
+name = "Student counselling"
+category = "health"
+summary = "Confidential counselling on personal, family and academic problems, plus career guidance."
+who = "Students and staff"
+how = "Contact the Counselling and Human Development Centre"
+source = "http://www.unimaid.edu.ng/Counselling_Human_Development_Centre.php"
+checked = 2026-12-31
+found_by = "script"

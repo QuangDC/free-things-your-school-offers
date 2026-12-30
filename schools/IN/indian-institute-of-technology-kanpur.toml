@@ -1,0 +1,13 @@
+name = "Indian Institute of Technology, Kanpur"
+country = "IN"
+website = "https://www.iitk.ac.in/"
+
+[[offers]]
+name = "YourDOST online counselling"
+category = "health"
+summary = "Free 24x7 confidential one-on-one counselling and emotional support with trained professionals, via app or website."
+who = "IITK community, using an IITK email ID"
+how = "Sign up with your IITK email ID at yourdost.com or in the YourDOST app"
+source = "https://iitk.ac.in/cmhw/pages/external-counselling"
+checked = 2026-12-31
+found_by = "script"

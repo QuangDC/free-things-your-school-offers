@@ -1,0 +1,14 @@
+name = "KIET Group of Institutions"
+country = "IN"
+website = "https://kiet.edu/"
+
+[[offers]]
+name = "YourDOST online counselling"
+category = "health"
+summary = "Free anonymous online chat with professional counsellors on academic, career and personal questions, via the YourDOST platform."
+who = "KIET students"
+how = "Go to www.yourdost.com, sign up, verify your email, then click Chat Now."
+limits = "Free when you sign up with your official @kiet.edu email; a personal email must first sign up on the college or hostel network."
+source = "https://www.kiet.edu/student-welfare/counselling-support/"
+checked = 2026-12-31
+found_by = "script"

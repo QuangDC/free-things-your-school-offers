@@ -1,0 +1,13 @@
+name = "Beykent University"
+country = "TR"
+website = "http://www.beykent.edu.tr/"
+
+[[offers]]
+name = "Microsoft Azure"
+category = "cloud"
+summary = "Microsoft's Azure cloud platform, opened free to students and academics, which also lets them download Microsoft licensed software for free."
+who = "Students and academics"
+how = "Open the Microsoft Azure page on the Beykent e-services site."
+source = "https://www.beykent.edu.tr/e-hizmetler/microsoft-azure"
+checked = 2026-12-31
+found_by = "script"

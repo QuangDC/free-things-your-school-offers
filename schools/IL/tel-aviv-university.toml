@@ -1,0 +1,24 @@
+name = "Tel Aviv University"
+country = "IL"
+website = "http://www.tau.ac.il/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Full Microsoft Office software suite, free to download and install on up to 5 devices."
+who = "Active students"
+how = "Account opens automatically; install using the university installation guide"
+limits = "Up to 5 devices. Only while studying; ends after studies. No support. Remove old Office first."
+source = "https://www.tau.ac.il/students/free-digital-tools"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "MATLAB"
+category = "software"
+summary = "MATLAB software, free for anyone with a university email account."
+who = "Students with a university email"
+how = "Follow the licence guide from the computing department"
+source = "https://www.tau.ac.il/students/free-digital-tools"
+checked = 2026-12-31
+found_by = "script"

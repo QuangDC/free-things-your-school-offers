@@ -3,7 +3,7 @@
 
 **Good for:** Buses, trains, shuttles, bikes and safe rides home.
 
-366 offers · 352 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+370 offers · 355 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## United States · 295 schools
 
@@ -366,6 +366,12 @@
 
 - **Technological University of the Shannon**: [Bus, shuttle or transit rides](https://tus.ie/smarter-travel/moylish-coonagh-shuttle-bus/) 🤖
 - **University College Cork**: [Bus, shuttle or transit rides](https://www.ucc.ie/en/build/commuting/) 🤖
+
+## Malaysia · 3 schools
+
+- **Darul Takzim Institute of Technology**: [Student shuttle bus](https://instedt.edu.my/student-life-f-a-q/) 🤖
+- **IMU University**: [Shuttle to IMU campus (accommodation)](https://imu.edu.my/campus-life/accommodation/) 🤖, [Airport pick-up from KLIA](https://imu.edu.my/campus-life/accommodation/) 🤖
+- **University of Cyberjaya**: [University shuttle](https://www.cyberjaya.edu.my/campus-life) 🤖
 
 ## Mexico · 1 school
 

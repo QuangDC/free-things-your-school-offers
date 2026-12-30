@@ -1,0 +1,14 @@
+name = "International University of Business Agriculture and Technology"
+country = "BD"
+website = "http://www.iubat.edu/"
+
+[[offers]]
+name = "Student counselling (free, confidential)"
+category = "health"
+summary = "Free mental health counselling from the university's counselling and guidance centre. Confidential, one session a week, no medication."
+who = "Students, faculty and staff"
+how = "Visit the counselling centre in room 105, Sunday to Thursday, 9.30 AM to 5.00 PM"
+limits = "Weekly 1 session; no medication involved"
+source = "https://iubat.edu/student-counseling/"
+checked = 2026-12-31
+found_by = "script"

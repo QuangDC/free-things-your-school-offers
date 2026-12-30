@@ -1,0 +1,13 @@
+name = "Cyprus University of Technology"
+country = "CY"
+website = "https://www.cut.ac.cy/"
+
+[[offers]]
+name = "Student counselling (Κέντρο Φοιτητικής Ανάπτυξης)"
+category = "health"
+summary = "Support from the Student Development Centre for academic, career and personal worries."
+who = "All undergraduate and postgraduate students"
+how = "Call 25 00 24 11 or visit the centre in the Tassos Papadopoulos building"
+source = "https://www.cut.ac.cy/students/advisory-and-counseling/faq/"
+checked = 2026-12-31
+found_by = "script"

@@ -3,7 +3,7 @@
 
 **Good for:** Wi-Fi, laundry, child care and other things that fit nowhere else.
 
-188 offers · 132 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+189 offers · 133 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## United States · 87 schools
 
@@ -149,6 +149,10 @@
 
 - **Hong Kong Baptist University**: [ESET Internet Security](https://ito.hkbu.edu.hk/services/software-licensing/eset-for-student.html) 🤖
 - **The University of Hong Kong**: [Zoom video conferencing](https://commoncore.hku.hk/teaching/digital-tools/) 🤖
+
+## Israel · 1 school
+
+- **Bezalel Academy of Art and Design**: [Cinema 4D](https://www.bezalel.ac.il/en/services/computer-labs-and-print-center/software) 🤖
 
 ## Netherlands · 1 school
 

@@ -1,0 +1,12 @@
+name = "Madras Institute of Technology"
+country = "IN"
+website = "https://www.mitindia.edu/"
+
+[[offers]]
+name = "Campus health centre treatment"
+category = "health"
+summary = "Health centre with an inpatient ward in the hostel zone. The page says it provides free treatment alongside wellness programmes."
+who = "Students, staff and their families"
+source = "https://www.health-centre.mitindia.edu/health_centre/"
+checked = 2026-12-31
+found_by = "script"

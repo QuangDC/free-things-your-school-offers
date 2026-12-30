@@ -1,0 +1,13 @@
+name = "Lovely Professional University"
+country = "IN"
+website = "http://www.lpu.in/"
+
+[[offers]]
+name = "Arts and culture society training"
+category = "culture"
+summary = "Free training in campus arts societies, such as comedy, publication and TV clubs, with professional instructors."
+who = "Students"
+how = "Visit Block 13, Student Welfare Wing"
+source = "https://www.lpu.in/campus-life/art-and-culture.php"
+checked = 2026-12-31
+found_by = "script"

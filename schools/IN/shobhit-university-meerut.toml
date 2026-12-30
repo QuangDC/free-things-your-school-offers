@@ -1,0 +1,13 @@
+name = "Shobhit University, Meerut"
+country = "IN"
+website = "http://www.shobhituniversity.ac.in/"
+
+[[offers]]
+name = "Value-added courses"
+category = "learning"
+summary = "Free value-added courses taught by industry experts as trainers and mentors."
+who = "Students"
+how = "Enrol through the university's programme offerings."
+source = "https://www.shobhituniversity.ac.in/programmes/sbas/msc.php"
+checked = 2026-12-31
+found_by = "script"

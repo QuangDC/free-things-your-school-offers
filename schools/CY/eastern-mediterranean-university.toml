@@ -1,0 +1,14 @@
+name = "Eastern Mediterranean University"
+country = "CY"
+website = "http://www.emu.edu.tr/"
+
+[[offers]]
+name = "Psychological counselling (EMU-PDRAM)"
+category = "health"
+summary = "Free individual and group psychological counselling and guidance from the university's psychology centre."
+who = "EMU students, academics and staff"
+how = "Fill in the application form or come in person, then book an appointment in advance."
+limits = "Book an appointment in advance; services available during the academic year."
+source = "https://www.emu.edu.tr/en/academics/research/research-centers/psychological-counseling-guidance-research-center-pdram/719"
+checked = 2026-12-31
+found_by = "script"

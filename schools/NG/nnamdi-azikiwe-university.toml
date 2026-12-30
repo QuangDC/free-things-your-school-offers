@@ -1,0 +1,13 @@
+name = "Nnamdi Azikiwe University"
+country = "NG"
+website = "http://www.unizik.edu.ng/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential personal and psychological counselling, with crisis support available without an appointment."
+who = "Registered students"
+limits = "Crisis support needs no appointment"
+source = "https://unizik.edu.ng/student-support"
+checked = 2026-12-31
+found_by = "script"

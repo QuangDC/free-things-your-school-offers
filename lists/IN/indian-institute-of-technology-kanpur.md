@@ -1,0 +1,10 @@
+<!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
+# Indian Institute of Technology, Kanpur
+
+**1 offer** · [School website](https://www.iitk.ac.in/) · [All schools in India](../IN.md) · [Edit this school](../../schools/IN/indian-institute-of-technology-kanpur.toml)
+
+✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
+
+## Health, counselling and gym · 1
+
+- **[YourDOST online counselling](https://iitk.ac.in/cmhw/pages/external-counselling)**: Free 24x7 confidential one-on-one counselling and emotional support with trained professionals, via app or website. Sign up with your IITK email ID at yourdost.com or in the YourDOST app. *For: IITK community, using an IITK email ID.* Checked 2026-12-31 ✅ 🤖

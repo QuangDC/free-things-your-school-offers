@@ -1,0 +1,14 @@
+name = "Sri Lanka Institute of Information Technology (SLIIT)"
+country = "LK"
+website = "http://www.sliit.lk/"
+
+[[offers]]
+name = "Counselling and psychotherapy"
+category = "health"
+summary = "Free counselling and psychotherapy for stress, anxiety, relationships, academic pressure and similar concerns."
+who = "Currently registered students (and staff)"
+how = "Book a session through the online booking link on the health and wellbeing page."
+limits = "Sessions available in Tamil, Sinhala and English."
+source = "https://www.sliit.lk/life-at-sliit/support-services/health-and-wellbeing"
+checked = 2026-12-31
+found_by = "script"

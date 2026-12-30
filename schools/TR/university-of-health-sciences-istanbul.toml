@@ -1,0 +1,14 @@
+name = "University of Health Sciences, Istanbul"
+country = "TR"
+website = "https://www.sbu.edu.tr/"
+
+[[offers]]
+name = "Psychological counselling (Psikolojik Danışmanlık)"
+category = "health"
+summary = "Voluntary counselling sessions of about 45 minutes, booked through an online form on the university website."
+who = "All students"
+how = "Book through the counselling centre's online application form"
+limits = "8 to 10 sessions allowed per academic term"
+source = "https://sbu.edu.tr/ogrenci/psikolojik-danisma-merkezi/"
+checked = 2026-12-31
+found_by = "script"
