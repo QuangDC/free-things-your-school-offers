@@ -1,0 +1,53 @@
+name = "University of Oxford"
+country = "GB"
+website = "https://www.ox.ac.uk"
+
+[[offers]]
+name = "Free entry to Oxford Botanic Garden"
+category = "culture"
+summary = "Students can visit the UK's oldest botanic garden without buying a ticket."
+who = "University of Oxford students (staff too)."
+how = "Show valid University ID at the entrance."
+limits = "Some events are excluded; last entry is before closing time."
+source = "https://www.botanic-garden.ox.ac.uk/visit-garden"
+checked = 2026-12-30
+
+[[offers]]
+name = "Free entry to Harcourt Arboretum"
+category = "culture"
+summary = "Free visits to a 130-acre arboretum with woodland and wildflower meadow outside the city."
+who = "University of Oxford students (staff too)."
+how = "Show valid University ID on arrival."
+limits = "Some events are excluded; the site is about 6 miles from Oxford city centre."
+source = "https://www.botanic-garden.ox.ac.uk/visit-arboretum"
+checked = 2026-12-30
+
+[[offers]]
+name = "Bodleian online library from anywhere"
+category = "library"
+summary = "Off-site access to the Bodleian's databases, reference works, e-books and e-journals."
+who = "University of Oxford students and staff."
+how = "Sign in to SOLO with Oxford Single Sign-On, or connect through the University VPN."
+limits = "For study and research only, not commercial use; ordinary reader-card holders do not get off-site access."
+source = "https://www.bodleian.ox.ac.uk/services/remote-access"
+checked = 2026-12-30
+
+[[offers]]
+name = "Oxford Nightline listening service"
+category = "health"
+summary = "Trained student volunteers offer a confidential chat overnight by phone or instant message."
+who = "Students of the University of Oxford and Oxford Brookes University."
+how = "Phone or message through the Nightline website."
+limits = "Term time only, usually 8pm to 8am; run by an independent student group, not the University itself."
+source = "https://oxfordnightline.org/"
+checked = 2026-12-30
+
+[[offers]]
+name = "Ashmolean ticketed exhibition: Aphrodite"
+category = "culture"
+summary = "Oxford students get into this paid Ashmolean special exhibition without buying a ticket."
+who = "University of Oxford students."
+how = "Book a free student ticket and bring proof of eligibility."
+limits = "This exhibition runs 8 Oct 2026 to 11 Apr 2027; booking is recommended."
+source = "https://www.ashmolean.org/exhibition/aphrodite-the-making-of-a-goddess"
+checked = 2026-12-30

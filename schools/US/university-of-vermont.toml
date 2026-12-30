@@ -1,0 +1,22 @@
+name = "University of Vermont"
+country = "US"
+website = "https://www.uvm.edu"
+
+[[offers]]
+name = "Green Mountain Transit fare-free pass"
+category = "transport"
+summary = "Unlimited rides on the regional bus network."
+who = "Current full-time students, faculty and staff."
+how = "Follow the steps on the university's page."
+source = "https://www.uvm.edu/transportation/green-mountain-transit"
+checked = 2026-12-30
+
+[[offers]]
+name = "Microsoft 365 with 1TB OneDrive"
+category = "storage"
+summary = "Office desktop and mobile apps plus 1TB of cloud storage."
+who = "Active students, faculty and staff."
+how = "Sign in to Microsoft 365 with your UVM NetID."
+limits = "Up to 5 computers, 5 tablets and 5 mobile devices."
+source = "https://www.uvm.edu/it/it-software"
+checked = 2026-12-30

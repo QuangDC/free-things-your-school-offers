@@ -1,0 +1,13 @@
+name = "Coventry University"
+country = "GB"
+website = "https://www.coventry.ac.uk"
+
+[[offers]]
+name = "LinkedIn Learning"
+category = "learning"
+summary = "Over 7,500 video courses in digital, creative and business skills, with completion certificates."
+who = "All Coventry University students."
+how = "Activate your account from the university's LinkedIn Learning page."
+limits = "No limits are stated on the page."
+source = "https://www.coventry.ac.uk/study-at-coventry/student-support/academic-support/linkedin-courses/"
+checked = 2026-12-30

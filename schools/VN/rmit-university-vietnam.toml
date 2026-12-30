@@ -1,0 +1,74 @@
+name = "RMIT University Vietnam"
+local_name = "Đại học RMIT Việt Nam"
+country = "VN"
+website = "https://www.rmit.edu.vn"
+
+[[offers]]
+name = "Microsoft Office 365 apps"
+category = "software"
+summary = "Word, Excel, PowerPoint, OneNote and other Office apps on the student account."
+who = "RMIT Vietnam students."
+how = "Sign in to Microsoft 365 with the RMIT student account."
+limits = "Needs an active RMIT student account."
+source = "https://www.rmit.edu.vn/students/support/it-support"
+checked = 2026-12-30
+
+[[offers]]
+name = "Adobe Express Premium and Creative Cloud"
+category = "software"
+summary = "Adobe Express Premium for everyone, and the full Creative Cloud suite where coursework needs it."
+who = "All RMIT Vietnam students for Express; students whose study or research needs it for Creative Cloud."
+how = "Follow the Adobe links on the IT support page and sign in with your RMIT account."
+limits = "Full Creative Cloud depends on your programme and course requirements."
+source = "https://www.rmit.edu.vn/students/support/it-support"
+checked = 2026-12-30
+
+[[offers]]
+name = "Val AI assistant"
+category = "ai"
+summary = "The university's private generative AI chat tool for study help and writing tasks."
+who = "RMIT Vietnam students."
+how = "Launch Val from its page with your RMIT email and password."
+limits = "Course guides set what AI use is allowed in assignments."
+source = "https://www.rmit.edu.vn/students/support/val"
+checked = 2026-12-30
+
+[[offers]]
+name = "Printing credit"
+category = "printing"
+summary = "Starting credit of 50,000 VND for printing on library machines."
+who = "Every RMIT Vietnam student."
+how = "It is already in your printing account; use the printers at an RMIT library."
+limits = "You pay to top up once the 50,000 VND is used."
+source = "https://www.rmit.edu.vn/students/student-news-and-events/student-news/2026/newbie-101-unlock-library-power"
+checked = 2026-12-30
+
+[[offers]]
+name = "Counselling and Psychological Services"
+category = "health"
+summary = "Confidential talks with a counsellor about personal, mental health or study issues."
+who = "RMIT Vietnam students."
+how = "Book a session through the Wellbeing team."
+limits = "No session cap is stated on the page."
+source = "https://www.rmit.edu.vn/about-us/rmit-parents-and-family/family-connect/resources"
+checked = 2026-12-30
+
+[[offers]]
+name = "Airport pick-up for new international students"
+category = "transport"
+summary = "One ride from the airport on first arrival, at any hour."
+who = "New international students arriving in Vietnam for the first time."
+how = "Send the pick-up form at least 5 business days before arrival and answer the supplier's email."
+limits = "One time only; cancelled if you do not reply to the supplier within 48 hours."
+source = "https://www.rmit.edu.vn/students/my-studies/international-students"
+checked = 2026-12-30
+
+[[offers]]
+name = "Fitness classes and sports courts"
+category = "health"
+summary = "Recreation service with fitness classes, sports courts and towel rental."
+who = "RMIT Vietnam students."
+how = "Use the campus REC service; details are on the sports and fitness page."
+limits = "The guide is undated and facilities may differ between campuses."
+source = "https://www.rmit.edu.vn/students/student-news-and-events/student-news/newbie-101-the-essential-guide-hub"
+checked = 2026-12-30

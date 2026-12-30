@@ -1,0 +1,33 @@
+name = "University of Leeds"
+country = "GB"
+website = "https://www.leeds.ac.uk"
+
+[[offers]]
+name = "BFI Player and Kanopy film streaming"
+category = "culture"
+summary = "A university email opens film streaming platforms such as BFI Player and Kanopy."
+who = "University of Leeds students."
+how = "Sign in to the platforms with your University email."
+limits = "Announced in January 2026; the page does not state any viewing limits."
+source = "https://library.leeds.ac.uk/news/article/1000/library/328/fresh-start-2026-at-your-libraries"
+checked = 2026-12-30
+
+[[offers]]
+name = "Library Makerspace and Library of Things"
+category = "hardware"
+summary = "Use 3D printers, laser cutters and sewing machines, or borrow podcast mics, gimbals and 360 cameras."
+who = "All University of Leeds students, whatever the course."
+how = "Book an induction session at the Makerspace, Level 9, Edward Boyle Library."
+limits = "Induction is required first; the page does not say whether materials cost extra."
+source = "https://library.leeds.ac.uk/news/article/1000/library/328/fresh-start-2026-at-your-libraries"
+checked = 2026-12-30
+
+[[offers]]
+name = "Financial Times online"
+category = "news"
+summary = "Read many Financial Times articles online through the Library's access."
+who = "People with a University of Leeds email address."
+how = "Register for a free account with your University email via the Library's Financial Times page."
+limits = "The page says many articles, not all of them."
+source = "https://library.leeds.ac.uk/directory_record/1242/financial-times"
+checked = 2026-12-30

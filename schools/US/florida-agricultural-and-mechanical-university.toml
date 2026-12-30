@@ -1,0 +1,23 @@
+name = "Florida Agricultural and Mechanical University"
+country = "US"
+website = "https://www.famu.edu"
+
+[[offers]]
+name = "PrepSTEP exam practice"
+category = "learning"
+summary = "Full-length GRE, GMAT, LSAT and MCAT practice tests, tutorials and career resources online."
+who = "All FAMU students"
+how = "Open PrepSTEP through FAMU Libraries at any time."
+limits = "Up to two full practice tests per major entrance exam."
+source = "https://news.famu.edu/2025/famu-libraries-launches-free-online-tool-to-boost-academic-success-and-grad-school-prep.php"
+checked = 2026-12-30
+
+[[offers]]
+name = "Microsoft Office"
+category = "software"
+summary = "Install the Microsoft Office apps on your own devices."
+who = "Current FAMU students and employees"
+how = "Sign in to Office 365 with your iRattler username and password."
+limits = "Up to five devices, only while you are a student or employee."
+source = "https://www.famu.edu/administration/campus-services/information-technology-services/about-its/helpdesk/famu-email-office-365.php"
+checked = 2026-12-30

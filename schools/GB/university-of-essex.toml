@@ -1,0 +1,23 @@
+name = "University of Essex"
+country = "GB"
+website = "https://www.essex.ac.uk"
+
+[[offers]]
+name = "Languages for All"
+category = "learning"
+summary = "Take a language module alongside your degree at no additional cost."
+who = "Essex students who meet the scheme's eligibility rules."
+how = "Apply online when applications open; the next round opens in September 2027."
+limits = "Limited places, first come first served; October 2026 entry is closed. Learning is through an online platform, and the choice is French, Spanish or German only."
+source = "https://www.essex.ac.uk/life/for-all/languages-for-all"
+checked = 2026-12-30
+
+[[offers]]
+name = "Yearly print credit with termly top-ups"
+category = "printing"
+summary = "£10 of print credit each year, plus automatic top-ups at the start of every term."
+who = "All students; postgraduates get a larger termly top-up."
+how = "Credit appears automatically; print from any campus printer with your student card."
+limits = "Top-ups are £2.50 (undergraduate) or £7.50 (postgraduate) a term; you cannot add your own money."
+source = "https://www.essex.ac.uk/student/it-services/printing"
+checked = 2026-12-30

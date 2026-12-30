@@ -1,0 +1,13 @@
+name = "University of Aberdeen"
+country = "GB"
+website = "https://www.abdn.ac.uk"
+
+[[offers]]
+name = "Laptop and noise-cancelling headphone lockers"
+category = "hardware"
+summary = "Self-service lockers lend Windows laptops, and noise-cancelling headphones at two libraries."
+who = "Students and staff."
+how = "Scan your student ID card at a LapSafe locker on campus."
+limits = "Laptop loans last up to 24 hours, come without a charger and cannot be renewed."
+source = "https://www.abdn.ac.uk/it/student/lapsafe/"
+checked = 2026-12-30

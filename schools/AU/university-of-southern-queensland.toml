@@ -1,0 +1,23 @@
+name = "University of Southern Queensland"
+country = "AU"
+website = "https://www.unisq.edu.au"
+
+[[offers]]
+name = "Research software: NVivo and EndNote"
+category = "software"
+summary = "Download NVivo for data analysis and EndNote for managing references."
+who = "Currently enrolled students"
+how = "Use the download links on the free software page."
+limits = "NVivo is for non-commercial use and must be removed when you leave."
+source = "https://www.unisq.edu.au/current-students/services-and-support/ict-support/access-free-software"
+checked = 2026-12-30
+
+[[offers]]
+name = "Sophos Home security software"
+category = "software"
+summary = "Protect your own devices from malware with Sophos Home."
+who = "Students and staff"
+how = "Redeem a licence by following the linked Ask UniSQ article."
+limits = "Up to three personal devices, with no support from the university's IT team."
+source = "https://www.unisq.edu.au/current-students/services-and-support/ict-support/access-free-software"
+checked = 2026-12-30

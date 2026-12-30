@@ -1,0 +1,53 @@
+name = "University of California, Berkeley"
+country = "US"
+website = "https://www.berkeley.edu"
+
+[[offers]]
+name = "Graphic Arts Loan Collection (borrow framed art)"
+category = "culture"
+summary = "The library lends framed original prints, such as lithographs and etchings, to hang in your room."
+who = "UC Berkeley students."
+how = "Reserve prints through the library's Graphic Arts Loan Collection when reservations open in August or January."
+limits = "Up to two prints per academic year, and they must be returned."
+source = "https://life.berkeley.edu/borrowing-at-berkeley/"
+checked = 2026-12-30
+
+[[offers]]
+name = "Student Technology Equity Program (STEP)"
+category = "hardware"
+summary = "Long-term free loans of laptops, headphones, i-clickers and similar study hardware."
+who = "Undergraduate, graduate and professional students with financial need."
+how = "Apply on the STEP website during the window for the term you need."
+limits = "Need-based, with fixed application windows; funded by a campus fee."
+source = "https://life.berkeley.edu/borrowing-at-berkeley/"
+checked = 2026-12-30
+
+[[offers]]
+name = "Open Computing Facility free printing"
+category = "printing"
+summary = "A student-run computer lab with free computers, scanners and printing in the student union."
+who = "All UC Berkeley students."
+how = "Go to 171 MLK Student Union during opening hours, Monday to Saturday."
+limits = "Printing is capped at 200 pages per semester."
+source = "https://life.berkeley.edu/borrowing-at-berkeley/"
+checked = 2026-12-30
+
+[[offers]]
+name = "Jacobs Institute tool lending"
+category = "hardware"
+summary = "Borrow hand tools and prototyping parts such as pliers, wrenches and Arduino boards."
+who = "UC Berkeley affiliates, including all undergraduates."
+how = "Check tools out from the Jacobs Institute for Design Innovation."
+limits = "Loans last two weeks and items must be returned."
+source = "https://life.berkeley.edu/borrowing-at-berkeley/"
+checked = 2026-12-30
+
+[[offers]]
+name = "Basic Needs Center Food Pantry"
+category = "food"
+summary = "A campus pantry where students pick out groceries at no charge."
+who = "UC Berkeley students."
+how = "Fill in the one-time new student profile form, then check in with your Cal ID at the pantry."
+limits = "One visit per week; closed during winter break."
+source = "https://basicneeds.berkeley.edu/pantry"
+checked = 2026-12-30

@@ -1,0 +1,43 @@
+name = "University of Wisconsin-Milwaukee"
+country = "US"
+website = "https://uwm.edu"
+
+[[offers]]
+name = "UWM Free Store"
+category = "other"
+summary = "Gently used home essentials for setting up a flat or room."
+who = "University of Wisconsin-Milwaukee students."
+how = "Visit the store inside the Off-Campus Resource Center."
+limits = "Items are second-hand; no item limit is stated."
+source = "https://uwm.edu/deanofstudents/student-resources/resources/"
+checked = 2026-12-30
+
+[[offers]]
+name = "Law for Learners legal help"
+category = "other"
+summary = "Connects students with legal advice, referrals or, in some cases, full representation."
+who = "University of Wisconsin-Milwaukee students."
+how = "Contact Law for Learners through the Dean of Students resources page."
+limits = "How much help you get depends on the type of legal matter."
+source = "https://uwm.edu/deanofstudents/student-resources/resources/"
+checked = 2026-12-30
+
+[[offers]]
+name = "Career Closet and headshots"
+category = "career"
+summary = "Interview clothing and free professional headshots."
+who = "University of Wisconsin-Milwaukee students."
+how = "Contact the Career Closet, listed on the Dean of Students resources page."
+limits = "The page describes the clothing as for use during job interviews."
+source = "https://uwm.edu/deanofstudents/student-resources/resources/"
+checked = 2026-12-30
+
+[[offers]]
+name = "Student software for personal devices"
+category = "software"
+summary = "Software such as think-cell and MATLAB to install on your own computer."
+who = "University of Wisconsin-Milwaukee students."
+how = "Follow each title's instructions on the student software page."
+limits = "Most titles are free but not all, and some need a separate vendor account."
+source = "https://uwm.edu/information-technology/software/student/"
+checked = 2026-12-30

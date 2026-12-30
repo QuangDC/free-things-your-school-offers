@@ -1,0 +1,53 @@
+name = "Miami Dade College"
+country = "US"
+website = "https://www.mdc.edu"
+
+[[offers]]
+name = "Single Stop financial and tax help"
+category = "other"
+summary = "One office for benefits screening, financial coaching, counseling, tax preparation and the food pantry."
+who = "Students and their immediate family members."
+how = "Contact the Single Stop coordinator at your campus."
+limits = "Services depend on your campus coordinator."
+source = "https://mdc.edu/singlestop/"
+checked = 2026-12-30
+
+[[offers]]
+name = "Confidential counseling sessions"
+category = "health"
+summary = "Hour-long sessions with licensed counselors, on campus or online through Mantra Health."
+who = "Miami Dade College students."
+how = "Ask through the Single Stop program at your campus."
+limits = "Up to 10 sessions."
+source = "https://libraryguides.mdc.edu/student-success-toolkit"
+checked = 2026-12-30
+
+[[offers]]
+name = "Student Food Pantry"
+category = "food"
+summary = "Non-perishable food for students going through money trouble."
+who = "Students enrolled in the current semester."
+how = "Show your college ID card at the pantry; bring your own bag if you can."
+limits = "Supplies are limited and first come, first served."
+source = "https://mdc.edu/pantry/"
+checked = 2026-12-30
+
+[[offers]]
+name = "Single Stop support services"
+category = "other"
+summary = "One office for benefits screening, financial coaching, counseling and other practical help."
+who = "MDC students and their immediate family members."
+how = "Contact the Single Stop coordinator at your campus."
+limits = "Legal help is by referral to outside nonprofits, which may be free or low-cost."
+source = "https://www.mdc.edu/singlestop/"
+checked = 2026-12-30
+
+[[offers]]
+name = "Free tax preparation"
+category = "other"
+summary = "An IRS-certified preparer completes your tax return with you."
+who = "MDC students and immediate family, through Single Stop."
+how = "Contact your campus Single Stop coordinator and bring ID, Social Security card and income forms."
+limits = "Original documents are required, not copies; check the college's page for dates and income rules."
+source = "https://www.mdc.edu/singlestop/services/tax-preparation/"
+checked = 2026-12-30

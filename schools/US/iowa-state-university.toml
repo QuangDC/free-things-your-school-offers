@@ -1,0 +1,23 @@
+name = "Iowa State University"
+country = "US"
+website = "https://www.iastate.edu"
+
+[[offers]]
+name = "Student Legal Services"
+category = "other"
+summary = "Confidential legal advice and support from a campus law office."
+who = "Iowa State University students."
+how = "Contact the Student Legal Services office through its website."
+limits = "Funded by Student Government; not available where there is a conflict of interest with the university."
+source = "https://studentlegal.dso.iastate.edu/"
+checked = 2026-12-30
+
+[[offers]]
+name = "CyRide bus access"
+category = "transport"
+summary = "Unlimited travel on the Ames city bus system."
+who = "Students who are charged the activity and services fee."
+how = "Follow the steps on the university's page."
+limits = "Paid through a compulsory student fee; fully online students are not charged it."
+source = "https://www.registrar.iastate.edu/mandatory-fees"
+checked = 2026-12-30

@@ -1,0 +1,23 @@
+name = "University of Nebraska-Lincoln"
+country = "US"
+website = "https://www.unl.edu"
+
+[[offers]]
+name = "Student Legal Services"
+category = "other"
+summary = "Legal advice and representation from practising attorneys."
+who = "University of Nebraska-Lincoln students only."
+how = "Contact Student Legal Services, run by the ASUN student government."
+limits = "Funded by student fees."
+source = "https://gsa.unl.edu/services-resources/"
+checked = 2026-12-30
+
+[[offers]]
+name = "Adobe Creative Cloud"
+category = "software"
+summary = "Adobe Creative Cloud apps without a personal subscription."
+who = "University of Nebraska-Lincoln students."
+how = "Sign in to Adobe with your student account."
+limits = "Paid from the student technology fee. Since February 16, 2026, Creative Cloud is by request (coursework, research or creative projects) via its.nebraska.edu/adobe; all UNL students get Adobe Express."
+source = "https://gsa.unl.edu/services-resources/"
+checked = 2026-12-30

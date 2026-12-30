@@ -1,0 +1,33 @@
+name = "Oregon State University"
+country = "US"
+website = "https://oregonstate.edu"
+
+[[offers]]
+name = "Student Legal Services and notary"
+category = "other"
+summary = "Confidential legal advice, limited representation and document notarization by a campus law office."
+who = "Eligible Oregon State students at the Corvallis campus."
+how = "Set up an appointment with one of the licensed attorneys."
+limits = "Representation is limited in scope and eligibility rules apply."
+source = "https://studentlegalservices.oregonstate.edu/"
+checked = 2026-12-30
+
+[[offers]]
+name = "LinkedIn Learning"
+category = "learning"
+summary = "Video tutorials on software, business and other skills."
+who = "All currently enrolled students and active employees."
+how = "Sign in through the university technology page."
+limits = "Only while enrolled."
+source = "https://technology.oregonstate.edu/software/linkedin-learning"
+checked = 2026-12-30
+
+[[offers]]
+name = "New York Times digital access"
+category = "news"
+summary = "Read NYTimes.com and use its mobile apps through a shared library subscription."
+who = "Oregon State students and staff."
+how = "Create an account at accessnyt.com with your campus email."
+limits = "An existing paid subscription must be cancelled first. Account must be renewed annually; Crosswords apps are excluded; 1923-1980 archive limited to 5 PDFs a day."
+source = "https://guides.library.oregonstate.edu/nyt"
+checked = 2026-12-30

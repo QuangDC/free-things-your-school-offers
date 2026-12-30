@@ -1,0 +1,14 @@
+name = "Ho Chi Minh City University of Economics and Finance"
+local_name = "Trường Đại học Kinh tế - Tài chính TP. HCM (UEF)"
+country = "VN"
+website = "https://www.uef.edu.vn"
+
+[[offers]]
+name = "Counselling and legal advice"
+category = "health"
+summary = "Psychological counselling and legal advice from the university's own centre."
+who = "UEF students."
+how = "Request a session in the Student Portal under psychological and legal advice."
+limits = "Registration goes through the Student Portal; no session cap is stated."
+source = "https://www.uef.edu.vn/tttvtl_htpl/quy-trinh-dang-ky-tham-van/dang-ky-16144"
+checked = 2026-12-30

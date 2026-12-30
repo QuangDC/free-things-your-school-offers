@@ -1,0 +1,33 @@
+name = "Victoria University"
+country = "AU"
+website = "https://www.vu.edu.au"
+
+[[offers]]
+name = "Read&Write and OrbitNote"
+category = "software"
+summary = "Reading and writing support tools for people who learn in different ways."
+who = "Victoria University students"
+how = "Sign in with your student email account."
+limits = "Needs an active student email account."
+source = "https://www.vu.edu.au/about-vu/facilities-services-retail/services-retail/it-services/download-apps-software"
+checked = 2026-12-30
+
+[[offers]]
+name = "Learning Hub and English Conversation Club"
+category = "learning"
+summary = "Study skills help, drop-in sessions and a casual English conversation club."
+who = "All Victoria University students"
+how = "Drop in with your study materials; check the Student Hub for club times."
+limits = "Times vary by campus."
+source = "https://www.vu.edu.au/student-experience/advice-support/learning-hub"
+checked = 2026-12-30
+
+[[offers]]
+name = "MATLAB and Simulink"
+category = "software"
+summary = "The campus-wide licence covers MATLAB, Simulink and add-on toolboxes, with a browser version too."
+who = "Enrolled students"
+how = "Create a MathWorks account through the university's MATLAB portal."
+limits = "Only while you are enrolled."
+source = "https://www.vu.edu.au/about-vu/facilities-services-retail/services-retail/it-services/download-apps-software"
+checked = 2026-12-30

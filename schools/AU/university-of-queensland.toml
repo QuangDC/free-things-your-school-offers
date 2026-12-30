@@ -1,0 +1,43 @@
+name = "University of Queensland"
+country = "AU"
+website = "https://www.uq.edu.au"
+
+[[offers]]
+name = "St Lucia to Gatton intercampus bus"
+category = "transport"
+summary = "A bus between the Brisbane and Gatton campuses, with stops along the way."
+who = "UQ students and staff."
+how = "Book online at least a day ahead and show the booking confirmation."
+limits = "Weekdays only, not on state public holidays or during the end-of-year shutdown."
+source = "https://campuses.uq.edu.au/information-and-services/parking-transport/campus-bus/intercampus"
+checked = 2026-12-30
+
+[[offers]]
+name = "St Lucia after-hours safety bus"
+category = "transport"
+summary = "Evening buses around St Lucia campus and nearby streets so you need not walk alone."
+who = "Anyone on campus."
+how = "Wait at a safety bus stop and track the bus live in the UQ SafeZone app."
+limits = "Weekday evenings; Monday to Thursday routes run in semester only, and none run on public holidays."
+source = "https://about.uq.edu.au/safety-and-security/keeping-safe-campus/st-lucia-after-hours-safety-bus"
+checked = 2026-12-30
+
+[[offers]]
+name = "LinkedIn Learning"
+category = "learning"
+summary = "Video courses on software and other skills."
+who = "UQ students and staff."
+how = "Open the LinkedIn Learning link on the UQ Library page."
+limits = "For UQ students and staff only."
+source = "https://web.library.uq.edu.au/study-and-learning-support/resources-and-support-teaching/use-our-online-learning-modules"
+checked = 2026-12-30
+
+[[offers]]
+name = "Library laptop loans for up to 28 days"
+category = "hardware"
+summary = "Borrow a laptop for a day from a locker, or for four weeks from a library desk."
+who = "24-hour loans for UQ students; 28-day loans for undergraduate and coursework postgraduate students."
+how = "Use your UQ ID card at a locker for one day, or ask at the Dorothy Hill or JK Murray library for 28 days."
+limits = "Limited stock, normally no renewals, and library borrowing rules apply."
+source = "https://web.library.uq.edu.au/library-and-student-it-help/using-library-devices/laptop-loans"
+checked = 2026-12-30

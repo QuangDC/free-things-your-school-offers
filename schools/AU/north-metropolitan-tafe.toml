@@ -1,0 +1,13 @@
+name = "North Metropolitan TAFE"
+country = "AU"
+website = "https://www.northmetrotafe.wa.edu.au"
+
+[[offers]]
+name = "Microsoft 365 with 500GB OneDrive"
+category = "storage"
+summary = "Word, Excel, PowerPoint and 500GB of cloud storage come with your student account."
+who = "North Metropolitan TAFE students"
+how = "Activate your Microsoft 365 student account using the page's steps."
+limits = "Five devices; deleted 85 days after finishing, or closed at once if you withdraw. The page mentions no fee."
+source = "https://www.northmetrotafe.wa.edu.au/activating-your-microsoft-365-account"
+checked = 2026-12-30

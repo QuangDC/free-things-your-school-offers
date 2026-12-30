@@ -1,0 +1,43 @@
+name = "Kent State University"
+country = "US"
+website = "https://www.kent.edu"
+
+[[offers]]
+name = "Adobe Express premium"
+category = "software"
+summary = "Adobe Express design suite with premium templates, fonts and stock images."
+who = "All Kent State students."
+how = "Request the free licence at software.kent.edu."
+limits = "Covers Adobe Express, not the full Creative Cloud apps."
+source = "https://www.kent.edu/it/adobe-creative-campus"
+checked = 2026-12-30
+
+[[offers]]
+name = "Student Multimedia Studio and 3D printing"
+category = "printing"
+summary = "Library studio for audio, video and 3D modelling work, with free 3D printing."
+who = "Currently enrolled Kent State students."
+how = "Visit the studio in the Kent Campus library and follow its 3D printing guide."
+limits = "Follow the studio's own 3D printing guide for the print rules."
+source = "https://www.library.kent.edu/about/departments/student-multimedia-studio/facilities-0"
+checked = 2026-12-30
+
+[[offers]]
+name = "PARTA bus rides"
+category = "transport"
+summary = "Free local bus travel on and off campus, including to shops and supermarkets."
+who = "Kent State students with a FlashCard."
+how = "Show your FlashCard when boarding."
+limits = "The services to Akron and Cleveland are paid."
+source = "https://www.kent.edu/fosterstudents/other-resources"
+checked = 2026-12-30
+
+[[offers]]
+name = "Instructional Resource Center equipment loans"
+category = "hardware"
+summary = "Equipment you can borrow at no charge from the education college's resource center."
+who = "Students of the College of Education, Health and Human Services."
+how = "Fill in the patron form at the center's front desk, then sign equipment out."
+limits = "For students of the College of Education and Human Services; mostly one-week loans with daily late fines."
+source = "https://www.kent.edu/ehs/centers/irc/student"
+checked = 2026-12-30

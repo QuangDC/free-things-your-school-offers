@@ -1,0 +1,33 @@
+name = "Boise State University"
+country = "US"
+website = "https://www.boisestate.edu"
+
+[[offers]]
+name = "Boise city buses"
+category = "transport"
+summary = "Ride the city bus network without paying a fare."
+who = "Boise State students."
+how = "See the campus transportation page for routes and how to ride."
+limits = "Covers Boise city buses."
+source = "https://www.boisestate.edu/student-life/basics/transportation/"
+checked = 2026-12-30
+
+[[offers]]
+name = "Atkins Law Career Closet"
+category = "career"
+summary = "Suits, shirts, dresses and accessories for career events, chosen during a personal appointment."
+who = "Students of any major and recent graduates in need."
+how = "Book an appointment online and visit the Micron Business and Economics Building, room 1120."
+limits = "Up to four items per semester, only one of them a suit jacket or blazer. Clothes are for career events only, not rush or social events."
+source = "https://www.boisestate.edu/cobe-careers/career-closet/"
+checked = 2026-12-30
+
+[[offers]]
+name = "New York Times online subscription"
+category = "news"
+summary = "All Access subscription, including Games, Cooking, The Athletic and Wirecutter."
+who = "All students, faculty and staff."
+how = "Create a student account using the library's Getting Started Guide."
+limits = "Student access lasts until December of your graduation year."
+source = "https://guides.boisestate.edu/new-york-times"
+checked = 2026-12-30

@@ -1,0 +1,13 @@
+name = "University of Alabama at Birmingham"
+country = "US"
+website = "https://www.uab.edu"
+
+[[offers]]
+name = "Drop-in mental health workshops"
+category = "health"
+summary = "Weekly skills workshops on stress, relationships, difficult emotions and mindfulness."
+who = "All UAB students"
+how = "Just drop in; no registration is needed."
+limits = "Group workshops, not one-to-one counselling."
+source = "https://www.uab.edu/studentaffairs/news/student-experience/uab-student-counseling-services-programs-tools-and-support-options"
+checked = 2026-12-30

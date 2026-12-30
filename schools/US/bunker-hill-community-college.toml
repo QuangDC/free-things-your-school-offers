@@ -1,0 +1,23 @@
+name = "Bunker Hill Community College"
+country = "US"
+website = "https://www.bhcc.edu"
+
+[[offers]]
+name = "Museum of Fine Arts Boston admission"
+category = "culture"
+summary = "Free entry to the Museum of Fine Arts, Boston, through the Pozen Community College Access program."
+who = "Students, faculty and staff with a valid college ID."
+how = "Show your college ID at the museum."
+limits = "Other museum passes on the page have their own rules, such as one-day library loans."
+source = "https://bhcc.edu/artgallery/museumpasses/"
+checked = 2026-12-30
+
+[[offers]]
+name = "DISH Food Pantry with pickup lockers"
+category = "food"
+summary = "Order groceries, frozen protein, produce and baby items, then collect them from staff or refrigerated lockers."
+who = "Current students, faculty and staff."
+how = "Register, order in the Smart Choice system and choose a pickup time at Charlestown or Chelsea."
+limits = "One order a month within 35 points; points do not roll over and popular items may be capped."
+source = "https://www.bhcc.edu/dishfoodpantry/usingthedish/"
+checked = 2026-12-30

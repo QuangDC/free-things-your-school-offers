@@ -1,0 +1,43 @@
+name = "Western Michigan University"
+country = "US"
+website = "https://wmich.edu"
+
+[[offers]]
+name = "BroncoBikes bicycle rental"
+category = "transport"
+summary = "Borrow a campus bicycle for the semester, with a helmet and safety briefing."
+who = "Students registered for the spring semester."
+how = "Enter the online drawing with your university login."
+limits = "Random drawing, entries close February 12, 2027; two rentals at most during your whole time at WMU."
+source = "https://wmich.edu/sustainability/office/projects-programs/bike-stable"
+checked = 2026-12-30
+
+[[offers]]
+name = "Bike Shop repairs"
+category = "transport"
+summary = "Student mechanics repair your bicycle without charging for labour."
+who = "Current students, faculty and staff."
+how = "Book an appointment online."
+limits = "You pay for any new parts; in spring 2027 slots are on Tuesdays and Fridays."
+source = "https://wmich.edu/sustainability/office/projects-programs/bike-stable"
+checked = 2026-12-30
+
+[[offers]]
+name = "Western Outfitters professional clothing"
+category = "career"
+summary = "Free professional clothes for interviews, internships and career events."
+who = "All currently enrolled students, whatever their major or finances."
+how = "Bring your student ID and proof of the career event."
+limits = "Two items per academic year, plus up to two more by donating or returning clothing."
+source = "https://wmich.edu/education/western-outfitters"
+checked = 2026-12-30
+
+[[offers]]
+name = "Kalamazoo Metro bus rides"
+category = "transport"
+summary = "Free rides on the public bus system in Kalamazoo."
+who = "Students with a Bronco ID."
+how = "Use your Bronco student ID when boarding."
+limits = "Requires a student ID; no trip limit is stated."
+source = "https://wmich.edu/admissions/outofstate"
+checked = 2026-12-30

@@ -1,0 +1,34 @@
+name = "Technical University of Munich"
+local_name = "Technische Universität München"
+country = "DE"
+website = "https://www.tum.de"
+
+[[offers]]
+name = "Online German courses from the Virtual University of Bavaria"
+category = "learning"
+summary = "TUM students can take online German-as-a-foreign-language courses from the vhb without paying."
+who = "TUM students."
+how = "Register at the vhb with your TUM ID."
+limits = "The Language Center recommends them mainly if you do not need ECTS credits."
+source = "https://www.sprachenzentrum.tum.de/en/sz/languages/german/"
+checked = 2026-12-30
+
+[[offers]]
+name = "Student legal advisory service"
+category = "other"
+summary = "The Munich student services body gives confidential legal advice to students."
+who = "Students of universities served by Studierendenwerk München Oberbayern, which include TUM."
+how = "Call the advisory line during the hours on its page."
+limits = "Phone only, at set weekly hours."
+source = "https://www.studierendenwerk-muenchen-oberbayern.de/en/advice-and-counselling/legal-advisory-service/"
+checked = 2026-12-30
+
+[[offers]]
+name = "LRZ Cloud Storage"
+category = "storage"
+summary = "The Leibniz computing centre gives each student a personal online file space at a basic level."
+who = "Students and staff of TUM, LMU and the Bavarian Academy of Sciences."
+how = "Use your registered LRZ or TUM login."
+limits = "A personal quota applies; the current size is on the LRZ quota page."
+source = "https://doku.lrz.de/cloud-storage-kurzbeschreibung-11476147.html"
+checked = 2026-12-30

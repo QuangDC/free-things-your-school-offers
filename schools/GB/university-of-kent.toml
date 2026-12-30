@@ -1,0 +1,13 @@
+name = "University of Kent"
+country = "GB"
+website = "https://www.kent.ac.uk"
+
+[[offers]]
+name = "ChatGPT Edu"
+category = "ai"
+summary = "A university-licensed ChatGPT account to use during your studies."
+who = "University of Kent students."
+how = "Finish the first four sections of the AI literacy module on Moodle, then sign in with your Kent account."
+limits = "Training must be completed first; the account can take up to 24 hours to activate."
+source = "https://student.kent.ac.uk/studies/using-generative-ai-in-your-studies/chatgpt-edu-onboarding"
+checked = 2026-12-30

@@ -1,0 +1,53 @@
+name = "University of Edinburgh"
+country = "GB"
+website = "https://www.ed.ac.uk"
+
+[[offers]]
+name = "Shuttle bus between Central Area and King's Buildings"
+category = "transport"
+summary = "A free bus links the two main campus areas about every 20 minutes."
+who = "University of Edinburgh students and staff."
+how = "Show your University card to the driver when boarding."
+limits = "Weekdays in semester only, for getting to classes; the first 10 seats are held for staff and permit holders."
+source = "https://transport.ed.ac.uk/public-transport/shuttle-bus"
+checked = 2026-12-30
+
+[[offers]]
+name = "uCreate Makerspace and equipment loans"
+category = "hardware"
+summary = "3D printing, laser cutting and electronics, plus loans of kit such as VR headsets and 3D scanners."
+who = "All University of Edinburgh students and staff."
+how = "Go to the first floor of the Main Library, George Square, or see the uCreate Makerspace website."
+limits = "Listed as open 10am to 8pm on weekdays; the page is dated August 2024."
+source = "https://library.ed.ac.uk/ucreate"
+checked = 2026-12-30
+
+[[offers]]
+name = "LinkedIn Learning"
+category = "learning"
+summary = "Full access to over 25,000 video courses, with completion certificates and offline viewing."
+who = "Matriculated students and staff."
+how = "Create an account through the University's LinkedIn Learning pages."
+limits = "Not open to alumni or to students who have not yet matriculated."
+source = "https://information-services.ed.ac.uk/help-consultancy/is-skills/linkedin-learning/about-linkedin-learning"
+checked = 2026-12-30
+
+[[offers]]
+name = "Period products, including Mooncups and home delivery"
+category = "health"
+summary = "Pads, tampons and reusable menstrual cups to pick up on campus or have delivered."
+who = "University of Edinburgh students."
+how = "Collect from listed campus locations, or use the home delivery option."
+limits = "Scottish law also requires free provision in public places, so this partly overlaps with general entitlement."
+source = "https://www.ed.ac.uk/students/finance/cost-of-living-help/free-services-and-discounts-for-students"
+checked = 2026-12-30
+
+[[offers]]
+name = "Period products on campus or by post"
+category = "health"
+summary = "Pads, tampons and Mooncups can be collected on campus or sent to your home."
+who = "University of Edinburgh students."
+how = "Pick up at campus locations or request home delivery through the period products page."
+limits = "None stated on the overview page."
+source = "https://www.ed.ac.uk/students/finance/cost-of-living-help/free-services-and-discounts-for-students"
+checked = 2026-12-30

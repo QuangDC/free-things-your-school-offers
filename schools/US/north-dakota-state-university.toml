@@ -1,0 +1,23 @@
+name = "North Dakota State University"
+country = "US"
+website = "https://www.ndsu.edu"
+
+[[offers]]
+name = "Technology equipment checkout"
+category = "hardware"
+summary = "Borrow technology equipment for coursework, presentations and research."
+who = "Students, faculty and staff."
+how = "Reserve items with the IT Service Center."
+limits = "Loans last 72 hours; extensions are not guaranteed."
+source = "https://kb.ndsu.edu/it/page.php?id=100615"
+checked = 2026-12-30
+
+[[offers]]
+name = "MATBUS U-Pass and evening on-demand bus"
+category = "transport"
+summary = "Unlimited MATBUS rides, plus a free evening on-demand bus around campus."
+who = "North Dakota State University students."
+how = "Show your Bison ID when boarding; request evening rides in the TransLoc app."
+limits = "The on-demand bus runs weekday evenings in the academic year, within a set zone."
+source = "https://www.ndsu.edu/parking/matbus_transit"
+checked = 2026-12-30

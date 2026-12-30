@@ -1,0 +1,33 @@
+name = "Texas State University"
+country = "US"
+website = "https://www.txst.edu"
+
+[[offers]]
+name = "Attorney for Students"
+category = "other"
+summary = "Confidential legal consultations and limited representation from two staff attorneys."
+who = "All currently enrolled students, San Marcos and Round Rock campuses"
+how = "Call 512-245-2370 with your student ID number to book."
+limits = "Representation is limited in scope."
+source = "https://attorney.dos.txst.edu/"
+checked = 2026-12-30
+
+[[offers]]
+name = "Alkek Library long-term laptop loan"
+category = "hardware"
+summary = "Take a laptop home for four weeks."
+who = "Currently enrolled students"
+how = "Fill in the Long-Term Laptop Request form."
+limits = "28 days, first come first served; hardship cases get priority."
+source = "https://www.dos.txst.edu/services/care-team/sm-rr-resources/resource-menu.html"
+checked = 2026-12-30
+
+[[offers]]
+name = "Free San Marcos city bus"
+category = "transport"
+summary = "Ride the municipal bus to housing, shops and restaurants without paying."
+who = "Texas State students"
+how = "Show the driver your Texas State ID card."
+limits = "Applies to the San Marcos municipal bus. The bus runs Monday to Friday, 7 am to 6 pm."
+source = "https://www.dos.txst.edu/services/care-team/sm-rr-resources/resource-menu.html"
+checked = 2026-12-30

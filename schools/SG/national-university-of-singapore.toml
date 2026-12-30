@@ -1,0 +1,13 @@
+name = "National University of Singapore"
+country = "SG"
+website = "https://www.nus.edu.sg"
+
+[[offers]]
+name = "NUS internal shuttle bus"
+category = "transport"
+summary = "Buses carry people around the large NUS campus without a fare."
+who = "NUS staff, students and visitors."
+how = "Board at campus shuttle stops."
+limits = "Internal campus routes only."
+source = "https://sws.comp.nus.edu.sg/Facilities.html"
+checked = 2026-12-30

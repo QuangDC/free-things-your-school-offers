@@ -1,0 +1,43 @@
+name = "University of Glasgow"
+country = "GB"
+website = "https://www.gla.ac.uk"
+
+[[offers]]
+name = "Long-term Laptop Loan Scheme"
+category = "hardware"
+summary = "Borrow a University laptop for your studies for up to the academic year."
+who = "All University of Glasgow students can apply."
+how = "Apply through the link on the Financial Aid Laptop Loan Scheme page."
+limits = "On request only; return it by the end of the academic year if no longer needed."
+source = "https://www.gla.ac.uk/myglasgow/registry/finance/funds/laptoploan/"
+checked = 2026-12-30
+
+[[offers]]
+name = "Self-service library laptops"
+category = "hardware"
+summary = "Pick up a laptop from a machine on Level 3 of the Library when you have not brought your own."
+who = "University of Glasgow students."
+how = "Use your campus card at the self-service machine."
+limits = "4 hours at a time, inside the Library only; late returns cost 50p per hour."
+source = "https://www.gla.ac.uk/myglasgow/library/laptoploans/"
+checked = 2026-12-30
+
+[[offers]]
+name = "SRC Advice Centre"
+category = "other"
+summary = "Professional advisers help with housing, money, employment and academic appeals, independently of the University."
+who = "All University of Glasgow students."
+how = "Contact or visit the SRC Advice Centre in the McIntyre Building."
+limits = "Weekday opening hours only."
+source = "https://www.gla.ac.uk/myglasgow/studentsrepresentativecouncil/"
+checked = 2026-12-30
+
+[[offers]]
+name = "SRC Secondhand Book Marketplace"
+category = "other"
+summary = "Buy and sell used course books directly with other students, with no commission taken."
+who = "All University of Glasgow students."
+how = "Log in on the SRC website or use the My SRC app."
+limits = "Using the marketplace is free, but the books are priced by the students selling them."
+source = "https://uofgliving.gla.ac.uk/story/18697678/the-src-bookshop-has-gone-digital"
+checked = 2026-12-30

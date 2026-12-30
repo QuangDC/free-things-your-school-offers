@@ -1,0 +1,23 @@
+name = "Bangor University"
+country = "GB"
+website = "https://www.bangor.ac.uk"
+
+[[offers]]
+name = "Period products across campuses"
+category = "health"
+summary = "The Students' Union provides free period products on campus through its dignity scheme."
+who = "All Bangor University students who menstruate."
+how = "Pick them up on campus; ask Undeb Bangor for locations."
+limits = "Described as a pilot scheme, so check that it is still running."
+source = "https://www.bangor.ac.uk/cost-of-living-and-money-support"
+checked = 2026-12-30
+
+[[offers]]
+name = "Microsoft 365 apps and OneDrive"
+category = "software"
+summary = "Word, Excel, PowerPoint and Teams online or installed on your own devices, plus OneDrive storage."
+who = "Bangor University students."
+how = "Sign in with your University account."
+limits = "OneDrive is stated as 10 GB; access depends on the University licence."
+source = "https://www.bangor.ac.uk/digital-services"
+checked = 2026-12-30

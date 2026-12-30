@@ -1,0 +1,23 @@
+name = "Jamestown Community College"
+country = "US"
+website = "https://www.sunyjcc.edu"
+
+[[offers]]
+name = "J. Hawk Career Closet"
+category = "career"
+summary = "Six pieces of professional clothing every semester to keep, with styling help from peer assistants."
+who = "All currently enrolled students, including online students."
+how = "Walk in, or email Career Services for an in-person or virtual appointment; items can be shipped after a virtual one."
+limits = "Six items per semester; stock depends on donations."
+source = "https://www.sunyjcc.edu/support/career-services/closet"
+checked = 2026-12-30
+
+[[offers]]
+name = "Student Food Pantry"
+category = "food"
+summary = "Donated food and hygiene products, handed out privately on two campuses."
+who = "Any student in need on the Jamestown or Cattaraugus County campuses."
+how = "Visit the pantry on your campus."
+limits = "Stock depends on donations."
+source = "https://www.sunyjcc.edu/support/get-help/food-pantry"
+checked = 2026-12-30

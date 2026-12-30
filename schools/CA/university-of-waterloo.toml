@@ -1,0 +1,33 @@
+name = "University of Waterloo"
+country = "CA"
+website = "https://uwaterloo.ca"
+
+[[offers]]
+name = "LinkedIn Learning"
+category = "learning"
+summary = "Unlimited access to more than 13,000 online courses, with certificates for your LinkedIn profile."
+who = "Students, staff and faculty."
+how = "Sign in to LinkedIn Learning with your Waterloo username and password."
+limits = "Access becomes limited after you graduate."
+source = "https://uwaterloo.atlassian.net/wiki/spaces/ISTSERV/pages/42582769897/LinkedIn+Learning"
+checked = 2026-12-30
+
+[[offers]]
+name = "Student Legal Protection Program"
+category = "other"
+summary = "Legal advice on any subject, plus representation in some academic, work and housing disputes."
+who = "University of Waterloo undergraduate students."
+how = "Call the legal assistance line listed on the student association's page."
+limits = "Representation covers set topics only, and requests judged frivolous can be refused. It is a student-fee plan students can opt out of; opting out removes access. Details: https://wusa.ca/services/student-supports/student-legal-protection-program/"
+source = "https://wusa.ca/wusa-101-free-legal-services-for-students/"
+checked = 2026-12-30
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Outlook, Teams, Word, Excel, PowerPoint and more through the university account."
+who = "University of Waterloo students."
+how = "Follow the Microsoft 365 link on the Student IT Services page."
+limits = "Tied to your university account."
+source = "https://uwaterloo.ca/student-it-services/"
+checked = 2026-12-30

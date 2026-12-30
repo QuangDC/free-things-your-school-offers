@@ -1,0 +1,43 @@
+name = "University of North Carolina at Charlotte"
+country = "US"
+website = "https://www.charlotte.edu"
+
+[[offers]]
+name = "CATS All-Access Pass"
+category = "transport"
+summary = "Unlimited rides on Charlotte buses, streetcars, the airport sprinter and the LYNX Blue Line."
+who = "Enrolled students who paid the Miscellaneous Transportation Service Charge"
+how = "Create a CATS-Pass app account with your university email and select the pass."
+limits = "Covered by a student fee; those who did not pay it can buy a $25 semester pass."
+source = "https://pats.charlotte.edu/transportation/cats-pass/"
+checked = 2026-12-30
+
+[[offers]]
+name = "Student Legal Services"
+category = "other"
+summary = "Legal advice, limited representation and notary services from a separate nonprofit."
+who = "Enrolled students who paid the student activities fee, so not distance students."
+how = "Send an intake inquiry or book an appointment; the office is in Popp Martin Student Union."
+limits = "Open on class and exam days; court fees and costs are not covered."
+source = "https://studentlegal.charlotte.edu/"
+checked = 2026-12-30
+
+[[offers]]
+name = "Atkins Library laptops and Wi-Fi hotspots"
+category = "hardware"
+summary = "Borrow a PC or Mac laptop, or a mobile hotspot, from the library."
+who = "Currently enrolled students"
+how = "Bring your university ID to the Information and Research Desk in Atkins Library."
+limits = "Laptops: seven days, renewable twice, $10 daily fine after a three-day grace period. Temporary IDs are not accepted."
+source = "https://library.charlotte.edu/check-out-request/borrow-laptops"
+checked = 2026-12-30
+
+[[offers]]
+name = "Area 49 creative technology desk"
+category = "hardware"
+summary = "Borrow DSLR and video cameras, audio gear and circuitry kits, and use a simple video studio."
+who = "University library users, including new students"
+how = "Go to the Area 49 Desk on the second floor of Atkins Library."
+limits = "Most items go out for seven days; bring or borrow a USB drive for the studio."
+source = "https://guides.library.charlotte.edu/c.php?g=1048711&p=7929796"
+checked = 2026-12-30

@@ -1,0 +1,43 @@
+name = "University of Western Australia"
+country = "AU"
+website = "https://www.uwa.edu.au"
+
+[[offers]]
+name = "Free fruit, snacks and period products"
+category = "food"
+summary = "Fruit and snacks in a library and the international lounge, plus period products in the libraries."
+who = "UWA students."
+how = "Pick them up at Barry J Marshall Library or the International Student Lounge."
+limits = "Funded by the Student Services and Amenities Fee; food is offered in semester, study break and exams. During study break and exams the fruit and snacks are in Barry J Marshall and Reid libraries; the International Student Lounge is listed for semester."
+source = "https://www.uwa.edu.au/students/support/financial-assistance"
+checked = 2026-12-30
+
+[[offers]]
+name = "Adobe Express Premium, Microsoft Office and LinkedIn Learning"
+category = "software"
+summary = "Design, office and online course tools to build digital skills."
+who = "UWA students."
+how = "Follow the links under Digital & Software Resources on the Your studies page."
+limits = "Covers Adobe Express, not the full Creative Cloud."
+source = "https://www.uwa.edu.au/students/your-studies"
+checked = 2026-12-30
+
+[[offers]]
+name = "Work certificate reimbursement"
+category = "career"
+summary = "Get back up to $150 for certificates often needed for casual jobs, such as responsible alcohol service."
+who = "Domestic students; international students can apply for the First Aid Certificate only."
+how = "Get pre-approval, pay for and finish the training, then send the invoice and certificate."
+limits = "Funded by the student fee (SSAF), capped at $150, limited funds with priority for hardship."
+source = "https://www.uwa.edu.au/students/support/financial-assistance"
+checked = 2026-12-30
+
+[[offers]]
+name = "SOS semester laptop loan"
+category = "hardware"
+summary = "A loan laptop with standard software for a whole teaching semester."
+who = "Students who cannot buy a laptop because of hardship or misadventure."
+how = "Apply with the Online Referral Form and supporting documents."
+limits = "Hardship evidence needed; first-semester students are normally not eligible."
+source = "https://www.uwa.edu.au/students/support/financial-assistance"
+checked = 2026-12-30

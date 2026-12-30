@@ -1,0 +1,33 @@
+name = "Dallas College"
+country = "US"
+website = "https://www.dallascollege.edu"
+
+[[offers]]
+name = "DART Student GoPass"
+category = "transport"
+summary = "Free rides on DART transit through the GoPass phone app, including GoLink on-demand service."
+who = "Students with 6+ credits (3+ in summer), or 96+ continuing education contact hours (48+ in summer)."
+how = "Submit the request form; the pass then appears in your GoPass app wallet."
+limits = "You can lose the pass if you drop below the required hours. Credit students must submit a new application in Workday each semester."
+source = "https://www.dallascollege.edu/resources/dart-gopass/"
+checked = 2026-12-30
+
+[[offers]]
+name = "Clothing closets"
+category = "career"
+summary = "Shop for a complete free outfit, from suits and dresses to shirts, ties and shoes."
+who = "Dallas College students."
+how = "Visit a campus clothing closet and show your student ID."
+limits = "Once a month; one complete outfit or up to five items per visit."
+source = "https://www.dallascollege.edu/resources/student-care-network/clothing/"
+checked = 2026-12-30
+
+[[offers]]
+name = "Microsoft Office download"
+category = "software"
+summary = "Microsoft Office to install on your own computer."
+who = "Dallas College students."
+how = "Follow the Microsoft Office link on the student resources page."
+limits = "The page does not state how many devices or how long it lasts."
+source = "https://www.dallascollege.edu/resources/"
+checked = 2026-12-30

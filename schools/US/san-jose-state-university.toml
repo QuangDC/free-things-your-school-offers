@@ -1,0 +1,33 @@
+name = "San José State University"
+country = "US"
+website = "https://www.sjsu.edu"
+
+[[offers]]
+name = "ChatGPT"
+category = "ai"
+summary = "Campus-provided ChatGPT access through a university account."
+who = "Students, faculty and staff."
+how = "Open one.sjsu.edu and choose the ChatGPT tile."
+limits = "Only works while using a university-connected SJSU account. Daily caps, e.g. 3 image generations and 5 Deep Research queries per 24 hours."
+source = "https://www.sjsu.edu/it/services/applications/chatgpt/index.php"
+checked = 2026-12-30
+
+[[offers]]
+name = "Laptop, iPad and hotspot loans"
+category = "hardware"
+summary = "The King Library lends laptops, tablets, Wi-Fi hotspots, audio gear and projectors."
+who = "SJSU students with a current Tower ID card."
+how = "Ask in person at the 1st floor Circulation Desk of the King Library."
+limits = "Seven-day loans, first come, first served, no reservations, and late fines apply. Daily laptops from the 4th-floor lockers are an exception to the 7-day loan period."
+source = "https://library.sjsu.edu/student-computing-services"
+checked = 2026-12-30
+
+[[offers]]
+name = "Spartan Career Closet"
+category = "career"
+summary = "Professional clothes for interviews, career fairs and work that you keep for good."
+who = "Current SJSU students."
+how = "Walk in to Clark Hall, Suite 140 during opening hours."
+limits = "One professional outfit per semester. Also only while supplies last."
+source = "https://careercenter.sjsu.edu/resources/career-closet/"
+checked = 2026-12-30

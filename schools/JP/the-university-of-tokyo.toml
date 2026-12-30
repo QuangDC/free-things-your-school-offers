@@ -1,0 +1,34 @@
+name = "The University of Tokyo"
+local_name = "東京大学"
+country = "JP"
+website = "https://www.u-tokyo.ac.jp"
+
+[[offers]]
+name = "National museums' permanent collections"
+category = "culture"
+summary = "A student card gives entry to permanent displays at the science museum, Tokyo National Museum and national art museums."
+who = "University of Tokyo students, including research and auditing students."
+how = "Show your student card at the museum."
+limits = "Special exhibitions are not free, only the permanent or collection displays."
+source = "https://www.u-tokyo.ac.jp/ja/students/facility/h17.html"
+checked = 2026-12-30
+
+[[offers]]
+name = "MATLAB campus-wide licence"
+category = "software"
+summary = "All university members can run MATLAB on their own devices under the campus agreement."
+who = "All members of the University of Tokyo."
+how = "Follow the setup steps on the utelecon site with your UTokyo Account."
+limits = "Education and research only, no commercial use."
+source = "https://utelecon.adm.u-tokyo.ac.jp/en/matlab/"
+checked = 2026-12-30
+
+[[offers]]
+name = "UTokyo Microsoft License"
+category = "software"
+summary = "Students can download Word, Excel and other Office apps and use Microsoft's online tools."
+who = "UTokyo Account holders, including students."
+how = "Set up your UTokyo Account and follow the utelecon guide."
+limits = "Requires the university account, not a personal Microsoft account."
+source = "https://utelecon.adm.u-tokyo.ac.jp/en/oc/"
+checked = 2026-12-30

@@ -1,0 +1,33 @@
+name = "Swinburne University of Technology"
+country = "AU"
+website = "https://www.swinburne.edu.au"
+
+[[offers]]
+name = "Weekday breakfast"
+category = "food"
+summary = "The student association serves breakfast every weekday morning."
+who = "Swinburne students"
+how = "Turn up between 8am and 10am, Monday to Friday."
+limits = "Weekday mornings only."
+source = "https://www.swinburne.edu.au/life-at-swinburne/student-support-services/financial-support-advice/"
+checked = 2026-12-30
+
+[[offers]]
+name = "FoodHub"
+category = "food"
+summary = "Choose pantry staples and essential items when you need them."
+who = "Swinburne students"
+how = "Visit Monday to Thursday, 10am to 3pm."
+limits = "Up to 11 sessions a semester and 5 items a session."
+source = "https://www.swinburne.edu.au/life-at-swinburne/student-support-services/financial-support-advice/"
+checked = 2026-12-30
+
+[[offers]]
+name = "Adobe Creative Cloud"
+category = "software"
+summary = "More than 20 Adobe apps, including Photoshop and After Effects, on your own devices."
+who = "Currently enrolled students, on campus or online"
+how = "Follow the access steps on the Adobe Creative Cloud page."
+limits = "Ends when you graduate or take leave; Swinburne Online students get it only in units that need it."
+source = "https://www.swinburne.edu.au/life-at-swinburne/student-support-services/study-learning-support/student-systems-hardware-software/adobe-creative-cloud/"
+checked = 2026-12-30

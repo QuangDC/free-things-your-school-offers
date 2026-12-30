@@ -1,0 +1,73 @@
+name = "University of Toronto"
+country = "CA"
+website = "https://www.utoronto.ca"
+
+[[offers]]
+name = "New York Times digital access"
+category = "news"
+summary = "Library-paid access to The New York Times online, on or off campus."
+who = "All current students, staff and faculty."
+how = "Use the library's New York Times link and create an NYT account with your U of T email."
+limits = "The library warns of intermittent sign-in errors, and NYT collects some personal data."
+source = "https://guides.library.utoronto.ca/az/nyt"
+checked = 2026-12-30
+
+[[offers]]
+name = "Microsoft Office apps"
+category = "software"
+summary = "Word, Excel, PowerPoint and other Office apps, online or installed on your computer."
+who = "University of Toronto students."
+how = "Sign in to your U of T email with your UTORid, open the Office 365 page and choose Install Office."
+limits = "Needs an active UTORid and U of T email address."
+source = "https://www.viceprovoststudents.utoronto.ca/faq/where-can-i-access-downloads-of-productivity-software-such-as-microsoft-office/"
+checked = 2026-12-30
+
+[[offers]]
+name = "Downtown Legal Services"
+category = "other"
+summary = "Legal clinic where supervised law students help with cases, including academic offences and appeals."
+who = "Full-time U of T students living in Toronto who have not opted out of the levy, and low-income Toronto residents."
+how = "Contact the clinic, run by the Jackman Faculty of Law."
+limits = "Eight areas of law; students pay for it through a levy."
+source = "https://jackmanlaw.utoronto.ca/dls/about-us"
+checked = 2026-12-30
+
+[[offers]]
+name = "U of T Free Store"
+category = "other"
+summary = "A campus reuse shop where you can take clothes, shoes, furniture, books and office supplies without paying."
+who = "Current U of T students, staff and faculty from all three campuses."
+how = "Go to the store at 487 Spadina Crescent during opening hours and show your TCard."
+limits = "Closed in reading weeks, exam periods and holidays; entry requires using stairs."
+source = "https://www.fs.utoronto.ca/sustainability/free-store/"
+checked = 2026-12-30
+
+[[offers]]
+name = "UTSU Food Bank"
+category = "food"
+summary = "The students' union runs a food bank all year for students who are short of food."
+who = "U of T St. George campus students in need, including those with families."
+how = "See the UTSU Food Bank page for current pickup details."
+limits = "For St. George campus students; you must register and book a weekly appointment. Check the dates for the new term."
+source = "https://www.utsu.ca/food-bank/"
+checked = 2026-12-30
+
+[[offers]]
+name = "UTSU Little Library textbook lending"
+category = "library"
+summary = "The students' union lends donated course textbooks to students."
+who = "U of T students."
+how = "Browse the Little Library collection through UTSU and borrow what you need."
+limits = "Books are loans and stock depends on donations; donating a book lets you choose another."
+source = "https://www.utsu.ca/little-library/"
+checked = 2026-12-30
+
+[[offers]]
+name = "UTSU tax clinics"
+category = "other"
+summary = "Volunteers help students prepare and submit their tax returns."
+who = "U of T students served by the UTSU."
+how = "Look for the Tax Clinics and Workshops section on the UTSU site."
+limits = "Clinics are annual rather than always open."
+source = "https://www.utsu.ca/"
+checked = 2026-12-30

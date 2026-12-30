@@ -1,0 +1,33 @@
+name = "University of Tasmania"
+country = "AU"
+website = "https://www.utas.edu.au"
+
+[[offers]]
+name = "TUSA Food Hub, cooking classes and lunches"
+category = "food"
+summary = "Student association hubs offer food and essentials, plus free cooking classes and community lunches."
+who = "All University of Tasmania students."
+how = "Pick your nearest hub on the TUSA Food Hub page to see what is on."
+limits = "Not everything is free: some items are only low-cost; days and stock vary by campus."
+source = "https://tusa.org.au/food-hub/"
+checked = 2026-12-30
+
+[[offers]]
+name = "Student Legal Service and migration law clinic"
+category = "other"
+summary = "Qualified lawyers help students, with a separate monthly clinic on migration law."
+who = "All University of Tasmania students."
+how = "Contact the service for help by email, phone, video or in person at Sandy Bay."
+limits = "The migration clinic runs only on the last Wednesday of the month, 4-6pm."
+source = "https://tusa.org.au/student-legal-service/"
+checked = 2026-12-30
+
+[[offers]]
+name = "Financial counselling with Anglicare"
+category = "other"
+summary = "Independent counsellors explain your options for debts, rent and bills."
+who = "All University of Tasmania students."
+how = "Use the Book Now form on the page."
+limits = "Provided by a partner, Anglicare, not by the university itself."
+source = "https://tusa.org.au/financial-counselling/"
+checked = 2026-12-30

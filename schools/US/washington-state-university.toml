@@ -1,0 +1,33 @@
+name = "Washington State University"
+country = "US"
+website = "https://wsu.edu"
+
+[[offers]]
+name = "Student Legal Services consultations"
+category = "other"
+summary = "A 30-minute consultation with a licensed attorney."
+who = "Full-time undergraduates in Pullman; graduate students should check first."
+how = "Email, call or visit the student legal office in the Compton Union Building to complete intake."
+limits = "Advice only; representation by the attorney costs extra at a reduced rate."
+source = "https://sls.wsu.edu/services/free-consultations/"
+checked = 2026-12-30
+
+[[offers]]
+name = "Cougar Closet"
+category = "career"
+summary = "Professional clothes picked out in a private shopping session."
+who = "WSU students."
+how = "Visit the Cougar Closet, alone or with friends."
+limits = "Up to four items per visit. Walk in to Lighty Student Services Building, Room 160; no appointment needed."
+source = "https://ascc.wsu.edu/resources/cougar-closet/"
+checked = 2026-12-30
+
+[[offers]]
+name = "Pullman Transit rides"
+category = "transport"
+summary = "Ride Pullman city buses around campus and town."
+who = "Students, faculty and staff in Pullman."
+how = "Show your Cougar Card when boarding."
+limits = "Pullman only."
+source = "https://pullman.wsu.edu/community-life/transportation/"
+checked = 2026-12-30

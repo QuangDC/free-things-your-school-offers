@@ -1,0 +1,13 @@
+name = "University of North Texas"
+country = "US"
+website = "https://www.unt.edu"
+
+[[offers]]
+name = "Willis Library equipment desk"
+category = "hardware"
+summary = "Borrow calculators, C-Pen readers, magnifiers, electronic translators and sensory items."
+who = "UNT students, faculty and staff with a clear library account"
+how = "Ask at the Willis Library Services Desk."
+limits = "6-hour, 3-day or 7-day loans; four items at most; only 6-hour items carry late fines. 6-hour items other than calculators must stay in the library."
+source = "https://guides.library.unt.edu/equipment-guide/checkout-info"
+checked = 2026-12-30

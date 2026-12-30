@@ -1,0 +1,23 @@
+name = "Santa Monica College"
+country = "US"
+website = "https://www.smc.edu"
+
+[[offers]]
+name = "Bodega food pantry"
+category = "food"
+summary = "Free shelf-stable food, fresh produce and toiletries on campus."
+who = "Any currently enrolled SMC student."
+how = "Visit Bodega by the east side of the Cafeteria during its opening hours."
+limits = "Opening days vary by term and it closes on campus holidays."
+source = "https://www.smc.edu/student-support/food-services/"
+checked = 2026-12-30
+
+[[offers]]
+name = "Chromebook loans"
+category = "hardware"
+summary = "Borrow a Chromebook from the college library for your coursework."
+who = "SMC students."
+how = "Check one out at the SMC Library in the first week of the semester."
+limits = "It is a loan and must be returned to the library."
+source = "https://www.smc.edu/admission-aid/enrollment/back-to-school.php"
+checked = 2026-12-30

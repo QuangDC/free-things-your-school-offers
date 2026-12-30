@@ -1,0 +1,23 @@
+name = "Murdoch University"
+country = "AU"
+website = "https://www.murdoch.edu.au"
+
+[[offers]]
+name = "Semester-long laptop loans"
+category = "hardware"
+summary = "The library lends Dell laptops with a carry case for a whole semester or trimester."
+who = "Students who meet the terms for each release"
+how = "Go to the library help desk at the Perth or Mandurah campus when laptops are released."
+limits = "Few laptops, first come first served, no renewal; none available when checked. Funded by the student services fee. Overdue fines apply, and you must sign a borrower agreement."
+source = "https://www.murdoch.edu.au/library/borrow/laptop-loans"
+checked = 2026-12-30
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Office applications and other Microsoft tools through your student account."
+who = "Murdoch students"
+how = "Follow the Microsoft 365 link on the discounts and benefits page."
+limits = "For Murdoch students only."
+source = "https://www.murdoch.edu.au/mymurdoch/support-advice/get-involved/discounts-and-benefits"
+checked = 2026-12-30

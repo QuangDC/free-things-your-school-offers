@@ -1,0 +1,23 @@
+name = "Binghamton University"
+country = "US"
+website = "https://www.binghamton.edu"
+
+[[offers]]
+name = "OCCT and Broome County Transit buses"
+category = "transport"
+summary = "Ride campus and county buses without paying a fare."
+who = "Students, faculty and staff."
+how = "Scan your university ID when boarding."
+limits = "The page only covers OCCT and Broome County Transit buses."
+source = "https://www.binghamton.edu/services/transportation-and-parking/buses-and-shuttles/"
+checked = 2026-12-30
+
+[[offers]]
+name = "Campus bike share"
+category = "transport"
+summary = "Shared GPS-equipped bikes on the main campus, free for short daily use."
+who = "Students."
+how = "Reserve a bike through the bikeshare website."
+limits = "Free for two hours a day; after that it costs $5 an hour."
+source = "https://www.binghamton.edu/student-handbook/getting-around.html"
+checked = 2026-12-30

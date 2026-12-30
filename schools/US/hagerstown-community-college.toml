@@ -1,0 +1,23 @@
+name = "Hagerstown Community College"
+country = "US"
+website = "https://www.hagerstowncc.edu"
+
+[[offers]]
+name = "Career Closet Pop-Up Shop"
+category = "career"
+summary = "Pick out free professional clothes to keep and get style tips on the spot."
+who = "All students with a student ID."
+how = "Come to the pop-up event; no appointment needed."
+limits = "Up to five items each; usually held once in fall and once in spring. Private appointments are also available as needed outside the pop-up events."
+source = "https://www.hagerstowncc.edu/careercloset"
+checked = 2026-12-30
+
+[[offers]]
+name = "Student Pantry"
+category = "food"
+summary = "Groceries, hygiene, cleaning and baby supplies, plus grab-and-go meals and snacks between classes."
+who = "All current students, whatever their income."
+how = "Go to Student Center room 163 and show your ID card with the current semester sticker."
+limits = "Up to 5 items a day upstairs and 25 items a week from the storeroom."
+source = "https://www.hagerstowncc.edu/student-pantry"
+checked = 2026-12-30

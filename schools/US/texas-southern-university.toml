@@ -1,0 +1,13 @@
+name = "Texas Southern University"
+country = "US"
+website = "https://www.tsu.edu"
+
+[[offers]]
+name = "Tiger Pantry"
+category = "food"
+summary = "Free non-perishable food and hygiene products in the student life center."
+who = "TSU students in need"
+how = "Bring your Tiger1 Card to the Sterling Student Life Center."
+limits = "Wednesdays 11 am to 3 pm; relies on donations."
+source = "https://tsu.edu/student-services/departments/sterling-life-center.php"
+checked = 2026-12-30

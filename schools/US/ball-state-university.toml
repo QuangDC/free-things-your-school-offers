@@ -1,0 +1,23 @@
+name = "Ball State University"
+country = "US"
+website = "https://www.bsu.edu"
+
+[[offers]]
+name = "Adobe Creative Cloud"
+category = "software"
+summary = "The full set of Adobe Creative Cloud apps."
+who = "Students currently enrolled in courses, and employees."
+how = "Get it through the university's Information Technology digital tools page."
+limits = "Students must request access again every semester."
+source = "https://www.bsu.edu/about/administrativeoffices/information-technology/services"
+checked = 2026-12-30
+
+[[offers]]
+name = "Community Garden produce"
+category = "food"
+summary = "Free fresh produce from an organically grown campus garden."
+who = "All Ball State students."
+how = "Visit the garden near Worthen Arena."
+limits = "Fresh garden produce, so expect supply to depend on the season. Check with studentlife@bsu.edu or the garden's Instagram for harvesting instructions before visiting."
+source = "https://www.bsu.edu/about/administrativeoffices/dean-of-students/basic-needs-hub/food-security"
+checked = 2026-12-30

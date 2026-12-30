@@ -1,0 +1,13 @@
+name = "University of Strathclyde"
+country = "GB"
+website = "https://www.strath.ac.uk"
+
+[[offers]]
+name = "Digital Inclusion laptop scheme"
+category = "hardware"
+summary = "A university-managed laptop with software installed, provided for the length of your studies."
+who = "UK-resident students without a suitable computer who meet the residence, funding and background criteria."
+how = "Apply online with your student funding award notice."
+limits = "Applications run 17 August 2026 to 25 June 2027; the laptop is a loan and criteria apply."
+source = "https://www.strath.ac.uk/studywithus/scholarships/digitalinclusionequipmentloanscheme/"
+checked = 2026-12-30

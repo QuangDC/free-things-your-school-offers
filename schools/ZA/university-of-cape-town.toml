@@ -1,0 +1,23 @@
+name = "University of Cape Town"
+country = "ZA"
+website = "https://www.uct.ac.za"
+
+[[offers]]
+name = "Microsoft 365 on up to five devices"
+category = "software"
+summary = "Students can install the full Office suite on computers, tablets and phones."
+who = "All UCT students."
+how = "Sign in to Microsoft 365 with your UCT account and install the apps."
+limits = "Up to five devices, and access ends when you leave UCT."
+source = "https://icts.uct.ac.za/services-hardware-and-software-software-microsoft-software/office-365-students"
+checked = 2026-12-30
+
+[[offers]]
+name = "Trellix anti-virus"
+category = "software"
+summary = "UCT lets students download the Trellix (formerly McAfee) security software for their computers."
+who = "UCT students."
+how = "Download it from the UCT ICTS website."
+limits = "For computers; UCT tells students to find a separate product for phones."
+source = "https://www.news.uct.ac.za/publications/campuslife/2026/04/"
+checked = 2026-12-30

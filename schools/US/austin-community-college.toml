@@ -1,0 +1,63 @@
+name = "Austin Community College"
+country = "US"
+website = "https://www.austincc.edu"
+
+[[offers]]
+name = "Green Pass for CapMetro"
+category = "transport"
+summary = "A semester pass for free CapMetro bus and rail rides, which also covers Pickup on-demand vans."
+who = "Students in credit or Adult Education classes, faculty and staff."
+how = "Sign up for the Green Pass through the college's sustainable transportation page."
+limits = "Issued per semester; not for Continuing Education students."
+source = "https://offices.austincc.edu/energy-and-sustainability/transportation/"
+checked = 2026-12-30
+
+[[offers]]
+name = "JAWS and ZoomText home licenses"
+category = "software"
+summary = "Annual home licenses for the JAWS screen reader, ZoomText magnifier, or both combined as Fusion."
+who = "Students and employees with visual disabilities."
+how = "Check eligibility with your college email on the Freedom Scientific portal, then install."
+limits = "Annual license; only for people with visual disabilities."
+source = "https://students.austincc.edu/student-technology-access/additional-resources/"
+checked = 2026-12-30
+
+[[offers]]
+name = "Microsoft Office 365"
+category = "software"
+summary = "Office 365 apps to install on your own devices."
+who = "Current students."
+how = "Follow the help article linked from the technology resources page."
+limits = "For current students only."
+source = "https://students.austincc.edu/student-technology-access/additional-resources/"
+checked = 2026-12-30
+
+[[offers]]
+name = "Riverbat Bites food pantries"
+category = "food"
+summary = "Free groceries and personal care items at every ACC campus."
+who = "All currently enrolled ACC students."
+how = "Visit the pantry on any campus during its opening hours."
+limits = "Food selection varies by campus."
+source = "https://students.austincc.edu/essential-resources/riverbat-bites-food-pantry/"
+checked = 2026-12-30
+
+[[offers]]
+name = "Mental health counseling"
+category = "health"
+summary = "Confidential sessions with licensed counselors and clinical social workers."
+who = "Enrolled ACC students over the age of 18."
+how = "Book an appointment with ACC clinical counseling, in person or online."
+limits = "By appointment only."
+source = "https://catalog.austincc.edu/support-services-and-student-progress/persisting-in-college/student-support/"
+checked = 2026-12-30
+
+[[offers]]
+name = "Learning Labs and online tutoring"
+category = "learning"
+summary = "Free tutoring in person at campus Learning Labs and online through Upswing."
+who = "All currently enrolled ACC students."
+how = "Visit a campus Learning Lab or log in to the Upswing platform."
+limits = "ACC tutors are unlimited, but Upswing's own tutors are capped at 5 hours per semester."
+source = "https://catalog.austincc.edu/support-services-and-student-progress/persisting-in-college/student-support/"
+checked = 2026-12-30

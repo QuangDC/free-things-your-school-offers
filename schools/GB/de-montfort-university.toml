@@ -1,0 +1,23 @@
+name = "De Montfort University"
+country = "GB"
+website = "https://www.dmu.ac.uk"
+
+[[offers]]
+name = "Core art and design workshop materials"
+category = "other"
+summary = "Wood, plastics, metal, card, spray services and other materials for workshops are supplied to you."
+who = "Art, design and humanities students in inductions and taught sessions."
+how = "Collect or use the materials in the workshops."
+limits = "Covers core and course materials; other campus shop supplies are only discounted, and the offer may change."
+source = "https://www.dmu.ac.uk/arts-design-humanities/free-creative-essentials.aspx"
+checked = 2026-12-30
+
+[[offers]]
+name = "AV equipment loans and bookable studios"
+category = "hardware"
+summary = "Borrow high-end audio-visual kit and book photography or video studios with technical support."
+who = "Art, design and humanities students."
+how = "Borrow through the AV loans service and book a studio in advance."
+limits = "Studios must be booked; the page does not give loan lengths."
+source = "https://www.dmu.ac.uk/arts-design-humanities/free-creative-essentials.aspx"
+checked = 2026-12-30

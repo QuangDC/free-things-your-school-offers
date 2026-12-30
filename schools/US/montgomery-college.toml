@@ -1,0 +1,13 @@
+name = "Montgomery College"
+country = "US"
+website = "https://www.montgomerycollege.edu"
+
+[[offers]]
+name = "Laptop Lending Program"
+category = "hardware"
+summary = "Borrow a Windows laptop with Microsoft Office for the whole semester."
+who = "Students in at least one credit course counting toward an associate's degree, or active ATPA students."
+how = "Apply through the program page, then bring photo ID, class schedule and M number to pickup."
+limits = "Limited supply with a waitlist; you pay if it is lost or damaged."
+source = "https://www.montgomerycollege.edu/academics/support/learning-centers/laptop-lending-program/index.html"
+checked = 2026-12-30

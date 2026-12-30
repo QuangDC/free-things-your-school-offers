@@ -1,0 +1,33 @@
+name = "Portland State University"
+country = "US"
+website = "https://www.pdx.edu"
+
+[[offers]]
+name = "Student Legal Services"
+category = "other"
+summary = "Campus attorneys who give advice and can represent students on many legal topics."
+who = "Current PSU students who meet the eligibility rules."
+how = "Check the Who We Can Help page, then contact the office for a consultation."
+limits = "Only covers the office's listed areas of practice."
+source = "https://www.pdx.edu/student-legal-services/what-we-do"
+checked = 2026-12-30
+
+[[offers]]
+name = "Library laptops, cameras and drawing tablets"
+category = "hardware"
+summary = "Borrow laptops, digital cameras, microphones, projectors and Wacom tablets from the library."
+who = "Current PSU students."
+how = "Check out at the 1st floor Circulation Desk."
+limits = "Two weeks for laptops, three days for audiovisual gear, no renewals; late laptops cost $10 a day. Laptops are billed as lost after three days late."
+source = "https://library.pdx.edu/study-spaces-computers/equipment/"
+checked = 2026-12-30
+
+[[offers]]
+name = "Microsoft Office"
+category = "software"
+summary = "Word, Excel and PowerPoint for your own computer."
+who = "Active PSU students and most full-time employees."
+how = "Get it through the Microsoft Office page of the technology office."
+limits = "For active students only."
+source = "https://www.pdx.edu/technology/microsoft-office"
+checked = 2026-12-30

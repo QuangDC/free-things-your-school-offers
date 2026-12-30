@@ -1,0 +1,34 @@
+name = "University of Galway"
+local_name = "Spéir"
+country = "IE"
+website = "https://www.universityofgalway.ie"
+
+[[offers]]
+name = "Microsoft 365 Copilot"
+category = "ai"
+summary = "Microsoft's AI assistant through the university's Microsoft 365 portal."
+who = "University of Galway students."
+how = "Sign in to the Microsoft 365 portal with your university account."
+limits = "Tied to your student account."
+source = "https://www.universityofgalway.ie/copilot/"
+checked = 2026-12-30
+
+[[offers]]
+name = "Students' Union food pantry"
+category = "food"
+summary = "Surplus supermarket food shared out to students to cut waste."
+who = "University of Galway students."
+how = "Apply online for a pantry slot."
+limits = "Open Monday and Friday in term; slots are given out at random."
+source = "https://su.universityofgalway.ie/news/su-weekly-email-1-3rd-september-2026/"
+checked = 2026-12-30
+
+[[offers]]
+name = "Student Health Unit visits"
+category = "health"
+summary = "Doctor and nurse consultations on campus."
+who = "University of Galway students."
+how = "Book first with the online appointment request form."
+limits = "Usually free, but some services on the price list are charged."
+source = "https://www.universityofgalway.ie/health_unit/servicesfees/"
+checked = 2026-12-30

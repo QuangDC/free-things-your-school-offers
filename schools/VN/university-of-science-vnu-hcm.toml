@@ -1,0 +1,24 @@
+name = "University of Science, VNU-HCM"
+local_name = "Trường Đại học Khoa học tự nhiên, ĐHQG-HCM"
+country = "VN"
+website = "https://hcmus.edu.vn"
+
+[[offers]]
+name = "Microsoft Office and 1 TB OneDrive"
+category = "software"
+summary = "Licensed Office apps and 1 TB of OneDrive storage tied to the student email."
+who = "Students currently studying at the university."
+how = "Sign in at portal.office.com with the student email and register recovery details."
+limits = "Account is locked after graduation or withdrawal; the notice was last dated April 2023, so confirm the storage size."
+source = "https://hcmus.edu.vn/thong-bao-ve-viec-trien-khai-email-sinh-vien/"
+checked = 2026-12-30
+
+[[offers]]
+name = "Mental health support and counselling"
+category = "health"
+summary = "Counselling and mental health care run by the student affairs office."
+who = "Students and staff of the university."
+how = "Book a session with the student affairs office, or refer a friend who needs help."
+limits = "The page gives no session cap and no visible date."
+source = "https://ctsv.hcmus.edu.vn/news/sinh-vien-hieu-gi-ve-suc-khoe-tinh-than"
+checked = 2026-12-30

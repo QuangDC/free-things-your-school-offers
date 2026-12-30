@@ -1,0 +1,13 @@
+name = "University of Rhode Island"
+country = "US"
+website = "https://www.uri.edu"
+
+[[offers]]
+name = "Engineering printing allowance"
+category = "printing"
+summary = "Free black-and-white and colour printing at the Engineering Computer Center."
+who = "Undergraduate engineering students."
+how = "Print at the centre; the network tracks your credits."
+limits = "200 black-and-white and 50 colour sheets a semester, with no rollover."
+source = "https://web.uri.edu/ecc/guide-to-services/"
+checked = 2026-12-30

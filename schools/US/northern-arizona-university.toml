@@ -1,0 +1,23 @@
+name = "Northern Arizona University"
+country = "US"
+website = "https://nau.edu"
+
+[[offers]]
+name = "Cline Library technology and craft kit loans"
+category = "hardware"
+summary = "Borrow laptops, DSLR and GoPro cameras, a button maker and jewelry tool kits from the library."
+who = "Currently enrolled students with ID."
+how = "Check out items at Cline Library; laptops include a full academic year option."
+limits = "Standard laptops are 30-day loans, many other items 7 days; late fees can be $25 a day."
+source = "https://in.nau.edu/library-cline/laptops-equipment/"
+checked = 2026-12-30
+
+[[offers]]
+name = "Virtual desktop and cloud apps"
+category = "cloud"
+summary = "A full remote desktop and a set of approved applications that run in the cloud."
+who = "NAU users, including students."
+how = "Log in to apps.nau.edu with your NAU credentials."
+limits = "Only the approved catalog of applications is offered."
+source = "https://in.nau.edu/its/software/"
+checked = 2026-12-30

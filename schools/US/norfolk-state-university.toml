@@ -1,0 +1,13 @@
+name = "Norfolk State University"
+country = "US"
+website = "https://www.nsu.edu"
+
+[[offers]]
+name = "Spartan Food Pantry"
+category = "food"
+summary = "Two campus pantries with groceries, some fresh produce, toiletries and school supplies."
+who = "All residential and commuter NSU students"
+how = "Visit the Dean of Students Office or Residential Complex-North on weekdays, 8 am to 5 pm."
+limits = "One shop per week. Bring your NSU ID and be registered for the current semester."
+source = "https://www.nsu.edu/Campus-Life/Services-and-Resources/Campus-Life-and-Diversity/Spartan-Food-Pantry-Program"
+checked = 2026-12-30

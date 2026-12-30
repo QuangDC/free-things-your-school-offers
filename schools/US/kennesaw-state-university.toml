@@ -1,0 +1,13 @@
+name = "Kennesaw State University"
+country = "US"
+website = "https://www.kennesaw.edu"
+
+[[offers]]
+name = "KSU Campus Pantry"
+category = "food"
+summary = "Free food for students who are short of it, with a reusable bag supplied on the first visit."
+who = "Any KSU student actively attending classes and facing food insecurity"
+how = "Bring your KSU ID and sign the participant agreement each year."
+limits = "One visit every 14 days; stock depends on donations."
+source = "https://campus.kennesaw.edu/current-students/student-affairs/wellbeing/care-services/community-resources/campus-pantry.php"
+checked = 2026-12-30

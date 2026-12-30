@@ -1,0 +1,23 @@
+name = "Stanford University"
+country = "US"
+website = "https://www.stanford.edu"
+
+[[offers]]
+name = "Caltrain GoPass for commuting graduate students"
+category = "transport"
+summary = "Unlimited Caltrain travel across all zones, seven days a week."
+who = "Eligible graduate students living off the main campus within commuting range."
+how = "Submit your Clipper card number on the GoPass status and request form."
+limits = "Not for undergraduates; the program is scheduled to run through August 2027."
+source = "https://transportation.stanford.edu/getting-stanford/public-transit/caltrain-gopass/caltrain-gopass-commuting-graduate-students"
+checked = 2026-12-30
+
+[[offers]]
+name = "LinkedIn Learning"
+category = "learning"
+summary = "Unlimited access to over 13,000 video courses in business, technology and creative topics."
+who = "Stanford students."
+how = "Follow the LinkedIn Learning link on the CareerEd self-paced resources page."
+limits = "No time or course limit is stated on the page."
+source = "https://careered.stanford.edu/career-resources/xphub/self-paced-resources"
+checked = 2026-12-30

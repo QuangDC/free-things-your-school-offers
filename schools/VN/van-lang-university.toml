@@ -1,0 +1,14 @@
+name = "Van Lang University"
+local_name = "Trường Đại học Văn Lang"
+country = "VN"
+website = "https://www.vlu.edu.vn"
+
+[[offers]]
+name = "Campus Wi-Fi"
+category = "other"
+summary = "Wireless internet across the campus."
+who = "Van Lang students and staff."
+how = "Join the VLID - Students network and sign in with your VLU account."
+limits = "On campus only."
+source = "https://www.vlu.edu.vn/life-at-vlu/it-services/tien-ich-it"
+checked = 2026-12-30

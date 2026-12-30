@@ -1,0 +1,43 @@
+name = "University of Canberra"
+country = "AU"
+website = "https://www.canberra.edu.au"
+
+[[offers]]
+name = "UCX Food Pantry"
+category = "food"
+summary = "Choose groceries and household supplies each week using points instead of money."
+who = "UC students with a UCX membership, which is also free"
+how = "Bring your membership to the UC Hub on Tuesday, Wednesday or Thursday."
+limits = "One visit and 15 points a week, during semester; points do not roll over."
+source = "https://ucx.canberra.edu.au/life-at-uc/food-pantry/"
+checked = 2026-12-30
+
+[[offers]]
+name = "UCX membership with a UC Capitals ticket"
+category = "culture"
+summary = "Membership brings student dinner nights, giveaways and a ticket to a UC Capitals home game."
+who = "All currently enrolled UC students"
+how = "Sign up on the UCX membership page."
+limits = "One game ticket each season; some other perks are discounts only. Membership expires at the start of Semester 1 each year and must be renewed."
+source = "https://ucx.canberra.edu.au/life-at-uc/ucx-membership/"
+checked = 2026-12-30
+
+[[offers]]
+name = "Adobe Express and Creative Cloud"
+category = "software"
+summary = "Adobe Express for everyone, with Creative Cloud on request for creative disciplines."
+who = "Students and staff"
+how = "Follow the Adobe links on the library page."
+limits = "Creative Cloud has to be requested and is aimed at creative disciplines. Staff get Creative Cloud directly; only students in creative disciplines need to request it."
+source = "https://www.canberra.edu.au/library"
+checked = 2026-12-30
+
+[[offers]]
+name = "Psychology services"
+category = "health"
+summary = "Confidential psychology appointments at the campus Medical and Counselling Centre."
+who = "UC students"
+how = "Contact the Medical and Counselling Centre, open 9am to 5pm on weekdays."
+limits = "Weekday hours. Doctor visits are bulk-billed, which depends on your health cover."
+source = "https://www.canberra.edu.au/future-students/study-at-uc/international/international-student-experience-at-uc/make-your-experience-affordable"
+checked = 2026-12-30

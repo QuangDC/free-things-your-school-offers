@@ -1,0 +1,33 @@
+name = "University College Cork"
+country = "IE"
+website = "https://www.ucc.ie"
+
+[[offers]]
+name = "Students' Union breakfast club"
+category = "food"
+summary = "Light breakfast three mornings a week, plus tea and coffee stations on campus."
+who = "All UCC students."
+how = "Go to the Student Common Room on a Monday, Tuesday or Wednesday morning."
+limits = "Runs during the academic year; bring your own cup for tea and coffee."
+source = "https://www.ucc.ie/en/sfsa/further-supports/costoflivingmeasures/"
+checked = 2026-12-30
+
+[[offers]]
+name = "Library 3D printing"
+category = "printing"
+summary = "The library prints your 3D models for you."
+who = "UCC library users such as registered students and staff."
+how = "Send a request through the library's 3D printing guide."
+limits = "Very large requests may be charged, and fees could be added later."
+source = "https://libguides.ucc.ie/3D-printing"
+checked = 2026-12-30
+
+[[offers]]
+name = "Student Health appointments"
+category = "health"
+summary = "General appointments at the campus Student Health service."
+who = "UCC students."
+how = "Book an appointment with Student Health."
+limits = "Some services such as physiotherapy and travel vaccines have fees; outside doctors are not covered."
+source = "https://www.ucc.ie/en/studenthealth/fees/"
+checked = 2026-12-30

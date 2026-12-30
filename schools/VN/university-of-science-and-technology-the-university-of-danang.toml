@@ -1,0 +1,14 @@
+name = "University of Science and Technology - The University of Danang"
+local_name = "Trường Đại học Bách khoa - Đại học Đà Nẵng"
+country = "VN"
+website = "http://dut.udn.vn"
+
+[[offers]]
+name = "Microsoft 365 A3 for students"
+category = "software"
+summary = "School-bought Microsoft Office 365 A3 licence, including the installable desktop apps."
+who = "Current undergraduates, master's students and PhD candidates, intakes 2021 to 2025."
+how = "Sign in with the school Microsoft account; ask the IT team at tocntt@dut.udn.vn if it does not work."
+limits = "The August 2026 notice names intakes 2021-2025 only and does not mention the 2026 intake; it describes a school-bought licence rather than using the word free."
+source = "http://dut.udn.vn/Tintuc/Thongbao/id/12157"
+checked = 2026-12-30

@@ -1,0 +1,33 @@
+name = "Massey University"
+country = "NZ"
+website = "https://www.massey.ac.nz"
+
+[[offers]]
+name = "Library printing, copying and scanning"
+category = "printing"
+summary = "Print in colour or black and white, copy and scan at the Wellington campus library."
+who = "Massey students."
+how = "Use the library printers with your Massey ID card."
+limits = "Use is monitored, and the university may recover excessive costs."
+source = "https://www.massey.ac.nz/study/library/campus-libraries-and-off-campus-library-services/wellington-campus-library-services/"
+checked = 2026-12-30
+
+[[offers]]
+name = "Free return post for library books"
+category = "library"
+summary = "Library books can be couriered to you and posted back without paying postage."
+who = "Library users who have books couriered to them, such as distance students."
+how = "Choose courier delivery when you request a book, then use the return label in the parcel."
+limits = "The free returns are through Post Shops in New Zealand; urgent interlibrary loans cost extra."
+source = "https://www.massey.ac.nz/study/library/borrowing-requesting-and-logging-in/requesting-items-from-massey-and-other-libraries/"
+checked = 2026-12-30
+
+[[offers]]
+name = "Counselling, on campus or remote"
+category = "health"
+summary = "Confidential appointments with professional counsellors, in person or remotely."
+who = "Massey students living in New Zealand; overseas students are pointed to TalkCampus."
+how = "Book through the counselling services page."
+limits = "Paid for by the student services fee; remote sessions are for students living in New Zealand."
+source = "https://www.massey.ac.nz/student-life/services-and-support-for-students/counselling-services/"
+checked = 2026-12-30

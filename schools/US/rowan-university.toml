@@ -1,0 +1,43 @@
+name = "Rowan University"
+country = "US"
+website = "https://www.rowan.edu"
+
+[[offers]]
+name = "New York Times All Access"
+category = "news"
+summary = "Full New York Times on web and app, including The Athletic, Wirecutter, Games and Food."
+who = "Current Rowan community with a valid NetID."
+how = "Activate through the library's database page, then validate with your Rowan email."
+limits = "If you already pay for a personal subscription, cancel it first."
+source = "https://libguides.rowan.edu/az/new-york-times-all-access"
+checked = 2026-12-30
+
+[[offers]]
+name = "MATLAB, Simulink and Microsoft 365"
+category = "software"
+summary = "MATLAB with Simulink and training, plus the full Office suite, for your own computer."
+who = "Students, faculty and staff; some employee limits apply to Microsoft 365."
+how = "Use the MATLAB portal and the links on the software downloads page."
+limits = "Microsoft 365 installs on up to five personal devices."
+source = "https://irt.rowan.edu/service-catalog/software/downloads/"
+checked = 2026-12-30
+
+[[offers]]
+name = "Adobe Express premium"
+category = "software"
+summary = "Premium features of the Adobe Express design tool."
+who = "Students, faculty and staff."
+how = "Log in at express.adobe.com with your Rowan email."
+limits = "Covers Adobe Express, not the full Creative Cloud."
+source = "https://irt.rowan.edu/service-catalog/software/downloads/"
+checked = 2026-12-30
+
+[[offers]]
+name = "The Shop food pantry"
+category = "food"
+summary = "Campus food pantry and resource centre with confidential support."
+who = "Any student with a valid Rowan ID; meant for those who cannot afford enough food."
+how = "Visit in opening hours with your ID, or email for another time."
+limits = "One visit and one shopping basket per week."
+source = "https://sites.rowan.edu/theshop/"
+checked = 2026-12-30

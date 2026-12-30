@@ -1,0 +1,14 @@
+name = "Nha Trang University"
+local_name = "Trường Đại học Nha Trang"
+country = "VN"
+website = "https://thuvien.ntu.edu.vn"
+
+[[offers]]
+name = "Basic library services"
+category = "library"
+summary = "Book loans, digital document downloads, study space and lookup computers listed as free services."
+who = "Library users who have been granted borrowing rights."
+how = "Get library access activated, then borrow at the desk or self-service machine."
+limits = "Newspapers, theses and dissertations are read on site only; the page was first posted in 2018."
+source = "https://thuvien.ntu.edu.vn/contentbrowser.aspx?contentid=375"
+checked = 2026-12-30

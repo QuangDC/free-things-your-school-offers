@@ -1,0 +1,23 @@
+name = "Rochester Institute of Technology"
+country = "US"
+website = "https://www.rit.edu"
+
+[[offers]]
+name = "LinkedIn Learning"
+category = "learning"
+summary = "Online course library covering software, business and creative skills."
+who = "Current students and employees."
+how = "Sign in with your RIT username and password, following the library guide."
+limits = "Needs an active RIT account."
+source = "https://infoguides.rit.edu/linkedinlearning"
+checked = 2026-12-30
+
+[[offers]]
+name = "SHED Makerspace Creativity Grant"
+category = "hardware"
+summary = "Money for tools and materials so students can build a creative or problem-solving project."
+who = "All RIT students, alone or in teams."
+how = "Apply online during the fall or spring application window."
+limits = "Competitive: 7 to 10 awards a semester, up to $500 at first; winners attend training and present their project."
+source = "https://www.rit.edu/shed/makerspaces"
+checked = 2026-12-30

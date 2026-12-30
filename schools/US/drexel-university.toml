@@ -1,0 +1,43 @@
+name = "Drexel University"
+country = "US"
+website = "https://drexel.edu"
+
+[[offers]]
+name = "Philadelphia Art Museum student membership"
+category = "culture"
+summary = "A free one-year student membership at the city's main art museum."
+who = "Drexel students."
+how = "Show your student ID and Drexel email at the museum admissions desk."
+limits = "Lasts one year; terms as reported in November 2025."
+source = "https://drexel.edu/news/archive/2025/November/how-to-use-dragoncard"
+checked = 2026-12-30
+
+[[offers]]
+name = "Free Penn Museum entry on weekday afternoons"
+category = "culture"
+summary = "Free entry to the nearby museum of human history."
+who = "DragonCard holders."
+how = "Show your DragonCard at the entrance."
+limits = "Only 3 to 5 p.m., Tuesday to Friday; as reported in November 2025."
+source = "https://drexel.edu/news/archive/2025/November/how-to-use-dragoncard"
+checked = 2026-12-30
+
+[[offers]]
+name = "Newspapers and journals online"
+category = "news"
+summary = "Library access to titles such as the Philadelphia Inquirer and Financial Times."
+who = "Members of the Drexel community."
+how = "Use the library's online access; no physical card needed."
+limits = "Only the titles the library subscribes to."
+source = "https://drexel.edu/news/archive/2025/November/how-to-use-dragoncard"
+checked = 2026-12-30
+
+[[offers]]
+name = "Laptop and power charger kiosk"
+category = "hardware"
+summary = "Borrow a laptop or power charger from a self-service kiosk in the library."
+who = "Drexel students."
+how = "Use the kiosk in the Dragons' Learning Den or ask at the Hagerty Library service desk."
+limits = "Short-term use inside the library only."
+source = "https://library.drexel.edu/services/printing-scanning-computing"
+checked = 2026-12-30

@@ -1,0 +1,23 @@
+name = "Missouri State University"
+country = "US"
+website = "https://www.missouristate.edu"
+
+[[offers]]
+name = "Bearisters legal advice"
+category = "other"
+summary = "Meet a local attorney for legal advice without paying."
+who = "Currently enrolled students."
+how = "Call the Dean of Students Office to book."
+limits = "Book by 2 p.m. the day before; slots follow the attorney schedule."
+source = "https://www.missouristate.edu/DOS/bearisters.htm"
+checked = 2026-12-30
+
+[[offers]]
+name = "LinkedIn Learning"
+category = "learning"
+summary = "Free access to LinkedIn Learning's online course library."
+who = "All students and employees."
+how = "Sign in with your Missouri State account."
+limits = "Needs an active university account."
+source = "https://www.missouristate.edu/Human/linkedin-learning.htm"
+checked = 2026-12-30

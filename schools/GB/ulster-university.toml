@@ -1,0 +1,22 @@
+name = "Ulster University"
+country = "GB"
+website = "https://www.ulster.ac.uk"
+
+[[offers]]
+name = "UUSU Advice Bureau"
+category = "other"
+summary = "Independent advisers help with appeals, complaints, housing problems and wellbeing issues."
+who = "Ulster University students."
+how = "Contact the Students' Union Advice Bureau."
+source = "https://www.uusu.org/advice/"
+checked = 2026-12-30
+
+[[offers]]
+name = "Lifestyle Hub essentials and Food Bank fridges"
+category = "food"
+summary = "Non-perishable food, stationery and hygiene items, plus surplus campus sandwiches in Students' Union fridges."
+who = "Students facing food insecurity."
+how = "Go to the University's Lifestyle Hub, or the fridges in the Students' Union social spaces."
+limits = "Meant for students struggling to afford food; the page gives no opening hours or quantities."
+source = "https://www.uusu.org/impact-25/actions-on-uu-students-basic-needs/"
+checked = 2026-12-30

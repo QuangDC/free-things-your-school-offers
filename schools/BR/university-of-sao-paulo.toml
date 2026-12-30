@@ -1,0 +1,24 @@
+name = "University of São Paulo"
+local_name = "Universidade de São Paulo"
+country = "BR"
+website = "https://www5.usp.br"
+
+[[offers]]
+name = "BUSP bus pass to the metro"
+category = "transport"
+summary = "A USP transit card covers the circular buses linking the main campus with Butantã metro station."
+who = "USP students, teachers and staff at the São Paulo main campus."
+how = "Request the Bilhete USP in your USP student system under Cartão USP."
+limits = "Valid only on certain campus circular lines, with limited use."
+source = "https://www.fea.usp.br/fea/bilhete-unico-e-busp"
+checked = 2026-12-30
+
+[[offers]]
+name = "Emergency free meals at university restaurants"
+category = "food"
+summary = "Students granted emergency food aid eat at USP's restaurants without paying."
+who = "USP students approved for emergency food aid."
+how = "Apply for emergency aid as described on the student support (PRIP) pages."
+limits = "Needs approval and lasts six months; other students pay a subsidised price."
+source = "https://prip.usp.br/servicos/alimentacao/"
+checked = 2026-12-30

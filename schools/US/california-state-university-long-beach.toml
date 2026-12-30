@@ -1,0 +1,33 @@
+name = "California State University, Long Beach"
+country = "US"
+website = "https://www.csulb.edu"
+
+[[offers]]
+name = "LinkedIn Learning"
+category = "learning"
+summary = "Video courses on business, technology and creative skills."
+who = "CSULB students."
+how = "Select the LinkedIn Learning icon on the campus single sign-on dashboard."
+limits = "Needs an active campus login."
+source = "https://www.csulb.edu/academic-technology-services/academic-technology-resources-for-students"
+checked = 2026-12-30
+
+[[offers]]
+name = "Student Virtual Lab"
+category = "cloud"
+summary = "Remote access day and night to licensed programs including SPSS, MATLAB and ArcGIS."
+who = "CSULB students."
+how = "Open the Student Virtual Lab from the student technology page."
+limits = "Programs run remotely rather than on your own computer."
+source = "https://www.csulb.edu/academic-technology-services/academic-technology-resources-for-students"
+checked = 2026-12-30
+
+[[offers]]
+name = "Bike U-lock for registering your bike"
+category = "transport"
+summary = "Campus police give you a U-lock when you register a bicycle or e-bike."
+who = "Students, staff and faculty."
+how = "Submit the bike registration form, then collect the lock at the University Police lobby."
+limits = "Limited quantity, first come, first served."
+source = "https://www.csulb.edu/university-police/bike-u-lock-program"
+checked = 2026-12-30

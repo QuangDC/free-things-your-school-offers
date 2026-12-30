@@ -1,0 +1,53 @@
+name = "Massachusetts Institute of Technology"
+country = "US"
+website = "https://www.mit.edu"
+
+[[offers]]
+name = "Student Lending Art Program"
+category = "culture"
+summary = "Borrow an original artwork from the List Visual Arts Center's collection of over 500 works."
+who = "Current MIT undergraduate and graduate students."
+how = "Enter the online lottery, which in 2026 opened on August 31."
+limits = "Once a year by lottery; the 2026 round has closed."
+source = "https://listart.mit.edu/exhibitions/2026-student-lending-art-program-exhibition-lottery"
+checked = 2026-12-30
+
+[[offers]]
+name = "Free entry to three Boston art museums"
+category = "culture"
+summary = "The Arts at MIT pays for admission to three major Boston museums, including the Museum of Fine Arts."
+who = "MIT students, faculty and staff."
+how = "Reserve online or show your MIT ID at the desk, depending on the museum."
+limits = "MFA tickets are same-day and in person only; the Gardner Museum allows one admission per MIT ID."
+source = "https://arts.mit.edu/opportunities/arts-access/"
+checked = 2026-12-30
+
+[[offers]]
+name = "New York Times digital subscription, with The Athletic"
+category = "news"
+summary = "MIT Libraries covers a personal New York Times digital account that also includes The Athletic."
+who = "All MIT students, faculty and staff."
+how = "Sign up with your MIT email by following the MIT Libraries news guide."
+limits = "Student access ends at the graduation date you enter, and The Athletic part is renewed yearly."
+source = "https://libguides.mit.edu/news/NYT"
+checked = 2026-12-30
+
+[[offers]]
+name = "Wall Street Journal digital subscription"
+category = "news"
+summary = "MIT Libraries provides an electronic Wall Street Journal subscription for the campus community."
+who = "All MIT students, faculty and staff."
+how = "Create an MIT account at wsj.com/MIT, after cancelling any personal subscription."
+limits = "Digital only, and student accounts last until graduation."
+source = "https://libguides.mit.edu/news/wsj"
+checked = 2026-12-30
+
+[[offers]]
+name = "Adobe Creative Cloud, MATLAB, SolidWorks and other software"
+category = "software"
+summary = "MIT's IT department supplies creative, office and engineering software that students do not pay for."
+who = "MIT students."
+how = "Get it through MIT Information Systems and Technology (IS&T)."
+limits = "The overview page gives no per-product terms, so check each licence."
+source = "https://ist.mit.edu/start-students"
+checked = 2026-12-30

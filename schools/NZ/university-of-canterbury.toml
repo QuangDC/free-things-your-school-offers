@@ -1,0 +1,33 @@
+name = "University of Canterbury"
+country = "NZ"
+website = "https://www.canterbury.ac.nz"
+
+[[offers]]
+name = "Read & Write support software"
+category = "software"
+summary = "TextHelp tool that helps with reading, understanding and remembering course material."
+who = "All UC students."
+how = "Sign up through the assistive technology page."
+limits = "No diagnosis or special status is mentioned as a requirement."
+source = "https://www.canterbury.ac.nz/study/study-support-info/study-support/assistive-technology/assistive-technologies"
+checked = 2026-12-30
+
+[[offers]]
+name = "One terabyte of OneDrive storage"
+category = "storage"
+summary = "Up to one terabyte of cloud storage that syncs across your devices."
+who = "UC students."
+how = "Sign in to OneDrive with your UC Office 365 account."
+limits = "Capped at one terabyte and tied to your student account."
+source = "https://www.canterbury.ac.nz/life/it-logins-and-tools"
+checked = 2026-12-30
+
+[[offers]]
+name = "Health Centre counselling"
+category = "health"
+summary = "Appointments with the counselling team at the UC Health Centre."
+who = "All domestic students; international students are usually covered by insurance."
+how = "Book through Health Centre reception."
+limits = "International students depend on their insurance policy, and there can be a wait. Cancelling with less than 24 hours notice may cost a fee of $10."
+source = "https://www.canterbury.ac.nz/life/support-and-wellbeing/uc-health-centre/health-centre-services/counselling"
+checked = 2026-12-30

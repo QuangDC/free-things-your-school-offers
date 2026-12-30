@@ -1,0 +1,14 @@
+name = "University of Information Technology, VNU-HCM"
+local_name = "Trường Đại học Công nghệ Thông tin, ĐHQG-HCM"
+country = "VN"
+website = "https://thuvien.uit.edu.vn"
+
+[[offers]]
+name = "Shared VNU-HCM library databases"
+category = "library"
+summary = "Access to the electronic databases shared across the VNU-HCM library system."
+who = "UIT undergraduates in their first year, and lecturers and staff."
+how = "Use the library account built from your student ID; contact the VNU-HCM Central Library to extend."
+limits = "Free for the first year only for students, then 25,000 VND a year; postgraduates pay."
+source = "https://thuvien.uit.edu.vn/page/tai-khoan-thu-vien"
+checked = 2026-12-30

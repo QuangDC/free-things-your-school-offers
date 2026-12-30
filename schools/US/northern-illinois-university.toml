@@ -1,0 +1,43 @@
+name = "Northern Illinois University"
+country = "US"
+website = "https://www.niu.edu"
+
+[[offers]]
+name = "Students' Legal Assistance"
+category = "other"
+summary = "Campus lawyers give advice, advocacy and, when appropriate, court representation."
+who = "Current Northern Illinois University students."
+how = "Book an appointment with the office in the Peters Campus Life Building."
+limits = "Paid from student activity fees; you still pay court costs, fines and judgments."
+source = "https://www.niu.edu/legal/about/index.shtml"
+checked = 2026-12-30
+
+[[offers]]
+name = "Adobe Creative Cloud"
+category = "software"
+summary = "The full Adobe desktop and mobile suite, including Photoshop and Premiere Pro."
+who = "Current students, faculty and staff."
+how = "Some courses add it automatically; otherwise request a licence from the IT division."
+limits = "Access ends when you leave or graduate. Requested licences must be re-requested every year; automatic licences for key courses last only that semester."
+source = "https://www.niu.edu/doit/services/endpoint/adobe/adobe-creative-cloud.shtml"
+checked = 2026-12-30
+
+[[offers]]
+name = "Elburn train station shuttle"
+category = "transport"
+summary = "Free shuttle from campus to the Elburn Metra station for trains to Chicago."
+who = "Students, faculty and staff."
+how = "Show your OneCard; board at Locust Street and Normal Road."
+limits = "Covers the shuttle, not the Metra train ticket."
+source = "https://www.niu.edu/about/maps/bus.shtml"
+checked = 2026-12-30
+
+[[offers]]
+name = "Huskie Closet"
+category = "career"
+summary = "Free business and casual clothing and shoes."
+who = "Northern Illinois University students."
+how = "Visit the Huskie Closet, linked from the campus resource toolkit."
+limits = "The toolkit page does not state an item limit."
+source = "https://www.niu.edu/student-assistance/care-support/resource-toolkit.shtml"
+checked = 2026-12-30

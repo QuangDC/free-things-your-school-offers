@@ -1,0 +1,13 @@
+name = "University of Hawaiʻi at Mānoa"
+country = "US"
+website = "https://manoa.hawaii.edu"
+
+[[offers]]
+name = "U-Pass for city buses"
+category = "transport"
+summary = "Unlimited rides on all Honolulu city bus routes each semester."
+who = "Enrolled students who have paid the mandatory U-Pass fee."
+how = "Tap your Mānoa One Card with a HOLO number on the bus scanner."
+limits = "Paid through a compulsory fee; check first if you are a graduate or part-time student."
+source = "https://manoa.hawaii.edu/commuter/u-pass-and-holo-card/"
+checked = 2026-12-30

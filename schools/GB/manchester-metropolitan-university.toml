@@ -1,0 +1,23 @@
+name = "Manchester Metropolitan University"
+country = "GB"
+website = "https://www.mmu.ac.uk"
+
+[[offers]]
+name = "Self-service laptop loans (Windows and Mac)"
+category = "hardware"
+summary = "Borrow a laptop for one or seven days, with SPSS, Stata, EndNote and Microsoft 365 installed."
+who = "All students and staff."
+how = "Swipe your student ID at the lockers in the Library, Brooks building or School of Art, or reserve online."
+limits = "One laptop at a time, subject to availability; only seven-day loans come with a charger. Macs are at the School of Art; the Library and Brooks lockers hold Windows laptops."
+source = "https://www.mmu.ac.uk/about-us/professional-services/itd/devices/laptop-loans"
+checked = 2026-12-30
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "The full set of Microsoft Office apps for your own devices."
+who = "All students and staff."
+how = "Download it from the university's software download centre."
+limits = "No limits are stated on the page."
+source = "https://www.mmu.ac.uk/about-us/professional-services/itd/software/software-download-centre/office-365"
+checked = 2026-12-30

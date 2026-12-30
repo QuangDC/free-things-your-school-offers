@@ -1,0 +1,33 @@
+name = "University of Florida"
+country = "US"
+website = "https://www.ufl.edu"
+
+[[offers]]
+name = "Student Legal Services"
+category = "other"
+summary = "Advice and representation from attorneys, with no attorney's fees."
+who = "Students registered for at least six credits who pay Activity and Service Fees, or finishing a degree."
+how = "Complete the client intake form on the Student Legal Services website."
+limits = "Tied to a student fee; you pay court costs, and disputes with the university are excluded."
+source = "https://studentlegalservices.ufl.edu/eligibility-rules/"
+checked = 2026-12-30
+
+[[offers]]
+name = "Free notary service"
+category = "other"
+summary = "Get documents notarized in person or remotely."
+who = "Registered UF students with a valid Gator1 ID."
+how = "Walk in on a weekday with government-issued ID, or email the office for a remote session."
+limits = "Some documents are refused, including I-20s, and very long ones may carry a fee."
+source = "https://studentlegalservices.ufl.edu/services/"
+checked = 2026-12-30
+
+[[offers]]
+name = "Hitchcock Field & Fork Pantry"
+category = "food"
+summary = "Free groceries, including fresh vegetables, with no questions about need."
+who = "Any current student, faculty or staff member experiencing food insecurity."
+how = "Register for a PantrySoft account during your first visit."
+limits = "Each food group has a points limit per visit."
+source = "https://pantry.fieldandfork.ufl.edu/about/"
+checked = 2026-12-30

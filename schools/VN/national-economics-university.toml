@@ -1,0 +1,14 @@
+name = "National Economics University"
+local_name = "Đại học Kinh tế Quốc dân"
+country = "VN"
+website = "https://neu.edu.vn"
+
+[[offers]]
+name = "Microsoft 365 desktop apps"
+category = "software"
+summary = "Office apps to install on your own computer under the university's Microsoft licence."
+who = "NEU students with an NEU email account."
+how = "Sign in to Microsoft 365 with the NEU email, install Office, then activate it with the same account."
+limits = "Needs an NEU email and two-step verification at first email sign-in."
+source = "https://fit.neu.edu.vn/en/post/install-microsoft-365-and-sign-in-to-lms-student-portal-neu"
+checked = 2026-12-30

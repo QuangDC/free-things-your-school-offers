@@ -1,0 +1,63 @@
+name = "Adelaide University"
+country = "AU"
+website = "https://adelaide.edu.au"
+
+[[offers]]
+name = "Self-service laptop loans"
+category = "hardware"
+summary = "Borrow a laptop from a locker at most campus libraries."
+who = "Adelaide University students"
+how = "Use your student ID at a LapSafe unit and choose one or seven days."
+limits = "One laptop at a time, returned to the same campus; replacement fees may apply for late or damaged items."
+source = "https://adelaide.edu.au/library/study/"
+checked = 2026-12-30
+
+[[offers]]
+name = "iPad loans for up to 12 weeks"
+category = "hardware"
+summary = "Borrow an iPad with a case and charger for most of a term."
+who = "Library users at Adelaide University"
+how = "Collect it from Level 3 of the Barr Smith Library."
+limits = "Wiped after each loan, so back up your files. The page mentions no loan fee."
+source = "https://adelaide.edu.au/library/study/"
+checked = 2026-12-30
+
+[[offers]]
+name = "Equity long-term laptop loan"
+category = "hardware"
+summary = "Eligible students can keep a loan laptop for their whole degree."
+who = "Students who meet the equity criteria"
+how = "Apply through the program link on the finances page."
+limits = "Up to four years, eligibility applies. The page mentions no loan fee."
+source = "https://adelaide.edu.au/students/student-services/finances/"
+checked = 2026-12-30
+
+[[offers]]
+name = "Assignment feedback and study help"
+category = "learning"
+summary = "Quick written feedback on drafts via Studiosity at any hour, plus maths and academic writing help."
+who = "Adelaide University students."
+how = "Start from the Academic support page and choose Studiosity or a learning hub."
+limits = "The 24/7 Study Assist chat is AI-powered; the page states no submission cap."
+source = "https://adelaide.edu.au/students/student-services/academic-support/"
+checked = 2026-12-30
+
+[[offers]]
+name = "Peer Assisted Study Sessions"
+category = "learning"
+summary = "Weekly revision sessions led by students who have already done well in the subject."
+who = "Students in subjects that have sessions."
+how = "Find Peer Assisted Study Sessions on the Academic support page."
+limits = "Depends on whether your subject has a session."
+source = "https://adelaide.edu.au/students/student-services/academic-support/"
+checked = 2026-12-30
+
+[[offers]]
+name = "Counselling on campus, online or by phone"
+category = "health"
+summary = "Confidential short-term counselling and wellbeing support, including at regional campuses."
+who = "Adelaide University students."
+how = "Book through the Student wellbeing and safety page."
+limits = "Short-term and solution focused; staff help plan longer-term options."
+source = "https://adelaideuni.edu.au/students/student-services/health-and-wellbeing/"
+checked = 2026-12-30

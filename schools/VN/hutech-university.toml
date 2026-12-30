@@ -1,0 +1,14 @@
+name = "HUTECH University"
+local_name = "Trường Đại học Công nghệ TP.HCM"
+country = "VN"
+website = "https://www.hutech.edu.vn"
+
+[[offers]]
+name = "Annual student health check"
+category = "health"
+summary = "Yearly on-campus check-up covering general, eye, ENT and dental exams plus a doctor's advice."
+who = "All currently enrolled HUTECH students."
+how = "Go to the announced campus room on the day with your national ID card and residence details in VNeID."
+limits = "Runs on set dates once a year; the 2026 rounds were in September."
+source = "https://www.hutech.edu.vn/phongctsv/tin-tuc-su-kien/14635125-hutech-to-chuc-kham-suc-khoe-mien-phi-danh-cho-sinh-vien-toan-truong"
+checked = 2026-12-30

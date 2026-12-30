@@ -1,0 +1,14 @@
+name = "Phenikaa University"
+local_name = "Đại học Phenikaa"
+country = "VN"
+website = "https://phenikaa-uni.edu.vn"
+
+[[offers]]
+name = "Microsoft 365 A3 with OneDrive"
+category = "software"
+summary = "Licensed offline Office apps plus Teams and a small OneDrive space."
+who = "Phenikaa students with a school account."
+how = "Sign in at office.com with the student account and download Office."
+limits = "OneDrive is listed at 5 GB; the handbook lists it as a student service rather than using the word free."
+source = "https://sotaysv.phenikaa-uni.edu.vn/home/ii.-cuoc-song-sinh-vien/6.-trung-tam-cong-nghe-thong-tin/6.1.-thong-tin-chung"
+checked = 2026-12-30

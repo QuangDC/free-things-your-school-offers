@@ -1,0 +1,63 @@
+name = "Virginia Commonwealth University"
+country = "US"
+website = "https://www.vcu.edu"
+
+[[offers]]
+name = "RamBikes free bike rental"
+category = "transport"
+summary = "Borrow a bike with lock, helmet and lights; basic assembly and tune-ups are also free."
+who = "Students, faculty and staff with a valid VCUCard"
+how = "Take your VCUCard to the RamBikes shop at 1106 W. Broad St."
+limits = "Each rental lasts 48 hours."
+source = "https://news.vcu.edu/article/2025/10/the-perks-of-being-a-vcucard-holder"
+checked = 2026-12-30
+
+[[offers]]
+name = "The Workshop equipment loans"
+category = "hardware"
+summary = "Borrow cameras, microphones, projectors, 3D scanners, telescopes and even metal detectors."
+who = "VCU students, faculty and staff"
+how = "Check availability online, then collect from The Workshop in Cabell Library's basement."
+limits = "One week, first come first served, no renewals."
+source = "https://library.vcu.edu/spaces-tech/the-workshop/equipment-loan/"
+checked = 2026-12-30
+
+[[offers]]
+name = "Personal accounts for four major newspapers"
+category = "news"
+summary = "Free online accounts for the New York Times, Washington Post, Wall Street Journal and Financial Times."
+who = "Students, faculty and staff"
+how = "Follow the VCU Libraries guide on creating personal news accounts."
+limits = "Each paper needs its own account sign-up."
+source = "https://news.vcu.edu/article/2025/10/the-perks-of-being-a-vcucard-holder"
+checked = 2026-12-30
+
+[[offers]]
+name = "Suit Yourself Closets and free headshots"
+category = "career"
+summary = "Keep gently used professional clothes, get styling help, and have a professional headshot taken."
+who = "VCU students"
+how = "Visit the closet on either campus; both services are run by Career Services."
+limits = "Up to six items per visit and two visits a month."
+source = "https://news.vcu.edu/article/2025/10/the-perks-of-being-a-vcucard-holder"
+checked = 2026-12-30
+
+[[offers]]
+name = "Adobe Creative Cloud"
+category = "software"
+summary = "Student Adobe subscription with apps such as Photoshop, InDesign and After Effects."
+who = "Students enrolled in at least one credit-bearing class"
+how = "Follow the start-up steps at adobe.vcu.edu."
+limits = "Requires current enrolment in a credit-bearing class."
+source = "https://news.vcu.edu/article/2025/10/the-perks-of-being-a-vcucard-holder"
+checked = 2026-12-30
+
+[[offers]]
+name = "Free rides on GRTC city buses"
+category = "transport"
+summary = "Ride any Richmond city bus free, including the Pulse line between the two campuses."
+who = "Students, faculty and staff"
+how = "Board a GRTC bus; check VCU Parking and Transportation for any ID steps."
+limits = "Covers GRTC buses; the page lists no other conditions."
+source = "https://www.vcu.edu/campus-life/around-campus/"
+checked = 2026-12-30

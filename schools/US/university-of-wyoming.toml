@@ -1,0 +1,33 @@
+name = "University of Wyoming"
+country = "US"
+website = "https://www.uwyo.edu"
+
+[[offers]]
+name = "New York Times All Access"
+category = "news"
+summary = "Library subscription covering news, Games, Cooking, Wirecutter and The Athletic."
+who = "University of Wyoming students and employees."
+how = "Activate through University of Wyoming Libraries."
+limits = "Provided through several separate New York Times apps. Follow activation steps at https://uwyo.libguides.com/newspapers. Wyoming community college students are covered too."
+source = "https://www.uwyo.edu/news/2026/10/uw-libraries-upgrades-new-york-times-access-to-include-games-cooking-wirecutter-and-the-athletic.html"
+checked = 2026-12-30
+
+[[offers]]
+name = "Student Legal Services"
+category = "other"
+summary = "Confidential help from an attorney on a wide range of legal issues."
+who = "Students who pay the student government fee."
+how = "Contact the Student Legal Services office."
+limits = "Paid for by student fees, so students who do not pay the fee are not covered. Email the completed intake form to the office. Generally students enrolled in 4+ credit hours satisfy the fee requirement."
+source = "https://www.uwyo.edu/studentatty/index.html"
+checked = 2026-12-30
+
+[[offers]]
+name = "ChemOffice Professional and Autodesk"
+category = "software"
+summary = "Chemistry drawing and analysis software plus Autodesk design tools, alongside Microsoft Office."
+who = "University of Wyoming students."
+how = "Follow the links in the student section of the campus software page."
+limits = "Each product has its own sign-up steps. MATLAB and Simulink are also provided to all students."
+source = "https://www.uwyo.edu/software/"
+checked = 2026-12-30

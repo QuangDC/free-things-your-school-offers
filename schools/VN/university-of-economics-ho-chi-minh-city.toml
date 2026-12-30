@@ -1,0 +1,34 @@
+name = "University of Economics Ho Chi Minh City"
+local_name = "Đại học Kinh tế TP. Hồ Chí Minh"
+country = "VN"
+website = "https://ueh.edu.vn"
+
+[[offers]]
+name = "Psychological counselling"
+category = "health"
+summary = "Sessions with a counsellor for stress and mental health concerns."
+who = "UEH students."
+how = "Register online or in person at the DSA student support office."
+limits = "The page states no session cap."
+source = "https://future.ueh.edu.vn/335-ho-tro-suc-khoe-tinh-than-cho-sinh-vien/"
+checked = 2026-12-30
+
+[[offers]]
+name = "UEH Shuttle Bus tickets for students with disabilities"
+category = "transport"
+summary = "Free inter-campus shuttle tickets for learners with disabilities."
+who = "Students with disabilities who have classes at the Nguyen Van Linh campus."
+how = "Book in the Shuttle Bus UEH app or contact the DSA office."
+limits = "Other students pay a fare; the policy page is dated February 2023."
+source = "https://dsa.ueh.edu.vn/ho-tro-nguoi-hoc-khuyet-tat-cac-truong-hop-dot-xuat/ho-tro-nguoi-hoc-khuyet-tat/ueh-mien-phi-su-dung-dich-vu-shuttle-bus-cho-nguoi-hoc-khuyet-tat/"
+checked = 2026-12-30
+
+[[offers]]
+name = "Smart Library data sets and e-journals"
+category = "library"
+summary = "Library access to e-book and journal databases plus Statista, FiinPro-X and LSEG Workspace."
+who = "UEH students using a UEH email account."
+how = "Log in to the library site or app with the UEH email; book a slot for the financial data sets."
+limits = "Two of the financial data sets need a booking; the page does not mention any fee."
+source = "https://nhaphoc.ueh.edu.vn/dinh-huong-sau-nhap-hoc/hoc-tap-tai-ueh/khai-thac-nguon-hoc-lieu/khai-thac-nguon-hoc-lieu-tai-ueh/"
+checked = 2026-12-30

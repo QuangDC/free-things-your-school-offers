@@ -1,0 +1,23 @@
+name = "University of New Hampshire"
+country = "US"
+website = "https://www.unh.edu"
+
+[[offers]]
+name = "Library of Things, including a telescope"
+category = "library"
+summary = "Borrow GoPro, 360 and DSLR cameras, a telescope, microphones, umbrellas and laptops."
+who = "UNH library account holders."
+how = "Borrow from a library information desk; renew through your library account."
+limits = "Items differ between the Dimond, Kingsbury and Manchester libraries. The telescope and cameras are listed under Dimond Library."
+source = "https://library.unh.edu/services/computers-printing/equipment"
+checked = 2026-12-30
+
+[[offers]]
+name = "Semester laptop loan"
+category = "hardware"
+summary = "A loaner laptop for a full semester."
+who = "Undergraduate and graduate students who cannot afford the technology they need."
+how = "Fill in the Loaner Laptop Request Form."
+limits = "Needs approval each semester; stock is low and there is a waitlist."
+source = "https://students.unh.edu/support-advocacy/basic-needs/additional-resources"
+checked = 2026-12-30

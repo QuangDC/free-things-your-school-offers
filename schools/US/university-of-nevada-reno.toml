@@ -1,0 +1,43 @@
+name = "University of Nevada, Reno"
+country = "US"
+website = "https://www.unr.edu"
+
+[[offers]]
+name = "Ed-Pass bus rides"
+category = "transport"
+summary = "Ride any regional transit bus route in the Reno area with your campus card."
+who = "Students, faculty and staff."
+how = "Use your WolfCard when boarding."
+limits = "Covers buses run by the Regional Transportation Commission of Washoe County."
+source = "https://www.unr.edu/parking/alternative-transportation"
+checked = 2026-12-30
+
+[[offers]]
+name = "Five daily parking permits for non-drivers"
+category = "transport"
+summary = "People who usually bus, bike, walk or carpool get parking permits for days they must drive."
+who = "Campus members registered as alternative transportation users."
+how = "Register with Parking Services."
+limits = "Five days per academic year, in certain parking zones only."
+source = "https://www.unr.edu/parking/alternative-transportation"
+checked = 2026-12-30
+
+[[offers]]
+name = "VR, camera and audio equipment loans"
+category = "hardware"
+summary = "Borrow virtual reality kits, video and still cameras, lighting, audio gear and maker supplies."
+who = "Students, faculty and staff with a valid university ID."
+how = "Reserve through the library's @One media desk or DeLaMare Library."
+limits = "Short-term loans for university-related work; some items require training."
+source = "https://library.unr.edu/lendable-technology/"
+checked = 2026-12-30
+
+[[offers]]
+name = "Pack Rides"
+category = "transport"
+summary = "A campus ride service that gets students where they need to go safely."
+who = "University of Nevada, Reno students."
+how = "See the student engagement support services page to request a ride."
+limits = "Service area and hours apply. Request a ride in the PackTransport app (https://www.unr.edu/pack-rides). Rides are to and from campus for academic activities, plus a weekend shopping shuttle."
+source = "https://www.unr.edu/student-engagement/support-services"
+checked = 2026-12-30

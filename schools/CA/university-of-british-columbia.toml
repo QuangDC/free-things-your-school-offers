@@ -1,0 +1,33 @@
+name = "University of British Columbia"
+country = "CA"
+website = "https://www.ubc.ca"
+
+[[offers]]
+name = "Museum of Anthropology admission"
+category = "culture"
+summary = "Free general admission to the university's Museum of Anthropology in Vancouver."
+who = "UBC students, staff and faculty."
+how = "Ask for the UBC student rate at the museum admissions desk."
+limits = "Covers general admission only."
+source = "https://moa.ubc.ca/faq/"
+checked = 2026-12-30
+
+[[offers]]
+name = "AMS group tutoring"
+category = "learning"
+summary = "Drop-in group tutoring from the student society for a range of first and second-year courses."
+who = "UBC students taking the covered courses."
+how = "Check the AMS tutoring page for the schedule and drop in at the AMS Nest."
+limits = "Set weekly hours in term; private tutoring sessions cost money."
+source = "https://www.ams.ubc.ca/support-services/student-services/tutoring/"
+checked = 2026-12-30
+
+[[offers]]
+name = "AMS Peer Support and harm reduction"
+category = "health"
+summary = "Confidential one-to-one talks with trained student volunteers, plus harm reduction services."
+who = "UBC students."
+how = "Contact AMS Peer Support through its page."
+limits = "Support comes from trained student volunteers."
+source = "https://www.ams.ubc.ca/support-services/student-services/peer-support/"
+checked = 2026-12-30

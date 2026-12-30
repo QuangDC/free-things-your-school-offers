@@ -1,0 +1,53 @@
+name = "University of Manchester"
+country = "GB"
+website = "https://www.manchester.ac.uk"
+
+[[offers]]
+name = "Free 147 and 41 buses to the city centre"
+category = "transport"
+summary = "Free bus rides between campus and Piccadilly or Victoria stations."
+who = "University students and staff, and Students' Union staff."
+how = "Show valid University ID when boarding."
+limits = "Monday to Friday only, and only for trips between the University and the city centre."
+source = "https://www.manchester.ac.uk/about/social-responsibility/environmental-sustainability/sustainability-on-campus/travel-and-transport/student-travel/"
+checked = 2026-12-30
+
+[[offers]]
+name = "Free eye tests and contact lens fittings"
+category = "health"
+summary = "The University's optometry clinic gives students full eye examinations and contact lens fittings."
+who = "All students over 18."
+how = "Contact the main optometry clinic reception to book."
+limits = "By appointment; the page does not mention free glasses or lenses."
+source = "https://www.studentsupport.manchester.ac.uk/finances/unexpected-financial-need/"
+checked = 2026-12-30
+
+[[offers]]
+name = "Community fridge and SU Eats meal kits"
+category = "food"
+summary = "The Students' Union gives out free food from a fridge at The Nest and runs meal kit giveaways."
+who = "University of Manchester students."
+how = "Visit The Nest, and watch for SU Eats giveaways."
+limits = "Meal kits come through occasional giveaways; the page gives no quantities."
+source = "https://www.studentsupport.manchester.ac.uk/finances/unexpected-financial-need/"
+checked = 2026-12-30
+
+[[offers]]
+name = "Free breakfasts at the Learning Commons and in exam season"
+category = "food"
+summary = "Free Wednesday breakfasts at the Alan Gilbert Learning Commons, plus School breakfasts and snacks during exams."
+who = "University of Manchester students."
+how = "Check Student News or ask at your local Student Support Hub."
+limits = "School breakfasts run around exams and assessments, and what is offered varies by School."
+source = "https://www.studentsupport.manchester.ac.uk/finances/unexpected-financial-need/"
+checked = 2026-12-30
+
+[[offers]]
+name = "AppsAnywhere study software"
+category = "software"
+summary = "A portal that streams over 100 study apps on campus PCs, with some also usable on your own computer."
+who = "University of Manchester students."
+how = "Log in to the AppsAnywhere portal, linked from the support page in Connect."
+limits = "Own-device use is Windows only, within the UK, and covers only some apps."
+source = "https://studentnews.manchester.ac.uk/2025/09/22/your-software-your-way-discover-whats-new-with-appsanywhere/"
+checked = 2026-12-30

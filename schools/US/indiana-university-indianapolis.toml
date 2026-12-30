@@ -1,0 +1,33 @@
+name = "Indiana University Indianapolis"
+country = "US"
+website = "https://indianapolis.iu.edu"
+
+[[offers]]
+name = "IUanyWare and IUware software"
+category = "software"
+summary = "Stream or download titles such as Adobe Creative Cloud and Microsoft Office."
+who = "Indiana University students, including those in Indianapolis."
+how = "Use IUanyWare to stream apps or IUware to download them."
+limits = "Needs a university login; available titles can vary."
+source = "https://learning.iu.edu/find-resources/resources_campus.html"
+checked = 2026-12-30
+
+[[offers]]
+name = "UITS IT Training"
+category = "learning"
+summary = "Self-paced online technology courses, some leading to a digital certification."
+who = "Indiana University students, including those in Indianapolis."
+how = "Go to UITS IT Training from the university's Learning site."
+limits = "Online and self-paced."
+source = "https://learning.iu.edu/find-resources/resources_campus.html"
+checked = 2026-12-30
+
+[[offers]]
+name = "Paws' Pantry"
+category = "food"
+summary = "Free groceries, hygiene products and household items on campus."
+who = "Students, staff and faculty with a valid CrimsonCard; no income test."
+how = "Register on the pantry portal and book a visit at least 24 hours ahead."
+limits = "One 15-minute visit a week."
+source = "https://studentaffairs.indianapolis.iu.edu/care-support/paws-pantry.html"
+checked = 2026-12-30

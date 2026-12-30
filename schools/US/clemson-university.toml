@@ -1,0 +1,13 @@
+name = "Clemson University"
+country = "US"
+website = "https://www.clemson.edu"
+
+[[offers]]
+name = "Adobe Studio and Makerspace"
+category = "hardware"
+summary = "Use 3D printers and video and audio studios, with one-to-one help from trained interns."
+who = "The Clemson community, including students"
+how = "Visit the fifth floor of Cooper Library, or reserve the video or audio studio."
+limits = "Help is available during the studio's open hours."
+source = "https://libraries.clemson.edu/creative-spaces/adobe-digital-studio/"
+checked = 2026-12-30

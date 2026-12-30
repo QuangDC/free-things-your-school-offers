@@ -1,0 +1,13 @@
+name = "Liverpool Hope University"
+country = "GB"
+website = "https://www.hope.ac.uk"
+
+[[offers]]
+name = "Inter-campus shuttle bus"
+category = "transport"
+summary = "Weekday daytime bus linking Hope Park, Creative Campus and Aigburth Park."
+who = "Students travelling between the campuses."
+how = "Check the timetable and show your student ID card to the driver."
+limits = "Weekdays in term time; no service 22 March to 2 April 2027."
+source = "https://www.hope.ac.uk/gateway/shuttlebus/"
+checked = 2026-12-30

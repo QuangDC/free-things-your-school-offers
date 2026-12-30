@@ -1,0 +1,23 @@
+name = "Howard University"
+country = "US"
+website = "https://howard.edu"
+
+[[offers]]
+name = "Nourish HU student pantry"
+category = "food"
+summary = "Free food plus hygiene items, school supplies and cleaning products."
+who = "Currently enrolled Howard students experiencing food insecurity."
+how = "Book an appointment through Student Affairs."
+limits = "By appointment only."
+source = "https://studentaffairs.howard.edu/pantry"
+checked = 2026-12-30
+
+[[offers]]
+name = "Free software bundle"
+category = "software"
+summary = "Get Adobe Express, MATLAB, Mathematica, Microsoft 365, NVivo, SAS and SPSS."
+who = "Howard students, faculty and staff."
+how = "Submit a ticket to the ETS service desk online, by email or at the walk-up desk."
+limits = "The list was published for fall 2025, so confirm that a title is still offered."
+source = "https://technology.howard.edu/articles/unlock-your-free-tech-tools-today"
+checked = 2026-12-30

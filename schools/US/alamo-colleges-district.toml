@@ -1,0 +1,33 @@
+name = "Alamo Colleges District"
+country = "US"
+website = "https://www.alamo.edu"
+
+[[offers]]
+name = "3 for Free museum admission"
+category = "culture"
+summary = "Free entry to the McNay, the San Antonio Museum of Art and the Witte Museum in San Antonio."
+who = "Students and employees of the district's five colleges."
+how = "Show your Alamo Colleges ID at the museum."
+limits = "Paid exhibitions at the McNay are not included."
+source = "https://www.alamo.edu/3forfree"
+checked = 2026-12-30
+
+[[offers]]
+name = "VIA U-PASS"
+category = "transport"
+summary = "Unlimited rides on San Antonio's VIA buses and the VIA Link on-demand service all semester."
+who = "Current academic students, faculty and staff."
+how = "Sign up with your college email and use the VIA goMobile+ app."
+limits = "Paid by the compulsory Campus Access Fee; dual credit, continuing education and community class students are excluded."
+source = "https://www.alamo.edu/VIA"
+checked = 2026-12-30
+
+[[offers]]
+name = "Loaner laptops"
+category = "hardware"
+summary = "Borrow a laptop to do your coursework through the semester."
+who = "Alamo Colleges students."
+how = "Request one from your home college's IT department."
+limits = "It is a loan; ask your college about return dates and supply."
+source = "https://www.alamo.edu/experience-the-alamo-colleges/current-students/student-resource-hub/"
+checked = 2026-12-30

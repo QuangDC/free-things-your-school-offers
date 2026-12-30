@@ -1,0 +1,33 @@
+name = "University of Nevada, Las Vegas"
+country = "US"
+website = "https://www.unlv.edu"
+
+[[offers]]
+name = "Student sports tickets"
+category = "culture"
+summary = "One ticket to each campus sporting event, including Running Rebels basketball."
+who = "UNLV students."
+how = "See the recreational resources page for ticket details."
+limits = "One ticket per student per event; a guest ticket is discounted, not free."
+source = "https://www.unlv.edu/gpsa/recreational-resources"
+checked = 2026-12-30
+
+[[offers]]
+name = "New York Times academic pass"
+category = "news"
+summary = "Digital access to NYTimes.com for the length of your degree."
+who = "UNLV students and faculty."
+how = "Go to Access NYT, pick UNLV and register with your university email."
+limits = "Student access ends on December 31 of the graduation year; archive use for 1923-1980 is limited. Staff are also covered; Crosswords apps and Premium Crosswords are excluded."
+source = "https://guides.library.unlv.edu/today/nytpass"
+checked = 2026-12-30
+
+[[offers]]
+name = "Basic Needs Program, including graduation regalia"
+category = "other"
+summary = "Food, hygiene products, school supplies, clothing and even commencement regalia for students in need."
+who = "Any UNLV student facing food, housing or basic needs insecurity."
+how = "Contact the Basic Needs Program listed on the student page."
+limits = "For students experiencing hardship."
+source = "https://www.unlv.edu/students"
+checked = 2026-12-30

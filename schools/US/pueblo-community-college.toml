@@ -1,0 +1,13 @@
+name = "Pueblo Community College"
+country = "US"
+website = "https://pueblocc.edu"
+
+[[offers]]
+name = "Career Closet"
+category = "career"
+summary = "Professional clothes for interviews, career fairs and other work events."
+who = "Pueblo Community College students."
+how = "Contact the Career Center for an appointment; the closet is in the Academic Building on the Orman Campus."
+limits = "Located on the Orman Campus only, according to the page."
+source = "https://pueblocc.edu/support-success/career-services/career-closet"
+checked = 2026-12-30

@@ -1,0 +1,43 @@
+name = "Hudson County Community College"
+country = "US"
+website = "https://www.hccc.edu"
+
+[[offers]]
+name = "Career Closet"
+category = "career"
+summary = "Free professional outfits for students, theirs to keep."
+who = "Currently enrolled students."
+how = "Book an appointment through the link on the Career Closet page."
+limits = "By appointment."
+source = "https://www.hccc.edu/student-success/personal-support/hudsonhelps/career-closet.html"
+checked = 2026-12-30
+
+[[offers]]
+name = "Campus food pantries with culinary-made frozen meals"
+category = "food"
+summary = "Canned goods, snacks and drinks, plus frozen meals cooked by the college's own Culinary Department."
+who = "Enrolled students and staff."
+how = "Walk in at the Journal Square or North Hudson pantry with your ID number."
+limits = "One visit per day; open three days a week at each campus."
+source = "https://www.hccc.edu/student-success/personal-support/hudsonhelps/food-pantry.html"
+checked = 2026-12-30
+
+[[offers]]
+name = "Tutoring and 24/7 Brainfuse Writing Lab"
+category = "learning"
+summary = "In-person tutoring at three locations, plus live online tutors and a round-the-clock writing lab after hours."
+who = "Hudson County Community College students."
+how = "Book with the EAB Navigate app, or open Brainfuse from any Canvas course."
+limits = "Brainfuse is capped at 8 hours a semester unless you ask for more."
+source = "https://www.hccc.edu/student-success/tutoring-services.html"
+checked = 2026-12-30
+
+[[offers]]
+name = "Individual counseling"
+category = "health"
+summary = "Short-term one-to-one mental health counseling, in person or by video."
+who = "Registered students."
+how = "Contact the Mental Health Counseling and Wellness Center."
+limits = "About 6 to 12 sessions."
+source = "https://www.hccc.edu/student-success/personal-support/mental-health-counseling-wellness-center/services.html"
+checked = 2026-12-30

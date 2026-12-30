@@ -1,0 +1,33 @@
+name = "Sheffield Hallam University"
+country = "GB"
+website = "https://www.shu.ac.uk"
+
+[[offers]]
+name = "Hallam Legal Advice Centre"
+category = "other"
+summary = "Confidential help with family, consumer, civil and small claims matters from law students supervised by solicitors."
+who = "Students, staff and members of the public."
+how = "Email the Legal Advice Centre with your issue."
+limits = "You pay expenses such as court fees; no claims against any university; the centre can decline cases."
+source = "https://www.shu.ac.uk/helena-kennedy-centre-international-justice/support-services"
+checked = 2026-12-30
+
+[[offers]]
+name = "LinkedIn Learning"
+category = "learning"
+summary = "Online video courses in business, creative and technology skills."
+who = "All students and staff."
+how = "Log in through the university portal or set up an account with your university email."
+limits = "No limits are stated on the page."
+source = "https://www.shu.ac.uk/welcome/prepare/linkedin-learning-for-students"
+checked = 2026-12-30
+
+[[offers]]
+name = "Graduates First practice tests and job simulations"
+category = "career"
+summary = "Practise psychometric, judgement and games-based recruitment tests, and try employer job simulations."
+who = "Sheffield Hallam students."
+how = "Open the tools from the careers service's digital resources page."
+limits = "The page does not list limits; the job simulations come from an outside provider, The Forage."
+source = "https://www.shu.ac.uk/careers/resources"
+checked = 2026-12-30

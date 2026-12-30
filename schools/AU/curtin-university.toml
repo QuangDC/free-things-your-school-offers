@@ -1,0 +1,33 @@
+name = "Curtin University"
+country = "AU"
+website = "https://www.curtin.edu.au"
+
+[[offers]]
+name = "curtinlink on-demand bus"
+category = "transport"
+summary = "Book a minibus in an app to reach campus, with no fare or fixed route."
+who = "People travelling to the Perth Bentley campus from the local area"
+how = "Book a ride in the curtinlink app."
+limits = "Weekdays 7am to 7pm in semester, nearby suburbs only."
+source = "https://students.connect.curtin.edu.au/app/faq/a_id/3613"
+checked = 2026-12-30
+
+[[offers]]
+name = "Grammarly Premium"
+category = "ai"
+summary = "The paid version of the writing assistant, covered by the library's subscription."
+who = "Curtin students"
+how = "Get access through the Curtin Library."
+limits = "Announced in May 2025; check that the library still offers it."
+source = "https://www.curtin.edu.au/news/oasis-news/five-free-softwares-you-can-access-as-a-curtin-student/"
+checked = 2026-12-30
+
+[[offers]]
+name = "Library equipment loans"
+category = "hardware"
+summary = "Borrow laptops, power packs, USB-C chargers and scientific calculators for the day."
+who = "Current students, staff and registered library users"
+how = "Show your ID card at the help desk on level 2 of the TL Robertson Library."
+limits = "Same-day return; fees apply for late, lost or damaged items."
+source = "https://students.connect.curtin.edu.au/app/faq/a_id/3896"
+checked = 2026-12-30

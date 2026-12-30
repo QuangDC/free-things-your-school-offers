@@ -1,0 +1,23 @@
+name = "Harvard University"
+country = "US"
+website = "https://www.harvard.edu"
+
+[[offers]]
+name = "Four major newspaper subscriptions"
+category = "news"
+summary = "Online access to the New York Times, Washington Post, Wall Street Journal and Financial Times."
+who = "Harvard affiliates, including students."
+how = "Register through the links in the Harvard Library guide."
+limits = "You must register for each publication separately."
+source = "https://guides.library.harvard.edu/uraf/relax"
+checked = 2026-12-30
+
+[[offers]]
+name = "Harvard Museums of Science & Culture"
+category = "culture"
+summary = "Free entry to the university's science and culture museums, and you can bring a guest."
+who = "Current Harvard ID holders."
+how = "Show your Harvard ID at admission."
+limits = "One guest per ID."
+source = "https://hmsc.harvard.edu/visit/"
+checked = 2026-12-30

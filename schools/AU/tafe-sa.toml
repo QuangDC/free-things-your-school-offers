@@ -1,0 +1,23 @@
+name = "TAFE SA"
+country = "AU"
+website = "https://www.tafesa.edu.au"
+
+[[offers]]
+name = "Self-service laptop loan"
+category = "hardware"
+summary = "Borrow a Windows laptop with Microsoft Office for the day."
+who = "TAFE SA students"
+how = "Use the self-service laptop lockers at a participating campus."
+limits = "Keep it on campus and return it within 8 hours or before closing; no renewals."
+source = "https://www.tafesa.edu.au/services/ict-support/self-service-laptop-loan"
+checked = 2026-12-30
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Full Microsoft 365 apps online, plus desktop versions for your own devices."
+who = "TAFE SA students"
+how = "Log in to MyTAFE SA and open Office 365."
+limits = "Up to five devices, and it stops when you leave. The page mentions no fee."
+source = "https://students.tafesa.edu.au/getting-help/technical-support"
+checked = 2026-12-30

@@ -1,0 +1,43 @@
+name = "UNSW Sydney"
+country = "AU"
+website = "https://www.unsw.edu.au"
+
+[[offers]]
+name = "Arc Food Hub and 24/7 food lockers"
+category = "food"
+summary = "Pantry staples, fresh produce and hygiene items, with packs you can order to a locker."
+who = "UNSW students; others may join after the first 45 minutes of a session."
+how = "Register online for a pantry session, or order a pack for locker pickup."
+limits = "Set session times at Kensington; the Paddington cupboard is restocked from O Week to week 10."
+source = "https://www.arc.unsw.edu.au/food-hub"
+checked = 2026-12-30
+
+[[offers]]
+name = "Arc legal advice"
+category = "other"
+summary = "Confidential advice from a legal team on everyday and university matters."
+who = "Current UNSW students who are Arc members; joining is free."
+how = "Sign up to Arc, then book an online appointment."
+limits = "Visa advice is in high demand, with a wait of at least two weeks."
+source = "https://www.arc.unsw.edu.au/help/international-support"
+checked = 2026-12-30
+
+[[offers]]
+name = "Second Life Hub household and tech loans"
+category = "hardware"
+summary = "Borrow everyday things such as laptops, kettles and microwaves instead of buying them."
+who = "UNSW students."
+how = "Ask Arc, the student organisation, about the Second Life Hub."
+limits = "Funded by the Student Services and Amenities Fee; the page gives no loan period."
+source = "https://arc.unsw.edu.au/ssaf"
+checked = 2026-12-30
+
+[[offers]]
+name = "Library laptop lockers"
+category = "hardware"
+summary = "Self-service lockers lend a laptop with its charger."
+who = "UNSW students with a current zID."
+how = "Use your UNSW ID card at lockers in the Main, Law & Justice or Paddington libraries."
+limits = "Up to 24 hours; return before the library closes and on time or you may be fined."
+source = "https://www.library.unsw.edu.au/using-the-library/computers"
+checked = 2026-12-30

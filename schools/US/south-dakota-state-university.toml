@@ -1,0 +1,23 @@
+name = "South Dakota State University"
+country = "US"
+website = "https://www.sdstate.edu"
+
+[[offers]]
+name = "Professional Career Closet"
+category = "career"
+summary = "Professional clothes to keep for interviews and career fairs."
+who = "All current South Dakota State students."
+how = "Stop by Suite 136 in the University Student Union."
+limits = "Open only when career office staff are in."
+source = "https://careers.sdstate.edu/resources/professional-career-closet/"
+checked = 2026-12-30
+
+[[offers]]
+name = "Jack's Cupboard"
+category = "food"
+summary = "Free food and personal care items from the campus pantry."
+who = "Currently enrolled students."
+how = "Bring your student ID and a reusable bag to Ben Reifel Hall."
+limits = "One visit a week."
+source = "https://www.sdstate.edu/student-life/division-student-affairs-enrollment-management/jacks-cupboard"
+checked = 2026-12-30

@@ -1,0 +1,33 @@
+name = "Temple University"
+country = "US"
+website = "https://www.temple.edu"
+
+[[offers]]
+name = "Adobe Creative Cloud"
+category = "software"
+summary = "Full Creative Cloud, including Photoshop, InDesign, After Effects and Acrobat Pro."
+who = "Registered students, for coursework."
+how = "Subscribe through the university's IT service, then download the apps."
+limits = "Must be taken out each semester; coursework use only."
+source = "https://its.temple.edu/tech-tools-classroom"
+checked = 2026-12-30
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Word, Excel, PowerPoint, Teams, OneNote and OneDrive storage."
+who = "Students."
+how = "Follow the link on the ITS tech tools page and sign in."
+limits = "Up to five computers plus five mobile devices and tablets."
+source = "https://its.temple.edu/tech-tools-classroom"
+checked = 2026-12-30
+
+[[offers]]
+name = "Interview clothes from The Wardrobe"
+category = "career"
+summary = "Second-hand professional clothing for interviews and work, through a partner organisation."
+who = "Temple students."
+how = "Book an appointment through the Career Center page."
+limits = "Some items are free and others only discounted."
+source = "https://careercenter.temple.edu/students/fly/interview-and-workplace-attire"
+checked = 2026-12-30

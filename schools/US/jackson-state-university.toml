@@ -1,0 +1,23 @@
+name = "Jackson State University"
+country = "US"
+website = "https://www.jsums.edu"
+
+[[offers]]
+name = "UNITE Clinic online therapy"
+category = "health"
+summary = "Video counselling and medication management from the University of Mississippi Medical Center."
+who = "Full-time JSU students aged 18 or older"
+how = "Use the booking link on the counselling center's UMMC Telehealth page."
+limits = "Weekdays 8 am to 7 pm, by private video chat."
+source = "https://www.jsums.edu/latashanormancenter/ummc-telehealth/"
+checked = 2026-12-30
+
+[[offers]]
+name = "Tiger Food Pantry"
+category = "food"
+summary = "Request a food package online and collect it when it is ready."
+who = "JSU students"
+how = "Submit the online request form, Monday to Friday."
+limits = "One request every seven business days; collect within three calendar days."
+source = "https://www.jsums.edu/housing/tiger-pantry/"
+checked = 2026-12-30

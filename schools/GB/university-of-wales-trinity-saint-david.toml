@@ -1,0 +1,13 @@
+name = "University of Wales Trinity Saint David"
+country = "GB"
+website = "https://www.uwtsd.ac.uk"
+
+[[offers]]
+name = "Microsoft 365, Windows 11 and Autodesk tools"
+category = "software"
+summary = "Microsoft Office, a Windows 11 key and Autodesk design apps such as AutoCAD, Revit and Maya."
+who = "University of Wales Trinity Saint David students."
+how = "Follow the steps on the Student Technology Offers page and use your student email."
+limits = "Windows needs student verification with Microsoft; Adobe is only discounted. The Windows 11 key comes through Microsoft's Azure for Students and may only be available to eligible students."
+source = "https://digitalservices.uwtsd.ac.uk/itsd/student-technology-offers/"
+checked = 2026-12-30

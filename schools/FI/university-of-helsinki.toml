@@ -1,0 +1,24 @@
+name = "University of Helsinki"
+local_name = "Helsingin yliopisto"
+country = "FI"
+website = "https://www.helsinki.fi"
+
+[[offers]]
+name = "Finnish language courses"
+category = "learning"
+summary = "International students can learn Finnish without course fees."
+who = "Enrolled exchange, visiting and international degree students."
+how = "Start from the university's benefits and services page for students."
+limits = "The offer is described for international, exchange and visiting students."
+source = "https://www.helsinki.fi/en/admissions-and-education/international-students/student-life-helsinki/benefits-and-services-students"
+checked = 2026-12-30
+
+[[offers]]
+name = "Microsoft 365 Apps for your own devices"
+category = "software"
+summary = "Once Microsoft 365 is activated, students can install Office on personal devices."
+who = "University of Helsinki students and staff who have activated Microsoft 365."
+how = "Activate Microsoft 365, then follow the IT Helpdesk home use instructions."
+limits = "Up to five devices for home use."
+source = "https://helpdesk.it.helsinki.fi/en/information-security-and-cloud-services/cloud-services/microsoft-365-services"
+checked = 2026-12-30

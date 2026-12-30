@@ -1,0 +1,13 @@
+name = "The University of Texas at San Antonio"
+country = "US"
+website = "https://www.utsa.edu"
+
+[[offers]]
+name = "MATLAB and ChemDraw"
+category = "software"
+summary = "Install MATLAB for computing and ChemDraw for chemistry drawings on your own device."
+who = "UTSA students, faculty and staff"
+how = "Follow the download links on the Student Software page."
+limits = "Requires a UTSA login."
+source = "https://www.utsa.edu/techsolutions/students/software/"
+checked = 2026-12-30

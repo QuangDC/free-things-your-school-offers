@@ -1,0 +1,14 @@
+name = "Hoa Sen University"
+local_name = "Trường Đại học Hoa Sen"
+country = "VN"
+website = "https://www.hoasen.edu.vn"
+
+[[offers]]
+name = "Library borrowing"
+category = "library"
+summary = "Borrow from a collection of more than 75,000 titles at no charge."
+who = "Hoa Sen students."
+how = "Use your student account and card at the library."
+limits = "Loan rules are not given on this page."
+source = "https://www.hoasen.edu.vn/mo-khoa-hanh-trinh-dai-hoc-cung-cam-nang-tan-sinh-vien-hoa-sen/"
+checked = 2026-12-30

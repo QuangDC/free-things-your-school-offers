@@ -1,0 +1,14 @@
+name = "Eastern International University"
+local_name = "Trường Đại học Quốc tế Miền Đông"
+country = "VN"
+website = "https://eiu.edu.vn"
+
+[[offers]]
+name = "EIU shuttle bus"
+category = "transport"
+summary = "University-run bus that students can ride to campus without paying."
+who = "EIU students."
+how = "Use the EIU bus; free passes for the separate public bus are offered in yearly sign-up periods."
+limits = "The public Becamex Tokyu bus charges a fare unless you got a free pass."
+source = "https://eiu.edu.vn/tin-tuyen-sinh/hoc-phi-va-cac-chi-phi-khac-tai-eiu/"
+checked = 2026-12-30

@@ -1,0 +1,44 @@
+name = "Madison Area Technical College"
+local_name = "Madison College"
+country = "US"
+website = "https://madisoncollege.edu"
+
+[[offers]]
+name = "Laptop and hotspot loans for any registered student"
+category = "hardware"
+summary = "The college lends laptops, internet hotspots and other study equipment free of charge."
+who = "Any registered student, including those at regional campuses."
+how = "Order through the Tools and Technology page and pick up at any campus."
+limits = "Items are loans."
+source = "https://madisoncollege.edu/student-experience/support/tools-technology"
+checked = 2026-12-30
+
+[[offers]]
+name = "Unlimited Madison Metro bus pass"
+category = "transport"
+summary = "A pass for unlimited rides on Madison Metro city buses."
+who = "Degree-credit students with at least one in-person class at a Madison campus."
+how = "Collect it at the Student Life Office at the Truax or Goodman South campus."
+limits = "Not for students who study only online or outside Madison."
+source = "https://madisoncollege.edu/student-experience/campuses/madison-truax"
+checked = 2026-12-30
+
+[[offers]]
+name = "Fitness Center membership"
+category = "health"
+summary = "Gym membership with courts, cardio and weights, group fitness classes, locker rooms and showers."
+who = "Students in college-level degree credit classes."
+how = "Go to the Fitness Center in the main building at the Truax Campus."
+limits = "Included with enrollment in degree credit classes; Truax Campus only."
+source = "https://madisoncollege.edu/student-experience/support/physical-health-wellness"
+checked = 2026-12-30
+
+[[offers]]
+name = "GHC student health clinic"
+category = "health"
+summary = "An on-campus clinic for common illnesses, injuries, stitches, X-rays and infections."
+who = "Most students in college-level degree credit classes, online or at a Madison campus."
+how = "Call Group Health Cooperative to enroll, then book a visit at the Truax Campus clinic."
+limits = "Paid by compulsory student fees; some extra services cost money at a discounted rate."
+source = "https://madisoncollege.edu/student-experience/support/physical-health-wellness"
+checked = 2026-12-30

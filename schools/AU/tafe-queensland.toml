@@ -1,0 +1,23 @@
+name = "TAFE Queensland"
+country = "AU"
+website = "https://tafeqld.edu.au"
+
+[[offers]]
+name = "Studiosity study help"
+category = "learning"
+summary = "Live online subject help at any hour, plus written feedback on draft assignments."
+who = "TAFE Queensland students"
+how = "Log in to Connect, open your unit and choose the Studiosity link."
+limits = "Must go through Connect; writing feedback can take up to 72 hours."
+source = "https://tafeqld.edu.au/current-students/support-services/studiosity"
+checked = 2026-12-30
+
+[[offers]]
+name = "Student counselling"
+category = "health"
+summary = "Confidential counselling in person, by phone or by video."
+who = "TAFE Queensland students"
+how = "Contact the counselling team listed on the support services page."
+limits = "Offered at select campuses."
+source = "https://tafeqld.edu.au/current-students/support-services"
+checked = 2026-12-30

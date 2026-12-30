@@ -1,0 +1,24 @@
+name = "The University of Hong Kong"
+local_name = "香港大學"
+country = "HK"
+website = "https://www.hku.hk"
+
+[[offers]]
+name = "Counselling and psychological services"
+category = "health"
+summary = "Students can see clinical psychologists and counsellors confidentially through CEDARS."
+who = "All current HKU students."
+how = "Book through the CEDARS counselling page."
+limits = "Current students only."
+source = "https://www.cedars.hku.hk/mwb/mh-support/counselling"
+checked = 2026-12-30
+
+[[offers]]
+name = "Doctor consultations at the University Health Service"
+category = "health"
+summary = "Entitled students can usually see a campus doctor without a consultation fee."
+who = "Entitled students who have paid their composition fees."
+how = "Visit the University Health Service with your student card."
+limits = "Some medicines and preventive services are charged, as are dental care and physiotherapy."
+source = "https://www.uhs.hku.hk/eligibility-student/"
+checked = 2026-12-30

@@ -1,0 +1,23 @@
+name = "The University of Memphis"
+country = "US"
+website = "https://www.memphis.edu"
+
+[[offers]]
+name = "McWherter Library technology checkout"
+category = "hardware"
+summary = "Borrow Canon cameras, Wacom drawing tablets, Zoom audio recorders, graphing calculators and laptops."
+who = "UofM students and employees"
+how = "Bring your UofM ID to the first-floor Check Out Desk in McWherter Library."
+limits = "Three items at a time; laptops stay on campus; late fees apply."
+source = "https://www.memphis.edu/libraries/technology/checkouttech.php"
+checked = 2026-12-30
+
+[[offers]]
+name = "Microsoft 365 with Copilot"
+category = "software"
+summary = "Word, Excel, Outlook, Teams and Copilot on personal computers under the campus licence."
+who = "UofM students, faculty and staff"
+how = "Sign in with your UofM account and install from the umTech software page."
+limits = "University sign-in required; the licence is funded by a compulsory student technology fee."
+source = "https://www.memphis.edu/umtech/solutions/software/software.php"
+checked = 2026-12-30

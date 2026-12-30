@@ -1,0 +1,33 @@
+name = "Georgia Institute of Technology"
+country = "US"
+website = "https://www.gatech.edu"
+
+[[offers]]
+name = "Invention Studio makerspace"
+category = "hardware"
+summary = "A makerspace for class or personal projects, with student volunteers to help."
+who = "Georgia Tech students, faculty and staff."
+how = "Visit the studio and ask a Prototyping Instructor to get you started."
+limits = "Check the studio's website for current hours before going."
+source = "https://inventionstudio.gatech.edu/"
+checked = 2026-12-30
+
+[[offers]]
+name = "Green Goodbyes second-hand store"
+category = "other"
+summary = "Take home donated clothing, decor, kitchen items and small furniture for nothing."
+who = "All currently enrolled Georgia Tech students."
+how = "Go to the second floor of Barnes & Noble and show your BuzzCard at checkout."
+limits = "Stock is second-hand and varies."
+source = "https://grad.gatech.edu/discounts-and-perks-grad-students"
+checked = 2026-12-30
+
+[[offers]]
+name = "Campus Closet"
+category = "career"
+summary = "Borrow professional clothes for interviews, career fairs and presentations."
+who = "Georgia Tech students."
+how = "Arrange a rental with the Campus Closet."
+limits = "You must have the clothes dry-cleaned before returning them."
+source = "https://grad.gatech.edu/discounts-and-perks-grad-students"
+checked = 2026-12-30

@@ -1,0 +1,13 @@
+name = "Edge Hill University"
+country = "GB"
+website = "https://www.edgehill.ac.uk"
+
+[[offers]]
+name = "Starter print credit"
+category = "printing"
+summary = "Print credit is added automatically the first time you print."
+who = "All students."
+how = "Send your first print job to a campus printer."
+limits = "£5 per student; the page describes it as a one-time credit at your first print."
+source = "https://www.edgehill.ac.uk/service/printing/"
+checked = 2026-12-30

@@ -1,0 +1,43 @@
+name = "University of Northampton"
+country = "GB"
+website = "https://www.northampton.ac.uk"
+
+[[offers]]
+name = "Free laptop, or £500 in rent discount or food credit"
+category = "hardware"
+summary = "Get a laptop, or swap it for £500 off halls rent or £500 of campus catering credit."
+who = "Eligible students with Home fee status."
+how = "Firm offer holders get an email with instructions before joining."
+limits = "Pick one option only, and it cannot be changed once issued; international students have a separate package."
+source = "https://www.northampton.ac.uk/student-life/university-living-laptops-trips-and-internships/"
+checked = 2026-12-30
+
+[[offers]]
+name = "Funded compulsory field trips"
+category = "learning"
+summary = "The university pays for travel and accommodation on trips your course requires."
+who = "Students on courses that include compulsory study trips."
+how = "Included with the course; ask your course team about planned trips."
+limits = "Covers compulsory trips only, and only travel and accommodation."
+source = "https://www.northampton.ac.uk/student-life/university-living-laptops-trips-and-internships/"
+checked = 2026-12-30
+
+[[offers]]
+name = "LinkedIn Learning"
+category = "learning"
+summary = "Thousands of online courses in professional and academic skills."
+who = "All University of Northampton students."
+how = "Use your student account; ask the study team if you need help with access."
+limits = "For students enrolled directly at Northampton, not with partner institutions; may be withdrawn."
+source = "https://www.northampton.ac.uk/student-life/university-living-laptops-trips-and-internships/"
+checked = 2026-12-30
+
+[[offers]]
+name = "Guaranteed graduate internship"
+category = "career"
+summary = "If you have no job six months after graduating, the university finds you a paid internship of at least three months."
+who = "Students who complete a Student Futures Award alongside an HND or three-year degree."
+how = "Complete the Student Futures Award while you study, then contact the university if still job hunting."
+limits = "Only after six months without a job, and only with the award completed."
+source = "https://www.northampton.ac.uk/student-life/university-living-laptops-trips-and-internships/"
+checked = 2026-12-30

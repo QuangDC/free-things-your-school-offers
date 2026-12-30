@@ -1,0 +1,13 @@
+name = "Florida International University"
+country = "US"
+website = "https://www.fiu.edu"
+
+[[offers]]
+name = "Student Food Pantry"
+category = "food"
+summary = "Free canned food, grains, dairy and toiletries at two pantry locations."
+who = "All currently enrolled FIU students"
+how = "Bring your FIU One Card and complete a yearly online waiver."
+limits = "Once a week, 8 pounds of food per visit; stock depends on donations."
+source = "https://dasa.fiu.edu/all-departments/student-food-pantry/"
+checked = 2026-12-30

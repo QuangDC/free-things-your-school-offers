@@ -1,0 +1,13 @@
+name = "University of Worcester"
+country = "GB"
+website = "https://www.worcester.ac.uk"
+
+[[offers]]
+name = "Yearly print credit"
+category = "printing"
+summary = "Print credit is added to your account every academic year."
+who = "All students."
+how = "Print from any campus printer with your student card, or send files with WebPrint."
+limits = "£10 per academic year, then you top up yourself; prices shown on the page are for 2025/26."
+source = "https://it.wp.worc.ac.uk/students/study-anywhere/print-copy/"
+checked = 2026-12-30

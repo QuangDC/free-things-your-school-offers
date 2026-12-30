@@ -1,0 +1,23 @@
+name = "University of Washington"
+country = "US"
+website = "https://www.washington.edu"
+
+[[offers]]
+name = "Student Technology Loan Program"
+category = "hardware"
+summary = "Borrow technology equipment from a program that students fund and run."
+who = "All students at the Seattle campus."
+how = "Create a profile, reserve equipment online and collect it at the chosen office."
+limits = "No extensions; paid for by students; closed on weekends and during breaks."
+source = "https://stlp.uw.edu/"
+checked = 2026-12-30
+
+[[offers]]
+name = "Student Legal Services consultations"
+category = "other"
+summary = "A free 40-minute consultation on any legal concern at the on-campus law office."
+who = "Current degree-seeking UW Seattle, Tacoma and Bothell students who paid the Services and Activities Fee."
+how = "Complete the online intake form and wait for the booking link."
+limits = "Funded by a student fee; one free consultation per separate issue, with no free follow-up."
+source = "https://hub.washington.edu/sls/services/consultations/"
+checked = 2026-12-30

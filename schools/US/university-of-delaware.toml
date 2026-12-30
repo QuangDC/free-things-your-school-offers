@@ -1,0 +1,33 @@
+name = "University of Delaware"
+country = "US"
+website = "https://www.udel.edu"
+
+[[offers]]
+name = "UDeploy course software"
+category = "software"
+summary = "University software hub with free downloads for coursework."
+who = "UD students."
+how = "Open UDeploy from the IT page for students and download what your course needs."
+limits = "Choice depends on what the hub lists."
+source = "https://www.udel.edu/home/it/ask-it/for-students/"
+checked = 2026-12-30
+
+[[offers]]
+name = "Zoom Pro account"
+category = "software"
+summary = "A paid-tier Zoom account for meetings and chat."
+who = "All UD students."
+how = "Create the account from the IT page for students."
+limits = "Only while attending the university."
+source = "https://www.udel.edu/home/it/ask-it/for-students/"
+checked = 2026-12-30
+
+[[offers]]
+name = "Free printing allowance"
+category = "printing"
+summary = "A starter amount of free campus printing."
+who = "UD students."
+how = "Print through Papercut from a campus or personal device."
+limits = "Limited amount; further prints are charged to your FLEX account."
+source = "https://www.udel.edu/home/it/ask-it/for-students/printing/"
+checked = 2026-12-30

@@ -1,0 +1,53 @@
+name = "University of Cambridge"
+country = "GB"
+website = "https://www.cam.ac.uk"
+
+[[offers]]
+name = "Free entry to Cambridge University Botanic Garden"
+category = "culture"
+summary = "Students can visit the University's ticketed botanic garden at no charge."
+who = "Cambridge University students."
+how = "Show a valid Cambridge University Card."
+limits = "The page does not say whether special ticketed events are covered."
+source = "https://www.botanic.cam.ac.uk/book-tickets/"
+checked = 2026-12-30
+
+[[offers]]
+name = "Free tickets to the Kettle's Yard house"
+category = "culture"
+summary = "Free entry to the house and its collection of 20th century art, which normally charges adults."
+who = "University of Cambridge students of any age."
+how = "Book a timed ticket online or in person."
+limits = "Timed entry, first come first served; under-26s and the temporary exhibitions are free for everyone anyway."
+source = "https://www.kettlesyard.cam.ac.uk/plan-your-visit/"
+checked = 2026-12-30
+
+[[offers]]
+name = "MATLAB, ArcGIS and JMP licences"
+category = "software"
+summary = "The University licence covers MATLAB and ArcGIS, and the JMP statistics package is free for students."
+who = "Cambridge students (MATLAB and ArcGIS also cover staff)."
+how = "Follow the links for own devices on the IT Help and Support 'Get software' page."
+limits = "Other titles on the same page are only discounted."
+source = "https://www.it.cam.ac.uk/software-and-services/get-software"
+checked = 2026-12-30
+
+[[offers]]
+name = "Library skills courses"
+category = "learning"
+summary = "The University's libraries run taught and downloadable skills courses at no charge."
+who = "Every University of Cambridge student and researcher."
+how = "Choose courses through the Cambridge Libraries guide; some can be downloaded straight away."
+limits = "No limit on how many you take; taught sessions run at set times."
+source = "https://stories.libraries.cam.ac.uk/new-guide-to-university-of-cambridge-libraries-and-archives-michaelmas-term-2026/"
+checked = 2026-12-30
+
+[[offers]]
+name = "One-to-one writing advice from a professional author"
+category = "learning"
+summary = "A Royal Literary Fund Fellow at the University Library gives individual advice on academic writing."
+who = "All current students and staff, any subject or level."
+how = "See the University Library's Michaelmas 2026 guide for details."
+limits = "The current Fellow is in post for two years."
+source = "https://stories.libraries.cam.ac.uk/new-guide-to-university-of-cambridge-libraries-and-archives-michaelmas-term-2026/"
+checked = 2026-12-30

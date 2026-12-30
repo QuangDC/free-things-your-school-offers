@@ -1,0 +1,23 @@
+name = "University of Sheffield"
+country = "GB"
+website = "https://www.sheffield.ac.uk"
+
+[[offers]]
+name = "Languages for All fee waiver"
+category = "learning"
+summary = "Eligible students can take a language module alongside their degree without paying a fee."
+who = "Undergraduates whose degree has no unrestricted credits; other groups have their own rules."
+how = "Check the fee waiver criteria and flowchart, then enrol as a not-for-credit student."
+limits = "Needs at least 60% attendance and all mandatory assessment, or later waivers are lost. PhD students can also have the fee waived under the Doctoral Development Programme; self-funded students pay 270 or 480 pounds."
+source = "https://sheffield.ac.uk/las/languages/learning/enrolment-and-fees"
+checked = 2026-12-30
+
+[[offers]]
+name = "LinkedIn Learning"
+category = "learning"
+summary = "Video courses in software, creative and business skills through the University login."
+who = "All University of Sheffield students."
+how = "Log in to MUSE, open 'My services' and choose LinkedIn Learning."
+limits = "Needs a University login; the page does not mention access after graduating."
+source = "https://su.sheffield.ac.uk/advice-and-support/work-and-employability/developing-your-employability"
+checked = 2026-12-30

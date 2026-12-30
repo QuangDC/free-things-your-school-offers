@@ -1,0 +1,13 @@
+name = "University of Alaska Anchorage"
+country = "US"
+website = "https://www.uaa.alaska.edu"
+
+[[offers]]
+name = "Semester laptop loan"
+category = "hardware"
+summary = "Borrow a computing device for a whole semester to complete your courses."
+who = "Students in need who are taking university courses."
+how = "Submit an Academic Equipment Loan request on the IT service portal."
+limits = "Limited stock; up to two extra semesters, and you pay for loss or damage."
+source = "https://service.alaska.edu/TDClient/36/Portal/Requests/ServiceDet?ID=255"
+checked = 2026-12-30

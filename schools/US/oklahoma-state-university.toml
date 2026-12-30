@@ -1,0 +1,23 @@
+name = "Oklahoma State University"
+country = "US"
+website = "https://go.okstate.edu"
+
+[[offers]]
+name = "ArcGIS Pro mapping software and training"
+category = "software"
+summary = "Professional desktop mapping software with training, under a site licence."
+who = "All students and faculty"
+how = "Start from the Digital Scholarship Center software guide at Edmon Low Library."
+limits = "Covered by the university's site licence."
+source = "https://info.library.okstate.edu/dsc/software"
+checked = 2026-12-30
+
+[[offers]]
+name = "Edmon Low Library laptop loans"
+category = "hardware"
+summary = "Borrow Dell laptops, MacBook Airs or Surfaces, plus chargers, power banks and dual monitors."
+who = "People with a valid OSU ID"
+how = "Sign the online responsibility form, then go to the Circulation Desk."
+limits = "Student laptop loans are 1 or 7 days; late fee is $20 a day. Dell and MacBook Air loans are 1 or 7 days, Surfaces 7 days only; no renewals; for use on campus."
+source = "https://info.library.okstate.edu/laptops"
+checked = 2026-12-30

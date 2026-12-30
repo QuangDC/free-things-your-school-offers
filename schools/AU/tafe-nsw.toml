@@ -1,0 +1,33 @@
+name = "TAFE NSW"
+country = "AU"
+website = "https://www.tafensw.edu.au"
+
+[[offers]]
+name = "Adobe Creative Cloud"
+category = "software"
+summary = "Use Adobe Creative Cloud apps whatever you are studying."
+who = "All enrolled students, any course"
+how = "Log in to the Student Hub and follow the Adobe steps."
+limits = "Only while you study."
+source = "https://www.tafensw.edu.au/study/get-started/downloading-software"
+checked = 2026-12-30
+
+[[offers]]
+name = "LinkedIn Learning"
+category = "learning"
+summary = "Video courses taught by industry experts, on top of your own course."
+who = "TAFE NSW students"
+how = "Open it from the Student Hub."
+limits = "Needs an active student login."
+source = "https://www.tafensw.edu.au/study/get-started/downloading-software"
+checked = 2026-12-30
+
+[[offers]]
+name = "Microsoft 365 A5 student benefit"
+category = "software"
+summary = "Microsoft 365 apps for coursework and group work, under the A5 student licence."
+who = "TAFE NSW students"
+how = "Log in to your TAFE NSW account and the Student Hub."
+limits = "For the time you study there."
+source = "https://www.tafensw.edu.au/study/get-started/downloading-software"
+checked = 2026-12-30

@@ -1,0 +1,24 @@
+name = "Vietnam National University, Hanoi"
+local_name = "Đại học Quốc gia Hà Nội"
+country = "VN"
+website = "https://vnu.edu.vn"
+
+[[offers]]
+name = "Hoa Lac campus Wi-Fi"
+category = "other"
+summary = "Wireless internet in library spaces and other covered areas of the Hoa Lac campus."
+who = "VNU students studying at Hoa Lac."
+how = "Connect where access points are installed."
+limits = "Only in areas with access points."
+source = "https://vnu.edu.vn/q-a-hoc-tap-tai-hoa-lac-nhung-khong-gian-va-tien-ich-tan-sinh-vien-can-biet-post40381.html"
+checked = 2026-12-30
+
+[[offers]]
+name = "Digital library with one VNU account"
+category = "library"
+summary = "Textbooks, Bookworm e-books, in-house documents and external databases through one login."
+who = "VNU learners with a unified VNU account."
+how = "Sign in on the VNU-LIC library site or app with the VNU account."
+limits = "The page describes access through the account and does not mention a fee either way."
+source = "https://vnu.edu.vn/vnu-lic-san-sang-dong-hanh-cung-khoang-17000-sinh-vien-tai-hoa-lac-ket-noi-tri-thuc-so-khoi-nguon-sang-tao-trong-khong-gian-dai-hoc-moi-post40370.html"
+checked = 2026-12-30

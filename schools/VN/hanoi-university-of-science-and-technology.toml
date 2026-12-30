@@ -1,0 +1,24 @@
+name = "Hanoi University of Science and Technology"
+local_name = "Đại học Bách khoa Hà Nội"
+country = "VN"
+website = "https://library.hust.edu.vn"
+
+[[offers]]
+name = "Full-text digital library"
+category = "library"
+summary = "Read the library's digital collection in full online."
+who = "HUST students and staff who have a school Microsoft 365 account."
+how = "Sign in to the library's digital resources site with the HUST Microsoft account."
+limits = "Online reading only, while you study or work at HUST; outsiders see abstracts only, and no fee is mentioned."
+source = "https://library.hust.edu.vn/vi/node/529"
+checked = 2026-12-30
+
+[[offers]]
+name = "Psychological counselling office"
+category = "health"
+summary = "Confidential counselling that acts as the first contact point for student mental health."
+who = "HUST students."
+how = "Contact the university's psychological counselling office."
+limits = "The page gives no booking details or session cap."
+source = "https://scls.hust.edu.vn/vi/tuyen-sinh/quy-che-diem-chuan/scls-hoc-tap-va-danh-gia-79.html"
+checked = 2026-12-30

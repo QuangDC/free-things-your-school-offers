@@ -1,0 +1,43 @@
+name = "Wayne State University"
+country = "US"
+website = "https://wayne.edu"
+
+[[offers]]
+name = "WayneRides Dart bus passes"
+category = "transport"
+summary = "University-paid passes for riding DDOT and SMART buses around Detroit."
+who = "All part-time and full-time students, plus employees."
+how = "Complete the Dart pass request, or collect a 31-day pass from the parking office if you have no smartphone."
+limits = "You must request again each semester; the related bike-share offer is currently paused."
+source = "https://parking.wayne.edu/alternative"
+checked = 2026-12-30
+
+[[offers]]
+name = "Free exam blue books and Scantrons"
+category = "learning"
+summary = "Exam answer booklets and Scantron sheets handed out at no cost."
+who = "Wayne State students."
+how = "Pick them up at the undergraduate library circulation desk, Student Center desk or The W Food Pantry."
+limits = "No quantity limit is stated on the page."
+source = "https://studentsenate.wayne.edu/resources"
+checked = 2026-12-30
+
+[[offers]]
+name = "Audiology clinic services"
+category = "health"
+summary = "Free audiology services at the university's own clinic."
+who = "Wayne State students."
+how = "Follow the clinic link on the Student Senate resources page."
+limits = "The page does not say which services are included, so ask the clinic first."
+source = "https://studentsenate.wayne.edu/resources"
+checked = 2026-12-30
+
+[[offers]]
+name = "SPSS for Students"
+category = "software"
+summary = "SPSS statistics software at no cost from the campus help desk store."
+who = "Students in an enrolled course, or graduate students doing research."
+how = "Find it under the Student Software tab in the Help Desk online store."
+limits = "Medical residents have to buy a licence instead."
+source = "https://shop.prod.wayne.edu/helpdesk/helpdesk/faq"
+checked = 2026-12-30

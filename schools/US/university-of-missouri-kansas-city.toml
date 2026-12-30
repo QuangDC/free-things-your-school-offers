@@ -1,0 +1,33 @@
+name = "University of Missouri-Kansas City"
+country = "US"
+website = "https://www.umkc.edu"
+
+[[offers]]
+name = "National Museum of Toys and Miniatures entry"
+category = "culture"
+summary = "Free entry to a toy and miniatures museum close to campus."
+who = "University of Missouri-Kansas City students."
+how = "Show your Roo Card at the museum."
+limits = "Requires a Roo Card."
+source = "https://www.umkc.edu/get-involved/events/stress-less-fest.php"
+checked = 2026-12-30
+
+[[offers]]
+name = "Semester laptop loans and business clothes"
+category = "career"
+summary = "Career Services programs lend laptops for a semester and give out business clothing."
+who = "University of Missouri-Kansas City students."
+how = "Contact Career Services."
+limits = "Laptops are lent by the semester; details are from a September 2024 university article."
+source = "https://www.umkc.edu/news/posts/2024/september/campus-resources-for-student-success-and-wellness.html"
+checked = 2026-12-30
+
+[[offers]]
+name = "Kangaroo Pantry"
+category = "food"
+summary = "Free food and hygiene items from the campus Care Center."
+who = "All students, staff and faculty."
+how = "Visit the pantry in the Dr. Raj Bala Agrawal Care Center."
+limits = "A 2024 university article gives a limit of 20 items a week."
+source = "https://www.umkc.edu/financial-wellness/resources/emergency-resources.php"
+checked = 2026-12-30

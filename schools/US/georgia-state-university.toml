@@ -1,0 +1,13 @@
+name = "Georgia State University"
+country = "US"
+website = "https://www.gsu.edu"
+
+[[offers]]
+name = "Atlanta Journal-Constitution online"
+category = "news"
+summary = "Read Atlanta's main daily newspaper online and in its app through the library."
+who = "People with a GSU email address"
+how = "Open the library's newspaper database link and register with your GSU email."
+limits = "You must re-register once a year."
+source = "https://research.library.gsu.edu/news/databases"
+checked = 2026-12-30

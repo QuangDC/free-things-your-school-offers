@@ -1,0 +1,23 @@
+name = "University of Connecticut"
+country = "US"
+website = "https://uconn.edu"
+
+[[offers]]
+name = "U-Pass for buses and trains"
+category = "transport"
+summary = "Travel across Connecticut on CT Transit and WRTD buses and Hartford Line trains."
+who = "Students who paid the transit fee, usually full-time with an in-person class."
+how = "Register at upass.uconn.edu."
+limits = "Funded by the student transit fee; students who do not pay it can buy the pass for a small charge."
+source = "https://transpo.uconn.edu/alternative-bus-service/"
+checked = 2026-12-30
+
+[[offers]]
+name = "Microsoft Copilot Chat"
+category = "ai"
+summary = "AI assistant for writing help and file analysis under the university's Microsoft licence."
+who = "Undergraduate and graduate students, faculty and staff."
+how = "Sign in from the UConn AI tools page."
+limits = "Limited file uploads and image generation; the premium Copilot is separate."
+source = "https://ai.uconn.edu/tools/"
+checked = 2026-12-30

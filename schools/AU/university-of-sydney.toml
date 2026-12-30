@@ -1,0 +1,43 @@
+name = "University of Sydney"
+country = "AU"
+website = "https://www.sydney.edu.au"
+
+[[offers]]
+name = "3D printing at ThinkSpace and CreateSpace"
+category = "printing"
+summary = "Library technology spaces let students 3D print with both the printer time and the plastic provided free."
+who = "Current students and staff."
+how = "Book a library 3D printer at least 24 hours ahead and bring an STL file on a USB drive."
+limits = "Up to 4 hours and 150 g per print, single colour, limited colours and material types."
+source = "https://www.library.sydney.edu.au/support/creative-technology/3d-printing"
+checked = 2026-12-30
+
+[[offers]]
+name = "Canva Campus premium"
+category = "software"
+summary = "Premium Canva design tools for making slides, posters and resumes."
+who = "University of Sydney students while enrolled."
+how = "Sign in to Canva with your UniKey."
+limits = "Only while enrolled; AI features must follow the university's AI rules."
+source = "https://www.sydney.edu.au/students/student-it/apps.html"
+checked = 2026-12-30
+
+[[offers]]
+name = "Downloadable study apps (MATLAB, Mathematica, EndNote and more)"
+category = "software"
+summary = "Maths, statistics, referencing and Microsoft developer tools for your own device, plus streamed specialist apps."
+who = "Enrolled students; the page's advice is written for those located onshore in Australia."
+how = "Download from the student IT apps page, or stream apps through UniConnect Cloud."
+limits = "Only while enrolled; some apps need the campus network or VPN, or run on Windows only."
+source = "https://www.sydney.edu.au/students/student-it/apps.html"
+checked = 2026-12-30
+
+[[offers]]
+name = "Student casework and legal help (SRC and SUPRA)"
+category = "other"
+summary = "Student organisations give advice and legal help on tenancy, work, Centrelink and academic matters."
+who = "Undergraduates through the SRC; postgraduates through SUPRA."
+how = "Contact the SRC, or join SUPRA for free and then ask for help."
+limits = "Covers most, not all, legal matters; postgraduates must join SUPRA first."
+source = "https://www.sydney.edu.au/students/student-representation.html"
+checked = 2026-12-30

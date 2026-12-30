@@ -1,0 +1,33 @@
+name = "Teesside University"
+country = "GB"
+website = "https://www.tees.ac.uk"
+
+[[offers]]
+name = "Teesside University Advance (iPad loan plus book credit)"
+category = "hardware"
+summary = "Borrow an iPad with a keyboard, and get £100 credit each academic year for books and learning resources."
+who = "Home or international students starting a full-time undergraduate degree of at least 360 credits at Middlesbrough or Darlington."
+how = "Enrol on an eligible course and use the Advance scheme's online portal for the learning credit."
+limits = "The iPad is a loan; charges are listed for the kit. Direct Year 3 entrants and part-timers get a reduced version. No application needed: the package is given on campus at enrolment. Partner-institution students and higher degree apprentices are excluded."
+source = "https://www.tees.ac.uk/undergraduate/advance.cfm"
+checked = 2026-12-30
+
+[[offers]]
+name = "Adobe Creative Campus access"
+category = "software"
+summary = "Use Adobe's creative apps on your own devices without paying for a subscription, with training and tutorials."
+who = "Undergraduate and postgraduate students in any subject."
+how = "Log in to Adobe Studio with your Teesside University credentials."
+limits = "The set of apps is matched to your course."
+source = "https://www.tees.ac.uk/sections/teessidelife/adobe_creative_campus.cfm"
+checked = 2026-12-30
+
+[[offers]]
+name = "Sports therapy, massage and rehabilitation clinic"
+category = "health"
+summary = "Massage, injury assessment and rehabilitation sessions delivered by supervised sports therapy students."
+who = "All university students and staff."
+how = "Email the clinic to make an appointment."
+limits = "Runs late September to mid-May, not over Easter or Christmas; shockwave therapy is priced separately."
+source = "https://www.tees.ac.uk/schools/shls/rehabilitation.cfm"
+checked = 2026-12-30

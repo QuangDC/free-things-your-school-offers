@@ -1,0 +1,33 @@
+name = "McGill University"
+country = "CA"
+website = "https://www.mcgill.ca"
+
+[[offers]]
+name = "Bookable music jam space"
+category = "culture"
+summary = "A jam space in the student union building that students can book to play music."
+who = "All registered McGill students."
+how = "Book through the SSMU Musicians' Collective."
+limits = "Funded by a student society fee that students can opt out of each term."
+source = "https://www.mcgill.ca/student-accounts/tuition-fees/fee-descriptions"
+checked = 2026-12-30
+
+[[offers]]
+name = "Happy Belly weekly vegan meals"
+category = "food"
+summary = "Volunteer-run food service that hands out a vegan meal every week."
+who = "Undergraduate and graduate students on the Macdonald Campus."
+how = "Look for Happy Belly through the Macdonald Campus Students' Society."
+limits = "Macdonald Campus only; supported by a student fee."
+source = "https://www.mcgill.ca/student-accounts/tuition-fees/fee-descriptions"
+checked = 2026-12-30
+
+[[offers]]
+name = "Microsoft Office apps"
+category = "software"
+summary = "Office apps for personal computers and mobile devices."
+who = "Current McGill students."
+how = "Sign in to Office 365 with your McGill account and install the apps."
+limits = "Only while you are a current student."
+source = "https://www.mcgill.ca/sis/resources/students/technology"
+checked = 2026-12-30

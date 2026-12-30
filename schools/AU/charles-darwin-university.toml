@@ -1,0 +1,53 @@
+name = "Charles Darwin University"
+country = "AU"
+website = "https://www.cdu.edu.au"
+
+[[offers]]
+name = "Casuarina Food Pantry"
+category = "food"
+summary = "Pick up non-perishable groceries when money is tight."
+who = "Students who need temporary food support"
+how = "Register through the link on the page, then visit on Wednesday between 1pm and 3:30pm."
+limits = "20 students a week; two visits per semester, up to 8 items each. Open in Semesters 1 and 2 and part of the Summer Semester."
+source = "https://www.cdu.edu.au/current-students/life-health-wellbeing/food-support-resources"
+checked = 2026-12-30
+
+[[offers]]
+name = "Tasty Tuesdays lunch and Midweek Munch"
+category = "food"
+summary = "A weekly lunch at Danala and a weekly snack at Casuarina."
+who = "Students on the Danala and Casuarina campuses"
+how = "Turn up from 12:30pm to 1:30pm, Tuesday at Danala or Wednesday at Casuarina."
+limits = "During semester only."
+source = "https://www.cdu.edu.au/current-students/life-health-wellbeing/food-support-resources"
+checked = 2026-12-30
+
+[[offers]]
+name = "Microsoft Office 365 on your own devices"
+category = "software"
+summary = "Put Microsoft Office on personal devices with your university account."
+who = "Students and staff"
+how = "Install it through Office 365 on the CDU portal."
+limits = "Five copies; ends when your enrolment ends."
+source = "https://www.cdu.edu.au/dts/cdu-portal/microsoft-office-365"
+checked = 2026-12-30
+
+[[offers]]
+name = "Emergency food pantries"
+category = "food"
+summary = "Shelves of non-perishable food to take when money is short."
+who = "Students experiencing food insecurity."
+how = "Visit the pantry at the Casuarina, Danala or Sydney campus."
+limits = "Up to three items a day; shelves are refilled irregularly."
+source = "https://www.cdu.edu.au/current-students/life-health-wellbeing/food-support-resources"
+checked = 2026-12-30
+
+[[offers]]
+name = "Student counselling"
+category = "health"
+summary = "Short-term, confidential one-to-one counselling, with a separate 24-hour support line."
+who = "CDU students."
+how = "Book through the counselling page; written consent is needed first."
+limits = "Short-term support for concerns that are affecting your studies."
+source = "https://www.cdu.edu.au/current-students/life-health-wellbeing/counselling"
+checked = 2026-12-30

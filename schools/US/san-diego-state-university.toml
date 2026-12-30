@@ -1,0 +1,13 @@
+name = "San Diego State University"
+country = "US"
+website = "https://www.sdsu.edu"
+
+[[offers]]
+name = "ChatGPT Edu"
+category = "ai"
+summary = "University workspace version of ChatGPT, paid for by the California State University system."
+who = "Current students, faculty and staff who qualify."
+how = "Sign in to ChatGPT with your SDSUid."
+limits = "Any personal Plus or Pro plan on the same account is deactivated when you join the campus workspace."
+source = "https://it.sdsu.edu/services/ai/chatgpt-edu"
+checked = 2026-12-30

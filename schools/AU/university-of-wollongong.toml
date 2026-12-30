@@ -1,0 +1,53 @@
+name = "University of Wollongong"
+country = "AU"
+website = "https://www.uow.edu.au"
+
+[[offers]]
+name = "Pulse Pantry"
+category = "food"
+summary = "A shop-style pantry where groceries cost points instead of money."
+who = "Current students in financial hardship"
+how = "Visit during opening hours on the Wollongong campus and spend your weekly points."
+limits = "10 points a week, which do not carry over; short opening hours. You must register for a timeslot ticket and bring your UOW student ID. Partly funded by the student services fee (SSAF)."
+source = "https://pulse.uow.edu.au/pulse-pantry/"
+checked = 2026-12-30
+
+[[offers]]
+name = "Student Legal Clinic"
+category = "other"
+summary = "A solicitor from the Illawarra Legal Centre gives confidential first-step legal advice, with free legal information sessions too."
+who = "Current students"
+how = "Book by phone for a phone or Wollongong campus appointment."
+limits = "Preliminary advice only: no ongoing casework or court representation. Funded by the compulsory Student Services and Amenities Fee (SSAF)."
+source = "https://www.uow.edu.au/student/support-services/legal-clinic/"
+checked = 2026-12-30
+
+[[offers]]
+name = "24-hour laptop loans"
+category = "hardware"
+summary = "The IT Service Desk lends laptops to students."
+who = "Current students"
+how = "Take your student card to the IT Service Desk."
+limits = "24 hours at most, no renewals. The page mentions no fee."
+source = "https://www.uow.edu.au/its/support/"
+checked = 2026-12-30
+
+[[offers]]
+name = "Electric shuttle buses"
+category = "transport"
+summary = "Zero-emission shuttle buses link the Wollongong campus with the train."
+who = "Students and other campus visitors"
+how = "Board at a shuttle stop; routes are on the getting to campus page."
+limits = "Wollongong area only."
+source = "https://www.uow.edu.au/about/locations/wollongong/getting-to-campus/"
+checked = 2026-12-30
+
+[[offers]]
+name = "Microsoft Office on personal devices"
+category = "software"
+summary = "Install the full Microsoft Office suite on your own computers and mobile devices."
+who = "Students with a university email account"
+how = "Install it from inside your UOWmail account."
+limits = "Up to 5 personal devices."
+source = "https://www.uow.edu.au/its/student-email/"
+checked = 2026-12-30

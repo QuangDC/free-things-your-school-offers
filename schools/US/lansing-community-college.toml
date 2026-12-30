@@ -1,0 +1,13 @@
+name = "Lansing Community College"
+country = "US"
+website = "https://www.lcc.edu"
+
+[[offers]]
+name = "New York Times digital subscription"
+category = "news"
+summary = "New York Times articles, videos and podcasts, plus print page images from 1851 to 2002."
+who = "Students and employees."
+how = "Go to accessnyt.com, choose the college and create an account with your college email."
+limits = "Lasts until graduation; Cooking, Crosswords and games are not included."
+source = "https://libguides.lcc.edu/nytdigitaled"
+checked = 2026-12-30

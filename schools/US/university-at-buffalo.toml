@@ -1,0 +1,23 @@
+name = "University at Buffalo"
+country = "US"
+website = "https://www.buffalo.edu"
+
+[[offers]]
+name = "Free legal consultations"
+category = "other"
+summary = "Short, basic legal advice from an attorney through the Student Association, for example on landlord disputes or traffic tickets."
+who = "Current undergraduate, graduate and professional students."
+how = "Book an appointment through the Student Association."
+limits = "1 to 3 hours per matter; no long-term representation."
+source = "https://sa.buffalo.edu/services/legal-consultations"
+checked = 2026-12-30
+
+[[offers]]
+name = "Kayaking on Lake LaSalle"
+category = "culture"
+summary = "The Student Association runs free kayaking on the campus lake."
+who = "University at Buffalo students."
+how = "Check the Student Association services page for sessions."
+limits = "Warmer months only, weather permitting."
+source = "https://sa.buffalo.edu/services"
+checked = 2026-12-30

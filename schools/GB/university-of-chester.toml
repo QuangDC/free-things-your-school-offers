@@ -1,0 +1,43 @@
+name = "University of Chester"
+country = "GB"
+website = "https://www.chester.ac.uk"
+
+[[offers]]
+name = "The Telegraph digital subscription"
+category = "news"
+summary = "Full access to The Telegraph's website, app, puzzles and podcasts."
+who = "All University of Chester students."
+how = "Sign up with your university email address."
+limits = "No limits are stated on the page."
+source = "https://www.chester.ac.uk/about/news/articles/free-services-for-all-students/"
+checked = 2026-12-30
+
+[[offers]]
+name = "Free fitness classes, activity sessions and courts"
+category = "health"
+summary = "Fitness classes, casual activity sessions, and use of tennis and squash courts at Exton Park."
+who = "All University of Chester students."
+how = "Book your place on the online timetable before you go."
+limits = "Class places are limited; clubs get priority on courts in term time. The 7-a-side football league costs extra."
+source = "https://www.chester.ac.uk/about/news/articles/free-services-for-all-students/"
+checked = 2026-12-30
+
+[[offers]]
+name = "Kanopy films, Box of Broadcasts and Libby books"
+category = "culture"
+summary = "Stream films, watch and record TV and radio, and borrow over 1,000 e-books and audiobooks."
+who = "All University of Chester students."
+how = "Sign in to each service with your university login."
+limits = "Libby loans last 14 days and can be borrowed again if available."
+source = "https://www.chester.ac.uk/about/news/articles/free-services-for-all-students/"
+checked = 2026-12-30
+
+[[offers]]
+name = "Chester Credentials short courses"
+category = "learning"
+summary = "Bite-sized courses that build a specific skill and add to a skills portfolio for your career."
+who = "University of Chester students."
+how = "Follow the Chester Credentials link on the student services page."
+limits = "No limits are stated on the page."
+source = "https://www.chester.ac.uk/about/news/articles/free-services-for-all-students/"
+checked = 2026-12-30

@@ -1,0 +1,43 @@
+name = "University of Louisville"
+country = "US"
+website = "https://louisville.edu"
+
+[[offers]]
+name = "Free entry to the Speed Art Museum"
+category = "culture"
+summary = "Free admission to the Speed Art Museum with a university ID."
+who = "UofL students, faculty and staff"
+how = "Show your Cardinal Card at the museum."
+limits = "Normal business hours only."
+source = "https://louisville.edu/news/key-perks-city-your-cardinal-card"
+checked = 2026-12-30
+
+[[offers]]
+name = "Free TARC buses"
+category = "transport"
+summary = "Ride any TARC city bus free, including the 94 Cardinal Shuttle."
+who = "UofL students and employees"
+how = "Redeem the UofL pass in the Token Transit app and show or scan it on boarding."
+limits = "The free ride requires the Token Transit app."
+source = "https://student.louisville.edu/student-success-center/savyguide"
+checked = 2026-12-30
+
+[[offers]]
+name = "Adobe, Gemini and Copilot software bundle"
+category = "ai"
+summary = "Free Adobe apps including Firefly, plus Google Gemini and Notebook, Microsoft Copilot and Office."
+who = "UofL students"
+how = "Start from the ITS for Students page and sign in with your UofL account."
+limits = "Needs a UofL account; the page does not state usage caps."
+source = "https://louisville.edu/its/its-students"
+checked = 2026-12-30
+
+[[offers]]
+name = "Supplies for Success, Free Store and Hire Attire"
+category = "career"
+summary = "Free notebooks and pens, loans of calculators and lab goggles, free clothes and free interview wear."
+who = "UofL students"
+how = "Visit each service on campus or ask your Student Success Coordinator."
+limits = "Calculators and lab goggles are loans; notebooks and pens are yours to keep."
+source = "https://student.louisville.edu/student-success-center/savyguide"
+checked = 2026-12-30

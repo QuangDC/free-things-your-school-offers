@@ -1,0 +1,53 @@
+name = "Minnesota State University, Mankato"
+country = "US"
+website = "https://www.mnsu.edu"
+
+[[offers]]
+name = "MavPrint page allowance"
+category = "printing"
+summary = "400 free printed pages every semester at more than 40 printers on campus."
+who = "Minnesota State Mankato students."
+how = "Upload documents to MavPrint and print at any campus location."
+limits = "400 pages per semester."
+source = "https://services.mnsu.edu/TDClient/30/Portal/KB/Article/1128/Getting-Started-with-Technology-for-Students-Tech-Guide"
+checked = 2026-12-30
+
+[[offers]]
+name = "Esports and gaming space"
+category = "culture"
+summary = "Study, relax and play on specialised gaming equipment on campus."
+who = "All Minnesota State Mankato students."
+how = "Go to Wissink Hall 121 during opening hours."
+limits = "Only during the posted gaming hours."
+source = "https://services.mnsu.edu/TDClient/30/Portal/KB/Article/1128/Getting-Started-with-Technology-for-Students-Tech-Guide"
+checked = 2026-12-30
+
+[[offers]]
+name = "LinkedIn Learning"
+category = "learning"
+summary = "Thousands of online videos on business, technology and design."
+who = "Minnesota State Mankato students."
+how = "Sign in with your university account."
+limits = "Needs an active university account."
+source = "https://services.mnsu.edu/TDClient/30/Portal/KB/Article/1128/Getting-Started-with-Technology-for-Students-Tech-Guide"
+checked = 2026-12-30
+
+[[offers]]
+name = "Student's Attorney"
+category = "other"
+summary = "Legal advice from a licensed, practising attorney."
+who = "All Minnesota State Mankato students."
+how = "Ask the student government office for an appointment."
+limits = "Paid from student activity fees; the attorney works part-time. No consultations are scheduled during the summer months."
+source = "https://mankato.mnsu.edu/university-life/activities-and-organizations/nontraditional-student-Resources/Resources-on-Campus-for-Nontraditional-Students/"
+checked = 2026-12-30
+
+[[offers]]
+name = "Mantra Health online therapy"
+category = "health"
+summary = "Virtual mental health care, including crisis support at any hour."
+who = "Minnesota State students."
+how = "Create an account with Mantra Health."
+limits = "12 free sessions per academic year."
+source = "https://mankato.mnsu.edu/university-life/campus-services/student-affairs/student-emergency-resources/"
+checked = 2026-12-30

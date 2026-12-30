@@ -1,0 +1,13 @@
+name = "Valencia College"
+country = "US"
+website = "https://valenciacollege.edu"
+
+[[offers]]
+name = "VCentials"
+category = "food"
+summary = "Fresh produce, staples and toiletries from pantries on several campuses."
+who = "Any student, full or part time, including continuing education; staff and faculty too."
+how = "Register once online with your college login, then shop in person with your student ID number."
+limits = "One visit a day, up to 5 items; may close near the end of a semester when stock runs out."
+source = "https://valenciacollege.edu/about/resource-development/grants/vcentials.php"
+checked = 2026-12-30

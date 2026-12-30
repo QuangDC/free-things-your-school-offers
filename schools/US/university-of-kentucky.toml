@@ -1,0 +1,43 @@
+name = "University of Kentucky"
+country = "US"
+website = "https://www.uky.edu"
+
+[[offers]]
+name = "New York Times and Wall Street Journal digital access"
+category = "news"
+summary = "Full digital editions of both papers, including the New York Times archive back to 1851."
+who = "UK students, faculty and staff"
+how = "Register through the UK Libraries digital newspaper page with your UK login or email."
+limits = "Existing paying New York Times subscribers must cancel their own plan first."
+source = "https://libraries.uky.edu/find-borrow/find-library-materials/find-materials-type/newspapers-microforms/digital-newspaper"
+checked = 2026-12-30
+
+[[offers]]
+name = "Free Lextran city buses"
+category = "transport"
+summary = "Ride Lextran buses anywhere in Lexington at no charge."
+who = "UK students and staff"
+how = "Show a valid UK ID to the driver when boarding."
+limits = "Valid UK ID needed; the scheme is funded by UK Transportation Services."
+source = "https://transportation.uky.edu/bus/freecitytransit"
+checked = 2026-12-30
+
+[[offers]]
+name = "Student Government legal services"
+category = "other"
+summary = "Professional legal guidance on matters such as leases and traffic violations."
+who = "UK students"
+how = "Contact the Student Government Association's Legal Services program."
+limits = "Advice only, not a promise of court representation; described in a February 2025 article."
+source = "https://uknow.uky.edu/student-news/resources-every-uk-student-should-know-about"
+checked = 2026-12-30
+
+[[offers]]
+name = "Adobe Creative Cloud"
+category = "software"
+summary = "Download Photoshop, Illustrator, Premiere Pro and other Adobe apps."
+who = "UK students"
+how = "Sign in to the university's Adobe portal with your linkblue account."
+limits = "Needs an active linkblue account; described in a February 2025 article."
+source = "https://uknow.uky.edu/student-news/resources-every-uk-student-should-know-about"
+checked = 2026-12-30

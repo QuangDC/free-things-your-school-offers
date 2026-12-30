@@ -1,0 +1,23 @@
+name = "University of Houston"
+country = "US"
+website = "https://www.uh.edu"
+
+[[offers]]
+name = "UIT software downloads"
+category = "software"
+summary = "A library of software to download at no charge."
+who = "Students, faculty and staff"
+how = "Log in to the Software Downloads page with your Microsoft 365 credentials."
+limits = "The separate Cougar Byte shop sells discounted software and is not free."
+source = "https://www.uh.edu/infotech/downloads/"
+checked = 2026-12-30
+
+[[offers]]
+name = "Wellness Wednesdays"
+category = "health"
+summary = "Weekly relaxation events with chair massages, therapy pets and do-it-yourself projects."
+who = "UH students"
+how = "Check the UH Wellness events calendar and turn up."
+limits = "Wednesdays in the fall and spring semesters only."
+source = "https://www.uh.edu/wellness/"
+checked = 2026-12-30

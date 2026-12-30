@@ -1,0 +1,33 @@
+name = "University of Central Florida"
+country = "US"
+website = "https://www.ucf.edu"
+
+[[offers]]
+name = "Student Legal Services"
+category = "other"
+summary = "Licensed attorneys advise students and can represent them in court in some kinds of cases."
+who = "Currently enrolled UCF students"
+how = "Book an appointment; regional campus students can ask for a remote consultation."
+limits = "Court costs, fines and judgments are not covered; appointment only."
+source = "https://sls.sdes.ucf.edu/faq/"
+checked = 2026-12-30
+
+[[offers]]
+name = "Free Scantrons and Green Books"
+category = "printing"
+summary = "Free exam answer sheets and exam booklets from Student Government."
+who = "UCF students"
+how = "Bring your UCF ID to Student Government."
+limits = "Up to 15 Scantrons and 3 Green Books a semester, 2 items a day."
+source = "https://studentgovernment.ucf.edu/services/academic/scantrons/"
+checked = 2026-12-30
+
+[[offers]]
+name = "Free professional headshot booth"
+category = "career"
+summary = "Get a high-quality professional portrait for LinkedIn or job applications."
+who = "UCF students"
+how = "See the Student Government academic services page for booth details."
+limits = "Paid for by Student Government."
+source = "https://studentgovernment.ucf.edu/services/academic/"
+checked = 2026-12-30

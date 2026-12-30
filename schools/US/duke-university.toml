@@ -1,0 +1,33 @@
+name = "Duke University"
+country = "US"
+website = "https://duke.edu"
+
+[[offers]]
+name = "Coursera for Duke"
+category = "learning"
+summary = "Take Duke's online Coursera courses and earn verified certificates."
+who = "Duke students, staff and faculty."
+how = "Enroll through the Coursera for Duke link on the OIT page."
+limits = "Covers Duke's own Coursera courses, not the full catalog."
+source = "https://oit.duke.edu/service/coursera/"
+checked = 2026-12-30
+
+[[offers]]
+name = "Innovation Co-Lab 3D printing"
+category = "hardware"
+summary = "Use the Co-Lab studios' 3D printers for class or personal projects."
+who = "All members of the Duke community."
+how = "Use a Co-Lab Studio, such as the Technology Engagement Center or Rubenstein Arts Center."
+limits = "The Lilly studio is under construction until fall 2027; studios are closed until January 6."
+source = "https://oit.duke.edu/service/3d-printing/"
+checked = 2026-12-30
+
+[[offers]]
+name = "Adobe Acrobat Express"
+category = "software"
+summary = "Adobe's web workspace with an AI assistant, premium Adobe Express, Photoshop Express and Firefly."
+who = "All Duke students."
+how = "Request it in Duke's Software Manager with your NetID."
+limits = "Full Creative Cloud is no longer automatic and needs a separate request."
+source = "https://oit.duke.edu/news/adobe-acrobat-express-now-available-duke-students/"
+checked = 2026-12-30

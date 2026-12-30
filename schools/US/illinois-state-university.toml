@@ -1,0 +1,23 @@
+name = "Illinois State University"
+country = "US"
+website = "https://illinoisstate.edu"
+
+[[offers]]
+name = "Connect Transit bus rides"
+category = "transport"
+summary = "Free rides on public buses in Bloomington-Normal."
+who = "Students, faculty and staff with a valid university ID."
+how = "Use your Redbird ID card when boarding."
+limits = "Requires a valid university ID."
+source = "https://deanofstudents.illinoisstate.edu/services/offcampus/resources/"
+checked = 2026-12-30
+
+[[offers]]
+name = "Notary services"
+category = "other"
+summary = "Get documents notarised on campus without paying."
+who = "Students, staff and faculty."
+how = "Call the Dean of Students Office to book an appointment."
+limits = "By appointment, during office hours only."
+source = "https://deanofstudents.illinoisstate.edu/services/"
+checked = 2026-12-30

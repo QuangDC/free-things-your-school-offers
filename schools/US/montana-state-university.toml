@@ -1,0 +1,13 @@
+name = "Montana State University"
+country = "US"
+website = "https://www.montana.edu"
+
+[[offers]]
+name = "Airport bus and weekend ride vouchers"
+category = "transport"
+summary = "Streamline buses to the airport around breaks, plus CatCab vouchers for weekend rides in Bozeman."
+who = "Montana State students."
+how = "See the transportation section of the Off-Campus Student Life page."
+limits = "Airport buses run around breaks; cab vouchers are for weekends. CatCab: one $20 Uber voucher per semester, Thu-Sat 5pm-5am, within 15 miles, expires at semester end. Airport: Streamline Pinkline stops there Mon-Fri since Nov 16, 2026."
+source = "https://www.montana.edu/offcampusstudentlife/"
+checked = 2026-12-30

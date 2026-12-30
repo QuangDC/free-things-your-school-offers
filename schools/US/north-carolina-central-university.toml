@@ -1,0 +1,13 @@
+name = "North Carolina Central University"
+country = "US"
+website = "https://www.nccu.edu"
+
+[[offers]]
+name = "Basic Needs Hub pantries"
+category = "food"
+summary = "Several campus spots with free groceries, snacks, toiletries, pens and notebooks."
+who = "NCCU students"
+how = "Pick a location from the hub page; the main pantry is Miller Morgan 204C."
+limits = "Stock varies; one pantry is only for nursing students."
+source = "https://www.nccu.edu/dsa/nccu-resources/basic-needs-hub"
+checked = 2026-12-30

@@ -1,0 +1,14 @@
+name = "Ho Chi Minh City University of Technology and Education"
+local_name = "Trường Đại học Sư phạm Kỹ thuật TP.HCM"
+country = "VN"
+website = "https://lib.hcmute.edu.vn"
+
+[[offers]]
+name = "Thu Vien Phap Luat legal database"
+category = "library"
+summary = "Full-text search of Vietnamese laws, technical standards and case law through the library."
+who = "HCMUTE students and lecturers."
+how = "Sign in with your school email on the digital library portal or a reading-room computer."
+limits = "Access granted from the semester of the October 2026 notice; no end date or fee is given."
+source = "https://lib.hcmute.edu.vn/bai-viet/thong-bao-csdl-thu-vien-phap-luat"
+checked = 2026-12-30

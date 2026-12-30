@@ -1,0 +1,23 @@
+name = "University of Nebraska at Omaha"
+country = "US"
+website = "https://www.unomaha.edu"
+
+[[offers]]
+name = "Home sports tickets"
+category = "culture"
+summary = "Free entry to the university's regular-season home games."
+who = "University of Nebraska at Omaha students."
+how = "Show your MavCARD at the venue."
+limits = "Regular-season home events only."
+source = "https://www.unomaha.edu/milo-bail-student-center/mavcard/index.php"
+checked = 2026-12-30
+
+[[offers]]
+name = "MavRIDE Metro bus pass"
+category = "transport"
+summary = "Your campus ID works as a free pass on Omaha's Metro buses."
+who = "Current students, faculty and staff."
+how = "Use your MavCARD as your bus pass."
+limits = "Only while you are a current student or employee."
+source = "https://www.unomaha.edu/office-of-graduate-studies/resources/index.php"
+checked = 2026-12-30

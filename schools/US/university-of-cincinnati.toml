@@ -1,0 +1,33 @@
+name = "University of Cincinnati"
+country = "US"
+website = "https://www.uc.edu"
+
+[[offers]]
+name = "Ride Free UC Metro pass"
+category = "transport"
+summary = "Free rides on all fixed-route Metro buses in Cincinnati."
+who = "Enrolled students; staff and faculty also qualify."
+how = "Register online for the pass, then allow up to five business days for it to appear."
+limits = "You must register again for each pass period; the spring 2027 pass ends August 22, 2027."
+source = "https://www.uc.edu/about/parking/transportation/uc-metro-program.html"
+checked = 2026-12-30
+
+[[offers]]
+name = "LinkedIn Learning"
+category = "learning"
+summary = "Thousands of video courses on business, technology and creative skills."
+who = "All University of Cincinnati students."
+how = "See the career development page and sign in with your university account."
+limits = "No course cap is stated on the page."
+source = "https://www.online.uc.edu/student-experience/career-professional-development.html"
+checked = 2026-12-30
+
+[[offers]]
+name = "Coursera for Campus"
+category = "learning"
+summary = "Self-paced online courses and professional certificates on Coursera."
+who = "UC Online students."
+how = "Use the Coursera for Campus details on the UC Online career page."
+limits = "The page offers this to UC Online students only, not to everyone on campus."
+source = "https://www.online.uc.edu/student-experience/career-professional-development.html"
+checked = 2026-12-30

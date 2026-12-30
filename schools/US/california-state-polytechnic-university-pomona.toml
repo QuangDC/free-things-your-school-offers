@@ -1,0 +1,14 @@
+name = "California State Polytechnic University, Pomona"
+local_name = "Cal Poly Pomona"
+country = "US"
+website = "https://www.cpp.edu"
+
+[[offers]]
+name = "Foothill Transit Class Pass"
+category = "transport"
+summary = "Unlimited rides on Foothill Transit buses, including the Silver Streak to downtown Los Angeles."
+who = "Undergraduate and graduate students enrolled in at least 1 unit."
+how = "Claim the pass by following the steps on the campus Class Pass page."
+limits = "Must be used within two weeks to activate; extended education and certificate students are excluded. Commuter Express lines (490, 493, 495, 498, 499, 699) are not included."
+source = "https://www.cpp.edu/transportation/classpass.shtml"
+checked = 2026-12-30

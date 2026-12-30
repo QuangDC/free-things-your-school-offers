@@ -1,0 +1,33 @@
+name = "University College Dublin"
+country = "IE"
+website = "https://www.ucd.ie"
+
+[[offers]]
+name = "Campus gym membership"
+category = "health"
+summary = "Student membership for the UCD Sport and Fitness gyms."
+who = "Currently registered UCD students."
+how = "Activate your student membership."
+limits = "The swimming pool costs extra, by the visit or by the year."
+source = "https://www.ucd.ie/global/currentstudents/campuslife/"
+checked = 2026-12-30
+
+[[offers]]
+name = "Gemini, NotebookLM and Copilot Chat"
+category = "ai"
+summary = "University-licensed AI tools: Google Gemini, NotebookLM and Microsoft Copilot Chat."
+who = "All UCD students and staff."
+how = "Sign in with your UCD account through UCD Connect."
+limits = "Do not upload personal or sensitive data; IT gives no support for NotebookLM."
+source = "https://www.ucd.ie/itservices/ourservices/communicationcollaboration/officeproductivity/aiservices/"
+checked = 2026-12-30
+
+[[offers]]
+name = "Library laptop loans"
+category = "hardware"
+summary = "Self-service kiosks lend laptops for a few hours at a time."
+who = "UCD students with a student UCard."
+how = "Use the kiosks at the James Joyce and Health Sciences libraries."
+limits = "Up to 4 hours; fines apply for late, lost or damaged laptops."
+source = "https://www.ucd.ie/library/use/laptops/"
+checked = 2026-12-30

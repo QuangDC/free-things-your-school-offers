@@ -1,0 +1,13 @@
+name = "Tarrant County College"
+country = "US"
+website = "https://www.tccd.edu"
+
+[[offers]]
+name = "EasyRide transit pass"
+category = "transport"
+summary = "A free monthly pass for Trinity Metro buses and on-demand vans, plus part of the TRE train line."
+who = "Students in 3+ credit hours or 48+ continuing education contact hours."
+how = "Link a GoPass account to your student login; the pass loads automatically."
+limits = "TRE is free only between Fort Worth T&P and CentrePort; dual credit and early college students are excluded. The pass also covers TEXRail trains."
+source = "https://www.tccd.edu/services/campus-resources/public-transportation/bus-program/"
+checked = 2026-12-30

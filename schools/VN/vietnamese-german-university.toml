@@ -1,0 +1,14 @@
+name = "Vietnamese-German University"
+local_name = "Trường Đại học Việt Đức"
+country = "VN"
+website = "https://library.vgu.edu.vn"
+
+[[offers]]
+name = "Interlibrary borrowing"
+category = "library"
+summary = "The library borrows items for you from other libraries in Vietnam and abroad."
+who = "VGU library users."
+how = "Request it through the InterLibrary services page of the library site."
+limits = "The home page does not list request limits or eligible groups."
+source = "https://library.vgu.edu.vn/"
+checked = 2026-12-30

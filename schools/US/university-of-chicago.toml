@@ -1,0 +1,23 @@
+name = "University of Chicago"
+country = "US"
+website = "https://www.uchicago.edu"
+
+[[offers]]
+name = "ArtsPass"
+category = "culture"
+summary = "Your student ID gets you into many Chicago museums, cinemas, theaters and music venues."
+who = "University of Chicago students."
+how = "Show your UChicago student ID at a partner venue."
+limits = "Some of the 70-plus partners offer free entry and others only a discount."
+source = "https://artshumanities.uchicago.edu/uchicago-arts/artspass"
+checked = 2026-12-30
+
+[[offers]]
+name = "Free rides on CTA routes 171 and 172"
+category = "transport"
+summary = "Ride two city bus routes around campus and Hyde Park without paying a fare."
+who = "University students, faculty and staff."
+how = "Show your UChicago ID when you board."
+limits = "Only these two routes are confirmed here; other CTA services are not included."
+source = "https://safety-security.uchicago.edu/en/transportation/"
+checked = 2026-12-30

@@ -1,0 +1,43 @@
+name = "University of Massachusetts Lowell"
+country = "US"
+website = "https://www.uml.edu"
+
+[[offers]]
+name = "Lowell Regional Transit Authority buses"
+category = "transport"
+summary = "Ride local city buses without a fare."
+who = "Students and employees."
+how = "Scan your UCard when boarding."
+limits = "Does not cover MBTA subway or commuter rail. Students must be registered for the current term or living in on-campus housing."
+source = "https://www.uml.edu/student-services/transportation-services/public-transit.aspx"
+checked = 2026-12-30
+
+[[offers]]
+name = "FreeWheelers bike share"
+category = "transport"
+summary = "Borrow a bike for the day."
+who = "UMass Lowell students."
+how = "Check out a bike from the FreeWheelers programme on campus."
+limits = "Daily rentals only."
+source = "https://www.uml.edu/admissions/whats-included.aspx"
+checked = 2026-12-30
+
+[[offers]]
+name = "Physical therapy"
+category = "health"
+summary = "Physical therapy sessions listed among the services included for students."
+who = "UMass Lowell students."
+how = "Ask at the Campus Recreation Center; the page does not explain booking."
+limits = "Listed as included in tuition; the page gives no session limits."
+source = "https://www.uml.edu/admissions/whats-included.aspx"
+checked = 2026-12-30
+
+[[offers]]
+name = "Microsoft Office, Zoom Premium and LinkedIn Learning"
+category = "software"
+summary = "Office apps, upgraded Zoom and an online course library."
+who = "UMass Lowell students."
+how = "Sign in with your university account."
+limits = "Listed as included in tuition."
+source = "https://www.uml.edu/admissions/whats-included.aspx"
+checked = 2026-12-30

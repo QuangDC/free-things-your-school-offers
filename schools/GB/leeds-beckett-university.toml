@@ -1,0 +1,23 @@
+name = "Leeds Beckett University"
+country = "GB"
+website = "https://www.leedsbeckett.ac.uk"
+
+[[offers]]
+name = "PressReader newspapers and magazines"
+category = "news"
+summary = "Read over 5,000 newspapers and magazines from more than 100 countries as they appear in print."
+who = "Leeds Beckett students."
+how = "Sign in with your Leeds Beckett email and password."
+limits = "The mobile app has to be re-authenticated every week."
+source = "https://libguides.leedsbeckett.ac.uk/subject_support/public_relations_and_journalism/news_media"
+checked = 2026-12-30
+
+[[offers]]
+name = "Box of Broadcasts"
+category = "culture"
+summary = "Record from over 75 TV and radio channels and search an archive of more than 2 million programmes."
+who = "Leeds Beckett students."
+how = "Open it from the library's news and media guide and log in through your institution."
+limits = "Only available while you are in the UK, with some licence exceptions."
+source = "https://libguides.leedsbeckett.ac.uk/subject_support/public_relations_and_journalism/news_media"
+checked = 2026-12-30

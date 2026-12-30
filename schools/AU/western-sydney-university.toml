@@ -1,0 +1,43 @@
+name = "Western Sydney University"
+country = "AU"
+website = "https://www.westernsydney.edu.au"
+
+[[offers]]
+name = "Campus shuttle buses"
+category = "transport"
+summary = "Free buses link campuses with nearby stations and shops, with live tracking."
+who = "People travelling to the Campbelltown, Hawkesbury, Parramatta and Penrith campuses"
+how = "Check the timetable page or Shuttle Tracker, then board at a listed stop."
+limits = "Listed campuses only, on a continuous loop; no service on public holidays."
+source = "https://www.westernsydney.edu.au/campus-operations/security/accessibility-transport-parking/shuttle-bus-timetable"
+checked = 2026-12-30
+
+[[offers]]
+name = "Student Legal Service"
+category = "other"
+summary = "Qualified lawyers at the university's Justice Clinic give legal advice and referrals."
+who = "Current domestic and international students, including those at The College"
+how = "Phone or email for an appointment, or drop in on Tuesdays 10am to 3pm in teaching weeks of Autumn and Spring."
+limits = "Paid from the student services fee. Lawyers cannot represent you in court."
+source = "https://www.westernsydney.edu.au/schools/sol/student-legal-service"
+checked = 2026-12-30
+
+[[offers]]
+name = "Western Sydney Wanderers match tickets"
+category = "culture"
+summary = "Students can claim tickets to the football club's home games at CommBank Stadium."
+who = "Western Sydney University students"
+how = "Follow the ticket offer on the current students page."
+limits = "Home games in the current season only; the page does not state how many tickets there are."
+source = "https://www.westernsydney.edu.au/students"
+checked = 2026-12-30
+
+[[offers]]
+name = "Adobe apps and Microsoft Office"
+category = "software"
+summary = "A student account opens Adobe apps, Adobe self-paced courses and Microsoft Office."
+who = "Western Sydney University students"
+how = "Sign in with your Western Account."
+limits = "Office can be put on several devices, but the page garbles the exact number."
+source = "https://www.westernsydney.edu.au/orientation/new-student-hub/systems"
+checked = 2026-12-30

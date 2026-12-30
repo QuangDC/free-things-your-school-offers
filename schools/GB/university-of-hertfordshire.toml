@@ -1,0 +1,43 @@
+name = "University of Hertfordshire"
+country = "GB"
+website = "https://www.herts.ac.uk"
+
+[[offers]]
+name = "Adobe Creative Cloud and Adobe Express"
+category = "software"
+summary = "Adobe's creative apps plus learning activities and events through the Adobe Creative Campus scheme."
+who = "University of Hertfordshire students."
+how = "Follow the Adobe link on the Ask Herts free services page."
+limits = "No limits are stated on the page."
+source = "https://ask.herts.ac.uk/lrc-services-and-support-to-help-reduce-costs"
+checked = 2026-12-30
+
+[[offers]]
+name = "Termly printing credit"
+category = "printing"
+summary = "Printing credit is added for you at the start of every term."
+who = "University of Hertfordshire students."
+how = "Use the credit when printing in the Learning Resources Centres."
+limits = "£5 per term."
+source = "https://ask.herts.ac.uk/lrc-services-and-support-to-help-reduce-costs"
+checked = 2026-12-30
+
+[[offers]]
+name = "Chromebook loans"
+category = "hardware"
+summary = "Borrow a Chromebook to work with anywhere on campus."
+who = "University of Hertfordshire students."
+how = "Borrow one from a Learning Resources Centre."
+limits = "Campus use only; longer computer loans may be available separately."
+source = "https://ask.herts.ac.uk/lrc-services-and-support-to-help-reduce-costs"
+checked = 2026-12-30
+
+[[offers]]
+name = "Libby e-books, interlibrary loans and no overdue fines"
+category = "library"
+summary = "Borrow e-books and audiobooks, request items the library lacks, and pay no late fines on returned items."
+who = "University of Hertfordshire students."
+how = "Use the library website and the Libby app."
+limits = "The no-fine rule applies to items that are returned correctly."
+source = "https://ask.herts.ac.uk/lrc-services-and-support-to-help-reduce-costs"
+checked = 2026-12-30

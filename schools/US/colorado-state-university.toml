@@ -1,0 +1,43 @@
+name = "Colorado State University"
+country = "US"
+website = "https://www.colostate.edu"
+
+[[offers]]
+name = "New York Times and USA Today subscriptions"
+category = "news"
+summary = "Digital subscriptions to two national newspapers, arranged with student government."
+who = "All Colorado State students and employees."
+how = "Register at Access NYT and choose Colorado State University."
+limits = "Faculty and staff must renew the New York Times pass every year. USA Today needs a separate sign-up with an @colostate.edu email; Access NYT covers only the New York Times."
+source = "https://ascsu.colostate.edu/on-campus-benefits/"
+checked = 2026-12-30
+
+[[offers]]
+name = "RamRide"
+category = "transport"
+summary = "Student volunteers drive you home safely on weekend nights."
+who = "Colorado State students in Fort Collins."
+how = "Request a ride in the RamRide app or by phone."
+limits = "Friday and Saturday, 10 pm to 2:30 am, within Fort Collins."
+source = "https://ascsu.colostate.edu/on-campus-benefits/"
+checked = 2026-12-30
+
+[[offers]]
+name = "Ram Kidz Village"
+category = "other"
+summary = "A children's space in the library that gives student parents time to study."
+who = "Student parents with children aged 12 months to 11 years."
+how = "Go to Morgan Library, room 201a."
+limits = "For study time only, within the children's age range."
+source = "https://studentcasemanagement.colostate.edu/campus-resources/"
+checked = 2026-12-30
+
+[[offers]]
+name = "LinkedIn Learning"
+category = "learning"
+summary = "Online video courses for work and study skills."
+who = "All Colorado State students."
+how = "Follow the LinkedIn Learning link on the student government benefits page."
+limits = "Needs a Colorado State login."
+source = "https://ascsu.colostate.edu/on-campus-benefits/"
+checked = 2026-12-30

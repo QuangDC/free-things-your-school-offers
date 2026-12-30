@@ -1,0 +1,22 @@
+name = "Grand Valley State University"
+country = "US"
+website = "https://www.gvsu.edu"
+
+[[offers]]
+name = "The Rapid bus rides"
+category = "transport"
+summary = "Free rides on Grand Rapids public buses, including routes between campuses."
+who = "Students, faculty and staff."
+how = "Carry your university ID when you ride."
+source = "https://www.gvsu.edu/sustainability/transportation-188.htm"
+checked = 2026-12-30
+
+[[offers]]
+name = "Library laptop loans"
+category = "hardware"
+summary = "Short-term laptop loans from the campus libraries."
+who = "Current students, faculty and staff."
+how = "Show a photo ID at a listed library or IT desk."
+limits = "Four hours plus one renewal; a $600 charge applies if it is lost or damaged."
+source = "https://www.gvsu.edu/library/borrow-a-laptop-7.htm"
+checked = 2026-12-30

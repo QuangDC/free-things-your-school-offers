@@ -1,0 +1,23 @@
+name = "Mississippi State University"
+country = "US"
+website = "https://www.msstate.edu"
+
+[[offers]]
+name = "Bully's Pantry free vending machine"
+category = "food"
+summary = "Scan your ID at a vending machine in the student union to take a quick necessity for free."
+who = "Current Mississippi State students in need"
+how = "Scan your student ID at the machine on the first floor of Colvard Student Union."
+limits = "One or two items; the full pantry opens weekdays 1 to 4 pm."
+source = "https://www.students.msstate.edu/resources/msu-food-security-network"
+checked = 2026-12-30
+
+[[offers]]
+name = "Autodesk, Camtasia and Microsoft Office"
+category = "software"
+summary = "Install design, screen-recording and office software on your own computer."
+who = "Students, faculty and staff"
+how = "Get the software through the ITS website."
+limits = "For personally owned desktops and laptops."
+source = "https://catalog.msstate.edu/graduate/student-life/information-technology/"
+checked = 2026-12-30

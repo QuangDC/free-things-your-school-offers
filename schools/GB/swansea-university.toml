@@ -1,0 +1,33 @@
+name = "Swansea University"
+country = "GB"
+website = "https://www.swansea.ac.uk"
+
+[[offers]]
+name = "Two-week laptop loans"
+category = "hardware"
+summary = "Borrow a laptop from library lockers for up to two weeks."
+who = "Swansea University students."
+how = "Use the laptop lockers at Singleton Park or Bay Campus."
+limits = "Up to two weeks per loan."
+source = "https://hwb.swansea.ac.uk/support-wellbeing/cost-of-living/"
+checked = 2026-12-30
+
+[[offers]]
+name = "Surplus food fridge and Monday free food"
+category = "food"
+summary = "A campus fridge restocked daily with surplus food, plus a weekly free food morning."
+who = "Swansea University students."
+how = "Go to the Multifaith Centre on campus."
+limits = "The free food session is on Monday mornings; stock depends on surplus."
+source = "https://hwb.swansea.ac.uk/support-wellbeing/cost-of-living/"
+checked = 2026-12-30
+
+[[offers]]
+name = "Microsoft 365 for personal devices"
+category = "software"
+summary = "Install the full Microsoft Office apps on your own computers and mobile devices."
+who = "All registered students and current staff."
+how = "Download it from the Microsoft 365 page on the student site."
+limits = "Up to five devices, valid while you are a student."
+source = "https://hwb.swansea.ac.uk/it-services/software-enquiry/"
+checked = 2026-12-30

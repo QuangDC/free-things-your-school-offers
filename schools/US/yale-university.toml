@@ -1,0 +1,23 @@
+name = "Yale University"
+country = "US"
+website = "https://www.yale.edu"
+
+[[offers]]
+name = "Free laundry machines"
+category = "other"
+summary = "Wash and dry your clothes in university machines without paying."
+who = "Yale College students."
+how = "Use the laundry rooms on campus, such as those on Old Campus."
+limits = "Self-service only; the bulk laundry bag service is a separate sign-up."
+source = "https://college.yale.edu/welcome-yale-college/new-student-faqs"
+checked = 2026-12-30
+
+[[offers]]
+name = "Clarity AI platform and other AI tools"
+category = "ai"
+summary = "Yale's own secure platform with Anthropic, Google and OpenAI models, plus other AI tools."
+who = "Yale students, faculty and staff."
+how = "Open the Clarity Platform from Yale's student AI page."
+limits = "Clarity API access is not free."
+source = "https://ai.yale.edu/yales-ai-tools-and-resources/students"
+checked = 2026-12-30

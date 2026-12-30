@@ -1,0 +1,13 @@
+name = "University of Lincoln"
+country = "GB"
+website = "https://www.lincoln.ac.uk"
+
+[[offers]]
+name = "Feel Good Programme"
+category = "health"
+summary = "Casual social sport and one-off craft sessions, with no experience needed."
+who = "University of Lincoln students."
+how = "See the Feel Good Programme link on the cost of living site."
+limits = "Run by the Students' Union; session dates vary."
+source = "https://costofliving.lincoln.ac.uk/whats-on-campus/"
+checked = 2026-12-30

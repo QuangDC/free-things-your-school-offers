@@ -1,0 +1,13 @@
+name = "Heriot-Watt University"
+country = "GB"
+website = "https://www.hw.ac.uk"
+
+[[offers]]
+name = "Laptop and mobile Wi-Fi unit loans"
+category = "hardware"
+summary = "Borrow a laptop for up to 14 days, or a laptop and mobile Wi-Fi hotspot long term if money is tight."
+who = "Edinburgh and Borders campus students; long-term loans are for groups such as carers and bursary holders."
+how = "Collect short loans from the library service desk; request long-term loans from the university."
+limits = "First come first served; no automatic renewal; long-term loans have eligibility rules. Long-term loans can be a laptop, a mi-fi unit, or both, and are requested by application form."
+source = "https://www.hw.ac.uk/about/professional-services/information-services/it-essentials/laptop-loan-scheme"
+checked = 2026-12-30

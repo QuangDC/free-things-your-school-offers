@@ -1,0 +1,319 @@
+[[offers]]
+name = "GitHub Student Developer Pack"
+category = "software"
+summary = "A bundle of developer tools, credits, domains and courses from GitHub and its partners, unlocked by one verification."
+who = "Students verified through GitHub Education."
+how = "Apply to GitHub Education as a student, then claim each partner offer from the pack page."
+limits = "Each partner sets its own terms; many offers run only 1 to 24 months and partners can change."
+source = "https://docs.github.com/en/education/about-github-education/github-education-for-students/about-github-education-for-students"
+checked = 2026-12-30
+
+[[offers]]
+name = "GitHub Copilot Student"
+category = "ai"
+summary = "AI coding assistant with unlimited code completions plus a set allowance for chat and agent use."
+who = "Students verified through GitHub Education."
+how = "Get verified on GitHub Education, then turn on Copilot in GitHub settings; it can take several days to appear."
+limits = "Chat and agent use is capped and models are auto-selected; eligibility is rechecked every month."
+source = "https://docs.github.com/en/copilot/how-tos/copilot-on-github/set-up-copilot/enable-copilot/set-up-for-students"
+checked = 2026-12-30
+
+[[offers]]
+name = "GitHub Codespaces for students"
+category = "cloud"
+summary = "Cloud development environments that run from your GitHub repositories."
+who = "Students verified through GitHub Education."
+how = "Get verified on GitHub Education, then create a codespace from your personal account."
+limits = "Up to 180 core hours a month on a personal account, with storage at the GitHub Pro level."
+source = "https://docs.github.com/en/education/about-github-education/github-education-for-students/about-github-education-for-students"
+checked = 2026-12-30
+
+[[offers]]
+name = "JetBrains Student Pack"
+category = "software"
+summary = "All JetBrains desktop IDEs and .NET tools, including IntelliJ IDEA Ultimate and ReSharper."
+who = "Students and teachers."
+how = "Apply on the JetBrains student page and prove your status."
+limits = "No commercial work, and JetBrains AI Pro is not included."
+source = "https://sales.jetbrains.com/hc/en-gb/articles/207241195-Do-you-offer-free-educational-licenses-for-students-and-teachers"
+checked = 2026-12-30
+
+[[offers]]
+name = "Azure for Students"
+category = "cloud"
+summary = "Microsoft Azure account with 100 US dollars of credit and free monthly amounts of common services."
+who = "Full-time university students with a school email."
+how = "Sign up on the Azure for Students page with your school email; no credit card is needed."
+limits = "Credit must be used within 12 months; renew each year while still a student."
+source = "https://azure.microsoft.com/en-us/free/students"
+checked = 2026-12-30
+
+[[offers]]
+name = "Office 365 A1"
+category = "software"
+summary = "Web versions of Word, Excel, PowerPoint, OneNote and Outlook."
+who = "Students and educators with an email address from an eligible school."
+how = "Enter your school email on Microsoft's education page."
+limits = "Core apps are web versions, and Microsoft may recheck eligibility at any time."
+source = "https://www.microsoft.com/en-us/education/products/office"
+checked = 2026-12-30
+
+[[offers]]
+name = "Figma for Education"
+category = "software"
+summary = "Design, prototyping and whiteboard tools, including Figma's AI features for eligible education users."
+who = "Verified students and educators; those over 13 can sign up on their own."
+how = "Apply at figma.com/education/apply, verify your status and create an Education team."
+limits = "Students under 13 need their school to sign up for them."
+source = "https://www.figma.com/education/"
+checked = 2026-12-30
+
+[[offers]]
+name = "Notion Education Plan"
+category = "software"
+summary = "Notes, planning and project workspace with 30-day version history."
+who = "Students and educators at accredited colleges or universities who have a school email."
+how = "In Notion settings, open Upgrade plan and choose the free education plan while signed in with your school email."
+limits = "One-member workspace, yearly email check, no student ID accepted, and K-12 is not eligible."
+source = "https://www.notion.com/product/notion-for-education"
+checked = 2026-12-30
+
+[[offers]]
+name = "Miro Education (student plan)"
+category = "software"
+summary = "Online whiteboard with unlimited boards for a team of up to 10."
+who = "Students; educators have a separate free plan for up to 100 members."
+how = "Apply as a student on Miro's education page."
+limits = "The student plan lasts 2 years, with 10 members and 100 AI credits per team each month."
+source = "https://miro.com/education-whiteboard/"
+checked = 2026-12-30
+
+[[offers]]
+name = "Sketch for Education"
+category = "software"
+summary = "Sketch design platform with Mac app access and a 50 GB workspace."
+who = "Verified students and educators."
+how = "Fill in the education application form with proof of status."
+limits = "Lasts one year, renewal is reviewed on request, and use must be part of your studies."
+source = "https://www.sketch.com/education/"
+checked = 2026-12-30
+
+[[offers]]
+name = "Unity Student Plan"
+category = "software"
+summary = "Unity Pro editor for building games and 3D apps, plus an Odin license and a Synty asset bundle."
+who = "Students aged 16 or over at an accredited school."
+how = "Apply on the Unity Student page and verify through SheerID; a school email is not required."
+limits = "Valid for one year and renewable while enrolled; for individual use, not classrooms."
+source = "https://unity.com/products/unity-student"
+checked = 2026-12-30
+
+[[offers]]
+name = "Archicad educational license"
+category = "software"
+summary = "Fully functional Archicad building design software for study projects."
+who = "Students and teachers with a valid student or teacher ID, in fields such as architecture."
+how = "Register for a MyArchicad account and upload proof of status."
+limits = "One year at a time and extendable during studies; files carry a permanent educational watermark."
+source = "https://www.graphisoft.com/en-us/plans-and-products/education/"
+checked = 2026-12-30
+
+[[offers]]
+name = "Vectorworks Design Suite educational license"
+category = "software"
+summary = "Professional design software for buildings, landscapes and entertainment, with cloud services."
+who = "Students and educators in selected countries."
+how = "Request the license from the Vectorworks education page."
+limits = "Not offered in every country; the page read does not state the license length."
+source = "https://www.vectorworks.net/en-US/education"
+checked = 2026-12-30
+
+[[offers]]
+name = "Foundry Education Collective (Nuke, Mari, Katana)"
+category = "software"
+summary = "Visual effects tools including Nuke Studio, NukeX, Mari and Katana."
+who = "Full-time students at schools that teach with Foundry tools."
+how = "Apply on Foundry's student page with proof of enrolment."
+limits = "Students at other schools must pay; the license lasts one year and is renewable while full-time."
+source = "https://www.foundry.com/education/students"
+checked = 2026-12-30
+
+[[offers]]
+name = "Ansys Student"
+category = "software"
+summary = "Engineering simulation software covering structures, fluids and more."
+who = "Registered students, and employed educators at educational institutions."
+how = "Sign in to an Ansys ID with your school email and complete the education eligibility form."
+limits = "Educational use only, capped model sizes, and a renewable 12-month license that runs from the release date."
+source = "https://ansys.synopsys.com/academic/students/ansys-student"
+checked = 2026-12-30
+
+[[offers]]
+name = "Gurobi academic license"
+category = "software"
+summary = "Full Gurobi Optimizer for mathematical optimization, with no model size limit."
+who = "Students, academics and recent graduates of eligible institutions."
+how = "Register as an academic, install Gurobi, then request a Named-User License in the user portal."
+limits = "One person on one machine, valid for up to one year; new licenses can be requested while eligible."
+source = "https://www.gurobi.com/academics"
+checked = 2026-12-30
+
+[[offers]]
+name = "MOSEK Personal Academic License"
+category = "software"
+summary = "MOSEK optimization solver without size restrictions."
+who = "Students, faculty and staff at degree-granting academic institutions."
+how = "Request the license on the MOSEK site using your academic email."
+limits = "Research or teaching use only, valid 365 days and renewable; the AMPL shell is excluded."
+source = "https://www.mosek.com/products/academic-licenses/"
+checked = 2026-12-30
+
+[[offers]]
+name = "JMP Student Edition"
+category = "software"
+summary = "Menu-driven statistics and data visualization software for Windows and macOS."
+who = "Students, instructors and academic researchers at degree-granting institutions."
+how = "Request it from the JMP Student Edition page."
+limits = "Academic use only; renew every 12 months at no cost while eligible."
+source = "https://www.jmp.com/en/academic/jmp-student-edition"
+checked = 2026-12-30
+
+[[offers]]
+name = "SAS Viya for Learners"
+category = "software"
+summary = "Cloud platform for data science, machine learning and statistics using SAS, Python or R."
+who = "Students and educators with a university email."
+how = "Sign in from the SAS Viya for Learners page with your university email."
+limits = "Academic, noncommercial use only."
+source = "https://www.sas.com/en_us/software/viya-for-learners.html"
+checked = 2026-12-30
+
+[[offers]]
+name = "MongoDB for Students"
+category = "cloud"
+summary = "50 US dollars of Atlas database credit and a free MongoDB certification exam."
+who = "Students in the GitHub Student Developer Pack."
+how = "Sign in with GitHub at mongodb.com/students."
+limits = "The free exam requires finishing all courses in a certification learning path."
+source = "https://www.mongodb.com/students"
+checked = 2026-12-30
+
+[[offers]]
+name = "Heroku for GitHub Students"
+category = "cloud"
+summary = "Monthly platform credit for hosting apps and databases on Heroku."
+who = "Students aged 18 or over in the GitHub Student Developer Pack."
+how = "Apply on Heroku's GitHub students page."
+limits = "13 US dollars a month for 24 months; unused credit does not roll over."
+source = "https://www.heroku.com/github-students/"
+checked = 2026-12-30
+
+[[offers]]
+name = "LocalStack Student Plan"
+category = "cloud"
+summary = "Emulator that runs AWS services on your own laptop, plus 1,000 monthly CI credits."
+who = "Students in the GitHub Student Developer Pack."
+how = "Link your GitHub account from the LocalStack for Students page."
+limits = "Needs an active Student Developer Pack membership."
+source = "https://www.localstack.cloud/localstack-for-students"
+checked = 2026-12-30
+
+[[offers]]
+name = "Datadog Student Developer program"
+category = "software"
+summary = "Monitoring for servers, apps, logs and tests, with set monthly amounts."
+who = "Students in the GitHub Student Developer Pack."
+how = "Sign up for a new account through Datadog's student pack portal."
+limits = "Up to two years, 10 hosts, and existing Datadog accounts cannot be converted."
+source = "https://studentpack.datadoghq.com/"
+checked = 2026-12-30
+
+[[offers]]
+name = "Sentry for Education"
+category = "software"
+summary = "Error and performance monitoring for your projects with monthly event quotas."
+who = "Students in the GitHub Student Developer Pack; the page also invites teachers and university researchers."
+how = "Get the GitHub Student Developer Pack, then follow the activation steps on Sentry's education page."
+limits = "The education plan lasts 1 year and has monthly quotas."
+source = "https://sentry.io/for/education/"
+checked = 2026-12-30
+
+[[offers]]
+name = "1Password for students"
+category = "software"
+summary = "Password manager with developer tools for SSH keys and secrets."
+who = "Verified post-secondary students."
+how = "Sign in with GitHub on 1Password's student page."
+limits = "Free for two years, and can be redeemed only once."
+source = "https://1password.com/developers/students"
+checked = 2026-12-30
+
+[[offers]]
+name = "Termius for students"
+category = "software"
+summary = "SSH client for desktop and mobile with all Pro and Team features."
+who = "Anyone with an active GitHub Student Developer Pack."
+how = "Link your GitHub account on the Termius education page."
+limits = "Needs an active Student Developer Pack."
+source = "https://termius.com/education"
+checked = 2026-12-30
+
+[[offers]]
+name = "Bootstrap Studio student license"
+category = "software"
+summary = "Desktop app for designing responsive websites with Bootstrap."
+who = "Students in the GitHub Student Developer Pack."
+how = "Sign in with GitHub on the Bootstrap Studio student page to receive a license key."
+limits = "Needs an active pack membership; the Lifetime edition with commercial use is a paid upgrade."
+source = "https://bootstrapstudio.io/student-pack"
+checked = 2026-12-30
+
+[[offers]]
+name = "Working Copy Pro for students"
+category = "software"
+summary = "Git client for iPhone and iPad with the paid Pro features unlocked."
+who = "Students in the GitHub Student Developer Pack."
+how = "Install the app, then verify student status from the Working Copy education page on your device."
+limits = "Works only while logged into your student GitHub account."
+source = "https://workingcopy.app/education/"
+checked = 2026-12-30
+
+[[offers]]
+name = "Tower Pro for students"
+category = "software"
+summary = "Desktop Git client with all Pro features."
+who = "Students currently enrolled at an accredited college or university."
+how = "Apply on Tower's education page with an academic email or GitHub student status."
+limits = "Free for 6 months only, then a discounted price; high school students are not eligible."
+source = "https://www.git-tower.com/education"
+checked = 2026-12-30
+
+[[offers]]
+name = "GitKraken Student Plan"
+category = "software"
+summary = "Visual Git client plus GitLens Pro for code editors."
+who = "Students verified through the GitHub Student Developer Pack."
+how = "Claim it from the pack dashboard or GitKraken's student page."
+limits = "Free for 6 months, then a paid discounted plan; it asks for a payment method, so cancel before renewal."
+source = "https://www.gitkraken.com/github-student-developer-pack-bundle"
+checked = 2026-12-30
+
+[[offers]]
+name = "Master.dev (formerly linked as Frontend Masters) student access"
+category = "learning"
+summary = "Video courses on front-end and web development."
+who = "Students in the GitHub Student Developer Pack."
+how = "Register or log in on the Master.dev GitHub student page; no credit card is needed."
+limits = "Free for 6 months only."
+source = "https://master.dev/welcome/github-student-developers/"
+checked = 2026-12-30
+
+[[offers]]
+name = "Google Skills credits for students"
+category = "learning"
+summary = "200 credits for Google Cloud hands-on labs, courses and skill badges."
+who = "Students who request access."
+how = "Request credits from the Google Cloud for students page."
+limits = "Credits expire one year after they are issued."
+source = "https://cloud.google.com/edu/students"
+checked = 2026-12-30

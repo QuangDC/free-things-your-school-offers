@@ -1,0 +1,33 @@
+name = "Dublin City University"
+country = "IE"
+website = "https://www.dcu.ie"
+
+[[offers]]
+name = "The Pantry and student breakfast"
+category = "food"
+summary = "Six non-perishable food or hygiene items a week, plus a separate breakfast service."
+who = "DCU students struggling with the cost of living."
+how = "Visit the Pantry on the Glasnevin or St Patrick's campus; see the student life page for times."
+limits = "One Pantry visit a week, six items each time."
+source = "https://www.dcu.ie/studentsupport/z-finance"
+checked = 2026-12-30
+
+[[offers]]
+name = "Counselling and personal development"
+category = "health"
+summary = "Professional, confidential counselling run by the university."
+who = "All registered undergraduate and postgraduate students."
+how = "Contact the Counselling and Personal Development Service through its page."
+limits = "Registered students only."
+source = "https://www.dcu.ie/counselling"
+checked = 2026-12-30
+
+[[offers]]
+name = "Microsoft Office 365"
+category = "software"
+summary = "Word, Excel, PowerPoint, Teams and more."
+who = "All DCU students."
+how = "Follow the account setup guide on the new student IT page."
+limits = "Only while you are studying at DCU."
+source = "https://www.dcu.ie/dts/news/2026/sep/welcome-new-students"
+checked = 2026-12-30

@@ -1,0 +1,34 @@
+name = "California State University, Fresno"
+local_name = "Fresno State"
+country = "US"
+website = "https://www.fresnostate.edu"
+
+[[offers]]
+name = "Entry to home sports games"
+category = "culture"
+summary = "Attend Bulldogs games in every sport except football by swiping your student card."
+who = "Fresno State students."
+how = "Swipe your student ID at the gate."
+limits = "Football games are not included."
+source = "https://studentaffairs.fresnostate.edu/mentoru/support.html"
+checked = 2026-12-30
+
+[[offers]]
+name = "Student Cupboard"
+category = "food"
+summary = "On-campus food pantry for students who are short of food."
+who = "Fresno State students facing food insecurity."
+how = "Visit Industrial Technology room 144."
+limits = "Meant for students who need food help."
+source = "https://studentaffairs.fresnostate.edu/mentoru/support.html"
+checked = 2026-12-30
+
+[[offers]]
+name = "Adobe Creative Cloud"
+category = "software"
+summary = "The Adobe Creative Cloud suite for design, video, photo and document work."
+who = "Fresno State students."
+how = "Follow the student instructions on the Adobe Creative Campus page."
+limits = "Needs a Fresno State account."
+source = "https://academics.fresnostate.edu/ideas/digitallearning/adobe_campus.html"
+checked = 2026-12-30

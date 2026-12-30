@@ -1,0 +1,13 @@
+name = "Montclair State University"
+country = "US"
+website = "https://www.montclair.edu"
+
+[[offers]]
+name = "Adobe Express and Adobe Firefly"
+category = "ai"
+summary = "Quick design tools and AI image and content generation from Adobe."
+who = "All students, faculty and staff."
+how = "Self-service through Adobe's site; the IT page links a user guide."
+limits = "Students do not get full Creative Cloud licences."
+source = "https://inside.montclair.edu/administration/information-technology-division/software-enterprise-applications/adobe-products"
+checked = 2026-12-30

@@ -1,0 +1,23 @@
+name = "Broward College"
+country = "US"
+website = "https://www.broward.edu"
+
+[[offers]]
+name = "Loaner laptops"
+category = "hardware"
+summary = "The college lends a small stock of laptops to degree students."
+who = "Degree-seeking students who have registered and paid for their classes."
+how = "Apply through the Loaner Laptop Program on the Seahawk Outreach page."
+limits = "Limited number, first come, first served."
+source = "https://www.broward.edu/students/seahawk-outreach/"
+checked = 2026-12-30
+
+[[offers]]
+name = "Seahawk Marketplace"
+category = "food"
+summary = "A food pantry with free food and hygiene items on each campus."
+who = "Enrolled students in need."
+how = "Visit the Seahawk Marketplace on your campus."
+limits = "Meant for students in need."
+source = "https://www.broward.edu/students/seahawk-outreach/"
+checked = 2026-12-30

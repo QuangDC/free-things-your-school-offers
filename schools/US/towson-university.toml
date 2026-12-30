@@ -1,0 +1,53 @@
+name = "Towson University"
+country = "US"
+website = "https://www.towson.edu"
+
+[[offers]]
+name = "SuiTUp Closet"
+category = "career"
+summary = "Professional clothes to borrow or keep for interviews, career fairs and headshots."
+who = "Students and graduates."
+how = "Book a 30-minute appointment through Handshake."
+limits = "Loans last up to five days and only a couple of items can be kept; terms are from a May 2024 article."
+source = "https://www.towson.edu/news/2024/impactful-first-impression-with-suitup-closet.html"
+checked = 2026-12-30
+
+[[offers]]
+name = "Tiger Threads clothing closet"
+category = "other"
+summary = "Everyday clothing closet where you pick items and keep them."
+who = "Students, faculty and staff."
+how = "Show your OneCard and check your items in and out with your TU ID number."
+limits = "Up to two pieces of clothing a week."
+source = "https://www.towson.edu/studentaffairs/basic-needs-hub/tiger-threads.html"
+checked = 2026-12-30
+
+[[offers]]
+name = "Camera, microphone and lighting loans"
+category = "hardware"
+summary = "Borrow media equipment for class or creative projects without a rental fee."
+who = "TU students, faculty and staff."
+how = "Ask the OTS Technology Support Desk."
+limits = "Depends on what is in stock."
+source = "https://www.towson.edu/news/articles/2025/tiger-perks.html"
+checked = 2026-12-30
+
+[[offers]]
+name = "Planetarium shows"
+category = "culture"
+summary = "Evening planetarium shows, followed by rooftop telescope viewing when the sky is clear."
+who = "TU students, faculty and staff."
+how = "Go to the planetarium in the Science Complex on a show night."
+limits = "First and third Friday of each month in the academic year. Meet in Science Complex room 2206; these are public shows."
+source = "https://www.towson.edu/news/articles/2025/tiger-perks.html"
+checked = 2026-12-30
+
+[[offers]]
+name = "LinkedIn Learning"
+category = "learning"
+summary = "Online tutorials and courses from LinkedIn Learning."
+who = "TU students, faculty and staff."
+how = "Sign in with your TU NetID and password."
+limits = "Needs an active TU account."
+source = "https://www.towson.edu/technology/training/resources/linkedin-learning.html"
+checked = 2026-12-30

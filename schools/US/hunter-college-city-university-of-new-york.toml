@@ -1,0 +1,13 @@
+name = "Hunter College, City University of New York"
+country = "US"
+website = "https://www.hunter.cuny.edu"
+
+[[offers]]
+name = "Laptop, iPad and calculator loans"
+category = "hardware"
+summary = "The library lends laptops, Chromebooks, iPads and calculators, some for a whole semester."
+who = "Current Hunter students, for most items."
+how = "Go to a library technology loan desk with two photo IDs, or just a Hunter ID for calculators."
+limits = "First come, first served; loans run from 3 hours to a semester, and late fines are steep."
+source = "https://library.hunter.cuny.edu/technology-loans"
+checked = 2026-12-30

@@ -1,0 +1,43 @@
+name = "Monash University"
+country = "AU"
+website = "https://www.monash.edu"
+
+[[offers]]
+name = "MSA 7-day public transport pass"
+category = "transport"
+summary = "A week of travel on trains, trams and buses anywhere in Victoria."
+who = "Students in financial hardship."
+how = "Apply on the MSA form at least 7 working days ahead, then collect the pass from the SURLY library."
+limits = "Limited number, judged case by case, with priority to first-time applicants."
+source = "https://msa.monash.edu/support/getting-around/free-travel-pass/"
+checked = 2026-12-30
+
+[[offers]]
+name = "MSA Breakfast Club, Pantry and Free Food Mondays"
+category = "food"
+summary = "Weekday breakfasts, weekly groceries and Monday dinners at Clayton campus."
+who = "Monash students."
+how = "Go to the MSA Pantry in the Campus Centre 9-10:30am weekdays, or Thursday 12-1:30pm for groceries."
+limits = "Semester only (breakfast and groceries weeks 1-12), while stock lasts. Monday dinners are at Wholefoods and the Thursday groceries are handed out on the Campus Centre Ground Floor."
+source = "https://msa.monash.edu/support/food-and-essentials/"
+checked = 2026-12-30
+
+[[offers]]
+name = "Free pads and tampons on campus"
+category = "health"
+summary = "Bathroom dispensers across several campuses supply free period products."
+who = "Anyone on campus who needs them."
+how = "Use a dispenser; the MSA page lists the locations."
+limits = "Located at certain bathrooms only, and supply depends on refills."
+source = "https://msa.monash.edu/support/food-and-essentials/"
+checked = 2026-12-30
+
+[[offers]]
+name = "Tax Help Centre"
+category = "other"
+summary = "Volunteers trained by the tax office help you complete your tax return online."
+who = "People who meet the Tax Help eligibility rules on the page."
+how = "Book an appointment on the MSA page and bring the listed documents."
+limits = "Runs 20 July to 31 October each year; the 2026 season has closed."
+source = "https://msa.monash.edu/support/money-and-work/tax-help/"
+checked = 2026-12-30

@@ -1,0 +1,13 @@
+name = "California State University, Northridge"
+country = "US"
+website = "https://www.csun.edu"
+
+[[offers]]
+name = "CSUN Food Pantry"
+category = "food"
+summary = "Emergency food and basic necessities for students."
+who = "CSUN students."
+how = "Register in PantrySoft and book a visit at least 12 hours ahead."
+limits = "One visit a week."
+source = "https://w2.csun.edu/heart/resources/food-security"
+checked = 2026-12-30

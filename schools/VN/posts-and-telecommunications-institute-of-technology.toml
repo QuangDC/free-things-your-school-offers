@@ -1,0 +1,14 @@
+name = "Posts and Telecommunications Institute of Technology"
+local_name = "Học viện Công nghệ Bưu chính Viễn thông"
+country = "VN"
+website = "https://ptit.edu.vn"
+
+[[offers]]
+name = "Student email with Office 365"
+category = "software"
+summary = "Official school account that opens the Office 365 toolset."
+who = "PTIT students."
+how = "Sign in at mail.ptit.edu.vn with the issued account."
+limits = "The page does not say which Office 365 plan it is or use the word free."
+source = "https://tsv.ptit.edu.vn/"
+checked = 2026-12-30

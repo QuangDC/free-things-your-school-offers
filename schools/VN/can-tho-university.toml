@@ -1,0 +1,34 @@
+name = "Can Tho University"
+local_name = "Đại học Cần Thơ"
+country = "VN"
+website = "https://www.ctu.edu.vn"
+
+[[offers]]
+name = "Microsoft 365 online account"
+category = "software"
+summary = "Web versions of Word, Excel, PowerPoint and Teams on a university account."
+who = "Every enrolled CTU student."
+how = "Account details are printed on the enrolment form; sign in at office.com."
+limits = "Online apps only; accounts are deleted 3 months after the graduation decision."
+source = "https://tansinhvien.ctu.edu.vn/noi-q/su-dung-dich-vu-ung-dung-tren-mang-truong"
+checked = 2026-12-30
+
+[[offers]]
+name = "Student mailbox with 30 GB"
+category = "storage"
+summary = "University email account with 30 GB of space."
+who = "Every enrolled CTU student."
+how = "Issued at enrolment; the login is printed on the enrolment form."
+limits = "Deleted 3 months after the graduation decision."
+source = "https://tansinhvien.ctu.edu.vn/noi-q/su-dung-dich-vu-ung-dung-tren-mang-truong"
+checked = 2026-12-30
+
+[[offers]]
+name = "Library research databases"
+category = "library"
+summary = "Research databases the library subscribes to, such as ProQuest."
+who = "Holders of a CTU library or university computer account."
+how = "Log in through the library proxy, or ask the library for an account where the page says so."
+limits = "Each database has its own expiry date; the page does not spell out eligible groups, so check with the library."
+source = "https://lrc.ctu.edu.vn/index.php/resources/online-database/online-db-registered"
+checked = 2026-12-30

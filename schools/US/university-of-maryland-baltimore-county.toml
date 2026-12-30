@@ -1,0 +1,23 @@
+name = "University of Maryland, Baltimore County"
+country = "US"
+website = "https://umbc.edu"
+
+[[offers]]
+name = "Retriever Essentials food and care items"
+category = "food"
+summary = "Non-perishable food, fresh produce and personal care items."
+who = "Students in need."
+how = "Contact or visit Retriever Essentials on campus."
+limits = "Intended for students who need the support."
+source = "https://campuslife.umbc.edu/belonging/commuters/"
+checked = 2026-12-30
+
+[[offers]]
+name = "UMBC Transit shuttles"
+category = "transport"
+summary = "Shuttle routes linking campus with nearby communities, day and evening."
+who = "Students with a campus ID."
+how = "Show your campus ID; follow buses in the Transit Tracker."
+limits = "Covers UMBC shuttles, not city buses or trains."
+source = "https://campuslife.umbc.edu/belonging/commuters/"
+checked = 2026-12-30

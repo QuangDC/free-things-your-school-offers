@@ -1,0 +1,13 @@
+name = "University of Salford"
+country = "GB"
+website = "https://www.salford.ac.uk"
+
+[[offers]]
+name = "Sports Injury Clinic"
+category = "health"
+summary = "Injury assessment, soft tissue treatment and rehabilitation plans from supervised sport rehabilitation students."
+who = "University of Salford students and staff."
+how = "Contact the clinic by email or phone."
+limits = "Student-led; open Monday, Tuesday, Thursday and Friday, 09:00 to 15:00."
+source = "https://www.salford.ac.uk/our-facilities/sports-injury-clinic"
+checked = 2026-12-30

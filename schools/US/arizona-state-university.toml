@@ -1,0 +1,43 @@
+name = "Arizona State University"
+country = "US"
+website = "https://www.asu.edu"
+
+[[offers]]
+name = "ChatGPT Edu"
+category = "ai"
+summary = "An ASU-provided ChatGPT account in the university's own workspace."
+who = "Enrolled ASU students, faculty and staff."
+how = "Subscribe to ChatGPT in the ASU Self-Subscription Portal and sign in with your ASURITE login."
+limits = "Basic student accounts cannot use credit-based features; access ends 30 days after enrollment ends."
+source = "https://ai.asu.edu/ai-tools/chatgpt-edu"
+checked = 2026-12-30
+
+[[offers]]
+name = "Library Makerspace"
+category = "hardware"
+summary = "Use 3D printers, a video and audio studio, sewing machines and other equipment."
+who = "All ASU students."
+how = "Visit the Makerspace on weekdays, 9am to 6pm."
+limits = "Printing rules apply; the page describes access as part of tuition and fees."
+source = "https://heysunny.asu.edu/blog/free-tuition"
+checked = 2026-12-30
+
+[[offers]]
+name = "Tickets to Sun Devil athletic events"
+category = "culture"
+summary = "Student tickets to ASU sports, from football to gymnastics."
+who = "ASU students who pay tuition and fees."
+how = "Download tickets from the Sun Devil Gameday app."
+limits = "Covered by tuition and fees rather than strictly free."
+source = "https://heysunny.asu.edu/blog/free-tuition"
+checked = 2026-12-30
+
+[[offers]]
+name = "Adobe Express"
+category = "software"
+summary = "Adobe's web app for making posts, videos, flyers and graphics."
+who = "All ASU students, faculty and staff."
+how = "Students complete the Student ASU Adobe Request Form; access follows within 24 hours."
+limits = "This is Adobe Express, not the full Creative Cloud suite."
+source = "https://tech.asu.edu/adobe"
+checked = 2026-12-30

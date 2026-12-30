@@ -1,0 +1,33 @@
+name = "Pennsylvania State University"
+country = "US"
+website = "https://www.psu.edu"
+
+[[offers]]
+name = "Student News Readership Program"
+category = "news"
+summary = "Digital access to the New York Times, Wall Street Journal and thousands of papers in PressReader."
+who = "All Penn State students, including Commonwealth Campuses."
+how = "Register for each paper using the steps on the Student Affairs page."
+limits = "New York Times passes last four years and can then be renewed."
+source = "https://studentaffairs.psu.edu/student-life/civic-engagement/student-news-readership"
+checked = 2026-12-30
+
+[[offers]]
+name = "Student Legal Services and notary"
+category = "other"
+summary = "Free confidential legal advice, document preparation and notary service."
+who = "Enrolled students at campuses covered by the Student Initiated Fee."
+how = "Fill in the online intake form to request an appointment."
+limits = "Funded by a student fee; you still pay filing fees, fines and court costs."
+source = "https://studentaffairs.psu.edu/support-safety/legal"
+checked = 2026-12-30
+
+[[offers]]
+name = "Free clothing and professional attire closets"
+category = "career"
+summary = "Pick up interview clothes, or get and swap everyday clothing and accessories."
+who = "Penn State students."
+how = "See the Professional Attire Closet and Clothing Transit entries on the Basic Needs page."
+limits = "Locations and stock vary, so check before visiting."
+source = "https://studentaffairs.psu.edu/support-safety/care-concern/basic-needs"
+checked = 2026-12-30

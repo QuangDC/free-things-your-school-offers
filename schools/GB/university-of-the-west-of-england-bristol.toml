@@ -1,0 +1,23 @@
+name = "University of the West of England, Bristol"
+country = "GB"
+website = "https://www.uwe.ac.uk"
+
+[[offers]]
+name = "Library laptop and MacBook loans"
+category = "hardware"
+summary = "Borrow a Windows laptop or MacBook for 24 hours or 14 days and take it home."
+who = "UWE Bristol and UWEBIC students, but not those at partner institutions."
+how = "Use your student ID at the lockers in Frenchay, Glenside or Bower Ashton libraries."
+limits = "First come first served, no renewals, not to be taken overseas; late returns are fined. MacBooks are at Bower Ashton only; Frenchay and Glenside have Windows laptops."
+source = "https://www.uwe.ac.uk/study/study-support/study-spaces/computers-on-campus"
+checked = 2026-12-30
+
+[[offers]]
+name = "Adobe Express"
+category = "software"
+summary = "Adobe's online design tool for graphics, video and web pages on any device."
+who = "UWE Bristol students."
+how = "Open Adobe Express in a browser and sign in with your university account."
+limits = "This is Adobe Express, not the full Creative Cloud."
+source = "https://www.uwe.ac.uk/study/it-services/software"
+checked = 2026-12-30

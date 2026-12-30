@@ -1,0 +1,23 @@
+name = "University of Portsmouth"
+country = "GB"
+website = "https://www.port.ac.uk"
+
+[[offers]]
+name = "Flex Digital membership (Les Mills workouts)"
+category = "health"
+summary = "Stream hundreds of Les Mills on-demand workouts on your phone or other devices."
+who = "All enrolled students, including those at the London campus."
+how = "Register with your student ID number, then log in to the university sport app."
+limits = "Online workouts only, no gym entry; announced in January 2026 with no end date given."
+source = "https://london.port.ac.uk/news-events-and-blogs/news/new-free-flex-digital-student-membership-for-london-campus-students"
+checked = 2026-12-30
+
+[[offers]]
+name = "General Legal Advice Clinic"
+category = "other"
+summary = "Advice on tenancy, work, consumer, family and other civil law problems from supervised law students."
+who = "Anyone who lives or works in the Portsmouth area, including students."
+how = "Book by email or phone; appointments are on Mondays and Wednesdays."
+limits = "No immigration or criminal matters, or disputes with the university; restricted hours or closed May to July."
+source = "https://www.port.ac.uk/about-us/our-community/clinics-and-services/legal-clinic"
+checked = 2026-12-30

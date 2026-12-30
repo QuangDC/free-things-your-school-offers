@@ -1,0 +1,23 @@
+name = "New York University"
+country = "US"
+website = "https://www.nyu.edu"
+
+[[offers]]
+name = "Museum Gateway"
+category = "culture"
+summary = "Free entry to 10 New York museums, including MoMA, the Whitney and the Frick."
+who = "NYU students."
+how = "Bring your NYU student ID to the museum."
+limits = "Covers listed museums only; check each museum's ticket rules first."
+source = "https://meet.nyu.edu/life/city-life/discover-10-museums-you-can-visit-for-free-as-an-nyu-student/"
+checked = 2026-12-30
+
+[[offers]]
+name = "New York Times, WSJ and PressReader"
+category = "news"
+summary = "Digital subscriptions to two major papers, plus over 7,000 titles in PressReader."
+who = "NYU students, faculty and staff."
+how = "Activate each subscription from the NYU Libraries popular resources page."
+limits = "You must cancel any personal New York Times subscription first."
+source = "https://library.nyu.edu/popular/"
+checked = 2026-12-30

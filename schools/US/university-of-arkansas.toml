@@ -1,0 +1,43 @@
+name = "University of Arkansas"
+country = "US"
+website = "https://www.uark.edu"
+
+[[offers]]
+name = "Student Technology Center and Digital Media Lab loans"
+category = "hardware"
+summary = "Borrow laptops, tablets, calculators, DSLR and 360-degree cameras, GoPros, tripods and microphones."
+who = "University of Arkansas students"
+how = "Ask at the Student Technology Center or the library's Digital Media Lab."
+limits = "Loan periods are not given; described in a February 2025 library post."
+source = "https://librariesblog.uark.edu/free-resources-at-the-university-of-arkansas-i-wish-i-knew-about-as-a-freshman/"
+checked = 2026-12-30
+
+[[offers]]
+name = "Free print credits each semester"
+category = "printing"
+summary = "A printing allowance to use in Tech Spot labs across campus."
+who = "University of Arkansas students"
+how = "Print from a campus Tech Spot lab."
+limits = "Allowance renews each semester; the amount is not stated."
+source = "https://librariesblog.uark.edu/free-resources-at-the-university-of-arkansas-i-wish-i-knew-about-as-a-freshman/"
+checked = 2026-12-30
+
+[[offers]]
+name = "LinkedIn Learning, New York Times and Wall Street Journal"
+category = "learning"
+summary = "Online courses plus subscriptions to two national newspapers."
+who = "Students with a UARK email account"
+how = "Sign up using your UARK email account."
+limits = "Needs an active UARK account."
+source = "https://librariesblog.uark.edu/free-resources-at-the-university-of-arkansas-i-wish-i-knew-about-as-a-freshman/"
+checked = 2026-12-30
+
+[[offers]]
+name = "Safe Ride and Razorback Transit"
+category = "transport"
+summary = "Free buses around Fayetteville and free late-night rides home."
+who = "University of Arkansas students"
+how = "Board a Razorback Transit bus, or use the Safe Ride Program at night."
+limits = "Safe Ride is for late-night trips home."
+source = "https://librariesblog.uark.edu/free-resources-at-the-university-of-arkansas-i-wish-i-knew-about-as-a-freshman/"
+checked = 2026-12-30

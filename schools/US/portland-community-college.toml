@@ -1,0 +1,33 @@
+name = "Portland Community College"
+country = "US"
+website = "https://www.pcc.edu"
+
+[[offers]]
+name = "Panther Pantry"
+category = "food"
+summary = "Order fresh and canned food and hygiene supplies online, then collect them on campus."
+who = "Students in credit or academic non-credit classes this term, plus staff and faculty."
+how = "Create a PantrySoft account with your college login, order online and show your ID at pickup."
+limits = "50 credits a month that do not roll over; one order a week."
+source = "https://www.pcc.edu/basic-needs/panther-pantry/"
+checked = 2026-12-30
+
+[[offers]]
+name = "New York Times online"
+category = "news"
+summary = "Unlimited NYTimes.com access, including the app, podcasts and archives back to 1851."
+who = "Students, faculty and staff with a college login."
+how = "Register from the library page with your college email address."
+limits = "Students keep access until December 31 of their graduation year; Cooking is not included."
+source = "https://www.pcc.edu/library/get-started-with-the-new-york-times/"
+checked = 2026-12-30
+
+[[offers]]
+name = "Tutoring Services"
+category = "learning"
+summary = "Free academic help from the college's tutoring service."
+who = "Students registered in classes this term."
+how = "Start from the Tutoring Services page."
+limits = "Only during terms when you are registered."
+source = "https://www.pcc.edu/tutoring/"
+checked = 2026-12-30

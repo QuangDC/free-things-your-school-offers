@@ -1,0 +1,14 @@
+name = "Ho Chi Minh City University of Education"
+local_name = "Trường Đại học Sư phạm Thành phố Hồ Chí Minh"
+country = "VN"
+website = "https://lib.hcmue.edu.vn"
+
+[[offers]]
+name = "IG Publishing e-books"
+category = "library"
+summary = "Library collection of academic e-books from university presses."
+who = "Students, postgraduates, lecturers and staff with a library card number."
+how = "Log in to the IG Publishing portal with your card number as shown on the library page."
+limits = "Covers titles from 2010 to 2019; access is permanent and no fee is mentioned."
+source = "https://lib.hcmue.edu.vn/node/237"
+checked = 2026-12-30

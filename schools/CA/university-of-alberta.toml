@@ -1,0 +1,23 @@
+name = "University of Alberta"
+country = "CA"
+website = "https://www.ualberta.ca"
+
+[[offers]]
+name = "Google Gemini and Gemini Notebook (NotebookLM)"
+category = "ai"
+summary = "Google's AI assistant and research notebook on a university-approved account."
+who = "Students, staff and faculty."
+how = "Sign in to Gemini or Gemini Notebook with your university Google account."
+limits = "Usage limits may apply; course rules on AI still apply."
+source = "https://guides.library.ualberta.ca/generative-ai/which-tool"
+checked = 2026-12-30
+
+[[offers]]
+name = "Safewalk"
+category = "transport"
+summary = "Two volunteers walk you home or across campus at night, once or on a weekly schedule."
+who = "Any student, staff member or community member."
+how = "Call, use the online form, or ask a patrolling team on campus."
+limits = "Covers campus and up to about 20 minutes from nearly any LRT station, during operating hours."
+source = "https://su.ualberta.ca/these-are-your-resources/this-is-your-wellness/safewalk/"
+checked = 2026-12-30

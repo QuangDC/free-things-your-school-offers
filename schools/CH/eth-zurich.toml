@@ -1,0 +1,34 @@
+name = "ETH Zurich"
+local_name = "Eidgenössische Technische Hochschule Zürich"
+country = "CH"
+website = "https://ethz.ch"
+
+[[offers]]
+name = "Microsoft 365 and IT Shop software"
+category = "software"
+summary = "Students get the full Microsoft office suite plus selected other packages licensed by ETH."
+who = "Enrolled ETH Zurich students."
+how = "Order through the ETH IT Shop under Product Inventory."
+limits = "Only certain packages in the IT Shop are free."
+source = "https://ethz.ch/en/the-eth-zurich/education/bringyourowndevice.html"
+checked = 2026-12-30
+
+[[offers]]
+name = "Legal consultation for VSETH members"
+category = "other"
+summary = "Student association members can get advice on housing, appeals and everyday legal problems."
+who = "ETH students who are members of the VSETH student association."
+how = "Contact the VSUZH legal consultation office through the VSETH page."
+limits = "Students who are not VSETH members pay CHF 5 per semester."
+source = "https://vseth.ethz.ch/organisation/legal-consultation-office/"
+checked = 2026-12-30
+
+[[offers]]
+name = "Counselling and coaching sessions"
+category = "health"
+summary = "ETH offers confidential one-to-one counselling and coaching."
+who = "ETH Zurich Bachelor's and Master's students."
+how = "Request a session through the ETH counselling page."
+limits = "Not listed for doctoral students."
+source = "https://ethz.ch/students/en/counselling/beratung-coaching/sessions.html"
+checked = 2026-12-30

@@ -1,0 +1,43 @@
+name = "Contra Costa College"
+country = "US"
+website = "https://www.contracosta.edu"
+
+[[offers]]
+name = "Semester-long Chromebook, hotspot and calculator loans"
+category = "hardware"
+summary = "The library lends Chromebooks, webcams, Wi-Fi hotspots and scientific calculators for up to a whole semester."
+who = "Contra Costa College students who need the equipment."
+how = "Ask at the college library."
+limits = "Items are loans and go back by the end of the semester."
+source = "https://www.contracosta.edu/student-support/basic-needs/technology-resources/"
+checked = 2026-12-30
+
+[[offers]]
+name = "Career Closet"
+category = "career"
+summary = "Free professional clothes and accessories for interviews, career fairs, internships and work."
+who = "Contra Costa College students."
+how = "Book a visit on Handshake or watch the career office's social media for pop-ups."
+limits = "By appointment or at pop-up events."
+source = "https://www.contracosta.edu/student-support/career-services/career-closet/"
+checked = 2026-12-30
+
+[[offers]]
+name = "TimelyCare telehealth"
+category = "health"
+summary = "Online medical and mental health care, plus group sessions such as guided meditation and yoga."
+who = "All currently enrolled students."
+how = "Register with TimelyCare using your name as on your student ID, date of birth and school email."
+limits = "Virtual care only."
+source = "https://www.contracosta.edu/student-support/basic-needs/health-wellness-resources/timelycare-health-wellness/"
+checked = 2026-12-30
+
+[[offers]]
+name = "Compass Market"
+category = "food"
+summary = "An on-campus hub where students pick up food, clothing, hygiene products and school supplies."
+who = "Any student who needs it; you do not have to be in crisis."
+how = "Visit the Compass Center in the Student and Administration Building, Room 120."
+limits = "No specific limits stated on the page."
+source = "https://www.contracosta.edu/student-support/basic-needs/"
+checked = 2026-12-30

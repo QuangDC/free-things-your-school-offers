@@ -1,0 +1,43 @@
+name = "North Carolina Agricultural and Technical State University"
+country = "US"
+website = "https://www.ncat.edu"
+
+[[offers]]
+name = "Free conference poster printing"
+category = "printing"
+summary = "The library prints your research poster when you are presenting at a conference."
+who = "Students accepted to present a poster at a conference"
+how = "Send the request to F.D. Bluford Library following its printing guidelines."
+limits = "At least five days' notice is required."
+source = "https://www.ncat.edu/library/computing.php"
+checked = 2026-12-30
+
+[[offers]]
+name = "Creative and engineering software by remote access"
+category = "software"
+summary = "Use Adobe Creative Cloud on library computers or remotely; AutoCAD, MATLAB and SPSS are on site."
+who = "NC A&T students"
+how = "Log in to a library computer, or use aggiesanywhere.ncat.edu for Adobe."
+limits = "This is lab or remote use, not a personal licence; some titles are Windows-only."
+source = "https://www.ncat.edu/library/computing.php"
+checked = 2026-12-30
+
+[[offers]]
+name = "Aggie Rack professional clothing closet"
+category = "career"
+summary = "Free suits, blazers, shirts and other professional clothes for interviews and career fairs."
+who = "Currently enrolled N.C. A&T students."
+how = "Schedule an appointment online through 1891Connect."
+limits = "By appointment only; stock depends on donations. One professional outfit per student per academic year."
+source = "https://www.ncat.edu/campus-life/student-affairs/aggie-source/aggie-rack.php"
+checked = 2026-12-30
+
+[[offers]]
+name = "Interlibrary loan at Bluford Library"
+category = "library"
+summary = "The library gets books and articles it does not own from partner libraries."
+who = "Library patrons, including students with an Aggie OneCard."
+how = "Submit an interlibrary loan request on the library website."
+limits = "Free only for items held by the library's partner network."
+source = "https://www.ncat.edu/library/services/index.php"
+checked = 2026-12-30

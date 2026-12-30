@@ -1,0 +1,34 @@
+name = "University of Otago"
+local_name = "Puāwaitanga"
+country = "NZ"
+website = "https://www.otago.ac.nz"
+
+[[offers]]
+name = "Student association breakfast"
+category = "food"
+summary = "Term-time breakfast run by the Otago University Students' Association."
+who = "Current University of Otago and Otago Polytechnic students."
+how = "Turn up at the Clubs and Societies Centre during breakfast hours."
+limits = "Seasonal: the 2026 run ended on 6 November, and 2027 dates were not posted."
+source = "https://www.ousa.org.nz/clubsandsocs/services/cuddle-fix-2"
+checked = 2026-12-30
+
+[[offers]]
+name = "Puawaitanga phone and online counselling"
+category = "health"
+summary = "Remote counselling for anxiety, low mood, grief, relationship problems and more."
+who = "All enrolled students on every campus."
+how = "Call the toll-free number or enrol online using your student ID number."
+limits = "By appointment, remote only."
+source = "https://ask.otago.ac.nz/knowledgebase/article/KA-10003659"
+checked = 2026-12-30
+
+[[offers]]
+name = "EndNote and Microsoft 365"
+category = "software"
+summary = "EndNote reference manager and Microsoft 365 apps for your own computer."
+who = "All University of Otago students."
+how = "Follow the download steps on the AskOtago software page for students."
+limits = "Some other titles on the page need a request form."
+source = "https://ask.otago.ac.nz/knowledgebase/article/KA-10001984/en-us"
+checked = 2026-12-30

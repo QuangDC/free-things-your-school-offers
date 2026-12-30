@@ -1,0 +1,33 @@
+name = "University of Maine"
+country = "US"
+website = "https://umaine.edu"
+
+[[offers]]
+name = "Wednesday movie tickets"
+category = "culture"
+summary = "A free film every Wednesday at Black Bear Cinemas."
+who = "Students with a MaineCard."
+how = "Show your mobile ID at the box office."
+limits = "Wednesdays only."
+source = "https://umaine.edu/mainecard/use/"
+checked = 2026-12-30
+
+[[offers]]
+name = "Community Connector bus"
+category = "transport"
+summary = "Bus travel between Orono, campus and Bangor."
+who = "Students, faculty and staff."
+how = "Show your Mobile MaineCard when boarding."
+limits = "Covers the Community Connector only, not long-distance coaches."
+source = "https://umaine.edu/parking/public-transportation/"
+checked = 2026-12-30
+
+[[offers]]
+name = "Student Government legal aid"
+category = "other"
+summary = "Legal advice, referrals and help with simple legal forms."
+who = "Undergraduates taking more than 6 credit hours."
+how = "Contact the Student Government legal service."
+limits = "Requires the student activity fee; court representation is not free."
+source = "https://umaine.edu/studentsuccesshub/health-wellness/student-support-services-and-accessibility/"
+checked = 2026-12-30

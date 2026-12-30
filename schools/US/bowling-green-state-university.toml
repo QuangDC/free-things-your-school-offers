@@ -1,0 +1,13 @@
+name = "Bowling Green State University"
+country = "US"
+website = "https://www.bgsu.edu"
+
+[[offers]]
+name = "Falcon Food Pantry"
+category = "food"
+summary = "A free weekly bag of food and hygiene items."
+who = "Students, faculty and staff."
+how = "Bring your university ID card to the pantry."
+limits = "One visit a week."
+source = "https://www.bgsu.edu/ffrc/falcon-food-pantry.html"
+checked = 2026-12-30

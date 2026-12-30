@@ -1,0 +1,43 @@
+name = "Flinders University"
+country = "AU"
+website = "https://www.flinders.edu.au"
+
+[[offers]]
+name = "Campus loop buses"
+category = "transport"
+summary = "Three bus services run in continuous loops on weekdays."
+who = "People travelling to and around campus"
+how = "Board at a stop; a bus app from the operator is also available."
+limits = "Monday to Friday, 7am to 6pm, not on public holidays."
+source = "https://students.flinders.edu.au/uni-life/bedford-park/location/campus-bus-service"
+checked = 2026-12-30
+
+[[offers]]
+name = "Welfare brunches and Wednesday Warmer lunch"
+category = "food"
+summary = "Brunches move between campus sites three times a week, and Oasis cooks a Wednesday lunch."
+who = "Flinders students"
+how = "Go to the brunch sites, or to Oasis on Wednesday."
+limits = "The Wednesday lunch runs during semester only."
+source = "https://students.flinders.edu.au/finances-and-admin/support/tips-resources"
+checked = 2026-12-30
+
+[[offers]]
+name = "Security escort on campus"
+category = "other"
+summary = "A trained security officer will walk with you to places on or near Bedford Park campus."
+who = "All students, from anywhere on campus"
+how = "Contact campus Security directly."
+limits = "After dark, on or near the Bedford Park campus only."
+source = "https://students.flinders.edu.au/support"
+checked = 2026-12-30
+
+[[offers]]
+name = "Career and employability award program"
+category = "career"
+summary = "An opt-in program that builds work skills and recognises activities outside your study."
+who = "Flinders students who opt in"
+how = "Join through the student support page."
+limits = "You must opt in."
+source = "https://students.flinders.edu.au/support"
+checked = 2026-12-30

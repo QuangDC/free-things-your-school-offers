@@ -1,0 +1,43 @@
+name = "Grand Rapids Community College"
+country = "US"
+website = "https://www.grcc.edu"
+
+[[offers]]
+name = "Laptop vending machines and semester tech loans"
+category = "hardware"
+summary = "Borrow a laptop, webcam or headphones from the library, or swipe a student ID at a vending machine for a short laptop loan."
+who = "Currently enrolled students."
+how = "Go to the GRCC Library, or use a laptop vending machine with your student ID."
+limits = "First come, first served; vending machine laptops are for four hours."
+source = "https://www.grcc.edu/students-resources/student-life-leadership/get-help/technology-resources"
+checked = 2026-12-30
+
+[[offers]]
+name = "Free rides on The Rapid city buses"
+category = "transport"
+summary = "Unlimited free travel on all 28 Rapid bus routes, including the Laker and Silver Lines."
+who = "Current students and employees."
+how = "Request a Wave card online, then collect it at the Center for Student Life and Leadership with ID."
+limits = "New card request each semester; valid only from the first to the last day of class."
+source = "https://www.grcc.edu/students-resources/student-life-leadership/services-programs/parking-transportation/bus-services"
+checked = 2026-12-30
+
+[[offers]]
+name = "On-campus health clinic"
+category = "health"
+summary = "A local provider, Health Bar, runs a free clinic for students on campus."
+who = "All enrolled GRCC students."
+how = "Visit the clinic on campus; see the clinic page for days and contact details."
+limits = "Open two days a week; lab work or tests may cost extra."
+source = "https://www.grcc.edu/students-resources/student-life-leadership/get-help/grcc-health-clinic"
+checked = 2026-12-30
+
+[[offers]]
+name = "Ford Fieldhouse gym access"
+category = "health"
+summary = "Free use of the campus recreation building, including the fitness center with cardio machines and weights."
+who = "Students enrolled in at least one credit in the active semester."
+how = "Nothing to fill in; access is added to your RaiderCard automatically."
+limits = "Only during semesters when you are enrolled. Users must be 18 or older."
+source = "https://www.grcc.edu/employers-community/ford-fieldhouse/membership-information"
+checked = 2026-12-30

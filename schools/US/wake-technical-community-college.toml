@@ -1,0 +1,23 @@
+name = "Wake Technical Community College"
+country = "US"
+website = "https://www.waketech.edu"
+
+[[offers]]
+name = "Library laptop kiosks and 24-hour loans"
+category = "hardware"
+summary = "Swipe your ID at a self-service laptop kiosk, or borrow a library laptop overnight on other campuses."
+who = "Enrolled students with a college ID."
+how = "Use the kiosk or library desk, and fill in the Library Device Loan Request form each semester."
+limits = "Kiosk laptops: five hours, on campus only; other campuses: up to 24 hours."
+source = "https://www.waketech.edu/student-services/care-center/technology-assistance"
+checked = 2026-12-30
+
+[[offers]]
+name = "The Nest food pantries"
+category = "food"
+summary = "Campus pantries where students shop for groceries and join food education and dining events."
+who = "Students and their families."
+how = "Contact the college's Care Center."
+limits = "Students can shop once a month."
+source = "https://www.waketech.edu/catalog/learning-resources-support-and-services"
+checked = 2026-12-30

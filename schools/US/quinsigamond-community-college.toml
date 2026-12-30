@@ -1,0 +1,33 @@
+name = "Quinsigamond Community College"
+country = "US"
+website = "https://www.qcc.edu"
+
+[[offers]]
+name = "Worcester Art Museum admission"
+category = "culture"
+summary = "Free general admission to the Worcester Art Museum through a college partnership."
+who = "Students, faculty and staff."
+how = "Show your college ID at the ticket desk, or use the college's code when booking online."
+limits = "Covers general admission; announced February 2026, so check it is still running."
+source = "https://www.qcc.edu/news/2026/02/04/free-admission-worcester-art-museum-dont-miss-out"
+checked = 2026-12-30
+
+[[offers]]
+name = "Microsoft 365 Education"
+category = "software"
+summary = "Microsoft Office apps through a Microsoft 365 Education account."
+who = "Current students."
+how = "See the IT Service Desk's technical recommendations page."
+limits = "For current students only."
+source = "https://www.qcc.edu/support/it-service-desk/technical-recommendations"
+checked = 2026-12-30
+
+[[offers]]
+name = "Counseling and Wellness"
+category = "health"
+summary = "Confidential personal counseling and referrals to community services."
+who = "Quinsigamond Community College students."
+how = "Contact the Office of Counseling and Wellness."
+limits = "No session limit is stated on the page."
+source = "https://www.qcc.edu/support/wellness-support"
+checked = 2026-12-30

@@ -1,0 +1,43 @@
+name = "Australian National University"
+country = "AU"
+website = "https://www.anu.edu.au"
+
+[[offers]]
+name = "ANU MakerSpace membership"
+category = "hardware"
+summary = "Join a workshop with tools and equipment for your own projects."
+who = "Anyone with an active ANU University ID."
+how = "Complete the online new member induction, then book inductions for each space and tool."
+limits = "You mostly bring your own materials; a few tools include a free material allowance."
+source = "https://makerspace.anu.edu.au/page/find_us.html"
+checked = 2026-12-30
+
+[[offers]]
+name = "ANUSA Legal Service"
+category = "other"
+summary = "An accredited community legal centre run by the student association."
+who = "All ANU students, clubs and societies."
+how = "Contact the service through the ANUSA website."
+limits = "The page opened states no cap; the service is run by ANUSA, the student association."
+source = "https://anusa.com.au/services/legal/"
+checked = 2026-12-30
+
+[[offers]]
+name = "Breakfast and lunch vouchers from ANUSA"
+category = "food"
+summary = "Weekday breakfast in the student space, plus lunch vouchers and weekly grocery packs."
+who = "ANU students."
+how = "Go to the Brian Kenyon Student Space, 8:30-10:30am Monday to Friday."
+limits = "Teaching periods only; grocery vouchers up to $100 a year and up to five free lunches a year."
+source = "https://anusa.com.au/services/student-meals/"
+checked = 2026-12-30
+
+[[offers]]
+name = "Newspapers through ANU Library"
+category = "news"
+summary = "Read current and historical newspapers in library databases such as PressReader, Factiva and ProQuest."
+who = "ANU Library users such as current students."
+how = "Open the library's Newspapers guide and choose a database."
+limits = "Titles and date ranges vary by database, and some titles are only on microform."
+source = "https://libguides.anu.edu.au/newspapers"
+checked = 2026-12-30

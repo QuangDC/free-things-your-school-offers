@@ -1,0 +1,14 @@
+name = "Foreign Trade University, Ho Chi Minh City Campus"
+local_name = "Phân hiệu Trường Đại học Ngoại thương tại TP. Hồ Chí Minh"
+country = "VN"
+website = "https://hcmc.ftu.edu.vn"
+
+[[offers]]
+name = "Microsoft 365 A1 through school email"
+category = "software"
+summary = "Web-based Microsoft 365 A1 that students can activate with their FTU address."
+who = "Students with an @ftu.edu.vn email."
+how = "Sign up on Microsoft's education page using the FTU email."
+limits = "Online apps only; the campus says it does not supply licensed desktop software, and the answer is undated."
+source = "https://hcmc.ftu.edu.vn/y-kien-phan-hoi/"
+checked = 2026-12-30

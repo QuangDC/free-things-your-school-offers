@@ -1,0 +1,13 @@
+name = "Louisiana State University"
+country = "US"
+website = "https://www.lsu.edu"
+
+[[offers]]
+name = "TigerWare"
+category = "software"
+summary = "LSU's own download site for licensed software."
+who = "Active students, faculty and staff"
+how = "Sign in at tigerware.lsu.edu and pick a title."
+limits = "Some titles are free and others are only discounted."
+source = "https://tigerware.lsu.edu/Help"
+checked = 2026-12-30

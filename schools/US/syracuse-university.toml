@@ -1,0 +1,32 @@
+name = "Syracuse University"
+country = "US"
+website = "https://www.syracuse.edu"
+
+[[offers]]
+name = "Student Legal Services"
+category = "other"
+summary = "Legal advice and, in certain situations, representation in court."
+who = "Full-time undergraduates, and graduate students who pay the full-time activities fee."
+how = "Contact Student Legal Services; ask them if unsure whether you qualify."
+limits = "Tied to the student activities fee; court representation only in some cases. Part-time graduate students who pay the full-time activities fee also qualify; students pay court fines, fees and other outside costs. SUNY ESF students are covered too."
+source = "https://experience.syracuse.edu/living/student-legal-services/"
+checked = 2026-12-30
+
+[[offers]]
+name = "ITS MakerSpace"
+category = "hardware"
+summary = "Workshop with a range of fabrication tools and equipment, open to every major."
+who = "All students, faculty and staff, including SUNY ESF."
+how = "Visit the ITS MakerSpace; see its website for details."
+source = "https://makerspace.syr.edu/about-us/"
+checked = 2026-12-30
+
+[[offers]]
+name = "LinkedIn Learning"
+category = "learning"
+summary = "Full access to LinkedIn Learning's online video courses."
+who = "Active students, faculty and staff."
+how = "Sign in with your Syracuse NetID."
+limits = "Only while your NetID is active."
+source = "https://ot.atlassian.syr.edu/wiki/spaces/ITHELP/pages/159941448/LinkedIn+Learning+at+Syracuse+University"
+checked = 2026-12-30

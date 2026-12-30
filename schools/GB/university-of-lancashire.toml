@@ -1,0 +1,23 @@
+name = "University of Lancashire"
+country = "GB"
+website = "https://www.lancashire.ac.uk"
+
+[[offers]]
+name = "Rosetta Stone and language self-study"
+category = "learning"
+summary = "Teach yourself one of 24 languages with resources that include Rosetta Stone."
+who = "University of Lancashire students."
+how = "Go to the Worldwise Learning Centre."
+limits = "Self-study rather than taught classes."
+source = "https://www.lancashire.ac.uk/articles/advice/money-saving-tips"
+checked = 2026-12-30
+
+[[offers]]
+name = "Microsoft 365, Adobe apps and kit loans"
+category = "software"
+summary = "Use Microsoft 365 and Adobe apps, and borrow cameras, microphones and other kit for your course."
+who = "University of Lancashire students."
+how = "Use your student account for software and ask your course team about equipment."
+limits = "Equipment is lent for course use; the page does not say if Adobe works on personal devices."
+source = "https://www.lancashire.ac.uk/articles/advice/money-saving-tips"
+checked = 2026-12-30
