@@ -10,3 +10,14 @@ who = "Students and staff."
 source = "https://guides.norwich.edu/grammarly"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Office apps installed on your own computers, tablets and phones."
+who = "Norwich students with a Norwich account"
+how = "Sign in at office.com with your Norwich email and password, then install Office."
+limits = "Install on up to 5 devices."
+source = "https://online.norwich.edu/online/norwich-experience/technology-requirements"
+checked = 2026-12-31
+found_by = "script"

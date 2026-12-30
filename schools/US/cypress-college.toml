@@ -39,3 +39,13 @@ limits = "Only currently enrolled students. Available throughout the academic ye
 source = "https://www.cypresscollege.edu/financial-aid/cypress-college-aid-programs/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "SPSS Statistics"
+category = "software"
+summary = "Statistics software that students can download from the college software hub."
+who = "Students (Cypress Student Software)"
+how = "Click Download Software (Get SPSS v29) on My Software Hub"
+source = "https://www.cypresscollege.edu/my-software-hub/"
+checked = 2026-12-31
+found_by = "script"

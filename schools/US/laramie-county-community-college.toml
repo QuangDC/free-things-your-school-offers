@@ -48,3 +48,13 @@ limits = "One semester loan; subject to availability; students under 18 need a p
 source = "https://libguides.lccc.wy.edu/aboutcollections/laptops"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office desktop apps downloaded digitally from Office 365."
+who = "LCCC students and employees"
+how = "Download from Microsoft Office 365; the download instructions are linked on the ITS page."
+source = "https://www.lccc.wy.edu/services/technology/index.aspx"
+checked = 2026-12-31
+found_by = "script"

@@ -39,3 +39,14 @@ how = "Contact the Psychological Services office through the student services si
 source = "https://ss.marin.edu/counseling/psychological-services"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Word, Excel, PowerPoint and Outlook apps, available with your college account."
+who = "College of Marin students"
+how = "Sign in to the MyCOM Portal with your College account and select Microsoft 365."
+limits = "Available apps depend on your College account and assigned license."
+source = "https://it.marin.edu/microsoft-365/students"
+checked = 2026-12-31
+found_by = "script"

@@ -29,3 +29,13 @@ who = "LSU students"
 source = "https://www.lsu.edu/career/blog/2026/04/tech-savings-for-students.php"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Zoom"
+category = "cloud"
+summary = "Web conferencing for classes and meetings."
+who = "LSU A&M faculty, staff, and students"
+how = "Access at zoom.lsu.edu."
+source = "https://itservice.lsu.edu/TDClient/30/Portal/Requests/ServiceCatalog?CategoryID=18"
+checked = 2026-12-31
+found_by = "script"

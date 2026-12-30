@@ -19,3 +19,14 @@ who = "Students."
 source = "https://www.gfcmsu.edu/timelycare/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office apps such as Word, Excel and PowerPoint, installable on up to 5 devices."
+who = "All current students, staff, and faculty"
+how = "Go to login.microsoftonline.com, sign in with your student email and Canvas password, then install Office."
+limits = "Use it only while enrolled or employed at Great Falls College."
+source = "https://www.gfcmsu.edu/home/campus-departments/tac/microsoft-office/"
+checked = 2026-12-31
+found_by = "script"

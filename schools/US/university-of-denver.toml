@@ -19,3 +19,33 @@ who = "All DU students, faculty and staff"
 source = "https://www.du.edu/it/services/training/linkedin-learning"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Adobe Creative Cloud"
+category = "software"
+summary = "Suite of Adobe creative apps such as Photoshop, Premiere Pro, Illustrator and Acrobat Pro."
+who = "Students (access included with the DU Adobe licence)"
+how = "Submit the Adobe Access Request Form; the account is provisioned automatically after approval."
+limits = "Install on up to two computers; 100 GB of Adobe cloud storage."
+source = "https://www.du.edu/it/services/software/adobe-creative-cloud"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Office apps (Word, Excel, PowerPoint) plus OneDrive and Teams for school work."
+who = "Students"
+how = "Download Microsoft Office using DU IT's Install Microsoft Office instructions."
+source = "https://www.du.edu/it/support/students/new-students-before-arriving"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "CrowdStrike Antivirus"
+category = "software"
+summary = "Antivirus protection for your personal laptop."
+who = "All students"
+source = "https://www.du.edu/it/support/students/new-students-before-arriving"
+checked = 2026-12-31
+found_by = "script"

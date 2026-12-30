@@ -19,3 +19,13 @@ who = "Students."
 source = "https://www.coker.edu/student-experience/student-success-center/commuter-student-resources/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Full Microsoft Office desktop suite, activated with the student's Coker login."
+who = "Coker students"
+how = "Go to office.com, sign in, then More apps > Install apps > Microsoft 365 apps."
+source = "https://support.coker.edu/support/solutions/articles/1000039569-how-to-download-and-install-office365"
+checked = 2026-12-31
+found_by = "script"

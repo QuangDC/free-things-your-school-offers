@@ -1,15 +1,19 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Torrens University Australia
 
-**2 offers** · [School website](https://www.torrens.edu.au/) · [All schools in Australia](../AU.md) · [Edit this school](../../schools/AU/torrens-university-australia.toml)
+**3 offers** · [School website](https://www.torrens.edu.au/) · [All schools in Australia](../AU.md) · [Edit this school](../../schools/AU/torrens-university-australia.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 1
+## Software and subscriptions · 2
 
-[Microsoft 365](https://studenthub.torrens.edu.au/Hub/student-email)
+[Adobe Express](https://studenthub.torrens.edu.au/Hub/Adobe-Creative-Campus), [Microsoft 365](https://studenthub.torrens.edu.au/Hub/student-email)
 
 Details for each one are under its field below.
+
+## Design, art, film and media · 1
+
+- **[Adobe Express](https://studenthub.torrens.edu.au/Hub/Adobe-Creative-Campus)**: All-in-one design, photo and video tool with templates, stock and generative AI. Post-graduation access is limited; full Creative Cloud access ends six months after graduation. Visit the Adobe Express website and sign in with your student email. *For: Every Torrens student.* Checked 2026-12-31 ❔ 🤖
 
 ## Papers, notes and storage · 1
 

@@ -28,3 +28,33 @@ who = "Students."
 source = "https://students.colum.edu/studentwellbeing/timelycare"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Adobe Creative Cloud"
+category = "software"
+summary = "Suite of Adobe creative apps for design, photo, video and audio work."
+who = "Columbia College students"
+how = "Guide on the college IT Adobe page shows how students access it."
+source = "https://students.colum.edu/information-technology/laptop-tiers/index.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Autodesk"
+category = "software"
+summary = "Design and CAD software such as AutoCAD and Revit."
+who = "Columbia College students"
+how = "Get the license through the Autodesk for Students site linked on the page."
+source = "https://students.colum.edu/information-technology/laptop-tiers/index.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "OneDrive"
+category = "storage"
+summary = "Cloud file storage for backing up and sharing documents."
+who = "Columbia College students"
+limits = "Storage available while enrolled as a student."
+source = "https://students.colum.edu/information-technology/laptop-tiers/index.html"
+checked = 2026-12-31
+found_by = "script"

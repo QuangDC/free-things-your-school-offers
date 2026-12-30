@@ -39,3 +39,14 @@ limits = "The article is dated 2019."
 source = "https://newsroom.lmu.edu/campusnews/10-free-services-you-didnt-know-you-had-access-to-at-lmu/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Microsoft Copilot"
+category = "ai"
+summary = "Generative AI chat with data protection for school work."
+who = "LMU faculty, students and staff"
+how = "Go to copilot.microsoft.com and sign in with your LMU email."
+limits = "Works in Edge and Chrome on desktop; not on the Bing mobile app."
+source = "https://its.lmu.edu/whatwedo/computingsoftware/microsoft/microsoftcopilot/"
+checked = 2026-12-31
+found_by = "script"

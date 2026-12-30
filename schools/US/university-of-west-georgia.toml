@@ -20,3 +20,14 @@ limits = "Included as part of the mandatory fee."
 source = "https://www.westga.edu/student-services/bursar/mandatory-fees.php"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Office suite (Word, Excel, PowerPoint) for personal computers and phones."
+who = "Full-time enrolled students"
+how = "Sign in at the Microsoft Office Portal with your UWG email. No product key needed."
+limits = "Up to 5 personal Windows or Mac computers and 5 mobile devices"
+source = "https://www.westga.edu/its/microsoft-office-365.php"
+checked = 2026-12-31
+found_by = "script"

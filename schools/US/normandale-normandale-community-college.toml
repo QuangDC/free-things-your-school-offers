@@ -37,3 +37,14 @@ who = "Students."
 source = "https://www.normandale.edu/current-students/get-involved/kopp-center.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Apporto"
+category = "cloud"
+summary = "Virtual computer lab that lets students use campus software online."
+who = "Students"
+how = "Follow the how-to article on accessing Apporto from the IT page"
+limits = "Only the software that is available on campus"
+source = "https://www.normandale.edu/it"
+checked = 2026-12-31
+found_by = "script"

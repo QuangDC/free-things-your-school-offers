@@ -1,15 +1,19 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Minnesota West Community and Technical College
 
-**3 offers** · [School website](https://www.mnwest.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/minnesota-west-community-and-technical-college.toml)
+**4 offers** · [School website](https://www.mnwest.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/minnesota-west-community-and-technical-college.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 1
+## Software and subscriptions · 2
 
-[Togetherall](https://www.mnwest.edu/student-services/health-safety/mental-health-and-wellness/togetherall-peer-to-peer-support.php)
+[Microsoft 365](https://www.mnwest.edu/current-students/index.php), [Togetherall](https://www.mnwest.edu/student-services/health-safety/mental-health-and-wellness/togetherall-peer-to-peer-support.php)
 
 Details for each one are under its field below.
+
+## Papers, notes and storage · 1
+
+- **[Microsoft 365](https://www.mnwest.edu/current-students/index.php)**: Student Microsoft account with Outlook email, Word, Excel, PowerPoint, OneNote and Teams. Use the student Microsoft account link from the student pages; install apps from there. *For: Students.* Checked 2026-12-31 ✅ 🤖
 
 ## Help with classes · 1
 

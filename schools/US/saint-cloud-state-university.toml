@@ -37,3 +37,69 @@ who = "Students."
 source = "https://www.stcloudstate.edu/campuslife/getting-around-campus.aspx"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Azure Dev Tools for Education"
+category = "cloud"
+summary = "Microsoft Azure cloud services, development tools and student resources."
+who = "Students currently enrolled in STEM courses"
+how = "Sign in at portal.azure.com with your StarID@minnstate.edu account, then select Explore All in the Software section."
+limits = "Only for students currently enrolled in STEM courses."
+source = "https://www.stcloudstate.edu/its/services/software/default.aspx"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "AppsAnywhere"
+category = "cloud"
+summary = "Remote Windows desktop in a web browser with many school-provided software titles."
+who = "Students, faculty and staff"
+how = "Open the AppsAnywhere link on the ITS software page and log in."
+limits = "Needs a stable internet connection."
+source = "https://www.stcloudstate.edu/its/services/software/default.aspx"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "JMP Pro"
+category = "software"
+summary = "Statistics software for personal computers, from the school's academic downloads."
+who = "Current students and employees"
+how = "Download from the myHuskyNet portal under Personal Software Downloads."
+limits = "Personal computers only; access limited to current students and employees."
+source = "https://www.stcloudstate.edu/its/services/software/default.aspx"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Maple"
+category = "software"
+summary = "Math software for personal computers, from the school's academic downloads."
+who = "Current students and employees"
+how = "Download from the myHuskyNet portal under Personal Software Downloads."
+limits = "Personal computers only; access limited to current students and employees."
+source = "https://www.stcloudstate.edu/its/services/software/default.aspx"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "SAS"
+category = "software"
+summary = "Statistical analysis software for personal computers, from the school's academic downloads."
+who = "Current students and employees"
+how = "Download from the myHuskyNet portal under Personal Software Downloads."
+limits = "Personal computers only; access limited to current students and employees."
+source = "https://www.stcloudstate.edu/its/services/software/default.aspx"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "SPSS Statistics"
+category = "software"
+summary = "Statistics software for personal computers, from the school's academic downloads."
+who = "Current students and employees"
+how = "Download from the myHuskyNet portal under Personal Software Downloads."
+limits = "Personal computers only; access limited to current students and employees."
+source = "https://www.stcloudstate.edu/its/services/software/default.aspx"
+checked = 2026-12-31
+found_by = "script"

@@ -10,3 +10,24 @@ who = "Students."
 source = "https://www.css.edu/campus-life/student-services/counseling-services/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Google Workspace"
+category = "cloud"
+summary = "Google Docs, Drive and Gmail for coursework and file storage."
+who = "All students"
+how = "Use your College account."
+source = "https://www.css.edu/it"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office apps accessed online through Office365."
+who = "Current students"
+how = "Log in via Office365 with your College account."
+limits = "OneDrive storage is heavily capped and not supported by campus IT."
+source = "https://www.css.edu/it"
+checked = 2026-12-31
+found_by = "script"

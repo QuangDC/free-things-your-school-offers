@@ -19,3 +19,25 @@ who = "Students."
 source = "https://www.lssu.edu/academics/academic-services/academic-success-center/tutoring-services/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Office apps such as Word, Excel, PowerPoint and OneNote, with web and desktop versions."
+who = "Enrolled students"
+how = "Sign in at m365.cloud.microsoft with your LSSU email, then install the Office apps."
+limits = "Microsoft 365 A3 plan for students."
+source = "https://www.lssu.edu/it/students/office-365-for-lssu-students/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "OneDrive"
+category = "storage"
+summary = "Cloud file storage and sharing that comes with the free Microsoft 365 plan."
+who = "Enrolled students"
+how = "Sign in at m365.cloud.microsoft with your LSSU email."
+limits = "1 TB of storage."
+source = "https://www.lssu.edu/it/students/office-365-for-lssu-students/"
+checked = 2026-12-31
+found_by = "script"

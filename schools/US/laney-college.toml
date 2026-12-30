@@ -56,3 +56,13 @@ limits = "Only many of the materials are free to students, through the Californi
 source = "https://laney.edu/news/inside-laney-colleges-fablab"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Office apps and student email, reached through the student portal."
+who = "Students"
+how = "Log in to the Peralta student portal"
+source = "https://laney.edu/tech-center/student-tech-support"
+checked = 2026-12-31
+found_by = "script"

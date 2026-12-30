@@ -19,3 +19,13 @@ who = "Students and staff."
 source = "https://kb.astate.edu/books/coursera/export/html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Licensed Microsoft 365 apps offered to A-State students as part of the free software list."
+who = "A-State students"
+how = "Browse the ITS Software Directory on the ITS page to find and download it."
+source = "https://www.astate.edu/about/campus-offices/information-technology-services/index.html"
+checked = 2026-12-31
+found_by = "script"

@@ -29,3 +29,14 @@ how = "Get help through the library in Thatcher Hall."
 source = "https://www.dakotacollege.edu/student-life/academic-center-excellence/library"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "OneDrive"
+category = "storage"
+summary = "Cloud storage for your documents, included with Microsoft 365."
+who = "DCB students"
+how = "Comes with Microsoft 365; download through your student email account."
+limits = "1 TB; usable while enrolled; Microsoft 365 on up to 5 devices."
+source = "https://www.dakotacollege.edu/student-life/computer-services/microsoft-office-365"
+checked = 2026-12-31
+found_by = "script"

@@ -3,13 +3,13 @@
 
 **Good for:** Clothes for the interview, photos, skills for your CV.
 
-294 offers · 271 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+296 offers · 272 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
 - [Interview Cake](https://education.github.com/pack): Practice for programming job interviews.
 
-## United States · 230 schools
+## United States · 231 schools
 
 - **Adelphi University**: [LinkedIn Learning video courses](https://www.adelphi.edu/it-services/linkedin-learning/) 🤖
 - **Alabama A&M University**: [Career closet](https://www.aamu.edu/campus-life/student-activities/multicultural-affairs/career-closet.html) 🤖
@@ -50,7 +50,7 @@
 - **Cerro Coso Community College**: [LinkedIn Learning](https://www.cerrocoso.edu/services-and-resources/career-center/linkedin-learning-for-students.html) 🤖
 - **Claremont McKenna College**: [LinkedIn Learning](https://its.cmc.edu/solutions/platforms/linkedin-learning.html) 🤖
 - **Clark State College**: [Career closet](https://www.clarkstate.edu/student-life/student-supports/basic-needs/) 🤖
-- **College of Charleston**: [LinkedIn Learning courses](https://charleston.edu/career-center/students.php) 🤖
+- **College of Charleston**: [LinkedIn Learning courses](https://charleston.edu/career-center/students.php) 🤖, [Coursera Career Academy](https://charleston.edu/it/empowering-students.php) 🤖
 - **Colorado State University**: [LinkedIn Learning](https://ascsu.colostate.edu/on-campus-benefits/)
 - **Community College of Allegheny County**: [LinkedIn Learning course catalog](https://helpcenter.ccac.edu/121164-linkedin-learning/accessing-linkedin-learning) 🤖
 - **Connecticut College**: [LinkedIn Learning](https://www.conncoll.edu/library-information-technology/instructional-technology/technologies-for-teaching-and-learning/linkedin-learning/) 🤖
@@ -162,6 +162,7 @@
 - **San José State University**: [Spartan Career Closet](https://careercenter.sjsu.edu/resources/career-closet/)
 - **Santa Ana College**: [Career closet](https://www.sac.edu/studentservices/thrivecenter/) 🤖
 - **School of the Art Institute of Chicago**: [LinkedIn Learning](https://www.saic.edu/crit/resources/linkedin-learning-online-training) 🤖, [Big Interview](https://www.saic.edu/capx/career-resources) 🤖
+- **Simmons University**: [LinkedIn Learning](https://internal.simmons.edu/students/technology/service-catalogue) 🤖
 - **Smith College**: [LinkedIn Learning](https://www.smith.edu/your-campus/offices-services/lazarus-center-career-development/resources/linkedin-learning-industry) 🤖
 - **South Central College**: [Employment Services career help](https://www.southcentral.edu/employment-services/employment-services.html) 🤖
 - **South Dakota State University**: [Professional Career Closet](https://careers.sdstate.edu/resources/professional-career-closet/)

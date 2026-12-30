@@ -39,3 +39,12 @@ limits = "Web browser only; free desktop apps are only on campus computers. Home
 source = "https://it.santarosa.edu/o365-students"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Adobe Creative Cloud"
+category = "software"
+summary = "Adobe creative apps for design, photo and video work."
+who = "Students (listed under Software for Students)"
+source = "https://it.santarosa.edu/"
+checked = 2026-12-31
+found_by = "script"

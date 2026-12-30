@@ -29,3 +29,12 @@ how = "Log in to LinkedIn Learning with your Assumption username and password."
 source = "https://career.assumption.edu/career-development-and-internship-center-vision-mission/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Cloud-based Microsoft Office apps such as Word, Excel and PowerPoint."
+who = "All students"
+source = "https://www.assumption.edu/people-and-departments/organization-listing/information-technology-media-services"
+checked = 2026-12-31
+found_by = "script"

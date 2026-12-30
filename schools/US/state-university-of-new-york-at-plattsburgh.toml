@@ -28,3 +28,13 @@ who = "Students."
 source = "https://www.plattsburgh.edu/plattslife/student-support/index.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "cloud"
+summary = "Microsoft Office 365 apps for students, plus website hosting."
+who = "Students"
+how = "Log in with your NetID and password"
+source = "https://www.plattsburgh.edu/academics/resources/technology/new-student-guide.html"
+checked = 2026-12-31
+found_by = "script"

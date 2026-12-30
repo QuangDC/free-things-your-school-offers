@@ -40,3 +40,12 @@ who = "UNLV students, faculty and staff"
 source = "https://www.it.unlv.edu/institutional-memberships/linkedinlearning"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Togetherall"
+category = "health"
+summary = "Free 24/7 anonymous online peer support community with self-help tools and courses."
+who = "Students"
+source = "https://www.unlv.edu/students"
+checked = 2026-12-31
+found_by = "script"

@@ -19,3 +19,25 @@ who = "Students."
 source = "https://www.sussex.ac.uk/study/student-life/studying/academic-facilities"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "MATLAB"
+category = "software"
+summary = "Programming and maths software for data analysis, algorithms and models, with Simulink and toolboxes."
+who = "Students and staff"
+how = "Download with an Activation Key from the Students link, or use MATLAB Online with a MathWorks account."
+limits = "Campus licence covers personal computers; an Activation Key is needed to install."
+source = "http://www.sussex.ac.uk/its/services/software/owncomputer/matlab"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Windows 10 Education"
+category = "software"
+summary = "Windows 10 Education operating system for use at home."
+who = "Students"
+how = "Download from the University of Sussex ITS software page."
+limits = "Students only; for use at home."
+source = "https://www.sussex.ac.uk/its/services/software"
+checked = 2026-12-31
+found_by = "script"

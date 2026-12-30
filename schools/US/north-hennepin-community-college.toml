@@ -19,3 +19,14 @@ who = "Students."
 source = "https://www.nhcc.edu/student-resources"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Office apps (Word, Excel, PowerPoint) installed on your personal computer."
+who = "NHCC students (also students at other Minnesota State colleges)"
+how = "Log in to NHCC email, then use the Office 365 download page to install the apps."
+limits = "Up to five copies on personal devices; usable up to one year after you finish college."
+source = "https://services.nhcc.edu/TDClient/2201/Portal/KB/Category/18595/Microsoft-Office-365"
+checked = 2026-12-31
+found_by = "script"

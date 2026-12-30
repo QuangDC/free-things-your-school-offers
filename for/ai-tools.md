@@ -3,14 +3,14 @@
 
 **Good for:** Explaining, summarising, coding help. Check your course rules first.
 
-82 offers · 77 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+91 offers · 85 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
 - [GitHub Copilot Student](https://docs.github.com/en/copilot/how-tos/copilot-on-github/set-up-copilot/enable-copilot/set-up-for-students): AI coding assistant with unlimited code completions plus a set allowance for chat and agent use.
 - [Camber Student plan](https://education.github.com/pack): An AI agent for data and scientific work.
 
-## United States · 54 schools
+## United States · 61 schools
 
 - **Alvernia University**: [Grammarly Premium](https://www.alvernia.edu/current-students/academic-success-center) 🤖
 - **Arizona State University**: [ChatGPT Edu](https://ai.asu.edu/ai-tools/chatgpt-edu)
@@ -29,15 +29,21 @@
 - **Davis & Elkins College**: [Grammarly](https://library.dewv.edu/FormattingPaper_Bibliography) 🤖
 - **Dodge City Community College**: [Grammarly](https://dc3.edu/library-resources/) 🤖
 - **Florida Atlantic University**: [Grammarly](https://helpdesk.fau.edu/TDClient/2061/Portal/KB/Article/128343/Campus-Licensed-Software) 🤖
+- **Georgia Southern University**: [Copilot](https://www.georgiasouthern.edu/offices/it-services/campus-wide-services/software-downloads) 🤖
 - **Jackson State University**: [Grammarly](https://www.jsums.edu/informationtechnology/dit-software/) 🤖
 - **Las Positas College**: [Grammarly](https://libraryguides.laspositascollege.edu/grammarlypremiumaccess) 🤖
+- **Loyola Marymount University**: [Microsoft Copilot](https://its.lmu.edu/whatwedo/computingsoftware/microsoft/microsoftcopilot/) 🤖
+- **Marshall University**: [Microsoft Copilot Chat](https://www.marshall.edu/it/software) 🤖
 - **Michigan Technological University**: [Google Gemini](https://servicedesk.mtu.edu/TDClient/1801/Portal/KB/Article/162925/Generative-Artificial-Intelligence-Key-Points-and-Common-Questions) 🤖
 - **Montclair State University**: [Adobe Express and Adobe Firefly](https://inside.montclair.edu/administration/information-technology-division/software-enterprise-applications/adobe-products)
 - **Northeastern University**: [Claude for Education](https://its.northeastern.edu/ai/) 🤖
 - **Northern Kentucky University**: [Grammarly](https://servicedesk.nku.edu/TDClient/2436/Portal/KB/Category/20649/Software) 🤖
+- **Northwestern University**: [Microsoft Copilot Chat](https://www.northwestern.edu/it) 🤖
 - **Norwich University**: [Grammarly](https://guides.norwich.edu/grammarly) 🤖
 - **Ohio State University Agricultural Technical Institute**: [Google Gemini](https://ccs.osu.edu/outreach-and-education/education/ai-and-mental-health) 🤖
 - **Pittsburg State University**: [Microsoft Copilot](https://www.pittstate.edu/it/pitt-start/ms-office.html) 🤖
+- **Ramapo College**: [Google Gemini](https://www.ramapo.edu/its/ai-tools-rcnj/) 🤖, [NotebookLM](https://www.ramapo.edu/its/ai-tools-rcnj/) 🤖
+- **Rensselaer Polytechnic Institute**: [ChatGPT](https://lally.rpi.edu/student-life) 🤖
 - **Salt Lake Community College**: [Microsoft Copilot AI for students](https://support.slcc.edu/TDClient/105/Portal/KB/Article/5277/An-AI-for-Students-Copilot) 🤖
 - **San Diego State University**: [ChatGPT Edu](https://it.sdsu.edu/services/ai/chatgpt-edu)
 - **San José State University**: [ChatGPT](https://www.sjsu.edu/it/services/applications/chatgpt/index.php)
@@ -58,6 +64,7 @@
 - **University of Houston**: [Microsoft Copilot](https://www.uh.edu/infotech/services/softwaresc/) 🤖, [Gemini](https://www.uh.edu/infotech/services/softwaresc/) 🤖
 - **University of Illinois Springfield**: [Microsoft Copilot with Data Protection](https://uis.edu/its/services-uis/microsoft-copilot) 🤖
 - **University of Louisville**: [Adobe, Gemini and Copilot software bundle](https://louisville.edu/its/its-students)
+- **University of Massachusetts Lowell**: [Copilot Chat](https://www.uml.edu/it) 🤖
 - **University of Pittsburgh at Johnstown**: [Claude for Education](https://www.digital.pitt.edu/) 🤖, [Google Gemini](https://www.digital.pitt.edu/) 🤖
 - **Utah Valley University**: [Grammarly](https://www.uvu.edu/euts/software/index.html) 🤖
 - **Valdosta State University**: [Microsoft Copilot](https://www.valdosta.edu/technology-services-resources/apps-software/m365/copilot.php) 🤖
@@ -78,8 +85,9 @@
 - **University of Sydney**: [Microsoft Copilot (university version)](http://www.sydney.edu.au/students/it-support/student-it/apps.html)
 - **UNSW Sydney**: [ChatGPT Edu](https://www.unsw.edu.au/myit/services/software-applications/using-chat-gpt) 🤖
 
-## United Kingdom · 6 schools
+## United Kingdom · 7 schools
 
+- **Birkbeck, University of London**: [Copilot Chat](https://www.bbk.ac.uk/about-us/policies/freedom-of-information-disclosure-log) 🤖
 - **Northumbria University**: [Claude for Education access](https://www.northumbria.ac.uk/about-us/news-events/news/results-day-2026/)
 - **University of Kent**: [ChatGPT Edu](https://student.kent.ac.uk/studies/using-generative-ai-in-your-studies/chatgpt-edu-onboarding)
 - **University of St. Andrews**: [Copilot](https://www.st-andrews.ac.uk/guides/download-microsoft-apps/) 🤖

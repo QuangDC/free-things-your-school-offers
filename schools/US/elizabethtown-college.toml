@@ -10,3 +10,23 @@ who = "Students."
 source = "https://www.etown.edu/library/about.aspx"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "ChemDraw"
+category = "software"
+summary = "Software for drawing chemical structures and writing up lab experiments."
+who = "Current students"
+how = "Download with your Etown username and password (instructions in the ITS Help Center)."
+source = "https://www.etown.edu/offices/its/Computer_Discounts.aspx"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Word, Excel, PowerPoint, OneNote and other Office apps."
+who = "Current students, faculty and staff"
+limits = "Install on up to five devices, including personal computers and mobile devices."
+source = "https://www.etown.edu/offices/its/Computer_Discounts.aspx"
+checked = 2026-12-31
+found_by = "script"

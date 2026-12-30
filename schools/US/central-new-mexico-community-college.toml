@@ -30,3 +30,25 @@ limits = "Limited to current CNM students and recent alumni"
 source = "https://www.cnm.edu/depts/business-development/studio-g"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Desktop and online Office apps (Word, Excel, Outlook, etc.) licensed to students through CNM."
+who = "CNM students (also staff and faculty)"
+how = "Go to www.office.com, log in with your CNM email, select Apps, then Install apps > Microsoft 365 apps."
+limits = "Install on up to 5 PCs or Macs. Only while you are an active student or employee; reduced mode after that."
+source = "https://www.cnm.edu/depts/information-technology-services/its-services-catalog/free-microsoft-office-365"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "OneDrive"
+category = "storage"
+summary = "Cloud file storage with 1 TB of space included with the CNM Office account."
+who = "CNM students with an Office account"
+how = "Included with your CNM Office account; log in at www.office.com with your CNM email."
+limits = "Office online services, including OneDrive, stop working when eligibility ends."
+source = "https://www.cnm.edu/depts/information-technology-services/its-services-catalog/free-microsoft-office-365"
+checked = 2026-12-31
+found_by = "script"

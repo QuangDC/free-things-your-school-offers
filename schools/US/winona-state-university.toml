@@ -48,3 +48,12 @@ limits = "Access stays active only while you are a Winona State student or emplo
 source = "https://www.winona.edu/student-life/support/tech-support/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Azure Dev Tools for Teaching"
+category = "software"
+summary = "Microsoft developer and course software available through the school's Microsoft partnership."
+who = "Winona State students and staff"
+source = "https://www.winona.edu/student-life/support/tech-support/campus-software/"
+checked = 2026-12-31
+found_by = "script"

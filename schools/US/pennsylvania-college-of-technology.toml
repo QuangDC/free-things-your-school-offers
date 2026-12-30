@@ -19,3 +19,14 @@ who = "Students."
 source = "https://www.pct.edu/student-life/explore"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "OneDrive"
+category = "storage"
+summary = "Cloud storage for coursework files, accessible on and off campus."
+who = "Students"
+how = "Provided with your student account; details are on the myPCT Portal ITS page."
+limits = "1TB of OneDrive storage per student."
+source = "https://www.pct.edu/student-life/information-technology-services/student-accounts-services"
+checked = 2026-12-31
+found_by = "script"

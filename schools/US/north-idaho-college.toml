@@ -37,3 +37,14 @@ who = "Students."
 source = "https://www.nic.edu/trio/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office desktop apps (Word, Excel, PowerPoint and more) installed on your own computer."
+who = "NIC students and employees with an active NIC email account"
+how = "Log into MyNIC at my.nic.edu, type 'install' in the search bar, click Install Microsoft Office."
+limits = "Valid only while you have an active NIC email account; up to 5 local installs."
+source = "https://nic.teamdynamix.com/TDClient/1783/Portal/KB/ArticleDet?ID=17699"
+checked = 2026-12-31
+found_by = "script"

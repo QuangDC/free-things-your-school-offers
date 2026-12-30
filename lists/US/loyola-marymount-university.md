@@ -1,13 +1,13 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Loyola Marymount University
 
-**4 offers** · [School website](https://www.lmu.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/loyola-marymount-university.toml)
+**5 offers** · [School website](https://www.lmu.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/loyola-marymount-university.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 2
+## Software and subscriptions · 3
 
-[LinkedIn Learning](https://careers.lmu.edu/), [New York Times access](https://newsroom.lmu.edu/campusnews/10-free-services-you-didnt-know-you-had-access-to-at-lmu/)
+[LinkedIn Learning](https://careers.lmu.edu/), [Microsoft Copilot](https://its.lmu.edu/whatwedo/computingsoftware/microsoft/microsoftcopilot/), [New York Times access](https://newsroom.lmu.edu/campusnews/10-free-services-you-didnt-know-you-had-access-to-at-lmu/)
 
 Details for each one are under its field below.
 
@@ -22,6 +22,10 @@ Details for each one are under its field below.
 ## Writing, languages, journalism and humanities · 1
 
 - **[New York Times access](https://newsroom.lmu.edu/campusnews/10-free-services-you-didnt-know-you-had-access-to-at-lmu/)**: Free New York Times access for LMU students, provided through the student government (ASLMU). The article is dated 2019. Provided through ASLMU. *For: LMU students.* Checked 2026-12-31 ✅ 🤖
+
+## Papers, notes and storage · 1
+
+- **[Microsoft Copilot](https://its.lmu.edu/whatwedo/computingsoftware/microsoft/microsoftcopilot/)**: Generative AI chat with data protection for school work. Works in Edge and Chrome on desktop; not on the Bing mobile app. Go to copilot.microsoft.com and sign in with your LMU email. *For: LMU faculty, students and staff.* Also for: AI tools. Checked 2026-12-31 ✅ 🤖
 
 ## Laptops and equipment to borrow · 1
 

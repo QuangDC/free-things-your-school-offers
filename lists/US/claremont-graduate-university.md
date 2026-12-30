@@ -1,9 +1,24 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Claremont Graduate University
 
-**1 offer** · [School website](https://www.cgu.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/claremont-graduate-university.toml)
+**4 offers** · [School website](https://www.cgu.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/claremont-graduate-university.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
+
+## Software and subscriptions · 3
+
+[MATLAB](https://my.cgu.edu/it/academic-support/software-applications/), [SAS](https://my.cgu.edu/it/academic-support/software-applications/discounts/), [SPSS Statistics](https://my.cgu.edu/it/academic-support/software-applications/discounts/)
+
+Details for each one are under its field below.
+
+## Engineering and architecture · 1
+
+- **[MATLAB](https://my.cgu.edu/it/academic-support/software-applications/)**: Programming and numeric computing software, licensed by CGU for students. A CGU email address is required to complete the steps. Create a MathWorks account with your CGU email, using the steps on the CGU page. *For: Students.* Also for: Science, maths and data. Checked 2026-12-31 ❔ 🤖
+
+## Science, maths and data · 2
+
+- **[SAS](https://my.cgu.edu/it/academic-support/software-applications/discounts/)**: Statistics and data analysis software, free for currently active students. Log in at cgu.apporto.com with your CGU email (Apporto platform). *For: Currently active CGU students.* Checked 2026-12-31 ✅ 🤖
+- **[SPSS Statistics](https://my.cgu.edu/it/academic-support/software-applications/discounts/)**: Statistics analysis software, free for currently active students. Email helpdesk@cgu.edu to ask for SPSS on your personal laptop. *For: Currently active CGU students.* Checked 2026-12-31 ✅ 🤖
 
 ## Getting around · 1
 

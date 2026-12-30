@@ -3,14 +3,14 @@
 
 **Good for:** Reading the news, checking your writing, citing sources, learning a language.
 
-238 offers · 189 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+242 offers · 192 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
 - [Xojo Pro](https://education.github.com/pack): Build desktop, web and mobile apps with one language.
 - [POEditor Plus](https://education.github.com/pack): Translate your app into other languages.
 
-## United States · 139 schools
+## United States · 141 schools
 
 - **Adelphi University**: [Wall Street Journal](https://www.adelphi.edu/library-services/) 🤖
 - **Alamo Colleges District**: [3 for Free museum admission](https://www.alamo.edu/3forfree)
@@ -49,6 +49,7 @@
 - **Florida State University**: [NVivo](https://its.fsu.edu/services/it-professional-services/myfsuvlab) 🤖
 - **Fond du Lac Tribal and Community College**: [New York Times](https://fdltcc.edu/academics/library-services/faculty-services/) 🤖
 - **Gavilan College**: [New York Times](https://www.gavilan.edu/library/sites.php) 🤖
+- **Georgia Southern University**: [EndNote](https://www.georgiasouthern.edu/offices/it-services/student-services/student-guide) 🤖
 - **Georgia State University**: [Atlanta Journal-Constitution online](https://research.library.gsu.edu/news/databases)
 - **Harvard University**: [Four major newspaper subscriptions](https://guides.library.harvard.edu/uraf/relax), [Harvard Museums of Science & Culture](https://hmsc.harvard.edu/visit/)
 - **Hope College**: [New York Times](https://hope.edu/library/services/information-literacy/online-tutorials.html) 🤖, [Wall Street Journal](https://hope.edu/library/services/information-literacy/online-tutorials.html) 🤖
@@ -147,6 +148,7 @@
 - **Weber State University**: [New York Times](https://www.weber.edu/walkerinstitute/nyt-access.html) 🤖
 - **Western New Mexico University**: [New York Times](https://millerlibrary.wnmu.edu/research-guides/) 🤖
 - **Whitman College**: [New York Times](https://libguides.whitman.edu/newspapers) 🤖
+- **Widener University**: [NVivo](https://widener.teamdynamix.com/TDClient/59/Portal/KB/Category/4199/Software-Licenses) 🤖
 - **Yale University**: [Online news subscriptions](https://studenttechnology.yale.edu/new-students/free-and-discounted-software) 🤖
 - **Yavapai College**: [Grammarly](https://www.yc.edu/v6/information-technology-services/) 🤖
 - **Yeshiva University**: [Wall Street Journal](https://library.yu.edu/wsj) 🤖
@@ -155,7 +157,7 @@
 ## Australia · 14 schools
 
 - **Australian National University**: [Newspapers through ANU Library](https://libguides.anu.edu.au/newspapers)
-- **Avondale University**: [Grammarly](https://www.avondale.edu.au/library/resources/) 🤖
+- **Avondale University**: [Grammarly](https://www.avondale.edu.au/library/resources/) 🤖, [EndNote](https://www.avondale.edu.au/tech-services/tech-and-perks-for-students/) 🤖
 - **Curtin University**: [Grammarly Premium](https://www.curtin.edu.au/news/oasis-news/five-free-softwares-you-can-access-as-a-curtin-student/), [NVivo home use download](https://www.curtin.edu.au/students/essentials/it/software/), [EndNote](https://www.curtin.edu.au/news/oasis-news/five-free-softwares-you-can-access-as-a-curtin-student/) 🤖
 - **Monash University**: [EndNote](https://www.monash.edu/esolutions/software/catalogue), [NVivo](https://www.monash.edu/esolutions/software/catalogue), [RevMan Web](https://www.monash.edu/esolutions/software/catalogue)
 - **Murdoch University**: [Grammarly](https://www.murdoch.edu.au/mymurdoch/support-advice/tools-apps) 🤖, [EndNote referencing software](https://www.murdoch.edu.au/mymurdoch/support-advice/learning-study/studying-remotely/tools-apps)
@@ -169,7 +171,7 @@
 - **UNSW Sydney**: [EndNote reference manager](https://www.unsw.edu.au/myit/services/software-applications/software-study), [Sydney Morning Herald digital access](https://www.inside.unsw.edu.au/campus-culture/free-access-the-sydney-morning-herald-students-and-staff), [News Corp Australia digital papers](https://www.unsw.edu.au/newsroom/news/2026/09/unsw-students-and-staff-have-unlimited-access-to-the-australian)
 - **Victoria University**: [Read&Write and OrbitNote](https://www.vu.edu.au/about-vu/facilities-services-retail/services-retail/it-services/download-apps-software), [Learning Hub and English Conversation Club](https://www.vu.edu.au/student-experience/advice-support/learning-hub)
 
-## United Kingdom · 20 schools
+## United Kingdom · 21 schools
 
 - **Edinburgh Napier University**: [NVivo](https://my.napier.ac.uk/it-support/how-do-i/software) 🤖
 - **Goldsmiths, University of London**: [NVivo](https://www.gold.ac.uk/it/apps/) 🤖
@@ -177,6 +179,7 @@
 - **London Metropolitan University**: [NVivo](https://student.londonmet.ac.uk/it-resources/software-for-students/) 🤖
 - **Manchester Metropolitan University**: [Self-service laptop loans (Windows and Mac)](https://www.mmu.ac.uk/about-us/professional-services/itd/devices/laptop-loans)
 - **Newcastle University**: [Site-licensed software marked free (MATLAB, SPSS, NVivo)](https://services.ncl.ac.uk/itservice/core-services/softwaredeals/student/), [EndNote](https://services.ncl.ac.uk/itservice/core-services/softwaredeals/student/) 🤖
+- **Scotland's Rural College (SRUC)**: [Read&Write](https://www.sruc.ac.uk/study-with-us/student-life/student-support/it-support/) 🤖
 - **Swansea University**: [EndNote](https://hwb.swansea.ac.uk/it-services/software-enquiry/) 🤖, [NVivo](https://hwb.swansea.ac.uk/it-services/software-enquiry/) 🤖
 - **University of Bath**: [PressReader newspapers and magazines](https://www.bath.ac.uk/campaigns/considering-the-cost-of-studying-at-university/), [EndNote](https://www.bath.ac.uk/guides/getting-it-software) 🤖
 - **University of Bristol**: [NVivo qualitative analysis](http://www.bristol.ac.uk/doctoral-college/ppd/working-with-data/)

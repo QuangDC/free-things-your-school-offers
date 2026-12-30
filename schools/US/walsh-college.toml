@@ -10,3 +10,14 @@ who = "Students."
 source = "https://walshcollege.edu/tutoring-services/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office suite (Word, Excel, PowerPoint and more) for installation on your computer."
+who = "Walsh College students"
+how = "Log into the apply portal, open Student E-Mail, click Install Now on the Office notification."
+limits = "Only while you keep student status. Up to 5 computers (PC or Mac); also Office Online."
+source = "https://walshcollege.edu/oit/software/microsoft-office-for-free/"
+checked = 2026-12-31
+found_by = "script"

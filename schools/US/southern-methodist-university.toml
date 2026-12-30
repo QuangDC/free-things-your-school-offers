@@ -31,3 +31,25 @@ limits = "From Fall 2026: Mondays 1-6 p.m. and Thursdays 1-5 p.m. Food is non-pe
 source = "https://www.smu.edu/studentaffairs/dean-of-students/student-support/the-shop"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "SAS"
+category = "software"
+summary = "Statistics software used in courses, run in a Windows lab or installed on your own PC."
+who = "Students"
+how = "Use it in the Apporto Windows environment, or install it yourself from the IT software share or with IT help."
+limits = "SAS will not run on a Mac natively. Due to license restrictions, Apporto allows only a few users at once."
+source = "https://www.smu.edu/OIT/Services/StudentSoftwareInstalls"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Apporto"
+category = "cloud"
+summary = "Windows desktop in the browser with SAS and Office apps, no install needed."
+who = "Students"
+how = "Go to smu.edu/apporto to use the Windows environment without installing."
+limits = "Only a limited number of users can use it at once due to license restrictions."
+source = "https://www.smu.edu/OIT/Services/StudentSoftwareInstalls"
+checked = 2026-12-31
+found_by = "script"

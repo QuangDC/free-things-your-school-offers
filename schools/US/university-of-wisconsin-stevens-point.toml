@@ -38,3 +38,23 @@ limits = "Needs a UWSP account sign-in"
 source = "https://www.uwsp.edu/tutoring-learning-center/student-resources/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Office 365 apps such as Word, Excel and PowerPoint for your personal device."
+who = "UWSP students"
+how = "Install from the UWSP IT support page after completing the account set-up steps."
+source = "https://www.uwsp.edu/information-technology/information-technology-home/it-support-and-services-for-uwsp-students/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "OneDrive"
+category = "storage"
+summary = "Microsoft cloud storage app, free to install on your personal device."
+who = "UWSP students"
+how = "Install from the UWSP IT support page after completing the account set-up steps."
+source = "https://www.uwsp.edu/information-technology/information-technology-home/it-support-and-services-for-uwsp-students/"
+checked = 2026-12-31
+found_by = "script"

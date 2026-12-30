@@ -29,3 +29,13 @@ how = "Visit the Pioneer Pantry through the Agape Center for Human Dignity."
 source = "https://www.sacredheart.edu/offices--departments-directory/mission-and-culture/agape-center-for-human-dignity/pioneer-pantry/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office apps such as Word, PowerPoint and Excel, installed on your own computer."
+who = "Students"
+how = "Sign in at portal.office365.com with SHU email, click Install Office, then run the installer."
+source = "https://www.sacredheart.edu/offices--departments-directory/information-technology/technical-support/diy-it-support/"
+checked = 2026-12-31
+found_by = "script"

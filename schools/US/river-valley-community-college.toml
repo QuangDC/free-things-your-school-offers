@@ -37,3 +37,13 @@ who = "Students and staff."
 source = "https://www.rivervalley.edu/student-support/library/resources/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Office apps (Word, Excel, PowerPoint and more) for installing."
+who = "All students, faculty and staff"
+how = "Log in to the OKTA portal to access Office 365 apps; download instructions on the IT page."
+source = "https://myrvcc.rivervalley.edu/student-services/it-helpdesk/"
+checked = 2026-12-31
+found_by = "script"

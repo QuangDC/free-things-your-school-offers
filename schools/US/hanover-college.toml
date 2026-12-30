@@ -10,3 +10,14 @@ who = "Students."
 source = "https://www.hanover.edu/studentlife/services/counseling/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Office apps such as Word, PowerPoint and Excel, free to download."
+who = "All students"
+how = "Go to office.com, log in with Hanover credentials, then click Install apps"
+limits = "Works on Windows and macOS; phone apps need a separate download"
+source = "https://it.hanover.edu/office365.php"
+checked = 2026-12-31
+found_by = "script"

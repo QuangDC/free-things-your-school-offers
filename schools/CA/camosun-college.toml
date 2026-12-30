@@ -28,3 +28,14 @@ who = "Students."
 source = "https://www.camosun.bc.ca/services/health-and-wellness/going-flow"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "OneDrive"
+category = "storage"
+summary = "Cloud file storage and sharing included with student Microsoft 365."
+who = "All registered students"
+how = "Sign in with your Camosun Microsoft 365 account."
+limits = "1 TB of storage per user."
+source = "https://camosun.teamdynamix.com/TDClient/67/Portal/KB/ArticleDet?ID=1614"
+checked = 2026-12-31
+found_by = "script"

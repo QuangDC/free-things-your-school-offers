@@ -3,9 +3,9 @@
 
 **Good for:** Someone to talk to, check-ups, a place to exercise, period products.
 
-976 offers · 813 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+977 offers · 814 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
-## United States · 688 schools
+## United States · 689 schools
 
 - **Adirondack Community College**: [Counselling](https://www.sunyacc.edu/campus-life/title-ix) 🤖, [Campus gym](https://www.sunyacc.edu/campus-life/ways-get-involved) 🤖
 - **Agnes Scott College**: [TimelyCare](https://www.agnesscott.edu/wellnesscenter/timelycare.html) 🤖
@@ -608,6 +608,7 @@
 - **University of Mount Saint Vincent**: [Counselling](https://mountsaintvincent.edu/campus-life/campus-services/counseling-center/) 🤖
 - **University of Nebraska at Omaha**: [Counselling](https://www.unomaha.edu/counseling-and-psychological-services/index.php) 🤖
 - **University of Nebraska-Lincoln**: [Counselling](https://ncta.unl.edu/counseling-and-mental-health/) 🤖
+- **University of Nevada, Las Vegas**: [Togetherall](https://www.unlv.edu/students) 🤖
 - **University of New Orleans**: [Counselling](https://www.lsuneworleans.edu/counseling-services/faq) 🤖
 - **University of North Carolina Asheville**: [Counselling](https://www.unca.edu/hcc/) 🤖
 - **University of North Carolina Wilmington**: [Counselling](https://www.uncw.edu/myuncw/seahawk-life/health-wellness/healthy-hawks/) 🤖

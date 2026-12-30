@@ -28,3 +28,41 @@ who = "Students."
 source = "https://www.widener.edu/campus-life/student-well-being/mental-health-counseling"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Office apps (Word, Excel, PowerPoint, etc.) for students."
+who = "Widener students"
+source = "https://widener.teamdynamix.com/TDClient/59/Portal/KB/Category/4199/Software-Licenses"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "SPSS Statistics"
+category = "software"
+summary = "Statistics software for data analysis, run through the VLAB virtual lab."
+who = "Widener students"
+how = "Use the VLAB virtual lab (runs via Apporto)."
+source = "https://widener.teamdynamix.com/TDClient/59/Portal/KB/Category/4199/Software-Licenses"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "MATLAB"
+category = "software"
+summary = "Numerical computing and programming software, run through the VLAB virtual lab."
+who = "Widener students"
+how = "Use the VLAB virtual lab (runs via Apporto)."
+source = "https://widener.teamdynamix.com/TDClient/59/Portal/KB/Category/4199/Software-Licenses"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "NVivo"
+category = "software"
+summary = "Software for analyzing qualitative research data."
+who = "Widener students"
+source = "https://widener.teamdynamix.com/TDClient/59/Portal/KB/Category/4199/Software-Licenses"
+checked = 2026-12-31
+found_by = "script"

@@ -1,9 +1,20 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Georgian College
 
-**2 offers** · [School website](https://www.georgiancollege.ca/) · [All schools in Canada](../CA.md) · [Edit this school](../../schools/CA/georgian-college.toml)
+**4 offers** · [School website](https://www.georgiancollege.ca/) · [All schools in Canada](../CA.md) · [Edit this school](../../schools/CA/georgian-college.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
+
+## Software and subscriptions · 2
+
+[Microsoft 365](https://www.georgiancollege.ca/student-life/campus-services/information-technology/), [OneDrive for Business](https://www.georgiancollege.ca/student-life/campus-services/information-technology/)
+
+Details for each one are under its field below.
+
+## Papers, notes and storage · 2
+
+- **[Microsoft 365](https://www.georgiancollege.ca/student-life/campus-services/information-technology/)**: Desktop and online Office apps (Word, Excel, PowerPoint) for school work. Subscription is tied to your student email and only valid while you are an active student. Go to MyGCLife, open the app launcher, click Office 365, then Install Office. *For: Students with a valid Georgian College email address.* Checked 2026-12-31 ❔ 🤖
+- **[OneDrive for Business](https://www.georgiancollege.ca/student-life/campus-services/information-technology/)**: Cloud storage to save and share school files from any device. Use your Georgian College OneDrive account from the Microsoft cloud. *For: All students.* Checked 2026-12-31 ❔ 🤖
 
 ## Help with classes · 1
 

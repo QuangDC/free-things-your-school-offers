@@ -1,19 +1,28 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # University of Denver
 
-**2 offers** · [School website](https://www.du.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/university-of-denver.toml)
+**5 offers** · [School website](https://www.du.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/university-of-denver.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 1
+## Software and subscriptions · 4
 
-[LinkedIn Learning access](https://www.du.edu/it/services/training/linkedin-learning)
+[Adobe Creative Cloud](https://www.du.edu/it/services/software/adobe-creative-cloud), [CrowdStrike Antivirus](https://www.du.edu/it/support/students/new-students-before-arriving), [LinkedIn Learning access](https://www.du.edu/it/services/training/linkedin-learning), [Microsoft 365](https://www.du.edu/it/support/students/new-students-before-arriving)
 
 Details for each one are under its field below.
+
+## Design, art, film and media · 1
+
+- **[Adobe Creative Cloud](https://www.du.edu/it/services/software/adobe-creative-cloud)**: Suite of Adobe creative apps such as Photoshop, Premiere Pro, Illustrator and Acrobat Pro. Install on up to two computers; 100 GB of Adobe cloud storage. Submit the Adobe Access Request Form; the account is provisioned automatically after approval. *For: Students (access included with the DU Adobe licence).* Checked 2026-12-31 ❔ 🤖
 
 ## Business, economics and marketing · 1
 
 - **[LinkedIn Learning access](https://www.du.edu/it/services/training/linkedin-learning)**: Online courses on career skills and software, open to all DU students through DU single sign-on. *For: All DU students, faculty and staff.* Also for: Help with classes, Finding a job. Checked 2026-12-31 ✅ 🤖
+
+## Papers, notes and storage · 2
+
+- **[CrowdStrike Antivirus](https://www.du.edu/it/support/students/new-students-before-arriving)**: Antivirus protection for your personal laptop. *For: All students.* Checked 2026-12-31 ✅ 🤖
+- **[Microsoft 365](https://www.du.edu/it/support/students/new-students-before-arriving)**: Office apps (Word, Excel, PowerPoint) plus OneDrive and Teams for school work. Download Microsoft Office using DU IT's Install Microsoft Office instructions. *For: Students.* Checked 2026-12-31 ✅ 🤖
 
 ## Food · 1
 

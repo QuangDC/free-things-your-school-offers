@@ -29,3 +29,12 @@ how = "Use your Birkbeck account to get Microsoft Office from the university IT 
 source = "https://www.bbk.ac.uk/student-services/orientation/new-student-checklist"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Copilot Chat"
+category = "ai"
+summary = "AI chat assistant for asking questions and drafting text."
+who = "All students"
+source = "https://www.bbk.ac.uk/about-us/policies/freedom-of-information-disclosure-log"
+checked = 2026-12-31
+found_by = "script"

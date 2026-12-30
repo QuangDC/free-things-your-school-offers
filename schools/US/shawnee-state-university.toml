@@ -10,3 +10,13 @@ who = "Students."
 source = "https://www.shawnee.edu/academics/tutoring/index.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft 365 desktop apps such as Word, Excel and PowerPoint."
+who = "Students, faculty and staff"
+how = "Log in to Office 365, click Install and more, then Install Microsoft 365 Apps"
+source = "https://www.shawnee.edu/about-us/administrative-offices/information-technology-services/email-access/index.html"
+checked = 2026-12-31
+found_by = "script"

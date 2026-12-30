@@ -19,3 +19,14 @@ who = "All Torrens University students"
 how = "Given with your student account; install steps for Windows and Mac are on the Student Hub."
 source = "https://studenthub.torrens.edu.au/Hub/student-email"
 checked = 2026-12-30
+
+[[offers]]
+name = "Adobe Express"
+category = "software"
+summary = "All-in-one design, photo and video tool with templates, stock and generative AI."
+who = "Every Torrens student"
+how = "Visit the Adobe Express website and sign in with your student email."
+limits = "Post-graduation access is limited; full Creative Cloud access ends six months after graduation."
+source = "https://studenthub.torrens.edu.au/Hub/Adobe-Creative-Campus"
+checked = 2026-12-31
+found_by = "script"

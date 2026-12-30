@@ -38,3 +38,13 @@ how = "Access it through your Pitt account in My Pitt."
 source = "https://www.upb.pitt.edu/techfaq"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Pitt Virtual Computing Lab"
+category = "cloud"
+summary = "Online virtual lab with over 150 software applications, reachable from anywhere."
+who = "Pitt-Bradford students"
+how = "Log into my.pitt.edu and select 'Software Downloads' from the Resources menu."
+source = "https://www.upb.pitt.edu/techfaq"
+checked = 2026-12-31
+found_by = "script"

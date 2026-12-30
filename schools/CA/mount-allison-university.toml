@@ -46,3 +46,13 @@ who = "Students."
 source = "https://libraryguides.mta.ca/faq"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "OneDrive"
+category = "storage"
+summary = "Cloud file storage in Office 365 for school work."
+who = "Students"
+how = "Log in to Office 365 with your MtA email and password."
+source = "https://mta.ca/current-students/tech-help-students/email-and-office-365-students"
+checked = 2026-12-31
+found_by = "script"

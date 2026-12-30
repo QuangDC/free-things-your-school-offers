@@ -1,19 +1,23 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Minnesota State University, Mankato
 
-**8 offers** · [School website](https://www.mnsu.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/minnesota-state-university-mankato.toml)
+**9 offers** · [School website](https://www.mnsu.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/minnesota-state-university-mankato.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 1
+## Software and subscriptions · 2
 
-[LinkedIn Learning](https://services.mnsu.edu/TDClient/30/Portal/KB/Article/1128/Getting-Started-with-Technology-for-Students-Tech-Guide)
+[LinkedIn Learning](https://services.mnsu.edu/TDClient/30/Portal/KB/Article/1128/Getting-Started-with-Technology-for-Students-Tech-Guide), [Microsoft 365](https://www.mnsu.edu/its)
 
 Details for each one are under its field below.
 
 ## Business, economics and marketing · 1
 
 - **[LinkedIn Learning](https://services.mnsu.edu/TDClient/30/Portal/KB/Article/1128/Getting-Started-with-Technology-for-Students-Tech-Guide)**: Thousands of online videos on business, technology and design. Needs an active university account. Sign in with your university account. *For: Minnesota State Mankato students.* Also for: Help with classes, Finding a job. Checked 2026-12-30 ✅
+
+## Papers, notes and storage · 1
+
+- **[Microsoft 365](https://www.mnsu.edu/its)**: Office apps (Word, Excel, PowerPoint, Outlook) with OneDrive cloud storage. Log in or download Microsoft 365 from the ITS website. *For: Students and employees.* Checked 2026-12-31 ✅ 🤖
 
 ## Laptops and equipment to borrow · 1
 

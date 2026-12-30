@@ -20,3 +20,25 @@ limits = "Loan lasts 10 weeks or until the end of the quarter; can be renewed fo
 source = "https://basicneeds.ucsb.edu/resources/technology-resources"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "MATLAB"
+category = "software"
+summary = "Programming and maths software for numerical computing and plotting."
+who = "UCSB students, faculty and staff"
+how = "Open the UCSB MathWorks download page and create a MathWorks account with your UCSB email."
+limits = "Only UCSB employees and students may download MATLAB to personal computers."
+source = "https://www.software.ucsb.edu/software-catalog/matlab"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "JMP"
+category = "software"
+summary = "Statistics and data visualization tool with full JMP Pro features."
+who = "UCSB students, faculty and academic researchers"
+how = "Verify eligibility through your institution, then download from My JMP."
+limits = "Free 12-month licence renewed yearly; academic use only; Windows and macOS. Must be affiliated with UCSB."
+source = "https://www.software.ucsb.edu/software-catalog/jmp"
+checked = 2026-12-31
+found_by = "script"

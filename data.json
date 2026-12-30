@@ -305,6 +305,58 @@
     "groups": [
      "office-notes-storage"
     ]
+   },
+   {
+    "name": "Canva",
+    "category": "cloud",
+    "summary": "Online design tool with premium creativity features, including Affinity Studio access.",
+    "who": "Avondale University students",
+    "how": "Open Canva from the Tech and Perks for Students page.",
+    "source": "https://www.avondale.edu.au/tech-services/tech-and-perks-for-students/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "design-media",
+     "business"
+    ]
+   },
+   {
+    "name": "EndNote",
+    "category": "software",
+    "summary": "Reference manager to build a research library and cite sources in essays.",
+    "who": "Avondale University students",
+    "how": "Open EndNote from the Tech and Perks for Students page.",
+    "source": "https://www.avondale.edu.au/tech-services/tech-and-perks-for-students/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "writing-languages-humanities"
+    ]
+   },
+   {
+    "name": "ClickView",
+    "category": "cloud",
+    "summary": "Library of educational videos for teaching and learning.",
+    "who": "Avondale University students",
+    "how": "Open ClickView from the Tech and Perks for Students page.",
+    "source": "https://www.avondale.edu.au/tech-services/tech-and-perks-for-students/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
    }
   ]
  },
@@ -2387,6 +2439,24 @@
     },
     "groups": [
      "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Adobe Express",
+    "category": "software",
+    "summary": "All-in-one design, photo and video tool with templates, stock and generative AI.",
+    "who": "Every Torrens student",
+    "how": "Visit the Adobe Express website and sign in with your student email.",
+    "limits": "Post-graduation access is limited; full Creative Cloud access ends six months after graduation.",
+    "source": "https://studenthub.torrens.edu.au/Hub/Adobe-Creative-Campus",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "design-media"
     ]
    }
   ]
@@ -5041,6 +5111,24 @@
     "groups": [
      "health"
     ]
+   },
+   {
+    "name": "OneDrive",
+    "category": "storage",
+    "summary": "Cloud file storage and sharing included with student Microsoft 365.",
+    "who": "All registered students",
+    "how": "Sign in with your Camosun Microsoft 365 account.",
+    "limits": "1 TB of storage per user.",
+    "source": "https://camosun.teamdynamix.com/TDClient/67/Portal/KB/ArticleDet?ID=1614",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
    }
   ]
  },
@@ -5592,6 +5680,41 @@
     },
     "groups": [
      "health"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Desktop and online Office apps (Word, Excel, PowerPoint) for school work.",
+    "who": "Students with a valid Georgian College email address",
+    "how": "Go to MyGCLife, open the app launcher, click Office 365, then Install Office.",
+    "limits": "Subscription is tied to your student email and only valid while you are an active student.",
+    "source": "https://www.georgiancollege.ca/student-life/campus-services/information-technology/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "OneDrive for Business",
+    "category": "storage",
+    "summary": "Cloud storage to save and share school files from any device.",
+    "who": "All students",
+    "how": "Use your Georgian College OneDrive account from the Microsoft cloud.",
+    "source": "https://www.georgiancollege.ca/student-life/campus-services/information-technology/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
     ]
    }
   ]
@@ -6261,6 +6384,23 @@
      "design-media",
      "laptops-equipment"
     ]
+   },
+   {
+    "name": "OneDrive",
+    "category": "storage",
+    "summary": "Cloud file storage in Office 365 for school work.",
+    "who": "Students",
+    "how": "Log in to Office 365 with your MtA email and password.",
+    "source": "https://mta.ca/current-students/tech-help-students/email-and-office-365-students",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
    }
   ]
  },
@@ -6681,6 +6821,57 @@
     },
     "groups": [
      "health"
+    ]
+   },
+   {
+    "name": "Adobe Creative Cloud",
+    "category": "software",
+    "summary": "Adobe creative apps for design, photo and video work.",
+    "who": "Sheridan users, including students",
+    "source": "https://www.sheridancollege.ca/student-life/campus-services/information-technology",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "design-media"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft Office apps and tools through Office 365.",
+    "who": "Sheridan users, including students",
+    "how": "Account is assigned automatically to students.",
+    "source": "https://www.sheridancollege.ca/student-life/campus-services/information-technology",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "OneDrive",
+    "category": "storage",
+    "summary": "Online file storage in your Sheridan Office 365 account.",
+    "who": "Students and employees",
+    "how": "Account is assigned automatically.",
+    "limits": "100GB of online storage per user.",
+    "source": "https://www.sheridancollege.ca/student-life/campus-services/information-technology",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
     ]
    }
   ]
@@ -8591,6 +8782,22 @@
     "groups": [
      "office-notes-storage"
     ]
+   },
+   {
+    "name": "Copilot Chat",
+    "category": "ai",
+    "summary": "AI chat assistant for asking questions and drafting text.",
+    "who": "All students",
+    "source": "https://www.bbk.ac.uk/about-us/policies/freedom-of-information-disclosure-log",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "ai-tools"
+    ]
    }
   ]
  },
@@ -9341,6 +9548,42 @@
     },
     "groups": [
      "health"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Word, Excel, PowerPoint, OneNote and more, installed on your own devices.",
+    "who": "Imperial students",
+    "how": "Download with your Imperial username and password.",
+    "limits": "Up to five PCs or Macs plus five tablets.",
+    "source": "https://www.imperial.ac.uk/admin-services/ict/new-to-imperial/students/software-for-your-course/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Software Hub",
+    "category": "software",
+    "summary": "Free streaming of subject-specific software over the web.",
+    "who": "Imperial students",
+    "how": "Use the Software Hub web pages for access and install instructions.",
+    "limits": "Some titles depend on licence.",
+    "source": "https://www.imperial.ac.uk/admin-services/ict/new-to-imperial/students/software-for-your-course/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
     ]
    }
   ]
@@ -11019,6 +11262,98 @@
     },
     "groups": [
      "getting-around"
+    ]
+   },
+   {
+    "name": "Virtual PC",
+    "category": "software",
+    "summary": "Virtual PC with campus software such as ArcGIS, AutoCAD LT and SketchUp.",
+    "who": "Students",
+    "how": "Download the Virtual PC files and read the Virtual PC user guide.",
+    "limits": "Use the Student Desktop for standard Office and shared drive access.",
+    "source": "https://www.sruc.ac.uk/study-with-us/student-life/student-support/it-support/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
+   },
+   {
+    "name": "ArcGIS",
+    "category": "software",
+    "summary": "GIS mapping software, available on the SRUC Virtual PC for students.",
+    "who": "Students",
+    "how": "Use the SRUC Virtual PC (download the files from the IT support page).",
+    "limits": "Only through the Virtual PC.",
+    "source": "https://www.sruc.ac.uk/study-with-us/student-life/student-support/it-support/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "AutoCAD LT",
+    "category": "software",
+    "summary": "Drafting software (LT 2016 version), available on the SRUC Virtual PC.",
+    "who": "Students",
+    "how": "Use the SRUC Virtual PC (download the files from the IT support page).",
+    "limits": "Only through the Virtual PC.",
+    "source": "https://www.sruc.ac.uk/study-with-us/student-life/student-support/it-support/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "engineering-architecture"
+    ]
+   },
+   {
+    "name": "Read&Write",
+    "category": "software",
+    "summary": "Reading and writing support software (version 10), available on the Virtual PC.",
+    "who": "Students",
+    "how": "Use the SRUC Virtual PC (download the files from the IT support page).",
+    "limits": "Only through the Virtual PC.",
+    "source": "https://www.sruc.ac.uk/study-with-us/student-life/student-support/it-support/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "writing-languages-humanities",
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "SketchUp",
+    "category": "software",
+    "summary": "3D modelling software (2020 version), available on the SRUC Virtual PC.",
+    "who": "Students",
+    "how": "Use the SRUC Virtual PC (download the files from the IT support page).",
+    "limits": "Only through the Virtual PC.",
+    "source": "https://www.sruc.ac.uk/study-with-us/student-life/student-support/it-support/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
     ]
    }
   ]
@@ -14516,6 +14851,43 @@
     "groups": [
      "science-maths-data"
     ]
+   },
+   {
+    "name": "MATLAB",
+    "category": "software",
+    "summary": "Programming and maths software for data analysis, algorithms and models, with Simulink and toolboxes.",
+    "who": "Students and staff",
+    "how": "Download with an Activation Key from the Students link, or use MATLAB Online with a MathWorks account.",
+    "limits": "Campus licence covers personal computers; an Activation Key is needed to install.",
+    "source": "http://www.sussex.ac.uk/its/services/software/owncomputer/matlab",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "Windows 10 Education",
+    "category": "software",
+    "summary": "Windows 10 Education operating system for use at home.",
+    "who": "Students",
+    "how": "Download from the University of Sussex ITS software page.",
+    "limits": "Students only; for use at home.",
+    "source": "https://www.sussex.ac.uk/its/services/software",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
    }
   ]
  },
@@ -15135,6 +15507,40 @@
     },
     "groups": [
      "other"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Office apps (Word, Excel, PowerPoint) for PC, Mac and mobile.",
+    "who": "Students and eligible staff",
+    "how": "Use the download link for students on the ITS Microsoft Office 365 page.",
+    "limits": "Office ProPlus on up to 5 PCs or Macs; Office Mobile on up to 5 mobile devices.",
+    "source": "https://its.hku.hk/software/microsoft-office-365/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "OneDrive for Business",
+    "category": "storage",
+    "summary": "Microsoft cloud storage for files, used with Office 365.",
+    "who": "Students and eligible staff",
+    "source": "https://its.hku.hk/software/microsoft-office-365/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
     ]
    }
   ]
@@ -17091,6 +17497,22 @@
     "groups": [
      "health"
     ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Full Microsoft Office suite for documents, spreadsheets and presentations.",
+    "who": "Every student, faculty and staff member",
+    "source": "https://www.alamo.edu/its",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
    }
   ]
  },
@@ -17170,6 +17592,24 @@
     },
     "groups": [
      "laptops-equipment"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Office apps (Word, Excel, PowerPoint, Access) with latest versions.",
+    "who": "Current Albion students, faculty and staff",
+    "how": "Use the Get Microsoft Office link on the IT campus technology page.",
+    "limits": "Install on personal devices up to five times; active Albion status needed for updates.",
+    "source": "https://www.albion.edu/offices/information-technology/campus-technology/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
     ]
    }
   ]
@@ -17300,6 +17740,24 @@
     },
     "groups": [
      "job-hunting"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Office apps (Word, Excel, etc.) that students can install on their own PCs.",
+    "who": "Students, faculty and staff",
+    "how": "Install Office from the Office 365 website.",
+    "limits": "Free to download on up to 5 PCs per user.",
+    "source": "https://my.alfred.edu/information-technology-services/helpdesk/office365.cfm",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
     ]
    }
   ]
@@ -18233,6 +18691,23 @@
     "groups": [
      "health"
     ]
+   },
+   {
+    "name": "Zoom",
+    "category": "cloud",
+    "summary": "Video meetings with Zoom Pro account features.",
+    "who": "All students and staff",
+    "how": "Look for Zoom under Tips & Troubleshooting in the Training and Technology page in myACC.",
+    "source": "https://www.arapahoe.edu/campus-community/technology-acc",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
    }
   ]
  },
@@ -18733,6 +19208,23 @@
      "business",
      "help-with-classes"
     ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Licensed Microsoft 365 apps offered to A-State students as part of the free software list.",
+    "who": "A-State students",
+    "how": "Browse the ITS Software Directory on the ITS page to find and download it.",
+    "source": "https://www.astate.edu/about/campus-offices/information-technology-services/index.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
    }
   ]
  },
@@ -18887,6 +19379,22 @@
      "business",
      "help-with-classes",
      "job-hunting"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Cloud-based Microsoft Office apps such as Word, Excel and PowerPoint.",
+    "who": "All students",
+    "source": "https://www.assumption.edu/people-and-departments/organization-listing/information-technology-media-services",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
     ]
    }
   ]
@@ -19534,6 +20042,42 @@
     },
     "groups": [
      "writing-languages-humanities"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Office apps (Word, Excel, PowerPoint) installed on your own devices.",
+    "who": "Austin College students, faculty, and staff",
+    "how": "Use your Austin College email address and password to access your Office 365 account.",
+    "limits": "Install on up to 5 devices, including Windows, Mac, Android and iOS.",
+    "source": "https://www.austincollege.edu/information-technology",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "OneDrive",
+    "category": "storage",
+    "summary": "Cloud storage for personal and school files, with sharing and collaboration.",
+    "who": "Austin College students",
+    "how": "Access OneDrive with your Austin College Office 365 account.",
+    "limits": "1TB of storage space.",
+    "source": "https://www.austincollege.edu/information-technology",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
     ]
    }
   ]
@@ -20275,6 +20819,24 @@
     "groups": [
      "health"
     ]
+   },
+   {
+    "name": "Adobe Creative Cloud",
+    "category": "software",
+    "summary": "Adobe creative and PDF apps for design, editing and documents.",
+    "who": "Undergraduate and graduate students at Annandale-on-Hudson",
+    "how": "Use the Get Adobe Now link on the Bard IT page to sign up for a license",
+    "limits": "Only for students currently enrolled at the Annandale-on-Hudson campus",
+    "source": "https://www.bard.edu/it",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "design-media"
+    ]
    }
   ]
  },
@@ -20499,6 +21061,24 @@
     "groups": [
      "laptops-equipment"
     ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Word, Excel, PowerPoint, Outlook and other Office apps that students can install on their own computers.",
+    "who": "Bellevue University students",
+    "how": "Sign in at bruinconnect.bellevue.edu with student ID and Bruin Connect password, then use Microsoft 365 or install the apps.",
+    "limits": "Apps (except web Outlook) removed 120 days after last class. Not installable on Chromebooks or Linux.",
+    "source": "https://www.bellevue.edu/student-experience/academic-services/bruin-support/bruin-support-articles/kA34z000000USzyCAG",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
    }
   ]
  },
@@ -20682,6 +21262,22 @@
     },
     "groups": [
      "health"
+    ]
+   },
+   {
+    "name": "Covenant Eyes",
+    "category": "software",
+    "summary": "Accountability and filtering software that helps people block pornography on their devices.",
+    "who": "Benedictine College students",
+    "source": "https://www.benedictine.edu/student-life/health/resources/breaking-free",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
     ]
    }
   ]
@@ -23206,6 +23802,23 @@
     "groups": [
      "food"
     ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Word, Excel, PowerPoint, Outlook, OneDrive and Teams for school work.",
+    "who": "BHCC students",
+    "how": "Use your BHCC account at www.office.com on a computer, tablet or phone.",
+    "source": "https://www.bhcc.edu/currentstudents/technologyresources/newstudents/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
    }
   ]
  },
@@ -25294,6 +25907,23 @@
     "groups": [
      "printing"
     ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Office apps (Word, Excel, PowerPoint, etc.) downloadable by students.",
+    "who": "Students, faculty, and staff at Cameron University",
+    "how": "Go to office.com, click Sign In, and log in with your campus account.",
+    "source": "https://www.cameron.edu/its/microsoft-365",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
    }
   ]
  },
@@ -27182,6 +27812,42 @@
     "groups": [
      "other"
     ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Desktop and online Office apps (Word, Excel, Outlook, etc.) licensed to students through CNM.",
+    "who": "CNM students (also staff and faculty)",
+    "how": "Go to www.office.com, log in with your CNM email, select Apps, then Install apps > Microsoft 365 apps.",
+    "limits": "Install on up to 5 PCs or Macs. Only while you are an active student or employee; reduced mode after that.",
+    "source": "https://www.cnm.edu/depts/information-technology-services/its-services-catalog/free-microsoft-office-365",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "OneDrive",
+    "category": "storage",
+    "summary": "Cloud file storage with 1 TB of space included with the CNM Office account.",
+    "who": "CNM students with an Office account",
+    "how": "Included with your CNM Office account; log in at www.office.com with your CNM email.",
+    "limits": "Office online services, including OneDrive, stop working when eligibility ends.",
+    "source": "https://www.cnm.edu/depts/information-technology-services/its-services-catalog/free-microsoft-office-365",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
    }
   ]
  },
@@ -27221,6 +27887,23 @@
     },
     "groups": [
      "health"
+    ]
+   },
+   {
+    "name": "Zoom",
+    "category": "cloud",
+    "summary": "College Zoom for online lectures, real-time chat, small groups and recordings.",
+    "who": "All instructors and students",
+    "how": "Use your College name.# or name-# login.",
+    "source": "https://www.cotc.edu/it-helpdesk",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
     ]
    }
   ]
@@ -27301,6 +27984,22 @@
     },
     "groups": [
      "job-hunting"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft Office apps such as Word, Excel and PowerPoint, provided through the college system.",
+    "who": "VCCS students",
+    "source": "https://centralvirginia.edu/technology-support",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
     ]
    }
   ]
@@ -28430,6 +29129,59 @@
     "groups": [
      "getting-around"
     ]
+   },
+   {
+    "name": "SPSS Statistics",
+    "category": "software",
+    "summary": "Statistics analysis software, free for currently active students.",
+    "who": "Currently active CGU students",
+    "how": "Email helpdesk@cgu.edu to ask for SPSS on your personal laptop.",
+    "source": "https://my.cgu.edu/it/academic-support/software-applications/discounts/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "SAS",
+    "category": "software",
+    "summary": "Statistics and data analysis software, free for currently active students.",
+    "who": "Currently active CGU students",
+    "how": "Log in at cgu.apporto.com with your CGU email (Apporto platform).",
+    "source": "https://my.cgu.edu/it/academic-support/software-applications/discounts/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "MATLAB",
+    "category": "software",
+    "summary": "Programming and numeric computing software, licensed by CGU for students.",
+    "who": "Students",
+    "how": "Create a MathWorks account with your CGU email, using the steps on the CGU page.",
+    "limits": "A CGU email address is required to complete the steps.",
+    "source": "https://my.cgu.edu/it/academic-support/software-applications/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data"
+    ]
    }
   ]
  },
@@ -28909,6 +29661,163 @@
     "groups": [
      "office-notes-storage"
     ]
+   },
+   {
+    "name": "Abaqus",
+    "category": "software",
+    "summary": "Engineering simulation software for finite element analysis.",
+    "who": "Clarkson students and teachers",
+    "how": "Install from AppsAnywhere, the web-based store for licensed software.",
+    "source": "https://bookstack.clarkson.edu/books/general-knowledge-base/page/software-for-home-use",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
+   },
+   {
+    "name": "AutoCAD",
+    "category": "software",
+    "summary": "Computer-aided design (CAD) software for drawing and modeling.",
+    "who": "Clarkson students and teachers",
+    "how": "Install from AppsAnywhere, the web-based store for licensed software.",
+    "source": "https://bookstack.clarkson.edu/books/general-knowledge-base/page/software-for-home-use",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "engineering-architecture"
+    ]
+   },
+   {
+    "name": "ArcGIS",
+    "category": "software",
+    "summary": "Mapping and geographic information system (GIS) software.",
+    "who": "Clarkson students and teachers",
+    "how": "Install from AppsAnywhere, the web-based store for licensed software.",
+    "source": "https://bookstack.clarkson.edu/books/general-knowledge-base/page/software-for-home-use",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "Isight",
+    "category": "software",
+    "summary": "Engineering design and simulation workflow software.",
+    "who": "Clarkson students and teachers",
+    "how": "Install from AppsAnywhere, the web-based store for licensed software.",
+    "source": "https://bookstack.clarkson.edu/books/general-knowledge-base/page/software-for-home-use",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
+   },
+   {
+    "name": "MATLAB",
+    "category": "software",
+    "summary": "Numerical computing and programming software.",
+    "who": "Clarkson students and teachers",
+    "how": "Install from AppsAnywhere, the web-based store for licensed software.",
+    "source": "https://bookstack.clarkson.edu/books/general-knowledge-base/page/software-for-home-use",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "Origin",
+    "category": "software",
+    "summary": "Software for scientific data analysis and graphing.",
+    "who": "Clarkson students and teachers",
+    "how": "Install from AppsAnywhere, the web-based store for licensed software.",
+    "source": "https://bookstack.clarkson.edu/books/general-knowledge-base/page/software-for-home-use",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
+   },
+   {
+    "name": "SPSS Statistics",
+    "category": "software",
+    "summary": "Statistics software for data analysis.",
+    "who": "Clarkson students and teachers",
+    "how": "Install from AppsAnywhere, the web-based store for licensed software.",
+    "source": "https://bookstack.clarkson.edu/books/general-knowledge-base/page/software-for-home-use",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "Microsoft Project",
+    "category": "software",
+    "summary": "Project planning and scheduling software.",
+    "who": "Current Clarkson students and teachers",
+    "how": "To get started with Microsoft Azure, enter your clarkson.edu email address here.",
+    "limits": "Current students and teachers only. Windows-only, no Mac version.",
+    "source": "https://bookstack.clarkson.edu/books/general-knowledge-base/page/software-for-home-use",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Visio",
+    "category": "software",
+    "summary": "Diagram and flowchart drawing software.",
+    "who": "Current Clarkson students and teachers",
+    "how": "To get started with Microsoft Azure, enter your clarkson.edu email address here.",
+    "limits": "Current students and teachers only.",
+    "source": "https://bookstack.clarkson.edu/books/general-knowledge-base/page/software-for-home-use",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
    }
   ]
  },
@@ -29074,6 +29983,42 @@
     },
     "groups": [
      "getting-around"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Office desktop apps (Word, Excel, PowerPoint) installed on personal devices.",
+    "who": "Currently enrolled students",
+    "how": "Log into Microsoft 365 and click the Install Software link in the upper right corner.",
+    "limits": "Only enrolled students; up to 5 copies; access lasts two months after graduation.",
+    "source": "https://www.clinton.edu/IT/faq-students.php",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "OneDrive",
+    "category": "storage",
+    "summary": "Cloud file storage with 1 TB for students, usable from Office apps.",
+    "who": "Currently enrolled students",
+    "how": "Log into Microsoft 365 with your students.clinton.edu email address.",
+    "limits": "Only currently enrolled students; access lasts two months after graduation.",
+    "source": "https://www.clinton.edu/IT/faq-students.php",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
     ]
    }
   ]
@@ -29310,6 +30255,23 @@
     "groups": [
      "health"
     ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Full Microsoft Office desktop suite, activated with the student's Coker login.",
+    "who": "Coker students",
+    "how": "Go to office.com, sign in, then More apps > Install apps > Microsoft 365 apps.",
+    "source": "https://support.coker.edu/support/solutions/articles/1000039569-how-to-download-and-install-office365",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
    }
   ]
  },
@@ -29365,6 +30327,24 @@
     },
     "groups": [
      "health"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Full Office suite download, including Word, Excel, PowerPoint and OneNote.",
+    "who": "Every CCC student",
+    "how": "Download from the Microsoft Office link on the college support page.",
+    "limits": "Free only while you remain a CCC student; the online app has only Word, Excel, OneNote and PowerPoint.",
+    "source": "https://www.colbycc.edu/website-essentials/support/index.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
     ]
    }
   ]
@@ -29602,6 +30582,56 @@
      "help-with-classes",
      "job-hunting"
     ]
+   },
+   {
+    "name": "Google Workspace for Education",
+    "category": "cloud",
+    "summary": "Google Drive and collaboration apps for group projects, through the student college account.",
+    "who": "Students",
+    "source": "https://charleston.edu/it/empowering-students.php",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
+   },
+   {
+    "name": "AppsAnywhere",
+    "category": "software",
+    "summary": "Remote access to over 100 course apps and statistical software downloads.",
+    "who": "Students",
+    "source": "https://charleston.edu/it/empowering-students.php",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Coursera Career Academy",
+    "category": "cloud",
+    "summary": "Online courses and professional certificates from Google, IBM, Meta and other companies.",
+    "who": "Students",
+    "source": "https://charleston.edu/it/empowering-students.php",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "business",
+     "help-with-classes",
+     "job-hunting"
+    ]
    }
   ]
  },
@@ -29625,6 +30655,40 @@
     },
     "groups": [
      "health"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Outlook, Word, Excel, PowerPoint and Teams through the school account.",
+    "who": "Students and faculty with CEU email",
+    "how": "Use your CEU email and password to sign in to the Microsoft 365 portal.",
+    "source": "https://www.ceu.edu/campus/IT",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "OneDrive",
+    "category": "storage",
+    "summary": "Cloud file storage included with the CEU Microsoft 365 account.",
+    "who": "Students and faculty with CEU email",
+    "how": "Use your CEU email and password in the Microsoft 365 portal.",
+    "source": "https://www.ceu.edu/campus/IT",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
     ]
    }
   ]
@@ -29740,6 +30804,24 @@
     },
     "groups": [
      "health"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Word, Excel, PowerPoint and Outlook apps, available with your college account.",
+    "who": "College of Marin students",
+    "how": "Sign in to the MyCOM Portal with your College account and select Microsoft 365.",
+    "limits": "Available apps depend on your College account and assigned license.",
+    "source": "https://it.marin.edu/microsoft-365/students",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
     ]
    }
   ]
@@ -30902,6 +31984,57 @@
     "groups": [
      "health"
     ]
+   },
+   {
+    "name": "Adobe Creative Cloud",
+    "category": "software",
+    "summary": "Suite of Adobe creative apps for design, photo, video and audio work.",
+    "who": "Columbia College students",
+    "how": "Guide on the college IT Adobe page shows how students access it.",
+    "source": "https://students.colum.edu/information-technology/laptop-tiers/index.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "design-media"
+    ]
+   },
+   {
+    "name": "Autodesk",
+    "category": "software",
+    "summary": "Design and CAD software such as AutoCAD and Revit.",
+    "who": "Columbia College students",
+    "how": "Get the license through the Autodesk for Students site linked on the page.",
+    "source": "https://students.colum.edu/information-technology/laptop-tiers/index.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "engineering-architecture"
+    ]
+   },
+   {
+    "name": "OneDrive",
+    "category": "storage",
+    "summary": "Cloud file storage for backing up and sharing documents.",
+    "who": "Columbia College students",
+    "limits": "Storage available while enrolled as a student.",
+    "source": "https://students.colum.edu/information-technology/laptop-tiers/index.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
    }
   ]
  },
@@ -31263,6 +32396,40 @@
      "help-with-classes",
      "job-hunting"
     ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Word, Excel, PowerPoint, Outlook, OneNote and more, usable on a personal device or in a browser.",
+    "who": "Currently enrolled CCAC students",
+    "how": "Install on a personal device, mobile device, or use through the web browser.",
+    "source": "https://www.ccac.edu/student-support/information-technology-services.php",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "OneDrive",
+    "category": "storage",
+    "summary": "Cloud file storage that comes with the student Microsoft account.",
+    "who": "Currently enrolled CCAC students",
+    "how": "Access through Microsoft 365 apps with your CCAC account.",
+    "source": "https://www.ccac.edu/student-support/information-technology-services.php",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
    }
   ]
  },
@@ -31622,6 +32789,91 @@
     },
     "groups": [
      "food"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Office apps like Word, Excel and PowerPoint for school work.",
+    "who": "All Concordia students",
+    "source": "https://www.concordiacollege.edu/its",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "OneDrive",
+    "category": "storage",
+    "summary": "Online file storage in the cloud.",
+    "who": "Students",
+    "limits": "1TB of storage with Concordia email",
+    "source": "https://www.concordiacollege.edu/its",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Google Workspace",
+    "category": "cloud",
+    "summary": "Google Education account with email and Google Drive storage.",
+    "who": "Students",
+    "limits": "1TB of Google Drive storage",
+    "source": "https://www.concordiacollege.edu/its",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
+   },
+   {
+    "name": "Mathematica",
+    "category": "software",
+    "summary": "Math and technical computing software used in some classes.",
+    "who": "Students",
+    "limits": "Cannot be installed on Chromebooks",
+    "source": "https://www.concordiacollege.edu/its",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "JMP",
+    "category": "software",
+    "summary": "Statistical analysis software used in some classes.",
+    "who": "Students",
+    "limits": "Cannot be installed on Chromebooks",
+    "source": "https://www.concordiacollege.edu/its",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "science-maths-data",
+     "business"
     ]
    }
   ]
@@ -33049,6 +34301,23 @@
     "groups": [
      "food"
     ]
+   },
+   {
+    "name": "SPSS Statistics",
+    "category": "software",
+    "summary": "Statistics software that students can download from the college software hub.",
+    "who": "Students (Cypress Student Software)",
+    "how": "Click Download Software (Get SPSS v29) on My Software Hub",
+    "source": "https://www.cypresscollege.edu/my-software-hub/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "science-maths-data"
+    ]
    }
   ]
  },
@@ -33196,6 +34465,24 @@
     },
     "groups": [
      "help-with-classes"
+    ]
+   },
+   {
+    "name": "OneDrive",
+    "category": "storage",
+    "summary": "Cloud storage for your documents, included with Microsoft 365.",
+    "who": "DCB students",
+    "how": "Comes with Microsoft 365; download through your student email account.",
+    "limits": "1 TB; usable while enrolled; Microsoft 365 on up to 5 devices.",
+    "source": "https://www.dakotacollege.edu/student-life/computer-services/microsoft-office-365",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
     ]
    }
   ]
@@ -34159,6 +35446,42 @@
     },
     "groups": [
      "health"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Office apps and college email for students and alumni.",
+    "who": "All students and alumni",
+    "how": "Use your DCCC college account",
+    "limits": "Access ends 1 year after your last completed course; data is then processed for deletion",
+    "source": "https://www.dccc.edu/about-dccc/office-of-information-technology/college-account-lifecycle/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Google Workspace",
+    "category": "cloud",
+    "summary": "Google email, documents and cloud tools for students and alumni.",
+    "who": "All students and alumni",
+    "how": "Use your DCCC college account",
+    "limits": "Access ends 1 year after your last completed course; data is then processed for deletion",
+    "source": "https://www.dccc.edu/about-dccc/office-of-information-technology/college-account-lifecycle/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
     ]
    }
   ]
@@ -36500,6 +37823,40 @@
     "groups": [
      "laptops-equipment"
     ]
+   },
+   {
+    "name": "ChemDraw",
+    "category": "software",
+    "summary": "Software for drawing chemical structures and writing up lab experiments.",
+    "who": "Current students",
+    "how": "Download with your Etown username and password (instructions in the ITS Help Center).",
+    "source": "https://www.etown.edu/offices/its/Computer_Discounts.aspx",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Word, Excel, PowerPoint, OneNote and other Office apps.",
+    "who": "Current students, faculty and staff",
+    "limits": "Install on up to five devices, including personal computers and mobile devices.",
+    "source": "https://www.etown.edu/offices/its/Computer_Discounts.aspx",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
    }
   ]
  },
@@ -36732,6 +38089,24 @@
     },
     "groups": [
      "writing-languages-humanities"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Full Microsoft Office suite downloadable for your computer.",
+    "who": "Faculty, staff and students",
+    "how": "Log in at login.microsoftonline.com with your E&H email and password, then download the suite.",
+    "limits": "Usable as long as you are enrolled at Emory & Henry.",
+    "source": "https://www.emoryhenry.edu:443/information-technology/software/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
     ]
    }
   ]
@@ -39308,6 +40683,42 @@
     "groups": [
      "printing"
     ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Online Microsoft Office apps, including Outlook, through the college account.",
+    "who": "Students with a Whitecaps email account",
+    "how": "Log in to the Whitecaps Portal and open 'Whitecaps Email & Office 365' under Online Resources.",
+    "limits": "50GB of storage for email.",
+    "source": "https://www.gc.edu/about-gc/administration/information-technology/access-your-student-email.php",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "OneDrive",
+    "category": "storage",
+    "summary": "Online file storage that comes with the Whitecaps student account.",
+    "who": "Students with a Whitecaps email account",
+    "how": "Open from the Office 365 apps after logging in to the Whitecaps Portal.",
+    "limits": "100GB of storage.",
+    "source": "https://www.gc.edu/about-gc/administration/information-technology/access-your-student-email.php",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
    }
   ]
  },
@@ -40286,6 +41697,57 @@
     "groups": [
      "help-with-classes"
     ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Office apps such as Word and Excel, provided free through student technology fees.",
+    "who": "Students",
+    "how": "Find it under Download Software in MyDownloads in the MyGeorgiaSouthern portal.",
+    "source": "https://www.georgiasouthern.edu/offices/it-services/student-services/student-guide",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "EndNote",
+    "category": "software",
+    "summary": "Reference manager for organizing sources and building citations for papers.",
+    "who": "Students",
+    "how": "Download from MyDownloads in the MyGeorgiaSouthern portal.",
+    "source": "https://www.georgiasouthern.edu/offices/it-services/student-services/student-guide",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "writing-languages-humanities"
+    ]
+   },
+   {
+    "name": "Copilot",
+    "category": "ai",
+    "summary": "Microsoft AI assistant, included for users who sign in with their GS login.",
+    "who": "Faculty, staff and students with a GS login",
+    "how": "Use online with your GS login, listed under Access in MyDownloads.",
+    "source": "https://www.georgiasouthern.edu/offices/it-services/campus-wide-services/software-downloads",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "ai-tools"
+    ]
    }
   ]
  },
@@ -40517,6 +41979,22 @@
     },
     "groups": [
      "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Zoom",
+    "category": "cloud",
+    "summary": "Video meetings for classes, group study and meeting instructors.",
+    "who": "All Germanna students",
+    "source": "https://germanna.edu/academic-center-excellence/technology-resources-students",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
     ]
    }
   ]
@@ -41185,6 +42663,24 @@
     },
     "groups": [
      "health"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft Office apps such as Word, Excel and PowerPoint, installable on up to 5 devices.",
+    "who": "All current students, staff, and faculty",
+    "how": "Go to login.microsoftonline.com, sign in with your student email and Canvas password, then install Office.",
+    "limits": "Use it only while enrolled or employed at Great Falls College.",
+    "source": "https://www.gfcmsu.edu/home/campus-departments/tac/microsoft-office/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
     ]
    }
   ]
@@ -42048,6 +43544,24 @@
     "groups": [
      "health"
     ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Office apps such as Word, PowerPoint and Excel, free to download.",
+    "who": "All students",
+    "how": "Go to office.com, log in with Hanover credentials, then click Install apps",
+    "limits": "Works on Windows and macOS; phone apps need a separate download",
+    "source": "https://it.hanover.edu/office365.php",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
    }
   ]
  },
@@ -42818,6 +44332,39 @@
     },
     "groups": [
      "health"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft Office 365 apps that students can install on their own devices.",
+    "who": "Students",
+    "how": "Get it through the CNIT Service Desk (How to get Microsoft Office).",
+    "source": "https://www.heidelberg.edu/offices/computer-network-information-technology-cnit",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Google Workspace",
+    "category": "cloud",
+    "summary": "Google email, Docs, Sheets and related apps, the main campus system.",
+    "who": "Students",
+    "source": "https://www.heidelberg.edu/offices/computer-network-information-technology-cnit",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
     ]
    }
   ]
@@ -43786,6 +45333,24 @@
     "groups": [
      "health"
     ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Full Microsoft Office suite for home use, plus web apps.",
+    "who": "All HCCC students",
+    "how": "Install from the Office 365 section of the ITS Guides page.",
+    "limits": "Students may only use the web version; full version valid only while a current student",
+    "source": "https://www.hccc.edu/administration/its/office-365.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
    }
   ]
  },
@@ -44354,6 +45919,23 @@
     },
     "groups": [
      "help-with-classes"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft Office apps, downloaded with your ISU email account.",
+    "who": "Students, faculty and staff with ISU email",
+    "how": "Access and download with your ISU email; see the TigerTracks Microsoft Office article.",
+    "source": "https://tigertracks.isu.edu/TDClient/1950/Portal/KB/Category/22234/Microsoft-Office",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
     ]
    }
   ]
@@ -46039,6 +47621,24 @@
     "groups": [
      "getting-around"
     ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft Office apps (Word, Excel and others) installed on the student's own computer.",
+    "who": "Active JSU students",
+    "how": "Go to gem.jsu.edu, sign in, open App Launcher, click Install apps, choose Microsoft 365 apps.",
+    "limits": "Installation is not available for Chromebook users.",
+    "source": "https://www.jsu.edu/it/self-help/index.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
    }
   ]
  },
@@ -46682,6 +48282,23 @@
     },
     "groups": [
      "help-with-classes"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft Office suite of apps that you can install on your own computer.",
+    "who": "Faculty, staff and students with an active jeffersonstate.edu account",
+    "limits": "Only 2 licenses available for installation.",
+    "source": "https://www.jeffersonstate.edu/student-hub/technology-resources/canvas-and-student-technology-help/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
     ]
    }
   ]
@@ -48138,6 +49755,23 @@
     "groups": [
      "laptops-equipment"
     ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft Office 365 apps such as Word, Excel and PowerPoint, at no cost.",
+    "who": "UAA students, staff and faculty, including Kodiak College",
+    "how": "Use the UAA Microsoft Office 365 page for access and training.",
+    "source": "https://koc.alaska.edu/student-support/technology-support/software-resources.cshtml",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
    }
   ]
  },
@@ -48536,6 +50170,42 @@
     },
     "groups": [
      "help-with-classes"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Office apps such as Word, Excel, PowerPoint and OneNote, with web and desktop versions.",
+    "who": "Enrolled students",
+    "how": "Sign in at m365.cloud.microsoft with your LSSU email, then install the Office apps.",
+    "limits": "Microsoft 365 A3 plan for students.",
+    "source": "https://www.lssu.edu/it/students/office-365-for-lssu-students/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "OneDrive",
+    "category": "storage",
+    "summary": "Cloud file storage and sharing that comes with the free Microsoft 365 plan.",
+    "who": "Enrolled students",
+    "how": "Sign in at m365.cloud.microsoft with your LSSU email.",
+    "limits": "1 TB of storage.",
+    "source": "https://www.lssu.edu/it/students/office-365-for-lssu-students/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
     ]
    }
   ]
@@ -49082,6 +50752,23 @@
     "groups": [
      "laptops-equipment"
     ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Office apps and student email, reached through the student portal.",
+    "who": "Students",
+    "how": "Log in to the Peralta student portal",
+    "source": "https://laney.edu/tech-center/student-tech-support",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
    }
   ]
  },
@@ -49293,6 +50980,23 @@
     },
     "groups": [
      "laptops-equipment"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft Office desktop apps downloaded digitally from Office 365.",
+    "who": "LCCC students and employees",
+    "how": "Download from Microsoft Office 365; the download instructions are linked on the ITS page.",
+    "source": "https://www.lccc.wy.edu/services/technology/index.aspx",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
     ]
    }
   ]
@@ -49925,6 +51629,24 @@
     "groups": [
      "help-with-classes"
     ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft Office 365 apps such as Word, Excel and PowerPoint.",
+    "who": "Students and team members",
+    "how": "Use the Plug-ins and Extras download instructions on the college page",
+    "limits": "Check the license agreements that come with downloads.",
+    "source": "https://www.lc.edu/student-services/help-desk.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
    }
   ]
  },
@@ -50174,6 +51896,24 @@
     },
     "groups": [
      "health"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Full Office suite (Word, Excel, PowerPoint) installed on your own devices.",
+    "who": "Registered graduate and undergraduate students",
+    "how": "Go to portal.office.com, then Office 365 settings, then Software, and click Install.",
+    "limits": "Install on up to 5 devices; only while enrolled. The license cannot be shared.",
+    "source": "https://www.lincoln.edu/about/information-technology/lincoln-university-office-365-program.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
     ]
    }
   ]
@@ -50996,6 +52736,23 @@
     "groups": [
      "office-notes-storage"
     ]
+   },
+   {
+    "name": "Zoom",
+    "category": "cloud",
+    "summary": "Web conferencing for classes and meetings.",
+    "who": "LSU A&M faculty, staff, and students",
+    "how": "Access at zoom.lsu.edu.",
+    "source": "https://itservice.lsu.edu/TDClient/30/Portal/Requests/ServiceCatalog?CategoryID=18",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
    }
   ]
  },
@@ -51176,6 +52933,25 @@
     },
     "groups": [
      "writing-languages-humanities"
+    ]
+   },
+   {
+    "name": "Microsoft Copilot",
+    "category": "ai",
+    "summary": "Generative AI chat with data protection for school work.",
+    "who": "LMU faculty, students and staff",
+    "how": "Go to copilot.microsoft.com and sign in with your LMU email.",
+    "limits": "Works in Edge and Chrome on desktop; not on the Bing mobile app.",
+    "source": "https://its.lmu.edu/whatwedo/computingsoftware/microsoft/microsoftcopilot/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage",
+     "ai-tools"
     ]
    }
   ]
@@ -51534,6 +53310,24 @@
     "groups": [
      "design-media",
      "laptops-equipment"
+    ]
+   },
+   {
+    "name": "Zoom",
+    "category": "cloud",
+    "summary": "Video meetings, with cloud recording, transcription and translated captions.",
+    "who": "Students with a Macalester account",
+    "how": "Claim the Zoom Meeting license by signing in with SSO (Macalester login).",
+    "limits": "Covered by the college site license; SSO sign-in required.",
+    "source": "https://www.macalester.edu/its/student-technology-checklist/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
     ]
    }
   ]
@@ -52174,6 +53968,89 @@
      "business",
      "help-with-classes"
     ]
+   },
+   {
+    "name": "Adobe Creative Cloud",
+    "category": "software",
+    "summary": "Adobe creative apps for design, video and interactive content.",
+    "who": "Faculty, staff, and students",
+    "source": "https://www.marshall.edu/it/software",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "design-media"
+    ]
+   },
+   {
+    "name": "Adobe Express",
+    "category": "cloud",
+    "summary": "Easy online tool to make graphics, posts and other visual content.",
+    "who": "The Marshall community, including students",
+    "source": "https://www.marshall.edu/it/it/software/adobe/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "design-media"
+    ]
+   },
+   {
+    "name": "Microsoft Copilot Chat",
+    "category": "ai",
+    "summary": "AI chat assistant for collaboration, with enterprise-protected conversations.",
+    "who": "Faculty, staff, and students",
+    "source": "https://www.marshall.edu/it/software",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage",
+     "ai-tools"
+    ]
+   },
+   {
+    "name": "MATLAB",
+    "category": "software",
+    "summary": "Numerical computing and programming environment for math and engineering.",
+    "who": "Faculty, staff, and students",
+    "source": "https://www.marshall.edu/it/software",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "Qualtrics",
+    "category": "cloud",
+    "summary": "Online survey and data collection platform.",
+    "who": "Faculty, staff, and students",
+    "source": "https://www.marshall.edu/it/software",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "science-maths-data",
+     "business"
+    ]
    }
   ]
  },
@@ -52287,6 +54164,22 @@
     },
     "groups": [
      "getting-around"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Office suite (Word, Excel, PowerPoint, Outlook) for coursework.",
+    "who": "MU students",
+    "source": "https://marymount.edu/academics/college-of-business-innovation-leadership-and-technology/school-of-design-and-art/graduate-programs/interior-design-ma/technology/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
     ]
    }
   ]
@@ -52426,6 +54319,23 @@
     },
     "groups": [
      "writing-languages-humanities"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Word, Excel, PowerPoint, Outlook and Teams for school work.",
+    "who": "All current faculty, staff, and students",
+    "how": "Sign in with your full Marywood username (username@marywood.edu).",
+    "source": "https://www.marywood.edu/depts/IT/faq",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
     ]
    }
   ]
@@ -53897,6 +55807,60 @@
     "groups": [
      "ai-tools"
     ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft Office 365 apps such as Word, Excel and PowerPoint for personal computers.",
+    "who": "Currently enrolled students",
+    "how": "Download from the Software Distribution Center (Microsoft Office 365 ProPlus) or AppsAnywhere.",
+    "limits": "Access only in semesters when enrolled; lost when leaving the university.",
+    "source": "https://servicedesk.mtu.edu/TDClient/1801/Portal/KB/ArticleDet?ID=131964",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "OneDrive",
+    "category": "storage",
+    "summary": "Cloud storage and file sharing through the Michigan Tech Microsoft account.",
+    "who": "Active students",
+    "how": "Use the Michigan Tech Microsoft account.",
+    "limits": "Files kept 120 days after the student leaves before permanent deletion.",
+    "source": "https://servicedesk.mtu.edu/TDClient/1801/Portal/KB/ArticleDet?ID=131964",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Azure Dev Tools for Teaching",
+    "category": "cloud",
+    "summary": "Microsoft developer and server software under an annual subscription license.",
+    "who": "Students actively enrolled in STEM departments",
+    "how": "Software Distribution Center, select Microsoft Azure Dev Tools for Teaching Software.",
+    "limits": "Only during semesters when actively enrolled; no access over summer if not taking courses.",
+    "source": "https://servicedesk.mtu.edu/TDClient/1801/Portal/KB/ArticleDet?ID=131964",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "computing"
+    ]
    }
   ]
  },
@@ -53968,6 +55932,23 @@
     },
     "groups": [
      "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Google Workspace",
+    "category": "cloud",
+    "summary": "Gmail, Docs, Drive, Calendar and Meet for students.",
+    "who": "All students (account created automatically)",
+    "how": "Your username@midmich.edu; set a password before you can access the email.",
+    "source": "https://midmich.edu/services/tech/home",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
     ]
    }
   ]
@@ -55028,6 +57009,23 @@
     "groups": [
      "laptops-equipment"
     ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Office apps (Word, Excel, PowerPoint, Outlook) with OneDrive cloud storage.",
+    "who": "Students and employees",
+    "how": "Log in or download Microsoft 365 from the ITS website.",
+    "source": "https://www.mnsu.edu/its",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
    }
   ]
  },
@@ -55140,6 +57138,23 @@
     },
     "groups": [
      "getting-around"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Student Microsoft account with Outlook email, Word, Excel, PowerPoint, OneNote and Teams.",
+    "who": "Students",
+    "how": "Use the student Microsoft account link from the student pages; install apps from there.",
+    "source": "https://www.mnwest.edu/current-students/index.php",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
     ]
    }
   ]
@@ -55998,6 +58013,24 @@
     "groups": [
      "food"
     ]
+   },
+   {
+    "name": "OneDrive",
+    "category": "storage",
+    "summary": "Personal cloud file space that students can reach on and off campus.",
+    "who": "Students",
+    "how": "Sign in at OneDrive.com with your MVCC student email and password.",
+    "limits": "Files saved on the C drive are deleted at reboot; use S drive or OneDrive.",
+    "source": "https://www.mvcc.edu/information-technology/studenttechguide.php",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
    }
   ]
  },
@@ -56183,6 +58216,24 @@
     },
     "groups": [
      "health"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft Office apps such as Word, Excel and PowerPoint, downloadable from your college email.",
+    "who": "Enrolled students",
+    "how": "Download Microsoft Office while logged into your college email account.",
+    "limits": "Only enrolled students during session have access to the Microsoft Office download.",
+    "source": "https://www.monroeccc.edu/husky-portal-microsoft-365-how-to",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
     ]
    }
   ]
@@ -59019,6 +61070,24 @@
     "groups": [
      "getting-around"
     ]
+   },
+   {
+    "name": "Apporto",
+    "category": "cloud",
+    "summary": "Virtual computer lab that lets students use campus software online.",
+    "who": "Students",
+    "how": "Follow the how-to article on accessing Apporto from the IT page",
+    "limits": "Only the software that is available on campus",
+    "source": "https://www.normandale.edu/it",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
    }
   ]
  },
@@ -59898,6 +61967,24 @@
     "groups": [
      "food"
     ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Office apps (Word, Excel, PowerPoint) installed on your personal computer.",
+    "who": "NHCC students (also students at other Minnesota State colleges)",
+    "how": "Log in to NHCC email, then use the Office 365 download page to install the apps.",
+    "limits": "Up to five copies on personal devices; usable up to one year after you finish college.",
+    "source": "https://services.nhcc.edu/TDClient/2201/Portal/KB/Category/18595/Microsoft-Office-365",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
    }
   ]
  },
@@ -59969,6 +62056,24 @@
     },
     "groups": [
      "printing"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft Office desktop apps (Word, Excel, PowerPoint and more) installed on your own computer.",
+    "who": "NIC students and employees with an active NIC email account",
+    "how": "Log into MyNIC at my.nic.edu, type 'install' in the search bar, click Install Microsoft Office.",
+    "limits": "Valid only while you have an active NIC email account; up to 5 local installs.",
+    "source": "https://nic.teamdynamix.com/TDClient/1783/Portal/KB/ArticleDet?ID=17699",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
     ]
    }
   ]
@@ -60525,6 +62630,24 @@
     },
     "groups": [
      "health"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Word, Excel, PowerPoint and Outlook desktop apps, installed on your own PC.",
+    "who": "Students with a NEO account",
+    "how": "Sign in at m365.cloud.microsoft/apps with your NEO email, then click Install apps.",
+    "limits": "Office can be signed in on up to 5 computers at once. Go online at least every 30 days.",
+    "source": "https://neo.edu/current-students/helpdesk/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
     ]
    }
   ]
@@ -62240,6 +64363,23 @@
     "groups": [
      "printing"
     ]
+   },
+   {
+    "name": "Microsoft Copilot Chat",
+    "category": "ai",
+    "summary": "AI assistant for summarizing articles, drafting emails and exploring ideas.",
+    "who": "Northwestern students, faculty and staff",
+    "source": "https://www.northwestern.edu/it",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage",
+     "ai-tools"
+    ]
    }
   ]
  },
@@ -62305,6 +64445,24 @@
     "groups": [
      "writing-languages-humanities",
      "ai-tools"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Office apps installed on your own computers, tablets and phones.",
+    "who": "Norwich students with a Norwich account",
+    "how": "Sign in at office.com with your Norwich email and password, then install Office.",
+    "limits": "Install on up to 5 devices.",
+    "source": "https://online.norwich.edu/online/norwich-experience/technology-requirements",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
     ]
    }
   ]
@@ -62536,6 +64694,24 @@
     },
     "groups": [
      "help-with-classes"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Word, Excel, Teams and other Office apps, installed or used in a browser.",
+    "who": "Active students (Microsoft 365 A5 for Student Use license)",
+    "how": "Go to the Microsoft Office portal and sign in with your Oakland University email to install.",
+    "limits": "A5 license allows installing on up to 5 personal devices.",
+    "source": "https://support.oakland.edu/TDClient/33/Support-Center/KB/ArticleDet?ID=298",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
     ]
    }
   ]
@@ -64217,6 +66393,42 @@
     "groups": [
      "laptops-equipment"
     ]
+   },
+   {
+    "name": "SPSS Statistics",
+    "category": "software",
+    "summary": "Statistics software you open remotely through Park's virtual apps.",
+    "who": "Students with a Park username, for their course apps",
+    "how": "Connect to Virtual Applications via Citrix Workspace with your Park username.",
+    "limits": "Only apps for your major or coursework. Access depends on class attendance. Save work locally.",
+    "source": "https://www.park.edu/current-students/information-technology-services/virtual-desktops-apps/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "Sage 50",
+    "category": "software",
+    "summary": "Accounting software you open remotely through Park's virtual apps.",
+    "who": "Students with a Park username, for their course apps",
+    "how": "Connect to Virtual Applications via Citrix Workspace with your Park username.",
+    "limits": "Only apps for your major or coursework. Access depends on class attendance. Save work locally.",
+    "source": "https://www.park.edu/current-students/information-technology-services/virtual-desktops-apps/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
    }
   ]
  },
@@ -64845,6 +67057,24 @@
     "groups": [
      "getting-around"
     ]
+   },
+   {
+    "name": "OneDrive",
+    "category": "storage",
+    "summary": "Cloud storage for coursework files, accessible on and off campus.",
+    "who": "Students",
+    "how": "Provided with your student account; details are on the myPCT Portal ITS page.",
+    "limits": "1TB of OneDrive storage per student.",
+    "source": "https://www.pct.edu/student-life/information-technology-services/student-accounts-services",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
    }
   ]
  },
@@ -65011,6 +67241,22 @@
      "business",
      "help-with-classes",
      "job-hunting"
+    ]
+   },
+   {
+    "name": "Google Workspace",
+    "category": "cloud",
+    "summary": "Cloud apps such as Docs, Sheets, Slides and Forms for school work.",
+    "who": "All Penn State students",
+    "source": "http://it.psu.edu/students",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
     ]
    }
   ]
@@ -65434,6 +67680,23 @@
     },
     "groups": [
      "health"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Install Office apps like Word and Excel on your own device.",
+    "who": "Students and staff",
+    "how": "Log in to the Microsoft 365 portal with your Pierce network login, then Install Apps > Microsoft 365 apps.",
+    "source": "https://www.pierce.ctc.edu/student-life-support/learning-resources/stat/office.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
     ]
    }
   ]
@@ -66981,6 +69244,42 @@
     "groups": [
      "printing"
     ]
+   },
+   {
+    "name": "Google Gemini",
+    "category": "ai",
+    "summary": "Google AI assistant offered as a primary AI tool through Ramapo accounts.",
+    "who": "Students, faculty and staff",
+    "how": "Use your Ramapo account.",
+    "limits": "No paid accounts provided; course instructor rules still apply.",
+    "source": "https://www.ramapo.edu/its/ai-tools-rcnj/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "ai-tools"
+    ]
+   },
+   {
+    "name": "NotebookLM",
+    "category": "ai",
+    "summary": "Google AI tool for working with notes and sources, offered through Ramapo accounts.",
+    "who": "Students, faculty and staff",
+    "how": "Use your Ramapo account.",
+    "limits": "No paid accounts provided; course instructor rules still apply.",
+    "source": "https://www.ramapo.edu/its/ai-tools-rcnj/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "ai-tools"
+    ]
    }
   ]
  },
@@ -67795,6 +70094,24 @@
     "groups": [
      "office-notes-storage"
     ]
+   },
+   {
+    "name": "ChatGPT",
+    "category": "ai",
+    "summary": "AI chatbot for coursework, research and professional tasks.",
+    "who": "Lally School students",
+    "how": "Create a ChatGPT account with your RPI email, then sign in with RPI credentials to authenticate.",
+    "limits": "Use under RPI's approved use agreement and course academic integrity rules.",
+    "source": "https://lally.rpi.edu/student-life",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "ai-tools"
+    ]
    }
   ]
  },
@@ -68525,6 +70842,23 @@
     "groups": [
      "laptops-equipment"
     ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Free Office apps (Word, Excel, PowerPoint and more) for installing.",
+    "who": "All students, faculty and staff",
+    "how": "Log in to the OKTA portal to access Office 365 apps; download instructions on the IT page.",
+    "source": "https://myrvcc.rivervalley.edu/student-services/it-helpdesk/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
    }
   ]
  },
@@ -68596,6 +70930,22 @@
     },
     "groups": [
      "health"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Word, Excel, PowerPoint and other Microsoft 365 tools, downloaded at no cost.",
+    "who": "Riverland students",
+    "source": "https://www.riverland.edu/departments/technology-and-learning-resources/computer-recommendations/index.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
     ]
    }
   ]
@@ -69169,6 +71519,23 @@
     },
     "groups": [
      "job-hunting"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Student email plus the cloud Microsoft suite and digital Office 365 downloads.",
+    "who": "Students",
+    "how": "Access through Microsoft 365 with your university account; digital downloads for Office 365 are available.",
+    "source": "https://www.rockford.edu/community/campus/it-information-technology/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
     ]
    }
   ]
@@ -70115,6 +72482,23 @@
     "groups": [
      "food"
     ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft Office apps such as Word, PowerPoint and Excel, installed on your own computer.",
+    "who": "Students",
+    "how": "Sign in at portal.office365.com with SHU email, click Install Office, then run the installer.",
+    "source": "https://www.sacredheart.edu/offices--departments-directory/information-technology/technical-support/diy-it-support/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
    }
   ]
  },
@@ -70283,6 +72667,115 @@
     "groups": [
      "getting-around"
     ]
+   },
+   {
+    "name": "Azure Dev Tools for Education",
+    "category": "cloud",
+    "summary": "Microsoft Azure cloud services, development tools and student resources.",
+    "who": "Students currently enrolled in STEM courses",
+    "how": "Sign in at portal.azure.com with your StarID@minnstate.edu account, then select Explore All in the Software section.",
+    "limits": "Only for students currently enrolled in STEM courses.",
+    "source": "https://www.stcloudstate.edu/its/services/software/default.aspx",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "computing"
+    ]
+   },
+   {
+    "name": "AppsAnywhere",
+    "category": "cloud",
+    "summary": "Remote Windows desktop in a web browser with many school-provided software titles.",
+    "who": "Students, faculty and staff",
+    "how": "Open the AppsAnywhere link on the ITS software page and log in.",
+    "limits": "Needs a stable internet connection.",
+    "source": "https://www.stcloudstate.edu/its/services/software/default.aspx",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "JMP Pro",
+    "category": "software",
+    "summary": "Statistics software for personal computers, from the school's academic downloads.",
+    "who": "Current students and employees",
+    "how": "Download from the myHuskyNet portal under Personal Software Downloads.",
+    "limits": "Personal computers only; access limited to current students and employees.",
+    "source": "https://www.stcloudstate.edu/its/services/software/default.aspx",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "science-maths-data",
+     "business"
+    ]
+   },
+   {
+    "name": "Maple",
+    "category": "software",
+    "summary": "Math software for personal computers, from the school's academic downloads.",
+    "who": "Current students and employees",
+    "how": "Download from the myHuskyNet portal under Personal Software Downloads.",
+    "limits": "Personal computers only; access limited to current students and employees.",
+    "source": "https://www.stcloudstate.edu/its/services/software/default.aspx",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "SAS",
+    "category": "software",
+    "summary": "Statistical analysis software for personal computers, from the school's academic downloads.",
+    "who": "Current students and employees",
+    "how": "Download from the myHuskyNet portal under Personal Software Downloads.",
+    "limits": "Personal computers only; access limited to current students and employees.",
+    "source": "https://www.stcloudstate.edu/its/services/software/default.aspx",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "SPSS Statistics",
+    "category": "software",
+    "summary": "Statistics software for personal computers, from the school's academic downloads.",
+    "who": "Current students and employees",
+    "how": "Download from the myHuskyNet portal under Personal Software Downloads.",
+    "limits": "Personal computers only; access limited to current students and employees.",
+    "source": "https://www.stcloudstate.edu/its/services/software/default.aspx",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "science-maths-data"
+    ]
    }
   ]
  },
@@ -70322,6 +72815,41 @@
     },
     "groups": [
      "getting-around"
+    ]
+   },
+   {
+    "name": "Zoom",
+    "category": "cloud",
+    "summary": "Video meetings and classes, with cloud recording of meetings.",
+    "who": "St. Edward's students, faculty and staff",
+    "how": "Provided by the university; request training via Instructional Technology.",
+    "source": "https://support.stedwards.edu/TDClient/96/Portal/KB/ArticleDet?ID=1101",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
+   },
+   {
+    "name": "SPSS Statistics",
+    "category": "software",
+    "summary": "Statistical analysis software for working with data.",
+    "who": "Students",
+    "how": "Listed in the Technology Discounts article on the St. Edward's IT support site.",
+    "limits": "Offered for students only.",
+    "source": "https://support.stedwards.edu/TDClient/96/Portal/KB/ArticleDet?ID=1125",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "science-maths-data"
     ]
    }
   ]
@@ -71140,6 +73668,24 @@
     "groups": [
      "health"
     ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Office 365 apps and a student email account.",
+    "who": "Students",
+    "how": "Follow the college guide to set up student email and Microsoft 365",
+    "limits": "Available starting Fall 2022",
+    "source": "https://www.sdmesa.edu/about-mesa/admin-services/college-technology-services/index.shtml",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
    }
   ]
  },
@@ -71179,6 +73725,24 @@
     },
     "groups": [
      "laptops-equipment"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "cloud",
+    "summary": "Office 365 web apps through the district login.",
+    "who": "All faculty, staff and students",
+    "how": "Log in with your SDCCD login credentials",
+    "limits": "Web apps for students; installable app is for contract faculty and staff.",
+    "source": "https://sdmiramar.edu/services/tech-services/software",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
     ]
    }
   ]
@@ -71220,6 +73784,24 @@
     },
     "groups": [
      "legal-tax-money"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft desktop apps and cloud services such as OneDrive.",
+    "who": "Faculty, staff and students",
+    "how": "Log in at m365.cloud.microsoft/apps with your SDSUid, then choose Install apps",
+    "limits": "Desktop apps on up to 5 personal devices",
+    "source": "https://it.sdsu.edu/apps-software/microsoft-365",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
     ]
    }
   ]
@@ -71764,6 +74346,22 @@
     },
     "groups": [
      "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Adobe Creative Cloud",
+    "category": "software",
+    "summary": "Adobe creative apps for design, photo and video work.",
+    "who": "Students (listed under Software for Students)",
+    "source": "https://it.santarosa.edu/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "design-media"
     ]
    }
   ]
@@ -72762,6 +75360,23 @@
     "groups": [
      "help-with-classes"
     ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft 365 desktop apps such as Word, Excel and PowerPoint.",
+    "who": "Students, faculty and staff",
+    "how": "Log in to Office 365, click Install and more, then Install Microsoft 365 Apps",
+    "source": "https://www.shawnee.edu/about-us/administrative-offices/information-technology-services/email-access/index.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
    }
   ]
  },
@@ -73187,6 +75802,24 @@
     "groups": [
      "health"
     ]
+   },
+   {
+    "name": "OneDrive",
+    "category": "storage",
+    "summary": "Cloud file storage with 1 TB for students through Microsoft Office 365.",
+    "who": "Sierra College students",
+    "how": "Log in with your Sierra College Microsoft account",
+    "limits": "Storage is tied to your student login with MFA",
+    "source": "https://www.sierracollege.edu/academics/academic-support/student-tech-support/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
    }
   ]
  },
@@ -73210,6 +75843,24 @@
     },
     "groups": [
      "health"
+    ]
+   },
+   {
+    "name": "LinkedIn Learning",
+    "category": "cloud",
+    "summary": "Self-paced online courses on software, design and programming.",
+    "who": "Current students, faculty and staff",
+    "source": "https://internal.simmons.edu/students/technology/service-catalogue",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "business",
+     "help-with-classes",
+     "job-hunting"
     ]
    }
   ]
@@ -74866,6 +77517,23 @@
     "groups": [
      "writing-languages-humanities"
     ]
+   },
+   {
+    "name": "Azure Dev Tools for Teaching",
+    "category": "software",
+    "summary": "Microsoft developer and course software installed on personal devices, at no cost.",
+    "who": "Students, faculty and staff",
+    "limits": "Meant for instructional use on personal devices.",
+    "source": "https://inside.southernct.edu/helpdesk/technical-support/software-support",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "computing"
+    ]
    }
   ]
  },
@@ -75191,6 +77859,42 @@
     },
     "groups": [
      "food"
+    ]
+   },
+   {
+    "name": "SAS",
+    "category": "software",
+    "summary": "Statistics software used in courses, run in a Windows lab or installed on your own PC.",
+    "who": "Students",
+    "how": "Use it in the Apporto Windows environment, or install it yourself from the IT software share or with IT help.",
+    "limits": "SAS will not run on a Mac natively. Due to license restrictions, Apporto allows only a few users at once.",
+    "source": "https://www.smu.edu/OIT/Services/StudentSoftwareInstalls",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "Apporto",
+    "category": "cloud",
+    "summary": "Windows desktop in the browser with SAS and Office apps, no install needed.",
+    "who": "Students",
+    "how": "Go to smu.edu/apporto to use the Windows environment without installing.",
+    "limits": "Only a limited number of users can use it at once due to license restrictions.",
+    "source": "https://www.smu.edu/OIT/Services/StudentSoftwareInstalls",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
     ]
    }
   ]
@@ -75695,6 +78399,24 @@
     },
     "groups": [
      "health"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Latest Microsoft Office suite, used online or downloaded to personal devices.",
+    "who": "Students and faculty",
+    "how": "Use the Office 365 portal link on the IT services software page.",
+    "limits": "Install only on personally owned devices, not work computers.",
+    "source": "https://www.southwest.tn.edu/information-technology-services/computer-software-offerings/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
     ]
    }
   ]
@@ -77209,6 +79931,23 @@
     "groups": [
      "health"
     ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Full Microsoft 365 suite of Office apps, web apps and mobile apps.",
+    "who": "All students",
+    "limits": "Office for home use on up to 5 personal devices.",
+    "source": "https://suny.oneonta.edu/its",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
    }
   ]
  },
@@ -77288,6 +80027,23 @@
     },
     "groups": [
      "food"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "cloud",
+    "summary": "Microsoft Office 365 apps for students, plus website hosting.",
+    "who": "Students",
+    "how": "Log in with your NetID and password",
+    "source": "https://www.plattsburgh.edu/academics/resources/technology/new-student-guide.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
     ]
    }
   ]
@@ -78342,6 +81098,39 @@
     },
     "groups": [
      "health"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft's office suite and cloud apps, provided to all students.",
+    "who": "All students",
+    "how": "Contact the IT Help Desk at 973-300-2333 for help accessing Microsoft 365.",
+    "source": "https://sussex.edu/current-students/canvas-online-learning/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Google Workspace",
+    "category": "cloud",
+    "summary": "Google's suite of apps (Docs, Sheets and more), available for free.",
+    "who": "Students",
+    "source": "https://sussex.edu/current-students/canvas-online-learning/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
     ]
    }
   ]
@@ -80182,6 +82971,41 @@
     },
     "groups": [
      "health"
+    ]
+   },
+   {
+    "name": "Google Workspace",
+    "category": "cloud",
+    "summary": "Google Docs, Drive and Gmail for coursework and file storage.",
+    "who": "All students",
+    "how": "Use your College account.",
+    "source": "https://www.css.edu/it",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft Office apps accessed online through Office365.",
+    "who": "Current students",
+    "how": "Log in via Office365 with your College account.",
+    "limits": "OneDrive storage is heavily capped and not supported by campus IT.",
+    "source": "https://www.css.edu/it",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
     ]
    }
   ]
@@ -82432,6 +85256,23 @@
     "groups": [
      "help-with-classes"
     ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Office 365 and Microsoft Office apps licensed to Trine students.",
+    "who": "Current Trine students and staff",
+    "how": "Sign in at office.com with Trine credentials, open Apps, then Install apps.",
+    "source": "https://services.trine.edu/support/solutions/articles/11000017142-how-do-i-install-microsoft-office-on-my-windows-or-mac-os-device-",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
    }
   ]
  },
@@ -84181,6 +87022,44 @@
     "groups": [
      "laptops-equipment"
     ]
+   },
+   {
+    "name": "MATLAB",
+    "category": "software",
+    "summary": "Programming and maths software for numerical computing and plotting.",
+    "who": "UCSB students, faculty and staff",
+    "how": "Open the UCSB MathWorks download page and create a MathWorks account with your UCSB email.",
+    "limits": "Only UCSB employees and students may download MATLAB to personal computers.",
+    "source": "https://www.software.ucsb.edu/software-catalog/matlab",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "JMP",
+    "category": "software",
+    "summary": "Statistics and data visualization tool with full JMP Pro features.",
+    "who": "UCSB students, faculty and academic researchers",
+    "how": "Verify eligibility through your institution, then download from My JMP.",
+    "limits": "Free 12-month licence renewed yearly; academic use only; Windows and macOS. Must be affiliated with UCSB.",
+    "source": "https://www.software.ucsb.edu/software-catalog/jmp",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "science-maths-data",
+     "business"
+    ]
    }
   ]
  },
@@ -85117,6 +87996,57 @@
      "business",
      "help-with-classes",
      "job-hunting"
+    ]
+   },
+   {
+    "name": "Adobe Creative Cloud",
+    "category": "software",
+    "summary": "Suite of Adobe creative apps such as Photoshop, Premiere Pro, Illustrator and Acrobat Pro.",
+    "who": "Students (access included with the DU Adobe licence)",
+    "how": "Submit the Adobe Access Request Form; the account is provisioned automatically after approval.",
+    "limits": "Install on up to two computers; 100 GB of Adobe cloud storage.",
+    "source": "https://www.du.edu/it/services/software/adobe-creative-cloud",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "design-media"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Office apps (Word, Excel, PowerPoint) plus OneDrive and Teams for school work.",
+    "who": "Students",
+    "how": "Download Microsoft Office using DU IT's Install Microsoft Office instructions.",
+    "source": "https://www.du.edu/it/support/students/new-students-before-arriving",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "CrowdStrike Antivirus",
+    "category": "software",
+    "summary": "Antivirus protection for your personal laptop.",
+    "who": "All students",
+    "source": "https://www.du.edu/it/support/students/new-students-before-arriving",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
     ]
    }
   ]
@@ -86538,6 +89468,23 @@
     "groups": [
      "office-notes-storage"
     ]
+   },
+   {
+    "name": "G Suite for Education",
+    "category": "cloud",
+    "summary": "Student Google services: Drive (unlimited storage), Calendar, Sites and more.",
+    "who": "Students",
+    "limits": "IT cannot recover lost or accidentally deleted files from Google Drive.",
+    "source": "https://www.lynchburg.edu/about/information-technology-and-resources/student-services/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
    }
   ]
  },
@@ -87030,6 +89977,92 @@
     "groups": [
      "fun-culture"
     ]
+   },
+   {
+    "name": "Copilot Chat",
+    "category": "ai",
+    "summary": "Microsoft 365 AI assistant for questions, summaries and drafting text.",
+    "who": "Active faculty, staff and students",
+    "how": "See the Generative Artificial Intelligence page on the UML IT site.",
+    "source": "https://www.uml.edu/it",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "ai-tools"
+    ]
+   },
+   {
+    "name": "LabVIEW",
+    "category": "software",
+    "summary": "Engineering system design and test software.",
+    "who": "Active faculty, staff, and enrolled students",
+    "how": "Find it on the UML IT Software page.",
+    "source": "https://www.uml.edu/it/software/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "Multisim",
+    "category": "software",
+    "summary": "Circuit simulation software for electronics.",
+    "who": "Active faculty, staff, and enrolled students",
+    "how": "Find it on the UML IT Software page.",
+    "source": "https://www.uml.edu/it/software/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
+   },
+   {
+    "name": "Mathematica",
+    "category": "software",
+    "summary": "Technical computing and mathematics software.",
+    "who": "Active faculty, staff, and enrolled students",
+    "how": "Find it on the UML IT Software page.",
+    "source": "https://www.uml.edu/it/software/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "SOLIDWORKS",
+    "category": "software",
+    "summary": "3D CAD design software for engineering.",
+    "who": "Active faculty, staff, and enrolled students",
+    "how": "Find it on the UML IT Software page.",
+    "source": "https://www.uml.edu/it/software/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "engineering-architecture"
+    ]
    }
   ]
  },
@@ -87426,6 +90459,40 @@
     "groups": [
      "health"
     ]
+   },
+   {
+    "name": "SPSS Statistics",
+    "category": "software",
+    "summary": "Statistics software for data analysis.",
+    "who": "UM and UM Western students",
+    "limits": "Access covers computer labs and personal devices.",
+    "source": "https://umt.teamdynamix.com/TDClient/2032/Portal/Requests/ServiceCatalog?CategoryID=8394",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "Maple",
+    "category": "software",
+    "summary": "Symbolic and numeric math software and programming environment.",
+    "who": "Faculty and students (limited licences)",
+    "limits": "Limited number of network licenses.",
+    "source": "https://umt.teamdynamix.com/TDClient/2032/Portal/Requests/ServiceCatalog?CategoryID=8394",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "science-maths-data"
+    ]
    }
   ]
  },
@@ -87796,6 +90863,22 @@
      "help-with-classes",
      "job-hunting"
     ]
+   },
+   {
+    "name": "Togetherall",
+    "category": "health",
+    "summary": "Free 24/7 anonymous online peer support community with self-help tools and courses.",
+    "who": "Students",
+    "source": "https://www.unlv.edu/students",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
    }
   ]
  },
@@ -88163,6 +91246,25 @@
     },
     "groups": [
      "office-notes-storage"
+    ]
+   },
+   {
+    "name": "MATLAB",
+    "category": "software",
+    "summary": "Math and programming software, installable on campus or personal computers.",
+    "who": "All UNCA students",
+    "how": "Install from Software Center or Self Service on campus, or from Mathworks.com with UNCA sign-in.",
+    "limits": "Works offline for several weeks before needing a new sign-in; sign out on shared computers.",
+    "source": "https://kb.unca.edu/kb/matlab-campus-license",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data"
     ]
    }
   ]
@@ -89148,6 +92250,23 @@
     "groups": [
      "office-notes-storage"
     ]
+   },
+   {
+    "name": "Pitt Virtual Computing Lab",
+    "category": "cloud",
+    "summary": "Online virtual lab with over 150 software applications, reachable from anywhere.",
+    "who": "Pitt-Bradford students",
+    "how": "Log into my.pitt.edu and select 'Software Downloads' from the Resources menu.",
+    "source": "https://www.upb.pitt.edu/techfaq",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
    }
   ]
  },
@@ -89489,6 +92608,23 @@
     },
     "groups": [
      "help-with-classes"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Office suite of documents, productivity and collaboration tools.",
+    "who": "Students (members of the St. Thomas community)",
+    "how": "See the Microsoft Office link on the New Student Technology Guide page.",
+    "source": "https://www.stthomas.edu/technology-resources/new-student-technology-guide/index.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
     ]
    }
   ]
@@ -90186,6 +93322,42 @@
     },
     "groups": [
      "food"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Word, Excel, PowerPoint, Outlook and other Microsoft apps for personal devices.",
+    "who": "Students and employees",
+    "how": "Download from the Microsoft 365 page; install steps are in the USI help article",
+    "limits": "Use on up to five devices; valid only while you are a student at USI.",
+    "source": "https://www.usi.edu/it/microsoft-365email",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "OneDrive",
+    "category": "storage",
+    "summary": "Online file storage and sharing, included in the Microsoft 365 suite.",
+    "who": "Students and employees",
+    "how": "Included with the Microsoft 365 install",
+    "limits": "Valid only while you are a student at USI.",
+    "source": "https://services.usi.edu/TDClient/315/Portal/KB/ArticleDet?ID=9762",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
     ]
    }
   ]
@@ -91107,6 +94279,24 @@
     "groups": [
      "health"
     ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Office suite (Word, Excel, PowerPoint) for personal computers and phones.",
+    "who": "Full-time enrolled students",
+    "how": "Sign in at the Microsoft Office Portal with your UWG email. No product key needed.",
+    "limits": "Up to 5 personal Windows or Mac computers and 5 mobile devices",
+    "source": "https://www.westga.edu/its/microsoft-office-365.php",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
    }
   ]
  },
@@ -91823,6 +95013,40 @@
      "business",
      "help-with-classes",
      "job-hunting"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Free Office 365 apps such as Word, Excel and PowerPoint for your personal device.",
+    "who": "UWSP students",
+    "how": "Install from the UWSP IT support page after completing the account set-up steps.",
+    "source": "https://www.uwsp.edu/information-technology/information-technology-home/it-support-and-services-for-uwsp-students/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "OneDrive",
+    "category": "storage",
+    "summary": "Microsoft cloud storage app, free to install on your personal device.",
+    "who": "UWSP students",
+    "how": "Install from the UWSP IT support page after completing the account set-up steps.",
+    "source": "https://www.uwsp.edu/information-technology/information-technology-home/it-support-and-services-for-uwsp-students/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
     ]
    }
   ]
@@ -94190,6 +97414,24 @@
     "groups": [
      "help-with-classes"
     ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft Office suite (Word, Excel, PowerPoint and more) for installation on your computer.",
+    "who": "Walsh College students",
+    "how": "Log into the apply portal, open Student E-Mail, click Install Now on the Office notification.",
+    "limits": "Only while you keep student status. Up to 5 computers (PC or Mac); also Office Online.",
+    "source": "https://walshcollege.edu/oit/software/microsoft-office-for-free/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
    }
   ]
  },
@@ -96536,6 +99778,22 @@
     "groups": [
      "laptops-equipment"
     ]
+   },
+   {
+    "name": "Symantec Endpoint Protection",
+    "category": "software",
+    "summary": "Antivirus and endpoint protection software for your computer.",
+    "who": "Students, faculty and staff",
+    "source": "https://www.whittier.edu/it/userguides",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
    }
   ]
  },
@@ -96727,6 +99985,74 @@
     },
     "groups": [
      "health"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Office apps (Word, Excel, PowerPoint, etc.) for students.",
+    "who": "Widener students",
+    "source": "https://widener.teamdynamix.com/TDClient/59/Portal/KB/Category/4199/Software-Licenses",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "SPSS Statistics",
+    "category": "software",
+    "summary": "Statistics software for data analysis, run through the VLAB virtual lab.",
+    "who": "Widener students",
+    "how": "Use the VLAB virtual lab (runs via Apporto).",
+    "source": "https://widener.teamdynamix.com/TDClient/59/Portal/KB/Category/4199/Software-Licenses",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "MATLAB",
+    "category": "software",
+    "summary": "Numerical computing and programming software, run through the VLAB virtual lab.",
+    "who": "Widener students",
+    "how": "Use the VLAB virtual lab (runs via Apporto).",
+    "source": "https://widener.teamdynamix.com/TDClient/59/Portal/KB/Category/4199/Software-Licenses",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "NVivo",
+    "category": "software",
+    "summary": "Software for analyzing qualitative research data.",
+    "who": "Widener students",
+    "source": "https://widener.teamdynamix.com/TDClient/59/Portal/KB/Category/4199/Software-Licenses",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "science-maths-data",
+     "writing-languages-humanities"
     ]
    }
   ]
@@ -97220,6 +100546,22 @@
      "help-with-classes",
      "job-hunting"
     ]
+   },
+   {
+    "name": "Azure Dev Tools for Teaching",
+    "category": "software",
+    "summary": "Microsoft developer and course software available through the school's Microsoft partnership.",
+    "who": "Winona State students and staff",
+    "source": "https://www.winona.edu/student-life/support/tech-support/campus-software/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "computing"
+    ]
    }
   ]
  },
@@ -97481,6 +100823,42 @@
     },
     "groups": [
      "help-with-classes"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft Office apps (Word, Excel, PowerPoint, etc.) online or installed on personal devices.",
+    "who": "Current students, faculty and staff",
+    "how": "Log in at portal.office.com with campus email and password; then Apps > Install Office.",
+    "limits": "Install on up to 5 personal devices. Access ends when Wittenberg accounts end; back up OneDrive files before leaving.",
+    "source": "https://www.wittenberg.edu/administration/informationtechnology/office-365",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "OneDrive",
+    "category": "storage",
+    "summary": "Online file storage for saving and sharing documents.",
+    "who": "Current students, faculty and staff",
+    "how": "Access through the Office 365 portal with campus email and password.",
+    "limits": "Files need internet to open. Access ends when Wittenberg accounts end.",
+    "source": "https://www.wittenberg.edu/administration/informationtechnology/office-365",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
     ]
    }
   ]

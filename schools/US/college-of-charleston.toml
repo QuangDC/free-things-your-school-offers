@@ -38,3 +38,30 @@ how = "Open LinkedIn Learning through MyPortal (myportal.charleston.edu)."
 source = "https://charleston.edu/career-center/students.php"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Google Workspace for Education"
+category = "cloud"
+summary = "Google Drive and collaboration apps for group projects, through the student college account."
+who = "Students"
+source = "https://charleston.edu/it/empowering-students.php"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "AppsAnywhere"
+category = "software"
+summary = "Remote access to over 100 course apps and statistical software downloads."
+who = "Students"
+source = "https://charleston.edu/it/empowering-students.php"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Coursera Career Academy"
+category = "cloud"
+summary = "Online courses and professional certificates from Google, IBM, Meta and other companies."
+who = "Students"
+source = "https://charleston.edu/it/empowering-students.php"
+checked = 2026-12-31
+found_by = "script"

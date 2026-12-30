@@ -41,3 +41,14 @@ how = "Contact the Mental Health Counseling and Wellness Center."
 limits = "About 6 to 12 sessions."
 source = "https://www.hccc.edu/student-success/personal-support/mental-health-counseling-wellness-center/services.html"
 checked = 2026-12-30
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Full Microsoft Office suite for home use, plus web apps."
+who = "All HCCC students"
+how = "Install from the Office 365 section of the ITS Guides page."
+limits = "Students may only use the web version; full version valid only while a current student"
+source = "https://www.hccc.edu/administration/its/office-365.html"
+checked = 2026-12-31
+found_by = "script"

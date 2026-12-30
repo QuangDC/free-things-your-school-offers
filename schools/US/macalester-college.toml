@@ -28,3 +28,14 @@ who = "Students."
 source = "https://www.macalester.edu/library/about/spaces/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Zoom"
+category = "cloud"
+summary = "Video meetings, with cloud recording, transcription and translated captions."
+who = "Students with a Macalester account"
+how = "Claim the Zoom Meeting license by signing in with SSO (Macalester login)."
+limits = "Covered by the college site license; SSO sign-in required."
+source = "https://www.macalester.edu/its/student-technology-checklist/"
+checked = 2026-12-31
+found_by = "script"

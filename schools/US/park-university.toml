@@ -28,3 +28,25 @@ who = "Students."
 source = "https://library.park.edu/resources/equipmentcheckout"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "SPSS Statistics"
+category = "software"
+summary = "Statistics software you open remotely through Park's virtual apps."
+who = "Students with a Park username, for their course apps"
+how = "Connect to Virtual Applications via Citrix Workspace with your Park username."
+limits = "Only apps for your major or coursework. Access depends on class attendance. Save work locally."
+source = "https://www.park.edu/current-students/information-technology-services/virtual-desktops-apps/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Sage 50"
+category = "software"
+summary = "Accounting software you open remotely through Park's virtual apps."
+who = "Students with a Park username, for their course apps"
+how = "Connect to Virtual Applications via Citrix Workspace with your Park username."
+limits = "Only apps for your major or coursework. Access depends on class attendance. Save work locally."
+source = "https://www.park.edu/current-students/information-technology-services/virtual-desktops-apps/"
+checked = 2026-12-31
+found_by = "script"

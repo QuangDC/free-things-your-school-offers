@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Canada
 
-**177 offers · 61 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**184 offers · 61 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
@@ -11,7 +11,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[Bishop's University](CA/bishop-s-university.md)** · 2 offers
 - **[Bow Valley College](CA/bow-valley-college.md)** · 1 offer
 - **[British Columbia Institute of Technology](CA/british-columbia-institute-of-technology.md)** · 4 offers, 2 software and subscriptions
-- **[Camosun College](CA/camosun-college.md)** · 3 offers
+- **[Camosun College](CA/camosun-college.md)** · 4 offers, 1 software and subscriptions
 - **[Canadian Mennonite University](CA/canadian-mennonite-university.md)** · 2 offers
 - **[Centennial College](CA/centennial-college.md)** · 1 offer
 - **[College of New Caledonia](CA/college-of-new-caledonia.md)** · 4 offers, 1 software and subscriptions
@@ -22,7 +22,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[Dalhousie University](CA/dalhousie-university.md)** · 2 offers
 - **[Fanshawe College](CA/fanshawe-college.md)** · 2 offers
 - **[First Nations University of Canada](CA/first-nations-university-of-canada.md)** · 1 offer
-- **[Georgian College](CA/georgian-college.md)** · 2 offers
+- **[Georgian College](CA/georgian-college.md)** · 4 offers, 2 software and subscriptions
 - **[Kwantlen Polytechnic University](CA/kwantlen-polytechnic-university.md)** · 5 offers, 2 software and subscriptions
 - **[Lambton College](CA/lambton-college.md)** · 3 offers
 - **[Langara College](CA/langara-college.md)** · 2 offers
@@ -32,7 +32,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[McGill University](CA/mcgill-university.md)** · 7 offers, 2 software and subscriptions
 - **[McMaster University](CA/mcmaster-university.md)** · 1 offer, 1 software and subscriptions
 - **[Mohawk College](CA/mohawk-college.md)** · 2 offers, 1 software and subscriptions
-- **[Mount Allison University](CA/mount-allison-university.md)** · 5 offers, 1 software and subscriptions
+- **[Mount Allison University](CA/mount-allison-university.md)** · 6 offers, 2 software and subscriptions
 - **[Mount Royal University](CA/mount-royal-university.md)** · 3 offers, 2 software and subscriptions
 - **[Mount Saint Vincent University](CA/mount-saint-vincent-university.md)** · 2 offers, 1 software and subscriptions
 - **[North Island College](CA/north-island-college.md)** · 1 offer
@@ -42,7 +42,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[Ontario Tech University](CA/ontario-tech-university.md)** · 1 offer
 - **[Redeemer University](CA/redeemer-university.md)** · 1 offer
 - **[Seneca College](CA/seneca-college.md)** · 7 offers, 2 software and subscriptions
-- **[Sheridan College](CA/sheridan-college.md)** · 1 offer
+- **[Sheridan College](CA/sheridan-college.md)** · 4 offers, 3 software and subscriptions
 - **[Simon Fraser University](CA/simon-fraser-university.md)** · 3 offers, 2 software and subscriptions
 - **[Southern Alberta Institute of Technology](CA/southern-alberta-institute-of-technology.md)** · 4 offers, 4 software and subscriptions
 - **[St. Paul University](CA/st-paul-university.md)** · 2 offers, 1 software and subscriptions

@@ -10,3 +10,34 @@ who = "Students."
 source = "https://my.cgu.edu/dean-of-students/for-students/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "SPSS Statistics"
+category = "software"
+summary = "Statistics analysis software, free for currently active students."
+who = "Currently active CGU students"
+how = "Email helpdesk@cgu.edu to ask for SPSS on your personal laptop."
+source = "https://my.cgu.edu/it/academic-support/software-applications/discounts/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "SAS"
+category = "software"
+summary = "Statistics and data analysis software, free for currently active students."
+who = "Currently active CGU students"
+how = "Log in at cgu.apporto.com with your CGU email (Apporto platform)."
+source = "https://my.cgu.edu/it/academic-support/software-applications/discounts/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "MATLAB"
+category = "software"
+summary = "Programming and numeric computing software, licensed by CGU for students."
+who = "Students"
+how = "Create a MathWorks account with your CGU email, using the steps on the CGU page."
+limits = "A CGU email address is required to complete the steps."
+source = "https://my.cgu.edu/it/academic-support/software-applications/"
+checked = 2026-12-31
+found_by = "script"

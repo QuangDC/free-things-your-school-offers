@@ -3,7 +3,7 @@
 
 **Good for:** Drawing and testing parts and buildings, making prototypes.
 
-164 offers · 115 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+178 offers · 124 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -17,7 +17,7 @@
 - [Shapr3D education licence](https://www.shapr3d.com/education): 3D modelling on iPad, Mac and Windows.
 - [PTC Creo for students](https://www.ptc.com/en/education/free-software): CAD software for designing parts and machines.
 
-## United States · 82 schools
+## United States · 89 schools
 
 - **Arizona State University**: [Library Makerspace](https://heysunny.asu.edu/blog/free-tuition)
 - **Boston College**: [ArcGIS](https://www.bc.edu/content/bc-web/offices/its/services/research-services/software.html) 🤖, [MATLAB](https://www.bc.edu/content/bc-web/offices/its/services/research-services/software.html) 🤖
@@ -25,9 +25,12 @@
 - **Bradley University**: [MATLAB](https://www.bradley.edu/about/admin-offices/information-technology/it-service-desk/) 🤖
 - **California State University, Long Beach**: [Student Virtual Lab](https://www.csulb.edu/academic-technology-services/academic-technology-resources-for-students)
 - **California State University, Sacramento**: [Virtual computer lab](https://www.csus.edu/information-resources-technology/campus-tech-resources/student-tech-resources.html), [MATLAB](https://www.csus.edu/information-resources-technology/software-catalog/index.html) 🤖
+- **Claremont Graduate University**: [MATLAB](https://my.cgu.edu/it/academic-support/software-applications/) 🤖
+- **Clarkson University**: [AutoCAD](https://bookstack.clarkson.edu/books/general-knowledge-base/page/software-for-home-use) 🤖, [ArcGIS](https://bookstack.clarkson.edu/books/general-knowledge-base/page/software-for-home-use) 🤖, [MATLAB](https://bookstack.clarkson.edu/books/general-knowledge-base/page/software-for-home-use) 🤖
 - **Clemson University**: [Adobe Studio and Makerspace](https://libraries.clemson.edu/creative-spaces/adobe-digital-studio/)
 - **Colgate University**: [MATLAB](https://www.colgate.edu/about/campus-services-and-resources/software) 🤖
 - **College of San Mateo**: [Makerspace and 3D printing](https://library.collegeofsanmateo.edu/makerspace/3dprinting) 🤖
+- **Columbia College Chicago**: [Autodesk](https://students.colum.edu/information-technology/laptop-tiers/index.html) 🤖
 - **Cornell University**: [ArcGIS](https://library.weill.cornell.edu/research-support/library-scientific-software-hub) 🤖
 - **CUNY Kingsborough Community College**: [MATLAB](https://www.kbcc.cuny.edu/its/services.html) 🤖
 - **Duke University**: [Innovation Co-Lab 3D printing](https://oit.duke.edu/service/3d-printing/)
@@ -43,6 +46,7 @@
 - **Kent State University**: [Student Multimedia Studio and 3D printing](https://www.library.kent.edu/about/departments/student-multimedia-studio/facilities-0)
 - **Loyola University Chicago**: [MATLAB](https://www.luc.edu/its/learningtechnologies/academicresearchtechnologies/matlab/) 🤖
 - **Marquette University**: [Autodesk software for engineering](https://www.marquette.edu/engineering/coetech/autodesk-software.php) 🤖, [MATLAB and Simulink](https://www.marquette.edu/engineering/coetech/engineering-software.php) 🤖
+- **Marshall University**: [MATLAB](https://www.marshall.edu/it/software) 🤖
 - **Massachusetts Institute of Technology**: [Adobe Creative Cloud, MATLAB, SolidWorks and other software](https://ist.mit.edu/start-students)
 - **Middle Tennessee State University**: [Makerspace and 3D printing](https://library.mtsu.edu/technology/printing) 🤖
 - **Mississippi State University**: [Autodesk, Camtasia and Microsoft Office](https://catalog.msstate.edu/graduate/student-life/information-technology/)
@@ -78,12 +82,14 @@
 - **University of Arkansas**: [Autodesk](https://its.uark.edu/software/) 🤖
 - **University of California, Berkeley**: [Jacobs Institute tool lending](https://life.berkeley.edu/borrowing-at-berkeley/)
 - **University of California, Riverside**: [ANSYS](https://its.ucr.edu/blog/2024/09/20/student-technology-fee-offers-tech-tools-and-services-all-highlanders) 🤖, [SOLIDWORKS](https://its.ucr.edu/blog/2024/09/20/student-technology-fee-offers-tech-tools-and-services-all-highlanders) 🤖, [LabVIEW](https://its.ucr.edu/blog/2024/09/20/student-technology-fee-offers-tech-tools-and-services-all-highlanders) 🤖, [ArcGIS](https://its.ucr.edu/blog/2024/09/20/student-technology-fee-offers-tech-tools-and-services-all-highlanders) 🤖, [MATLAB](https://its.ucr.edu/blog/2024/09/20/student-technology-fee-offers-tech-tools-and-services-all-highlanders) 🤖
-- **University of California, Santa Barbara**: [Makerspace and 3D printing](https://www.library.ucsb.edu/makerspace) 🤖
+- **University of California, Santa Barbara**: [Makerspace and 3D printing](https://www.library.ucsb.edu/makerspace) 🤖, [MATLAB](https://www.software.ucsb.edu/software-catalog/matlab) 🤖
 - **University of Houston**: [MATLAB](https://www.uh.edu/infotech/services/softwaresc/) 🤖
 - **University of Louisville**: [MATLAB](https://louisville.edu/its/services/software) 🤖
 - **University of Massachusetts Boston**: [MATLAB with 16 modules](http://www.umb.edu/it/software-systems/student-it-discounts/) 🤖
+- **University of Massachusetts Lowell**: [LabVIEW](https://www.uml.edu/it/software/) 🤖, [SOLIDWORKS](https://www.uml.edu/it/software/) 🤖
 - **University of Nebraska-Lincoln**: [Autodesk software for students](https://huskertech.unl.edu/shop/software) 🤖
 - **University of Nevada, Reno**: [VR, camera and audio equipment loans](https://library.unr.edu/lendable-technology/)
+- **University of North Carolina Asheville**: [MATLAB](https://kb.unca.edu/kb/matlab-campus-license) 🤖
 - **University of North Texas**: [MATLAB and Simulink](https://it.unt.edu/helpdesk/software-downloads.html) 🤖
 - **University of Pennsylvania**: [Penn Software Licensing (MATLAB, SPSS, Qualtrics)](https://www.med.upenn.edu/bgs/research-resources-and-policies.html) 🤖
 - **University of Rhode Island**: [Engineering printing allowance](https://web.uri.edu/ecc/guide-to-services/)
@@ -100,6 +106,7 @@
 - **Washington and Lee University**: [MATLAB](https://www.wlu.edu/information-technology-services/services/research-computing/matlab-and-simulink) 🤖, [Simulink](https://www.wlu.edu/information-technology-services/services/research-computing/matlab-and-simulink) 🤖
 - **Wentworth Institute of Technology**: [Accelerate makerspace tools and equipment](https://wit.edu/accelerate) 🤖
 - **Wichita State University**: [ArcGIS](https://www.wichita.edu/services/its/userservices/StudentResources.php) 🤖
+- **Widener University**: [MATLAB](https://widener.teamdynamix.com/TDClient/59/Portal/KB/Category/4199/Software-Licenses) 🤖
 - **Wright State University**: [MATLAB](https://www.wright.edu/information-technology/matlab-software) 🤖
 
 ## Australia · 10 schools
@@ -115,11 +122,12 @@
 - **UNSW Sydney**: [Autodesk education software](https://www.unsw.edu.au/myit/services/software-applications/software-study), [LabVIEW](https://www.unsw.edu.au/myit/services/software-applications/software-study) 🤖, [ArcGIS Pro](https://www.unsw.edu.au/myit/services/software-applications/software-study) 🤖
 - **Victoria University**: [MATLAB and Simulink](https://www.vu.edu.au/about-vu/facilities-services-retail/services-retail/it-services/download-apps-software)
 
-## United Kingdom · 11 schools
+## United Kingdom · 13 schools
 
 - **Edinburgh Napier University**: [Autodesk software (Inventor, AutoCAD and more)](https://my.napier.ac.uk/it-support/how-do-i/software)
 - **Goldsmiths, University of London**: [MATLAB](https://www.gold.ac.uk/it/apps/) 🤖
 - **Newcastle University**: [Site-licensed software marked free (MATLAB, SPSS, NVivo)](https://services.ncl.ac.uk/itservice/core-services/softwaredeals/student/), [ANSYS](https://services.ncl.ac.uk/itservice/core-services/softwaredeals/student/) 🤖, [ArcGIS](https://services.ncl.ac.uk/itservice/core-services/softwaredeals/student/) 🤖, [LabVIEW](https://services.ncl.ac.uk/itservice/core-services/softwaredeals/student/) 🤖
+- **Scotland's Rural College (SRUC)**: [ArcGIS](https://www.sruc.ac.uk/study-with-us/student-life/student-support/it-support/) 🤖, [AutoCAD LT](https://www.sruc.ac.uk/study-with-us/student-life/student-support/it-support/) 🤖
 - **Sheffield Hallam University**: [SolidWorks Student Design Kit](https://www.shu.ac.uk/myhallam/it-and-library/it-help/software/free-and-discounted-software) 🤖
 - **Swansea University**: [MATLAB](https://hwb.swansea.ac.uk/it-services/software-enquiry/) 🤖
 - **University of Bristol**: [MATLAB](https://www.bristol.ac.uk/cmm/software/realcom/) 🤖, [Equipment loans](https://digitalscholarship.blogs.bristol.ac.uk/equipment/)
@@ -127,6 +135,7 @@
 - **University of Edinburgh**: [uCreate Makerspace and equipment loans](https://library.ed.ac.uk/ucreate)
 - **University of Exeter**: [MATLAB and Simulink on personal PC](https://www.exeter.ac.uk/departments/it/help/new/softwarecatalogue/) 🤖
 - **University of Leeds**: [Library Makerspace and Library of Things](https://library.leeds.ac.uk/news/article/1000/library/328/fresh-start-2026-at-your-libraries)
+- **University of Sussex**: [MATLAB](http://www.sussex.ac.uk/its/services/software/owncomputer/matlab) 🤖
 - **University of Wales Trinity Saint David**: [Microsoft 365, Windows 11 and Autodesk tools](https://digitalservices.uwtsd.ac.uk/itsd/student-technology-offers/)
 
 ## Canada · 6 schools

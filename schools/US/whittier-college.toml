@@ -28,3 +28,12 @@ who = "Students and staff."
 source = "https://www.whittier.edu/library/laptop-lending"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Symantec Endpoint Protection"
+category = "software"
+summary = "Antivirus and endpoint protection software for your computer."
+who = "Students, faculty and staff"
+source = "https://www.whittier.edu/it/userguides"
+checked = 2026-12-31
+found_by = "script"

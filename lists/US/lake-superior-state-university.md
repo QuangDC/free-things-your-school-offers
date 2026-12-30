@@ -1,9 +1,20 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Lake Superior State University
 
-**2 offers** · [School website](https://www.lssu.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/lake-superior-state-university.toml)
+**4 offers** · [School website](https://www.lssu.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/lake-superior-state-university.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
+
+## Software and subscriptions · 2
+
+[Microsoft 365](https://www.lssu.edu/it/students/office-365-for-lssu-students/), [OneDrive](https://www.lssu.edu/it/students/office-365-for-lssu-students/)
+
+Details for each one are under its field below.
+
+## Papers, notes and storage · 2
+
+- **[Microsoft 365](https://www.lssu.edu/it/students/office-365-for-lssu-students/)**: Office apps such as Word, Excel, PowerPoint and OneNote, with web and desktop versions. Microsoft 365 A3 plan for students. Sign in at m365.cloud.microsoft with your LSSU email, then install the Office apps. *For: Enrolled students.* Checked 2026-12-31 ✅ 🤖
+- **[OneDrive](https://www.lssu.edu/it/students/office-365-for-lssu-students/)**: Cloud file storage and sharing that comes with the free Microsoft 365 plan. 1 TB of storage. Sign in at m365.cloud.microsoft with your LSSU email. *For: Enrolled students.* Checked 2026-12-31 ❔ 🤖
 
 ## Help with classes · 1
 

@@ -10,3 +10,12 @@ who = "Students."
 source = "https://www.benedictine.edu/student-life/health"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Covenant Eyes"
+category = "software"
+summary = "Accountability and filtering software that helps people block pornography on their devices."
+who = "Benedictine College students"
+source = "https://www.benedictine.edu/student-life/health/resources/breaking-free"
+checked = 2026-12-31
+found_by = "script"

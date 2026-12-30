@@ -1,15 +1,19 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Southern Methodist University
 
-**3 offers** · [School website](https://www.smu.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/southern-methodist-university.toml)
+**5 offers** · [School website](https://www.smu.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/southern-methodist-university.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 1
+## Software and subscriptions · 3
 
-[LinkedIn Learning access](https://www.smu.edu/oit/services/linkedin)
+[Apporto](https://www.smu.edu/OIT/Services/StudentSoftwareInstalls), [LinkedIn Learning access](https://www.smu.edu/oit/services/linkedin), [SAS](https://www.smu.edu/OIT/Services/StudentSoftwareInstalls)
 
 Details for each one are under its field below.
+
+## Science, maths and data · 1
+
+- **[SAS](https://www.smu.edu/OIT/Services/StudentSoftwareInstalls)**: Statistics software used in courses, run in a Windows lab or installed on your own PC. SAS will not run on a Mac natively. Due to license restrictions, Apporto allows only a few users at once. Use it in the Apporto Windows environment, or install it yourself from the IT software share or with IT help. *For: Students.* Checked 2026-12-31 ❔ 🤖
 
 ## Business, economics and marketing · 1
 
@@ -22,3 +26,7 @@ Details for each one are under its field below.
 ## Finding a job · 1
 
 - **[Career closet](https://www.smu.edu/provost/saes/academic-support/hegi-career-center/career-closet)**: Professional clothes for interviews and career events. *For: Students.* Checked 2026-12-30 ✅ 🤖
+
+## Everything else · 1
+
+- **[Apporto](https://www.smu.edu/OIT/Services/StudentSoftwareInstalls)**: Windows desktop in the browser with SAS and Office apps, no install needed. Only a limited number of users can use it at once due to license restrictions. Go to smu.edu/apporto to use the Windows environment without installing. *For: Students.* Checked 2026-12-31 ❔ 🤖

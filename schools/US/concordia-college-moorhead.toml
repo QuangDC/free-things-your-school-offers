@@ -21,3 +21,52 @@ limits = "Students may take what they need, with no limit on total food picked u
 source = "https://www.concordiacollege.edu/news/details/concordia-cobbers-tackle-food-insecurity-with-state-grant/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Office apps like Word, Excel and PowerPoint for school work."
+who = "All Concordia students"
+source = "https://www.concordiacollege.edu/its"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "OneDrive"
+category = "storage"
+summary = "Online file storage in the cloud."
+who = "Students"
+limits = "1TB of storage with Concordia email"
+source = "https://www.concordiacollege.edu/its"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Google Workspace"
+category = "cloud"
+summary = "Google Education account with email and Google Drive storage."
+who = "Students"
+limits = "1TB of Google Drive storage"
+source = "https://www.concordiacollege.edu/its"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Mathematica"
+category = "software"
+summary = "Math and technical computing software used in some classes."
+who = "Students"
+limits = "Cannot be installed on Chromebooks"
+source = "https://www.concordiacollege.edu/its"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "JMP"
+category = "software"
+summary = "Statistical analysis software used in some classes."
+who = "Students"
+limits = "Cannot be installed on Chromebooks"
+source = "https://www.concordiacollege.edu/its"
+checked = 2026-12-31
+found_by = "script"

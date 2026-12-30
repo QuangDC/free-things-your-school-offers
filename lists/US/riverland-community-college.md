@@ -1,15 +1,19 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Riverland Community College
 
-**4 offers** · [School website](https://www.riverland.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/riverland-community-college.toml)
+**5 offers** · [School website](https://www.riverland.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/riverland-community-college.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 2
+## Software and subscriptions · 3
 
-[Togetherall](https://www.riverland.edu/student-services/mental-health/index.html), [Tutor.com](https://www.riverland.edu/student-services/index.html)
+[Microsoft 365](https://www.riverland.edu/departments/technology-and-learning-resources/computer-recommendations/index.html), [Togetherall](https://www.riverland.edu/student-services/mental-health/index.html), [Tutor.com](https://www.riverland.edu/student-services/index.html)
 
 Details for each one are under its field below.
+
+## Papers, notes and storage · 1
+
+- **[Microsoft 365](https://www.riverland.edu/departments/technology-and-learning-resources/computer-recommendations/index.html)**: Word, Excel, PowerPoint and other Microsoft 365 tools, downloaded at no cost. *For: Riverland students.* Checked 2026-12-31 ✅ 🤖
 
 ## Help with classes · 2
 

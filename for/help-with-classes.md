@@ -3,7 +3,7 @@
 
 **Good for:** Someone to explain a hard subject, free courses, exam practice.
 
-959 offers · 840 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+961 offers · 841 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -20,7 +20,7 @@
 - [AlgoExpert questions](https://education.github.com/pack): Practice questions for programming job interviews.
 - [AWS Educate](https://aws.amazon.com/education/awseducate/): Free cloud and AI lessons with hands-on labs from Amazon.
 
-## United States · 767 schools
+## United States · 768 schools
 
 - **Adelphi University**: [LinkedIn Learning video courses](https://www.adelphi.edu/it-services/linkedin-learning/) 🤖
 - **Adirondack Community College**: [Tutoring](https://www.sunyacc.edu/student-success/academic-support/tutoring) 🤖
@@ -145,7 +145,7 @@
 - **Coastline College**: [Math Center one-on-one tutoring](https://www.coastline.edu/academics/academic-support/student-success-resource-center/online-tutoring.php) 🤖
 - **Coe College**: [Tutoring](https://www.coe.edu/what-is-coe-like/learning-commons-student-support.html) 🤖
 - **Colby Community College**: [Tutoring](https://www.colbycc.edu/student/library/index.html) 🤖
-- **College of Charleston**: [LinkedIn Learning courses](https://charleston.edu/career-center/students.php) 🤖
+- **College of Charleston**: [LinkedIn Learning courses](https://charleston.edu/career-center/students.php) 🤖, [Coursera Career Academy](https://charleston.edu/it/empowering-students.php) 🤖
 - **College of Marin**: [Tutoring](https://ss.marin.edu/tlc) 🤖
 - **College of San Mateo**: [Learning Center tutoring](https://www.collegeofsanmateo.edu/learningcenter/tutoring.asp) 🤖
 - **College of Southern Idaho**: [Brainfuse](https://www.csi.edu/apps/default.aspx) 🤖
@@ -574,6 +574,7 @@
 - **Shoreline Community College**: [Tutoring](https://www.shoreline.edu/student-learning-center/default.aspx) 🤖
 - **Shorter College**: [Tutoring](https://www.shorter.edu/ses/tutoring-center.php) 🤖
 - **Sierra College**: [Tutoring](https://www.sierracollege.edu/academics/academic-support/tutoring/) 🤖
+- **Simmons University**: [LinkedIn Learning](https://internal.simmons.edu/students/technology/service-catalogue) 🤖
 - **Smith College**: [LinkedIn Learning](https://www.smith.edu/your-campus/offices-services/lazarus-center-career-development/resources/linkedin-learning-industry) 🤖
 - **Snead State Community College**: [Tutoring](https://snead.edu/student-life/tutoring/) 🤖
 - **Somerset Community College**: [Tutoring](https://madisonville.kctcs.edu/current-students/academic-resources/tutoring.aspx) 🤖

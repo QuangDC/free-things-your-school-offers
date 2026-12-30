@@ -28,3 +28,48 @@ who = "Students and staff."
 source = "https://www.marshall.edu/online/coursera/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Adobe Creative Cloud"
+category = "software"
+summary = "Adobe creative apps for design, video and interactive content."
+who = "Faculty, staff, and students"
+source = "https://www.marshall.edu/it/software"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Adobe Express"
+category = "cloud"
+summary = "Easy online tool to make graphics, posts and other visual content."
+who = "The Marshall community, including students"
+source = "https://www.marshall.edu/it/it/software/adobe/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Microsoft Copilot Chat"
+category = "ai"
+summary = "AI chat assistant for collaboration, with enterprise-protected conversations."
+who = "Faculty, staff, and students"
+source = "https://www.marshall.edu/it/software"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "MATLAB"
+category = "software"
+summary = "Numerical computing and programming environment for math and engineering."
+who = "Faculty, staff, and students"
+source = "https://www.marshall.edu/it/software"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Qualtrics"
+category = "cloud"
+summary = "Online survey and data collection platform."
+who = "Faculty, staff, and students"
+source = "https://www.marshall.edu/it/software"
+checked = 2026-12-31
+found_by = "script"

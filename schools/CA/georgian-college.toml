@@ -19,3 +19,24 @@ who = "Students."
 source = "https://www.georgiancollege.ca/student-life/student-services/health-services/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Desktop and online Office apps (Word, Excel, PowerPoint) for school work."
+who = "Students with a valid Georgian College email address"
+how = "Go to MyGCLife, open the app launcher, click Office 365, then Install Office."
+limits = "Subscription is tied to your student email and only valid while you are an active student."
+source = "https://www.georgiancollege.ca/student-life/campus-services/information-technology/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "OneDrive for Business"
+category = "storage"
+summary = "Cloud storage to save and share school files from any device."
+who = "All students"
+how = "Use your Georgian College OneDrive account from the Microsoft cloud."
+source = "https://www.georgiancollege.ca/student-life/campus-services/information-technology/"
+checked = 2026-12-31
+found_by = "script"

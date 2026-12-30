@@ -21,3 +21,14 @@ limits = "Open when the Rome Campus is open. Serves students in need."
 source = "https://mvcc.edu/c3/daily-living-needs.php"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "OneDrive"
+category = "storage"
+summary = "Personal cloud file space that students can reach on and off campus."
+who = "Students"
+how = "Sign in at OneDrive.com with your MVCC student email and password."
+limits = "Files saved on the C drive are deleted at reboot; use S drive or OneDrive."
+source = "https://www.mvcc.edu/information-technology/studenttechguide.php"
+checked = 2026-12-31
+found_by = "script"

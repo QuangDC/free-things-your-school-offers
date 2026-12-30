@@ -1,9 +1,19 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Laramie County Community College
 
-**5 offers** · [School website](https://www.lccc.wy.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/laramie-county-community-college.toml)
+**6 offers** · [School website](https://www.lccc.wy.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/laramie-county-community-college.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
+
+## Software and subscriptions · 1
+
+[Microsoft 365](https://www.lccc.wy.edu/services/technology/index.aspx)
+
+Details for each one are under its field below.
+
+## Papers, notes and storage · 1
+
+- **[Microsoft 365](https://www.lccc.wy.edu/services/technology/index.aspx)**: Microsoft Office desktop apps downloaded digitally from Office 365. Download from Microsoft Office 365; the download instructions are linked on the ITS page. *For: LCCC students and employees.* Checked 2026-12-31 ❔ 🤖
 
 ## Laptops and equipment to borrow · 1
 

@@ -1,19 +1,32 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # University of Massachusetts Lowell
 
-**8 offers** · [School website](https://www.uml.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/university-of-massachusetts-lowell.toml)
+**13 offers** · [School website](https://www.uml.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/university-of-massachusetts-lowell.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 2
+## Software and subscriptions · 7
 
-[Kanopy streaming videos](https://www.uml.edu/news/stories/2024/financial-life-hacks-for-river-hawks.aspx), [Microsoft Office, Zoom Premium and LinkedIn Learning](https://www.uml.edu/admissions/whats-included.aspx)
+[Copilot Chat](https://www.uml.edu/it), [Kanopy streaming videos](https://www.uml.edu/news/stories/2024/financial-life-hacks-for-river-hawks.aspx), [LabVIEW](https://www.uml.edu/it/software/), [Mathematica](https://www.uml.edu/it/software/), [Microsoft Office, Zoom Premium and LinkedIn Learning](https://www.uml.edu/admissions/whats-included.aspx), [Multisim](https://www.uml.edu/it/software/), [SOLIDWORKS](https://www.uml.edu/it/software/)
 
 Details for each one are under its field below.
+
+## Engineering and architecture · 2
+
+- **[LabVIEW](https://www.uml.edu/it/software/)**: Engineering system design and test software. Find it on the UML IT Software page. *For: Active faculty, staff, and enrolled students.* Also for: Science, maths and data. Checked 2026-12-31 ❔ 🤖
+- **[SOLIDWORKS](https://www.uml.edu/it/software/)**: 3D CAD design software for engineering. Find it on the UML IT Software page. *For: Active faculty, staff, and enrolled students.* Checked 2026-12-31 ❔ 🤖
+
+## Science, maths and data · 1
+
+- **[Mathematica](https://www.uml.edu/it/software/)**: Technical computing and mathematics software. Find it on the UML IT Software page. *For: Active faculty, staff, and enrolled students.* Checked 2026-12-31 ❔ 🤖
 
 ## Business, economics and marketing · 1
 
 - **[Microsoft Office, Zoom Premium and LinkedIn Learning](https://www.uml.edu/admissions/whats-included.aspx)**: Office apps, upgraded Zoom and an online course library. Listed as included in tuition. Sign in with your university account. *For: UMass Lowell students.* Also for: Papers, notes and storage, Help with classes, Finding a job. Checked 2026-12-30 ✅
+
+## AI tools · 1
+
+- **[Copilot Chat](https://www.uml.edu/it)**: Microsoft 365 AI assistant for questions, summaries and drafting text. See the Generative Artificial Intelligence page on the UML IT site. *For: Active faculty, staff and students.* Checked 2026-12-31 ❔ 🤖
 
 ## Help with classes · 1
 
@@ -39,3 +52,7 @@ Details for each one are under its field below.
 ## Museums, films, sport and fun · 1
 
 - **[River Hawk Division I sporting events](https://www.uml.edu/news/stories/2024/financial-life-hacks-for-river-hawks.aspx)**: Free admission to River Hawk Division I sporting events with a UCard. Show your UCard at the event. *For: UMass Lowell students with a UCard.* Checked 2026-12-31 ✅ 🤖
+
+## Everything else · 1
+
+- **[Multisim](https://www.uml.edu/it/software/)**: Circuit simulation software for electronics. Find it on the UML IT Software page. *For: Active faculty, staff, and enrolled students.* Checked 2026-12-31 ❔ 🤖

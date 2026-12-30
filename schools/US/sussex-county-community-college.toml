@@ -19,3 +19,22 @@ who = "Students."
 source = "https://www.sussex.edu/student-support/student-success-center/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft's office suite and cloud apps, provided to all students."
+who = "All students"
+how = "Contact the IT Help Desk at 973-300-2333 for help accessing Microsoft 365."
+source = "https://sussex.edu/current-students/canvas-online-learning/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Google Workspace"
+category = "cloud"
+summary = "Google's suite of apps (Docs, Sheets and more), available for free."
+who = "Students"
+source = "https://sussex.edu/current-students/canvas-online-learning/"
+checked = 2026-12-31
+found_by = "script"

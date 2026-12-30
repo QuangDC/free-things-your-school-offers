@@ -28,3 +28,14 @@ who = "Students."
 source = "https://www.sdmesa.edu/student-support/student-health-services/timelycare.shtml"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Office 365 apps and a student email account."
+who = "Students"
+how = "Follow the college guide to set up student email and Microsoft 365"
+limits = "Available starting Fall 2022"
+source = "https://www.sdmesa.edu/about-mesa/admin-services/college-technology-services/index.shtml"
+checked = 2026-12-31
+found_by = "script"

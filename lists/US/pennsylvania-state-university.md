@@ -1,13 +1,13 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Pennsylvania State University
 
-**7 offers** · [School website](https://www.psu.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/pennsylvania-state-university.toml)
+**8 offers** · [School website](https://www.psu.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/pennsylvania-state-university.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 3
+## Software and subscriptions · 4
 
-[Adobe Creative Cloud](https://www.it.psu.edu/students/), [LinkedIn Learning access](https://www.it.psu.edu/services/linkedin-learning/), [Student News Readership Program](https://studentaffairs.psu.edu/student-life/civic-engagement/student-news-readership)
+[Adobe Creative Cloud](https://www.it.psu.edu/students/), [Google Workspace](http://it.psu.edu/students), [LinkedIn Learning access](https://www.it.psu.edu/services/linkedin-learning/), [Student News Readership Program](https://studentaffairs.psu.edu/student-life/civic-engagement/student-news-readership)
 
 Details for each one are under its field below.
 
@@ -32,3 +32,7 @@ Details for each one are under its field below.
 
 - **[Student Legal Services and notary](https://studentaffairs.psu.edu/support-safety/legal)**: Free confidential legal advice, document preparation and notary service. Funded by a student fee; you still pay filing fees, fines and court costs. Fill in the online intake form to request an appointment. *For: Enrolled students at campuses covered by the Student Initiated Fee.* Checked 2026-12-30 ✅
 - **[Tax return help](https://studentaffairs.psu.edu/support-safety/legal)**: Help with preparing a tax return. *For: Students.* Checked 2026-12-30 ✅ 🤖
+
+## Everything else · 1
+
+- **[Google Workspace](http://it.psu.edu/students)**: Cloud apps such as Docs, Sheets, Slides and Forms for school work. *For: All Penn State students.* Checked 2026-12-31 ✅ 🤖

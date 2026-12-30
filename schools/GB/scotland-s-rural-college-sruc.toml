@@ -28,3 +28,58 @@ who = "Students."
 source = "https://www.sruc.ac.uk/study-with-us/student-life/campuses/sruc-barony-dumfries/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Virtual PC"
+category = "software"
+summary = "Virtual PC with campus software such as ArcGIS, AutoCAD LT and SketchUp."
+who = "Students"
+how = "Download the Virtual PC files and read the Virtual PC user guide."
+limits = "Use the Student Desktop for standard Office and shared drive access."
+source = "https://www.sruc.ac.uk/study-with-us/student-life/student-support/it-support/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "ArcGIS"
+category = "software"
+summary = "GIS mapping software, available on the SRUC Virtual PC for students."
+who = "Students"
+how = "Use the SRUC Virtual PC (download the files from the IT support page)."
+limits = "Only through the Virtual PC."
+source = "https://www.sruc.ac.uk/study-with-us/student-life/student-support/it-support/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "AutoCAD LT"
+category = "software"
+summary = "Drafting software (LT 2016 version), available on the SRUC Virtual PC."
+who = "Students"
+how = "Use the SRUC Virtual PC (download the files from the IT support page)."
+limits = "Only through the Virtual PC."
+source = "https://www.sruc.ac.uk/study-with-us/student-life/student-support/it-support/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Read&Write"
+category = "software"
+summary = "Reading and writing support software (version 10), available on the Virtual PC."
+who = "Students"
+how = "Use the SRUC Virtual PC (download the files from the IT support page)."
+limits = "Only through the Virtual PC."
+source = "https://www.sruc.ac.uk/study-with-us/student-life/student-support/it-support/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "SketchUp"
+category = "software"
+summary = "3D modelling software (2020 version), available on the SRUC Virtual PC."
+who = "Students"
+how = "Use the SRUC Virtual PC (download the files from the IT support page)."
+limits = "Only through the Virtual PC."
+source = "https://www.sruc.ac.uk/study-with-us/student-life/student-support/it-support/"
+checked = 2026-12-31
+found_by = "script"

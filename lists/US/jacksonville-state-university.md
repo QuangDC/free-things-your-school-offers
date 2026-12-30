@@ -1,19 +1,23 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Jacksonville State University
 
-**5 offers** · [School website](https://www.jsu.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/jacksonville-state-university.toml)
+**6 offers** · [School website](https://www.jsu.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/jacksonville-state-university.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 1
+## Software and subscriptions · 2
 
-[LinkedIn Learning](https://www.jsu.edu/it/linkedin-learning/index.html)
+[LinkedIn Learning](https://www.jsu.edu/it/linkedin-learning/index.html), [Microsoft 365](https://www.jsu.edu/it/self-help/index.html)
 
 Details for each one are under its field below.
 
 ## Business, economics and marketing · 1
 
 - **[LinkedIn Learning](https://www.jsu.edu/it/linkedin-learning/index.html)**: Online video courses on business, software and creative skills. *For: Students and staff.* Also for: Help with classes, Finding a job. Checked 2026-12-30 ❔ 🤖
+
+## Papers, notes and storage · 1
+
+- **[Microsoft 365](https://www.jsu.edu/it/self-help/index.html)**: Microsoft Office apps (Word, Excel and others) installed on the student's own computer. Installation is not available for Chromebook users. Go to gem.jsu.edu, sign in, open App Launcher, click Install apps, choose Microsoft 365 apps. *For: Active JSU students.* Checked 2026-12-31 ❔ 🤖
 
 ## Laptops and equipment to borrow · 1
 

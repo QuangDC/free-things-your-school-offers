@@ -10,3 +10,14 @@ who = "Students."
 source = "https://www.lincoln.edu/student-life/health-and-wellness/counseling-services/index.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Full Office suite (Word, Excel, PowerPoint) installed on your own devices."
+who = "Registered graduate and undergraduate students"
+how = "Go to portal.office.com, then Office 365 settings, then Software, and click Install."
+limits = "Install on up to 5 devices; only while enrolled. The license cannot be shared."
+source = "https://www.lincoln.edu/about/information-technology/lincoln-university-office-365-program.html"
+checked = 2026-12-31
+found_by = "script"

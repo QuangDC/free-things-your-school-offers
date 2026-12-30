@@ -19,3 +19,13 @@ who = "Students."
 source = "https://library.jeffersonstate.edu/mathlab"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office suite of apps that you can install on your own computer."
+who = "Faculty, staff and students with an active jeffersonstate.edu account"
+limits = "Only 2 licenses available for installation."
+source = "https://www.jeffersonstate.edu/student-hub/technology-resources/canvas-and-student-technology-help/"
+checked = 2026-12-31
+found_by = "script"

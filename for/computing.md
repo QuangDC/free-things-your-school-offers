@@ -3,7 +3,7 @@
 
 **Good for:** Writing code, putting a site or app online, practising cloud and databases.
 
-96 offers · 26 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+100 offers · 30 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -76,7 +76,7 @@
 - [Qt educational licence](https://www.qt.io/development/qt-educational-license): Build apps for desktop, phones and devices.
 - [AWS Educate](https://aws.amazon.com/education/awseducate/): Free cloud and AI lessons with hands-on labs from Amazon.
 
-## United States · 19 schools
+## United States · 23 schools
 
 - **California State University, Long Beach**: [Student Virtual Lab](https://www.csulb.edu/academic-technology-services/academic-technology-resources-for-students)
 - **California State University, Northridge**: [Azure Dev Tools for Teaching](https://www.csun.edu/it/software-services/learning-technologies) 🤖
@@ -84,19 +84,23 @@
 - **Carnegie Mellon University**: [Microsoft Azure Dev Tools for Teaching](https://www.cmu.edu/computing/software/titles/microsoft-office/index.html) 🤖
 - **Central Washington University**: [Azure Dev Tools for Teaching](https://www.cwu.edu/about/offices/information-services/computer-support-services/computer-software/licensed-software-for-faculty-students.php) 🤖
 - **Indiana University Indianapolis**: [UITS IT Training](https://learning.iu.edu/find-resources/resources_campus.html)
+- **Michigan Technological University**: [Azure Dev Tools for Teaching](https://servicedesk.mtu.edu/TDClient/1801/Portal/KB/ArticleDet?ID=131964) 🤖
 - **Middlebury College**: [Azure Virtual Desktop](https://www.middlebury.edu/information-technology-services/services/software/software-personally-owned-computers) 🤖
 - **Northern Arizona University**: [Virtual desktop and cloud apps](https://in.nau.edu/its/software/)
 - **Northern Virginia Community College**: [VMware Workstation Pro](https://www.nvcc.edu/student-resources/technology/computer-labs.html) 🤖
 - **Ohio University**: [Virtual desktop with licensed software](https://ohio.edu/oit/tech-ready/software-mobile-apps) 🤖
 - **Oregon State University**: [Microsoft Azure Dev Tools for Teaching](https://technology.oregonstate.edu/software/microsoft-azure-dev-tools-teaching) 🤖
+- **Saint Cloud State University**: [Azure Dev Tools for Education](https://www.stcloudstate.edu/its/services/software/default.aspx) 🤖
 - **Santa Monica College**: [Azure for Education software downloads](https://www.smc.edu/academics/academic-departments/csis/free-software.php) 🤖
 - **South Dakota State University**: [CloudApps (VMware Horizon)](https://www.sdstate.edu/information-technology/technology-support-desk/student-software) 🤖
+- **Southern Connecticut State University**: [Azure Dev Tools for Teaching](https://inside.southernct.edu/helpdesk/technical-support/software-support) 🤖
 - **St. Cloud Technical & Community College**: [AzureDev developer tools](https://sctcc.edu/technology-services) 🤖
 - **The University of Texas at Dallas**: [Azure Dev Tools for Teaching](https://oit.utdallas.edu/technologyinitiative/software/) 🤖
 - **University of California, Berkeley**: [Jacobs Institute tool lending](https://life.berkeley.edu/borrowing-at-berkeley/)
 - **University of Houston-Downtown**: [Microsoft Azure Dev Tools for Teaching](https://www.uhd.edu/computing/uss/azure-dev-tools-for-teaching.aspx) 🤖
 - **University of Wyoming**: [Azure Dev Tools for Teaching](https://www.uwyo.edu/software/) 🤖
 - **Wilmington University**: [Adobe Creative Suite and SPSS virtual lab](https://www.wilmu.edu/techres/online-software-access-for-students.aspx) 🤖
+- **Winona State University**: [Azure Dev Tools for Teaching](https://www.winona.edu/student-life/support/tech-support/campus-software/) 🤖
 
 ## Australia · 2 schools
 

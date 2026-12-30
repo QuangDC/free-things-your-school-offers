@@ -28,3 +28,13 @@ who = "Students."
 source = "https://www.cameron.edu/library"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Office apps (Word, Excel, PowerPoint, etc.) downloadable by students."
+who = "Students, faculty, and staff at Cameron University"
+how = "Go to office.com, click Sign In, and log in with your campus account."
+source = "https://www.cameron.edu/its/microsoft-365"
+checked = 2026-12-31
+found_by = "script"

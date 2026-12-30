@@ -37,3 +37,13 @@ who = "Students."
 source = "https://www.isu.edu/tutoring/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office apps, downloaded with your ISU email account."
+who = "Students, faculty and staff with ISU email"
+how = "Access and download with your ISU email; see the TigerTracks Microsoft Office article."
+source = "https://tigertracks.isu.edu/TDClient/1950/Portal/KB/Category/22234/Microsoft-Office"
+checked = 2026-12-31
+found_by = "script"

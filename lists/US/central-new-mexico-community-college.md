@@ -1,15 +1,20 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Central New Mexico Community College
 
-**3 offers** · [School website](https://www.cnm.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/central-new-mexico-community-college.toml)
+**5 offers** · [School website](https://www.cnm.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/central-new-mexico-community-college.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 1
+## Software and subscriptions · 3
 
-[Software access at Studio G](https://www.cnm.edu/depts/business-development/studio-g)
+[Microsoft 365](https://www.cnm.edu/depts/information-technology-services/its-services-catalog/free-microsoft-office-365), [OneDrive](https://www.cnm.edu/depts/information-technology-services/its-services-catalog/free-microsoft-office-365), [Software access at Studio G](https://www.cnm.edu/depts/business-development/studio-g)
 
 Details for each one are under its field below.
+
+## Papers, notes and storage · 2
+
+- **[Microsoft 365](https://www.cnm.edu/depts/information-technology-services/its-services-catalog/free-microsoft-office-365)**: Desktop and online Office apps (Word, Excel, Outlook, etc.) licensed to students through CNM. Install on up to 5 PCs or Macs. Only while you are an active student or employee; reduced mode after that. Go to www.office.com, log in with your CNM email, select Apps, then Install apps \> Microsoft 365 apps. *For: CNM students (also staff and faculty).* Checked 2026-12-31 ✅ 🤖
+- **[OneDrive](https://www.cnm.edu/depts/information-technology-services/its-services-catalog/free-microsoft-office-365)**: Cloud file storage with 1 TB of space included with the CNM Office account. Office online services, including OneDrive, stop working when eligibility ends. Included with your CNM Office account; log in at www.office.com with your CNM email. *For: CNM students with an Office account.* Checked 2026-12-31 ✅ 🤖
 
 ## Help with classes · 1
 

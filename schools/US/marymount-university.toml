@@ -10,3 +10,12 @@ who = "Students."
 source = "https://marymount.edu/student-life/auxiliary-services/transportation/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Office suite (Word, Excel, PowerPoint, Outlook) for coursework."
+who = "MU students"
+source = "https://marymount.edu/academics/college-of-business-innovation-leadership-and-technology/school-of-design-and-art/graduate-programs/interior-design-ma/technology/"
+checked = 2026-12-31
+found_by = "script"

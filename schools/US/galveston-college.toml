@@ -37,3 +37,25 @@ who = "Students."
 source = "https://library.gc.edu/about/print-copy-scan"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Online Microsoft Office apps, including Outlook, through the college account."
+who = "Students with a Whitecaps email account"
+how = "Log in to the Whitecaps Portal and open 'Whitecaps Email & Office 365' under Online Resources."
+limits = "50GB of storage for email."
+source = "https://www.gc.edu/about-gc/administration/information-technology/access-your-student-email.php"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "OneDrive"
+category = "storage"
+summary = "Online file storage that comes with the Whitecaps student account."
+who = "Students with a Whitecaps email account"
+how = "Open from the Office 365 apps after logging in to the Whitecaps Portal."
+limits = "100GB of storage."
+source = "https://www.gc.edu/about-gc/administration/information-technology/access-your-student-email.php"
+checked = 2026-12-31
+found_by = "script"

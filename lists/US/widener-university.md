@@ -1,19 +1,32 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Widener University
 
-**3 offers** · [School website](https://www.widener.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/widener-university.toml)
+**7 offers** · [School website](https://www.widener.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/widener-university.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 1
+## Software and subscriptions · 5
 
-[LinkedIn Learning](https://mysuccess.widener.edu/s/career-success/career-growth-transitions)
+[LinkedIn Learning](https://mysuccess.widener.edu/s/career-success/career-growth-transitions), [MATLAB](https://widener.teamdynamix.com/TDClient/59/Portal/KB/Category/4199/Software-Licenses), [Microsoft 365](https://widener.teamdynamix.com/TDClient/59/Portal/KB/Category/4199/Software-Licenses), [NVivo](https://widener.teamdynamix.com/TDClient/59/Portal/KB/Category/4199/Software-Licenses), [SPSS Statistics](https://widener.teamdynamix.com/TDClient/59/Portal/KB/Category/4199/Software-Licenses)
 
 Details for each one are under its field below.
+
+## Engineering and architecture · 1
+
+- **[MATLAB](https://widener.teamdynamix.com/TDClient/59/Portal/KB/Category/4199/Software-Licenses)**: Numerical computing and programming software, run through the VLAB virtual lab. Use the VLAB virtual lab (runs via Apporto). *For: Widener students.* Also for: Science, maths and data. Checked 2026-12-31 ✅ 🤖
+
+## Science, maths and data · 2
+
+- **[NVivo](https://widener.teamdynamix.com/TDClient/59/Portal/KB/Category/4199/Software-Licenses)**: Software for analyzing qualitative research data. *For: Widener students.* Also for: Writing, languages, journalism and humanities. Checked 2026-12-31 ✅ 🤖
+- **[SPSS Statistics](https://widener.teamdynamix.com/TDClient/59/Portal/KB/Category/4199/Software-Licenses)**: Statistics software for data analysis, run through the VLAB virtual lab. Use the VLAB virtual lab (runs via Apporto). *For: Widener students.* Checked 2026-12-31 ✅ 🤖
 
 ## Business, economics and marketing · 1
 
 - **[LinkedIn Learning](https://mysuccess.widener.edu/s/career-success/career-growth-transitions)**: Online video courses on business, software and creative skills. *For: Students.* Also for: Help with classes, Finding a job. Checked 2026-12-30 ✅ 🤖
+
+## Papers, notes and storage · 1
+
+- **[Microsoft 365](https://widener.teamdynamix.com/TDClient/59/Portal/KB/Category/4199/Software-Licenses)**: Office apps (Word, Excel, PowerPoint, etc.) for students. *For: Widener students.* Checked 2026-12-31 ✅ 🤖
 
 ## Food · 1
 

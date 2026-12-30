@@ -1,13 +1,13 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Rensselaer Polytechnic Institute
 
-**4 offers** · [School website](https://www.rpi.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/rensselaer-polytechnic-institute.toml)
+**5 offers** · [School website](https://www.rpi.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/rensselaer-polytechnic-institute.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 2
+## Software and subscriptions · 3
 
-[Microsoft 365](https://eng.rpi.edu/students/advising/school-engineering-advising-resources/faqs-forms), [New York Times](https://library.rpi.edu/announcements/new-york-times-site-license-through-rpi-libraries)
+[ChatGPT](https://lally.rpi.edu/student-life), [Microsoft 365](https://eng.rpi.edu/students/advising/school-engineering-advising-resources/faqs-forms), [New York Times](https://library.rpi.edu/announcements/new-york-times-site-license-through-rpi-libraries)
 
 Details for each one are under its field below.
 
@@ -18,6 +18,10 @@ Details for each one are under its field below.
 ## Papers, notes and storage · 1
 
 - **[Microsoft 365](https://eng.rpi.edu/students/advising/school-engineering-advising-resources/faqs-forms)**: Microsoft Office apps such as Excel, which RPI students can download on their own computer. *For: RPI students.* Checked 2026-12-31 ✅ 🤖
+
+## AI tools · 1
+
+- **[ChatGPT](https://lally.rpi.edu/student-life)**: AI chatbot for coursework, research and professional tasks. Use under RPI's approved use agreement and course academic integrity rules. Create a ChatGPT account with your RPI email, then sign in with RPI credentials to authenticate. *For: Lally School students.* Checked 2026-12-31 ❔ 🤖
 
 ## Getting around · 1
 

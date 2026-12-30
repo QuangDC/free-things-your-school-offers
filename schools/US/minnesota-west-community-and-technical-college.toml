@@ -29,3 +29,13 @@ limits = "Limited number of seats. If the shuttle is full, students go on a wait
 source = "https://www.mnwest.edu/student-life/intercampus-shuttle.php"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Student Microsoft account with Outlook email, Word, Excel, PowerPoint, OneNote and Teams."
+who = "Students"
+how = "Use the student Microsoft account link from the student pages; install apps from there."
+source = "https://www.mnwest.edu/current-students/index.php"
+checked = 2026-12-31
+found_by = "script"

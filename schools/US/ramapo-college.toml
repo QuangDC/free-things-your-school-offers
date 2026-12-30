@@ -28,3 +28,25 @@ who = "Students."
 source = "https://www.ramapo.edu/its/mobile-printing/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Google Gemini"
+category = "ai"
+summary = "Google AI assistant offered as a primary AI tool through Ramapo accounts."
+who = "Students, faculty and staff"
+how = "Use your Ramapo account."
+limits = "No paid accounts provided; course instructor rules still apply."
+source = "https://www.ramapo.edu/its/ai-tools-rcnj/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "NotebookLM"
+category = "ai"
+summary = "Google AI tool for working with notes and sources, offered through Ramapo accounts."
+who = "Students, faculty and staff"
+how = "Use your Ramapo account."
+limits = "No paid accounts provided; course instructor rules still apply."
+source = "https://www.ramapo.edu/its/ai-tools-rcnj/"
+checked = 2026-12-31
+found_by = "script"

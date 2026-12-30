@@ -47,3 +47,13 @@ limits = "Access is for actively enrolled students. Accounts are deactivated 60 
 source = "https://www.lynchburg.edu/student-life/student-services/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "G Suite for Education"
+category = "cloud"
+summary = "Student Google services: Drive (unlimited storage), Calendar, Sites and more."
+who = "Students"
+limits = "IT cannot recover lost or accidentally deleted files from Google Drive."
+source = "https://www.lynchburg.edu/about/information-technology-and-resources/student-services/"
+checked = 2026-12-31
+found_by = "script"

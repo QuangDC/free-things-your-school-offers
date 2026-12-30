@@ -10,3 +10,14 @@ who = "Students."
 source = "https://www.lc.edu/student-services/veteran-services.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office 365 apps such as Word, Excel and PowerPoint."
+who = "Students and team members"
+how = "Use the Plug-ins and Extras download instructions on the college page"
+limits = "Check the license agreements that come with downloads."
+source = "https://www.lc.edu/student-services/help-desk.html"
+checked = 2026-12-31
+found_by = "script"

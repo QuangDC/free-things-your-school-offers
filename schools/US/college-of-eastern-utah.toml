@@ -10,3 +10,23 @@ who = "Students."
 source = "https://www.ceu.edu/student-life"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Outlook, Word, Excel, PowerPoint and Teams through the school account."
+who = "Students and faculty with CEU email"
+how = "Use your CEU email and password to sign in to the Microsoft 365 portal."
+source = "https://www.ceu.edu/campus/IT"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "OneDrive"
+category = "storage"
+summary = "Cloud file storage included with the CEU Microsoft 365 account."
+who = "Students and faculty with CEU email"
+how = "Use your CEU email and password in the Microsoft 365 portal."
+source = "https://www.ceu.edu/campus/IT"
+checked = 2026-12-31
+found_by = "script"

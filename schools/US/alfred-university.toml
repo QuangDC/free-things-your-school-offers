@@ -28,3 +28,14 @@ who = "Students."
 source = "https://www.alfred.edu/student-life/career-development-center/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Office apps (Word, Excel, etc.) that students can install on their own PCs."
+who = "Students, faculty and staff"
+how = "Install Office from the Office 365 website."
+limits = "Free to download on up to 5 PCs per user."
+source = "https://my.alfred.edu/information-technology-services/helpdesk/office365.cfm"
+checked = 2026-12-31
+found_by = "script"

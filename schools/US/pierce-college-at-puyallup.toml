@@ -46,3 +46,13 @@ who = "Enrolled Pierce College students"
 source = "https://www.pierce.ctc.edu/news/2026/pierce-college-mantra-health.html"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Install Office apps like Word and Excel on your own device."
+who = "Students and staff"
+how = "Log in to the Microsoft 365 portal with your Pierce network login, then Install Apps > Microsoft 365 apps."
+source = "https://www.pierce.ctc.edu/student-life-support/learning-resources/stat/office.html"
+checked = 2026-12-31
+found_by = "script"

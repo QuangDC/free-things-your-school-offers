@@ -39,3 +39,25 @@ limits = "Clients may visit once per week and select up to 15 items per visit, w
 source = "https://www.usi.edu/archies-pantry"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Word, Excel, PowerPoint, Outlook and other Microsoft apps for personal devices."
+who = "Students and employees"
+how = "Download from the Microsoft 365 page; install steps are in the USI help article"
+limits = "Use on up to five devices; valid only while you are a student at USI."
+source = "https://www.usi.edu/it/microsoft-365email"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "OneDrive"
+category = "storage"
+summary = "Online file storage and sharing, included in the Microsoft 365 suite."
+who = "Students and employees"
+how = "Included with the Microsoft 365 install"
+limits = "Valid only while you are a student at USI."
+source = "https://services.usi.edu/TDClient/315/Portal/KB/ArticleDet?ID=9762"
+checked = 2026-12-31
+found_by = "script"

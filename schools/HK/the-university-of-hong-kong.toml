@@ -40,3 +40,23 @@ who = "All HKU staff and students"
 source = "https://commoncore.hku.hk/teaching/digital-tools/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Office apps (Word, Excel, PowerPoint) for PC, Mac and mobile."
+who = "Students and eligible staff"
+how = "Use the download link for students on the ITS Microsoft Office 365 page."
+limits = "Office ProPlus on up to 5 PCs or Macs; Office Mobile on up to 5 mobile devices."
+source = "https://its.hku.hk/software/microsoft-office-365/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "OneDrive for Business"
+category = "storage"
+summary = "Microsoft cloud storage for files, used with Office 365."
+who = "Students and eligible staff"
+source = "https://its.hku.hk/software/microsoft-office-365/"
+checked = 2026-12-31
+found_by = "script"

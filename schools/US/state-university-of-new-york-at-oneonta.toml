@@ -19,3 +19,13 @@ who = "Students."
 source = "https://suny.oneonta.edu/counseling-center/faqs"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Full Microsoft 365 suite of Office apps, web apps and mobile apps."
+who = "All students"
+limits = "Office for home use on up to 5 personal devices."
+source = "https://suny.oneonta.edu/its"
+checked = 2026-12-31
+found_by = "script"

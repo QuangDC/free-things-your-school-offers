@@ -27,3 +27,33 @@ summary = "Microsoft Office 365 apps that Avondale students can download and use
 who = "Avondale students"
 source = "https://libguides.avondale.edu.au/DigitalLiteracy/essentialsforuni"
 checked = 2026-12-30
+
+[[offers]]
+name = "Canva"
+category = "cloud"
+summary = "Online design tool with premium creativity features, including Affinity Studio access."
+who = "Avondale University students"
+how = "Open Canva from the Tech and Perks for Students page."
+source = "https://www.avondale.edu.au/tech-services/tech-and-perks-for-students/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "EndNote"
+category = "software"
+summary = "Reference manager to build a research library and cite sources in essays."
+who = "Avondale University students"
+how = "Open EndNote from the Tech and Perks for Students page."
+source = "https://www.avondale.edu.au/tech-services/tech-and-perks-for-students/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "ClickView"
+category = "cloud"
+summary = "Library of educational videos for teaching and learning."
+who = "Avondale University students"
+how = "Open ClickView from the Tech and Perks for Students page."
+source = "https://www.avondale.edu.au/tech-services/tech-and-perks-for-students/"
+checked = 2026-12-31
+found_by = "script"

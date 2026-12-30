@@ -3,13 +3,13 @@
 
 **Good for:** Following markets and companies, learning job skills. For Excel and PowerPoint, see Papers, notes and storage.
 
-247 offers · 224 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+254 offers · 229 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
 - [JMP Student Edition](https://www.jmp.com/en/academic/jmp-student-edition): Menu-driven statistics and data visualization software for Windows and macOS.
 
-## United States · 175 schools
+## United States · 179 schools
 
 - **Adelphi University**: [Wall Street Journal](https://www.adelphi.edu/library-services/) 🤖, [LinkedIn Learning video courses](https://www.adelphi.edu/it-services/linkedin-learning/) 🤖
 - **Angelo State University**: [Coursera](https://www.angelo.edu/academics/coursera.php) 🤖
@@ -36,10 +36,11 @@
 - **Centre College**: [LinkedIn Learning](https://careers.centre.edu/resources/linkedin-learning/) 🤖
 - **Cerro Coso Community College**: [LinkedIn Learning](https://www.cerrocoso.edu/services-and-resources/career-center/linkedin-learning-for-students.html) 🤖
 - **Claremont McKenna College**: [LinkedIn Learning](https://its.cmc.edu/solutions/platforms/linkedin-learning.html) 🤖, [Canva](https://its.cmc.edu/solutions/platforms/canva.html) 🤖
-- **College of Charleston**: [LinkedIn Learning courses](https://charleston.edu/career-center/students.php) 🤖
+- **College of Charleston**: [LinkedIn Learning courses](https://charleston.edu/career-center/students.php) 🤖, [Coursera Career Academy](https://charleston.edu/it/empowering-students.php) 🤖
 - **Colorado State University**: [LinkedIn Learning](https://ascsu.colostate.edu/on-campus-benefits/)
 - **Columbia-Greene Community College**: [Wall Street Journal](https://www.columbiagreene.edu/academics/library/collections/) 🤖
 - **Community College of Allegheny County**: [LinkedIn Learning course catalog](https://helpcenter.ccac.edu/121164-linkedin-learning/accessing-linkedin-learning) 🤖
+- **Concordia College - Moorhead**: [JMP](https://www.concordiacollege.edu/its) 🤖
 - **Connecticut College**: [LinkedIn Learning](https://www.conncoll.edu/library-information-technology/instructional-technology/technologies-for-teaching-and-learning/linkedin-learning/) 🤖
 - **CUNY Brooklyn College**: [LinkedIn Learning](https://students.brooklyn.edu/article-categories/linkedin-learning/) 🤖
 - **CUNY College of Staten Island**: [LinkedIn Learning](https://www.csi.cuny.edu/online-resources/linkedin-learning/linkedin-learning-faqs) 🤖
@@ -82,7 +83,7 @@
 - **Loyola Marymount University**: [LinkedIn Learning](https://careers.lmu.edu/) 🤖
 - **Madison Area Technical College**: [LinkedIn Learning online courses](https://libguides.madisoncollege.edu/LiL) 🤖
 - **Mansfield University of Pennsylvania**: [LinkedIn Learning](https://www.commonwealthu.edu/offices-directory/commonwealth-academic-technology-support-center/linkedin-learning) 🤖
-- **Marshall University**: [Coursera](https://www.marshall.edu/online/coursera/) 🤖
+- **Marshall University**: [Coursera](https://www.marshall.edu/online/coursera/) 🤖, [Qualtrics](https://www.marshall.edu/it/software) 🤖
 - **Maryville University**: [LinkedIn Learning for online undergraduates](https://online.maryville.edu/?p=36191) 🤖
 - **Massachusetts Institute of Technology**: [Wall Street Journal digital subscription](https://libguides.mit.edu/news/wsj)
 - **Middlebury College**: [Wall Street Journal](https://www.middlebury.edu/teaching-learning-research/ctlr-updates/rebecca-duras-19-writes-wsj-article-being-first-gen) 🤖
@@ -115,8 +116,10 @@
 - **Rochester Institute of Technology**: [LinkedIn Learning](https://infoguides.rit.edu/linkedinlearning), [JMP](https://www.rit.edu/its/software-personal-computers) 🤖
 - **Rockland Community College**: [LinkedIn Learning courses](https://sunyrockland.edu/about/human-resources/linkedin-learning/) 🤖
 - **Rutgers University**: [LinkedIn Learning](https://it.rutgers.edu/linkedin-learning/) 🤖
+- **Saint Cloud State University**: [JMP Pro](https://www.stcloudstate.edu/its/services/software/default.aspx) 🤖
 - **Saint Louis University**: [Wall Street Journal](https://www.slu.edu/business/current-students/wall-street-journal.php) 🤖
 - **School of the Art Institute of Chicago**: [LinkedIn Learning](https://www.saic.edu/crit/resources/linkedin-learning-online-training) 🤖
+- **Simmons University**: [LinkedIn Learning](https://internal.simmons.edu/students/technology/service-catalogue) 🤖
 - **Skidmore College**: [Canva Pro for students](https://libanswers.skidmore.edu/faq/409543) 🤖
 - **Skyline College**: [Wall Street Journal](https://guides.skylinecollege.edu/WSJ) 🤖
 - **Smith College**: [LinkedIn Learning](https://www.smith.edu/your-campus/offices-services/lazarus-center-career-development/resources/linkedin-learning-industry) 🤖
@@ -146,6 +149,7 @@
 - **University of California, Irvine**: [Wall Street Journal](https://www.lib.uci.edu/get-help/getting-started-at-the-libraries) 🤖
 - **University of California, Los Angeles**: [LinkedIn Learning via UCLA Anderson](https://www.anderson.ucla.edu/news-and-events/free-access-linkedin-learning) 🤖
 - **University of California, Riverside**: [LinkedIn Learning](https://careers.ucr.edu/linkedin-learning) 🤖
+- **University of California, Santa Barbara**: [JMP](https://www.software.ucsb.edu/software-catalog/jmp) 🤖
 - **University of Cincinnati**: [LinkedIn Learning](https://www.online.uc.edu/student-experience/career-professional-development.html), [Coursera for Campus](https://www.online.uc.edu/student-experience/career-professional-development.html)
 - **University of Colorado Boulder**: [LinkedIn Learning](https://oit.colorado.edu/support/it-learning/linkedin-learning) 🤖
 - **University of Delaware**: [LinkedIn Learning](https://www.udel.edu/content/udel/en/home/it/ask-it/for-students/technology-resources) 🤖, [Qualtrics](https://www.udel.edu/content/udel/en/home/it/ask-it/for-students/technology-resources) 🤖
@@ -187,8 +191,9 @@
 - **Yale University**: [LinkedIn Learning subscription](https://studenttechnology.yale.edu/new-students/free-and-discounted-software) 🤖
 - **Yeshiva University**: [Wall Street Journal](https://library.yu.edu/wsj) 🤖
 
-## Australia · 10 schools
+## Australia · 11 schools
 
+- **Avondale University**: [Canva](https://www.avondale.edu.au/tech-services/tech-and-perks-for-students/) 🤖
 - **Monash University**: [EViews](https://www.monash.edu/esolutions/software/catalogue), [JMP Student Edition](https://www.monash.edu/esolutions/software/catalogue), [Qualtrics](https://www.monash.edu/esolutions/software/catalogue), [Survey software for students](https://www.monash.edu/esolutions/software/catalogue)
 - **Swinburne University of Technology**: [LinkedIn Learning courses](https://www.swinburneonline.edu.au/linkedin-learning/)
 - **TAFE NSW**: [LinkedIn Learning](https://www.tafensw.edu.au/study/get-started/downloading-software)

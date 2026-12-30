@@ -46,3 +46,13 @@ who = "Students and staff."
 source = "https://libguides.southernct.edu/az/new-york-times-site"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Azure Dev Tools for Teaching"
+category = "software"
+summary = "Microsoft developer and course software installed on personal devices, at no cost."
+who = "Students, faculty and staff"
+limits = "Meant for instructional use on personal devices."
+source = "https://inside.southernct.edu/helpdesk/technical-support/software-support"
+checked = 2026-12-31
+found_by = "script"

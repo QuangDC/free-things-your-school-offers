@@ -19,3 +19,14 @@ who = "Students."
 source = "https://sdmiramar.edu/library/services/borrowtechnology"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "cloud"
+summary = "Office 365 web apps through the district login."
+who = "All faculty, staff and students"
+how = "Log in with your SDCCD login credentials"
+limits = "Web apps for students; installable app is for contract faculty and staff."
+source = "https://sdmiramar.edu/services/tech-services/software"
+checked = 2026-12-31
+found_by = "script"

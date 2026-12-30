@@ -20,3 +20,25 @@ how = "Check the posted tutor schedule and stop in. No appointment is needed."
 source = "https://wittenberg.edu/node/17825"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office apps (Word, Excel, PowerPoint, etc.) online or installed on personal devices."
+who = "Current students, faculty and staff"
+how = "Log in at portal.office.com with campus email and password; then Apps > Install Office."
+limits = "Install on up to 5 personal devices. Access ends when Wittenberg accounts end; back up OneDrive files before leaving."
+source = "https://www.wittenberg.edu/administration/informationtechnology/office-365"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "OneDrive"
+category = "storage"
+summary = "Online file storage for saving and sharing documents."
+who = "Current students, faculty and staff"
+how = "Access through the Office 365 portal with campus email and password."
+limits = "Files need internet to open. Access ends when Wittenberg accounts end."
+source = "https://www.wittenberg.edu/administration/informationtechnology/office-365"
+checked = 2026-12-31
+found_by = "script"

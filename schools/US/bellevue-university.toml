@@ -19,3 +19,14 @@ who = "Students."
 source = "https://library.bellevue.edu/about/faq/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Word, Excel, PowerPoint, Outlook and other Office apps that students can install on their own computers."
+who = "Bellevue University students"
+how = "Sign in at bruinconnect.bellevue.edu with student ID and Bruin Connect password, then use Microsoft 365 or install the apps."
+limits = "Apps (except web Outlook) removed 120 days after last class. Not installable on Chromebooks or Linux."
+source = "https://www.bellevue.edu/student-experience/academic-services/bruin-support/bruin-support-articles/kA34z000000USzyCAG"
+checked = 2026-12-31
+found_by = "script"

@@ -10,3 +10,25 @@ who = "Students."
 source = "https://www.clinton.edu/student-life/additional-resources/transportation.php"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Office desktop apps (Word, Excel, PowerPoint) installed on personal devices."
+who = "Currently enrolled students"
+how = "Log into Microsoft 365 and click the Install Software link in the upper right corner."
+limits = "Only enrolled students; up to 5 copies; access lasts two months after graduation."
+source = "https://www.clinton.edu/IT/faq-students.php"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "OneDrive"
+category = "storage"
+summary = "Cloud file storage with 1 TB for students, usable from Office apps."
+who = "Currently enrolled students"
+how = "Log into Microsoft 365 with your students.clinton.edu email address."
+limits = "Only currently enrolled students; access lasts two months after graduation."
+source = "https://www.clinton.edu/IT/faq-students.php"
+checked = 2026-12-31
+found_by = "script"

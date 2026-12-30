@@ -30,3 +30,25 @@ limits = "Short-term counseling; access details are in delaGATE."
 source = "https://www.dccc.edu/student-support-services/counseling-services/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Office apps and college email for students and alumni."
+who = "All students and alumni"
+how = "Use your DCCC college account"
+limits = "Access ends 1 year after your last completed course; data is then processed for deletion"
+source = "https://www.dccc.edu/about-dccc/office-of-information-technology/college-account-lifecycle/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Google Workspace"
+category = "cloud"
+summary = "Google email, documents and cloud tools for students and alumni."
+who = "All students and alumni"
+how = "Use your DCCC college account"
+limits = "Access ends 1 year after your last completed course; data is then processed for deletion"
+source = "https://www.dccc.edu/about-dccc/office-of-information-technology/college-account-lifecycle/"
+checked = 2026-12-31
+found_by = "script"

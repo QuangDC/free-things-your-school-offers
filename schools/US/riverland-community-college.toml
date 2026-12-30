@@ -37,3 +37,12 @@ who = "Students."
 source = "https://www.riverland.edu/student-services/mental-health/index.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Word, Excel, PowerPoint and other Microsoft 365 tools, downloaded at no cost."
+who = "Riverland students"
+source = "https://www.riverland.edu/departments/technology-and-learning-resources/computer-recommendations/index.html"
+checked = 2026-12-31
+found_by = "script"

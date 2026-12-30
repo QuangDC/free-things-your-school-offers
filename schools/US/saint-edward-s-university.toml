@@ -19,3 +19,24 @@ who = "Students."
 source = "https://www.stedwards.edu/campus-life/student-support/campus-safety/parking-commute-options"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Zoom"
+category = "cloud"
+summary = "Video meetings and classes, with cloud recording of meetings."
+who = "St. Edward's students, faculty and staff"
+how = "Provided by the university; request training via Instructional Technology."
+source = "https://support.stedwards.edu/TDClient/96/Portal/KB/ArticleDet?ID=1101"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "SPSS Statistics"
+category = "software"
+summary = "Statistical analysis software for working with data."
+who = "Students"
+how = "Listed in the Technology Discounts article on the St. Edward's IT support site."
+limits = "Offered for students only."
+source = "https://support.stedwards.edu/TDClient/96/Portal/KB/ArticleDet?ID=1125"
+checked = 2026-12-31
+found_by = "script"

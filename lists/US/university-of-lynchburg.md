@@ -1,13 +1,13 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # University of Lynchburg
 
-**5 offers** · [School website](https://www.lynchburg.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/university-of-lynchburg.toml)
+**6 offers** · [School website](https://www.lynchburg.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/university-of-lynchburg.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 4
+## Software and subscriptions · 5
 
-[LinkedIn Learning](https://www.lynchburg.edu/linkedin-learning-available-at-no-cost-to-lynchburg-students-faculty-and-staff/), [Microsoft 365](https://www.lynchburg.edu/student-life/student-services/), [New York Times](https://libraryguides.lynchburg.edu/printpubs), [TimelyCare](https://www.lynchburg.edu/university-of-lynchburg-partners-with-timelycare-to-provide-additional-health-and-well-being-services/)
+[G Suite for Education](https://www.lynchburg.edu/about/information-technology-and-resources/student-services/), [LinkedIn Learning](https://www.lynchburg.edu/linkedin-learning-available-at-no-cost-to-lynchburg-students-faculty-and-staff/), [Microsoft 365](https://www.lynchburg.edu/student-life/student-services/), [New York Times](https://libraryguides.lynchburg.edu/printpubs), [TimelyCare](https://www.lynchburg.edu/university-of-lynchburg-partners-with-timelycare-to-provide-additional-health-and-well-being-services/)
 
 Details for each one are under its field below.
 
@@ -30,3 +30,7 @@ Details for each one are under its field below.
 ## Health, counselling and gym · 1
 
 - **[TimelyCare](https://www.lynchburg.edu/university-of-lynchburg-partners-with-timelycare-to-provide-additional-health-and-well-being-services/)**: Online counselling and health support. *For: Students.* Checked 2026-12-30 ✅ 🤖
+
+## Everything else · 1
+
+- **[G Suite for Education](https://www.lynchburg.edu/about/information-technology-and-resources/student-services/)**: Student Google services: Drive (unlimited storage), Calendar, Sites and more. IT cannot recover lost or accidentally deleted files from Google Drive. *For: Students.* Checked 2026-12-31 ❔ 🤖

@@ -19,3 +19,12 @@ who = "CVCC students"
 source = "https://centralvirginia.edu/career-services"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office apps such as Word, Excel and PowerPoint, provided through the college system."
+who = "VCCS students"
+source = "https://centralvirginia.edu/technology-support"
+checked = 2026-12-31
+found_by = "script"

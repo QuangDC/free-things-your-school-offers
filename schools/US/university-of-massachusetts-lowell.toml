@@ -79,3 +79,53 @@ how = "Show your UCard at the event."
 source = "https://www.uml.edu/news/stories/2024/financial-life-hacks-for-river-hawks.aspx"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Copilot Chat"
+category = "ai"
+summary = "Microsoft 365 AI assistant for questions, summaries and drafting text."
+who = "Active faculty, staff and students"
+how = "See the Generative Artificial Intelligence page on the UML IT site."
+source = "https://www.uml.edu/it"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "LabVIEW"
+category = "software"
+summary = "Engineering system design and test software."
+who = "Active faculty, staff, and enrolled students"
+how = "Find it on the UML IT Software page."
+source = "https://www.uml.edu/it/software/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Multisim"
+category = "software"
+summary = "Circuit simulation software for electronics."
+who = "Active faculty, staff, and enrolled students"
+how = "Find it on the UML IT Software page."
+source = "https://www.uml.edu/it/software/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Mathematica"
+category = "software"
+summary = "Technical computing and mathematics software."
+who = "Active faculty, staff, and enrolled students"
+how = "Find it on the UML IT Software page."
+source = "https://www.uml.edu/it/software/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "SOLIDWORKS"
+category = "software"
+summary = "3D CAD design software for engineering."
+who = "Active faculty, staff, and enrolled students"
+how = "Find it on the UML IT Software page."
+source = "https://www.uml.edu/it/software/"
+checked = 2026-12-31
+found_by = "script"

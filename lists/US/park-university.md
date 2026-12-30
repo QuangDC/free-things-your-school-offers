@@ -1,9 +1,19 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Park University
 
-**3 offers** · [School website](https://www.park.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/park-university.toml)
+**5 offers** · [School website](https://www.park.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/park-university.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
+
+## Software and subscriptions · 2
+
+[Sage 50](https://www.park.edu/current-students/information-technology-services/virtual-desktops-apps/), [SPSS Statistics](https://www.park.edu/current-students/information-technology-services/virtual-desktops-apps/)
+
+Details for each one are under its field below.
+
+## Science, maths and data · 1
+
+- **[SPSS Statistics](https://www.park.edu/current-students/information-technology-services/virtual-desktops-apps/)**: Statistics software you open remotely through Park's virtual apps. Only apps for your major or coursework. Access depends on class attendance. Save work locally. Connect to Virtual Applications via Citrix Workspace with your Park username. *For: Students with a Park username, for their course apps.* Checked 2026-12-31 ❔ 🤖
 
 ## Laptops and equipment to borrow · 1
 
@@ -16,3 +26,7 @@
 ## Health, counselling and gym · 1
 
 - **[Counselling](https://www.park.edu/life-park/counseling-center-health-services/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+
+## Everything else · 1
+
+- **[Sage 50](https://www.park.edu/current-students/information-technology-services/virtual-desktops-apps/)**: Accounting software you open remotely through Park's virtual apps. Only apps for your major or coursework. Access depends on class attendance. Save work locally. Connect to Virtual Applications via Citrix Workspace with your Park username. *For: Students with a Park username, for their course apps.* Checked 2026-12-31 ❔ 🤖

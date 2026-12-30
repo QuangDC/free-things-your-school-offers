@@ -19,3 +19,14 @@ who = "Students."
 source = "https://www.southwest.tn.edu:443/student-life/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Latest Microsoft Office suite, used online or downloaded to personal devices."
+who = "Students and faculty"
+how = "Use the Office 365 portal link on the IT services software page."
+limits = "Install only on personally owned devices, not work computers."
+source = "https://www.southwest.tn.edu/information-technology-services/computer-software-offerings/"
+checked = 2026-12-31
+found_by = "script"

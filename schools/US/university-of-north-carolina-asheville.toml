@@ -29,3 +29,14 @@ how = "Follow the Office 365 access guide on the ITS knowledge base."
 source = "https://kb.unca.edu/kb/student-personal-computer-recommendations"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "MATLAB"
+category = "software"
+summary = "Math and programming software, installable on campus or personal computers."
+who = "All UNCA students"
+how = "Install from Software Center or Self Service on campus, or from Mathworks.com with UNCA sign-in."
+limits = "Works offline for several weeks before needing a new sign-in; sign out on shared computers."
+source = "https://kb.unca.edu/kb/matlab-campus-license"
+checked = 2026-12-31
+found_by = "script"

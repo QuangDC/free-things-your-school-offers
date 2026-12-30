@@ -28,3 +28,23 @@ who = "Students."
 source = "https://www.umt.edu/student-life/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "SPSS Statistics"
+category = "software"
+summary = "Statistics software for data analysis."
+who = "UM and UM Western students"
+limits = "Access covers computer labs and personal devices."
+source = "https://umt.teamdynamix.com/TDClient/2032/Portal/Requests/ServiceCatalog?CategoryID=8394"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Maple"
+category = "software"
+summary = "Symbolic and numeric math software and programming environment."
+who = "Faculty and students (limited licences)"
+limits = "Limited number of network licenses."
+source = "https://umt.teamdynamix.com/TDClient/2032/Portal/Requests/ServiceCatalog?CategoryID=8394"
+checked = 2026-12-31
+found_by = "script"

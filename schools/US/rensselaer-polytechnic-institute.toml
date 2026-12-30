@@ -37,3 +37,14 @@ who = "RPI students"
 source = "https://eng.rpi.edu/students/advising/school-engineering-advising-resources/faqs-forms"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "ChatGPT"
+category = "ai"
+summary = "AI chatbot for coursework, research and professional tasks."
+who = "Lally School students"
+how = "Create a ChatGPT account with your RPI email, then sign in with RPI credentials to authenticate."
+limits = "Use under RPI's approved use agreement and course academic integrity rules."
+source = "https://lally.rpi.edu/student-life"
+checked = 2026-12-31
+found_by = "script"

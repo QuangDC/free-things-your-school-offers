@@ -1,9 +1,19 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Cypress College
 
-**4 offers** · [School website](https://www.cypresscollege.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/cypress-college.toml)
+**5 offers** · [School website](https://www.cypresscollege.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/cypress-college.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
+
+## Software and subscriptions · 1
+
+[SPSS Statistics](https://www.cypresscollege.edu/my-software-hub/)
+
+Details for each one are under its field below.
+
+## Science, maths and data · 1
+
+- **[SPSS Statistics](https://www.cypresscollege.edu/my-software-hub/)**: Statistics software that students can download from the college software hub. Click Download Software (Get SPSS v29) on My Software Hub. *For: Students (Cypress Student Software).* Checked 2026-12-31 ❔ 🤖
 
 ## Help with classes · 1
 

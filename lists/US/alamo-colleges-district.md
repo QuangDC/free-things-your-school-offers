@@ -1,19 +1,23 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Alamo Colleges District
 
-**6 offers** · [School website](https://www.alamo.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/alamo-colleges-district.toml)
+**7 offers** · [School website](https://www.alamo.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/alamo-colleges-district.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 1
+## Software and subscriptions · 2
 
-[TimelyCare](http://www.alamo.edu/experience-the-alamo-colleges/current-students/student-opportunities/advocacy-centers/mental-health-resources/)
+[Microsoft 365](https://www.alamo.edu/its), [TimelyCare](http://www.alamo.edu/experience-the-alamo-colleges/current-students/student-opportunities/advocacy-centers/mental-health-resources/)
 
 Details for each one are under its field below.
 
 ## Design, art, film and media · 1
 
 - **[3 for Free museum admission](https://www.alamo.edu/3forfree)**: Free entry to the McNay, the San Antonio Museum of Art and the Witte Museum in San Antonio. Paid exhibitions at the McNay are not included. Show your Alamo Colleges ID at the museum. *For: Students and employees of the district's five colleges.* Also for: Writing, languages, journalism and humanities, Museums, films, sport and fun. Checked 2026-12-30 ✅
+
+## Papers, notes and storage · 1
+
+- **[Microsoft 365](https://www.alamo.edu/its)**: Full Microsoft Office suite for documents, spreadsheets and presentations. *For: Every student, faculty and staff member.* Checked 2026-12-31 ❔ 🤖
 
 ## Laptops and equipment to borrow · 1
 

@@ -48,3 +48,95 @@ limits = "To store or share OneNote notebooks online, you need a Microsoft accou
 source = "https://bookstack.clarkson.edu/books/general-knowledge-base/page/microsoft-office-365-for-education-create-account"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Abaqus"
+category = "software"
+summary = "Engineering simulation software for finite element analysis."
+who = "Clarkson students and teachers"
+how = "Install from AppsAnywhere, the web-based store for licensed software."
+source = "https://bookstack.clarkson.edu/books/general-knowledge-base/page/software-for-home-use"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "AutoCAD"
+category = "software"
+summary = "Computer-aided design (CAD) software for drawing and modeling."
+who = "Clarkson students and teachers"
+how = "Install from AppsAnywhere, the web-based store for licensed software."
+source = "https://bookstack.clarkson.edu/books/general-knowledge-base/page/software-for-home-use"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "ArcGIS"
+category = "software"
+summary = "Mapping and geographic information system (GIS) software."
+who = "Clarkson students and teachers"
+how = "Install from AppsAnywhere, the web-based store for licensed software."
+source = "https://bookstack.clarkson.edu/books/general-knowledge-base/page/software-for-home-use"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Isight"
+category = "software"
+summary = "Engineering design and simulation workflow software."
+who = "Clarkson students and teachers"
+how = "Install from AppsAnywhere, the web-based store for licensed software."
+source = "https://bookstack.clarkson.edu/books/general-knowledge-base/page/software-for-home-use"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "MATLAB"
+category = "software"
+summary = "Numerical computing and programming software."
+who = "Clarkson students and teachers"
+how = "Install from AppsAnywhere, the web-based store for licensed software."
+source = "https://bookstack.clarkson.edu/books/general-knowledge-base/page/software-for-home-use"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Origin"
+category = "software"
+summary = "Software for scientific data analysis and graphing."
+who = "Clarkson students and teachers"
+how = "Install from AppsAnywhere, the web-based store for licensed software."
+source = "https://bookstack.clarkson.edu/books/general-knowledge-base/page/software-for-home-use"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "SPSS Statistics"
+category = "software"
+summary = "Statistics software for data analysis."
+who = "Clarkson students and teachers"
+how = "Install from AppsAnywhere, the web-based store for licensed software."
+source = "https://bookstack.clarkson.edu/books/general-knowledge-base/page/software-for-home-use"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Microsoft Project"
+category = "software"
+summary = "Project planning and scheduling software."
+who = "Current Clarkson students and teachers"
+how = "To get started with Microsoft Azure, enter your clarkson.edu email address here."
+limits = "Current students and teachers only. Windows-only, no Mac version."
+source = "https://bookstack.clarkson.edu/books/general-knowledge-base/page/software-for-home-use"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Visio"
+category = "software"
+summary = "Diagram and flowchart drawing software."
+who = "Current Clarkson students and teachers"
+how = "To get started with Microsoft Azure, enter your clarkson.edu email address here."
+limits = "Current students and teachers only."
+source = "https://bookstack.clarkson.edu/books/general-knowledge-base/page/software-for-home-use"
+checked = 2026-12-31
+found_by = "script"

@@ -3,7 +3,7 @@
 
 **Good for:** Statistics, modelling, maps, chemistry drawings, thesis data.
 
-274 offers · 122 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+305 offers · 138 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -20,7 +20,7 @@
 - [PopSQL Premium](https://education.github.com/pack): Write and share database queries.
 - [Appfigures](https://education.github.com/pack): Statistics about apps in the app stores.
 
-## United States · 83 schools
+## United States · 98 schools
 
 - **Augusta University**: [JMP](https://www.augusta.edu/it/software.php) 🤖, [NVivo](https://www.augusta.edu/it/software.php) 🤖
 - **Boston College**: [ArcGIS](https://www.bc.edu/content/bc-web/offices/its/services/research-services/software.html) 🤖, [Mathematica](https://www.bc.edu/content/bc-web/offices/its/services/research-services/software.html) 🤖, [MATLAB](https://www.bc.edu/content/bc-web/offices/its/services/research-services/software.html) 🤖, [Qualtrics](https://www.bc.edu/content/bc-web/offices/its/services/research-services/software.html) 🤖
@@ -31,12 +31,17 @@
 - **California State University, San Bernardino**: [Mathematica](https://www.csusb.edu/its/software/student-software) 🤖
 - **Central Washington University**: [SPSS Statistics](https://www.cwu.edu/about/offices/information-services/computer-support-services/computer-software/licensed-software-for-faculty-students.php) 🤖, [Mathematica](https://www.cwu.edu/about/offices/information-services/computer-support-services/computer-software/licensed-software-for-faculty-students.php) 🤖
 - **Century College**: [Maple](https://www.century.edu/support-services/campus-technology-resources/) 🤖
+- **Claremont Graduate University**: [SPSS Statistics](https://my.cgu.edu/it/academic-support/software-applications/discounts/) 🤖, [SAS](https://my.cgu.edu/it/academic-support/software-applications/discounts/) 🤖, [MATLAB](https://my.cgu.edu/it/academic-support/software-applications/) 🤖
 - **Clark University**: [NVivo](https://www.clarku.edu/information-technology-services/software/) 🤖, [SPSS Statistics](https://www.clarku.edu/information-technology-services/software/) 🤖
+- **Clarkson University**: [ArcGIS](https://bookstack.clarkson.edu/books/general-knowledge-base/page/software-for-home-use) 🤖, [MATLAB](https://bookstack.clarkson.edu/books/general-knowledge-base/page/software-for-home-use) 🤖, [SPSS Statistics](https://bookstack.clarkson.edu/books/general-knowledge-base/page/software-for-home-use) 🤖
 - **Colgate University**: [MATLAB](https://www.colgate.edu/about/campus-services-and-resources/software) 🤖, [Mathematica](https://www.colgate.edu/about/campus-services-and-resources/software) 🤖, [SPSS Statistics](https://www.colgate.edu/about/campus-services-and-resources/software) 🤖, [Stata](https://www.colgate.edu/about/campus-services-and-resources/software) 🤖
 - **College of Wooster**: [SPSS Statistics](https://inside.wooster.edu/technology/knowledge-base/available-software/) 🤖, [Stata](https://inside.wooster.edu/technology/knowledge-base/available-software/) 🤖
+- **Concordia College - Moorhead**: [Mathematica](https://www.concordiacollege.edu/its) 🤖, [JMP](https://www.concordiacollege.edu/its) 🤖
 - **Contra Costa College**: [Semester-long Chromebook, hotspot and calculator loans](https://www.contracosta.edu/student-support/basic-needs/technology-resources/)
 - **Cornell University**: [GraphPad Prism](https://library.weill.cornell.edu/research-support/library-scientific-software-hub) 🤖, [ArcGIS](https://library.weill.cornell.edu/research-support/library-scientific-software-hub) 🤖
 - **CUNY Kingsborough Community College**: [MATLAB](https://www.kbcc.cuny.edu/its/services.html) 🤖, [Wolfram Mathematica](https://www.kbcc.cuny.edu/its/services.html) 🤖
+- **Cypress College**: [SPSS Statistics](https://www.cypresscollege.edu/my-software-hub/) 🤖
+- **Elizabethtown College**: [ChemDraw](https://www.etown.edu/offices/its/Computer_Discounts.aspx) 🤖
 - **Florida Atlantic University**: [Minitab](https://helpdesk.fau.edu/TDClient/2061/Portal/KB/Article/128343/Campus-Licensed-Software) 🤖, [SPSS Statistics](https://helpdesk.fau.edu/TDClient/2061/Portal/KB/Article/128343/Campus-Licensed-Software) 🤖, [Qualtrics](https://helpdesk.fau.edu/TDClient/2061/Portal/KB/Article/128343/Campus-Licensed-Software) 🤖, [Mathematica](https://helpdesk.fau.edu/TDClient/2061/Portal/KB/Article/128343/Campus-Licensed-Software) 🤖
 - **Florida State University**: [MATLAB](https://its.fsu.edu/services/it-professional-services/myfsuvlab) 🤖, [SPSS Statistics](https://its.fsu.edu/services/it-professional-services/myfsuvlab) 🤖, [SPSS Amos](https://its.fsu.edu/services/it-professional-services/myfsuvlab) 🤖, [SAS](https://its.fsu.edu/services/it-professional-services/myfsuvlab) 🤖, [Stata](https://its.fsu.edu/services/it-professional-services/myfsuvlab) 🤖, [NVivo](https://its.fsu.edu/services/it-professional-services/myfsuvlab) 🤖, [Minitab](https://its.fsu.edu/services/it-professional-services/myfsuvlab) 🤖, [JMP Pro](https://its.fsu.edu/services/it-professional-services/myfsuvlab) 🤖, [Maple](https://its.fsu.edu/services/it-professional-services/myfsuvlab) 🤖
 - **Fort Hays State University**: [SPSS Statistics](https://www.fhsu.edu/tigertech/software/) 🤖
@@ -49,6 +54,7 @@
 - **Loyola University Chicago**: [MATLAB](https://www.luc.edu/its/learningtechnologies/academicresearchtechnologies/matlab/) 🤖
 - **Mansfield University of Pennsylvania**: [Mathematica](https://helpdesk.commonwealthu.edu/TDClient/66/Portal/KB/Article/3452/Personal-Computer-Software-Purchasing-Info) 🤖
 - **Marquette University**: [MATLAB and Simulink](https://www.marquette.edu/engineering/coetech/engineering-software.php) 🤖
+- **Marshall University**: [MATLAB](https://www.marshall.edu/it/software) 🤖, [Qualtrics](https://www.marshall.edu/it/software) 🤖
 - **Massachusetts Institute of Technology**: [Adobe Creative Cloud, MATLAB, SolidWorks and other software](https://ist.mit.edu/start-students)
 - **Middlebury College**: [Stata](https://www.middlebury.edu/information-technology-services/services/software/software-personally-owned-computers) 🤖, [Mathematica](https://www.middlebury.edu/information-technology-services/services/software/software-personally-owned-computers) 🤖
 - **North Carolina Agricultural and Technical State University**: [Creative and engineering software by remote access](https://www.ncat.edu/library/computing.php)
@@ -58,14 +64,18 @@
 - **Oberlin College**: [Mathematica](https://www.oberlin.edu/cit/software-downloads) 🤖
 - **Oklahoma State University**: [ArcGIS Pro mapping software and training](https://info.library.okstate.edu/dsc/software)
 - **Pacific Lutheran University**: [SPSS Statistics](https://kb.plu.edu/software-licenses) 🤖, [Qualtrics](https://kb.plu.edu/software-licenses) 🤖
+- **Park University**: [SPSS Statistics](https://www.park.edu/current-students/information-technology-services/virtual-desktops-apps/) 🤖
 - **Reed College**: [ArcGIS copy for one year](https://www.reed.edu/it/help/software/gis.html) 🤖, [Mathematica](https://www.reed.edu/it/help/software/index.html) 🤖
 - **Rochester Institute of Technology**: [JMP](https://www.rit.edu/its/software-personal-computers) 🤖, [MATLAB](https://www.rit.edu/its/software-personal-computers) 🤖, [Minitab](https://www.rit.edu/its/software-personal-computers) 🤖, [SAS](https://www.rit.edu/its/software-personal-computers) 🤖
 - **Roosevelt University**: [SPSS and Mathematica via Remote Lab](https://mobile.roosevelt.edu/students/new_student_tech_guide/index) 🤖
 - **Rowan University**: [MATLAB, Simulink and Microsoft 365](https://irt.rowan.edu/service-catalog/software/downloads/)
+- **Saint Cloud State University**: [JMP Pro](https://www.stcloudstate.edu/its/services/software/default.aspx) 🤖, [Maple](https://www.stcloudstate.edu/its/services/software/default.aspx) 🤖, [SAS](https://www.stcloudstate.edu/its/services/software/default.aspx) 🤖, [SPSS Statistics](https://www.stcloudstate.edu/its/services/software/default.aspx) 🤖
+- **Saint Edward's University**: [SPSS Statistics](https://support.stedwards.edu/TDClient/96/Portal/KB/ArticleDet?ID=1125) 🤖
 - **Schiller International University**: [SAS software for students](https://www.schiller.edu/programs/master-of-science-in-data-science/) 🤖
 - **Shippensburg University of Pennsylvania**: [MATLAB](https://www.ship.edu/about/offices/technology/software2/students/) 🤖, [NVivo](https://www.ship.edu/about/offices/technology/software2/students/) 🤖, [SPSS Statistics](https://www.ship.edu/about/offices/technology/software2/students/) 🤖, [Minitab](https://www.ship.edu/about/offices/technology/student/software_access/) 🤖
 - **South Dakota State University**: [MATLAB](https://www.sdstate.edu/information-technology/technology-support-desk/student-software) 🤖
 - **Southeast Missouri State University**: [ArcGIS](https://it.semo.edu/TDClient/93/IT/KB/Category/255/Software-Installation-Troubleshooting) 🤖, [SPSS Statistics](https://it.semo.edu/TDClient/93/IT/KB/Category/255/Software-Installation-Troubleshooting) 🤖
+- **Southern Methodist University**: [SAS](https://www.smu.edu/OIT/Services/StudentSoftwareInstalls) 🤖
 - **State University of New York at Farmingdale**: [Qualtrics](https://support.farmingdale.edu/TDClient/277/Portal/Requests/ServiceCatalog/Category/2230/Software-for-Home-Use) 🤖
 - **Sweet Briar College**: [JMP](https://www.sbc.edu/technology-services/resources/) 🤖
 - **The University of Arizona**: [ChemDraw](https://lib.arizona.edu/study/tech/software) 🤖, [MATLAB](https://lib.arizona.edu/study/tech/software) 🤖
@@ -77,13 +87,17 @@
 - **Towson University**: [Planetarium shows](https://www.towson.edu/news/articles/2025/tiger-perks.html)
 - **University of Arkansas**: [Student Technology Center and Digital Media Lab loans](https://librariesblog.uark.edu/free-resources-at-the-university-of-arkansas-i-wish-i-knew-about-as-a-freshman/)
 - **University of California, Riverside**: [LabVIEW](https://its.ucr.edu/blog/2024/09/20/student-technology-fee-offers-tech-tools-and-services-all-highlanders) 🤖, [ArcGIS](https://its.ucr.edu/blog/2024/09/20/student-technology-fee-offers-tech-tools-and-services-all-highlanders) 🤖, [MATLAB](https://its.ucr.edu/blog/2024/09/20/student-technology-fee-offers-tech-tools-and-services-all-highlanders) 🤖
+- **University of California, Santa Barbara**: [MATLAB](https://www.software.ucsb.edu/software-catalog/matlab) 🤖, [JMP](https://www.software.ucsb.edu/software-catalog/jmp) 🤖
 - **University of Delaware**: [Qualtrics](https://www.udel.edu/content/udel/en/home/it/ask-it/for-students/technology-resources) 🤖
 - **University of Houston**: [MATLAB](https://www.uh.edu/infotech/services/softwaresc/) 🤖, [Mathematica](https://www.uh.edu/infotech/services/softwaresc/) 🤖
 - **University of Louisville**: [Supplies for Success, Free Store and Hire Attire](https://student.louisville.edu/student-success-center/savyguide), [MATLAB](https://louisville.edu/its/services/software) 🤖
 - **University of Massachusetts Boston**: [MATLAB with 16 modules](http://www.umb.edu/it/software-systems/student-it-discounts/) 🤖, [Mathematica through Wolfram agreement](http://www.umb.edu/it/software-systems/student-it-discounts/) 🤖, [NVivo](http://www.umb.edu/it/software-systems/student-it-discounts/) 🤖
+- **University of Massachusetts Lowell**: [LabVIEW](https://www.uml.edu/it/software/) 🤖, [Mathematica](https://www.uml.edu/it/software/) 🤖
 - **University of Missouri**: [SPSS Statistics](https://doit.missouri.edu/services/software/supported-software/) 🤖, [SAS](https://doit.missouri.edu/services/software/supported-software/) 🤖
+- **University of Montana**: [SPSS Statistics](https://umt.teamdynamix.com/TDClient/2032/Portal/Requests/ServiceCatalog?CategoryID=8394) 🤖, [Maple](https://umt.teamdynamix.com/TDClient/2032/Portal/Requests/ServiceCatalog?CategoryID=8394) 🤖
 - **University of New Hampshire**: [Library of Things, including a telescope](https://library.unh.edu/services/computers-printing/equipment)
 - **University of New Orleans**: [Qualtrics](https://www.lsuneworleans.edu/it/software) 🤖
+- **University of North Carolina Asheville**: [MATLAB](https://kb.unca.edu/kb/matlab-campus-license) 🤖
 - **University of North Texas**: [Willis Library equipment desk](https://guides.library.unt.edu/equipment-guide/checkout-info), [SPSS Statistics](https://it.unt.edu/helpdesk/software-downloads.html) 🤖, [SAS](https://it.unt.edu/helpdesk/software-downloads.html) 🤖, [MATLAB and Simulink](https://it.unt.edu/helpdesk/software-downloads.html) 🤖, [Mathematica](https://it.unt.edu/helpdesk/software-downloads.html) 🤖, [Qualtrics](https://it.unt.edu/helpdesk/software-downloads.html) 🤖
 - **University of Pennsylvania**: [Penn Software Licensing (MATLAB, SPSS, Qualtrics)](https://www.med.upenn.edu/bgs/research-resources-and-policies.html) 🤖
 - **University of Rochester**: [ArcGIS](https://tech.rochester.edu/software/arcgis/) 🤖
@@ -102,6 +116,7 @@
 - **Wayne State University**: [SPSS for Students](https://shop.prod.wayne.edu/helpdesk/helpdesk/faq)
 - **Western Kentucky University**: [SPSS software license](https://td.wku.edu/TDClient/34/Portal/KB/Article/2346/SPSS-License-Cost) 🤖
 - **Wichita State University**: [ArcGIS](https://www.wichita.edu/services/its/userservices/StudentResources.php) 🤖
+- **Widener University**: [SPSS Statistics](https://widener.teamdynamix.com/TDClient/59/Portal/KB/Category/4199/Software-Licenses) 🤖, [MATLAB](https://widener.teamdynamix.com/TDClient/59/Portal/KB/Category/4199/Software-Licenses) 🤖, [NVivo](https://widener.teamdynamix.com/TDClient/59/Portal/KB/Category/4199/Software-Licenses) 🤖
 - **Wilmington University**: [Adobe Creative Suite and SPSS virtual lab](https://www.wilmu.edu/techres/online-software-access-for-students.aspx) 🤖
 - **Winthrop University**: [Mathematica](https://www.winthrop.edu/technology/student-laptops.aspx) 🤖
 - **Wright State University**: [MATLAB](https://www.wright.edu/information-technology/matlab-software) 🤖
@@ -120,7 +135,7 @@
 - **UNSW Sydney**: [ChemDraw](https://www.unsw.edu.au/myit/services/software-applications/software-study), [LabVIEW](https://www.unsw.edu.au/myit/services/software-applications/software-study) 🤖, [ArcGIS Pro](https://www.unsw.edu.au/myit/services/software-applications/software-study) 🤖
 - **Victoria University**: [MATLAB and Simulink](https://www.vu.edu.au/about-vu/facilities-services-retail/services-retail/it-services/download-apps-software)
 
-## United Kingdom · 18 schools
+## United Kingdom · 19 schools
 
 - **Edinburgh Napier University**: [NVivo](https://my.napier.ac.uk/it-support/how-do-i/software) 🤖
 - **Goldsmiths, University of London**: [NVivo](https://www.gold.ac.uk/it/apps/) 🤖, [SPSS Statistics](https://www.gold.ac.uk/it/apps/) 🤖, [MATLAB](https://www.gold.ac.uk/it/apps/) 🤖
@@ -130,6 +145,7 @@
 - **Manchester Metropolitan University**: [Self-service laptop loans (Windows and Mac)](https://www.mmu.ac.uk/about-us/professional-services/itd/devices/laptop-loans)
 - **Newcastle University**: [Site-licensed software marked free (MATLAB, SPSS, NVivo)](https://services.ncl.ac.uk/itservice/core-services/softwaredeals/student/), [ArcGIS](https://services.ncl.ac.uk/itservice/core-services/softwaredeals/student/) 🤖, [ChemDraw](https://services.ncl.ac.uk/itservice/core-services/softwaredeals/student/) 🤖, [JMP](https://services.ncl.ac.uk/itservice/core-services/softwaredeals/student/) 🤖, [LabVIEW](https://services.ncl.ac.uk/itservice/core-services/softwaredeals/student/) 🤖, [Maple](https://services.ncl.ac.uk/itservice/core-services/softwaredeals/student/) 🤖, [Minitab](https://services.ncl.ac.uk/itservice/core-services/softwaredeals/student/) 🤖, [SAS](https://services.ncl.ac.uk/itservice/core-services/softwaredeals/student/) 🤖
 - **Roehampton University of Surrey**: [SPSS statistics software](https://libraryfaqs.roehampton.ac.uk/faq/229568)
+- **Scotland's Rural College (SRUC)**: [ArcGIS](https://www.sruc.ac.uk/study-with-us/student-life/student-support/it-support/) 🤖
 - **Swansea University**: [SPSS Statistics](https://hwb.swansea.ac.uk/it-services/software-enquiry/) 🤖, [SPSS Amos](https://hwb.swansea.ac.uk/it-services/software-enquiry/) 🤖, [NVivo](https://hwb.swansea.ac.uk/it-services/software-enquiry/) 🤖, [Mathematica](https://hwb.swansea.ac.uk/it-services/software-enquiry/) 🤖, [MATLAB](https://hwb.swansea.ac.uk/it-services/software-enquiry/) 🤖
 - **University of Bath**: [SPSS Statistics](https://www.bath.ac.uk/guides/getting-it-software) 🤖
 - **University of Bristol**: [MATLAB](https://www.bristol.ac.uk/cmm/software/realcom/) 🤖, [NVivo qualitative analysis](http://www.bristol.ac.uk/doctoral-college/ppd/working-with-data/)
@@ -139,7 +155,7 @@
 - **University of Hertfordshire**: [NVivo research software](https://ask.herts.ac.uk/software-availability-at-uh) 🤖, [SPSS Statistics](https://ask.herts.ac.uk/software-availability-at-uh) 🤖
 - **University of Hull**: [IBM SPSS Statistics download](https://libguides.hull.ac.uk/dataanalysis/SPSS) 🤖
 - **University of Liverpool**: [SAS statistical software](https://www.liverpool.ac.uk/it/software/software-downloads/), [SPSS Statistics](https://www.liverpool.ac.uk/it/software/software-downloads/) 🤖, [NVivo](https://www.liverpool.ac.uk/it/software/software-downloads/) 🤖
-- **University of Sussex**: [SPSS statistics software](https://www.sussex.ac.uk/study/student-life/studying/academic-facilities) 🤖
+- **University of Sussex**: [SPSS statistics software](https://www.sussex.ac.uk/study/student-life/studying/academic-facilities) 🤖, [MATLAB](http://www.sussex.ac.uk/its/services/software/owncomputer/matlab) 🤖
 
 ## Canada · 5 schools
 

@@ -10,3 +10,14 @@ who = "Students."
 source = "https://www.bard.edu/bardabroad/berlin/student-life/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Adobe Creative Cloud"
+category = "software"
+summary = "Adobe creative and PDF apps for design, editing and documents."
+who = "Undergraduate and graduate students at Annandale-on-Hudson"
+how = "Use the Get Adobe Now link on the Bard IT page to sign up for a license"
+limits = "Only for students currently enrolled at the Annandale-on-Hudson campus"
+source = "https://www.bard.edu/it"
+checked = 2026-12-31
+found_by = "script"

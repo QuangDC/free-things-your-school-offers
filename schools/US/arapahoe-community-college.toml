@@ -19,3 +19,13 @@ who = "Students."
 source = "https://www.arapahoe.edu/advising-support/student-support/dean-students"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Zoom"
+category = "cloud"
+summary = "Video meetings with Zoom Pro account features."
+who = "All students and staff"
+how = "Look for Zoom under Tips & Troubleshooting in the Training and Technology page in myACC."
+source = "https://www.arapahoe.edu/campus-community/technology-acc"
+checked = 2026-12-31
+found_by = "script"

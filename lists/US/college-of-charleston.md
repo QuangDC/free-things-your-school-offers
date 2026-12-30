@@ -1,19 +1,24 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # College of Charleston
 
-**4 offers** · [School website](https://charleston.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/college-of-charleston.toml)
+**7 offers** · [School website](https://charleston.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/college-of-charleston.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 1
+## Software and subscriptions · 4
 
-[LinkedIn Learning courses](https://charleston.edu/career-center/students.php)
+[AppsAnywhere](https://charleston.edu/it/empowering-students.php), [Coursera Career Academy](https://charleston.edu/it/empowering-students.php), [Google Workspace for Education](https://charleston.edu/it/empowering-students.php), [LinkedIn Learning courses](https://charleston.edu/career-center/students.php)
 
 Details for each one are under its field below.
 
-## Business, economics and marketing · 1
+## Business, economics and marketing · 2
 
+- **[Coursera Career Academy](https://charleston.edu/it/empowering-students.php)**: Online courses and professional certificates from Google, IBM, Meta and other companies. *For: Students.* Also for: Help with classes, Finding a job. Checked 2026-12-31 ✅ 🤖
 - **[LinkedIn Learning courses](https://charleston.edu/career-center/students.php)**: Online LinkedIn Learning video courses for current students. Open LinkedIn Learning through MyPortal (myportal.charleston.edu). *For: Current College of Charleston students.* Also for: Help with classes, Finding a job. Checked 2026-12-31 ✅ 🤖
+
+## Papers, notes and storage · 1
+
+- **[AppsAnywhere](https://charleston.edu/it/empowering-students.php)**: Remote access to over 100 course apps and statistical software downloads. *For: Students.* Checked 2026-12-31 ❔ 🤖
 
 ## Getting around · 1
 
@@ -26,3 +31,7 @@ Details for each one are under its field below.
 ## Health, counselling and gym · 1
 
 - **[Counselling](https://charleston.edu/counseling/index.php)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+
+## Everything else · 1
+
+- **[Google Workspace for Education](https://charleston.edu/it/empowering-students.php)**: Google Drive and collaboration apps for group projects, through the student college account. *For: Students.* Checked 2026-12-31 ❔ 🤖

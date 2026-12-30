@@ -29,3 +29,12 @@ how = "Sign in to the Office 365 portal with your VCCS student email and passwor
 source = "https://germanna.edu/node/755"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Zoom"
+category = "cloud"
+summary = "Video meetings for classes, group study and meeting instructors."
+who = "All Germanna students"
+source = "https://germanna.edu/academic-center-excellence/technology-resources-students"
+checked = 2026-12-31
+found_by = "script"

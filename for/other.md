@@ -3,12 +3,14 @@
 
 **Good for:** Wi-Fi, laundry, child care and other things that fit nowhere else.
 
-143 offers · 95 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+174 offers · 122 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
-## United States · 64 schools
+## United States · 87 schools
 
+- **Arapahoe Community College**: [Zoom](https://www.arapahoe.edu/campus-community/technology-acc) 🤖
 - **Atlantic Cape Community College**: [Google Workspace](https://library.atlanticcape.edu/TechnologyFacilities/Software) 🤖
 - **Austin Community College**: [Google Workspace](https://students.austincc.edu/student-technology-access/additional-resources/) 🤖
+- **Benedictine College**: [Covenant Eyes](https://www.benedictine.edu/student-life/health/resources/breaking-free) 🤖
 - **Binghamton University**: [Bearcat Cinema](https://www.binghamton.edu/its/new-to-bing/) 🤖
 - **Black Hawk College**: [MS Office for BHC students](https://www.bhc.edu/academics/online-learning/online-learning-tech-requirements/) 🤖
 - **Boston College**: [Windows 11 Education](https://www.bc.edu/content/bc-web/offices/its/support/software-hardware/os-mobile.html) 🤖
@@ -19,32 +21,49 @@
 - **California State University, Northridge**: [Zoom](https://www.csun.edu/it/software-services/learning-technologies) 🤖
 - **Carthage College**: [Zoom](https://www.carthage.edu/academics/library/computer-technology-services/student-software/) 🤖
 - **Central New Mexico Community College**: [Software access at Studio G](https://www.cnm.edu/depts/business-development/studio-g) 🤖
+- **Central Ohio Technical College**: [Zoom](https://www.cotc.edu/it-helpdesk) 🤖
+- **Clarkson University**: [Abaqus](https://bookstack.clarkson.edu/books/general-knowledge-base/page/software-for-home-use) 🤖, [Isight](https://bookstack.clarkson.edu/books/general-knowledge-base/page/software-for-home-use) 🤖, [Origin](https://bookstack.clarkson.edu/books/general-knowledge-base/page/software-for-home-use) 🤖, [Visio](https://bookstack.clarkson.edu/books/general-knowledge-base/page/software-for-home-use) 🤖
+- **College of Charleston**: [Google Workspace for Education](https://charleston.edu/it/empowering-students.php) 🤖
 - **Colorado State University**: [Ram Kidz Village](https://studentcasemanagement.colostate.edu/campus-resources/)
 - **Community College of Aurora**: [School supplies at Success Station](https://ccaurora.edu/news-press/press-release/fitzsimons-credit-union-success-station-opens/) 🤖
+- **Concordia College - Moorhead**: [Google Workspace](https://www.concordiacollege.edu/its) 🤖
 - **CUNY Borough of Manhattan Community College**: [VoiceThread](https://www.bmcc.cuny.edu/academics/digitaleducation/student-support/software-for-students/) 🤖
 - **CUNY Kingsborough Community College**: [RefWorks](https://www.kbcc.cuny.edu/its/services.html) 🤖
+- **Delaware County Community College**: [Google Workspace](https://www.dccc.edu/about-dccc/office-of-information-technology/college-account-lifecycle/) 🤖
 - **Florida State University**: [Zoom](https://its.fsu.edu/help/it-support/students) 🤖, [Mplus](https://its.fsu.edu/services/it-professional-services/myfsuvlab) 🤖, [IRTPRO](https://its.fsu.edu/services/it-professional-services/myfsuvlab) 🤖, [Visual Studio Pro](https://its.fsu.edu/services/it-professional-services/myfsuvlab) 🤖
 - **Georgia Institute of Technology**: [Green Goodbyes second-hand store](https://grad.gatech.edu/discounts-and-perks-grad-students)
+- **Germanna Community College**: [Zoom](https://germanna.edu/academic-center-excellence/technology-resources-students) 🤖
 - **Goldey-Beacom College**: [Zoom account for students](https://www.gbc.edu/academics/academic-resources/technology-services/technology-policies/) 🤖
+- **Heidelberg University**: [Google Workspace](https://www.heidelberg.edu/offices/computer-network-information-technology-cnit) 🤖
 - **Humboldt State University**: [Windows 11 Education](https://hsu-forms.humboldt.edu/software/) 🤖, [Snap 11 Professional](https://hsu-forms.humboldt.edu/software/) 🤖
 - **Jackson State University**: [Google Education Suite](https://www.jsums.edu/informationtechnology/dit-software/) 🤖
 - **Jefferson Community and Technical College**: [Multisim](https://jefferson.kctcs.edu/current-students/academic-resources/student-downloads.aspx) 🤖
 - **Kansas State University**: [Equatio](https://www.k-state.edu/it/resources/access-software/applications/) 🤖, [Mediasite](https://www.k-state.edu/it/resources/access-software/applications/) 🤖
 - **Lafayette College**: [Google Workspace](https://help.lafayette.edu/technology-guide-for-students/) 🤖
 - **Louisburg College**: [Google Workspace](https://www.louisburg.edu/information-technology/internet-wifi) 🤖
+- **Louisiana State University**: [Zoom](https://itservice.lsu.edu/TDClient/30/Portal/Requests/ServiceCatalog?CategoryID=18) 🤖
+- **Macalester College**: [Zoom](https://www.macalester.edu/its/student-technology-checklist/) 🤖
 - **Martin Luther College**: [Google Workspace for Education (web-based)](https://help.mlc-wels.edu/books/it-services/page/mlc-student-owned-devices-policy) 🤖
 - **Meredith College**: [Google Workspace](https://www.meredith.edu/technology-services/campus-software/) 🤖
+- **Mid Michigan College**: [Google Workspace](https://midmich.edu/services/tech/home) 🤖
 - **Middlebury College**: [ChemBioDraw](https://www.middlebury.edu/information-technology-services/services/software/software-personally-owned-computers) 🤖
+- **Normandale \|\| Normandale Community College**: [Apporto](https://www.normandale.edu/it) 🤖
 - **Northampton Community College**: [Read and Write literacy software](https://www.northampton.edu/student-experience-and-support/technology-help/course-technology-help.html) 🤖
 - **Northern Virginia Community College**: [Google Docs](https://www.nvcc.edu/student-resources/technology/software.html) 🤖, [Multisim](https://www.nvcc.edu/student-resources/technology/computer-labs.html) 🤖, [MS Project](https://www.nvcc.edu/student-resources/technology/computer-labs.html) 🤖
 - **Otterbein University**: [Windows 10 through OnTheHub](https://www.otterbein.edu/information-technology/) 🤖
+- **Park University**: [Sage 50](https://www.park.edu/current-students/information-technology-services/virtual-desktops-apps/) 🤖
 - **Pasadena City College**: [Windows 11 Education and Visual Studio](https://pasadena.edu/business-administrative-services/its/free-windows-for-students.php) 🤖, [AppStream 2.0](https://pasadena.edu/business-administrative-services/its/appstream.php) 🤖
+- **Pennsylvania State University**: [Google Workspace](http://it.psu.edu/students) 🤖
 - **Pima Community College**: [Google Workspace](https://pima.edu/student-resources/support-services/computing-resources/software-purchase.html) 🤖
 - **Regent University**: [Google Workspace](https://www.regent.edu/information-technology/) 🤖
+- **Saint Edward's University**: [Zoom](https://support.stedwards.edu/TDClient/96/Portal/KB/ArticleDet?ID=1101) 🤖
 - **Saint Leo University**: [Zoom](https://www.saintleo.edu/student-experience/support/department-of-information-technology/new-student) 🤖
 - **Sinclair Community College**: [PC Repair Lab free services](https://www.sinclair.edu/student-life/wellness/resources/technology-assistance/) 🤖
+- **Southern Methodist University**: [Apporto](https://www.smu.edu/OIT/Services/StudentSoftwareInstalls) 🤖
 - **Southwestern Community College**: [TRIO Student Support Services](https://www.swcciowa.edu/campus-services/trio-sss) 🤖
 - **Spoon River College - Spoon River College**: [TRIO Student Support Services](https://www.src.edu/student-services/trio-student-support-services) 🤖
+- **Sussex County Community College**: [Google Workspace](https://sussex.edu/current-students/canvas-online-learning/) 🤖
+- **The College of St. Scholastica**: [Google Workspace](https://www.css.edu/it) 🤖
 - **The University of Arizona**: [Fusion](https://lib.arizona.edu/study/tech/software) 🤖
 - **The University of Utah**: [Zoom](https://attheu.utah.edu/announcements/save-on-software-get-it-from-the-u-for-free-or-close-to-it/) 🤖
 - **Tiffin University**: [IT computing support (Walkup Help Desk)](https://www.tiffin.edu/student-support/information-technology-services/walkup-help-desk/) 🤖
@@ -56,12 +75,15 @@
 - **University of Central Florida**: [UCF Apps virtual software lab](https://www.ucf.edu/news/excuses-ucf-apps-brings-learning-software-anytime-anywhere/) 🤖, [Kurzweil 3000 literacy software](https://sas.sswb.ucf.edu/free-technology-resources/) 🤖
 - **University of Florida**: [UFApps software collection](https://it.ufl.edu/services/for-students/) 🤖
 - **University of Louisville**: [Google Workspace](https://louisville.edu/its/its-students) 🤖
+- **University of Lynchburg**: [G Suite for Education](https://www.lynchburg.edu/about/information-technology-and-resources/student-services/) 🤖
 - **University of Massachusetts Boston**: [Windows 11 Education Edition](http://www.umb.edu/it/software-systems/student-it-discounts/) 🤖
+- **University of Massachusetts Lowell**: [Multisim](https://www.uml.edu/it/software/) 🤖
 - **University of Missouri**: [Software Anywhere (online university software)](https://doit.missouri.edu/services/software/supported-software/) 🤖
 - **University of Nebraska-Lincoln**: [Cortex XDR](https://huskertech.unl.edu/college-architecture-software-help-sheet/) 🤖
 - **University of Nevada, Las Vegas**: [Basic Needs Program, including graduation regalia](https://www.unlv.edu/students)
 - **University of North Carolina Wilmington**: [Percipio](https://www.uncw.edu/news/business-affairs/its/2026/09/cio-update) 🤖
 - **University of North Texas**: [Zoom](https://it.unt.edu/helpdesk/software-downloads.html) 🤖, [Freedom Scientific Fusion](https://it.unt.edu/helpdesk/software-downloads.html) 🤖
+- **University of Pittsburgh at Bradford**: [Pitt Virtual Computing Lab](https://www.upb.pitt.edu/techfaq) 🤖
 - **University of Southern California**: [Mestrelab Mnova NMR](https://software.usc.edu/free-to-campus/) 🤖, [REDCap](https://software.usc.edu/free-to-campus/) 🤖, [SentinelOne](https://software.usc.edu/free-to-campus/) 🤖
 - **University of the District of Columbia**: [Kurzweil 3000 reading software](https://www.udc.edu/students/arc/resources/assistive-technology) 🤖
 - **University of Wisconsin-Milwaukee**: [think-cell](https://uwm.edu/information-technology/software/student/) 🤖
@@ -69,11 +91,13 @@
 - **Wabash College**: [Zoom](https://wabash.edu/technology/software) 🤖
 - **Washington and Lee University**: [Wolfram Alpha Pro account](https://www.wlu.edu/information-technology-services/services/research-computing/additional-research-software) 🤖
 - **Washtenaw Community College**: [OneNote for current students](https://sites.wccnet.edu/succeed/disability/services/assistive-technology.php) 🤖
+- **Whittier College**: [Symantec Endpoint Protection](https://www.whittier.edu/it/userguides) 🤖
 - **Yale University**: [Free laundry machines](https://college.yale.edu/welcome-yale-college/new-student-faqs)
 - **Yavapai College**: [Zoom](https://www.yc.edu/v6/information-technology-services/) 🤖
 
-## Australia · 9 schools
+## Australia · 10 schools
 
+- **Avondale University**: [ClickView](https://www.avondale.edu.au/tech-services/tech-and-perks-for-students/) 🤖
 - **Federation University Australia**: [Student Advocacy help](https://www.federation.edu.au/students/wellbeing/student-advocacy/)
 - **Southern Cross University**: [Financial wellbeing advice service](https://www.scu.edu.au/current-students/services-and-support/financial-support/)
 - **Swinburne University of Technology**: [CES EduPack](https://www.swinburne.edu.au/life-at-swinburne/student-support-services/study-learning-support/student-systems-hardware-software/) 🤖
@@ -84,17 +108,20 @@
 - **University of Western Australia**: [SOS Emergency Grant](https://www.uwa.edu.au/students/support/financial-assistance)
 - **UNSW Sydney**: [Gartner](https://www.unsw.edu.au/myit/services/software-applications/software-study) 🤖
 
-## United Kingdom · 9 schools
+## United Kingdom · 12 schools
 
 - **Futureworks**: [Avid Media Composer home licence](https://futureworks.ac.uk/course/film-editing-degree-manchester/)
+- **Imperial College London**: [Software Hub](https://www.imperial.ac.uk/admin-services/ict/new-to-imperial/students/software-for-your-course/) 🤖
 - **Liverpool John Moores University**: [MindGenius mind mapping software](https://www.ljmu.ac.uk/students/before-you-arrive/free-it-software-and-services) 🤖
 - **Newcastle University**: [ClaroRead Plus](https://services.ncl.ac.uk/itservice/core-services/softwaredeals/student/) 🤖, [ERDAS](https://services.ncl.ac.uk/itservice/core-services/softwaredeals/student/) 🤖, [MindView](https://services.ncl.ac.uk/itservice/core-services/softwaredeals/student/) 🤖
 - **Royal College of Art**: [Emergency Hardship Fund](https://www.rca.ac.uk/study/the-rca-experience/living-costs/), [Materials Fund](https://www.rca.ac.uk/study/the-rca-experience/living-costs/)
+- **Scotland's Rural College (SRUC)**: [Virtual PC](https://www.sruc.ac.uk/study-with-us/student-life/student-support/it-support/) 🤖, [SketchUp](https://www.sruc.ac.uk/study-with-us/student-life/student-support/it-support/) 🤖
 - **University of Bath**: [Secure Downloads software area](https://www.bath.ac.uk/services/secure-downloads/)
 - **University of Cambridge**: [Trellix](https://www.it.cam.ac.uk/software-and-services/get-software) 🤖
 - **University of Cumbria**: [ATLAS.ti](https://my.cumbria.ac.uk/Student-Life/it-media/Computers-and-Software/Free-Software/) 🤖, [GMetrix](https://my.cumbria.ac.uk/Student-Life/it-media/Computers-and-Software/Free-Software/) 🤖, [Student Remote Desktop Service](https://my.cumbria.ac.uk/Student-Life/it-media/Computers-and-Software/Free-Software/) 🤖, [Sophos Home](https://my.cumbria.ac.uk/Student-Life/it-media/Computers-and-Software/Free-Software/) 🤖
 - **University of Kent**: [1TB cloud storage](https://student.kent.ac.uk/studies/tech-and-software-for-online-study)
 - **University of Sheffield**: [Professional and academic software access](https://sheffield.ac.uk/it-services/prospective-students) 🤖
+- **University of Sussex**: [Windows 10 Education](https://www.sussex.ac.uk/its/services/software) 🤖
 
 ## Canada · 7 schools
 

@@ -28,3 +28,14 @@ who = "Students."
 source = "https://www.oakland.edu/online/online-student-services/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Word, Excel, Teams and other Office apps, installed or used in a browser."
+who = "Active students (Microsoft 365 A5 for Student Use license)"
+how = "Go to the Microsoft Office portal and sign in with your Oakland University email to install."
+limits = "A5 license allows installing on up to 5 personal devices."
+source = "https://support.oakland.edu/TDClient/33/Support-Center/KB/ArticleDet?ID=298"
+checked = 2026-12-31
+found_by = "script"

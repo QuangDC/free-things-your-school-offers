@@ -19,3 +19,13 @@ who = "Students and staff."
 source = "https://www.marywood.edu/academics/library/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Word, Excel, PowerPoint, Outlook and Teams for school work."
+who = "All current faculty, staff, and students"
+how = "Sign in with your full Marywood username (username@marywood.edu)."
+source = "https://www.marywood.edu/depts/IT/faq"
+checked = 2026-12-31
+found_by = "script"

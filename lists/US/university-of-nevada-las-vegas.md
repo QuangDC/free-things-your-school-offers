@@ -1,13 +1,13 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # University of Nevada, Las Vegas
 
-**4 offers** · [School website](https://www.unlv.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/university-of-nevada-las-vegas.toml)
+**5 offers** · [School website](https://www.unlv.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/university-of-nevada-las-vegas.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 2
+## Software and subscriptions · 3
 
-[LinkedIn Learning](https://www.it.unlv.edu/institutional-memberships/linkedinlearning), [New York Times academic pass](https://guides.library.unlv.edu/today/nytpass)
+[LinkedIn Learning](https://www.it.unlv.edu/institutional-memberships/linkedinlearning), [New York Times academic pass](https://guides.library.unlv.edu/today/nytpass), [Togetherall](https://www.unlv.edu/students)
 
 Details for each one are under its field below.
 
@@ -18,6 +18,10 @@ Details for each one are under its field below.
 ## Writing, languages, journalism and humanities · 1
 
 - **[New York Times academic pass](https://guides.library.unlv.edu/today/nytpass)**: Digital access to NYTimes.com for the length of your degree. Student access ends on December 31 of the graduation year; archive use for 1923-1980 is limited. Staff are also covered; Crosswords apps and Premium Crosswords are excluded. Go to Access NYT, pick UNLV and register with your university email. *For: UNLV students and faculty.* Checked 2026-12-30 ✅
+
+## Health, counselling and gym · 1
+
+- **[Togetherall](https://www.unlv.edu/students)**: Free 24/7 anonymous online peer support community with self-help tools and courses. *For: Students.* Checked 2026-12-31 ✅ 🤖
 
 ## Museums, films, sport and fun · 1
 

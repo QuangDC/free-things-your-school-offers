@@ -1,14 +1,14 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # United Kingdom
 
-**356 offers · 93 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**366 offers · 93 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
 - **[Abertay University Dundee](GB/abertay-university-dundee.md)** · 5 offers, 1 software and subscriptions
 - **[Anglia Ruskin University](GB/anglia-ruskin-university.md)** · 3 offers, 2 software and subscriptions
 - **[Bangor University](GB/bangor-university.md)** · 2 offers, 1 software and subscriptions
-- **[Birkbeck, University of London](GB/birkbeck-university-of-london.md)** · 3 offers, 2 software and subscriptions
+- **[Birkbeck, University of London](GB/birkbeck-university-of-london.md)** · 4 offers, 3 software and subscriptions
 - **[Birmingham City University](GB/birmingham-city-university.md)** · 4 offers, 1 software and subscriptions
 - **[Canterbury Christ Church University](GB/canterbury-christ-church-university.md)** · 2 offers
 - **[Coventry University](GB/coventry-university.md)** · 3 offers, 2 software and subscriptions
@@ -19,7 +19,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[Futureworks](GB/futureworks.md)** · 2 offers, 1 software and subscriptions
 - **[Goldsmiths, University of London](GB/goldsmiths-university-of-london.md)** · 8 offers, 5 software and subscriptions
 - **[Heriot-Watt University](GB/heriot-watt-university.md)** · 2 offers, 1 software and subscriptions
-- **[Imperial College London](GB/imperial-college-london.md)** · 2 offers
+- **[Imperial College London](GB/imperial-college-london.md)** · 4 offers, 2 software and subscriptions
 - **[Keele University](GB/keele-university.md)** · 3 offers, 1 software and subscriptions
 - **[King's College London](GB/king-s-college-london.md)** · 4 offers, 2 software and subscriptions
 - **[Lancaster University](GB/lancaster-university.md)** · 2 offers, 1 software and subscriptions
@@ -42,7 +42,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[Royal College of Music, University of London](GB/royal-college-of-music-university-of-london.md)** · 2 offers, 2 software and subscriptions
 - **[Royal Holloway and Bedford New College](GB/royal-holloway-and-bedford-new-college.md)** · 3 offers, 1 software and subscriptions
 - **[Runshaw College](GB/runshaw-college.md)** · 1 offer
-- **[Scotland's Rural College (SRUC)](GB/scotland-s-rural-college-sruc.md)** · 3 offers, 1 software and subscriptions
+- **[Scotland's Rural College (SRUC)](GB/scotland-s-rural-college-sruc.md)** · 8 offers, 6 software and subscriptions
 - **[Sheffield Hallam University](GB/sheffield-hallam-university.md)** · 5 offers, 3 software and subscriptions
 - **[Southampton Solent University](GB/southampton-solent-university.md)** · 2 offers
 - **[St Mary's University](GB/st-mary-s-university.md)** · 4 offers, 2 software and subscriptions
@@ -87,7 +87,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[University of Strathclyde](GB/university-of-strathclyde.md)** · 2 offers, 1 software and subscriptions
 - **[University of Suffolk](GB/university-of-suffolk.md)** · 1 offer
 - **[University of Surrey](GB/university-of-surrey.md)** · 2 offers, 1 software and subscriptions
-- **[University of Sussex](GB/university-of-sussex.md)** · 2 offers, 2 software and subscriptions
+- **[University of Sussex](GB/university-of-sussex.md)** · 4 offers, 4 software and subscriptions
 - **[University of the West of England, Bristol](GB/university-of-the-west-of-england-bristol.md)** · 5 offers, 3 software and subscriptions
 - **[University of Wales Trinity Saint David](GB/university-of-wales-trinity-saint-david.md)** · 1 offer, 1 software and subscriptions
 - **[University of Warwick](GB/university-of-warwick.md)** · 3 offers, 2 software and subscriptions

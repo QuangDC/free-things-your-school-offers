@@ -48,3 +48,14 @@ limits = "Fixed routes only. Daytime service Monday to Thursday 7:00 am to 8:00 
 source = "https://www.jsu.edu/transit/bus/index.html"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office apps (Word, Excel and others) installed on the student's own computer."
+who = "Active JSU students"
+how = "Go to gem.jsu.edu, sign in, open App Launcher, click Install apps, choose Microsoft 365 apps."
+limits = "Installation is not available for Chromebook users."
+source = "https://www.jsu.edu/it/self-help/index.html"
+checked = 2026-12-31
+found_by = "script"

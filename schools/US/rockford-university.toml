@@ -10,3 +10,13 @@ who = "Students."
 source = "https://www.rockford.edu/calendar-item/ru-career-closet/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Student email plus the cloud Microsoft suite and digital Office 365 downloads."
+who = "Students"
+how = "Access through Microsoft 365 with your university account; digital downloads for Office 365 are available."
+source = "https://www.rockford.edu/community/campus/it-information-technology/"
+checked = 2026-12-31
+found_by = "script"

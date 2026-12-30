@@ -10,3 +10,25 @@ who = "Students."
 source = "https://aclibrary.austincollege.edu/nytimespass"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Office apps (Word, Excel, PowerPoint) installed on your own devices."
+who = "Austin College students, faculty, and staff"
+how = "Use your Austin College email address and password to access your Office 365 account."
+limits = "Install on up to 5 devices, including Windows, Mac, Android and iOS."
+source = "https://www.austincollege.edu/information-technology"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "OneDrive"
+category = "storage"
+summary = "Cloud storage for personal and school files, with sharing and collaboration."
+who = "Austin College students"
+how = "Access OneDrive with your Austin College Office 365 account."
+limits = "1TB of storage space."
+source = "https://www.austincollege.edu/information-technology"
+checked = 2026-12-31
+found_by = "script"

@@ -19,3 +19,14 @@ who = "Students and staff."
 source = "https://www.monroeccc.edu/fitness"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office apps such as Word, Excel and PowerPoint, downloadable from your college email."
+who = "Enrolled students"
+how = "Download Microsoft Office while logged into your college email account."
+limits = "Only enrolled students during session have access to the Microsoft Office download."
+source = "https://www.monroeccc.edu/husky-portal-microsoft-365-how-to"
+checked = 2026-12-31
+found_by = "script"

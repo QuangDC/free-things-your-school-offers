@@ -1,9 +1,19 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Sacred Heart University
 
-**3 offers** · [School website](https://www.sacredheart.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/sacred-heart-university.toml)
+**4 offers** · [School website](https://www.sacredheart.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/sacred-heart-university.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
+
+## Software and subscriptions · 1
+
+[Microsoft 365](https://www.sacredheart.edu/offices--departments-directory/information-technology/technical-support/diy-it-support/)
+
+Details for each one are under its field below.
+
+## Papers, notes and storage · 1
+
+- **[Microsoft 365](https://www.sacredheart.edu/offices--departments-directory/information-technology/technical-support/diy-it-support/)**: Microsoft Office apps such as Word, PowerPoint and Excel, installed on your own computer. Sign in at portal.office365.com with SHU email, click Install Office, then run the installer. *For: Students.* Checked 2026-12-31 ✅ 🤖
 
 ## Help with classes · 1
 

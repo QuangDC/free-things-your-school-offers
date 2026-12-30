@@ -46,3 +46,36 @@ who = "Students and staff."
 source = "https://servicedesk.mtu.edu/TDClient/1801/Portal/KB/Article/162925/Generative-Artificial-Intelligence-Key-Points-and-Common-Questions"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office 365 apps such as Word, Excel and PowerPoint for personal computers."
+who = "Currently enrolled students"
+how = "Download from the Software Distribution Center (Microsoft Office 365 ProPlus) or AppsAnywhere."
+limits = "Access only in semesters when enrolled; lost when leaving the university."
+source = "https://servicedesk.mtu.edu/TDClient/1801/Portal/KB/ArticleDet?ID=131964"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "OneDrive"
+category = "storage"
+summary = "Cloud storage and file sharing through the Michigan Tech Microsoft account."
+who = "Active students"
+how = "Use the Michigan Tech Microsoft account."
+limits = "Files kept 120 days after the student leaves before permanent deletion."
+source = "https://servicedesk.mtu.edu/TDClient/1801/Portal/KB/ArticleDet?ID=131964"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Azure Dev Tools for Teaching"
+category = "cloud"
+summary = "Microsoft developer and server software under an annual subscription license."
+who = "Students actively enrolled in STEM departments"
+how = "Software Distribution Center, select Microsoft Azure Dev Tools for Teaching Software."
+limits = "Only during semesters when actively enrolled; no access over summer if not taking courses."
+source = "https://servicedesk.mtu.edu/TDClient/1801/Portal/KB/ArticleDet?ID=131964"
+checked = 2026-12-31
+found_by = "script"

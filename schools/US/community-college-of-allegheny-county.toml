@@ -21,3 +21,23 @@ limits = "Access uses CCAC credentials."
 source = "https://helpcenter.ccac.edu/121164-linkedin-learning/accessing-linkedin-learning"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Word, Excel, PowerPoint, Outlook, OneNote and more, usable on a personal device or in a browser."
+who = "Currently enrolled CCAC students"
+how = "Install on a personal device, mobile device, or use through the web browser."
+source = "https://www.ccac.edu/student-support/information-technology-services.php"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "OneDrive"
+category = "storage"
+summary = "Cloud file storage that comes with the student Microsoft account."
+who = "Currently enrolled CCAC students"
+how = "Access through Microsoft 365 apps with your CCAC account."
+source = "https://www.ccac.edu/student-support/information-technology-services.php"
+checked = 2026-12-31
+found_by = "script"

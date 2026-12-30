@@ -1,19 +1,23 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Laney College
 
-**6 offers** · [School website](https://laney.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/laney-college.toml)
+**7 offers** · [School website](https://laney.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/laney-college.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 1
+## Software and subscriptions · 2
 
-[New York Times](https://laney.edu/library/library-services)
+[Microsoft 365](https://laney.edu/tech-center/student-tech-support), [New York Times](https://laney.edu/library/library-services)
 
 Details for each one are under its field below.
 
 ## Writing, languages, journalism and humanities · 1
 
 - **[New York Times](https://laney.edu/library/library-services)**: Digital access to the New York Times. *For: Students.* Checked 2026-12-30 ✅ 🤖
+
+## Papers, notes and storage · 1
+
+- **[Microsoft 365](https://laney.edu/tech-center/student-tech-support)**: Office apps and student email, reached through the student portal. Log in to the Peralta student portal. *For: Students.* Checked 2026-12-31 ❔ 🤖
 
 ## Laptops and equipment to borrow · 1
 

@@ -10,3 +10,13 @@ who = "Students."
 source = "https://www.stthomas.edu/student-life/support-well-being/index.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Office suite of documents, productivity and collaboration tools."
+who = "Students (members of the St. Thomas community)"
+how = "See the Microsoft Office link on the New Student Technology Guide page."
+source = "https://www.stthomas.edu/technology-resources/new-student-technology-guide/index.html"
+checked = 2026-12-31
+found_by = "script"

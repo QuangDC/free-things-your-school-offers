@@ -73,3 +73,14 @@ who = "Students."
 source = "https://www.sierracollege.edu/student-services/counseling/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "OneDrive"
+category = "storage"
+summary = "Cloud file storage with 1 TB for students through Microsoft Office 365."
+who = "Sierra College students"
+how = "Log in with your Sierra College Microsoft account"
+limits = "Storage is tied to your student login with MFA"
+source = "https://www.sierracollege.edu/academics/academic-support/student-tech-support/"
+checked = 2026-12-31
+found_by = "script"

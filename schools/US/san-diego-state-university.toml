@@ -20,3 +20,14 @@ who = "Students."
 source = "https://business.sdsu.edu/engage/vita"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft desktop apps and cloud services such as OneDrive."
+who = "Faculty, staff and students"
+how = "Log in at m365.cloud.microsoft/apps with your SDSUid, then choose Install apps"
+limits = "Desktop apps on up to 5 personal devices"
+source = "https://it.sdsu.edu/apps-software/microsoft-365"
+checked = 2026-12-31
+found_by = "script"

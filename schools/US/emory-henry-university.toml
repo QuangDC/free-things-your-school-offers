@@ -19,3 +19,14 @@ who = "Students and staff."
 source = "https://libraryhelp.emoryhenry.edu/faq/271351"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Full Microsoft Office suite downloadable for your computer."
+who = "Faculty, staff and students"
+how = "Log in at login.microsoftonline.com with your E&H email and password, then download the suite."
+limits = "Usable as long as you are enrolled at Emory & Henry."
+source = "https://www.emoryhenry.edu:443/information-technology/software/"
+checked = 2026-12-31
+found_by = "script"

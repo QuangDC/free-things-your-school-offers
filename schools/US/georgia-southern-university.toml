@@ -46,3 +46,33 @@ who = "Students."
 source = "https://www.georgiasouthern.edu/academics/student-success/success-center/services/tutoring"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Office apps such as Word and Excel, provided free through student technology fees."
+who = "Students"
+how = "Find it under Download Software in MyDownloads in the MyGeorgiaSouthern portal."
+source = "https://www.georgiasouthern.edu/offices/it-services/student-services/student-guide"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "EndNote"
+category = "software"
+summary = "Reference manager for organizing sources and building citations for papers."
+who = "Students"
+how = "Download from MyDownloads in the MyGeorgiaSouthern portal."
+source = "https://www.georgiasouthern.edu/offices/it-services/student-services/student-guide"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Copilot"
+category = "ai"
+summary = "Microsoft AI assistant, included for users who sign in with their GS login."
+who = "Faculty, staff and students with a GS login"
+how = "Use online with your GS login, listed under Access in MyDownloads."
+source = "https://www.georgiasouthern.edu/offices/it-services/campus-wide-services/software-downloads"
+checked = 2026-12-31
+found_by = "script"

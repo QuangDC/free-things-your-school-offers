@@ -28,3 +28,14 @@ who = "Students."
 source = "https://www.albion.edu/student-life/accessibility-support/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Office apps (Word, Excel, PowerPoint, Access) with latest versions."
+who = "Current Albion students, faculty and staff"
+how = "Use the Get Microsoft Office link on the IT campus technology page."
+limits = "Install on personal devices up to five times; active Albion status needed for updates."
+source = "https://www.albion.edu/offices/information-technology/campus-technology/"
+checked = 2026-12-31
+found_by = "script"

@@ -31,3 +31,22 @@ how = "Contact the Health and Counseling Center."
 source = "https://www.heidelberg.edu/student-life/health-and-safety/health-counseling-center"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office 365 apps that students can install on their own devices."
+who = "Students"
+how = "Get it through the CNIT Service Desk (How to get Microsoft Office)."
+source = "https://www.heidelberg.edu/offices/computer-network-information-technology-cnit"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Google Workspace"
+category = "cloud"
+summary = "Google email, Docs, Sheets and related apps, the main campus system."
+who = "Students"
+source = "https://www.heidelberg.edu/offices/computer-network-information-technology-cnit"
+checked = 2026-12-31
+found_by = "script"

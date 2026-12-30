@@ -37,3 +37,14 @@ who = "Students."
 source = "https://neo.edu/current-students/mental-health-services/timelycare/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Word, Excel, PowerPoint and Outlook desktop apps, installed on your own PC."
+who = "Students with a NEO account"
+how = "Sign in at m365.cloud.microsoft/apps with your NEO email, then click Install apps."
+limits = "Office can be signed in on up to 5 computers at once. Go online at least every 30 days."
+source = "https://neo.edu/current-students/helpdesk/"
+checked = 2026-12-31
+found_by = "script"

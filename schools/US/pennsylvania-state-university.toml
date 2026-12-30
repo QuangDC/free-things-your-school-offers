@@ -68,3 +68,12 @@ limits = "Access depends on current enrollment or employment at Penn State"
 source = "https://www.it.psu.edu/services/linkedin-learning/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Google Workspace"
+category = "cloud"
+summary = "Cloud apps such as Docs, Sheets, Slides and Forms for school work."
+who = "All Penn State students"
+source = "http://it.psu.edu/students"
+checked = 2026-12-31
+found_by = "script"

@@ -1,13 +1,13 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Birkbeck, University of London
 
-**3 offers** · [School website](https://www.bbk.ac.uk/) · [All schools in United Kingdom](../GB.md) · [Edit this school](../../schools/GB/birkbeck-university-of-london.toml)
+**4 offers** · [School website](https://www.bbk.ac.uk/) · [All schools in United Kingdom](../GB.md) · [Edit this school](../../schools/GB/birkbeck-university-of-london.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 2
+## Software and subscriptions · 3
 
-[LinkedIn Learning](https://www.bbk.ac.uk/professional-services/information-services/training), [Microsoft 365](https://www.bbk.ac.uk/student-services/orientation/new-student-checklist)
+[Copilot Chat](https://www.bbk.ac.uk/about-us/policies/freedom-of-information-disclosure-log), [LinkedIn Learning](https://www.bbk.ac.uk/professional-services/information-services/training), [Microsoft 365](https://www.bbk.ac.uk/student-services/orientation/new-student-checklist)
 
 Details for each one are under its field below.
 
@@ -18,6 +18,10 @@ Details for each one are under its field below.
 ## Papers, notes and storage · 1
 
 - **[Microsoft 365](https://www.bbk.ac.uk/student-services/orientation/new-student-checklist)**: Microsoft Office can be installed by Birkbeck students for free while they are enrolled. Use your Birkbeck account to get Microsoft Office from the university IT pages. *For: Current Birkbeck students.* Checked 2026-12-31 ✅ 🤖
+
+## AI tools · 1
+
+- **[Copilot Chat](https://www.bbk.ac.uk/about-us/policies/freedom-of-information-disclosure-log)**: AI chat assistant for asking questions and drafting text. *For: All students.* Checked 2026-12-31 ❔ 🤖
 
 ## Health, counselling and gym · 1
 

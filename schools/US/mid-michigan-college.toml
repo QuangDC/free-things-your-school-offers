@@ -37,3 +37,13 @@ who = "Students."
 source = "https://midmich.edu/services/tech/home"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Google Workspace"
+category = "cloud"
+summary = "Gmail, Docs, Drive, Calendar and Meet for students."
+who = "All students (account created automatically)"
+how = "Your username@midmich.edu; set a password before you can access the email."
+source = "https://midmich.edu/services/tech/home"
+checked = 2026-12-31
+found_by = "script"

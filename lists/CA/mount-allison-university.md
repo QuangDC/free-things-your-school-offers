@@ -1,13 +1,13 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Mount Allison University
 
-**5 offers** · [School website](https://mta.ca/) · [All schools in Canada](../CA.md) · [Edit this school](../../schools/CA/mount-allison-university.toml)
+**6 offers** · [School website](https://mta.ca/) · [All schools in Canada](../CA.md) · [Edit this school](../../schools/CA/mount-allison-university.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 1
+## Software and subscriptions · 2
 
-[Microsoft 365](https://mta.ca/current-students/tech-help-students/e-mail-and-office-365-students)
+[Microsoft 365](https://mta.ca/current-students/tech-help-students/e-mail-and-office-365-students), [OneDrive](https://mta.ca/current-students/tech-help-students/email-and-office-365-students)
 
 Details for each one are under its field below.
 
@@ -15,9 +15,10 @@ Details for each one are under its field below.
 
 - **[Camera and equipment loans](https://libraryguides.mta.ca/faq)**: Borrow equipment such as cameras, projectors or calculators. *For: Students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
 
-## Papers, notes and storage · 1
+## Papers, notes and storage · 2
 
 - **[Microsoft 365](https://mta.ca/current-students/tech-help-students/e-mail-and-office-365-students)**: Microsoft Office apps such as Word, Excel and PowerPoint. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[OneDrive](https://mta.ca/current-students/tech-help-students/email-and-office-365-students)**: Cloud file storage in Office 365 for school work. Log in to Office 365 with your MtA email and password. *For: Students.* Checked 2026-12-31 ❔ 🤖
 
 ## Laptops and equipment to borrow · 1
 

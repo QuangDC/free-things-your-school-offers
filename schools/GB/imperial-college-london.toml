@@ -19,3 +19,25 @@ who = "Students."
 source = "https://www.imperial.ac.uk/admin-services/property/campus-information/communal-facilities/period-products/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Word, Excel, PowerPoint, OneNote and more, installed on your own devices."
+who = "Imperial students"
+how = "Download with your Imperial username and password."
+limits = "Up to five PCs or Macs plus five tablets."
+source = "https://www.imperial.ac.uk/admin-services/ict/new-to-imperial/students/software-for-your-course/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Software Hub"
+category = "software"
+summary = "Free streaming of subject-specific software over the web."
+who = "Imperial students"
+how = "Use the Software Hub web pages for access and install instructions."
+limits = "Some titles depend on licence."
+source = "https://www.imperial.ac.uk/admin-services/ict/new-to-imperial/students/software-for-your-course/"
+checked = 2026-12-31
+found_by = "script"

@@ -47,3 +47,13 @@ how = "Visit the Academic Success Center."
 source = "https://www.trine.edu/student-affairs/student-success/academic-support-services.aspx"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Office 365 and Microsoft Office apps licensed to Trine students."
+who = "Current Trine students and staff"
+how = "Sign in at office.com with Trine credentials, open Apps, then Install apps."
+source = "https://services.trine.edu/support/solutions/articles/11000017142-how-do-i-install-microsoft-office-on-my-windows-or-mac-os-device-"
+checked = 2026-12-31
+found_by = "script"

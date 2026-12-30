@@ -28,3 +28,14 @@ who = "Students."
 source = "https://www.colbycc.edu/student-life/counseling/index.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Full Office suite download, including Word, Excel, PowerPoint and OneNote."
+who = "Every CCC student"
+how = "Download from the Microsoft Office link on the college support page."
+limits = "Free only while you remain a CCC student; the online app has only Word, Excel, OneNote and PowerPoint."
+source = "https://www.colbycc.edu/website-essentials/support/index.html"
+checked = 2026-12-31
+found_by = "script"

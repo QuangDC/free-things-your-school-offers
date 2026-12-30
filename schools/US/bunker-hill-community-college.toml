@@ -21,3 +21,13 @@ how = "Register, order in the Smart Choice system and choose a pickup time at Ch
 limits = "One order a month within 35 points; points do not roll over and popular items may be capped."
 source = "https://www.bhcc.edu/dishfoodpantry/usingthedish/"
 checked = 2026-12-30
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Word, Excel, PowerPoint, Outlook, OneDrive and Teams for school work."
+who = "BHCC students"
+how = "Use your BHCC account at www.office.com on a computer, tablet or phone."
+source = "https://www.bhcc.edu/currentstudents/technologyresources/newstudents/"
+checked = 2026-12-31
+found_by = "script"

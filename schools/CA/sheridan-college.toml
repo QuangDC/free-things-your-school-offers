@@ -10,3 +10,33 @@ who = "Students."
 source = "https://www.sheridancollege.ca/student-life/student-services/counselling-services"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Adobe Creative Cloud"
+category = "software"
+summary = "Adobe creative apps for design, photo and video work."
+who = "Sheridan users, including students"
+source = "https://www.sheridancollege.ca/student-life/campus-services/information-technology"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office apps and tools through Office 365."
+who = "Sheridan users, including students"
+how = "Account is assigned automatically to students."
+source = "https://www.sheridancollege.ca/student-life/campus-services/information-technology"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "OneDrive"
+category = "storage"
+summary = "Online file storage in your Sheridan Office 365 account."
+who = "Students and employees"
+how = "Account is assigned automatically."
+limits = "100GB of online storage per user."
+source = "https://www.sheridancollege.ca/student-life/campus-services/information-technology"
+checked = 2026-12-31
+found_by = "script"
