@@ -41,3 +41,43 @@ limits = "The page does not say in so many words that it is free; check the rule
 source = "https://www.gold.ac.uk/library/using/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Adobe Creative Cloud"
+category = "software"
+summary = "Adobe apps for design, photo and video."
+who = "Students and staff."
+limits = "See the page for the exact rules."
+source = "https://www.gold.ac.uk/it/apps/"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "NVivo"
+category = "software"
+summary = "Sort and code interviews, texts and other research data."
+who = "Students and staff."
+limits = "See the page for the exact rules."
+source = "https://www.gold.ac.uk/it/apps/"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "SPSS Statistics"
+category = "software"
+summary = "Statistics software for surveys, experiments and reports."
+who = "Students and staff."
+limits = "See the page for the exact rules."
+source = "https://www.gold.ac.uk/it/apps/"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "MATLAB"
+category = "software"
+summary = "MATLAB technical computing software."
+who = "Students and staff."
+limits = "See the page for the exact rules."
+source = "https://www.gold.ac.uk/it/apps/"
+checked = 2026-12-30
+found_by = "script"

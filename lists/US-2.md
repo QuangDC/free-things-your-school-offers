@@ -1,11 +1,58 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # United States
 
-**3131 offers · 1331 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**3228 offers · 1340 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 [Back to all schools in United States](US.md)
 
 Press a school to open it, then a field.
+
+<details>
+<summary><b>Bradley University</b> · 4 offers</summary>
+
+[School website](https://www.bradley.edu/) · [Edit this school](../schools/US/bradley-university.toml)
+
+**For your field**
+
+<details>
+<summary>Engineering and architecture · 1</summary>
+
+| What | What you get | Who | How to get it | Also for | Checked |
+|---|---|---|---|---|---|
+| [MATLAB](https://www.bradley.edu/about/admin-offices/information-technology/it-service-desk/) | MATLAB technical computing software.<br>*The page does not say in so many words that it is free; check the rules there.* | Students and staff. | See the link | Science, maths and data | 2026-12-30 🤖 |
+
+</details>
+
+<details>
+<summary>Science, maths and data · 1</summary>
+
+| What | What you get | Who | How to get it | Also for | Checked |
+|---|---|---|---|---|---|
+| [Qualtrics](https://www.bradley.edu/about/admin-offices/information-technology/it-service-desk/) | Build online surveys and analyse the answers.<br>*The page does not say in so many words that it is free; check the rules there.* | Students and staff. | See the link | Business, economics and marketing | 2026-12-30 🤖 |
+
+</details>
+
+**For every student**
+
+<details>
+<summary>Papers, notes and storage · 1</summary>
+
+| What | What you get | Who | How to get it | Also for | Checked |
+|---|---|---|---|---|---|
+| [Microsoft 365](https://www.bradley.edu/about/admin-offices/information-technology/it-service-desk/) | Microsoft Office apps such as Word, Excel and PowerPoint.<br>*See the page for the exact rules.* | Students and staff. | See the link |  | 2026-12-30 🤖 |
+
+</details>
+
+<details>
+<summary>Laptops and equipment to borrow · 1</summary>
+
+| What | What you get | Who | How to get it | Also for | Checked |
+|---|---|---|---|---|---|
+| [Laptops for students](https://www.bradley.edu/about/admin-offices/information-technology/it-support-services/) | Laptops provided by the school.<br>*The page does not say in so many words that it is free; check the rules there.* | Students. | See the link |  | 2026-12-30 🤖 |
+
+</details>
+
+</details>
 
 <details>
 <summary><b>Brescia University</b> · 3 offers</summary>
@@ -257,6 +304,21 @@ Press a school to open it, then a field.
 | What | What you get | Who | How to get it | Also for | Checked |
 |---|---|---|---|---|---|
 | [Tax return help](https://www.brynmawr.edu/lilac/service-vita-free-campus-tax-preparation) | Help with preparing a tax return.<br>*See the page for the exact rules.* | Students. | See the link |  | 2026-12-30 🤖 |
+
+</details>
+
+<details>
+<summary><b>Bucknell University</b> · 1 offer</summary>
+
+[School website](https://www.bucknell.edu/) · [Edit this school](../schools/US/bucknell-university.toml)
+
+**For your field**
+
+*Business, economics and marketing*
+
+| What | What you get | Who | How to get it | Also for | Checked |
+|---|---|---|---|---|---|
+| [LinkedIn Learning](https://bucknell.teamdynamix.com/TDClient/40/IT/KB/Category/10/Software-Services) | Online video courses on business, software and creative skills.<br>*The page does not say in so many words that it is free; check the rules there.* | Students and staff. | See the link | Help with classes, Finding a job | 2026-12-30 🤖 |
 
 </details>
 
@@ -710,31 +772,41 @@ Press a school to open it, then a field.
 </details>
 
 <details>
-<summary><b>California State University Stanislaus</b> · 3 offers</summary>
+<summary><b>California State University Stanislaus</b> · 4 offers</summary>
 
 [School website](https://www.csustan.edu/) · [Edit this school](../schools/US/california-state-university-stanislaus.toml)
 
 **For your field**
 
-*Design, art, film and media*
+<details>
+<summary>Design, art, film and media · 2</summary>
 
 | What | What you get | Who | How to get it | Also for | Checked |
 |---|---|---|---|---|---|
+| [Adobe Creative Cloud](https://www.csustan.edu/oit/contact-support/licensed-software-tools) | Adobe apps for design, photo and video.<br>*See the page for the exact rules.* | Students. | See the link |  | 2026-12-30 🤖 |
 | [Camera and equipment loans](https://library.csustan.edu/check-out-equipment) | Borrow equipment such as cameras, projectors or calculators.<br>*The page does not say in so many words that it is free; check the rules there.* | Students. | See the link | Laptops and equipment to borrow | 2026-12-30 🤖 |
+
+</details>
 
 **For every student**
 
-*Laptops and equipment to borrow*
+<details>
+<summary>Laptops and equipment to borrow · 1</summary>
 
 | What | What you get | Who | How to get it | Also for | Checked |
 |---|---|---|---|---|---|
 | [Laptops for students](https://library.csustan.edu/circ) | Laptops provided by the school.<br>*The page does not say in so many words that it is free; check the rules there.* | Students. | See the link |  | 2026-12-30 🤖 |
 
-*Help with classes*
+</details>
+
+<details>
+<summary>Help with classes · 1</summary>
 
 | What | What you get | Who | How to get it | Also for | Checked |
 |---|---|---|---|---|---|
 | [Tutoring](https://www.csustan.edu/learning-commons/tutoring-center) | Tutoring outside class to help with your courses.<br>*See the page for the exact rules.* | Students. | See the link |  | 2026-12-30 🤖 |
+
+</details>
 
 </details>
 
@@ -930,7 +1002,7 @@ Press a school to open it, then a field.
 </details>
 
 <details>
-<summary><b>California State University, Sacramento</b> (Sacramento State) · 2 offers</summary>
+<summary><b>California State University, Sacramento</b> (Sacramento State) · 3 offers</summary>
 
 [School website](https://www.csus.edu) · [Edit this school](../schools/US/california-state-university-sacramento.toml)
 
@@ -948,12 +1020,31 @@ Press a school to open it, then a field.
 |---|---|---|---|---|---|
 | [Adobe Creative Cloud Pro Plus](https://www.csus.edu/information-resources-technology/campus-tech-resources/student-tech-resources.html) | More than 20 Adobe creative apps plus generative AI tools, licensed through the California State University system.<br>*Tied to your university account.* | Sacramento State students. | Follow the Adobe access instructions on the student technology page. |  | 2026-12-30 |
 
+**For every student**
+
+*AI tools*
+
+| What | What you get | Who | How to get it | Also for | Checked |
+|---|---|---|---|---|---|
+| [ChatGPT](https://www.csus.edu/information-resources-technology/ai/ai-enabled-software-and-tools.html) | AI chat assistant through the school.<br>*See the page for the exact rules.* | Students and staff. | See the link |  | 2026-12-30 🤖 |
+
 </details>
 
 <details>
-<summary><b>California State University, San Bernardino</b> · 4 offers</summary>
+<summary><b>California State University, San Bernardino</b> · 5 offers</summary>
 
 [School website](https://www.csusb.edu/) · [Edit this school](../schools/US/california-state-university-san-bernardino.toml)
+
+**For your field**
+
+<details>
+<summary>Science, maths and data · 1</summary>
+
+| What | What you get | Who | How to get it | Also for | Checked |
+|---|---|---|---|---|---|
+| [Mathematica](https://www.csusb.edu/its/software/student-software) | Maths and computation notebooks.<br>*The page does not say in so many words that it is free; check the rules there.* | Students. | See the link |  | 2026-12-30 🤖 |
+
+</details>
 
 **For every student**
 
@@ -1561,9 +1652,23 @@ Press a school to open it, then a field.
 </details>
 
 <details>
-<summary><b>Carthage College</b> · 1 offer</summary>
+<summary><b>Carthage College</b> · 3 offers</summary>
 
 [School website](https://www.carthage.edu/) · [Edit this school](../schools/US/carthage-college.toml)
+
+**For your field**
+
+*Business, economics and marketing*
+
+| What | What you get | Who | How to get it | Also for | Checked |
+|---|---|---|---|---|---|
+| [LinkedIn Learning](https://www.carthage.edu/academics/library/computer-technology-services/student-software/) | Online video courses on business, software and creative skills.<br>*The page does not say in so many words that it is free; check the rules there.* | Students and staff. | See the link | Help with classes, Finding a job | 2026-12-30 🤖 |
+
+*Writing, languages, journalism and humanities*
+
+| What | What you get | Who | How to get it | Also for | Checked |
+|---|---|---|---|---|---|
+| [Grammarly](https://www.carthage.edu/academics/library/computer-technology-services/student-software/) | Paid version of the writing assistant.<br>*The page does not say in so many words that it is free; check the rules there.* | Students and staff. | See the link | AI tools | 2026-12-30 🤖 |
 
 **For every student**
 
@@ -2101,11 +2206,17 @@ Press a school to open it, then a field.
 </details>
 
 <details>
-<summary><b>Century College</b> · 1 offer</summary>
+<summary><b>Century College</b> · 2 offers</summary>
 
 [School website](https://www.century.edu/) · [Edit this school](../schools/US/century-college.toml)
 
 **For every student**
+
+*Papers, notes and storage*
+
+| What | What you get | Who | How to get it | Also for | Checked |
+|---|---|---|---|---|---|
+| [Microsoft 365](https://www.century.edu/support-services/campus-technology-resources/) | Microsoft Office apps such as Word, Excel and PowerPoint.<br>*The page does not say in so many words that it is free; check the rules there.* | Students. | See the link |  | 2026-12-30 🤖 |
 
 *Health, counselling and gym*
 
@@ -2577,55 +2688,5 @@ Press a school to open it, then a field.
 | What | What you get | Who | How to get it | Also for | Checked |
 |---|---|---|---|---|---|
 | [Counselling](https://www.cau.edu/student-life/student-services/counseling-and-accessibility-services) | Talk with a counsellor through the school.<br>*See the page for the exact rules.* | Students. | See the link |  | 2026-12-30 🤖 |
-
-</details>
-
-<details>
-<summary><b>Clark State College</b> · 3 offers</summary>
-
-[School website](https://www.clarkstate.edu/) · [Edit this school](../schools/US/clark-state-college.toml)
-
-**For every student**
-
-*Help with classes*
-
-| What | What you get | Who | How to get it | Also for | Checked |
-|---|---|---|---|---|---|
-| [Tutoring](https://www.clarkstate.edu/student-life/student-supports/academic-success/) | Tutoring outside class to help with your courses.<br>*See the page for the exact rules.* | Students. | See the link |  | 2026-12-30 🤖 |
-
-*Health, counselling and gym*
-
-| What | What you get | Who | How to get it | Also for | Checked |
-|---|---|---|---|---|---|
-| [Counselling](https://www.clarkstate.edu/student-life/student-supports/counseling/) | Talk with a counsellor through the school.<br>*See the page for the exact rules.* | Students. | See the link |  | 2026-12-30 🤖 |
-
-*Finding a job*
-
-| What | What you get | Who | How to get it | Also for | Checked |
-|---|---|---|---|---|---|
-| [Career closet](https://www.clarkstate.edu/student-life/student-supports/basic-needs/) | Professional clothes for interviews and career events.<br>*See the page for the exact rules.* | Students. | See the link |  | 2026-12-30 🤖 |
-
-</details>
-
-<details>
-<summary><b>Clark University</b> · 2 offers</summary>
-
-[School website](https://www.clarku.edu/) · [Edit this school](../schools/US/clark-university.toml)
-
-**For your field**
-
-*Design, art, film and media*
-
-| What | What you get | Who | How to get it | Also for | Checked |
-|---|---|---|---|---|---|
-| [Camera and equipment loans](https://www.clarku.edu/library/student-services/) | Borrow equipment such as cameras, projectors or calculators.<br>*The page does not say in so many words that it is free; check the rules there.* | Students. | See the link | Laptops and equipment to borrow | 2026-12-30 🤖 |
-
-**For every student**
-
-*Laptops and equipment to borrow*
-
-| What | What you get | Who | How to get it | Also for | Checked |
-|---|---|---|---|---|---|
-| [Laptops for students](https://www.clarku.edu/library/student-services/) | Laptops provided by the school.<br>*The page does not say in so many words that it is free; check the rules there.* | Students. | See the link |  | 2026-12-30 🤖 |
 
 </details>

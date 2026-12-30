@@ -21,3 +21,13 @@ limits = "See the page for the exact rules."
 source = "https://adminfinance.rochester.edu/parking-transportation/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "ArcGIS"
+category = "software"
+summary = "Make maps and analyse spatial data."
+who = "Students and staff."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://tech.rochester.edu/software/arcgis/"
+checked = 2026-12-30
+found_by = "script"

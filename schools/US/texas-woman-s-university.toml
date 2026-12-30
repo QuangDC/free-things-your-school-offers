@@ -41,3 +41,13 @@ limits = "See the page for the exact rules."
 source = "https://twu.edu/housing/resources/makerspace/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft Copilot"
+category = "ai"
+summary = "Microsoft's AI chat assistant."
+who = "Students and staff."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://servicecenter.twu.edu/TDClient/1956/Portal/KB/Category/3735/Productivity-Software"
+checked = 2026-12-30
+found_by = "script"

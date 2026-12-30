@@ -41,3 +41,13 @@ limits = "See the page for the exact rules."
 source = "https://www.rmit.edu.au/students/support-services/international-students"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office apps such as Word, Excel and PowerPoint."
+who = "Students."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://www.rmit.edu.au/students/support-services/it-support-systems/software-apps"
+checked = 2026-12-30
+found_by = "script"

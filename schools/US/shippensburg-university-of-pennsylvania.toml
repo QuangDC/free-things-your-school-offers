@@ -21,3 +21,53 @@ limits = "See the page for the exact rules."
 source = "https://www.ship.edu/life/dean-students/NonTraditional/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "MATLAB"
+category = "software"
+summary = "MATLAB technical computing software."
+who = "Students and staff."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://www.ship.edu/about/offices/technology/software2/students/"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office apps such as Word, Excel and PowerPoint."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.ship.edu/about/offices/technology/software2/students/"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "NVivo"
+category = "software"
+summary = "Sort and code interviews, texts and other research data."
+who = "Students and staff."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://www.ship.edu/about/offices/technology/software2/students/"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "SPSS Statistics"
+category = "software"
+summary = "Statistics software for surveys, experiments and reports."
+who = "Students and staff."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://www.ship.edu/about/offices/technology/software2/students/"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Minitab"
+category = "software"
+summary = "Statistics software often used in quality and business courses."
+who = "Students."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://www.ship.edu/about/offices/technology/student/software_access/"
+checked = 2026-12-30
+found_by = "script"

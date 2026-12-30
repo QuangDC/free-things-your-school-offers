@@ -21,3 +21,13 @@ limits = "See the page for the exact rules."
 source = "https://www.nku.edu/counseling-services/index.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Grammarly"
+category = "software"
+summary = "Paid version of the writing assistant."
+who = "Students and staff."
+limits = "See the page for the exact rules."
+source = "https://servicedesk.nku.edu/TDClient/2436/Portal/KB/Category/20649/Software"
+checked = 2026-12-30
+found_by = "script"

@@ -1,0 +1,23 @@
+name = "University of Regina"
+country = "CA"
+website = "https://www.uregina.ca/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office apps such as Word, Excel and PowerPoint."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.uregina.ca/is/index.html"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "ArcGIS"
+category = "software"
+summary = "Make maps and analyse spatial data."
+who = "Students."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://www.uregina.ca/is/software-downloads.html"
+checked = 2026-12-30
+found_by = "script"

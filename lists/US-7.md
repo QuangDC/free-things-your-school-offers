@@ -1,11 +1,107 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # United States
 
-**3131 offers · 1331 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**3228 offers · 1340 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 [Back to all schools in United States](US.md)
 
 Press a school to open it, then a field.
+
+<details>
+<summary><b>Martin Community College</b> · 1 offer</summary>
+
+[School website](https://www.martincc.edu/) · [Edit this school](../schools/US/martin-community-college.toml)
+
+**For every student**
+
+*Help with classes*
+
+| What | What you get | Who | How to get it | Also for | Checked |
+|---|---|---|---|---|---|
+| [Tutoring](https://www.martincc.edu/student-resources/tutoring/) | Tutoring outside class to help with your courses.<br>*See the page for the exact rules.* | Students. | See the link |  | 2026-12-30 🤖 |
+
+</details>
+
+<details>
+<summary><b>Martin Luther College</b> · 1 offer</summary>
+
+[School website](https://mlc-wels.edu/) · [Edit this school](../schools/US/martin-luther-college.toml)
+
+**For every student**
+
+*Health, counselling and gym*
+
+| What | What you get | Who | How to get it | Also for | Checked |
+|---|---|---|---|---|---|
+| [Campus gym](https://mlc-wels.edu/student-life/residential-life/) | Use of the campus fitness or recreation center.<br>*See the page for the exact rules.* | Students. | See the link |  | 2026-12-30 🤖 |
+
+</details>
+
+<details>
+<summary><b>Maryland Institute College of Arts</b> · 1 offer</summary>
+
+[School website](https://www.mica.edu/) · [Edit this school](../schools/US/maryland-institute-college-of-arts.toml)
+
+**For every student**
+
+*Getting around*
+
+| What | What you get | Who | How to get it | Also for | Checked |
+|---|---|---|---|---|---|
+| [Bus, shuttle or transit rides](https://www.mica.edu/campus-life-and-resources/shuttles/) | Rides on a campus shuttle or local public transport.<br>*See the page for the exact rules.* | Students. | See the link |  | 2026-12-30 🤖 |
+
+</details>
+
+<details>
+<summary><b>Marymount University</b> · 1 offer</summary>
+
+[School website](https://marymount.edu/) · [Edit this school](../schools/US/marymount-university.toml)
+
+**For every student**
+
+*Getting around*
+
+| What | What you get | Who | How to get it | Also for | Checked |
+|---|---|---|---|---|---|
+| [Bus, shuttle or transit rides](https://marymount.edu/student-life/auxiliary-services/transportation/) | Rides on a campus shuttle or local public transport.<br>*See the page for the exact rules.* | Students. | See the link |  | 2026-12-30 🤖 |
+
+</details>
+
+<details>
+<summary><b>Maryville College</b> · 1 offer</summary>
+
+[School website](https://www.maryvillecollege.edu/) · [Edit this school](../schools/US/maryville-college.toml)
+
+**For every student**
+
+*Health, counselling and gym*
+
+| What | What you get | Who | How to get it | Also for | Checked |
+|---|---|---|---|---|---|
+| [Counselling](https://www.maryvillecollege.edu/campus-life/mccares/) | Talk with a counsellor through the school.<br>*See the page for the exact rules.* | Students. | See the link |  | 2026-12-30 🤖 |
+
+</details>
+
+<details>
+<summary><b>Maryville University</b> · 2 offers</summary>
+
+[School website](https://www.maryville.edu/) · [Edit this school](../schools/US/maryville-university.toml)
+
+**For every student**
+
+*Laptops and equipment to borrow*
+
+| What | What you get | Who | How to get it | Also for | Checked |
+|---|---|---|---|---|---|
+| [Laptops for students](https://www.maryville.edu/technology-requirements/) | Laptops provided by the school.<br>*The page does not say in so many words that it is free; check the rules there.* | Students. | See the link |  | 2026-12-30 🤖 |
+
+*Help with classes*
+
+| What | What you get | Who | How to get it | Also for | Checked |
+|---|---|---|---|---|---|
+| [Tutoring](https://www.maryville.edu/fye/peer-tutoring/) | Tutoring outside class to help with your courses.<br>*See the page for the exact rules.* | Students. | See the link |  | 2026-12-30 🤖 |
+
+</details>
 
 <details>
 <summary><b>Marywood University</b> · 1 offer</summary>
@@ -804,23 +900,50 @@ Press a school to open it, then a field.
 </details>
 
 <details>
-<summary><b>Middlebury College</b> · 2 offers</summary>
+<summary><b>Middlebury College</b> · 5 offers</summary>
 
 [School website](https://www.middlebury.edu/) · [Edit this school](../schools/US/middlebury-college.toml)
 
+**For your field**
+
+<details>
+<summary>Science, maths and data · 2</summary>
+
+| What | What you get | Who | How to get it | Also for | Checked |
+|---|---|---|---|---|---|
+| [Mathematica](https://www.middlebury.edu/information-technology-services/services/software/software-personally-owned-computers) | Maths and computation notebooks.<br>*The page does not say in so many words that it is free; check the rules there.* | Students and staff. | See the link |  | 2026-12-30 🤖 |
+| [Stata](https://www.middlebury.edu/information-technology-services/services/software/software-personally-owned-computers) | Full statistics package for data analysis and charts.<br>*The page does not say in so many words that it is free; check the rules there.* | Students and staff. | See the link |  | 2026-12-30 🤖 |
+
+</details>
+
 **For every student**
 
-*Help with classes*
+<details>
+<summary>Papers, notes and storage · 1</summary>
+
+| What | What you get | Who | How to get it | Also for | Checked |
+|---|---|---|---|---|---|
+| [Microsoft 365](https://www.middlebury.edu/information-technology-services/services/software/software-personally-owned-computers) | Microsoft Office apps such as Word, Excel and PowerPoint.<br>*The page does not say in so many words that it is free; check the rules there.* | Students and staff. | See the link |  | 2026-12-30 🤖 |
+
+</details>
+
+<details>
+<summary>Help with classes · 1</summary>
 
 | What | What you get | Who | How to get it | Also for | Checked |
 |---|---|---|---|---|---|
 | [Tutoring](https://www.middlebury.edu/teaching-learning-research/student-resources/tutoring) | Tutoring outside class to help with your courses.<br>*See the page for the exact rules.* | Students. | See the link |  | 2026-12-30 🤖 |
 
-*Legal, tax and money help*
+</details>
+
+<details>
+<summary>Legal, tax and money help · 1</summary>
 
 | What | What you get | Who | How to get it | Also for | Checked |
 |---|---|---|---|---|---|
 | [Tax return help](https://www.middlebury.edu/finance-and-administration/controller/tax-office) | Help with preparing a tax return.<br>*See the page for the exact rules.* | Students. | See the link |  | 2026-12-30 🤖 |
+
+</details>
 
 </details>
 
@@ -2452,121 +2575,5 @@ Press a school to open it, then a field.
 | What | What you get | Who | How to get it | Also for | Checked |
 |---|---|---|---|---|---|
 | [Career closet](https://www.nebrwesleyan.edu/inside-nwu/career-center/students-and-alumni/nwu-career-closet) | Professional clothes for interviews and career events.<br>*See the page for the exact rules.* | Students. | See the link |  | 2026-12-30 🤖 |
-
-</details>
-
-<details>
-<summary><b>Neumann University</b> · 1 offer</summary>
-
-[School website](https://www.neumann.edu/) · [Edit this school](../schools/US/neumann-university.toml)
-
-**For every student**
-
-*Health, counselling and gym*
-
-| What | What you get | Who | How to get it | Also for | Checked |
-|---|---|---|---|---|---|
-| [Counselling](https://www.neumann.edu/life/counseling) | Talk with a counsellor through the school.<br>*See the page for the exact rules.* | Students. | See the link |  | 2026-12-30 🤖 |
-
-</details>
-
-<details>
-<summary><b>Nevada System of Higher Education</b> · 1 offer</summary>
-
-[School website](https://nshe.nevada.edu/) · [Edit this school](../schools/US/nevada-system-of-higher-education.toml)
-
-**For every student**
-
-*Health, counselling and gym*
-
-| What | What you get | Who | How to get it | Also for | Checked |
-|---|---|---|---|---|---|
-| [Counselling](https://nshe.nevada.edu/system-administration/departments/asa/students/counseling-and-support/) | Talk with a counsellor through the school.<br>*See the page for the exact rules.* | Students. | See the link |  | 2026-12-30 🤖 |
-
-</details>
-
-<details>
-<summary><b>New College of Florida</b> · 1 offer</summary>
-
-[School website](https://www.ncf.edu/) · [Edit this school](../schools/US/new-college-of-florida.toml)
-
-**For every student**
-
-*Food*
-
-| What | What you get | Who | How to get it | Also for | Checked |
-|---|---|---|---|---|---|
-| [Food pantry](https://www.ncf.edu/life-at-new/health-well-being/food-pantry/) | Groceries from the school's food pantry.<br>*The page does not say in so many words that it is free; check the rules there.* | Students. | See the link |  | 2026-12-30 🤖 |
-
-</details>
-
-<details>
-<summary><b>New Jersey City University</b> · 2 offers</summary>
-
-[School website](https://www.kean.edu/) · [Edit this school](../schools/US/new-jersey-city-university.toml)
-
-**For every student**
-
-*Laptops and equipment to borrow*
-
-| What | What you get | Who | How to get it | Also for | Checked |
-|---|---|---|---|---|---|
-| [Laptops for students](https://www.kean.edu/student-support) | Laptops provided by the school.<br>*The page does not say in so many words that it is free; check the rules there.* | Students. | See the link |  | 2026-12-30 🤖 |
-
-*Health, counselling and gym*
-
-| What | What you get | Who | How to get it | Also for | Checked |
-|---|---|---|---|---|---|
-| [Counselling](https://www.kean.edu/student-support) | Talk with a counsellor through the school.<br>*See the page for the exact rules.* | Students. | See the link |  | 2026-12-30 🤖 |
-
-</details>
-
-<details>
-<summary><b>New Jersey Institute of Technology</b> · 3 offers</summary>
-
-[School website](https://www.njit.edu/) · [Edit this school](../schools/US/new-jersey-institute-of-technology.toml)
-
-**For every student**
-
-*Printing*
-
-| What | What you get | Who | How to get it | Also for | Checked |
-|---|---|---|---|---|---|
-| [Free printing](https://askthelibrary.njit.edu/faq/195654) | A number of free printed pages or free printing on campus.<br>*See the page for the exact rules.* | Students. | See the link |  | 2026-12-30 🤖 |
-
-*Getting around*
-
-| What | What you get | Who | How to get it | Also for | Checked |
-|---|---|---|---|---|---|
-| [Bus, shuttle or transit rides](https://www.njit.edu/life/transportation-parking) | Rides on a campus shuttle or local public transport.<br>*See the page for the exact rules.* | Students. | See the link |  | 2026-12-30 🤖 |
-
-*Finding a job*
-
-| What | What you get | Who | How to get it | Also for | Checked |
-|---|---|---|---|---|---|
-| [Career closet](https://www.njit.edu/foodpantry/careercloset) | Professional clothes for interviews and career events.<br>*See the page for the exact rules.* | Students. | See the link |  | 2026-12-30 🤖 |
-
-</details>
-
-<details>
-<summary><b>New Mexico Junior College</b> · 2 offers</summary>
-
-[School website](https://www.nmjc.edu/) · [Edit this school](../schools/US/new-mexico-junior-college.toml)
-
-**For your field**
-
-*Design, art, film and media*
-
-| What | What you get | Who | How to get it | Also for | Checked |
-|---|---|---|---|---|---|
-| [Camera and equipment loans](https://www.nmjc.edu/resource_service/library/index.aspx) | Borrow equipment such as cameras, projectors or calculators.<br>*The page does not say in so many words that it is free; check the rules there.* | Students. | See the link | Laptops and equipment to borrow | 2026-12-30 🤖 |
-
-**For every student**
-
-*Health, counselling and gym*
-
-| What | What you get | Who | How to get it | Also for | Checked |
-|---|---|---|---|---|---|
-| [Counselling](https://www.nmjc.edu/resource_service/safety_health_wellness/title_IX.aspx) | Talk with a counsellor through the school.<br>*See the page for the exact rules.* | Students. | See the link |  | 2026-12-30 🤖 |
 
 </details>

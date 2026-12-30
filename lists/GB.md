@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # United Kingdom
 
-**226 offers · 90 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**238 offers · 92 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to open it, then a field.
 
@@ -318,18 +318,38 @@ Press a school to open it, then a field.
 </details>
 
 <details>
-<summary><b>Goldsmiths, University of London</b> · 4 offers</summary>
+<summary><b>Goldsmiths, University of London</b> · 8 offers</summary>
 
 [School website](https://www.gold.ac.uk/) · [Edit this school](../schools/GB/goldsmiths-university-of-london.toml)
 
 **For your field**
 
 <details>
-<summary>Design, art, film and media · 1</summary>
+<summary>Design, art, film and media · 2</summary>
 
 | What | What you get | Who | How to get it | Also for | Checked |
 |---|---|---|---|---|---|
+| [Adobe Creative Cloud](https://www.gold.ac.uk/it/apps/) | Adobe apps for design, photo and video.<br>*See the page for the exact rules.* | Students and staff. | See the link |  | 2026-12-30 🤖 |
 | [Camera and equipment loans](https://www.gold.ac.uk/it/equipment-loans/) | Borrow equipment such as cameras, projectors or calculators.<br>*The page does not say in so many words that it is free; check the rules there.* | Students. | See the link | Laptops and equipment to borrow | 2026-12-30 🤖 |
+
+</details>
+
+<details>
+<summary>Engineering and architecture · 1</summary>
+
+| What | What you get | Who | How to get it | Also for | Checked |
+|---|---|---|---|---|---|
+| [MATLAB](https://www.gold.ac.uk/it/apps/) | MATLAB technical computing software.<br>*See the page for the exact rules.* | Students and staff. | See the link | Science, maths and data | 2026-12-30 🤖 |
+
+</details>
+
+<details>
+<summary>Science, maths and data · 2</summary>
+
+| What | What you get | Who | How to get it | Also for | Checked |
+|---|---|---|---|---|---|
+| [NVivo](https://www.gold.ac.uk/it/apps/) | Sort and code interviews, texts and other research data.<br>*See the page for the exact rules.* | Students and staff. | See the link | Writing, languages, journalism and humanities | 2026-12-30 🤖 |
+| [SPSS Statistics](https://www.gold.ac.uk/it/apps/) | Statistics software for surveys, experiments and reports.<br>*See the page for the exact rules.* | Students and staff. | See the link |  | 2026-12-30 🤖 |
 
 </details>
 
@@ -589,9 +609,49 @@ Press a school to open it, then a field.
 </details>
 
 <details>
-<summary><b>Loughborough University</b> · 2 offers</summary>
+<summary><b>London Metropolitan University</b> · 5 offers</summary>
+
+[School website](https://www.londonmet.ac.uk/) · [Edit this school](../schools/GB/london-metropolitan-university.toml)
+
+**For your field**
+
+<details>
+<summary>Science, maths and data · 4</summary>
+
+| What | What you get | Who | How to get it | Also for | Checked |
+|---|---|---|---|---|---|
+| [ChemDraw](https://student.londonmet.ac.uk/it-resources/software-for-students/) | Draw chemical structures.<br>*The page does not say in so many words that it is free; check the rules there.* | Students. | See the link |  | 2026-12-30 🤖 |
+| [Maple](https://student.londonmet.ac.uk/it-resources/software-for-students/) | Maths software for algebra, calculus and modelling.<br>*The page does not say in so many words that it is free; check the rules there.* | Students. | See the link |  | 2026-12-30 🤖 |
+| [NVivo](https://student.londonmet.ac.uk/it-resources/software-for-students/) | Sort and code interviews, texts and other research data.<br>*The page does not say in so many words that it is free; check the rules there.* | Students. | See the link | Writing, languages, journalism and humanities | 2026-12-30 🤖 |
+| [SPSS Statistics](https://student.londonmet.ac.uk/it-resources/software-for-students/) | Statistics software for surveys, experiments and reports.<br>*The page does not say in so many words that it is free; check the rules there.* | Students. | See the link |  | 2026-12-30 🤖 |
+
+</details>
+
+**For every student**
+
+<details>
+<summary>Papers, notes and storage · 1</summary>
+
+| What | What you get | Who | How to get it | Also for | Checked |
+|---|---|---|---|---|---|
+| [Microsoft 365](https://student.londonmet.ac.uk/it-resources/software-for-students/) | Microsoft Office apps such as Word, Excel and PowerPoint.<br>*The page does not say in so many words that it is free; check the rules there.* | Students. | See the link |  | 2026-12-30 🤖 |
+
+</details>
+
+</details>
+
+<details>
+<summary><b>Loughborough University</b> · 3 offers</summary>
 
 [School website](https://www.lboro.ac.uk/) · [Edit this school](../schools/GB/loughborough-university.toml)
+
+**For your field**
+
+*Design, art, film and media*
+
+| What | What you get | Who | How to get it | Also for | Checked |
+|---|---|---|---|---|---|
+| [Adobe Express](https://www.lboro.ac.uk/services/it/topics/adobe-express-software/) | Adobe's online tool for quick designs and video.<br>*See the page for the exact rules.* | Students and staff. | See the link |  | 2026-12-30 🤖 |
 
 **For every student**
 
@@ -1659,6 +1719,21 @@ Press a school to open it, then a field.
 </details>
 
 <details>
+<summary><b>University of Liverpool</b> · 1 offer</summary>
+
+[School website](https://www.liverpool.ac.uk/) · [Edit this school](../schools/GB/university-of-liverpool.toml)
+
+**For every student**
+
+*Papers, notes and storage*
+
+| What | What you get | Who | How to get it | Also for | Checked |
+|---|---|---|---|---|---|
+| [Microsoft 365](https://www.liverpool.ac.uk/it/software/software-downloads/) | Microsoft Office apps such as Word, Excel and PowerPoint.<br>*See the page for the exact rules.* | Students and staff. | See the link |  | 2026-12-30 🤖 |
+
+</details>
+
+<details>
 <summary><b>University of Manchester</b> · 6 offers</summary>
 
 [School website](https://www.manchester.ac.uk) · [Edit this school](../schools/GB/university-of-manchester.toml)
@@ -2108,11 +2183,17 @@ Press a school to open it, then a field.
 </details>
 
 <details>
-<summary><b>University of Strathclyde</b> · 1 offer</summary>
+<summary><b>University of Strathclyde</b> · 2 offers</summary>
 
 [School website](https://www.strath.ac.uk) · [Edit this school](../schools/GB/university-of-strathclyde.toml)
 
 **For every student**
+
+*Papers, notes and storage*
+
+| What | What you get | Who | How to get it | Also for | Checked |
+|---|---|---|---|---|---|
+| [Microsoft 365](https://www.strath.ac.uk/professionalservices/is/software/) | Microsoft Office apps such as Word, Excel and PowerPoint.<br>*The page does not say in so many words that it is free; check the rules there.* | Students. | See the link |  | 2026-12-30 🤖 |
 
 *Laptops and equipment to borrow*
 

@@ -41,3 +41,13 @@ limits = "The page does not say in so many words that it is free; check the rule
 source = "https://www.lib.jmu.edu/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office apps such as Word, Excel and PowerPoint."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://help.jmu.edu/TDClient/277/Portal/Requests/ServiceOffering/20/General-Software-Assistance"
+checked = 2026-12-30
+found_by = "script"

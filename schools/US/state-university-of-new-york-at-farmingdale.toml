@@ -11,3 +11,23 @@ limits = "See the page for the exact rules."
 source = "https://www.farmingdale.edu/asap/step/tutoring.shtml"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "LinkedIn Learning"
+category = "learning"
+summary = "Online video courses on business, software and creative skills."
+who = "Students and staff."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://support.farmingdale.edu/TDClient/277/Portal/Requests/ServiceCatalog/Category/2230/Software-for-Home-Use"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Qualtrics"
+category = "software"
+summary = "Build online surveys and analyse the answers."
+who = "Students and staff."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://support.farmingdale.edu/TDClient/277/Portal/Requests/ServiceCatalog/Category/2230/Software-for-Home-Use"
+checked = 2026-12-30
+found_by = "script"

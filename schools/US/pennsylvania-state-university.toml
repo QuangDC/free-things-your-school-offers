@@ -51,3 +51,13 @@ limits = "See the page for the exact rules."
 source = "https://studentaffairs.psu.edu/support-safety/legal"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Adobe Creative Cloud"
+category = "software"
+summary = "Adobe apps for design, photo and video."
+who = "Students."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://www.it.psu.edu/students/"
+checked = 2026-12-30
+found_by = "script"

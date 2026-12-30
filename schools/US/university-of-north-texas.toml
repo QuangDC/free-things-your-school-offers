@@ -11,3 +11,13 @@ how = "Ask at the Willis Library Services Desk."
 limits = "6-hour, 3-day or 7-day loans; four items at most; only 6-hour items carry late fines. 6-hour items other than calculators must stay in the library."
 source = "https://guides.library.unt.edu/equipment-guide/checkout-info"
 checked = 2026-12-30
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office apps such as Word, Excel and PowerPoint."
+who = "Students and staff."
+limits = "See the page for the exact rules."
+source = "https://it.unt.edu/helpdesk/software-downloads.html"
+checked = 2026-12-30
+found_by = "script"

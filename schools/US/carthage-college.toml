@@ -11,3 +11,23 @@ limits = "See the page for the exact rules."
 source = "https://www.carthage.edu/life-at-carthage/health-wellness-safety/public-safety/campus-shuttle-services/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Grammarly"
+category = "software"
+summary = "Paid version of the writing assistant."
+who = "Students and staff."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://www.carthage.edu/academics/library/computer-technology-services/student-software/"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "LinkedIn Learning"
+category = "learning"
+summary = "Online video courses on business, software and creative skills."
+who = "Students and staff."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://www.carthage.edu/academics/library/computer-technology-services/student-software/"
+checked = 2026-12-30
+found_by = "script"

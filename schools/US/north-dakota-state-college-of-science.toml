@@ -21,3 +21,13 @@ limits = "See the page for the exact rules."
 source = "https://ndscs.edu/student-support/student-concerns-comments/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Read&Write"
+category = "software"
+summary = "Reading and writing help, such as text read aloud."
+who = "Students and staff."
+limits = "See the page for the exact rules."
+source = "https://ndscs.edu/wildcat-life/campus-buildings-services/it-service-desk-email/software-downloads/"
+checked = 2026-12-30
+found_by = "script"

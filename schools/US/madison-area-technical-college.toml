@@ -62,3 +62,13 @@ limits = "See the page for the exact rules."
 source = "https://madisoncollege.edu/student-experience/services/advising"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office apps such as Word, Excel and PowerPoint."
+who = "Students and staff."
+limits = "See the page for the exact rules."
+source = "https://libguides.madisoncollege.edu/technology/software"
+checked = 2026-12-30
+found_by = "script"

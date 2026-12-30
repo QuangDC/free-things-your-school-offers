@@ -21,3 +21,23 @@ limits = "The page does not say in so many words that it is free; check the rule
 source = "https://elibrary.unm.edu/services/technology/computers/index.php"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office apps such as Word, Excel and PowerPoint."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://it.unm.edu/get-software/download.html"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "MATLAB"
+category = "software"
+summary = "MATLAB technical computing software."
+who = "Students and staff."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://it.unm.edu/get-software/download.html"
+checked = 2026-12-30
+found_by = "script"

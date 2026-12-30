@@ -1,11 +1,220 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # United States
 
-**3131 offers · 1331 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**3228 offers · 1340 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 [Back to all schools in United States](US.md)
 
 Press a school to open it, then a field.
+
+<details>
+<summary><b>Park University</b> · 3 offers</summary>
+
+[School website](https://www.park.edu/) · [Edit this school](../schools/US/park-university.toml)
+
+**For every student**
+
+*Laptops and equipment to borrow*
+
+| What | What you get | Who | How to get it | Also for | Checked |
+|---|---|---|---|---|---|
+| [Laptops for students](https://library.park.edu/resources/equipmentcheckout) | Laptops provided by the school.<br>*The page does not say in so many words that it is free; check the rules there.* | Students. | See the link |  | 2026-12-30 🤖 |
+
+*Food*
+
+| What | What you get | Who | How to get it | Also for | Checked |
+|---|---|---|---|---|---|
+| [Food pantry](https://www.park.edu/life-park/parkville/park-pantry/) | Groceries from the school's food pantry.<br>*The page does not say in so many words that it is free; check the rules there.* | Students. | See the link |  | 2026-12-30 🤖 |
+
+*Health, counselling and gym*
+
+| What | What you get | Who | How to get it | Also for | Checked |
+|---|---|---|---|---|---|
+| [Counselling](https://www.park.edu/life-park/counseling-center-health-services/) | Talk with a counsellor through the school.<br>*See the page for the exact rules.* | Students. | See the link |  | 2026-12-30 🤖 |
+
+</details>
+
+<details>
+<summary><b>Parker University</b> · 3 offers</summary>
+
+[School website](https://www.parker.edu/) · [Edit this school](../schools/US/parker-university.toml)
+
+**For every student**
+
+*Help with classes*
+
+| What | What you get | Who | How to get it | Also for | Checked |
+|---|---|---|---|---|---|
+| [Tutoring](https://www.parker.edu/learning-services-tutoring/) | Tutoring outside class to help with your courses.<br>*See the page for the exact rules.* | Students. | See the link |  | 2026-12-30 🤖 |
+
+*Food*
+
+| What | What you get | Who | How to get it | Also for | Checked |
+|---|---|---|---|---|---|
+| [Food pantry](https://www.parker.edu/give/) | Groceries from the school's food pantry.<br>*The page does not say in so many words that it is free; check the rules there.* | Students. | See the link |  | 2026-12-30 🤖 |
+
+*Health, counselling and gym*
+
+| What | What you get | Who | How to get it | Also for | Checked |
+|---|---|---|---|---|---|
+| [Counselling](https://www.parker.edu/library-student-development/) | Talk with a counsellor through the school.<br>*See the page for the exact rules.* | Students. | See the link |  | 2026-12-30 🤖 |
+
+</details>
+
+<details>
+<summary><b>Parkland College</b> · 3 offers</summary>
+
+[School website](https://www.parkland.edu/) · [Edit this school](../schools/US/parkland-college.toml)
+
+**For every student**
+
+*Printing*
+
+| What | What you get | Who | How to get it | Also for | Checked |
+|---|---|---|---|---|---|
+| [Free printing](https://www.parkland.edu/Main/About-Parkland/Department-Office-Directory/Counseling-Services/TRiO) | A number of free printed pages or free printing on campus.<br>*See the page for the exact rules.* | Students. | See the link |  | 2026-12-30 🤖 |
+
+*Food*
+
+| What | What you get | Who | How to get it | Also for | Checked |
+|---|---|---|---|---|---|
+| [Food pantry](https://library.parkland.edu/tutoring) | Groceries from the school's food pantry.<br>*See the page for the exact rules.* | Students. | See the link |  | 2026-12-30 🤖 |
+
+*Health, counselling and gym*
+
+| What | What you get | Who | How to get it | Also for | Checked |
+|---|---|---|---|---|---|
+| [Counselling](https://www.parkland.edu/Main/About-Parkland/Department-Office-Directory/Counseling-Services) | Talk with a counsellor through the school.<br>*See the page for the exact rules.* | Students. | See the link |  | 2026-12-30 🤖 |
+
+</details>
+
+<details>
+<summary><b>Pasadena City College</b> · 6 offers</summary>
+
+[School website](https://www.pasadena.edu/) · [Edit this school](../schools/US/pasadena-city-college.toml)
+
+**For your field**
+
+<details>
+<summary>Design, art, film and media · 1</summary>
+
+| What | What you get | Who | How to get it | Also for | Checked |
+|---|---|---|---|---|---|
+| [Camera and equipment loans](https://www.pasadena.edu/current-students/guide-to-winter.php) | Borrow equipment such as cameras, projectors or calculators.<br>*The page does not say in so many words that it is free; check the rules there.* | Students. | See the link | Laptops and equipment to borrow | 2026-12-30 🤖 |
+
+</details>
+
+**For every student**
+
+<details>
+<summary>Papers, notes and storage · 1</summary>
+
+| What | What you get | Who | How to get it | Also for | Checked |
+|---|---|---|---|---|---|
+| [Microsoft 365](https://pasadena.edu/business-administrative-services/its/microsoft-office.php) | Microsoft Office apps such as Word, Excel and PowerPoint.<br>*See the page for the exact rules.* | Students and staff. | See the link |  | 2026-12-30 🤖 |
+
+</details>
+
+<details>
+<summary>Laptops and equipment to borrow · 1</summary>
+
+| What | What you get | Who | How to get it | Also for | Checked |
+|---|---|---|---|---|---|
+| [Laptops for students](https://pasadena.edu/library/using-the-library/computers-and-printing.php) | Laptops provided by the school.<br>*The page does not say in so many words that it is free; check the rules there.* | Students. | See the link |  | 2026-12-30 🤖 |
+
+</details>
+
+<details>
+<summary>Help with classes · 1</summary>
+
+| What | What you get | Who | How to get it | Also for | Checked |
+|---|---|---|---|---|---|
+| [Tutoring](https://pasadena.edu/noncredit/student-services/tutoring.php) | Tutoring outside class to help with your courses.<br>*See the page for the exact rules.* | Students. | See the link |  | 2026-12-30 🤖 |
+
+</details>
+
+<details>
+<summary>Getting around · 1</summary>
+
+| What | What you get | Who | How to get it | Also for | Checked |
+|---|---|---|---|---|---|
+| [Bus, shuttle or transit rides](https://pasadena.edu/noncredit/student-services/shuttle.php) | Rides on a campus shuttle or local public transport.<br>*See the page for the exact rules.* | Students and staff. | See the link |  | 2026-12-30 🤖 |
+
+</details>
+
+<details>
+<summary>Food · 1</summary>
+
+| What | What you get | Who | How to get it | Also for | Checked |
+|---|---|---|---|---|---|
+| [Food pantry](https://www.pasadena.edu/campus-life/lancer-pantry/index.php) | Groceries from the school's food pantry.<br>*See the page for the exact rules.* | Students. | See the link |  | 2026-12-30 🤖 |
+
+</details>
+
+</details>
+
+<details>
+<summary><b>Pasco-Hernando State College</b> · 3 offers</summary>
+
+[School website](https://phsc.edu/) · [Edit this school](../schools/US/pasco-hernando-state-college.toml)
+
+**For every student**
+
+*Help with classes*
+
+| What | What you get | Who | How to get it | Also for | Checked |
+|---|---|---|---|---|---|
+| [Tutoring](https://advising.phsc.edu/resources/tutoring) | Tutoring outside class to help with your courses.<br>*See the page for the exact rules.* | Students. | See the link |  | 2026-12-30 🤖 |
+
+*Food*
+
+| What | What you get | Who | How to get it | Also for | Checked |
+|---|---|---|---|---|---|
+| [Food pantry](https://phsc.edu/bobcat-pantry) | Groceries from the school's food pantry.<br>*See the page for the exact rules.* | Students. | See the link |  | 2026-12-30 🤖 |
+
+*Health, counselling and gym*
+
+| What | What you get | Who | How to get it | Also for | Checked |
+|---|---|---|---|---|---|
+| [Counselling](https://advising.phsc.edu/resources/counseling) | Talk with a counsellor through the school.<br>*See the page for the exact rules.* | Students. | See the link |  | 2026-12-30 🤖 |
+
+</details>
+
+<details>
+<summary><b>Patrick &amp; Henry Community College</b> · 1 offer</summary>
+
+[School website](https://www.patrickhenry.edu/) · [Edit this school](../schools/US/patrick-henry-community-college.toml)
+
+**For every student**
+
+*Help with classes*
+
+| What | What you get | Who | How to get it | Also for | Checked |
+|---|---|---|---|---|---|
+| [Tutoring](https://www.patrickhenry.edu/student-resources/academic-services/) | Tutoring outside class to help with your courses.<br>*See the page for the exact rules.* | Students. | See the link |  | 2026-12-30 🤖 |
+
+</details>
+
+<details>
+<summary><b>Paul D Camp Community College</b> · 2 offers</summary>
+
+[School website](https://www.pdc.edu/) · [Edit this school](../schools/US/paul-d-camp-community-college.toml)
+
+**For every student**
+
+*Papers, notes and storage*
+
+| What | What you get | Who | How to get it | Also for | Checked |
+|---|---|---|---|---|---|
+| [Microsoft 365](https://www.pdc.edu/student-services/campus-resources/microsoft-student-advantage-program) | Microsoft Office apps such as Word, Excel and PowerPoint.<br>*See the page for the exact rules.* | Students. | See the link |  | 2026-12-30 🤖 |
+
+*Help with classes*
+
+| What | What you get | Who | How to get it | Also for | Checked |
+|---|---|---|---|---|---|
+| [Tutoring](https://www.pdc.edu/student-services/academic-support/brainfuse-online-tutoring) | Tutoring outside class to help with your courses.<br>*See the page for the exact rules.* | Students. | See the link |  | 2026-12-30 🤖 |
+
+</details>
 
 <details>
 <summary><b>Peace College</b> · 3 offers</summary>
@@ -100,11 +309,20 @@ Press a school to open it, then a field.
 </details>
 
 <details>
-<summary><b>Pennsylvania State University</b> · 5 offers</summary>
+<summary><b>Pennsylvania State University</b> · 6 offers</summary>
 
 [School website](https://www.psu.edu) · [Edit this school](../schools/US/pennsylvania-state-university.toml)
 
 **For your field**
+
+<details>
+<summary>Design, art, film and media · 1</summary>
+
+| What | What you get | Who | How to get it | Also for | Checked |
+|---|---|---|---|---|---|
+| [Adobe Creative Cloud](https://www.it.psu.edu/students/) | Adobe apps for design, photo and video.<br>*The page does not say in so many words that it is free; check the rules there.* | Students. | See the link |  | 2026-12-30 🤖 |
+
+</details>
 
 <details>
 <summary>Business, economics and marketing · 1</summary>
@@ -193,7 +411,7 @@ Press a school to open it, then a field.
 </details>
 
 <details>
-<summary><b>Philadelphia College of Osteopathic Medicine</b> · 2 offers</summary>
+<summary><b>Philadelphia College of Osteopathic Medicine</b> · 3 offers</summary>
 
 [School website](https://www.pcom.edu/) · [Edit this school](../schools/US/philadelphia-college-of-osteopathic-medicine.toml)
 
@@ -206,6 +424,12 @@ Press a school to open it, then a field.
 | [New York Times](https://libanswers.pcom.edu/faq/335848) | Digital access to the New York Times.<br>*See the page for the exact rules.* | Students. | See the link |  | 2026-12-30 🤖 |
 
 **For every student**
+
+*Papers, notes and storage*
+
+| What | What you get | Who | How to get it | Also for | Checked |
+|---|---|---|---|---|---|
+| [Microsoft 365](https://www.pcom.edu/about/departments/its/services/) | Microsoft Office apps such as Word, Excel and PowerPoint.<br>*The page does not say in so many words that it is free; check the rules there.* | Students and staff. | See the link |  | 2026-12-30 🤖 |
 
 *Health, counselling and gym*
 
@@ -640,6 +864,21 @@ Press a school to open it, then a field.
 | [Tutoring](https://prattcc.edu/tutoring/) | Tutoring outside class to help with your courses.<br>*See the page for the exact rules.* | Students. | See the link |  | 2026-12-30 🤖 |
 
 </details>
+
+</details>
+
+<details>
+<summary><b>Pratt Institute</b> · 1 offer</summary>
+
+[School website](https://www.pratt.edu/) · [Edit this school](../schools/US/pratt-institute.toml)
+
+**For every student**
+
+*Papers, notes and storage*
+
+| What | What you get | Who | How to get it | Also for | Checked |
+|---|---|---|---|---|---|
+| [Microsoft 365](https://www.pratt.edu/administrative-departments/technology/technology-resources/laptop-software-guidelines/architecture-b-arch/) | Microsoft Office apps such as Word, Excel and PowerPoint.<br>*See the page for the exact rules.* | Students. | See the link |  | 2026-12-30 🤖 |
 
 </details>
 
@@ -1845,7 +2084,7 @@ Press a school to open it, then a field.
 </details>
 
 <details>
-<summary><b>Rochester Institute of Technology</b> · 5 offers</summary>
+<summary><b>Rochester Institute of Technology</b> · 10 offers</summary>
 
 [School website](https://www.rit.edu) · [Edit this school](../schools/US/rochester-institute-of-technology.toml)
 
@@ -1861,11 +2100,23 @@ Press a school to open it, then a field.
 </details>
 
 <details>
-<summary>Engineering and architecture · 1</summary>
+<summary>Engineering and architecture · 3</summary>
 
 | What | What you get | Who | How to get it | Also for | Checked |
 |---|---|---|---|---|---|
+| [Autodesk software](https://www.rit.edu/its/software-personal-computers) | Design and drafting tools such as AutoCAD.<br>*The page does not say in so many words that it is free; check the rules there.* | Students. | See the link |  | 2026-12-30 🤖 |
+| [MATLAB](https://www.rit.edu/its/software-personal-computers) | MATLAB technical computing software.<br>*The page does not say in so many words that it is free; check the rules there.* | Students and staff. | See the link | Science, maths and data | 2026-12-30 🤖 |
 | [SHED Makerspace Creativity Grant](https://www.rit.edu/shed/makerspaces) | Money for tools and materials so students can build a creative or problem-solving project.<br>*Competitive: 7 to 10 awards a semester, up to $500 at first; winners attend training and present their project.* | All RIT students, alone or in teams. | Apply online during the fall or spring application window. | Laptops and equipment to borrow | 2026-12-30 |
+
+</details>
+
+<details>
+<summary>Science, maths and data · 2</summary>
+
+| What | What you get | Who | How to get it | Also for | Checked |
+|---|---|---|---|---|---|
+| [JMP](https://www.rit.edu/its/software-personal-computers) | Explore data and make statistical charts.<br>*The page does not say in so many words that it is free; check the rules there.* | Students and staff. | See the link | Business, economics and marketing | 2026-12-30 🤖 |
+| [Minitab](https://www.rit.edu/its/software-personal-computers) | Statistics software often used in quality and business courses.<br>*The page does not say in so many words that it is free; check the rules there.* | Students and staff. | See the link |  | 2026-12-30 🤖 |
 
 </details>
 
@@ -1879,6 +2130,15 @@ Press a school to open it, then a field.
 </details>
 
 **For every student**
+
+<details>
+<summary>Papers, notes and storage · 1</summary>
+
+| What | What you get | Who | How to get it | Also for | Checked |
+|---|---|---|---|---|---|
+| [Microsoft 365](https://www.rit.edu/its/software-personal-computers) | Microsoft Office apps such as Word, Excel and PowerPoint.<br>*The page does not say in so many words that it is free; check the rules there.* | Students and staff. | See the link |  | 2026-12-30 🤖 |
+
+</details>
 
 <details>
 <summary>Laptops and equipment to borrow · 1</summary>
@@ -2572,11 +2832,17 @@ Press a school to open it, then a field.
 </details>
 
 <details>
-<summary><b>Saint Leo University</b> · 1 offer</summary>
+<summary><b>Saint Leo University</b> · 2 offers</summary>
 
 [School website](https://www.saintleo.edu/) · [Edit this school](../schools/US/saint-leo-university.toml)
 
 **For every student**
+
+*Papers, notes and storage*
+
+| What | What you get | Who | How to get it | Also for | Checked |
+|---|---|---|---|---|---|
+| [Microsoft 365](https://www.saintleo.edu/student-experience/support/department-of-information-technology) | Microsoft Office apps such as Word, Excel and PowerPoint.<br>*See the page for the exact rules.* | Students. | See the link |  | 2026-12-30 🤖 |
 
 *Health, counselling and gym*
 
@@ -2646,175 +2912,5 @@ Press a school to open it, then a field.
 | What | What you get | Who | How to get it | Also for | Checked |
 |---|---|---|---|---|---|
 | [Counselling](https://www.saintpaul.edu/student-services/) | Talk with a counsellor through the school.<br>*See the page for the exact rules.* | Students. | See the link |  | 2026-12-30 🤖 |
-
-</details>
-
-<details>
-<summary><b>Saint Vincent College</b> · 1 offer</summary>
-
-[School website](https://www.stvincent.edu/) · [Edit this school](../schools/US/saint-vincent-college.toml)
-
-**For every student**
-
-*Health, counselling and gym*
-
-| What | What you get | Who | How to get it | Also for | Checked |
-|---|---|---|---|---|---|
-| [Counselling](https://www.stvincent.edu/student-life/commuter-students.html) | Talk with a counsellor through the school.<br>*See the page for the exact rules.* | Students. | See the link |  | 2026-12-30 🤖 |
-
-</details>
-
-<details>
-<summary><b>Saint Xavier University</b> · 1 offer</summary>
-
-[School website](https://www.sxu.edu/) · [Edit this school](../schools/US/saint-xavier-university.toml)
-
-**For every student**
-
-*Help with classes*
-
-| What | What you get | Who | How to get it | Also for | Checked |
-|---|---|---|---|---|---|
-| [Tutoring](https://www.sxu.edu/academics/clae/liberal-arts-and-humanities-division/math/tutoring.html) | Tutoring outside class to help with your courses.<br>*See the page for the exact rules.* | Students. | See the link |  | 2026-12-30 🤖 |
-
-</details>
-
-<details>
-<summary><b>Salem Community College</b> · 1 offer</summary>
-
-[School website](https://www.salemcc.edu/) · [Edit this school](../schools/US/salem-community-college.toml)
-
-**For every student**
-
-*Laptops and equipment to borrow*
-
-| What | What you get | Who | How to get it | Also for | Checked |
-|---|---|---|---|---|---|
-| [Laptops for students](https://www.salemcc.edu/library) | Laptops provided by the school.<br>*The page does not say in so many words that it is free; check the rules there.* | Students. | See the link |  | 2026-12-30 🤖 |
-
-</details>
-
-<details>
-<summary><b>Salisbury University</b> · 2 offers</summary>
-
-[School website](https://www.salisbury.edu/) · [Edit this school](../schools/US/salisbury-university.toml)
-
-**For every student**
-
-*Laptops and equipment to borrow*
-
-| What | What you get | Who | How to get it | Also for | Checked |
-|---|---|---|---|---|---|
-| [Laptops for students](https://www.salisbury.edu/administration/administration-and-finance-offices/financial-services/inventory-control/equipment-procedures.aspx) | Laptops provided by the school.<br>*The page does not say in so many words that it is free; check the rules there.* | Students. | See the link |  | 2026-12-30 🤖 |
-
-*Help with classes*
-
-| What | What you get | Who | How to get it | Also for | Checked |
-|---|---|---|---|---|---|
-| [Tutoring](https://www.salisbury.edu/academic-offices/education/may-literacy-center/tutoring.aspx) | Tutoring outside class to help with your courses.<br>*See the page for the exact rules.* | Students. | See the link |  | 2026-12-30 🤖 |
-
-</details>
-
-<details>
-<summary><b>Salish Kootenai College</b> · 1 offer</summary>
-
-[School website](https://www.skc.edu/) · [Edit this school](../schools/US/salish-kootenai-college.toml)
-
-**For every student**
-
-*Help with classes*
-
-| What | What you get | Who | How to get it | Also for | Checked |
-|---|---|---|---|---|---|
-| [Tutoring](https://www.skc.edu/tutoring/) | Tutoring outside class to help with your courses.<br>*See the page for the exact rules.* | Students. | See the link |  | 2026-12-30 🤖 |
-
-</details>
-
-<details>
-<summary><b>Salt Lake Community College</b> · 4 offers</summary>
-
-[School website](https://www.slcc.edu/) · [Edit this school](../schools/US/salt-lake-community-college.toml)
-
-**For every student**
-
-<details>
-<summary>Laptops and equipment to borrow · 1</summary>
-
-| What | What you get | Who | How to get it | Also for | Checked |
-|---|---|---|---|---|---|
-| [Laptops for students](https://libguides.slcc.edu/faqs/hotspots) | Laptops provided by the school.<br>*See the page for the exact rules.* | Students. | See the link |  | 2026-12-30 🤖 |
-
-</details>
-
-<details>
-<summary>Help with classes · 1</summary>
-
-| What | What you get | Who | How to get it | Also for | Checked |
-|---|---|---|---|---|---|
-| [Tutoring](https://www.slcc.edu/tutoring/index.aspx) | Tutoring outside class to help with your courses.<br>*See the page for the exact rules.* | Students. | See the link |  | 2026-12-30 🤖 |
-
-</details>
-
-<details>
-<summary>Food · 1</summary>
-
-| What | What you get | Who | How to get it | Also for | Checked |
-|---|---|---|---|---|---|
-| [Food pantry](https://www.slcc.edu/thaynecenter/basic-needs/index.aspx) | Groceries from the school's food pantry.<br>*The page does not say in so many words that it is free; check the rules there.* | Students. | See the link |  | 2026-12-30 🤖 |
-
-</details>
-
-<details>
-<summary>Health, counselling and gym · 1</summary>
-
-| What | What you get | Who | How to get it | Also for | Checked |
-|---|---|---|---|---|---|
-| [Counselling](https://www.slcc.edu/chc/index.aspx) | Talk with a counsellor through the school.<br>*See the page for the exact rules.* | Students. | See the link |  | 2026-12-30 🤖 |
-
-</details>
-
-</details>
-
-<details>
-<summary><b>Samford University</b> · 2 offers</summary>
-
-[School website](https://www.samford.edu/) · [Edit this school](../schools/US/samford-university.toml)
-
-**For your field**
-
-*Design, art, film and media*
-
-| What | What you get | Who | How to get it | Also for | Checked |
-|---|---|---|---|---|---|
-| [Camera and equipment loans](https://www.samford.edu/departments/technology-services/services) | Borrow equipment such as cameras, projectors or calculators.<br>*The page does not say in so many words that it is free; check the rules there.* | Students. | See the link | Laptops and equipment to borrow | 2026-12-30 🤖 |
-
-**For every student**
-
-*Laptops and equipment to borrow*
-
-| What | What you get | Who | How to get it | Also for | Checked |
-|---|---|---|---|---|---|
-| [Laptops for students](https://www.samford.edu/departments/technology-services/services) | Laptops provided by the school.<br>*The page does not say in so many words that it is free; check the rules there.* | Students. | See the link |  | 2026-12-30 🤖 |
-
-</details>
-
-<details>
-<summary><b>Sampson Community College</b> · 2 offers</summary>
-
-[School website](https://sampsoncc.edu/) · [Edit this school](../schools/US/sampson-community-college.toml)
-
-**For every student**
-
-*Food*
-
-| What | What you get | Who | How to get it | Also for | Checked |
-|---|---|---|---|---|---|
-| [Food pantry](https://sampsoncc.edu/students/student-resources/food-pantry/) | Groceries from the school's food pantry.<br>*See the page for the exact rules.* | Students. | See the link |  | 2026-12-30 🤖 |
-
-*Legal, tax and money help*
-
-| What | What you get | Who | How to get it | Also for | Checked |
-|---|---|---|---|---|---|
-| [Legal help](https://sampsoncc.edu/students/student-resources/advising/student-assistance-program/) | Basic legal advice or help.<br>*See the page for the exact rules.* | Students. | See the link |  | 2026-12-30 🤖 |
 
 </details>

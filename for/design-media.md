@@ -3,7 +3,7 @@
 
 **Good for:** Editing photos and video, drawing screens, filming, building a portfolio.
 
-252 offers · 238 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+260 offers · 244 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -13,7 +13,7 @@
 - [Foundry Education Collective (Nuke, Mari, Katana)](https://www.foundry.com/education/students): Visual effects tools including Nuke Studio, NukeX, Mari and Katana.
 
 <details>
-<summary><b>United States</b> · 202 schools</summary>
+<summary><b>United States</b> · 207 schools</summary>
 
 - **Alamo Colleges District**: [3 for Free museum admission](https://www.alamo.edu/3forfree)
 - **American River College**: [Camera and equipment loans](https://arc.losrios.edu/student-resources/library/about-the-library/computers-printing-scanning-and-wifi) 🤖
@@ -27,7 +27,7 @@
 - **Butte College**: [Camera and equipment loans](https://www.butte.edu/student-resources/support-programs/veterans-services/) 🤖
 - **Cabrillo College**: [Camera and equipment loans](https://www.cabrillo.edu/learning-centers/) 🤖
 - **California Institute of Technology**: [Camera and equipment loans](https://library.caltech.edu/borrow) 🤖
-- **California State University Stanislaus**: [Camera and equipment loans](https://library.csustan.edu/check-out-equipment) 🤖
+- **California State University Stanislaus**: [Camera and equipment loans](https://library.csustan.edu/check-out-equipment) 🤖, [Adobe Creative Cloud](https://www.csustan.edu/oit/contact-support/licensed-software-tools) 🤖
 - **California State University, Chico**: [Camera and equipment loans](https://library.csuchico.edu/innovation-lab) 🤖
 - **California State University, Fresno**: [Adobe Creative Cloud](https://academics.fresnostate.edu/ideas/digitallearning/adobe_campus.html)
 - **California State University, Long Beach**: [Adobe Creative Cloud](https://www.csulb.edu/academic-technology-services/campus-software/adobe) 🤖
@@ -49,6 +49,7 @@
 - **Clark University**: [Camera and equipment loans](https://www.clarku.edu/library/student-services/) 🤖
 - **Clemson University**: [Adobe Studio and Makerspace](https://libraries.clemson.edu/creative-spaces/adobe-digital-studio/)
 - **Cleveland State University**: [Camera and equipment loans](https://www.csuohio.edu/services-for-students/mobile-campus) 🤖
+- **Colgate University**: [Adobe Creative Cloud](https://www.colgate.edu/about/campus-services-and-resources/software) 🤖
 - **College of the Redwoods**: [Camera and equipment loans](https://www.redwoods.edu/services/sass/alternate-media-assistive-technology.php) 🤖
 - **College of the Siskiyous**: [Camera and equipment loans](https://www.siskiyous.edu/library/technology.htm) 🤖
 - **Columbia-Greene Community College**: [Camera and equipment loans](https://www.columbiagreene.edu/academics/success-center/) 🤖
@@ -127,6 +128,7 @@
 - **Orange Coast College**: [Camera and equipment loans](https://orangecoastcollege.edu/academics/library/student_resources.html) 🤖
 - **Pasadena City College**: [Camera and equipment loans](https://www.pasadena.edu/current-students/guide-to-winter.php) 🤖
 - **Peace College**: [Camera and equipment loans](https://peace.edu/academics/center-for-student-success/) 🤖
+- **Pennsylvania State University**: [Adobe Creative Cloud](https://www.it.psu.edu/students/) 🤖
 - **Piedmont Technical College**: [Camera and equipment loans](https://www.ptc.edu/college-resources/student-support-services) 🤖
 - **Pierce College at Puyallup**: [Camera and equipment loans](https://www.pierce.ctc.edu/library/index.html) 🤖
 - **Pima Community College**: [Adobe Express](https://pima.edu/student-resources/pima-creates/faq) 🤖
@@ -185,6 +187,7 @@
 - **University of Illinois Springfield**: [Camera and equipment loans](https://www.uis.edu/its/services-uis/equipment-check-out) 🤖
 - **University of Kentucky**: [Adobe Creative Cloud](https://uknow.uky.edu/student-news/resources-every-uk-student-should-know-about)
 - **University of Louisville**: [Free entry to the Speed Art Museum](https://louisville.edu/news/key-perks-city-your-cardinal-card), [Adobe, Gemini and Copilot software bundle](https://louisville.edu/its/its-students)
+- **University of Massachusetts at Dartmouth**: [Adobe Creative Cloud](https://www.umassd.edu/cits/software/) 🤖
 - **University of Missouri-Kansas City**: [Camera and equipment loans](https://library.umkc.edu/mnl/) 🤖
 - **University of Nebraska-Lincoln**: [Adobe Creative Cloud](https://gsa.unl.edu/services-resources/)
 - **University of Nevada, Reno**: [VR, camera and audio equipment loans](https://library.unr.edu/lendable-technology/)
@@ -195,6 +198,7 @@
 - **University of North Florida**: [Adobe Express](https://www.unf.edu/its/adobe-creative-campus.html) 🤖
 - **University of Pikeville**: [Camera and equipment loans](https://www.upike.edu/undergraduate/student-success/ace-program/) 🤖
 - **University of Pittsburgh at Bradford**: [Camera and equipment loans](https://library.pitt.edu/media-services) 🤖
+- **University of Pittsburgh at Johnstown**: [Adobe Creative Cloud](https://www.digital.pitt.edu/) 🤖
 - **University of Scranton**: [Camera and equipment loans](https://www.scranton.edu/information-technology/about-us/tsc.shtml) 🤖
 - **University of Tampa**: [Camera and equipment loans](https://utopia.ut.edu/about/checkout) 🤖
 - **University of Tennessee at Chattanooga**: [Camera and equipment loans](https://www.utc.edu/arts-and-sciences/communication/equipment) 🤖
@@ -210,6 +214,7 @@
 - **Wenatchee Valley College**: [Camera and equipment loans](https://library.wvc.edu/FAQ/devices) 🤖
 - **West Valley College**: [Camera and equipment loans](https://www.westvalley.edu/library/) 🤖
 - **Western Governors University**: [Camera and equipment loans](https://www.wgu.edu/student-experience/military.html) 🤖
+- **Western Illinois University**: [Adobe Express](https://www.wiu.edu/university_technology/adobe/index.php) 🤖
 - **Western New England University**: [Camera and equipment loans](https://library.wne.edu/circulation) 🤖
 - **Western University of Health Sciences**: [Camera and equipment loans](https://www.westernu.edu/library/services/study-aids-equipment/) 🤖
 - **Wichita State University**: [Adobe Creative Cloud](https://www.wichita.edu/academics/fairmount_las/elliott/Laptop.php) 🤖
@@ -237,14 +242,15 @@
 </details>
 
 <details>
-<summary><b>United Kingdom</b> · 15 schools</summary>
+<summary><b>United Kingdom</b> · 16 schools</summary>
 
 - **Anglia Ruskin University**: [Adobe Express](https://www.aru.ac.uk/student-life/support-and-facilities/careers-and-employability/developing-your-employability/adobe-creative-campus) 🤖
 - **De Montfort University**: [Core art and design workshop materials](https://www.dmu.ac.uk/arts-design-humanities/free-creative-essentials.aspx), [AV equipment loans and bookable studios](https://www.dmu.ac.uk/arts-design-humanities/free-creative-essentials.aspx)
 - **Falmouth University**: [Camera and equipment loans](https://www.falmouth.ac.uk/library/archives) 🤖
-- **Goldsmiths, University of London**: [Camera and equipment loans](https://www.gold.ac.uk/it/equipment-loans/) 🤖
+- **Goldsmiths, University of London**: [Camera and equipment loans](https://www.gold.ac.uk/it/equipment-loans/) 🤖, [Adobe Creative Cloud](https://www.gold.ac.uk/it/apps/) 🤖
 - **Leeds Beckett University**: [Box of Broadcasts](https://libguides.leedsbeckett.ac.uk/subject_support/public_relations_and_journalism/news_media)
 - **Leeds Trinity University**: [Adobe Creative Cloud](https://www.leedstrinity.ac.uk/student-support-and-wellbeing/helping-you-with-the-cost/) 🤖
+- **Loughborough University**: [Adobe Express](https://www.lboro.ac.uk/services/it/topics/adobe-express-software/) 🤖
 - **Teesside University**: [Adobe Creative Campus access](https://www.tees.ac.uk/sections/teessidelife/adobe_creative_campus.cfm)
 - **University of Cambridge**: [Free tickets to the Kettle's Yard house](https://www.kettlesyard.cam.ac.uk/plan-your-visit/)
 - **University of Chester**: [Kanopy films, Box of Broadcasts and Libby books](https://www.chester.ac.uk/about/news/articles/free-services-for-all-students/)

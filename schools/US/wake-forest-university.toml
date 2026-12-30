@@ -11,3 +11,23 @@ limits = "The page does not say in so many words that it is free; check the rule
 source = "https://is.wfu.edu/wakeware/getting-started-with-your-wakeware-laptop/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office apps such as Word, Excel and PowerPoint."
+who = "Students and staff."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://is.wfu.edu/software/"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Microsoft Copilot"
+category = "ai"
+summary = "Microsoft's AI chat assistant."
+who = "Students and staff."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://is.wfu.edu/software/"
+checked = 2026-12-30
+found_by = "script"

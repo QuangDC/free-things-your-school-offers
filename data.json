@@ -506,6 +506,19 @@
     "groups": [
      "health"
     ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft Office apps such as Word, Excel and PowerPoint.",
+    "who": "Students.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://students.flinders.edu.au/support/computing",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "office-notes-storage"
+    ]
    }
   ]
  },
@@ -1145,6 +1158,19 @@
     "groups": [
      "health"
     ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft Office apps such as Word, Excel and PowerPoint.",
+    "who": "Students.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://www.rmit.edu.au/students/support-services/it-support-systems/software-apps",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "office-notes-storage"
+    ]
    }
   ]
  },
@@ -1623,6 +1649,19 @@
      "engineering-architecture",
      "laptops-equipment",
      "printing"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft Office apps such as Word, Excel and PowerPoint.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.unisq.edu.au/current-students/services-and-support/ict-support/access-free-software",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "office-notes-storage"
     ]
    }
   ]
@@ -2895,6 +2934,19 @@
     "groups": [
      "health"
     ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft Office apps such as Word, Excel and PowerPoint.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.kpu.ca/design/fashion/equipment-software",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "office-notes-storage"
+    ]
    }
   ]
  },
@@ -3661,6 +3713,34 @@
     "groups": [
      "laptops-equipment"
     ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft Office apps such as Word, Excel and PowerPoint.",
+    "who": "Students.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://www.sait.ca/student-life/tech-tools-and-accounts/online-learning-tools-and-software",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "LinkedIn Learning",
+    "category": "learning",
+    "summary": "Online video courses on business, software and creative skills.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.sait.ca/student-life/tech-tools-and-accounts/online-learning-tools-and-software",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "business",
+     "help-with-classes",
+     "job-hunting"
+    ]
    }
   ]
  },
@@ -4027,6 +4107,41 @@
     "groups": [
      "writing-languages-humanities",
      "ai-tools"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/CA/university-of-regina.toml",
+  "name": "University of Regina",
+  "country": "CA",
+  "website": "https://www.uregina.ca/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft Office apps such as Word, Excel and PowerPoint.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.uregina.ca/is/index.html",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "ArcGIS",
+    "category": "software",
+    "summary": "Make maps and analyse spatial data.",
+    "who": "Students.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://www.uregina.ca/is/software-downloads.html",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data"
     ]
    }
   ]
@@ -5112,6 +5227,60 @@
     "groups": [
      "laptops-equipment"
     ]
+   },
+   {
+    "name": "Adobe Creative Cloud",
+    "category": "software",
+    "summary": "Adobe apps for design, photo and video.",
+    "who": "Students and staff.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.gold.ac.uk/it/apps/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "design-media"
+    ]
+   },
+   {
+    "name": "NVivo",
+    "category": "software",
+    "summary": "Sort and code interviews, texts and other research data.",
+    "who": "Students and staff.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.gold.ac.uk/it/apps/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "science-maths-data",
+     "writing-languages-humanities"
+    ]
+   },
+   {
+    "name": "SPSS Statistics",
+    "category": "software",
+    "summary": "Statistics software for surveys, experiments and reports.",
+    "who": "Students and staff.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.gold.ac.uk/it/apps/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "MATLAB",
+    "category": "software",
+    "summary": "MATLAB technical computing software.",
+    "who": "Students and staff.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.gold.ac.uk/it/apps/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data"
+    ]
    }
   ]
  },
@@ -5452,6 +5621,80 @@
   ]
  },
  {
+  "file": "schools/GB/london-metropolitan-university.toml",
+  "name": "London Metropolitan University",
+  "country": "GB",
+  "website": "https://www.londonmet.ac.uk/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft Office apps such as Word, Excel and PowerPoint.",
+    "who": "Students.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://student.londonmet.ac.uk/it-resources/software-for-students/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "NVivo",
+    "category": "software",
+    "summary": "Sort and code interviews, texts and other research data.",
+    "who": "Students.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://student.londonmet.ac.uk/it-resources/software-for-students/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "science-maths-data",
+     "writing-languages-humanities"
+    ]
+   },
+   {
+    "name": "SPSS Statistics",
+    "category": "software",
+    "summary": "Statistics software for surveys, experiments and reports.",
+    "who": "Students.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://student.londonmet.ac.uk/it-resources/software-for-students/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "ChemDraw",
+    "category": "software",
+    "summary": "Draw chemical structures.",
+    "who": "Students.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://student.londonmet.ac.uk/it-resources/software-for-students/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "Maple",
+    "category": "software",
+    "summary": "Maths software for algebra, calculus and modelling.",
+    "who": "Students.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://student.londonmet.ac.uk/it-resources/software-for-students/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "science-maths-data"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/GB/loughborough-university.toml",
   "name": "Loughborough University",
   "country": "GB",
@@ -5481,6 +5724,19 @@
     "found_by": "script",
     "groups": [
      "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Adobe Express",
+    "category": "software",
+    "summary": "Adobe's online tool for quick designs and video.",
+    "who": "Students and staff.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.lboro.ac.uk/services/it/topics/adobe-express-software/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "design-media"
     ]
    }
   ]
@@ -7116,6 +7372,27 @@
   ]
  },
  {
+  "file": "schools/GB/university-of-liverpool.toml",
+  "name": "University of Liverpool",
+  "country": "GB",
+  "website": "https://www.liverpool.ac.uk/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft Office apps such as Word, Excel and PowerPoint.",
+    "who": "Students and staff.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.liverpool.ac.uk/it/software/software-downloads/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/GB/university-of-manchester.toml",
   "name": "University of Manchester",
   "country": "GB",
@@ -7833,6 +8110,19 @@
     "checked": "2026-12-30",
     "groups": [
      "laptops-equipment"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft Office apps such as Word, Excel and PowerPoint.",
+    "who": "Students.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://www.strath.ac.uk/professionalservices/is/software/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "office-notes-storage"
     ]
    }
   ]
@@ -8656,6 +8946,32 @@
      "engineering-architecture",
      "science-maths-data"
     ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft Office apps such as Word, Excel and PowerPoint.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.ul.ie/itd/student-it-services/software-for-students",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "EndNote",
+    "category": "software",
+    "summary": "Collect references and build your bibliography.",
+    "who": "Students and staff.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://www.ul.ie/itd/student-it-services/software-for-students",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "writing-languages-humanities"
+    ]
    }
   ]
  },
@@ -9247,6 +9563,19 @@
     "found_by": "script",
     "groups": [
      "food"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft Office apps such as Word, Excel and PowerPoint.",
+    "who": "Students and staff.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.adelphi.edu/it-services/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "office-notes-storage"
     ]
    }
   ]
@@ -10923,6 +11252,20 @@
     "groups": [
      "food"
     ]
+   },
+   {
+    "name": "JMP",
+    "category": "software",
+    "summary": "Explore data and make statistical charts.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.augusta.edu/it/software.php",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "science-maths-data",
+     "business"
+    ]
    }
   ]
  },
@@ -11746,6 +12089,19 @@
     "groups": [
      "food"
     ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft Office apps such as Word, Excel and PowerPoint.",
+    "who": "Students and staff.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.bemidjistate.edu/offices/its/software-services/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "office-notes-storage"
+    ]
    }
   ]
  },
@@ -12567,6 +12923,82 @@
   ]
  },
  {
+  "file": "schools/US/boston-college.toml",
+  "name": "Boston College",
+  "country": "US",
+  "website": "https://www.bc.edu/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft Office apps such as Word, Excel and PowerPoint.",
+    "who": "Students and staff.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.bc.edu/content/bc-web/offices/its/support/software-hardware/software-downloads.html",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "ArcGIS",
+    "category": "software",
+    "summary": "Make maps and analyse spatial data.",
+    "who": "Students and staff.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://www.bc.edu/content/bc-web/offices/its/services/research-services/software.html",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "Mathematica",
+    "category": "software",
+    "summary": "Maths and computation notebooks.",
+    "who": "Students and staff.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://www.bc.edu/content/bc-web/offices/its/services/research-services/software.html",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "MATLAB",
+    "category": "software",
+    "summary": "MATLAB technical computing software.",
+    "who": "Students and staff.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://www.bc.edu/content/bc-web/offices/its/services/research-services/software.html",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "Qualtrics",
+    "category": "software",
+    "summary": "Build online surveys and analyse the answers.",
+    "who": "Students and staff.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://www.bc.edu/content/bc-web/offices/its/services/research-services/software.html",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "science-maths-data",
+     "business"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/US/boston-university.toml",
   "name": "Boston University",
   "country": "US",
@@ -12672,6 +13104,47 @@
     "found_by": "script",
     "groups": [
      "laptops-equipment"
+    ]
+   },
+   {
+    "name": "Qualtrics",
+    "category": "software",
+    "summary": "Build online surveys and analyse the answers.",
+    "who": "Students and staff.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://www.bradley.edu/about/admin-offices/information-technology/it-service-desk/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "science-maths-data",
+     "business"
+    ]
+   },
+   {
+    "name": "MATLAB",
+    "category": "software",
+    "summary": "MATLAB technical computing software.",
+    "who": "Students and staff.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://www.bradley.edu/about/admin-offices/information-technology/it-service-desk/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft Office apps such as Word, Excel and PowerPoint.",
+    "who": "Students and staff.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.bradley.edu/about/admin-offices/information-technology/it-service-desk/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "office-notes-storage"
     ]
    }
   ]
@@ -13077,6 +13550,29 @@
     "found_by": "script",
     "groups": [
      "legal-tax-money"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/US/bucknell-university.toml",
+  "name": "Bucknell University",
+  "country": "US",
+  "website": "https://www.bucknell.edu/",
+  "offers": [
+   {
+    "name": "LinkedIn Learning",
+    "category": "learning",
+    "summary": "Online video courses on business, software and creative skills.",
+    "who": "Students and staff.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://bucknell.teamdynamix.com/TDClient/40/IT/KB/Category/10/Software-Services",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "business",
+     "help-with-classes",
+     "job-hunting"
     ]
    }
   ]
@@ -14019,6 +14515,19 @@
      "engineering-architecture",
      "science-maths-data"
     ]
+   },
+   {
+    "name": "ChatGPT",
+    "category": "ai",
+    "summary": "AI chat assistant through the school.",
+    "who": "Students and staff.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.csus.edu/information-resources-technology/ai/ai-enabled-software-and-tools.html",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "ai-tools"
+    ]
    }
   ]
  },
@@ -14078,6 +14587,19 @@
     "found_by": "script",
     "groups": [
      "health"
+    ]
+   },
+   {
+    "name": "Mathematica",
+    "category": "software",
+    "summary": "Maths and computation notebooks.",
+    "who": "Students.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://www.csusb.edu/its/software/student-software",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "science-maths-data"
     ]
    }
   ]
@@ -14199,6 +14721,19 @@
     "found_by": "script",
     "groups": [
      "laptops-equipment"
+    ]
+   },
+   {
+    "name": "Adobe Creative Cloud",
+    "category": "software",
+    "summary": "Adobe apps for design, photo and video.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.csustan.edu/oit/contact-support/licensed-software-tools",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "design-media"
     ]
    }
   ]
@@ -15030,6 +15565,35 @@
     "groups": [
      "getting-around"
     ]
+   },
+   {
+    "name": "Grammarly",
+    "category": "software",
+    "summary": "Paid version of the writing assistant.",
+    "who": "Students and staff.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://www.carthage.edu/academics/library/computer-technology-services/student-software/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "writing-languages-humanities",
+     "ai-tools"
+    ]
+   },
+   {
+    "name": "LinkedIn Learning",
+    "category": "learning",
+    "summary": "Online video courses on business, software and creative skills.",
+    "who": "Students and staff.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://www.carthage.edu/academics/library/computer-technology-services/student-software/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "business",
+     "help-with-classes",
+     "job-hunting"
+    ]
    }
   ]
  },
@@ -15812,6 +16376,19 @@
     "found_by": "script",
     "groups": [
      "health"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft Office apps such as Word, Excel and PowerPoint.",
+    "who": "Students.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://www.century.edu/support-services/campus-technology-resources/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "office-notes-storage"
     ]
    }
   ]
@@ -17000,6 +17577,98 @@
     "found_by": "script",
     "groups": [
      "getting-around"
+    ]
+   },
+   {
+    "name": "Adobe Creative Cloud",
+    "category": "software",
+    "summary": "Adobe apps for design, photo and video.",
+    "who": "Students and staff.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://www.colgate.edu/about/campus-services-and-resources/software",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "design-media"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft Office apps such as Word, Excel and PowerPoint.",
+    "who": "Students and staff.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://www.colgate.edu/about/campus-services-and-resources/software",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "MATLAB",
+    "category": "software",
+    "summary": "MATLAB technical computing software.",
+    "who": "Students and staff.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://www.colgate.edu/about/campus-services-and-resources/software",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "Mathematica",
+    "category": "software",
+    "summary": "Maths and computation notebooks.",
+    "who": "Students and staff.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://www.colgate.edu/about/campus-services-and-resources/software",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "SPSS Statistics",
+    "category": "software",
+    "summary": "Statistics software for surveys, experiments and reports.",
+    "who": "Students and staff.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://www.colgate.edu/about/campus-services-and-resources/software",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "Stata",
+    "category": "software",
+    "summary": "Full statistics package for data analysis and charts.",
+    "who": "Students and staff.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://www.colgate.edu/about/campus-services-and-resources/software",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "EndNote",
+    "category": "software",
+    "summary": "Collect references and build your bibliography.",
+    "who": "Students and staff.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://www.colgate.edu/about/campus-services-and-resources/software",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "writing-languages-humanities"
     ]
    }
   ]
@@ -18505,6 +19174,27 @@
   ]
  },
  {
+  "file": "schools/US/cornell-university.toml",
+  "name": "Cornell University",
+  "country": "US",
+  "website": "https://www.cornell.edu/",
+  "offers": [
+   {
+    "name": "GraphPad Prism",
+    "category": "software",
+    "summary": "Statistics and graphs for life sciences.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://library.weill.cornell.edu/research-support/library-scientific-software-hub",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "science-maths-data"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/US/craven-community-college.toml",
   "name": "Craven Community College",
   "country": "US",
@@ -18752,6 +19442,19 @@
     "found_by": "script",
     "groups": [
      "food"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft Office apps such as Word, Excel and PowerPoint.",
+    "who": "Students and staff.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://it.citytech.cuny.edu/servicecatalog/Categories/GetService/17",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "office-notes-storage"
     ]
    }
   ]
@@ -19008,6 +19711,27 @@
     "found_by": "script",
     "groups": [
      "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/US/cuny-school-of-law.toml",
+  "name": "CUNY School of Law",
+  "country": "US",
+  "website": "https://www.law.cuny.edu/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft Office apps such as Word, Excel and PowerPoint.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.law.cuny.edu/it/tools-services-support/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "office-notes-storage"
     ]
    }
   ]
@@ -20064,6 +20788,42 @@
   ]
  },
  {
+  "file": "schools/US/depaul-university.toml",
+  "name": "DePaul University",
+  "country": "US",
+  "website": "https://www.depaul.edu/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft Office apps such as Word, Excel and PowerPoint.",
+    "who": "Students.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://offices.depaul.edu/information-services/getting-started/Pages/free-software-current-students.aspx",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "LinkedIn Learning",
+    "category": "learning",
+    "summary": "Online video courses on business, software and creative skills.",
+    "who": "Students and staff.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://offices.depaul.edu/information-services/getting-started/Pages/free-software-current-students.aspx",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "business",
+     "help-with-classes",
+     "job-hunting"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/US/depauw-university.toml",
   "name": "DePauw University",
   "country": "US",
@@ -20256,6 +21016,19 @@
     "found_by": "script",
     "groups": [
      "health"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft Office apps such as Word, Excel and PowerPoint.",
+    "who": "Students and staff.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://www.dominican.edu/campus-life/student-services-and-resources/technology-dominican/hardware-and-software",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "office-notes-storage"
     ]
    }
   ]
@@ -20792,6 +21565,19 @@
     "found_by": "script",
     "groups": [
      "help-with-classes"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft Office apps such as Word, Excel and PowerPoint.",
+    "who": "Students.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://eac.edu/information-technology-services/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "office-notes-storage"
     ]
    }
   ]
@@ -21455,6 +22241,19 @@
     "groups": [
      "food"
     ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft Office apps such as Word, Excel and PowerPoint.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.elcamino.edu/departments/its/student-resources.php",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "office-notes-storage"
+    ]
    }
   ]
  },
@@ -21667,6 +22466,27 @@
     "found_by": "script",
     "groups": [
      "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/US/emory-university.toml",
+  "name": "Emory University",
+  "country": "US",
+  "website": "https://www.emory.edu/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft Office apps such as Word, Excel and PowerPoint.",
+    "who": "Students.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://ats.emory.edu/sdl/software/index.html",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "office-notes-storage"
     ]
    }
   ]
@@ -22240,6 +23060,33 @@
     "groups": [
      "laptops-equipment"
     ]
+   },
+   {
+    "name": "Grammarly",
+    "category": "software",
+    "summary": "Paid version of the writing assistant.",
+    "who": "Students and staff.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://helpdesk.fau.edu/TDClient/2061/Portal/KB/Article/128343/Campus-Licensed-Software",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "writing-languages-humanities",
+     "ai-tools"
+    ]
+   },
+   {
+    "name": "Minitab",
+    "category": "software",
+    "summary": "Statistics software often used in quality and business courses.",
+    "who": "Students and staff.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://helpdesk.fau.edu/TDClient/2061/Portal/KB/Article/128343/Campus-Licensed-Software",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "science-maths-data"
+    ]
    }
   ]
  },
@@ -22753,6 +23600,32 @@
     "found_by": "script",
     "groups": [
      "health"
+    ]
+   },
+   {
+    "name": "SPSS Statistics",
+    "category": "software",
+    "summary": "Statistics software for surveys, experiments and reports.",
+    "who": "Students and staff.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.fhsu.edu/tigertech/software/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "Autodesk software",
+    "category": "software",
+    "summary": "Design and drafting tools such as AutoCAD.",
+    "who": "Students and staff.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.fhsu.edu/tigertech/software/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "engineering-architecture"
     ]
    }
   ]
@@ -23799,6 +24672,34 @@
     "found_by": "script",
     "groups": [
      "laptops-equipment"
+    ]
+   },
+   {
+    "name": "LinkedIn Learning",
+    "category": "learning",
+    "summary": "Online video courses on business, software and creative skills.",
+    "who": "Students and staff.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://www.gcsu.edu/technology/student-technology-resources",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "business",
+     "help-with-classes",
+     "job-hunting"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft Office apps such as Word, Excel and PowerPoint.",
+    "who": "Students.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://www.gcsu.edu/technology/student-technology-resources",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "office-notes-storage"
     ]
    }
   ]
@@ -26429,6 +27330,19 @@
      "design-media",
      "laptops-equipment"
     ]
+   },
+   {
+    "name": "Autodesk software",
+    "category": "software",
+    "summary": "Design and drafting tools such as AutoCAD.",
+    "who": "Students and staff.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://hsu-forms.humboldt.edu/software/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "engineering-architecture"
+    ]
    }
   ]
  },
@@ -27811,6 +28725,19 @@
     "groups": [
      "design-media",
      "laptops-equipment"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft Office apps such as Word, Excel and PowerPoint.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://help.jmu.edu/TDClient/277/Portal/Requests/ServiceOffering/20/General-Software-Assistance",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "office-notes-storage"
     ]
    }
   ]
@@ -31691,6 +32618,19 @@
     "groups": [
      "help-with-classes"
     ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft Office apps such as Word, Excel and PowerPoint.",
+    "who": "Students and staff.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://libguides.madisoncollege.edu/technology/software",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "office-notes-storage"
+    ]
    }
   ]
  },
@@ -33373,6 +34313,45 @@
     "found_by": "script",
     "groups": [
      "legal-tax-money"
+    ]
+   },
+   {
+    "name": "Stata",
+    "category": "software",
+    "summary": "Full statistics package for data analysis and charts.",
+    "who": "Students and staff.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://www.middlebury.edu/information-technology-services/services/software/software-personally-owned-computers",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "Mathematica",
+    "category": "software",
+    "summary": "Maths and computation notebooks.",
+    "who": "Students and staff.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://www.middlebury.edu/information-technology-services/services/software/software-personally-owned-computers",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft Office apps such as Word, Excel and PowerPoint.",
+    "who": "Students and staff.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://www.middlebury.edu/information-technology-services/services/software/software-personally-owned-computers",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "office-notes-storage"
     ]
    }
   ]
@@ -36592,6 +37571,19 @@
     "groups": [
      "help-with-classes"
     ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft Office apps such as Word, Excel and PowerPoint.",
+    "who": "Students and staff.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://support.ncat.edu/TDClient/277/Portal/KB/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "office-notes-storage"
+    ]
    }
   ]
  },
@@ -36829,6 +37821,20 @@
     "found_by": "script",
     "groups": [
      "health"
+    ]
+   },
+   {
+    "name": "Read&Write",
+    "category": "software",
+    "summary": "Reading and writing help, such as text read aloud.",
+    "who": "Students and staff.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://ndscs.edu/wildcat-life/campus-buildings-services/it-service-desk-email/software-downloads/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "writing-languages-humanities",
+     "office-notes-storage"
     ]
    }
   ]
@@ -37728,6 +38734,20 @@
     "groups": [
      "health"
     ]
+   },
+   {
+    "name": "Grammarly",
+    "category": "software",
+    "summary": "Paid version of the writing assistant.",
+    "who": "Students and staff.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://servicedesk.nku.edu/TDClient/2436/Portal/KB/Category/20649/Software",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "writing-languages-humanities",
+     "ai-tools"
+    ]
    }
   ]
  },
@@ -37795,6 +38815,20 @@
     "found_by": "script",
     "groups": [
      "office-notes-storage"
+    ]
+   },
+   {
+    "name": "MATLAB",
+    "category": "software",
+    "summary": "MATLAB technical computing software.",
+    "who": "Students and staff.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://it.nmu.edu/downloads",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data"
     ]
    }
   ]
@@ -38727,6 +39761,27 @@
     "found_by": "script",
     "groups": [
      "legal-tax-money"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/US/oberlin-college.toml",
+  "name": "Oberlin College",
+  "country": "US",
+  "website": "https://www.oberlin.edu/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft Office apps such as Word, Excel and PowerPoint.",
+    "who": "Students and staff.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://www.oberlin.edu/cit/software-downloads",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "office-notes-storage"
     ]
    }
   ]
@@ -40250,6 +41305,19 @@
     "groups": [
      "legal-tax-money"
     ]
+   },
+   {
+    "name": "Adobe Creative Cloud",
+    "category": "software",
+    "summary": "Adobe apps for design, photo and video.",
+    "who": "Students.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://www.it.psu.edu/students/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "design-media"
+    ]
    }
   ]
  },
@@ -40346,6 +41414,19 @@
     "found_by": "script",
     "groups": [
      "health"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft Office apps such as Word, Excel and PowerPoint.",
+    "who": "Students and staff.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://www.pcom.edu/about/departments/its/services/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "office-notes-storage"
     ]
    }
   ]
@@ -40971,6 +42052,27 @@
     "found_by": "script",
     "groups": [
      "help-with-classes"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/US/pratt-institute.toml",
+  "name": "Pratt Institute",
+  "country": "US",
+  "website": "https://www.pratt.edu/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft Office apps such as Word, Excel and PowerPoint.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.pratt.edu/administrative-departments/technology/technology-resources/laptop-software-guidelines/architecture-b-arch/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "office-notes-storage"
     ]
    }
   ]
@@ -42811,6 +43913,73 @@
     "groups": [
      "laptops-equipment"
     ]
+   },
+   {
+    "name": "Autodesk software",
+    "category": "software",
+    "summary": "Design and drafting tools such as AutoCAD.",
+    "who": "Students.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://www.rit.edu/its/software-personal-computers",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "engineering-architecture"
+    ]
+   },
+   {
+    "name": "JMP",
+    "category": "software",
+    "summary": "Explore data and make statistical charts.",
+    "who": "Students and staff.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://www.rit.edu/its/software-personal-computers",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "science-maths-data",
+     "business"
+    ]
+   },
+   {
+    "name": "MATLAB",
+    "category": "software",
+    "summary": "MATLAB technical computing software.",
+    "who": "Students and staff.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://www.rit.edu/its/software-personal-computers",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft Office apps such as Word, Excel and PowerPoint.",
+    "who": "Students and staff.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://www.rit.edu/its/software-personal-computers",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Minitab",
+    "category": "software",
+    "summary": "Statistics software often used in quality and business courses.",
+    "who": "Students and staff.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://www.rit.edu/its/software-personal-computers",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "science-maths-data"
+    ]
    }
   ]
  },
@@ -43820,6 +44989,19 @@
     "groups": [
      "health"
     ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft Office apps such as Word, Excel and PowerPoint.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.saintleo.edu/student-experience/support/department-of-information-technology",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "office-notes-storage"
+    ]
    }
   ]
  },
@@ -44524,6 +45706,19 @@
     "found_by": "script",
     "groups": [
      "health"
+    ]
+   },
+   {
+    "name": "Autodesk software",
+    "category": "software",
+    "summary": "Design and drafting tools such as AutoCAD.",
+    "who": "Students.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://mysjc.sanjuancollege.edu/software-at-sjc/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "engineering-architecture"
     ]
    }
   ]
@@ -45474,6 +46669,73 @@
     "groups": [
      "help-with-classes"
     ]
+   },
+   {
+    "name": "MATLAB",
+    "category": "software",
+    "summary": "MATLAB technical computing software.",
+    "who": "Students and staff.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://www.ship.edu/about/offices/technology/software2/students/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft Office apps such as Word, Excel and PowerPoint.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.ship.edu/about/offices/technology/software2/students/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "NVivo",
+    "category": "software",
+    "summary": "Sort and code interviews, texts and other research data.",
+    "who": "Students and staff.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://www.ship.edu/about/offices/technology/software2/students/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "science-maths-data",
+     "writing-languages-humanities"
+    ]
+   },
+   {
+    "name": "SPSS Statistics",
+    "category": "software",
+    "summary": "Statistics software for surveys, experiments and reports.",
+    "who": "Students and staff.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://www.ship.edu/about/offices/technology/software2/students/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "Minitab",
+    "category": "software",
+    "summary": "Statistics software often used in quality and business courses.",
+    "who": "Students.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://www.ship.edu/about/offices/technology/student/software_access/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "science-maths-data"
+    ]
    }
   ]
  },
@@ -46084,6 +47346,33 @@
     "groups": [
      "help-with-classes"
     ]
+   },
+   {
+    "name": "MATLAB",
+    "category": "software",
+    "summary": "MATLAB technical computing software.",
+    "who": "Students and staff.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://www.sdstate.edu/information-technology/technology-support-desk/student-software",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "EndNote",
+    "category": "software",
+    "summary": "Collect references and build your bibliography.",
+    "who": "Students and staff.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://www.sdstate.edu/information-technology/technology-support-desk/student-software",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "writing-languages-humanities"
+    ]
    }
   ]
  },
@@ -46321,6 +47610,33 @@
     "found_by": "script",
     "groups": [
      "food"
+    ]
+   },
+   {
+    "name": "ArcGIS",
+    "category": "software",
+    "summary": "Make maps and analyse spatial data.",
+    "who": "Students and staff.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://it.semo.edu/TDClient/93/IT/KB/Category/255/Software-Installation-Troubleshooting",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "SPSS Statistics",
+    "category": "software",
+    "summary": "Statistics software for surveys, experiments and reports.",
+    "who": "Students and staff.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://it.semo.edu/TDClient/93/IT/KB/Category/255/Software-Installation-Troubleshooting",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "science-maths-data"
     ]
    }
   ]
@@ -48010,6 +49326,35 @@
     "found_by": "script",
     "groups": [
      "help-with-classes"
+    ]
+   },
+   {
+    "name": "LinkedIn Learning",
+    "category": "learning",
+    "summary": "Online video courses on business, software and creative skills.",
+    "who": "Students and staff.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://support.farmingdale.edu/TDClient/277/Portal/Requests/ServiceCatalog/Category/2230/Software-for-Home-Use",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "business",
+     "help-with-classes",
+     "job-hunting"
+    ]
+   },
+   {
+    "name": "Qualtrics",
+    "category": "software",
+    "summary": "Build online surveys and analyse the answers.",
+    "who": "Students and staff.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://support.farmingdale.edu/TDClient/277/Portal/Requests/ServiceCatalog/Category/2230/Software-for-Home-Use",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "science-maths-data",
+     "business"
     ]
    }
   ]
@@ -49911,6 +51256,20 @@
      "laptops-equipment",
      "printing"
     ]
+   },
+   {
+    "name": "Microsoft Copilot",
+    "category": "ai",
+    "summary": "Microsoft's AI chat assistant.",
+    "who": "Students and staff.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://servicecenter.twu.edu/TDClient/1956/Portal/KB/Category/3735/Productivity-Software",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "office-notes-storage",
+     "ai-tools"
+    ]
    }
   ]
  },
@@ -50199,6 +51558,45 @@
     "groups": [
      "help-with-classes"
     ]
+   },
+   {
+    "name": "EndNote",
+    "category": "software",
+    "summary": "Collect references and build your bibliography.",
+    "who": "Students and staff.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://lib.arizona.edu/study/tech/software",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "writing-languages-humanities"
+    ]
+   },
+   {
+    "name": "ChemDraw",
+    "category": "software",
+    "summary": "Draw chemical structures.",
+    "who": "Students and staff.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://lib.arizona.edu/study/tech/software",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "SOLIDWORKS",
+    "category": "software",
+    "summary": "Design parts and products in 3D.",
+    "who": "Students and staff.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://lib.arizona.edu/study/tech/software",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "engineering-architecture"
+    ]
    }
   ]
  },
@@ -50406,6 +51804,33 @@
     "found_by": "script",
     "groups": [
      "laptops-equipment"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft Office apps such as Word, Excel and PowerPoint.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://it.unm.edu/get-software/download.html",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "MATLAB",
+    "category": "software",
+    "summary": "MATLAB technical computing software.",
+    "who": "Students and staff.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://it.unm.edu/get-software/download.html",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data"
     ]
    }
   ]
@@ -50666,6 +52091,19 @@
     "groups": [
      "design-media",
      "laptops-equipment"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft Office apps such as Word, Excel and PowerPoint.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://oit.utdallas.edu/technologyinitiative/software/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "office-notes-storage"
     ]
    }
   ]
@@ -53249,6 +54687,60 @@
     "groups": [
      "health"
     ]
+   },
+   {
+    "name": "Microsoft Copilot",
+    "category": "ai",
+    "summary": "Microsoft's AI chat assistant.",
+    "who": "Students and staff.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.uh.edu/infotech/services/softwaresc/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "office-notes-storage",
+     "ai-tools"
+    ]
+   },
+   {
+    "name": "MATLAB",
+    "category": "software",
+    "summary": "MATLAB technical computing software.",
+    "who": "Students and staff.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.uh.edu/infotech/services/softwaresc/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "Mathematica",
+    "category": "software",
+    "summary": "Maths and computation notebooks.",
+    "who": "Students and staff.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.uh.edu/infotech/services/softwaresc/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft Office apps such as Word, Excel and PowerPoint.",
+    "who": "Students and staff.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.uh.edu/infotech/services/softwaresc/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "office-notes-storage"
+    ]
    }
   ]
  },
@@ -53757,6 +55249,27 @@
     "found_by": "script",
     "groups": [
      "laptops-equipment"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/US/university-of-massachusetts-at-dartmouth.toml",
+  "name": "University of Massachusetts at Dartmouth",
+  "country": "US",
+  "website": "https://www.umassd.edu/",
+  "offers": [
+   {
+    "name": "Adobe Creative Cloud",
+    "category": "software",
+    "summary": "Adobe apps for design, photo and video.",
+    "who": "Students and staff.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://www.umassd.edu/cits/software/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "design-media"
     ]
    }
   ]
@@ -54788,6 +56301,19 @@
     "groups": [
      "design-media"
     ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft Office apps such as Word, Excel and PowerPoint.",
+    "who": "Students.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://www.unf.edu/its/help_desk/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "office-notes-storage"
+    ]
    }
   ]
  },
@@ -54843,6 +56369,19 @@
     "groups": [
      "science-maths-data",
      "laptops-equipment"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft Office apps such as Word, Excel and PowerPoint.",
+    "who": "Students and staff.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://it.unt.edu/helpdesk/software-downloads.html",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "office-notes-storage"
     ]
    }
   ]
@@ -55110,6 +56649,19 @@
     "groups": [
      "health"
     ]
+   },
+   {
+    "name": "Adobe Creative Cloud",
+    "category": "software",
+    "summary": "Adobe apps for design, photo and video.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.digital.pitt.edu/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "design-media"
+    ]
    }
   ]
  },
@@ -55233,6 +56785,20 @@
     "found_by": "script",
     "groups": [
      "getting-around"
+    ]
+   },
+   {
+    "name": "ArcGIS",
+    "category": "software",
+    "summary": "Make maps and analyse spatial data.",
+    "who": "Students and staff.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://tech.rochester.edu/software/arcgis/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data"
     ]
    }
   ]
@@ -56488,6 +58054,46 @@
     "groups": [
      "help-with-classes"
     ]
+   },
+   {
+    "name": "Autodesk software",
+    "category": "software",
+    "summary": "Design and drafting tools such as AutoCAD.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://uwm.edu/information-technology/software/student/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "engineering-architecture"
+    ]
+   },
+   {
+    "name": "JMP",
+    "category": "software",
+    "summary": "Explore data and make statistical charts.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://uwm.edu/information-technology/software/student/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "science-maths-data",
+     "business"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft Office apps such as Word, Excel and PowerPoint.",
+    "who": "Students.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://uwm.edu/information-technology/software/student/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "office-notes-storage"
+    ]
    }
   ]
  },
@@ -56965,6 +58571,32 @@
     "found_by": "script",
     "groups": [
      "food"
+    ]
+   },
+   {
+    "name": "Mathematica",
+    "category": "software",
+    "summary": "Maths and computation notebooks.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.uwyo.edu/software/students/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "ChemDraw",
+    "category": "software",
+    "summary": "Draw chemical structures.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.uwyo.edu/software/students/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "science-maths-data"
     ]
    }
   ]
@@ -57885,6 +59517,33 @@
     "found_by": "script",
     "groups": [
      "laptops-equipment"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft Office apps such as Word, Excel and PowerPoint.",
+    "who": "Students and staff.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://is.wfu.edu/software/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Microsoft Copilot",
+    "category": "ai",
+    "summary": "Microsoft's AI chat assistant.",
+    "who": "Students and staff.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://is.wfu.edu/software/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "office-notes-storage",
+     "ai-tools"
     ]
    }
   ]
@@ -59003,6 +60662,19 @@
     "groups": [
      "health"
     ]
+   },
+   {
+    "name": "Adobe Express",
+    "category": "software",
+    "summary": "Adobe's online tool for quick designs and video.",
+    "who": "Students.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://www.wiu.edu/university_technology/adobe/index.php",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "design-media"
+    ]
    }
   ]
  },
@@ -60091,6 +61763,19 @@
     "found_by": "script",
     "groups": [
      "laptops-equipment"
+    ]
+   },
+   {
+    "name": "Mathematica",
+    "category": "software",
+    "summary": "Maths and computation notebooks.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.winthrop.edu/technology/student-laptops.aspx",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "science-maths-data"
     ]
    }
   ]

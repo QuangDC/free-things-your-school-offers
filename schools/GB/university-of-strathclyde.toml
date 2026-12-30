@@ -11,3 +11,13 @@ how = "Apply online with your student funding award notice."
 limits = "Applications run 17 August 2026 to 25 June 2027; the laptop is a loan and criteria apply."
 source = "https://www.strath.ac.uk/studywithus/scholarships/digitalinclusionequipmentloanscheme/"
 checked = 2026-12-30
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office apps such as Word, Excel and PowerPoint."
+who = "Students."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://www.strath.ac.uk/professionalservices/is/software/"
+checked = 2026-12-30
+found_by = "script"

@@ -31,3 +31,13 @@ limits = "See the page for the exact rules."
 source = "https://www.wiu.edu/student_success/mentalhealth.php"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Adobe Express"
+category = "software"
+summary = "Adobe's online tool for quick designs and video."
+who = "Students."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://www.wiu.edu/university_technology/adobe/index.php"
+checked = 2026-12-30
+found_by = "script"

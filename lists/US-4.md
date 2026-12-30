@@ -1,11 +1,198 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # United States
 
-**3131 offers · 1331 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**3228 offers · 1340 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 [Back to all schools in United States](US.md)
 
 Press a school to open it, then a field.
+
+<details>
+<summary><b>Drexel University</b> · 6 offers</summary>
+
+[School website](https://drexel.edu) · [Edit this school](../schools/US/drexel-university.toml)
+
+**For your field**
+
+<details>
+<summary>Design, art, film and media · 2</summary>
+
+| What | What you get | Who | How to get it | Also for | Checked |
+|---|---|---|---|---|---|
+| [Camera and equipment loans](https://drexel.edu/law/academics/library/) | Borrow equipment such as cameras, projectors or calculators.<br>*The page does not say in so many words that it is free; check the rules there.* | Students. | See the link | Laptops and equipment to borrow | 2026-12-30 🤖 |
+| [Philadelphia Art Museum student membership](https://drexel.edu/news/archive/2025/November/how-to-use-dragoncard) | A free one-year student membership at the city's main art museum.<br>*Lasts one year; terms as reported in November 2025.* | Drexel students. | Show your student ID and Drexel email at the museum admissions desk. | Writing, languages, journalism and humanities, Museums, films, sport and fun | 2026-12-30 |
+
+</details>
+
+<details>
+<summary>Business, economics and marketing · 1</summary>
+
+| What | What you get | Who | How to get it | Also for | Checked |
+|---|---|---|---|---|---|
+| [Newspapers and journals online](https://drexel.edu/news/archive/2025/November/how-to-use-dragoncard) | Library access to titles such as the Philadelphia Inquirer and Financial Times.<br>*Only the titles the library subscribes to.* | Members of the Drexel community. | Use the library's online access; no physical card needed. | Writing, languages, journalism and humanities | 2026-12-30 |
+
+</details>
+
+<details>
+<summary>Writing, languages, journalism and humanities · 1</summary>
+
+| What | What you get | Who | How to get it | Also for | Checked |
+|---|---|---|---|---|---|
+| [Free Penn Museum entry on weekday afternoons](https://drexel.edu/news/archive/2025/November/how-to-use-dragoncard) | Free entry to the nearby museum of human history.<br>*Only 3 to 5 p.m., Tuesday to Friday; as reported in November 2025.* | DragonCard holders. | Show your DragonCard at the entrance. | Museums, films, sport and fun | 2026-12-30 |
+
+</details>
+
+**For every student**
+
+<details>
+<summary>Laptops and equipment to borrow · 1</summary>
+
+| What | What you get | Who | How to get it | Also for | Checked |
+|---|---|---|---|---|---|
+| [Laptop and power charger kiosk](https://library.drexel.edu/services/printing-scanning-computing) | Borrow a laptop or power charger from a self-service kiosk in the library.<br>*Short-term use inside the library only.* | Drexel students. | Use the kiosk in the Dragons' Learning Den or ask at the Hagerty Library service desk. |  | 2026-12-30 |
+
+</details>
+
+<details>
+<summary>Health, counselling and gym · 1</summary>
+
+| What | What you get | Who | How to get it | Also for | Checked |
+|---|---|---|---|---|---|
+| [Counselling](https://drexel.edu/counselingandhealth/counseling-center) | Talk with a counsellor through the school.<br>*See the page for the exact rules.* | Students. | See the link |  | 2026-12-30 🤖 |
+
+</details>
+
+</details>
+
+<details>
+<summary><b>Duke University</b> · 4 offers</summary>
+
+[School website](https://duke.edu) · [Edit this school](../schools/US/duke-university.toml)
+
+**For your field**
+
+<details>
+<summary>Design, art, film and media · 1</summary>
+
+| What | What you get | Who | How to get it | Also for | Checked |
+|---|---|---|---|---|---|
+| [Adobe Acrobat Express](https://oit.duke.edu/news/adobe-acrobat-express-now-available-duke-students/) | Adobe's web workspace with an AI assistant, premium Adobe Express, Photoshop Express and Firefly.<br>*Full Creative Cloud is no longer automatic and needs a separate request.* | All Duke students. | Request it in Duke's Software Manager with your NetID. | Papers, notes and storage | 2026-12-30 |
+
+</details>
+
+<details>
+<summary>Engineering and architecture · 1</summary>
+
+| What | What you get | Who | How to get it | Also for | Checked |
+|---|---|---|---|---|---|
+| [Innovation Co-Lab 3D printing](https://oit.duke.edu/service/3d-printing/) | Use the Co-Lab studios' 3D printers for class or personal projects.<br>*The Lilly studio is under construction until fall 2027; studios are closed until January 6.* | All members of the Duke community. | Use a Co-Lab Studio, such as the Technology Engagement Center or Rubenstein Arts Center. | Laptops and equipment to borrow, Printing | 2026-12-30 |
+
+</details>
+
+<details>
+<summary>Business, economics and marketing · 1</summary>
+
+| What | What you get | Who | How to get it | Also for | Checked |
+|---|---|---|---|---|---|
+| [Coursera for Duke](https://oit.duke.edu/service/coursera/) | Take Duke's online Coursera courses and earn verified certificates.<br>*Covers Duke's own Coursera courses, not the full catalog.* | Duke students, staff and faculty. | Enroll through the Coursera for Duke link on the OIT page. | Help with classes | 2026-12-30 |
+
+</details>
+
+**For every student**
+
+<details>
+<summary>Getting around · 1</summary>
+
+| What | What you get | Who | How to get it | Also for | Checked |
+|---|---|---|---|---|---|
+| [Bus, shuttle or transit rides](https://parking.duke.edu/buses-vans/) | Rides on a campus shuttle or local public transport.<br>*See the page for the exact rules.* | Students and staff. | See the link |  | 2026-12-30 🤖 |
+
+</details>
+
+</details>
+
+<details>
+<summary><b>Duquesne University</b> · 1 offer</summary>
+
+[School website](https://www.duq.edu/) · [Edit this school](../schools/US/duquesne-university.toml)
+
+**For every student**
+
+*Health, counselling and gym*
+
+| What | What you get | Who | How to get it | Also for | Checked |
+|---|---|---|---|---|---|
+| [Counselling](https://www.duq.edu/life-at-duquesne/health-recreation-wellness/counseling-services/index.php) | Talk with a counsellor through the school.<br>*See the page for the exact rules.* | Students. | See the link |  | 2026-12-30 🤖 |
+
+</details>
+
+<details>
+<summary><b>Durham Technical Community College</b> · 4 offers</summary>
+
+[School website](https://www.durhamtech.edu/) · [Edit this school](../schools/US/durham-technical-community-college.toml)
+
+**For your field**
+
+<details>
+<summary>Design, art, film and media · 1</summary>
+
+| What | What you get | Who | How to get it | Also for | Checked |
+|---|---|---|---|---|---|
+| [Camera and equipment loans](https://www.durhamtech.edu/library) | Borrow equipment such as cameras, projectors or calculators.<br>*The page does not say in so many words that it is free; check the rules there.* | Students. | See the link | Laptops and equipment to borrow | 2026-12-30 🤖 |
+
+</details>
+
+**For every student**
+
+<details>
+<summary>Papers, notes and storage · 1</summary>
+
+| What | What you get | Who | How to get it | Also for | Checked |
+|---|---|---|---|---|---|
+| [Microsoft 365](https://www.durhamtech.edu/student-services/office-365) | Microsoft Office apps such as Word, Excel and PowerPoint.<br>*See the page for the exact rules.* | Students. | See the link |  | 2026-12-30 🤖 |
+
+</details>
+
+<details>
+<summary>Laptops and equipment to borrow · 1</summary>
+
+| What | What you get | Who | How to get it | Also for | Checked |
+|---|---|---|---|---|---|
+| [Laptops for students](https://www.durhamtech.edu/library) | Laptops provided by the school.<br>*See the page for the exact rules.* | Students. | See the link |  | 2026-12-30 🤖 |
+
+</details>
+
+<details>
+<summary>Food · 1</summary>
+
+| What | What you get | Who | How to get it | Also for | Checked |
+|---|---|---|---|---|---|
+| [Food pantry](https://www.durhamtech.edu/volunteerism/campus-harvest-food-pantry) | Groceries from the school's food pantry.<br>*See the page for the exact rules.* | Students and staff. | See the link |  | 2026-12-30 🤖 |
+
+</details>
+
+</details>
+
+<details>
+<summary><b>Dutchess Community College</b> · 2 offers</summary>
+
+[School website](https://www.sunydutchess.edu/) · [Edit this school](../schools/US/dutchess-community-college.toml)
+
+**For every student**
+
+*Help with classes*
+
+| What | What you get | Who | How to get it | Also for | Checked |
+|---|---|---|---|---|---|
+| [Tutoring](https://www.sunydutchess.edu/around-campus/student-services/index.html) | Tutoring outside class to help with your courses.<br>*See the page for the exact rules.* | Students. | See the link |  | 2026-12-30 🤖 |
+
+*Health, counselling and gym*
+
+| What | What you get | Who | How to get it | Also for | Checked |
+|---|---|---|---|---|---|
+| [Counselling](https://www.sunydutchess.edu/around-campus/student-services/health-wellbeing/counseling/index.html) | Talk with a counsellor through the school.<br>*See the page for the exact rules.* | Students. | See the link |  | 2026-12-30 🤖 |
+
+</details>
 
 <details>
 <summary><b>Earlham College</b> · 3 offers</summary>
@@ -121,11 +308,17 @@ Press a school to open it, then a field.
 </details>
 
 <details>
-<summary><b>Eastern Arizona College</b> · 2 offers</summary>
+<summary><b>Eastern Arizona College</b> · 3 offers</summary>
 
 [School website](https://eac.edu/) · [Edit this school](../schools/US/eastern-arizona-college.toml)
 
 **For every student**
+
+*Papers, notes and storage*
+
+| What | What you get | Who | How to get it | Also for | Checked |
+|---|---|---|---|---|---|
+| [Microsoft 365](https://eac.edu/information-technology-services/) | Microsoft Office apps such as Word, Excel and PowerPoint.<br>*The page does not say in so many words that it is free; check the rules there.* | Students. | See the link |  | 2026-12-30 🤖 |
 
 *Help with classes*
 
@@ -563,11 +756,17 @@ Press a school to open it, then a field.
 </details>
 
 <details>
-<summary><b>El Camino Community College District</b> · 1 offer</summary>
+<summary><b>El Camino Community College District</b> · 2 offers</summary>
 
 [School website](https://www.elcamino.edu/) · [Edit this school](../schools/US/el-camino-community-college-district.toml)
 
 **For every student**
+
+*Papers, notes and storage*
+
+| What | What you get | Who | How to get it | Also for | Checked |
+|---|---|---|---|---|---|
+| [Microsoft 365](https://www.elcamino.edu/departments/its/student-resources.php) | Microsoft Office apps such as Word, Excel and PowerPoint.<br>*See the page for the exact rules.* | Students. | See the link |  | 2026-12-30 🤖 |
 
 *Food*
 
@@ -711,6 +910,21 @@ Press a school to open it, then a field.
 | What | What you get | Who | How to get it | Also for | Checked |
 |---|---|---|---|---|---|
 | [Counselling](https://www.emoryhenry.edu/counseling-services/) | Talk with a counsellor through the school.<br>*See the page for the exact rules.* | Students. | See the link |  | 2026-12-30 🤖 |
+
+</details>
+
+<details>
+<summary><b>Emory University</b> · 1 offer</summary>
+
+[School website](https://www.emory.edu/) · [Edit this school](../schools/US/emory-university.toml)
+
+**For every student**
+
+*Papers, notes and storage*
+
+| What | What you get | Who | How to get it | Also for | Checked |
+|---|---|---|---|---|---|
+| [Microsoft 365](https://ats.emory.edu/sdl/software/index.html) | Microsoft Office apps such as Word, Excel and PowerPoint.<br>*The page does not say in so many words that it is free; check the rules there.* | Students. | See the link |  | 2026-12-30 🤖 |
 
 </details>
 
@@ -1054,29 +1268,58 @@ Press a school to open it, then a field.
 </details>
 
 <details>
-<summary><b>Florida Atlantic University</b> · 3 offers</summary>
+<summary><b>Florida Atlantic University</b> · 5 offers</summary>
 
 [School website](https://www.fau.edu/) · [Edit this school](../schools/US/florida-atlantic-university.toml)
 
+**For your field**
+
+<details>
+<summary>Science, maths and data · 1</summary>
+
+| What | What you get | Who | How to get it | Also for | Checked |
+|---|---|---|---|---|---|
+| [Minitab](https://helpdesk.fau.edu/TDClient/2061/Portal/KB/Article/128343/Campus-Licensed-Software) | Statistics software often used in quality and business courses.<br>*See the page for the exact rules.* | Students and staff. | See the link |  | 2026-12-30 🤖 |
+
+</details>
+
+<details>
+<summary>Writing, languages, journalism and humanities · 1</summary>
+
+| What | What you get | Who | How to get it | Also for | Checked |
+|---|---|---|---|---|---|
+| [Grammarly](https://helpdesk.fau.edu/TDClient/2061/Portal/KB/Article/128343/Campus-Licensed-Software) | Paid version of the writing assistant.<br>*The page does not say in so many words that it is free; check the rules there.* | Students and staff. | See the link | AI tools | 2026-12-30 🤖 |
+
+</details>
+
 **For every student**
 
-*Papers, notes and storage*
+<details>
+<summary>Papers, notes and storage · 1</summary>
 
 | What | What you get | Who | How to get it | Also for | Checked |
 |---|---|---|---|---|---|
 | [Microsoft 365](https://www.fau.edu/engineering/resources/tsg/students/) | Microsoft Office apps such as Word, Excel and PowerPoint.<br>*See the page for the exact rules.* | Students. | See the link |  | 2026-12-30 🤖 |
 
-*Laptops and equipment to borrow*
+</details>
+
+<details>
+<summary>Laptops and equipment to borrow · 1</summary>
 
 | What | What you get | Who | How to get it | Also for | Checked |
 |---|---|---|---|---|---|
 | [Laptops for students](https://www.fau.edu/why-fau/first-gen/) | Laptops provided by the school.<br>*The page does not say in so many words that it is free; check the rules there.* | Students. | See the link |  | 2026-12-30 🤖 |
 
-*Help with classes*
+</details>
+
+<details>
+<summary>Help with classes · 1</summary>
 
 | What | What you get | Who | How to get it | Also for | Checked |
 |---|---|---|---|---|---|
 | [Tutoring](https://www.fau.edu/resources/undergradstudies/ctl/) | Tutoring outside class to help with your courses.<br>*See the page for the exact rules.* | Students. | See the link |  | 2026-12-30 🤖 |
+
+</details>
 
 </details>
 
@@ -1391,7 +1634,7 @@ Press a school to open it, then a field.
 </details>
 
 <details>
-<summary><b>Fort Hays State University</b> · 4 offers</summary>
+<summary><b>Fort Hays State University</b> · 6 offers</summary>
 
 [School website](https://www.fhsu.edu/) · [Edit this school](../schools/US/fort-hays-state-university.toml)
 
@@ -1403,6 +1646,24 @@ Press a school to open it, then a field.
 | What | What you get | Who | How to get it | Also for | Checked |
 |---|---|---|---|---|---|
 | [Camera and equipment loans](https://www.fhsu.edu/library/tlc/technology-checkout) | Borrow equipment such as cameras, projectors or calculators.<br>*The page does not say in so many words that it is free; check the rules there.* | Students and staff. | See the link | Laptops and equipment to borrow | 2026-12-30 🤖 |
+
+</details>
+
+<details>
+<summary>Engineering and architecture · 1</summary>
+
+| What | What you get | Who | How to get it | Also for | Checked |
+|---|---|---|---|---|---|
+| [Autodesk software](https://www.fhsu.edu/tigertech/software/) | Design and drafting tools such as AutoCAD.<br>*See the page for the exact rules.* | Students and staff. | See the link |  | 2026-12-30 🤖 |
+
+</details>
+
+<details>
+<summary>Science, maths and data · 1</summary>
+
+| What | What you get | Who | How to get it | Also for | Checked |
+|---|---|---|---|---|---|
+| [SPSS Statistics](https://www.fhsu.edu/tigertech/software/) | Statistics software for surveys, experiments and reports.<br>*See the page for the exact rules.* | Students and staff. | See the link |  | 2026-12-30 🤖 |
 
 </details>
 
@@ -2099,7 +2360,7 @@ Press a school to open it, then a field.
 </details>
 
 <details>
-<summary><b>Georgia College &amp; State University</b> · 4 offers</summary>
+<summary><b>Georgia College &amp; State University</b> · 6 offers</summary>
 
 [School website](https://www.gcsu.edu/) · [Edit this school](../schools/US/georgia-college-state-university.toml)
 
@@ -2114,7 +2375,25 @@ Press a school to open it, then a field.
 
 </details>
 
+<details>
+<summary>Business, economics and marketing · 1</summary>
+
+| What | What you get | Who | How to get it | Also for | Checked |
+|---|---|---|---|---|---|
+| [LinkedIn Learning](https://www.gcsu.edu/technology/student-technology-resources) | Online video courses on business, software and creative skills.<br>*The page does not say in so many words that it is free; check the rules there.* | Students and staff. | See the link | Help with classes, Finding a job | 2026-12-30 🤖 |
+
+</details>
+
 **For every student**
+
+<details>
+<summary>Papers, notes and storage · 1</summary>
+
+| What | What you get | Who | How to get it | Also for | Checked |
+|---|---|---|---|---|---|
+| [Microsoft 365](https://www.gcsu.edu/technology/student-technology-resources) | Microsoft Office apps such as Word, Excel and PowerPoint.<br>*The page does not say in so many words that it is free; check the rules there.* | Students. | See the link |  | 2026-12-30 🤖 |
+
+</details>
 
 <details>
 <summary>Laptops and equipment to borrow · 1</summary>
@@ -2485,157 +2764,5 @@ Press a school to open it, then a field.
 | What | What you get | Who | How to get it | Also for | Checked |
 |---|---|---|---|---|---|
 | [Career closet](https://www.gbc.edu/student-life/community-service/) | Professional clothes for interviews and career events.<br>*See the page for the exact rules.* | Students. | See the link |  | 2026-12-30 🤖 |
-
-</details>
-
-<details>
-<summary><b>Graceland University</b> · 1 offer</summary>
-
-[School website](https://www.graceland.edu/) · [Edit this school](../schools/US/graceland-university.toml)
-
-**For every student**
-
-*Health, counselling and gym*
-
-| What | What you get | Who | How to get it | Also for | Checked |
-|---|---|---|---|---|---|
-| [Counselling](https://www.graceland.edu/student-life/health-and-wellness/mental-health-services/) | Talk with a counsellor through the school.<br>*See the page for the exact rules.* | Students. | See the link |  | 2026-12-30 🤖 |
-
-</details>
-
-<details>
-<summary><b>Grand Rapids Community College</b> · 6 offers</summary>
-
-[School website](https://www.grcc.edu) · [Edit this school](../schools/US/grand-rapids-community-college.toml)
-
-**For every student**
-
-<details>
-<summary>Laptops and equipment to borrow · 1</summary>
-
-| What | What you get | Who | How to get it | Also for | Checked |
-|---|---|---|---|---|---|
-| [Laptop vending machines and semester tech loans](https://www.grcc.edu/students-resources/student-life-leadership/get-help/technology-resources) | Borrow a laptop, webcam or headphones from the library, or swipe a student ID at a vending machine for a short laptop loan.<br>*First come, first served; vending machine laptops are for four hours.* | Currently enrolled students. | Go to the GRCC Library, or use a laptop vending machine with your student ID. |  | 2026-12-30 |
-
-</details>
-
-<details>
-<summary>Getting around · 1</summary>
-
-| What | What you get | Who | How to get it | Also for | Checked |
-|---|---|---|---|---|---|
-| [Free rides on The Rapid city buses](https://www.grcc.edu/students-resources/student-life-leadership/services-programs/parking-transportation/bus-services) | Unlimited free travel on all 28 Rapid bus routes, including the Laker and Silver Lines.<br>*New card request each semester; valid only from the first to the last day of class.* | Current students and employees. | Request a Wave card online, then collect it at the Center for Student Life and Leadership with ID. |  | 2026-12-30 |
-
-</details>
-
-<details>
-<summary>Health, counselling and gym · 3</summary>
-
-| What | What you get | Who | How to get it | Also for | Checked |
-|---|---|---|---|---|---|
-| [Counselling](https://www.grcc.edu/students-resources/student-life-leadership/get-help) | Talk with a counsellor through the school.<br>*See the page for the exact rules.* | Students. | See the link |  | 2026-12-30 🤖 |
-| [Ford Fieldhouse gym access](https://www.grcc.edu/employers-community/ford-fieldhouse/membership-information) | Free use of the campus recreation building, including the fitness center with cardio machines and weights.<br>*Only during semesters when you are enrolled. Users must be 18 or older.* | Students enrolled in at least one credit in the active semester. | Nothing to fill in; access is added to your RaiderCard automatically. |  | 2026-12-30 |
-| [On-campus health clinic](https://www.grcc.edu/students-resources/student-life-leadership/get-help/grcc-health-clinic) | A local provider, Health Bar, runs a free clinic for students on campus.<br>*Open two days a week; lab work or tests may cost extra.* | All enrolled GRCC students. | Visit the clinic on campus; see the clinic page for days and contact details. |  | 2026-12-30 |
-
-</details>
-
-<details>
-<summary>Legal, tax and money help · 1</summary>
-
-| What | What you get | Who | How to get it | Also for | Checked |
-|---|---|---|---|---|---|
-| [Legal help](https://www.grcc.edu/students-resources/student-life-leadership/get-help/legal-aid) | Basic legal advice or help.<br>*See the page for the exact rules.* | Students. | See the link |  | 2026-12-30 🤖 |
-
-</details>
-
-</details>
-
-<details>
-<summary><b>Grand Valley State University</b> · 3 offers</summary>
-
-[School website](https://www.gvsu.edu) · [Edit this school](../schools/US/grand-valley-state-university.toml)
-
-**For every student**
-
-*Papers, notes and storage*
-
-| What | What you get | Who | How to get it | Also for | Checked |
-|---|---|---|---|---|---|
-| [Microsoft 365](https://www.gvsu.edu/laptopprogram) | Microsoft Office apps such as Word, Excel and PowerPoint.<br>*See the page for the exact rules.* | Students. | See the link |  | 2026-12-30 🤖 |
-
-*Laptops and equipment to borrow*
-
-| What | What you get | Who | How to get it | Also for | Checked |
-|---|---|---|---|---|---|
-| [Library laptop loans](https://www.gvsu.edu/library/borrow-a-laptop-7.htm) | Short-term laptop loans from the campus libraries.<br>*Four hours plus one renewal; a $600 charge applies if it is lost or damaged.* | Current students, faculty and staff. | Show a photo ID at a listed library or IT desk. |  | 2026-12-30 |
-
-*Getting around*
-
-| What | What you get | Who | How to get it | Also for | Checked |
-|---|---|---|---|---|---|
-| [The Rapid bus rides](https://www.gvsu.edu/sustainability/transportation-188.htm) | Free rides on Grand Rapids public buses, including routes between campuses. | Students, faculty and staff. | Carry your university ID when you ride. |  | 2026-12-30 |
-
-</details>
-
-<details>
-<summary><b>Grand View University</b> · 2 offers</summary>
-
-[School website](https://www.grandview.edu/) · [Edit this school](../schools/US/grand-view-university.toml)
-
-**For every student**
-
-*Help with classes*
-
-| What | What you get | Who | How to get it | Also for | Checked |
-|---|---|---|---|---|---|
-| [Tutoring](https://www.grandview.edu/student-life/services) | Tutoring outside class to help with your courses.<br>*See the page for the exact rules.* | Students. | See the link |  | 2026-12-30 🤖 |
-
-*Health, counselling and gym*
-
-| What | What you get | Who | How to get it | Also for | Checked |
-|---|---|---|---|---|---|
-| [Counselling](https://www.grandview.edu/student-life/services/student-counseling) | Talk with a counsellor through the school.<br>*See the page for the exact rules.* | Students. | See the link |  | 2026-12-30 🤖 |
-
-</details>
-
-<details>
-<summary><b>Grays Harbor College</b> · 2 offers</summary>
-
-[School website](https://www.ghc.edu/) · [Edit this school](../schools/US/grays-harbor-college.toml)
-
-**For every student**
-
-*Papers, notes and storage*
-
-| What | What you get | Who | How to get it | Also for | Checked |
-|---|---|---|---|---|---|
-| [Microsoft 365](https://www.ghc.edu/student-services/microsoft-office) | Microsoft Office apps such as Word, Excel and PowerPoint.<br>*See the page for the exact rules.* | Students. | See the link |  | 2026-12-30 🤖 |
-
-*Food*
-
-| What | What you get | Who | How to get it | Also for | Checked |
-|---|---|---|---|---|---|
-| [Food pantry](https://www.ghc.edu/student-success) | Groceries from the school's food pantry.<br>*See the page for the exact rules.* | Students. | See the link |  | 2026-12-30 🤖 |
-
-</details>
-
-<details>
-<summary><b>Grayson College</b> · 2 offers</summary>
-
-[School website](https://www.grayson.edu/) · [Edit this school](../schools/US/grayson-college.toml)
-
-**For every student**
-
-*Laptops and equipment to borrow*
-
-| What | What you get | Who | How to get it | Also for | Checked |
-|---|---|---|---|---|---|
-| [Laptops for students](https://www.grayson.edu/grayson-cares/laptop-loan-program/index.html) | Laptops provided by the school.<br>*The page does not say in so many words that it is free; check the rules there.* | Students. | See the link |  | 2026-12-30 🤖 |
-
-*Help with classes*
-
-| What | What you get | Who | How to get it | Also for | Checked |
-|---|---|---|---|---|---|
-| [Tutoring](https://www.grayson.edu/current-students/academic-resources/student-labs/peer-tutoring.html) | Tutoring outside class to help with your courses.<br>*See the page for the exact rules.* | Students. | See the link |  | 2026-12-30 🤖 |
 
 </details>

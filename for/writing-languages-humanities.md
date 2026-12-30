@@ -3,10 +3,10 @@
 
 **Good for:** Reading the news, checking your writing, citing sources, learning a language.
 
-125 offers · 107 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+136 offers · 118 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 <details>
-<summary><b>United States</b> · 80 schools</summary>
+<summary><b>United States</b> · 88 schools</summary>
 
 - **Adelphi University**: [Wall Street Journal](https://www.adelphi.edu/library-services/) 🤖
 - **Alamo Colleges District**: [3 for Free museum admission](https://www.alamo.edu/3forfree)
@@ -16,7 +16,9 @@
 - **Boise State University**: [New York Times online subscription](https://guides.boisestate.edu/new-york-times)
 - **Bunker Hill Community College**: [Museum of Fine Arts Boston admission](https://bhcc.edu/artgallery/museumpasses/)
 - **Butte College**: [New York Times](https://www.butte.edu/student-resources/library/) 🤖, [Wall Street Journal](https://www.butte.edu/student-resources/library/) 🤖
+- **Carthage College**: [Grammarly](https://www.carthage.edu/academics/library/computer-technology-services/student-software/) 🤖
 - **Central Michigan University**: [New York Times](https://www.cmich.edu/student-life/student-media) 🤖
+- **Colgate University**: [EndNote](https://www.colgate.edu/about/campus-services-and-resources/software) 🤖
 - **Colorado State University**: [New York Times and USA Today subscriptions](https://ascsu.colostate.edu/on-campus-benefits/)
 - **Community College of Allegheny County**: [New York Times](https://libguides.ccac.edu/NYTimesAccess) 🤖
 - **CUNY Kingsborough Community College**: [New York Times](https://library.kbcc.cuny.edu/az/databases) 🤖
@@ -24,6 +26,7 @@
 - **Davis & Elkins College**: [Grammarly](https://library.dewv.edu/FormattingPaper_Bibliography) 🤖
 - **Dodge City Community College**: [Grammarly](https://dc3.edu/library-resources/) 🤖
 - **Drexel University**: [Philadelphia Art Museum student membership](https://drexel.edu/news/archive/2025/November/how-to-use-dragoncard), [Free Penn Museum entry on weekday afternoons](https://drexel.edu/news/archive/2025/November/how-to-use-dragoncard), [Newspapers and journals online](https://drexel.edu/news/archive/2025/November/how-to-use-dragoncard)
+- **Florida Atlantic University**: [Grammarly](https://helpdesk.fau.edu/TDClient/2061/Portal/KB/Article/128343/Campus-Licensed-Software) 🤖
 - **Fond du Lac Tribal and Community College**: [New York Times](https://fdltcc.edu/academics/library-services/faculty-services/) 🤖
 - **Gavilan College**: [New York Times](https://www.gavilan.edu/library/sites.php) 🤖
 - **Georgia State University**: [Atlanta Journal-Constitution online](https://research.library.gsu.edu/news/databases)
@@ -43,6 +46,8 @@
 - **Massachusetts Institute of Technology**: [Free entry to three Boston art museums](https://arts.mit.edu/opportunities/arts-access/), [New York Times digital subscription, with The Athletic](https://libguides.mit.edu/news/NYT), [Wall Street Journal digital subscription](https://libguides.mit.edu/news/wsj)
 - **New York Medical College**: [Wall Street Journal](https://ask.library.nymc.edu/faq/377632) 🤖
 - **New York University**: [Museum Gateway](https://meet.nyu.edu/life/city-life/discover-10-museums-you-can-visit-for-free-as-an-nyu-student/), [New York Times, WSJ and PressReader](https://library.nyu.edu/popular/)
+- **North Dakota State College of Science**: [Read&Write](https://ndscs.edu/wildcat-life/campus-buildings-services/it-service-desk-email/software-downloads/) 🤖
+- **Northern Kentucky University**: [Grammarly](https://servicedesk.nku.edu/TDClient/2436/Portal/KB/Category/20649/Software) 🤖
 - **Northwestern Michigan College**: [Wall Street Journal](https://www.nmc.edu/library/index.html) 🤖, [New York Times](https://www.nmc.edu/library/index.html) 🤖
 - **Norwich University**: [Grammarly](https://guides.norwich.edu/grammarly) 🤖
 - **Oregon State University**: [New York Times digital access](https://guides.library.oregonstate.edu/nyt)
@@ -54,7 +59,9 @@
 - **Roger Williams University**: [New York Times](https://www.rwu.edu/library) 🤖
 - **Rowan University**: [New York Times All Access](https://libguides.rowan.edu/az/new-york-times-all-access)
 - **San Diego City College**: [New York Times](https://library.sdcity.edu/nytimes) 🤖
+- **Shippensburg University of Pennsylvania**: [NVivo](https://www.ship.edu/about/offices/technology/software2/students/) 🤖
 - **South Central College**: [Grammarly](https://www.southcentral.edu/my-scc/current-students.html) 🤖
+- **South Dakota State University**: [EndNote](https://www.sdstate.edu/information-technology/technology-support-desk/student-software) 🤖
 - **Southern College**: [Grammarly](https://www.southern.edu/mckee-library/Help-Services/Grammarly.html) 🤖
 - **Southwest Tennessee Community College**: [Grammarly](https://www.southwest.tn.edu:443/infonet-library/grammarly/) 🤖
 - **St. Bonaventure University**: [New York Times](https://www.sbu.edu/academics/library) 🤖
@@ -64,6 +71,7 @@
 - **Sweet Briar College**: [New York Times](https://www.sbc.edu/library/) 🤖
 - **Texas A&M University-Texarkana**: [Grammarly](https://tamut.edu/tide/grammarly.html) 🤖
 - **Texas Wesleyan University**: [Grammarly](https://westlibrary.txwes.edu/research/tools/grammarly) 🤖
+- **The University of Arizona**: [EndNote](https://lib.arizona.edu/study/tech/software) 🤖
 - **Truman State University**: [New York Times](https://library.truman.edu/) 🤖
 - **University of Arkansas**: [LinkedIn Learning, New York Times and Wall Street Journal](https://librariesblog.uark.edu/free-resources-at-the-university-of-arkansas-i-wish-i-knew-about-as-a-freshman/)
 - **University of California, Irvine**: [New York Times](https://www.lib.uci.edu/get-help/getting-started-at-the-libraries) 🤖, [Wall Street Journal](https://www.lib.uci.edu/get-help/getting-started-at-the-libraries) 🤖
@@ -106,9 +114,11 @@
 </details>
 
 <details>
-<summary><b>United Kingdom</b> · 8 schools</summary>
+<summary><b>United Kingdom</b> · 10 schools</summary>
 
+- **Goldsmiths, University of London**: [NVivo](https://www.gold.ac.uk/it/apps/) 🤖
 - **Leeds Beckett University**: [PressReader newspapers and magazines](https://libguides.leedsbeckett.ac.uk/subject_support/public_relations_and_journalism/news_media), [Box of Broadcasts](https://libguides.leedsbeckett.ac.uk/subject_support/public_relations_and_journalism/news_media)
+- **London Metropolitan University**: [NVivo](https://student.londonmet.ac.uk/it-resources/software-for-students/) 🤖
 - **Manchester Metropolitan University**: [Self-service laptop loans (Windows and Mac)](https://www.mmu.ac.uk/about-us/professional-services/itd/devices/laptop-loans)
 - **University of Cambridge**: [One-to-one writing advice from a professional author](https://stories.libraries.cam.ac.uk/new-guide-to-university-of-cambridge-libraries-and-archives-michaelmas-term-2026/)
 - **University of Chester**: [The Telegraph digital subscription](https://www.chester.ac.uk/about/news/articles/free-services-for-all-students/), [Kanopy films, Box of Broadcasts and Libby books](https://www.chester.ac.uk/about/news/articles/free-services-for-all-students/)
@@ -141,6 +151,13 @@
 <summary><b>Germany</b> · 1 school</summary>
 
 - **Technical University of Munich**: [Online German courses from the Virtual University of Bavaria](https://www.sprachenzentrum.tum.de/en/sz/languages/german/)
+
+</details>
+
+<details>
+<summary><b>Ireland</b> · 1 school</summary>
+
+- **University of Limerick**: [EndNote](https://www.ul.ie/itd/student-it-services/software-for-students) 🤖
 
 </details>
 

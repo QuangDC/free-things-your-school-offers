@@ -1,0 +1,53 @@
+name = "London Metropolitan University"
+country = "GB"
+website = "https://www.londonmet.ac.uk/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office apps such as Word, Excel and PowerPoint."
+who = "Students."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://student.londonmet.ac.uk/it-resources/software-for-students/"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "NVivo"
+category = "software"
+summary = "Sort and code interviews, texts and other research data."
+who = "Students."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://student.londonmet.ac.uk/it-resources/software-for-students/"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "SPSS Statistics"
+category = "software"
+summary = "Statistics software for surveys, experiments and reports."
+who = "Students."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://student.londonmet.ac.uk/it-resources/software-for-students/"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "ChemDraw"
+category = "software"
+summary = "Draw chemical structures."
+who = "Students."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://student.londonmet.ac.uk/it-resources/software-for-students/"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Maple"
+category = "software"
+summary = "Maths software for algebra, calculus and modelling."
+who = "Students."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://student.londonmet.ac.uk/it-resources/software-for-students/"
+checked = 2026-12-30
+found_by = "script"

@@ -22,3 +22,13 @@ how = "Follow the virtual lab link on the student technology page."
 limits = "Software runs in the remote lab rather than being installed on your device."
 source = "https://www.csus.edu/information-resources-technology/campus-tech-resources/student-tech-resources.html"
 checked = 2026-12-30
+
+[[offers]]
+name = "ChatGPT"
+category = "ai"
+summary = "AI chat assistant through the school."
+who = "Students and staff."
+limits = "See the page for the exact rules."
+source = "https://www.csus.edu/information-resources-technology/ai/ai-enabled-software-and-tools.html"
+checked = 2026-12-30
+found_by = "script"

@@ -31,3 +31,13 @@ limits = "See the page for the exact rules."
 source = "https://it.nmu.edu/tags/microsoft"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "MATLAB"
+category = "software"
+summary = "MATLAB technical computing software."
+who = "Students and staff."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://it.nmu.edu/downloads"
+checked = 2026-12-30
+found_by = "script"

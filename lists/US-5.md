@@ -1,11 +1,163 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # United States
 
-**3131 offers · 1331 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**3228 offers · 1340 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 [Back to all schools in United States](US.md)
 
 Press a school to open it, then a field.
+
+<details>
+<summary><b>Graceland University</b> · 1 offer</summary>
+
+[School website](https://www.graceland.edu/) · [Edit this school](../schools/US/graceland-university.toml)
+
+**For every student**
+
+*Health, counselling and gym*
+
+| What | What you get | Who | How to get it | Also for | Checked |
+|---|---|---|---|---|---|
+| [Counselling](https://www.graceland.edu/student-life/health-and-wellness/mental-health-services/) | Talk with a counsellor through the school.<br>*See the page for the exact rules.* | Students. | See the link |  | 2026-12-30 🤖 |
+
+</details>
+
+<details>
+<summary><b>Grand Rapids Community College</b> · 6 offers</summary>
+
+[School website](https://www.grcc.edu) · [Edit this school](../schools/US/grand-rapids-community-college.toml)
+
+**For every student**
+
+<details>
+<summary>Laptops and equipment to borrow · 1</summary>
+
+| What | What you get | Who | How to get it | Also for | Checked |
+|---|---|---|---|---|---|
+| [Laptop vending machines and semester tech loans](https://www.grcc.edu/students-resources/student-life-leadership/get-help/technology-resources) | Borrow a laptop, webcam or headphones from the library, or swipe a student ID at a vending machine for a short laptop loan.<br>*First come, first served; vending machine laptops are for four hours.* | Currently enrolled students. | Go to the GRCC Library, or use a laptop vending machine with your student ID. |  | 2026-12-30 |
+
+</details>
+
+<details>
+<summary>Getting around · 1</summary>
+
+| What | What you get | Who | How to get it | Also for | Checked |
+|---|---|---|---|---|---|
+| [Free rides on The Rapid city buses](https://www.grcc.edu/students-resources/student-life-leadership/services-programs/parking-transportation/bus-services) | Unlimited free travel on all 28 Rapid bus routes, including the Laker and Silver Lines.<br>*New card request each semester; valid only from the first to the last day of class.* | Current students and employees. | Request a Wave card online, then collect it at the Center for Student Life and Leadership with ID. |  | 2026-12-30 |
+
+</details>
+
+<details>
+<summary>Health, counselling and gym · 3</summary>
+
+| What | What you get | Who | How to get it | Also for | Checked |
+|---|---|---|---|---|---|
+| [Counselling](https://www.grcc.edu/students-resources/student-life-leadership/get-help) | Talk with a counsellor through the school.<br>*See the page for the exact rules.* | Students. | See the link |  | 2026-12-30 🤖 |
+| [Ford Fieldhouse gym access](https://www.grcc.edu/employers-community/ford-fieldhouse/membership-information) | Free use of the campus recreation building, including the fitness center with cardio machines and weights.<br>*Only during semesters when you are enrolled. Users must be 18 or older.* | Students enrolled in at least one credit in the active semester. | Nothing to fill in; access is added to your RaiderCard automatically. |  | 2026-12-30 |
+| [On-campus health clinic](https://www.grcc.edu/students-resources/student-life-leadership/get-help/grcc-health-clinic) | A local provider, Health Bar, runs a free clinic for students on campus.<br>*Open two days a week; lab work or tests may cost extra.* | All enrolled GRCC students. | Visit the clinic on campus; see the clinic page for days and contact details. |  | 2026-12-30 |
+
+</details>
+
+<details>
+<summary>Legal, tax and money help · 1</summary>
+
+| What | What you get | Who | How to get it | Also for | Checked |
+|---|---|---|---|---|---|
+| [Legal help](https://www.grcc.edu/students-resources/student-life-leadership/get-help/legal-aid) | Basic legal advice or help.<br>*See the page for the exact rules.* | Students. | See the link |  | 2026-12-30 🤖 |
+
+</details>
+
+</details>
+
+<details>
+<summary><b>Grand Valley State University</b> · 3 offers</summary>
+
+[School website](https://www.gvsu.edu) · [Edit this school](../schools/US/grand-valley-state-university.toml)
+
+**For every student**
+
+*Papers, notes and storage*
+
+| What | What you get | Who | How to get it | Also for | Checked |
+|---|---|---|---|---|---|
+| [Microsoft 365](https://www.gvsu.edu/laptopprogram) | Microsoft Office apps such as Word, Excel and PowerPoint.<br>*See the page for the exact rules.* | Students. | See the link |  | 2026-12-30 🤖 |
+
+*Laptops and equipment to borrow*
+
+| What | What you get | Who | How to get it | Also for | Checked |
+|---|---|---|---|---|---|
+| [Library laptop loans](https://www.gvsu.edu/library/borrow-a-laptop-7.htm) | Short-term laptop loans from the campus libraries.<br>*Four hours plus one renewal; a $600 charge applies if it is lost or damaged.* | Current students, faculty and staff. | Show a photo ID at a listed library or IT desk. |  | 2026-12-30 |
+
+*Getting around*
+
+| What | What you get | Who | How to get it | Also for | Checked |
+|---|---|---|---|---|---|
+| [The Rapid bus rides](https://www.gvsu.edu/sustainability/transportation-188.htm) | Free rides on Grand Rapids public buses, including routes between campuses. | Students, faculty and staff. | Carry your university ID when you ride. |  | 2026-12-30 |
+
+</details>
+
+<details>
+<summary><b>Grand View University</b> · 2 offers</summary>
+
+[School website](https://www.grandview.edu/) · [Edit this school](../schools/US/grand-view-university.toml)
+
+**For every student**
+
+*Help with classes*
+
+| What | What you get | Who | How to get it | Also for | Checked |
+|---|---|---|---|---|---|
+| [Tutoring](https://www.grandview.edu/student-life/services) | Tutoring outside class to help with your courses.<br>*See the page for the exact rules.* | Students. | See the link |  | 2026-12-30 🤖 |
+
+*Health, counselling and gym*
+
+| What | What you get | Who | How to get it | Also for | Checked |
+|---|---|---|---|---|---|
+| [Counselling](https://www.grandview.edu/student-life/services/student-counseling) | Talk with a counsellor through the school.<br>*See the page for the exact rules.* | Students. | See the link |  | 2026-12-30 🤖 |
+
+</details>
+
+<details>
+<summary><b>Grays Harbor College</b> · 2 offers</summary>
+
+[School website](https://www.ghc.edu/) · [Edit this school](../schools/US/grays-harbor-college.toml)
+
+**For every student**
+
+*Papers, notes and storage*
+
+| What | What you get | Who | How to get it | Also for | Checked |
+|---|---|---|---|---|---|
+| [Microsoft 365](https://www.ghc.edu/student-services/microsoft-office) | Microsoft Office apps such as Word, Excel and PowerPoint.<br>*See the page for the exact rules.* | Students. | See the link |  | 2026-12-30 🤖 |
+
+*Food*
+
+| What | What you get | Who | How to get it | Also for | Checked |
+|---|---|---|---|---|---|
+| [Food pantry](https://www.ghc.edu/student-success) | Groceries from the school's food pantry.<br>*See the page for the exact rules.* | Students. | See the link |  | 2026-12-30 🤖 |
+
+</details>
+
+<details>
+<summary><b>Grayson College</b> · 2 offers</summary>
+
+[School website](https://www.grayson.edu/) · [Edit this school](../schools/US/grayson-college.toml)
+
+**For every student**
+
+*Laptops and equipment to borrow*
+
+| What | What you get | Who | How to get it | Also for | Checked |
+|---|---|---|---|---|---|
+| [Laptops for students](https://www.grayson.edu/grayson-cares/laptop-loan-program/index.html) | Laptops provided by the school.<br>*The page does not say in so many words that it is free; check the rules there.* | Students. | See the link |  | 2026-12-30 🤖 |
+
+*Help with classes*
+
+| What | What you get | Who | How to get it | Also for | Checked |
+|---|---|---|---|---|---|
+| [Tutoring](https://www.grayson.edu/current-students/academic-resources/student-labs/peer-tutoring.html) | Tutoring outside class to help with your courses.<br>*See the page for the exact rules.* | Students. | See the link |  | 2026-12-30 🤖 |
+
+</details>
 
 <details>
 <summary><b>Great Bay Community College</b> · 1 offer</summary>
@@ -1173,7 +1325,7 @@ Press a school to open it, then a field.
 </details>
 
 <details>
-<summary><b>Humboldt State University</b> · 5 offers</summary>
+<summary><b>Humboldt State University</b> · 6 offers</summary>
 
 [School website](https://www.humboldt.edu/) · [Edit this school](../schools/US/humboldt-state-university.toml)
 
@@ -1185,6 +1337,15 @@ Press a school to open it, then a field.
 | What | What you get | Who | How to get it | Also for | Checked |
 |---|---|---|---|---|---|
 | [Camera and equipment loans](https://www.humboldt.edu/its/help/top-help-desk-issues) | Borrow equipment such as cameras, projectors or calculators.<br>*The page does not say in so many words that it is free; check the rules there.* | Students. | See the link | Laptops and equipment to borrow | 2026-12-30 🤖 |
+
+</details>
+
+<details>
+<summary>Engineering and architecture · 1</summary>
+
+| What | What you get | Who | How to get it | Also for | Checked |
+|---|---|---|---|---|---|
+| [Autodesk software](https://hsu-forms.humboldt.edu/software/) | Design and drafting tools such as AutoCAD.<br>*See the page for the exact rules.* | Students and staff. | See the link |  | 2026-12-30 🤖 |
 
 </details>
 
@@ -2144,7 +2305,7 @@ Press a school to open it, then a field.
 </details>
 
 <details>
-<summary><b>James Madison University</b> · 4 offers</summary>
+<summary><b>James Madison University</b> · 5 offers</summary>
 
 [School website](https://www.jmu.edu/index.shtml) · [Edit this school](../schools/US/james-madison-university.toml)
 
@@ -2160,6 +2321,15 @@ Press a school to open it, then a field.
 </details>
 
 **For every student**
+
+<details>
+<summary>Papers, notes and storage · 1</summary>
+
+| What | What you get | Who | How to get it | Also for | Checked |
+|---|---|---|---|---|---|
+| [Microsoft 365](https://help.jmu.edu/TDClient/277/Portal/Requests/ServiceOffering/20/General-Software-Assistance) | Microsoft Office apps such as Word, Excel and PowerPoint.<br>*See the page for the exact rules.* | Students. | See the link |  | 2026-12-30 🤖 |
+
+</details>
 
 <details>
 <summary>Laptops and equipment to borrow · 1</summary>
@@ -2423,115 +2593,5 @@ Press a school to open it, then a field.
 | What | What you get | Who | How to get it | Also for | Checked |
 |---|---|---|---|---|---|
 | [Counselling](https://www.jcsu.edu/life-jcsu/health-and-wellness/office-counseling-services) | Talk with a counsellor through the school.<br>*See the page for the exact rules.* | Students. | See the link |  | 2026-12-30 🤖 |
-
-</details>
-
-<details>
-<summary><b>Johnston Community College</b> · 1 offer</summary>
-
-[School website](https://www.johnstoncc.edu/index.php) · [Edit this school](../schools/US/johnston-community-college.toml)
-
-**For every student**
-
-*Help with classes*
-
-| What | What you get | Who | How to get it | Also for | Checked |
-|---|---|---|---|---|---|
-| [Tutoring](https://www.johnstoncc.edu/student-support/academic-support/library-and-tutoring-services.html) | Tutoring outside class to help with your courses.<br>*See the page for the exact rules.* | Students. | See the link |  | 2026-12-30 🤖 |
-
-</details>
-
-<details>
-<summary><b>Joliet Junior College</b> · 2 offers</summary>
-
-[School website](https://jjc.edu/) · [Edit this school](../schools/US/joliet-junior-college.toml)
-
-**For every student**
-
-*Help with classes*
-
-| What | What you get | Who | How to get it | Also for | Checked |
-|---|---|---|---|---|---|
-| [Tutoring](https://jjc.edu/student-resources/tutoring-learning-center) | Tutoring outside class to help with your courses.<br>*See the page for the exact rules.* | Students. | See the link |  | 2026-12-30 🤖 |
-
-*Health, counselling and gym*
-
-| What | What you get | Who | How to get it | Also for | Checked |
-|---|---|---|---|---|---|
-| [Campus gym](https://jjc.edu/about-jjc/places-interest/fitness-center) | Use of the campus fitness or recreation center.<br>*See the page for the exact rules.* | Students and staff. | See the link |  | 2026-12-30 🤖 |
-
-</details>
-
-<details>
-<summary><b>Jones County Junior College</b> · 2 offers</summary>
-
-[School website](https://www.jcjc.edu/) · [Edit this school](../schools/US/jones-county-junior-college.toml)
-
-**For every student**
-
-*Help with classes*
-
-| What | What you get | Who | How to get it | Also for | Checked |
-|---|---|---|---|---|---|
-| [Tutoring](https://www.jcjc.edu/library/) | Tutoring outside class to help with your courses.<br>*See the page for the exact rules.* | Students. | See the link |  | 2026-12-30 🤖 |
-
-*Health, counselling and gym*
-
-| What | What you get | Who | How to get it | Also for | Checked |
-|---|---|---|---|---|---|
-| [Counselling](https://www.jcjc.edu/counseling/) | Talk with a counsellor through the school.<br>*See the page for the exact rules.* | Students. | See the link |  | 2026-12-30 🤖 |
-
-</details>
-
-<details>
-<summary><b>Kalamazoo College</b> · 1 offer</summary>
-
-[School website](https://www.kzoo.edu/) · [Edit this school](../schools/US/kalamazoo-college.toml)
-
-**For every student**
-
-*Health, counselling and gym*
-
-| What | What you get | Who | How to get it | Also for | Checked |
-|---|---|---|---|---|---|
-| [Counselling](https://www.kzoo.edu/student-life/being-well-at-k/student-counseling-services/) | Talk with a counsellor through the school.<br>*See the page for the exact rules.* | Students. | See the link |  | 2026-12-30 🤖 |
-
-</details>
-
-<details>
-<summary><b>Kalamazoo Valley Community College</b> · 2 offers</summary>
-
-[School website](https://www.kvcc.edu/) · [Edit this school](../schools/US/kalamazoo-valley-community-college.toml)
-
-**For your field**
-
-*Design, art, film and media*
-
-| What | What you get | Who | How to get it | Also for | Checked |
-|---|---|---|---|---|---|
-| [Camera and equipment loans](https://libguides.kvcc.edu/borrowing) | Borrow equipment such as cameras, projectors or calculators.<br>*The page does not say in so many words that it is free; check the rules there.* | Students. | See the link | Laptops and equipment to borrow | 2026-12-30 🤖 |
-
-**For every student**
-
-*Laptops and equipment to borrow*
-
-| What | What you get | Who | How to get it | Also for | Checked |
-|---|---|---|---|---|---|
-| [Laptops for students](https://libguides.kvcc.edu/borrowing) | Laptops provided by the school.<br>*The page does not say in so many words that it is free; check the rules there.* | Students. | See the link |  | 2026-12-30 🤖 |
-
-</details>
-
-<details>
-<summary><b>Kankakee Community College</b> · 1 offer</summary>
-
-[School website](https://www.kcc.edu/) · [Edit this school](../schools/US/kankakee-community-college.toml)
-
-**For every student**
-
-*Help with classes*
-
-| What | What you get | Who | How to get it | Also for | Checked |
-|---|---|---|---|---|---|
-| [Tutoring](https://www.kcc.edu/library/tutoring/) | Tutoring outside class to help with your courses.<br>*See the page for the exact rules.* | Students. | See the link |  | 2026-12-30 🤖 |
 
 </details>

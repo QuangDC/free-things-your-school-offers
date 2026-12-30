@@ -10,7 +10,7 @@ STUDY = [
     ("engineering-architecture", "Engineering and architecture", "Drawing and testing parts and buildings, making prototypes.",
      r"autodesk|autocad|solidworks|\bansys\b|archicad|vectorworks|matlab|simulink|maker ?space|3d print|fabricat|tool lending|hand tools|invention studio|co-lab|arcgis|cityengine|labview|engineering|\bVR\b", ()),
     ("science-maths-data", "Science, maths and data", "Statistics, modelling, maps, chemistry drawings, thesis data.",
-     r"matlab|mathematica|\bspss\b|\bsas\b|\bjmp\b|gurobi|mosek|nvivo|chemdraw|chemoffice|arcgis|statistic|calculator|planetarium|telescope|data science|research software|\beviews\b|\bstata\b|sigmaplot|\bsystat\b|labview|pymol|singlecrystal|\bcapstone\b|qualtrics|\brevman\b|survey software|structural equation", ()),
+     r"matlab|mathematica|\bspss\b|\bsas\b|\bjmp\b|gurobi|mosek|nvivo|chemdraw|chemoffice|arcgis|statistic|calculator|planetarium|telescope|data science|research software|\beviews\b|\bstata\b|sigmaplot|\bsystat\b|labview|pymol|singlecrystal|\bcapstone\b|qualtrics|\brevman\b|survey software|structural equation|minitab|\bmaple\b|graphpad", ()),
     ("business", "Business, economics and marketing", "Following markets and companies, learning job skills. For Excel and PowerPoint, see Papers, notes and storage.",
      r"wall street journal|\bwsj\b|financial times|linkedin learning|coursera|\beviews\b|economics|qualtrics|survey software|\bcanva\b|job simulation|\bjmp\b", ()),
     ("writing-languages-humanities", "Writing, languages, journalism and humanities", "Reading the news, checking your writing, citing sources, learning a language.",

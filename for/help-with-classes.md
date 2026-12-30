@@ -3,7 +3,7 @@
 
 **Good for:** Someone to explain a hard subject, free courses, exam practice.
 
-672 offers · 655 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+678 offers · 660 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -11,7 +11,7 @@
 - [Google Skills credits for students](https://cloud.google.com/edu/students): 200 credits for Google Cloud hands-on labs, courses and skill badges.
 
 <details>
-<summary><b>United States</b> · 616 schools</summary>
+<summary><b>United States</b> · 620 schools</summary>
 
 - **Adirondack Community College**: [Tutoring](https://www.sunyacc.edu/student-success/academic-support/tutoring) 🤖
 - **Aiken Technical College**: [Tutoring](https://www.atc.edu/student-life/student-services) 🤖
@@ -62,6 +62,7 @@
 - **Bristol Community College**: [Tutoring](https://libguides.bristolcc.edu/tutoring_writing_services/brainfuse) 🤖
 - **Brookdale Community College**: [Tutoring](https://www.brookdalecc.edu/academic-tutoring/) 🤖
 - **Brunswick Community College**: [Tutoring](https://brunswickcc.edu/student-life/) 🤖
+- **Bucknell University**: [LinkedIn Learning](https://bucknell.teamdynamix.com/TDClient/40/IT/KB/Category/10/Software-Services) 🤖
 - **Bucks County Community College**: [Tutoring](https://www.bucks.edu/academics/asc/subjects/) 🤖
 - **Butler Community College**: [Tutoring](https://www.butlercc.edu/student-experience/student-services) 🤖
 - **Butte College**: [Tutoring](https://www.butte.edu/student-resources/) 🤖
@@ -84,6 +85,7 @@
 - **Carl Albert State College**: [Tutoring](https://carlalbert.edu/academics/tutoring/) 🤖
 - **Carl Sandburg College**: [Tutoring](https://www.sandburg.edu/sandburg-experience/student-development/tutoring.html) 🤖
 - **Carson-Newman University**: [Tutoring](https://www.cn.edu/student-success/peer-tutoring/) 🤖
+- **Carthage College**: [LinkedIn Learning](https://www.carthage.edu/academics/library/computer-technology-services/student-software/) 🤖
 - **Cascadia College**: [Tutoring](https://www.cascadia.edu/student-resources/academic-support/learning-center/default.aspx) 🤖
 - **Catawba Valley Community College**: [Tutoring](https://cvcc.edu/soar-commons/) 🤖
 - **Cayuga County Community College**: [Tutoring](https://www.cayuga-cc.edu/academics/tutoring-services/) 🤖
@@ -138,6 +140,7 @@
 - **Dawson Community College**: [Tutoring](https://www.dawson.edu/current-students/academic-resources/tutoring.html) 🤖
 - **Daytona State College**: [Tutoring](https://www.daytonastate.edu/library-and-tutoring/index.html) 🤖
 - **Delta College**: [Tutoring](https://www.delta.edu/services-support/tutoring.html) 🤖
+- **DePaul University**: [LinkedIn Learning](https://offices.depaul.edu/information-services/getting-started/Pages/free-software-current-students.aspx) 🤖
 - **Diablo Valley College**: [Tutoring](https://www.dvc.edu/academics/student-centers) 🤖
 - **Dickinson State University**: [Tutoring](https://dickinsonstate.edu/academics/academic-resources/tutoring-and-peer-mentoring-center/index.html) 🤖
 - **Dodge City Community College**: [Tutoring](https://dc3.edu/students/health-wellness/) 🤖
@@ -193,6 +196,7 @@
 - **George C Wallace State Community College-Dothan**: [Tutoring](https://wallace.edu/campus-life-resources/advising-services/) 🤖
 - **George C Wallace State Community College-Hanceville**: [Tutoring](https://www.wallacestate.edu/student-services/free-tutoring.html) 🤖
 - **George C Wallace State Community College-Selma**: [Tutoring](https://www.wccs.edu/library/digital-library) 🤖
+- **Georgia College & State University**: [LinkedIn Learning](https://www.gcsu.edu/technology/student-technology-resources) 🤖
 - **Georgia Southern University**: [Tutoring](https://www.georgiasouthern.edu/academics/student-success/success-center/services/tutoring) 🤖
 - **Georgian Court University**: [Tutoring](https://georgian.edu/student-success/) 🤖
 - **Gogebic Community College**: [Tutoring](https://www.gogebic.edu/studentlife/studentsupport/aces.html) 🤖
@@ -505,7 +509,7 @@
 - **Stanford University**: [LinkedIn Learning](https://careered.stanford.edu/career-resources/xphub/self-paced-resources)
 - **Stark State College**: [Tutoring](https://www.starkstate.edu/academics/explore-all-programs/tax/) 🤖
 - **State University of New York at Albany**: [Tutoring](https://www.albany.edu/tutoring) 🤖
-- **State University of New York at Farmingdale**: [Tutoring](https://www.farmingdale.edu/asap/step/tutoring.shtml) 🤖
+- **State University of New York at Farmingdale**: [Tutoring](https://www.farmingdale.edu/asap/step/tutoring.shtml) 🤖, [LinkedIn Learning](https://support.farmingdale.edu/TDClient/277/Portal/Requests/ServiceCatalog/Category/2230/Software-for-Home-Use) 🤖
 - **State University of New York at Plattsburgh**: [Tutoring](https://www.plattsburgh.edu/plattslife/student-support/index.html) 🤖
 - **State University of New York College at Potsdam**: [Tutoring](https://www.potsdam.edu/academics/resources/tutoring) 🤖
 - **Stevens Institute of Technology**: [Tutoring](https://www.stevens.edu/student-life/student-support) 🤖
@@ -667,7 +671,7 @@
 </details>
 
 <details>
-<summary><b>Canada</b> · 15 schools</summary>
+<summary><b>Canada</b> · 16 schools</summary>
 
 - **British Columbia Institute of Technology**: [Tutoring](https://www.bcit.ca/learning-commons/peer-tutoring/) 🤖
 - **Canadian Mennonite University**: [Tutoring](https://www.cmu.ca/student-life/services/advising) 🤖
@@ -680,6 +684,7 @@
 - **North Island College**: [Tutoring](https://library.nic.bc.ca/PeerTutoring) 🤖
 - **Redeemer University**: [Tutoring](https://www.redeemer.ca/academics/learning-services/tutoring/) 🤖
 - **Seneca College**: [Tutoring](https://library.senecapolytechnic.ca/learningcentre) 🤖
+- **Southern Alberta Institute of Technology**: [LinkedIn Learning](https://www.sait.ca/student-life/tech-tools-and-accounts/online-learning-tools-and-software) 🤖
 - **University of British Columbia**: [AMS group tutoring](https://www.ams.ubc.ca/support-services/student-services/tutoring/)
 - **University of Manitoba**: [Tutoring](https://umanitoba.ca/student-supports/academic-supports/academic-learning/tutoring-group-study) 🤖
 - **University of New Brunswick**: [Tutoring](https://www.unb.ca/crf/tutoring.html) 🤖

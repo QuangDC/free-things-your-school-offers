@@ -1,0 +1,13 @@
+name = "Cornell University"
+country = "US"
+website = "https://www.cornell.edu/"
+
+[[offers]]
+name = "GraphPad Prism"
+category = "software"
+summary = "Statistics and graphs for life sciences."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://library.weill.cornell.edu/research-support/library-scientific-software-hub"
+checked = 2026-12-30
+found_by = "script"

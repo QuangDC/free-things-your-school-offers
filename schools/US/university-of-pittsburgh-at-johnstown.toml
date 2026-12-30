@@ -31,3 +31,13 @@ limits = "See the page for the exact rules."
 source = "https://www.johnstown.pitt.edu/student-life/living/health-and-counseling-services"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Adobe Creative Cloud"
+category = "software"
+summary = "Adobe apps for design, photo and video."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.digital.pitt.edu/"
+checked = 2026-12-30
+found_by = "script"

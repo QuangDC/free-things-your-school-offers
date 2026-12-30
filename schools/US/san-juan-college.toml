@@ -51,3 +51,13 @@ limits = "See the page for the exact rules."
 source = "https://www.sanjuancollege.edu/support/counseling/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Autodesk software"
+category = "software"
+summary = "Design and drafting tools such as AutoCAD."
+who = "Students."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://mysjc.sanjuancollege.edu/software-at-sjc/"
+checked = 2026-12-30
+found_by = "script"

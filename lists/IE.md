@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Ireland
 
-**23 offers · 8 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**25 offers · 8 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to open it, then a field.
 
@@ -234,7 +234,7 @@ Press a school to open it, then a field.
 </details>
 
 <details>
-<summary><b>University of Limerick</b> · 1 offer</summary>
+<summary><b>University of Limerick</b> · 3 offers</summary>
 
 [School website](https://www.ul.ie/) · [Edit this school](../schools/IE/university-of-limerick.toml)
 
@@ -245,5 +245,19 @@ Press a school to open it, then a field.
 | What | What you get | Who | How to get it | Also for | Checked |
 |---|---|---|---|---|---|
 | [MATLAB](https://www.ul.ie/itd/student-it-services/software-for-students) | MATLAB technical computing software.<br>*See the page for the exact rules.* | Students. | See the link | Science, maths and data | 2026-12-30 🤖 |
+
+*Writing, languages, journalism and humanities*
+
+| What | What you get | Who | How to get it | Also for | Checked |
+|---|---|---|---|---|---|
+| [EndNote](https://www.ul.ie/itd/student-it-services/software-for-students) | Collect references and build your bibliography.<br>*The page does not say in so many words that it is free; check the rules there.* | Students and staff. | See the link |  | 2026-12-30 🤖 |
+
+**For every student**
+
+*Papers, notes and storage*
+
+| What | What you get | Who | How to get it | Also for | Checked |
+|---|---|---|---|---|---|
+| [Microsoft 365](https://www.ul.ie/itd/student-it-services/software-for-students) | Microsoft Office apps such as Word, Excel and PowerPoint.<br>*See the page for the exact rules.* | Students. | See the link |  | 2026-12-30 🤖 |
 
 </details>

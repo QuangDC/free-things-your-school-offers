@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Canada
 
-**129 offers · 60 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**134 offers · 61 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to open it, then a field.
 
@@ -366,7 +366,7 @@ Press a school to open it, then a field.
 </details>
 
 <details>
-<summary><b>Kwantlen Polytechnic University</b> · 4 offers</summary>
+<summary><b>Kwantlen Polytechnic University</b> · 5 offers</summary>
 
 [School website](https://www.kpu.ca/) · [Edit this school](../schools/CA/kwantlen-polytechnic-university.toml)
 
@@ -382,6 +382,15 @@ Press a school to open it, then a field.
 </details>
 
 **For every student**
+
+<details>
+<summary>Papers, notes and storage · 1</summary>
+
+| What | What you get | Who | How to get it | Also for | Checked |
+|---|---|---|---|---|---|
+| [Microsoft 365](https://www.kpu.ca/design/fashion/equipment-software) | Microsoft Office apps such as Word, Excel and PowerPoint.<br>*See the page for the exact rules.* | Students. | See the link |  | 2026-12-30 🤖 |
+
+</details>
 
 <details>
 <summary>Laptops and equipment to borrow · 1</summary>
@@ -916,11 +925,25 @@ Press a school to open it, then a field.
 </details>
 
 <details>
-<summary><b>Southern Alberta Institute of Technology</b> · 1 offer</summary>
+<summary><b>Southern Alberta Institute of Technology</b> · 3 offers</summary>
 
 [School website](https://www.sait.ca/) · [Edit this school](../schools/CA/southern-alberta-institute-of-technology.toml)
 
+**For your field**
+
+*Business, economics and marketing*
+
+| What | What you get | Who | How to get it | Also for | Checked |
+|---|---|---|---|---|---|
+| [LinkedIn Learning](https://www.sait.ca/student-life/tech-tools-and-accounts/online-learning-tools-and-software) | Online video courses on business, software and creative skills.<br>*See the page for the exact rules.* | Students. | See the link | Help with classes, Finding a job | 2026-12-30 🤖 |
+
 **For every student**
+
+*Papers, notes and storage*
+
+| What | What you get | Who | How to get it | Also for | Checked |
+|---|---|---|---|---|---|
+| [Microsoft 365](https://www.sait.ca/student-life/tech-tools-and-accounts/online-learning-tools-and-software) | Microsoft Office apps such as Word, Excel and PowerPoint.<br>*The page does not say in so many words that it is free; check the rules there.* | Students. | See the link |  | 2026-12-30 🤖 |
 
 *Laptops and equipment to borrow*
 
@@ -1185,6 +1208,29 @@ Press a school to open it, then a field.
 | What | What you get | Who | How to get it | Also for | Checked |
 |---|---|---|---|---|---|
 | [Grammarly](https://www.upei.ca/accessibility/adaptive-technology) | Paid version of the writing assistant.<br>*See the page for the exact rules.* | Students. | See the link | AI tools | 2026-12-30 🤖 |
+
+</details>
+
+<details>
+<summary><b>University of Regina</b> · 2 offers</summary>
+
+[School website](https://www.uregina.ca/) · [Edit this school](../schools/CA/university-of-regina.toml)
+
+**For your field**
+
+*Engineering and architecture*
+
+| What | What you get | Who | How to get it | Also for | Checked |
+|---|---|---|---|---|---|
+| [ArcGIS](https://www.uregina.ca/is/software-downloads.html) | Make maps and analyse spatial data.<br>*The page does not say in so many words that it is free; check the rules there.* | Students. | See the link | Science, maths and data | 2026-12-30 🤖 |
+
+**For every student**
+
+*Papers, notes and storage*
+
+| What | What you get | Who | How to get it | Also for | Checked |
+|---|---|---|---|---|---|
+| [Microsoft 365](https://www.uregina.ca/is/index.html) | Microsoft Office apps such as Word, Excel and PowerPoint.<br>*See the page for the exact rules.* | Students. | See the link |  | 2026-12-30 🤖 |
 
 </details>
 

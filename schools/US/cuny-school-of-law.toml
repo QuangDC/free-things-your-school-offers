@@ -1,0 +1,13 @@
+name = "CUNY School of Law"
+country = "US"
+website = "https://www.law.cuny.edu/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office apps such as Word, Excel and PowerPoint."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.law.cuny.edu/it/tools-services-support/"
+checked = 2026-12-30
+found_by = "script"

@@ -31,3 +31,23 @@ limits = "The page does not say in so many words that it is free; check the rule
 source = "https://www.fau.edu/why-fau/first-gen/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Grammarly"
+category = "software"
+summary = "Paid version of the writing assistant."
+who = "Students and staff."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://helpdesk.fau.edu/TDClient/2061/Portal/KB/Article/128343/Campus-Licensed-Software"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Minitab"
+category = "software"
+summary = "Statistics software often used in quality and business courses."
+who = "Students and staff."
+limits = "See the page for the exact rules."
+source = "https://helpdesk.fau.edu/TDClient/2061/Portal/KB/Article/128343/Campus-Licensed-Software"
+checked = 2026-12-30
+found_by = "script"

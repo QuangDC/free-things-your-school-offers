@@ -31,3 +31,13 @@ limits = "The page does not say in so many words that it is free; check the rule
 source = "https://libguides.library.winthrop.edu/dacus/services/technology"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Mathematica"
+category = "software"
+summary = "Maths and computation notebooks."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.winthrop.edu/technology/student-laptops.aspx"
+checked = 2026-12-30
+found_by = "script"

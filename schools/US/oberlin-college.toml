@@ -1,0 +1,13 @@
+name = "Oberlin College"
+country = "US"
+website = "https://www.oberlin.edu/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office apps such as Word, Excel and PowerPoint."
+who = "Students and staff."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://www.oberlin.edu/cit/software-downloads"
+checked = 2026-12-30
+found_by = "script"

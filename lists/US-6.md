@@ -1,11 +1,121 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # United States
 
-**3131 offers · 1331 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**3228 offers · 1340 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 [Back to all schools in United States](US.md)
 
 Press a school to open it, then a field.
+
+<details>
+<summary><b>Johnston Community College</b> · 1 offer</summary>
+
+[School website](https://www.johnstoncc.edu/index.php) · [Edit this school](../schools/US/johnston-community-college.toml)
+
+**For every student**
+
+*Help with classes*
+
+| What | What you get | Who | How to get it | Also for | Checked |
+|---|---|---|---|---|---|
+| [Tutoring](https://www.johnstoncc.edu/student-support/academic-support/library-and-tutoring-services.html) | Tutoring outside class to help with your courses.<br>*See the page for the exact rules.* | Students. | See the link |  | 2026-12-30 🤖 |
+
+</details>
+
+<details>
+<summary><b>Joliet Junior College</b> · 2 offers</summary>
+
+[School website](https://jjc.edu/) · [Edit this school](../schools/US/joliet-junior-college.toml)
+
+**For every student**
+
+*Help with classes*
+
+| What | What you get | Who | How to get it | Also for | Checked |
+|---|---|---|---|---|---|
+| [Tutoring](https://jjc.edu/student-resources/tutoring-learning-center) | Tutoring outside class to help with your courses.<br>*See the page for the exact rules.* | Students. | See the link |  | 2026-12-30 🤖 |
+
+*Health, counselling and gym*
+
+| What | What you get | Who | How to get it | Also for | Checked |
+|---|---|---|---|---|---|
+| [Campus gym](https://jjc.edu/about-jjc/places-interest/fitness-center) | Use of the campus fitness or recreation center.<br>*See the page for the exact rules.* | Students and staff. | See the link |  | 2026-12-30 🤖 |
+
+</details>
+
+<details>
+<summary><b>Jones County Junior College</b> · 2 offers</summary>
+
+[School website](https://www.jcjc.edu/) · [Edit this school](../schools/US/jones-county-junior-college.toml)
+
+**For every student**
+
+*Help with classes*
+
+| What | What you get | Who | How to get it | Also for | Checked |
+|---|---|---|---|---|---|
+| [Tutoring](https://www.jcjc.edu/library/) | Tutoring outside class to help with your courses.<br>*See the page for the exact rules.* | Students. | See the link |  | 2026-12-30 🤖 |
+
+*Health, counselling and gym*
+
+| What | What you get | Who | How to get it | Also for | Checked |
+|---|---|---|---|---|---|
+| [Counselling](https://www.jcjc.edu/counseling/) | Talk with a counsellor through the school.<br>*See the page for the exact rules.* | Students. | See the link |  | 2026-12-30 🤖 |
+
+</details>
+
+<details>
+<summary><b>Kalamazoo College</b> · 1 offer</summary>
+
+[School website](https://www.kzoo.edu/) · [Edit this school](../schools/US/kalamazoo-college.toml)
+
+**For every student**
+
+*Health, counselling and gym*
+
+| What | What you get | Who | How to get it | Also for | Checked |
+|---|---|---|---|---|---|
+| [Counselling](https://www.kzoo.edu/student-life/being-well-at-k/student-counseling-services/) | Talk with a counsellor through the school.<br>*See the page for the exact rules.* | Students. | See the link |  | 2026-12-30 🤖 |
+
+</details>
+
+<details>
+<summary><b>Kalamazoo Valley Community College</b> · 2 offers</summary>
+
+[School website](https://www.kvcc.edu/) · [Edit this school](../schools/US/kalamazoo-valley-community-college.toml)
+
+**For your field**
+
+*Design, art, film and media*
+
+| What | What you get | Who | How to get it | Also for | Checked |
+|---|---|---|---|---|---|
+| [Camera and equipment loans](https://libguides.kvcc.edu/borrowing) | Borrow equipment such as cameras, projectors or calculators.<br>*The page does not say in so many words that it is free; check the rules there.* | Students. | See the link | Laptops and equipment to borrow | 2026-12-30 🤖 |
+
+**For every student**
+
+*Laptops and equipment to borrow*
+
+| What | What you get | Who | How to get it | Also for | Checked |
+|---|---|---|---|---|---|
+| [Laptops for students](https://libguides.kvcc.edu/borrowing) | Laptops provided by the school.<br>*The page does not say in so many words that it is free; check the rules there.* | Students. | See the link |  | 2026-12-30 🤖 |
+
+</details>
+
+<details>
+<summary><b>Kankakee Community College</b> · 1 offer</summary>
+
+[School website](https://www.kcc.edu/) · [Edit this school](../schools/US/kankakee-community-college.toml)
+
+**For every student**
+
+*Help with classes*
+
+| What | What you get | Who | How to get it | Also for | Checked |
+|---|---|---|---|---|---|
+| [Tutoring](https://www.kcc.edu/library/tutoring/) | Tutoring outside class to help with your courses.<br>*See the page for the exact rules.* | Students. | See the link |  | 2026-12-30 🤖 |
+
+</details>
 
 <details>
 <summary><b>Kansas City Kansas Community College</b> · 2 offers</summary>
@@ -2164,11 +2274,20 @@ Press a school to open it, then a field.
 </details>
 
 <details>
-<summary><b>Madison Area Technical College</b> (Madison College) · 6 offers</summary>
+<summary><b>Madison Area Technical College</b> (Madison College) · 7 offers</summary>
 
 [School website](https://madisoncollege.edu) · [Edit this school](../schools/US/madison-area-technical-college.toml)
 
 **For every student**
+
+<details>
+<summary>Papers, notes and storage · 1</summary>
+
+| What | What you get | Who | How to get it | Also for | Checked |
+|---|---|---|---|---|---|
+| [Microsoft 365](https://libguides.madisoncollege.edu/technology/software) | Microsoft Office apps such as Word, Excel and PowerPoint.<br>*See the page for the exact rules.* | Students and staff. | See the link |  | 2026-12-30 🤖 |
+
+</details>
 
 <details>
 <summary>Laptops and equipment to borrow · 1</summary>
@@ -2415,101 +2534,5 @@ Press a school to open it, then a field.
 | What | What you get | Who | How to get it | Also for | Checked |
 |---|---|---|---|---|---|
 | [Counselling](https://www.marshall.edu/counseling/) | Talk with a counsellor through the school.<br>*See the page for the exact rules.* | Students. | See the link |  | 2026-12-30 🤖 |
-
-</details>
-
-<details>
-<summary><b>Martin Community College</b> · 1 offer</summary>
-
-[School website](https://www.martincc.edu/) · [Edit this school](../schools/US/martin-community-college.toml)
-
-**For every student**
-
-*Help with classes*
-
-| What | What you get | Who | How to get it | Also for | Checked |
-|---|---|---|---|---|---|
-| [Tutoring](https://www.martincc.edu/student-resources/tutoring/) | Tutoring outside class to help with your courses.<br>*See the page for the exact rules.* | Students. | See the link |  | 2026-12-30 🤖 |
-
-</details>
-
-<details>
-<summary><b>Martin Luther College</b> · 1 offer</summary>
-
-[School website](https://mlc-wels.edu/) · [Edit this school](../schools/US/martin-luther-college.toml)
-
-**For every student**
-
-*Health, counselling and gym*
-
-| What | What you get | Who | How to get it | Also for | Checked |
-|---|---|---|---|---|---|
-| [Campus gym](https://mlc-wels.edu/student-life/residential-life/) | Use of the campus fitness or recreation center.<br>*See the page for the exact rules.* | Students. | See the link |  | 2026-12-30 🤖 |
-
-</details>
-
-<details>
-<summary><b>Maryland Institute College of Arts</b> · 1 offer</summary>
-
-[School website](https://www.mica.edu/) · [Edit this school](../schools/US/maryland-institute-college-of-arts.toml)
-
-**For every student**
-
-*Getting around*
-
-| What | What you get | Who | How to get it | Also for | Checked |
-|---|---|---|---|---|---|
-| [Bus, shuttle or transit rides](https://www.mica.edu/campus-life-and-resources/shuttles/) | Rides on a campus shuttle or local public transport.<br>*See the page for the exact rules.* | Students. | See the link |  | 2026-12-30 🤖 |
-
-</details>
-
-<details>
-<summary><b>Marymount University</b> · 1 offer</summary>
-
-[School website](https://marymount.edu/) · [Edit this school](../schools/US/marymount-university.toml)
-
-**For every student**
-
-*Getting around*
-
-| What | What you get | Who | How to get it | Also for | Checked |
-|---|---|---|---|---|---|
-| [Bus, shuttle or transit rides](https://marymount.edu/student-life/auxiliary-services/transportation/) | Rides on a campus shuttle or local public transport.<br>*See the page for the exact rules.* | Students. | See the link |  | 2026-12-30 🤖 |
-
-</details>
-
-<details>
-<summary><b>Maryville College</b> · 1 offer</summary>
-
-[School website](https://www.maryvillecollege.edu/) · [Edit this school](../schools/US/maryville-college.toml)
-
-**For every student**
-
-*Health, counselling and gym*
-
-| What | What you get | Who | How to get it | Also for | Checked |
-|---|---|---|---|---|---|
-| [Counselling](https://www.maryvillecollege.edu/campus-life/mccares/) | Talk with a counsellor through the school.<br>*See the page for the exact rules.* | Students. | See the link |  | 2026-12-30 🤖 |
-
-</details>
-
-<details>
-<summary><b>Maryville University</b> · 2 offers</summary>
-
-[School website](https://www.maryville.edu/) · [Edit this school](../schools/US/maryville-university.toml)
-
-**For every student**
-
-*Laptops and equipment to borrow*
-
-| What | What you get | Who | How to get it | Also for | Checked |
-|---|---|---|---|---|---|
-| [Laptops for students](https://www.maryville.edu/technology-requirements/) | Laptops provided by the school.<br>*The page does not say in so many words that it is free; check the rules there.* | Students. | See the link |  | 2026-12-30 🤖 |
-
-*Help with classes*
-
-| What | What you get | Who | How to get it | Also for | Checked |
-|---|---|---|---|---|---|
-| [Tutoring](https://www.maryville.edu/fye/peer-tutoring/) | Tutoring outside class to help with your courses.<br>*See the page for the exact rules.* | Students. | See the link |  | 2026-12-30 🤖 |
 
 </details>

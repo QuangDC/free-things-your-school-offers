@@ -1,13 +1,13 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # United States
 
-**3131 offers · 1331 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**3228 offers · 1340 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to go to its page. The number is how many offers it has.
 
 - [A.T. Still University](US-1.md) · 1
 - [Abraham Baldwin Agricultural College](US-1.md) · 2
-- [Adelphi University](US-1.md) · 3
+- [Adelphi University](US-1.md) · 4
 - [Adirondack Community College](US-1.md) · 4
 - [Aiken Technical College](US-1.md) · 1
 - [Alabama A&M University](US-1.md) · 2
@@ -53,7 +53,7 @@ Press a school to go to its page. The number is how many offers it has.
 - [Auburn University at Montgomery](US-1.md) · 2
 - [Augsburg University](US-1.md) · 3
 - [Augusta Technical College](US-1.md) · 2
-- [Augusta University](US-1.md) · 2
+- [Augusta University](US-1.md) · 3
 - [Augustana College](US-1.md) · 2
 - [Aurora University](US-1.md) · 3
 - [Austin College](US-1.md) · 1
@@ -76,7 +76,7 @@ Press a school to go to its page. The number is how many offers it has.
 - [Bellevue University](US-1.md) · 3
 - [Belmont University](US-1.md) · 1
 - [Beloit College](US-1.md) · 2
-- [Bemidji State University](US-1.md) · 2
+- [Bemidji State University](US-1.md) · 3
 - [Benedict College](US-1.md) · 1
 - [Benedictine College](US-1.md) · 1
 - [Bentley University](US-1.md) · 2
@@ -101,10 +101,11 @@ Press a school to go to its page. The number is how many offers it has.
 - [Bluegrass Community and Technical College](US-1.md) · 3
 - [Bluffton University](US-1.md) · 1
 - [Boise State University](US-1.md) · 5
+- [Boston College](US-1.md) · 5
 - [Boston University](US-1.md) · 1
 - [Bowdoin College](US-1.md) · 1
 - [Bowling Green State University](US-1.md) · 3
-- [Bradley University](US-1.md) · 1
+- [Bradley University](US-2.md) · 4
 - [Brescia University](US-2.md) · 3
 - [Bridgewater State University](US-2.md) · 3
 - [Brigham Young University](US-2.md) · 1
@@ -115,6 +116,7 @@ Press a school to go to its page. The number is how many offers it has.
 - [Broward College](US-2.md) · 3
 - [Brunswick Community College](US-2.md) · 1
 - [Bryn Mawr College](US-2.md) · 2
+- [Bucknell University](US-2.md) · 1
 - [Bucks County Community College](US-2.md) · 1
 - [Buena Vista University](US-2.md) · 1
 - [Bunker Hill Community College](US-2.md) · 2
@@ -133,14 +135,14 @@ Press a school to go to its page. The number is how many offers it has.
 - [California State University](US-2.md) · 2
 - [California State University Channel Islands](US-2.md) · 1
 - [California State University Monterey Bay](US-2.md) · 1
-- [California State University Stanislaus](US-2.md) · 3
+- [California State University Stanislaus](US-2.md) · 4
 - [California State University, Bakersfield](US-2.md) · 2
 - [California State University, Chico](US-2.md) · 4
 - [California State University, Fresno](US-2.md) · 3
 - [California State University, Long Beach](US-2.md) · 4
 - [California State University, Northridge](US-2.md) · 4
-- [California State University, Sacramento](US-2.md) · 2
-- [California State University, San Bernardino](US-2.md) · 4
+- [California State University, Sacramento](US-2.md) · 3
+- [California State University, San Bernardino](US-2.md) · 5
 - [California State University, San Marcos](US-2.md) · 5
 - [Calvin University](US-2.md) · 1
 - [Camden County College](US-2.md) · 2
@@ -162,7 +164,7 @@ Press a school to go to its page. The number is how many offers it has.
 - [Carroll University](US-2.md) · 1
 - [Carson-Newman University](US-2.md) · 4
 - [Carteret Community College](US-2.md) · 5
-- [Carthage College](US-2.md) · 1
+- [Carthage College](US-2.md) · 3
 - [Cascadia College](US-2.md) · 4
 - [Catawba College](US-2.md) · 2
 - [Catawba Valley Community College](US-2.md) · 1
@@ -183,7 +185,7 @@ Press a school to go to its page. The number is how many offers it has.
 - [Central Washington University](US-2.md) · 1
 - [Central Wyoming College](US-2.md) · 3
 - [Centre College](US-2.md) · 2
-- [Century College](US-2.md) · 1
+- [Century College](US-2.md) · 2
 - [Cerro Coso Community College](US-2.md) · 1
 - [Chabot College](US-2.md) · 1
 - [Chadron State College](US-2.md) · 3
@@ -203,8 +205,8 @@ Press a school to go to its page. The number is how many offers it has.
 - [Claremont McKenna College](US-2.md) · 3
 - [Clarendon College](US-2.md) · 3
 - [Clark Atlanta University](US-2.md) · 1
-- [Clark State College](US-2.md) · 3
-- [Clark University](US-2.md) · 2
+- [Clark State College](US-3.md) · 3
+- [Clark University](US-3.md) · 2
 - [Clarkson University](US-3.md) · 4
 - [Clemson University](US-3.md) · 1
 - [Cleveland State Community College](US-3.md) · 2
@@ -217,7 +219,7 @@ Press a school to go to its page. The number is how many offers it has.
 - [Coker University](US-3.md) · 2
 - [Colby Community College](US-3.md) · 3
 - [Cold Spring Harbor Laboratory](US-3.md) · 1
-- [Colgate University](US-3.md) · 1
+- [Colgate University](US-3.md) · 8
 - [College of Charleston](US-3.md) · 4
 - [College of Eastern Utah](US-3.md) · 1
 - [College of Lake County](US-3.md) · 1
@@ -258,19 +260,21 @@ Press a school to go to its page. The number is how many offers it has.
 - [Contra Costa College](US-3.md) · 6
 - [Cooper Union for the Advancement of Science and Art](US-3.md) · 1
 - [Copiah-Lincoln Community College](US-3.md) · 1
+- [Cornell University](US-3.md) · 1
 - [Craven Community College](US-3.md) · 1
 - [Crowder College](US-3.md) · 1
 - [Cuesta College](US-3.md) · 3
 - [CUNY Baruch College](US-3.md) · 4
 - [CUNY Borough of Manhattan Community College](US-3.md) · 2
 - [CUNY Brooklyn College](US-3.md) · 2
-- [CUNY City Tech](US-3.md) · 2
+- [CUNY City Tech](US-3.md) · 3
 - [CUNY College of Staten Island](US-3.md) · 4
 - [CUNY Hostos Community College](US-3.md) · 1
 - [CUNY John Jay College of Criminal Justice](US-3.md) · 3
 - [CUNY Kingsborough Community College](US-3.md) · 5
 - [CUNY Lehman College](US-3.md) · 1
 - [CUNY Medgar Evers College](US-3.md) · 2
+- [CUNY School of Law](US-3.md) · 1
 - [CUNY York College](US-3.md) · 1
 - [Cuyahoga Community College District](US-3.md) · 4
 - [Cuyamaca College](US-3.md) · 2
@@ -293,23 +297,24 @@ Press a school to go to its page. The number is how many offers it has.
 - [Delaware County Community College](US-3.md) · 2
 - [Delgado Community College](US-3.md) · 3
 - [Delta College](US-3.md) · 6
+- [DePaul University](US-3.md) · 2
 - [DePauw University](US-3.md) · 1
 - [Diablo Valley College](US-3.md) · 6
 - [Dickinson State University](US-3.md) · 2
 - [Dodge City Community College](US-3.md) · 2
-- [Dominican College](US-3.md) · 1
+- [Dominican College](US-3.md) · 2
 - [Dominican University](US-3.md) · 2
 - [Drake University](US-3.md) · 2
-- [Drexel University](US-3.md) · 6
-- [Duke University](US-3.md) · 4
-- [Duquesne University](US-3.md) · 1
-- [Durham Technical Community College](US-3.md) · 4
-- [Dutchess Community College](US-3.md) · 2
+- [Drexel University](US-4.md) · 6
+- [Duke University](US-4.md) · 4
+- [Duquesne University](US-4.md) · 1
+- [Durham Technical Community College](US-4.md) · 4
+- [Dutchess Community College](US-4.md) · 2
 - [Earlham College](US-4.md) · 3
 - [East Carolina University](US-4.md) · 1
 - [East Central College](US-4.md) · 5
 - [East Mississippi Community College](US-4.md) · 1
-- [Eastern Arizona College](US-4.md) · 2
+- [Eastern Arizona College](US-4.md) · 3
 - [Eastern Florida State College](US-4.md) · 2
 - [Eastern Illinois University](US-4.md) · 4
 - [Eastern Iowa Community College District](US-4.md) · 2
@@ -325,7 +330,7 @@ Press a school to go to its page. The number is how many offers it has.
 - [Edgewood University](US-4.md) · 1
 - [Edison State Community College](US-4.md) · 3
 - [El Camino College-Compton Center](US-4.md) · 3
-- [El Camino Community College District](US-4.md) · 1
+- [El Camino Community College District](US-4.md) · 2
 - [Elgin Community College](US-4.md) · 1
 - [Elizabethtown College](US-4.md) · 1
 - [Elms College](US-4.md) · 2
@@ -333,6 +338,7 @@ Press a school to go to its page. The number is how many offers it has.
 - [Emerson College](US-4.md) · 2
 - [Emmanuel College](US-4.md) · 2
 - [Emory & Henry University](US-4.md) · 1
+- [Emory University](US-4.md) · 1
 - [Emporia State University](US-4.md) · 1
 - [Endicott College](US-4.md) · 3
 - [Erie Community College](US-4.md) · 1
@@ -348,7 +354,7 @@ Press a school to go to its page. The number is how many offers it has.
 - [Flint Hills Technical College](US-4.md) · 1
 - [Florence Darlington Technical College](US-4.md) · 3
 - [Florida Agricultural and Mechanical University](US-4.md) · 3
-- [Florida Atlantic University](US-4.md) · 3
+- [Florida Atlantic University](US-4.md) · 5
 - [Florida Gulf Coast University](US-4.md) · 1
 - [Florida International University](US-4.md) · 3
 - [Florida Polytechnic University](US-4.md) · 1
@@ -360,7 +366,7 @@ Press a school to go to its page. The number is how many offers it has.
 - [Fontbonne University](US-4.md) · 1
 - [Foothill College](US-4.md) · 5
 - [Forsyth Technical Community College](US-4.md) · 2
-- [Fort Hays State University](US-4.md) · 4
+- [Fort Hays State University](US-4.md) · 6
 - [Fort Scott Community College](US-4.md) · 1
 - [Fox Valley Technical College](US-4.md) · 6
 - [Frank Phillips College](US-4.md) · 2
@@ -385,7 +391,7 @@ Press a school to go to its page. The number is how many offers it has.
 - [George Fox University](US-4.md) · 1
 - [George Mason University](US-4.md) · 2
 - [Georgetown University](US-4.md) · 2
-- [Georgia College & State University](US-4.md) · 4
+- [Georgia College & State University](US-4.md) · 6
 - [Georgia Gwinnett College](US-4.md) · 2
 - [Georgia Highlands College](US-4.md) · 1
 - [Georgia Institute of Technology](US-4.md) · 4
@@ -399,12 +405,12 @@ Press a school to go to its page. The number is how many offers it has.
 - [Golden Gate University](US-4.md) · 1
 - [Golden West College](US-4.md) · 5
 - [Goldey-Beacom College](US-4.md) · 3
-- [Graceland University](US-4.md) · 1
-- [Grand Rapids Community College](US-4.md) · 6
-- [Grand Valley State University](US-4.md) · 3
-- [Grand View University](US-4.md) · 2
-- [Grays Harbor College](US-4.md) · 2
-- [Grayson College](US-4.md) · 2
+- [Graceland University](US-5.md) · 1
+- [Grand Rapids Community College](US-5.md) · 6
+- [Grand Valley State University](US-5.md) · 3
+- [Grand View University](US-5.md) · 2
+- [Grays Harbor College](US-5.md) · 2
+- [Grayson College](US-5.md) · 2
 - [Great Bay Community College](US-5.md) · 1
 - [Great Falls College Montana State University](US-5.md) · 1
 - [Green River College](US-5.md) · 3
@@ -455,7 +461,7 @@ Press a school to go to its page. The number is how many offers it has.
 - [Howard University](US-5.md) · 2
 - [Hudson County Community College](US-5.md) · 4
 - [Hudson Valley Community College](US-5.md) · 4
-- [Humboldt State University](US-5.md) · 5
+- [Humboldt State University](US-5.md) · 6
 - [Hunter College, City University of New York](US-5.md) · 1
 - [Huntingdon College](US-5.md) · 2
 - [Huntington University](US-5.md) · 1
@@ -487,7 +493,7 @@ Press a school to go to its page. The number is how many offers it has.
 - [Jacksonville College-Main Campus](US-5.md) · 1
 - [Jacksonville State University](US-5.md) · 3
 - [James A Rhodes State College](US-5.md) · 5
-- [James Madison University](US-5.md) · 4
+- [James Madison University](US-5.md) · 5
 - [James Sprunt Community College](US-5.md) · 1
 - [Jamestown Community College](US-5.md) · 2
 - [Jefferson College](US-5.md) · 4
@@ -499,12 +505,12 @@ Press a school to go to its page. The number is how many offers it has.
 - [John Brown University](US-5.md) · 1
 - [John Wood Community College](US-5.md) · 3
 - [Johnson C. Smith University](US-5.md) · 3
-- [Johnston Community College](US-5.md) · 1
-- [Joliet Junior College](US-5.md) · 2
-- [Jones County Junior College](US-5.md) · 2
-- [Kalamazoo College](US-5.md) · 1
-- [Kalamazoo Valley Community College](US-5.md) · 2
-- [Kankakee Community College](US-5.md) · 1
+- [Johnston Community College](US-6.md) · 1
+- [Joliet Junior College](US-6.md) · 2
+- [Jones County Junior College](US-6.md) · 2
+- [Kalamazoo College](US-6.md) · 1
+- [Kalamazoo Valley Community College](US-6.md) · 2
+- [Kankakee Community College](US-6.md) · 1
 - [Kansas City Kansas Community College](US-6.md) · 2
 - [Kansas State University](US-6.md) · 4
 - [Kansas Wesleyan University](US-6.md) · 1
@@ -588,7 +594,7 @@ Press a school to go to its page. The number is how many offers it has.
 - [Lyon College](US-6.md) · 1
 - [Macalester College](US-6.md) · 3
 - [Macomb Community College](US-6.md) · 2
-- [Madison Area Technical College](US-6.md) · 6
+- [Madison Area Technical College](US-6.md) · 7
 - [Malone University](US-6.md) · 1
 - [Manchester Community College NH](US-6.md) · 2
 - [Manhattan Area Technical College](US-6.md) · 1
@@ -599,12 +605,12 @@ Press a school to go to its page. The number is how many offers it has.
 - [Marist University](US-6.md) · 1
 - [Marquette University](US-6.md) · 4
 - [Marshall University](US-6.md) · 2
-- [Martin Community College](US-6.md) · 1
-- [Martin Luther College](US-6.md) · 1
-- [Maryland Institute College of Arts](US-6.md) · 1
-- [Marymount University](US-6.md) · 1
-- [Maryville College](US-6.md) · 1
-- [Maryville University](US-6.md) · 2
+- [Martin Community College](US-7.md) · 1
+- [Martin Luther College](US-7.md) · 1
+- [Maryland Institute College of Arts](US-7.md) · 1
+- [Marymount University](US-7.md) · 1
+- [Maryville College](US-7.md) · 1
+- [Maryville University](US-7.md) · 2
 - [Marywood University](US-7.md) · 1
 - [Massachusetts Bay Community College](US-7.md) · 2
 - [Massachusetts Institute of Technology](US-7.md) · 6
@@ -634,7 +640,7 @@ Press a school to go to its page. The number is how many offers it has.
 - [Mid-State Technical College](US-7.md) · 4
 - [Middle Georgia State University](US-7.md) · 1
 - [Middle Tennessee State University](US-7.md) · 4
-- [Middlebury College](US-7.md) · 2
+- [Middlebury College](US-7.md) · 5
 - [Middlesex Community College](US-7.md) · 1
 - [Midlands Technical College](US-7.md) · 2
 - [Midwestern University](US-7.md) · 1
@@ -699,12 +705,12 @@ Press a school to go to its page. The number is how many offers it has.
 - [Nazareth University](US-7.md) · 1
 - [Nebraska Indian Community College](US-7.md) · 1
 - [Nebraska Wesleyan University](US-7.md) · 3
-- [Neumann University](US-7.md) · 1
-- [Nevada System of Higher Education](US-7.md) · 1
-- [New College of Florida](US-7.md) · 1
-- [New Jersey City University](US-7.md) · 2
-- [New Jersey Institute of Technology](US-7.md) · 3
-- [New Mexico Junior College](US-7.md) · 2
+- [Neumann University](US-8.md) · 1
+- [Nevada System of Higher Education](US-8.md) · 1
+- [New College of Florida](US-8.md) · 1
+- [New Jersey City University](US-8.md) · 2
+- [New Jersey Institute of Technology](US-8.md) · 3
+- [New Mexico Junior College](US-8.md) · 2
 - [New Mexico Military Institute](US-8.md) · 1
 - [New Mexico State University](US-8.md) · 1
 - [New River Community and Technical College](US-8.md) · 1
@@ -720,14 +726,14 @@ Press a school to go to its page. The number is how many offers it has.
 - [Normandale \|\| Normandale Community College](US-8.md) · 4
 - [North American University](US-8.md) · 2
 - [North Arkansas College](US-8.md) · 1
-- [North Carolina Agricultural and Technical State University](US-8.md) · 5
+- [North Carolina Agricultural and Technical State University](US-8.md) · 6
 - [North Carolina Central University](US-8.md) · 3
 - [North Carolina Wesleyan University](US-8.md) · 3
 - [North Central Michigan College](US-8.md) · 2
 - [North Central State College](US-8.md) · 1
 - [North Central Texas College](US-8.md) · 1
 - [North Country Community College](US-8.md) · 2
-- [North Dakota State College of Science](US-8.md) · 2
+- [North Dakota State College of Science](US-8.md) · 3
 - [North Dakota State University](US-8.md) · 6
 - [North Georgia Technical College](US-8.md) · 1
 - [North Hennepin Community College](US-8.md) · 4
@@ -746,9 +752,9 @@ Press a school to go to its page. The number is how many offers it has.
 - [Northern Arizona University](US-8.md) · 4
 - [Northern Essex Community College](US-8.md) · 4
 - [Northern Illinois University](US-8.md) · 6
-- [Northern Kentucky University](US-8.md) · 2
+- [Northern Kentucky University](US-8.md) · 3
 - [Northern Maine Community College](US-8.md) · 1
-- [Northern Michigan University](US-8.md) · 3
+- [Northern Michigan University](US-8.md) · 4
 - [Northern Oklahoma College](US-8.md) · 2
 - [Northern State University](US-8.md) · 1
 - [Northern Virginia Community College](US-8.md) · 2
@@ -772,6 +778,7 @@ Press a school to go to its page. The number is how many offers it has.
 - [Oakland Community College](US-8.md) · 2
 - [Oakland University](US-8.md) · 4
 - [Oakton College](US-8.md) · 3
+- [Oberlin College](US-8.md) · 1
 - [Occidental College](US-8.md) · 2
 - [Ocean County College](US-8.md) · 3
 - [Ogeechee Technical College](US-8.md) · 2
@@ -798,22 +805,22 @@ Press a school to go to its page. The number is how many offers it has.
 - [Palomar College](US-8.md) · 2
 - [Pamlico Community College](US-8.md) · 2
 - [Panola College](US-8.md) · 1
-- [Park University](US-8.md) · 3
-- [Parker University](US-8.md) · 3
-- [Parkland College](US-8.md) · 3
-- [Pasadena City College](US-8.md) · 6
-- [Pasco-Hernando State College](US-8.md) · 3
-- [Patrick & Henry Community College](US-8.md) · 1
-- [Paul D Camp Community College](US-8.md) · 2
+- [Park University](US-9.md) · 3
+- [Parker University](US-9.md) · 3
+- [Parkland College](US-9.md) · 3
+- [Pasadena City College](US-9.md) · 6
+- [Pasco-Hernando State College](US-9.md) · 3
+- [Patrick & Henry Community College](US-9.md) · 1
+- [Paul D Camp Community College](US-9.md) · 2
 - [Peace College](US-9.md) · 3
 - [Pearl River Community College](US-9.md) · 2
 - [Pennsylvania College of Technology](US-9.md) · 2
 - [Pennsylvania Highlands Community College](US-9.md) · 2
-- [Pennsylvania State University](US-9.md) · 5
+- [Pennsylvania State University](US-9.md) · 6
 - [Pensacola Christian College](US-9.md) · 1
 - [Pensacola State College](US-9.md) · 1
 - [Pepperdine University](US-9.md) · 1
-- [Philadelphia College of Osteopathic Medicine](US-9.md) · 2
+- [Philadelphia College of Osteopathic Medicine](US-9.md) · 3
 - [Phillips Community College of the University of Arkansas](US-9.md) · 1
 - [Piedmont Community College](US-9.md) · 3
 - [Piedmont Technical College](US-9.md) · 4
@@ -828,6 +835,7 @@ Press a school to go to its page. The number is how many offers it has.
 - [Portland Community College](US-9.md) · 4
 - [Portland State University](US-9.md) · 4
 - [Pratt Community College](US-9.md) · 4
+- [Pratt Institute](US-9.md) · 1
 - [Presbyterian College](US-9.md) · 1
 - [Pueblo Community College](US-9.md) · 5
 - [Purdue University](US-9.md) · 1
@@ -870,7 +878,7 @@ Press a school to go to its page. The number is how many offers it has.
 - [Robert Morris University](US-9.md) · 2
 - [Robeson Community College](US-9.md) · 2
 - [Rochester Community and Technical College](US-9.md) · 2
-- [Rochester Institute of Technology](US-9.md) · 5
+- [Rochester Institute of Technology](US-9.md) · 10
 - [Rock Valley College](US-9.md) · 7
 - [Rockford University](US-9.md) · 1
 - [Rockingham Community College](US-9.md) · 2
@@ -893,25 +901,25 @@ Press a school to go to its page. The number is how many offers it has.
 - [Saint Edward's University](US-9.md) · 3
 - [Saint John's University (NY)](US-9.md) · 1
 - [Saint Joseph's University](US-9.md) · 1
-- [Saint Leo University](US-9.md) · 1
+- [Saint Leo University](US-9.md) · 2
 - [Saint Louis University](US-9.md) · 2
 - [Saint Mary's University of Minnesota](US-9.md) · 1
 - [Saint Paul College](US-9.md) · 3
-- [Saint Vincent College](US-9.md) · 1
-- [Saint Xavier University](US-9.md) · 1
-- [Salem Community College](US-9.md) · 1
-- [Salisbury University](US-9.md) · 2
-- [Salish Kootenai College](US-9.md) · 1
-- [Salt Lake Community College](US-9.md) · 4
-- [Samford University](US-9.md) · 2
-- [Sampson Community College](US-9.md) · 2
+- [Saint Vincent College](US-10.md) · 1
+- [Saint Xavier University](US-10.md) · 1
+- [Salem Community College](US-10.md) · 1
+- [Salisbury University](US-10.md) · 2
+- [Salish Kootenai College](US-10.md) · 1
+- [Salt Lake Community College](US-10.md) · 4
+- [Samford University](US-10.md) · 2
+- [Sampson Community College](US-10.md) · 2
 - [San Diego City College](US-10.md) · 6
 - [San Diego Mesa College](US-10.md) · 2
 - [San Diego Miramar College](US-10.md) · 2
 - [San Diego State University](US-10.md) · 2
 - [San Jose City College](US-10.md) · 2
 - [San José State University](US-10.md) · 4
-- [San Juan College](US-10.md) · 5
+- [San Juan College](US-10.md) · 6
 - [Sandhills Community College](US-10.md) · 2
 - [Santa Ana College](US-10.md) · 2
 - [Santa Barbara City College](US-10.md) · 3
@@ -935,7 +943,7 @@ Press a school to go to its page. The number is how many offers it has.
 - [Shawnee Community College](US-10.md) · 2
 - [Shawnee State University](US-10.md) · 1
 - [Shelton State Community College](US-10.md) · 2
-- [Shippensburg University of Pennsylvania](US-10.md) · 2
+- [Shippensburg University of Pennsylvania](US-10.md) · 7
 - [Shoreline Community College](US-10.md) · 2
 - [Shorter College](US-10.md) · 1
 - [Siena University](US-10.md) · 1
@@ -949,14 +957,14 @@ Press a school to go to its page. The number is how many offers it has.
 - [Snead State Community College](US-10.md) · 2
 - [Somerset Community College](US-10.md) · 6
 - [South Central College](US-10.md) · 4
-- [South Dakota State University](US-10.md) · 4
+- [South Dakota State University](US-10.md) · 6
 - [South Florida State College](US-10.md) · 2
 - [South Piedmont Community College](US-10.md) · 2
 - [South Plains College](US-10.md) · 2
 - [South Suburban College](US-10.md) · 4
 - [Southeast Arkansas College](US-10.md) · 1
 - [Southeast Community College Area](US-10.md) · 1
-- [Southeast Missouri State University](US-10.md) · 2
+- [Southeast Missouri State University](US-10.md) · 4
 - [Southeast Technical College](US-10.md) · 4
 - [Southeastern Community College](US-10.md) · 1
 - [Southeastern Community College (sccnc.edu)](US-10.md) · 3
@@ -997,15 +1005,15 @@ Press a school to go to its page. The number is how many offers it has.
 - [St. Cloud Technical & Community College](US-10.md) · 4
 - [St. Francis College](US-10.md) · 1
 - [St. Joseph College (CT)](US-10.md) · 1
-- [St. Lawrence University](US-10.md) · 2
-- [St. Mary's College of Maryland](US-10.md) · 1
-- [St. Mary's University](US-10.md) · 1
-- [St. Petersburg College](US-10.md) · 3
-- [St. Thomas University](US-10.md) · 2
-- [Stanford University](US-10.md) · 2
-- [Stark State College](US-10.md) · 1
-- [State University of New York at Albany](US-10.md) · 1
-- [State University of New York at Farmingdale](US-11.md) · 1
+- [St. Lawrence University](US-11.md) · 2
+- [St. Mary's College of Maryland](US-11.md) · 1
+- [St. Mary's University](US-11.md) · 1
+- [St. Petersburg College](US-11.md) · 3
+- [St. Thomas University](US-11.md) · 2
+- [Stanford University](US-11.md) · 2
+- [Stark State College](US-11.md) · 1
+- [State University of New York at Albany](US-11.md) · 1
+- [State University of New York at Farmingdale](US-11.md) · 3
 - [State University of New York at Oneonta](US-11.md) · 2
 - [State University of New York at Oswego](US-11.md) · 1
 - [State University of New York at Plattsburgh](US-11.md) · 3
@@ -1056,7 +1064,7 @@ Press a school to go to its page. The number is how many offers it has.
 - [Texas State University](US-11.md) · 3
 - [Texas Tech University-Health Sciences Center](US-11.md) · 2
 - [Texas Wesleyan University](US-11.md) · 3
-- [Texas Woman's University](US-11.md) · 4
+- [Texas Woman's University](US-11.md) · 5
 - [Thaddeus Stevens College of Technology](US-11.md) · 2
 - [The Catholic University of America](US-11.md) · 1
 - [The Citadel](US-11.md) · 3
@@ -1064,13 +1072,13 @@ Press a school to go to its page. The number is how many offers it has.
 - [The Medical University of South Carolina](US-11.md) · 2
 - [The Pennsylvania Institute of Technology](US-11.md) · 1
 - [The University of Alabama](US-11.md) · 3
-- [The University of Arizona](US-11.md) · 4
+- [The University of Arizona](US-11.md) · 7
 - [The University of Baltimore](US-11.md) · 1
 - [The University of Iowa](US-11.md) · 1
 - [The University of Kansas](US-11.md) · 1
 - [The University of Maryland, Baltimore](US-11.md) · 3
 - [The University of Memphis](US-11.md) · 4
-- [The University of New Mexico](US-11.md) · 2
+- [The University of New Mexico](US-11.md) · 4
 - [The University of North Carolina at Greensboro](US-11.md) · 3
 - [The University of Oklahoma](US-11.md) · 1
 - [The University of Olivet](US-11.md) · 1
@@ -1078,7 +1086,7 @@ Press a school to go to its page. The number is how many offers it has.
 - [the University of South Florida](US-11.md) · 2
 - [The University of Southern Mississippi](US-11.md) · 1
 - [The University of Texas at Arlington](US-11.md) · 3
-- [The University of Texas at Dallas](US-11.md) · 2
+- [The University of Texas at Dallas](US-11.md) · 3
 - [The University of Texas at San Antonio](US-11.md) · 4
 - [The University of Texas at Tyler](US-11.md) · 1
 - [The University of Texas Permian Basin](US-11.md) · 2
@@ -1097,14 +1105,14 @@ Press a school to go to its page. The number is how many offers it has.
 - [Trinity College](US-11.md) · 2
 - [Trinity University](US-11.md) · 1
 - [Truman State University](US-11.md) · 1
-- [Tulane University](US-11.md) · 1
-- [Tulsa Community College](US-11.md) · 4
-- [Tusculum College](US-11.md) · 1
-- [Tuskegee University](US-11.md) · 1
-- [Tyler Junior College](US-11.md) · 2
-- [UC Hastings College of the Law](US-11.md) · 1
-- [Ulster County Community College](US-11.md) · 2
-- [Umpqua Community College](US-11.md) · 1
+- [Tulane University](US-12.md) · 1
+- [Tulsa Community College](US-12.md) · 4
+- [Tusculum College](US-12.md) · 1
+- [Tuskegee University](US-12.md) · 1
+- [Tyler Junior College](US-12.md) · 2
+- [UC Hastings College of the Law](US-12.md) · 1
+- [Ulster County Community College](US-12.md) · 2
+- [Umpqua Community College](US-12.md) · 1
 - [Union College](US-12.md) · 2
 - [Union County College](US-12.md) · 1
 - [Unity Environmental University](US-12.md) · 2
@@ -1141,7 +1149,7 @@ Press a school to go to its page. The number is how many offers it has.
 - [University of Hartford](US-12.md) · 1
 - [University of Hawaii at Hilo](US-12.md) · 4
 - [University of Hawaiʻi at Mānoa](US-12.md) · 2
-- [University of Houston](US-12.md) · 2
+- [University of Houston](US-12.md) · 6
 - [University of Houston-Downtown](US-12.md) · 2
 - [University of Idaho](US-12.md) · 3
 - [University of Illinois Springfield](US-12.md) · 3
@@ -1155,6 +1163,7 @@ Press a school to go to its page. The number is how many offers it has.
 - [University of Maine](US-12.md) · 3
 - [University of Maine at Fort Kent](US-12.md) · 1
 - [University of Maryland, Baltimore County](US-12.md) · 3
+- [University of Massachusetts at Dartmouth](US-12.md) · 1
 - [University of Massachusetts Boston](US-12.md) · 4
 - [University of Massachusetts Lowell](US-12.md) · 6
 - [University of Michigan](US-12.md) · 1
@@ -1177,8 +1186,8 @@ Press a school to go to its page. The number is how many offers it has.
 - [University of North Carolina at Charlotte](US-12.md) · 4
 - [University of North Carolina Wilmington](US-12.md) · 1
 - [University of North Dakota](US-12.md) · 3
-- [University of North Florida](US-12.md) · 2
-- [University of North Texas](US-12.md) · 1
+- [University of North Florida](US-12.md) · 3
+- [University of North Texas](US-12.md) · 2
 - [University of North Texas at Dallas](US-12.md) · 2
 - [University of Northern Colorado](US-12.md) · 3
 - [University of Northern Iowa](US-12.md) · 1
@@ -1186,25 +1195,25 @@ Press a school to go to its page. The number is how many offers it has.
 - [University of Pennsylvania](US-12.md) · 1
 - [University of Pikeville](US-12.md) · 5
 - [University of Pittsburgh at Bradford](US-12.md) · 2
-- [University of Pittsburgh at Johnstown](US-12.md) · 3
+- [University of Pittsburgh at Johnstown](US-12.md) · 4
 - [University of Pittsburgh-Titusville](US-12.md) · 2
 - [University of Portland](US-12.md) · 1
 - [University of Rhode Island](US-12.md) · 2
-- [University of Rochester](US-12.md) · 2
+- [University of Rochester](US-12.md) · 3
 - [University of Saint Thomas (MN)](US-12.md) · 1
 - [University of Saint Thomas (TX)](US-12.md) · 3
 - [University of San Francisco](US-12.md) · 1
 - [University of Science and Arts of Oklahoma](US-12.md) · 1
 - [University of Scranton](US-12.md) · 3
-- [University of South Alabama](US-12.md) · 2
-- [University of South Carolina](US-12.md) · 4
-- [University of South Carolina Aiken](US-12.md) · 4
-- [University of South Dakota](US-12.md) · 2
-- [University of Southern California](US-12.md) · 1
-- [University of Southern Indiana](US-12.md) · 3
-- [University of Southern Maine](US-12.md) · 1
-- [University of St. Francis](US-12.md) · 2
-- [University of Tampa](US-12.md) · 2
+- [University of South Alabama](US-13.md) · 2
+- [University of South Carolina](US-13.md) · 4
+- [University of South Carolina Aiken](US-13.md) · 4
+- [University of South Dakota](US-13.md) · 2
+- [University of Southern California](US-13.md) · 1
+- [University of Southern Indiana](US-13.md) · 3
+- [University of Southern Maine](US-13.md) · 1
+- [University of St. Francis](US-13.md) · 2
+- [University of Tampa](US-13.md) · 2
 - [University of Tennessee at Chattanooga](US-13.md) · 2
 - [University of Tennessee, Knoxville](US-13.md) · 3
 - [University of Texas at Rio Grande Valley](US-13.md) · 2
@@ -1224,14 +1233,14 @@ Press a school to go to its page. The number is how many offers it has.
 - [University of Wisconsin - Stout](US-13.md) · 2
 - [University of Wisconsin System](US-13.md) · 1
 - [University of Wisconsin-Madison](US-13.md) · 3
-- [University of Wisconsin-Milwaukee](US-13.md) · 6
+- [University of Wisconsin-Milwaukee](US-13.md) · 9
 - [University of Wisconsin-Platteville](US-13.md) · 3
 - [University of Wisconsin-River Falls](US-13.md) · 2
 - [University of Wisconsin-Stevens Point](US-13.md) · 3
 - [University of Wisconsin-Superior](US-13.md) · 2
 - [University of Wisconsin-Whitewater](US-13.md) · 7
 - [University of Wisconsin–Parkside](US-13.md) · 3
-- [University of Wyoming](US-13.md) · 8
+- [University of Wyoming](US-13.md) · 10
 - [Upper Iowa University](US-13.md) · 3
 - [Urban College of Boston](US-13.md) · 1
 - [Ursinus College](US-13.md) · 3
@@ -1257,7 +1266,7 @@ Press a school to go to its page. The number is how many offers it has.
 - [Voorhees University](US-13.md) · 1
 - [Wabash College](US-13.md) · 1
 - [Wagner College](US-13.md) · 2
-- [Wake Forest University](US-13.md) · 1
+- [Wake Forest University](US-13.md) · 3
 - [Wake Technical Community College](US-13.md) · 3
 - [Walla Walla University](US-13.md) · 2
 - [Walsh College](US-13.md) · 1
@@ -1287,7 +1296,7 @@ Press a school to go to its page. The number is how many offers it has.
 - [Western Connecticut State University](US-13.md) · 3
 - [Western Dakota Technical College](US-13.md) · 1
 - [Western Governors University](US-13.md) · 1
-- [Western Illinois University](US-13.md) · 3
+- [Western Illinois University](US-13.md) · 4
 - [Western Iowa Tech Community College](US-13.md) · 1
 - [Western Kentucky University](US-13.md) · 3
 - [Western Michigan University](US-13.md) · 4
@@ -1296,15 +1305,15 @@ Press a school to go to its page. The number is how many offers it has.
 - [Western Oklahoma State College](US-13.md) · 2
 - [Western Piedmont Community College](US-13.md) · 2
 - [Western Technical College](US-13.md) · 3
-- [Western University of Health Sciences](US-13.md) · 3
-- [Western Washington University](US-13.md) · 1
-- [Westminster University](US-13.md) · 1
-- [Wharton County Junior College](US-13.md) · 2
-- [White Mountains Community College](US-13.md) · 3
-- [Whitman College](US-13.md) · 2
-- [Whittier College](US-13.md) · 3
-- [Whitworth University](US-13.md) · 1
-- [Wichita State University](US-13.md) · 4
+- [Western University of Health Sciences](US-14.md) · 3
+- [Western Washington University](US-14.md) · 1
+- [Westminster University](US-14.md) · 1
+- [Wharton County Junior College](US-14.md) · 2
+- [White Mountains Community College](US-14.md) · 3
+- [Whitman College](US-14.md) · 2
+- [Whittier College](US-14.md) · 3
+- [Whitworth University](US-14.md) · 1
+- [Wichita State University](US-14.md) · 4
 - [Widener University](US-14.md) · 3
 - [Wilberforce University](US-14.md) · 1
 - [Wilkes University](US-14.md) · 1
@@ -1317,7 +1326,7 @@ Press a school to go to its page. The number is how many offers it has.
 - [Windward Community College](US-14.md) · 1
 - [Winona State University](US-14.md) · 4
 - [Winston-Salem State University](US-14.md) · 3
-- [Winthrop University](US-14.md) · 3
+- [Winthrop University](US-14.md) · 4
 - [Wisconsin Lutheran College](US-14.md) · 2
 - [Wittenberg University](US-14.md) · 1
 - [Woodbury University](US-14.md) · 2

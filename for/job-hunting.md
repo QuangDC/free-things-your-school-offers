@@ -3,10 +3,10 @@
 
 **Good for:** Clothes for the interview, photos, skills for your CV.
 
-141 offers · 134 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+147 offers · 140 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 <details>
-<summary><b>United States</b> · 120 schools</summary>
+<summary><b>United States</b> · 125 schools</summary>
 
 - **Alabama A&M University**: [Career closet](https://www.aamu.edu/campus-life/student-activities/multicultural-affairs/career-closet.html) 🤖
 - **Alfred University**: [Career closet](https://www.alfred.edu/student-life/career-development-center/) 🤖
@@ -22,12 +22,14 @@
 - **Blue Ridge Community College (brcc.edu)**: [Career closet](https://www.brcc.edu/student/student-support-services/career-services/career-closet-3/) 🤖
 - **Boise State University**: [Atkins Law Career Closet](https://www.boisestate.edu/cobe-careers/career-closet/)
 - **Bristol Community College**: [Career closet](https://bristolcc.edu/studentservices/resources/careerservices/careerreadinessclothingcloset.html) 🤖
+- **Bucknell University**: [LinkedIn Learning](https://bucknell.teamdynamix.com/TDClient/40/IT/KB/Category/10/Software-Services) 🤖
 - **Calhoun Community College**: [Career closet](https://calhoun.edu/student-resources/career-services/) 🤖
 - **California State University, Long Beach**: [LinkedIn Learning](https://www.csulb.edu/academic-technology-services/academic-technology-resources-for-students)
 - **California State University, San Bernardino**: [Career closet](https://www.csusb.edu/career-center/students/career-resources/career-clothing-resources) 🤖
 - **California State University, San Marcos**: [Career closet](https://www.csusm.edu/careers/signature_programs/suitup.html) 🤖
 - **Carson-Newman University**: [Career closet](https://www.cn.edu/student-success/the-store/) 🤖
 - **Carteret Community College**: [Career closet](https://carteret.edu/dress-for-success-carteret-ccs-professional-attire-closet/) 🤖
+- **Carthage College**: [LinkedIn Learning](https://www.carthage.edu/academics/library/computer-technology-services/student-software/) 🤖
 - **Central Washington University**: [Career closet](https://www.cwu.edu/student-life/student-support/index.php) 🤖
 - **Clark State College**: [Career closet](https://www.clarkstate.edu/student-life/student-supports/basic-needs/) 🤖
 - **Colorado State University**: [LinkedIn Learning](https://ascsu.colostate.edu/on-campus-benefits/)
@@ -37,11 +39,13 @@
 - **Dalton State College**: [Career closet](https://www.daltonstate.edu/campus_life/the-nest/career-closet/) 🤖
 - **Del Mar College**: [Career closet](https://www.delmar.edu/offices/engage/basic-needs-resources.html) 🤖
 - **Delta College**: [Career closet](https://students.delta.edu/index.html) 🤖
+- **DePaul University**: [LinkedIn Learning](https://offices.depaul.edu/information-services/getting-started/Pages/free-software-current-students.aspx) 🤖
 - **Diablo Valley College**: [Career closet](https://www.dvc.edu/student-services/career-services/career-closet) 🤖
 - **Emporia State University**: [Career closet](https://www.emporia.edu/teachers-college/services-resources-centers/corkys-career-closet/) 🤖
 - **Fayetteville State University**: [Career closet](https://www.uncfsu.edu/fsus-mycareercloset-partnership-helps-broncos-dress-for-success) 🤖
 - **Galveston College**: [Career closet](https://gc.edu/students/campus-resources/Professional-clothing.php) 🤖
 - **George C Wallace State Community College-Hanceville**: [Career closet](https://www.wallacestate.edu/student-resources.html) 🤖
+- **Georgia College & State University**: [LinkedIn Learning](https://www.gcsu.edu/technology/student-technology-resources) 🤖
 - **Georgia Institute of Technology**: [Campus Closet](https://grad.gatech.edu/discounts-and-perks-grad-students)
 - **Goldey-Beacom College**: [Career closet](https://www.gbc.edu/student-life/community-service/) 🤖
 - **Greensboro College**: [LinkedIn Learning](https://www.greensboro.edu/academics/student-success/career-personal-development/linkedin-learning/) 🤖
@@ -95,6 +99,7 @@
 - **South Dakota State University**: [Professional Career Closet](https://careers.sdstate.edu/resources/professional-career-closet/)
 - **Southern Methodist University**: [Career closet](https://www.smu.edu/provost/saes/academic-support/hegi-career-center/career-closet) 🤖
 - **Stanford University**: [LinkedIn Learning](https://careered.stanford.edu/career-resources/xphub/self-paced-resources)
+- **State University of New York at Farmingdale**: [LinkedIn Learning](https://support.farmingdale.edu/TDClient/277/Portal/Requests/ServiceCatalog/Category/2230/Software-for-Home-Use) 🤖
 - **State University of New York College at Brockport**: [Career closet](https://www.brockport.edu/support/student-affairs/basic-needs/clothing/) 🤖
 - **Syracuse University**: [LinkedIn Learning](https://ot.atlassian.syr.edu/wiki/spaces/ITHELP/pages/159941448/LinkedIn+Learning+at+Syracuse+University)
 - **Tallahassee State College**: [Career closet](https://www.tsc.fl.edu/student-life/career-services/talons-career-closet/) 🤖
@@ -157,8 +162,9 @@
 </details>
 
 <details>
-<summary><b>Canada</b> · 1 school</summary>
+<summary><b>Canada</b> · 2 schools</summary>
 
+- **Southern Alberta Institute of Technology**: [LinkedIn Learning](https://www.sait.ca/student-life/tech-tools-and-accounts/online-learning-tools-and-software) 🤖
 - **University of Waterloo**: [LinkedIn Learning](https://uwaterloo.atlassian.net/wiki/spaces/ISTSERV/pages/42582769897/LinkedIn+Learning)
 
 </details>

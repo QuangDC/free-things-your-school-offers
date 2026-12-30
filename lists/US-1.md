@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # United States
 
-**3131 offers · 1331 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**3228 offers · 1340 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 [Back to all schools in United States](US.md)
 
@@ -44,31 +44,49 @@ Press a school to open it, then a field.
 </details>
 
 <details>
-<summary><b>Adelphi University</b> · 3 offers</summary>
+<summary><b>Adelphi University</b> · 4 offers</summary>
 
 [School website](https://www.adelphi.edu/) · [Edit this school](../schools/US/adelphi-university.toml)
 
 **For your field**
 
-*Business, economics and marketing*
+<details>
+<summary>Business, economics and marketing · 1</summary>
 
 | What | What you get | Who | How to get it | Also for | Checked |
 |---|---|---|---|---|---|
 | [Wall Street Journal](https://www.adelphi.edu/library-services/) | Digital access to the Wall Street Journal.<br>*The page does not say in so many words that it is free; check the rules there.* | Students and staff. | See the link | Writing, languages, journalism and humanities | 2026-12-30 🤖 |
 
+</details>
+
 **For every student**
 
-*Laptops and equipment to borrow*
+<details>
+<summary>Papers, notes and storage · 1</summary>
+
+| What | What you get | Who | How to get it | Also for | Checked |
+|---|---|---|---|---|---|
+| [Microsoft 365](https://www.adelphi.edu/it-services/) | Microsoft Office apps such as Word, Excel and PowerPoint.<br>*See the page for the exact rules.* | Students and staff. | See the link |  | 2026-12-30 🤖 |
+
+</details>
+
+<details>
+<summary>Laptops and equipment to borrow · 1</summary>
 
 | What | What you get | Who | How to get it | Also for | Checked |
 |---|---|---|---|---|---|
 | [Laptops for students](https://www.adelphi.edu/library-services/) | Laptops provided by the school.<br>*The page does not say in so many words that it is free; check the rules there.* | Students and staff. | See the link |  | 2026-12-30 🤖 |
 
-*Food*
+</details>
+
+<details>
+<summary>Food · 1</summary>
 
 | What | What you get | Who | How to get it | Also for | Checked |
 |---|---|---|---|---|---|
 | [Food pantry](https://www.adelphi.edu/student-life/health-wellness-safety/) | Groceries from the school's food pantry.<br>*See the page for the exact rules.* | Students. | See the link |  | 2026-12-30 🤖 |
+
+</details>
 
 </details>
 
@@ -1164,9 +1182,17 @@ Press a school to open it, then a field.
 </details>
 
 <details>
-<summary><b>Augusta University</b> · 2 offers</summary>
+<summary><b>Augusta University</b> · 3 offers</summary>
 
 [School website](https://www.augusta.edu/) · [Edit this school](../schools/US/augusta-university.toml)
+
+**For your field**
+
+*Science, maths and data*
+
+| What | What you get | Who | How to get it | Also for | Checked |
+|---|---|---|---|---|---|
+| [JMP](https://www.augusta.edu/it/software.php) | Explore data and make statistical charts.<br>*See the page for the exact rules.* | Students. | See the link | Business, economics and marketing | 2026-12-30 🤖 |
 
 **For every student**
 
@@ -1698,11 +1724,17 @@ Press a school to open it, then a field.
 </details>
 
 <details>
-<summary><b>Bemidji State University</b> · 2 offers</summary>
+<summary><b>Bemidji State University</b> · 3 offers</summary>
 
 [School website](https://www.bemidjistate.edu/) · [Edit this school](../schools/US/bemidji-state-university.toml)
 
 **For every student**
+
+*Papers, notes and storage*
+
+| What | What you get | Who | How to get it | Also for | Checked |
+|---|---|---|---|---|---|
+| [Microsoft 365](https://www.bemidjistate.edu/offices/its/software-services/) | Microsoft Office apps such as Word, Excel and PowerPoint.<br>*See the page for the exact rules.* | Students and staff. | See the link |  | 2026-12-30 🤖 |
 
 *Food*
 
@@ -2262,6 +2294,46 @@ Press a school to open it, then a field.
 </details>
 
 <details>
+<summary><b>Boston College</b> · 5 offers</summary>
+
+[School website](https://www.bc.edu/) · [Edit this school](../schools/US/boston-college.toml)
+
+**For your field**
+
+<details>
+<summary>Engineering and architecture · 2</summary>
+
+| What | What you get | Who | How to get it | Also for | Checked |
+|---|---|---|---|---|---|
+| [ArcGIS](https://www.bc.edu/content/bc-web/offices/its/services/research-services/software.html) | Make maps and analyse spatial data.<br>*The page does not say in so many words that it is free; check the rules there.* | Students and staff. | See the link | Science, maths and data | 2026-12-30 🤖 |
+| [MATLAB](https://www.bc.edu/content/bc-web/offices/its/services/research-services/software.html) | MATLAB technical computing software.<br>*The page does not say in so many words that it is free; check the rules there.* | Students and staff. | See the link | Science, maths and data | 2026-12-30 🤖 |
+
+</details>
+
+<details>
+<summary>Science, maths and data · 2</summary>
+
+| What | What you get | Who | How to get it | Also for | Checked |
+|---|---|---|---|---|---|
+| [Mathematica](https://www.bc.edu/content/bc-web/offices/its/services/research-services/software.html) | Maths and computation notebooks.<br>*The page does not say in so many words that it is free; check the rules there.* | Students and staff. | See the link |  | 2026-12-30 🤖 |
+| [Qualtrics](https://www.bc.edu/content/bc-web/offices/its/services/research-services/software.html) | Build online surveys and analyse the answers.<br>*The page does not say in so many words that it is free; check the rules there.* | Students and staff. | See the link | Business, economics and marketing | 2026-12-30 🤖 |
+
+</details>
+
+**For every student**
+
+<details>
+<summary>Papers, notes and storage · 1</summary>
+
+| What | What you get | Who | How to get it | Also for | Checked |
+|---|---|---|---|---|---|
+| [Microsoft 365](https://www.bc.edu/content/bc-web/offices/its/support/software-hardware/software-downloads.html) | Microsoft Office apps such as Word, Excel and PowerPoint.<br>*See the page for the exact rules.* | Students and staff. | See the link |  | 2026-12-30 🤖 |
+
+</details>
+
+</details>
+
+<details>
 <summary><b>Boston University</b> · 1 offer</summary>
 
 [School website](https://www.bu.edu/) · [Edit this school](../schools/US/boston-university.toml)
@@ -2315,20 +2387,5 @@ Press a school to open it, then a field.
 | What | What you get | Who | How to get it | Also for | Checked |
 |---|---|---|---|---|---|
 | [Falcon Food Pantry](https://www.bgsu.edu/ffrc/falcon-food-pantry.html) | A free weekly bag of food and hygiene items.<br>*One visit a week.* | Students, faculty and staff. | Bring your university ID card to the pantry. |  | 2026-12-30 |
-
-</details>
-
-<details>
-<summary><b>Bradley University</b> · 1 offer</summary>
-
-[School website](https://www.bradley.edu/) · [Edit this school](../schools/US/bradley-university.toml)
-
-**For every student**
-
-*Laptops and equipment to borrow*
-
-| What | What you get | Who | How to get it | Also for | Checked |
-|---|---|---|---|---|---|
-| [Laptops for students](https://www.bradley.edu/about/admin-offices/information-technology/it-support-services/) | Laptops provided by the school.<br>*The page does not say in so many words that it is free; check the rules there.* | Students. | See the link |  | 2026-12-30 🤖 |
 
 </details>

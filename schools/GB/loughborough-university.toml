@@ -21,3 +21,13 @@ limits = "See the page for the exact rules."
 source = "https://www.lboro.ac.uk/services/it/topics/microsoft-office/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Adobe Express"
+category = "software"
+summary = "Adobe's online tool for quick designs and video."
+who = "Students and staff."
+limits = "See the page for the exact rules."
+source = "https://www.lboro.ac.uk/services/it/topics/adobe-express-software/"
+checked = 2026-12-30
+found_by = "script"

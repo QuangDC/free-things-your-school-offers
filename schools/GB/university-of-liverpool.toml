@@ -1,0 +1,13 @@
+name = "University of Liverpool"
+country = "GB"
+website = "https://www.liverpool.ac.uk/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office apps such as Word, Excel and PowerPoint."
+who = "Students and staff."
+limits = "See the page for the exact rules."
+source = "https://www.liverpool.ac.uk/it/software/software-downloads/"
+checked = 2026-12-30
+found_by = "script"

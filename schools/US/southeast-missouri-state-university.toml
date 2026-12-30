@@ -21,3 +21,23 @@ limits = "See the page for the exact rules."
 source = "https://semo.edu/student-support/health-wellness/pantry/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "ArcGIS"
+category = "software"
+summary = "Make maps and analyse spatial data."
+who = "Students and staff."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://it.semo.edu/TDClient/93/IT/KB/Category/255/Software-Installation-Troubleshooting"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "SPSS Statistics"
+category = "software"
+summary = "Statistics software for surveys, experiments and reports."
+who = "Students and staff."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://it.semo.edu/TDClient/93/IT/KB/Category/255/Software-Installation-Troubleshooting"
+checked = 2026-12-30
+found_by = "script"

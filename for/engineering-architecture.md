@@ -3,7 +3,7 @@
 
 **Good for:** Drawing and testing parts and buildings, making prototypes.
 
-64 offers · 52 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+84 offers · 68 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -12,16 +12,21 @@
 - [Ansys Student](https://ansys.synopsys.com/academic/students/ansys-student): Engineering simulation software covering structures, fluids and more.
 
 <details>
-<summary><b>United States</b> · 35 schools</summary>
+<summary><b>United States</b> · 49 schools</summary>
 
 - **Arizona State University**: [Library Makerspace](https://heysunny.asu.edu/blog/free-tuition)
+- **Boston College**: [ArcGIS](https://www.bc.edu/content/bc-web/offices/its/services/research-services/software.html) 🤖, [MATLAB](https://www.bc.edu/content/bc-web/offices/its/services/research-services/software.html) 🤖
+- **Bradley University**: [MATLAB](https://www.bradley.edu/about/admin-offices/information-technology/it-service-desk/) 🤖
 - **California State University, Long Beach**: [Student Virtual Lab](https://www.csulb.edu/academic-technology-services/academic-technology-resources-for-students)
 - **California State University, Sacramento**: [Virtual computer lab](https://www.csus.edu/information-resources-technology/campus-tech-resources/student-tech-resources.html)
 - **Clemson University**: [Adobe Studio and Makerspace](https://libraries.clemson.edu/creative-spaces/adobe-digital-studio/)
+- **Colgate University**: [MATLAB](https://www.colgate.edu/about/campus-services-and-resources/software) 🤖
 - **College of San Mateo**: [Makerspace and 3D printing](https://library.collegeofsanmateo.edu/makerspace/3dprinting) 🤖
 - **Duke University**: [Innovation Co-Lab 3D printing](https://oit.duke.edu/service/3d-printing/)
+- **Fort Hays State University**: [Autodesk software](https://www.fhsu.edu/tigertech/software/) 🤖
 - **Georgia Institute of Technology**: [Invention Studio makerspace](https://inventionstudio.gatech.edu/)
 - **Howard University**: [Free software bundle](https://technology.howard.edu/articles/unlock-your-free-tech-tools-today)
+- **Humboldt State University**: [Autodesk software](https://hsu-forms.humboldt.edu/software/) 🤖
 - **Kent State University**: [Student Multimedia Studio and 3D printing](https://www.library.kent.edu/about/departments/student-multimedia-studio/facilities-0)
 - **Loyola University Chicago**: [MATLAB](https://www.luc.edu/its/learningtechnologies/academicresearchtechnologies/matlab/) 🤖
 - **Massachusetts Institute of Technology**: [Adobe Creative Cloud, MATLAB, SolidWorks and other software](https://ist.mit.edu/start-students), [Makerspace and 3D printing](https://project-manus.mit.edu/making-at-mit/met-makerspace.html) 🤖
@@ -29,22 +34,31 @@
 - **Mississippi State University**: [Autodesk, Camtasia and Microsoft Office](https://catalog.msstate.edu/graduate/student-life/information-technology/)
 - **North Carolina Agricultural and Technical State University**: [Creative and engineering software by remote access](https://www.ncat.edu/library/computing.php)
 - **Northern Kentucky University**: [Makerspace and 3D printing](https://www.nku.edu/library/spaces/makerspace/index.html) 🤖
+- **Northern Michigan University**: [MATLAB](https://it.nmu.edu/downloads) 🤖
 - **Northwest Mississippi Community College**: [Makerspace and 3D printing](https://www.northwestms.edu/l/current-students/library/3d-printing-at-the-desoto-center-library) 🤖
 - **Oklahoma State University**: [ArcGIS Pro mapping software and training](https://info.library.okstate.edu/dsc/software)
 - **Pierce College at Puyallup**: [Makerspace and 3D printing](https://www.pierce.ctc.edu/student-life-support/learning-resources/makerspace/index.html) 🤖
-- **Rochester Institute of Technology**: [SHED Makerspace Creativity Grant](https://www.rit.edu/shed/makerspaces)
+- **Rochester Institute of Technology**: [SHED Makerspace Creativity Grant](https://www.rit.edu/shed/makerspaces), [Autodesk software](https://www.rit.edu/its/software-personal-computers) 🤖, [MATLAB](https://www.rit.edu/its/software-personal-computers) 🤖
 - **Rowan University**: [MATLAB, Simulink and Microsoft 365](https://irt.rowan.edu/service-catalog/software/downloads/)
 - **Sacramento City College**: [Makerspace and 3D printing](https://scc.losrios.edu/makerspace) 🤖
+- **San Juan College**: [Autodesk software](https://mysjc.sanjuancollege.edu/software-at-sjc/) 🤖
+- **Shippensburg University of Pennsylvania**: [MATLAB](https://www.ship.edu/about/offices/technology/software2/students/) 🤖
 - **Sierra College**: [Makerspace and 3D printing](https://www.sierracollege.edu/campus-life/things-to-do-on-campus/makerspace/) 🤖
+- **South Dakota State University**: [MATLAB](https://www.sdstate.edu/information-technology/technology-support-desk/student-software) 🤖
+- **Southeast Missouri State University**: [ArcGIS](https://it.semo.edu/TDClient/93/IT/KB/Category/255/Software-Installation-Troubleshooting) 🤖
 - **Syracuse University**: [ITS MakerSpace](https://makerspace.syr.edu/about-us/)
 - **Texas Woman's University**: [Makerspace and 3D printing](https://twu.edu/housing/resources/makerspace/) 🤖
+- **The University of Arizona**: [SOLIDWORKS](https://lib.arizona.edu/study/tech/software) 🤖
+- **The University of New Mexico**: [MATLAB](https://it.unm.edu/get-software/download.html) 🤖
 - **The University of Texas at San Antonio**: [MATLAB and ChemDraw](https://www.utsa.edu/techsolutions/students/software/)
 - **University of California, Berkeley**: [Jacobs Institute tool lending](https://life.berkeley.edu/borrowing-at-berkeley/)
 - **University of California, Santa Barbara**: [Makerspace and 3D printing](https://www.library.ucsb.edu/makerspace) 🤖
+- **University of Houston**: [MATLAB](https://www.uh.edu/infotech/services/softwaresc/) 🤖
 - **University of Nevada, Reno**: [VR, camera and audio equipment loans](https://library.unr.edu/lendable-technology/)
 - **University of Rhode Island**: [Engineering printing allowance](https://web.uri.edu/ecc/guide-to-services/)
+- **University of Rochester**: [ArcGIS](https://tech.rochester.edu/software/arcgis/) 🤖
 - **University of Wisconsin-Madison**: [Specialized software in InfoLabs](https://it.wisc.edu/user-services/departmental-support/free-access-to-computers-printing-equipment-on-campus-infolabs-explained/)
-- **University of Wisconsin-Milwaukee**: [Student software for personal devices](https://uwm.edu/information-technology/software/student/)
+- **University of Wisconsin-Milwaukee**: [Student software for personal devices](https://uwm.edu/information-technology/software/student/), [Autodesk software](https://uwm.edu/information-technology/software/student/) 🤖
 - **University of Wyoming**: [ChemOffice Professional and Autodesk](https://www.uwyo.edu/software/)
 - **Ursinus College**: [Makerspace and 3D printing](https://www.ursinus.edu/academics/u-imagine/makerspace/) 🤖
 - **Utah State University**: [Adobe, MATLAB and SolidWorks for personal computers](https://engineering.usu.edu/students/engineering-computer-lab/index)
@@ -64,8 +78,9 @@
 </details>
 
 <details>
-<summary><b>United Kingdom</b> · 5 schools</summary>
+<summary><b>United Kingdom</b> · 6 schools</summary>
 
+- **Goldsmiths, University of London**: [MATLAB](https://www.gold.ac.uk/it/apps/) 🤖
 - **University of Bristol**: [MATLAB](https://www.bristol.ac.uk/cmm/software/realcom/) 🤖
 - **University of Cambridge**: [MATLAB, ArcGIS and JMP licences](https://www.it.cam.ac.uk/software-and-services/get-software)
 - **University of Edinburgh**: [uCreate Makerspace and equipment loans](https://library.ed.ac.uk/ucreate)
@@ -75,10 +90,11 @@
 </details>
 
 <details>
-<summary><b>Canada</b> · 2 schools</summary>
+<summary><b>Canada</b> · 3 schools</summary>
 
 - **Simon Fraser University**: [Surrey fabricommons makerspace](https://www.sfu.ca/surrey/news-and-events/news-all/campus-news-and-updates/stitching-together-sustainability-and-innovation-at-sfu-surrey-s/)
 - **Toronto Metropolitan University**: [Makerspace and 3D printing](https://library.torontomu.ca/dmelab/home/3dprinting/) 🤖
+- **University of Regina**: [ArcGIS](https://www.uregina.ca/is/software-downloads.html) 🤖
 
 </details>
 

@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Australia
 
-**148 offers · 31 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**151 offers · 31 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to open it, then a field.
 
@@ -272,11 +272,20 @@ Press a school to open it, then a field.
 </details>
 
 <details>
-<summary><b>Flinders University</b> · 6 offers</summary>
+<summary><b>Flinders University</b> · 7 offers</summary>
 
 [School website](https://www.flinders.edu.au) · [Edit this school](../schools/AU/flinders-university.toml)
 
 **For every student**
+
+<details>
+<summary>Papers, notes and storage · 1</summary>
+
+| What | What you get | Who | How to get it | Also for | Checked |
+|---|---|---|---|---|---|
+| [Microsoft 365](https://students.flinders.edu.au/support/computing) | Microsoft Office apps such as Word, Excel and PowerPoint.<br>*The page does not say in so many words that it is free; check the rules there.* | Students. | See the link |  | 2026-12-30 🤖 |
+
+</details>
 
 <details>
 <summary>Getting around · 2</summary>
@@ -527,7 +536,7 @@ Press a school to open it, then a field.
 </details>
 
 <details>
-<summary><b>Royal Melbourne Institute of Technology</b> · 4 offers</summary>
+<summary><b>Royal Melbourne Institute of Technology</b> · 5 offers</summary>
 
 [School website](https://www.rmit.edu.au/) · [Edit this school](../schools/AU/royal-melbourne-institute-of-technology.toml)
 
@@ -543,6 +552,15 @@ Press a school to open it, then a field.
 </details>
 
 **For every student**
+
+<details>
+<summary>Papers, notes and storage · 1</summary>
+
+| What | What you get | Who | How to get it | Also for | Checked |
+|---|---|---|---|---|---|
+| [Microsoft 365](https://www.rmit.edu.au/students/support-services/it-support-systems/software-apps) | Microsoft Office apps such as Word, Excel and PowerPoint.<br>*The page does not say in so many words that it is free; check the rules there.* | Students. | See the link |  | 2026-12-30 🤖 |
+
+</details>
 
 <details>
 <summary>Help with classes · 1</summary>
@@ -858,31 +876,41 @@ Press a school to open it, then a field.
 </details>
 
 <details>
-<summary><b>University of Southern Queensland</b> · 3 offers</summary>
+<summary><b>University of Southern Queensland</b> · 4 offers</summary>
 
 [School website](https://www.unisq.edu.au) · [Edit this school](../schools/AU/university-of-southern-queensland.toml)
 
 **For your field**
 
-*Engineering and architecture*
+<details>
+<summary>Engineering and architecture · 1</summary>
 
 | What | What you get | Who | How to get it | Also for | Checked |
 |---|---|---|---|---|---|
 | [Makerspace and 3D printing](https://www.unisq.edu.au/library/unisq-libraries/makerspace) | Use of a makerspace or 3D printers.<br>*See the page for the exact rules.* | Students and staff. | See the link | Laptops and equipment to borrow, Printing | 2026-12-30 🤖 |
 
-*Science, maths and data*
+</details>
+
+<details>
+<summary>Science, maths and data · 1</summary>
 
 | What | What you get | Who | How to get it | Also for | Checked |
 |---|---|---|---|---|---|
 | [Research software: NVivo and EndNote](https://www.unisq.edu.au/current-students/services-and-support/ict-support/access-free-software) | Download NVivo for data analysis and EndNote for managing references.<br>*NVivo is for non-commercial use and must be removed when you leave.* | Currently enrolled students | Use the download links on the free software page. | Writing, languages, journalism and humanities | 2026-12-30 |
 
+</details>
+
 **For every student**
 
-*Papers, notes and storage*
+<details>
+<summary>Papers, notes and storage · 2</summary>
 
 | What | What you get | Who | How to get it | Also for | Checked |
 |---|---|---|---|---|---|
+| [Microsoft 365](https://www.unisq.edu.au/current-students/services-and-support/ict-support/access-free-software) | Microsoft Office apps such as Word, Excel and PowerPoint.<br>*See the page for the exact rules.* | Students. | See the link |  | 2026-12-30 🤖 |
 | [Sophos Home security software](https://www.unisq.edu.au/current-students/services-and-support/ict-support/access-free-software) | Protect your own devices from malware with Sophos Home.<br>*Up to three personal devices, with no support from the university's IT team.* | Students and staff | Redeem a licence by following the linked Ask UniSQ article. |  | 2026-12-30 |
+
+</details>
 
 </details>
 

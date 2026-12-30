@@ -1,0 +1,53 @@
+name = "Boston College"
+country = "US"
+website = "https://www.bc.edu/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office apps such as Word, Excel and PowerPoint."
+who = "Students and staff."
+limits = "See the page for the exact rules."
+source = "https://www.bc.edu/content/bc-web/offices/its/support/software-hardware/software-downloads.html"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "ArcGIS"
+category = "software"
+summary = "Make maps and analyse spatial data."
+who = "Students and staff."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://www.bc.edu/content/bc-web/offices/its/services/research-services/software.html"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Mathematica"
+category = "software"
+summary = "Maths and computation notebooks."
+who = "Students and staff."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://www.bc.edu/content/bc-web/offices/its/services/research-services/software.html"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "MATLAB"
+category = "software"
+summary = "MATLAB technical computing software."
+who = "Students and staff."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://www.bc.edu/content/bc-web/offices/its/services/research-services/software.html"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Qualtrics"
+category = "software"
+summary = "Build online surveys and analyse the answers."
+who = "Students and staff."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://www.bc.edu/content/bc-web/offices/its/services/research-services/software.html"
+checked = 2026-12-30
+found_by = "script"

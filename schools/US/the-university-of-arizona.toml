@@ -41,3 +41,33 @@ limits = "See the page for the exact rules."
 source = "https://thinktank.arizona.edu/tutoring"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "EndNote"
+category = "software"
+summary = "Collect references and build your bibliography."
+who = "Students and staff."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://lib.arizona.edu/study/tech/software"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "ChemDraw"
+category = "software"
+summary = "Draw chemical structures."
+who = "Students and staff."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://lib.arizona.edu/study/tech/software"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "SOLIDWORKS"
+category = "software"
+summary = "Design parts and products in 3D."
+who = "Students and staff."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://lib.arizona.edu/study/tech/software"
+checked = 2026-12-30
+found_by = "script"

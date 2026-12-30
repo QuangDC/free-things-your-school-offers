@@ -21,3 +21,33 @@ limits = "See the page for the exact rules."
 source = "https://www.middlebury.edu/finance-and-administration/controller/tax-office"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Stata"
+category = "software"
+summary = "Full statistics package for data analysis and charts."
+who = "Students and staff."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://www.middlebury.edu/information-technology-services/services/software/software-personally-owned-computers"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Mathematica"
+category = "software"
+summary = "Maths and computation notebooks."
+who = "Students and staff."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://www.middlebury.edu/information-technology-services/services/software/software-personally-owned-computers"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office apps such as Word, Excel and PowerPoint."
+who = "Students and staff."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://www.middlebury.edu/information-technology-services/services/software/software-personally-owned-computers"
+checked = 2026-12-30
+found_by = "script"
