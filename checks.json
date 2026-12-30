@@ -4661,11 +4661,11 @@
 "day": "2026-12-30"
 },
 "US/college-of-the-albemarle.toml#Microsoft 365": {
-"result": "blocked",
+"result": "free",
 "day": "2026-12-30"
 },
 "US/college-of-the-albemarle.toml#Tutoring": {
-"result": "blocked",
+"result": "free",
 "day": "2026-12-30"
 },
 "US/college-of-the-atlantic.toml#Bus, shuttle or transit rides": {
@@ -9049,7 +9049,7 @@
 "day": "2026-12-30"
 },
 "US/mississippi-gulf-coast-community-college.toml#Microsoft 365": {
-"result": "blocked",
+"result": "free",
 "day": "2026-12-30"
 },
 "US/mississippi-state-university.toml#Autodesk, Camtasia and Microsoft Office": {
@@ -16235,8 +16235,10 @@
 "day": "2026-12-30"
 },
 "ZA/university-of-cape-town.toml#Microsoft 365 on up to five devices": {
-"result": "free",
-"day": "2026-12-30"
+"result": "missing",
+"day": "2026-12-30",
+"times": 1,
+"was": "free"
 },
 "ZA/university-of-cape-town.toml#Trellix anti-virus": {
 "result": "free",

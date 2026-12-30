@@ -9,7 +9,7 @@ Your school probably pays for things you never heard about: software, news subsc
 
 697 offers were read and confirmed on the official page. 3454 are marked 🤖: a script found them and they still need a reader.
 
-Every link was last opened by a script on **2026-12-30**: 3267 pages say in so many words that the offer is free.
+Every link was last opened by a script on **2026-12-30**: 3269 pages say in so many words that the offer is free.
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
