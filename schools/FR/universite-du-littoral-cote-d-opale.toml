@@ -1,0 +1,35 @@
+name = "Université du Littoral Côte d'Opale"
+country = "FR"
+website = "http://www.univ-littoral.fr/"
+
+[[offers]]
+name = "Cnaé student listening platform"
+category = "health"
+summary = "A free, confidential national listening platform for students with emotional distress, with psychologists and social workers."
+who = "Students"
+how = "Call 0 800 73 78 00."
+limits = "Open 10h to 21h on weekdays and 10h to 14h on Saturdays."
+source = "https://www.univ-littoral.fr/campus/aides-et-ressources/etudiants-les-dispositifs-de-soutien-durgence/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Document delivery between libraries (PEB)"
+category = "library"
+summary = "A document missing from your library can be sent to you free of charge from another library."
+who = "Students (ULCO library users)"
+how = "Request it through your library (BULCO)."
+limits = "From another ULCO library in about 72 hours; from other French libraries in a few days."
+source = "https://www.univ-littoral.fr/campus/vie-etudiante/bulco-bibliotheques-universitaires/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "BULCO cultural events (Animation culturelle)"
+category = "culture"
+summary = "Free readings, talks, film screenings, exhibitions and workshops run by the BULCO libraries during the year."
+who = "Students"
+how = "Check the BULCO events programme."
+source = "https://www.univ-littoral.fr/campus/vie-etudiante/bulco-bibliotheques-universitaires/"
+checked = 2026-12-31
+found_by = "script"

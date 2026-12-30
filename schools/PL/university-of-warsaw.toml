@@ -1,0 +1,35 @@
+name = "University of Warsaw"
+country = "PL"
+website = "http://www.uw.edu.pl/"
+
+[[offers]]
+name = "Psychiatrist consultations"
+category = "health"
+summary = "Free consultations with a psychiatrist through the Office for Persons with Disabilities, who advise on support or treatment."
+who = "Students, via the Office for Persons with Disabilities"
+how = "Book in advance with the consultant, in person or by phone."
+limits = "Advisory meetings; an appointment is needed in advance."
+source = "https://welcome.uw.edu.pl/wp/during-your-stay/assistance-for-presons-with-disabilities-and-psychological-counselling/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Psychological counselling (CPP)"
+category = "health"
+summary = "Individual counselling, short-term support, diagnosis and crisis help at UW's Psychological and Counselling Services Centre."
+who = "Students and employees of the University of Warsaw"
+how = "Book an appointment; an emergency walk-in consultation is also possible."
+limits = "Up to three individual meetings per student per semester."
+source = "https://welcome.uw.edu.pl/wp/during-your-stay/assistance-for-presons-with-disabilities-and-psychological-counselling/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "UW HELP LINE"
+category = "health"
+summary = "Free helpline for the University of Warsaw community, run by the Psychological and Counselling Services Centre."
+who = "University of Warsaw community, including students"
+how = "See the CPP homepage news or e-mail cpp@adm.uw.edu.pl."
+source = "https://cpp.uw.edu.pl/en/home-page/"
+checked = 2026-12-31
+found_by = "script"

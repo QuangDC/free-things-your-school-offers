@@ -1,0 +1,34 @@
+name = "GBSB Global Business School"
+country = "ES"
+website = "http://www.global-business-school.org/"
+
+[[offers]]
+name = "Entrepreneurship counselling sessions"
+category = "career"
+summary = "Free one-on-one counselling sessions to help students and alumni develop a business idea and plan next steps."
+who = "Students and alumni"
+how = "Book through the Entrepreneurship Center"
+limits = "Number of counselling sessions is unlimited"
+source = "https://www.global-business-school.org/entrepreneurship-center/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Business resources and workshops"
+category = "learning"
+summary = "Free workshops, readings and templates to help build a business proposal, project deck and financial forecast."
+who = "Students and alumni"
+how = "Through the Entrepreneurship Center"
+source = "https://www.global-business-school.org/entrepreneurship-center/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Free 60-minute business mentoring session"
+category = "career"
+summary = "One free 60-minute session with an expert to review a business proposal and advise on the next steps."
+who = "Students and alumni"
+how = "Request through the Entrepreneurship Center"
+source = "https://www.global-business-school.org/entrepreneurship-center/"
+checked = 2026-12-31
+found_by = "script"

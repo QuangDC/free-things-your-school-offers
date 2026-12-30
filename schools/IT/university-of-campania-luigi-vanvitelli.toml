@@ -1,0 +1,14 @@
+name = "University of Campania Luigi Vanvitelli"
+country = "IT"
+website = "https://unina2.it/"
+
+[[offers]]
+name = "Rosetta Stone language courses"
+category = "learning"
+summary = "Complete language courses in 24 languages on the Rosetta Stone platform, with a ProLingua learning dashboard."
+who = "Students, professors and administrative staff"
+how = "Through the university's Rosetta Stone platform"
+limits = "Choice of 24 languages"
+source = "https://unina2.it/index.php/en/international/services-for-foreign-students/language-courses-rosetta-stone-platform"
+checked = 2026-12-31
+found_by = "script"

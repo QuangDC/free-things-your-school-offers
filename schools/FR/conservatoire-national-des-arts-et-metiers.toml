@@ -1,0 +1,12 @@
+name = "Conservatoire National des Arts et Métiers"
+country = "FR"
+website = "https://www.cnam.fr/"
+
+[[offers]]
+name = "Arts et Métiers museum (Musée des Arts et Métiers)"
+category = "culture"
+summary = "Free access to the Cnam's museum of scientific and technical history, with about 2,500 pieces."
+who = "Cnam students (learners)"
+source = "https://culture.cnam.fr/"
+checked = 2026-12-31
+found_by = "script"

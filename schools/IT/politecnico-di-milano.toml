@@ -1,0 +1,12 @@
+name = "Politecnico di Milano"
+country = "IT"
+website = "http://www.polimi.it/"
+
+[[offers]]
+name = "Uno spazio con te (Sportello di ascolto psicologico)"
+category = "health"
+summary = "Free psychological counselling desk for students living in the university residences."
+who = "Students (in the university residences)"
+source = "https://www.polimi.it/en/students"
+checked = 2026-12-31
+found_by = "script"

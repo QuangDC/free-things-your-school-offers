@@ -1,0 +1,51 @@
+name = "Université Paris 8 Vincennes-Saint-Denis"
+country = "FR"
+website = "http://www.univ-paris8.fr/"
+
+[[offers]]
+name = "Student health service (SSE) consultations"
+category = "health"
+summary = "Free medical, nurse and psychology consultations at the university's student health service."
+who = "Students"
+how = "Visit the student health service (SSE) in building C"
+limits = "Open Monday to Friday, 9:00 to 17:00; a nurse is on site in building C until 18:00"
+source = "https://www.univ-paris8.fr/Service-de-Sante-Etudiante-SSE"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "CAPSULE psychology consultations"
+category = "health"
+summary = "Up to five free, confidential one-to-one consultations with second-year master psychology students."
+who = "Students"
+limits = "Up to five individual consultations"
+source = "https://www.univ-paris8.fr/sante-mentale-etudiante"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "University library (Bibliothèque universitaire)"
+category = "library"
+summary = "Free access to the university library for students on the Passerelle FLE university diploma (DU)."
+who = "Students on the Passerelle FLE diploma (DU)"
+source = "https://www.univ-paris8.fr/-DU-Passerelle-de-FLE-pour-etudiant-e-s-en-exil-en-insertion-universitaire-"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Sports hall (Salle des sports)"
+category = "other"
+summary = "Free access to the university sports hall for students on the Passerelle FLE university diploma (DU)."
+who = "Students on the Passerelle FLE diploma (DU)"
+source = "https://www.univ-paris8.fr/-DU-Passerelle-de-FLE-pour-etudiant-e-s-en-exil-en-insertion-universitaire-"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Student house (Maison de l’étudiant)"
+category = "other"
+summary = "Free access to the student house for students on the Passerelle FLE university diploma (DU)."
+who = "Students on the Passerelle FLE diploma (DU)"
+source = "https://www.univ-paris8.fr/-DU-Passerelle-de-FLE-pour-etudiant-e-s-en-exil-en-insertion-universitaire-"
+checked = 2026-12-31
+found_by = "script"

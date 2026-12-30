@@ -1,0 +1,25 @@
+name = "Ecole Supérieure d'Ingénieurs en Génie Electrique"
+country = "FR"
+website = "http://www.esigelec.fr/"
+
+[[offers]]
+name = "Preventive medicine service (médecine préventive)"
+category = "health"
+summary = "Free health care from the Rouen university preventive medicine service, open to all ESIGELEC students at both sites."
+who = "ESIGELEC students, apprentices or not"
+how = "Use the preventive medicine service at the Madrillet or Mont-Saint-Aignan site"
+limits = "Care in the Rouen university preventive medicine service; no medicine given by the school infirmary"
+source = "http://www.esigelec.fr/fr/la-vie-etudiante-et-le-logement"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Psychological support (Soutien psychologique)"
+category = "health"
+summary = "Two free psychological support sessions for students identified by the student listening cell."
+who = "Students identified by the listening cell (cellule d'écoute)"
+how = "Students are referred through the listening cell"
+limits = "Two free sessions only"
+source = "http://www.esigelec.fr/fr/contribution-de-vie-etudiante-et-de-campus"
+checked = 2026-12-31
+found_by = "script"

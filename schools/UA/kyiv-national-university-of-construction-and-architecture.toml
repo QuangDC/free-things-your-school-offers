@@ -1,0 +1,14 @@
+name = "Kyiv National University of Construction and Architecture"
+country = "UA"
+website = "http://www.knuba.edu.ua/"
+
+[[offers]]
+name = "Interlibrary loan via Clarivate RapidILL"
+category = "library"
+summary = "Interlibrary loan service that lets KNUBA users order articles or books the library cannot access openly."
+who = "KNUBA library users"
+how = "Place an order through the Clarivate RapidILL service from the library"
+limits = "Used only when the publication is not openly available"
+source = "https://library.knuba.edu.ua/acm-digital-library/"
+checked = 2026-12-31
+found_by = "script"

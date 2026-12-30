@@ -1,0 +1,13 @@
+name = "University of Palermo"
+country = "IT"
+website = "http://www.unipa.it/"
+
+[[offers]]
+name = "Psychological support (Supporto Psicologico SIASP)"
+category = "health"
+summary = "Free psychological support for students facing emotional or relationship difficulties at university."
+who = "UniPa students"
+how = "Request through the link on the page; a consultation is then arranged"
+source = "https://www.unipa.it/ateneo/pari-opportunita/"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,13 @@
+name = "University of Pecs"
+country = "HU"
+website = "http://www.pte.hu/"
+
+[[offers]]
+name = "Canva"
+category = "software"
+summary = "Online design tool for presentations, posters and social media posts, with Canva Pro features provided free by the university."
+who = "University staff and students"
+how = "Use the university's Canva for Education access"
+source = "https://it.pte.hu/index%2Ephp/hu/it/szolgaltatasok/szoftver-licencek"
+checked = 2026-12-31
+found_by = "script"

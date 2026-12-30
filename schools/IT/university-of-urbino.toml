@@ -1,0 +1,23 @@
+name = "University of Urbino"
+country = "IT"
+website = "http://www.uniurb.it/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Office subscription to install and use the latest desktop versions of Word, Excel, PowerPoint and OneNote without limits."
+who = "Students (activate with university email)"
+how = "Activate the licence with your university email using the link on the page"
+source = "https://www.uniurb.it/ateneo/servizi-ict/utilita/office-365"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Psychological counselling (Sostegno Psicologico)"
+category = "health"
+summary = "Free counselling and psychological support for students facing personal, emotional or study-related difficulties."
+who = "All students of the University of Urbino"
+how = "Contact the service using the contacts on the page"
+source = "https://www.uniurb.it/studiaconnoi/futuri-studenti/orientarsi-e-scegliere/counseling-e-sostegno-psicologico"
+checked = 2026-12-31
+found_by = "script"

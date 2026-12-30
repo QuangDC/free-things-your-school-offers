@@ -1,0 +1,23 @@
+name = "Université Bourgogne Europe"
+country = "FR"
+website = "https://www.ube.fr/"
+
+[[offers]]
+name = "Wellbeing workshops (Cellule Bien-être)"
+category = "health"
+summary = "Regular free workshops from the wellbeing cell on stress, emotions, sophrology, social links and balanced eating."
+who = "Students (student area of the university website)"
+how = "Sign up for the workshops on the wellbeing cell page where registration is needed."
+limits = "Some activities need registration and others do not."
+source = "https://www.ube.fr/espace-etudiant/cellule-bien-etre/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Pad dispensers (Distributeurs de protections)"
+category = "health"
+summary = "Free sanitary pad and menstrual product dispensers for students on campus, run by the student solidarity centre."
+who = "Students (student solidarity centre)"
+source = "https://www.ube.fr/espace-etudiant/centre-de-solidarite-etudiante/"
+checked = 2026-12-31
+found_by = "script"

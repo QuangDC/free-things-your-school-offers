@@ -1,0 +1,14 @@
+name = "University of Cassino"
+country = "IT"
+website = "http://www.unicas.it/"
+
+[[offers]]
+name = "Psychological counselling (Counseling Psicologico)"
+category = "health"
+summary = "Free individual or group psychological counselling for students who face stress or difficulties that affect their studies."
+who = "Students, staff and teachers"
+how = "Request an individual meeting by email at supporto.psicologico@unicas.it"
+limits = "Maximum of 5 individual sessions"
+source = "https://www.unicas.it/servizio-di-counseling-psicologico-di-ateneo-scpa/"
+checked = 2026-12-31
+found_by = "script"

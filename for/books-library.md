@@ -3,7 +3,7 @@
 
 **Good for:** Textbooks, articles and databases you would otherwise pay for.
 
-34 offers · 34 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+60 offers · 57 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## United States · 9 schools
 
@@ -24,10 +24,33 @@
 - **University of Hertfordshire**: [Libby e-books, interlibrary loans and no overdue fines](https://ask.herts.ac.uk/lrc-services-and-support-to-help-reduce-costs)
 - **University of Oxford**: [Bodleian online library from anywhere](https://www.bodleian.ox.ac.uk/services/remote-access)
 
+## Belgium · 1 school
+
+- **Hogeschool Gent**: [Library book loans (Lenen van werken)](https://www.hogent.be/student/bibliotheken/bibliotheekreglement/) 🤖, [Interlibrary loan (Interbibliothecair leenverkeer)](https://www.hogent.be/student/bibliotheken/bibliotheekreglement/) 🤖
+
+## Bulgaria · 3 schools
+
+- **American University in Bulgaria**: [Interlibrary loan (limited free requests)](https://www.aubg.edu/panitza-library/policies/) 🤖
+- **Medical University Plovdiv**: [Library services and resources](https://mu-plovdiv.bg/en/about-us/centres/library-and-information-centre/faq/) 🤖
+- **Varna Free University**: [Library free automatic information service](https://www.vfu.bg/the-university/library-2.html) 🤖
+
 ## Canada · 2 schools
 
 - **St. Paul University**: [Mango Languages online courses via library](https://ustpaul.ca/en/jean-leon-allie-library-and-archives/) 🤖
 - **University of Toronto**: [UTSU Little Library textbook lending](https://www.utsu.ca/little-library/)
+
+## Czechia · 1 school
+
+- **Anglo-American University**: [AAU Library](https://www.aauni.edu/student-life/student-services-support/library/) 🤖, [Textbook rental from the AAU Library](https://www.aauni.edu/student-life/student-services-support/) 🤖
+
+## France · 6 schools
+
+- **Ecole Centrale de Lyon**: [Saint-Étienne library network borrowing](https://enise.ec-lyon.fr/en/campus/library) 🤖
+- **Ecole Nationale Supérieure de Techniques Avancées**: [Interlibrary loan](https://www.ensta.fr/en/campus/paris-saclay-campus/media-library-paris-saclay-campus) 🤖
+- **Institut Textile et Chimique de Lyon**: [Libraries (bibliothèques de l'enseignement supérieur)](https://www.itech.fr/vie-etudiante/vivre-a-lyon/profiter-de-la-vie-culturelle/) 🤖
+- **Université du Littoral Côte d'Opale**: [Document delivery between libraries (PEB)](https://www.univ-littoral.fr/campus/vie-etudiante/bulco-bibliotheques-universitaires/) 🤖
+- **Université Paris 8 Vincennes-Saint-Denis**: [University library (Bibliothèque universitaire)](https://www.univ-paris8.fr/-DU-Passerelle-de-FLE-pour-etudiant-e-s-en-exil-en-insertion-universitaire-) 🤖
+- **Université Sorbonne Paris Nord**: [Online library resources (ressources électroniques)](https://www.univ-spn.fr/bibliotheques-universitaires/) 🤖
 
 ## Germany · 3 schools
 
@@ -38,6 +61,15 @@
 ## India · 1 school
 
 - **Dr. Sudhir Chandra Sur Institute of Technology and Sports Complex**: [College digital library with free internet access](https://www.surtech.edu.in/about-the-library.php) 🤖
+
+## Italy · 1 school
+
+- **University of Italian Studies for Foreigners of Siena**: [Interlibrary loan (Prestito interbibliotecario)](https://www.unistrasi.it/1/109/299/Biblioteca_di_Ateneo.htm) 🤖
+
+## Lithuania · 2 schools
+
+- **ISM University of Management and Economics**: [ISM library and its resources](https://www.ism.lt/en/library/) 🤖
+- **Mykolas Romeris University**: [Interlibrary loan from Lithuanian libraries](https://www.mruni.eu/en/library/services/) 🤖
 
 ## Malaysia · 1 school
 
@@ -51,6 +83,24 @@
 
 - **Centro Escolar University**: [Cybrary free internet hours](https://www.ceu.edu.ph/static/campus-life/10.html) 🤖
 - **Samar State University**: [E-books and e-journals (SSU Library)](https://www.ssu.edu.ph/2021/09/10/ssu-library-students-get-access-to-more-free-e-books-e-journals/) 🤖
+
+## Poland · 3 schools
+
+- **AGH University of Science and Technology**: [Sylabus e-textbooks](https://bw.imir.agh.edu.pl/) 🤖
+- **Józef Tyszkiewicz College of Business and Computer Science in Bielsko-Biala**: [IBUK LIBRA e-book reading room](https://tyszkiewicz.edu.pl/biblioteki-cyfrowe/) 🤖
+- **Vistula University**: [AleBank.pl journals](https://vistula.edu.pl/student/biblioteka) 🤖
+
+## Romania · 4 schools
+
+- **Romanian-American University**: [RAU Library online databases](https://www.rau.ro/library/?lang=en) 🤖
+- **Transilvania University of Brasov**: [Library card](https://unitbv.ro/en/library) 🤖
+- **University of Oradea**: [Library card](https://www.uoradea.ro/en/library/services-and-fees/) 🤖
+- **University of Petrosani**: [Scientific databases (bazele de date științifice)](https://ghidul-studentului.upet.ro/) 🤖, [Library card (permis de bibliotecă gratuit)](https://ghidul-studentului.upet.ro/) 🤖
+
+## Ukraine · 2 schools
+
+- **Kyiv National University of Construction and Architecture**: [Interlibrary loan via Clarivate RapidILL](https://library.knuba.edu.ua/acm-digital-library/) 🤖
+- **Odesa Polytechnic National University**: [E-library access (безкоштовного доступу)](https://op.edu.ua/library/about/digitallibraryroom) 🤖
 
 ## United Arab Emirates · 1 school
 

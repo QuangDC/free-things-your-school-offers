@@ -3,7 +3,7 @@
 
 **Good for:** Cheap ways to have a good weekend.
 
-50 offers · 42 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+60 offers · 52 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## United States · 26 schools
 
@@ -58,9 +58,25 @@
 
 - **University of Southern Denmark**: [SDU Culture Club](https://www.sdu.dk/en/students) 🤖
 
+## France · 9 schools
+
+- **Conservatoire National des Arts et Métiers**: [Arts et Métiers museum (Musée des Arts et Métiers)](https://culture.cnam.fr/) 🤖
+- **Ecole des Ingénieurs de la Ville de Paris**: [Theatre and museum outings (sorties gratuites)](http://www.eivp-paris.fr/campus-eivp/vie-etudiante-et-associative) 🤖
+- **Institut Supérieure d'Electronique de Paris**: [DJ training with Wayout (formations gratuites)](https://www.isep.fr/vie-associative-etudiante/vie-associative/) 🤖
+- **Université Claude Bernard Lyon 1**: [Cultural season at Astrée theatre (saison culturelle)](https://www.univ-lyon1.fr/campus/vie-etudiante) 🤖
+- **Université d'Orléans**: [Shows at the Bouillon](https://www.univ-orleans.fr/en/univ/campus-life/student-life-and-campus-contribution-cvec) 🤖
+- **Université de Toulon**: [Student activities (Vie étudiante)](https://www.univ-tln.fr/profil-etudiant/) 🤖
+- **Université de Toulouse**: [Winter events (Les Parenthèses d'Hiver)](https://www.utoulouse.fr/vie-etudiante-et-associative/les-parentheses-dhiver-animations-gratuites) 🤖
+- **Université du Littoral Côte d'Opale**: [BULCO cultural events (Animation culturelle)](https://www.univ-littoral.fr/campus/vie-etudiante/bulco-bibliotheques-universitaires/) 🤖
+- **Université Marie et Louis Pasteur**: [Cultural workshops (ateliers artistiques et culturels)](https://www.umlp.fr/vie-etudiante/la-culture/rencontres-visites-et-ateliers-artistiques-et-culturels) 🤖
+
 ## Germany · 1 school
 
 - **Hochschule für Künste im Sozialen, Ottersberg**: [Culture semester ticket (Kultursemesterticket)](https://www.hks-ottersberg.de/studium/Arts-and-community/) 🤖
+
+## Greece · 1 school
+
+- **University of Crete**: [Music in education (Η Τέχνη του ρυθμού στην εκπαίδευση)](https://www.uoc.gr/campus-life/) 🤖
 
 ## India · 1 school
 

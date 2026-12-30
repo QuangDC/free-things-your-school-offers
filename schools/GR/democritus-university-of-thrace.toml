@@ -1,0 +1,35 @@
+name = "Democritus University of Thrace"
+country = "GR"
+website = "https://www.duth.gr/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Microsoft 365 for Education: Windows licence key, Word, Excel, PowerPoint, OneNote and Teams, installable on personal devices."
+who = "DUTH academic community: students, faculty and staff"
+how = "Log in at portal.office.com with your @duth.gr account, then install Office from the office.com install page"
+limits = "Requires an active DUTH institutional account"
+source = "https://itc.duth.gr/ms-office365/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "OneDrive"
+category = "storage"
+summary = "1 TB of personal cloud storage with OneDrive, included in the free Microsoft 365 for Education offer."
+who = "DUTH academic community: students, faculty and staff"
+how = "Use the OneDrive app or portal.office.com with your @duth.gr account"
+limits = "1 TB for personal use"
+source = "https://itc.duth.gr/ms-office365/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Microsoft Azure Dev Tools"
+category = "software"
+summary = "Free Microsoft software for teaching and learning, provided to members of the university community."
+who = "University community members, including students"
+limits = "For educational purposes"
+source = "https://itc.duth.gr/el/services/software/"
+checked = 2026-12-31
+found_by = "script"

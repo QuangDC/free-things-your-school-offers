@@ -1,0 +1,11 @@
+<!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
+# Université de Nimes
+
+**2 offers** · [School website](http://www.unimes.fr/) · [All schools in France](../FR.md) · [Edit this school](../../schools/FR/universite-de-nimes.toml)
+
+✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
+
+## Health, counselling and gym · 2
+
+- **[Hygiene products (Distr'HYb)](https://www.unimes.fr/fr/vie-de-campus/lutte-contre-la-precarite-etudiante/le-distr-hyb-un-distributeur-de-produits-d-hygiene-gratuits.html)**: Free dispenser with more than 20 basic hygiene products for all students at Nîmes Université. Use the Distr'HYb dispenser on campus. *For: All students of Nîmes Université.* Checked 2026-12-31 ✅ 🤖
+- **[Period products (protections hygiéniques)](https://www.unimes.fr/fr/vie-de-campus/associations_etudiantes/fsdie.html)**: Period products are free in dispensers across the whole university, set up by the TRACE student association. Take them from the dispensers on campus. *For: All students of Nîmes Université.* Checked 2026-12-31 ✅ 🤖

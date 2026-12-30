@@ -1,0 +1,14 @@
+name = "Technical University of Koszalin"
+country = "PL"
+website = "http://www.tu.koszalin.pl/"
+
+[[offers]]
+name = "Psychological consultations (konsultacje psychologiczne)"
+category = "health"
+summary = "Free psychological consultations run by the university Mental Health Support Centre."
+who = "Students, PhD students and staff"
+how = "Contact the university Mental Health Support Centre"
+limits = "Consultations pause during the summer break"
+source = "https://tu.koszalin.pl/bon/kat/1738/centrum-wsparcia-zdrowia-psychicznego"
+checked = 2026-12-31
+found_by = "script"

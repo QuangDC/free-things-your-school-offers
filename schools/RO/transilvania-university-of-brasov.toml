@@ -1,0 +1,25 @@
+name = "Transilvania University of Brasov"
+country = "RO"
+website = "http://www.unitbv.ro/"
+
+[[offers]]
+name = "Library card"
+category = "library"
+summary = "Library card that is free for students; it is needed to use the library collections."
+who = "Students"
+how = "Show your ID and endorsed student card to the staff in the free access room (2nd floor, Aula building)"
+limits = "Duplicate card 15 lei; overdue loans 0.5 lei per day per book"
+source = "https://unitbv.ro/en/library"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Microsoft subscriptions, including Windows and MS Office, that students can install on their own computers during studies."
+who = "Students and university members"
+how = "Register through the Intranet under Servicii IT > Subscriptii Microsoft"
+limits = "Available for the period of studies"
+source = "https://unitbv.ro/servicii-it.html"
+checked = 2026-12-31
+found_by = "script"

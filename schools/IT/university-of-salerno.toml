@@ -1,0 +1,14 @@
+name = "University of Salerno"
+country = "IT"
+website = "http://www.unisa.it/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free access to the Office 365 suite (Word, Excel, PowerPoint, OneNote, Outlook and more), with downloads and cloud storage."
+who = "All students and staff"
+how = "Use the university Office 365 service page to download the suite."
+limits = "Downloads are for install on your own devices; cloud storage space is included."
+source = "https://web.unisa.it/servizi-on-line/office-365"
+checked = 2026-12-31
+found_by = "script"

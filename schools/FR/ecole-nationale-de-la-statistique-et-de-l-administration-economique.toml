@@ -1,0 +1,13 @@
+name = "Ecole Nationale de la Statistique et de l'Administration Economique"
+country = "FR"
+website = "http://www.ensae.fr/"
+
+[[offers]]
+name = "Public speaking training (Agora)"
+category = "learning"
+summary = "A free cycle of public speaking training run by the Agora student association, ending in an open eloquence contest."
+who = "Students of ENSAE Paris"
+how = "Through the Agora student association (agora@ensae.fr)"
+source = "https://www.ensae.fr/en/vie-ecole/associations-etudiantes"
+checked = 2026-12-31
+found_by = "script"

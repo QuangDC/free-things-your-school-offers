@@ -1,0 +1,25 @@
+name = "Corvinus University of Budapest"
+country = "HU"
+website = "https://www.uni-corvinus.hu/"
+
+[[offers]]
+name = "Student computer labs (free use)"
+category = "hardware"
+summary = "Computer labs on the 1st and 2nd floor of the Sóház building that students can use."
+who = "Students enrolled with a valid student card"
+how = "Go to the labs during opening hours and log in with your user ID and password."
+limits = "Scheduled courses and exams take priority. Open Mon-Fri 8:00-21:30 and Sat 8:00-17:30."
+source = "https://www.uni-corvinus.hu/main-page/life-at-corvinus/it-services/student-services/?lang=en"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Psychological counselling (wellbeing centre)"
+category = "health"
+summary = "Confidential short-term counselling with a qualified counsellor, in person or by video call, for mental health and study stress."
+who = "Students"
+how = "Send a consultation request through the wellbeing centre page."
+limits = "Short-term process focused on current issues."
+source = "https://www.uni-corvinus.hu/post/landing-page/hallgatoi-wellbeing-es-kozosseg-kozpont/?lang=en"
+checked = 2026-12-31
+found_by = "script"

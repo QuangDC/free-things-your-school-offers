@@ -3,7 +3,7 @@
 
 **Good for:** Groceries and meals when money is short.
 
-350 offers · 341 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+359 offers · 349 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## United States · 304 schools
 
@@ -341,6 +341,10 @@
 - **University of Manchester**: [Community fridge and SU Eats meal kits](https://www.studentsupport.manchester.ac.uk/finances/unexpected-financial-need/), [Free breakfasts at the Learning Commons and in exam season](https://www.studentsupport.manchester.ac.uk/finances/unexpected-financial-need/)
 - **University of York**: [Food pantry](https://www.york.ac.uk/students/support/money-housing/cost-of-living/) 🤖
 
+## Belgium · 1 school
+
+- **Katholieke Universiteit Leuven, Campus Kortrijk**: [Hot drinks (warme chocomelk, koffie of thee)](https://kulak.kuleuven.be/nl/studeren/studentenvoorzieningen/ontspannen-blok) 🤖, [Fruit (gratis stuk fruit)](https://kulak.kuleuven.be/nl/studeren/studentenvoorzieningen/ontspannen-blok) 🤖
+
 ## Brazil · 1 school
 
 - **University of São Paulo**: [Emergency free meals at university restaurants](https://prip.usp.br/servicos/alimentacao/)
@@ -356,11 +360,26 @@
 - **University of the Fraser Valley**: [Food pantry](https://www.ufv.ca/student-experience-office/wellness-programs/ufv-food-pantry/) 🤖
 - **University of Toronto**: [UTSU Food Bank](https://www.utsu.ca/food-bank/)
 
+## France · 2 schools
+
+- **Université de Montpellier**: [Weekly food distribution (distributions alimentaires)](https://www.umontpellier.fr/campus/vie-etudiante/vie-quotidienne) 🤖
+- **Université Paris-Saclay**: [Food distributions (distributions alimentaires)](https://www.universite-paris-saclay.fr/en/campus-life/student-support) 🤖
+
+## Greece · 3 schools
+
+- **Agricultural University of Athens**: [Meals (Δωρεάν σίτιση)](https://www2.aua.gr/el/info/aitiseis) 🤖
+- **National Technical University of Athens**: [Meals card (campus restaurant)](https://erasmus.ntua.gr/en/) 🤖
+- **University of West Attica**: [Meals (Food ID)](https://www.uniwa.gr/en/life-at-uniwa/student-services/restaurants/) 🤖
+
 ## Ireland · 3 schools
 
 - **Dublin City University**: [The Pantry and student breakfast](https://www.dcu.ie/studentsupport/z-finance)
 - **University College Cork**: [Students' Union breakfast club](https://www.ucc.ie/en/sfsa/further-supports/costoflivingmeasures/)
 - **University of Galway**: [Students' Union food pantry](https://su.universityofgalway.ie/news/su-weekly-email-1-3rd-september-2026/)
+
+## Italy · 1 school
+
+- **Scuola Normale Superiore**: [Meals (vitto)](https://www.sns.it/it/5x1000-alla-normale) 🤖
 
 ## New Zealand · 1 school
 
@@ -369,3 +388,7 @@
 ## Norway · 1 school
 
 - **University of Agder**: [Student breakfast (Gratis studentfrokost)](https://www.uia.no/studier/for-studenter/arrangementer/studentfrokost-krs-12-januar.html) 🤖
+
+## Romania · 1 school
+
+- **University of Medicine and Pharmacy of Timisoara**: [Hot meals (masă caldă gratuită)](https://www.umft.ro/ro/masa-calda-gratuita-an-universitar-2026-2027/) 🤖

@@ -3,7 +3,7 @@
 
 **Good for:** Statistics, modelling, maps, chemistry drawings, thesis data.
 
-310 offers · 143 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+313 offers · 146 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -189,3 +189,12 @@
 ## Mexico · 1 school
 
 - **National Autonomous University of Mexico**: [MATLAB for the UNAM community](https://www.tic.unam.mx/2019/08/26/matlab-disponible-para-comunidad-unam/), [Mathematica (Wolfram) licence](https://docencia.tic.unam.mx/wordpress/wolfram-academy/) 🤖
+
+## Portugal · 2 schools
+
+- **Universidade do Algarve**: [MATLAB](https://www.ualg.pt/en/software-and-applications) 🤖
+- **Universidade do Porto**: [MATLAB](https://www.up.pt/portal/en/updigital/software/community/) 🤖
+
+## Romania · 1 school
+
+- **Technical University of Iasi**: [MATLAB](https://dicd.tuiasi.ro/ro/) 🤖

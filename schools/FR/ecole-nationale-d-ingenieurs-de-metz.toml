@@ -1,0 +1,13 @@
+name = "Ecole Nationale d'Ingénieurs de Metz"
+country = "FR"
+website = "http://www.enim.fr/"
+
+[[offers]]
+name = "Health consultations (consultations gratuites)"
+category = "health"
+summary = "Free, confidential health consultations from the university health service for students."
+who = "Students"
+how = "Contact the university health service (service de santé universitaire)"
+source = "https://www.enim.fr/vie-du-campus/vie-etudiante"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,13 @@
+name = "University of Rijeka"
+country = "HR"
+website = "http://www.uniri.hr/"
+
+[[offers]]
+name = "University Counselling Centre"
+category = "health"
+summary = "Free psychological counselling, academic accommodation counselling and career guidance for students."
+who = "Students and staff of the University of Rijeka"
+how = "Contact the University Counselling Centre"
+source = "https://uniri.hr/en/university-and-community/university-counseling-center/"
+checked = 2026-12-31
+found_by = "script"

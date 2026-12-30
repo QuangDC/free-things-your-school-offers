@@ -1,0 +1,66 @@
+name = "Université Marie et Louis Pasteur"
+country = "FR"
+website = "https://www.umlp.fr/"
+
+[[offers]]
+name = "Student health service (Service de santé étudiante)"
+category = "health"
+summary = "Free consultations, health checks, prevention and psychological support for students."
+who = "Students on the Besancon, Belfort and Montbeliard campuses"
+how = "Book at the SSE reception, on site or by phone"
+limits = "Some services (e.g. sexologist) are only on certain campuses or days"
+source = "https://www.umlp.fr/vie-etudiante/ma-sante"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Washable period underwear (culotte menstruelle)"
+category = "health"
+summary = "Free reusable period underwear given out at the student health service."
+who = "Students"
+how = "Collect at the SSE reception in Besancon, Belfort or Montbeliard with your student card"
+limits = "Sizes 36 to 52 only"
+source = "https://www.umlp.fr/vie-etudiante/ma-sante"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Cultural workshops (ateliers artistiques et culturels)"
+category = "culture"
+summary = "Free meetings with authors and artists, visits and creative workshops offered during the year."
+who = "All students"
+limits = "Programme funded by the student campus contribution (CVEC)"
+source = "https://www.umlp.fr/vie-etudiante/la-culture/rencontres-visites-et-ateliers-artistiques-et-culturels"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Campus Sports (sport and wellbeing activities)"
+category = "other"
+summary = "Free weekly sports and wellbeing classes, at lunchtime and in the evening, with over 40 activities."
+who = "Students"
+limits = "Also open to university staff; sessions on the Besancon, Belfort, Montbeliard and Vesoul campuses"
+source = "https://www.umlp.fr/vie-etudiante/le-sport"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Campus Ressourcerie (La Ressourcerie des campus)"
+category = "other"
+summary = "Second-hand everyday items collected, reused and given away free to students on the Bouloie campus."
+who = "Students"
+how = "Visit the Ressourcerie on the Bouloie campus, Besancon"
+source = "https://www.umlp.fr/notre-universite/nos-campus/nos-lieux-de-vie-etudiante"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Student entrepreneur support (PÉPITE BFC)"
+category = "career"
+summary = "Free, personal coaching to build a business project alongside your studies, with national student-entrepreneur status."
+who = "Students in Bourgogne-Franche-Comte who meet the criteria"
+how = "Apply through PÉPITE BFC"
+limits = "Needs the national student-entrepreneur status (SNEE)"
+source = "https://www.umlp.fr/formation/parcours-sur-mesure/entrepreneuriat-etudiant"
+checked = 2026-12-31
+found_by = "script"

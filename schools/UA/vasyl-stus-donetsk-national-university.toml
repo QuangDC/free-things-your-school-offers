@@ -1,0 +1,14 @@
+name = "Vasyl' Stus Donetsk National University"
+country = "UA"
+website = "http://www.donnu.edu.ua/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Full Office suite (Word, Excel, PowerPoint, Outlook, Access) for free for DonNU students and staff."
+who = "Students and staff of DonNU"
+how = "Use the Office 365 page of DonNU and sign in with your university account."
+limits = "Install on up to 5 PCs or Macs."
+source = "http://365.donnu.edu.ua"
+checked = 2026-12-31
+found_by = "script"

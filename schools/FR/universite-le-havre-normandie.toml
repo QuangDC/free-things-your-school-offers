@@ -1,0 +1,36 @@
+name = "Université Le Havre Normandie"
+country = "FR"
+website = "http://www.univ-lehavre.fr/"
+
+[[offers]]
+name = "French as a foreign language courses (FLE)"
+category = "learning"
+summary = "Free French language courses at all levels, 3 to 6 hours a week, worth 5 ECTS per semester."
+who = "Exchange students (Erasmus+, EUNICoast, ISEP, bilateral)"
+how = "Register with the International Relations Directorate at dri@univ-lehavre.fr."
+limits = "Only for exchange students."
+source = "https://www.univ-lehavre.fr/fr/international/venir-au-havre/etudiants-internationaux/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "French support tutoring (Tutorat de soutien en français)"
+category = "learning"
+summary = "Free French-language support tutoring, with group sessions or one-to-one appointments."
+who = "All students of the university"
+how = "Email the tutors at tutorat-fr@univ-lehavre.fr."
+limits = "Group sessions by sign-up; individual help by appointment."
+source = "https://www.univ-lehavre.fr/fr/international/venir-au-havre/etudiants-internationaux/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Student health service (Service de santé étudiante)"
+category = "health"
+summary = "Free nurse drop-in care, health check-ups, midwife and addiction-care visits, free vaccinations and sophrology workshops."
+who = "Students"
+how = "Walk in to a nurse without an appointment, or book with the service at any of the 3 university sites."
+limits = "Midwife and addiction visits are by appointment; vaccination needs the prescription and health book."
+source = "https://www.univ-lehavre.fr/fr/vie-de-campus/sante-handicap/sante-medecine-preventive/"
+checked = 2026-12-31
+found_by = "script"

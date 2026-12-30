@@ -1,0 +1,25 @@
+name = "Université d'Orléans"
+country = "FR"
+website = "http://www.univ-orleans.fr/"
+
+[[offers]]
+name = "SUAPSE sports activities"
+category = "other"
+summary = "Registration to the university sports activities at SUAPSE is free for all students, funded by the CVEC fee."
+who = "Students of the University of Orléans"
+how = "Register for the SUAPSE activities you want"
+limits = "Funded through the CVEC student contribution"
+source = "https://www.univ-orleans.fr/en/univ/campus-life/student-life-and-campus-contribution-cvec"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Shows at the Bouillon"
+category = "culture"
+summary = "Shows at the Bouillon venue are free for all University of Orléans students, funded by the CVEC fee."
+who = "Students of the University of Orléans"
+how = "Register for shows through the university's booking"
+limits = "Funded through the CVEC student contribution"
+source = "https://www.univ-orleans.fr/en/univ/campus-life/student-life-and-campus-contribution-cvec"
+checked = 2026-12-31
+found_by = "script"

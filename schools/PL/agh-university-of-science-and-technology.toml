@@ -1,0 +1,13 @@
+name = "AGH University of Science and Technology"
+country = "PL"
+website = "http://www.agh.edu.pl/"
+
+[[offers]]
+name = "Sylabus e-textbooks"
+category = "learning"
+summary = "Free access to over 500 e-textbooks for AGH students, run as the Sylabus project."
+who = "Students of AGH"
+how = "See the AGH Library website for details on access."
+source = "https://bw.imir.agh.edu.pl/"
+checked = 2026-12-31
+found_by = "script"

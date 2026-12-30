@@ -1,0 +1,13 @@
+name = "Ecole Nationale Supérieure de Chimie de Rennes"
+country = "FR"
+website = "http://www.ensc-rennes.fr/"
+
+[[offers]]
+name = "Sanitary products (protections hygiéniques)"
+category = "other"
+summary = "Free sanitary products provided in the school toilets."
+who = "Students"
+how = "Available in the school toilets."
+source = "http://www.ensc-rennes.fr/chimie-solidaire"
+checked = 2026-12-31
+found_by = "script"

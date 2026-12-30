@@ -1,0 +1,25 @@
+name = "Florida Universitaria"
+country = "ES"
+website = "https://www.floridauniversitaria.es/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free download of the Microsoft Office package for students with a Florida Universitaria account."
+who = "Students with a Florida Universitaria account"
+how = "Download with your Florida student account"
+limits = "Up to 15 devices (5 PCs or Macs, 5 tablets, 5 Android or iOS phones)"
+source = "https://www.floridauniversitaria.es/conocenos/campus-y-vida-universitaria/ventajas/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Shuttle bus to Catarroja campus"
+category = "transport"
+summary = "A free shuttle bus linking the Torrent metro stop and Catarroja train station with the Catarroja campus."
+who = "Students of Florida Universitària"
+how = "Register in advance using the shuttle timetable page"
+limits = "Registration is required"
+source = "https://www.floridauniversitaria.es/conocenos/campus-y-vida-universitaria/localizacion-y-transporte/"
+checked = 2026-12-31
+found_by = "script"

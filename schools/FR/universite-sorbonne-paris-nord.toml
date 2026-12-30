@@ -1,0 +1,14 @@
+name = "Université Sorbonne Paris Nord"
+country = "FR"
+website = "https://www.univ-spn.fr/"
+
+[[offers]]
+name = "Online library resources (ressources électroniques)"
+category = "library"
+summary = "Electronic library resources are free to access, on site or online after logging in with the university ENT."
+who = "University users (students)"
+how = "Log in through the university ENT to reach the e-resources from outside the library."
+limits = "Free on site; remote access needs ENT login."
+source = "https://www.univ-spn.fr/bibliotheques-universitaires/"
+checked = 2026-12-31
+found_by = "script"

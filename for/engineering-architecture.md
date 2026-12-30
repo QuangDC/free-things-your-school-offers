@@ -3,7 +3,7 @@
 
 **Good for:** Drawing and testing parts and buildings, making prototypes.
 
-183 offers · 129 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+186 offers · 132 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -171,6 +171,15 @@
 ## Mexico · 1 school
 
 - **National Autonomous University of Mexico**: [MATLAB for the UNAM community](https://www.tic.unam.mx/2019/08/26/matlab-disponible-para-comunidad-unam/)
+
+## Portugal · 2 schools
+
+- **Universidade do Algarve**: [MATLAB](https://www.ualg.pt/en/software-and-applications) 🤖
+- **Universidade do Porto**: [MATLAB](https://www.up.pt/portal/en/updigital/software/community/) 🤖
+
+## Romania · 1 school
+
+- **Technical University of Iasi**: [MATLAB](https://dicd.tuiasi.ro/ro/) 🤖
 
 ## Singapore · 1 school
 

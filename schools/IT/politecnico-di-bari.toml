@@ -1,0 +1,35 @@
+name = "Politecnico di Bari"
+country = "IT"
+website = "http://www.poliba.it/"
+
+[[offers]]
+name = "Career Service"
+category = "career"
+summary = "Career Service support such as CV review is free for students and graduates of Politecnico di Bari."
+who = "Students and graduates"
+how = "Use the Career Service / Placement Office at the Campus, Via Orabona 4"
+source = "https://www.poliba.it/it/domande-frequenti-e-contatti"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Language Training Labs"
+category = "learning"
+summary = "Free individual or group tutoring sessions with mother-tongue teachers or Language Centre staff to support language study."
+who = "Students and staff"
+how = "Check the calendar on Microsoft Teams or the Language Centre page of the Politecnico website"
+limits = "Sessions run on a published calendar"
+source = "https://www.poliba.it/it/centro-linguistico-di-ateneo"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Language Courses"
+category = "learning"
+summary = "Free language courses in English, German, Spanish and Italian, taught by mother-tongue teachers, with a final test and attendance certificate."
+who = "Foreign students"
+how = "Enrol through the Language Centre (two sessions per year)"
+limits = "Small groups with a fixed number of places; available for foreign students"
+source = "https://www.poliba.it/it/centro-linguistico-di-ateneo"
+checked = 2026-12-31
+found_by = "script"

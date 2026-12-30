@@ -3,7 +3,7 @@
 
 **Good for:** Wi-Fi, laundry, child care and other things that fit nowhere else.
 
-189 offers · 133 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+214 offers · 150 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## United States · 87 schools
 
@@ -127,6 +127,11 @@
 
 - **Medizinische Universität Wien**: [Think-cell](https://www.meduniwien.ac.at/web/studierende/service-center/it-services-fuer-studierende/softwarebestellung/) 🤖, [Eye-Able](https://www.meduniwien.ac.at/web/studierende/service-center/it-services-fuer-studierende/softwarebestellung/) 🤖
 
+## Belgium · 2 schools
+
+- **Hogeschool Gent**: [Windows 11 Education](https://www.hogent.be/helpdesk/) 🤖
+- **Howest University of Applied Sciences**: [Workspace in incubator (Gratis werkruimte)](https://www.howest.be/nl/student-life/ondernemen) 🤖
+
 ## Canada · 7 schools
 
 - **Conestoga College**: [Bluebeam Revu](https://it.conestogac.on.ca/downloads) 🤖, [QuickBooks Online](https://it.conestogac.on.ca/downloads) 🤖
@@ -137,6 +142,19 @@
 - **University of Toronto**: [Kurzweil 3000](https://www.dlsph.utoronto.ca/students/current-students/student-resources/software-for-students/) 🤖
 - **Wilfrid Laurier University**: [Namecoach](https://students.wlu.ca/campus-services/tech-services/software/index.html) 🤖
 
+## Czechia · 1 school
+
+- **Czech Technical University in Prague**: [Windows 11 Education](https://ist.cvut.cz/en/our-services/microsoft-campus-licence/) 🤖
+
+## France · 6 schools
+
+- **Ecole Nationale Supérieure de Chimie de Rennes**: [Sanitary products (protections hygiéniques)](http://www.ensc-rennes.fr/chimie-solidaire) 🤖
+- **Ecole Polytechnique Universitaire de Lille**: [Sports classes (activités gratuites)](https://www.polytech-lille.fr/campus-de-villeneuve-dascq/) 🤖
+- **Université d'Orléans**: [SUAPSE sports activities](https://www.univ-orleans.fr/en/univ/campus-life/student-life-and-campus-contribution-cvec) 🤖
+- **Université Marie et Louis Pasteur**: [Campus Sports (sport and wellbeing activities)](https://www.umlp.fr/vie-etudiante/le-sport) 🤖, [Campus Ressourcerie (La Ressourcerie des campus)](https://www.umlp.fr/notre-universite/nos-campus/nos-lieux-de-vie-etudiante) 🤖
+- **Université Paris 8 Vincennes-Saint-Denis**: [Sports hall (Salle des sports)](https://www.univ-paris8.fr/-DU-Passerelle-de-FLE-pour-etudiant-e-s-en-exil-en-insertion-universitaire-) 🤖, [Student house (Maison de l’étudiant)](https://www.univ-paris8.fr/-DU-Passerelle-de-FLE-pour-etudiant-e-s-en-exil-en-insertion-universitaire-) 🤖
+- **Université Savoie Mont Blanc**: [Educational software (logiciels gratuits)](https://www.univ-smb.fr/vie-etudiante-campus/) 🤖
+
 ## Germany · 5 schools
 
 - **Evangelische Hochschule Bochum**: [Citavi](https://www.evh-bochum.de/hochschulrechenzentrum.html) 🤖
@@ -144,6 +162,10 @@
 - **Hochschule Wismar**: [DATEV Students online](https://www.hs-wismar.de/hochschule/einrichtungen/itsmz/it-info/) 🤖, [Citavi](https://www.hs-wismar.de/hochschule/einrichtungen/itsmz/it-info/) 🤖
 - **Katholische Hochschule Freiburg**: [Citavi](https://www.kh-freiburg.de/de/hochschule/it-abteilung) 🤖
 - **Nordakademie**: [Citavi](https://www.nordakademie.de/deine-nordakademie/bibliothek/) 🤖
+
+## Greece · 1 school
+
+- **American College of Thessaloniki**: [ACT campus tennis courts](https://www.act.edu/student-services/sports) 🤖
 
 ## Hong Kong · 2 schools
 
@@ -154,6 +176,10 @@
 
 - **Bezalel Academy of Art and Design**: [Cinema 4D](https://www.bezalel.ac.il/en/services/computer-labs-and-print-center/software) 🤖
 
+## Italy · 1 school
+
+- **Scuola Normale Superiore**: [Accommodation (alloggio)](https://www.sns.it/it/5x1000-alla-normale) 🤖
+
 ## Netherlands · 1 school
 
 - **Radboud University**: [Student counsellor](https://www.ru.nl/en/students/wellbeing/student-support/counsellors) 🤖, [Student advisor](https://www.ru.nl/en/students/wellbeing/student-support/counsellors/student-advisor) 🤖, [Confidential advisor](https://www.ru.nl/en/students/wellbeing/student-support/counsellors/confidential-advisor) 🤖
@@ -163,13 +189,34 @@
 - **Open Polytechnic**: [Helperbird assistive technology browser tool](https://www.openpolytechnic.ac.nz/current-students/open-polytechnic-online/assistive-technology-tools/) 🤖
 - **University of Auckland**: [Google Workspace](https://www.auckland.ac.nz/en/students/digital-tools-support/software-storage/software-applications-students.html) 🤖
 
+## Romania · 2 schools
+
+- **Technical University of Iasi**: [Windows](https://dicd.tuiasi.ro/ro/) 🤖
+- **University of Oradea**: [Individual study cabinets](https://www.uoradea.ro/en/library/services-and-fees/) 🤖
+
+## Serbia · 1 school
+
+- **Singidunum University**: [CircuitLab](https://singidunum.ac.rs/page/circuitlab-licence-za-studente) 🤖
+
 ## Singapore · 1 school
 
 - **Singapore Polytechnic**: [Software (SP software list)](https://www.sp.edu.sg/student-services/it-services) 🤖
 
+## Slovakia · 1 school
+
+- **Slovak University of Technology in Bratislava**: [Visual Studio](https://www.stuba.sk/sk/univerzita/organizacna-struktura/univerzitne-pracoviska/centrum-vypoctovej-techniky/navody/microsoft-365-education/azure-dev-tools-for-teaching) 🤖, [Project Professional](https://www.stuba.sk/sk/univerzita/organizacna-struktura/univerzitne-pracoviska/centrum-vypoctovej-techniky/navody/microsoft-365-education/azure-dev-tools-for-teaching) 🤖, [Visio](https://www.stuba.sk/sk/univerzita/organizacna-struktura/univerzitne-pracoviska/centrum-vypoctovej-techniky/navody/microsoft-365-education/azure-dev-tools-for-teaching) 🤖, [Access](https://www.stuba.sk/sk/univerzita/organizacna-struktura/univerzitne-pracoviska/centrum-vypoctovej-techniky/navody/microsoft-365-education/azure-dev-tools-for-teaching) 🤖, [Windows Server](https://www.stuba.sk/sk/univerzita/organizacna-struktura/univerzitne-pracoviska/centrum-vypoctovej-techniky/navody/microsoft-365-education/azure-dev-tools-for-teaching) 🤖, [Hyper-V](https://www.stuba.sk/sk/univerzita/organizacna-struktura/univerzitne-pracoviska/centrum-vypoctovej-techniky/navody/microsoft-365-education/azure-dev-tools-for-teaching) 🤖, [Windows 11 Education (Student Use Benefit)](https://www.stuba.sk/sk/univerzita/organizacna-struktura/univerzitne-pracoviska/centrum-vypoctovej-techniky/navody/microsoft-365-education/azure-dev-tools-for-teaching) 🤖
+
+## Spain · 1 school
+
+- **Universidad Católica San Antonio**: [UCAM Apps (Google Workspace)](https://international.ucam.edu/services/it/apps-gooogle) 🤖
+
 ## Switzerland · 1 school
 
 - **University of Teacher Education in Special Needs (HfH)**: [Lucidspark](https://www.hfh.ch/studierendenportal/werkzeuge/software) 🤖
+
+## Ukraine · 1 school
+
+- **Ivano-Frankivsk National University of Oil and Gas**: [Emergency cash aid (грошова допомога)](https://nung.edu.ua/department/student-union/01-osnovna-informaciya) 🤖
 
 ## Vietnam · 3 schools
 

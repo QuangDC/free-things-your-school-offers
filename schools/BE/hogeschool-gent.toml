@@ -1,0 +1,46 @@
+name = "Hogeschool Gent"
+country = "BE"
+website = "https://www.hogent.be/"
+
+[[offers]]
+name = "Windows 11 Education"
+category = "software"
+summary = "A free version of Windows 11 Education that students can use on their own laptop for the length of their study."
+who = "Students"
+how = "Free for the duration of your study at HOGENT, as stated on the helpdesk page."
+limits = "Only while studying at HOGENT. Windows 11 Pro is the paid option."
+source = "https://www.hogent.be/helpdesk/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Office suite that students can download and install for free from office.com with their HOGENT account."
+who = "Students"
+how = "Download the free installer from office.com."
+source = "https://www.hogent.be/helpdesk/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Library book loans (Lenen van werken)"
+category = "library"
+summary = "Students can borrow library books for free."
+who = "HOGENT students and staff"
+how = "Students are registered as borrowers automatically; use the student card as library card."
+limits = "Up to 5 items at a time, 3-week loan period, extendable once by 3 weeks."
+source = "https://www.hogent.be/student/bibliotheken/bibliotheekreglement/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Interlibrary loan (Interbibliothecair leenverkeer)"
+category = "library"
+summary = "Students can request books held in another HOGENT library and borrow them for free."
+who = "HOGENT students and staff"
+how = "Request the item through the library catalogue or at the library counter."
+limits = "Pick-up window of 2 weeks."
+source = "https://www.hogent.be/student/bibliotheken/bibliotheekreglement/"
+checked = 2026-12-31
+found_by = "script"

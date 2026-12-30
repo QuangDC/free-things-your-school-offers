@@ -1,0 +1,14 @@
+name = "Universidad Católica San Antonio"
+country = "ES"
+website = "http://www.ucam.edu/"
+
+[[offers]]
+name = "UCAM Apps (Google Workspace)"
+category = "cloud"
+summary = "Ad-free set of Google tools such as Docs and Drive for UCAM students to work together on their studies."
+who = "UCAM students"
+how = "Access through the UCAM IT services Google Apps page."
+limits = "10 GB quota per user for the Google Workspace account."
+source = "https://international.ucam.edu/services/it/apps-gooogle"
+checked = 2026-12-31
+found_by = "script"

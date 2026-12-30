@@ -1,0 +1,32 @@
+name = "Vytautas Magnus University"
+country = "LT"
+website = "http://www.vdu.lt/"
+
+[[offers]]
+name = "VMU Sports Centre gym"
+category = "other"
+summary = "Free access to the gym at the VMU Sports Centre, which also offers 13 sports to choose from."
+who = "All students"
+source = "https://www.vdu.lt/en/international-cooperation/for-students/practical-information-for-incoming-students/student-wellbeing/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "VMU Psychology Clinic"
+category = "health"
+summary = "Free psychological support from the VMU Psychology Clinic for students who feel unwell."
+who = "Students"
+how = "Register by email at psichologijos.klinika@vdu.lt"
+source = "https://www.vdu.lt/en/international-cooperation/for-students/practical-information-for-incoming-students/student-wellbeing/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "VMU Career Centre services"
+category = "career"
+summary = "Services from the VMU Career Centre, offered to all VMU students at no cost."
+who = "All VMU students"
+how = "Contact career@vdu.lt or visit karjera.vdu.lt"
+source = "https://www.vdu.lt/en/international-cooperation/for-students/practical-information-for-incoming-students/student-wellbeing/"
+checked = 2026-12-31
+found_by = "script"

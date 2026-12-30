@@ -1,0 +1,14 @@
+name = "Adam Mickiewicz University of Poznan"
+country = "PL"
+website = "http://www.amu.edu.pl/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free use of the full online Office suite through the AMU intranet, which also offers Teams for classes and meetings."
+who = "Students and staff"
+how = "Log in to the AMU intranet from the university network or via VPN."
+limits = "Internal systems are reachable only from the UAM network or via VPN."
+source = "https://amu.edu.pl/intranet"
+checked = 2026-12-31
+found_by = "script"

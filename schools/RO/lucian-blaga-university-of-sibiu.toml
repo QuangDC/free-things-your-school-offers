@@ -1,0 +1,13 @@
+name = "Lucian Blaga University of Sibiu"
+country = "RO"
+website = "http://www.ulbsibiu.ro/"
+
+[[offers]]
+name = "Printing and copying in the library"
+category = "printing"
+summary = "Free use of the library's printers, scanners and copiers on every floor."
+who = "Library users with a library smart card"
+how = "Use your library smart card (MyCard) to access the library services"
+source = "https://www.ulbsibiu.ro/en/students/central-library/"
+checked = 2026-12-31
+found_by = "script"

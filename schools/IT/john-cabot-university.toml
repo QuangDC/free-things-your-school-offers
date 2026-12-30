@@ -1,0 +1,14 @@
+name = "John Cabot University"
+country = "IT"
+website = "http://www.johncabot.edu/"
+
+[[offers]]
+name = "Counseling Center"
+category = "health"
+summary = "Short-term one-to-one counselling in English and Italian, plus psychiatrist visits for evaluation and medication follow-up."
+who = "JCU students on the Rome campus"
+how = "Book an appointment through the Student Counseling Services."
+limits = "Short-term sessions on campus; included in tuition."
+source = "https://www.johncabot.edu/counseling-and-mental-health/"
+checked = 2026-12-31
+found_by = "script"

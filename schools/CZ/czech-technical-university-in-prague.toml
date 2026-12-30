@@ -1,0 +1,24 @@
+name = "Czech Technical University in Prague"
+country = "CZ"
+website = "http://www.cvut.cz/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free download of the Office 365 ProPlus package, which students can install on up to 5 of their devices."
+who = "Students"
+how = "Log in at office365.cvut.cz with your CTU username and CTU password."
+limits = "Install on up to 5 devices."
+source = "https://ist.cvut.cz/en/our-services/microsoft-campus-licence/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Windows 11 Education"
+category = "software"
+summary = "Free upgrade to Windows 11 Education for students under the Student use benefit."
+who = "Students"
+how = "Available via the Student use benefit (Student Education portal)."
+source = "https://ist.cvut.cz/en/our-services/microsoft-campus-licence/"
+checked = 2026-12-31
+found_by = "script"

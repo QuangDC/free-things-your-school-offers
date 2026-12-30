@@ -1,0 +1,14 @@
+name = "Institut Textile et Chimique de Lyon"
+country = "FR"
+website = "http://www.itech.fr/"
+
+[[offers]]
+name = "Libraries (bibliothèques de l'enseignement supérieur)"
+category = "library"
+summary = "Free access to 27 higher-education libraries in Lyon with your student card."
+who = "Students with a student card"
+how = "Show your student card"
+limits = "City libraries (16 in Lyon) need a paid library card"
+source = "https://www.itech.fr/vie-etudiante/vivre-a-lyon/profiter-de-la-vie-culturelle/"
+checked = 2026-12-31
+found_by = "script"

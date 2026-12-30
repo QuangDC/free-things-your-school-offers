@@ -1,0 +1,25 @@
+name = "University of Liège"
+country = "BE"
+website = "https://uliege.be/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Office suite (Word, Excel, PowerPoint, Outlook, Access, OneNote) online and as a download for home use."
+who = "Students"
+how = "In myULiège, go to the menu Accès et Ressources, then Mon Office 365."
+limits = "Installation allowed on 5 devices per user."
+source = "https://www.campus.uliege.be/cms/c_14636926/fr/microsoft-office-365-education"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "OneDrive"
+category = "storage"
+summary = "Cloud storage, sharing and sync for your documents, with 1 TB per user."
+who = "Students"
+how = "In myULiège, go to the menu Accès et Ressources, then Mon Office 365."
+limits = "1 TB per user, included in the Office 365 Education suite."
+source = "https://www.campus.uliege.be/cms/c_14636926/fr/microsoft-office-365-education"
+checked = 2026-12-31
+found_by = "script"

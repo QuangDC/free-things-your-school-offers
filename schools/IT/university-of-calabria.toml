@@ -1,0 +1,54 @@
+name = "University of Calabria"
+country = "IT"
+website = "http://www.unical.it/"
+
+[[offers]]
+name = "Experiential wellbeing workshops (Laboratori esperienziali)"
+category = "health"
+summary = "Free group workshops on relationships and wellbeing, run by two therapists."
+who = "Students and academic community"
+how = "Book a free place through the registration link on the page"
+limits = "Up to 20 students per session"
+source = "https://www.unical.it/didattica/orientamento/counseling/progetto-pro-bene-comune/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Yoga and mindfulness course (Percorso di Yoga)"
+category = "health"
+summary = "Free yoga and transpersonal mindfulness course; written feedback on your mind-body profile is possible."
+who = "University community (students)"
+how = "Book through the form linked on the page"
+limits = "Written feedback needs attending at least two thirds of the course"
+source = "https://www.unical.it/didattica/orientamento/counseling/progetto-pro-bene-comune/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Psychological counselling (Counseling Clinico-Psicologico)"
+category = "health"
+summary = "Free psychological counselling for students and PhD students facing personal or study difficulties."
+who = "Students and PhD students"
+how = "Contact the Counseling Service (SCPA) through the counselling page"
+limits = "Emergencies must go to local mental health services"
+source = "https://www.unical.it/didattica/orientamento/counseling/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Nutrition counselling (Counseling Nutrizionale)"
+category = "health"
+summary = "Free nutrition counselling with body measurement and a personalised, balanced eating plan."
+who = "Students and university staff"
+source = "https://www.unical.it/didattica/orientamento/counseling/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Walking, running and fitness sessions"
+category = "health"
+summary = "Free indoor and outdoor walking, running and functional training activities for wellbeing."
+who = "University community"
+source = "https://www.unical.it/didattica/orientamento/counseling/progetto-pro-bene-comune/"
+checked = 2026-12-31
+found_by = "script"

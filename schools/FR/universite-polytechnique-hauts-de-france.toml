@@ -1,0 +1,14 @@
+name = "Université Polytechnique Hauts-de-France"
+country = "FR"
+website = "https://www.uphf.fr/"
+
+[[offers]]
+name = "Sport activities at UPHF"
+category = "health"
+summary = "Sport at UPHF is free, and you can take part in several activities."
+who = "UPHF students with a student card"
+how = "Use your UPHF student card"
+limits = "Only with the UPHF student card"
+source = "https://www.uphf.fr/formation/candidatures-inscriptions/etudiants-internationaux-en-echange-international"
+checked = 2026-12-31
+found_by = "script"

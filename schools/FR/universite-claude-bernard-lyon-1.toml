@@ -1,0 +1,32 @@
+name = "Université Claude Bernard Lyon 1"
+country = "FR"
+website = "https://www.univ-lyon1.fr/"
+
+[[offers]]
+name = "Cultural season at Astrée theatre (saison culturelle)"
+category = "culture"
+summary = "Lyon 1 students get a free cultural season of shows at the Astrée theatre."
+who = "Students"
+source = "https://www.univ-lyon1.fr/campus/vie-etudiante"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Peer tutoring (tutorat)"
+category = "learning"
+summary = "Master and final-year students help undergraduates with their studies. The service is free and needs no appointment."
+who = "Students"
+how = "Go to the tutoring service for your field; no appointment needed"
+source = "https://www.univ-lyon1.fr/campus/vie-etudiante"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Career-prep workshops (Ateliers Insertion Pro)"
+category = "career"
+summary = "The SOIE runs free monthly workshops to help students prepare to enter working life."
+who = "Students"
+how = "Listed on the student site etu.univ-lyon1.fr"
+source = "https://etu.univ-lyon1.fr"
+checked = 2026-12-31
+found_by = "script"

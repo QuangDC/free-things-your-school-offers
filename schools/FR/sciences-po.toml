@@ -1,0 +1,13 @@
+name = "Sciences Po"
+country = "FR"
+website = "https://www.sciencespo.fr/"
+
+[[offers]]
+name = "Health centre consultations (pôle santé)"
+category = "health"
+summary = "Free and confidential health consultations at each Sciences Po campus, in French or English."
+who = "Sciences Po students"
+how = "Book at the health centre on your campus"
+source = "https://www.sciencespo.fr/students/fr/arriver/etudiants-internationaux/"
+checked = 2026-12-31
+found_by = "script"

@@ -3,7 +3,7 @@
 
 **Good for:** Buses, trains, shuttles, bikes and safe rides home.
 
-370 offers · 355 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+372 offers · 357 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## United States · 295 schools
 
@@ -362,6 +362,10 @@
 - **University of the Fraser Valley**: [Campus shuttlebus](https://www.ufv.ca/current-students/campus-services/) 🤖
 - **University of Toronto**: [Bus, shuttle or transit rides](https://www.utm.utoronto.ca/shuttle/) 🤖
 
+## Greece · 1 school
+
+- **American College of Thessaloniki**: [ACT Campus Shuttle Bus](https://www.act.edu/student-services/housing) 🤖
+
 ## Ireland · 2 schools
 
 - **Technological University of the Shannon**: [Bus, shuttle or transit rides](https://tus.ie/smarter-travel/moylish-coonagh-shuttle-bus/) 🤖
@@ -385,6 +389,10 @@
 ## Singapore · 1 school
 
 - **National University of Singapore**: [NUS internal shuttle bus](https://sws.comp.nus.edu.sg/Facilities.html)
+
+## Spain · 1 school
+
+- **Florida Universitaria**: [Shuttle bus to Catarroja campus](https://www.floridauniversitaria.es/conocenos/campus-y-vida-universitaria/localizacion-y-transporte/) 🤖
 
 ## Sweden · 1 school
 

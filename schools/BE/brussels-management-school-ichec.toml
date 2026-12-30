@@ -1,0 +1,13 @@
+name = "Brussels Management School (ICHEC)"
+country = "BE"
+website = "http://www.ichec.be/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office 365 Education office suite, free access for the whole course of study."
+who = "Students enrolled at ICHEC"
+limits = "Only during the course of study."
+source = "https://www.ichec.be/en/teaching-and-computing-resources"
+checked = 2026-12-31
+found_by = "script"

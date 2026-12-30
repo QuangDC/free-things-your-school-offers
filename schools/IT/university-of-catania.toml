@@ -1,0 +1,33 @@
+name = "University of Catania"
+country = "IT"
+website = "http://www.unict.it/"
+
+[[offers]]
+name = "Psychological counselling (counseling psicologico)"
+category = "health"
+summary = "Free individual and group psychological counselling for students, in person or online."
+who = "Enrolled students"
+how = "Email counselingps1@unict.it or book an interview."
+source = "https://www.unict.it/it/servizi/counseling-psicologico"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Communication training (Comunicazione e ascolto)"
+category = "learning"
+summary = "Free training to improve your communication and listening skills."
+who = "Enrolled students"
+how = "Register through the university counselling service."
+source = "https://www.unict.it/it/servizi/counseling-psicologico"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Language courses (CLA)"
+category = "learning"
+summary = "Free language courses, or a test, to earn language credits for students of participating departments."
+who = "Students of participating departments"
+limits = "Only for students of departments that take part in the service."
+source = "https://www.unict.it/it/internazionale"
+checked = 2026-12-31
+found_by = "script"

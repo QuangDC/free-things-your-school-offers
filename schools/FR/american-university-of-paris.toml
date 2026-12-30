@@ -1,0 +1,34 @@
+name = "American University of Paris"
+country = "FR"
+website = "https://www.aup.edu/"
+
+[[offers]]
+name = "OneDrive"
+category = "storage"
+summary = "Microsoft cloud storage for files, with 1 TB for each student, accessible from any device."
+who = "Students"
+how = "Access OneDrive through Microsoft 365 with your AUP account."
+limits = "1 TB of storage."
+source = "https://www.aup.edu/it-services/get-started/student"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Word, Excel, PowerPoint, Outlook and other Office apps that students can download."
+who = "Students"
+how = "Download it from the AUP student page with your AUP account."
+source = "https://www.aup.edu/it-services/get-started/student"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "LinkedIn Learning"
+category = "learning"
+summary = "Online platform with over 26,000 expert-led courses on technical and professional skills."
+who = "Current students"
+how = "Log in with your AUP NetID account via the link on the student page."
+source = "https://www.aup.edu/it-services/get-started/student"
+checked = 2026-12-31
+found_by = "script"

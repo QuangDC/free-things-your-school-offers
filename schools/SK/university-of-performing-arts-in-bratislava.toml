@@ -1,0 +1,25 @@
+name = "University of Performing Arts in Bratislava"
+country = "SK"
+website = "http://www.vsmu.sk/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Office 365 tools (Word, Excel, PowerPoint, Outlook) included with the school account and available for Windows, Mac and mobile."
+who = "Students with a school account"
+how = "The school account is created automatically at enrolment"
+limits = "Free on up to five devices"
+source = "https://www.vsmu.sk/en/school-accounts-office-365/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "OneDrive"
+category = "cloud"
+summary = "Private cloud storage included with the school account, for sharing documents with classmates and teachers."
+who = "Students with a school account"
+how = "Included with the school account"
+limits = "Up to 1 TB of storage"
+source = "https://www.vsmu.sk/en/school-accounts-office-365/"
+checked = 2026-12-31
+found_by = "script"

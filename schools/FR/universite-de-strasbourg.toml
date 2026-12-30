@@ -1,0 +1,35 @@
+name = "Université de Strasbourg"
+country = "FR"
+website = "https://www.unistra.fr/"
+
+[[offers]]
+name = "Period products (protections gratuites)"
+category = "health"
+summary = "Free sanitary towels and tampons in women's toilets across campus, paid for by the student campus fee (CVEC)."
+who = "Students (women, on campus)"
+how = "Take them from the dispensers in campus women's toilets."
+source = "https://savoirs.unistra.fr/campus/53-distributeurs-de-protections-gratuites-pour-lutter-contre-la-precarite-menstruelle"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "French courses for international students (FLE Lansad)"
+category = "learning"
+summary = "Free courses in French as a foreign language, offered by the French Institute language centre to international students."
+who = "International students in licence or master"
+how = "Register on the Moodle platform during the sign-up periods listed on the page."
+limits = "Only for international students in licence and master, regular or mobility programmes."
+source = "https://fle-iief.unistra.fr/formations/fle-en-licence-et-master/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Self-access French learning (Pangloss language centre)"
+category = "learning"
+summary = "Free self-study French materials: learning methods at all levels, books, magazines, games and online resources."
+who = "All students and staff of Unistra"
+how = "Go to the Pangloss language centre, 3rd floor of the Pangloss building."
+limits = "Afternoons only, except Saturday and Sunday."
+source = "https://fle-iief.unistra.fr/formations/fle-en-licence-et-master/"
+checked = 2026-12-31
+found_by = "script"

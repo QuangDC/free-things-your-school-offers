@@ -1,0 +1,21 @@
+name = "Scuola Normale Superiore"
+country = "IT"
+website = "https://www.sns.it/"
+
+[[offers]]
+name = "Meals (vitto)"
+category = "food"
+summary = "Meals at the Scuola Normale Superiore are free for its students."
+who = "Students of the Scuola Normale Superiore"
+source = "https://www.sns.it/it/5x1000-alla-normale"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Accommodation (alloggio)"
+category = "other"
+summary = "Accommodation at the Scuola Normale Superiore is free for its students."
+who = "Students of the Scuola Normale Superiore"
+source = "https://www.sns.it/it/5x1000-alla-normale"
+checked = 2026-12-31
+found_by = "script"

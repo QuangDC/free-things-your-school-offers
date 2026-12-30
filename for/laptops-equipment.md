@@ -3,7 +3,7 @@
 
 **Good for:** When yours breaks, or you never had one.
 
-655 offers · 534 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+657 offers · 536 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## United States · 449 schools
 
@@ -521,6 +521,10 @@
 - **University of York**: [Laptops for students](https://www.york.ac.uk/students/support/money-housing/cost-of-living/) 🤖
 - **York St John University**: [Laptops for students](https://www.yorksj.ac.uk/study/student-support/specialist-support/commuting/) 🤖
 
+## Belgium · 1 school
+
+- **Katholieke Universiteit Leuven, Campus Kortrijk**: [Sports equipment loan (uitleendienst sportmateriaal)](https://kulak.kuleuven.be/nl/studeren/studentenvoorzieningen/Studentenleven/sportcultuur) 🤖
+
 ## Canada · 20 schools
 
 - **Camosun College**: [Laptops for students](https://www.camosun.bc.ca/services/library/borrow) 🤖
@@ -549,6 +553,10 @@
 - **Eberhard Karls Universität Tübingen**: [PC pools](https://uni-tuebingen.de/einrichtungen/zentrum-fuer-datenverarbeitung/dienstleistungen/clients/software/) 🤖
 - **Pädagogische Hochschule Weingarten**: [MARS media device loan (Mediengeräte-Ausleihe)](https://www.ph-weingarten.de/de/hochschule/einrichtungen/it-und-medientechnik) 🤖
 - **Universität Bielefeld**: [MEDiS laptop first aid (Erste Hilfe für Laptops)](https://www.uni-bielefeld.de/einrichtungen/bits/index.xml) 🤖
+
+## Hungary · 1 school
+
+- **Corvinus University of Budapest**: [Student computer labs (free use)](https://www.uni-corvinus.hu/main-page/life-at-corvinus/it-services/student-services/?lang=en) 🤖
 
 ## Ireland · 3 schools
 

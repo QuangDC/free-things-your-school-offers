@@ -1,0 +1,44 @@
+name = "Université Sorbonne Nouvelle"
+country = "FR"
+website = "https://www.sorbonne-nouvelle.fr/"
+
+[[offers]]
+name = "Crous psychological support line"
+category = "health"
+summary = "Free, anonymous psychological listening and support line run by the Crous for students."
+who = "Students"
+how = "Call 0800 73 08 15. English or Spanish is possible for foreign students by appointment."
+source = "https://www.sorbonne-nouvelle.fr/dispositifs-d-aide-aux-etudiants--950293.kjsp?RH=ACCUEIL"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling (BAPU)"
+category = "health"
+summary = "University psychological help offices that give free follow-up to students."
+who = "Students"
+how = "Contact the BAPU offices of the university."
+source = "https://www.sorbonne-nouvelle.fr/dispositifs-d-aide-aux-etudiants--950293.kjsp?RH=ACCUEIL"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Listening sessions (APASO)"
+category = "health"
+summary = "Psychologist listening sessions in Paris student houses, given by APASO-Paris."
+who = "Students"
+how = "Book by phone or by email with APASO-Paris."
+source = "https://www.sorbonne-nouvelle.fr/dispositifs-d-aide-aux-etudiants--950293.kjsp?RH=ACCUEIL"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "12 free psychologist sessions (santepsy)"
+category = "health"
+summary = "Up to 12 free sessions with a private-practice psychologist for students."
+who = "Students"
+how = "Through the santepsy.etudiant.gouv.fr website."
+limits = "12 sessions."
+source = "https://www.sorbonne-nouvelle.fr/dispositifs-d-aide-aux-etudiants--950293.kjsp?RH=ACCUEIL"
+checked = 2026-12-31
+found_by = "script"

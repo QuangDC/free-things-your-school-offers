@@ -1,0 +1,25 @@
+name = "Eötvös Loránd University"
+country = "HU"
+website = "http://www.elte.hu/"
+
+[[offers]]
+name = "Psychological counselling (Faculty of Informatics)"
+category = "health"
+summary = "Free face-to-face psychological counselling from the Student Support Centre of the Faculty of Informatics."
+who = "Students of ELTE Faculty of Informatics"
+how = "Email studentconsult@inf.elte.hu or fill in the application sheet on the website."
+limits = "Sessions last 45-50 minutes, held in person."
+source = "https://dtk.elte.hu/student-counselling-2/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling Centre (psychological support)"
+category = "health"
+summary = "Free, confidential psychological support for ELTE students and employees, in English and Hungarian."
+who = "ELTE students and employees"
+how = "Contact the ELTE Counselling Centre."
+limits = "Confidential support."
+source = "https://www.elte.hu/en/life-management/counseling-center"
+checked = 2026-12-31
+found_by = "script"

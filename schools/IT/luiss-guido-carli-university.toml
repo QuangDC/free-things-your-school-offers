@@ -1,0 +1,13 @@
+name = "Luiss Guido Carli University"
+country = "IT"
+website = "https://www.luiss.it/"
+
+[[offers]]
+name = "Luiss Listens to You"
+category = "health"
+summary = "Free helpdesk offering support and psychological counselling."
+who = "Luiss students and recent graduates"
+limits = "Recent graduates are also included."
+source = "https://www.luiss.it/en/university/luiss-life/services-and-opportunities"
+checked = 2026-12-31
+found_by = "script"

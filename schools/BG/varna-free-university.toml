@@ -1,0 +1,14 @@
+name = "Varna Free University"
+country = "BG"
+website = "http://www.vfu.bg/"
+
+[[offers]]
+name = "Library free automatic information service"
+category = "library"
+summary = "Free automatic information service for library readers, who include students and PhD candidates."
+who = "Library readers (students, doctoral candidates, professors)"
+how = "Use the University Library, Monday to Friday 8 AM to 4:30 PM"
+limits = "Unique copies, periodicals, dissertations and valuable items cannot be borrowed"
+source = "https://www.vfu.bg/the-university/library-2.html"
+checked = 2026-12-31
+found_by = "script"

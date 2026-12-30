@@ -1,0 +1,14 @@
+name = "Universidade Lusófona"
+country = "PT"
+website = "http://www.ulusofona.pt/"
+
+[[offers]]
+name = "PBS health benefits plan (Plano de Benefícios de Saúde)"
+category = "health"
+summary = "A free health benefits plan for students. The page says it is not a health insurance policy."
+who = "Students"
+how = "See the health plan page (Conhecer o Plano de Saúde) on the student services site"
+limits = "Not a health insurance policy"
+source = "https://bemvindo.ulusofona.pt/pt/"
+checked = 2026-12-31
+found_by = "script"

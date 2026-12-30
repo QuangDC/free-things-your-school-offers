@@ -1,0 +1,24 @@
+name = "IULM University"
+country = "IT"
+website = "http://www.iulm.it/"
+
+[[offers]]
+name = "SuperReading reading course (Corso SuperReading)"
+category = "learning"
+summary = "A reading-skills course that helps students read and understand texts in a strategic way."
+who = "Enrolled students with a DSA diagnosis"
+how = "Be enrolled in the diversaMENTE support service"
+source = "https://www.iulm.it/it/vivere-in-iulm/tutorato-e-counseling/studenti-disabilita"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Psychological counselling (Counseling psicologico)"
+category = "health"
+summary = "Free, private one-to-one sessions with university psychologists for personal difficulties or crises."
+who = "All IULM bachelor, master, PhD, exchange and international students"
+how = "Contact the psychologists' desk at IULM 1, 4th floor"
+limits = "A limited number of sessions per course of study; longer support case by case"
+source = "https://www.iulm.it/it/vivere-in-iulm/tutorato-e-counseling/counseling+psicologico"
+checked = 2026-12-31
+found_by = "script"

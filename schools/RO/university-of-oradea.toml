@@ -1,0 +1,24 @@
+name = "University of Oradea"
+country = "RO"
+website = "http://www.uoradea.ro/"
+
+[[offers]]
+name = "Library card"
+category = "library"
+summary = "A free library card for the whole period of study, giving access to the library collections and home loans."
+who = "Students, master and PhD students"
+how = "Register at the library with your student licence (or Faculty Secretary certificate) and ID card"
+limits = "Reading rooms are open only with the student ID card; external users pay a fee"
+source = "https://www.uoradea.ro/en/library/services-and-fees/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Individual study cabinets"
+category = "other"
+summary = "Individual study cabinets in the library for private study, free of charge."
+who = "Students and teachers"
+limits = "11 cabinets in total: 5 on the 3rd floor and 6 on the 4th floor"
+source = "https://www.uoradea.ro/en/library/services-and-fees/"
+checked = 2026-12-31
+found_by = "script"

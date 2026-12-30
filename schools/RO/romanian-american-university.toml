@@ -1,0 +1,13 @@
+name = "Romanian-American University"
+country = "RO"
+website = "http://www.rau.ro/"
+
+[[offers]]
+name = "RAU Library online databases"
+category = "library"
+summary = "Students and faculty can search paid international databases such as Cambridge Journals, DOAJ and REPEC at no cost."
+who = "RAU students and faculty"
+how = "Access the databases through the RAU Library website."
+source = "https://www.rau.ro/library/?lang=en"
+checked = 2026-12-31
+found_by = "script"

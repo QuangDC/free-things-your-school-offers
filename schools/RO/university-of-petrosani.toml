@@ -1,0 +1,32 @@
+name = "University of Petrosani"
+country = "RO"
+website = "http://www.upet.ro/"
+
+[[offers]]
+name = "Scientific databases (bazele de date științifice)"
+category = "library"
+summary = "Free access to scientific databases, including Web of Science and Scopus, for research."
+who = "Students with the institutional email address"
+how = "Use the university network, or log in off-campus via www.anelisplus.ro"
+limits = "Off-campus access is through the Anelis Plus website"
+source = "https://ghidul-studentului.upet.ro/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Course materials (suporturi de curs gratuite)"
+category = "learning"
+summary = "Course support materials that students can use free of charge."
+who = "Students"
+source = "https://ghidul-studentului.upet.ro/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Library card (permis de bibliotecă gratuit)"
+category = "library"
+summary = "Free library card, giving students access to the library's services and loans."
+who = "Students, master's students and doctoral students"
+source = "https://ghidul-studentului.upet.ro/"
+checked = 2026-12-31
+found_by = "script"

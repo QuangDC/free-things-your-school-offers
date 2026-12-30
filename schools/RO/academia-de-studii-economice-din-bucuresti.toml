@@ -1,0 +1,14 @@
+name = "Academia de Studii Economice din Bucuresti"
+country = "RO"
+website = "http://www.ase.ro/"
+
+[[offers]]
+name = "Maths and Microeconomics courses (Cursuri gratuite)"
+category = "learning"
+summary = "Free extra courses in Maths and Microeconomics to help first-year bachelor students strengthen their knowledge."
+who = "First-year bachelor students"
+how = "Enrol online on the ASE platform with your personal account details."
+limits = "Courses in Romanian and English, starting Friday 6 November."
+source = "https://ase.ro/comunicare/noutati/cursuri-suplimentare-gratuite-la-matematica-si-microeconomie/"
+checked = 2026-12-31
+found_by = "script"

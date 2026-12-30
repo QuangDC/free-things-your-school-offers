@@ -1,0 +1,14 @@
+name = "Université de Rouen Normandie"
+country = "FR"
+website = "http://www.univ-rouen.fr/"
+
+[[offers]]
+name = "Period underwear (culottes menstruelles)"
+category = "health"
+summary = "Free menstrual underwear handed out at the university's campuses."
+who = "Students of the Université de Rouen"
+how = "Sign up for a distribution through the Bureau de la vie étudiante"
+limits = "Sign-up required; distributions on all campuses"
+source = "https://www.univ-rouen.fr/vie-des-campus/la-contribution-vie-etudiante-et-de-campus-cvec/"
+checked = 2026-12-31
+found_by = "script"

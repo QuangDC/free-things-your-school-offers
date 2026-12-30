@@ -1,0 +1,24 @@
+name = "University of New York in Prague"
+country = "CZ"
+website = "http://www.unyp.cz/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free download of the full Office suite (Word, Excel, PowerPoint and more) for your own devices."
+who = "UNYP students"
+how = "Download the suite from Microsoft 365 with your UNYP account"
+limits = "Usable for the whole period of study"
+source = "https://www.unyp.cz/it-services/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counseling Center"
+category = "health"
+summary = "Free, confidential counseling for mental health support, one-on-one, online or as workshops."
+who = "Students"
+how = "Contact the UNYP Counseling Center"
+source = "https://www.unyp.cz/counseling-center/"
+checked = 2026-12-31
+found_by = "script"

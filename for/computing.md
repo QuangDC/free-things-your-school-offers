@@ -3,7 +3,7 @@
 
 **Good for:** Writing code, putting a site or app online, practising cloud and databases.
 
-104 offers · 34 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+108 offers · 38 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -120,6 +120,11 @@
 
 - **Hochschule Wismar**: [Microsoft Azure Dev Tools for Teaching](https://www.hs-wismar.de/hochschule/einrichtungen/itsmz/it-info/software-und-lizenzen/microsoft-azure-dev-tools-for-teaching/) 🤖
 
+## Greece · 2 schools
+
+- **American College of Greece**: [Azure Dev Tools for Teaching](https://www.acg.edu/current-students/it-acg/it-services/student-software/) 🤖
+- **Democritus University of Thrace**: [Microsoft Azure Dev Tools](https://itc.duth.gr/el/services/software/) 🤖
+
 ## Ireland · 1 school
 
 - **University of Galway**: [Azure Dev Tools for Teaching](https://www.universityofgalway.ie/information-solutions-services/services-for-students/software/) 🤖
@@ -127,6 +132,14 @@
 ## New Zealand · 1 school
 
 - **University of Canterbury**: [Microsoft Azure dev tools (CSSE papers)](https://www.canterbury.ac.nz/study/academic-study/engineering/schools-and-departments-engineering-forestry-product-design/computer-science-and-software-engineering-department/additional-resources/resources-for-students/microsoft-azure-dev-tools-for-teaching) 🤖
+
+## Romania · 1 school
+
+- **West University of Timisoara**: [Microsoft Azure Dev Tools for Teaching](https://uvt.ro/educatie/facilitati-pentru-studenti/facilitati-it-pentru-studenti/) 🤖
+
+## Slovakia · 1 school
+
+- **Slovak University of Technology in Bratislava**: [Azure DevOps Server](https://www.stuba.sk/sk/univerzita/organizacna-struktura/univerzitne-pracoviska/centrum-vypoctovej-techniky/navody/microsoft-365-education/azure-dev-tools-for-teaching) 🤖
 
 ## Sri Lanka · 1 school
 

@@ -1,0 +1,14 @@
+name = "Howest University of Applied Sciences"
+country = "BE"
+website = "https://www.howest.be/"
+
+[[offers]]
+name = "Workspace in incubator (Gratis werkruimte)"
+category = "other"
+summary = "Student entrepreneurs can get a free desk in a Howest business incubator in Kortrijk or Brugge."
+who = "Students with their own company or company plan"
+how = "Ask your Howest entrepreneur coach about the student-entrepreneur status."
+limits = "Only for students who run or plan a company; incubators are in Kortrijk and Brugge."
+source = "https://www.howest.be/nl/student-life/ondernemen"
+checked = 2026-12-31
+found_by = "script"

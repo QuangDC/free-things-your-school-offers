@@ -1,0 +1,13 @@
+name = "Université Catholique de l' Ouest"
+country = "FR"
+website = "http://www.uco.fr/"
+
+[[offers]]
+name = "Entrepreneur certificate (Certificat étudiant entrepreneur)"
+category = "learning"
+summary = "A free programme that builds entrepreneurial skills alongside your degree, using a Finnish team-based learning method."
+who = "UCO students from L2 to M1"
+limits = "Open from L2 to M1, alongside the degree"
+source = "http://www.uco.fr/formation/etudiant-entrepreneur/certificat-etudiant-entrepreneur"
+checked = 2026-12-31
+found_by = "script"

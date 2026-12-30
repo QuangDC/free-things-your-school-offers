@@ -1,0 +1,14 @@
+name = "Link Campus University"
+country = "IT"
+website = "http://www.unilink.it/"
+
+[[offers]]
+name = "Reasy (AI study tool)"
+category = "ai"
+summary = "AI tool that makes summaries and concept maps from PDFs or notes, with apps and a Chrome extension."
+who = "Students with an academic email address"
+how = "Register at app.reasyedu.com with your @linkstudents.it address"
+limits = "Only with the academic email address"
+source = "https://www.unilink.it/en/students/student-services/inclusive-didactics/study-support-tools-reasy"
+checked = 2026-12-31
+found_by = "script"

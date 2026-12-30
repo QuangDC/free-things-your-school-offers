@@ -1,0 +1,13 @@
+name = "Nantes Université"
+country = "FR"
+website = "http://www.univ-nantes.fr/"
+
+[[offers]]
+name = "Period products (protections périodiques)"
+category = "health"
+summary = "Free access to period products from dispensers that the university foundation helps set up on campus."
+who = "Female students"
+limits = "Depends on the dispensers installed on campus"
+source = "https://fondation.univ-nantes.fr/les-projets-et-thematiques-de-la-fondation/vie-etudiante"
+checked = 2026-12-31
+found_by = "script"

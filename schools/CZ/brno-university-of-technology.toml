@@ -1,0 +1,14 @@
+name = "Brno University of Technology"
+country = "CZ"
+website = "https://www.vut.cz/"
+
+[[offers]]
+name = "Career counselling"
+category = "career"
+summary = "Free one-to-one career counselling on CV, interview and assessment centre preparation."
+who = "Students of Brno University of Technology"
+how = "Sign up with the online form on the page; counsellors reply by email within a few days"
+limits = "Sessions last about 50 minutes and are arranged individually; cancel at least 24 hours ahead"
+source = "https://www.cvp.vut.cz/career-counselling"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,36 @@
+name = "University of Crete"
+country = "GR"
+website = "https://www.uoc.gr/"
+
+[[offers]]
+name = "Music in education (Η Τέχνη του ρυθμού στην εκπαίδευση)"
+category = "culture"
+summary = "Community music programme run by the university in five Cretan towns, aimed mainly at students."
+who = "Students (open to any citizen)"
+how = "Register through the programme links on the campus life page"
+limits = "Runs in five cities on set days each week"
+source = "https://www.uoc.gr/campus-life/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Gallos campus gym (Rethymno)"
+category = "other"
+summary = "Gym with cardio and strength equipment, free to use for students, staff and faculty."
+who = "Students, staff and faculty"
+how = "Go to the gym at the Gallos campus"
+limits = "Open daily 14:30 to 20:00"
+source = "https://www.uoc.gr/en/campus-life-2/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Psychological and counselling support"
+category = "health"
+summary = "Individual and group psychological counselling, with all services free of charge."
+who = "Students and university members"
+how = "Request support through the centre's page"
+limits = "Centre operates on weekdays"
+source = "https://www.uoc.gr/KEPSYSY/en/center/"
+checked = 2026-12-31
+found_by = "script"

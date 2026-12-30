@@ -1,0 +1,25 @@
+name = "Université Paris-Saclay"
+country = "FR"
+website = "https://www.universite-paris-saclay.fr/"
+
+[[offers]]
+name = "Food distributions (distributions alimentaires)"
+category = "food"
+summary = "Free food distributions held on several Université Paris-Saclay campuses for students."
+who = "Students"
+how = "Check times and locations on the student support page"
+limits = "Times and locations differ by campus"
+source = "https://www.universite-paris-saclay.fr/en/campus-life/student-support"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Photocopy card (carte de photocopie)"
+category = "printing"
+summary = "A free photocopy card for students with disabilities, provided as a study arrangement."
+who = "Students with disabilities"
+how = "Request through the disability support service"
+limits = "Only for students with a disability who receive study arrangements"
+source = "https://www.universite-paris-saclay.fr/campus-life/etudiantes-et-etudiants-en-situation-de-handicap"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,25 @@
+name = "Helena Chodkowska University of Technology and Economics"
+country = "PL"
+website = "https://www.uth.edu.pl/"
+
+[[offers]]
+name = "Business advisory (bezpłatne doradztwo biznesowe)"
+category = "career"
+summary = "Free individual advice on finance, management, accounting and legal and tax aspects of starting a business."
+who = "Students and graduates (up to 1 year after graduating)"
+how = "Contact the UTH Academic Business Incubator (AIP UTH)"
+limits = "Only for a first business activity; advice is informational"
+source = "https://www.uth.edu.pl/dla-studenta/akademicki-inkubator-przedsiebiorczosci-uth"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Online courses (Bank wiedzy)"
+category = "learning"
+summary = "A knowledge bank with free online courses, tutorials and training for students and graduates."
+who = "Students and graduates"
+how = "Available through the UTH Academic Business Incubator page"
+limits = "Online courses; topics vary"
+source = "https://www.uth.edu.pl/dla-studenta/akademicki-inkubator-przedsiebiorczosci-uth"
+checked = 2026-12-31
+found_by = "script"

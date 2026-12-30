@@ -1,0 +1,14 @@
+name = "Physical Education Academy in Katowice"
+country = "PL"
+website = "http://www.awf.katowice.pl/"
+
+[[offers]]
+name = "Strefa Komfortu PSRP online psychological help"
+category = "health"
+summary = "Free individual online psychological help and webinars for students, run by a national student project."
+who = "Students"
+how = "Use the Strefa Komfortu PSRP online service."
+limits = "Online only; project funded by the Ministry of Science."
+source = "https://awf.katowice.pl/student/wsparcie-psychologiczne"
+checked = 2026-12-31
+found_by = "script"

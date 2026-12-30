@@ -1,0 +1,13 @@
+name = "University Oil- Gas Ploiesti"
+country = "RO"
+website = "http://www.upg-ploiesti.ro/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office 365 Education: Office Online apps, 1 TB OneDrive storage, Yammer and SharePoint sites."
+who = "Enrolled students"
+how = "Create an account and log in through the Office 365 page on the university IT site."
+source = "https://dtic.upg-ploiesti.ro/index.php/office365"
+checked = 2026-12-31
+found_by = "script"

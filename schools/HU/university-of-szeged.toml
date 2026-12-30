@@ -1,0 +1,24 @@
+name = "University of Szeged"
+country = "HU"
+website = "http://www.u-szeged.hu/"
+
+[[offers]]
+name = "Coursera for SZTE"
+category = "learning"
+summary = "Free access to Coursera courses and course completion certificates for University of Szeged members."
+who = "SZTE members, including students"
+how = "Use the Coursera link on the SZTE Coursera page"
+source = "https://u-szeged.hu/coursera"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Mental health and counselling (Diákcentrum Universitas)"
+category = "health"
+summary = "Free mental health services, including individual, online and group psychological counselling."
+who = "Students in Szeged higher education"
+how = "Contact the Diákcentrum Universitas foundation"
+limits = "Individual, online and group sessions"
+source = "https://u-szeged.hu/alapitvanyok"
+checked = 2026-12-31
+found_by = "script"

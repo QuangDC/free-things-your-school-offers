@@ -1,0 +1,13 @@
+name = "Universidad de Cádiz"
+country = "ES"
+website = "http://www.uca.es/"
+
+[[offers]]
+name = "Psychological support (Servicio de Atención Psicológica)"
+category = "health"
+summary = "A free, confidential psychology service offering individual and group support for academic and personal challenges."
+who = "Students enrolled at the University of Cádiz"
+how = "Contact the SAP service through sap.uca.es"
+source = "https://sap.uca.es/"
+checked = 2026-12-31
+found_by = "script"

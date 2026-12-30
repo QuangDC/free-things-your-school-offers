@@ -1,0 +1,14 @@
+name = "University of West Attica"
+country = "GR"
+website = "https://www.uniwa.gr/"
+
+[[offers]]
+name = "Meals (Food ID)"
+category = "food"
+summary = "Free meals in the university student restaurants for students who are eligible under current law."
+who = "Eligible students who apply"
+how = "Apply for the Food ID; details come from the Directorate of Student Care at the start of each year"
+limits = "Only for eligible students; others pay a low daily rate"
+source = "https://www.uniwa.gr/en/life-at-uniwa/student-services/restaurants/"
+checked = 2026-12-31
+found_by = "script"

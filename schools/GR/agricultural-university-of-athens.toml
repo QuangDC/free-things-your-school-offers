@@ -1,0 +1,13 @@
+name = "Agricultural University of Athens"
+country = "GR"
+website = "https://www.aua.gr/"
+
+[[offers]]
+name = "Meals (Δωρεάν σίτιση)"
+category = "food"
+summary = "Free meals for postgraduate students and PhD candidates, granted on application each academic year."
+who = "Postgraduate students and PhD candidates"
+how = "Submit the application on paper, collected from the department secretariat (postgraduate and PhD forms)."
+source = "https://www2.aua.gr/el/info/aitiseis"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,14 @@
+name = "Medical University Plovdiv"
+country = "BG"
+website = "https://www.mu-plovdiv.bg/"
+
+[[offers]]
+name = "Library services and resources"
+category = "library"
+summary = "Library services and resources at the Medical University of Plovdiv Library and Information Centre are free."
+who = "Registered library users, including students"
+how = "Register as a library user with a valid ID card."
+limits = "A duplicate library card costs 3.00 levs."
+source = "https://mu-plovdiv.bg/en/about-us/centres/library-and-information-centre/faq/"
+checked = 2026-12-31
+found_by = "script"

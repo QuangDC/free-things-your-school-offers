@@ -1,0 +1,14 @@
+name = "National Technical University of Athens"
+country = "GR"
+website = "https://www.ntua.gr/"
+
+[[offers]]
+name = "Meals card (campus restaurant)"
+category = "food"
+summary = "A meals card giving three free meals per day at the campus restaurant."
+who = "Incoming Erasmus+ exchange students"
+how = "Arranged through the European Educational Programmes Office during the arrival procedures."
+limits = "Three meals per day at the campus restaurant."
+source = "https://erasmus.ntua.gr/en/"
+checked = 2026-12-31
+found_by = "script"

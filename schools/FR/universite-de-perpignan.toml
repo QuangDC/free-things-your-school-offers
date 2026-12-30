@@ -1,0 +1,14 @@
+name = "Université de Perpignan"
+country = "FR"
+website = "http://www.univ-perp.fr/"
+
+[[offers]]
+name = "Exam-training sessions (Tutorat)"
+category = "learning"
+summary = "Weekly online exam-practice sessions run by the health tutorat for students in the LPS health minor."
+who = "Students in the LPS health minor"
+how = "Join the online sessions run by the tutorat; more details on the tutorat website."
+limits = "Online weekly sessions; oral preparation at the end of the second semester."
+source = "https://formations.univ-perp.fr/diplome/licences/licences-acces-sante"
+checked = 2026-12-31
+found_by = "script"

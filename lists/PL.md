@@ -1,0 +1,20 @@
+<!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
+# Poland
+
+**16 offers · 13 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+
+Press a school to see what it offers, sorted by field of study.
+
+- **[Adam Mickiewicz University of Poznan](PL/adam-mickiewicz-university-of-poznan.md)** · 1 offer, 1 software and subscriptions
+- **[AGH University of Science and Technology](PL/agh-university-of-science-and-technology.md)** · 1 offer
+- **[Chopin University of Music](PL/chopin-university-of-music.md)** · 1 offer
+- **[Helena Chodkowska University of Technology and Economics](PL/helena-chodkowska-university-of-technology-and-economics.md)** · 2 offers
+- **[Józef Tyszkiewicz College of Business and Computer Science in Bielsko-Biala](PL/jozef-tyszkiewicz-college-of-business-and-computer-science-in-bielsko.md)** · 1 offer
+- **[Physical Education Academy in Katowice](PL/physical-education-academy-in-katowice.md)** · 1 offer
+- **[Polish-Japanese Academy of Information Technology](PL/polish-japanese-academy-of-information-technology.md)** · 1 offer
+- **[Technical University of Koszalin](PL/technical-university-of-koszalin.md)** · 1 offer
+- **[University of Gdańsk](PL/university-of-gdansk.md)** · 1 offer, 1 software and subscriptions
+- **[University of Warsaw](PL/university-of-warsaw.md)** · 3 offers
+- **[Vistula University](PL/vistula-university.md)** · 1 offer
+- **[VIZJA University](PL/vizja-university.md)** · 1 offer
+- **[West Pomeranian University of Technology in Szczecin](PL/west-pomeranian-university-of-technology-in-szczecin.md)** · 1 offer

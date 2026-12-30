@@ -3,7 +3,7 @@
 
 **Good for:** Following markets and companies, learning job skills. For Excel and PowerPoint, see Papers, notes and storage.
 
-254 offers · 229 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+258 offers · 233 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -247,10 +247,23 @@
 - **University of Waterloo**: [LinkedIn Learning](https://uwaterloo.atlassian.net/wiki/spaces/ISTSERV/pages/42582769897/LinkedIn+Learning)
 - **Wilfrid Laurier University**: [Qualtrics](https://students.wlu.ca/campus-services/tech-services/software/qualtrics.html) 🤖
 
+## France · 1 school
+
+- **American University of Paris**: [LinkedIn Learning](https://www.aup.edu/it-services/get-started/student) 🤖
+
+## Hungary · 2 schools
+
+- **University of Pecs**: [Canva](https://it.pte.hu/index%2Ephp/hu/it/szolgaltatasok/szoftver-licencek) 🤖
+- **University of Szeged**: [Coursera for SZTE](https://u-szeged.hu/coursera) 🤖
+
 ## Ireland · 2 schools
 
 - **Griffith College**: [LinkedIn Learning](https://www.griffith.ie/offices/it-services/information-technology-training) 🤖
 - **University of Limerick**: [LinkedIn Learning](https://www.ul.ie/brightspace/articles/sharing-linkedin-learning-content-on-your-brightspace-courses) 🤖
+
+## Romania · 1 school
+
+- **Academia de Studii Economice din Bucuresti**: [Maths and Microeconomics courses (Cursuri gratuite)](https://ase.ro/comunicare/noutati/cursuri-suplimentare-gratuite-la-matematica-si-microeconomie/) 🤖
 
 ## Vietnam · 1 school
 

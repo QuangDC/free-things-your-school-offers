@@ -1,0 +1,24 @@
+name = "Université de Montpellier"
+country = "FR"
+website = "https://www.umontpellier.fr/"
+
+[[offers]]
+name = "Weekly food distribution (distributions alimentaires)"
+category = "food"
+summary = "Free food distributions once a week in the student houses, run by the student life office with the Linkee association."
+who = "Students in financial hardship"
+how = "Attend the weekly distribution in the student houses (Maisons des Étudiants)"
+limits = "Only for the student community in precarious situations"
+source = "https://www.umontpellier.fr/campus/vie-etudiante/vie-quotidienne"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Boost ton English (free English practice)"
+category = "learning"
+summary = "A free English practice programme with English-speaking instructors: city tours, weekend trips and pottery or other workshops."
+who = "Students"
+how = "Join the activities offered by the student life office (BVE)"
+source = "https://www.umontpellier.fr/campus/vie-etudiante"
+checked = 2026-12-31
+found_by = "script"

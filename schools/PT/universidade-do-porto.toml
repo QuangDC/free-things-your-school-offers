@@ -1,0 +1,25 @@
+name = "Universidade do Porto"
+country = "PT"
+website = "http://www.up.pt/"
+
+[[offers]]
+name = "MATLAB"
+category = "software"
+summary = "Numerical computing and engineering software; the U.Porto licence allows use on students' personal computers."
+who = "Students, teachers, researchers and staff"
+how = "Sign in at the MATLAB for the University of Porto portal with your institutional email."
+limits = "Covers the listed MATLAB products and toolboxes; registration with the institutional email is needed."
+source = "https://www.up.pt/portal/en/updigital/software/community/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Google Gemini for Education"
+category = "ai"
+summary = "Google's Gemini AI assistant, offered free as an extra service in U.Porto's Google Workspace for Education."
+who = "Students aged 18 and over with a Workspace for Education account"
+how = "Use Gemini with your U.Porto Google Workspace for Education account."
+limits = "Only for users aged 18 or over."
+source = "https://www.up.pt/portal/pt/updigital/software/sistemas-inteligencia-artificial-generativa/"
+checked = 2026-12-31
+found_by = "script"

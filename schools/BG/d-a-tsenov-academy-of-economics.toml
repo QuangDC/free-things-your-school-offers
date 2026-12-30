@@ -1,0 +1,14 @@
+name = "D. A. Tsenov Academy of Economics"
+country = "BG"
+website = "http://www.uni-svishtov.bg/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free use of Microsoft Office 365, including Word, Excel, PowerPoint, Outlook and OneNote, on computers, tablets and phones."
+who = "Students of the Academy of Economics Dimitur A. Tscenov"
+how = "Sign in at portal.office.com with your university username and password"
+limits = "Desktop Office on up to 5 PCs or Macs per user; Office on up to 5 mobile devices per user"
+source = "https://www.uni-svishtov.bg/bg/student-resources/e-services/elektronni-uslugi-office-365"
+checked = 2026-12-31
+found_by = "script"

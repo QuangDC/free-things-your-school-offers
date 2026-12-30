@@ -1,0 +1,13 @@
+name = "Ivano-Frankivsk National University of Oil and Gas"
+country = "UA"
+website = "https://nung.edu.ua/"
+
+[[offers]]
+name = "Emergency cash aid (грошова допомога)"
+category = "other"
+summary = "Cash help from the student union for a student who has an accident or falls ill."
+who = "Students (student union)"
+how = "Apply to the student union."
+source = "https://nung.edu.ua/department/student-union/01-osnovna-informaciya"
+checked = 2026-12-31
+found_by = "script"

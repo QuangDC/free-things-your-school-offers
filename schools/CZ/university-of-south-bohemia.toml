@@ -1,0 +1,14 @@
+name = "University of South Bohemia"
+country = "CZ"
+website = "http://www.jcu.cz/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Microsoft 365 for students: university email, online Office, Teams, SharePoint and OneDrive storage. Office can be installed on up to 5 private devices."
+who = "Students and staff"
+how = "Log in with your university username at username@jcu.cz and set up MFA"
+limits = "Office installs limited to 5 private devices"
+source = "https://wiki.jcu.cz/Microsoft_365"
+checked = 2026-12-31
+found_by = "script"

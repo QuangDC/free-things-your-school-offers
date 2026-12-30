@@ -1,0 +1,13 @@
+name = "International Hellenic University"
+country = "GR"
+website = "https://www.ihu.gr/"
+
+[[offers]]
+name = "Psychological counselling (Συμβουλευτική)"
+category = "health"
+summary = "Free one-to-one and group psychological counselling for academic stress, adjustment and personal problems, run by the university's counselling centre."
+who = "Students and the wider university community"
+how = "Through the centre's website (kepsysy.ihu.gr)"
+source = "https://kepsysy.ihu.gr/"
+checked = 2026-12-31
+found_by = "script"

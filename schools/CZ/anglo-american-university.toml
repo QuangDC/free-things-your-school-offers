@@ -1,0 +1,36 @@
+name = "Anglo-American University"
+country = "CZ"
+website = "http://www.aauni.edu/"
+
+[[offers]]
+name = "AAU Library"
+category = "library"
+summary = "Large English-language library in a historic Prague building, with books, journals and newspapers."
+who = "Students and the AAU community"
+how = "Visit the AAU library in Prague; catalogue is online"
+limits = "Printed theses are for use in the library only"
+source = "https://www.aauni.edu/student-life/student-services-support/library/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Textbook rental from the AAU Library"
+category = "library"
+summary = "Librarians help students rent their required textbooks for the semester at no charge."
+who = "Students"
+how = "Ask the AAU Librarians about renting required textbooks"
+limits = "Only required textbooks, for one semester"
+source = "https://www.aauni.edu/student-life/student-services-support/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Psychological counselling (AAU Counseling Center)"
+category = "health"
+summary = "Free counselling in English for stress, anxiety, adjustment and other personal or study concerns."
+who = "Students (also faculty and staff)"
+how = "Book via the AAU Counseling Center or email counseling@aauni.edu"
+limits = "Up to four sessions in the obligatory semester; extra only if counsellors have space"
+source = "https://www.aauni.edu/student-life/student-services-support/psychological-counseling/"
+checked = 2026-12-31
+found_by = "script"

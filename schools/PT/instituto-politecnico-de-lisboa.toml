@@ -1,0 +1,13 @@
+name = "Instituto Politécnico de Lisboa"
+country = "PT"
+website = "https://www.upl.pt/"
+
+[[offers]]
+name = "Psychological counselling (Aconselhamento Psicológico)"
+category = "health"
+summary = "Free psychological counselling for students, individual or in small groups, through the SAPE support service."
+who = "Students of Lisbon Polytechnic University"
+how = "Contact the SAPE student support service."
+source = "https://www.upl.pt/apoio-ao-estudante/espaco-de-apoio-a-estudantes/apoio-psicologico-e-educativo?mid=406"
+checked = 2026-12-31
+found_by = "script"

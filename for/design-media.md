@@ -3,7 +3,7 @@
 
 **Good for:** Editing photos and video, drawing screens, filming, building a portfolio.
 
-351 offers · 300 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+352 offers · 301 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -329,6 +329,10 @@
 ## Hong Kong · 1 school
 
 - **The University of Hong Kong**: [Camtasia screen recording software](https://commoncore.hku.hk/teaching/digital-tools/) 🤖
+
+## Hungary · 1 school
+
+- **University of Pecs**: [Canva](https://it.pte.hu/index%2Ephp/hu/it/szolgaltatasok/szoftver-licencek) 🤖
 
 ## Ireland · 1 school
 

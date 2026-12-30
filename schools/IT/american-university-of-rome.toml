@@ -1,0 +1,33 @@
+name = "American University of Rome"
+country = "IT"
+website = "https://aur.edu/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Office 365 apps that students can download and install on several of their devices at no cost."
+who = "Students"
+source = "https://aur.edu/technology-services-support-tss"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "OneDrive cloud storage"
+category = "storage"
+summary = "Cloud storage through OneDrive, included free with the Office 365 access for students."
+who = "Students"
+limits = "Over 1TB of storage space."
+source = "https://aur.edu/technology-services-support-tss"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "On-campus doctor for primary care"
+category = "health"
+summary = "A doctor is on campus twice a week for primary care, at no charge to students."
+who = "Students"
+how = "Visit the campus doctor on Mondays or Wednesdays."
+limits = "Available on campus twice a week, on Mondays and Wednesdays only."
+source = "https://aur.edu/healthcare-counseling"
+checked = 2026-12-31
+found_by = "script"

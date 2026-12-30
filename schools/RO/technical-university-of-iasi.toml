@@ -1,0 +1,21 @@
+name = "Technical University of Iasi"
+country = "RO"
+website = "http://www.tuiasi.ro/"
+
+[[offers]]
+name = "Windows"
+category = "software"
+summary = "Windows operating system licensed free by the university for students and staff to use."
+who = "Students and staff"
+source = "https://dicd.tuiasi.ro/ro/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "MATLAB"
+category = "software"
+summary = "MATLAB software licensed free by the university for students and staff to use."
+who = "Students and staff"
+source = "https://dicd.tuiasi.ro/ro/"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,13 @@
+name = "Ecole Nationale Vétérinaire de Toulouse"
+country = "FR"
+website = "http://www.envt.fr/"
+
+[[offers]]
+name = "SIMPPS health and support services"
+category = "health"
+summary = "Free, confidential health, social and psychological support from the Toulouse university preventive medicine service (SIMPPS)."
+who = "Students"
+how = "Contact SIMPPS, the Toulouse interuniversity preventive medicine service."
+source = "https://envt.fr/decouvrir-campus/"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,13 @@
+name = "VIZJA University"
+country = "PL"
+website = "https://vizja.pl/"
+
+[[offers]]
+name = "CELI Italian language exam"
+category = "learning"
+summary = "Free right to sit the international CELI Italian language exam."
+who = "Students of Italian studies (italianistyka)"
+limits = "Only for students of the Italian studies programme"
+source = "https://vizja.pl/specjalizacja/italianistyka/"
+checked = 2026-12-31
+found_by = "script"

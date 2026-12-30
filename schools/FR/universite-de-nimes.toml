@@ -1,0 +1,23 @@
+name = "Université de Nimes"
+country = "FR"
+website = "http://www.unimes.fr/"
+
+[[offers]]
+name = "Hygiene products (Distr'HYb)"
+category = "health"
+summary = "Free dispenser with more than 20 basic hygiene products for all students at Nîmes Université."
+who = "All students of Nîmes Université"
+how = "Use the Distr'HYb dispenser on campus."
+source = "https://www.unimes.fr/fr/vie-de-campus/lutte-contre-la-precarite-etudiante/le-distr-hyb-un-distributeur-de-produits-d-hygiene-gratuits.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Period products (protections hygiéniques)"
+category = "health"
+summary = "Period products are free in dispensers across the whole university, set up by the TRACE student association."
+who = "All students of Nîmes Université"
+how = "Take them from the dispensers on campus."
+source = "https://www.unimes.fr/fr/vie-de-campus/associations_etudiantes/fsdie.html"
+checked = 2026-12-31
+found_by = "script"

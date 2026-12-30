@@ -1,0 +1,36 @@
+name = "University of Medicine and Pharmacy of Timisoara"
+country = "RO"
+website = "http://www.umft.ro/"
+
+[[offers]]
+name = "Hot meals (masă caldă gratuită)"
+category = "food"
+summary = "Free hot meals at the student canteen for orphaned students and students from placement centres."
+who = "Orphan students and students from placement centres"
+how = "Show ID card and student book at the canteen, Camin 1-2, Mon to Fri 12:00-16:00"
+limits = "From 2 December 2026; weekend meals can be collected on Friday"
+source = "https://www.umft.ro/ro/masa-calda-gratuita-an-universitar-2026-2027/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Career counselling for foreign students (ISCO)"
+category = "career"
+summary = "Help with CV, motivation letters, job interviews and employer networking, free for foreign students."
+who = "Foreign students of UMFT"
+how = "Email isco@umft.ro to schedule an individual session"
+limits = "Sessions are individual and confidential"
+source = "https://www.umft.ro/en/professional-career-counseling-and-career-guidance-for-foreign-students/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Psychological counselling (CCOC)"
+category = "health"
+summary = "One-on-one psychological counselling sessions for students who face difficulties or losses."
+who = "Students and employees"
+how = "Email consiliere.studenti@umft.ro to book a 50-minute session"
+limits = "Sessions are 50 minutes and confidential"
+source = "https://www.umft.ro/en/psychological-counseling/"
+checked = 2026-12-31
+found_by = "script"

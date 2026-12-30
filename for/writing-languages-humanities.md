@@ -3,7 +3,7 @@
 
 **Good for:** Reading the news, checking your writing, citing sources, learning a language.
 
-245 offers · 195 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+260 offers · 208 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -195,6 +195,10 @@
 - **University of Sheffield**: [Languages for All fee waiver](https://sheffield.ac.uk/las/languages/learning/enrolment-and-fees)
 - **University of Westminster**: [Grammarly Premium](https://www.westminster.ac.uk/current-students/news/hitting-snooze-on-revision-download-grammarly-premium-for-free) 🤖
 
+## Belgium · 1 school
+
+- **Université Libre de Bruxelles**: [French language courses (cours de français gratuits)](https://www.ulb.be/fr/international/etudiants-internationaux) 🤖
+
 ## Canada · 7 schools
 
 - **Conestoga College**: [Grammarly](https://lib.conestogac.on.ca/grammarly) 🤖
@@ -209,15 +213,34 @@
 
 - **University of Helsinki**: [Finnish language courses](https://www.helsinki.fi/en/admissions-and-education/international-students/student-life-helsinki/benefits-and-services-students)
 
+## France · 6 schools
+
+- **American Business School of Paris**: [KipUp](https://www.american-business-college-paris.com/student-life/student-services) 🤖
+- **Conservatoire National des Arts et Métiers**: [Arts et Métiers museum (Musée des Arts et Métiers)](https://culture.cnam.fr/) 🤖
+- **Ecole des Ingénieurs de la Ville de Paris**: [Theatre and museum outings (sorties gratuites)](http://www.eivp-paris.fr/campus-eivp/vie-etudiante-et-associative) 🤖
+- **Université d'Angers**: [Anjou Inter Langues language courses](https://www.univ-angers.fr/fr/vous-etes/etudiant-e/enseignements-d-ouverture-optionnels-2.html) 🤖
+- **Université de Strasbourg**: [Self-access French learning (Pangloss language centre)](https://fle-iief.unistra.fr/formations/fle-en-licence-et-master/) 🤖
+- **Université Le Havre Normandie**: [French as a foreign language courses (FLE)](https://www.univ-lehavre.fr/fr/international/venir-au-havre/etudiants-internationaux/) 🤖
+
 ## Germany · 2 schools
 
 - **Hochschule Esslingen**: [Language courses (Sprachkurse)](https://www.hs-esslingen.de/internationales/wege-ins-ausland/freemover-und-kurzaufenthalte) 🤖
 - **Technical University of Munich**: [Online German courses from the Virtual University of Bavaria](https://www.sprachenzentrum.tum.de/en/sz/languages/german/)
 
+## Hungary · 1 school
+
+- **Budapest University of Technology and Economics**: [Language courses (Nyelvtanulás)](https://www.bme.hu/BME-s-lettem) 🤖, [Műhely free university newspaper](https://www.bme.hu/BME-s-lettem) 🤖
+
 ## Ireland · 2 schools
 
 - **University of Galway**: [NVivo](https://www.universityofgalway.ie/information-solutions-services/services-for-students/software/) 🤖, [EndNote](https://www.universityofgalway.ie/information-solutions-services/services-for-students/software/) 🤖
 - **University of Limerick**: [EndNote](https://www.ul.ie/itd/student-it-services/software-for-students) 🤖, [Regional Writing Centre tutoring](https://ul.ie/regional-writing-centre/faqs) 🤖
+
+## Italy · 3 schools
+
+- **Politecnico di Bari**: [Language Training Labs](https://www.poliba.it/it/centro-linguistico-di-ateneo) 🤖, [Language Courses](https://www.poliba.it/it/centro-linguistico-di-ateneo) 🤖
+- **University of Campania Luigi Vanvitelli**: [Rosetta Stone language courses](https://unina2.it/index.php/en/international/services-for-foreign-students/language-courses-rosetta-stone-platform) 🤖
+- **University of Catania**: [Language courses (CLA)](https://www.unict.it/it/internazionale) 🤖
 
 ## Japan · 1 school
 
@@ -229,6 +252,11 @@
 - **University of Auckland**: [Grammarly Pro](https://www.auckland.ac.nz/en/students/digital-tools-support/software-storage/software-applications-students.html)
 - **University of Canterbury**: [Read & Write support software](https://www.canterbury.ac.nz/study/study-support-info/study-support/assistive-technology/assistive-technologies)
 - **University of Otago**: [EndNote and Microsoft 365](https://ask.otago.ac.nz/knowledgebase/article/KA-10001984/en-us)
+
+## Poland · 2 schools
+
+- **Polish-Japanese Academy of Information Technology**: [Language courses (Darmowe kursy językowe)](https://pja.edu.pl/dla-kandydata/) 🤖
+- **VIZJA University**: [CELI Italian language exam](https://vizja.pl/specjalizacja/italianistyka/) 🤖
 
 ## Saudi Arabia · 1 school
 

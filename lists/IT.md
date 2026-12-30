@@ -1,0 +1,28 @@
+<!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
+# Italy
+
+**35 offers · 21 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+
+Press a school to see what it offers, sorted by field of study.
+
+- **[American University of Rome](IT/american-university-of-rome.md)** · 3 offers, 2 software and subscriptions
+- **[IULM University](IT/iulm-university.md)** · 2 offers
+- **[John Cabot University](IT/john-cabot-university.md)** · 1 offer
+- **[Link Campus University](IT/link-campus-university.md)** · 1 offer, 1 software and subscriptions
+- **[Luiss Guido Carli University](IT/luiss-guido-carli-university.md)** · 1 offer
+- **[Politecnico di Bari](IT/politecnico-di-bari.md)** · 3 offers
+- **[Politecnico di Milano](IT/politecnico-di-milano.md)** · 1 offer
+- **[Roma Tre University](IT/roma-tre-university.md)** · 1 offer
+- **[Scuola Normale Superiore](IT/scuola-normale-superiore.md)** · 2 offers
+- **[Suor Orsola Benincasa University of Naples](IT/suor-orsola-benincasa-university-of-naples.md)** · 1 offer
+- **[Tuscia University](IT/tuscia-university.md)** · 1 offer, 1 software and subscriptions
+- **[University of Calabria](IT/university-of-calabria.md)** · 5 offers
+- **[University of Campania Luigi Vanvitelli](IT/university-of-campania-luigi-vanvitelli.md)** · 1 offer, 1 software and subscriptions
+- **[University of Cassino](IT/university-of-cassino.md)** · 1 offer
+- **[University of Catania](IT/university-of-catania.md)** · 3 offers
+- **[University of Italian Studies for Foreigners of Siena](IT/university-of-italian-studies-for-foreigners-of-siena.md)** · 1 offer
+- **[University of Palermo](IT/university-of-palermo.md)** · 1 offer
+- **[University of Perugia](IT/university-of-perugia.md)** · 2 offers
+- **[University of Salerno](IT/university-of-salerno.md)** · 1 offer, 1 software and subscriptions
+- **[University of Urbino](IT/university-of-urbino.md)** · 2 offers, 1 software and subscriptions
+- **[Università eCampus](IT/universita-ecampus.md)** · 1 offer

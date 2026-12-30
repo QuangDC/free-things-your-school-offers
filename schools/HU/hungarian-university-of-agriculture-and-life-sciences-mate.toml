@@ -1,0 +1,24 @@
+name = "Hungarian University of Agriculture and Life Sciences (MATE)"
+country = "HU"
+website = "https://www.uni-mate.hu/"
+
+[[offers]]
+name = "Career counselling"
+category = "career"
+summary = "Voluntary one-to-one career counselling on goal setting, CV and motivation letter writing, and mock interviews."
+who = "Students"
+how = "Book a session through the university career counselling page."
+limits = "1 to 4 sessions of 45-50 minutes, agreed with the counsellor."
+source = "https://en.uni-mate.hu/career-counselling"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Student psychological counselling"
+category = "health"
+summary = "Free, confidential psychological support for students for mental health and emotional well-being."
+who = "Students"
+limits = "Service is offered in English."
+source = "https://en.uni-mate.hu/faq-student-life"
+checked = 2026-12-31
+found_by = "script"

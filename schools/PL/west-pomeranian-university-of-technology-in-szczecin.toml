@@ -1,0 +1,13 @@
+name = "West Pomeranian University of Technology in Szczecin"
+country = "PL"
+website = "http://www.zut.edu.pl/"
+
+[[offers]]
+name = "Psychological support (Wsparcie psychologiczne)"
+category = "health"
+summary = "Free psychological support offered to students and doctoral students of the university."
+who = "Students and doctoral students"
+how = "Contact the Biuro Wsparcia Osób z Niepełnosprawnością or the university support services listed on the page."
+source = "https://bon.zut.edu.pl/index.php?id=24483"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,14 @@
+name = "Université d'Angers"
+country = "FR"
+website = "http://www.univ-angers.fr/"
+
+[[offers]]
+name = "Anjou Inter Langues language courses"
+category = "learning"
+summary = "Free language courses in about ten living languages and French Sign Language, run by an association of Angers higher-education schools."
+who = "All University of Angers students"
+how = "Register with AIL first, then enrol in the course on the ENT."
+limits = "2026 courses start Monday 14 September."
+source = "https://www.univ-angers.fr/fr/vous-etes/etudiant-e/enseignements-d-ouverture-optionnels-2.html"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,23 @@
+name = "American Business School of Paris"
+country = "FR"
+website = "https://www.american-business-college-paris.com/"
+
+[[offers]]
+name = "KipUp"
+category = "news"
+summary = "Free app to read major newspapers and magazines, using your student ID."
+who = "Students with a student ID"
+how = "Use your student ID in the KipUp newsstand app."
+source = "https://www.american-business-college-paris.com/student-life/student-services"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Download the full Office suite for free using your school email address."
+who = "Students"
+how = "Go to office.com, log in with your school email and click Install Office."
+source = "https://www.american-business-college-paris.com/student-life/student-services"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,13 @@
+name = "Universidad Internacional de Valencia"
+country = "ES"
+website = "https://www.universidadviu.com/"
+
+[[offers]]
+name = "VIU Accelerate workshops"
+category = "career"
+summary = "Three free workshops on employability, soft skills and AI, with partner Randstad, plus preferred access to the Randstad job board."
+who = "Students enrolled at VIU"
+how = "Included free with your enrolment in the programme."
+source = "https://www.universidadviu.com/es/master-ia-aplicada-y-legaltech-avanzado"
+checked = 2026-12-31
+found_by = "script"

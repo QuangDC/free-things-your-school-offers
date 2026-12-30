@@ -1,0 +1,14 @@
+name = "University of Gdańsk"
+country = "PL"
+website = "https://www.ug.edu.pl/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Microsoft 365 access: Office apps on up to 15 devices, plus university e-mail and OneDrive storage."
+who = "Students and PhD students"
+how = "Accept the terms on the Student Portal (ps2.ug.edu.pl), Office 365 tab. Account is ready within 24 hours."
+limits = "Free for the duration of the course. Install on 5 Windows or macOS devices, 5 tablets and 5 smartphones."
+source = "https://en.ug.edu.pl/university/it-services/microsoft-365"
+checked = 2026-12-31
+found_by = "script"

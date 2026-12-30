@@ -1,0 +1,24 @@
+name = "Université de Toulon"
+country = "FR"
+website = "http://www.univ-tln.fr/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free individual Office 365 download for students through the university."
+who = "Students (with a student email address)"
+how = "Download Office 365 with your student email (...@etud.univ-tln.fr); activate the licence by phone or email"
+source = "https://ent.univ-tln.fr/compte-et-services-numeriques-pour-les-etudiants/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Student activities (Vie étudiante)"
+category = "culture"
+summary = "Free workshops, visits and association training from the student life service; some shows and concerts cost 1 euro."
+who = "Students"
+how = "Through the student life service (Vie étudiante) activity portal"
+limits = "Shows and concerts are 1 euro each, not free"
+source = "https://www.univ-tln.fr/profil-etudiant/"
+checked = 2026-12-31
+found_by = "script"

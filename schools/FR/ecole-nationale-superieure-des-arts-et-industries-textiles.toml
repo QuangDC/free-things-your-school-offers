@@ -1,0 +1,14 @@
+name = "Ecole Nationale Supérieure des Arts et Industries Textiles"
+country = "FR"
+website = "http://www.ensait.fr/"
+
+[[offers]]
+name = "REVELAT'HEUR career coaching (Dispositif REVELAT’HEUR)"
+category = "career"
+summary = "Free, individual and confidential career support for students with a disability, psychological fragility or health issues."
+who = "Students with disability, psychological fragility or health problems"
+how = "Contact the programme via emploi-et-handicap.com/revelatheur or the listed phone number."
+limits = "2 to 6 individual sessions."
+source = "https://www.ensait.fr/vie-etudiante/soutien-aux-etudiants/"
+checked = 2026-12-31
+found_by = "script"

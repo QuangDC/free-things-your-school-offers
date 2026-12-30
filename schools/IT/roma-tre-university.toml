@@ -1,0 +1,14 @@
+name = "Roma Tre University"
+country = "IT"
+website = "http://www.uniroma3.it/"
+
+[[offers]]
+name = "Help Desk Employment Contract"
+category = "career"
+summary = "Free online check of employment contracts or collaboration offers before signing, offered by the Roma Tre Certificate Commission."
+who = "Students and recent graduates (within 12 months)"
+how = "Contact the help desk by email (address on the page)"
+limits = "Online service only; covers contracts signed or about to be signed"
+source = "https://www.uniroma3.it/en/students/graduates/placement-and-career-services/certification-and-counselling/help-desk-employment-contract/"
+checked = 2026-12-31
+found_by = "script"

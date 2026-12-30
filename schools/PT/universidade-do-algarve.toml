@@ -1,0 +1,25 @@
+name = "Universidade do Algarve"
+country = "PT"
+website = "http://www.ualg.pt/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Office apps (Word, Excel, PowerPoint, Outlook and more) plus Microsoft cloud services, free through a UAlg protocol with Microsoft."
+who = "Students, teaching staff and employees"
+how = "Sign in to Microsoft 365 with your UAlg institutional email and download Office from the portal."
+limits = "Office on 5 PCs or Macs plus unlimited mobile devices; needs the UAlg institutional email."
+source = "https://www.ualg.pt/en/software-and-applications"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "MATLAB"
+category = "software"
+summary = "Campus licence for MATLAB with all toolboxes, for personal installs, classroom use and free online training courses."
+who = "The UAlg academic community, including students"
+how = "Open the UAlg MATLAB portal, sign in with UAlg credentials, download and install, then activate online."
+limits = "Must activate online with UAlg credentials; classroom use needs the Informatics Services."
+source = "https://www.ualg.pt/en/software-and-applications"
+checked = 2026-12-31
+found_by = "script"

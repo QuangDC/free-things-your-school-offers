@@ -1,0 +1,14 @@
+name = "KROK Economics and Law University"
+country = "UA"
+website = "http://www.krok.edu.ua/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Word, Excel, PowerPoint, Outlook, Access and OneNote for KROK students and staff."
+who = "Students and staff of KROK University"
+how = "Get or restore your corporate account through the university's technical support service."
+limits = "Install on up to 5 PCs or Macs."
+source = "https://www.krok.edu.ua/ua/office-365"
+checked = 2026-12-31
+found_by = "script"

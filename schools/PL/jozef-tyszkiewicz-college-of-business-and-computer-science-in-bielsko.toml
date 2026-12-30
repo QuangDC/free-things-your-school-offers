@@ -1,0 +1,14 @@
+name = "Józef Tyszkiewicz College of Business and Computer Science in Bielsko-Biala"
+country = "PL"
+website = "https://tyszkiewicz.edu.pl/"
+
+[[offers]]
+name = "IBUK LIBRA e-book reading room"
+category = "library"
+summary = "Free access to selected Polish-language cosmetology e-books, open 24 hours a day, 7 days a week."
+who = "College students and staff"
+how = "Use it on campus without a login, or ask the college library for a PIN to use it off campus."
+limits = "Only selected cosmetology titles in Polish; off-campus use needs a PIN."
+source = "https://tyszkiewicz.edu.pl/biblioteki-cyfrowe/"
+checked = 2026-12-31
+found_by = "script"

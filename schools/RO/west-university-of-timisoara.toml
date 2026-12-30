@@ -1,0 +1,25 @@
+name = "West University of Timisoara"
+country = "RO"
+website = "http://www.uvt.ro/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free access to Office 365 apps such as Word, Excel, PowerPoint, OneNote and Outlook for UVT students."
+who = "Students with a UVT institutional e-mail"
+how = "Access with your institutional @e-uvt.ro e-mail address"
+limits = "Requires the institutional @e-uvt.ro e-mail account"
+source = "https://uvt.ro/educatie/facilitati-pentru-studenti/facilitati-it-pentru-studenti/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Microsoft Azure Dev Tools for Teaching"
+category = "software"
+summary = "Free access to Microsoft Azure Dev Tools for Teaching for UVT students."
+who = "Students with a UVT institutional e-mail"
+how = "Access with your institutional @e-uvt.ro e-mail address"
+limits = "Requires the institutional @e-uvt.ro e-mail account"
+source = "https://uvt.ro/educatie/facilitati-pentru-studenti/facilitati-it-pentru-studenti/"
+checked = 2026-12-31
+found_by = "script"

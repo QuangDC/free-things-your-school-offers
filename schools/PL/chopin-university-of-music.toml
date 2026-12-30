@@ -1,0 +1,13 @@
+name = "Chopin University of Music"
+country = "PL"
+website = "http://www.chopin.edu.pl/"
+
+[[offers]]
+name = "Courses and training (bezpłatne kursy)"
+category = "learning"
+summary = "Free courses and trainings are being developed for students of the academy."
+who = "Students"
+how = "Information is provided by the Dział Nauczania to enrolled students."
+source = "https://chopin.edu.pl/student/dzial-nauczania"
+checked = 2026-12-31
+found_by = "script"

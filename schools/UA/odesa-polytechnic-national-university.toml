@@ -1,0 +1,13 @@
+name = "Odesa Polytechnic National University"
+country = "UA"
+website = "https://op.edu.ua/"
+
+[[offers]]
+name = "E-library access (безкоштовного доступу)"
+category = "library"
+summary = "Free access to scientific and study materials online, including the full-text e-library of textbooks and lecture notes."
+who = "Students and staff of the university"
+how = "Use the digital library room of the university library."
+source = "https://op.edu.ua/library/about/digitallibraryroom"
+checked = 2026-12-31
+found_by = "script"

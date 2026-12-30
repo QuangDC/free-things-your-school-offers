@@ -1,0 +1,13 @@
+name = "Ecole Polytechnique Universitaire de Lille"
+country = "FR"
+website = "http://www.polytech-lille.fr/"
+
+[[offers]]
+name = "Sports classes (activités gratuites)"
+category = "other"
+summary = "Over 80 physical and sports activities, free to take part in, with more than 400 classes a week."
+who = "Students"
+how = "Through the university sports service (SUAPS)"
+source = "https://www.polytech-lille.fr/campus-de-villeneuve-dascq/"
+checked = 2026-12-31
+found_by = "script"

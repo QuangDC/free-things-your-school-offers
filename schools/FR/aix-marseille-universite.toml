@@ -1,0 +1,13 @@
+name = "Aix-Marseille Université"
+country = "FR"
+website = "http://www.univ-amu.fr/"
+
+[[offers]]
+name = "Student health service (Service de santé étudiante)"
+category = "health"
+summary = "Free consultations at the university student health service with doctors, nurses, psychologists and other staff."
+who = "Students of Aix-Marseille University"
+how = "See the student health service (SSE) page linked from the university website."
+source = "https://www.univ-amu.fr/fr/mobilisations-etudiantes?utm_source=mme"
+checked = 2026-12-31
+found_by = "script"

@@ -3,7 +3,7 @@
 
 **Good for:** Clothes for the interview, photos, skills for your CV.
 
-303 offers · 279 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+320 offers · 295 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -295,15 +295,40 @@
 - **the University of Lethbridge**: [LinkedIn Learning for Dhillon students](https://www.ulethbridge.ca/dhillon/linkedin-learning) 🤖
 - **University of Waterloo**: [LinkedIn Learning](https://uwaterloo.atlassian.net/wiki/spaces/ISTSERV/pages/42582769897/LinkedIn+Learning)
 
+## Czechia · 1 school
+
+- **Brno University of Technology**: [Career counselling](https://www.cvp.vut.cz/career-counselling) 🤖
+
 ## Denmark · 2 schools
 
 - **Aarhus University**: [Career Center services (Aarhus BSS)](https://bss.au.dk/en/programmes/study-environment-and-student-life/future-and-career) 🤖
 - **University of Southern Denmark**: [SDU Startup Station](https://www.sdu.dk/en/students) 🤖
 
+## France · 4 schools
+
+- **American University of Paris**: [LinkedIn Learning](https://www.aup.edu/it-services/get-started/student) 🤖
+- **Ecole Nationale Supérieure des Arts et Industries Textiles**: [REVELAT'HEUR career coaching (Dispositif REVELAT’HEUR)](https://www.ensait.fr/vie-etudiante/soutien-aux-etudiants/) 🤖
+- **Université Claude Bernard Lyon 1**: [Career-prep workshops (Ateliers Insertion Pro)](https://etu.univ-lyon1.fr) 🤖
+- **Université Marie et Louis Pasteur**: [Student entrepreneur support (PÉPITE BFC)](https://www.umlp.fr/formation/parcours-sur-mesure/entrepreneuriat-etudiant) 🤖
+
+## Hungary · 2 schools
+
+- **Budapest University of Technology and Economics**: [Career counselling (önismereti és karriertanácsadás)](https://www.bme.hu/BME-s-lettem) 🤖
+- **Hungarian University of Agriculture and Life Sciences (MATE)**: [Career counselling](https://en.uni-mate.hu/career-counselling) 🤖
+
 ## Ireland · 2 schools
 
 - **Griffith College**: [LinkedIn Learning](https://www.griffith.ie/offices/it-services/information-technology-training) 🤖
 - **University of Limerick**: [LinkedIn Learning](https://www.ul.ie/brightspace/articles/sharing-linkedin-learning-content-on-your-brightspace-courses) 🤖
+
+## Italy · 2 schools
+
+- **Politecnico di Bari**: [Career Service](https://www.poliba.it/it/domande-frequenti-e-contatti) 🤖
+- **Roma Tre University**: [Help Desk Employment Contract](https://www.uniroma3.it/en/students/graduates/placement-and-career-services/certification-and-counselling/help-desk-employment-contract/) 🤖
+
+## Lithuania · 1 school
+
+- **Vytautas Magnus University**: [VMU Career Centre services](https://www.vdu.lt/en/international-cooperation/for-students/practical-information-for-incoming-students/student-wellbeing/) 🤖
 
 ## Malaysia · 1 school
 
@@ -313,6 +338,16 @@
 
 - **Radboud University**: [Career officer advice](https://www.ru.nl/en/students/wellbeing/student-support/counsellors) 🤖
 
+## Poland · 1 school
+
+- **Helena Chodkowska University of Technology and Economics**: [Business advisory (bezpłatne doradztwo biznesowe)](https://www.uth.edu.pl/dla-studenta/akademicki-inkubator-przedsiebiorczosci-uth) 🤖
+
+## Romania · 3 schools
+
+- **University of Bucharest**: [Development trainings (Traininguri de dezvoltare)](https://unibuc.ro/student-ub/asociatii-studentesti/) 🤖
+- **University of Medicine and Pharmacy of Cluj-Napoca**: [Psychological counselling and career guidance](https://umfcluj.ro/en/university/didactic-prorectorate/psychological-counselling-career-guidance-centre/) 🤖
+- **University of Medicine and Pharmacy of Timisoara**: [Career counselling for foreign students (ISCO)](https://www.umft.ro/en/professional-career-counseling-and-career-guidance-for-foreign-students/) 🤖
+
 ## Saudi Arabia · 1 school
 
 - **Alfaisal University**: [CareerExplorer assessment](https://admissions.alfaisal.edu/en/counseling-and-skills-development-unit-csdu) 🤖
@@ -320,3 +355,8 @@
 ## South Africa · 1 school
 
 - **North-West University**: [Course and career guidance assessment](https://services.nwu.ac.za/student-counselling-and-development/career-or-study-guidance-and-counselling) 🤖
+
+## Spain · 2 schools
+
+- **GBSB Global Business School**: [Entrepreneurship counselling sessions](https://www.global-business-school.org/entrepreneurship-center/) 🤖, [Free 60-minute business mentoring session](https://www.global-business-school.org/entrepreneurship-center/) 🤖
+- **Universidad Internacional de Valencia**: [VIU Accelerate workshops](https://www.universidadviu.com/es/master-ia-aplicada-y-legaltech-avanzado) 🤖

@@ -1,0 +1,12 @@
+name = "ESIEE"
+country = "FR"
+website = "http://www.esiee.fr/"
+
+[[offers]]
+name = "Counselling and psychologist appointments"
+category = "health"
+summary = "Free counselling, including individual appointments with a clinical psychologist."
+who = "Students"
+source = "https://www.esiee.fr/en/campus-life/student-services/health"
+checked = 2026-12-31
+found_by = "script"

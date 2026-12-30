@@ -1,0 +1,13 @@
+name = "Université Jean Monnet"
+country = "FR"
+website = "http://www.univ-st-etienne.fr/"
+
+[[offers]]
+name = "Microsoft software downloads (logiciels Microsoft)"
+category = "software"
+summary = "Students can download various Microsoft software free of charge through the MyUJM student intranet."
+who = "Students"
+how = "Log in to MyUJM étudiant with the credentials sent after enrolment."
+source = "https://www.univ-st-etienne.fr/fr/liens-haut-de-page/vous-etes/nouveaux-etudiants.html"
+checked = 2026-12-31
+found_by = "script"

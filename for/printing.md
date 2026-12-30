@@ -3,7 +3,7 @@
 
 **Good for:** Paper pages, posters and 3D prints.
 
-160 offers · 158 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+168 offers · 166 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## United States · 132 schools
 
@@ -164,6 +164,14 @@
 - **Simon Fraser University**: [Surrey fabricommons makerspace](https://www.sfu.ca/surrey/news-and-events/news-all/campus-news-and-updates/stitching-together-sustainability-and-innovation-at-sfu-surrey-s/)
 - **Toronto Metropolitan University**: [Makerspace and 3D printing](https://library.torontomu.ca/dmelab/home/3dprinting/) 🤖
 
+## France · 5 schools
+
+- **Ecole Nationale Supérieure de Techniques Avancées**: [Scanning, printing and copying](https://www.ensta.fr/en/campus/brest-campus/media-library-brest-campus) 🤖
+- **Ecole Nationale Supérieure en Electrotechnique, Electronique, Informatique et Hydraulique de Toulouse**: [Photocopies of courses (photocopies gratuites)](https://www.enseeiht.fr/fr/vie-etudiante/amenagement-des-etudes-1/handicap.html) 🤖
+- **Université Paris-Saclay**: [Photocopy card (carte de photocopie)](https://www.universite-paris-saclay.fr/campus-life/etudiantes-et-etudiants-en-situation-de-handicap) 🤖
+- **Université Savoie Mont Blanc**: [Printing quota (quota d’impression)](https://www.univ-smb.fr/vie-etudiante-campus/) 🤖
+- **Université Toulouse - Jean Jaurès**: [Photocopies (photocopies gratuites)](https://www.univ-tlse2.fr/accueil/universite/organisation/pole-etudiant-situation-handicap) 🤖
+
 ## Germany · 1 school
 
 - **Hochschule Coburg**: [FollowMe print system (Drucksystem)](https://www.hs-coburg.de/hochschule/organisation/servicestellen/it-zentrum/) 🤖
@@ -172,6 +180,11 @@
 
 - **University College Cork**: [Library 3D printing](https://libguides.ucc.ie/3D-printing)
 - **University of Galway**: [Free printing](https://library.universityofgalway.ie/studying/makerspace/) 🤖, [Makerspace and 3D printing](https://library.universityofgalway.ie/studying/makerspace/) 🤖
+
+## Lithuania · 2 schools
+
+- **Mykolas Romeris University**: [Printing and copying (120 pages a month)](https://www.mruni.eu/en/library/services/) 🤖
+- **Vilnius Academy of Arts**: [Print Center self-service scanning and cutting](https://www.vda.lt/en/art-and-design-lab/print-center) 🤖
 
 ## Malaysia · 1 school
 
@@ -189,6 +202,10 @@
 ## Qatar · 1 school
 
 - **Hamad Bin Khalifa University**: [Printing and scanning](https://www.hbku.edu.qa/en/its) 🤖
+
+## Romania · 1 school
+
+- **Lucian Blaga University of Sibiu**: [Printing and copying in the library](https://www.ulbsibiu.ro/en/students/central-library/) 🤖
 
 ## United Arab Emirates · 1 school
 

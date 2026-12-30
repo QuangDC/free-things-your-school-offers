@@ -1,0 +1,13 @@
+name = "ISM University of Management and Economics"
+country = "LT"
+website = "http://www.ism.lt/"
+
+[[offers]]
+name = "ISM library and its resources"
+category = "library"
+summary = "ISM students are automatically registered in the library and can use its catalogue and resources free of charge."
+who = "ISM students, staff and academics"
+how = "Automatic registration for ISM community members"
+source = "https://www.ism.lt/en/library/"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,13 @@
+name = "Universidad Europea de Madrid"
+country = "ES"
+website = "https://www.universidadeuropea.com/"
+
+[[offers]]
+name = "AI Hub workshops (AI Hub esclusivo)"
+category = "learning"
+summary = "Exclusive AI Hub with free workshops and two specialist AI-in-education courses, for master students."
+who = "Students of the online special educational needs master"
+how = "Included with enrolment in the master"
+source = "https://universidadeuropea.com/it/master-bisogni-educativi-speciali-online/"
+checked = 2026-12-31
+found_by = "script"

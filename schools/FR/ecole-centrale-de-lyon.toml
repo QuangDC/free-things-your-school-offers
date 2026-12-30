@@ -1,0 +1,14 @@
+name = "Ecole Centrale de Lyon"
+country = "FR"
+website = "https://www.ec-lyon.fr/"
+
+[[offers]]
+name = "Saint-Étienne library network borrowing"
+category = "library"
+summary = "One library card lets students borrow books free of charge from the libraries of the Saint-Étienne network."
+who = "Students and teacher-researchers of the network"
+how = "Use the single network card at the libraries in the network"
+limits = "Applies to libraries in the Saint-Étienne network"
+source = "https://enise.ec-lyon.fr/en/campus/library"
+checked = 2026-12-31
+found_by = "script"

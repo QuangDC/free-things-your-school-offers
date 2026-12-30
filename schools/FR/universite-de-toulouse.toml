@@ -1,0 +1,25 @@
+name = "Université de Toulouse"
+country = "FR"
+website = "https://www.utoulouse.fr/"
+
+[[offers]]
+name = "Osteopathy consultations (Consultations d'ostéopathie)"
+category = "health"
+summary = "Free weekly one-hour osteopathy sessions run by osteopaths at the university."
+who = "Students"
+how = "Attend the weekly sessions in the MEP multipurpose room (building U5)."
+limits = "Individual 1-hour consultations."
+source = "https://www.utoulouse.fr/campus/consultations-gratuites-dosteopathie"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Winter events (Les Parenthèses d'Hiver)"
+category = "culture"
+summary = "Free wellbeing activities and events during winter, funded by the student health fee (CVEC)."
+who = "Students"
+how = "Some activities need registration; see the event page."
+limits = "Each participation gives Sab's (rewards); some activities need registration."
+source = "https://www.utoulouse.fr/vie-etudiante-et-associative/les-parentheses-dhiver-animations-gratuites"
+checked = 2026-12-31
+found_by = "script"

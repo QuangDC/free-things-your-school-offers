@@ -1,0 +1,90 @@
+name = "Slovak University of Technology in Bratislava"
+country = "SK"
+website = "http://www.stuba.sk/"
+
+[[offers]]
+name = "Visual Studio"
+category = "software"
+summary = "Microsoft developer tool supplied free through Azure Dev Tools for Teaching for study and non-commercial projects."
+who = "Students and teachers"
+how = "Sign in at Azure Education Hub with your stuba.sk Microsoft account and complete academic verification."
+limits = "Only while the university has an active EES contract; non-commercial use."
+source = "https://www.stuba.sk/sk/univerzita/organizacna-struktura/univerzitne-pracoviska/centrum-vypoctovej-techniky/navody/microsoft-365-education/azure-dev-tools-for-teaching"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Project Professional"
+category = "software"
+summary = "Microsoft project management software supplied free through Azure Dev Tools for Teaching for non-commercial use."
+who = "Students and teachers"
+how = "Sign in at Azure Education Hub with your stuba.sk Microsoft account and complete academic verification."
+limits = "Only while the university has an active EES contract; non-commercial use."
+source = "https://www.stuba.sk/sk/univerzita/organizacna-struktura/univerzitne-pracoviska/centrum-vypoctovej-techniky/navody/microsoft-365-education/azure-dev-tools-for-teaching"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Visio"
+category = "software"
+summary = "Microsoft diagramming software supplied free through Azure Dev Tools for Teaching for non-commercial use."
+who = "Students and teachers"
+how = "Sign in at Azure Education Hub with your stuba.sk Microsoft account and complete academic verification."
+limits = "Only while the university has an active EES contract; non-commercial use."
+source = "https://www.stuba.sk/sk/univerzita/organizacna-struktura/univerzitne-pracoviska/centrum-vypoctovej-techniky/navody/microsoft-365-education/azure-dev-tools-for-teaching"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Access"
+category = "software"
+summary = "Microsoft database software supplied free through Azure Dev Tools for Teaching for non-commercial use."
+who = "Students and teachers"
+how = "Sign in at Azure Education Hub with your stuba.sk Microsoft account and complete academic verification."
+limits = "Only while the university has an active EES contract; non-commercial use."
+source = "https://www.stuba.sk/sk/univerzita/organizacna-struktura/univerzitne-pracoviska/centrum-vypoctovej-techniky/navody/microsoft-365-education/azure-dev-tools-for-teaching"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Windows Server"
+category = "software"
+summary = "Microsoft server operating system supplied free through Azure Dev Tools for Teaching for non-commercial use."
+who = "Students and teachers"
+how = "Sign in at Azure Education Hub with your stuba.sk Microsoft account and complete academic verification."
+limits = "Only while the university has an active EES contract; non-commercial use."
+source = "https://www.stuba.sk/sk/univerzita/organizacna-struktura/univerzitne-pracoviska/centrum-vypoctovej-techniky/navody/microsoft-365-education/azure-dev-tools-for-teaching"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Hyper-V"
+category = "software"
+summary = "Microsoft virtualisation software supplied free through Azure Dev Tools for Teaching for non-commercial use."
+who = "Students and teachers"
+how = "Sign in at Azure Education Hub with your stuba.sk Microsoft account and complete academic verification."
+limits = "Only while the university has an active EES contract; non-commercial use."
+source = "https://www.stuba.sk/sk/univerzita/organizacna-struktura/univerzitne-pracoviska/centrum-vypoctovej-techniky/navody/microsoft-365-education/azure-dev-tools-for-teaching"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Azure DevOps Server"
+category = "software"
+summary = "Microsoft software development server supplied free through Azure Dev Tools for Teaching for non-commercial use."
+who = "Students and teachers"
+how = "Sign in at Azure Education Hub with your stuba.sk Microsoft account and complete academic verification."
+limits = "Only while the university has an active EES contract; non-commercial use."
+source = "https://www.stuba.sk/sk/univerzita/organizacna-struktura/univerzitne-pracoviska/centrum-vypoctovej-techniky/navody/microsoft-365-education/azure-dev-tools-for-teaching"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Windows 11 Education (Student Use Benefit)"
+category = "software"
+summary = "Students can upgrade Windows on their personal computer to Windows 11 Education free of charge."
+who = "Students"
+limits = "Applies to the student's personal computer."
+source = "https://www.stuba.sk/sk/univerzita/organizacna-struktura/univerzitne-pracoviska/centrum-vypoctovej-techniky/navody/microsoft-365-education/azure-dev-tools-for-teaching"
+checked = 2026-12-31
+found_by = "script"

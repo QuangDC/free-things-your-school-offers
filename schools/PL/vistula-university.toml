@@ -1,0 +1,13 @@
+name = "Vistula University"
+country = "PL"
+website = "https://www.vistula.edu.pl/"
+
+[[offers]]
+name = "AleBank.pl journals"
+category = "library"
+summary = "Free access to electronic journals on banking, finance and local government, through a Polish national programme."
+who = "Students and academic teachers"
+how = "Ask the Academic Library for access details"
+source = "https://vistula.edu.pl/student/biblioteka"
+checked = 2026-12-31
+found_by = "script"

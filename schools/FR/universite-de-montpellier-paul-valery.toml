@@ -1,0 +1,14 @@
+name = "Université de Montpellier Paul-Valéry"
+country = "FR"
+website = "https://www.umpv.fr/"
+
+[[offers]]
+name = "SUMPPS health drop-in"
+category = "health"
+summary = "Free drop-in consultations with SUMPPS prevention health professionals, with personal guidance and follow-up if needed."
+who = "Students"
+how = "Drop in at SUMPPS without an appointment, or book a personal consultation."
+limits = "Follow-up monitoring only if the professional judges it needed."
+source = "https://www.umpv.fr/en/campus-life/healthcare/student-healthcare"
+checked = 2026-12-31
+found_by = "script"

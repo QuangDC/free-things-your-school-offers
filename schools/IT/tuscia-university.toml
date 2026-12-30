@@ -1,0 +1,14 @@
+name = "Tuscia University"
+country = "IT"
+website = "http://www.unitus.it/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Office apps (Word, Excel, PowerPoint, Outlook, OneNote), Teams and OneDrive, installable on up to 5 devices."
+who = "Students with a @studenti.unitus.it address"
+how = "Activate Microsoft 365 Education with your @studenti.unitus.it email"
+limits = "Access ends when studies end; 30 days to save content"
+source = "https://www.unitus.it/studenti/servizicomunitastudentesca/office-365/"
+checked = 2026-12-31
+found_by = "script"

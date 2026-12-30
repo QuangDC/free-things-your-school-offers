@@ -1,0 +1,33 @@
+name = "Budapest University of Technology and Economics"
+country = "HU"
+website = "http://www.bme.hu/"
+
+[[offers]]
+name = "Language courses (Nyelvtanulás)"
+category = "learning"
+summary = "Free language courses in five languages (English, German, Italian, Spanish, French) taken within your timetable as a BME student."
+who = "Students of BME"
+how = "Take the courses as part of your timetable"
+limits = "Free courses run within the timetable; afternoon language-school classes are also offered"
+source = "https://www.bme.hu/BME-s-lettem"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Career counselling (önismereti és karriertanácsadás)"
+category = "career"
+summary = "Free self-knowledge and career counselling sessions, plus soft-skill training, offered several times a year by the student service centre."
+who = "Students"
+how = "Through the Student Service Centre (HSZK) in building R"
+source = "https://www.bme.hu/BME-s-lettem"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Műhely free university newspaper"
+category = "news"
+summary = "A free university newspaper called Műhely, available alongside the faculty newspapers."
+who = "Students"
+source = "https://www.bme.hu/BME-s-lettem"
+checked = 2026-12-31
+found_by = "script"

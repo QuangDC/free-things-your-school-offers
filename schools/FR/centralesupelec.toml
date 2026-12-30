@@ -1,0 +1,14 @@
+name = "CentraleSupélec"
+country = "FR"
+website = "https://www.centralesupelec.fr/"
+
+[[offers]]
+name = "Student health service (Santé étudiante)"
+category = "health"
+summary = "Free, confidential medical, nursing, psychological and preventive care on or near campus, through partner university health services."
+who = "Students"
+how = "Visit the student health service on your campus (Metz or Rennes)."
+limits = "Available through partner university health services in Lorraine and Rennes."
+source = "https://www.centralesupelec.fr/sante-etudiante"
+checked = 2026-12-31
+found_by = "script"

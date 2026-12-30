@@ -1,0 +1,25 @@
+name = "American College of Greece"
+country = "GR"
+website = "https://www.acg.edu/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Full Microsoft Office suite (Word, Excel, PowerPoint, OneNote) for use at school and at home."
+who = "Registered students"
+how = "Licence is validated through the college email (@acg.edu); see the installation manuals"
+limits = "Removed when a student graduates or leaves the school"
+source = "https://www.acg.edu/current-students/it-acg/it-services/student-software/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Azure Dev Tools for Teaching"
+category = "software"
+summary = "Microsoft developer tools that students can download for free for class and personal projects."
+who = "Active students with an acg.edu account"
+how = "Login links come through your acg.edu account; download from the Education Hub"
+limits = "Non-commercial use only; login credentials are updated every semester"
+source = "https://www.acg.edu/current-students/it-acg/it-services/student-software/"
+checked = 2026-12-31
+found_by = "script"

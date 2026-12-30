@@ -1,0 +1,14 @@
+name = "Pavol Jozef Safarik University in Kosice"
+country = "SK"
+website = "http://www.upjs.sk/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Full Office apps (Word, Excel, PowerPoint, OneNote) licence that students can install at home."
+who = "Students of UPJS Kosice"
+how = "Go to Office.com/GetOffice365, check eligibility and sign in with your school login"
+limits = "Up to 5 PCs or Macs and 5 tablets; access ends when you finish your studies"
+source = "https://www.upjs.sk/pracoviska/ciakt/navody/office-365/najcastejsie-otazky-a-odpovede/"
+checked = 2026-12-31
+found_by = "script"

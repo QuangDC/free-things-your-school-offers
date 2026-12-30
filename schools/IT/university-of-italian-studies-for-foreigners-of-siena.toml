@@ -1,0 +1,14 @@
+name = "University of Italian Studies for Foreigners of Siena"
+country = "IT"
+website = "http://www.unistrasi.it/"
+
+[[offers]]
+name = "Interlibrary loan (Prestito interbibliotecario)"
+category = "library"
+summary = "Books and articles not held in Siena can be requested from other libraries through interlibrary loan, free of charge."
+who = "University users (students)"
+how = "Send the full citation by email for books, or sign up to the NILDE service for articles."
+limits = "Exceptions are announced in advance; some requests may be paid with IFLA vouchers."
+source = "https://www.unistrasi.it/1/109/299/Biblioteca_di_Ateneo.htm"
+checked = 2026-12-31
+found_by = "script"

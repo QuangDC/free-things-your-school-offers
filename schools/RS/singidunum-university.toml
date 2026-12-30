@@ -1,0 +1,14 @@
+name = "Singidunum University"
+country = "RS"
+website = "https://www.singidunum.ac.rs/"
+
+[[offers]]
+name = "CircuitLab"
+category = "software"
+summary = "Online circuit design and simulation tool that runs in the web browser, with a library of components and example circuits."
+who = "Students of Singidunum University"
+how = "Register with a SingiMail.rs email address, state school use, then click Get Started with Student Edition"
+limits = "Educational use only; not for commercial use under the free student licence"
+source = "https://singidunum.ac.rs/page/circuitlab-licence-za-studente"
+checked = 2026-12-31
+found_by = "script"

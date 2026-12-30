@@ -1,0 +1,35 @@
+name = "Université Savoie Mont Blanc"
+country = "FR"
+website = "https://www.univ-smb.fr/"
+
+[[offers]]
+name = "Printing quota (quota d’impression)"
+category = "printing"
+summary = "A printing allowance for students to print documents in the university libraries."
+who = "Students"
+how = "Print from the libraries using your quota."
+limits = "Only the quota is free; the reprography service for other work is paid."
+source = "https://www.univ-smb.fr/vie-etudiante-campus/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Educational software (logiciels gratuits)"
+category = "software"
+summary = "Free software for students, for educational use alongside courses."
+who = "Students"
+limits = "For educational use as a complement to courses."
+source = "https://www.univ-smb.fr/vie-etudiante-campus/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Student health service (service de santé étudiant)"
+category = "health"
+summary = "Free consultations with nurses, doctors, psychologists and social workers at the student health service."
+who = "Students"
+how = "Contact the student health service on any of the three USMB campuses."
+limits = "Available on the three USMB campuses."
+source = "https://www.univ-smb.fr/vie-etudiante-campus/"
+checked = 2026-12-31
+found_by = "script"

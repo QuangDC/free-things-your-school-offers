@@ -1,0 +1,35 @@
+name = "Katholieke Universiteit Leuven, Campus Kortrijk"
+country = "BE"
+website = "https://kulak.kuleuven.be/"
+
+[[offers]]
+name = "Hot drinks (warme chocomelk, koffie of thee)"
+category = "food"
+summary = "Free hot chocolate, coffee or tea in hall A during the study block."
+who = "Students"
+how = "Go to hall A on Tuesdays during the study block"
+limits = "Tuesdays 14:00 to 16:00, during the study block only"
+source = "https://kulak.kuleuven.be/nl/studeren/studentenvoorzieningen/ontspannen-blok"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Fruit (gratis stuk fruit)"
+category = "food"
+summary = "One free piece of fruit every day from the lockers in hall A during the study block."
+who = "Students"
+how = "Pick it up from the lockers in hall A"
+limits = "Daily during the study block"
+source = "https://kulak.kuleuven.be/nl/studeren/studentenvoorzieningen/ontspannen-blok"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Sports equipment loan (uitleendienst sportmateriaal)"
+category = "other"
+summary = "Free loan of sports equipment such as footballs and basketballs from the library reception desk."
+who = "Students"
+how = "Ask at the library reception desk"
+source = "https://kulak.kuleuven.be/nl/studeren/studentenvoorzieningen/Studentenleven/sportcultuur"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,25 @@
+name = "University of Perugia"
+country = "IT"
+website = "http://www.unipg.it/"
+
+[[offers]]
+name = "Psychological counselling (counseling psicologico)"
+category = "health"
+summary = "Confidential psychological counselling for students, up to five sessions, with a follow-up six months after the end."
+who = "Students"
+how = "Self-refer to the service; meetings in Perugia or Terni, or remotely."
+limits = "Up to five meetings of about one hour, plus one follow-up at six months."
+source = "https://www.unipg.it/servizi/counseling-psicologico-e-pedagogico-didattico"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Educational counselling (counseling pedagogico-didattico)"
+category = "learning"
+summary = "Free study counselling for students, including support for students with disabilities or DSA."
+who = "Students"
+how = "Book by email at servizio.focus.studio@unipg.it."
+limits = "Meetings of about one hour; follow-up every two months."
+source = "https://www.unipg.it/servizi/counseling-psicologico-e-pedagogico-didattico"
+checked = 2026-12-31
+found_by = "script"

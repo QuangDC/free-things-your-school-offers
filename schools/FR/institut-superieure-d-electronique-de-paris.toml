@@ -1,0 +1,13 @@
+name = "Institut Supérieure d'Electronique de Paris"
+country = "FR"
+website = "http://www.isep.fr/"
+
+[[offers]]
+name = "DJ training with Wayout (formations gratuites)"
+category = "culture"
+summary = "The ISEP student DJ club runs free training through the year on the equipment, plus afterworks and team events."
+who = "Students who join the Wayout student club"
+how = "Join the Wayout student club"
+source = "https://www.isep.fr/vie-associative-etudiante/vie-associative/"
+checked = 2026-12-31
+found_by = "script"

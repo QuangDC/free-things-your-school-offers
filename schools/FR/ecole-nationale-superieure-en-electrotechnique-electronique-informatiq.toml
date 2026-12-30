@@ -1,0 +1,14 @@
+name = "Ecole Nationale Supérieure en Electrotechnique, Electronique, Informatique et Hydraulique de Toulouse"
+country = "FR"
+website = "https://www.enseeiht.fr/"
+
+[[offers]]
+name = "Photocopies of courses (photocopies gratuites)"
+category = "printing"
+summary = "Free photocopies of all courses and teaching documents for students with disabilities."
+who = "Students with disabilities"
+how = "Ask the disability unit (cellule handicap) to set up the accommodation."
+limits = "Given as a disability accommodation only."
+source = "https://www.enseeiht.fr/fr/vie-etudiante/amenagement-des-etudes-1/handicap.html"
+checked = 2026-12-31
+found_by = "script"

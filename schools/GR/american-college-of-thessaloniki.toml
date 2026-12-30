@@ -1,0 +1,25 @@
+name = "American College of Thessaloniki"
+country = "GR"
+website = "https://www.act.edu/"
+
+[[offers]]
+name = "ACT Campus Shuttle Bus"
+category = "transport"
+summary = "Free rides on the ACT campus shuttle bus for students who live in ACT housing."
+who = "Students living in ACT housing"
+how = "Included when you live in ACT housing"
+limits = "Only for students in ACT housing"
+source = "https://www.act.edu/student-services/housing"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "ACT campus tennis courts"
+category = "other"
+summary = "Campus tennis courts are free of charge, and tennis equipment can be borrowed with your ACT ID."
+who = "Students"
+how = "Book through the Student Activities office; equipment at Room C203"
+limits = "Courts must be booked in advance through the Student Activities office"
+source = "https://www.act.edu/student-services/sports"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,25 @@
+name = "Mykolas Romeris University"
+country = "LT"
+website = "http://www.mruni.eu/"
+
+[[offers]]
+name = "Printing and copying (120 pages a month)"
+category = "printing"
+summary = "Students get a monthly free quota for black-and-white and colour printing and copying on library self-service devices."
+who = "Students"
+how = "Use the library's self-service multifunction devices"
+limits = "120 pages per month for printing and copying"
+source = "https://www.mruni.eu/en/library/services/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Interlibrary loan from Lithuanian libraries"
+category = "library"
+summary = "Publications from other Lithuanian libraries can be ordered through the library's interlibrary loan service at no charge."
+who = "MRU community members with a valid ID and no library debts"
+how = "Order by email at interlibrary-loan@mruni.eu or at the ILL office (C-I-021)"
+limits = "Foreign libraries cost EUR 5 per document; orders take 14 to 30 days; not for titles held in Vilnius libraries"
+source = "https://www.mruni.eu/en/library/services/"
+checked = 2026-12-31
+found_by = "script"

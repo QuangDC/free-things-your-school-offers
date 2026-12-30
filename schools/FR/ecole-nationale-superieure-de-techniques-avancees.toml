@@ -1,0 +1,34 @@
+name = "Ecole Nationale Supérieure de Techniques Avancées"
+country = "FR"
+website = "http://www.ensta.fr/"
+
+[[offers]]
+name = "Interlibrary loan"
+category = "library"
+summary = "Request a document (book, thesis, article copy) from another library, brought in at no cost."
+who = "ENSTA members"
+how = "Submit the request form after logging into your library account"
+limits = "Only when the item is not in the catalogue"
+source = "https://www.ensta.fr/en/campus/paris-saclay-campus/media-library-paris-saclay-campus"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Scanning, printing and copying"
+category = "printing"
+summary = "The media library gives free access to a machine for scanning, printing and photocopying."
+who = "Library users with a reader account"
+how = "Use the machine at the Brest media library"
+source = "https://www.ensta.fr/en/campus/brest-campus/media-library-brest-campus"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Aid'ENSTA past exam papers"
+category = "learning"
+summary = "Student association that collects past exam papers and answer keys and shares them online."
+who = "ENSTA engineering students"
+how = "Through the association's digital platform"
+source = "https://www.ensta.fr/en/campus/student-life/student-associations"
+checked = 2026-12-31
+found_by = "script"

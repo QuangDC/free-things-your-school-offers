@@ -1,0 +1,14 @@
+name = "Université Toulouse - Jean Jaurès"
+country = "FR"
+website = "http://www.univ-tlse2.fr/"
+
+[[offers]]
+name = "Photocopies (photocopies gratuites)"
+category = "printing"
+summary = "Free photocopies of course documents, given as a technical support for students with disabilities."
+who = "Students with disabilities"
+how = "Ask the disability student support service (pôle étudiant situation handicap)."
+limits = "Provided only as part of the disability arrangements set up by the university."
+source = "https://www.univ-tlse2.fr/accueil/universite/organisation/pole-etudiant-situation-handicap"
+checked = 2026-12-31
+found_by = "script"

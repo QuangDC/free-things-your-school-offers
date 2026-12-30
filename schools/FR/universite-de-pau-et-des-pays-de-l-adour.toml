@@ -1,0 +1,25 @@
+name = "Université de Pau et des Pays de l'Adour"
+country = "FR"
+website = "http://www.univ-pau.fr/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Full Office suite (Word, Excel, PowerPoint, OneNote and more) to download and install on your own computer."
+who = "Students with an active UPPA account"
+how = "Log in at portal.office.com with your UPPA login, then download and install the suite"
+limits = "Up to 5 PCs or Macs, 5 tablets and 5 phones; the licence becomes limited when you leave UPPA"
+source = "https://formation.univ-pau.fr/fr/vie-etudiante/outils-numeriques-adresse-mail-etudiante/suite-office-365-gratuite.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Sophrology sessions (séances de sophrologie)"
+category = "health"
+summary = "Free sophrology workshops on the Anglet, Bayonne and Pau campuses to help with stress, anxiety, pain and sleep."
+who = "Students"
+how = "Book a session through the sophrology booking link on the student health page"
+limits = "Offered on the Anglet, Bayonne and Pau campuses"
+source = "https://formation.univ-pau.fr/fr/vie-etudiante/sante-social-et-handicap/espace-sante-etudiant.html"
+checked = 2026-12-31
+found_by = "script"

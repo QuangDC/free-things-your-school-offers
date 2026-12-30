@@ -1,0 +1,14 @@
+name = "American University in Bulgaria"
+country = "BG"
+website = "https://www.aubg.edu/"
+
+[[offers]]
+name = "Interlibrary loan (limited free requests)"
+category = "library"
+summary = "The library can get books and articles from other libraries; a limited number of these requests are free."
+who = "Faculty and senior students"
+how = "Ask the library; senior students need their thesis advisor's approval."
+limits = "Faculty up to 5 items and senior students up to 3 items per academic year; others pay."
+source = "https://www.aubg.edu/panitza-library/policies/"
+checked = 2026-12-31
+found_by = "script"

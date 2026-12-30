@@ -1,0 +1,14 @@
+name = "University of Medicine and Pharmacy of Cluj-Napoca"
+country = "RO"
+website = "http://www.umfcluj.ro/"
+
+[[offers]]
+name = "Psychological counselling and career guidance"
+category = "health"
+summary = "Free individual and group counselling and career guidance at the university's psychological counselling centre."
+who = "Students in any faculty, medical residents, PhD candidates"
+how = "Visit the Psychological Counseling and Career Guidance Centre, Dorm 7, Hasdeu campus."
+limits = "Services available in Romanian, English and French."
+source = "https://umfcluj.ro/en/university/didactic-prorectorate/psychological-counselling-career-guidance-centre/"
+checked = 2026-12-31
+found_by = "script"

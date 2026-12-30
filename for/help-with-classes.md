@@ -3,7 +3,7 @@
 
 **Good for:** Someone to explain a hard subject, free courses, exam practice.
 
-972 offers · 852 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+1003 offers · 879 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -849,6 +849,10 @@
 
 - **University of Liberal Arts Bangladesh**: [Drillbit](https://library.ulab.edu.bd/library_a-z/helpdesk) 🤖
 
+## Belgium · 1 school
+
+- **Université Libre de Bruxelles**: [French language courses (cours de français gratuits)](https://www.ulb.be/fr/international/etudiants-internationaux) 🤖
+
 ## Canada · 21 schools
 
 - **Algonquin College**: [Coaching Lab individual and group coaching](https://www.algonquincollege.com/slc/?p=1957) 🤖, [Academic skills workshops](https://www.algonquincollege.com/slc/?p=1957) 🤖
@@ -877,6 +881,19 @@
 
 - **University of Helsinki**: [Finnish language courses](https://www.helsinki.fi/en/admissions-and-education/international-students/student-life-helsinki/benefits-and-services-students)
 
+## France · 10 schools
+
+- **American University of Paris**: [LinkedIn Learning](https://www.aup.edu/it-services/get-started/student) 🤖
+- **Ecole Nationale de la Statistique et de l'Administration Economique**: [Public speaking training (Agora)](https://www.ensae.fr/en/vie-ecole/associations-etudiantes) 🤖
+- **Ecole Nationale Supérieure de Techniques Avancées**: [Aid'ENSTA past exam papers](https://www.ensta.fr/en/campus/student-life/student-associations) 🤖
+- **Université Catholique de l' Ouest**: [Entrepreneur certificate (Certificat étudiant entrepreneur)](http://www.uco.fr/formation/etudiant-entrepreneur/certificat-etudiant-entrepreneur) 🤖
+- **Université Claude Bernard Lyon 1**: [Peer tutoring (tutorat)](https://www.univ-lyon1.fr/campus/vie-etudiante) 🤖
+- **Université d'Angers**: [Anjou Inter Langues language courses](https://www.univ-angers.fr/fr/vous-etes/etudiant-e/enseignements-d-ouverture-optionnels-2.html) 🤖
+- **Université de Montpellier**: [Boost ton English (free English practice)](https://www.umontpellier.fr/campus/vie-etudiante) 🤖
+- **Université de Perpignan**: [Exam-training sessions (Tutorat)](https://formations.univ-perp.fr/diplome/licences/licences-acces-sante) 🤖
+- **Université de Strasbourg**: [French courses for international students (FLE Lansad)](https://fle-iief.unistra.fr/formations/fle-en-licence-et-master/) 🤖, [Self-access French learning (Pangloss language centre)](https://fle-iief.unistra.fr/formations/fle-en-licence-et-master/) 🤖
+- **Université Le Havre Normandie**: [French as a foreign language courses (FLE)](https://www.univ-lehavre.fr/fr/international/venir-au-havre/etudiants-internationaux/) 🤖, [French support tutoring (Tutorat de soutien en français)](https://www.univ-lehavre.fr/fr/international/venir-au-havre/etudiants-internationaux/) 🤖
+
 ## Germany · 6 schools
 
 - **Hochschule Biberach**: [HERDT Campus All-you-can-read](https://www.hochschule-biberach.de/hochschule/einrichtungen/rechenzentrum) 🤖
@@ -885,6 +902,11 @@
 - **Technische Hochschule Deggendorf**: [Online courses (Virtuelle Hochschule Bayern)](https://www.th-deg.de/de/studierende/digitales-und-it-services) 🤖
 - **Technische Hochschule Ulm**: [MathWorks free online courses (Kostenlose Online-Kurse)](https://www.thu.de/studium/im-studium/it-dienste) 🤖
 - **Universität Potsdam**: [MathWorks free workshops](https://www.uni-potsdam.de/de/zim/angebote-loesungen/software-campuslizenzen/matlab) 🤖
+
+## Hungary · 2 schools
+
+- **Budapest University of Technology and Economics**: [Language courses (Nyelvtanulás)](https://www.bme.hu/BME-s-lettem) 🤖
+- **University of Szeged**: [Coursera for SZTE](https://u-szeged.hu/coursera) 🤖
 
 ## India · 1 school
 
@@ -895,6 +917,14 @@
 - **Griffith College**: [LinkedIn Learning](https://www.griffith.ie/offices/it-services/information-technology-training) 🤖
 - **University of Limerick**: [LinkedIn Learning](https://www.ul.ie/brightspace/articles/sharing-linkedin-learning-content-on-your-brightspace-courses) 🤖, [Regional Writing Centre tutoring](https://ul.ie/regional-writing-centre/faqs) 🤖
 
+## Italy · 5 schools
+
+- **IULM University**: [SuperReading reading course (Corso SuperReading)](https://www.iulm.it/it/vivere-in-iulm/tutorato-e-counseling/studenti-disabilita) 🤖
+- **Politecnico di Bari**: [Language Training Labs](https://www.poliba.it/it/centro-linguistico-di-ateneo) 🤖, [Language Courses](https://www.poliba.it/it/centro-linguistico-di-ateneo) 🤖
+- **University of Campania Luigi Vanvitelli**: [Rosetta Stone language courses](https://unina2.it/index.php/en/international/services-for-foreign-students/language-courses-rosetta-stone-platform) 🤖
+- **University of Catania**: [Communication training (Comunicazione e ascolto)](https://www.unict.it/it/servizi/counseling-psicologico) 🤖, [Language courses (CLA)](https://www.unict.it/it/internazionale) 🤖
+- **University of Perugia**: [Educational counselling (counseling pedagogico-didattico)](https://www.unipg.it/servizi/counseling-psicologico-e-pedagogico-didattico) 🤖
+
 ## Malaysia · 1 school
 
 - **Quest International University**: [Enhanced Academic Support (EASY)](https://qiu.edu.my/students/) 🤖
@@ -902,6 +932,24 @@
 ## New Zealand · 1 school
 
 - **University of Canterbury**: [Academic Skills Centre advice](https://canterbury.ac.nz/support/asc) 🤖
+
+## Poland · 5 schools
+
+- **AGH University of Science and Technology**: [Sylabus e-textbooks](https://bw.imir.agh.edu.pl/) 🤖
+- **Chopin University of Music**: [Courses and training (bezpłatne kursy)](https://chopin.edu.pl/student/dzial-nauczania) 🤖
+- **Helena Chodkowska University of Technology and Economics**: [Online courses (Bank wiedzy)](https://www.uth.edu.pl/dla-studenta/akademicki-inkubator-przedsiebiorczosci-uth) 🤖
+- **Polish-Japanese Academy of Information Technology**: [Language courses (Darmowe kursy językowe)](https://pja.edu.pl/dla-kandydata/) 🤖
+- **VIZJA University**: [CELI Italian language exam](https://vizja.pl/specjalizacja/italianistyka/) 🤖
+
+## Romania · 2 schools
+
+- **Academia de Studii Economice din Bucuresti**: [Maths and Microeconomics courses (Cursuri gratuite)](https://ase.ro/comunicare/noutati/cursuri-suplimentare-gratuite-la-matematica-si-microeconomie/) 🤖
+- **University of Petrosani**: [Course materials (suporturi de curs gratuite)](https://ghidul-studentului.upet.ro/) 🤖
+
+## Spain · 2 schools
+
+- **GBSB Global Business School**: [Business resources and workshops](https://www.global-business-school.org/entrepreneurship-center/) 🤖
+- **Universidad Europea de Madrid**: [AI Hub workshops (AI Hub esclusivo)](https://universidadeuropea.com/it/master-bisogni-educativi-speciali-online/) 🤖
 
 ## Switzerland · 1 school
 

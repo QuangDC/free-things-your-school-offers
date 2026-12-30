@@ -1,0 +1,14 @@
+name = "Technical University of Cluj-Napoca"
+country = "RO"
+website = "http://www.utcluj.ro/"
+
+[[offers]]
+name = "Dental care (Cabinet stomatologic)"
+category = "health"
+summary = "Free dental services for UTCN students at the dental office in the Mărăști student complex."
+who = "UTCN students"
+how = "Book an appointment at the Mărăști student complex dental office"
+limits = "Advance booking is required for all consultations"
+source = "https://utcluj.ro/student/campus-si-facilitati"
+checked = 2026-12-31
+found_by = "script"

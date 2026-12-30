@@ -1,0 +1,14 @@
+name = "Université Libre de Bruxelles"
+country = "BE"
+website = "https://www.ulb.be/"
+
+[[offers]]
+name = "French language courses (cours de français gratuits)"
+category = "learning"
+summary = "Free French courses offered all year to help international students adapt to studying in French."
+who = "International students"
+how = "Take the level test organised by ULB Langues"
+limits = "Access only after a level test"
+source = "https://www.ulb.be/fr/international/etudiants-internationaux"
+checked = 2026-12-31
+found_by = "script"

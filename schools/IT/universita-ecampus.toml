@@ -1,0 +1,14 @@
+name = "Università eCampus"
+country = "IT"
+website = "http://www.uniecampus.it/"
+
+[[offers]]
+name = "Online counselling (counseling psicologico)"
+category = "health"
+summary = "Free online psychological counselling sessions for students whose studies have stalled due to psychological or psychosocial problems."
+who = "Students who have passed no exam and booked none in the last two sessions"
+how = "See the counselling service page on the university website."
+limits = "Maximum 6 online sessions. Counselling only, no psychotherapy or psychiatry."
+source = "https://www.uniecampus.it/studenti/counseling"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,24 @@
+name = "University of Bucharest"
+country = "RO"
+website = "http://www.unibuc.ro/"
+
+[[offers]]
+name = "Medical service (Asistență Medicală Gratuită)"
+category = "health"
+summary = "Free general medicine and dental services for University of Bucharest students at the medical office in the Kogălniceanu dormitory."
+who = "University of Bucharest students"
+how = "Walk in for general medicine; book dental visits by phone."
+limits = "General medicine without appointment (check availability); dental by appointment only."
+source = "https://unibuc.ro/student-ub/campus/asistenta-medicala-gratuita/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Development trainings (Traininguri de dezvoltare)"
+category = "career"
+summary = "Free personal and professional development trainings offered to students who join a student association."
+who = "UB students in student associations"
+how = "Join one of the 18 student associations."
+source = "https://unibuc.ro/student-ub/asociatii-studentesti/"
+checked = 2026-12-31
+found_by = "script"

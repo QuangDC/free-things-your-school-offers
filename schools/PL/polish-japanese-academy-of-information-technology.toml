@@ -1,0 +1,13 @@
+name = "Polish-Japanese Academy of Information Technology"
+country = "PL"
+website = "https://www.pja.edu.pl/"
+
+[[offers]]
+name = "Language courses (Darmowe kursy językowe)"
+category = "learning"
+summary = "Free Polish or English language courses run by the university for foreign students."
+who = "Foreign students admitted to first year"
+how = "Register through the sign-up link on the applicant page."
+source = "https://pja.edu.pl/dla-kandydata/"
+checked = 2026-12-31
+found_by = "script"

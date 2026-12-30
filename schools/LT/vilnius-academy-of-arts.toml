@@ -1,0 +1,14 @@
+name = "Vilnius Academy of Arts"
+country = "LT"
+website = "https://www.vda.lt/"
+
+[[offers]]
+name = "Print Center self-service scanning and cutting"
+category = "printing"
+summary = "Students can scan documents up to A3 and cut paper, card or film themselves at no cost."
+who = "Students and employees"
+how = "Use the self-service equipment at the Print center"
+limits = "Scanning up to A3 and cutting only; 3D printing and film application are charged"
+source = "https://www.vda.lt/en/art-and-design-lab/print-center"
+checked = 2026-12-31
+found_by = "script"

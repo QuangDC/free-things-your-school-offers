@@ -1,0 +1,14 @@
+name = "Instituto Politécnico da Guarda"
+country = "PT"
+website = "https://www.politecnicoguarda.pt/"
+
+[[offers]]
+name = "Psychology consultations"
+category = "health"
+summary = "Free individual psychological consultations for students, for example for exam anxiety, motivation and self-esteem."
+who = "Students"
+how = "Book an appointment in advance."
+limits = "Weekly individual sessions; prior appointment required."
+source = "https://politecnicoguarda.pt/en/students-hub/"
+checked = 2026-12-31
+found_by = "script"

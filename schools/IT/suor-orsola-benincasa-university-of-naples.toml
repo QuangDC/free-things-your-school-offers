@@ -1,0 +1,14 @@
+name = "Suor Orsola Benincasa University of Naples"
+country = "IT"
+website = "http://www.unisob.na.it/"
+
+[[offers]]
+name = "Counselling service (Servizio di Counseling)"
+category = "health"
+summary = "Free confidential talks with a psychotherapist for students, usually a cycle of four 50-minute sessions."
+who = "Students"
+how = "Ask the university counselling service (Counseling di Ateneo)"
+limits = "Usually four sessions of 50 minutes; the first meeting is in person"
+source = "https://www.unisob.na.it/universita/sot/b003_z.htm"
+checked = 2026-12-31
+found_by = "script"

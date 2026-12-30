@@ -1,0 +1,18 @@
+<!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
+# University of Catania
+
+**3 offers** · [School website](http://www.unict.it/) · [All schools in Italy](../IT.md) · [Edit this school](../../schools/IT/university-of-catania.toml)
+
+✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
+
+## Writing, languages, journalism and humanities · 1
+
+- **[Language courses (CLA)](https://www.unict.it/it/internazionale)**: Free language courses, or a test, to earn language credits for students of participating departments. Only for students of departments that take part in the service. *For: Students of participating departments.* Also for: Help with classes. Checked 2026-12-31 ✅ 🤖
+
+## Help with classes · 1
+
+- **[Communication training (Comunicazione e ascolto)](https://www.unict.it/it/servizi/counseling-psicologico)**: Free training to improve your communication and listening skills. Register through the university counselling service. *For: Enrolled students.* Checked 2026-12-31 ✅ 🤖
+
+## Health, counselling and gym · 1
+
+- **[Psychological counselling (counseling psicologico)](https://www.unict.it/it/servizi/counseling-psicologico)**: Free individual and group psychological counselling for students, in person or online. Email counselingps1@unict.it or book an interview. *For: Enrolled students.* Checked 2026-12-31 ✅ 🤖

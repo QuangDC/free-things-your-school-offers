@@ -1,0 +1,13 @@
+name = "Ecole des Ingénieurs de la Ville de Paris"
+country = "FR"
+website = "http://www.eivp-paris.fr/"
+
+[[offers]]
+name = "Theatre and museum outings (sorties gratuites)"
+category = "culture"
+summary = "Free theatre trips and museum or monument visits organised by the student arts club (BDA)."
+who = "Students of EIVP"
+how = "Through the student arts club (BDA)"
+source = "http://www.eivp-paris.fr/campus-eivp/vie-etudiante-et-associative"
+checked = 2026-12-31
+found_by = "script"
