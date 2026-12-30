@@ -41,3 +41,23 @@ how = "Apply with the Online Referral Form and supporting documents."
 limits = "Hardship evidence needed; first-semester students are normally not eligible."
 source = "https://www.uwa.edu.au/students/support/financial-assistance"
 checked = 2026-12-30
+
+[[offers]]
+name = "Academic Skills Centre advice"
+category = "learning"
+summary = "Free advice, workshops and resources from Academic Skills Advisers on study techniques, time management and writing."
+who = "UWA students"
+how = "Drop in at Reid Library, Level 1, or book a one-to-one appointment."
+limits = "Drop-in sessions run Tue to Thu, 10am-12pm. One-to-one appointments need booking."
+source = "https://www.uwa.edu.au/students/Support-Services/Academic-support"
+checked = 2026-12-30
+
+[[offers]]
+name = "SOS Emergency Grant"
+category = "other"
+summary = "A grant for unexpected education-related expenses when a student faces sudden financial hardship. It is not a loan."
+who = "Currently enrolled onshore students with exceptional, unforeseen financial hardship and documents"
+how = "Apply through UWA's SOS Emergency Grant process after seeking other assistance."
+limits = "Cannot be used to pay tuition fees."
+source = "https://www.uwa.edu.au/students/support/financial-assistance"
+checked = 2026-12-30

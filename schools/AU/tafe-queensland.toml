@@ -21,3 +21,22 @@ how = "Contact the counselling team listed on the support services page."
 limits = "Offered at select campuses."
 source = "https://tafeqld.edu.au/current-students/support-services"
 checked = 2026-12-30
+
+[[offers]]
+name = "Acrobat Studio for Education"
+category = "software"
+summary = "Adobe Acrobat Studio package for education, including Adobe Express, for use on personal devices."
+who = "Eligible TAFE Queensland students"
+limits = "Access lasts for the length of your course or up to twelve months, whichever is shorter. Access ends when the course is completed."
+source = "https://tafeqld.edu.au/current-students/it/adobe-creative-cloud"
+checked = 2026-12-30
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft 365 web apps and TAFE Queensland email, with Office desktop apps you can install on your own computer."
+who = "All enrolled TAFE Queensland students; desktop apps not for micro-credential or short courses"
+how = "Use your TAFE Queensland-provided email address to sign in to Microsoft 365."
+limits = "Desktop apps excluded for trainees and micro-credential or non-accredited short courses. Mailbox up to 50GB; OneDrive up to 100GB."
+source = "https://tafeqld.edu.au/current-students/it/office-365"
+checked = 2026-12-30

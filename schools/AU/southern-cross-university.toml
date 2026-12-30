@@ -19,3 +19,41 @@ who = "Students and staff."
 source = "https://www.scu.edu.au/library/borrowing/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Microsoft Office apps for enrolled SCU students, installed on their own computers and phones."
+who = "All enrolled SCU students"
+how = "Use the Microsoft Office download guide from SCU Technology Services and sign in with your SCU account."
+limits = "Can be installed on up to five personal devices."
+source = "https://www.scu.edu.au/current-students/services-and-support/financial-support/financial-hardship/"
+checked = 2026-12-30
+
+[[offers]]
+name = "Free Grammarly Premium account"
+category = "learning"
+summary = "A free Premium Grammarly account to help with writing and checking English in assignments."
+who = "SCU students"
+how = "Follow the access instructions on the SCU financial hardship page to set up the account."
+source = "https://www.scu.edu.au/current-students/services-and-support/financial-support/financial-hardship/"
+checked = 2026-12-30
+
+[[offers]]
+name = "Financial wellbeing advice service"
+category = "other"
+summary = "A free, private service where students can get help with money matters through email, online one-to-one sessions or webinars."
+who = "Students (the page does not give more detail)"
+how = "Contact the service by email, or book a virtual one-to-one appointment or join a monthly webinar."
+source = "https://www.scu.edu.au/current-students/services-and-support/financial-support/"
+checked = 2026-12-30
+
+[[offers]]
+name = "Food through student associations"
+category = "food"
+summary = "Students near SCU campuses can get regular free and discounted food through their student association."
+who = "Members of CoastRs (Gold Coast), LEXSA (Lismore/Online) or CHSA (Coffs Harbour)"
+how = "Join your local student association and ask about its food service."
+limits = "Only for association members. Some food is discounted rather than free."
+source = "https://www.scu.edu.au/current-students/services-and-support/financial-support/financial-hardship/"
+checked = 2026-12-30

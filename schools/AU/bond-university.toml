@@ -19,3 +19,13 @@ who = "Students."
 source = "https://bond.edu.au/current-students/services-support"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Enrolled Bond students can install the Microsoft 365 apps on their own computers through the Microsoft 365 account portal."
+who = "Enrolled Bond University students"
+how = "Sign in to the Microsoft 365 portal with your Bond Student IT Account, approve with Microsoft Authenticator, then choose the install option."
+limits = "Up to 5 personal devices."
+source = "https://bond.edu.au/current-students/services-support/computing-support"
+checked = 2026-12-30

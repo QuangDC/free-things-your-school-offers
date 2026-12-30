@@ -3,7 +3,7 @@
 
 **Good for:** Clothes for the interview, photos, skills for your CV.
 
-199 offers · 188 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+205 offers · 194 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -173,26 +173,32 @@
 - **William Paterson University**: [Career closet](https://www.wpunj.edu/career-center/career-closet) 🤖
 - **Winston-Salem State University**: [LinkedIn Learning](https://www.wssu.edu/about/offices-and-departments/the-office-of-information-technology/departments/application-administration-services/tlc/linkedin-learning.html) 🤖
 
-## Australia · 5 schools
+## Australia · 7 schools
 
 - **Flinders University**: [Career and employability award program](https://students.flinders.edu.au/support)
+- **Swinburne University of Technology**: [LinkedIn Learning courses](https://www.swinburneonline.edu.au/linkedin-learning/)
 - **TAFE NSW**: [LinkedIn Learning](https://www.tafensw.edu.au/study/get-started/downloading-software)
 - **University of Queensland**: [LinkedIn Learning](https://web.library.uq.edu.au/study-and-learning-support/resources-and-support-teaching/use-our-online-learning-modules)
 - **University of Western Australia**: [Adobe Express Premium, Microsoft Office and LinkedIn Learning](https://www.uwa.edu.au/students/your-studies), [Work certificate reimbursement](https://www.uwa.edu.au/students/support/financial-assistance)
 - **Victoria University**: [LinkedIn Learning](https://www.vu.edu.au/library/find-resources) 🤖
+- **Western Sydney University**: [LinkedIn Learning courses](https://www.westernsydney.edu.au/orientation/new-student-hub/student-services/it-survival-guide)
 
-## United Kingdom · 16 schools
+## United Kingdom · 20 schools
 
 - **Birkbeck, University of London**: [LinkedIn Learning](https://www.bbk.ac.uk/professional-services/information-services/training) 🤖
 - **Coventry University**: [LinkedIn Learning](https://www.coventry.ac.uk/study-at-coventry/student-support/academic-support/linkedin-courses/)
 - **De Montfort University**: [LinkedIn Learning](https://library.dmu.ac.uk//linkedin) 🤖
 - **Edge Hill University**: [LinkedIn Learning](https://www.edgehill.ac.uk/departments/support/ls/digitalskills/linkedinlearning/) 🤖
+- **Keele University**: [LinkedIn Learning](https://www.keele.ac.uk/it/training/)
 - **Liverpool John Moores University**: [LinkedIn Learning](https://www.ljmu.ac.uk/library/resources/linkedin-learning) 🤖
 - **Manchester Metropolitan University**: [LinkedIn Learning](https://www.mmu.ac.uk/library/referencing-and-study-support/types-resources/linkedin-learning) 🤖
 - **Sheffield Hallam University**: [LinkedIn Learning](https://www.shu.ac.uk/welcome/prepare/linkedin-learning-for-students), [Graduates First practice tests and job simulations](https://www.shu.ac.uk/careers/resources)
 - **University of Bath**: [LinkedIn Learning](https://library.bath.ac.uk/linkedin-learning) 🤖
+- **University of Cumbria**: [LinkedIn Learning courses](https://www.cumbria.ac.uk/support-package/)
 - **University of Edinburgh**: [LinkedIn Learning](https://information-services.ed.ac.uk/help-consultancy/is-skills/linkedin-learning/about-linkedin-learning)
+- **University of Liverpool**: [LinkedIn Learning](https://libguides.liverpool.ac.uk/knowhow/linkedinlearning)
 - **University of Northampton**: [LinkedIn Learning](https://www.northampton.ac.uk/student-life/university-living-laptops-trips-and-internships/), [Guaranteed graduate internship](https://www.northampton.ac.uk/student-life/university-living-laptops-trips-and-internships/)
+- **University of Nottingham**: [First Microsoft certification exam attempt](https://www.nottingham.ac.uk/library/studying/digital/)
 - **University of Salford**: [LinkedIn Learning](https://www.salford.ac.uk/skills/support/linkedin-learning) 🤖
 - **University of Sheffield**: [LinkedIn Learning](https://su.sheffield.ac.uk/advice-and-support/work-and-employability/developing-your-employability)
 - **University of Stirling**: [LinkedIn Learning](https://www.stir.ac.uk/about/professional-services/information-services-and-library/current-students-and-staff/it-support-and-resources/linkedin-learning/) 🤖

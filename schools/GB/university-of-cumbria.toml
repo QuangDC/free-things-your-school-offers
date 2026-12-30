@@ -10,3 +10,13 @@ who = "Students."
 source = "https://my.cumbria.ac.uk/Student-Life/it-media/Computers-and-Software/Free-Software/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "LinkedIn Learning courses"
+category = "learning"
+summary = "Online courses on business, creative and technical skills, free with your university login."
+who = "Students who finish the university registration process"
+how = "Log in with your university username and password on the LinkedIn Learning page."
+limits = "Access is removed when you leave the university."
+source = "https://www.cumbria.ac.uk/support-package/"
+checked = 2026-12-30

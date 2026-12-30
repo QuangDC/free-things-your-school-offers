@@ -3,7 +3,7 @@
 
 **Good for:** Explaining, summarising, coding help. Check your course rules first.
 
-61 offers · 58 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+66 offers · 63 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -56,14 +56,19 @@
 - **Yale University**: [Clarity AI platform and other AI tools](https://ai.yale.edu/yales-ai-tools-and-resources/students)
 - **Yavapai College**: [Grammarly](https://www.yc.edu/v6/information-technology-services/) 🤖
 
-## Australia · 3 schools
+## Australia · 7 schools
 
 - **Avondale University**: [Grammarly](https://www.avondale.edu.au/library/resources/) 🤖
+- **Charles Darwin University**: [Microsoft Copilot](https://www.cdu.edu.au/artificial-intelligence-cdu/ai-students)
 - **Curtin University**: [Grammarly Premium](https://www.curtin.edu.au/news/oasis-news/five-free-softwares-you-can-access-as-a-curtin-student/)
 - **Murdoch University**: [Grammarly](https://www.murdoch.edu.au/mymurdoch/support-advice/tools-apps) 🤖
+- **Royal Melbourne Institute of Technology**: [Val GenAI chatbot](https://www.rmit.edu.au/students/support-services/it-support-systems/software-apps)
+- **Southern Cross University**: [Free Grammarly Premium account](https://www.scu.edu.au/current-students/services-and-support/financial-support/financial-hardship/)
+- **University of Sydney**: [Microsoft Copilot (university version)](http://www.sydney.edu.au/students/it-support/student-it/apps.html)
 
-## United Kingdom · 3 schools
+## United Kingdom · 4 schools
 
+- **Northumbria University**: [Claude for Education access](https://www.northumbria.ac.uk/about-us/news-events/news/results-day-2026/)
 - **University of Kent**: [ChatGPT Edu](https://student.kent.ac.uk/studies/using-generative-ai-in-your-studies/chatgpt-edu-onboarding)
 - **University of Wolverhampton**: [Microsoft Copilot](https://www.wlv.ac.uk/its/get-your-digital-on/microsoft-365/copilot-chat/) 🤖
 - **University of York**: [Google Gemini](https://www.york.ac.uk/about/ai/education/) 🤖

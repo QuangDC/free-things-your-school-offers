@@ -3,7 +3,7 @@
 
 **Good for:** Reading the news, checking your writing, citing sources, learning a language.
 
-172 offers · 143 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+183 offers · 150 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -125,23 +125,30 @@
 - **Yeshiva University**: [Wall Street Journal](https://library.yu.edu/wsj) 🤖
 - **York County Community College**: [New York Times](https://virtual.yccc.edu/library) 🤖
 
-## Australia · 8 schools
+## Australia · 12 schools
 
 - **Australian National University**: [Newspapers through ANU Library](https://libguides.anu.edu.au/newspapers)
 - **Avondale University**: [Grammarly](https://www.avondale.edu.au/library/resources/) 🤖
-- **Curtin University**: [Grammarly Premium](https://www.curtin.edu.au/news/oasis-news/five-free-softwares-you-can-access-as-a-curtin-student/)
+- **Curtin University**: [Grammarly Premium](https://www.curtin.edu.au/news/oasis-news/five-free-softwares-you-can-access-as-a-curtin-student/), [NVivo home use download](https://www.curtin.edu.au/students/essentials/it/software/)
 - **Monash University**: [EndNote](https://www.monash.edu/esolutions/software/catalogue), [NVivo](https://www.monash.edu/esolutions/software/catalogue), [RevMan Web](https://www.monash.edu/esolutions/software/catalogue)
-- **Murdoch University**: [Grammarly](https://www.murdoch.edu.au/mymurdoch/support-advice/tools-apps) 🤖
+- **Murdoch University**: [Grammarly](https://www.murdoch.edu.au/mymurdoch/support-advice/tools-apps) 🤖, [EndNote referencing software](https://www.murdoch.edu.au/mymurdoch/support-advice/learning-study/studying-remotely/tools-apps)
+- **Southern Cross University**: [Free Grammarly Premium account](https://www.scu.edu.au/current-students/services-and-support/financial-support/financial-hardship/)
+- **Swinburne University of Technology**: [Digital newspaper subscriptions](https://www.swinburne.edu.au/news/2026/03/digital-news-subscriptions-available-for-the-swinburne-community)
+- **TAFE NSW**: [Read&Write literacy and study support software](https://www.tafensw.edu.au/course-areas/art-and-design/courses/tafe-statement-in-introduction-to-creative-writing--800-000257)
 - **University of Southern Queensland**: [Research software: NVivo and EndNote](https://www.unisq.edu.au/current-students/services-and-support/ict-support/access-free-software)
 - **University of Sydney**: [Downloadable study apps (MATLAB, Mathematica, EndNote and more)](https://www.sydney.edu.au/students/student-it/apps.html)
+- **UNSW Sydney**: [EndNote reference manager](https://www.unsw.edu.au/myit/services/software-applications/software-study), [Sydney Morning Herald digital access](https://www.inside.unsw.edu.au/campus-culture/free-access-the-sydney-morning-herald-students-and-staff), [News Corp Australia digital papers](https://www.unsw.edu.au/newsroom/news/2026/09/unsw-students-and-staff-have-unlimited-access-to-the-australian)
 - **Victoria University**: [Read&Write and OrbitNote](https://www.vu.edu.au/about-vu/facilities-services-retail/services-retail/it-services/download-apps-software), [Learning Hub and English Conversation Club](https://www.vu.edu.au/student-experience/advice-support/learning-hub)
 
-## United Kingdom · 10 schools
+## United Kingdom · 13 schools
 
 - **Goldsmiths, University of London**: [NVivo](https://www.gold.ac.uk/it/apps/) 🤖
 - **Leeds Beckett University**: [PressReader newspapers and magazines](https://libguides.leedsbeckett.ac.uk/subject_support/public_relations_and_journalism/news_media), [Box of Broadcasts](https://libguides.leedsbeckett.ac.uk/subject_support/public_relations_and_journalism/news_media)
 - **London Metropolitan University**: [NVivo](https://student.londonmet.ac.uk/it-resources/software-for-students/) 🤖
 - **Manchester Metropolitan University**: [Self-service laptop loans (Windows and Mac)](https://www.mmu.ac.uk/about-us/professional-services/itd/devices/laptop-loans)
+- **Newcastle University**: [Site-licensed software marked free (MATLAB, SPSS, NVivo)](https://services.ncl.ac.uk/itservice/core-services/softwaredeals/student/)
+- **University of Bath**: [PressReader newspapers and magazines](https://www.bath.ac.uk/campaigns/considering-the-cost-of-studying-at-university/)
+- **University of Bristol**: [NVivo qualitative analysis](http://www.bristol.ac.uk/doctoral-college/ppd/working-with-data/)
 - **University of Cambridge**: [One-to-one writing advice from a professional author](https://stories.libraries.cam.ac.uk/new-guide-to-university-of-cambridge-libraries-and-archives-michaelmas-term-2026/)
 - **University of Chester**: [The Telegraph digital subscription](https://www.chester.ac.uk/about/news/articles/free-services-for-all-students/), [Kanopy films, Box of Broadcasts and Libby books](https://www.chester.ac.uk/about/news/articles/free-services-for-all-students/)
 - **University of Essex**: [Languages for All](https://www.essex.ac.uk/life/for-all/languages-for-all)

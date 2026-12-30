@@ -1,13 +1,13 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Australian National University
 
-**4 offers** · [School website](https://www.anu.edu.au) · [All schools in Australia](../AU.md) · [Edit this school](../../schools/AU/australian-national-university.toml)
+**5 offers** · [School website](https://www.anu.edu.au) · [All schools in Australia](../AU.md) · [Edit this school](../../schools/AU/australian-national-university.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 1
+## Software and subscriptions · 2
 
-[Newspapers through ANU Library](https://libguides.anu.edu.au/newspapers)
+[Microsoft 365](https://services.anu.edu.au/information-technology/software-systems/microsoft-office-365), [Newspapers through ANU Library](https://libguides.anu.edu.au/newspapers)
 
 Details for each one are under its field below.
 
@@ -18,6 +18,10 @@ Details for each one are under its field below.
 ## Writing, languages, journalism and humanities · 1
 
 - **[Newspapers through ANU Library](https://libguides.anu.edu.au/newspapers)**: Read current and historical newspapers in library databases such as PressReader, Factiva and ProQuest. Titles and date ranges vary by database, and some titles are only on microform. Open the library's Newspapers guide and choose a database. *For: ANU Library users such as current students.* Checked 2026-12-30 ❔
+
+## Papers, notes and storage · 1
+
+- **[Microsoft 365](https://services.anu.edu.au/information-technology/software-systems/microsoft-office-365)**: ANU gives students free access to Microsoft Office 365 apps such as Word, Excel and PowerPoint. Access ends when you leave the university. Each licence covers up to five computers, five tablets and five phones. Sign in with your ANU account to use Microsoft Office 365. *For: ANU students, staff, researchers and academics with an ANU account.* Checked 2026-12-30 ✅
 
 ## Food · 1
 

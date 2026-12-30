@@ -3,7 +3,7 @@
 
 **Good for:** Editing photos and video, drawing screens, filming, building a portfolio.
 
-269 offers · 245 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+276 offers · 252 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -230,7 +230,7 @@
 - **Yavapai College**: [Camera and equipment loans](https://www.yc.edu/v6/library/equipment.html) 🤖
 - **YTI Career Institute**: [Camera and equipment loans](https://yti.edu/student-life/transportation/) 🤖
 
-## Australia · 10 schools
+## Australia · 12 schools
 
 - **Bond University**: [Adobe Express](https://bond.edu.au/adobe) 🤖
 - **Curtin University**: [Adobe Creative Cloud](https://www.curtin.edu.au/students/essentials/it/software/) 🤖
@@ -238,21 +238,28 @@
 - **Southern Cross University**: [Camera and equipment loans](https://www.scu.edu.au/library/borrowing/) 🤖
 - **Swinburne University of Technology**: [Adobe Creative Cloud](https://www.swinburne.edu.au/life-at-swinburne/student-support-services/study-learning-support/student-systems-hardware-software/adobe-creative-cloud/)
 - **TAFE NSW**: [Adobe Creative Cloud](https://www.tafensw.edu.au/study/get-started/downloading-software)
+- **TAFE Queensland**: [Acrobat Studio for Education](https://tafeqld.edu.au/current-students/it/adobe-creative-cloud)
 - **University of Canberra**: [Adobe Express and Creative Cloud](https://www.canberra.edu.au/library)
+- **University of Queensland**: [Adobe software on UQ computers](https://my.uq.edu.au/information-and-services/information-technology/software-and-web-apps/uq-software-catalogue/adobe-software)
 - **University of Sydney**: [Canva Campus premium](https://www.sydney.edu.au/students/student-it/apps.html)
 - **University of Western Australia**: [Adobe Express Premium, Microsoft Office and LinkedIn Learning](https://www.uwa.edu.au/students/your-studies)
 - **Western Sydney University**: [Adobe apps and Microsoft Office](https://www.westernsydney.edu.au/orientation/new-student-hub/systems)
 
-## United Kingdom · 16 schools
+## United Kingdom · 21 schools
 
 - **Anglia Ruskin University**: [Adobe Express](https://www.aru.ac.uk/student-life/support-and-facilities/careers-and-employability/developing-your-employability/adobe-creative-campus) 🤖
 - **De Montfort University**: [Core art and design workshop materials](https://www.dmu.ac.uk/arts-design-humanities/free-creative-essentials.aspx), [AV equipment loans and bookable studios](https://www.dmu.ac.uk/arts-design-humanities/free-creative-essentials.aspx)
 - **Falmouth University**: [Camera and equipment loans](https://www.falmouth.ac.uk/library/archives) 🤖
 - **Goldsmiths, University of London**: [Camera and equipment loans](https://www.gold.ac.uk/it/equipment-loans/) 🤖, [Adobe Creative Cloud](https://www.gold.ac.uk/it/apps/) 🤖
+- **Lancaster University**: [AppsAnywhere software library](https://www.lancaster.ac.uk/embed-digital/digital-essentials/accessing-software-and-it-equipment/)
 - **Leeds Beckett University**: [Box of Broadcasts](https://libguides.leedsbeckett.ac.uk/subject_support/public_relations_and_journalism/news_media)
 - **Leeds Trinity University**: [Adobe Creative Cloud](https://www.leedstrinity.ac.uk/student-support-and-wellbeing/helping-you-with-the-cost/) 🤖
 - **Loughborough University**: [Adobe Express](https://www.lboro.ac.uk/services/it/topics/adobe-express-software/) 🤖
+- **Northumbria University**: [Adobe Express Premium app](https://www.northumbria.ac.uk/about-us/university-services/it-services/student-digital-induction/adobe/)
+- **Roehampton University of Surrey**: [Adobe Creative Cloud](https://www.roehampton.ac.uk/study/undergraduate-courses/film-production/)
+- **Royal College of Art**: [Adobe Creative Cloud](https://www.rca.ac.uk/study/the-rca-experience/living-costs/)
 - **Teesside University**: [Adobe Creative Campus access](https://www.tees.ac.uk/sections/teessidelife/adobe_creative_campus.cfm)
+- **University of Bristol**: [Equipment loans](https://digitalscholarship.blogs.bristol.ac.uk/equipment/)
 - **University of Cambridge**: [Free tickets to the Kettle's Yard house](https://www.kettlesyard.cam.ac.uk/plan-your-visit/)
 - **University of Chester**: [Kanopy films, Box of Broadcasts and Libby books](https://www.chester.ac.uk/about/news/articles/free-services-for-all-students/)
 - **University of Hertfordshire**: [Adobe Creative Cloud and Adobe Express](https://ask.herts.ac.uk/lrc-services-and-support-to-help-reduce-costs)

@@ -59,3 +59,13 @@ who = "Students."
 source = "https://www.sydney.edu.au/study/student-life/student-support.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft Copilot (university version)"
+category = "ai"
+summary = "Microsoft Copilot AI tool endorsed by the University of Sydney for students, used under its responsible AI guidelines."
+who = "All University of Sydney students"
+how = "Sign in with your University account."
+limits = "Use must follow the University's responsible AI guidelines."
+source = "http://www.sydney.edu.au/students/it-support/student-it/apps.html"
+checked = 2026-12-30

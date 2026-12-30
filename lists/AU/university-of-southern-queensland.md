@@ -1,13 +1,13 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # University of Southern Queensland
 
-**5 offers** · [School website](https://www.unisq.edu.au) · [All schools in Australia](../AU.md) · [Edit this school](../../schools/AU/university-of-southern-queensland.toml)
+**8 offers** · [School website](https://www.unisq.edu.au) · [All schools in Australia](../AU.md) · [Edit this school](../../schools/AU/university-of-southern-queensland.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 4
+## Software and subscriptions · 6
 
-[Microsoft 365](https://www.unisq.edu.au/current-students/services-and-support/ict-support/access-free-software), [Research software: NVivo and EndNote](https://www.unisq.edu.au/current-students/services-and-support/ict-support/access-free-software), [Sophos Home security software](https://www.unisq.edu.au/current-students/services-and-support/ict-support/access-free-software), [Studiosity](https://www.unisq.edu.au/library/study-support)
+[MathType equation editor](https://www.unisq.edu.au/current-students/services-and-support/ict-support/access-free-software), [Microsoft 365](https://www.unisq.edu.au/current-students/services-and-support/ict-support/access-free-software), [Research software: NVivo and EndNote](https://www.unisq.edu.au/current-students/services-and-support/ict-support/access-free-software), [Sophos Home security software](https://www.unisq.edu.au/current-students/services-and-support/ict-support/access-free-software), [Studiosity](https://www.unisq.edu.au/library/study-support), [UniSQ Zoom account](https://www.unisq.edu.au/current-students/services-and-support/ict-support/access-free-software)
 
 Details for each one are under its field below.
 
@@ -27,3 +27,12 @@ Details for each one are under its field below.
 ## Help with classes · 1
 
 - **[Studiosity](https://www.unisq.edu.au/library/study-support)**: Online study help and feedback on your writing. *For: Students.* Checked 2026-12-30 ✅ 🤖
+
+## Health, counselling and gym · 1
+
+- **[Counselling sessions](https://www.unisq.edu.au/current-students/services-and-support/accessibility-wellbeing-and-equity/mental-health-and-wellbeing)**: Confidential counselling with a UniSQ counsellor, in person, online or by phone. Up to 10 sessions per year. *For: UniSQ students.* Checked 2026-12-30 ✅
+
+## Everything else · 2
+
+- **[MathType equation editor](https://www.unisq.edu.au/current-students/services-and-support/ict-support/access-free-software)**: Equation editor software that UniSQ students can install on their own personal computer. Non-commercial use only. Uninstall after you leave UniSQ. No ongoing UniSQ support. Download from the free software and subscriptions page on the UniSQ site. *For: Currently enrolled UniSQ students.* Checked 2026-12-30 ✅
+- **[UniSQ Zoom account](https://www.unisq.edu.au/current-students/services-and-support/ict-support/access-free-software)**: UniSQ's video conferencing tool. Students get a free UniSQ Zoom account for online sessions and calls. Use the Zoom link on the UniSQ free software and subscriptions page. *For: UniSQ students.* Checked 2026-12-30 ✅

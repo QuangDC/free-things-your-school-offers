@@ -3,7 +3,7 @@
 
 **Good for:** Wi-Fi, laundry, child care and other things that fit nowhere else.
 
-6 offers · 6 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+17 offers · 15 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## United States · 4 schools
 
@@ -11,6 +11,21 @@
 - **Georgia Institute of Technology**: [Green Goodbyes second-hand store](https://grad.gatech.edu/discounts-and-perks-grad-students)
 - **University of Nevada, Las Vegas**: [Basic Needs Program, including graduation regalia](https://www.unlv.edu/students)
 - **Yale University**: [Free laundry machines](https://college.yale.edu/welcome-yale-college/new-student-faqs)
+
+## Australia · 5 schools
+
+- **Federation University Australia**: [Student Advocacy help](https://www.federation.edu.au/students/wellbeing/student-advocacy/)
+- **Southern Cross University**: [Financial wellbeing advice service](https://www.scu.edu.au/current-students/services-and-support/financial-support/)
+- **University of Southern Queensland**: [MathType equation editor](https://www.unisq.edu.au/current-students/services-and-support/ict-support/access-free-software), [UniSQ Zoom account](https://www.unisq.edu.au/current-students/services-and-support/ict-support/access-free-software)
+- **University of Technology Sydney**: [Financial Support Grant](https://www.uts.edu.au/current-students/support/financial-help/financial-assistance-programs)
+- **University of Western Australia**: [SOS Emergency Grant](https://www.uwa.edu.au/students/support/financial-assistance)
+
+## United Kingdom · 4 schools
+
+- **Futureworks**: [Avid Media Composer home licence](https://futureworks.ac.uk/course/film-editing-degree-manchester/)
+- **Royal College of Art**: [Emergency Hardship Fund](https://www.rca.ac.uk/study/the-rca-experience/living-costs/), [Materials Fund](https://www.rca.ac.uk/study/the-rca-experience/living-costs/)
+- **University of Bath**: [Secure Downloads software area](https://www.bath.ac.uk/services/secure-downloads/)
+- **University of Kent**: [1TB cloud storage](https://student.kent.ac.uk/studies/tech-and-software-for-online-study)
 
 ## Vietnam · 2 schools
 

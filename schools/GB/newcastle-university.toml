@@ -10,3 +10,22 @@ who = "Students."
 source = "https://www.ncl.ac.uk/wellbeing/mental-health/feeling-lonely/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Newcastle students can install Microsoft Office 365 Pro Plus on their own devices at no cost."
+who = "Newcastle University students, through Microsoft's Student Benefit programme"
+how = "Get it from the university IT Service student software page."
+source = "https://services.ncl.ac.uk/itservice/core-services/softwaredeals/student/"
+checked = 2026-12-30
+
+[[offers]]
+name = "Site-licensed software marked free (MATLAB, SPSS, NVivo)"
+category = "software"
+summary = "Newcastle offers free copies of several research and statistics programmes, such as MATLAB, SPSS Statistics and NVivo."
+who = "Newcastle University students"
+how = "Check the university IT Service student software page for the copy you need."
+limits = "Only titles marked free are free. Origin Pro is for SAgE faculty students only. Adobe Creative Cloud is discounted, not free."
+source = "https://services.ncl.ac.uk/itservice/core-services/softwaredeals/student/"
+checked = 2026-12-30

@@ -1,10 +1,20 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Futureworks
 
-**1 offer** · [School website](https://futureworks.ac.uk/) · [All schools in United Kingdom](../GB.md) · [Edit this school](../../schools/GB/futureworks.toml)
+**2 offers** · [School website](https://futureworks.ac.uk/) · [All schools in United Kingdom](../GB.md) · [Edit this school](../../schools/GB/futureworks.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
+
+## Software and subscriptions · 1
+
+[Avid Media Composer home licence](https://futureworks.ac.uk/course/film-editing-degree-manchester/)
+
+Details for each one are under its field below.
 
 ## Getting around · 1
 
 - **[Bus, shuttle or transit rides](https://futureworks.ac.uk/student-life-in-manchester/)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
+
+## Everything else · 1
+
+- **[Avid Media Composer home licence](https://futureworks.ac.uk/course/film-editing-degree-manchester/)**: Free one-year home licence for Avid Media Composer video editing software, renewed each academic year. One-year subscription, renewed each academic year. *For: Futureworks students on listed degree courses; eligibility not stated.* Checked 2026-12-30 ✅

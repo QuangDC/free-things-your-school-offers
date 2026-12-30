@@ -41,3 +41,63 @@ how = "Use your UQ ID card at a locker for one day, or ask at the Dorothy Hill o
 limits = "Limited stock, normally no renewals, and library borrowing rules apply."
 source = "https://web.library.uq.edu.au/library-and-student-it-help/using-library-devices/laptop-loans"
 checked = 2026-12-30
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Microsoft 365 package for UQ students, including Word, Excel, PowerPoint, Outlook, OneDrive and Teams."
+who = "Enrolled UQ students"
+how = "Follow the Getting started with Microsoft 365 guide on my.UQ."
+limits = "Publisher and Access are for PC only. OneDrive and Outlook storage is 10GB each."
+source = "https://my.uq.edu.au/information-and-services/information-technology/software-and-web-apps/microsoft-365-students/getting-started-microsoft-365"
+checked = 2026-12-30
+
+[[offers]]
+name = "MATLAB student licence"
+category = "software"
+summary = "MATLAB for UQ students, both on UQ computers and on personal computers under a student licence."
+who = "Enrolled UQ students and staff"
+how = "Create a MathWorks account and install MATLAB with your UQ login, as the catalogue page explains."
+limits = "Personal use on up to two computers, for teaching and non-commercial use in Australia. Home licences renew yearly."
+source = "https://my.uq.edu.au/information-and-services/information-technology/software-and-web-apps/uq-software-catalogue/matlab"
+checked = 2026-12-30
+
+[[offers]]
+name = "SPSS Statistics on UQ computers"
+category = "software"
+summary = "SPSS Statistics statistics software that UQ provides on its computers for students and staff."
+who = "Enrolled UQ students (on UQ computers)"
+how = "Use it on any UQ computer. On a personal computer, request it through Digital Workspace."
+limits = "Use on UQ-owned computers for teaching and non-commercial research. Off campus, connect to the VPN first."
+source = "https://my.uq.edu.au/information-and-services/information-technology/software-and-web-apps/uq-software-catalogue/spss-statistics"
+checked = 2026-12-30
+
+[[offers]]
+name = "Adobe software on UQ computers"
+category = "software"
+summary = "Adobe creative software that UQ funds centrally and makes free for authorised students on UQ computers."
+who = "UQ students enrolled in a UQ program or course"
+how = "Use it in UQ labs, libraries and classrooms. Course coordinators can request home-use licences by IT request."
+limits = "UQ-owned computers only, in labs, libraries and classrooms. No Creative Cloud on personal devices, except Adobe Express."
+source = "https://my.uq.edu.au/information-and-services/information-technology/software-and-web-apps/uq-software-catalogue/adobe-software"
+checked = 2026-12-30
+
+[[offers]]
+name = "Breakfast and dinner from UQ Union"
+category = "food"
+summary = "The UQ Union runs Morning Marmalade free breakfasts and Kampus Kitchen free dinners for students across campuses."
+who = "UQ students (bring student ID)"
+how = "Show your student ID at the Union food programs when they are running."
+limits = "Times and locations change each semester. Check the UQ Union food page for current schedules."
+source = "https://uqu.com.au/food-co-op/"
+checked = 2026-12-30
+
+[[offers]]
+name = "Counselling sessions"
+category = "health"
+summary = "Currently enrolled UQ students can get free, confidential counselling on any topic, in person, by Zoom or by phone."
+who = "Currently enrolled UQ students located in Australia"
+how = "Self-refer and book through StudentHub or the UQ website. No Mental Health Plan needed."
+limits = "10 free sessions each year."
+source = "https://life.uq.edu.au/article/2025/02/counselling-services-whats-available-gatton-campus-2026"
+checked = 2026-12-30

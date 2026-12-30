@@ -50,3 +50,53 @@ who = "Students."
 source = "https://www.unsw.edu.au/student/support/health-wellbeing/mental-health/counselling"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Autodesk education software"
+category = "software"
+summary = "Autodesk design and CAD software such as 3D modelling and animation tools, for learning and research."
+who = "UNSW students, for non-commercial learning and research only"
+how = "Create an Autodesk Education account with your UNSW email, pick Student and choose UNSW as the institution."
+limits = "Non-commercial learning and research only."
+source = "https://www.unsw.edu.au/myit/services/software-applications/software-study"
+checked = 2026-12-30
+
+[[offers]]
+name = "ChemDraw"
+category = "software"
+summary = "Chemistry drawing and analysis software for students."
+who = "UNSW students, for non-commercial learning and research"
+how = "Submit the UNSW ChemDraw request form, then set your password from the email sent through Signals."
+limits = "Non-commercial use only. You must uninstall it if you leave UNSW."
+source = "https://www.unsw.edu.au/myit/services/software-applications/software-study"
+checked = 2026-12-30
+
+[[offers]]
+name = "EndNote reference manager"
+category = "software"
+summary = "Reference management software for organising citations, in versions 21 and 25."
+who = "UNSW students, for non-commercial learning and research"
+how = "Sign in with your zID and password to download from the links on the page. Version 25 needs a serial key from the software licensing page."
+limits = "Non-commercial use only. Uninstall if you leave UNSW. The school advises against keeping databases in cloud-synced folders."
+source = "https://www.unsw.edu.au/myit/services/software-applications/software-study"
+checked = 2026-12-30
+
+[[offers]]
+name = "Sydney Morning Herald digital access"
+category = "news"
+summary = "Free digital access to Sydney Morning Herald news, food, travel and culture content through its app."
+who = "UNSW students and staff"
+how = "Register through the campus access link on the page (smh.com.au/campus-access/unsw) to activate the subscription."
+limits = "App access."
+source = "https://www.inside.unsw.edu.au/campus-culture/free-access-the-sydney-morning-herald-students-and-staff"
+checked = 2026-12-30
+
+[[offers]]
+name = "News Corp Australia digital papers"
+category = "news"
+summary = "Digital access to News Corp mastheads such as The Australian and The Daily Telegraph, through a campus deal."
+who = "UNSW students and staff"
+how = "Register through the link in the UNSW article to activate a subscription."
+limits = "Digital titles only, not print."
+source = "https://www.unsw.edu.au/newsroom/news/2026/09/unsw-students-and-staff-have-unlimited-access-to-the-australian"
+checked = 2026-12-30

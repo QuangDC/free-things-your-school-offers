@@ -1,19 +1,31 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Swinburne University of Technology
 
-**3 offers** · [School website](https://www.swinburne.edu.au) · [All schools in Australia](../AU.md) · [Edit this school](../../schools/AU/swinburne-university-of-technology.toml)
+**6 offers** · [School website](https://www.swinburne.edu.au) · [All schools in Australia](../AU.md) · [Edit this school](../../schools/AU/swinburne-university-of-technology.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 1
+## Software and subscriptions · 4
 
-[Adobe Creative Cloud](https://www.swinburne.edu.au/life-at-swinburne/student-support-services/study-learning-support/student-systems-hardware-software/adobe-creative-cloud/)
+[Adobe Creative Cloud](https://www.swinburne.edu.au/life-at-swinburne/student-support-services/study-learning-support/student-systems-hardware-software/adobe-creative-cloud/), [Digital newspaper subscriptions](https://www.swinburne.edu.au/news/2026/03/digital-news-subscriptions-available-for-the-swinburne-community), [LinkedIn Learning courses](https://www.swinburneonline.edu.au/linkedin-learning/), [Microsoft 365](https://www.swinburne.edu.au/life-at-swinburne/student-support-services/study-learning-support/student-systems-hardware-software/)
 
 Details for each one are under its field below.
 
 ## Design, art, film and media · 1
 
 - **[Adobe Creative Cloud](https://www.swinburne.edu.au/life-at-swinburne/student-support-services/study-learning-support/student-systems-hardware-software/adobe-creative-cloud/)**: More than 20 Adobe apps, including Photoshop and After Effects, on your own devices. Ends when you graduate or take leave; Swinburne Online students get it only in units that need it. Follow the access steps on the Adobe Creative Cloud page. *For: Currently enrolled students, on campus or online.* Checked 2026-12-30 ✅
+
+## Business, economics and marketing · 1
+
+- **[LinkedIn Learning courses](https://www.swinburneonline.edu.au/linkedin-learning/)**: Online short courses from LinkedIn Learning, reached through the Swinburne Library A-Z databases list. Open LinkedIn Learning from the Swinburne Library A-Z databases, then log in with your student ID. *For: All Swinburne University of Technology students.* Also for: Help with classes, Finding a job. Checked 2026-12-30 ✅
+
+## Writing, languages, journalism and humanities · 1
+
+- **[Digital newspaper subscriptions](https://www.swinburne.edu.au/news/2026/03/digital-news-subscriptions-available-for-the-swinburne-community)**: Digital subscriptions to Herald Sun, The Australian, The Age and Sydney Morning Herald for the Swinburne community. Register with your Swinburne email, using the Herald Sun link or the Campus Access link. *For: Swinburne students and staff, registering with a Swinburne email address.* Checked 2026-12-30 ✅
+
+## Papers, notes and storage · 1
+
+- **[Microsoft 365](https://www.swinburne.edu.au/life-at-swinburne/student-support-services/study-learning-support/student-systems-hardware-software/)**: Swinburne lets current students use Microsoft Office online and install the latest Office apps on their own computers. Install on up to five PCs or Macs. Sign in through the Microsoft download link on the student systems page. *For: Current Swinburne students, signing in with their student email login.* Checked 2026-12-30 ✅
 
 ## Food · 2
 

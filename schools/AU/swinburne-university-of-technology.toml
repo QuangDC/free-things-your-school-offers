@@ -31,3 +31,31 @@ how = "Follow the access steps on the Adobe Creative Cloud page."
 limits = "Ends when you graduate or take leave; Swinburne Online students get it only in units that need it."
 source = "https://www.swinburne.edu.au/life-at-swinburne/student-support-services/study-learning-support/student-systems-hardware-software/adobe-creative-cloud/"
 checked = 2026-12-30
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Swinburne lets current students use Microsoft Office online and install the latest Office apps on their own computers."
+who = "Current Swinburne students, signing in with their student email login"
+how = "Sign in through the Microsoft download link on the student systems page"
+limits = "Install on up to five PCs or Macs."
+source = "https://www.swinburne.edu.au/life-at-swinburne/student-support-services/study-learning-support/student-systems-hardware-software/"
+checked = 2026-12-30
+
+[[offers]]
+name = "LinkedIn Learning courses"
+category = "learning"
+summary = "Online short courses from LinkedIn Learning, reached through the Swinburne Library A-Z databases list."
+who = "All Swinburne University of Technology students"
+how = "Open LinkedIn Learning from the Swinburne Library A-Z databases, then log in with your student ID"
+source = "https://www.swinburneonline.edu.au/linkedin-learning/"
+checked = 2026-12-30
+
+[[offers]]
+name = "Digital newspaper subscriptions"
+category = "news"
+summary = "Digital subscriptions to Herald Sun, The Australian, The Age and Sydney Morning Herald for the Swinburne community."
+who = "Swinburne students and staff, registering with a Swinburne email address"
+how = "Register with your Swinburne email, using the Herald Sun link or the Campus Access link"
+source = "https://www.swinburne.edu.au/news/2026/03/digital-news-subscriptions-available-for-the-swinburne-community"
+checked = 2026-12-30

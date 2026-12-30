@@ -3,7 +3,7 @@
 
 **Good for:** Following markets and companies, learning job skills. For Excel and PowerPoint, see Papers, notes and storage.
 
-144 offers · 132 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+149 offers · 137 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -112,29 +112,34 @@
 - **Winston-Salem State University**: [LinkedIn Learning](https://www.wssu.edu/about/offices-and-departments/the-office-of-information-technology/departments/application-administration-services/tlc/linkedin-learning.html) 🤖
 - **Yeshiva University**: [Wall Street Journal](https://library.yu.edu/wsj) 🤖
 
-## Australia · 7 schools
+## Australia · 9 schools
 
 - **Monash University**: [EViews](https://www.monash.edu/esolutions/software/catalogue), [JMP Student Edition](https://www.monash.edu/esolutions/software/catalogue), [Qualtrics](https://www.monash.edu/esolutions/software/catalogue), [Survey software for students](https://www.monash.edu/esolutions/software/catalogue)
+- **Swinburne University of Technology**: [LinkedIn Learning courses](https://www.swinburneonline.edu.au/linkedin-learning/)
 - **TAFE NSW**: [LinkedIn Learning](https://www.tafensw.edu.au/study/get-started/downloading-software)
 - **University of Melbourne**: [JMP Student Edition](https://studentsoftware.unimelb.edu.au/)
 - **University of Queensland**: [LinkedIn Learning](https://web.library.uq.edu.au/study-and-learning-support/resources-and-support-teaching/use-our-online-learning-modules)
 - **University of Sydney**: [Canva Campus premium](https://www.sydney.edu.au/students/student-it/apps.html)
 - **University of Western Australia**: [Adobe Express Premium, Microsoft Office and LinkedIn Learning](https://www.uwa.edu.au/students/your-studies)
 - **Victoria University**: [LinkedIn Learning](https://www.vu.edu.au/library/find-resources) 🤖
+- **Western Sydney University**: [LinkedIn Learning courses](https://www.westernsydney.edu.au/orientation/new-student-hub/student-services/it-survival-guide)
 
-## United Kingdom · 18 schools
+## United Kingdom · 21 schools
 
 - **Birkbeck, University of London**: [LinkedIn Learning](https://www.bbk.ac.uk/professional-services/information-services/training) 🤖
 - **Coventry University**: [LinkedIn Learning](https://www.coventry.ac.uk/study-at-coventry/student-support/academic-support/linkedin-courses/)
 - **De Montfort University**: [LinkedIn Learning](https://library.dmu.ac.uk//linkedin) 🤖
 - **Edge Hill University**: [LinkedIn Learning](https://www.edgehill.ac.uk/departments/support/ls/digitalskills/linkedinlearning/) 🤖
+- **Keele University**: [LinkedIn Learning](https://www.keele.ac.uk/it/training/)
 - **Liverpool John Moores University**: [LinkedIn Learning](https://www.ljmu.ac.uk/library/resources/linkedin-learning) 🤖
 - **Manchester Metropolitan University**: [LinkedIn Learning](https://www.mmu.ac.uk/library/referencing-and-study-support/types-resources/linkedin-learning) 🤖
 - **Sheffield Hallam University**: [LinkedIn Learning](https://www.shu.ac.uk/welcome/prepare/linkedin-learning-for-students), [Graduates First practice tests and job simulations](https://www.shu.ac.uk/careers/resources)
 - **University of Bath**: [LinkedIn Learning](https://library.bath.ac.uk/linkedin-learning) 🤖
 - **University of Cambridge**: [MATLAB, ArcGIS and JMP licences](https://www.it.cam.ac.uk/software-and-services/get-software)
+- **University of Cumbria**: [LinkedIn Learning courses](https://www.cumbria.ac.uk/support-package/)
 - **University of Edinburgh**: [LinkedIn Learning](https://information-services.ed.ac.uk/help-consultancy/is-skills/linkedin-learning/about-linkedin-learning)
 - **University of Leeds**: [Financial Times online](https://library.leeds.ac.uk/directory_record/1242/financial-times)
+- **University of Liverpool**: [LinkedIn Learning](https://libguides.liverpool.ac.uk/knowhow/linkedinlearning)
 - **University of Northampton**: [LinkedIn Learning](https://www.northampton.ac.uk/student-life/university-living-laptops-trips-and-internships/)
 - **University of Salford**: [LinkedIn Learning](https://www.salford.ac.uk/skills/support/linkedin-learning) 🤖
 - **University of Sheffield**: [LinkedIn Learning](https://su.sheffield.ac.uk/advice-and-support/work-and-employability/developing-your-employability)

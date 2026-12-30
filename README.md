@@ -5,11 +5,11 @@ Your school probably pays for things you never heard about: software, news subsc
 
 **Your school is missing? [Add it](CONTRIBUTING.md).** It takes about five minutes in the browser, and you do not need to know how to code.
 
-**4151 offers · 1586 schools · 16 countries**
+**4239 offers · 1586 schools · 16 countries**
 
-697 offers were read and confirmed on the official page. 3454 are marked 🤖: a script found them and they still need a reader.
+785 offers were read and confirmed on the official page. 3454 are marked 🤖: a script found them and they still need a reader.
 
-Every link was last opened by a script on **2026-12-30**: 3271 pages say in so many words that the offer is free.
+Every link was last opened by a script on **2026-12-30**: 3352 pages say in so many words that the offer is free.
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -20,8 +20,8 @@ Pick a country, then your school. Inside, everything is sorted by field of study
 | Country | Schools | Offers |
 |---|---|---|
 | **[United States](lists/US.md)** | 1355 | 3414 |
-| **[Australia](lists/AU.md)** | 31 | 152 |
-| **[United Kingdom](lists/GB.md)** | 93 | 247 |
+| **[Australia](lists/AU.md)** | 31 | 206 |
+| **[United Kingdom](lists/GB.md)** | 93 | 281 |
 | **[Brazil](lists/BR.md)** | 1 | 2 |
 | **[Canada](lists/CA.md)** | 61 | 137 |
 | **[Finland](lists/FI.md)** | 1 | 2 |
@@ -167,29 +167,29 @@ Details for each one are under its field below.
 | Field | Good for | Offers | Schools |
 |---|---|---|---|
 | **[Computing and IT](for/computing.md)** | Writing code, putting a site or app online, practising cloud and databases. | 76 | 7 |
-| **[Design, art, film and media](for/design-media.md)** | Editing photos and video, drawing screens, filming, building a portfolio. | 269 | 245 |
-| **[Engineering and architecture](for/engineering-architecture.md)** | Drawing and testing parts and buildings, making prototypes. | 89 | 68 |
-| **[Science, maths and data](for/science-maths-data.md)** | Statistics, modelling, maps, chemistry drawings, thesis data. | 118 | 62 |
-| **[Business, economics and marketing](for/business.md)** | Following markets and companies, learning job skills. For Excel and PowerPoint, see Papers, notes and storage. | 144 | 132 |
-| **[Writing, languages, journalism and humanities](for/writing-languages-humanities.md)** | Reading the news, checking your writing, citing sources, learning a language. | 172 | 143 |
+| **[Design, art, film and media](for/design-media.md)** | Editing photos and video, drawing screens, filming, building a portfolio. | 276 | 252 |
+| **[Engineering and architecture](for/engineering-architecture.md)** | Drawing and testing parts and buildings, making prototypes. | 96 | 74 |
+| **[Science, maths and data](for/science-maths-data.md)** | Statistics, modelling, maps, chemistry drawings, thesis data. | 129 | 69 |
+| **[Business, economics and marketing](for/business.md)** | Following markets and companies, learning job skills. For Excel and PowerPoint, see Papers, notes and storage. | 149 | 137 |
+| **[Writing, languages, journalism and humanities](for/writing-languages-humanities.md)** | Reading the news, checking your writing, citing sources, learning a language. | 183 | 150 |
 
 **By what you need**
 
 | Need | Good for | Offers | Schools |
 |---|---|---|---|
-| **[Papers, notes and storage](for/office-notes-storage.md)** | Writing essays, making slides, keeping files safe. Useful in every field. | 387 | 364 |
-| **[AI tools](for/ai-tools.md)** | Explaining, summarising, coding help. Check your course rules first. | 61 | 58 |
-| **[Laptops and equipment to borrow](for/laptops-equipment.md)** | When yours breaks, or you never had one. | 638 | 518 |
-| **[Help with classes](for/help-with-classes.md)** | Someone to explain a hard subject, free courses, exam practice. | 782 | 708 |
-| **[Books and library](for/books-library.md)** | Textbooks, articles and databases you would otherwise pay for. | 17 | 17 |
+| **[Papers, notes and storage](for/office-notes-storage.md)** | Writing essays, making slides, keeping files safe. Useful in every field. | 411 | 384 |
+| **[AI tools](for/ai-tools.md)** | Explaining, summarising, coding help. Check your course rules first. | 66 | 63 |
+| **[Laptops and equipment to borrow](for/laptops-equipment.md)** | When yours breaks, or you never had one. | 640 | 520 |
+| **[Help with classes](for/help-with-classes.md)** | Someone to explain a hard subject, free courses, exam practice. | 793 | 715 |
+| **[Books and library](for/books-library.md)** | Textbooks, articles and databases you would otherwise pay for. | 18 | 18 |
 | **[Printing](for/printing.md)** | Paper pages, posters and 3D prints. | 137 | 135 |
-| **[Getting around](for/getting-around.md)** | Buses, trains, shuttles, bikes and safe rides home. | 346 | 335 |
-| **[Food](for/food.md)** | Groceries and meals when money is short. | 285 | 281 |
-| **[Health, counselling and gym](for/health.md)** | Someone to talk to, check-ups, a place to exercise, period products. | 909 | 773 |
-| **[Finding a job](for/job-hunting.md)** | Clothes for the interview, photos, skills for your CV. | 199 | 188 |
+| **[Getting around](for/getting-around.md)** | Buses, trains, shuttles, bikes and safe rides home. | 347 | 336 |
+| **[Food](for/food.md)** | Groceries and meals when money is short. | 293 | 287 |
+| **[Health, counselling and gym](for/health.md)** | Someone to talk to, check-ups, a place to exercise, period products. | 916 | 778 |
+| **[Finding a job](for/job-hunting.md)** | Clothes for the interview, photos, skills for your CV. | 205 | 194 |
 | **[Legal, tax and money help](for/legal-tax-money.md)** | Trouble with a landlord, a contract, a tax form or a bill. | 117 | 106 |
 | **[Museums, films, sport and fun](for/fun-culture.md)** | Cheap ways to have a good weekend. | 41 | 35 |
-| **[Everything else](for/other.md)** | Wi-Fi, laundry, child care and other things that fit nowhere else. | 6 | 6 |
+| **[Everything else](for/other.md)** | Wi-Fi, laundry, child care and other things that fit nowhere else. | 17 | 15 |
 
 One offer can be in several groups.
 

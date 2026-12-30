@@ -58,3 +58,43 @@ who = "Students."
 source = "https://www.vu.edu.au/student-experience/advice-support/counselling-mental-health"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "VUSU Pantry free groceries"
+category = "food"
+summary = "A student pantry at Footscray Park that gives out free groceries and essential items."
+who = "Not stated on the page"
+how = "Visit the VUSU Pantry at Footscray Park, Building M, during opening hours."
+limits = "Footscray Park, Building M. Open Mondays and Wednesdays, 11am to 1pm."
+source = "https://www.vu.edu.au/current-students/advice-support/cost-of-living-financial-support"
+checked = 2026-12-30
+
+[[offers]]
+name = "SecondBite free frozen meal packs"
+category = "food"
+summary = "Free healthy frozen meals to eat at home, provided through a partnership with SecondBite."
+who = "Current VU students in Melbourne"
+how = "Collect from Footscray Park Campus. No registration needed. Show your VU Student ID."
+limits = "You must pick up your own meals unless you are unwell and nominate someone. Numbers depend on demand."
+source = "https://www.vu.edu.au/student-experience/advice-support/cost-of-living-financial-support/free-meals-for-vu-students"
+checked = 2026-12-30
+
+[[offers]]
+name = "Period products on campus"
+category = "health"
+summary = "Free period products in vending machines and women's bathrooms at VU campuses."
+who = "Students and others using the listed bathrooms"
+how = "Use the vending machines or women's rooms listed for your campus."
+limits = "Only available at the listed bathrooms and vending machines."
+source = "https://www.vu.edu.au/current-students/advice-support/cost-of-living-financial-support"
+checked = 2026-12-30
+
+[[offers]]
+name = "Campus shuttle bus"
+category = "transport"
+summary = "Free shuttle buses from train stations to VU campuses at Footscray and St Albans."
+who = "Not stated on the page"
+how = "Catch the shuttle from Footscray Train Station to Footscray Park, or from St Albans Station to St Albans Campus."
+limits = "Only two routes are listed."
+source = "https://www.vu.edu.au/current-students/advice-support/cost-of-living-financial-support"
+checked = 2026-12-30

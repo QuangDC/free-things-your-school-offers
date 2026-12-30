@@ -21,3 +21,12 @@ how = "Log in to MyTAFE SA and open Office 365."
 limits = "Up to five devices, and it stops when you leave. The page mentions no fee."
 source = "https://students.tafesa.edu.au/getting-help/technical-support"
 checked = 2026-12-30
+
+[[offers]]
+name = "Studiosity online study help"
+category = "learning"
+summary = "Free online study help for writing and study work, offered through TAFE SA's digital learning support page."
+who = "All enrolled TAFE SA students"
+how = "Open the digital learning support page on the TAFE SA learning site and use the Studiosity link."
+source = "https://learn.tafesa.edu.au/mod/page/view.php?id=411"
+checked = 2026-12-30

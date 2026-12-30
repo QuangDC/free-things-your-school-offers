@@ -28,3 +28,32 @@ who = "Students."
 source = "https://www.uts.edu.au/for-students/new-students"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "MATLAB, Simulink and all toolboxes"
+category = "software"
+summary = "MATLAB, Simulink and all toolboxes, downloaded for home use through a MathWorks account linked to a UTS student email."
+who = "UTS students with a @student.uts.edu.au email address"
+how = "Create a MathWorks account with your @student.uts.edu.au email, then download the software. It is also available through WorkSpace."
+source = "https://www.uts.edu.au/for-students/current-students/managing-your-course/current-students-information-engineering-and-information-technology/software-download"
+checked = 2026-12-30
+
+[[offers]]
+name = "Bluebird Pantry free food"
+category = "food"
+summary = "Free campus food pantry run by the UTS Student Association. Students can take 5 free items each week."
+who = "Students facing financial hardship or food insecurity, at UTS Sydney campus"
+how = "Fill in the online form before the Sunday 11:59pm deadline. Bring your student ID and check in at the entrance on Wed or Thu, 12-2pm."
+limits = "Runs only during semester. 5 free items per week. Registration closes every Sunday at 11:59pm."
+source = "https://utsstudentsassociation.org.au/services/bluebird-and-night-owl-food-pantry"
+checked = 2026-12-30
+
+[[offers]]
+name = "Financial Support Grant"
+category = "other"
+summary = "Grant for work-integrated learning costs, course requirements or essential living costs. Successful applicants usually get up to $500."
+who = "Local and international students with combined income up to $1,200 per fortnight and inadequate savings"
+how = "Apply through the UTS Financial Assistance Service."
+limits = "Usually up to $500, depending on circumstances and documents. Income and savings criteria apply."
+source = "https://www.uts.edu.au/current-students/support/financial-help/financial-assistance-programs"
+checked = 2026-12-30

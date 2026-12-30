@@ -48,3 +48,31 @@ who = "Students."
 source = "https://www.unisq.edu.au/library/study-support"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "MathType equation editor"
+category = "software"
+summary = "Equation editor software that UniSQ students can install on their own personal computer."
+who = "Currently enrolled UniSQ students"
+how = "Download from the free software and subscriptions page on the UniSQ site."
+limits = "Non-commercial use only. Uninstall after you leave UniSQ. No ongoing UniSQ support."
+source = "https://www.unisq.edu.au/current-students/services-and-support/ict-support/access-free-software"
+checked = 2026-12-30
+
+[[offers]]
+name = "UniSQ Zoom account"
+category = "software"
+summary = "UniSQ's video conferencing tool. Students get a free UniSQ Zoom account for online sessions and calls."
+who = "UniSQ students"
+how = "Use the Zoom link on the UniSQ free software and subscriptions page."
+source = "https://www.unisq.edu.au/current-students/services-and-support/ict-support/access-free-software"
+checked = 2026-12-30
+
+[[offers]]
+name = "Counselling sessions"
+category = "health"
+summary = "Confidential counselling with a UniSQ counsellor, in person, online or by phone."
+who = "UniSQ students"
+limits = "Up to 10 sessions per year."
+source = "https://www.unisq.edu.au/current-students/services-and-support/accessibility-wellbeing-and-equity/mental-health-and-wellbeing"
+checked = 2026-12-30

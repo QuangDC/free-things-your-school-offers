@@ -3,7 +3,7 @@
 
 **Good for:** When yours breaks, or you never had one.
 
-638 offers · 518 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+640 offers · 520 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## United States · 439 schools
 
@@ -461,7 +461,7 @@
 - **University of Wollongong**: [24-hour laptop loans](https://www.uow.edu.au/its/support/)
 - **UNSW Sydney**: [Second Life Hub household and tech loans](https://arc.unsw.edu.au/ssaf), [Library laptop lockers](https://www.library.unsw.edu.au/using-the-library/computers)
 
-## United Kingdom · 45 schools
+## United Kingdom · 47 schools
 
 - **Abertay University Dundee**: [Laptops for students](https://www.abertay.ac.uk/life/student-support-and-services/cost-of-living/) 🤖
 - **Birmingham City University**: [Laptops for students](https://www.bcu.ac.uk/library/services-and-support/borrow-renew-return) 🤖
@@ -484,8 +484,10 @@
 - **St Mary's University**: [Laptops for students](https://www.stmarys.ac.uk/student-life/support) 🤖
 - **Swansea University**: [Two-week laptop loans](https://hwb.swansea.ac.uk/support-wellbeing/cost-of-living/)
 - **Teesside University**: [Teesside University Advance (iPad loan plus book credit)](https://www.tees.ac.uk/undergraduate/advance.cfm)
+- **The Glasgow School of Art**: [Digital Inclusion laptop loan](https://www.gsa.ac.uk/study-at-the-gsa/student-support)
 - **The University of Sunderland**: [Laptops for students](https://www.sunderland.ac.uk/student-life/welcome-hub/campus-card) 🤖
 - **University of Aberdeen**: [Laptop and noise-cancelling headphone lockers](https://www.abdn.ac.uk/it/student/lapsafe/)
+- **University of Bristol**: [Equipment loans](https://digitalscholarship.blogs.bristol.ac.uk/equipment/)
 - **University of Chester**: [Laptops for students](https://www.chester.ac.uk/student-life/student-support/money-hub/) 🤖
 - **University of Edinburgh**: [uCreate Makerspace and equipment loans](https://library.ed.ac.uk/ucreate)
 - **University of Exeter**: [Laptops for students](https://www.exeter.ac.uk/departments/library/loanlaptops/) 🤖

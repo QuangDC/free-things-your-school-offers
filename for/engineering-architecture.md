@@ -3,7 +3,7 @@
 
 **Good for:** Drawing and testing parts and buildings, making prototypes.
 
-89 offers · 68 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+96 offers · 74 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -69,18 +69,24 @@
 - **Utah State University**: [Adobe, MATLAB and SolidWorks for personal computers](https://engineering.usu.edu/students/engineering-computer-lab/index)
 - **Wright State University**: [MATLAB](https://www.wright.edu/information-technology/matlab-software) 🤖
 
-## Australia · 5 schools
+## Australia · 9 schools
 
 - **Australian National University**: [ANU MakerSpace membership](https://makerspace.anu.edu.au/page/find_us.html)
+- **Curtin University**: [MATLAB](https://www.curtin.edu.au/news/oasis-news/five-free-softwares-you-can-access-as-a-curtin-student/)
 - **Monash University**: [ArcGIS Online](https://www.monash.edu/esolutions/software/catalogue), [ArcGIS Pro](https://www.monash.edu/esolutions/software/catalogue), [ArcGIS CityEngine](https://www.monash.edu/esolutions/software/catalogue), [LabVIEW](https://www.monash.edu/esolutions/software/catalogue), [MATLAB and Simulink](https://www.monash.edu/esolutions/software/catalogue), [MATLAB Online](https://www.monash.edu/esolutions/software/catalogue), [PASCO Capstone](https://www.monash.edu/esolutions/software/catalogue), [SOLIDWORKS Student Edition](https://www.monash.edu/esolutions/software/catalogue)
+- **University of Queensland**: [MATLAB student licence](https://my.uq.edu.au/information-and-services/information-technology/software-and-web-apps/uq-software-catalogue/matlab)
 - **University of Southern Queensland**: [Makerspace and 3D printing](https://www.unisq.edu.au/library/unisq-libraries/makerspace) 🤖
 - **University of Sydney**: [3D printing at ThinkSpace and CreateSpace](https://www.library.sydney.edu.au/support/creative-technology/3d-printing), [Downloadable study apps (MATLAB, Mathematica, EndNote and more)](https://www.sydney.edu.au/students/student-it/apps.html)
+- **University of Technology Sydney**: [MATLAB, Simulink and all toolboxes](https://www.uts.edu.au/for-students/current-students/managing-your-course/current-students-information-engineering-and-information-technology/software-download)
+- **UNSW Sydney**: [Autodesk education software](https://www.unsw.edu.au/myit/services/software-applications/software-study)
 - **Victoria University**: [MATLAB and Simulink](https://www.vu.edu.au/about-vu/facilities-services-retail/services-retail/it-services/download-apps-software)
 
-## United Kingdom · 6 schools
+## United Kingdom · 8 schools
 
+- **Edinburgh Napier University**: [Autodesk software (Inventor, AutoCAD and more)](https://my.napier.ac.uk/it-support/how-do-i/software)
 - **Goldsmiths, University of London**: [MATLAB](https://www.gold.ac.uk/it/apps/) 🤖
-- **University of Bristol**: [MATLAB](https://www.bristol.ac.uk/cmm/software/realcom/) 🤖
+- **Newcastle University**: [Site-licensed software marked free (MATLAB, SPSS, NVivo)](https://services.ncl.ac.uk/itservice/core-services/softwaredeals/student/)
+- **University of Bristol**: [MATLAB](https://www.bristol.ac.uk/cmm/software/realcom/) 🤖, [Equipment loans](https://digitalscholarship.blogs.bristol.ac.uk/equipment/)
 - **University of Cambridge**: [MATLAB, ArcGIS and JMP licences](https://www.it.cam.ac.uk/software-and-services/get-software)
 - **University of Edinburgh**: [uCreate Makerspace and equipment loans](https://library.ed.ac.uk/ucreate)
 - **University of Leeds**: [Library Makerspace and Library of Things](https://library.leeds.ac.uk/news/article/1000/library/328/fresh-start-2026-at-your-libraries)

@@ -10,3 +10,13 @@ who = "Students."
 source = "https://www.rgu.ac.uk/life-at-rgu/cost-of-living"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "RGU SPORT free student membership"
+category = "health"
+summary = "A free RGU SPORT membership with unlimited access to the gym, swimming pool and group exercise classes."
+who = "Current full or part-time RGU students; short, access and single-module course students do not qualify"
+how = "Complete enrolment, wait 24 hours, then take out the membership online."
+limits = "Must be renewed online each academic year. You must sign in for each visit."
+source = "https://www.rgu.ac.uk/rgusport/free-student-membership"
+checked = 2026-12-30

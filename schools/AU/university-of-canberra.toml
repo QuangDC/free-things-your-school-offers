@@ -50,3 +50,11 @@ who = "Students."
 source = "https://www.canberra.edu.au/medical-and-counselling-centre"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Windows 10 Education and Office 365 Plus"
+category = "software"
+summary = "UC offers free Windows 10 Education and Office 365 Plus software access to students."
+who = "University of Canberra students (eligibility not stated on the page)"
+source = "https://www.canberra.edu.au/future-students/life-at-uc/student-life"
+checked = 2026-12-30

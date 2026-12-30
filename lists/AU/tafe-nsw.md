@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # TAFE NSW
 
-**3 offers** · [School website](https://www.tafensw.edu.au) · [All schools in Australia](../AU.md) · [Edit this school](../../schools/AU/tafe-nsw.toml)
+**4 offers** · [School website](https://www.tafensw.edu.au) · [All schools in Australia](../AU.md) · [Edit this school](../../schools/AU/tafe-nsw.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -18,6 +18,10 @@ Details for each one are under its field below.
 ## Business, economics and marketing · 1
 
 - **[LinkedIn Learning](https://www.tafensw.edu.au/study/get-started/downloading-software)**: Video courses taught by industry experts, on top of your own course. Needs an active student login. Open it from the Student Hub. *For: TAFE NSW students.* Also for: Help with classes, Finding a job. Checked 2026-12-30 ✅
+
+## Writing, languages, journalism and humanities · 1
+
+- **[Read&Write literacy and study support software](https://www.tafensw.edu.au/course-areas/art-and-design/courses/tafe-statement-in-introduction-to-creative-writing--800-000257)**: Literacy and study support software that helps with reading, writing and study skills. Use the Get Read&Write option on the TAFE NSW study support page. *For: TAFE NSW students.* Also for: Papers, notes and storage, Help with classes. Checked 2026-12-30 ✅
 
 ## Papers, notes and storage · 1
 

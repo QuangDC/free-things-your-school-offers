@@ -10,3 +10,13 @@ who = "Students."
 source = "https://www.lancaster.ac.uk/library/visit/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "AppsAnywhere software library"
+category = "software"
+summary = "Lancaster's portal for launching free and site-licensed software, with hundreds of titles such as SPSS and Adobe products."
+who = "Lancaster University members"
+how = "Open the AppsAnywhere portal and launch the title you need."
+limits = "Off campus some software needs the VPN or MyLab; MyDesktop gives a virtual PC for some titles."
+source = "https://www.lancaster.ac.uk/embed-digital/digital-essentials/accessing-software-and-it-equipment/"
+checked = 2026-12-30

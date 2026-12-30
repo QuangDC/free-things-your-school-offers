@@ -1,13 +1,13 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # University of Sydney
 
-**6 offers** · [School website](https://www.sydney.edu.au) · [All schools in Australia](../AU.md) · [Edit this school](../../schools/AU/university-of-sydney.toml)
+**7 offers** · [School website](https://www.sydney.edu.au) · [All schools in Australia](../AU.md) · [Edit this school](../../schools/AU/university-of-sydney.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 2
+## Software and subscriptions · 3
 
-[Canva Campus premium](https://www.sydney.edu.au/students/student-it/apps.html), [Downloadable study apps (MATLAB, Mathematica, EndNote and more)](https://www.sydney.edu.au/students/student-it/apps.html)
+[Canva Campus premium](https://www.sydney.edu.au/students/student-it/apps.html), [Downloadable study apps (MATLAB, Mathematica, EndNote and more)](https://www.sydney.edu.au/students/student-it/apps.html), [Microsoft Copilot (university version)](http://www.sydney.edu.au/students/it-support/student-it/apps.html)
 
 Details for each one are under its field below.
 
@@ -22,6 +22,10 @@ Details for each one are under its field below.
 ## Engineering and architecture · 1
 
 - **[3D printing at ThinkSpace and CreateSpace](https://www.library.sydney.edu.au/support/creative-technology/3d-printing)**: Library technology spaces let students 3D print with both the printer time and the plastic provided free. Up to 4 hours and 150 g per print, single colour, limited colours and material types. Book a library 3D printer at least 24 hours ahead and bring an STL file on a USB drive. *For: Current students and staff.* Also for: Printing. Checked 2026-12-30 ✅
+
+## Papers, notes and storage · 1
+
+- **[Microsoft Copilot (university version)](http://www.sydney.edu.au/students/it-support/student-it/apps.html)**: Microsoft Copilot AI tool endorsed by the University of Sydney for students, used under its responsible AI guidelines. Use must follow the University's responsible AI guidelines. Sign in with your University account. *For: All University of Sydney students.* Also for: AI tools. Checked 2026-12-30 ✅
 
 ## Getting around · 1
 

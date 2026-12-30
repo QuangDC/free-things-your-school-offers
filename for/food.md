@@ -3,7 +3,7 @@
 
 **Good for:** Groceries and meals when money is short.
 
-285 offers · 281 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+293 offers · 287 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## United States · 253 schools
 
@@ -261,23 +261,29 @@
 - **Yavapai College**: [Food pantry](https://www.yc.edu/v6/campus-activities/foodpantry.html) 🤖
 - **Youngstown State University**: [Food pantry](https://ysu.edu/dean-of-students/penguin-pantry) 🤖
 
-## Australia · 12 schools
+## Australia · 17 schools
 
 - **Australian National University**: [Breakfast and lunch vouchers from ANUSA](https://anusa.com.au/services/student-meals/)
 - **Charles Darwin University**: [Casuarina Food Pantry](https://www.cdu.edu.au/current-students/life-health-wellbeing/food-support-resources), [Tasty Tuesdays lunch and Midweek Munch](https://www.cdu.edu.au/current-students/life-health-wellbeing/food-support-resources), [Emergency food pantries](https://www.cdu.edu.au/current-students/life-health-wellbeing/food-support-resources)
 - **Federation University Australia**: [Food pantry](https://www.federation.edu.au/students/wellbeing/cost-of-living-and-housing-support/pantry/) 🤖
 - **Flinders University**: [Welfare brunches and Wednesday Warmer lunch](https://students.flinders.edu.au/finances-and-admin/support/tips-resources)
 - **Monash University**: [MSA Breakfast Club, Pantry and Free Food Mondays](https://msa.monash.edu/support/food-and-essentials/)
+- **Southern Cross University**: [Food through student associations](https://www.scu.edu.au/current-students/services-and-support/financial-support/financial-hardship/)
 - **Swinburne University of Technology**: [Weekday breakfast](https://www.swinburne.edu.au/life-at-swinburne/student-support-services/financial-support-advice/), [FoodHub](https://www.swinburne.edu.au/life-at-swinburne/student-support-services/financial-support-advice/)
 - **University of Canberra**: [UCX Food Pantry](https://ucx.canberra.edu.au/life-at-uc/food-pantry/)
 - **University of Melbourne**: [Union Mart free groceries](https://umsu.unimelb.edu.au/support/welfare/union-mart/)
+- **University of Queensland**: [Breakfast and dinner from UQ Union](https://uqu.com.au/food-co-op/)
 - **University of Tasmania**: [TUSA Food Hub, cooking classes and lunches](https://tusa.org.au/food-hub/)
+- **University of Technology Sydney**: [Bluebird Pantry free food](https://utsstudentsassociation.org.au/services/bluebird-and-night-owl-food-pantry)
 - **University of Western Australia**: [Free fruit, snacks and period products](https://www.uwa.edu.au/students/support/financial-assistance)
 - **University of Wollongong**: [Pulse Pantry](https://pulse.uow.edu.au/pulse-pantry/)
 - **UNSW Sydney**: [Arc Food Hub and 24/7 food lockers](https://www.arc.unsw.edu.au/food-hub)
+- **Victoria University**: [VUSU Pantry free groceries](https://www.vu.edu.au/current-students/advice-support/cost-of-living-financial-support), [SecondBite free frozen meal packs](https://www.vu.edu.au/student-experience/advice-support/cost-of-living-financial-support/free-meals-for-vu-students)
+- **Western Sydney University**: [Western Pantry food](https://www.westernsydney.edu.au/news-centre/stories/2025/western-pantry-a-lifeline-for-students), [Community Breakfasts on campus](https://www.westernsydney.edu.au/currentstudents/current_students/services_and_facilities/student_welfare_services2/financial_support)
 
-## United Kingdom · 5 schools
+## United Kingdom · 6 schools
 
+- **Royal College of Art**: [Cost of Living Fund food vouchers](https://www.rca.ac.uk/study/the-rca-experience/living-costs/)
 - **Runshaw College**: [Food pantry](https://runshaw.ac.uk/runshaws-food-bank-spreading-kindness-this-christmas/) 🤖
 - **Swansea University**: [Surplus food fridge and Monday free food](https://hwb.swansea.ac.uk/support-wellbeing/cost-of-living/)
 - **Ulster University**: [Lifestyle Hub essentials and Food Bank fridges](https://www.uusu.org/impact-25/actions-on-uu-students-basic-needs/)

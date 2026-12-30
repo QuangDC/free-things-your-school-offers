@@ -10,3 +10,21 @@ who = "Students."
 source = "https://www.keele.ac.uk/healthlibrary/usingthehealthlibrary/laptoploans/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "LinkedIn Learning"
+category = "learning"
+summary = "Online video courses on many work and technology skills, provided free to Keele students through the university."
+who = "Keele students and staff with a Keele email address"
+how = "Log in to LinkedIn Learning with your Keele email address."
+source = "https://www.keele.ac.uk/it/training/"
+checked = 2026-12-30
+
+[[offers]]
+name = "Libby eBooks and eMagazines"
+category = "library"
+summary = "Free eBooks, audiobooks and magazines from the library, read through the Libby app or website."
+who = "Keele students and staff with a Keele email address"
+how = "Sign in to Libby with your Keele University email address and password."
+source = "https://www.keele.ac.uk/library/usingthelibrary/onlineresources/atozofonlineresources/"
+checked = 2026-12-30

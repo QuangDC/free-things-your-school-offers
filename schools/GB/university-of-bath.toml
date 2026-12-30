@@ -10,3 +10,41 @@ who = "Students and staff."
 source = "https://library.bath.ac.uk/linkedin-learning"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Students can download Microsoft Office 365 at no cost and install it on their own device."
+who = "Students with a University of Bath account."
+how = "Use the Office 365 download guide in the university IT student pages."
+source = "https://www.bath.ac.uk/guides/setting-up-your-it-as-a-student/"
+checked = 2026-12-30
+
+[[offers]]
+name = "Secure Downloads software area"
+category = "software"
+summary = "University download area where you can get free software and software keys with your University login."
+who = "University students and staff. What you can get depends on your job or course."
+how = "Sign in with your University login and look under Available Downloads."
+limits = "The software you can download will depend on your University job or course."
+source = "https://www.bath.ac.uk/services/secure-downloads/"
+checked = 2026-12-30
+
+[[offers]]
+name = "PressReader newspapers and magazines"
+category = "news"
+summary = "Read thousands of magazines and newspapers from around the world in the PressReader app, at no cost."
+who = "Students at the University of Bath."
+how = "Download the PressReader App."
+source = "https://www.bath.ac.uk/campaigns/considering-the-cost-of-studying-at-university/"
+checked = 2026-12-30
+
+[[offers]]
+name = "Learning on Screen (TV and radio)"
+category = "learning"
+summary = "On-demand TV and radio for education, free to use with your University of Bath login."
+who = "Bath students and staff with a University of Bath account."
+how = "Log in with your University of Bath account."
+limits = "Provided for education use."
+source = "https://www.bath.ac.uk/campaigns/considering-the-cost-of-studying-at-university/"
+checked = 2026-12-30

@@ -59,3 +59,33 @@ who = "Students."
 source = "https://www.westernsydney.edu.au/future/student-life/counselling-service"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Western Pantry food"
+category = "food"
+summary = "A campus food pantry giving fresh produce, pantry staples and hygiene products to students who need them."
+who = "Western Sydney University students facing financial challenges"
+how = "Visit the Kingswood campus pantry during opening hours"
+limits = "Kingswood pantry opens Wednesdays 9am to 1pm in Autumn and Spring sessions (per a 2025 article). Stock varies."
+source = "https://www.westernsydney.edu.au/news-centre/stories/2025/western-pantry-a-lifeline-for-students"
+checked = 2026-12-30
+
+[[offers]]
+name = "Community Breakfasts on campus"
+category = "food"
+summary = "Free community breakfasts served on Western Sydney University campuses during teaching sessions."
+who = "Western Sydney University students"
+how = "Go to the community breakfast on your campus during session"
+limits = "Runs during session only."
+source = "https://www.westernsydney.edu.au/currentstudents/current_students/services_and_facilities/student_welfare_services2/financial_support"
+checked = 2026-12-30
+
+[[offers]]
+name = "LinkedIn Learning courses"
+category = "learning"
+summary = "Online training courses from LinkedIn Learning that students can use to build learning and job skills."
+who = "Enrolled Western Sydney University students"
+how = "Use your student login to access LinkedIn Learning"
+limits = "Available while you are enrolled."
+source = "https://www.westernsydney.edu.au/orientation/new-student-hub/student-services/it-survival-guide"
+checked = 2026-12-30

@@ -10,3 +10,22 @@ who = "Students."
 source = "https://www.napier.ac.uk/study-with-us/student-life/cost-of-living"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "The full MS Office suite of programs, installed on your own devices."
+who = "Edinburgh Napier students"
+how = "Install the apps through your Office 365 account."
+limits = "Can be installed on up to 5 personal devices."
+source = "https://my.napier.ac.uk/it-support/how-do-i/software"
+checked = 2026-12-30
+
+[[offers]]
+name = "Autodesk software (Inventor, AutoCAD and more)"
+category = "software"
+summary = "Free download of Autodesk software such as Inventor and AutoCAD, for use from home."
+who = "Edinburgh Napier students"
+how = "Download from the Napier IT software page using your university email."
+source = "https://my.napier.ac.uk/it-support/how-do-i/software"
+checked = 2026-12-30

@@ -49,3 +49,22 @@ who = "Students."
 source = "https://www.curtin.edu.au/students/essentials/it/guides/microsoft-teams/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "NVivo home use download"
+category = "software"
+summary = "NVivo qualitative data analysis software that Curtin students can download to a personal device."
+who = "Currently enrolled Curtin students"
+how = "Search 'Home Use Software' in the SupportU portal in OASIS and request the download."
+limits = "Home Use Licences are only for currently enrolled students. Study and research use only."
+source = "https://www.curtin.edu.au/students/essentials/it/software/"
+checked = 2026-12-30
+
+[[offers]]
+name = "MATLAB"
+category = "software"
+summary = "MATLAB software for data analysis and modelling, given to Curtin students as part of their course resources."
+who = "Curtin students enrolled in courses that use it"
+how = "Access it through your course resources."
+source = "https://www.curtin.edu.au/news/oasis-news/five-free-softwares-you-can-access-as-a-curtin-student/"
+checked = 2026-12-30

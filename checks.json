@@ -16625,6 +16625,358 @@
 "any-school.toml#Zyte Scrapy Cloud": {
 "result": "free",
 "day": "2026-12-30"
+},
+"AU/australian-national-university.toml#Microsoft 365": {
+"result": "free",
+"day": "2026-12-30"
+},
+"AU/university-of-canberra.toml#Windows 10 Education and Office 365 Plus": {
+"result": "free",
+"day": "2026-12-30"
+},
+"GB/newcastle-university.toml#Microsoft 365": {
+"result": "free",
+"day": "2026-12-30"
+},
+"GB/newcastle-university.toml#Site-licensed software marked free (MATLAB, SPSS, NVivo)": {
+"result": "free",
+"day": "2026-12-30"
+},
+"AU/avondale-university.toml#Microsoft 365": {
+"result": "free",
+"day": "2026-12-30"
+},
+"GB/northumbria-university.toml#Microsoft 365": {
+"result": "free",
+"day": "2026-12-30"
+},
+"GB/northumbria-university.toml#Adobe Express Premium app": {
+"result": "free",
+"day": "2026-12-30"
+},
+"GB/northumbria-university.toml#Claude for Education access": {
+"result": "free",
+"day": "2026-12-30"
+},
+"AU/southern-cross-university.toml#Microsoft 365": {
+"result": "free",
+"day": "2026-12-30"
+},
+"AU/southern-cross-university.toml#Free Grammarly Premium account": {
+"result": "free",
+"day": "2026-12-30"
+},
+"AU/southern-cross-university.toml#Financial wellbeing advice service": {
+"result": "free",
+"day": "2026-12-30"
+},
+"AU/southern-cross-university.toml#Food through student associations": {
+"result": "free",
+"day": "2026-12-30"
+},
+"AU/victoria-university.toml#VUSU Pantry free groceries": {
+"result": "free",
+"day": "2026-12-30"
+},
+"AU/victoria-university.toml#SecondBite free frozen meal packs": {
+"result": "free",
+"day": "2026-12-30"
+},
+"AU/victoria-university.toml#Period products on campus": {
+"result": "free",
+"day": "2026-12-30"
+},
+"AU/victoria-university.toml#Campus shuttle bus": {
+"result": "free",
+"day": "2026-12-30"
+},
+"GB/university-of-cumbria.toml#LinkedIn Learning courses": {
+"result": "free",
+"day": "2026-12-30"
+},
+"AU/swinburne-university-of-technology.toml#Microsoft 365": {
+"result": "free",
+"day": "2026-12-30"
+},
+"AU/swinburne-university-of-technology.toml#LinkedIn Learning courses": {
+"result": "free",
+"day": "2026-12-30"
+},
+"AU/swinburne-university-of-technology.toml#Digital newspaper subscriptions": {
+"result": "free",
+"day": "2026-12-30"
+},
+"AU/western-sydney-university.toml#Western Pantry food": {
+"result": "free",
+"day": "2026-12-30"
+},
+"AU/western-sydney-university.toml#Community Breakfasts on campus": {
+"result": "free",
+"day": "2026-12-30"
+},
+"AU/western-sydney-university.toml#LinkedIn Learning courses": {
+"result": "free",
+"day": "2026-12-30"
+},
+"GB/university-of-derby.toml#TalkCampus app support": {
+"result": "free",
+"day": "2026-12-30"
+},
+"AU/tafe-nsw.toml#Read&Write literacy and study support software": {
+"result": "free",
+"day": "2026-12-30"
+},
+"GB/edinburgh-napier-university.toml#Microsoft 365": {
+"result": "free",
+"day": "2026-12-30"
+},
+"GB/edinburgh-napier-university.toml#Autodesk software (Inventor, AutoCAD and more)": {
+"result": "free",
+"day": "2026-12-30"
+},
+"GB/university-of-kent.toml#Microsoft 365": {
+"result": "free",
+"day": "2026-12-30"
+},
+"GB/university-of-kent.toml#1TB cloud storage": {
+"result": "listed",
+"day": "2026-12-30"
+},
+"AU/tafe-queensland.toml#Acrobat Studio for Education": {
+"result": "free",
+"day": "2026-12-30"
+},
+"AU/tafe-queensland.toml#Microsoft 365": {
+"result": "free",
+"day": "2026-12-30"
+},
+"GB/futureworks.toml#Avid Media Composer home licence": {
+"result": "free",
+"day": "2026-12-30"
+},
+"GB/university-of-liverpool.toml#LinkedIn Learning": {
+"result": "free",
+"day": "2026-12-30"
+},
+"GB/university-of-liverpool.toml#SAS statistical software": {
+"result": "free",
+"day": "2026-12-30"
+},
+"AU/tafe-sa.toml#Studiosity online study help": {
+"result": "listed",
+"day": "2026-12-30"
+},
+"GB/keele-university.toml#LinkedIn Learning": {
+"result": "free",
+"day": "2026-12-30"
+},
+"GB/keele-university.toml#Libby eBooks and eMagazines": {
+"result": "free",
+"day": "2026-12-30"
+},
+"GB/university-of-nottingham.toml#First Microsoft certification exam attempt": {
+"result": "free",
+"day": "2026-12-30"
+},
+"AU/torrens-university-australia.toml#Microsoft 365": {
+"result": "free",
+"day": "2026-12-30"
+},
+"GB/lancaster-university.toml#AppsAnywhere software library": {
+"result": "free",
+"day": "2026-12-30"
+},
+"AU/bond-university.toml#Microsoft 365": {
+"result": "listed",
+"day": "2026-12-30"
+},
+"AU/university-of-queensland.toml#Microsoft 365": {
+"result": "free",
+"day": "2026-12-30"
+},
+"AU/university-of-queensland.toml#MATLAB student licence": {
+"result": "free",
+"day": "2026-12-30"
+},
+"AU/university-of-queensland.toml#SPSS Statistics on UQ computers": {
+"result": "free",
+"day": "2026-12-30"
+},
+"AU/university-of-queensland.toml#Adobe software on UQ computers": {
+"result": "free",
+"day": "2026-12-30"
+},
+"AU/university-of-queensland.toml#Breakfast and dinner from UQ Union": {
+"result": "free",
+"day": "2026-12-30"
+},
+"AU/university-of-queensland.toml#Counselling sessions": {
+"result": "free",
+"day": "2026-12-30"
+},
+"AU/charles-darwin-university.toml#Microsoft Copilot": {
+"result": "free",
+"day": "2026-12-30"
+},
+"AU/university-of-southern-queensland.toml#MathType equation editor": {
+"result": "free",
+"day": "2026-12-30"
+},
+"AU/university-of-southern-queensland.toml#UniSQ Zoom account": {
+"result": "free",
+"day": "2026-12-30"
+},
+"AU/university-of-southern-queensland.toml#Counselling sessions": {
+"result": "free",
+"day": "2026-12-30"
+},
+"GB/roehampton-university-of-surrey.toml#Microsoft 365": {
+"result": "free",
+"day": "2026-12-30"
+},
+"GB/roehampton-university-of-surrey.toml#Adobe Creative Cloud": {
+"result": "free",
+"day": "2026-12-30"
+},
+"GB/roehampton-university-of-surrey.toml#SPSS statistics software": {
+"result": "free",
+"day": "2026-12-30"
+},
+"AU/curtin-university.toml#NVivo home use download": {
+"result": "free",
+"day": "2026-12-30"
+},
+"AU/curtin-university.toml#MATLAB": {
+"result": "free",
+"day": "2026-12-30"
+},
+"AU/university-of-sydney.toml#Microsoft Copilot (university version)": {
+"result": "free",
+"day": "2026-12-30"
+},
+"GB/royal-college-of-art.toml#Emergency Hardship Fund": {
+"result": "free",
+"day": "2026-12-30"
+},
+"GB/royal-college-of-art.toml#Materials Fund": {
+"result": "free",
+"day": "2026-12-30"
+},
+"GB/royal-college-of-art.toml#Cost of Living Fund food vouchers": {
+"result": "free",
+"day": "2026-12-30"
+},
+"GB/royal-college-of-art.toml#Adobe Creative Cloud": {
+"result": "free",
+"day": "2026-12-30"
+},
+"AU/federation-university-australia.toml#Microsoft 365": {
+"result": "free",
+"day": "2026-12-30"
+},
+"AU/federation-university-australia.toml#Short-term counselling": {
+"result": "free",
+"day": "2026-12-30"
+},
+"AU/federation-university-australia.toml#Student Advocacy help": {
+"result": "free",
+"day": "2026-12-30"
+},
+"GB/the-glasgow-school-of-art.toml#Digital Inclusion laptop loan": {
+"result": "listed",
+"day": "2026-12-30"
+},
+"AU/holmesglen-institute.toml#Microsoft 365": {
+"result": "listed",
+"day": "2026-12-30"
+},
+"AU/university-of-technology-sydney.toml#MATLAB, Simulink and all toolboxes": {
+"result": "free",
+"day": "2026-12-30"
+},
+"AU/university-of-technology-sydney.toml#Bluebird Pantry free food": {
+"result": "free",
+"day": "2026-12-30"
+},
+"AU/university-of-technology-sydney.toml#Financial Support Grant": {
+"result": "listed",
+"day": "2026-12-30"
+},
+"AU/murdoch-university.toml#Studiosity study help": {
+"result": "free",
+"day": "2026-12-30"
+},
+"AU/murdoch-university.toml#EndNote referencing software": {
+"result": "free",
+"day": "2026-12-30"
+},
+"AU/university-of-western-australia.toml#Academic Skills Centre advice": {
+"result": "free",
+"day": "2026-12-30"
+},
+"AU/university-of-western-australia.toml#SOS Emergency Grant": {
+"result": "listed",
+"day": "2026-12-30"
+},
+"GB/the-robert-gordon-university.toml#RGU SPORT free student membership": {
+"result": "free",
+"day": "2026-12-30"
+},
+"AU/north-metropolitan-tafe.toml#Counselling sessions (Student Assistance Program)": {
+"result": "free",
+"day": "2026-12-30"
+},
+"GB/university-of-bath.toml#Microsoft 365": {
+"result": "free",
+"day": "2026-12-30"
+},
+"GB/university-of-bath.toml#Secure Downloads software area": {
+"result": "free",
+"day": "2026-12-30"
+},
+"GB/university-of-bath.toml#PressReader newspapers and magazines": {
+"result": "free",
+"day": "2026-12-30"
+},
+"GB/university-of-bath.toml#Learning on Screen (TV and radio)": {
+"result": "free",
+"day": "2026-12-30"
+},
+"AU/royal-melbourne-institute-of-technology.toml#Val GenAI chatbot": {
+"result": "free",
+"day": "2026-12-30"
+},
+"AU/unsw-sydney.toml#Autodesk education software": {
+"result": "free",
+"day": "2026-12-30"
+},
+"AU/unsw-sydney.toml#ChemDraw": {
+"result": "free",
+"day": "2026-12-30"
+},
+"AU/unsw-sydney.toml#EndNote reference manager": {
+"result": "free",
+"day": "2026-12-30"
+},
+"AU/unsw-sydney.toml#Sydney Morning Herald digital access": {
+"result": "free",
+"day": "2026-12-30"
+},
+"AU/unsw-sydney.toml#News Corp Australia digital papers": {
+"result": "free",
+"day": "2026-12-30"
+},
+"GB/university-of-bristol.toml#Microsoft 365": {
+"result": "free",
+"day": "2026-12-30"
+},
+"GB/university-of-bristol.toml#NVivo qualitative analysis": {
+"result": "free",
+"day": "2026-12-30"
+},
+"GB/university-of-bristol.toml#Equipment loans": {
+"result": "free",
+"day": "2026-12-30"
 }
 }
 }

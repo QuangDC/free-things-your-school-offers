@@ -3,7 +3,7 @@
 
 **Good for:** Buses, trains, shuttles, bikes and safe rides home.
 
-346 offers · 335 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+347 offers · 336 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## United States · 282 schools
 
@@ -290,7 +290,7 @@
 - **Wright State University**: [Bus, shuttle or transit rides](https://www.wright.edu/facility-operations/transportation) 🤖
 - **Yeshiva University**: [Bus, shuttle or transit rides](https://library.yu.edu/katz) 🤖
 
-## Australia · 7 schools
+## Australia · 8 schools
 
 - **Curtin University**: [curtinlink on-demand bus](https://students.connect.curtin.edu.au/app/faq/a_id/3613)
 - **Flinders University**: [Campus loop buses](https://students.flinders.edu.au/uni-life/bedford-park/location/campus-bus-service), [Security escort on campus](https://students.flinders.edu.au/support)
@@ -298,6 +298,7 @@
 - **University of Queensland**: [St Lucia to Gatton intercampus bus](https://campuses.uq.edu.au/information-and-services/parking-transport/campus-bus/intercampus), [St Lucia after-hours safety bus](https://about.uq.edu.au/safety-and-security/keeping-safe-campus/st-lucia-after-hours-safety-bus)
 - **University of Sydney**: [Bus, shuttle or transit rides](https://www.sydney.edu.au/students/fees/materials-equipment.html) 🤖
 - **University of Wollongong**: [Electric shuttle buses](https://www.uow.edu.au/about/locations/wollongong/getting-to-campus/)
+- **Victoria University**: [Campus shuttle bus](https://www.vu.edu.au/current-students/advice-support/cost-of-living-financial-support)
 - **Western Sydney University**: [Campus shuttle buses](https://www.westernsydney.edu.au/campus-operations/security/accessibility-transport-parking/shuttle-bus-timetable)
 
 ## United Kingdom · 25 schools

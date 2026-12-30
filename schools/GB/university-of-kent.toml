@@ -11,3 +11,21 @@ how = "Finish the first four sections of the AI literacy module on Moodle, then 
 limits = "Training must be completed first; the account can take up to 24 hours to activate."
 source = "https://student.kent.ac.uk/studies/using-generative-ai-in-your-studies/chatgpt-edu-onboarding"
 checked = 2026-12-30
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office apps that Kent students can use free through their Kent IT account."
+who = "University of Kent students"
+how = "Use your Kent IT account (Kent email login)."
+source = "https://student.kent.ac.uk/studies/tech-and-software-for-online-study"
+checked = 2026-12-30
+
+[[offers]]
+name = "1TB cloud storage"
+category = "cloud"
+summary = "1TB of cloud storage for Kent students, through the Kent IT account."
+who = "University of Kent students"
+how = "Available through your Kent IT account."
+source = "https://student.kent.ac.uk/studies/tech-and-software-for-online-study"
+checked = 2026-12-30

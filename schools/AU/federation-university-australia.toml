@@ -19,3 +19,31 @@ who = "Students."
 source = "https://www.federation.edu.au/students/wellbeing/mental-health-and-counselling-support/get-peer-support-on-talkcampus/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Microsoft Office 365 apps, including Word, Excel, PowerPoint and Outlook, for enrolled students."
+who = "Enrolled students with an active student account."
+how = "Activate your student account, then download Office for Mac or Windows."
+source = "https://www.federation.edu.au/students/study-skills/study-resources/online-learning/"
+checked = 2026-12-30
+
+[[offers]]
+name = "Short-term counselling"
+category = "health"
+summary = "Free, confidential short-term counselling with the university's counsellors, in person, by video or by phone."
+who = "Current students living in Australia with a valid student ID."
+how = "Book a session through the counselling page; you need your student ID."
+limits = "Up to six free sessions per calendar year; each session lasts up to fifty minutes."
+source = "https://www.federation.edu.au/students/wellbeing/mental-health-and-counselling-support/talk-to-a-counsellor-about-your-wellbeing/"
+checked = 2026-12-30
+
+[[offers]]
+name = "Student Advocacy help"
+category = "other"
+summary = "Free, confidential and independent help with appeals and complaints, including advice and personal support."
+who = "Students with appeals, complaints or difficult situations at university."
+limits = "Staff cannot give legal advice; they can point you to outside free legal services."
+source = "https://www.federation.edu.au/students/wellbeing/student-advocacy/"
+checked = 2026-12-30

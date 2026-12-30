@@ -10,3 +10,11 @@ who = "Students."
 source = "https://www.gsa.ac.uk/study-at-the-gsa/student-support"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Digital Inclusion laptop loan"
+category = "hardware"
+summary = "Long-term loan of a GSA laptop so students can study online when they cannot get equipment themselves."
+who = "Students facing financial hardship, digital exclusion or similar circumstances."
+source = "https://www.gsa.ac.uk/study-at-the-gsa/student-support"
+checked = 2026-12-30

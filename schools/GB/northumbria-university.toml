@@ -10,3 +10,31 @@ who = "Students."
 source = "https://www.northumbria.ac.uk/study-at-northumbria/student-life/northumbria-sport/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Office 365 apps that Northumbria students can use for free while they are studying at the university."
+who = "Northumbria students while studying"
+how = "Sign in with your Northumbria email address and password."
+limits = "Install on up to five personal devices. Access ends when you stop studying."
+source = "https://www.northumbria.ac.uk/about-us/university-services/it-services/student-digital-induction/office/"
+checked = 2026-12-30
+
+[[offers]]
+name = "Adobe Express Premium app"
+category = "software"
+summary = "Adobe Express Premium app and online version, free for Northumbria students to install and use."
+who = "Current Northumbria students"
+how = "Sign in with your university email address."
+limits = "Only while you are a current student."
+source = "https://www.northumbria.ac.uk/about-us/university-services/it-services/student-digital-induction/adobe/"
+checked = 2026-12-30
+
+[[offers]]
+name = "Claude for Education access"
+category = "ai"
+summary = "Northumbria offers students free access to Claude for Education, an AI platform built by Anthropic."
+who = "Northumbria students"
+source = "https://www.northumbria.ac.uk/about-us/news-events/news/results-day-2026/"
+checked = 2026-12-30

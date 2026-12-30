@@ -10,3 +10,30 @@ who = "Students."
 source = "https://www.roehampton.ac.uk/student-support/commuting-students/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Word, Excel, PowerPoint, Teams, OneDrive and more, available through the cloud. Can also be installed on personal devices."
+who = "Registered Roehampton students"
+how = "Install on your own devices as a registered student."
+source = "https://www.roehampton.ac.uk/student-support/cost-of-living/"
+checked = 2026-12-30
+
+[[offers]]
+name = "Adobe Creative Cloud"
+category = "software"
+summary = "The full Adobe Creative Cloud suite of apps, usable on campus and at home."
+who = "All Roehampton students"
+source = "https://www.roehampton.ac.uk/study/undergraduate-courses/film-production/"
+checked = 2026-12-30
+
+[[offers]]
+name = "SPSS statistics software"
+category = "software"
+summary = "Statistics software that students can download to their own computer from the ServiceDesk download page."
+who = "Roehampton staff and students"
+how = "Download from the SPSS download page on the Roehampton ServiceDesk, then enter the license code."
+limits = "The license code is updated yearly and must be entered after installation."
+source = "https://libraryfaqs.roehampton.ac.uk/faq/229568"
+checked = 2026-12-30

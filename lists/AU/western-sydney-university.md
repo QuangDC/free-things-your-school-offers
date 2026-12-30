@@ -1,19 +1,23 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Western Sydney University
 
-**6 offers** · [School website](https://www.westernsydney.edu.au) · [All schools in Australia](../AU.md) · [Edit this school](../../schools/AU/western-sydney-university.toml)
+**9 offers** · [School website](https://www.westernsydney.edu.au) · [All schools in Australia](../AU.md) · [Edit this school](../../schools/AU/western-sydney-university.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 1
+## Software and subscriptions · 2
 
-[Adobe apps and Microsoft Office](https://www.westernsydney.edu.au/orientation/new-student-hub/systems)
+[Adobe apps and Microsoft Office](https://www.westernsydney.edu.au/orientation/new-student-hub/systems), [LinkedIn Learning courses](https://www.westernsydney.edu.au/orientation/new-student-hub/student-services/it-survival-guide)
 
 Details for each one are under its field below.
 
 ## Design, art, film and media · 1
 
 - **[Adobe apps and Microsoft Office](https://www.westernsydney.edu.au/orientation/new-student-hub/systems)**: A student account opens Adobe apps, Adobe self-paced courses and Microsoft Office. Office can be put on several devices, but the page garbles the exact number. Sign in with your Western Account. *For: Western Sydney University students.* Also for: Papers, notes and storage. Checked 2026-12-30 ✅
+
+## Business, economics and marketing · 1
+
+- **[LinkedIn Learning courses](https://www.westernsydney.edu.au/orientation/new-student-hub/student-services/it-survival-guide)**: Online training courses from LinkedIn Learning that students can use to build learning and job skills. Available while you are enrolled. Use your student login to access LinkedIn Learning. *For: Enrolled Western Sydney University students.* Also for: Help with classes, Finding a job. Checked 2026-12-30 ✅
 
 ## Help with classes · 1
 
@@ -22,6 +26,11 @@ Details for each one are under its field below.
 ## Getting around · 1
 
 - **[Campus shuttle buses](https://www.westernsydney.edu.au/campus-operations/security/accessibility-transport-parking/shuttle-bus-timetable)**: Free buses link campuses with nearby stations and shops, with live tracking. Listed campuses only, on a continuous loop; no service on public holidays. Check the timetable page or Shuttle Tracker, then board at a listed stop. *For: People travelling to the Campbelltown, Hawkesbury, Parramatta and Penrith campuses.* Checked 2026-12-30 ✅
+
+## Food · 2
+
+- **[Community Breakfasts on campus](https://www.westernsydney.edu.au/currentstudents/current_students/services_and_facilities/student_welfare_services2/financial_support)**: Free community breakfasts served on Western Sydney University campuses during teaching sessions. Runs during session only. Go to the community breakfast on your campus during session. *For: Western Sydney University students.* Checked 2026-12-30 ✅
+- **[Western Pantry food](https://www.westernsydney.edu.au/news-centre/stories/2025/western-pantry-a-lifeline-for-students)**: A campus food pantry giving fresh produce, pantry staples and hygiene products to students who need them. Kingswood pantry opens Wednesdays 9am to 1pm in Autumn and Spring sessions (per a 2025 article). Stock varies. Visit the Kingswood campus pantry during opening hours. *For: Western Sydney University students facing financial challenges.* Checked 2026-12-30 ✅
 
 ## Health, counselling and gym · 1
 

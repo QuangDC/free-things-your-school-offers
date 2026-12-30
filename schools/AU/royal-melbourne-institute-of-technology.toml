@@ -46,3 +46,13 @@ who = "Students."
 source = "https://www.rmit.edu.au/students/support-services/it-support-systems/software-apps"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Val GenAI chatbot"
+category = "ai"
+summary = "RMIT's own generative AI chatbot, called Val. The page says it is free to use and keeps shared data private."
+who = "All RMIT students"
+how = "Open Val from the RMIT software and apps page and sign in with your student login."
+limits = "Do not share private data with it beyond what RMIT permits."
+source = "https://www.rmit.edu.au/students/support-services/it-support-systems/software-apps"
+checked = 2026-12-30

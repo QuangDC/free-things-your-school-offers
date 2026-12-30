@@ -10,3 +10,31 @@ who = "Students."
 source = "https://www.bristol.ac.uk/cmm/software/realcom/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Word, Excel, PowerPoint, Outlook, OneNote and OneDrive for Business desktop apps for personal devices."
+who = "University of Bristol students"
+limits = "Installs on up to five personally owned devices."
+source = "https://www.bristol.ac.uk/students/support/it/software-and-online-resources/"
+checked = 2026-12-30
+
+[[offers]]
+name = "NVivo qualitative analysis"
+category = "software"
+summary = "NVivo software for analysing qualitative data, downloadable through the university SharePoint site."
+who = "University of Bristol students (page does not say if all students or only research students)"
+how = "Download from the University of Bristol SharePoint site and sign in with your university login."
+source = "http://www.bristol.ac.uk/doctoral-college/ppd/working-with-data/"
+checked = 2026-12-30
+
+[[offers]]
+name = "Equipment loans"
+category = "hardware"
+summary = "Free loans of equipment such as VR headsets, a 360 camera and 3D scanners from the Digital Scholarship team."
+who = "UoB students, plus staff and approved research partners"
+how = "Request through the online booking form, as far in advance as possible."
+limits = "Standard loan is up to 5 days. Some items need an induction first."
+source = "https://digitalscholarship.blogs.bristol.ac.uk/equipment/"
+checked = 2026-12-30

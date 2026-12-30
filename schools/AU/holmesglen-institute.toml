@@ -21,3 +21,13 @@ how = "Send the centre an enquiry or come to a drop-in session."
 limits = "Drop-in times depend on the campus."
 source = "https://www.holmesglen.edu.au/current-students/course-resources/learning-skills-centre"
 checked = 2026-12-30
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Office 365 apps for enrolled Holmesglen students. They can use them in the cloud or install them on a PC or laptop."
+who = "Enrolled Holmesglen students with a Holmesglen student email account"
+how = "Go to office.com and sign in with your student email and password. Multi-factor login is required."
+limits = "Access is tied to being an enrolled student."
+source = "https://holmesglen.edu.au/Students/IT-Help-and-Remote-Learning-FAQs"
+checked = 2026-12-30

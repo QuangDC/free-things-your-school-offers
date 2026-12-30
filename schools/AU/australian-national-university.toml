@@ -41,3 +41,13 @@ how = "Open the library's Newspapers guide and choose a database."
 limits = "Titles and date ranges vary by database, and some titles are only on microform."
 source = "https://libguides.anu.edu.au/newspapers"
 checked = 2026-12-30
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "ANU gives students free access to Microsoft Office 365 apps such as Word, Excel and PowerPoint."
+who = "ANU students, staff, researchers and academics with an ANU account"
+how = "Sign in with your ANU account to use Microsoft Office 365."
+limits = "Access ends when you leave the university. Each licence covers up to five computers, five tablets and five phones."
+source = "https://services.anu.edu.au/information-technology/software-systems/microsoft-office-365"
+checked = 2026-12-30

@@ -60,3 +60,11 @@ who = "Students."
 source = "https://www.cdu.edu.au/current-students/life-health-wellbeing"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft Copilot"
+category = "ai"
+summary = "An AI-powered assistant from Microsoft that CDU students can use. Listed on CDU's AI for students page."
+who = "CDU students"
+source = "https://www.cdu.edu.au/artificial-intelligence-cdu/ai-students"
+checked = 2026-12-30

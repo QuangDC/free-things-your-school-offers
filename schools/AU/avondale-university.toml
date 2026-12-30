@@ -19,3 +19,11 @@ who = "Students."
 source = "https://www.avondale.edu.au/library/resources/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office 365 apps that Avondale students can download and use. OneDrive is included for cloud storage."
+who = "Avondale students"
+source = "https://libguides.avondale.edu.au/DigitalLiteracy/essentialsforuni"
+checked = 2026-12-30

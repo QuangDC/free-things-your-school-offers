@@ -39,3 +39,21 @@ who = "Students and staff."
 source = "https://www.murdoch.edu.au/explore/facilities/health-wellbeing/caladenia-counselling"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Studiosity study help"
+category = "learning"
+summary = "An online, on-demand study help platform for Murdoch students, reached through myMurdoch Learning."
+who = "All Murdoch students"
+how = "Open it through myMurdoch Learning (LMS)."
+limits = "You can access up to 20 submissions/sessions free each year."
+source = "https://www.murdoch.edu.au/mymurdoch/support-advice/learning-study/studying-remotely/tools-apps"
+checked = 2026-12-30
+
+[[offers]]
+name = "EndNote referencing software"
+category = "software"
+summary = "A referencing application that formats citations and reference lists into many templates."
+who = "All Murdoch students"
+source = "https://www.murdoch.edu.au/mymurdoch/support-advice/learning-study/studying-remotely/tools-apps"
+checked = 2026-12-30

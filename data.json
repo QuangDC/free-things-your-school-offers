@@ -215,6 +215,23 @@
     "groups": [
      "writing-languages-humanities"
     ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "ANU gives students free access to Microsoft Office 365 apps such as Word, Excel and PowerPoint.",
+    "who": "ANU students, staff, researchers and academics with an ANU account",
+    "how": "Sign in with your ANU account to use Microsoft Office 365.",
+    "limits": "Access ends when you leave the university. Each licence covers up to five computers, five tablets and five phones.",
+    "source": "https://services.anu.edu.au/information-technology/software-systems/microsoft-office-365",
+    "checked": "2026-12-30",
+    "link": {
+     "result": "free",
+     "day": "2026-12-30"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
    }
   ]
  },
@@ -256,6 +273,21 @@
     "groups": [
      "help-with-classes"
     ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft Office 365 apps that Avondale students can download and use. OneDrive is included for cloud storage.",
+    "who": "Avondale students",
+    "source": "https://libguides.avondale.edu.au/DigitalLiteracy/essentialsforuni",
+    "checked": "2026-12-30",
+    "link": {
+     "result": "free",
+     "day": "2026-12-30"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
    }
   ]
  },
@@ -295,6 +327,23 @@
     },
     "groups": [
      "health"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Enrolled Bond students can install the Microsoft 365 apps on their own computers through the Microsoft 365 account portal.",
+    "who": "Enrolled Bond University students",
+    "how": "Sign in to the Microsoft 365 portal with your Bond Student IT Account, approve with Microsoft Authenticator, then choose the install option.",
+    "limits": "Up to 5 personal devices.",
+    "source": "https://bond.edu.au/current-students/services-support/computing-support",
+    "checked": "2026-12-30",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-30"
+    },
+    "groups": [
+     "office-notes-storage"
     ]
    }
   ]
@@ -405,6 +454,22 @@
     "groups": [
      "help-with-classes"
     ]
+   },
+   {
+    "name": "Microsoft Copilot",
+    "category": "ai",
+    "summary": "An AI-powered assistant from Microsoft that CDU students can use. Listed on CDU's AI for students page.",
+    "who": "CDU students",
+    "source": "https://www.cdu.edu.au/artificial-intelligence-cdu/ai-students",
+    "checked": "2026-12-30",
+    "link": {
+     "result": "free",
+     "day": "2026-12-30"
+    },
+    "groups": [
+     "office-notes-storage",
+     "ai-tools"
+    ]
    }
   ]
  },
@@ -498,6 +563,41 @@
     "groups": [
      "office-notes-storage"
     ]
+   },
+   {
+    "name": "NVivo home use download",
+    "category": "software",
+    "summary": "NVivo qualitative data analysis software that Curtin students can download to a personal device.",
+    "who": "Currently enrolled Curtin students",
+    "how": "Search 'Home Use Software' in the SupportU portal in OASIS and request the download.",
+    "limits": "Home Use Licences are only for currently enrolled students. Study and research use only.",
+    "source": "https://www.curtin.edu.au/students/essentials/it/software/",
+    "checked": "2026-12-30",
+    "link": {
+     "result": "free",
+     "day": "2026-12-30"
+    },
+    "groups": [
+     "science-maths-data",
+     "writing-languages-humanities"
+    ]
+   },
+   {
+    "name": "MATLAB",
+    "category": "software",
+    "summary": "MATLAB software for data analysis and modelling, given to Curtin students as part of their course resources.",
+    "who": "Curtin students enrolled in courses that use it",
+    "how": "Access it through your course resources.",
+    "source": "https://www.curtin.edu.au/news/oasis-news/five-free-softwares-you-can-access-as-a-curtin-student/",
+    "checked": "2026-12-30",
+    "link": {
+     "result": "free",
+     "day": "2026-12-30"
+    },
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data"
+    ]
    }
   ]
  },
@@ -537,6 +637,55 @@
     },
     "groups": [
      "health"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Free Microsoft Office 365 apps, including Word, Excel, PowerPoint and Outlook, for enrolled students.",
+    "who": "Enrolled students with an active student account.",
+    "how": "Activate your student account, then download Office for Mac or Windows.",
+    "source": "https://www.federation.edu.au/students/study-skills/study-resources/online-learning/",
+    "checked": "2026-12-30",
+    "link": {
+     "result": "free",
+     "day": "2026-12-30"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Short-term counselling",
+    "category": "health",
+    "summary": "Free, confidential short-term counselling with the university's counsellors, in person, by video or by phone.",
+    "who": "Current students living in Australia with a valid student ID.",
+    "how": "Book a session through the counselling page; you need your student ID.",
+    "limits": "Up to six free sessions per calendar year; each session lasts up to fifty minutes.",
+    "source": "https://www.federation.edu.au/students/wellbeing/mental-health-and-counselling-support/talk-to-a-counsellor-about-your-wellbeing/",
+    "checked": "2026-12-30",
+    "link": {
+     "result": "free",
+     "day": "2026-12-30"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "Student Advocacy help",
+    "category": "other",
+    "summary": "Free, confidential and independent help with appeals and complaints, including advice and personal support.",
+    "who": "Students with appeals, complaints or difficult situations at university.",
+    "limits": "Staff cannot give legal advice; they can point you to outside free legal services.",
+    "source": "https://www.federation.edu.au/students/wellbeing/student-advocacy/",
+    "checked": "2026-12-30",
+    "link": {
+     "result": "free",
+     "day": "2026-12-30"
+    },
+    "groups": [
+     "other"
     ]
    }
   ]
@@ -703,6 +852,23 @@
     },
     "groups": [
      "help-with-classes"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Office 365 apps for enrolled Holmesglen students. They can use them in the cloud or install them on a PC or laptop.",
+    "who": "Enrolled Holmesglen students with a Holmesglen student email account",
+    "how": "Go to office.com and sign in with your student email and password. Multi-factor login is required.",
+    "limits": "Access is tied to being an enrolled student.",
+    "source": "https://holmesglen.edu.au/Students/IT-Help-and-Remote-Learning-FAQs",
+    "checked": "2026-12-30",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-30"
+    },
+    "groups": [
+     "office-notes-storage"
     ]
    }
   ]
@@ -1378,6 +1544,38 @@
     "groups": [
      "health"
     ]
+   },
+   {
+    "name": "Studiosity study help",
+    "category": "learning",
+    "summary": "An online, on-demand study help platform for Murdoch students, reached through myMurdoch Learning.",
+    "who": "All Murdoch students",
+    "how": "Open it through myMurdoch Learning (LMS).",
+    "limits": "You can access up to 20 submissions/sessions free each year.",
+    "source": "https://www.murdoch.edu.au/mymurdoch/support-advice/learning-study/studying-remotely/tools-apps",
+    "checked": "2026-12-30",
+    "link": {
+     "result": "free",
+     "day": "2026-12-30"
+    },
+    "groups": [
+     "help-with-classes"
+    ]
+   },
+   {
+    "name": "EndNote referencing software",
+    "category": "software",
+    "summary": "A referencing application that formats citations and reference lists into many templates.",
+    "who": "All Murdoch students",
+    "source": "https://www.murdoch.edu.au/mymurdoch/support-advice/learning-study/studying-remotely/tools-apps",
+    "checked": "2026-12-30",
+    "link": {
+     "result": "free",
+     "day": "2026-12-30"
+    },
+    "groups": [
+     "writing-languages-humanities"
+    ]
    }
   ]
  },
@@ -1402,6 +1600,23 @@
     },
     "groups": [
      "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Counselling sessions (Student Assistance Program)",
+    "category": "health",
+    "summary": "Three free counselling appointments with an outside counsellor from PeopleSense, face to face or by phone.",
+    "who": "Current students. School students in the VETDSS program must go through their high school.",
+    "how": "Call PeopleSense on 1300 307 912 to arrange an appointment.",
+    "limits": "Only 3 appointments. A missed appointment, or one cancelled within 24 hours, may be charged.",
+    "source": "https://www.northmetrotafe.wa.edu.au/supporting-student-mental-health-and-wellbeing",
+    "checked": "2026-12-30",
+    "link": {
+     "result": "free",
+     "day": "2026-12-30"
+    },
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -1491,6 +1706,23 @@
     "groups": [
      "office-notes-storage"
     ]
+   },
+   {
+    "name": "Val GenAI chatbot",
+    "category": "ai",
+    "summary": "RMIT's own generative AI chatbot, called Val. The page says it is free to use and keeps shared data private.",
+    "who": "All RMIT students",
+    "how": "Open Val from the RMIT software and apps page and sign in with your student login.",
+    "limits": "Do not share private data with it beyond what RMIT permits.",
+    "source": "https://www.rmit.edu.au/students/support-services/it-support-systems/software-apps",
+    "checked": "2026-12-30",
+    "link": {
+     "result": "free",
+     "day": "2026-12-30"
+    },
+    "groups": [
+     "ai-tools"
+    ]
    }
   ]
  },
@@ -1531,6 +1763,74 @@
     "groups": [
      "design-media",
      "laptops-equipment"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Free Microsoft Office apps for enrolled SCU students, installed on their own computers and phones.",
+    "who": "All enrolled SCU students",
+    "how": "Use the Microsoft Office download guide from SCU Technology Services and sign in with your SCU account.",
+    "limits": "Can be installed on up to five personal devices.",
+    "source": "https://www.scu.edu.au/current-students/services-and-support/financial-support/financial-hardship/",
+    "checked": "2026-12-30",
+    "link": {
+     "result": "free",
+     "day": "2026-12-30"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Free Grammarly Premium account",
+    "category": "learning",
+    "summary": "A free Premium Grammarly account to help with writing and checking English in assignments.",
+    "who": "SCU students",
+    "how": "Follow the access instructions on the SCU financial hardship page to set up the account.",
+    "source": "https://www.scu.edu.au/current-students/services-and-support/financial-support/financial-hardship/",
+    "checked": "2026-12-30",
+    "link": {
+     "result": "free",
+     "day": "2026-12-30"
+    },
+    "groups": [
+     "writing-languages-humanities",
+     "ai-tools",
+     "help-with-classes"
+    ]
+   },
+   {
+    "name": "Financial wellbeing advice service",
+    "category": "other",
+    "summary": "A free, private service where students can get help with money matters through email, online one-to-one sessions or webinars.",
+    "who": "Students (the page does not give more detail)",
+    "how": "Contact the service by email, or book a virtual one-to-one appointment or join a monthly webinar.",
+    "source": "https://www.scu.edu.au/current-students/services-and-support/financial-support/",
+    "checked": "2026-12-30",
+    "link": {
+     "result": "free",
+     "day": "2026-12-30"
+    },
+    "groups": [
+     "other"
+    ]
+   },
+   {
+    "name": "Food through student associations",
+    "category": "food",
+    "summary": "Students near SCU campuses can get regular free and discounted food through their student association.",
+    "who": "Members of CoastRs (Gold Coast), LEXSA (Lismore/Online) or CHSA (Coffs Harbour)",
+    "how": "Join your local student association and ask about its food service.",
+    "limits": "Only for association members. Some food is discounted rather than free.",
+    "source": "https://www.scu.edu.au/current-students/services-and-support/financial-support/financial-hardship/",
+    "checked": "2026-12-30",
+    "link": {
+     "result": "free",
+     "day": "2026-12-30"
+    },
+    "groups": [
+     "food"
     ]
    }
   ]
@@ -1590,6 +1890,57 @@
     },
     "groups": [
      "design-media"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Swinburne lets current students use Microsoft Office online and install the latest Office apps on their own computers.",
+    "who": "Current Swinburne students, signing in with their student email login",
+    "how": "Sign in through the Microsoft download link on the student systems page",
+    "limits": "Install on up to five PCs or Macs.",
+    "source": "https://www.swinburne.edu.au/life-at-swinburne/student-support-services/study-learning-support/student-systems-hardware-software/",
+    "checked": "2026-12-30",
+    "link": {
+     "result": "free",
+     "day": "2026-12-30"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "LinkedIn Learning courses",
+    "category": "learning",
+    "summary": "Online short courses from LinkedIn Learning, reached through the Swinburne Library A-Z databases list.",
+    "who": "All Swinburne University of Technology students",
+    "how": "Open LinkedIn Learning from the Swinburne Library A-Z databases, then log in with your student ID",
+    "source": "https://www.swinburneonline.edu.au/linkedin-learning/",
+    "checked": "2026-12-30",
+    "link": {
+     "result": "free",
+     "day": "2026-12-30"
+    },
+    "groups": [
+     "business",
+     "help-with-classes",
+     "job-hunting"
+    ]
+   },
+   {
+    "name": "Digital newspaper subscriptions",
+    "category": "news",
+    "summary": "Digital subscriptions to Herald Sun, The Australian, The Age and Sydney Morning Herald for the Swinburne community.",
+    "who": "Swinburne students and staff, registering with a Swinburne email address",
+    "how": "Register with your Swinburne email, using the Herald Sun link or the Campus Access link",
+    "source": "https://www.swinburne.edu.au/news/2026/03/digital-news-subscriptions-available-for-the-swinburne-community",
+    "checked": "2026-12-30",
+    "link": {
+     "result": "free",
+     "day": "2026-12-30"
+    },
+    "groups": [
+     "writing-languages-humanities"
     ]
    }
   ]
@@ -1652,6 +2003,24 @@
     "groups": [
      "office-notes-storage"
     ]
+   },
+   {
+    "name": "Read&Write literacy and study support software",
+    "category": "learning",
+    "summary": "Literacy and study support software that helps with reading, writing and study skills.",
+    "who": "TAFE NSW students",
+    "how": "Use the Get Read&Write option on the TAFE NSW study support page.",
+    "source": "https://www.tafensw.edu.au/course-areas/art-and-design/courses/tafe-statement-in-introduction-to-creative-writing--800-000257",
+    "checked": "2026-12-30",
+    "link": {
+     "result": "free",
+     "day": "2026-12-30"
+    },
+    "groups": [
+     "writing-languages-humanities",
+     "office-notes-storage",
+     "help-with-classes"
+    ]
    }
   ]
  },
@@ -1693,6 +2062,40 @@
     },
     "groups": [
      "health"
+    ]
+   },
+   {
+    "name": "Acrobat Studio for Education",
+    "category": "software",
+    "summary": "Adobe Acrobat Studio package for education, including Adobe Express, for use on personal devices.",
+    "who": "Eligible TAFE Queensland students",
+    "limits": "Access lasts for the length of your course or up to twelve months, whichever is shorter. Access ends when the course is completed.",
+    "source": "https://tafeqld.edu.au/current-students/it/adobe-creative-cloud",
+    "checked": "2026-12-30",
+    "link": {
+     "result": "free",
+     "day": "2026-12-30"
+    },
+    "groups": [
+     "design-media",
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft 365 web apps and TAFE Queensland email, with Office desktop apps you can install on your own computer.",
+    "who": "All enrolled TAFE Queensland students; desktop apps not for micro-credential or short courses",
+    "how": "Use your TAFE Queensland-provided email address to sign in to Microsoft 365.",
+    "limits": "Desktop apps excluded for trainees and micro-credential or non-accredited short courses. Mailbox up to 50GB; OneDrive up to 100GB.",
+    "source": "https://tafeqld.edu.au/current-students/it/office-365",
+    "checked": "2026-12-30",
+    "link": {
+     "result": "free",
+     "day": "2026-12-30"
+    },
+    "groups": [
+     "office-notes-storage"
     ]
    }
   ]
@@ -1736,6 +2139,22 @@
     "groups": [
      "office-notes-storage"
     ]
+   },
+   {
+    "name": "Studiosity online study help",
+    "category": "learning",
+    "summary": "Free online study help for writing and study work, offered through TAFE SA's digital learning support page.",
+    "who": "All enrolled TAFE SA students",
+    "how": "Open the digital learning support page on the TAFE SA learning site and use the Studiosity link.",
+    "source": "https://learn.tafesa.edu.au/mod/page/view.php?id=411",
+    "checked": "2026-12-30",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-30"
+    },
+    "groups": [
+     "help-with-classes"
+    ]
    }
   ]
  },
@@ -1759,6 +2178,22 @@
     },
     "groups": [
      "health"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "A free university Microsoft 365 account and student email, which includes a free Microsoft 365 desktop software download.",
+    "who": "All Torrens University students",
+    "how": "Given with your student account; install steps for Windows and Mac are on the Student Hub.",
+    "source": "https://studenthub.torrens.edu.au/Hub/student-email",
+    "checked": "2026-12-30",
+    "link": {
+     "result": "free",
+     "day": "2026-12-30"
+    },
+    "groups": [
+     "office-notes-storage"
     ]
    }
   ]
@@ -1851,6 +2286,21 @@
     },
     "groups": [
      "legal-tax-money"
+    ]
+   },
+   {
+    "name": "Windows 10 Education and Office 365 Plus",
+    "category": "software",
+    "summary": "UC offers free Windows 10 Education and Office 365 Plus software access to students.",
+    "who": "University of Canberra students (eligibility not stated on the page)",
+    "source": "https://www.canberra.edu.au/future-students/life-at-uc/student-life",
+    "checked": "2026-12-30",
+    "link": {
+     "result": "free",
+     "day": "2026-12-30"
+    },
+    "groups": [
+     "office-notes-storage"
     ]
    }
   ]
@@ -2007,6 +2457,109 @@
     "groups": [
      "laptops-equipment"
     ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Free Microsoft 365 package for UQ students, including Word, Excel, PowerPoint, Outlook, OneDrive and Teams.",
+    "who": "Enrolled UQ students",
+    "how": "Follow the Getting started with Microsoft 365 guide on my.UQ.",
+    "limits": "Publisher and Access are for PC only. OneDrive and Outlook storage is 10GB each.",
+    "source": "https://my.uq.edu.au/information-and-services/information-technology/software-and-web-apps/microsoft-365-students/getting-started-microsoft-365",
+    "checked": "2026-12-30",
+    "link": {
+     "result": "free",
+     "day": "2026-12-30"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "MATLAB student licence",
+    "category": "software",
+    "summary": "MATLAB for UQ students, both on UQ computers and on personal computers under a student licence.",
+    "who": "Enrolled UQ students and staff",
+    "how": "Create a MathWorks account and install MATLAB with your UQ login, as the catalogue page explains.",
+    "limits": "Personal use on up to two computers, for teaching and non-commercial use in Australia. Home licences renew yearly.",
+    "source": "https://my.uq.edu.au/information-and-services/information-technology/software-and-web-apps/uq-software-catalogue/matlab",
+    "checked": "2026-12-30",
+    "link": {
+     "result": "free",
+     "day": "2026-12-30"
+    },
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "SPSS Statistics on UQ computers",
+    "category": "software",
+    "summary": "SPSS Statistics statistics software that UQ provides on its computers for students and staff.",
+    "who": "Enrolled UQ students (on UQ computers)",
+    "how": "Use it on any UQ computer. On a personal computer, request it through Digital Workspace.",
+    "limits": "Use on UQ-owned computers for teaching and non-commercial research. Off campus, connect to the VPN first.",
+    "source": "https://my.uq.edu.au/information-and-services/information-technology/software-and-web-apps/uq-software-catalogue/spss-statistics",
+    "checked": "2026-12-30",
+    "link": {
+     "result": "free",
+     "day": "2026-12-30"
+    },
+    "groups": [
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "Adobe software on UQ computers",
+    "category": "software",
+    "summary": "Adobe creative software that UQ funds centrally and makes free for authorised students on UQ computers.",
+    "who": "UQ students enrolled in a UQ program or course",
+    "how": "Use it in UQ labs, libraries and classrooms. Course coordinators can request home-use licences by IT request.",
+    "limits": "UQ-owned computers only, in labs, libraries and classrooms. No Creative Cloud on personal devices, except Adobe Express.",
+    "source": "https://my.uq.edu.au/information-and-services/information-technology/software-and-web-apps/uq-software-catalogue/adobe-software",
+    "checked": "2026-12-30",
+    "link": {
+     "result": "free",
+     "day": "2026-12-30"
+    },
+    "groups": [
+     "design-media"
+    ]
+   },
+   {
+    "name": "Breakfast and dinner from UQ Union",
+    "category": "food",
+    "summary": "The UQ Union runs Morning Marmalade free breakfasts and Kampus Kitchen free dinners for students across campuses.",
+    "who": "UQ students (bring student ID)",
+    "how": "Show your student ID at the Union food programs when they are running.",
+    "limits": "Times and locations change each semester. Check the UQ Union food page for current schedules.",
+    "source": "https://uqu.com.au/food-co-op/",
+    "checked": "2026-12-30",
+    "link": {
+     "result": "free",
+     "day": "2026-12-30"
+    },
+    "groups": [
+     "food"
+    ]
+   },
+   {
+    "name": "Counselling sessions",
+    "category": "health",
+    "summary": "Currently enrolled UQ students can get free, confidential counselling on any topic, in person, by Zoom or by phone.",
+    "who": "Currently enrolled UQ students located in Australia",
+    "how": "Self-refer and book through StudentHub or the UQ website. No Mental Health Plan needed.",
+    "limits": "10 free sessions each year.",
+    "source": "https://life.uq.edu.au/article/2025/02/counselling-services-whats-available-gatton-campus-2026",
+    "checked": "2026-12-30",
+    "link": {
+     "result": "free",
+     "day": "2026-12-30"
+    },
+    "groups": [
+     "health"
+    ]
    }
   ]
  },
@@ -2099,6 +2652,55 @@
     },
     "groups": [
      "help-with-classes"
+    ]
+   },
+   {
+    "name": "MathType equation editor",
+    "category": "software",
+    "summary": "Equation editor software that UniSQ students can install on their own personal computer.",
+    "who": "Currently enrolled UniSQ students",
+    "how": "Download from the free software and subscriptions page on the UniSQ site.",
+    "limits": "Non-commercial use only. Uninstall after you leave UniSQ. No ongoing UniSQ support.",
+    "source": "https://www.unisq.edu.au/current-students/services-and-support/ict-support/access-free-software",
+    "checked": "2026-12-30",
+    "link": {
+     "result": "free",
+     "day": "2026-12-30"
+    },
+    "groups": [
+     "other"
+    ]
+   },
+   {
+    "name": "UniSQ Zoom account",
+    "category": "software",
+    "summary": "UniSQ's video conferencing tool. Students get a free UniSQ Zoom account for online sessions and calls.",
+    "who": "UniSQ students",
+    "how": "Use the Zoom link on the UniSQ free software and subscriptions page.",
+    "source": "https://www.unisq.edu.au/current-students/services-and-support/ict-support/access-free-software",
+    "checked": "2026-12-30",
+    "link": {
+     "result": "free",
+     "day": "2026-12-30"
+    },
+    "groups": [
+     "other"
+    ]
+   },
+   {
+    "name": "Counselling sessions",
+    "category": "health",
+    "summary": "Confidential counselling with a UniSQ counsellor, in person, online or by phone.",
+    "who": "UniSQ students",
+    "limits": "Up to 10 sessions per year.",
+    "source": "https://www.unisq.edu.au/current-students/services-and-support/accessibility-wellbeing-and-equity/mental-health-and-wellbeing",
+    "checked": "2026-12-30",
+    "link": {
+     "result": "free",
+     "day": "2026-12-30"
+    },
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -2213,6 +2815,24 @@
     },
     "groups": [
      "health"
+    ]
+   },
+   {
+    "name": "Microsoft Copilot (university version)",
+    "category": "ai",
+    "summary": "Microsoft Copilot AI tool endorsed by the University of Sydney for students, used under its responsible AI guidelines.",
+    "who": "All University of Sydney students",
+    "how": "Sign in with your University account.",
+    "limits": "Use must follow the University's responsible AI guidelines.",
+    "source": "http://www.sydney.edu.au/students/it-support/student-it/apps.html",
+    "checked": "2026-12-30",
+    "link": {
+     "result": "free",
+     "day": "2026-12-30"
+    },
+    "groups": [
+     "office-notes-storage",
+     "ai-tools"
     ]
    }
   ]
@@ -2330,6 +2950,57 @@
     "groups": [
      "health"
     ]
+   },
+   {
+    "name": "MATLAB, Simulink and all toolboxes",
+    "category": "software",
+    "summary": "MATLAB, Simulink and all toolboxes, downloaded for home use through a MathWorks account linked to a UTS student email.",
+    "who": "UTS students with a @student.uts.edu.au email address",
+    "how": "Create a MathWorks account with your @student.uts.edu.au email, then download the software. It is also available through WorkSpace.",
+    "source": "https://www.uts.edu.au/for-students/current-students/managing-your-course/current-students-information-engineering-and-information-technology/software-download",
+    "checked": "2026-12-30",
+    "link": {
+     "result": "free",
+     "day": "2026-12-30"
+    },
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "Bluebird Pantry free food",
+    "category": "food",
+    "summary": "Free campus food pantry run by the UTS Student Association. Students can take 5 free items each week.",
+    "who": "Students facing financial hardship or food insecurity, at UTS Sydney campus",
+    "how": "Fill in the online form before the Sunday 11:59pm deadline. Bring your student ID and check in at the entrance on Wed or Thu, 12-2pm.",
+    "limits": "Runs only during semester. 5 free items per week. Registration closes every Sunday at 11:59pm.",
+    "source": "https://utsstudentsassociation.org.au/services/bluebird-and-night-owl-food-pantry",
+    "checked": "2026-12-30",
+    "link": {
+     "result": "free",
+     "day": "2026-12-30"
+    },
+    "groups": [
+     "food"
+    ]
+   },
+   {
+    "name": "Financial Support Grant",
+    "category": "other",
+    "summary": "Grant for work-integrated learning costs, course requirements or essential living costs. Successful applicants usually get up to $500.",
+    "who": "Local and international students with combined income up to $1,200 per fortnight and inadequate savings",
+    "how": "Apply through the UTS Financial Assistance Service.",
+    "limits": "Usually up to $500, depending on circumstances and documents. Income and savings criteria apply.",
+    "source": "https://www.uts.edu.au/current-students/support/financial-help/financial-assistance-programs",
+    "checked": "2026-12-30",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-30"
+    },
+    "groups": [
+     "other"
+    ]
    }
   ]
  },
@@ -2410,6 +3081,40 @@
     },
     "groups": [
      "laptops-equipment"
+    ]
+   },
+   {
+    "name": "Academic Skills Centre advice",
+    "category": "learning",
+    "summary": "Free advice, workshops and resources from Academic Skills Advisers on study techniques, time management and writing.",
+    "who": "UWA students",
+    "how": "Drop in at Reid Library, Level 1, or book a one-to-one appointment.",
+    "limits": "Drop-in sessions run Tue to Thu, 10am-12pm. One-to-one appointments need booking.",
+    "source": "https://www.uwa.edu.au/students/Support-Services/Academic-support",
+    "checked": "2026-12-30",
+    "link": {
+     "result": "free",
+     "day": "2026-12-30"
+    },
+    "groups": [
+     "help-with-classes"
+    ]
+   },
+   {
+    "name": "SOS Emergency Grant",
+    "category": "other",
+    "summary": "A grant for unexpected education-related expenses when a student faces sudden financial hardship. It is not a loan.",
+    "who": "Currently enrolled onshore students with exceptional, unforeseen financial hardship and documents",
+    "how": "Apply through UWA's SOS Emergency Grant process after seeking other assistance.",
+    "limits": "Cannot be used to pay tuition fees.",
+    "source": "https://www.uwa.edu.au/students/support/financial-assistance",
+    "checked": "2026-12-30",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-30"
+    },
+    "groups": [
+     "other"
     ]
    }
   ]
@@ -2612,6 +3317,91 @@
     "groups": [
      "health"
     ]
+   },
+   {
+    "name": "Autodesk education software",
+    "category": "software",
+    "summary": "Autodesk design and CAD software such as 3D modelling and animation tools, for learning and research.",
+    "who": "UNSW students, for non-commercial learning and research only",
+    "how": "Create an Autodesk Education account with your UNSW email, pick Student and choose UNSW as the institution.",
+    "limits": "Non-commercial learning and research only.",
+    "source": "https://www.unsw.edu.au/myit/services/software-applications/software-study",
+    "checked": "2026-12-30",
+    "link": {
+     "result": "free",
+     "day": "2026-12-30"
+    },
+    "groups": [
+     "engineering-architecture"
+    ]
+   },
+   {
+    "name": "ChemDraw",
+    "category": "software",
+    "summary": "Chemistry drawing and analysis software for students.",
+    "who": "UNSW students, for non-commercial learning and research",
+    "how": "Submit the UNSW ChemDraw request form, then set your password from the email sent through Signals.",
+    "limits": "Non-commercial use only. You must uninstall it if you leave UNSW.",
+    "source": "https://www.unsw.edu.au/myit/services/software-applications/software-study",
+    "checked": "2026-12-30",
+    "link": {
+     "result": "free",
+     "day": "2026-12-30"
+    },
+    "groups": [
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "EndNote reference manager",
+    "category": "software",
+    "summary": "Reference management software for organising citations, in versions 21 and 25.",
+    "who": "UNSW students, for non-commercial learning and research",
+    "how": "Sign in with your zID and password to download from the links on the page. Version 25 needs a serial key from the software licensing page.",
+    "limits": "Non-commercial use only. Uninstall if you leave UNSW. The school advises against keeping databases in cloud-synced folders.",
+    "source": "https://www.unsw.edu.au/myit/services/software-applications/software-study",
+    "checked": "2026-12-30",
+    "link": {
+     "result": "free",
+     "day": "2026-12-30"
+    },
+    "groups": [
+     "writing-languages-humanities"
+    ]
+   },
+   {
+    "name": "Sydney Morning Herald digital access",
+    "category": "news",
+    "summary": "Free digital access to Sydney Morning Herald news, food, travel and culture content through its app.",
+    "who": "UNSW students and staff",
+    "how": "Register through the campus access link on the page (smh.com.au/campus-access/unsw) to activate the subscription.",
+    "limits": "App access.",
+    "source": "https://www.inside.unsw.edu.au/campus-culture/free-access-the-sydney-morning-herald-students-and-staff",
+    "checked": "2026-12-30",
+    "link": {
+     "result": "free",
+     "day": "2026-12-30"
+    },
+    "groups": [
+     "writing-languages-humanities"
+    ]
+   },
+   {
+    "name": "News Corp Australia digital papers",
+    "category": "news",
+    "summary": "Digital access to News Corp mastheads such as The Australian and The Daily Telegraph, through a campus deal.",
+    "who": "UNSW students and staff",
+    "how": "Register through the link in the UNSW article to activate a subscription.",
+    "limits": "Digital titles only, not print.",
+    "source": "https://www.unsw.edu.au/newsroom/news/2026/09/unsw-students-and-staff-have-unlimited-access-to-the-australian",
+    "checked": "2026-12-30",
+    "link": {
+     "result": "free",
+     "day": "2026-12-30"
+    },
+    "groups": [
+     "writing-languages-humanities"
+    ]
    }
   ]
  },
@@ -2724,6 +3514,74 @@
     "groups": [
      "health"
     ]
+   },
+   {
+    "name": "VUSU Pantry free groceries",
+    "category": "food",
+    "summary": "A student pantry at Footscray Park that gives out free groceries and essential items.",
+    "who": "Not stated on the page",
+    "how": "Visit the VUSU Pantry at Footscray Park, Building M, during opening hours.",
+    "limits": "Footscray Park, Building M. Open Mondays and Wednesdays, 11am to 1pm.",
+    "source": "https://www.vu.edu.au/current-students/advice-support/cost-of-living-financial-support",
+    "checked": "2026-12-30",
+    "link": {
+     "result": "free",
+     "day": "2026-12-30"
+    },
+    "groups": [
+     "food"
+    ]
+   },
+   {
+    "name": "SecondBite free frozen meal packs",
+    "category": "food",
+    "summary": "Free healthy frozen meals to eat at home, provided through a partnership with SecondBite.",
+    "who": "Current VU students in Melbourne",
+    "how": "Collect from Footscray Park Campus. No registration needed. Show your VU Student ID.",
+    "limits": "You must pick up your own meals unless you are unwell and nominate someone. Numbers depend on demand.",
+    "source": "https://www.vu.edu.au/student-experience/advice-support/cost-of-living-financial-support/free-meals-for-vu-students",
+    "checked": "2026-12-30",
+    "link": {
+     "result": "free",
+     "day": "2026-12-30"
+    },
+    "groups": [
+     "food"
+    ]
+   },
+   {
+    "name": "Period products on campus",
+    "category": "health",
+    "summary": "Free period products in vending machines and women's bathrooms at VU campuses.",
+    "who": "Students and others using the listed bathrooms",
+    "how": "Use the vending machines or women's rooms listed for your campus.",
+    "limits": "Only available at the listed bathrooms and vending machines.",
+    "source": "https://www.vu.edu.au/current-students/advice-support/cost-of-living-financial-support",
+    "checked": "2026-12-30",
+    "link": {
+     "result": "free",
+     "day": "2026-12-30"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "Campus shuttle bus",
+    "category": "transport",
+    "summary": "Free shuttle buses from train stations to VU campuses at Footscray and St Albans.",
+    "who": "Not stated on the page",
+    "how": "Catch the shuttle from Footscray Train Station to Footscray Park, or from St Albans Station to St Albans Campus.",
+    "limits": "Only two routes are listed.",
+    "source": "https://www.vu.edu.au/current-students/advice-support/cost-of-living-financial-support",
+    "checked": "2026-12-30",
+    "link": {
+     "result": "free",
+     "day": "2026-12-30"
+    },
+    "groups": [
+     "getting-around"
+    ]
    }
   ]
  },
@@ -2832,6 +3690,59 @@
     },
     "groups": [
      "health"
+    ]
+   },
+   {
+    "name": "Western Pantry food",
+    "category": "food",
+    "summary": "A campus food pantry giving fresh produce, pantry staples and hygiene products to students who need them.",
+    "who": "Western Sydney University students facing financial challenges",
+    "how": "Visit the Kingswood campus pantry during opening hours",
+    "limits": "Kingswood pantry opens Wednesdays 9am to 1pm in Autumn and Spring sessions (per a 2025 article). Stock varies.",
+    "source": "https://www.westernsydney.edu.au/news-centre/stories/2025/western-pantry-a-lifeline-for-students",
+    "checked": "2026-12-30",
+    "link": {
+     "result": "free",
+     "day": "2026-12-30"
+    },
+    "groups": [
+     "food"
+    ]
+   },
+   {
+    "name": "Community Breakfasts on campus",
+    "category": "food",
+    "summary": "Free community breakfasts served on Western Sydney University campuses during teaching sessions.",
+    "who": "Western Sydney University students",
+    "how": "Go to the community breakfast on your campus during session",
+    "limits": "Runs during session only.",
+    "source": "https://www.westernsydney.edu.au/currentstudents/current_students/services_and_facilities/student_welfare_services2/financial_support",
+    "checked": "2026-12-30",
+    "link": {
+     "result": "free",
+     "day": "2026-12-30"
+    },
+    "groups": [
+     "food"
+    ]
+   },
+   {
+    "name": "LinkedIn Learning courses",
+    "category": "learning",
+    "summary": "Online training courses from LinkedIn Learning that students can use to build learning and job skills.",
+    "who": "Enrolled Western Sydney University students",
+    "how": "Use your student login to access LinkedIn Learning",
+    "limits": "Available while you are enrolled.",
+    "source": "https://www.westernsydney.edu.au/orientation/new-student-hub/student-services/it-survival-guide",
+    "checked": "2026-12-30",
+    "link": {
+     "result": "free",
+     "day": "2026-12-30"
+    },
+    "groups": [
+     "business",
+     "help-with-classes",
+     "job-hunting"
     ]
    }
   ]
@@ -6309,6 +7220,39 @@
     "groups": [
      "getting-around"
     ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "The full MS Office suite of programs, installed on your own devices.",
+    "who": "Edinburgh Napier students",
+    "how": "Install the apps through your Office 365 account.",
+    "limits": "Can be installed on up to 5 personal devices.",
+    "source": "https://my.napier.ac.uk/it-support/how-do-i/software",
+    "checked": "2026-12-30",
+    "link": {
+     "result": "free",
+     "day": "2026-12-30"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Autodesk software (Inventor, AutoCAD and more)",
+    "category": "software",
+    "summary": "Free download of Autodesk software such as Inventor and AutoCAD, for use from home.",
+    "who": "Edinburgh Napier students",
+    "how": "Download from the Napier IT software page using your university email.",
+    "source": "https://my.napier.ac.uk/it-support/how-do-i/software",
+    "checked": "2026-12-30",
+    "link": {
+     "result": "free",
+     "day": "2026-12-30"
+    },
+    "groups": [
+     "engineering-architecture"
+    ]
    }
   ]
  },
@@ -6373,6 +7317,22 @@
     },
     "groups": [
      "getting-around"
+    ]
+   },
+   {
+    "name": "Avid Media Composer home licence",
+    "category": "software",
+    "summary": "Free one-year home licence for Avid Media Composer video editing software, renewed each academic year.",
+    "who": "Futureworks students on listed degree courses; eligibility not stated",
+    "limits": "One-year subscription, renewed each academic year.",
+    "source": "https://futureworks.ac.uk/course/film-editing-degree-manchester/",
+    "checked": "2026-12-30",
+    "link": {
+     "result": "free",
+     "day": "2026-12-30"
+    },
+    "groups": [
+     "other"
     ]
    }
   ]
@@ -6618,6 +7578,40 @@
     "groups": [
      "laptops-equipment"
     ]
+   },
+   {
+    "name": "LinkedIn Learning",
+    "category": "learning",
+    "summary": "Online video courses on many work and technology skills, provided free to Keele students through the university.",
+    "who": "Keele students and staff with a Keele email address",
+    "how": "Log in to LinkedIn Learning with your Keele email address.",
+    "source": "https://www.keele.ac.uk/it/training/",
+    "checked": "2026-12-30",
+    "link": {
+     "result": "free",
+     "day": "2026-12-30"
+    },
+    "groups": [
+     "business",
+     "help-with-classes",
+     "job-hunting"
+    ]
+   },
+   {
+    "name": "Libby eBooks and eMagazines",
+    "category": "library",
+    "summary": "Free eBooks, audiobooks and magazines from the library, read through the Libby app or website.",
+    "who": "Keele students and staff with a Keele email address",
+    "how": "Sign in to Libby with your Keele University email address and password.",
+    "source": "https://www.keele.ac.uk/library/usingthelibrary/onlineresources/atozofonlineresources/",
+    "checked": "2026-12-30",
+    "link": {
+     "result": "free",
+     "day": "2026-12-30"
+    },
+    "groups": [
+     "books-library"
+    ]
    }
   ]
  },
@@ -6681,6 +7675,25 @@
     },
     "groups": [
      "laptops-equipment"
+    ]
+   },
+   {
+    "name": "AppsAnywhere software library",
+    "category": "software",
+    "summary": "Lancaster's portal for launching free and site-licensed software, with hundreds of titles such as SPSS and Adobe products.",
+    "who": "Lancaster University members",
+    "how": "Open the AppsAnywhere portal and launch the title you need.",
+    "limits": "Off campus some software needs the VPN or MyLab; MyDesktop gives a virtual PC for some titles.",
+    "source": "https://www.lancaster.ac.uk/embed-digital/digital-essentials/accessing-software-and-it-equipment/",
+    "checked": "2026-12-30",
+    "link": {
+     "result": "free",
+     "day": "2026-12-30"
+    },
+    "groups": [
+     "design-media",
+     "science-maths-data",
+     "office-notes-storage"
     ]
    }
   ]
@@ -7304,6 +8317,41 @@
     "groups": [
      "health"
     ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Newcastle students can install Microsoft Office 365 Pro Plus on their own devices at no cost.",
+    "who": "Newcastle University students, through Microsoft's Student Benefit programme",
+    "how": "Get it from the university IT Service student software page.",
+    "source": "https://services.ncl.ac.uk/itservice/core-services/softwaredeals/student/",
+    "checked": "2026-12-30",
+    "link": {
+     "result": "free",
+     "day": "2026-12-30"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Site-licensed software marked free (MATLAB, SPSS, NVivo)",
+    "category": "software",
+    "summary": "Newcastle offers free copies of several research and statistics programmes, such as MATLAB, SPSS Statistics and NVivo.",
+    "who": "Newcastle University students",
+    "how": "Check the university IT Service student software page for the copy you need.",
+    "limits": "Only titles marked free are free. Origin Pro is for SAgE faculty students only. Adobe Creative Cloud is discounted, not free.",
+    "source": "https://services.ncl.ac.uk/itservice/core-services/softwaredeals/student/",
+    "checked": "2026-12-30",
+    "link": {
+     "result": "free",
+     "day": "2026-12-30"
+    },
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data",
+     "writing-languages-humanities"
+    ]
    }
   ]
  },
@@ -7327,6 +8375,55 @@
     },
     "groups": [
      "health"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Office 365 apps that Northumbria students can use for free while they are studying at the university.",
+    "who": "Northumbria students while studying",
+    "how": "Sign in with your Northumbria email address and password.",
+    "limits": "Install on up to five personal devices. Access ends when you stop studying.",
+    "source": "https://www.northumbria.ac.uk/about-us/university-services/it-services/student-digital-induction/office/",
+    "checked": "2026-12-30",
+    "link": {
+     "result": "free",
+     "day": "2026-12-30"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Adobe Express Premium app",
+    "category": "software",
+    "summary": "Adobe Express Premium app and online version, free for Northumbria students to install and use.",
+    "who": "Current Northumbria students",
+    "how": "Sign in with your university email address.",
+    "limits": "Only while you are a current student.",
+    "source": "https://www.northumbria.ac.uk/about-us/university-services/it-services/student-digital-induction/adobe/",
+    "checked": "2026-12-30",
+    "link": {
+     "result": "free",
+     "day": "2026-12-30"
+    },
+    "groups": [
+     "design-media"
+    ]
+   },
+   {
+    "name": "Claude for Education access",
+    "category": "ai",
+    "summary": "Northumbria offers students free access to Claude for Education, an AI platform built by Anthropic.",
+    "who": "Northumbria students",
+    "source": "https://www.northumbria.ac.uk/about-us/news-events/news/results-day-2026/",
+    "checked": "2026-12-30",
+    "link": {
+     "result": "free",
+     "day": "2026-12-30"
+    },
+    "groups": [
+     "ai-tools"
     ]
    }
   ]
@@ -7456,6 +8553,54 @@
     "groups": [
      "laptops-equipment"
     ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Word, Excel, PowerPoint, Teams, OneDrive and more, available through the cloud. Can also be installed on personal devices.",
+    "who": "Registered Roehampton students",
+    "how": "Install on your own devices as a registered student.",
+    "source": "https://www.roehampton.ac.uk/student-support/cost-of-living/",
+    "checked": "2026-12-30",
+    "link": {
+     "result": "free",
+     "day": "2026-12-30"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Adobe Creative Cloud",
+    "category": "software",
+    "summary": "The full Adobe Creative Cloud suite of apps, usable on campus and at home.",
+    "who": "All Roehampton students",
+    "source": "https://www.roehampton.ac.uk/study/undergraduate-courses/film-production/",
+    "checked": "2026-12-30",
+    "link": {
+     "result": "free",
+     "day": "2026-12-30"
+    },
+    "groups": [
+     "design-media"
+    ]
+   },
+   {
+    "name": "SPSS statistics software",
+    "category": "software",
+    "summary": "Statistics software that students can download to their own computer from the ServiceDesk download page.",
+    "who": "Roehampton staff and students",
+    "how": "Download from the SPSS download page on the Roehampton ServiceDesk, then enter the license code.",
+    "limits": "The license code is updated yearly and must be entered after installation.",
+    "source": "https://libraryfaqs.roehampton.ac.uk/faq/229568",
+    "checked": "2026-12-30",
+    "link": {
+     "result": "free",
+     "day": "2026-12-30"
+    },
+    "groups": [
+     "science-maths-data"
+    ]
    }
   ]
  },
@@ -7479,6 +8624,72 @@
     },
     "groups": [
      "getting-around"
+    ]
+   },
+   {
+    "name": "Emergency Hardship Fund",
+    "category": "other",
+    "summary": "Money support for enrolled students who have a sudden change in circumstances that causes financial difficulty.",
+    "who": "Enrolled RCA students who had an unforeseen change in circumstances after starting their programme",
+    "how": "Details are on the RCA intranet for enrolled students.",
+    "limits": "Eligibility applies.",
+    "source": "https://www.rca.ac.uk/study/the-rca-experience/living-costs/",
+    "checked": "2026-12-30",
+    "link": {
+     "result": "free",
+     "day": "2026-12-30"
+    },
+    "groups": [
+     "other"
+    ]
+   },
+   {
+    "name": "Materials Fund",
+    "category": "other",
+    "summary": "Support for low-income students with course materials or project-related travel costs.",
+    "who": "RCA students on low incomes",
+    "how": "Details are on the RCA intranet for enrolled students.",
+    "limits": "Only for low-income students.",
+    "source": "https://www.rca.ac.uk/study/the-rca-experience/living-costs/",
+    "checked": "2026-12-30",
+    "link": {
+     "result": "free",
+     "day": "2026-12-30"
+    },
+    "groups": [
+     "other"
+    ]
+   },
+   {
+    "name": "Cost of Living Fund food vouchers",
+    "category": "food",
+    "summary": "Supermarket vouchers and other practical help for students in financial need, run with the RCA Students' Union.",
+    "who": "RCA students in financial need",
+    "how": "Not stated on the page.",
+    "source": "https://www.rca.ac.uk/study/the-rca-experience/living-costs/",
+    "checked": "2026-12-30",
+    "link": {
+     "result": "free",
+     "day": "2026-12-30"
+    },
+    "groups": [
+     "food"
+    ]
+   },
+   {
+    "name": "Adobe Creative Cloud",
+    "category": "software",
+    "summary": "Adobe Creative Cloud creative software that RCA students can use.",
+    "who": "RCA students",
+    "how": "Not stated on the page.",
+    "source": "https://www.rca.ac.uk/study/the-rca-experience/living-costs/",
+    "checked": "2026-12-30",
+    "link": {
+     "result": "free",
+     "day": "2026-12-30"
+    },
+    "groups": [
+     "design-media"
     ]
    }
   ]
@@ -7957,6 +9168,21 @@
     "groups": [
      "health"
     ]
+   },
+   {
+    "name": "Digital Inclusion laptop loan",
+    "category": "hardware",
+    "summary": "Long-term loan of a GSA laptop so students can study online when they cannot get equipment themselves.",
+    "who": "Students facing financial hardship, digital exclusion or similar circumstances.",
+    "source": "https://www.gsa.ac.uk/study-at-the-gsa/student-support",
+    "checked": "2026-12-30",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-30"
+    },
+    "groups": [
+     "laptops-equipment"
+    ]
    }
   ]
  },
@@ -8004,6 +9230,23 @@
     },
     "groups": [
      "getting-around"
+    ]
+   },
+   {
+    "name": "RGU SPORT free student membership",
+    "category": "health",
+    "summary": "A free RGU SPORT membership with unlimited access to the gym, swimming pool and group exercise classes.",
+    "who": "Current full or part-time RGU students; short, access and single-module course students do not qualify",
+    "how": "Complete enrolment, wait 24 hours, then take out the membership online.",
+    "limits": "Must be renewed online each academic year. You must sign in for each visit.",
+    "source": "https://www.rgu.ac.uk/rgusport/free-student-membership",
+    "checked": "2026-12-30",
+    "link": {
+     "result": "free",
+     "day": "2026-12-30"
+    },
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -8201,6 +9444,72 @@
      "help-with-classes",
      "job-hunting"
     ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Students can download Microsoft Office 365 at no cost and install it on their own device.",
+    "who": "Students with a University of Bath account.",
+    "how": "Use the Office 365 download guide in the university IT student pages.",
+    "source": "https://www.bath.ac.uk/guides/setting-up-your-it-as-a-student/",
+    "checked": "2026-12-30",
+    "link": {
+     "result": "free",
+     "day": "2026-12-30"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Secure Downloads software area",
+    "category": "software",
+    "summary": "University download area where you can get free software and software keys with your University login.",
+    "who": "University students and staff. What you can get depends on your job or course.",
+    "how": "Sign in with your University login and look under Available Downloads.",
+    "limits": "The software you can download will depend on your University job or course.",
+    "source": "https://www.bath.ac.uk/services/secure-downloads/",
+    "checked": "2026-12-30",
+    "link": {
+     "result": "free",
+     "day": "2026-12-30"
+    },
+    "groups": [
+     "other"
+    ]
+   },
+   {
+    "name": "PressReader newspapers and magazines",
+    "category": "news",
+    "summary": "Read thousands of magazines and newspapers from around the world in the PressReader app, at no cost.",
+    "who": "Students at the University of Bath.",
+    "how": "Download the PressReader App.",
+    "source": "https://www.bath.ac.uk/campaigns/considering-the-cost-of-studying-at-university/",
+    "checked": "2026-12-30",
+    "link": {
+     "result": "free",
+     "day": "2026-12-30"
+    },
+    "groups": [
+     "writing-languages-humanities"
+    ]
+   },
+   {
+    "name": "Learning on Screen (TV and radio)",
+    "category": "learning",
+    "summary": "On-demand TV and radio for education, free to use with your University of Bath login.",
+    "who": "Bath students and staff with a University of Bath account.",
+    "how": "Log in with your University of Bath account.",
+    "limits": "Provided for education use.",
+    "source": "https://www.bath.ac.uk/campaigns/considering-the-cost-of-studying-at-university/",
+    "checked": "2026-12-30",
+    "link": {
+     "result": "free",
+     "day": "2026-12-30"
+    },
+    "groups": [
+     "help-with-classes"
+    ]
    }
   ]
  },
@@ -8265,6 +9574,58 @@
     "groups": [
      "engineering-architecture",
      "science-maths-data"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Word, Excel, PowerPoint, Outlook, OneNote and OneDrive for Business desktop apps for personal devices.",
+    "who": "University of Bristol students",
+    "limits": "Installs on up to five personally owned devices.",
+    "source": "https://www.bristol.ac.uk/students/support/it/software-and-online-resources/",
+    "checked": "2026-12-30",
+    "link": {
+     "result": "free",
+     "day": "2026-12-30"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "NVivo qualitative analysis",
+    "category": "software",
+    "summary": "NVivo software for analysing qualitative data, downloadable through the university SharePoint site.",
+    "who": "University of Bristol students (page does not say if all students or only research students)",
+    "how": "Download from the University of Bristol SharePoint site and sign in with your university login.",
+    "source": "http://www.bristol.ac.uk/doctoral-college/ppd/working-with-data/",
+    "checked": "2026-12-30",
+    "link": {
+     "result": "free",
+     "day": "2026-12-30"
+    },
+    "groups": [
+     "science-maths-data",
+     "writing-languages-humanities"
+    ]
+   },
+   {
+    "name": "Equipment loans",
+    "category": "hardware",
+    "summary": "Free loans of equipment such as VR headsets, a 360 camera and 3D scanners from the Digital Scholarship team.",
+    "who": "UoB students, plus staff and approved research partners",
+    "how": "Request through the online booking form, as far in advance as possible.",
+    "limits": "Standard loan is up to 5 days. Some items need an induction first.",
+    "source": "https://digitalscholarship.blogs.bristol.ac.uk/equipment/",
+    "checked": "2026-12-30",
+    "link": {
+     "result": "free",
+     "day": "2026-12-30"
+    },
+    "groups": [
+     "design-media",
+     "engineering-architecture",
+     "laptops-equipment"
     ]
    }
   ]
@@ -8497,6 +9858,25 @@
     "groups": [
      "office-notes-storage"
     ]
+   },
+   {
+    "name": "LinkedIn Learning courses",
+    "category": "learning",
+    "summary": "Online courses on business, creative and technical skills, free with your university login.",
+    "who": "Students who finish the university registration process",
+    "how": "Log in with your university username and password on the LinkedIn Learning page.",
+    "limits": "Access is removed when you leave the university.",
+    "source": "https://www.cumbria.ac.uk/support-package/",
+    "checked": "2026-12-30",
+    "link": {
+     "result": "free",
+     "day": "2026-12-30"
+    },
+    "groups": [
+     "business",
+     "help-with-classes",
+     "job-hunting"
+    ]
    }
   ]
  },
@@ -8520,6 +9900,23 @@
     },
     "groups": [
      "office-notes-storage"
+    ]
+   },
+   {
+    "name": "TalkCampus app support",
+    "category": "health",
+    "summary": "A free app giving University of Derby students instant support for wellbeing, alongside the university's own services.",
+    "who": "University of Derby students aged 16 and over",
+    "how": "Download the TalkCampus app",
+    "limits": "For students aged 16 and over only.",
+    "source": "https://www.derby.ac.uk/study/student-support/health-and-wellbeing/mental-health/",
+    "checked": "2026-12-30",
+    "link": {
+     "result": "free",
+     "day": "2026-12-30"
+    },
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -8949,6 +10346,38 @@
     "groups": [
      "ai-tools"
     ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft Office apps that Kent students can use free through their Kent IT account.",
+    "who": "University of Kent students",
+    "how": "Use your Kent IT account (Kent email login).",
+    "source": "https://student.kent.ac.uk/studies/tech-and-software-for-online-study",
+    "checked": "2026-12-30",
+    "link": {
+     "result": "free",
+     "day": "2026-12-30"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "1TB cloud storage",
+    "category": "cloud",
+    "summary": "1TB of cloud storage for Kent students, through the Kent IT account.",
+    "who": "University of Kent students",
+    "how": "Available through your Kent IT account.",
+    "source": "https://student.kent.ac.uk/studies/tech-and-software-for-online-study",
+    "checked": "2026-12-30",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-30"
+    },
+    "groups": [
+     "other"
+    ]
    }
   ]
  },
@@ -9136,6 +10565,40 @@
     },
     "groups": [
      "office-notes-storage"
+    ]
+   },
+   {
+    "name": "LinkedIn Learning",
+    "category": "learning",
+    "summary": "Online video courses on software and professional skills, free for current University of Liverpool staff and students.",
+    "who": "All current University of Liverpool staff and students",
+    "limits": "Free access ends after you graduate. Connect a personal LinkedIn profile to keep your learning history.",
+    "source": "https://libguides.liverpool.ac.uk/knowhow/linkedinlearning",
+    "checked": "2026-12-30",
+    "link": {
+     "result": "free",
+     "day": "2026-12-30"
+    },
+    "groups": [
+     "business",
+     "help-with-classes",
+     "job-hunting"
+    ]
+   },
+   {
+    "name": "SAS statistical software",
+    "category": "software",
+    "summary": "SAS statistical analysis software, available free from university applications or on teaching PCs.",
+    "who": "University students and staff, on university computers",
+    "how": "Use Install University Applications or a Teaching Centre PC.",
+    "source": "https://www.liverpool.ac.uk/it/software/software-downloads/",
+    "checked": "2026-12-30",
+    "link": {
+     "result": "free",
+     "day": "2026-12-30"
+    },
+    "groups": [
+     "science-maths-data"
     ]
    }
   ]
@@ -9411,6 +10874,24 @@
     },
     "groups": [
      "laptops-equipment"
+    ]
+   },
+   {
+    "name": "First Microsoft certification exam attempt",
+    "category": "career",
+    "summary": "The university has agreed with Microsoft that students get a free first attempt at a Microsoft certification exam.",
+    "who": "University of Nottingham students",
+    "how": "See the Library digital skills page for how to book the exam.",
+    "limits": "Only the first exam attempt is free.",
+    "source": "https://www.nottingham.ac.uk/library/studying/digital/",
+    "checked": "2026-12-30",
+    "link": {
+     "result": "free",
+     "day": "2026-12-30"
+    },
+    "groups": [
+     "office-notes-storage",
+     "job-hunting"
     ]
    }
   ]

@@ -1,19 +1,23 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # University of Canberra
 
-**5 offers** · [School website](https://www.canberra.edu.au) · [All schools in Australia](../AU.md) · [Edit this school](../../schools/AU/university-of-canberra.toml)
+**6 offers** · [School website](https://www.canberra.edu.au) · [All schools in Australia](../AU.md) · [Edit this school](../../schools/AU/university-of-canberra.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 1
+## Software and subscriptions · 2
 
-[Adobe Express and Creative Cloud](https://www.canberra.edu.au/library)
+[Adobe Express and Creative Cloud](https://www.canberra.edu.au/library), [Windows 10 Education and Office 365 Plus](https://www.canberra.edu.au/future-students/life-at-uc/student-life)
 
 Details for each one are under its field below.
 
 ## Design, art, film and media · 1
 
 - **[Adobe Express and Creative Cloud](https://www.canberra.edu.au/library)**: Adobe Express for everyone, with Creative Cloud on request for creative disciplines. Creative Cloud has to be requested and is aimed at creative disciplines. Staff get Creative Cloud directly; only students in creative disciplines need to request it. Follow the Adobe links on the library page. *For: Students and staff.* Checked 2026-12-30 ✅
+
+## Papers, notes and storage · 1
+
+- **[Windows 10 Education and Office 365 Plus](https://www.canberra.edu.au/future-students/life-at-uc/student-life)**: UC offers free Windows 10 Education and Office 365 Plus software access to students. *For: University of Canberra students (eligibility not stated on the page).* Checked 2026-12-30 ✅
 
 ## Food · 1
 

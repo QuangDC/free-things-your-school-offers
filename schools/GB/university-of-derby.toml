@@ -10,3 +10,13 @@ who = "Students."
 source = "https://www.derby.ac.uk/services/its/student-computers-and-pc--laptop-recommendations/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "TalkCampus app support"
+category = "health"
+summary = "A free app giving University of Derby students instant support for wellbeing, alongside the university's own services."
+who = "University of Derby students aged 16 and over"
+how = "Download the TalkCampus app"
+limits = "For students aged 16 and over only."
+source = "https://www.derby.ac.uk/study/student-support/health-and-wellbeing/mental-health/"
+checked = 2026-12-30

@@ -3,7 +3,7 @@
 
 **Good for:** Someone to talk to, check-ups, a place to exercise, period products.
 
-909 offers · 773 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+916 offers · 778 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## United States · 655 schools
 
@@ -663,30 +663,33 @@
 - **YTI Career Institute**: [Counselling](https://yti.edu/student-life/) 🤖
 - **Yuba College**: [TimelyCare](https://yc.yccd.edu/student/dustys-food-pantry/timelycare/) 🤖
 
-## Australia · 20 schools
+## Australia · 23 schools
 
 - **Adelaide University**: [Counselling on campus, online or by phone](https://adelaideuni.edu.au/students/student-services/health-and-wellbeing/)
 - **Bond University**: [Counselling](https://bond.edu.au/current-students/services-support) 🤖
 - **Charles Darwin University**: [Student counselling](https://www.cdu.edu.au/current-students/life-health-wellbeing/counselling)
-- **Federation University Australia**: [TalkCampus](https://www.federation.edu.au/students/wellbeing/mental-health-and-counselling-support/get-peer-support-on-talkcampus/) 🤖
+- **Federation University Australia**: [TalkCampus](https://www.federation.edu.au/students/wellbeing/mental-health-and-counselling-support/get-peer-support-on-talkcampus/) 🤖, [Short-term counselling](https://www.federation.edu.au/students/wellbeing/mental-health-and-counselling-support/talk-to-a-counsellor-about-your-wellbeing/)
 - **Flinders University**: [Counselling](https://students.flinders.edu.au/) 🤖
 - **Holmesglen Institute**: [Counselling and wellbeing support](https://www.holmesglen.edu.au/current-students/student-support/personal-support)
 - **Monash University**: [Free pads and tampons on campus](https://msa.monash.edu/support/food-and-essentials/)
 - **Murdoch University**: [Counselling](https://www.murdoch.edu.au/explore/facilities/health-wellbeing/caladenia-counselling) 🤖
+- **North Metropolitan TAFE**: [Counselling sessions (Student Assistance Program)](https://www.northmetrotafe.wa.edu.au/supporting-student-mental-health-and-wellbeing)
 - **Royal Melbourne Institute of Technology**: [Counselling](https://www.rmit.edu.au/students/support-services/international-students) 🤖
 - **TAFE Queensland**: [Student counselling](https://tafeqld.edu.au/current-students/support-services)
 - **Torrens University Australia**: [Counselling](https://studenthub.torrens.edu.au/Hub/Support/Counselling) 🤖
 - **University of Canberra**: [Psychology services](https://www.canberra.edu.au/future-students/study-at-uc/international/international-student-experience-at-uc/make-your-experience-affordable)
+- **University of Queensland**: [Counselling sessions](https://life.uq.edu.au/article/2025/02/counselling-services-whats-available-gatton-campus-2026)
+- **University of Southern Queensland**: [Counselling sessions](https://www.unisq.edu.au/current-students/services-and-support/accessibility-wellbeing-and-equity/mental-health-and-wellbeing)
 - **University of Sydney**: [Counselling](https://www.sydney.edu.au/study/student-life/student-support.html) 🤖
 - **University of Tasmania**: [Financial counselling with Anglicare](https://tusa.org.au/financial-counselling/)
 - **University of Technology Sydney**: [Counselling](https://www.uts.edu.au/for-students/new-students) 🤖
 - **University of Western Australia**: [Free fruit, snacks and period products](https://www.uwa.edu.au/students/support/financial-assistance)
 - **University of Wollongong**: [Period products](https://www.uow.edu.au/library/students/) 🤖
 - **UNSW Sydney**: [Counselling](https://www.unsw.edu.au/student/support/health-wellbeing/mental-health/counselling) 🤖
-- **Victoria University**: [Counselling](https://www.vu.edu.au/student-experience/advice-support/counselling-mental-health) 🤖
+- **Victoria University**: [Counselling](https://www.vu.edu.au/student-experience/advice-support/counselling-mental-health) 🤖, [Period products on campus](https://www.vu.edu.au/current-students/advice-support/cost-of-living-financial-support)
 - **Western Sydney University**: [Counselling](https://www.westernsydney.edu.au/future/student-life/counselling-service) 🤖
 
-## United Kingdom · 41 schools
+## United Kingdom · 43 schools
 
 - **Abertay University Dundee**: [Counselling](https://www.abertay.ac.uk/life/student-support-and-services/counselling-and-mental-health/) 🤖, [Period products](https://www.abertay.ac.uk/life/student-support-and-services/cost-of-living/) 🤖
 - **Anglia Ruskin University**: [Counselling](https://www.aru.ac.uk/student-life/preparing-for-study/starting-your-course) 🤖
@@ -711,10 +714,12 @@
 - **St Mary's University**: [Counselling](https://www.stmarys.ac.uk/student-life/support) 🤖
 - **Teesside University**: [Sports therapy, massage and rehabilitation clinic](https://www.tees.ac.uk/schools/shls/rehabilitation.cfm), [Counselling](https://www.tees.ac.uk/sections/stud/counselling.cfm) 🤖
 - **The Glasgow School of Art**: [Counselling](https://www.gsa.ac.uk/study-at-the-gsa/student-support) 🤖
+- **The Robert Gordon University**: [RGU SPORT free student membership](https://www.rgu.ac.uk/rgusport/free-student-membership)
 - **The University of Sunderland**: [Campus gym](https://www.sunderland.ac.uk/cost-of-living/commuting-to-university/living-at-home-for-university) 🤖
 - **University of Aberdeen**: [Period products](https://www.abdn.ac.uk/collections/visit-us/zoology-museum/) 🤖, [Counselling](https://www.abdn.ac.uk/students/support/services/counselling/) 🤖
 - **University of Bolton**: [Campus gym](https://greatermanchester.ac.uk/student-life/gym-membership) 🤖
 - **University of Chester**: [Free fitness classes, activity sessions and courts](https://www.chester.ac.uk/about/news/articles/free-services-for-all-students/)
+- **University of Derby**: [TalkCampus app support](https://www.derby.ac.uk/study/student-support/health-and-wellbeing/mental-health/)
 - **University of Edinburgh**: [Period products, including Mooncups and home delivery](https://www.ed.ac.uk/students/finance/cost-of-living-help/free-services-and-discounts-for-students), [Period products on campus or by post](https://www.ed.ac.uk/students/finance/cost-of-living-help/free-services-and-discounts-for-students)
 - **University of Exeter**: [Counselling](https://www.exeter.ac.uk/students/wellbeing/devon/support/counselling/) 🤖
 - **University of Hull**: [Counselling](https://www.hull.ac.uk/help-centre/student-support/do-you-offer-free-counselling-to-students-of-the-university) 🤖

@@ -3,7 +3,7 @@
 
 **Good for:** Writing essays, making slides, keeping files safe. Useful in every field.
 
-387 offers · 364 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+411 offers · 384 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -298,50 +298,70 @@
 - **Wright State University**: [Microsoft 365](https://www.wright.edu/information-technology/microsoft-365) 🤖
 - **York Technical College**: [Microsoft 365](https://www.yorktech.edu/current-students/) 🤖
 
-## Australia · 17 schools
+## Australia · 28 schools
 
-- **Charles Darwin University**: [Microsoft Office 365 on your own devices](https://www.cdu.edu.au/dts/cdu-portal/microsoft-office-365)
+- **Australian National University**: [Microsoft 365](https://services.anu.edu.au/information-technology/software-systems/microsoft-office-365)
+- **Avondale University**: [Microsoft 365](https://libguides.avondale.edu.au/DigitalLiteracy/essentialsforuni)
+- **Bond University**: [Microsoft 365](https://bond.edu.au/current-students/services-support/computing-support)
+- **Charles Darwin University**: [Microsoft Office 365 on your own devices](https://www.cdu.edu.au/dts/cdu-portal/microsoft-office-365), [Microsoft Copilot](https://www.cdu.edu.au/artificial-intelligence-cdu/ai-students)
 - **Curtin University**: [Microsoft 365](https://www.curtin.edu.au/students/essentials/it/guides/microsoft-teams/) 🤖
+- **Federation University Australia**: [Microsoft 365](https://www.federation.edu.au/students/study-skills/study-resources/online-learning/)
 - **Flinders University**: [Microsoft 365](https://students.flinders.edu.au/support/computing) 🤖
+- **Holmesglen Institute**: [Microsoft 365](https://holmesglen.edu.au/Students/IT-Help-and-Remote-Learning-FAQs)
 - **Monash University**: [Microsoft 365](https://www.monash.edu/esolutions/software/catalogue), [MirrorOp](https://www.monash.edu/esolutions/software/catalogue), [Panopto](https://www.monash.edu/esolutions/software/catalogue)
 - **Murdoch University**: [Microsoft 365](https://www.murdoch.edu.au/mymurdoch/support-advice/get-involved/discounts-and-benefits)
 - **North Metropolitan TAFE**: [Microsoft 365 with 500GB OneDrive](https://www.northmetrotafe.wa.edu.au/activating-your-microsoft-365-account)
 - **Royal Melbourne Institute of Technology**: [Microsoft 365](https://www.rmit.edu.au/students/support-services/it-support-systems/software-apps) 🤖
-- **TAFE NSW**: [Microsoft 365 A5 student benefit](https://www.tafensw.edu.au/study/get-started/downloading-software)
+- **Southern Cross University**: [Microsoft 365](https://www.scu.edu.au/current-students/services-and-support/financial-support/financial-hardship/)
+- **Swinburne University of Technology**: [Microsoft 365](https://www.swinburne.edu.au/life-at-swinburne/student-support-services/study-learning-support/student-systems-hardware-software/)
+- **TAFE NSW**: [Microsoft 365 A5 student benefit](https://www.tafensw.edu.au/study/get-started/downloading-software), [Read&Write literacy and study support software](https://www.tafensw.edu.au/course-areas/art-and-design/courses/tafe-statement-in-introduction-to-creative-writing--800-000257)
+- **TAFE Queensland**: [Acrobat Studio for Education](https://tafeqld.edu.au/current-students/it/adobe-creative-cloud), [Microsoft 365](https://tafeqld.edu.au/current-students/it/office-365)
 - **TAFE SA**: [Microsoft 365](https://students.tafesa.edu.au/getting-help/technical-support)
+- **Torrens University Australia**: [Microsoft 365](https://studenthub.torrens.edu.au/Hub/student-email)
+- **University of Canberra**: [Windows 10 Education and Office 365 Plus](https://www.canberra.edu.au/future-students/life-at-uc/student-life)
 - **University of Melbourne**: [LastPass Premium password manager](https://studentsoftware.unimelb.edu.au/)
+- **University of Queensland**: [Microsoft 365](https://my.uq.edu.au/information-and-services/information-technology/software-and-web-apps/microsoft-365-students/getting-started-microsoft-365)
 - **University of Southern Queensland**: [Sophos Home security software](https://www.unisq.edu.au/current-students/services-and-support/ict-support/access-free-software), [Microsoft 365](https://www.unisq.edu.au/current-students/services-and-support/ict-support/access-free-software) 🤖
-- **University of Sydney**: [Downloadable study apps (MATLAB, Mathematica, EndNote and more)](https://www.sydney.edu.au/students/student-it/apps.html)
+- **University of Sydney**: [Downloadable study apps (MATLAB, Mathematica, EndNote and more)](https://www.sydney.edu.au/students/student-it/apps.html), [Microsoft Copilot (university version)](http://www.sydney.edu.au/students/it-support/student-it/apps.html)
 - **University of Technology Sydney**: [Microsoft 365](https://www.uts.edu.au/for-students/current-students/managing-your-course/using-uts-systems/software-available-students/office-365) 🤖
 - **University of Western Australia**: [Adobe Express Premium, Microsoft Office and LinkedIn Learning](https://www.uwa.edu.au/students/your-studies)
 - **University of Wollongong**: [Microsoft Office on personal devices](https://www.uow.edu.au/its/student-email/)
 - **Victoria University**: [Read&Write and OrbitNote](https://www.vu.edu.au/about-vu/facilities-services-retail/services-retail/it-services/download-apps-software), [Microsoft 365](https://www.vu.edu.au/about-vu/facilities-services-retail/services-retail/it-services/download-apps-software/office-365-for-students-staff) 🤖
 - **Western Sydney University**: [Adobe apps and Microsoft Office](https://www.westernsydney.edu.au/orientation/new-student-hub/systems)
 
-## United Kingdom · 33 schools
+## United Kingdom · 42 schools
 
 - **Bangor University**: [Microsoft 365 apps and OneDrive](https://www.bangor.ac.uk/digital-services)
+- **Edinburgh Napier University**: [Microsoft 365](https://my.napier.ac.uk/it-support/how-do-i/software)
 - **Falmouth University**: [Microsoft 365](https://www.falmouth.ac.uk/study/undergraduate/creative-music-technology) 🤖
 - **Goldsmiths, University of London**: [Microsoft 365](https://www.gold.ac.uk/it/apps/) 🤖
 - **Heriot-Watt University**: [Microsoft 365](https://www.hw.ac.uk/about/professional-services/information-services/it-essentials/software/microsoft-teams) 🤖
+- **Lancaster University**: [AppsAnywhere software library](https://www.lancaster.ac.uk/embed-digital/digital-essentials/accessing-software-and-it-equipment/)
 - **Leeds Trinity University**: [Microsoft 365](https://www.leedstrinity.ac.uk/student-support-and-wellbeing/helping-you-with-the-cost/) 🤖
 - **Liverpool Hope University**: [Microsoft 365](https://www.hope.ac.uk/gateway/students/costoflivingsupport/) 🤖
 - **Liverpool John Moores University**: [Microsoft 365](https://www.ljmu.ac.uk/students/before-you-arrive/free-it-software-and-services) 🤖
 - **London Metropolitan University**: [Microsoft 365](https://student.londonmet.ac.uk/it-resources/software-for-students/) 🤖
 - **Loughborough University**: [Microsoft 365](https://www.lboro.ac.uk/services/it/topics/microsoft-office/) 🤖
 - **Manchester Metropolitan University**: [Microsoft 365](https://www.mmu.ac.uk/about-us/professional-services/itd/software/software-download-centre/office-365)
+- **Newcastle University**: [Microsoft 365](https://services.ncl.ac.uk/itservice/core-services/softwaredeals/student/)
+- **Northumbria University**: [Microsoft 365](https://www.northumbria.ac.uk/about-us/university-services/it-services/student-digital-induction/office/)
+- **Roehampton University of Surrey**: [Microsoft 365](https://www.roehampton.ac.uk/student-support/cost-of-living/)
 - **Scotland's Rural College (SRUC)**: [Microsoft 365](https://www.sruc.ac.uk/study-with-us/student-life/student-guides/digital-guide/) 🤖
 - **St Mary's University**: [Microsoft 365](https://www.stmarys.ac.uk/content-hub/time-management-for-students) 🤖
 - **Swansea University**: [Microsoft 365 for personal devices](https://hwb.swansea.ac.uk/it-services/software-enquiry/)
 - **University of Aberdeen**: [Microsoft 365](https://www.abdn.ac.uk/staffnet/working-here/it-services/software/microsoft-365/) 🤖
+- **University of Bath**: [Microsoft 365](https://www.bath.ac.uk/guides/setting-up-your-it-as-a-student/)
+- **University of Bristol**: [Microsoft 365](https://www.bristol.ac.uk/students/support/it/software-and-online-resources/)
 - **University of Chester**: [Microsoft 365](https://www.chester.ac.uk/student-life/student-support/libraries/) 🤖
 - **University of Cumbria**: [Microsoft 365](https://my.cumbria.ac.uk/Student-Life/it-media/Computers-and-Software/Free-Software/) 🤖
 - **University of Derby**: [Microsoft 365](https://www.derby.ac.uk/services/its/student-computers-and-pc--laptop-recommendations/) 🤖
 - **University of Exeter**: [Microsoft 365](https://www.exeter.ac.uk/departments/it/help/new/microsoftoffice/) 🤖
+- **University of Kent**: [Microsoft 365](https://student.kent.ac.uk/studies/tech-and-software-for-online-study)
 - **University of Lancashire**: [Microsoft 365, Adobe apps and kit loans](https://www.lancashire.ac.uk/articles/advice/money-saving-tips)
 - **University of Liverpool**: [Microsoft 365](https://www.liverpool.ac.uk/it/software/software-downloads/) 🤖
 - **University of Manchester**: [AppsAnywhere study software](https://studentnews.manchester.ac.uk/2025/09/22/your-software-your-way-discover-whats-new-with-appsanywhere/)
 - **University of Northampton**: [Microsoft 365](https://www.northampton.ac.uk/student-life/new-students/welcome-packs/) 🤖
+- **University of Nottingham**: [First Microsoft certification exam attempt](https://www.nottingham.ac.uk/library/studying/digital/)
 - **University of Plymouth**: [Microsoft 365](https://www.plymouth.ac.uk/student-life/cost-of-living) 🤖
 - **University of Southampton**: [Microsoft 365](https://www.southampton.ac.uk/isolutions/office365/index.page) 🤖
 - **University of St. Andrews**: [Microsoft 365](https://www.st-andrews.ac.uk/guides/download-microsoft-apps/) 🤖

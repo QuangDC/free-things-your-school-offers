@@ -3,15 +3,16 @@
 
 **Good for:** Textbooks, articles and databases you would otherwise pay for.
 
-17 offers · 17 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+18 offers · 18 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## United States · 2 schools
 
 - **North Carolina Agricultural and Technical State University**: [Interlibrary loan at Bluford Library](https://www.ncat.edu/library/services/index.php)
 - **University of New Hampshire**: [Library of Things, including a telescope](https://library.unh.edu/services/computers-printing/equipment)
 
-## United Kingdom · 3 schools
+## United Kingdom · 4 schools
 
+- **Keele University**: [Libby eBooks and eMagazines](https://www.keele.ac.uk/library/usingthelibrary/onlineresources/atozofonlineresources/)
 - **University of Glasgow**: [SRC Secondhand Book Marketplace](https://uofgliving.gla.ac.uk/story/18697678/the-src-bookshop-has-gone-digital)
 - **University of Hertfordshire**: [Libby e-books, interlibrary loans and no overdue fines](https://ask.herts.ac.uk/lrc-services-and-support-to-help-reduce-costs)
 - **University of Oxford**: [Bodleian online library from anywhere](https://www.bodleian.ox.ac.uk/services/remote-access)

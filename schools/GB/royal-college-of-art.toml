@@ -10,3 +10,41 @@ who = "Students."
 source = "https://www.rca.ac.uk/study/the-rca-experience/living-costs/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Emergency Hardship Fund"
+category = "other"
+summary = "Money support for enrolled students who have a sudden change in circumstances that causes financial difficulty."
+who = "Enrolled RCA students who had an unforeseen change in circumstances after starting their programme"
+how = "Details are on the RCA intranet for enrolled students."
+limits = "Eligibility applies."
+source = "https://www.rca.ac.uk/study/the-rca-experience/living-costs/"
+checked = 2026-12-30
+
+[[offers]]
+name = "Materials Fund"
+category = "other"
+summary = "Support for low-income students with course materials or project-related travel costs."
+who = "RCA students on low incomes"
+how = "Details are on the RCA intranet for enrolled students."
+limits = "Only for low-income students."
+source = "https://www.rca.ac.uk/study/the-rca-experience/living-costs/"
+checked = 2026-12-30
+
+[[offers]]
+name = "Cost of Living Fund food vouchers"
+category = "food"
+summary = "Supermarket vouchers and other practical help for students in financial need, run with the RCA Students' Union."
+who = "RCA students in financial need"
+how = "Not stated on the page."
+source = "https://www.rca.ac.uk/study/the-rca-experience/living-costs/"
+checked = 2026-12-30
+
+[[offers]]
+name = "Adobe Creative Cloud"
+category = "software"
+summary = "Adobe Creative Cloud creative software that RCA students can use."
+who = "RCA students"
+how = "Not stated on the page."
+source = "https://www.rca.ac.uk/study/the-rca-experience/living-costs/"
+checked = 2026-12-30

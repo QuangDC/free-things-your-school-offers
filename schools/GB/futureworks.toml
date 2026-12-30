@@ -10,3 +10,12 @@ who = "Students."
 source = "https://futureworks.ac.uk/student-life-in-manchester/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Avid Media Composer home licence"
+category = "software"
+summary = "Free one-year home licence for Avid Media Composer video editing software, renewed each academic year."
+who = "Futureworks students on listed degree courses; eligibility not stated"
+limits = "One-year subscription, renewed each academic year."
+source = "https://futureworks.ac.uk/course/film-editing-degree-manchester/"
+checked = 2026-12-30

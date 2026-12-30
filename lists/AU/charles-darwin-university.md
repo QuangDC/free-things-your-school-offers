@@ -1,18 +1,19 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Charles Darwin University
 
-**6 offers** · [School website](https://www.cdu.edu.au) · [All schools in Australia](../AU.md) · [Edit this school](../../schools/AU/charles-darwin-university.toml)
+**7 offers** · [School website](https://www.cdu.edu.au) · [All schools in Australia](../AU.md) · [Edit this school](../../schools/AU/charles-darwin-university.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 1
+## Software and subscriptions · 2
 
-[Microsoft Office 365 on your own devices](https://www.cdu.edu.au/dts/cdu-portal/microsoft-office-365)
+[Microsoft Copilot](https://www.cdu.edu.au/artificial-intelligence-cdu/ai-students), [Microsoft Office 365 on your own devices](https://www.cdu.edu.au/dts/cdu-portal/microsoft-office-365)
 
 Details for each one are under its field below.
 
-## Papers, notes and storage · 1
+## Papers, notes and storage · 2
 
+- **[Microsoft Copilot](https://www.cdu.edu.au/artificial-intelligence-cdu/ai-students)**: An AI-powered assistant from Microsoft that CDU students can use. Listed on CDU's AI for students page. *For: CDU students.* Also for: AI tools. Checked 2026-12-30 ✅
 - **[Microsoft Office 365 on your own devices](https://www.cdu.edu.au/dts/cdu-portal/microsoft-office-365)**: Put Microsoft Office on personal devices with your university account. Five copies; ends when your enrolment ends. Install it through Office 365 on the CDU portal. *For: Students and staff.* Checked 2026-12-30 ❔
 
 ## Help with classes · 1

@@ -10,3 +10,12 @@ who = "Students."
 source = "https://studenthub.torrens.edu.au/Hub/Support/Counselling"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "A free university Microsoft 365 account and student email, which includes a free Microsoft 365 desktop software download."
+who = "All Torrens University students"
+how = "Given with your student account; install steps for Windows and Mac are on the Student Hub."
+source = "https://studenthub.torrens.edu.au/Hub/student-email"
+checked = 2026-12-30

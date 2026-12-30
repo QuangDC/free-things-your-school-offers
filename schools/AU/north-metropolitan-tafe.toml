@@ -11,3 +11,13 @@ how = "Activate your Microsoft 365 student account using the page's steps."
 limits = "Five devices; deleted 85 days after finishing, or closed at once if you withdraw. The page mentions no fee."
 source = "https://www.northmetrotafe.wa.edu.au/activating-your-microsoft-365-account"
 checked = 2026-12-30
+
+[[offers]]
+name = "Counselling sessions (Student Assistance Program)"
+category = "health"
+summary = "Three free counselling appointments with an outside counsellor from PeopleSense, face to face or by phone."
+who = "Current students. School students in the VETDSS program must go through their high school."
+how = "Call PeopleSense on 1300 307 912 to arrange an appointment."
+limits = "Only 3 appointments. A missed appointment, or one cancelled within 24 hours, may be charged."
+source = "https://www.northmetrotafe.wa.edu.au/supporting-student-mental-health-and-wellbeing"
+checked = 2026-12-30

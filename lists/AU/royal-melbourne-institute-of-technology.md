@@ -1,13 +1,13 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Royal Melbourne Institute of Technology
 
-**5 offers** · [School website](https://www.rmit.edu.au/) · [All schools in Australia](../AU.md) · [Edit this school](../../schools/AU/royal-melbourne-institute-of-technology.toml)
+**6 offers** · [School website](https://www.rmit.edu.au/) · [All schools in Australia](../AU.md) · [Edit this school](../../schools/AU/royal-melbourne-institute-of-technology.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 2
+## Software and subscriptions · 3
 
-[Adobe Express](https://www.rmit.edu.au/library/teach), [Microsoft 365](https://www.rmit.edu.au/students/support-services/it-support-systems/software-apps)
+[Adobe Express](https://www.rmit.edu.au/library/teach), [Microsoft 365](https://www.rmit.edu.au/students/support-services/it-support-systems/software-apps), [Val GenAI chatbot](https://www.rmit.edu.au/students/support-services/it-support-systems/software-apps)
 
 Details for each one are under its field below.
 
@@ -18,6 +18,10 @@ Details for each one are under its field below.
 ## Papers, notes and storage · 1
 
 - **[Microsoft 365](https://www.rmit.edu.au/students/support-services/it-support-systems/software-apps)**: Microsoft Office apps such as Word, Excel and PowerPoint. *For: Students.* Checked 2026-12-30 ✅ 🤖
+
+## AI tools · 1
+
+- **[Val GenAI chatbot](https://www.rmit.edu.au/students/support-services/it-support-systems/software-apps)**: RMIT's own generative AI chatbot, called Val. The page says it is free to use and keeps shared data private. Do not share private data with it beyond what RMIT permits. Open Val from the RMIT software and apps page and sign in with your student login. *For: All RMIT students.* Checked 2026-12-30 ✅
 
 ## Help with classes · 1
 

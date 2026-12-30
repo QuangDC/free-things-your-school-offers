@@ -31,3 +31,12 @@ how = "Log in to your TAFE NSW account and the Student Hub."
 limits = "For the time you study there."
 source = "https://www.tafensw.edu.au/study/get-started/downloading-software"
 checked = 2026-12-30
+
+[[offers]]
+name = "Read&Write literacy and study support software"
+category = "learning"
+summary = "Literacy and study support software that helps with reading, writing and study skills."
+who = "TAFE NSW students"
+how = "Use the Get Read&Write option on the TAFE NSW study support page."
+source = "https://www.tafensw.edu.au/course-areas/art-and-design/courses/tafe-statement-in-introduction-to-creative-writing--800-000257"
+checked = 2026-12-30

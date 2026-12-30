@@ -10,3 +10,21 @@ who = "Students and staff."
 source = "https://www.liverpool.ac.uk/it/software/software-downloads/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "LinkedIn Learning"
+category = "learning"
+summary = "Online video courses on software and professional skills, free for current University of Liverpool staff and students."
+who = "All current University of Liverpool staff and students"
+limits = "Free access ends after you graduate. Connect a personal LinkedIn profile to keep your learning history."
+source = "https://libguides.liverpool.ac.uk/knowhow/linkedinlearning"
+checked = 2026-12-30
+
+[[offers]]
+name = "SAS statistical software"
+category = "software"
+summary = "SAS statistical analysis software, available free from university applications or on teaching PCs."
+who = "University students and staff, on university computers"
+how = "Use Install University Applications or a Teaching Centre PC."
+source = "https://www.liverpool.ac.uk/it/software/software-downloads/"
+checked = 2026-12-30

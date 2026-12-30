@@ -10,3 +10,13 @@ who = "Students."
 source = "https://www.nottingham.ac.uk/library/using/it/index.aspx"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "First Microsoft certification exam attempt"
+category = "career"
+summary = "The university has agreed with Microsoft that students get a free first attempt at a Microsoft certification exam."
+who = "University of Nottingham students"
+how = "See the Library digital skills page for how to book the exam."
+limits = "Only the first exam attempt is free."
+source = "https://www.nottingham.ac.uk/library/studying/digital/"
+checked = 2026-12-30
