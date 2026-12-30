@@ -11,3 +11,23 @@ how = "Use your student card at the library or Pathfoot cabinets; request long-t
 limits = "No renewals, and late returns are fined; the long-term pool is limited."
 source = "https://www.stir.ac.uk/about/professional-services/information-services-and-library/current-students-and-staff/it-support-and-resources/borrowing-laptops/"
 checked = 2026-12-30
+
+[[offers]]
+name = "Period products"
+category = "health"
+summary = "Pads and tampons on campus."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.stir.ac.uk/student-life/support-wellbeing/student-support-services/period-products/"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Bus, shuttle or transit rides"
+category = "transport"
+summary = "Rides on a campus shuttle or local public transport."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.stir.ac.uk/student-life/explore-scotland/"
+checked = 2026-12-30
+found_by = "script"

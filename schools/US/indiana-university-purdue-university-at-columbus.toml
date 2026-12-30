@@ -1,0 +1,23 @@
+name = "Indiana University/Purdue University at Columbus"
+country = "US"
+website = "https://columbus.iu.edu/"
+
+[[offers]]
+name = "Food pantry"
+category = "food"
+summary = "Groceries from the school's food pantry."
+who = "Students and staff."
+limits = "See the page for the exact rules."
+source = "https://columbus.iu.edu/campus-life/pride-pantry/index.html"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://columbus.iu.edu/campus-life/health-recreation-fitness/index.html"
+checked = 2026-12-30
+found_by = "script"

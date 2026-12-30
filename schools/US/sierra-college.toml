@@ -21,3 +21,63 @@ limits = "See the page for the exact rules."
 source = "https://www.sierracollege.edu/academics/academic-support/tutoring/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Laptops for students"
+category = "hardware"
+summary = "Laptops provided by the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.sierracollege.edu/student-services/health-and-wellbeing/basic-needs-resources/"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Food pantry"
+category = "food"
+summary = "Groceries from the school's food pantry."
+who = "Students."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://www.sierracollege.edu/student-services/health-and-wellbeing/basic-needs-resources/"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Period products"
+category = "health"
+summary = "Pads and tampons on campus."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.sierracollege.edu/student-services/health-and-wellbeing/basic-needs-resources/"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Makerspace and 3D printing"
+category = "hardware"
+summary = "Use of a makerspace or 3D printers."
+who = "Students and staff."
+limits = "See the page for the exact rules."
+source = "https://www.sierracollege.edu/campus-life/things-to-do-on-campus/makerspace/"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Camera and equipment loans"
+category = "hardware"
+summary = "Borrow equipment such as cameras, projectors or calculators."
+who = "Students."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://www.sierracollege.edu/library/hours-and-locations/"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.sierracollege.edu/student-services/support-programs/"
+checked = 2026-12-30
+found_by = "script"

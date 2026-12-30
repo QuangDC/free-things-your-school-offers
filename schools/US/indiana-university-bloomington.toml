@@ -1,0 +1,13 @@
+name = "Indiana University Bloomington"
+country = "US"
+website = "https://bloomington.iu.edu/"
+
+[[offers]]
+name = "Laptops for students"
+category = "hardware"
+summary = "Laptops provided by the school."
+who = "Students."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://bloomington.iu.edu/student-support/"
+checked = 2026-12-30
+found_by = "script"

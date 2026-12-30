@@ -31,3 +31,43 @@ limits = "See the page for the exact rules."
 source = "https://asc.dso.iastate.edu/tutoring"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Laptops for students"
+category = "hardware"
+summary = "Laptops provided by the school."
+who = "Students."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://www.lib.iastate.edu/visit-and-study/library-locations/parks-library"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Camera and equipment loans"
+category = "hardware"
+summary = "Borrow equipment such as cameras, projectors or calculators."
+who = "Students."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://www.lib.iastate.edu/visit-and-study/library-locations/parks-library"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://cyclonehealth.iastate.edu/counseling"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Food pantry"
+category = "food"
+summary = "Groceries from the school's food pantry."
+who = "Students."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://cyclonehealth.iastate.edu/basic-needs-support"
+checked = 2026-12-30
+found_by = "script"

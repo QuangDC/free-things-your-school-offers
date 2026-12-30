@@ -1,0 +1,13 @@
+name = "Roehampton University of Surrey"
+country = "GB"
+website = "https://www.roehampton.ac.uk/"
+
+[[offers]]
+name = "Laptops for students"
+category = "hardware"
+summary = "Laptops provided by the school."
+who = "Students."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://www.roehampton.ac.uk/student-support/commuting-students/"
+checked = 2026-12-30
+found_by = "script"

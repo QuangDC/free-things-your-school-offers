@@ -11,3 +11,13 @@ how = "Register once online with your college login, then shop in person with yo
 limits = "One visit a day, up to 5 items; may close near the end of a semester when stock runs out."
 source = "https://valenciacollege.edu/about/resource-development/grants/vcentials.php"
 checked = 2026-12-30
+
+[[offers]]
+name = "Laptops for students"
+category = "hardware"
+summary = "Laptops provided by the school."
+who = "Students."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://www.valenciacollege.edu/students/library/services/study-areas.php"
+checked = 2026-12-30
+found_by = "script"

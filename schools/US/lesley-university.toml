@@ -1,0 +1,23 @@
+name = "Lesley University"
+country = "US"
+website = "https://lesley.edu/"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Tutoring outside class to help with your courses."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://lesley.edu/international-students/student-support-resources"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://support.lesley.edu/support/solutions/articles/4000208536-lesley-university-counseling-center-services-offered"
+checked = 2026-12-30
+found_by = "script"

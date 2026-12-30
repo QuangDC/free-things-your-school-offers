@@ -21,3 +21,23 @@ limits = "See the page for the exact rules."
 source = "https://www.uncfsu.edu/campus-life"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Career closet"
+category = "career"
+summary = "Professional clothes for interviews and career events."
+who = "Students and staff."
+limits = "See the page for the exact rules."
+source = "https://www.uncfsu.edu/fsus-mycareercloset-partnership-helps-broncos-dress-for-success"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Adobe Creative Cloud"
+category = "software"
+summary = "Adobe apps for design, photo and video."
+who = "Students."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://www.uncfsu.edu/fayetteville-state-university-recognized-as-adobe-creative-campus"
+checked = 2026-12-30
+found_by = "script"

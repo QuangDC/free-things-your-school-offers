@@ -11,3 +11,53 @@ limits = "See the page for the exact rules."
 source = "https://somerset.kctcs.edu/current-students/student-resources/share-and-care-center.aspx"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Laptops for students"
+category = "hardware"
+summary = "Laptops provided by the school."
+who = "Students."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://elizabethtown.kctcs.edu/current-students/student-resources/library/index.aspx"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Tutoring outside class to help with your courses."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://madisonville.kctcs.edu/current-students/academic-resources/tutoring.aspx"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://somerset.kctcs.edu/current-students/counseling/bit.aspx"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office apps such as Word, Excel and PowerPoint."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://somerset.kctcs.edu/current-students/student-resources/help.aspx"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Free printing"
+category = "printing"
+summary = "A number of free printed pages or free printing on campus."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://westkentucky.kctcs.edu/about/student-life/resources/index.aspx"
+checked = 2026-12-30
+found_by = "script"

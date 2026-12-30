@@ -1,0 +1,23 @@
+name = "Washtenaw Community College"
+country = "US"
+website = "https://www.wccnet.edu/"
+
+[[offers]]
+name = "Food pantry"
+category = "food"
+summary = "Groceries from the school's food pantry."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.wccnet.edu/succeed/personal/food-pantry/"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Free printing"
+category = "printing"
+summary = "A number of free printed pages or free printing on campus."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.wccnet.edu/succeed/academic-success-center/"
+checked = 2026-12-30
+found_by = "script"

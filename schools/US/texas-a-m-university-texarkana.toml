@@ -1,0 +1,33 @@
+name = "Texas A&M University-Texarkana"
+country = "US"
+website = "https://tamut.edu/"
+
+[[offers]]
+name = "Grammarly"
+category = "software"
+summary = "Paid version of the writing assistant."
+who = "Students and staff."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://tamut.edu/tide/grammarly.html"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Food pantry"
+category = "food"
+summary = "Groceries from the school's food pantry."
+who = "Students."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://tamut.edu/student-affairs/eagle-pantry.html"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Laptops for students"
+category = "hardware"
+summary = "Laptops provided by the school."
+who = "Students."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://libanswers.tamut.edu/faq/50586"
+checked = 2026-12-30
+found_by = "script"

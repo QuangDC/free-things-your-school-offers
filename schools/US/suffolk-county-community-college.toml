@@ -1,0 +1,33 @@
+name = "Suffolk County Community College"
+country = "US"
+website = "https://www.sunysuffolk.edu/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office apps such as Word, Excel and PowerPoint."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.sunysuffolk.edu/current-students/student-tech-center/get-tech-ready/m365-access.jsp"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Bus, shuttle or transit rides"
+category = "transport"
+summary = "Rides on a campus shuttle or local public transport."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.sunysuffolk.edu/about-suffolk/campus-information/transportation.jsp"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Legal help"
+category = "other"
+summary = "Basic legal advice or help."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.sunysuffolk.edu/legalaffairs/governmental-updates.jsp"
+checked = 2026-12-30
+found_by = "script"

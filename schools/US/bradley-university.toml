@@ -1,0 +1,13 @@
+name = "Bradley University"
+country = "US"
+website = "https://www.bradley.edu/"
+
+[[offers]]
+name = "Laptops for students"
+category = "hardware"
+summary = "Laptops provided by the school."
+who = "Students."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://www.bradley.edu/about/admin-offices/information-technology/it-support-services/"
+checked = 2026-12-30
+found_by = "script"

@@ -11,3 +11,13 @@ limits = "See the page for the exact rules."
 source = "https://www.coker.edu/offices-services/campus-services/center-for-health-wellness/counseling-services/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Campus gym"
+category = "health"
+summary = "Use of the campus fitness or recreation center."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.coker.edu/student-experience/student-success-center/commuter-student-resources/"
+checked = 2026-12-30
+found_by = "script"

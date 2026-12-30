@@ -11,3 +11,23 @@ limits = "See the page for the exact rules."
 source = "https://www.wmcc.edu/student-success/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.wmcc.edu/student-experience/services-at-a-glance/"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Campus gym"
+category = "health"
+summary = "Use of the campus fitness or recreation center."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.wmcc.edu/student-experience/services-at-a-glance/"
+checked = 2026-12-30
+found_by = "script"

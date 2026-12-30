@@ -1,0 +1,13 @@
+name = "University of Texas Medical Branch"
+country = "US"
+website = "https://www.utmb.edu/"
+
+[[offers]]
+name = "Food pantry"
+category = "food"
+summary = "Groceries from the school's food pantry."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.utmb.edu/studentlife/student-food-pantry1"
+checked = 2026-12-30
+found_by = "script"

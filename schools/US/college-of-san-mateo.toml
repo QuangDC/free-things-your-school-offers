@@ -1,0 +1,23 @@
+name = "College of San Mateo"
+country = "US"
+website = "https://www.collegeofsanmateo.edu/"
+
+[[offers]]
+name = "Makerspace and 3D printing"
+category = "hardware"
+summary = "Use of a makerspace or 3D printers."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://library.collegeofsanmateo.edu/makerspace/3dprinting"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.collegeofsanmateo.edu/personalcounseling/"
+checked = 2026-12-30
+found_by = "script"

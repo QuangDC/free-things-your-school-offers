@@ -1,12 +1,12 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Australia
 
-**91 offers · 28 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**118 offers · 31 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to open it.
 
 <details>
-<summary><b>Adelaide University</b> · 6 offers</summary>
+<summary><b>Adelaide University</b> · 8 offers</summary>
 
 [School website](https://adelaide.edu.au) · [Edit this school](../schools/AU/adelaide-university.toml)
 
@@ -18,6 +18,8 @@ Press a school to open it.
 | [iPad loans for up to 12 weeks](https://adelaide.edu.au/library/study/) | hardware | Borrow an iPad with a case and charger for most of a term.<br>*Wiped after each loan, so back up your files. The page mentions no loan fee.* | Library users at Adelaide University | Collect it from Level 3 of the Barr Smith Library. | 2026-12-30 |
 | [Self-service laptop loans](https://adelaide.edu.au/library/study/) | hardware | Borrow a laptop from a locker at most campus libraries.<br>*One laptop at a time, returned to the same campus; replacement fees may apply for late or damaged items.* | Adelaide University students | Use your student ID at a LapSafe unit and choose one or seven days. | 2026-12-30 |
 | [Counselling on campus, online or by phone](https://adelaideuni.edu.au/students/student-services/health-and-wellbeing/) | health | Confidential short-term counselling and wellbeing support, including at regional campuses.<br>*Short-term and solution focused; staff help plan longer-term options.* | Adelaide University students. | Book through the Student wellbeing and safety page. | 2026-12-30 |
+| [Free printing](https://adelaide.edu.au/about/aura/The-rise-of-3D-printed-guns-and-sovereign-citizens-create-explosive-mix/) | printing | A number of free printed pages or free printing on campus.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Legal help](https://adelaide.edu.au/students/student-services/wellbeing-safety/) | other | Basic legal advice or help.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
 
 </details>
 
@@ -36,25 +38,38 @@ Press a school to open it.
 </details>
 
 <details>
-<summary><b>Bond University</b> · 2 offers</summary>
+<summary><b>Avondale University</b> · 1 offer</summary>
+
+[School website](https://www.avondale.edu.au/) · [Edit this school](../schools/AU/avondale-university.toml)
+
+| What | Kind | What you get | Who | How to get it | Checked |
+|---|---|---|---|---|---|
+| [Grammarly](https://www.avondale.edu.au/library/resources/) | software | Paid version of the writing assistant.<br>*See the page for the exact rules.* | Students and staff. | See the link | 2026-12-30 🤖 |
+
+</details>
+
+<details>
+<summary><b>Bond University</b> · 3 offers</summary>
 
 [School website](https://bond.edu.au/) · [Edit this school](../schools/AU/bond-university.toml)
 
 | What | Kind | What you get | Who | How to get it | Checked |
 |---|---|---|---|---|---|
 | [Adobe Express](https://bond.edu.au/adobe) | software | Adobe's online tool for quick designs and video.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Counselling](https://bond.edu.au/current-students/services-support) | health | Talk with a counsellor through the school.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
 | [Legal help](https://bond.edu.au/current-students/opportunities/bond-legal-clinics-program) | other | Basic legal advice or help.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
 
 </details>
 
 <details>
-<summary><b>Charles Darwin University</b> · 5 offers</summary>
+<summary><b>Charles Darwin University</b> · 6 offers</summary>
 
 [School website](https://www.cdu.edu.au) · [Edit this school](../schools/AU/charles-darwin-university.toml)
 
 | What | Kind | What you get | Who | How to get it | Checked |
 |---|---|---|---|---|---|
 | [Microsoft Office 365 on your own devices](https://www.cdu.edu.au/dts/cdu-portal/microsoft-office-365) | software | Put Microsoft Office on personal devices with your university account.<br>*Five copies; ends when your enrolment ends.* | Students and staff | Install it through Office 365 on the CDU portal. | 2026-12-30 |
+| [Tutoring](https://www.cdu.edu.au/current-students/life-health-wellbeing) | learning | Tutoring outside class to help with your courses.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
 | [Student counselling](https://www.cdu.edu.au/current-students/life-health-wellbeing/counselling) | health | Short-term, confidential one-to-one counselling, with a separate 24-hour support line.<br>*Short-term support for concerns that are affecting your studies.* | CDU students. | Book through the counselling page; written consent is needed first. | 2026-12-30 |
 | [Casuarina Food Pantry](https://www.cdu.edu.au/current-students/life-health-wellbeing/food-support-resources) | food | Pick up non-perishable groceries when money is tight.<br>*20 students a week; two visits per semester, up to 8 items each. Open in Semesters 1 and 2 and part of the Summer Semester.* | Students who need temporary food support | Register through the link on the page, then visit on Wednesday between 1pm and 3:30pm. | 2026-12-30 |
 | [Emergency food pantries](https://www.cdu.edu.au/current-students/life-health-wellbeing/food-support-resources) | food | Shelves of non-perishable food to take when money is short.<br>*Up to three items a day; shelves are refilled irregularly.* | Students experiencing food insecurity. | Visit the pantry at the Casuarina, Danala or Sydney campus. | 2026-12-30 |
@@ -78,15 +93,28 @@ Press a school to open it.
 </details>
 
 <details>
-<summary><b>Flinders University</b> · 4 offers</summary>
+<summary><b>Federation University Australia</b> · 1 offer</summary>
+
+[School website](https://www.federation.edu.au/) · [Edit this school](../schools/AU/federation-university-australia.toml)
+
+| What | Kind | What you get | Who | How to get it | Checked |
+|---|---|---|---|---|---|
+| [Food pantry](https://www.federation.edu.au/students/wellbeing/cost-of-living-and-housing-support/pantry/) | food | Groceries from the school's food pantry.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+
+</details>
+
+<details>
+<summary><b>Flinders University</b> · 6 offers</summary>
 
 [School website](https://www.flinders.edu.au) · [Edit this school](../schools/AU/flinders-university.toml)
 
 | What | Kind | What you get | Who | How to get it | Checked |
 |---|---|---|---|---|---|
 | [Campus loop buses](https://students.flinders.edu.au/uni-life/bedford-park/location/campus-bus-service) | transport | Three bus services run in continuous loops on weekdays.<br>*Monday to Friday, 7am to 6pm, not on public holidays.* | People travelling to and around campus | Board at a stop; a bus app from the operator is also available. | 2026-12-30 |
+| [Counselling](https://students.flinders.edu.au/) | health | Talk with a counsellor through the school.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
 | [Welfare brunches and Wednesday Warmer lunch](https://students.flinders.edu.au/finances-and-admin/support/tips-resources) | food | Brunches move between campus sites three times a week, and Oasis cooks a Wednesday lunch.<br>*The Wednesday lunch runs during semester only.* | Flinders students | Go to the brunch sites, or to Oasis on Wednesday. | 2026-12-30 |
 | [Career and employability award program](https://students.flinders.edu.au/support) | career | An opt-in program that builds work skills and recognises activities outside your study.<br>*You must opt in.* | Flinders students who opt in | Join through the student support page. | 2026-12-30 |
+| [Legal help](https://www.flinders.edu.au/engage/community/clinics/flinders-legal-centre) | other | Basic legal advice or help.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
 | [Security escort on campus](https://students.flinders.edu.au/support) | other | A trained security officer will walk with you to places on or near Bedford Park campus.<br>*After dark, on or near the Bedford Park campus only.* | All students, from anywhere on campus | Contact campus Security directly. | 2026-12-30 |
 
 </details>
@@ -118,14 +146,16 @@ Press a school to open it.
 </details>
 
 <details>
-<summary><b>Murdoch University</b> · 2 offers</summary>
+<summary><b>Murdoch University</b> · 4 offers</summary>
 
 [School website](https://www.murdoch.edu.au) · [Edit this school](../schools/AU/murdoch-university.toml)
 
 | What | Kind | What you get | Who | How to get it | Checked |
 |---|---|---|---|---|---|
+| [Grammarly](https://www.murdoch.edu.au/mymurdoch/support-advice/tools-apps) | software | Paid version of the writing assistant.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
 | [Microsoft 365](https://www.murdoch.edu.au/mymurdoch/support-advice/get-involved/discounts-and-benefits) | software | Office applications and other Microsoft tools through your student account.<br>*For Murdoch students only.* | Murdoch students | Follow the Microsoft 365 link on the discounts and benefits page. | 2026-12-30 |
 | [Semester-long laptop loans](https://www.murdoch.edu.au/library/borrow/laptop-loans) | hardware | The library lends Dell laptops with a carry case for a whole semester or trimester.<br>*Few laptops, first come first served, no renewal; none available when checked. Funded by the student services fee. Overdue fines apply, and you must sign a borrower agreement.* | Students who meet the terms for each release | Go to the library help desk at the Perth or Mandurah campus when laptops are released. | 2026-12-30 |
+| [Counselling](https://www.murdoch.edu.au/explore/facilities/health-wellbeing/caladenia-counselling) | health | Talk with a counsellor through the school.<br>*See the page for the exact rules.* | Students and staff. | See the link | 2026-12-30 🤖 |
 
 </details>
 
@@ -141,7 +171,7 @@ Press a school to open it.
 </details>
 
 <details>
-<summary><b>Royal Melbourne Institute of Technology</b> · 2 offers</summary>
+<summary><b>Royal Melbourne Institute of Technology</b> · 4 offers</summary>
 
 [School website](https://www.rmit.edu.au/) · [Edit this school](../schools/AU/royal-melbourne-institute-of-technology.toml)
 
@@ -149,16 +179,19 @@ Press a school to open it.
 |---|---|---|---|---|---|
 | [Adobe Express](https://www.rmit.edu.au/library/teach) | software | Adobe's online tool for quick designs and video.<br>*See the page for the exact rules.* | Students and staff. | See the link | 2026-12-30 🤖 |
 | [Tutoring](https://www.rmit.edu.au/students/support-services/indigenous/tutoring) | learning | Tutoring outside class to help with your courses.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Counselling](https://www.rmit.edu.au/students/support-services/international-students) | health | Talk with a counsellor through the school.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Free printing](https://www.rmit.edu.au/students/support-services/it-support-systems/printing) | printing | A number of free printed pages or free printing on campus.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
 
 </details>
 
 <details>
-<summary><b>Southern Cross University</b> · 1 offer</summary>
+<summary><b>Southern Cross University</b> · 2 offers</summary>
 
 [School website](https://www.scu.edu.au/) · [Edit this school](../schools/AU/southern-cross-university.toml)
 
 | What | Kind | What you get | Who | How to get it | Checked |
 |---|---|---|---|---|---|
+| [Camera and equipment loans](https://www.scu.edu.au/library/borrowing/) | hardware | Borrow equipment such as cameras, projectors or calculators.<br>*The page does not say in so many words that it is free; check the rules there.* | Students and staff. | See the link | 2026-12-30 🤖 |
 | [Legal help](https://www.scu.edu.au/current-students/services-and-support/student-legal-service/) | other | Basic legal advice or help.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
 
 </details>
@@ -214,16 +247,29 @@ Press a school to open it.
 </details>
 
 <details>
-<summary><b>University of Canberra</b> · 4 offers</summary>
+<summary><b>Torrens University Australia</b> · 1 offer</summary>
+
+[School website](https://www.torrens.edu.au/) · [Edit this school](../schools/AU/torrens-university-australia.toml)
+
+| What | Kind | What you get | Who | How to get it | Checked |
+|---|---|---|---|---|---|
+| [Counselling](https://studenthub.torrens.edu.au/Hub/Support/Counselling) | health | Talk with a counsellor through the school.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+
+</details>
+
+<details>
+<summary><b>University of Canberra</b> · 6 offers</summary>
 
 [School website](https://www.canberra.edu.au) · [Edit this school](../schools/AU/university-of-canberra.toml)
 
 | What | Kind | What you get | Who | How to get it | Checked |
 |---|---|---|---|---|---|
 | [Adobe Express and Creative Cloud](https://www.canberra.edu.au/library) | software | Adobe Express for everyone, with Creative Cloud on request for creative disciplines.<br>*Creative Cloud has to be requested and is aimed at creative disciplines. Staff get Creative Cloud directly; only students in creative disciplines need to request it.* | Students and staff | Follow the Adobe links on the library page. | 2026-12-30 |
+| [Bus, shuttle or transit rides](https://www.canberra.edu.au/future-students/life-at-uc/student-life) | transport | Rides on a campus shuttle or local public transport.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
 | [Psychology services](https://www.canberra.edu.au/future-students/study-at-uc/international/international-student-experience-at-uc/make-your-experience-affordable) | health | Confidential psychology appointments at the campus Medical and Counselling Centre.<br>*Weekday hours. Doctor visits are bulk-billed, which depends on your health cover.* | UC students | Contact the Medical and Counselling Centre, open 9am to 5pm on weekdays. | 2026-12-30 |
 | [UCX Food Pantry](https://ucx.canberra.edu.au/life-at-uc/food-pantry/) | food | Choose groceries and household supplies each week using points instead of money.<br>*One visit and 15 points a week, during semester; points do not roll over.* | UC students with a UCX membership, which is also free | Bring your membership to the UC Hub on Tuesday, Wednesday or Thursday. | 2026-12-30 |
 | [UCX membership with a UC Capitals ticket](https://ucx.canberra.edu.au/life-at-uc/ucx-membership/) | culture | Membership brings student dinner nights, giveaways and a ticket to a UC Capitals home game.<br>*One game ticket each season; some other perks are discounts only. Membership expires at the start of Semester 1 each year and must be renewed.* | All currently enrolled UC students | Sign up on the UCX membership page. | 2026-12-30 |
+| [Legal help](https://www.canberra.edu.au/medical-and-counselling-centre) | other | Basic legal advice or help.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
 
 </details>
 
@@ -256,7 +302,7 @@ Press a school to open it.
 </details>
 
 <details>
-<summary><b>University of Southern Queensland</b> · 2 offers</summary>
+<summary><b>University of Southern Queensland</b> · 3 offers</summary>
 
 [School website](https://www.unisq.edu.au) · [Edit this school](../schools/AU/university-of-southern-queensland.toml)
 
@@ -264,11 +310,12 @@ Press a school to open it.
 |---|---|---|---|---|---|
 | [Research software: NVivo and EndNote](https://www.unisq.edu.au/current-students/services-and-support/ict-support/access-free-software) | software | Download NVivo for data analysis and EndNote for managing references.<br>*NVivo is for non-commercial use and must be removed when you leave.* | Currently enrolled students | Use the download links on the free software page. | 2026-12-30 |
 | [Sophos Home security software](https://www.unisq.edu.au/current-students/services-and-support/ict-support/access-free-software) | software | Protect your own devices from malware with Sophos Home.<br>*Up to three personal devices, with no support from the university's IT team.* | Students and staff | Redeem a licence by following the linked Ask UniSQ article. | 2026-12-30 |
+| [Makerspace and 3D printing](https://www.unisq.edu.au/library/unisq-libraries/makerspace) | hardware | Use of a makerspace or 3D printers.<br>*See the page for the exact rules.* | Students and staff. | See the link | 2026-12-30 🤖 |
 
 </details>
 
 <details>
-<summary><b>University of Sydney</b> · 4 offers</summary>
+<summary><b>University of Sydney</b> · 6 offers</summary>
 
 [School website](https://www.sydney.edu.au) · [Edit this school](../schools/AU/university-of-sydney.toml)
 
@@ -276,6 +323,8 @@ Press a school to open it.
 |---|---|---|---|---|---|
 | [Canva Campus premium](https://www.sydney.edu.au/students/student-it/apps.html) | software | Premium Canva design tools for making slides, posters and resumes.<br>*Only while enrolled; AI features must follow the university's AI rules.* | University of Sydney students while enrolled. | Sign in to Canva with your UniKey. | 2026-12-30 |
 | [Downloadable study apps (MATLAB, Mathematica, EndNote and more)](https://www.sydney.edu.au/students/student-it/apps.html) | software | Maths, statistics, referencing and Microsoft developer tools for your own device, plus streamed specialist apps.<br>*Only while enrolled; some apps need the campus network or VPN, or run on Windows only.* | Enrolled students; the page's advice is written for those located onshore in Australia. | Download from the student IT apps page, or stream apps through UniConnect Cloud. | 2026-12-30 |
+| [Bus, shuttle or transit rides](https://www.sydney.edu.au/students/fees/materials-equipment.html) | transport | Rides on a campus shuttle or local public transport.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Counselling](https://www.sydney.edu.au/study/student-life/student-support.html) | health | Talk with a counsellor through the school.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
 | [3D printing at ThinkSpace and CreateSpace](https://www.library.sydney.edu.au/support/creative-technology/3d-printing) | printing | Library technology spaces let students 3D print with both the printer time and the plastic provided free.<br>*Up to 4 hours and 150 g per print, single colour, limited colours and material types.* | Current students and staff. | Book a library 3D printer at least 24 hours ahead and bring an STL file on a USB drive. | 2026-12-30 |
 | [Student casework and legal help (SRC and SUPRA)](https://www.sydney.edu.au/students/student-representation.html) | other | Student organisations give advice and legal help on tenancy, work, Centrelink and academic matters.<br>*Covers most, not all, legal matters; postgraduates must join SUPRA first.* | Undergraduates through the SRC; postgraduates through SUPRA. | Contact the SRC, or join SUPRA for free and then ask for help. | 2026-12-30 |
 
@@ -295,12 +344,14 @@ Press a school to open it.
 </details>
 
 <details>
-<summary><b>University of Technology Sydney</b> · 1 offer</summary>
+<summary><b>University of Technology Sydney</b> · 3 offers</summary>
 
 [School website](https://www.uts.edu.au/) · [Edit this school](../schools/AU/university-of-technology-sydney.toml)
 
 | What | Kind | What you get | Who | How to get it | Checked |
 |---|---|---|---|---|---|
+| [Microsoft 365](https://www.uts.edu.au/for-students/current-students/managing-your-course/using-uts-systems/software-available-students/office-365) | software | Microsoft Office apps such as Word, Excel and PowerPoint.<br>*The page does not say in so many words that it is free; check the rules there.* | Students. | See the link | 2026-12-30 🤖 |
+| [Counselling](https://www.uts.edu.au/for-students/new-students) | health | Talk with a counsellor through the school.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
 | [Legal help](https://www.uts.edu.au/for-students/current-students/support/when-things-go-wrong/student-legal-service) | other | Basic legal advice or help.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
 
 </details>
@@ -320,7 +371,7 @@ Press a school to open it.
 </details>
 
 <details>
-<summary><b>University of Wollongong</b> · 5 offers</summary>
+<summary><b>University of Wollongong</b> · 6 offers</summary>
 
 [School website](https://www.uow.edu.au) · [Edit this school](../schools/AU/university-of-wollongong.toml)
 
@@ -329,13 +380,14 @@ Press a school to open it.
 | [Microsoft Office on personal devices](https://www.uow.edu.au/its/student-email/) | software | Install the full Microsoft Office suite on your own computers and mobile devices.<br>*Up to 5 personal devices.* | Students with a university email account | Install it from inside your UOWmail account. | 2026-12-30 |
 | [24-hour laptop loans](https://www.uow.edu.au/its/support/) | hardware | The IT Service Desk lends laptops to students.<br>*24 hours at most, no renewals. The page mentions no fee.* | Current students | Take your student card to the IT Service Desk. | 2026-12-30 |
 | [Electric shuttle buses](https://www.uow.edu.au/about/locations/wollongong/getting-to-campus/) | transport | Zero-emission shuttle buses link the Wollongong campus with the train.<br>*Wollongong area only.* | Students and other campus visitors | Board at a shuttle stop; routes are on the getting to campus page. | 2026-12-30 |
+| [Period products](https://www.uow.edu.au/library/students/) | health | Pads and tampons on campus.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
 | [Pulse Pantry](https://pulse.uow.edu.au/pulse-pantry/) | food | A shop-style pantry where groceries cost points instead of money.<br>*10 points a week, which do not carry over; short opening hours. You must register for a timeslot ticket and bring your UOW student ID. Partly funded by the student services fee (SSAF).* | Current students in financial hardship | Visit during opening hours on the Wollongong campus and spend your weekly points. | 2026-12-30 |
 | [Student Legal Clinic](https://www.uow.edu.au/student/support-services/legal-clinic/) | other | A solicitor from the Illawarra Legal Centre gives confidential first-step legal advice, with free legal information sessions too.<br>*Preliminary advice only: no ongoing casework or court representation. Funded by the compulsory Student Services and Amenities Fee (SSAF).* | Current students | Book by phone for a phone or Wollongong campus appointment. | 2026-12-30 |
 
 </details>
 
 <details>
-<summary><b>UNSW Sydney</b> · 4 offers</summary>
+<summary><b>UNSW Sydney</b> · 5 offers</summary>
 
 [School website](https://www.unsw.edu.au) · [Edit this school](../schools/AU/unsw-sydney.toml)
 
@@ -343,34 +395,39 @@ Press a school to open it.
 |---|---|---|---|---|---|
 | [Library laptop lockers](https://www.library.unsw.edu.au/using-the-library/computers) | hardware | Self-service lockers lend a laptop with its charger.<br>*Up to 24 hours; return before the library closes and on time or you may be fined.* | UNSW students with a current zID. | Use your UNSW ID card at lockers in the Main, Law & Justice or Paddington libraries. | 2026-12-30 |
 | [Second Life Hub household and tech loans](https://arc.unsw.edu.au/ssaf) | hardware | Borrow everyday things such as laptops, kettles and microwaves instead of buying them.<br>*Funded by the Student Services and Amenities Fee; the page gives no loan period.* | UNSW students. | Ask Arc, the student organisation, about the Second Life Hub. | 2026-12-30 |
+| [Counselling](https://www.unsw.edu.au/student/support/health-wellbeing/mental-health/counselling) | health | Talk with a counsellor through the school.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
 | [Arc Food Hub and 24/7 food lockers](https://www.arc.unsw.edu.au/food-hub) | food | Pantry staples, fresh produce and hygiene items, with packs you can order to a locker.<br>*Set session times at Kensington; the Paddington cupboard is restocked from O Week to week 10.* | UNSW students; others may join after the first 45 minutes of a session. | Register online for a pantry session, or order a pack for locker pickup. | 2026-12-30 |
 | [Arc legal advice](https://www.arc.unsw.edu.au/help/international-support) | other | Confidential advice from a legal team on everyday and university matters.<br>*Visa advice is in high demand, with a wait of at least two weeks.* | Current UNSW students who are Arc members; joining is free. | Sign up to Arc, then book an online appointment. | 2026-12-30 |
 
 </details>
 
 <details>
-<summary><b>Victoria University</b> · 4 offers</summary>
+<summary><b>Victoria University</b> · 6 offers</summary>
 
 [School website](https://www.vu.edu.au) · [Edit this school](../schools/AU/victoria-university.toml)
 
 | What | Kind | What you get | Who | How to get it | Checked |
 |---|---|---|---|---|---|
 | [MATLAB and Simulink](https://www.vu.edu.au/about-vu/facilities-services-retail/services-retail/it-services/download-apps-software) | software | The campus-wide licence covers MATLAB, Simulink and add-on toolboxes, with a browser version too.<br>*Only while you are enrolled.* | Enrolled students | Create a MathWorks account through the university's MATLAB portal. | 2026-12-30 |
+| [Microsoft 365](https://www.vu.edu.au/about-vu/facilities-services-retail/services-retail/it-services/download-apps-software/office-365-for-students-staff) | software | Microsoft Office apps such as Word, Excel and PowerPoint.<br>*See the page for the exact rules.* | Students and staff. | See the link | 2026-12-30 🤖 |
 | [Read&Write and OrbitNote](https://www.vu.edu.au/about-vu/facilities-services-retail/services-retail/it-services/download-apps-software) | software | Reading and writing support tools for people who learn in different ways.<br>*Needs an active student email account.* | Victoria University students | Sign in with your student email account. | 2026-12-30 |
 | [Learning Hub and English Conversation Club](https://www.vu.edu.au/student-experience/advice-support/learning-hub) | learning | Study skills help, drop-in sessions and a casual English conversation club.<br>*Times vary by campus.* | All Victoria University students | Drop in with your study materials; check the Student Hub for club times. | 2026-12-30 |
 | [LinkedIn Learning](https://www.vu.edu.au/library/find-resources) | learning | Online video courses on business, software and creative skills.<br>*See the page for the exact rules.* | Students and staff. | See the link | 2026-12-30 🤖 |
+| [Counselling](https://www.vu.edu.au/student-experience/advice-support/counselling-mental-health) | health | Talk with a counsellor through the school.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
 
 </details>
 
 <details>
-<summary><b>Western Sydney University</b> · 4 offers</summary>
+<summary><b>Western Sydney University</b> · 6 offers</summary>
 
 [School website](https://www.westernsydney.edu.au) · [Edit this school](../schools/AU/western-sydney-university.toml)
 
 | What | Kind | What you get | Who | How to get it | Checked |
 |---|---|---|---|---|---|
 | [Adobe apps and Microsoft Office](https://www.westernsydney.edu.au/orientation/new-student-hub/systems) | software | A student account opens Adobe apps, Adobe self-paced courses and Microsoft Office.<br>*Office can be put on several devices, but the page garbles the exact number.* | Western Sydney University students | Sign in with your Western Account. | 2026-12-30 |
+| [Tutoring](https://www.westernsydney.edu.au/badanami/tutoring) | learning | Tutoring outside class to help with your courses.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
 | [Campus shuttle buses](https://www.westernsydney.edu.au/campus-operations/security/accessibility-transport-parking/shuttle-bus-timetable) | transport | Free buses link campuses with nearby stations and shops, with live tracking.<br>*Listed campuses only, on a continuous loop; no service on public holidays.* | People travelling to the Campbelltown, Hawkesbury, Parramatta and Penrith campuses | Check the timetable page or Shuttle Tracker, then board at a listed stop. | 2026-12-30 |
+| [Counselling](https://www.westernsydney.edu.au/future/student-life/counselling-service) | health | Talk with a counsellor through the school.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
 | [Western Sydney Wanderers match tickets](https://www.westernsydney.edu.au/students) | culture | Students can claim tickets to the football club's home games at CommBank Stadium.<br>*Home games in the current season only; the page does not state how many tickets there are.* | Western Sydney University students | Follow the ticket offer on the current students page. | 2026-12-30 |
 | [Student Legal Service](https://www.westernsydney.edu.au/schools/sol/student-legal-service) | other | Qualified lawyers at the university's Justice Clinic give legal advice and referrals.<br>*Paid from the student services fee. Lawyers cannot represent you in court.* | Current domestic and international students, including those at The College | Phone or email for an appointment, or drop in on Tuesdays 10am to 3pm in teaching weeks of Autumn and Spring. | 2026-12-30 |
 

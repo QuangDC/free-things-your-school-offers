@@ -1,0 +1,13 @@
+name = "Urban College of Boston"
+country = "US"
+website = "https://urbancollege.edu/"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Tutoring outside class to help with your courses."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://urbancollege.edu/student-services"
+checked = 2026-12-30
+found_by = "script"

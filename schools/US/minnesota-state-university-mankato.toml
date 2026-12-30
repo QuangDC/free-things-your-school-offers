@@ -71,3 +71,13 @@ limits = "See the page for the exact rules."
 source = "https://mankato.mnsu.edu/university-life/campus-services/student-affairs/student-emergency-resources/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Laptops for students"
+category = "hardware"
+summary = "Laptops provided by the school."
+who = "Students."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://library.mnsu.edu/"
+checked = 2026-12-30
+found_by = "script"

@@ -1,0 +1,23 @@
+name = "Butler Community College"
+country = "US"
+website = "https://www.butlercc.edu/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office apps such as Word, Excel and PowerPoint."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.butlercc.edu/academics/support-advising/mybutler-laptop"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Tutoring outside class to help with your courses."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.butlercc.edu/student-experience/student-services"
+checked = 2026-12-30
+found_by = "script"

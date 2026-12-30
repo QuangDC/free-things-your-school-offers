@@ -1,0 +1,23 @@
+name = "Dominican University"
+country = "US"
+website = "https://www.dom.edu/"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Tutoring outside class to help with your courses."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.dom.edu/academics/academic-success-center/aspire-program"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Food pantry"
+category = "food"
+summary = "Groceries from the school's food pantry."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.dom.edu/student-support/sse/support-your-health"
+checked = 2026-12-30
+found_by = "script"

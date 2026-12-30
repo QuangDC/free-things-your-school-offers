@@ -1,0 +1,13 @@
+name = "Central Alabama Community College"
+country = "US"
+website = "https://www.cacc.edu/"
+
+[[offers]]
+name = "Food pantry"
+category = "food"
+summary = "Groceries from the school's food pantry."
+who = "Students and staff."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://www.cacc.edu/cacc-life/food-pantry"
+checked = 2026-12-30
+found_by = "script"

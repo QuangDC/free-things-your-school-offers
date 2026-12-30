@@ -1,0 +1,13 @@
+name = "McMaster University"
+country = "CA"
+website = "https://www.mcmaster.ca/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office apps such as Word, Excel and PowerPoint."
+who = "Students and staff."
+limits = "See the page for the exact rules."
+source = "https://office365.mcmaster.ca/"
+checked = 2026-12-30
+found_by = "script"

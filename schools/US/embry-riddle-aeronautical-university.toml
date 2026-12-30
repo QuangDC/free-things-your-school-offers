@@ -11,3 +11,23 @@ limits = "See the page for the exact rules."
 source = "https://erau.edu/student-experience/student-services/support-and-tutoring"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Campus gym"
+category = "health"
+summary = "Use of the campus fitness or recreation center."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://erau.edu/student-experience/campus-community/fitness"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Free printing"
+category = "printing"
+summary = "A number of free printed pages or free printing on campus."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://erau.edu/student-experience/student-services/support-and-tutoring"
+checked = 2026-12-30
+found_by = "script"

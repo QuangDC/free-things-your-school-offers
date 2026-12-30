@@ -1,0 +1,13 @@
+name = "St. Mary's University"
+country = "US"
+website = "https://www.stmarytx.edu/"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Tutoring outside class to help with your courses."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.stmarytx.edu/academics/resources/rattler-success/writing-tutoring/"
+checked = 2026-12-30
+found_by = "script"

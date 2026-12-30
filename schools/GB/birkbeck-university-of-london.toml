@@ -1,0 +1,13 @@
+name = "Birkbeck, University of London"
+country = "GB"
+website = "https://www.bbk.ac.uk/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.bbk.ac.uk/student-services/counselling-service"
+checked = 2026-12-30
+found_by = "script"

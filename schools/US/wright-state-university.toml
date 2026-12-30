@@ -1,0 +1,53 @@
+name = "Wright State University"
+country = "US"
+website = "https://www.wright.edu/"
+
+[[offers]]
+name = "Bus, shuttle or transit rides"
+category = "transport"
+summary = "Rides on a campus shuttle or local public transport."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.wright.edu/facility-operations/transportation"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office apps such as Word, Excel and PowerPoint."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.wright.edu/information-technology/microsoft-365"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "MATLAB"
+category = "software"
+summary = "MATLAB technical computing software."
+who = "Students and staff."
+limits = "See the page for the exact rules."
+source = "https://www.wright.edu/information-technology/matlab-software"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Food pantry"
+category = "food"
+summary = "Groceries from the school's food pantry."
+who = "Students."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://www.wright.edu/student-affairs/resources-and-support/raider-food-pantry"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Camera and equipment loans"
+category = "hardware"
+summary = "Borrow equipment such as cameras, projectors or calculators."
+who = "Students."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://libraries.wright.edu/"
+checked = 2026-12-30
+found_by = "script"

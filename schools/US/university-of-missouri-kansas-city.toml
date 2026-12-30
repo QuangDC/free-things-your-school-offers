@@ -31,3 +31,33 @@ how = "Visit the pantry in the Dr. Raj Bala Agrawal Care Center."
 limits = "A 2024 university article gives a limit of 20 items a week."
 source = "https://www.umkc.edu/financial-wellness/resources/emergency-resources.php"
 checked = 2026-12-30
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.umkc.edu/wellness/services/counseling/types-of-therapy.php"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Camera and equipment loans"
+category = "hardware"
+summary = "Borrow equipment such as cameras, projectors or calculators."
+who = "Students."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://library.umkc.edu/mnl/"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Tutoring outside class to help with your courses."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.umkc.edu/asm/umkc-tutoring/"
+checked = 2026-12-30
+found_by = "script"

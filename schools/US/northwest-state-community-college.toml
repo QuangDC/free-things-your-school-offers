@@ -21,3 +21,33 @@ limits = "See the page for the exact rules."
 source = "https://it.northweststate.edu/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Career closet"
+category = "career"
+summary = "Professional clothes for interviews and career events."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://northweststate.edu/student-resources/"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Tutoring outside class to help with your courses."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://northweststate.edu/student-resources/"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Campus gym"
+category = "health"
+summary = "Use of the campus fitness or recreation center."
+who = "Students and staff."
+limits = "See the page for the exact rules."
+source = "https://northweststate.edu/student-activities/"
+checked = 2026-12-30
+found_by = "script"

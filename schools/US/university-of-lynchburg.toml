@@ -11,3 +11,23 @@ limits = "See the page for the exact rules."
 source = "https://www.lynchburg.edu/linkedin-learning-available-at-no-cost-to-lynchburg-students-faculty-and-staff/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Food pantry"
+category = "food"
+summary = "Groceries from the school's food pantry."
+who = "Students and staff."
+limits = "See the page for the exact rules."
+source = "https://www.lynchburg.edu/student-life/belonging/spiritual-life/"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "New York Times"
+category = "news"
+summary = "Digital access to the New York Times."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://libraryguides.lynchburg.edu/printpubs"
+checked = 2026-12-30
+found_by = "script"

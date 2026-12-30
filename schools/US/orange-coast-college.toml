@@ -11,3 +11,33 @@ limits = "See the page for the exact rules."
 source = "https://orangecoastcollege.edu/academics/lit-lang/writing-tutoring-center/index.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Bus, shuttle or transit rides"
+category = "transport"
+summary = "Rides on a campus shuttle or local public transport."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://orangecoastcollege.edu/services-support/basic-needs/transportation-resources/index.html"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Laptops for students"
+category = "hardware"
+summary = "Laptops provided by the school."
+who = "Students."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://libguides.orangecoastcollege.edu/tech-loans"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Camera and equipment loans"
+category = "hardware"
+summary = "Borrow equipment such as cameras, projectors or calculators."
+who = "Students."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://orangecoastcollege.edu/academics/library/student_resources.html"
+checked = 2026-12-30
+found_by = "script"

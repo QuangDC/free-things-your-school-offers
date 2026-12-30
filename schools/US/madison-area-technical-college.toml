@@ -42,3 +42,23 @@ how = "Call Group Health Cooperative to enroll, then book a visit at the Truax C
 limits = "Paid by compulsory student fees; some extra services cost money at a discounted rate."
 source = "https://madisoncollege.edu/student-experience/support/physical-health-wellness"
 checked = 2026-12-30
+
+[[offers]]
+name = "Legal help"
+category = "other"
+summary = "Basic legal advice or help."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://madisoncollege.edu/about/community/facilities/legal-clinic"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Tutoring outside class to help with your courses."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://madisoncollege.edu/student-experience/services/advising"
+checked = 2026-12-30
+found_by = "script"

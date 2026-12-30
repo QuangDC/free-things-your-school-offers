@@ -11,3 +11,23 @@ limits = "See the page for the exact rules."
 source = "https://www.nebrwesleyan.edu/inside-nwu/career-center/students-and-alumni/nwu-career-closet"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Food pantry"
+category = "food"
+summary = "Groceries from the school's food pantry."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.nebrwesleyan.edu/inside-nwu/prairie-wolf-pantry"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Tutoring outside class to help with your courses."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.nebrwesleyan.edu/inside-nwu/cooper-center/find-tutor"
+checked = 2026-12-30
+found_by = "script"

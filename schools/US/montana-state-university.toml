@@ -31,3 +31,13 @@ limits = "See the page for the exact rules."
 source = "https://www.montana.edu/wellness/health-ed-and-promotion/basic-needs/bounty-of-the-bridgers.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.montana.edu/wellness/services.html"
+checked = 2026-12-30
+found_by = "script"

@@ -1,0 +1,33 @@
+name = "University of Wisconsin–Parkside"
+country = "US"
+website = "https://www.uwp.edu/"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Tutoring outside class to help with your courses."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.uwp.edu/learn/academicsupport/parc/nettutor/"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "New York Times"
+category = "news"
+summary = "Digital access to the New York Times."
+who = "Students and staff."
+limits = "See the page for the exact rules."
+source = "https://www.uwp.edu/currentstudent/onlinestudentresources/"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Legal help"
+category = "other"
+summary = "Basic legal advice or help."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.uwp.edu/currentstudent/onlinestudentresources/"
+checked = 2026-12-30
+found_by = "script"

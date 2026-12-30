@@ -61,3 +61,13 @@ how = "Board a GRTC bus; check VCU Parking and Transportation for any ID steps."
 limits = "Covers GRTC buses; the page lists no other conditions."
 source = "https://www.vcu.edu/campus-life/around-campus/"
 checked = 2026-12-30
+
+[[offers]]
+name = "Laptops for students"
+category = "hardware"
+summary = "Laptops provided by the school."
+who = "Students."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://www.library.vcu.edu/spaces-tech/computing/"
+checked = 2026-12-30
+found_by = "script"

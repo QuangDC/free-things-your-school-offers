@@ -1,0 +1,13 @@
+name = "Davis & Elkins College"
+country = "US"
+website = "https://www.dewv.edu/"
+
+[[offers]]
+name = "Grammarly"
+category = "software"
+summary = "Paid version of the writing assistant."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://library.dewv.edu/FormattingPaper_Bibliography"
+checked = 2026-12-30
+found_by = "script"

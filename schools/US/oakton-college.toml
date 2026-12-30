@@ -21,3 +21,13 @@ limits = "See the page for the exact rules."
 source = "https://www.oakton.edu/academics/academic-services/learning-center/tutoring.php"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Legal help"
+category = "other"
+summary = "Basic legal advice or help."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.oakton.edu/library/biz-hub.php"
+checked = 2026-12-30
+found_by = "script"

@@ -21,3 +21,23 @@ limits = "See the page for the exact rules."
 source = "https://www.tri-c.edu/parking/rta-u-pass.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Laptops for students"
+category = "hardware"
+summary = "Laptops provided by the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.tri-c.edu/student-resources/student-laptop-program.html"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Free printing"
+category = "printing"
+summary = "A number of free printed pages or free printing on campus."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.tri-c.edu/stomp-card/student-printing.html"
+checked = 2026-12-30
+found_by = "script"

@@ -41,3 +41,23 @@ how = "Sign in with your university account."
 limits = "Listed as included in tuition."
 source = "https://www.uml.edu/admissions/whats-included.aspx"
 checked = 2026-12-30
+
+[[offers]]
+name = "Career closet"
+category = "career"
+summary = "Professional clothes for interviews and career events."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.uml.edu/msb/students/manning-career-closet.aspx"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Tutoring outside class to help with your courses."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.uml.edu/class/tutoring/"
+checked = 2026-12-30
+found_by = "script"

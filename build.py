@@ -118,7 +118,8 @@ def main():
 
     parts, codes = [], sorted({d["country"] for _, d in schools}, key=lambda c: (FIRST.index(c) if c in FIRST else len(FIRST), COUNTRIES[c]))
     total = sum(len(d["offers"]) for d in data.values())
-    parts.append(f"**{total} offers · {len(schools)} schools · {len(codes)} countries**\n")
+    robot = sum(bool(o.get("found_by")) for d in data.values() for o in d["offers"])
+    parts.append(f"**{total} offers · {len(schools)} schools · {len(codes)} countries**\n\n{total - robot} offers were read and confirmed on the official page. {robot} are marked 🤖: a script found them and they still need a reader.\n")
     anyone = next((d for f, d in data.items() if f.name == "any-school.toml"), None)
     if anyone:
         parts.append("## Any school\n\nOpen to students of any eligible school, once you prove you study there.\n\n" + table(anyone["offers"], today) + "\n")

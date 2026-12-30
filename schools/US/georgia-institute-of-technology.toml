@@ -31,3 +31,13 @@ how = "Arrange a rental with the Campus Closet."
 limits = "You must have the clothes dry-cleaned before returning them."
 source = "https://grad.gatech.edu/discounts-and-perks-grad-students"
 checked = 2026-12-30
+
+[[offers]]
+name = "Laptops for students"
+category = "hardware"
+summary = "Laptops provided by the school."
+who = "Students."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://library.gatech.edu/spaces-technology/gadgets"
+checked = 2026-12-30
+found_by = "script"

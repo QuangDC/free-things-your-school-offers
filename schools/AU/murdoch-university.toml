@@ -21,3 +21,23 @@ how = "Follow the Microsoft 365 link on the discounts and benefits page."
 limits = "For Murdoch students only."
 source = "https://www.murdoch.edu.au/mymurdoch/support-advice/get-involved/discounts-and-benefits"
 checked = 2026-12-30
+
+[[offers]]
+name = "Grammarly"
+category = "software"
+summary = "Paid version of the writing assistant."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.murdoch.edu.au/mymurdoch/support-advice/tools-apps"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students and staff."
+limits = "See the page for the exact rules."
+source = "https://www.murdoch.edu.au/explore/facilities/health-wellbeing/caladenia-counselling"
+checked = 2026-12-30
+found_by = "script"

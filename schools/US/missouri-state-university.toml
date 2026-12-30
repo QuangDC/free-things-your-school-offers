@@ -21,3 +21,23 @@ how = "Sign in with your Missouri State account."
 limits = "Needs an active university account."
 source = "https://www.missouristate.edu/Human/linkedin-learning.htm"
 checked = 2026-12-30
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Tutoring outside class to help with your courses."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://wp.MissouriState.edu/CurrentStudents/FAQs.htm"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Bus, shuttle or transit rides"
+category = "transport"
+summary = "Rides on a campus shuttle or local public transport."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://wp.MissouriState.edu/StudentLife/welcome-week.htm"
+checked = 2026-12-30
+found_by = "script"

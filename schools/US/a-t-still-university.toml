@@ -1,0 +1,13 @@
+name = "A.T. Still University"
+country = "US"
+website = "https://www.atsu.edu/"
+
+[[offers]]
+name = "Free printing"
+category = "printing"
+summary = "A number of free printed pages or free printing on campus."
+who = "Students and staff."
+limits = "See the page for the exact rules."
+source = "https://guides.atsu.edu/print"
+checked = 2026-12-30
+found_by = "script"

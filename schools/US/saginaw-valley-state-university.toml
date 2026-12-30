@@ -1,0 +1,13 @@
+name = "Saginaw Valley State University"
+country = "US"
+website = "https://www.svsu.edu/"
+
+[[offers]]
+name = "Food pantry"
+category = "food"
+summary = "Groceries from the school's food pantry."
+who = "Students."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://www.svsu.edu/foodpantry/"
+checked = 2026-12-30
+found_by = "script"

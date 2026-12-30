@@ -1,0 +1,13 @@
+name = "Tulane University"
+country = "US"
+website = "https://tulane.edu/"
+
+[[offers]]
+name = "Food pantry"
+category = "food"
+summary = "Groceries from the school's food pantry."
+who = "Students."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://cmvss.tulane.edu/personal-pantry"
+checked = 2026-12-30
+found_by = "script"

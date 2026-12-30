@@ -1,0 +1,13 @@
+name = "Claremont Graduate University"
+country = "US"
+website = "https://www.cgu.edu/"
+
+[[offers]]
+name = "Bus, shuttle or transit rides"
+category = "transport"
+summary = "Rides on a campus shuttle or local public transport."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://my.cgu.edu/dean-of-students/for-students/"
+checked = 2026-12-30
+found_by = "script"

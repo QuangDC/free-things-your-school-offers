@@ -1,0 +1,13 @@
+name = "Central New Mexico Community College"
+country = "US"
+website = "https://www.cnm.edu/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.cnm.edu/depts/dean-of-students/wellness-cnm"
+checked = 2026-12-30
+found_by = "script"

@@ -1,0 +1,23 @@
+name = "Indiana University South Bend"
+country = "US"
+website = "https://southbend.iu.edu/"
+
+[[offers]]
+name = "Food pantry"
+category = "food"
+summary = "Groceries from the school's food pantry."
+who = "Students and staff."
+limits = "See the page for the exact rules."
+source = "https://southbend.iu.edu/students/student-support-services/aes/index.html"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://southbend.iu.edu/students/student-support-services/counseling-center/index.html"
+checked = 2026-12-30
+found_by = "script"

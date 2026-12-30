@@ -1,0 +1,33 @@
+name = "Columbia-Greene Community College"
+country = "US"
+website = "https://www.columbiagreene.edu/"
+
+[[offers]]
+name = "Laptops for students"
+category = "hardware"
+summary = "Laptops provided by the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.columbiagreene.edu/academics/success-center/"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Camera and equipment loans"
+category = "hardware"
+summary = "Borrow equipment such as cameras, projectors or calculators."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.columbiagreene.edu/academics/success-center/"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Free printing"
+category = "printing"
+summary = "A number of free printed pages or free printing on campus."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.columbiagreene.edu/academics/success-center/"
+checked = 2026-12-30
+found_by = "script"

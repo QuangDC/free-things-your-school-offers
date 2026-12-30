@@ -1,0 +1,23 @@
+name = "North Shore Community College"
+country = "US"
+website = "https://www.northshore.edu/"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Tutoring outside class to help with your courses."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.northshore.edu/support/tutoring/index.html"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Food pantry"
+category = "food"
+summary = "Groceries from the school's food pantry."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.northshore.edu/support/wellness/food-insecurities.html"
+checked = 2026-12-30
+found_by = "script"

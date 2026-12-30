@@ -41,3 +41,23 @@ how = "Use the kiosk in the Dragons' Learning Den or ask at the Hagerty Library 
 limits = "Short-term use inside the library only."
 source = "https://library.drexel.edu/services/printing-scanning-computing"
 checked = 2026-12-30
+
+[[offers]]
+name = "Camera and equipment loans"
+category = "hardware"
+summary = "Borrow equipment such as cameras, projectors or calculators."
+who = "Students."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://drexel.edu/law/academics/library/"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://drexel.edu/counselingandhealth/counseling-center"
+checked = 2026-12-30
+found_by = "script"

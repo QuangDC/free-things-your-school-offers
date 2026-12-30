@@ -1,0 +1,23 @@
+name = "Texas A&M International University"
+country = "US"
+website = "https://www.tamiu.edu/"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Tutoring outside class to help with your courses."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.tamiu.edu/current.shtml"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Free printing"
+category = "printing"
+summary = "A number of free printed pages or free printing on campus."
+who = "Students and staff."
+limits = "See the page for the exact rules."
+source = "https://www.tamiu.edu/oit/wireless-printing.shtml"
+checked = 2026-12-30
+found_by = "script"

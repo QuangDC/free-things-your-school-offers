@@ -1,0 +1,13 @@
+name = "Mercer University"
+country = "US"
+website = "https://www.mercer.edu/"
+
+[[offers]]
+name = "Laptops for students"
+category = "hardware"
+summary = "Laptops provided by the school."
+who = "Students."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://law.mercer.edu/information-technology/"
+checked = 2026-12-30
+found_by = "script"

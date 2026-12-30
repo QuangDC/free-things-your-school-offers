@@ -1,0 +1,23 @@
+name = "Berkeley City College"
+country = "US"
+website = "https://www.berkeleycitycollege.edu/"
+
+[[offers]]
+name = "Food pantry"
+category = "food"
+summary = "Groceries from the school's food pantry."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.berkeleycitycollege.edu/basic-needs"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "New York Times"
+category = "news"
+summary = "Digital access to the New York Times."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.berkeleycitycollege.edu/library/faculty-support"
+checked = 2026-12-30
+found_by = "script"

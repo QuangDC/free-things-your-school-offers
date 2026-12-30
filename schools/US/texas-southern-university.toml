@@ -11,3 +11,23 @@ how = "Bring your Tiger1 Card to the Sterling Student Life Center."
 limits = "Wednesdays 11 am to 3 pm; relies on donations."
 source = "https://tsu.edu/student-services/departments/sterling-life-center.php"
 checked = 2026-12-30
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://tsu.edu/student-services/departments/counseling-center/index.php"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Laptops for students"
+category = "hardware"
+summary = "Laptops provided by the school."
+who = "Students."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://tsu.edu/academics/library/libspace.php"
+checked = 2026-12-30
+found_by = "script"

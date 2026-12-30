@@ -11,3 +11,13 @@ limits = "See the page for the exact rules."
 source = "https://www.bmcc.cuny.edu/student-affairs/counseling/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Tax return help"
+category = "other"
+summary = "Help with preparing a tax return."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.bmcc.cuny.edu/student-affairs/arc/tax-preparation/"
+checked = 2026-12-30
+found_by = "script"

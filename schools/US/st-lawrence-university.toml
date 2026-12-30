@@ -1,0 +1,23 @@
+name = "St. Lawrence University"
+country = "US"
+website = "https://www.stlawu.edu/"
+
+[[offers]]
+name = "Laptops for students"
+category = "hardware"
+summary = "Laptops provided by the school."
+who = "Students and staff."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://www.stlawu.edu/offices/world-languages-cultures-and-media/equipment"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Camera and equipment loans"
+category = "hardware"
+summary = "Borrow equipment such as cameras, projectors or calculators."
+who = "Students and staff."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://www.stlawu.edu/offices/world-languages-cultures-and-media/equipment"
+checked = 2026-12-30
+found_by = "script"

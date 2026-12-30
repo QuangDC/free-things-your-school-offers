@@ -1,0 +1,33 @@
+name = "Alfred University"
+country = "US"
+website = "https://www.alfred.edu/"
+
+[[offers]]
+name = "Free printing"
+category = "printing"
+summary = "A number of free printed pages or free printing on campus."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://my.alfred.edu/information-technology-services/print/"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Laptops for students"
+category = "hardware"
+summary = "Laptops provided by the school."
+who = "Students."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://my.alfred.edu/information-technology-services/helpdesk/equipment-lending-student.cfm"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Career closet"
+category = "career"
+summary = "Professional clothes for interviews and career events."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.alfred.edu/student-life/career-development-center/"
+checked = 2026-12-30
+found_by = "script"

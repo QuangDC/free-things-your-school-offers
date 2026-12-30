@@ -21,3 +21,23 @@ how = "Log in to apps.nau.edu with your NAU credentials."
 limits = "Only the approved catalog of applications is offered."
 source = "https://in.nau.edu/its/software/"
 checked = 2026-12-30
+
+[[offers]]
+name = "Bus, shuttle or transit rides"
+category = "transport"
+summary = "Rides on a campus shuttle or local public transport."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://nau.edu/flagstaff-campus/transportation/"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://nau.edu/flagstaff-campus/health-wellness/mental-health-support/"
+checked = 2026-12-30
+found_by = "script"

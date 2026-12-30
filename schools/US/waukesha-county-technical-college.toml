@@ -1,0 +1,23 @@
+name = "Waukesha County Technical College"
+country = "US"
+website = "https://www.wctc.edu/"
+
+[[offers]]
+name = "Food pantry"
+category = "food"
+summary = "Groceries from the school's food pantry."
+who = "Students."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://www.wctc.edu/WCTC/Campus-Life/Wellness-and-Support"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.wctc.edu/WCTC/Campus-Life/Wellness-and-Support/Mental-Health-Counseling-Services"
+checked = 2026-12-30
+found_by = "script"

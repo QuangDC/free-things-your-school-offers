@@ -11,3 +11,13 @@ limits = "See the page for the exact rules."
 source = "https://www.ferris.edu/university-college/asc/index.htm"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Food pantry"
+category = "food"
+summary = "Groceries from the school's food pantry."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.ferris.edu/student-life/deanofstudents/bulldog-pantry.htm"
+checked = 2026-12-30
+found_by = "script"

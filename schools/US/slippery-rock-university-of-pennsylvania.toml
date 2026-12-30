@@ -1,0 +1,13 @@
+name = "Slippery Rock University of Pennsylvania"
+country = "US"
+website = "https://www.sru.edu/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.sru.edu/life-at-sru/health-and-wellness/counseling-center"
+checked = 2026-12-30
+found_by = "script"

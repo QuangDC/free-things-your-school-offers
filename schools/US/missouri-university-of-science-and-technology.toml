@@ -1,0 +1,33 @@
+name = "Missouri University of Science and Technology"
+country = "US"
+website = "https://www.mst.edu/"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Tutoring outside class to help with your courses."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://ssc.mst.edu/tutoring/"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Campus gym"
+category = "health"
+summary = "Use of the campus fitness or recreation center."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.mst.edu/campus-life/"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://wellbeing.mst.edu/counseling/"
+checked = 2026-12-30
+found_by = "script"

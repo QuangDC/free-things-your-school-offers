@@ -1,0 +1,53 @@
+name = "University of California, Irvine"
+country = "US"
+website = "https://www.uci.edu/"
+
+[[offers]]
+name = "Food pantry"
+category = "food"
+summary = "Groceries from the school's food pantry."
+who = "Students."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://basicneeds.uci.edu/fresh-pantry/"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Laptops for students"
+category = "hardware"
+summary = "Laptops provided by the school."
+who = "Students."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://www.lib.uci.edu/locations-hours/grunigen-medical-library"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "New York Times"
+category = "news"
+summary = "Digital access to the New York Times."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.lib.uci.edu/get-help/getting-started-at-the-libraries"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Wall Street Journal"
+category = "news"
+summary = "Digital access to the Wall Street Journal."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.lib.uci.edu/get-help/getting-started-at-the-libraries"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Camera and equipment loans"
+category = "hardware"
+summary = "Borrow equipment such as cameras, projectors or calculators."
+who = "Students."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://www.lib.uci.edu/get-help/getting-started-at-the-libraries"
+checked = 2026-12-30
+found_by = "script"

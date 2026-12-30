@@ -1,0 +1,33 @@
+name = "Clarendon College"
+country = "US"
+website = "https://www.clarendoncollege.edu/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office apps such as Word, Excel and PowerPoint."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.clarendoncollege.edu/studentservices/office365.html"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Tutoring outside class to help with your courses."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.clarendoncollege.edu/studentservices/successcenter.html"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Free printing"
+category = "printing"
+summary = "A number of free printed pages or free printing on campus."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.clarendoncollege.edu/academics/library-services/library-services-details.html"
+checked = 2026-12-30
+found_by = "script"

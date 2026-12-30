@@ -11,3 +11,23 @@ limits = "See the page for the exact rules."
 source = "https://www.ocean.edu/student-resources/counseling-center/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Tutoring outside class to help with your courses."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.ocean.edu/student-resources/tutoring/"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Food pantry"
+category = "food"
+summary = "Groceries from the school's food pantry."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.ocean.edu/campus-life/"
+checked = 2026-12-30
+found_by = "script"

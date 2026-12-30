@@ -1,0 +1,13 @@
+name = "University of Missouri"
+country = "US"
+website = "https://missouri.edu/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://wellbeing.missouri.edu/mental-health-appointments/"
+checked = 2026-12-30
+found_by = "script"

@@ -31,3 +31,13 @@ limits = "See the page for the exact rules."
 source = "https://www.bakersfieldcollege.edu/academics/career-education/linkedin-learning-for-students.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Legal help"
+category = "other"
+summary = "Basic legal advice or help."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.bakersfieldcollege.edu/campus-life/student-communities/undocumented-students/legal-services.html"
+checked = 2026-12-30
+found_by = "script"

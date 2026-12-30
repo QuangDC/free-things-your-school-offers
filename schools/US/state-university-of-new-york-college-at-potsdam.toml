@@ -11,3 +11,13 @@ limits = "See the page for the exact rules."
 source = "https://www.potsdam.edu/current/bear-shuttle"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Tutoring outside class to help with your courses."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.potsdam.edu/academics/resources/tutoring"
+checked = 2026-12-30
+found_by = "script"

@@ -1,0 +1,13 @@
+name = "Texas A&M University - Commerce"
+country = "US"
+website = "https://www.etamu.edu/"
+
+[[offers]]
+name = "Adobe Creative Cloud"
+category = "software"
+summary = "Adobe apps for design, photo and video."
+who = "Students and staff."
+limits = "See the page for the exact rules."
+source = "https://www.etamu.edu/adobe/"
+checked = 2026-12-30
+found_by = "script"

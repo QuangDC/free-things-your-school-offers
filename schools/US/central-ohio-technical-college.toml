@@ -11,3 +11,13 @@ limits = "See the page for the exact rules."
 source = "https://www.cotc.edu/tutoring-services"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Campus gym"
+category = "health"
+summary = "Use of the campus fitness or recreation center."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.cotc.edu/recreational-sports"
+checked = 2026-12-30
+found_by = "script"

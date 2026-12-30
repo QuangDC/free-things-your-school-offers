@@ -1,0 +1,13 @@
+name = "Taylor University"
+country = "US"
+website = "https://www.taylor.edu/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.taylor.edu/about/offices/counseling-center/faqs"
+checked = 2026-12-30
+found_by = "script"

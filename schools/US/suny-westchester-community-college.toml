@@ -21,3 +21,23 @@ limits = "See the page for the exact rules."
 source = "https://www.sunywcc.edu/about/offices-resources/student-affairs/student-life/department-of-mental-health-counseling-services/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Laptops for students"
+category = "hardware"
+summary = "Laptops provided by the school."
+who = "Students."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://library.sunywcc.edu/homepage/studentlaptoploan"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Tutoring outside class to help with your courses."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.sunywcc.edu/about/offices-resources/academic-affairs/learning-resources-library-media-it/academic-support-center/"
+checked = 2026-12-30
+found_by = "script"

@@ -41,3 +41,13 @@ how = "Use your UNSW ID card at lockers in the Main, Law & Justice or Paddington
 limits = "Up to 24 hours; return before the library closes and on time or you may be fined."
 source = "https://www.library.unsw.edu.au/using-the-library/computers"
 checked = 2026-12-30
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.unsw.edu.au/student/support/health-wellbeing/mental-health/counselling"
+checked = 2026-12-30
+found_by = "script"

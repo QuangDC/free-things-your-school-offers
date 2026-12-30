@@ -1,0 +1,33 @@
+name = "Northeast State Community College"
+country = "US"
+website = "https://www.northeaststate.edu/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office apps such as Word, Excel and PowerPoint."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.northeaststate.edu/students/adult-learners.html"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.northeaststate.edu/student-services/counseling/"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Tutoring outside class to help with your courses."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.northeaststate.edu/academic-affairs/academic-services/tutoring-schedule.html"
+checked = 2026-12-30
+found_by = "script"

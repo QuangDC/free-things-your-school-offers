@@ -1,0 +1,33 @@
+name = "Montana State University Billings"
+country = "US"
+website = "https://www.msubillings.edu/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office apps such as Word, Excel and PowerPoint."
+who = "Students and staff."
+limits = "See the page for the exact rules."
+source = "https://www.msubillings.edu/it/software/office365/index.htm"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Camera and equipment loans"
+category = "hardware"
+summary = "Borrow equipment such as cameras, projectors or calculators."
+who = "Students."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://www.msubillings.edu/asc/faq.htm"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Laptops for students"
+category = "hardware"
+summary = "Laptops provided by the school."
+who = "Students."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://www.msubillings.edu/it/loanerlaptop.htm"
+checked = 2026-12-30
+found_by = "script"

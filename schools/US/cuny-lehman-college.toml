@@ -1,0 +1,13 @@
+name = "CUNY Lehman College"
+country = "US"
+website = "https://www.lehman.cuny.edu/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.lehman.cuny.edu/student-affairs/counseling-center/faqs/"
+checked = 2026-12-30
+found_by = "script"

@@ -41,3 +41,23 @@ limits = "See the page for the exact rules."
 source = "https://www.ufl.edu/current-students/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Free printing"
+category = "printing"
+summary = "A number of free printed pages or free printing on campus."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://guides.law.ufl.edu/tech"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Camera and equipment loans"
+category = "hardware"
+summary = "Borrow equipment such as cameras, projectors or calculators."
+who = "Students."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://education.uflib.ufl.edu/"
+checked = 2026-12-30
+found_by = "script"

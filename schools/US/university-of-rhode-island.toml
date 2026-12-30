@@ -11,3 +11,13 @@ how = "Print at the centre; the network tracks your credits."
 limits = "200 black-and-white and 50 colour sheets a semester, with no rollover."
 source = "https://web.uri.edu/ecc/guide-to-services/"
 checked = 2026-12-30
+
+[[offers]]
+name = "Bus, shuttle or transit rides"
+category = "transport"
+summary = "Rides on a campus shuttle or local public transport."
+who = "Students and staff."
+limits = "See the page for the exact rules."
+source = "https://web.uri.edu/commuter-housing/"
+checked = 2026-12-30
+found_by = "script"

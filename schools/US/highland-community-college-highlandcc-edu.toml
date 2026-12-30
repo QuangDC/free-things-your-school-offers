@@ -1,0 +1,23 @@
+name = "Highland Community College (highlandcc.edu)"
+country = "US"
+website = "https://www.highlandcc.edu/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office apps such as Word, Excel and PowerPoint."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.highlandcc.edu/campus-resources/it-help-desk/"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.highlandcc.edu/studentlife/student-resources/health-counseling/"
+checked = 2026-12-30
+found_by = "script"

@@ -11,3 +11,13 @@ limits = "See the page for the exact rules."
 source = "https://www.msmc.edu/life-at-the-mount/living-dining/explore-the-hudson-valley/shuttle-schedule/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Tutoring outside class to help with your courses."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.msmc.edu/life-at-the-mount/center-for-academic-and-career-services/tutoring-services-and-writing-center/"
+checked = 2026-12-30
+found_by = "script"

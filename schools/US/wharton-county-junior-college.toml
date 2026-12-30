@@ -11,3 +11,13 @@ limits = "See the page for the exact rules."
 source = "https://wcjc.edu/support/health-and-safety/counseling-and-mental-health.aspx"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Free printing"
+category = "printing"
+summary = "A number of free printed pages or free printing on campus."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.wcjc.edu/support/trio-student-support-services.aspx"
+checked = 2026-12-30
+found_by = "script"

@@ -1,0 +1,13 @@
+name = "Pace University"
+country = "US"
+website = "https://www.pace.edu/"
+
+[[offers]]
+name = "Tax return help"
+category = "other"
+summary = "Help with preparing a tax return."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.pace.edu/iss/legal-and-financial-resources/international-student-and-scholar-tax-obligations"
+checked = 2026-12-30
+found_by = "script"

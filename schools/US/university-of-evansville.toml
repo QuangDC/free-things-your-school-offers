@@ -1,0 +1,13 @@
+name = "University of Evansville"
+country = "US"
+website = "https://www.evansville.edu/"
+
+[[offers]]
+name = "Campus gym"
+category = "health"
+summary = "Use of the campus fitness or recreation center."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.evansville.edu/fitnesscenter/index.cfm"
+checked = 2026-12-30
+found_by = "script"

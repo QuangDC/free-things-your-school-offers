@@ -11,3 +11,13 @@ limits = "See the page for the exact rules."
 source = "https://calbaptist.edu/life-at-cbu/student-support-services/university-card-services/transportation-programs"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Tutoring outside class to help with your courses."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://calbaptist.edu/life-at-cbu/student-support-services/"
+checked = 2026-12-30
+found_by = "script"

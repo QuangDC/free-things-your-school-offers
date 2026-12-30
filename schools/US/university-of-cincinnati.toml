@@ -41,3 +41,13 @@ limits = "See the page for the exact rules."
 source = "https://www.uc.edu/campus-life/learning-commons/programs/peer-tutoring.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Food pantry"
+category = "food"
+summary = "Groceries from the school's food pantry."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.uc.edu/campus-life/student-affairs/get-support/dos/bearcats-pantry.html"
+checked = 2026-12-30
+found_by = "script"

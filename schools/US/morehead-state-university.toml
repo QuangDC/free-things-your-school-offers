@@ -11,3 +11,13 @@ limits = "See the page for the exact rules."
 source = "https://www.moreheadstate.edu/about-msu/campus-map/transportation-services"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Food pantry"
+category = "food"
+summary = "Groceries from the school's food pantry."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.moreheadstate.edu/student-life/wellness-safety/student-emergency-resources/"
+checked = 2026-12-30
+found_by = "script"

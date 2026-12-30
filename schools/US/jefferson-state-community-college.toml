@@ -1,0 +1,13 @@
+name = "Jefferson State Community College"
+country = "US"
+website = "https://www.jeffersonstate.edu/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.jeffersonstate.edu/student-hub/student-services/counseling-services-for-students/"
+checked = 2026-12-30
+found_by = "script"

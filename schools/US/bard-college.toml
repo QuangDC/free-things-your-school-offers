@@ -1,0 +1,13 @@
+name = "Bard College"
+country = "US"
+website = "https://www.bard.edu/"
+
+[[offers]]
+name = "Campus gym"
+category = "health"
+summary = "Use of the campus fitness or recreation center."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.bard.edu/bardabroad/berlin/student-life/"
+checked = 2026-12-30
+found_by = "script"

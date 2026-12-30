@@ -11,3 +11,13 @@ limits = "See the page for the exact rules."
 source = "https://www.babson.edu/health-and-wellness/advising-and-support/peer-tutoring/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.babson.edu/graduate/student-experience/health-and-wellness/"
+checked = 2026-12-30
+found_by = "script"

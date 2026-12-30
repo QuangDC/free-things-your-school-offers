@@ -1,0 +1,13 @@
+name = "CUNY Hostos Community College"
+country = "US"
+website = "https://www.hostos.cuny.edu/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office apps such as Word, Excel and PowerPoint."
+who = "Students and staff."
+limits = "See the page for the exact rules."
+source = "https://guides.hostos.cuny.edu/tech-help/ms"
+checked = 2026-12-30
+found_by = "script"

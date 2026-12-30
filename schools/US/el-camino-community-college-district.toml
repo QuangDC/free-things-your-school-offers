@@ -1,0 +1,13 @@
+name = "El Camino Community College District"
+country = "US"
+website = "https://www.elcamino.edu/"
+
+[[offers]]
+name = "Food pantry"
+category = "food"
+summary = "Groceries from the school's food pantry."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.elcamino.edu/support/resources/basics/warrior-pantry/index.php"
+checked = 2026-12-30
+found_by = "script"

@@ -21,3 +21,13 @@ limits = "See the page for the exact rules."
 source = "https://www.smsu.edu/administration/deanofstudents/supporting-student-basic-needs.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Tutoring outside class to help with your courses."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.smsu.edu/campuslife/dgssc/what-is-tutor.html"
+checked = 2026-12-30
+found_by = "script"

@@ -11,3 +11,33 @@ limits = "See the page for the exact rules."
 source = "https://www.cascadia.edu/student-resources/academic-support/learning-center/default.aspx"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Camera and equipment loans"
+category = "hardware"
+summary = "Borrow equipment such as cameras, projectors or calculators."
+who = "Students."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://www.cascadia.edu/student-resources/academic-support/learning-center/default.aspx"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Laptops for students"
+category = "hardware"
+summary = "Laptops provided by the school."
+who = "Students."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://www.cascadia.edu/student-resources/computing-services/default.aspx"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.cascadia.edu/student-resources/academic-support/accessibility.aspx"
+checked = 2026-12-30
+found_by = "script"

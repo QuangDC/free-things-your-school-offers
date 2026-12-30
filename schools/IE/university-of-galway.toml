@@ -32,3 +32,43 @@ how = "Book first with the online appointment request form."
 limits = "Usually free, but some services on the price list are charged."
 source = "https://www.universityofgalway.ie/health_unit/servicesfees/"
 checked = 2026-12-30
+
+[[offers]]
+name = "Free printing"
+category = "printing"
+summary = "A number of free printed pages or free printing on campus."
+who = "Students and staff."
+limits = "See the page for the exact rules."
+source = "https://library.universityofgalway.ie/studying/makerspace/"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Makerspace and 3D printing"
+category = "hardware"
+summary = "Use of a makerspace or 3D printers."
+who = "Students and staff."
+limits = "See the page for the exact rules."
+source = "https://library.universityofgalway.ie/studying/makerspace/"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Camera and equipment loans"
+category = "hardware"
+summary = "Borrow equipment such as cameras, projectors or calculators."
+who = "Students."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://library.universityofgalway.ie/studying/makerspace/"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.universityofgalway.ie/counsellors/"
+checked = 2026-12-30
+found_by = "script"

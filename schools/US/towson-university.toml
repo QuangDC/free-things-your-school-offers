@@ -61,3 +61,23 @@ limits = "See the page for the exact rules."
 source = "https://www.towson.edu/transportation/shuttle/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Campus gym"
+category = "health"
+summary = "Use of the campus fitness or recreation center."
+who = "Students and staff."
+limits = "See the page for the exact rules."
+source = "https://www.towson.edu/studentlife/activities/recreation/"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.towson.edu/counseling/"
+checked = 2026-12-30
+found_by = "script"

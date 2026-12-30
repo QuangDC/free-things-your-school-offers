@@ -1,0 +1,23 @@
+name = "Youngstown State University"
+country = "US"
+website = "https://ysu.edu/"
+
+[[offers]]
+name = "Food pantry"
+category = "food"
+summary = "Groceries from the school's food pantry."
+who = "Students and staff."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://ysu.edu/dean-of-students/penguin-pantry"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Tutoring outside class to help with your courses."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://ysu.edu/resch-academic-success-center/tutoring-services"
+checked = 2026-12-30
+found_by = "script"

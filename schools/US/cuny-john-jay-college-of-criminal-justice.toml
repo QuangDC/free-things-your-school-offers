@@ -11,3 +11,23 @@ limits = "See the page for the exact rules."
 source = "https://www.jjay.cuny.edu/student-life/wellness-center/food-pantry"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Period products"
+category = "health"
+summary = "Pads and tampons on campus."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.jjay.cuny.edu/student-life/womens-center"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Tutoring outside class to help with your courses."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.jjay.cuny.edu/student-life/student-resources"
+checked = 2026-12-30
+found_by = "script"

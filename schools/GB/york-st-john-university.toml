@@ -1,0 +1,13 @@
+name = "York St John University"
+country = "GB"
+website = "https://www.yorksj.ac.uk/"
+
+[[offers]]
+name = "Laptops for students"
+category = "hardware"
+summary = "Laptops provided by the school."
+who = "Students."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://www.yorksj.ac.uk/study/student-support/specialist-support/commuting/"
+checked = 2026-12-30
+found_by = "script"

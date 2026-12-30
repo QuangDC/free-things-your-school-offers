@@ -11,3 +11,13 @@ limits = "See the page for the exact rules."
 source = "https://www.torontomu.ca/current-students/personal-information/transitioning/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Makerspace and 3D printing"
+category = "hardware"
+summary = "Use of a makerspace or 3D printers."
+who = "Students and staff."
+limits = "See the page for the exact rules."
+source = "https://library.torontomu.ca/dmelab/home/3dprinting/"
+checked = 2026-12-30
+found_by = "script"

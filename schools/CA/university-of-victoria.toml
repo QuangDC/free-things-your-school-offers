@@ -1,0 +1,23 @@
+name = "University of Victoria"
+country = "CA"
+website = "https://www.uvic.ca/"
+
+[[offers]]
+name = "Laptops for students"
+category = "hardware"
+summary = "Laptops provided by the school."
+who = "Students."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://www.uvic.ca/library/find-borrow/borrowing/index.php"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Camera and equipment loans"
+category = "hardware"
+summary = "Borrow equipment such as cameras, projectors or calculators."
+who = "Students."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://www.uvic.ca/library/find-borrow/borrowing/index.php"
+checked = 2026-12-30
+found_by = "script"

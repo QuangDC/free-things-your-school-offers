@@ -11,3 +11,13 @@ limits = "See the page for the exact rules."
 source = "https://dickinsonstate.edu/academics/academic-resources/tutoring-and-peer-mentoring-center/index.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office apps such as Word, Excel and PowerPoint."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://dickinsonstate.edu/academics/academic-resources/its/index.html"
+checked = 2026-12-30
+found_by = "script"

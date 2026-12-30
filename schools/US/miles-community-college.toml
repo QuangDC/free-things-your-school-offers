@@ -11,3 +11,13 @@ limits = "See the page for the exact rules."
 source = "https://www.milescc.edu/CampusServices/CAS/tutoring.aspx"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students and staff."
+limits = "See the page for the exact rules."
+source = "https://www.milescc.edu/Counseling/Counseling.aspx"
+checked = 2026-12-30
+found_by = "script"

@@ -11,3 +11,13 @@ limits = "See the page for the exact rules."
 source = "https://www.flcc.edu/tutoring/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Free printing"
+category = "printing"
+summary = "A number of free printed pages or free printing on campus."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://library.flcc.edu/services/printing/"
+checked = 2026-12-30
+found_by = "script"

@@ -11,3 +11,13 @@ limits = "See the page for the exact rules."
 source = "https://www.usd.edu/About/Departments-Offices-and-Resources/Student-Counseling-Center"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office apps such as Word, Excel and PowerPoint."
+who = "Students and staff."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://www.usd.edu/Resources-For/Current-Students"
+checked = 2026-12-30
+found_by = "script"

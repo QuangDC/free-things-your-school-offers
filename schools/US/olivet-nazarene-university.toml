@@ -1,0 +1,13 @@
+name = "Olivet Nazarene University"
+country = "US"
+website = "https://www.olivet.edu/"
+
+[[offers]]
+name = "Camera and equipment loans"
+category = "hardware"
+summary = "Borrow equipment such as cameras, projectors or calculators."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.olivet.edu/current-students/"
+checked = 2026-12-30
+found_by = "script"

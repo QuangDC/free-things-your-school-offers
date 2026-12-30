@@ -1,0 +1,13 @@
+name = "Runshaw College"
+country = "GB"
+website = "https://runshaw.ac.uk/"
+
+[[offers]]
+name = "Food pantry"
+category = "food"
+summary = "Groceries from the school's food pantry."
+who = "Students and staff."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://runshaw.ac.uk/runshaws-food-bank-spreading-kindness-this-christmas/"
+checked = 2026-12-30
+found_by = "script"

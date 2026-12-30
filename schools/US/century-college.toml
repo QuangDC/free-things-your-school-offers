@@ -1,0 +1,13 @@
+name = "Century College"
+country = "US"
+website = "https://www.century.edu/"
+
+[[offers]]
+name = "Campus gym"
+category = "health"
+summary = "Use of the campus fitness or recreation center."
+who = "Students and staff."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://www.century.edu/campus-life/student-life/fitness-center/"
+checked = 2026-12-30
+found_by = "script"

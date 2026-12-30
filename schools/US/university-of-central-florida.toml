@@ -31,3 +31,13 @@ how = "See the Student Government academic services page for booth details."
 limits = "Paid for by Student Government."
 source = "https://studentgovernment.ucf.edu/services/academic/"
 checked = 2026-12-30
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://caps.sswb.ucf.edu"
+checked = 2026-12-30
+found_by = "script"

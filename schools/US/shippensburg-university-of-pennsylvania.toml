@@ -1,0 +1,23 @@
+name = "Shippensburg University of Pennsylvania"
+country = "US"
+website = "https://www.ship.edu/"
+
+[[offers]]
+name = "Laptops for students"
+category = "hardware"
+summary = "Laptops provided by the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.ship.edu/about/offices/technology/antivirus/"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Tutoring outside class to help with your courses."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.ship.edu/life/dean-students/NonTraditional/"
+checked = 2026-12-30
+found_by = "script"

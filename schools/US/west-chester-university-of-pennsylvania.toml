@@ -1,0 +1,23 @@
+name = "West Chester University of Pennsylvania"
+country = "US"
+website = "https://www.wcupa.edu/"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Tutoring outside class to help with your courses."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.wcupa.edu/universityCollege/larc/tutor.aspx"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Bus, shuttle or transit rides"
+category = "transport"
+summary = "Rides on a campus shuttle or local public transport."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.wcupa.edu/_services/residenceLife/housing/campusLife.aspx"
+checked = 2026-12-30
+found_by = "script"

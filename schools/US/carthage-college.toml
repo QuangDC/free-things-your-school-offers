@@ -1,0 +1,13 @@
+name = "Carthage College"
+country = "US"
+website = "https://www.carthage.edu/"
+
+[[offers]]
+name = "Bus, shuttle or transit rides"
+category = "transport"
+summary = "Rides on a campus shuttle or local public transport."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.carthage.edu/life-at-carthage/health-wellness-safety/public-safety/campus-shuttle-services/"
+checked = 2026-12-30
+found_by = "script"

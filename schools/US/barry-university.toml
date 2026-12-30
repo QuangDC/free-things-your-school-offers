@@ -1,0 +1,13 @@
+name = "Barry University"
+country = "US"
+website = "https://www.barry.edu/"
+
+[[offers]]
+name = "Campus gym"
+category = "health"
+summary = "Use of the campus fitness or recreation center."
+who = "Students and staff."
+limits = "See the page for the exact rules."
+source = "https://www.barry.edu/en/campus-recreation/"
+checked = 2026-12-30
+found_by = "script"

@@ -11,3 +11,23 @@ limits = "See the page for the exact rules."
 source = "https://www.csc.edu/healthserv/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office apps such as Word, Excel and PowerPoint."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.csc.edu/technology/students/free-microsoft-office/"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Food pantry"
+category = "food"
+summary = "Groceries from the school's food pantry."
+who = "Students."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://www.csc.edu/basic-needs/food/"
+checked = 2026-12-30
+found_by = "script"

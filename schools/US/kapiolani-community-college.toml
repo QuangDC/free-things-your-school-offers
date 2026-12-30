@@ -1,0 +1,23 @@
+name = "Kapiolani Community College"
+country = "US"
+website = "https://www.kapiolani.hawaii.edu/"
+
+[[offers]]
+name = "Free printing"
+category = "printing"
+summary = "A number of free printed pages or free printing on campus."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.kapiolani.hawaii.edu/support-and-campus-life/wi-fi-computers-and-printing/"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Laptops for students"
+category = "hardware"
+summary = "Laptops provided by the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.kapiolani.hawaii.edu/support-and-campus-life/trio/"
+checked = 2026-12-30
+found_by = "script"

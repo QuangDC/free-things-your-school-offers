@@ -1,0 +1,13 @@
+name = "Tabor College"
+country = "US"
+website = "https://tabor.edu/"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Tutoring outside class to help with your courses."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://tabor.edu/undergraduate/student-life/student-success/"
+checked = 2026-12-30
+found_by = "script"

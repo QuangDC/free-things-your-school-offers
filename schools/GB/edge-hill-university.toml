@@ -31,3 +31,33 @@ limits = "See the page for the exact rules."
 source = "https://www.edgehill.ac.uk/study/student-experience/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Laptops for students"
+category = "hardware"
+summary = "Laptops provided by the school."
+who = "Students."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://www.edgehill.ac.uk/departments/support/ls/library/laptop-loans/"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.edgehill.ac.uk/departments/support/studentservices/wellbeing/counselling/"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Campus gym"
+category = "health"
+summary = "Use of the campus fitness or recreation center."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.edgehill.ac.uk/scholarships/current-students/sports/"
+checked = 2026-12-30
+found_by = "script"

@@ -1,0 +1,23 @@
+name = "University of Wisconsin-River Falls"
+country = "US"
+website = "https://www.uwrf.edu/"
+
+[[offers]]
+name = "Campus gym"
+category = "health"
+summary = "Use of the campus fitness or recreation center."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://students.uwrf.edu/recreation"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Tutoring outside class to help with your courses."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.uwrf.edu/student-life/support-and-services"
+checked = 2026-12-30
+found_by = "script"

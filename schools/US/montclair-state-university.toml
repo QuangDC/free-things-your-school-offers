@@ -21,3 +21,43 @@ limits = "See the page for the exact rules."
 source = "https://inside.montclair.edu/resources/academic-success-and-tutoring"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Bus, shuttle or transit rides"
+category = "transport"
+summary = "Rides on a campus shuttle or local public transport."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://inside.montclair.edu/administration/university-facilities/parking-services/resident-commuter-parking"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Free printing"
+category = "printing"
+summary = "A number of free printed pages or free printing on campus."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://inside.montclair.edu/campus-life-and-recreation/commuter-life-office"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Food pantry"
+category = "food"
+summary = "Groceries from the school's food pantry."
+who = "Students and staff."
+limits = "See the page for the exact rules."
+source = "https://inside.montclair.edu/health-safety-wellness/hunger-free-campus/our-food-pantries"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Career closet"
+category = "career"
+summary = "Professional clothes for interviews and career events."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.montclair.edu/campus-life/you-belong"
+checked = 2026-12-30
+found_by = "script"

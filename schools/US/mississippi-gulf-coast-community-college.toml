@@ -1,0 +1,13 @@
+name = "Mississippi Gulf Coast Community College"
+country = "US"
+website = "https://mgccc.edu/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office apps such as Word, Excel and PowerPoint."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://mgccc.edu/contact/it-helpdesk/"
+checked = 2026-12-30
+found_by = "script"

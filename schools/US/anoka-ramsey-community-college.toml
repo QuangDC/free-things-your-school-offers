@@ -1,0 +1,23 @@
+name = "Anoka-Ramsey Community College"
+country = "US"
+website = "https://www.anokaramsey.edu/"
+
+[[offers]]
+name = "Legal help"
+category = "other"
+summary = "Basic legal advice or help."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.anokaramsey.edu/support/health-and-wellbeing/basic-needs-support/legal-resources.html"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.anokaramsey.edu/support/health-and-wellbeing/basic-needs-support/index.html"
+checked = 2026-12-30
+found_by = "script"

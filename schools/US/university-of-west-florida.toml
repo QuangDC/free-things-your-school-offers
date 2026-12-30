@@ -11,3 +11,23 @@ limits = "See the page for the exact rules."
 source = "https://uwf.edu/academic-affairs/departments/help-desk/software/microsoft-365-student-advantage/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Laptops for students"
+category = "hardware"
+summary = "Laptops provided by the school."
+who = "Students."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://uwf.edu/offices/military-services/military-veteran-transition-assistance-center/student-services/laptop-loan-program/"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Legal help"
+category = "other"
+summary = "Basic legal advice or help."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://uwf.edu/offices/general-counsel/"
+checked = 2026-12-30
+found_by = "script"

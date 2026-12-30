@@ -21,3 +21,13 @@ limits = "See the page for the exact rules."
 source = "https://www.uwsp.edu/dean-of-students/student-resources/basic-needs-essential-resources/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Campus gym"
+category = "health"
+summary = "Use of the campus fitness or recreation center."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://spin.uwsp.edu/dawgfit/home/"
+checked = 2026-12-30
+found_by = "script"

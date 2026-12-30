@@ -11,3 +11,33 @@ limits = "See the page for the exact rules."
 source = "https://www.southeasttech.edu/student-life/it-support/technology-requirements/laptop-required.php"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.southeasttech.edu/student-life/index_archive.php"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office apps such as Word, Excel and PowerPoint."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.southeasttech.edu/student-life/it-support/technology-requirements/byol.php"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Tutoring outside class to help with your courses."
+who = "Students and staff."
+limits = "See the page for the exact rules."
+source = "https://my.southeasttech.edu/ICS/Student/Student_Support__Services/Student_Success_Center/Academic_Resource_Center/"
+checked = 2026-12-30
+found_by = "script"

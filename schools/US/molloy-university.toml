@@ -1,0 +1,13 @@
+name = "Molloy University"
+country = "US"
+website = "https://www.molloy.edu/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.molloy.edu/student-life/student-affairs/health-and-wellness/scc/"
+checked = 2026-12-30
+found_by = "script"

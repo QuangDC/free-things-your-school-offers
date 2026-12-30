@@ -11,3 +11,23 @@ limits = "See the page for the exact rules."
 source = "https://www.jcsu.edu/life-jcsu/health-and-wellness/office-counseling-services"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Tutoring outside class to help with your courses."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.library.jcsu.edu/online-tutoring/"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Laptops for students"
+category = "hardware"
+summary = "Laptops provided by the school."
+who = "Students."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://www.library.jcsu.edu/https-www-dropbox-com-scl-fi-zzw0srzjgklv3z6xdloi4-librarywalkthroughvideo-mp4rlkeyo3taphito70ccj6x54b3qxx2re2dl0/"
+checked = 2026-12-30
+found_by = "script"

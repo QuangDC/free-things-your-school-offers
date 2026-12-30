@@ -1,0 +1,13 @@
+name = "Canisius University"
+country = "US"
+website = "https://www.canisius.edu/"
+
+[[offers]]
+name = "Food pantry"
+category = "food"
+summary = "Groceries from the school's food pantry."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.canisius.edu/student-experience/student-life-housing/dean-students-office/peteys-pantry"
+checked = 2026-12-30
+found_by = "script"

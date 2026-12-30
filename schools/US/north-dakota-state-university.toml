@@ -21,3 +21,43 @@ how = "Show your Bison ID when boarding; request evening rides in the TransLoc a
 limits = "The on-demand bus runs weekday evenings in the academic year, within a set zone."
 source = "https://www.ndsu.edu/parking/matbus_transit"
 checked = 2026-12-30
+
+[[offers]]
+name = "Food pantry"
+category = "food"
+summary = "Groceries from the school's food pantry."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.ndsu.edu/deanofstudents/basicneeds/food/little_free_pantry"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Tutoring outside class to help with your courses."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.ndsu.edu/ace/tutoring"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Tax return help"
+category = "other"
+summary = "Help with preparing a tax return."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.ndsu.edu/business/tax-prep"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office apps such as Word, Excel and PowerPoint."
+who = "Students and staff."
+limits = "See the page for the exact rules."
+source = "https://kb.ndsu.edu/100617"
+checked = 2026-12-30
+found_by = "script"

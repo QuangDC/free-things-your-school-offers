@@ -41,3 +41,43 @@ how = "Complete the Student Futures Award while you study, then contact the univ
 limits = "Only after six months without a job, and only with the award completed."
 source = "https://www.northampton.ac.uk/student-life/university-living-laptops-trips-and-internships/"
 checked = 2026-12-30
+
+[[offers]]
+name = "Bus, shuttle or transit rides"
+category = "transport"
+summary = "Rides on a campus shuttle or local public transport."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.northampton.ac.uk/student-life/accommodation/"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.northampton.ac.uk/student-life/support/counselling-and-mental-health-team/"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Free printing"
+category = "printing"
+summary = "A number of free printed pages or free printing on campus."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.northampton.ac.uk/student-life/it-support/"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office apps such as Word, Excel and PowerPoint."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.northampton.ac.uk/student-life/new-students/welcome-packs/"
+checked = 2026-12-30
+found_by = "script"

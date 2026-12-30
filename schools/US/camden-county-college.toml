@@ -1,0 +1,23 @@
+name = "Camden County College"
+country = "US"
+website = "https://www.camdencc.edu/"
+
+[[offers]]
+name = "Campus gym"
+category = "health"
+summary = "Use of the campus fitness or recreation center."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.camdencc.edu/student_life/student-perks/fitness-center/"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Tutoring outside class to help with your courses."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.camdencc.edu/student_life/student-services/tutoring-center/"
+checked = 2026-12-30
+found_by = "script"

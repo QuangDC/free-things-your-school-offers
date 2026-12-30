@@ -1,0 +1,23 @@
+name = "Kansas City Kansas Community College"
+country = "US"
+website = "https://www.kckcc.edu/"
+
+[[offers]]
+name = "Laptops for students"
+category = "hardware"
+summary = "Laptops provided by the school."
+who = "Students and staff."
+limits = "See the page for the exact rules."
+source = "https://www.kckcc.edu/about/this-is-kckcc/tech-support/office-365.html"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office apps such as Word, Excel and PowerPoint."
+who = "Students and staff."
+limits = "See the page for the exact rules."
+source = "https://www.kckcc.edu/about/this-is-kckcc/tech-support/office-365.html"
+checked = 2026-12-30
+found_by = "script"

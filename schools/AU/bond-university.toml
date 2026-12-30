@@ -21,3 +21,13 @@ limits = "See the page for the exact rules."
 source = "https://bond.edu.au/current-students/opportunities/bond-legal-clinics-program"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://bond.edu.au/current-students/services-support"
+checked = 2026-12-30
+found_by = "script"

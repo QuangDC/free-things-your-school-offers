@@ -1,0 +1,13 @@
+name = "University of West Georgia"
+country = "US"
+website = "https://www.westga.edu/"
+
+[[offers]]
+name = "Laptops for students"
+category = "hardware"
+summary = "Laptops provided by the school."
+who = "Students."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://www.westga.edu/library/borrowing.php"
+checked = 2026-12-30
+found_by = "script"

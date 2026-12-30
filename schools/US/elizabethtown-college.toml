@@ -1,0 +1,13 @@
+name = "Elizabethtown College"
+country = "US"
+website = "https://www.etown.edu/"
+
+[[offers]]
+name = "Laptops for students"
+category = "hardware"
+summary = "Laptops provided by the school."
+who = "Students."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://www.etown.edu/library/about.aspx"
+checked = 2026-12-30
+found_by = "script"

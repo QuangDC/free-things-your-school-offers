@@ -1,0 +1,13 @@
+name = "University of Mount Saint Vincent"
+country = "US"
+website = "https://mountsaintvincent.edu/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://mountsaintvincent.edu/campus-life/campus-services/counseling-center/"
+checked = 2026-12-30
+found_by = "script"

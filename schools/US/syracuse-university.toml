@@ -30,3 +30,23 @@ how = "Sign in with your Syracuse NetID."
 limits = "Only while your NetID is active."
 source = "https://ot.atlassian.syr.edu/wiki/spaces/ITHELP/pages/159941448/LinkedIn+Learning+at+Syracuse+University"
 checked = 2026-12-30
+
+[[offers]]
+name = "Laptops for students"
+category = "hardware"
+summary = "Laptops provided by the school."
+who = "Students."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://library.syracuse.edu/printing-and-technology/"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Food pantry"
+category = "food"
+summary = "Groceries from the school's food pantry."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://chapel.syracuse.edu/student-support/food-pantry/"
+checked = 2026-12-30
+found_by = "script"

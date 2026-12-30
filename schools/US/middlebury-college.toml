@@ -11,3 +11,13 @@ limits = "See the page for the exact rules."
 source = "https://www.middlebury.edu/teaching-learning-research/student-resources/tutoring"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Tax return help"
+category = "other"
+summary = "Help with preparing a tax return."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.middlebury.edu/finance-and-administration/controller/tax-office"
+checked = 2026-12-30
+found_by = "script"

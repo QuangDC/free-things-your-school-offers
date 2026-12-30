@@ -1,0 +1,13 @@
+name = "Regis University"
+country = "US"
+website = "https://www.regis.edu/"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Tutoring outside class to help with your courses."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.regis.edu/academics/student-success/learning-commons/"
+checked = 2026-12-30
+found_by = "script"

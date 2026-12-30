@@ -11,3 +11,23 @@ limits = "See the page for the exact rules."
 source = "https://www.wssu.edu/student-life/university-wellness-center/counseling-services/index.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Adobe Creative Cloud"
+category = "software"
+summary = "Adobe apps for design, photo and video."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.wssu.edu/about/offices-and-departments/the-office-of-information-technology/departments/application-administration-services/tlc/adobe-creative-cloud.html"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Tutoring outside class to help with your courses."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.wssu.edu/academics/colleges-and-departments/university-college-and-lifelong-learning/learning-support-services/tutoring-in-upswing.html"
+checked = 2026-12-30
+found_by = "script"

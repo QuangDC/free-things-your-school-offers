@@ -21,3 +21,33 @@ how = "Submit the online request form, Monday to Friday."
 limits = "One request every seven business days; collect within three calendar days."
 source = "https://www.jsums.edu/housing/tiger-pantry/"
 checked = 2026-12-30
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office apps such as Word, Excel and PowerPoint."
+who = "Students and staff."
+limits = "See the page for the exact rules."
+source = "https://www.jsums.edu/informationtechnology/microsoft-office-365/"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Adobe Express"
+category = "software"
+summary = "Adobe's online tool for quick designs and video."
+who = "Students and staff."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://www.jsums.edu/informationtechnology/dit-software/"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Grammarly"
+category = "software"
+summary = "Paid version of the writing assistant."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.jsums.edu/informationtechnology/dit-software/"
+checked = 2026-12-30
+found_by = "script"

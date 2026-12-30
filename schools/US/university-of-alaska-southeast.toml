@@ -1,0 +1,23 @@
+name = "University of Alaska Southeast"
+country = "US"
+website = "https://uas.alaska.edu/"
+
+[[offers]]
+name = "Free printing"
+category = "printing"
+summary = "A number of free printed pages or free printing on campus."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://uas.alaska.edu/helpdesk/printing.html"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office apps such as Word, Excel and PowerPoint."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://uas.alaska.edu/helpdesk/sitemap.html"
+checked = 2026-12-30
+found_by = "script"

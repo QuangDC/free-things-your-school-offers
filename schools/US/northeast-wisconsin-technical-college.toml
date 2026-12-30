@@ -11,3 +11,33 @@ limits = "See the page for the exact rules."
 source = "https://www.nwtc.edu/student-experience/help-for-students"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Career closet"
+category = "career"
+summary = "Professional clothes for interviews and career events."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.nwtc.edu/student-experience/career-services/career-closet"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Food pantry"
+category = "food"
+summary = "Groceries from the school's food pantry."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.nwtc.edu/student-experience/help-for-students"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.nwtc.edu/student-experience/counseling"
+checked = 2026-12-30
+found_by = "script"

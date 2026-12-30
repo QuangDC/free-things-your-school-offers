@@ -11,3 +11,53 @@ limits = "See the page for the exact rules."
 source = "https://www.mdx.ac.uk/psrr-25677/london-campus-life/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Free printing"
+category = "printing"
+summary = "A number of free printed pages or free printing on campus."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.mdx.ac.uk/student-life/living-costs-uni-on-a-budget/"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Campus gym"
+category = "health"
+summary = "Use of the campus fitness or recreation center."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.mdx.ac.uk/student-life/sport-and-fitness/"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Legal help"
+category = "other"
+summary = "Basic legal advice or help."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.mdx.ac.uk/about-us/our-faculties/faculty-of-business-and-law/legal-advice-clinic/"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.mdx.ac.uk/student-life/student-support/"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Laptops for students"
+category = "hardware"
+summary = "Laptops provided by the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.mdx.ac.uk/student-life/london-campus-life/"
+checked = 2026-12-30
+found_by = "script"

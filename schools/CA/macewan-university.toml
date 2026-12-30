@@ -1,0 +1,23 @@
+name = "MacEwan University"
+country = "CA"
+website = "https://www.macewan.ca/"
+
+[[offers]]
+name = "Laptops for students"
+category = "hardware"
+summary = "Laptops provided by the school."
+who = "Students."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://library.macewan.ca/"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Grammarly"
+category = "software"
+summary = "Paid version of the writing assistant."
+who = "Students and staff."
+limits = "See the page for the exact rules."
+source = "https://library.macewan.ca/research-and-writing/grammarly"
+checked = 2026-12-30
+found_by = "script"

@@ -1,0 +1,13 @@
+name = "Defense Language Institute Foreign Language Center"
+country = "US"
+website = "https://www.dliflc.edu/"
+
+[[offers]]
+name = "Bus, shuttle or transit rides"
+category = "transport"
+summary = "Rides on a campus shuttle or local public transport."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.dliflc.edu/about/student-life/"
+checked = 2026-12-30
+found_by = "script"

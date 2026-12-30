@@ -31,3 +31,13 @@ how = "Request it in Duke's Software Manager with your NetID."
 limits = "Full Creative Cloud is no longer automatic and needs a separate request."
 source = "https://oit.duke.edu/news/adobe-acrobat-express-now-available-duke-students/"
 checked = 2026-12-30
+
+[[offers]]
+name = "Bus, shuttle or transit rides"
+category = "transport"
+summary = "Rides on a campus shuttle or local public transport."
+who = "Students and staff."
+limits = "See the page for the exact rules."
+source = "https://parking.duke.edu/buses-vans/"
+checked = 2026-12-30
+found_by = "script"

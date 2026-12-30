@@ -1,0 +1,13 @@
+name = "Martin Luther College"
+country = "US"
+website = "https://mlc-wels.edu/"
+
+[[offers]]
+name = "Campus gym"
+category = "health"
+summary = "Use of the campus fitness or recreation center."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://mlc-wels.edu/student-life/residential-life/"
+checked = 2026-12-30
+found_by = "script"

@@ -1,0 +1,23 @@
+name = "Queen Mary University of London"
+country = "GB"
+website = "https://www.qmul.ac.uk/"
+
+[[offers]]
+name = "Period products"
+category = "health"
+summary = "Pads and tampons on campus."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.qmul.ac.uk/student-health/study-well/free-period-products/index.html"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Free printing"
+category = "printing"
+summary = "A number of free printed pages or free printing on campus."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.qmul.ac.uk/its/its-tools-for-staff-and-students/digital-tools-for-staff-and-students/printing/printing-for-students/"
+checked = 2026-12-30
+found_by = "script"

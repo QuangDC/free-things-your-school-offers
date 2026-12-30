@@ -1,0 +1,13 @@
+name = "First Nations University of Canada"
+country = "CA"
+website = "https://www.fnuniv.ca/"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Tutoring outside class to help with your courses."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.fnuniv.ca/university-services/student-success-services-elder-services/student-success-services/"
+checked = 2026-12-30
+found_by = "script"

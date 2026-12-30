@@ -41,3 +41,23 @@ how = "Find it under the Student Software tab in the Help Desk online store."
 limits = "Medical residents have to buy a licence instead."
 source = "https://shop.prod.wayne.edu/helpdesk/helpdesk/faq"
 checked = 2026-12-30
+
+[[offers]]
+name = "Laptops for students"
+category = "hardware"
+summary = "Laptops provided by the school."
+who = "Students."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://library.wayne.edu/spaces-tech/computing"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Camera and equipment loans"
+category = "hardware"
+summary = "Borrow equipment such as cameras, projectors or calculators."
+who = "Students."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://library.wayne.edu/spaces-tech/computing"
+checked = 2026-12-30
+found_by = "script"

@@ -1,0 +1,13 @@
+name = "Spring Hill College"
+country = "US"
+website = "https://www.shc.edu/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.shc.edu/student-life/campus-life/campus-safety/"
+checked = 2026-12-30
+found_by = "script"

@@ -1,0 +1,13 @@
+name = "St. Clair County Community College"
+country = "US"
+website = "https://sc4.edu/"
+
+[[offers]]
+name = "Campus gym"
+category = "health"
+summary = "Use of the campus fitness or recreation center."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://sc4.edu/programs/business-information-technology/accounting/"
+checked = 2026-12-30
+found_by = "script"

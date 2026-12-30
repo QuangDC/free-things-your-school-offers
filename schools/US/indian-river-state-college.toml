@@ -1,0 +1,13 @@
+name = "Indian River State College"
+country = "US"
+website = "https://irsc.edu/"
+
+[[offers]]
+name = "Food pantry"
+category = "food"
+summary = "Groceries from the school's food pantry."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://irsc.edu/student-life/health-wellness/"
+checked = 2026-12-30
+found_by = "script"

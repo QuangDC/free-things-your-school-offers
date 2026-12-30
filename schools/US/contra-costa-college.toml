@@ -41,3 +41,23 @@ how = "Visit the Compass Center in the Student and Administration Building, Room
 limits = "No specific limits stated on the page."
 source = "https://www.contracosta.edu/student-support/basic-needs/"
 checked = 2026-12-30
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Tutoring outside class to help with your courses."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.contracosta.edu/student-support/tutoring/"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.contracosta.edu/student-support/lgbtq-support/"
+checked = 2026-12-30
+found_by = "script"

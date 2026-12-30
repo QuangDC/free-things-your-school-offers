@@ -21,3 +21,13 @@ how = "Use your student account for software and ask your course team about equi
 limits = "Equipment is lent for course use; the page does not say if Adobe works on personal devices."
 source = "https://www.lancashire.ac.uk/articles/advice/money-saving-tips"
 checked = 2026-12-30
+
+[[offers]]
+name = "Bus, shuttle or transit rides"
+category = "transport"
+summary = "Rides on a campus shuttle or local public transport."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.lancashire.ac.uk/support"
+checked = 2026-12-30
+found_by = "script"

@@ -11,3 +11,33 @@ limits = "See the page for the exact rules."
 source = "https://www.umb.edu/academics/seas/center-for-academic-excellence/tutoring-programs/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Bus, shuttle or transit rides"
+category = "transport"
+summary = "Rides on a campus shuttle or local public transport."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.umb.edu/transportation/"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office apps such as Word, Excel and PowerPoint."
+who = "Students and staff."
+limits = "See the page for the exact rules."
+source = "https://www.umb.edu/it/software-systems/email/office-365/"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Campus gym"
+category = "health"
+summary = "Use of the campus fitness or recreation center."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.umb.edu/campus-life/health-wellness/"
+checked = 2026-12-30
+found_by = "script"

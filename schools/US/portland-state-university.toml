@@ -31,3 +31,13 @@ how = "Get it through the Microsoft Office page of the technology office."
 limits = "For active students only."
 source = "https://www.pdx.edu/technology/microsoft-office"
 checked = 2026-12-30
+
+[[offers]]
+name = "Free printing"
+category = "printing"
+summary = "A number of free printed pages or free printing on campus."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.pdx.edu/trio-student-support-services/"
+checked = 2026-12-30
+found_by = "script"

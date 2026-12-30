@@ -21,3 +21,13 @@ how = "Contact the Student Health mental health and wellbeing team."
 limits = "Short-term support only, and not for students based overseas."
 source = "https://www.waikato.ac.nz/students/health-wellbeing/student-health/mental-health/"
 checked = 2026-12-30
+
+[[offers]]
+name = "Free printing"
+category = "printing"
+summary = "A number of free printed pages or free printing on campus."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.waikato.ac.nz/students/support-services/student-ict/printing/"
+checked = 2026-12-30
+found_by = "script"

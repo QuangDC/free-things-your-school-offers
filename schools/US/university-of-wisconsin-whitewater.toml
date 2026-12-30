@@ -11,3 +11,63 @@ limits = "See the page for the exact rules."
 source = "https://www.uww.edu/career/student-alumni-resources/linkedin-learning"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Free printing"
+category = "printing"
+summary = "A number of free printed pages or free printing on campus."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.uww.edu/its/services/printing"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Tax return help"
+category = "other"
+summary = "Help with preparing a tax return."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.uww.edu/cobe/knowledge-centers/volunteer-income-tax-assistance"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Food pantry"
+category = "food"
+summary = "Groceries from the school's food pantry."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.uww.edu/students"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Career closet"
+category = "career"
+summary = "Professional clothes for interviews and career events."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.uww.edu/students"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Legal help"
+category = "other"
+summary = "Basic legal advice or help."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.uww.edu/students"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.uww.edu/uhcs"
+checked = 2026-12-30
+found_by = "script"

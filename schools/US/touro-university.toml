@@ -1,0 +1,13 @@
+name = "Touro University"
+country = "US"
+website = "https://www.touro.edu/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.touro.edu/departments/wellness--counseling/"
+checked = 2026-12-30
+found_by = "script"

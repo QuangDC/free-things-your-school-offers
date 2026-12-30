@@ -1,0 +1,33 @@
+name = "Columbia College Chicago"
+country = "US"
+website = "https://www.colum.edu/"
+
+[[offers]]
+name = "Laptops for students"
+category = "hardware"
+summary = "Laptops provided by the school."
+who = "Students."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://students.colum.edu/information-technology/laptop-tiers/"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://students.colum.edu/studentwellbeing/addtional_resources/"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Legal help"
+category = "other"
+summary = "Basic legal advice or help."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://students.colum.edu/studentwellbeing/addtional_resources/"
+checked = 2026-12-30
+found_by = "script"

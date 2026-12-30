@@ -31,3 +31,23 @@ how = "Create a student account using the library's Getting Started Guide."
 limits = "Student access lasts until December of your graduation year."
 source = "https://guides.boisestate.edu/new-york-times"
 checked = 2026-12-30
+
+[[offers]]
+name = "Laptops for students"
+category = "hardware"
+summary = "Laptops provided by the school."
+who = "Students."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://www.boisestate.edu/library/using-the-library/computers/"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Camera and equipment loans"
+category = "hardware"
+summary = "Borrow equipment such as cameras, projectors or calculators."
+who = "Students."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://www.boisestate.edu/library/using-the-library/computers/"
+checked = 2026-12-30
+found_by = "script"

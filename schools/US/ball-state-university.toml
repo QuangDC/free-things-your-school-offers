@@ -21,3 +21,13 @@ how = "Visit the garden near Worthen Arena."
 limits = "Fresh garden produce, so expect supply to depend on the season. Check with studentlife@bsu.edu or the garden's Instagram for harvesting instructions before visiting."
 source = "https://www.bsu.edu/about/administrativeoffices/dean-of-students/basic-needs-hub/food-security"
 checked = 2026-12-30
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.bsu.edu/campuslife"
+checked = 2026-12-30
+found_by = "script"

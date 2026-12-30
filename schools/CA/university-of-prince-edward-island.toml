@@ -1,0 +1,13 @@
+name = "University of Prince Edward Island"
+country = "CA"
+website = "https://www.upei.ca/"
+
+[[offers]]
+name = "Grammarly"
+category = "software"
+summary = "Paid version of the writing assistant."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.upei.ca/accessibility/adaptive-technology"
+checked = 2026-12-30
+found_by = "script"

@@ -11,3 +11,23 @@ limits = "See the page for the exact rules."
 source = "https://seattlecentral.edu/programs/basic-and-transitional-studies/tutoring/faqs"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Laptops for students"
+category = "hardware"
+summary = "Laptops provided by the school."
+who = "Students and staff."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://seattlecentral.edu/current-students/how-request-laptops-and-hotspots"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Camera and equipment loans"
+category = "hardware"
+summary = "Borrow equipment such as cameras, projectors or calculators."
+who = "Students."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://seattlecentral.edu/campus-life/student-support-and-services/trio"
+checked = 2026-12-30
+found_by = "script"

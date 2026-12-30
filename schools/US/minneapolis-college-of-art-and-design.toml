@@ -1,0 +1,13 @@
+name = "Minneapolis College of Art and Design"
+country = "US"
+website = "https://www.mcad.edu/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.mcad.edu/student-life/health-and-wellness"
+checked = 2026-12-30
+found_by = "script"

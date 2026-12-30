@@ -1,0 +1,13 @@
+name = "University of Saint Thomas (MN)"
+country = "US"
+website = "https://www.stthomas.edu/"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Tutoring outside class to help with your courses."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.stthomas.edu/student-life/support-well-being/index.html"
+checked = 2026-12-30
+found_by = "script"

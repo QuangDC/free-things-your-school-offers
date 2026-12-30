@@ -1,0 +1,13 @@
+name = "Southwestern College"
+country = "US"
+website = "https://www.sckans.edu/"
+
+[[offers]]
+name = "Food pantry"
+category = "food"
+summary = "Groceries from the school's food pantry."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.sckans.edu/student-services/student-affairs/jinx-shelf-food-pantry/"
+checked = 2026-12-30
+found_by = "script"

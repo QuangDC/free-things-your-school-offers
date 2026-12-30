@@ -20,3 +20,13 @@ how = "Show a photo ID at a listed library or IT desk."
 limits = "Four hours plus one renewal; a $600 charge applies if it is lost or damaged."
 source = "https://www.gvsu.edu/library/borrow-a-laptop-7.htm"
 checked = 2026-12-30
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office apps such as Word, Excel and PowerPoint."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.gvsu.edu/laptopprogram"
+checked = 2026-12-30
+found_by = "script"

@@ -21,3 +21,23 @@ how = "Book by email or phone; appointments are on Mondays and Wednesdays."
 limits = "No immigration or criminal matters, or disputes with the university; restricted hours or closed May to July."
 source = "https://www.port.ac.uk/about-us/our-community/clinics-and-services/legal-clinic"
 checked = 2026-12-30
+
+[[offers]]
+name = "Laptops for students"
+category = "hardware"
+summary = "Laptops provided by the school."
+who = "Students."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://myport.port.ac.uk/it-support/student-it-support/university-computers-and-laptop-borrowing"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Bus, shuttle or transit rides"
+category = "transport"
+summary = "Rides on a campus shuttle or local public transport."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.port.ac.uk/student-life/why-choose-portsmouth"
+checked = 2026-12-30
+found_by = "script"

@@ -1,0 +1,13 @@
+name = "Northumbria University"
+country = "GB"
+website = "https://www.northumbria.ac.uk/"
+
+[[offers]]
+name = "Campus gym"
+category = "health"
+summary = "Use of the campus fitness or recreation center."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.northumbria.ac.uk/study-at-northumbria/student-life/northumbria-sport/"
+checked = 2026-12-30
+found_by = "script"

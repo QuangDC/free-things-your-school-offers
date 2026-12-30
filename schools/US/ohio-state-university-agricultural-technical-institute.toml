@@ -1,0 +1,23 @@
+name = "Ohio State University Agricultural Technical Institute"
+country = "US"
+website = "https://ati.osu.edu/"
+
+[[offers]]
+name = "Food pantry"
+category = "food"
+summary = "Groceries from the school's food pantry."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://ati.osu.edu/current-students/campus-services/buck-i-eats-pantry"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Tutoring outside class to help with your courses."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://ati.osu.edu/current-students/ohio-state-ati-students/get-help-and-support/learning-lab"
+checked = 2026-12-30
+found_by = "script"

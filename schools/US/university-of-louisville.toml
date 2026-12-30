@@ -41,3 +41,13 @@ how = "Visit each service on campus or ask your Student Success Coordinator."
 limits = "Calculators and lab goggles are loans; notebooks and pens are yours to keep."
 source = "https://student.louisville.edu/student-success-center/savyguide"
 checked = 2026-12-30
+
+[[offers]]
+name = "Campus gym"
+category = "health"
+summary = "Use of the campus fitness or recreation center."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://student.louisville.edu/campus-recreation/play/campus-recreation-sport-equipment-availability"
+checked = 2026-12-30
+found_by = "script"

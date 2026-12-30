@@ -61,3 +61,13 @@ how = "Visit a campus Learning Lab or log in to the Upswing platform."
 limits = "ACC tutors are unlimited, but Upswing's own tutors are capped at 5 hours per semester."
 source = "https://catalog.austincc.edu/support-services-and-student-progress/persisting-in-college/student-support/"
 checked = 2026-12-30
+
+[[offers]]
+name = "Laptops for students"
+category = "hardware"
+summary = "Laptops provided by the school."
+who = "Students."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://library.austincc.edu/gen-info/texshare-borrw-about.php"
+checked = 2026-12-30
+found_by = "script"

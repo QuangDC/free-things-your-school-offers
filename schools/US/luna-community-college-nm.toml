@@ -1,0 +1,13 @@
+name = "Luna Community College, NM"
+country = "US"
+website = "https://luna.edu/"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Tutoring outside class to help with your courses."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://luna.edu/student_life/academic_support_services_library_tutoring_testing_center/ace.php"
+checked = 2026-12-30
+found_by = "script"

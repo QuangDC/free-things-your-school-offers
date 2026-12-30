@@ -11,3 +11,13 @@ limits = "See the page for the exact rules."
 source = "https://www.wpunj.edu/career-center/career-closet"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Bus, shuttle or transit rides"
+category = "transport"
+summary = "Rides on a campus shuttle or local public transport."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.wpunj.edu/commuter/"
+checked = 2026-12-30
+found_by = "script"

@@ -1,0 +1,23 @@
+name = "Southwest Tennessee Community College"
+country = "US"
+website = "https://www.southwest.tn.edu/"
+
+[[offers]]
+name = "Grammarly"
+category = "software"
+summary = "Paid version of the writing assistant."
+who = "Students and staff."
+limits = "See the page for the exact rules."
+source = "https://www.southwest.tn.edu:443/infonet-library/grammarly/"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.southwest.tn.edu:443/student-life/"
+checked = 2026-12-30
+found_by = "script"

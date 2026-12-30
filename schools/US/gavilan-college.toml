@@ -11,3 +11,33 @@ limits = "See the page for the exact rules."
 source = "https://www.gavilan.edu/counseling/index.php"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Laptops for students"
+category = "hardware"
+summary = "Laptops provided by the school."
+who = "Students."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://www.gavilan.edu/library/laptopsupport.php"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "New York Times"
+category = "news"
+summary = "Digital access to the New York Times."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.gavilan.edu/library/sites.php"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Tutoring outside class to help with your courses."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.gavilan.edu/counseling/index.php"
+checked = 2026-12-30
+found_by = "script"

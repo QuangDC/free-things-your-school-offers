@@ -11,3 +11,33 @@ how = "Scan your student ID card at a LapSafe locker on campus."
 limits = "Laptop loans last up to 24 hours, come without a charger and cannot be renewed."
 source = "https://www.abdn.ac.uk/it/student/lapsafe/"
 checked = 2026-12-30
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office apps such as Word, Excel and PowerPoint."
+who = "Students and staff."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://www.abdn.ac.uk/staffnet/working-here/it-services/software/microsoft-365/"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Period products"
+category = "health"
+summary = "Pads and tampons on campus."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.abdn.ac.uk/collections/visit-us/zoology-museum/"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.abdn.ac.uk/students/support/services/counselling/"
+checked = 2026-12-30
+found_by = "script"

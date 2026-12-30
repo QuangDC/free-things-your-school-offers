@@ -41,3 +41,23 @@ how = "Sign in with your Western Account."
 limits = "Office can be put on several devices, but the page garbles the exact number."
 source = "https://www.westernsydney.edu.au/orientation/new-student-hub/systems"
 checked = 2026-12-30
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Tutoring outside class to help with your courses."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.westernsydney.edu.au/badanami/tutoring"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.westernsydney.edu.au/future/student-life/counselling-service"
+checked = 2026-12-30
+found_by = "script"

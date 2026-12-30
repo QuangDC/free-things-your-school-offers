@@ -11,3 +11,33 @@ limits = "See the page for the exact rules."
 source = "https://inside.southernct.edu/residence-life/tutoring"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Food pantry"
+category = "food"
+summary = "Groceries from the school's food pantry."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://inside.southernct.edu/health-services/period-pantry"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Period products"
+category = "health"
+summary = "Pads and tampons on campus."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://inside.southernct.edu/health-services/period-pantry"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://inside.southernct.edu/counseling/about"
+checked = 2026-12-30
+found_by = "script"

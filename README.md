@@ -5,7 +5,9 @@ Your school probably pays for things you never heard about: software, news subsc
 
 **Your school is missing? [Add it](CONTRIBUTING.md).** It takes about five minutes in the browser, and you do not need to know how to code.
 
-**1395 offers · 827 schools · 16 countries**
+**3737 offers · 1558 schools · 16 countries**
+
+603 offers were read and confirmed on the official page. 3134 are marked 🤖: a script found them and they still need a reader.
 
 ## Any school
 
@@ -50,18 +52,18 @@ Open to students of any eligible school, once you prove you study there.
 
 | Country | Schools | Offers |
 |---|---|---|
-| **[United States](lists/US.md)** | 690 | 1043 |
-| **[Australia](lists/AU.md)** | 28 | 91 |
-| **[United Kingdom](lists/GB.md)** | 46 | 102 |
+| **[United States](lists/US.md)** | 1331 | 3131 |
+| **[Australia](lists/AU.md)** | 31 | 118 |
+| **[United Kingdom](lists/GB.md)** | 90 | 226 |
 | **[Brazil](lists/BR.md)** | 1 | 2 |
-| **[Canada](lists/CA.md)** | 21 | 41 |
+| **[Canada](lists/CA.md)** | 60 | 129 |
 | **[Finland](lists/FI.md)** | 1 | 2 |
 | **[Germany](lists/DE.md)** | 1 | 3 |
 | **[Hong Kong](lists/HK.md)** | 1 | 2 |
-| **[Ireland](lists/IE.md)** | 6 | 15 |
+| **[Ireland](lists/IE.md)** | 8 | 23 |
 | **[Japan](lists/JP.md)** | 1 | 3 |
 | **[Mexico](lists/MX.md)** | 1 | 2 |
-| **[New Zealand](lists/NZ.md)** | 6 | 17 |
+| **[New Zealand](lists/NZ.md)** | 8 | 24 |
 | **[Singapore](lists/SG.md)** | 1 | 1 |
 | **[South Africa](lists/ZA.md)** | 1 | 2 |
 | **[Switzerland](lists/CH.md)** | 1 | 3 |

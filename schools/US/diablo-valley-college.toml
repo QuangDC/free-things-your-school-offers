@@ -21,3 +21,43 @@ limits = "See the page for the exact rules."
 source = "https://www.dvc.edu/academics/student-centers"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Career closet"
+category = "career"
+summary = "Professional clothes for interviews and career events."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.dvc.edu/student-services/career-services/career-closet"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Free printing"
+category = "printing"
+summary = "A number of free printed pages or free printing on campus."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.dvc.edu/life-dvc/student-life-and-clubs"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Legal help"
+category = "other"
+summary = "Basic legal advice or help."
+who = "Students and staff."
+limits = "See the page for the exact rules."
+source = "https://www.dvc.edu/life-dvc/inclusivity-and-wellness"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office apps such as Word, Excel and PowerPoint."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://libraryhelp.dvc.edu/faq/99115"
+checked = 2026-12-30
+found_by = "script"

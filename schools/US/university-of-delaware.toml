@@ -31,3 +31,13 @@ how = "Print through Papercut from a campus or personal device."
 limits = "Limited amount; further prints are charged to your FLEX account."
 source = "https://www.udel.edu/home/it/ask-it/for-students/printing/"
 checked = 2026-12-30
+
+[[offers]]
+name = "Camera and equipment loans"
+category = "hardware"
+summary = "Borrow equipment such as cameras, projectors or calculators."
+who = "Students."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://library.udel.edu/equipment/"
+checked = 2026-12-30
+found_by = "script"

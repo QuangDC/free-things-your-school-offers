@@ -1,0 +1,23 @@
+name = "Mount St. Mary's University"
+country = "US"
+website = "https://msmary.edu/"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Tutoring outside class to help with your courses."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://msmary.edu/academics/student-success/learning-services.html"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://msmary.edu/academics/international-programs/student-resources.html"
+checked = 2026-12-30
+found_by = "script"

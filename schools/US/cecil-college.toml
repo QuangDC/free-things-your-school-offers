@@ -11,3 +11,13 @@ limits = "See the page for the exact rules."
 source = "https://www.cecil.edu/campus-life/directions-parking-transportation"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Tutoring outside class to help with your courses."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.cecil.edu/student-resources/accessibility-services"
+checked = 2026-12-30
+found_by = "script"

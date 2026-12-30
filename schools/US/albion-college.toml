@@ -1,0 +1,33 @@
+name = "Albion College"
+country = "US"
+website = "https://www.albion.edu/"
+
+[[offers]]
+name = "New York Times"
+category = "news"
+summary = "Digital access to the New York Times."
+who = "Students and staff."
+limits = "See the page for the exact rules."
+source = "https://library.albion.edu/new-york-times-albion-college"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.albion.edu/student-life/health-wellness/"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Laptops for students"
+category = "hardware"
+summary = "Laptops provided by the school."
+who = "Students."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://www.albion.edu/student-life/accessibility-support/"
+checked = 2026-12-30
+found_by = "script"

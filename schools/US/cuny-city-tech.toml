@@ -1,0 +1,23 @@
+name = "CUNY City Tech"
+country = "US"
+website = "https://www.citytech.cuny.edu/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.citytech.cuny.edu/counseling/"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Food pantry"
+category = "food"
+summary = "Groceries from the school's food pantry."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.citytech.cuny.edu/student-life/food-pantry.aspx"
+checked = 2026-12-30
+found_by = "script"

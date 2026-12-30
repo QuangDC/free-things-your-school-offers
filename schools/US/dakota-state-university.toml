@@ -11,3 +11,23 @@ limits = "See the page for the exact rules."
 source = "https://dsu.edu/academics/academic-support-advising/tutoring.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Food pantry"
+category = "food"
+summary = "Groceries from the school's food pantry."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://dsu.edu/student-life/counseling-center/trojan-pantry.html"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Career closet"
+category = "career"
+summary = "Professional clothes for interviews and career events."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://dsu.edu/student-life/career-professional-development/"
+checked = 2026-12-30
+found_by = "script"

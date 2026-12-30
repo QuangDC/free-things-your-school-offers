@@ -1,0 +1,13 @@
+name = "Hastings College"
+country = "US"
+website = "https://www.hastings.edu/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.hastings.edu/student-life/health-safety-wellness/"
+checked = 2026-12-30
+found_by = "script"

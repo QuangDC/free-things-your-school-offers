@@ -1,0 +1,13 @@
+name = "University of Bristol"
+country = "GB"
+website = "https://www.bristol.ac.uk/"
+
+[[offers]]
+name = "MATLAB"
+category = "software"
+summary = "MATLAB technical computing software."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.bristol.ac.uk/cmm/software/realcom/"
+checked = 2026-12-30
+found_by = "script"

@@ -1,0 +1,33 @@
+name = "The University of Alabama"
+country = "US"
+website = "https://www.ua.edu/"
+
+[[offers]]
+name = "Laptops for students"
+category = "hardware"
+summary = "Laptops provided by the school."
+who = "Students."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://www.lib.ua.edu/using-the-library/equipment/"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Adobe Creative Cloud"
+category = "software"
+summary = "Adobe apps for design, photo and video."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://oit.ua.edu/software/adobe-creative-cloud/"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office apps such as Word, Excel and PowerPoint."
+who = "Students and staff."
+limits = "See the page for the exact rules."
+source = "https://oit.ua.edu/software/microsoft-suite-for-students/"
+checked = 2026-12-30
+found_by = "script"

@@ -1,0 +1,13 @@
+name = "Spring Arbor University"
+country = "US"
+website = "https://springarbor.edu/"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Tutoring outside class to help with your courses."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://springarbor.edu/about/offices-and-schools/academic-support-center/tutoring-and-academic-support-programs.php"
+checked = 2026-12-30
+found_by = "script"

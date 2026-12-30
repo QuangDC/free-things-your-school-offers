@@ -1,0 +1,23 @@
+name = "Metropolitan Community College (MO)"
+country = "US"
+website = "https://www.mcckc.edu/"
+
+[[offers]]
+name = "Free printing"
+category = "printing"
+summary = "A number of free printed pages or free printing on campus."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.mcckc.edu/student-resources/"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Tutoring outside class to help with your courses."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.mcckc.edu/student-resources/"
+checked = 2026-12-30
+found_by = "script"

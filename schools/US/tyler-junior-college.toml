@@ -1,0 +1,23 @@
+name = "Tyler Junior College"
+country = "US"
+website = "https://tjc.edu/"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Tutoring outside class to help with your courses."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://tjc.edu/campus-life/student-support-services/tutoring/"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://tjc.edu/current-students/"
+checked = 2026-12-30
+found_by = "script"

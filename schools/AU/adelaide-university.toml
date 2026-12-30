@@ -61,3 +61,23 @@ how = "Book through the Student wellbeing and safety page."
 limits = "Short-term and solution focused; staff help plan longer-term options."
 source = "https://adelaideuni.edu.au/students/student-services/health-and-wellbeing/"
 checked = 2026-12-30
+
+[[offers]]
+name = "Free printing"
+category = "printing"
+summary = "A number of free printed pages or free printing on campus."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://adelaide.edu.au/about/aura/The-rise-of-3D-printed-guns-and-sovereign-citizens-create-explosive-mix/"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Legal help"
+category = "other"
+summary = "Basic legal advice or help."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://adelaide.edu.au/students/student-services/wellbeing-safety/"
+checked = 2026-12-30
+found_by = "script"

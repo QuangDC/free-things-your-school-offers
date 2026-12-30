@@ -1,0 +1,23 @@
+name = "Northern Kentucky University"
+country = "US"
+website = "https://www.nku.edu/"
+
+[[offers]]
+name = "Makerspace and 3D printing"
+category = "hardware"
+summary = "Use of a makerspace or 3D printers."
+who = "Students and staff."
+limits = "See the page for the exact rules."
+source = "https://www.nku.edu/library/spaces/makerspace/index.html"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.nku.edu/counseling-services/index.html"
+checked = 2026-12-30
+found_by = "script"

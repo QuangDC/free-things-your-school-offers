@@ -11,3 +11,23 @@ limits = "See the page for the exact rules."
 source = "https://stthom.edu/campus-life/counseling-and-wellness-services/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Laptops for students"
+category = "hardware"
+summary = "Laptops provided by the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://stthom.edu/campus-life/success/"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Career closet"
+category = "career"
+summary = "Professional clothes for interviews and career events."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://stthom.edu/campus-life/career-services/"
+checked = 2026-12-30
+found_by = "script"

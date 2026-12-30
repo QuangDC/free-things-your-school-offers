@@ -1,0 +1,43 @@
+name = "Owens Community College"
+country = "US"
+website = "https://www.owens.edu/"
+
+[[offers]]
+name = "Career closet"
+category = "career"
+summary = "Professional clothes for interviews and career events."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.owens.edu/student-support-campus-life/student-services/career-transfer/"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Food pantry"
+category = "food"
+summary = "Groceries from the school's food pantry."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.owens.edu/student-support-campus-life/student-services/campus-community-connections/basic-needs/"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Tutoring outside class to help with your courses."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.owens.edu/student-support-campus-life/student-services/academic/tutoring/"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.owens.edu/student-support-campus-life/student-services/counseling/"
+checked = 2026-12-30
+found_by = "script"

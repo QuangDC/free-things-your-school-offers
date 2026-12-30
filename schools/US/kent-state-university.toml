@@ -41,3 +41,13 @@ how = "Fill in the patron form at the center's front desk, then sign equipment o
 limits = "For students of the College of Education and Human Services; mostly one-week loans with daily late fines."
 source = "https://www.kent.edu/ehs/centers/irc/student"
 checked = 2026-12-30
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Tutoring outside class to help with your courses."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.kent.edu/asc/univ-tutoring"
+checked = 2026-12-30
+found_by = "script"

@@ -1,0 +1,13 @@
+name = "College of the Desert"
+country = "US"
+website = "https://www.collegeofthedesert.edu/"
+
+[[offers]]
+name = "Laptops for students"
+category = "hardware"
+summary = "Laptops provided by the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.collegeofthedesert.edu/students/library/default.xml"
+checked = 2026-12-30
+found_by = "script"

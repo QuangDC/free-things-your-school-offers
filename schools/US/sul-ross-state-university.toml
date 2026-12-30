@@ -1,0 +1,13 @@
+name = "Sul Ross State University"
+country = "US"
+website = "https://www.sulross.edu/"
+
+[[offers]]
+name = "Free printing"
+category = "printing"
+summary = "A number of free printed pages or free printing on campus."
+who = "Students and staff."
+limits = "See the page for the exact rules."
+source = "https://library.sulross.edu/spaces-technology/print-copy-scan/"
+checked = 2026-12-30
+found_by = "script"

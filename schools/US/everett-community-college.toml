@@ -1,0 +1,13 @@
+name = "Everett Community College"
+country = "US"
+website = "https://www.everettcc.edu/"
+
+[[offers]]
+name = "Food pantry"
+category = "food"
+summary = "Groceries from the school's food pantry."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.everettcc.edu/student-resources/basic-needs/school-supplies-pantry/"
+checked = 2026-12-30
+found_by = "script"

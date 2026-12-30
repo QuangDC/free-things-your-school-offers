@@ -1,0 +1,13 @@
+name = "Allen College"
+country = "US"
+website = "https://www.allencollege.edu/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.allencollege.edu/current-students/student-services/health-wellness-resources"
+checked = 2026-12-30
+found_by = "script"

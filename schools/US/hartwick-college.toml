@@ -11,3 +11,13 @@ limits = "See the page for the exact rules."
 source = "https://www.hartwick.edu/campus-life/around-oneonta/transportation-places-local-events/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Free printing"
+category = "printing"
+summary = "A number of free printed pages or free printing on campus."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.hartwick.edu/technology-services/technology-resource-center/uniprint/"
+checked = 2026-12-30
+found_by = "script"

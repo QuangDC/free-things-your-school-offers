@@ -21,3 +21,23 @@ limits = "See the page for the exact rules."
 source = "https://www.lccc.wy.edu/academics/services/Tutoring.aspx"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.lccc.wy.edu/services/counseling/index.aspx"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Career closet"
+category = "career"
+summary = "Professional clothes for interviews and career events."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.lccc.wy.edu/life/clothingBank.aspx"
+checked = 2026-12-30
+found_by = "script"

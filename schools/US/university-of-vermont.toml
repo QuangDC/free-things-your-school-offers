@@ -20,3 +20,13 @@ how = "Sign in to Microsoft 365 with your UVM NetID."
 limits = "Up to 5 computers, 5 tablets and 5 mobile devices."
 source = "https://www.uvm.edu/it/it-software"
 checked = 2026-12-30
+
+[[offers]]
+name = "Free printing"
+category = "printing"
+summary = "A number of free printed pages or free printing on campus."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://libraries.uvm.edu/visit/print-scan"
+checked = 2026-12-30
+found_by = "script"

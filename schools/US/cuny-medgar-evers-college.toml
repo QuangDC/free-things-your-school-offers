@@ -1,0 +1,23 @@
+name = "CUNY Medgar Evers College"
+country = "US"
+website = "https://www.mec.cuny.edu/"
+
+[[offers]]
+name = "Legal help"
+category = "other"
+summary = "Basic legal advice or help."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.mec.cuny.edu/student-success/know-your-rights/"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.mec.cuny.edu/student-success/counseling-psychological-services/"
+checked = 2026-12-30
+found_by = "script"

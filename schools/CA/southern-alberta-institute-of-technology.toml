@@ -1,0 +1,13 @@
+name = "Southern Alberta Institute of Technology"
+country = "CA"
+website = "https://www.sait.ca/"
+
+[[offers]]
+name = "Laptops for students"
+category = "hardware"
+summary = "Laptops provided by the school."
+who = "Students."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://www.sait.ca/student-life/tech-tools-and-accounts/printing-and-scanning"
+checked = 2026-12-30
+found_by = "script"

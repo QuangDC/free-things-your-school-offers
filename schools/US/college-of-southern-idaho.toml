@@ -11,3 +11,13 @@ limits = "See the page for the exact rules."
 source = "https://www.csi.edu/counseling-services/default.aspx"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Food pantry"
+category = "food"
+summary = "Groceries from the school's food pantry."
+who = "Students and staff."
+limits = "See the page for the exact rules."
+source = "https://www.csi.edu/gilberts-pantry/default.aspx"
+checked = 2026-12-30
+found_by = "script"

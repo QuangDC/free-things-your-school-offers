@@ -1,0 +1,23 @@
+name = "University of St. Francis"
+country = "US"
+website = "https://stfrancis.edu/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://stfrancis.edu/student-life/counseling-wellness-center/"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Career closet"
+category = "career"
+summary = "Professional clothes for interviews and career events."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://stfrancis.edu/student-life/house/"
+checked = 2026-12-30
+found_by = "script"

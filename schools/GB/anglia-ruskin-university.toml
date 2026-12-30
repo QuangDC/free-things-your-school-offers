@@ -1,0 +1,33 @@
+name = "Anglia Ruskin University"
+country = "GB"
+website = "https://www.aru.ac.uk/"
+
+[[offers]]
+name = "Adobe Express"
+category = "software"
+summary = "Adobe's online tool for quick designs and video."
+who = "Students and staff."
+limits = "See the page for the exact rules."
+source = "https://www.aru.ac.uk/student-life/support-and-facilities/careers-and-employability/developing-your-employability/adobe-creative-campus"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Laptops for students"
+category = "hardware"
+summary = "Laptops provided by the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.aru.ac.uk/study/postgraduate/sqe-professional-legal-practice"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.aru.ac.uk/student-life/preparing-for-study/starting-your-course"
+checked = 2026-12-30
+found_by = "script"

@@ -1,0 +1,13 @@
+name = "Federation University Australia"
+country = "AU"
+website = "https://www.federation.edu.au/"
+
+[[offers]]
+name = "Food pantry"
+category = "food"
+summary = "Groceries from the school's food pantry."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.federation.edu.au/students/wellbeing/cost-of-living-and-housing-support/pantry/"
+checked = 2026-12-30
+found_by = "script"

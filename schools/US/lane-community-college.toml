@@ -21,3 +21,23 @@ limits = "See the page for the exact rules."
 source = "https://www.lanecc.edu/experience-lane/transportation-getting-around/lcc-bus-pass"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "New York Times"
+category = "news"
+summary = "Digital access to the New York Times."
+who = "Students and staff."
+limits = "See the page for the exact rules."
+source = "https://library.lanecc.edu/nytimes"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Laptops for students"
+category = "hardware"
+summary = "Laptops provided by the school."
+who = "Students."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://library.lanecc.edu/technology"
+checked = 2026-12-30
+found_by = "script"

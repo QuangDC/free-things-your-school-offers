@@ -11,3 +11,23 @@ limits = "See the page for the exact rules."
 source = "https://www.uta.edu/student-success/tutoring"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Bus, shuttle or transit rides"
+category = "transport"
+summary = "Rides on a campus shuttle or local public transport."
+who = "Students and staff."
+limits = "See the page for the exact rules."
+source = "https://www.uta.edu/pats/transportation/mav-mover-shuttles.php"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.uta.edu/student-affairs/caps/services"
+checked = 2026-12-30
+found_by = "script"

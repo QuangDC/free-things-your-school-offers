@@ -1,0 +1,13 @@
+name = "The University of Iowa"
+country = "US"
+website = "https://uiowa.edu/"
+
+[[offers]]
+name = "Bus, shuttle or transit rides"
+category = "transport"
+summary = "Rides on a campus shuttle or local public transport."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://uiowa.edu/student-life/living-campus"
+checked = 2026-12-30
+found_by = "script"

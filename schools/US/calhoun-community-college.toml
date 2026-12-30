@@ -11,3 +11,23 @@ limits = "See the page for the exact rules."
 source = "https://calhoun.edu/student-resources/counseling-services/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Tutoring outside class to help with your courses."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://calhoun.edu/student-resources/tutoring/"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Career closet"
+category = "career"
+summary = "Professional clothes for interviews and career events."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://calhoun.edu/student-resources/career-services/"
+checked = 2026-12-30
+found_by = "script"

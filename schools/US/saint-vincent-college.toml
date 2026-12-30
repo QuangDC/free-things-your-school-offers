@@ -1,0 +1,13 @@
+name = "Saint Vincent College"
+country = "US"
+website = "https://www.stvincent.edu/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.stvincent.edu/student-life/commuter-students.html"
+checked = 2026-12-30
+found_by = "script"

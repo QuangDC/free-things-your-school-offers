@@ -1,0 +1,13 @@
+name = "Chippewa Valley Technical College"
+country = "US"
+website = "https://www.cvtc.edu/"
+
+[[offers]]
+name = "Laptops for students"
+category = "hardware"
+summary = "Laptops provided by the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://libguides.cvtc.edu/home"
+checked = 2026-12-30
+found_by = "script"

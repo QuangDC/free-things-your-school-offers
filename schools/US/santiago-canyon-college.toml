@@ -1,0 +1,23 @@
+name = "Santiago Canyon College"
+country = "US"
+website = "https://www.sccollege.edu/"
+
+[[offers]]
+name = "Laptops for students"
+category = "hardware"
+summary = "Laptops provided by the school."
+who = "Students."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://www.sccollege.edu/students/laptop-loaner-program"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office apps such as Word, Excel and PowerPoint."
+who = "Students."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://www.sccollege.edu/students/studentresources/studenthelpdesk/"
+checked = 2026-12-30
+found_by = "script"

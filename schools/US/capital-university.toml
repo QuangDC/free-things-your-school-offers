@@ -1,0 +1,13 @@
+name = "Capital University"
+country = "US"
+website = "https://www.capital.edu/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.capital.edu/student-life/health-and-wellness/"
+checked = 2026-12-30
+found_by = "script"

@@ -1,0 +1,13 @@
+name = "Oxford Brookes University"
+country = "GB"
+website = "https://www.brookes.ac.uk/"
+
+[[offers]]
+name = "Campus gym"
+category = "health"
+summary = "Use of the campus fitness or recreation center."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.brookes.ac.uk/study/student-life/sport"
+checked = 2026-12-30
+found_by = "script"

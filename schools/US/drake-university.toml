@@ -11,3 +11,13 @@ limits = "See the page for the exact rules."
 source = "https://www.drake.edu/academics/aess/access-success/tutoring"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Laptops for students"
+category = "hardware"
+summary = "Laptops provided by the school."
+who = "Students and staff."
+limits = "See the page for the exact rules."
+source = "https://library.drake.edu/about/computers-printing"
+checked = 2026-12-30
+found_by = "script"

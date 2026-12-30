@@ -1,0 +1,13 @@
+name = "St. Mary's College of Maryland"
+country = "US"
+website = "https://www.smcm.edu/"
+
+[[offers]]
+name = "Camera and equipment loans"
+category = "hardware"
+summary = "Borrow equipment such as cameras, projectors or calculators."
+who = "Students."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://library.smcm.edu/services/borrow-renew-request/"
+checked = 2026-12-30
+found_by = "script"

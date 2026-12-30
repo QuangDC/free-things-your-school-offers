@@ -1,0 +1,23 @@
+name = "Yukon University"
+country = "CA"
+website = "https://www.yukonu.ca/"
+
+[[offers]]
+name = "Campus gym"
+category = "health"
+summary = "Use of the campus fitness or recreation center."
+who = "Students and staff."
+limits = "See the page for the exact rules."
+source = "https://www.yukonu.ca/current-students/health-wellness/athletics-recreation"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.yukonu.ca/current-students/health-wellness/counselling-services"
+checked = 2026-12-30
+found_by = "script"

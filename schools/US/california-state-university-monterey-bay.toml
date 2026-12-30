@@ -1,0 +1,13 @@
+name = "California State University Monterey Bay"
+country = "US"
+website = "https://csumb.edu/"
+
+[[offers]]
+name = "Bus, shuttle or transit rides"
+category = "transport"
+summary = "Rides on a campus shuttle or local public transport."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://csumb.edu/transportation/"
+checked = 2026-12-30
+found_by = "script"

@@ -1,0 +1,13 @@
+name = "University of San Francisco"
+country = "US"
+website = "https://www.usfca.edu/"
+
+[[offers]]
+name = "Laptops for students"
+category = "hardware"
+summary = "Laptops provided by the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://library.usfca.edu/study"
+checked = 2026-12-30
+found_by = "script"

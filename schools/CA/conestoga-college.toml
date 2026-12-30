@@ -11,3 +11,23 @@ limits = "See the page for the exact rules."
 source = "https://studentsuccess.conestogac.on.ca/health-and-wellness"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Tutoring outside class to help with your courses."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://studentsuccess.conestogac.on.ca/academic-guidance"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office apps such as Word, Excel and PowerPoint."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://it.conestogac.on.ca/downloads"
+checked = 2026-12-30
+found_by = "script"

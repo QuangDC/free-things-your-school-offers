@@ -11,3 +11,43 @@ limits = "See the page for the exact rules."
 source = "https://www.sandburg.edu/sandburg-experience/student-development/food-pantry.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Campus gym"
+category = "health"
+summary = "Use of the campus fitness or recreation center."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.sandburg.edu/sandburg-experience/student-life/fitness-center.html"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Tutoring outside class to help with your courses."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.sandburg.edu/sandburg-experience/student-development/tutoring.html"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Laptops for students"
+category = "hardware"
+summary = "Laptops provided by the school."
+who = "Students."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://www.sandburg.edu/sandburg-experience/student-development/library.html"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.sandburg.edu/sandburg-experience/student-development/counseling-services/index.html"
+checked = 2026-12-30
+found_by = "script"

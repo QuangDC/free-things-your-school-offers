@@ -1,0 +1,13 @@
+name = "Saint John's University (NY)"
+country = "US"
+website = "https://www.stjohns.edu/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.stjohns.edu/life-st-johns/health-and-wellness/counseling-and-psychological-services"
+checked = 2026-12-30
+found_by = "script"

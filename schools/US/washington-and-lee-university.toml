@@ -1,0 +1,13 @@
+name = "Washington and Lee University"
+country = "US"
+website = "https://www.wlu.edu/"
+
+[[offers]]
+name = "Career closet"
+category = "career"
+summary = "Professional clothes for interviews and career events."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.wlu.edu/campus-life/student-services-and-support/clothes-closet"
+checked = 2026-12-30
+found_by = "script"

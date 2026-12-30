@@ -51,3 +51,13 @@ limits = "See the page for the exact rules."
 source = "https://sites.rowan.edu/shuttle-services/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://sites.rowan.edu/wellness/counseling/"
+checked = 2026-12-30
+found_by = "script"

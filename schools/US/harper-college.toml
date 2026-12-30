@@ -11,3 +11,13 @@ limits = "See the page for the exact rules."
 source = "https://www.harpercollege.edu/academic-support/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Laptops for students"
+category = "hardware"
+summary = "Laptops provided by the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.harpercollege.edu/esl/tutoring/"
+checked = 2026-12-30
+found_by = "script"

@@ -11,3 +11,13 @@ limits = "See the page for the exact rules."
 source = "http://www.sdmesa.edu/student-support/tutoring/index.shtml"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Food pantry"
+category = "food"
+summary = "Groceries from the school's food pantry."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.sdmesa.edu/student-support/food-dining/farmers-market-food-pantry.shtml"
+checked = 2026-12-30
+found_by = "script"

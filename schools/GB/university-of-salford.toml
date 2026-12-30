@@ -31,3 +31,23 @@ limits = "See the page for the exact rules."
 source = "https://www.salford.ac.uk/skills/support/linkedin-learning"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Laptops for students"
+category = "hardware"
+summary = "Laptops provided by the school."
+who = "Students."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://www.salford.ac.uk/library/know-how/laptop-loans"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.salford.ac.uk/contact-us/student-support-teams"
+checked = 2026-12-30
+found_by = "script"

@@ -11,3 +11,23 @@ how = "Pick a location from the hub page; the main pantry is Miller Morgan 204C.
 limits = "Stock varies; one pantry is only for nursing students."
 source = "https://www.nccu.edu/dsa/nccu-resources/basic-needs-hub"
 checked = 2026-12-30
+
+[[offers]]
+name = "Laptops for students"
+category = "hardware"
+summary = "Laptops provided by the school."
+who = "Students."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://www.nccu.edu/library"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Legal help"
+category = "other"
+summary = "Basic legal advice or help."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://ncculaw.libguides.nccu.edu/visitors/legalresources"
+checked = 2026-12-30
+found_by = "script"

@@ -1,0 +1,23 @@
+name = "Centennial College"
+country = "CA"
+website = "https://www.centennialcollege.ca/"
+
+[[offers]]
+name = "Free printing"
+category = "printing"
+summary = "A number of free printed pages or free printing on campus."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://library.centennialcollege.ca/spaces-technology/3d-printer/"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Laptops for students"
+category = "hardware"
+summary = "Laptops provided by the school."
+who = "Students."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://library.centennialcollege.ca/faqs/"
+checked = 2026-12-30
+found_by = "script"

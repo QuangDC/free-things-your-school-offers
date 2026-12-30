@@ -1,0 +1,13 @@
+name = "University of Suffolk"
+country = "GB"
+website = "https://www.uos.ac.uk/"
+
+[[offers]]
+name = "Legal help"
+category = "other"
+summary = "Basic legal advice or help."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.uos.ac.uk/about/legal-advice-centre/what-we-do/"
+checked = 2026-12-30
+found_by = "script"

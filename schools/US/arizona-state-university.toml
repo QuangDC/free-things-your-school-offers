@@ -51,3 +51,13 @@ limits = "See the page for the exact rules."
 source = "https://eoss.asu.edu/counseling"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Bus, shuttle or transit rides"
+category = "transport"
+summary = "Rides on a campus shuttle or local public transport."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://cfo.asu.edu/transit"
+checked = 2026-12-30
+found_by = "script"

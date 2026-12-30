@@ -1,0 +1,23 @@
+name = "Joliet Junior College"
+country = "US"
+website = "https://jjc.edu/"
+
+[[offers]]
+name = "Campus gym"
+category = "health"
+summary = "Use of the campus fitness or recreation center."
+who = "Students and staff."
+limits = "See the page for the exact rules."
+source = "https://jjc.edu/about-jjc/places-interest/fitness-center"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Tutoring outside class to help with your courses."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://jjc.edu/student-resources/tutoring-learning-center"
+checked = 2026-12-30
+found_by = "script"

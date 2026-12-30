@@ -1,0 +1,43 @@
+name = "Hudson Valley Community College"
+country = "US"
+website = "https://www.hvcc.edu/"
+
+[[offers]]
+name = "Camera and equipment loans"
+category = "hardware"
+summary = "Borrow equipment such as cameras, projectors or calculators."
+who = "Students."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://libguides.hvcc.edu/equipment"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Laptops for students"
+category = "hardware"
+summary = "Laptops provided by the school."
+who = "Students."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://libguides.hvcc.edu/equipment"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Tutoring outside class to help with your courses."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.hvcc.edu/studentservices/academic-support/learning-centers/online-tutoring.html"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Legal help"
+category = "other"
+summary = "Basic legal advice or help."
+who = "Students and staff."
+limits = "See the page for the exact rules."
+source = "https://www.hvcc.edu/campuslife/student-activities/index.html"
+checked = 2026-12-30
+found_by = "script"

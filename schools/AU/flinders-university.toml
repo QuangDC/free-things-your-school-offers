@@ -41,3 +41,23 @@ how = "Join through the student support page."
 limits = "You must opt in."
 source = "https://students.flinders.edu.au/support"
 checked = 2026-12-30
+
+[[offers]]
+name = "Legal help"
+category = "other"
+summary = "Basic legal advice or help."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.flinders.edu.au/engage/community/clinics/flinders-legal-centre"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://students.flinders.edu.au/"
+checked = 2026-12-30
+found_by = "script"

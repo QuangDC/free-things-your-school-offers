@@ -11,3 +11,13 @@ limits = "See the page for the exact rules."
 source = "https://www.azwestern.edu/student-success-center"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Career closet"
+category = "career"
+summary = "Professional clothes for interviews and career events."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.azwestern.edu/student-life/the-cubby"
+checked = 2026-12-30
+found_by = "script"

@@ -1,1153 +1,1238 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # United States
 
-**1043 offers · 690 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**3131 offers · 1331 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 [Back to all schools in United States](US.md)
 
 Press a school to open it.
 
 <details>
-<summary><b>Occidental College</b> · 1 offer</summary>
+<summary><b>Great Bay Community College</b> · 1 offer</summary>
 
-[School website](https://www.oxy.edu/) · [Edit this school](../schools/US/occidental-college.toml)
+[School website](https://www.greatbay.edu/) · [Edit this school](../schools/US/great-bay-community-college.toml)
 
 | What | Kind | What you get | Who | How to get it | Checked |
 |---|---|---|---|---|---|
-| [Bus, shuttle or transit rides](https://www.oxy.edu/about-oxy/sustainability/sustainable-operations/transportation) | transport | Rides on a campus shuttle or local public transport.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Food pantry](https://www.greatbay.edu/student-life/wellness/) | food | Groceries from the school's food pantry.<br>*The page does not say in so many words that it is free; check the rules there.* | Students. | See the link | 2026-12-30 🤖 |
 
 </details>
 
 <details>
-<summary><b>Ocean County College</b> · 1 offer</summary>
+<summary><b>Great Falls College Montana State University</b> · 1 offer</summary>
 
-[School website](https://www.ocean.edu/) · [Edit this school](../schools/US/ocean-county-college.toml)
+[School website](https://www.gfcmsu.edu/) · [Edit this school](../schools/US/great-falls-college-montana-state-university.toml)
 
 | What | Kind | What you get | Who | How to get it | Checked |
 |---|---|---|---|---|---|
-| [Counselling](https://www.ocean.edu/student-resources/counseling-center/) | health | Talk with a counsellor through the school.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Tutoring](https://www.gfcmsu.edu/current-students/asc/) | learning | Tutoring outside class to help with your courses.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
 
 </details>
 
 <details>
-<summary><b>Ogeechee Technical College</b> · 2 offers</summary>
+<summary><b>Green River College</b> · 3 offers</summary>
 
-[School website](https://www.ogeecheetech.edu/) · [Edit this school](../schools/US/ogeechee-technical-college.toml)
+[School website](https://www.greenriver.edu/) · [Edit this school](../schools/US/green-river-college.toml)
 
 | What | Kind | What you get | Who | How to get it | Checked |
 |---|---|---|---|---|---|
-| [Microsoft 365](https://www.ogeecheetech.edu/student-services/email) | software | Microsoft Office apps such as Word, Excel and PowerPoint.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
-| [Tutoring](https://www.ogeecheetech.edu/student-services/tutoring) | learning | Tutoring outside class to help with your courses.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Tutoring](https://www.greenriver.edu/students/academics/tutoring-resources/index.html) | learning | Tutoring outside class to help with your courses.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Laptops for students](https://libguides.greenriver.edu/c.php?g=1402373&p=10376817) | hardware | Laptops provided by the school.<br>*The page does not say in so many words that it is free; check the rules there.* | Students. | See the link | 2026-12-30 🤖 |
+| [Food pantry](https://www.greenriver.edu/students/student-support-and-services/index.html) | food | Groceries from the school's food pantry.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
 
 </details>
 
 <details>
-<summary><b>Oglethorpe University</b> · 1 offer</summary>
+<summary><b>Greensboro College</b> · 4 offers</summary>
 
-[School website](https://oglethorpe.edu/) · [Edit this school](../schools/US/oglethorpe-university.toml)
+[School website](https://www.greensboro.edu/) · [Edit this school](../schools/US/greensboro-college.toml)
 
 | What | Kind | What you get | Who | How to get it | Checked |
 |---|---|---|---|---|---|
-| [Counselling](https://oglethorpe.edu/life/support/wellness/counseling/) | health | Talk with a counsellor through the school.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [LinkedIn Learning](https://www.greensboro.edu/academics/student-success/career-personal-development/linkedin-learning/) | learning | Online video courses on business, software and creative skills.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Tutoring](https://www.greensboro.edu/academics/student-success/sip-tutoring/) | learning | Tutoring outside class to help with your courses.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Laptops for students](https://www.greensboro.edu/library/collection-development-plan/) | hardware | Laptops provided by the school.<br>*The page does not say in so many words that it is free; check the rules there.* | Students. | See the link | 2026-12-30 🤖 |
+| [Counselling](https://www.greensboro.edu/current-students/health-services/counseling-services/) | health | Talk with a counsellor through the school.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
 
 </details>
 
 <details>
-<summary><b>Ohio University</b> · 1 offer</summary>
+<summary><b>Greenville Technical College</b> · 1 offer</summary>
 
-[School website](https://www.ohio.edu/) · [Edit this school](../schools/US/ohio-university.toml)
+[School website](https://www.gvltec.edu/) · [Edit this school](../schools/US/greenville-technical-college.toml)
 
 | What | Kind | What you get | Who | How to get it | Checked |
 |---|---|---|---|---|---|
-| [Microsoft 365](https://www.ohio.edu/oit/tech-ready/software-mobile-apps) | software | Microsoft Office apps such as Word, Excel and PowerPoint.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Tutoring](https://www.gvltec.edu/student_resources/student_support/tutoring/index.html) | learning | Tutoring outside class to help with your courses.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
 
 </details>
 
 <details>
-<summary><b>Oklahoma State University</b> · 2 offers</summary>
+<summary><b>Grossmont College</b> · 3 offers</summary>
 
-[School website](https://go.okstate.edu) · [Edit this school](../schools/US/oklahoma-state-university.toml)
+[School website](https://www.grossmont.edu/) · [Edit this school](../schools/US/grossmont-college.toml)
 
 | What | Kind | What you get | Who | How to get it | Checked |
 |---|---|---|---|---|---|
-| [ArcGIS Pro mapping software and training](https://info.library.okstate.edu/dsc/software) | software | Professional desktop mapping software with training, under a site licence.<br>*Covered by the university's site licence.* | All students and faculty | Start from the Digital Scholarship Center software guide at Edmon Low Library. | 2026-12-30 |
-| [Edmon Low Library laptop loans](https://info.library.okstate.edu/laptops) | hardware | Borrow Dell laptops, MacBook Airs or Surfaces, plus chargers, power banks and dual monitors.<br>*Student laptop loans are 1 or 7 days; late fee is $20 a day. Dell and MacBook Air loans are 1 or 7 days, Surfaces 7 days only; no renewals; for use on campus.* | People with a valid OSU ID | Sign the online responsibility form, then go to the Circulation Desk. | 2026-12-30 |
+| [Tutoring](https://www.grossmont.edu/student-support/index.php) | learning | Tutoring outside class to help with your courses.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Camera and equipment loans](https://www.grossmont.edu/library/for-students.php) | hardware | Borrow equipment such as cameras, projectors or calculators.<br>*The page does not say in so many words that it is free; check the rules there.* | Students. | See the link | 2026-12-30 🤖 |
+| [Laptops for students](https://www.grossmont.edu/library/for-students.php) | hardware | Laptops provided by the school.<br>*The page does not say in so many words that it is free; check the rules there.* | Students. | See the link | 2026-12-30 🤖 |
 
 </details>
 
 <details>
-<summary><b>Old Dominion University</b> · 1 offer</summary>
+<summary><b>Guilford College</b> · 2 offers</summary>
 
-[School website](https://www.odu.edu/) · [Edit this school](../schools/US/old-dominion-university.toml)
+[School website](https://www.guilford.edu/) · [Edit this school](../schools/US/guilford-college.toml)
 
 | What | Kind | What you get | Who | How to get it | Checked |
 |---|---|---|---|---|---|
-| [Tutoring](https://www.odu.edu/tutoring) | learning | Tutoring outside class to help with your courses.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Laptops for students](https://library.guilford.edu/for-borrowers) | hardware | Laptops provided by the school.<br>*The page does not say in so many words that it is free; check the rules there.* | Students. | See the link | 2026-12-30 🤖 |
+| [Counselling](https://www.guilford.edu/StudentHealth) | health | Talk with a counsellor through the school.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
 
 </details>
 
 <details>
-<summary><b>Orange Coast College</b> · 1 offer</summary>
+<summary><b>Guilford Technical Community College</b> · 2 offers</summary>
 
-[School website](https://orangecoastcollege.edu/) · [Edit this school](../schools/US/orange-coast-college.toml)
+[School website](https://www.gtcc.edu/) · [Edit this school](../schools/US/guilford-technical-community-college.toml)
 
 | What | Kind | What you get | Who | How to get it | Checked |
 |---|---|---|---|---|---|
-| [Tutoring](https://orangecoastcollege.edu/academics/lit-lang/writing-tutoring-center/index.html) | learning | Tutoring outside class to help with your courses.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Tutoring](https://www.gtcc.edu/student-life/tutoring-center-for-academic-engagement/index.php) | learning | Tutoring outside class to help with your courses.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Counselling](https://www.gtcc.edu/student-life/counseling-center/index.php) | health | Talk with a counsellor through the school.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
 
 </details>
 
 <details>
-<summary><b>Orangeburg-Calhoun Technical College</b> · 1 offer</summary>
+<summary><b>Gulf Coast State College</b> · 1 offer</summary>
 
-[School website](https://www.octech.edu/) · [Edit this school](../schools/US/orangeburg-calhoun-technical-college.toml)
+[School website](https://www.gulfcoast.edu/) · [Edit this school](../schools/US/gulf-coast-state-college.toml)
 
 | What | Kind | What you get | Who | How to get it | Checked |
 |---|---|---|---|---|---|
-| [Tutoring](https://www.octech.edu/student-resources/) | learning | Tutoring outside class to help with your courses.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Bus, shuttle or transit rides](https://www.gulfcoast.edu/current-students/index.html) | transport | Rides on a campus shuttle or local public transport.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
 
 </details>
 
 <details>
-<summary><b>Oregon State University</b> · 3 offers</summary>
+<summary><b>Gustavus Adolphus College</b> · 1 offer</summary>
 
-[School website](https://oregonstate.edu) · [Edit this school](../schools/US/oregon-state-university.toml)
+[School website](https://gustavus.edu/) · [Edit this school](../schools/US/gustavus-adolphus-college.toml)
 
 | What | Kind | What you get | Who | How to get it | Checked |
 |---|---|---|---|---|---|
-| [LinkedIn Learning](https://technology.oregonstate.edu/software/linkedin-learning) | learning | Video tutorials on software, business and other skills.<br>*Only while enrolled.* | All currently enrolled students and active employees. | Sign in through the university technology page. | 2026-12-30 |
-| [New York Times digital access](https://guides.library.oregonstate.edu/nyt) | news | Read NYTimes.com and use its mobile apps through a shared library subscription.<br>*An existing paid subscription must be cancelled first. Account must be renewed annually; Crosswords apps are excluded; 1923-1980 archive limited to 5 PDFs a day.* | Oregon State students and staff. | Create an account at accessnyt.com with your campus email. | 2026-12-30 |
-| [Student Legal Services and notary](https://studentlegalservices.oregonstate.edu/) | other | Confidential legal advice, limited representation and document notarization by a campus law office.<br>*Representation is limited in scope and eligibility rules apply.* | Eligible Oregon State students at the Corvallis campus. | Set up an appointment with one of the licensed attorneys. | 2026-12-30 |
+| [Counselling](https://gustavus.edu/student-experience/health-wellness) | health | Talk with a counsellor through the school.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
 
 </details>
 
 <details>
-<summary><b>Otterbein University</b> · 1 offer</summary>
+<summary><b>Gwinnett Technical College</b> · 4 offers</summary>
 
-[School website](https://www.otterbein.edu/) · [Edit this school](../schools/US/otterbein-university.toml)
+[School website](https://gwinnetttech.edu/) · [Edit this school](../schools/US/gwinnett-technical-college.toml)
 
 | What | Kind | What you get | Who | How to get it | Checked |
 |---|---|---|---|---|---|
-| [Tutoring](https://otterbein.edu/asc/academic-support-center/content-tutoring/) | learning | Tutoring outside class to help with your courses.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Microsoft 365](https://gwinnetttech.edu/student-services/student-it-help-desk/) | software | Microsoft Office apps such as Word, Excel and PowerPoint.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Counselling](https://gwinnetttech.edu/student-services/counseling-services/) | health | Talk with a counsellor through the school.<br>*The page does not say in so many words that it is free; check the rules there.* | Students. | See the link | 2026-12-30 🤖 |
+| [Food pantry](https://gwinnetttech.edu/student-services/gryphon-care-pantry/) | food | Groceries from the school's food pantry.<br>*The page does not say in so many words that it is free; check the rules there.* | Students. | See the link | 2026-12-30 🤖 |
+| [Free printing](https://gwinnetttech.edu/student-services/student-it-help-desk/) | printing | A number of free printed pages or free printing on campus.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
 
 </details>
 
 <details>
-<summary><b>Owensboro Community and Technical College</b> · 2 offers</summary>
+<summary><b>Hagerstown Community College</b> · 3 offers</summary>
 
-[School website](https://owensboro.kctcs.edu/) · [Edit this school](../schools/US/owensboro-community-and-technical-college.toml)
+[School website](https://www.hagerstowncc.edu) · [Edit this school](../schools/US/hagerstown-community-college.toml)
 
 | What | Kind | What you get | Who | How to get it | Checked |
 |---|---|---|---|---|---|
-| [Tutoring](https://owensboro.kctcs.edu/current-students/academic-resources/tutoring.aspx) | learning | Tutoring outside class to help with your courses.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
-| [Bus, shuttle or transit rides](https://owensboro.kctcs.edu/about/student-life/parking-transportation.aspx) | transport | Rides on a campus shuttle or local public transport.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Microsoft 365](https://www.hagerstowncc.edu/current-students/email) | software | Microsoft Office apps such as Word, Excel and PowerPoint.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Student Pantry](https://www.hagerstowncc.edu/student-pantry) | food | Groceries, hygiene, cleaning and baby supplies, plus grab-and-go meals and snacks between classes.<br>*Up to 5 items a day upstairs and 25 items a week from the storeroom.* | All current students, whatever their income. | Go to Student Center room 163 and show your ID card with the current semester sticker. | 2026-12-30 |
+| [Career Closet Pop-Up Shop](https://www.hagerstowncc.edu/careercloset) | career | Pick out free professional clothes to keep and get style tips on the spot.<br>*Up to five items each; usually held once in fall and once in spring. Private appointments are also available as needed outside the pop-up events.* | All students with a student ID. | Come to the pop-up event; no appointment needed. | 2026-12-30 |
 
 </details>
 
 <details>
-<summary><b>Paine College 1882</b> · 1 offer</summary>
+<summary><b>Halifax Community College</b> · 2 offers</summary>
 
-[School website](https://paine.edu/) · [Edit this school](../schools/US/paine-college-1882.toml)
+[School website](https://halifaxcc.edu/) · [Edit this school](../schools/US/halifax-community-college.toml)
 
 | What | Kind | What you get | Who | How to get it | Checked |
 |---|---|---|---|---|---|
-| [Counselling](https://paine.edu/student-success/student-support/counseling-and-wellness/) | health | Talk with a counsellor through the school.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Tutoring](https://halifaxcc.edu/services-support/testing-and-tutoring/) | learning | Tutoring outside class to help with your courses.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Laptops for students](https://halifaxcc.edu/services-support/library/laptop-hotspot-loan/) | hardware | Laptops provided by the school.<br>*The page does not say in so many words that it is free; check the rules there.* | Students. | See the link | 2026-12-30 🤖 |
 
 </details>
 
 <details>
-<summary><b>Palomar College</b> · 1 offer</summary>
+<summary><b>Hamline University</b> · 1 offer</summary>
 
-[School website](https://www.palomar.edu/) · [Edit this school](../schools/US/palomar-college.toml)
+[School website](https://www.hamline.edu/) · [Edit this school](../schools/US/hamline-university.toml)
 
 | What | Kind | What you get | Who | How to get it | Checked |
 |---|---|---|---|---|---|
-| [Tutoring](https://www.palomar.edu/tlc-fallbrook/tutoring/) | learning | Tutoring outside class to help with your courses.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Counselling](https://www.hamline.edu/life-at-hamline/counseling-health/fees) | health | Talk with a counsellor through the school.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
 
 </details>
 
 <details>
-<summary><b>Parker University</b> · 1 offer</summary>
+<summary><b>Hampden-Sydney College</b> · 1 offer</summary>
 
-[School website](https://www.parker.edu/) · [Edit this school](../schools/US/parker-university.toml)
+[School website](https://www.hsc.edu/) · [Edit this school](../schools/US/hampden-sydney-college.toml)
 
 | What | Kind | What you get | Who | How to get it | Checked |
 |---|---|---|---|---|---|
-| [Tutoring](https://www.parker.edu/learning-services-tutoring/) | learning | Tutoring outside class to help with your courses.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Laptops for students](https://libguides.hsc.edu/FTC/laptops) | hardware | Laptops provided by the school.<br>*The page does not say in so many words that it is free; check the rules there.* | Students. | See the link | 2026-12-30 🤖 |
 
 </details>
 
 <details>
-<summary><b>Parkland College</b> · 1 offer</summary>
+<summary><b>Hampshire College</b> · 2 offers</summary>
 
-[School website](https://www.parkland.edu/) · [Edit this school](../schools/US/parkland-college.toml)
+[School website](https://www.hampshire.edu/) · [Edit this school](../schools/US/hampshire-college.toml)
 
 | What | Kind | What you get | Who | How to get it | Checked |
 |---|---|---|---|---|---|
-| [Counselling](https://www.parkland.edu/Main/About-Parkland/Department-Office-Directory/Counseling-Services) | health | Talk with a counsellor through the school.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Microsoft 365](https://www.hampshire.edu/it/user-support/software-and-hardware/software) | software | Microsoft Office apps such as Word, Excel and PowerPoint.<br>*See the page for the exact rules.* | Students and staff. | See the link | 2026-12-30 🤖 |
+| [Counselling](https://www.hampshire.edu/student-life/health-and-counseling-services) | health | Talk with a counsellor through the school.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
 
 </details>
 
 <details>
-<summary><b>Pasadena City College</b> · 2 offers</summary>
+<summary><b>Hampton University</b> · 1 offer</summary>
 
-[School website](https://www.pasadena.edu/) · [Edit this school](../schools/US/pasadena-city-college.toml)
+[School website](https://home.hamptonu.edu/) · [Edit this school](../schools/US/hampton-university.toml)
 
 | What | Kind | What you get | Who | How to get it | Checked |
 |---|---|---|---|---|---|
-| [Microsoft 365](https://pasadena.edu/business-administrative-services/its/microsoft-office.php) | software | Microsoft Office apps such as Word, Excel and PowerPoint.<br>*See the page for the exact rules.* | Students and staff. | See the link | 2026-12-30 🤖 |
-| [Bus, shuttle or transit rides](https://pasadena.edu/noncredit/student-services/shuttle.php) | transport | Rides on a campus shuttle or local public transport.<br>*See the page for the exact rules.* | Students and staff. | See the link | 2026-12-30 🤖 |
+| [Microsoft 365](https://home.hamptonu.edu/doit/services/office-365/) | software | Microsoft Office apps such as Word, Excel and PowerPoint.<br>*See the page for the exact rules.* | Students and staff. | See the link | 2026-12-30 🤖 |
 
 </details>
 
 <details>
-<summary><b>Pasco-Hernando State College</b> · 1 offer</summary>
+<summary><b>Hanover College</b> · 1 offer</summary>
 
-[School website](https://phsc.edu/) · [Edit this school](../schools/US/pasco-hernando-state-college.toml)
+[School website](https://www.hanover.edu/) · [Edit this school](../schools/US/hanover-college.toml)
 
 | What | Kind | What you get | Who | How to get it | Checked |
 |---|---|---|---|---|---|
-| [Counselling](https://advising.phsc.edu/resources/counseling) | health | Talk with a counsellor through the school.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Counselling](https://www.hanover.edu/studentlife/services/counseling/) | health | Talk with a counsellor through the school.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
 
 </details>
 
 <details>
-<summary><b>Peace College</b> · 1 offer</summary>
+<summary><b>Harding University</b> · 3 offers</summary>
 
-[School website](https://peace.edu/) · [Edit this school](../schools/US/peace-college.toml)
+[School website](https://www.harding.edu/) · [Edit this school](../schools/US/harding-university.toml)
 
 | What | Kind | What you get | Who | How to get it | Checked |
 |---|---|---|---|---|---|
-| [Counselling](https://peace.edu/counselors/health-and-wellness/) | health | Talk with a counsellor through the school.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Microsoft 365](https://www.harding.edu/education/graduate-programs/mental-health-wellness/) | software | Microsoft Office apps such as Word, Excel and PowerPoint.<br>*The page does not say in so many words that it is free; check the rules there.* | Students. | See the link | 2026-12-30 🤖 |
+| [Camera and equipment loans](https://www.harding.edu/library/) | hardware | Borrow equipment such as cameras, projectors or calculators.<br>*The page does not say in so many words that it is free; check the rules there.* | Students. | See the link | 2026-12-30 🤖 |
+| [Counselling](https://www.harding.edu/life-at-harding/counseling-center/) | health | Talk with a counsellor through the school.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
 
 </details>
 
 <details>
-<summary><b>Pearl River Community College</b> · 1 offer</summary>
+<summary><b>Harford Community College</b> · 1 offer</summary>
 
-[School website](https://prcc.edu/) · [Edit this school](../schools/US/pearl-river-community-college.toml)
+[School website](https://www.harford.edu/) · [Edit this school](../schools/US/harford-community-college.toml)
 
 | What | Kind | What you get | Who | How to get it | Checked |
 |---|---|---|---|---|---|
-| [Food pantry](https://prcc.edu/prcc-opens-food-pantry-on-campus/) | food | Groceries from the school's food pantry.<br>*See the page for the exact rules.* | Students and staff. | See the link | 2026-12-30 🤖 |
+| [Laptops for students](https://www.harford.edu/academics/library/borrow-and-request/index.php) | hardware | Laptops provided by the school.<br>*The page does not say in so many words that it is free; check the rules there.* | Students. | See the link | 2026-12-30 🤖 |
 
 </details>
 
 <details>
-<summary><b>Pennsylvania Highlands Community College</b> · 1 offer</summary>
+<summary><b>Harper College</b> · 2 offers</summary>
 
-[School website](https://www.pennhighlands.edu/) · [Edit this school](../schools/US/pennsylvania-highlands-community-college.toml)
+[School website](https://www.harpercollege.edu/) · [Edit this school](../schools/US/harper-college.toml)
 
 | What | Kind | What you get | Who | How to get it | Checked |
 |---|---|---|---|---|---|
-| [Tutoring](https://www.pennhighlands.edu/student-life/student-success-center/tutoring/) | learning | Tutoring outside class to help with your courses.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Tutoring](https://www.harpercollege.edu/academic-support/) | learning | Tutoring outside class to help with your courses.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Laptops for students](https://www.harpercollege.edu/esl/tutoring/) | hardware | Laptops provided by the school.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
 
 </details>
 
 <details>
-<summary><b>Pennsylvania State University</b> · 3 offers</summary>
+<summary><b>Harrisburg Area Community College-Harrisburg</b> · 2 offers</summary>
 
-[School website](https://www.psu.edu) · [Edit this school](../schools/US/pennsylvania-state-university.toml)
+[School website](https://www.hacc.edu/) · [Edit this school](../schools/US/harrisburg-area-community-college-harrisburg.toml)
 
 | What | Kind | What you get | Who | How to get it | Checked |
 |---|---|---|---|---|---|
-| [Student News Readership Program](https://studentaffairs.psu.edu/student-life/civic-engagement/student-news-readership) | news | Digital access to the New York Times, Wall Street Journal and thousands of papers in PressReader.<br>*New York Times passes last four years and can then be renewed.* | All Penn State students, including Commonwealth Campuses. | Register for each paper using the steps on the Student Affairs page. | 2026-12-30 |
-| [Free clothing and professional attire closets](https://studentaffairs.psu.edu/support-safety/care-concern/basic-needs) | career | Pick up interview clothes, or get and swap everyday clothing and accessories.<br>*Locations and stock vary, so check before visiting.* | Penn State students. | See the Professional Attire Closet and Clothing Transit entries on the Basic Needs page. | 2026-12-30 |
-| [Student Legal Services and notary](https://studentaffairs.psu.edu/support-safety/legal) | other | Free confidential legal advice, document preparation and notary service.<br>*Funded by a student fee; you still pay filing fees, fines and court costs.* | Enrolled students at campuses covered by the Student Initiated Fee. | Fill in the online intake form to request an appointment. | 2026-12-30 |
+| [Microsoft 365](https://libguides.hacc.edu/learningcommons/usersupport/microsofttools) | software | Microsoft Office apps such as Word, Excel and PowerPoint.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Tutoring](https://libguides.hacc.edu/learningcommons/tutoring) | learning | Tutoring outside class to help with your courses.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
 
 </details>
 
 <details>
-<summary><b>Piedmont Technical College</b> · 2 offers</summary>
+<summary><b>Hartnell College</b> · 2 offers</summary>
 
-[School website](https://www.ptc.edu/) · [Edit this school](../schools/US/piedmont-technical-college.toml)
+[School website](https://www.hartnell.edu/) · [Edit this school](../schools/US/hartnell-college.toml)
 
 | What | Kind | What you get | Who | How to get it | Checked |
 |---|---|---|---|---|---|
-| [Microsoft 365](https://www.ptc.edu/academics/online-learning/student-technology) | software | Microsoft Office apps such as Word, Excel and PowerPoint.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
-| [Tutoring](https://www.ptc.edu/college-resources/academic-resources/tutoring) | learning | Tutoring outside class to help with your courses.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Bus, shuttle or transit rides](https://www.hartnell.edu/support/osl/mst.html) | transport | Rides on a campus shuttle or local public transport.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Counselling](https://www.hartnell.edu/support/crisis-counseling-emotional-wellness/index.html) | health | Talk with a counsellor through the school.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
 
 </details>
 
 <details>
-<summary><b>Pittsburg State University</b> · 1 offer</summary>
+<summary><b>Hartwick College</b> · 2 offers</summary>
 
-[School website](https://www.pittstate.edu/) · [Edit this school](../schools/US/pittsburg-state-university.toml)
+[School website](https://www.hartwick.edu/) · [Edit this school](../schools/US/hartwick-college.toml)
 
 | What | Kind | What you get | Who | How to get it | Checked |
 |---|---|---|---|---|---|
-| [Legal help](https://www.pittstate.edu/studentlife/get-help/index.html) | other | Basic legal advice or help.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Bus, shuttle or transit rides](https://www.hartwick.edu/campus-life/around-oneonta/transportation-places-local-events/) | transport | Rides on a campus shuttle or local public transport.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Free printing](https://www.hartwick.edu/technology-services/technology-resource-center/uniprint/) | printing | A number of free printed pages or free printing on campus.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
 
 </details>
 
 <details>
-<summary><b>Plymouth State University</b> · 1 offer</summary>
+<summary><b>Harvard University</b> · 2 offers</summary>
 
-[School website](https://www.plymouth.edu/) · [Edit this school](../schools/US/plymouth-state-university.toml)
+[School website](https://www.harvard.edu) · [Edit this school](../schools/US/harvard-university.toml)
 
 | What | Kind | What you get | Who | How to get it | Checked |
 |---|---|---|---|---|---|
-| [Counselling](https://www.plymouth.edu/current-students) | health | Talk with a counsellor through the school.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Four major newspaper subscriptions](https://guides.library.harvard.edu/uraf/relax) | news | Online access to the New York Times, Washington Post, Wall Street Journal and Financial Times.<br>*You must register for each publication separately.* | Harvard affiliates, including students. | Register through the links in the Harvard Library guide. | 2026-12-30 |
+| [Harvard Museums of Science & Culture](https://hmsc.harvard.edu/visit/) | culture | Free entry to the university's science and culture museums, and you can bring a guest.<br>*One guest per ID.* | Current Harvard ID holders. | Show your Harvard ID at admission. | 2026-12-30 |
 
 </details>
 
 <details>
-<summary><b>Portland Community College</b> · 4 offers</summary>
+<summary><b>Hastings College</b> · 1 offer</summary>
 
-[School website](https://www.pcc.edu) · [Edit this school](../schools/US/portland-community-college.toml)
+[School website](https://www.hastings.edu/) · [Edit this school](../schools/US/hastings-college.toml)
 
 | What | Kind | What you get | Who | How to get it | Checked |
 |---|---|---|---|---|---|
-| [Tutoring Services](https://www.pcc.edu/tutoring/) | learning | Free academic help from the college's tutoring service.<br>*Only during terms when you are registered.* | Students registered in classes this term. | Start from the Tutoring Services page. | 2026-12-30 |
-| [New York Times online](https://www.pcc.edu/library/get-started-with-the-new-york-times/) | news | Unlimited NYTimes.com access, including the app, podcasts and archives back to 1851.<br>*Students keep access until December 31 of their graduation year; Cooking is not included.* | Students, faculty and staff with a college login. | Register from the library page with your college email address. | 2026-12-30 |
-| [Bus, shuttle or transit rides](https://www.pcc.edu/transportation/alternatives/shuttles/) | transport | Rides on a campus shuttle or local public transport.<br>*See the page for the exact rules.* | Students and staff. | See the link | 2026-12-30 🤖 |
-| [Panther Pantry](https://www.pcc.edu/basic-needs/panther-pantry/) | food | Order fresh and canned food and hygiene supplies online, then collect them on campus.<br>*50 credits a month that do not roll over; one order a week.* | Students in credit or academic non-credit classes this term, plus staff and faculty. | Create a PantrySoft account with your college login, order online and show your ID at pickup. | 2026-12-30 |
+| [Counselling](https://www.hastings.edu/student-life/health-safety-wellness/) | health | Talk with a counsellor through the school.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
 
 </details>
 
 <details>
-<summary><b>Portland State University</b> · 3 offers</summary>
+<summary><b>Hawaii Community College</b> · 2 offers</summary>
 
-[School website](https://www.pdx.edu) · [Edit this school](../schools/US/portland-state-university.toml)
+[School website](https://www.hawaii.hawaii.edu/) · [Edit this school](../schools/US/hawaii-community-college.toml)
 
 | What | Kind | What you get | Who | How to get it | Checked |
 |---|---|---|---|---|---|
-| [Microsoft Office](https://www.pdx.edu/technology/microsoft-office) | software | Word, Excel and PowerPoint for your own computer.<br>*For active students only.* | Active PSU students and most full-time employees. | Get it through the Microsoft Office page of the technology office. | 2026-12-30 |
-| [Library laptops, cameras and drawing tablets](https://library.pdx.edu/study-spaces-computers/equipment/) | hardware | Borrow laptops, digital cameras, microphones, projectors and Wacom tablets from the library.<br>*Two weeks for laptops, three days for audiovisual gear, no renewals; late laptops cost $10 a day. Laptops are billed as lost after three days late.* | Current PSU students. | Check out at the 1st floor Circulation Desk. | 2026-12-30 |
-| [Student Legal Services](https://www.pdx.edu/student-legal-services/what-we-do) | other | Campus attorneys who give advice and can represent students on many legal topics.<br>*Only covers the office's listed areas of practice.* | Current PSU students who meet the eligibility rules. | Check the Who We Can Help page, then contact the office for a consultation. | 2026-12-30 |
+| [Tutoring](https://www.hawaii.hawaii.edu/tutor.php) | learning | Tutoring outside class to help with your courses.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Counselling](https://www.hawaii.hawaii.edu/mental-wellness/fs-resources/referral.php) | health | Talk with a counsellor through the school.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
 
 </details>
 
 <details>
-<summary><b>Pratt Community College</b> · 1 offer</summary>
+<summary><b>Hawaii Pacific University</b> · 2 offers</summary>
 
-[School website](https://prattcc.edu/) · [Edit this school](../schools/US/pratt-community-college.toml)
+[School website](https://www.hpu.edu/) · [Edit this school](../schools/US/hawaii-pacific-university.toml)
 
 | What | Kind | What you get | Who | How to get it | Checked |
 |---|---|---|---|---|---|
-| [Microsoft 365](https://prattcc.edu/student-services/) | software | Microsoft Office apps such as Word, Excel and PowerPoint.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Tutoring](https://www.hpu.edu/cas/tutoring/index.html) | learning | Tutoring outside class to help with your courses.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Counselling](https://www.hpu.edu/health-services/counseling.html) | health | Talk with a counsellor through the school.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
 
 </details>
 
 <details>
-<summary><b>Pueblo Community College</b> · 3 offers</summary>
+<summary><b>Hawkeye Community College</b> · 3 offers</summary>
 
-[School website](https://pueblocc.edu) · [Edit this school](../schools/US/pueblo-community-college.toml)
+[School website](https://www.hawkeyecollege.edu/) · [Edit this school](../schools/US/hawkeye-community-college.toml)
 
 | What | Kind | What you get | Who | How to get it | Checked |
 |---|---|---|---|---|---|
-| [Tutoring](https://pueblocc.edu/Tutoring) | learning | Tutoring outside class to help with your courses.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
-| [Bus, shuttle or transit rides](https://pueblocc.edu/pueblo-campus/pueblo-transit-pcc-partner-offer-students-free-bus-access-october-16-2025) | transport | Rides on a campus shuttle or local public transport.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
-| [Career Closet](https://pueblocc.edu/support-success/career-services/career-closet) | career | Professional clothes for interviews, career fairs and other work events.<br>*Located on the Orman Campus only, according to the page.* | Pueblo Community College students. | Contact the Career Center for an appointment; the closet is in the Academic Building on the Orman Campus. | 2026-12-30 |
+| [Tutoring](https://www.hawkeyecollege.edu/students/support/academic-assistance/) | learning | Tutoring outside class to help with your courses.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Laptops for students](https://www.hawkeyecollege.edu/students/resources/library/borrowing-materials) | hardware | Laptops provided by the school.<br>*The page does not say in so many words that it is free; check the rules there.* | Students. | See the link | 2026-12-30 🤖 |
+| [Bus, shuttle or transit rides](https://www.hawkeyecollege.edu/students/resources/shuttle) | transport | Rides on a campus shuttle or local public transport.<br>*See the page for the exact rules.* | Students and staff. | See the link | 2026-12-30 🤖 |
 
 </details>
 
 <details>
-<summary><b>Purdue University</b> · 1 offer</summary>
+<summary><b>Haywood Community College</b> · 1 offer</summary>
 
-[School website](https://www.purdue.edu/) · [Edit this school](../schools/US/purdue-university.toml)
+[School website](https://www.haywood.edu/) · [Edit this school](../schools/US/haywood-community-college.toml)
 
 | What | Kind | What you get | Who | How to get it | Checked |
 |---|---|---|---|---|---|
-| [Microsoft 365](https://it.purdue.edu/services/microsoft-office-365.php) | software | Microsoft Office apps such as Word, Excel and PowerPoint.<br>*See the page for the exact rules.* | Students and staff. | See the link | 2026-12-30 🤖 |
+| [Microsoft 365](https://www.haywood.edu/information-technology/index.php) | software | Microsoft Office apps such as Word, Excel and PowerPoint.<br>*See the page for the exact rules.* | Students and staff. | See the link | 2026-12-30 🤖 |
 
 </details>
 
 <details>
-<summary><b>Purdue University Northwest</b> · 1 offer</summary>
+<summary><b>Heartland Community College</b> · 3 offers</summary>
 
-[School website](https://www.pnw.edu/) · [Edit this school](../schools/US/purdue-university-northwest.toml)
+[School website](https://www.heartland.edu/) · [Edit this school](../schools/US/heartland-community-college.toml)
 
 | What | Kind | What you get | Who | How to get it | Checked |
 |---|---|---|---|---|---|
-| [Tutoring](https://www.pnw.edu/student-academic-support/) | learning | Tutoring outside class to help with your courses.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Bus, shuttle or transit rides](https://www.heartland.edu/about/transportation.html) | transport | Rides on a campus shuttle or local public transport.<br>*See the page for the exact rules.* | Students and staff. | See the link | 2026-12-30 🤖 |
+| [Counselling](https://www.heartland.edu/counseling/index.html) | health | Talk with a counsellor through the school.<br>*See the page for the exact rules.* | Students and staff. | See the link | 2026-12-30 🤖 |
+| [Free printing](https://www.heartland.edu/library/index.html) | printing | A number of free printed pages or free printing on campus.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
 
 </details>
 
 <details>
-<summary><b>Queens College, CUNY</b> · 1 offer</summary>
+<summary><b>Heidelberg University</b> · 1 offer</summary>
 
-[School website](https://www.qc.cuny.edu/) · [Edit this school](../schools/US/queens-college-cuny.toml)
+[School website](https://www.heidelberg.edu/) · [Edit this school](../schools/US/heidelberg-university.toml)
 
 | What | Kind | What you get | Who | How to get it | Checked |
 |---|---|---|---|---|---|
-| [Career closet](https://www.qc.cuny.edu/sdl/food-pantry/) | career | Professional clothes for interviews and career events.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Laptops for students](https://www.heidelberg.edu/offices/computer-network-information-technology-cnit) | hardware | Laptops provided by the school.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
 
 </details>
 
 <details>
-<summary><b>Queens University of Charlotte</b> · 1 offer</summary>
+<summary><b>Hendrix College</b> · 3 offers</summary>
 
-[School website](https://www.queens.edu/) · [Edit this school](../schools/US/queens-university-of-charlotte.toml)
+[School website](https://via.hendrix.edu/) · [Edit this school](../schools/US/hendrix-college.toml)
 
 | What | Kind | What you get | Who | How to get it | Checked |
 |---|---|---|---|---|---|
-| [Tutoring](https://www.queens.edu/studentsuccess/peer-tutoring/) | learning | Tutoring outside class to help with your courses.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Microsoft 365](https://www.hendrix.edu/HelpDesk_Articles/Computers_and_Drives/Computer_Requirements/) | software | Microsoft Office apps such as Word, Excel and PowerPoint.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Laptops for students](https://www.hendrix.edu/microsoftoffice/) | hardware | Laptops provided by the school.<br>*See the page for the exact rules.* | Students and staff. | See the link | 2026-12-30 🤖 |
+| [Counselling](https://www.hendrix.edu/counseling/) | health | Talk with a counsellor through the school.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
 
 </details>
 
 <details>
-<summary><b>Quincy College</b> · 1 offer</summary>
+<summary><b>Hesston College</b> · 1 offer</summary>
 
-[School website](https://quincycollege.edu/) · [Edit this school](../schools/US/quincy-college.toml)
+[School website](https://hesston.edu/) · [Edit this school](../schools/US/hesston-college.toml)
 
 | What | Kind | What you get | Who | How to get it | Checked |
 |---|---|---|---|---|---|
-| [Tutoring](https://quincycollege.edu/student-services/) | learning | Tutoring outside class to help with your courses.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Counselling](https://hesston.edu/student-life/counseling-services/) | health | Talk with a counsellor through the school.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
 
 </details>
 
 <details>
-<summary><b>Quinsigamond Community College</b> · 3 offers</summary>
+<summary><b>Highland Community College</b> · 3 offers</summary>
 
-[School website](https://www.qcc.edu) · [Edit this school](../schools/US/quinsigamond-community-college.toml)
+[School website](https://highland.edu/) · [Edit this school](../schools/US/highland-community-college.toml)
 
 | What | Kind | What you get | Who | How to get it | Checked |
 |---|---|---|---|---|---|
-| [Microsoft 365 Education](https://www.qcc.edu/support/it-service-desk/technical-recommendations) | software | Microsoft Office apps through a Microsoft 365 Education account.<br>*For current students only.* | Current students. | See the IT Service Desk's technical recommendations page. | 2026-12-30 |
-| [Counseling and Wellness](https://www.qcc.edu/support/wellness-support) | health | Confidential personal counseling and referrals to community services.<br>*No session limit is stated on the page.* | Quinsigamond Community College students. | Contact the Office of Counseling and Wellness. | 2026-12-30 |
-| [Worcester Art Museum admission](https://www.qcc.edu/news/2026/02/04/free-admission-worcester-art-museum-dont-miss-out) | culture | Free general admission to the Worcester Art Museum through a college partnership.<br>*Covers general admission; announced February 2026, so check it is still running.* | Students, faculty and staff. | Show your college ID at the ticket desk, or use the college's code when booking online. | 2026-12-30 |
+| [Microsoft 365](https://highland.edu/online-student-services/office-365-help/) | software | Microsoft Office apps such as Word, Excel and PowerPoint.<br>*See the page for the exact rules.* | Students and staff. | See the link | 2026-12-30 🤖 |
+| [Laptops for students](https://highland.edu/archived-content/highland-loans-students-laptops-through-foundation-donation/) | hardware | Laptops provided by the school.<br>*The page does not say in so many words that it is free; check the rules there.* | Students. | See the link | 2026-12-30 🤖 |
+| [Counselling](https://highland.edu/additional-services/counseling/) | health | Talk with a counsellor through the school.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
 
 </details>
 
 <details>
-<summary><b>Randolph Community College</b> · 1 offer</summary>
+<summary><b>Highland Community College (highlandcc.edu)</b> · 2 offers</summary>
 
-[School website](https://www.randolph.edu/) · [Edit this school](../schools/US/randolph-community-college.toml)
+[School website](https://www.highlandcc.edu/) · [Edit this school](../schools/US/highland-community-college-highlandcc-edu.toml)
 
 | What | Kind | What you get | Who | How to get it | Checked |
 |---|---|---|---|---|---|
-| [Tutoring](https://www.randolph.edu/student-success/tutoring-services.aspx) | learning | Tutoring outside class to help with your courses.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Microsoft 365](https://www.highlandcc.edu/campus-resources/it-help-desk/) | software | Microsoft Office apps such as Word, Excel and PowerPoint.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Counselling](https://www.highlandcc.edu/studentlife/student-resources/health-counseling/) | health | Talk with a counsellor through the school.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
 
 </details>
 
 <details>
-<summary><b>Ranger College</b> · 1 offer</summary>
+<summary><b>Hinds Community College</b> · 2 offers</summary>
 
-[School website](https://www.rangercollege.edu/) · [Edit this school](../schools/US/ranger-college.toml)
+[School website](https://www.hindscc.edu/) · [Edit this school](../schools/US/hinds-community-college.toml)
 
 | What | Kind | What you get | Who | How to get it | Checked |
 |---|---|---|---|---|---|
-| [Microsoft 365](https://www.rangercollege.edu/student-services/student-resources/office-365-for-students/office365-for-students.php) | software | Microsoft Office apps such as Word, Excel and PowerPoint.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Tutoring](https://www.hindscc.edu/student-services) | learning | Tutoring outside class to help with your courses.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Counselling](https://www.hindscc.edu/student-services/mental-health-services) | health | Talk with a counsellor through the school.<br>*See the page for the exact rules.* | Students and staff. | See the link | 2026-12-30 🤖 |
 
 </details>
 
 <details>
-<summary><b>Rappahannock Community College</b> · 1 offer</summary>
+<summary><b>Hiram College</b> · 3 offers</summary>
 
-[School website](https://www.rappahannock.edu/) · [Edit this school](../schools/US/rappahannock-community-college.toml)
+[School website](https://www.hiram.edu/) · [Edit this school](../schools/US/hiram-college.toml)
 
 | What | Kind | What you get | Who | How to get it | Checked |
 |---|---|---|---|---|---|
-| [Bus, shuttle or transit rides](https://www.rappahannock.edu/services-and-support/support-programs/transportation.html) | transport | Rides on a campus shuttle or local public transport.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Microsoft 365](https://www.hiram.edu/student-resources/technology-services/) | software | Microsoft Office apps such as Word, Excel and PowerPoint.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Counselling](https://www.hiram.edu/student-resources/health-wellness/counseling-services/) | health | Talk with a counsellor through the school.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Food pantry](https://www.hiram.edu/student-resources/resource-center-and-pantry/) | food | Groceries from the school's food pantry.<br>*See the page for the exact rules.* | Students and staff. | See the link | 2026-12-30 🤖 |
 
 </details>
 
 <details>
-<summary><b>Red Rocks Community College</b> · 1 offer</summary>
+<summary><b>Hocking College</b> · 1 offer</summary>
 
-[School website](https://www.rrcc.edu/) · [Edit this school](../schools/US/red-rocks-community-college.toml)
+[School website](https://www.hocking.edu/) · [Edit this school](../schools/US/hocking-college.toml)
 
 | What | Kind | What you get | Who | How to get it | Checked |
 |---|---|---|---|---|---|
-| [Tutoring](https://www.rrcc.edu/learning-commons) | learning | Tutoring outside class to help with your courses.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Tutoring](https://www.hocking.edu/academic-support) | learning | Tutoring outside class to help with your courses.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
 
 </details>
 
 <details>
-<summary><b>Redlands Community College</b> · 1 offer</summary>
+<summary><b>Hollins University</b> · 1 offer</summary>
 
-[School website](https://www.redlandscc.edu/) · [Edit this school](../schools/US/redlands-community-college.toml)
+[School website](https://www.hollins.edu/) · [Edit this school](../schools/US/hollins-university.toml)
 
 | What | Kind | What you get | Who | How to get it | Checked |
 |---|---|---|---|---|---|
-| [Counselling](https://www.redlandscc.edu/campus-life/support/index.php) | health | Talk with a counsellor through the school.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Food pantry](https://www.hollins.edu/student-life/campus-life/campus-map/) | food | Groceries from the school's food pantry.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
 
 </details>
 
 <details>
-<summary><b>Reed College</b> · 1 offer</summary>
+<summary><b>Holyoke Community College</b> · 2 offers</summary>
 
-[School website](https://www.reed.edu/) · [Edit this school](../schools/US/reed-college.toml)
+[School website](https://www.hcc.edu/) · [Edit this school](../schools/US/holyoke-community-college.toml)
 
 | What | Kind | What you get | Who | How to get it | Checked |
 |---|---|---|---|---|---|
-| [Counselling](https://www.reed.edu/health-and-counseling-services/counseling_services/faq.html) | health | Talk with a counsellor through the school.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Laptops for students](https://www.hcc.edu/library) | hardware | Laptops provided by the school.<br>*The page does not say in so many words that it is free; check the rules there.* | Students. | See the link | 2026-12-30 🤖 |
+| [Counselling](https://www.hcc.edu/student-life/caring-for-yourself/mental-health-counseling-and-stress-mgmt) | health | Talk with a counsellor through the school.<br>*See the page for the exact rules.* | Students and staff. | See the link | 2026-12-30 🤖 |
 
 </details>
 
 <details>
-<summary><b>Regent University</b> · 1 offer</summary>
+<summary><b>Honolulu Community College</b> · 2 offers</summary>
 
-[School website](https://www.regent.edu/) · [Edit this school](../schools/US/regent-university.toml)
+[School website](https://www.honolulu.hawaii.edu/) · [Edit this school](../schools/US/honolulu-community-college.toml)
 
 | What | Kind | What you get | Who | How to get it | Checked |
 |---|---|---|---|---|---|
-| [Microsoft 365](https://www.regent.edu/information-technology/) | software | Microsoft Office apps such as Word, Excel and PowerPoint.<br>*See the page for the exact rules.* | Students and staff. | See the link | 2026-12-30 🤖 |
+| [Counselling](https://www.honolulu.hawaii.edu/services/wellness-center/) | health | Talk with a counsellor through the school.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Period products](https://www.honolulu.hawaii.edu/services/family-support-basic-needs/) | health | Pads and tampons on campus.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
 
 </details>
 
 <details>
-<summary><b>Rend Lake College</b> · 2 offers</summary>
+<summary><b>Hood College</b> · 4 offers</summary>
 
-[School website](https://rlc.edu/) · [Edit this school](../schools/US/rend-lake-college.toml)
+[School website](https://www.hood.edu/) · [Edit this school](../schools/US/hood-college.toml)
 
 | What | Kind | What you get | Who | How to get it | Checked |
 |---|---|---|---|---|---|
-| [Microsoft 365](https://rlc.edu/experience) | software | Microsoft Office apps such as Word, Excel and PowerPoint.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
-| [Tutoring](https://rlc.edu/tutoring-services) | learning | Tutoring outside class to help with your courses.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Tutoring](https://www.hood.edu/academics/josephine-steiner-student-success-center/tutoring/writing-center) | learning | Tutoring outside class to help with your courses.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Bus, shuttle or transit rides](https://www.hood.edu/hood-community/hood-college-health-wellness/gradcare) | transport | Rides on a campus shuttle or local public transport.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Campus gym](https://www.hood.edu/hood-community/hood-college-health-wellness/gradcare) | health | Use of the campus fitness or recreation center.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Counselling](https://www.hood.edu/hood-community/hood-college-health-wellness/gradcare) | health | Talk with a counsellor through the school.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
 
 </details>
 
 <details>
-<summary><b>Rhode Island College</b> · 1 offer</summary>
+<summary><b>Hope College</b> · 3 offers</summary>
 
-[School website](https://www.ric.edu/) · [Edit this school](../schools/US/rhode-island-college.toml)
+[School website](https://www.hope.edu/) · [Edit this school](../schools/US/hope-college.toml)
 
 | What | Kind | What you get | Who | How to get it | Checked |
 |---|---|---|---|---|---|
-| [Counselling](https://www.ric.edu/student-life/health-wellness) | health | Talk with a counsellor through the school.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [New York Times](https://hope.edu/library/services/information-literacy/online-tutorials.html) | news | Digital access to the New York Times.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Wall Street Journal](https://hope.edu/library/services/information-literacy/online-tutorials.html) | news | Digital access to the Wall Street Journal.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Laptops for students](https://libguides.hope.edu/tech-lending) | hardware | Laptops provided by the school.<br>*The page does not say in so many words that it is free; check the rules there.* | Students. | See the link | 2026-12-30 🤖 |
 
 </details>
 
 <details>
-<summary><b>Richard Bland College of the College of William and Mary</b> · 2 offers</summary>
+<summary><b>Horry-Georgetown Technical College</b> · 3 offers</summary>
 
-[School website](https://www.rbc.edu/) · [Edit this school](../schools/US/richard-bland-college-of-the-college-of-william-and-mary.toml)
+[School website](https://www.hgtc.edu/) · [Edit this school](../schools/US/horry-georgetown-technical-college.toml)
 
 | What | Kind | What you get | Who | How to get it | Checked |
 |---|---|---|---|---|---|
-| [Tutoring](https://www.rbc.edu/academics/tutoring/) | learning | Tutoring outside class to help with your courses.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
-| [Counselling](https://www.rbc.edu/academics/counseling-services/) | health | Talk with a counsellor through the school.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Tutoring](https://www.hgtc.edu/current_students/studentsuccesscenter/index.html) | learning | Tutoring outside class to help with your courses.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Counselling](https://www.hgtc.edu/current_students/counseling/index.html) | health | Talk with a counsellor through the school.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Free printing](https://www.hgtc.edu/about_hgtc/library/) | printing | A number of free printed pages or free printing on campus.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
 
 </details>
 
 <details>
-<summary><b>Richland Community College</b> · 2 offers</summary>
+<summary><b>Houston Community College</b> · 2 offers</summary>
 
-[School website](https://www.richland.edu/) · [Edit this school](../schools/US/richland-community-college.toml)
+[School website](https://www.hccs.edu/) · [Edit this school](../schools/US/houston-community-college.toml)
 
 | What | Kind | What you get | Who | How to get it | Checked |
 |---|---|---|---|---|---|
-| [Bus, shuttle or transit rides](https://www.richland.edu/student-resources/transportation/) | transport | Rides on a campus shuttle or local public transport.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
-| [Counselling](https://www.richland.edu/richland-community-college-partners-with-crossing-healthcare-to-provide-mental-health-counseling/) | health | Talk with a counsellor through the school.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Tutoring](https://www.hccs.edu/student-life--services/) | learning | Tutoring outside class to help with your courses.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Laptops for students](https://library.hccs.edu/laptops) | hardware | Laptops provided by the school.<br>*The page does not say in so many words that it is free; check the rules there.* | Students. | See the link | 2026-12-30 🤖 |
 
 </details>
 
 <details>
-<summary><b>Richmond Community College</b> · 1 offer</summary>
+<summary><b>Howard Community College</b> · 4 offers</summary>
 
-[School website](https://richmondcc.edu/) · [Edit this school](../schools/US/richmond-community-college.toml)
+[School website](https://www.howardcc.edu/) · [Edit this school](../schools/US/howard-community-college.toml)
 
 | What | Kind | What you get | Who | How to get it | Checked |
 |---|---|---|---|---|---|
-| [Tutoring](https://richmondcc.edu/Student-Resources/Student-Services-and-Supports/Learning-Resources-Center/Tutoring-Services) | learning | Tutoring outside class to help with your courses.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Laptops for students](https://www.howardcc.edu/services--support/technology-resources/) | hardware | Laptops provided by the school.<br>*The page does not say in so many words that it is free; check the rules there.* | Students. | See the link | 2026-12-30 🤖 |
+| [Counselling](https://www.howardcc.edu/services--support/mental-health-counseling/) | health | Talk with a counsellor through the school.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Food pantry](https://www.howardcc.edu/student-life/wellness-center/wellness-center-services/) | food | Groceries from the school's food pantry.<br>*The page does not say in so many words that it is free; check the rules there.* | Students. | See the link | 2026-12-30 🤖 |
+| [Free printing](https://www.howardcc.edu/services--support/technology-resources/student-printing/) | printing | A number of free printed pages or free printing on campus.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
 
 </details>
 
 <details>
-<summary><b>Ridgewater College</b> · 1 offer</summary>
+<summary><b>Howard University</b> · 2 offers</summary>
 
-[School website](https://ridgewater.edu/) · [Edit this school](../schools/US/ridgewater-college.toml)
+[School website](https://howard.edu) · [Edit this school](../schools/US/howard-university.toml)
 
 | What | Kind | What you get | Who | How to get it | Checked |
 |---|---|---|---|---|---|
-| [Microsoft 365](https://ridgewater.edu/student-services-activities/technology-services/microsoft/) | software | Microsoft Office apps such as Word, Excel and PowerPoint.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Free software bundle](https://technology.howard.edu/articles/unlock-your-free-tech-tools-today) | software | Get Adobe Express, MATLAB, Mathematica, Microsoft 365, NVivo, SAS and SPSS.<br>*The list was published for fall 2025, so confirm that a title is still offered.* | Howard students, faculty and staff. | Submit a ticket to the ETS service desk online, by email or at the walk-up desk. | 2026-12-30 |
+| [Nourish HU student pantry](https://studentaffairs.howard.edu/pantry) | food | Free food plus hygiene items, school supplies and cleaning products.<br>*By appointment only.* | Currently enrolled Howard students experiencing food insecurity. | Book an appointment through Student Affairs. | 2026-12-30 |
 
 </details>
 
 <details>
-<summary><b>River Parishes Community College</b> · 1 offer</summary>
+<summary><b>Hudson County Community College</b> · 4 offers</summary>
 
-[School website](https://www.rpcc.edu/) · [Edit this school](../schools/US/river-parishes-community-college.toml)
+[School website](https://www.hccc.edu) · [Edit this school](../schools/US/hudson-county-community-college.toml)
 
 | What | Kind | What you get | Who | How to get it | Checked |
 |---|---|---|---|---|---|
-| [Tutoring](https://library.rpcc.edu/academic_help_and_tutoring) | learning | Tutoring outside class to help with your courses.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Tutoring and 24/7 Brainfuse Writing Lab](https://www.hccc.edu/student-success/tutoring-services.html) | learning | In-person tutoring at three locations, plus live online tutors and a round-the-clock writing lab after hours.<br>*Brainfuse is capped at 8 hours a semester unless you ask for more.* | Hudson County Community College students. | Book with the EAB Navigate app, or open Brainfuse from any Canvas course. | 2026-12-30 |
+| [Individual counseling](https://www.hccc.edu/student-success/personal-support/mental-health-counseling-wellness-center/services.html) | health | Short-term one-to-one mental health counseling, in person or by video.<br>*About 6 to 12 sessions.* | Registered students. | Contact the Mental Health Counseling and Wellness Center. | 2026-12-30 |
+| [Campus food pantries with culinary-made frozen meals](https://www.hccc.edu/student-success/personal-support/hudsonhelps/food-pantry.html) | food | Canned goods, snacks and drinks, plus frozen meals cooked by the college's own Culinary Department.<br>*One visit per day; open three days a week at each campus.* | Enrolled students and staff. | Walk in at the Journal Square or North Hudson pantry with your ID number. | 2026-12-30 |
+| [Career Closet](https://www.hccc.edu/student-success/personal-support/hudsonhelps/career-closet.html) | career | Free professional outfits for students, theirs to keep.<br>*By appointment.* | Currently enrolled students. | Book an appointment through the link on the Career Closet page. | 2026-12-30 |
 
 </details>
 
 <details>
-<summary><b>River Valley Community College</b> · 1 offer</summary>
+<summary><b>Hudson Valley Community College</b> · 4 offers</summary>
 
-[School website](https://www.rivervalley.edu/) · [Edit this school](../schools/US/river-valley-community-college.toml)
+[School website](https://www.hvcc.edu/) · [Edit this school](../schools/US/hudson-valley-community-college.toml)
 
 | What | Kind | What you get | Who | How to get it | Checked |
 |---|---|---|---|---|---|
-| [Bus, shuttle or transit rides](https://www.rivervalley.edu/student-support/on-campus-resources/transportation/) | transport | Rides on a campus shuttle or local public transport.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Tutoring](https://www.hvcc.edu/studentservices/academic-support/learning-centers/online-tutoring.html) | learning | Tutoring outside class to help with your courses.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Camera and equipment loans](https://libguides.hvcc.edu/equipment) | hardware | Borrow equipment such as cameras, projectors or calculators.<br>*The page does not say in so many words that it is free; check the rules there.* | Students. | See the link | 2026-12-30 🤖 |
+| [Laptops for students](https://libguides.hvcc.edu/equipment) | hardware | Laptops provided by the school.<br>*The page does not say in so many words that it is free; check the rules there.* | Students. | See the link | 2026-12-30 🤖 |
+| [Legal help](https://www.hvcc.edu/campuslife/student-activities/index.html) | other | Basic legal advice or help.<br>*See the page for the exact rules.* | Students and staff. | See the link | 2026-12-30 🤖 |
 
 </details>
 
 <details>
-<summary><b>Riverland Community College</b> · 1 offer</summary>
+<summary><b>Humboldt State University</b> · 5 offers</summary>
 
-[School website](https://www.riverland.edu/) · [Edit this school](../schools/US/riverland-community-college.toml)
+[School website](https://www.humboldt.edu/) · [Edit this school](../schools/US/humboldt-state-university.toml)
 
 | What | Kind | What you get | Who | How to get it | Checked |
 |---|---|---|---|---|---|
-| [Tutoring](https://www.riverland.edu/student-services/tutoring-services/index.html) | learning | Tutoring outside class to help with your courses.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Tutoring](https://www.humboldt.edu/learning-center/net-tutor) | learning | Tutoring outside class to help with your courses.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Camera and equipment loans](https://www.humboldt.edu/its/help/top-help-desk-issues) | hardware | Borrow equipment such as cameras, projectors or calculators.<br>*The page does not say in so many words that it is free; check the rules there.* | Students. | See the link | 2026-12-30 🤖 |
+| [Laptops for students](https://www.humboldt.edu/its/help/top-help-desk-issues) | hardware | Laptops provided by the school.<br>*The page does not say in so many words that it is free; check the rules there.* | Students. | See the link | 2026-12-30 🤖 |
+| [Period products](https://www.humboldt.edu/basic-needs/menstrual-products) | health | Pads and tampons on campus.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Food pantry](https://www.humboldt.edu/ohsnap) | food | Groceries from the school's food pantry.<br>*The page does not say in so many words that it is free; check the rules there.* | Students. | See the link | 2026-12-30 🤖 |
 
 </details>
 
 <details>
-<summary><b>Roanoke College</b> · 1 offer</summary>
+<summary><b>Hunter College, City University of New York</b> · 1 offer</summary>
 
-[School website](https://www.roanoke.edu/) · [Edit this school](../schools/US/roanoke-college.toml)
+[School website](https://www.hunter.cuny.edu) · [Edit this school](../schools/US/hunter-college-city-university-of-new-york.toml)
 
 | What | Kind | What you get | Who | How to get it | Checked |
 |---|---|---|---|---|---|
-| [Microsoft 365](https://www.roanoke.edu/inside/it/laptops) | software | Microsoft Office apps such as Word, Excel and PowerPoint.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Laptop, iPad and calculator loans](https://library.hunter.cuny.edu/technology-loans) | hardware | The library lends laptops, Chromebooks, iPads and calculators, some for a whole semester.<br>*First come, first served; loans run from 3 hours to a semester, and late fines are steep.* | Current Hunter students, for most items. | Go to a library technology loan desk with two photo IDs, or just a Hunter ID for calculators. | 2026-12-30 |
 
 </details>
 
 <details>
-<summary><b>Robert Morris University</b> · 1 offer</summary>
+<summary><b>Huntingdon College</b> · 2 offers</summary>
 
-[School website](https://www.rmu.edu/) · [Edit this school](../schools/US/robert-morris-university.toml)
+[School website](https://www.huntingdon.edu/) · [Edit this school](../schools/US/huntingdon-college.toml)
 
 | What | Kind | What you get | Who | How to get it | Checked |
 |---|---|---|---|---|---|
-| [Tutoring](https://www.rmu.edu/why-rmu/campus-experience/student-life/csspd/tutoring) | learning | Tutoring outside class to help with your courses.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Counselling](https://www.huntingdon.edu/campus-life/health-wellness/counseling-services/) | health | Talk with a counsellor through the school.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Career closet](https://www.huntingdon.edu/ccv-expands-career-closet/) | career | Professional clothes for interviews and career events.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
 
 </details>
 
 <details>
-<summary><b>Robeson Community College</b> · 1 offer</summary>
+<summary><b>Huntington University</b> · 1 offer</summary>
 
-[School website](https://www.robeson.edu/) · [Edit this school](../schools/US/robeson-community-college.toml)
+[School website](https://www.huntington.edu/) · [Edit this school](../schools/US/huntington-university.toml)
 
 | What | Kind | What you get | Who | How to get it | Checked |
 |---|---|---|---|---|---|
-| [Tutoring](https://www.robeson.edu/tutoring/) | learning | Tutoring outside class to help with your courses.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Counselling](https://www.huntington.edu/student-resources) | health | Talk with a counsellor through the school.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
 
 </details>
 
 <details>
-<summary><b>Rochester Community and Technical College</b> · 1 offer</summary>
+<summary><b>Hutchinson Community College</b> · 1 offer</summary>
 
-[School website](https://www.rctc.edu/) · [Edit this school](../schools/US/rochester-community-and-technical-college.toml)
+[School website](https://www.hutchcc.edu/) · [Edit this school](../schools/US/hutchinson-community-college.toml)
 
 | What | Kind | What you get | Who | How to get it | Checked |
 |---|---|---|---|---|---|
-| [Food pantry](https://www.rctc.edu/services/student-affairs/basic-needs/hivesupply/) | food | Groceries from the school's food pantry.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Tutoring](https://www.hutchcc.edu/rlrc-tutoring) | learning | Tutoring outside class to help with your courses.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
 
 </details>
 
 <details>
-<summary><b>Rochester Institute of Technology</b> · 4 offers</summary>
+<summary><b>Idaho State University</b> · 4 offers</summary>
 
-[School website](https://www.rit.edu) · [Edit this school](../schools/US/rochester-institute-of-technology.toml)
+[School website](https://www.isu.edu/) · [Edit this school](../schools/US/idaho-state-university.toml)
 
 | What | Kind | What you get | Who | How to get it | Checked |
 |---|---|---|---|---|---|
-| [Adobe Express](https://www.rit.edu/adobe) | software | Adobe's online tool for quick designs and video.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
-| [LinkedIn Learning](https://infoguides.rit.edu/linkedinlearning) | learning | Online course library covering software, business and creative skills.<br>*Needs an active RIT account.* | Current students and employees. | Sign in with your RIT username and password, following the library guide. | 2026-12-30 |
-| [Tutoring](https://www.rit.edu/tutoring-at-rit) | learning | Tutoring outside class to help with your courses.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
-| [SHED Makerspace Creativity Grant](https://www.rit.edu/shed/makerspaces) | hardware | Money for tools and materials so students can build a creative or problem-solving project.<br>*Competitive: 7 to 10 awards a semester, up to $500 at first; winners attend training and present their project.* | All RIT students, alone or in teams. | Apply online during the fall or spring application window. | 2026-12-30 |
+| [Tutoring](https://www.isu.edu/tutoring/) | learning | Tutoring outside class to help with your courses.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Campus gym](https://www.isu.edu/recwell/services/equipment/) | health | Use of the campus fitness or recreation center.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Counselling](https://www.isu.edu/life/) | health | Talk with a counsellor through the school.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Food pantry](https://www.isu.edu/pantry/) | food | Groceries from the school's food pantry.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
 
 </details>
 
 <details>
-<summary><b>Rock Valley College</b> · 3 offers</summary>
+<summary><b>Illinois Eastern Community Colleges</b> · 2 offers</summary>
 
-[School website](https://www.rockvalleycollege.edu/) · [Edit this school](../schools/US/rock-valley-college.toml)
+[School website](https://iecc.edu/) · [Edit this school](../schools/US/illinois-eastern-community-colleges.toml)
 
 | What | Kind | What you get | Who | How to get it | Checked |
 |---|---|---|---|---|---|
-| [Tutoring](https://rockvalleycollege.edu/academics/academic-support-services/tutoring/index) | learning | Tutoring outside class to help with your courses.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
-| [Counselling](https://rockvalleycollege.edu/campus-services/personal-and-success-counseling) | health | Talk with a counsellor through the school.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
-| [Career closet](https://rockvalleycollege.edu/student-life/helpful-resources) | career | Professional clothes for interviews and career events.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Microsoft 365](https://iecc.edu/gettingstartedtutorial) | software | Microsoft Office apps such as Word, Excel and PowerPoint.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Tutoring](https://iecc.edu/node/3746) | learning | Tutoring outside class to help with your courses.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
 
 </details>
 
 <details>
-<summary><b>Rockford University</b> · 1 offer</summary>
+<summary><b>Illinois State University</b> · 6 offers</summary>
 
-[School website](https://www.rockford.edu/) · [Edit this school](../schools/US/rockford-university.toml)
+[School website](https://illinoisstate.edu) · [Edit this school](../schools/US/illinois-state-university.toml)
 
 | What | Kind | What you get | Who | How to get it | Checked |
 |---|---|---|---|---|---|
-| [Career closet](https://www.rockford.edu/calendar-item/ru-career-closet/) | career | Professional clothes for interviews and career events.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Microsoft 365](https://library.illinoisstate.edu/services/technology/printing-scanning/) | software | Microsoft Office apps such as Word, Excel and PowerPoint.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Tutoring](https://illinoisstate.edu/academics/support/) | learning | Tutoring outside class to help with your courses.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Camera and equipment loans](https://library.illinoisstate.edu/about/) | hardware | Borrow equipment such as cameras, projectors or calculators.<br>*The page does not say in so many words that it is free; check the rules there.* | Students. | See the link | 2026-12-30 🤖 |
+| [Laptops for students](https://library.illinoisstate.edu/about/) | hardware | Laptops provided by the school.<br>*The page does not say in so many words that it is free; check the rules there.* | Students. | See the link | 2026-12-30 🤖 |
+| [Connect Transit bus rides](https://deanofstudents.illinoisstate.edu/services/offcampus/resources/) | transport | Free rides on public buses in Bloomington-Normal.<br>*Requires a valid university ID.* | Students, faculty and staff with a valid university ID. | Use your Redbird ID card when boarding. | 2026-12-30 |
+| [Notary services](https://deanofstudents.illinoisstate.edu/services/) | other | Get documents notarised on campus without paying.<br>*By appointment, during office hours only.* | Students, staff and faculty. | Call the Dean of Students Office to book an appointment. | 2026-12-30 |
 
 </details>
 
 <details>
-<summary><b>Rockingham Community College</b> · 1 offer</summary>
+<summary><b>Imperial Valley College</b> · 3 offers</summary>
 
-[School website](https://rockinghamcc.edu/) · [Edit this school](../schools/US/rockingham-community-college.toml)
+[School website](https://www.imperial.edu/) · [Edit this school](../schools/US/imperial-valley-college.toml)
 
 | What | Kind | What you get | Who | How to get it | Checked |
 |---|---|---|---|---|---|
-| [Tutoring](https://rockinghamcc.edu/student-services/academic-support/arc-tutoring-services/) | learning | Tutoring outside class to help with your courses.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Microsoft 365](https://www.imperial.edu/student-support/online-learning-services/microsoft-office.html) | software | Microsoft Office apps such as Word, Excel and PowerPoint.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Laptops for students](https://www.imperial.edu/student-support/index.html) | hardware | Laptops provided by the school.<br>*The page does not say in so many words that it is free; check the rules there.* | Students. | See the link | 2026-12-30 🤖 |
+| [Career closet](https://www.imperial.edu/student-support/career-services-center/students-resources/professional-clothing-closet.html) | career | Professional clothes for interviews and career events.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
 
 </details>
 
 <details>
-<summary><b>Rockland Community College</b> · 2 offers</summary>
+<summary><b>Indian Hills Community College</b> · 1 offer</summary>
 
-[School website](https://sunyrockland.edu/) · [Edit this school](../schools/US/rockland-community-college.toml)
+[School website](https://indianhills.edu/) · [Edit this school](../schools/US/indian-hills-community-college.toml)
 
 | What | Kind | What you get | Who | How to get it | Checked |
 |---|---|---|---|---|---|
-| [Tutoring](https://sunyrockland.edu/services/tutoring/) | learning | Tutoring outside class to help with your courses.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
-| [Counselling](https://sunyrockland.edu/services/counseling/) | health | Talk with a counsellor through the school.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Food pantry](https://indianhills.edu/life/studentlife/wallysminimarket.php) | food | Groceries from the school's food pantry.<br>*The page does not say in so many words that it is free; check the rules there.* | Students. | See the link | 2026-12-30 🤖 |
 
 </details>
 
 <details>
-<summary><b>Roosevelt University</b> · 2 offers</summary>
+<summary><b>Indian River State College</b> · 1 offer</summary>
 
-[School website](https://www.roosevelt.edu/) · [Edit this school](../schools/US/roosevelt-university.toml)
+[School website](https://irsc.edu/) · [Edit this school](../schools/US/indian-river-state-college.toml)
 
 | What | Kind | What you get | Who | How to get it | Checked |
 |---|---|---|---|---|---|
-| [Laptops for students](https://www.roosevelt.edu/student-affairs/resources) | hardware | Laptops provided by the school.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
-| [Career closet](https://www.roosevelt.edu/current-students/support-services/career-closet) | career | Professional clothes for interviews and career events.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Food pantry](https://irsc.edu/student-life/health-wellness/) | food | Groceries from the school's food pantry.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
 
 </details>
 
 <details>
-<summary><b>Rose State College</b> · 2 offers</summary>
+<summary><b>Indiana Institute of Technology</b> · 1 offer</summary>
 
-[School website](https://rose.edu/) · [Edit this school](../schools/US/rose-state-college.toml)
+[School website](https://www.indianatech.edu/) · [Edit this school](../schools/US/indiana-institute-of-technology.toml)
 
 | What | Kind | What you get | Who | How to get it | Checked |
 |---|---|---|---|---|---|
-| [Tutoring](https://rose.edu/current-students/student-resources/tutoring-center/) | learning | Tutoring outside class to help with your courses.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
-| [Counselling](https://rose.edu/current-students/student-services/raider-care/counseling/) | health | Talk with a counsellor through the school.<br>*See the page for the exact rules.* | Students and staff. | See the link | 2026-12-30 🤖 |
+| [Tutoring](https://studentsuccess.indianatech.edu/traditional/services/tutoring/) | learning | Tutoring outside class to help with your courses.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
 
 </details>
 
 <details>
-<summary><b>Rowan College at Burlington County</b> · 1 offer</summary>
+<summary><b>Indiana University Bloomington</b> · 1 offer</summary>
 
-[School website](https://rcbc.edu/) · [Edit this school](../schools/US/rowan-college-at-burlington-county.toml)
+[School website](https://bloomington.iu.edu/) · [Edit this school](../schools/US/indiana-university-bloomington.toml)
 
 | What | Kind | What you get | Who | How to get it | Checked |
 |---|---|---|---|---|---|
-| [Counselling](https://rcbc.edu/counseling) | health | Talk with a counsellor through the school.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Laptops for students](https://bloomington.iu.edu/student-support/) | hardware | Laptops provided by the school.<br>*The page does not say in so many words that it is free; check the rules there.* | Students. | See the link | 2026-12-30 🤖 |
 
 </details>
 
 <details>
-<summary><b>Rowan University</b> · 5 offers</summary>
+<summary><b>Indiana University Indianapolis</b> · 4 offers</summary>
 
-[School website](https://www.rowan.edu) · [Edit this school](../schools/US/rowan-university.toml)
+[School website](https://indianapolis.iu.edu) · [Edit this school](../schools/US/indiana-university-indianapolis.toml)
 
 | What | Kind | What you get | Who | How to get it | Checked |
 |---|---|---|---|---|---|
-| [Adobe Express premium](https://irt.rowan.edu/service-catalog/software/downloads/) | software | Premium features of the Adobe Express design tool.<br>*Covers Adobe Express, not the full Creative Cloud.* | Students, faculty and staff. | Log in at express.adobe.com with your Rowan email. | 2026-12-30 |
-| [MATLAB, Simulink and Microsoft 365](https://irt.rowan.edu/service-catalog/software/downloads/) | software | MATLAB with Simulink and training, plus the full Office suite, for your own computer.<br>*Microsoft 365 installs on up to five personal devices.* | Students, faculty and staff; some employee limits apply to Microsoft 365. | Use the MATLAB portal and the links on the software downloads page. | 2026-12-30 |
-| [New York Times All Access](https://libguides.rowan.edu/az/new-york-times-all-access) | news | Full New York Times on web and app, including The Athletic, Wirecutter, Games and Food.<br>*If you already pay for a personal subscription, cancel it first.* | Current Rowan community with a valid NetID. | Activate through the library's database page, then validate with your Rowan email. | 2026-12-30 |
-| [Bus, shuttle or transit rides](https://sites.rowan.edu/shuttle-services/) | transport | Rides on a campus shuttle or local public transport.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
-| [The Shop food pantry](https://sites.rowan.edu/theshop/) | food | Campus food pantry and resource centre with confidential support.<br>*One visit and one shopping basket per week.* | Any student with a valid Rowan ID; meant for those who cannot afford enough food. | Visit in opening hours with your ID, or email for another time. | 2026-12-30 |
+| [IUanyWare and IUware software](https://learning.iu.edu/find-resources/resources_campus.html) | software | Stream or download titles such as Adobe Creative Cloud and Microsoft Office.<br>*Needs a university login; available titles can vary.* | Indiana University students, including those in Indianapolis. | Use IUanyWare to stream apps or IUware to download them. | 2026-12-30 |
+| [Tutoring](https://indianapolis.iu.edu/student-support/academic-support/groups-scholars/) | learning | Tutoring outside class to help with your courses.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [UITS IT Training](https://learning.iu.edu/find-resources/resources_campus.html) | learning | Self-paced online technology courses, some leading to a digital certification.<br>*Online and self-paced.* | Indiana University students, including those in Indianapolis. | Go to UITS IT Training from the university's Learning site. | 2026-12-30 |
+| [Paws' Pantry](https://studentaffairs.indianapolis.iu.edu/care-support/paws-pantry.html) | food | Free groceries, hygiene products and household items on campus.<br>*One 15-minute visit a week.* | Students, staff and faculty with a valid CrimsonCard; no income test. | Register on the pantry portal and book a visit at least 24 hours ahead. | 2026-12-30 |
 
 </details>
 
 <details>
-<summary><b>Rowan-Cabarrus Community College</b> · 1 offer</summary>
+<summary><b>Indiana University of Pennsylvania</b> · 4 offers</summary>
 
-[School website](https://www.rccc.edu/) · [Edit this school](../schools/US/rowan-cabarrus-community-college.toml)
+[School website](https://www.iup.edu/) · [Edit this school](../schools/US/indiana-university-of-pennsylvania.toml)
 
 | What | Kind | What you get | Who | How to get it | Checked |
 |---|---|---|---|---|---|
-| [Tutoring](https://www.rccc.edu/tutoring/) | learning | Tutoring outside class to help with your courses.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Tutoring](https://www.iup.edu/university-college/success-programs/tutoring-schedules/index.html) | learning | Tutoring outside class to help with your courses.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Camera and equipment loans](https://www.iup.edu/library/departments/access-services/index.html) | hardware | Borrow equipment such as cameras, projectors or calculators.<br>*The page does not say in so many words that it is free; check the rules there.* | Students. | See the link | 2026-12-30 🤖 |
+| [Laptops for students](https://www.iup.edu/library/departments/access-services/index.html) | hardware | Laptops provided by the school.<br>*The page does not say in so many words that it is free; check the rules there.* | Students. | See the link | 2026-12-30 🤖 |
+| [Food pantry](https://www.iup.edu/studentlife/food-pantry/index.html) | food | Groceries from the school's food pantry.<br>*The page does not say in so many words that it is free; check the rules there.* | Students. | See the link | 2026-12-30 🤖 |
 
 </details>
 
 <details>
-<summary><b>Rutgers University</b> · 1 offer</summary>
+<summary><b>Indiana University South Bend</b> · 2 offers</summary>
 
-[School website](https://www.rutgers.edu/) · [Edit this school](../schools/US/rutgers-university.toml)
+[School website](https://southbend.iu.edu/) · [Edit this school](../schools/US/indiana-university-south-bend.toml)
 
 | What | Kind | What you get | Who | How to get it | Checked |
 |---|---|---|---|---|---|
-| [Counselling](https://studentaffairs.newark.rutgers.edu/health-wellness/counseling-center) | health | Talk with a counsellor through the school.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Counselling](https://southbend.iu.edu/students/student-support-services/counseling-center/index.html) | health | Talk with a counsellor through the school.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Food pantry](https://southbend.iu.edu/students/student-support-services/aes/index.html) | food | Groceries from the school's food pantry.<br>*See the page for the exact rules.* | Students and staff. | See the link | 2026-12-30 🤖 |
 
 </details>
 
 <details>
-<summary><b>Sacramento City College</b> · 1 offer</summary>
+<summary><b>Indiana University Southeast</b> · 1 offer</summary>
 
-[School website](https://scc.losrios.edu/) · [Edit this school](../schools/US/sacramento-city-college.toml)
+[School website](https://southeast.iu.edu/) · [Edit this school](../schools/US/indiana-university-southeast.toml)
 
 | What | Kind | What you get | Who | How to get it | Checked |
 |---|---|---|---|---|---|
-| [Tutoring](https://scc.losrios.edu/tutoring) | learning | Tutoring outside class to help with your courses.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Counselling](https://southeast.iu.edu/personal-counseling/index.html) | health | Talk with a counsellor through the school.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
 
 </details>
 
 <details>
-<summary><b>Saddleback College</b> · 3 offers</summary>
+<summary><b>Indiana University/Purdue University at Columbus</b> · 2 offers</summary>
 
-[School website](https://www.saddleback.edu/) · [Edit this school](../schools/US/saddleback-college.toml)
+[School website](https://columbus.iu.edu/) · [Edit this school](../schools/US/indiana-university-purdue-university-at-columbus.toml)
 
 | What | Kind | What you get | Who | How to get it | Checked |
 |---|---|---|---|---|---|
-| [Tutoring](https://www.saddleback.edu/student-support/tutoring-center) | learning | Tutoring outside class to help with your courses.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
-| [Bus, shuttle or transit rides](https://www.saddleback.edu/student-support/basic-needs-center) | transport | Rides on a campus shuttle or local public transport.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
-| [Food pantry](https://www.saddleback.edu/student-support/basic-needs-center) | food | Groceries from the school's food pantry.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Counselling](https://columbus.iu.edu/campus-life/health-recreation-fitness/index.html) | health | Talk with a counsellor through the school.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Food pantry](https://columbus.iu.edu/campus-life/pride-pantry/index.html) | food | Groceries from the school's food pantry.<br>*See the page for the exact rules.* | Students and staff. | See the link | 2026-12-30 🤖 |
 
 </details>
 
 <details>
-<summary><b>Saint Cloud State University</b> · 1 offer</summary>
+<summary><b>Iona University</b> · 4 offers</summary>
 
-[School website](https://www.stcloudstate.edu/) · [Edit this school](../schools/US/saint-cloud-state-university.toml)
+[School website](https://www.iona.edu/) · [Edit this school](../schools/US/iona-university.toml)
 
 | What | Kind | What you get | Who | How to get it | Checked |
 |---|---|---|---|---|---|
-| [Legal help](https://www.stcloudstate.edu/campuslife/student-services.aspx) | other | Basic legal advice or help.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Microsoft 365](https://www.iona.edu/offices/information-technology/it-resources/office-365) | software | Microsoft Office apps such as Word, Excel and PowerPoint.<br>*See the page for the exact rules.* | Students and staff. | See the link | 2026-12-30 🤖 |
+| [New York Times](https://www.iona.edu/libraries) | news | Digital access to the New York Times.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Bus, shuttle or transit rides](https://www.iona.edu/about-commuter-life) | transport | Rides on a campus shuttle or local public transport.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Counselling](https://www.iona.edu/offices/health-wellness-safety/counseling-center) | health | Talk with a counsellor through the school.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
 
 </details>
 
 <details>
-<summary><b>Saint Leo University</b> · 1 offer</summary>
+<summary><b>Iowa Lakes Community College</b> · 2 offers</summary>
 
-[School website](https://www.saintleo.edu/) · [Edit this school](../schools/US/saint-leo-university.toml)
+[School website](https://iowalakes.edu/) · [Edit this school](../schools/US/iowa-lakes-community-college.toml)
 
 | What | Kind | What you get | Who | How to get it | Checked |
 |---|---|---|---|---|---|
-| [Counselling](https://www.saintleo.edu/student-experience/support/counseling-services) | health | Talk with a counsellor through the school.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Tutoring](https://iowalakes.edu/student-services/advising-success-centers/tutoring-services/) | learning | Tutoring outside class to help with your courses.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Counselling](https://iowalakes.edu/student-services/educational-counselors/) | health | Talk with a counsellor through the school.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
 
 </details>
 
 <details>
-<summary><b>Saint Mary&#x27;s University of Minnesota</b> · 1 offer</summary>
+<summary><b>Iowa State University</b> · 7 offers</summary>
 
-[School website](https://www.smumn.edu/) · [Edit this school](../schools/US/saint-mary-s-university-of-minnesota.toml)
+[School website](https://www.iastate.edu) · [Edit this school](../schools/US/iowa-state-university.toml)
 
 | What | Kind | What you get | Who | How to get it | Checked |
 |---|---|---|---|---|---|
-| [Counselling](https://wellness.smumn.edu/counseling-services/) | health | Talk with a counsellor through the school.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Tutoring](https://asc.dso.iastate.edu/tutoring) | learning | Tutoring outside class to help with your courses.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Camera and equipment loans](https://www.lib.iastate.edu/visit-and-study/library-locations/parks-library) | hardware | Borrow equipment such as cameras, projectors or calculators.<br>*The page does not say in so many words that it is free; check the rules there.* | Students. | See the link | 2026-12-30 🤖 |
+| [Laptops for students](https://www.lib.iastate.edu/visit-and-study/library-locations/parks-library) | hardware | Laptops provided by the school.<br>*The page does not say in so many words that it is free; check the rules there.* | Students. | See the link | 2026-12-30 🤖 |
+| [CyRide bus access](https://www.registrar.iastate.edu/mandatory-fees) | transport | Unlimited travel on the Ames city bus system.<br>*Paid through a compulsory student fee; fully online students are not charged it.* | Students who are charged the activity and services fee. | Follow the steps on the university's page. | 2026-12-30 |
+| [Counselling](https://cyclonehealth.iastate.edu/counseling) | health | Talk with a counsellor through the school.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Food pantry](https://cyclonehealth.iastate.edu/basic-needs-support) | food | Groceries from the school's food pantry.<br>*The page does not say in so many words that it is free; check the rules there.* | Students. | See the link | 2026-12-30 🤖 |
+| [Student Legal Services](https://studentlegal.dso.iastate.edu/) | other | Confidential legal advice and support from a campus law office.<br>*Funded by Student Government; not available where there is a conflict of interest with the university.* | Iowa State University students. | Contact the Student Legal Services office through its website. | 2026-12-30 |
 
 </details>
 
 <details>
-<summary><b>Saint Paul College</b> · 2 offers</summary>
+<summary><b>Irvine Valley College</b> · 4 offers</summary>
 
-[School website](https://www.saintpaul.edu/) · [Edit this school](../schools/US/saint-paul-college.toml)
+[School website](https://www.ivc.edu/) · [Edit this school](../schools/US/irvine-valley-college.toml)
 
 | What | Kind | What you get | Who | How to get it | Checked |
 |---|---|---|---|---|---|
-| [Bus, shuttle or transit rides](https://www.saintpaul.edu/putting-student-basic-needs-at-the-forefront-a-top-priority-at-spc/) | transport | Rides on a campus shuttle or local public transport.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
-| [Counselling](https://www.saintpaul.edu/student-services/) | health | Talk with a counsellor through the school.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Microsoft 365](https://www.ivc.edu/tech/student/office-365) | software | Microsoft Office apps such as Word, Excel and PowerPoint.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Bus, shuttle or transit rides](https://www.ivc.edu/student-life/buspass/archive) | transport | Rides on a campus shuttle or local public transport.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Food pantry](https://www.ivc.edu/the-spot/pantry) | food | Groceries from the school's food pantry.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Career closet](https://www.ivc.edu/the-spot) | career | Professional clothes for interviews and career events.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
 
 </details>
 
 <details>
-<summary><b>Saint Xavier University</b> · 1 offer</summary>
+<summary><b>Itawamba Community College</b> · 1 offer</summary>
 
-[School website](https://www.sxu.edu/) · [Edit this school](../schools/US/saint-xavier-university.toml)
+[School website](https://www.iccms.edu/) · [Edit this school](../schools/US/itawamba-community-college.toml)
 
 | What | Kind | What you get | Who | How to get it | Checked |
 |---|---|---|---|---|---|
-| [Tutoring](https://www.sxu.edu/academics/clae/liberal-arts-and-humanities-division/math/tutoring.html) | learning | Tutoring outside class to help with your courses.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Microsoft 365](https://www.iccms.edu/Technology) | software | Microsoft Office apps such as Word, Excel and PowerPoint.<br>*See the page for the exact rules.* | Students and staff. | See the link | 2026-12-30 🤖 |
 
 </details>
 
 <details>
-<summary><b>Salish Kootenai College</b> · 1 offer</summary>
+<summary><b>Ithaca College</b> · 3 offers</summary>
 
-[School website](https://www.skc.edu/) · [Edit this school](../schools/US/salish-kootenai-college.toml)
+[School website](https://www.ithaca.edu/) · [Edit this school](../schools/US/ithaca-college.toml)
 
 | What | Kind | What you get | Who | How to get it | Checked |
 |---|---|---|---|---|---|
-| [Tutoring](https://www.skc.edu/tutoring/) | learning | Tutoring outside class to help with your courses.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Microsoft 365](https://www.ithaca.edu/information-technology-and-analytics) | software | Microsoft Office apps such as Word, Excel and PowerPoint.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Tutoring](https://www.ithaca.edu/academic-support-center) | learning | Tutoring outside class to help with your courses.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Counselling](https://www.ithaca.edu/hammond-health-center) | health | Talk with a counsellor through the school.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
 
 </details>
 
 <details>
-<summary><b>Salt Lake Community College</b> · 1 offer</summary>
+<summary><b>Ivy Tech Community College</b> · 3 offers</summary>
 
-[School website](https://www.slcc.edu/) · [Edit this school](../schools/US/salt-lake-community-college.toml)
+[School website](https://www.ivytech.edu/) · [Edit this school](../schools/US/ivy-tech-community-college.toml)
 
 | What | Kind | What you get | Who | How to get it | Checked |
 |---|---|---|---|---|---|
-| [Tutoring](https://www.slcc.edu/tutoring/index.aspx) | learning | Tutoring outside class to help with your courses.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Tutoring](https://www.ivytech.edu/student-services/support-services/tutoring/) | learning | Tutoring outside class to help with your courses.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Camera and equipment loans](https://www.ivytech.edu/student-services/advising/) | hardware | Borrow equipment such as cameras, projectors or calculators.<br>*The page does not say in so many words that it is free; check the rules there.* | Students. | See the link | 2026-12-30 🤖 |
+| [Counselling](https://www.ivytech.edu/locations/muncie/local-student-resources/counseling-services/) | health | Talk with a counsellor through the school.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
 
 </details>
 
 <details>
-<summary><b>Sampson Community College</b> · 1 offer</summary>
+<summary><b>J Sargeant Reynolds Community College</b> · 4 offers</summary>
 
-[School website](https://sampsoncc.edu/) · [Edit this school](../schools/US/sampson-community-college.toml)
+[School website](https://www.reynolds.edu/) · [Edit this school](../schools/US/j-sargeant-reynolds-community-college.toml)
 
 | What | Kind | What you get | Who | How to get it | Checked |
 |---|---|---|---|---|---|
-| [Food pantry](https://sampsoncc.edu/students/student-resources/food-pantry/) | food | Groceries from the school's food pantry.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Microsoft 365](https://www.reynolds.edu/register_for_classes/technology_support/default.html) | software | Microsoft Office apps such as Word, Excel and PowerPoint.<br>*The page does not say in so many words that it is free; check the rules there.* | Students and staff. | See the link | 2026-12-30 🤖 |
+| [Tutoring](https://www.reynolds.edu/student_services/tutoring-and-library-central/index.html) | learning | Tutoring outside class to help with your courses.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [New York Times](https://libguides.reynolds.edu/nyt) | news | Digital access to the New York Times.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Laptops for students](https://library.reynolds.edu/laptop) | hardware | Laptops provided by the school.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
 
 </details>
 
 <details>
-<summary><b>San Diego City College</b> · 2 offers</summary>
+<summary><b>Jackson College</b> · 1 offer</summary>
 
-[School website](https://www.sdcity.edu/) · [Edit this school](../schools/US/san-diego-city-college.toml)
+[School website](https://www.jccmi.edu/) · [Edit this school](../schools/US/jackson-college.toml)
 
 | What | Kind | What you get | Who | How to get it | Checked |
 |---|---|---|---|---|---|
-| [Tutoring](https://www.sdcity.edu/students/services/tlc/index.aspx) | learning | Tutoring outside class to help with your courses.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
-| [New York Times](https://library.sdcity.edu/nytimes) | news | Digital access to the New York Times.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Tutoring](https://www.jccmi.edu/current-students/) | learning | Tutoring outside class to help with your courses.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
 
 </details>
 
 <details>
-<summary><b>San Diego Mesa College</b> · 1 offer</summary>
+<summary><b>Jackson State Community College</b> · 2 offers</summary>
 
-[School website](https://www.sdmesa.edu/) · [Edit this school](../schools/US/san-diego-mesa-college.toml)
+[School website](https://jscc.edu/) · [Edit this school](../schools/US/jackson-state-community-college.toml)
 
 | What | Kind | What you get | Who | How to get it | Checked |
 |---|---|---|---|---|---|
-| [Tutoring](http://www.sdmesa.edu/student-support/tutoring/index.shtml) | learning | Tutoring outside class to help with your courses.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Campus gym](https://jscc.edu/studentlife/) | health | Use of the campus fitness or recreation center.<br>*See the page for the exact rules.* | Students and staff. | See the link | 2026-12-30 🤖 |
+| [Counselling](https://jscc.edu/campus-life-services/counseling/) | health | Talk with a counsellor through the school.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
 
 </details>
 
 <details>
-<summary><b>San Diego Miramar College</b> · 1 offer</summary>
+<summary><b>Jackson State University</b> · 5 offers</summary>
 
-[School website](https://sdmiramar.edu/) · [Edit this school](../schools/US/san-diego-miramar-college.toml)
+[School website](https://www.jsums.edu) · [Edit this school](../schools/US/jackson-state-university.toml)
 
 | What | Kind | What you get | Who | How to get it | Checked |
 |---|---|---|---|---|---|
-| [Tutoring](https://sdmiramar.edu/services/asc) | learning | Tutoring outside class to help with your courses.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Adobe Express](https://www.jsums.edu/informationtechnology/dit-software/) | software | Adobe's online tool for quick designs and video.<br>*The page does not say in so many words that it is free; check the rules there.* | Students and staff. | See the link | 2026-12-30 🤖 |
+| [Grammarly](https://www.jsums.edu/informationtechnology/dit-software/) | software | Paid version of the writing assistant.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Microsoft 365](https://www.jsums.edu/informationtechnology/microsoft-office-365/) | software | Microsoft Office apps such as Word, Excel and PowerPoint.<br>*See the page for the exact rules.* | Students and staff. | See the link | 2026-12-30 🤖 |
+| [UNITE Clinic online therapy](https://www.jsums.edu/latashanormancenter/ummc-telehealth/) | health | Video counselling and medication management from the University of Mississippi Medical Center.<br>*Weekdays 8 am to 7 pm, by private video chat.* | Full-time JSU students aged 18 or older | Use the booking link on the counselling center's UMMC Telehealth page. | 2026-12-30 |
+| [Tiger Food Pantry](https://www.jsums.edu/housing/tiger-pantry/) | food | Request a food package online and collect it when it is ready.<br>*One request every seven business days; collect within three calendar days.* | JSU students | Submit the online request form, Monday to Friday. | 2026-12-30 |
 
 </details>
 
 <details>
-<summary><b>San Diego State University</b> · 1 offer</summary>
+<summary><b>Jacksonville College-Main Campus</b> · 1 offer</summary>
 
-[School website](https://www.sdsu.edu) · [Edit this school](../schools/US/san-diego-state-university.toml)
+[School website](https://www.jacksonvillecollege.edu/) · [Edit this school](../schools/US/jacksonville-college-main-campus.toml)
 
 | What | Kind | What you get | Who | How to get it | Checked |
 |---|---|---|---|---|---|
-| [ChatGPT Edu](https://it.sdsu.edu/services/ai/chatgpt-edu) | ai | University workspace version of ChatGPT, paid for by the California State University system.<br>*Any personal Plus or Pro plan on the same account is deactivated when you join the campus workspace.* | Current students, faculty and staff who qualify. | Sign in to ChatGPT with your SDSUid. | 2026-12-30 |
+| [Counselling](https://www.jacksonvillecollege.edu/academic-advising-professional-counseling-services/) | health | Talk with a counsellor through the school.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
 
 </details>
 
 <details>
-<summary><b>San Jose City College</b> · 1 offer</summary>
+<summary><b>Jacksonville State University</b> · 3 offers</summary>
 
-[School website](https://www.sjcc.edu/) · [Edit this school](../schools/US/san-jose-city-college.toml)
+[School website](https://www.jsu.edu/) · [Edit this school](../schools/US/jacksonville-state-university.toml)
 
 | What | Kind | What you get | Who | How to get it | Checked |
 |---|---|---|---|---|---|
-| [Tutoring](https://www.sjcc.edu/on-campus-resources/lrc/tutoring.aspx) | learning | Tutoring outside class to help with your courses.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Tutoring](https://www.jsu.edu/studentsuccess/academic-support/tutoring.html) | learning | Tutoring outside class to help with your courses.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Laptops for students](https://www.jsu.edu/set/equipment-requests.html) | hardware | Laptops provided by the school.<br>*The page does not say in so many words that it is free; check the rules there.* | Students. | See the link | 2026-12-30 🤖 |
+| [Counselling](https://www.jsu.edu/counseling/faq.html) | health | Talk with a counsellor through the school.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
 
 </details>
 
 <details>
-<summary><b>San José State University</b> · 4 offers</summary>
+<summary><b>James A Rhodes State College</b> · 5 offers</summary>
 
-[School website](https://www.sjsu.edu) · [Edit this school](../schools/US/san-jose-state-university.toml)
+[School website](https://www.rhodesstate.edu/) · [Edit this school](../schools/US/james-a-rhodes-state-college.toml)
 
 | What | Kind | What you get | Who | How to get it | Checked |
 |---|---|---|---|---|---|
-| [ChatGPT](https://www.sjsu.edu/it/services/applications/chatgpt/index.php) | ai | Campus-provided ChatGPT access through a university account.<br>*Only works while using a university-connected SJSU account. Daily caps, e.g. 3 image generations and 5 Deep Research queries per 24 hours.* | Students, faculty and staff. | Open one.sjsu.edu and choose the ChatGPT tile. | 2026-12-30 |
-| [Tutoring](https://www.sjsu.edu/peerconnections/programs/tutoring.php) | learning | Tutoring outside class to help with your courses.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
-| [Laptop, iPad and hotspot loans](https://library.sjsu.edu/student-computing-services) | hardware | The King Library lends laptops, tablets, Wi-Fi hotspots, audio gear and projectors.<br>*Seven-day loans, first come, first served, no reservations, and late fines apply. Daily laptops from the 4th-floor lockers are an exception to the 7-day loan period.* | SJSU students with a current Tower ID card. | Ask in person at the 1st floor Circulation Desk of the King Library. | 2026-12-30 |
-| [Spartan Career Closet](https://careercenter.sjsu.edu/resources/career-closet/) | career | Professional clothes for interviews, career fairs and work that you keep for good.<br>*One professional outfit per semester. Also only while supplies last.* | Current SJSU students. | Walk in to Clark Hall, Suite 140 during opening hours. | 2026-12-30 |
+| [Tutoring](https://www.rhodesstate.edu/tutoring-center/) | learning | Tutoring outside class to help with your courses.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Laptops for students](https://www.rhodesstate.edu/information-technology/) | hardware | Laptops provided by the school.<br>*The page does not say in so many words that it is free; check the rules there.* | Students. | See the link | 2026-12-30 🤖 |
+| [Counselling](https://www.rhodesstate.edu/student-affairs/mental-health-and-wellness-services/) | health | Talk with a counsellor through the school.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Career closet](https://www.rhodesstate.edu/student-engagement-and-first-year-programs/the-shop/) | career | Professional clothes for interviews and career events.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Legal help](https://www.rhodesstate.edu/student-affairs/mental-health-and-wellness-services/) | other | Basic legal advice or help.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
 
 </details>
 
 <details>
-<summary><b>Santa Monica College</b> · 2 offers</summary>
+<summary><b>James Madison University</b> · 4 offers</summary>
 
-[School website](https://www.smc.edu) · [Edit this school](../schools/US/santa-monica-college.toml)
+[School website](https://www.jmu.edu/index.shtml) · [Edit this school](../schools/US/james-madison-university.toml)
 
 | What | Kind | What you get | Who | How to get it | Checked |
 |---|---|---|---|---|---|
-| [Chromebook loans](https://www.smc.edu/admission-aid/enrollment/back-to-school.php) | hardware | Borrow a Chromebook from the college library for your coursework.<br>*It is a loan and must be returned to the library.* | SMC students. | Check one out at the SMC Library in the first week of the semester. | 2026-12-30 |
-| [Bodega food pantry](https://www.smc.edu/student-support/food-services/) | food | Free shelf-stable food, fresh produce and toiletries on campus.<br>*Opening days vary by term and it closes on campus holidays.* | Any currently enrolled SMC student. | Visit Bodega by the east side of the Cafeteria during its opening hours. | 2026-12-30 |
+| [Tutoring](https://www.jmu.edu/cise/cs/tutoring.shtml) | learning | Tutoring outside class to help with your courses.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Camera and equipment loans](https://www.lib.jmu.edu/) | hardware | Borrow equipment such as cameras, projectors or calculators.<br>*The page does not say in so many words that it is free; check the rules there.* | Students. | See the link | 2026-12-30 🤖 |
+| [Laptops for students](https://www.lib.jmu.edu/) | hardware | Laptops provided by the school.<br>*The page does not say in so many words that it is free; check the rules there.* | Students. | See the link | 2026-12-30 🤖 |
+| [Food pantry](https://www.jmu.edu/ssh/food/index.shtml#pantry) | food | Groceries from the school's food pantry.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
 
 </details>
 
 <details>
-<summary><b>Santa Rosa Junior College</b> · 1 offer</summary>
+<summary><b>James Sprunt Community College</b> · 1 offer</summary>
 
-[School website](https://www.santarosa.edu/) · [Edit this school](../schools/US/santa-rosa-junior-college.toml)
+[School website](https://jamessprunt.edu/) · [Edit this school](../schools/US/james-sprunt-community-college.toml)
 
 | What | Kind | What you get | Who | How to get it | Checked |
 |---|---|---|---|---|---|
-| [Bus, shuttle or transit rides](https://maps.santarosa.edu/getting-to-campus) | transport | Rides on a campus shuttle or local public transport.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Tutoring](https://jamessprunt.edu/student-services/nettutor/) | learning | Tutoring outside class to help with your courses.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
 
 </details>
 
 <details>
-<summary><b>Savannah State University</b> · 1 offer</summary>
+<summary><b>Jamestown Community College</b> · 2 offers</summary>
 
-[School website](https://savannahstate.edu/) · [Edit this school](../schools/US/savannah-state-university.toml)
+[School website](https://www.sunyjcc.edu) · [Edit this school](../schools/US/jamestown-community-college.toml)
 
 | What | Kind | What you get | Who | How to get it | Checked |
 |---|---|---|---|---|---|
-| [Bus, shuttle or transit rides](https://savannahstate.edu/student-services/shuttle/) | transport | Rides on a campus shuttle or local public transport.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Student Food Pantry](https://www.sunyjcc.edu/support/get-help/food-pantry) | food | Donated food and hygiene products, handed out privately on two campuses.<br>*Stock depends on donations.* | Any student in need on the Jamestown or Cattaraugus County campuses. | Visit the pantry on your campus. | 2026-12-30 |
+| [J. Hawk Career Closet](https://www.sunyjcc.edu/support/career-services/closet) | career | Six pieces of professional clothing every semester to keep, with styling help from peer assistants.<br>*Six items per semester; stock depends on donations.* | All currently enrolled students, including online students. | Walk in, or email Career Services for an in-person or virtual appointment; items can be shipped after a virtual one. | 2026-12-30 |
 
 </details>
 
 <details>
-<summary><b>School of the Art Institute of Chicago</b> · 1 offer</summary>
+<summary><b>Jefferson College</b> · 4 offers</summary>
 
-[School website](https://www.saic.edu/) · [Edit this school](../schools/US/school-of-the-art-institute-of-chicago.toml)
+[School website](https://www.jeffco.edu/) · [Edit this school](../schools/US/jefferson-college.toml)
 
 | What | Kind | What you get | Who | How to get it | Checked |
 |---|---|---|---|---|---|
-| [Counselling](https://www.saic.edu/wellness/counseling-services) | health | Talk with a counsellor through the school.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Microsoft 365](https://www.jeffco.edu/online-learning/help-desk/) | software | Microsoft Office apps such as Word, Excel and PowerPoint.<br>*See the page for the exact rules.* | Students and staff. | See the link | 2026-12-30 🤖 |
+| [Tutoring](https://www.jeffco.edu/asc/peer-tutoring/) | learning | Tutoring outside class to help with your courses.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Campus gym](https://www.jeffco.edu/fitnesscenter/) | health | Use of the campus fitness or recreation center.<br>*See the page for the exact rules.* | Students and staff. | See the link | 2026-12-30 🤖 |
+| [Counselling](https://www.jeffco.edu/campus-life/) | health | Talk with a counsellor through the school.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
 
 </details>
 
 <details>
-<summary><b>Seattle Central College</b> · 1 offer</summary>
+<summary><b>Jefferson Community and Technical College</b> · 2 offers</summary>
 
-[School website](https://seattlecentral.edu/) · [Edit this school](../schools/US/seattle-central-college.toml)
+[School website](https://jefferson.kctcs.edu/) · [Edit this school](../schools/US/jefferson-community-and-technical-college.toml)
 
 | What | Kind | What you get | Who | How to get it | Checked |
 |---|---|---|---|---|---|
-| [Tutoring](https://seattlecentral.edu/programs/basic-and-transitional-studies/tutoring/faqs) | learning | Tutoring outside class to help with your courses.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Tutoring](https://jefferson.kctcs.edu/current-students/student-resources/libraries/) | learning | Tutoring outside class to help with your courses.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Counselling](https://jefferson.kctcs.edu/current-students/counseling/index.aspx) | health | Talk with a counsellor through the school.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
 
 </details>
 
 <details>
-<summary><b>Shawnee Community College</b> · 1 offer</summary>
+<summary><b>Jefferson Community College</b> · 2 offers</summary>
 
-[School website](https://www.shawneecc.edu/) · [Edit this school](../schools/US/shawnee-community-college.toml)
+[School website](https://sunyjefferson.edu/) · [Edit this school](../schools/US/jefferson-community-college.toml)
 
 | What | Kind | What you get | Who | How to get it | Checked |
 |---|---|---|---|---|---|
-| [Counselling](https://shawneecc.edu/counseling/) | health | Talk with a counsellor through the school.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Campus gym](https://sunyjefferson.edu/student-life/health-wellness/fitness-center.php) | health | Use of the campus fitness or recreation center.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Counselling](https://sunyjefferson.edu/student-life/health-wellness/) | health | Talk with a counsellor through the school.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
 
 </details>
 
 <details>
-<summary><b>Shawnee State University</b> · 1 offer</summary>
+<summary><b>Jefferson State Community College</b> · 1 offer</summary>
 
-[School website](https://www.shawnee.edu/) · [Edit this school](../schools/US/shawnee-state-university.toml)
+[School website](https://www.jeffersonstate.edu/) · [Edit this school](../schools/US/jefferson-state-community-college.toml)
 
 | What | Kind | What you get | Who | How to get it | Checked |
 |---|---|---|---|---|---|
-| [Tutoring](https://www.shawnee.edu/academics/tutoring/index.html) | learning | Tutoring outside class to help with your courses.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Counselling](https://www.jeffersonstate.edu/student-hub/student-services/counseling-services-for-students/) | health | Talk with a counsellor through the school.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
 
 </details>
 
 <details>
-<summary><b>Shelton State Community College</b> · 1 offer</summary>
+<summary><b>Jewish Theological Seminary</b> · 1 offer</summary>
 
-[School website](https://www.sheltonstate.edu/) · [Edit this school](../schools/US/shelton-state-community-college.toml)
+[School website](https://www.jtsa.edu/) · [Edit this school](../schools/US/jewish-theological-seminary.toml)
 
 | What | Kind | What you get | Who | How to get it | Checked |
 |---|---|---|---|---|---|
-| [Tutoring](https://www.sheltonstate.edu/instruction-workforce-development/instruction-services-resources/tutoring/) | learning | Tutoring outside class to help with your courses.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Counselling](https://www.jtsa.edu/student-services/) | health | Talk with a counsellor through the school.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
 
 </details>
 
 <details>
-<summary><b>Shoreline Community College</b> · 1 offer</summary>
+<summary><b>John A. Logan College</b> · 3 offers</summary>
 
-[School website](https://www.shoreline.edu/) · [Edit this school](../schools/US/shoreline-community-college.toml)
+[School website](https://www.jalc.edu/) · [Edit this school](../schools/US/john-a-logan-college.toml)
 
 | What | Kind | What you get | Who | How to get it | Checked |
 |---|---|---|---|---|---|
-| [Tutoring](https://www.shoreline.edu/student-learning-center/default.aspx) | learning | Tutoring outside class to help with your courses.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Microsoft 365](https://www.jalc.edu/it/onedrive-office-365/) | software | Microsoft Office apps such as Word, Excel and PowerPoint.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Tutoring](https://www.jalc.edu/student-success-center/nettutor/) | learning | Tutoring outside class to help with your courses.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Counselling](https://www.jalc.edu/student-success-center/free-virtual-counseling/) | health | Talk with a counsellor through the school.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
 
 </details>
 
 <details>
-<summary><b>Shorter College</b> · 1 offer</summary>
+<summary><b>John Brown University</b> · 1 offer</summary>
 
-[School website](https://www.shorter.edu/) · [Edit this school](../schools/US/shorter-college.toml)
+[School website](https://www.jbu.edu/) · [Edit this school](../schools/US/john-brown-university.toml)
 
 | What | Kind | What you get | Who | How to get it | Checked |
 |---|---|---|---|---|---|
-| [Tutoring](https://www.shorter.edu/ses/tutoring-center.php) | learning | Tutoring outside class to help with your courses.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Counselling](https://www.jbu.edu/graduate/degree-programs/ms-counseling/) | health | Talk with a counsellor through the school.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
 
 </details>
 
 <details>
-<summary><b>Siena University</b> · 1 offer</summary>
+<summary><b>John Wood Community College</b> · 3 offers</summary>
 
-[School website](https://www.siena.edu/) · [Edit this school](../schools/US/siena-university.toml)
+[School website](https://www.jwcc.edu/) · [Edit this school](../schools/US/john-wood-community-college.toml)
 
 | What | Kind | What you get | Who | How to get it | Checked |
 |---|---|---|---|---|---|
-| [Bus, shuttle or transit rides](https://www.siena.edu/offices/student-life/transportation/) | transport | Rides on a campus shuttle or local public transport.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Microsoft 365](https://www.jwcc.edu/information-technology/office-365/) | software | Microsoft Office apps such as Word, Excel and PowerPoint.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Tutoring](https://www.jwcc.edu/tutoring/) | learning | Tutoring outside class to help with your courses.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Counselling](https://www.jwcc.edu/support-services/counseling/) | health | Talk with a counsellor through the school.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
 
 </details>
 
 <details>
-<summary><b>Sierra College</b> · 2 offers</summary>
+<summary><b>Johnson C. Smith University</b> · 3 offers</summary>
 
-[School website](https://www.sierracollege.edu/) · [Edit this school](../schools/US/sierra-college.toml)
+[School website](https://www.jcsu.edu/) · [Edit this school](../schools/US/johnson-c-smith-university.toml)
 
 | What | Kind | What you get | Who | How to get it | Checked |
 |---|---|---|---|---|---|
-| [Tutoring](https://www.sierracollege.edu/academics/academic-support/tutoring/) | learning | Tutoring outside class to help with your courses.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
-| [Bus, shuttle or transit rides](https://www.sierracollege.edu/library/borrow-materials/) | transport | Rides on a campus shuttle or local public transport.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Tutoring](https://www.library.jcsu.edu/online-tutoring/) | learning | Tutoring outside class to help with your courses.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Laptops for students](https://www.library.jcsu.edu/https-www-dropbox-com-scl-fi-zzw0srzjgklv3z6xdloi4-librarywalkthroughvideo-mp4rlkeyo3taphito70ccj6x54b3qxx2re2dl0/) | hardware | Laptops provided by the school.<br>*The page does not say in so many words that it is free; check the rules there.* | Students. | See the link | 2026-12-30 🤖 |
+| [Counselling](https://www.jcsu.edu/life-jcsu/health-and-wellness/office-counseling-services) | health | Talk with a counsellor through the school.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
 
 </details>
 
 <details>
-<summary><b>Simon&#x27;s Rock College</b> · 2 offers</summary>
+<summary><b>Johnston Community College</b> · 1 offer</summary>
 
-[School website](https://www.simons-rock.edu/) · [Edit this school](../schools/US/simon-s-rock-college.toml)
+[School website](https://www.johnstoncc.edu/index.php) · [Edit this school](../schools/US/johnston-community-college.toml)
 
 | What | Kind | What you get | Who | How to get it | Checked |
 |---|---|---|---|---|---|
-| [Counselling](https://simons-rock.edu/campus-life/) | health | Talk with a counsellor through the school.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
-| [Legal help](https://simons-rock.edu/campus-life/) | other | Basic legal advice or help.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Tutoring](https://www.johnstoncc.edu/student-support/academic-support/library-and-tutoring-services.html) | learning | Tutoring outside class to help with your courses.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
 
 </details>
 
 <details>
-<summary><b>Somerset Community College</b> · 1 offer</summary>
+<summary><b>Joliet Junior College</b> · 2 offers</summary>
 
-[School website](https://somerset.kctcs.edu/) · [Edit this school](../schools/US/somerset-community-college.toml)
+[School website](https://jjc.edu/) · [Edit this school](../schools/US/joliet-junior-college.toml)
 
 | What | Kind | What you get | Who | How to get it | Checked |
 |---|---|---|---|---|---|
-| [Food pantry](https://somerset.kctcs.edu/current-students/student-resources/share-and-care-center.aspx) | food | Groceries from the school's food pantry.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Tutoring](https://jjc.edu/student-resources/tutoring-learning-center) | learning | Tutoring outside class to help with your courses.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Campus gym](https://jjc.edu/about-jjc/places-interest/fitness-center) | health | Use of the campus fitness or recreation center.<br>*See the page for the exact rules.* | Students and staff. | See the link | 2026-12-30 🤖 |
 
 </details>
 
 <details>
-<summary><b>South Central College</b> · 1 offer</summary>
+<summary><b>Jones County Junior College</b> · 2 offers</summary>
 
-[School website](https://www.southcentral.edu/) · [Edit this school](../schools/US/south-central-college.toml)
+[School website](https://www.jcjc.edu/) · [Edit this school](../schools/US/jones-county-junior-college.toml)
 
 | What | Kind | What you get | Who | How to get it | Checked |
 |---|---|---|---|---|---|
-| [Tutoring](https://www.southcentral.edu/my-scc/current-students.html) | learning | Tutoring outside class to help with your courses.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Tutoring](https://www.jcjc.edu/library/) | learning | Tutoring outside class to help with your courses.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Counselling](https://www.jcjc.edu/counseling/) | health | Talk with a counsellor through the school.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
 
 </details>
 
 <details>
-<summary><b>South Dakota State University</b> · 3 offers</summary>
+<summary><b>Kalamazoo College</b> · 1 offer</summary>
 
-[School website](https://www.sdstate.edu) · [Edit this school](../schools/US/south-dakota-state-university.toml)
+[School website](https://www.kzoo.edu/) · [Edit this school](../schools/US/kalamazoo-college.toml)
 
 | What | Kind | What you get | Who | How to get it | Checked |
 |---|---|---|---|---|---|
-| [Microsoft 365](https://www.sdstate.edu/information-technology/technology-support-desk/student-software) | software | Microsoft Office apps such as Word, Excel and PowerPoint.<br>*See the page for the exact rules.* | Students and staff. | See the link | 2026-12-30 🤖 |
-| [Jack's Cupboard](https://www.sdstate.edu/student-life/division-student-affairs-enrollment-management/jacks-cupboard) | food | Free food and personal care items from the campus pantry.<br>*One visit a week.* | Currently enrolled students. | Bring your student ID and a reusable bag to Ben Reifel Hall. | 2026-12-30 |
-| [Professional Career Closet](https://careers.sdstate.edu/resources/professional-career-closet/) | career | Professional clothes to keep for interviews and career fairs.<br>*Open only when career office staff are in.* | All current South Dakota State students. | Stop by Suite 136 in the University Student Union. | 2026-12-30 |
+| [Counselling](https://www.kzoo.edu/student-life/being-well-at-k/student-counseling-services/) | health | Talk with a counsellor through the school.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
 
 </details>
 
 <details>
-<summary><b>South Suburban College</b> · 1 offer</summary>
+<summary><b>Kalamazoo Valley Community College</b> · 2 offers</summary>
 
-[School website](https://www.ssc.edu/) · [Edit this school](../schools/US/south-suburban-college.toml)
+[School website](https://www.kvcc.edu/) · [Edit this school](../schools/US/kalamazoo-valley-community-college.toml)
 
 | What | Kind | What you get | Who | How to get it | Checked |
 |---|---|---|---|---|---|
-| [Laptops for students](https://www.ssc.edu/students-who-register-for-12-week-virtual-classes-at-ssc-may-benefit-from-free-class-waiver-free-laptops/) | hardware | Laptops provided by the school.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Camera and equipment loans](https://libguides.kvcc.edu/borrowing) | hardware | Borrow equipment such as cameras, projectors or calculators.<br>*The page does not say in so many words that it is free; check the rules there.* | Students. | See the link | 2026-12-30 🤖 |
+| [Laptops for students](https://libguides.kvcc.edu/borrowing) | hardware | Laptops provided by the school.<br>*The page does not say in so many words that it is free; check the rules there.* | Students. | See the link | 2026-12-30 🤖 |
 
 </details>
 
 <details>
-<summary><b>Southeast Community College Area</b> · 1 offer</summary>
+<summary><b>Kankakee Community College</b> · 1 offer</summary>
 
-[School website](https://www.southeast.edu/) · [Edit this school](../schools/US/southeast-community-college-area.toml)
+[School website](https://www.kcc.edu/) · [Edit this school](../schools/US/kankakee-community-college.toml)
 
 | What | Kind | What you get | Who | How to get it | Checked |
 |---|---|---|---|---|---|
-| [Microsoft 365](https://www.southeast.edu/helpdesk/index.php) | software | Microsoft Office apps such as Word, Excel and PowerPoint.<br>*See the page for the exact rules.* | Students and staff. | See the link | 2026-12-30 🤖 |
+| [Tutoring](https://www.kcc.edu/library/tutoring/) | learning | Tutoring outside class to help with your courses.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
 
 </details>

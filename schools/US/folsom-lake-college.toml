@@ -21,3 +21,13 @@ limits = "See the page for the exact rules."
 source = "https://flc.losrios.edu/student-resources/technology-resources/apps-and-software-for-students/sacramento-regional-transit-transit-connect-and-universal-transit-pass"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Legal help"
+category = "other"
+summary = "Basic legal advice or help."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://flc.losrios.edu/student-resources/support-services/undocu-falcons-center/legal-services-for-undocumented-students"
+checked = 2026-12-30
+found_by = "script"

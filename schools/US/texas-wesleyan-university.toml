@@ -11,3 +11,23 @@ limits = "See the page for the exact rules."
 source = "https://www.txwes.edu/academics/academic-advising-and-student-success/lyons-success-center/tutoring"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Grammarly"
+category = "software"
+summary = "Paid version of the writing assistant."
+who = "Students and staff."
+limits = "See the page for the exact rules."
+source = "https://westlibrary.txwes.edu/research/tools/grammarly"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Free printing"
+category = "printing"
+summary = "A number of free printed pages or free printing on campus."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://westlibrary.txwes.edu/tech/printing"
+checked = 2026-12-30
+found_by = "script"

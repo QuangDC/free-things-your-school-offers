@@ -41,3 +41,13 @@ how = "Follow the LinkedIn Learning link on the student government benefits page
 limits = "Needs a Colorado State login."
 source = "https://ascsu.colostate.edu/on-campus-benefits/"
 checked = 2026-12-30
+
+[[offers]]
+name = "Laptops for students"
+category = "hardware"
+summary = "Laptops provided by the school."
+who = "Students and staff."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://lib.colostate.edu/about/about-the-libraries/"
+checked = 2026-12-30
+found_by = "script"

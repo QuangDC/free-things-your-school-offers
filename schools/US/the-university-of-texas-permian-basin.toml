@@ -1,0 +1,23 @@
+name = "The University of Texas Permian Basin"
+country = "US"
+website = "https://www.utpb.edu/"
+
+[[offers]]
+name = "Laptops for students"
+category = "hardware"
+summary = "Laptops provided by the school."
+who = "Students."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://www.utpb.edu/library/study-space-technology/borrow-laptop"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Camera and equipment loans"
+category = "hardware"
+summary = "Borrow equipment such as cameras, projectors or calculators."
+who = "Students."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://www.utpb.edu/library/services/"
+checked = 2026-12-30
+found_by = "script"

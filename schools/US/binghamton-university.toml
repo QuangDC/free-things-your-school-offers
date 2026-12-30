@@ -21,3 +21,23 @@ how = "Reserve a bike through the bikeshare website."
 limits = "Free for two hours a day; after that it costs $5 an hour."
 source = "https://www.binghamton.edu/student-handbook/getting-around.html"
 checked = 2026-12-30
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.binghamton.edu/student-life/"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Laptops for students"
+category = "hardware"
+summary = "Laptops provided by the school."
+who = "Students."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://www.binghamton.edu/libraries/services/"
+checked = 2026-12-30
+found_by = "script"

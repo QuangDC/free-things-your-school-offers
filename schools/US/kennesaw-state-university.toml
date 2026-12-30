@@ -11,3 +11,33 @@ how = "Bring your KSU ID and sign the participant agreement each year."
 limits = "One visit every 14 days; stock depends on donations."
 source = "https://campus.kennesaw.edu/current-students/student-affairs/wellbeing/care-services/community-resources/campus-pantry.php"
 checked = 2026-12-30
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://campus.kennesaw.edu/current-students/student-affairs/wellbeing/"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Tax return help"
+category = "other"
+summary = "Help with preparing a tax return."
+who = "Students and staff."
+limits = "See the page for the exact rules."
+source = "https://campus.kennesaw.edu/current-students/student-affairs/wellbeing/"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Laptops for students"
+category = "hardware"
+summary = "Laptops provided by the school."
+who = "Students."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://campus.kennesaw.edu/colleges-departments/ccse/labs/tutoring-lab.php"
+checked = 2026-12-30
+found_by = "script"

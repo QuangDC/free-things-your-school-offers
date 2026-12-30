@@ -1,0 +1,23 @@
+name = "Christopher Newport University"
+country = "US"
+website = "https://cnu.edu/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office apps such as Word, Excel and PowerPoint."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://cnu.edu/its/laptop.html"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://cnu.edu/life/health/"
+checked = 2026-12-30
+found_by = "script"

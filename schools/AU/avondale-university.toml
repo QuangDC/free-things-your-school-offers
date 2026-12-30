@@ -1,0 +1,13 @@
+name = "Avondale University"
+country = "AU"
+website = "https://www.avondale.edu.au/"
+
+[[offers]]
+name = "Grammarly"
+category = "software"
+summary = "Paid version of the writing assistant."
+who = "Students and staff."
+limits = "See the page for the exact rules."
+source = "https://www.avondale.edu.au/library/resources/"
+checked = 2026-12-30
+found_by = "script"

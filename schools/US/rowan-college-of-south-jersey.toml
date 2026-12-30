@@ -1,0 +1,23 @@
+name = "Rowan College of South Jersey"
+country = "US"
+website = "https://www.rcsj.edu/"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Tutoring outside class to help with your courses."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.rcsj.edu/student-services/academic-support/tutoring-services/"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Laptops for students"
+category = "hardware"
+summary = "Laptops provided by the school."
+who = "Students."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://www.rcsj.edu/student-services/campus-services/technical-support/"
+checked = 2026-12-30
+found_by = "script"

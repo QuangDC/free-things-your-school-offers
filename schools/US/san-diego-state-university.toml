@@ -11,3 +11,13 @@ how = "Sign in to ChatGPT with your SDSUid."
 limits = "Any personal Plus or Pro plan on the same account is deactivated when you join the campus workspace."
 source = "https://it.sdsu.edu/services/ai/chatgpt-edu"
 checked = 2026-12-30
+
+[[offers]]
+name = "Tax return help"
+category = "other"
+summary = "Help with preparing a tax return."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://business.sdsu.edu/engage/vita"
+checked = 2026-12-30
+found_by = "script"

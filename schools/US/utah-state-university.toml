@@ -21,3 +21,13 @@ how = "Request Adobe at adobecc.usu.edu and get MATLAB at matlab.usu.edu."
 limits = "SolidWorks is only for Mechanical and Aerospace Engineering students; Adobe activation takes 1-2 business days."
 source = "https://engineering.usu.edu/students/engineering-computer-lab/index"
 checked = 2026-12-30
+
+[[offers]]
+name = "Camera and equipment loans"
+category = "hardware"
+summary = "Borrow equipment such as cameras, projectors or calculators."
+who = "Students."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://library.usu.edu/spaces/"
+checked = 2026-12-30
+found_by = "script"

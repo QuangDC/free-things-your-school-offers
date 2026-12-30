@@ -1,0 +1,13 @@
+name = "George Fox University"
+country = "US"
+website = "https://www.georgefox.edu/"
+
+[[offers]]
+name = "Food pantry"
+category = "food"
+summary = "Groceries from the school's food pantry."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.georgefox.edu/journalonline/summer21/feature/bruin-community-pantry.html"
+checked = 2026-12-30
+found_by = "script"

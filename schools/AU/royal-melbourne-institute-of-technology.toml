@@ -21,3 +21,23 @@ limits = "See the page for the exact rules."
 source = "https://www.rmit.edu.au/library/teach"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Free printing"
+category = "printing"
+summary = "A number of free printed pages or free printing on campus."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.rmit.edu.au/students/support-services/it-support-systems/printing"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.rmit.edu.au/students/support-services/international-students"
+checked = 2026-12-30
+found_by = "script"

@@ -1,0 +1,13 @@
+name = "Griffith College"
+country = "IE"
+website = "https://www.griffith.ie/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.griffith.ie/locations/cork/student-support"
+checked = 2026-12-30
+found_by = "script"

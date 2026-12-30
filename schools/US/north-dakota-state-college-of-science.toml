@@ -1,0 +1,23 @@
+name = "North Dakota State College of Science"
+country = "US"
+website = "https://ndscs.edu/"
+
+[[offers]]
+name = "Food pantry"
+category = "food"
+summary = "Groceries from the school's food pantry."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://ndscs.edu/student-support/wellness-belonging/"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://ndscs.edu/student-support/student-concerns-comments/"
+checked = 2026-12-30
+found_by = "script"

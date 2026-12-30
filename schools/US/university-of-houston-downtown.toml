@@ -1,0 +1,23 @@
+name = "University of Houston-Downtown"
+country = "US"
+website = "https://www.uhd.edu/"
+
+[[offers]]
+name = "Laptops for students"
+category = "hardware"
+summary = "Laptops provided by the school."
+who = "Students."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://www.uhd.edu/computing/uss/laptop-checkout.html"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office apps such as Word, Excel and PowerPoint."
+who = "Students and staff."
+limits = "See the page for the exact rules."
+source = "https://www.uhd.edu/computing/uss/microsoft-teams.html"
+checked = 2026-12-30
+found_by = "script"

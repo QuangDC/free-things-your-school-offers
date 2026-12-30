@@ -1,0 +1,23 @@
+name = "Philadelphia College of Osteopathic Medicine"
+country = "US"
+website = "https://www.pcom.edu/"
+
+[[offers]]
+name = "New York Times"
+category = "news"
+summary = "Digital access to the New York Times."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://libanswers.pcom.edu/faq/335848"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.pcom.edu/student-life/student-affairs/counseling/"
+checked = 2026-12-30
+found_by = "script"

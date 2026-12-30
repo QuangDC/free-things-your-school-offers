@@ -1,0 +1,13 @@
+name = "Benedict College"
+country = "US"
+website = "https://benedict.edu/"
+
+[[offers]]
+name = "Free printing"
+category = "printing"
+summary = "A number of free printed pages or free printing on campus."
+who = "Students and staff."
+limits = "See the page for the exact rules."
+source = "https://benedict.edu/print-copy-scan/"
+checked = 2026-12-30
+found_by = "script"

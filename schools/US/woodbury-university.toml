@@ -1,0 +1,23 @@
+name = "Woodbury University"
+country = "US"
+website = "https://woodbury.edu/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://woodbury.edu/student-life/student-support-services/therapy-services/"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Tutoring outside class to help with your courses."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://woodbury.edu/student-life/student-support-services/academic-support/"
+checked = 2026-12-30
+found_by = "script"

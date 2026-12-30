@@ -21,3 +21,23 @@ limits = "See the page for the exact rules."
 source = "https://www.abertay.ac.uk/life/student-support-and-services/cost-of-living/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Laptops for students"
+category = "hardware"
+summary = "Laptops provided by the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.abertay.ac.uk/life/student-support-and-services/cost-of-living/"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Period products"
+category = "health"
+summary = "Pads and tampons on campus."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.abertay.ac.uk/life/student-support-and-services/cost-of-living/"
+checked = 2026-12-30
+found_by = "script"

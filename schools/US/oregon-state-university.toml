@@ -31,3 +31,23 @@ how = "Create an account at accessnyt.com with your campus email."
 limits = "An existing paid subscription must be cancelled first. Account must be renewed annually; Crosswords apps are excluded; 1923-1980 archive limited to 5 PDFs a day."
 source = "https://guides.library.oregonstate.edu/nyt"
 checked = 2026-12-30
+
+[[offers]]
+name = "Laptops for students"
+category = "hardware"
+summary = "Laptops provided by the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://basicneeds.oregonstate.edu/"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Free printing"
+category = "printing"
+summary = "A number of free printed pages or free printing on campus."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://basicneeds.oregonstate.edu/"
+checked = 2026-12-30
+found_by = "script"

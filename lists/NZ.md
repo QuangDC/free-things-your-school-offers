@@ -1,31 +1,56 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # New Zealand
 
-**17 offers · 6 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**24 offers · 8 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to open it.
 
 <details>
-<summary><b>Ara Institute of Canterbury</b> · 1 offer</summary>
+<summary><b>Ara Institute of Canterbury</b> · 2 offers</summary>
 
 [School website](https://www.ara.ac.nz/) · [Edit this school](../schools/NZ/ara-institute-of-canterbury.toml)
 
 | What | Kind | What you get | Who | How to get it | Checked |
 |---|---|---|---|---|---|
+| [Bus, shuttle or transit rides](https://www.ara.ac.nz/student-services/transport/by-bus/) | transport | Rides on a campus shuttle or local public transport.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
 | [Counselling](https://www.ara.ac.nz/student-services/health-and-wellbeing/counselling/) | health | Talk with a counsellor through the school.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
 
 </details>
 
 <details>
-<summary><b>Massey University</b> · 3 offers</summary>
+<summary><b>Massey University</b> · 4 offers</summary>
 
 [School website](https://www.massey.ac.nz) · [Edit this school](../schools/NZ/massey-university.toml)
 
 | What | Kind | What you get | Who | How to get it | Checked |
 |---|---|---|---|---|---|
+| [Microsoft 365](https://www.massey.ac.nz/student-life/starting-university/get-set-up-on-masseys-systems/) | software | Microsoft Office apps such as Word, Excel and PowerPoint.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
 | [Free return post for library books](https://www.massey.ac.nz/study/library/borrowing-requesting-and-logging-in/requesting-items-from-massey-and-other-libraries/) | library | Library books can be couriered to you and posted back without paying postage.<br>*The free returns are through Post Shops in New Zealand; urgent interlibrary loans cost extra.* | Library users who have books couriered to them, such as distance students. | Choose courier delivery when you request a book, then use the return label in the parcel. | 2026-12-30 |
 | [Counselling, on campus or remote](https://www.massey.ac.nz/student-life/services-and-support-for-students/counselling-services/) | health | Confidential appointments with professional counsellors, in person or remotely.<br>*Paid for by the student services fee; remote sessions are for students living in New Zealand.* | Massey students living in New Zealand; overseas students are pointed to TalkCampus. | Book through the counselling services page. | 2026-12-30 |
 | [Library printing, copying and scanning](https://www.massey.ac.nz/study/library/campus-libraries-and-off-campus-library-services/wellington-campus-library-services/) | printing | Print in colour or black and white, copy and scan at the Wellington campus library.<br>*Use is monitored, and the university may recover excessive costs.* | Massey students. | Use the library printers with your Massey ID card. | 2026-12-30 |
+
+</details>
+
+<details>
+<summary><b>Nelson Marlborough Institute of Technology</b> · 1 offer</summary>
+
+[School website](https://www.nmit.ac.nz/) · [Edit this school](../schools/NZ/nelson-marlborough-institute-of-technology.toml)
+
+| What | Kind | What you get | Who | How to get it | Checked |
+|---|---|---|---|---|---|
+| [Legal help](https://students.nmit.ac.nz/learner-hub/campus-life/accommodation-2) | other | Basic legal advice or help.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+
+</details>
+
+<details>
+<summary><b>Open Polytechnic</b> · 2 offers</summary>
+
+[School website](https://www.openpolytechnic.ac.nz/) · [Edit this school](../schools/NZ/open-polytechnic.toml)
+
+| What | Kind | What you get | Who | How to get it | Checked |
+|---|---|---|---|---|---|
+| [Microsoft 365](https://www.openpolytechnic.ac.nz/current-students/open-polytechnic-online/accessing-your-student-email-and-free-office-365/) | software | Microsoft Office apps such as Word, Excel and PowerPoint.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Counselling](https://www.openpolytechnic.ac.nz/current-students/wellbeing/new-te-whare-tapa-wha/) | health | Talk with a counsellor through the school.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
 
 </details>
 
@@ -45,7 +70,7 @@ Press a school to open it.
 </details>
 
 <details>
-<summary><b>University of Canterbury</b> · 3 offers</summary>
+<summary><b>University of Canterbury</b> · 4 offers</summary>
 
 [School website](https://www.canterbury.ac.nz) · [Edit this school](../schools/NZ/university-of-canterbury.toml)
 
@@ -53,6 +78,7 @@ Press a school to open it.
 |---|---|---|---|---|---|
 | [Read & Write support software](https://www.canterbury.ac.nz/study/study-support-info/study-support/assistive-technology/assistive-technologies) | software | TextHelp tool that helps with reading, understanding and remembering course material.<br>*No diagnosis or special status is mentioned as a requirement.* | All UC students. | Sign up through the assistive technology page. | 2026-12-30 |
 | [One terabyte of OneDrive storage](https://www.canterbury.ac.nz/life/it-logins-and-tools) | storage | Up to one terabyte of cloud storage that syncs across your devices.<br>*Capped at one terabyte and tied to your student account.* | UC students. | Sign in to OneDrive with your UC Office 365 account. | 2026-12-30 |
+| [Campus gym](https://www.canterbury.ac.nz/life/sports-fitness-and-recreation) | health | Use of the campus fitness or recreation center.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
 | [Health Centre counselling](https://www.canterbury.ac.nz/life/support-and-wellbeing/uc-health-centre/health-centre-services/counselling) | health | Appointments with the counselling team at the UC Health Centre.<br>*International students depend on their insurance policy, and there can be a wait. Cancelling with less than 24 hours notice may cost a fee of $10.* | All domestic students; international students are usually covered by insurance. | Book through Health Centre reception. | 2026-12-30 |
 
 </details>
@@ -71,7 +97,7 @@ Press a school to open it.
 </details>
 
 <details>
-<summary><b>University of Waikato</b> · 2 offers</summary>
+<summary><b>University of Waikato</b> · 3 offers</summary>
 
 [School website](https://www.waikato.ac.nz) · [Edit this school](../schools/NZ/university-of-waikato.toml)
 
@@ -79,5 +105,6 @@ Press a school to open it.
 |---|---|---|---|---|---|
 | [Kaimai Shuttle between campuses](https://www.waikato.ac.nz/students/transport/kaimai-shuttle/) | transport | Shuttle between the Hamilton and Tauranga campuses.<br>*First come, first served; repeated no-shows can end your registration.* | Enrolled students who need the other campus for study or a university event. | Register by email, then book a seat in advance. | 2026-12-30 |
 | [Mental health and counselling support](https://www.waikato.ac.nz/students/health-wellbeing/student-health/mental-health/) | health | Short-term counselling, plus alcohol and other drug support.<br>*Short-term support only, and not for students based overseas.* | Domestic students living in New Zealand; international students are covered by their insurance. | Contact the Student Health mental health and wellbeing team. | 2026-12-30 |
+| [Free printing](https://www.waikato.ac.nz/students/support-services/student-ict/printing/) | printing | A number of free printed pages or free printing on campus.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
 
 </details>

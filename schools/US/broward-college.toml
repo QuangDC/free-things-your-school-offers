@@ -21,3 +21,13 @@ how = "Visit the Seahawk Marketplace on your campus."
 limits = "Meant for students in need."
 source = "https://www.broward.edu/students/seahawk-outreach/"
 checked = 2026-12-30
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.broward.edu/students/mental-emotional-wellness/"
+checked = 2026-12-30
+found_by = "script"

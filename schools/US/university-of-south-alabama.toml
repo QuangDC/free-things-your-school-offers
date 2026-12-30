@@ -11,3 +11,13 @@ limits = "See the page for the exact rules."
 source = "https://www.southalabama.edu/departments/csc/microsoftoffice/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.southalabama.edu/departments/counseling/faqs.html"
+checked = 2026-12-30
+found_by = "script"

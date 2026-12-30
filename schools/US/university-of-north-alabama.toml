@@ -11,3 +11,13 @@ limits = "See the page for the exact rules."
 source = "https://www.una.edu/student-success/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office apps such as Word, Excel and PowerPoint."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.una.edu/its/technology-security/antivirus-programs.html"
+checked = 2026-12-30
+found_by = "script"

@@ -1,0 +1,13 @@
+name = "Indian Hills Community College"
+country = "US"
+website = "https://indianhills.edu/"
+
+[[offers]]
+name = "Food pantry"
+category = "food"
+summary = "Groceries from the school's food pantry."
+who = "Students."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://indianhills.edu/life/studentlife/wallysminimarket.php"
+checked = 2026-12-30
+found_by = "script"

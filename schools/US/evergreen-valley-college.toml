@@ -1,0 +1,13 @@
+name = "Evergreen Valley College"
+country = "US"
+website = "https://www.evc.edu/"
+
+[[offers]]
+name = "Laptops for students"
+category = "hardware"
+summary = "Laptops provided by the school."
+who = "Students."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://www.evc.edu/services/it-resources/laptop-loan.html"
+checked = 2026-12-30
+found_by = "script"

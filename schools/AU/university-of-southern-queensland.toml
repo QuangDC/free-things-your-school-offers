@@ -21,3 +21,13 @@ how = "Redeem a licence by following the linked Ask UniSQ article."
 limits = "Up to three personal devices, with no support from the university's IT team."
 source = "https://www.unisq.edu.au/current-students/services-and-support/ict-support/access-free-software"
 checked = 2026-12-30
+
+[[offers]]
+name = "Makerspace and 3D printing"
+category = "hardware"
+summary = "Use of a makerspace or 3D printers."
+who = "Students and staff."
+limits = "See the page for the exact rules."
+source = "https://www.unisq.edu.au/library/unisq-libraries/makerspace"
+checked = 2026-12-30
+found_by = "script"

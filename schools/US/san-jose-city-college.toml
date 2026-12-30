@@ -11,3 +11,13 @@ limits = "See the page for the exact rules."
 source = "https://www.sjcc.edu/on-campus-resources/lrc/tutoring.aspx"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Food pantry"
+category = "food"
+summary = "Groceries from the school's food pantry."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.sjcc.edu/basic_needs/on_campus_resources/jaguar-market-and-food-distribution.aspx"
+checked = 2026-12-30
+found_by = "script"

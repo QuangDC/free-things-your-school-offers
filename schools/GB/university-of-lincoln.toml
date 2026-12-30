@@ -11,3 +11,13 @@ how = "See the Feel Good Programme link on the cost of living site."
 limits = "Run by the Students' Union; session dates vary."
 source = "https://costofliving.lincoln.ac.uk/whats-on-campus/"
 checked = 2026-12-30
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://studentservices.lincoln.ac.uk/uol-advice/health-and-wellbeing/"
+checked = 2026-12-30
+found_by = "script"

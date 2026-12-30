@@ -1,0 +1,23 @@
+name = "Aquinas College"
+country = "US"
+website = "https://www.aquinas.edu/"
+
+[[offers]]
+name = "Bus, shuttle or transit rides"
+category = "transport"
+summary = "Rides on a campus shuttle or local public transport."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.aquinas.edu/life-in-grand-rapids/life-in-gr-transportation.html"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Tax return help"
+category = "other"
+summary = "Help with preparing a tax return."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.aquinas.edu/academics/accounting/volunteer-income-tax-assistance-program.html"
+checked = 2026-12-30
+found_by = "script"

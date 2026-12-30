@@ -31,3 +31,13 @@ how = "Register on the pantry portal and book a visit at least 24 hours ahead."
 limits = "One 15-minute visit a week."
 source = "https://studentaffairs.indianapolis.iu.edu/care-support/paws-pantry.html"
 checked = 2026-12-30
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Tutoring outside class to help with your courses."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://indianapolis.iu.edu/student-support/academic-support/groups-scholars/"
+checked = 2026-12-30
+found_by = "script"

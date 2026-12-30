@@ -1,0 +1,23 @@
+name = "Auburn University"
+country = "US"
+website = "https://www.auburn.edu/"
+
+[[offers]]
+name = "Bus, shuttle or transit rides"
+category = "transport"
+summary = "Rides on a campus shuttle or local public transport."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://auburn.edu/administration/transit/"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Food pantry"
+category = "food"
+summary = "Groceries from the school's food pantry."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://studentaffairs.auburn.edu/acsc/programs-resources/campus-food-pantry/index.php"
+checked = 2026-12-30
+found_by = "script"

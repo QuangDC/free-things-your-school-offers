@@ -1,0 +1,23 @@
+name = "State University of New York at Oneonta"
+country = "US"
+website = "https://suny.oneonta.edu/"
+
+[[offers]]
+name = "Food pantry"
+category = "food"
+summary = "Groceries from the school's food pantry."
+who = "Students and staff."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://suny.oneonta.edu/why-oneonta/student-life/health-wellbeing"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://suny.oneonta.edu/counseling-center/faqs"
+checked = 2026-12-30
+found_by = "script"

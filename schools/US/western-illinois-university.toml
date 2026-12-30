@@ -11,3 +11,23 @@ limits = "See the page for the exact rules."
 source = "https://www.wiu.edu/university_technology/student_resources/software.php"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Tutoring outside class to help with your courses."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.wiu.edu/slc/tutoring.php"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.wiu.edu/student_success/mentalhealth.php"
+checked = 2026-12-30
+found_by = "script"

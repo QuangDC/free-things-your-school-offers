@@ -11,3 +11,23 @@ limits = "See the page for the exact rules."
 source = "https://www.siskiyous.edu/tutoring/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Laptops for students"
+category = "hardware"
+summary = "Laptops provided by the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.siskiyous.edu/library/technology.htm"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Camera and equipment loans"
+category = "hardware"
+summary = "Borrow equipment such as cameras, projectors or calculators."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.siskiyous.edu/library/technology.htm"
+checked = 2026-12-30
+found_by = "script"

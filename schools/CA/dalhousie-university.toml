@@ -1,0 +1,23 @@
+name = "Dalhousie University"
+country = "CA"
+website = "https://www.dal.ca/"
+
+[[offers]]
+name = "Bus, shuttle or transit rides"
+category = "transport"
+summary = "Rides on a campus shuttle or local public transport."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.dal.ca/life-at-dal/upass.html"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Tutoring outside class to help with your courses."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.dal.ca/life-at-dal/student-support/black-student-support.html"
+checked = 2026-12-30
+found_by = "script"

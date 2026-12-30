@@ -11,3 +11,13 @@ limits = "See the page for the exact rules."
 source = "https://www.msvu.ca/campus-life/campus-services/it-services/office-365-at-the-mount/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Food pantry"
+category = "food"
+summary = "Groceries from the school's food pantry."
+who = "Students."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://www.msvu.ca/academics/library/services/borrowing-services/wellness-pantry-donations/"
+checked = 2026-12-30
+found_by = "script"

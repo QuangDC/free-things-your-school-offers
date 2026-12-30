@@ -1,0 +1,23 @@
+name = "Unity Environmental University"
+country = "US"
+website = "https://unity.edu/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office apps such as Word, Excel and PowerPoint."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://unity.edu/pineland/student-resources/"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://unity.edu/distance-education/student-resources/student-wellness-support/"
+checked = 2026-12-30
+found_by = "script"

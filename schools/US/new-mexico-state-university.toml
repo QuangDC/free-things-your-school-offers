@@ -1,0 +1,13 @@
+name = "New Mexico State University"
+country = "US"
+website = "https://www.nmsu.edu/"
+
+[[offers]]
+name = "Laptops for students"
+category = "hardware"
+summary = "Laptops provided by the school."
+who = "Students."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://library.nmsu.edu/services/computing-printing.html"
+checked = 2026-12-30
+found_by = "script"

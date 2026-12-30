@@ -1,0 +1,23 @@
+name = "Jackson State Community College"
+country = "US"
+website = "https://jscc.edu/"
+
+[[offers]]
+name = "Campus gym"
+category = "health"
+summary = "Use of the campus fitness or recreation center."
+who = "Students and staff."
+limits = "See the page for the exact rules."
+source = "https://jscc.edu/studentlife/"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://jscc.edu/campus-life-services/counseling/"
+checked = 2026-12-30
+found_by = "script"

@@ -11,3 +11,23 @@ limits = "See the page for the exact rules."
 source = "https://www.louisburg.edu/campus-life/health-wellness/counseling-center"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Free printing"
+category = "printing"
+summary = "A number of free printed pages or free printing on campus."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.louisburg.edu/academics/library"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office apps such as Word, Excel and PowerPoint."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.louisburg.edu/information-technology"
+checked = 2026-12-30
+found_by = "script"

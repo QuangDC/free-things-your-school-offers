@@ -1,0 +1,23 @@
+name = "Southside Virginia Community College"
+country = "US"
+website = "https://southside.edu/"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Tutoring outside class to help with your courses."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://southside.edu/trio"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office apps such as Word, Excel and PowerPoint."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://southside.edu/information-technology-helpdesk"
+checked = 2026-12-30
+found_by = "script"

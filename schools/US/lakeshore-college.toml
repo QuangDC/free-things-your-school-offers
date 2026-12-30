@@ -1,0 +1,13 @@
+name = "Lakeshore College"
+country = "US"
+website = "https://lakeshore.edu/"
+
+[[offers]]
+name = "Legal help"
+category = "other"
+summary = "Basic legal advice or help."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://lakeshore.edu/current-students/legal-help"
+checked = 2026-12-30
+found_by = "script"

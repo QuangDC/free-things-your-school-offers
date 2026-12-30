@@ -1,0 +1,23 @@
+name = "University of Texas at Rio Grande Valley"
+country = "US"
+website = "https://www.utrgv.edu/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.utrgv.edu/student-life/wellness-and-support/index.htm"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Campus gym"
+category = "health"
+summary = "Use of the campus fitness or recreation center."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.utrgv.edu/student-life/wellness-and-support/index.htm"
+checked = 2026-12-30
+found_by = "script"

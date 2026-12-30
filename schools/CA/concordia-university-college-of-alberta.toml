@@ -1,0 +1,23 @@
+name = "Concordia University College of Alberta"
+country = "CA"
+website = "https://concordia.ab.ca/"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Tutoring outside class to help with your courses."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://concordia.ab.ca/student-services/student-life-learning/learning-services/tutoring-and-registry/"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://concordia.ab.ca/student-services/student-life-learning/"
+checked = 2026-12-30
+found_by = "script"
