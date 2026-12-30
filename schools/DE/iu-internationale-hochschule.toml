@@ -1,0 +1,13 @@
+name = "IU Internationale Hochschule"
+country = "DE"
+website = "https://www.iu-fernstudium.de/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office software, free for IU distance-learning students."
+who = "IU distance-learning students"
+how = "Listed as a benefit of the study programme."
+source = "https://www.iu-fernstudium.de/bachelor/softwareentwicklung/180-de/"
+checked = 2026-12-31
+found_by = "script"

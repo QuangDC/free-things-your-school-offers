@@ -1,0 +1,25 @@
+name = "Singapore Polytechnic"
+country = "SG"
+website = "https://www.sp.edu.sg/"
+
+[[offers]]
+name = "Software (SP software list)"
+category = "software"
+summary = "Free software for eligible full-time diploma and PFP students, listed in the SP software list."
+who = "Eligible full-time diploma and PFP students"
+how = "Check the Software List (SPICE account needed)."
+limits = "One device per student."
+source = "https://www.sp.edu.sg/student-services/it-services"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free counselling sessions for students, held face to face, by video call, chat or email."
+who = "Students"
+how = "Contact the pastoral care counselling team via the SP counselling page."
+limits = "Confidentiality has exceptions for threats to life or court orders."
+source = "https://www.sp.edu.sg/student-services/pastoral-care/counselling"
+checked = 2026-12-31
+found_by = "script"

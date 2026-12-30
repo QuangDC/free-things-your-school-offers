@@ -1,0 +1,24 @@
+name = "University of Teacher Education in Special Needs (HfH)"
+country = "CH"
+website = "http://www.hfh.ch/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office suite including Teams, free for HfH students to use."
+who = "HfH students"
+how = "Login details are sent to your learnhfh e-mail address at the start of your studies."
+limits = "Login valid only while you study; HfH gives no Microsoft 365 support; content is deleted after you leave."
+source = "https://www.hfh.ch/studierendenportal/werkzeuge/software"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Lucidspark"
+category = "software"
+summary = "Online whiteboard; a free account, with the Education plan unlocked when you sign up with an HfH e-mail address."
+who = "HfH students and lecturers"
+how = "Register on Lucidspark with your HfH or learnhfh e-mail address and choose the Free Plan."
+source = "https://www.hfh.ch/studierendenportal/werkzeuge/software"
+checked = 2026-12-31
+found_by = "script"

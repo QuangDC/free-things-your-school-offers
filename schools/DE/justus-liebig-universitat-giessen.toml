@@ -1,0 +1,14 @@
+name = "Justus Liebig Universität Gießen"
+country = "DE"
+website = "http://www.uni-giessen.de/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Office 365 ProPlus under the university's Microsoft campus contract, free on your private devices."
+who = "Students of JLU Gießen"
+how = "See the licence information on the HRZ Microsoft page."
+limits = "Tied to the university's Microsoft campus contract."
+source = "https://www.uni-giessen.de/de/fbz/svc/hrz/svc/services/softwarelizenzen/stud"
+checked = 2026-12-31
+found_by = "script"

@@ -3,7 +3,7 @@
 
 **Good for:** Statistics, modelling, maps, chemistry drawings, thesis data.
 
-305 offers · 138 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+309 offers · 142 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -165,9 +165,13 @@
 - **University of Western Ontario**: [MATLAB for personal computers](https://ssts.uwo.ca/students/software-for-students.html) 🤖
 - **Wilfrid Laurier University**: [Qualtrics](https://students.wlu.ca/campus-services/tech-services/software/qualtrics.html) 🤖
 
-## Germany · 1 school
+## Germany · 5 schools
 
+- **Duale Hochschule Baden-Württemberg Heidenheim**: [MATLAB](https://www.heidenheim.dhbw.de/service-einrichtungen/it-service-center) 🤖
+- **Duale Hochschule Baden-Württemberg Villingen-Schwenningen**: [MATLAB](https://www.dhbw-vs.de/en/about-us/central-departments/it-service-center/software-24610139.html) 🤖
+- **Eberhard Karls Universität Tübingen**: [MATLAB](https://uni-tuebingen.de/einrichtungen/zentrum-fuer-datenverarbeitung/dienstleistungen/clients/software/matlab-einzelplatzlizenz/) 🤖
 - **Technical University of Munich**: [Campus-licensed software (Microsoft, MATLAB, anti-virus)](https://www.tum.de/en/news-and-events/all-news/press-releases/details/34279) 🤖
+- **Technische Hochschule Mittelhessen**: [SPSS](https://www.thm.de/its/it-lizenzmanagement/softwareangebot/ibm-spss.html) 🤖
 
 ## Ireland · 2 schools
 

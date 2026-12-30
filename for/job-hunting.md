@@ -3,7 +3,7 @@
 
 **Good for:** Clothes for the interview, photos, skills for your CV.
 
-296 offers · 272 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+300 offers · 276 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -283,6 +283,10 @@
 - **University of Warwick**: [LinkedIn Learning](https://warwick.ac.uk/services/idg/learning-resources/knowledge/student-it-induction/) 🤖
 - **University of Westminster**: [LinkedIn Learning](https://www.westminster.ac.uk/current-students/studies/study-skills-and-training/digital-skills/linkedin-learning) 🤖
 
+## Austria · 1 school
+
+- **Technische Universität Wien**: [TU Career Center services](https://www.tuwien.at/studium/student-support) 🤖
+
 ## Canada · 5 schools
 
 - **Mohawk College**: [LinkedIn Learning](https://atf.mohawkcollege.ca/hc/en-ca/articles/25523491496340-LinkedIn-Learning-Guide) 🤖
@@ -291,7 +295,16 @@
 - **the University of Lethbridge**: [LinkedIn Learning for Dhillon students](https://www.ulethbridge.ca/dhillon/linkedin-learning) 🤖
 - **University of Waterloo**: [LinkedIn Learning](https://uwaterloo.atlassian.net/wiki/spaces/ISTSERV/pages/42582769897/LinkedIn+Learning)
 
+## Denmark · 2 schools
+
+- **Aarhus University**: [Career Center services (Aarhus BSS)](https://bss.au.dk/en/programmes/study-environment-and-student-life/future-and-career) 🤖
+- **University of Southern Denmark**: [SDU Startup Station](https://www.sdu.dk/en/students) 🤖
+
 ## Ireland · 2 schools
 
 - **Griffith College**: [LinkedIn Learning](https://www.griffith.ie/offices/it-services/information-technology-training) 🤖
 - **University of Limerick**: [LinkedIn Learning](https://www.ul.ie/brightspace/articles/sharing-linkedin-learning-content-on-your-brightspace-courses) 🤖
+
+## Netherlands · 1 school
+
+- **Radboud University**: [Career officer advice](https://www.ru.nl/en/students/wellbeing/student-support/counsellors) 🤖

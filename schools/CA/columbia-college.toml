@@ -1,0 +1,14 @@
+name = "Columbia College"
+country = "CA"
+website = "http://www.columbiacollege.ca/"
+
+[[offers]]
+name = "Free 30-minute tutoring (Learning Commons)"
+category = "learning"
+summary = "Free 30-minute tutoring sessions with academic writing or peer tutors in subjects such as English, academic writing and math."
+who = "College and high-school students"
+how = "Book online using the button on the Learning Commons page"
+limits = "Tutors cannot edit papers or generate ideas; drop-in help is not guaranteed"
+source = "https://www.columbiacollege.ca/student-services/learning-commons"
+checked = 2026-12-31
+found_by = "script"

@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Australia
 
-**263 offers · 31 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**264 offers · 32 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
@@ -31,6 +31,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[University of Sydney](AU/university-of-sydney.md)** · 10 offers, 6 software and subscriptions
 - **[University of Tasmania](AU/university-of-tasmania.md)** · 3 offers
 - **[University of Technology Sydney](AU/university-of-technology-sydney.md)** · 41 offers, 37 software and subscriptions
+- **[University of the Sunshine Coast](AU/university-of-the-sunshine-coast.md)** · 1 offer
 - **[University of Western Australia](AU/university-of-western-australia.md)** · 6 offers, 1 software and subscriptions
 - **[University of Wollongong](AU/university-of-wollongong.md)** · 6 offers, 1 software and subscriptions
 - **[UNSW Sydney](AU/unsw-sydney.md)** · 14 offers, 9 software and subscriptions

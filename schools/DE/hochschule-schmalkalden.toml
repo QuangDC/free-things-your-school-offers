@@ -1,0 +1,14 @@
+name = "Hochschule Schmalkalden"
+country = "DE"
+website = "https://www.hs-schmalkalden.de/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office 365 Pro Plus account, free to use for students and staff."
+who = "Students and staff of Hochschule Schmalkalden"
+how = "Email the IT centre to request a new account."
+limits = "Accounts from before 01.01.2024 are no longer valid. Self-service sign-up is not available at the moment."
+source = "https://www.hs-schmalkalden.de/hochschule/organisation/zentrale-einrichtungen/hochschulrechenzentrum/software/microsoft-office-365-pro-plus"
+checked = 2026-12-31
+found_by = "script"

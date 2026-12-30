@@ -1,0 +1,23 @@
+name = "University of Southern Denmark"
+country = "DK"
+website = "https://www.sdu.dk/"
+
+[[offers]]
+name = "SDU Culture Club"
+category = "culture"
+summary = "Free cultural club for SDU students with events in classical music, visual arts, theatre, talks and debates."
+who = "SDU students"
+how = "Follow the Read more link on the SDU students page"
+source = "https://www.sdu.dk/en/students"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "SDU Startup Station"
+category = "career"
+summary = "Free sessions with experienced business developers for students turning an idea into a real business while they study."
+who = "SDU students"
+how = "Follow the Startup Station link on the SDU students page"
+source = "https://www.sdu.dk/en/students"
+checked = 2026-12-31
+found_by = "script"

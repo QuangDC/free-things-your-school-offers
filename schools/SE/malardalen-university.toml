@@ -1,0 +1,14 @@
+name = "Mälardalen University"
+country = "SE"
+website = "https://www.mdu.se/"
+
+[[offers]]
+name = "MDU bus between Eskilstuna and Västerås campuses"
+category = "transport"
+summary = "Free bus between the Eskilstuna and Västerås campuses for students, using the MDU card as the ticket."
+who = "Students"
+how = "Show your MDU card (with your photo) as the ticket."
+limits = "Weekdays on non-holiday days, autumn and spring terms only."
+source = "https://www.mdu.se/student/under-studietiden/campus-och-lokaler/mdu-bussen"
+checked = 2026-12-31
+found_by = "script"

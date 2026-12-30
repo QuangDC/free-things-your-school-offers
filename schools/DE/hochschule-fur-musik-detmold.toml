@@ -1,0 +1,14 @@
+name = "Hochschule für Musik Detmold"
+country = "DE"
+website = "https://www.hfm-detmold.de/"
+
+[[offers]]
+name = "Legal first consultation (Rechtliche Erstberatung)"
+category = "other"
+summary = "Free, confidential and independent first legal advice on incidents and complaint routes, anonymous on request."
+who = "University members, including students"
+how = "See the advice page on hfm-detmold.de for contact details."
+limits = "Offered to people affected; anonymous on request."
+source = "https://www.hfm-detmold.de/beratung/hilfe/"
+checked = 2026-12-31
+found_by = "script"

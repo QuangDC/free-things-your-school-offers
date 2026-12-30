@@ -1,0 +1,13 @@
+name = "Hochschule Esslingen"
+country = "DE"
+website = "http://www.hs-esslingen.de/"
+
+[[offers]]
+name = "Language courses (Sprachkurse)"
+category = "learning"
+summary = "Several language courses from the language centre of the International Office, free of charge."
+who = "Students"
+how = "Contact the language centre of the International Office."
+source = "https://www.hs-esslingen.de/internationales/wege-ins-ausland/freemover-und-kurzaufenthalte"
+checked = 2026-12-31
+found_by = "script"

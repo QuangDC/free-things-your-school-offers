@@ -1,0 +1,14 @@
+name = "University of Agder"
+country = "NO"
+website = "https://www.uia.no/"
+
+[[offers]]
+name = "Student breakfast (Gratis studentfrokost)"
+category = "food"
+summary = "Free porridge breakfast on campus, a casual meet-up for students that also presents student services."
+who = "Students at UiA campuses Kristiansand and Grimstad"
+how = "Sign up in advance on the event page"
+limits = "Sign-up needed; limited seats; Kristiansand 12 and 19 Jan, Grimstad 13 and 20 Jan 2027"
+source = "https://www.uia.no/studier/for-studenter/arrangementer/studentfrokost-krs-12-januar.html"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,14 @@
+name = "University of Brighton"
+country = "GB"
+website = "https://www.brighton.ac.uk/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office for free on up to five of your own devices for University of Brighton students and staff."
+who = "Students and staff"
+how = "Log in with your university account on the Libraries and computing pages."
+limits = "Up to five devices."
+source = "https://www.brighton.ac.uk/brighton-students/your-learning/study-resources/libraries-and-computing/index.aspx"
+checked = 2026-12-31
+found_by = "script"

@@ -3,7 +3,7 @@
 
 **Good for:** Someone to explain a hard subject, free courses, exam practice.
 
-961 offers · 841 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+969 offers · 849 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -791,7 +791,7 @@
 - **Yuba College**: [Tutoring](https://yc.yccd.edu/student/tutoring/) 🤖
 - **Zane State College**: [Tutoring](https://www.zanestate.edu/tutoring-facts/) 🤖
 
-## Australia · 16 schools
+## Australia · 17 schools
 
 - **Adelaide University**: [Assignment feedback and study help](https://adelaide.edu.au/students/student-services/academic-support/), [Peer Assisted Study Sessions](https://adelaide.edu.au/students/student-services/academic-support/)
 - **Avondale University**: [Studiosity](https://www.avondale.edu.au/library/resources/) 🤖
@@ -806,6 +806,7 @@
 - **TAFE SA**: [Studiosity online study help](https://learn.tafesa.edu.au/mod/page/view.php?id=411)
 - **University of Queensland**: [LinkedIn Learning](https://web.library.uq.edu.au/study-and-learning-support/resources-and-support-teaching/use-our-online-learning-modules)
 - **University of Southern Queensland**: [Studiosity](https://www.unisq.edu.au/library/study-support) 🤖
+- **University of the Sunshine Coast**: [Industry certifications (Google, Microsoft, Cisco)](https://www.unisc.edu.au/study/courses-and-programs/technology) 🤖
 - **University of Western Australia**: [Adobe Express Premium, Microsoft Office and LinkedIn Learning](https://www.uwa.edu.au/students/your-studies), [Academic Skills Centre advice](https://www.uwa.edu.au/students/Support-Services/Academic-support)
 - **Victoria University**: [Learning Hub and English Conversation Club](https://www.vu.edu.au/student-experience/advice-support/learning-hub), [LinkedIn Learning](https://www.vu.edu.au/library/find-resources) 🤖
 - **Western Sydney University**: [Tutoring](https://www.westernsydney.edu.au/badanami/tutoring) 🤖, [LinkedIn Learning courses](https://www.westernsydney.edu.au/orientation/new-student-hub/student-services/it-survival-guide)
@@ -844,11 +845,12 @@
 - **University of Warwick**: [LinkedIn Learning](https://warwick.ac.uk/services/idg/learning-resources/knowledge/student-it-induction/) 🤖
 - **University of Westminster**: [LinkedIn Learning](https://www.westminster.ac.uk/current-students/studies/study-skills-and-training/digital-skills/linkedin-learning) 🤖
 
-## Canada · 20 schools
+## Canada · 21 schools
 
 - **Algonquin College**: [Coaching Lab individual and group coaching](https://www.algonquincollege.com/slc/?p=1957) 🤖, [Academic skills workshops](https://www.algonquincollege.com/slc/?p=1957) 🤖
 - **British Columbia Institute of Technology**: [Tutoring](https://www.bcit.ca/learning-commons/peer-tutoring/) 🤖
 - **Canadian Mennonite University**: [Tutoring](https://www.cmu.ca/student-life/services/advising) 🤖
+- **Columbia College**: [Free 30-minute tutoring (Learning Commons)](https://www.columbiacollege.ca/student-services/learning-commons) 🤖
 - **Concordia University College of Alberta**: [Tutoring](https://concordia.ab.ca/student-services/student-life-learning/learning-services/tutoring-and-registry/) 🤖
 - **Conestoga College**: [Tutoring](https://studentsuccess.conestogac.on.ca/academic-guidance) 🤖
 - **Dalhousie University**: [Tutoring](https://www.dal.ca/life-at-dal/student-support/black-student-support.html) 🤖
@@ -871,9 +873,14 @@
 
 - **University of Helsinki**: [Finnish language courses](https://www.helsinki.fi/en/admissions-and-education/international-students/student-life-helsinki/benefits-and-services-students)
 
-## Germany · 1 school
+## Germany · 6 schools
 
+- **Hochschule Biberach**: [HERDT Campus All-you-can-read](https://www.hochschule-biberach.de/hochschule/einrichtungen/rechenzentrum) 🤖
+- **Hochschule Esslingen**: [Language courses (Sprachkurse)](https://www.hs-esslingen.de/internationales/wege-ins-ausland/freemover-und-kurzaufenthalte) 🤖
 - **Technical University of Munich**: [Online German courses from the Virtual University of Bavaria](https://www.sprachenzentrum.tum.de/en/sz/languages/german/)
+- **Technische Hochschule Deggendorf**: [Online courses (Virtuelle Hochschule Bayern)](https://www.th-deg.de/de/studierende/digitales-und-it-services) 🤖
+- **Technische Hochschule Ulm**: [MathWorks free online courses (Kostenlose Online-Kurse)](https://www.thu.de/studium/im-studium/it-dienste) 🤖
+- **Universität Potsdam**: [MathWorks free workshops](https://www.uni-potsdam.de/de/zim/angebote-loesungen/software-campuslizenzen/matlab) 🤖
 
 ## Ireland · 2 schools
 
@@ -883,6 +890,10 @@
 ## New Zealand · 1 school
 
 - **University of Canterbury**: [Academic Skills Centre advice](https://canterbury.ac.nz/support/asc) 🤖
+
+## Switzerland · 1 school
+
+- **EHL Hospitality Business School**: [Writing Center](https://www.ehl.edu/en/life-at-ehl/wellbeing-and-support) 🤖
 
 ## Vietnam · 1 school
 

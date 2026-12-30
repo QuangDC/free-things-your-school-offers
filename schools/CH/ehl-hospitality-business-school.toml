@@ -1,0 +1,12 @@
+name = "EHL Hospitality Business School"
+country = "CH"
+website = "https://www.ehl.edu/"
+
+[[offers]]
+name = "Writing Center"
+category = "learning"
+summary = "Free writing centre giving students individual feedback, coaching sessions, workshops and help with professional documents."
+who = "Students of EHL"
+source = "https://www.ehl.edu/en/life-at-ehl/wellbeing-and-support"
+checked = 2026-12-31
+found_by = "script"

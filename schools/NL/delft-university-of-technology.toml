@@ -1,0 +1,13 @@
+name = "Delft University of Technology"
+country = "NL"
+website = "http://www.tudelft.nl/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office 365 can be used free of charge by TU Delft students and staff."
+who = "TU Delft students and staff"
+how = "Activate at portal.office.com with your TU Delft NetID."
+source = "https://www.tudelft.nl/studenten/mijn-studie-ik/studietools/software"
+checked = 2026-12-31
+found_by = "script"

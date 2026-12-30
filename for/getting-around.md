@@ -3,7 +3,7 @@
 
 **Good for:** Buses, trains, shuttles, bikes and safe rides home.
 
-365 offers · 351 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+366 offers · 352 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## United States · 295 schools
 
@@ -379,6 +379,10 @@
 ## Singapore · 1 school
 
 - **National University of Singapore**: [NUS internal shuttle bus](https://sws.comp.nus.edu.sg/Facilities.html)
+
+## Sweden · 1 school
+
+- **Mälardalen University**: [MDU bus between Eskilstuna and Västerås campuses](https://www.mdu.se/student/under-studietiden/campus-och-lokaler/mdu-bussen) 🤖
 
 ## Vietnam · 3 schools
 

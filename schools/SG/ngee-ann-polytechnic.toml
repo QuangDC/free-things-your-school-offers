@@ -1,0 +1,14 @@
+name = "Ngee Ann Polytechnic"
+country = "SG"
+website = "https://www.np.edu.sg/"
+
+[[offers]]
+name = "Makers' Academy makerspace"
+category = "other"
+summary = "Free makerspace with six zones of basic tools for building prototypes, plus 3D printing of student projects."
+who = "Students of Ngee Ann Polytechnic"
+how = "Drop by Makers' Academy."
+limits = "3D printing up to basketball size."
+source = "https://www.np.edu.sg/student-life/the-sandbox-technology-innovation-entrepreneurship/makers-academy"
+checked = 2026-12-31
+found_by = "script"

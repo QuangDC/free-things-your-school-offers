@@ -1,0 +1,13 @@
+name = "Häme University of Applied Sciences"
+country = "FI"
+website = "https://www.hamk.fi/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Office suite (Word, Excel, PowerPoint, Teams) that students can use for free."
+who = "Students"
+how = "Install on your own computer using the HAMK student IT instructions."
+source = "https://www.hamk.fi/en/student-pages/it-services-for-students/"
+checked = 2026-12-31
+found_by = "script"

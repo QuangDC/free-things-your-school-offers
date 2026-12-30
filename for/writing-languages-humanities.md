@@ -3,7 +3,7 @@
 
 **Good for:** Reading the news, checking your writing, citing sources, learning a language.
 
-242 offers · 192 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+244 offers · 194 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -209,8 +209,9 @@
 
 - **University of Helsinki**: [Finnish language courses](https://www.helsinki.fi/en/admissions-and-education/international-students/student-life-helsinki/benefits-and-services-students)
 
-## Germany · 1 school
+## Germany · 2 schools
 
+- **Hochschule Esslingen**: [Language courses (Sprachkurse)](https://www.hs-esslingen.de/internationales/wege-ins-ausland/freemover-und-kurzaufenthalte) 🤖
 - **Technical University of Munich**: [Online German courses from the Virtual University of Bavaria](https://www.sprachenzentrum.tum.de/en/sz/languages/german/)
 
 ## Ireland · 2 schools
@@ -228,3 +229,7 @@
 - **University of Auckland**: [Grammarly Pro](https://www.auckland.ac.nz/en/students/digital-tools-support/software-storage/software-applications-students.html)
 - **University of Canterbury**: [Read & Write support software](https://www.canterbury.ac.nz/study/study-support-info/study-support/assistive-technology/assistive-technologies)
 - **University of Otago**: [EndNote and Microsoft 365](https://ask.otago.ac.nz/knowledgebase/article/KA-10001984/en-us)
+
+## Switzerland · 1 school
+
+- **EHL Hospitality Business School**: [Writing Center](https://www.ehl.edu/en/life-at-ehl/wellbeing-and-support) 🤖

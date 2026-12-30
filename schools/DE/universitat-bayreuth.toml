@@ -1,0 +1,14 @@
+name = "Universität Bayreuth"
+country = "DE"
+website = "http://www.uni-bayreuth.de/"
+
+[[offers]]
+name = "Legal advice (Kostenlose Rechtsberatung)"
+category = "other"
+summary = "Free legal advice from the Studentenwerk on tenancy, contract, employment, maintenance and exam law."
+who = "Students"
+how = "Contact the Studentenwerk legal advice service for Oberfranken."
+limits = "Covers the listed topics only; BAföG matters are not included."
+source = "https://www.uni-bayreuth.de/services-studierende"
+checked = 2026-12-31
+found_by = "script"

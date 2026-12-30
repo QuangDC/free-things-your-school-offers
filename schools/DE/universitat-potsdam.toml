@@ -1,0 +1,14 @@
+name = "Universität Potsdam"
+country = "DE"
+website = "http://www.uni-potsdam.de/"
+
+[[offers]]
+name = "MathWorks free workshops"
+category = "learning"
+summary = "Free MathWorks workshops on changing topics such as deep learning or Simulink, held twice a year."
+who = "Students and staff of Universität Potsdam"
+how = "Announced on the ZIM mailing list."
+limits = "Held twice a year; topics change."
+source = "https://www.uni-potsdam.de/de/zim/angebote-loesungen/software-campuslizenzen/matlab"
+checked = 2026-12-31
+found_by = "script"

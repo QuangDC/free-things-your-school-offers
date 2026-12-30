@@ -1,0 +1,13 @@
+name = "Technische Universität Wien"
+country = "AT"
+website = "https://www.tuwien.at/"
+
+[[offers]]
+name = "TU Career Center services"
+category = "career"
+summary = "Career and application advice for TU Wien students: individual consultations, workshops and courses."
+who = "TU Wien students"
+how = "Book an individual consultation or join a workshop or course offered by the TU Career Center."
+source = "https://www.tuwien.at/studium/student-support"
+checked = 2026-12-31
+found_by = "script"

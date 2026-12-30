@@ -1,0 +1,24 @@
+name = "Duale Hochschule Baden-Württemberg Heidenheim"
+country = "DE"
+website = "http://www.heidenheim.dhbw.de/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Students of the university can get Office 365 free of charge."
+who = "Students only"
+how = "Follow the Windows or macOS guide (PDF) on the IT Service Center page"
+limits = "Students only"
+source = "https://www.heidenheim.dhbw.de/service-einrichtungen/it-service-center"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "MATLAB"
+category = "software"
+summary = "Students can get MATLAB, Simulink and many toolboxes free of charge from MathWorks."
+who = "Students of the university"
+how = "Register directly with MathWorks"
+source = "https://www.heidenheim.dhbw.de/service-einrichtungen/it-service-center"
+checked = 2026-12-31
+found_by = "script"

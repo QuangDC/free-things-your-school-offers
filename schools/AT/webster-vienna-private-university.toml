@@ -1,0 +1,13 @@
+name = "Webster Vienna Private University"
+country = "AT"
+website = "http://www.webster.ac.at/"
+
+[[offers]]
+name = "Personal counselling"
+category = "health"
+summary = "Free, confidential personal counselling, also helping students find outside resources."
+who = "Students (also staff, alumni, families)"
+how = "Contact Student Counseling Services at Webster Vienna."
+source = "https://www.webster.ac.at/campuslife/studentservices.php"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,63 @@
+name = "Radboud University"
+country = "NL"
+website = "http://www.ru.nl/"
+
+[[offers]]
+name = "Master your Mood"
+category = "health"
+summary = "Free online course to help you understand your low mood and feel better."
+who = "Students"
+how = "Start the course from the Radboud student support page."
+source = "https://www.ru.nl/en/students/wellbeing/student-support"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Moti4 prevention officer"
+category = "health"
+summary = "Free, confidential talks with a prevention officer if you worry about substance use or gaming."
+who = "Students"
+how = "Contact a Moti4 prevention officer directly."
+source = "https://www.ru.nl/en/students/wellbeing/student-support"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Student counsellor"
+category = "other"
+summary = "Free help with personal circumstances that may delay studies, plus financial support and adapted studying."
+who = "Students"
+how = "Contact the student counsellor."
+source = "https://www.ru.nl/en/students/wellbeing/student-support/counsellors"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Career officer advice"
+category = "career"
+summary = "Free advice from a career officer in your faculty on what to do after your studies."
+who = "Students"
+how = "Contact the career officer of your faculty."
+source = "https://www.ru.nl/en/students/wellbeing/student-support/counsellors"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Student advisor"
+category = "other"
+summary = "Free advice from your programme's student advisor on study planning and study decisions."
+who = "Students"
+how = "Book an appointment with your programme's student advisor."
+source = "https://www.ru.nl/en/students/wellbeing/student-support/counsellors/student-advisor"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Confidential advisor"
+category = "other"
+summary = "Free private conversation with a confidential advisor about harassment, bullying, discrimination or study conflicts."
+who = "Students"
+how = "Contact a confidential advisor through Safe@RU."
+source = "https://www.ru.nl/en/students/wellbeing/student-support/counsellors/confidential-advisor"
+checked = 2026-12-31
+found_by = "script"

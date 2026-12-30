@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Vietnam
 
-**39 offers · 21 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**41 offers · 23 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
@@ -11,11 +11,13 @@ Press a school to see what it offers, sorted by field of study.
 - **[Hanoi University of Science and Technology](VN/hanoi-university-of-science-and-technology.md)** (Đại học Bách khoa Hà Nội) · 2 offers
 - **[Ho Chi Minh City University of Economics and Finance](VN/ho-chi-minh-city-university-of-economics-and-finance.md)** (Trường Đại học Kinh tế - Tài chính TP. HCM (UEF)) · 1 offer
 - **[Ho Chi Minh City University of Education](VN/ho-chi-minh-city-university-of-education.md)** (Trường Đại học Sư phạm Thành phố Hồ Chí Minh) · 1 offer
+- **[Ho Chi Minh City University of Industry and Trade](VN/ho-chi-minh-city-university-of-industry-and-trade.md)** · 1 offer
 - **[Ho Chi Minh City University of Technology and Education](VN/ho-chi-minh-city-university-of-technology-and-education.md)** (Trường Đại học Sư phạm Kỹ thuật TP.HCM) · 1 offer
 - **[Hoa Sen University](VN/hoa-sen-university.md)** (Trường Đại học Hoa Sen) · 3 offers, 1 software and subscriptions
 - **[HUTECH University](VN/hutech-university.md)** (Trường Đại học Công nghệ TP.HCM) · 1 offer
 - **[National Economics University](VN/national-economics-university.md)** (Đại học Kinh tế Quốc dân) · 1 offer, 1 software and subscriptions
 - **[Nha Trang University](VN/nha-trang-university.md)** (Trường Đại học Nha Trang) · 1 offer
+- **[Phan Chau Trinh University](VN/phan-chau-trinh-university.md)** · 1 offer
 - **[Phenikaa University](VN/phenikaa-university.md)** (Đại học Phenikaa) · 1 offer, 1 software and subscriptions
 - **[Posts and Telecommunications Institute of Technology](VN/posts-and-telecommunications-institute-of-technology.md)** (Học viện Công nghệ Bưu chính Viễn thông) · 2 offers, 1 software and subscriptions
 - **[RMIT University Vietnam](VN/rmit-university-vietnam.md)** (Đại học RMIT Việt Nam) · 7 offers, 3 software and subscriptions

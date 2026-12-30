@@ -1,0 +1,25 @@
+name = "Hong Kong Baptist University"
+country = "HK"
+website = "https://www.hkbu.edu.hk/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Office apps (Word, Excel, PowerPoint, Outlook) you can install on your own PC, Mac and phones at no extra cost."
+who = "Students and eligible staff"
+how = "Download and install the Microsoft 365 apps; the full online version is reached with your SSO ID."
+limits = "Installs on up to 5 machines (PC or Mac) and up to 5 mobile devices."
+source = "https://ito.hkbu.edu.hk/services/software-licensing/m365.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "ESET Internet Security"
+category = "software"
+summary = "Free antivirus and internet security software for students' own computers."
+who = "Current students"
+how = "Download and install ESET Internet Security using the ESET for Students link on the university page."
+limits = "One personally owned computer per student."
+source = "https://ito.hkbu.edu.hk/services/software-licensing/eset-for-student.html"
+checked = 2026-12-31
+found_by = "script"

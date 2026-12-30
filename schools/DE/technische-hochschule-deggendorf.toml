@@ -1,0 +1,13 @@
+name = "Technische Hochschule Deggendorf"
+country = "DE"
+website = "https://www.th-deg.de/"
+
+[[offers]]
+name = "Online courses (Virtuelle Hochschule Bayern)"
+category = "learning"
+summary = "Students get free, high-quality online courses from the Virtual University of Bavaria (vhb)."
+who = "Students"
+how = "Browse the vhb course programme at vhb.org."
+source = "https://www.th-deg.de/de/studierende/digitales-und-it-services"
+checked = 2026-12-31
+found_by = "script"

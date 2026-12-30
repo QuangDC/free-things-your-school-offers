@@ -3,7 +3,7 @@
 
 **Good for:** When yours breaks, or you never had one.
 
-652 offers · 531 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+655 offers · 534 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## United States · 449 schools
 
@@ -543,6 +543,12 @@
 - **University of Toronto**: [Laptops for students](https://library.utoronto.ca/use/service/technology-loans) 🤖
 - **University of Victoria**: [Laptops for students](https://www.uvic.ca/library/find-borrow/borrowing/index.php) 🤖, [Camera and equipment loans](https://www.uvic.ca/library/find-borrow/borrowing/index.php) 🤖
 - **École des Hautes Études Commerciales**: [Laptops for students](https://www.hec.ca/en/library/services/borrowing-ill) 🤖
+
+## Germany · 3 schools
+
+- **Eberhard Karls Universität Tübingen**: [PC pools](https://uni-tuebingen.de/einrichtungen/zentrum-fuer-datenverarbeitung/dienstleistungen/clients/software/) 🤖
+- **Pädagogische Hochschule Weingarten**: [MARS media device loan (Mediengeräte-Ausleihe)](https://www.ph-weingarten.de/de/hochschule/einrichtungen/it-und-medientechnik) 🤖
+- **Universität Bielefeld**: [MEDiS laptop first aid (Erste Hilfe für Laptops)](https://www.uni-bielefeld.de/einrichtungen/bits/index.xml) 🤖
 
 ## Ireland · 3 schools
 

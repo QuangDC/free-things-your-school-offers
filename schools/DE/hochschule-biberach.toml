@@ -1,0 +1,23 @@
+name = "Hochschule Biberach"
+country = "DE"
+website = "https://www.hochschule-biberach.de/"
+
+[[offers]]
+name = "HERDT Campus All-you-can-read"
+category = "learning"
+summary = "Unlimited free access to HERDT IT learning with films, exercises, tests and materials on 500+ IT topics."
+who = "All university members, including students"
+how = "Use HERDT Campus through the university IT centre (Rechenzentrum)."
+source = "https://www.hochschule-biberach.de/hochschule/einrichtungen/rechenzentrum"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Book delivery (Buchlieferdienst)"
+category = "library"
+summary = "Free exchange and delivery of media between the HBC library and the vocational school library (Mediothek)."
+who = "Library users, including students"
+how = "Request items through the HBC library's book delivery service."
+source = "https://www.hochschule-biberach.de/hochschule/einrichtungen/bibliothek"
+checked = 2026-12-31
+found_by = "script"

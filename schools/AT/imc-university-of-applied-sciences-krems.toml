@@ -1,0 +1,32 @@
+name = "IMC University of Applied Sciences Krems"
+country = "AT"
+website = "https://www.imc.ac.at/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office package, free for students, usable on up to five devices."
+who = "Students and staff"
+how = "Use your IMC Krems e-mail address."
+limits = "Up to 5 devices (PC, Mac, tablet or smartphone)."
+source = "https://www.imc.ac.at/en/services/services-for-students/it-services/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Microsoft Windows"
+category = "software"
+summary = "Microsoft Windows operating system, free for students and staff."
+who = "Students and staff"
+source = "https://www.imc.ac.at/en/services/services-for-students/it-services/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Cloud storage (1 TB)"
+category = "storage"
+summary = "One terabyte of free cloud storage space that comes with your IMC Krems mailbox."
+who = "Students and staff"
+source = "https://www.imc.ac.at/en/services/services-for-students/it-services/"
+checked = 2026-12-31
+found_by = "script"

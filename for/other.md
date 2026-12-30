@@ -3,7 +3,7 @@
 
 **Good for:** Wi-Fi, laundry, child care and other things that fit nowhere else.
 
-174 offers · 122 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+188 offers · 132 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## United States · 87 schools
 
@@ -123,6 +123,10 @@
 - **University of Sheffield**: [Professional and academic software access](https://sheffield.ac.uk/it-services/prospective-students) 🤖
 - **University of Sussex**: [Windows 10 Education](https://www.sussex.ac.uk/its/services/software) 🤖
 
+## Austria · 1 school
+
+- **Medizinische Universität Wien**: [Think-cell](https://www.meduniwien.ac.at/web/studierende/service-center/it-services-fuer-studierende/softwarebestellung/) 🤖, [Eye-Able](https://www.meduniwien.ac.at/web/studierende/service-center/it-services-fuer-studierende/softwarebestellung/) 🤖
+
 ## Canada · 7 schools
 
 - **Conestoga College**: [Bluebeam Revu](https://it.conestogac.on.ca/downloads) 🤖, [QuickBooks Online](https://it.conestogac.on.ca/downloads) 🤖
@@ -133,14 +137,35 @@
 - **University of Toronto**: [Kurzweil 3000](https://www.dlsph.utoronto.ca/students/current-students/student-resources/software-for-students/) 🤖
 - **Wilfrid Laurier University**: [Namecoach](https://students.wlu.ca/campus-services/tech-services/software/index.html) 🤖
 
-## Hong Kong · 1 school
+## Germany · 5 schools
 
+- **Evangelische Hochschule Bochum**: [Citavi](https://www.evh-bochum.de/hochschulrechenzentrum.html) 🤖
+- **Hochschule Osnabrück**: [NetCase](https://www.hs-osnabrueck.de/servicedesk/weitere-it-dienste/) 🤖
+- **Hochschule Wismar**: [DATEV Students online](https://www.hs-wismar.de/hochschule/einrichtungen/itsmz/it-info/) 🤖, [Citavi](https://www.hs-wismar.de/hochschule/einrichtungen/itsmz/it-info/) 🤖
+- **Katholische Hochschule Freiburg**: [Citavi](https://www.kh-freiburg.de/de/hochschule/it-abteilung) 🤖
+- **Nordakademie**: [Citavi](https://www.nordakademie.de/deine-nordakademie/bibliothek/) 🤖
+
+## Hong Kong · 2 schools
+
+- **Hong Kong Baptist University**: [ESET Internet Security](https://ito.hkbu.edu.hk/services/software-licensing/eset-for-student.html) 🤖
 - **The University of Hong Kong**: [Zoom video conferencing](https://commoncore.hku.hk/teaching/digital-tools/) 🤖
+
+## Netherlands · 1 school
+
+- **Radboud University**: [Student counsellor](https://www.ru.nl/en/students/wellbeing/student-support/counsellors) 🤖, [Student advisor](https://www.ru.nl/en/students/wellbeing/student-support/counsellors/student-advisor) 🤖, [Confidential advisor](https://www.ru.nl/en/students/wellbeing/student-support/counsellors/confidential-advisor) 🤖
 
 ## New Zealand · 2 schools
 
 - **Open Polytechnic**: [Helperbird assistive technology browser tool](https://www.openpolytechnic.ac.nz/current-students/open-polytechnic-online/assistive-technology-tools/) 🤖
 - **University of Auckland**: [Google Workspace](https://www.auckland.ac.nz/en/students/digital-tools-support/software-storage/software-applications-students.html) 🤖
+
+## Singapore · 1 school
+
+- **Singapore Polytechnic**: [Software (SP software list)](https://www.sp.edu.sg/student-services/it-services) 🤖
+
+## Switzerland · 1 school
+
+- **University of Teacher Education in Special Needs (HfH)**: [Lucidspark](https://www.hfh.ch/studierendenportal/werkzeuge/software) 🤖
 
 ## Vietnam · 3 schools
 

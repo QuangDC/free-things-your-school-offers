@@ -1,0 +1,14 @@
+name = "Södertörn University"
+country = "SE"
+website = "http://www.sh.se/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Word, Excel, PowerPoint and OneDrive cloud storage, free for students during their studies."
+who = "Students"
+how = "Log in with your SH account at m365.cloud.microsoft; install the apps from the apps page."
+limits = "Available during your studies"
+source = "https://www.sh.se/student/hur-gor-jag/office-365"
+checked = 2026-12-31
+found_by = "script"

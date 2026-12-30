@@ -3,7 +3,7 @@
 
 **Good for:** Writing code, putting a site or app online, practising cloud and databases.
 
-100 offers · 30 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+101 offers · 31 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -115,6 +115,10 @@
 ## Canada · 1 school
 
 - **British Columbia Institute of Technology**: [VMware](https://www.bcit.ca/it-services/for-students/student-discounts/) 🤖
+
+## Germany · 1 school
+
+- **Hochschule Wismar**: [Microsoft Azure Dev Tools for Teaching](https://www.hs-wismar.de/hochschule/einrichtungen/itsmz/it-info/software-und-lizenzen/microsoft-azure-dev-tools-for-teaching/) 🤖
 
 ## Ireland · 1 school
 

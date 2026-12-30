@@ -1,0 +1,13 @@
+name = "Hochschule Coburg"
+country = "DE"
+website = "http://www.hs-coburg.de/"
+
+[[offers]]
+name = "FollowMe print system (Drucksystem)"
+category = "printing"
+summary = "FollowMe printing system offered by the IT centre; the page says the IT centre offer is free for students."
+who = "Students"
+how = "Ask the IT service or see the student portal mycampus."
+source = "https://www.hs-coburg.de/hochschule/organisation/servicestellen/it-zentrum/"
+checked = 2026-12-31
+found_by = "script"

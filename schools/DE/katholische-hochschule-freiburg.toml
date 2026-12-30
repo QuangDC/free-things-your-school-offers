@@ -1,0 +1,24 @@
+name = "Katholische Hochschule Freiburg"
+country = "DE"
+website = "https://www.kh-freiburg.de/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Office 365 Pro for studies, with online Microsoft services and Office installed on a private computer."
+who = "Students of KH Freiburg"
+how = "Available through the IT department of the university"
+limits = "Stated for the duration of your studies"
+source = "https://www.kh-freiburg.de/de/hochschule/it-abteilung"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Citavi"
+category = "software"
+summary = "Reference and literature management tool that also helps plan and organise a scientific thesis."
+who = "All students of KH Freiburg"
+how = "Available through the university IT department"
+source = "https://www.kh-freiburg.de/de/hochschule/it-abteilung"
+checked = 2026-12-31
+found_by = "script"

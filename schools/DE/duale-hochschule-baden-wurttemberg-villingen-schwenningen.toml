@@ -1,0 +1,23 @@
+name = "Duale Hochschule Baden-Württemberg Villingen-Schwenningen"
+country = "DE"
+website = "https://www.dhbw-vs.de/"
+
+[[offers]]
+name = "MATLAB"
+category = "software"
+summary = "MATLAB and Simulink through a campus contract, free for DHBW students to use."
+who = "Students of DHBW Villingen-Schwenningen"
+how = "Download and activation key are on the IT Service pages on Moodle."
+source = "https://www.dhbw-vs.de/en/about-us/central-departments/it-service-center/software-24610139.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Office 365 Education online version with Word, Excel, PowerPoint, OneNote and Teams."
+who = "Students of DHBW Villingen-Schwenningen"
+limits = "Online version."
+source = "https://www.dhbw-vs.de/en/about-us/central-departments/it-service-center/software-24610139.html"
+checked = 2026-12-31
+found_by = "script"

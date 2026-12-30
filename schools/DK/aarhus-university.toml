@@ -1,0 +1,13 @@
+name = "Aarhus University"
+country = "DK"
+website = "https://www.au.dk/"
+
+[[offers]]
+name = "Career Center services (Aarhus BSS)"
+category = "career"
+summary = "Career counsellors help with CV, job applications and career planning, and the Center hosts company meet-up events."
+who = "Students at Aarhus BSS"
+how = "Contact the Career Center at Aarhus BSS"
+source = "https://bss.au.dk/en/programmes/study-environment-and-student-life/future-and-career"
+checked = 2026-12-31
+found_by = "script"

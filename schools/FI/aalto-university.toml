@@ -1,0 +1,12 @@
+name = "Aalto University"
+country = "FI"
+website = "https://www.aalto.fi/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Office programs such as Word, Excel and PowerPoint for your own computer, tablet and phone."
+who = "Aalto students"
+source = "https://www.aalto.fi/en/it-services"
+checked = 2026-12-31
+found_by = "script"

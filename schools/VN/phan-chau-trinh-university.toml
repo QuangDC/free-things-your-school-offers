@@ -1,0 +1,14 @@
+name = "Phan Chau Trinh University"
+country = "VN"
+website = "https://pctu.edu.vn/"
+
+[[offers]]
+name = "Psychological counselling room"
+category = "health"
+summary = "Free counselling room run by the Faculty of Psychology for mental health and personal development."
+who = "Students, lecturers and staff"
+how = "Register using the online form linked in the news article."
+limits = "Mon–Sat, mornings 08:30–11:00 and afternoons 14:00–16:00."
+source = "https://pctu.edu.vn/en/pctu-launches-its-psychological-counseling-room.html"
+checked = 2026-12-31
+found_by = "script"

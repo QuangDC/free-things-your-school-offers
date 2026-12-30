@@ -1,0 +1,14 @@
+name = "Technische Hochschule Mittelhessen"
+country = "DE"
+website = "https://www.thm.de/"
+
+[[offers]]
+name = "SPSS"
+category = "software"
+summary = "IBM SPSS Statistics licence for THM members; network licences are free and home use is included."
+who = "THM members incl. students"
+how = "Install via the THM IT licence page; send content questions to your course leader."
+limits = "Non-commercial use only; up to two installs; no use by third parties."
+source = "https://www.thm.de/its/it-lizenzmanagement/softwareangebot/ibm-spss.html"
+checked = 2026-12-31
+found_by = "script"

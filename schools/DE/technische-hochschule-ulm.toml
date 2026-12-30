@@ -1,0 +1,24 @@
+name = "Technische Hochschule Ulm"
+country = "DE"
+website = "https://www.thu.de/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "cloud"
+summary = "OneDrive cloud storage included free with Office 365 for THU students."
+who = "Students"
+how = "Log in at office.com with your user principal name (UPN)."
+source = "https://www.thu.de/studium/im-studium/it-dienste"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "MathWorks free online courses (Kostenlose Online-Kurse)"
+category = "learning"
+summary = "Short free online MATLAB and Simulink courses, such as MATLAB Onramp, offered under the THU licence."
+who = "Students, professors and staff"
+how = "Open the course pages linked from the THU page; some need a login."
+limits = "Login required for some courses."
+source = "https://www.thu.de/studium/im-studium/it-dienste"
+checked = 2026-12-31
+found_by = "script"

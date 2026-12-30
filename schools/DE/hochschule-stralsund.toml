@@ -1,0 +1,14 @@
+name = "Hochschule Stralsund"
+country = "DE"
+website = "https://www.hochschule-stralsund.de/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office apps that students can install on their private devices at no cost."
+who = "Enrolled students (and staff)"
+how = "Create a Microsoft account through the university offer (age check at setup), then install on your devices."
+limits = "Only while you are a member of the university; up to 5 devices."
+source = "https://www.hochschule-stralsund.de/host/einrichtungen-und-verwaltung/zentrum-fuer-informations-und-kommunikationstechnik/"
+checked = 2026-12-31
+found_by = "script"

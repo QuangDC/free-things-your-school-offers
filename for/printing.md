@@ -3,7 +3,7 @@
 
 **Good for:** Paper pages, posters and 3D prints.
 
-155 offers · 153 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+157 offers · 155 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## United States · 132 schools
 
@@ -164,6 +164,10 @@
 - **Simon Fraser University**: [Surrey fabricommons makerspace](https://www.sfu.ca/surrey/news-and-events/news-all/campus-news-and-updates/stitching-together-sustainability-and-innovation-at-sfu-surrey-s/)
 - **Toronto Metropolitan University**: [Makerspace and 3D printing](https://library.torontomu.ca/dmelab/home/3dprinting/) 🤖
 
+## Germany · 1 school
+
+- **Hochschule Coburg**: [FollowMe print system (Drucksystem)](https://www.hs-coburg.de/hochschule/organisation/servicestellen/it-zentrum/) 🤖
+
 ## Ireland · 2 schools
 
 - **University College Cork**: [Library 3D printing](https://libguides.ucc.ie/3D-printing)
@@ -173,6 +177,10 @@
 
 - **Massey University**: [Library printing, copying and scanning](https://www.massey.ac.nz/study/library/campus-libraries-and-off-campus-library-services/wellington-campus-library-services/)
 - **University of Waikato**: [Free printing](https://www.waikato.ac.nz/students/support-services/student-ict/printing/) 🤖
+
+## Norway · 1 school
+
+- **Oslo National Academy of the Arts**: [Printing quota (gratiskvota)](https://khio.no/intranett/for-studenter/it-for-studentar) 🤖
 
 ## Vietnam · 2 schools
 

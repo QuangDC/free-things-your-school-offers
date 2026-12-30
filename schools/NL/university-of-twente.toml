@@ -1,0 +1,14 @@
+name = "University of Twente"
+country = "NL"
+website = "https://www.utwente.nl/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Word, Excel, PowerPoint, Outlook and more in one package, installable on 5 devices."
+who = "UT students"
+how = "Log in at portal.office.com with your UT email address and download from Apps."
+limits = "Power BI Pro and Visio need a paid single-user licence. Needs an active UT login."
+source = "https://www.utwente.nl/en/service-portal/hardware-software-network/software/microsoft-office-365-for-students-and-employees"
+checked = 2026-12-31
+found_by = "script"

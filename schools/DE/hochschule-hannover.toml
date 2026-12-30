@@ -1,0 +1,14 @@
+name = "Hochschule Hannover"
+country = "DE"
+website = "https://www.hs-hannover.de/"
+
+[[offers]]
+name = "IT-Handbücher (IT handbooks)"
+category = "library"
+summary = "Campus-licensed IT handbooks covering more than 500 IT topics, which members can download free of charge."
+who = "University members, including students"
+how = "Find the book in the library catalogue and download it"
+limits = "Only books listed in the library catalogue"
+source = "https://www.hs-hannover.de/ueber-uns/organisation/bibliothek/services/it-handbuecher"
+checked = 2026-12-31
+found_by = "script"

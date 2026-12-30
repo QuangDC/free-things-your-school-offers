@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # United Kingdom
 
-**366 offers · 93 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**367 offers · 94 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
@@ -56,6 +56,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[University of Aberdeen](GB/university-of-aberdeen.md)** · 4 offers, 1 software and subscriptions
 - **[University of Bath](GB/university-of-bath.md)** · 7 offers, 6 software and subscriptions
 - **[University of Bolton](GB/university-of-bolton.md)** · 2 offers
+- **[University of Brighton](GB/university-of-brighton.md)** · 1 offer, 1 software and subscriptions
 - **[University of Bristol](GB/university-of-bristol.md)** · 4 offers, 3 software and subscriptions
 - **[University of Cambridge](GB/university-of-cambridge.md)** · 7 offers, 3 software and subscriptions
 - **[University of Chester](GB/university-of-chester.md)** · 7 offers, 4 software and subscriptions

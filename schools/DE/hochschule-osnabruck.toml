@@ -1,0 +1,13 @@
+name = "Hochschule Osnabrück"
+country = "DE"
+website = "https://www.hs-osnabrueck.de/"
+
+[[offers]]
+name = "NetCase"
+category = "cloud"
+summary = "University file sync and share service, similar to Dropbox or OneDrive, for storing and sharing files securely."
+who = "Students and all university members"
+how = "Log in with your central user ID; see the service portal knowledge base."
+source = "https://www.hs-osnabrueck.de/servicedesk/weitere-it-dienste/"
+checked = 2026-12-31
+found_by = "script"

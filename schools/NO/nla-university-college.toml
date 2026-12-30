@@ -1,0 +1,25 @@
+name = "NLA University College"
+country = "NO"
+website = "http://www.nla.no/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Office programs and cloud storage for students, installable on up to five devices or usable in the browser."
+who = "NLA students"
+how = "Log in at office.com with your student number@nla.no and personal password."
+limits = "Outlook email and calendar are not included. Access ends 60 days after graduation."
+source = "https://www.nla.no/en/for-students/it-services-and-tools/networking-and-software"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "OneDrive cloud storage"
+category = "storage"
+summary = "1 TB of cloud storage in OneDrive for students to store and share documents."
+who = "NLA students"
+how = "Included with the Office 365 login."
+limits = "1 TB. Access is removed 60 days after graduation, so download important files first."
+source = "https://www.nla.no/en/for-students/it-services-and-tools/networking-and-software"
+checked = 2026-12-31
+found_by = "script"

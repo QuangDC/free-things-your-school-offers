@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Canada
 
-**184 offers · 61 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**185 offers · 62 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
@@ -16,6 +16,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[Centennial College](CA/centennial-college.md)** · 1 offer
 - **[College of New Caledonia](CA/college-of-new-caledonia.md)** · 4 offers, 1 software and subscriptions
 - **[College of the Rockies](CA/college-of-the-rockies.md)** · 2 offers, 1 software and subscriptions
+- **[Columbia College](CA/columbia-college.md)** · 1 offer
 - **[Concordia University](CA/concordia-university.md)** · 3 offers, 1 software and subscriptions
 - **[Concordia University College of Alberta](CA/concordia-university-college-of-alberta.md)** · 2 offers
 - **[Conestoga College](CA/conestoga-college.md)** · 6 offers, 4 software and subscriptions

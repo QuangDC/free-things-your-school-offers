@@ -1,0 +1,35 @@
+name = "Hochschule Wismar"
+country = "DE"
+website = "http://www.hs-wismar.de/"
+
+[[offers]]
+name = "DATEV Students online"
+category = "software"
+summary = "Free access to DATEV accounting software for students and lecturers of the university."
+who = "Students and lecturers"
+how = "Register yourself on the DATEV Students online website (datev.de/students)."
+source = "https://www.hs-wismar.de/hochschule/einrichtungen/itsmz/it-info/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Citavi"
+category = "software"
+summary = "Reference and literature management software, with a free campus licence from the university for academic writing."
+who = "Students and staff"
+how = "Register and download the software via www.citavi.com/hs-wismar."
+limits = "Use is voluntary; the university takes no responsibility for how the vendor handles data."
+source = "https://www.hs-wismar.de/hochschule/einrichtungen/itsmz/it-info/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Microsoft Azure Dev Tools for Teaching"
+category = "software"
+summary = "Free Microsoft software for teaching and research, such as Visual Studio and Visio, through Microsoft's teaching programme."
+who = "Students and lecturers"
+how = "Sign up with a personal account and verify it with your university email address."
+limits = "Only for academic training and research. Only @hs-wismar.de or @stud.hs-wismar.de addresses accepted."
+source = "https://www.hs-wismar.de/hochschule/einrichtungen/itsmz/it-info/software-und-lizenzen/microsoft-azure-dev-tools-for-teaching/"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,14 @@
+name = "Jönköping University"
+country = "SE"
+website = "https://www.ju.se/"
+
+[[offers]]
+name = "Microsoft programs (Fria programvaror)"
+category = "software"
+summary = "Several Microsoft programs that students can download and use free of charge."
+who = "Students"
+how = "Use the software download link on the JU IT support page."
+limits = "Only several of Microsoft's programs are offered."
+source = "https://student.ju.se/it"
+checked = 2026-12-31
+found_by = "script"

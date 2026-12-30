@@ -1,0 +1,14 @@
+name = "Ho Chi Minh City University of Industry and Trade"
+country = "VN"
+website = "https://huit.edu.vn/"
+
+[[offers]]
+name = "Periodic health checkup (khám sức khỏe định kỳ)"
+category = "health"
+summary = "A free periodic health checkup for HUIT students, held each year under a school announcement."
+who = "Students of HUIT"
+how = "Follow the school health checkup notices for the schedule"
+limits = "Dates follow the 2026 checkup schedule, which the school adjusted"
+source = "https://huit.edu.vn/current-students"
+checked = 2026-12-31
+found_by = "script"

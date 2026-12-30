@@ -1,0 +1,14 @@
+name = "Hochschule für Musik Trossingen"
+country = "DE"
+website = "https://www.hfm-trossingen.de/"
+
+[[offers]]
+name = "Counselling (Psychotherapeutische Beratungsstelle)"
+category = "health"
+summary = "Free psychotherapy counselling for study-related and personal problems, such as exam anxiety, run by the Studierendenwerk."
+who = "Students"
+how = "Phone 07071/253960, Mon–Fri 08:45–12:15."
+limits = "Based in Tübingen; confidential."
+source = "https://www.hfm-trossingen.de/infothek/beratung"
+checked = 2026-12-31
+found_by = "script"

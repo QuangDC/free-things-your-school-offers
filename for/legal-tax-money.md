@@ -3,7 +3,7 @@
 
 **Good for:** Trouble with a landlord, a contract, a tax form or a bill.
 
-119 offers · 108 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+121 offers · 110 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -125,9 +125,11 @@
 - **University of Toronto**: [Downtown Legal Services](https://jackmanlaw.utoronto.ca/dls/about-us), [U of T Free Store](https://www.fs.utoronto.ca/sustainability/free-store/), [UTSU tax clinics](https://www.utsu.ca/)
 - **University of Waterloo**: [Student Legal Protection Program](https://wusa.ca/wusa-101-free-legal-services-for-students/)
 
-## Germany · 1 school
+## Germany · 3 schools
 
+- **Hochschule für Musik Detmold**: [Legal first consultation (Rechtliche Erstberatung)](https://www.hfm-detmold.de/beratung/hilfe/) 🤖
 - **Technical University of Munich**: [Student legal advisory service](https://www.studierendenwerk-muenchen-oberbayern.de/en/advice-and-counselling/legal-advisory-service/)
+- **Universität Bayreuth**: [Legal advice (Kostenlose Rechtsberatung)](https://www.uni-bayreuth.de/services-studierende) 🤖
 
 ## New Zealand · 1 school
 

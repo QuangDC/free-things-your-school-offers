@@ -3,7 +3,7 @@
 
 **Good for:** Groceries and meals when money is short.
 
-349 offers · 340 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+350 offers · 341 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## United States · 304 schools
 
@@ -365,3 +365,7 @@
 ## New Zealand · 1 school
 
 - **University of Otago**: [Student association breakfast](https://www.ousa.org.nz/clubsandsocs/services/cuddle-fix-2)
+
+## Norway · 1 school
+
+- **University of Agder**: [Student breakfast (Gratis studentfrokost)](https://www.uia.no/studier/for-studenter/arrangementer/studentfrokost-krs-12-januar.html) 🤖

@@ -1,0 +1,35 @@
+name = "Eberhard Karls Universität Tübingen"
+country = "DE"
+website = "https://www.uni-tuebingen.de/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Full Microsoft Office 365 Plus package for enrolled students, free to install on private computers and phones."
+who = "Students enrolled at Tübingen"
+how = "Download via the bildung365.de portal, choosing Universität Tübingen, then set an account name and password."
+limits = "Up to 5 PCs or Macs and 5 mobile devices; personal use only; ends when you are deregistered; downloads open at semester start."
+source = "https://uni-tuebingen.de/einrichtungen/zentrum-fuer-datenverarbeitung/dienstleistungen/clients/software/microsoft-office-365-plus/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "MATLAB"
+category = "software"
+summary = "MATLAB and Simulink with all education toolboxes, as a free individual licence for home computers."
+who = "Students and enrolled doctoral students"
+how = "Download from the MathWorks portal for Tübingen and create a MathWorks account during installation."
+limits = "Individual licence tied to one MathWorks account; must be reactivated every year by 31 March; ends when you leave the university."
+source = "https://uni-tuebingen.de/einrichtungen/zentrum-fuer-datenverarbeitung/dienstleistungen/clients/software/matlab-einzelplatzlizenz/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "PC pools"
+category = "hardware"
+summary = "University computer pools where students can use computers and software for free."
+who = "Students and staff"
+how = "Use the university PC pools on campus."
+source = "https://uni-tuebingen.de/einrichtungen/zentrum-fuer-datenverarbeitung/dienstleistungen/clients/software/"
+checked = 2026-12-31
+found_by = "script"

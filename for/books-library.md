@@ -3,7 +3,7 @@
 
 **Good for:** Textbooks, articles and databases you would otherwise pay for.
 
-26 offers · 26 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+29 offers · 29 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## United States · 9 schools
 
@@ -28,6 +28,12 @@
 
 - **St. Paul University**: [Mango Languages online courses via library](https://ustpaul.ca/en/jean-leon-allie-library-and-archives/) 🤖
 - **University of Toronto**: [UTSU Little Library textbook lending](https://www.utsu.ca/little-library/)
+
+## Germany · 3 schools
+
+- **Hochschule Biberach**: [Book delivery (Buchlieferdienst)](https://www.hochschule-biberach.de/hochschule/einrichtungen/bibliothek) 🤖
+- **Hochschule Hannover**: [IT-Handbücher (IT handbooks)](https://www.hs-hannover.de/ueber-uns/organisation/bibliothek/services/it-handbuecher) 🤖
+- **Ludwig-Maximilians-Universität München**: [University library e-media (UB E-Medien)](https://www.lmu.de/de/workspace-fuer-studierende/) 🤖
 
 ## New Zealand · 1 school
 

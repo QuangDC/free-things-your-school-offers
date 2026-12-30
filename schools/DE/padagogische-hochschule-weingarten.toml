@@ -1,0 +1,14 @@
+name = "Pädagogische Hochschule Weingarten"
+country = "DE"
+website = "http://www.ph-weingarten.de/"
+
+[[offers]]
+name = "MARS media device loan (Mediengeräte-Ausleihe)"
+category = "hardware"
+summary = "Borrow media devices for teaching, research and study through the online MARS booking system, free of charge."
+who = "Students and lecturers"
+how = "Reserve and borrow online through the MARS system; FAQ and short guides are on the page."
+limits = "For teaching, research and study use (for example thesis projects)."
+source = "https://www.ph-weingarten.de/de/hochschule/einrichtungen/it-und-medientechnik"
+checked = 2026-12-31
+found_by = "script"

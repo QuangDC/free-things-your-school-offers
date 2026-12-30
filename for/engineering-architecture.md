@@ -3,7 +3,7 @@
 
 **Good for:** Drawing and testing parts and buildings, making prototypes.
 
-178 offers · 124 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+182 offers · 128 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -147,8 +147,11 @@
 - **University of Toronto**: [Autodesk engineering software](https://orientation.engsci.utoronto.ca/free-software-from-u-of-t/) 🤖, [ArcGIS](https://www.dlsph.utoronto.ca/students/current-students/student-resources/software-for-students/) 🤖
 - **University of Western Ontario**: [MATLAB for personal computers](https://ssts.uwo.ca/students/software-for-students.html) 🤖
 
-## Germany · 1 school
+## Germany · 4 schools
 
+- **Duale Hochschule Baden-Württemberg Heidenheim**: [MATLAB](https://www.heidenheim.dhbw.de/service-einrichtungen/it-service-center) 🤖
+- **Duale Hochschule Baden-Württemberg Villingen-Schwenningen**: [MATLAB](https://www.dhbw-vs.de/en/about-us/central-departments/it-service-center/software-24610139.html) 🤖
+- **Eberhard Karls Universität Tübingen**: [MATLAB](https://uni-tuebingen.de/einrichtungen/zentrum-fuer-datenverarbeitung/dienstleistungen/clients/software/matlab-einzelplatzlizenz/) 🤖
 - **Technical University of Munich**: [Campus-licensed software (Microsoft, MATLAB, anti-virus)](https://www.tum.de/en/news-and-events/all-news/press-releases/details/34279) 🤖
 
 ## Ireland · 3 schools
@@ -164,3 +167,7 @@
 ## Mexico · 1 school
 
 - **National Autonomous University of Mexico**: [MATLAB for the UNAM community](https://www.tic.unam.mx/2019/08/26/matlab-disponible-para-comunidad-unam/)
+
+## Singapore · 1 school
+
+- **Ngee Ann Polytechnic**: [Makers' Academy makerspace](https://www.np.edu.sg/student-life/the-sandbox-technology-innovation-entrepreneurship/makers-academy) 🤖

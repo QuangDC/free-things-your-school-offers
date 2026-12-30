@@ -1,0 +1,13 @@
+name = "Technische Universität Berlin"
+country = "DE"
+website = "https://www.tu.berlin/"
+
+[[offers]]
+name = "TubCloud"
+category = "storage"
+summary = "TU Berlin's own cloud storage for files, music and photos, synced across devices, with a built-in shared editor."
+who = "Students"
+how = "Log in with your TUB account via the tubCloud link on the TU Berlin IT services page."
+source = "https://www.tu.berlin/en/studying/organizing-your-studies/it-services"
+checked = 2026-12-31
+found_by = "script"

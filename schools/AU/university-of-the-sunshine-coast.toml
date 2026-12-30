@@ -1,0 +1,13 @@
+name = "University of the Sunshine Coast"
+country = "AU"
+website = "https://www.unisc.edu.au/"
+
+[[offers]]
+name = "Industry certifications (Google, Microsoft, Cisco)"
+category = "learning"
+summary = "Industry certifications and badges from Google, Microsoft and Cisco built into the technology programs."
+who = "Students in technology programs"
+how = "Included in your program."
+source = "https://www.unisc.edu.au/study/courses-and-programs/technology"
+checked = 2026-12-31
+found_by = "script"

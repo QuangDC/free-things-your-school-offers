@@ -1,0 +1,13 @@
+name = "Nordakademie"
+country = "DE"
+website = "http://www.nordakademie.de/"
+
+[[offers]]
+name = "Citavi"
+category = "software"
+summary = "Reference management software (Citavi and Citavi Web) given to all students through the campus licence."
+who = "Students and lecturers"
+limits = "Campus licence offered by the NORDAKADEMIE library."
+source = "https://www.nordakademie.de/deine-nordakademie/bibliothek/"
+checked = 2026-12-31
+found_by = "script"

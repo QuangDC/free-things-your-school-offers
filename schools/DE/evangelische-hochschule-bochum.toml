@@ -1,0 +1,25 @@
+name = "Evangelische Hochschule Bochum"
+country = "DE"
+website = "https://www.evh-bochum.de/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free university Microsoft 365 account for Teams and other online Microsoft services."
+who = "Students (and university members)"
+how = "Register using the university's Microsoft 365 guide for students (PDF on the IT page)."
+limits = "Only for online services; separate from the paid offline Office package."
+source = "https://www.evh-bochum.de/hochschulrechenzentrum.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Citavi"
+category = "software"
+summary = "Reference manager for literature, notes and writing papers, free through the campus licence."
+who = "Students and staff"
+how = "Campus licence information is on the EvH Bochum IT pages (PDF)."
+limits = "Only while you study or work at EvH Bochum."
+source = "https://www.evh-bochum.de/hochschulrechenzentrum.html"
+checked = 2026-12-31
+found_by = "script"

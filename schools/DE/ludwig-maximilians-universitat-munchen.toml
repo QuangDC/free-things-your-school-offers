@@ -1,0 +1,13 @@
+name = "Ludwig-Maximilians-Universität München"
+country = "DE"
+website = "http://www.lmu.de/"
+
+[[offers]]
+name = "University library e-media (UB E-Medien)"
+category = "library"
+summary = "Free access to e-journals, databases, e-books and other e-media from the university library."
+who = "LMU students"
+how = "Log in with the UB E-Medien login."
+source = "https://www.lmu.de/de/workspace-fuer-studierende/"
+checked = 2026-12-31
+found_by = "script"

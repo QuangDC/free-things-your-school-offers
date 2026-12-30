@@ -1,0 +1,13 @@
+name = "Universität Bielefeld"
+country = "DE"
+website = "https://www.uni-bielefeld.de/"
+
+[[offers]]
+name = "MEDiS laptop first aid (Erste Hilfe für Laptops)"
+category = "hardware"
+summary = "Free first-aid help for laptop problems such as lost data or a black screen."
+who = "Students"
+how = "Go to the BITS advice desk in the Studierenden Service Center."
+source = "https://www.uni-bielefeld.de/einrichtungen/bits/index.xml"
+checked = 2026-12-31
+found_by = "script"

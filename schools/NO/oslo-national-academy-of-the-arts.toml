@@ -1,0 +1,14 @@
+name = "Oslo National Academy of the Arts"
+country = "NO"
+website = "http://www.khio.no/"
+
+[[offers]]
+name = "Printing quota (gratiskvota)"
+category = "printing"
+summary = "Students get a free monthly printing and copying quota of 50 kr; higher use is billed."
+who = "KHiO students"
+how = "Print or copy on school printers with your student login."
+limits = "Quota is 50 kr per month. Above it, students are invoiced quarterly."
+source = "https://khio.no/intranett/for-studenter/it-for-studentar"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,23 @@
+name = "Medizinische Universität Wien"
+country = "AT"
+website = "https://www.meduniwien.ac.at/"
+
+[[offers]]
+name = "Think-cell"
+category = "software"
+summary = "Chart and presentation software given free to MedUni Wien students through the ACOmarket student shop."
+who = "Students"
+how = "Log in to the ACOmarket Student Shop and choose Medizinische Universität Wien."
+source = "https://www.meduniwien.ac.at/web/studierende/service-center/it-services-fuer-studierende/softwarebestellung/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Eye-Able"
+category = "software"
+summary = "Software given free to MedUni Wien students through the ACOmarket student shop."
+who = "Students"
+how = "Log in to the ACOmarket Student Shop and choose Medizinische Universität Wien."
+source = "https://www.meduniwien.ac.at/web/studierende/service-center/it-services-fuer-studierende/softwarebestellung/"
+checked = 2026-12-31
+found_by = "script"

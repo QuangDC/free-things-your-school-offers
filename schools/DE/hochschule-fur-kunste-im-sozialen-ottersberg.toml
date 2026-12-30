@@ -1,0 +1,13 @@
+name = "Hochschule für Künste im Sozialen, Ottersberg"
+country = "DE"
+website = "https://www.hks-ottersberg.de/"
+
+[[offers]]
+name = "Culture semester ticket (Kultursemesterticket)"
+category = "culture"
+summary = "Free entry to theatres, museums and independent stages in Bremen."
+who = "Students"
+how = "Use the Kultursemesterticket (see the Arts and Community study page)."
+source = "https://www.hks-ottersberg.de/studium/Arts-and-community/"
+checked = 2026-12-31
+found_by = "script"

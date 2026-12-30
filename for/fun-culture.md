@@ -3,7 +3,7 @@
 
 **Good for:** Cheap ways to have a good weekend.
 
-47 offers · 39 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+49 offers · 41 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## United States · 26 schools
 
@@ -53,6 +53,14 @@
 
 - **McGill University**: [Bookable music jam space](https://www.mcgill.ca/student-accounts/tuition-fees/fee-descriptions)
 - **University of British Columbia**: [Museum of Anthropology admission](https://moa.ubc.ca/faq/)
+
+## Denmark · 1 school
+
+- **University of Southern Denmark**: [SDU Culture Club](https://www.sdu.dk/en/students) 🤖
+
+## Germany · 1 school
+
+- **Hochschule für Künste im Sozialen, Ottersberg**: [Culture semester ticket (Kultursemesterticket)](https://www.hks-ottersberg.de/studium/Arts-and-community/) 🤖
 
 ## Japan · 1 school
 

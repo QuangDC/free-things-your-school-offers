@@ -1,0 +1,14 @@
+name = "Hochschule Neubrandenburg"
+country = "DE"
+website = "https://www.hs-nb.de/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Full Office 365 for university members, which can be installed on personal devices and used at home."
+who = "Members of Hochschule Neubrandenburg, including students"
+how = "Obtain through the portal linked on the page."
+limits = "Software is split across two portals for licence reasons."
+source = "https://www.hs-nb.de/zimt/it-dienste/basis-dienste/windows-und-office-software/"
+checked = 2026-12-31
+found_by = "script"

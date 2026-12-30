@@ -1,0 +1,14 @@
+name = "Rheinische Hochschule Köln"
+country = "DE"
+website = "https://www.rh-koeln.de/"
+
+[[offers]]
+name = "Psychosocial counselling (Psychosoziale Beratung)"
+category = "health"
+summary = "Free confidential counselling and study coaching for personal, social or study-related challenges, in person, by phone, Zoom or email."
+who = "All enrolled students of RH Köln"
+how = "Contact the Sozialer Dienst (social service) in person, by phone, via Zoom or by email."
+limits = "Talks are held by arrangement."
+source = "https://rh-koeln.de/rheinische-hochschule/servicebereiche/psychosoziale-beratung-und-study-coach"
+checked = 2026-12-31
+found_by = "script"

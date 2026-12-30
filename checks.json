@@ -1,6 +1,34 @@
 {
 "opened": "2026-12-30",
 "offers": {
+"AT/imc-university-of-applied-sciences-krems.toml#Cloud storage (1 TB)": {
+"result": "free",
+"day": "2026-12-31"
+},
+"AT/imc-university-of-applied-sciences-krems.toml#Microsoft 365": {
+"result": "free",
+"day": "2026-12-31"
+},
+"AT/imc-university-of-applied-sciences-krems.toml#Microsoft Windows": {
+"result": "free",
+"day": "2026-12-31"
+},
+"AT/medizinische-universitat-wien.toml#Eye-Able": {
+"result": "free",
+"day": "2026-12-31"
+},
+"AT/medizinische-universitat-wien.toml#Think-cell": {
+"result": "free",
+"day": "2026-12-31"
+},
+"AT/technische-universitat-wien.toml#TU Career Center services": {
+"result": "free",
+"day": "2026-12-31"
+},
+"AT/webster-vienna-private-university.toml#Personal counselling": {
+"result": "free",
+"day": "2026-12-31"
+},
 "AU/adelaide-university.toml#Assignment feedback and study help": {
 "result": "free",
 "day": "2026-12-30"
@@ -873,6 +901,10 @@
 "result": "listed",
 "day": "2026-12-31"
 },
+"AU/university-of-the-sunshine-coast.toml#Industry certifications (Google, Microsoft, Cisco)": {
+"result": "free",
+"day": "2026-12-31"
+},
 "AU/university-of-western-australia.toml#Academic Skills Centre advice": {
 "result": "free",
 "day": "2026-12-30"
@@ -1159,6 +1191,10 @@
 "day": "2026-12-30"
 },
 "CA/college-of-the-rockies.toml#Microsoft 365": {
+"result": "free",
+"day": "2026-12-31"
+},
+"CA/columbia-college.toml#Free 30-minute tutoring (Learning Commons)": {
 "result": "free",
 "day": "2026-12-31"
 },
@@ -1798,6 +1834,10 @@
 "result": "free",
 "day": "2026-12-30"
 },
+"CH/ehl-hospitality-business-school.toml#Writing Center": {
+"result": "free",
+"day": "2026-12-31"
+},
 "CH/eth-zurich.toml#Counselling and coaching sessions": {
 "result": "free",
 "day": "2026-12-30"
@@ -1809,6 +1849,146 @@
 "CH/eth-zurich.toml#Microsoft 365 and IT Shop software": {
 "result": "free",
 "day": "2026-12-30"
+},
+"CH/university-of-teacher-education-in-special-needs-hfh.toml#Lucidspark": {
+"result": "free",
+"day": "2026-12-31"
+},
+"CH/university-of-teacher-education-in-special-needs-hfh.toml#Microsoft 365": {
+"result": "free",
+"day": "2026-12-31"
+},
+"DE/constructor-university.toml#Counselling and life coaching": {
+"result": "free",
+"day": "2026-12-31"
+},
+"DE/duale-hochschule-baden-wurttemberg-heidenheim.toml#MATLAB": {
+"result": "free",
+"day": "2026-12-31"
+},
+"DE/duale-hochschule-baden-wurttemberg-heidenheim.toml#Microsoft 365": {
+"result": "free",
+"day": "2026-12-31"
+},
+"DE/duale-hochschule-baden-wurttemberg-villingen-schwenningen.toml#MATLAB": {
+"result": "free",
+"day": "2026-12-31"
+},
+"DE/duale-hochschule-baden-wurttemberg-villingen-schwenningen.toml#Microsoft 365": {
+"result": "free",
+"day": "2026-12-31"
+},
+"DE/eberhard-karls-universitat-tubingen.toml#MATLAB": {
+"result": "free",
+"day": "2026-12-31"
+},
+"DE/eberhard-karls-universitat-tubingen.toml#Microsoft 365": {
+"result": "free",
+"day": "2026-12-31"
+},
+"DE/eberhard-karls-universitat-tubingen.toml#PC pools": {
+"result": "free",
+"day": "2026-12-31"
+},
+"DE/evangelische-hochschule-bochum.toml#Citavi": {
+"result": "free",
+"day": "2026-12-31"
+},
+"DE/evangelische-hochschule-bochum.toml#Microsoft 365": {
+"result": "free",
+"day": "2026-12-31"
+},
+"DE/hochschule-biberach.toml#Book delivery (Buchlieferdienst)": {
+"result": "free",
+"day": "2026-12-31"
+},
+"DE/hochschule-biberach.toml#HERDT Campus All-you-can-read": {
+"result": "free",
+"day": "2026-12-31"
+},
+"DE/hochschule-coburg.toml#FollowMe print system (Drucksystem)": {
+"result": "free",
+"day": "2026-12-31"
+},
+"DE/hochschule-esslingen.toml#Language courses (Sprachkurse)": {
+"result": "free",
+"day": "2026-12-31"
+},
+"DE/hochschule-fur-kunste-im-sozialen-ottersberg.toml#Culture semester ticket (Kultursemesterticket)": {
+"result": "free",
+"day": "2026-12-31"
+},
+"DE/hochschule-fur-musik-detmold.toml#Legal first consultation (Rechtliche Erstberatung)": {
+"result": "listed",
+"day": "2026-12-31"
+},
+"DE/hochschule-fur-musik-trossingen.toml#Counselling (Psychotherapeutische Beratungsstelle)": {
+"result": "free",
+"day": "2026-12-31"
+},
+"DE/hochschule-hannover.toml#IT-Handbücher (IT handbooks)": {
+"result": "free",
+"day": "2026-12-31"
+},
+"DE/hochschule-neubrandenburg.toml#Microsoft 365": {
+"result": "free",
+"day": "2026-12-31"
+},
+"DE/hochschule-osnabruck.toml#NetCase": {
+"result": "free",
+"day": "2026-12-31"
+},
+"DE/hochschule-schmalkalden.toml#Microsoft 365": {
+"result": "free",
+"day": "2026-12-31"
+},
+"DE/hochschule-stralsund.toml#Microsoft 365": {
+"result": "free",
+"day": "2026-12-31"
+},
+"DE/hochschule-wismar.toml#Citavi": {
+"result": "free",
+"day": "2026-12-31"
+},
+"DE/hochschule-wismar.toml#DATEV Students online": {
+"result": "free",
+"day": "2026-12-31"
+},
+"DE/hochschule-wismar.toml#Microsoft Azure Dev Tools for Teaching": {
+"result": "free",
+"day": "2026-12-31"
+},
+"DE/iu-internationale-hochschule.toml#Microsoft 365": {
+"result": "free",
+"day": "2026-12-31"
+},
+"DE/justus-liebig-universitat-giessen.toml#Microsoft 365": {
+"result": "free",
+"day": "2026-12-31"
+},
+"DE/katholische-hochschule-freiburg.toml#Citavi": {
+"result": "free",
+"day": "2026-12-31"
+},
+"DE/katholische-hochschule-freiburg.toml#Microsoft 365": {
+"result": "free",
+"day": "2026-12-31"
+},
+"DE/ludwig-maximilians-universitat-munchen.toml#University library e-media (UB E-Medien)": {
+"result": "free",
+"day": "2026-12-31"
+},
+"DE/nordakademie.toml#Citavi": {
+"result": "free",
+"day": "2026-12-31"
+},
+"DE/padagogische-hochschule-weingarten.toml#MARS media device loan (Mediengeräte-Ausleihe)": {
+"result": "free",
+"day": "2026-12-31"
+},
+"DE/rheinische-hochschule-koln.toml#Psychosocial counselling (Psychosoziale Beratung)": {
+"result": "free",
+"day": "2026-12-31"
 },
 "DE/technical-university-of-munich.toml#Campus-licensed software (Microsoft, MATLAB, anti-virus)": {
 "result": "free",
@@ -1825,6 +2005,58 @@
 "DE/technical-university-of-munich.toml#Student legal advisory service": {
 "result": "listed",
 "day": "2026-12-30"
+},
+"DE/technische-hochschule-deggendorf.toml#Online courses (Virtuelle Hochschule Bayern)": {
+"result": "free",
+"day": "2026-12-31"
+},
+"DE/technische-hochschule-mittelhessen.toml#SPSS": {
+"result": "free",
+"day": "2026-12-31"
+},
+"DE/technische-hochschule-ulm.toml#MathWorks free online courses (Kostenlose Online-Kurse)": {
+"result": "free",
+"day": "2026-12-31"
+},
+"DE/technische-hochschule-ulm.toml#Microsoft 365": {
+"result": "free",
+"day": "2026-12-31"
+},
+"DE/technische-universitat-berlin.toml#TubCloud": {
+"result": "free",
+"day": "2026-12-31"
+},
+"DE/universitat-bayreuth.toml#Legal advice (Kostenlose Rechtsberatung)": {
+"result": "free",
+"day": "2026-12-31"
+},
+"DE/universitat-bielefeld.toml#MEDiS laptop first aid (Erste Hilfe für Laptops)": {
+"result": "free",
+"day": "2026-12-31"
+},
+"DE/universitat-potsdam.toml#MathWorks free workshops": {
+"result": "free",
+"day": "2026-12-31"
+},
+"DK/aarhus-university.toml#Career Center services (Aarhus BSS)": {
+"result": "free",
+"day": "2026-12-31"
+},
+"DK/university-of-southern-denmark.toml#SDU Culture Club": {
+"result": "free",
+"day": "2026-12-31"
+},
+"DK/university-of-southern-denmark.toml#SDU Startup Station": {
+"result": "free",
+"day": "2026-12-31"
+},
+"FI/aalto-university.toml#Microsoft 365": {
+"result": "free",
+"day": "2026-12-31"
+},
+"FI/hame-university-of-applied-sciences.toml#Microsoft 365": {
+"result": "free",
+"day": "2026-12-31"
 },
 "FI/university-of-helsinki.toml#Finnish language courses": {
 "result": "free",
@@ -2635,6 +2867,10 @@
 "result": "free",
 "day": "2026-12-30"
 },
+"GB/university-of-brighton.toml#Microsoft 365": {
+"result": "free",
+"day": "2026-12-31"
+},
 "GB/university-of-bristol.toml#Equipment loans": {
 "result": "free",
 "day": "2026-12-30"
@@ -3299,6 +3535,14 @@
 "result": "free",
 "day": "2026-12-30"
 },
+"HK/hong-kong-baptist-university.toml#ESET Internet Security": {
+"result": "free",
+"day": "2026-12-31"
+},
+"HK/hong-kong-baptist-university.toml#Microsoft 365": {
+"result": "free",
+"day": "2026-12-31"
+},
 "HK/the-university-of-hong-kong.toml#Camtasia screen recording software": {
 "result": "free",
 "day": "2026-12-31"
@@ -3504,6 +3748,54 @@
 "result": "blocked",
 "day": "2026-12-30"
 },
+"NL/delft-university-of-technology.toml#Microsoft 365": {
+"result": "free",
+"day": "2026-12-31"
+},
+"NL/radboud-university.toml#Career officer advice": {
+"result": "free",
+"day": "2026-12-31"
+},
+"NL/radboud-university.toml#Confidential advisor": {
+"result": "free",
+"day": "2026-12-31"
+},
+"NL/radboud-university.toml#Master your Mood": {
+"result": "free",
+"day": "2026-12-31"
+},
+"NL/radboud-university.toml#Moti4 prevention officer": {
+"result": "free",
+"day": "2026-12-31"
+},
+"NL/radboud-university.toml#Student advisor": {
+"result": "free",
+"day": "2026-12-31"
+},
+"NL/radboud-university.toml#Student counsellor": {
+"result": "free",
+"day": "2026-12-31"
+},
+"NL/university-of-twente.toml#Microsoft 365": {
+"result": "free",
+"day": "2026-12-31"
+},
+"NO/nla-university-college.toml#Microsoft 365": {
+"result": "free",
+"day": "2026-12-31"
+},
+"NO/nla-university-college.toml#OneDrive cloud storage": {
+"result": "free",
+"day": "2026-12-31"
+},
+"NO/oslo-national-academy-of-the-arts.toml#Printing quota (gratiskvota)": {
+"result": "free",
+"day": "2026-12-31"
+},
+"NO/university-of-agder.toml#Student breakfast (Gratis studentfrokost)": {
+"result": "free",
+"day": "2026-12-31"
+},
 "NZ/ara-institute-of-canterbury.toml#Bus, shuttle or transit rides": {
 "result": "free",
 "day": "2026-12-30"
@@ -3620,9 +3912,37 @@
 "result": "free",
 "day": "2026-12-30"
 },
+"SE/jonkoping-university.toml#Microsoft programs (Fria programvaror)": {
+"result": "free",
+"day": "2026-12-31"
+},
+"SE/malardalen-university.toml#MDU bus between Eskilstuna and Västerås campuses": {
+"result": "free",
+"day": "2026-12-31"
+},
+"SE/sodertorn-university.toml#Microsoft 365": {
+"result": "free",
+"day": "2026-12-31"
+},
+"SE/umea-university.toml#Microsoft 365": {
+"result": "free",
+"day": "2026-12-31"
+},
 "SG/national-university-of-singapore.toml#NUS internal shuttle bus": {
 "result": "blocked",
 "day": "2026-12-30"
+},
+"SG/ngee-ann-polytechnic.toml#Makers' Academy makerspace": {
+"result": "free",
+"day": "2026-12-31"
+},
+"SG/singapore-polytechnic.toml#Counselling": {
+"result": "free",
+"day": "2026-12-31"
+},
+"SG/singapore-polytechnic.toml#Software (SP software list)": {
+"result": "listed",
+"day": "2026-12-31"
 },
 "US/a-t-still-university.toml#Free printing": {
 "result": "free",
@@ -21605,6 +21925,10 @@
 "result": "listed",
 "day": "2026-12-30"
 },
+"VN/ho-chi-minh-city-university-of-industry-and-trade.toml#Periodic health checkup (khám sức khỏe định kỳ)": {
+"result": "free",
+"day": "2026-12-31"
+},
 "VN/ho-chi-minh-city-university-of-technology-and-education.toml#Thu Vien Phap Luat legal database": {
 "result": "missing",
 "day": "2026-12-30",
@@ -21636,6 +21960,10 @@
 "result": "missing",
 "day": "2026-12-30",
 "times": 1
+},
+"VN/phan-chau-trinh-university.toml#Psychological counselling room": {
+"result": "free",
+"day": "2026-12-31"
 },
 "VN/phenikaa-university.toml#Microsoft 365 A3 with OneDrive": {
 "result": "listed",

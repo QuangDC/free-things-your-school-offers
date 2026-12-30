@@ -1,0 +1,13 @@
+name = "Constructor University"
+country = "DE"
+website = "https://www.constructor.university/"
+
+[[offers]]
+name = "Counselling and life coaching"
+category = "health"
+summary = "Psychological counselling, life coaching, mediation and support groups, free and confidential."
+who = "Students"
+how = "See the counselling services page for contact details."
+source = "https://constructor.university/student-life/student-services/counseling-intercultural-services"
+checked = 2026-12-31
+found_by = "script"
