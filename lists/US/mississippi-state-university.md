@@ -1,0 +1,32 @@
+<!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
+# Mississippi State University
+
+**5 offers** · [School website](https://www.msstate.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/mississippi-state-university.toml)
+
+🤖 = found by a script, not read yet
+
+## Software and subscriptions · 1
+
+[Autodesk, Camtasia and Microsoft Office](https://catalog.msstate.edu/graduate/student-life/information-technology/)
+
+Details for each one are under its field below.
+
+## Design, art, film and media · 1
+
+- **[Autodesk, Camtasia and Microsoft Office](https://catalog.msstate.edu/graduate/student-life/information-technology/)**: Install design, screen-recording and office software on your own computer. For personally owned desktops and laptops. Get the software through the ITS website. *For: Students, faculty and staff.* Also for: Engineering and architecture, Papers, notes and storage. Checked 2026-12-30
+
+## Help with classes · 1
+
+- **[Tutoring](https://www.saffairs.msstate.edu/student-resources)**: Tutoring outside class to help with your courses. See the page for the exact rules. *For: Students.* Checked 2026-12-30 🤖
+
+## Getting around · 1
+
+- **[Bus, shuttle or transit rides](https://www.saffairs.msstate.edu/student-resources)**: Rides on a campus shuttle or local public transport. See the page for the exact rules. *For: Students.* Checked 2026-12-30 🤖
+
+## Food · 1
+
+- **[Bully's Pantry free vending machine](https://www.students.msstate.edu/resources/msu-food-security-network)**: Scan your ID at a vending machine in the student union to take a quick necessity for free. One or two items; the full pantry opens weekdays 1 to 4 pm. Scan your student ID at the machine on the first floor of Colvard Student Union. *For: Current Mississippi State students in need.* Checked 2026-12-30
+
+## Health, counselling and gym · 1
+
+- **[Counselling](https://www.saffairs.msstate.edu/student-resources)**: Talk with a counsellor through the school. See the page for the exact rules. *For: Students.* Checked 2026-12-30 🤖

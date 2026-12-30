@@ -9,8 +9,7 @@
 
 - [GitHub Copilot Student](https://docs.github.com/en/copilot/how-tos/copilot-on-github/set-up-copilot/enable-copilot/set-up-for-students): AI coding assistant with unlimited code completions plus a set allowance for chat and agent use.
 
-<details>
-<summary><b>United States</b> · 29 schools</summary>
+## United States · 29 schools
 
 - **Arizona State University**: [ChatGPT Edu](https://ai.asu.edu/ai-tools/chatgpt-edu)
 - **California State University, Sacramento**: [ChatGPT](https://www.csus.edu/information-resources-technology/ai/ai-enabled-software-and-tools.html) 🤖
@@ -42,51 +41,31 @@
 - **Yale University**: [Clarity AI platform and other AI tools](https://ai.yale.edu/yales-ai-tools-and-resources/students)
 - **Yavapai College**: [Grammarly](https://www.yc.edu/v6/information-technology-services/) 🤖
 
-</details>
-
-<details>
-<summary><b>Australia</b> · 3 schools</summary>
+## Australia · 3 schools
 
 - **Avondale University**: [Grammarly](https://www.avondale.edu.au/library/resources/) 🤖
 - **Curtin University**: [Grammarly Premium](https://www.curtin.edu.au/news/oasis-news/five-free-softwares-you-can-access-as-a-curtin-student/)
 - **Murdoch University**: [Grammarly](https://www.murdoch.edu.au/mymurdoch/support-advice/tools-apps) 🤖
 
-</details>
-
-<details>
-<summary><b>United Kingdom</b> · 1 school</summary>
+## United Kingdom · 1 school
 
 - **University of Kent**: [ChatGPT Edu](https://student.kent.ac.uk/studies/using-generative-ai-in-your-studies/chatgpt-edu-onboarding)
 
-</details>
-
-<details>
-<summary><b>Canada</b> · 3 schools</summary>
+## Canada · 3 schools
 
 - **MacEwan University**: [Grammarly](https://library.macewan.ca/research-and-writing/grammarly) 🤖
 - **University of Alberta**: [Google Gemini and Gemini Notebook (NotebookLM)](https://guides.library.ualberta.ca/generative-ai/which-tool)
 - **University of Prince Edward Island**: [Grammarly](https://www.upei.ca/accessibility/adaptive-technology) 🤖
 
-</details>
-
-<details>
-<summary><b>Ireland</b> · 2 schools</summary>
+## Ireland · 2 schools
 
 - **University College Dublin**: [Gemini, NotebookLM and Copilot Chat](https://www.ucd.ie/itservices/ourservices/communicationcollaboration/officeproductivity/aiservices/)
 - **University of Galway**: [Microsoft 365 Copilot](https://www.universityofgalway.ie/copilot/)
 
-</details>
-
-<details>
-<summary><b>New Zealand</b> · 1 school</summary>
+## New Zealand · 1 school
 
 - **University of Auckland**: [Grammarly Pro](https://www.auckland.ac.nz/en/students/digital-tools-support/software-storage/software-applications-students.html)
 
-</details>
-
-<details>
-<summary><b>Vietnam</b> · 1 school</summary>
+## Vietnam · 1 school
 
 - **RMIT University Vietnam**: [Val AI assistant](https://www.rmit.edu.vn/students/support/val)
-
-</details>

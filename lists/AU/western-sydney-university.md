@@ -1,0 +1,36 @@
+<!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
+# Western Sydney University
+
+**6 offers** · [School website](https://www.westernsydney.edu.au) · [All schools in Australia](../AU.md) · [Edit this school](../../schools/AU/western-sydney-university.toml)
+
+🤖 = found by a script, not read yet
+
+## Software and subscriptions · 1
+
+[Adobe apps and Microsoft Office](https://www.westernsydney.edu.au/orientation/new-student-hub/systems)
+
+Details for each one are under its field below.
+
+## Design, art, film and media · 1
+
+- **[Adobe apps and Microsoft Office](https://www.westernsydney.edu.au/orientation/new-student-hub/systems)**: A student account opens Adobe apps, Adobe self-paced courses and Microsoft Office. Office can be put on several devices, but the page garbles the exact number. Sign in with your Western Account. *For: Western Sydney University students.* Also for: Papers, notes and storage. Checked 2026-12-30
+
+## Help with classes · 1
+
+- **[Tutoring](https://www.westernsydney.edu.au/badanami/tutoring)**: Tutoring outside class to help with your courses. See the page for the exact rules. *For: Students.* Checked 2026-12-30 🤖
+
+## Getting around · 1
+
+- **[Campus shuttle buses](https://www.westernsydney.edu.au/campus-operations/security/accessibility-transport-parking/shuttle-bus-timetable)**: Free buses link campuses with nearby stations and shops, with live tracking. Listed campuses only, on a continuous loop; no service on public holidays. Check the timetable page or Shuttle Tracker, then board at a listed stop. *For: People travelling to the Campbelltown, Hawkesbury, Parramatta and Penrith campuses.* Checked 2026-12-30
+
+## Health, counselling and gym · 1
+
+- **[Counselling](https://www.westernsydney.edu.au/future/student-life/counselling-service)**: Talk with a counsellor through the school. See the page for the exact rules. *For: Students.* Checked 2026-12-30 🤖
+
+## Legal, tax and money help · 1
+
+- **[Student Legal Service](https://www.westernsydney.edu.au/schools/sol/student-legal-service)**: Qualified lawyers at the university's Justice Clinic give legal advice and referrals. Paid from the student services fee. Lawyers cannot represent you in court. Phone or email for an appointment, or drop in on Tuesdays 10am to 3pm in teaching weeks of Autumn and Spring. *For: Current domestic and international students, including those at The College.* Checked 2026-12-30
+
+## Museums, films, sport and fun · 1
+
+- **[Western Sydney Wanderers match tickets](https://www.westernsydney.edu.au/students)**: Students can claim tickets to the football club's home games at CommBank Stadium. Home games in the current season only; the page does not state how many tickets there are. Follow the ticket offer on the current students page. *For: Western Sydney University students.* Checked 2026-12-30

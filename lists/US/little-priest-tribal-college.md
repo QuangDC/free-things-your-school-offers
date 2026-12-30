@@ -1,0 +1,14 @@
+<!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
+# Little Priest Tribal College
+
+**2 offers** · [School website](https://www.littlepriest.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/little-priest-tribal-college.toml)
+
+🤖 = found by a script, not read yet
+
+## Help with classes · 1
+
+- **[Tutoring](http://www.littlepriest.edu/wyzant-tutoring-services/)**: Tutoring outside class to help with your courses. See the page for the exact rules. *For: Students.* Checked 2026-12-30 🤖
+
+## Printing · 1
+
+- **[Free printing](https://www.littlepriest.edu/lptc-winnebago-public-library/)**: A number of free printed pages or free printing on campus. See the page for the exact rules. *For: Students.* Checked 2026-12-30 🤖

@@ -1,0 +1,26 @@
+<!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
+# Alamo Colleges District
+
+**5 offers** · [School website](https://www.alamo.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/alamo-colleges-district.toml)
+
+🤖 = found by a script, not read yet
+
+## Design, art, film and media · 1
+
+- **[3 for Free museum admission](https://www.alamo.edu/3forfree)**: Free entry to the McNay, the San Antonio Museum of Art and the Witte Museum in San Antonio. Paid exhibitions at the McNay are not included. Show your Alamo Colleges ID at the museum. *For: Students and employees of the district's five colleges.* Also for: Writing, languages, journalism and humanities, Museums, films, sport and fun. Checked 2026-12-30
+
+## Laptops and equipment to borrow · 1
+
+- **[Loaner laptops](https://www.alamo.edu/experience-the-alamo-colleges/current-students/student-resource-hub/)**: Borrow a laptop to do your coursework through the semester. It is a loan; ask your college about return dates and supply. Request one from your home college's IT department. *For: Alamo Colleges students.* Checked 2026-12-30
+
+## Help with classes · 1
+
+- **[Tutoring](https://www.alamo.edu/academics/academic-resources/)**: Tutoring outside class to help with your courses. See the page for the exact rules. *For: Students.* Checked 2026-12-30 🤖
+
+## Getting around · 1
+
+- **[VIA U-PASS](https://www.alamo.edu/VIA)**: Unlimited rides on San Antonio's VIA buses and the VIA Link on-demand service all semester. Paid by the compulsory Campus Access Fee; dual credit, continuing education and community class students are excluded. Sign up with your college email and use the VIA goMobile+ app. *For: Current academic students, faculty and staff.* Checked 2026-12-30
+
+## Health, counselling and gym · 1
+
+- **[Counselling](https://www.alamo.edu/nvc/experience-nvc/current-students/counseling-services/)**: Talk with a counsellor through the school. See the page for the exact rules. *For: Students.* Checked 2026-12-30 🤖

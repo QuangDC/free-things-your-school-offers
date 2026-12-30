@@ -1,0 +1,36 @@
+<!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
+# University of Chester
+
+**6 offers** · [School website](https://www.chester.ac.uk) · [All schools in United Kingdom](../GB.md) · [Edit this school](../../schools/GB/university-of-chester.toml)
+
+🤖 = found by a script, not read yet
+
+## Software and subscriptions · 2
+
+[Microsoft 365](https://www.chester.ac.uk/student-life/student-support/libraries/), [The Telegraph digital subscription](https://www.chester.ac.uk/about/news/articles/free-services-for-all-students/)
+
+Details for each one are under its field below.
+
+## Design, art, film and media · 1
+
+- **[Kanopy films, Box of Broadcasts and Libby books](https://www.chester.ac.uk/about/news/articles/free-services-for-all-students/)**: Stream films, watch and record TV and radio, and borrow over 1,000 e-books and audiobooks. Libby loans last 14 days and can be borrowed again if available. Sign in to each service with your university login. *For: All University of Chester students.* Also for: Writing, languages, journalism and humanities, Museums, films, sport and fun. Checked 2026-12-30
+
+## Writing, languages, journalism and humanities · 1
+
+- **[The Telegraph digital subscription](https://www.chester.ac.uk/about/news/articles/free-services-for-all-students/)**: Full access to The Telegraph's website, app, puzzles and podcasts. No limits are stated on the page. Sign up with your university email address. *For: All University of Chester students.* Checked 2026-12-30
+
+## Papers, notes and storage · 1
+
+- **[Microsoft 365](https://www.chester.ac.uk/student-life/student-support/libraries/)**: Microsoft Office apps such as Word, Excel and PowerPoint. See the page for the exact rules. *For: Students.* Checked 2026-12-30 🤖
+
+## Laptops and equipment to borrow · 1
+
+- **[Laptops for students](https://www.chester.ac.uk/student-life/student-support/money-hub/)**: Laptops provided by the school. See the page for the exact rules. *For: Students.* Checked 2026-12-30 🤖
+
+## Help with classes · 1
+
+- **[Chester Credentials short courses](https://www.chester.ac.uk/about/news/articles/free-services-for-all-students/)**: Bite-sized courses that build a specific skill and add to a skills portfolio for your career. No limits are stated on the page. Follow the Chester Credentials link on the student services page. *For: University of Chester students.* Checked 2026-12-30
+
+## Health, counselling and gym · 1
+
+- **[Free fitness classes, activity sessions and courts](https://www.chester.ac.uk/about/news/articles/free-services-for-all-students/)**: Fitness classes, casual activity sessions, and use of tennis and squash courts at Exton Park. Class places are limited; clubs get priority on courts in term time. The 7-a-side football league costs extra. Book your place on the online timetable before you go. *For: All University of Chester students.* Checked 2026-12-30

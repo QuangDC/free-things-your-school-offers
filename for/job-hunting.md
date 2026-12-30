@@ -5,8 +5,7 @@
 
 147 offers · 140 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
-<details>
-<summary><b>United States</b> · 125 schools</summary>
+## United States · 125 schools
 
 - **Alabama A&M University**: [Career closet](https://www.aamu.edu/campus-life/student-activities/multicultural-affairs/career-closet.html) 🤖
 - **Alfred University**: [Career closet](https://www.alfred.edu/student-life/career-development-center/) 🤖
@@ -134,10 +133,7 @@
 - **Widener University**: [LinkedIn Learning](https://mysuccess.widener.edu/s/career-success/career-growth-transitions) 🤖
 - **William Paterson University**: [Career closet](https://www.wpunj.edu/career-center/career-closet) 🤖
 
-</details>
-
-<details>
-<summary><b>Australia</b> · 5 schools</summary>
+## Australia · 5 schools
 
 - **Flinders University**: [Career and employability award program](https://students.flinders.edu.au/support)
 - **TAFE NSW**: [LinkedIn Learning](https://www.tafensw.edu.au/study/get-started/downloading-software)
@@ -145,10 +141,7 @@
 - **University of Western Australia**: [Adobe Express Premium, Microsoft Office and LinkedIn Learning](https://www.uwa.edu.au/students/your-studies), [Work certificate reimbursement](https://www.uwa.edu.au/students/support/financial-assistance)
 - **Victoria University**: [LinkedIn Learning](https://www.vu.edu.au/library/find-resources) 🤖
 
-</details>
-
-<details>
-<summary><b>United Kingdom</b> · 8 schools</summary>
+## United Kingdom · 8 schools
 
 - **Coventry University**: [LinkedIn Learning](https://www.coventry.ac.uk/study-at-coventry/student-support/academic-support/linkedin-courses/)
 - **Liverpool John Moores University**: [LinkedIn Learning](https://www.ljmu.ac.uk/library/resources/linkedin-learning) 🤖
@@ -159,12 +152,7 @@
 - **University of Salford**: [LinkedIn Learning](https://www.salford.ac.uk/skills/support/linkedin-learning) 🤖
 - **University of Sheffield**: [LinkedIn Learning](https://su.sheffield.ac.uk/advice-and-support/work-and-employability/developing-your-employability)
 
-</details>
-
-<details>
-<summary><b>Canada</b> · 2 schools</summary>
+## Canada · 2 schools
 
 - **Southern Alberta Institute of Technology**: [LinkedIn Learning](https://www.sait.ca/student-life/tech-tools-and-accounts/online-learning-tools-and-software) 🤖
 - **University of Waterloo**: [LinkedIn Learning](https://uwaterloo.atlassian.net/wiki/spaces/ISTSERV/pages/42582769897/LinkedIn+Learning)
-
-</details>

@@ -5,8 +5,7 @@
 
 136 offers · 118 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
-<details>
-<summary><b>United States</b> · 88 schools</summary>
+## United States · 88 schools
 
 - **Adelphi University**: [Wall Street Journal](https://www.adelphi.edu/library-services/) 🤖
 - **Alamo Colleges District**: [3 for Free museum admission](https://www.alamo.edu/3forfree)
@@ -97,10 +96,7 @@
 - **Yeshiva University**: [Wall Street Journal](https://library.yu.edu/wsj) 🤖
 - **York County Community College**: [New York Times](https://virtual.yccc.edu/library) 🤖
 
-</details>
-
-<details>
-<summary><b>Australia</b> · 8 schools</summary>
+## Australia · 8 schools
 
 - **Australian National University**: [Newspapers through ANU Library](https://libguides.anu.edu.au/newspapers)
 - **Avondale University**: [Grammarly](https://www.avondale.edu.au/library/resources/) 🤖
@@ -111,10 +107,7 @@
 - **University of Sydney**: [Downloadable study apps (MATLAB, Mathematica, EndNote and more)](https://www.sydney.edu.au/students/student-it/apps.html)
 - **Victoria University**: [Read&Write and OrbitNote](https://www.vu.edu.au/about-vu/facilities-services-retail/services-retail/it-services/download-apps-software), [Learning Hub and English Conversation Club](https://www.vu.edu.au/student-experience/advice-support/learning-hub)
 
-</details>
-
-<details>
-<summary><b>United Kingdom</b> · 10 schools</summary>
+## United Kingdom · 10 schools
 
 - **Goldsmiths, University of London**: [NVivo](https://www.gold.ac.uk/it/apps/) 🤖
 - **Leeds Beckett University**: [PressReader newspapers and magazines](https://libguides.leedsbeckett.ac.uk/subject_support/public_relations_and_journalism/news_media), [Box of Broadcasts](https://libguides.leedsbeckett.ac.uk/subject_support/public_relations_and_journalism/news_media)
@@ -127,10 +120,7 @@
 - **University of Leeds**: [Financial Times online](https://library.leeds.ac.uk/directory_record/1242/financial-times)
 - **University of Sheffield**: [Languages for All fee waiver](https://sheffield.ac.uk/las/languages/learning/enrolment-and-fees)
 
-</details>
-
-<details>
-<summary><b>Canada</b> · 5 schools</summary>
+## Canada · 5 schools
 
 - **MacEwan University**: [Grammarly](https://library.macewan.ca/research-and-writing/grammarly) 🤖
 - **Simon Fraser University**: [Financial Times subscription](https://www.sfu.ca/gradstudies/life-community/guide.html)
@@ -138,41 +128,24 @@
 - **University of Prince Edward Island**: [Grammarly](https://www.upei.ca/accessibility/adaptive-technology) 🤖
 - **University of Toronto**: [New York Times digital access](https://guides.library.utoronto.ca/az/nyt)
 
-</details>
-
-<details>
-<summary><b>Finland</b> · 1 school</summary>
+## Finland · 1 school
 
 - **University of Helsinki**: [Finnish language courses](https://www.helsinki.fi/en/admissions-and-education/international-students/student-life-helsinki/benefits-and-services-students)
 
-</details>
-
-<details>
-<summary><b>Germany</b> · 1 school</summary>
+## Germany · 1 school
 
 - **Technical University of Munich**: [Online German courses from the Virtual University of Bavaria](https://www.sprachenzentrum.tum.de/en/sz/languages/german/)
 
-</details>
-
-<details>
-<summary><b>Ireland</b> · 1 school</summary>
+## Ireland · 1 school
 
 - **University of Limerick**: [EndNote](https://www.ul.ie/itd/student-it-services/software-for-students) 🤖
 
-</details>
-
-<details>
-<summary><b>Japan</b> · 1 school</summary>
+## Japan · 1 school
 
 - **The University of Tokyo**: [National museums' permanent collections](https://www.u-tokyo.ac.jp/ja/students/facility/h17.html)
 
-</details>
-
-<details>
-<summary><b>New Zealand</b> · 3 schools</summary>
+## New Zealand · 3 schools
 
 - **University of Auckland**: [Grammarly Pro](https://www.auckland.ac.nz/en/students/digital-tools-support/software-storage/software-applications-students.html)
 - **University of Canterbury**: [Read & Write support software](https://www.canterbury.ac.nz/study/study-support-info/study-support/assistive-technology/assistive-technologies)
 - **University of Otago**: [EndNote and Microsoft 365](https://ask.otago.ac.nz/knowledgebase/article/KA-10001984/en-us)
-
-</details>

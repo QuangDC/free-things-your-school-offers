@@ -27,20 +27,14 @@
 - [Master.dev (formerly linked as Frontend Masters) student access](https://master.dev/welcome/github-student-developers/): Video courses on front-end and web development.
 - [Google Skills credits for students](https://cloud.google.com/edu/students): 200 credits for Google Cloud hands-on labs, courses and skill badges.
 
-<details>
-<summary><b>United States</b> · 4 schools</summary>
+## United States · 4 schools
 
 - **California State University, Long Beach**: [Student Virtual Lab](https://www.csulb.edu/academic-technology-services/academic-technology-resources-for-students)
 - **California State University, Sacramento**: [Virtual computer lab](https://www.csus.edu/information-resources-technology/campus-tech-resources/student-tech-resources.html)
 - **Indiana University Indianapolis**: [UITS IT Training](https://learning.iu.edu/find-resources/resources_campus.html)
 - **Northern Arizona University**: [Virtual desktop and cloud apps](https://in.nau.edu/its/software/)
 
-</details>
-
-<details>
-<summary><b>Australia</b> · 2 schools</summary>
+## Australia · 2 schools
 
 - **Monash University**: [VMware VMAP](https://www.monash.edu/esolutions/software/catalogue), [MoVE virtual workspace](https://www.monash.edu/esolutions/software/catalogue)
 - **University of Sydney**: [Downloadable study apps (MATLAB, Mathematica, EndNote and more)](https://www.sydney.edu.au/students/student-it/apps.html)
-
-</details>

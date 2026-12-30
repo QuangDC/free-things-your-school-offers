@@ -1,0 +1,20 @@
+<!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
+# Southwestern Community College
+
+**2 offers** · [School website](https://www.swcciowa.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/southwestern-community-college.toml)
+
+🤖 = found by a script, not read yet
+
+## Software and subscriptions · 1
+
+[Microsoft 365](https://www.swcciowa.edu/information-technology/links-downloads)
+
+Details for each one are under its field below.
+
+## Papers, notes and storage · 1
+
+- **[Microsoft 365](https://www.swcciowa.edu/information-technology/links-downloads)**: Microsoft Office apps such as Word, Excel and PowerPoint. See the page for the exact rules. *For: Students.* Checked 2026-12-30 🤖
+
+## Help with classes · 1
+
+- **[Tutoring](https://www.swcciowa.edu/campus-services/tutoring-academic-support)**: Tutoring outside class to help with your courses. See the page for the exact rules. *For: Students.* Checked 2026-12-30 🤖

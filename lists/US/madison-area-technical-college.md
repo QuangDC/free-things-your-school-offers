@@ -1,0 +1,37 @@
+<!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
+# Madison Area Technical College (Madison College)
+
+**7 offers** · [School website](https://madisoncollege.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/madison-area-technical-college.toml)
+
+🤖 = found by a script, not read yet
+
+## Software and subscriptions · 1
+
+[Microsoft 365](https://libguides.madisoncollege.edu/technology/software)
+
+Details for each one are under its field below.
+
+## Papers, notes and storage · 1
+
+- **[Microsoft 365](https://libguides.madisoncollege.edu/technology/software)**: Microsoft Office apps such as Word, Excel and PowerPoint. See the page for the exact rules. *For: Students and staff.* Checked 2026-12-30 🤖
+
+## Laptops and equipment to borrow · 1
+
+- **[Laptop and hotspot loans for any registered student](https://madisoncollege.edu/student-experience/support/tools-technology)**: The college lends laptops, internet hotspots and other study equipment free of charge. Items are loans. Order through the Tools and Technology page and pick up at any campus. *For: Any registered student, including those at regional campuses.* Checked 2026-12-30
+
+## Help with classes · 1
+
+- **[Tutoring](https://madisoncollege.edu/student-experience/services/advising)**: Tutoring outside class to help with your courses. See the page for the exact rules. *For: Students.* Checked 2026-12-30 🤖
+
+## Getting around · 1
+
+- **[Unlimited Madison Metro bus pass](https://madisoncollege.edu/student-experience/campuses/madison-truax)**: A pass for unlimited rides on Madison Metro city buses. Not for students who study only online or outside Madison. Collect it at the Student Life Office at the Truax or Goodman South campus. *For: Degree-credit students with at least one in-person class at a Madison campus.* Checked 2026-12-30
+
+## Health, counselling and gym · 2
+
+- **[Fitness Center membership](https://madisoncollege.edu/student-experience/support/physical-health-wellness)**: Gym membership with courts, cardio and weights, group fitness classes, locker rooms and showers. Included with enrollment in degree credit classes; Truax Campus only. Go to the Fitness Center in the main building at the Truax Campus. *For: Students in college-level degree credit classes.* Checked 2026-12-30
+- **[GHC student health clinic](https://madisoncollege.edu/student-experience/support/physical-health-wellness)**: An on-campus clinic for common illnesses, injuries, stitches, X-rays and infections. Paid by compulsory student fees; some extra services cost money at a discounted rate. Call Group Health Cooperative to enroll, then book a visit at the Truax Campus clinic. *For: Most students in college-level degree credit classes, online or at a Madison campus.* Checked 2026-12-30
+
+## Legal, tax and money help · 1
+
+- **[Legal help](https://madisoncollege.edu/about/community/facilities/legal-clinic)**: Basic legal advice or help. See the page for the exact rules. *For: Students.* Checked 2026-12-30 🤖

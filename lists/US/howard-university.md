@@ -1,0 +1,20 @@
+<!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
+# Howard University
+
+**2 offers** · [School website](https://howard.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/howard-university.toml)
+
+🤖 = found by a script, not read yet
+
+## Software and subscriptions · 1
+
+[Free software bundle](https://technology.howard.edu/articles/unlock-your-free-tech-tools-today)
+
+Details for each one are under its field below.
+
+## Design, art, film and media · 1
+
+- **[Free software bundle](https://technology.howard.edu/articles/unlock-your-free-tech-tools-today)**: Get Adobe Express, MATLAB, Mathematica, Microsoft 365, NVivo, SAS and SPSS. The list was published for fall 2025, so confirm that a title is still offered. Submit a ticket to the ETS service desk online, by email or at the walk-up desk. *For: Howard students, faculty and staff.* Also for: Engineering and architecture, Science, maths and data, Writing, languages, journalism and humanities, Papers, notes and storage. Checked 2026-12-30
+
+## Food · 1
+
+- **[Nourish HU student pantry](https://studentaffairs.howard.edu/pantry)**: Free food plus hygiene items, school supplies and cleaning products. By appointment only. Book an appointment through Student Affairs. *For: Currently enrolled Howard students experiencing food insecurity.* Checked 2026-12-30

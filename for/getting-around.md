@@ -5,8 +5,7 @@
 
 350 offers · 339 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
-<details>
-<summary><b>United States</b> · 284 schools</summary>
+## United States · 284 schools
 
 - **Adirondack Community College**: [Bus, shuttle or transit rides](https://www.sunyacc.edu/campus-life/commuting-and-parking) 🤖
 - **Alamo Colleges District**: [VIA U-PASS](https://www.alamo.edu/VIA)
@@ -293,10 +292,7 @@
 - **Wright State University**: [Bus, shuttle or transit rides](https://www.wright.edu/facility-operations/transportation) 🤖
 - **Yeshiva University**: [Bus, shuttle or transit rides](https://library.yu.edu/katz) 🤖
 
-</details>
-
-<details>
-<summary><b>Australia</b> · 8 schools</summary>
+## Australia · 8 schools
 
 - **Curtin University**: [curtinlink on-demand bus](https://students.connect.curtin.edu.au/app/faq/a_id/3613)
 - **Flinders University**: [Campus loop buses](https://students.flinders.edu.au/uni-life/bedford-park/location/campus-bus-service), [Security escort on campus](https://students.flinders.edu.au/support)
@@ -307,10 +303,7 @@
 - **University of Wollongong**: [Electric shuttle buses](https://www.uow.edu.au/about/locations/wollongong/getting-to-campus/)
 - **Western Sydney University**: [Campus shuttle buses](https://www.westernsydney.edu.au/campus-operations/security/accessibility-transport-parking/shuttle-bus-timetable)
 
-</details>
-
-<details>
-<summary><b>United Kingdom</b> · 25 schools</summary>
+## United Kingdom · 25 schools
 
 - **Abertay University Dundee**: [Bus, shuttle or transit rides](https://www.abertay.ac.uk/life/student-support-and-services/cost-of-living/) 🤖
 - **Canterbury Christ Church University**: [Bus, shuttle or transit rides](https://www.canterbury.ac.uk/study-here/locations/commute-to-cccu-1) 🤖
@@ -338,17 +331,11 @@
 - **University of Stirling**: [Bus, shuttle or transit rides](https://www.stir.ac.uk/student-life/explore-scotland/) 🤖
 - **University of York**: [Bus, shuttle or transit rides](https://www.york.ac.uk/study/student-life/commuting/) 🤖
 
-</details>
-
-<details>
-<summary><b>Brazil</b> · 1 school</summary>
+## Brazil · 1 school
 
 - **University of São Paulo**: [BUSP bus pass to the metro](https://www.fea.usp.br/fea/bilhete-unico-e-busp)
 
-</details>
-
-<details>
-<summary><b>Canada</b> · 12 schools</summary>
+## Canada · 12 schools
 
 - **Acadia University**: [Bus, shuttle or transit rides](https://www2.acadiau.ca/safety-security/shuttle-service.html) 🤖
 - **Concordia University**: [Bus, shuttle or transit rides](https://www.concordia.ca/maps/shuttle-bus.html) 🤖
@@ -363,43 +350,26 @@
 - **University of British Columbia**: [Bus, shuttle or transit rides](https://ok.ubc.ca/student-life/) 🤖
 - **University of Toronto**: [Bus, shuttle or transit rides](https://www.utm.utoronto.ca/shuttle/) 🤖
 
-</details>
-
-<details>
-<summary><b>Ireland</b> · 2 schools</summary>
+## Ireland · 2 schools
 
 - **Technological University of the Shannon**: [Bus, shuttle or transit rides](https://tus.ie/smarter-travel/moylish-coonagh-shuttle-bus/) 🤖
 - **University College Cork**: [Bus, shuttle or transit rides](https://www.ucc.ie/en/build/commuting/) 🤖
 
-</details>
-
-<details>
-<summary><b>Mexico</b> · 1 school</summary>
+## Mexico · 1 school
 
 - **National Autonomous University of Mexico**: [Pumabús campus transport](https://gaceta.facmed.unam.mx/index.php/2025/08/12/movilidad-prevencion-y-seguridad-universitaria/)
 
-</details>
-
-<details>
-<summary><b>New Zealand</b> · 2 schools</summary>
+## New Zealand · 2 schools
 
 - **Ara Institute of Canterbury**: [Bus, shuttle or transit rides](https://www.ara.ac.nz/student-services/transport/by-bus/) 🤖
 - **University of Waikato**: [Kaimai Shuttle between campuses](https://www.waikato.ac.nz/students/transport/kaimai-shuttle/)
 
-</details>
-
-<details>
-<summary><b>Singapore</b> · 1 school</summary>
+## Singapore · 1 school
 
 - **National University of Singapore**: [NUS internal shuttle bus](https://sws.comp.nus.edu.sg/Facilities.html)
 
-</details>
-
-<details>
-<summary><b>Vietnam</b> · 3 schools</summary>
+## Vietnam · 3 schools
 
 - **Eastern International University**: [EIU shuttle bus](https://eiu.edu.vn/tin-tuyen-sinh/hoc-phi-va-cac-chi-phi-khac-tai-eiu/)
 - **RMIT University Vietnam**: [Airport pick-up for new international students](https://www.rmit.edu.vn/students/my-studies/international-students)
 - **University of Economics Ho Chi Minh City**: [UEH Shuttle Bus tickets for students with disabilities](https://dsa.ueh.edu.vn/ho-tro-nguoi-hoc-khuyet-tat-cac-truong-hop-dot-xuat/ho-tro-nguoi-hoc-khuyet-tat/ueh-mien-phi-su-dung-dich-vu-shuttle-bus-cho-nguoi-hoc-khuyet-tat/)
-
-</details>

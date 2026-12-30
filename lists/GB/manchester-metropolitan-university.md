@@ -1,0 +1,20 @@
+<!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
+# Manchester Metropolitan University
+
+**2 offers** · [School website](https://www.mmu.ac.uk) · [All schools in United Kingdom](../GB.md) · [Edit this school](../../schools/GB/manchester-metropolitan-university.toml)
+
+🤖 = found by a script, not read yet
+
+## Software and subscriptions · 1
+
+[Microsoft 365](https://www.mmu.ac.uk/about-us/professional-services/itd/software/software-download-centre/office-365)
+
+Details for each one are under its field below.
+
+## Science, maths and data · 1
+
+- **[Self-service laptop loans (Windows and Mac)](https://www.mmu.ac.uk/about-us/professional-services/itd/devices/laptop-loans)**: Borrow a laptop for one or seven days, with SPSS, Stata, EndNote and Microsoft 365 installed. One laptop at a time, subject to availability; only seven-day loans come with a charger. Macs are at the School of Art; the Library and Brooks lockers hold Windows laptops. Swipe your student ID at the lockers in the Library, Brooks building or School of Art, or reserve online. *For: All students and staff.* Also for: Writing, languages, journalism and humanities, Laptops and equipment to borrow. Checked 2026-12-30
+
+## Papers, notes and storage · 1
+
+- **[Microsoft 365](https://www.mmu.ac.uk/about-us/professional-services/itd/software/software-download-centre/office-365)**: The full set of Microsoft Office apps for your own devices. No limits are stated on the page. Download it from the university's software download centre. *For: All students and staff.* Checked 2026-12-30

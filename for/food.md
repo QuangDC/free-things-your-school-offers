@@ -5,8 +5,7 @@
 
 289 offers · 285 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
-<details>
-<summary><b>United States</b> · 257 schools</summary>
+## United States · 257 schools
 
 - **Abraham Baldwin Agricultural College**: [Food pantry](https://www.abac.edu/campus_life/pantry.html) 🤖
 - **Adelphi University**: [Food pantry](https://www.adelphi.edu/student-life/health-wellness-safety/) 🤖
@@ -266,10 +265,7 @@
 - **Yavapai College**: [Food pantry](https://www.yc.edu/v6/campus-activities/foodpantry.html) 🤖
 - **Youngstown State University**: [Food pantry](https://ysu.edu/dean-of-students/penguin-pantry) 🤖
 
-</details>
-
-<details>
-<summary><b>Australia</b> · 12 schools</summary>
+## Australia · 12 schools
 
 - **Australian National University**: [Breakfast and lunch vouchers from ANUSA](https://anusa.com.au/services/student-meals/)
 - **Charles Darwin University**: [Casuarina Food Pantry](https://www.cdu.edu.au/current-students/life-health-wellbeing/food-support-resources), [Tasty Tuesdays lunch and Midweek Munch](https://www.cdu.edu.au/current-students/life-health-wellbeing/food-support-resources), [Emergency food pantries](https://www.cdu.edu.au/current-students/life-health-wellbeing/food-support-resources)
@@ -284,10 +280,7 @@
 - **University of Wollongong**: [Pulse Pantry](https://pulse.uow.edu.au/pulse-pantry/)
 - **UNSW Sydney**: [Arc Food Hub and 24/7 food lockers](https://www.arc.unsw.edu.au/food-hub)
 
-</details>
-
-<details>
-<summary><b>United Kingdom</b> · 5 schools</summary>
+## United Kingdom · 5 schools
 
 - **Runshaw College**: [Food pantry](https://runshaw.ac.uk/runshaws-food-bank-spreading-kindness-this-christmas/) 🤖
 - **Swansea University**: [Surplus food fridge and Monday free food](https://hwb.swansea.ac.uk/support-wellbeing/cost-of-living/)
@@ -295,17 +288,11 @@
 - **University of Manchester**: [Community fridge and SU Eats meal kits](https://www.studentsupport.manchester.ac.uk/finances/unexpected-financial-need/), [Free breakfasts at the Learning Commons and in exam season](https://www.studentsupport.manchester.ac.uk/finances/unexpected-financial-need/)
 - **University of York**: [Food pantry](https://www.york.ac.uk/students/support/money-housing/cost-of-living/) 🤖
 
-</details>
-
-<details>
-<summary><b>Brazil</b> · 1 school</summary>
+## Brazil · 1 school
 
 - **University of São Paulo**: [Emergency free meals at university restaurants](https://prip.usp.br/servicos/alimentacao/)
 
-</details>
-
-<details>
-<summary><b>Canada</b> · 6 schools</summary>
+## Canada · 6 schools
 
 - **Laurentian University of Sudbury**: [Food pantry](https://laurentian.ca/services/support/food-bank) 🤖
 - **McGill University**: [Happy Belly weekly vegan meals](https://www.mcgill.ca/student-accounts/tuition-fees/fee-descriptions)
@@ -314,20 +301,12 @@
 - **University of the Fraser Valley**: [Food pantry](https://www.ufv.ca/student-experience-office/wellness-programs/ufv-food-pantry/) 🤖
 - **University of Toronto**: [UTSU Food Bank](https://www.utsu.ca/food-bank/)
 
-</details>
-
-<details>
-<summary><b>Ireland</b> · 3 schools</summary>
+## Ireland · 3 schools
 
 - **Dublin City University**: [The Pantry and student breakfast](https://www.dcu.ie/studentsupport/z-finance)
 - **University College Cork**: [Students' Union breakfast club](https://www.ucc.ie/en/sfsa/further-supports/costoflivingmeasures/)
 - **University of Galway**: [Students' Union food pantry](https://su.universityofgalway.ie/news/su-weekly-email-1-3rd-september-2026/)
 
-</details>
-
-<details>
-<summary><b>New Zealand</b> · 1 school</summary>
+## New Zealand · 1 school
 
 - **University of Otago**: [Student association breakfast](https://www.ousa.org.nz/clubsandsocs/services/cuddle-fix-2)
-
-</details>

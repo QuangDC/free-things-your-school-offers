@@ -5,8 +5,7 @@
 
 145 offers · 142 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
-<details>
-<summary><b>United States</b> · 121 schools</summary>
+## United States · 121 schools
 
 - **A.T. Still University**: [Free printing](https://guides.atsu.edu/print) 🤖
 - **Alfred University**: [Free printing](https://my.alfred.edu/information-technology-services/print/) 🤖
@@ -130,20 +129,14 @@
 - **Wharton County Junior College**: [Free printing](https://www.wcjc.edu/support/trio-student-support-services.aspx) 🤖
 - **Woodland Community College**: [Free printing](https://wcc.yccd.edu/support/library/) 🤖
 
-</details>
-
-<details>
-<summary><b>Australia</b> · 4 schools</summary>
+## Australia · 4 schools
 
 - **Adelaide University**: [Free printing](https://adelaide.edu.au/about/aura/The-rise-of-3D-printed-guns-and-sovereign-citizens-create-explosive-mix/) 🤖
 - **Royal Melbourne Institute of Technology**: [Free printing](https://www.rmit.edu.au/students/support-services/it-support-systems/printing) 🤖
 - **University of Southern Queensland**: [Makerspace and 3D printing](https://www.unisq.edu.au/library/unisq-libraries/makerspace) 🤖
 - **University of Sydney**: [3D printing at ThinkSpace and CreateSpace](https://www.library.sydney.edu.au/support/creative-technology/3d-printing)
 
-</details>
-
-<details>
-<summary><b>United Kingdom</b> · 8 schools</summary>
+## United Kingdom · 8 schools
 
 - **Edge Hill University**: [Starter print credit](https://www.edgehill.ac.uk/service/printing/)
 - **Middlesex University - London**: [Free printing](https://www.mdx.ac.uk/student-life/living-costs-uni-on-a-budget/) 🤖
@@ -154,37 +147,23 @@
 - **University of the West of England, Bristol**: [Free printing](https://www.uwe.ac.uk/study/it-services/printing) 🤖
 - **University of Worcester**: [Yearly print credit](https://it.wp.worc.ac.uk/students/study-anywhere/print-copy/)
 
-</details>
-
-<details>
-<summary><b>Canada</b> · 4 schools</summary>
+## Canada · 4 schools
 
 - **Centennial College**: [Free printing](https://library.centennialcollege.ca/spaces-technology/3d-printer/) 🤖
 - **Kwantlen Polytechnic University**: [Free printing](https://www.kpu.ca/it/printing) 🤖
 - **Simon Fraser University**: [Surrey fabricommons makerspace](https://www.sfu.ca/surrey/news-and-events/news-all/campus-news-and-updates/stitching-together-sustainability-and-innovation-at-sfu-surrey-s/)
 - **Toronto Metropolitan University**: [Makerspace and 3D printing](https://library.torontomu.ca/dmelab/home/3dprinting/) 🤖
 
-</details>
-
-<details>
-<summary><b>Ireland</b> · 2 schools</summary>
+## Ireland · 2 schools
 
 - **University College Cork**: [Library 3D printing](https://libguides.ucc.ie/3D-printing)
 - **University of Galway**: [Free printing](https://library.universityofgalway.ie/studying/makerspace/) 🤖, [Makerspace and 3D printing](https://library.universityofgalway.ie/studying/makerspace/) 🤖
 
-</details>
-
-<details>
-<summary><b>New Zealand</b> · 2 schools</summary>
+## New Zealand · 2 schools
 
 - **Massey University**: [Library printing, copying and scanning](https://www.massey.ac.nz/study/library/campus-libraries-and-off-campus-library-services/wellington-campus-library-services/)
 - **University of Waikato**: [Free printing](https://www.waikato.ac.nz/students/support-services/student-ict/printing/) 🤖
 
-</details>
-
-<details>
-<summary><b>Vietnam</b> · 1 school</summary>
+## Vietnam · 1 school
 
 - **RMIT University Vietnam**: [Printing credit](https://www.rmit.edu.vn/students/student-news-and-events/student-news/2026/newbie-101-unlock-library-power)
-
-</details>

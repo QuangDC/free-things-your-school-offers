@@ -5,8 +5,7 @@
 
 35 offers · 30 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
-<details>
-<summary><b>United States</b> · 19 schools</summary>
+## United States · 19 schools
 
 - **Alamo Colleges District**: [3 for Free museum admission](https://www.alamo.edu/3forfree)
 - **Arizona State University**: [Tickets to Sun Devil athletic events](https://heysunny.asu.edu/blog/free-tuition)
@@ -28,18 +27,12 @@
 - **University of Nebraska at Omaha**: [Home sports tickets](https://www.unomaha.edu/milo-bail-student-center/mavcard/index.php)
 - **University of Nevada, Las Vegas**: [Student sports tickets](https://www.unlv.edu/gpsa/recreational-resources)
 
-</details>
-
-<details>
-<summary><b>Australia</b> · 2 schools</summary>
+## Australia · 2 schools
 
 - **University of Canberra**: [UCX membership with a UC Capitals ticket](https://ucx.canberra.edu.au/life-at-uc/ucx-membership/)
 - **Western Sydney University**: [Western Sydney Wanderers match tickets](https://www.westernsydney.edu.au/students)
 
-</details>
-
-<details>
-<summary><b>United Kingdom</b> · 5 schools</summary>
+## United Kingdom · 5 schools
 
 - **Leeds Beckett University**: [Box of Broadcasts](https://libguides.leedsbeckett.ac.uk/subject_support/public_relations_and_journalism/news_media)
 - **University of Cambridge**: [Free entry to Cambridge University Botanic Garden](https://www.botanic.cam.ac.uk/book-tickets/), [Free tickets to the Kettle's Yard house](https://www.kettlesyard.cam.ac.uk/plan-your-visit/)
@@ -47,26 +40,15 @@
 - **University of Leeds**: [BFI Player and Kanopy film streaming](https://library.leeds.ac.uk/news/article/1000/library/328/fresh-start-2026-at-your-libraries)
 - **University of Oxford**: [Free entry to Oxford Botanic Garden](https://www.botanic-garden.ox.ac.uk/visit-garden), [Free entry to Harcourt Arboretum](https://www.botanic-garden.ox.ac.uk/visit-arboretum), [Ashmolean ticketed exhibition: Aphrodite](https://www.ashmolean.org/exhibition/aphrodite-the-making-of-a-goddess)
 
-</details>
-
-<details>
-<summary><b>Canada</b> · 2 schools</summary>
+## Canada · 2 schools
 
 - **McGill University**: [Bookable music jam space](https://www.mcgill.ca/student-accounts/tuition-fees/fee-descriptions)
 - **University of British Columbia**: [Museum of Anthropology admission](https://moa.ubc.ca/faq/)
 
-</details>
-
-<details>
-<summary><b>Japan</b> · 1 school</summary>
+## Japan · 1 school
 
 - **The University of Tokyo**: [National museums' permanent collections](https://www.u-tokyo.ac.jp/ja/students/facility/h17.html)
 
-</details>
-
-<details>
-<summary><b>Vietnam</b> · 1 school</summary>
+## Vietnam · 1 school
 
 - **University of Economics Ho Chi Minh City**: [UEH Shuttle Bus tickets for students with disabilities](https://dsa.ueh.edu.vn/ho-tro-nguoi-hoc-khuyet-tat-cac-truong-hop-dot-xuat/ho-tro-nguoi-hoc-khuyet-tat/ueh-mien-phi-su-dung-dich-vu-shuttle-bus-cho-nguoi-hoc-khuyet-tat/)
-
-</details>

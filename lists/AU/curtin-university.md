@@ -1,0 +1,32 @@
+<!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
+# Curtin University
+
+**5 offers** · [School website](https://www.curtin.edu.au) · [All schools in Australia](../AU.md) · [Edit this school](../../schools/AU/curtin-university.toml)
+
+🤖 = found by a script, not read yet
+
+## Software and subscriptions · 3
+
+[Adobe Creative Cloud](https://www.curtin.edu.au/students/essentials/it/software/), [Grammarly Premium](https://www.curtin.edu.au/news/oasis-news/five-free-softwares-you-can-access-as-a-curtin-student/), [Microsoft 365](https://www.curtin.edu.au/students/essentials/it/guides/microsoft-teams/)
+
+Details for each one are under its field below.
+
+## Design, art, film and media · 1
+
+- **[Adobe Creative Cloud](https://www.curtin.edu.au/students/essentials/it/software/)**: Adobe apps for design, photo and video. See the page for the exact rules. *For: Students.* Checked 2026-12-30 🤖
+
+## Science, maths and data · 1
+
+- **[Library equipment loans](https://students.connect.curtin.edu.au/app/faq/a_id/3896)**: Borrow laptops, power packs, USB-C chargers and scientific calculators for the day. Same-day return; fees apply for late, lost or damaged items. Show your ID card at the help desk on level 2 of the TL Robertson Library. *For: Current students, staff and registered library users.* Also for: Laptops and equipment to borrow. Checked 2026-12-30
+
+## Writing, languages, journalism and humanities · 1
+
+- **[Grammarly Premium](https://www.curtin.edu.au/news/oasis-news/five-free-softwares-you-can-access-as-a-curtin-student/)**: The paid version of the writing assistant, covered by the library's subscription. Announced in May 2025; check that the library still offers it. Get access through the Curtin Library. *For: Curtin students.* Also for: AI tools. Checked 2026-12-30
+
+## Papers, notes and storage · 1
+
+- **[Microsoft 365](https://www.curtin.edu.au/students/essentials/it/guides/microsoft-teams/)**: Microsoft Office apps such as Word, Excel and PowerPoint. See the page for the exact rules. *For: Students.* Checked 2026-12-30 🤖
+
+## Getting around · 1
+
+- **[curtinlink on-demand bus](https://students.connect.curtin.edu.au/app/faq/a_id/3613)**: Book a minibus in an app to reach campus, with no fare or fixed route. Weekdays 7am to 7pm in semester, nearby suburbs only. Book a ride in the curtinlink app. *For: People travelling to the Perth Bentley campus from the local area.* Checked 2026-12-30

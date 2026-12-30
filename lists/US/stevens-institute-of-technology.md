@@ -1,0 +1,20 @@
+<!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
+# Stevens Institute of Technology
+
+**2 offers** · [School website](https://www.stevens.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/stevens-institute-of-technology.toml)
+
+🤖 = found by a script, not read yet
+
+## Software and subscriptions · 1
+
+[Wall Street Journal](https://library.stevens.edu/WSJ)
+
+Details for each one are under its field below.
+
+## Business, economics and marketing · 1
+
+- **[Wall Street Journal](https://library.stevens.edu/WSJ)**: Digital access to the Wall Street Journal. See the page for the exact rules. *For: Students.* Also for: Writing, languages, journalism and humanities. Checked 2026-12-30 🤖
+
+## Help with classes · 1
+
+- **[Tutoring](https://www.stevens.edu/student-life/student-support)**: Tutoring outside class to help with your courses. See the page for the exact rules. *For: Students.* Checked 2026-12-30 🤖

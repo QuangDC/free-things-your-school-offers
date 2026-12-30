@@ -1,0 +1,36 @@
+<!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
+# University of Sydney
+
+**6 offers** · [School website](https://www.sydney.edu.au) · [All schools in Australia](../AU.md) · [Edit this school](../../schools/AU/university-of-sydney.toml)
+
+🤖 = found by a script, not read yet
+
+## Software and subscriptions · 2
+
+[Canva Campus premium](https://www.sydney.edu.au/students/student-it/apps.html), [Downloadable study apps (MATLAB, Mathematica, EndNote and more)](https://www.sydney.edu.au/students/student-it/apps.html)
+
+Details for each one are under its field below.
+
+## Computing and IT · 1
+
+- **[Downloadable study apps (MATLAB, Mathematica, EndNote and more)](https://www.sydney.edu.au/students/student-it/apps.html)**: Maths, statistics, referencing and Microsoft developer tools for your own device, plus streamed specialist apps. Only while enrolled; some apps need the campus network or VPN, or run on Windows only. Download from the student IT apps page, or stream apps through UniConnect Cloud. *For: Enrolled students; the page's advice is written for those located onshore in Australia.* Also for: Engineering and architecture, Science, maths and data, Writing, languages, journalism and humanities, Papers, notes and storage. Checked 2026-12-30
+
+## Design, art, film and media · 1
+
+- **[Canva Campus premium](https://www.sydney.edu.au/students/student-it/apps.html)**: Premium Canva design tools for making slides, posters and resumes. Only while enrolled; AI features must follow the university's AI rules. Sign in to Canva with your UniKey. *For: University of Sydney students while enrolled.* Also for: Business, economics and marketing. Checked 2026-12-30
+
+## Engineering and architecture · 1
+
+- **[3D printing at ThinkSpace and CreateSpace](https://www.library.sydney.edu.au/support/creative-technology/3d-printing)**: Library technology spaces let students 3D print with both the printer time and the plastic provided free. Up to 4 hours and 150 g per print, single colour, limited colours and material types. Book a library 3D printer at least 24 hours ahead and bring an STL file on a USB drive. *For: Current students and staff.* Also for: Printing. Checked 2026-12-30
+
+## Getting around · 1
+
+- **[Bus, shuttle or transit rides](https://www.sydney.edu.au/students/fees/materials-equipment.html)**: Rides on a campus shuttle or local public transport. See the page for the exact rules. *For: Students.* Checked 2026-12-30 🤖
+
+## Health, counselling and gym · 1
+
+- **[Counselling](https://www.sydney.edu.au/study/student-life/student-support.html)**: Talk with a counsellor through the school. See the page for the exact rules. *For: Students.* Checked 2026-12-30 🤖
+
+## Legal, tax and money help · 1
+
+- **[Student casework and legal help (SRC and SUPRA)](https://www.sydney.edu.au/students/student-representation.html)**: Student organisations give advice and legal help on tenancy, work, Centrelink and academic matters. Covers most, not all, legal matters; postgraduates must join SUPRA first. Contact the SRC, or join SUPRA for free and then ask for help. *For: Undergraduates through the SRC; postgraduates through SUPRA.* Checked 2026-12-30

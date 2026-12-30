@@ -12,8 +12,7 @@
 - [JMP Student Edition](https://www.jmp.com/en/academic/jmp-student-edition): Menu-driven statistics and data visualization software for Windows and macOS.
 - [SAS Viya for Learners](https://www.sas.com/en_us/software/viya-for-learners.html): Cloud platform for data science, machine learning and statistics using SAS, Python or R.
 
-<details>
-<summary><b>United States</b> · 45 schools</summary>
+## United States · 45 schools
 
 - **Augusta University**: [JMP](https://www.augusta.edu/it/software.php) 🤖
 - **Boston College**: [ArcGIS](https://www.bc.edu/content/bc-web/offices/its/services/research-services/software.html) 🤖, [Mathematica](https://www.bc.edu/content/bc-web/offices/its/services/research-services/software.html) 🤖, [MATLAB](https://www.bc.edu/content/bc-web/offices/its/services/research-services/software.html) 🤖, [Qualtrics](https://www.bc.edu/content/bc-web/offices/its/services/research-services/software.html) 🤖
@@ -61,10 +60,7 @@
 - **Winthrop University**: [Mathematica](https://www.winthrop.edu/technology/student-laptops.aspx) 🤖
 - **Wright State University**: [MATLAB](https://www.wright.edu/information-technology/matlab-software) 🤖
 
-</details>
-
-<details>
-<summary><b>Australia</b> · 6 schools</summary>
+## Australia · 6 schools
 
 - **Curtin University**: [Library equipment loans](https://students.connect.curtin.edu.au/app/faq/a_id/3896)
 - **Monash University**: [ArcGIS Online](https://www.monash.edu/esolutions/software/catalogue), [ArcGIS Pro](https://www.monash.edu/esolutions/software/catalogue), [ArcGIS CityEngine](https://www.monash.edu/esolutions/software/catalogue), [ChemDraw](https://www.monash.edu/esolutions/software/catalogue), [EViews](https://www.monash.edu/esolutions/software/catalogue), [JMP Student Edition](https://www.monash.edu/esolutions/software/catalogue), [LabVIEW](https://www.monash.edu/esolutions/software/catalogue), [Mathematica](https://www.monash.edu/esolutions/software/catalogue), [MATLAB and Simulink](https://www.monash.edu/esolutions/software/catalogue), [MATLAB Online](https://www.monash.edu/esolutions/software/catalogue), [NVivo](https://www.monash.edu/esolutions/software/catalogue), [PASCO Capstone](https://www.monash.edu/esolutions/software/catalogue), [PyMOL](https://www.monash.edu/esolutions/software/catalogue), [Qualtrics](https://www.monash.edu/esolutions/software/catalogue), [RevMan Web](https://www.monash.edu/esolutions/software/catalogue), [SAS](https://www.monash.edu/esolutions/software/catalogue), [SigmaPlot](https://www.monash.edu/esolutions/software/catalogue), [SingleCrystal](https://www.monash.edu/esolutions/software/catalogue), [SPSS Statistics](https://www.monash.edu/esolutions/software/catalogue), [SPSS AMOS](https://www.monash.edu/esolutions/software/catalogue), [Stata](https://www.monash.edu/esolutions/software/catalogue), [Survey software for students](https://www.monash.edu/esolutions/software/catalogue), [SYSTAT](https://www.monash.edu/esolutions/software/catalogue)
@@ -73,10 +69,7 @@
 - **University of Sydney**: [Downloadable study apps (MATLAB, Mathematica, EndNote and more)](https://www.sydney.edu.au/students/student-it/apps.html)
 - **Victoria University**: [MATLAB and Simulink](https://www.vu.edu.au/about-vu/facilities-services-retail/services-retail/it-services/download-apps-software)
 
-</details>
-
-<details>
-<summary><b>United Kingdom</b> · 6 schools</summary>
+## United Kingdom · 6 schools
 
 - **Goldsmiths, University of London**: [NVivo](https://www.gold.ac.uk/it/apps/) 🤖, [SPSS Statistics](https://www.gold.ac.uk/it/apps/) 🤖, [MATLAB](https://www.gold.ac.uk/it/apps/) 🤖
 - **London Metropolitan University**: [NVivo](https://student.londonmet.ac.uk/it-resources/software-for-students/) 🤖, [SPSS Statistics](https://student.londonmet.ac.uk/it-resources/software-for-students/) 🤖, [ChemDraw](https://student.londonmet.ac.uk/it-resources/software-for-students/) 🤖, [Maple](https://student.londonmet.ac.uk/it-resources/software-for-students/) 🤖
@@ -85,33 +78,19 @@
 - **University of Cambridge**: [MATLAB, ArcGIS and JMP licences](https://www.it.cam.ac.uk/software-and-services/get-software)
 - **University of Sussex**: [SPSS statistics software](https://www.sussex.ac.uk/study/student-life/studying/academic-facilities) 🤖
 
-</details>
-
-<details>
-<summary><b>Canada</b> · 2 schools</summary>
+## Canada · 2 schools
 
 - **University of British Columbia**: [SPSS statistics software](https://www.sauder.ubc.ca/programs/real-estate/credit-programs/statistical-software) 🤖
 - **University of Regina**: [ArcGIS](https://www.uregina.ca/is/software-downloads.html) 🤖
 
-</details>
-
-<details>
-<summary><b>Ireland</b> · 1 school</summary>
+## Ireland · 1 school
 
 - **University of Limerick**: [MATLAB](https://www.ul.ie/itd/student-it-services/software-for-students) 🤖
 
-</details>
-
-<details>
-<summary><b>Japan</b> · 1 school</summary>
+## Japan · 1 school
 
 - **The University of Tokyo**: [MATLAB campus-wide licence](https://utelecon.adm.u-tokyo.ac.jp/en/matlab/)
 
-</details>
-
-<details>
-<summary><b>Mexico</b> · 1 school</summary>
+## Mexico · 1 school
 
 - **National Autonomous University of Mexico**: [MATLAB for the UNAM community](https://www.tic.unam.mx/2019/08/26/matlab-disponible-para-comunidad-unam/)
-
-</details>

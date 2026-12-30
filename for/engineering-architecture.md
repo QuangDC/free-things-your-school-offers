@@ -11,8 +11,7 @@
 - [Vectorworks Design Suite educational license](https://www.vectorworks.net/en-US/education): Professional design software for buildings, landscapes and entertainment, with cloud services.
 - [Ansys Student](https://ansys.synopsys.com/academic/students/ansys-student): Engineering simulation software covering structures, fluids and more.
 
-<details>
-<summary><b>United States</b> · 49 schools</summary>
+## United States · 49 schools
 
 - **Arizona State University**: [Library Makerspace](https://heysunny.asu.edu/blog/free-tuition)
 - **Boston College**: [ArcGIS](https://www.bc.edu/content/bc-web/offices/its/services/research-services/software.html) 🤖, [MATLAB](https://www.bc.edu/content/bc-web/offices/its/services/research-services/software.html) 🤖
@@ -64,10 +63,7 @@
 - **Utah State University**: [Adobe, MATLAB and SolidWorks for personal computers](https://engineering.usu.edu/students/engineering-computer-lab/index)
 - **Wright State University**: [MATLAB](https://www.wright.edu/information-technology/matlab-software) 🤖
 
-</details>
-
-<details>
-<summary><b>Australia</b> · 5 schools</summary>
+## Australia · 5 schools
 
 - **Australian National University**: [ANU MakerSpace membership](https://makerspace.anu.edu.au/page/find_us.html)
 - **Monash University**: [ArcGIS Online](https://www.monash.edu/esolutions/software/catalogue), [ArcGIS Pro](https://www.monash.edu/esolutions/software/catalogue), [ArcGIS CityEngine](https://www.monash.edu/esolutions/software/catalogue), [LabVIEW](https://www.monash.edu/esolutions/software/catalogue), [MATLAB and Simulink](https://www.monash.edu/esolutions/software/catalogue), [MATLAB Online](https://www.monash.edu/esolutions/software/catalogue), [PASCO Capstone](https://www.monash.edu/esolutions/software/catalogue), [SOLIDWORKS Student Edition](https://www.monash.edu/esolutions/software/catalogue)
@@ -75,10 +71,7 @@
 - **University of Sydney**: [3D printing at ThinkSpace and CreateSpace](https://www.library.sydney.edu.au/support/creative-technology/3d-printing), [Downloadable study apps (MATLAB, Mathematica, EndNote and more)](https://www.sydney.edu.au/students/student-it/apps.html)
 - **Victoria University**: [MATLAB and Simulink](https://www.vu.edu.au/about-vu/facilities-services-retail/services-retail/it-services/download-apps-software)
 
-</details>
-
-<details>
-<summary><b>United Kingdom</b> · 6 schools</summary>
+## United Kingdom · 6 schools
 
 - **Goldsmiths, University of London**: [MATLAB](https://www.gold.ac.uk/it/apps/) 🤖
 - **University of Bristol**: [MATLAB](https://www.bristol.ac.uk/cmm/software/realcom/) 🤖
@@ -87,36 +80,22 @@
 - **University of Leeds**: [Library Makerspace and Library of Things](https://library.leeds.ac.uk/news/article/1000/library/328/fresh-start-2026-at-your-libraries)
 - **University of Wales Trinity Saint David**: [Microsoft 365, Windows 11 and Autodesk tools](https://digitalservices.uwtsd.ac.uk/itsd/student-technology-offers/)
 
-</details>
-
-<details>
-<summary><b>Canada</b> · 3 schools</summary>
+## Canada · 3 schools
 
 - **Simon Fraser University**: [Surrey fabricommons makerspace](https://www.sfu.ca/surrey/news-and-events/news-all/campus-news-and-updates/stitching-together-sustainability-and-innovation-at-sfu-surrey-s/)
 - **Toronto Metropolitan University**: [Makerspace and 3D printing](https://library.torontomu.ca/dmelab/home/3dprinting/) 🤖
 - **University of Regina**: [ArcGIS](https://www.uregina.ca/is/software-downloads.html) 🤖
 
-</details>
-
-<details>
-<summary><b>Ireland</b> · 3 schools</summary>
+## Ireland · 3 schools
 
 - **University College Cork**: [Library 3D printing](https://libguides.ucc.ie/3D-printing)
 - **University of Galway**: [Makerspace and 3D printing](https://library.universityofgalway.ie/studying/makerspace/) 🤖
 - **University of Limerick**: [MATLAB](https://www.ul.ie/itd/student-it-services/software-for-students) 🤖
 
-</details>
-
-<details>
-<summary><b>Japan</b> · 1 school</summary>
+## Japan · 1 school
 
 - **The University of Tokyo**: [MATLAB campus-wide licence](https://utelecon.adm.u-tokyo.ac.jp/en/matlab/)
 
-</details>
-
-<details>
-<summary><b>Mexico</b> · 1 school</summary>
+## Mexico · 1 school
 
 - **National Autonomous University of Mexico**: [MATLAB for the UNAM community](https://www.tic.unam.mx/2019/08/26/matlab-disponible-para-comunidad-unam/)
-
-</details>

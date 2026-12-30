@@ -11,8 +11,7 @@
 - [Notion Education Plan](https://www.notion.com/product/notion-for-education): Notes, planning and project workspace with 30-day version history.
 - [Miro Education (student plan)](https://miro.com/education-whiteboard/): Online whiteboard with unlimited boards for a team of up to 10.
 
-<details>
-<summary><b>United States</b> · 285 schools</summary>
+## United States · 285 schools
 
 - **Abraham Baldwin Agricultural College**: [Microsoft 365](https://www.abac.edu/campus_life/technology.html) 🤖
 - **Adelphi University**: [Microsoft 365](https://www.adelphi.edu/it-services/) 🤖
@@ -300,10 +299,7 @@
 - **Wright State University**: [Microsoft 365](https://www.wright.edu/information-technology/microsoft-365) 🤖
 - **York Technical College**: [Microsoft 365](https://www.yorktech.edu/current-students/) 🤖
 
-</details>
-
-<details>
-<summary><b>Australia</b> · 17 schools</summary>
+## Australia · 17 schools
 
 - **Charles Darwin University**: [Microsoft Office 365 on your own devices](https://www.cdu.edu.au/dts/cdu-portal/microsoft-office-365)
 - **Curtin University**: [Microsoft 365](https://www.curtin.edu.au/students/essentials/it/guides/microsoft-teams/) 🤖
@@ -323,10 +319,7 @@
 - **Victoria University**: [Read&Write and OrbitNote](https://www.vu.edu.au/about-vu/facilities-services-retail/services-retail/it-services/download-apps-software), [Microsoft 365](https://www.vu.edu.au/about-vu/facilities-services-retail/services-retail/it-services/download-apps-software/office-365-for-students-staff) 🤖
 - **Western Sydney University**: [Adobe apps and Microsoft Office](https://www.westernsydney.edu.au/orientation/new-student-hub/systems)
 
-</details>
-
-<details>
-<summary><b>United Kingdom</b> · 33 schools</summary>
+## United Kingdom · 33 schools
 
 - **Bangor University**: [Microsoft 365 apps and OneDrive](https://www.bangor.ac.uk/digital-services)
 - **Falmouth University**: [Microsoft 365](https://www.falmouth.ac.uk/study/undergraduate/creative-music-technology) 🤖
@@ -362,10 +355,7 @@
 - **University of Westminster**: [Microsoft 365](https://www.westminster.ac.uk/current-students/studies/study-skills-and-training/digital-skills/microsoft-365-access) 🤖
 - **University of Wolverhampton**: [Microsoft 365](https://www.wlv.ac.uk/its/microsoft-365/) 🤖
 
-</details>
-
-<details>
-<summary><b>Canada</b> · 15 schools</summary>
+## Canada · 15 schools
 
 - **College of New Caledonia**: [Microsoft 365](https://www.cnc.bc.ca/current-students/technology) 🤖
 - **Concordia University**: [Microsoft 365](https://www.concordia.ca/it/services/microsoft-365.html) 🤖
@@ -383,40 +373,25 @@
 - **University of Waterloo**: [Microsoft 365](https://uwaterloo.ca/student-it-services/)
 - **University of Western Ontario**: [Microsoft 365](https://wts.uwo.ca/microsoft-365/) 🤖
 
-</details>
-
-<details>
-<summary><b>Finland</b> · 1 school</summary>
+## Finland · 1 school
 
 - **University of Helsinki**: [Microsoft 365 Apps for your own devices](https://helpdesk.it.helsinki.fi/en/information-security-and-cloud-services/cloud-services/microsoft-365-services)
 
-</details>
-
-<details>
-<summary><b>Germany</b> · 1 school</summary>
+## Germany · 1 school
 
 - **Technical University of Munich**: [LRZ Cloud Storage](https://doku.lrz.de/cloud-storage-kurzbeschreibung-11476147.html)
 
-</details>
-
-<details>
-<summary><b>Ireland</b> · 3 schools</summary>
+## Ireland · 3 schools
 
 - **Dublin City University**: [Microsoft Office 365](https://www.dcu.ie/dts/news/2026/sep/welcome-new-students)
 - **University of Galway**: [Microsoft 365 Copilot](https://www.universityofgalway.ie/copilot/)
 - **University of Limerick**: [Microsoft 365](https://www.ul.ie/itd/student-it-services/software-for-students) 🤖
 
-</details>
-
-<details>
-<summary><b>Japan</b> · 1 school</summary>
+## Japan · 1 school
 
 - **The University of Tokyo**: [UTokyo Microsoft License](https://utelecon.adm.u-tokyo.ac.jp/en/oc/)
 
-</details>
-
-<details>
-<summary><b>New Zealand</b> · 5 schools</summary>
+## New Zealand · 5 schools
 
 - **Massey University**: [Microsoft 365](https://www.massey.ac.nz/student-life/starting-university/get-set-up-on-masseys-systems/) 🤖
 - **Open Polytechnic**: [Microsoft 365](https://www.openpolytechnic.ac.nz/current-students/open-polytechnic-online/accessing-your-student-email-and-free-office-365/) 🤖
@@ -424,24 +399,15 @@
 - **University of Canterbury**: [Read & Write support software](https://www.canterbury.ac.nz/study/study-support-info/study-support/assistive-technology/assistive-technologies), [One terabyte of OneDrive storage](https://www.canterbury.ac.nz/life/it-logins-and-tools)
 - **University of Otago**: [EndNote and Microsoft 365](https://ask.otago.ac.nz/knowledgebase/article/KA-10001984/en-us)
 
-</details>
-
-<details>
-<summary><b>South Africa</b> · 1 school</summary>
+## South Africa · 1 school
 
 - **University of Cape Town**: [Microsoft 365 on up to five devices](https://icts.uct.ac.za/services-hardware-and-software-software-microsoft-software/office-365-students), [Trellix anti-virus](https://www.news.uct.ac.za/publications/campuslife/2026/04/)
 
-</details>
-
-<details>
-<summary><b>Switzerland</b> · 1 school</summary>
+## Switzerland · 1 school
 
 - **ETH Zurich**: [Microsoft 365 and IT Shop software](https://ethz.ch/en/the-eth-zurich/education/bringyourowndevice.html)
 
-</details>
-
-<details>
-<summary><b>Vietnam</b> · 8 schools</summary>
+## Vietnam · 8 schools
 
 - **Can Tho University**: [Microsoft 365 online account](https://tansinhvien.ctu.edu.vn/noi-q/su-dung-dich-vu-ung-dung-tren-mang-truong), [Student mailbox with 30 GB](https://tansinhvien.ctu.edu.vn/noi-q/su-dung-dich-vu-ung-dung-tren-mang-truong)
 - **Foreign Trade University, Ho Chi Minh City Campus**: [Microsoft 365 A1 through school email](https://hcmc.ftu.edu.vn/y-kien-phan-hoi/)
@@ -451,5 +417,3 @@
 - **RMIT University Vietnam**: [Microsoft Office 365 apps](https://www.rmit.edu.vn/students/support/it-support)
 - **University of Science and Technology - The University of Danang**: [Microsoft 365 A3 for students](http://dut.udn.vn/Tintuc/Thongbao/id/12157)
 - **University of Science, VNU-HCM**: [Microsoft Office and 1 TB OneDrive](https://hcmus.edu.vn/thong-bao-ve-viec-trien-khai-email-sinh-vien/)
-
-</details>

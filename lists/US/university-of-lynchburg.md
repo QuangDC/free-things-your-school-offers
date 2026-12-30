@@ -1,0 +1,24 @@
+<!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
+# University of Lynchburg
+
+**3 offers** · [School website](https://www.lynchburg.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/university-of-lynchburg.toml)
+
+🤖 = found by a script, not read yet
+
+## Software and subscriptions · 2
+
+[LinkedIn Learning](https://www.lynchburg.edu/linkedin-learning-available-at-no-cost-to-lynchburg-students-faculty-and-staff/), [New York Times](https://libraryguides.lynchburg.edu/printpubs)
+
+Details for each one are under its field below.
+
+## Business, economics and marketing · 1
+
+- **[LinkedIn Learning](https://www.lynchburg.edu/linkedin-learning-available-at-no-cost-to-lynchburg-students-faculty-and-staff/)**: Online video courses on business, software and creative skills. See the page for the exact rules. *For: Students and staff.* Also for: Help with classes, Finding a job. Checked 2026-12-30 🤖
+
+## Writing, languages, journalism and humanities · 1
+
+- **[New York Times](https://libraryguides.lynchburg.edu/printpubs)**: Digital access to the New York Times. See the page for the exact rules. *For: Students.* Checked 2026-12-30 🤖
+
+## Food · 1
+
+- **[Food pantry](https://www.lynchburg.edu/student-life/belonging/spiritual-life/)**: Groceries from the school's food pantry. See the page for the exact rules. *For: Students and staff.* Checked 2026-12-30 🤖

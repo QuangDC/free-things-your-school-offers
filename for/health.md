@@ -5,8 +5,7 @@
 
 762 offers · 689 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
-<details>
-<summary><b>United States</b> · 577 schools</summary>
+## United States · 577 schools
 
 - **Adirondack Community College**: [Counselling](https://www.sunyacc.edu/campus-life/title-ix) 🤖, [Campus gym](https://www.sunyacc.edu/campus-life/ways-get-involved) 🤖
 - **Alamo Colleges District**: [Counselling](https://www.alamo.edu/nvc/experience-nvc/current-students/counseling-services/) 🤖
@@ -586,10 +585,7 @@
 - **Young Harris College**: [Counselling](https://www.yhc.edu/student-life/health-and-wellness/student-counseling-center/) 🤖
 - **YTI Career Institute**: [Counselling](https://yti.edu/student-life/) 🤖
 
-</details>
-
-<details>
-<summary><b>Australia</b> · 19 schools</summary>
+## Australia · 19 schools
 
 - **Adelaide University**: [Counselling on campus, online or by phone](https://adelaideuni.edu.au/students/student-services/health-and-wellbeing/)
 - **Bond University**: [Counselling](https://bond.edu.au/current-students/services-support) 🤖
@@ -611,10 +607,7 @@
 - **Victoria University**: [Counselling](https://www.vu.edu.au/student-experience/advice-support/counselling-mental-health) 🤖
 - **Western Sydney University**: [Counselling](https://www.westernsydney.edu.au/future/student-life/counselling-service) 🤖
 
-</details>
-
-<details>
-<summary><b>United Kingdom</b> · 39 schools</summary>
+## United Kingdom · 39 schools
 
 - **Abertay University Dundee**: [Counselling](https://www.abertay.ac.uk/life/student-support-and-services/counselling-and-mental-health/) 🤖, [Period products](https://www.abertay.ac.uk/life/student-support-and-services/cost-of-living/) 🤖
 - **Anglia Ruskin University**: [Counselling](https://www.aru.ac.uk/student-life/preparing-for-study/starting-your-course) 🤖
@@ -656,10 +649,7 @@
 - **Wakefield College**: [Counselling](https://www.heartofyorkshire.ac.uk/students/information-for-current-students/safeguarding) 🤖
 - **West Herts College**: [Counselling](https://www.westherts.ac.uk/student-life/student-support/additional-learning-support) 🤖
 
-</details>
-
-<details>
-<summary><b>Canada</b> · 33 schools</summary>
+## Canada · 33 schools
 
 - **Algonquin College**: [Counselling](https://www.algonquincollege.com/counselling/) 🤖
 - **Bishop's University**: [Counselling](https://www.ubishops.ca/student-services/faq/) 🤖
@@ -695,17 +685,11 @@
 - **Wilfrid Laurier University**: [Period products](https://students.wlu.ca/support-and-wellness/student-wellness-centre/assets/resources/menstrual-equity-program.html) 🤖
 - **Yukon University**: [Campus gym](https://www.yukonu.ca/current-students/health-wellness/athletics-recreation) 🤖, [Counselling](https://www.yukonu.ca/current-students/health-wellness/counselling-services) 🤖
 
-</details>
-
-<details>
-<summary><b>Hong Kong</b> · 1 school</summary>
+## Hong Kong · 1 school
 
 - **The University of Hong Kong**: [Counselling and psychological services](https://www.cedars.hku.hk/mwb/mh-support/counselling), [Doctor consultations at the University Health Service](https://www.uhs.hku.hk/eligibility-student/)
 
-</details>
-
-<details>
-<summary><b>Ireland</b> · 6 schools</summary>
+## Ireland · 6 schools
 
 - **Dublin City University**: [Counselling and personal development](https://www.dcu.ie/counselling), [Period products](https://www.dcu.ie/studentsupport/international) 🤖
 - **Griffith College**: [Counselling](https://www.griffith.ie/locations/cork/student-support) 🤖
@@ -714,10 +698,7 @@
 - **University College Dublin**: [Campus gym membership](https://www.ucd.ie/global/currentstudents/campuslife/)
 - **University of Galway**: [Student Health Unit visits](https://www.universityofgalway.ie/health_unit/servicesfees/), [Counselling](https://www.universityofgalway.ie/counsellors/) 🤖
 
-</details>
-
-<details>
-<summary><b>New Zealand</b> · 7 schools</summary>
+## New Zealand · 7 schools
 
 - **Ara Institute of Canterbury**: [Counselling](https://www.ara.ac.nz/student-services/health-and-wellbeing/counselling/) 🤖
 - **Massey University**: [Counselling, on campus or remote](https://www.massey.ac.nz/student-life/services-and-support-for-students/counselling-services/)
@@ -727,17 +708,11 @@
 - **University of Otago**: [Puawaitanga phone and online counselling](https://ask.otago.ac.nz/knowledgebase/article/KA-10003659)
 - **University of Waikato**: [Mental health and counselling support](https://www.waikato.ac.nz/students/health-wellbeing/student-health/mental-health/)
 
-</details>
-
-<details>
-<summary><b>Switzerland</b> · 1 school</summary>
+## Switzerland · 1 school
 
 - **ETH Zurich**: [Counselling and coaching sessions](https://ethz.ch/students/en/counselling/beratung-coaching/sessions.html)
 
-</details>
-
-<details>
-<summary><b>Vietnam</b> · 6 schools</summary>
+## Vietnam · 6 schools
 
 - **Hanoi University of Science and Technology**: [Psychological counselling office](https://scls.hust.edu.vn/vi/tuyen-sinh/quy-che-diem-chuan/scls-hoc-tap-va-danh-gia-79.html)
 - **Ho Chi Minh City University of Economics and Finance**: [Counselling and legal advice](https://www.uef.edu.vn/tttvtl_htpl/quy-trinh-dang-ky-tham-van/dang-ky-16144)
@@ -745,5 +720,3 @@
 - **RMIT University Vietnam**: [Counselling and Psychological Services](https://www.rmit.edu.vn/about-us/rmit-parents-and-family/family-connect/resources), [Fitness classes and sports courts](https://www.rmit.edu.vn/students/student-news-and-events/student-news/newbie-101-the-essential-guide-hub)
 - **University of Economics Ho Chi Minh City**: [Psychological counselling](https://future.ueh.edu.vn/335-ho-tro-suc-khoe-tinh-than-cho-sinh-vien/)
 - **University of Science, VNU-HCM**: [Mental health support and counselling](https://ctsv.hcmus.edu.vn/news/sinh-vien-hieu-gi-ve-suc-khoe-tinh-than)
-
-</details>

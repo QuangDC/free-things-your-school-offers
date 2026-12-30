@@ -5,8 +5,7 @@
 
 685 offers · 558 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
-<details>
-<summary><b>United States</b> · 473 schools</summary>
+## United States · 473 schools
 
 - **Adelphi University**: [Laptops for students](https://www.adelphi.edu/library-services/) 🤖
 - **Alamance Community College**: [Laptops for students](https://library.alamancecc.edu/library/laptops) 🤖
@@ -482,10 +481,7 @@
 - **YTI Career Institute**: [Camera and equipment loans](https://yti.edu/student-life/transportation/) 🤖
 - **Yuba College**: [Laptops for students](https://yc.yccd.edu/academics/library/services/) 🤖
 
-</details>
-
-<details>
-<summary><b>Australia</b> · 11 schools</summary>
+## Australia · 11 schools
 
 - **Adelaide University**: [Self-service laptop loans](https://adelaide.edu.au/library/study/), [iPad loans for up to 12 weeks](https://adelaide.edu.au/library/study/), [Equity long-term laptop loan](https://adelaide.edu.au/students/student-services/finances/)
 - **Australian National University**: [ANU MakerSpace membership](https://makerspace.anu.edu.au/page/find_us.html)
@@ -499,10 +495,7 @@
 - **University of Wollongong**: [24-hour laptop loans](https://www.uow.edu.au/its/support/)
 - **UNSW Sydney**: [Second Life Hub household and tech loans](https://arc.unsw.edu.au/ssaf), [Library laptop lockers](https://www.library.unsw.edu.au/using-the-library/computers)
 
-</details>
-
-<details>
-<summary><b>United Kingdom</b> · 49 schools</summary>
+## United Kingdom · 49 schools
 
 - **Abertay University Dundee**: [Laptops for students](https://www.abertay.ac.uk/life/student-support-and-services/cost-of-living/) 🤖
 - **Anglia Ruskin University**: [Laptops for students](https://www.aru.ac.uk/study/postgraduate/sqe-professional-legal-practice) 🤖
@@ -554,10 +547,7 @@
 - **University of York**: [Laptops for students](https://www.york.ac.uk/students/support/money-housing/cost-of-living/) 🤖
 - **York St John University**: [Laptops for students](https://www.yorksj.ac.uk/study/student-support/specialist-support/commuting/) 🤖
 
-</details>
-
-<details>
-<summary><b>Canada</b> · 22 schools</summary>
+## Canada · 22 schools
 
 - **Camosun College**: [Laptops for students](https://www.camosun.bc.ca/services/library/borrow) 🤖
 - **Centennial College**: [Laptops for students](https://library.centennialcollege.ca/faqs/) 🤖
@@ -582,13 +572,8 @@
 - **University of Victoria**: [Laptops for students](https://www.uvic.ca/library/find-borrow/borrowing/index.php) 🤖, [Camera and equipment loans](https://www.uvic.ca/library/find-borrow/borrowing/index.php) 🤖
 - **École des Hautes Études Commerciales**: [Laptops for students](https://www.hec.ca/en/library/services/borrowing-ill) 🤖
 
-</details>
-
-<details>
-<summary><b>Ireland</b> · 3 schools</summary>
+## Ireland · 3 schools
 
 - **Technological University Dublin**: [Laptops for students](https://www.tudublin.ie/library/using-the-library/laptop-loans/) 🤖
 - **University College Dublin**: [Library laptop loans](https://www.ucd.ie/library/use/laptops/)
 - **University of Galway**: [Makerspace and 3D printing](https://library.universityofgalway.ie/studying/makerspace/) 🤖, [Camera and equipment loans](https://library.universityofgalway.ie/studying/makerspace/) 🤖
-
-</details>

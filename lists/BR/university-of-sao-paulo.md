@@ -1,0 +1,14 @@
+<!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
+# University of São Paulo (Universidade de São Paulo)
+
+**2 offers** · [School website](https://www5.usp.br) · [All schools in Brazil](../BR.md) · [Edit this school](../../schools/BR/university-of-sao-paulo.toml)
+
+🤖 = found by a script, not read yet
+
+## Getting around · 1
+
+- **[BUSP bus pass to the metro](https://www.fea.usp.br/fea/bilhete-unico-e-busp)**: A USP transit card covers the circular buses linking the main campus with Butantã metro station. Valid only on certain campus circular lines, with limited use. Request the Bilhete USP in your USP student system under Cartão USP. *For: USP students, teachers and staff at the São Paulo main campus.* Checked 2026-12-30
+
+## Food · 1
+
+- **[Emergency free meals at university restaurants](https://prip.usp.br/servicos/alimentacao/)**: Students granted emergency food aid eat at USP's restaurants without paying. Needs approval and lasts six months; other students pay a subsidised price. Apply for emergency aid as described on the student support (PRIP) pages. *For: USP students approved for emergency food aid.* Checked 2026-12-30

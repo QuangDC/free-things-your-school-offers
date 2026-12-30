@@ -5,8 +5,7 @@
 
 147 offers · 136 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
-<details>
-<summary><b>United States</b> · 101 schools</summary>
+## United States · 101 schools
 
 - **Anoka-Ramsey Community College**: [Legal help](https://www.anokaramsey.edu/support/health-and-wellbeing/basic-needs-support/legal-resources.html) 🤖
 - **Aquinas College**: [Tax return help](https://www.aquinas.edu/academics/accounting/volunteer-income-tax-assistance-program.html) 🤖
@@ -110,10 +109,7 @@
 - **Washington State University**: [Student Legal Services consultations](https://sls.wsu.edu/services/free-consultations/)
 - **Yuba College**: [Legal help](https://yc.yccd.edu/student/undocumented-students/) 🤖
 
-</details>
-
-<details>
-<summary><b>Australia</b> · 14 schools</summary>
+## Australia · 14 schools
 
 - **Adelaide University**: [Legal help](https://adelaide.edu.au/students/student-services/wellbeing-safety/) 🤖
 - **Australian National University**: [ANUSA Legal Service](https://anusa.com.au/services/legal/)
@@ -130,10 +126,7 @@
 - **UNSW Sydney**: [Arc legal advice](https://www.arc.unsw.edu.au/help/international-support)
 - **Western Sydney University**: [Student Legal Service](https://www.westernsydney.edu.au/schools/sol/student-legal-service)
 
-</details>
-
-<details>
-<summary><b>United Kingdom</b> · 13 schools</summary>
+## United Kingdom · 13 schools
 
 - **Birmingham City University**: [Legal help](https://www.bcu.ac.uk/subject-areas/law/law-clinic/get-free-legal-advice) 🤖
 - **Edge Hill University**: [Legal help](https://www.edgehill.ac.uk/departments/academic/law/free-legal-advice-law-clinic/) 🤖
@@ -149,42 +142,25 @@
 - **University of Suffolk**: [Legal help](https://www.uos.ac.uk/about/legal-advice-centre/what-we-do/) 🤖
 - **University of Westminster**: [Legal help](https://www.westminster.ac.uk/about-us/visit-us/legal-advice-clinic) 🤖
 
-</details>
-
-<details>
-<summary><b>Canada</b> · 3 schools</summary>
+## Canada · 3 schools
 
 - **Toronto Metropolitan University**: [Legal help](https://www.torontomu.ca/current-students/personal-information/transitioning/) 🤖
 - **University of Toronto**: [Downtown Legal Services](https://jackmanlaw.utoronto.ca/dls/about-us), [U of T Free Store](https://www.fs.utoronto.ca/sustainability/free-store/), [UTSU tax clinics](https://www.utsu.ca/)
 - **University of Waterloo**: [Student Legal Protection Program](https://wusa.ca/wusa-101-free-legal-services-for-students/)
 
-</details>
-
-<details>
-<summary><b>Germany</b> · 1 school</summary>
+## Germany · 1 school
 
 - **Technical University of Munich**: [Student legal advisory service](https://www.studierendenwerk-muenchen-oberbayern.de/en/advice-and-counselling/legal-advisory-service/)
 
-</details>
-
-<details>
-<summary><b>New Zealand</b> · 2 schools</summary>
+## New Zealand · 2 schools
 
 - **Nelson Marlborough Institute of Technology**: [Legal help](https://students.nmit.ac.nz/learner-hub/campus-life/accommodation-2) 🤖
 - **University of Auckland**: [AUSA independent student advice](https://ausa.org.nz/find-support/support-services/)
 
-</details>
-
-<details>
-<summary><b>Switzerland</b> · 1 school</summary>
+## Switzerland · 1 school
 
 - **ETH Zurich**: [Legal consultation for VSETH members](https://vseth.ethz.ch/organisation/legal-consultation-office/)
 
-</details>
-
-<details>
-<summary><b>Vietnam</b> · 1 school</summary>
+## Vietnam · 1 school
 
 - **Ho Chi Minh City University of Economics and Finance**: [Counselling and legal advice](https://www.uef.edu.vn/tttvtl_htpl/quy-trinh-dang-ky-tham-van/dang-ky-16144)
-
-</details>

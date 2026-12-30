@@ -10,8 +10,7 @@
 - [Master.dev (formerly linked as Frontend Masters) student access](https://master.dev/welcome/github-student-developers/): Video courses on front-end and web development.
 - [Google Skills credits for students](https://cloud.google.com/edu/students): 200 credits for Google Cloud hands-on labs, courses and skill badges.
 
-<details>
-<summary><b>United States</b> · 620 schools</summary>
+## United States · 620 schools
 
 - **Adirondack Community College**: [Tutoring](https://www.sunyacc.edu/student-success/academic-support/tutoring) 🤖
 - **Aiken Technical College**: [Tutoring](https://www.atc.edu/student-life/student-services) 🤖
@@ -634,10 +633,7 @@
 - **Yuba College**: [Tutoring](https://yc.yccd.edu/student/tutoring/) 🤖
 - **Zane State College**: [Tutoring](https://www.zanestate.edu/tutoring-facts/) 🤖
 
-</details>
-
-<details>
-<summary><b>Australia</b> · 10 schools</summary>
+## Australia · 10 schools
 
 - **Adelaide University**: [Assignment feedback and study help](https://adelaide.edu.au/students/student-services/academic-support/), [Peer Assisted Study Sessions](https://adelaide.edu.au/students/student-services/academic-support/)
 - **Charles Darwin University**: [Tutoring](https://www.cdu.edu.au/current-students/life-health-wellbeing) 🤖
@@ -650,10 +646,7 @@
 - **Victoria University**: [Learning Hub and English Conversation Club](https://www.vu.edu.au/student-experience/advice-support/learning-hub), [LinkedIn Learning](https://www.vu.edu.au/library/find-resources) 🤖
 - **Western Sydney University**: [Tutoring](https://www.westernsydney.edu.au/badanami/tutoring) 🤖
 
-</details>
-
-<details>
-<summary><b>United Kingdom</b> · 12 schools</summary>
+## United Kingdom · 12 schools
 
 - **Coventry University**: [LinkedIn Learning](https://www.coventry.ac.uk/study-at-coventry/student-support/academic-support/linkedin-courses/)
 - **Liverpool John Moores University**: [LinkedIn Learning](https://www.ljmu.ac.uk/library/resources/linkedin-learning) 🤖
@@ -668,10 +661,7 @@
 - **University of Salford**: [LinkedIn Learning](https://www.salford.ac.uk/skills/support/linkedin-learning) 🤖
 - **University of Sheffield**: [Languages for All fee waiver](https://sheffield.ac.uk/las/languages/learning/enrolment-and-fees), [LinkedIn Learning](https://su.sheffield.ac.uk/advice-and-support/work-and-employability/developing-your-employability)
 
-</details>
-
-<details>
-<summary><b>Canada</b> · 16 schools</summary>
+## Canada · 16 schools
 
 - **British Columbia Institute of Technology**: [Tutoring](https://www.bcit.ca/learning-commons/peer-tutoring/) 🤖
 - **Canadian Mennonite University**: [Tutoring](https://www.cmu.ca/student-life/services/advising) 🤖
@@ -690,18 +680,10 @@
 - **University of New Brunswick**: [Tutoring](https://www.unb.ca/crf/tutoring.html) 🤖
 - **University of Waterloo**: [LinkedIn Learning](https://uwaterloo.atlassian.net/wiki/spaces/ISTSERV/pages/42582769897/LinkedIn+Learning), [Tutoring](https://uwaterloo.ca/students/academic-success/learning-support/tutoring) 🤖
 
-</details>
-
-<details>
-<summary><b>Finland</b> · 1 school</summary>
+## Finland · 1 school
 
 - **University of Helsinki**: [Finnish language courses](https://www.helsinki.fi/en/admissions-and-education/international-students/student-life-helsinki/benefits-and-services-students)
 
-</details>
-
-<details>
-<summary><b>Germany</b> · 1 school</summary>
+## Germany · 1 school
 
 - **Technical University of Munich**: [Online German courses from the Virtual University of Bavaria](https://www.sprachenzentrum.tum.de/en/sz/languages/german/)
-
-</details>

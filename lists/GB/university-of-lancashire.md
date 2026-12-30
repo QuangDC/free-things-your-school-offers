@@ -1,0 +1,24 @@
+<!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
+# University of Lancashire
+
+**3 offers** · [School website](https://www.lancashire.ac.uk) · [All schools in United Kingdom](../GB.md) · [Edit this school](../../schools/GB/university-of-lancashire.toml)
+
+🤖 = found by a script, not read yet
+
+## Software and subscriptions · 2
+
+[Microsoft 365, Adobe apps and kit loans](https://www.lancashire.ac.uk/articles/advice/money-saving-tips), [Rosetta Stone and language self-study](https://www.lancashire.ac.uk/articles/advice/money-saving-tips)
+
+Details for each one are under its field below.
+
+## Design, art, film and media · 1
+
+- **[Microsoft 365, Adobe apps and kit loans](https://www.lancashire.ac.uk/articles/advice/money-saving-tips)**: Use Microsoft 365 and Adobe apps, and borrow cameras, microphones and other kit for your course. Equipment is lent for course use; the page does not say if Adobe works on personal devices. Use your student account for software and ask your course team about equipment. *For: University of Lancashire students.* Also for: Papers, notes and storage. Checked 2026-12-30
+
+## Writing, languages, journalism and humanities · 1
+
+- **[Rosetta Stone and language self-study](https://www.lancashire.ac.uk/articles/advice/money-saving-tips)**: Teach yourself one of 24 languages with resources that include Rosetta Stone. Self-study rather than taught classes. Go to the Worldwise Learning Centre. *For: University of Lancashire students.* Also for: Help with classes. Checked 2026-12-30
+
+## Getting around · 1
+
+- **[Bus, shuttle or transit rides](https://www.lancashire.ac.uk/support)**: Rides on a campus shuttle or local public transport. See the page for the exact rules. *For: Students.* Checked 2026-12-30 🤖

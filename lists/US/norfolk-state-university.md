@@ -1,0 +1,14 @@
+<!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
+# Norfolk State University
+
+**2 offers** · [School website](https://www.nsu.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/norfolk-state-university.toml)
+
+🤖 = found by a script, not read yet
+
+## Help with classes · 1
+
+- **[Tutoring](https://www.nsu.edu/Academics/Academic-Engagement/Tutoring/FAQs)**: Tutoring outside class to help with your courses. See the page for the exact rules. *For: Students.* Checked 2026-12-30 🤖
+
+## Food · 1
+
+- **[Spartan Food Pantry](https://www.nsu.edu/Campus-Life/Services-and-Resources/Campus-Life-and-Diversity/Spartan-Food-Pantry-Program)**: Two campus pantries with groceries, some fresh produce, toiletries and school supplies. One shop per week. Bring your NSU ID and be registered for the current semester. Visit the Dean of Students Office or Residential Complex-North on weekdays, 8 am to 5 pm. *For: All residential and commuter NSU students.* Checked 2026-12-30

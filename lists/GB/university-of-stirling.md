@@ -1,0 +1,18 @@
+<!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
+# University of Stirling
+
+**3 offers** · [School website](https://www.stir.ac.uk) · [All schools in United Kingdom](../GB.md) · [Edit this school](../../schools/GB/university-of-stirling.toml)
+
+🤖 = found by a script, not read yet
+
+## Laptops and equipment to borrow · 1
+
+- **[Laptop loans from 4 hours to 4 weeks](https://www.stir.ac.uk/about/professional-services/information-services-and-library/current-students-and-staff/it-support-and-resources/borrowing-laptops/)**: Borrow a laptop for 4 hours, 8 hours or 4 weeks, or longer if you cannot afford your own. No renewals, and late returns are fined; the long-term pool is limited. Use your student card at the library or Pathfoot cabinets; request long-term loans by online form. *For: All students; long-term loans are for those without a suitable device.* Checked 2026-12-30
+
+## Getting around · 1
+
+- **[Bus, shuttle or transit rides](https://www.stir.ac.uk/student-life/explore-scotland/)**: Rides on a campus shuttle or local public transport. See the page for the exact rules. *For: Students.* Checked 2026-12-30 🤖
+
+## Health, counselling and gym · 1
+
+- **[Period products](https://www.stir.ac.uk/student-life/support-wellbeing/student-support-services/period-products/)**: Pads and tampons on campus. See the page for the exact rules. *For: Students.* Checked 2026-12-30 🤖

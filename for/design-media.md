@@ -12,8 +12,7 @@
 - [Unity Student Plan](https://unity.com/products/unity-student): Unity Pro editor for building games and 3D apps, plus an Odin license and a Synty asset bundle.
 - [Foundry Education Collective (Nuke, Mari, Katana)](https://www.foundry.com/education/students): Visual effects tools including Nuke Studio, NukeX, Mari and Katana.
 
-<details>
-<summary><b>United States</b> · 207 schools</summary>
+## United States · 207 schools
 
 - **Alamo Colleges District**: [3 for Free museum admission](https://www.alamo.edu/3forfree)
 - **American River College**: [Camera and equipment loans](https://arc.losrios.edu/student-resources/library/about-the-library/computers-printing-scanning-and-wifi) 🤖
@@ -223,10 +222,7 @@
 - **Yavapai College**: [Camera and equipment loans](https://www.yc.edu/v6/library/equipment.html) 🤖
 - **YTI Career Institute**: [Camera and equipment loans](https://yti.edu/student-life/transportation/) 🤖
 
-</details>
-
-<details>
-<summary><b>Australia</b> · 10 schools</summary>
+## Australia · 10 schools
 
 - **Bond University**: [Adobe Express](https://bond.edu.au/adobe) 🤖
 - **Curtin University**: [Adobe Creative Cloud](https://www.curtin.edu.au/students/essentials/it/software/) 🤖
@@ -239,10 +235,7 @@
 - **University of Western Australia**: [Adobe Express Premium, Microsoft Office and LinkedIn Learning](https://www.uwa.edu.au/students/your-studies)
 - **Western Sydney University**: [Adobe apps and Microsoft Office](https://www.westernsydney.edu.au/orientation/new-student-hub/systems)
 
-</details>
-
-<details>
-<summary><b>United Kingdom</b> · 16 schools</summary>
+## United Kingdom · 16 schools
 
 - **Anglia Ruskin University**: [Adobe Express](https://www.aru.ac.uk/student-life/support-and-facilities/careers-and-employability/developing-your-employability/adobe-creative-campus) 🤖
 - **De Montfort University**: [Core art and design workshop materials](https://www.dmu.ac.uk/arts-design-humanities/free-creative-essentials.aspx), [AV equipment loans and bookable studios](https://www.dmu.ac.uk/arts-design-humanities/free-creative-essentials.aspx)
@@ -261,10 +254,7 @@
 - **University of the West of England, Bristol**: [Adobe Express](https://www.uwe.ac.uk/study/it-services/software)
 - **University of Westminster**: [Adobe Creative Cloud](https://www.westminster.ac.uk/current-students/studies/study-skills-and-training/digital-skills/adobe-certified-associate-course) 🤖
 
-</details>
-
-<details>
-<summary><b>Canada</b> · 8 schools</summary>
+## Canada · 8 schools
 
 - **College of New Caledonia**: [Camera and equipment loans](https://www.cnc.bc.ca/services/library/technology/technology-lending-services) 🤖
 - **Kwantlen Polytechnic University**: [Adobe Creative Cloud](https://www.kpu.ca/it/students/adobe) 🤖
@@ -275,25 +265,14 @@
 - **University of Northern British Columbia**: [Camera and equipment loans](https://www.unbc.ca/sustainability/energy-transition-group) 🤖
 - **University of Victoria**: [Camera and equipment loans](https://www.uvic.ca/library/find-borrow/borrowing/index.php) 🤖
 
-</details>
-
-<details>
-<summary><b>Ireland</b> · 1 school</summary>
+## Ireland · 1 school
 
 - **University of Galway**: [Camera and equipment loans](https://library.universityofgalway.ie/studying/makerspace/) 🤖
 
-</details>
-
-<details>
-<summary><b>Japan</b> · 1 school</summary>
+## Japan · 1 school
 
 - **The University of Tokyo**: [National museums' permanent collections](https://www.u-tokyo.ac.jp/ja/students/facility/h17.html)
 
-</details>
-
-<details>
-<summary><b>Vietnam</b> · 1 school</summary>
+## Vietnam · 1 school
 
 - **RMIT University Vietnam**: [Adobe Express Premium and Creative Cloud](https://www.rmit.edu.vn/students/support/it-support)
-
-</details>
