@@ -31,3 +31,23 @@ limits = "The page does not say in so many words that it is free; check the rule
 source = "https://library.pfw.edu/Visiting"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "TimelyCare"
+category = "health"
+summary = "Online counselling and health support."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.pfw.edu/news-center/timelycare-added-247-student-support"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "New York Times"
+category = "news"
+summary = "Digital access to the New York Times."
+who = "Students and staff."
+limits = "See the page for the exact rules."
+source = "https://library.pfw.edu/NYTimesAccess"
+checked = 2026-12-30
+found_by = "script"

@@ -1,19 +1,23 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # North Carolina Agricultural and Technical State University
 
-**6 offers** · [School website](https://www.ncat.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/north-carolina-agricultural-and-technical-state-university.toml)
+**7 offers** · [School website](https://www.ncat.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/north-carolina-agricultural-and-technical-state-university.toml)
 
 🤖 = found by a script, not read yet
 
-## Software and subscriptions · 2
+## Software and subscriptions · 3
 
-[Creative and engineering software by remote access](https://www.ncat.edu/library/computing.php), [Microsoft 365](https://support.ncat.edu/TDClient/277/Portal/KB/)
+[Creative and engineering software by remote access](https://www.ncat.edu/library/computing.php), [LinkedIn Learning](https://hub.ncat.edu/administration/its/ittd/facilities-lab-reservation.php), [Microsoft 365](https://support.ncat.edu/TDClient/277/Portal/KB/)
 
 Details for each one are under its field below.
 
 ## Design, art, film and media · 1
 
 - **[Creative and engineering software by remote access](https://www.ncat.edu/library/computing.php)**: Use Adobe Creative Cloud on library computers or remotely; AutoCAD, MATLAB and SPSS are on site. This is lab or remote use, not a personal licence; some titles are Windows-only. Log in to a library computer, or use aggiesanywhere.ncat.edu for Adobe. *For: NC A&T students.* Also for: Engineering and architecture, Science, maths and data. Checked 2026-12-30
+
+## Business, economics and marketing · 1
+
+- **[LinkedIn Learning](https://hub.ncat.edu/administration/its/ittd/facilities-lab-reservation.php)**: Online video courses on business, software and creative skills. The page does not say in so many words that it is free; check the rules there. *For: Students and staff.* Also for: Help with classes, Finding a job. Checked 2026-12-30 🤖
 
 ## Papers, notes and storage · 1
 

@@ -21,3 +21,13 @@ how = "Show your UChicago ID when you board."
 limits = "Only these two routes are confirmed here; other CTA services are not included."
 source = "https://safety-security.uchicago.edu/en/transportation/"
 checked = 2026-12-30
+
+[[offers]]
+name = "TimelyCare"
+category = "health"
+summary = "Online counselling and health support."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://wellness.uchicago.edu/mental-health/timelycare/"
+checked = 2026-12-30
+found_by = "script"

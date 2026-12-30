@@ -21,3 +21,13 @@ limits = "See the page for the exact rules."
 source = "https://www.lamar.edu/students/student-affairs/service-and-leadership/civic-engagement/pantry.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "TimelyCare"
+category = "health"
+summary = "Online counselling and health support."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.lamar.edu/students/student-affairs/student-health-center/counseling-services/timelycare-virtual.html"
+checked = 2026-12-30
+found_by = "script"

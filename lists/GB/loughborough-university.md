@@ -1,13 +1,13 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Loughborough University
 
-**3 offers** · [School website](https://www.lboro.ac.uk/) · [All schools in United Kingdom](../GB.md) · [Edit this school](../../schools/GB/loughborough-university.toml)
+**4 offers** · [School website](https://www.lboro.ac.uk/) · [All schools in United Kingdom](../GB.md) · [Edit this school](../../schools/GB/loughborough-university.toml)
 
 🤖 = found by a script, not read yet
 
-## Software and subscriptions · 2
+## Software and subscriptions · 3
 
-[Adobe Express](https://www.lboro.ac.uk/services/it/topics/adobe-express-software/), [Microsoft 365](https://www.lboro.ac.uk/services/it/topics/microsoft-office/)
+[Adobe Express](https://www.lboro.ac.uk/services/it/topics/adobe-express-software/), [Kanopy](https://www.lboro.ac.uk/services/library/resources/), [Microsoft 365](https://www.lboro.ac.uk/services/it/topics/microsoft-office/)
 
 Details for each one are under its field below.
 
@@ -22,3 +22,7 @@ Details for each one are under its field below.
 ## Getting around · 1
 
 - **[Bus, shuttle or transit rides](https://www.lboro.ac.uk/services/sustainability/campaigns/campus-shuttle/)**: Rides on a campus shuttle or local public transport. See the page for the exact rules. *For: Students.* Checked 2026-12-30 🤖
+
+## Museums, films, sport and fun · 1
+
+- **[Kanopy](https://www.lboro.ac.uk/services/library/resources/)**: Stream films and documentaries. The page does not say in so many words that it is free; check the rules there. *For: Students and staff.* Checked 2026-12-30 🤖

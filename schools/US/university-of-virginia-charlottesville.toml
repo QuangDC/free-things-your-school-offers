@@ -1,0 +1,13 @@
+name = "University of Virginia, Charlottesville"
+country = "US"
+website = "https://www.virginia.edu/"
+
+[[offers]]
+name = "TimelyCare"
+category = "health"
+summary = "Online counselling and health support."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://students.virginia.edu/resources?topic=13"
+checked = 2026-12-30
+found_by = "script"

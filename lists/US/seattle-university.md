@@ -1,9 +1,15 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Seattle University
 
-**5 offers** · [School website](https://www.seattleu.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/seattle-university.toml)
+**6 offers** · [School website](https://www.seattleu.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/seattle-university.toml)
 
 🤖 = found by a script, not read yet
+
+## Software and subscriptions · 1
+
+[TimelyCare](https://www.seattleu.edu/life-at-seattle-u/health-wellness/timelycare/)
+
+Details for each one are under its field below.
 
 ## Help with classes · 1
 
@@ -17,9 +23,10 @@
 
 - **[Bus, shuttle or transit rides](https://www.seattleu.edu/mosaic-center/commuter-students/)**: Rides on a campus shuttle or local public transport. See the page for the exact rules. *For: Students.* Checked 2026-12-30 🤖
 
-## Health, counselling and gym · 1
+## Health, counselling and gym · 2
 
 - **[Counselling](https://www.seattleu.edu/education/counseling/)**: Talk with a counsellor through the school. See the page for the exact rules. *For: Students.* Checked 2026-12-30 🤖
+- **[TimelyCare](https://www.seattleu.edu/life-at-seattle-u/health-wellness/timelycare/)**: Online counselling and health support. See the page for the exact rules. *For: Students.* Checked 2026-12-30 🤖
 
 ## Legal, tax and money help · 1
 

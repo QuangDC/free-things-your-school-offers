@@ -21,3 +21,13 @@ limits = "See the page for the exact rules."
 source = "https://calbaptist.edu/life-at-cbu/student-support-services/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Grammarly"
+category = "software"
+summary = "Paid version of the writing assistant."
+who = "Students."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://calbaptist.edu/life-at-cbu/student-support-services/writing-center/grammarly"
+checked = 2026-12-30
+found_by = "script"

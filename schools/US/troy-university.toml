@@ -1,0 +1,13 @@
+name = "Troy University"
+country = "US"
+website = "https://www.troy.edu/"
+
+[[offers]]
+name = "TimelyCare"
+category = "health"
+summary = "Online counselling and health support."
+who = "Students."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://www.troy.edu/student-life-resources/student-resources/counseling-services/index.html"
+checked = 2026-12-30
+found_by = "script"

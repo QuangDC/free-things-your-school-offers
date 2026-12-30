@@ -1,0 +1,13 @@
+name = "Brown University"
+country = "US"
+website = "https://www.brown.edu/"
+
+[[offers]]
+name = "TimelyCare"
+category = "health"
+summary = "Online counselling and health support."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://caps.brown.edu/"
+checked = 2026-12-30
+found_by = "script"

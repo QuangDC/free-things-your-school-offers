@@ -1,0 +1,13 @@
+name = "University of North Texas Health Science Center"
+country = "US"
+website = "https://www.unthealth.edu/"
+
+[[offers]]
+name = "TimelyCare"
+category = "health"
+summary = "Online counselling and health support."
+who = "Students."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://www.unthealth.edu/students/care-and-civility/mental-health-counseling-community-resources.html"
+checked = 2026-12-30
+found_by = "script"

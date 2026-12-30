@@ -1,13 +1,13 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Austin Community College
 
-**7 offers** · [School website](https://www.austincc.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/austin-community-college.toml)
+**8 offers** · [School website](https://www.austincc.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/austin-community-college.toml)
 
 🤖 = found by a script, not read yet
 
-## Software and subscriptions · 2
+## Software and subscriptions · 3
 
-[JAWS and ZoomText home licenses](https://students.austincc.edu/student-technology-access/additional-resources/), [Microsoft Office 365](https://students.austincc.edu/student-technology-access/additional-resources/)
+[JAWS and ZoomText home licenses](https://students.austincc.edu/student-technology-access/additional-resources/), [Microsoft Office 365](https://students.austincc.edu/student-technology-access/additional-resources/), [TimelyCare](https://students.austincc.edu/mental-health-counseling/)
 
 Details for each one are under its field below.
 
@@ -32,6 +32,7 @@ Details for each one are under its field below.
 
 - **[Riverbat Bites food pantries](https://students.austincc.edu/essential-resources/riverbat-bites-food-pantry/)**: Free groceries and personal care items at every ACC campus. Food selection varies by campus. Visit the pantry on any campus during its opening hours. *For: All currently enrolled ACC students.* Checked 2026-12-30
 
-## Health, counselling and gym · 1
+## Health, counselling and gym · 2
 
 - **[Mental health counseling](https://catalog.austincc.edu/support-services-and-student-progress/persisting-in-college/student-support/)**: Confidential sessions with licensed counselors and clinical social workers. By appointment only. Book an appointment with ACC clinical counseling, in person or online. *For: Enrolled ACC students over the age of 18.* Checked 2026-12-30
+- **[TimelyCare](https://students.austincc.edu/mental-health-counseling/)**: Online counselling and health support. See the page for the exact rules. *For: Students.* Checked 2026-12-30 🤖

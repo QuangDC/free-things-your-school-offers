@@ -1,9 +1,19 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Texas Southern University
 
-**3 offers** · [School website](https://www.tsu.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/texas-southern-university.toml)
+**4 offers** · [School website](https://www.tsu.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/texas-southern-university.toml)
 
 🤖 = found by a script, not read yet
+
+## Software and subscriptions · 1
+
+[LinkedIn Learning](https://cpc.tsu.edu/resources/linkedin-learning/)
+
+Details for each one are under its field below.
+
+## Business, economics and marketing · 1
+
+- **[LinkedIn Learning](https://cpc.tsu.edu/resources/linkedin-learning/)**: Online video courses on business, software and creative skills. See the page for the exact rules. *For: Students.* Also for: Help with classes, Finding a job. Checked 2026-12-30 🤖
 
 ## Laptops and equipment to borrow · 1
 

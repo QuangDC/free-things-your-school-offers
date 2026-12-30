@@ -31,3 +31,23 @@ how = "Show the driver your Texas State ID card."
 limits = "Applies to the San Marcos municipal bus. The bus runs Monday to Friday, 7 am to 6 pm."
 source = "https://www.dos.txst.edu/services/care-team/sm-rr-resources/resource-menu.html"
 checked = 2026-12-30
+
+[[offers]]
+name = "TimelyCare"
+category = "health"
+summary = "Online counselling and health support."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.counseling.txst.edu/timelycare.html"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Canva"
+category = "software"
+summary = "Easy online design tool."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://brand.txst.edu/resources/templates/canva.html"
+checked = 2026-12-30
+found_by = "script"

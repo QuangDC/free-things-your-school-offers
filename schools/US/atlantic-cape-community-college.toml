@@ -31,3 +31,13 @@ limits = "See the page for the exact rules."
 source = "https://atlanticcape.edu/student-life/index.php"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Brainfuse"
+category = "learning"
+summary = "Live online tutoring."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://library.atlanticcape.edu/Tutoring4Students"
+checked = 2026-12-30
+found_by = "script"

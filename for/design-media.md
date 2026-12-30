@@ -3,7 +3,7 @@
 
 **Good for:** Editing photos and video, drawing screens, filming, building a portfolio.
 
-260 offers · 244 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+263 offers · 246 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -12,7 +12,7 @@
 - [Unity Student Plan](https://unity.com/products/unity-student): Unity Pro editor for building games and 3D apps, plus an Odin license and a Synty asset bundle.
 - [Foundry Education Collective (Nuke, Mari, Katana)](https://www.foundry.com/education/students): Visual effects tools including Nuke Studio, NukeX, Mari and Katana.
 
-## United States · 207 schools
+## United States · 209 schools
 
 - **Alamo Colleges District**: [3 for Free museum admission](https://www.alamo.edu/3forfree)
 - **American River College**: [Camera and equipment loans](https://arc.losrios.edu/student-resources/library/about-the-library/computers-printing-scanning-and-wifi) 🤖
@@ -44,7 +44,7 @@
 - **Centre College**: [Camera and equipment loans](https://library.centre.edu/howdoi) 🤖
 - **Chemeketa Community College**: [Camera and equipment loans](https://www.library.chemeketa.edu:443/library-services/equipment-and-facilities/) 🤖
 - **Cincinnati State Technical and Community College**: [Camera and equipment loans](https://www.cincinnatistate.edu/library/for-students/) 🤖
-- **Claremont McKenna College**: [Adobe Creative Cloud](https://its.cmc.edu/solutions/platforms/adobe-cc.html) 🤖
+- **Claremont McKenna College**: [Adobe Creative Cloud](https://its.cmc.edu/solutions/platforms/adobe-cc.html) 🤖, [Canva](https://its.cmc.edu/solutions/platforms/canva.html) 🤖
 - **Clark University**: [Camera and equipment loans](https://www.clarku.edu/library/student-services/) 🤖
 - **Clemson University**: [Adobe Studio and Makerspace](https://libraries.clemson.edu/creative-spaces/adobe-digital-studio/)
 - **Cleveland State University**: [Camera and equipment loans](https://www.csuohio.edu/services-for-students/mobile-campus) 🤖
@@ -83,6 +83,7 @@
 - **Indiana University of Pennsylvania**: [Camera and equipment loans](https://www.iup.edu/library/departments/access-services/index.html) 🤖
 - **Iowa State University**: [Camera and equipment loans](https://www.lib.iastate.edu/visit-and-study/library-locations/parks-library) 🤖
 - **Ivy Tech Community College**: [Camera and equipment loans](https://www.ivytech.edu/student-services/advising/) 🤖
+- **Jackson State Community College**: [Canva](https://jscc.edu/campus-life-services/resources/) 🤖
 - **Jackson State University**: [Adobe Express](https://www.jsums.edu/informationtechnology/dit-software/) 🤖
 - **James Madison University**: [Camera and equipment loans](https://www.lib.jmu.edu/) 🤖
 - **Kalamazoo Valley Community College**: [Camera and equipment loans](https://libguides.kvcc.edu/borrowing) 🤖
@@ -163,6 +164,7 @@
 - **Temple College**: [Adobe Creative Cloud](https://www.templecollege.edu/resources/it-services/it-help-desk.html) 🤖
 - **Temple University**: [Adobe Creative Cloud](https://its.temple.edu/tech-tools-classroom)
 - **Texas A&M University - Commerce**: [Adobe Creative Cloud](https://www.etamu.edu/adobe/) 🤖
+- **Texas State University**: [Canva](https://brand.txst.edu/resources/templates/canva.html) 🤖
 - **The Citadel**: [Camera and equipment loans](https://www.citadel.edu/its/multimedia-services/multimedia-equipment-for-checkout/) 🤖
 - **The Medical University of South Carolina**: [Camera and equipment loans](https://www.library.musc.edu/) 🤖
 - **The University of Alabama**: [Adobe Creative Cloud](https://oit.ua.edu/software/adobe-creative-cloud/) 🤖

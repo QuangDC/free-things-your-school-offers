@@ -41,3 +41,13 @@ limits = "See the page for the exact rules."
 source = "https://www.leedstrinity.ac.uk/student-support-and-wellbeing/helping-you-with-the-cost/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Togetherall"
+category = "health"
+summary = "Anonymous online peer support for mental health."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.leedstrinity.ac.uk/student-support-and-wellbeing/mental-health/"
+checked = 2026-12-30
+found_by = "script"

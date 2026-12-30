@@ -5,6 +5,12 @@
 
 🤖 = found by a script, not read yet
 
+## Software and subscriptions · 1
+
+[TimelyCare telehealth](https://www.contracosta.edu/student-support/basic-needs/health-wellness-resources/timelycare-health-wellness/)
+
+Details for each one are under its field below.
+
 ## Science, maths and data · 1
 
 - **[Semester-long Chromebook, hotspot and calculator loans](https://www.contracosta.edu/student-support/basic-needs/technology-resources/)**: The library lends Chromebooks, webcams, Wi-Fi hotspots and scientific calculators for up to a whole semester. Items are loans and go back by the end of the semester. Ask at the college library. *For: Contra Costa College students who need the equipment.* Also for: Laptops and equipment to borrow. Checked 2026-12-30

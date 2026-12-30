@@ -21,3 +21,13 @@ limits = "See the page for the exact rules."
 source = "https://ati.osu.edu/current-students/ohio-state-ati-students/get-help-and-support/learning-lab"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Google Gemini"
+category = "ai"
+summary = "Google's AI assistant through your school account."
+who = "Students and staff."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://ccs.osu.edu/outreach-and-education/education/ai-and-mental-health"
+checked = 2026-12-30
+found_by = "script"

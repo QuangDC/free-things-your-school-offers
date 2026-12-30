@@ -51,3 +51,23 @@ limits = "See the page for the exact rules."
 source = "https://www.csusm.edu/sustainability/resources/freemenstrualproducts.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Coursera"
+category = "learning"
+summary = "Online courses and career certificates."
+who = "Students."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://www.csusm.edu/coba/employers/students/coursera_access.html"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "ChatGPT Edu"
+category = "ai"
+summary = "AI chat assistant through the school."
+who = "Students and staff."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://www.csusm.edu/iits/iitsforyou/generativeai/chatgpt/index.html"
+checked = 2026-12-30
+found_by = "script"

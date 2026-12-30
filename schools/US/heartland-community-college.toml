@@ -31,3 +31,13 @@ limits = "See the page for the exact rules."
 source = "https://www.heartland.edu/library/index.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Big Interview"
+category = "career"
+summary = "Practise job interviews online."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.heartland.edu/careerCenter/students.html"
+checked = 2026-12-30
+found_by = "script"

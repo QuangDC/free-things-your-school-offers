@@ -1,0 +1,13 @@
+name = "Athabasca University"
+country = "CA"
+website = "https://www.athabascau.ca/"
+
+[[offers]]
+name = "TalkCampus"
+category = "health"
+summary = "Online peer support between students."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.athabascau.ca/support-services/mental-health-and-wellness/wellness-programs-resources/talk-campus-peer-support.html"
+checked = 2026-12-30
+found_by = "script"

@@ -1,0 +1,13 @@
+name = "Andrew College"
+country = "US"
+website = "https://www.andrewcollege.edu/"
+
+[[offers]]
+name = "TimelyCare"
+category = "health"
+summary = "Online counselling and health support."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.andrewcollege.edu/student-resources/"
+checked = 2026-12-30
+found_by = "script"

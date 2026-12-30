@@ -1,0 +1,13 @@
+name = "Hill College"
+country = "US"
+website = "https://www.hillcollege.edu/"
+
+[[offers]]
+name = "Brainfuse"
+category = "learning"
+summary = "Live online tutoring."
+who = "Students."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://www.hillcollege.edu/Student/Advising/Brainfuse.html"
+checked = 2026-12-30
+found_by = "script"

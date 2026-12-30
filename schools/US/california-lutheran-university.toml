@@ -1,0 +1,13 @@
+name = "California Lutheran University"
+country = "US"
+website = "https://www.callutheran.edu/"
+
+[[offers]]
+name = "TimelyCare"
+category = "health"
+summary = "Online counselling and health support."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.callutheran.edu/students/health-services/timelycare.html"
+checked = 2026-12-30
+found_by = "script"

@@ -1,15 +1,19 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # School of the Art Institute of Chicago
 
-**4 offers** · [School website](https://www.saic.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/school-of-the-art-institute-of-chicago.toml)
+**6 offers** · [School website](https://www.saic.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/school-of-the-art-institute-of-chicago.toml)
 
 🤖 = found by a script, not read yet
 
-## Software and subscriptions · 1
+## Software and subscriptions · 3
 
-[Microsoft 365](https://www.saic.edu/crit/instructions-faq/office-365-software-licensing-how)
+[Big Interview](https://www.saic.edu/capx/career-resources), [LinkedIn Learning](https://www.saic.edu/crit/resources/linkedin-learning-online-training), [Microsoft 365](https://www.saic.edu/crit/instructions-faq/office-365-software-licensing-how)
 
 Details for each one are under its field below.
+
+## Business, economics and marketing · 1
+
+- **[LinkedIn Learning](https://www.saic.edu/crit/resources/linkedin-learning-online-training)**: Online video courses on business, software and creative skills. The page does not say in so many words that it is free; check the rules there. *For: Students and staff.* Also for: Help with classes, Finding a job. Checked 2026-12-30 🤖
 
 ## Papers, notes and storage · 1
 
@@ -22,6 +26,10 @@ Details for each one are under its field below.
 ## Health, counselling and gym · 1
 
 - **[Counselling](https://www.saic.edu/wellness/counseling-services)**: Talk with a counsellor through the school. See the page for the exact rules. *For: Students.* Checked 2026-12-30 🤖
+
+## Finding a job · 1
+
+- **[Big Interview](https://www.saic.edu/capx/career-resources)**: Practise job interviews online. See the page for the exact rules. *For: Students.* Checked 2026-12-30 🤖
 
 ## Legal, tax and money help · 1
 

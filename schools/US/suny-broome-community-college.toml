@@ -41,3 +41,13 @@ limits = "See the page for the exact rules."
 source = "https://sunybroome.edu/counseling/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Togetherall"
+category = "health"
+summary = "Anonymous online peer support for mental health."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://sunybroome.edu/counseling/togetherall/"
+checked = 2026-12-30
+found_by = "script"

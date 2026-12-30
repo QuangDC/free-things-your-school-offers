@@ -51,3 +51,13 @@ limits = "See the page for the exact rules."
 source = "https://www.seattleu.edu/education/counseling/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "TimelyCare"
+category = "health"
+summary = "Online counselling and health support."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.seattleu.edu/life-at-seattle-u/health-wellness/timelycare/"
+checked = 2026-12-30
+found_by = "script"

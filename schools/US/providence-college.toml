@@ -1,0 +1,13 @@
+name = "Providence College"
+country = "US"
+website = "https://www.providence.edu/"
+
+[[offers]]
+name = "LinkedIn Learning"
+category = "learning"
+summary = "Online video courses on business, software and creative skills."
+who = "Students."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://chirico-career-center.providence.edu/technology-certifications/"
+checked = 2026-12-30
+found_by = "script"

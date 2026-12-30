@@ -21,3 +21,23 @@ limits = "The page does not say in so many words that it is free; check the rule
 source = "https://www.rmu.edu/about/library/services"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "LinkedIn Learning"
+category = "learning"
+summary = "Online video courses on business, software and creative skills."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://careercenter.rmu.edu/"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Brainfuse"
+category = "learning"
+summary = "Live online tutoring."
+who = "Students."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://www.rmu.edu/why-rmu/campus-experience/student-life/csspd/tutoring"
+checked = 2026-12-30
+found_by = "script"

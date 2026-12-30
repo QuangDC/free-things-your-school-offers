@@ -31,3 +31,13 @@ limits = "See the page for the exact rules."
 source = "https://www.mchenry.edu/365/index.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Togetherall"
+category = "health"
+summary = "Anonymous online peer support for mental health."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.mchenry.edu/mentalhealth/index.html"
+checked = 2026-12-30
+found_by = "script"

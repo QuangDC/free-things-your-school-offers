@@ -41,3 +41,23 @@ limits = "See the page for the exact rules."
 source = "https://www.digital.pitt.edu/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Claude for Education"
+category = "ai"
+summary = "AI chat assistant through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.digital.pitt.edu/"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Google Gemini"
+category = "ai"
+summary = "Google's AI assistant through your school account."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.digital.pitt.edu/"
+checked = 2026-12-30
+found_by = "script"

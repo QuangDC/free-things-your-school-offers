@@ -1,0 +1,13 @@
+name = "Case Western Reserve University"
+country = "US"
+website = "https://case.edu/"
+
+[[offers]]
+name = "Google Gemini"
+category = "ai"
+summary = "Google's AI assistant through your school account."
+who = "Students and staff."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://case.edu/ai/tools-resources"
+checked = 2026-12-30
+found_by = "script"

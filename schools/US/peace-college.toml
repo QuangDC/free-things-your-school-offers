@@ -31,3 +31,13 @@ limits = "The page does not say in so many words that it is free; check the rule
 source = "https://peace.edu/academics/center-for-student-success/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "TimelyCare"
+category = "health"
+summary = "Online counselling and health support."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://peace.edu/counselors/health-and-wellness/"
+checked = 2026-12-30
+found_by = "script"

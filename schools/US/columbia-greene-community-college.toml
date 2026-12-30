@@ -31,3 +31,23 @@ limits = "See the page for the exact rules."
 source = "https://www.columbiagreene.edu/academics/success-center/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "New York Times"
+category = "news"
+summary = "Digital access to the New York Times."
+who = "Students and staff."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://www.columbiagreene.edu/academics/library/collections/"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Wall Street Journal"
+category = "news"
+summary = "Digital access to the Wall Street Journal."
+who = "Students and staff."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://www.columbiagreene.edu/academics/library/collections/"
+checked = 2026-12-30
+found_by = "script"

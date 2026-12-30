@@ -1,0 +1,13 @@
+name = "Furman University"
+country = "US"
+website = "https://www.furman.edu/"
+
+[[offers]]
+name = "Coursera"
+category = "learning"
+summary = "Online courses and career certificates."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.furman.edu/career-services/career-services/coursera/"
+checked = 2026-12-30
+found_by = "script"

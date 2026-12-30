@@ -21,3 +21,13 @@ limits = "See the page for the exact rules."
 source = "https://www.montgomerycollege.edu/about-mc/campuses-and-locations/transportation-and-parking.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "LinkedIn Learning"
+category = "learning"
+summary = "Online video courses on business, software and creative skills."
+who = "Students."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://info.montgomerycollege.edu/offices/information-technology/training/linkedin_learning.html"
+checked = 2026-12-30
+found_by = "script"

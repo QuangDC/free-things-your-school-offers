@@ -11,3 +11,13 @@ limits = "See the page for the exact rules."
 source = "https://ask.library.nymc.edu/faq/377632"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "TimelyCare"
+category = "health"
+summary = "Online counselling and health support."
+who = "Students."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://www.nymc.edu/life-at-nymc/mental-health--wellness/contact--staff/"
+checked = 2026-12-30
+found_by = "script"

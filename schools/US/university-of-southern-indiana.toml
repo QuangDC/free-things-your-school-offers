@@ -31,3 +31,13 @@ limits = "See the page for the exact rules."
 source = "https://www.usi.edu/rfw/wellness"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "TimelyCare"
+category = "health"
+summary = "Online counselling and health support."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.usi.edu/counseling-and-psychological-services/what-is-timelycare"
+checked = 2026-12-30
+found_by = "script"

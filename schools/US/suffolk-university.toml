@@ -31,3 +31,13 @@ limits = "See the page for the exact rules."
 source = "https://www.suffolk.edu/student-life/current-student-resources"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Headspace"
+category = "health"
+summary = "Meditation, sleep and stress app."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.suffolk.edu/student-life/health-wellness"
+checked = 2026-12-30
+found_by = "script"

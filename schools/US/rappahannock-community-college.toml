@@ -21,3 +21,13 @@ limits = "The page does not say in so many words that it is free; check the rule
 source = "https://www.rappahannock.edu/library/index.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "TimelyCare"
+category = "health"
+summary = "Online counselling and health support."
+who = "Students and staff."
+limits = "See the page for the exact rules."
+source = "https://www.rappahannock.edu/services-and-support/support-programs/mental-health.html"
+checked = 2026-12-30
+found_by = "script"

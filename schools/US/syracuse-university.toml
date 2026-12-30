@@ -50,3 +50,13 @@ limits = "See the page for the exact rules."
 source = "https://chapel.syracuse.edu/student-support/food-pantry/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Headspace"
+category = "health"
+summary = "Meditation, sleep and stress app."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://experience.syracuse.edu/bewell/mental-health/headspace/"
+checked = 2026-12-30
+found_by = "script"

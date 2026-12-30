@@ -1,9 +1,15 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Norfolk State University
 
-**2 offers** · [School website](https://www.nsu.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/norfolk-state-university.toml)
+**3 offers** · [School website](https://www.nsu.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/norfolk-state-university.toml)
 
 🤖 = found by a script, not read yet
+
+## Software and subscriptions · 1
+
+[TimelyCare](https://www.nsu.edu/Campus-Life/Services-and-Resources/Counseling-Center/Timely-Care)
+
+Details for each one are under its field below.
 
 ## Help with classes · 1
 
@@ -12,3 +18,7 @@
 ## Food · 1
 
 - **[Spartan Food Pantry](https://www.nsu.edu/Campus-Life/Services-and-Resources/Campus-Life-and-Diversity/Spartan-Food-Pantry-Program)**: Two campus pantries with groceries, some fresh produce, toiletries and school supplies. One shop per week. Bring your NSU ID and be registered for the current semester. Visit the Dean of Students Office or Residential Complex-North on weekdays, 8 am to 5 pm. *For: All residential and commuter NSU students.* Checked 2026-12-30
+
+## Health, counselling and gym · 1
+
+- **[TimelyCare](https://www.nsu.edu/Campus-Life/Services-and-Resources/Counseling-Center/Timely-Care)**: Online counselling and health support. See the page for the exact rules. *For: Students.* Checked 2026-12-30 🤖

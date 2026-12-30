@@ -1,9 +1,15 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Davidson College
 
-**4 offers** · [School website](https://www.davidson.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/davidson-college.toml)
+**5 offers** · [School website](https://www.davidson.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/davidson-college.toml)
 
 🤖 = found by a script, not read yet
+
+## Software and subscriptions · 1
+
+[TimelyCare](https://www.davidson.edu/offices-and-services/student-health-and-well-being/counseling-services/services-offered/timelycare-virtual-services)
+
+Details for each one are under its field below.
 
 ## Design, art, film and media · 1
 
@@ -20,3 +26,7 @@
 ## Printing · 1
 
 - **[Free printing](https://www.davidson.edu/current-students)**: A number of free printed pages or free printing on campus. See the page for the exact rules. *For: Students.* Checked 2026-12-30 🤖
+
+## Health, counselling and gym · 1
+
+- **[TimelyCare](https://www.davidson.edu/offices-and-services/student-health-and-well-being/counseling-services/services-offered/timelycare-virtual-services)**: Online counselling and health support. See the page for the exact rules. *For: Students.* Checked 2026-12-30 🤖

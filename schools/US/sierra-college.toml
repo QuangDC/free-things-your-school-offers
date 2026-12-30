@@ -81,3 +81,13 @@ limits = "See the page for the exact rules."
 source = "https://www.sierracollege.edu/student-services/support-programs/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "TimelyCare"
+category = "health"
+summary = "Online counselling and health support."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.sierracollege.edu/student-services/counseling/"
+checked = 2026-12-30
+found_by = "script"

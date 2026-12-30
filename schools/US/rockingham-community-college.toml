@@ -21,3 +21,13 @@ limits = "See the page for the exact rules."
 source = "https://rockinghamcc.edu/student-services/clubs-organizations/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "ThinkingStorm"
+category = "learning"
+summary = "Live online tutoring."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://rockinghamcc.edu/student-services/academic-support/"
+checked = 2026-12-30
+found_by = "script"

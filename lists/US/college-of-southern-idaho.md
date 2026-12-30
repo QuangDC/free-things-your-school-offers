@@ -1,9 +1,19 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # College of Southern Idaho
 
-**2 offers** · [School website](https://www.csi.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/college-of-southern-idaho.toml)
+**3 offers** · [School website](https://www.csi.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/college-of-southern-idaho.toml)
 
 🤖 = found by a script, not read yet
+
+## Software and subscriptions · 1
+
+[Brainfuse](https://www.csi.edu/apps/default.aspx)
+
+Details for each one are under its field below.
+
+## Help with classes · 1
+
+- **[Brainfuse](https://www.csi.edu/apps/default.aspx)**: Live online tutoring. See the page for the exact rules. *For: Students.* Checked 2026-12-30 🤖
 
 ## Food · 1
 

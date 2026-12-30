@@ -11,3 +11,13 @@ limits = "See the page for the exact rules."
 source = "https://www.eastms.edu/current-students"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Brainfuse"
+category = "learning"
+summary = "Live online tutoring."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.eastms.edu/programs/distance-learning/canvas"
+checked = 2026-12-30
+found_by = "script"

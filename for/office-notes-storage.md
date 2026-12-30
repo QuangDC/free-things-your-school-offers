@@ -3,7 +3,7 @@
 
 **Good for:** Writing essays, making slides, keeping files safe. Useful in every field.
 
-387 offers · 371 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+389 offers · 372 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -11,7 +11,7 @@
 - [Notion Education Plan](https://www.notion.com/product/notion-for-education): Notes, planning and project workspace with 30-day version history.
 - [Miro Education (student plan)](https://miro.com/education-whiteboard/): Online whiteboard with unlimited boards for a team of up to 10.
 
-## United States · 285 schools
+## United States · 286 schools
 
 - **Abraham Baldwin Agricultural College**: [Microsoft 365](https://www.abac.edu/campus_life/technology.html) 🤖
 - **Adelphi University**: [Microsoft 365](https://www.adelphi.edu/it-services/) 🤖
@@ -238,6 +238,7 @@
 - **Technical College of the Lowcountry**: [Microsoft 365](https://www.tcl.edu/campus-life/social/student-email/) 🤖
 - **Temple College**: [Microsoft 365](https://www.templecollege.edu/resources/it-services/it-help-desk.html) 🤖
 - **Temple University**: [Microsoft 365](https://its.temple.edu/tech-tools-classroom)
+- **Tennessee Technological University**: [Microsoft Copilot](https://www.tntech.edu/citl/tech-services/copilot.php) 🤖
 - **Texarkana College**: [Microsoft 365](https://www.texarkanacollege.edu/current-students/) 🤖
 - **Texas A&M University-Corpus Christi**: [Microsoft 365](https://www.tamucc.edu/dlai/resources/office365.php) 🤖
 - **Texas Woman's University**: [Microsoft Copilot](https://servicecenter.twu.edu/TDClient/1956/Portal/KB/Category/3735/Productivity-Software) 🤖
@@ -353,7 +354,7 @@
 - **University of Wales Trinity Saint David**: [Microsoft 365, Windows 11 and Autodesk tools](https://digitalservices.uwtsd.ac.uk/itsd/student-technology-offers/)
 - **University of Warwick**: [Microsoft 365](https://warwick.ac.uk/services/idg/learning-resources/knowledge/student-it-induction/) 🤖
 - **University of Westminster**: [Microsoft 365](https://www.westminster.ac.uk/current-students/studies/study-skills-and-training/digital-skills/microsoft-365-access) 🤖
-- **University of Wolverhampton**: [Microsoft 365](https://www.wlv.ac.uk/its/microsoft-365/) 🤖
+- **University of Wolverhampton**: [Microsoft 365](https://www.wlv.ac.uk/its/microsoft-365/) 🤖, [Microsoft Copilot](https://www.wlv.ac.uk/its/get-your-digital-on/microsoft-365/copilot-chat/) 🤖
 
 ## Canada · 15 schools
 

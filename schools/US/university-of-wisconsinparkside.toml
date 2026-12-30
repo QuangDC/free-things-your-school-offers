@@ -31,3 +31,13 @@ limits = "See the page for the exact rules."
 source = "https://www.uwp.edu/currentstudent/onlinestudentresources/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "NetTutor"
+category = "learning"
+summary = "Live online tutoring."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.uwp.edu/learn/academicsupport/parc/nettutor/"
+checked = 2026-12-30
+found_by = "script"

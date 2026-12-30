@@ -1,13 +1,13 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # The University of New Mexico
 
-**4 offers** · [School website](https://www.unm.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/the-university-of-new-mexico.toml)
+**5 offers** · [School website](https://www.unm.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/the-university-of-new-mexico.toml)
 
 🤖 = found by a script, not read yet
 
-## Software and subscriptions · 2
+## Software and subscriptions · 3
 
-[MATLAB](https://it.unm.edu/get-software/download.html), [Microsoft 365](https://it.unm.edu/get-software/download.html)
+[MATLAB](https://it.unm.edu/get-software/download.html), [Microsoft 365](https://it.unm.edu/get-software/download.html), [TimelyCare](https://canvasinfo.unm.edu/updates/index.html)
 
 Details for each one are under its field below.
 
@@ -26,3 +26,7 @@ Details for each one are under its field below.
 ## Laptops and equipment to borrow · 1
 
 - **[Laptops for students](https://elibrary.unm.edu/services/technology/computers/index.php)**: Laptops provided by the school. The page does not say in so many words that it is free; check the rules there. *For: Students.* Checked 2026-12-30 🤖
+
+## Health, counselling and gym · 1
+
+- **[TimelyCare](https://canvasinfo.unm.edu/updates/index.html)**: Online counselling and health support. See the page for the exact rules. *For: Students.* Checked 2026-12-30 🤖

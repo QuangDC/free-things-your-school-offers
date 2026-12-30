@@ -1,0 +1,13 @@
+name = "El Paso Community College"
+country = "US"
+website = "https://www.epcc.edu/"
+
+[[offers]]
+name = "TalkCampus"
+category = "health"
+summary = "Online peer support between students."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.epcc.edu/Services/EPCC-Cares/talkcampus"
+checked = 2026-12-30
+found_by = "script"

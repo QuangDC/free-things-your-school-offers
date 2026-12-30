@@ -11,3 +11,13 @@ limits = "See the page for the exact rules."
 source = "https://studentsuccess.vt.edu/tutoring-program.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "TimelyCare"
+category = "health"
+summary = "Online counselling and health support."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://ucc.vt.edu/timelycare.html"
+checked = 2026-12-30
+found_by = "script"

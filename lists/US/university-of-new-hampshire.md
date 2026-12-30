@@ -1,13 +1,27 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # University of New Hampshire
 
-**2 offers** · [School website](https://www.unh.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/university-of-new-hampshire.toml)
+**4 offers** · [School website](https://www.unh.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/university-of-new-hampshire.toml)
 
 🤖 = found by a script, not read yet
+
+## Software and subscriptions · 2
+
+[New York Times](https://library.unh.edu/find/newspapers-microforms), [The Economist](https://library.unh.edu/find/newspapers-microforms)
+
+Details for each one are under its field below.
 
 ## Design, art, film and media · 1
 
 - **[Library of Things, including a telescope](https://library.unh.edu/services/computers-printing/equipment)**: Borrow GoPro, 360 and DSLR cameras, a telescope, microphones, umbrellas and laptops. Items differ between the Dimond, Kingsbury and Manchester libraries. The telescope and cameras are listed under Dimond Library. Borrow from a library information desk; renew through your library account. *For: UNH library account holders.* Also for: Science, maths and data, Books and library. Checked 2026-12-30
+
+## Business, economics and marketing · 1
+
+- **[The Economist](https://library.unh.edu/find/newspapers-microforms)**: Digital access to The Economist. The page does not say in so many words that it is free; check the rules there. *For: Students and staff.* Also for: Writing, languages, journalism and humanities. Checked 2026-12-30 🤖
+
+## Writing, languages, journalism and humanities · 1
+
+- **[New York Times](https://library.unh.edu/find/newspapers-microforms)**: Digital access to the New York Times. The page does not say in so many words that it is free; check the rules there. *For: Students and staff.* Checked 2026-12-30 🤖
 
 ## Laptops and equipment to borrow · 1
 

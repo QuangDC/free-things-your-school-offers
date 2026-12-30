@@ -21,3 +21,13 @@ limits = "The page does not say in so many words that it is free; check the rule
 source = "https://library.calarts.edu/services/ill"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Coursera"
+category = "learning"
+summary = "Online courses and career certificates."
+who = "Students and staff."
+limits = "See the page for the exact rules."
+source = "https://calarts.edu/extended-studies/coursera-calarts"
+checked = 2026-12-30
+found_by = "script"

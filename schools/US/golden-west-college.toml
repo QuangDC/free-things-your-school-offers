@@ -51,3 +51,13 @@ limits = "See the page for the exact rules."
 source = "https://www.goldenwestcollege.edu/student-health-center/mental-health/index.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "TimelyCare"
+category = "health"
+summary = "Online counselling and health support."
+who = "Students."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://www.goldenwestcollege.edu/student-health-center/timelycare/index.html"
+checked = 2026-12-30
+found_by = "script"

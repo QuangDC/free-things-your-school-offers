@@ -31,3 +31,13 @@ limits = "See the page for the exact rules."
 source = "https://it.conestogac.on.ca/downloads"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Grammarly"
+category = "software"
+summary = "Paid version of the writing assistant."
+who = "Students and staff."
+limits = "See the page for the exact rules."
+source = "https://lib.conestogac.on.ca/grammarly"
+checked = 2026-12-30
+found_by = "script"

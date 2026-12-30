@@ -21,3 +21,13 @@ how = "Borrow through the AV loans service and book a studio in advance."
 limits = "Studios must be booked; the page does not give loan lengths."
 source = "https://www.dmu.ac.uk/arts-design-humanities/free-creative-essentials.aspx"
 checked = 2026-12-30
+
+[[offers]]
+name = "LinkedIn Learning"
+category = "learning"
+summary = "Online video courses on business, software and creative skills."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://library.dmu.ac.uk//linkedin"
+checked = 2026-12-30
+found_by = "script"

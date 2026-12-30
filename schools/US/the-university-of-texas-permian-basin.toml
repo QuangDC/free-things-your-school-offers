@@ -21,3 +21,13 @@ limits = "The page does not say in so many words that it is free; check the rule
 source = "https://www.utpb.edu/library/services/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "TimelyCare"
+category = "health"
+summary = "Online counselling and health support."
+who = "Students."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://www.utpb.edu/life-at-utpb/health-and-wellness/health-services/counseling-psychological-services/"
+checked = 2026-12-30
+found_by = "script"

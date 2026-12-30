@@ -41,3 +41,13 @@ limits = "The page does not say in so many words that it is free; check the rule
 source = "https://www.mtu.edu/library/about/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Google Gemini"
+category = "ai"
+summary = "Google's AI assistant through your school account."
+who = "Students and staff."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://servicedesk.mtu.edu/TDClient/1801/Portal/KB/Article/162925/Generative-Artificial-Intelligence-Key-Points-and-Common-Questions"
+checked = 2026-12-30
+found_by = "script"

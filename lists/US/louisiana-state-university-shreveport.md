@@ -1,9 +1,15 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Louisiana State University - Shreveport
 
-**3 offers** · [School website](https://www.lsus.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/louisiana-state-university-shreveport.toml)
+**4 offers** · [School website](https://www.lsus.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/louisiana-state-university-shreveport.toml)
 
 🤖 = found by a script, not read yet
+
+## Software and subscriptions · 1
+
+[TimelyCare](https://www.lsus.edu/student-life/counseling-services)
+
+Details for each one are under its field below.
 
 ## Laptops and equipment to borrow · 1
 
@@ -16,3 +22,7 @@
 ## Food · 1
 
 - **[Food pantry](https://www.lsus.edu/student-life/food-pantry)**: Groceries from the school's food pantry. The page does not say in so many words that it is free; check the rules there. *For: Students.* Checked 2026-12-30 🤖
+
+## Health, counselling and gym · 1
+
+- **[TimelyCare](https://www.lsus.edu/student-life/counseling-services)**: Online counselling and health support. See the page for the exact rules. *For: Students.* Checked 2026-12-30 🤖

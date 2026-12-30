@@ -5,6 +5,12 @@
 
 🤖 = found by a script, not read yet
 
+## Software and subscriptions · 1
+
+[Tutoring and 24/7 Brainfuse Writing Lab](https://www.hccc.edu/student-success/tutoring-services.html)
+
+Details for each one are under its field below.
+
 ## Writing, languages, journalism and humanities · 1
 
 - **[Tutoring and 24/7 Brainfuse Writing Lab](https://www.hccc.edu/student-success/tutoring-services.html)**: In-person tutoring at three locations, plus live online tutors and a round-the-clock writing lab after hours. Brainfuse is capped at 8 hours a semester unless you ask for more. Book with the EAB Navigate app, or open Brainfuse from any Canvas course. *For: Hudson County Community College students.* Also for: Help with classes. Checked 2026-12-30

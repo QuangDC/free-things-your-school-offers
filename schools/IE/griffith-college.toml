@@ -11,3 +11,13 @@ limits = "See the page for the exact rules."
 source = "https://www.griffith.ie/locations/cork/student-support"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "LinkedIn Learning"
+category = "learning"
+summary = "Online video courses on business, software and creative skills."
+who = "Students and staff."
+limits = "See the page for the exact rules."
+source = "https://www.griffith.ie/offices/it-services/information-technology-training"
+checked = 2026-12-30
+found_by = "script"

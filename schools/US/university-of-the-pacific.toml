@@ -1,0 +1,13 @@
+name = "University of the Pacific"
+country = "US"
+website = "https://www.pacific.edu/"
+
+[[offers]]
+name = "TimelyCare"
+category = "health"
+summary = "Online counselling and health support."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.pacific.edu/student-life/health-and-wellness"
+checked = 2026-12-30
+found_by = "script"

@@ -21,3 +21,13 @@ limits = "See the page for the exact rules."
 source = "https://www.udc.edu/students/student-success/resources/laptop-loaner-program"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Welltrack Boost"
+category = "health"
+summary = "Self-help tools for stress, mood and anxiety."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.udc.edu/students/counseling-wellness/services"
+checked = 2026-12-30
+found_by = "script"

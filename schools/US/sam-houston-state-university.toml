@@ -1,0 +1,13 @@
+name = "Sam Houston State University"
+country = "US"
+website = "https://www.shsu.edu/"
+
+[[offers]]
+name = "TimelyCare"
+category = "health"
+summary = "Online counselling and health support."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.shsu.edu/offices-departments/student-wellness/timelycare"
+checked = 2026-12-30
+found_by = "script"

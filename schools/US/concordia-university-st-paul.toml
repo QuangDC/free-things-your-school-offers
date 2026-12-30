@@ -11,3 +11,13 @@ limits = "See the page for the exact rules."
 source = "https://library.csp.edu/tutor/peer"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Brainfuse"
+category = "learning"
+summary = "Live online tutoring."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://library.csp.edu/tutor/brainfuse"
+checked = 2026-12-30
+found_by = "script"

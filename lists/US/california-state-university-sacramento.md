@@ -1,13 +1,13 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # California State University, Sacramento (Sacramento State)
 
-**3 offers** · [School website](https://www.csus.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/california-state-university-sacramento.toml)
+**4 offers** · [School website](https://www.csus.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/california-state-university-sacramento.toml)
 
 🤖 = found by a script, not read yet
 
-## Software and subscriptions · 3
+## Software and subscriptions · 4
 
-[Adobe Creative Cloud Pro Plus](https://www.csus.edu/information-resources-technology/campus-tech-resources/student-tech-resources.html), [ChatGPT](https://www.csus.edu/information-resources-technology/ai/ai-enabled-software-and-tools.html), [Virtual computer lab](https://www.csus.edu/information-resources-technology/campus-tech-resources/student-tech-resources.html)
+[Adobe Creative Cloud Pro Plus](https://www.csus.edu/information-resources-technology/campus-tech-resources/student-tech-resources.html), [ChatGPT](https://www.csus.edu/information-resources-technology/ai/ai-enabled-software-and-tools.html), [TimelyCare](https://www.csus.edu/student-life/health-counseling/timely-care.html), [Virtual computer lab](https://www.csus.edu/information-resources-technology/campus-tech-resources/student-tech-resources.html)
 
 Details for each one are under its field below.
 
@@ -22,3 +22,7 @@ Details for each one are under its field below.
 ## AI tools · 1
 
 - **[ChatGPT](https://www.csus.edu/information-resources-technology/ai/ai-enabled-software-and-tools.html)**: AI chat assistant through the school. See the page for the exact rules. *For: Students and staff.* Checked 2026-12-30 🤖
+
+## Health, counselling and gym · 1
+
+- **[TimelyCare](https://www.csus.edu/student-life/health-counseling/timely-care.html)**: Online counselling and health support. See the page for the exact rules. *For: Students.* Checked 2026-12-30 🤖

@@ -51,3 +51,13 @@ limits = "See the page for the exact rules."
 source = "https://www.alamo.edu/academics/academic-resources/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "TimelyCare"
+category = "health"
+summary = "Online counselling and health support."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "http://www.alamo.edu/experience-the-alamo-colleges/current-students/student-opportunities/advocacy-centers/mental-health-resources/"
+checked = 2026-12-30
+found_by = "script"

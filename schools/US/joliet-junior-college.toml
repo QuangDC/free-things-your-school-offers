@@ -21,3 +21,13 @@ limits = "See the page for the exact rules."
 source = "https://jjc.edu/student-resources/tutoring-learning-center"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "TimelyCare"
+category = "health"
+summary = "Online counselling and health support."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://jjc.edu/student-resources/mental-health-wellness"
+checked = 2026-12-30
+found_by = "script"

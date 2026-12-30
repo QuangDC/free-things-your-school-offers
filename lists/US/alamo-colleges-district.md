@@ -1,9 +1,15 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Alamo Colleges District
 
-**5 offers** · [School website](https://www.alamo.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/alamo-colleges-district.toml)
+**6 offers** · [School website](https://www.alamo.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/alamo-colleges-district.toml)
 
 🤖 = found by a script, not read yet
+
+## Software and subscriptions · 1
+
+[TimelyCare](http://www.alamo.edu/experience-the-alamo-colleges/current-students/student-opportunities/advocacy-centers/mental-health-resources/)
+
+Details for each one are under its field below.
 
 ## Design, art, film and media · 1
 
@@ -21,6 +27,7 @@
 
 - **[VIA U-PASS](https://www.alamo.edu/VIA)**: Unlimited rides on San Antonio's VIA buses and the VIA Link on-demand service all semester. Paid by the compulsory Campus Access Fee; dual credit, continuing education and community class students are excluded. Sign up with your college email and use the VIA goMobile+ app. *For: Current academic students, faculty and staff.* Checked 2026-12-30
 
-## Health, counselling and gym · 1
+## Health, counselling and gym · 2
 
 - **[Counselling](https://www.alamo.edu/nvc/experience-nvc/current-students/counseling-services/)**: Talk with a counsellor through the school. See the page for the exact rules. *For: Students.* Checked 2026-12-30 🤖
+- **[TimelyCare](http://www.alamo.edu/experience-the-alamo-colleges/current-students/student-opportunities/advocacy-centers/mental-health-resources/)**: Online counselling and health support. See the page for the exact rules. *For: Students.* Checked 2026-12-30 🤖

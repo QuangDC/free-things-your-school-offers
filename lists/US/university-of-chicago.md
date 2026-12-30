@@ -1,9 +1,15 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # University of Chicago
 
-**2 offers** · [School website](https://www.uchicago.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/university-of-chicago.toml)
+**3 offers** · [School website](https://www.uchicago.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/university-of-chicago.toml)
 
 🤖 = found by a script, not read yet
+
+## Software and subscriptions · 1
+
+[TimelyCare](https://wellness.uchicago.edu/mental-health/timelycare/)
+
+Details for each one are under its field below.
 
 ## Writing, languages, journalism and humanities · 1
 
@@ -12,3 +18,7 @@
 ## Getting around · 1
 
 - **[Free rides on CTA routes 171 and 172](https://safety-security.uchicago.edu/en/transportation/)**: Ride two city bus routes around campus and Hyde Park without paying a fare. Only these two routes are confirmed here; other CTA services are not included. Show your UChicago ID when you board. *For: University students, faculty and staff.* Checked 2026-12-30
+
+## Health, counselling and gym · 1
+
+- **[TimelyCare](https://wellness.uchicago.edu/mental-health/timelycare/)**: Online counselling and health support. See the page for the exact rules. *For: Students.* Checked 2026-12-30 🤖

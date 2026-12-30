@@ -21,3 +21,43 @@ limits = "See the page for the exact rules."
 source = "https://www.bentley.edu/offices/procurement/Shuttle"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "The Economist"
+category = "news"
+summary = "Digital access to The Economist."
+who = "Students and staff."
+limits = "See the page for the exact rules."
+source = "https://www.bentley.edu/library/in-the-know/new-online-subscription-economist"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Wall Street Journal"
+category = "news"
+summary = "Digital access to the Wall Street Journal."
+who = "Students and staff."
+limits = "See the page for the exact rules."
+source = "https://www.bentley.edu/library/in-the-know/tags/wsjcom"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "New York Times"
+category = "news"
+summary = "Digital access to the New York Times."
+who = "Students and staff."
+limits = "See the page for the exact rules."
+source = "https://www.bentley.edu/library/in-the-know/tags/nytimescom"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Financial Times"
+category = "news"
+summary = "Digital access to the Financial Times."
+who = "Students and staff."
+limits = "See the page for the exact rules."
+source = "https://www.bentley.edu/library/in-the-know/tags/financial-times"
+checked = 2026-12-30
+found_by = "script"

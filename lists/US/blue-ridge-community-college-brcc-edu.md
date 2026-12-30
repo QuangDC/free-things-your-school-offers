@@ -1,13 +1,13 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Blue Ridge Community College (brcc.edu)
 
-**8 offers** · [School website](https://www.brcc.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/blue-ridge-community-college-brcc-edu.toml)
+**9 offers** · [School website](https://www.brcc.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/blue-ridge-community-college-brcc-edu.toml)
 
 🤖 = found by a script, not read yet
 
-## Software and subscriptions · 1
+## Software and subscriptions · 2
 
-[Microsoft 365](https://www.brcc.edu/library/library-resources/office-365/)
+[Microsoft 365](https://www.brcc.edu/library/library-resources/office-365/), [TimelyCare](https://www.brcc.edu/student/student-support-services/mental-health-wellness/)
 
 Details for each one are under its field below.
 
@@ -31,10 +31,11 @@ Details for each one are under its field below.
 
 - **[Bus, shuttle or transit rides](https://www.brcc.edu/student/shuttle/)**: Rides on a campus shuttle or local public transport. See the page for the exact rules. *For: Students.* Checked 2026-12-30 🤖
 
-## Health, counselling and gym · 2
+## Health, counselling and gym · 3
 
 - **[Campus gym](https://www.brcc.edu/rec/)**: Use of the campus fitness or recreation center. See the page for the exact rules. *For: Students.* Checked 2026-12-30 🤖
 - **[Counselling](https://www.brcc.edu/student/student-support-services/mental-health-wellness/)**: Talk with a counsellor through the school. See the page for the exact rules. *For: Students.* Checked 2026-12-30 🤖
+- **[TimelyCare](https://www.brcc.edu/student/student-support-services/mental-health-wellness/)**: Online counselling and health support. See the page for the exact rules. *For: Students.* Checked 2026-12-30 🤖
 
 ## Finding a job · 1
 

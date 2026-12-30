@@ -41,3 +41,13 @@ limits = "The page does not say in so many words that it is free; check the rule
 source = "https://www.binghamton.edu/libraries/services/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Big Interview"
+category = "career"
+summary = "Practise job interviews online."
+who = "Students and staff."
+limits = "See the page for the exact rules."
+source = "https://careertools.binghamton.edu/resources/big-interview/"
+checked = 2026-12-30
+found_by = "script"

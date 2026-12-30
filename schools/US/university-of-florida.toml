@@ -61,3 +61,13 @@ limits = "The page does not say in so many words that it is free; check the rule
 source = "https://education.uflib.ufl.edu/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "LinkedIn Learning"
+category = "learning"
+summary = "Online video courses on business, software and creative skills."
+who = "Students and staff."
+limits = "See the page for the exact rules."
+source = "https://it.ufl.edu/training/linkedin/"
+checked = 2026-12-30
+found_by = "script"

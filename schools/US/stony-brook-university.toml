@@ -11,3 +11,13 @@ how = "Go to accessnyt.com, search for the university and register with a Stony 
 limits = "Needs a Stony Brook email account."
 source = "https://guides.library.stonybrook.edu/journalism"
 checked = 2026-12-30
+
+[[offers]]
+name = "TimelyCare"
+category = "health"
+summary = "Online counselling and health support."
+who = "Students."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://www.stonybrook.edu/commcms/studentaffairs/shs/TimelyCareSBU.php"
+checked = 2026-12-30
+found_by = "script"

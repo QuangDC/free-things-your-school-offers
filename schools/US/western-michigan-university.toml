@@ -41,3 +41,13 @@ how = "Use your Bronco student ID when boarding."
 limits = "Requires a student ID; no trip limit is stated."
 source = "https://wmich.edu/admissions/outofstate"
 checked = 2026-12-30
+
+[[offers]]
+name = "Welltrack Boost"
+category = "health"
+summary = "Self-help tools for stress, mood and anxiety."
+who = "Students and staff."
+limits = "See the page for the exact rules."
+source = "https://wmich.edu/healthcenter/counseling/useful-apps/welltrack"
+checked = 2026-12-30
+found_by = "script"

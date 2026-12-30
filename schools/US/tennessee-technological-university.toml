@@ -21,3 +21,13 @@ limits = "See the page for the exact rules."
 source = "https://www.tntech.edu/studentlife/campus.php"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft Copilot"
+category = "ai"
+summary = "Microsoft's AI chat assistant."
+who = "Students and staff."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://www.tntech.edu/citl/tech-services/copilot.php"
+checked = 2026-12-30
+found_by = "script"

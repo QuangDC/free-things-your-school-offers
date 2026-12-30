@@ -1,9 +1,23 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # California State University, San Marcos
 
-**5 offers** · [School website](https://www.csusm.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/california-state-university-san-marcos.toml)
+**7 offers** · [School website](https://www.csusm.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/california-state-university-san-marcos.toml)
 
 🤖 = found by a script, not read yet
+
+## Software and subscriptions · 2
+
+[ChatGPT Edu](https://www.csusm.edu/iits/iitsforyou/generativeai/chatgpt/index.html), [Coursera](https://www.csusm.edu/coba/employers/students/coursera_access.html)
+
+Details for each one are under its field below.
+
+## Business, economics and marketing · 1
+
+- **[Coursera](https://www.csusm.edu/coba/employers/students/coursera_access.html)**: Online courses and career certificates. The page does not say in so many words that it is free; check the rules there. *For: Students.* Also for: Help with classes. Checked 2026-12-30 🤖
+
+## AI tools · 1
+
+- **[ChatGPT Edu](https://www.csusm.edu/iits/iitsforyou/generativeai/chatgpt/index.html)**: AI chat assistant through the school. The page does not say in so many words that it is free; check the rules there. *For: Students and staff.* Checked 2026-12-30 🤖
 
 ## Help with classes · 1
 

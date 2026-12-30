@@ -3,39 +3,53 @@
 
 **Good for:** Explaining, summarising, coding help. Check your course rules first.
 
-41 offers · 40 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+60 offers · 58 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
 - [GitHub Copilot Student](https://docs.github.com/en/copilot/how-tos/copilot-on-github/set-up-copilot/enable-copilot/set-up-for-students): AI coding assistant with unlimited code completions plus a set allowance for chat and agent use.
 
-## United States · 29 schools
+## United States · 43 schools
 
 - **Arizona State University**: [ChatGPT Edu](https://ai.asu.edu/ai-tools/chatgpt-edu)
+- **Brigham Young University–Idaho**: [ChatGPT Edu](https://www.byui.edu/ai/tools/chatgpt) 🤖
+- **California Baptist University**: [Grammarly](https://calbaptist.edu/life-at-cbu/student-support-services/writing-center/grammarly) 🤖
+- **California State University, Northridge**: [ChatGPT Edu](https://www.csun.edu/it/software-services/chatgpt) 🤖
 - **California State University, Sacramento**: [ChatGPT](https://www.csus.edu/information-resources-technology/ai/ai-enabled-software-and-tools.html) 🤖
+- **California State University, San Marcos**: [ChatGPT Edu](https://www.csusm.edu/iits/iitsforyou/generativeai/chatgpt/index.html) 🤖
 - **Carthage College**: [Grammarly](https://www.carthage.edu/academics/library/computer-technology-services/student-software/) 🤖
+- **Case Western Reserve University**: [Google Gemini](https://case.edu/ai/tools-resources) 🤖
+- **Claremont McKenna College**: [Google Gemini](https://its.cmc.edu/solutions/ai/gemini.html) 🤖
 - **Dalton State College**: [Grammarly](https://www.daltonstate.edu/academics/student-support/peer-education/) 🤖
 - **Davis & Elkins College**: [Grammarly](https://library.dewv.edu/FormattingPaper_Bibliography) 🤖
 - **Dodge City Community College**: [Grammarly](https://dc3.edu/library-resources/) 🤖
 - **Florida Atlantic University**: [Grammarly](https://helpdesk.fau.edu/TDClient/2061/Portal/KB/Article/128343/Campus-Licensed-Software) 🤖
 - **Jackson State University**: [Grammarly](https://www.jsums.edu/informationtechnology/dit-software/) 🤖
 - **Las Positas College**: [Grammarly](https://libraryguides.laspositascollege.edu/grammarlypremiumaccess) 🤖
+- **Michigan Technological University**: [Google Gemini](https://servicedesk.mtu.edu/TDClient/1801/Portal/KB/Article/162925/Generative-Artificial-Intelligence-Key-Points-and-Common-Questions) 🤖
 - **Montclair State University**: [Adobe Express and Adobe Firefly](https://inside.montclair.edu/administration/information-technology-division/software-enterprise-applications/adobe-products)
+- **Northeastern University**: [Claude for Education](https://its.northeastern.edu/ai/) 🤖
 - **Northern Kentucky University**: [Grammarly](https://servicedesk.nku.edu/TDClient/2436/Portal/KB/Category/20649/Software) 🤖
 - **Norwich University**: [Grammarly](https://guides.norwich.edu/grammarly) 🤖
+- **Ohio State University Agricultural Technical Institute**: [Google Gemini](https://ccs.osu.edu/outreach-and-education/education/ai-and-mental-health) 🤖
 - **San Diego State University**: [ChatGPT Edu](https://it.sdsu.edu/services/ai/chatgpt-edu)
 - **San José State University**: [ChatGPT](https://www.sjsu.edu/it/services/applications/chatgpt/index.php)
 - **South Central College**: [Grammarly](https://www.southcentral.edu/my-scc/current-students.html) 🤖
 - **Southern College**: [Grammarly](https://www.southern.edu/mckee-library/Help-Services/Grammarly.html) 🤖
 - **Southwest Tennessee Community College**: [Grammarly](https://www.southwest.tn.edu:443/infonet-library/grammarly/) 🤖
+- **Southwestern Illinois College**: [Grammarly](https://www.swic.edu/students/services/student-life/college-activities/swic-student-discounts/) 🤖
 - **St. Thomas University**: [Grammarly](https://library.stu.edu/tutoring) 🤖
+- **Tennessee Technological University**: [Microsoft Copilot](https://www.tntech.edu/citl/tech-services/copilot.php) 🤖
+- **Texas A&M University-Corpus Christi**: [Grammarly](https://www.tamucc.edu/dlai/resources/grammarly.php) 🤖
 - **Texas A&M University-Texarkana**: [Grammarly](https://tamut.edu/tide/grammarly.html) 🤖
 - **Texas Wesleyan University**: [Grammarly](https://westlibrary.txwes.edu/research/tools/grammarly) 🤖
 - **Texas Woman's University**: [Microsoft Copilot](https://servicecenter.twu.edu/TDClient/1956/Portal/KB/Category/3735/Productivity-Software) 🤖
 - **The University of Memphis**: [Microsoft 365 with Copilot](https://www.memphis.edu/umtech/solutions/software/software.php)
+- **University of Colorado Boulder**: [ChatGPT Edu](https://oit.colorado.edu/services/messaging-collaboration/chatgpt-edu) 🤖
 - **University of Connecticut**: [Microsoft Copilot Chat](https://ai.uconn.edu/tools/)
 - **University of Houston**: [Microsoft Copilot](https://www.uh.edu/infotech/services/softwaresc/) 🤖
 - **University of Louisville**: [Adobe, Gemini and Copilot software bundle](https://louisville.edu/its/its-students)
+- **University of Pittsburgh at Johnstown**: [Claude for Education](https://www.digital.pitt.edu/) 🤖, [Google Gemini](https://www.digital.pitt.edu/) 🤖
 - **Utah Valley University**: [Grammarly](https://www.uvu.edu/euts/software/index.html) 🤖
 - **Wake Forest University**: [Microsoft Copilot](https://is.wfu.edu/software/) 🤖
 - **Yale University**: [Clarity AI platform and other AI tools](https://ai.yale.edu/yales-ai-tools-and-resources/students)
@@ -47,13 +61,17 @@
 - **Curtin University**: [Grammarly Premium](https://www.curtin.edu.au/news/oasis-news/five-free-softwares-you-can-access-as-a-curtin-student/)
 - **Murdoch University**: [Grammarly](https://www.murdoch.edu.au/mymurdoch/support-advice/tools-apps) 🤖
 
-## United Kingdom · 1 school
+## United Kingdom · 3 schools
 
 - **University of Kent**: [ChatGPT Edu](https://student.kent.ac.uk/studies/using-generative-ai-in-your-studies/chatgpt-edu-onboarding)
+- **University of Wolverhampton**: [Microsoft Copilot](https://www.wlv.ac.uk/its/get-your-digital-on/microsoft-365/copilot-chat/) 🤖
+- **University of York**: [Google Gemini](https://www.york.ac.uk/about/ai/education/) 🤖
 
-## Canada · 3 schools
+## Canada · 5 schools
 
+- **Conestoga College**: [Grammarly](https://lib.conestogac.on.ca/grammarly) 🤖
 - **MacEwan University**: [Grammarly](https://library.macewan.ca/research-and-writing/grammarly) 🤖
+- **Mount Royal University**: [Google Gemini](https://www.mtroyal.ca/AI/index.htm) 🤖
 - **University of Alberta**: [Google Gemini and Gemini Notebook (NotebookLM)](https://guides.library.ualberta.ca/generative-ai/which-tool)
 - **University of Prince Edward Island**: [Grammarly](https://www.upei.ca/accessibility/adaptive-technology) 🤖
 

@@ -5,9 +5,9 @@
 
 🤖 = found by a script, not read yet
 
-## Software and subscriptions · 1
+## Software and subscriptions · 2
 
-[Financial Times online](https://library.leeds.ac.uk/directory_record/1242/financial-times)
+[BFI Player and Kanopy film streaming](https://library.leeds.ac.uk/news/article/1000/library/328/fresh-start-2026-at-your-libraries), [Financial Times online](https://library.leeds.ac.uk/directory_record/1242/financial-times)
 
 Details for each one are under its field below.
 

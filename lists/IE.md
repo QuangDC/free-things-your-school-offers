@@ -1,15 +1,16 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Ireland
 
-**25 offers · 8 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**28 offers · 9 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
 - **[Dublin City University](IE/dublin-city-university.md)** · 4 offers, 1 software and subscriptions
-- **[Griffith College](IE/griffith-college.md)** · 1 offer
+- **[Griffith College](IE/griffith-college.md)** · 2 offers, 1 software and subscriptions
+- **[National College of Ireland](IE/national-college-of-ireland.md)** · 1 offer, 1 software and subscriptions
 - **[Technological University Dublin](IE/technological-university-dublin.md)** · 1 offer
 - **[Technological University of the Shannon](IE/technological-university-of-the-shannon.md)** · 2 offers
 - **[University College Cork](IE/university-college-cork.md)** · 4 offers
 - **[University College Dublin](IE/university-college-dublin.md)** · 3 offers, 1 software and subscriptions
 - **[University of Galway](IE/university-of-galway.md)** (Spéir) · 7 offers, 1 software and subscriptions
-- **[University of Limerick](IE/university-of-limerick.md)** · 3 offers, 3 software and subscriptions
+- **[University of Limerick](IE/university-of-limerick.md)** · 4 offers, 4 software and subscriptions

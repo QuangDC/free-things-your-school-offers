@@ -1,9 +1,19 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Skyline College
 
-**3 offers** · [School website](https://www.skylinecollege.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/skyline-college.toml)
+**4 offers** · [School website](https://www.skylinecollege.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/skyline-college.toml)
 
 🤖 = found by a script, not read yet
+
+## Software and subscriptions · 1
+
+[Wall Street Journal](https://guides.skylinecollege.edu/WSJ)
+
+Details for each one are under its field below.
+
+## Business, economics and marketing · 1
+
+- **[Wall Street Journal](https://guides.skylinecollege.edu/WSJ)**: Digital access to the Wall Street Journal. The page does not say in so many words that it is free; check the rules there. *For: Students and staff.* Also for: Writing, languages, journalism and humanities. Checked 2026-12-30 🤖
 
 ## Laptops and equipment to borrow · 1
 

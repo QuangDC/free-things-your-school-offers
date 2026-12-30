@@ -1,13 +1,13 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Humboldt State University
 
-**6 offers** · [School website](https://www.humboldt.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/humboldt-state-university.toml)
+**7 offers** · [School website](https://www.humboldt.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/humboldt-state-university.toml)
 
 🤖 = found by a script, not read yet
 
-## Software and subscriptions · 1
+## Software and subscriptions · 2
 
-[Autodesk software](https://hsu-forms.humboldt.edu/software/)
+[Autodesk software](https://hsu-forms.humboldt.edu/software/), [TimelyCare](https://www.humboldt.edu/wellbeing)
 
 Details for each one are under its field below.
 
@@ -31,6 +31,7 @@ Details for each one are under its field below.
 
 - **[Food pantry](https://www.humboldt.edu/ohsnap)**: Groceries from the school's food pantry. The page does not say in so many words that it is free; check the rules there. *For: Students.* Checked 2026-12-30 🤖
 
-## Health, counselling and gym · 1
+## Health, counselling and gym · 2
 
 - **[Period products](https://www.humboldt.edu/basic-needs/menstrual-products)**: Pads and tampons on campus. See the page for the exact rules. *For: Students.* Checked 2026-12-30 🤖
+- **[TimelyCare](https://www.humboldt.edu/wellbeing)**: Online counselling and health support. The page does not say in so many words that it is free; check the rules there. *For: Students.* Checked 2026-12-30 🤖

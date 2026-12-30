@@ -1,9 +1,15 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Sierra College
 
-**8 offers** · [School website](https://www.sierracollege.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/sierra-college.toml)
+**9 offers** · [School website](https://www.sierracollege.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/sierra-college.toml)
 
 🤖 = found by a script, not read yet
+
+## Software and subscriptions · 1
+
+[TimelyCare](https://www.sierracollege.edu/student-services/counseling/)
+
+Details for each one are under its field below.
 
 ## Design, art, film and media · 1
 
@@ -29,7 +35,8 @@
 
 - **[Food pantry](https://www.sierracollege.edu/student-services/health-and-wellbeing/basic-needs-resources/)**: Groceries from the school's food pantry. The page does not say in so many words that it is free; check the rules there. *For: Students.* Checked 2026-12-30 🤖
 
-## Health, counselling and gym · 2
+## Health, counselling and gym · 3
 
 - **[Counselling](https://www.sierracollege.edu/student-services/support-programs/)**: Talk with a counsellor through the school. See the page for the exact rules. *For: Students.* Checked 2026-12-30 🤖
 - **[Period products](https://www.sierracollege.edu/student-services/health-and-wellbeing/basic-needs-resources/)**: Pads and tampons on campus. See the page for the exact rules. *For: Students.* Checked 2026-12-30 🤖
+- **[TimelyCare](https://www.sierracollege.edu/student-services/counseling/)**: Online counselling and health support. See the page for the exact rules. *For: Students.* Checked 2026-12-30 🤖

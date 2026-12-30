@@ -21,3 +21,13 @@ limits = "See the page for the exact rules."
 source = "https://columbus.iu.edu/campus-life/health-recreation-fitness/index.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "TimelyCare"
+category = "health"
+summary = "Online counselling and health support."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://columbus.iu.edu/campus-life/mental-health-support/index.html"
+checked = 2026-12-30
+found_by = "script"

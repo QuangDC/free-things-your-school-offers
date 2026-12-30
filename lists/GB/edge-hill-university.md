@@ -1,9 +1,19 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Edge Hill University
 
-**6 offers** · [School website](https://www.edgehill.ac.uk) · [All schools in United Kingdom](../GB.md) · [Edit this school](../../schools/GB/edge-hill-university.toml)
+**7 offers** · [School website](https://www.edgehill.ac.uk) · [All schools in United Kingdom](../GB.md) · [Edit this school](../../schools/GB/edge-hill-university.toml)
 
 🤖 = found by a script, not read yet
+
+## Software and subscriptions · 1
+
+[LinkedIn Learning](https://www.edgehill.ac.uk/departments/support/ls/digitalskills/linkedinlearning/)
+
+Details for each one are under its field below.
+
+## Business, economics and marketing · 1
+
+- **[LinkedIn Learning](https://www.edgehill.ac.uk/departments/support/ls/digitalskills/linkedinlearning/)**: Online video courses on business, software and creative skills. The page does not say in so many words that it is free; check the rules there. *For: Students.* Also for: Help with classes, Finding a job. Checked 2026-12-30 🤖
 
 ## Laptops and equipment to borrow · 1
 

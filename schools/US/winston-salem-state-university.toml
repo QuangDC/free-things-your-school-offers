@@ -31,3 +31,13 @@ limits = "See the page for the exact rules."
 source = "https://www.wssu.edu/academics/colleges-and-departments/university-college-and-lifelong-learning/learning-support-services/tutoring-in-upswing.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "LinkedIn Learning"
+category = "learning"
+summary = "Online video courses on business, software and creative skills."
+who = "Students."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://www.wssu.edu/about/offices-and-departments/the-office-of-information-technology/departments/application-administration-services/tlc/linkedin-learning.html"
+checked = 2026-12-30
+found_by = "script"

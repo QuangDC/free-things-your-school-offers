@@ -21,3 +21,13 @@ how = "Download it from the university's software download centre."
 limits = "No limits are stated on the page."
 source = "https://www.mmu.ac.uk/about-us/professional-services/itd/software/software-download-centre/office-365"
 checked = 2026-12-30
+
+[[offers]]
+name = "LinkedIn Learning"
+category = "learning"
+summary = "Online video courses on business, software and creative skills."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.mmu.ac.uk/library/referencing-and-study-support/types-resources/linkedin-learning"
+checked = 2026-12-30
+found_by = "script"

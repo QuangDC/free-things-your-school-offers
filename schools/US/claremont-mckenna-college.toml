@@ -31,3 +31,43 @@ limits = "See the page for the exact rules."
 source = "https://its.cmc.edu/services/printing.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "LinkedIn Learning"
+category = "learning"
+summary = "Online video courses on business, software and creative skills."
+who = "Students and staff."
+limits = "See the page for the exact rules."
+source = "https://its.cmc.edu/solutions/platforms/linkedin-learning.html"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Google Gemini"
+category = "ai"
+summary = "Google's AI assistant through your school account."
+who = "Students."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://its.cmc.edu/solutions/ai/gemini.html"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Canva"
+category = "software"
+summary = "Easy online design tool."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://its.cmc.edu/solutions/platforms/canva.html"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "TimelyCare"
+category = "health"
+summary = "Online counselling and health support."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.cmc.edu/student-life/health-and-wellbeing/mental-health"
+checked = 2026-12-30
+found_by = "script"

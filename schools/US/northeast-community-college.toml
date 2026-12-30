@@ -31,3 +31,13 @@ limits = "See the page for the exact rules."
 source = "https://northeast.edu/support-services/library/rules-guidelines"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Kanopy"
+category = "culture"
+summary = "Stream films and documentaries."
+who = "Students and staff."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://northeast.edu/support-services/library/databases"
+checked = 2026-12-30
+found_by = "script"

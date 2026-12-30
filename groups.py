@@ -12,7 +12,7 @@ STUDY = [
     ("science-maths-data", "Science, maths and data", "Statistics, modelling, maps, chemistry drawings, thesis data.",
      r"matlab|mathematica|\bspss\b|\bsas\b|\bjmp\b|gurobi|mosek|nvivo|chemdraw|chemoffice|arcgis|statistic|calculator|planetarium|telescope|data science|research software|\beviews\b|\bstata\b|sigmaplot|\bsystat\b|labview|pymol|singlecrystal|\bcapstone\b|qualtrics|\brevman\b|survey software|structural equation|minitab|\bmaple\b|graphpad", ()),
     ("business", "Business, economics and marketing", "Following markets and companies, learning job skills. For Excel and PowerPoint, see Papers, notes and storage.",
-     r"wall street journal|\bwsj\b|financial times|linkedin learning|coursera|\beviews\b|economics|qualtrics|survey software|\bcanva\b|job simulation|\bjmp\b", ()),
+     r"wall street journal|\bwsj\b|financial times|the economist|linkedin learning|coursera|\beviews\b|economics|qualtrics|survey software|\bcanva\b|job simulation|\bjmp\b", ()),
     ("writing-languages-humanities", "Writing, languages, journalism and humanities", "Reading the news, checking your writing, citing sources, learning a language.",
      r"grammarly|new york times|newspaper|pressreader|telegraph|journal-constitution|endnote|nvivo|\brevman\b|languages?\b|english conversation|rosetta|writing (advice|lab|cent)|read ?& ?write|box of broadcasts|museum", ("news",)),
 ]
@@ -22,7 +22,7 @@ NEEDS = [
      r"microsoft|office 365|onedrive|notion|\bmiro\b|zoom pro|acrobat|mailbox|password manager|anti-?virus|security software|jaws|zoomtext|panopto|mirrorop|read ?& ?write|software (bundle|for personal|downloads?)|study (apps|software)|course software|it shop|tigerware|iuware|appsanywhere", ("storage",)),
     ("ai-tools", "AI tools", "Explaining, summarising, coding help. Check your course rules first.", r"chatgpt|copilot|gemini|notebooklm|clarity ai|grammarly|firefly|ai assistant", ("ai",)),
     ("laptops-equipment", "Laptops and equipment to borrow", "When yours breaks, or you never had one.", r"laptop|chromebook|ipad|hotspot|equipment|headphone|calculator|camera|power charger", ("hardware",)),
-    ("help-with-classes", "Help with classes", "Someone to explain a hard subject, free courses, exam practice.", r"tutor|study (help|sessions)|exam practice|learning (skills|labs?|hub)|writing (advice|lab|cent)|linkedin learning|coursera", ("learning",)),
+    ("help-with-classes", "Help with classes", "Someone to explain a hard subject, free courses, exam practice.", r"tutor|study (help|sessions)|exam practice|learning (skills|labs?|hub)|writing (advice|lab|cent)|linkedin learning|coursera|studiosity|brainfuse|nettutor|thinkingstorm|smarthinking", ("learning",)),
     ("books-library", "Books and library", "Textbooks, articles and databases you would otherwise pay for.", r"textbook|\be-?books?\b|interlibrary|library (borrowing|databases|services|research)|digital library|second-?hand book", ("library",)),
     ("printing", "Printing", "Paper pages, posters and 3D prints.", r"\bprint(ing|s)?\b", ("printing",)),
     ("getting-around", "Getting around", "Buses, trains, shuttles, bikes and safe rides home.", r"\bbus(es)?\b|shuttle|transit|bike|escort", ("transport",)),

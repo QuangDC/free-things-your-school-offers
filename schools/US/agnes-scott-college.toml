@@ -1,0 +1,13 @@
+name = "Agnes Scott College"
+country = "US"
+website = "https://www.agnesscott.edu/"
+
+[[offers]]
+name = "TimelyCare"
+category = "health"
+summary = "Online counselling and health support."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.agnesscott.edu/wellnesscenter/timelycare.html"
+checked = 2026-12-30
+found_by = "script"

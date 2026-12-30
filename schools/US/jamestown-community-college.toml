@@ -21,3 +21,13 @@ how = "Visit the pantry on your campus."
 limits = "Stock depends on donations."
 source = "https://www.sunyjcc.edu/support/get-help/food-pantry"
 checked = 2026-12-30
+
+[[offers]]
+name = "LinkedIn Learning"
+category = "learning"
+summary = "Online video courses on business, software and creative skills."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.sunyjcc.edu/support/career-services/toolkit"
+checked = 2026-12-30
+found_by = "script"

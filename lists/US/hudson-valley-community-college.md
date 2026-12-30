@@ -1,9 +1,15 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Hudson Valley Community College
 
-**4 offers** · [School website](https://www.hvcc.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/hudson-valley-community-college.toml)
+**5 offers** · [School website](https://www.hvcc.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/hudson-valley-community-college.toml)
 
 🤖 = found by a script, not read yet
+
+## Software and subscriptions · 1
+
+[Welltrack Boost](https://www.hvcc.edu/studentservices/counseling/index.html)
+
+Details for each one are under its field below.
 
 ## Design, art, film and media · 1
 
@@ -16,6 +22,10 @@
 ## Help with classes · 1
 
 - **[Tutoring](https://www.hvcc.edu/studentservices/academic-support/learning-centers/online-tutoring.html)**: Tutoring outside class to help with your courses. See the page for the exact rules. *For: Students.* Checked 2026-12-30 🤖
+
+## Health, counselling and gym · 1
+
+- **[Welltrack Boost](https://www.hvcc.edu/studentservices/counseling/index.html)**: Self-help tools for stress, mood and anxiety. See the page for the exact rules. *For: Students.* Checked 2026-12-30 🤖
 
 ## Legal, tax and money help · 1
 

@@ -5,9 +5,9 @@
 
 🤖 = found by a script, not read yet
 
-## Software and subscriptions · 2
+## Software and subscriptions · 3
 
-[Microsoft 365](https://www.chester.ac.uk/student-life/student-support/libraries/), [The Telegraph digital subscription](https://www.chester.ac.uk/about/news/articles/free-services-for-all-students/)
+[Kanopy films, Box of Broadcasts and Libby books](https://www.chester.ac.uk/about/news/articles/free-services-for-all-students/), [Microsoft 365](https://www.chester.ac.uk/student-life/student-support/libraries/), [The Telegraph digital subscription](https://www.chester.ac.uk/about/news/articles/free-services-for-all-students/)
 
 Details for each one are under its field below.
 

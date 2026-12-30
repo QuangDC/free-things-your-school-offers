@@ -21,3 +21,13 @@ limits = "The page does not say in so many words that it is free; check the rule
 source = "https://www.wlv.ac.uk/lib/info/laptop-loans/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft Copilot"
+category = "ai"
+summary = "Microsoft's AI chat assistant."
+who = "Students and staff."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://www.wlv.ac.uk/its/get-your-digital-on/microsoft-365/copilot-chat/"
+checked = 2026-12-30
+found_by = "script"

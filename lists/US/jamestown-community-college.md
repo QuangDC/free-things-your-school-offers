@@ -1,9 +1,19 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Jamestown Community College
 
-**2 offers** · [School website](https://www.sunyjcc.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/jamestown-community-college.toml)
+**3 offers** · [School website](https://www.sunyjcc.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/jamestown-community-college.toml)
 
 🤖 = found by a script, not read yet
+
+## Software and subscriptions · 1
+
+[LinkedIn Learning](https://www.sunyjcc.edu/support/career-services/toolkit)
+
+Details for each one are under its field below.
+
+## Business, economics and marketing · 1
+
+- **[LinkedIn Learning](https://www.sunyjcc.edu/support/career-services/toolkit)**: Online video courses on business, software and creative skills. See the page for the exact rules. *For: Students.* Also for: Help with classes, Finding a job. Checked 2026-12-30 🤖
 
 ## Food · 1
 

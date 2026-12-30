@@ -1,9 +1,15 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Binghamton University
 
-**4 offers** · [School website](https://www.binghamton.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/binghamton-university.toml)
+**5 offers** · [School website](https://www.binghamton.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/binghamton-university.toml)
 
 🤖 = found by a script, not read yet
+
+## Software and subscriptions · 1
+
+[Big Interview](https://careertools.binghamton.edu/resources/big-interview/)
+
+Details for each one are under its field below.
 
 ## Laptops and equipment to borrow · 1
 
@@ -17,3 +23,7 @@
 ## Health, counselling and gym · 1
 
 - **[Counselling](https://www.binghamton.edu/student-life/)**: Talk with a counsellor through the school. See the page for the exact rules. *For: Students.* Checked 2026-12-30 🤖
+
+## Finding a job · 1
+
+- **[Big Interview](https://careertools.binghamton.edu/resources/big-interview/)**: Practise job interviews online. See the page for the exact rules. *For: Students and staff.* Checked 2026-12-30 🤖

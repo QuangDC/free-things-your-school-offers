@@ -21,3 +21,13 @@ limits = "See the page for the exact rules."
 source = "https://www.byui.edu/academic-success-and-tutoring/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "ChatGPT Edu"
+category = "ai"
+summary = "AI chat assistant through the school."
+who = "Students and staff."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://www.byui.edu/ai/tools/chatgpt"
+checked = 2026-12-30
+found_by = "script"

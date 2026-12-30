@@ -51,3 +51,23 @@ limits = "The page does not say in so many words that it is free; check the rule
 source = "https://www.middlebury.edu/information-technology-services/services/software/software-personally-owned-computers"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "TimelyCare"
+category = "health"
+summary = "Online counselling and health support."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.middlebury.edu/center-health-wellness/timelycare"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Wall Street Journal"
+category = "news"
+summary = "Digital access to the Wall Street Journal."
+who = "Students and staff."
+limits = "See the page for the exact rules."
+source = "https://www.middlebury.edu/teaching-learning-research/ctlr-updates/rebecca-duras-19-writes-wsj-article-being-first-gen"
+checked = 2026-12-30
+found_by = "script"

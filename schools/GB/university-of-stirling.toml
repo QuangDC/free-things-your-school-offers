@@ -31,3 +31,13 @@ limits = "See the page for the exact rules."
 source = "https://www.stir.ac.uk/student-life/explore-scotland/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "LinkedIn Learning"
+category = "learning"
+summary = "Online video courses on business, software and creative skills."
+who = "Students and staff."
+limits = "See the page for the exact rules."
+source = "https://www.stir.ac.uk/about/professional-services/information-services-and-library/current-students-and-staff/it-support-and-resources/linkedin-learning/"
+checked = 2026-12-30
+found_by = "script"

@@ -3,20 +3,23 @@
 
 **Good for:** Cheap ways to have a good weekend.
 
-35 offers · 30 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+41 offers · 35 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
-## United States · 19 schools
+## United States · 22 schools
 
 - **Alamo Colleges District**: [3 for Free museum admission](https://www.alamo.edu/3forfree)
 - **Arizona State University**: [Tickets to Sun Devil athletic events](https://heysunny.asu.edu/blog/free-tuition)
 - **Bunker Hill Community College**: [Museum of Fine Arts Boston admission](https://bhcc.edu/artgallery/museumpasses/)
 - **California State University, Fresno**: [Entry to home sports games](https://studentaffairs.fresnostate.edu/mentoru/support.html)
+- **Canisius University**: [Kanopy](https://library.canisius.edu/streaming/video) 🤖
 - **Drexel University**: [Philadelphia Art Museum student membership](https://drexel.edu/news/archive/2025/November/how-to-use-dragoncard), [Free Penn Museum entry on weekday afternoons](https://drexel.edu/news/archive/2025/November/how-to-use-dragoncard)
 - **Harvard University**: [Harvard Museums of Science & Culture](https://hmsc.harvard.edu/visit/)
 - **Massachusetts Institute of Technology**: [Student Lending Art Program](https://listart.mit.edu/exhibitions/2026-student-lending-art-program-exhibition-lottery), [Free entry to three Boston art museums](https://arts.mit.edu/opportunities/arts-access/)
 - **Minnesota State University, Mankato**: [Esports and gaming space](https://services.mnsu.edu/TDClient/30/Portal/KB/Article/1128/Getting-Started-with-Technology-for-Students-Tech-Guide)
 - **New York University**: [Museum Gateway](https://meet.nyu.edu/life/city-life/discover-10-museums-you-can-visit-for-free-as-an-nyu-student/)
+- **Northeast Community College**: [Kanopy](https://northeast.edu/support-services/library/databases) 🤖
 - **Quinsigamond Community College**: [Worcester Art Museum admission](https://www.qcc.edu/news/2026/02/04/free-admission-worcester-art-museum-dont-miss-out)
+- **St. Clair County Community College**: [Kanopy](https://answers.sc4.edu/faq/355009) 🤖
 - **Towson University**: [Planetarium shows](https://www.towson.edu/news/articles/2025/tiger-perks.html)
 - **University at Buffalo**: [Kayaking on Lake LaSalle](https://sa.buffalo.edu/services)
 - **University of California, Berkeley**: [Graphic Arts Loan Collection (borrow framed art)](https://life.berkeley.edu/borrowing-at-berkeley/)
@@ -32,9 +35,11 @@
 - **University of Canberra**: [UCX membership with a UC Capitals ticket](https://ucx.canberra.edu.au/life-at-uc/ucx-membership/)
 - **Western Sydney University**: [Western Sydney Wanderers match tickets](https://www.westernsydney.edu.au/students)
 
-## United Kingdom · 5 schools
+## United Kingdom · 7 schools
 
 - **Leeds Beckett University**: [Box of Broadcasts](https://libguides.leedsbeckett.ac.uk/subject_support/public_relations_and_journalism/news_media)
+- **Loughborough University**: [Kanopy](https://www.lboro.ac.uk/services/library/resources/) 🤖
+- **Royal College of Music, University of London**: [Naxos Music Library](https://www.rcm.ac.uk/library/) 🤖, [medici.tv](https://www.rcm.ac.uk/library/) 🤖
 - **University of Cambridge**: [Free entry to Cambridge University Botanic Garden](https://www.botanic.cam.ac.uk/book-tickets/), [Free tickets to the Kettle's Yard house](https://www.kettlesyard.cam.ac.uk/plan-your-visit/)
 - **University of Chester**: [Kanopy films, Box of Broadcasts and Libby books](https://www.chester.ac.uk/about/news/articles/free-services-for-all-students/)
 - **University of Leeds**: [BFI Player and Kanopy film streaming](https://library.leeds.ac.uk/news/article/1000/library/328/fresh-start-2026-at-your-libraries)

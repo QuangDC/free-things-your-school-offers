@@ -1,0 +1,13 @@
+name = "South Carolina State University"
+country = "US"
+website = "https://www.scsu.edu/"
+
+[[offers]]
+name = "TimelyCare"
+category = "health"
+summary = "Online counselling and health support."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.scsu.edu/counseling_center/index.php"
+checked = 2026-12-30
+found_by = "script"

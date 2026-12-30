@@ -11,3 +11,13 @@ limits = "See the page for the exact rules."
 source = "https://www.wlu.edu/campus-life/student-services-and-support/clothes-closet"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Headspace"
+category = "health"
+summary = "Meditation, sleep and stress app."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.wlu.edu/campus-life/health-and-wellness/health-library/headspace"
+checked = 2026-12-30
+found_by = "script"

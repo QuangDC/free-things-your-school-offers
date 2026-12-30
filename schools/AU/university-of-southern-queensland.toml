@@ -41,3 +41,13 @@ limits = "See the page for the exact rules."
 source = "https://www.unisq.edu.au/current-students/services-and-support/ict-support/access-free-software"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Studiosity"
+category = "learning"
+summary = "Online study help and feedback on your writing."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.unisq.edu.au/library/study-support"
+checked = 2026-12-30
+found_by = "script"

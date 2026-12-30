@@ -1,13 +1,13 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Virginia Commonwealth University
 
-**7 offers** · [School website](https://www.vcu.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/virginia-commonwealth-university.toml)
+**8 offers** · [School website](https://www.vcu.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/virginia-commonwealth-university.toml)
 
 🤖 = found by a script, not read yet
 
-## Software and subscriptions · 2
+## Software and subscriptions · 3
 
-[Adobe Creative Cloud](https://news.vcu.edu/article/2025/10/the-perks-of-being-a-vcucard-holder), [Personal accounts for four major newspapers](https://news.vcu.edu/article/2025/10/the-perks-of-being-a-vcucard-holder)
+[Adobe Creative Cloud](https://news.vcu.edu/article/2025/10/the-perks-of-being-a-vcucard-holder), [Personal accounts for four major newspapers](https://news.vcu.edu/article/2025/10/the-perks-of-being-a-vcucard-holder), [TimelyCare](https://counseling.vcu.edu/students/timelycare/)
 
 Details for each one are under its field below.
 
@@ -28,6 +28,10 @@ Details for each one are under its field below.
 
 - **[Free rides on GRTC city buses](https://www.vcu.edu/campus-life/around-campus/)**: Ride any Richmond city bus free, including the Pulse line between the two campuses. Covers GRTC buses; the page lists no other conditions. Board a GRTC bus; check VCU Parking and Transportation for any ID steps. *For: Students, faculty and staff.* Checked 2026-12-30
 - **[RamBikes free bike rental](https://news.vcu.edu/article/2025/10/the-perks-of-being-a-vcucard-holder)**: Borrow a bike with lock, helmet and lights; basic assembly and tune-ups are also free. Each rental lasts 48 hours. Take your VCUCard to the RamBikes shop at 1106 W. Broad St. *For: Students, faculty and staff with a valid VCUCard.* Checked 2026-12-30
+
+## Health, counselling and gym · 1
+
+- **[TimelyCare](https://counseling.vcu.edu/students/timelycare/)**: Online counselling and health support. See the page for the exact rules. *For: Students.* Checked 2026-12-30 🤖
 
 ## Finding a job · 1
 

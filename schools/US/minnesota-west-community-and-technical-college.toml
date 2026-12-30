@@ -11,3 +11,13 @@ limits = "See the page for the exact rules."
 source = "https://www.mnwest.edu/student-services/tutoring.php"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Togetherall"
+category = "health"
+summary = "Anonymous online peer support for mental health."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.mnwest.edu/student-services/health-safety/mental-health-and-wellness/togetherall-peer-to-peer-support.php"
+checked = 2026-12-30
+found_by = "script"

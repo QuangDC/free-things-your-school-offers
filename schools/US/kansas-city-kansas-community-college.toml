@@ -21,3 +21,13 @@ limits = "See the page for the exact rules."
 source = "https://www.kckcc.edu/about/this-is-kckcc/tech-support/office-365.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Welltrack Boost"
+category = "health"
+summary = "Self-help tools for stress, mood and anxiety."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.kckcc.edu/student-support/counseling/welltrack-boost.html"
+checked = 2026-12-30
+found_by = "script"

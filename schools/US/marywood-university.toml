@@ -11,3 +11,13 @@ limits = "See the page for the exact rules."
 source = "https://www.marywood.edu/academics/success/tutoring/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Chronicle of Higher Education"
+category = "news"
+summary = "News about colleges and universities."
+who = "Students and staff."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://www.marywood.edu/academics/library/"
+checked = 2026-12-30
+found_by = "script"

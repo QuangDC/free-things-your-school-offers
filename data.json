@@ -191,6 +191,19 @@
      "writing-languages-humanities",
      "ai-tools"
     ]
+   },
+   {
+    "name": "Studiosity",
+    "category": "learning",
+    "summary": "Online study help and feedback on your writing.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.avondale.edu.au/library/resources/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "help-with-classes"
+    ]
    }
   ]
  },
@@ -419,6 +432,19 @@
     "found_by": "script",
     "groups": [
      "food"
+    ]
+   },
+   {
+    "name": "TalkCampus",
+    "category": "health",
+    "summary": "Online peer support between students.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.federation.edu.au/students/wellbeing/mental-health-and-counselling-support/get-peer-support-on-talkcampus/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -1663,6 +1689,19 @@
     "groups": [
      "office-notes-storage"
     ]
+   },
+   {
+    "name": "Studiosity",
+    "category": "learning",
+    "summary": "Online study help and feedback on your writing.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.unisq.edu.au/library/study-support",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "help-with-classes"
+    ]
    }
   ]
  },
@@ -2333,6 +2372,27 @@
   ]
  },
  {
+  "file": "schools/CA/athabasca-university.toml",
+  "name": "Athabasca University",
+  "country": "CA",
+  "website": "https://www.athabascau.ca/",
+  "offers": [
+   {
+    "name": "TalkCampus",
+    "category": "health",
+    "summary": "Online peer support between students.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.athabascau.ca/support-services/mental-health-and-wellness/wellness-programs-resources/talk-campus-peer-support.html",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/CA/bishop-s-university.toml",
   "name": "Bishop's University",
   "country": "CA",
@@ -2729,6 +2789,20 @@
     "found_by": "script",
     "groups": [
      "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Grammarly",
+    "category": "software",
+    "summary": "Paid version of the writing assistant.",
+    "who": "Students and staff.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://lib.conestogac.on.ca/grammarly",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "writing-languages-humanities",
+     "ai-tools"
     ]
    }
   ]
@@ -3260,6 +3334,21 @@
     "groups": [
      "laptops-equipment"
     ]
+   },
+   {
+    "name": "LinkedIn Learning",
+    "category": "learning",
+    "summary": "Online video courses on business, software and creative skills.",
+    "who": "Students and staff.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://atf.mohawkcollege.ca/hc/en-ca/articles/25523491496340-LinkedIn-Learning-Guide",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "business",
+     "help-with-classes",
+     "job-hunting"
+    ]
    }
   ]
  },
@@ -3354,6 +3443,19 @@
     "found_by": "script",
     "groups": [
      "laptops-equipment"
+    ]
+   },
+   {
+    "name": "Google Gemini",
+    "category": "ai",
+    "summary": "Google's AI assistant through your school account.",
+    "who": "Students and staff.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://www.mtroyal.ca/AI/index.htm",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "ai-tools"
     ]
    }
   ]
@@ -3621,6 +3723,21 @@
     "found_by": "script",
     "groups": [
      "getting-around"
+    ]
+   },
+   {
+    "name": "LinkedIn Learning",
+    "category": "learning",
+    "summary": "Online video courses on business, software and creative skills.",
+    "who": "Students and staff.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://students.senecapolytechnic.ca/spaces/115/linkedin-learning/home",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "business",
+     "help-with-classes",
+     "job-hunting"
     ]
    }
   ]
@@ -4064,6 +4181,19 @@
     "groups": [
      "health"
     ]
+   },
+   {
+    "name": "Togetherall",
+    "category": "health",
+    "summary": "Anonymous online peer support for mental health.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.unb.ca/sas/wellness/counselling/togetherall.html",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
+    ]
    }
   ]
  },
@@ -4142,6 +4272,19 @@
     "groups": [
      "engineering-architecture",
      "science-maths-data"
+    ]
+   },
+   {
+    "name": "Togetherall",
+    "category": "health",
+    "summary": "Anonymous online peer support for mental health.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.uregina.ca/student-mental-health/togetherall.html",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -4830,6 +4973,21 @@
     "groups": [
      "health"
     ]
+   },
+   {
+    "name": "LinkedIn Learning",
+    "category": "learning",
+    "summary": "Online video courses on business, software and creative skills.",
+    "who": "Students and staff.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.bbk.ac.uk/professional-services/information-services/training",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "business",
+     "help-with-classes",
+     "job-hunting"
+    ]
    }
   ]
  },
@@ -5003,6 +5161,21 @@
      "design-media",
      "laptops-equipment"
     ]
+   },
+   {
+    "name": "LinkedIn Learning",
+    "category": "learning",
+    "summary": "Online video courses on business, software and creative skills.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://library.dmu.ac.uk//linkedin",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "business",
+     "help-with-classes",
+     "job-hunting"
+    ]
    }
   ]
  },
@@ -5088,6 +5261,21 @@
     "found_by": "script",
     "groups": [
      "health"
+    ]
+   },
+   {
+    "name": "LinkedIn Learning",
+    "category": "learning",
+    "summary": "Online video courses on business, software and creative skills.",
+    "who": "Students.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://www.edgehill.ac.uk/departments/support/ls/digitalskills/linkedinlearning/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "business",
+     "help-with-classes",
+     "job-hunting"
     ]
    }
   ]
@@ -5521,6 +5709,19 @@
     "groups": [
      "design-media"
     ]
+   },
+   {
+    "name": "Togetherall",
+    "category": "health",
+    "summary": "Anonymous online peer support for mental health.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.leedstrinity.ac.uk/student-support-and-wellbeing/mental-health/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
+    ]
    }
   ]
  },
@@ -5691,6 +5892,19 @@
     "groups": [
      "science-maths-data"
     ]
+   },
+   {
+    "name": "TalkCampus",
+    "category": "health",
+    "summary": "Online peer support between students.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://student.londonmet.ac.uk/life-at-london-met/student-services/counselling-service/talkcampus-app-247-support/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
+    ]
    }
   ]
  },
@@ -5738,6 +5952,19 @@
     "groups": [
      "design-media"
     ]
+   },
+   {
+    "name": "Kanopy",
+    "category": "culture",
+    "summary": "Stream films and documentaries.",
+    "who": "Students and staff.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://www.lboro.ac.uk/services/library/resources/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "fun-culture"
+    ]
    }
   ]
  },
@@ -5773,6 +6000,21 @@
     "checked": "2026-12-30",
     "groups": [
      "office-notes-storage"
+    ]
+   },
+   {
+    "name": "LinkedIn Learning",
+    "category": "learning",
+    "summary": "Online video courses on business, software and creative skills.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.mmu.ac.uk/library/referencing-and-study-support/types-resources/linkedin-learning",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "business",
+     "help-with-classes",
+     "job-hunting"
     ]
    }
   ]
@@ -5885,6 +6127,27 @@
   ]
  },
  {
+  "file": "schools/GB/newcastle-university.toml",
+  "name": "Newcastle University",
+  "country": "GB",
+  "website": "https://www.ncl.ac.uk/",
+  "offers": [
+   {
+    "name": "TalkCampus",
+    "category": "health",
+    "summary": "Online peer support between students.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.ncl.ac.uk/wellbeing/mental-health/feeling-lonely/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/GB/northumbria-university.toml",
   "name": "Northumbria University",
   "country": "GB",
@@ -5978,6 +6241,19 @@
     "groups": [
      "health"
     ]
+   },
+   {
+    "name": "TalkCampus",
+    "category": "health",
+    "summary": "Online peer support between students.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://students.richmond.ac.uk/talkcampus/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
+    ]
    }
   ]
  },
@@ -6019,6 +6295,40 @@
     "found_by": "script",
     "groups": [
      "getting-around"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/GB/royal-college-of-music-university-of-london.toml",
+  "name": "Royal College of Music, University of London",
+  "country": "GB",
+  "website": "https://www.rcm.ac.uk/",
+  "offers": [
+   {
+    "name": "Naxos Music Library",
+    "category": "culture",
+    "summary": "Stream classical music and more.",
+    "who": "Students.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://www.rcm.ac.uk/library/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "fun-culture"
+    ]
+   },
+   {
+    "name": "medici.tv",
+    "category": "culture",
+    "summary": "Stream concerts, opera and ballet.",
+    "who": "Students.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://www.rcm.ac.uk/library/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "fun-culture"
     ]
    }
   ]
@@ -8090,6 +8400,21 @@
     "groups": [
      "getting-around"
     ]
+   },
+   {
+    "name": "LinkedIn Learning",
+    "category": "learning",
+    "summary": "Online video courses on business, software and creative skills.",
+    "who": "Students and staff.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.stir.ac.uk/about/professional-services/information-services-and-library/current-students-and-staff/it-support-and-resources/linkedin-learning/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "business",
+     "help-with-classes",
+     "job-hunting"
+    ]
    }
   ]
  },
@@ -8165,6 +8490,21 @@
     "found_by": "script",
     "groups": [
      "laptops-equipment"
+    ]
+   },
+   {
+    "name": "LinkedIn Learning",
+    "category": "learning",
+    "summary": "Online video courses on business, software and creative skills.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://my.surrey.ac.uk/employability",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "business",
+     "help-with-classes",
+     "job-hunting"
     ]
    }
   ]
@@ -8259,6 +8599,21 @@
     "found_by": "script",
     "groups": [
      "printing"
+    ]
+   },
+   {
+    "name": "LinkedIn Learning",
+    "category": "learning",
+    "summary": "Online video courses on business, software and creative skills.",
+    "who": "Students and staff.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.uwe.ac.uk/study/library/browse-resources-a-z/linkedin-learning",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "business",
+     "help-with-classes",
+     "job-hunting"
     ]
    }
   ]
@@ -8376,6 +8731,21 @@
     "groups": [
      "legal-tax-money"
     ]
+   },
+   {
+    "name": "LinkedIn Learning",
+    "category": "learning",
+    "summary": "Online video courses on business, software and creative skills.",
+    "who": "Students and staff.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.westminster.ac.uk/current-students/studies/study-skills-and-training/digital-skills/linkedin-learning",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "business",
+     "help-with-classes",
+     "job-hunting"
+    ]
    }
   ]
  },
@@ -8409,6 +8779,20 @@
     "found_by": "script",
     "groups": [
      "laptops-equipment"
+    ]
+   },
+   {
+    "name": "Microsoft Copilot",
+    "category": "ai",
+    "summary": "Microsoft's AI chat assistant.",
+    "who": "Students and staff.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://www.wlv.ac.uk/its/get-your-digital-on/microsoft-365/copilot-chat/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "office-notes-storage",
+     "ai-tools"
     ]
    }
   ]
@@ -8477,6 +8861,19 @@
     "found_by": "script",
     "groups": [
      "food"
+    ]
+   },
+   {
+    "name": "Google Gemini",
+    "category": "ai",
+    "summary": "Google's AI assistant through your school account.",
+    "who": "Students and staff.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://www.york.ac.uk/about/ai/education/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "ai-tools"
     ]
    }
   ]
@@ -8652,6 +9049,42 @@
     "who": "Students.",
     "limits": "See the page for the exact rules.",
     "source": "https://www.griffith.ie/locations/cork/student-support",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "LinkedIn Learning",
+    "category": "learning",
+    "summary": "Online video courses on business, software and creative skills.",
+    "who": "Students and staff.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.griffith.ie/offices/it-services/information-technology-training",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "business",
+     "help-with-classes",
+     "job-hunting"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/IE/national-college-of-ireland.toml",
+  "name": "National College of Ireland",
+  "country": "IE",
+  "website": "https://www.ncirl.ie/",
+  "offers": [
+   {
+    "name": "SilverCloud",
+    "category": "health",
+    "summary": "Online self-help courses for mental health.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.ncirl.ie/Students/Student-Services/Support-Services/Counselling-Service/SilverCloud",
     "checked": "2026-12-30",
     "found_by": "script",
     "groups": [
@@ -8971,6 +9404,21 @@
     "found_by": "script",
     "groups": [
      "writing-languages-humanities"
+    ]
+   },
+   {
+    "name": "LinkedIn Learning",
+    "category": "learning",
+    "summary": "Online video courses on business, software and creative skills.",
+    "who": "Students and staff.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://www.ul.ie/brightspace/articles/sharing-linkedin-learning-content-on-your-brightspace-courses",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "business",
+     "help-with-classes",
+     "job-hunting"
     ]
    }
   ]
@@ -9641,6 +10089,27 @@
   ]
  },
  {
+  "file": "schools/US/agnes-scott-college.toml",
+  "name": "Agnes Scott College",
+  "country": "US",
+  "website": "https://www.agnesscott.edu/",
+  "offers": [
+   {
+    "name": "TimelyCare",
+    "category": "health",
+    "summary": "Online counselling and health support.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.agnesscott.edu/wellnesscenter/timelycare.html",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/US/aiken-technical-college.toml",
   "name": "Aiken Technical College",
   "country": "US",
@@ -9712,6 +10181,19 @@
     "found_by": "script",
     "groups": [
      "laptops-equipment"
+    ]
+   },
+   {
+    "name": "TimelyCare",
+    "category": "health",
+    "summary": "Online counselling and health support.",
+    "who": "Students and staff.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://library.alamancecc.edu/mentalhealth",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -9787,6 +10269,19 @@
     "found_by": "script",
     "groups": [
      "help-with-classes"
+    ]
+   },
+   {
+    "name": "TimelyCare",
+    "category": "health",
+    "summary": "Online counselling and health support.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "http://www.alamo.edu/experience-the-alamo-colleges/current-students/student-opportunities/advocacy-centers/mental-health-resources/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -10209,6 +10704,27 @@
   ]
  },
  {
+  "file": "schools/US/andrew-college.toml",
+  "name": "Andrew College",
+  "country": "US",
+  "website": "https://www.andrewcollege.edu/",
+  "offers": [
+   {
+    "name": "TimelyCare",
+    "category": "health",
+    "summary": "Online counselling and health support.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.andrewcollege.edu/student-resources/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/US/andrews-university.toml",
   "name": "Andrews University",
   "country": "US",
@@ -10306,6 +10822,33 @@
     "found_by": "script",
     "groups": [
      "food"
+    ]
+   },
+   {
+    "name": "TimelyCare",
+    "category": "health",
+    "summary": "Online counselling and health support.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.angelo.edu/current-students/counseling-services/timelycare.php",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "Coursera",
+    "category": "learning",
+    "summary": "Online courses and career certificates.",
+    "who": "Students and staff.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.angelo.edu/academics/coursera.php",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "business",
+     "help-with-classes"
     ]
    }
   ]
@@ -10475,6 +11018,19 @@
     "found_by": "script",
     "groups": [
      "getting-around"
+    ]
+   },
+   {
+    "name": "Tutor.com",
+    "category": "learning",
+    "summary": "Live online tutoring.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.anokatech.edu/student-services/tutoring-services/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "help-with-classes"
     ]
    }
   ]
@@ -10898,6 +11454,20 @@
     "groups": [
      "help-with-classes"
     ]
+   },
+   {
+    "name": "Coursera",
+    "category": "learning",
+    "summary": "Online courses and career certificates.",
+    "who": "Students and staff.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://kb.astate.edu/books/coursera/export/html",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "business",
+     "help-with-classes"
+    ]
    }
   ]
  },
@@ -11025,6 +11595,29 @@
   ]
  },
  {
+  "file": "schools/US/atlanta-technical-college.toml",
+  "name": "Atlanta Technical College",
+  "country": "US",
+  "website": "https://www.atlantatech.edu/",
+  "offers": [
+   {
+    "name": "LinkedIn Learning",
+    "category": "learning",
+    "summary": "Online video courses on business, software and creative skills.",
+    "who": "Students.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://www.atlantatech.edu/online-learning-opportunities-at-atlanta-technical-college/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "business",
+     "help-with-classes",
+     "job-hunting"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/US/atlantic-cape-community-college.toml",
   "name": "Atlantic Cape Community College",
   "country": "US",
@@ -11064,6 +11657,19 @@
     "who": "Students.",
     "limits": "See the page for the exact rules.",
     "source": "https://atlanticcape.edu/student-life/index.php",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "help-with-classes"
+    ]
+   },
+   {
+    "name": "Brainfuse",
+    "category": "learning",
+    "summary": "Live online tutoring.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://library.atlanticcape.edu/Tutoring4Students",
     "checked": "2026-12-30",
     "found_by": "script",
     "groups": [
@@ -11300,6 +11906,19 @@
     "groups": [
      "health"
     ]
+   },
+   {
+    "name": "TimelyCare",
+    "category": "health",
+    "summary": "Online counselling and health support.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.augustana.edu/student-life/student-counseling-service",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
+    ]
    }
   ]
  },
@@ -11467,6 +12086,19 @@
     "groups": [
      "laptops-equipment"
     ]
+   },
+   {
+    "name": "TimelyCare",
+    "category": "health",
+    "summary": "Online counselling and health support.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://students.austincc.edu/mental-health-counseling/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
+    ]
    }
   ]
  },
@@ -11487,6 +12119,19 @@
     "found_by": "script",
     "groups": [
      "health"
+    ]
+   },
+   {
+    "name": "NetTutor",
+    "category": "learning",
+    "summary": "Live online tutoring.",
+    "who": "Students.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://www.averett.edu/student-tools/nettutor/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "help-with-classes"
     ]
    }
   ]
@@ -12021,6 +12666,19 @@
     "groups": [
      "health"
     ]
+   },
+   {
+    "name": "TimelyCare",
+    "category": "health",
+    "summary": "Online counselling and health support.",
+    "who": "Students.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://www.belmont.edu/counseling/timely-care.html",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
+    ]
    }
   ]
  },
@@ -12148,6 +12806,27 @@
   ]
  },
  {
+  "file": "schools/US/bennett-college.toml",
+  "name": "Bennett College",
+  "country": "US",
+  "website": "https://www.bennett.edu/",
+  "offers": [
+   {
+    "name": "TimelyCare",
+    "category": "health",
+    "summary": "Online counselling and health support.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.bennett.edu/counseling-services/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/US/bentley-university.toml",
   "name": "Bentley University",
   "country": "US",
@@ -12177,6 +12856,61 @@
     "found_by": "script",
     "groups": [
      "getting-around"
+    ]
+   },
+   {
+    "name": "The Economist",
+    "category": "news",
+    "summary": "Digital access to The Economist.",
+    "who": "Students and staff.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.bentley.edu/library/in-the-know/new-online-subscription-economist",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "business",
+     "writing-languages-humanities"
+    ]
+   },
+   {
+    "name": "Wall Street Journal",
+    "category": "news",
+    "summary": "Digital access to the Wall Street Journal.",
+    "who": "Students and staff.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.bentley.edu/library/in-the-know/tags/wsjcom",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "business",
+     "writing-languages-humanities"
+    ]
+   },
+   {
+    "name": "New York Times",
+    "category": "news",
+    "summary": "Digital access to the New York Times.",
+    "who": "Students and staff.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.bentley.edu/library/in-the-know/tags/nytimescom",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "writing-languages-humanities"
+    ]
+   },
+   {
+    "name": "Financial Times",
+    "category": "news",
+    "summary": "Digital access to the Financial Times.",
+    "who": "Students and staff.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.bentley.edu/library/in-the-know/tags/financial-times",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "business",
+     "writing-languages-humanities"
     ]
    }
   ]
@@ -12437,6 +13171,19 @@
     "groups": [
      "laptops-equipment"
     ]
+   },
+   {
+    "name": "Big Interview",
+    "category": "career",
+    "summary": "Practise job interviews online.",
+    "who": "Students and staff.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://careertools.binghamton.edu/resources/big-interview/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "job-hunting"
+    ]
    }
   ]
  },
@@ -12547,6 +13294,32 @@
     "groups": [
      "help-with-classes"
     ]
+   },
+   {
+    "name": "TimelyCare",
+    "category": "health",
+    "summary": "Online counselling and health support.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.bhc.edu/student-life/student-support-resources/counseling-and-mental-health-support/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "Tutor.com",
+    "category": "learning",
+    "summary": "Live online tutoring.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.bhc.edu/student-life/tutoring/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "help-with-classes"
+    ]
    }
   ]
  },
@@ -12601,6 +13374,19 @@
     "found_by": "script",
     "groups": [
      "help-with-classes"
+    ]
+   },
+   {
+    "name": "Headspace",
+    "category": "health",
+    "summary": "Meditation, sleep and stress app.",
+    "who": "Students.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://catalog.blackhawk.edu/student-support-services/career-services/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -12756,6 +13542,19 @@
     "groups": [
      "health"
     ]
+   },
+   {
+    "name": "TimelyCare",
+    "category": "health",
+    "summary": "Online counselling and health support.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.brcc.edu/student/student-support-services/mental-health-wellness/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
+    ]
    }
   ]
  },
@@ -12769,6 +13568,19 @@
     "name": "Tutoring",
     "category": "learning",
     "summary": "Tutoring outside class to help with your courses.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.blueridge.edu/services-support/student-success-center/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "help-with-classes"
+    ]
+   },
+   {
+    "name": "ThinkingStorm",
+    "category": "learning",
+    "summary": "Live online tutoring.",
     "who": "Students.",
     "limits": "See the page for the exact rules.",
     "source": "https://www.blueridge.edu/services-support/student-success-center/",
@@ -12995,6 +13807,21 @@
      "science-maths-data",
      "business"
     ]
+   },
+   {
+    "name": "LinkedIn Learning",
+    "category": "learning",
+    "summary": "Online video courses on business, software and creative skills.",
+    "who": "Students and staff.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.bc.edu/bc-web/offices/its/support/teaching-learning//linkedin-learning.html",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "business",
+     "help-with-classes",
+     "job-hunting"
+    ]
    }
   ]
  },
@@ -13015,6 +13842,19 @@
     "found_by": "script",
     "groups": [
      "laptops-equipment"
+    ]
+   },
+   {
+    "name": "New York Times",
+    "category": "news",
+    "summary": "Digital access to the New York Times.",
+    "who": "Students and staff.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://www.bu.edu/library/find-access/searching-online/news-newspapers/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "writing-languages-humanities"
     ]
    }
   ]
@@ -13329,6 +14169,19 @@
     "groups": [
      "help-with-classes"
     ]
+   },
+   {
+    "name": "ChatGPT Edu",
+    "category": "ai",
+    "summary": "AI chat assistant through the school.",
+    "who": "Students and staff.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://www.byui.edu/ai/tools/chatgpt",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "ai-tools"
+    ]
    }
   ]
  },
@@ -13491,6 +14344,27 @@
     "who": "Students.",
     "limits": "See the page for the exact rules.",
     "source": "https://www.broward.edu/students/mental-emotional-wellness/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/US/brown-university.toml",
+  "name": "Brown University",
+  "country": "US",
+  "website": "https://www.brown.edu/",
+  "offers": [
+   {
+    "name": "TimelyCare",
+    "category": "health",
+    "summary": "Online counselling and health support.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://caps.brown.edu/",
     "checked": "2026-12-30",
     "found_by": "script",
     "groups": [
@@ -13685,6 +14559,19 @@
     "groups": [
      "help-with-classes"
     ]
+   },
+   {
+    "name": "Togetherall",
+    "category": "health",
+    "summary": "Anonymous online peer support for mental health.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.butlercc.edu/student-experience/student-services/health-counseling/togetherall",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
+    ]
    }
   ]
  },
@@ -13705,6 +14592,19 @@
     "found_by": "script",
     "groups": [
      "laptops-equipment"
+    ]
+   },
+   {
+    "name": "Togetherall",
+    "category": "health",
+    "summary": "Anonymous online peer support for mental health.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.butler.edu/well-being/mental-health/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -14009,6 +14909,20 @@
     "groups": [
      "help-with-classes"
     ]
+   },
+   {
+    "name": "Grammarly",
+    "category": "software",
+    "summary": "Paid version of the writing assistant.",
+    "who": "Students.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://calbaptist.edu/life-at-cbu/student-support-services/writing-center/grammarly",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "writing-languages-humanities",
+     "ai-tools"
+    ]
    }
   ]
  },
@@ -14078,6 +14992,19 @@
     "groups": [
      "printing"
     ]
+   },
+   {
+    "name": "TimelyCare",
+    "category": "health",
+    "summary": "Online counselling and health support.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://wellness.caltech.edu/resources/timelycare-and-other-tools",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
+    ]
    }
   ]
  },
@@ -14111,6 +15038,41 @@
     "found_by": "script",
     "groups": [
      "laptops-equipment"
+    ]
+   },
+   {
+    "name": "Coursera",
+    "category": "learning",
+    "summary": "Online courses and career certificates.",
+    "who": "Students and staff.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://calarts.edu/extended-studies/coursera-calarts",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "business",
+     "help-with-classes"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/US/california-lutheran-university.toml",
+  "name": "California Lutheran University",
+  "country": "US",
+  "website": "https://www.callutheran.edu/",
+  "offers": [
+   {
+    "name": "TimelyCare",
+    "category": "health",
+    "summary": "Online counselling and health support.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.callutheran.edu/students/health-services/timelycare.html",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -14417,6 +15379,19 @@
     "groups": [
      "getting-around"
     ]
+   },
+   {
+    "name": "TimelyCare",
+    "category": "health",
+    "summary": "Online counselling and health support.",
+    "who": "Students.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://csumb.edu/health/timelycare/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
+    ]
    }
   ]
  },
@@ -14478,6 +15453,19 @@
      "design-media",
      "laptops-equipment"
     ]
+   },
+   {
+    "name": "ChatGPT Edu",
+    "category": "ai",
+    "summary": "AI chat assistant through the school.",
+    "who": "Students and staff.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://www.csun.edu/it/software-services/chatgpt",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "ai-tools"
+    ]
    }
   ]
  },
@@ -14527,6 +15515,19 @@
     "found_by": "script",
     "groups": [
      "ai-tools"
+    ]
+   },
+   {
+    "name": "TimelyCare",
+    "category": "health",
+    "summary": "Online counselling and health support.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.csus.edu/student-life/health-counseling/timely-care.html",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -14673,6 +15674,33 @@
     "found_by": "script",
     "groups": [
      "health"
+    ]
+   },
+   {
+    "name": "Coursera",
+    "category": "learning",
+    "summary": "Online courses and career certificates.",
+    "who": "Students.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://www.csusm.edu/coba/employers/students/coursera_access.html",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "business",
+     "help-with-classes"
+    ]
+   },
+   {
+    "name": "ChatGPT Edu",
+    "category": "ai",
+    "summary": "AI chat assistant through the school.",
+    "who": "Students and staff.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://www.csusm.edu/iits/iitsforyou/generativeai/chatgpt/index.html",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "ai-tools"
     ]
    }
   ]
@@ -15008,6 +16036,19 @@
     "found_by": "script",
     "groups": [
      "food"
+    ]
+   },
+   {
+    "name": "Kanopy",
+    "category": "culture",
+    "summary": "Stream films and documentaries.",
+    "who": "Students and staff.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://library.canisius.edu/streaming/video",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "fun-culture"
     ]
    }
   ]
@@ -15659,6 +16700,27 @@
   ]
  },
  {
+  "file": "schools/US/case-western-reserve-university.toml",
+  "name": "Case Western Reserve University",
+  "country": "US",
+  "website": "https://case.edu/",
+  "offers": [
+   {
+    "name": "Google Gemini",
+    "category": "ai",
+    "summary": "Google's AI assistant through your school account.",
+    "who": "Students and staff.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://case.edu/ai/tools-resources",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "ai-tools"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/US/catawba-college.toml",
   "name": "Catawba College",
   "country": "US",
@@ -15783,6 +16845,19 @@
     "found_by": "script",
     "groups": [
      "printing"
+    ]
+   },
+   {
+    "name": "TimelyCare",
+    "category": "health",
+    "summary": "Online counselling and health support.",
+    "who": "Students.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://www.cayuga-cc.edu/offices/health-services/timelycare/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -16021,6 +17096,27 @@
     "found_by": "script",
     "groups": [
      "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/US/central-lakes-college-brainerd.toml",
+  "name": "Central Lakes College-Brainerd",
+  "country": "US",
+  "website": "https://www.clcmn.edu/",
+  "offers": [
+   {
+    "name": "Tutor.com",
+    "category": "learning",
+    "summary": "Live online tutoring.",
+    "who": "Students.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://www.clcmn.edu/library/tutoring-center/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "help-with-classes"
     ]
    }
   ]
@@ -16356,6 +17452,21 @@
      "design-media",
      "laptops-equipment"
     ]
+   },
+   {
+    "name": "LinkedIn Learning",
+    "category": "learning",
+    "summary": "Online video courses on business, software and creative skills.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://careers.centre.edu/resources/linkedin-learning/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "business",
+     "help-with-classes",
+     "job-hunting"
+    ]
    }
   ]
  },
@@ -16410,6 +17521,21 @@
     "found_by": "script",
     "groups": [
      "laptops-equipment"
+    ]
+   },
+   {
+    "name": "LinkedIn Learning",
+    "category": "learning",
+    "summary": "Online video courses on business, software and creative skills.",
+    "who": "Students and staff.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.cerrocoso.edu/services-and-resources/career-center/linkedin-learning-for-students.html",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "business",
+     "help-with-classes",
+     "job-hunting"
     ]
    }
   ]
@@ -16607,6 +17733,19 @@
     "name": "Tutoring",
     "category": "learning",
     "summary": "Tutoring outside class to help with your courses.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.cv.edu/student-resources/tutoring-center/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "help-with-classes"
+    ]
+   },
+   {
+    "name": "Tutor.com",
+    "category": "learning",
+    "summary": "Live online tutoring.",
     "who": "Students.",
     "limits": "See the page for the exact rules.",
     "source": "https://www.cv.edu/student-resources/tutoring-center/",
@@ -17022,6 +18161,61 @@
     "groups": [
      "printing"
     ]
+   },
+   {
+    "name": "LinkedIn Learning",
+    "category": "learning",
+    "summary": "Online video courses on business, software and creative skills.",
+    "who": "Students and staff.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://its.cmc.edu/solutions/platforms/linkedin-learning.html",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "business",
+     "help-with-classes",
+     "job-hunting"
+    ]
+   },
+   {
+    "name": "Google Gemini",
+    "category": "ai",
+    "summary": "Google's AI assistant through your school account.",
+    "who": "Students.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://its.cmc.edu/solutions/ai/gemini.html",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "ai-tools"
+    ]
+   },
+   {
+    "name": "Canva",
+    "category": "software",
+    "summary": "Easy online design tool.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://its.cmc.edu/solutions/platforms/canva.html",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "design-media",
+     "business"
+    ]
+   },
+   {
+    "name": "TimelyCare",
+    "category": "health",
+    "summary": "Online counselling and health support.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.cmc.edu/student-life/health-and-wellbeing/mental-health",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
+    ]
    }
   ]
  },
@@ -17392,6 +18586,19 @@
     "groups": [
      "laptops-equipment"
     ]
+   },
+   {
+    "name": "Tutor.com",
+    "category": "learning",
+    "summary": "Live online tutoring.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.coastalalabama.edu/student-services/tutoring/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "help-with-classes"
+    ]
    }
   ]
  },
@@ -17433,6 +18640,19 @@
     "found_by": "script",
     "groups": [
      "getting-around"
+    ]
+   },
+   {
+    "name": "TimelyCare",
+    "category": "health",
+    "summary": "Online counselling and health support.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.coastline.edu/student-services/health-services/timelycare.php",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -17897,6 +19117,19 @@
     "groups": [
      "food"
     ]
+   },
+   {
+    "name": "Brainfuse",
+    "category": "learning",
+    "summary": "Live online tutoring.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.csi.edu/apps/default.aspx",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "help-with-classes"
+    ]
    }
   ]
  },
@@ -18072,6 +19305,19 @@
     "groups": [
      "health"
     ]
+   },
+   {
+    "name": "TimelyCare",
+    "category": "health",
+    "summary": "Online counselling and health support.",
+    "who": "Students.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://www.coa.edu/student-life/health-wellness/timelycare/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
+    ]
    }
   ]
  },
@@ -18223,6 +19469,19 @@
      "design-media",
      "laptops-equipment"
     ]
+   },
+   {
+    "name": "TimelyCare",
+    "category": "health",
+    "summary": "Online counselling and health support.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.siskiyous.edu/counseling/mentalhealth.htm",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
+    ]
    }
   ]
  },
@@ -18291,6 +19550,19 @@
     "name": "Counselling",
     "category": "health",
     "summary": "Talk with a counsellor through the school.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.coloradocollege.edu/offices/counseling/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "TimelyCare",
+    "category": "health",
+    "summary": "Online counselling and health support.",
     "who": "Students.",
     "limits": "See the page for the exact rules.",
     "source": "https://www.coloradocollege.edu/offices/counseling/",
@@ -18510,6 +19782,19 @@
     "groups": [
      "legal-tax-money"
     ]
+   },
+   {
+    "name": "TimelyCare",
+    "category": "health",
+    "summary": "Online counselling and health support.",
+    "who": "Students.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://students.colum.edu/studentwellbeing/timelycare",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
+    ]
    }
   ]
  },
@@ -18604,6 +19889,33 @@
     "found_by": "script",
     "groups": [
      "printing"
+    ]
+   },
+   {
+    "name": "New York Times",
+    "category": "news",
+    "summary": "Digital access to the New York Times.",
+    "who": "Students and staff.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://www.columbiagreene.edu/academics/library/collections/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "writing-languages-humanities"
+    ]
+   },
+   {
+    "name": "Wall Street Journal",
+    "category": "news",
+    "summary": "Digital access to the Wall Street Journal.",
+    "who": "Students and staff.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://www.columbiagreene.edu/academics/library/collections/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "business",
+     "writing-languages-humanities"
     ]
    }
   ]
@@ -18706,6 +20018,19 @@
     "found_by": "script",
     "groups": [
      "laptops-equipment"
+    ]
+   },
+   {
+    "name": "TimelyCare",
+    "category": "health",
+    "summary": "Online counselling and health support.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://sunyorange.edu/wellness/timelycare/index.html",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -19007,6 +20332,19 @@
     "groups": [
      "help-with-classes"
     ]
+   },
+   {
+    "name": "Brainfuse",
+    "category": "learning",
+    "summary": "Live online tutoring.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://library.csp.edu/tutor/brainfuse",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "help-with-classes"
+    ]
    }
   ]
  },
@@ -19169,6 +20507,19 @@
     "found_by": "script",
     "groups": [
      "office-notes-storage"
+    ]
+   },
+   {
+    "name": "TimelyCare",
+    "category": "health",
+    "summary": "Online counselling and health support.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.colin.edu/students/student-services/timelycare/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -19409,6 +20760,21 @@
     "groups": [
      "printing"
     ]
+   },
+   {
+    "name": "LinkedIn Learning",
+    "category": "learning",
+    "summary": "Online video courses on business, software and creative skills.",
+    "who": "Students and staff.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://students.brooklyn.edu/article-categories/linkedin-learning/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "business",
+     "help-with-classes",
+     "job-hunting"
+    ]
    }
   ]
  },
@@ -19515,6 +20881,21 @@
     "found_by": "script",
     "groups": [
      "legal-tax-money"
+    ]
+   },
+   {
+    "name": "LinkedIn Learning",
+    "category": "learning",
+    "summary": "Online video courses on business, software and creative skills.",
+    "who": "Students and staff.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://www.csi.cuny.edu/online-resources/linkedin-learning/linkedin-learning-faqs",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "business",
+     "help-with-classes",
+     "job-hunting"
     ]
    }
   ]
@@ -19749,6 +21130,42 @@
     "who": "Students.",
     "limits": "See the page for the exact rules.",
     "source": "https://www.york.cuny.edu/counseling-center",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "LinkedIn Learning",
+    "category": "learning",
+    "summary": "Online video courses on business, software and creative skills.",
+    "who": "Students and staff.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.york.cuny.edu/ctlet/teaching-and-learning-tools/linkedin-learning",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "business",
+     "help-with-classes",
+     "job-hunting"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/US/curry-college.toml",
+  "name": "Curry College",
+  "country": "US",
+  "website": "https://www.curry.edu/",
+  "offers": [
+   {
+    "name": "TimelyCare",
+    "category": "health",
+    "summary": "Online counselling and health support.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.curry.edu/student-life/health-and-wellness/timelycare",
     "checked": "2026-12-30",
     "found_by": "script",
     "groups": [
@@ -20372,6 +21789,19 @@
      "design-media",
      "laptops-equipment"
     ]
+   },
+   {
+    "name": "TimelyCare",
+    "category": "health",
+    "summary": "Online counselling and health support.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.davidson.edu/offices-and-services/student-health-and-well-being/counseling-services/services-offered/timelycare-virtual-services",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
+    ]
    }
   ]
  },
@@ -20697,6 +22127,21 @@
     "groups": [
      "printing"
     ]
+   },
+   {
+    "name": "LinkedIn Learning",
+    "category": "learning",
+    "summary": "Online video courses on business, software and creative skills.",
+    "who": "Students and staff.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://www.dcc.edu/linkedin-learning/default.aspx",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "business",
+     "help-with-classes",
+     "job-hunting"
+    ]
    }
   ]
  },
@@ -20841,6 +22286,21 @@
     "groups": [
      "office-notes-storage"
     ]
+   },
+   {
+    "name": "LinkedIn Learning",
+    "category": "learning",
+    "summary": "Online video courses on business, software and creative skills.",
+    "who": "Students and staff.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://kb.depauw.edu/?page_id=14713",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "business",
+     "help-with-classes",
+     "job-hunting"
+    ]
    }
   ]
  },
@@ -20926,6 +22386,19 @@
     "found_by": "script",
     "groups": [
      "office-notes-storage"
+    ]
+   },
+   {
+    "name": "TimelyCare",
+    "category": "health",
+    "summary": "Online counselling and health support.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.dvc.edu/student-services/basic-needs-services/health-wellness-resources/timelycare-physical-health-services",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -21030,6 +22503,19 @@
     "groups": [
      "office-notes-storage"
     ]
+   },
+   {
+    "name": "TimelyCare",
+    "category": "health",
+    "summary": "Online counselling and health support.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.dominican.edu/campus-life/health-and-wellness/student-health",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
+    ]
    }
   ]
  },
@@ -21097,6 +22583,19 @@
     "found_by": "script",
     "groups": [
      "laptops-equipment"
+    ]
+   },
+   {
+    "name": "TimelyCare",
+    "category": "health",
+    "summary": "Online counselling and health support.",
+    "who": "Students.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://www.drake.edu/life/health-safety/counseling-center",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -21532,6 +23031,19 @@
     "groups": [
      "help-with-classes"
     ]
+   },
+   {
+    "name": "Brainfuse",
+    "category": "learning",
+    "summary": "Live online tutoring.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.eastms.edu/programs/distance-learning/canvas",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "help-with-classes"
+    ]
    }
   ]
  },
@@ -21578,6 +23090,21 @@
     "found_by": "script",
     "groups": [
      "office-notes-storage"
+    ]
+   },
+   {
+    "name": "LinkedIn Learning",
+    "category": "learning",
+    "summary": "Online video courses on business, software and creative skills.",
+    "who": "Students and staff.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://eac.edu/linkedin-learning/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "business",
+     "help-with-classes",
+     "job-hunting"
     ]
    }
   ]
@@ -21827,6 +23354,19 @@
     "groups": [
      "help-with-classes"
     ]
+   },
+   {
+    "name": "TimelyCare",
+    "category": "health",
+    "summary": "Online counselling and health support.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.enmu.edu/greyhound-life/health-wellness/timelycare",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
+    ]
    }
   ]
  },
@@ -21866,6 +23406,19 @@
     "name": "Counselling",
     "category": "health",
     "summary": "Talk with a counsellor through the school.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.eosc.edu/student-life/student-health-services",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "TimelyCare",
+    "category": "health",
+    "summary": "Online counselling and health support.",
     "who": "Students.",
     "limits": "See the page for the exact rules.",
     "source": "https://www.eosc.edu/student-life/student-health-services",
@@ -22071,6 +23624,19 @@
     "groups": [
      "health"
     ]
+   },
+   {
+    "name": "New York Times",
+    "category": "news",
+    "summary": "Digital access to the New York Times.",
+    "who": "Students and staff.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://libguides.eckerd.edu/az/databases",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "writing-languages-humanities"
+    ]
    }
   ]
  },
@@ -22220,6 +23786,19 @@
     "groups": [
      "health"
     ]
+   },
+   {
+    "name": "TimelyCare",
+    "category": "health",
+    "summary": "Online counselling and health support.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.compton.edu/student-support/student-equity/resources.aspx",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
+    ]
    }
   ]
  },
@@ -22253,6 +23832,27 @@
     "found_by": "script",
     "groups": [
      "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/US/el-paso-community-college.toml",
+  "name": "El Paso Community College",
+  "country": "US",
+  "website": "https://www.epcc.edu/",
+  "offers": [
+   {
+    "name": "TalkCampus",
+    "category": "health",
+    "summary": "Online peer support between students.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.epcc.edu/Services/EPCC-Cares/talkcampus",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -22466,6 +24066,19 @@
     "found_by": "script",
     "groups": [
      "health"
+    ]
+   },
+   {
+    "name": "New York Times",
+    "category": "news",
+    "summary": "Digital access to the New York Times.",
+    "who": "Students and staff.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://libraryhelp.emoryhenry.edu/faq/271351",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "writing-languages-humanities"
     ]
    }
   ]
@@ -23411,6 +25024,19 @@
     "groups": [
      "writing-languages-humanities"
     ]
+   },
+   {
+    "name": "Togetherall",
+    "category": "health",
+    "summary": "Anonymous online peer support for mental health.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://fdltcc.edu/student-support/mental-health-resources/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
+    ]
    }
   ]
  },
@@ -23734,6 +25360,21 @@
     "groups": [
      "getting-around"
     ]
+   },
+   {
+    "name": "LinkedIn Learning",
+    "category": "learning",
+    "summary": "Online video courses on business, software and creative skills.",
+    "who": "Students and staff.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://library.fvtc.edu/DatabaseHelp/LIL",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "business",
+     "help-with-classes",
+     "job-hunting"
+    ]
    }
   ]
  },
@@ -24051,6 +25692,41 @@
     "checked": "2026-12-30",
     "found_by": "script",
     "groups": [
+     "help-with-classes"
+    ]
+   },
+   {
+    "name": "TimelyCare",
+    "category": "health",
+    "summary": "Online counselling and health support.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://fmcc.edu/student-experience/community-and-mental-health-resources",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/US/furman-university.toml",
+  "name": "Furman University",
+  "country": "US",
+  "website": "https://www.furman.edu/",
+  "offers": [
+   {
+    "name": "Coursera",
+    "category": "learning",
+    "summary": "Online courses and career certificates.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.furman.edu/career-services/career-services/coursera/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "business",
      "help-with-classes"
     ]
    }
@@ -24544,6 +26220,19 @@
     "groups": [
      "food"
     ]
+   },
+   {
+    "name": "TimelyCare",
+    "category": "health",
+    "summary": "Online counselling and health support.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.georgefox.edu/offices/hea_cou/timelycare.html",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
+    ]
    }
   ]
  },
@@ -24612,6 +26301,21 @@
     "groups": [
      "design-media",
      "laptops-equipment"
+    ]
+   },
+   {
+    "name": "LinkedIn Learning",
+    "category": "learning",
+    "summary": "Online video courses on business, software and creative skills.",
+    "who": "Students and staff.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://library.georgetown.edu/linkedin-learning",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "business",
+     "help-with-classes",
+     "job-hunting"
     ]
    }
   ]
@@ -25035,6 +26739,19 @@
     "groups": [
      "getting-around"
     ]
+   },
+   {
+    "name": "TimelyCare",
+    "category": "health",
+    "summary": "Online counselling and health support.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://germanna.edu/student-experience/personal-support/mental-health-resources",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
+    ]
    }
   ]
  },
@@ -25076,6 +26793,19 @@
     "found_by": "script",
     "groups": [
      "help-with-classes"
+    ]
+   },
+   {
+    "name": "TimelyCare",
+    "category": "health",
+    "summary": "Online counselling and health support.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://ggu.edu/student-services/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -25145,6 +26875,19 @@
     "who": "Students.",
     "limits": "See the page for the exact rules.",
     "source": "https://www.goldenwestcollege.edu/student-health-center/mental-health/index.html",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "TimelyCare",
+    "category": "health",
+    "summary": "Online counselling and health support.",
+    "who": "Students.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://www.goldenwestcollege.edu/student-health-center/timelycare/index.html",
     "checked": "2026-12-30",
     "found_by": "script",
     "groups": [
@@ -25494,6 +27237,19 @@
     "groups": [
      "help-with-classes"
     ]
+   },
+   {
+    "name": "TimelyCare",
+    "category": "health",
+    "summary": "Online counselling and health support.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.gfcmsu.edu/timelycare/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
+    ]
    }
   ]
  },
@@ -25623,6 +27379,42 @@
     "found_by": "script",
     "groups": [
      "help-with-classes"
+    ]
+   },
+   {
+    "name": "Brainfuse",
+    "category": "learning",
+    "summary": "Live online tutoring.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.gvltec.edu/student_resources/student_support/tutoring/online-tutoring.html",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "help-with-classes"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/US/grinnell-college.toml",
+  "name": "Grinnell College",
+  "country": "US",
+  "website": "https://www.grinnell.edu/",
+  "offers": [
+   {
+    "name": "LinkedIn Learning",
+    "category": "learning",
+    "summary": "Online video courses on business, software and creative skills.",
+    "who": "Students and staff.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://www.grinnell.edu/about/leadership/offices-services/its/access-linkedin-learning",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "business",
+     "help-with-classes",
+     "job-hunting"
     ]
    }
   ]
@@ -25923,6 +27715,19 @@
     "groups": [
      "help-with-classes"
     ]
+   },
+   {
+    "name": "Tutor.com",
+    "category": "learning",
+    "summary": "Live online tutoring.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://halifaxcc.edu/what-we-offer/distance-learning/student-resources/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "help-with-classes"
+    ]
    }
   ]
  },
@@ -26212,6 +28017,19 @@
     "groups": [
      "health"
     ]
+   },
+   {
+    "name": "NetTutor",
+    "category": "learning",
+    "summary": "Live online tutoring.",
+    "who": "Students.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://www.hartnell.edu/_archive/pdc/guides/nettutor/index.html",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "help-with-classes"
+    ]
    }
   ]
  },
@@ -26371,6 +28189,33 @@
     "groups": [
      "help-with-classes"
     ]
+   },
+   {
+    "name": "Coursera",
+    "category": "learning",
+    "summary": "Online courses and career certificates.",
+    "who": "Students.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://www.hpu.edu/career-development-center/coursera.html",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "business",
+     "help-with-classes"
+    ]
+   },
+   {
+    "name": "Togetherall",
+    "category": "health",
+    "summary": "Anonymous online peer support for mental health.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.hpu.edu/health-services/togetherall-peer-to-peer.html",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
+    ]
    }
   ]
  },
@@ -26485,6 +28330,19 @@
     "found_by": "script",
     "groups": [
      "printing"
+    ]
+   },
+   {
+    "name": "Big Interview",
+    "category": "career",
+    "summary": "Practise job interviews online.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.heartland.edu/careerCenter/students.html",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "job-hunting"
     ]
    }
   ]
@@ -26609,6 +28467,19 @@
     "groups": [
      "health"
     ]
+   },
+   {
+    "name": "TimelyCare",
+    "category": "health",
+    "summary": "Online counselling and health support.",
+    "who": "Students.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://www.highlandcc.edu/studentlife/student-resources/health-counseling/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
+    ]
    }
   ]
  },
@@ -26655,6 +28526,27 @@
     "found_by": "script",
     "groups": [
      "laptops-equipment"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/US/hill-college.toml",
+  "name": "Hill College",
+  "country": "US",
+  "website": "https://www.hillcollege.edu/",
+  "offers": [
+   {
+    "name": "Brainfuse",
+    "category": "learning",
+    "summary": "Live online tutoring.",
+    "who": "Students.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://www.hillcollege.edu/Student/Advising/Brainfuse.html",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "help-with-classes"
     ]
    }
   ]
@@ -27256,6 +29148,19 @@
     "groups": [
      "legal-tax-money"
     ]
+   },
+   {
+    "name": "Welltrack Boost",
+    "category": "health",
+    "summary": "Self-help tools for stress, mood and anxiety.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.hvcc.edu/studentservices/counseling/index.html",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
+    ]
    }
   ]
  },
@@ -27343,6 +29248,19 @@
     "groups": [
      "engineering-architecture"
     ]
+   },
+   {
+    "name": "TimelyCare",
+    "category": "health",
+    "summary": "Online counselling and health support.",
+    "who": "Students.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://www.humboldt.edu/wellbeing",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
+    ]
    }
   ]
  },
@@ -27391,6 +29309,19 @@
     "name": "Counselling",
     "category": "health",
     "summary": "Talk with a counsellor through the school.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.huntingdon.edu/campus-life/health-wellness/counseling-services/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "TimelyCare",
+    "category": "health",
+    "summary": "Online counselling and health support.",
     "who": "Students.",
     "limits": "See the page for the exact rules.",
     "source": "https://www.huntingdon.edu/campus-life/health-wellness/counseling-services/",
@@ -27690,6 +29621,21 @@
     "groups": [
      "food"
     ]
+   },
+   {
+    "name": "LinkedIn Learning",
+    "category": "learning",
+    "summary": "Online video courses on business, software and creative skills.",
+    "who": "Students and staff.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://indianhills.edu/online/linkedinlearning.php",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "business",
+     "help-with-classes",
+     "job-hunting"
+    ]
    }
   ]
  },
@@ -27910,6 +29856,19 @@
     "groups": [
      "health"
     ]
+   },
+   {
+    "name": "TimelyCare",
+    "category": "health",
+    "summary": "Online counselling and health support.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://columbus.iu.edu/campus-life/mental-health-support/index.html",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
+    ]
    }
   ]
  },
@@ -27936,6 +29895,19 @@
     "name": "Counselling",
     "category": "health",
     "summary": "Talk with a counsellor through the school.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://southbend.iu.edu/students/student-support-services/counseling-center/index.html",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "TimelyCare",
+    "category": "health",
+    "summary": "Online counselling and health support.",
     "who": "Students.",
     "limits": "See the page for the exact rules.",
     "source": "https://southbend.iu.edu/students/student-support-services/counseling-center/index.html",
@@ -28395,6 +30367,32 @@
     "groups": [
      "writing-languages-humanities"
     ]
+   },
+   {
+    "name": "TimelyCare",
+    "category": "health",
+    "summary": "Online counselling and health support.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.reynolds.edu/student-support-services/mental-health-and-wellness/index.html",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "Brainfuse",
+    "category": "learning",
+    "summary": "Live online tutoring.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.reynolds.edu/student_services/tutoring-and-library-central/index.html",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "help-with-classes"
+    ]
    }
   ]
  },
@@ -28415,6 +30413,19 @@
     "found_by": "script",
     "groups": [
      "help-with-classes"
+    ]
+   },
+   {
+    "name": "Togetherall",
+    "category": "health",
+    "summary": "Anonymous online peer support for mental health.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.jccmi.edu/services-support/health-personal/mental-health/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -28449,6 +30460,20 @@
     "found_by": "script",
     "groups": [
      "health"
+    ]
+   },
+   {
+    "name": "Canva",
+    "category": "software",
+    "summary": "Easy online design tool.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://jscc.edu/campus-life-services/resources/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "design-media",
+     "business"
     ]
    }
   ]
@@ -28591,6 +30616,21 @@
     "found_by": "script",
     "groups": [
      "help-with-classes"
+    ]
+   },
+   {
+    "name": "LinkedIn Learning",
+    "category": "learning",
+    "summary": "Online video courses on business, software and creative skills.",
+    "who": "Students and staff.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://www.jsu.edu/it/linkedin-learning/index.html",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "business",
+     "help-with-classes",
+     "job-hunting"
     ]
    }
   ]
@@ -28794,6 +30834,21 @@
     "groups": [
      "food"
     ]
+   },
+   {
+    "name": "LinkedIn Learning",
+    "category": "learning",
+    "summary": "Online video courses on business, software and creative skills.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.sunyjcc.edu/support/career-services/toolkit",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "business",
+     "help-with-classes",
+     "job-hunting"
+    ]
    }
   ]
  },
@@ -28943,6 +30998,19 @@
     "groups": [
      "health"
     ]
+   },
+   {
+    "name": "Tutor.com",
+    "category": "learning",
+    "summary": "Live online tutoring.",
+    "who": "Students.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://library.jeffersonstate.edu/mathlab",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "help-with-classes"
+    ]
    }
   ]
  },
@@ -29079,6 +31147,19 @@
     "groups": [
      "health"
     ]
+   },
+   {
+    "name": "TimelyCare",
+    "category": "health",
+    "summary": "Online counselling and health support.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.jwcc.edu/support-services/counseling/timelycare/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
+    ]
    }
   ]
  },
@@ -29125,6 +31206,32 @@
     "found_by": "script",
     "groups": [
      "laptops-equipment"
+    ]
+   },
+   {
+    "name": "Tutor.com",
+    "category": "learning",
+    "summary": "Live online tutoring.",
+    "who": "Students.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://www.library.jcsu.edu/online-tutoring/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "help-with-classes"
+    ]
+   },
+   {
+    "name": "TimelyCare",
+    "category": "health",
+    "summary": "Online counselling and health support.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.jcsu.edu/life-jcsu/health-and-wellness",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -29180,6 +31287,19 @@
     "found_by": "script",
     "groups": [
      "help-with-classes"
+    ]
+   },
+   {
+    "name": "TimelyCare",
+    "category": "health",
+    "summary": "Online counselling and health support.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://jjc.edu/student-resources/mental-health-wellness",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -29326,6 +31446,19 @@
     "groups": [
      "office-notes-storage"
     ]
+   },
+   {
+    "name": "Welltrack Boost",
+    "category": "health",
+    "summary": "Self-help tools for stress, mood and anxiety.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.kckcc.edu/student-support/counseling/welltrack-boost.html",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
+    ]
    }
   ]
  },
@@ -29385,6 +31518,19 @@
     "found_by": "script",
     "groups": [
      "science-maths-data"
+    ]
+   },
+   {
+    "name": "TimelyCare",
+    "category": "health",
+    "summary": "Online counselling and health support.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.k-state.edu/lafene/well-being/timelycare/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -29951,6 +32097,19 @@
     "groups": [
      "health"
     ]
+   },
+   {
+    "name": "TimelyCare",
+    "category": "health",
+    "summary": "Online counselling and health support.",
+    "who": "Students.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://www.knox.edu/campus-life/health-and-wellness",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
+    ]
    }
   ]
  },
@@ -30233,6 +32392,19 @@
     "groups": [
      "health"
     ]
+   },
+   {
+    "name": "NetTutor",
+    "category": "learning",
+    "summary": "Live online tutoring.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.lrsc.edu/nettutor-online-tutoring-students",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "help-with-classes"
+    ]
    }
   ]
  },
@@ -30386,6 +32558,27 @@
   ]
  },
  {
+  "file": "schools/US/lamar-institute-of-technology.toml",
+  "name": "Lamar Institute of Technology",
+  "country": "US",
+  "website": "https://www.lit.edu/",
+  "offers": [
+   {
+    "name": "TimelyCare",
+    "category": "health",
+    "summary": "Online counselling and health support.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.lit.edu/information/timelycare",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/US/lamar-state-college-orange.toml",
   "name": "Lamar State College Orange",
   "country": "US",
@@ -30428,6 +32621,19 @@
     "found_by": "script",
     "groups": [
      "job-hunting"
+    ]
+   },
+   {
+    "name": "TimelyCare",
+    "category": "health",
+    "summary": "Online counselling and health support.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.lsco.edu/student-life/resources-support/timelycare-virtual-mental-health-services.php",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -30509,6 +32715,19 @@
     "found_by": "script",
     "groups": [
      "food"
+    ]
+   },
+   {
+    "name": "TimelyCare",
+    "category": "health",
+    "summary": "Online counselling and health support.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.lamar.edu/students/student-affairs/student-health-center/counseling-services/timelycare-virtual.html",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -31198,6 +33417,19 @@
     "groups": [
      "laptops-equipment"
     ]
+   },
+   {
+    "name": "TimelyCare",
+    "category": "health",
+    "summary": "Online counselling and health support.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.lee.edu/cares-team/timelycare/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
+    ]
    }
   ]
  },
@@ -31573,6 +33805,21 @@
     "groups": [
      "help-with-classes"
     ]
+   },
+   {
+    "name": "LinkedIn Learning",
+    "category": "learning",
+    "summary": "Online video courses on business, software and creative skills.",
+    "who": "Students and staff.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.lindenwood.edu/information-technology/it-applications/linkedin-learning/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "business",
+     "help-with-classes",
+     "job-hunting"
+    ]
    }
   ]
  },
@@ -31750,6 +33997,19 @@
     "found_by": "script",
     "groups": [
      "help-with-classes"
+    ]
+   },
+   {
+    "name": "TimelyCare",
+    "category": "health",
+    "summary": "Online counselling and health support.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.lbcc.edu/post/timelycare",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -31940,6 +34200,19 @@
     "groups": [
      "printing"
     ]
+   },
+   {
+    "name": "TimelyCare",
+    "category": "health",
+    "summary": "Online counselling and health support.",
+    "who": "Students.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://www.losmedanos.edu/basicneeds/wellness.aspx",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
+    ]
    }
   ]
  },
@@ -32093,6 +34366,19 @@
     "found_by": "script",
     "groups": [
      "help-with-classes"
+    ]
+   },
+   {
+    "name": "TimelyCare",
+    "category": "health",
+    "summary": "Online counselling and health support.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.lsus.edu/student-life/counseling-services",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -32248,6 +34534,21 @@
     "found_by": "script",
     "groups": [
      "laptops-equipment"
+    ]
+   },
+   {
+    "name": "LinkedIn Learning",
+    "category": "learning",
+    "summary": "Online video courses on business, software and creative skills.",
+    "who": "Students.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://careers.lmu.edu/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "business",
+     "help-with-classes",
+     "job-hunting"
     ]
    }
   ]
@@ -32749,6 +35050,21 @@
     "groups": [
      "health"
     ]
+   },
+   {
+    "name": "LinkedIn Learning",
+    "category": "learning",
+    "summary": "Online video courses on business, software and creative skills.",
+    "who": "Students and staff.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://www.commonwealthu.edu/offices-directory/commonwealth-academic-technology-support-center/linkedin-learning",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "business",
+     "help-with-classes",
+     "job-hunting"
+    ]
    }
   ]
  },
@@ -32920,6 +35236,20 @@
     "groups": [
      "health"
     ]
+   },
+   {
+    "name": "Coursera",
+    "category": "learning",
+    "summary": "Online courses and career certificates.",
+    "who": "Students and staff.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://www.marshall.edu/online/coursera/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "business",
+     "help-with-classes"
+    ]
    }
   ]
  },
@@ -33080,6 +35410,19 @@
     "groups": [
      "help-with-classes"
     ]
+   },
+   {
+    "name": "Chronicle of Higher Education",
+    "category": "news",
+    "summary": "News about colleges and universities.",
+    "who": "Students and staff.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://www.marywood.edu/academics/library/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "writing-languages-humanities"
+    ]
    }
   ]
  },
@@ -33113,6 +35456,19 @@
     "found_by": "script",
     "groups": [
      "health"
+    ]
+   },
+   {
+    "name": "Brainfuse",
+    "category": "learning",
+    "summary": "Live online tutoring.",
+    "who": "Students.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://www.massbay.edu/student/support-services/online-tutors",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "help-with-classes"
     ]
    }
   ]
@@ -33263,6 +35619,19 @@
     "groups": [
      "health"
     ]
+   },
+   {
+    "name": "TimelyCare",
+    "category": "health",
+    "summary": "Online counselling and health support.",
+    "who": "Students and staff.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.mayland.edu/student-life/timelycare/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
+    ]
    }
   ]
  },
@@ -33365,6 +35734,19 @@
     "found_by": "script",
     "groups": [
      "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Togetherall",
+    "category": "health",
+    "summary": "Anonymous online peer support for mental health.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.mchenry.edu/mentalhealth/index.html",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -34076,6 +36458,19 @@
      "design-media",
      "laptops-equipment"
     ]
+   },
+   {
+    "name": "Google Gemini",
+    "category": "ai",
+    "summary": "Google's AI assistant through your school account.",
+    "who": "Students and staff.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://servicedesk.mtu.edu/TDClient/1801/Portal/KB/Article/162925/Generative-Artificial-Intelligence-Key-Points-and-Common-Questions",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "ai-tools"
+    ]
    }
   ]
  },
@@ -34280,6 +36675,19 @@
      "laptops-equipment",
      "printing"
     ]
+   },
+   {
+    "name": "New York Times",
+    "category": "news",
+    "summary": "Digital access to the New York Times.",
+    "who": "Students and staff.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://library.mtsu.edu/newspapers",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "writing-languages-humanities"
+    ]
    }
   ]
  },
@@ -34353,6 +36761,33 @@
     "groups": [
      "office-notes-storage"
     ]
+   },
+   {
+    "name": "TimelyCare",
+    "category": "health",
+    "summary": "Online counselling and health support.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.middlebury.edu/center-health-wellness/timelycare",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "Wall Street Journal",
+    "category": "news",
+    "summary": "Digital access to the Wall Street Journal.",
+    "who": "Students and staff.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.middlebury.edu/teaching-learning-research/ctlr-updates/rebecca-duras-19-writes-wsj-article-being-first-gen",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "business",
+     "writing-languages-humanities"
+    ]
    }
   ]
  },
@@ -34408,6 +36843,19 @@
     "groups": [
      "help-with-classes"
     ]
+   },
+   {
+    "name": "Tutor.com",
+    "category": "learning",
+    "summary": "Live online tutoring.",
+    "who": "Students.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://www.midlandstech.edu/student-resources/academic-success-center/asc-online-tutoring-tutorcom",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "help-with-classes"
+    ]
    }
   ]
  },
@@ -34424,6 +36872,19 @@
     "who": "Students.",
     "limits": "See the page for the exact rules.",
     "source": "https://www.midwestern.edu/student-experience/student-services/counseling-services",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "TimelyCare",
+    "category": "health",
+    "summary": "Online counselling and health support.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.midwestern.edu/student-experience/student-services/timelycare",
     "checked": "2026-12-30",
     "found_by": "script",
     "groups": [
@@ -34878,6 +37339,19 @@
     "groups": [
      "help-with-classes"
     ]
+   },
+   {
+    "name": "Togetherall",
+    "category": "health",
+    "summary": "Anonymous online peer support for mental health.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.mnwest.edu/student-services/health-safety/mental-health-and-wellness/togetherall-peer-to-peer-support.php",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
+    ]
    }
   ]
  },
@@ -34911,6 +37385,19 @@
     "found_by": "script",
     "groups": [
      "food"
+    ]
+   },
+   {
+    "name": "TimelyCare",
+    "category": "health",
+    "summary": "Online counselling and health support.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.minotstateu.edu/counseling/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -35460,6 +37947,19 @@
     "groups": [
      "food"
     ]
+   },
+   {
+    "name": "TimelyCare",
+    "category": "health",
+    "summary": "Online counselling and health support.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.mjc.edu/health/mentalhealth.html",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
+    ]
    }
   ]
  },
@@ -35943,6 +38443,21 @@
     "groups": [
      "getting-around"
     ]
+   },
+   {
+    "name": "LinkedIn Learning",
+    "category": "learning",
+    "summary": "Online video courses on business, software and creative skills.",
+    "who": "Students.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://info.montgomerycollege.edu/offices/information-technology/training/linkedin_learning.html",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "business",
+     "help-with-classes",
+     "job-hunting"
+    ]
    }
   ]
  },
@@ -36195,6 +38710,19 @@
     "groups": [
      "laptops-equipment"
     ]
+   },
+   {
+    "name": "TimelyCare",
+    "category": "health",
+    "summary": "Online counselling and health support.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.morton.edu/counseling-services",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
+    ]
    }
   ]
  },
@@ -36440,6 +38968,19 @@
     "groups": [
      "office-notes-storage"
     ]
+   },
+   {
+    "name": "Brainfuse",
+    "category": "learning",
+    "summary": "Live online tutoring.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.mctc.edu/academics/online-learning/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "help-with-classes"
+    ]
    }
   ]
  },
@@ -36508,6 +39049,19 @@
     "groups": [
      "food"
     ]
+   },
+   {
+    "name": "TimelyCare",
+    "category": "health",
+    "summary": "Online counselling and health support.",
+    "who": "Students.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://www.muskegoncc.edu/departments/counseling-advising/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
+    ]
    }
   ]
  },
@@ -36528,6 +39082,19 @@
     "found_by": "script",
     "groups": [
      "help-with-classes"
+    ]
+   },
+   {
+    "name": "New York Times",
+    "category": "news",
+    "summary": "Digital access to the New York Times.",
+    "who": "Students and staff.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://libguides.muskingum.edu/az.php",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "writing-languages-humanities"
     ]
    }
   ]
@@ -36558,6 +39125,27 @@
     "who": "Students.",
     "limits": "See the page for the exact rules.",
     "source": "https://www.napavalley.edu/student-services-and-resources/academic-support-programs/index.html",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "help-with-classes"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/US/nash-community-college.toml",
+  "name": "Nash Community College",
+  "country": "US",
+  "website": "https://www.nashcc.edu/",
+  "offers": [
+   {
+    "name": "Tutor.com",
+    "category": "learning",
+    "summary": "Live online tutoring.",
+    "who": "Students.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://www.nashcc.edu/campus-life/student-resources/early-intervention/",
     "checked": "2026-12-30",
     "found_by": "script",
     "groups": [
@@ -37014,6 +39602,19 @@
     "groups": [
      "health"
     ]
+   },
+   {
+    "name": "TimelyCare",
+    "category": "health",
+    "summary": "Online counselling and health support.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.nmmi.edu/cadet-counseling-center/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
+    ]
    }
   ]
  },
@@ -37034,6 +39635,19 @@
     "found_by": "script",
     "groups": [
      "laptops-equipment"
+    ]
+   },
+   {
+    "name": "TimelyCare",
+    "category": "health",
+    "summary": "Online counselling and health support.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://wellness.nmsu.edu/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -37102,6 +39716,19 @@
     "found_by": "script",
     "groups": [
      "laptops-equipment"
+    ]
+   },
+   {
+    "name": "TimelyCare",
+    "category": "health",
+    "summary": "Online counselling and health support.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.nr.edu/here4u/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -37200,6 +39827,19 @@
     "groups": [
      "business",
      "writing-languages-humanities"
+    ]
+   },
+   {
+    "name": "TimelyCare",
+    "category": "health",
+    "summary": "Online counselling and health support.",
+    "who": "Students.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://www.nymc.edu/life-at-nymc/mental-health--wellness/contact--staff/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -37380,6 +40020,19 @@
     "found_by": "script",
     "groups": [
      "help-with-classes"
+    ]
+   },
+   {
+    "name": "TimelyCare",
+    "category": "health",
+    "summary": "Online counselling and health support.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.nsu.edu/Campus-Life/Services-and-Resources/Counseling-Center/Timely-Care",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -37584,6 +40237,21 @@
     "groups": [
      "office-notes-storage"
     ]
+   },
+   {
+    "name": "LinkedIn Learning",
+    "category": "learning",
+    "summary": "Online video courses on business, software and creative skills.",
+    "who": "Students and staff.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://hub.ncat.edu/administration/its/ittd/facilities-lab-reservation.php",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "business",
+     "help-with-classes",
+     "job-hunting"
+    ]
    }
   ]
  },
@@ -37678,6 +40346,19 @@
     "groups": [
      "health"
     ]
+   },
+   {
+    "name": "Brainfuse",
+    "category": "learning",
+    "summary": "Live online tutoring.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://ncwu.edu/campus-life/student-resources/compass-center/online-tutoring/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "help-with-classes"
+    ]
    }
   ]
  },
@@ -37749,6 +40430,19 @@
     "who": "Students.",
     "limits": "See the page for the exact rules.",
     "source": "https://www.nctc.edu/lions/counseling/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "TimelyCare",
+    "category": "health",
+    "summary": "Online counselling and health support.",
+    "who": "Students and staff.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.nctc.edu/lions/timelycare/",
     "checked": "2026-12-30",
     "found_by": "script",
     "groups": [
@@ -38191,6 +40885,19 @@
     "groups": [
      "printing"
     ]
+   },
+   {
+    "name": "Kanopy",
+    "category": "culture",
+    "summary": "Stream films and documentaries.",
+    "who": "Students and staff.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://northeast.edu/support-services/library/databases",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "fun-culture"
+    ]
    }
   ]
  },
@@ -38434,6 +41141,19 @@
     "groups": [
      "health"
     ]
+   },
+   {
+    "name": "TimelyCare",
+    "category": "health",
+    "summary": "Online counselling and health support.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://neo.edu/current-students/mental-health-services/timelycare/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
+    ]
    }
   ]
  },
@@ -38488,6 +41208,19 @@
     "found_by": "script",
     "groups": [
      "laptops-equipment"
+    ]
+   },
+   {
+    "name": "Claude for Education",
+    "category": "ai",
+    "summary": "AI chat assistant through the school.",
+    "who": "Students and staff.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://its.northeastern.edu/ai/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "ai-tools"
     ]
    }
   ]
@@ -38612,6 +41345,19 @@
     "groups": [
      "health"
     ]
+   },
+   {
+    "name": "ThinkingStorm",
+    "category": "learning",
+    "summary": "Live online tutoring.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://necc.edu/academics/online-programs-courses/online-learning-help/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "help-with-classes"
+    ]
    }
   ]
  },
@@ -38697,6 +41443,19 @@
     "found_by": "script",
     "groups": [
      "laptops-equipment"
+    ]
+   },
+   {
+    "name": "Togetherall",
+    "category": "health",
+    "summary": "Anonymous online peer support for mental health.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.niu.edu/student-life/huskie-guides/health-wellness-safety/togetherall-mental-health-support.shtml",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -38918,6 +41677,19 @@
     "found_by": "script",
     "groups": [
      "getting-around"
+    ]
+   },
+   {
+    "name": "TimelyCare",
+    "category": "health",
+    "summary": "Online counselling and health support.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.nvcc.edu/about/offices/wellness/telehealth-services.html",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -39199,6 +41971,19 @@
     "groups": [
      "laptops-equipment"
     ]
+   },
+   {
+    "name": "Tutor.com",
+    "category": "learning",
+    "summary": "Live online tutoring.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://nwscc.edu/patriot-central/student-services/sss/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "help-with-classes"
+    ]
    }
   ]
  },
@@ -39447,6 +42232,19 @@
     "found_by": "script",
     "groups": [
      "health"
+    ]
+   },
+   {
+    "name": "Big Interview",
+    "category": "career",
+    "summary": "Practise job interviews online.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.nsula.edu/student-resources/career-center/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "job-hunting"
     ]
    }
   ]
@@ -40013,6 +42811,19 @@
     "groups": [
      "help-with-classes"
     ]
+   },
+   {
+    "name": "Google Gemini",
+    "category": "ai",
+    "summary": "Google's AI assistant through your school account.",
+    "who": "Students and staff.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://ccs.osu.edu/outreach-and-education/education/ai-and-mental-health",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "ai-tools"
+    ]
    }
   ]
  },
@@ -40288,6 +43099,19 @@
     "found_by": "script",
     "groups": [
      "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Brainfuse",
+    "category": "learning",
+    "summary": "Live online tutoring.",
+    "who": "Students.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://libguides.octech.edu/c.php?g=486151&p=10477404",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "help-with-classes"
     ]
    }
   ]
@@ -40607,6 +43431,19 @@
     "groups": [
      "health"
     ]
+   },
+   {
+    "name": "TimelyCare",
+    "category": "health",
+    "summary": "Online counselling and health support.",
+    "who": "Students.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://www.plu.edu/counseling/timelycare/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
+    ]
    }
   ]
  },
@@ -40730,6 +43567,19 @@
     "groups": [
      "help-with-classes"
     ]
+   },
+   {
+    "name": "Tutor.com",
+    "category": "learning",
+    "summary": "Live online tutoring.",
+    "who": "Students.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://pamlicocc.edu/student-resources/advising-counseling/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "help-with-classes"
+    ]
    }
   ]
  },
@@ -40845,6 +43695,19 @@
     "groups": [
      "food"
     ]
+   },
+   {
+    "name": "Tutor.com",
+    "category": "learning",
+    "summary": "Live online tutoring.",
+    "who": "Students.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://www.parker.edu/library-student-development/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "help-with-classes"
+    ]
    }
   ]
  },
@@ -40891,6 +43754,19 @@
     "found_by": "script",
     "groups": [
      "printing"
+    ]
+   },
+   {
+    "name": "New York Times",
+    "category": "news",
+    "summary": "Digital access to the New York Times.",
+    "who": "Students and staff.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://library.parkland.edu/nyt",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "writing-languages-humanities"
     ]
    }
   ]
@@ -41081,6 +43957,19 @@
     "groups": [
      "help-with-classes"
     ]
+   },
+   {
+    "name": "Brainfuse",
+    "category": "learning",
+    "summary": "Live online tutoring.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.pdc.edu/student-services/academic-support/brainfuse-online-tutoring",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "help-with-classes"
+    ]
    }
   ]
  },
@@ -41128,6 +44017,19 @@
     "groups": [
      "design-media",
      "laptops-equipment"
+    ]
+   },
+   {
+    "name": "TimelyCare",
+    "category": "health",
+    "summary": "Online counselling and health support.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://peace.edu/counselors/health-and-wellness/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -42099,6 +45001,29 @@
   ]
  },
  {
+  "file": "schools/US/providence-college.toml",
+  "name": "Providence College",
+  "country": "US",
+  "website": "https://www.providence.edu/",
+  "offers": [
+   {
+    "name": "LinkedIn Learning",
+    "category": "learning",
+    "summary": "Online video courses on business, software and creative skills.",
+    "who": "Students.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://chirico-career-center.providence.edu/technology-certifications/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "business",
+     "help-with-classes",
+     "job-hunting"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/US/pueblo-community-college.toml",
   "name": "Pueblo Community College",
   "country": "US",
@@ -42215,6 +45140,32 @@
     "found_by": "script",
     "groups": [
      "laptops-equipment"
+    ]
+   },
+   {
+    "name": "TimelyCare",
+    "category": "health",
+    "summary": "Online counselling and health support.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.pfw.edu/news-center/timelycare-added-247-student-support",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "New York Times",
+    "category": "news",
+    "summary": "Digital access to the New York Times.",
+    "who": "Students and staff.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://library.pfw.edu/NYTimesAccess",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "writing-languages-humanities"
     ]
    }
   ]
@@ -42460,6 +45411,20 @@
     "found_by": "script",
     "groups": [
      "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Coursera",
+    "category": "learning",
+    "summary": "Online courses and career certificates.",
+    "who": "Students and staff.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://qilt.qu.edu/technology/explore/coursera",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "business",
+     "help-with-classes"
     ]
    }
   ]
@@ -42753,6 +45718,19 @@
     "found_by": "script",
     "groups": [
      "laptops-equipment"
+    ]
+   },
+   {
+    "name": "TimelyCare",
+    "category": "health",
+    "summary": "Online counselling and health support.",
+    "who": "Students and staff.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.rappahannock.edu/services-and-support/support-programs/mental-health.html",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -43158,6 +46136,19 @@
     "groups": [
      "getting-around"
     ]
+   },
+   {
+    "name": "New York Times",
+    "category": "news",
+    "summary": "Digital access to the New York Times.",
+    "who": "Students and staff.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://library.rpi.edu/announcements/new-york-times-site-license-through-rpi-libraries",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "writing-languages-humanities"
+    ]
    }
   ]
  },
@@ -43427,6 +46418,19 @@
     "groups": [
      "laptops-equipment"
     ]
+   },
+   {
+    "name": "TimelyCare",
+    "category": "health",
+    "summary": "Online counselling and health support.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.richland.edu/student-resources/mental-health-services/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
+    ]
    }
   ]
  },
@@ -43693,6 +46697,32 @@
     "groups": [
      "health"
     ]
+   },
+   {
+    "name": "Tutor.com",
+    "category": "learning",
+    "summary": "Live online tutoring.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.riverland.edu/student-services/index.html",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "help-with-classes"
+    ]
+   },
+   {
+    "name": "Togetherall",
+    "category": "health",
+    "summary": "Anonymous online peer support for mental health.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.riverland.edu/student-services/mental-health/index.html",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
+    ]
    }
   ]
  },
@@ -43769,6 +46799,34 @@
     "groups": [
      "laptops-equipment"
     ]
+   },
+   {
+    "name": "LinkedIn Learning",
+    "category": "learning",
+    "summary": "Online video courses on business, software and creative skills.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://careercenter.rmu.edu/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "business",
+     "help-with-classes",
+     "job-hunting"
+    ]
+   },
+   {
+    "name": "Brainfuse",
+    "category": "learning",
+    "summary": "Live online tutoring.",
+    "who": "Students.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://www.rmu.edu/why-rmu/campus-experience/student-life/csspd/tutoring",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "help-with-classes"
+    ]
    }
   ]
  },
@@ -43802,6 +46860,19 @@
     "found_by": "script",
     "groups": [
      "food"
+    ]
+   },
+   {
+    "name": "TimelyCare",
+    "category": "health",
+    "summary": "Online counselling and health support.",
+    "who": "Students.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://www.robeson.edu/timelycare/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -44135,6 +47206,19 @@
     "groups": [
      "food"
     ]
+   },
+   {
+    "name": "ThinkingStorm",
+    "category": "learning",
+    "summary": "Live online tutoring.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://rockinghamcc.edu/student-services/academic-support/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "help-with-classes"
+    ]
    }
   ]
  },
@@ -44236,6 +47320,32 @@
     "found_by": "script",
     "groups": [
      "job-hunting"
+    ]
+   },
+   {
+    "name": "New York Times",
+    "category": "news",
+    "summary": "Digital access to the New York Times.",
+    "who": "Students and staff.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://libguides.rsu.edu/az/databases",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "writing-languages-humanities"
+    ]
+   },
+   {
+    "name": "The Athletic",
+    "category": "news",
+    "summary": "Sports news from The Athletic.",
+    "who": "Students and staff.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://libguides.rsu.edu/az/databases",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "writing-languages-humanities"
     ]
    }
   ]
@@ -44655,6 +47765,21 @@
     "groups": [
      "legal-tax-money"
     ]
+   },
+   {
+    "name": "LinkedIn Learning",
+    "category": "learning",
+    "summary": "Online video courses on business, software and creative skills.",
+    "who": "Students and staff.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://it.rutgers.edu/linkedin-learning/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "business",
+     "help-with-classes",
+     "job-hunting"
+    ]
    }
   ]
  },
@@ -45036,6 +48161,46 @@
     "groups": [
      "laptops-equipment"
     ]
+   },
+   {
+    "name": "Wall Street Journal",
+    "category": "news",
+    "summary": "Digital access to the Wall Street Journal.",
+    "who": "Students and staff.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://www.slu.edu/business/current-students/wall-street-journal.php",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "business",
+     "writing-languages-humanities"
+    ]
+   },
+   {
+    "name": "New York Times",
+    "category": "news",
+    "summary": "Digital access to the New York Times.",
+    "who": "Students and staff.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://libguides.slu.edu/newspapers/nyt",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "writing-languages-humanities"
+    ]
+   },
+   {
+    "name": "TimelyCare",
+    "category": "health",
+    "summary": "Online counselling and health support.",
+    "who": "Students.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://www.slu.edu/life-at-slu/campus-recreation-wellness/mental-health-resources.php",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
+    ]
    }
   ]
  },
@@ -45201,6 +48366,19 @@
     "groups": [
      "help-with-classes"
     ]
+   },
+   {
+    "name": "TimelyCare",
+    "category": "health",
+    "summary": "Online counselling and health support.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.salisbury.edu/administration/student-affairs/counseling-center/timelycare/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
+    ]
    }
   ]
  },
@@ -45281,6 +48459,27 @@
     "found_by": "script",
     "groups": [
      "food"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/US/sam-houston-state-university.toml",
+  "name": "Sam Houston State University",
+  "country": "US",
+  "website": "https://www.shsu.edu/",
+  "offers": [
+   {
+    "name": "TimelyCare",
+    "category": "health",
+    "summary": "Online counselling and health support.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.shsu.edu/offices-departments/student-wellness/timelycare",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -45438,6 +48637,32 @@
     "groups": [
      "legal-tax-money"
     ]
+   },
+   {
+    "name": "TimelyCare",
+    "category": "health",
+    "summary": "Online counselling and health support.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.sdcity.edu/students/services/mental-health/index.aspx",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "Headspace",
+    "category": "health",
+    "summary": "Meditation, sleep and stress app.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.sdcity.edu/students/services/mental-health/index.aspx",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
+    ]
    }
   ]
  },
@@ -45471,6 +48696,19 @@
     "found_by": "script",
     "groups": [
      "food"
+    ]
+   },
+   {
+    "name": "TimelyCare",
+    "category": "health",
+    "summary": "Online counselling and health support.",
+    "who": "Students.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://www.sdmesa.edu/student-support/student-health-services/timelycare.shtml",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -46147,6 +49385,34 @@
     "groups": [
      "legal-tax-money"
     ]
+   },
+   {
+    "name": "LinkedIn Learning",
+    "category": "learning",
+    "summary": "Online video courses on business, software and creative skills.",
+    "who": "Students and staff.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://www.saic.edu/crit/resources/linkedin-learning-online-training",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "business",
+     "help-with-classes",
+     "job-hunting"
+    ]
+   },
+   {
+    "name": "Big Interview",
+    "category": "career",
+    "summary": "Practise job interviews online.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.saic.edu/capx/career-resources",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "job-hunting"
+    ]
    }
   ]
  },
@@ -46332,6 +49598,19 @@
     "who": "Students.",
     "limits": "See the page for the exact rules.",
     "source": "https://www.seattleu.edu/education/counseling/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "TimelyCare",
+    "category": "health",
+    "summary": "Online counselling and health support.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.seattleu.edu/life-at-seattle-u/health-wellness/timelycare/",
     "checked": "2026-12-30",
     "found_by": "script",
     "groups": [
@@ -46927,6 +50206,19 @@
     "groups": [
      "health"
     ]
+   },
+   {
+    "name": "TimelyCare",
+    "category": "health",
+    "summary": "Online counselling and health support.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.sierracollege.edu/student-services/counseling/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
+    ]
    }
   ]
  },
@@ -47037,6 +50329,19 @@
     "groups": [
      "health"
     ]
+   },
+   {
+    "name": "TimelyCare",
+    "category": "health",
+    "summary": "Online counselling and health support.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.skidmore.edu/counseling/timelycare/index.php",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
+    ]
    }
   ]
  },
@@ -47084,6 +50389,20 @@
     "groups": [
      "laptops-equipment"
     ]
+   },
+   {
+    "name": "Wall Street Journal",
+    "category": "news",
+    "summary": "Digital access to the Wall Street Journal.",
+    "who": "Students and staff.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://guides.skylinecollege.edu/WSJ",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "business",
+     "writing-languages-humanities"
+    ]
    }
   ]
  },
@@ -47104,6 +50423,29 @@
     "found_by": "script",
     "groups": [
      "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/US/smith-college.toml",
+  "name": "Smith College",
+  "country": "US",
+  "website": "https://www.smith.edu/",
+  "offers": [
+   {
+    "name": "LinkedIn Learning",
+    "category": "learning",
+    "summary": "Online video courses on business, software and creative skills.",
+    "who": "Students and staff.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://www.smith.edu/your-campus/offices-services/lazarus-center-career-development/resources/linkedin-learning-industry",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "business",
+     "help-with-classes",
+     "job-hunting"
     ]
    }
   ]
@@ -47224,6 +50566,27 @@
     "found_by": "script",
     "groups": [
      "printing"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/US/south-carolina-state-university.toml",
+  "name": "South Carolina State University",
+  "country": "US",
+  "website": "https://www.scsu.edu/",
+  "offers": [
+   {
+    "name": "TimelyCare",
+    "category": "health",
+    "summary": "Online counselling and health support.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.scsu.edu/counseling_center/index.php",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -47372,6 +50735,20 @@
     "found_by": "script",
     "groups": [
      "writing-languages-humanities"
+    ]
+   },
+   {
+    "name": "Coursera",
+    "category": "learning",
+    "summary": "Online courses and career certificates.",
+    "who": "Students and staff.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.sdstate.edu/center-online-professional-education/continuing-education/career-academy-plus-coursera",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "business",
+     "help-with-classes"
     ]
    }
   ]
@@ -47576,6 +50953,27 @@
     "found_by": "script",
     "groups": [
      "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/US/southeast-kentucky-community-and-technical-college.toml",
+  "name": "Southeast Kentucky Community and Technical College",
+  "country": "US",
+  "website": "https://southeast.kctcs.edu/",
+  "offers": [
+   {
+    "name": "TalkCampus",
+    "category": "health",
+    "summary": "Online peer support between students.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://southeast.kctcs.edu/current-students/talkcampus.aspx",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -47930,6 +51328,19 @@
     "groups": [
      "health"
     ]
+   },
+   {
+    "name": "New York Times",
+    "category": "news",
+    "summary": "Digital access to the New York Times.",
+    "who": "Students and staff.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://libguides.southernct.edu/az/new-york-times-site",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "writing-languages-humanities"
+    ]
    }
   ]
  },
@@ -48032,6 +51443,19 @@
     "groups": [
      "laptops-equipment"
     ]
+   },
+   {
+    "name": "TimelyCare",
+    "category": "health",
+    "summary": "Online counselling and health support.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.siue.edu/student-life/healthy-living.shtml",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
+    ]
    }
   ]
  },
@@ -48116,6 +51540,19 @@
     "who": "Students.",
     "limits": "See the page for the exact rules.",
     "source": "https://www.snu.edu/intercultural-learning-engagement/center-for-student-success",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "help-with-classes"
+    ]
+   },
+   {
+    "name": "Tutor.com",
+    "category": "learning",
+    "summary": "Live online tutoring.",
+    "who": "Students.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://www.snu.edu/student-services",
     "checked": "2026-12-30",
     "found_by": "script",
     "groups": [
@@ -48284,6 +51721,19 @@
     "groups": [
      "office-notes-storage"
     ]
+   },
+   {
+    "name": "Brainfuse",
+    "category": "learning",
+    "summary": "Live online tutoring.",
+    "who": "Students.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://www.southernwv.edu/current-students/student-services/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "help-with-classes"
+    ]
    }
   ]
  },
@@ -48317,6 +51767,32 @@
     "found_by": "script",
     "groups": [
      "office-notes-storage"
+    ]
+   },
+   {
+    "name": "TimelyCare",
+    "category": "health",
+    "summary": "Online counselling and health support.",
+    "who": "Students.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://southside.edu/timelycare-students",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "Brainfuse",
+    "category": "learning",
+    "summary": "Live online tutoring.",
+    "who": "Students.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://southside.edu/student-support-online-learning",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "help-with-classes"
     ]
    }
   ]
@@ -48605,6 +52081,20 @@
     "groups": [
      "help-with-classes"
     ]
+   },
+   {
+    "name": "Grammarly",
+    "category": "software",
+    "summary": "Paid version of the writing assistant.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.swic.edu/students/services/student-life/college-activities/swic-student-discounts/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "writing-languages-humanities",
+     "ai-tools"
+    ]
    }
   ]
  },
@@ -48746,6 +52236,19 @@
     "groups": [
      "health"
     ]
+   },
+   {
+    "name": "Tutor.com",
+    "category": "learning",
+    "summary": "Live online tutoring.",
+    "who": "Students.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://www.sowela.edu/student/services/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "help-with-classes"
+    ]
    }
   ]
  },
@@ -48800,6 +52303,19 @@
     "found_by": "script",
     "groups": [
      "help-with-classes"
+    ]
+   },
+   {
+    "name": "TimelyCare",
+    "category": "health",
+    "summary": "Online counselling and health support.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.src.edu/student-services/counseling-and-mental-health-support",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -48876,6 +52392,19 @@
     "found_by": "script",
     "groups": [
      "laptops-equipment"
+    ]
+   },
+   {
+    "name": "NetTutor",
+    "category": "learning",
+    "summary": "Live online tutoring.",
+    "who": "Students.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://www.stcc.edu/explore/online-learning/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "help-with-classes"
     ]
    }
   ]
@@ -48965,6 +52494,19 @@
     "found_by": "script",
     "groups": [
      "health"
+    ]
+   },
+   {
+    "name": "Kanopy",
+    "category": "culture",
+    "summary": "Stream films and documentaries.",
+    "who": "Students and staff.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://answers.sc4.edu/faq/355009",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "fun-culture"
     ]
    }
   ]
@@ -49072,6 +52614,27 @@
   ]
  },
  {
+  "file": "schools/US/st-joseph-s-college-me.toml",
+  "name": "St. Joseph's College (ME)",
+  "country": "US",
+  "website": "https://www.sjcme.edu/",
+  "offers": [
+   {
+    "name": "NetTutor",
+    "category": "learning",
+    "summary": "Live online tutoring.",
+    "who": "Students.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://www.sjcme.edu/academics/oncampus/student-resources/academic-center/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "help-with-classes"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/US/st-lawrence-university.toml",
   "name": "St. Lawrence University",
   "country": "US",
@@ -49102,6 +52665,46 @@
     "groups": [
      "design-media",
      "laptops-equipment"
+    ]
+   },
+   {
+    "name": "New York Times",
+    "category": "news",
+    "summary": "Digital access to the New York Times.",
+    "who": "Students and staff.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://library.stlawu.edu/guide/newspapers",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "writing-languages-humanities"
+    ]
+   },
+   {
+    "name": "Wall Street Journal",
+    "category": "news",
+    "summary": "Digital access to the Wall Street Journal.",
+    "who": "Students and staff.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://library.stlawu.edu/guide/newspapers",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "business",
+     "writing-languages-humanities"
+    ]
+   },
+   {
+    "name": "Washington Post",
+    "category": "news",
+    "summary": "Digital access to the Washington Post.",
+    "who": "Students and staff.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://library.stlawu.edu/guide/newspapers",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "writing-languages-humanities"
     ]
    }
   ]
@@ -49305,6 +52908,19 @@
     "found_by": "script",
     "groups": [
      "help-with-classes"
+    ]
+   },
+   {
+    "name": "TimelyCare",
+    "category": "health",
+    "summary": "Online counselling and health support.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.albany.edu/health-well-being/timelycare",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -49797,6 +53413,19 @@
     "groups": [
      "writing-languages-humanities"
     ]
+   },
+   {
+    "name": "TimelyCare",
+    "category": "health",
+    "summary": "Online counselling and health support.",
+    "who": "Students.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://www.stonybrook.edu/commcms/studentaffairs/shs/TimelyCareSBU.php",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
+    ]
    }
   ]
  },
@@ -49891,6 +53520,19 @@
     "groups": [
      "office-notes-storage"
     ]
+   },
+   {
+    "name": "Headspace",
+    "category": "health",
+    "summary": "Meditation, sleep and stress app.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.suffolk.edu/student-life/health-wellness",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
+    ]
    }
   ]
  },
@@ -49911,6 +53553,19 @@
     "found_by": "script",
     "groups": [
      "printing"
+    ]
+   },
+   {
+    "name": "TimelyCare",
+    "category": "health",
+    "summary": "Online counselling and health support.",
+    "who": "Students.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://www.sulross.edu/counseling-and-accessibility-services/mental-health-counseling-services/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -50027,6 +53682,19 @@
     "groups": [
      "health"
     ]
+   },
+   {
+    "name": "Togetherall",
+    "category": "health",
+    "summary": "Anonymous online peer support for mental health.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://sunybroome.edu/counseling/togetherall/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
+    ]
    }
   ]
  },
@@ -50129,6 +53797,19 @@
     "groups": [
      "help-with-classes"
     ]
+   },
+   {
+    "name": "Togetherall",
+    "category": "health",
+    "summary": "Anonymous online peer support for mental health.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.sunywcc.edu/about/offices-resources/student-affairs/student-life/department-of-mental-health-counseling-services/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
+    ]
    }
   ]
  },
@@ -50217,6 +53898,19 @@
     "found_by": "script",
     "groups": [
      "laptops-equipment"
+    ]
+   },
+   {
+    "name": "TimelyCare",
+    "category": "health",
+    "summary": "Online counselling and health support.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.swarthmore.edu/counseling-and-psychological-services/timelycare-virtual-mental-health-care",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -50339,6 +54033,19 @@
     "found_by": "script",
     "groups": [
      "food"
+    ]
+   },
+   {
+    "name": "Headspace",
+    "category": "health",
+    "summary": "Meditation, sleep and stress app.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://experience.syracuse.edu/bewell/mental-health/headspace/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -50753,6 +54460,20 @@
     "groups": [
      "getting-around"
     ]
+   },
+   {
+    "name": "Microsoft Copilot",
+    "category": "ai",
+    "summary": "Microsoft's AI chat assistant.",
+    "who": "Students and staff.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://www.tntech.edu/citl/tech-services/copilot.php",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "office-notes-storage",
+     "ai-tools"
+    ]
    }
   ]
  },
@@ -50970,6 +54691,34 @@
     "groups": [
      "getting-around"
     ]
+   },
+   {
+    "name": "Grammarly",
+    "category": "software",
+    "summary": "Paid version of the writing assistant.",
+    "who": "Students.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://www.tamucc.edu/dlai/resources/grammarly.php",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "writing-languages-humanities",
+     "ai-tools"
+    ]
+   },
+   {
+    "name": "Coursera",
+    "category": "learning",
+    "summary": "Online courses and career certificates.",
+    "who": "Students and staff.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.tamucc.edu/student-success-initiatives/coursera-career-academy.php",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "business",
+     "help-with-classes"
+    ]
    }
   ]
  },
@@ -51065,6 +54814,21 @@
     "groups": [
      "laptops-equipment"
     ]
+   },
+   {
+    "name": "LinkedIn Learning",
+    "category": "learning",
+    "summary": "Online video courses on business, software and creative skills.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://cpc.tsu.edu/resources/linkedin-learning/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "business",
+     "help-with-classes",
+     "job-hunting"
+    ]
    }
   ]
  },
@@ -51111,6 +54875,33 @@
     "checked": "2026-12-30",
     "groups": [
      "getting-around"
+    ]
+   },
+   {
+    "name": "TimelyCare",
+    "category": "health",
+    "summary": "Online counselling and health support.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.counseling.txst.edu/timelycare.html",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "Canva",
+    "category": "software",
+    "summary": "Easy online design tool.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://brand.txst.edu/resources/templates/canva.html",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "design-media",
+     "business"
     ]
    }
   ]
@@ -51832,6 +55623,19 @@
      "engineering-architecture",
      "science-maths-data"
     ]
+   },
+   {
+    "name": "TimelyCare",
+    "category": "health",
+    "summary": "Online counselling and health support.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://canvasinfo.unm.edu/updates/index.html",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
+    ]
    }
   ]
  },
@@ -52057,6 +55861,34 @@
     "groups": [
      "health"
     ]
+   },
+   {
+    "name": "TimelyCare",
+    "category": "health",
+    "summary": "Online counselling and health support.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.uta.edu/student-affairs/caps",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "LinkedIn Learning",
+    "category": "learning",
+    "summary": "Online video courses on business, software and creative skills.",
+    "who": "Students and staff.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://oit.uta.edu/services/linked-in-learning/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "business",
+     "help-with-classes",
+     "job-hunting"
+    ]
    }
   ]
  },
@@ -52104,6 +55936,34 @@
     "found_by": "script",
     "groups": [
      "office-notes-storage"
+    ]
+   },
+   {
+    "name": "TimelyCare",
+    "category": "health",
+    "summary": "Online counselling and health support.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://counseling.utdallas.edu/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "LinkedIn Learning",
+    "category": "learning",
+    "summary": "Online video courses on business, software and creative skills.",
+    "who": "Students and staff.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://library.utdallas.edu/find-materials/digital-media/linkedin-learning/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "business",
+     "help-with-classes",
+     "job-hunting"
     ]
    }
   ]
@@ -52166,6 +56026,19 @@
     "groups": [
      "getting-around"
     ]
+   },
+   {
+    "name": "TimelyCare",
+    "category": "health",
+    "summary": "Online counselling and health support.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.utsa.edu/students/wellbeing/services/timelycare.html",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
+    ]
    }
   ]
  },
@@ -52222,6 +56095,19 @@
      "design-media",
      "laptops-equipment"
     ]
+   },
+   {
+    "name": "TimelyCare",
+    "category": "health",
+    "summary": "Online counselling and health support.",
+    "who": "Students.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://www.utpb.edu/life-at-utpb/health-and-wellness/health-services/counseling-psychological-services/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
+    ]
    }
   ]
  },
@@ -52268,6 +56154,19 @@
     "found_by": "script",
     "groups": [
      "laptops-equipment"
+    ]
+   },
+   {
+    "name": "TimelyCare",
+    "category": "health",
+    "summary": "Online counselling and health support.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://utulsa.edu/student-life/counseling-services/timelycare/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -52785,6 +56684,27 @@
   ]
  },
  {
+  "file": "schools/US/troy-university.toml",
+  "name": "Troy University",
+  "country": "US",
+  "website": "https://www.troy.edu/",
+  "offers": [
+   {
+    "name": "TimelyCare",
+    "category": "health",
+    "summary": "Online counselling and health support.",
+    "who": "Students.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://www.troy.edu/student-life-resources/student-resources/counseling-services/index.html",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/US/truman-state-university.toml",
   "name": "Truman State University",
   "country": "US",
@@ -52924,6 +56844,19 @@
     "found_by": "script",
     "groups": [
      "food"
+    ]
+   },
+   {
+    "name": "TimelyCare",
+    "category": "health",
+    "summary": "Online counselling and health support.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.tuskegee.edu/student-affairs/counseling-center.html",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -53068,6 +57001,19 @@
     "found_by": "script",
     "groups": [
      "laptops-equipment"
+    ]
+   },
+   {
+    "name": "TimelyCare",
+    "category": "health",
+    "summary": "Online counselling and health support.",
+    "who": "Students.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://www.union.edu/counseling-center",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -53673,6 +57619,21 @@
     "groups": [
      "laptops-equipment"
     ]
+   },
+   {
+    "name": "LinkedIn Learning",
+    "category": "learning",
+    "summary": "Online video courses on business, software and creative skills.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://careers.ucr.edu/linkedin-learning",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "business",
+     "help-with-classes",
+     "job-hunting"
+    ]
    }
   ]
  },
@@ -53824,6 +57785,19 @@
     "groups": [
      "health"
     ]
+   },
+   {
+    "name": "TalkCampus",
+    "category": "health",
+    "summary": "Online peer support between students.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://caps.sswb.ucf.edu/talkcampus/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
+    ]
    }
   ]
  },
@@ -53858,6 +57832,19 @@
     "checked": "2026-12-30",
     "groups": [
      "getting-around"
+    ]
+   },
+   {
+    "name": "TimelyCare",
+    "category": "health",
+    "summary": "Online counselling and health support.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://wellness.uchicago.edu/mental-health/timelycare/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -54041,6 +58028,34 @@
     "found_by": "script",
     "groups": [
      "health"
+    ]
+   },
+   {
+    "name": "LinkedIn Learning",
+    "category": "learning",
+    "summary": "Online video courses on business, software and creative skills.",
+    "who": "Students.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://oit.colorado.edu/support/it-learning/linkedin-learning",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "business",
+     "help-with-classes",
+     "job-hunting"
+    ]
+   },
+   {
+    "name": "ChatGPT Edu",
+    "category": "ai",
+    "summary": "AI chat assistant through the school.",
+    "who": "Students and staff.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://oit.colorado.edu/services/messaging-collaboration/chatgpt-edu",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "ai-tools"
     ]
    }
   ]
@@ -54239,6 +58254,19 @@
     "groups": [
      "design-media",
      "laptops-equipment"
+    ]
+   },
+   {
+    "name": "TimelyCare",
+    "category": "health",
+    "summary": "Online counselling and health support.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.udel.edu/students/health-wellbeing/mental-health/timelycare/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -54503,6 +58531,21 @@
      "design-media",
      "laptops-equipment"
     ]
+   },
+   {
+    "name": "LinkedIn Learning",
+    "category": "learning",
+    "summary": "Online video courses on business, software and creative skills.",
+    "who": "Students and staff.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://it.ufl.edu/training/linkedin/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "business",
+     "help-with-classes",
+     "job-hunting"
+    ]
    }
   ]
  },
@@ -54523,6 +58566,19 @@
     "found_by": "script",
     "groups": [
      "help-with-classes"
+    ]
+   },
+   {
+    "name": "New York Times",
+    "category": "news",
+    "summary": "Digital access to the New York Times.",
+    "who": "Students and staff.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://www.hartford.edu/academics/library/default.aspx",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "writing-languages-humanities"
     ]
    }
   ]
@@ -54857,6 +58913,19 @@
     "groups": [
      "health"
     ]
+   },
+   {
+    "name": "TimelyCare",
+    "category": "health",
+    "summary": "Online counselling and health support.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://uindy.edu/studentcounseling/timelycare",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
+    ]
    }
   ]
  },
@@ -55134,6 +59203,19 @@
     "found_by": "script",
     "groups": [
      "writing-languages-humanities"
+    ]
+   },
+   {
+    "name": "TimelyCare",
+    "category": "health",
+    "summary": "Online counselling and health support.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.lynchburg.edu/university-of-lynchburg-partners-with-timelycare-to-provide-additional-health-and-well-being-services/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -55607,6 +59689,19 @@
     "groups": [
      "health"
     ]
+   },
+   {
+    "name": "TimelyCare",
+    "category": "health",
+    "summary": "Online counselling and health support.",
+    "who": "Students.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://wellbeing.missouri.edu/timelycare/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
+    ]
    }
   ]
  },
@@ -56021,6 +60116,33 @@
     "groups": [
      "laptops-equipment"
     ]
+   },
+   {
+    "name": "New York Times",
+    "category": "news",
+    "summary": "Digital access to the New York Times.",
+    "who": "Students and staff.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://library.unh.edu/find/newspapers-microforms",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "writing-languages-humanities"
+    ]
+   },
+   {
+    "name": "The Economist",
+    "category": "news",
+    "summary": "Digital access to The Economist.",
+    "who": "Students and staff.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://library.unh.edu/find/newspapers-microforms",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "business",
+     "writing-languages-humanities"
+    ]
    }
   ]
  },
@@ -56352,6 +60474,27 @@
   ]
  },
  {
+  "file": "schools/US/university-of-north-texas-health-science-center.toml",
+  "name": "University of North Texas Health Science Center",
+  "country": "US",
+  "website": "https://www.unthealth.edu/",
+  "offers": [
+   {
+    "name": "TimelyCare",
+    "category": "health",
+    "summary": "Online counselling and health support.",
+    "who": "Students.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://www.unthealth.edu/students/care-and-civility/mental-health-counseling-community-resources.html",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/US/university-of-north-texas.toml",
   "name": "University of North Texas",
   "country": "US",
@@ -56492,6 +60635,19 @@
     "found_by": "script",
     "groups": [
      "getting-around"
+    ]
+   },
+   {
+    "name": "Togetherall",
+    "category": "health",
+    "summary": "Anonymous online peer support for mental health.",
+    "who": "Students.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://wellness.upenn.edu/peer-support",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -56661,6 +60817,32 @@
     "found_by": "script",
     "groups": [
      "design-media"
+    ]
+   },
+   {
+    "name": "Claude for Education",
+    "category": "ai",
+    "summary": "AI chat assistant through the school.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.digital.pitt.edu/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "ai-tools"
+    ]
+   },
+   {
+    "name": "Google Gemini",
+    "category": "ai",
+    "summary": "Google's AI assistant through your school account.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.digital.pitt.edu/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "ai-tools"
     ]
    }
   ]
@@ -56992,6 +61174,19 @@
     "groups": [
      "health"
     ]
+   },
+   {
+    "name": "Togetherall",
+    "category": "health",
+    "summary": "Anonymous online peer support for mental health.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.southalabama.edu/departments/counseling/togetherall.html",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
+    ]
    }
   ]
  },
@@ -57215,6 +61410,19 @@
     "groups": [
      "health"
     ]
+   },
+   {
+    "name": "TimelyCare",
+    "category": "health",
+    "summary": "Online counselling and health support.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.usi.edu/counseling-and-psychological-services/what-is-timelycare",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
+    ]
    }
   ]
  },
@@ -57422,6 +61630,19 @@
     "groups": [
      "health"
     ]
+   },
+   {
+    "name": "TimelyCare",
+    "category": "health",
+    "summary": "Online counselling and health support.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.utrgv.edu/counseling/services/timelycare/index.htm",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
+    ]
    }
   ]
  },
@@ -57477,6 +61698,19 @@
     "groups": [
      "health"
     ]
+   },
+   {
+    "name": "TimelyCare",
+    "category": "health",
+    "summary": "Online counselling and health support.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.utsouthwestern.edu/education/students/wellness/timelycare.html",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
+    ]
    }
   ]
  },
@@ -57510,6 +61744,19 @@
     "found_by": "script",
     "groups": [
      "laptops-equipment"
+    ]
+   },
+   {
+    "name": "Welltrack Boost",
+    "category": "health",
+    "summary": "Self-help tools for stress, mood and anxiety.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.udc.edu/students/counseling-wellness/services",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -57552,6 +61799,27 @@
     "found_by": "script",
     "groups": [
      "getting-around"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/US/university-of-the-pacific.toml",
+  "name": "University of the Pacific",
+  "country": "US",
+  "website": "https://www.pacific.edu/",
+  "offers": [
+   {
+    "name": "TimelyCare",
+    "category": "health",
+    "summary": "Online counselling and health support.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.pacific.edu/student-life/health-and-wellness",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -57619,6 +61887,27 @@
     "found_by": "script",
     "groups": [
      "printing"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/US/university-of-virginia-charlottesville.toml",
+  "name": "University of Virginia, Charlottesville",
+  "country": "US",
+  "website": "https://www.virginia.edu/",
+  "offers": [
+   {
+    "name": "TimelyCare",
+    "category": "health",
+    "summary": "Online counselling and health support.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://students.virginia.edu/resources?topic=13",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -58459,6 +62748,19 @@
     "groups": [
      "legal-tax-money"
     ]
+   },
+   {
+    "name": "NetTutor",
+    "category": "learning",
+    "summary": "Live online tutoring.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.uwp.edu/learn/academicsupport/parc/nettutor/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "help-with-classes"
+    ]
    }
   ]
  },
@@ -59251,6 +63553,19 @@
     "groups": [
      "laptops-equipment"
     ]
+   },
+   {
+    "name": "TimelyCare",
+    "category": "health",
+    "summary": "Online counselling and health support.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://counseling.vcu.edu/students/timelycare/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
+    ]
    }
   ]
  },
@@ -59373,6 +63688,19 @@
     "found_by": "script",
     "groups": [
      "help-with-classes"
+    ]
+   },
+   {
+    "name": "TimelyCare",
+    "category": "health",
+    "summary": "Online counselling and health support.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://ucc.vt.edu/timelycare.html",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -59545,6 +63873,21 @@
      "office-notes-storage",
      "ai-tools"
     ]
+   },
+   {
+    "name": "LinkedIn Learning",
+    "category": "learning",
+    "summary": "Online video courses on business, software and creative skills.",
+    "who": "Students and staff.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://canvas.wfu.edu/category/announcements/page/2/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "business",
+     "help-with-classes",
+     "job-hunting"
+    ]
    }
   ]
  },
@@ -59711,6 +64054,19 @@
     "groups": [
      "job-hunting"
     ]
+   },
+   {
+    "name": "Headspace",
+    "category": "health",
+    "summary": "Meditation, sleep and stress app.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.wlu.edu/campus-life/health-and-wellness/health-library/headspace",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
+    ]
    }
   ]
  },
@@ -59865,6 +64221,19 @@
     "groups": [
      "job-hunting"
     ]
+   },
+   {
+    "name": "TimelyCare",
+    "category": "health",
+    "summary": "Online counselling and health support.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://counseling.washu.edu/services-provided/timelycare-after-hours-support/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
+    ]
    }
   ]
  },
@@ -59898,6 +64267,19 @@
     "found_by": "script",
     "groups": [
      "printing"
+    ]
+   },
+   {
+    "name": "New York Times",
+    "category": "news",
+    "summary": "Digital access to the New York Times.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.wccnet.edu/library/library-news/nytimes.php",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "writing-languages-humanities"
     ]
    }
   ]
@@ -60572,6 +64954,19 @@
     "groups": [
      "health"
     ]
+   },
+   {
+    "name": "TalkCampus",
+    "category": "health",
+    "summary": "Online peer support between students.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.wcsu.edu/counseling/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
+    ]
    }
   ]
  },
@@ -60803,6 +65198,19 @@
     "groups": [
      "getting-around"
     ]
+   },
+   {
+    "name": "Welltrack Boost",
+    "category": "health",
+    "summary": "Self-help tools for stress, mood and anxiety.",
+    "who": "Students and staff.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://wmich.edu/healthcenter/counseling/useful-apps/welltrack",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
+    ]
    }
   ]
  },
@@ -60893,6 +65301,19 @@
     "groups": [
      "help-with-classes"
     ]
+   },
+   {
+    "name": "TimelyCare",
+    "category": "health",
+    "summary": "Online counselling and health support.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.wosc.edu/index.php?page=counseling",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
+    ]
    }
   ]
  },
@@ -60926,6 +65347,19 @@
     "found_by": "script",
     "groups": [
      "help-with-classes"
+    ]
+   },
+   {
+    "name": "TimelyCare",
+    "category": "health",
+    "summary": "Online counselling and health support.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://www.wpcc.edu/personal-counseling/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -61064,6 +65498,19 @@
     "groups": [
      "help-with-classes"
     ]
+   },
+   {
+    "name": "TimelyCare",
+    "category": "health",
+    "summary": "Online counselling and health support.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://westminsteru.edu/student-life/integrated-wellness/timelycare.html",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
+    ]
    }
   ]
  },
@@ -61178,6 +65625,19 @@
     "found_by": "script",
     "groups": [
      "health"
+    ]
+   },
+   {
+    "name": "New York Times",
+    "category": "news",
+    "summary": "Digital access to the New York Times.",
+    "who": "Students.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://libguides.whitman.edu/newspapers",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "writing-languages-humanities"
     ]
    }
   ]
@@ -61610,6 +66070,19 @@
     "groups": [
      "help-with-classes"
     ]
+   },
+   {
+    "name": "Tutor.com",
+    "category": "learning",
+    "summary": "Live online tutoring.",
+    "who": "Students.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://windward.hawaii.edu/services-for-students/tutoring/tutor-com/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "help-with-classes"
+    ]
    }
   ]
  },
@@ -61716,6 +66189,21 @@
     "found_by": "script",
     "groups": [
      "help-with-classes"
+    ]
+   },
+   {
+    "name": "LinkedIn Learning",
+    "category": "learning",
+    "summary": "Online video courses on business, software and creative skills.",
+    "who": "Students.",
+    "limits": "The page does not say in so many words that it is free; check the rules there.",
+    "source": "https://www.wssu.edu/about/offices-and-departments/the-office-of-information-technology/departments/application-administration-services/tlc/linkedin-learning.html",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "business",
+     "help-with-classes",
+     "job-hunting"
     ]
    }
   ]
@@ -61938,6 +66426,19 @@
     "found_by": "script",
     "groups": [
      "food"
+    ]
+   },
+   {
+    "name": "TimelyCare",
+    "category": "health",
+    "summary": "Online counselling and health support.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://wcc.yccd.edu/support/mental-health/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -62490,6 +66991,19 @@
     "found_by": "script",
     "groups": [
      "laptops-equipment"
+    ]
+   },
+   {
+    "name": "TimelyCare",
+    "category": "health",
+    "summary": "Online counselling and health support.",
+    "who": "Students.",
+    "limits": "See the page for the exact rules.",
+    "source": "https://yc.yccd.edu/student/dustys-food-pantry/timelycare/",
+    "checked": "2026-12-30",
+    "found_by": "script",
+    "groups": [
+     "health"
     ]
    }
   ]

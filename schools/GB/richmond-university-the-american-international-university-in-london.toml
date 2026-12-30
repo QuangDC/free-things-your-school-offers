@@ -11,3 +11,13 @@ limits = "See the page for the exact rules."
 source = "https://www.richmond.ac.uk/student-life/health-care-and-counselling/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "TalkCampus"
+category = "health"
+summary = "Online peer support between students."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://students.richmond.ac.uk/talkcampus/"
+checked = 2026-12-30
+found_by = "script"

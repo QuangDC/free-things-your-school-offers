@@ -31,3 +31,13 @@ limits = "The page does not say in so many words that it is free; check the rule
 source = "https://is.wfu.edu/software/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "LinkedIn Learning"
+category = "learning"
+summary = "Online video courses on business, software and creative skills."
+who = "Students and staff."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://canvas.wfu.edu/category/announcements/page/2/"
+checked = 2026-12-30
+found_by = "script"

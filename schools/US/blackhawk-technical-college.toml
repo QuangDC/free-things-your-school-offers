@@ -21,3 +21,13 @@ limits = "See the page for the exact rules."
 source = "https://www.blackhawk.edu/Student-Experience"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Headspace"
+category = "health"
+summary = "Meditation, sleep and stress app."
+who = "Students."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://catalog.blackhawk.edu/student-support-services/career-services/"
+checked = 2026-12-30
+found_by = "script"

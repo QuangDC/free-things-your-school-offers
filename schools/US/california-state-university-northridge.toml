@@ -41,3 +41,13 @@ limits = "The page does not say in so many words that it is free; check the rule
 source = "https://library.csun.edu/technology/cms/equipment-checkout"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "ChatGPT Edu"
+category = "ai"
+summary = "AI chat assistant through the school."
+who = "Students and staff."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://www.csun.edu/it/software-services/chatgpt"
+checked = 2026-12-30
+found_by = "script"

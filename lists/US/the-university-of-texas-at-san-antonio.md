@@ -1,13 +1,13 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # The University of Texas at San Antonio
 
-**4 offers** · [School website](https://www.utsa.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/the-university-of-texas-at-san-antonio.toml)
+**5 offers** · [School website](https://www.utsa.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/the-university-of-texas-at-san-antonio.toml)
 
 🤖 = found by a script, not read yet
 
-## Software and subscriptions · 2
+## Software and subscriptions · 3
 
-[Adobe Creative Cloud](https://innovation.utsa.edu/strategic-initiatives/adobe/), [MATLAB and ChemDraw](https://www.utsa.edu/techsolutions/students/software/)
+[Adobe Creative Cloud](https://innovation.utsa.edu/strategic-initiatives/adobe/), [MATLAB and ChemDraw](https://www.utsa.edu/techsolutions/students/software/), [TimelyCare](https://www.utsa.edu/students/wellbeing/services/timelycare.html)
 
 Details for each one are under its field below.
 
@@ -26,3 +26,7 @@ Details for each one are under its field below.
 ## Getting around · 1
 
 - **[Bus, shuttle or transit rides](https://hcap.utsa.edu/student-success/)**: Rides on a campus shuttle or local public transport. See the page for the exact rules. *For: Students.* Checked 2026-12-30 🤖
+
+## Health, counselling and gym · 1
+
+- **[TimelyCare](https://www.utsa.edu/students/wellbeing/services/timelycare.html)**: Online counselling and health support. See the page for the exact rules. *For: Students.* Checked 2026-12-30 🤖

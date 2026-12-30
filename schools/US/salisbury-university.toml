@@ -21,3 +21,13 @@ limits = "See the page for the exact rules."
 source = "https://www.salisbury.edu/academic-offices/education/may-literacy-center/tutoring.aspx"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "TimelyCare"
+category = "health"
+summary = "Online counselling and health support."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.salisbury.edu/administration/student-affairs/counseling-center/timelycare/"
+checked = 2026-12-30
+found_by = "script"

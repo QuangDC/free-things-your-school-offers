@@ -41,3 +41,13 @@ limits = "See the page for the exact rules."
 source = "https://www.uwe.ac.uk/study/it-services/printing"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "LinkedIn Learning"
+category = "learning"
+summary = "Online video courses on business, software and creative skills."
+who = "Students and staff."
+limits = "See the page for the exact rules."
+source = "https://www.uwe.ac.uk/study/library/browse-resources-a-z/linkedin-learning"
+checked = 2026-12-30
+found_by = "script"

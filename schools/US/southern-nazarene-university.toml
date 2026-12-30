@@ -31,3 +31,13 @@ limits = "See the page for the exact rules."
 source = "https://www.snu.edu/intercultural-learning-engagement/center-for-student-success"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Tutor.com"
+category = "learning"
+summary = "Live online tutoring."
+who = "Students."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://www.snu.edu/student-services"
+checked = 2026-12-30
+found_by = "script"

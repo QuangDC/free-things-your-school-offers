@@ -11,3 +11,13 @@ limits = "See the page for the exact rules."
 source = "https://sc4.edu/programs/business-information-technology/accounting/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Kanopy"
+category = "culture"
+summary = "Stream films and documentaries."
+who = "Students and staff."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://answers.sc4.edu/faq/355009"
+checked = 2026-12-30
+found_by = "script"

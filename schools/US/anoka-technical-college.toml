@@ -51,3 +51,13 @@ limits = "See the page for the exact rules."
 source = "https://www.anokatech.edu/student-services/student-basic-needs-resources/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Tutor.com"
+category = "learning"
+summary = "Live online tutoring."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.anokatech.edu/student-services/tutoring-services/"
+checked = 2026-12-30
+found_by = "script"

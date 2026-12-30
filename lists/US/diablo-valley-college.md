@@ -1,13 +1,13 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Diablo Valley College
 
-**6 offers** · [School website](https://www.dvc.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/diablo-valley-college.toml)
+**7 offers** · [School website](https://www.dvc.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/diablo-valley-college.toml)
 
 🤖 = found by a script, not read yet
 
-## Software and subscriptions · 1
+## Software and subscriptions · 2
 
-[Microsoft 365](https://libraryhelp.dvc.edu/faq/99115)
+[Microsoft 365](https://libraryhelp.dvc.edu/faq/99115), [TimelyCare](https://www.dvc.edu/student-services/basic-needs-services/health-wellness-resources/timelycare-physical-health-services)
 
 Details for each one are under its field below.
 
@@ -23,9 +23,10 @@ Details for each one are under its field below.
 
 - **[Free printing](https://www.dvc.edu/life-dvc/student-life-and-clubs)**: A number of free printed pages or free printing on campus. See the page for the exact rules. *For: Students.* Checked 2026-12-30 🤖
 
-## Health, counselling and gym · 1
+## Health, counselling and gym · 2
 
 - **[Counselling](https://www.dvc.edu/academics/student-centers)**: Talk with a counsellor through the school. See the page for the exact rules. *For: Students.* Checked 2026-12-30 🤖
+- **[TimelyCare](https://www.dvc.edu/student-services/basic-needs-services/health-wellness-resources/timelycare-physical-health-services)**: Online counselling and health support. See the page for the exact rules. *For: Students.* Checked 2026-12-30 🤖
 
 ## Finding a job · 1
 

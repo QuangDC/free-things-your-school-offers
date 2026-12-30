@@ -1,13 +1,13 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Syracuse University
 
-**5 offers** · [School website](https://www.syracuse.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/syracuse-university.toml)
+**6 offers** · [School website](https://www.syracuse.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/syracuse-university.toml)
 
 🤖 = found by a script, not read yet
 
-## Software and subscriptions · 1
+## Software and subscriptions · 2
 
-[LinkedIn Learning](https://ot.atlassian.syr.edu/wiki/spaces/ITHELP/pages/159941448/LinkedIn+Learning+at+Syracuse+University)
+[Headspace](https://experience.syracuse.edu/bewell/mental-health/headspace/), [LinkedIn Learning](https://ot.atlassian.syr.edu/wiki/spaces/ITHELP/pages/159941448/LinkedIn+Learning+at+Syracuse+University)
 
 Details for each one are under its field below.
 
@@ -26,6 +26,10 @@ Details for each one are under its field below.
 ## Food · 1
 
 - **[Food pantry](https://chapel.syracuse.edu/student-support/food-pantry/)**: Groceries from the school's food pantry. See the page for the exact rules. *For: Students.* Checked 2026-12-30 🤖
+
+## Health, counselling and gym · 1
+
+- **[Headspace](https://experience.syracuse.edu/bewell/mental-health/headspace/)**: Meditation, sleep and stress app. See the page for the exact rules. *For: Students.* Checked 2026-12-30 🤖
 
 ## Legal, tax and money help · 1
 

@@ -5,6 +5,12 @@
 
 🤖 = found by a script, not read yet
 
+## Software and subscriptions · 1
+
+[Studiosity study help](https://tafeqld.edu.au/current-students/support-services/studiosity)
+
+Details for each one are under its field below.
+
 ## Help with classes · 1
 
 - **[Studiosity study help](https://tafeqld.edu.au/current-students/support-services/studiosity)**: Live online subject help at any hour, plus written feedback on draft assignments. Must go through Connect; writing feedback can take up to 72 hours. Log in to Connect, open your unit and choose the Studiosity link. *For: TAFE Queensland students.* Checked 2026-12-30

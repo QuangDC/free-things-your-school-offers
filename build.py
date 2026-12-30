@@ -92,7 +92,7 @@ STUDY_FILES = {g[0] for g in STUDY}
 
 def digital(o):
     """Software, apps and subscriptions, as opposed to things like meals, buses or tutoring."""
-    return o["category"] in {"software", "cloud", "storage", "ai", "news"} or bool(re.search(r"linkedin learning|coursera|udemy|datacamp|o'reilly|skillshare|pluralsight|codecademy|duolingo|mango languages|rosetta", o["name"], re.I))
+    return o["category"] in {"software", "cloud", "storage", "ai", "news"} or bool(re.search(r"linkedin learning|coursera|udemy|datacamp|o'reilly|skillshare|pluralsight|codecademy|duolingo|mango languages|rosetta|kanopy|naxos|medici\.tv|headspace|togetherall|talkcampus|timelycare|welltrack|silvercloud|big interview|studiosity|tutor\.com|brainfuse|nettutor|thinkingstorm|smarthinking", o["name"], re.I))
 
 
 def items(offers, today):

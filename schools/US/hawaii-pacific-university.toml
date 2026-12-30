@@ -21,3 +21,23 @@ limits = "See the page for the exact rules."
 source = "https://www.hpu.edu/cas/tutoring/index.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Coursera"
+category = "learning"
+summary = "Online courses and career certificates."
+who = "Students."
+limits = "The page does not say in so many words that it is free; check the rules there."
+source = "https://www.hpu.edu/career-development-center/coursera.html"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Togetherall"
+category = "health"
+summary = "Anonymous online peer support for mental health."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.hpu.edu/health-services/togetherall-peer-to-peer.html"
+checked = 2026-12-30
+found_by = "script"

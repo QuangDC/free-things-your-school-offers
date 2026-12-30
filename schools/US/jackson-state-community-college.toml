@@ -21,3 +21,13 @@ limits = "See the page for the exact rules."
 source = "https://jscc.edu/campus-life-services/counseling/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Canva"
+category = "software"
+summary = "Easy online design tool."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://jscc.edu/campus-life-services/resources/"
+checked = 2026-12-30
+found_by = "script"

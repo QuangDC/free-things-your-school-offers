@@ -41,3 +41,23 @@ limits = "See the page for the exact rules."
 source = "https://libguides.reynolds.edu/nyt"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "TimelyCare"
+category = "health"
+summary = "Online counselling and health support."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.reynolds.edu/student-support-services/mental-health-and-wellness/index.html"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Brainfuse"
+category = "learning"
+summary = "Live online tutoring."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.reynolds.edu/student_services/tutoring-and-library-central/index.html"
+checked = 2026-12-30
+found_by = "script"
