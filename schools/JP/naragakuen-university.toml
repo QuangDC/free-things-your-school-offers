@@ -1,0 +1,14 @@
+name = "Naragakuen University"
+country = "JP"
+website = "https://www.naragakuen-u.jp/"
+
+[[offers]]
+name = "Loans from Nara Prefectural Library"
+category = "library"
+summary = "Through an agreement with the Nara Prefectural Library, university members can borrow its books at no cost."
+who = "Students and staff"
+how = "Ask at the library counter."
+limits = "Other loans and copies cost postage and copy fees paid by the user."
+source = "https://www.naragakuen-u.jp/campus/library/guide.html"
+checked = 2026-12-31
+found_by = "script"

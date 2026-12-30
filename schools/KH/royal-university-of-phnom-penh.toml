@@ -1,0 +1,14 @@
+name = "Royal University of Phnom Penh"
+country = "KH"
+website = "http://www.rupp.edu.kh/"
+
+[[offers]]
+name = "RUPP library service (no annual fee)"
+category = "library"
+summary = "RUPP students can use the library service with no annual fee; other user groups pay an annual contribution."
+who = "RUPP students, lecturers and staff"
+how = "Use the RUPP library service"
+limits = "Other user groups pay an annual contribution (12,000 riels for school students)"
+source = "https://www.rupp.edu.kh/office-and-center/center/library_service"
+checked = 2026-12-31
+found_by = "script"

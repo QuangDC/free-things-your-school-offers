@@ -1,0 +1,14 @@
+name = "Huaqiao University"
+country = "CN"
+website = "http://www.hqu.edu.cn/"
+
+[[offers]]
+name = "Licensed e-databases (电子文献资源)"
+category = "library"
+summary = "University-licensed Chinese and foreign databases that can be searched, read, downloaded and printed free."
+who = "All teachers and students"
+how = "Use from the campus network; see the library electronic resource page."
+limits = "Only from campus network IP range; mass or rapid downloads are blocked."
+source = "https://lib.hqu.edu.cn/info/1021/8758.htm"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,14 @@
+name = "Kangnam University"
+country = "KR"
+website = "http://www.kangnam.ac.kr/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Genuine Microsoft Office installed on personal PCs and laptops, plus mobile devices, through the Student Advantage programme."
+who = "Enrolled students and current staff (not graduates or retired staff)"
+how = "Create an account using the link on the Kangnam IT service page."
+limits = "Up to 5 PCs or laptops and 5 mobile devices. Not available after graduation or retirement."
+source = "https://cominfo.kangnam.ac.kr/menu/5e5ddcedbb3658f5c1c42bd11db19b6e.do"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,24 @@
+name = "Sripatum University"
+country = "TH"
+website = "https://www.spu.ac.th/"
+
+[[offers]]
+name = "University Infirmary (SPU Health Centre)"
+category = "health"
+summary = "Students get free access to medical services at the university infirmary, where qualified medical staff attend each week."
+who = "Students"
+how = "Visit the infirmary at the SPU Health Centre"
+limits = "Staffed by qualified medical professionals every week"
+source = "https://spuic.spu.ac.th/community/student-services/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Psychologist consultation (Counseling Center)"
+category = "health"
+summary = "Students can book an appointment with a psychologist at the Counseling Center without any charge."
+who = "Students"
+how = "Call 02-579-1111 extension 2143 to book"
+source = "https://spuic.spu.ac.th/community/student-services/"
+checked = 2026-12-31
+found_by = "script"

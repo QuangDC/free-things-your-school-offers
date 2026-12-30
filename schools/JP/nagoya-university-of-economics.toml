@@ -1,0 +1,25 @@
+name = "Nagoya University of Economics"
+country = "JP"
+website = "http://www.nagoya-ku.ac.jp/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft 365 Office apps that enrolled students can install for free and keep up to date."
+who = "Enrolled regular students (正科生)"
+how = "Sign in to Microsoft 365 with the account from the orientation paper and download the apps."
+limits = "Only regular students (正科生) can download the apps; account details come on the orientation paper."
+source = "http://www.nagoya-ku.ac.jp/visitor/students/online/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling (学生相談室)"
+category = "health"
+summary = "Student counselling room: students can book a free consultation in person, by phone or by email."
+who = "Students"
+how = "Visit the counselling room in person, call the direct line or book by email."
+limits = "Privacy is kept, except where keeping it would clearly harm the person who came for advice."
+source = "http://www.nagoya-ku.ac.jp/support/counseling/"
+checked = 2026-12-31
+found_by = "script"

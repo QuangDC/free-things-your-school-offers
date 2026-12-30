@@ -1,0 +1,13 @@
+name = "Yamagata University"
+country = "JP"
+website = "http://www.yamagata-u.ac.jp/"
+
+[[offers]]
+name = "Sanitary products (生理用品の無償配布)"
+category = "health"
+summary = "The university gives out sanitary products free of charge to students, starting 14 December (announced on the diversity page)."
+who = "Students"
+how = "Follow the notice on the diversity office page for where to collect them."
+source = "https://www.diversity.yamagata-u.ac.jp/archives/9543"
+checked = 2026-12-31
+found_by = "script"

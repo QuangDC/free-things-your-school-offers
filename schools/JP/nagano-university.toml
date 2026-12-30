@@ -1,0 +1,14 @@
+name = "Nagano University"
+country = "JP"
+website = "http://www.nagano.ac.jp/"
+
+[[offers]]
+name = "Student counselling (学生相談)"
+category = "health"
+summary = "Free counselling for students at Nagano University. Family members of enrolled students can also use it with the student's consent."
+who = "Enrolled students (undergraduate and graduate)"
+how = "Book in advance, weekdays 9:00 to 17:00 (last booking 15:30)."
+limits = "Appointment only; closed on weekends and public holidays"
+source = "https://www.nagano.ac.jp/campus_life/support/counseling/index.php"
+checked = 2026-12-31
+found_by = "script"

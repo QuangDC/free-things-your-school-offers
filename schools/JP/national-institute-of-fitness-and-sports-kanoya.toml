@@ -1,0 +1,13 @@
+name = "National Institute of Fitness and Sports Kanoya"
+country = "JP"
+website = "http://www.nifs-k.ac.jp/"
+
+[[offers]]
+name = "Counselling (Student Support Office)"
+category = "other"
+summary = "Consultations at the Student Support Office are free of charge."
+who = "Students of the university (families and staff may consult about a student)"
+how = "Contact the Student Affairs section or the Student Support Office."
+source = "https://www.nifs-k.ac.jp/campus-life/student-support/student-support-office/"
+checked = 2026-12-31
+found_by = "script"

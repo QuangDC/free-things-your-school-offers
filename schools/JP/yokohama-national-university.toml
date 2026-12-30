@@ -1,0 +1,36 @@
+name = "Yokohama National University"
+country = "JP"
+website = "https://www.ynu.ac.jp/"
+
+[[offers]]
+name = "Apex One"
+category = "software"
+summary = "Antivirus and security software that the university IT Centre gives out free."
+who = "Enrolled students"
+how = "Get it from the university IT Centre (情報基盤センター)."
+limits = "Only while enrolled. Covers university-lent PCs and personal PCs."
+source = "https://itsc.ynu.ac.jp/security/vb_haifu.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office desktop apps (Word, Excel and more) installed free on your own PC."
+who = "Enrolled students"
+how = "Sign in with your YNU mail account at the Microsoft 365 portal and install the apps."
+limits = "Up to 5 PCs, 5 tablets and 5 phones. Must stay in the YNU organisation."
+source = "https://itsc.ynu.ac.jp/service/microsoft-office365.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Adobe Creative Cloud"
+category = "software"
+summary = "Adobe design, photo and video apps installed free on student PCs."
+who = "Students who can use the university PCs under the Adobe licence"
+how = "Apply through the university Creative Cloud application form, then sign in with your YNU mail account."
+limits = "Students cannot use the user-designated licence. Includes 100GB Creative Cloud storage."
+source = "https://itsc.ynu.ac.jp/class/adobe_apply.html"
+checked = 2026-12-31
+found_by = "script"

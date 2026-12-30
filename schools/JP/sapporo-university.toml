@@ -1,0 +1,12 @@
+name = "Sapporo University"
+country = "JP"
+website = "http://www.sapporo-u.ac.jp/"
+
+[[offers]]
+name = "Learning support centre SULAC (スーラック)"
+category = "learning"
+summary = "Free one-to-one academic support: basic study skills plus help for teacher, civil service and job exams."
+who = "Students"
+source = "https://www.sapporo-u.ac.jp/campuslife/"
+checked = 2026-12-31
+found_by = "script"

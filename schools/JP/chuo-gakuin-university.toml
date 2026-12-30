@@ -1,0 +1,12 @@
+name = "Chuo Gakuin University"
+country = "JP"
+website = "http://www.cgu.ac.jp/"
+
+[[offers]]
+name = "School bus (スクールバス)"
+category = "transport"
+summary = "Free school bus to campus. The library asks visitors to use it rather than come by car."
+who = "Students and library users"
+source = "https://www.cgu.ac.jp/library/information/"
+checked = 2026-12-31
+found_by = "script"

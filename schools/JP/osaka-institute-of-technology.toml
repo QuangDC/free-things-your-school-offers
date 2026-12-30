@@ -1,0 +1,14 @@
+name = "Osaka Institute of Technology"
+country = "JP"
+website = "http://www.oit.ac.jp/"
+
+[[offers]]
+name = "Psychological counselling (カウンセリング)"
+category = "health"
+summary = "Free counselling with a clinical psychologist, with confidentiality."
+who = "Students"
+how = "Contact the university counselling service (072-866-5301)."
+limits = "About 45 minutes per session. Ongoing sessions possible."
+source = "https://www.oit.ac.jp/gakusei/counseling.html"
+checked = 2026-12-31
+found_by = "script"

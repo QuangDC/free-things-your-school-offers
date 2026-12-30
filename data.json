@@ -9254,6 +9254,615 @@
   ]
  },
  {
+  "file": "schools/CN/anhui-university-of-finance-and-economics.toml",
+  "name": "Anhui University of Finance and Economics",
+  "country": "CN",
+  "website": "http://www.aufe.edu.cn/",
+  "offers": [
+   {
+    "name": "Windows",
+    "category": "software",
+    "summary": "Genuine Windows Professional licences from the school's genuine software platform. Activation is free and updates are online.",
+    "who": "Students and staff",
+    "how": "Use the school's genuine software platform at ms.aufe.edu.cn.",
+    "limits": "Professional editions of Windows 8 to Windows 11",
+    "source": "https://txzx.aufe.edu.cn/wrzbh/list.htm",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Genuine Office Professional Plus (2013 to 2021) and Mac Office from the school's genuine software platform, with free activation.",
+    "who": "Students and staff",
+    "how": "Use the school's genuine software platform at ms.aufe.edu.cn.",
+    "limits": "Windows Office 2013 to 2021 Professional Plus; Mac Office 2019 and 2021 Standard",
+    "source": "https://txzx.aufe.edu.cn/wrzbh/list.htm",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/CN/foshan-university.toml",
+  "name": "Foshan University",
+  "country": "CN",
+  "website": "http://www.fosu.edu.cn/",
+  "offers": [
+   {
+    "name": "Library e-books and journals (电子资源)",
+    "category": "library",
+    "summary": "Free access to academic e-books, journals, lectures and audiobooks through the library page in the Xuexitong app.",
+    "who": "FOSU students and staff",
+    "how": "Open the Xuexitong app and enter the library page with invitation code library.",
+    "source": "https://www.fosu.edu.cn/library/service/271.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "books-library"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/CN/fudan-university.toml",
+  "name": "Fudan University",
+  "country": "CN",
+  "website": "http://www.fudan.edu.cn/",
+  "offers": [
+   {
+    "name": "Microsoft Windows",
+    "category": "software",
+    "summary": "Genuine Microsoft Windows operating system provided free under the university's Microsoft licence.",
+    "who": "All students and staff",
+    "how": "Download from the software platform at zb.fudan.edu.cn.",
+    "limits": "Licence covers campus labs, computer rooms and offices. Off-campus access to the platform needs VPN.",
+    "source": "https://ecampus.fudan.edu.cn/15/67/c31356a398695/page.htm",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Genuine Microsoft Office suite provided free under the university's Microsoft licence.",
+    "who": "All students and staff",
+    "how": "Download from the software platform at zb.fudan.edu.cn.",
+    "limits": "Licence covers campus labs, computer rooms and offices. Off-campus access to the platform needs VPN.",
+    "source": "https://ecampus.fudan.edu.cn/15/67/c31356a398695/page.htm",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "SPSS",
+    "category": "software",
+    "summary": "Statistical software SPSS, available free to students and teachers as a licensed copy.",
+    "who": "Students and teachers on campus network",
+    "how": "Download via the university software download area; the licence server needs the campus network.",
+    "limits": "Limited licences; must stay connected to campus network. Not for macOS 10.15 or later.",
+    "source": "https://ecampus.fudan.edu.cn/15/67/c31356a398695/page.htm",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "science-maths-data"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/CN/huaqiao-university.toml",
+  "name": "Huaqiao University",
+  "country": "CN",
+  "website": "http://www.hqu.edu.cn/",
+  "offers": [
+   {
+    "name": "Licensed e-databases (电子文献资源)",
+    "category": "library",
+    "summary": "University-licensed Chinese and foreign databases that can be searched, read, downloaded and printed free.",
+    "who": "All teachers and students",
+    "how": "Use from the campus network; see the library electronic resource page.",
+    "limits": "Only from campus network IP range; mass or rapid downloads are blocked.",
+    "source": "https://lib.hqu.edu.cn/info/1021/8758.htm",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "books-library"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/CN/huazhong-university-of-science-and-technology.toml",
+  "name": "Huazhong University of Science and Technology",
+  "country": "CN",
+  "website": "http://www.hust.edu.cn/",
+  "offers": [
+   {
+    "name": "Microsoft software series (微软系列软件)",
+    "category": "software",
+    "summary": "Genuine Microsoft software, free for staff and students through an online genuine-activation service.",
+    "who": "Students and staff",
+    "how": "Apply online through the genuine software activation service",
+    "source": "http://ncc.hust.edu.cn/sjyyyfw/fwlb/rjzbh.htm",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "SAS",
+    "category": "software",
+    "summary": "Genuine SAS software, free for staff and students through an online genuine-activation service.",
+    "who": "Students and staff",
+    "how": "Apply online through the genuine software activation service",
+    "source": "http://ncc.hust.edu.cn/sjyyyfw/fwlb/rjzbh.htm",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "WPS",
+    "category": "software",
+    "summary": "Genuine WPS Office, free for staff and students through an online genuine-activation service.",
+    "who": "Students and staff",
+    "how": "Apply online through the genuine software activation service",
+    "source": "http://ncc.hust.edu.cn/sjyyyfw/fwlb/rjzbh.htm",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
+   },
+   {
+    "name": "MATLAB",
+    "category": "software",
+    "summary": "Genuine MATLAB software, free for staff and students through an online genuine-activation service.",
+    "who": "Students and staff",
+    "how": "Apply online through the genuine software activation service",
+    "source": "http://ncc.hust.edu.cn/sjyyyfw/fwlb/rjzbh.htm",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/CN/north-china-university-of-science-and-technology.toml",
+  "name": "North China University of Science and Technology",
+  "country": "CN",
+  "website": "http://www.hebeiuniteduniversity.com/",
+  "offers": [
+   {
+    "name": "Campus shuttle (student residences)",
+    "category": "transport",
+    "summary": "A complimentary shuttle runs between student residences and campuses during the academic week.",
+    "who": "Residents (students)",
+    "how": "Use the shuttle on academic weekdays",
+    "limits": "Runs during the academic week only",
+    "source": "http://www.hebeiuniteduniversity.com/student-life/student-council/resident-life",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "getting-around"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/CN/northeastern-university-china.toml",
+  "name": "Northeastern University (China)",
+  "country": "CN",
+  "website": "http://www.neu.edu.cn/",
+  "offers": [
+   {
+    "name": "WPS 365 (education edition)",
+    "category": "software",
+    "summary": "Education edition of WPS Office (word, sheet, slides, PDF), with cloud drive, real-time collaboration and WPS AI.",
+    "who": "Students and staff",
+    "how": "Download from the WPS 365 page and log in with the university unified ID to activate",
+    "limits": "Requires the school's unified identity login",
+    "source": "http://software.neu.edu.cn/2026/1013/c12125a480501/page.htm",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/CN/ocean-university-of-china.toml",
+  "name": "Ocean University of China",
+  "country": "CN",
+  "website": "http://www.ouc.edu.cn/",
+  "offers": [
+   {
+    "name": "Mobile library (移动图书馆)",
+    "category": "library",
+    "summary": "All resources of the OUC mobile library are free for readers, including e-resources and catalogue search.",
+    "who": "OUC library readers (students with a library card)",
+    "how": "Scan the QR code to install the app, choose Ocean University of China and log in with your library card number.",
+    "limits": "Mobile data charges from your phone operator are paid by the reader.",
+    "source": "https://library.ouc.edu.cn/Home/Detail/50",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "books-library"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/CN/peking-university.toml",
+  "name": "Peking University",
+  "country": "CN",
+  "website": "http://www.pku.edu.cn/",
+  "offers": [
+   {
+    "name": "CASHL article delivery (文献传递)",
+    "category": "library",
+    "summary": "Articles and book chapters from the CASHL collection are delivered with a 100% subsidy for PKU users.",
+    "who": "Peking University library users",
+    "how": "Log in to the CASHL platform and request the article.",
+    "limits": "Ongoing offer; the free book-loan promotion ended 10 Oct 2026.",
+    "source": "https://www.lib.pku.edu.cn/2xxzzfw/26xwgg/262gglb/eec87621db91453c9d4a05e53aa77d59.htm",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "books-library"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/CN/shanghai-international-studies-university.toml",
+  "name": "Shanghai International Studies University",
+  "country": "CN",
+  "website": "http://www.shisu.edu.cn/",
+  "offers": [
+   {
+    "name": "WPS 365 flagship edition",
+    "category": "software",
+    "summary": "WPS 365 flagship edition unlocked free for SISU students as a new-semester gift.",
+    "who": "SISU students",
+    "source": "http://itc.shisu.edu.cn",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/CN/shanghai-jiao-tong-university.toml",
+  "name": "Shanghai Jiao Tong University",
+  "country": "CN",
+  "website": "http://www.sjtu.edu.cn/",
+  "offers": [
+   {
+    "name": "Qwen Office AI credits (千问办公)",
+    "category": "ai",
+    "summary": "Free monthly AI credits for the Qwen office AI tool for SJTU students and staff.",
+    "who": "SJTU students and staff",
+    "how": "Claim through the network centre notice on net.sjtu.edu.cn.",
+    "limits": "2000 credits per month.",
+    "source": "https://net.sjtu.edu.cn/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "ai-tools"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/CN/shanghai-university-of-finance-and-economics.toml",
+  "name": "Shanghai University of Finance and Economics",
+  "country": "CN",
+  "website": "https://www.sufe.edu.cn/",
+  "offers": [
+   {
+    "name": "Inter-library loan (馆际互借)",
+    "category": "library",
+    "summary": "Students can read literature from other universities for free through the library's inter-library loan system.",
+    "who": "Students",
+    "how": "Use the library inter-library loan (馆际互借) system",
+    "source": "https://lib.sufe.edu.cn/a7/c6/c8455a239558/page.htm",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "books-library"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/CN/wenzhou-university.toml",
+  "name": "Wenzhou University",
+  "country": "CN",
+  "website": "http://www.wzu.edu.cn/",
+  "offers": [
+   {
+    "name": "Foxit PDF Editor",
+    "category": "software",
+    "summary": "PDF editor for changing PDF text and converting PDFs to Word or PowerPoint, offered as a teacher and student benefit.",
+    "who": "Students and teachers",
+    "how": "Unlock and activate through the link on the IT centre page",
+    "source": "https://itc.wzu.edu.cn/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/CN/xi-an-jiaotong-university.toml",
+  "name": "Xi'an Jiaotong University",
+  "country": "CN",
+  "website": "http://www.xjtu.edu.cn/",
+  "offers": [
+   {
+    "name": "Windows",
+    "category": "software",
+    "summary": "Genuine Windows operating system free to download, install and activate through the campus platform.",
+    "who": "Teachers and students",
+    "how": "Use the campus genuine-software service platform (ms.xjtu.edu.cn).",
+    "limits": "Activation needs campus network; off campus you need SSLVPN first.",
+    "source": "https://nic.xjtu.edu.cn/xxhjs/jcyyfw/xyzbhfwpt.htm",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Genuine Office software free to download, install and activate through the campus platform.",
+    "who": "Teachers and students",
+    "how": "Use the campus genuine-software service platform (ms.xjtu.edu.cn).",
+    "limits": "Activation needs campus network; off campus you need SSLVPN first.",
+    "source": "https://nic.xjtu.edu.cn/xxhjs/jcyyfw/xyzbhfwpt.htm",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Visio",
+    "category": "software",
+    "summary": "Genuine Visio diagramming software free through the campus platform.",
+    "who": "Teachers and students",
+    "how": "Use the campus genuine-software service platform (ms.xjtu.edu.cn).",
+    "limits": "Activation needs campus network; off campus you need SSLVPN first.",
+    "source": "https://nic.xjtu.edu.cn/xxhjs/jcyyfw/xyzbhfwpt.htm",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
+   },
+   {
+    "name": "WPS Office",
+    "category": "software",
+    "summary": "Genuine WPS Office software suite free through the campus platform.",
+    "who": "Teachers and students",
+    "how": "Use the campus genuine-software service platform (ms.xjtu.edu.cn).",
+    "limits": "Activation needs campus network; off campus you need SSLVPN first.",
+    "source": "https://nic.xjtu.edu.cn/xxhjs/jcyyfw/xyzbhfwpt.htm",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
+   },
+   {
+    "name": "Kingsoft cloud documents (金山办公云文档)",
+    "category": "cloud",
+    "summary": "Kingsoft online document service free through the campus genuine-software platform.",
+    "who": "Teachers and students",
+    "how": "Use the campus genuine-software service platform (ms.xjtu.edu.cn).",
+    "limits": "Activation needs campus network; off campus you need SSLVPN first.",
+    "source": "https://nic.xjtu.edu.cn/xxhjs/jcyyfw/xyzbhfwpt.htm",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
+   },
+   {
+    "name": "ESET NOD32",
+    "category": "software",
+    "summary": "ESET NOD32 antivirus software free through the campus genuine-software platform.",
+    "who": "Teachers and students",
+    "how": "Use the campus genuine-software service platform (ms.xjtu.edu.cn).",
+    "limits": "Activation needs campus network; off campus you need SSLVPN first.",
+    "source": "https://nic.xjtu.edu.cn/xxhjs/jcyyfw/xyzbhfwpt.htm",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
+   },
+   {
+    "name": "MATLAB",
+    "category": "software",
+    "summary": "MATLAB scientific computing software free through the campus genuine-software platform.",
+    "who": "Teachers and students",
+    "how": "Use the campus genuine-software service platform (ms.xjtu.edu.cn).",
+    "limits": "Activation needs campus network; off campus you need SSLVPN first.",
+    "source": "https://nic.xjtu.edu.cn/xxhjs/jcyyfw/xyzbhfwpt.htm",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "EndNote",
+    "category": "software",
+    "summary": "EndNote reference management software free through the campus genuine-software platform.",
+    "who": "Teachers and students",
+    "how": "Use the campus genuine-software service platform (ms.xjtu.edu.cn).",
+    "limits": "Activation needs campus network; off campus you need SSLVPN first.",
+    "source": "https://nic.xjtu.edu.cn/xxhjs/jcyyfw/xyzbhfwpt.htm",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "writing-languages-humanities"
+    ]
+   },
+   {
+    "name": "Foxit PDF Editor (福昕 PDF 文档编辑阅读器)",
+    "category": "software",
+    "summary": "Foxit PDF editor and reader free through the campus genuine-software platform.",
+    "who": "Teachers and students",
+    "how": "Use the campus genuine-software service platform (ms.xjtu.edu.cn).",
+    "limits": "Activation needs campus network; off campus you need SSLVPN first.",
+    "source": "https://nic.xjtu.edu.cn/xxhjs/jcyyfw/xyzbhfwpt.htm",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/CY/cyprus-university-of-technology.toml",
   "name": "Cyprus University of Technology",
   "country": "CY",
@@ -20432,6 +21041,84 @@
   ]
  },
  {
+  "file": "schools/ID/universitas-muhammadiyah-makassar.toml",
+  "name": "Universitas Muhammadiyah Makassar",
+  "country": "ID",
+  "website": "http://www.unismuh.ac.id/",
+  "offers": [
+   {
+    "name": "Digital library access (perpustakaan digital)",
+    "category": "library",
+    "summary": "Active students get free access to the digital library for scientific journals and e-books.",
+    "who": "Active students",
+    "how": "Ask the student affairs office or LPKA",
+    "limits": "Only while the student is active",
+    "source": "https://kemahasiswaan.unismuh.ac.id",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "books-library"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/ID/universitas-muslim-indonesia.toml",
+  "name": "Universitas Muslim Indonesia",
+  "country": "ID",
+  "website": "http://www.umi.ac.id/",
+  "offers": [
+   {
+    "name": "Subscribed journal access (Portal Akses Jurnal Langganan)",
+    "category": "library",
+    "summary": "Free online access to many subscribed international journals through the UMI library portal.",
+    "who": "UMI students and academic community",
+    "how": "Register as a library member, then use the journal access portal.",
+    "limits": "Access is through the library portal.",
+    "source": "https://umi.ac.id/lembaga/perpustakaan-utsman-bin-affan",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "books-library"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/ID/universitas-wijaya-kusuma-purwokerto.toml",
+  "name": "Universitas Wijaya Kusuma Purwokerto",
+  "country": "ID",
+  "website": "http://www.unwiku.ac.id/",
+  "offers": [
+   {
+    "name": "Health check (Cek Kesehatan Gratis)",
+    "category": "health",
+    "summary": "Free health check for new students, including blood sugar and blood pressure tests and a free doctor consultation.",
+    "who": "New students (mahasiswa baru)",
+    "how": "Register first through the link in the announcement",
+    "limits": "Only for new students during intake; registration needed",
+    "source": "https://unwiku.ac.id/pengumuman/cek-kesehatan-gratis-ckg-untuk-mahasiswa-baru-universitas-wijayakusuma-purwokerto/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/IE/dublin-city-university.toml",
   "name": "Dublin City University",
   "country": "IE",
@@ -22248,6 +22935,2660 @@
   ]
  },
  {
+  "file": "schools/JP/aichi-bunkyo-university.toml",
+  "name": "Aichi Bunkyo University",
+  "country": "JP",
+  "website": "http://www.abu.ac.jp/",
+  "offers": [
+   {
+    "name": "School bus from stations (無料スクールバス)",
+    "category": "transport",
+    "summary": "Free school bus from JR Kasugai and Meitetsu Inuyama stations to campus, on class days.",
+    "who": "Students (runs on class days)",
+    "how": "Board at the listed stations; see the access page for times.",
+    "limits": "Normal timetable from 14 Sep 2026; no weekend service unless classes are held.",
+    "source": "https://www.abu.ac.jp/about/access/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "getting-around"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/aichi-university.toml",
+  "name": "Aichi University",
+  "country": "JP",
+  "website": "http://www.aichi-u.ac.jp/",
+  "offers": [
+   {
+    "name": "ALC NetAcademy NEXT",
+    "category": "learning",
+    "summary": "Online English e-learning system for TOEIC, TOEFL, grammar and vocabulary, usable anytime.",
+    "who": "Students",
+    "how": "Log in through the Language Education Research Office e-learning page",
+    "limits": "Free only while enrolled",
+    "source": "https://www.aichi-u.ac.jp/guide/op_student",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "help-with-classes"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/baika-women-s-university.toml",
+  "name": "Baika Women's University",
+  "country": "JP",
+  "website": "http://www.baika.ac.jp/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Practical office software from the school, free to use on your own PC while enrolled.",
+    "who": "Enrolled students",
+    "how": "Use your own PC; the school provides the software environment.",
+    "limits": "Only during enrolment.",
+    "source": "http://www.baika.ac.jp/campuslife/support/study.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Google Workspace",
+    "category": "software",
+    "summary": "Google Workspace apps provided free by the school for reports and job hunting while enrolled.",
+    "who": "Enrolled students",
+    "how": "Use your own PC with the school account.",
+    "source": "http://www.baika.ac.jp/campuslife/support/study.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
+   },
+   {
+    "name": "Generative AI tools (生成AIツール)",
+    "category": "ai",
+    "summary": "Latest generative AI tools that students can use in a safe school environment at no cost.",
+    "who": "Students",
+    "how": "Use through the school's study support system.",
+    "source": "http://www.baika.ac.jp/campuslife/support/study.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "ai-tools"
+    ]
+   },
+   {
+    "name": "Elegance Express school bus (エレガンスエクスプレス)",
+    "category": "transport",
+    "summary": "Direct school bus from five main stations to Ibaraki Garden Campus, timed to class hours.",
+    "who": "Students attending classes",
+    "how": "Board at a listed station; see the boarding guide on the page.",
+    "limits": "Timetable follows class times.",
+    "source": "http://www.baika.ac.jp/campuslife/support/life.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "getting-around"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/bunkyo-gakuin-university.toml",
+  "name": "Bunkyo Gakuin University",
+  "country": "JP",
+  "website": "https://www.bgu.ac.jp/",
+  "offers": [
+   {
+    "name": "Student counselling room (学生相談室)",
+    "category": "health",
+    "summary": "Doctors and counsellors talk with students about problems and worries, free of charge.",
+    "who": "Students",
+    "how": "Visit the counselling room, Hongo campus, Arena building M2F",
+    "source": "https://www.bgu.ac.jp/students/support/infirmary/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/bunkyo-university.toml",
+  "name": "Bunkyo University",
+  "country": "JP",
+  "website": "http://www.bunkyo.ac.jp/",
+  "offers": [
+   {
+    "name": "Interlibrary loan for students (学生ILL)",
+    "category": "library",
+    "summary": "The library made interlibrary loan (ILL) free for students.",
+    "who": "Students",
+    "how": "Request through the library",
+    "source": "https://www.bunkyo.ac.jp/library/about/lib/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "books-library"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/chiba-institute-of-technology.toml",
+  "name": "Chiba Institute of Technology",
+  "country": "JP",
+  "website": "https://www.chibatech.ac.jp/",
+  "offers": [
+   {
+    "name": "External article photocopies (学外文献複写)",
+    "category": "library",
+    "summary": "Students can get up to 10 external journal articles photocopied free of charge.",
+    "who": "Students (4th-year and graduate students encouraged)",
+    "how": "Apply through MyLibrary",
+    "limits": "Up to 10 articles per student",
+    "source": "https://chibatech.ac.jp/about/library/library-topics/20240508.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "books-library"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/chukyo-university.toml",
+  "name": "Chukyo University",
+  "country": "JP",
+  "website": "http://www.chukyo-u.ac.jp/",
+  "offers": [
+   {
+    "name": "Tokugawa Art Museum (徳川美術館)",
+    "category": "culture",
+    "summary": "Students can enter the Tokugawa Art Museum for free by showing their student card.",
+    "who": "Students",
+    "how": "Show your student ID at the entrance",
+    "limits": "Open 10:00-17:00, last entry 16:30",
+    "source": "https://www.chukyo-u.ac.jp/support/studentlife/a12.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "design-media",
+     "writing-languages-humanities",
+     "fun-culture"
+    ]
+   },
+   {
+    "name": "Nagoya City Museum (名古屋市博物館)",
+    "category": "culture",
+    "summary": "Students get free entry to the permanent and special exhibitions at the Nagoya City Museum.",
+    "who": "Students",
+    "how": "Show your student ID at the entrance",
+    "limits": "Some special exhibitions are not free",
+    "source": "https://www.chukyo-u.ac.jp/support/studentlife/a12.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "writing-languages-humanities",
+     "fun-culture"
+    ]
+   },
+   {
+    "name": "School-doctor health consultation (校医による健康相談)",
+    "category": "health",
+    "summary": "Students can talk to the school doctor about health concerns at no cost.",
+    "who": "Students",
+    "how": "Book in advance at the health room (保健室)",
+    "limits": "By appointment; set consultation days",
+    "source": "https://www.chukyo-u.ac.jp/support/studentlife/a2.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/chuo-gakuin-university.toml",
+  "name": "Chuo Gakuin University",
+  "country": "JP",
+  "website": "http://www.cgu.ac.jp/",
+  "offers": [
+   {
+    "name": "School bus (スクールバス)",
+    "category": "transport",
+    "summary": "Free school bus to campus. The library asks visitors to use it rather than come by car.",
+    "who": "Students and library users",
+    "source": "https://www.cgu.ac.jp/library/information/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "getting-around"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/chuo-university.toml",
+  "name": "Chuo University",
+  "country": "JP",
+  "website": "http://www.chuo-u.ac.jp/",
+  "offers": [
+   {
+    "name": "Sanitary products (生理用品の無料配布)",
+    "category": "health",
+    "summary": "Sanitary products placed free of charge in some university restrooms for students who menstruate.",
+    "who": "Students of Chuo University and its graduate schools",
+    "how": "Take them from the dispensers in the restrooms listed on the page.",
+    "limits": "Take 1-2 at a time; only some restrooms; not for staff or visitors.",
+    "source": "http://www.chuo-u.ac.jp/campuslife/diversity/gs/sanitary/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "ESET Endpoint Security",
+    "category": "software",
+    "summary": "Antivirus software from ESET, licensed by the university and free to install on personal or university computers.",
+    "who": "Students, faculty and staff",
+    "how": "Download and install from the university ITC software page.",
+    "limits": "Not for correspondence-course students or the attached middle and high schools; one-year licence.",
+    "source": "https://itc.r.chuo-u.ac.jp/com/software/ESET/eset.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/daido-university.toml",
+  "name": "Daido University",
+  "country": "JP",
+  "website": "http://www.daido-it.ac.jp/",
+  "offers": [
+   {
+    "name": "Microsoft software for home use",
+    "category": "software",
+    "summary": "Microsoft software that the school provides free for students to use on their home computers.",
+    "who": "Students",
+    "how": "Ask the Information Center (情報センター) about access",
+    "source": "https://www.daido-it.ac.jp/center/information/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/daiichi-institute-of-technology.toml",
+  "name": "Daiichi Institute of Technology",
+  "country": "JP",
+  "website": "http://www.daiichi-koudai.ac.jp/",
+  "offers": [
+   {
+    "name": "Counselling room (カウンセリングルーム)",
+    "category": "health",
+    "summary": "Free counselling room for university, junior college and vocational school students.",
+    "who": "University, junior college and vocational students",
+    "how": "Book in advance; sessions are in person or by Zoom.",
+    "limits": "Advance booking is required.",
+    "source": "https://kagoshima.daiichi-koudai.ac.jp/counseling/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/fukui-university-of-technology.toml",
+  "name": "Fukui University of Technology",
+  "country": "JP",
+  "website": "http://www.fukui-ut.ac.jp/",
+  "offers": [
+   {
+    "name": "Counselling (学生生活支援室)",
+    "category": "health",
+    "summary": "Free counselling with a professional counsellor at the Student Life Support Office. Talks stay private.",
+    "who": "Students",
+    "how": "Book by visiting the Student Life Support Office, or by phone or letter.",
+    "limits": "Counselling is by reservation",
+    "source": "https://www.fukui-ut.ac.jp/life/student/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/fukuoka-prefectural-university.toml",
+  "name": "Fukuoka Prefectural University",
+  "country": "JP",
+  "website": "http://www.fukuoka-pu.ac.jp/",
+  "offers": [
+   {
+    "name": "Student counselling (学生相談室)",
+    "category": "health",
+    "summary": "Student counselling for study, career, family, health and personal worries, run through the health room.",
+    "who": "Students",
+    "how": "Tell a public health nurse at the health room (保健室) on the 1st floor of the admin building.",
+    "limits": "Usually by appointment.",
+    "source": "http://www.fukuoka-pu.ac.jp/studentLife/consult.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/fukuoka-university.toml",
+  "name": "Fukuoka University",
+  "country": "JP",
+  "website": "http://www.fukuoka-u.ac.jp/",
+  "offers": [
+   {
+    "name": "Student counselling (学生心理相談室)",
+    "category": "health",
+    "summary": "Free counselling and group seminars from the student psychological counselling room. Family and friends can also consult about a student.",
+    "who": "Students (family and friends may consult about a student)",
+    "how": "Mainly by appointment; a meeting with a counsellor is needed first.",
+    "limits": "Mainly by reservation; a prior interview is needed for a doctor referral",
+    "source": "https://www.fukuoka-u.ac.jp/support/life/counseling.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/fukuyama-heisei-university.toml",
+  "name": "Fukuyama Heisei University",
+  "country": "JP",
+  "website": "http://www.heisei-u.ac.jp/",
+  "offers": [
+   {
+    "name": "Fukuyama City Campus Members (福山市キャンパスメンバーズ制度)",
+    "category": "culture",
+    "summary": "Students and staff can see all permanent and special exhibitions at 10 Fukuyama museums for free.",
+    "who": "Students and staff",
+    "how": "Show your student card at the museum reception",
+    "limits": "Covers 10 facilities in Fukuyama city",
+    "source": "https://www.heisei-u.ac.jp/campuslife/campusmembers/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "fun-culture"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/fukuyama-university.toml",
+  "name": "Fukuyama University",
+  "country": "JP",
+  "website": "http://www.fukuyama-u.ac.jp/",
+  "offers": [
+   {
+    "name": "School bus (無料スクールバス)",
+    "category": "transport",
+    "summary": "The university runs a free school bus for students, with timetables published for each period.",
+    "who": "Students commuting to campus",
+    "how": "See the school bus timetable linked from the page.",
+    "source": "https://www.fukuyama-u.ac.jp/campuslife/student-affairs/attending-school/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "getting-around"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/gunma-university.toml",
+  "name": "Gunma University",
+  "country": "JP",
+  "website": "http://www.gunma-u.ac.jp/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "University Microsoft licence lets students install Microsoft 365 for free, with no extra antivirus purchase needed.",
+    "who": "Students admitted under the laptop guide",
+    "how": "Install through the school licence as shown in the laptop guide.",
+    "limits": "Some faculties may differ; check the faculty's own guide.",
+    "source": "https://www.gunma-u.ac.jp/studentlife/stu002/pc_byad",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/hanazono-university.toml",
+  "name": "Hanazono University",
+  "country": "JP",
+  "website": "http://www.hanazono.ac.jp/",
+  "offers": [
+   {
+    "name": "Student counselling room (学生相談支援室)",
+    "category": "health",
+    "summary": "Free counselling with a certified psychologist for student worries.",
+    "who": "Students, including students on leave",
+    "how": "Visit the Student Support Room on the 2nd floor west side of Jiteikan.",
+    "limits": "Open Mon-Fri. Counselling sessions on Mon, Wed, Thu and Fri.",
+    "source": "https://www.hanazono.ac.jp/for_student/student_support/student_consultation",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/hannan-university.toml",
+  "name": "Hannan University",
+  "country": "JP",
+  "website": "http://www.hannan-u.ac.jp/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Word, Excel, PowerPoint and other Office apps, free for students through Microsoft Student Advantage.",
+    "who": "Students and staff",
+    "how": "Register yourself (self sign-up) through Student Advantage with the university email address.",
+    "limits": "Available while enrolled; registration needs the university email.",
+    "source": "https://www.hannan-u.ac.jp/support/mrrf43000001jytp.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/hiroshima-international-university.toml",
+  "name": "Hiroshima International University",
+  "country": "JP",
+  "website": "http://www.hirokoku-u.ac.jp/",
+  "offers": [
+   {
+    "name": "Yamato Museum (大和ミュージアム)",
+    "category": "culture",
+    "summary": "Students and staff show their student ID to see the permanent and special exhibitions for free, as many times as they like.",
+    "who": "Students and staff",
+    "how": "Show your student ID at the Yamato Museum entrance",
+    "limits": "Events run by other groups may charge a fee",
+    "source": "https://www.hirokoku-u.ac.jp:443/student/support/museum.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "writing-languages-humanities",
+     "fun-culture"
+    ]
+   },
+   {
+    "name": "Kurose town shuttle bus (黒瀬町内シャトルバス)",
+    "category": "transport",
+    "summary": "Free shuttle bus between Kurose town stops and the Higashi-Hiroshima campus for students.",
+    "who": "Students",
+    "how": "Ride without a reservation; check the operating schedule on the page",
+    "limits": "Limited seats; you may not be able to board if the bus is full",
+    "source": "https://www.hirokoku-u.ac.jp:443/student/support/freebus/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "getting-around"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/hosei-university.toml",
+  "name": "Hosei University",
+  "country": "JP",
+  "website": "http://www.hosei.ac.jp/",
+  "offers": [
+   {
+    "name": "Legal consultation (法律相談)",
+    "category": "other",
+    "summary": "Student counselling rooms offer free legal advice to students.",
+    "who": "Students",
+    "how": "Contact the student counselling room at Ichigaya, Tama or Koganei",
+    "source": "https://www.hosei.ac.jp/campuslife/support/sodanmadoguchi/gakusei-sodanshitsu/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "legal-tax-money"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/institute-of-science-tokyo.toml",
+  "name": "Institute of Science Tokyo",
+  "country": "JP",
+  "website": "http://www.titech.ac.jp/",
+  "offers": [
+   {
+    "name": "Accessibility Leader course (アクセシビリティリーダー)",
+    "category": "learning",
+    "summary": "Free online course and exam to become a Level 2 Accessibility Leader, about 7 hours of lessons.",
+    "who": "Science Tokyo students, faculty and staff",
+    "how": "Apply with the application form linked on the barrier-free page",
+    "limits": "Certification is optional; the on-demand course can be taken alone",
+    "source": "https://www.titech.ac.jp/english/student-support/students/counseling/barrierfree",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "help-with-classes"
+    ]
+   },
+   {
+    "name": "Sanitary pads in campus restrooms",
+    "category": "health",
+    "summary": "Free sanitary pads from dispensers in some female restrooms and accessible toilets on campus.",
+    "who": "Students (campus restroom users)",
+    "how": "Take from the dispenser in the toilet stall",
+    "limits": "Dispensers are refilled once a day and may be briefly out of stock",
+    "source": "https://www.titech.ac.jp/english/student-support/students/health/free-sanitarypad",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/international-budo-university.toml",
+  "name": "International Budo University",
+  "country": "JP",
+  "website": "http://www.budo-u.ac.jp/",
+  "offers": [
+   {
+    "name": "Health consultation (健康相談)",
+    "category": "health",
+    "summary": "Free health consultations with a physician, an orthopaedic doctor for sports injuries, or a registered dietitian.",
+    "who": "Students",
+    "how": "Book an appointment (予約制) with the health services.",
+    "limits": "By appointment only.",
+    "source": "http://www.budo-u.ac.jp/campuslife/health.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "Student counselling room (学生相談室)",
+    "category": "health",
+    "summary": "Confidential counselling with counsellors on mental health and student-life worries.",
+    "who": "All students",
+    "how": "Contact the student counselling room.",
+    "limits": "Family members and staff may consult only about a student.",
+    "source": "http://www.budo-u.ac.jp/campuslife/health.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/international-university-of-health-and-welfare.toml",
+  "name": "International University of Health and Welfare",
+  "country": "JP",
+  "website": "http://www.iuhw.ac.jp/",
+  "offers": [
+   {
+    "name": "Inter-campus book delivery (図書取寄せ)",
+    "category": "library",
+    "summary": "Students can have books held at other campus libraries sent to their own campus library free of charge.",
+    "who": "Students",
+    "how": "Ask your own campus library to request the book",
+    "limits": "Only books held at other campus or hospital libraries",
+    "source": "https://lib.g.iuhw.ac.jp/%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "books-library"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/international-university-of-japan.toml",
+  "name": "International University of Japan",
+  "country": "JP",
+  "website": "http://www.iuj.ac.jp/",
+  "offers": [
+   {
+    "name": "Inter-Library Loan",
+    "category": "library",
+    "summary": "Borrow books the MLIC does not own from other Japanese libraries.",
+    "who": "Students",
+    "how": "Submit an Inter Library Loan request through the MLIC online catalogue.",
+    "limits": "Up to 3 items per term are free; from the 4th volume shipping costs 500 yen per volume.",
+    "source": "https://www.iuj.ac.jp/library/services/loaner/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "books-library"
+    ]
+   },
+   {
+    "name": "MLIC e-journals and e-books",
+    "category": "library",
+    "summary": "Free online access to e-journals, e-books and world economic statistics through the library databases.",
+    "who": "IUJ students, faculty and staff",
+    "how": "Use the MLIC databases online from the library information page.",
+    "limits": "Online access through the library's databases.",
+    "source": "https://www.iuj.ac.jp/library/information/information.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "books-library"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/iwate-prefectural-university.toml",
+  "name": "Iwate Prefectural University",
+  "country": "JP",
+  "website": "http://www.iwate-pu.ac.jp/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft 365 installed free after enrolment, including Word, Excel and PowerPoint.",
+    "who": "Enrolled students",
+    "how": "Install following the guidance at new-student orientation",
+    "limits": "Usable only while enrolled",
+    "source": "https://www.iwate-pu.ac.jp/life/information/laptop",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Antivirus software (ウイルス対策ソフト)",
+    "category": "software",
+    "summary": "Antivirus software installed free after enrolment, alongside Microsoft 365.",
+    "who": "Enrolled students",
+    "how": "Install following the guidance at new-student orientation",
+    "limits": "Usable only while enrolled",
+    "source": "https://www.iwate-pu.ac.jp/life/information/laptop",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/jikei-university-school-of-medicine.toml",
+  "name": "Jikei University School of Medicine",
+  "country": "JP",
+  "website": "http://www.jikei.ac.jp/",
+  "offers": [
+   {
+    "name": "Student counselling room (学生相談室)",
+    "category": "health",
+    "summary": "Counselling for students, with no consultation fee, and a doctor referral if wanted.",
+    "who": "Students (Kokuryo campus, medicine and nursing)",
+    "how": "Set a meeting time with the counselling room",
+    "limits": "About 50 minutes per session; mainly in person",
+    "source": "https://www.jikei.ac.jp/university/student-support-counselingroom/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/kanagawa-university.toml",
+  "name": "Kanagawa University",
+  "country": "JP",
+  "website": "http://www.kanagawa-u.ac.jp/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Office apps and other Microsoft 365 services, including OneDrive, through the JINDAI account.",
+    "who": "Students and staff, while enrolled or employed",
+    "how": "Sign in with your JINDAI account and set up multi-factor authentication",
+    "limits": "Only while enrolled or employed; after graduation only email remains",
+    "source": "https://mns.kanagawa-u.ac.jp/microsoft365.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/kansai-university-of-international-studies.toml",
+  "name": "Kansai University of International Studies",
+  "country": "JP",
+  "website": "http://www.kuins.ac.jp/",
+  "offers": [
+   {
+    "name": "Student counselling room (学生相談室)",
+    "category": "health",
+    "summary": "Counsellors help students sort out worries face-to-face; appointments can be made in advance.",
+    "who": "Students",
+    "how": "Visit the counselling room on the 3rd floor of Building 5 or book ahead.",
+    "limits": "Opening days change in long holidays; email is for enquiries only.",
+    "source": "https://www.kuins.ac.jp/campuslife/support/counseling.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/keisen-university.toml",
+  "name": "Keisen University",
+  "country": "JP",
+  "website": "http://www.keisen.ac.jp/",
+  "offers": [
+   {
+    "name": "Japanese teaching exam prep course (対策講座)",
+    "category": "learning",
+    "summary": "Free preparation course for the Japanese-language teaching qualification exam, run by the college.",
+    "who": "Students",
+    "limits": "The exam is hard (pass rate about 28%)",
+    "source": "https://www.keisen.ac.jp/career/license/japanese/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "help-with-classes"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/kinjo-gakuin-university.toml",
+  "name": "Kinjo Gakuin University",
+  "country": "JP",
+  "website": "http://www.kinjo-u.ac.jp/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft 365 Office apps, provided free to students after they enrol at the university.",
+    "who": "Students",
+    "how": "Use the school Microsoft 365 account after enrolment",
+    "limits": "Free until graduation",
+    "source": "https://www.kinjo-u.ac.jp/ja/campus-life/laptop/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "K Drive (Google Drive)",
+    "category": "storage",
+    "summary": "Google Drive cloud storage through the school account, provided free to students.",
+    "who": "Students",
+    "how": "Log in with the school account after enrolment",
+    "limits": "Free until graduation",
+    "source": "https://www.kinjo-u.ac.jp/ja/campus-life/laptop/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/kitami-institute-of-technology.toml",
+  "name": "Kitami Institute of Technology",
+  "country": "JP",
+  "website": "http://www.kitami-it.ac.jp/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Office apps (Word, Excel, PowerPoint) and Microsoft cloud services, provided free under the university's licence.",
+    "who": "Students and staff with a university email",
+    "how": "Sign in at the Microsoft 365 Education portal with the university email; download Office from the portal.",
+    "limits": "Office can be installed on up to 5 personal devices; all data is deleted when the account is removed after graduation.",
+    "source": "https://www.cc.kitami-it.ac.jp/ms365edu/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/kobe-city-university-of-foreign-studies.toml",
+  "name": "Kobe City University of Foreign Studies",
+  "country": "JP",
+  "website": "https://www.kobe-cufs.ac.jp/",
+  "offers": [
+   {
+    "name": "Counselling (カウンセリング)",
+    "category": "health",
+    "summary": "Free counselling for students, in person, by Zoom or by phone; sessions last 45 minutes and can be repeated.",
+    "who": "Students (parents may also consult)",
+    "how": "Book an appointment in advance; same-day slots may be available",
+    "limits": "First visit is best in person; the university may contact family in emergencies",
+    "source": "https://www.kobe-cufs.ac.jp/campuslife/consultation/consultation.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/kobe-design-university.toml",
+  "name": "Kobe Design University",
+  "country": "JP",
+  "website": "http://www.kobe-du.ac.jp/",
+  "offers": [
+   {
+    "name": "Annual health checkup (定期健康診断)",
+    "category": "health",
+    "summary": "Free health checkup held every early April, required for students and needed for the job-hunting health certificate.",
+    "who": "Students",
+    "how": "Attend the checkup held each early April",
+    "limits": "Attendance required; no health certificate without it",
+    "source": "https://www.kobe-du.ac.jp/support/campuslife/health/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/kogakkan-university.toml",
+  "name": "Kogakkan University",
+  "country": "JP",
+  "website": "http://www.kogakkan-u.ac.jp/",
+  "offers": [
+   {
+    "name": "Student counselling room (学生相談室)",
+    "category": "health",
+    "summary": "Psychological counselling with professional counsellors for study, life and other worries; one-to-one, group or with family.",
+    "who": "Students",
+    "how": "Visit the student counselling room or talk to a counsellor.",
+    "source": "https://www.kogakkan-u.ac.jp/campuslife/counseling.php",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/komazawa-university.toml",
+  "name": "Komazawa University",
+  "country": "JP",
+  "website": "http://www.komazawa-u.ac.jp/",
+  "offers": [
+   {
+    "name": "Sanitary products (OiTr dispensers)",
+    "category": "health",
+    "summary": "Free sanitary napkins from dispensers in campus toilets, received by holding a free app over the dispenser.",
+    "who": "Students, staff and visitors",
+    "how": "Hold the free OiTr app over the dispenser",
+    "limits": "Dispensers in 24 private toilets at Komazawa campus",
+    "source": "https://www.komazawa-u.ac.jp/campuslife/student-life-support/oitr.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "Student counselling room (学生相談室)",
+    "category": "health",
+    "summary": "Free counselling at the student counselling room, by walk-in, phone or email.",
+    "who": "Komazawa students, their parents and staff",
+    "how": "Walk in during opening hours, or call or email",
+    "limits": "Second and later visits usually by appointment",
+    "source": "https://www.komazawa-u.ac.jp/campuslife/student-life-support/consultation-method/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/kurashiki-university-of-science-and-the-arts.toml",
+  "name": "Kurashiki University of Science and the Arts",
+  "country": "JP",
+  "website": "http://www.kusa.ac.jp/",
+  "offers": [
+   {
+    "name": "University bus (Kurashiki)",
+    "category": "transport",
+    "summary": "Free university-only shuttle bus for students on orientation days and class days, on set routes.",
+    "who": "Students (show student ID)",
+    "how": "Show your student ID to the driver when boarding",
+    "limits": "Not run on makeup or closed days; routes and times vary",
+    "source": "https://www.kusa.ac.jp/about-university/access/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "getting-around"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/kwansei-gakuin-university.toml",
+  "name": "Kwansei Gakuin University",
+  "country": "JP",
+  "website": "http://www.kwansei.ac.jp/",
+  "offers": [
+   {
+    "name": "IELTS preparation course (IELTS無料対策講座)",
+    "category": "learning",
+    "summary": "A free IELTS test-prep course taught by professional instructors through the international education centre.",
+    "who": "Students",
+    "how": "Watch for course notices on kwic; selected applicants are notified",
+    "limits": "Only the selected participants get a place",
+    "source": "https://ciec.kwansei.ac.jp/abroad/preparation/english-support/free-courses",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "help-with-classes"
+    ]
+   },
+   {
+    "name": "Exam practice book loan (問題集の貸出)",
+    "category": "library",
+    "summary": "Students can borrow practice books for foreign-language proficiency tests at no cost.",
+    "who": "Students",
+    "how": "Ask at the Language Education Research Centre AV room (Nishinomiya Kamigahara, G building 1F)",
+    "source": "https://ciec.kwansei.ac.jp/abroad/preparation/english-support/free-courses",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "help-with-classes",
+     "books-library"
+    ]
+   },
+   {
+    "name": "BiZCAFE free drinks (ビズカフェ)",
+    "category": "food",
+    "summary": "Kobe Sanda students get free drinks at BiZCAFE when they bring the campus-only original bottle.",
+    "who": "Students at the Kobe Sanda campus",
+    "how": "Bring the campus-only original bottle to the cafe",
+    "limits": "Kobe Sanda campus students; original bottle required",
+    "source": "https://www.kwansei.ac.jp/campuslife/dininghall_shop.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "food"
+    ]
+   },
+   {
+    "name": "Student counselling (学生支援相談室)",
+    "category": "health",
+    "summary": "Psychological counselling for student life problems, plus a free law consultation, all at no cost.",
+    "who": "Students",
+    "how": "Contact the Student Support Counselling Room",
+    "source": "https://www.kwansei.ac.jp/campuslife/counseling.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "TOEFL ITP (free test)",
+    "category": "learning",
+    "summary": "Students can take the TOEFL ITP test for free, listed with English e-learning materials.",
+    "who": "Students",
+    "how": "Ask the language education office about the test schedule",
+    "source": "https://www.kwansei.ac.jp/campuslife/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "help-with-classes"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/kyoritsu-women-s-university.toml",
+  "name": "Kyoritsu Women's University",
+  "country": "JP",
+  "website": "http://www.kyoritsu-wu.ac.jp/",
+  "offers": [
+   {
+    "name": "E-learning English course (e-learning 英語塾)",
+    "category": "learning",
+    "summary": "Free English courses sent through kyonet, with weekly quizzes and a completion certificate.",
+    "who": "Students who ask to join",
+    "how": "Students who want it can sign up; sign-up details are not on the page.",
+    "limits": "No academic credit; 6-8 lessons per half-year, 2 courses a year.",
+    "source": "http://www.kyoritsu-wu.ac.jp/about/effort/it-support.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "help-with-classes"
+    ]
+   },
+   {
+    "name": "Resume and envelope (履歴書・自己紹介書)",
+    "category": "career",
+    "summary": "Free resume and self-introduction forms and envelopes from the Career Center for job hunting.",
+    "who": "Students",
+    "how": "Pick up at the Career Center; the forms can also be downloaded.",
+    "limits": "Other documents such as certificates cost money.",
+    "source": "http://www.kyoritsu-wu.ac.jp/career/message/students/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "job-hunting"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/kyoto-city-university-of-arts.toml",
+  "name": "Kyoto City University of Arts",
+  "country": "JP",
+  "website": "http://www.kcua.ac.jp/",
+  "offers": [
+   {
+    "name": "Student counselling room (学生相談室)",
+    "category": "health",
+    "summary": "Counselling with a professional counsellor on study, future and relationship worries, kept private.",
+    "who": "Students",
+    "how": "Book through the health room (保健室); individual or group sessions are possible.",
+    "limits": "Booking is normally required; counselling runs 3 days a week.",
+    "source": "https://www.kcua.ac.jp/student/campus/advise/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/kyoto-notre-dame-university.toml",
+  "name": "Kyoto Notre Dame University",
+  "country": "JP",
+  "website": "https://www.notredame.ac.jp/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft 365 apps such as Word, Excel and PowerPoint, free for students so there is no need to buy them.",
+    "who": "Students",
+    "how": "Instructions are given after enrolment.",
+    "source": "https://www.notredame.ac.jp/education/technology/dx/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Printing service (印刷サービス)",
+    "category": "printing",
+    "summary": "Printing service that the university offers free of charge on campus.",
+    "who": "Students",
+    "source": "https://www.notredame.ac.jp/education/technology/dx/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "printing"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/kyoto-prefectural-university-of-medicine.toml",
+  "name": "Kyoto Prefectural University of Medicine",
+  "country": "JP",
+  "website": "http://www.kpu-m.ac.jp/",
+  "offers": [
+   {
+    "name": "Book loans from Kyoto public libraries",
+    "category": "library",
+    "summary": "Books from Kyoto public libraries are brought to the university library free of charge, so students can borrow them.",
+    "who": "Students and staff of Kyoto Prefectural University of Medicine (not alumni or general users)",
+    "how": "Request the book through the library and collect it at the university library counter.",
+    "limits": "Up to 5 books per person, including in-library loans; pick-up only at the library counter; some libraries excluded.",
+    "source": "https://www.kpu-m.ac.jp/k/library/webservice/k-libnet.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "books-library"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/kyoto-prefectural-university.toml",
+  "name": "Kyoto Prefectural University",
+  "country": "JP",
+  "website": "http://www.kpu.ac.jp/",
+  "offers": [
+   {
+    "name": "Counselling (学生相談室)",
+    "category": "health",
+    "summary": "Confidential counselling by specialist counsellors and psychiatrists for student problems.",
+    "who": "Students",
+    "how": "Visit the student counselling room or contact it through the link on the page",
+    "source": "https://www.kpu.ac.jp/campus-life/support/counseling/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/kyoto-seika-university.toml",
+  "name": "Kyoto Seika University",
+  "country": "JP",
+  "website": "http://www.kyoto-seika.ac.jp/",
+  "offers": [
+   {
+    "name": "Adobe software",
+    "category": "software",
+    "summary": "Adobe software lent by the university that students can use at no cost, listed on the campus life page.",
+    "who": "Students",
+    "how": "Find it in the university-lent software list on the campus life page",
+    "source": "https://www.kyoto-seika.ac.jp/campuslife/index.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "design-media"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/kyushu-dental-university.toml",
+  "name": "Kyushu Dental University",
+  "country": "JP",
+  "website": "http://www.kyu-dent.ac.jp/",
+  "offers": [
+   {
+    "name": "Laptop loan for remote classes (遠隔授業のためのパソコン無償貸与制度)",
+    "category": "hardware",
+    "summary": "Free loan of a laptop to students who cannot get one in time for online classes for financial or other reasons.",
+    "who": "Students who lack a laptop for remote classes",
+    "how": "Apply through the Student Support Office; the 2026 call is posted on Moodle.",
+    "limits": "Meant for students who cannot quickly secure their own laptop; funded by a Fukuoka prefecture grant.",
+    "source": "https://www.kyu-dent.ac.jp/campuslife/expenses/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "laptops-equipment"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/meiji-university-of-integrative-medicine.toml",
+  "name": "Meiji University of Integrative Medicine",
+  "country": "JP",
+  "website": "http://www.meiji-u.ac.jp/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Latest Office apps (Word, Excel and more) free to enrolled students under the university licence, including on personal devices.",
+    "who": "Enrolled students",
+    "how": "Install Office on your own PC, tablet or smartphone under the university licence.",
+    "limits": "Only while enrolled at the university.",
+    "source": "https://www.meiji-u.ac.jp/campuslife/study_support/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/meiji-university.toml",
+  "name": "Meiji University",
+  "country": "JP",
+  "website": "http://www.meiji.ac.jp/",
+  "offers": [
+   {
+    "name": "Kanagawa university shared library pass (共通閲覧証)",
+    "category": "library",
+    "summary": "A pass that lets students use the libraries of other Kanagawa university libraries, issued at the Ikuta library.",
+    "who": "Students of the Science & Technology and Agriculture faculties at Ikuta",
+    "how": "Fill in the form at the Ikuta library reference desk and show your student card",
+    "limits": "Valid only within the fiscal year of issue",
+    "source": "https://www.meiji.ac.jp/library/use/otherlibraries.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "books-library"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/meikai-university.toml",
+  "name": "Meikai University",
+  "country": "JP",
+  "website": "http://www.meikai.ac.jp/",
+  "offers": [
+   {
+    "name": "Student counselling (学生相談)",
+    "category": "health",
+    "summary": "Free counselling for students at the Urayasu campus, with family or teachers on request.",
+    "who": "Enrolled students and their parents or guardians",
+    "how": "Book in advance; phone or Zoom remote sessions are available on request.",
+    "limits": "Opening hours are 9:00-17:00 in holidays and the room opens on irregular days, so contact first. Content is kept confidential.",
+    "source": "https://www.meikai.ac.jp/campuslife/urayasu-support/gakuseisoudan/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/mejiro-university.toml",
+  "name": "Mejiro University",
+  "country": "JP",
+  "website": "http://www.mejiro.ac.jp/",
+  "offers": [
+   {
+    "name": "Counselling (相談)",
+    "category": "health",
+    "summary": "Confidential counselling interviews for students, free of charge.",
+    "who": "Students",
+    "how": "Book by phone, email or in person; reception Mon-Fri 10:00-18:00",
+    "limits": "Interviews are by appointment in principle",
+    "source": "https://www.mejiro.ac.jp/univ/campuslife/shinjuku/support/counselling/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/mimasaka-university.toml",
+  "name": "Mimasaka University",
+  "country": "JP",
+  "website": "https://www.mimasaka.jp/",
+  "offers": [
+   {
+    "name": "Vegetable stand (無料野菜スタンド)",
+    "category": "food",
+    "summary": "Fresh vegetables donated free by staff, alumni and local people are set out in the main building corridor.",
+    "who": "Students",
+    "how": "Take vegetables from the stand in the main building corridor",
+    "limits": "Donated produce; amounts vary",
+    "source": "https://mimasaka.jp/campus/vegetable/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "food"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/miyagi-gakuin-women-s-university.toml",
+  "name": "Miyagi Gakuin Women's University",
+  "country": "JP",
+  "website": "http://www.mgu.ac.jp/",
+  "offers": [
+   {
+    "name": "Miyagi Museum of Art (campus members)",
+    "category": "culture",
+    "summary": "Free entry to the permanent exhibition at the Miyagi Museum of Art for students who show their student ID.",
+    "who": "Students (show student ID)",
+    "how": "Show your student ID at the museum reception.",
+    "limits": "Special exhibitions are half price, not free; day tickets only.",
+    "source": "https://www.mgu.ac.jp/campus/campuslife/campus_members/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "design-media",
+     "writing-languages-humanities",
+     "fun-culture"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/nagano-university.toml",
+  "name": "Nagano University",
+  "country": "JP",
+  "website": "http://www.nagano.ac.jp/",
+  "offers": [
+   {
+    "name": "Student counselling (学生相談)",
+    "category": "health",
+    "summary": "Free counselling for students at Nagano University. Family members of enrolled students can also use it with the student's consent.",
+    "who": "Enrolled students (undergraduate and graduate)",
+    "how": "Book in advance, weekdays 9:00 to 17:00 (last booking 15:30).",
+    "limits": "Appointment only; closed on weekends and public holidays",
+    "source": "https://www.nagano.ac.jp/campus_life/support/counseling/index.php",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/nagoya-city-university.toml",
+  "name": "Nagoya City University",
+  "country": "JP",
+  "website": "http://www.nagoya-cu.ac.jp/",
+  "offers": [
+   {
+    "name": "Tokugawa Art Museum free entry (徳川美術館)",
+    "category": "culture",
+    "summary": "Free entry to Tokugawa Art Museum for Nagoya City University students who show their student card.",
+    "who": "Nagoya City University students",
+    "how": "Show your student card at the museum",
+    "source": "https://www.nagoya-cu.ac.jp/education/campus-life/museum/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "design-media",
+     "writing-languages-humanities",
+     "fun-culture"
+    ]
+   },
+   {
+    "name": "Nagoya City Art Museum free entry (名古屋市美術館)",
+    "category": "culture",
+    "summary": "Free entry to Nagoya City Art Museum for Nagoya City University students who show their student card.",
+    "who": "Nagoya City University students",
+    "how": "Show your student card at the entrance",
+    "source": "https://www.nagoya-cu.ac.jp/education/campus-life/museum/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "design-media",
+     "writing-languages-humanities",
+     "fun-culture"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/nagoya-institute-of-technology.toml",
+  "name": "Nagoya Institute of Technology",
+  "country": "JP",
+  "website": "http://www.nitech.ac.jp/",
+  "offers": [
+   {
+    "name": "Student consultation room (学生なんでも相談室)",
+    "category": "health",
+    "summary": "Free counselling on any student concern, with confidentiality.",
+    "who": "Students",
+    "how": "Book by phone, email or at window 5 on the 1st floor of building 19.",
+    "limits": "Booking first. Evening students may get adjusted times.",
+    "source": "https://www.nitech.ac.jp/campus/counsel/all.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "Loan of assistive devices (Roger NeckLoop)",
+    "category": "hardware",
+    "summary": "Free loan of a Roger NeckLoop listening device for hearing aid and implant users, plus other listed items.",
+    "who": "Students",
+    "how": "Ask at the Student Consultation Room.",
+    "source": "https://www.nitech.ac.jp/campus/counsel/all_rental.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "laptops-equipment"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/nagoya-university-of-commerce-and-business.toml",
+  "name": "Nagoya University of Commerce and Business",
+  "country": "JP",
+  "website": "http://www.nucba.ac.jp/",
+  "offers": [
+   {
+    "name": "MacBook Neo",
+    "category": "hardware",
+    "summary": "A laptop given free to incoming students, chosen by the school each year.",
+    "who": "First-year students",
+    "how": "Given to incoming students; see the IT page for details.",
+    "limits": "Model and specs may change without notice.",
+    "source": "https://www.nucba.ac.jp/it/it.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "laptops-equipment"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft office applications are also given free together with the laptop.",
+    "who": "First-year students",
+    "how": "Included with the free laptop.",
+    "limits": "Product line may change without notice.",
+    "source": "https://www.nucba.ac.jp/it/it.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/nagoya-university-of-economics.toml",
+  "name": "Nagoya University of Economics",
+  "country": "JP",
+  "website": "http://www.nagoya-ku.ac.jp/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft 365 Office apps that enrolled students can install for free and keep up to date.",
+    "who": "Enrolled regular students (正科生)",
+    "how": "Sign in to Microsoft 365 with the account from the orientation paper and download the apps.",
+    "limits": "Only regular students (正科生) can download the apps; account details come on the orientation paper.",
+    "source": "http://www.nagoya-ku.ac.jp/visitor/students/online/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Counselling (学生相談室)",
+    "category": "health",
+    "summary": "Student counselling room: students can book a free consultation in person, by phone or by email.",
+    "who": "Students",
+    "how": "Visit the counselling room in person, call the direct line or book by email.",
+    "limits": "Privacy is kept, except where keeping it would clearly harm the person who came for advice.",
+    "source": "http://www.nagoya-ku.ac.jp/support/counseling/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/nagoya-university.toml",
+  "name": "Nagoya University",
+  "country": "JP",
+  "website": "http://www.nagoya-u.ac.jp/",
+  "offers": [
+   {
+    "name": "Tokugawa Art Museum free entry (徳川美術館)",
+    "category": "culture",
+    "summary": "Free entry to Tokugawa Art Museum and Hojo Bunko exhibition rooms for students who show a student card.",
+    "who": "Students and staff (incl. trainees and auditors)",
+    "how": "Show your student card at the museum",
+    "source": "https://www.nagoya-u.ac.jp/academics/campuslife/membership/index.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "design-media",
+     "writing-languages-humanities",
+     "fun-culture"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/naragakuen-university.toml",
+  "name": "Naragakuen University",
+  "country": "JP",
+  "website": "https://www.naragakuen-u.jp/",
+  "offers": [
+   {
+    "name": "Loans from Nara Prefectural Library",
+    "category": "library",
+    "summary": "Through an agreement with the Nara Prefectural Library, university members can borrow its books at no cost.",
+    "who": "Students and staff",
+    "how": "Ask at the library counter.",
+    "limits": "Other loans and copies cost postage and copy fees paid by the user.",
+    "source": "https://www.naragakuen-u.jp/campus/library/guide.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "books-library"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/national-institute-of-fitness-and-sports-kanoya.toml",
+  "name": "National Institute of Fitness and Sports Kanoya",
+  "country": "JP",
+  "website": "http://www.nifs-k.ac.jp/",
+  "offers": [
+   {
+    "name": "Counselling (Student Support Office)",
+    "category": "other",
+    "summary": "Consultations at the Student Support Office are free of charge.",
+    "who": "Students of the university (families and staff may consult about a student)",
+    "how": "Contact the Student Affairs section or the Student Support Office.",
+    "source": "https://www.nifs-k.ac.jp/campus-life/student-support/student-support-office/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/niigata-university-of-international-and-information-studies.toml",
+  "name": "Niigata University of International and Information Studies",
+  "country": "JP",
+  "website": "http://www.nuis.ac.jp/",
+  "offers": [
+   {
+    "name": "Nikkei Asia",
+    "category": "news",
+    "summary": "English-language Asian news site that the library provides; free to read anywhere once you register a personal account.",
+    "who": "Students (school library users)",
+    "how": "Register a personal account through the library page link",
+    "limits": "Personal account registration is required from 7 Sep 2026",
+    "source": "https://cc.nuis.ac.jp/library/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "writing-languages-humanities"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/niigata-university.toml",
+  "name": "Niigata University",
+  "country": "JP",
+  "website": "http://www.niigata-u.ac.jp/",
+  "offers": [
+   {
+    "name": "MATLAB",
+    "category": "software",
+    "summary": "Campus-wide licence for MATLAB, Simulink and 100+ add-ons, usable on any device for coursework and research.",
+    "who": "Niigata University students and staff",
+    "how": "Create a MathWorks account on the university MATLAB portal with a university email",
+    "limits": "Only while the university email works; ends after graduation or leaving. Coursework and research use only.",
+    "source": "https://www.cais.niigata-u.ac.jp/service/software/matlab/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "RoadRunner",
+    "category": "software",
+    "summary": "Software included in the MATLAB campus-wide licence, free for university members.",
+    "who": "Niigata University members (students and staff)",
+    "how": "Send your university email and full name in Japanese and English to the university contact",
+    "limits": "Not linked automatically like MATLAB; the licence administrator grants it manually",
+    "source": "https://www.cais.niigata-u.ac.jp/service/software/matlab/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/nippon-bunri-university.toml",
+  "name": "Nippon Bunri University",
+  "country": "JP",
+  "website": "http://www.nbu.ac.jp/",
+  "offers": [
+   {
+    "name": "University school bus (大学スクールバス)",
+    "category": "transport",
+    "summary": "Free university school bus and station shuttle, timed to lecture hours.",
+    "who": "Students attending lectures",
+    "how": "Board at the listed stops; see the access page.",
+    "limits": "Not on Saturdays, Sundays, public holidays or during university breaks.",
+    "source": "https://www.nbu.ac.jp/access/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "getting-around"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/okayama-university.toml",
+  "name": "Okayama University",
+  "country": "JP",
+  "website": "http://www.okayama-u.ac.jp/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Students can install Microsoft Office apps such as Word, Excel and PowerPoint on their own computer at no cost.",
+    "who": "Students",
+    "how": "Install on your own PC; see the university IT centre page for details",
+    "limits": "Free while enrolled; Windows upgrade versions provided",
+    "source": "http://www.okayama-u.ac.jp/tp/life/softwareteikyo.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Virus Buster (ウイルスバスター)",
+    "category": "software",
+    "summary": "Students can install Trend Micro's Virus Buster antivirus on their own devices at no cost.",
+    "who": "Students",
+    "how": "Install on your own devices; see the university IT centre page",
+    "limits": "Up to 3 devices; free while enrolled",
+    "source": "http://www.okayama-u.ac.jp/tp/life/softwareteikyo.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/osaka-institute-of-technology.toml",
+  "name": "Osaka Institute of Technology",
+  "country": "JP",
+  "website": "http://www.oit.ac.jp/",
+  "offers": [
+   {
+    "name": "Psychological counselling (カウンセリング)",
+    "category": "health",
+    "summary": "Free counselling with a clinical psychologist, with confidentiality.",
+    "who": "Students",
+    "how": "Contact the university counselling service (072-866-5301).",
+    "limits": "About 45 minutes per session. Ongoing sessions possible.",
+    "source": "https://www.oit.ac.jp/gakusei/counseling.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/osaka-sangyo-university.toml",
+  "name": "Osaka Sangyo University",
+  "country": "JP",
+  "website": "http://www.osaka-sandai.ac.jp/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Office 365 apps such as Word, Excel and PowerPoint, installed on up to 5 personal devices.",
+    "who": "Enrolled students",
+    "how": "No application needed. Sign up at the Office365 site with your student main email address.",
+    "limits": "Only while enrolled; uninstall after graduation. Access works on Windows only.",
+    "source": "http://wr19.osaka-sandai.ac.jp/cnt/soft/MS27_EESoffice365.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/osaka-university-of-economics.toml",
+  "name": "Osaka University of Economics",
+  "country": "JP",
+  "website": "http://www.osaka-ue.ac.jp/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft 365 desktop and mobile apps that students can install on personal devices at no cost.",
+    "who": "Enrolled students and staff",
+    "how": "Sign in to KVC, then download the Microsoft 365 apps.",
+    "limits": "Up to 5 personal devices; latest version only; ends when you leave the university. New students from 1 April.",
+    "source": "https://www.osaka-ue.ac.jp:443/profile/jyohou/jcenter/guide1/office.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/otsuma-women-s-university.toml",
+  "name": "Otsuma Women's University",
+  "country": "JP",
+  "website": "https://www.otsuma.ac.jp/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft 365 is provided free during enrollment and can be installed on personal devices.",
+    "who": "Enrolled students",
+    "how": "Install on your own devices; ask the ICT desk at your campus for setup help",
+    "limits": "Free only while enrolled",
+    "source": "https://www.otsuma.ac.jp/campuslife/supports/it/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/reitaku-university.toml",
+  "name": "Reitaku University",
+  "country": "JP",
+  "website": "http://www.reitaku-u.ac.jp/",
+  "offers": [
+   {
+    "name": "Counselling (カウンセリング)",
+    "category": "health",
+    "summary": "Counselling sessions of about 30 to 50 minutes, in person, by phone, by video call or by letter.",
+    "who": "Students",
+    "how": "Book by phone, email or at reception, or through the student application form",
+    "limits": "Usually about 30 to 50 minutes per session; serious crisis cases may be handled differently",
+    "source": "https://www.reitaku-u.ac.jp/campuslife/support/counselling/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/saga-university.toml",
+  "name": "Saga University",
+  "country": "JP",
+  "website": "http://www.saga-u.ac.jp/",
+  "offers": [
+   {
+    "name": "OneDrive",
+    "category": "storage",
+    "summary": "Microsoft cloud file storage, free for students and staff through the university Microsoft 365 account.",
+    "who": "Students and staff",
+    "how": "Sign in to the Microsoft 365 portal with the university account.",
+    "source": "https://www.cc.saga-u.ac.jp/use/microsoft",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/saitama-prefectural-university.toml",
+  "name": "Saitama Prefectural University",
+  "country": "JP",
+  "website": "http://www.spu.ac.jp/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Latest Word, Excel, PowerPoint and other Office apps, free to use for enrolled students.",
+    "who": "Enrolled students",
+    "how": "Sign in with the school Microsoft 365 account and install Microsoft 365 Apps",
+    "limits": "Only while enrolled; up to 5 PCs/Macs, 5 tablets and 5 phones per person",
+    "source": "https://www.spu.ac.jp/student/tabid419.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/sanyo-gakuen-university.toml",
+  "name": "Sanyo Gakuen University",
+  "country": "JP",
+  "website": "http://www.sguc.ac.jp/",
+  "offers": [
+   {
+    "name": "Okayama Korakuen (岡山後楽園)",
+    "category": "culture",
+    "summary": "Students show their student ID to enter the Okayama Korakuen garden for free under the campus members scheme.",
+    "who": "Students",
+    "how": "Show your student ID at the entrance",
+    "source": "https://www.sguc.ac.jp/student/lifesupport/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "fun-culture"
+    ]
+   },
+   {
+    "name": "Okayama Prefectural Museum of Art (岡山県立美術館)",
+    "category": "culture",
+    "summary": "Students show their student ID to enter the Okayama Prefectural Museum of Art for free under the campus members scheme.",
+    "who": "Students",
+    "how": "Show your student ID at the entrance",
+    "source": "https://www.sguc.ac.jp/student/lifesupport/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "design-media",
+     "writing-languages-humanities",
+     "fun-culture"
+    ]
+   },
+   {
+    "name": "Okayama Prefectural Museum (岡山県立博物館)",
+    "category": "culture",
+    "summary": "Students show their student ID to enter the Okayama Prefectural Museum for free under the campus members scheme.",
+    "who": "Students",
+    "how": "Show your student ID at the entrance",
+    "source": "https://www.sguc.ac.jp/student/lifesupport/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "writing-languages-humanities",
+     "fun-culture"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/sapporo-gakuin-university.toml",
+  "name": "Sapporo Gakuin University",
+  "country": "JP",
+  "website": "http://www.sgu.ac.jp/",
+  "offers": [
+   {
+    "name": "Student counselling room (学生相談室)",
+    "category": "health",
+    "summary": "Counselling at the student counselling room, free of charge for students.",
+    "who": "Students",
+    "how": "Contact the student counselling room.",
+    "source": "https://www.sgu.ac.jp:443/campuslife/counseling-room-2.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/sapporo-university.toml",
+  "name": "Sapporo University",
+  "country": "JP",
+  "website": "http://www.sapporo-u.ac.jp/",
+  "offers": [
+   {
+    "name": "Learning support centre SULAC (スーラック)",
+    "category": "learning",
+    "summary": "Free one-to-one academic support: basic study skills plus help for teacher, civil service and job exams.",
+    "who": "Students",
+    "source": "https://www.sapporo-u.ac.jp/campuslife/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "help-with-classes"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/seijo-university.toml",
+  "name": "Seijo University",
+  "country": "JP",
+  "website": "http://www.seijo.ac.jp/",
+  "offers": [
+   {
+    "name": "University health room (大学保健室)",
+    "category": "health",
+    "summary": "Campus health room where all services are free, including nurse health consultations.",
+    "who": "Students",
+    "how": "Walk in to the health room on the 1st floor of Building 1.",
+    "limits": "Scheduled nurse hours on 2nd and 4th Tuesdays 13:00-15:00; other times also accepted.",
+    "source": "https://www.seijo.ac.jp/students/campus-life/medical-service/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "Student legal consultation (学生法律相談)",
+    "category": "other",
+    "summary": "Free legal advice by email or in person, arranged with a partner law firm, for personal legal problems.",
+    "who": "Students",
+    "how": "Contact through the student services office (see the page).",
+    "limits": "Personal legal problems only.",
+    "source": "https://www.seijo.ac.jp/students/campus-life/law-service/index.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "legal-tax-money"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/soka-university.toml",
+  "name": "Soka University",
+  "country": "JP",
+  "website": "http://www.soka.ac.jp/",
+  "offers": [
+   {
+    "name": "Regular student health check (定期健康診断)",
+    "category": "health",
+    "summary": "Yearly student health check-up at the Health Center, provided free of charge.",
+    "who": "Students",
+    "how": "Register the health check in advance on the portal and bring your student card and black pen.",
+    "limits": "Only once a year. If you cannot attend the scheduled check, a paid outside clinic visit is needed.",
+    "source": "https://www.soka.ac.jp/campuslife/healthcenter/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/sonoda-women-s-university.toml",
+  "name": "Sonoda Women's University",
+  "country": "JP",
+  "website": "http://www.sonoda-u.ac.jp/",
+  "offers": [
+   {
+    "name": "Student counselling room (学生相談室)",
+    "category": "health",
+    "summary": "Private counselling with professional counsellors, in person, by phone or by letter, over several sessions if needed.",
+    "who": "Students (parents can also consult)",
+    "how": "Contact the student counselling room directly",
+    "source": "http://www.sonoda-u.ac.jp/campuslife/student-counseling-center.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/surugadai-university.toml",
+  "name": "Surugadai University",
+  "country": "JP",
+  "website": "http://www.surugadai.ac.jp/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft Office apps (Word, Excel, PowerPoint, Teams) free for students at home.",
+    "who": "Regular undergraduate and graduate students",
+    "how": "Sign in at office.com with your university email and password, then install the apps.",
+    "limits": "Up to 5 devices per person. Use ends when you leave the university.",
+    "source": "https://www.surugadai.ac.jp/student.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Adobe Creative Cloud",
+    "category": "software",
+    "summary": "Adobe apps (PDF, photo and video editing) free for students on personal devices.",
+    "who": "Students and staff",
+    "how": "Fill in the Adobe use application form (Google Form) linked on the university site.",
+    "limits": "Personal-device use needs an application and must meet set conditions. Also on campus PCs.",
+    "source": "https://www.surugadai.ac.jp/student.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "design-media"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/takasaki-city-university-of-economics.toml",
+  "name": "Takasaki City University of Economics",
+  "country": "JP",
+  "website": "http://www.tcue.ac.jp/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "The university began giving Office software free to all students in 2018, according to its IT history page.",
+    "who": "All students",
+    "source": "https://www2.tcue.ac.jp/jouhou/leafpage/536.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/takushoku-university.toml",
+  "name": "Takushoku University",
+  "country": "JP",
+  "website": "http://www.takushoku-u.ac.jp/",
+  "offers": [
+   {
+    "name": "Zoom (education licence)",
+    "category": "software",
+    "summary": "Zoom education licence giving all enrolled students the features of the paid plan.",
+    "who": "All enrolled students",
+    "how": "Activate in advance, then log in with your university email as ID",
+    "limits": "Activation is needed before first use",
+    "source": "https://www.takushoku-u.ac.jp/students/post-24.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "cloud",
+    "summary": "Cloud Office services, Teams and student web mail for enrolled students; desktop Office on up to 5 devices.",
+    "who": "Enrolled students",
+    "how": "Sign in through the Microsoft 365 link on the university students page",
+    "limits": "Only while enrolled; desktop Office on up to 5 devices",
+    "source": "https://www.takushoku-u.ac.jp/students/post-24.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/teikyo-heisei-university.toml",
+  "name": "Teikyo Heisei University",
+  "country": "JP",
+  "website": "http://www.teikyo-u.ac.jp/",
+  "offers": [
+   {
+    "name": "Student counselling by psychologist (学生相談室)",
+    "category": "health",
+    "summary": "Students can get free counselling from a certified psychologist, held once or twice a month at the Student Counselling Room.",
+    "who": "Students",
+    "how": "Book by going to the Health Management Center, or by phone, mail or email",
+    "limits": "Held once or twice a month; weekdays 9:30 to 16:30 at the Fukuoka campus",
+    "source": "https://www.teikyo-u.ac.jp/studentlife/life_support/counsel",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/tenri-university.toml",
+  "name": "Tenri University",
+  "country": "JP",
+  "website": "http://www.tenri-u.ac.jp/",
+  "offers": [
+   {
+    "name": "Student counselling (学生相談室)",
+    "category": "health",
+    "summary": "Free, confidential counselling for students in person, by phone or by letter.",
+    "who": "Students",
+    "how": "Visit the Student Support Office or call 0743-63-8443.",
+    "limits": "Open Mon-Fri 9:45-17:45 at Sonouchi campus.",
+    "source": "https://www.tenri-u.ac.jp/life/support/counseling/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/tezukayama-university.toml",
+  "name": "Tezukayama University",
+  "country": "JP",
+  "website": "http://www.tezukayama-u.ac.jp/",
+  "offers": [
+   {
+    "name": "Student counselling room (学生相談室)",
+    "category": "health",
+    "summary": "Counsellors (certified psychologists and clinical psychologists) help students with any problem; confidential.",
+    "who": "Students",
+    "how": "Visit the student counselling room, or book by appointment",
+    "source": "https://www.tezukayama-u.ac.jp/campuslife/system/counselling/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/JP/the-university-of-tokyo.toml",
   "name": "The University of Tokyo",
   "local_name": "東京大学",
@@ -22325,6 +25666,728 @@
     },
     "groups": [
      "science-maths-data"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/tokiwa-university.toml",
+  "name": "Tokiwa University",
+  "country": "JP",
+  "website": "http://www.tokiwa.ac.jp/",
+  "offers": [
+   {
+    "name": "Student counselling room (学生相談室)",
+    "category": "health",
+    "summary": "Counselling for any student concern, with no cost, and phone counselling available.",
+    "who": "Students and their families",
+    "how": "Book in advance; phone counselling is available",
+    "limits": "Cancel in advance if you cannot attend",
+    "source": "https://www.tokiwa.ac.jp/campuslife/counseling/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/tokyo-university-of-foreign-studies.toml",
+  "name": "Tokyo University of Foreign Studies",
+  "country": "JP",
+  "website": "http://www.tufs.ac.jp/",
+  "offers": [
+   {
+    "name": "Student counselling services (学生相談)",
+    "category": "health",
+    "summary": "Several on-campus counselling desks for student life, mental health, harassment and other worries; all consultations are free.",
+    "who": "Students",
+    "how": "Apply through the student consultation page for the desk you need.",
+    "limits": "Content and privacy are kept strictly confidential.",
+    "source": "https://www.tufs.ac.jp/student/consultation/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/tottori-university-of-environmental-studies.toml",
+  "name": "Tottori University of Environmental Studies",
+  "country": "JP",
+  "website": "http://www.kankyo-u.ac.jp/",
+  "offers": [
+   {
+    "name": "Replacement laptop loan (学生用代替パソコン)",
+    "category": "hardware",
+    "summary": "A spare laptop of the same model is lent free of charge to students while their own computer is being repaired.",
+    "who": "Students",
+    "how": "Ask at the library counter (Media Centre help desk).",
+    "limits": "Free only for a repair loan; a loan for a forgotten laptop costs money.",
+    "source": "http://www.kankyo-u.ac.jp/about/media/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "laptops-equipment"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/toyama-university-of-international-studies.toml",
+  "name": "Toyama University of International Studies",
+  "country": "JP",
+  "website": "http://www.tuins.ac.jp/",
+  "offers": [
+   {
+    "name": "School shuttle bus (スクールバス)",
+    "category": "transport",
+    "summary": "Free school shuttle bus between Tsukioka station and the Higashikuromaki campus, for students commuting by train.",
+    "who": "Students commuting to campus",
+    "how": "Board at Tsukioka station; see the timetable on the page.",
+    "limits": "Runs only between Tsukioka station and the Higashikuromaki campus; timetable changes by period.",
+    "source": "https://www.tuins.ac.jp/campuslife/higashikuromaki/bus/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "getting-around"
+    ]
+   },
+   {
+    "name": "Health check-ups (健康診断)",
+    "category": "health",
+    "summary": "Regular health check-ups and health counselling run by the campus health centre are free for students.",
+    "who": "Students",
+    "how": "Attend the regular health check-up held by the health centre.",
+    "limits": "Any medical treatment needed after the check-up or counselling is paid; a health certificate costs 300 yen.",
+    "source": "https://www.tuins.ac.jp/campuslife/health/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/university-of-the-sacred-heart-tokyo.toml",
+  "name": "University of the Sacred Heart Tokyo",
+  "country": "JP",
+  "website": "http://www.u-sacred-heart.ac.jp/",
+  "offers": [
+   {
+    "name": "Sanitary pads (OiTr)",
+    "category": "health",
+    "summary": "Free sanitary pads are available at seven campus locations, set up with the student group HER CARE.",
+    "who": "Students",
+    "how": "Use the free dispensers at the seven campus spots",
+    "limits": "Seven campus locations only",
+    "source": "https://www.u-sacred-heart.ac.jp/students/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/wako-university.toml",
+  "name": "Wako University",
+  "country": "JP",
+  "website": "http://www.wako.ac.jp/",
+  "offers": [
+   {
+    "name": "Copies for note-taking (ノートテイク)",
+    "category": "printing",
+    "summary": "Free copies of note-taking sheets and marked-up handouts for note-taking support.",
+    "who": "Students using note-taking support, and note-takers",
+    "how": "Ask the Student Support Office.",
+    "limits": "Covers note-taking papers and annotated handouts only.",
+    "source": "https://www.wako.ac.jp/campuslife/barrier-free/study.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "printing"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/yamagata-university.toml",
+  "name": "Yamagata University",
+  "country": "JP",
+  "website": "http://www.yamagata-u.ac.jp/",
+  "offers": [
+   {
+    "name": "Sanitary products (生理用品の無償配布)",
+    "category": "health",
+    "summary": "The university gives out sanitary products free of charge to students, starting 14 December (announced on the diversity page).",
+    "who": "Students",
+    "how": "Follow the notice on the diversity office page for where to collect them.",
+    "source": "https://www.diversity.yamagata-u.ac.jp/archives/9543",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/yamanashi-gakuin-university.toml",
+  "name": "Yamanashi Gakuin University",
+  "country": "JP",
+  "website": "http://www.ygu.ac.jp/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Latest Word, Excel, PowerPoint and other Office apps, installed on your own devices under the university licence.",
+    "who": "Enrolled students, including graduate students",
+    "how": "Sign in to Microsoft 365 with the university account, then install from the Apps menu following the guide.",
+    "limits": "Up to 5 licences per device type; licence ends when enrolment ends; connect to the internet at least once a month.",
+    "source": "https://www.ygu.ac.jp/computer/office365/en/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/yamanashi-university.toml",
+  "name": "Yamanashi University",
+  "country": "JP",
+  "website": "http://www.yamanashi.ac.jp/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft Office 365 ProPlus apps (Word, Excel, PowerPoint) that the university licenses for students to install.",
+    "who": "Students (personal licence)",
+    "how": "Sign in with your university account (@yamanashi.ac.jp) on the Microsoft 365 page and install Office.",
+    "limits": "Students get a personal licence only; Office must reconnect online every 30 days; licence ends after graduation.",
+    "source": "https://sojo.yamanashi.ac.jp/en/services-en/software-en/microsoft-365-education-license-a3/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/yasuda-women-s-university.toml",
+  "name": "Yasuda Women's University",
+  "country": "JP",
+  "website": "http://www.yasuda-u.ac.jp/",
+  "offers": [
+   {
+    "name": "Weekday breakfast (朝食無料サービス)",
+    "category": "food",
+    "summary": "Weekday breakfast served free every day at the student dining hall Mahoroba, with rice and soup or bread and soup.",
+    "who": "Students",
+    "how": "Go to the student dining hall Mahoroba on weekday mornings.",
+    "limits": "Weekdays only.",
+    "source": "https://www.yasuda-u.ac.jp/life/support/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "food"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/yokohama-city-university.toml",
+  "name": "Yokohama City University",
+  "country": "JP",
+  "website": "http://www.yokohama-cu.ac.jp/",
+  "offers": [
+   {
+    "name": "On-campus counselling (各種相談窓口)",
+    "category": "health",
+    "summary": "All on-campus counselling services at Yokohama City University are free and private.",
+    "who": "Students",
+    "how": "Contact the counselling desks listed on the counselling page",
+    "limits": "Applies to on-campus counselling services",
+    "source": "https://www.yokohama-cu.ac.jp/students/counseling/index.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/yokohama-national-university.toml",
+  "name": "Yokohama National University",
+  "country": "JP",
+  "website": "https://www.ynu.ac.jp/",
+  "offers": [
+   {
+    "name": "Apex One",
+    "category": "software",
+    "summary": "Antivirus and security software that the university IT Centre gives out free.",
+    "who": "Enrolled students",
+    "how": "Get it from the university IT Centre (情報基盤センター).",
+    "limits": "Only while enrolled. Covers university-lent PCs and personal PCs.",
+    "source": "https://itsc.ynu.ac.jp/security/vb_haifu.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft Office desktop apps (Word, Excel and more) installed free on your own PC.",
+    "who": "Enrolled students",
+    "how": "Sign in with your YNU mail account at the Microsoft 365 portal and install the apps.",
+    "limits": "Up to 5 PCs, 5 tablets and 5 phones. Must stay in the YNU organisation.",
+    "source": "https://itsc.ynu.ac.jp/service/microsoft-office365.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Adobe Creative Cloud",
+    "category": "software",
+    "summary": "Adobe design, photo and video apps installed free on student PCs.",
+    "who": "Students who can use the university PCs under the Adobe licence",
+    "how": "Apply through the university Creative Cloud application form, then sign in with your YNU mail account.",
+    "limits": "Students cannot use the user-designated licence. Includes 100GB Creative Cloud storage.",
+    "source": "https://itsc.ynu.ac.jp/class/adobe_apply.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "design-media"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/KH/royal-university-of-phnom-penh.toml",
+  "name": "Royal University of Phnom Penh",
+  "country": "KH",
+  "website": "http://www.rupp.edu.kh/",
+  "offers": [
+   {
+    "name": "RUPP library service (no annual fee)",
+    "category": "library",
+    "summary": "RUPP students can use the library service with no annual fee; other user groups pay an annual contribution.",
+    "who": "RUPP students, lecturers and staff",
+    "how": "Use the RUPP library service",
+    "limits": "Other user groups pay an annual contribution (12,000 riels for school students)",
+    "source": "https://www.rupp.edu.kh/office-and-center/center/library_service",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "books-library"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/KR/cha-university.toml",
+  "name": "CHA University",
+  "country": "KR",
+  "website": "http://www.cha.ac.kr/",
+  "offers": [
+   {
+    "name": "Jobplanet content (잡플래닛)",
+    "category": "career",
+    "summary": "Free use of Jobplanet company and career content for CHA students.",
+    "who": "CHA students with a university email",
+    "how": "Log in with your university email, then use the content.",
+    "limits": "Requires login with a university email.",
+    "source": "https://career.cha.ac.kr/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "job-hunting"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/KR/chonnam-national-university.toml",
+  "name": "Chonnam National University",
+  "country": "KR",
+  "website": "https://www.jnu.ac.kr/",
+  "offers": [
+   {
+    "name": "Student counselling centre (학생생활상담센터)",
+    "category": "health",
+    "summary": "Free psychological tests, one-to-one counselling and group sessions for students on the Gwangju campus.",
+    "who": "Enrolled students of Chonnam National University",
+    "how": "Visit or apply at the student counselling centre (counsel.jnu.ac.kr)",
+    "limits": "Individual counselling is about once a week, 50 minutes",
+    "source": "https://www.jnu.ac.kr/MainUniLife/StudentSupport/CounselingGC",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/KR/chuncheon-national-university-of-education.toml",
+  "name": "Chuncheon National University of Education",
+  "country": "KR",
+  "website": "https://www.cnue.ac.kr/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Genuine Microsoft Office for PCs and mobile devices, plus 50GB webmail, web Office, messaging and video meetings.",
+    "who": "Students and staff",
+    "how": "Sign up via the academic portal (학사포털), then follow the Office365 sign-up steps",
+    "limits": "Install on up to 5 PCs or laptops and 5 mobile devices",
+    "source": "https://center.cnue.ac.kr/center/service/office.do",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/KR/daegu-national-university-of-education.toml",
+  "name": "Daegu National University of Education",
+  "country": "KR",
+  "website": "http://www.dnue.ac.kr/",
+  "offers": [
+   {
+    "name": "Windows",
+    "category": "software",
+    "summary": "Free one-time upgrade of a genuine Windows PC or laptop to a newer Windows version, offered to enrolled students.",
+    "who": "Enrolled university students",
+    "how": "Sign in at the Azure for Education dev tools page with the school Office 365 email, enter school and student details, accept the terms, then sign in again.",
+    "limits": "Only one PC or laptop, and one upgrade only.",
+    "source": "http://www.dnue.ac.kr/kor/CMS/Contents/Contents.do?mCode=MN223",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft cloud service with Office apps, Outlook mail (50 GB), 1 TB OneDrive and Teams, provided to students.",
+    "who": "Enrolled undergraduate and graduate students, and staff",
+    "how": "Sign up through the university portal, then the Office 365 registration steps on the school site.",
+    "limits": "Office installs on 5 PCs and 5 phones; account and data are deleted after graduation or withdrawal.",
+    "source": "http://www.dnue.ac.kr/kor/CMS/Contents/Contents.do?mCode=MN222",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/KR/dankook-university.toml",
+  "name": "Dankook University",
+  "country": "KR",
+  "website": "http://www.dankook.ac.kr/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Genuine Microsoft Office provided free to enrolled students, installable on personal PCs and mobile devices.",
+    "who": "Enrolled undergraduate and graduate students",
+    "how": "Create a Microsoft 365 account via Cloudlink (cloudlink.dankook.ac.kr)",
+    "limits": "Up to 5 PCs and 5 mobile devices; access removed when student status ends",
+    "source": "https://cms.dankook.ac.kr/web/office/service",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "OneDrive (5 GB)",
+    "category": "storage",
+    "summary": "Personal cloud storage of 5 GB for saving and sharing files, included with Microsoft 365.",
+    "who": "Enrolled undergraduate and graduate students",
+    "how": "Use the Microsoft 365 account created through Cloudlink",
+    "limits": "5 GB as of April 2024; the amount may change under vendor policy",
+    "source": "https://cms.dankook.ac.kr/web/office/service",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/KR/hoseo-university.toml",
+  "name": "Hoseo University",
+  "country": "KR",
+  "website": "http://www.hoseo.ac.kr/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Genuine Office apps for up to 5 PCs or laptops and 5 mobile devices, free through the school licence.",
+    "who": "Students and staff of the school",
+    "how": "Apply for an Office 365 account and install it (guide on the school software page).",
+    "limits": "Not usable after graduation or withdrawal; personal use allowed on personal devices.",
+    "source": "https://www.hoseo.ac.kr/Home/Contents.mbz?action=MAPP_1912021497",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "OneDrive (1TB)",
+    "category": "cloud",
+    "summary": "1 TB Microsoft cloud storage and student web Office, provided with the free Office 365 programme.",
+    "who": "Students and staff of the school",
+    "how": "Log in with the Office 365 account.",
+    "limits": "Not usable after graduation or withdrawal.",
+    "source": "https://www.hoseo.ac.kr/Home/Contents.mbz?action=MAPP_1912021497",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Windows 10 Education (upgrade licence)",
+    "category": "software",
+    "summary": "Free upgrade from Windows 7 or 8 to Windows 10 Education on one personal PC.",
+    "who": "Students of schools with a Microsoft campus agreement",
+    "how": "Follow the Windows 10 edu upgrade guide on the school page.",
+    "limits": "One personal PC; usable during and after study.",
+    "source": "https://www.hoseo.ac.kr/Home/Contents.mbz?action=MAPP_1912021497",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/KR/kangnam-university.toml",
+  "name": "Kangnam University",
+  "country": "KR",
+  "website": "http://www.kangnam.ac.kr/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Genuine Microsoft Office installed on personal PCs and laptops, plus mobile devices, through the Student Advantage programme.",
+    "who": "Enrolled students and current staff (not graduates or retired staff)",
+    "how": "Create an account using the link on the Kangnam IT service page.",
+    "limits": "Up to 5 PCs or laptops and 5 mobile devices. Not available after graduation or retirement.",
+    "source": "https://cominfo.kangnam.ac.kr/menu/5e5ddcedbb3658f5c1c42bd11db19b6e.do",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/KR/kangwon-national-university.toml",
+  "name": "Kangwon National University",
+  "country": "KR",
+  "website": "http://www.kangwon.ac.kr/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Genuine Microsoft Office apps (Word, Excel, PowerPoint, Outlook) free to use, with 5 GB OneDrive storage per person.",
+    "who": "Enrolled students (including leave of absence) and staff",
+    "how": "Apply through the IT service site (Microsoft 365 registration), then log in with the campus account.",
+    "limits": "Install on up to 5 devices; 5 GB storage per person; campus-specific account domain.",
+    "source": "https://itservice.kangwon.ac.kr/itservice/conts/620/web.do",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/KR/kyung-hee-university.toml",
+  "name": "Kyung Hee University",
+  "country": "KR",
+  "website": "http://www.khu.ac.kr/",
+  "offers": [
+   {
+    "name": "Campus-licensed software (캠퍼스 라이센스)",
+    "category": "software",
+    "summary": "Shared software under a campus licence that enrolled students can use for free on campus, downloaded from the IT office site.",
+    "who": "Enrolled students and staff",
+    "how": "Download from the IT office (정보처) website.",
+    "source": "https://www.khu.ac.kr/kor/user/contents/view.do?menuNo=200169",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/KR/suwon-university.toml",
+  "name": "Suwon University",
+  "country": "KR",
+  "website": "http://www.suwon.ac.kr/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Office 365 Education service with the latest Microsoft Office apps that enrolled students can install.",
+    "who": "Enrolled students and faculty",
+    "how": "Register through the Office 365 sign-up link on the ICI site; account uses @office.suwon.ac.kr.",
+    "limits": "Only current students and staff; the account is tied to the university.",
+    "source": "https://ici.suwon.ac.kr/index.html?menuno=341",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
     ]
    }
   ]
@@ -22549,6 +26612,56 @@
     },
     "groups": [
      "job-hunting"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/MM/international-theravada-buddhist-missionary-university.toml",
+  "name": "International Theravada Buddhist Missionary University",
+  "country": "MM",
+  "website": "http://www.itbmu.org.mm/",
+  "offers": [
+   {
+    "name": "Meals for foreign students",
+    "category": "food",
+    "summary": "The university provides foreign students with free meals, together with free accommodation.",
+    "who": "Foreign students",
+    "source": "https://itbmu.org.mm/course-years",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "food"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/MV/maldives-national-university.toml",
+  "name": "Maldives National University",
+  "country": "MV",
+  "website": "https://mnu.edu.mv/",
+  "offers": [
+   {
+    "name": "Public transport",
+    "category": "transport",
+    "summary": "The Student ID Card gives students free access to public transport.",
+    "who": "Students with a valid MNU Student ID Card",
+    "how": "Show your valid Student ID Card when asked.",
+    "limits": "Student ID must be valid and presented on request.",
+    "source": "https://mnu.edu.mv/current-students/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "getting-around"
     ]
    }
   ]
@@ -25468,6 +29581,187 @@
   ]
  },
  {
+  "file": "schools/TH/king-mongkut-s-university-of-technology-north-bangkok.toml",
+  "name": "King Mongkut's University of Technology North Bangkok",
+  "country": "TH",
+  "website": "https://www.kmutnb.ac.th/",
+  "offers": [
+   {
+    "name": "Microsoft Azure Dev Tools for Teaching",
+    "category": "software",
+    "summary": "Free licensed Microsoft software for study, with more than 80 titles including Windows and Visual Studio.",
+    "who": "Students and staff",
+    "how": "Choose and download titles from the Azure Dev Tools for Teaching page",
+    "limits": "Licensed for teaching and study use",
+    "source": "https://icit.kmutnb.ac.th/microsoft-azure-dev-tools-for-teaching/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "computing",
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/TH/sripatum-university.toml",
+  "name": "Sripatum University",
+  "country": "TH",
+  "website": "https://www.spu.ac.th/",
+  "offers": [
+   {
+    "name": "University Infirmary (SPU Health Centre)",
+    "category": "health",
+    "summary": "Students get free access to medical services at the university infirmary, where qualified medical staff attend each week.",
+    "who": "Students",
+    "how": "Visit the infirmary at the SPU Health Centre",
+    "limits": "Staffed by qualified medical professionals every week",
+    "source": "https://spuic.spu.ac.th/community/student-services/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "Psychologist consultation (Counseling Center)",
+    "category": "health",
+    "summary": "Students can book an appointment with a psychologist at the Counseling Center without any charge.",
+    "who": "Students",
+    "how": "Call 02-579-1111 extension 2143 to book",
+    "source": "https://spuic.spu.ac.th/community/student-services/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/TH/suan-dusit-rajabhat-university.toml",
+  "name": "Suan Dusit Rajabhat University",
+  "country": "TH",
+  "website": "http://www.dusit.ac.th/",
+  "offers": [
+   {
+    "name": "Microsoft Azure Dev Tools for Teaching",
+    "category": "software",
+    "summary": "Free licensed Microsoft software for study, including Windows and developer tools, that students can download.",
+    "who": "Students",
+    "how": "Download via https://aka.ms/devtoolsforteaching",
+    "source": "https://arit.dusit.ac.th/azuredev.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "computing",
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/TH/thammasat-university.toml",
+  "name": "Thammasat University",
+  "country": "TH",
+  "website": "https://www.tu.ac.th/",
+  "offers": [
+   {
+    "name": "NGV shuttle bus from TU-Dome",
+    "category": "transport",
+    "summary": "Free NGV shuttle buses run from across the street to Thammasat Rangsit campus for residents of TU-Dome dormitory.",
+    "who": "Students living in TU-Dome dormitory",
+    "how": "Board the NGV shuttle bus across the street from TU-Dome",
+    "limits": "Fewer shuttles in the evening; a songthaew then costs 4 baht",
+    "source": "https://tu.ac.th/en/academic/campuslife/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "getting-around"
+    ]
+   },
+   {
+    "name": "Printers in Puey Ungphakorn Library",
+    "category": "printing",
+    "summary": "Puey Ungphakorn Library has free printers, along with computer facilities and high-speed internet, for students.",
+    "who": "Students",
+    "how": "Use the printers in Puey Ungphakorn Library",
+    "source": "https://tu.ac.th/en/academic/campuslife/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "printing"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/TH/university-of-the-thai-chamber-of-commerce.toml",
+  "name": "University of the Thai Chamber of Commerce",
+  "country": "TH",
+  "website": "https://www.utcc.ac.th/",
+  "offers": [
+   {
+    "name": "Canva Pro",
+    "category": "software",
+    "summary": "Premium online design tool with templates, premium images and video, and AI design features.",
+    "who": "All UTCC students, all faculties",
+    "source": "https://www.utcc.ac.th/get-canva-pro-ai-copilot-utcc/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "design-media",
+     "business"
+    ]
+   },
+   {
+    "name": "Copilot",
+    "category": "ai",
+    "summary": "AI assistant that helps students find information, analyse, brainstorm and create content for their studies.",
+    "who": "All UTCC students",
+    "limits": "Free for the whole academic journey",
+    "source": "https://www.utcc.ac.th/get-canva-pro-ai-copilot-utcc/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "ai-tools"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/TR/beykent-university.toml",
   "name": "Beykent University",
   "country": "TR",
@@ -25586,6 +29880,163 @@
     },
     "groups": [
      "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/TW/chung-hua-university.toml",
+  "name": "Chung Hua University",
+  "country": "TW",
+  "website": "http://www.chu.edu.tw/",
+  "offers": [
+   {
+    "name": "Shuttle to Hsinchu Station (免費專車)",
+    "category": "transport",
+    "summary": "Free university shuttle that takes students and staff to Hsinchu Station.",
+    "who": "Students and staff",
+    "how": "Ride the university shuttle to Hsinchu Station.",
+    "source": "https://www.chu.edu.tw/p/412-1000-522.php?Lang=zh-tw",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "getting-around"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/TW/feng-chia-university.toml",
+  "name": "Feng Chia University",
+  "country": "TW",
+  "website": "http://www.fcu.edu.tw/",
+  "offers": [
+   {
+    "name": "Dorm for low-income students (免費住宿)",
+    "category": "other",
+    "summary": "Free accommodation at the Fuxing campus for students who qualify as low-income households.",
+    "who": "Students with low-income household status",
+    "how": "Apply to the school for free accommodation at the Fuxing campus.",
+    "limits": "Only for students who meet the low-income household requirement.",
+    "source": "http://www.fcu.edu.tw/finance/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/TW/national-chiayi-university.toml",
+  "name": "National Chiayi University",
+  "country": "TW",
+  "website": "https://www.ncyu.edu.tw/",
+  "offers": [
+   {
+    "name": "EBSCOhost OmniFile Full Text Select",
+    "category": "library",
+    "summary": "Full-text journal database licensed for universities under the National Academic License programme.",
+    "who": "NCYU students and staff",
+    "how": "Open it from the library e-resources page.",
+    "limits": "Licensed for 2027 under the programme.",
+    "source": "https://website.ncyu.edu.tw/lib/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "books-library"
+    ]
+   },
+   {
+    "name": "Nature Archive 1987-1996",
+    "category": "library",
+    "summary": "Archive of Nature journal content from 1987 to 1996, licensed for universities under the National Academic License programme.",
+    "who": "NCYU students and staff",
+    "how": "Open it from the library e-resources page.",
+    "limits": "Covers 1987-1996 only.",
+    "source": "https://website.ncyu.edu.tw/lib/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "books-library"
+    ]
+   },
+   {
+    "name": "ProQuest Dissertations & Theses A&I",
+    "category": "library",
+    "summary": "Index of theses and dissertations, licensed for universities under the National Academic License programme.",
+    "who": "NCYU students and staff",
+    "how": "Open it from the library e-resources page.",
+    "limits": "Licensed for 2027 under the programme.",
+    "source": "https://website.ncyu.edu.tw/lib/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "books-library"
+    ]
+   },
+   {
+    "name": "The New York Times",
+    "category": "news",
+    "summary": "Free personal New York Times account for school users, via the National Academic License programme.",
+    "who": "NCYU students and staff with a school email",
+    "how": "Register with your school email at nytimes.com/passes and set your own password.",
+    "limits": "Personal free account; use the international site after registering.",
+    "source": "https://website.ncyu.edu.tw/lib/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "writing-languages-humanities"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/TW/national-yunlin-university-of-science-and-technology.toml",
+  "name": "National Yunlin University of Science and Technology",
+  "country": "TW",
+  "website": "http://www.yuntech.edu.tw/",
+  "offers": [
+   {
+    "name": "Microsoft Azure Dev Tools for Teaching",
+    "category": "software",
+    "summary": "Free professional developer tools, software and services for teachers and students, for use in teaching and research.",
+    "who": "Teachers and students of the university",
+    "how": "Sign in at aka.ms/devtoolsforteaching with your school account and download the software",
+    "source": "https://tcx.yuntech.edu.tw/index.php/school-software/item/153-microsoft-azure-dev-tools-for-teaching",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "computing",
+     "office-notes-storage"
     ]
    }
   ]
@@ -110560,6 +115011,30 @@
     "link": {
      "result": "blocked",
      "day": "2026-12-30"
+    },
+    "groups": [
+     "help-with-classes"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/UZ/it-park-university.toml",
+  "name": "IT Park University",
+  "country": "UZ",
+  "website": "https://itpu.uz/",
+  "offers": [
+   {
+    "name": "Online courses",
+    "category": "learning",
+    "summary": "Students can take free online courses, in addition to online and on-campus professional training.",
+    "who": "Students",
+    "source": "https://itpu.uz/en/master",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
     },
     "groups": [
      "help-with-classes"

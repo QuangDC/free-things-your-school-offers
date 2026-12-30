@@ -1,0 +1,25 @@
+name = "Kyoritsu Women's University"
+country = "JP"
+website = "http://www.kyoritsu-wu.ac.jp/"
+
+[[offers]]
+name = "E-learning English course (e-learning 英語塾)"
+category = "learning"
+summary = "Free English courses sent through kyonet, with weekly quizzes and a completion certificate."
+who = "Students who ask to join"
+how = "Students who want it can sign up; sign-up details are not on the page."
+limits = "No academic credit; 6-8 lessons per half-year, 2 courses a year."
+source = "http://www.kyoritsu-wu.ac.jp/about/effort/it-support.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Resume and envelope (履歴書・自己紹介書)"
+category = "career"
+summary = "Free resume and self-introduction forms and envelopes from the Career Center for job hunting."
+who = "Students"
+how = "Pick up at the Career Center; the forms can also be downloaded."
+limits = "Other documents such as certificates cost money."
+source = "http://www.kyoritsu-wu.ac.jp/career/message/students/"
+checked = 2026-12-31
+found_by = "script"

@@ -3,7 +3,7 @@
 
 **Good for:** Textbooks, articles and databases you would otherwise pay for.
 
-60 offers · 57 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+80 offers · 74 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## United States · 9 schools
 
@@ -34,10 +34,22 @@
 - **Medical University Plovdiv**: [Library services and resources](https://mu-plovdiv.bg/en/about-us/centres/library-and-information-centre/faq/) 🤖
 - **Varna Free University**: [Library free automatic information service](https://www.vfu.bg/the-university/library-2.html) 🤖
 
+## Cambodia · 1 school
+
+- **Royal University of Phnom Penh**: [RUPP library service (no annual fee)](https://www.rupp.edu.kh/office-and-center/center/library_service) 🤖
+
 ## Canada · 2 schools
 
 - **St. Paul University**: [Mango Languages online courses via library](https://ustpaul.ca/en/jean-leon-allie-library-and-archives/) 🤖
 - **University of Toronto**: [UTSU Little Library textbook lending](https://www.utsu.ca/little-library/)
+
+## China mainland · 5 schools
+
+- **Foshan University**: [Library e-books and journals (电子资源)](https://www.fosu.edu.cn/library/service/271.html) 🤖
+- **Huaqiao University**: [Licensed e-databases (电子文献资源)](https://lib.hqu.edu.cn/info/1021/8758.htm) 🤖
+- **Ocean University of China**: [Mobile library (移动图书馆)](https://library.ouc.edu.cn/Home/Detail/50) 🤖
+- **Peking University**: [CASHL article delivery (文献传递)](https://www.lib.pku.edu.cn/2xxzzfw/26xwgg/262gglb/eec87621db91453c9d4a05e53aa77d59.htm) 🤖
+- **Shanghai University of Finance and Economics**: [Inter-library loan (馆际互借)](https://lib.sufe.edu.cn/a7/c6/c8455a239558/page.htm) 🤖
 
 ## Czechia · 1 school
 
@@ -62,9 +74,25 @@
 
 - **Dr. Sudhir Chandra Sur Institute of Technology and Sports Complex**: [College digital library with free internet access](https://www.surtech.edu.in/about-the-library.php) 🤖
 
+## Indonesia · 2 schools
+
+- **Universitas Muhammadiyah Makassar**: [Digital library access (perpustakaan digital)](https://kemahasiswaan.unismuh.ac.id) 🤖
+- **Universitas Muslim Indonesia**: [Subscribed journal access (Portal Akses Jurnal Langganan)](https://umi.ac.id/lembaga/perpustakaan-utsman-bin-affan) 🤖
+
 ## Italy · 1 school
 
 - **University of Italian Studies for Foreigners of Siena**: [Interlibrary loan (Prestito interbibliotecario)](https://www.unistrasi.it/1/109/299/Biblioteca_di_Ateneo.htm) 🤖
+
+## Japan · 8 schools
+
+- **Bunkyo University**: [Interlibrary loan for students (学生ILL)](https://www.bunkyo.ac.jp/library/about/lib/) 🤖
+- **Chiba Institute of Technology**: [External article photocopies (学外文献複写)](https://chibatech.ac.jp/about/library/library-topics/20240508.html) 🤖
+- **International University of Health and Welfare**: [Inter-campus book delivery (図書取寄せ)](https://lib.g.iuhw.ac.jp/%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B) 🤖
+- **International University of Japan**: [Inter-Library Loan](https://www.iuj.ac.jp/library/services/loaner/) 🤖, [MLIC e-journals and e-books](https://www.iuj.ac.jp/library/information/information.html) 🤖
+- **Kwansei Gakuin University**: [Exam practice book loan (問題集の貸出)](https://ciec.kwansei.ac.jp/abroad/preparation/english-support/free-courses) 🤖
+- **Kyoto Prefectural University of Medicine**: [Book loans from Kyoto public libraries](https://www.kpu-m.ac.jp/k/library/webservice/k-libnet.html) 🤖
+- **Meiji University**: [Kanagawa university shared library pass (共通閲覧証)](https://www.meiji.ac.jp/library/use/otherlibraries.html) 🤖
+- **Naragakuen University**: [Loans from Nara Prefectural Library](https://www.naragakuen-u.jp/campus/library/guide.html) 🤖
 
 ## Lithuania · 2 schools
 
@@ -96,6 +124,10 @@
 - **Transilvania University of Brasov**: [Library card](https://unitbv.ro/en/library) 🤖
 - **University of Oradea**: [Library card](https://www.uoradea.ro/en/library/services-and-fees/) 🤖
 - **University of Petrosani**: [Scientific databases (bazele de date științifice)](https://ghidul-studentului.upet.ro/) 🤖, [Library card (permis de bibliotecă gratuit)](https://ghidul-studentului.upet.ro/) 🤖
+
+## Taiwan · 1 school
+
+- **National Chiayi University**: [EBSCOhost OmniFile Full Text Select](https://website.ncyu.edu.tw/lib/) 🤖, [Nature Archive 1987-1996](https://website.ncyu.edu.tw/lib/) 🤖, [ProQuest Dissertations & Theses A&I](https://website.ncyu.edu.tw/lib/) 🤖
 
 ## Ukraine · 2 schools
 

@@ -1,0 +1,13 @@
+name = "Sapporo Gakuin University"
+country = "JP"
+website = "http://www.sgu.ac.jp/"
+
+[[offers]]
+name = "Student counselling room (学生相談室)"
+category = "health"
+summary = "Counselling at the student counselling room, free of charge for students."
+who = "Students"
+how = "Contact the student counselling room."
+source = "https://www.sgu.ac.jp:443/campuslife/counseling-room-2.html"
+checked = 2026-12-31
+found_by = "script"

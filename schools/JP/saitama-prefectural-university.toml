@@ -1,0 +1,14 @@
+name = "Saitama Prefectural University"
+country = "JP"
+website = "http://www.spu.ac.jp/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Latest Word, Excel, PowerPoint and other Office apps, free to use for enrolled students."
+who = "Enrolled students"
+how = "Sign in with the school Microsoft 365 account and install Microsoft 365 Apps"
+limits = "Only while enrolled; up to 5 PCs/Macs, 5 tablets and 5 phones per person"
+source = "https://www.spu.ac.jp/student/tabid419.html"
+checked = 2026-12-31
+found_by = "script"

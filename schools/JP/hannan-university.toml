@@ -1,0 +1,14 @@
+name = "Hannan University"
+country = "JP"
+website = "http://www.hannan-u.ac.jp/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Word, Excel, PowerPoint and other Office apps, free for students through Microsoft Student Advantage."
+who = "Students and staff"
+how = "Register yourself (self sign-up) through Student Advantage with the university email address."
+limits = "Available while enrolled; registration needs the university email."
+source = "https://www.hannan-u.ac.jp/support/mrrf43000001jytp.html"
+checked = 2026-12-31
+found_by = "script"

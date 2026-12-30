@@ -1,0 +1,13 @@
+name = "Shanghai University of Finance and Economics"
+country = "CN"
+website = "https://www.sufe.edu.cn/"
+
+[[offers]]
+name = "Inter-library loan (馆际互借)"
+category = "library"
+summary = "Students can read literature from other universities for free through the library's inter-library loan system."
+who = "Students"
+how = "Use the library inter-library loan (馆际互借) system"
+source = "https://lib.sufe.edu.cn/a7/c6/c8455a239558/page.htm"
+checked = 2026-12-31
+found_by = "script"

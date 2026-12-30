@@ -1,0 +1,14 @@
+name = "Fukuoka University"
+country = "JP"
+website = "http://www.fukuoka-u.ac.jp/"
+
+[[offers]]
+name = "Student counselling (学生心理相談室)"
+category = "health"
+summary = "Free counselling and group seminars from the student psychological counselling room. Family and friends can also consult about a student."
+who = "Students (family and friends may consult about a student)"
+how = "Mainly by appointment; a meeting with a counsellor is needed first."
+limits = "Mainly by reservation; a prior interview is needed for a doctor referral"
+source = "https://www.fukuoka-u.ac.jp/support/life/counseling.html"
+checked = 2026-12-31
+found_by = "script"

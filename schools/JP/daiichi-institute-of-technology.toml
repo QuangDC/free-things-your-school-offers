@@ -1,0 +1,14 @@
+name = "Daiichi Institute of Technology"
+country = "JP"
+website = "http://www.daiichi-koudai.ac.jp/"
+
+[[offers]]
+name = "Counselling room (カウンセリングルーム)"
+category = "health"
+summary = "Free counselling room for university, junior college and vocational school students."
+who = "University, junior college and vocational students"
+how = "Book in advance; sessions are in person or by Zoom."
+limits = "Advance booking is required."
+source = "https://kagoshima.daiichi-koudai.ac.jp/counseling/"
+checked = 2026-12-31
+found_by = "script"

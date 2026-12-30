@@ -1,0 +1,14 @@
+name = "Niigata University of International and Information Studies"
+country = "JP"
+website = "http://www.nuis.ac.jp/"
+
+[[offers]]
+name = "Nikkei Asia"
+category = "news"
+summary = "English-language Asian news site that the library provides; free to read anywhere once you register a personal account."
+who = "Students (school library users)"
+how = "Register a personal account through the library page link"
+limits = "Personal account registration is required from 7 Sep 2026"
+source = "https://cc.nuis.ac.jp/library/"
+checked = 2026-12-31
+found_by = "script"

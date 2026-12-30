@@ -1,0 +1,14 @@
+name = "Chonnam National University"
+country = "KR"
+website = "https://www.jnu.ac.kr/"
+
+[[offers]]
+name = "Student counselling centre (학생생활상담센터)"
+category = "health"
+summary = "Free psychological tests, one-to-one counselling and group sessions for students on the Gwangju campus."
+who = "Enrolled students of Chonnam National University"
+how = "Visit or apply at the student counselling centre (counsel.jnu.ac.kr)"
+limits = "Individual counselling is about once a week, 50 minutes"
+source = "https://www.jnu.ac.kr/MainUniLife/StudentSupport/CounselingGC"
+checked = 2026-12-31
+found_by = "script"

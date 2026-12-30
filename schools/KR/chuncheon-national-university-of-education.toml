@@ -1,0 +1,14 @@
+name = "Chuncheon National University of Education"
+country = "KR"
+website = "https://www.cnue.ac.kr/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Genuine Microsoft Office for PCs and mobile devices, plus 50GB webmail, web Office, messaging and video meetings."
+who = "Students and staff"
+how = "Sign up via the academic portal (학사포털), then follow the Office365 sign-up steps"
+limits = "Install on up to 5 PCs or laptops and 5 mobile devices"
+source = "https://center.cnue.ac.kr/center/service/office.do"
+checked = 2026-12-31
+found_by = "script"

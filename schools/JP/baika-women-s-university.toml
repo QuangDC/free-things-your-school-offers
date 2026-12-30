@@ -1,0 +1,45 @@
+name = "Baika Women's University"
+country = "JP"
+website = "http://www.baika.ac.jp/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Practical office software from the school, free to use on your own PC while enrolled."
+who = "Enrolled students"
+how = "Use your own PC; the school provides the software environment."
+limits = "Only during enrolment."
+source = "http://www.baika.ac.jp/campuslife/support/study.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Google Workspace"
+category = "software"
+summary = "Google Workspace apps provided free by the school for reports and job hunting while enrolled."
+who = "Enrolled students"
+how = "Use your own PC with the school account."
+source = "http://www.baika.ac.jp/campuslife/support/study.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Generative AI tools (生成AIツール)"
+category = "ai"
+summary = "Latest generative AI tools that students can use in a safe school environment at no cost."
+who = "Students"
+how = "Use through the school's study support system."
+source = "http://www.baika.ac.jp/campuslife/support/study.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Elegance Express school bus (エレガンスエクスプレス)"
+category = "transport"
+summary = "Direct school bus from five main stations to Ibaraki Garden Campus, timed to class hours."
+who = "Students attending classes"
+how = "Board at a listed station; see the boarding guide on the page."
+limits = "Timetable follows class times."
+source = "http://www.baika.ac.jp/campuslife/support/life.html"
+checked = 2026-12-31
+found_by = "script"

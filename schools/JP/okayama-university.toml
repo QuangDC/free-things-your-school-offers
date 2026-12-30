@@ -1,0 +1,25 @@
+name = "Okayama University"
+country = "JP"
+website = "http://www.okayama-u.ac.jp/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Students can install Microsoft Office apps such as Word, Excel and PowerPoint on their own computer at no cost."
+who = "Students"
+how = "Install on your own PC; see the university IT centre page for details"
+limits = "Free while enrolled; Windows upgrade versions provided"
+source = "http://www.okayama-u.ac.jp/tp/life/softwareteikyo.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Virus Buster (ウイルスバスター)"
+category = "software"
+summary = "Students can install Trend Micro's Virus Buster antivirus on their own devices at no cost."
+who = "Students"
+how = "Install on your own devices; see the university IT centre page"
+limits = "Up to 3 devices; free while enrolled"
+source = "http://www.okayama-u.ac.jp/tp/life/softwareteikyo.html"
+checked = 2026-12-31
+found_by = "script"

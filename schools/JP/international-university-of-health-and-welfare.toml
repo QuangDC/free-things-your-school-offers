@@ -1,0 +1,14 @@
+name = "International University of Health and Welfare"
+country = "JP"
+website = "http://www.iuhw.ac.jp/"
+
+[[offers]]
+name = "Inter-campus book delivery (図書取寄せ)"
+category = "library"
+summary = "Students can have books held at other campus libraries sent to their own campus library free of charge."
+who = "Students"
+how = "Ask your own campus library to request the book"
+limits = "Only books held at other campus or hospital libraries"
+source = "https://lib.g.iuhw.ac.jp/%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B"
+checked = 2026-12-31
+found_by = "script"

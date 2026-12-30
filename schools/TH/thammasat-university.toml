@@ -1,0 +1,24 @@
+name = "Thammasat University"
+country = "TH"
+website = "https://www.tu.ac.th/"
+
+[[offers]]
+name = "NGV shuttle bus from TU-Dome"
+category = "transport"
+summary = "Free NGV shuttle buses run from across the street to Thammasat Rangsit campus for residents of TU-Dome dormitory."
+who = "Students living in TU-Dome dormitory"
+how = "Board the NGV shuttle bus across the street from TU-Dome"
+limits = "Fewer shuttles in the evening; a songthaew then costs 4 baht"
+source = "https://tu.ac.th/en/academic/campuslife/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Printers in Puey Ungphakorn Library"
+category = "printing"
+summary = "Puey Ungphakorn Library has free printers, along with computer facilities and high-speed internet, for students."
+who = "Students"
+how = "Use the printers in Puey Ungphakorn Library"
+source = "https://tu.ac.th/en/academic/campuslife/"
+checked = 2026-12-31
+found_by = "script"

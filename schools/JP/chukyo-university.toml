@@ -1,0 +1,36 @@
+name = "Chukyo University"
+country = "JP"
+website = "http://www.chukyo-u.ac.jp/"
+
+[[offers]]
+name = "Tokugawa Art Museum (徳川美術館)"
+category = "culture"
+summary = "Students can enter the Tokugawa Art Museum for free by showing their student card."
+who = "Students"
+how = "Show your student ID at the entrance"
+limits = "Open 10:00-17:00, last entry 16:30"
+source = "https://www.chukyo-u.ac.jp/support/studentlife/a12.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Nagoya City Museum (名古屋市博物館)"
+category = "culture"
+summary = "Students get free entry to the permanent and special exhibitions at the Nagoya City Museum."
+who = "Students"
+how = "Show your student ID at the entrance"
+limits = "Some special exhibitions are not free"
+source = "https://www.chukyo-u.ac.jp/support/studentlife/a12.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "School-doctor health consultation (校医による健康相談)"
+category = "health"
+summary = "Students can talk to the school doctor about health concerns at no cost."
+who = "Students"
+how = "Book in advance at the health room (保健室)"
+limits = "By appointment; set consultation days"
+source = "https://www.chukyo-u.ac.jp/support/studentlife/a2.html"
+checked = 2026-12-31
+found_by = "script"

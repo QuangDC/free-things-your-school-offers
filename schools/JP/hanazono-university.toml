@@ -1,0 +1,14 @@
+name = "Hanazono University"
+country = "JP"
+website = "http://www.hanazono.ac.jp/"
+
+[[offers]]
+name = "Student counselling room (学生相談支援室)"
+category = "health"
+summary = "Free counselling with a certified psychologist for student worries."
+who = "Students, including students on leave"
+how = "Visit the Student Support Room on the 2nd floor west side of Jiteikan."
+limits = "Open Mon-Fri. Counselling sessions on Mon, Wed, Thu and Fri."
+source = "https://www.hanazono.ac.jp/for_student/student_support/student_consultation"
+checked = 2026-12-31
+found_by = "script"

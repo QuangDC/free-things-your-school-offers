@@ -3,7 +3,7 @@
 
 **Good for:** Editing photos and video, drawing screens, filming, building a portfolio.
 
-352 offers · 301 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+362 offers · 310 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -338,9 +338,21 @@
 
 - **University of Galway**: [Camera and equipment loans](https://library.universityofgalway.ie/studying/makerspace/) 🤖
 
-## Japan · 1 school
+## Japan · 9 schools
 
+- **Chukyo University**: [Tokugawa Art Museum (徳川美術館)](https://www.chukyo-u.ac.jp/support/studentlife/a12.html) 🤖
+- **Kyoto Seika University**: [Adobe software](https://www.kyoto-seika.ac.jp/campuslife/index.html) 🤖
+- **Miyagi Gakuin Women's University**: [Miyagi Museum of Art (campus members)](https://www.mgu.ac.jp/campus/campuslife/campus_members/) 🤖
+- **Nagoya City University**: [Tokugawa Art Museum free entry (徳川美術館)](https://www.nagoya-cu.ac.jp/education/campus-life/museum/) 🤖, [Nagoya City Art Museum free entry (名古屋市美術館)](https://www.nagoya-cu.ac.jp/education/campus-life/museum/) 🤖
+- **Nagoya University**: [Tokugawa Art Museum free entry (徳川美術館)](https://www.nagoya-u.ac.jp/academics/campuslife/membership/index.html) 🤖
+- **Sanyo Gakuen University**: [Okayama Prefectural Museum of Art (岡山県立美術館)](https://www.sguc.ac.jp/student/lifesupport/) 🤖
+- **Surugadai University**: [Adobe Creative Cloud](https://www.surugadai.ac.jp/student.html) 🤖
 - **The University of Tokyo**: [National museums' permanent collections](https://www.u-tokyo.ac.jp/ja/students/facility/h17.html)
+- **Yokohama National University**: [Adobe Creative Cloud](https://itsc.ynu.ac.jp/class/adobe_apply.html) 🤖
+
+## Thailand · 1 school
+
+- **University of the Thai Chamber of Commerce**: [Canva Pro](https://www.utcc.ac.th/get-canva-pro-ai-copilot-utcc/) 🤖
 
 ## Vietnam · 2 schools
 

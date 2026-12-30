@@ -1,0 +1,14 @@
+name = "Tottori University of Environmental Studies"
+country = "JP"
+website = "http://www.kankyo-u.ac.jp/"
+
+[[offers]]
+name = "Replacement laptop loan (学生用代替パソコン)"
+category = "hardware"
+summary = "A spare laptop of the same model is lent free of charge to students while their own computer is being repaired."
+who = "Students"
+how = "Ask at the library counter (Media Centre help desk)."
+limits = "Free only for a repair loan; a loan for a forgotten laptop costs money."
+source = "http://www.kankyo-u.ac.jp/about/media/"
+checked = 2026-12-31
+found_by = "script"

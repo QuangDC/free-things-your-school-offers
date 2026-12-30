@@ -1,0 +1,13 @@
+name = "Chung Hua University"
+country = "TW"
+website = "http://www.chu.edu.tw/"
+
+[[offers]]
+name = "Shuttle to Hsinchu Station (免費專車)"
+category = "transport"
+summary = "Free university shuttle that takes students and staff to Hsinchu Station."
+who = "Students and staff"
+how = "Ride the university shuttle to Hsinchu Station."
+source = "https://www.chu.edu.tw/p/412-1000-522.php?Lang=zh-tw"
+checked = 2026-12-31
+found_by = "script"

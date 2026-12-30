@@ -1,0 +1,14 @@
+name = "Kobe Design University"
+country = "JP"
+website = "http://www.kobe-du.ac.jp/"
+
+[[offers]]
+name = "Annual health checkup (定期健康診断)"
+category = "health"
+summary = "Free health checkup held every early April, required for students and needed for the job-hunting health certificate."
+who = "Students"
+how = "Attend the checkup held each early April"
+limits = "Attendance required; no health certificate without it"
+source = "https://www.kobe-du.ac.jp/support/campuslife/health/"
+checked = 2026-12-31
+found_by = "script"

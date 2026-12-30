@@ -1,0 +1,33 @@
+name = "Sanyo Gakuen University"
+country = "JP"
+website = "http://www.sguc.ac.jp/"
+
+[[offers]]
+name = "Okayama Korakuen (岡山後楽園)"
+category = "culture"
+summary = "Students show their student ID to enter the Okayama Korakuen garden for free under the campus members scheme."
+who = "Students"
+how = "Show your student ID at the entrance"
+source = "https://www.sguc.ac.jp/student/lifesupport/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Okayama Prefectural Museum of Art (岡山県立美術館)"
+category = "culture"
+summary = "Students show their student ID to enter the Okayama Prefectural Museum of Art for free under the campus members scheme."
+who = "Students"
+how = "Show your student ID at the entrance"
+source = "https://www.sguc.ac.jp/student/lifesupport/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Okayama Prefectural Museum (岡山県立博物館)"
+category = "culture"
+summary = "Students show their student ID to enter the Okayama Prefectural Museum for free under the campus members scheme."
+who = "Students"
+how = "Show your student ID at the entrance"
+source = "https://www.sguc.ac.jp/student/lifesupport/"
+checked = 2026-12-31
+found_by = "script"

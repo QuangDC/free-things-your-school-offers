@@ -1,0 +1,14 @@
+name = "Otsuma Women's University"
+country = "JP"
+website = "https://www.otsuma.ac.jp/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft 365 is provided free during enrollment and can be installed on personal devices."
+who = "Enrolled students"
+how = "Install on your own devices; ask the ICT desk at your campus for setup help"
+limits = "Free only while enrolled"
+source = "https://www.otsuma.ac.jp/campuslife/supports/it/"
+checked = 2026-12-31
+found_by = "script"

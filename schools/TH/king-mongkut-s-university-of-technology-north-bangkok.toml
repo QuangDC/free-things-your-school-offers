@@ -1,0 +1,14 @@
+name = "King Mongkut's University of Technology North Bangkok"
+country = "TH"
+website = "https://www.kmutnb.ac.th/"
+
+[[offers]]
+name = "Microsoft Azure Dev Tools for Teaching"
+category = "software"
+summary = "Free licensed Microsoft software for study, with more than 80 titles including Windows and Visual Studio."
+who = "Students and staff"
+how = "Choose and download titles from the Azure Dev Tools for Teaching page"
+limits = "Licensed for teaching and study use"
+source = "https://icit.kmutnb.ac.th/microsoft-azure-dev-tools-for-teaching/"
+checked = 2026-12-31
+found_by = "script"

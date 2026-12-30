@@ -1,0 +1,14 @@
+name = "Tokiwa University"
+country = "JP"
+website = "http://www.tokiwa.ac.jp/"
+
+[[offers]]
+name = "Student counselling room (学生相談室)"
+category = "health"
+summary = "Counselling for any student concern, with no cost, and phone counselling available."
+who = "Students and their families"
+how = "Book in advance; phone counselling is available"
+limits = "Cancel in advance if you cannot attend"
+source = "https://www.tokiwa.ac.jp/campuslife/counseling/"
+checked = 2026-12-31
+found_by = "script"

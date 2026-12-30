@@ -3,7 +3,7 @@
 
 **Good for:** Following markets and companies, learning job skills. For Excel and PowerPoint, see Papers, notes and storage.
 
-258 offers · 233 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+259 offers · 234 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -264,6 +264,10 @@
 ## Romania · 1 school
 
 - **Academia de Studii Economice din Bucuresti**: [Maths and Microeconomics courses (Cursuri gratuite)](https://ase.ro/comunicare/noutati/cursuri-suplimentare-gratuite-la-matematica-si-microeconomie/) 🤖
+
+## Thailand · 1 school
+
+- **University of the Thai Chamber of Commerce**: [Canva Pro](https://www.utcc.ac.th/get-canva-pro-ai-copilot-utcc/) 🤖
 
 ## Vietnam · 1 school
 

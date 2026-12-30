@@ -1,0 +1,13 @@
+name = "Bunkyo University"
+country = "JP"
+website = "http://www.bunkyo.ac.jp/"
+
+[[offers]]
+name = "Interlibrary loan for students (学生ILL)"
+category = "library"
+summary = "The library made interlibrary loan (ILL) free for students."
+who = "Students"
+how = "Request through the library"
+source = "https://www.bunkyo.ac.jp/library/about/lib/"
+checked = 2026-12-31
+found_by = "script"

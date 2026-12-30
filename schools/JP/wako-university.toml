@@ -1,0 +1,14 @@
+name = "Wako University"
+country = "JP"
+website = "http://www.wako.ac.jp/"
+
+[[offers]]
+name = "Copies for note-taking (ノートテイク)"
+category = "printing"
+summary = "Free copies of note-taking sheets and marked-up handouts for note-taking support."
+who = "Students using note-taking support, and note-takers"
+how = "Ask the Student Support Office."
+limits = "Covers note-taking papers and annotated handouts only."
+source = "https://www.wako.ac.jp/campuslife/barrier-free/study.html"
+checked = 2026-12-31
+found_by = "script"

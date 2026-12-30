@@ -3,7 +3,7 @@
 
 **Good for:** Cheap ways to have a good weekend.
 
-60 offers · 52 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+71 offers · 59 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## United States · 26 schools
 
@@ -82,8 +82,15 @@
 
 - **Lovely Professional University**: [Arts and culture society training](https://www.lpu.in/campus-life/art-and-culture.php) 🤖
 
-## Japan · 1 school
+## Japan · 8 schools
 
+- **Chukyo University**: [Tokugawa Art Museum (徳川美術館)](https://www.chukyo-u.ac.jp/support/studentlife/a12.html) 🤖, [Nagoya City Museum (名古屋市博物館)](https://www.chukyo-u.ac.jp/support/studentlife/a12.html) 🤖
+- **Fukuyama Heisei University**: [Fukuyama City Campus Members (福山市キャンパスメンバーズ制度)](https://www.heisei-u.ac.jp/campuslife/campusmembers/) 🤖
+- **Hiroshima International University**: [Yamato Museum (大和ミュージアム)](https://www.hirokoku-u.ac.jp:443/student/support/museum.html) 🤖
+- **Miyagi Gakuin Women's University**: [Miyagi Museum of Art (campus members)](https://www.mgu.ac.jp/campus/campuslife/campus_members/) 🤖
+- **Nagoya City University**: [Tokugawa Art Museum free entry (徳川美術館)](https://www.nagoya-cu.ac.jp/education/campus-life/museum/) 🤖, [Nagoya City Art Museum free entry (名古屋市美術館)](https://www.nagoya-cu.ac.jp/education/campus-life/museum/) 🤖
+- **Nagoya University**: [Tokugawa Art Museum free entry (徳川美術館)](https://www.nagoya-u.ac.jp/academics/campuslife/membership/index.html) 🤖
+- **Sanyo Gakuen University**: [Okayama Korakuen (岡山後楽園)](https://www.sguc.ac.jp/student/lifesupport/) 🤖, [Okayama Prefectural Museum of Art (岡山県立美術館)](https://www.sguc.ac.jp/student/lifesupport/) 🤖, [Okayama Prefectural Museum (岡山県立博物館)](https://www.sguc.ac.jp/student/lifesupport/) 🤖
 - **The University of Tokyo**: [National museums' permanent collections](https://www.u-tokyo.ac.jp/ja/students/facility/h17.html)
 
 ## Vietnam · 1 school

@@ -1,0 +1,25 @@
+name = "Surugadai University"
+country = "JP"
+website = "http://www.surugadai.ac.jp/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office apps (Word, Excel, PowerPoint, Teams) free for students at home."
+who = "Regular undergraduate and graduate students"
+how = "Sign in at office.com with your university email and password, then install the apps."
+limits = "Up to 5 devices per person. Use ends when you leave the university."
+source = "https://www.surugadai.ac.jp/student.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Adobe Creative Cloud"
+category = "software"
+summary = "Adobe apps (PDF, photo and video editing) free for students on personal devices."
+who = "Students and staff"
+how = "Fill in the Adobe use application form (Google Form) linked on the university site."
+limits = "Personal-device use needs an application and must meet set conditions. Also on campus PCs."
+source = "https://www.surugadai.ac.jp/student.html"
+checked = 2026-12-31
+found_by = "script"

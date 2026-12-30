@@ -1,0 +1,36 @@
+name = "Hoseo University"
+country = "KR"
+website = "http://www.hoseo.ac.kr/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Genuine Office apps for up to 5 PCs or laptops and 5 mobile devices, free through the school licence."
+who = "Students and staff of the school"
+how = "Apply for an Office 365 account and install it (guide on the school software page)."
+limits = "Not usable after graduation or withdrawal; personal use allowed on personal devices."
+source = "https://www.hoseo.ac.kr/Home/Contents.mbz?action=MAPP_1912021497"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "OneDrive (1TB)"
+category = "cloud"
+summary = "1 TB Microsoft cloud storage and student web Office, provided with the free Office 365 programme."
+who = "Students and staff of the school"
+how = "Log in with the Office 365 account."
+limits = "Not usable after graduation or withdrawal."
+source = "https://www.hoseo.ac.kr/Home/Contents.mbz?action=MAPP_1912021497"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Windows 10 Education (upgrade licence)"
+category = "software"
+summary = "Free upgrade from Windows 7 or 8 to Windows 10 Education on one personal PC."
+who = "Students of schools with a Microsoft campus agreement"
+how = "Follow the Windows 10 edu upgrade guide on the school page."
+limits = "One personal PC; usable during and after study."
+source = "https://www.hoseo.ac.kr/Home/Contents.mbz?action=MAPP_1912021497"
+checked = 2026-12-31
+found_by = "script"

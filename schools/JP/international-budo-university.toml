@@ -1,0 +1,25 @@
+name = "International Budo University"
+country = "JP"
+website = "http://www.budo-u.ac.jp/"
+
+[[offers]]
+name = "Health consultation (健康相談)"
+category = "health"
+summary = "Free health consultations with a physician, an orthopaedic doctor for sports injuries, or a registered dietitian."
+who = "Students"
+how = "Book an appointment (予約制) with the health services."
+limits = "By appointment only."
+source = "http://www.budo-u.ac.jp/campuslife/health.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Student counselling room (学生相談室)"
+category = "health"
+summary = "Confidential counselling with counsellors on mental health and student-life worries."
+who = "All students"
+how = "Contact the student counselling room."
+limits = "Family members and staff may consult only about a student."
+source = "http://www.budo-u.ac.jp/campuslife/health.html"
+checked = 2026-12-31
+found_by = "script"

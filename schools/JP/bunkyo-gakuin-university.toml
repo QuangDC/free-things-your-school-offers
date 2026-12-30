@@ -1,0 +1,13 @@
+name = "Bunkyo Gakuin University"
+country = "JP"
+website = "https://www.bgu.ac.jp/"
+
+[[offers]]
+name = "Student counselling room (学生相談室)"
+category = "health"
+summary = "Doctors and counsellors talk with students about problems and worries, free of charge."
+who = "Students"
+how = "Visit the counselling room, Hongo campus, Arena building M2F"
+source = "https://www.bgu.ac.jp/students/support/infirmary/"
+checked = 2026-12-31
+found_by = "script"

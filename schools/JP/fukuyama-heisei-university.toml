@@ -1,0 +1,14 @@
+name = "Fukuyama Heisei University"
+country = "JP"
+website = "http://www.heisei-u.ac.jp/"
+
+[[offers]]
+name = "Fukuyama City Campus Members (福山市キャンパスメンバーズ制度)"
+category = "culture"
+summary = "Students and staff can see all permanent and special exhibitions at 10 Fukuyama museums for free."
+who = "Students and staff"
+how = "Show your student card at the museum reception"
+limits = "Covers 10 facilities in Fukuyama city"
+source = "https://www.heisei-u.ac.jp/campuslife/campusmembers/"
+checked = 2026-12-31
+found_by = "script"

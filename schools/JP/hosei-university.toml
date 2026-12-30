@@ -1,0 +1,13 @@
+name = "Hosei University"
+country = "JP"
+website = "http://www.hosei.ac.jp/"
+
+[[offers]]
+name = "Legal consultation (法律相談)"
+category = "other"
+summary = "Student counselling rooms offer free legal advice to students."
+who = "Students"
+how = "Contact the student counselling room at Ichigaya, Tama or Koganei"
+source = "https://www.hosei.ac.jp/campuslife/support/sodanmadoguchi/gakusei-sodanshitsu/"
+checked = 2026-12-31
+found_by = "script"

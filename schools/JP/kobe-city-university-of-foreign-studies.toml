@@ -1,0 +1,14 @@
+name = "Kobe City University of Foreign Studies"
+country = "JP"
+website = "https://www.kobe-cufs.ac.jp/"
+
+[[offers]]
+name = "Counselling (カウンセリング)"
+category = "health"
+summary = "Free counselling for students, in person, by Zoom or by phone; sessions last 45 minutes and can be repeated."
+who = "Students (parents may also consult)"
+how = "Book an appointment in advance; same-day slots may be available"
+limits = "First visit is best in person; the university may contact family in emergencies"
+source = "https://www.kobe-cufs.ac.jp/campuslife/consultation/consultation.html"
+checked = 2026-12-31
+found_by = "script"

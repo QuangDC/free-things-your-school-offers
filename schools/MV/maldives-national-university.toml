@@ -1,0 +1,14 @@
+name = "Maldives National University"
+country = "MV"
+website = "https://mnu.edu.mv/"
+
+[[offers]]
+name = "Public transport"
+category = "transport"
+summary = "The Student ID Card gives students free access to public transport."
+who = "Students with a valid MNU Student ID Card"
+how = "Show your valid Student ID Card when asked."
+limits = "Student ID must be valid and presented on request."
+source = "https://mnu.edu.mv/current-students/"
+checked = 2026-12-31
+found_by = "script"

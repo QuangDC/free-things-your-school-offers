@@ -1,0 +1,14 @@
+name = "Teikyo Heisei University"
+country = "JP"
+website = "http://www.teikyo-u.ac.jp/"
+
+[[offers]]
+name = "Student counselling by psychologist (学生相談室)"
+category = "health"
+summary = "Students can get free counselling from a certified psychologist, held once or twice a month at the Student Counselling Room."
+who = "Students"
+how = "Book by going to the Health Management Center, or by phone, mail or email"
+limits = "Held once or twice a month; weekdays 9:30 to 16:30 at the Fukuoka campus"
+source = "https://www.teikyo-u.ac.jp/studentlife/life_support/counsel"
+checked = 2026-12-31
+found_by = "script"

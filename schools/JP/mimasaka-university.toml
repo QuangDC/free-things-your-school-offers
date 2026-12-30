@@ -1,0 +1,14 @@
+name = "Mimasaka University"
+country = "JP"
+website = "https://www.mimasaka.jp/"
+
+[[offers]]
+name = "Vegetable stand (無料野菜スタンド)"
+category = "food"
+summary = "Fresh vegetables donated free by staff, alumni and local people are set out in the main building corridor."
+who = "Students"
+how = "Take vegetables from the stand in the main building corridor"
+limits = "Donated produce; amounts vary"
+source = "https://mimasaka.jp/campus/vegetable/"
+checked = 2026-12-31
+found_by = "script"

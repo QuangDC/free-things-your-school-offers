@@ -3,7 +3,7 @@
 
 **Good for:** Clothes for the interview, photos, skills for your CV.
 
-320 offers · 295 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+322 offers · 297 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -326,6 +326,10 @@
 - **Politecnico di Bari**: [Career Service](https://www.poliba.it/it/domande-frequenti-e-contatti) 🤖
 - **Roma Tre University**: [Help Desk Employment Contract](https://www.uniroma3.it/en/students/graduates/placement-and-career-services/certification-and-counselling/help-desk-employment-contract/) 🤖
 
+## Japan · 1 school
+
+- **Kyoritsu Women's University**: [Resume and envelope (履歴書・自己紹介書)](http://www.kyoritsu-wu.ac.jp/career/message/students/) 🤖
+
 ## Lithuania · 1 school
 
 - **Vytautas Magnus University**: [VMU Career Centre services](https://www.vdu.lt/en/international-cooperation/for-students/practical-information-for-incoming-students/student-wellbeing/) 🤖
@@ -355,6 +359,10 @@
 ## South Africa · 1 school
 
 - **North-West University**: [Course and career guidance assessment](https://services.nwu.ac.za/student-counselling-and-development/career-or-study-guidance-and-counselling) 🤖
+
+## South Korea · 1 school
+
+- **CHA University**: [Jobplanet content (잡플래닛)](https://career.cha.ac.kr/) 🤖
 
 ## Spain · 2 schools
 

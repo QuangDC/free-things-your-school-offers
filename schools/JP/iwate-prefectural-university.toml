@@ -1,0 +1,25 @@
+name = "Iwate Prefectural University"
+country = "JP"
+website = "http://www.iwate-pu.ac.jp/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft 365 installed free after enrolment, including Word, Excel and PowerPoint."
+who = "Enrolled students"
+how = "Install following the guidance at new-student orientation"
+limits = "Usable only while enrolled"
+source = "https://www.iwate-pu.ac.jp/life/information/laptop"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Antivirus software (ウイルス対策ソフト)"
+category = "software"
+summary = "Antivirus software installed free after enrolment, alongside Microsoft 365."
+who = "Enrolled students"
+how = "Install following the guidance at new-student orientation"
+limits = "Usable only while enrolled"
+source = "https://www.iwate-pu.ac.jp/life/information/laptop"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,14 @@
+name = "Tenri University"
+country = "JP"
+website = "http://www.tenri-u.ac.jp/"
+
+[[offers]]
+name = "Student counselling (学生相談室)"
+category = "health"
+summary = "Free, confidential counselling for students in person, by phone or by letter."
+who = "Students"
+how = "Visit the Student Support Office or call 0743-63-8443."
+limits = "Open Mon-Fri 9:45-17:45 at Sonouchi campus."
+source = "https://www.tenri-u.ac.jp/life/support/counseling/"
+checked = 2026-12-31
+found_by = "script"

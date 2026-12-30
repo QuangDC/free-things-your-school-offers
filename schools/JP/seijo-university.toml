@@ -1,0 +1,25 @@
+name = "Seijo University"
+country = "JP"
+website = "http://www.seijo.ac.jp/"
+
+[[offers]]
+name = "University health room (大学保健室)"
+category = "health"
+summary = "Campus health room where all services are free, including nurse health consultations."
+who = "Students"
+how = "Walk in to the health room on the 1st floor of Building 1."
+limits = "Scheduled nurse hours on 2nd and 4th Tuesdays 13:00-15:00; other times also accepted."
+source = "https://www.seijo.ac.jp/students/campus-life/medical-service/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Student legal consultation (学生法律相談)"
+category = "other"
+summary = "Free legal advice by email or in person, arranged with a partner law firm, for personal legal problems."
+who = "Students"
+how = "Contact through the student services office (see the page)."
+limits = "Personal legal problems only."
+source = "https://www.seijo.ac.jp/students/campus-life/law-service/index.html"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,14 @@
+name = "Jikei University School of Medicine"
+country = "JP"
+website = "http://www.jikei.ac.jp/"
+
+[[offers]]
+name = "Student counselling room (学生相談室)"
+category = "health"
+summary = "Counselling for students, with no consultation fee, and a doctor referral if wanted."
+who = "Students (Kokuryo campus, medicine and nursing)"
+how = "Set a meeting time with the counselling room"
+limits = "About 50 minutes per session; mainly in person"
+source = "https://www.jikei.ac.jp/university/student-support-counselingroom/"
+checked = 2026-12-31
+found_by = "script"

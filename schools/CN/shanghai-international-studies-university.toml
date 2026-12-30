@@ -1,0 +1,12 @@
+name = "Shanghai International Studies University"
+country = "CN"
+website = "http://www.shisu.edu.cn/"
+
+[[offers]]
+name = "WPS 365 flagship edition"
+category = "software"
+summary = "WPS 365 flagship edition unlocked free for SISU students as a new-semester gift."
+who = "SISU students"
+source = "http://itc.shisu.edu.cn"
+checked = 2026-12-31
+found_by = "script"

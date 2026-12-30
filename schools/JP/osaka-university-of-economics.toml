@@ -1,0 +1,14 @@
+name = "Osaka University of Economics"
+country = "JP"
+website = "http://www.osaka-ue.ac.jp/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft 365 desktop and mobile apps that students can install on personal devices at no cost."
+who = "Enrolled students and staff"
+how = "Sign in to KVC, then download the Microsoft 365 apps."
+limits = "Up to 5 personal devices; latest version only; ends when you leave the university. New students from 1 April."
+source = "https://www.osaka-ue.ac.jp:443/profile/jyohou/jcenter/guide1/office.html"
+checked = 2026-12-31
+found_by = "script"

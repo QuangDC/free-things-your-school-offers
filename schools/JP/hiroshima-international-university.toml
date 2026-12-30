@@ -1,0 +1,25 @@
+name = "Hiroshima International University"
+country = "JP"
+website = "http://www.hirokoku-u.ac.jp/"
+
+[[offers]]
+name = "Yamato Museum (大和ミュージアム)"
+category = "culture"
+summary = "Students and staff show their student ID to see the permanent and special exhibitions for free, as many times as they like."
+who = "Students and staff"
+how = "Show your student ID at the Yamato Museum entrance"
+limits = "Events run by other groups may charge a fee"
+source = "https://www.hirokoku-u.ac.jp:443/student/support/museum.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Kurose town shuttle bus (黒瀬町内シャトルバス)"
+category = "transport"
+summary = "Free shuttle bus between Kurose town stops and the Higashi-Hiroshima campus for students."
+who = "Students"
+how = "Ride without a reservation; check the operating schedule on the page"
+limits = "Limited seats; you may not be able to board if the bus is full"
+source = "https://www.hirokoku-u.ac.jp:443/student/support/freebus/"
+checked = 2026-12-31
+found_by = "script"

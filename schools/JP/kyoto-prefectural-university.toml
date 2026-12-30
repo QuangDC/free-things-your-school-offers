@@ -1,0 +1,13 @@
+name = "Kyoto Prefectural University"
+country = "JP"
+website = "http://www.kpu.ac.jp/"
+
+[[offers]]
+name = "Counselling (学生相談室)"
+category = "health"
+summary = "Confidential counselling by specialist counsellors and psychiatrists for student problems."
+who = "Students"
+how = "Visit the student counselling room or contact it through the link on the page"
+source = "https://www.kpu.ac.jp/campus-life/support/counseling/"
+checked = 2026-12-31
+found_by = "script"

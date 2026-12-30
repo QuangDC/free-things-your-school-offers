@@ -1,0 +1,14 @@
+name = "Kangwon National University"
+country = "KR"
+website = "http://www.kangwon.ac.kr/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Genuine Microsoft Office apps (Word, Excel, PowerPoint, Outlook) free to use, with 5 GB OneDrive storage per person."
+who = "Enrolled students (including leave of absence) and staff"
+how = "Apply through the IT service site (Microsoft 365 registration), then log in with the campus account."
+limits = "Install on up to 5 devices; 5 GB storage per person; campus-specific account domain."
+source = "https://itservice.kangwon.ac.kr/itservice/conts/620/web.do"
+checked = 2026-12-31
+found_by = "script"

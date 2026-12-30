@@ -1,0 +1,13 @@
+name = "Saga University"
+country = "JP"
+website = "http://www.saga-u.ac.jp/"
+
+[[offers]]
+name = "OneDrive"
+category = "storage"
+summary = "Microsoft cloud file storage, free for students and staff through the university Microsoft 365 account."
+who = "Students and staff"
+how = "Sign in to the Microsoft 365 portal with the university account."
+source = "https://www.cc.saga-u.ac.jp/use/microsoft"
+checked = 2026-12-31
+found_by = "script"

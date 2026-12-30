@@ -1,0 +1,14 @@
+name = "Osaka Sangyo University"
+country = "JP"
+website = "http://www.osaka-sandai.ac.jp/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Office 365 apps such as Word, Excel and PowerPoint, installed on up to 5 personal devices."
+who = "Enrolled students"
+how = "No application needed. Sign up at the Office365 site with your student main email address."
+limits = "Only while enrolled; uninstall after graduation. Access works on Windows only."
+source = "http://wr19.osaka-sandai.ac.jp/cnt/soft/MS27_EESoffice365.html"
+checked = 2026-12-31
+found_by = "script"

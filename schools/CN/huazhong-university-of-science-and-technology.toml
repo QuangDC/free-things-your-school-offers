@@ -1,0 +1,43 @@
+name = "Huazhong University of Science and Technology"
+country = "CN"
+website = "http://www.hust.edu.cn/"
+
+[[offers]]
+name = "Microsoft software series (微软系列软件)"
+category = "software"
+summary = "Genuine Microsoft software, free for staff and students through an online genuine-activation service."
+who = "Students and staff"
+how = "Apply online through the genuine software activation service"
+source = "http://ncc.hust.edu.cn/sjyyyfw/fwlb/rjzbh.htm"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "SAS"
+category = "software"
+summary = "Genuine SAS software, free for staff and students through an online genuine-activation service."
+who = "Students and staff"
+how = "Apply online through the genuine software activation service"
+source = "http://ncc.hust.edu.cn/sjyyyfw/fwlb/rjzbh.htm"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "WPS"
+category = "software"
+summary = "Genuine WPS Office, free for staff and students through an online genuine-activation service."
+who = "Students and staff"
+how = "Apply online through the genuine software activation service"
+source = "http://ncc.hust.edu.cn/sjyyyfw/fwlb/rjzbh.htm"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "MATLAB"
+category = "software"
+summary = "Genuine MATLAB software, free for staff and students through an online genuine-activation service."
+who = "Students and staff"
+how = "Apply online through the genuine software activation service"
+source = "http://ncc.hust.edu.cn/sjyyyfw/fwlb/rjzbh.htm"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,13 @@
+name = "Kyoto Seika University"
+country = "JP"
+website = "http://www.kyoto-seika.ac.jp/"
+
+[[offers]]
+name = "Adobe software"
+category = "software"
+summary = "Adobe software lent by the university that students can use at no cost, listed on the campus life page."
+who = "Students"
+how = "Find it in the university-lent software list on the campus life page"
+source = "https://www.kyoto-seika.ac.jp/campuslife/index.html"
+checked = 2026-12-31
+found_by = "script"

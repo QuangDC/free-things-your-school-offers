@@ -1,0 +1,23 @@
+name = "Nagoya City University"
+country = "JP"
+website = "http://www.nagoya-cu.ac.jp/"
+
+[[offers]]
+name = "Tokugawa Art Museum free entry (徳川美術館)"
+category = "culture"
+summary = "Free entry to Tokugawa Art Museum for Nagoya City University students who show their student card."
+who = "Nagoya City University students"
+how = "Show your student card at the museum"
+source = "https://www.nagoya-cu.ac.jp/education/campus-life/museum/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Nagoya City Art Museum free entry (名古屋市美術館)"
+category = "culture"
+summary = "Free entry to Nagoya City Art Museum for Nagoya City University students who show their student card."
+who = "Nagoya City University students"
+how = "Show your student card at the entrance"
+source = "https://www.nagoya-cu.ac.jp/education/campus-life/museum/"
+checked = 2026-12-31
+found_by = "script"

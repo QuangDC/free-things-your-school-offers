@@ -1,0 +1,14 @@
+name = "Meiji University"
+country = "JP"
+website = "http://www.meiji.ac.jp/"
+
+[[offers]]
+name = "Kanagawa university shared library pass (共通閲覧証)"
+category = "library"
+summary = "A pass that lets students use the libraries of other Kanagawa university libraries, issued at the Ikuta library."
+who = "Students of the Science & Technology and Agriculture faculties at Ikuta"
+how = "Fill in the form at the Ikuta library reference desk and show your student card"
+limits = "Valid only within the fiscal year of issue"
+source = "https://www.meiji.ac.jp/library/use/otherlibraries.html"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,12 @@
+name = "IT Park University"
+country = "UZ"
+website = "https://itpu.uz/"
+
+[[offers]]
+name = "Online courses"
+category = "learning"
+summary = "Students can take free online courses, in addition to online and on-campus professional training."
+who = "Students"
+source = "https://itpu.uz/en/master"
+checked = 2026-12-31
+found_by = "script"

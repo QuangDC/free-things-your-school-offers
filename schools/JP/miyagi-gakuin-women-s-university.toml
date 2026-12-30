@@ -1,0 +1,14 @@
+name = "Miyagi Gakuin Women's University"
+country = "JP"
+website = "http://www.mgu.ac.jp/"
+
+[[offers]]
+name = "Miyagi Museum of Art (campus members)"
+category = "culture"
+summary = "Free entry to the permanent exhibition at the Miyagi Museum of Art for students who show their student ID."
+who = "Students (show student ID)"
+how = "Show your student ID at the museum reception."
+limits = "Special exhibitions are half price, not free; day tickets only."
+source = "https://www.mgu.ac.jp/campus/campuslife/campus_members/"
+checked = 2026-12-31
+found_by = "script"

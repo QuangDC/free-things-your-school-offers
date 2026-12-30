@@ -1,0 +1,14 @@
+name = "University of the Sacred Heart Tokyo"
+country = "JP"
+website = "http://www.u-sacred-heart.ac.jp/"
+
+[[offers]]
+name = "Sanitary pads (OiTr)"
+category = "health"
+summary = "Free sanitary pads are available at seven campus locations, set up with the student group HER CARE."
+who = "Students"
+how = "Use the free dispensers at the seven campus spots"
+limits = "Seven campus locations only"
+source = "https://www.u-sacred-heart.ac.jp/students/"
+checked = 2026-12-31
+found_by = "script"

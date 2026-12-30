@@ -3,7 +3,7 @@
 
 **Good for:** Someone to explain a hard subject, free courses, exam practice.
 
-1003 offers · 879 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+1012 offers · 886 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -925,6 +925,15 @@
 - **University of Catania**: [Communication training (Comunicazione e ascolto)](https://www.unict.it/it/servizi/counseling-psicologico) 🤖, [Language courses (CLA)](https://www.unict.it/it/internazionale) 🤖
 - **University of Perugia**: [Educational counselling (counseling pedagogico-didattico)](https://www.unipg.it/servizi/counseling-psicologico-e-pedagogico-didattico) 🤖
 
+## Japan · 6 schools
+
+- **Aichi University**: [ALC NetAcademy NEXT](https://www.aichi-u.ac.jp/guide/op_student) 🤖
+- **Institute of Science Tokyo**: [Accessibility Leader course (アクセシビリティリーダー)](https://www.titech.ac.jp/english/student-support/students/counseling/barrierfree) 🤖
+- **Keisen University**: [Japanese teaching exam prep course (対策講座)](https://www.keisen.ac.jp/career/license/japanese/) 🤖
+- **Kwansei Gakuin University**: [IELTS preparation course (IELTS無料対策講座)](https://ciec.kwansei.ac.jp/abroad/preparation/english-support/free-courses) 🤖, [Exam practice book loan (問題集の貸出)](https://ciec.kwansei.ac.jp/abroad/preparation/english-support/free-courses) 🤖, [TOEFL ITP (free test)](https://www.kwansei.ac.jp/campuslife/) 🤖
+- **Kyoritsu Women's University**: [E-learning English course (e-learning 英語塾)](http://www.kyoritsu-wu.ac.jp/about/effort/it-support.html) 🤖
+- **Sapporo University**: [Learning support centre SULAC (スーラック)](https://www.sapporo-u.ac.jp/campuslife/) 🤖
+
 ## Malaysia · 1 school
 
 - **Quest International University**: [Enhanced Academic Support (EASY)](https://qiu.edu.my/students/) 🤖
@@ -954,6 +963,10 @@
 ## Switzerland · 1 school
 
 - **EHL Hospitality Business School**: [Writing Center](https://www.ehl.edu/en/life-at-ehl/wellbeing-and-support) 🤖
+
+## Uzbekistan · 1 school
+
+- **IT Park University**: [Online courses](https://itpu.uz/en/master) 🤖
 
 ## Vietnam · 1 school
 

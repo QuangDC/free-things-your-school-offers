@@ -1,0 +1,14 @@
+name = "Shanghai Jiao Tong University"
+country = "CN"
+website = "http://www.sjtu.edu.cn/"
+
+[[offers]]
+name = "Qwen Office AI credits (千问办公)"
+category = "ai"
+summary = "Free monthly AI credits for the Qwen office AI tool for SJTU students and staff."
+who = "SJTU students and staff"
+how = "Claim through the network centre notice on net.sjtu.edu.cn."
+limits = "2000 credits per month."
+source = "https://net.sjtu.edu.cn/"
+checked = 2026-12-31
+found_by = "script"

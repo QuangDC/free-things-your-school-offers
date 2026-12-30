@@ -3,7 +3,7 @@
 
 **Good for:** Someone to talk to, check-ups, a place to exercise, period products.
 
-1096 offers · 910 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+1142 offers · 953 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## United States · 689 schools
 
@@ -894,6 +894,10 @@
 - **Punjab Engineering College**: [Student counselling cell](https://pec.ac.in/student-counselling-cell) 🤖
 - **St. Joseph's College of Commerce**: [Student counselling](https://sjcc.edu.in/counselling_centre.php) 🤖
 
+## Indonesia · 1 school
+
+- **Universitas Wijaya Kusuma Purwokerto**: [Health check (Cek Kesehatan Gratis)](https://unwiku.ac.id/pengumuman/cek-kesehatan-gratis-ckg-untuk-mahasiswa-baru-universitas-wijayakusuma-purwokerto/) 🤖
+
 ## Ireland · 7 schools
 
 - **Dublin City University**: [Counselling and personal development](https://www.dcu.ie/counselling), [Period products](https://www.dcu.ie/studentsupport/international) 🤖
@@ -919,6 +923,49 @@
 - **University of Perugia**: [Psychological counselling (counseling psicologico)](https://www.unipg.it/servizi/counseling-psicologico-e-pedagogico-didattico) 🤖, [Educational counselling (counseling pedagogico-didattico)](https://www.unipg.it/servizi/counseling-psicologico-e-pedagogico-didattico) 🤖
 - **University of Urbino**: [Psychological counselling (Sostegno Psicologico)](https://www.uniurb.it/studiaconnoi/futuri-studenti/orientarsi-e-scegliere/counseling-e-sostegno-psicologico) 🤖
 - **Università eCampus**: [Online counselling (counseling psicologico)](https://www.uniecampus.it/studenti/counseling) 🤖
+
+## Japan · 40 schools
+
+- **Bunkyo Gakuin University**: [Student counselling room (学生相談室)](https://www.bgu.ac.jp/students/support/infirmary/) 🤖
+- **Chukyo University**: [School-doctor health consultation (校医による健康相談)](https://www.chukyo-u.ac.jp/support/studentlife/a2.html) 🤖
+- **Chuo University**: [Sanitary products (生理用品の無料配布)](http://www.chuo-u.ac.jp/campuslife/diversity/gs/sanitary/) 🤖
+- **Daiichi Institute of Technology**: [Counselling room (カウンセリングルーム)](https://kagoshima.daiichi-koudai.ac.jp/counseling/) 🤖
+- **Fukui University of Technology**: [Counselling (学生生活支援室)](https://www.fukui-ut.ac.jp/life/student/) 🤖
+- **Fukuoka Prefectural University**: [Student counselling (学生相談室)](http://www.fukuoka-pu.ac.jp/studentLife/consult.html) 🤖
+- **Fukuoka University**: [Student counselling (学生心理相談室)](https://www.fukuoka-u.ac.jp/support/life/counseling.html) 🤖
+- **Hanazono University**: [Student counselling room (学生相談支援室)](https://www.hanazono.ac.jp/for_student/student_support/student_consultation) 🤖
+- **Institute of Science Tokyo**: [Sanitary pads in campus restrooms](https://www.titech.ac.jp/english/student-support/students/health/free-sanitarypad) 🤖
+- **International Budo University**: [Health consultation (健康相談)](http://www.budo-u.ac.jp/campuslife/health.html) 🤖, [Student counselling room (学生相談室)](http://www.budo-u.ac.jp/campuslife/health.html) 🤖
+- **Jikei University School of Medicine**: [Student counselling room (学生相談室)](https://www.jikei.ac.jp/university/student-support-counselingroom/) 🤖
+- **Kansai University of International Studies**: [Student counselling room (学生相談室)](https://www.kuins.ac.jp/campuslife/support/counseling.html) 🤖
+- **Kobe City University of Foreign Studies**: [Counselling (カウンセリング)](https://www.kobe-cufs.ac.jp/campuslife/consultation/consultation.html) 🤖
+- **Kobe Design University**: [Annual health checkup (定期健康診断)](https://www.kobe-du.ac.jp/support/campuslife/health/) 🤖
+- **Kogakkan University**: [Student counselling room (学生相談室)](https://www.kogakkan-u.ac.jp/campuslife/counseling.php) 🤖
+- **Komazawa University**: [Sanitary products (OiTr dispensers)](https://www.komazawa-u.ac.jp/campuslife/student-life-support/oitr.html) 🤖, [Student counselling room (学生相談室)](https://www.komazawa-u.ac.jp/campuslife/student-life-support/consultation-method/) 🤖
+- **Kwansei Gakuin University**: [Student counselling (学生支援相談室)](https://www.kwansei.ac.jp/campuslife/counseling.html) 🤖
+- **Kyoto City University of Arts**: [Student counselling room (学生相談室)](https://www.kcua.ac.jp/student/campus/advise/) 🤖
+- **Kyoto Prefectural University**: [Counselling (学生相談室)](https://www.kpu.ac.jp/campus-life/support/counseling/) 🤖
+- **Meikai University**: [Student counselling (学生相談)](https://www.meikai.ac.jp/campuslife/urayasu-support/gakuseisoudan/) 🤖
+- **Mejiro University**: [Counselling (相談)](https://www.mejiro.ac.jp/univ/campuslife/shinjuku/support/counselling/) 🤖
+- **Nagano University**: [Student counselling (学生相談)](https://www.nagano.ac.jp/campus_life/support/counseling/index.php) 🤖
+- **Nagoya Institute of Technology**: [Student consultation room (学生なんでも相談室)](https://www.nitech.ac.jp/campus/counsel/all.html) 🤖
+- **Nagoya University of Economics**: [Counselling (学生相談室)](http://www.nagoya-ku.ac.jp/support/counseling/) 🤖
+- **National Institute of Fitness and Sports Kanoya**: [Counselling (Student Support Office)](https://www.nifs-k.ac.jp/campus-life/student-support/student-support-office/) 🤖
+- **Osaka Institute of Technology**: [Psychological counselling (カウンセリング)](https://www.oit.ac.jp/gakusei/counseling.html) 🤖
+- **Reitaku University**: [Counselling (カウンセリング)](https://www.reitaku-u.ac.jp/campuslife/support/counselling/) 🤖
+- **Sapporo Gakuin University**: [Student counselling room (学生相談室)](https://www.sgu.ac.jp:443/campuslife/counseling-room-2.html) 🤖
+- **Seijo University**: [University health room (大学保健室)](https://www.seijo.ac.jp/students/campus-life/medical-service/) 🤖
+- **Soka University**: [Regular student health check (定期健康診断)](https://www.soka.ac.jp/campuslife/healthcenter/) 🤖
+- **Sonoda Women's University**: [Student counselling room (学生相談室)](http://www.sonoda-u.ac.jp/campuslife/student-counseling-center.html) 🤖
+- **Teikyo Heisei University**: [Student counselling by psychologist (学生相談室)](https://www.teikyo-u.ac.jp/studentlife/life_support/counsel) 🤖
+- **Tenri University**: [Student counselling (学生相談室)](https://www.tenri-u.ac.jp/life/support/counseling/) 🤖
+- **Tezukayama University**: [Student counselling room (学生相談室)](https://www.tezukayama-u.ac.jp/campuslife/system/counselling/) 🤖
+- **Tokiwa University**: [Student counselling room (学生相談室)](https://www.tokiwa.ac.jp/campuslife/counseling/) 🤖
+- **Tokyo University of Foreign Studies**: [Student counselling services (学生相談)](https://www.tufs.ac.jp/student/consultation/) 🤖
+- **Toyama University of International Studies**: [Health check-ups (健康診断)](https://www.tuins.ac.jp/campuslife/health/) 🤖
+- **University of the Sacred Heart Tokyo**: [Sanitary pads (OiTr)](https://www.u-sacred-heart.ac.jp/students/) 🤖
+- **Yamagata University**: [Sanitary products (生理用品の無償配布)](https://www.diversity.yamagata-u.ac.jp/archives/9543) 🤖
+- **Yokohama City University**: [On-campus counselling (各種相談窓口)](https://www.yokohama-cu.ac.jp/students/counseling/index.html) 🤖
 
 ## Lithuania · 1 school
 
@@ -989,6 +1036,10 @@
 - **University of Limpopo**: [Counselling and mental health services (CSCD)](https://www.ul.ac.za/student-counselling/) 🤖
 - **University of the Witwatersrand**: [ICAS-Wits crisis texting app](https://www.wits.ac.za/ccdu/contact-us/) 🤖
 
+## South Korea · 1 school
+
+- **Chonnam National University**: [Student counselling centre (학생생활상담센터)](https://www.jnu.ac.kr/MainUniLife/StudentSupport/CounselingGC) 🤖
+
 ## Spain · 2 schools
 
 - **GBSB Global Business School**: [Entrepreneurship counselling sessions](https://www.global-business-school.org/entrepreneurship-center/) 🤖
@@ -1001,6 +1052,10 @@
 ## Switzerland · 1 school
 
 - **ETH Zurich**: [Counselling and coaching sessions](https://ethz.ch/students/en/counselling/beratung-coaching/sessions.html)
+
+## Thailand · 1 school
+
+- **Sripatum University**: [University Infirmary (SPU Health Centre)](https://spuic.spu.ac.th/community/student-services/) 🤖, [Psychologist consultation (Counseling Center)](https://spuic.spu.ac.th/community/student-services/) 🤖
 
 ## Türkiye · 2 schools
 

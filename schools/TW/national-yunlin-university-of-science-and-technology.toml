@@ -1,0 +1,13 @@
+name = "National Yunlin University of Science and Technology"
+country = "TW"
+website = "http://www.yuntech.edu.tw/"
+
+[[offers]]
+name = "Microsoft Azure Dev Tools for Teaching"
+category = "software"
+summary = "Free professional developer tools, software and services for teachers and students, for use in teaching and research."
+who = "Teachers and students of the university"
+how = "Sign in at aka.ms/devtoolsforteaching with your school account and download the software"
+source = "https://tcx.yuntech.edu.tw/index.php/school-software/item/153-microsoft-azure-dev-tools-for-teaching"
+checked = 2026-12-31
+found_by = "script"

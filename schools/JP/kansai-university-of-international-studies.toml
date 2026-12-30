@@ -1,0 +1,14 @@
+name = "Kansai University of International Studies"
+country = "JP"
+website = "http://www.kuins.ac.jp/"
+
+[[offers]]
+name = "Student counselling room (学生相談室)"
+category = "health"
+summary = "Counsellors help students sort out worries face-to-face; appointments can be made in advance."
+who = "Students"
+how = "Visit the counselling room on the 3rd floor of Building 5 or book ahead."
+limits = "Opening days change in long holidays; email is for enquiries only."
+source = "https://www.kuins.ac.jp/campuslife/support/counseling.html"
+checked = 2026-12-31
+found_by = "script"

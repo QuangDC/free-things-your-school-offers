@@ -1,0 +1,25 @@
+name = "Niigata University"
+country = "JP"
+website = "http://www.niigata-u.ac.jp/"
+
+[[offers]]
+name = "MATLAB"
+category = "software"
+summary = "Campus-wide licence for MATLAB, Simulink and 100+ add-ons, usable on any device for coursework and research."
+who = "Niigata University students and staff"
+how = "Create a MathWorks account on the university MATLAB portal with a university email"
+limits = "Only while the university email works; ends after graduation or leaving. Coursework and research use only."
+source = "https://www.cais.niigata-u.ac.jp/service/software/matlab/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "RoadRunner"
+category = "software"
+summary = "Software included in the MATLAB campus-wide licence, free for university members."
+who = "Niigata University members (students and staff)"
+how = "Send your university email and full name in Japanese and English to the university contact"
+limits = "Not linked automatically like MATLAB; the licence administrator grants it manually"
+source = "https://www.cais.niigata-u.ac.jp/service/software/matlab/"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,14 @@
+name = "Tokyo University of Foreign Studies"
+country = "JP"
+website = "http://www.tufs.ac.jp/"
+
+[[offers]]
+name = "Student counselling services (学生相談)"
+category = "health"
+summary = "Several on-campus counselling desks for student life, mental health, harassment and other worries; all consultations are free."
+who = "Students"
+how = "Apply through the student consultation page for the desk you need."
+limits = "Content and privacy are kept strictly confidential."
+source = "https://www.tufs.ac.jp/student/consultation/"
+checked = 2026-12-31
+found_by = "script"

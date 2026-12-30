@@ -1,0 +1,14 @@
+name = "Peking University"
+country = "CN"
+website = "http://www.pku.edu.cn/"
+
+[[offers]]
+name = "CASHL article delivery (文献传递)"
+category = "library"
+summary = "Articles and book chapters from the CASHL collection are delivered with a 100% subsidy for PKU users."
+who = "Peking University library users"
+how = "Log in to the CASHL platform and request the article."
+limits = "Ongoing offer; the free book-loan promotion ended 10 Oct 2026."
+source = "https://www.lib.pku.edu.cn/2xxzzfw/26xwgg/262gglb/eec87621db91453c9d4a05e53aa77d59.htm"
+checked = 2026-12-31
+found_by = "script"

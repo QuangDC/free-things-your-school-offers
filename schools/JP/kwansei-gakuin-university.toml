@@ -1,0 +1,55 @@
+name = "Kwansei Gakuin University"
+country = "JP"
+website = "http://www.kwansei.ac.jp/"
+
+[[offers]]
+name = "IELTS preparation course (IELTS無料対策講座)"
+category = "learning"
+summary = "A free IELTS test-prep course taught by professional instructors through the international education centre."
+who = "Students"
+how = "Watch for course notices on kwic; selected applicants are notified"
+limits = "Only the selected participants get a place"
+source = "https://ciec.kwansei.ac.jp/abroad/preparation/english-support/free-courses"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Exam practice book loan (問題集の貸出)"
+category = "library"
+summary = "Students can borrow practice books for foreign-language proficiency tests at no cost."
+who = "Students"
+how = "Ask at the Language Education Research Centre AV room (Nishinomiya Kamigahara, G building 1F)"
+source = "https://ciec.kwansei.ac.jp/abroad/preparation/english-support/free-courses"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "BiZCAFE free drinks (ビズカフェ)"
+category = "food"
+summary = "Kobe Sanda students get free drinks at BiZCAFE when they bring the campus-only original bottle."
+who = "Students at the Kobe Sanda campus"
+how = "Bring the campus-only original bottle to the cafe"
+limits = "Kobe Sanda campus students; original bottle required"
+source = "https://www.kwansei.ac.jp/campuslife/dininghall_shop.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Student counselling (学生支援相談室)"
+category = "health"
+summary = "Psychological counselling for student life problems, plus a free law consultation, all at no cost."
+who = "Students"
+how = "Contact the Student Support Counselling Room"
+source = "https://www.kwansei.ac.jp/campuslife/counseling.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "TOEFL ITP (free test)"
+category = "learning"
+summary = "Students can take the TOEFL ITP test for free, listed with English e-learning materials."
+who = "Students"
+how = "Ask the language education office about the test schedule"
+source = "https://www.kwansei.ac.jp/campuslife/"
+checked = 2026-12-31
+found_by = "script"

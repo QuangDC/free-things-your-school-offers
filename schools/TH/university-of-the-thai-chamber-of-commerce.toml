@@ -1,0 +1,22 @@
+name = "University of the Thai Chamber of Commerce"
+country = "TH"
+website = "https://www.utcc.ac.th/"
+
+[[offers]]
+name = "Canva Pro"
+category = "software"
+summary = "Premium online design tool with templates, premium images and video, and AI design features."
+who = "All UTCC students, all faculties"
+source = "https://www.utcc.ac.th/get-canva-pro-ai-copilot-utcc/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Copilot"
+category = "ai"
+summary = "AI assistant that helps students find information, analyse, brainstorm and create content for their studies."
+who = "All UTCC students"
+limits = "Free for the whole academic journey"
+source = "https://www.utcc.ac.th/get-canva-pro-ai-copilot-utcc/"
+checked = 2026-12-31
+found_by = "script"

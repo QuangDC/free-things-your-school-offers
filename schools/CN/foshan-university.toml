@@ -1,0 +1,13 @@
+name = "Foshan University"
+country = "CN"
+website = "http://www.fosu.edu.cn/"
+
+[[offers]]
+name = "Library e-books and journals (电子资源)"
+category = "library"
+summary = "Free access to academic e-books, journals, lectures and audiobooks through the library page in the Xuexitong app."
+who = "FOSU students and staff"
+how = "Open the Xuexitong app and enter the library page with invitation code library."
+source = "https://www.fosu.edu.cn/library/service/271.html"
+checked = 2026-12-31
+found_by = "script"

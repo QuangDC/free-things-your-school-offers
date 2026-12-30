@@ -1,0 +1,13 @@
+name = "Kogakkan University"
+country = "JP"
+website = "http://www.kogakkan-u.ac.jp/"
+
+[[offers]]
+name = "Student counselling room (学生相談室)"
+category = "health"
+summary = "Psychological counselling with professional counsellors for study, life and other worries; one-to-one, group or with family."
+who = "Students"
+how = "Visit the student counselling room or talk to a counsellor."
+source = "https://www.kogakkan-u.ac.jp/campuslife/counseling.php"
+checked = 2026-12-31
+found_by = "script"

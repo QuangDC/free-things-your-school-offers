@@ -1,0 +1,13 @@
+name = "Wenzhou University"
+country = "CN"
+website = "http://www.wzu.edu.cn/"
+
+[[offers]]
+name = "Foxit PDF Editor"
+category = "software"
+summary = "PDF editor for changing PDF text and converting PDFs to Word or PowerPoint, offered as a teacher and student benefit."
+who = "Students and teachers"
+how = "Unlock and activate through the link on the IT centre page"
+source = "https://itc.wzu.edu.cn/"
+checked = 2026-12-31
+found_by = "script"

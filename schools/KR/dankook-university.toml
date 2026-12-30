@@ -1,0 +1,25 @@
+name = "Dankook University"
+country = "KR"
+website = "http://www.dankook.ac.kr/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Genuine Microsoft Office provided free to enrolled students, installable on personal PCs and mobile devices."
+who = "Enrolled undergraduate and graduate students"
+how = "Create a Microsoft 365 account via Cloudlink (cloudlink.dankook.ac.kr)"
+limits = "Up to 5 PCs and 5 mobile devices; access removed when student status ends"
+source = "https://cms.dankook.ac.kr/web/office/service"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "OneDrive (5 GB)"
+category = "storage"
+summary = "Personal cloud storage of 5 GB for saving and sharing files, included with Microsoft 365."
+who = "Enrolled undergraduate and graduate students"
+how = "Use the Microsoft 365 account created through Cloudlink"
+limits = "5 GB as of April 2024; the amount may change under vendor policy"
+source = "https://cms.dankook.ac.kr/web/office/service"
+checked = 2026-12-31
+found_by = "script"

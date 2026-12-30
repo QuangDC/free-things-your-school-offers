@@ -1,0 +1,25 @@
+name = "Nagoya University of Commerce and Business"
+country = "JP"
+website = "http://www.nucba.ac.jp/"
+
+[[offers]]
+name = "MacBook Neo"
+category = "hardware"
+summary = "A laptop given free to incoming students, chosen by the school each year."
+who = "First-year students"
+how = "Given to incoming students; see the IT page for details."
+limits = "Model and specs may change without notice."
+source = "https://www.nucba.ac.jp/it/it.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft office applications are also given free together with the laptop."
+who = "First-year students"
+how = "Included with the free laptop."
+limits = "Product line may change without notice."
+source = "https://www.nucba.ac.jp/it/it.html"
+checked = 2026-12-31
+found_by = "script"

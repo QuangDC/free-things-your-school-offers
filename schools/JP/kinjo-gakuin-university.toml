@@ -1,0 +1,25 @@
+name = "Kinjo Gakuin University"
+country = "JP"
+website = "http://www.kinjo-u.ac.jp/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft 365 Office apps, provided free to students after they enrol at the university."
+who = "Students"
+how = "Use the school Microsoft 365 account after enrolment"
+limits = "Free until graduation"
+source = "https://www.kinjo-u.ac.jp/ja/campus-life/laptop/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "K Drive (Google Drive)"
+category = "storage"
+summary = "Google Drive cloud storage through the school account, provided free to students."
+who = "Students"
+how = "Log in with the school account after enrolment"
+limits = "Free until graduation"
+source = "https://www.kinjo-u.ac.jp/ja/campus-life/laptop/"
+checked = 2026-12-31
+found_by = "script"

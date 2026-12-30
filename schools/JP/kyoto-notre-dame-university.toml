@@ -1,0 +1,22 @@
+name = "Kyoto Notre Dame University"
+country = "JP"
+website = "https://www.notredame.ac.jp/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft 365 apps such as Word, Excel and PowerPoint, free for students so there is no need to buy them."
+who = "Students"
+how = "Instructions are given after enrolment."
+source = "https://www.notredame.ac.jp/education/technology/dx/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Printing service (印刷サービス)"
+category = "printing"
+summary = "Printing service that the university offers free of charge on campus."
+who = "Students"
+source = "https://www.notredame.ac.jp/education/technology/dx/"
+checked = 2026-12-31
+found_by = "script"

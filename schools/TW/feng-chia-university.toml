@@ -1,0 +1,14 @@
+name = "Feng Chia University"
+country = "TW"
+website = "http://www.fcu.edu.tw/"
+
+[[offers]]
+name = "Dorm for low-income students (免費住宿)"
+category = "other"
+summary = "Free accommodation at the Fuxing campus for students who qualify as low-income households."
+who = "Students with low-income household status"
+how = "Apply to the school for free accommodation at the Fuxing campus."
+limits = "Only for students who meet the low-income household requirement."
+source = "http://www.fcu.edu.tw/finance/"
+checked = 2026-12-31
+found_by = "script"

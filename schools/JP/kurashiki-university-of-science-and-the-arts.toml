@@ -1,0 +1,14 @@
+name = "Kurashiki University of Science and the Arts"
+country = "JP"
+website = "http://www.kusa.ac.jp/"
+
+[[offers]]
+name = "University bus (Kurashiki)"
+category = "transport"
+summary = "Free university-only shuttle bus for students on orientation days and class days, on set routes."
+who = "Students (show student ID)"
+how = "Show your student ID to the driver when boarding"
+limits = "Not run on makeup or closed days; routes and times vary"
+source = "https://www.kusa.ac.jp/about-university/access/"
+checked = 2026-12-31
+found_by = "script"

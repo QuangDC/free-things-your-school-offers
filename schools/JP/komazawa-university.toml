@@ -1,0 +1,25 @@
+name = "Komazawa University"
+country = "JP"
+website = "http://www.komazawa-u.ac.jp/"
+
+[[offers]]
+name = "Sanitary products (OiTr dispensers)"
+category = "health"
+summary = "Free sanitary napkins from dispensers in campus toilets, received by holding a free app over the dispenser."
+who = "Students, staff and visitors"
+how = "Hold the free OiTr app over the dispenser"
+limits = "Dispensers in 24 private toilets at Komazawa campus"
+source = "https://www.komazawa-u.ac.jp/campuslife/student-life-support/oitr.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Student counselling room (学生相談室)"
+category = "health"
+summary = "Free counselling at the student counselling room, by walk-in, phone or email."
+who = "Komazawa students, their parents and staff"
+how = "Walk in during opening hours, or call or email"
+limits = "Second and later visits usually by appointment"
+source = "https://www.komazawa-u.ac.jp/campuslife/student-life-support/consultation-method/"
+checked = 2026-12-31
+found_by = "script"

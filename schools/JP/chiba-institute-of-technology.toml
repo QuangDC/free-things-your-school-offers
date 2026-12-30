@@ -1,0 +1,14 @@
+name = "Chiba Institute of Technology"
+country = "JP"
+website = "https://www.chibatech.ac.jp/"
+
+[[offers]]
+name = "External article photocopies (学外文献複写)"
+category = "library"
+summary = "Students can get up to 10 external journal articles photocopied free of charge."
+who = "Students (4th-year and graduate students encouraged)"
+how = "Apply through MyLibrary"
+limits = "Up to 10 articles per student"
+source = "https://chibatech.ac.jp/about/library/library-topics/20240508.html"
+checked = 2026-12-31
+found_by = "script"

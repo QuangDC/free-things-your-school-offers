@@ -1,0 +1,14 @@
+name = "Yamanashi Gakuin University"
+country = "JP"
+website = "http://www.ygu.ac.jp/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Latest Word, Excel, PowerPoint and other Office apps, installed on your own devices under the university licence."
+who = "Enrolled students, including graduate students"
+how = "Sign in to Microsoft 365 with the university account, then install from the Apps menu following the guide."
+limits = "Up to 5 licences per device type; licence ends when enrolment ends; connect to the internet at least once a month."
+source = "https://www.ygu.ac.jp/computer/office365/en/"
+checked = 2026-12-31
+found_by = "script"

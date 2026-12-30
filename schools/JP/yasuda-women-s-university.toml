@@ -1,0 +1,14 @@
+name = "Yasuda Women's University"
+country = "JP"
+website = "http://www.yasuda-u.ac.jp/"
+
+[[offers]]
+name = "Weekday breakfast (朝食無料サービス)"
+category = "food"
+summary = "Weekday breakfast served free every day at the student dining hall Mahoroba, with rice and soup or bread and soup."
+who = "Students"
+how = "Go to the student dining hall Mahoroba on weekday mornings."
+limits = "Weekdays only."
+source = "https://www.yasuda-u.ac.jp/life/support/"
+checked = 2026-12-31
+found_by = "script"

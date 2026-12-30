@@ -1,0 +1,14 @@
+name = "Soka University"
+country = "JP"
+website = "http://www.soka.ac.jp/"
+
+[[offers]]
+name = "Regular student health check (定期健康診断)"
+category = "health"
+summary = "Yearly student health check-up at the Health Center, provided free of charge."
+who = "Students"
+how = "Register the health check in advance on the portal and bring your student card and black pen."
+limits = "Only once a year. If you cannot attend the scheduled check, a paid outside clinic visit is needed."
+source = "https://www.soka.ac.jp/campuslife/healthcenter/"
+checked = 2026-12-31
+found_by = "script"

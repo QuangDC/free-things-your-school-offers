@@ -1,0 +1,14 @@
+name = "Aichi University"
+country = "JP"
+website = "http://www.aichi-u.ac.jp/"
+
+[[offers]]
+name = "ALC NetAcademy NEXT"
+category = "learning"
+summary = "Online English e-learning system for TOEIC, TOEFL, grammar and vocabulary, usable anytime."
+who = "Students"
+how = "Log in through the Language Education Research Office e-learning page"
+limits = "Free only while enrolled"
+source = "https://www.aichi-u.ac.jp/guide/op_student"
+checked = 2026-12-31
+found_by = "script"

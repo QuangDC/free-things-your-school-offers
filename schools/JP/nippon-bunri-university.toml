@@ -1,0 +1,14 @@
+name = "Nippon Bunri University"
+country = "JP"
+website = "http://www.nbu.ac.jp/"
+
+[[offers]]
+name = "University school bus (大学スクールバス)"
+category = "transport"
+summary = "Free university school bus and station shuttle, timed to lecture hours."
+who = "Students attending lectures"
+how = "Board at the listed stops; see the access page."
+limits = "Not on Saturdays, Sundays, public holidays or during university breaks."
+source = "https://www.nbu.ac.jp/access/"
+checked = 2026-12-31
+found_by = "script"

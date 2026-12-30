@@ -1,0 +1,25 @@
+name = "Chuo University"
+country = "JP"
+website = "http://www.chuo-u.ac.jp/"
+
+[[offers]]
+name = "Sanitary products (生理用品の無料配布)"
+category = "health"
+summary = "Sanitary products placed free of charge in some university restrooms for students who menstruate."
+who = "Students of Chuo University and its graduate schools"
+how = "Take them from the dispensers in the restrooms listed on the page."
+limits = "Take 1-2 at a time; only some restrooms; not for staff or visitors."
+source = "http://www.chuo-u.ac.jp/campuslife/diversity/gs/sanitary/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "ESET Endpoint Security"
+category = "software"
+summary = "Antivirus software from ESET, licensed by the university and free to install on personal or university computers."
+who = "Students, faculty and staff"
+how = "Download and install from the university ITC software page."
+limits = "Not for correspondence-course students or the attached middle and high schools; one-year licence."
+source = "https://itc.r.chuo-u.ac.jp/com/software/ESET/eset.html"
+checked = 2026-12-31
+found_by = "script"

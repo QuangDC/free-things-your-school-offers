@@ -1,0 +1,36 @@
+name = "Fudan University"
+country = "CN"
+website = "http://www.fudan.edu.cn/"
+
+[[offers]]
+name = "Microsoft Windows"
+category = "software"
+summary = "Genuine Microsoft Windows operating system provided free under the university's Microsoft licence."
+who = "All students and staff"
+how = "Download from the software platform at zb.fudan.edu.cn."
+limits = "Licence covers campus labs, computer rooms and offices. Off-campus access to the platform needs VPN."
+source = "https://ecampus.fudan.edu.cn/15/67/c31356a398695/page.htm"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Genuine Microsoft Office suite provided free under the university's Microsoft licence."
+who = "All students and staff"
+how = "Download from the software platform at zb.fudan.edu.cn."
+limits = "Licence covers campus labs, computer rooms and offices. Off-campus access to the platform needs VPN."
+source = "https://ecampus.fudan.edu.cn/15/67/c31356a398695/page.htm"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "SPSS"
+category = "software"
+summary = "Statistical software SPSS, available free to students and teachers as a licensed copy."
+who = "Students and teachers on campus network"
+how = "Download via the university software download area; the licence server needs the campus network."
+limits = "Limited licences; must stay connected to campus network. Not for macOS 10.15 or later."
+source = "https://ecampus.fudan.edu.cn/15/67/c31356a398695/page.htm"
+checked = 2026-12-31
+found_by = "script"

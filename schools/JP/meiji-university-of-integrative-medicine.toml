@@ -1,0 +1,14 @@
+name = "Meiji University of Integrative Medicine"
+country = "JP"
+website = "http://www.meiji-u.ac.jp/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Latest Office apps (Word, Excel and more) free to enrolled students under the university licence, including on personal devices."
+who = "Enrolled students"
+how = "Install Office on your own PC, tablet or smartphone under the university licence."
+limits = "Only while enrolled at the university."
+source = "https://www.meiji-u.ac.jp/campuslife/study_support/"
+checked = 2026-12-31
+found_by = "script"

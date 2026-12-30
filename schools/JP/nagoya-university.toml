@@ -1,0 +1,13 @@
+name = "Nagoya University"
+country = "JP"
+website = "http://www.nagoya-u.ac.jp/"
+
+[[offers]]
+name = "Tokugawa Art Museum free entry (徳川美術館)"
+category = "culture"
+summary = "Free entry to Tokugawa Art Museum and Hojo Bunko exhibition rooms for students who show a student card."
+who = "Students and staff (incl. trainees and auditors)"
+how = "Show your student card at the museum"
+source = "https://www.nagoya-u.ac.jp/academics/campuslife/membership/index.html"
+checked = 2026-12-31
+found_by = "script"

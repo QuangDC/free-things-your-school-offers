@@ -1,0 +1,25 @@
+name = "Toyama University of International Studies"
+country = "JP"
+website = "http://www.tuins.ac.jp/"
+
+[[offers]]
+name = "School shuttle bus (スクールバス)"
+category = "transport"
+summary = "Free school shuttle bus between Tsukioka station and the Higashikuromaki campus, for students commuting by train."
+who = "Students commuting to campus"
+how = "Board at Tsukioka station; see the timetable on the page."
+limits = "Runs only between Tsukioka station and the Higashikuromaki campus; timetable changes by period."
+source = "https://www.tuins.ac.jp/campuslife/higashikuromaki/bus/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Health check-ups (健康診断)"
+category = "health"
+summary = "Regular health check-ups and health counselling run by the campus health centre are free for students."
+who = "Students"
+how = "Attend the regular health check-up held by the health centre."
+limits = "Any medical treatment needed after the check-up or counselling is paid; a health certificate costs 300 yen."
+source = "https://www.tuins.ac.jp/campuslife/health/"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,13 @@
+name = "Fukuyama University"
+country = "JP"
+website = "http://www.fukuyama-u.ac.jp/"
+
+[[offers]]
+name = "School bus (無料スクールバス)"
+category = "transport"
+summary = "The university runs a free school bus for students, with timetables published for each period."
+who = "Students commuting to campus"
+how = "See the school bus timetable linked from the page."
+source = "https://www.fukuyama-u.ac.jp/campuslife/student-affairs/attending-school/"
+checked = 2026-12-31
+found_by = "script"

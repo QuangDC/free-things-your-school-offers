@@ -1,0 +1,12 @@
+name = "Takasaki City University of Economics"
+country = "JP"
+website = "http://www.tcue.ac.jp/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "The university began giving Office software free to all students in 2018, according to its IT history page."
+who = "All students"
+source = "https://www2.tcue.ac.jp/jouhou/leafpage/536.html"
+checked = 2026-12-31
+found_by = "script"

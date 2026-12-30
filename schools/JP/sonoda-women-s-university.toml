@@ -1,0 +1,13 @@
+name = "Sonoda Women's University"
+country = "JP"
+website = "http://www.sonoda-u.ac.jp/"
+
+[[offers]]
+name = "Student counselling room (学生相談室)"
+category = "health"
+summary = "Private counselling with professional counsellors, in person, by phone or by letter, over several sessions if needed."
+who = "Students (parents can also consult)"
+how = "Contact the student counselling room directly"
+source = "http://www.sonoda-u.ac.jp/campuslife/student-counseling-center.html"
+checked = 2026-12-31
+found_by = "script"

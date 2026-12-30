@@ -1,0 +1,25 @@
+name = "International University of Japan"
+country = "JP"
+website = "http://www.iuj.ac.jp/"
+
+[[offers]]
+name = "Inter-Library Loan"
+category = "library"
+summary = "Borrow books the MLIC does not own from other Japanese libraries."
+who = "Students"
+how = "Submit an Inter Library Loan request through the MLIC online catalogue."
+limits = "Up to 3 items per term are free; from the 4th volume shipping costs 500 yen per volume."
+source = "https://www.iuj.ac.jp/library/services/loaner/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "MLIC e-journals and e-books"
+category = "library"
+summary = "Free online access to e-journals, e-books and world economic statistics through the library databases."
+who = "IUJ students, faculty and staff"
+how = "Use the MLIC databases online from the library information page."
+limits = "Online access through the library's databases."
+source = "https://www.iuj.ac.jp/library/information/information.html"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,14 @@
+name = "Mejiro University"
+country = "JP"
+website = "http://www.mejiro.ac.jp/"
+
+[[offers]]
+name = "Counselling (相談)"
+category = "health"
+summary = "Confidential counselling interviews for students, free of charge."
+who = "Students"
+how = "Book by phone, email or in person; reception Mon-Fri 10:00-18:00"
+limits = "Interviews are by appointment in principle"
+source = "https://www.mejiro.ac.jp/univ/campuslife/shinjuku/support/counselling/"
+checked = 2026-12-31
+found_by = "script"

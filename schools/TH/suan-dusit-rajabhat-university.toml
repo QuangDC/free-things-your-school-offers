@@ -1,0 +1,13 @@
+name = "Suan Dusit Rajabhat University"
+country = "TH"
+website = "http://www.dusit.ac.th/"
+
+[[offers]]
+name = "Microsoft Azure Dev Tools for Teaching"
+category = "software"
+summary = "Free licensed Microsoft software for study, including Windows and developer tools, that students can download."
+who = "Students"
+how = "Download via https://aka.ms/devtoolsforteaching"
+source = "https://arit.dusit.ac.th/azuredev.html"
+checked = 2026-12-31
+found_by = "script"

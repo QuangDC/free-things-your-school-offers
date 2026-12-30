@@ -1,0 +1,14 @@
+name = "Universitas Muhammadiyah Makassar"
+country = "ID"
+website = "http://www.unismuh.ac.id/"
+
+[[offers]]
+name = "Digital library access (perpustakaan digital)"
+category = "library"
+summary = "Active students get free access to the digital library for scientific journals and e-books."
+who = "Active students"
+how = "Ask the student affairs office or LPKA"
+limits = "Only while the student is active"
+source = "https://kemahasiswaan.unismuh.ac.id"
+checked = 2026-12-31
+found_by = "script"

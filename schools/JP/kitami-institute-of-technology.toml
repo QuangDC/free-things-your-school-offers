@@ -1,0 +1,14 @@
+name = "Kitami Institute of Technology"
+country = "JP"
+website = "http://www.kitami-it.ac.jp/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Office apps (Word, Excel, PowerPoint) and Microsoft cloud services, provided free under the university's licence."
+who = "Students and staff with a university email"
+how = "Sign in at the Microsoft 365 Education portal with the university email; download Office from the portal."
+limits = "Office can be installed on up to 5 personal devices; all data is deleted when the account is removed after graduation."
+source = "https://www.cc.kitami-it.ac.jp/ms365edu/"
+checked = 2026-12-31
+found_by = "script"

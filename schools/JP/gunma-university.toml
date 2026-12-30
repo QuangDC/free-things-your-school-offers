@@ -1,0 +1,14 @@
+name = "Gunma University"
+country = "JP"
+website = "http://www.gunma-u.ac.jp/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "University Microsoft licence lets students install Microsoft 365 for free, with no extra antivirus purchase needed."
+who = "Students admitted under the laptop guide"
+how = "Install through the school licence as shown in the laptop guide."
+limits = "Some faculties may differ; check the faculty's own guide."
+source = "https://www.gunma-u.ac.jp/studentlife/stu002/pc_byad"
+checked = 2026-12-31
+found_by = "script"

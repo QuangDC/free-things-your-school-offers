@@ -1,0 +1,14 @@
+name = "Northeastern University (China)"
+country = "CN"
+website = "http://www.neu.edu.cn/"
+
+[[offers]]
+name = "WPS 365 (education edition)"
+category = "software"
+summary = "Education edition of WPS Office (word, sheet, slides, PDF), with cloud drive, real-time collaboration and WPS AI."
+who = "Students and staff"
+how = "Download from the WPS 365 page and log in with the university unified ID to activate"
+limits = "Requires the school's unified identity login"
+source = "http://software.neu.edu.cn/2026/1013/c12125a480501/page.htm"
+checked = 2026-12-31
+found_by = "script"

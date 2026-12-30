@@ -1,0 +1,13 @@
+name = "Kyung Hee University"
+country = "KR"
+website = "http://www.khu.ac.kr/"
+
+[[offers]]
+name = "Campus-licensed software (캠퍼스 라이센스)"
+category = "software"
+summary = "Shared software under a campus licence that enrolled students can use for free on campus, downloaded from the IT office site."
+who = "Enrolled students and staff"
+how = "Download from the IT office (정보처) website."
+source = "https://www.khu.ac.kr/kor/user/contents/view.do?menuNo=200169"
+checked = 2026-12-31
+found_by = "script"

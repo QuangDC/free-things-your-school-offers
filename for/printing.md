@@ -3,7 +3,7 @@
 
 **Good for:** Paper pages, posters and 3D prints.
 
-168 offers · 166 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+171 offers · 169 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## United States · 132 schools
 
@@ -181,6 +181,11 @@
 - **University College Cork**: [Library 3D printing](https://libguides.ucc.ie/3D-printing)
 - **University of Galway**: [Free printing](https://library.universityofgalway.ie/studying/makerspace/) 🤖, [Makerspace and 3D printing](https://library.universityofgalway.ie/studying/makerspace/) 🤖
 
+## Japan · 2 schools
+
+- **Kyoto Notre Dame University**: [Printing service (印刷サービス)](https://www.notredame.ac.jp/education/technology/dx/) 🤖
+- **Wako University**: [Copies for note-taking (ノートテイク)](https://www.wako.ac.jp/campuslife/barrier-free/study.html) 🤖
+
 ## Lithuania · 2 schools
 
 - **Mykolas Romeris University**: [Printing and copying (120 pages a month)](https://www.mruni.eu/en/library/services/) 🤖
@@ -206,6 +211,10 @@
 ## Romania · 1 school
 
 - **Lucian Blaga University of Sibiu**: [Printing and copying in the library](https://www.ulbsibiu.ro/en/students/central-library/) 🤖
+
+## Thailand · 1 school
+
+- **Thammasat University**: [Printers in Puey Ungphakorn Library](https://tu.ac.th/en/academic/campuslife/) 🤖
 
 ## United Arab Emirates · 1 school
 

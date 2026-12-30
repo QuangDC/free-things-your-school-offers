@@ -1,0 +1,14 @@
+name = "Yokohama City University"
+country = "JP"
+website = "http://www.yokohama-cu.ac.jp/"
+
+[[offers]]
+name = "On-campus counselling (各種相談窓口)"
+category = "health"
+summary = "All on-campus counselling services at Yokohama City University are free and private."
+who = "Students"
+how = "Contact the counselling desks listed on the counselling page"
+limits = "Applies to on-campus counselling services"
+source = "https://www.yokohama-cu.ac.jp/students/counseling/index.html"
+checked = 2026-12-31
+found_by = "script"

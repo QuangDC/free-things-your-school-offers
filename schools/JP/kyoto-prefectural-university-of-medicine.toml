@@ -1,0 +1,14 @@
+name = "Kyoto Prefectural University of Medicine"
+country = "JP"
+website = "http://www.kpu-m.ac.jp/"
+
+[[offers]]
+name = "Book loans from Kyoto public libraries"
+category = "library"
+summary = "Books from Kyoto public libraries are brought to the university library free of charge, so students can borrow them."
+who = "Students and staff of Kyoto Prefectural University of Medicine (not alumni or general users)"
+how = "Request the book through the library and collect it at the university library counter."
+limits = "Up to 5 books per person, including in-library loans; pick-up only at the library counter; some libraries excluded."
+source = "https://www.kpu-m.ac.jp/k/library/webservice/k-libnet.html"
+checked = 2026-12-31
+found_by = "script"

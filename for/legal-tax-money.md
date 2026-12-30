@@ -3,7 +3,7 @@
 
 **Good for:** Trouble with a landlord, a contract, a tax form or a bill.
 
-121 offers · 110 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+123 offers · 112 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -130,6 +130,11 @@
 - **Hochschule für Musik Detmold**: [Legal first consultation (Rechtliche Erstberatung)](https://www.hfm-detmold.de/beratung/hilfe/) 🤖
 - **Technical University of Munich**: [Student legal advisory service](https://www.studierendenwerk-muenchen-oberbayern.de/en/advice-and-counselling/legal-advisory-service/)
 - **Universität Bayreuth**: [Legal advice (Kostenlose Rechtsberatung)](https://www.uni-bayreuth.de/services-studierende) 🤖
+
+## Japan · 2 schools
+
+- **Hosei University**: [Legal consultation (法律相談)](https://www.hosei.ac.jp/campuslife/support/sodanmadoguchi/gakusei-sodanshitsu/) 🤖
+- **Seijo University**: [Student legal consultation (学生法律相談)](https://www.seijo.ac.jp/students/campus-life/law-service/index.html) 🤖
 
 ## New Zealand · 1 school
 

@@ -1,0 +1,25 @@
+name = "Takushoku University"
+country = "JP"
+website = "http://www.takushoku-u.ac.jp/"
+
+[[offers]]
+name = "Zoom (education licence)"
+category = "software"
+summary = "Zoom education licence giving all enrolled students the features of the paid plan."
+who = "All enrolled students"
+how = "Activate in advance, then log in with your university email as ID"
+limits = "Activation is needed before first use"
+source = "https://www.takushoku-u.ac.jp/students/post-24.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "cloud"
+summary = "Cloud Office services, Teams and student web mail for enrolled students; desktop Office on up to 5 devices."
+who = "Enrolled students"
+how = "Sign in through the Microsoft 365 link on the university students page"
+limits = "Only while enrolled; desktop Office on up to 5 devices"
+source = "https://www.takushoku-u.ac.jp/students/post-24.html"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,13 @@
+name = "Tezukayama University"
+country = "JP"
+website = "http://www.tezukayama-u.ac.jp/"
+
+[[offers]]
+name = "Student counselling room (学生相談室)"
+category = "health"
+summary = "Counsellors (certified psychologists and clinical psychologists) help students with any problem; confidential."
+who = "Students"
+how = "Visit the student counselling room, or book by appointment"
+source = "https://www.tezukayama-u.ac.jp/campuslife/system/counselling/"
+checked = 2026-12-31
+found_by = "script"

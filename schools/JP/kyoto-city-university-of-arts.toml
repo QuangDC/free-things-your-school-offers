@@ -1,0 +1,14 @@
+name = "Kyoto City University of Arts"
+country = "JP"
+website = "http://www.kcua.ac.jp/"
+
+[[offers]]
+name = "Student counselling room (学生相談室)"
+category = "health"
+summary = "Counselling with a professional counsellor on study, future and relationship worries, kept private."
+who = "Students"
+how = "Book through the health room (保健室); individual or group sessions are possible."
+limits = "Booking is normally required; counselling runs 3 days a week."
+source = "https://www.kcua.ac.jp/student/campus/advise/"
+checked = 2026-12-31
+found_by = "script"

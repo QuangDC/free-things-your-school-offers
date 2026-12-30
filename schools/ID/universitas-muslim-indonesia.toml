@@ -1,0 +1,14 @@
+name = "Universitas Muslim Indonesia"
+country = "ID"
+website = "http://www.umi.ac.id/"
+
+[[offers]]
+name = "Subscribed journal access (Portal Akses Jurnal Langganan)"
+category = "library"
+summary = "Free online access to many subscribed international journals through the UMI library portal."
+who = "UMI students and academic community"
+how = "Register as a library member, then use the journal access portal."
+limits = "Access is through the library portal."
+source = "https://umi.ac.id/lembaga/perpustakaan-utsman-bin-affan"
+checked = 2026-12-31
+found_by = "script"

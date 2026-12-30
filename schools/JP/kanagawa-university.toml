@@ -1,0 +1,14 @@
+name = "Kanagawa University"
+country = "JP"
+website = "http://www.kanagawa-u.ac.jp/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Office apps and other Microsoft 365 services, including OneDrive, through the JINDAI account."
+who = "Students and staff, while enrolled or employed"
+how = "Sign in with your JINDAI account and set up multi-factor authentication"
+limits = "Only while enrolled or employed; after graduation only email remains"
+source = "https://mns.kanagawa-u.ac.jp/microsoft365.html"
+checked = 2026-12-31
+found_by = "script"

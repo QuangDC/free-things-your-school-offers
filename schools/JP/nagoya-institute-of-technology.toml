@@ -1,0 +1,24 @@
+name = "Nagoya Institute of Technology"
+country = "JP"
+website = "http://www.nitech.ac.jp/"
+
+[[offers]]
+name = "Student consultation room (学生なんでも相談室)"
+category = "health"
+summary = "Free counselling on any student concern, with confidentiality."
+who = "Students"
+how = "Book by phone, email or at window 5 on the 1st floor of building 19."
+limits = "Booking first. Evening students may get adjusted times."
+source = "https://www.nitech.ac.jp/campus/counsel/all.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Loan of assistive devices (Roger NeckLoop)"
+category = "hardware"
+summary = "Free loan of a Roger NeckLoop listening device for hearing aid and implant users, plus other listed items."
+who = "Students"
+how = "Ask at the Student Consultation Room."
+source = "https://www.nitech.ac.jp/campus/counsel/all_rental.html"
+checked = 2026-12-31
+found_by = "script"

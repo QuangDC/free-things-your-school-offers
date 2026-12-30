@@ -1,0 +1,47 @@
+name = "National Chiayi University"
+country = "TW"
+website = "https://www.ncyu.edu.tw/"
+
+[[offers]]
+name = "EBSCOhost OmniFile Full Text Select"
+category = "library"
+summary = "Full-text journal database licensed for universities under the National Academic License programme."
+who = "NCYU students and staff"
+how = "Open it from the library e-resources page."
+limits = "Licensed for 2027 under the programme."
+source = "https://website.ncyu.edu.tw/lib/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Nature Archive 1987-1996"
+category = "library"
+summary = "Archive of Nature journal content from 1987 to 1996, licensed for universities under the National Academic License programme."
+who = "NCYU students and staff"
+how = "Open it from the library e-resources page."
+limits = "Covers 1987-1996 only."
+source = "https://website.ncyu.edu.tw/lib/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "ProQuest Dissertations & Theses A&I"
+category = "library"
+summary = "Index of theses and dissertations, licensed for universities under the National Academic License programme."
+who = "NCYU students and staff"
+how = "Open it from the library e-resources page."
+limits = "Licensed for 2027 under the programme."
+source = "https://website.ncyu.edu.tw/lib/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "The New York Times"
+category = "news"
+summary = "Free personal New York Times account for school users, via the National Academic License programme."
+who = "NCYU students and staff with a school email"
+how = "Register with your school email at nytimes.com/passes and set your own password."
+limits = "Personal free account; use the international site after registering."
+source = "https://website.ncyu.edu.tw/lib/"
+checked = 2026-12-31
+found_by = "script"

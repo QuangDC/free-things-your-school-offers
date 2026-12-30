@@ -1,0 +1,14 @@
+name = "Meikai University"
+country = "JP"
+website = "http://www.meikai.ac.jp/"
+
+[[offers]]
+name = "Student counselling (学生相談)"
+category = "health"
+summary = "Free counselling for students at the Urayasu campus, with family or teachers on request."
+who = "Enrolled students and their parents or guardians"
+how = "Book in advance; phone or Zoom remote sessions are available on request."
+limits = "Opening hours are 9:00-17:00 in holidays and the room opens on irregular days, so contact first. Content is kept confidential."
+source = "https://www.meikai.ac.jp/campuslife/urayasu-support/gakuseisoudan/"
+checked = 2026-12-31
+found_by = "script"

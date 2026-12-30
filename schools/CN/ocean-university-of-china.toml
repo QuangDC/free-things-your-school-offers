@@ -1,0 +1,14 @@
+name = "Ocean University of China"
+country = "CN"
+website = "http://www.ouc.edu.cn/"
+
+[[offers]]
+name = "Mobile library (移动图书馆)"
+category = "library"
+summary = "All resources of the OUC mobile library are free for readers, including e-resources and catalogue search."
+who = "OUC library readers (students with a library card)"
+how = "Scan the QR code to install the app, choose Ocean University of China and log in with your library card number."
+limits = "Mobile data charges from your phone operator are paid by the reader."
+source = "https://library.ouc.edu.cn/Home/Detail/50"
+checked = 2026-12-31
+found_by = "script"

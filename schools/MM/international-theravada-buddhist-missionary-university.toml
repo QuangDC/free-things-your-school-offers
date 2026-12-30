@@ -1,0 +1,12 @@
+name = "International Theravada Buddhist Missionary University"
+country = "MM"
+website = "http://www.itbmu.org.mm/"
+
+[[offers]]
+name = "Meals for foreign students"
+category = "food"
+summary = "The university provides foreign students with free meals, together with free accommodation."
+who = "Foreign students"
+source = "https://itbmu.org.mm/course-years"
+checked = 2026-12-31
+found_by = "script"

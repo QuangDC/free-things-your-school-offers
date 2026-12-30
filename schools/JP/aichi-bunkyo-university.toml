@@ -1,0 +1,14 @@
+name = "Aichi Bunkyo University"
+country = "JP"
+website = "http://www.abu.ac.jp/"
+
+[[offers]]
+name = "School bus from stations (無料スクールバス)"
+category = "transport"
+summary = "Free school bus from JR Kasugai and Meitetsu Inuyama stations to campus, on class days."
+who = "Students (runs on class days)"
+how = "Board at the listed stations; see the access page for times."
+limits = "Normal timetable from 14 Sep 2026; no weekend service unless classes are held."
+source = "https://www.abu.ac.jp/about/access/"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,14 @@
+name = "Universitas Wijaya Kusuma Purwokerto"
+country = "ID"
+website = "http://www.unwiku.ac.id/"
+
+[[offers]]
+name = "Health check (Cek Kesehatan Gratis)"
+category = "health"
+summary = "Free health check for new students, including blood sugar and blood pressure tests and a free doctor consultation."
+who = "New students (mahasiswa baru)"
+how = "Register first through the link in the announcement"
+limits = "Only for new students during intake; registration needed"
+source = "https://unwiku.ac.id/pengumuman/cek-kesehatan-gratis-ckg-untuk-mahasiswa-baru-universitas-wijayakusuma-purwokerto/"
+checked = 2026-12-31
+found_by = "script"

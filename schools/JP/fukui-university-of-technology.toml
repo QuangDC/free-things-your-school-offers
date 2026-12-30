@@ -1,0 +1,14 @@
+name = "Fukui University of Technology"
+country = "JP"
+website = "http://www.fukui-ut.ac.jp/"
+
+[[offers]]
+name = "Counselling (学生生活支援室)"
+category = "health"
+summary = "Free counselling with a professional counsellor at the Student Life Support Office. Talks stay private."
+who = "Students"
+how = "Book by visiting the Student Life Support Office, or by phone or letter."
+limits = "Counselling is by reservation"
+source = "https://www.fukui-ut.ac.jp/life/student/"
+checked = 2026-12-31
+found_by = "script"

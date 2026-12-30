@@ -1,0 +1,25 @@
+name = "Institute of Science Tokyo"
+country = "JP"
+website = "http://www.titech.ac.jp/"
+
+[[offers]]
+name = "Accessibility Leader course (アクセシビリティリーダー)"
+category = "learning"
+summary = "Free online course and exam to become a Level 2 Accessibility Leader, about 7 hours of lessons."
+who = "Science Tokyo students, faculty and staff"
+how = "Apply with the application form linked on the barrier-free page"
+limits = "Certification is optional; the on-demand course can be taken alone"
+source = "https://www.titech.ac.jp/english/student-support/students/counseling/barrierfree"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Sanitary pads in campus restrooms"
+category = "health"
+summary = "Free sanitary pads from dispensers in some female restrooms and accessible toilets on campus."
+who = "Students (campus restroom users)"
+how = "Take from the dispenser in the toilet stall"
+limits = "Dispensers are refilled once a day and may be briefly out of stock"
+source = "https://www.titech.ac.jp/english/student-support/students/health/free-sanitarypad"
+checked = 2026-12-31
+found_by = "script"

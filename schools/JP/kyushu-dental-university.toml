@@ -1,0 +1,14 @@
+name = "Kyushu Dental University"
+country = "JP"
+website = "http://www.kyu-dent.ac.jp/"
+
+[[offers]]
+name = "Laptop loan for remote classes (遠隔授業のためのパソコン無償貸与制度)"
+category = "hardware"
+summary = "Free loan of a laptop to students who cannot get one in time for online classes for financial or other reasons."
+who = "Students who lack a laptop for remote classes"
+how = "Apply through the Student Support Office; the 2026 call is posted on Moodle."
+limits = "Meant for students who cannot quickly secure their own laptop; funded by a Fukuoka prefecture grant."
+source = "https://www.kyu-dent.ac.jp/campuslife/expenses/"
+checked = 2026-12-31
+found_by = "script"

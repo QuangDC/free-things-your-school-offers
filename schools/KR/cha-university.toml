@@ -1,0 +1,14 @@
+name = "CHA University"
+country = "KR"
+website = "http://www.cha.ac.kr/"
+
+[[offers]]
+name = "Jobplanet content (잡플래닛)"
+category = "career"
+summary = "Free use of Jobplanet company and career content for CHA students."
+who = "CHA students with a university email"
+how = "Log in with your university email, then use the content."
+limits = "Requires login with a university email."
+source = "https://career.cha.ac.kr/"
+checked = 2026-12-31
+found_by = "script"

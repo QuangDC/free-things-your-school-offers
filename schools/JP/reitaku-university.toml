@@ -1,0 +1,14 @@
+name = "Reitaku University"
+country = "JP"
+website = "http://www.reitaku-u.ac.jp/"
+
+[[offers]]
+name = "Counselling (カウンセリング)"
+category = "health"
+summary = "Counselling sessions of about 30 to 50 minutes, in person, by phone, by video call or by letter."
+who = "Students"
+how = "Book by phone, email or at reception, or through the student application form"
+limits = "Usually about 30 to 50 minutes per session; serious crisis cases may be handled differently"
+source = "https://www.reitaku-u.ac.jp/campuslife/support/counselling/"
+checked = 2026-12-31
+found_by = "script"

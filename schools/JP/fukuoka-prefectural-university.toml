@@ -1,0 +1,14 @@
+name = "Fukuoka Prefectural University"
+country = "JP"
+website = "http://www.fukuoka-pu.ac.jp/"
+
+[[offers]]
+name = "Student counselling (学生相談室)"
+category = "health"
+summary = "Student counselling for study, career, family, health and personal worries, run through the health room."
+who = "Students"
+how = "Tell a public health nurse at the health room (保健室) on the 1st floor of the admin building."
+limits = "Usually by appointment."
+source = "http://www.fukuoka-pu.ac.jp/studentLife/consult.html"
+checked = 2026-12-31
+found_by = "script"

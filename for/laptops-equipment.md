@@ -3,7 +3,7 @@
 
 **Good for:** When yours breaks, or you never had one.
 
-657 offers · 536 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+661 offers · 540 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## United States · 449 schools
 
@@ -563,6 +563,13 @@
 - **Technological University Dublin**: [Laptops for students](https://www.tudublin.ie/library/using-the-library/laptop-loans/) 🤖
 - **University College Dublin**: [Library laptop loans](https://www.ucd.ie/library/use/laptops/)
 - **University of Galway**: [Makerspace and 3D printing](https://library.universityofgalway.ie/studying/makerspace/) 🤖, [Camera and equipment loans](https://library.universityofgalway.ie/studying/makerspace/) 🤖
+
+## Japan · 4 schools
+
+- **Kyushu Dental University**: [Laptop loan for remote classes (遠隔授業のためのパソコン無償貸与制度)](https://www.kyu-dent.ac.jp/campuslife/expenses/) 🤖
+- **Nagoya Institute of Technology**: [Loan of assistive devices (Roger NeckLoop)](https://www.nitech.ac.jp/campus/counsel/all_rental.html) 🤖
+- **Nagoya University of Commerce and Business**: [MacBook Neo](https://www.nucba.ac.jp/it/it.html) 🤖
+- **Tottori University of Environmental Studies**: [Replacement laptop loan (学生用代替パソコン)](http://www.kankyo-u.ac.jp/about/media/) 🤖
 
 ## Vietnam · 1 school
 

@@ -1,0 +1,13 @@
+name = "Keisen University"
+country = "JP"
+website = "http://www.keisen.ac.jp/"
+
+[[offers]]
+name = "Japanese teaching exam prep course (対策講座)"
+category = "learning"
+summary = "Free preparation course for the Japanese-language teaching qualification exam, run by the college."
+who = "Students"
+limits = "The exam is hard (pass rate about 28%)"
+source = "https://www.keisen.ac.jp/career/license/japanese/"
+checked = 2026-12-31
+found_by = "script"

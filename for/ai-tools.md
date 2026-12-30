@@ -3,7 +3,7 @@
 
 **Good for:** Explaining, summarising, coding help. Check your course rules first.
 
-93 offers · 87 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+96 offers · 90 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -103,6 +103,10 @@
 - **University of Alberta**: [Google Gemini and Gemini Notebook (NotebookLM)](https://guides.library.ualberta.ca/generative-ai/which-tool)
 - **University of Prince Edward Island**: [Grammarly](https://www.upei.ca/accessibility/adaptive-technology) 🤖
 
+## China mainland · 1 school
+
+- **Shanghai Jiao Tong University**: [Qwen Office AI credits (千问办公)](https://net.sjtu.edu.cn/) 🤖
+
 ## Ireland · 2 schools
 
 - **University College Dublin**: [Gemini, NotebookLM and Copilot Chat](https://www.ucd.ie/itservices/ourservices/communicationcollaboration/officeproductivity/aiservices/)
@@ -112,6 +116,10 @@
 
 - **Link Campus University**: [Reasy (AI study tool)](https://www.unilink.it/en/students/student-services/inclusive-didactics/study-support-tools-reasy) 🤖
 
+## Japan · 1 school
+
+- **Baika Women's University**: [Generative AI tools (生成AIツール)](http://www.baika.ac.jp/campuslife/support/study.html) 🤖
+
 ## New Zealand · 1 school
 
 - **University of Auckland**: [Grammarly Pro](https://www.auckland.ac.nz/en/students/digital-tools-support/software-storage/software-applications-students.html)
@@ -119,6 +127,10 @@
 ## Portugal · 1 school
 
 - **Universidade do Porto**: [Google Gemini for Education](https://www.up.pt/portal/pt/updigital/software/sistemas-inteligencia-artificial-generativa/) 🤖
+
+## Thailand · 1 school
+
+- **University of the Thai Chamber of Commerce**: [Copilot](https://www.utcc.ac.th/get-canva-pro-ai-copilot-utcc/) 🤖
 
 ## Vietnam · 1 school
 

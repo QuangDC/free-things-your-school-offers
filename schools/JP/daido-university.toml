@@ -1,0 +1,13 @@
+name = "Daido University"
+country = "JP"
+website = "http://www.daido-it.ac.jp/"
+
+[[offers]]
+name = "Microsoft software for home use"
+category = "software"
+summary = "Microsoft software that the school provides free for students to use on their home computers."
+who = "Students"
+how = "Ask the Information Center (情報センター) about access"
+source = "https://www.daido-it.ac.jp/center/information/"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,14 @@
+name = "Suwon University"
+country = "KR"
+website = "http://www.suwon.ac.kr/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Office 365 Education service with the latest Microsoft Office apps that enrolled students can install."
+who = "Enrolled students and faculty"
+how = "Register through the Office 365 sign-up link on the ICI site; account uses @office.suwon.ac.kr."
+limits = "Only current students and staff; the account is tied to the university."
+source = "https://ici.suwon.ac.kr/index.html?menuno=341"
+checked = 2026-12-31
+found_by = "script"

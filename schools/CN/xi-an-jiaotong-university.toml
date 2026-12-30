@@ -1,0 +1,102 @@
+name = "Xi'an Jiaotong University"
+country = "CN"
+website = "http://www.xjtu.edu.cn/"
+
+[[offers]]
+name = "Windows"
+category = "software"
+summary = "Genuine Windows operating system free to download, install and activate through the campus platform."
+who = "Teachers and students"
+how = "Use the campus genuine-software service platform (ms.xjtu.edu.cn)."
+limits = "Activation needs campus network; off campus you need SSLVPN first."
+source = "https://nic.xjtu.edu.cn/xxhjs/jcyyfw/xyzbhfwpt.htm"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Genuine Office software free to download, install and activate through the campus platform."
+who = "Teachers and students"
+how = "Use the campus genuine-software service platform (ms.xjtu.edu.cn)."
+limits = "Activation needs campus network; off campus you need SSLVPN first."
+source = "https://nic.xjtu.edu.cn/xxhjs/jcyyfw/xyzbhfwpt.htm"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Visio"
+category = "software"
+summary = "Genuine Visio diagramming software free through the campus platform."
+who = "Teachers and students"
+how = "Use the campus genuine-software service platform (ms.xjtu.edu.cn)."
+limits = "Activation needs campus network; off campus you need SSLVPN first."
+source = "https://nic.xjtu.edu.cn/xxhjs/jcyyfw/xyzbhfwpt.htm"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "WPS Office"
+category = "software"
+summary = "Genuine WPS Office software suite free through the campus platform."
+who = "Teachers and students"
+how = "Use the campus genuine-software service platform (ms.xjtu.edu.cn)."
+limits = "Activation needs campus network; off campus you need SSLVPN first."
+source = "https://nic.xjtu.edu.cn/xxhjs/jcyyfw/xyzbhfwpt.htm"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Kingsoft cloud documents (金山办公云文档)"
+category = "cloud"
+summary = "Kingsoft online document service free through the campus genuine-software platform."
+who = "Teachers and students"
+how = "Use the campus genuine-software service platform (ms.xjtu.edu.cn)."
+limits = "Activation needs campus network; off campus you need SSLVPN first."
+source = "https://nic.xjtu.edu.cn/xxhjs/jcyyfw/xyzbhfwpt.htm"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "ESET NOD32"
+category = "software"
+summary = "ESET NOD32 antivirus software free through the campus genuine-software platform."
+who = "Teachers and students"
+how = "Use the campus genuine-software service platform (ms.xjtu.edu.cn)."
+limits = "Activation needs campus network; off campus you need SSLVPN first."
+source = "https://nic.xjtu.edu.cn/xxhjs/jcyyfw/xyzbhfwpt.htm"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "MATLAB"
+category = "software"
+summary = "MATLAB scientific computing software free through the campus genuine-software platform."
+who = "Teachers and students"
+how = "Use the campus genuine-software service platform (ms.xjtu.edu.cn)."
+limits = "Activation needs campus network; off campus you need SSLVPN first."
+source = "https://nic.xjtu.edu.cn/xxhjs/jcyyfw/xyzbhfwpt.htm"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "EndNote"
+category = "software"
+summary = "EndNote reference management software free through the campus genuine-software platform."
+who = "Teachers and students"
+how = "Use the campus genuine-software service platform (ms.xjtu.edu.cn)."
+limits = "Activation needs campus network; off campus you need SSLVPN first."
+source = "https://nic.xjtu.edu.cn/xxhjs/jcyyfw/xyzbhfwpt.htm"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Foxit PDF Editor (福昕 PDF 文档编辑阅读器)"
+category = "software"
+summary = "Foxit PDF editor and reader free through the campus genuine-software platform."
+who = "Teachers and students"
+how = "Use the campus genuine-software service platform (ms.xjtu.edu.cn)."
+limits = "Activation needs campus network; off campus you need SSLVPN first."
+source = "https://nic.xjtu.edu.cn/xxhjs/jcyyfw/xyzbhfwpt.htm"
+checked = 2026-12-31
+found_by = "script"

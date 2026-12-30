@@ -3,7 +3,7 @@
 
 **Good for:** Groceries and meals when money is short.
 
-359 offers · 349 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+363 offers · 353 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## United States · 304 schools
 
@@ -380,6 +380,16 @@
 ## Italy · 1 school
 
 - **Scuola Normale Superiore**: [Meals (vitto)](https://www.sns.it/it/5x1000-alla-normale) 🤖
+
+## Japan · 3 schools
+
+- **Kwansei Gakuin University**: [BiZCAFE free drinks (ビズカフェ)](https://www.kwansei.ac.jp/campuslife/dininghall_shop.html) 🤖
+- **Mimasaka University**: [Vegetable stand (無料野菜スタンド)](https://mimasaka.jp/campus/vegetable/) 🤖
+- **Yasuda Women's University**: [Weekday breakfast (朝食無料サービス)](https://www.yasuda-u.ac.jp/life/support/) 🤖
+
+## Myanmar (Burma) · 1 school
+
+- **International Theravada Buddhist Missionary University**: [Meals for foreign students](https://itbmu.org.mm/course-years) 🤖
 
 ## New Zealand · 1 school
 

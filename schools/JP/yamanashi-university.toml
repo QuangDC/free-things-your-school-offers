@@ -1,0 +1,14 @@
+name = "Yamanashi University"
+country = "JP"
+website = "http://www.yamanashi.ac.jp/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office 365 ProPlus apps (Word, Excel, PowerPoint) that the university licenses for students to install."
+who = "Students (personal licence)"
+how = "Sign in with your university account (@yamanashi.ac.jp) on the Microsoft 365 page and install Office."
+limits = "Students get a personal licence only; Office must reconnect online every 30 days; licence ends after graduation."
+source = "https://sojo.yamanashi.ac.jp/en/services-en/software-en/microsoft-365-education-license-a3/"
+checked = 2026-12-31
+found_by = "script"
