@@ -8,17 +8,6 @@
 Press a school to open it.
 
 <details>
-<summary><b>/ Southeastern Community College</b> · 1 offer</summary>
-
-[School website](https://www.scciowa.edu/) · [Edit this school](../schools/US/southeastern-community-college.toml)
-
-| What | Kind | What you get | Who | How to get it | Checked |
-|---|---|---|---|---|---|
-| [Microsoft 365](https://www.scciowa.edu/meet/services/helpdesk/) | software | Microsoft Office apps such as Word, Excel and PowerPoint.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
-
-</details>
-
-<details>
 <summary><b>Adirondack Community College</b> · 1 offer</summary>
 
 [School website](https://www.sunyacc.edu/) · [Edit this school](../schools/US/adirondack-community-college.toml)
@@ -1146,5 +1135,16 @@ Press a school to open it.
 | What | Kind | What you get | Who | How to get it | Checked |
 |---|---|---|---|---|---|
 | [Tutoring](https://www.cotc.edu/tutoring-services) | learning | Tutoring outside class to help with your courses.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+
+</details>
+
+<details>
+<summary><b>Central Wyoming College</b> · 1 offer</summary>
+
+[School website](https://www.cwc.edu/) · [Edit this school](../schools/US/central-wyoming-college.toml)
+
+| What | Kind | What you get | Who | How to get it | Checked |
+|---|---|---|---|---|---|
+| [Counselling](https://www.cwc.edu/counseling/) | health | Talk with a counsellor through the school.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
 
 </details>

@@ -8,18 +8,6 @@
 Press a school to open it.
 
 <details>
-<summary><b>Geneva College</b> · 2 offers</summary>
-
-[School website](https://www.geneva.edu/) · [Edit this school](../schools/US/geneva-college.toml)
-
-| What | Kind | What you get | Who | How to get it | Checked |
-|---|---|---|---|---|---|
-| [Tutoring](https://www.geneva.edu/student-life/academic-support/peer-tutoring) | learning | Tutoring outside class to help with your courses.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
-| [Counselling](https://www.geneva.edu/student-life/wellness/) | health | Talk with a counsellor through the school.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
-
-</details>
-
-<details>
 <summary><b>George C Wallace State Community College-Hanceville</b> · 3 offers</summary>
 
 [School website](https://www.wallacestate.edu/) · [Edit this school](../schools/US/george-c-wallace-state-community-college-hanceville.toml)
@@ -1156,5 +1144,16 @@ Press a school to open it.
 |---|---|---|---|---|---|
 | [Microsoft 365](https://loras.edu/technology/) | software | Microsoft Office apps such as Word, Excel and PowerPoint.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
 | [Counselling](https://loras.edu/campus-services/) | health | Talk with a counsellor through the school.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+
+</details>
+
+<details>
+<summary><b>Los Medanos College</b> · 1 offer</summary>
+
+[School website](https://www.losmedanos.edu/) · [Edit this school](../schools/US/los-medanos-college.toml)
+
+| What | Kind | What you get | Who | How to get it | Checked |
+|---|---|---|---|---|---|
+| [Food pantry](https://www.losmedanos.edu/basicneeds/index.aspx) | food | Groceries from the school's food pantry.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
 
 </details>

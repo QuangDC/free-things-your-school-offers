@@ -8,17 +8,6 @@
 Press a school to open it.
 
 <details>
-<summary><b>Southeast Community College Area</b> · 1 offer</summary>
-
-[School website](https://www.southeast.edu/) · [Edit this school](../schools/US/southeast-community-college-area.toml)
-
-| What | Kind | What you get | Who | How to get it | Checked |
-|---|---|---|---|---|---|
-| [Microsoft 365](https://www.southeast.edu/helpdesk/index.php) | software | Microsoft Office apps such as Word, Excel and PowerPoint.<br>*See the page for the exact rules.* | Students and staff. | See the link | 2026-12-30 🤖 |
-
-</details>
-
-<details>
 <summary><b>Southeast Missouri State University</b> · 1 offer</summary>
 
 [School website](https://semo.edu/) · [Edit this school](../schools/US/southeast-missouri-state-university.toml)
@@ -37,6 +26,17 @@ Press a school to open it.
 | What | Kind | What you get | Who | How to get it | Checked |
 |---|---|---|---|---|---|
 | [Laptops for students](https://www.southeasttech.edu/student-life/it-support/technology-requirements/laptop-required.php) | hardware | Laptops provided by the school.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+
+</details>
+
+<details>
+<summary><b>Southeastern Community College</b> · 1 offer</summary>
+
+[School website](https://www.scciowa.edu/) · [Edit this school](../schools/US/southeastern-community-college.toml)
+
+| What | Kind | What you get | Who | How to get it | Checked |
+|---|---|---|---|---|---|
+| [Microsoft 365](https://www.scciowa.edu/meet/services/helpdesk/) | software | Microsoft Office apps such as Word, Excel and PowerPoint.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
 
 </details>
 

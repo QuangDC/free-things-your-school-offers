@@ -5,7 +5,6 @@
 
 Press a school to go to its page. The number is how many offers it has.
 
-- [/ Southeastern Community College](US-1.md) · 1
 - [Adirondack Community College](US-1.md) · 1
 - [Alabama A&M University](US-1.md) · 1
 - [Alamance Community College](US-1.md) · 1
@@ -105,7 +104,7 @@ Press a school to go to its page. The number is how many offers it has.
 - [Central Maine Community College](US-1.md) · 1
 - [Central Michigan University](US-1.md) · 1
 - [Central Ohio Technical College](US-1.md) · 1
-- [Central Wyoming College](US-2.md) · 1
+- [Central Wyoming College](US-1.md) · 1
 - [Chadron State College](US-2.md) · 1
 - [Champlain College](US-2.md) · 2
 - [Chatham University](US-2.md) · 1
@@ -205,7 +204,7 @@ Press a school to go to its page. The number is how many offers it has.
 - [Gateway Community and Technical College](US-2.md) · 1
 - [Gavilan College](US-2.md) · 1
 - [Genesee Community College](US-2.md) · 2
-- [Geneva College](US-3.md) · 2
+- [Geneva College](US-2.md) · 2
 - [George C Wallace State Community College-Hanceville](US-3.md) · 3
 - [George Mason University](US-3.md) · 1
 - [Georgia Institute of Technology](US-3.md) · 3
@@ -305,7 +304,7 @@ Press a school to go to its page. The number is how many offers it has.
 - [Lone Star College System](US-3.md) · 1
 - [Long Beach City College](US-3.md) · 1
 - [Loras College](US-3.md) · 2
-- [Los Medanos College](US-4.md) · 1
+- [Los Medanos College](US-3.md) · 1
 - [Louisburg College](US-4.md) · 1
 - [Louisiana State University](US-4.md) · 2
 - [Louisiana State University at Alexandria](US-4.md) · 1
@@ -405,7 +404,7 @@ Press a school to go to its page. The number is how many offers it has.
 - [Northwestern College of Iowa](US-4.md) · 1
 - [Northwood University](US-4.md) · 1
 - [Nova Southeastern University](US-4.md) · 1
-- [Oakton College](US-5.md) · 2
+- [Oakton College](US-4.md) · 2
 - [Occidental College](US-5.md) · 1
 - [Ocean County College](US-5.md) · 1
 - [Ogeechee Technical College](US-5.md) · 2
@@ -505,9 +504,10 @@ Press a school to go to its page. The number is how many offers it has.
 - [South Central College](US-5.md) · 1
 - [South Dakota State University](US-5.md) · 3
 - [South Suburban College](US-5.md) · 1
-- [Southeast Community College Area](US-6.md) · 1
+- [Southeast Community College Area](US-5.md) · 1
 - [Southeast Missouri State University](US-6.md) · 1
 - [Southeast Technical College](US-6.md) · 1
+- [Southeastern Community College](US-6.md) · 1
 - [Southern Connecticut State University](US-6.md) · 1
 - [Southern Maine Community College](US-6.md) · 1
 - [Southern Nazarene University](US-6.md) · 1

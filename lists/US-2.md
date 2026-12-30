@@ -8,17 +8,6 @@
 Press a school to open it.
 
 <details>
-<summary><b>Central Wyoming College</b> · 1 offer</summary>
-
-[School website](https://www.cwc.edu/) · [Edit this school](../schools/US/central-wyoming-college.toml)
-
-| What | Kind | What you get | Who | How to get it | Checked |
-|---|---|---|---|---|---|
-| [Counselling](https://www.cwc.edu/counseling/) | health | Talk with a counsellor through the school.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
-
-</details>
-
-<details>
 <summary><b>Chadron State College</b> · 1 offer</summary>
 
 [School website](https://www.csc.edu/) · [Edit this school](../schools/US/chadron-state-college.toml)
@@ -1144,5 +1133,17 @@ Press a school to open it.
 |---|---|---|---|---|---|
 | [Tutoring](https://www.genesee.edu/about/offices-departments/tutoring-center/) | learning | Tutoring outside class to help with your courses.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
 | [Counselling](https://www.genesee.edu/campus-life/health/counseling-center/) | health | Talk with a counsellor through the school.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+
+</details>
+
+<details>
+<summary><b>Geneva College</b> · 2 offers</summary>
+
+[School website](https://www.geneva.edu/) · [Edit this school](../schools/US/geneva-college.toml)
+
+| What | Kind | What you get | Who | How to get it | Checked |
+|---|---|---|---|---|---|
+| [Tutoring](https://www.geneva.edu/student-life/academic-support/peer-tutoring) | learning | Tutoring outside class to help with your courses.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Counselling](https://www.geneva.edu/student-life/wellness/) | health | Talk with a counsellor through the school.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
 
 </details>

@@ -8,17 +8,6 @@
 Press a school to open it.
 
 <details>
-<summary><b>Los Medanos College</b> · 1 offer</summary>
-
-[School website](https://www.losmedanos.edu/) · [Edit this school](../schools/US/los-medanos-college.toml)
-
-| What | Kind | What you get | Who | How to get it | Checked |
-|---|---|---|---|---|---|
-| [Food pantry](https://www.losmedanos.edu/basicneeds/index.aspx) | food | Groceries from the school's food pantry.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
-
-</details>
-
-<details>
 <summary><b>Louisburg College</b> · 1 offer</summary>
 
 [School website](https://www.louisburg.edu/) · [Edit this school](../schools/US/louisburg-college.toml)
@@ -1151,5 +1140,17 @@ Press a school to open it.
 | What | Kind | What you get | Who | How to get it | Checked |
 |---|---|---|---|---|---|
 | [Counselling](https://www.nova.edu/student-counseling/faq.html) | health | Talk with a counsellor through the school.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+
+</details>
+
+<details>
+<summary><b>Oakton College</b> · 2 offers</summary>
+
+[School website](https://www.oakton.edu/) · [Edit this school](../schools/US/oakton-college.toml)
+
+| What | Kind | What you get | Who | How to get it | Checked |
+|---|---|---|---|---|---|
+| [Tutoring](https://www.oakton.edu/academics/academic-services/learning-center/tutoring.php) | learning | Tutoring outside class to help with your courses.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Counselling](https://www.oakton.edu/life-at-oakton/health-and-wellness/counseling.php) | health | Talk with a counsellor through the school.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
 
 </details>
