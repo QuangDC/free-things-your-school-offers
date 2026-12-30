@@ -1,0 +1,14 @@
+name = "Taylor's University"
+country = "MY"
+website = "http://www.taylors.edu.my/"
+
+[[offers]]
+name = "Buggy service (campus electric shuttle)"
+category = "transport"
+summary = "Free electric buggy that carries students and staff from the open parking area to the academic blocks and back."
+who = "Students and staff"
+how = "Ride the buggy from the open space parking to the academic blocks."
+limits = "Mon-Fri 7am-7pm, excluding public holidays. Later rides: call Security."
+source = "https://college.taylors.edu.my/en/student-life/campus-facilities.html"
+checked = 2026-12-31
+found_by = "script"

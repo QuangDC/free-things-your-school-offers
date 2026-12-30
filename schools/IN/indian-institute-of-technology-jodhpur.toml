@@ -1,0 +1,13 @@
+name = "Indian Institute of Technology, Jodhpur"
+country = "IN"
+website = "http://www.iitj.ac.in/"
+
+[[offers]]
+name = "Psychiatrist consultation at campus health centre"
+category = "health"
+summary = "A clinical psychiatrist visits the institute health centre (PHC) every week for free consultation."
+who = "Students"
+how = "Go to the institute PHC on the weekly visit day"
+source = "https://www.iitj.ac.in/bachelor-of-technology/en/hostels-facilities"
+checked = 2026-12-31
+found_by = "script"

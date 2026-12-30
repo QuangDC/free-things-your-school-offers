@@ -1,11 +1,16 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Sweden
 
-**4 offers · 4 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**17 offers · 9 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
+- **[Blekinge Institute of Technology](SE/blekinge-institute-of-technology.md)** · 3 offers, 3 software and subscriptions
 - **[Jönköping University](SE/jonkoping-university.md)** · 1 offer, 1 software and subscriptions
+- **[Karolinska Institutet](SE/karolinska-institutet.md)** · 2 offers
 - **[Mälardalen University](SE/malardalen-university.md)** · 1 offer
+- **[Swedish University of Agricultural Sciences](SE/swedish-university-of-agricultural-sciences.md)** · 2 offers, 2 software and subscriptions
 - **[Södertörn University](SE/sodertorn-university.md)** · 1 offer, 1 software and subscriptions
 - **[Umeå University](SE/umea-university.md)** · 1 offer, 1 software and subscriptions
+- **[University of Gävle](SE/university-of-gavle.md)** · 5 offers, 5 software and subscriptions
+- **[Uppsala University](SE/uppsala-university.md)** · 1 offer, 1 software and subscriptions

@@ -1,0 +1,31 @@
+name = "HELP University"
+country = "MY"
+website = "https://www.help.edu.my/"
+
+[[offers]]
+name = "University shuttle bus (for residents)"
+category = "transport"
+summary = "Complimentary shuttle bus from the listed student residences to the university campus."
+who = "Students living in the listed HELP residences"
+limits = "Only for the listed residences. Runs regularly to campus."
+source = "https://university.help.edu.my/campus-life/accommodation/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Masterclasses and workshops"
+category = "learning"
+summary = "Over 50 free masterclasses and workshops, such as yoga, singing, cooking and comedy."
+who = "Students"
+source = "https://university.help.edu.my/campus-life/student-activities-clubs/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling care"
+category = "health"
+summary = "Free counselling care for students, alongside a peer support structure for new students."
+who = "Students"
+source = "https://university.help.edu.my/campus-life/"
+checked = 2026-12-31
+found_by = "script"

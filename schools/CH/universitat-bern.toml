@@ -1,0 +1,13 @@
+name = "Universität Bern"
+country = "CH"
+website = "http://www.unibe.ch/"
+
+[[offers]]
+name = "Unisport (Uni-Sport programme)"
+category = "culture"
+summary = "University sports programme with over 150 offers, from basketball and climbing to dance and kayak."
+who = "University of Bern students"
+how = "Choose a class from the sports offer linked on the page."
+source = "https://www.unibe.ch/studium/auf_einen_blick/index_ger.html"
+checked = 2026-12-31
+found_by = "script"

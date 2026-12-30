@@ -3,7 +3,7 @@
 
 **Good for:** Textbooks, articles and databases you would otherwise pay for.
 
-101 offers · 94 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+123 offers · 116 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## United States · 12 schools
 
@@ -73,6 +73,10 @@
 - **Peking University**: [CASHL article delivery (文献传递)](https://www.lib.pku.edu.cn/2xxzzfw/26xwgg/262gglb/eec87621db91453c9d4a05e53aa77d59.htm) 🤖
 - **Shanghai University of Finance and Economics**: [Inter-library loan (馆际互借)](https://lib.sufe.edu.cn/a7/c6/c8455a239558/page.htm) 🤖
 
+## Cyprus · 1 school
+
+- **Cyprus International University**: [Library services (Kütüphane)](https://ciu.edu.tr/tr/ogrenci-yasami/kutuphane) 🤖
+
 ## Czechia · 1 school
 
 - **Anglo-American University**: [AAU Library](https://www.aauni.edu/student-life/student-services-support/library/) 🤖, [Textbook rental from the AAU Library](https://www.aauni.edu/student-life/student-services-support/) 🤖
@@ -86,15 +90,33 @@
 - **Université Paris 8 Vincennes-Saint-Denis**: [University library (Bibliothèque universitaire)](https://www.univ-paris8.fr/-DU-Passerelle-de-FLE-pour-etudiant-e-s-en-exil-en-insertion-universitaire-) 🤖
 - **Université Sorbonne Paris Nord**: [Online library resources (ressources électroniques)](https://www.univ-spn.fr/bibliotheques-universitaires/) 🤖
 
-## Germany · 3 schools
+## Germany · 10 schools
 
+- **Evangelische Hochschule Freiburg**: [Badische Landesbibliothek e-media (e-Medien der BLB)](https://www.eh-freiburg.de/bibliothek/onlinekataloge/) 🤖
+- **HHL Leipzig Graduate School of Management**: [Interlibrary loans for master thesis students](https://www.hhl.de/experience/life-at-hhl/library/) 🤖
 - **Hochschule Biberach**: [Book delivery (Buchlieferdienst)](https://www.hochschule-biberach.de/hochschule/einrichtungen/bibliothek) 🤖
+- **Hochschule Bremen**: [Libraries (Bibliotheken)](https://www.hs-bremen.de/studieren/im-studium/zugaenge-und-portale/) 🤖
+- **Hochschule für Musik und Tanz Köln**: [Henle Library](https://www.hfmt-koeln.de/bibliothek/digitale-angebote/) 🤖
 - **Hochschule Hannover**: [IT-Handbücher (IT handbooks)](https://www.hs-hannover.de/ueber-uns/organisation/bibliothek/services/it-handbuecher) 🤖
+- **Hochschule Pforzheim**: [Library databases (Datenbanken)](https://www.hs-pforzheim.de/hochschule/organisation/bibliothek/a_z) 🤖
 - **Ludwig-Maximilians-Universität München**: [University library e-media (UB E-Medien)](https://www.lmu.de/de/workspace-fuer-studierende/) 🤖
+- **Universität Bonn**: [University library use and borrowing (ULB)](https://www.ulb.uni-bonn.de/de/nutzung-und-ausleihe/ausweis-konto) 🤖
+- **Westfälische Hochschule**: [Interlibrary loan (Fernleihe)](https://www.w-hs.de/bibliothek/bibliotheksdienste/abschlussarbeit/) 🤖
 
-## India · 1 school
+## Hong Kong · 1 school
+
+- **The Hang Seng University of Hong Kong**: [Document delivery and interlibrary loan](https://library.hsu.edu.hk/document-delivery-service/) 🤖
+
+## Iceland · 2 schools
+
+- **Iceland Academy of the Arts**: [Library book loans](https://www.lhi.is/en/library/) 🤖
+- **Reykjavík University**: [Interlibrary loan (Millisafnalán)](https://bokasafn.ru.is/c.php?g=1048383) 🤖
+
+## India · 3 schools
 
 - **Dr. Sudhir Chandra Sur Institute of Technology and Sports Complex**: [College digital library with free internet access](https://www.surtech.edu.in/about-the-library.php) 🤖
+- **Sher-e-Kashmir University of Agricultural Sciences and Technology of Kashmir**: [Library membership](https://skuastkashmir.ac.in/library/pages/information-base-annual-progress-reports.html) 🤖
+- **Singhania University**: [Public Library](https://singhaniauniversity.ac.in/student-life/) 🤖
 
 ## Indonesia · 2 schools
 
@@ -108,6 +130,10 @@
 ## Iraq · 1 school
 
 - **University of Human Development (Kurdistan Region)**: [JSTOR](https://www.uhd.edu.iq/Library) 🤖
+
+## Ireland · 1 school
+
+- **Atlantic Technological University**: [Postal library loans](https://www.atu.ie/student-life/library/help/supporting-you/online-learners) 🤖
 
 ## Italy · 1 school
 
@@ -133,9 +159,16 @@
 - **ISM University of Management and Economics**: [ISM library and its resources](https://www.ism.lt/en/library/) 🤖
 - **Mykolas Romeris University**: [Interlibrary loan from Lithuanian libraries](https://www.mruni.eu/en/library/services/) 🤖
 
-## Malaysia · 1 school
+## Malaysia · 3 schools
 
 - **Albukhary International University**: [Inter-library loan](https://library.aiu.edu.my/pages?p=interloan) 🤖
+- **Universiti Teknologi Malaysia**: [Friends of UTM Library (FOLY) membership](https://library.utm.my/friends-of-the-utm-library/) 🤖
+- **Wawasan Open University**: [Document delivery service](https://lib.wou.edu.my/cgi-bin/koha/opac-page.pl?page_id=16) 🤖
+
+## Netherlands · 2 schools
+
+- **Amsterdam University of Applied Sciences**: [Library courses and workshops (Trainingen en workshops)](https://www.hva.nl/bibliotheek) 🤖
+- **Universiteit Leiden**: [Van Dale Online dictionary](https://www.student.universiteitleiden.nl/en/all-facilities/it-facilities/other-software) 🤖
 
 ## New Zealand · 1 school
 
@@ -144,6 +177,10 @@
 ## Nicaragua · 1 school
 
 - **Universidad Nicaragüense de Ciencia y Tecnología**: [ELibro digital library](https://www.ucyt.edu.ni/bienestar-universitario/) 🤖
+
+## Nigeria · 1 school
+
+- **University of Nigeria**: [UNN e-library (online resources)](https://elibrary.unn.edu.ng/) 🤖
 
 ## Philippines · 2 schools
 
@@ -175,6 +212,12 @@
 ## Taiwan · 1 school
 
 - **National Chiayi University**: [EBSCOhost OmniFile Full Text Select](https://website.ncyu.edu.tw/lib/) 🤖, [Nature Archive 1987-1996](https://website.ncyu.edu.tw/lib/) 🤖, [ProQuest Dissertations & Theses A&I](https://website.ncyu.edu.tw/lib/) 🤖
+
+## Türkiye · 3 schools
+
+- **Amasya University**: [Cep Kütüphanem (library app)](https://kutuphane.amasya.edu.tr/hizmetlerimiz/cep-kutuphanem-uygulamasi.aspx) 🤖
+- **Aydın Adnan Menderes University**: [Library services (Kütüphane hizmetleri)](https://kutuphane.adu.edu.tr/tr/adnan-menderes-universitesi-kutuphaneler-yonetmeligi-156) 🤖
+- **Mimar Sinan Fine Arts University**: [Electronic library resources (Elektronik Kaynaklar)](https://ekutuphane.msgsu.edu.tr/) 🤖
 
 ## Ukraine · 2 schools
 

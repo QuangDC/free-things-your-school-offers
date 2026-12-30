@@ -3,7 +3,7 @@
 
 **Good for:** Clothes for the interview, photos, skills for your CV.
 
-327 offers · 302 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+332 offers · 306 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -318,6 +318,12 @@
 
 - **EUCLID University**: [Career advisor sessions](https://careers.euclid.int/services/) 🤖
 
+## Germany · 3 schools
+
+- **Fachhochschule Erfurt**: [JobTeaser (Career Center)](https://www.fh-erfurt.de/karriere/career-center) 🤖
+- **Hochschule Bremen**: [Career Gate](https://www.hs-bremen.de/studieren/beratung-und-unterstuetzung/studienfinanzierung/) 🤖
+- **Leibniz Universität Hannover**: [Start-up support (Gründungsservice)](https://www.uni-hannover.de/studium/nach-dem-studium) 🤖
+
 ## Hungary · 2 schools
 
 - **Budapest University of Technology and Economics**: [Career counselling (önismereti és karriertanácsadás)](https://www.bme.hu/BME-s-lettem) 🤖
@@ -379,3 +385,7 @@
 
 - **GBSB Global Business School**: [Entrepreneurship counselling sessions](https://www.global-business-school.org/entrepreneurship-center/) 🤖, [Free 60-minute business mentoring session](https://www.global-business-school.org/entrepreneurship-center/) 🤖
 - **Universidad Internacional de Valencia**: [VIU Accelerate workshops](https://www.universidadviu.com/es/master-ia-aplicada-y-legaltech-avanzado) 🤖
+
+## Sweden · 1 school
+
+- **Karolinska Institutet**: [GoinGlobal](https://utbildning.ki.se/student-pa-ki/stod-resurser/ki-karriarservice/karriarstod-for-studenter) 🤖, [Go Monday CV, cover letter and LinkedIn review](https://utbildning.ki.se/student-pa-ki/stod-resurser/ki-karriarservice/karriarstod-for-studenter/fa-hjalp-att-skapa-ett-personligt-brev-som-gor-skillnad) 🤖

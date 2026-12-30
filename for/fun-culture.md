@@ -3,7 +3,7 @@
 
 **Good for:** Cheap ways to have a good weekend.
 
-79 offers · 67 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+84 offers · 72 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## United States · 26 schools
 
@@ -64,6 +64,10 @@
 
 - **Universidad Tecnológica Metropolitana**: [Cultural workshops (Talleres culturales)](https://www.utem.cl/oferta-academica/pregrado/centro-de-orientacion-y-becas/beneficios-y-servicios-para-estudiantes-utem/) 🤖
 
+## Cyprus · 1 school
+
+- **Cyprus International University**: [Film screenings (Cep Sineması)](https://ciu.edu.tr/tr/ogrenci-yasami/ogrenci-etkilesimi/yeni-ogrenci-karsilama-ve-oryantasyon) 🤖
+
 ## Denmark · 1 school
 
 - **University of Southern Denmark**: [SDU Culture Club](https://www.sdu.dk/en/students) 🤖
@@ -84,9 +88,12 @@
 - **Université du Littoral Côte d'Opale**: [BULCO cultural events (Animation culturelle)](https://www.univ-littoral.fr/campus/vie-etudiante/bulco-bibliotheques-universitaires/) 🤖
 - **Université Marie et Louis Pasteur**: [Cultural workshops (ateliers artistiques et culturels)](https://www.umlp.fr/vie-etudiante/la-culture/rencontres-visites-et-ateliers-artistiques-et-culturels) 🤖
 
-## Germany · 1 school
+## Germany · 4 schools
 
+- **Fachhochschule des Mittelstands (FHM)**: [Deutschlandsemesterticket (Germany semester ticket)](https://www.fh-mittelstand.de/dein-studium/faq/) 🤖
 - **Hochschule für Künste im Sozialen, Ottersberg**: [Culture semester ticket (Kultursemesterticket)](https://www.hks-ottersberg.de/studium/Arts-and-community/) 🤖
+- **Hochschule für Musik und Tanz Köln**: [Music health consultation (Musikermedizin)](https://www.hfmt-koeln.de/informationen-fuer/studierende/service-beratung/psychische-und-physische-gesundheit/) 🤖
+- **htw saar**: [Tickets: Saarland State Theatre and concerts](https://www.htwsaar.de/studium-und-lehre/im-studium/organisation/htw-card) 🤖
 
 ## Greece · 1 school
 
@@ -115,6 +122,10 @@
 
 - **Adyghe State University**: [Museum and KVN tickets (профсоюз студентов)](https://www.adygnet.ru/zhizn-v-agu/studencheskie-obedineniya-i-podrazdeleniya/profsoyuznaya-organizatsiya-studentov/) 🤖
 - **Moscow Technical University of Communications and Informatics**: [Museum visits (бесплатного посещения музеев)](https://mtuci.ru/students/) 🤖
+
+## Switzerland · 1 school
+
+- **Universität Bern**: [Unisport (Uni-Sport programme)](https://www.unibe.ch/studium/auf_einen_blick/index_ger.html) 🤖
 
 ## Vietnam · 1 school
 

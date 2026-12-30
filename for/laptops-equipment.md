@@ -3,7 +3,7 @@
 
 **Good for:** When yours breaks, or you never had one.
 
-663 offers · 542 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+664 offers · 543 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## United States · 450 schools
 
@@ -575,6 +575,10 @@
 ## Russia · 1 school
 
 - **Tomsk State University**: [Laptop loan (Выдача ноутбуков)](https://www.lib.tsu.ru/ru/servis) 🤖
+
+## Switzerland · 1 school
+
+- **PHTG - Pädagogische Hochschule Thurgau**: [Equipment loan (Geräteausleihe)](https://phtg.ch/services/medienraeume/medienwerkstatt) 🤖
 
 ## Vietnam · 1 school
 

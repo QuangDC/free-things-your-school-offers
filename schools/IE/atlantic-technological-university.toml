@@ -1,0 +1,14 @@
+name = "Atlantic Technological University"
+country = "IE"
+website = "https://www.atu.ie/"
+
+[[offers]]
+name = "Postal library loans"
+category = "library"
+summary = "Library books posted to online learners, with a prepaid return label so returns are free."
+who = "Online learners"
+how = "Log in to the library account with your ATU email, then request a postal loan"
+limits = "Subject to library policies, availability and account status"
+source = "https://www.atu.ie/student-life/library/help/supporting-you/online-learners"
+checked = 2026-12-31
+found_by = "script"

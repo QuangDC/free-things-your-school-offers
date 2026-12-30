@@ -3,7 +3,7 @@
 
 **Good for:** Editing photos and video, drawing screens, filming, building a portfolio.
 
-365 offers · 313 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+366 offers · 314 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -333,6 +333,10 @@
 ## Dominican Republic · 1 school
 
 - **Universidad Iberoamericana**: [Canva for Education](https://www.unibe.edu.do/direccion-de-tecnologias-de-la-informacion-y-la-comunicacion-tic/) 🤖
+
+## Germany · 1 school
+
+- **Friedrich-Schiller-Universität Jena**: [Adobe Creative Cloud](https://wiki.uni-jena.de/spaces/URZ010SD/pages/22453199/Software+f%C3%BCr+Studierende+Promovenden) 🤖
 
 ## Hong Kong · 1 school
 

@@ -1,0 +1,14 @@
+name = "Medizinische Universität Innsbruck"
+country = "AT"
+website = "http://www.i-med.ac.at/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft 365 desktop apps for PC and Mac, plus the mobile Microsoft apps, for students to use on their private devices."
+who = "Students of Medizinische Universität Innsbruck"
+how = "Sign in at m365.cloud.microsoft with your student email, then install the apps from the Apps menu"
+limits = "For private devices only; IT gives no direct support for individual apps"
+source = "https://www.i-med.ac.at/de/it/it-services/studierende/microsoft365/"
+checked = 2026-12-31
+found_by = "script"

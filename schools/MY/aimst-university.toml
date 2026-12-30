@@ -1,0 +1,13 @@
+name = "AIMST University"
+country = "MY"
+website = "http://www.aimst.edu.my/"
+
+[[offers]]
+name = "Counselling Services (C.A.S.U.)"
+category = "health"
+summary = "Free, confidential counselling, workshops and self-help material on stress, sleep, anxiety, study and life issues."
+who = "All AIMST University students"
+how = "Contact the Counseling & Advisory Service Unit (C.A.S.U.)."
+source = "https://aimst.edu.my/student-affairs/"
+checked = 2026-12-31
+found_by = "script"

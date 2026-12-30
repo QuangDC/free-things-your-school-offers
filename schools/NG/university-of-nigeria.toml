@@ -1,0 +1,13 @@
+name = "University of Nigeria"
+country = "NG"
+website = "http://www.unn.edu.ng/"
+
+[[offers]]
+name = "UNN e-library (online resources)"
+category = "library"
+summary = "Online academic resources, research papers and digital content from the University of Nigeria e-library."
+who = "Students"
+how = "Create a free account on the e-library site"
+source = "https://elibrary.unn.edu.ng/"
+checked = 2026-12-31
+found_by = "script"

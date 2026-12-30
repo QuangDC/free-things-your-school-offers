@@ -1,0 +1,24 @@
+name = "RWU Hochschule Ravensburg-Weingarten"
+country = "DE"
+website = "https://www.rwu.de/"
+
+[[offers]]
+name = "Thesis binding (Abschlussarbeiten binden lassen)"
+category = "printing"
+summary = "Students can have their theses and other papers bound for free by members of the Fachschaft T student group."
+who = "Students"
+how = "Go to someone from Fachschaft T, B-Gebaeude room B 005, and ask to use the binding machine."
+source = "https://vs.rwu.de/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling (Psychotherapeutische Beratungsstelle)"
+category = "health"
+summary = "Confidential psychotherapy counselling for study problems, social difficulties or mental stress, run by Studierendenwerk Seezeit."
+who = "Students"
+how = "Book by email at pbs-wgt@seezeit.com or call during the Monday phone hour."
+limits = "Phone hour Mondays 14:30-15:30."
+source = "https://www.rwu.de/beratungsnavigator"
+checked = 2026-12-31
+found_by = "script"

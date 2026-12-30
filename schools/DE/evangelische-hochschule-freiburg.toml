@@ -1,0 +1,35 @@
+name = "Evangelische Hochschule Freiburg"
+country = "DE"
+website = "https://www.eh-freiburg.de/"
+
+[[offers]]
+name = "Badische Landesbibliothek e-media (e-Medien der BLB)"
+category = "library"
+summary = "Free online access to the state library's e-media: databases, e-books and e-journals."
+who = "Enrolled students of EH Freiburg"
+how = "Register online with the Badische Landesbibliothek using the link on the library page."
+source = "https://www.eh-freiburg.de/bibliothek/onlinekataloge/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Installable Office apps (Word, Excel, PowerPoint, Outlook, OneNote) and Office 365 online, with a university email address."
+who = "Enrolled students of EH Freiburg"
+how = "Sign in to the university portal with your university account."
+limits = "Access and data are lost when you are no longer enrolled; back up your data before the free subscription ends."
+source = "https://www.eh-freiburg.de/studienservices/im-studium/onlinezugaenge/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "OneDrive cloud storage (1 TB)"
+category = "cloud"
+summary = "Cloud storage with 1 TB of space in OneDrive, part of the free Office 365 subscription."
+who = "Enrolled students of EH Freiburg"
+how = "Sign in to the university portal with your university account and use OneDrive."
+limits = "All OneDrive access ends when you are no longer enrolled; the account cannot be renewed."
+source = "https://www.eh-freiburg.de/studienservices/im-studium/onlinezugaenge/"
+checked = 2026-12-31
+found_by = "script"

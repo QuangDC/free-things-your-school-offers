@@ -1,0 +1,13 @@
+name = "Universität Ulm"
+country = "DE"
+website = "http://www.uni-ulm.de/"
+
+[[offers]]
+name = "Psychosocial counselling (Psychosoziale Beratungsstelle)"
+category = "health"
+summary = "Free one-to-one counselling in German or English on study problems, exam anxiety and personal issues."
+who = "Students of Ulm University and partner colleges in the area"
+how = "Book an individual session with the psychosocial counselling service (PBS)."
+source = "https://www.uni-ulm.de/studium/studieren-an-der-uni-ulm/"
+checked = 2026-12-31
+found_by = "script"

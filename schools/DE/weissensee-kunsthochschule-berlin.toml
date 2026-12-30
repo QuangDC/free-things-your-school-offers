@@ -1,0 +1,13 @@
+name = "Weißensee Kunsthochschule Berlin"
+country = "DE"
+website = "http://www.kh-berlin.de/"
+
+[[offers]]
+name = "Psychosocial counselling (psychosoziale Beratung)"
+category = "health"
+summary = "Free professional psychosocial counselling from studierendenWERK Berlin for all Weißensee students."
+who = "All Weißensee students"
+how = "Contact the studierendenWERK Berlin counselling service via its website."
+source = "https://kh-berlin.de/studium/allgemeine-studienberatung"
+checked = 2026-12-31
+found_by = "script"

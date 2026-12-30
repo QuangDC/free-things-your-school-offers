@@ -1,0 +1,12 @@
+name = "HWG Wien"
+country = "AT"
+website = "https://www.fh-vie.ac.at/"
+
+[[offers]]
+name = "Psychological counselling (Psychologische Beratung)"
+category = "health"
+summary = "Free psychological counselling for students of HWG Wien."
+who = "Students of HWG Wien"
+source = "https://www.fh-vie.ac.at/de/seite/fuerstudierende"
+checked = 2026-12-31
+found_by = "script"

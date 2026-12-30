@@ -1,0 +1,14 @@
+name = "Hochschule Mittweida"
+country = "DE"
+website = "https://www.hs-mittweida.de/"
+
+[[offers]]
+name = "Psychosocial counselling"
+category = "health"
+summary = "Free, confidential and quick support for exam anxiety, stress or personal crises from the psychosocial counselling service."
+who = "Students"
+how = "Contact the Student Services Organisation in Freiberg"
+limits = "Run by the Freiberg Student Services Organisation, not by the university itself."
+source = "https://www.hs-mittweida.de/en/studying/campus-life/"
+checked = 2026-12-31
+found_by = "script"

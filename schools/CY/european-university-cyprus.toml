@@ -1,0 +1,14 @@
+name = "European University Cyprus"
+country = "CY"
+website = "http://www.euc.ac.cy/"
+
+[[offers]]
+name = "KEPSYPA psychological services"
+category = "health"
+summary = "Free psychological help from the university centre: short and long-term counselling, psychotherapy, group therapy and seminars."
+who = "EUC students and staff"
+how = "Call 22559509 or email kepsypa@euc.ac.cy to express interest; a one-to-one meeting follows."
+limits = "Group places start with a one-to-one meeting; groups run in Greek and English."
+source = "https://euc.ac.cy/en/campus-life/health-wellness/kepsypa/"
+checked = 2026-12-31
+found_by = "script"

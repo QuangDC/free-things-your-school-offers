@@ -3,7 +3,7 @@
 
 **Good for:** Writing code, putting a site or app online, practising cloud and databases.
 
-113 offers · 43 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+114 offers · 44 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -152,6 +152,10 @@
 ## Sri Lanka · 1 school
 
 - **University of Colombo**: [Microsoft Azure for Education software downloads](https://cmb.ac.lk/noc/microsoft-for-education/) 🤖
+
+## Sweden · 1 school
+
+- **University of Gävle**: [Microsoft Azure Dev Tools for Education](https://www.hig.se/engelska/university-of-gavle/student/during-your-studies/services-and-systems/snabbguider/it-guider/free-software-for-students) 🤖
 
 ## Taiwan · 1 school
 

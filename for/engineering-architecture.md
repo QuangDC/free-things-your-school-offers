@@ -3,7 +3,7 @@
 
 **Good for:** Drawing and testing parts and buildings, making prototypes.
 
-189 offers · 135 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+194 offers · 139 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -152,12 +152,15 @@
 - **Huazhong University of Science and Technology**: [MATLAB](http://ncc.hust.edu.cn/sjyyyfw/fwlb/rjzbh.htm) 🤖
 - **Xi'an Jiaotong University**: [MATLAB](https://nic.xjtu.edu.cn/xxhjs/jcyyfw/xyzbhfwpt.htm) 🤖
 
-## Germany · 4 schools
+## Germany · 7 schools
 
 - **Duale Hochschule Baden-Württemberg Heidenheim**: [MATLAB](https://www.heidenheim.dhbw.de/service-einrichtungen/it-service-center) 🤖
 - **Duale Hochschule Baden-Württemberg Villingen-Schwenningen**: [MATLAB](https://www.dhbw-vs.de/en/about-us/central-departments/it-service-center/software-24610139.html) 🤖
 - **Eberhard Karls Universität Tübingen**: [MATLAB](https://uni-tuebingen.de/einrichtungen/zentrum-fuer-datenverarbeitung/dienstleistungen/clients/software/matlab-einzelplatzlizenz/) 🤖
+- **Fachhochschule Erfurt**: [ArcGIS](https://www.fh-erfurt.de/zentrale-einrichtungen/hochschulrechenzentrum/software-fuer-studierende) 🤖
+- **RPTU Kaiserslautern-Landau**: [MATLAB](https://rz.rptu.de/dienstleistungen/software-lizenzen/matlab) 🤖
 - **Technical University of Munich**: [Campus-licensed software (Microsoft, MATLAB, anti-virus)](https://www.tum.de/en/news-and-events/all-news/press-releases/details/34279) 🤖
+- **Universität Rostock**: [MATLAB](https://www.itmz.uni-rostock.de/anwendungen/software/rahmenvertraege/matlab-/-simulink/) 🤖
 
 ## Ireland · 3 schools
 
@@ -190,3 +193,7 @@
 ## Singapore · 1 school
 
 - **Ngee Ann Polytechnic**: [Makers' Academy makerspace](https://www.np.edu.sg/student-life/the-sandbox-technology-innovation-entrepreneurship/makers-academy) 🤖
+
+## Sweden · 1 school
+
+- **University of Gävle**: [MATLAB](https://www.hig.se/engelska/university-of-gavle/student/during-your-studies/services-and-systems/snabbguider/it-guider/free-software-for-students) 🤖, [Simulink](https://www.hig.se/engelska/university-of-gavle/student/during-your-studies/services-and-systems/snabbguider/it-guider/free-software-for-students) 🤖

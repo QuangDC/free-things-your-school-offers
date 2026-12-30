@@ -1,0 +1,14 @@
+name = "Amasya University"
+country = "TR"
+website = "http://www.amasya.edu.tr/"
+
+[[offers]]
+name = "Cep Kütüphanem (library app)"
+category = "library"
+summary = "Mobile app to use your library account: search books, scan them, and reserve them."
+who = "Library members, including students"
+how = "Download free from the App Store or Google Play, then log in with your member code and password"
+limits = "Needs your library member code (ID number) and password to log in."
+source = "https://kutuphane.amasya.edu.tr/hizmetlerimiz/cep-kutuphanem-uygulamasi.aspx"
+checked = 2026-12-31
+found_by = "script"

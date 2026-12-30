@@ -1,0 +1,14 @@
+name = "Universiti Teknologi Malaysia"
+country = "MY"
+website = "http://www.utm.my/"
+
+[[offers]]
+name = "Friends of UTM Library (FOLY) membership"
+category = "library"
+summary = "Free membership in a group that supports the UTM library, with professional and social activities for members."
+who = "Current UTM students"
+how = "Register using the Register Here link on the FOLY page."
+limits = "Open only to current UTM students."
+source = "https://library.utm.my/friends-of-the-utm-library/"
+checked = 2026-12-31
+found_by = "script"

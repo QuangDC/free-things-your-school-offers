@@ -3,7 +3,7 @@
 
 **Good for:** Paper pages, posters and 3D prints.
 
-176 offers · 174 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+178 offers · 176 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## United States · 134 schools
 
@@ -166,6 +166,10 @@
 - **Simon Fraser University**: [Surrey fabricommons makerspace](https://www.sfu.ca/surrey/news-and-events/news-all/campus-news-and-updates/stitching-together-sustainability-and-innovation-at-sfu-surrey-s/)
 - **Toronto Metropolitan University**: [Makerspace and 3D printing](https://library.torontomu.ca/dmelab/home/3dprinting/) 🤖
 
+## Denmark · 1 school
+
+- **Technical University of Denmark**: [Black-and-white printing (DTU Databar)](https://www.bibliotek.dtu.dk/en/Use-the-library/Library/Study-environment-and-it) 🤖
+
 ## France · 5 schools
 
 - **Ecole Nationale Supérieure de Techniques Avancées**: [Scanning, printing and copying](https://www.ensta.fr/en/campus/brest-campus/media-library-brest-campus) 🤖
@@ -174,9 +178,10 @@
 - **Université Savoie Mont Blanc**: [Printing quota (quota d’impression)](https://www.univ-smb.fr/vie-etudiante-campus/) 🤖
 - **Université Toulouse - Jean Jaurès**: [Photocopies (photocopies gratuites)](https://www.univ-tlse2.fr/accueil/universite/organisation/pole-etudiant-situation-handicap) 🤖
 
-## Germany · 1 school
+## Germany · 2 schools
 
 - **Hochschule Coburg**: [FollowMe print system (Drucksystem)](https://www.hs-coburg.de/hochschule/organisation/servicestellen/it-zentrum/) 🤖
+- **RWU Hochschule Ravensburg-Weingarten**: [Thesis binding (Abschlussarbeiten binden lassen)](https://vs.rwu.de/) 🤖
 
 ## Haiti · 1 school
 

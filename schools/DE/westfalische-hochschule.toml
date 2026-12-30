@@ -1,0 +1,24 @@
+name = "Westfälische Hochschule"
+country = "DE"
+website = "https://www.w-hs.de/"
+
+[[offers]]
+name = "Courses and workshops (Kurse und Workshops)"
+category = "learning"
+summary = "Extra courses and workshops next to the degree, for basic skills or deeper subject knowledge."
+who = "Students"
+how = "Check the current course offer on the university website"
+limits = "Optional extra offer; not compulsory."
+source = "https://www.w-hs.de/studium"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Interlibrary loan (Fernleihe)"
+category = "library"
+summary = "Order books or copies of journal articles that the library does not hold, from libraries across Germany."
+who = "Students of the Westphalian University"
+how = "Order through the university library"
+source = "https://www.w-hs.de/bibliothek/bibliotheksdienste/abschlussarbeit/"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,13 @@
+name = "Uppsala University"
+country = "SE"
+website = "http://www.uu.se/"
+
+[[offers]]
+name = "Copilot (Microsoft AI assistant)"
+category = "ai"
+summary = "Microsoft Copilot AI tool, free for students at Uppsala University with a student login."
+who = "Students"
+how = "Sign in with your student account, the same way as for other Microsoft services."
+source = "https://www.uu.se/student/it-for-studenter/generativ-ai-och-studier"
+checked = 2026-12-31
+found_by = "script"

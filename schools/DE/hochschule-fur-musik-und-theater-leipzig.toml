@@ -1,0 +1,14 @@
+name = "Hochschule für Musik und Theater Leipzig"
+country = "DE"
+website = "https://www.hmt-leipzig.de/"
+
+[[offers]]
+name = "Speicherwolke Uni Leipzig"
+category = "cloud"
+summary = "Cloud storage run by Leipzig University, free to use for data storage and exchange."
+who = "Students and all university members"
+how = "Access through the link on the HMT IT data-exchange page"
+limits = "5 GB of storage; no backup of the data."
+source = "https://www.hmt-leipzig.de/service/it/datenaustausch"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,47 @@
+name = "Hochschule Bremen"
+country = "DE"
+website = "http://www.hs-bremen.de/"
+
+[[offers]]
+name = "Sophos Endpoint"
+category = "software"
+summary = "Antivirus software that the campus licence lets students install on their own computers at home, for teaching and research use only."
+who = "Students and members of Hochschule Bremen"
+how = "Get the licence and download it through the university computing centre (Rechenzentrum)"
+limits = "Only for teaching and research; no commercial use; software may not be passed on"
+source = "https://www.hs-bremen.de/studieren/im-studium/zugaenge-und-portale/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "LimeSurvey"
+category = "software"
+summary = "Online survey tool. Students can get a free licence to build surveys for teaching projects, bachelor and master theses."
+who = "Students (for teaching projects and theses)"
+how = "E-mail the ZLL support team with the module or project name, with the lecturer copied in"
+limits = "Only for teaching projects, theses and similar academic work"
+source = "https://www.hs-bremen.de/studieren/im-studium/zugaenge-und-portale/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Libraries (Bibliotheken)"
+category = "library"
+summary = "Use of the university libraries and their printed and online collections, free for students."
+who = "Students"
+how = "Apply online for a library card and pick it up at most library branches"
+limits = "Borrowing needs a library card; restricted e-media needs the university VPN client from outside campus"
+source = "https://www.hs-bremen.de/studieren/im-studium/zugaenge-und-portale/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Career Gate"
+category = "career"
+summary = "Job portal for students with internships, part-time jobs, thesis topics and graduate jobs, plus career events and a weekly newsletter."
+who = "Students of Hochschule Bremen"
+how = "Register on Career Gate with your HSB student e-mail address"
+limits = "Needs an HSB student e-mail address to register"
+source = "https://www.hs-bremen.de/studieren/beratung-und-unterstuetzung/studienfinanzierung/"
+checked = 2026-12-31
+found_by = "script"

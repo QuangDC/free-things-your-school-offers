@@ -1,0 +1,35 @@
+name = "Universiteit Leiden"
+country = "NL"
+website = "https://www.universiteitleiden.nl/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Word, Excel, PowerPoint and OneNote, usable on several computers and mobile devices."
+who = "Students"
+how = "Read more and install via the Leiden student IT facilities pages; sign in with MFA."
+limits = "Login needs multi-factor authentication; uMail and files are deleted after de-registration."
+source = "https://www.student.universiteitleiden.nl/alle-faciliteiten/it-faciliteiten/overige-software/wiskunde-en-natuurwetenschappen"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "OneDrive"
+category = "cloud"
+summary = "Cloud storage included with the student Microsoft 365 account, to store and share files."
+who = "Students"
+how = "Included with your Microsoft 365 account; see the Leiden student IT pages."
+limits = "Account and files are deleted automatically when you de-register as a student."
+source = "https://www.student.universiteitleiden.nl/alle-faciliteiten/it-faciliteiten/overige-software/wiskunde-en-natuurwetenschappen"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Van Dale Online dictionary"
+category = "library"
+summary = "Online Dutch dictionary with the Dikke Van Dale, translation dictionaries, synonyms and spelling help."
+who = "Students"
+how = "Log in to Van Dale Online with your ULCN account."
+source = "https://www.student.universiteitleiden.nl/en/all-facilities/it-facilities/other-software"
+checked = 2026-12-31
+found_by = "script"

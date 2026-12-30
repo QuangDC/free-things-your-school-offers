@@ -1,0 +1,24 @@
+name = "Swedish University of Agricultural Sciences"
+country = "SE"
+website = "https://www.slu.se/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Word, Excel, PowerPoint, Teams and Outlook, plus 30 GB OneDrive storage, included for SLU students."
+who = "Students at SLU"
+how = "Sign in with your SLU student account and install it."
+limits = "Teams, OneDrive and other 365 services are deactivated six months after your last course day."
+source = "https://www.slu.se/studentwebb/stod-och-service/it-support/programvara/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Affinity"
+category = "software"
+summary = "Affinity image-editing software suite that students can download free from SLU."
+who = "Active SLU students"
+how = "Download it from SLU's software download page."
+source = "https://www.slu.se/studentwebb/stod-och-service/it-support/programvara/"
+checked = 2026-12-31
+found_by = "script"

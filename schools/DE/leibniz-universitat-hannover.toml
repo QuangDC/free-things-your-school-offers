@@ -1,0 +1,13 @@
+name = "Leibniz Universität Hannover"
+country = "DE"
+website = "http://www.uni-hannover.de/"
+
+[[offers]]
+name = "Start-up support (Gründungsservice)"
+category = "career"
+summary = "Free, professional help with starting your own business, offered by the university's start-up service."
+who = "Students, staff and alumni of Leibniz University Hannover"
+how = "Contact the Gründungsservice (start-up service) of the university."
+source = "https://www.uni-hannover.de/studium/nach-dem-studium"
+checked = 2026-12-31
+found_by = "script"

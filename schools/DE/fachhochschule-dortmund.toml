@@ -1,0 +1,25 @@
+name = "Fachhochschule Dortmund"
+country = "DE"
+website = "https://www.fh-dortmund.de/"
+
+[[offers]]
+name = "Children's lunch (Kinderteller)"
+category = "food"
+summary = "Free daily lunch for children of students in Studierendenwerk canteens."
+who = "Students with children up to age 10"
+how = "Register your child with your student office and contact the family service for the card"
+limits = "Children up to 10 years old; a child card is needed"
+source = "https://www.fh-dortmund.de/studieren/beratung/zentrale-beratungsstellen/Studieren-mit-Kind.php"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Use of university sports facilities"
+category = "other"
+summary = "Free use of the university's own sports facilities for funded top-level athletes."
+who = "Top-level athletes enrolled at FH Dortmund"
+how = "Apply for the top-athlete support scheme"
+limits = "Only for students in the top-athlete support scheme"
+source = "https://www.fh-dortmund.de/studieren/beratung/zentrale-beratungsstellen/allgemeine-studienberatung.php"
+checked = 2026-12-31
+found_by = "script"

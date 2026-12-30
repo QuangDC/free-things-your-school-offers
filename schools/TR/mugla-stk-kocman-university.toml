@@ -1,0 +1,13 @@
+name = "Muğla Sıtkı Koçman University"
+country = "TR"
+website = "http://www.mu.edu.tr/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Word, Excel and PowerPoint and other Office apps, free for students through the university setup page."
+who = "Students"
+how = "Open the setup page and log in with the university email address used for OBS or DYS."
+source = "https://bidb.mu.edu.tr/tr/ogrenciler-icin-office-365-kurulumu-6314"
+checked = 2026-12-31
+found_by = "script"

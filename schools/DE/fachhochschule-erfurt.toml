@@ -1,0 +1,36 @@
+name = "Fachhochschule Erfurt"
+country = "DE"
+website = "http://www.fh-erfurt.de/"
+
+[[offers]]
+name = "ArcGIS"
+category = "software"
+summary = "Esri GIS mapping software (ArcGIS Pro desktop app), free for students to use."
+who = "Students"
+how = "Get an account from your Esri lecturer or faculty admin, then download ArcGIS Pro from the FH Erfurt ArcGIS Online portal under your account licences."
+limits = "Non-commercial use only, on students' private computers."
+source = "https://www.fh-erfurt.de/zentrale-einrichtungen/hochschulrechenzentrum/software-fuer-studierende"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Citavi"
+category = "software"
+summary = "Reference manager to collect literature, build bibliographies and insert citations into documents."
+who = "Students (staff can also use it)"
+how = "Use it on your private computer under the licence terms; details are linked on the page."
+limits = "Within the licence terms; for study, teaching and research."
+source = "https://www.fh-erfurt.de/zentrale-einrichtungen/hochschulrechenzentrum/software-fuer-studierende"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "JobTeaser (Career Center)"
+category = "career"
+summary = "Online job board for students with part-time jobs, internships, thesis topics and recruiting events."
+who = "Students"
+how = "Register on JobTeaser with your FH Erfurt email address and complete your profile."
+limits = "Registration is a free contract with the external provider JobTeaser."
+source = "https://www.fh-erfurt.de/karriere/career-center"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,36 @@
+name = "Universität Rostock"
+country = "DE"
+website = "http://www.uni-rostock.de/"
+
+[[offers]]
+name = "MATLAB"
+category = "software"
+summary = "MathWorks campus network licence for MATLAB, Simulink and many toolboxes. Students may also use it on private computers."
+who = "Students of eligible faculties"
+how = "Installation files via the university Software Store (software.uni-rostock.de)"
+limits = "Only for faculties AUF, IEF, MEF, MNF and MSF. Students cannot buy single-seat licences."
+source = "https://www.itmz.uni-rostock.de/anwendungen/software/rahmenvertraege/matlab-/-simulink/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "SPSS"
+category = "software"
+summary = "IBM SPSS Statistics for statistical analysis, free for students through the university's application servers."
+who = "Students and doctoral students with valid enrolment"
+how = "Use it through the ITMZ application servers"
+limits = "Only on the ITMZ application servers. No network licence and no home install for students."
+source = "https://www.itmz.uni-rostock.de/anwendungen/software/rahmenvertraege/spss/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft 365 Office apps such as Word, Excel and PowerPoint, provided under the university's campus contract."
+who = "Students with valid enrolment"
+how = "Information in the university Software Store (software.uni-rostock.de)"
+limits = "Apps can be installed on up to 5 devices per user. Teams and OneDrive are not available yet."
+source = "https://www.itmz.uni-rostock.de/anwendungen/software/microsoft-365/"
+checked = 2026-12-31
+found_by = "script"

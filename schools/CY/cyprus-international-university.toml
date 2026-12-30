@@ -1,0 +1,35 @@
+name = "Cyprus International University"
+country = "CY"
+website = "http://www.ciu.edu.tr/"
+
+[[offers]]
+name = "Psychological counselling (PCGC-PDAREM)"
+category = "health"
+summary = "Free personal, emotional and psychological counselling from the campus counselling centre, with a weekly session with the same counsellor."
+who = "Registered active CIU students"
+how = "Contact the Psychological Counseling and Guidance Center to arrange a session"
+limits = "Short-term individual counselling, 45-50 minute sessions, once a week"
+source = "https://ciu.edu.tr/en/student-life/campus-services/psychological-counseling-and-guidance-center"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Film screenings (Cep Sineması)"
+category = "culture"
+summary = "Free weekly film screenings in the Student Centre, with the films chosen by students."
+who = "Students"
+how = "Attend the screenings at the Student Centre"
+source = "https://ciu.edu.tr/tr/ogrenci-yasami/ogrenci-etkilesimi/yeni-ogrenci-karsilama-ve-oryantasyon"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Library services (Kütüphane)"
+category = "library"
+summary = "Library services and resources, including books, e-books and databases, available to students at no cost."
+who = "Students"
+how = "Register as a free library member"
+limits = "Free only on condition of library membership"
+source = "https://ciu.edu.tr/tr/ogrenci-yasami/kutuphane"
+checked = 2026-12-31
+found_by = "script"

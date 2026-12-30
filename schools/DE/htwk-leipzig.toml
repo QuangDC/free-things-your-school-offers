@@ -1,0 +1,14 @@
+name = "HTWK Leipzig"
+country = "DE"
+website = "https://www.htwk-leipzig.de/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Desktop Microsoft Office programs that HTWK students may install at no cost under the state licence contract."
+who = "Students"
+how = "Register with your HTWK login in the IDM portal, then download Office from portal.office.com/account."
+limits = "Desktop installation only, without cloud services; up to five devices; Windows and macOS."
+source = "https://itsz.htwk-leipzig.de/dienste/software/microsoft-office-365-fuer-studierende"
+checked = 2026-12-31
+found_by = "script"

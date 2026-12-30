@@ -1,0 +1,14 @@
+name = "Iceland Academy of the Arts"
+country = "IS"
+website = "http://www.lhi.is/"
+
+[[offers]]
+name = "Library book loans"
+category = "library"
+summary = "Students can borrow books, journals and music scores from the Iceland Academy of the Arts library at no cost."
+who = "Students (Iceland Academy of the Arts)"
+how = "Borrow at the library; self-service checkout is available with a PIN."
+limits = "External users pay an annual fee of ISK 2,000."
+source = "https://www.lhi.is/en/library/"
+checked = 2026-12-31
+found_by = "script"

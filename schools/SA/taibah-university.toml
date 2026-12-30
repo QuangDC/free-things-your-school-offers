@@ -1,0 +1,34 @@
+name = "Taibah University"
+country = "SA"
+website = "https://www.taibahu.edu.sa/"
+
+[[offers]]
+name = "EndNote"
+category = "software"
+summary = "Free EndNote reference manager to organise sources and insert citations automatically into Microsoft Word."
+who = "University members, including students"
+how = "Request an activation key via the link on the libraries page."
+source = "https://www.taibahu.edu.sa/campus-life/libraries"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "University Medical Center (المركز الطبي الجامعي)"
+category = "health"
+summary = "Free medical care at the university medical centre, with over 30 clinics, plus a dental hospital."
+who = "University members incl. students and their families"
+how = "Visit the University Medical Center on campus."
+source = "https://www.taibahu.edu.sa/campus-life/health-care"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "University student bus service (خدمة نقل الطلاب)"
+category = "transport"
+summary = "Free bus service to and from the university for students who live far from campus."
+who = "Female students and scholarship students"
+how = "Apply through the Tak service platform (خدمة تك); show your university card to the driver."
+limits = "Only for female students and scholarship students; follows a set timetable."
+source = "https://www.taibahu.edu.sa/campus-life/university-transportation"
+checked = 2026-12-31
+found_by = "script"

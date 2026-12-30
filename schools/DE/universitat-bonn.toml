@@ -1,0 +1,13 @@
+name = "Universität Bonn"
+country = "DE"
+website = "https://www.uni-bonn.de/"
+
+[[offers]]
+name = "University library use and borrowing (ULB)"
+category = "library"
+summary = "Using the library and borrowing books costs nothing; only extra services are charged."
+who = "Library card holders (including students)"
+limits = "Card valid one year; interlibrary loan and late or lost items cost extra"
+source = "https://www.ulb.uni-bonn.de/de/nutzung-und-ausleihe/ausweis-konto"
+checked = 2026-12-31
+found_by = "script"

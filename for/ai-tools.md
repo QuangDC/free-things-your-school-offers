@@ -3,7 +3,7 @@
 
 **Good for:** Explaining, summarising, coding help. Check your course rules first.
 
-97 offers · 91 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+99 offers · 93 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -107,6 +107,10 @@
 
 - **Shanghai Jiao Tong University**: [Qwen Office AI credits (千问办公)](https://net.sjtu.edu.cn/) 🤖
 
+## Germany · 1 school
+
+- **Tierärztliche Hochschule Hannover**: [Chat AI](https://www.tiho-hannover.de/universitaet/verwaltung/it-service/academic-cloud) 🤖
+
 ## Ireland · 2 schools
 
 - **University College Dublin**: [Gemini, NotebookLM and Copilot Chat](https://www.ucd.ie/itservices/ourservices/communicationcollaboration/officeproductivity/aiservices/)
@@ -131,6 +135,10 @@
 ## Portugal · 1 school
 
 - **Universidade do Porto**: [Google Gemini for Education](https://www.up.pt/portal/pt/updigital/software/sistemas-inteligencia-artificial-generativa/) 🤖
+
+## Sweden · 1 school
+
+- **Uppsala University**: [Copilot (Microsoft AI assistant)](https://www.uu.se/student/it-for-studenter/generativ-ai-och-studier) 🤖
 
 ## Thailand · 1 school
 

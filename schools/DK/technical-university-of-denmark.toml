@@ -1,0 +1,14 @@
+name = "Technical University of Denmark"
+country = "DK"
+website = "http://www.dtu.dk/"
+
+[[offers]]
+name = "Black-and-white printing (DTU Databar)"
+category = "printing"
+summary = "DTU students can print black-and-white pages for free at the printers in the 1st-floor Databar."
+who = "DTU students"
+how = "Present your activated student card or DTU card to the printer."
+limits = "Colour prints and posters are paid for with your student or DTU card."
+source = "https://www.bibliotek.dtu.dk/en/Use-the-library/Library/Study-environment-and-it"
+checked = 2026-12-31
+found_by = "script"

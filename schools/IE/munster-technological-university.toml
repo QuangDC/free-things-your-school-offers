@@ -1,0 +1,14 @@
+name = "Munster Technological University"
+country = "IE"
+website = "https://www.mtu.ie/"
+
+[[offers]]
+name = "Academic Learning Centre (ALC)"
+category = "learning"
+summary = "Free subject support, mentoring, coaching and study and writing skills help, with workshops, on all Cork campuses."
+who = "Students"
+how = "Book through the ALC website"
+limits = "Cork campuses only"
+source = "https://www.mtu.ie/student-services/"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,14 @@
+name = "Middle East Technical University Northern Cyprus Campus"
+country = "CY"
+website = "https://ncc.metu.edu.tr/"
+
+[[offers]]
+name = "Campus shuttle bus (free trips)"
+category = "transport"
+summary = "Campus shuttle between the dormitories, sites and the town terminal; students get one outbound and one return trip free."
+who = "Students"
+how = "Use the scheduled shuttle service from the campus routes."
+limits = "One outbound and one return trip free; extra trips are charged."
+source = "https://ncc.metu.edu.tr/campus-life/transportation"
+checked = 2026-12-31
+found_by = "script"

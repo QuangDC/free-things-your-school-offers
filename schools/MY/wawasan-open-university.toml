@@ -1,0 +1,22 @@
+name = "Wawasan Open University"
+country = "MY"
+website = "http://www.wou.edu.my/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free access to the MS Office suite (Word, Excel, PowerPoint and more) to support course work."
+who = "Students"
+source = "https://www.wou.edu.my/school/digital-technology/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Document delivery service"
+category = "library"
+summary = "Free delivery of book and journal articles that are only available in the Main Library."
+who = "Students and staff"
+limits = "Limited number of requests; not processed if you have overdue books or fines."
+source = "https://lib.wou.edu.my/cgi-bin/koha/opac-page.pl?page_id=16"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,14 @@
+name = "Assiut University"
+country = "EG"
+website = "http://www.aun.edu.eg/"
+
+[[offers]]
+name = "Digilians digital training (الرواد الرقميون)"
+category = "learning"
+summary = "Free presidential digital-skills initiative giving specialised tech training, including a 4-month diploma."
+who = "Final-year students and graduates aged 18 to 32"
+how = "Register through the link on the page (digilians.gov.eg)."
+limits = "Age limit 32; final-year students and graduates of all faculties."
+source = "https://aun.edu.eg/student/index.php/ar/node/35569"
+checked = 2026-12-31
+found_by = "script"

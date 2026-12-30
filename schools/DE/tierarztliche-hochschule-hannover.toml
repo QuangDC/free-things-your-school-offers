@@ -1,0 +1,14 @@
+name = "Tierärztliche Hochschule Hannover"
+country = "DE"
+website = "http://www.tiho-hannover.de/"
+
+[[offers]]
+name = "Chat AI"
+category = "ai"
+summary = "GWDG AI chat service giving access to ChatGPT and open models such as Llama and Mistral. Chats are not stored or used for training."
+who = "Students and staff of TiHo"
+how = "Log in via the Academic Cloud"
+limits = "Chats are not saved and inputs are not used for training, according to GWDG and Microsoft."
+source = "https://www.tiho-hannover.de/universitaet/verwaltung/it-service/academic-cloud"
+checked = 2026-12-31
+found_by = "script"

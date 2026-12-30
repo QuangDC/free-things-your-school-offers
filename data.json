@@ -687,6 +687,30 @@
   ]
  },
  {
+  "file": "schools/AT/hwg-wien.toml",
+  "name": "HWG Wien",
+  "country": "AT",
+  "website": "https://www.fh-vie.ac.at/",
+  "offers": [
+   {
+    "name": "Psychological counselling (Psychologische Beratung)",
+    "category": "health",
+    "summary": "Free psychological counselling for students of HWG Wien.",
+    "who": "Students of HWG Wien",
+    "source": "https://www.fh-vie.ac.at/de/seite/fuerstudierende",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/AT/imc-university-of-applied-sciences-krems.toml",
   "name": "IMC University of Applied Sciences Krems",
   "country": "AT",
@@ -732,6 +756,32 @@
     "summary": "One terabyte of free cloud storage space that comes with your IMC Krems mailbox.",
     "who": "Students and staff",
     "source": "https://www.imc.ac.at/en/services/services-for-students/it-services/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/AT/medizinische-universitat-innsbruck.toml",
+  "name": "Medizinische Universität Innsbruck",
+  "country": "AT",
+  "website": "http://www.i-med.ac.at/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft 365 desktop apps for PC and Mac, plus the mobile Microsoft apps, for students to use on their private devices.",
+    "who": "Students of Medizinische Universität Innsbruck",
+    "how": "Sign in at m365.cloud.microsoft with your student email, then install the apps from the Apps menu",
+    "limits": "For private devices only; IT gives no direct support for individual apps",
+    "source": "https://www.i-med.ac.at/de/it/it-services/studierende/microsoft365/",
     "checked": "2026-12-31",
     "found_by": "script",
     "link": {
@@ -807,6 +857,50 @@
     },
     "groups": [
      "job-hunting"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/AT/universitat-fur-weiterbildung-krems.toml",
+  "name": "Universität für Weiterbildung Krems",
+  "country": "AT",
+  "website": "http://www.donau-uni.ac.at/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Office apps for PC, Mac and mobile, plus Office web apps, free for students for the length of their studies.",
+    "who": "Students of the university",
+    "how": "Install the Office apps and sign in with your Office 365 account",
+    "limits": "Up to 5 private devices; offline use for 30 days; account is deactivated after studies end.",
+    "source": "https://www.donau-uni.ac.at/en/university/service/it-services/office-365-fuer-studierende.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "OneDrive for Business (1 TB)",
+    "category": "storage",
+    "summary": "1 TB of cloud storage through Microsoft OneDrive for Business, included in the student Office 365 offer.",
+    "who": "Students of the university",
+    "how": "Use the OneDrive for Business app, not the normal OneDrive app",
+    "limits": "Only the 'for Business' version gives 1 TB. Access ends after studies.",
+    "source": "https://www.donau-uni.ac.at/en/university/service/it-services/office-365-fuer-studierende.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
     ]
    }
   ]
@@ -10296,6 +10390,149 @@
   ]
  },
  {
+  "file": "schools/CH/phsg-padagogische-hochschule-st-gallen.toml",
+  "name": "PHSG - Pädagogische Hochschule St.Gallen",
+  "country": "CH",
+  "website": "http://www.phsg.ch/",
+  "offers": [
+   {
+    "name": "Sports courses (Unisport)",
+    "category": "other",
+    "summary": "Nearly 100 different sports, free of charge, through the Unisport programme of the University of St.Gallen.",
+    "who": "Students of the PHSG",
+    "source": "https://www.phsg.ch/de/studium/studieren-der-phsg",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/CH/phtg-padagogische-hochschule-thurgau.toml",
+  "name": "PHTG - Pädagogische Hochschule Thurgau",
+  "country": "CH",
+  "website": "http://www.phtg.ch/",
+  "offers": [
+   {
+    "name": "Equipment loan (Geräteausleihe)",
+    "category": "hardware",
+    "summary": "Loan of electronic devices for image, sound, video and robotics projects, free for school projects.",
+    "who": "Campus members (including PHTG students) doing school projects",
+    "how": "Borrow through the Medienwerkstatt (media workshop) on the PHTG website.",
+    "limits": "Free for school projects and lent by the week; other loans are paid.",
+    "source": "https://phtg.ch/services/medienraeume/medienwerkstatt",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "laptops-equipment"
+    ]
+   },
+   {
+    "name": "Sports offers (kostenlose Sportangebote)",
+    "category": "health",
+    "summary": "A range of free sports offers for staff and students at Campus Bildung Kreuzlingen and the University of Konstanz.",
+    "who": "Students and staff",
+    "source": "https://phtg.ch/studium/campusleben",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/CH/universitat-bern.toml",
+  "name": "Universität Bern",
+  "country": "CH",
+  "website": "http://www.unibe.ch/",
+  "offers": [
+   {
+    "name": "Unisport (Uni-Sport programme)",
+    "category": "culture",
+    "summary": "University sports programme with over 150 offers, from basketball and climbing to dance and kayak.",
+    "who": "University of Bern students",
+    "how": "Choose a class from the sports offer linked on the page.",
+    "source": "https://www.unibe.ch/studium/auf_einen_blick/index_ger.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "fun-culture"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/CH/universitat-luzern.toml",
+  "name": "Universität Luzern",
+  "country": "CH",
+  "website": "http://www.unilu.ch/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft 365 apps such as Word, Excel, PowerPoint and Teams, installed on up to five personal devices under the campus licence.",
+    "who": "Students and staff of Uni Luzern",
+    "how": "Use the Uni Luzern Microsoft 365 account and install the apps on your devices.",
+    "limits": "Only while actively enrolled or employed; access ends when you leave; not for commercial use; helpdesk support for private devices is limited.",
+    "source": "https://it-help.unilu.ch/de_DE/m365/license-terms",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/CH/universitat-st-gallen-hsg.toml",
+  "name": "Universität St. Gallen (HSG)",
+  "country": "CH",
+  "website": "http://www.unisg.ch/",
+  "offers": [
+   {
+    "name": "Free 7-day pre-semester German course",
+    "category": "learning",
+    "summary": "A free 7-day intensive German course held before lectures start, for guest students.",
+    "who": "Incoming exchange (guest) students",
+    "how": "Register for it during your online application in Mobility Online.",
+    "limits": "Attendance is compulsory only if you plan to take A1 German courses during the semester.",
+    "source": "https://www.unisg.ch/de/studium/austauschprogramm/incoming-gaststudierende/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "help-with-classes"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/CH/university-of-teacher-education-in-special-needs-hfh.toml",
   "name": "University of Teacher Education in Special Needs (HfH)",
   "country": "CH",
@@ -11532,6 +11769,67 @@
   ]
  },
  {
+  "file": "schools/CY/cyprus-international-university.toml",
+  "name": "Cyprus International University",
+  "country": "CY",
+  "website": "http://www.ciu.edu.tr/",
+  "offers": [
+   {
+    "name": "Psychological counselling (PCGC-PDAREM)",
+    "category": "health",
+    "summary": "Free personal, emotional and psychological counselling from the campus counselling centre, with a weekly session with the same counsellor.",
+    "who": "Registered active CIU students",
+    "how": "Contact the Psychological Counseling and Guidance Center to arrange a session",
+    "limits": "Short-term individual counselling, 45-50 minute sessions, once a week",
+    "source": "https://ciu.edu.tr/en/student-life/campus-services/psychological-counseling-and-guidance-center",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "Film screenings (Cep Sineması)",
+    "category": "culture",
+    "summary": "Free weekly film screenings in the Student Centre, with the films chosen by students.",
+    "who": "Students",
+    "how": "Attend the screenings at the Student Centre",
+    "source": "https://ciu.edu.tr/tr/ogrenci-yasami/ogrenci-etkilesimi/yeni-ogrenci-karsilama-ve-oryantasyon",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "fun-culture"
+    ]
+   },
+   {
+    "name": "Library services (Kütüphane)",
+    "category": "library",
+    "summary": "Library services and resources, including books, e-books and databases, available to students at no cost.",
+    "who": "Students",
+    "how": "Register as a free library member",
+    "limits": "Free only on condition of library membership",
+    "source": "https://ciu.edu.tr/tr/ogrenci-yasami/kutuphane",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "books-library"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/CY/cyprus-university-of-technology.toml",
   "name": "Cyprus University of Technology",
   "country": "CY",
@@ -11578,6 +11876,58 @@
     },
     "groups": [
      "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/CY/european-university-cyprus.toml",
+  "name": "European University Cyprus",
+  "country": "CY",
+  "website": "http://www.euc.ac.cy/",
+  "offers": [
+   {
+    "name": "KEPSYPA psychological services",
+    "category": "health",
+    "summary": "Free psychological help from the university centre: short and long-term counselling, psychotherapy, group therapy and seminars.",
+    "who": "EUC students and staff",
+    "how": "Call 22559509 or email kepsypa@euc.ac.cy to express interest; a one-to-one meeting follows.",
+    "limits": "Group places start with a one-to-one meeting; groups run in Greek and English.",
+    "source": "https://euc.ac.cy/en/campus-life/health-wellness/kepsypa/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/CY/middle-east-technical-university-northern-cyprus-campus.toml",
+  "name": "Middle East Technical University Northern Cyprus Campus",
+  "country": "CY",
+  "website": "https://ncc.metu.edu.tr/",
+  "offers": [
+   {
+    "name": "Campus shuttle bus (free trips)",
+    "category": "transport",
+    "summary": "Campus shuttle between the dormitories, sites and the town terminal; students get one outbound and one return trip free.",
+    "who": "Students",
+    "how": "Use the scheduled shuttle service from the campus routes.",
+    "limits": "One outbound and one return trip free; extra trips are charged.",
+    "source": "https://ncc.metu.edu.tr/campus-life/transportation",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "getting-around"
     ]
    }
   ]
@@ -11958,6 +12308,32 @@
   ]
  },
  {
+  "file": "schools/DE/evangelische-hochschule-berlin.toml",
+  "name": "Evangelische Hochschule Berlin",
+  "country": "DE",
+  "website": "https://www.eh-berlin.de/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft Office 365 software provided free to students for the length of their studies.",
+    "who": "Students with a student e-mail address",
+    "how": "Log in to your EHB student e-mail in the browser, open Microsoft 365 and choose Install Office apps.",
+    "limits": "Only for the period of study; requires a student e-mail address.",
+    "source": "https://www.eh-berlin.de/hochschule/elearning-und-it-support/it-service-point-und-helpdesk",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/DE/evangelische-hochschule-bochum.toml",
   "name": "Evangelische Hochschule Bochum",
   "country": "DE",
@@ -12002,6 +12378,314 @@
   ]
  },
  {
+  "file": "schools/DE/evangelische-hochschule-freiburg.toml",
+  "name": "Evangelische Hochschule Freiburg",
+  "country": "DE",
+  "website": "https://www.eh-freiburg.de/",
+  "offers": [
+   {
+    "name": "Badische Landesbibliothek e-media (e-Medien der BLB)",
+    "category": "library",
+    "summary": "Free online access to the state library's e-media: databases, e-books and e-journals.",
+    "who": "Enrolled students of EH Freiburg",
+    "how": "Register online with the Badische Landesbibliothek using the link on the library page.",
+    "source": "https://www.eh-freiburg.de/bibliothek/onlinekataloge/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "books-library"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Installable Office apps (Word, Excel, PowerPoint, Outlook, OneNote) and Office 365 online, with a university email address.",
+    "who": "Enrolled students of EH Freiburg",
+    "how": "Sign in to the university portal with your university account.",
+    "limits": "Access and data are lost when you are no longer enrolled; back up your data before the free subscription ends.",
+    "source": "https://www.eh-freiburg.de/studienservices/im-studium/onlinezugaenge/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "OneDrive cloud storage (1 TB)",
+    "category": "cloud",
+    "summary": "Cloud storage with 1 TB of space in OneDrive, part of the free Office 365 subscription.",
+    "who": "Enrolled students of EH Freiburg",
+    "how": "Sign in to the university portal with your university account and use OneDrive.",
+    "limits": "All OneDrive access ends when you are no longer enrolled; the account cannot be renewed.",
+    "source": "https://www.eh-freiburg.de/studienservices/im-studium/onlinezugaenge/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/DE/evangelische-hochschule-hessen.toml",
+  "name": "Evangelische Hochschule Hessen",
+  "country": "DE",
+  "website": "https://www.eh-hessen.de/",
+  "offers": [
+   {
+    "name": "Online language courses (Online-Sprachkurse)",
+    "category": "learning",
+    "summary": "Free tutored online language courses for students going abroad with Erasmus+, offered in limited numbers.",
+    "who": "Erasmus+ participants (students going abroad)",
+    "how": "Ask the International Office; it chooses students based on online language test results",
+    "limits": "Limited number of places; chosen by language and test result",
+    "source": "https://www.eh-hessen.de/hochschule/einrichtungen/international-office/erasmus/studierende/auslandsstudium/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "writing-languages-humanities",
+     "help-with-classes"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/DE/fachhochschule-des-mittelstands-fhm.toml",
+  "name": "Fachhochschule des Mittelstands (FHM)",
+  "country": "DE",
+  "website": "https://www.fh-mittelstand.de/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Free access to all Office 365 products during your studies.",
+    "who": "FHM students",
+    "source": "https://www.fh-mittelstand.de/dein-studium/faq/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Deutschlandsemesterticket (Germany semester ticket)",
+    "category": "transport",
+    "summary": "Digital semester transport ticket for Germany, which students can retrieve free after registering.",
+    "who": "FHM students at the Hannover site",
+    "how": "Register with RIDE Campus and enter your student number and date of birth",
+    "limits": "Stated for Hannover site; proof of entitlement valid one trimester",
+    "source": "https://www.fh-mittelstand.de/dein-studium/faq/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "getting-around",
+     "fun-culture"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/DE/fachhochschule-dortmund.toml",
+  "name": "Fachhochschule Dortmund",
+  "country": "DE",
+  "website": "https://www.fh-dortmund.de/",
+  "offers": [
+   {
+    "name": "Children's lunch (Kinderteller)",
+    "category": "food",
+    "summary": "Free daily lunch for children of students in Studierendenwerk canteens.",
+    "who": "Students with children up to age 10",
+    "how": "Register your child with your student office and contact the family service for the card",
+    "limits": "Children up to 10 years old; a child card is needed",
+    "source": "https://www.fh-dortmund.de/studieren/beratung/zentrale-beratungsstellen/Studieren-mit-Kind.php",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "food"
+    ]
+   },
+   {
+    "name": "Use of university sports facilities",
+    "category": "other",
+    "summary": "Free use of the university's own sports facilities for funded top-level athletes.",
+    "who": "Top-level athletes enrolled at FH Dortmund",
+    "how": "Apply for the top-athlete support scheme",
+    "limits": "Only for students in the top-athlete support scheme",
+    "source": "https://www.fh-dortmund.de/studieren/beratung/zentrale-beratungsstellen/allgemeine-studienberatung.php",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/DE/fachhochschule-erfurt.toml",
+  "name": "Fachhochschule Erfurt",
+  "country": "DE",
+  "website": "http://www.fh-erfurt.de/",
+  "offers": [
+   {
+    "name": "ArcGIS",
+    "category": "software",
+    "summary": "Esri GIS mapping software (ArcGIS Pro desktop app), free for students to use.",
+    "who": "Students",
+    "how": "Get an account from your Esri lecturer or faculty admin, then download ArcGIS Pro from the FH Erfurt ArcGIS Online portal under your account licences.",
+    "limits": "Non-commercial use only, on students' private computers.",
+    "source": "https://www.fh-erfurt.de/zentrale-einrichtungen/hochschulrechenzentrum/software-fuer-studierende",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "Citavi",
+    "category": "software",
+    "summary": "Reference manager to collect literature, build bibliographies and insert citations into documents.",
+    "who": "Students (staff can also use it)",
+    "how": "Use it on your private computer under the licence terms; details are linked on the page.",
+    "limits": "Within the licence terms; for study, teaching and research.",
+    "source": "https://www.fh-erfurt.de/zentrale-einrichtungen/hochschulrechenzentrum/software-fuer-studierende",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
+   },
+   {
+    "name": "JobTeaser (Career Center)",
+    "category": "career",
+    "summary": "Online job board for students with part-time jobs, internships, thesis topics and recruiting events.",
+    "who": "Students",
+    "how": "Register on JobTeaser with your FH Erfurt email address and complete your profile.",
+    "limits": "Registration is a free contract with the external provider JobTeaser.",
+    "source": "https://www.fh-erfurt.de/karriere/career-center",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "job-hunting"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/DE/friedrich-schiller-universitat-jena.toml",
+  "name": "Friedrich-Schiller-Universität Jena",
+  "country": "DE",
+  "website": "http://www.uni-jena.de/",
+  "offers": [
+   {
+    "name": "Adobe Creative Cloud",
+    "category": "software",
+    "summary": "Adobe design apps such as Photoshop, InDesign and Illustrator, free to use in the university computer pools.",
+    "who": "Enrolled students (not doctoral candidates)",
+    "how": "Register with Adobe first, following the university guide for students",
+    "limits": "Only in university computer pools, not on private devices; doctoral candidates excluded",
+    "source": "https://wiki.uni-jena.de/spaces/URZ010SD/pages/22453199/Software+f%C3%BCr+Studierende+Promovenden",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "design-media"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft 365 apps such as Word, Excel and PowerPoint, provided free from the campus licence for study purposes.",
+    "who": "Enrolled students (not doctoral candidates)",
+    "how": "Install and sign in with your university account, following the IT service guides",
+    "limits": "Sign-in on up to five devices at once; no Office Store add-ins; cloud services are supported only in part; doctoral candidates excluded",
+    "source": "https://wiki.uni-jena.de/spaces/URZ010SD/pages/22453195/Software-Service",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/DE/hhl-leipzig-graduate-school-of-management.toml",
+  "name": "HHL Leipzig Graduate School of Management",
+  "country": "DE",
+  "website": "http://www.hhl.de/",
+  "offers": [
+   {
+    "name": "Interlibrary loans for master thesis students",
+    "category": "library",
+    "summary": "Master thesis writers get special library services, including free interlibrary loans and longer lending periods.",
+    "who": "Students writing a master thesis",
+    "how": "Ask the HHL Library for the thesis student services.",
+    "limits": "Only for students writing a master thesis.",
+    "source": "https://www.hhl.de/experience/life-at-hhl/library/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "books-library"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/DE/hochschule-biberach.toml",
   "name": "Hochschule Biberach",
   "country": "DE",
@@ -12039,6 +12723,86 @@
     },
     "groups": [
      "books-library"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/DE/hochschule-bremen.toml",
+  "name": "Hochschule Bremen",
+  "country": "DE",
+  "website": "http://www.hs-bremen.de/",
+  "offers": [
+   {
+    "name": "Sophos Endpoint",
+    "category": "software",
+    "summary": "Antivirus software that the campus licence lets students install on their own computers at home, for teaching and research use only.",
+    "who": "Students and members of Hochschule Bremen",
+    "how": "Get the licence and download it through the university computing centre (Rechenzentrum)",
+    "limits": "Only for teaching and research; no commercial use; software may not be passed on",
+    "source": "https://www.hs-bremen.de/studieren/im-studium/zugaenge-und-portale/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
+   },
+   {
+    "name": "LimeSurvey",
+    "category": "software",
+    "summary": "Online survey tool. Students can get a free licence to build surveys for teaching projects, bachelor and master theses.",
+    "who": "Students (for teaching projects and theses)",
+    "how": "E-mail the ZLL support team with the module or project name, with the lecturer copied in",
+    "limits": "Only for teaching projects, theses and similar academic work",
+    "source": "https://www.hs-bremen.de/studieren/im-studium/zugaenge-und-portale/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
+   },
+   {
+    "name": "Libraries (Bibliotheken)",
+    "category": "library",
+    "summary": "Use of the university libraries and their printed and online collections, free for students.",
+    "who": "Students",
+    "how": "Apply online for a library card and pick it up at most library branches",
+    "limits": "Borrowing needs a library card; restricted e-media needs the university VPN client from outside campus",
+    "source": "https://www.hs-bremen.de/studieren/im-studium/zugaenge-und-portale/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "books-library"
+    ]
+   },
+   {
+    "name": "Career Gate",
+    "category": "career",
+    "summary": "Job portal for students with internships, part-time jobs, thesis topics and graduate jobs, plus career events and a weekly newsletter.",
+    "who": "Students of Hochschule Bremen",
+    "how": "Register on Career Gate with your HSB student e-mail address",
+    "limits": "Needs an HSB student e-mail address to register",
+    "source": "https://www.hs-bremen.de/studieren/beratung-und-unterstuetzung/studienfinanzierung/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "job-hunting"
     ]
    }
   ]
@@ -12089,6 +12853,32 @@
     },
     "groups": [
      "writing-languages-humanities",
+     "help-with-classes"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/DE/hochschule-fulda.toml",
+  "name": "Hochschule Fulda",
+  "country": "DE",
+  "website": "http://www.hs-fulda.de/",
+  "offers": [
+   {
+    "name": "German courses (Deutschkurse)",
+    "category": "learning",
+    "summary": "German language courses alongside your studies at the Language Centre (Sprachenzentrum), at no cost.",
+    "who": "Incoming exchange students",
+    "how": "Attend the courses at the Sprachenzentrum (Language Centre)",
+    "limits": "Courses in German need B1 German; English courses need B2 English",
+    "source": "https://www.hs-fulda.de/international/internationale-studierende/austauschstudierende-incoming",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
      "help-with-classes"
     ]
    }
@@ -12172,6 +12962,94 @@
   ]
  },
  {
+  "file": "schools/DE/hochschule-fur-musik-und-tanz-koln.toml",
+  "name": "Hochschule für Musik und Tanz Köln",
+  "country": "DE",
+  "website": "https://www.hfmt-koeln.de/",
+  "offers": [
+   {
+    "name": "Henle Library",
+    "category": "library",
+    "summary": "Digital urtext music scores in the Henle app, with optional fingering and bowing suggestions.",
+    "who": "School members who log in with their school address",
+    "how": "Download the Henle app, then log in with the school address",
+    "source": "https://www.hfmt-koeln.de/bibliothek/digitale-angebote/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "books-library"
+    ]
+   },
+   {
+    "name": "Music health consultation (Musikermedizin)",
+    "category": "health",
+    "summary": "Free consultation on physical and mental health for musicians, covering stress, performance anxiety and personal issues.",
+    "who": "Students (per the school's student services pages)",
+    "how": "Arrange an appointment with the consultant",
+    "limits": "By prior appointment only",
+    "source": "https://www.hfmt-koeln.de/informationen-fuer/studierende/service-beratung/psychische-und-physische-gesundheit/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health",
+     "fun-culture"
+    ]
+   },
+   {
+    "name": "Psychological counselling (Psychologische Beratung)",
+    "category": "health",
+    "summary": "Free, confidential counselling for stress, exam or stage fright, social or relationship problems and personal crises.",
+    "who": "Students",
+    "how": "Make an appointment with the counsellor",
+    "limits": "By appointment only, Monday to Thursday; sessions about 50 minutes",
+    "source": "https://www.hfmt-koeln.de/informationen-fuer/studierende/service-beratung/psychische-und-physische-gesundheit/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/DE/hochschule-fur-musik-und-theater-leipzig.toml",
+  "name": "Hochschule für Musik und Theater Leipzig",
+  "country": "DE",
+  "website": "https://www.hmt-leipzig.de/",
+  "offers": [
+   {
+    "name": "Speicherwolke Uni Leipzig",
+    "category": "cloud",
+    "summary": "Cloud storage run by Leipzig University, free to use for data storage and exchange.",
+    "who": "Students and all university members",
+    "how": "Access through the link on the HMT IT data-exchange page",
+    "limits": "5 GB of storage; no backup of the data.",
+    "source": "https://www.hmt-leipzig.de/service/it/datenaustausch",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/DE/hochschule-hannover.toml",
   "name": "Hochschule Hannover",
   "country": "DE",
@@ -12193,6 +13071,75 @@
     },
     "groups": [
      "books-library"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/DE/hochschule-landshut.toml",
+  "name": "Hochschule Landshut",
+  "country": "DE",
+  "website": "https://www.haw-landshut.de/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft 365 software and services (Word, Excel, PowerPoint, Outlook, Teams), provided free for study purposes.",
+    "who": "Students and staff",
+    "how": "Register in the university SSO portal with your university Microsoft account and accept the usage rules.",
+    "limits": "Only for study or work purposes; access ends when enrolment or the contract ends; keep important data on university servers.",
+    "source": "https://www.haw-landshut.de/organisation/zentrale-services/service-it/dienste-fuer-studierende",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Counselling (Beratungsangebote)",
+    "category": "other",
+    "summary": "Confidential counselling for personal and study problems, family and study balance, and discrimination or violence.",
+    "who": "All university members, including students",
+    "how": "Contact the counselling services listed on the page; some appointments can be booked online.",
+    "source": "https://www.haw-landshut.de/beratung",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/DE/hochschule-mittweida.toml",
+  "name": "Hochschule Mittweida",
+  "country": "DE",
+  "website": "https://www.hs-mittweida.de/",
+  "offers": [
+   {
+    "name": "Psychosocial counselling",
+    "category": "health",
+    "summary": "Free, confidential and quick support for exam anxiety, stress or personal crises from the psychosocial counselling service.",
+    "who": "Students",
+    "how": "Contact the Student Services Organisation in Freiberg",
+    "limits": "Run by the Freiberg Student Services Organisation, not by the university itself.",
+    "source": "https://www.hs-mittweida.de/en/studying/campus-life/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -12244,6 +13191,31 @@
     },
     "groups": [
      "other"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/DE/hochschule-pforzheim.toml",
+  "name": "Hochschule Pforzheim",
+  "country": "DE",
+  "website": "https://www.hs-pforzheim.de/",
+  "offers": [
+   {
+    "name": "Library databases (Datenbanken)",
+    "category": "library",
+    "summary": "Free access to many subject databases from the university library for all registered users.",
+    "who": "Registered library users",
+    "how": "Register as a library user with a valid e-mail address.",
+    "source": "https://www.hs-pforzheim.de/hochschule/organisation/bibliothek/a_z",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "books-library"
     ]
    }
   ]
@@ -12363,6 +13335,57 @@
   ]
  },
  {
+  "file": "schools/DE/htw-saar.toml",
+  "name": "htw saar",
+  "country": "DE",
+  "website": "https://www.htwsaar.de/",
+  "offers": [
+   {
+    "name": "Tickets: Saarland State Theatre and concerts",
+    "category": "culture",
+    "summary": "Free tickets for events at the Saarland State Theatre, Deutsche Radio Philharmonie and Saarbrücker Kammerkonzerte.",
+    "who": "Students with the htw saar-Card",
+    "how": "Get the tickets using the htw saar-Card; details are on the linked culture page.",
+    "source": "https://www.htwsaar.de/studium-und-lehre/im-studium/organisation/htw-card",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "fun-culture"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/DE/htwk-leipzig.toml",
+  "name": "HTWK Leipzig",
+  "country": "DE",
+  "website": "https://www.htwk-leipzig.de/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Desktop Microsoft Office programs that HTWK students may install at no cost under the state licence contract.",
+    "who": "Students",
+    "how": "Register with your HTWK login in the IDM portal, then download Office from portal.office.com/account.",
+    "limits": "Desktop installation only, without cloud services; up to five devices; Windows and macOS.",
+    "source": "https://itsz.htwk-leipzig.de/dienste/software/microsoft-office-365-fuer-studierende",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/DE/iu-internationale-hochschule.toml",
   "name": "IU Internationale Hochschule",
   "country": "DE",
@@ -12457,6 +13480,31 @@
   ]
  },
  {
+  "file": "schools/DE/leibniz-universitat-hannover.toml",
+  "name": "Leibniz Universität Hannover",
+  "country": "DE",
+  "website": "http://www.uni-hannover.de/",
+  "offers": [
+   {
+    "name": "Start-up support (Gründungsservice)",
+    "category": "career",
+    "summary": "Free, professional help with starting your own business, offered by the university's start-up service.",
+    "who": "Students, staff and alumni of Leibniz University Hannover",
+    "how": "Contact the Gründungsservice (start-up service) of the university.",
+    "source": "https://www.uni-hannover.de/studium/nach-dem-studium",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "job-hunting"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/DE/ludwig-maximilians-universitat-munchen.toml",
   "name": "Ludwig-Maximilians-Universität München",
   "country": "DE",
@@ -12546,6 +13594,102 @@
     "how": "Contact the Sozialer Dienst (social service) in person, by phone, via Zoom or by email.",
     "limits": "Talks are held by arrangement.",
     "source": "https://rh-koeln.de/rheinische-hochschule/servicebereiche/psychosoziale-beratung-und-study-coach",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/DE/rptu-kaiserslautern-landau.toml",
+  "name": "RPTU Kaiserslautern-Landau",
+  "country": "DE",
+  "website": "https://www.rptu.de/",
+  "offers": [
+   {
+    "name": "MATLAB",
+    "category": "software",
+    "summary": "Campus licence for MATLAB and Simulink with all toolboxes, free to use for university members.",
+    "who": "Students and staff of RPTU",
+    "how": "Download via the MATLAB portal and log in with your university (Shibboleth) account.",
+    "limits": "Only for university members. Single-user activation runs until 30 Nov each year.",
+    "source": "https://rz.rptu.de/dienstleistungen/software-lizenzen/matlab",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/DE/rwth-aachen-university.toml",
+  "name": "RWTH Aachen University",
+  "country": "DE",
+  "website": "http://www.rwth-aachen.de/",
+  "offers": [
+   {
+    "name": "Invention and patent consultation",
+    "category": "other",
+    "summary": "Free, non-binding advice on patenting and commercialising an invention, given before you submit an invention disclosure.",
+    "who": "Students and employees",
+    "how": "Find the contact for your research area on the RWTH Innovation page",
+    "limits": "Non-binding consultation",
+    "source": "https://www.rwth-aachen.de/cms/root/transfer/Intellectual-Property/~bpgsvq/Erfindung-oder-Software-melden/lidx/1/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/DE/rwu-hochschule-ravensburg-weingarten.toml",
+  "name": "RWU Hochschule Ravensburg-Weingarten",
+  "country": "DE",
+  "website": "https://www.rwu.de/",
+  "offers": [
+   {
+    "name": "Thesis binding (Abschlussarbeiten binden lassen)",
+    "category": "printing",
+    "summary": "Students can have their theses and other papers bound for free by members of the Fachschaft T student group.",
+    "who": "Students",
+    "how": "Go to someone from Fachschaft T, B-Gebaeude room B 005, and ask to use the binding machine.",
+    "source": "https://vs.rwu.de/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "printing"
+    ]
+   },
+   {
+    "name": "Counselling (Psychotherapeutische Beratungsstelle)",
+    "category": "health",
+    "summary": "Confidential psychotherapy counselling for study problems, social difficulties or mental stress, run by Studierendenwerk Seezeit.",
+    "who": "Students",
+    "how": "Book by email at pbs-wgt@seezeit.com or call during the Monday phone hour.",
+    "limits": "Phone hour Mondays 14:30-15:30.",
+    "source": "https://www.rwu.de/beratungsnavigator",
     "checked": "2026-12-31",
     "found_by": "script",
     "link": {
@@ -12733,6 +13877,32 @@
   ]
  },
  {
+  "file": "schools/DE/technische-universitat-bergakademie-freiberg.toml",
+  "name": "Technische Universität Bergakademie Freiberg",
+  "country": "DE",
+  "website": "http://www.tu-freiberg.de/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Full Microsoft Office apps (Word, Excel, PowerPoint and more) installed on a student's home computer under the state licence.",
+    "who": "Students",
+    "how": "Register on the Microsoft portal via the CampusSachsen web page, then install Office 365 apps from the portal.",
+    "limits": "Re-register at least every 180 days or documents become read-only.",
+    "source": "https://tu-freiberg.de/en/urz/service-portfolio/applications/software/microsoft-office-private-use",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/DE/technische-universitat-berlin.toml",
   "name": "Technische Universität Berlin",
   "country": "DE",
@@ -12753,6 +13923,76 @@
     },
     "groups": [
      "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/DE/technische-universitat-dresden.toml",
+  "name": "Technische Universität Dresden",
+  "country": "DE",
+  "website": "https://www.tu-dresden.de/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Full Microsoft Office package, given to all students under the state Microsoft contract. Students can install it on their own devices.",
+    "who": "Students",
+    "how": "Get it through the Campus Sachsen portal",
+    "limits": "Registration and activation needed on the Campus Sachsen portal",
+    "source": "https://tu-dresden.de/studium/im-studium/studienorganisation/it-dienste-portale?set_language=en",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "First-aid courses (Erste-Hilfe-Kurse)",
+    "category": "health",
+    "summary": "Free first-aid courses run by the student first-aid service (Unisanis), tailored to the group taking the course.",
+    "who": "Students and staff of TU Dresden",
+    "how": "Contact the Unisanis student first-aid service",
+    "limits": "Course content is agreed with the group in advance",
+    "source": "https://tu-dresden.de/studium/rund-ums-studium/studentisches-engagement/ehrenamt-insights",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/DE/tierarztliche-hochschule-hannover.toml",
+  "name": "Tierärztliche Hochschule Hannover",
+  "country": "DE",
+  "website": "http://www.tiho-hannover.de/",
+  "offers": [
+   {
+    "name": "Chat AI",
+    "category": "ai",
+    "summary": "GWDG AI chat service giving access to ChatGPT and open models such as Llama and Mistral. Chats are not stored or used for training.",
+    "who": "Students and staff of TiHo",
+    "how": "Log in via the Academic Cloud",
+    "limits": "Chats are not saved and inputs are not used for training, according to GWDG and Microsoft.",
+    "source": "https://www.tiho-hannover.de/universitaet/verwaltung/it-service/academic-cloud",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "ai-tools"
     ]
    }
   ]
@@ -12809,6 +14049,31 @@
   ]
  },
  {
+  "file": "schools/DE/universitat-bonn.toml",
+  "name": "Universität Bonn",
+  "country": "DE",
+  "website": "https://www.uni-bonn.de/",
+  "offers": [
+   {
+    "name": "University library use and borrowing (ULB)",
+    "category": "library",
+    "summary": "Using the library and borrowing books costs nothing; only extra services are charged.",
+    "who": "Library card holders (including students)",
+    "limits": "Card valid one year; interlibrary loan and late or lost items cost extra",
+    "source": "https://www.ulb.uni-bonn.de/de/nutzung-und-ausleihe/ausweis-konto",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "books-library"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/DE/universitat-potsdam.toml",
   "name": "Universität Potsdam",
   "country": "DE",
@@ -12835,6 +14100,275 @@
   ]
  },
  {
+  "file": "schools/DE/universitat-rostock.toml",
+  "name": "Universität Rostock",
+  "country": "DE",
+  "website": "http://www.uni-rostock.de/",
+  "offers": [
+   {
+    "name": "MATLAB",
+    "category": "software",
+    "summary": "MathWorks campus network licence for MATLAB, Simulink and many toolboxes. Students may also use it on private computers.",
+    "who": "Students of eligible faculties",
+    "how": "Installation files via the university Software Store (software.uni-rostock.de)",
+    "limits": "Only for faculties AUF, IEF, MEF, MNF and MSF. Students cannot buy single-seat licences.",
+    "source": "https://www.itmz.uni-rostock.de/anwendungen/software/rahmenvertraege/matlab-/-simulink/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "SPSS",
+    "category": "software",
+    "summary": "IBM SPSS Statistics for statistical analysis, free for students through the university's application servers.",
+    "who": "Students and doctoral students with valid enrolment",
+    "how": "Use it through the ITMZ application servers",
+    "limits": "Only on the ITMZ application servers. No network licence and no home install for students.",
+    "source": "https://www.itmz.uni-rostock.de/anwendungen/software/rahmenvertraege/spss/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft 365 Office apps such as Word, Excel and PowerPoint, provided under the university's campus contract.",
+    "who": "Students with valid enrolment",
+    "how": "Information in the university Software Store (software.uni-rostock.de)",
+    "limits": "Apps can be installed on up to 5 devices per user. Teams and OneDrive are not available yet.",
+    "source": "https://www.itmz.uni-rostock.de/anwendungen/software/microsoft-365/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/DE/universitat-stuttgart.toml",
+  "name": "Universität Stuttgart",
+  "country": "DE",
+  "website": "http://www.uni-stuttgart.de/",
+  "offers": [
+   {
+    "name": "ChemDraw",
+    "category": "software",
+    "summary": "Chemical structure drawing software from revvity Signals, free for Stuttgart students and staff.",
+    "who": "Students and staff of Uni Stuttgart",
+    "how": "Read the installation guide, then download ChemDraw Prime",
+    "limits": "One licence per person; may not be copied or passed on",
+    "source": "https://www.tik.uni-stuttgart.de/dienste-a-z/software-und-lizenzen-fuer-studierende/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "Citavi",
+    "category": "software",
+    "summary": "Reference manager for literature, PDFs and bibliographies, free with the campus licence.",
+    "who": "Members of Uni Stuttgart, including students",
+    "how": "Use the campus licence; the library runs Citavi courses",
+    "limits": "Campus licence",
+    "source": "https://www.tik.uni-stuttgart.de/en/services-a-z/software-for-students/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/DE/universitat-ulm.toml",
+  "name": "Universität Ulm",
+  "country": "DE",
+  "website": "http://www.uni-ulm.de/",
+  "offers": [
+   {
+    "name": "Psychosocial counselling (Psychosoziale Beratungsstelle)",
+    "category": "health",
+    "summary": "Free one-to-one counselling in German or English on study problems, exam anxiety and personal issues.",
+    "who": "Students of Ulm University and partner colleges in the area",
+    "how": "Book an individual session with the psychosocial counselling service (PBS).",
+    "source": "https://www.uni-ulm.de/studium/studieren-an-der-uni-ulm/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/DE/universitat-vechta.toml",
+  "name": "Universität Vechta",
+  "country": "DE",
+  "website": "http://www.uni-vechta.de/",
+  "offers": [
+   {
+    "name": "SPSS",
+    "category": "software",
+    "summary": "Statistics software for quantitative data analysis, free for students through a campus licence.",
+    "who": "Students and teaching staff at Uni Vechta",
+    "how": "Connect to the university VPN first, then install from the IT service pages",
+    "limits": "Up to 200 users at once; off campus needs the EduVPN connection",
+    "source": "https://www.uni-vechta.de/rechenzentrum/it-dienste/statistik-software-spss/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "MaxQDA",
+    "category": "software",
+    "summary": "Software for qualitative data and text analysis, free for students through a campus licence.",
+    "who": "Students and teaching staff at Uni Vechta",
+    "how": "Log in to StudIP to download; connect to VPN off campus",
+    "limits": "Up to 100 users at once",
+    "source": "https://www.uni-vechta.de/rechenzentrum/it-dienste/analyse-software-maxqda/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/DE/universitat-witten-herdecke.toml",
+  "name": "Universität Witten/Herdecke",
+  "country": "DE",
+  "website": "http://www.uni-wh.de/",
+  "offers": [
+   {
+    "name": "Hochschulsport (university sports programme)",
+    "category": "other",
+    "summary": "Most university sports courses, such as football, handball, yoga and dance, are free for students.",
+    "who": "Students",
+    "limits": "Lecturers, staff and other sports fans pay a fee to join the courses.",
+    "source": "https://www.uni-wh.de/campus/studierendenleben/sport",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/DE/weissensee-kunsthochschule-berlin.toml",
+  "name": "Weißensee Kunsthochschule Berlin",
+  "country": "DE",
+  "website": "http://www.kh-berlin.de/",
+  "offers": [
+   {
+    "name": "Psychosocial counselling (psychosoziale Beratung)",
+    "category": "health",
+    "summary": "Free professional psychosocial counselling from studierendenWERK Berlin for all Weißensee students.",
+    "who": "All Weißensee students",
+    "how": "Contact the studierendenWERK Berlin counselling service via its website.",
+    "source": "https://kh-berlin.de/studium/allgemeine-studienberatung",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/DE/westfalische-hochschule.toml",
+  "name": "Westfälische Hochschule",
+  "country": "DE",
+  "website": "https://www.w-hs.de/",
+  "offers": [
+   {
+    "name": "Courses and workshops (Kurse und Workshops)",
+    "category": "learning",
+    "summary": "Extra courses and workshops next to the degree, for basic skills or deeper subject knowledge.",
+    "who": "Students",
+    "how": "Check the current course offer on the university website",
+    "limits": "Optional extra offer; not compulsory.",
+    "source": "https://www.w-hs.de/studium",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "help-with-classes"
+    ]
+   },
+   {
+    "name": "Interlibrary loan (Fernleihe)",
+    "category": "library",
+    "summary": "Order books or copies of journal articles that the library does not hold, from libraries across Germany.",
+    "who": "Students of the Westphalian University",
+    "how": "Order through the university library",
+    "source": "https://www.w-hs.de/bibliothek/bibliotheksdienste/abschlussarbeit/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "books-library"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/DK/aarhus-university.toml",
   "name": "Aarhus University",
   "country": "DK",
@@ -12855,6 +14389,32 @@
     },
     "groups": [
      "job-hunting"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/DK/technical-university-of-denmark.toml",
+  "name": "Technical University of Denmark",
+  "country": "DK",
+  "website": "http://www.dtu.dk/",
+  "offers": [
+   {
+    "name": "Black-and-white printing (DTU Databar)",
+    "category": "printing",
+    "summary": "DTU students can print black-and-white pages for free at the printers in the 1st-floor Databar.",
+    "who": "DTU students",
+    "how": "Present your activated student card or DTU card to the printer.",
+    "limits": "Colour prints and posters are paid for with your student or DTU card.",
+    "source": "https://www.bibliotek.dtu.dk/en/Use-the-library/Library/Study-environment-and-it",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "printing"
     ]
    }
   ]
@@ -13113,6 +14673,58 @@
     },
     "groups": [
      "other"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/EG/assiut-university.toml",
+  "name": "Assiut University",
+  "country": "EG",
+  "website": "http://www.aun.edu.eg/",
+  "offers": [
+   {
+    "name": "Digilians digital training (الرواد الرقميون)",
+    "category": "learning",
+    "summary": "Free presidential digital-skills initiative giving specialised tech training, including a 4-month diploma.",
+    "who": "Final-year students and graduates aged 18 to 32",
+    "how": "Register through the link on the page (digilians.gov.eg).",
+    "limits": "Age limit 32; final-year students and graduates of all faculties.",
+    "source": "https://aun.edu.eg/student/index.php/ar/node/35569",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "help-with-classes"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/EG/benha-university.toml",
+  "name": "Benha University",
+  "country": "EG",
+  "website": "http://www.bu.edu.eg/",
+  "offers": [
+   {
+    "name": "Digilians digital skills programme (الرواد الرقميون)",
+    "category": "learning",
+    "summary": "Free, full ICT and software training with certified certificates, in 4, 9 or 12 month tracks.",
+    "who": "Final-year students and graduates",
+    "how": "Apply when registration is open for the Digilians initiative.",
+    "limits": "Applicants must be up to 32 years old.",
+    "source": "https://stud.bu.edu.eg/index.php?option=com_k2&view=item&id=632:digilians&Itemid=781",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "help-with-classes"
     ]
    }
   ]
@@ -22681,6 +24293,32 @@
   ]
  },
  {
+  "file": "schools/HK/the-hang-seng-university-of-hong-kong.toml",
+  "name": "The Hang Seng University of Hong Kong",
+  "country": "HK",
+  "website": "http://www.hsu.edu.hk/",
+  "offers": [
+   {
+    "name": "Document delivery and interlibrary loan",
+    "category": "library",
+    "summary": "Articles and books obtained from other libraries; eligible users get 20 free requests each academic year.",
+    "who": "Eligible library users",
+    "how": "Request through the library's document delivery service.",
+    "limits": "After 20 free requests a year a cost-recovery charge applies; loan period is 21 days.",
+    "source": "https://library.hsu.edu.hk/document-delivery-service/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "books-library"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/HK/the-university-of-hong-kong.toml",
   "name": "The University of Hong Kong",
   "local_name": "香港大學",
@@ -23249,6 +24887,32 @@
   ]
  },
  {
+  "file": "schools/IE/atlantic-technological-university.toml",
+  "name": "Atlantic Technological University",
+  "country": "IE",
+  "website": "https://www.atu.ie/",
+  "offers": [
+   {
+    "name": "Postal library loans",
+    "category": "library",
+    "summary": "Library books posted to online learners, with a prepaid return label so returns are free.",
+    "who": "Online learners",
+    "how": "Log in to the library account with your ATU email, then request a postal loan",
+    "limits": "Subject to library policies, availability and account status",
+    "source": "https://www.atu.ie/student-life/library/help/supporting-you/online-learners",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "books-library"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/IE/dublin-city-university.toml",
   "name": "Dublin City University",
   "country": "IE",
@@ -23361,6 +25025,32 @@
      "business",
      "help-with-classes",
      "job-hunting"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/IE/munster-technological-university.toml",
+  "name": "Munster Technological University",
+  "country": "IE",
+  "website": "https://www.mtu.ie/",
+  "offers": [
+   {
+    "name": "Academic Learning Centre (ALC)",
+    "category": "learning",
+    "summary": "Free subject support, mentoring, coaching and study and writing skills help, with workshops, on all Cork campuses.",
+    "who": "Students",
+    "how": "Book through the ALC website",
+    "limits": "Cork campuses only",
+    "source": "https://www.mtu.ie/student-services/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "help-with-classes"
     ]
    }
   ]
@@ -24058,6 +25748,30 @@
   ]
  },
  {
+  "file": "schools/IN/anurag-university.toml",
+  "name": "Anurag University",
+  "country": "IN",
+  "website": "https://anurag.edu.in/",
+  "offers": [
+   {
+    "name": "Counselling services",
+    "category": "health",
+    "summary": "Free counselling services offered on campus to students, alongside academic advisors.",
+    "who": "Students of Anurag University",
+    "source": "https://www.anurag.edu.in/support-faqs",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/IN/christ-university.toml",
   "name": "Christ University",
   "country": "IN",
@@ -24103,6 +25817,75 @@
     },
     "groups": [
      "books-library"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/IN/gitam.toml",
+  "name": "GITAM",
+  "country": "IN",
+  "website": "http://www.gitam.edu/",
+  "offers": [
+   {
+    "name": "Complimentary evening doctor consultations",
+    "category": "health",
+    "summary": "Free medical consultation with a physician during evening hours, for students living in the hostels.",
+    "who": "Hostel residents (students)",
+    "how": "Available in the residential campus health facilities during evening hours.",
+    "limits": "Evening hours only.",
+    "source": "https://www.gitam.edu/hyderabad/campus-life/residential-life",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "Complimentary shuttle bus to the city",
+    "category": "transport",
+    "summary": "Free shuttle bus service from the campus to the city at scheduled times.",
+    "who": "Hostel residents (students)",
+    "how": "Take the shuttle at the scheduled intervals from the residential campus.",
+    "limits": "Runs at scheduled intervals; weekend service listed as only for certain residents.",
+    "source": "https://www.gitam.edu/hyderabad/campus-life/residential-life",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "getting-around"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/IN/indian-institute-of-technology-jodhpur.toml",
+  "name": "Indian Institute of Technology, Jodhpur",
+  "country": "IN",
+  "website": "http://www.iitj.ac.in/",
+  "offers": [
+   {
+    "name": "Psychiatrist consultation at campus health centre",
+    "category": "health",
+    "summary": "A clinical psychiatrist visits the institute health centre (PHC) every week for free consultation.",
+    "who": "Students",
+    "how": "Go to the institute PHC on the weekly visit day",
+    "source": "https://www.iitj.ac.in/bachelor-of-technology/en/hostels-facilities",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -24233,6 +26016,32 @@
   ]
  },
  {
+  "file": "schools/IN/sher-e-kashmir-university-of-agricultural-sciences-and-technology-of-k.toml",
+  "name": "Sher-e-Kashmir University of Agricultural Sciences and Technology of Kashmir",
+  "country": "IN",
+  "website": "http://www.skuastkashmir.ac.in/",
+  "offers": [
+   {
+    "name": "Library membership",
+    "category": "library",
+    "summary": "Free library membership for students, giving access to print and e-resources.",
+    "who": "Students, faculty and staff",
+    "how": "Register your name with the library system.",
+    "limits": "Membership runs for the time frame of your degree or service.",
+    "source": "https://skuastkashmir.ac.in/library/pages/information-base-annual-progress-reports.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "books-library"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/IN/shobhit-university-meerut.toml",
   "name": "Shobhit University, Meerut",
   "country": "IN",
@@ -24253,6 +26062,31 @@
     },
     "groups": [
      "help-with-classes"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/IN/singhania-university.toml",
+  "name": "Singhania University",
+  "country": "IN",
+  "website": "https://www.singhaniauniversity.ac.in/",
+  "offers": [
+   {
+    "name": "Public Library",
+    "category": "library",
+    "summary": "Free library with general reading, newspapers, magazines, competitive exam resources and literature across genres.",
+    "who": "Singhania University students (and local young aspirants)",
+    "limits": "Also open to students and young aspirants from the surrounding region.",
+    "source": "https://singhaniauniversity.ac.in/student-life/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "books-library"
     ]
    }
   ]
@@ -24321,6 +26155,58 @@
     "who": "Students, faculty members and researchers",
     "how": "Access through the Digital Library Portal of Fasa University of Medical Sciences.",
     "source": "https://en.fums.ac.ir",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "books-library"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/IS/iceland-academy-of-the-arts.toml",
+  "name": "Iceland Academy of the Arts",
+  "country": "IS",
+  "website": "http://www.lhi.is/",
+  "offers": [
+   {
+    "name": "Library book loans",
+    "category": "library",
+    "summary": "Students can borrow books, journals and music scores from the Iceland Academy of the Arts library at no cost.",
+    "who": "Students (Iceland Academy of the Arts)",
+    "how": "Borrow at the library; self-service checkout is available with a PIN.",
+    "limits": "External users pay an annual fee of ISK 2,000.",
+    "source": "https://www.lhi.is/en/library/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "books-library"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/IS/reykjavik-university.toml",
+  "name": "Reykjavík University",
+  "country": "IS",
+  "website": "http://www.ru.is/",
+  "offers": [
+   {
+    "name": "Interlibrary loan (Millisafnalán)",
+    "category": "library",
+    "summary": "Books and articles borrowed from other libraries; master's and doctoral students get free loans.",
+    "who": "Master's and doctoral students",
+    "how": "Send an ILL request through the Leitir.is ILL option or a library ticket.",
+    "limits": "Master's: 5 free loans per semester, then the price list applies. Doctoral students: all loans free.",
+    "source": "https://bokasafn.ru.is/c.php?g=1048383",
     "checked": "2026-12-31",
     "found_by": "script",
     "link": {
@@ -28667,6 +30553,31 @@
   ]
  },
  {
+  "file": "schools/LB/american-university-of-technology.toml",
+  "name": "American University of Technology",
+  "country": "LB",
+  "website": "http://www.aut.edu/",
+  "offers": [
+   {
+    "name": "TalkCampus (anonymous wellbeing app)",
+    "category": "health",
+    "summary": "Anonymous peer support and wellbeing app with chat, groups, journalling and access to a therapist.",
+    "who": "Students with a normal student email",
+    "how": "Download TalkCampus and sign up with your student email",
+    "source": "https://www.aut.edu/aut-student-life/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/LK/sri-lanka-institute-of-information-technology-sliit.toml",
   "name": "Sri Lanka Institute of Information Technology (SLIIT)",
   "country": "LK",
@@ -29158,6 +31069,31 @@
   ]
  },
  {
+  "file": "schools/MY/aimst-university.toml",
+  "name": "AIMST University",
+  "country": "MY",
+  "website": "http://www.aimst.edu.my/",
+  "offers": [
+   {
+    "name": "Counselling Services (C.A.S.U.)",
+    "category": "health",
+    "summary": "Free, confidential counselling, workshops and self-help material on stress, sleep, anxiety, study and life issues.",
+    "who": "All AIMST University students",
+    "how": "Contact the Counseling & Advisory Service Unit (C.A.S.U.).",
+    "source": "https://aimst.edu.my/student-affairs/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/MY/albukhary-international-university.toml",
   "name": "Albukhary International University",
   "country": "MY",
@@ -29205,6 +31141,63 @@
     },
     "groups": [
      "getting-around"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/MY/help-university.toml",
+  "name": "HELP University",
+  "country": "MY",
+  "website": "https://www.help.edu.my/",
+  "offers": [
+   {
+    "name": "University shuttle bus (for residents)",
+    "category": "transport",
+    "summary": "Complimentary shuttle bus from the listed student residences to the university campus.",
+    "who": "Students living in the listed HELP residences",
+    "limits": "Only for the listed residences. Runs regularly to campus.",
+    "source": "https://university.help.edu.my/campus-life/accommodation/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "getting-around"
+    ]
+   },
+   {
+    "name": "Masterclasses and workshops",
+    "category": "learning",
+    "summary": "Over 50 free masterclasses and workshops, such as yoga, singing, cooking and comedy.",
+    "who": "Students",
+    "source": "https://university.help.edu.my/campus-life/student-activities-clubs/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "help-with-classes"
+    ]
+   },
+   {
+    "name": "Counselling care",
+    "category": "health",
+    "summary": "Free counselling care for students, alongside a peer support structure for new students.",
+    "who": "Students",
+    "source": "https://university.help.edu.my/campus-life/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -29298,6 +31291,58 @@
     },
     "groups": [
      "help-with-classes"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/MY/taylor-s-university.toml",
+  "name": "Taylor's University",
+  "country": "MY",
+  "website": "http://www.taylors.edu.my/",
+  "offers": [
+   {
+    "name": "Buggy service (campus electric shuttle)",
+    "category": "transport",
+    "summary": "Free electric buggy that carries students and staff from the open parking area to the academic blocks and back.",
+    "who": "Students and staff",
+    "how": "Ride the buggy from the open space parking to the academic blocks.",
+    "limits": "Mon-Fri 7am-7pm, excluding public holidays. Later rides: call Security.",
+    "source": "https://college.taylors.edu.my/en/student-life/campus-facilities.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "getting-around"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/MY/universiti-teknologi-malaysia.toml",
+  "name": "Universiti Teknologi Malaysia",
+  "country": "MY",
+  "website": "http://www.utm.my/",
+  "offers": [
+   {
+    "name": "Friends of UTM Library (FOLY) membership",
+    "category": "library",
+    "summary": "Free membership in a group that supports the UTM library, with professional and social activities for members.",
+    "who": "Current UTM students",
+    "how": "Register using the Register Here link on the FOLY page.",
+    "limits": "Open only to current UTM students.",
+    "source": "https://library.utm.my/friends-of-the-utm-library/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "books-library"
     ]
    }
   ]
@@ -29447,6 +31492,47 @@
   ]
  },
  {
+  "file": "schools/MY/wawasan-open-university.toml",
+  "name": "Wawasan Open University",
+  "country": "MY",
+  "website": "http://www.wou.edu.my/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Free access to the MS Office suite (Word, Excel, PowerPoint and more) to support course work.",
+    "who": "Students",
+    "source": "https://www.wou.edu.my/school/digital-technology/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Document delivery service",
+    "category": "library",
+    "summary": "Free delivery of book and journal articles that are only available in the Main Library.",
+    "who": "Students and staff",
+    "limits": "Limited number of requests; not processed if you have overdue books or fines.",
+    "source": "https://lib.wou.edu.my/cgi-bin/koha/opac-page.pl?page_id=16",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "books-library"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/MY/xiamen-university-malaysia.toml",
   "name": "Xiamen University Malaysia",
   "country": "MY",
@@ -29523,6 +31609,31 @@
   ]
  },
  {
+  "file": "schools/NG/university-of-nigeria.toml",
+  "name": "University of Nigeria",
+  "country": "NG",
+  "website": "http://www.unn.edu.ng/",
+  "offers": [
+   {
+    "name": "UNN e-library (online resources)",
+    "category": "library",
+    "summary": "Online academic resources, research papers and digital content from the University of Nigeria e-library.",
+    "who": "Students",
+    "how": "Create a free account on the e-library site",
+    "source": "https://elibrary.unn.edu.ng/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "books-library"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/NI/universidad-nicaraguense-de-ciencia-y-tecnologia.toml",
   "name": "Universidad Nicaragüense de Ciencia y Tecnología",
   "country": "NI",
@@ -29535,6 +31646,31 @@
     "who": "Active UCYT students",
     "how": "Open the Biblioteca Virtual page of UCYT and use the repository link.",
     "source": "https://www.ucyt.edu.ni/bienestar-universitario/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "books-library"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/NL/amsterdam-university-of-applied-sciences.toml",
+  "name": "Amsterdam University of Applied Sciences",
+  "country": "NL",
+  "website": "http://www.hva.nl/",
+  "offers": [
+   {
+    "name": "Library courses and workshops (Trainingen en workshops)",
+    "category": "library",
+    "summary": "Free courses and workshops from the library on finding, organising, keeping and sharing information.",
+    "who": "HvA students",
+    "how": "Find the courses on the HvA library page.",
+    "source": "https://www.hva.nl/bibliotheek",
     "checked": "2026-12-31",
     "found_by": "script",
     "link": {
@@ -29678,6 +31814,67 @@
     },
     "groups": [
      "other"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/NL/universiteit-leiden.toml",
+  "name": "Universiteit Leiden",
+  "country": "NL",
+  "website": "https://www.universiteitleiden.nl/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Word, Excel, PowerPoint and OneNote, usable on several computers and mobile devices.",
+    "who": "Students",
+    "how": "Read more and install via the Leiden student IT facilities pages; sign in with MFA.",
+    "limits": "Login needs multi-factor authentication; uMail and files are deleted after de-registration.",
+    "source": "https://www.student.universiteitleiden.nl/alle-faciliteiten/it-faciliteiten/overige-software/wiskunde-en-natuurwetenschappen",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "OneDrive",
+    "category": "cloud",
+    "summary": "Cloud storage included with the student Microsoft 365 account, to store and share files.",
+    "who": "Students",
+    "how": "Included with your Microsoft 365 account; see the Leiden student IT pages.",
+    "limits": "Account and files are deleted automatically when you de-register as a student.",
+    "source": "https://www.student.universiteitleiden.nl/alle-faciliteiten/it-faciliteiten/overige-software/wiskunde-en-natuurwetenschappen",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Van Dale Online dictionary",
+    "category": "library",
+    "summary": "Online Dutch dictionary with the Dikke Van Dale, translation dictionaries, synonyms and spelling help.",
+    "who": "Students",
+    "how": "Log in to Van Dale Online with your ULCN account.",
+    "source": "https://www.student.universiteitleiden.nl/en/all-facilities/it-facilities/other-software",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "books-library"
     ]
    }
   ]
@@ -30681,6 +32878,32 @@
   ]
  },
  {
+  "file": "schools/PH/mapua-university.toml",
+  "name": "Mapúa University",
+  "country": "PH",
+  "website": "https://mapua.edu.ph/",
+  "offers": [
+   {
+    "name": "Peer tutoring in graphics (Graphics Club)",
+    "category": "learning",
+    "summary": "Free tutorial services run by the Graphics Club through peer advising, to build graphic and visual presentation skills.",
+    "who": "Students of Architecture, Industrial Design and the Built Environment",
+    "how": "Ask the Graphics Club directly; contact details are not on the page",
+    "limits": "Run by a student club, not by the university itself",
+    "source": "https://www.mapua.edu.ph/zh/student-life/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "help-with-classes"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/PH/samar-state-university.toml",
   "name": "Samar State University",
   "country": "PH",
@@ -30728,6 +32951,49 @@
     },
     "groups": [
      "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/PK/superior-university.toml",
+  "name": "Superior University",
+  "country": "PK",
+  "website": "http://www.superior.edu.pk/",
+  "offers": [
+   {
+    "name": "Well Being Centre counselling",
+    "category": "health",
+    "summary": "Confidential counselling and psychological support for students and faculty, including crisis intervention.",
+    "who": "Enrolled students and faculty",
+    "how": "Book in person, online or by phone during working hours",
+    "limits": "Sessions are private, unless there is an immediate risk of harm.",
+    "source": "https://swc.superior.edu.pk/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "Workshops and awareness sessions",
+    "category": "learning",
+    "summary": "Workshops and awareness sessions run by the Well Being Centre for students and faculty.",
+    "who": "Enrolled students and faculty",
+    "how": "Through the Well Being Centre",
+    "source": "https://swc.superior.edu.pk/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "help-with-classes"
     ]
    }
   ]
@@ -32830,6 +35096,109 @@
   ]
  },
  {
+  "file": "schools/SA/king-abdulaziz-university.toml",
+  "name": "King Abdulaziz University",
+  "country": "SA",
+  "website": "http://www.kau.edu.sa/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Free Microsoft Office 365 subscription for university members, using the official university email account.",
+    "who": "Students, faculty and staff",
+    "how": "Sign in with your official university e-mail account and download Office 365 from the current-students page",
+    "limits": "Needs the official university e-mail account",
+    "source": "https://kau.edu.sa/en/page/current-students",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Academic writing consultation and proofreading",
+    "category": "learning",
+    "summary": "The Academic Writing Center offers free English consultation and proofreading for essays, theses, assignments and research papers.",
+    "who": "Students (essays, theses, PhD and MA research)",
+    "limits": "Help is given in English only",
+    "source": "https://kau.edu.sa/en/announcement/consultation-proofreading-services",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "help-with-classes"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/SA/taibah-university.toml",
+  "name": "Taibah University",
+  "country": "SA",
+  "website": "https://www.taibahu.edu.sa/",
+  "offers": [
+   {
+    "name": "EndNote",
+    "category": "software",
+    "summary": "Free EndNote reference manager to organise sources and insert citations automatically into Microsoft Word.",
+    "who": "University members, including students",
+    "how": "Request an activation key via the link on the libraries page.",
+    "source": "https://www.taibahu.edu.sa/campus-life/libraries",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "writing-languages-humanities"
+    ]
+   },
+   {
+    "name": "University Medical Center (المركز الطبي الجامعي)",
+    "category": "health",
+    "summary": "Free medical care at the university medical centre, with over 30 clinics, plus a dental hospital.",
+    "who": "University members incl. students and their families",
+    "how": "Visit the University Medical Center on campus.",
+    "source": "https://www.taibahu.edu.sa/campus-life/health-care",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "University student bus service (خدمة نقل الطلاب)",
+    "category": "transport",
+    "summary": "Free bus service to and from the university for students who live far from campus.",
+    "who": "Female students and scholarship students",
+    "how": "Apply through the Tak service platform (خدمة تك); show your university card to the driver.",
+    "limits": "Only for female students and scholarship students; follows a set timetable.",
+    "source": "https://www.taibahu.edu.sa/campus-life/university-transportation",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "getting-around"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/SC/university-of-seychelles-american-institute-of-medicine.toml",
   "name": "University of Seychelles - American Institute of Medicine",
   "country": "SC",
@@ -32888,6 +35257,67 @@
   ]
  },
  {
+  "file": "schools/SE/blekinge-institute-of-technology.toml",
+  "name": "Blekinge Institute of Technology",
+  "country": "SE",
+  "website": "http://www.bth.se/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Free Office Online for students, and the latest Office can be installed on your own computer, tablet or phone.",
+    "who": "Students at BTH",
+    "how": "Log in at portal.office.com with your BTH account, go to Apps, All Apps, then Install apps",
+    "limits": "Needs a BTH student account; log in again when asked to activate the installation",
+    "source": "https://www.bth.se/english/student/during-your-studies/it-tools/access-to-software",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Affinity (Photo, Designer, Publisher)",
+    "category": "software",
+    "summary": "Affinity photo editing, design and page layout apps, free for BTH students.",
+    "who": "BTH students",
+    "how": "Download through the link on the BTH access-to-software page",
+    "limits": "The licence is valid for one year at a time",
+    "source": "https://www.bth.se/english/student/during-your-studies/it-tools/access-to-software",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
+   },
+   {
+    "name": "STATA",
+    "category": "software",
+    "summary": "Statistics software that BTH students can install free on their personal computer.",
+    "who": "BTH students",
+    "how": "Download through the link on the BTH access-to-software page",
+    "source": "https://www.bth.se/english/student/during-your-studies/it-tools/access-to-software",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "science-maths-data"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/SE/jonkoping-university.toml",
   "name": "Jönköping University",
   "country": "SE",
@@ -32909,6 +35339,50 @@
     },
     "groups": [
      "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/SE/karolinska-institutet.toml",
+  "name": "Karolinska Institutet",
+  "country": "SE",
+  "website": "https://www.ki.se/",
+  "offers": [
+   {
+    "name": "GoinGlobal",
+    "category": "career",
+    "summary": "Online platform with career guides, jobs and internships worldwide, including visa rules and salary levels by country.",
+    "who": "KI students (with a KI email address)",
+    "how": "Create a free account with your KI email address",
+    "limits": "Over 10,000 pages of content",
+    "source": "https://utbildning.ki.se/student-pa-ki/stod-resurser/ki-karriarservice/karriarstod-for-studenter",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "job-hunting"
+    ]
+   },
+   {
+    "name": "Go Monday CV, cover letter and LinkedIn review",
+    "category": "career",
+    "summary": "Job experts review your CV, cover letter or LinkedIn profile and send written feedback within 24 hours.",
+    "who": "KI students",
+    "how": "Fill in the Go Monday form to get a code, then order the service on their website",
+    "limits": "The free offer works only once per student",
+    "source": "https://utbildning.ki.se/student-pa-ki/stod-resurser/ki-karriarservice/karriarstod-for-studenter/fa-hjalp-att-skapa-ett-personligt-brev-som-gor-skillnad",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "job-hunting"
     ]
    }
   ]
@@ -32966,6 +35440,49 @@
   ]
  },
  {
+  "file": "schools/SE/swedish-university-of-agricultural-sciences.toml",
+  "name": "Swedish University of Agricultural Sciences",
+  "country": "SE",
+  "website": "https://www.slu.se/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Word, Excel, PowerPoint, Teams and Outlook, plus 30 GB OneDrive storage, included for SLU students.",
+    "who": "Students at SLU",
+    "how": "Sign in with your SLU student account and install it.",
+    "limits": "Teams, OneDrive and other 365 services are deactivated six months after your last course day.",
+    "source": "https://www.slu.se/studentwebb/stod-och-service/it-support/programvara/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Affinity",
+    "category": "software",
+    "summary": "Affinity image-editing software suite that students can download free from SLU.",
+    "who": "Active SLU students",
+    "how": "Download it from SLU's software download page.",
+    "source": "https://www.slu.se/studentwebb/stod-och-service/it-support/programvara/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/SE/umea-university.toml",
   "name": "Umeå University",
   "country": "SE",
@@ -32987,6 +35504,129 @@
     },
     "groups": [
      "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/SE/university-of-gavle.toml",
+  "name": "University of Gävle",
+  "country": "SE",
+  "website": "http://www.hig.se/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Word, Excel, PowerPoint, Outlook and OneNote, installed on your own computer.",
+    "who": "Students",
+    "how": "Install it from the university's Office install guide, using your student account",
+    "limits": "Can be installed on up to five computers",
+    "source": "https://www.hig.se/engelska/university-of-gavle/student/during-your-studies/services-and-systems/snabbguider/it-guider/free-software-for-students",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Affinity",
+    "category": "software",
+    "summary": "Photo editing, vector illustration and layout/publishing programs, alternatives to Photoshop, Illustrator and InDesign.",
+    "who": "Students",
+    "how": "Download the programs; the product key and instructions are on Canvas",
+    "source": "https://www.hig.se/student/under-studierna/tjanster-och-system/snabbguider/it-guider/programvaror-for-studenter",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
+   },
+   {
+    "name": "MATLAB",
+    "category": "software",
+    "summary": "MathWorks programming and numeric computing environment, with all toolboxes under the university licence.",
+    "who": "Students",
+    "how": "Install it using the university's MATLAB install guide; includes self-study courses and support",
+    "source": "https://www.hig.se/engelska/university-of-gavle/student/during-your-studies/services-and-systems/snabbguider/it-guider/free-software-for-students",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "Simulink",
+    "category": "software",
+    "summary": "MathWorks graphical tool for simulation and model-based design, included with MATLAB in the university licence.",
+    "who": "Students",
+    "how": "Install it with MATLAB using the university's install guide",
+    "source": "https://www.hig.se/engelska/university-of-gavle/student/during-your-studies/services-and-systems/snabbguider/it-guider/free-software-for-students",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "engineering-architecture"
+    ]
+   },
+   {
+    "name": "Microsoft Azure Dev Tools for Education",
+    "category": "software",
+    "summary": "Microsoft software for students, such as Windows Server and Visual Studio.",
+    "who": "Students",
+    "how": "Log in on their website with your university user account (username@hig.se)",
+    "limits": "Licence agreement applies",
+    "source": "https://www.hig.se/engelska/university-of-gavle/student/during-your-studies/services-and-systems/snabbguider/it-guider/free-software-for-students",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "computing",
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/SE/uppsala-university.toml",
+  "name": "Uppsala University",
+  "country": "SE",
+  "website": "http://www.uu.se/",
+  "offers": [
+   {
+    "name": "Copilot (Microsoft AI assistant)",
+    "category": "ai",
+    "summary": "Microsoft Copilot AI tool, free for students at Uppsala University with a student login.",
+    "who": "Students",
+    "how": "Sign in with your student account, the same way as for other Microsoft services.",
+    "source": "https://www.uu.se/student/it-for-studenter/generativ-ai-och-studier",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage",
+     "ai-tools"
     ]
    }
   ]
@@ -33538,6 +36178,57 @@
   ]
  },
  {
+  "file": "schools/TR/amasya-university.toml",
+  "name": "Amasya University",
+  "country": "TR",
+  "website": "http://www.amasya.edu.tr/",
+  "offers": [
+   {
+    "name": "Cep Kütüphanem (library app)",
+    "category": "library",
+    "summary": "Mobile app to use your library account: search books, scan them, and reserve them.",
+    "who": "Library members, including students",
+    "how": "Download free from the App Store or Google Play, then log in with your member code and password",
+    "limits": "Needs your library member code (ID number) and password to log in.",
+    "source": "https://kutuphane.amasya.edu.tr/hizmetlerimiz/cep-kutuphanem-uygulamasi.aspx",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "books-library"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/TR/aydn-adnan-menderes-university.toml",
+  "name": "Aydın Adnan Menderes University",
+  "country": "TR",
+  "website": "http://www.adu.edu.tr/",
+  "offers": [
+   {
+    "name": "Library services (Kütüphane hizmetleri)",
+    "category": "library",
+    "summary": "Use of the university library services is free of charge.",
+    "who": "Library users, including students",
+    "limits": "Undergraduates may borrow 3 books for 30 days; the university may make library services paid later.",
+    "source": "https://kutuphane.adu.edu.tr/tr/adnan-menderes-universitesi-kutuphaneler-yonetmeligi-156",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "books-library"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/TR/beykent-university.toml",
   "name": "Beykent University",
   "country": "TR",
@@ -33559,6 +36250,49 @@
     "groups": [
      "computing",
      "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/TR/duzce-university.toml",
+  "name": "Düzce University",
+  "country": "TR",
+  "website": "http://www.duzce.edu.tr/",
+  "offers": [
+   {
+    "name": "Campus ring shuttle (Ücretsiz Ring seferleri)",
+    "category": "transport",
+    "summary": "Free ring shuttle on Konuralp campus from faculty buildings to the canteen and central library.",
+    "who": "Students",
+    "limits": "Runs each term, 11:30-14:00. Some faculties are also served.",
+    "source": "https://www.duzce.edu.tr:443/sayfa/a32b/ogrencilerimize-ucretsiz-ring-seferleri",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "getting-around"
+    ]
+   },
+   {
+    "name": "Meal bursary (Ücretsiz Yemek Bursu)",
+    "category": "food",
+    "summary": "Free meals for one academic year for students with insufficient economic means.",
+    "who": "Students with weak financial situation",
+    "how": "Apply within the dates announced during the academic year.",
+    "limits": "Limited quota per faculty or school. Valid for one academic year.",
+    "source": "https://www.duzce.edu.tr:443/sayfa/0cc5/ucretsiz-yemek-bursu-destegi",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "food"
     ]
    }
   ]
@@ -33635,6 +36369,57 @@
   ]
  },
  {
+  "file": "schools/TR/mimar-sinan-fine-arts-university.toml",
+  "name": "Mimar Sinan Fine Arts University",
+  "country": "TR",
+  "website": "http://www.msgsu.edu.tr/",
+  "offers": [
+   {
+    "name": "Electronic library resources (Elektronik Kaynaklar)",
+    "category": "library",
+    "summary": "Databases, e-journals, e-theses and e-books provided free of charge to students and staff.",
+    "who": "Students and staff",
+    "how": "Use on campus (IP-authorised) or off campus through the library's remote access.",
+    "limits": "Licence rules: no bulk or systematic downloading; only limited parts may be copied.",
+    "source": "https://ekutuphane.msgsu.edu.tr/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "books-library"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/TR/mugla-stk-kocman-university.toml",
+  "name": "Muğla Sıtkı Koçman University",
+  "country": "TR",
+  "website": "http://www.mu.edu.tr/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Word, Excel and PowerPoint and other Office apps, free for students through the university setup page.",
+    "who": "Students",
+    "how": "Open the setup page and log in with the university email address used for OBS or DYS.",
+    "source": "https://bidb.mu.edu.tr/tr/ogrenciler-icin-office-365-kurulumu-6314",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/TR/university-of-health-sciences-istanbul.toml",
   "name": "University of Health Sciences, Istanbul",
   "country": "TR",
@@ -33656,6 +36441,50 @@
     },
     "groups": [
      "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/TR/yozgat-bozok-university.toml",
+  "name": "Yozgat Bozok University",
+  "country": "TR",
+  "website": "http://www.bozok.edu.tr/",
+  "offers": [
+   {
+    "name": "Digital accessibility courses (W3C, ITU)",
+    "category": "learning",
+    "summary": "Free online courses on web and digital accessibility from W3C/WAI with UNESCO, and from ITU.",
+    "who": "University members, including students",
+    "how": "Sign up through the course links given in the university announcement.",
+    "limits": "Paid verified certificate for the W3C course; course content itself is free.",
+    "source": "https://bozok.edu.tr/birim/eob/duyuru/aralik-etkinlik/59445",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "help-with-classes"
+    ]
+   },
+   {
+    "name": "Online Turkish Sign Language courses (TİD)",
+    "category": "learning",
+    "summary": "Free online resources to learn Turkish Sign Language (TİD), offered by the university's disability office.",
+    "who": "Students and staff",
+    "how": "Use the online training resources linked from the disability office page.",
+    "source": "https://bozok.edu.tr/birim/eob",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "writing-languages-humanities",
+     "help-with-classes"
     ]
    }
   ]

@@ -1,0 +1,25 @@
+name = "Universität für Weiterbildung Krems"
+country = "AT"
+website = "http://www.donau-uni.ac.at/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Office apps for PC, Mac and mobile, plus Office web apps, free for students for the length of their studies."
+who = "Students of the university"
+how = "Install the Office apps and sign in with your Office 365 account"
+limits = "Up to 5 private devices; offline use for 30 days; account is deactivated after studies end."
+source = "https://www.donau-uni.ac.at/en/university/service/it-services/office-365-fuer-studierende.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "OneDrive for Business (1 TB)"
+category = "storage"
+summary = "1 TB of cloud storage through Microsoft OneDrive for Business, included in the student Office 365 offer."
+who = "Students of the university"
+how = "Use the OneDrive for Business app, not the normal OneDrive app"
+limits = "Only the 'for Business' version gives 1 TB. Access ends after studies."
+source = "https://www.donau-uni.ac.at/en/university/service/it-services/office-365-fuer-studierende.html"
+checked = 2026-12-31
+found_by = "script"

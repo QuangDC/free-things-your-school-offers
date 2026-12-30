@@ -1,0 +1,25 @@
+name = "Friedrich-Schiller-Universität Jena"
+country = "DE"
+website = "http://www.uni-jena.de/"
+
+[[offers]]
+name = "Adobe Creative Cloud"
+category = "software"
+summary = "Adobe design apps such as Photoshop, InDesign and Illustrator, free to use in the university computer pools."
+who = "Enrolled students (not doctoral candidates)"
+how = "Register with Adobe first, following the university guide for students"
+limits = "Only in university computer pools, not on private devices; doctoral candidates excluded"
+source = "https://wiki.uni-jena.de/spaces/URZ010SD/pages/22453199/Software+f%C3%BCr+Studierende+Promovenden"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft 365 apps such as Word, Excel and PowerPoint, provided free from the campus licence for study purposes."
+who = "Enrolled students (not doctoral candidates)"
+how = "Install and sign in with your university account, following the IT service guides"
+limits = "Sign-in on up to five devices at once; no Office Store add-ins; cloud services are supported only in part; doctoral candidates excluded"
+source = "https://wiki.uni-jena.de/spaces/URZ010SD/pages/22453195/Software-Service"
+checked = 2026-12-31
+found_by = "script"

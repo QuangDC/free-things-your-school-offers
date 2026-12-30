@@ -3,7 +3,7 @@
 
 **Good for:** Statistics, modelling, maps, chemistry drawings, thesis data.
 
-319 offers · 151 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+327 offers · 158 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -171,13 +171,18 @@
 - **Huazhong University of Science and Technology**: [SAS](http://ncc.hust.edu.cn/sjyyyfw/fwlb/rjzbh.htm) 🤖, [MATLAB](http://ncc.hust.edu.cn/sjyyyfw/fwlb/rjzbh.htm) 🤖
 - **Xi'an Jiaotong University**: [MATLAB](https://nic.xjtu.edu.cn/xxhjs/jcyyfw/xyzbhfwpt.htm) 🤖
 
-## Germany · 5 schools
+## Germany · 10 schools
 
 - **Duale Hochschule Baden-Württemberg Heidenheim**: [MATLAB](https://www.heidenheim.dhbw.de/service-einrichtungen/it-service-center) 🤖
 - **Duale Hochschule Baden-Württemberg Villingen-Schwenningen**: [MATLAB](https://www.dhbw-vs.de/en/about-us/central-departments/it-service-center/software-24610139.html) 🤖
 - **Eberhard Karls Universität Tübingen**: [MATLAB](https://uni-tuebingen.de/einrichtungen/zentrum-fuer-datenverarbeitung/dienstleistungen/clients/software/matlab-einzelplatzlizenz/) 🤖
+- **Fachhochschule Erfurt**: [ArcGIS](https://www.fh-erfurt.de/zentrale-einrichtungen/hochschulrechenzentrum/software-fuer-studierende) 🤖
+- **RPTU Kaiserslautern-Landau**: [MATLAB](https://rz.rptu.de/dienstleistungen/software-lizenzen/matlab) 🤖
 - **Technical University of Munich**: [Campus-licensed software (Microsoft, MATLAB, anti-virus)](https://www.tum.de/en/news-and-events/all-news/press-releases/details/34279) 🤖
 - **Technische Hochschule Mittelhessen**: [SPSS](https://www.thm.de/its/it-lizenzmanagement/softwareangebot/ibm-spss.html) 🤖
+- **Universität Rostock**: [MATLAB](https://www.itmz.uni-rostock.de/anwendungen/software/rahmenvertraege/matlab-/-simulink/) 🤖, [SPSS](https://www.itmz.uni-rostock.de/anwendungen/software/rahmenvertraege/spss/) 🤖
+- **Universität Stuttgart**: [ChemDraw](https://www.tik.uni-stuttgart.de/dienste-a-z/software-und-lizenzen-fuer-studierende/) 🤖
+- **Universität Vechta**: [SPSS](https://www.uni-vechta.de/rechenzentrum/it-dienste/statistik-software-spss/) 🤖
 
 ## Ireland · 2 schools
 
@@ -206,3 +211,8 @@
 ## Romania · 1 school
 
 - **Technical University of Iasi**: [MATLAB](https://dicd.tuiasi.ro/ro/) 🤖
+
+## Sweden · 2 schools
+
+- **Blekinge Institute of Technology**: [STATA](https://www.bth.se/english/student/during-your-studies/it-tools/access-to-software) 🤖
+- **University of Gävle**: [MATLAB](https://www.hig.se/engelska/university-of-gavle/student/during-your-studies/services-and-systems/snabbguider/it-guider/free-software-for-students) 🤖

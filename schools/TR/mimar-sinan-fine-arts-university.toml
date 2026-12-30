@@ -1,0 +1,14 @@
+name = "Mimar Sinan Fine Arts University"
+country = "TR"
+website = "http://www.msgsu.edu.tr/"
+
+[[offers]]
+name = "Electronic library resources (Elektronik Kaynaklar)"
+category = "library"
+summary = "Databases, e-journals, e-theses and e-books provided free of charge to students and staff."
+who = "Students and staff"
+how = "Use on campus (IP-authorised) or off campus through the library's remote access."
+limits = "Licence rules: no bulk or systematic downloading; only limited parts may be copied."
+source = "https://ekutuphane.msgsu.edu.tr/"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,14 @@
+name = "RWTH Aachen University"
+country = "DE"
+website = "http://www.rwth-aachen.de/"
+
+[[offers]]
+name = "Invention and patent consultation"
+category = "other"
+summary = "Free, non-binding advice on patenting and commercialising an invention, given before you submit an invention disclosure."
+who = "Students and employees"
+how = "Find the contact for your research area on the RWTH Innovation page"
+limits = "Non-binding consultation"
+source = "https://www.rwth-aachen.de/cms/root/transfer/Intellectual-Property/~bpgsvq/Erfindung-oder-Software-melden/lidx/1/"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,14 @@
+name = "Evangelische Hochschule Berlin"
+country = "DE"
+website = "https://www.eh-berlin.de/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office 365 software provided free to students for the length of their studies."
+who = "Students with a student e-mail address"
+how = "Log in to your EHB student e-mail in the browser, open Microsoft 365 and choose Install Office apps."
+limits = "Only for the period of study; requires a student e-mail address."
+source = "https://www.eh-berlin.de/hochschule/elearning-und-it-support/it-service-point-und-helpdesk"
+checked = 2026-12-31
+found_by = "script"

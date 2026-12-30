@@ -1,0 +1,14 @@
+name = "RPTU Kaiserslautern-Landau"
+country = "DE"
+website = "https://www.rptu.de/"
+
+[[offers]]
+name = "MATLAB"
+category = "software"
+summary = "Campus licence for MATLAB and Simulink with all toolboxes, free to use for university members."
+who = "Students and staff of RPTU"
+how = "Download via the MATLAB portal and log in with your university (Shibboleth) account."
+limits = "Only for university members. Single-user activation runs until 30 Nov each year."
+source = "https://rz.rptu.de/dienstleistungen/software-lizenzen/matlab"
+checked = 2026-12-31
+found_by = "script"

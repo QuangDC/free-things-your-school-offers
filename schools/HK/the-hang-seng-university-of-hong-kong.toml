@@ -1,0 +1,14 @@
+name = "The Hang Seng University of Hong Kong"
+country = "HK"
+website = "http://www.hsu.edu.hk/"
+
+[[offers]]
+name = "Document delivery and interlibrary loan"
+category = "library"
+summary = "Articles and books obtained from other libraries; eligible users get 20 free requests each academic year."
+who = "Eligible library users"
+how = "Request through the library's document delivery service."
+limits = "After 20 free requests a year a cost-recovery charge applies; loan period is 21 days."
+source = "https://library.hsu.edu.hk/document-delivery-service/"
+checked = 2026-12-31
+found_by = "script"

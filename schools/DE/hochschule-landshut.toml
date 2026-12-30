@@ -1,0 +1,24 @@
+name = "Hochschule Landshut"
+country = "DE"
+website = "https://www.haw-landshut.de/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft 365 software and services (Word, Excel, PowerPoint, Outlook, Teams), provided free for study purposes."
+who = "Students and staff"
+how = "Register in the university SSO portal with your university Microsoft account and accept the usage rules."
+limits = "Only for study or work purposes; access ends when enrolment or the contract ends; keep important data on university servers."
+source = "https://www.haw-landshut.de/organisation/zentrale-services/service-it/dienste-fuer-studierende"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling (Beratungsangebote)"
+category = "other"
+summary = "Confidential counselling for personal and study problems, family and study balance, and discrimination or violence."
+who = "All university members, including students"
+how = "Contact the counselling services listed on the page; some appointments can be booked online."
+source = "https://www.haw-landshut.de/beratung"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,14 @@
+name = "HHL Leipzig Graduate School of Management"
+country = "DE"
+website = "http://www.hhl.de/"
+
+[[offers]]
+name = "Interlibrary loans for master thesis students"
+category = "library"
+summary = "Master thesis writers get special library services, including free interlibrary loans and longer lending periods."
+who = "Students writing a master thesis"
+how = "Ask the HHL Library for the thesis student services."
+limits = "Only for students writing a master thesis."
+source = "https://www.hhl.de/experience/life-at-hhl/library/"
+checked = 2026-12-31
+found_by = "script"

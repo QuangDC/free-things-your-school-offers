@@ -1,0 +1,23 @@
+name = "PHTG - Pädagogische Hochschule Thurgau"
+country = "CH"
+website = "http://www.phtg.ch/"
+
+[[offers]]
+name = "Equipment loan (Geräteausleihe)"
+category = "hardware"
+summary = "Loan of electronic devices for image, sound, video and robotics projects, free for school projects."
+who = "Campus members (including PHTG students) doing school projects"
+how = "Borrow through the Medienwerkstatt (media workshop) on the PHTG website."
+limits = "Free for school projects and lent by the week; other loans are paid."
+source = "https://phtg.ch/services/medienraeume/medienwerkstatt"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Sports offers (kostenlose Sportangebote)"
+category = "health"
+summary = "A range of free sports offers for staff and students at Campus Bildung Kreuzlingen and the University of Konstanz."
+who = "Students and staff"
+source = "https://phtg.ch/studium/campusleben"
+checked = 2026-12-31
+found_by = "script"

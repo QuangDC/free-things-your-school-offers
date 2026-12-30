@@ -1,0 +1,25 @@
+name = "Universität Stuttgart"
+country = "DE"
+website = "http://www.uni-stuttgart.de/"
+
+[[offers]]
+name = "ChemDraw"
+category = "software"
+summary = "Chemical structure drawing software from revvity Signals, free for Stuttgart students and staff."
+who = "Students and staff of Uni Stuttgart"
+how = "Read the installation guide, then download ChemDraw Prime"
+limits = "One licence per person; may not be copied or passed on"
+source = "https://www.tik.uni-stuttgart.de/dienste-a-z/software-und-lizenzen-fuer-studierende/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Citavi"
+category = "software"
+summary = "Reference manager for literature, PDFs and bibliographies, free with the campus licence."
+who = "Members of Uni Stuttgart, including students"
+how = "Use the campus licence; the library runs Citavi courses"
+limits = "Campus licence"
+source = "https://www.tik.uni-stuttgart.de/en/services-a-z/software-for-students/"
+checked = 2026-12-31
+found_by = "script"

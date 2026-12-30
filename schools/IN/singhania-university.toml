@@ -1,0 +1,13 @@
+name = "Singhania University"
+country = "IN"
+website = "https://www.singhaniauniversity.ac.in/"
+
+[[offers]]
+name = "Public Library"
+category = "library"
+summary = "Free library with general reading, newspapers, magazines, competitive exam resources and literature across genres."
+who = "Singhania University students (and local young aspirants)"
+limits = "Also open to students and young aspirants from the surrounding region."
+source = "https://singhaniauniversity.ac.in/student-life/"
+checked = 2026-12-31
+found_by = "script"

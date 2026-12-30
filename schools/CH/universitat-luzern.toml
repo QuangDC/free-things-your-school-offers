@@ -1,0 +1,14 @@
+name = "Universität Luzern"
+country = "CH"
+website = "http://www.unilu.ch/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft 365 apps such as Word, Excel, PowerPoint and Teams, installed on up to five personal devices under the campus licence."
+who = "Students and staff of Uni Luzern"
+how = "Use the Uni Luzern Microsoft 365 account and install the apps on your devices."
+limits = "Only while actively enrolled or employed; access ends when you leave; not for commercial use; helpdesk support for private devices is limited."
+source = "https://it-help.unilu.ch/de_DE/m365/license-terms"
+checked = 2026-12-31
+found_by = "script"

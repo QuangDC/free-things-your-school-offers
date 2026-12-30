@@ -1,0 +1,14 @@
+name = "Universität St. Gallen (HSG)"
+country = "CH"
+website = "http://www.unisg.ch/"
+
+[[offers]]
+name = "Free 7-day pre-semester German course"
+category = "learning"
+summary = "A free 7-day intensive German course held before lectures start, for guest students."
+who = "Incoming exchange (guest) students"
+how = "Register for it during your online application in Mobility Online."
+limits = "Attendance is compulsory only if you plan to take A1 German courses during the semester."
+source = "https://www.unisg.ch/de/studium/austauschprogramm/incoming-gaststudierende/"
+checked = 2026-12-31
+found_by = "script"

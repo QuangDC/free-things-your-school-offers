@@ -1,0 +1,24 @@
+name = "King Abdulaziz University"
+country = "SA"
+website = "http://www.kau.edu.sa/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Microsoft Office 365 subscription for university members, using the official university email account."
+who = "Students, faculty and staff"
+how = "Sign in with your official university e-mail account and download Office 365 from the current-students page"
+limits = "Needs the official university e-mail account"
+source = "https://kau.edu.sa/en/page/current-students"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Academic writing consultation and proofreading"
+category = "learning"
+summary = "The Academic Writing Center offers free English consultation and proofreading for essays, theses, assignments and research papers."
+who = "Students (essays, theses, PhD and MA research)"
+limits = "Help is given in English only"
+source = "https://kau.edu.sa/en/announcement/consultation-proofreading-services"
+checked = 2026-12-31
+found_by = "script"

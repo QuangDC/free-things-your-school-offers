@@ -3,7 +3,7 @@
 
 **Good for:** Groceries and meals when money is short.
 
-370 offers · 360 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+372 offers · 362 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## United States · 306 schools
 
@@ -373,6 +373,10 @@
 - **Université de Montpellier**: [Weekly food distribution (distributions alimentaires)](https://www.umontpellier.fr/campus/vie-etudiante/vie-quotidienne) 🤖
 - **Université Paris-Saclay**: [Food distributions (distributions alimentaires)](https://www.universite-paris-saclay.fr/en/campus-life/student-support) 🤖
 
+## Germany · 1 school
+
+- **Fachhochschule Dortmund**: [Children's lunch (Kinderteller)](https://www.fh-dortmund.de/studieren/beratung/zentrale-beratungsstellen/Studieren-mit-Kind.php) 🤖
+
 ## Greece · 3 schools
 
 - **Agricultural University of Athens**: [Meals (Δωρεάν σίτιση)](https://www2.aua.gr/el/info/aitiseis) 🤖
@@ -415,3 +419,7 @@
 
 - **Moscow State Technical University of Civil Aviation**: [Meals for students (бесплатное питание)](https://www.mstuca.ru/students/Nutrition/) 🤖
 - **Ulyanovsk Institute of Civil Aviation**: [Meals for orphan cadets (бесплатным питанием)](https://uvauga.ru/2137-lgotysirotam) 🤖
+
+## Türkiye · 1 school
+
+- **Düzce University**: [Meal bursary (Ücretsiz Yemek Bursu)](https://www.duzce.edu.tr:443/sayfa/0cc5/ucretsiz-yemek-bursu-destegi) 🤖

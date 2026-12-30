@@ -1,0 +1,25 @@
+name = "Technische Universität Dresden"
+country = "DE"
+website = "https://www.tu-dresden.de/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Full Microsoft Office package, given to all students under the state Microsoft contract. Students can install it on their own devices."
+who = "Students"
+how = "Get it through the Campus Sachsen portal"
+limits = "Registration and activation needed on the Campus Sachsen portal"
+source = "https://tu-dresden.de/studium/im-studium/studienorganisation/it-dienste-portale?set_language=en"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "First-aid courses (Erste-Hilfe-Kurse)"
+category = "health"
+summary = "Free first-aid courses run by the student first-aid service (Unisanis), tailored to the group taking the course."
+who = "Students and staff of TU Dresden"
+how = "Contact the Unisanis student first-aid service"
+limits = "Course content is agreed with the group in advance"
+source = "https://tu-dresden.de/studium/rund-ums-studium/studentisches-engagement/ehrenamt-insights"
+checked = 2026-12-31
+found_by = "script"

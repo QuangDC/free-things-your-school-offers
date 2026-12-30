@@ -1,0 +1,14 @@
+name = "Mapúa University"
+country = "PH"
+website = "https://mapua.edu.ph/"
+
+[[offers]]
+name = "Peer tutoring in graphics (Graphics Club)"
+category = "learning"
+summary = "Free tutorial services run by the Graphics Club through peer advising, to build graphic and visual presentation skills."
+who = "Students of Architecture, Industrial Design and the Built Environment"
+how = "Ask the Graphics Club directly; contact details are not on the page"
+limits = "Run by a student club, not by the university itself"
+source = "https://www.mapua.edu.ph/zh/student-life/"
+checked = 2026-12-31
+found_by = "script"

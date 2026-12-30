@@ -3,7 +3,7 @@
 
 **Good for:** Buses, trains, shuttles, bikes and safe rides home.
 
-397 offers · 382 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+404 offers · 389 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## United States · 296 schools
 
@@ -382,6 +382,14 @@
 
 - **North China University of Science and Technology**: [Campus shuttle (student residences)](http://www.hebeiuniteduniversity.com/student-life/student-council/resident-life) 🤖
 
+## Cyprus · 1 school
+
+- **Middle East Technical University Northern Cyprus Campus**: [Campus shuttle bus (free trips)](https://ncc.metu.edu.tr/campus-life/transportation) 🤖
+
+## Germany · 1 school
+
+- **Fachhochschule des Mittelstands (FHM)**: [Deutschlandsemesterticket (Germany semester ticket)](https://www.fh-mittelstand.de/dein-studium/faq/) 🤖
+
 ## Greece · 1 school
 
 - **American College of Thessaloniki**: [ACT Campus Shuttle Bus](https://www.act.edu/student-services/housing) 🤖
@@ -389,6 +397,10 @@
 ## Honduras · 1 school
 
 - **Universidad Nacional Autónoma de Honduras**: [Student bus (Mi Bienestar UNAH)](https://www.unah.edu.hn/mibienestarunah/) 🤖
+
+## India · 1 school
+
+- **GITAM**: [Complimentary shuttle bus to the city](https://www.gitam.edu/hyderabad/campus-life/residential-life) 🤖
 
 ## Ireland · 2 schools
 
@@ -410,10 +422,12 @@
 
 - **Universum International College**: [Hourly campus transport](https://www.universum-ks.org/en/student-life) 🤖
 
-## Malaysia · 3 schools
+## Malaysia · 5 schools
 
 - **Darul Takzim Institute of Technology**: [Student shuttle bus](https://instedt.edu.my/student-life-f-a-q/) 🤖
+- **HELP University**: [University shuttle bus (for residents)](https://university.help.edu.my/campus-life/accommodation/) 🤖
 - **IMU University**: [Shuttle to IMU campus (accommodation)](https://imu.edu.my/campus-life/accommodation/) 🤖, [Airport pick-up from KLIA](https://imu.edu.my/campus-life/accommodation/) 🤖
+- **Taylor's University**: [Buggy service (campus electric shuttle)](https://college.taylors.edu.my/en/student-life/campus-facilities.html) 🤖
 - **University of Cyberjaya**: [University shuttle](https://www.cyberjaya.edu.my/campus-life) 🤖
 
 ## Maldives · 1 school
@@ -439,6 +453,10 @@
 - **Adyghe State University**: [Yearly trip home (проезд к месту жительства)](https://www.adygnet.ru/zhizn-v-agu/sotsialnaya-podderzhka-studentov/polnoe-gosudarstvennoe-obespechenie-studentov-iz-chisla-detey-sirot-i-detey-ostavshikhsya-bez-popech/) 🤖
 - **NUST MISIS**: [Transport for orphan students (бесплатный проезд)](https://misis.ru/students/sto-services/studserv/mery/support/sp2/) 🤖
 
+## Saudi Arabia · 1 school
+
+- **Taibah University**: [University student bus service (خدمة نقل الطلاب)](https://www.taibahu.edu.sa/campus-life/university-transportation) 🤖
+
 ## Singapore · 1 school
 
 - **National University of Singapore**: [NUS internal shuttle bus](https://sws.comp.nus.edu.sg/Facilities.html)
@@ -458,6 +476,10 @@
 ## Thailand · 1 school
 
 - **Thammasat University**: [NGV shuttle bus from TU-Dome](https://tu.ac.th/en/academic/campuslife/) 🤖
+
+## Türkiye · 1 school
+
+- **Düzce University**: [Campus ring shuttle (Ücretsiz Ring seferleri)](https://www.duzce.edu.tr:443/sayfa/a32b/ogrencilerimize-ucretsiz-ring-seferleri) 🤖
 
 ## Vietnam · 3 schools
 

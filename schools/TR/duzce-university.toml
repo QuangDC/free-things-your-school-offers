@@ -1,0 +1,24 @@
+name = "Düzce University"
+country = "TR"
+website = "http://www.duzce.edu.tr/"
+
+[[offers]]
+name = "Campus ring shuttle (Ücretsiz Ring seferleri)"
+category = "transport"
+summary = "Free ring shuttle on Konuralp campus from faculty buildings to the canteen and central library."
+who = "Students"
+limits = "Runs each term, 11:30-14:00. Some faculties are also served."
+source = "https://www.duzce.edu.tr:443/sayfa/a32b/ogrencilerimize-ucretsiz-ring-seferleri"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Meal bursary (Ücretsiz Yemek Bursu)"
+category = "food"
+summary = "Free meals for one academic year for students with insufficient economic means."
+who = "Students with weak financial situation"
+how = "Apply within the dates announced during the academic year."
+limits = "Limited quota per faculty or school. Valid for one academic year."
+source = "https://www.duzce.edu.tr:443/sayfa/0cc5/ucretsiz-yemek-bursu-destegi"
+checked = 2026-12-31
+found_by = "script"

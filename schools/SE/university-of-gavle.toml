@@ -1,0 +1,55 @@
+name = "University of Gävle"
+country = "SE"
+website = "http://www.hig.se/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Word, Excel, PowerPoint, Outlook and OneNote, installed on your own computer."
+who = "Students"
+how = "Install it from the university's Office install guide, using your student account"
+limits = "Can be installed on up to five computers"
+source = "https://www.hig.se/engelska/university-of-gavle/student/during-your-studies/services-and-systems/snabbguider/it-guider/free-software-for-students"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Affinity"
+category = "software"
+summary = "Photo editing, vector illustration and layout/publishing programs, alternatives to Photoshop, Illustrator and InDesign."
+who = "Students"
+how = "Download the programs; the product key and instructions are on Canvas"
+source = "https://www.hig.se/student/under-studierna/tjanster-och-system/snabbguider/it-guider/programvaror-for-studenter"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "MATLAB"
+category = "software"
+summary = "MathWorks programming and numeric computing environment, with all toolboxes under the university licence."
+who = "Students"
+how = "Install it using the university's MATLAB install guide; includes self-study courses and support"
+source = "https://www.hig.se/engelska/university-of-gavle/student/during-your-studies/services-and-systems/snabbguider/it-guider/free-software-for-students"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Simulink"
+category = "software"
+summary = "MathWorks graphical tool for simulation and model-based design, included with MATLAB in the university licence."
+who = "Students"
+how = "Install it with MATLAB using the university's install guide"
+source = "https://www.hig.se/engelska/university-of-gavle/student/during-your-studies/services-and-systems/snabbguider/it-guider/free-software-for-students"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Microsoft Azure Dev Tools for Education"
+category = "software"
+summary = "Microsoft software for students, such as Windows Server and Visual Studio."
+who = "Students"
+how = "Log in on their website with your university user account (username@hig.se)"
+limits = "Licence agreement applies"
+source = "https://www.hig.se/engelska/university-of-gavle/student/during-your-studies/services-and-systems/snabbguider/it-guider/free-software-for-students"
+checked = 2026-12-31
+found_by = "script"

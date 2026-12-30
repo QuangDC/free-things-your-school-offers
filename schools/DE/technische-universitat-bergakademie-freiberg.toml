@@ -1,0 +1,14 @@
+name = "Technische Universität Bergakademie Freiberg"
+country = "DE"
+website = "http://www.tu-freiberg.de/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Full Microsoft Office apps (Word, Excel, PowerPoint and more) installed on a student's home computer under the state licence."
+who = "Students"
+how = "Register on the Microsoft portal via the CampusSachsen web page, then install Office 365 apps from the portal."
+limits = "Re-register at least every 180 days or documents become read-only."
+source = "https://tu-freiberg.de/en/urz/service-portfolio/applications/software/microsoft-office-private-use"
+checked = 2026-12-31
+found_by = "script"

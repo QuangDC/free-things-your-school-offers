@@ -1,0 +1,25 @@
+name = "Universität Vechta"
+country = "DE"
+website = "http://www.uni-vechta.de/"
+
+[[offers]]
+name = "SPSS"
+category = "software"
+summary = "Statistics software for quantitative data analysis, free for students through a campus licence."
+who = "Students and teaching staff at Uni Vechta"
+how = "Connect to the university VPN first, then install from the IT service pages"
+limits = "Up to 200 users at once; off campus needs the EduVPN connection"
+source = "https://www.uni-vechta.de/rechenzentrum/it-dienste/statistik-software-spss/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "MaxQDA"
+category = "software"
+summary = "Software for qualitative data and text analysis, free for students through a campus licence."
+who = "Students and teaching staff at Uni Vechta"
+how = "Log in to StudIP to download; connect to VPN off campus"
+limits = "Up to 100 users at once"
+source = "https://www.uni-vechta.de/rechenzentrum/it-dienste/analyse-software-maxqda/"
+checked = 2026-12-31
+found_by = "script"

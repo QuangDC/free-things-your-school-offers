@@ -1,0 +1,14 @@
+name = "Sher-e-Kashmir University of Agricultural Sciences and Technology of Kashmir"
+country = "IN"
+website = "http://www.skuastkashmir.ac.in/"
+
+[[offers]]
+name = "Library membership"
+category = "library"
+summary = "Free library membership for students, giving access to print and e-resources."
+who = "Students, faculty and staff"
+how = "Register your name with the library system."
+limits = "Membership runs for the time frame of your degree or service."
+source = "https://skuastkashmir.ac.in/library/pages/information-base-annual-progress-reports.html"
+checked = 2026-12-31
+found_by = "script"

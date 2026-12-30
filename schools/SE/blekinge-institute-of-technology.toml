@@ -1,0 +1,35 @@
+name = "Blekinge Institute of Technology"
+country = "SE"
+website = "http://www.bth.se/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Office Online for students, and the latest Office can be installed on your own computer, tablet or phone."
+who = "Students at BTH"
+how = "Log in at portal.office.com with your BTH account, go to Apps, All Apps, then Install apps"
+limits = "Needs a BTH student account; log in again when asked to activate the installation"
+source = "https://www.bth.se/english/student/during-your-studies/it-tools/access-to-software"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Affinity (Photo, Designer, Publisher)"
+category = "software"
+summary = "Affinity photo editing, design and page layout apps, free for BTH students."
+who = "BTH students"
+how = "Download through the link on the BTH access-to-software page"
+limits = "The licence is valid for one year at a time"
+source = "https://www.bth.se/english/student/during-your-studies/it-tools/access-to-software"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "STATA"
+category = "software"
+summary = "Statistics software that BTH students can install free on their personal computer."
+who = "BTH students"
+how = "Download through the link on the BTH access-to-software page"
+source = "https://www.bth.se/english/student/during-your-studies/it-tools/access-to-software"
+checked = 2026-12-31
+found_by = "script"

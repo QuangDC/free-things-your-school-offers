@@ -1,0 +1,12 @@
+name = "PHSG - Pädagogische Hochschule St.Gallen"
+country = "CH"
+website = "http://www.phsg.ch/"
+
+[[offers]]
+name = "Sports courses (Unisport)"
+category = "other"
+summary = "Nearly 100 different sports, free of charge, through the Unisport programme of the University of St.Gallen."
+who = "Students of the PHSG"
+source = "https://www.phsg.ch/de/studium/studieren-der-phsg"
+checked = 2026-12-31
+found_by = "script"

@@ -3,7 +3,7 @@
 
 **Good for:** Reading the news, checking your writing, citing sources, learning a language.
 
-275 offers · 220 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+278 offers · 223 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -227,8 +227,9 @@
 - **Université de Strasbourg**: [Self-access French learning (Pangloss language centre)](https://fle-iief.unistra.fr/formations/fle-en-licence-et-master/) 🤖
 - **Université Le Havre Normandie**: [French as a foreign language courses (FLE)](https://www.univ-lehavre.fr/fr/international/venir-au-havre/etudiants-internationaux/) 🤖
 
-## Germany · 2 schools
+## Germany · 3 schools
 
+- **Evangelische Hochschule Hessen**: [Online language courses (Online-Sprachkurse)](https://www.eh-hessen.de/hochschule/einrichtungen/international-office/erasmus/studierende/auslandsstudium/) 🤖
 - **Hochschule Esslingen**: [Language courses (Sprachkurse)](https://www.hs-esslingen.de/internationales/wege-ins-ausland/freemover-und-kurzaufenthalte) 🤖
 - **Technical University of Munich**: [Online German courses from the Virtual University of Bavaria](https://www.sprachenzentrum.tum.de/en/sz/languages/german/)
 
@@ -275,9 +276,10 @@
 - **Adyghe State University**: [Museum and KVN tickets (профсоюз студентов)](https://www.adygnet.ru/zhizn-v-agu/studencheskie-obedineniya-i-podrazdeleniya/profsoyuznaya-organizatsiya-studentov/) 🤖
 - **Moscow Technical University of Communications and Informatics**: [Museum visits (бесплатного посещения музеев)](https://mtuci.ru/students/) 🤖
 
-## Saudi Arabia · 1 school
+## Saudi Arabia · 2 schools
 
 - **Dar Al-Hekma University**: [Speech, language and hearing clinic](https://www.dah.edu.sa/en/student-life/Pages/Academic-Support-and-Wellness.aspx) 🤖
+- **Taibah University**: [EndNote](https://www.taibahu.edu.sa/campus-life/libraries) 🤖
 
 ## Switzerland · 1 school
 
@@ -286,3 +288,7 @@
 ## Taiwan · 1 school
 
 - **National Chiayi University**: [The New York Times](https://website.ncyu.edu.tw/lib/) 🤖
+
+## Türkiye · 1 school
+
+- **Yozgat Bozok University**: [Online Turkish Sign Language courses (TİD)](https://bozok.edu.tr/birim/eob) 🤖

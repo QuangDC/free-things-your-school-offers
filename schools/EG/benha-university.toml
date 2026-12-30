@@ -1,0 +1,14 @@
+name = "Benha University"
+country = "EG"
+website = "http://www.bu.edu.eg/"
+
+[[offers]]
+name = "Digilians digital skills programme (الرواد الرقميون)"
+category = "learning"
+summary = "Free, full ICT and software training with certified certificates, in 4, 9 or 12 month tracks."
+who = "Final-year students and graduates"
+how = "Apply when registration is open for the Digilians initiative."
+limits = "Applicants must be up to 32 years old."
+source = "https://stud.bu.edu.eg/index.php?option=com_k2&view=item&id=632:digilians&Itemid=781"
+checked = 2026-12-31
+found_by = "script"

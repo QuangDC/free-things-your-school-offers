@@ -1,0 +1,12 @@
+name = "Anurag University"
+country = "IN"
+website = "https://anurag.edu.in/"
+
+[[offers]]
+name = "Counselling services"
+category = "health"
+summary = "Free counselling services offered on campus to students, alongside academic advisors."
+who = "Students of Anurag University"
+source = "https://www.anurag.edu.in/support-faqs"
+checked = 2026-12-31
+found_by = "script"

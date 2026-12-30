@@ -3,7 +3,7 @@
 
 **Good for:** Wi-Fi, laundry, child care and other things that fit nowhere else.
 
-260 offers · 189 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+273 offers · 201 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## United States · 93 schools
 
@@ -198,13 +198,21 @@
 - **Université Paris 8 Vincennes-Saint-Denis**: [Sports hall (Salle des sports)](https://www.univ-paris8.fr/-DU-Passerelle-de-FLE-pour-etudiant-e-s-en-exil-en-insertion-universitaire-) 🤖, [Student house (Maison de l’étudiant)](https://www.univ-paris8.fr/-DU-Passerelle-de-FLE-pour-etudiant-e-s-en-exil-en-insertion-universitaire-) 🤖
 - **Université Savoie Mont Blanc**: [Educational software (logiciels gratuits)](https://www.univ-smb.fr/vie-etudiante-campus/) 🤖
 
-## Germany · 5 schools
+## Germany · 13 schools
 
 - **Evangelische Hochschule Bochum**: [Citavi](https://www.evh-bochum.de/hochschulrechenzentrum.html) 🤖
+- **Fachhochschule Dortmund**: [Use of university sports facilities](https://www.fh-dortmund.de/studieren/beratung/zentrale-beratungsstellen/allgemeine-studienberatung.php) 🤖
+- **Fachhochschule Erfurt**: [Citavi](https://www.fh-erfurt.de/zentrale-einrichtungen/hochschulrechenzentrum/software-fuer-studierende) 🤖
+- **Hochschule Bremen**: [Sophos Endpoint](https://www.hs-bremen.de/studieren/im-studium/zugaenge-und-portale/) 🤖, [LimeSurvey](https://www.hs-bremen.de/studieren/im-studium/zugaenge-und-portale/) 🤖
+- **Hochschule für Musik und Theater Leipzig**: [Speicherwolke Uni Leipzig](https://www.hmt-leipzig.de/service/it/datenaustausch) 🤖
 - **Hochschule Osnabrück**: [NetCase](https://www.hs-osnabrueck.de/servicedesk/weitere-it-dienste/) 🤖
 - **Hochschule Wismar**: [DATEV Students online](https://www.hs-wismar.de/hochschule/einrichtungen/itsmz/it-info/) 🤖, [Citavi](https://www.hs-wismar.de/hochschule/einrichtungen/itsmz/it-info/) 🤖
 - **Katholische Hochschule Freiburg**: [Citavi](https://www.kh-freiburg.de/de/hochschule/it-abteilung) 🤖
 - **Nordakademie**: [Citavi](https://www.nordakademie.de/deine-nordakademie/bibliothek/) 🤖
+- **RWTH Aachen University**: [Invention and patent consultation](https://www.rwth-aachen.de/cms/root/transfer/Intellectual-Property/~bpgsvq/Erfindung-oder-Software-melden/lidx/1/) 🤖
+- **Universität Stuttgart**: [Citavi](https://www.tik.uni-stuttgart.de/en/services-a-z/software-for-students/) 🤖
+- **Universität Vechta**: [MaxQDA](https://www.uni-vechta.de/rechenzentrum/it-dienste/analyse-software-maxqda/) 🤖
+- **Universität Witten/Herdecke**: [Hochschulsport (university sports programme)](https://www.uni-wh.de/campus/studierendenleben/sport) 🤖
 
 ## Greece · 1 school
 
@@ -284,8 +292,15 @@
 
 - **Universidad Católica San Antonio**: [UCAM Apps (Google Workspace)](https://international.ucam.edu/services/it/apps-gooogle) 🤖
 
-## Switzerland · 1 school
+## Sweden · 3 schools
 
+- **Blekinge Institute of Technology**: [Affinity (Photo, Designer, Publisher)](https://www.bth.se/english/student/during-your-studies/it-tools/access-to-software) 🤖
+- **Swedish University of Agricultural Sciences**: [Affinity](https://www.slu.se/studentwebb/stod-och-service/it-support/programvara/) 🤖
+- **University of Gävle**: [Affinity](https://www.hig.se/student/under-studierna/tjanster-och-system/snabbguider/it-guider/programvaror-for-studenter) 🤖
+
+## Switzerland · 2 schools
+
+- **PHSG - Pädagogische Hochschule St.Gallen**: [Sports courses (Unisport)](https://www.phsg.ch/de/studium/studieren-der-phsg) 🤖
 - **University of Teacher Education in Special Needs (HfH)**: [Lucidspark](https://www.hfh.ch/studierendenportal/werkzeuge/software) 🤖
 
 ## Taiwan · 1 school

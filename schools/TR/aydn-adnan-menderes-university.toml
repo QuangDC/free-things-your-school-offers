@@ -1,0 +1,13 @@
+name = "Aydın Adnan Menderes University"
+country = "TR"
+website = "http://www.adu.edu.tr/"
+
+[[offers]]
+name = "Library services (Kütüphane hizmetleri)"
+category = "library"
+summary = "Use of the university library services is free of charge."
+who = "Library users, including students"
+limits = "Undergraduates may borrow 3 books for 30 days; the university may make library services paid later."
+source = "https://kutuphane.adu.edu.tr/tr/adnan-menderes-universitesi-kutuphaneler-yonetmeligi-156"
+checked = 2026-12-31
+found_by = "script"

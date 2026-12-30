@@ -1,0 +1,23 @@
+name = "Fachhochschule des Mittelstands (FHM)"
+country = "DE"
+website = "https://www.fh-mittelstand.de/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free access to all Office 365 products during your studies."
+who = "FHM students"
+source = "https://www.fh-mittelstand.de/dein-studium/faq/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Deutschlandsemesterticket (Germany semester ticket)"
+category = "transport"
+summary = "Digital semester transport ticket for Germany, which students can retrieve free after registering."
+who = "FHM students at the Hannover site"
+how = "Register with RIDE Campus and enter your student number and date of birth"
+limits = "Stated for Hannover site; proof of entitlement valid one trimester"
+source = "https://www.fh-mittelstand.de/dein-studium/faq/"
+checked = 2026-12-31
+found_by = "script"

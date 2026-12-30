@@ -1,0 +1,13 @@
+name = "Amsterdam University of Applied Sciences"
+country = "NL"
+website = "http://www.hva.nl/"
+
+[[offers]]
+name = "Library courses and workshops (Trainingen en workshops)"
+category = "library"
+summary = "Free courses and workshops from the library on finding, organising, keeping and sharing information."
+who = "HvA students"
+how = "Find the courses on the HvA library page."
+source = "https://www.hva.nl/bibliotheek"
+checked = 2026-12-31
+found_by = "script"

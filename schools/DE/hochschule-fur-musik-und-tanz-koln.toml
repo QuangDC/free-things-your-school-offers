@@ -1,0 +1,35 @@
+name = "Hochschule für Musik und Tanz Köln"
+country = "DE"
+website = "https://www.hfmt-koeln.de/"
+
+[[offers]]
+name = "Henle Library"
+category = "library"
+summary = "Digital urtext music scores in the Henle app, with optional fingering and bowing suggestions."
+who = "School members who log in with their school address"
+how = "Download the Henle app, then log in with the school address"
+source = "https://www.hfmt-koeln.de/bibliothek/digitale-angebote/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Music health consultation (Musikermedizin)"
+category = "health"
+summary = "Free consultation on physical and mental health for musicians, covering stress, performance anxiety and personal issues."
+who = "Students (per the school's student services pages)"
+how = "Arrange an appointment with the consultant"
+limits = "By prior appointment only"
+source = "https://www.hfmt-koeln.de/informationen-fuer/studierende/service-beratung/psychische-und-physische-gesundheit/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Psychological counselling (Psychologische Beratung)"
+category = "health"
+summary = "Free, confidential counselling for stress, exam or stage fright, social or relationship problems and personal crises."
+who = "Students"
+how = "Make an appointment with the counsellor"
+limits = "By appointment only, Monday to Thursday; sessions about 50 minutes"
+source = "https://www.hfmt-koeln.de/informationen-fuer/studierende/service-beratung/psychische-und-physische-gesundheit/"
+checked = 2026-12-31
+found_by = "script"

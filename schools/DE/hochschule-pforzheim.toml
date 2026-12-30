@@ -1,0 +1,13 @@
+name = "Hochschule Pforzheim"
+country = "DE"
+website = "https://www.hs-pforzheim.de/"
+
+[[offers]]
+name = "Library databases (Datenbanken)"
+category = "library"
+summary = "Free access to many subject databases from the university library for all registered users."
+who = "Registered library users"
+how = "Register as a library user with a valid e-mail address."
+source = "https://www.hs-pforzheim.de/hochschule/organisation/bibliothek/a_z"
+checked = 2026-12-31
+found_by = "script"

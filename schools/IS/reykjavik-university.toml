@@ -1,0 +1,14 @@
+name = "Reykjavík University"
+country = "IS"
+website = "http://www.ru.is/"
+
+[[offers]]
+name = "Interlibrary loan (Millisafnalán)"
+category = "library"
+summary = "Books and articles borrowed from other libraries; master's and doctoral students get free loans."
+who = "Master's and doctoral students"
+how = "Send an ILL request through the Leitir.is ILL option or a library ticket."
+limits = "Master's: 5 free loans per semester, then the price list applies. Doctoral students: all loans free."
+source = "https://bokasafn.ru.is/c.php?g=1048383"
+checked = 2026-12-31
+found_by = "script"

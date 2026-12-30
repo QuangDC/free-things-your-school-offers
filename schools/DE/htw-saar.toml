@@ -1,0 +1,13 @@
+name = "htw saar"
+country = "DE"
+website = "https://www.htwsaar.de/"
+
+[[offers]]
+name = "Tickets: Saarland State Theatre and concerts"
+category = "culture"
+summary = "Free tickets for events at the Saarland State Theatre, Deutsche Radio Philharmonie and Saarbrücker Kammerkonzerte."
+who = "Students with the htw saar-Card"
+how = "Get the tickets using the htw saar-Card; details are on the linked culture page."
+source = "https://www.htwsaar.de/studium-und-lehre/im-studium/organisation/htw-card"
+checked = 2026-12-31
+found_by = "script"

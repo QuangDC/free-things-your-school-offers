@@ -1,0 +1,25 @@
+name = "GITAM"
+country = "IN"
+website = "http://www.gitam.edu/"
+
+[[offers]]
+name = "Complimentary evening doctor consultations"
+category = "health"
+summary = "Free medical consultation with a physician during evening hours, for students living in the hostels."
+who = "Hostel residents (students)"
+how = "Available in the residential campus health facilities during evening hours."
+limits = "Evening hours only."
+source = "https://www.gitam.edu/hyderabad/campus-life/residential-life"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Complimentary shuttle bus to the city"
+category = "transport"
+summary = "Free shuttle bus service from the campus to the city at scheduled times."
+who = "Hostel residents (students)"
+how = "Take the shuttle at the scheduled intervals from the residential campus."
+limits = "Runs at scheduled intervals; weekend service listed as only for certain residents."
+source = "https://www.gitam.edu/hyderabad/campus-life/residential-life"
+checked = 2026-12-31
+found_by = "script"

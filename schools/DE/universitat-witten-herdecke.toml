@@ -1,0 +1,13 @@
+name = "Universität Witten/Herdecke"
+country = "DE"
+website = "http://www.uni-wh.de/"
+
+[[offers]]
+name = "Hochschulsport (university sports programme)"
+category = "other"
+summary = "Most university sports courses, such as football, handball, yoga and dance, are free for students."
+who = "Students"
+limits = "Lecturers, staff and other sports fans pay a fee to join the courses."
+source = "https://www.uni-wh.de/campus/studierendenleben/sport"
+checked = 2026-12-31
+found_by = "script"

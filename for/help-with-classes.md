@@ -3,7 +3,7 @@
 
 **Good for:** Someone to explain a hard subject, free courses, exam practice.
 
-1036 offers · 908 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+1049 offers · 920 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -912,6 +912,11 @@
 
 - **Universidad San Francisco de Quito**: [Academic tutoring (Learning Center)](https://www.usfq.edu.ec/es/campus-life/bienestar-estudiantil) 🤖
 
+## Egypt · 2 schools
+
+- **Assiut University**: [Digilians digital training (الرواد الرقميون)](https://aun.edu.eg/student/index.php/ar/node/35569) 🤖
+- **Benha University**: [Digilians digital skills programme (الرواد الرقميون)](https://stud.bu.edu.eg/index.php?option=com_k2&view=item&id=632:digilians&Itemid=781) 🤖
+
 ## Ethiopia · 1 school
 
 - **Jigjiga University**: [Software training](https://www.jju.edu.et/eng&tech.php) 🤖
@@ -933,14 +938,17 @@
 - **Université de Strasbourg**: [French courses for international students (FLE Lansad)](https://fle-iief.unistra.fr/formations/fle-en-licence-et-master/) 🤖, [Self-access French learning (Pangloss language centre)](https://fle-iief.unistra.fr/formations/fle-en-licence-et-master/) 🤖
 - **Université Le Havre Normandie**: [French as a foreign language courses (FLE)](https://www.univ-lehavre.fr/fr/international/venir-au-havre/etudiants-internationaux/) 🤖, [French support tutoring (Tutorat de soutien en français)](https://www.univ-lehavre.fr/fr/international/venir-au-havre/etudiants-internationaux/) 🤖
 
-## Germany · 6 schools
+## Germany · 9 schools
 
+- **Evangelische Hochschule Hessen**: [Online language courses (Online-Sprachkurse)](https://www.eh-hessen.de/hochschule/einrichtungen/international-office/erasmus/studierende/auslandsstudium/) 🤖
 - **Hochschule Biberach**: [HERDT Campus All-you-can-read](https://www.hochschule-biberach.de/hochschule/einrichtungen/rechenzentrum) 🤖
 - **Hochschule Esslingen**: [Language courses (Sprachkurse)](https://www.hs-esslingen.de/internationales/wege-ins-ausland/freemover-und-kurzaufenthalte) 🤖
+- **Hochschule Fulda**: [German courses (Deutschkurse)](https://www.hs-fulda.de/international/internationale-studierende/austauschstudierende-incoming) 🤖
 - **Technical University of Munich**: [Online German courses from the Virtual University of Bavaria](https://www.sprachenzentrum.tum.de/en/sz/languages/german/)
 - **Technische Hochschule Deggendorf**: [Online courses (Virtuelle Hochschule Bayern)](https://www.th-deg.de/de/studierende/digitales-und-it-services) 🤖
 - **Technische Hochschule Ulm**: [MathWorks free online courses (Kostenlose Online-Kurse)](https://www.thu.de/studium/im-studium/it-dienste) 🤖
 - **Universität Potsdam**: [MathWorks free workshops](https://www.uni-potsdam.de/de/zim/angebote-loesungen/software-campuslizenzen/matlab) 🤖
+- **Westfälische Hochschule**: [Courses and workshops (Kurse und Workshops)](https://www.w-hs.de/studium) 🤖
 
 ## Honduras · 1 school
 
@@ -955,9 +963,10 @@
 
 - **Shobhit University, Meerut**: [Value-added courses](https://www.shobhituniversity.ac.in/programmes/sbas/msc.php) 🤖
 
-## Ireland · 2 schools
+## Ireland · 3 schools
 
 - **Griffith College**: [LinkedIn Learning](https://www.griffith.ie/offices/it-services/information-technology-training) 🤖
+- **Munster Technological University**: [Academic Learning Centre (ALC)](https://www.mtu.ie/student-services/) 🤖
 - **University of Limerick**: [LinkedIn Learning](https://www.ul.ie/brightspace/articles/sharing-linkedin-learning-content-on-your-brightspace-courses) 🤖, [Regional Writing Centre tutoring](https://ul.ie/regional-writing-centre/faqs) 🤖
 
 ## Italy · 5 schools
@@ -981,13 +990,18 @@
 
 - **American University of the Middle East**: [Tutoring Center](https://integration.aum.edu.kw/) 🤖
 
-## Malaysia · 1 school
+## Malaysia · 2 schools
 
+- **HELP University**: [Masterclasses and workshops](https://university.help.edu.my/campus-life/student-activities-clubs/) 🤖
 - **Quest International University**: [Enhanced Academic Support (EASY)](https://qiu.edu.my/students/) 🤖
 
 ## New Zealand · 1 school
 
 - **University of Canterbury**: [Academic Skills Centre advice](https://canterbury.ac.nz/support/asc) 🤖
+
+## Pakistan · 1 school
+
+- **Superior University**: [Workshops and awareness sessions](https://swc.superior.edu.pk/) 🤖
 
 ## Paraguay · 1 school
 
@@ -996,6 +1010,10 @@
 ## Peru · 1 school
 
 - **Universidad de Lima**: [MOOC courses (Cursos gratuitos MOOC)](https://www.ulima.edu.pe/educacion-ejecutiva/mooc) 🤖
+
+## Philippines · 1 school
+
+- **Mapúa University**: [Peer tutoring in graphics (Graphics Club)](https://www.mapua.edu.ph/zh/student-life/) 🤖
 
 ## Poland · 5 schools
 
@@ -1018,14 +1036,23 @@
 
 - **Pirogov Russian National Research Medical University**: [Second qualification (Программы вторых квалификаций)](https://rsmu.ru/students/cnn/dpo-students) 🤖
 
+## Saudi Arabia · 1 school
+
+- **King Abdulaziz University**: [Academic writing consultation and proofreading](https://kau.edu.sa/en/announcement/consultation-proofreading-services) 🤖
+
 ## Spain · 2 schools
 
 - **GBSB Global Business School**: [Business resources and workshops](https://www.global-business-school.org/entrepreneurship-center/) 🤖
 - **Universidad Europea de Madrid**: [AI Hub workshops (AI Hub esclusivo)](https://universidadeuropea.com/it/master-bisogni-educativi-speciali-online/) 🤖
 
-## Switzerland · 1 school
+## Switzerland · 2 schools
 
 - **EHL Hospitality Business School**: [Writing Center](https://www.ehl.edu/en/life-at-ehl/wellbeing-and-support) 🤖
+- **Universität St. Gallen (HSG)**: [Free 7-day pre-semester German course](https://www.unisg.ch/de/studium/austauschprogramm/incoming-gaststudierende/) 🤖
+
+## Türkiye · 1 school
+
+- **Yozgat Bozok University**: [Digital accessibility courses (W3C, ITU)](https://bozok.edu.tr/birim/eob/duyuru/aralik-etkinlik/59445) 🤖, [Online Turkish Sign Language courses (TİD)](https://bozok.edu.tr/birim/eob) 🤖
 
 ## Uganda · 1 school
 

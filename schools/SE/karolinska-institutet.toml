@@ -1,0 +1,25 @@
+name = "Karolinska Institutet"
+country = "SE"
+website = "https://www.ki.se/"
+
+[[offers]]
+name = "GoinGlobal"
+category = "career"
+summary = "Online platform with career guides, jobs and internships worldwide, including visa rules and salary levels by country."
+who = "KI students (with a KI email address)"
+how = "Create a free account with your KI email address"
+limits = "Over 10,000 pages of content"
+source = "https://utbildning.ki.se/student-pa-ki/stod-resurser/ki-karriarservice/karriarstod-for-studenter"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Go Monday CV, cover letter and LinkedIn review"
+category = "career"
+summary = "Job experts review your CV, cover letter or LinkedIn profile and send written feedback within 24 hours."
+who = "KI students"
+how = "Fill in the Go Monday form to get a code, then order the service on their website"
+limits = "The free offer works only once per student"
+source = "https://utbildning.ki.se/student-pa-ki/stod-resurser/ki-karriarservice/karriarstod-for-studenter/fa-hjalp-att-skapa-ett-personligt-brev-som-gor-skillnad"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,13 @@
+name = "American University of Technology"
+country = "LB"
+website = "http://www.aut.edu/"
+
+[[offers]]
+name = "TalkCampus (anonymous wellbeing app)"
+category = "health"
+summary = "Anonymous peer support and wellbeing app with chat, groups, journalling and access to a therapist."
+who = "Students with a normal student email"
+how = "Download TalkCampus and sign up with your student email"
+source = "https://www.aut.edu/aut-student-life/"
+checked = 2026-12-31
+found_by = "script"

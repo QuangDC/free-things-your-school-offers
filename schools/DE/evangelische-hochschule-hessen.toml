@@ -1,0 +1,14 @@
+name = "Evangelische Hochschule Hessen"
+country = "DE"
+website = "https://www.eh-hessen.de/"
+
+[[offers]]
+name = "Online language courses (Online-Sprachkurse)"
+category = "learning"
+summary = "Free tutored online language courses for students going abroad with Erasmus+, offered in limited numbers."
+who = "Erasmus+ participants (students going abroad)"
+how = "Ask the International Office; it chooses students based on online language test results"
+limits = "Limited number of places; chosen by language and test result"
+source = "https://www.eh-hessen.de/hochschule/einrichtungen/international-office/erasmus/studierende/auslandsstudium/"
+checked = 2026-12-31
+found_by = "script"

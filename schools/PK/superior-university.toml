@@ -1,0 +1,24 @@
+name = "Superior University"
+country = "PK"
+website = "http://www.superior.edu.pk/"
+
+[[offers]]
+name = "Well Being Centre counselling"
+category = "health"
+summary = "Confidential counselling and psychological support for students and faculty, including crisis intervention."
+who = "Enrolled students and faculty"
+how = "Book in person, online or by phone during working hours"
+limits = "Sessions are private, unless there is an immediate risk of harm."
+source = "https://swc.superior.edu.pk/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Workshops and awareness sessions"
+category = "learning"
+summary = "Workshops and awareness sessions run by the Well Being Centre for students and faculty."
+who = "Enrolled students and faculty"
+how = "Through the Well Being Centre"
+source = "https://swc.superior.edu.pk/"
+checked = 2026-12-31
+found_by = "script"
