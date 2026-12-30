@@ -3,7 +3,7 @@
 
 **Good for:** Cheap ways to have a good weekend.
 
-71 offers · 59 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+77 offers · 65 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## United States · 26 schools
 
@@ -49,14 +49,28 @@
 - **University of Leeds**: [BFI Player and Kanopy film streaming](https://library.leeds.ac.uk/news/article/1000/library/328/fresh-start-2026-at-your-libraries)
 - **University of Oxford**: [Free entry to Oxford Botanic Garden](https://www.botanic-garden.ox.ac.uk/visit-garden), [Free entry to Harcourt Arboretum](https://www.botanic-garden.ox.ac.uk/visit-arboretum), [Ashmolean ticketed exhibition: Aphrodite](https://www.ashmolean.org/exhibition/aphrodite-the-making-of-a-goddess)
 
+## Argentina · 3 schools
+
+- **Universidad Católica de Santa Fe**: [Drama workshop (Taller de Teatro)](https://www.ucsf.edu.ar/bienestar-universitario/cultura/) 🤖
+- **Universidad Nacional de La Plata**: [Student workshops (Talleres para estudiantes)](https://unlp.edu.ar/estudiantes/) 🤖
+- **Universidad Nacional de Río Negro**: [Student life activities (recreational, sport, cultural)](https://www.unrn.edu.ar/section/39/estudiantes-internacionales.html) 🤖
+
 ## Canada · 2 schools
 
 - **McGill University**: [Bookable music jam space](https://www.mcgill.ca/student-accounts/tuition-fees/fee-descriptions)
 - **University of British Columbia**: [Museum of Anthropology admission](https://moa.ubc.ca/faq/)
 
+## Chile · 1 school
+
+- **Universidad Tecnológica Metropolitana**: [Cultural workshops (Talleres culturales)](https://www.utem.cl/oferta-academica/pregrado/centro-de-orientacion-y-becas/beneficios-y-servicios-para-estudiantes-utem/) 🤖
+
 ## Denmark · 1 school
 
 - **University of Southern Denmark**: [SDU Culture Club](https://www.sdu.dk/en/students) 🤖
+
+## El Salvador · 1 school
+
+- **Universidad Salvadorena "Alberto Masferrer"**: [Arts workshops (espacios formativos gratuitos)](https://www.usam.edu.sv/experiencia) 🤖
 
 ## France · 9 schools
 
@@ -92,6 +106,10 @@
 - **Nagoya University**: [Tokugawa Art Museum free entry (徳川美術館)](https://www.nagoya-u.ac.jp/academics/campuslife/membership/index.html) 🤖
 - **Sanyo Gakuen University**: [Okayama Korakuen (岡山後楽園)](https://www.sguc.ac.jp/student/lifesupport/) 🤖, [Okayama Prefectural Museum of Art (岡山県立美術館)](https://www.sguc.ac.jp/student/lifesupport/) 🤖, [Okayama Prefectural Museum (岡山県立博物館)](https://www.sguc.ac.jp/student/lifesupport/) 🤖
 - **The University of Tokyo**: [National museums' permanent collections](https://www.u-tokyo.ac.jp/ja/students/facility/h17.html)
+
+## Peru · 1 school
+
+- **Universidad de Lima**: [Art workshops (Talleres Artísticos)](https://www.ulima.edu.pe/internacional/para-alumnos-extranjeros) 🤖
 
 ## Vietnam · 1 school
 

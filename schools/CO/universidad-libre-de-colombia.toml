@@ -1,0 +1,14 @@
+name = "Universidad Libre de Colombia"
+country = "CO"
+website = "https://www.unilibre.edu.co/"
+
+[[offers]]
+name = "Welfare services (Bienestar Universitario)"
+category = "other"
+summary = "Most university welfare services are free for students; some programmes or activities may have a small cost."
+who = "Students, including part-time students"
+how = "Contact the Bienestar Universitario department on your campus or visit the website to book."
+limits = "Some programmes or activities may have a minimal cost."
+source = "https://www.unilibre.edu.co/bienestar-universitario/"
+checked = 2026-12-31
+found_by = "script"

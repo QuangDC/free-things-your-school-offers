@@ -1,0 +1,14 @@
+name = "Universidad Panamericana"
+country = "GT"
+website = "https://www.upana.edu.gt/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Office suite with Word, Excel, PowerPoint and OneNote, free to download and usable on up to five devices."
+who = "Students with an institutional UPANA email"
+how = "Download with your institutional email account"
+limits = "Available on up to five devices; benefit lasts for life under the UPANA agreement"
+source = "https://www.upana.edu.gt/office-365/"
+checked = 2026-12-31
+found_by = "script"

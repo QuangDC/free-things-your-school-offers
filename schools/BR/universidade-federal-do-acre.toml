@@ -1,0 +1,14 @@
+name = "Universidade Federal do Acre"
+country = "BR"
+website = "http://www.ufac.br/"
+
+[[offers]]
+name = "CAPES Journal Portal (Portal da Capes)"
+category = "library"
+summary = "One of the largest collections of scientific publications in the world, available to university members at no cost."
+who = "University members, on the institution's network"
+how = "Open the Portal da Capes from any internet point inside the university"
+limits = "Free only from internet connections inside the institution"
+source = "http://www2.ufac.br/biblioteca"
+checked = 2026-12-31
+found_by = "script"

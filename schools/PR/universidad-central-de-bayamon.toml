@@ -1,0 +1,14 @@
+name = "Universidad Central de Bayamón"
+country = "PR"
+website = "http://www.ucb.edu.pr/"
+
+[[offers]]
+name = "Tutoring (Tutorías, CFAEE)"
+category = "learning"
+summary = "Regular, flexible tutoring from the learning and student success centre to help clarify class material."
+who = "Students"
+how = "Ask the CFAEE (Centro para el Fortalecimiento del Aprendizaje y el Éxito Estudiantil) for tutoring."
+limits = "Tutoring is scheduled around the student's available times."
+source = "https://ucb.edu.pr/centro-para-el-fortalecimiento-del-aprendizaje-y-el-exito-estudiantil/"
+checked = 2026-12-31
+found_by = "script"

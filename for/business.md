@@ -3,7 +3,7 @@
 
 **Good for:** Following markets and companies, learning job skills. For Excel and PowerPoint, see Papers, notes and storage.
 
-259 offers · 234 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+261 offers · 236 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -246,6 +246,11 @@
 - **the University of Lethbridge**: [LinkedIn Learning for Dhillon students](https://www.ulethbridge.ca/dhillon/linkedin-learning) 🤖
 - **University of Waterloo**: [LinkedIn Learning](https://uwaterloo.atlassian.net/wiki/spaces/ISTSERV/pages/42582769897/LinkedIn+Learning)
 - **Wilfrid Laurier University**: [Qualtrics](https://students.wlu.ca/campus-services/tech-services/software/qualtrics.html) 🤖
+
+## Dominican Republic · 2 schools
+
+- **Pontificia Universidad Católica Madre y Maestra**: [Coursera courses (student licence)](https://bienestar-estudiantil.pucmm.edu.do/servicios/beneficios-estudiantiles/) 🤖
+- **Universidad Iberoamericana**: [Canva for Education](https://www.unibe.edu.do/direccion-de-tecnologias-de-la-informacion-y-la-comunicacion-tic/) 🤖
 
 ## France · 1 school
 

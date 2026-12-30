@@ -1,0 +1,43 @@
+name = "Universidad Tecnológica Metropolitana"
+country = "CL"
+website = "http://www.utem.cl/"
+
+[[offers]]
+name = "Student health service (Servicio de Salud Estudiantil)"
+category = "health"
+summary = "Free medical and dental care for students, including general medicine and internal medicine."
+who = "Students"
+how = "Contact the student health service (SESAES) of UTEM."
+limits = "Only the specialties the service offers."
+source = "https://www.utem.cl/oferta-academica/pregrado/centro-de-orientacion-y-becas/beneficios-y-servicios-para-estudiantes-utem/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Legal advice (Asesoría jurídica)"
+category = "other"
+summary = "Free legal advice to help students solve their own personal legal problems."
+who = "Students"
+source = "https://www.utem.cl/oferta-academica/pregrado/centro-de-orientacion-y-becas/beneficios-y-servicios-para-estudiantes-utem/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Complementary diplomas (Diplomados)"
+category = "learning"
+summary = "Free complementary diplomas, such as leadership, English for professional purposes or international relations."
+who = "Regular students in semesters 3 to 8"
+how = "Apply and pass the university's selection process."
+limits = "Must be a regular student in semester 3 to 8 and pass selection."
+source = "https://www.utem.cl/oferta-academica/pregrado/centro-de-orientacion-y-becas/beneficios-y-servicios-para-estudiantes-utem/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Cultural workshops (Talleres culturales)"
+category = "culture"
+summary = "Free cultural workshops, including electric and acoustic guitar, drums, theatre, vocal technique and the choir."
+who = "Students"
+source = "https://www.utem.cl/oferta-academica/pregrado/centro-de-orientacion-y-becas/beneficios-y-servicios-para-estudiantes-utem/"
+checked = 2026-12-31
+found_by = "script"

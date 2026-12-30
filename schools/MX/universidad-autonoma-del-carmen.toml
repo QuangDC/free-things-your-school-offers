@@ -1,0 +1,14 @@
+name = "Universidad Autónoma del Carmen"
+country = "MX"
+website = "http://www.unacar.mx/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Word, PowerPoint, Excel and OneNote installed on up to 5 PCs or Macs."
+who = "Current students with a university email"
+how = "Log in to the university email at unacar.mx and open the Office365 icon."
+limits = "Only usable while the student has an active link with the university. Publisher and Access are PC only."
+source = "https://www.unacar.mx/office365/index.php"
+checked = 2026-12-31
+found_by = "script"

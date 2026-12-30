@@ -1,0 +1,12 @@
+name = "Universidad Fidélitas"
+country = "CR"
+website = "http://www.ufidelitas.ac.cr/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Microsoft Office 365 licences for students of the software engineering programme."
+who = "Students of the software development degree"
+source = "https://ufidelitas.ac.cr/carrera/ingenieria-desarrollo-software/"
+checked = 2026-12-31
+found_by = "script"

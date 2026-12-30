@@ -1,0 +1,12 @@
+name = "American University of Antigua"
+country = "AG"
+website = "http://www.auamed.org/"
+
+[[offers]]
+name = "Campus fitness center"
+category = "other"
+summary = "Campus gym with treadmills, exercise machines, yoga mats, weights, showers and changing rooms."
+who = "AUA students"
+source = "https://www.auamed.org/student-experience/studying-in-antigua/campus-life/"
+checked = 2026-12-31
+found_by = "script"

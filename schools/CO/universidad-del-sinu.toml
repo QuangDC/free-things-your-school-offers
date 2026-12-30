@@ -1,0 +1,14 @@
+name = "Universidad del Sinú"
+country = "CO"
+website = "http://www.unisinucartagena.edu.co/"
+
+[[offers]]
+name = "Psychological counselling (Asesorías Psicológicas)"
+category = "health"
+summary = "Free psychological counselling from Bienestar Universitario psychologists for life and study problems."
+who = "All members of the Unisinú community"
+how = "Use the virtual care link on the Bienestar Universitario page."
+limits = "Serious cases are referred to outside specialist mental health care."
+source = "https://unisinucartagena.edu.co/atencion-virtual-bienestar/"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,14 @@
+name = "Universidade Estadual do Oeste do Paraná"
+country = "BR"
+website = "http://www.unioeste.br/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Online Office apps (Word, PowerPoint, Excel, OneNote) plus email, calendar and SharePoint sites, provided free to the academic community."
+who = "Members of the UNIOESTE academic community"
+how = "Sign in at portal.office.com with your UNIOESTE academic email and password."
+limits = "Usable only while you are linked to the university; for individual use only; ends after graduation."
+source = "https://www.unioeste.br/portal/nti/normas-e-tutoriais/office-365"
+checked = 2026-12-31
+found_by = "script"

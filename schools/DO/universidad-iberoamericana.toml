@@ -1,0 +1,36 @@
+name = "Universidad Iberoamericana"
+country = "DO"
+website = "https://www.unibe.edu.do/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Word, Excel, PowerPoint and OneNote, free through the institutional email account."
+who = "Students and staff with an institutional account"
+how = "Register or sign in with the institutional email ending in .edu.do"
+limits = "Benefits may vary by platform and country and usually need an academic status check."
+source = "https://www.unibe.edu.do/direccion-de-tecnologias-de-la-informacion-y-la-comunicacion-tic/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "OneDrive"
+category = "storage"
+summary = "Cloud storage to save, organise and share academic documents."
+who = "Students and staff with an institutional account"
+how = "Sign in with the institutional email ending in .edu.do"
+limits = "Benefits may vary by platform and country and usually need an academic status check."
+source = "https://www.unibe.edu.do/direccion-de-tecnologias-de-la-informacion-y-la-comunicacion-tic/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Canva for Education"
+category = "software"
+summary = "Design tool with premium templates and AI features for presentations and teaching material."
+who = "Students and staff with an institutional account"
+how = "Register with the institutional email ending in .edu.do"
+limits = "Benefits may vary by platform and country and usually need an academic status check."
+source = "https://www.unibe.edu.do/direccion-de-tecnologias-de-la-informacion-y-la-comunicacion-tic/"
+checked = 2026-12-31
+found_by = "script"

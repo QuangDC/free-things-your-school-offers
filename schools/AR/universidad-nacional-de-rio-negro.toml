@@ -1,0 +1,35 @@
+name = "Universidad Nacional de Río Negro"
+country = "AR"
+website = "https://www.unrn.edu.ar/"
+
+[[offers]]
+name = "Sport activities at all campuses (Actividad Física)"
+category = "other"
+summary = "Free sport and physical activity classes, such as handball, volleyball, swimming and martial arts, at each campus."
+who = "Students, teachers and non-teaching staff"
+how = "Join the sport programme at your campus"
+limits = "Disciplines vary by campus"
+source = "https://www.unrn.edu.ar/section/19/guia-para-estudiantes.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Student life activities (recreational, sport, cultural)"
+category = "culture"
+summary = "Recreational, sport, academic and cultural activities for students, all at no cost."
+who = "Students"
+how = "Take part in the activities offered on campus"
+source = "https://www.unrn.edu.ar/section/39/estudiantes-internacionales.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Library membership and services (Bibliotecas)"
+category = "library"
+summary = "Library membership and access to library services is free for internal users."
+who = "Students, teachers, researchers and staff (internal users)"
+how = "Apply with proof of enrolment, a copy of your ID and the application form"
+limits = "Enrolment certificate must be renewed as the Students office sets"
+source = "https://www.unrn.edu.ar/section/59/bibliotecas.html"
+checked = 2026-12-31
+found_by = "script"

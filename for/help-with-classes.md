@@ -3,7 +3,7 @@
 
 **Good for:** Someone to explain a hard subject, free courses, exam practice.
 
-1012 offers · 886 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+1029 offers · 901 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -845,6 +845,11 @@
 - **University of Warwick**: [LinkedIn Learning](https://warwick.ac.uk/services/idg/learning-resources/knowledge/student-it-induction/) 🤖
 - **University of Westminster**: [LinkedIn Learning](https://www.westminster.ac.uk/current-students/studies/study-skills-and-training/digital-skills/linkedin-learning) 🤖
 
+## Argentina · 2 schools
+
+- **Universidad Juan Agustín Maza**: [Educational advisory (Asesoría Educativa Universitaria)](http://www.umaza.edu.ar/asesoria-educativa-universitaria) 🤖
+- **Universidad Nacional de Chilecito**: [Research skills workshop (Aprender a investigar)](https://www.undec.edu.ar/biblioteca/) 🤖
+
 ## Bangladesh · 1 school
 
 - **University of Liberal Arts Bangladesh**: [Drillbit](https://library.ulab.edu.bd/library_a-z/helpdesk) 🤖
@@ -852,6 +857,11 @@
 ## Belgium · 1 school
 
 - **Université Libre de Bruxelles**: [French language courses (cours de français gratuits)](https://www.ulb.be/fr/international/etudiants-internationaux) 🤖
+
+## Brazil · 2 schools
+
+- **Centro Universitário De Goiás - UNIGOIÁS**: [Digital skills course (Inclusão Digital)](https://unigoias.com.br/extensao/) 🤖
+- **UNINOVE**: [Voxy](https://www.uninove.br/beneficios-ao-aluno) 🤖
 
 ## Canada · 21 schools
 
@@ -876,6 +886,25 @@
 - **University of New Brunswick**: [Tutoring](https://www.unb.ca/crf/tutoring.html) 🤖
 - **University of Northern British Columbia**: [Academic Success Centre tutoring](https://www.unbc.ca/academic-success-centre) 🤖
 - **University of Waterloo**: [LinkedIn Learning](https://uwaterloo.atlassian.net/wiki/spaces/ISTSERV/pages/42582769897/LinkedIn+Learning), [Tutoring](https://uwaterloo.ca/students/academic-success/learning-support/tutoring) 🤖
+
+## Chile · 3 schools
+
+- **Universidad de Antofagasta**: [PACE UA tutoring (Acompañamiento PACE)](https://www.uantof.cl/prensa/pace-ua-cerro-el-ano-con-estudiantes-de-las-cohortes-2025-y-2026-en-un-encuentro-de-acompanamiento-universitario/) 🤖
+- **Universidad Mayor**: [Extra self-study courses (Curso de autoaprendizaje)](https://advance.umayor.cl/educacion-online/ingenieria-civil-informatica-plan-continuidad) 🤖
+- **Universidad Tecnológica Metropolitana**: [Complementary diplomas (Diplomados)](https://www.utem.cl/oferta-academica/pregrado/centro-de-orientacion-y-becas/beneficios-y-servicios-para-estudiantes-utem/) 🤖
+
+## Colombia · 1 school
+
+- **Universidad Piloto de Colombia**: [Adobe Educa (free Adobe courses)](https://www.unipiloto.edu.co/centro-de-servicios-de-tecnologia-citius/) 🤖
+
+## Dominican Republic · 2 schools
+
+- **Pontificia Universidad Católica Madre y Maestra**: [Coursera courses (student licence)](https://bienestar-estudiantil.pucmm.edu.do/servicios/beneficios-estudiantiles/) 🤖
+- **Universidad APEC**: [Academic follow-up (Seguimiento Académico)](https://vidaestudiantil.unapec.edu.do/bienestar_universitario.html) 🤖, [Peer tutoring (Tutorías)](https://vidaestudiantil.unapec.edu.do/bienestar_universitario.html) 🤖
+
+## Ecuador · 1 school
+
+- **Universidad San Francisco de Quito**: [Academic tutoring (Learning Center)](https://www.usfq.edu.ec/es/campus-life/bienestar-estudiantil) 🤖
 
 ## Finland · 1 school
 
@@ -902,6 +931,10 @@
 - **Technische Hochschule Deggendorf**: [Online courses (Virtuelle Hochschule Bayern)](https://www.th-deg.de/de/studierende/digitales-und-it-services) 🤖
 - **Technische Hochschule Ulm**: [MathWorks free online courses (Kostenlose Online-Kurse)](https://www.thu.de/studium/im-studium/it-dienste) 🤖
 - **Universität Potsdam**: [MathWorks free workshops](https://www.uni-potsdam.de/de/zim/angebote-loesungen/software-campuslizenzen/matlab) 🤖
+
+## Honduras · 1 school
+
+- **Universidad José Cecilio del Valle**: [Subject tutoring (Servicio de Tutorías)](https://ujcv.edu.hn/bienestar-y-desarrollo-estudiantil/) 🤖, [Development workshops (Talleres de Desarrollo)](https://ujcv.edu.hn/bienestar-y-desarrollo-estudiantil/) 🤖
 
 ## Hungary · 2 schools
 
@@ -942,6 +975,14 @@
 
 - **University of Canterbury**: [Academic Skills Centre advice](https://canterbury.ac.nz/support/asc) 🤖
 
+## Paraguay · 1 school
+
+- **Universidad Autónoma de Asunción**: [English module (Módulo de inglés gratuito)](http://www.uaa.edu.py/programas-movilidad) 🤖
+
+## Peru · 1 school
+
+- **Universidad de Lima**: [MOOC courses (Cursos gratuitos MOOC)](https://www.ulima.edu.pe/educacion-ejecutiva/mooc) 🤖
+
 ## Poland · 5 schools
 
 - **AGH University of Science and Technology**: [Sylabus e-textbooks](https://bw.imir.agh.edu.pl/) 🤖
@@ -949,6 +990,10 @@
 - **Helena Chodkowska University of Technology and Economics**: [Online courses (Bank wiedzy)](https://www.uth.edu.pl/dla-studenta/akademicki-inkubator-przedsiebiorczosci-uth) 🤖
 - **Polish-Japanese Academy of Information Technology**: [Language courses (Darmowe kursy językowe)](https://pja.edu.pl/dla-kandydata/) 🤖
 - **VIZJA University**: [CELI Italian language exam](https://vizja.pl/specjalizacja/italianistyka/) 🤖
+
+## Puerto Rico · 1 school
+
+- **Universidad Central de Bayamón**: [Tutoring (Tutorías, CFAEE)](https://ucb.edu.pr/centro-para-el-fortalecimiento-del-aprendizaje-y-el-exito-estudiantil/) 🤖
 
 ## Romania · 2 schools
 

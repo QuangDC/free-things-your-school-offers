@@ -101,6 +101,566 @@
   ]
  },
  {
+  "file": "schools/AG/american-university-of-antigua.toml",
+  "name": "American University of Antigua",
+  "country": "AG",
+  "website": "http://www.auamed.org/",
+  "offers": [
+   {
+    "name": "Campus fitness center",
+    "category": "other",
+    "summary": "Campus gym with treadmills, exercise machines, yoga mats, weights, showers and changing rooms.",
+    "who": "AUA students",
+    "source": "https://www.auamed.org/student-experience/studying-in-antigua/campus-life/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/AR/instituto-universitario-de-la-policia-federal.toml",
+  "name": "Instituto Universitario de la Policía Federal",
+  "country": "AR",
+  "website": "http://www.universidad-policial.edu.ar/",
+  "offers": [
+   {
+    "name": "Astrea Virtual",
+    "category": "library",
+    "summary": "Online portal with more than 3,300 books from the Astrea publisher on law and related fields.",
+    "who": "Students (through the IUPFA Campus Virtual)",
+    "how": "Open from the library section of the IUPFA Campus Virtual",
+    "source": "https://www.universidad-policial.edu.ar/biblioteca.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "books-library"
+    ]
+   },
+   {
+    "name": "Hammurabi Digital",
+    "category": "library",
+    "summary": "Online platform with more than 1,000 books from the Hammurabi publisher on law and related fields.",
+    "who": "Students (through the IUPFA Campus Virtual)",
+    "how": "Open from the library section of the IUPFA Campus Virtual",
+    "source": "https://www.universidad-policial.edu.ar/biblioteca.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "books-library"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/AR/universidad-catolica-de-santa-fe.toml",
+  "name": "Universidad Católica de Santa Fe",
+  "country": "AR",
+  "website": "http://www.ucsf.edu.ar/",
+  "offers": [
+   {
+    "name": "Drama workshop (Taller de Teatro)",
+    "category": "culture",
+    "summary": "Free theatre workshop with improvisation, voice and body training for the stage.",
+    "who": "Members of the university community, including students",
+    "how": "Contact the university culture office (Bienestar Universitario).",
+    "source": "https://www.ucsf.edu.ar/bienestar-universitario/cultura/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "fun-culture"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/AR/universidad-de-flores-buenos-aires.toml",
+  "name": "Universidad de Flores - Buenos Aires",
+  "country": "AR",
+  "website": "https://www.uflouniversidad.edu.ar/",
+  "offers": [
+   {
+    "name": "Club UFLO membership",
+    "category": "other",
+    "summary": "Club UFLO is free to join and gives access to member benefits such as fitness classes and health offers.",
+    "who": "University community, including students (with a university email)",
+    "how": "Log in with your @uflouniversidad email and activate a benefit from its page",
+    "limits": "Each benefit has its own activation steps",
+    "source": "https://www.uflouniversidad.edu.ar/clubuflo/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
+   },
+   {
+    "name": "BF Fitness classes (Clases gratis en BF Fitness)",
+    "category": "other",
+    "summary": "A first pack of 8 gym classes at BF Fitness at no charge.",
+    "who": "University community with a Club UFLO account",
+    "how": "Activate through the Club UFLO benefit page with your university email",
+    "limits": "Only the first pack of 8 classes is free",
+    "source": "https://www.uflouniversidad.edu.ar/clubuflo/categoria/actividad-fisica/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/AR/universidad-juan-agustin-maza.toml",
+  "name": "Universidad Juan Agustín Maza",
+  "country": "AR",
+  "website": "http://www.umaza.edu.ar/",
+  "offers": [
+   {
+    "name": "Educational advisory (Asesoría Educativa Universitaria)",
+    "category": "learning",
+    "summary": "Free support for students from enrolment to graduation: academic guidance, prevention and personal advice at every campus.",
+    "who": "Students and teachers, all years and degrees",
+    "how": "Go to the AEU office at your campus to request advice or join an activity",
+    "source": "http://www.umaza.edu.ar/asesoria-educativa-universitaria",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "help-with-classes"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/AR/universidad-nacional-de-avellaneda.toml",
+  "name": "Universidad Nacional de Avellaneda",
+  "country": "AR",
+  "website": "https://undav.edu.ar/",
+  "offers": [
+   {
+    "name": "Student SUBE bus card (Boleto Estudiantil)",
+    "category": "transport",
+    "summary": "Student SUBE card that gives free bus trips on school days.",
+    "who": "Students",
+    "how": "Apply for the SUBE Estudiantil card; requirements are set by each municipality",
+    "limits": "Free only on school days and up to 50 trips a month; not on non-school days",
+    "source": "https://undav.edu.ar/secretarias/bienestar-universitario/boleto-estudiantil",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "getting-around"
+    ]
+   },
+   {
+    "name": "Sport and recreation (Deportes y Recreación)",
+    "category": "other",
+    "summary": "Free access to many sports for the whole university community, including university teams and the student-coach role.",
+    "who": "Students, teachers, non-teaching staff and graduates",
+    "how": "Join through the university's sports area",
+    "source": "https://undav.edu.ar/secretarias/bienestar-universitario/deportes-recreacion",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/AR/universidad-nacional-de-chilecito.toml",
+  "name": "Universidad Nacional de Chilecito",
+  "country": "AR",
+  "website": "https://www.undec.edu.ar/",
+  "offers": [
+   {
+    "name": "Research skills workshop (Aprender a investigar)",
+    "category": "learning",
+    "summary": "Free 60-minute online workshop on finding, analysing and using academic information, done at your own pace.",
+    "who": "Students, teachers, non-teaching staff and graduates",
+    "how": "Take the virtual workshop during August, at your own pace",
+    "limits": "Available during August only; asynchronous",
+    "source": "https://www.undec.edu.ar/biblioteca/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "help-with-classes"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/AR/universidad-nacional-de-cordoba.toml",
+  "name": "Universidad Nacional de Córdoba",
+  "country": "AR",
+  "website": "http://www.unc.edu.ar/",
+  "offers": [
+   {
+    "name": "Medicines (Plan Remediar)",
+    "category": "health",
+    "summary": "Free generic medicines for common conditions, given out by the university health office under the national Remediar programme.",
+    "who": "Students",
+    "how": "Get a prescription from a specialist of the university Health Directorate first",
+    "limits": "Generic medicines for common conditions only; prescription needed",
+    "source": "https://www.unc.edu.ar/node/396",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/AR/universidad-nacional-de-cuyo.toml",
+  "name": "Universidad Nacional de Cuyo",
+  "country": "AR",
+  "website": "https://www.uncuyo.edu.ar/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Free Microsoft 365 Education licence with web versions of Word, Excel, PowerPoint, Outlook, Teams and more, paid for by the university.",
+    "who": "Regular students, from their first year",
+    "how": "Fill in the university's Microsoft 365 application form for your status",
+    "limits": "A1 licence: web and cloud apps only, no desktop app installs",
+    "source": "https://www.uncuyo.edu.ar/prensa/microsoft-365-education-ya-disponible-para-toda-la-comunidad-uncuyo",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/AR/universidad-nacional-de-general-sarmiento.toml",
+  "name": "Universidad Nacional de General Sarmiento",
+  "country": "AR",
+  "website": "http://www.ungs.edu.ar/",
+  "offers": [
+   {
+    "name": "Medicines and contraceptives (Programa Remediar)",
+    "category": "health",
+    "summary": "Free medicines and contraceptives from the campus general practitioner, under the national Remediar programme, with or without health insurance.",
+    "who": "Students and the university community",
+    "how": "See the general practitioner at the clinic in Modulo 7 (ground floor, campus) to get a prescription",
+    "limits": "Amounts match the length of the treatment",
+    "source": "https://www.ungs.edu.ar/bienestar/salud/medicamentos-gratuitos",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/AR/universidad-nacional-de-la-plata.toml",
+  "name": "Universidad Nacional de La Plata",
+  "country": "AR",
+  "website": "http://www.unlp.edu.ar/",
+  "offers": [
+   {
+    "name": "University canteen meals (Comedor Universitario)",
+    "category": "food",
+    "summary": "Free lunch and dinner at the university canteen for students in economic need, on weekdays and Saturdays.",
+    "who": "Students in economic vulnerability",
+    "how": "Register for the canteen benefit when the call opens.",
+    "limits": "Only for students in economic need.",
+    "source": "https://unlp.edu.ar/estudiantes/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "food"
+    ]
+   },
+   {
+    "name": "Student housing (Albergue Universitario)",
+    "category": "other",
+    "summary": "Free accommodation, meals and extra benefits for students in social and economic need.",
+    "who": "Students in vulnerable situation",
+    "how": "Apply in the open call (convocatoria) listed on the page.",
+    "limits": "Only for students in need; calls are held periodically.",
+    "source": "https://unlp.edu.ar/estudiantes/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
+   },
+   {
+    "name": "Student workshops (Talleres para estudiantes)",
+    "category": "culture",
+    "summary": "Free artistic, literary, academic and movement workshops offered each term by the student welfare office.",
+    "who": "Undergraduate students",
+    "how": "Sign up through the UNLP student page when registration is open.",
+    "limits": "Open to undergraduate students; offered each term.",
+    "source": "https://unlp.edu.ar/estudiantes/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "fun-culture"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/AR/universidad-nacional-de-mar-del-plata.toml",
+  "name": "Universidad Nacional de Mar del Plata",
+  "country": "AR",
+  "website": "http://www.mdp.edu.ar/",
+  "offers": [
+   {
+    "name": "Gender violence support (violencia de género)",
+    "category": "other",
+    "summary": "Free advice and assistance from professionals for people affected by gender violence at the university; the procedure is confidential.",
+    "who": "Affected members of the university community, including students",
+    "how": "Contact the exclusive complaints email address listed on the page.",
+    "limits": "Confidential procedure.",
+    "source": "https://www.mdp.edu.ar/index.php/gestion/secretaria-de-bienestar/54-protocolo-de-actuacion-en-caso-de-violencia-de-genero-en-la-universidad",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/AR/universidad-nacional-de-rio-cuarto.toml",
+  "name": "Universidad Nacional de Río Cuarto",
+  "country": "AR",
+  "website": "http://www.unrc.edu.ar/",
+  "offers": [
+   {
+    "name": "Library database searches (consulta a bases de datos)",
+    "category": "library",
+    "summary": "Searching the library's CD-ROM databases through the library computer network is free.",
+    "who": "Members of the university community",
+    "how": "Use the library's computer network at the central library",
+    "limits": "Database collection is old (CD-ROM era)",
+    "source": "https://www.juanfilloy.bib.unrc.edu.ar/servicios",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "books-library"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/AR/universidad-nacional-de-rio-negro.toml",
+  "name": "Universidad Nacional de Río Negro",
+  "country": "AR",
+  "website": "https://www.unrn.edu.ar/",
+  "offers": [
+   {
+    "name": "Sport activities at all campuses (Actividad Física)",
+    "category": "other",
+    "summary": "Free sport and physical activity classes, such as handball, volleyball, swimming and martial arts, at each campus.",
+    "who": "Students, teachers and non-teaching staff",
+    "how": "Join the sport programme at your campus",
+    "limits": "Disciplines vary by campus",
+    "source": "https://www.unrn.edu.ar/section/19/guia-para-estudiantes.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
+   },
+   {
+    "name": "Student life activities (recreational, sport, cultural)",
+    "category": "culture",
+    "summary": "Recreational, sport, academic and cultural activities for students, all at no cost.",
+    "who": "Students",
+    "how": "Take part in the activities offered on campus",
+    "source": "https://www.unrn.edu.ar/section/39/estudiantes-internacionales.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "fun-culture"
+    ]
+   },
+   {
+    "name": "Library membership and services (Bibliotecas)",
+    "category": "library",
+    "summary": "Library membership and access to library services is free for internal users.",
+    "who": "Students, teachers, researchers and staff (internal users)",
+    "how": "Apply with proof of enrolment, a copy of your ID and the application form",
+    "limits": "Enrolment certificate must be renewed as the Students office sets",
+    "source": "https://www.unrn.edu.ar/section/59/bibliotecas.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "books-library"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/AR/universidad-nacional-de-salta.toml",
+  "name": "Universidad Nacional de Salta",
+  "country": "AR",
+  "website": "http://www.unsa.edu.ar/",
+  "offers": [
+   {
+    "name": "Student bus pass (SAETA)",
+    "category": "transport",
+    "summary": "Free public bus pass for regular UNSa students, valid for the school year.",
+    "who": "Regular UNSa students listed in the SAETA student roster",
+    "how": "Check your DNI number on the SAETA site and renew the card at a SAETA self-service terminal",
+    "limits": "You must be on the SAETA roster and renew the card",
+    "source": "https://www.unsa.edu.ar/estudiantes/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "getting-around"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/AR/universidad-nacional-del-centro-de-la-provincia-de-buenos-aires.toml",
+  "name": "Universidad Nacional del Centro de la Provincia de Buenos Aires",
+  "country": "AR",
+  "website": "http://www.unicen.edu.ar/",
+  "offers": [
+   {
+    "name": "Student health services (Atenciones Bienestar UNICEN)",
+    "category": "health",
+    "summary": "Free medical, psychological, dental and psychopedagogical care, booked through the Atenciones Bienestar app.",
+    "who": "Students of UNICEN",
+    "how": "Book appointments through the Atenciones Bienestar UNICEN web app",
+    "limits": "Offered at the Tandil, Azul, Olavarría and Quequén campuses",
+    "source": "https://bienestar.unicen.edu.ar/tu-bienestar-a-un-click/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/AR/universidad-nacional-del-oeste.toml",
+  "name": "Universidad Nacional del Oeste",
+  "country": "AR",
+  "website": "https://uno.edu.ar/",
+  "offers": [
+   {
+    "name": "Student bus trips (Boleto Estudiantil)",
+    "category": "transport",
+    "summary": "45 free bus trips a month on the SUBE card for regular students who live far from campus.",
+    "who": "Regular undergraduate students who live more than 20 blocks from campus",
+    "how": "Apply online through the Buenos Aires Province government",
+    "limits": "45 trips a month, Monday to Saturday; only for regular students",
+    "source": "https://uno.edu.ar/estudiantes-uno/boleto-estudiantil.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "getting-around"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/AT/imc-university-of-applied-sciences-krems.toml",
   "name": "IMC University of Applied Sciences Krems",
   "country": "AT",
@@ -5517,6 +6077,344 @@
   ]
  },
  {
+  "file": "schools/BR/centro-universitario-de-goias-unigoias.toml",
+  "name": "Centro Universitário De Goiás - UNIGOIÁS",
+  "country": "BR",
+  "website": "https://unigoias.com.br/",
+  "offers": [
+   {
+    "name": "Digital skills course (Inclusão Digital)",
+    "category": "learning",
+    "summary": "Free course on Office tools (Word, Excel, PowerPoint), email and safe internet use.",
+    "who": "Enrolled students",
+    "source": "https://unigoias.com.br/extensao/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "help-with-classes"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/BR/uninove.toml",
+  "name": "UNINOVE",
+  "country": "BR",
+  "website": "https://uninove.br/",
+  "offers": [
+   {
+    "name": "Health clinic (Ambulatório Integrado de Saúde)",
+    "category": "health",
+    "summary": "Free medical and health consultations in several areas, such as psychology, nutrition, dentistry and physiotherapy.",
+    "who": "Students and the local public",
+    "how": "Book an appointment through the WhatsApp button on the clinic page.",
+    "limits": "Free care in several areas; referrals to specialists may apply.",
+    "source": "https://digital.uninove.br/ambulatorio/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "Voxy",
+    "category": "learning",
+    "summary": "Free online English course for UNINOVE students.",
+    "who": "UNINOVE students",
+    "source": "https://www.uninove.br/beneficios-ao-aluno",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "help-with-classes"
+    ]
+   },
+   {
+    "name": "Mental health care (Atendimento à Saúde Mental)",
+    "category": "health",
+    "summary": "University mental health service run by the psychology course to promote student mental health; taking part is free.",
+    "who": "University community, including students",
+    "source": "https://www.uninove.br/beneficios-ao-aluno",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/BR/universidade-de-brasilia.toml",
+  "name": "Universidade de Brasília",
+  "country": "BR",
+  "website": "http://www.unb.br/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft Office apps (Word, Excel, PowerPoint, Teams) in the cloud, given to UnB students through the university.",
+    "who": "Students of Universidade de Brasília",
+    "how": "Use your UnB institutional email; the page links a step-by-step guide.",
+    "limits": "Access lasts while you are enrolled. The news article is dated 2019.",
+    "source": "https://noticias.unb.br/estudantes-da-unb-terao-acesso-gratuito-ao-office-365/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/BR/universidade-de-fortaleza.toml",
+  "name": "Universidade de Fortaleza",
+  "country": "BR",
+  "website": "http://www.unifor.br/",
+  "offers": [
+   {
+    "name": "Educational insurance (Seguro Educacional)",
+    "category": "other",
+    "summary": "Free insurance that keeps paying tuition fees if the financial guarantor loses work, is injured or dies.",
+    "who": "Students in undergraduate, distance and postgraduate courses",
+    "limits": "Up to six monthly fees for unemployment or injury; short courses only if up to six months.",
+    "source": "https://unifor.br/web/guest/alunos",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/BR/universidade-de-mogi-das-cruzes.toml",
+  "name": "Universidade de Mogi das Cruzes",
+  "country": "BR",
+  "website": "https://www.umc.br/",
+  "offers": [
+   {
+    "name": "Periódicos CAPES",
+    "category": "library",
+    "summary": "CAPES journal portal giving full texts from over 48,000 journal titles and access to more than 130 databases.",
+    "who": "Students, researchers and staff",
+    "how": "On campus it works from university IP addresses; off campus, log in via CAFe",
+    "limits": "Off-campus access requires a CAFe login",
+    "source": "https://www.umc.br/bibliotecas-virtuais/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "books-library"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/BR/universidade-do-estado-de-santa-catarina.toml",
+  "name": "Universidade do Estado de Santa Catarina",
+  "country": "BR",
+  "website": "http://www.udesc.br/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Free Microsoft Office suite (Word, Excel, PowerPoint, Outlook and more) for students to install on personal computers.",
+    "who": "Students (undergraduate and postgraduate) enrolled and active in SIGA",
+    "how": "Log in at office.udesc.br with your institutional account and click Install Office.",
+    "limits": "Up to 5 personal computers (Windows or Mac); licence lasts only while you are enrolled.",
+    "source": "https://www.udesc.br/sistemas/office365",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/BR/universidade-estadual-do-ceara.toml",
+  "name": "Universidade Estadual do Ceará",
+  "country": "BR",
+  "website": "http://www.uece.br/",
+  "offers": [
+   {
+    "name": "University restaurant meal (Restaurante Universitário)",
+    "category": "food",
+    "summary": "Undergraduate students registered in CadFECOP get free meals at the university restaurant.",
+    "who": "Undergraduate students registered in CadFECOP",
+    "source": "https://www.uece.br/espaco-do-aluno/restaurante-universitario/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "food"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/BR/universidade-estadual-do-oeste-do-parana.toml",
+  "name": "Universidade Estadual do Oeste do Paraná",
+  "country": "BR",
+  "website": "http://www.unioeste.br/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Online Office apps (Word, PowerPoint, Excel, OneNote) plus email, calendar and SharePoint sites, provided free to the academic community.",
+    "who": "Members of the UNIOESTE academic community",
+    "how": "Sign in at portal.office.com with your UNIOESTE academic email and password.",
+    "limits": "Usable only while you are linked to the university; for individual use only; ends after graduation.",
+    "source": "https://www.unioeste.br/portal/nti/normas-e-tutoriais/office-365",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/BR/universidade-federal-de-ouro-preto.toml",
+  "name": "Universidade Federal de Ouro Preto",
+  "country": "BR",
+  "website": "http://www.ufop.br/",
+  "offers": [
+   {
+    "name": "Sanitary pads (absorventes)",
+    "category": "health",
+    "summary": "Free menstrual pads given out to enrolled students as part of a menstrual health program.",
+    "who": "Enrolled students who menstruate",
+    "how": "Sign up through the electronic form linked from the UFOP news page",
+    "limits": "Priority for students in Prace aid categories A, B, C and D",
+    "source": "https://www.ufop.br/noticias/assistencia-estudantil/ufop-lanca-programa-ciclo-saudavel-cuidado-e-dignidade-menstrual",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/BR/universidade-federal-do-acre.toml",
+  "name": "Universidade Federal do Acre",
+  "country": "BR",
+  "website": "http://www.ufac.br/",
+  "offers": [
+   {
+    "name": "CAPES Journal Portal (Portal da Capes)",
+    "category": "library",
+    "summary": "One of the largest collections of scientific publications in the world, available to university members at no cost.",
+    "who": "University members, on the institution's network",
+    "how": "Open the Portal da Capes from any internet point inside the university",
+    "limits": "Free only from internet connections inside the institution",
+    "source": "http://www2.ufac.br/biblioteca",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "books-library"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/BR/universidade-federal-do-estado-do-rio-de-janeiro-unirio.toml",
+  "name": "Universidade Federal do Estado do Rio de Janeiro (UNIRIO)",
+  "country": "BR",
+  "website": "http://www.unirio.br/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Cloud version of Office 365 for Education, with apps such as Word, PowerPoint and Skype, usable for free.",
+    "who": "Students with a @edu.unirio.br email account",
+    "how": "Register your @edu.unirio.br email on Microsoft's education Office page",
+    "limits": "Cloud/web use through the university email account",
+    "source": "https://www.unirio.br/dtic/manuais/como-criar-uma-conta-no-office-365-web",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/BR/universidade-federal-do-rio-de-janeiro.toml",
+  "name": "Universidade Federal do Rio de Janeiro",
+  "country": "BR",
+  "website": "http://www.ufrj.br/",
+  "offers": [
+   {
+    "name": "University restaurant meals (Auxílio Alimentação)",
+    "category": "food",
+    "summary": "Free meals at UFRJ university restaurants under the student assistance programme.",
+    "who": "Students in the UFRJ student assistance programme",
+    "how": "Apply through UFRJ student assistance (assistência estudantil).",
+    "source": "https://ufrj.br/ensino-e-pesquisa/assistencia-estudantil/beneficios-atuais/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "food"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/BR/university-of-sao-paulo.toml",
   "name": "University of São Paulo",
   "local_name": "Universidade de São Paulo",
@@ -9254,6 +10152,314 @@
   ]
  },
  {
+  "file": "schools/CL/universidad-academia-de-humanismo-cristiano.toml",
+  "name": "Universidad Academia de Humanismo Cristiano",
+  "country": "CL",
+  "website": "https://www.academia.cl/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Students can download Excel, Word and other Office tools for free on their own devices.",
+    "who": "Students",
+    "how": "Log in to the student mail with your assigned account and open the Office 365 apps",
+    "source": "https://www.academia.cl/servicios-al-estudiante/correo-electronico-institucional-y-uso-de-teams/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/CL/universidad-de-antofagasta.toml",
+  "name": "Universidad de Antofagasta",
+  "country": "CL",
+  "website": "http://www.uantof.cl/",
+  "offers": [
+   {
+    "name": "PACE UA tutoring (Acompañamiento PACE)",
+    "category": "learning",
+    "summary": "Free tutors and psychopedagogues who help students adapt to university life and their studies.",
+    "who": "Students in the PACE programme cohorts",
+    "how": "Join through the PACE UA programme at the university.",
+    "source": "https://www.uantof.cl/prensa/pace-ua-cerro-el-ano-con-estudiantes-de-las-cohortes-2025-y-2026-en-un-encuentro-de-acompanamiento-universitario/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "help-with-classes"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/CL/universidad-de-chile.toml",
+  "name": "Universidad de Chile",
+  "country": "CL",
+  "website": "http://www.uchile.cl/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft Office 365 that students can install on their personal computers and mobile devices at no cost.",
+    "who": "Students and staff with an active Universidad de Chile link",
+    "how": "Use your Cuenta UChile to install it on personal devices",
+    "limits": "Up to 5 devices (Windows or macOS, plus mobile). Former students and alumni cannot use it.",
+    "source": "https://vti.uchile.cl/software-y-aplicaciones/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/CL/universidad-de-los-andes-chile.toml",
+  "name": "Universidad de los Andes, Chile",
+  "country": "CL",
+  "website": "http://www.uandes.cl/",
+  "offers": [
+   {
+    "name": "Student accident insurance (Seguro de Accidente Escolar)",
+    "category": "health",
+    "summary": "Law-based student accident insurance giving free medical care in public facilities after accidents on campus or on the commute.",
+    "who": "Students (covered by law)",
+    "how": "Tell your career's academic coordinator",
+    "limits": "Covers accidents at the university or on the trip between home and campus",
+    "source": "https://www.uandes.cl/informacion-general/accidentes/estudiantes/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "Psychological counselling (Orientaciones Psicológicas)",
+    "category": "health",
+    "summary": "Four free psychological counselling sessions to clarify difficulties and get a safe space to talk.",
+    "who": "Students",
+    "how": "Book through the Banner student portal, Bienestar section",
+    "limits": "Four sessions only; referrals afterwards are at other rates",
+    "source": "https://www.uandes.cl/universidad/campus/campus-saludable/orientaciones-psicologicas/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/CL/universidad-de-talca.toml",
+  "name": "Universidad de Talca",
+  "country": "CL",
+  "website": "http://www.utalca.cl/",
+  "offers": [
+   {
+    "name": "Nursing and psychology care (Salud Estudiantil)",
+    "category": "health",
+    "summary": "Nursing and psychology appointments are free for undergraduate students; other services have reduced prices.",
+    "who": "Undergraduate students",
+    "how": "Through the Dirección de Salud del Estudiante (DSE)",
+    "limits": "Hybrid format; other services are not free",
+    "source": "https://www.utalca.cl/it/experiencia-utalca/salud-estudiantil/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/CL/universidad-de-tarapaca.toml",
+  "name": "Universidad de Tarapacá",
+  "country": "CL",
+  "website": "http://www.uta.cl/",
+  "offers": [
+   {
+    "name": "Sports tournaments and workshops (DAE Deportes)",
+    "category": "other",
+    "summary": "Free sports tournaments, workshops and events for the student community, held at different times of the day.",
+    "who": "Student community",
+    "limits": "Internal tournaments run all year.",
+    "source": "https://webdae.uta.cl",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
+   },
+   {
+    "name": "Campus shuttle buses (Buses de Acercamiento)",
+    "category": "transport",
+    "summary": "Free buses that carry students from their homes to the campuses.",
+    "who": "Students",
+    "limits": "Runs according to the academic calendar.",
+    "source": "https://webdae.uta.cl",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "getting-around"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/CL/universidad-mayor.toml",
+  "name": "Universidad Mayor",
+  "country": "CL",
+  "website": "http://www.umayor.cl/",
+  "offers": [
+   {
+    "name": "Campus shuttle bus (Campus Huechuraba)",
+    "category": "transport",
+    "summary": "Free university bus to the Huechuraba campus, which also serves the schools for trips.",
+    "who": "Students",
+    "how": "Requests for trips are made through your school (Escuela).",
+    "limits": "Transport for activities must be requested through the student's school.",
+    "source": "https://www.umayor.cl/um/servicios-estudiantiles/Buses",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "getting-around"
+    ]
+   },
+   {
+    "name": "Extra self-study courses (Curso de autoaprendizaje)",
+    "category": "learning",
+    "summary": "Extra self-study courses at no cost for students of this online civil informatics degree plan.",
+    "who": "Students in this online civil informatics plan",
+    "how": "Browse the courses listed on the programme page.",
+    "limits": "Only for this online degree plan.",
+    "source": "https://advance.umayor.cl/educacion-online/ingenieria-civil-informatica-plan-continuidad",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "help-with-classes"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/CL/universidad-tecnologica-metropolitana.toml",
+  "name": "Universidad Tecnológica Metropolitana",
+  "country": "CL",
+  "website": "http://www.utem.cl/",
+  "offers": [
+   {
+    "name": "Student health service (Servicio de Salud Estudiantil)",
+    "category": "health",
+    "summary": "Free medical and dental care for students, including general medicine and internal medicine.",
+    "who": "Students",
+    "how": "Contact the student health service (SESAES) of UTEM.",
+    "limits": "Only the specialties the service offers.",
+    "source": "https://www.utem.cl/oferta-academica/pregrado/centro-de-orientacion-y-becas/beneficios-y-servicios-para-estudiantes-utem/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "Legal advice (Asesoría jurídica)",
+    "category": "other",
+    "summary": "Free legal advice to help students solve their own personal legal problems.",
+    "who": "Students",
+    "source": "https://www.utem.cl/oferta-academica/pregrado/centro-de-orientacion-y-becas/beneficios-y-servicios-para-estudiantes-utem/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "legal-tax-money"
+    ]
+   },
+   {
+    "name": "Complementary diplomas (Diplomados)",
+    "category": "learning",
+    "summary": "Free complementary diplomas, such as leadership, English for professional purposes or international relations.",
+    "who": "Regular students in semesters 3 to 8",
+    "how": "Apply and pass the university's selection process.",
+    "limits": "Must be a regular student in semester 3 to 8 and pass selection.",
+    "source": "https://www.utem.cl/oferta-academica/pregrado/centro-de-orientacion-y-becas/beneficios-y-servicios-para-estudiantes-utem/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "help-with-classes"
+    ]
+   },
+   {
+    "name": "Cultural workshops (Talleres culturales)",
+    "category": "culture",
+    "summary": "Free cultural workshops, including electric and acoustic guitar, drums, theatre, vocal technique and the choir.",
+    "who": "Students",
+    "source": "https://www.utem.cl/oferta-academica/pregrado/centro-de-orientacion-y-becas/beneficios-y-servicios-para-estudiantes-utem/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "fun-culture"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/CN/anhui-university-of-finance-and-economics.toml",
   "name": "Anhui University of Finance and Economics",
   "country": "CN",
@@ -9858,6 +11064,186 @@
     },
     "groups": [
      "other"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/CO/universidad-catolica-del-norte.toml",
+  "name": "Universidad Católica del Norte",
+  "country": "CO",
+  "website": "http://www.ucn.edu.co/",
+  "offers": [
+   {
+    "name": "Azure Dev Tools for Teaching",
+    "category": "software",
+    "summary": "Free licensed Microsoft developer tools and software for students, downloaded from one online portal.",
+    "who": "Students (also facilitators and staff)",
+    "how": "Register at azureforeducation.microsoft.com/devtools, then download from the Software section.",
+    "source": "https://ucn.edu.co/centros-y-servicios/estudiantes/alianza-academica-microsoft/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "computing"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/CO/universidad-del-sinu.toml",
+  "name": "Universidad del Sinú",
+  "country": "CO",
+  "website": "http://www.unisinucartagena.edu.co/",
+  "offers": [
+   {
+    "name": "Psychological counselling (Asesorías Psicológicas)",
+    "category": "health",
+    "summary": "Free psychological counselling from Bienestar Universitario psychologists for life and study problems.",
+    "who": "All members of the Unisinú community",
+    "how": "Use the virtual care link on the Bienestar Universitario page.",
+    "limits": "Serious cases are referred to outside specialist mental health care.",
+    "source": "https://unisinucartagena.edu.co/atencion-virtual-bienestar/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/CO/universidad-libre-de-colombia.toml",
+  "name": "Universidad Libre de Colombia",
+  "country": "CO",
+  "website": "https://www.unilibre.edu.co/",
+  "offers": [
+   {
+    "name": "Welfare services (Bienestar Universitario)",
+    "category": "other",
+    "summary": "Most university welfare services are free for students; some programmes or activities may have a small cost.",
+    "who": "Students, including part-time students",
+    "how": "Contact the Bienestar Universitario department on your campus or visit the website to book.",
+    "limits": "Some programmes or activities may have a minimal cost.",
+    "source": "https://www.unilibre.edu.co/bienestar-universitario/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/CO/universidad-piloto-de-colombia.toml",
+  "name": "Universidad Piloto de Colombia",
+  "country": "CO",
+  "website": "http://www.unipiloto.edu.co/",
+  "offers": [
+   {
+    "name": "Adobe Educa (free Adobe courses)",
+    "category": "learning",
+    "summary": "Free Adobe courses on the Adobe Educa platform, with certificates from Adobe on completion.",
+    "who": "Active students, teachers and staff",
+    "how": "Use the Adobe Educa manual linked on the page to sign up.",
+    "limits": "Courses run on a separate platform; certificates come after finishing the activities.",
+    "source": "https://www.unipiloto.edu.co/centro-de-servicios-de-tecnologia-citius/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "design-media",
+     "help-with-classes"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/CO/universidad-pontificia-bolivariana.toml",
+  "name": "Universidad Pontificia Bolivariana",
+  "country": "CO",
+  "website": "http://www.upb.edu.co/",
+  "offers": [
+   {
+    "name": "Psychosocial support (Acompañamiento psicosocial)",
+    "category": "health",
+    "summary": "Psychosocial support for students, offered free of charge.",
+    "who": "Undergraduate and postgraduate students, and applicants",
+    "how": "Contact bienestaruniversitario.med@upb.edu.co",
+    "limits": "Free in virtual mode; costs will be reviewed when in-person service resumes.",
+    "source": "https://upb.edu.co/apoyo-financiero/acompanamiento-psicosocial-para-estudiantes",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/CR/universidad-fidelitas.toml",
+  "name": "Universidad Fidélitas",
+  "country": "CR",
+  "website": "http://www.ufidelitas.ac.cr/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Free Microsoft Office 365 licences for students of the software engineering programme.",
+    "who": "Students of the software development degree",
+    "source": "https://ufidelitas.ac.cr/carrera/ingenieria-desarrollo-software/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/CR/university-for-peace.toml",
+  "name": "University for Peace",
+  "country": "CR",
+  "website": "http://www.upeace.org/",
+  "offers": [
+   {
+    "name": "Campus medical visit (Visita medica nel campus)",
+    "category": "health",
+    "summary": "Campus medical visit with the campus doctor, including urgent care, vaccine information and sutures, at no cost.",
+    "who": "Students",
+    "how": "Book an appointment at the campus medical service.",
+    "limits": "Prescribed medicines and lab tests outside the campus service are paid by the student. Not for relatives or friends.",
+    "source": "https://upeace.org/it/health-services/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -11228,6 +12614,222 @@
     },
     "groups": [
      "job-hunting"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/DO/pontificia-universidad-catolica-madre-y-maestra.toml",
+  "name": "Pontificia Universidad Católica Madre y Maestra",
+  "country": "DO",
+  "website": "http://www.pucmm.edu.do/",
+  "offers": [
+   {
+    "name": "Coursera courses (student licence)",
+    "category": "learning",
+    "summary": "Free access to Coursera courses through a special licence for PUCMM students.",
+    "who": "Students",
+    "source": "https://bienestar-estudiantil.pucmm.edu.do/servicios/beneficios-estudiantiles/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "business",
+     "help-with-classes"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/DO/universidad-apec.toml",
+  "name": "Universidad APEC",
+  "country": "DO",
+  "website": "http://www.unapec.edu.do/",
+  "offers": [
+   {
+    "name": "Academic follow-up (Seguimiento Académico)",
+    "category": "learning",
+    "summary": "Free follow-up programme for students at academic risk, with study-skills support to help them get back on track.",
+    "who": "Students at academic risk",
+    "how": "Contact Bienestar Universitario, or wait for the institutional email they send to at-risk students",
+    "source": "https://vidaestudiantil.unapec.edu.do/bienestar_universitario.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "help-with-classes"
+    ]
+   },
+   {
+    "name": "Peer tutoring (Tutorías)",
+    "category": "learning",
+    "summary": "Free academic tutoring and reinforcement classes given by scholarship students who act as tutors in subjects students find hard.",
+    "who": "Students with difficulties in their subjects",
+    "how": "Go to the Dirección de Bienestar Universitario to access the programme",
+    "source": "https://vidaestudiantil.unapec.edu.do/bienestar_universitario.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "help-with-classes"
+    ]
+   },
+   {
+    "name": "University medical clinic (Dispensario médico)",
+    "category": "health",
+    "summary": "Free medical service on each campus for preventive care, first aid, and referral to specialists for complex cases.",
+    "who": "Students, teachers and staff",
+    "how": "Visit the dispensary at your campus during its opening hours",
+    "limits": "Complex cases are referred to specialists",
+    "source": "https://vidaestudiantil.unapec.edu.do/bienestar_universitario.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/DO/universidad-iberoamericana.toml",
+  "name": "Universidad Iberoamericana",
+  "country": "DO",
+  "website": "https://www.unibe.edu.do/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Word, Excel, PowerPoint and OneNote, free through the institutional email account.",
+    "who": "Students and staff with an institutional account",
+    "how": "Register or sign in with the institutional email ending in .edu.do",
+    "limits": "Benefits may vary by platform and country and usually need an academic status check.",
+    "source": "https://www.unibe.edu.do/direccion-de-tecnologias-de-la-informacion-y-la-comunicacion-tic/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "OneDrive",
+    "category": "storage",
+    "summary": "Cloud storage to save, organise and share academic documents.",
+    "who": "Students and staff with an institutional account",
+    "how": "Sign in with the institutional email ending in .edu.do",
+    "limits": "Benefits may vary by platform and country and usually need an academic status check.",
+    "source": "https://www.unibe.edu.do/direccion-de-tecnologias-de-la-informacion-y-la-comunicacion-tic/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Canva for Education",
+    "category": "software",
+    "summary": "Design tool with premium templates and AI features for presentations and teaching material.",
+    "who": "Students and staff with an institutional account",
+    "how": "Register with the institutional email ending in .edu.do",
+    "limits": "Benefits may vary by platform and country and usually need an academic status check.",
+    "source": "https://www.unibe.edu.do/direccion-de-tecnologias-de-la-informacion-y-la-comunicacion-tic/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "design-media",
+     "business"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/EC/universidad-san-francisco-de-quito.toml",
+  "name": "Universidad San Francisco de Quito",
+  "country": "EC",
+  "website": "http://www.usfq.edu.ec/",
+  "offers": [
+   {
+    "name": "Psychological counselling (Consejería Psicológica)",
+    "category": "health",
+    "summary": "Free, confidential counselling sessions with a psychologist for stress, anxiety and other student concerns.",
+    "who": "Active undergraduate and postgraduate students",
+    "how": "Book an appointment through the counselling department",
+    "limits": "Short-term support, about one hour per session; not a replacement for long psychotherapy",
+    "source": "https://www.usfq.edu.ec/es/campus-life/bienestar-estudiantil/acompanamiento-psicologico",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "Academic tutoring (Learning Center)",
+    "category": "learning",
+    "summary": "Free academic tutoring to help USFQ students review course content, clear doubts and practise.",
+    "who": "USFQ students",
+    "how": "Contact the Learning Center",
+    "source": "https://www.usfq.edu.ec/es/campus-life/bienestar-estudiantil",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "help-with-classes"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/EC/universidad-tecnica-de-babahoyo.toml",
+  "name": "Universidad Técnica de Babahoyo",
+  "country": "EC",
+  "website": "http://www.utb.edu.ec/",
+  "offers": [
+   {
+    "name": "Student welfare services (Bienestar Universitario)",
+    "category": "other",
+    "summary": "Free health care, psychopedagogical guidance and social work to help students stay in university.",
+    "who": "Students of the university community",
+    "how": "Contact Bienestar Universitario at the Babahoyo campus or the FACIAG and Quevedo extensions.",
+    "source": "http://vice-academico.utb.edu.ec/bienestar_universitario",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
     ]
    }
   ]
@@ -20286,6 +21888,32 @@
   ]
  },
  {
+  "file": "schools/GP/universite-des-antilles.toml",
+  "name": "Université des Antilles",
+  "country": "GP",
+  "website": "http://www.univ-antilles.fr/",
+  "offers": [
+   {
+    "name": "Student health service consultations (SSE)",
+    "category": "health",
+    "summary": "Free, confidential medical and listening consultations at the student health service, with or without an appointment.",
+    "who": "Students of the Université des Antilles and partner institutions",
+    "how": "Walk in or book an appointment through the SSE page",
+    "limits": "Available on the Guadeloupe and Martinique campuses",
+    "source": "https://www.univ-antilles.fr/service-de-sante-etudiante-sse",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/GR/agricultural-university-of-athens.toml",
   "name": "Agricultural University of Athens",
   "country": "GR",
@@ -20600,6 +22228,32 @@
   ]
  },
  {
+  "file": "schools/GT/universidad-panamericana.toml",
+  "name": "Universidad Panamericana",
+  "country": "GT",
+  "website": "https://www.upana.edu.gt/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Office suite with Word, Excel, PowerPoint and OneNote, free to download and usable on up to five devices.",
+    "who": "Students with an institutional UPANA email",
+    "how": "Download with your institutional email account",
+    "limits": "Available on up to five devices; benefit lasts for life under the UPANA agreement",
+    "source": "https://www.upana.edu.gt/office-365/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/HK/hong-kong-baptist-university.toml",
   "name": "Hong Kong Baptist University",
   "country": "HK",
@@ -20753,6 +22407,74 @@
   ]
  },
  {
+  "file": "schools/HN/universidad-jose-cecilio-del-valle.toml",
+  "name": "Universidad José Cecilio del Valle",
+  "country": "HN",
+  "website": "http://www.ujcv.edu.hn/",
+  "offers": [
+   {
+    "name": "Subject tutoring (Servicio de Tutorías)",
+    "category": "learning",
+    "summary": "Tutor help in the subjects a student finds hardest, at no cost.",
+    "who": "Students",
+    "limits": "Students who failed a subject need at least 2 tutoring sessions a week.",
+    "source": "https://ujcv.edu.hn/bienestar-y-desarrollo-estudiantil/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "help-with-classes"
+    ]
+   },
+   {
+    "name": "Development workshops (Talleres de Desarrollo)",
+    "category": "learning",
+    "summary": "Personal and academic development workshops that help keep and improve study results.",
+    "who": "Students",
+    "limits": "Sign-up is free; a diploma is given for taking part.",
+    "source": "https://ujcv.edu.hn/bienestar-y-desarrollo-estudiantil/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "help-with-classes"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/HN/universidad-nacional-autonoma-de-honduras.toml",
+  "name": "Universidad Nacional Autónoma de Honduras",
+  "country": "HN",
+  "website": "http://www.unah.edu.hn/",
+  "offers": [
+   {
+    "name": "Student bus (Mi Bienestar UNAH)",
+    "category": "transport",
+    "summary": "University students can ride the bus free of charge by showing their student card and Forma 03.",
+    "who": "University students with a student card",
+    "how": "Show your student card and Forma 03 when boarding",
+    "limits": "Standing passengers are not allowed on the bus",
+    "source": "https://www.unah.edu.hn/mibienestarunah/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "getting-around"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/HR/university-of-rijeka.toml",
   "name": "University of Rijeka",
   "country": "HR",
@@ -20773,6 +22495,31 @@
     },
     "groups": [
      "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/HT/universite-d-etat-d-haiti.toml",
+  "name": "Université d'Etat d'Haiti",
+  "country": "HT",
+  "website": "http://www.ueh.edu.ht/",
+  "offers": [
+   {
+    "name": "Printing and copying (reprographie)",
+    "category": "printing",
+    "summary": "Students get free printing and photocopying through the CIRE_UEH service for their academic work.",
+    "who": "Students",
+    "how": "Use the CIRE_UEH service on campus",
+    "source": "https://www.ueh.edu.ht:443/pages/vie-etudiante",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "printing"
     ]
    }
   ]
@@ -22922,6 +24669,32 @@
     "who": "All students of the University of Urbino",
     "how": "Contact the service using the contacts on the page",
     "source": "https://www.uniurb.it/studiaconnoi/futuri-studenti/orientarsi-e-scegliere/counseling-e-sostegno-psicologico",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JM/university-of-technology-jamaica.toml",
+  "name": "University of Technology, Jamaica",
+  "country": "JM",
+  "website": "http://www.utech.edu.jm/",
+  "offers": [
+   {
+    "name": "Short-term counselling (Counselling Unit)",
+    "category": "health",
+    "summary": "Free short-term one-on-one supportive psychotherapy from the Counselling Unit team of licensed counsellors and psychologists.",
+    "who": "All students",
+    "how": "Schedule by phone: (876) 940-1621 ext. 2717",
+    "limits": "Short-term support only; Western Campus counsellor available Mon-Fri 8am-4pm by Zoom or phone",
+    "source": "https://www.utech.edu.jm/campus-life/medical-centre/counselling-unit/",
     "checked": "2026-12-31",
     "found_by": "script",
     "link": {
@@ -26728,6 +28501,136 @@
   ]
  },
  {
+  "file": "schools/MX/universidad-autonoma-del-carmen.toml",
+  "name": "Universidad Autónoma del Carmen",
+  "country": "MX",
+  "website": "http://www.unacar.mx/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Word, PowerPoint, Excel and OneNote installed on up to 5 PCs or Macs.",
+    "who": "Current students with a university email",
+    "how": "Log in to the university email at unacar.mx and open the Office365 icon.",
+    "limits": "Only usable while the student has an active link with the university. Publisher and Access are PC only.",
+    "source": "https://www.unacar.mx/office365/index.php",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/MX/universidad-intercontinental.toml",
+  "name": "Universidad Intercontinental",
+  "country": "MX",
+  "website": "https://www.uic.mx/",
+  "offers": [
+   {
+    "name": "MemoQ",
+    "category": "software",
+    "summary": "Professional translation software (computer-assisted translation) licensed free for practice work.",
+    "who": "Students of the on-site Translation, Localization and Interpretation degree",
+    "how": "Available in the on-site programme during your practice",
+    "limits": "For practice work; on-site programme only",
+    "source": "https://uic.mx/licenciaturas/traduccion-localizacion-e-interpretacion/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
+   },
+   {
+    "name": "Wordfast Pro",
+    "category": "software",
+    "summary": "Professional translation software (computer-assisted translation) licensed free for practice work.",
+    "who": "Students of the on-site Translation, Localization and Interpretation degree",
+    "how": "Available in the on-site programme during your practice",
+    "limits": "For practice work; on-site programme only",
+    "source": "https://uic.mx/licenciaturas/traduccion-localizacion-e-interpretacion/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
+   },
+   {
+    "name": "XTRF",
+    "category": "software",
+    "summary": "Project management software for translation agencies, licensed free for practice work.",
+    "who": "Students of the on-site Translation, Localization and Interpretation degree",
+    "how": "Available in the on-site programme during your practice",
+    "limits": "For practice work; on-site programme only",
+    "source": "https://uic.mx/licenciaturas/traduccion-localizacion-e-interpretacion/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/MX/universidad-la-concordia.toml",
+  "name": "Universidad la Concordia",
+  "country": "MX",
+  "website": "http://www.universidadlaconcordia.edu.mx/",
+  "offers": [
+   {
+    "name": "Wolfram Alpha",
+    "category": "ai",
+    "summary": "AI platform for solving problems in maths, science and technology, provided through the free virtual labs.",
+    "who": "Students of the Aliat Universidades network, including La Concordia",
+    "how": "Access through the school's virtual labs page",
+    "source": "https://www.universidadlaconcordia.edu.mx/laboratorios-virtuales",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "ai-tools"
+    ]
+   },
+   {
+    "name": "Mathematica",
+    "category": "software",
+    "summary": "Programming language for advanced maths, visualisations and statistics, provided through the free virtual labs.",
+    "who": "Students of the Aliat Universidades network, including La Concordia",
+    "how": "Access through the school's virtual labs page",
+    "source": "https://www.universidadlaconcordia.edu.mx/laboratorios-virtuales",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "science-maths-data"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/MY/albukhary-international-university.toml",
   "name": "Albukhary International University",
   "country": "MY",
@@ -27088,6 +28991,31 @@
     },
     "groups": [
      "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/NI/universidad-nicaraguense-de-ciencia-y-tecnologia.toml",
+  "name": "Universidad Nicaragüense de Ciencia y Tecnología",
+  "country": "NI",
+  "website": "http://www.ucyt.edu.ni/",
+  "offers": [
+   {
+    "name": "ELibro digital library",
+    "category": "library",
+    "summary": "Digital library with over 180,000 e-books, journals and articles, readable offline in the app.",
+    "who": "Active UCYT students",
+    "how": "Open the Biblioteca Virtual page of UCYT and use the repository link.",
+    "source": "https://www.ucyt.edu.ni/bienestar-universitario/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "books-library"
     ]
    }
   ]
@@ -27899,6 +29827,170 @@
   ]
  },
  {
+  "file": "schools/PE/universidad-de-lima.toml",
+  "name": "Universidad de Lima",
+  "country": "PE",
+  "website": "http://www.ulima.edu.pe/",
+  "offers": [
+   {
+    "name": "MOOC courses (Cursos gratuitos MOOC)",
+    "category": "learning",
+    "summary": "Free online open courses (MOOC) on subjects such as financial accounting for non-specialists.",
+    "who": "Students from the 7th cycle onward, and alumni",
+    "how": "Browse the MOOC page and sign up for a course",
+    "source": "https://www.ulima.edu.pe/educacion-ejecutiva/mooc",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "help-with-classes"
+    ]
+   },
+   {
+    "name": "Art workshops (Talleres Artísticos)",
+    "category": "culture",
+    "summary": "Free art workshops taught by qualified teachers through the Department of Artistic Activities.",
+    "who": "Students and graduates of Universidad de Lima",
+    "how": "Sign up through the Department of Artistic Activities",
+    "source": "https://www.ulima.edu.pe/internacional/para-alumnos-extranjeros",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "design-media",
+     "fun-culture"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/PE/universidad-privada-antenor-orrego.toml",
+  "name": "Universidad Privada Antenor Orrego",
+  "country": "PE",
+  "website": "http://www.upao.edu.pe/",
+  "offers": [
+   {
+    "name": "Lab tests for new students (Análisis gratuitos)",
+    "category": "health",
+    "summary": "Free clinical lab tests for newly admitted students at the campus clinical lab.",
+    "who": "Newly admitted students",
+    "how": "Go to the campus clinical laboratory",
+    "limits": "Compulsory for new students",
+    "source": "https://upao.edu.pe/pregrado/bienestar-universitario/servicios-de-salud/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "Medicines (Botiquín Universitario)",
+    "category": "health",
+    "summary": "The campus first-aid kit gives students medicines free of charge when a doctor prescribes them.",
+    "who": "Students",
+    "how": "Go to the campus first-aid kit (Botiquín) with a prescription",
+    "limits": "Only medicines matching a medical prescription",
+    "source": "https://upao.edu.pe/pregrado/bienestar-universitario/servicios-de-salud/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/PE/universidad-privada-san-juan-bautista.toml",
+  "name": "Universidad Privada San Juan Bautista",
+  "country": "PE",
+  "website": "http://www.upsjb.edu.pe/",
+  "offers": [
+   {
+    "name": "Psychological counselling (Psiconet)",
+    "category": "health",
+    "summary": "Free professional psychological counselling, online or in person, for emotional, academic and vocational well-being.",
+    "who": "University community",
+    "how": "Book a session through the Psiconet platform.",
+    "limits": "Sessions last about 60 minutes; confidential.",
+    "source": "https://www.upsjb.edu.pe/vida-universitaria/direccion-acompanamiento-bienestar-estudiante/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/PE/universidad-ricardo-palma.toml",
+  "name": "Universidad Ricardo Palma",
+  "country": "PE",
+  "website": "http://www.urp.edu.pe/",
+  "offers": [
+   {
+    "name": "Medical centre care (Centro Médico URP)",
+    "category": "health",
+    "summary": "Free general medicine, gynecology, dentistry and psychology at the campus medical centre, plus nursing care.",
+    "who": "University community (students included)",
+    "how": "Visit the Centro Médico on the campus, in front of the Human Medicine faculty",
+    "limits": "Only during the set opening hours",
+    "source": "https://www.urp.edu.pe/oficinas/oficina-de-bienestar-universitario/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/PE/universidad-senor-de-sipan.toml",
+  "name": "Universidad Señor de Sipán",
+  "country": "PE",
+  "website": "http://www.uss.edu.pe/",
+  "offers": [
+   {
+    "name": "Accident insurance (Seguro de Accidentes Personales)",
+    "category": "health",
+    "summary": "Free personal accident insurance for students, giving cover for unexpected accidents.",
+    "who": "Students",
+    "limits": "Personal accident cover only.",
+    "source": "https://www.uss.edu.pe/acompanamiento-estudiante",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/PH/centro-escolar-university.toml",
   "name": "Centro Escolar University",
   "country": "PH",
@@ -28365,6 +30457,99 @@
   ]
  },
  {
+  "file": "schools/PR/universidad-central-de-bayamon.toml",
+  "name": "Universidad Central de Bayamón",
+  "country": "PR",
+  "website": "http://www.ucb.edu.pr/",
+  "offers": [
+   {
+    "name": "Tutoring (Tutorías, CFAEE)",
+    "category": "learning",
+    "summary": "Regular, flexible tutoring from the learning and student success centre to help clarify class material.",
+    "who": "Students",
+    "how": "Ask the CFAEE (Centro para el Fortalecimiento del Aprendizaje y el Éxito Estudiantil) for tutoring.",
+    "limits": "Tutoring is scheduled around the student's available times.",
+    "source": "https://ucb.edu.pr/centro-para-el-fortalecimiento-del-aprendizaje-y-el-exito-estudiantil/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "help-with-classes"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/PR/universidad-de-puerto-rico-arecibo.toml",
+  "name": "Universidad de Puerto Rico, Arecibo",
+  "country": "PR",
+  "website": "http://www.upra.edu/",
+  "offers": [
+   {
+    "name": "Medical services (Servicios Médicos)",
+    "category": "health",
+    "summary": "Free primary care and first aid for the university community, run by the medical office behind the cafeteria.",
+    "who": "University community (students)",
+    "how": "Visit the medical office behind the cafeteria, next to the Student Centre",
+    "limits": "Primary care and first aid; office hours apply",
+    "source": "https://upra.edu/estudiantiles/servicios-medicos/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/PR/universidad-interamericana-de-puerto-rico-san-german.toml",
+  "name": "Universidad Interamericana de Puerto Rico, San Germán",
+  "country": "PR",
+  "website": "http://www.sg.inter.edu/",
+  "offers": [
+   {
+    "name": "Counselling Centre (Centro de Consejería Profesional)",
+    "category": "health",
+    "summary": "Free, confidential individual and group counselling for personal, educational and career goals.",
+    "who": "Students",
+    "how": "Go to the counselling centre under the Student Dean's Office.",
+    "source": "https://sg.inter.edu/decanato-de-estudiantes/centro-de-consejeria-profesional/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "Wellbeing and prevention (Desarrollo Humano y Prevención)",
+    "category": "health",
+    "summary": "Free, confidential counselling and prevention programme on alcohol, drugs and sexual health, with referrals to specialist help.",
+    "who": "Students, faculty and administrative staff",
+    "source": "https://sg.inter.edu/decanato-de-estudiantes/desarrollo-humano-y-prevencion-2/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/PT/instituto-politecnico-da-guarda.toml",
   "name": "Instituto Politécnico da Guarda",
   "country": "PT",
@@ -28527,6 +30712,31 @@
     },
     "groups": [
      "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/PY/universidad-autonoma-de-asuncion.toml",
+  "name": "Universidad Autónoma de Asunción",
+  "country": "PY",
+  "website": "http://www.uaa.edu.py/",
+  "offers": [
+   {
+    "name": "English module (Módulo de inglés gratuito)",
+    "category": "learning",
+    "summary": "A free English language module offered with one of the Pearson College London business courses.",
+    "who": "Students on the Pearson College London mobility course",
+    "limits": "Only offered with the course marked with an asterisk (Contemporary Topics in Business Strategy).",
+    "source": "http://www.uaa.edu.py/programas-movilidad",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "help-with-classes"
     ]
    }
   ]
@@ -29581,6 +31791,31 @@
   ]
  },
  {
+  "file": "schools/SV/universidad-salvadorena-alberto-masferrer.toml",
+  "name": "Universidad Salvadorena \"Alberto Masferrer\"",
+  "country": "SV",
+  "website": "http://www.usam.edu.sv/",
+  "offers": [
+   {
+    "name": "Arts workshops (espacios formativos gratuitos)",
+    "category": "culture",
+    "summary": "Free workshops in music, choir, theatre, dance, drawing and painting, led by teachers.",
+    "who": "USAM students",
+    "how": "Ask the Coordinación de Expresiones Artísticas or the USAM Centro de Cultura.",
+    "source": "https://www.usam.edu.sv/experiencia",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "fun-culture"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/TH/king-mongkut-s-university-of-technology-north-bangkok.toml",
   "name": "King Mongkut's University of Technology North Bangkok",
   "country": "TH",
@@ -29880,6 +32115,32 @@
     },
     "groups": [
      "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/TT/university-of-the-southern-caribbean.toml",
+  "name": "University of the Southern Caribbean",
+  "country": "TT",
+  "website": "http://www.usc.edu.tt/",
+  "offers": [
+   {
+    "name": "Scanning service (library)",
+    "category": "printing",
+    "summary": "Free scanning at the library; scans can be saved to a thumb drive or emailed from the station.",
+    "who": "Library patrons",
+    "how": "Use the scanning station at the library.",
+    "limits": "Use limited to 15 minutes because of demand. Follow copyright rules.",
+    "source": "https://library.usc.edu.tt/copy-print-and-scan",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "printing"
     ]
    }
   ]
@@ -115019,6 +117280,32 @@
   ]
  },
  {
+  "file": "schools/UY/universidad-ort-uruguay.toml",
+  "name": "Universidad ORT Uruguay",
+  "country": "UY",
+  "website": "http://www.ort.edu.uy/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft Office 365 Education tools for study, task organisation and online collaboration.",
+    "who": "All students",
+    "how": "Ask the lab manager in your faculty to request activation",
+    "limits": "Used under the current service conditions",
+    "source": "http://www.ort.edu.uy/en/students",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/UZ/it-park-university.toml",
   "name": "IT Park University",
   "country": "UZ",
@@ -115038,6 +117325,58 @@
     },
     "groups": [
      "help-with-classes"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/VE/universidad-jose-maria-vargas.toml",
+  "name": "Universidad José Maria Vargas",
+  "country": "VE",
+  "website": "http://www.ujmv.edu/",
+  "offers": [
+   {
+    "name": "Medical care (Sistema Integral de Salud)",
+    "category": "health",
+    "summary": "Free general medicine, gynaecology, paediatrics and basic treatment at the university health service.",
+    "who": "University community (students)",
+    "how": "Go to the medical service on floor 1 of the Annex building; first come, first served",
+    "limits": "General medicine, gynaecology, paediatrics and basic treatments",
+    "source": "https://www.ujmv.edu/estudiantes",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/VI/university-of-the-virgin-islands.toml",
+  "name": "University of the Virgin Islands",
+  "country": "VI",
+  "website": "http://www.uvi.edu/",
+  "offers": [
+   {
+    "name": "Counseling Services",
+    "category": "health",
+    "summary": "Counselling appointments with a counsellor, arranged by Microsoft Teams or email and tailored to each student.",
+    "who": "Students",
+    "how": "Contact the counsellor by Microsoft Teams or email to book an appointment.",
+    "limits": "Appointments are during the academic year.",
+    "source": "https://www.uvi.edu/student-life/student-affairs/counseling-career-svc/counseling/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
     ]
    }
   ]

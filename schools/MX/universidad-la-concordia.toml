@@ -1,0 +1,23 @@
+name = "Universidad la Concordia"
+country = "MX"
+website = "http://www.universidadlaconcordia.edu.mx/"
+
+[[offers]]
+name = "Wolfram Alpha"
+category = "ai"
+summary = "AI platform for solving problems in maths, science and technology, provided through the free virtual labs."
+who = "Students of the Aliat Universidades network, including La Concordia"
+how = "Access through the school's virtual labs page"
+source = "https://www.universidadlaconcordia.edu.mx/laboratorios-virtuales"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Mathematica"
+category = "software"
+summary = "Programming language for advanced maths, visualisations and statistics, provided through the free virtual labs."
+who = "Students of the Aliat Universidades network, including La Concordia"
+how = "Access through the school's virtual labs page"
+source = "https://www.universidadlaconcordia.edu.mx/laboratorios-virtuales"
+checked = 2026-12-31
+found_by = "script"

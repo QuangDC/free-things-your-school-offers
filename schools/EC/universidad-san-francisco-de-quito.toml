@@ -1,0 +1,24 @@
+name = "Universidad San Francisco de Quito"
+country = "EC"
+website = "http://www.usfq.edu.ec/"
+
+[[offers]]
+name = "Psychological counselling (Consejería Psicológica)"
+category = "health"
+summary = "Free, confidential counselling sessions with a psychologist for stress, anxiety and other student concerns."
+who = "Active undergraduate and postgraduate students"
+how = "Book an appointment through the counselling department"
+limits = "Short-term support, about one hour per session; not a replacement for long psychotherapy"
+source = "https://www.usfq.edu.ec/es/campus-life/bienestar-estudiantil/acompanamiento-psicologico"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Academic tutoring (Learning Center)"
+category = "learning"
+summary = "Free academic tutoring to help USFQ students review course content, clear doubts and practise."
+who = "USFQ students"
+how = "Contact the Learning Center"
+source = "https://www.usfq.edu.ec/es/campus-life/bienestar-estudiantil"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,23 @@
+name = "Universidad José Cecilio del Valle"
+country = "HN"
+website = "http://www.ujcv.edu.hn/"
+
+[[offers]]
+name = "Subject tutoring (Servicio de Tutorías)"
+category = "learning"
+summary = "Tutor help in the subjects a student finds hardest, at no cost."
+who = "Students"
+limits = "Students who failed a subject need at least 2 tutoring sessions a week."
+source = "https://ujcv.edu.hn/bienestar-y-desarrollo-estudiantil/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Development workshops (Talleres de Desarrollo)"
+category = "learning"
+summary = "Personal and academic development workshops that help keep and improve study results."
+who = "Students"
+limits = "Sign-up is free; a diploma is given for taking part."
+source = "https://ujcv.edu.hn/bienestar-y-desarrollo-estudiantil/"
+checked = 2026-12-31
+found_by = "script"

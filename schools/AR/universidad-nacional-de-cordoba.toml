@@ -1,0 +1,14 @@
+name = "Universidad Nacional de Córdoba"
+country = "AR"
+website = "http://www.unc.edu.ar/"
+
+[[offers]]
+name = "Medicines (Plan Remediar)"
+category = "health"
+summary = "Free generic medicines for common conditions, given out by the university health office under the national Remediar programme."
+who = "Students"
+how = "Get a prescription from a specialist of the university Health Directorate first"
+limits = "Generic medicines for common conditions only; prescription needed"
+source = "https://www.unc.edu.ar/node/396"
+checked = 2026-12-31
+found_by = "script"

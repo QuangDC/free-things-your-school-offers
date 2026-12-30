@@ -1,0 +1,14 @@
+name = "Universidad Privada San Juan Bautista"
+country = "PE"
+website = "http://www.upsjb.edu.pe/"
+
+[[offers]]
+name = "Psychological counselling (Psiconet)"
+category = "health"
+summary = "Free professional psychological counselling, online or in person, for emotional, academic and vocational well-being."
+who = "University community"
+how = "Book a session through the Psiconet platform."
+limits = "Sessions last about 60 minutes; confidential."
+source = "https://www.upsjb.edu.pe/vida-universitaria/direccion-acompanamiento-bienestar-estudiante/"
+checked = 2026-12-31
+found_by = "script"

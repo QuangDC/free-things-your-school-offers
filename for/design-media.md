@@ -3,7 +3,7 @@
 
 **Good for:** Editing photos and video, drawing screens, filming, building a portfolio.
 
-362 offers · 310 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+365 offers · 313 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -326,6 +326,14 @@
 - **University of Northern British Columbia**: [Camera and equipment loans](https://www.unbc.ca/sustainability/energy-transition-group) 🤖
 - **University of Victoria**: [Camera and equipment loans](https://www.uvic.ca/library/find-borrow/borrowing/index.php) 🤖
 
+## Colombia · 1 school
+
+- **Universidad Piloto de Colombia**: [Adobe Educa (free Adobe courses)](https://www.unipiloto.edu.co/centro-de-servicios-de-tecnologia-citius/) 🤖
+
+## Dominican Republic · 1 school
+
+- **Universidad Iberoamericana**: [Canva for Education](https://www.unibe.edu.do/direccion-de-tecnologias-de-la-informacion-y-la-comunicacion-tic/) 🤖
+
 ## Hong Kong · 1 school
 
 - **The University of Hong Kong**: [Camtasia screen recording software](https://commoncore.hku.hk/teaching/digital-tools/) 🤖
@@ -349,6 +357,10 @@
 - **Surugadai University**: [Adobe Creative Cloud](https://www.surugadai.ac.jp/student.html) 🤖
 - **The University of Tokyo**: [National museums' permanent collections](https://www.u-tokyo.ac.jp/ja/students/facility/h17.html)
 - **Yokohama National University**: [Adobe Creative Cloud](https://itsc.ynu.ac.jp/class/adobe_apply.html) 🤖
+
+## Peru · 1 school
+
+- **Universidad de Lima**: [Art workshops (Talleres Artísticos)](https://www.ulima.edu.pe/internacional/para-alumnos-extranjeros) 🤖
 
 ## Thailand · 1 school
 

@@ -1,0 +1,12 @@
+name = "Pontificia Universidad Católica Madre y Maestra"
+country = "DO"
+website = "http://www.pucmm.edu.do/"
+
+[[offers]]
+name = "Coursera courses (student licence)"
+category = "learning"
+summary = "Free access to Coursera courses through a special licence for PUCMM students."
+who = "Students"
+source = "https://bienestar-estudiantil.pucmm.edu.do/servicios/beneficios-estudiantiles/"
+checked = 2026-12-31
+found_by = "script"

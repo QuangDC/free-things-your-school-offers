@@ -1,0 +1,24 @@
+name = "Universidad Nacional de Avellaneda"
+country = "AR"
+website = "https://undav.edu.ar/"
+
+[[offers]]
+name = "Student SUBE bus card (Boleto Estudiantil)"
+category = "transport"
+summary = "Student SUBE card that gives free bus trips on school days."
+who = "Students"
+how = "Apply for the SUBE Estudiantil card; requirements are set by each municipality"
+limits = "Free only on school days and up to 50 trips a month; not on non-school days"
+source = "https://undav.edu.ar/secretarias/bienestar-universitario/boleto-estudiantil"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Sport and recreation (Deportes y Recreación)"
+category = "other"
+summary = "Free access to many sports for the whole university community, including university teams and the student-coach role."
+who = "Students, teachers, non-teaching staff and graduates"
+how = "Join through the university's sports area"
+source = "https://undav.edu.ar/secretarias/bienestar-universitario/deportes-recreacion"
+checked = 2026-12-31
+found_by = "script"

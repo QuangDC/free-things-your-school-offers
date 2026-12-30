@@ -1,0 +1,14 @@
+name = "University of the Virgin Islands"
+country = "VI"
+website = "http://www.uvi.edu/"
+
+[[offers]]
+name = "Counseling Services"
+category = "health"
+summary = "Counselling appointments with a counsellor, arranged by Microsoft Teams or email and tailored to each student."
+who = "Students"
+how = "Contact the counsellor by Microsoft Teams or email to book an appointment."
+limits = "Appointments are during the academic year."
+source = "https://www.uvi.edu/student-life/student-affairs/counseling-career-svc/counseling/"
+checked = 2026-12-31
+found_by = "script"

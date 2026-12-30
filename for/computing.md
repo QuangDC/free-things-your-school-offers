@@ -3,7 +3,7 @@
 
 **Good for:** Writing code, putting a site or app online, practising cloud and databases.
 
-111 offers · 41 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+112 offers · 42 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -115,6 +115,10 @@
 ## Canada · 1 school
 
 - **British Columbia Institute of Technology**: [VMware](https://www.bcit.ca/it-services/for-students/student-discounts/) 🤖
+
+## Colombia · 1 school
+
+- **Universidad Católica del Norte**: [Azure Dev Tools for Teaching](https://ucn.edu.co/centros-y-servicios/estudiantes/alianza-academica-microsoft/) 🤖
 
 ## Germany · 1 school
 

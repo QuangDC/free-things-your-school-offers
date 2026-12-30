@@ -1,0 +1,14 @@
+name = "Université des Antilles"
+country = "GP"
+website = "http://www.univ-antilles.fr/"
+
+[[offers]]
+name = "Student health service consultations (SSE)"
+category = "health"
+summary = "Free, confidential medical and listening consultations at the student health service, with or without an appointment."
+who = "Students of the Université des Antilles and partner institutions"
+how = "Walk in or book an appointment through the SSE page"
+limits = "Available on the Guadeloupe and Martinique campuses"
+source = "https://www.univ-antilles.fr/service-de-sante-etudiante-sse"
+checked = 2026-12-31
+found_by = "script"

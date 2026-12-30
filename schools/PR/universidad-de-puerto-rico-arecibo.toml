@@ -1,0 +1,14 @@
+name = "Universidad de Puerto Rico, Arecibo"
+country = "PR"
+website = "http://www.upra.edu/"
+
+[[offers]]
+name = "Medical services (Servicios Médicos)"
+category = "health"
+summary = "Free primary care and first aid for the university community, run by the medical office behind the cafeteria."
+who = "University community (students)"
+how = "Visit the medical office behind the cafeteria, next to the Student Centre"
+limits = "Primary care and first aid; office hours apply"
+source = "https://upra.edu/estudiantiles/servicios-medicos/"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,14 @@
+name = "University for Peace"
+country = "CR"
+website = "http://www.upeace.org/"
+
+[[offers]]
+name = "Campus medical visit (Visita medica nel campus)"
+category = "health"
+summary = "Campus medical visit with the campus doctor, including urgent care, vaccine information and sutures, at no cost."
+who = "Students"
+how = "Book an appointment at the campus medical service."
+limits = "Prescribed medicines and lab tests outside the campus service are paid by the student. Not for relatives or friends."
+source = "https://upeace.org/it/health-services/"
+checked = 2026-12-31
+found_by = "script"

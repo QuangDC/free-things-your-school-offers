@@ -1,0 +1,14 @@
+name = "Universidad Nacional del Centro de la Provincia de Buenos Aires"
+country = "AR"
+website = "http://www.unicen.edu.ar/"
+
+[[offers]]
+name = "Student health services (Atenciones Bienestar UNICEN)"
+category = "health"
+summary = "Free medical, psychological, dental and psychopedagogical care, booked through the Atenciones Bienestar app."
+who = "Students of UNICEN"
+how = "Book appointments through the Atenciones Bienestar UNICEN web app"
+limits = "Offered at the Tandil, Azul, Olavarría and Quequén campuses"
+source = "https://bienestar.unicen.edu.ar/tu-bienestar-a-un-click/"
+checked = 2026-12-31
+found_by = "script"

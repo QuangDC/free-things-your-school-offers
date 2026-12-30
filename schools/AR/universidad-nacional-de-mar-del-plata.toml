@@ -1,0 +1,14 @@
+name = "Universidad Nacional de Mar del Plata"
+country = "AR"
+website = "http://www.mdp.edu.ar/"
+
+[[offers]]
+name = "Gender violence support (violencia de género)"
+category = "other"
+summary = "Free advice and assistance from professionals for people affected by gender violence at the university; the procedure is confidential."
+who = "Affected members of the university community, including students"
+how = "Contact the exclusive complaints email address listed on the page."
+limits = "Confidential procedure."
+source = "https://www.mdp.edu.ar/index.php/gestion/secretaria-de-bienestar/54-protocolo-de-actuacion-en-caso-de-violencia-de-genero-en-la-universidad"
+checked = 2026-12-31
+found_by = "script"

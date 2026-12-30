@@ -1,0 +1,13 @@
+name = "Universidad Católica del Norte"
+country = "CO"
+website = "http://www.ucn.edu.co/"
+
+[[offers]]
+name = "Azure Dev Tools for Teaching"
+category = "software"
+summary = "Free licensed Microsoft developer tools and software for students, downloaded from one online portal."
+who = "Students (also facilitators and staff)"
+how = "Register at azureforeducation.microsoft.com/devtools, then download from the Software section."
+source = "https://ucn.edu.co/centros-y-servicios/estudiantes/alianza-academica-microsoft/"
+checked = 2026-12-31
+found_by = "script"

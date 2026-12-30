@@ -1,0 +1,13 @@
+name = "Universidad Juan Agustín Maza"
+country = "AR"
+website = "http://www.umaza.edu.ar/"
+
+[[offers]]
+name = "Educational advisory (Asesoría Educativa Universitaria)"
+category = "learning"
+summary = "Free support for students from enrolment to graduation: academic guidance, prevention and personal advice at every campus."
+who = "Students and teachers, all years and degrees"
+how = "Go to the AEU office at your campus to request advice or join an activity"
+source = "http://www.umaza.edu.ar/asesoria-educativa-universitaria"
+checked = 2026-12-31
+found_by = "script"

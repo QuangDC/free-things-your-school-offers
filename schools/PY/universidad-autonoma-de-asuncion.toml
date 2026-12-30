@@ -1,0 +1,13 @@
+name = "Universidad Autónoma de Asunción"
+country = "PY"
+website = "http://www.uaa.edu.py/"
+
+[[offers]]
+name = "English module (Módulo de inglés gratuito)"
+category = "learning"
+summary = "A free English language module offered with one of the Pearson College London business courses."
+who = "Students on the Pearson College London mobility course"
+limits = "Only offered with the course marked with an asterisk (Contemporary Topics in Business Strategy)."
+source = "http://www.uaa.edu.py/programas-movilidad"
+checked = 2026-12-31
+found_by = "script"

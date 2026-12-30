@@ -1,0 +1,13 @@
+name = "Universidad Academia de Humanismo Cristiano"
+country = "CL"
+website = "https://www.academia.cl/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Students can download Excel, Word and other Office tools for free on their own devices."
+who = "Students"
+how = "Log in to the student mail with your assigned account and open the Office 365 apps"
+source = "https://www.academia.cl/servicios-al-estudiante/correo-electronico-institucional-y-uso-de-teams/"
+checked = 2026-12-31
+found_by = "script"

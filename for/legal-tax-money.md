@@ -3,7 +3,7 @@
 
 **Good for:** Trouble with a landlord, a contract, a tax form or a bill.
 
-123 offers · 112 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+124 offers · 113 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -124,6 +124,10 @@
 - **Toronto Metropolitan University**: [Legal help](https://www.torontomu.ca/current-students/personal-information/transitioning/) 🤖
 - **University of Toronto**: [Downtown Legal Services](https://jackmanlaw.utoronto.ca/dls/about-us), [U of T Free Store](https://www.fs.utoronto.ca/sustainability/free-store/), [UTSU tax clinics](https://www.utsu.ca/)
 - **University of Waterloo**: [Student Legal Protection Program](https://wusa.ca/wusa-101-free-legal-services-for-students/)
+
+## Chile · 1 school
+
+- **Universidad Tecnológica Metropolitana**: [Legal advice (Asesoría jurídica)](https://www.utem.cl/oferta-academica/pregrado/centro-de-orientacion-y-becas/beneficios-y-servicios-para-estudiantes-utem/) 🤖
 
 ## Germany · 3 schools
 

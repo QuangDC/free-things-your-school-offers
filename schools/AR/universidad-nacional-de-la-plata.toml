@@ -1,0 +1,36 @@
+name = "Universidad Nacional de La Plata"
+country = "AR"
+website = "http://www.unlp.edu.ar/"
+
+[[offers]]
+name = "University canteen meals (Comedor Universitario)"
+category = "food"
+summary = "Free lunch and dinner at the university canteen for students in economic need, on weekdays and Saturdays."
+who = "Students in economic vulnerability"
+how = "Register for the canteen benefit when the call opens."
+limits = "Only for students in economic need."
+source = "https://unlp.edu.ar/estudiantes/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Student housing (Albergue Universitario)"
+category = "other"
+summary = "Free accommodation, meals and extra benefits for students in social and economic need."
+who = "Students in vulnerable situation"
+how = "Apply in the open call (convocatoria) listed on the page."
+limits = "Only for students in need; calls are held periodically."
+source = "https://unlp.edu.ar/estudiantes/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Student workshops (Talleres para estudiantes)"
+category = "culture"
+summary = "Free artistic, literary, academic and movement workshops offered each term by the student welfare office."
+who = "Undergraduate students"
+how = "Sign up through the UNLP student page when registration is open."
+limits = "Open to undergraduate students; offered each term."
+source = "https://unlp.edu.ar/estudiantes/"
+checked = 2026-12-31
+found_by = "script"

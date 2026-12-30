@@ -1,0 +1,13 @@
+name = "Université d'Etat d'Haiti"
+country = "HT"
+website = "http://www.ueh.edu.ht/"
+
+[[offers]]
+name = "Printing and copying (reprographie)"
+category = "printing"
+summary = "Students get free printing and photocopying through the CIRE_UEH service for their academic work."
+who = "Students"
+how = "Use the CIRE_UEH service on campus"
+source = "https://www.ueh.edu.ht:443/pages/vie-etudiante"
+checked = 2026-12-31
+found_by = "script"

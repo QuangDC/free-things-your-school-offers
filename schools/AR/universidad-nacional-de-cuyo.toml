@@ -1,0 +1,14 @@
+name = "Universidad Nacional de Cuyo"
+country = "AR"
+website = "https://www.uncuyo.edu.ar/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Microsoft 365 Education licence with web versions of Word, Excel, PowerPoint, Outlook, Teams and more, paid for by the university."
+who = "Regular students, from their first year"
+how = "Fill in the university's Microsoft 365 application form for your status"
+limits = "A1 licence: web and cloud apps only, no desktop app installs"
+source = "https://www.uncuyo.edu.ar/prensa/microsoft-365-education-ya-disponible-para-toda-la-comunidad-uncuyo"
+checked = 2026-12-31
+found_by = "script"

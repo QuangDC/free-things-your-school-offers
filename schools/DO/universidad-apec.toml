@@ -1,0 +1,34 @@
+name = "Universidad APEC"
+country = "DO"
+website = "http://www.unapec.edu.do/"
+
+[[offers]]
+name = "Academic follow-up (Seguimiento Académico)"
+category = "learning"
+summary = "Free follow-up programme for students at academic risk, with study-skills support to help them get back on track."
+who = "Students at academic risk"
+how = "Contact Bienestar Universitario, or wait for the institutional email they send to at-risk students"
+source = "https://vidaestudiantil.unapec.edu.do/bienestar_universitario.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Peer tutoring (Tutorías)"
+category = "learning"
+summary = "Free academic tutoring and reinforcement classes given by scholarship students who act as tutors in subjects students find hard."
+who = "Students with difficulties in their subjects"
+how = "Go to the Dirección de Bienestar Universitario to access the programme"
+source = "https://vidaestudiantil.unapec.edu.do/bienestar_universitario.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "University medical clinic (Dispensario médico)"
+category = "health"
+summary = "Free medical service on each campus for preventive care, first aid, and referral to specialists for complex cases."
+who = "Students, teachers and staff"
+how = "Visit the dispensary at your campus during its opening hours"
+limits = "Complex cases are referred to specialists"
+source = "https://vidaestudiantil.unapec.edu.do/bienestar_universitario.html"
+checked = 2026-12-31
+found_by = "script"

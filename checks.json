@@ -17,6 +17,102 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"AG/american-university-of-antigua.toml#Campus fitness center": {
+"result": "free",
+"day": "2026-12-31"
+},
+"AR/instituto-universitario-de-la-policia-federal.toml#Astrea Virtual": {
+"result": "free",
+"day": "2026-12-31"
+},
+"AR/instituto-universitario-de-la-policia-federal.toml#Hammurabi Digital": {
+"result": "free",
+"day": "2026-12-31"
+},
+"AR/universidad-catolica-de-santa-fe.toml#Drama workshop (Taller de Teatro)": {
+"result": "free",
+"day": "2026-12-31"
+},
+"AR/universidad-de-flores-buenos-aires.toml#BF Fitness classes (Clases gratis en BF Fitness)": {
+"result": "free",
+"day": "2026-12-31"
+},
+"AR/universidad-de-flores-buenos-aires.toml#Club UFLO membership": {
+"result": "free",
+"day": "2026-12-31"
+},
+"AR/universidad-juan-agustin-maza.toml#Educational advisory (Asesoría Educativa Universitaria)": {
+"result": "free",
+"day": "2026-12-31"
+},
+"AR/universidad-nacional-de-avellaneda.toml#Sport and recreation (Deportes y Recreación)": {
+"result": "free",
+"day": "2026-12-31"
+},
+"AR/universidad-nacional-de-avellaneda.toml#Student SUBE bus card (Boleto Estudiantil)": {
+"result": "free",
+"day": "2026-12-31"
+},
+"AR/universidad-nacional-de-chilecito.toml#Research skills workshop (Aprender a investigar)": {
+"result": "free",
+"day": "2026-12-31"
+},
+"AR/universidad-nacional-de-cordoba.toml#Medicines (Plan Remediar)": {
+"result": "free",
+"day": "2026-12-31"
+},
+"AR/universidad-nacional-de-cuyo.toml#Microsoft 365": {
+"result": "listed",
+"day": "2026-12-31"
+},
+"AR/universidad-nacional-de-general-sarmiento.toml#Medicines and contraceptives (Programa Remediar)": {
+"result": "free",
+"day": "2026-12-31"
+},
+"AR/universidad-nacional-de-la-plata.toml#Student housing (Albergue Universitario)": {
+"result": "free",
+"day": "2026-12-31"
+},
+"AR/universidad-nacional-de-la-plata.toml#Student workshops (Talleres para estudiantes)": {
+"result": "free",
+"day": "2026-12-31"
+},
+"AR/universidad-nacional-de-la-plata.toml#University canteen meals (Comedor Universitario)": {
+"result": "free",
+"day": "2026-12-31"
+},
+"AR/universidad-nacional-de-mar-del-plata.toml#Gender violence support (violencia de género)": {
+"result": "listed",
+"day": "2026-12-31"
+},
+"AR/universidad-nacional-de-rio-cuarto.toml#Library database searches (consulta a bases de datos)": {
+"result": "free",
+"day": "2026-12-31"
+},
+"AR/universidad-nacional-de-rio-negro.toml#Library membership and services (Bibliotecas)": {
+"result": "listed",
+"day": "2026-12-31"
+},
+"AR/universidad-nacional-de-rio-negro.toml#Sport activities at all campuses (Actividad Física)": {
+"result": "listed",
+"day": "2026-12-31"
+},
+"AR/universidad-nacional-de-rio-negro.toml#Student life activities (recreational, sport, cultural)": {
+"result": "free",
+"day": "2026-12-31"
+},
+"AR/universidad-nacional-de-salta.toml#Student bus pass (SAETA)": {
+"result": "free",
+"day": "2026-12-31"
+},
+"AR/universidad-nacional-del-centro-de-la-provincia-de-buenos-aires.toml#Student health services (Atenciones Bienestar UNICEN)": {
+"result": "free",
+"day": "2026-12-31"
+},
+"AR/universidad-nacional-del-oeste.toml#Student bus trips (Boleto Estudiantil)": {
+"result": "free",
+"day": "2026-12-31"
+},
 "AT/imc-university-of-applied-sciences-krems.toml#Cloud storage (1 TB)": {
 "result": "free",
 "day": "2026-12-31"
@@ -1181,6 +1277,62 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"BR/centro-universitario-de-goias-unigoias.toml#Digital skills course (Inclusão Digital)": {
+"result": "free",
+"day": "2026-12-31"
+},
+"BR/uninove.toml#Health clinic (Ambulatório Integrado de Saúde)": {
+"result": "free",
+"day": "2026-12-31"
+},
+"BR/uninove.toml#Mental health care (Atendimento à Saúde Mental)": {
+"result": "free",
+"day": "2026-12-31"
+},
+"BR/uninove.toml#Voxy": {
+"result": "free",
+"day": "2026-12-31"
+},
+"BR/universidade-de-brasilia.toml#Microsoft 365": {
+"result": "free",
+"day": "2026-12-31"
+},
+"BR/universidade-de-fortaleza.toml#Educational insurance (Seguro Educacional)": {
+"result": "free",
+"day": "2026-12-31"
+},
+"BR/universidade-de-mogi-das-cruzes.toml#Periódicos CAPES": {
+"result": "free",
+"day": "2026-12-31"
+},
+"BR/universidade-do-estado-de-santa-catarina.toml#Microsoft 365": {
+"result": "free",
+"day": "2026-12-31"
+},
+"BR/universidade-estadual-do-ceara.toml#University restaurant meal (Restaurante Universitário)": {
+"result": "listed",
+"day": "2026-12-31"
+},
+"BR/universidade-estadual-do-oeste-do-parana.toml#Microsoft 365": {
+"result": "free",
+"day": "2026-12-31"
+},
+"BR/universidade-federal-de-ouro-preto.toml#Sanitary pads (absorventes)": {
+"result": "free",
+"day": "2026-12-31"
+},
+"BR/universidade-federal-do-acre.toml#CAPES Journal Portal (Portal da Capes)": {
+"result": "free",
+"day": "2026-12-31"
+},
+"BR/universidade-federal-do-estado-do-rio-de-janeiro-unirio.toml#Microsoft 365": {
+"result": "free",
+"day": "2026-12-31"
+},
+"BR/universidade-federal-do-rio-de-janeiro.toml#University restaurant meals (Auxílio Alimentação)": {
+"result": "free",
+"day": "2026-12-31"
+},
 "BR/university-of-sao-paulo.toml#BUSP bus pass to the metro": {
 "result": "free",
 "day": "2026-12-30"
@@ -1954,6 +2106,62 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"CL/universidad-academia-de-humanismo-cristiano.toml#Microsoft 365": {
+"result": "free",
+"day": "2026-12-31"
+},
+"CL/universidad-de-antofagasta.toml#PACE UA tutoring (Acompañamiento PACE)": {
+"result": "free",
+"day": "2026-12-31"
+},
+"CL/universidad-de-chile.toml#Microsoft 365": {
+"result": "free",
+"day": "2026-12-31"
+},
+"CL/universidad-de-los-andes-chile.toml#Psychological counselling (Orientaciones Psicológicas)": {
+"result": "free",
+"day": "2026-12-31"
+},
+"CL/universidad-de-los-andes-chile.toml#Student accident insurance (Seguro de Accidente Escolar)": {
+"result": "free",
+"day": "2026-12-31"
+},
+"CL/universidad-de-talca.toml#Nursing and psychology care (Salud Estudiantil)": {
+"result": "free",
+"day": "2026-12-31"
+},
+"CL/universidad-de-tarapaca.toml#Campus shuttle buses (Buses de Acercamiento)": {
+"result": "free",
+"day": "2026-12-31"
+},
+"CL/universidad-de-tarapaca.toml#Sports tournaments and workshops (DAE Deportes)": {
+"result": "free",
+"day": "2026-12-31"
+},
+"CL/universidad-mayor.toml#Campus shuttle bus (Campus Huechuraba)": {
+"result": "free",
+"day": "2026-12-31"
+},
+"CL/universidad-mayor.toml#Extra self-study courses (Curso de autoaprendizaje)": {
+"result": "listed",
+"day": "2026-12-31"
+},
+"CL/universidad-tecnologica-metropolitana.toml#Complementary diplomas (Diplomados)": {
+"result": "free",
+"day": "2026-12-31"
+},
+"CL/universidad-tecnologica-metropolitana.toml#Cultural workshops (Talleres culturales)": {
+"result": "free",
+"day": "2026-12-31"
+},
+"CL/universidad-tecnologica-metropolitana.toml#Legal advice (Asesoría jurídica)": {
+"result": "free",
+"day": "2026-12-31"
+},
+"CL/universidad-tecnologica-metropolitana.toml#Student health service (Servicio de Salud Estudiantil)": {
+"result": "free",
+"day": "2026-12-31"
+},
 "CN/anhui-university-of-finance-and-economics.toml#Microsoft 365": {
 "result": "listed",
 "day": "2026-12-31"
@@ -2063,6 +2271,34 @@
 "day": "2026-12-31"
 },
 "CN/xi-an-jiaotong-university.toml#Windows": {
+"result": "free",
+"day": "2026-12-31"
+},
+"CO/universidad-catolica-del-norte.toml#Azure Dev Tools for Teaching": {
+"result": "free",
+"day": "2026-12-31"
+},
+"CO/universidad-del-sinu.toml#Psychological counselling (Asesorías Psicológicas)": {
+"result": "free",
+"day": "2026-12-31"
+},
+"CO/universidad-libre-de-colombia.toml#Welfare services (Bienestar Universitario)": {
+"result": "free",
+"day": "2026-12-31"
+},
+"CO/universidad-piloto-de-colombia.toml#Adobe Educa (free Adobe courses)": {
+"result": "free",
+"day": "2026-12-31"
+},
+"CO/universidad-pontificia-bolivariana.toml#Psychosocial support (Acompañamiento psicosocial)": {
+"result": "listed",
+"day": "2026-12-31"
+},
+"CR/universidad-fidelitas.toml#Microsoft 365": {
+"result": "free",
+"day": "2026-12-31"
+},
+"CR/university-for-peace.toml#Campus medical visit (Visita medica nel campus)": {
 "result": "free",
 "day": "2026-12-31"
 },
@@ -2300,6 +2536,46 @@
 },
 "DK/university-of-southern-denmark.toml#SDU Startup Station": {
 "result": "free",
+"day": "2026-12-31"
+},
+"DO/pontificia-universidad-catolica-madre-y-maestra.toml#Coursera courses (student licence)": {
+"result": "free",
+"day": "2026-12-31"
+},
+"DO/universidad-apec.toml#Academic follow-up (Seguimiento Académico)": {
+"result": "free",
+"day": "2026-12-31"
+},
+"DO/universidad-apec.toml#Peer tutoring (Tutorías)": {
+"result": "free",
+"day": "2026-12-31"
+},
+"DO/universidad-apec.toml#University medical clinic (Dispensario médico)": {
+"result": "free",
+"day": "2026-12-31"
+},
+"DO/universidad-iberoamericana.toml#Canva for Education": {
+"result": "listed",
+"day": "2026-12-31"
+},
+"DO/universidad-iberoamericana.toml#Microsoft 365": {
+"result": "listed",
+"day": "2026-12-31"
+},
+"DO/universidad-iberoamericana.toml#OneDrive": {
+"result": "listed",
+"day": "2026-12-31"
+},
+"EC/universidad-san-francisco-de-quito.toml#Academic tutoring (Learning Center)": {
+"result": "free",
+"day": "2026-12-31"
+},
+"EC/universidad-san-francisco-de-quito.toml#Psychological counselling (Consejería Psicológica)": {
+"result": "free",
+"day": "2026-12-31"
+},
+"EC/universidad-tecnica-de-babahoyo.toml#Student welfare services (Bienestar Universitario)": {
+"result": "listed",
 "day": "2026-12-31"
 },
 "ES/florida-universitaria.toml#Microsoft 365": {
@@ -4155,6 +4431,10 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"GP/universite-des-antilles.toml#Student health service consultations (SSE)": {
+"result": "free",
+"day": "2026-12-31"
+},
 "GR/agricultural-university-of-athens.toml#Meals (Δωρεάν σίτιση)": {
 "result": "free",
 "day": "2026-12-31"
@@ -4211,6 +4491,10 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"GT/universidad-panamericana.toml#Microsoft 365": {
+"result": "free",
+"day": "2026-12-31"
+},
 "HK/hong-kong-baptist-university.toml#ESET Internet Security": {
 "result": "free",
 "day": "2026-12-31"
@@ -4243,7 +4527,23 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"HN/universidad-jose-cecilio-del-valle.toml#Development workshops (Talleres de Desarrollo)": {
+"result": "free",
+"day": "2026-12-31"
+},
+"HN/universidad-jose-cecilio-del-valle.toml#Subject tutoring (Servicio de Tutorías)": {
+"result": "free",
+"day": "2026-12-31"
+},
+"HN/universidad-nacional-autonoma-de-honduras.toml#Student bus (Mi Bienestar UNAH)": {
+"result": "listed",
+"day": "2026-12-31"
+},
 "HR/university-of-rijeka.toml#University Counselling Centre": {
+"result": "free",
+"day": "2026-12-31"
+},
+"HT/universite-d-etat-d-haiti.toml#Printing and copying (reprographie)": {
 "result": "free",
 "day": "2026-12-31"
 },
@@ -4648,6 +4948,10 @@
 "day": "2026-12-31"
 },
 "IT/university-of-urbino.toml#Psychological counselling (Sostegno Psicologico)": {
+"result": "free",
+"day": "2026-12-31"
+},
+"JM/university-of-technology-jamaica.toml#Short-term counselling (Counselling Unit)": {
 "result": "free",
 "day": "2026-12-31"
 },
@@ -5296,6 +5600,30 @@
 "result": "blocked",
 "day": "2026-12-30"
 },
+"MX/universidad-autonoma-del-carmen.toml#Microsoft 365": {
+"result": "free",
+"day": "2026-12-31"
+},
+"MX/universidad-intercontinental.toml#MemoQ": {
+"result": "free",
+"day": "2026-12-31"
+},
+"MX/universidad-intercontinental.toml#Wordfast Pro": {
+"result": "free",
+"day": "2026-12-31"
+},
+"MX/universidad-intercontinental.toml#XTRF": {
+"result": "free",
+"day": "2026-12-31"
+},
+"MX/universidad-la-concordia.toml#Mathematica": {
+"result": "listed",
+"day": "2026-12-31"
+},
+"MX/universidad-la-concordia.toml#Wolfram Alpha": {
+"result": "listed",
+"day": "2026-12-31"
+},
 "MY/albukhary-international-university.toml#Inter-library loan": {
 "result": "listed",
 "day": "2026-12-31"
@@ -5357,6 +5685,10 @@
 "day": "2026-12-31"
 },
 "NG/university-of-maiduguri.toml#Student counselling": {
+"result": "free",
+"day": "2026-12-31"
+},
+"NI/universidad-nicaraguense-de-ciencia-y-tecnologia.toml#ELibro digital library": {
 "result": "free",
 "day": "2026-12-31"
 },
@@ -5524,6 +5856,34 @@
 "result": "free",
 "day": "2026-12-30"
 },
+"PE/universidad-de-lima.toml#Art workshops (Talleres Artísticos)": {
+"result": "free",
+"day": "2026-12-31"
+},
+"PE/universidad-de-lima.toml#MOOC courses (Cursos gratuitos MOOC)": {
+"result": "free",
+"day": "2026-12-31"
+},
+"PE/universidad-privada-antenor-orrego.toml#Lab tests for new students (Análisis gratuitos)": {
+"result": "free",
+"day": "2026-12-31"
+},
+"PE/universidad-privada-antenor-orrego.toml#Medicines (Botiquín Universitario)": {
+"result": "free",
+"day": "2026-12-31"
+},
+"PE/universidad-privada-san-juan-bautista.toml#Psychological counselling (Psiconet)": {
+"result": "free",
+"day": "2026-12-31"
+},
+"PE/universidad-ricardo-palma.toml#Medical centre care (Centro Médico URP)": {
+"result": "free",
+"day": "2026-12-31"
+},
+"PE/universidad-senor-de-sipan.toml#Accident insurance (Seguro de Accidentes Personales)": {
+"result": "free",
+"day": "2026-12-31"
+},
 "PH/centro-escolar-university.toml#Cybrary free internet hours": {
 "result": "free",
 "day": "2026-12-31"
@@ -5600,6 +5960,22 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"PR/universidad-central-de-bayamon.toml#Tutoring (Tutorías, CFAEE)": {
+"result": "free",
+"day": "2026-12-31"
+},
+"PR/universidad-de-puerto-rico-arecibo.toml#Medical services (Servicios Médicos)": {
+"result": "free",
+"day": "2026-12-31"
+},
+"PR/universidad-interamericana-de-puerto-rico-san-german.toml#Counselling Centre (Centro de Consejería Profesional)": {
+"result": "free",
+"day": "2026-12-31"
+},
+"PR/universidad-interamericana-de-puerto-rico-san-german.toml#Wellbeing and prevention (Desarrollo Humano y Prevención)": {
+"result": "free",
+"day": "2026-12-31"
+},
 "PT/instituto-politecnico-da-guarda.toml#Psychology consultations": {
 "result": "free",
 "day": "2026-12-31"
@@ -5625,6 +6001,10 @@
 "day": "2026-12-31"
 },
 "PT/universidade-lusofona.toml#PBS health benefits plan (Plano de Benefícios de Saúde)": {
+"result": "free",
+"day": "2026-12-31"
+},
+"PY/universidad-autonoma-de-asuncion.toml#English module (Módulo de inglés gratuito)": {
 "result": "free",
 "day": "2026-12-31"
 },
@@ -5816,6 +6196,10 @@
 "result": "listed",
 "day": "2026-12-31"
 },
+"SV/universidad-salvadorena-alberto-masferrer.toml#Arts workshops (espacios formativos gratuitos)": {
+"result": "free",
+"day": "2026-12-31"
+},
 "TH/king-mongkut-s-university-of-technology-north-bangkok.toml#Microsoft Azure Dev Tools for Teaching": {
 "result": "free",
 "day": "2026-12-31"
@@ -5865,6 +6249,10 @@
 "day": "2026-12-31"
 },
 "TR/university-of-health-sciences-istanbul.toml#Psychological counselling (Psikolojik Danışmanlık)": {
+"result": "free",
+"day": "2026-12-31"
+},
+"TT/university-of-the-southern-caribbean.toml#Scanning service (library)": {
 "result": "free",
 "day": "2026-12-31"
 },
@@ -23853,7 +24241,19 @@
 "result": "blocked",
 "day": "2026-12-30"
 },
+"UY/universidad-ort-uruguay.toml#Microsoft 365": {
+"result": "free",
+"day": "2026-12-31"
+},
 "UZ/it-park-university.toml#Online courses": {
+"result": "free",
+"day": "2026-12-31"
+},
+"VE/universidad-jose-maria-vargas.toml#Medical care (Sistema Integral de Salud)": {
+"result": "free",
+"day": "2026-12-31"
+},
+"VI/university-of-the-virgin-islands.toml#Counseling Services": {
 "result": "free",
 "day": "2026-12-31"
 },

@@ -1,0 +1,14 @@
+name = "Universidad Ricardo Palma"
+country = "PE"
+website = "http://www.urp.edu.pe/"
+
+[[offers]]
+name = "Medical centre care (Centro Médico URP)"
+category = "health"
+summary = "Free general medicine, gynecology, dentistry and psychology at the campus medical centre, plus nursing care."
+who = "University community (students included)"
+how = "Visit the Centro Médico on the campus, in front of the Human Medicine faculty"
+limits = "Only during the set opening hours"
+source = "https://www.urp.edu.pe/oficinas/oficina-de-bienestar-universitario/"
+checked = 2026-12-31
+found_by = "script"

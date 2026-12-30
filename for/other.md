@@ -3,7 +3,7 @@
 
 **Good for:** Wi-Fi, laundry, child care and other things that fit nowhere else.
 
-235 offers · 166 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+247 offers · 176 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## United States · 87 schools
 
@@ -123,6 +123,14 @@
 - **University of Sheffield**: [Professional and academic software access](https://sheffield.ac.uk/it-services/prospective-students) 🤖
 - **University of Sussex**: [Windows 10 Education](https://www.sussex.ac.uk/its/services/software) 🤖
 
+## Argentina · 5 schools
+
+- **Universidad de Flores - Buenos Aires**: [Club UFLO membership](https://www.uflouniversidad.edu.ar/clubuflo/) 🤖
+- **Universidad Nacional de Avellaneda**: [Sport and recreation (Deportes y Recreación)](https://undav.edu.ar/secretarias/bienestar-universitario/deportes-recreacion) 🤖
+- **Universidad Nacional de La Plata**: [Student housing (Albergue Universitario)](https://unlp.edu.ar/estudiantes/) 🤖
+- **Universidad Nacional de Mar del Plata**: [Gender violence support (violencia de género)](https://www.mdp.edu.ar/index.php/gestion/secretaria-de-bienestar/54-protocolo-de-actuacion-en-caso-de-violencia-de-genero-en-la-universidad) 🤖
+- **Universidad Nacional de Río Negro**: [Sport activities at all campuses (Actividad Física)](https://www.unrn.edu.ar/section/19/guia-para-estudiantes.html) 🤖
+
 ## Austria · 1 school
 
 - **Medizinische Universität Wien**: [Think-cell](https://www.meduniwien.ac.at/web/studierende/service-center/it-services-fuer-studierende/softwarebestellung/) 🤖, [Eye-Able](https://www.meduniwien.ac.at/web/studierende/service-center/it-services-fuer-studierende/softwarebestellung/) 🤖
@@ -131,6 +139,10 @@
 
 - **Hogeschool Gent**: [Windows 11 Education](https://www.hogent.be/helpdesk/) 🤖
 - **Howest University of Applied Sciences**: [Workspace in incubator (Gratis werkruimte)](https://www.howest.be/nl/student-life/ondernemen) 🤖
+
+## Brazil · 1 school
+
+- **Universidade de Fortaleza**: [Educational insurance (Seguro Educacional)](https://unifor.br/web/guest/alunos) 🤖
 
 ## Canada · 7 schools
 
@@ -142,6 +154,10 @@
 - **University of Toronto**: [Kurzweil 3000](https://www.dlsph.utoronto.ca/students/current-students/student-resources/software-for-students/) 🤖
 - **Wilfrid Laurier University**: [Namecoach](https://students.wlu.ca/campus-services/tech-services/software/index.html) 🤖
 
+## Chile · 1 school
+
+- **Universidad de Tarapacá**: [Sports tournaments and workshops (DAE Deportes)](https://webdae.uta.cl) 🤖
+
 ## China mainland · 6 schools
 
 - **Anhui University of Finance and Economics**: [Windows](https://txzx.aufe.edu.cn/wrzbh/list.htm) 🤖
@@ -151,9 +167,17 @@
 - **Wenzhou University**: [Foxit PDF Editor](https://itc.wzu.edu.cn/) 🤖
 - **Xi'an Jiaotong University**: [Windows](https://nic.xjtu.edu.cn/xxhjs/jcyyfw/xyzbhfwpt.htm) 🤖, [Visio](https://nic.xjtu.edu.cn/xxhjs/jcyyfw/xyzbhfwpt.htm) 🤖, [WPS Office](https://nic.xjtu.edu.cn/xxhjs/jcyyfw/xyzbhfwpt.htm) 🤖, [Kingsoft cloud documents (金山办公云文档)](https://nic.xjtu.edu.cn/xxhjs/jcyyfw/xyzbhfwpt.htm) 🤖, [ESET NOD32](https://nic.xjtu.edu.cn/xxhjs/jcyyfw/xyzbhfwpt.htm) 🤖, [Foxit PDF Editor (福昕 PDF 文档编辑阅读器)](https://nic.xjtu.edu.cn/xxhjs/jcyyfw/xyzbhfwpt.htm) 🤖
 
+## Colombia · 1 school
+
+- **Universidad Libre de Colombia**: [Welfare services (Bienestar Universitario)](https://www.unilibre.edu.co/bienestar-universitario/) 🤖
+
 ## Czechia · 1 school
 
 - **Czech Technical University in Prague**: [Windows 11 Education](https://ist.cvut.cz/en/our-services/microsoft-campus-licence/) 🤖
+
+## Ecuador · 1 school
+
+- **Universidad Técnica de Babahoyo**: [Student welfare services (Bienestar Universitario)](http://vice-academico.utb.edu.ec/bienestar_universitario) 🤖
 
 ## France · 6 schools
 
@@ -197,6 +221,10 @@
 - **Okayama University**: [Virus Buster (ウイルスバスター)](http://www.okayama-u.ac.jp/tp/life/softwareteikyo.html) 🤖
 - **Takushoku University**: [Zoom (education licence)](https://www.takushoku-u.ac.jp/students/post-24.html) 🤖
 - **Yokohama National University**: [Apex One](https://itsc.ynu.ac.jp/security/vb_haifu.html) 🤖
+
+## Mexico · 1 school
+
+- **Universidad Intercontinental**: [MemoQ](https://uic.mx/licenciaturas/traduccion-localizacion-e-interpretacion/) 🤖, [Wordfast Pro](https://uic.mx/licenciaturas/traduccion-localizacion-e-interpretacion/) 🤖, [XTRF](https://uic.mx/licenciaturas/traduccion-localizacion-e-interpretacion/) 🤖
 
 ## Netherlands · 1 school
 

@@ -1,0 +1,14 @@
+name = "Universidad Nacional Autónoma de Honduras"
+country = "HN"
+website = "http://www.unah.edu.hn/"
+
+[[offers]]
+name = "Student bus (Mi Bienestar UNAH)"
+category = "transport"
+summary = "University students can ride the bus free of charge by showing their student card and Forma 03."
+who = "University students with a student card"
+how = "Show your student card and Forma 03 when boarding"
+limits = "Standing passengers are not allowed on the bus"
+source = "https://www.unah.edu.hn/mibienestarunah/"
+checked = 2026-12-31
+found_by = "script"

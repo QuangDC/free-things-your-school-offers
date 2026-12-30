@@ -1,0 +1,14 @@
+name = "Universidad Nacional de General Sarmiento"
+country = "AR"
+website = "http://www.ungs.edu.ar/"
+
+[[offers]]
+name = "Medicines and contraceptives (Programa Remediar)"
+category = "health"
+summary = "Free medicines and contraceptives from the campus general practitioner, under the national Remediar programme, with or without health insurance."
+who = "Students and the university community"
+how = "See the general practitioner at the clinic in Modulo 7 (ground floor, campus) to get a prescription"
+limits = "Amounts match the length of the treatment"
+source = "https://www.ungs.edu.ar/bienestar/salud/medicamentos-gratuitos"
+checked = 2026-12-31
+found_by = "script"

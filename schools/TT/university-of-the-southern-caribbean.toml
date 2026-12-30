@@ -1,0 +1,14 @@
+name = "University of the Southern Caribbean"
+country = "TT"
+website = "http://www.usc.edu.tt/"
+
+[[offers]]
+name = "Scanning service (library)"
+category = "printing"
+summary = "Free scanning at the library; scans can be saved to a thumb drive or emailed from the station."
+who = "Library patrons"
+how = "Use the scanning station at the library."
+limits = "Use limited to 15 minutes because of demand. Follow copyright rules."
+source = "https://library.usc.edu.tt/copy-print-and-scan"
+checked = 2026-12-31
+found_by = "script"

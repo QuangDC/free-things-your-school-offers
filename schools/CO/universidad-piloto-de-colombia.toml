@@ -1,0 +1,14 @@
+name = "Universidad Piloto de Colombia"
+country = "CO"
+website = "http://www.unipiloto.edu.co/"
+
+[[offers]]
+name = "Adobe Educa (free Adobe courses)"
+category = "learning"
+summary = "Free Adobe courses on the Adobe Educa platform, with certificates from Adobe on completion."
+who = "Active students, teachers and staff"
+how = "Use the Adobe Educa manual linked on the page to sign up."
+limits = "Courses run on a separate platform; certificates come after finishing the activities."
+source = "https://www.unipiloto.edu.co/centro-de-servicios-de-tecnologia-citius/"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,22 @@
+name = "Universidad Interamericana de Puerto Rico, San Germán"
+country = "PR"
+website = "http://www.sg.inter.edu/"
+
+[[offers]]
+name = "Counselling Centre (Centro de Consejería Profesional)"
+category = "health"
+summary = "Free, confidential individual and group counselling for personal, educational and career goals."
+who = "Students"
+how = "Go to the counselling centre under the Student Dean's Office."
+source = "https://sg.inter.edu/decanato-de-estudiantes/centro-de-consejeria-profesional/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Wellbeing and prevention (Desarrollo Humano y Prevención)"
+category = "health"
+summary = "Free, confidential counselling and prevention programme on alcohol, drugs and sexual health, with referrals to specialist help."
+who = "Students, faculty and administrative staff"
+source = "https://sg.inter.edu/decanato-de-estudiantes/desarrollo-humano-y-prevencion-2/"
+checked = 2026-12-31
+found_by = "script"

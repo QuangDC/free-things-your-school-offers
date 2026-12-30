@@ -1,0 +1,23 @@
+name = "Instituto Universitario de la Policía Federal"
+country = "AR"
+website = "http://www.universidad-policial.edu.ar/"
+
+[[offers]]
+name = "Astrea Virtual"
+category = "library"
+summary = "Online portal with more than 3,300 books from the Astrea publisher on law and related fields."
+who = "Students (through the IUPFA Campus Virtual)"
+how = "Open from the library section of the IUPFA Campus Virtual"
+source = "https://www.universidad-policial.edu.ar/biblioteca.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Hammurabi Digital"
+category = "library"
+summary = "Online platform with more than 1,000 books from the Hammurabi publisher on law and related fields."
+who = "Students (through the IUPFA Campus Virtual)"
+how = "Open from the library section of the IUPFA Campus Virtual"
+source = "https://www.universidad-policial.edu.ar/biblioteca.html"
+checked = 2026-12-31
+found_by = "script"

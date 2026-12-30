@@ -1,0 +1,32 @@
+name = "UNINOVE"
+country = "BR"
+website = "https://uninove.br/"
+
+[[offers]]
+name = "Health clinic (Ambulatório Integrado de Saúde)"
+category = "health"
+summary = "Free medical and health consultations in several areas, such as psychology, nutrition, dentistry and physiotherapy."
+who = "Students and the local public"
+how = "Book an appointment through the WhatsApp button on the clinic page."
+limits = "Free care in several areas; referrals to specialists may apply."
+source = "https://digital.uninove.br/ambulatorio/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Voxy"
+category = "learning"
+summary = "Free online English course for UNINOVE students."
+who = "UNINOVE students"
+source = "https://www.uninove.br/beneficios-ao-aluno"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Mental health care (Atendimento à Saúde Mental)"
+category = "health"
+summary = "University mental health service run by the psychology course to promote student mental health; taking part is free."
+who = "University community, including students"
+source = "https://www.uninove.br/beneficios-ao-aluno"
+checked = 2026-12-31
+found_by = "script"

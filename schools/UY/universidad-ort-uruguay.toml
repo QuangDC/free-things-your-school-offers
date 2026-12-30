@@ -1,0 +1,14 @@
+name = "Universidad ORT Uruguay"
+country = "UY"
+website = "http://www.ort.edu.uy/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office 365 Education tools for study, task organisation and online collaboration."
+who = "All students"
+how = "Ask the lab manager in your faculty to request activation"
+limits = "Used under the current service conditions"
+source = "http://www.ort.edu.uy/en/students"
+checked = 2026-12-31
+found_by = "script"

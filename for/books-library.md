@@ -3,7 +3,7 @@
 
 **Good for:** Textbooks, articles and databases you would otherwise pay for.
 
-80 offers · 74 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+87 offers · 80 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## United States · 9 schools
 
@@ -24,9 +24,20 @@
 - **University of Hertfordshire**: [Libby e-books, interlibrary loans and no overdue fines](https://ask.herts.ac.uk/lrc-services-and-support-to-help-reduce-costs)
 - **University of Oxford**: [Bodleian online library from anywhere](https://www.bodleian.ox.ac.uk/services/remote-access)
 
+## Argentina · 3 schools
+
+- **Instituto Universitario de la Policía Federal**: [Astrea Virtual](https://www.universidad-policial.edu.ar/biblioteca.html) 🤖, [Hammurabi Digital](https://www.universidad-policial.edu.ar/biblioteca.html) 🤖
+- **Universidad Nacional de Río Cuarto**: [Library database searches (consulta a bases de datos)](https://www.juanfilloy.bib.unrc.edu.ar/servicios) 🤖
+- **Universidad Nacional de Río Negro**: [Library membership and services (Bibliotecas)](https://www.unrn.edu.ar/section/59/bibliotecas.html) 🤖
+
 ## Belgium · 1 school
 
 - **Hogeschool Gent**: [Library book loans (Lenen van werken)](https://www.hogent.be/student/bibliotheken/bibliotheekreglement/) 🤖, [Interlibrary loan (Interbibliothecair leenverkeer)](https://www.hogent.be/student/bibliotheken/bibliotheekreglement/) 🤖
+
+## Brazil · 2 schools
+
+- **Universidade de Mogi das Cruzes**: [Periódicos CAPES](https://www.umc.br/bibliotecas-virtuais/) 🤖
+- **Universidade Federal do Acre**: [CAPES Journal Portal (Portal da Capes)](http://www2.ufac.br/biblioteca) 🤖
 
 ## Bulgaria · 3 schools
 
@@ -106,6 +117,10 @@
 ## New Zealand · 1 school
 
 - **Massey University**: [Free return post for library books](https://www.massey.ac.nz/study/library/borrowing-requesting-and-logging-in/requesting-items-from-massey-and-other-libraries/)
+
+## Nicaragua · 1 school
+
+- **Universidad Nicaragüense de Ciencia y Tecnología**: [ELibro digital library](https://www.ucyt.edu.ni/bienestar-universitario/) 🤖
 
 ## Philippines · 2 schools
 

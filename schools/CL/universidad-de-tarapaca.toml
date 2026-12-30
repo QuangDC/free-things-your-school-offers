@@ -1,0 +1,23 @@
+name = "Universidad de Tarapacá"
+country = "CL"
+website = "http://www.uta.cl/"
+
+[[offers]]
+name = "Sports tournaments and workshops (DAE Deportes)"
+category = "other"
+summary = "Free sports tournaments, workshops and events for the student community, held at different times of the day."
+who = "Student community"
+limits = "Internal tournaments run all year."
+source = "https://webdae.uta.cl"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Campus shuttle buses (Buses de Acercamiento)"
+category = "transport"
+summary = "Free buses that carry students from their homes to the campuses."
+who = "Students"
+limits = "Runs according to the academic calendar."
+source = "https://webdae.uta.cl"
+checked = 2026-12-31
+found_by = "script"

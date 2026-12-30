@@ -1,0 +1,13 @@
+name = "Universidade Federal do Rio de Janeiro"
+country = "BR"
+website = "http://www.ufrj.br/"
+
+[[offers]]
+name = "University restaurant meals (Auxílio Alimentação)"
+category = "food"
+summary = "Free meals at UFRJ university restaurants under the student assistance programme."
+who = "Students in the UFRJ student assistance programme"
+how = "Apply through UFRJ student assistance (assistência estudantil)."
+source = "https://ufrj.br/ensino-e-pesquisa/assistencia-estudantil/beneficios-atuais/"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,14 @@
+name = "Universidade de Mogi das Cruzes"
+country = "BR"
+website = "https://www.umc.br/"
+
+[[offers]]
+name = "Periódicos CAPES"
+category = "library"
+summary = "CAPES journal portal giving full texts from over 48,000 journal titles and access to more than 130 databases."
+who = "Students, researchers and staff"
+how = "On campus it works from university IP addresses; off campus, log in via CAFe"
+limits = "Off-campus access requires a CAFe login"
+source = "https://www.umc.br/bibliotecas-virtuais/"
+checked = 2026-12-31
+found_by = "script"

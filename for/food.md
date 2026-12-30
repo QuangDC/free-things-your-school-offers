@@ -3,7 +3,7 @@
 
 **Good for:** Groceries and meals when money is short.
 
-363 offers · 353 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+366 offers · 356 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## United States · 304 schools
 
@@ -341,12 +341,18 @@
 - **University of Manchester**: [Community fridge and SU Eats meal kits](https://www.studentsupport.manchester.ac.uk/finances/unexpected-financial-need/), [Free breakfasts at the Learning Commons and in exam season](https://www.studentsupport.manchester.ac.uk/finances/unexpected-financial-need/)
 - **University of York**: [Food pantry](https://www.york.ac.uk/students/support/money-housing/cost-of-living/) 🤖
 
+## Argentina · 1 school
+
+- **Universidad Nacional de La Plata**: [University canteen meals (Comedor Universitario)](https://unlp.edu.ar/estudiantes/) 🤖
+
 ## Belgium · 1 school
 
 - **Katholieke Universiteit Leuven, Campus Kortrijk**: [Hot drinks (warme chocomelk, koffie of thee)](https://kulak.kuleuven.be/nl/studeren/studentenvoorzieningen/ontspannen-blok) 🤖, [Fruit (gratis stuk fruit)](https://kulak.kuleuven.be/nl/studeren/studentenvoorzieningen/ontspannen-blok) 🤖
 
-## Brazil · 1 school
+## Brazil · 3 schools
 
+- **Universidade Estadual do Ceará**: [University restaurant meal (Restaurante Universitário)](https://www.uece.br/espaco-do-aluno/restaurante-universitario/) 🤖
+- **Universidade Federal do Rio de Janeiro**: [University restaurant meals (Auxílio Alimentação)](https://ufrj.br/ensino-e-pesquisa/assistencia-estudantil/beneficios-atuais/) 🤖
 - **University of São Paulo**: [Emergency free meals at university restaurants](https://prip.usp.br/servicos/alimentacao/)
 
 ## Canada · 8 schools

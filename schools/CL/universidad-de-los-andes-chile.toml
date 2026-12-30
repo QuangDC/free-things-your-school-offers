@@ -1,0 +1,25 @@
+name = "Universidad de los Andes, Chile"
+country = "CL"
+website = "http://www.uandes.cl/"
+
+[[offers]]
+name = "Student accident insurance (Seguro de Accidente Escolar)"
+category = "health"
+summary = "Law-based student accident insurance giving free medical care in public facilities after accidents on campus or on the commute."
+who = "Students (covered by law)"
+how = "Tell your career's academic coordinator"
+limits = "Covers accidents at the university or on the trip between home and campus"
+source = "https://www.uandes.cl/informacion-general/accidentes/estudiantes/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Psychological counselling (Orientaciones Psicológicas)"
+category = "health"
+summary = "Four free psychological counselling sessions to clarify difficulties and get a safe space to talk."
+who = "Students"
+how = "Book through the Banner student portal, Bienestar section"
+limits = "Four sessions only; referrals afterwards are at other rates"
+source = "https://www.uandes.cl/universidad/campus/campus-saludable/orientaciones-psicologicas/"
+checked = 2026-12-31
+found_by = "script"

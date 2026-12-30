@@ -1,0 +1,13 @@
+name = "Universidad Señor de Sipán"
+country = "PE"
+website = "http://www.uss.edu.pe/"
+
+[[offers]]
+name = "Accident insurance (Seguro de Accidentes Personales)"
+category = "health"
+summary = "Free personal accident insurance for students, giving cover for unexpected accidents."
+who = "Students"
+limits = "Personal accident cover only."
+source = "https://www.uss.edu.pe/acompanamiento-estudiante"
+checked = 2026-12-31
+found_by = "script"

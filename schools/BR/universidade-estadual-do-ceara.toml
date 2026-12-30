@@ -1,0 +1,12 @@
+name = "Universidade Estadual do Ceará"
+country = "BR"
+website = "http://www.uece.br/"
+
+[[offers]]
+name = "University restaurant meal (Restaurante Universitário)"
+category = "food"
+summary = "Undergraduate students registered in CadFECOP get free meals at the university restaurant."
+who = "Undergraduate students registered in CadFECOP"
+source = "https://www.uece.br/espaco-do-aluno/restaurante-universitario/"
+checked = 2026-12-31
+found_by = "script"

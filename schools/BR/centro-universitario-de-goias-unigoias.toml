@@ -1,0 +1,12 @@
+name = "Centro Universitário De Goiás - UNIGOIÁS"
+country = "BR"
+website = "https://unigoias.com.br/"
+
+[[offers]]
+name = "Digital skills course (Inclusão Digital)"
+category = "learning"
+summary = "Free course on Office tools (Word, Excel, PowerPoint), email and safe internet use."
+who = "Enrolled students"
+source = "https://unigoias.com.br/extensao/"
+checked = 2026-12-31
+found_by = "script"

@@ -3,7 +3,7 @@
 
 **Good for:** Buses, trains, shuttles, bikes and safe rides home.
 
-384 offers · 369 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+390 offers · 375 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## United States · 295 schools
 
@@ -342,6 +342,12 @@
 - **University of Stirling**: [Bus, shuttle or transit rides](https://www.stir.ac.uk/student-life/explore-scotland/) 🤖
 - **University of York**: [Bus, shuttle or transit rides](https://www.york.ac.uk/study/student-life/commuting/) 🤖
 
+## Argentina · 3 schools
+
+- **Universidad Nacional de Avellaneda**: [Student SUBE bus card (Boleto Estudiantil)](https://undav.edu.ar/secretarias/bienestar-universitario/boleto-estudiantil) 🤖
+- **Universidad Nacional de Salta**: [Student bus pass (SAETA)](https://www.unsa.edu.ar/estudiantes/) 🤖
+- **Universidad Nacional del Oeste**: [Student bus trips (Boleto Estudiantil)](https://uno.edu.ar/estudiantes-uno/boleto-estudiantil.html) 🤖
+
 ## Brazil · 1 school
 
 - **University of São Paulo**: [BUSP bus pass to the metro](https://www.fea.usp.br/fea/bilhete-unico-e-busp)
@@ -362,6 +368,11 @@
 - **University of the Fraser Valley**: [Campus shuttlebus](https://www.ufv.ca/current-students/campus-services/) 🤖
 - **University of Toronto**: [Bus, shuttle or transit rides](https://www.utm.utoronto.ca/shuttle/) 🤖
 
+## Chile · 2 schools
+
+- **Universidad de Tarapacá**: [Campus shuttle buses (Buses de Acercamiento)](https://webdae.uta.cl) 🤖
+- **Universidad Mayor**: [Campus shuttle bus (Campus Huechuraba)](https://www.umayor.cl/um/servicios-estudiantiles/Buses) 🤖
+
 ## China mainland · 1 school
 
 - **North China University of Science and Technology**: [Campus shuttle (student residences)](http://www.hebeiuniteduniversity.com/student-life/student-council/resident-life) 🤖
@@ -369,6 +380,10 @@
 ## Greece · 1 school
 
 - **American College of Thessaloniki**: [ACT Campus Shuttle Bus](https://www.act.edu/student-services/housing) 🤖
+
+## Honduras · 1 school
+
+- **Universidad Nacional Autónoma de Honduras**: [Student bus (Mi Bienestar UNAH)](https://www.unah.edu.hn/mibienestarunah/) 🤖
 
 ## Ireland · 2 schools
 

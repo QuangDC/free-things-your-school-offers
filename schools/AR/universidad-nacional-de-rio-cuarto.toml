@@ -1,0 +1,14 @@
+name = "Universidad Nacional de Río Cuarto"
+country = "AR"
+website = "http://www.unrc.edu.ar/"
+
+[[offers]]
+name = "Library database searches (consulta a bases de datos)"
+category = "library"
+summary = "Searching the library's CD-ROM databases through the library computer network is free."
+who = "Members of the university community"
+how = "Use the library's computer network at the central library"
+limits = "Database collection is old (CD-ROM era)"
+source = "https://www.juanfilloy.bib.unrc.edu.ar/servicios"
+checked = 2026-12-31
+found_by = "script"

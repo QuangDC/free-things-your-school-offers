@@ -1,0 +1,13 @@
+name = "Universidad Católica de Santa Fe"
+country = "AR"
+website = "http://www.ucsf.edu.ar/"
+
+[[offers]]
+name = "Drama workshop (Taller de Teatro)"
+category = "culture"
+summary = "Free theatre workshop with improvisation, voice and body training for the stage."
+who = "Members of the university community, including students"
+how = "Contact the university culture office (Bienestar Universitario)."
+source = "https://www.ucsf.edu.ar/bienestar-universitario/cultura/"
+checked = 2026-12-31
+found_by = "script"

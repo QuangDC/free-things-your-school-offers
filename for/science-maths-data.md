@@ -3,7 +3,7 @@
 
 **Good for:** Statistics, modelling, maps, chemistry drawings, thesis data.
 
-318 offers · 150 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+319 offers · 151 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -193,9 +193,10 @@
 - **Niigata University**: [MATLAB](https://www.cais.niigata-u.ac.jp/service/software/matlab/) 🤖
 - **The University of Tokyo**: [MATLAB campus-wide licence](https://utelecon.adm.u-tokyo.ac.jp/en/matlab/), [Stata/SE via Remote Windows Environment](https://utelecon.adm.u-tokyo.ac.jp/en/eccs/vdi-windows/) 🤖
 
-## Mexico · 1 school
+## Mexico · 2 schools
 
 - **National Autonomous University of Mexico**: [MATLAB for the UNAM community](https://www.tic.unam.mx/2019/08/26/matlab-disponible-para-comunidad-unam/), [Mathematica (Wolfram) licence](https://docencia.tic.unam.mx/wordpress/wolfram-academy/) 🤖
+- **Universidad la Concordia**: [Mathematica](https://www.universidadlaconcordia.edu.mx/laboratorios-virtuales) 🤖
 
 ## Portugal · 2 schools
 

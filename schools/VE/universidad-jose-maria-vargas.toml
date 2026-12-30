@@ -1,0 +1,14 @@
+name = "Universidad José Maria Vargas"
+country = "VE"
+website = "http://www.ujmv.edu/"
+
+[[offers]]
+name = "Medical care (Sistema Integral de Salud)"
+category = "health"
+summary = "Free general medicine, gynaecology, paediatrics and basic treatment at the university health service."
+who = "University community (students)"
+how = "Go to the medical service on floor 1 of the Annex building; first come, first served"
+limits = "General medicine, gynaecology, paediatrics and basic treatments"
+source = "https://www.ujmv.edu/estudiantes"
+checked = 2026-12-31
+found_by = "script"

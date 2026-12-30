@@ -1,0 +1,36 @@
+name = "Universidad Intercontinental"
+country = "MX"
+website = "https://www.uic.mx/"
+
+[[offers]]
+name = "MemoQ"
+category = "software"
+summary = "Professional translation software (computer-assisted translation) licensed free for practice work."
+who = "Students of the on-site Translation, Localization and Interpretation degree"
+how = "Available in the on-site programme during your practice"
+limits = "For practice work; on-site programme only"
+source = "https://uic.mx/licenciaturas/traduccion-localizacion-e-interpretacion/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Wordfast Pro"
+category = "software"
+summary = "Professional translation software (computer-assisted translation) licensed free for practice work."
+who = "Students of the on-site Translation, Localization and Interpretation degree"
+how = "Available in the on-site programme during your practice"
+limits = "For practice work; on-site programme only"
+source = "https://uic.mx/licenciaturas/traduccion-localizacion-e-interpretacion/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "XTRF"
+category = "software"
+summary = "Project management software for translation agencies, licensed free for practice work."
+who = "Students of the on-site Translation, Localization and Interpretation degree"
+how = "Available in the on-site programme during your practice"
+limits = "For practice work; on-site programme only"
+source = "https://uic.mx/licenciaturas/traduccion-localizacion-e-interpretacion/"
+checked = 2026-12-31
+found_by = "script"

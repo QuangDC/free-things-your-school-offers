@@ -1,0 +1,14 @@
+name = "University of Technology, Jamaica"
+country = "JM"
+website = "http://www.utech.edu.jm/"
+
+[[offers]]
+name = "Short-term counselling (Counselling Unit)"
+category = "health"
+summary = "Free short-term one-on-one supportive psychotherapy from the Counselling Unit team of licensed counsellors and psychologists."
+who = "All students"
+how = "Schedule by phone: (876) 940-1621 ext. 2717"
+limits = "Short-term support only; Western Campus counsellor available Mon-Fri 8am-4pm by Zoom or phone"
+source = "https://www.utech.edu.jm/campus-life/medical-centre/counselling-unit/"
+checked = 2026-12-31
+found_by = "script"

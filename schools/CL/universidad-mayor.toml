@@ -1,0 +1,25 @@
+name = "Universidad Mayor"
+country = "CL"
+website = "http://www.umayor.cl/"
+
+[[offers]]
+name = "Campus shuttle bus (Campus Huechuraba)"
+category = "transport"
+summary = "Free university bus to the Huechuraba campus, which also serves the schools for trips."
+who = "Students"
+how = "Requests for trips are made through your school (Escuela)."
+limits = "Transport for activities must be requested through the student's school."
+source = "https://www.umayor.cl/um/servicios-estudiantiles/Buses"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Extra self-study courses (Curso de autoaprendizaje)"
+category = "learning"
+summary = "Extra self-study courses at no cost for students of this online civil informatics degree plan."
+who = "Students in this online civil informatics plan"
+how = "Browse the courses listed on the programme page."
+limits = "Only for this online degree plan."
+source = "https://advance.umayor.cl/educacion-online/ingenieria-civil-informatica-plan-continuidad"
+checked = 2026-12-31
+found_by = "script"

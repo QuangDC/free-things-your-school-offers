@@ -1,0 +1,13 @@
+name = "Universidad Salvadorena \"Alberto Masferrer\""
+country = "SV"
+website = "http://www.usam.edu.sv/"
+
+[[offers]]
+name = "Arts workshops (espacios formativos gratuitos)"
+category = "culture"
+summary = "Free workshops in music, choir, theatre, dance, drawing and painting, led by teachers."
+who = "USAM students"
+how = "Ask the Coordinación de Expresiones Artísticas or the USAM Centro de Cultura."
+source = "https://www.usam.edu.sv/experiencia"
+checked = 2026-12-31
+found_by = "script"

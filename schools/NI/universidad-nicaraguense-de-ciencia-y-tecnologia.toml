@@ -1,0 +1,13 @@
+name = "Universidad Nicaragüense de Ciencia y Tecnología"
+country = "NI"
+website = "http://www.ucyt.edu.ni/"
+
+[[offers]]
+name = "ELibro digital library"
+category = "library"
+summary = "Digital library with over 180,000 e-books, journals and articles, readable offline in the app."
+who = "Active UCYT students"
+how = "Open the Biblioteca Virtual page of UCYT and use the repository link."
+source = "https://www.ucyt.edu.ni/bienestar-universitario/"
+checked = 2026-12-31
+found_by = "script"

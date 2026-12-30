@@ -1,0 +1,14 @@
+name = "Universidad Nacional del Oeste"
+country = "AR"
+website = "https://uno.edu.ar/"
+
+[[offers]]
+name = "Student bus trips (Boleto Estudiantil)"
+category = "transport"
+summary = "45 free bus trips a month on the SUBE card for regular students who live far from campus."
+who = "Regular undergraduate students who live more than 20 blocks from campus"
+how = "Apply online through the Buenos Aires Province government"
+limits = "45 trips a month, Monday to Saturday; only for regular students"
+source = "https://uno.edu.ar/estudiantes-uno/boleto-estudiantil.html"
+checked = 2026-12-31
+found_by = "script"

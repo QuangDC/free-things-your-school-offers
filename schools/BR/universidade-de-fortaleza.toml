@@ -1,0 +1,13 @@
+name = "Universidade de Fortaleza"
+country = "BR"
+website = "http://www.unifor.br/"
+
+[[offers]]
+name = "Educational insurance (Seguro Educacional)"
+category = "other"
+summary = "Free insurance that keeps paying tuition fees if the financial guarantor loses work, is injured or dies."
+who = "Students in undergraduate, distance and postgraduate courses"
+limits = "Up to six monthly fees for unemployment or injury; short courses only if up to six months."
+source = "https://unifor.br/web/guest/alunos"
+checked = 2026-12-31
+found_by = "script"

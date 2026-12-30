@@ -1,0 +1,25 @@
+name = "Universidad de Flores - Buenos Aires"
+country = "AR"
+website = "https://www.uflouniversidad.edu.ar/"
+
+[[offers]]
+name = "Club UFLO membership"
+category = "other"
+summary = "Club UFLO is free to join and gives access to member benefits such as fitness classes and health offers."
+who = "University community, including students (with a university email)"
+how = "Log in with your @uflouniversidad email and activate a benefit from its page"
+limits = "Each benefit has its own activation steps"
+source = "https://www.uflouniversidad.edu.ar/clubuflo/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "BF Fitness classes (Clases gratis en BF Fitness)"
+category = "other"
+summary = "A first pack of 8 gym classes at BF Fitness at no charge."
+who = "University community with a Club UFLO account"
+how = "Activate through the Club UFLO benefit page with your university email"
+limits = "Only the first pack of 8 classes is free"
+source = "https://www.uflouniversidad.edu.ar/clubuflo/categoria/actividad-fisica/"
+checked = 2026-12-31
+found_by = "script"

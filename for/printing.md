@@ -3,7 +3,7 @@
 
 **Good for:** Paper pages, posters and 3D prints.
 
-171 offers · 169 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+173 offers · 171 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## United States · 132 schools
 
@@ -176,6 +176,10 @@
 
 - **Hochschule Coburg**: [FollowMe print system (Drucksystem)](https://www.hs-coburg.de/hochschule/organisation/servicestellen/it-zentrum/) 🤖
 
+## Haiti · 1 school
+
+- **Université d'Etat d'Haiti**: [Printing and copying (reprographie)](https://www.ueh.edu.ht:443/pages/vie-etudiante) 🤖
+
 ## Ireland · 2 schools
 
 - **University College Cork**: [Library 3D printing](https://libguides.ucc.ie/3D-printing)
@@ -215,6 +219,10 @@
 ## Thailand · 1 school
 
 - **Thammasat University**: [Printers in Puey Ungphakorn Library](https://tu.ac.th/en/academic/campuslife/) 🤖
+
+## Trinidad & Tobago · 1 school
+
+- **University of the Southern Caribbean**: [Scanning service (library)](https://library.usc.edu.tt/copy-print-and-scan) 🤖
 
 ## United Arab Emirates · 1 school
 

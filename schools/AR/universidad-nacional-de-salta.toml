@@ -1,0 +1,14 @@
+name = "Universidad Nacional de Salta"
+country = "AR"
+website = "http://www.unsa.edu.ar/"
+
+[[offers]]
+name = "Student bus pass (SAETA)"
+category = "transport"
+summary = "Free public bus pass for regular UNSa students, valid for the school year."
+who = "Regular UNSa students listed in the SAETA student roster"
+how = "Check your DNI number on the SAETA site and renew the card at a SAETA self-service terminal"
+limits = "You must be on the SAETA roster and renew the card"
+source = "https://www.unsa.edu.ar/estudiantes/"
+checked = 2026-12-31
+found_by = "script"

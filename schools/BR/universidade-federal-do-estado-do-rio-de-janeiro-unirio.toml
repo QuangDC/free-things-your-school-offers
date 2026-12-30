@@ -1,0 +1,14 @@
+name = "Universidade Federal do Estado do Rio de Janeiro (UNIRIO)"
+country = "BR"
+website = "http://www.unirio.br/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Cloud version of Office 365 for Education, with apps such as Word, PowerPoint and Skype, usable for free."
+who = "Students with a @edu.unirio.br email account"
+how = "Register your @edu.unirio.br email on Microsoft's education Office page"
+limits = "Cloud/web use through the university email account"
+source = "https://www.unirio.br/dtic/manuais/como-criar-uma-conta-no-office-365-web"
+checked = 2026-12-31
+found_by = "script"

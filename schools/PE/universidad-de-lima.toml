@@ -1,0 +1,23 @@
+name = "Universidad de Lima"
+country = "PE"
+website = "http://www.ulima.edu.pe/"
+
+[[offers]]
+name = "MOOC courses (Cursos gratuitos MOOC)"
+category = "learning"
+summary = "Free online open courses (MOOC) on subjects such as financial accounting for non-specialists."
+who = "Students from the 7th cycle onward, and alumni"
+how = "Browse the MOOC page and sign up for a course"
+source = "https://www.ulima.edu.pe/educacion-ejecutiva/mooc"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Art workshops (Talleres Artísticos)"
+category = "culture"
+summary = "Free art workshops taught by qualified teachers through the Department of Artistic Activities."
+who = "Students and graduates of Universidad de Lima"
+how = "Sign up through the Department of Artistic Activities"
+source = "https://www.ulima.edu.pe/internacional/para-alumnos-extranjeros"
+checked = 2026-12-31
+found_by = "script"

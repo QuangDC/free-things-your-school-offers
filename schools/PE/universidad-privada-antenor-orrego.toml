@@ -1,0 +1,25 @@
+name = "Universidad Privada Antenor Orrego"
+country = "PE"
+website = "http://www.upao.edu.pe/"
+
+[[offers]]
+name = "Lab tests for new students (Análisis gratuitos)"
+category = "health"
+summary = "Free clinical lab tests for newly admitted students at the campus clinical lab."
+who = "Newly admitted students"
+how = "Go to the campus clinical laboratory"
+limits = "Compulsory for new students"
+source = "https://upao.edu.pe/pregrado/bienestar-universitario/servicios-de-salud/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Medicines (Botiquín Universitario)"
+category = "health"
+summary = "The campus first-aid kit gives students medicines free of charge when a doctor prescribes them."
+who = "Students"
+how = "Go to the campus first-aid kit (Botiquín) with a prescription"
+limits = "Only medicines matching a medical prescription"
+source = "https://upao.edu.pe/pregrado/bienestar-universitario/servicios-de-salud/"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,14 @@
+name = "Universidade do Estado de Santa Catarina"
+country = "BR"
+website = "http://www.udesc.br/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Microsoft Office suite (Word, Excel, PowerPoint, Outlook and more) for students to install on personal computers."
+who = "Students (undergraduate and postgraduate) enrolled and active in SIGA"
+how = "Log in at office.udesc.br with your institutional account and click Install Office."
+limits = "Up to 5 personal computers (Windows or Mac); licence lasts only while you are enrolled."
+source = "https://www.udesc.br/sistemas/office365"
+checked = 2026-12-31
+found_by = "script"

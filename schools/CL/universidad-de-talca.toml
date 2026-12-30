@@ -1,0 +1,14 @@
+name = "Universidad de Talca"
+country = "CL"
+website = "http://www.utalca.cl/"
+
+[[offers]]
+name = "Nursing and psychology care (Salud Estudiantil)"
+category = "health"
+summary = "Nursing and psychology appointments are free for undergraduate students; other services have reduced prices."
+who = "Undergraduate students"
+how = "Through the Dirección de Salud del Estudiante (DSE)"
+limits = "Hybrid format; other services are not free"
+source = "https://www.utalca.cl/it/experiencia-utalca/salud-estudiantil/"
+checked = 2026-12-31
+found_by = "script"

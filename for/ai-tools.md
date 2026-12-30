@@ -3,7 +3,7 @@
 
 **Good for:** Explaining, summarising, coding help. Check your course rules first.
 
-96 offers · 90 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+97 offers · 91 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -119,6 +119,10 @@
 ## Japan · 1 school
 
 - **Baika Women's University**: [Generative AI tools (生成AIツール)](http://www.baika.ac.jp/campuslife/support/study.html) 🤖
+
+## Mexico · 1 school
+
+- **Universidad la Concordia**: [Wolfram Alpha](https://www.universidadlaconcordia.edu.mx/laboratorios-virtuales) 🤖
 
 ## New Zealand · 1 school
 

@@ -1,0 +1,14 @@
+name = "Universidad de Chile"
+country = "CL"
+website = "http://www.uchile.cl/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office 365 that students can install on their personal computers and mobile devices at no cost."
+who = "Students and staff with an active Universidad de Chile link"
+how = "Use your Cuenta UChile to install it on personal devices"
+limits = "Up to 5 devices (Windows or macOS, plus mobile). Former students and alumni cannot use it."
+source = "https://vti.uchile.cl/software-y-aplicaciones/"
+checked = 2026-12-31
+found_by = "script"

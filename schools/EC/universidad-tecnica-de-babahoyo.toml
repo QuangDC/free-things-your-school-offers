@@ -1,0 +1,13 @@
+name = "Universidad Técnica de Babahoyo"
+country = "EC"
+website = "http://www.utb.edu.ec/"
+
+[[offers]]
+name = "Student welfare services (Bienestar Universitario)"
+category = "other"
+summary = "Free health care, psychopedagogical guidance and social work to help students stay in university."
+who = "Students of the university community"
+how = "Contact Bienestar Universitario at the Babahoyo campus or the FACIAG and Quevedo extensions."
+source = "http://vice-academico.utb.edu.ec/bienestar_universitario"
+checked = 2026-12-31
+found_by = "script"
