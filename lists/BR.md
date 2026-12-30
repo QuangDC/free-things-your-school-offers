@@ -3,25 +3,19 @@
 
 **2 offers · 1 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
-Press a school to open it, then a field.
+Press a school to open it. Its offers are sorted by field of study, then by what every student can use.
 
 <details>
 <summary><b>University of São Paulo</b> (Universidade de São Paulo) · 2 offers</summary>
 
 [School website](https://www5.usp.br) · [Edit this school](../schools/BR/university-of-sao-paulo.toml)
 
-**For every student**
+**Getting around · 1**
 
-*Getting around*
+- **[BUSP bus pass to the metro](https://www.fea.usp.br/fea/bilhete-unico-e-busp)**: A USP transit card covers the circular buses linking the main campus with Butantã metro station. Valid only on certain campus circular lines, with limited use. Request the Bilhete USP in your USP student system under Cartão USP. *For: USP students, teachers and staff at the São Paulo main campus.* Checked 2026-12-30
 
-| What | What you get | Who | How to get it | Also for | Checked |
-|---|---|---|---|---|---|
-| [BUSP bus pass to the metro](https://www.fea.usp.br/fea/bilhete-unico-e-busp) | A USP transit card covers the circular buses linking the main campus with Butantã metro station.<br>*Valid only on certain campus circular lines, with limited use.* | USP students, teachers and staff at the São Paulo main campus. | Request the Bilhete USP in your USP student system under Cartão USP. |  | 2026-12-30 |
+**Food · 1**
 
-*Food*
-
-| What | What you get | Who | How to get it | Also for | Checked |
-|---|---|---|---|---|---|
-| [Emergency free meals at university restaurants](https://prip.usp.br/servicos/alimentacao/) | Students granted emergency food aid eat at USP's restaurants without paying.<br>*Needs approval and lasts six months; other students pay a subsidised price.* | USP students approved for emergency food aid. | Apply for emergency aid as described on the student support (PRIP) pages. |  | 2026-12-30 |
+- **[Emergency free meals at university restaurants](https://prip.usp.br/servicos/alimentacao/)**: Students granted emergency food aid eat at USP's restaurants without paying. Needs approval and lasts six months; other students pay a subsidised price. Apply for emergency aid as described on the student support (PRIP) pages. *For: USP students approved for emergency food aid.* Checked 2026-12-30
 
 </details>

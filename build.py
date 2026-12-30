@@ -90,14 +90,16 @@ TITLES = {g[0]: g[1] for g in ALL} | {"other": "Everything else"}
 STUDY_FILES = {g[0] for g in STUDY}
 
 
-def table(offers, today):
-    """Rows are (offer, titles of the other groups it fits)."""
-    out = ["| What | What you get | Who | How to get it | Also for | Checked |", "|---|---|---|---|---|---|"]
+def items(offers, today):
+    """A plain list, because the GitHub phone app may not draw wide tables inside folded sections. Rows are (offer, other groups)."""
+    out = []
     for o, also in sorted(offers, key=lambda x: x[0]["name"].lower()):
-        get = cell(o["summary"]) + (f"<br>*{cell(o['limits'])}*" if o.get("limits", "").strip() else "")
+        end = lambda s: s.strip() if s.strip().endswith((".", "!", "?")) else s.strip() + "."
+        text = " ".join(end(cell(o.get(k, ""))) for k in ("summary", "limits", "how") if o.get(k, "").strip())
         old = " ⚠️ old" if (today - o["checked"]).days > 365 else ""
         old += " 🤖" if o.get("found_by") else ""
-        out.append(f"| [{cell(o['name'])}]({o['source']}) | {get} | {cell(o['who'])} | {cell(o.get('how', '') or 'See the link')} | {', '.join(also)} | {o['checked']}{old} |")
+        more = f" Also for: {', '.join(also)}." if also else ""
+        out.append(f"- **[{cell(o['name'])}]({o['source']})**: {text} *For: {end(cell(o['who']))}*{more} Checked {o['checked']}{old}")
     return "\n".join(out)
 
 
@@ -107,16 +109,8 @@ def by_field(offers, today):
     for o in offers:
         first, *rest = groups_of(o)
         parts.setdefault(first, []).append((o, [TITLES[g] for g in rest]))
-    out = []
-    for kind, wanted in (("For your field", True), ("For every student", False)):
-        some = [g for g in TITLES if g in parts and (g in STUDY_FILES) == wanted]
-        if some:
-            out.append(f"**{kind}**\n")
-        for g in some:
-            n = len(parts[g])
-            out.append(f"<details>\n<summary>{TITLES[g]} · {n}</summary>\n\n{table(parts[g], today)}\n\n</details>\n" if len(offers) > 3
-                       else f"*{TITLES[g]}*\n\n{table(parts[g], today)}\n")
-    return "\n".join(out)
+    order = sorted((g for g in TITLES if g in parts), key=lambda g: g not in STUDY_FILES)
+    return "\n".join(f"**{TITLES[g]} · {len(parts[g])}**\n\n{items(parts[g], today)}\n" for g in order)
 
 
 def by_group(data, codes):
@@ -198,7 +192,7 @@ def main():
         pages = [(f"{c}.md", 0, len(here))] if len(here) <= 150 else [(f"{c}-{i // 100 + 1}.md", i, i + 100) for i in range(0, len(here), 100)]
         for file, a, b in pages:
             back = f"\n[Back to all schools in {COUNTRIES[c]}]({c}.md)\n" if len(pages) > 1 else ""
-            (ROOT / "lists" / file).write_text("\n".join([NOTE, top + back + "\nPress a school to open it, then a field.\n"] + blocks[a:b]).rstrip() + "\n", "utf-8")
+            (ROOT / "lists" / file).write_text("\n".join([NOTE, top + back + "\nPress a school to open it. Its offers are sorted by field of study, then by what every student can use.\n"] + blocks[a:b]).rstrip() + "\n", "utf-8")
         if len(pages) > 1:
             index = [f"- [{cell(d['name'])}]({pages[k // 100][0]}) · {len(d['offers'])}" for k, (_, d) in enumerate(here)]
             (ROOT / "lists" / f"{c}.md").write_text("\n".join([NOTE, top + "\nPress a school to go to its page. The number is how many offers it has.\n"] + index) + "\n", "utf-8")
