@@ -46,3 +46,14 @@ who = "Students and staff."
 source = "https://www.cabrillo.edu/studentequity/dream-resource-program/free-immigration-legal-services/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Google Workspace"
+category = "cloud"
+summary = "Gmail, Docs, Sheets, Slides and Google Drive through a school account."
+who = "Cabrillo students enrolled in at least one class"
+how = "Sign in with your 7-digit student ID @student.cabrillo.edu and the same password as Canvas."
+limits = "Only while enrolled in at least one class; a waitlist does not activate it."
+source = "https://www.cabrillo.edu/computer-technology-center/student-technology-how-to-guide/"
+checked = 2026-12-31
+found_by = "script"

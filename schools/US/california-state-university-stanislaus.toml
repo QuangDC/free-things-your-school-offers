@@ -47,3 +47,33 @@ how = "Download it from your Microsoft 365 dashboard."
 source = "https://www.csustan.edu/oit/licensed-software-tools"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "VoiceThread"
+category = "cloud"
+summary = "Online tool for making presentations from PowerPoint, PDF, audio, video and other files."
+who = "Students"
+how = "Click Sign in at csustan.voicethread.com to get started"
+source = "https://www.csustan.edu/oit/contact-support/licensed-software-tools"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Zoom"
+category = "cloud"
+summary = "Online meetings and video conferencing, with Pro accounts for all users."
+who = "All current students, faculty and staff"
+how = "Download the Zoom app and sign in with SSO using csustan"
+source = "https://www.csustan.edu/oit/zoom-support"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Adobe Express"
+category = "cloud"
+summary = "Web and mobile app for presentations, resumes, posters and AI-assisted design."
+who = "Students, faculty and staff"
+how = "Log in at express.adobe.com with your Stan State email"
+source = "https://www.csustan.edu/oit/adobe-creative-campus"
+checked = 2026-12-31
+found_by = "script"

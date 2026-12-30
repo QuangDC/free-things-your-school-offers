@@ -39,3 +39,29 @@ limits = "Access is provided only as long as the student is enrolled in credit h
 source = "https://www.nsu.edu/About/Administrative-Offices-Services/oit/Departments/Client-Services/Student-Software"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Sophos antivirus"
+category = "software"
+summary = "Antivirus software to protect your own computer."
+who = "Students"
+how = "Download it from the IT for Students page."
+source = "https://www.nsu.edu/oit/it-for-students"
+checked = 2026-12-31
+
+[[offers]]
+name = "Tutor.com"
+category = "learning"
+summary = "Live one-to-one help online from tutors, day and night, on top of the tutoring lab on campus."
+who = "NSU students"
+source = "https://www.nsu.edu/Academics/Academic-Engagement/Tutoring/Tutoring"
+checked = 2026-12-31
+
+[[offers]]
+name = "Counseling Center"
+category = "health"
+summary = "Individual and group counseling, and help in a crisis."
+who = "NSU students"
+how = "Call (757) 823-8173."
+source = "https://www.nsu.edu/Campus-Life/Our-Campus-Our-Home/Housing/Life-on-Campus/Campus-Resources"
+checked = 2026-12-31

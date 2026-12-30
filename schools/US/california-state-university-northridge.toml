@@ -56,3 +56,33 @@ who = "CSUN students"
 source = "https://news.csun.edu/faculty-and-staff/free-tech-tools-to-help-your-students-thrive/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Azure Dev Tools for Teaching"
+category = "software"
+summary = "Microsoft developer and design tools for academic use"
+who = "Students and faculty"
+how = "Use the 'Learn more about Azure Dev Tools for Teaching' link on the CSUN page"
+limits = "For academic purposes"
+source = "https://www.csun.edu/it/software-services/learning-technologies"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Zoom"
+category = "software"
+summary = "Video meetings, audio and screen sharing for online classes and calls"
+who = "All students, faculty and staff"
+limits = "Up to 300 participants per meeting"
+source = "https://www.csun.edu/it/software-services/learning-technologies"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "myCSUNbox"
+category = "storage"
+summary = "CSUN cloud file storage and sharing, accessible from any device"
+who = "Students, faculty and staff"
+source = "https://www.csun.edu/it/software-services/learning-technologies"
+checked = 2026-12-31
+found_by = "script"

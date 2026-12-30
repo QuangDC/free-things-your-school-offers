@@ -30,3 +30,25 @@ limits = "Riders must show the CoW ID. Hourly route, Monday to Saturday hours on
 source = "https://inside.wooster.edu/facilities/the-transportation-department/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "SPSS Statistics"
+category = "software"
+summary = "Statistical analysis application for data management, testing and reporting."
+who = "Wooster users with Wooster credentials"
+how = "Download from the Technology Services website, sign in with Wooster credentials, and enter the authorization code in the download files"
+limits = "Needs the authorization code included with the download files"
+source = "https://inside.wooster.edu/technology/knowledge-base/available-software/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Stata"
+category = "software"
+summary = "Statistical software for data analysis, data management and graphics."
+who = "Economics and Political Science only"
+how = "Download from the Technology Services website and sign in with Wooster credentials"
+limits = "Only for Economics and Political Science; other students should ask the Help Desk"
+source = "https://inside.wooster.edu/technology/knowledge-base/available-software/"
+checked = 2026-12-31
+found_by = "script"

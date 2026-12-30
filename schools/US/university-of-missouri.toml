@@ -28,3 +28,23 @@ who = "Enrolled Mizzou students and staff"
 source = "https://doit.missouri.edu/services/software/supported-software/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "SPSS Statistics"
+category = "software"
+summary = "Statistical software for data management and analysis, run online."
+who = "Enrolled students and staff"
+how = "Use Software Anywhere online from any computer connected to the Internet."
+source = "https://doit.missouri.edu/services/software/supported-software/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "SAS"
+category = "software"
+summary = "Statistical analysis software for data work, run online."
+who = "Enrolled students and staff"
+how = "Use Software Anywhere online from any computer connected to the Internet."
+source = "https://doit.missouri.edu/services/software/supported-software/"
+checked = 2026-12-31
+found_by = "script"

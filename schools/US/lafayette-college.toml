@@ -20,3 +20,14 @@ limits = "Covers personal devices only."
 source = "https://help.lafayette.edu/technology-guide-for-students/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Google Workspace"
+category = "cloud"
+summary = "Google apps for documents, spreadsheets, slides, calendar and cloud file storage."
+who = "Students"
+how = "Log in at my.lafayette.edu and open the \"My Google Workspace\" block."
+limits = "Students from the Class of 2027 get 10GB of Google Workspace storage."
+source = "https://help.lafayette.edu/technology-guide-for-students/"
+checked = 2026-12-31
+found_by = "script"

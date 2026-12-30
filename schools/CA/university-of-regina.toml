@@ -28,3 +28,25 @@ who = "Students."
 source = "https://www.uregina.ca/student-mental-health/togetherall.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "SPSS Statistics"
+category = "software"
+summary = "Statistics software that students in some course labs can run remotely on a cloud desktop."
+who = "Students in course labs that request access"
+how = "Log in at idp.uregina.ca to launch an Amazon WorkSpaces session, then click the SPSS icon"
+limits = "Only labs that asked for it; sessions time out after 15 minutes of inactivity; not allowed on personal computers"
+source = "https://www.uregina.ca/is/software-downloads.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Solid Edge"
+category = "software"
+summary = "Windows engineering design software that engineering students can download and install."
+who = "Engineering students"
+how = "Download the Solid Edge installer from the page and follow the install instructions"
+limits = "Windows only; accessible only to Engineering students"
+source = "https://www.uregina.ca/is/software-downloads.html"
+checked = 2026-12-31
+found_by = "script"

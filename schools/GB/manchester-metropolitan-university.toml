@@ -40,3 +40,14 @@ how = "Find the Adobe products on the university's IT software pages."
 source = "https://www.mmu.ac.uk/about-us/professional-services/itd/software/adobe"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Adobe Express"
+category = "cloud"
+summary = "All-in-one browser tool for designing presentations, videos, flyers and social posts."
+who = "All staff and students (Adobe Creative Campus partnership)"
+how = "Sign in with your university ID through the Manchester Met Adobe Express login"
+limits = "Graduates keep some access for up to six months"
+source = "https://www.mmu.ac.uk/about-us/professional-services/itd/software/adobe/express"
+checked = 2026-12-31
+found_by = "script"

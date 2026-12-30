@@ -38,3 +38,78 @@ limits = "Free only while actively enrolled and paid. Installed at user's own ri
 source = "https://www.nvcc.edu/student-resources/technology/software.html"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "OneDrive"
+category = "storage"
+summary = "Cloud file storage included with Microsoft Office 365."
+who = "Students, faculty and staff"
+how = "Log in with your full VCCS email and VCCS password, then follow Microsoft's setup steps"
+source = "https://www.nvcc.edu/student-resources/technology/software.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Google Docs"
+category = "cloud"
+summary = "Online word processing and documents, through your student email login."
+who = "Students"
+how = "Log in through myNOVA, click Gmail, then find Google Docs under MORE and EVEN MORE"
+source = "https://www.nvcc.edu/student-resources/technology/software.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "AutoCAD"
+category = "software"
+summary = "Autodesk computer-aided design (CAD) software for drawings."
+who = "Students using the NOVA Virtual Lab"
+how = "Use the NOVA Virtual Lab (Windows 11 desktops, 24x7, from any Windows, Mac or iOS device)"
+limits = "Only on certain virtual machines; limited seats; 15-minute idle timeout"
+source = "https://www.nvcc.edu/student-resources/technology/computer-labs.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Multisim"
+category = "software"
+summary = "Circuit simulation software for electronics design and testing."
+who = "Students using the NOVA Virtual Lab"
+how = "Use the NOVA Virtual Lab (Windows 11 desktops, 24x7, from any Windows, Mac or iOS device)"
+limits = "Only on certain virtual machines; limited seats; 15-minute idle timeout"
+source = "https://www.nvcc.edu/student-resources/technology/computer-labs.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "VMware Workstation Pro"
+category = "software"
+summary = "Software for running virtual machines on one computer."
+who = "Students using the NOVA Virtual Lab"
+how = "Use the NOVA Virtual Lab (Windows 11 desktops, 24x7, from any Windows, Mac or iOS device)"
+limits = "Only on certain virtual machines; limited seats; 15-minute idle timeout"
+source = "https://www.nvcc.edu/student-resources/technology/computer-labs.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Maple"
+category = "software"
+summary = "Software for mathematical computation and technical calculations."
+who = "Students using the NOVA Virtual Lab"
+how = "Use the NOVA Virtual Lab (Windows 11 desktops, 24x7, from any Windows, Mac or iOS device)"
+limits = "Only on certain virtual machines; limited seats; 15-minute idle timeout"
+source = "https://www.nvcc.edu/student-resources/technology/computer-labs.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "MS Project"
+category = "software"
+summary = "Microsoft software for planning project schedules and tasks."
+who = "Students using the NOVA Virtual Lab"
+how = "Use the NOVA Virtual Lab (Windows 11 desktops, 24x7, from any Windows, Mac or iOS device)"
+limits = "Only on certain virtual machines; limited seats; 15-minute idle timeout"
+source = "https://www.nvcc.edu/student-resources/technology/computer-labs.html"
+checked = 2026-12-31
+found_by = "script"

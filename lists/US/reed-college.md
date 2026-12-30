@@ -1,13 +1,13 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Reed College
 
-**7 offers** · [School website](https://www.reed.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/reed-college.toml)
+**8 offers** · [School website](https://www.reed.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/reed-college.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 2
+## Software and subscriptions · 3
 
-[ArcGIS copy for one year](https://www.reed.edu/it/help/software/gis.html), [Microsoft 365](https://www.reed.edu/it/facilities/getting-equipment.html)
+[ArcGIS copy for one year](https://www.reed.edu/it/help/software/gis.html), [Mathematica](https://www.reed.edu/it/help/software/index.html), [Microsoft 365](https://www.reed.edu/it/facilities/getting-equipment.html)
 
 Details for each one are under its field below.
 
@@ -18,6 +18,10 @@ Details for each one are under its field below.
 ## Engineering and architecture · 1
 
 - **[ArcGIS copy for one year](https://www.reed.edu/it/help/software/gis.html)**: Reed students can get a free copy of the ArcGIS mapping software for one year. Free for one year while enrolled in classes. *For: Currently enrolled Reed students.* Also for: Science, maths and data. Checked 2026-12-31 ✅ 🤖
+
+## Science, maths and data · 1
+
+- **[Mathematica](https://www.reed.edu/it/help/software/index.html)**: Wolfram technical computing software for maths and data work. Due to licensing restrictions, some software may only work while on campus. Install on your personal computer; see downloads.reed.edu for the full list. *For: Students (install on personal computers).* Checked 2026-12-31 ✅ 🤖
 
 ## Papers, notes and storage · 1
 

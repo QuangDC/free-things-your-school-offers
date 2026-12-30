@@ -1,23 +1,28 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Humboldt State University
 
-**7 offers** · [School website](https://www.humboldt.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/humboldt-state-university.toml)
+**11 offers** · [School website](https://www.humboldt.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/humboldt-state-university.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 2
+## Software and subscriptions · 6
 
-[Autodesk software](https://hsu-forms.humboldt.edu/software/), [TimelyCare](https://www.humboldt.edu/wellbeing)
+[Adobe Creative Cloud](https://hsu-forms.humboldt.edu/software/), [Autodesk software](https://hsu-forms.humboldt.edu/software/), [Minitab](https://hsu-forms.humboldt.edu/software/), [Snap 11 Professional](https://hsu-forms.humboldt.edu/software/), [TimelyCare](https://www.humboldt.edu/wellbeing), [Windows 11 Education](https://hsu-forms.humboldt.edu/software/)
 
 Details for each one are under its field below.
 
-## Design, art, film and media · 1
+## Design, art, film and media · 2
 
+- **[Adobe Creative Cloud](https://hsu-forms.humboldt.edu/software/)**: Creative apps for video, design, photography and the web, including Acrobat. Download from the campus software page after logging in. *For: Students, faculty and staff.* Checked 2026-12-31 ❔ 🤖
 - **[Camera and equipment loans](https://www.humboldt.edu/its/help/top-help-desk-issues)**: Borrow equipment such as cameras, projectors or calculators. *For: Students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
 
 ## Engineering and architecture · 1
 
 - **[Autodesk software](https://hsu-forms.humboldt.edu/software/)**: Design and drafting tools such as AutoCAD. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
+
+## Science, maths and data · 1
+
+- **[Minitab](https://hsu-forms.humboldt.edu/software/)**: Statistical package for data analysis, charts and statistical tests. Windows only; for home use. Log in to the campus software page to download; license and install instructions are included. *For: Humboldt employees and students.* Checked 2026-12-31 ❔ 🤖
 
 ## Laptops and equipment to borrow · 1
 
@@ -35,3 +40,8 @@ Details for each one are under its field below.
 
 - **[Period products](https://www.humboldt.edu/basic-needs/menstrual-products)**: Pads and tampons on campus. *For: Students.* Checked 2026-12-30 ✅ 🤖
 - **[TimelyCare](https://www.humboldt.edu/wellbeing)**: Online counselling and health support. *For: Students.* Checked 2026-12-30 ❔ 🤖
+
+## Everything else · 2
+
+- **[Snap 11 Professional](https://hsu-forms.humboldt.edu/software/)**: Survey software for building and running surveys. Do not share with anyone who is not a current student, faculty or staff. Download from the campus software page after logging in. *For: Humboldt users under the campus licence.* Checked 2026-12-31 ❔ 🤖
+- **[Windows 11 Education](https://hsu-forms.humboldt.edu/software/)**: Windows operating system for personal computers. Log in to the campus software page to download. *For: Active Humboldt students, staff and faculty.* Checked 2026-12-31 ✅ 🤖

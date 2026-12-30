@@ -85,3 +85,34 @@ who = "Students."
 source = "https://www.uwyo.edu/software/students/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "MATLAB"
+category = "software"
+summary = "Programming and maths software with Simulink, plus free MathWorks online training."
+who = "All students, educators and researchers"
+how = "Follow the download instructions on the University of Wyoming MATLAB Portal"
+source = "https://www.uwyo.edu/software/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Azure Dev Tools for Teaching"
+category = "cloud"
+summary = "Microsoft developer and design tools, software and cloud services for science and engineering courses."
+who = "UW faculty and students"
+how = "Create an account using the UW TeamDynamix article, then sign in to the Azure portal"
+limits = "Only for instructional and research use, not administrative or commercial use"
+source = "https://www.uwyo.edu/software/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "SAS"
+category = "software"
+summary = "Statistical analysis software listed among the free software for UW students."
+who = "UW students"
+how = "Find it on the UW software page under Free Software for UW Students"
+source = "https://www.uwyo.edu/software/"
+checked = 2026-12-31
+found_by = "script"

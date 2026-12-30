@@ -30,3 +30,13 @@ who = "Pima Community College students"
 source = "https://pima.edu/student-resources/support-services/computing-resources/software-purchase.html"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Google Workspace"
+category = "cloud"
+summary = "Google Docs, Sheets, Slides, Drive and Meet for PCC students."
+who = "All PCC students"
+how = "Sign in at google.com with your PCC email address (ends in @mail.pima.edu)."
+source = "https://pima.edu/student-resources/support-services/computing-resources/software-purchase.html"
+checked = 2026-12-31
+found_by = "script"

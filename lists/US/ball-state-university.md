@@ -1,19 +1,23 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Ball State University
 
-**4 offers** · [School website](https://www.bsu.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/ball-state-university.toml)
+**5 offers** · [School website](https://www.bsu.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/ball-state-university.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 2
+## Software and subscriptions · 3
 
-[Adobe Creative Cloud](https://www.bsu.edu/about/administrativeoffices/information-technology/services), [Microsoft 365](https://www.bsu.edu/about/administrativeoffices/information-technology/services)
+[Adobe Creative Cloud](https://www.bsu.edu/about/administrativeoffices/information-technology/services), [LinkedIn Learning](https://www.bsu.edu/about/administrativeoffices/information-technology/services), [Microsoft 365](https://www.bsu.edu/about/administrativeoffices/information-technology/services)
 
 Details for each one are under its field below.
 
 ## Design, art, film and media · 1
 
 - **[Adobe Creative Cloud](https://www.bsu.edu/about/administrativeoffices/information-technology/services)**: The full set of Adobe Creative Cloud apps. Students must request access again every semester. Get it through the university's Information Technology digital tools page. *For: Students currently enrolled in courses, and employees.* Checked 2026-12-30 ✅
+
+## Business, economics and marketing · 1
+
+- **[LinkedIn Learning](https://www.bsu.edu/about/administrativeoffices/information-technology/services)**: Online video training courses for work and study skills. Access through Ball State IT services. *For: Current Ball State students and employees.* Also for: Help with classes, Finding a job. Checked 2026-12-31 ✅ 🤖
 
 ## Papers, notes and storage · 1
 

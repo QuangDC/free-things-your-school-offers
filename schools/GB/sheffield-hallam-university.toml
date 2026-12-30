@@ -40,3 +40,12 @@ who = "Sheffield Hallam University students"
 source = "https://www.shu.ac.uk/myhallam/it-and-library/it-help/software/free-and-discounted-software/microsoft-apps---office-365"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "SolidWorks Student Design Kit"
+category = "software"
+summary = "CAD design software kit for student engineering and design work."
+who = "Sheffield Hallam students"
+source = "https://www.shu.ac.uk/myhallam/it-and-library/it-help/software/free-and-discounted-software"
+checked = 2026-12-31
+found_by = "script"

@@ -28,3 +28,13 @@ who = "Students."
 source = "https://www.louisburg.edu/information-technology"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Google Workspace"
+category = "cloud"
+summary = "Online documents, Drive file storage and Gmail for students."
+who = "Every Louisburg student"
+how = "Sign in with your @louisburg.edu account."
+source = "https://www.louisburg.edu/information-technology/internet-wifi"
+checked = 2026-12-31
+found_by = "script"

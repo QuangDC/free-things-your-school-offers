@@ -64,3 +64,24 @@ who = "Students and staff."
 source = "https://www.middlebury.edu/teaching-learning-research/ctlr-updates/rebecca-duras-19-writes-wsj-article-being-first-gen"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "ChemBioDraw"
+category = "software"
+summary = "Chemistry drawing software that you can install on your own computer."
+who = "Staff, faculty and students"
+how = "Download and install it on your personal computer"
+source = "https://www.middlebury.edu/information-technology-services/services/software/software-personally-owned-computers"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Azure Virtual Desktop"
+category = "cloud"
+summary = "Lets you open many licensed college software titles on your own computer remotely."
+who = "Students, staff and faculty at Middlebury and Monterey campuses"
+how = "Use the Azure Virtual Desktop service linked from the ITS Service Catalog"
+limits = "Only the licensed software titles; no other limits stated"
+source = "https://www.middlebury.edu/information-technology-services/services/software/software-personally-owned-computers"
+checked = 2026-12-31
+found_by = "script"

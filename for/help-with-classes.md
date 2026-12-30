@@ -3,7 +3,7 @@
 
 **Good for:** Someone to explain a hard subject, free courses, exam practice.
 
-954 offers · 836 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+959 offers · 840 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -20,7 +20,7 @@
 - [AlgoExpert questions](https://education.github.com/pack): Practice questions for programming job interviews.
 - [AWS Educate](https://aws.amazon.com/education/awseducate/): Free cloud and AI lessons with hands-on labs from Amazon.
 
-## United States · 763 schools
+## United States · 767 schools
 
 - **Adelphi University**: [LinkedIn Learning video courses](https://www.adelphi.edu/it-services/linkedin-learning/) 🤖
 - **Adirondack Community College**: [Tutoring](https://www.sunyacc.edu/student-success/academic-support/tutoring) 🤖
@@ -61,6 +61,7 @@
 - **Babson College**: [Tutoring](https://www.babson.edu/health-and-wellness/advising-and-support/peer-tutoring/) 🤖
 - **Baker College**: [Tutoring](https://www.baker.edu/student-services/resources/) 🤖
 - **Bakersfield College**: [Tutoring](https://www.bakersfieldcollege.edu/services-and-resources/tutoring-labs/index.html) 🤖, [LinkedIn Learning](https://www.bakersfieldcollege.edu/academics/career-education/linkedin-learning-for-students.html) 🤖
+- **Ball State University**: [LinkedIn Learning](https://www.bsu.edu/about/administrativeoffices/information-technology/services) 🤖
 - **Bellevue University**: [Tutoring](https://www.bellevue.edu/student-experience/academic-services/tutoring-services/) 🤖
 - **Beloit College**: [Tutoring](https://www.beloit.edu/offices/leads/tutoring/) 🤖
 - **Bergen Community College**: [Tutoring](https://bergen.edu/tutoring/) 🤖
@@ -429,7 +430,7 @@
 - **Niagara County Community College**: [Tutoring](https://sunyniagara.edu/academics/highschool/tutoring/) 🤖
 - **Niagara University**: [Tutoring](https://www.niagara.edu/current-students/student-resources/academic-success-center/tutoring/) 🤖
 - **Nicholls State University**: [Tutoring](https://www.nicholls.edu/academic-services-center/tutorial-and-academic-enhancement-center/) 🤖
-- **Norfolk State University**: [Tutoring](https://www.nsu.edu/Academics/Academic-Engagement/Tutoring/FAQs) 🤖
+- **Norfolk State University**: [Tutoring](https://www.nsu.edu/Academics/Academic-Engagement/Tutoring/FAQs) 🤖, [Tutor.com](https://www.nsu.edu/Academics/Academic-Engagement/Tutoring/Tutoring)
 - **Normandale \|\| Normandale Community College**: [Tutoring](https://www.normandale.edu/current-students/tutoring-and-support/index.html) 🤖
 - **North American University**: [Tutoring](https://www.na.edu/student-success/tutoring-center/) 🤖
 - **North Arkansas College**: [Tutoring](https://www.northark.edu/tutoring/) 🤖
@@ -554,6 +555,7 @@
 - **San José State University**: [Tutoring](https://www.sjsu.edu/peerconnections/programs/tutoring.php) 🤖
 - **San Juan College**: [Tutoring](https://www.sanjuancollege.edu/support/tutoring/) 🤖
 - **Sandhills Community College**: [Tutoring](https://www.sandhills.edu/student-services/tutoring/index.html) 🤖
+- **Santa Ana College**: [NetTutor](https://sac.edu/division/de/student_software_instructions/index.php) 🤖
 - **Santa Barbara City College**: [Tutoring](https://www.sbcc.edu/studentservices/) 🤖
 - **Santiago Canyon College**: [Tutoring for all students](https://www.sccollege.edu/students/studentservices/fysc/tutoring-services) 🤖
 - **Sauk Valley Community College**: [Tutoring](https://www.svcc.edu/departments/learning-commons/tutoring.html) 🤖
@@ -629,6 +631,7 @@
 - **SUNY Broome Community College**: [Tutoring](https://sunybroome.edu/studentsuccesscenter/) 🤖
 - **SUNY Westchester Community College**: [Tutoring](https://www.sunywcc.edu/about/offices-resources/academic-affairs/learning-resources-library-media-it/academic-support-center/) 🤖
 - **Surry Community College**: [Tutoring](https://surry.edu/student-experience/support-services) 🤖
+- **Swarthmore College**: [LinkedIn Learning](https://blogs.swarthmore.edu/its/2024/04/04/dont-waste-time-teaching-software/) 🤖
 - **Sweet Briar College**: [Software tutorials and training courses](https://www.sbc.edu/technology-services/resources/) 🤖
 - **Syracuse University**: [LinkedIn Learning](https://ot.atlassian.syr.edu/wiki/spaces/ITHELP/pages/159941448/LinkedIn+Learning+at+Syracuse+University)
 - **Tabor College**: [Tutoring](https://tabor.edu/undergraduate/student-life/student-success/) 🤖
@@ -682,6 +685,7 @@
 - **University of Colorado Boulder**: [Tutoring](https://www.colorado.edu/oue/tutoring) 🤖, [LinkedIn Learning](https://oit.colorado.edu/support/it-learning/linkedin-learning) 🤖
 - **University of Colorado Denver**: [Tutoring](https://www.cudenver.edu/learning-resources-center/services/peer-tutoring) 🤖
 - **University of Dayton**: [Tutoring](https://udayton.edu/success/learning-resources/tutoring.php) 🤖
+- **University of Delaware**: [LinkedIn Learning](https://www.udel.edu/content/udel/en/home/it/ask-it/for-students/technology-resources) 🤖
 - **University of Denver**: [LinkedIn Learning access](https://www.du.edu/it/services/training/linkedin-learning) 🤖
 - **University of Detroit Mercy**: [Tutoring](https://www.udmercy.edu/current-students/registrar/veterans.php) 🤖
 - **University of Findlay**: [Tutoring](https://www.findlay.edu/campus-life/academic-support/) 🤖

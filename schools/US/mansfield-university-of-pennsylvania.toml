@@ -29,3 +29,12 @@ limits = "Personal use on up to five devices."
 source = "https://helpdesk.commonwealthu.edu/TDClient/66/Portal/KB/Article/3452/Personal-Computer-Software-Purchasing-Info"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Mathematica"
+category = "software"
+summary = "Wolfram math and technical computing software."
+who = "PASSHE faculty, staff, and students"
+source = "https://helpdesk.commonwealthu.edu/TDClient/66/Portal/KB/Article/3452/Personal-Computer-Software-Purchasing-Info"
+checked = 2026-12-31
+found_by = "script"

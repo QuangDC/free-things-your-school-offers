@@ -1,15 +1,19 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # South Dakota State University
 
-**8 offers** · [School website](https://www.sdstate.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/south-dakota-state-university.toml)
+**9 offers** · [School website](https://www.sdstate.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/south-dakota-state-university.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 4
+## Software and subscriptions · 5
 
-[Coursera](https://www.sdstate.edu/center-online-professional-education/continuing-education/career-academy-plus-coursera), [EndNote](https://www.sdstate.edu/information-technology/technology-support-desk/student-software), [MATLAB](https://www.sdstate.edu/information-technology/technology-support-desk/student-software), [Microsoft 365](https://www.sdstate.edu/information-technology/technology-support-desk/student-software)
+[CloudApps (VMware Horizon)](https://www.sdstate.edu/information-technology/technology-support-desk/student-software), [Coursera](https://www.sdstate.edu/center-online-professional-education/continuing-education/career-academy-plus-coursera), [EndNote](https://www.sdstate.edu/information-technology/technology-support-desk/student-software), [MATLAB](https://www.sdstate.edu/information-technology/technology-support-desk/student-software), [Microsoft 365](https://www.sdstate.edu/information-technology/technology-support-desk/student-software)
 
 Details for each one are under its field below.
+
+## Computing and IT · 1
+
+- **[CloudApps (VMware Horizon)](https://www.sdstate.edu/information-technology/technology-support-desk/student-software)**: Virtual lab that runs class software on a remote desktop you connect to from your own computer. Specific class labs appear only if you are in a class that needs them. Install VMware Horizon Client, then add server cloudapps.sdstate.edu and log in with your SDSU account. *For: All students; some labs only for students in certain classes.* Checked 2026-12-31 ❔ 🤖
 
 ## Engineering and architecture · 1
 

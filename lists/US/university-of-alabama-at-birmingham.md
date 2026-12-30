@@ -1,19 +1,21 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # University of Alabama at Birmingham
 
-**4 offers** · [School website](https://www.uab.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/university-of-alabama-at-birmingham.toml)
+**6 offers** · [School website](https://www.uab.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/university-of-alabama-at-birmingham.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 1
+## Software and subscriptions · 3
 
-[Adobe Creative Cloud](https://www.uab.edu/it/home/tech-solutions/adobe)
+[Adobe Acrobat Pro](https://www.uab.edu/it/home/tech-solutions/adobe), [Adobe Creative Cloud](https://www.uab.edu/it/home/tech-solutions/adobe), [Adobe Firefly](https://www.uab.edu/it/home/tech-solutions/adobe)
 
 Details for each one are under its field below.
 
-## Design, art, film and media · 1
+## Design, art, film and media · 3
 
+- **[Adobe Acrobat Pro](https://www.uab.edu/it/home/tech-solutions/adobe)**: Tool to create, edit and add interactivity to PDF files. Licence is granted while you are enrolled at UAB. Go to adobe.com, click Sign In and choose Company or School Account with your UAB email. *For: All UAB students.* Also for: Papers, notes and storage. Checked 2026-12-31 ✅ 🤖
 - **[Adobe Creative Cloud](https://www.uab.edu/it/home/tech-solutions/adobe)**: Adobe Creative Cloud apps, provided free to UAB students through UAB IT. Student access lasts while you are enrolled or employed at UAB. *For: UAB students.* Checked 2026-12-31 ✅ 🤖
+- **[Adobe Firefly](https://www.uab.edu/it/home/tech-solutions/adobe)**: Adobe's generative AI tools for creating images and design content. Only while enrolled at UAB. Follow UAB AI policies and guidelines. Sign in to Adobe Creative Cloud with your UAB email through Company or School Account. *For: Students with UAB Adobe Creative Cloud access.* Also for: AI tools. Checked 2026-12-31 ✅ 🤖
 
 ## Help with classes · 1
 

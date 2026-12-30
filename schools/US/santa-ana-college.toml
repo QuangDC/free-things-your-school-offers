@@ -30,3 +30,14 @@ limits = "Requires an SAC email account."
 source = "https://sac.edu/division/de/student_software_instructions/microsoft_instructions"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "NetTutor"
+category = "cloud"
+summary = "Free online tutoring with one-on-one virtual sessions and a question center."
+who = "Santa Ana College students"
+how = "Open the NetTutor link in the Online Resources for Students section"
+limits = "Question Center answers are promised within 24 hours"
+source = "https://sac.edu/division/de/student_software_instructions/index.php"
+checked = 2026-12-31
+found_by = "script"

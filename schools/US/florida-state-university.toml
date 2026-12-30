@@ -38,3 +38,132 @@ how = "Open the access link in the ITS article and sign in with FSU credentials.
 source = "https://its.fsu.edu/node/12716"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Zoom"
+category = "cloud"
+summary = "Video meeting and class tool for streaming classes and group work."
+who = "FSU students (free FSU Zoom account)"
+source = "https://its.fsu.edu/help/it-support/students"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "MATLAB"
+category = "software"
+summary = "Math and engineering software for calculations, coding and graphs."
+who = "FSU students (student page points them to myFSUVLab)"
+how = "Sign in to myFSUVLab with your FSUID and password"
+source = "https://its.fsu.edu/services/it-professional-services/myfsuvlab"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "SPSS Statistics"
+category = "software"
+summary = "Statistics software for analysing survey and research data."
+who = "FSU students (student page points them to myFSUVLab)"
+how = "Sign in to myFSUVLab with your FSUID and password"
+source = "https://its.fsu.edu/services/it-professional-services/myfsuvlab"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "SPSS Amos"
+category = "software"
+summary = "Software for structural equation modelling in advanced statistics."
+who = "FSU students (student page points them to myFSUVLab)"
+how = "Sign in to myFSUVLab with your FSUID and password"
+source = "https://its.fsu.edu/services/it-professional-services/myfsuvlab"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "SAS"
+category = "software"
+summary = "Advanced analytics and statistics software suite."
+who = "FSU students (student page points them to myFSUVLab)"
+how = "Sign in to myFSUVLab with your FSUID and password"
+source = "https://its.fsu.edu/services/it-professional-services/myfsuvlab"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Stata"
+category = "software"
+summary = "Statistics software for data analysis and research."
+who = "FSU students (student page points them to myFSUVLab)"
+how = "Sign in to myFSUVLab with your FSUID and password"
+source = "https://its.fsu.edu/services/it-professional-services/myfsuvlab"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "NVivo"
+category = "software"
+summary = "Software for analysing qualitative data such as interviews and text."
+who = "FSU students (student page points them to myFSUVLab)"
+how = "Sign in to myFSUVLab with your FSUID and password"
+source = "https://its.fsu.edu/services/it-professional-services/myfsuvlab"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Minitab"
+category = "software"
+summary = "Statistics software for data analysis and quality charts."
+who = "FSU students (student page points them to myFSUVLab)"
+how = "Sign in to myFSUVLab with your FSUID and password"
+source = "https://its.fsu.edu/services/it-professional-services/myfsuvlab"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "JMP Pro"
+category = "software"
+summary = "Statistical software for data exploration and analysis."
+who = "FSU students (student page points them to myFSUVLab)"
+how = "Sign in to myFSUVLab with your FSUID and password"
+source = "https://its.fsu.edu/services/it-professional-services/myfsuvlab"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Maple"
+category = "software"
+summary = "Math software for symbolic and numeric computing."
+who = "FSU students (student page points them to myFSUVLab)"
+how = "Sign in to myFSUVLab with your FSUID and password"
+source = "https://its.fsu.edu/services/it-professional-services/myfsuvlab"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Mplus"
+category = "software"
+summary = "Statistical modelling software for research data."
+who = "FSU students (student page points them to myFSUVLab)"
+how = "Sign in to myFSUVLab with your FSUID and password"
+source = "https://its.fsu.edu/services/it-professional-services/myfsuvlab"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "IRTPRO"
+category = "software"
+summary = "Software for item response theory analysis of test data."
+who = "FSU students (student page points them to myFSUVLab)"
+how = "Sign in to myFSUVLab with your FSUID and password"
+source = "https://its.fsu.edu/services/it-professional-services/myfsuvlab"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Visual Studio Pro"
+category = "software"
+summary = "Microsoft code editor and development tools for programming."
+who = "FSU students (student page points them to myFSUVLab)"
+how = "Sign in to myFSUVLab with your FSUID and password"
+source = "https://its.fsu.edu/services/it-professional-services/myfsuvlab"
+checked = 2026-12-31
+found_by = "script"

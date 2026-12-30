@@ -37,3 +37,13 @@ who = "Students."
 source = "https://www.st-andrews.ac.uk/guides/period-products-sexual-reproductive-health/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Copilot"
+category = "ai"
+summary = "AI assistant in Microsoft 365 for creating and summarising content."
+who = "Students and staff"
+how = "Log in to Microsoft 365 with your University username and password to use the apps."
+source = "https://www.st-andrews.ac.uk/guides/download-microsoft-apps/"
+checked = 2026-12-31
+found_by = "script"

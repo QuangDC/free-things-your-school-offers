@@ -28,3 +28,14 @@ who = "Students and staff."
 source = "https://uis.edu/its/services-uis/microsoft-copilot"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft Copilot with Data Protection"
+category = "ai"
+summary = "AI chat assistant that does not save chats or use them to train models."
+who = "UIS students with an A5 Microsoft 365 license"
+how = "Go to copilot.microsoft.com and log in with your NetID and password."
+limits = "Public information only; no internal, sensitive or personal data. Edge or Chrome desktop."
+source = "https://uis.edu/its/services-uis/microsoft-copilot"
+checked = 2026-12-31
+found_by = "script"

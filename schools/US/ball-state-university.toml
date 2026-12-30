@@ -41,3 +41,13 @@ limits = "Only while you are a current Ball State student or employee."
 source = "https://www.bsu.edu/about/administrativeoffices/information-technology/services"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "LinkedIn Learning"
+category = "cloud"
+summary = "Online video training courses for work and study skills."
+who = "Current Ball State students and employees"
+how = "Access through Ball State IT services"
+source = "https://www.bsu.edu/about/administrativeoffices/information-technology/services"
+checked = 2026-12-31
+found_by = "script"

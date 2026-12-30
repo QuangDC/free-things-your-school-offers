@@ -28,3 +28,14 @@ who = "BCIT students"
 source = "https://www.bcit.ca/it-services/for-students/student-discounts/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "VMware"
+category = "software"
+summary = "Runs a virtual Windows system on a Mac so Windows software can be used there."
+who = "Students"
+how = "Request a free VMware license from BCIT."
+limits = "The free licence is for VMware. Parallels is not included and must be sourced by the student."
+source = "https://www.bcit.ca/it-services/for-students/student-discounts/"
+checked = 2026-12-31
+found_by = "script"

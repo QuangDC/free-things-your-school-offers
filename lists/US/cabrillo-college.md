@@ -1,13 +1,13 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Cabrillo College
 
-**5 offers** · [School website](https://www.cabrillo.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/cabrillo-college.toml)
+**6 offers** · [School website](https://www.cabrillo.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/cabrillo-college.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 1
+## Software and subscriptions · 2
 
-[Microsoft 365](https://www.cabrillo.edu/computer-technology-center/microsoft-office-for-students/)
+[Google Workspace](https://www.cabrillo.edu/computer-technology-center/student-technology-how-to-guide/), [Microsoft 365](https://www.cabrillo.edu/computer-technology-center/microsoft-office-for-students/)
 
 Details for each one are under its field below.
 
@@ -30,3 +30,7 @@ Details for each one are under its field below.
 ## Legal, tax and money help · 1
 
 - **[Legal help](https://www.cabrillo.edu/studentequity/dream-resource-program/free-immigration-legal-services/)**: Basic legal advice or help. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
+
+## Everything else · 1
+
+- **[Google Workspace](https://www.cabrillo.edu/computer-technology-center/student-technology-how-to-guide/)**: Gmail, Docs, Sheets, Slides and Google Drive through a school account. Only while enrolled in at least one class; a waitlist does not activate it. Sign in with your 7-digit student ID @student.cabrillo.edu and the same password as Canvas. *For: Cabrillo students enrolled in at least one class.* Checked 2026-12-31 ❔ 🤖

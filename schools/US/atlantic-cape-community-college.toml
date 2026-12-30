@@ -48,3 +48,13 @@ limits = "Products can be installed on up to 5 devices at home."
 source = "https://library.atlanticcape.edu/TechnologyFacilities/Software"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Google Workspace"
+category = "cloud"
+summary = "Google Drive, Docs, Slides and Sheets for coursework."
+who = "Atlantic Cape students"
+how = "Use your Buccaneer email account."
+source = "https://library.atlanticcape.edu/TechnologyFacilities/Software"
+checked = 2026-12-31
+found_by = "script"

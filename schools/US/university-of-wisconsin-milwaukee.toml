@@ -77,3 +77,24 @@ who = "Students."
 source = "https://uwm.edu/information-technology/software/student/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "SPSS Statistics"
+category = "software"
+summary = "Statistics software for data analysis, graphs and reports."
+who = "UWM students"
+how = "Download from the Student Software Download webpage."
+limits = "License period runs from July 1 to July 31 of the following calendar year."
+source = "https://uwm.edu/information-technology/software/student/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "think-cell"
+category = "software"
+summary = "Add-on to make professional-looking charts for presentations."
+who = "UWM students"
+how = "Download from think-cell's website, then log in with UWM credentials for the license key."
+source = "https://uwm.edu/information-technology/software/student/"
+checked = 2026-12-31
+found_by = "script"

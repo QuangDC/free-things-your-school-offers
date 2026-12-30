@@ -57,3 +57,13 @@ who = "UNL students"
 source = "https://huskertech.unl.edu/shop/software"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Cortex XDR"
+category = "software"
+summary = "Anti-virus protection for student computers, free download from UNL."
+who = "All students"
+how = "Download from UNL's Antivirus Website linked on the Huskertech help sheet."
+source = "https://huskertech.unl.edu/college-architecture-software-help-sheet/"
+checked = 2026-12-31
+found_by = "script"

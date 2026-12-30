@@ -38,3 +38,24 @@ limits = "Academic, non-commercial use on personal computers only."
 source = "https://coe.northeastern.edu/computer/student-resources/engineering-software/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office apps and cloud tools for school work."
+who = "Students, faculty and staff of Northeastern"
+how = "Click the Access Microsoft 365 link on the page and sign in with your Northeastern credentials."
+source = "https://coe.northeastern.edu/computer/student-resources/engineering-software/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "SOLIDWORKS"
+category = "software"
+summary = "3D CAD software for engineering and product design."
+who = "COE students; non-COE students (download or virtual desktop)"
+how = "COE students: connect to the VPN, log in with your COE account, then get the Student Engineering Kit and activation code."
+limits = "Windows only; Mac and Linux users need a virtual machine or virtual desktop."
+source = "https://coe.northeastern.edu/computer/student-resources/engineering-software/"
+checked = 2026-12-31
+found_by = "script"

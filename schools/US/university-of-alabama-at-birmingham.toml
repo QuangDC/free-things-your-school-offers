@@ -39,3 +39,25 @@ limits = "Student access lasts while you are enrolled or employed at UAB."
 source = "https://www.uab.edu/it/home/tech-solutions/adobe"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Adobe Acrobat Pro"
+category = "software"
+summary = "Tool to create, edit and add interactivity to PDF files."
+who = "All UAB students"
+how = "Go to adobe.com, click Sign In and choose Company or School Account with your UAB email."
+limits = "Licence is granted while you are enrolled at UAB."
+source = "https://www.uab.edu/it/home/tech-solutions/adobe"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Adobe Firefly"
+category = "ai"
+summary = "Adobe's generative AI tools for creating images and design content."
+who = "Students with UAB Adobe Creative Cloud access"
+how = "Sign in to Adobe Creative Cloud with your UAB email through Company or School Account."
+limits = "Only while enrolled at UAB. Follow UAB AI policies and guidelines."
+source = "https://www.uab.edu/it/home/tech-solutions/adobe"
+checked = 2026-12-31
+found_by = "script"

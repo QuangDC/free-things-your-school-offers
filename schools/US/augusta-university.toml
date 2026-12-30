@@ -28,3 +28,14 @@ who = "Students."
 source = "https://www.augusta.edu/it/software.php"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "NVivo"
+category = "software"
+summary = "Qualitative data analysis software for text, audio, video and surveys."
+who = "AU faculty and graduate students"
+how = "Download from the IT software page after authentication"
+limits = "Listed for faculty and graduate students"
+source = "https://www.augusta.edu/it/software.php"
+checked = 2026-12-31
+found_by = "script"

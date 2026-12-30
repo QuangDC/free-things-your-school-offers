@@ -32,3 +32,84 @@ limits = "Some apps need a USC secure network or VPN. Faculty and staff are not 
 source = "https://software.usc.edu/adobecc/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "JMP Pro"
+category = "software"
+summary = "Statistical software for data visualization and analysis."
+who = "USC faculty, staff and students"
+source = "https://software.usc.edu/free-to-campus/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Mestrelab Mnova NMR"
+category = "software"
+summary = "Software for processing and analysing NMR chemistry data."
+who = "USC faculty, staff and students"
+source = "https://software.usc.edu/free-to-campus/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "SAS"
+category = "software"
+summary = "Advanced analytics and statistics software suite."
+who = "USC faculty, staff and students"
+source = "https://software.usc.edu/free-to-campus/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Mathematica"
+category = "software"
+summary = "Math software for symbolic and numeric computing."
+who = "USC faculty, staff and students"
+source = "https://software.usc.edu/free-to-campus/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "MATLAB"
+category = "software"
+summary = "Math and engineering software for calculations, coding and graphs."
+who = "USC faculty, staff and students"
+source = "https://software.usc.edu/free-to-campus/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "EndNote"
+category = "software"
+summary = "Reference manager for saving sources and inserting citations in Word."
+who = "USC faculty, staff and students"
+source = "https://software.usc.edu/free-to-campus/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Qualtrics"
+category = "cloud"
+summary = "Online tool for building surveys and generating reports."
+who = "USC faculty, staff and students"
+source = "https://software.usc.edu/free-to-campus/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "REDCap"
+category = "cloud"
+summary = "Web tool for building secure research databases and forms."
+who = "USC faculty, staff and students"
+source = "https://software.usc.edu/free-to-campus/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "SentinelOne"
+category = "software"
+summary = "Antivirus and endpoint security software for your device."
+who = "USC faculty, staff and students"
+source = "https://software.usc.edu/free-to-campus/"
+checked = 2026-12-31
+found_by = "script"

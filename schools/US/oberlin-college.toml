@@ -10,3 +10,14 @@ who = "Students and staff."
 source = "https://www.oberlin.edu/cit/software-downloads"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Mathematica"
+category = "software"
+summary = "Computational software for maths, science and engineering work."
+who = "Current students, faculty and staff with a valid ObieID"
+how = "Visit the Wolfram Mathematica page to download and request an activation key"
+limits = "Needs a valid ObieID; the activation key is requested from CIT"
+source = "https://www.oberlin.edu/cit/software-downloads"
+checked = 2026-12-31
+found_by = "script"

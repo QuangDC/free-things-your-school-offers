@@ -68,3 +68,21 @@ who = "Curtin students enrolled in courses that use it"
 how = "Access it through your course resources."
 source = "https://www.curtin.edu.au/news/oasis-news/five-free-softwares-you-can-access-as-a-curtin-student/"
 checked = 2026-12-30
+
+[[offers]]
+name = "Adobe Express"
+category = "cloud"
+summary = "Easy browser design app for posters, videos, presentations and social graphics."
+who = "Curtin students"
+source = "https://www.curtin.edu.au/news/oasis-news/five-free-softwares-you-can-access-as-a-curtin-student/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "EndNote"
+category = "software"
+summary = "Reference manager that stores sources and inserts citations into Word documents."
+who = "Curtin students (article lists it among free student software)"
+source = "https://www.curtin.edu.au/news/oasis-news/five-free-softwares-you-can-access-as-a-curtin-student/"
+checked = 2026-12-31
+found_by = "script"

@@ -1,13 +1,13 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # University of Louisville
 
-**6 offers** · [School website](https://louisville.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/university-of-louisville.toml)
+**8 offers** · [School website](https://louisville.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/university-of-louisville.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 2
+## Software and subscriptions · 4
 
-[Adobe, Gemini and Copilot software bundle](https://louisville.edu/its/its-students), [LinkedIn Learning](https://louisville.edu/digital-transformation/learn/linkedin-learning/students/students)
+[Adobe, Gemini and Copilot software bundle](https://louisville.edu/its/its-students), [Google Workspace](https://louisville.edu/its/its-students), [LinkedIn Learning](https://louisville.edu/digital-transformation/learn/linkedin-learning/students/students), [MATLAB](https://louisville.edu/its/services/software)
 
 Details for each one are under its field below.
 
@@ -15,6 +15,10 @@ Details for each one are under its field below.
 
 - **[Adobe, Gemini and Copilot software bundle](https://louisville.edu/its/its-students)**: Free Adobe apps including Firefly, plus Google Gemini and Notebook, Microsoft Copilot and Office. Needs a UofL account; the page does not state usage caps. Start from the ITS for Students page and sign in with your UofL account. *For: UofL students.* Also for: Papers, notes and storage, AI tools. Checked 2026-12-30 ✅
 - **[Free entry to the Speed Art Museum](https://louisville.edu/news/key-perks-city-your-cardinal-card)**: Free admission to the Speed Art Museum with a university ID. Normal business hours only. Show your Cardinal Card at the museum. *For: UofL students, faculty and staff.* Also for: Writing, languages, journalism and humanities, Museums, films, sport and fun. Checked 2026-12-30 ✅
+
+## Engineering and architecture · 1
+
+- **[MATLAB](https://louisville.edu/its/services/software)**: Math and data analysis software with Simulink for building and simulating models. Access and support is available on UofL's MATLAB gateway. *For: Faculty, staff and students at UofL.* Also for: Science, maths and data. Checked 2026-12-31 ❔ 🤖
 
 ## Science, maths and data · 1
 
@@ -31,3 +35,7 @@ Details for each one are under its field below.
 ## Health, counselling and gym · 1
 
 - **[Campus gym](https://student.louisville.edu/campus-recreation/play/campus-recreation-sport-equipment-availability)**: Use of the campus fitness or recreation center. *For: Students.* Checked 2026-12-30 ✅ 🤖
+
+## Everything else · 1
+
+- **[Google Workspace](https://louisville.edu/its/its-students)**: Google apps such as Docs, Slides, Forms, Vids and Meet for school work. Sign in to Google with your UofL email address (userID@louisville.edu). *For: UofL students.* Checked 2026-12-31 ❔ 🤖

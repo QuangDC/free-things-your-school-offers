@@ -39,3 +39,14 @@ limits = "Open on Mondays and Thursdays during the academic year only."
 source = "https://cdn.regent.edu/student-life/regent-university-student-life-establishes-campus-food-pantry/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Google Workspace"
+category = "cloud"
+summary = "Docs, calendar and limited Google Drive cloud storage for students."
+who = "All Regent University students"
+how = "Log in through the MyRegent Portal at my.regent.edu to reach Google Workspace features."
+limits = "Limited Google Drive storage. Accounts not used for 5+ years may be deactivated and content deleted."
+source = "https://www.regent.edu/information-technology/"
+checked = 2026-12-31
+found_by = "script"

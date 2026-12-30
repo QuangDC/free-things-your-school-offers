@@ -3,66 +3,117 @@
 
 **Good for:** Wi-Fi, laundry, child care and other things that fit nowhere else.
 
-47 offers · 44 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+143 offers · 95 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
-## United States · 26 schools
+## United States · 64 schools
 
+- **Atlantic Cape Community College**: [Google Workspace](https://library.atlanticcape.edu/TechnologyFacilities/Software) 🤖
+- **Austin Community College**: [Google Workspace](https://students.austincc.edu/student-technology-access/additional-resources/) 🤖
+- **Binghamton University**: [Bearcat Cinema](https://www.binghamton.edu/its/new-to-bing/) 🤖
 - **Black Hawk College**: [MS Office for BHC students](https://www.bhc.edu/academics/online-learning/online-learning-tech-requirements/) 🤖
+- **Boston College**: [Windows 11 Education](https://www.bc.edu/content/bc-web/offices/its/support/software-hardware/os-mobile.html) 🤖
+- **Cabrillo College**: [Google Workspace](https://www.cabrillo.edu/computer-technology-center/student-technology-how-to-guide/) 🤖
+- **California State Polytechnic University, Pomona**: [Bentley Products](https://www.cpp.edu/it/software-list.shtml) 🤖, [Fusion](https://www.cpp.edu/it/software-list.shtml) 🤖
+- **California State University Stanislaus**: [VoiceThread](https://www.csustan.edu/oit/contact-support/licensed-software-tools) 🤖, [Zoom](https://www.csustan.edu/oit/zoom-support) 🤖
+- **California State University, Long Beach**: [Dedoose](https://www.csulb.edu/information-technology/technology-deployment-services/campus-software) 🤖
+- **California State University, Northridge**: [Zoom](https://www.csun.edu/it/software-services/learning-technologies) 🤖
+- **Carthage College**: [Zoom](https://www.carthage.edu/academics/library/computer-technology-services/student-software/) 🤖
 - **Central New Mexico Community College**: [Software access at Studio G](https://www.cnm.edu/depts/business-development/studio-g) 🤖
 - **Colorado State University**: [Ram Kidz Village](https://studentcasemanagement.colostate.edu/campus-resources/)
 - **Community College of Aurora**: [School supplies at Success Station](https://ccaurora.edu/news-press/press-release/fitzsimons-credit-union-success-station-opens/) 🤖
+- **CUNY Borough of Manhattan Community College**: [VoiceThread](https://www.bmcc.cuny.edu/academics/digitaleducation/student-support/software-for-students/) 🤖
+- **CUNY Kingsborough Community College**: [RefWorks](https://www.kbcc.cuny.edu/its/services.html) 🤖
+- **Florida State University**: [Zoom](https://its.fsu.edu/help/it-support/students) 🤖, [Mplus](https://its.fsu.edu/services/it-professional-services/myfsuvlab) 🤖, [IRTPRO](https://its.fsu.edu/services/it-professional-services/myfsuvlab) 🤖, [Visual Studio Pro](https://its.fsu.edu/services/it-professional-services/myfsuvlab) 🤖
 - **Georgia Institute of Technology**: [Green Goodbyes second-hand store](https://grad.gatech.edu/discounts-and-perks-grad-students)
 - **Goldey-Beacom College**: [Zoom account for students](https://www.gbc.edu/academics/academic-resources/technology-services/technology-policies/) 🤖
+- **Humboldt State University**: [Windows 11 Education](https://hsu-forms.humboldt.edu/software/) 🤖, [Snap 11 Professional](https://hsu-forms.humboldt.edu/software/) 🤖
+- **Jackson State University**: [Google Education Suite](https://www.jsums.edu/informationtechnology/dit-software/) 🤖
+- **Jefferson Community and Technical College**: [Multisim](https://jefferson.kctcs.edu/current-students/academic-resources/student-downloads.aspx) 🤖
+- **Kansas State University**: [Equatio](https://www.k-state.edu/it/resources/access-software/applications/) 🤖, [Mediasite](https://www.k-state.edu/it/resources/access-software/applications/) 🤖
+- **Lafayette College**: [Google Workspace](https://help.lafayette.edu/technology-guide-for-students/) 🤖
+- **Louisburg College**: [Google Workspace](https://www.louisburg.edu/information-technology/internet-wifi) 🤖
 - **Martin Luther College**: [Google Workspace for Education (web-based)](https://help.mlc-wels.edu/books/it-services/page/mlc-student-owned-devices-policy) 🤖
+- **Meredith College**: [Google Workspace](https://www.meredith.edu/technology-services/campus-software/) 🤖
+- **Middlebury College**: [ChemBioDraw](https://www.middlebury.edu/information-technology-services/services/software/software-personally-owned-computers) 🤖
 - **Northampton Community College**: [Read and Write literacy software](https://www.northampton.edu/student-experience-and-support/technology-help/course-technology-help.html) 🤖
+- **Northern Virginia Community College**: [Google Docs](https://www.nvcc.edu/student-resources/technology/software.html) 🤖, [Multisim](https://www.nvcc.edu/student-resources/technology/computer-labs.html) 🤖, [MS Project](https://www.nvcc.edu/student-resources/technology/computer-labs.html) 🤖
 - **Otterbein University**: [Windows 10 through OnTheHub](https://www.otterbein.edu/information-technology/) 🤖
-- **Pasadena City College**: [Windows 11 Education and Visual Studio](https://pasadena.edu/business-administrative-services/its/free-windows-for-students.php) 🤖
+- **Pasadena City College**: [Windows 11 Education and Visual Studio](https://pasadena.edu/business-administrative-services/its/free-windows-for-students.php) 🤖, [AppStream 2.0](https://pasadena.edu/business-administrative-services/its/appstream.php) 🤖
+- **Pima Community College**: [Google Workspace](https://pima.edu/student-resources/support-services/computing-resources/software-purchase.html) 🤖
+- **Regent University**: [Google Workspace](https://www.regent.edu/information-technology/) 🤖
+- **Saint Leo University**: [Zoom](https://www.saintleo.edu/student-experience/support/department-of-information-technology/new-student) 🤖
 - **Sinclair Community College**: [PC Repair Lab free services](https://www.sinclair.edu/student-life/wellness/resources/technology-assistance/) 🤖
 - **Southwestern Community College**: [TRIO Student Support Services](https://www.swcciowa.edu/campus-services/trio-sss) 🤖
 - **Spoon River College - Spoon River College**: [TRIO Student Support Services](https://www.src.edu/student-services/trio-student-support-services) 🤖
+- **The University of Arizona**: [Fusion](https://lib.arizona.edu/study/tech/software) 🤖
+- **The University of Utah**: [Zoom](https://attheu.utah.edu/announcements/save-on-software-get-it-from-the-u-for-free-or-close-to-it/) 🤖
 - **Tiffin University**: [IT computing support (Walkup Help Desk)](https://www.tiffin.edu/student-support/information-technology-services/walkup-help-desk/) 🤖
 - **Transylvania University**: [Google Workspace: Drive, Docs, Calendar, Sites](https://www.transy.edu/campus/technology-services/) 🤖
 - **University of Alaska Southeast**: [Assistive text-to-speech software](https://uas.alaska.edu/dss/resources/assistive_technology.html) 🤖
 - **University of California, Irvine**: [AWS Credits Portal for cloud computing](https://www.oit.uci.edu/tag/aws/) 🤖
+- **University of California, Riverside**: [COMSOL](https://its.ucr.edu/blog/2024/09/20/student-technology-fee-offers-tech-tools-and-services-all-highlanders) 🤖
 - **University of Central Arkansas**: [ReadSpeaker text-to-speech software](https://uca.edu/oars/understanding-accessibility/assistive-technology/) 🤖
 - **University of Central Florida**: [UCF Apps virtual software lab](https://www.ucf.edu/news/excuses-ucf-apps-brings-learning-software-anytime-anywhere/) 🤖, [Kurzweil 3000 literacy software](https://sas.sswb.ucf.edu/free-technology-resources/) 🤖
 - **University of Florida**: [UFApps software collection](https://it.ufl.edu/services/for-students/) 🤖
+- **University of Louisville**: [Google Workspace](https://louisville.edu/its/its-students) 🤖
+- **University of Massachusetts Boston**: [Windows 11 Education Edition](http://www.umb.edu/it/software-systems/student-it-discounts/) 🤖
 - **University of Missouri**: [Software Anywhere (online university software)](https://doit.missouri.edu/services/software/supported-software/) 🤖
+- **University of Nebraska-Lincoln**: [Cortex XDR](https://huskertech.unl.edu/college-architecture-software-help-sheet/) 🤖
 - **University of Nevada, Las Vegas**: [Basic Needs Program, including graduation regalia](https://www.unlv.edu/students)
+- **University of North Carolina Wilmington**: [Percipio](https://www.uncw.edu/news/business-affairs/its/2026/09/cio-update) 🤖
+- **University of North Texas**: [Zoom](https://it.unt.edu/helpdesk/software-downloads.html) 🤖, [Freedom Scientific Fusion](https://it.unt.edu/helpdesk/software-downloads.html) 🤖
+- **University of Southern California**: [Mestrelab Mnova NMR](https://software.usc.edu/free-to-campus/) 🤖, [REDCap](https://software.usc.edu/free-to-campus/) 🤖, [SentinelOne](https://software.usc.edu/free-to-campus/) 🤖
 - **University of the District of Columbia**: [Kurzweil 3000 reading software](https://www.udc.edu/students/arc/resources/assistive-technology) 🤖
+- **University of Wisconsin-Milwaukee**: [think-cell](https://uwm.edu/information-technology/software/student/) 🤖
+- **Utah Valley University**: [Avid Media Composer](https://www.uvu.edu/euts/software/index.html) 🤖, [Cinema 4D](https://www.uvu.edu/euts/software/index.html) 🤖, [VEGAS Pro](https://www.uvu.edu/euts/software/index.html) 🤖, [Civil 3D](https://www.uvu.edu/euts/software/index.html) 🤖, [Navisworks Manage](https://www.uvu.edu/euts/software/index.html) 🤖, [Tekla Structures](https://www.uvu.edu/euts/software/index.html) 🤖, [Bluebeam Revu](https://www.uvu.edu/euts/software/index.html) 🤖, [Carlson Civil Suite](https://www.uvu.edu/euts/software/index.html) 🤖, [ERDAS](https://www.uvu.edu/euts/software/index.html) 🤖
+- **Wabash College**: [Zoom](https://wabash.edu/technology/software) 🤖
 - **Washington and Lee University**: [Wolfram Alpha Pro account](https://www.wlu.edu/information-technology-services/services/research-computing/additional-research-software) 🤖
 - **Washtenaw Community College**: [OneNote for current students](https://sites.wccnet.edu/succeed/disability/services/assistive-technology.php) 🤖
 - **Yale University**: [Free laundry machines](https://college.yale.edu/welcome-yale-college/new-student-faqs)
+- **Yavapai College**: [Zoom](https://www.yc.edu/v6/information-technology-services/) 🤖
 
-## Australia · 5 schools
+## Australia · 9 schools
 
 - **Federation University Australia**: [Student Advocacy help](https://www.federation.edu.au/students/wellbeing/student-advocacy/)
 - **Southern Cross University**: [Financial wellbeing advice service](https://www.scu.edu.au/current-students/services-and-support/financial-support/)
+- **Swinburne University of Technology**: [CES EduPack](https://www.swinburne.edu.au/life-at-swinburne/student-support-services/study-learning-support/student-systems-hardware-software/) 🤖
+- **TAFE Queensland**: [Substance 3D](https://tafeqld.edu.au/current-students/it/adobe-creative-cloud) 🤖
 - **University of Southern Queensland**: [MathType equation editor](https://www.unisq.edu.au/current-students/services-and-support/ict-support/access-free-software), [UniSQ Zoom account](https://www.unisq.edu.au/current-students/services-and-support/ict-support/access-free-software)
-- **University of Technology Sydney**: [Financial Support Grant](https://www.uts.edu.au/current-students/support/financial-help/financial-assistance-programs)
+- **University of Sydney**: [Zoom](https://www.sydney.edu.au/students/student-it/apps.html) 🤖
+- **University of Technology Sydney**: [Financial Support Grant](https://www.uts.edu.au/current-students/support/financial-help/financial-assistance-programs), [@RISK](https://www.uts.edu.au/for-students/current-students/managing-your-course/using-uts-systems/software-available-students) 🤖, [BIOVIA Discovery Studio](https://www.uts.edu.au/for-students/current-students/managing-your-course/using-uts-systems/software-available-students) 🤖, [CostX](https://www.uts.edu.au/for-students/current-students/managing-your-course/using-uts-systems/software-available-students) 🤖, [FlowJo](https://www.uts.edu.au/for-students/current-students/managing-your-course/using-uts-systems/software-available-students) 🤖, [FoodWorks](https://www.uts.edu.au/for-students/current-students/managing-your-course/using-uts-systems/software-available-students) 🤖, [KeyShot](https://www.uts.edu.au/for-students/current-students/managing-your-course/using-uts-systems/software-available-students) 🤖, [LINGO](https://www.uts.edu.au/for-students/current-students/managing-your-course/using-uts-systems/software-available-students) 🤖, [MathType](https://www.uts.edu.au/for-students/current-students/managing-your-course/using-uts-systems/software-available-students) 🤖, [OrCAD](https://www.uts.edu.au/for-students/current-students/managing-your-course/using-uts-systems/software-available-students) 🤖, [PhotoModeler](https://www.uts.edu.au/for-students/current-students/managing-your-course/using-uts-systems/software-available-students) 🤖, [Plaxis 2D and 3D](https://www.uts.edu.au/for-students/current-students/managing-your-course/using-uts-systems/software-available-students) 🤖, [PowerFactory](https://www.uts.edu.au/for-students/current-students/managing-your-course/using-uts-systems/software-available-students) 🤖, [PTGui](https://www.uts.edu.au/for-students/current-students/managing-your-course/using-uts-systems/software-available-students) 🤖, [Rhinoceros and V-Ray](https://www.uts.edu.au/for-students/current-students/managing-your-course/using-uts-systems/software-available-students) 🤖, [SAP2000](https://www.uts.edu.au/for-students/current-students/managing-your-course/using-uts-systems/software-available-students) 🤖, [SketchUp Pro](https://www.uts.edu.au/for-students/current-students/managing-your-course/using-uts-systems/software-available-students) 🤖, [Toon Boom Harmony](https://www.uts.edu.au/for-students/current-students/managing-your-course/using-uts-systems/software-available-students) 🤖, [Visio Professional](https://www.uts.edu.au/for-students/current-students/managing-your-course/using-uts-systems/software-available-students) 🤖
 - **University of Western Australia**: [SOS Emergency Grant](https://www.uwa.edu.au/students/support/financial-assistance)
+- **UNSW Sydney**: [Gartner](https://www.unsw.edu.au/myit/services/software-applications/software-study) 🤖
 
-## United Kingdom · 6 schools
+## United Kingdom · 9 schools
 
 - **Futureworks**: [Avid Media Composer home licence](https://futureworks.ac.uk/course/film-editing-degree-manchester/)
 - **Liverpool John Moores University**: [MindGenius mind mapping software](https://www.ljmu.ac.uk/students/before-you-arrive/free-it-software-and-services) 🤖
+- **Newcastle University**: [ClaroRead Plus](https://services.ncl.ac.uk/itservice/core-services/softwaredeals/student/) 🤖, [ERDAS](https://services.ncl.ac.uk/itservice/core-services/softwaredeals/student/) 🤖, [MindView](https://services.ncl.ac.uk/itservice/core-services/softwaredeals/student/) 🤖
 - **Royal College of Art**: [Emergency Hardship Fund](https://www.rca.ac.uk/study/the-rca-experience/living-costs/), [Materials Fund](https://www.rca.ac.uk/study/the-rca-experience/living-costs/)
 - **University of Bath**: [Secure Downloads software area](https://www.bath.ac.uk/services/secure-downloads/)
+- **University of Cambridge**: [Trellix](https://www.it.cam.ac.uk/software-and-services/get-software) 🤖
+- **University of Cumbria**: [ATLAS.ti](https://my.cumbria.ac.uk/Student-Life/it-media/Computers-and-Software/Free-Software/) 🤖, [GMetrix](https://my.cumbria.ac.uk/Student-Life/it-media/Computers-and-Software/Free-Software/) 🤖, [Student Remote Desktop Service](https://my.cumbria.ac.uk/Student-Life/it-media/Computers-and-Software/Free-Software/) 🤖, [Sophos Home](https://my.cumbria.ac.uk/Student-Life/it-media/Computers-and-Software/Free-Software/) 🤖
 - **University of Kent**: [1TB cloud storage](https://student.kent.ac.uk/studies/tech-and-software-for-online-study)
 - **University of Sheffield**: [Professional and academic software access](https://sheffield.ac.uk/it-services/prospective-students) 🤖
 
-## Canada · 2 schools
+## Canada · 7 schools
 
+- **Conestoga College**: [Bluebeam Revu](https://it.conestogac.on.ca/downloads) 🤖, [QuickBooks Online](https://it.conestogac.on.ca/downloads) 🤖
+- **Laurentian University of Sudbury**: [Google Workspace](https://laurentian.ca/academics/online-distance-education/recommended-technology) 🤖
 - **McGill University**: [Software for registered students](https://www.mcgill.ca/it/students) 🤖
 - **Southern Alberta Institute of Technology**: [ReadSpeaker text-to-speech in Brightspace](https://www.sait.ca/student-life/technical-support-and-resources/online-learning-tools-and-software) 🤖
+- **University of Regina**: [Solid Edge](https://www.uregina.ca/is/software-downloads.html) 🤖
+- **University of Toronto**: [Kurzweil 3000](https://www.dlsph.utoronto.ca/students/current-students/student-resources/software-for-students/) 🤖
+- **Wilfrid Laurier University**: [Namecoach](https://students.wlu.ca/campus-services/tech-services/software/index.html) 🤖
 
 ## Hong Kong · 1 school
 
 - **The University of Hong Kong**: [Zoom video conferencing](https://commoncore.hku.hk/teaching/digital-tools/) 🤖
 
-## New Zealand · 1 school
+## New Zealand · 2 schools
 
 - **Open Polytechnic**: [Helperbird assistive technology browser tool](https://www.openpolytechnic.ac.nz/current-students/open-polytechnic-online/assistive-technology-tools/) 🤖
+- **University of Auckland**: [Google Workspace](https://www.auckland.ac.nz/en/students/digital-tools-support/software-storage/software-applications-students.html) 🤖
 
 ## Vietnam · 3 schools
 

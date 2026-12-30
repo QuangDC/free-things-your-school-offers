@@ -88,3 +88,47 @@ limits = "Subject to the Academic Licensing Agreement; the software list changes
 source = "https://www.universityofgalway.ie/information-solutions-services/services-for-students/software/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "SPSS Statistics"
+category = "software"
+summary = "Statistics software for data analysis, hypothesis tests and predictive analytics."
+who = "Students of University of Galway"
+how = "Download via the SPSS link on the page; complete the Copyright Acknowledgement Form"
+limits = "Use is subject to the Usage of Software Policy"
+source = "https://www.universityofgalway.ie/information-solutions-services/services-for-students/software/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "NVivo"
+category = "software"
+summary = "Software for analysing qualitative data such as interviews and text."
+who = "Students of University of Galway"
+how = "Download via the NVivo link on the page; complete the Copyright Acknowledgement Form"
+limits = "Use is subject to the Usage of Software Policy"
+source = "https://www.universityofgalway.ie/information-solutions-services/services-for-students/software/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "EndNote"
+category = "software"
+summary = "Reference manager for organising citations and building bibliographies."
+who = "Students of University of Galway"
+how = "Download via the EndNote link on the page"
+limits = "Use is subject to the Usage of Software Policy"
+source = "https://www.universityofgalway.ie/information-solutions-services/services-for-students/software/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Minitab"
+category = "software"
+summary = "Statistics software for data analysis and charts."
+who = "Students of University of Galway"
+how = "Download via the Minitab link on the page"
+limits = "Use is subject to the Usage of Software Policy"
+source = "https://www.universityofgalway.ie/information-solutions-services/services-for-students/software/"
+checked = 2026-12-31
+found_by = "script"

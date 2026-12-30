@@ -39,3 +39,14 @@ limits = "Available to active students only, not former students or alumni."
 source = "https://www.carthage.edu/academics/library/computer-technology-services/student-software/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Zoom"
+category = "cloud"
+summary = "Video conferencing with screen sharing and meeting recordings."
+who = "Current Carthage students and employees"
+how = "Sign in to OneLogin, open the Carthage Everything tab and click the Zoom icon"
+limits = "Needs Carthage login; a Zoom account is created on first use"
+source = "https://www.carthage.edu/academics/library/computer-technology-services/student-software/"
+checked = 2026-12-31
+found_by = "script"

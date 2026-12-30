@@ -50,3 +50,13 @@ who = "Students, faculty and staff with a university account"
 source = "https://its.uark.edu/software/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Autodesk"
+category = "software"
+summary = "Large set of Autodesk CAD, 3D modelling and design software."
+who = "Students and faculty"
+how = "Create an Autodesk account with your UARK email address."
+source = "https://its.uark.edu/software/"
+checked = 2026-12-31
+found_by = "script"

@@ -39,3 +39,14 @@ limits = "Office can be installed on up to 5 personal devices."
 source = "https://info.montgomerycollege.edu/offices/information-technology/services/office_365.html"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "OneDrive"
+category = "storage"
+summary = "Personal online storage for Word, Excel and other documents."
+who = "Active Montgomery College students"
+how = "Open via the email icon in MyMC or at portal.office.com"
+limits = "Files are lost after you stop being a student; recycle bin keeps deleted items 90 days."
+source = "https://info.montgomerycollege.edu/offices/information-technology/services/office_365.html"
+checked = 2026-12-31
+found_by = "script"

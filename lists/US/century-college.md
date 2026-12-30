@@ -1,15 +1,19 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Century College
 
-**3 offers** · [School website](https://www.century.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/century-college.toml)
+**4 offers** · [School website](https://www.century.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/century-college.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 2
+## Software and subscriptions · 3
 
-[Microsoft 365](https://www.century.edu/support-services/campus-technology-resources/), [On-demand tutoring through Tutor.com](https://www.century.edu/support-services/academic-support/)
+[Maple](https://www.century.edu/support-services/campus-technology-resources/), [Microsoft 365](https://www.century.edu/support-services/campus-technology-resources/), [On-demand tutoring through Tutor.com](https://www.century.edu/support-services/academic-support/)
 
 Details for each one are under its field below.
+
+## Science, maths and data · 1
+
+- **[Maple](https://www.century.edu/support-services/campus-technology-resources/)**: Advanced math software; students download it using access keys from MyCentury. Get access keys and download packages from the MyCentury page. *For: Students.* Checked 2026-12-31 ✅ 🤖
 
 ## Papers, notes and storage · 1
 

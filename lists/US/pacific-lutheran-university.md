@@ -1,15 +1,20 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Pacific Lutheran University
 
-**4 offers** · [School website](https://www.plu.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/pacific-lutheran-university.toml)
+**6 offers** · [School website](https://www.plu.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/pacific-lutheran-university.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 2
+## Software and subscriptions · 4
 
-[Microsoft 365](https://kb.plu.edu/software-licenses), [TimelyCare](https://www.plu.edu/counseling/timelycare/)
+[Microsoft 365](https://kb.plu.edu/software-licenses), [Qualtrics](https://kb.plu.edu/software-licenses), [SPSS Statistics](https://kb.plu.edu/software-licenses), [TimelyCare](https://www.plu.edu/counseling/timelycare/)
 
 Details for each one are under its field below.
+
+## Science, maths and data · 2
+
+- **[Qualtrics](https://kb.plu.edu/software-licenses)**: Online survey and data analysis tool for research and feedback. *For: PLU students (site licence covers students).* Also for: Business, economics and marketing. Checked 2026-12-31 ✅ 🤖
+- **[SPSS Statistics](https://kb.plu.edu/software-licenses)**: Statistical analysis software for data analysis. Includes SPSS Base, Advanced and Regression modules; personal machine. Visit https://www.plu.edu/spss/ to download and license a copy. *For: Any PLU faculty, staff and student.* Checked 2026-12-31 ✅ 🤖
 
 ## Papers, notes and storage · 1
 

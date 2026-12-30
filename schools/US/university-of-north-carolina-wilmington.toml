@@ -40,3 +40,12 @@ limits = "Activation uses UNCW credentials."
 source = "https://uncw.edu/myuncw/academics/deel/online-teaching-strategies/linkedin-learning"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Percipio"
+category = "cloud"
+summary = "Online library of courses, books and videos for building skills."
+who = "Students, faculty and staff"
+source = "https://www.uncw.edu/news/business-affairs/its/2026/09/cio-update"
+checked = 2026-12-31
+found_by = "script"

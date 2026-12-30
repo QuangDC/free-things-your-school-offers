@@ -69,3 +69,35 @@ how = "Sign in with your University account."
 limits = "Use must follow the University's responsible AI guidelines."
 source = "http://www.sydney.edu.au/students/it-support/student-it/apps.html"
 checked = 2026-12-30
+
+[[offers]]
+name = "Microsoft Visio"
+category = "software"
+summary = "Software for drawing diagrams and flowcharts."
+who = "Students while enrolled"
+how = "Install the Citrix Workspace app and log in to UniConnect Cloud"
+limits = "Files in the remote session are not saved; save them to your own device"
+source = "https://www.sydney.edu.au/students/student-it/apps.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Zoom"
+category = "cloud"
+summary = "University Zoom accounts for online meetings, with live captions."
+who = "Students while enrolled"
+how = "Install Zoom and log in with your student email"
+source = "https://www.sydney.edu.au/students/student-it/apps.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Azure Dev Tools for Teaching"
+category = "software"
+summary = "Portal to download about 140 Microsoft products, such as Visual Studio and SQL Server."
+who = "All students and teaching staff"
+how = "Go to Azure Dev Tools, sign in or enrol with your University email, accept the terms"
+limits = "Use your University email, not a personal account"
+source = "https://www.sydney.edu.au/students/student-it/apps.html"
+checked = 2026-12-31
+found_by = "script"

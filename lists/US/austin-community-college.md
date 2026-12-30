@@ -1,13 +1,13 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Austin Community College
 
-**8 offers** · [School website](https://www.austincc.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/austin-community-college.toml)
+**9 offers** · [School website](https://www.austincc.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/austin-community-college.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 3
+## Software and subscriptions · 4
 
-[JAWS and ZoomText home licenses](https://students.austincc.edu/student-technology-access/additional-resources/), [Microsoft Office 365](https://students.austincc.edu/student-technology-access/additional-resources/), [TimelyCare](https://students.austincc.edu/mental-health-counseling/)
+[Google Workspace](https://students.austincc.edu/student-technology-access/additional-resources/), [JAWS and ZoomText home licenses](https://students.austincc.edu/student-technology-access/additional-resources/), [Microsoft Office 365](https://students.austincc.edu/student-technology-access/additional-resources/), [TimelyCare](https://students.austincc.edu/mental-health-counseling/)
 
 Details for each one are under its field below.
 
@@ -36,3 +36,7 @@ Details for each one are under its field below.
 
 - **[Mental health counseling](https://catalog.austincc.edu/support-services-and-student-progress/persisting-in-college/student-support/)**: Confidential sessions with licensed counselors and clinical social workers. By appointment only. Book an appointment with ACC clinical counseling, in person or online. *For: Enrolled ACC students over the age of 18.* Checked 2026-12-30 ✅
 - **[TimelyCare](https://students.austincc.edu/mental-health-counseling/)**: Online counselling and health support. *For: Students.* Checked 2026-12-30 ✅ 🤖
+
+## Everything else · 1
+
+- **[Google Workspace](https://students.austincc.edu/student-technology-access/additional-resources/)**: Google apps including Docs, Sheets, Drive and Calendar for schoolwork. Needs a claimed ACCMail account. Claim your ACCMail account first. *For: ACC students.* Checked 2026-12-31 ✅ 🤖

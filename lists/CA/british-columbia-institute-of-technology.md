@@ -1,15 +1,19 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # British Columbia Institute of Technology
 
-**3 offers** · [School website](https://www.bcit.ca/) · [All schools in Canada](../CA.md) · [Edit this school](../../schools/CA/british-columbia-institute-of-technology.toml)
+**4 offers** · [School website](https://www.bcit.ca/) · [All schools in Canada](../CA.md) · [Edit this school](../../schools/CA/british-columbia-institute-of-technology.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 1
+## Software and subscriptions · 2
 
-[Microsoft software for BCIT students](https://www.bcit.ca/it-services/for-students/student-discounts/)
+[Microsoft software for BCIT students](https://www.bcit.ca/it-services/for-students/student-discounts/), [VMware](https://www.bcit.ca/it-services/for-students/student-discounts/)
 
 Details for each one are under its field below.
+
+## Computing and IT · 1
+
+- **[VMware](https://www.bcit.ca/it-services/for-students/student-discounts/)**: Runs a virtual Windows system on a Mac so Windows software can be used there. The free licence is for VMware. Parallels is not included and must be sourced by the student. Request a free VMware license from BCIT. *For: Students.* Checked 2026-12-31 ✅ 🤖
 
 ## Papers, notes and storage · 1
 

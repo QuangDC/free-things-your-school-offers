@@ -3,7 +3,7 @@
 
 **Good for:** Editing photos and video, drawing screens, filming, building a portfolio.
 
-322 offers · 289 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+342 offers · 293 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -19,7 +19,7 @@
 - [Lumion Student](https://lumion.com/product/students): Turn 3D building models into images and video. Same tools as Lumion Pro.
 - [Axure RP for students](https://www.axure.com/edu): Make clickable prototypes of apps and websites.
 
-## United States · 241 schools
+## United States · 244 schools
 
 - **Alamo Colleges District**: [3 for Free museum admission](https://www.alamo.edu/3forfree)
 - **American River College**: [Camera and equipment loans](https://arc.losrios.edu/student-resources/library/about-the-library/computers-printing-scanning-and-wifi) 🤖
@@ -39,12 +39,12 @@
 - **Cabrillo College**: [Camera and equipment loans](https://www.cabrillo.edu/learning-centers/) 🤖
 - **California Institute of Technology**: [Camera and equipment loans](https://library.caltech.edu/borrow) 🤖
 - **California State Polytechnic University, Pomona**: [Adobe Creative Cloud free license](https://www.cpp.edu/it/software-list.shtml) 🤖
-- **California State University Stanislaus**: [Camera and equipment loans](https://library.csustan.edu/check-out-equipment) 🤖, [Adobe Creative Cloud](https://www.csustan.edu/oit/contact-support/licensed-software-tools) 🤖
+- **California State University Stanislaus**: [Camera and equipment loans](https://library.csustan.edu/check-out-equipment) 🤖, [Adobe Creative Cloud](https://www.csustan.edu/oit/contact-support/licensed-software-tools) 🤖, [Adobe Express](https://www.csustan.edu/oit/adobe-creative-campus) 🤖
 - **California State University, Chico**: [Camera and equipment loans](https://library.csuchico.edu/innovation-lab) 🤖
 - **California State University, Fresno**: [Adobe Creative Cloud](https://academics.fresnostate.edu/ideas/digitallearning/adobe_campus.html)
 - **California State University, Long Beach**: [Adobe Creative Cloud](https://www.csulb.edu/academic-technology-services/campus-software/adobe) 🤖
 - **California State University, Northridge**: [Camera and equipment loans](https://library.csun.edu/technology/cms/equipment-checkout) 🤖, [Adobe Creative Cloud apps](https://news.csun.edu/faculty-and-staff/free-tech-tools-to-help-your-students-thrive/) 🤖
-- **California State University, Sacramento**: [Adobe Creative Cloud Pro Plus](https://www.csus.edu/information-resources-technology/campus-tech-resources/student-tech-resources.html)
+- **California State University, Sacramento**: [Adobe Creative Cloud Pro Plus](https://www.csus.edu/information-resources-technology/campus-tech-resources/student-tech-resources.html), [Adobe Express](https://www.csus.edu/information-resources-technology/adobe/adobe-creative-cloud.html) 🤖
 - **Cameron University**: [Camera and equipment loans](https://www.cameron.edu/library) 🤖
 - **Canada College**: [Camera and equipment loans](https://www.canadacollege.edu/library/) 🤖
 - **Carnegie Mellon University**: [Camera and equipment loans](https://www.library.cmu.edu/) 🤖, [Adobe Express (web version)](https://www.cmu.edu/computing/software/titles/adobe-express/index.html) 🤖
@@ -58,7 +58,7 @@
 - **Chemeketa Community College**: [Camera and equipment loans](https://www.library.chemeketa.edu:443/library-services/equipment-and-facilities/) 🤖
 - **Cincinnati State Technical and Community College**: [Camera and equipment loans](https://www.cincinnatistate.edu/library/for-students/) 🤖
 - **Claremont McKenna College**: [Adobe Creative Cloud](https://its.cmc.edu/solutions/platforms/adobe-cc.html) 🤖, [Canva](https://its.cmc.edu/solutions/platforms/canva.html) 🤖
-- **Clark University**: [Camera and equipment loans](https://www.clarku.edu/library/student-services/) 🤖
+- **Clark University**: [Camera and equipment loans](https://www.clarku.edu/library/student-services/) 🤖, [Adobe Creative Cloud](https://www.clarku.edu/information-technology-services/software/) 🤖
 - **Clemson University**: [Adobe Studio and Makerspace](https://libraries.clemson.edu/creative-spaces/adobe-digital-studio/)
 - **Cleveland State University**: [Camera and equipment loans](https://www.csuohio.edu/services-for-students/mobile-campus) 🤖
 - **Colgate University**: [Adobe Creative Cloud](https://www.colgate.edu/about/campus-services-and-resources/software) 🤖
@@ -94,14 +94,14 @@
 - **Houston Community College**: [Software (Microsoft, Adobe and more)](https://www.hccs.edu/paying-for-college/financial-aid--scholarships/grants/emergency-help/) 🤖
 - **Howard University**: [Free software bundle](https://technology.howard.edu/articles/unlock-your-free-tech-tools-today)
 - **Hudson Valley Community College**: [Camera and equipment loans](https://libguides.hvcc.edu/equipment) 🤖
-- **Humboldt State University**: [Camera and equipment loans](https://www.humboldt.edu/its/help/top-help-desk-issues) 🤖
+- **Humboldt State University**: [Camera and equipment loans](https://www.humboldt.edu/its/help/top-help-desk-issues) 🤖, [Adobe Creative Cloud](https://hsu-forms.humboldt.edu/software/) 🤖
 - **Illinois State University**: [Camera and equipment loans](https://library.illinoisstate.edu/about/) 🤖
 - **Indiana University Indianapolis**: [IUanyWare and IUware software](https://learning.iu.edu/find-resources/resources_campus.html)
 - **Indiana University of Pennsylvania**: [Camera and equipment loans](https://www.iup.edu/library/departments/access-services/index.html) 🤖
 - **Iowa State University**: [Camera and equipment loans](https://www.lib.iastate.edu/visit-and-study/library-locations/parks-library) 🤖
 - **Ivy Tech Community College**: [Camera and equipment loans](https://www.ivytech.edu/student-services/advising/) 🤖
 - **Jackson State Community College**: [Canva](https://jscc.edu/campus-life-services/resources/) 🤖
-- **Jackson State University**: [Adobe Express](https://www.jsums.edu/informationtechnology/dit-software/) 🤖
+- **Jackson State University**: [Adobe Express](https://www.jsums.edu/informationtechnology/dit-software/) 🤖, [Adobe Creative Cloud](https://www.jsums.edu/informationtechnology/dit-software/) 🤖
 - **James Madison University**: [Camera and equipment loans](https://www.lib.jmu.edu/) 🤖
 - **Kalamazoo Valley Community College**: [Camera and equipment loans](https://libguides.kvcc.edu/borrowing) 🤖
 - **Kent State University**: [Adobe Express premium](https://www.kent.edu/it/adobe-creative-campus), [Student Multimedia Studio and 3D printing](https://www.library.kent.edu/about/departments/student-multimedia-studio/facilities-0)
@@ -120,7 +120,7 @@
 - **Lycoming College**: [Adobe Suite and DaVinci Resolve in editing lab](https://www.lycoming.edu/film-video-arts/) 🤖
 - **Macalester College**: [Camera and equipment loans](https://www.macalester.edu/library/about/spaces/) 🤖
 - **Macomb Community College**: [Adobe Creative Cloud app for MACA students](https://service.macomb.edu/TDClient/1953/Portal/KB/Article/161620/Downloading-Adobe-Creative-Cloud-Application-for-Free-MACA-Students-Only) 🤖
-- **Madison Area Technical College**: [Adobe Creative Cloud for required classes](https://libguides.madisoncollege.edu/technology/software) 🤖
+- **Madison Area Technical College**: [Adobe Creative Cloud for required classes](https://libguides.madisoncollege.edu/technology/software) 🤖, [Adobe Acrobat Pro DC](https://libguides.madisoncollege.edu/technology/software) 🤖
 - **Marquette University**: [Camera and equipment loans](https://www.marquette.edu/library/resources/equipment/) 🤖
 - **Massachusetts Institute of Technology**: [Student Lending Art Program](https://listart.mit.edu/exhibitions/2026-student-lending-art-program-exhibition-lottery), [Free entry to three Boston art museums](https://arts.mit.edu/opportunities/arts-access/), [Adobe Creative Cloud, MATLAB, SolidWorks and other software](https://ist.mit.edu/start-students)
 - **McHenry County College**: [Camera and equipment loans](https://www.mchenry.edu/library/index.html) 🤖
@@ -201,12 +201,12 @@
 - **The University of Arizona**: [Camera and equipment loans](https://lib.arizona.edu/borrow/tech) 🤖, [Adobe Creative Cloud](https://www.arizona.edu/admissions/student-stories/university-arizona-student-perks-discounts-and-free-items) 🤖
 - **The University of Memphis**: [McWherter Library technology checkout](https://www.memphis.edu/libraries/technology/checkouttech.php)
 - **The University of Texas at Dallas**: [Camera and equipment loans](https://library.utdallas.edu/) 🤖
-- **The University of Texas at San Antonio**: [Adobe Creative Cloud](https://innovation.utsa.edu/strategic-initiatives/adobe/) 🤖
+- **The University of Texas at San Antonio**: [Adobe Creative Cloud](https://innovation.utsa.edu/strategic-initiatives/adobe/) 🤖, [Adobe Express](https://www.utsa.edu/techsolutions/students/software/) 🤖
 - **The University of Texas Permian Basin**: [Camera and equipment loans](https://www.utpb.edu/library/services/) 🤖
 - **The University of Utah**: [Adobe Creative Cloud for students](https://attheu.utah.edu/announcements/save-on-software-get-it-from-the-u-for-free-or-close-to-it/) 🤖
 - **Towson University**: [Camera, microphone and lighting loans](https://www.towson.edu/news/articles/2025/tiger-perks.html)
 - **Trine University**: [Camera and equipment loans](https://www.trine.edu/library/) 🤖
-- **University of Alabama at Birmingham**: [Adobe Creative Cloud](https://www.uab.edu/it/home/tech-solutions/adobe) 🤖
+- **University of Alabama at Birmingham**: [Adobe Creative Cloud](https://www.uab.edu/it/home/tech-solutions/adobe) 🤖, [Adobe Acrobat Pro](https://www.uab.edu/it/home/tech-solutions/adobe) 🤖, [Adobe Firefly](https://www.uab.edu/it/home/tech-solutions/adobe) 🤖
 - **University of Arkansas**: [Student Technology Center and Digital Media Lab loans](https://librariesblog.uark.edu/free-resources-at-the-university-of-arkansas-i-wish-i-knew-about-as-a-freshman/)
 - **University of Arkansas at Pine Bluff**: [Camera and equipment loans](https://uapb.edu/academics/john-brown-watson-memorial-library/) 🤖
 - **University of California, Berkeley**: [Graphic Arts Loan Collection (borrow framed art)](https://life.berkeley.edu/borrowing-at-berkeley/), [Adobe and Microsoft software suites](https://life.berkeley.edu/tech-resources-at-cal/) 🤖
@@ -243,38 +243,42 @@
 - **University of Wisconsin-River Falls**: [Adobe Express Premium](https://technology.uwrf.edu/TDClient/1979/Portal/KB/Article/148421/Students-Welcome-to-UWRF-a-technology-overview) 🤖
 - **Utah State University**: [Adobe, MATLAB and SolidWorks for personal computers](https://engineering.usu.edu/students/engineering-computer-lab/index), [Camera and equipment loans](https://library.usu.edu/spaces/) 🤖
 - **Utah Tech University**: [Adobe Creative Cloud license](https://help.utahtech.edu/kb/article/179-access-to-adobe-creative-cloud-software/) 🤖
+- **Utah Valley University**: [Adobe Creative Cloud](https://www.uvu.edu/euts/software/index.html) 🤖
 - **Valley City State University**: [Camera and equipment loans](https://www.vcsu.edu/student-life/technology-services/) 🤖
 - **Virginia Commonwealth University**: [The Workshop equipment loans](https://library.vcu.edu/spaces-tech/the-workshop/equipment-loan/), [Adobe Creative Cloud](https://news.vcu.edu/article/2025/10/the-perks-of-being-a-vcucard-holder)
+- **Wabash College**: [Adobe Creative Suite](https://wabash.edu/technology/software) 🤖
 - **Wake Forest University**: [Adobe Creative Cloud](https://thestudio.wfu.edu/find-software/) 🤖
 - **Walla Walla University**: [Camera and equipment loans](https://www.wallawalla.edu/academics/libraries/more/borrowing-materials) 🤖
-- **Washington State University**: [Adobe Creative Cloud](https://its.wsu.edu/student-technology-at-wsu/) 🤖
+- **Washington State University**: [Adobe Creative Cloud](https://its.wsu.edu/student-technology-at-wsu/) 🤖, [Adobe Express](https://its.wsu.edu/student-technology-at-wsu/) 🤖
 - **Wayne State University**: [Camera and equipment loans](https://library.wayne.edu/spaces-tech/computing) 🤖
 - **Weber State University**: [Camera and equipment loans](https://www.weber.edu/student-access-success/essentials.html) 🤖
 - **Wenatchee Valley College**: [Camera and equipment loans](https://library.wvc.edu/FAQ/devices) 🤖
 - **West Valley College**: [Camera and equipment loans](https://www.westvalley.edu/library/) 🤖
 - **Western Governors University**: [Camera and equipment loans](https://www.wgu.edu/student-experience/military.html) 🤖
-- **Western Illinois University**: [Adobe Express](https://www.wiu.edu/university_technology/adobe/index.php) 🤖
+- **Western Illinois University**: [Adobe Express](https://www.wiu.edu/university_technology/adobe/index.php) 🤖, [Adobe Creative Cloud](https://www.wiu.edu/university_technology/adobe/index.php) 🤖
 - **Western New England University**: [Camera and equipment loans](https://library.wne.edu/circulation) 🤖
 - **Western University of Health Sciences**: [Camera and equipment loans](https://www.westernu.edu/library/services/study-aids-equipment/) 🤖
-- **Wichita State University**: [Adobe Creative Cloud](https://www.wichita.edu/academics/fairmount_las/elliott/Laptop.php) 🤖
+- **Wichita State University**: [Adobe Creative Cloud](https://www.wichita.edu/academics/fairmount_las/elliott/Laptop.php) 🤖, [Adobe Express](https://www.wichita.edu/services/its/userservices/StudentResources.php) 🤖
 - **Wilmington University**: [Adobe Creative Suite and SPSS virtual lab](https://www.wilmu.edu/techres/online-software-access-for-students.aspx) 🤖
 - **Winston-Salem State University**: [Adobe Creative Cloud](https://www.wssu.edu/about/offices-and-departments/the-office-of-information-technology/departments/application-administration-services/tlc/adobe-creative-cloud.html) 🤖
+- **Winthrop University**: [Adobe Creative Suite](https://www.winthrop.edu/technology/student-laptops.aspx) 🤖
 - **Wright State University**: [Camera and equipment loans](https://libraries.wright.edu/) 🤖
 - **Yavapai College**: [Camera and equipment loans](https://www.yc.edu/v6/library/equipment.html) 🤖
 - **YTI Career Institute**: [Camera and equipment loans](https://yti.edu/student-life/transportation/) 🤖
 
-## Australia · 12 schools
+## Australia · 13 schools
 
 - **Bond University**: [Adobe Express](https://bond.edu.au/adobe) 🤖
-- **Curtin University**: [Adobe Creative Cloud](https://www.curtin.edu.au/students/essentials/it/software/) 🤖
-- **Royal Melbourne Institute of Technology**: [Adobe Express](https://www.rmit.edu.au/library/teach) 🤖
+- **Curtin University**: [Adobe Creative Cloud](https://www.curtin.edu.au/students/essentials/it/software/) 🤖, [Adobe Express](https://www.curtin.edu.au/news/oasis-news/five-free-softwares-you-can-access-as-a-curtin-student/) 🤖
+- **Royal Melbourne Institute of Technology**: [Adobe Express](https://www.rmit.edu.au/library/teach) 🤖, [Adobe Creative Cloud](https://www.rmit.edu.au/students/support-services/it-support-systems/software-apps) 🤖
 - **Southern Cross University**: [Camera and equipment loans](https://www.scu.edu.au/library/borrowing/) 🤖
 - **Swinburne University of Technology**: [Adobe Creative Cloud](https://www.swinburne.edu.au/life-at-swinburne/student-support-services/study-learning-support/student-systems-hardware-software/adobe-creative-cloud/)
 - **TAFE NSW**: [Adobe Creative Cloud](https://www.tafensw.edu.au/study/get-started/downloading-software)
-- **TAFE Queensland**: [Acrobat Studio for Education](https://tafeqld.edu.au/current-students/it/adobe-creative-cloud)
+- **TAFE Queensland**: [Acrobat Studio for Education](https://tafeqld.edu.au/current-students/it/adobe-creative-cloud), [Adobe Stock](https://tafeqld.edu.au/current-students/it/adobe-creative-cloud) 🤖
 - **University of Canberra**: [Adobe Express and Creative Cloud](https://www.canberra.edu.au/library)
 - **University of Queensland**: [Adobe software on UQ computers](https://my.uq.edu.au/information-and-services/information-technology/software-and-web-apps/uq-software-catalogue/adobe-software)
 - **University of Sydney**: [Canva Campus premium](https://www.sydney.edu.au/students/student-it/apps.html)
+- **University of Technology Sydney**: [Adobe Creative Cloud apps](https://www.uts.edu.au/for-students/current-students/managing-your-course/using-uts-systems/software-available-students) 🤖
 - **University of Western Australia**: [Adobe Express Premium, Microsoft Office and LinkedIn Learning](https://www.uwa.edu.au/students/your-studies)
 - **Western Sydney University**: [Adobe apps and Microsoft Office](https://www.westernsydney.edu.au/orientation/new-student-hub/systems)
 
@@ -289,7 +293,7 @@
 - **Leeds Beckett University**: [Box of Broadcasts](https://libguides.leedsbeckett.ac.uk/subject_support/public_relations_and_journalism/news_media)
 - **Leeds Trinity University**: [Adobe Creative Cloud](https://www.leedstrinity.ac.uk/student-support-and-wellbeing/helping-you-with-the-cost/) 🤖
 - **Loughborough University**: [Adobe Express](https://www.lboro.ac.uk/services/it/topics/adobe-express-software/) 🤖
-- **Manchester Metropolitan University**: [Adobe Creative Cloud access for MMU students](https://www.mmu.ac.uk/about-us/professional-services/itd/software/adobe) 🤖
+- **Manchester Metropolitan University**: [Adobe Creative Cloud access for MMU students](https://www.mmu.ac.uk/about-us/professional-services/itd/software/adobe) 🤖, [Adobe Express](https://www.mmu.ac.uk/about-us/professional-services/itd/software/adobe/express) 🤖
 - **Northumbria University**: [Adobe Express Premium app](https://www.northumbria.ac.uk/about-us/university-services/it-services/student-digital-induction/adobe/)
 - **Roehampton University of Surrey**: [Adobe Creative Cloud](https://www.roehampton.ac.uk/study/undergraduate-courses/film-production/)
 - **Royal College of Art**: [Adobe Creative Cloud](https://www.rca.ac.uk/study/the-rca-experience/living-costs/)

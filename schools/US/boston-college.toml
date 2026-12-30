@@ -55,3 +55,14 @@ who = "Students and staff."
 source = "https://www.bc.edu/bc-web/offices/its/support/teaching-learning//linkedin-learning.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Windows 11 Education"
+category = "software"
+summary = "Windows 11 Education operating system that BC students can download for their own computer."
+who = "All current BC students"
+how = "Sign in to Microsoft Azure Education with your short BC email, complete academic verification, search for Windows 11 under Software, and download it."
+limits = "Needs academic verification with a BC email. The Walk-In Help Desk offers a free installation for students."
+source = "https://www.bc.edu/content/bc-web/offices/its/support/software-hardware/os-mobile.html"
+checked = 2026-12-31
+found_by = "script"

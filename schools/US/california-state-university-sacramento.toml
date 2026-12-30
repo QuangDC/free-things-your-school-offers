@@ -40,3 +40,45 @@ who = "Students."
 source = "https://www.csus.edu/student-life/health-counseling/timely-care.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Adobe Express"
+category = "software"
+summary = "Online and mobile design tool for posters, social posts, flyers and videos."
+who = "Current Sac State faculty, staff, and students"
+how = "Use Adobe Express online or the iOS/Android apps, per the page links"
+limits = "Access ends when you leave Sac State; export your files before leaving"
+source = "https://www.csus.edu/information-resources-technology/adobe/adobe-creative-cloud.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Office apps such as Word, Excel and PowerPoint for personal devices."
+who = "Sac State community (listed as a student course tool)"
+how = "Download Office 365 Apps to your personal devices (see Office 365 instructions)"
+limits = "Up to 5 personal devices"
+source = "https://www.csus.edu/information-resources-technology/software-catalog/index.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "MATLAB"
+category = "software"
+summary = "Numeric computing and coding platform with Simulink and add-on toolboxes."
+who = "Sac State students (virtual lab note says free for all students)"
+how = "Download from the Sac State software catalog or request an account"
+source = "https://www.csus.edu/information-resources-technology/software-catalog/index.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Microsoft Copilot"
+category = "ai"
+summary = "Microsoft AI assistant for creating, searching and learning."
+who = "Sac State users with a Sac State email"
+how = "Visit copilot.microsoft.com and sign in with your Sac State email"
+source = "https://www.csus.edu/information-resources-technology/campus-tech-resources/student-tech-resources.html"
+checked = 2026-12-31
+found_by = "script"

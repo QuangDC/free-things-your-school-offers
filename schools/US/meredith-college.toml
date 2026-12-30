@@ -20,3 +20,13 @@ how = "Download it from the MyMeredith portal"
 source = "https://www.meredith.edu/technology-services/campus-software/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Google Workspace"
+category = "cloud"
+summary = "Google cloud apps (Google Docs, Drive and related apps) for school work"
+who = "All students"
+how = "Use your Google education account"
+source = "https://www.meredith.edu/technology-services/campus-software/"
+checked = 2026-12-31
+found_by = "script"

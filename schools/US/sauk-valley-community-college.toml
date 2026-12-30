@@ -39,3 +39,13 @@ limits = "Must register with the Sauk email address; can be installed on up to f
 source = "https://www.svcc.edu/students/handbook/5-technology-resources.html"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Google Drive"
+category = "storage"
+summary = "Online file storage for documents and other files."
+who = "Students with an SVCC Gmail account"
+how = "Use your SVCC Gmail account"
+source = "https://www.svcc.edu/students/handbook/5-technology-resources.html"
+checked = 2026-12-31
+found_by = "script"

@@ -1,13 +1,13 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Occidental College
 
-**3 offers** · [School website](https://www.oxy.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/occidental-college.toml)
+**4 offers** · [School website](https://www.oxy.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/occidental-college.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 2
+## Software and subscriptions · 3
 
-[Adobe Creative Cloud](https://www.oxy.edu/offices-services/its), [Canva Pro](https://www.oxy.edu/offices-services/its/services/software/canva-pro-students)
+[Adobe Creative Cloud](https://www.oxy.edu/offices-services/its), [Canva Pro](https://www.oxy.edu/offices-services/its/services/software/canva-pro-students), [Microsoft 365](https://www.oxy.edu/offices-services/its/services/software)
 
 Details for each one are under its field below.
 
@@ -15,6 +15,10 @@ Details for each one are under its field below.
 
 - **[Adobe Creative Cloud](https://www.oxy.edu/offices-services/its)**: Adobe apps for design, photo and video. *For: Students.* Checked 2026-12-30 ❔ 🤖
 - **[Canva Pro](https://www.oxy.edu/offices-services/its/services/software/canva-pro-students)**: Premium Canva design tool with Pro features, given to all Occidental students at no cost. License expires when your Oxy login is disabled. Designs are visible only to you unless shared. Go to canva.com, choose login, pick Continue with Google, and sign in with your Oxy credentials. *For: All Occidental College students, automatically, with an oxy.edu login.* Also for: Business, economics and marketing. Checked 2026-12-31 ✅ 🤖
+
+## Papers, notes and storage · 1
+
+- **[Microsoft 365](https://www.oxy.edu/offices-services/its/services/software)**: Office desktop apps such as Word, Excel and PowerPoint, plus Microsoft 365 online. Download from office.com using your oxy.edu email account. *For: Students with an oxy.edu email address.* Checked 2026-12-31 ✅ 🤖
 
 ## Getting around · 1
 

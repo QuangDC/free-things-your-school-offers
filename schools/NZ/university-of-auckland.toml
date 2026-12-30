@@ -52,3 +52,12 @@ how = "Contact AUSA's advice service through its support page."
 limits = "Gives advice and support on rights and options."
 source = "https://ausa.org.nz/find-support/support-services/"
 checked = 2026-12-30
+
+[[offers]]
+name = "Google Workspace"
+category = "cloud"
+summary = "Gmail, Calendar, Docs, Sheets and Slides for email, files and team work."
+who = "University of Auckland students"
+source = "https://www.auckland.ac.nz/en/students/digital-tools-support/software-storage/software-applications-students.html"
+checked = 2026-12-31
+found_by = "script"

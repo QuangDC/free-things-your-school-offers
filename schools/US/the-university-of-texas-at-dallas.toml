@@ -57,3 +57,54 @@ limits = "Only for selected math, science, writing and communication courses and
 source = "https://basicneeds.utdallas.edu/resource-hub/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Azure Dev Tools for Teaching"
+category = "software"
+summary = "Microsoft developer and educational software tools for courses."
+who = "UT Dallas students"
+how = "Listed on the OIT software page"
+limits = "Available for required courses"
+source = "https://oit.utdallas.edu/technologyinitiative/software/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "OneDrive"
+category = "storage"
+summary = "Cloud file storage and syncing that comes with Office 365."
+who = "UT Dallas students"
+how = "Access through the Office 365 package (oit.utdallas.edu/o365/)"
+source = "https://oit.utdallas.edu/technologyinitiative/software/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "MATLAB"
+category = "software"
+summary = "Numerical computing and coding software."
+who = "UT Dallas students"
+how = "Listed on the OIT student software page"
+source = "https://oit.utdallas.edu/technologyinitiative/software/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Mathematica"
+category = "software"
+summary = "Technical and symbolic computing software."
+who = "UT Dallas students"
+how = "Listed on the OIT student software page"
+source = "https://oit.utdallas.edu/technologyinitiative/software/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "JMP"
+category = "software"
+summary = "Statistical analysis, modeling and visualization software."
+who = "UT Dallas students"
+how = "Listed on the OIT student software page"
+source = "https://oit.utdallas.edu/technologyinitiative/software/"
+checked = 2026-12-31
+found_by = "script"

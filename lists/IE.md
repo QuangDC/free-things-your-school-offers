@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Ireland
 
-**33 offers · 9 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**38 offers · 9 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
@@ -12,5 +12,5 @@ Press a school to see what it offers, sorted by field of study.
 - **[Technological University of the Shannon](IE/technological-university-of-the-shannon.md)** · 3 offers
 - **[University College Cork](IE/university-college-cork.md)** · 5 offers, 1 software and subscriptions
 - **[University College Dublin](IE/university-college-dublin.md)** · 3 offers, 1 software and subscriptions
-- **[University of Galway](IE/university-of-galway.md)** (Spéir) · 9 offers, 3 software and subscriptions
-- **[University of Limerick](IE/university-of-limerick.md)** · 5 offers, 4 software and subscriptions
+- **[University of Galway](IE/university-of-galway.md)** (Spéir) · 13 offers, 7 software and subscriptions
+- **[University of Limerick](IE/university-of-limerick.md)** · 6 offers, 5 software and subscriptions

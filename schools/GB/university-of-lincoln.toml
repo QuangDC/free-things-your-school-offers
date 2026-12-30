@@ -39,3 +39,13 @@ who = "All students at the University of Lincoln"
 source = "https://digital.lincoln.ac.uk/on-boarding/software-requirements/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "OneDrive"
+category = "storage"
+summary = "Cloud file storage (1 TB) included in the Office 365 suite for students."
+who = "Students"
+how = "Included with your student Microsoft Office 365 access"
+source = "https://digital.lincoln.ac.uk/on-boarding/software-requirements/"
+checked = 2026-12-31
+found_by = "script"

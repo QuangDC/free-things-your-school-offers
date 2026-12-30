@@ -5,11 +5,11 @@ Your school probably pays for things you never heard about: software, news subsc
 
 **Your school is missing? [Add it](CONTRIBUTING.md).** It takes about five minutes in the browser, and you do not need to know how to code.
 
-**5013 offers · 1586 schools · 16 countries**
+**5334 offers · 1586 schools · 16 countries**
 
-785 offers were read and confirmed on the official page. 4228 are marked 🤖: a script found them and they still need a reader.
+788 offers were read and confirmed on the official page. 4546 are marked 🤖: a script found them and they still need a reader.
 
-Every link was last opened by a script on **2026-12-30**: 4093 pages say in so many words that the offer is free.
+Every link was last opened by a script on **2026-12-30**: 4225 pages say in so many words that the offer is free.
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -19,18 +19,18 @@ Pick a country, then your school. Inside, everything is sorted by field of study
 
 | Country | Schools | Offers |
 |---|---|---|
-| **[United States](lists/US.md)** | 1355 | 4107 |
-| **[Australia](lists/AU.md)** | 31 | 206 |
-| **[United Kingdom](lists/GB.md)** | 93 | 315 |
+| **[United States](lists/US.md)** | 1355 | 4315 |
+| **[Australia](lists/AU.md)** | 31 | 259 |
+| **[United Kingdom](lists/GB.md)** | 93 | 356 |
 | **[Brazil](lists/BR.md)** | 1 | 2 |
-| **[Canada](lists/CA.md)** | 61 | 164 |
+| **[Canada](lists/CA.md)** | 61 | 177 |
 | **[Finland](lists/FI.md)** | 1 | 2 |
 | **[Germany](lists/DE.md)** | 1 | 4 |
 | **[Hong Kong](lists/HK.md)** | 1 | 4 |
-| **[Ireland](lists/IE.md)** | 9 | 33 |
+| **[Ireland](lists/IE.md)** | 9 | 38 |
 | **[Japan](lists/JP.md)** | 1 | 4 |
 | **[Mexico](lists/MX.md)** | 1 | 3 |
-| **[New Zealand](lists/NZ.md)** | 7 | 28 |
+| **[New Zealand](lists/NZ.md)** | 7 | 29 |
 | **[Singapore](lists/SG.md)** | 1 | 1 |
 | **[South Africa](lists/ZA.md)** | 1 | 2 |
 | **[Switzerland](lists/CH.md)** | 1 | 3 |
@@ -166,30 +166,30 @@ Details for each one are under its field below.
 
 | Field | Good for | Offers | Schools |
 |---|---|---|---|
-| **[Computing and IT](for/computing.md)** | Writing code, putting a site or app online, practising cloud and databases. | 85 | 16 |
-| **[Design, art, film and media](for/design-media.md)** | Editing photos and video, drawing screens, filming, building a portfolio. | 322 | 289 |
-| **[Engineering and architecture](for/engineering-architecture.md)** | Drawing and testing parts and buildings, making prototypes. | 115 | 92 |
-| **[Science, maths and data](for/science-maths-data.md)** | Statistics, modelling, maps, chemistry drawings, thesis data. | 150 | 87 |
-| **[Business, economics and marketing](for/business.md)** | Following markets and companies, learning job skills. For Excel and PowerPoint, see Papers, notes and storage. | 229 | 213 |
-| **[Writing, languages, journalism and humanities](for/writing-languages-humanities.md)** | Reading the news, checking your writing, citing sources, learning a language. | 212 | 173 |
+| **[Computing and IT](for/computing.md)** | Writing code, putting a site or app online, practising cloud and databases. | 96 | 26 |
+| **[Design, art, film and media](for/design-media.md)** | Editing photos and video, drawing screens, filming, building a portfolio. | 342 | 293 |
+| **[Engineering and architecture](for/engineering-architecture.md)** | Drawing and testing parts and buildings, making prototypes. | 164 | 115 |
+| **[Science, maths and data](for/science-maths-data.md)** | Statistics, modelling, maps, chemistry drawings, thesis data. | 274 | 122 |
+| **[Business, economics and marketing](for/business.md)** | Following markets and companies, learning job skills. For Excel and PowerPoint, see Papers, notes and storage. | 247 | 224 |
+| **[Writing, languages, journalism and humanities](for/writing-languages-humanities.md)** | Reading the news, checking your writing, citing sources, learning a language. | 238 | 189 |
 
 **By what you need**
 
 | Need | Good for | Offers | Schools |
 |---|---|---|---|
-| **[Papers, notes and storage](for/office-notes-storage.md)** | Writing essays, making slides, keeping files safe. Useful in every field. | 712 | 660 |
-| **[AI tools](for/ai-tools.md)** | Explaining, summarising, coding help. Check your course rules first. | 72 | 69 |
+| **[Papers, notes and storage](for/office-notes-storage.md)** | Writing essays, making slides, keeping files safe. Useful in every field. | 743 | 669 |
+| **[AI tools](for/ai-tools.md)** | Explaining, summarising, coding help. Check your course rules first. | 82 | 77 |
 | **[Laptops and equipment to borrow](for/laptops-equipment.md)** | When yours breaks, or you never had one. | 652 | 531 |
-| **[Help with classes](for/help-with-classes.md)** | Someone to explain a hard subject, free courses, exam practice. | 954 | 836 |
+| **[Help with classes](for/help-with-classes.md)** | Someone to explain a hard subject, free courses, exam practice. | 959 | 840 |
 | **[Books and library](for/books-library.md)** | Textbooks, articles and databases you would otherwise pay for. | 26 | 26 |
 | **[Printing](for/printing.md)** | Paper pages, posters and 3D prints. | 155 | 153 |
 | **[Getting around](for/getting-around.md)** | Buses, trains, shuttles, bikes and safe rides home. | 365 | 351 |
 | **[Food](for/food.md)** | Groceries and meals when money is short. | 349 | 340 |
-| **[Health, counselling and gym](for/health.md)** | Someone to talk to, check-ups, a place to exercise, period products. | 975 | 813 |
-| **[Finding a job](for/job-hunting.md)** | Clothes for the interview, photos, skills for your CV. | 291 | 268 |
+| **[Health, counselling and gym](for/health.md)** | Someone to talk to, check-ups, a place to exercise, period products. | 976 | 813 |
+| **[Finding a job](for/job-hunting.md)** | Clothes for the interview, photos, skills for your CV. | 294 | 271 |
 | **[Legal, tax and money help](for/legal-tax-money.md)** | Trouble with a landlord, a contract, a tax form or a bill. | 119 | 108 |
 | **[Museums, films, sport and fun](for/fun-culture.md)** | Cheap ways to have a good weekend. | 47 | 39 |
-| **[Everything else](for/other.md)** | Wi-Fi, laundry, child care and other things that fit nowhere else. | 47 | 44 |
+| **[Everything else](for/other.md)** | Wi-Fi, laundry, child care and other things that fit nowhere else. | 143 | 95 |
 
 One offer can be in several groups.
 

@@ -1,13 +1,13 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Louisburg College
 
-**3 offers** · [School website](https://www.louisburg.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/louisburg-college.toml)
+**4 offers** · [School website](https://www.louisburg.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/louisburg-college.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 1
+## Software and subscriptions · 2
 
-[Microsoft 365](https://www.louisburg.edu/information-technology)
+[Google Workspace](https://www.louisburg.edu/information-technology/internet-wifi), [Microsoft 365](https://www.louisburg.edu/information-technology)
 
 Details for each one are under its field below.
 
@@ -22,3 +22,7 @@ Details for each one are under its field below.
 ## Health, counselling and gym · 1
 
 - **[Counselling](https://www.louisburg.edu/campus-life/health-wellness/counseling-center)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+
+## Everything else · 1
+
+- **[Google Workspace](https://www.louisburg.edu/information-technology/internet-wifi)**: Online documents, Drive file storage and Gmail for students. Sign in with your @louisburg.edu account. *For: Every Louisburg student.* Checked 2026-12-31 ✅ 🤖

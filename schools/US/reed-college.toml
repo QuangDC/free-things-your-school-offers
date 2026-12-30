@@ -65,3 +65,14 @@ limits = "Free for one year while enrolled in classes"
 source = "https://www.reed.edu/it/help/software/gis.html"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Mathematica"
+category = "software"
+summary = "Wolfram technical computing software for maths and data work."
+who = "Students (install on personal computers)"
+how = "Install on your personal computer; see downloads.reed.edu for the full list."
+limits = "Due to licensing restrictions, some software may only work while on campus."
+source = "https://www.reed.edu/it/help/software/index.html"
+checked = 2026-12-31
+found_by = "script"

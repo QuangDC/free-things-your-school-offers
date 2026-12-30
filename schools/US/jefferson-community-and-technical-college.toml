@@ -38,3 +38,25 @@ who = "Current Jefferson students who use the student software downloads page"
 source = "https://jefferson.kctcs.edu/current-students/academic-resources/student-downloads.aspx"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Autodesk Products"
+category = "software"
+summary = "Design and CAD software such as AutoCAD, Revit, Inventor, Civil 3D and Maya."
+who = "Students (must use KCTCS email for Autodesk software)"
+how = "Download and install from the student downloads page using your KCTCS email."
+limits = "Must use your KCTCS email; campus cannot support installation on personal equipment."
+source = "https://jefferson.kctcs.edu/current-students/academic-resources/student-downloads.aspx"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Multisim"
+category = "software"
+summary = "SPICE circuit simulation and circuit design software."
+who = "Students"
+how = "Download and install from the student downloads page."
+limits = "The campus cannot support installation or operation on personal equipment."
+source = "https://jefferson.kctcs.edu/current-students/academic-resources/student-downloads.aspx"
+checked = 2026-12-31
+found_by = "script"

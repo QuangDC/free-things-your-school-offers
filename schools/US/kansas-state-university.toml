@@ -47,3 +47,47 @@ who = "Students."
 source = "https://www.k-state.edu/lafene/well-being/timelycare/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Equatio"
+category = "software"
+summary = "Math equation editor that makes digital, accessible math easy to write."
+who = "All current K-State students, faculty and staff"
+how = "Desktop app for PC and Mac, or Chrome browser extension"
+limits = "Usable on both university-owned and personal equipment."
+source = "https://www.k-state.edu/it/resources/access-software/applications/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Mediasite"
+category = "cloud"
+summary = "Records lectures and screencasts and publishes course videos."
+who = "K-State faculty, staff, and students"
+how = "Use the K-State Mediasite site and desktop capture tool"
+limits = "Media classroom hardware pricing is separate, from the IT Service Desk."
+source = "https://www.k-state.edu/it/resources/access-software/applications/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Autodesk products (AutoCAD, 3ds Max)"
+category = "software"
+summary = "CAD and 3D design apps, including AutoCAD and 3ds Max."
+who = "Students, for academic use"
+how = "Use the Free Academic Software Downloads page"
+limits = "Academic use; non-academic use is for K-State-owned equipment only."
+source = "https://www.k-state.edu/it/resources/access-software/applications/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "SPSS Amos"
+category = "software"
+summary = "Statistics app for structural equation modelling and path analysis."
+who = "Currently affiliated K-State students"
+how = "Submit a Software and Applications Distribution Form to request a license"
+limits = "Teaching and academic use only; up to two computers; Mac users use a lab."
+source = "https://www.k-state.edu/it/resources/access-software/applications/spss/"
+checked = 2026-12-31
+found_by = "script"

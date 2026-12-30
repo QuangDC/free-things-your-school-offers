@@ -1,15 +1,30 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Swansea University
 
-**4 offers** · [School website](https://www.swansea.ac.uk) · [All schools in United Kingdom](../GB.md) · [Edit this school](../../schools/GB/swansea-university.toml)
+**10 offers** · [School website](https://www.swansea.ac.uk) · [All schools in United Kingdom](../GB.md) · [Edit this school](../../schools/GB/swansea-university.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 2
+## Software and subscriptions · 8
 
-[Microsoft 365 for personal devices](https://hwb.swansea.ac.uk/it-services/software-enquiry/), [Togetherall digital mental health service](https://hwb.swansea.ac.uk/student-support-services/togetherall/)
+[EndNote](https://hwb.swansea.ac.uk/it-services/software-enquiry/), [Mathematica](https://hwb.swansea.ac.uk/it-services/software-enquiry/), [MATLAB](https://hwb.swansea.ac.uk/it-services/software-enquiry/), [Microsoft 365 for personal devices](https://hwb.swansea.ac.uk/it-services/software-enquiry/), [NVivo](https://hwb.swansea.ac.uk/it-services/software-enquiry/), [SPSS Amos](https://hwb.swansea.ac.uk/it-services/software-enquiry/), [SPSS Statistics](https://hwb.swansea.ac.uk/it-services/software-enquiry/), [Togetherall digital mental health service](https://hwb.swansea.ac.uk/student-support-services/togetherall/)
 
 Details for each one are under its field below.
+
+## Engineering and architecture · 1
+
+- **[MATLAB](https://hwb.swansea.ac.uk/it-services/software-enquiry/)**: Software for numeric computing, data analysis and programming. Edge shows extra SmartScreen warnings during install. Download from the software enquiry page; Firefox or Chrome is recommended. *For: Current students and staff.* Also for: Science, maths and data. Checked 2026-12-31 ❔ 🤖
+
+## Science, maths and data · 4
+
+- **[Mathematica](https://hwb.swansea.ac.uk/it-services/software-enquiry/)**: Software for technical computing across science and mathematics. Edge shows extra SmartScreen warnings during install. Download from the software enquiry page; Firefox or Chrome is recommended. *For: Current students and staff.* Checked 2026-12-31 ❔ 🤖
+- **[NVivo](https://hwb.swansea.ac.uk/it-services/software-enquiry/)**: Software for analysing qualitative and rich text data. Edge shows extra SmartScreen warnings during install. Download from the software enquiry page; Firefox or Chrome is recommended. *For: Current students and staff.* Also for: Writing, languages, journalism and humanities. Checked 2026-12-31 ❔ 🤖
+- **[SPSS Amos](https://hwb.swansea.ac.uk/it-services/software-enquiry/)**: Software for structural equation modelling and related statistics. Edge shows extra SmartScreen warnings during install. Download from the software enquiry page; Firefox or Chrome is recommended. *For: Current students and staff.* Checked 2026-12-31 ❔ 🤖
+- **[SPSS Statistics](https://hwb.swansea.ac.uk/it-services/software-enquiry/)**: Statistics software for analysing data. Edge shows extra SmartScreen warnings during install. Download from the software enquiry page; Firefox or Chrome is recommended. *For: Current students and staff.* Checked 2026-12-31 ❔ 🤖
+
+## Writing, languages, journalism and humanities · 1
+
+- **[EndNote](https://hwb.swansea.ac.uk/it-services/software-enquiry/)**: Tool to organise references and build bibliographies. Edge shows extra SmartScreen warnings during install. Download from the software enquiry page; Firefox or Chrome is recommended. *For: Current students and staff.* Checked 2026-12-31 ❔ 🤖
 
 ## Papers, notes and storage · 1
 

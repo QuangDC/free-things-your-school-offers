@@ -1,13 +1,13 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Laurentian University of Sudbury
 
-**4 offers** · [School website](https://laurentian.ca/) · [All schools in Canada](../CA.md) · [Edit this school](../../schools/CA/laurentian-university-of-sudbury.toml)
+**5 offers** · [School website](https://laurentian.ca/) · [All schools in Canada](../CA.md) · [Edit this school](../../schools/CA/laurentian-university-of-sudbury.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 1
+## Software and subscriptions · 2
 
-[Microsoft 365](https://laurentian.ca/academics/online-distance-education/recommended-technology)
+[Google Workspace](https://laurentian.ca/academics/online-distance-education/recommended-technology), [Microsoft 365](https://laurentian.ca/academics/online-distance-education/recommended-technology)
 
 Details for each one are under its field below.
 
@@ -26,3 +26,7 @@ Details for each one are under its field below.
 ## Health, counselling and gym · 1
 
 - **[Counselling](https://laurentian.ca/services/counselling)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+
+## Everything else · 1
+
+- **[Google Workspace](https://laurentian.ca/academics/online-distance-education/recommended-technology)**: Google Drive, Docs, Sheets and Slides for storing files and working on assignments online. Activate your student account at my.laurentian.ca/start using your student number. *For: Registered Laurentian students.* Checked 2026-12-31 ❔ 🤖

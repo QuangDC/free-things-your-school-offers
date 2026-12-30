@@ -30,3 +30,13 @@ limits = "License expires when your Oxy login is disabled. Designs are visible o
 source = "https://www.oxy.edu/offices-services/its/services/software/canva-pro-students"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Office desktop apps such as Word, Excel and PowerPoint, plus Microsoft 365 online."
+who = "Students with an oxy.edu email address"
+how = "Download from office.com using your oxy.edu email account"
+source = "https://www.oxy.edu/offices-services/its/services/software"
+checked = 2026-12-31
+found_by = "script"

@@ -79,3 +79,14 @@ who = "Students."
 source = "https://students.austincc.edu/mental-health-counseling/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Google Workspace"
+category = "cloud"
+summary = "Google apps including Docs, Sheets, Drive and Calendar for schoolwork."
+who = "ACC students"
+how = "Claim your ACCMail account first"
+limits = "Needs a claimed ACCMail account"
+source = "https://students.austincc.edu/student-technology-access/additional-resources/"
+checked = 2026-12-31
+found_by = "script"

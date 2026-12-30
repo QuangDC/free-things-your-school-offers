@@ -1,15 +1,19 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Sheffield Hallam University
 
-**4 offers** · [School website](https://www.shu.ac.uk) · [All schools in United Kingdom](../GB.md) · [Edit this school](../../schools/GB/sheffield-hallam-university.toml)
+**5 offers** · [School website](https://www.shu.ac.uk) · [All schools in United Kingdom](../GB.md) · [Edit this school](../../schools/GB/sheffield-hallam-university.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 2
+## Software and subscriptions · 3
 
-[LinkedIn Learning](https://www.shu.ac.uk/welcome/prepare/linkedin-learning-for-students), [Microsoft 365](https://www.shu.ac.uk/myhallam/it-and-library/it-help/software/free-and-discounted-software/microsoft-apps---office-365)
+[LinkedIn Learning](https://www.shu.ac.uk/welcome/prepare/linkedin-learning-for-students), [Microsoft 365](https://www.shu.ac.uk/myhallam/it-and-library/it-help/software/free-and-discounted-software/microsoft-apps---office-365), [SolidWorks Student Design Kit](https://www.shu.ac.uk/myhallam/it-and-library/it-help/software/free-and-discounted-software)
 
 Details for each one are under its field below.
+
+## Engineering and architecture · 1
+
+- **[SolidWorks Student Design Kit](https://www.shu.ac.uk/myhallam/it-and-library/it-help/software/free-and-discounted-software)**: CAD design software kit for student engineering and design work. *For: Sheffield Hallam students.* Checked 2026-12-31 ✅ 🤖
 
 ## Business, economics and marketing · 2
 

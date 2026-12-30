@@ -51,3 +51,13 @@ how = "Sign in with your ANU account to use Microsoft Office 365."
 limits = "Access ends when you leave the university. Each licence covers up to five computers, five tablets and five phones."
 source = "https://services.anu.edu.au/information-technology/software-systems/microsoft-office-365"
 checked = 2026-12-30
+
+[[offers]]
+name = "OneDrive"
+category = "storage"
+summary = "Cloud storage to save, share and sync files from any device."
+who = "ANU staff, students, and affiliates"
+how = "Sign in with your University ID (UID) at onedrive.live.com/login"
+source = "https://services.anu.edu.au/information-technology/software-systems/onedrive"
+checked = 2026-12-31
+found_by = "script"

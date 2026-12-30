@@ -20,3 +20,68 @@ how = "Log in with your university username and password on the LinkedIn Learnin
 limits = "Access is removed when you leave the university."
 source = "https://www.cumbria.ac.uk/support-package/"
 checked = 2026-12-30
+
+[[offers]]
+name = "SPSS Statistics"
+category = "software"
+summary = "Statistics software for analysing data, installed on your own laptop or computer."
+who = "Students and staff"
+how = "Contact the IT Service Desk with your student email; they send the install information."
+limits = "Licence usually expires when you leave the university; offers may be withdrawn."
+source = "https://my.cumbria.ac.uk/Student-Life/it-media/Computers-and-Software/Free-Software/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "NVivo"
+category = "software"
+summary = "Qualitative data analysis software for research projects, installed on your own computer."
+who = "UK and ROI based students"
+how = "Contact the IT Service Desk with your student email address for the install information."
+limits = "Only for UK and ROI based students; not for use abroad for more than 3 months. Licence ends when you leave."
+source = "https://my.cumbria.ac.uk/Student-Life/it-media/Computers-and-Software/Free-Software/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "ATLAS.ti"
+category = "software"
+summary = "Qualitative data analysis software; activate it with a licence link."
+who = "Students (sign up with student email)"
+how = "Use the activation link on the Free Software page and sign up with your student email."
+limits = "Licence usually expires when you leave the university; offers may be withdrawn."
+source = "https://my.cumbria.ac.uk/Student-Life/it-media/Computers-and-Software/Free-Software/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "GMetrix"
+category = "cloud"
+summary = "Online skills assessments and mock exams for Microsoft Office certifications."
+who = "Students and staff"
+limits = "Licence usually expires when you leave the university; offers may be withdrawn."
+source = "https://my.cumbria.ac.uk/Student-Life/it-media/Computers-and-Software/Free-Software/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Student Remote Desktop Service"
+category = "cloud"
+summary = "Web-browser access to a university computer with SPSS, NVivo, ATLAS.ti and other software."
+who = "Students"
+how = "Register using the instructions on the Student Remote Desktop Service page, then access via web browser."
+limits = "Licence usually expires when you leave the university; offers may be withdrawn."
+source = "https://my.cumbria.ac.uk/Student-Life/it-media/Computers-and-Software/Free-Software/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Sophos Home"
+category = "software"
+summary = "Free antivirus and security protection for personal PCs and Macs."
+who = "Students (personal PCs and Macs)"
+how = "Visit home.sophos.com/employee with your university email to get a coupon code, then register with a personal email."
+limits = "Coupon codes are single-use; if the free offer ends you must remove it or pay for a subscription."
+source = "https://my.cumbria.ac.uk/Student-Life/it-media/Computers-and-Software/Free-Software/"
+checked = 2026-12-31
+found_by = "script"

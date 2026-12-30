@@ -29,3 +29,14 @@ how = "Use the ReadSpeaker tool inside Brightspace."
 source = "https://www.sait.ca/student-life/technical-support-and-resources/online-learning-tools-and-software"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "AutoCAD"
+category = "software"
+summary = "Drawing and design software for construction and engineering work."
+who = "Students enrolled in SAIT School of Construction"
+how = "Connect your SAIT laptop to the campus network, start AutoCAD and use the borrow license command."
+limits = "Borrow for a set period; you choose the return date."
+source = "https://www.sait.ca/student-life/tech-tools-and-accounts/online-learning-tools-and-software"
+checked = 2026-12-31
+found_by = "script"

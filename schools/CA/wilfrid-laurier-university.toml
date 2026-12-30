@@ -21,3 +21,24 @@ limits = "Installs on up to five PCs or Macs plus five tablets."
 source = "https://students.wlu.ca/campus-services/tech-services/software/microsoft-office-365.html"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Qualtrics"
+category = "cloud"
+summary = "Online platform to build surveys and forms, collect responses and analyse data."
+who = "Active undergraduate and graduate students"
+how = "Go to wlu.ca1.qualtrics.com and log in with Laurier Single Sign-On."
+limits = "Research, academic or quality assurance use only. Not for continuing education students or alumni."
+source = "https://students.wlu.ca/campus-services/tech-services/software/qualtrics.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Namecoach"
+category = "cloud"
+summary = "Tool to record and share the correct pronunciation of your name."
+who = "Active undergraduate and graduate students"
+limits = "Not for continuing education students or alumni. SPSS is excluded from the free list."
+source = "https://students.wlu.ca/campus-services/tech-services/software/index.html"
+checked = 2026-12-31
+found_by = "script"

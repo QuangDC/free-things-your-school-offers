@@ -20,3 +20,35 @@ limits = "Under Wabash's campus license."
 source = "https://wabash.edu/technology/software"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Office apps such as Word, Excel and PowerPoint for personal devices."
+who = "Wabash students and employees"
+how = "Log in at portal.office.com with your Wabash email, click Install apps, choose Microsoft 365 apps."
+limits = "Up to 15 licences: 5 desktop, 5 tablet, 5 mobile devices."
+source = "https://wabash.edu/technology/software"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Adobe Creative Suite"
+category = "software"
+summary = "Adobe creative software suite for design, photo and video work."
+who = "Wabash employees and students"
+how = "Contact the Help Desk at helpdesk@wabash.edu or 765-361-6400."
+limits = "Full licences; acquired through the Help Desk."
+source = "https://wabash.edu/technology/software"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Zoom"
+category = "cloud"
+summary = "Video meetings and webinars on a professional Zoom account."
+who = "All Wabash employees and students"
+how = "Sign in at wabash.zoom.us to activate; the account is provisioned automatically."
+source = "https://wabash.edu/technology/software"
+checked = 2026-12-31
+found_by = "script"

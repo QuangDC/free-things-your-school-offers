@@ -19,3 +19,223 @@ who = "Students."
 source = "https://www.uvu.edu/euts/software/index.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Adobe Creative Cloud"
+category = "software"
+summary = "Creative apps such as Photoshop, Premiere Pro and Acrobat Pro."
+who = "All UVU students"
+how = "Log in at myapps.uvu.edu with your UVID and UVU Password"
+limits = "Virtual access via MyApps, on or off campus"
+source = "https://www.uvu.edu/euts/software/index.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "ArcGIS Pro"
+category = "software"
+summary = "Desktop GIS software for maps and spatial analysis."
+who = "All UVU students"
+how = "Log in at myapps.uvu.edu with your UVID and UVU Password"
+limits = "Virtual access via MyApps, on or off campus"
+source = "https://www.uvu.edu/euts/software/index.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Avid Media Composer"
+category = "software"
+summary = "Professional video editing software."
+who = "All UVU students"
+how = "Log in at myapps.uvu.edu with your UVID and UVU Password"
+limits = "Virtual access via MyApps, on or off campus"
+source = "https://www.uvu.edu/euts/software/index.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "NVivo"
+category = "software"
+summary = "Qualitative data analysis software for research."
+who = "All UVU students"
+how = "Log in at myapps.uvu.edu with your UVID and UVU Password"
+limits = "Virtual access via MyApps, on or off campus"
+source = "https://www.uvu.edu/euts/software/index.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "SAS"
+category = "software"
+summary = "Statistical analysis software."
+who = "All UVU students"
+how = "Log in at myapps.uvu.edu with your UVID and UVU Password"
+limits = "Virtual access via MyApps, on or off campus"
+source = "https://www.uvu.edu/euts/software/index.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Mathematica"
+category = "software"
+summary = "Symbolic and numeric computing software."
+who = "All UVU students"
+how = "Log in at myapps.uvu.edu with your UVID and UVU Password"
+limits = "Virtual access via MyApps, on or off campus"
+source = "https://www.uvu.edu/euts/software/index.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "SPSS Statistics"
+category = "software"
+summary = "Statistical software for data analysis."
+who = "All UVU students"
+how = "Log in at myapps.uvu.edu with your UVID and UVU Password"
+limits = "Virtual access via MyApps, on or off campus"
+source = "https://www.uvu.edu/euts/software/index.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Word, Excel, PowerPoint, Access and other Office apps."
+who = "All UVU students"
+how = "Log in at myapps.uvu.edu with your UVID and UVU Password"
+limits = "Virtual access via MyApps, on or off campus"
+source = "https://www.uvu.edu/euts/software/index.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Cinema 4D"
+category = "software"
+summary = "3D modelling and animation software."
+who = "All UVU students"
+how = "Log in at myapps.uvu.edu with your UVID and UVU Password"
+limits = "Virtual access via MyApps, on or off campus"
+source = "https://www.uvu.edu/euts/software/index.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "VEGAS Pro"
+category = "software"
+summary = "Video editing software."
+who = "All UVU students"
+how = "Log in at myapps.uvu.edu with your UVID and UVU Password"
+limits = "Virtual access via MyApps, on or off campus"
+source = "https://www.uvu.edu/euts/software/index.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "ANSYS"
+category = "software"
+summary = "Engineering simulation software."
+who = "SCET students"
+how = "Log in at myapps.uvu.edu with your UVID and UVU Password"
+limits = "Virtual access via MyApps, on or off campus"
+source = "https://www.uvu.edu/euts/software/index.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "AutoCAD"
+category = "software"
+summary = "2D and 3D drawing software."
+who = "SCET students"
+how = "Log in at myapps.uvu.edu with your UVID and UVU Password"
+limits = "Virtual access via MyApps, on or off campus"
+source = "https://www.uvu.edu/euts/software/index.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Civil 3D"
+category = "software"
+summary = "Autodesk software for civil engineering design."
+who = "SCET students"
+how = "Log in at myapps.uvu.edu with your UVID and UVU Password"
+limits = "Virtual access via MyApps, on or off campus"
+source = "https://www.uvu.edu/euts/software/index.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Navisworks Manage"
+category = "software"
+summary = "Project review and clash detection software."
+who = "SCET students"
+how = "Log in at myapps.uvu.edu with your UVID and UVU Password"
+limits = "Virtual access via MyApps, on or off campus"
+source = "https://www.uvu.edu/euts/software/index.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Minitab"
+category = "software"
+summary = "Statistics software for quality improvement."
+who = "SCET students"
+how = "Log in at myapps.uvu.edu with your UVID and UVU Password"
+limits = "Virtual access via MyApps, on or off campus"
+source = "https://www.uvu.edu/euts/software/index.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "MATLAB"
+category = "software"
+summary = "Math and technical computing software."
+who = "SCET students"
+how = "Log in at myapps.uvu.edu with your UVID and UVU Password"
+limits = "Virtual access via MyApps, on or off campus"
+source = "https://www.uvu.edu/euts/software/index.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Tekla Structures"
+category = "software"
+summary = "Structural steel and concrete modelling software."
+who = "SCET students"
+how = "Log in at myapps.uvu.edu with your UVID and UVU Password"
+limits = "Virtual access via MyApps, on or off campus"
+source = "https://www.uvu.edu/euts/software/index.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Bluebeam Revu"
+category = "software"
+summary = "PDF markup and review software for construction."
+who = "SCET students"
+how = "Log in at myapps.uvu.edu with your UVID and UVU Password"
+limits = "Virtual access via MyApps, on or off campus"
+source = "https://www.uvu.edu/euts/software/index.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Carlson Civil Suite"
+category = "software"
+summary = "Civil engineering surveying and design software."
+who = "SCET students"
+how = "Log in at myapps.uvu.edu with your UVID and UVU Password"
+limits = "Virtual access via MyApps, on or off campus"
+source = "https://www.uvu.edu/euts/software/index.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "ERDAS"
+category = "software"
+summary = "Remote sensing and geospatial image software."
+who = "SCET students"
+how = "Log in at myapps.uvu.edu with your UVID and UVU Password"
+limits = "Virtual access via MyApps, on or off campus"
+source = "https://www.uvu.edu/euts/software/index.html"
+checked = 2026-12-31
+found_by = "script"

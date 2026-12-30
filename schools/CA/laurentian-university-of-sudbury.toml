@@ -37,3 +37,13 @@ who = "Laurentian students, with their student login"
 source = "https://laurentian.ca/academics/online-distance-education/recommended-technology"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Google Workspace"
+category = "cloud"
+summary = "Google Drive, Docs, Sheets and Slides for storing files and working on assignments online."
+who = "Registered Laurentian students"
+how = "Activate your student account at my.laurentian.ca/start using your student number."
+source = "https://laurentian.ca/academics/online-distance-education/recommended-technology"
+checked = 2026-12-31
+found_by = "script"

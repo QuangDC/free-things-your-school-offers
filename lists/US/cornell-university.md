@@ -1,15 +1,19 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Cornell University
 
-**1 offer** · [School website](https://www.cornell.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/cornell-university.toml)
+**2 offers** · [School website](https://www.cornell.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/cornell-university.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 1
+## Software and subscriptions · 2
 
-[GraphPad Prism](https://library.weill.cornell.edu/research-support/library-scientific-software-hub)
+[ArcGIS](https://library.weill.cornell.edu/research-support/library-scientific-software-hub), [GraphPad Prism](https://library.weill.cornell.edu/research-support/library-scientific-software-hub)
 
 Details for each one are under its field below.
+
+## Engineering and architecture · 1
+
+- **[ArcGIS](https://library.weill.cornell.edu/research-support/library-scientific-software-hub)**: Geographic information system for working with maps and location data. Through the library Scientific Software Hub. *For: Weill Cornell faculty, staff and students (hub lists it as free to use).* Also for: Science, maths and data. Checked 2026-12-31 ✅ 🤖
 
 ## Science, maths and data · 1
 

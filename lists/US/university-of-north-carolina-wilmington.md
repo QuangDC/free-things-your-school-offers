@@ -1,13 +1,13 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # University of North Carolina Wilmington
 
-**4 offers** · [School website](https://www.uncw.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/university-of-north-carolina-wilmington.toml)
+**5 offers** · [School website](https://www.uncw.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/university-of-north-carolina-wilmington.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 3
+## Software and subscriptions · 4
 
-[Adobe Express](https://www.uncw.edu/news/business-affairs/its/2026/09/cio-update), [LinkedIn Learning courses](https://uncw.edu/myuncw/academics/deel/online-teaching-strategies/linkedin-learning), [Microsoft 365](https://www.uncw.edu/news/business-affairs/its/2026/09/cio-update)
+[Adobe Express](https://www.uncw.edu/news/business-affairs/its/2026/09/cio-update), [LinkedIn Learning courses](https://uncw.edu/myuncw/academics/deel/online-teaching-strategies/linkedin-learning), [Microsoft 365](https://www.uncw.edu/news/business-affairs/its/2026/09/cio-update), [Percipio](https://www.uncw.edu/news/business-affairs/its/2026/09/cio-update)
 
 Details for each one are under its field below.
 
@@ -26,3 +26,7 @@ Details for each one are under its field below.
 ## Health, counselling and gym · 1
 
 - **[Counselling](https://www.uncw.edu/myuncw/seahawk-life/health-wellness/healthy-hawks/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+
+## Everything else · 1
+
+- **[Percipio](https://www.uncw.edu/news/business-affairs/its/2026/09/cio-update)**: Online library of courses, books and videos for building skills. *For: Students, faculty and staff.* Checked 2026-12-31 ✅ 🤖

@@ -57,3 +57,63 @@ limits = "Only titles in the catalog are offered."
 source = "https://its.ucr.edu/blog/2024/09/20/student-technology-fee-offers-tech-tools-and-services-all-highlanders"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "ANSYS"
+category = "software"
+summary = "Engineering simulation software, free to BCOE students through the Student Technology Fee."
+who = "BCOE (engineering) students"
+how = "Find it in the ITS Software Catalog in the IT service portal."
+source = "https://its.ucr.edu/blog/2024/09/20/student-technology-fee-offers-tech-tools-and-services-all-highlanders"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "SOLIDWORKS"
+category = "software"
+summary = "3D CAD software for designing parts and products, free to BCOE students."
+who = "BCOE (engineering) students"
+how = "Find it in the ITS Software Catalog in the IT service portal."
+source = "https://its.ucr.edu/blog/2024/09/20/student-technology-fee-offers-tech-tools-and-services-all-highlanders"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "COMSOL"
+category = "software"
+summary = "Multiphysics simulation software for modeling physical systems."
+who = "BCOE (engineering) students"
+how = "Find it in the ITS Software Catalog in the IT service portal."
+source = "https://its.ucr.edu/blog/2024/09/20/student-technology-fee-offers-tech-tools-and-services-all-highlanders"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "LabVIEW"
+category = "software"
+summary = "Graphical programming tool for measurement and control systems."
+who = "BCOE (engineering) students"
+how = "Find it in the ITS Software Catalog in the IT service portal."
+source = "https://its.ucr.edu/blog/2024/09/20/student-technology-fee-offers-tech-tools-and-services-all-highlanders"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "ArcGIS"
+category = "software"
+summary = "Esri mapping and geographic information software."
+who = "Students (ITS Software Catalog)"
+how = "Find it in the ITS Software Catalog in the IT service portal."
+source = "https://its.ucr.edu/blog/2024/09/20/student-technology-fee-offers-tech-tools-and-services-all-highlanders"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "MATLAB"
+category = "software"
+summary = "Numeric computing and programming software from MathWorks."
+who = "Students (ITS Software Catalog)"
+how = "Find it in the ITS Software Catalog in the IT service portal."
+source = "https://its.ucr.edu/blog/2024/09/20/student-technology-fee-offers-tech-tools-and-services-all-highlanders"
+checked = 2026-12-31
+found_by = "script"

@@ -3,7 +3,7 @@
 
 **Good for:** Someone to talk to, check-ups, a place to exercise, period products.
 
-975 offers · 813 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+976 offers · 813 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## United States · 688 schools
 
@@ -395,7 +395,7 @@
 - **New York Institute of Technology**: [Counselling](https://www.nyit.edu/student-life/counseling-and-wellness/) 🤖
 - **New York Medical College**: [TimelyCare](https://www.nymc.edu/life-at-nymc/mental-health--wellness/contact--staff/) 🤖
 - **Niagara County Community College**: [Counselling](https://sunyniagara.edu/wellness/counseling/) 🤖
-- **Norfolk State University**: [TimelyCare](https://www.nsu.edu/Campus-Life/Services-and-Resources/Counseling-Center/Timely-Care) 🤖
+- **Norfolk State University**: [TimelyCare](https://www.nsu.edu/Campus-Life/Services-and-Resources/Counseling-Center/Timely-Care) 🤖, [Counseling Center](https://www.nsu.edu/Campus-Life/Our-Campus-Our-Home/Housing/Life-on-Campus/Campus-Resources)
 - **Normandale \|\| Normandale Community College**: [Campus gym](https://www.normandale.edu/current-students/get-involved/wellness-recreation.html) 🤖
 - **North American University**: [Counselling](https://www.na.edu/campus-life/student-services/) 🤖
 - **North Carolina Wesleyan University**: [Counselling](https://ncwu.edu/campus-life/student-resources/counseling-services/) 🤖

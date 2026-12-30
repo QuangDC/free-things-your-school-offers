@@ -3,13 +3,13 @@
 
 **Good for:** Following markets and companies, learning job skills. For Excel and PowerPoint, see Papers, notes and storage.
 
-229 offers · 213 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+247 offers · 224 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
 - [JMP Student Edition](https://www.jmp.com/en/academic/jmp-student-edition): Menu-driven statistics and data visualization software for Windows and macOS.
 
-## United States · 167 schools
+## United States · 175 schools
 
 - **Adelphi University**: [Wall Street Journal](https://www.adelphi.edu/library-services/) 🤖, [LinkedIn Learning video courses](https://www.adelphi.edu/it-services/linkedin-learning/) 🤖
 - **Angelo State University**: [Coursera](https://www.angelo.edu/academics/coursera.php) 🤖
@@ -19,6 +19,7 @@
 - **Atlanta Technical College**: [LinkedIn Learning](https://www.atlantatech.edu/online-learning-opportunities-at-atlanta-technical-college/) 🤖
 - **Augusta University**: [JMP](https://www.augusta.edu/it/software.php) 🤖
 - **Bakersfield College**: [LinkedIn Learning](https://www.bakersfieldcollege.edu/academics/career-education/linkedin-learning-for-students.html) 🤖
+- **Ball State University**: [LinkedIn Learning](https://www.bsu.edu/about/administrativeoffices/information-technology/services) 🤖
 - **Bentley University**: [The Economist](https://www.bentley.edu/library/in-the-know/new-online-subscription-economist) 🤖, [Wall Street Journal](https://www.bentley.edu/library/in-the-know/tags/wsjcom) 🤖, [Financial Times](https://www.bentley.edu/library/in-the-know/tags/financial-times) 🤖
 - **Boston College**: [Qualtrics](https://www.bc.edu/content/bc-web/offices/its/services/research-services/software.html) 🤖, [LinkedIn Learning](https://www.bc.edu/bc-web/offices/its/support/teaching-learning//linkedin-learning.html) 🤖
 - **Bowdoin College**: [LinkedIn Learning](https://www.bowdoin.edu/cxd/careers/business.html) 🤖
@@ -29,7 +30,7 @@
 - **Butte College**: [Wall Street Journal](https://www.butte.edu/student-resources/library/) 🤖
 - **California Institute of the Arts**: [Coursera](https://calarts.edu/extended-studies/coursera-calarts) 🤖
 - **California State University**: [LinkedIn Learning courses](https://careercenter.csueastbay.edu/linkedin-learning/) 🤖
-- **California State University, Long Beach**: [LinkedIn Learning](https://www.csulb.edu/academic-technology-services/academic-technology-resources-for-students)
+- **California State University, Long Beach**: [LinkedIn Learning](https://www.csulb.edu/academic-technology-services/academic-technology-resources-for-students), [Qualtrics](https://www.csulb.edu/academic-technology-services/campus-software/qualtrics-surveys) 🤖
 - **California State University, San Marcos**: [Coursera](https://www.csusm.edu/coba/employers/students/coursera_access.html) 🤖
 - **Carthage College**: [LinkedIn Learning](https://www.carthage.edu/academics/library/computer-technology-services/student-software/) 🤖
 - **Centre College**: [LinkedIn Learning](https://careers.centre.edu/resources/linkedin-learning/) 🤖
@@ -51,7 +52,8 @@
 - **Drexel University**: [Newspapers and journals online](https://drexel.edu/news/archive/2025/November/how-to-use-dragoncard)
 - **Duke University**: [Coursera for Duke](https://oit.duke.edu/service/coursera/)
 - **Eastern Arizona College**: [LinkedIn Learning](https://eac.edu/linkedin-learning/) 🤖
-- **Florida State University**: [LinkedIn Learning](https://its.fsu.edu/node/12716) 🤖
+- **Florida Atlantic University**: [Qualtrics](https://helpdesk.fau.edu/TDClient/2061/Portal/KB/Article/128343/Campus-Licensed-Software) 🤖
+- **Florida State University**: [LinkedIn Learning](https://its.fsu.edu/node/12716) 🤖, [JMP Pro](https://its.fsu.edu/services/it-professional-services/myfsuvlab) 🤖
 - **Fox Valley Technical College**: [LinkedIn Learning](https://library.fvtc.edu/DatabaseHelp/LIL) 🤖
 - **Franklin Pierce University**: [LinkedIn Learning course access](https://franklinpierce.edu/academics/colleges-centers/ctl/LinkedInLearning%20at%20FPU.html) 🤖
 - **Furman University**: [Coursera](https://www.furman.edu/career-services/career-services/coursera/) 🤖
@@ -100,6 +102,7 @@
 - **Occidental College**: [Canva Pro](https://www.oxy.edu/offices-services/its/services/software/canva-pro-students) 🤖
 - **Oregon State University**: [LinkedIn Learning](https://technology.oregonstate.edu/software/linkedin-learning)
 - **Pace University**: [LinkedIn Learning](https://www.pace.edu/its/it-services/teaching-and-learning) 🤖
+- **Pacific Lutheran University**: [Qualtrics](https://kb.plu.edu/software-licenses) 🤖
 - **Parkland College**: [LinkedIn Learning courses](https://www.parkland.edu/Main/About-Parkland/Administration/Dean-of-Students/Student-Handbook/Technology) 🤖
 - **Pennsylvania State University**: [Student News Readership Program](https://studentaffairs.psu.edu/student-life/civic-engagement/student-news-readership), [LinkedIn Learning access](https://www.it.psu.edu/services/linkedin-learning/) 🤖
 - **Porterville College**: [LinkedIn Learning course access](https://www.portervillecollege.edu/programs-and-classes/innovation-centers/business-innovation-center/build-business-101.html) 🤖
@@ -124,6 +127,8 @@
 - **Stanford University**: [LinkedIn Learning](https://careered.stanford.edu/career-resources/xphub/self-paced-resources)
 - **State University of New York at Farmingdale**: [LinkedIn Learning](https://support.farmingdale.edu/TDClient/277/Portal/Requests/ServiceCatalog/Category/2230/Software-for-Home-Use) 🤖, [Qualtrics](https://support.farmingdale.edu/TDClient/277/Portal/Requests/ServiceCatalog/Category/2230/Software-for-Home-Use) 🤖
 - **Stevens Institute of Technology**: [Wall Street Journal](https://library.stevens.edu/WSJ) 🤖
+- **Swarthmore College**: [LinkedIn Learning](https://blogs.swarthmore.edu/its/2024/04/04/dont-waste-time-teaching-software/) 🤖
+- **Sweet Briar College**: [JMP](https://www.sbc.edu/technology-services/resources/) 🤖
 - **Syracuse University**: [LinkedIn Learning](https://ot.atlassian.syr.edu/wiki/spaces/ITHELP/pages/159941448/LinkedIn+Learning+at+Syracuse+University)
 - **Texas A&M University-Corpus Christi**: [Coursera](https://www.tamucc.edu/student-success-initiatives/coursera-career-academy.php) 🤖
 - **Texas Southern University**: [LinkedIn Learning](https://cpc.tsu.edu/resources/linkedin-learning/) 🤖
@@ -133,7 +138,7 @@
 - **the University of South Florida**: [LinkedIn Learning](https://www.usf.edu/student-affairs/student-government/tampa-sg/tampa-services-involvement/academic-toolbox.aspx) 🤖
 - **The University of Southern Mississippi**: [Coursera Career Academy courses](https://www.usm.edu/provost/coursera.php) 🤖
 - **The University of Texas at Arlington**: [LinkedIn Learning](https://oit.uta.edu/services/linked-in-learning/) 🤖
-- **The University of Texas at Dallas**: [LinkedIn Learning](https://library.utdallas.edu/find-materials/digital-media/linkedin-learning/) 🤖
+- **The University of Texas at Dallas**: [LinkedIn Learning](https://library.utdallas.edu/find-materials/digital-media/linkedin-learning/) 🤖, [JMP](https://oit.utdallas.edu/technologyinitiative/software/) 🤖
 - **Towson University**: [LinkedIn Learning](https://www.towson.edu/technology/training/resources/linkedin-learning.html)
 - **Union College**: [LinkedIn Learning](https://www.union.edu/becker-career-center/skill-development-hub) 🤖
 - **University of Arkansas**: [LinkedIn Learning, New York Times and Wall Street Journal](https://librariesblog.uark.edu/free-resources-at-the-university-of-arkansas-i-wish-i-knew-about-as-a-freshman/)
@@ -143,6 +148,7 @@
 - **University of California, Riverside**: [LinkedIn Learning](https://careers.ucr.edu/linkedin-learning) 🤖
 - **University of Cincinnati**: [LinkedIn Learning](https://www.online.uc.edu/student-experience/career-professional-development.html), [Coursera for Campus](https://www.online.uc.edu/student-experience/career-professional-development.html)
 - **University of Colorado Boulder**: [LinkedIn Learning](https://oit.colorado.edu/support/it-learning/linkedin-learning) 🤖
+- **University of Delaware**: [LinkedIn Learning](https://www.udel.edu/content/udel/en/home/it/ask-it/for-students/technology-resources) 🤖, [Qualtrics](https://www.udel.edu/content/udel/en/home/it/ask-it/for-students/technology-resources) 🤖
 - **University of Denver**: [LinkedIn Learning access](https://www.du.edu/it/services/training/linkedin-learning) 🤖
 - **University of Florida**: [LinkedIn Learning](https://it.ufl.edu/training/linkedin/) 🤖
 - **University of Kentucky**: [New York Times and Wall Street Journal digital access](https://libraries.uky.edu/find-borrow/find-library-materials/find-materials-type/newspapers-microforms/digital-newspaper)
@@ -153,15 +159,17 @@
 - **University of Michigan**: [Wall Street Journal and New York Times](https://www.csg.umich.edu/subscriptions)
 - **University of Nevada, Las Vegas**: [LinkedIn Learning](https://www.it.unlv.edu/institutional-memberships/linkedinlearning) 🤖
 - **University of New Hampshire**: [The Economist](https://library.unh.edu/find/newspapers-microforms) 🤖
+- **University of New Orleans**: [Qualtrics](https://www.lsuneworleans.edu/it/software) 🤖
 - **University of North Carolina Wilmington**: [LinkedIn Learning courses](https://uncw.edu/myuncw/academics/deel/online-teaching-strategies/linkedin-learning) 🤖
 - **University of North Dakota**: [LinkedIn Learning](https://und.edu/academics/ttada/academic-technologies/linkedin-learning.html) 🤖
-- **University of North Texas**: [LinkedIn Learning](https://www.unt.edu/wellness/creative.html) 🤖
+- **University of North Texas**: [LinkedIn Learning](https://www.unt.edu/wellness/creative.html) 🤖, [Qualtrics](https://it.unt.edu/helpdesk/software-downloads.html) 🤖
 - **University of North Texas at Dallas**: [LinkedIn Learning](https://celcs.untdallas.edu/resources/linkedin-learning/) 🤖
 - **University of Northern Iowa**: [LinkedIn Learning courses](https://it.uni.edu/elearning/tools/linkedin-learning) 🤖
 - **University of Pennsylvania**: [LinkedIn Learning](https://careerservices.upenn.edu/resources/linkedin-learning/) 🤖, [Penn Software Licensing (MATLAB, SPSS, Qualtrics)](https://www.med.upenn.edu/bgs/research-resources-and-policies.html) 🤖
 - **University of Rochester**: [Coursera for Campus courses](https://careereducation.rochester.edu/resources/coursera/) 🤖
 - **University of South Carolina**: [Wall Street Journal](https://guides.library.sc.edu/az/databases) 🤖
-- **University of Southern California**: [LinkedIn Learning for USC students](https://itservices.usc.edu/linkedin-learning/) 🤖
+- **University of Southern California**: [LinkedIn Learning for USC students](https://itservices.usc.edu/linkedin-learning/) 🤖, [JMP Pro](https://software.usc.edu/free-to-campus/) 🤖, [Qualtrics](https://software.usc.edu/free-to-campus/) 🤖
+- **University of Vermont**: [Qualtrics](https://www.uvm.edu/it/recommended-software) 🤖
 - **University of Washington**: [LinkedIn Learning](https://www.washington.edu/accesstech/linkedin-learning/) 🤖
 - **University of West Florida**: [LinkedIn Learning](https://uwf.edu/academic-affairs/departments/teaching-learning-and-technology/technology-resources/linkedin-learning/) 🤖
 - **University of Wisconsin-Madison**: [LinkedIn Learning](https://it.wisc.edu/services/online-training/) 🤖
@@ -179,7 +187,7 @@
 - **Yale University**: [LinkedIn Learning subscription](https://studenttechnology.yale.edu/new-students/free-and-discounted-software) 🤖
 - **Yeshiva University**: [Wall Street Journal](https://library.yu.edu/wsj) 🤖
 
-## Australia · 9 schools
+## Australia · 10 schools
 
 - **Monash University**: [EViews](https://www.monash.edu/esolutions/software/catalogue), [JMP Student Edition](https://www.monash.edu/esolutions/software/catalogue), [Qualtrics](https://www.monash.edu/esolutions/software/catalogue), [Survey software for students](https://www.monash.edu/esolutions/software/catalogue)
 - **Swinburne University of Technology**: [LinkedIn Learning courses](https://www.swinburneonline.edu.au/linkedin-learning/)
@@ -187,11 +195,12 @@
 - **University of Melbourne**: [JMP Student Edition](https://studentsoftware.unimelb.edu.au/)
 - **University of Queensland**: [LinkedIn Learning](https://web.library.uq.edu.au/study-and-learning-support/resources-and-support-teaching/use-our-online-learning-modules)
 - **University of Sydney**: [Canva Campus premium](https://www.sydney.edu.au/students/student-it/apps.html)
+- **University of Technology Sydney**: [EViews](https://www.uts.edu.au/for-students/current-students/managing-your-course/using-uts-systems/software-available-students) 🤖
 - **University of Western Australia**: [Adobe Express Premium, Microsoft Office and LinkedIn Learning](https://www.uwa.edu.au/students/your-studies)
 - **Victoria University**: [LinkedIn Learning](https://www.vu.edu.au/library/find-resources) 🤖
 - **Western Sydney University**: [LinkedIn Learning courses](https://www.westernsydney.edu.au/orientation/new-student-hub/student-services/it-survival-guide)
 
-## United Kingdom · 28 schools
+## United Kingdom · 29 schools
 
 - **Anglia Ruskin University**: [LinkedIn Learning](https://www.aru.ac.uk/student-life/support-and-facilities/careers-and-employability/find-work-and-develop-skills/gaining-graduate-employment) 🤖
 - **Birkbeck, University of London**: [LinkedIn Learning](https://www.bbk.ac.uk/professional-services/information-services/training) 🤖
@@ -202,6 +211,7 @@
 - **King's College London**: [LinkedIn Learning](https://www.kcl.ac.uk/digied/for-students/linkedin-learning) 🤖
 - **Liverpool John Moores University**: [LinkedIn Learning](https://www.ljmu.ac.uk/library/resources/linkedin-learning) 🤖
 - **Manchester Metropolitan University**: [LinkedIn Learning](https://www.mmu.ac.uk/library/referencing-and-study-support/types-resources/linkedin-learning) 🤖
+- **Newcastle University**: [JMP](https://services.ncl.ac.uk/itservice/core-services/softwaredeals/student/) 🤖
 - **Queen Mary University of London**: [LinkedIn Learning](https://www.qmul.ac.uk/technology-enhanced-learning-team/telt-magazine/items/unlocking-learning-trends-the-top-2025-linkedin-learning-courses-youve-been-watching-at-qmul.html) 🤖
 - **Sheffield Hallam University**: [LinkedIn Learning](https://www.shu.ac.uk/welcome/prepare/linkedin-learning-for-students), [Graduates First practice tests and job simulations](https://www.shu.ac.uk/careers/resources)
 - **University of Bath**: [LinkedIn Learning](https://library.bath.ac.uk/linkedin-learning) 🤖
@@ -222,7 +232,7 @@
 - **University of Warwick**: [LinkedIn Learning](https://warwick.ac.uk/services/idg/learning-resources/knowledge/student-it-induction/) 🤖
 - **University of Westminster**: [LinkedIn Learning](https://www.westminster.ac.uk/current-students/studies/study-skills-and-training/digital-skills/linkedin-learning) 🤖
 
-## Canada · 6 schools
+## Canada · 7 schools
 
 - **Mohawk College**: [LinkedIn Learning](https://atf.mohawkcollege.ca/hc/en-ca/articles/25523491496340-LinkedIn-Learning-Guide) 🤖
 - **Seneca College**: [LinkedIn Learning](https://students.senecapolytechnic.ca/spaces/115/linkedin-learning/home) 🤖
@@ -230,6 +240,7 @@
 - **Southern Alberta Institute of Technology**: [LinkedIn Learning](https://www.sait.ca/student-life/tech-tools-and-accounts/online-learning-tools-and-software) 🤖
 - **the University of Lethbridge**: [LinkedIn Learning for Dhillon students](https://www.ulethbridge.ca/dhillon/linkedin-learning) 🤖
 - **University of Waterloo**: [LinkedIn Learning](https://uwaterloo.atlassian.net/wiki/spaces/ISTSERV/pages/42582769897/LinkedIn+Learning)
+- **Wilfrid Laurier University**: [Qualtrics](https://students.wlu.ca/campus-services/tech-services/software/qualtrics.html) 🤖
 
 ## Ireland · 2 schools
 

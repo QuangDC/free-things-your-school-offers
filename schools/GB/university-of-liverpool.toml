@@ -28,3 +28,36 @@ who = "University students and staff, on university computers"
 how = "Use Install University Applications or a Teaching Centre PC."
 source = "https://www.liverpool.ac.uk/it/software/software-downloads/"
 checked = 2026-12-30
+
+[[offers]]
+name = "EndNote"
+category = "software"
+summary = "Helps you manage bibliographies and references."
+who = "Staff and students"
+how = "Download from the University software downloads portal to install on your personal computer."
+limits = "Only where licensing allows."
+source = "https://www.liverpool.ac.uk/it/software/software-downloads/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "SPSS Statistics"
+category = "software"
+summary = "Statistical software for data analysis."
+who = "Staff and students"
+how = "Download from the University software downloads portal to install on your personal computer."
+limits = "Only where licensing allows."
+source = "https://www.liverpool.ac.uk/it/software/software-downloads/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "NVivo"
+category = "software"
+summary = "Qualitative analysis software for coding interviews and documents."
+who = "Staff and students"
+how = "Create a free Lumivero (QSR) account, download, then activate with the licence code from the NVivo licence page."
+limits = "Uses the University of Liverpool license code; versions 14 or 15 recommended."
+source = "https://www.liverpool.ac.uk/it/software/software-downloads/"
+checked = 2026-12-31
+found_by = "script"

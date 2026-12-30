@@ -59,3 +59,25 @@ who = "Swinburne students and staff, registering with a Swinburne email address"
 how = "Register with your Swinburne email, using the Herald Sun link or the Campus Access link"
 source = "https://www.swinburne.edu.au/news/2026/03/digital-news-subscriptions-available-for-the-swinburne-community"
 checked = 2026-12-30
+
+[[offers]]
+name = "SAS"
+category = "software"
+summary = "Statistics software for data analysis, available by licence request"
+who = "Eligible students"
+how = "Submit the SAS home use request form to the Service Desk"
+limits = "Eligibility and technical requirements are set out on the request form"
+source = "https://www.swinburne.edu.au/life-at-swinburne/student-support-services/study-learning-support/student-systems-hardware-software/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "CES EduPack"
+category = "software"
+summary = "Materials selection and science education software"
+who = "Swinburne Academy and Swinburne Nawaloka students in relevant courses"
+how = "Available through the course Canvas space"
+limits = "Students should contact their course co-ordinator if they cannot access it"
+source = "https://www.swinburne.edu.au/life-at-swinburne/student-support-services/study-learning-support/student-systems-hardware-software/"
+checked = 2026-12-31
+found_by = "script"

@@ -10,3 +10,13 @@ who = "Students."
 source = "https://library.weill.cornell.edu/research-support/library-scientific-software-hub"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "ArcGIS"
+category = "software"
+summary = "Geographic information system for working with maps and location data."
+who = "Weill Cornell faculty, staff and students (hub lists it as free to use)"
+how = "Through the library Scientific Software Hub"
+source = "https://library.weill.cornell.edu/research-support/library-scientific-software-hub"
+checked = 2026-12-31
+found_by = "script"

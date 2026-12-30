@@ -10,3 +10,13 @@ who = "Students."
 source = "https://ats.emory.edu/sdl/software/index.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "EndNote"
+category = "software"
+summary = "Reference and citation manager for writing papers."
+who = "Emory students"
+how = "Download for free at Software Express"
+source = "https://ats.emory.edu/sdl/software/index.html"
+checked = 2026-12-31
+found_by = "script"

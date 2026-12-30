@@ -1,18 +1,19 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Purdue University Fort Wayne
 
-**6 offers** · [School website](https://www.pfw.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/purdue-university-fort-wayne.toml)
+**7 offers** · [School website](https://www.pfw.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/purdue-university-fort-wayne.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 3
+## Software and subscriptions · 4
 
-[Microsoft 365](https://www.pfw.edu/purdue-information-technology/services), [New York Times](https://library.pfw.edu/NYTimesAccess), [TimelyCare](https://www.pfw.edu/news-center/timelycare-added-247-student-support)
+[EndNote](https://www.pfw.edu/purdue-information-technology/services), [Microsoft 365](https://www.pfw.edu/purdue-information-technology/services), [New York Times](https://library.pfw.edu/NYTimesAccess), [TimelyCare](https://www.pfw.edu/news-center/timelycare-added-247-student-support)
 
 Details for each one are under its field below.
 
-## Writing, languages, journalism and humanities · 1
+## Writing, languages, journalism and humanities · 2
 
+- **[EndNote](https://www.pfw.edu/purdue-information-technology/services)**: Reference manager that saves sources and formats citations and bibliographies automatically. Use the download link in the Knowledge Base article. *For: Students, for their personal devices.* Checked 2026-12-31 ✅ 🤖
 - **[New York Times](https://library.pfw.edu/NYTimesAccess)**: Digital access to the New York Times. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
 
 ## Papers, notes and storage · 1

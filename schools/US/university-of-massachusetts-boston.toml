@@ -58,3 +58,23 @@ limits = "Depends on the university's agreement with Wolfram."
 source = "http://www.umb.edu/it/software-systems/student-it-discounts/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Windows 11 Education Edition"
+category = "software"
+summary = "Windows 11 Education operating system that active students can download for free."
+who = "Active UMass Boston students"
+how = "Download it at um b.onthehub.com"
+source = "http://www.umb.edu/it/software-systems/student-it-discounts/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "NVivo"
+category = "software"
+summary = "Software for analysing qualitative and mixed-methods research data."
+who = "UMass Boston students"
+how = "Download it at umb.onthehub.com"
+source = "http://www.umb.edu/it/software-systems/student-it-discounts/"
+checked = 2026-12-31
+found_by = "script"

@@ -1,22 +1,27 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # University of Bath
 
-**5 offers** · [School website](https://www.bath.ac.uk/) · [All schools in United Kingdom](../GB.md) · [Edit this school](../../schools/GB/university-of-bath.toml)
+**7 offers** · [School website](https://www.bath.ac.uk/) · [All schools in United Kingdom](../GB.md) · [Edit this school](../../schools/GB/university-of-bath.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 4
+## Software and subscriptions · 6
 
-[LinkedIn Learning](https://library.bath.ac.uk/linkedin-learning), [Microsoft 365](https://www.bath.ac.uk/guides/setting-up-your-it-as-a-student/), [PressReader newspapers and magazines](https://www.bath.ac.uk/campaigns/considering-the-cost-of-studying-at-university/), [Secure Downloads software area](https://www.bath.ac.uk/services/secure-downloads/)
+[EndNote](https://www.bath.ac.uk/guides/getting-it-software), [LinkedIn Learning](https://library.bath.ac.uk/linkedin-learning), [Microsoft 365](https://www.bath.ac.uk/guides/setting-up-your-it-as-a-student/), [PressReader newspapers and magazines](https://www.bath.ac.uk/campaigns/considering-the-cost-of-studying-at-university/), [Secure Downloads software area](https://www.bath.ac.uk/services/secure-downloads/), [SPSS Statistics](https://www.bath.ac.uk/guides/getting-it-software)
 
 Details for each one are under its field below.
+
+## Science, maths and data · 1
+
+- **[SPSS Statistics](https://www.bath.ac.uk/guides/getting-it-software)**: Statistics software for data analysis and hypothesis testing. Shows only what is available to your account. Sign in with your University account in Secure Downloads to install it on your personal laptop. *For: University of Bath students with a University account.* Checked 2026-12-31 ✅ 🤖
 
 ## Business, economics and marketing · 1
 
 - **[LinkedIn Learning](https://library.bath.ac.uk/linkedin-learning)**: Online video courses on business, software and creative skills. *For: Students and staff.* Also for: Help with classes, Finding a job. Checked 2026-12-30 ✅ 🤖
 
-## Writing, languages, journalism and humanities · 1
+## Writing, languages, journalism and humanities · 2
 
+- **[EndNote](https://www.bath.ac.uk/guides/getting-it-software)**: Reference manager for organising citations and building bibliographies. Shows only what is available to your account. Sign in with your University account in Secure Downloads to install it on your personal laptop. *For: University of Bath students with a University account.* Checked 2026-12-31 ✅ 🤖
 - **[PressReader newspapers and magazines](https://www.bath.ac.uk/campaigns/considering-the-cost-of-studying-at-university/)**: Read thousands of magazines and newspapers from around the world in the PressReader app, at no cost. Download the PressReader App. *For: Students at the University of Bath.* Checked 2026-12-30 ✅
 
 ## Papers, notes and storage · 1

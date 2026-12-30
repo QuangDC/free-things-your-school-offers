@@ -116,3 +116,46 @@ who = "U of T students, per the engineering orientation page"
 source = "https://orientation.engsci.utoronto.ca/free-software-from-u-of-t/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "SAS"
+category = "software"
+summary = "Statistics software for data analysis."
+who = "All Public Health Sciences students at DLSPH"
+how = "Use your utoronto email and contact the DLSPH biostat office at biostat.dlsph@utoronto.ca."
+limits = "One free annual copy per student."
+source = "https://www.dlsph.utoronto.ca/students/current-students/student-resources/software-for-students/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "ArcGIS"
+category = "software"
+summary = "GIS mapping software, used remotely on library computers."
+who = "Students (RemoteLab service)"
+how = "Reserve a remote computer through the RemoteLab service."
+limits = "Reservations last up to 8 hours."
+source = "https://www.dlsph.utoronto.ca/students/current-students/student-resources/software-for-students/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Kurzweil 3000"
+category = "software"
+summary = "Reading and writing support tool for accessibility."
+who = "Students (RemoteLab service)"
+how = "Reserve a remote computer through the RemoteLab service."
+limits = "Reservations last up to 8 hours."
+source = "https://www.dlsph.utoronto.ca/students/current-students/student-resources/software-for-students/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Mathematica"
+category = "software"
+summary = "Software for symbolic and numeric maths and computing."
+who = "U of T students with a U of T email"
+how = "Create an account with your U of T email to get Mathematica Desktop and Online."
+source = "https://orientation.engsci.utoronto.ca/free-software-from-u-of-t/"
+checked = 2026-12-31
+found_by = "script"

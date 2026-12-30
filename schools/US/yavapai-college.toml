@@ -73,3 +73,13 @@ who = "Yavapai College students"
 source = "https://www.yc.edu/v6/campus-activities/ruffs-closet.html"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Zoom"
+category = "software"
+summary = "Video meetings and online calls"
+who = "All students"
+limits = "Basic Zoom accounts"
+source = "https://www.yc.edu/v6/information-technology-services/"
+checked = 2026-12-31
+found_by = "script"

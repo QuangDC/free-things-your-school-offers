@@ -37,3 +37,25 @@ who = "Registered students at the University of Exeter"
 source = "https://www.exeter.ac.uk/departments/it/help/new/softwarecatalogue/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Mathematica"
+category = "software"
+summary = "Wolfram's maths and science software for calculations, plots and programming."
+who = "Students"
+how = "Complete the Wolfram request form with your @exeter.ac.uk email; the licence is emailed to you."
+limits = "Licence renewed every spring; only while you are a student at Exeter."
+source = "https://www.exeter.ac.uk/departments/it/help/new/softwarecatalogue/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "EndNote"
+category = "software"
+summary = "Reference manager that stores sources and builds citations and bibliographies in Word."
+who = "Staff and students"
+how = "Download through the Exeter IT Home Software Hub."
+limits = "Covered by the University site licence; home use is a loan from the Home Software Hub."
+source = "https://www.exeter.ac.uk/departments/it/help/new/softwarecatalogue/endnote/"
+checked = 2026-12-31
+found_by = "script"

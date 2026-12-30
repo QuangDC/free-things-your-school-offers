@@ -48,3 +48,25 @@ limits = "Needs VSU email verification. The notice is from 2024, so the steps ma
 source = "https://www.valdosta.edu/about/news/releases/2024/10/technology-assistance-for-students-and-employees-during-virtual-instruction.php"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Microsoft Copilot"
+category = "ai"
+summary = "AI chat assistant that writes, summarizes and analyzes; data protected when signed in with VSU login."
+who = "Students, faculty and staff"
+how = "Go to copilot.cloud.microsoft and sign in with your VSU email and password."
+limits = "Free version does not connect to Word, Outlook, Teams, Banner or BlazeVIEW. Do not enter sensitive data."
+source = "https://www.valdosta.edu/technology-services-resources/apps-software/m365/copilot.php"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "SPSS Statistics"
+category = "software"
+summary = "Statistical analysis software for research and data classes."
+who = "Active students"
+how = "Request SPSS and a registration key with your MyVSU account using the form on the apps page."
+limits = "Registration key changes each October; submit the request form again to keep using it."
+source = "https://www.valdosta.edu/technology-services-resources/apps.php"
+checked = 2026-12-31
+found_by = "script"

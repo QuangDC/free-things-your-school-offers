@@ -68,3 +68,14 @@ how = "License is set up automatically at the start of each semester."
 source = "https://www.binghamton.edu/its/new-to-bing/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Bearcat Cinema"
+category = "cloud"
+summary = "Movie and TV streaming service with over 500 titles."
+who = "Residential students"
+how = "Visit BearcatCinema.Binghamton.edu from a web-based device in your dorm"
+limits = "Only works on the residential network"
+source = "https://www.binghamton.edu/its/new-to-bing/"
+checked = 2026-12-31
+found_by = "script"

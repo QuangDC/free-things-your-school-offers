@@ -1,13 +1,13 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Conestoga College
 
-**4 offers** · [School website](https://www.conestogac.on.ca/) · [All schools in Canada](../CA.md) · [Edit this school](../../schools/CA/conestoga-college.toml)
+**6 offers** · [School website](https://www.conestogac.on.ca/) · [All schools in Canada](../CA.md) · [Edit this school](../../schools/CA/conestoga-college.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 2
+## Software and subscriptions · 4
 
-[Grammarly](https://lib.conestogac.on.ca/grammarly), [Microsoft 365](https://it.conestogac.on.ca/downloads)
+[Bluebeam Revu](https://it.conestogac.on.ca/downloads), [Grammarly](https://lib.conestogac.on.ca/grammarly), [Microsoft 365](https://it.conestogac.on.ca/downloads), [QuickBooks Online](https://it.conestogac.on.ca/downloads)
 
 Details for each one are under its field below.
 
@@ -26,3 +26,8 @@ Details for each one are under its field below.
 ## Health, counselling and gym · 1
 
 - **[Counselling](https://studentsuccess.conestogac.on.ca/health-and-wellness)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+
+## Everything else · 2
+
+- **[Bluebeam Revu](https://it.conestogac.on.ca/downloads)**: PDF software for marking up, reviewing and editing documents. Approval can take up to a week or more. Request a free subscription on Bluebeam's academic page with your Conestoga email, then download Revu. *For: Conestoga students.* Checked 2026-12-31 ✅ 🤖
+- **[QuickBooks Online](https://it.conestogac.on.ca/downloads)**: Online accounting software for bookkeeping and business records. Register for a free license through Intuit's education program student page. *For: Conestoga students.* Checked 2026-12-31 ✅ 🤖

@@ -46,3 +46,36 @@ who = "Students and staff."
 source = "https://helpdesk.fau.edu/TDClient/2061/Portal/KB/Article/128343/Campus-Licensed-Software"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "SPSS Statistics"
+category = "software"
+summary = "Statistics software for data analysis, provided under an FAU licence."
+who = "Active FAU faculty and students"
+how = "Follow the SPSS Installation Information guide on the FAU helpdesk page."
+limits = "The license file expires each June 30 and must be renewed."
+source = "https://helpdesk.fau.edu/TDClient/2061/Portal/KB/Article/128343/Campus-Licensed-Software"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Qualtrics"
+category = "cloud"
+summary = "Online survey tool for school projects and research."
+who = "FAU administrators, faculty, staff, and students"
+how = "Sign in with your FAU credentials at FAU Qualtrics."
+limits = "Access may end when you are no longer an active FAU student."
+source = "https://helpdesk.fau.edu/TDClient/2061/Portal/KB/Article/128343/Campus-Licensed-Software"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Mathematica"
+category = "software"
+summary = "Wolfram math and technical computing software."
+who = "Eligible FAU faculty, staff, and students"
+how = "See the Mathematica access and activation instructions on the FAU helpdesk."
+limits = "Available on FAU-owned computers and personally owned computers used by eligible users."
+source = "https://helpdesk.fau.edu/TDClient/2061/Portal/KB/Article/128343/Campus-Licensed-Software"
+checked = 2026-12-31
+found_by = "script"

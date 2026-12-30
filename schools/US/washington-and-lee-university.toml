@@ -29,3 +29,25 @@ limits = "Eligibility is limited to Washington and Lee faculty, staff and studen
 source = "https://www.wlu.edu/information-technology-services/services/research-computing/additional-research-software"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "MATLAB"
+category = "software"
+summary = "Programming and math software for analysis, modeling and computation."
+who = "Faculty, researchers, and students"
+how = "Sign in to the W&L MATLAB Portal and install with your MathWorks account"
+limits = "Installs allowed on university or personally owned computers"
+source = "https://www.wlu.edu/information-technology-services/services/research-computing/matlab-and-simulink"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Simulink"
+category = "software"
+summary = "Graphical tool for simulation and model-based design, part of MATLAB."
+who = "Faculty, researchers, and students"
+how = "Install through the W&L MATLAB Portal with your MathWorks account"
+limits = "Installs allowed on university or personally owned computers"
+source = "https://www.wlu.edu/information-technology-services/services/research-computing/matlab-and-simulink"
+checked = 2026-12-31
+found_by = "script"

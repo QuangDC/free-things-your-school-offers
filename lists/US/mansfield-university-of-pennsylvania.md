@@ -1,15 +1,19 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Mansfield University of Pennsylvania
 
-**3 offers** · [School website](https://www.commonwealthu.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/mansfield-university-of-pennsylvania.toml)
+**4 offers** · [School website](https://www.commonwealthu.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/mansfield-university-of-pennsylvania.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 2
+## Software and subscriptions · 3
 
-[LinkedIn Learning](https://www.commonwealthu.edu/offices-directory/commonwealth-academic-technology-support-center/linkedin-learning), [Microsoft 365](https://helpdesk.commonwealthu.edu/TDClient/66/Portal/KB/Article/3452/Personal-Computer-Software-Purchasing-Info)
+[LinkedIn Learning](https://www.commonwealthu.edu/offices-directory/commonwealth-academic-technology-support-center/linkedin-learning), [Mathematica](https://helpdesk.commonwealthu.edu/TDClient/66/Portal/KB/Article/3452/Personal-Computer-Software-Purchasing-Info), [Microsoft 365](https://helpdesk.commonwealthu.edu/TDClient/66/Portal/KB/Article/3452/Personal-Computer-Software-Purchasing-Info)
 
 Details for each one are under its field below.
+
+## Science, maths and data · 1
+
+- **[Mathematica](https://helpdesk.commonwealthu.edu/TDClient/66/Portal/KB/Article/3452/Personal-Computer-Software-Purchasing-Info)**: Wolfram math and technical computing software. *For: PASSHE faculty, staff, and students.* Checked 2026-12-31 ✅ 🤖
 
 ## Business, economics and marketing · 1
 

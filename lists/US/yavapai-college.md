@@ -1,13 +1,13 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Yavapai College
 
-**8 offers** · [School website](https://www.yc.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/yavapai-college.toml)
+**9 offers** · [School website](https://www.yc.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/yavapai-college.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 1
+## Software and subscriptions · 2
 
-[Grammarly](https://www.yc.edu/v6/information-technology-services/)
+[Grammarly](https://www.yc.edu/v6/information-technology-services/), [Zoom](https://www.yc.edu/v6/information-technology-services/)
 
 Details for each one are under its field below.
 
@@ -39,3 +39,7 @@ Details for each one are under its field below.
 ## Finding a job · 1
 
 - **[Ruff's Closet free attire](https://www.yc.edu/v6/campus-activities/ruffs-closet.html)**: Free business and business-casual clothing for students who need outfits for interviews, internships, work or presentations. Run by the student government. *For: Yavapai College students.* Checked 2026-12-31 ✅ 🤖
+
+## Everything else · 1
+
+- **[Zoom](https://www.yc.edu/v6/information-technology-services/)**: Video meetings and online calls. Basic Zoom accounts. *For: All students.* Checked 2026-12-31 ✅ 🤖

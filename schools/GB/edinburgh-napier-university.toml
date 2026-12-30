@@ -29,3 +29,14 @@ who = "Edinburgh Napier students"
 how = "Download from the Napier IT software page using your university email."
 source = "https://my.napier.ac.uk/it-support/how-do-i/software"
 checked = 2026-12-30
+
+[[offers]]
+name = "NVivo"
+category = "software"
+summary = "Qualitative data analysis software for coding interviews, text and other research data."
+who = "Students (UK-based students only)"
+how = "Log in to the Software Download Service with your student number and password."
+limits = "Only available to UK-based students; for educational purposes"
+source = "https://my.napier.ac.uk/it-support/how-do-i/software"
+checked = 2026-12-31
+found_by = "script"

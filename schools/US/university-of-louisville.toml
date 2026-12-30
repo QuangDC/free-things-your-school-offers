@@ -60,3 +60,23 @@ limits = "Access is for current members of the university. A LinkedIn profile is
 source = "https://louisville.edu/digital-transformation/learn/linkedin-learning/students/students"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "MATLAB"
+category = "software"
+summary = "Math and data analysis software with Simulink for building and simulating models."
+who = "Faculty, staff and students at UofL"
+how = "Access and support is available on UofL's MATLAB gateway."
+source = "https://louisville.edu/its/services/software"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Google Workspace"
+category = "cloud"
+summary = "Google apps such as Docs, Slides, Forms, Vids and Meet for school work."
+who = "UofL students"
+how = "Sign in to Google with your UofL email address (userID@louisville.edu)."
+source = "https://louisville.edu/its/its-students"
+checked = 2026-12-31
+found_by = "script"

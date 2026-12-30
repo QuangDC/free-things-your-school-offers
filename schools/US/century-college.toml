@@ -28,3 +28,13 @@ who = "Century College students"
 source = "https://www.century.edu/support-services/academic-support/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Maple"
+category = "software"
+summary = "Advanced math software; students download it using access keys from MyCentury."
+who = "Students"
+how = "Get access keys and download packages from the MyCentury page"
+source = "https://www.century.edu/support-services/campus-technology-resources/"
+checked = 2026-12-31
+found_by = "script"

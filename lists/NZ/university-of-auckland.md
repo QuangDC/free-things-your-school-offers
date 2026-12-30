@@ -1,13 +1,13 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # University of Auckland (Waipapa Taumata Rau)
 
-**5 offers** · [School website](https://www.auckland.ac.nz) · [All schools in New Zealand](../NZ.md) · [Edit this school](../../schools/NZ/university-of-auckland.toml)
+**6 offers** · [School website](https://www.auckland.ac.nz) · [All schools in New Zealand](../NZ.md) · [Edit this school](../../schools/NZ/university-of-auckland.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 2
+## Software and subscriptions · 3
 
-[Grammarly Pro](https://www.auckland.ac.nz/en/students/digital-tools-support/software-storage/software-applications-students.html), [Microsoft 365 apps](https://www.auckland.ac.nz/en/students/digital-tools-support/software-storage/365-apps/365apps-introduction.html)
+[Google Workspace](https://www.auckland.ac.nz/en/students/digital-tools-support/software-storage/software-applications-students.html), [Grammarly Pro](https://www.auckland.ac.nz/en/students/digital-tools-support/software-storage/software-applications-students.html), [Microsoft 365 apps](https://www.auckland.ac.nz/en/students/digital-tools-support/software-storage/365-apps/365apps-introduction.html)
 
 Details for each one are under its field below.
 
@@ -27,3 +27,7 @@ Details for each one are under its field below.
 ## Legal, tax and money help · 1
 
 - **[AUSA independent student advice](https://ausa.org.nz/find-support/support-services/)**: The students' association advises on academic disputes, tenancy and employment problems, separately from the university. Gives advice and support on rights and options. Contact AUSA's advice service through its support page. *For: University of Auckland students.* Checked 2026-12-30 ✅
+
+## Everything else · 1
+
+- **[Google Workspace](https://www.auckland.ac.nz/en/students/digital-tools-support/software-storage/software-applications-students.html)**: Gmail, Calendar, Docs, Sheets and Slides for email, files and team work. *For: University of Auckland students.* Checked 2026-12-31 ❔ 🤖

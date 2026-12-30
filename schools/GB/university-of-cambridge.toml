@@ -51,3 +51,22 @@ how = "See the University Library's Michaelmas 2026 guide for details."
 limits = "The current Fellow is in post for two years."
 source = "https://stories.libraries.cam.ac.uk/new-guide-to-university-of-cambridge-libraries-and-archives-michaelmas-term-2026/"
 checked = 2026-12-30
+
+[[offers]]
+name = "Trellix"
+category = "software"
+summary = "Antivirus software that stops viruses from stealing data or damaging your device."
+who = "Students, staff and academics"
+how = "Students on their own devices can find out about antivirus software and how to download it."
+source = "https://www.it.cam.ac.uk/software-and-services/get-software"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office and 365 apps such as Word, Excel and PowerPoint for study."
+who = "Most students and staff"
+source = "https://www.it.cam.ac.uk/software-and-services"
+checked = 2026-12-31
+found_by = "script"

@@ -1,19 +1,27 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # University of California, Riverside
 
-**6 offers** · [School website](https://www.ucr.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/university-of-california-riverside.toml)
+**12 offers** · [School website](https://www.ucr.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/university-of-california-riverside.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 2
+## Software and subscriptions · 8
 
-[LinkedIn Learning](https://careers.ucr.edu/linkedin-learning), [Microsoft 365](https://its.ucr.edu/blog/2024/09/20/student-technology-fee-offers-tech-tools-and-services-all-highlanders)
+[ANSYS](https://its.ucr.edu/blog/2024/09/20/student-technology-fee-offers-tech-tools-and-services-all-highlanders), [ArcGIS](https://its.ucr.edu/blog/2024/09/20/student-technology-fee-offers-tech-tools-and-services-all-highlanders), [COMSOL](https://its.ucr.edu/blog/2024/09/20/student-technology-fee-offers-tech-tools-and-services-all-highlanders), [LabVIEW](https://its.ucr.edu/blog/2024/09/20/student-technology-fee-offers-tech-tools-and-services-all-highlanders), [LinkedIn Learning](https://careers.ucr.edu/linkedin-learning), [MATLAB](https://its.ucr.edu/blog/2024/09/20/student-technology-fee-offers-tech-tools-and-services-all-highlanders), [Microsoft 365](https://its.ucr.edu/blog/2024/09/20/student-technology-fee-offers-tech-tools-and-services-all-highlanders), [SOLIDWORKS](https://its.ucr.edu/blog/2024/09/20/student-technology-fee-offers-tech-tools-and-services-all-highlanders)
 
 Details for each one are under its field below.
 
 ## Design, art, film and media · 1
 
 - **[Camera and equipment loans](https://library.ucr.edu/using-the-library/technology-equipment)**: Borrow equipment such as cameras, projectors or calculators. *For: Students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
+
+## Engineering and architecture · 5
+
+- **[ANSYS](https://its.ucr.edu/blog/2024/09/20/student-technology-fee-offers-tech-tools-and-services-all-highlanders)**: Engineering simulation software, free to BCOE students through the Student Technology Fee. Find it in the ITS Software Catalog in the IT service portal. *For: BCOE (engineering) students.* Checked 2026-12-31 ✅ 🤖
+- **[ArcGIS](https://its.ucr.edu/blog/2024/09/20/student-technology-fee-offers-tech-tools-and-services-all-highlanders)**: Esri mapping and geographic information software. Find it in the ITS Software Catalog in the IT service portal. *For: Students (ITS Software Catalog).* Also for: Science, maths and data. Checked 2026-12-31 ✅ 🤖
+- **[LabVIEW](https://its.ucr.edu/blog/2024/09/20/student-technology-fee-offers-tech-tools-and-services-all-highlanders)**: Graphical programming tool for measurement and control systems. Find it in the ITS Software Catalog in the IT service portal. *For: BCOE (engineering) students.* Also for: Science, maths and data. Checked 2026-12-31 ✅ 🤖
+- **[MATLAB](https://its.ucr.edu/blog/2024/09/20/student-technology-fee-offers-tech-tools-and-services-all-highlanders)**: Numeric computing and programming software from MathWorks. Find it in the ITS Software Catalog in the IT service portal. *For: Students (ITS Software Catalog).* Also for: Science, maths and data. Checked 2026-12-31 ✅ 🤖
+- **[SOLIDWORKS](https://its.ucr.edu/blog/2024/09/20/student-technology-fee-offers-tech-tools-and-services-all-highlanders)**: 3D CAD software for designing parts and products, free to BCOE students. Find it in the ITS Software Catalog in the IT service portal. *For: BCOE (engineering) students.* Checked 2026-12-31 ✅ 🤖
 
 ## Business, economics and marketing · 1
 
@@ -34,3 +42,7 @@ Details for each one are under its field below.
 ## Health, counselling and gym · 1
 
 - **[Period products](https://studentwellness.ucr.edu/)**: Pads and tampons on campus. *For: Students.* Checked 2026-12-30 ✅ 🤖
+
+## Everything else · 1
+
+- **[COMSOL](https://its.ucr.edu/blog/2024/09/20/student-technology-fee-offers-tech-tools-and-services-all-highlanders)**: Multiphysics simulation software for modeling physical systems. Find it in the ITS Software Catalog in the IT service portal. *For: BCOE (engineering) students.* Checked 2026-12-31 ✅ 🤖

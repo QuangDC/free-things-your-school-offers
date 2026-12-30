@@ -3,19 +3,20 @@
 
 **Good for:** Reading the news, checking your writing, citing sources, learning a language.
 
-212 offers · 173 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+238 offers · 189 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
 - [Xojo Pro](https://education.github.com/pack): Build desktop, web and mobile apps with one language.
 - [POEditor Plus](https://education.github.com/pack): Translate your app into other languages.
 
-## United States · 131 schools
+## United States · 139 schools
 
 - **Adelphi University**: [Wall Street Journal](https://www.adelphi.edu/library-services/) 🤖
 - **Alamo Colleges District**: [3 for Free museum admission](https://www.alamo.edu/3forfree)
 - **Albion College**: [New York Times](https://library.albion.edu/new-york-times-albion-college) 🤖
 - **Alvernia University**: [Grammarly Premium](https://www.alvernia.edu/current-students/academic-success-center) 🤖
+- **Augusta University**: [NVivo](https://www.augusta.edu/it/software.php) 🤖
 - **Austin College**: [New York Times](https://aclibrary.austincollege.edu/nytimespass) 🤖
 - **Averett University**: [Writing Center](https://www.averett.edu/academics/student-faqs/) 🤖
 - **Bentley University**: [The Economist](https://www.bentley.edu/library/in-the-know/new-online-subscription-economist) 🤖, [Wall Street Journal](https://www.bentley.edu/library/in-the-know/tags/wsjcom) 🤖, [New York Times](https://www.bentley.edu/library/in-the-know/tags/nytimescom) 🤖, [Financial Times](https://www.bentley.edu/library/in-the-know/tags/financial-times) 🤖, [Bloomberg.com online access](https://www.bentley.edu/library/in-the-know/resource-spotlight-free-online-subscriptions-nytimes-wsj-economist-financial) 🤖
@@ -27,6 +28,7 @@
 - **California Baptist University**: [Grammarly](https://calbaptist.edu/life-at-cbu/student-support-services/writing-center/grammarly) 🤖
 - **Carthage College**: [Grammarly](https://www.carthage.edu/academics/library/computer-technology-services/student-software/) 🤖
 - **Central Michigan University**: [New York Times](https://www.cmich.edu/student-life/student-media) 🤖
+- **Clark University**: [NVivo](https://www.clarku.edu/information-technology-services/software/) 🤖
 - **Colgate University**: [EndNote](https://www.colgate.edu/about/campus-services-and-resources/software) 🤖
 - **Colorado School of Mines**: [Read&Write text-to-speech tool](https://accessibility.mines.edu/software-and-accessibility-tools/) 🤖
 - **Colorado State University**: [New York Times and USA Today subscriptions](https://ascsu.colostate.edu/on-campus-benefits/)
@@ -41,8 +43,10 @@
 - **Drexel University**: [Philadelphia Art Museum student membership](https://drexel.edu/news/archive/2025/November/how-to-use-dragoncard), [Free Penn Museum entry on weekday afternoons](https://drexel.edu/news/archive/2025/November/how-to-use-dragoncard), [Newspapers and journals online](https://drexel.edu/news/archive/2025/November/how-to-use-dragoncard)
 - **Eckerd College**: [New York Times](https://libguides.eckerd.edu/az/databases) 🤖
 - **Emory & Henry University**: [New York Times](https://libraryhelp.emoryhenry.edu/faq/271351) 🤖
+- **Emory University**: [EndNote](https://ats.emory.edu/sdl/software/index.html) 🤖
 - **Fairfield University**: [Writing Center help](https://www.fairfield.edu/academics/academic-support/) 🤖
 - **Florida Atlantic University**: [Grammarly](https://helpdesk.fau.edu/TDClient/2061/Portal/KB/Article/128343/Campus-Licensed-Software) 🤖
+- **Florida State University**: [NVivo](https://its.fsu.edu/services/it-professional-services/myfsuvlab) 🤖
 - **Fond du Lac Tribal and Community College**: [New York Times](https://fdltcc.edu/academics/library-services/faculty-services/) 🤖
 - **Gavilan College**: [New York Times](https://www.gavilan.edu/library/sites.php) 🤖
 - **Georgia State University**: [Atlanta Journal-Constitution online](https://research.library.gsu.edu/news/databases)
@@ -54,6 +58,7 @@
 - **Iona University**: [New York Times](https://www.iona.edu/libraries) 🤖
 - **J Sargeant Reynolds Community College**: [New York Times](https://libguides.reynolds.edu/nyt) 🤖
 - **Jackson State University**: [Grammarly](https://www.jsums.edu/informationtechnology/dit-software/) 🤖
+- **James Madison University**: [NVivo](https://help.jmu.edu/TDClient/277/Portal/Requests/ServiceOffering/20/General-Software-Assistance) 🤖
 - **Jefferson Community and Technical College**: [Read & Write literary software](https://jefferson.kctcs.edu/current-students/academic-resources/student-downloads.aspx) 🤖
 - **Lane Community College**: [New York Times](https://library.lanecc.edu/nytimes) 🤖
 - **Laney College**: [New York Times](https://laney.edu/library/library-services) 🤖
@@ -84,7 +89,7 @@
 - **Pennsylvania State University**: [Student News Readership Program](https://studentaffairs.psu.edu/student-life/civic-engagement/student-news-readership)
 - **Philadelphia College of Osteopathic Medicine**: [New York Times](https://libanswers.pcom.edu/faq/335848) 🤖
 - **Portland Community College**: [New York Times online](https://www.pcc.edu/library/get-started-with-the-new-york-times/)
-- **Purdue University Fort Wayne**: [New York Times](https://library.pfw.edu/NYTimesAccess) 🤖
+- **Purdue University Fort Wayne**: [New York Times](https://library.pfw.edu/NYTimesAccess) 🤖, [EndNote](https://www.pfw.edu/purdue-information-technology/services) 🤖
 - **Quincy College**: [New York Times](https://quincycollege.edu/student-services/student-life/) 🤖, [Wall Street Journal](https://quincycollege.edu/student-services/student-life/) 🤖
 - **Quinsigamond Community College**: [Worcester Art Museum admission](https://www.qcc.edu/news/2026/02/04/free-admission-worcester-art-museum-dont-miss-out)
 - **Rensselaer Polytechnic Institute**: [New York Times](https://library.rpi.edu/announcements/new-york-times-site-license-through-rpi-libraries) 🤖
@@ -113,6 +118,7 @@
 - **Texas A&M University-Texarkana**: [Grammarly](https://tamut.edu/tide/grammarly.html) 🤖
 - **Texas Wesleyan University**: [Grammarly](https://westlibrary.txwes.edu/research/tools/grammarly) 🤖
 - **The University of Arizona**: [EndNote](https://lib.arizona.edu/study/tech/software) 🤖, [New York Times digital access](https://www.arizona.edu/admissions/student-stories/university-arizona-student-perks-discounts-and-free-items) 🤖
+- **The University of Texas at San Antonio**: [EndNote](https://www.utsa.edu/techsolutions/students/software/) 🤖
 - **Truman State University**: [New York Times](https://library.truman.edu/) 🤖
 - **University of Arkansas**: [LinkedIn Learning, New York Times and Wall Street Journal](https://librariesblog.uark.edu/free-resources-at-the-university-of-arkansas-i-wish-i-knew-about-as-a-freshman/)
 - **University of California, Berkeley**: [New York Times and Wall Street Journal access](https://studentaffairs.berkeley.edu/navigate-berkeley/subscriptions-software-and-technology/) 🤖
@@ -122,6 +128,7 @@
 - **University of Kentucky**: [New York Times and Wall Street Journal digital access](https://libraries.uky.edu/find-borrow/find-library-materials/find-materials-type/newspapers-microforms/digital-newspaper)
 - **University of Louisville**: [Free entry to the Speed Art Museum](https://louisville.edu/news/key-perks-city-your-cardinal-card)
 - **University of Lynchburg**: [New York Times](https://libraryguides.lynchburg.edu/printpubs) 🤖
+- **University of Massachusetts Boston**: [NVivo](http://www.umb.edu/it/software-systems/student-it-discounts/) 🤖
 - **University of Michigan**: [Wall Street Journal and New York Times](https://www.csg.umich.edu/subscriptions)
 - **University of Missouri - Saint Louis**: [New York Times](https://www.umsl.edu/library/) 🤖
 - **University of Missouri-Kansas City**: [National Museum of Toys and Miniatures entry](https://www.umkc.edu/get-involved/events/stress-less-fest.php)
@@ -130,10 +137,11 @@
 - **University of Northern Colorado**: [New York Times](https://www.unco.edu/library/) 🤖
 - **University of Northern Iowa**: [New York Times](https://library.uni.edu) 🤖
 - **University of South Carolina**: [Wall Street Journal](https://guides.library.sc.edu/az/databases) 🤖, [New York Times](https://sc.edu/about/offices_and_divisions/university_libraries/index.php) 🤖
+- **University of Southern California**: [EndNote](https://software.usc.edu/free-to-campus/) 🤖
 - **University of Wisconsin–Parkside**: [New York Times](https://www.uwp.edu/currentstudent/onlinestudentresources/) 🤖
 - **University of Wyoming**: [New York Times All Access](https://www.uwyo.edu/news/2026/10/uw-libraries-upgrades-new-york-times-access-to-include-games-cooking-wirecutter-and-the-athletic.html)
 - **Utah State University**: [New York Times digital access](https://libguides.usu.edu/nytimes)
-- **Utah Valley University**: [Grammarly](https://www.uvu.edu/euts/software/index.html) 🤖
+- **Utah Valley University**: [Grammarly](https://www.uvu.edu/euts/software/index.html) 🤖, [NVivo](https://www.uvu.edu/euts/software/index.html) 🤖
 - **Virginia Commonwealth University**: [Personal accounts for four major newspapers](https://news.vcu.edu/article/2025/10/the-perks-of-being-a-vcucard-holder)
 - **Washtenaw Community College**: [New York Times](https://www.wccnet.edu/library/library-news/nytimes.php) 🤖
 - **Weber State University**: [New York Times](https://www.weber.edu/walkerinstitute/nyt-access.html) 🤖
@@ -144,36 +152,43 @@
 - **Yeshiva University**: [Wall Street Journal](https://library.yu.edu/wsj) 🤖
 - **York County Community College**: [New York Times](https://virtual.yccc.edu/library) 🤖
 
-## Australia · 12 schools
+## Australia · 14 schools
 
 - **Australian National University**: [Newspapers through ANU Library](https://libguides.anu.edu.au/newspapers)
 - **Avondale University**: [Grammarly](https://www.avondale.edu.au/library/resources/) 🤖
-- **Curtin University**: [Grammarly Premium](https://www.curtin.edu.au/news/oasis-news/five-free-softwares-you-can-access-as-a-curtin-student/), [NVivo home use download](https://www.curtin.edu.au/students/essentials/it/software/)
+- **Curtin University**: [Grammarly Premium](https://www.curtin.edu.au/news/oasis-news/five-free-softwares-you-can-access-as-a-curtin-student/), [NVivo home use download](https://www.curtin.edu.au/students/essentials/it/software/), [EndNote](https://www.curtin.edu.au/news/oasis-news/five-free-softwares-you-can-access-as-a-curtin-student/) 🤖
 - **Monash University**: [EndNote](https://www.monash.edu/esolutions/software/catalogue), [NVivo](https://www.monash.edu/esolutions/software/catalogue), [RevMan Web](https://www.monash.edu/esolutions/software/catalogue)
 - **Murdoch University**: [Grammarly](https://www.murdoch.edu.au/mymurdoch/support-advice/tools-apps) 🤖, [EndNote referencing software](https://www.murdoch.edu.au/mymurdoch/support-advice/learning-study/studying-remotely/tools-apps)
+- **Royal Melbourne Institute of Technology**: [EndNote](https://www.rmit.edu.au/students/support-services/it-support-systems/software-apps) 🤖
 - **Southern Cross University**: [Free Grammarly Premium account](https://www.scu.edu.au/current-students/services-and-support/financial-support/financial-hardship/)
 - **Swinburne University of Technology**: [Digital newspaper subscriptions](https://www.swinburne.edu.au/news/2026/03/digital-news-subscriptions-available-for-the-swinburne-community)
 - **TAFE NSW**: [Read&Write literacy and study support software](https://www.tafensw.edu.au/course-areas/art-and-design/courses/tafe-statement-in-introduction-to-creative-writing--800-000257)
 - **University of Southern Queensland**: [Research software: NVivo and EndNote](https://www.unisq.edu.au/current-students/services-and-support/ict-support/access-free-software)
 - **University of Sydney**: [Downloadable study apps (MATLAB, Mathematica, EndNote and more)](https://www.sydney.edu.au/students/student-it/apps.html)
+- **University of Technology Sydney**: [Read&Write](https://www.uts.edu.au/for-students/current-students/managing-your-course/using-uts-systems/software-available-students/readwrite) 🤖, [EndNote](https://www.uts.edu.au/for-students/current-students/managing-your-course/using-uts-systems/software-available-students) 🤖, [NVivo](https://www.uts.edu.au/for-students/current-students/managing-your-course/using-uts-systems/software-available-students) 🤖
 - **UNSW Sydney**: [EndNote reference manager](https://www.unsw.edu.au/myit/services/software-applications/software-study), [Sydney Morning Herald digital access](https://www.inside.unsw.edu.au/campus-culture/free-access-the-sydney-morning-herald-students-and-staff), [News Corp Australia digital papers](https://www.unsw.edu.au/newsroom/news/2026/09/unsw-students-and-staff-have-unlimited-access-to-the-australian)
 - **Victoria University**: [Read&Write and OrbitNote](https://www.vu.edu.au/about-vu/facilities-services-retail/services-retail/it-services/download-apps-software), [Learning Hub and English Conversation Club](https://www.vu.edu.au/student-experience/advice-support/learning-hub)
 
-## United Kingdom · 15 schools
+## United Kingdom · 20 schools
 
+- **Edinburgh Napier University**: [NVivo](https://my.napier.ac.uk/it-support/how-do-i/software) 🤖
 - **Goldsmiths, University of London**: [NVivo](https://www.gold.ac.uk/it/apps/) 🤖
 - **Leeds Beckett University**: [PressReader newspapers and magazines](https://libguides.leedsbeckett.ac.uk/subject_support/public_relations_and_journalism/news_media), [Box of Broadcasts](https://libguides.leedsbeckett.ac.uk/subject_support/public_relations_and_journalism/news_media)
 - **London Metropolitan University**: [NVivo](https://student.londonmet.ac.uk/it-resources/software-for-students/) 🤖
 - **Manchester Metropolitan University**: [Self-service laptop loans (Windows and Mac)](https://www.mmu.ac.uk/about-us/professional-services/itd/devices/laptop-loans)
-- **Newcastle University**: [Site-licensed software marked free (MATLAB, SPSS, NVivo)](https://services.ncl.ac.uk/itservice/core-services/softwaredeals/student/)
-- **University of Bath**: [PressReader newspapers and magazines](https://www.bath.ac.uk/campaigns/considering-the-cost-of-studying-at-university/)
+- **Newcastle University**: [Site-licensed software marked free (MATLAB, SPSS, NVivo)](https://services.ncl.ac.uk/itservice/core-services/softwaredeals/student/), [EndNote](https://services.ncl.ac.uk/itservice/core-services/softwaredeals/student/) 🤖
+- **Swansea University**: [EndNote](https://hwb.swansea.ac.uk/it-services/software-enquiry/) 🤖, [NVivo](https://hwb.swansea.ac.uk/it-services/software-enquiry/) 🤖
+- **University of Bath**: [PressReader newspapers and magazines](https://www.bath.ac.uk/campaigns/considering-the-cost-of-studying-at-university/), [EndNote](https://www.bath.ac.uk/guides/getting-it-software) 🤖
 - **University of Bristol**: [NVivo qualitative analysis](http://www.bristol.ac.uk/doctoral-college/ppd/working-with-data/)
 - **University of Cambridge**: [One-to-one writing advice from a professional author](https://stories.libraries.cam.ac.uk/new-guide-to-university-of-cambridge-libraries-and-archives-michaelmas-term-2026/)
 - **University of Chester**: [The Telegraph digital subscription](https://www.chester.ac.uk/about/news/articles/free-services-for-all-students/), [Kanopy films, Box of Broadcasts and Libby books](https://www.chester.ac.uk/about/news/articles/free-services-for-all-students/)
+- **University of Cumbria**: [NVivo](https://my.cumbria.ac.uk/Student-Life/it-media/Computers-and-Software/Free-Software/) 🤖
 - **University of Essex**: [Languages for All](https://www.essex.ac.uk/life/for-all/languages-for-all)
+- **University of Exeter**: [EndNote](https://www.exeter.ac.uk/departments/it/help/new/softwarecatalogue/endnote/) 🤖
 - **University of Hertfordshire**: [NVivo research software](https://ask.herts.ac.uk/software-availability-at-uh) 🤖
 - **University of Lancashire**: [Rosetta Stone and language self-study](https://www.lancashire.ac.uk/articles/advice/money-saving-tips)
 - **University of Leeds**: [Financial Times online](https://library.leeds.ac.uk/directory_record/1242/financial-times)
+- **University of Liverpool**: [EndNote](https://www.liverpool.ac.uk/it/software/software-downloads/) 🤖, [NVivo](https://www.liverpool.ac.uk/it/software/software-downloads/) 🤖
 - **University of Sheffield**: [Languages for All fee waiver](https://sheffield.ac.uk/las/languages/learning/enrolment-and-fees)
 - **University of Westminster**: [Grammarly Premium](https://www.westminster.ac.uk/current-students/news/hitting-snooze-on-revision-download-grammarly-premium-for-free) 🤖
 
@@ -195,8 +210,9 @@
 
 - **Technical University of Munich**: [Online German courses from the Virtual University of Bavaria](https://www.sprachenzentrum.tum.de/en/sz/languages/german/)
 
-## Ireland · 1 school
+## Ireland · 2 schools
 
+- **University of Galway**: [NVivo](https://www.universityofgalway.ie/information-solutions-services/services-for-students/software/) 🤖, [EndNote](https://www.universityofgalway.ie/information-solutions-services/services-for-students/software/) 🤖
 - **University of Limerick**: [EndNote](https://www.ul.ie/itd/student-it-services/software-for-students) 🤖, [Regional Writing Centre tutoring](https://ul.ie/regional-writing-centre/faqs) 🤖
 
 ## Japan · 1 school

@@ -64,3 +64,45 @@ who = "Students."
 source = "https://www.humboldt.edu/wellbeing"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Adobe Creative Cloud"
+category = "software"
+summary = "Creative apps for video, design, photography and the web, including Acrobat."
+who = "Students, faculty and staff"
+how = "Download from the campus software page after logging in"
+source = "https://hsu-forms.humboldt.edu/software/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Minitab"
+category = "software"
+summary = "Statistical package for data analysis, charts and statistical tests."
+who = "Humboldt employees and students"
+how = "Log in to the campus software page to download; license and install instructions are included"
+limits = "Windows only; for home use"
+source = "https://hsu-forms.humboldt.edu/software/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Windows 11 Education"
+category = "software"
+summary = "Windows operating system for personal computers."
+who = "Active Humboldt students, staff and faculty"
+how = "Log in to the campus software page to download"
+source = "https://hsu-forms.humboldt.edu/software/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Snap 11 Professional"
+category = "software"
+summary = "Survey software for building and running surveys."
+who = "Humboldt users under the campus licence"
+how = "Download from the campus software page after logging in"
+limits = "Do not share with anyone who is not a current student, faculty or staff"
+source = "https://hsu-forms.humboldt.edu/software/"
+checked = 2026-12-31
+found_by = "script"

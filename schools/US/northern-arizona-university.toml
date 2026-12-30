@@ -49,3 +49,21 @@ how = "Sign in with your NAU user ID and password."
 source = "https://in.nau.edu/its/software/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "MATLAB"
+category = "software"
+summary = "Programming and math software from MathWorks for data analysis and modeling."
+who = "NAU students"
+source = "https://in.nau.edu/its/software/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Google Drive"
+category = "storage"
+summary = "Cloud file storage and other Google apps provided by NAU for students."
+who = "NAU students"
+source = "https://in.nau.edu/its/software/"
+checked = 2026-12-31
+found_by = "script"

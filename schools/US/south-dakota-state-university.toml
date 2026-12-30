@@ -76,3 +76,14 @@ limits = "Up to seven titles"
 source = "https://help.sdstate.edu/TDClient/2744/Portal/KB/Article/147608/Free-Software"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "CloudApps (VMware Horizon)"
+category = "cloud"
+summary = "Virtual lab that runs class software on a remote desktop you connect to from your own computer."
+who = "All students; some labs only for students in certain classes"
+how = "Install VMware Horizon Client, then add server cloudapps.sdstate.edu and log in with your SDSU account."
+limits = "Specific class labs appear only if you are in a class that needs them."
+source = "https://www.sdstate.edu/information-technology/technology-support-desk/student-software"
+checked = 2026-12-31
+found_by = "script"

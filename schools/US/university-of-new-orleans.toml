@@ -28,3 +28,14 @@ who = "Students and staff."
 source = "https://www.lsuneworleans.edu/it/software"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Qualtrics"
+category = "cloud"
+summary = "Web-based survey tool for research and class projects."
+who = "Students, when supervised by faculty, in a class or research setting"
+how = "Faculty ask the help desk for a student coupon; students enter it when creating their account."
+limits = "Only for LSU New Orleans research and education, not commercial use; upgraded coupons last one semester."
+source = "https://www.lsuneworleans.edu/it/software"
+checked = 2026-12-31
+found_by = "script"

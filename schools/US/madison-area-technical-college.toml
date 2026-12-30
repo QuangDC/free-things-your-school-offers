@@ -90,3 +90,13 @@ limits = "Must log in with your own Madison College account. Does not replace in
 source = "https://libguides.madisoncollege.edu/LiL"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Adobe Acrobat Pro DC"
+category = "software"
+summary = "PDF program for editing PDFs, used through the college virtual desktop."
+who = "Current students"
+how = "Use the college virtual desktop to run it"
+source = "https://libguides.madisoncollege.edu/technology/software"
+checked = 2026-12-31
+found_by = "script"

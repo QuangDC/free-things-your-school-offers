@@ -87,3 +87,22 @@ limits = "Licenses are reserved for students in courses that require Creative Cl
 source = "https://its.wsu.edu/student-technology-at-wsu/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Copilot Chat"
+category = "ai"
+summary = "AI assistant you open in a web browser to help with coursework and work tasks."
+who = "Students at WSU"
+how = "Open Copilot Chat in a web browser with your WSU account"
+source = "https://its.wsu.edu/student-technology-at-wsu/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Adobe Express"
+category = "software"
+summary = "Easy web and mobile design app for posters, presentations and infographics, with AI tools."
+who = "Enrolled students at WSU Pullman, Vancouver, Tri-Cities and Everett"
+source = "https://its.wsu.edu/student-technology-at-wsu/"
+checked = 2026-12-31
+found_by = "script"

@@ -1,15 +1,19 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Sweet Briar College
 
-**4 offers** · [School website](https://www.sbc.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/sweet-briar-college.toml)
+**5 offers** · [School website](https://www.sbc.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/sweet-briar-college.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 2
+## Software and subscriptions · 3
 
-[Microsoft 365](https://www.sbc.edu/technology-services/resources/), [New York Times](https://www.sbc.edu/library/)
+[JMP](https://www.sbc.edu/technology-services/resources/), [Microsoft 365](https://www.sbc.edu/technology-services/resources/), [New York Times](https://www.sbc.edu/library/)
 
 Details for each one are under its field below.
+
+## Science, maths and data · 1
+
+- **[JMP](https://www.sbc.edu/technology-services/resources/)**: Statistical software for visual data exploration and analysis. Email helpdesktickets@sbc.edu to submit a work order for a subscription. *For: Active SBC students, faculty and staff.* Also for: Business, economics and marketing. Checked 2026-12-31 ❔ 🤖
 
 ## Writing, languages, journalism and humanities · 1
 

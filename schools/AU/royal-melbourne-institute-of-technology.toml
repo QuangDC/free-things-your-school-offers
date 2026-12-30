@@ -56,3 +56,46 @@ how = "Open Val from the RMIT software and apps page and sign in with your stude
 limits = "Do not share private data with it beyond what RMIT permits."
 source = "https://www.rmit.edu.au/students/support-services/it-support-systems/software-apps"
 checked = 2026-12-30
+
+[[offers]]
+name = "Adobe Creative Cloud"
+category = "software"
+summary = "Full Adobe Creative Cloud apps for design and technical study work."
+who = "Students who need the programs for their studies"
+limits = "Only for students who need the technical programs for study, research or teaching."
+source = "https://www.rmit.edu.au/students/support-services/it-support-systems/software-apps"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Miro"
+category = "cloud"
+summary = "Online whiteboard for brainstorming and planning projects with others."
+who = "RMIT students"
+how = "Go to au.miro.com/sso/login and log in with your RMIT email"
+limits = "Do not store private or sensitive data on Miro."
+source = "https://www.rmit.edu.au/students/support-services/it-support-systems/software-apps"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "MATLAB"
+category = "software"
+summary = "Numerical computing and programming environment for maths and engineering."
+who = "RMIT students (some only in certain programs or courses)"
+how = "Listed in RMIT's free software catalogue"
+limits = "Some software is free only to students in particular programs or courses."
+source = "https://www.rmit.edu.au/students/support-services/it-support-systems/software-apps"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "EndNote"
+category = "software"
+summary = "Reference manager for building bibliographies and citations."
+who = "RMIT students (some only in certain programs or courses)"
+how = "Listed in RMIT's free software catalogue"
+limits = "Some software is free only to students in particular programs or courses."
+source = "https://www.rmit.edu.au/students/support-services/it-support-systems/software-apps"
+checked = 2026-12-31
+found_by = "script"

@@ -61,3 +61,25 @@ limits = "Must only be used for University-related work."
 source = "https://ask.herts.ac.uk/software-availability-at-uh"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "SPSS Statistics"
+category = "software"
+summary = "Statistics software for data analysis, hypothesis testing and graphs."
+who = "UH registered students and staff"
+how = "Follow the 'How to download SPSS to your own device' guide on the page; ask the Helpdesk for a licence code."
+limits = "Licence codes change each 1 August; University-related work only."
+source = "https://ask.herts.ac.uk/software-availability-at-uh"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Web and desktop Office apps such as Word, Excel, PowerPoint and Outlook."
+who = "All students (not non-credit short courses)"
+how = "Sign in at office.herts.ac.uk with your username@herts.ac.uk and install the apps."
+limits = "Install on up to 15 personal devices; access lasts for the duration of your studies."
+source = "https://ask.herts.ac.uk/software-availability-at-uh"
+checked = 2026-12-31
+found_by = "script"

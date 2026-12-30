@@ -56,3 +56,43 @@ limits = "Installed on personally owned equipment; the license is annual."
 source = "https://www.jmu.edu/ods/accommodations/accessible-media/free_assistive_technology.shtml"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Mathematica"
+category = "software"
+summary = "Computing system for math modeling, simulation, visualization and development."
+who = "Students, faculty and staff (page table heading)"
+how = "Download link in the page's software table, for personal devices"
+source = "https://help.jmu.edu/TDClient/277/Portal/Requests/ServiceOffering/20/General-Software-Assistance"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "MATLAB"
+category = "software"
+summary = "High-level language and tools for technical computing and data analysis."
+who = "Students, faculty and staff (page table heading)"
+how = "Download link in the page's software table, for personal devices"
+source = "https://help.jmu.edu/TDClient/277/Portal/Requests/ServiceOffering/20/General-Software-Assistance"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "NVivo"
+category = "software"
+summary = "Software to organize and analyze unstructured, qualitative data."
+who = "Students, faculty and staff (page table heading)"
+how = "Download link in the page's software table, for personal devices"
+source = "https://help.jmu.edu/TDClient/277/Portal/Requests/ServiceOffering/20/General-Software-Assistance"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "SAS"
+category = "software"
+summary = "Statistical data analysis and data management software."
+who = "Students, faculty and staff (page table heading)"
+how = "Download link in the page's software table, for personal devices"
+source = "https://help.jmu.edu/TDClient/277/Portal/Requests/ServiceOffering/20/General-Software-Assistance"
+checked = 2026-12-31
+found_by = "script"

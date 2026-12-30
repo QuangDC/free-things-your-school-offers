@@ -1,13 +1,13 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # University of Galway (Spéir)
 
-**9 offers** · [School website](https://www.universityofgalway.ie) · [All schools in Ireland](../IE.md) · [Edit this school](../../schools/IE/university-of-galway.toml)
+**13 offers** · [School website](https://www.universityofgalway.ie) · [All schools in Ireland](../IE.md) · [Edit this school](../../schools/IE/university-of-galway.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 3
+## Software and subscriptions · 7
 
-[Autodesk student software](https://www.universityofgalway.ie/information-solutions-services/services-for-students/software/), [Azure Dev Tools for Teaching](https://www.universityofgalway.ie/information-solutions-services/services-for-students/software/), [Microsoft 365 Copilot](https://www.universityofgalway.ie/copilot/)
+[Autodesk student software](https://www.universityofgalway.ie/information-solutions-services/services-for-students/software/), [Azure Dev Tools for Teaching](https://www.universityofgalway.ie/information-solutions-services/services-for-students/software/), [EndNote](https://www.universityofgalway.ie/information-solutions-services/services-for-students/software/), [Microsoft 365 Copilot](https://www.universityofgalway.ie/copilot/), [Minitab](https://www.universityofgalway.ie/information-solutions-services/services-for-students/software/), [NVivo](https://www.universityofgalway.ie/information-solutions-services/services-for-students/software/), [SPSS Statistics](https://www.universityofgalway.ie/information-solutions-services/services-for-students/software/)
 
 Details for each one are under its field below.
 
@@ -23,6 +23,16 @@ Details for each one are under its field below.
 
 - **[Autodesk student software](https://www.universityofgalway.ie/information-solutions-services/services-for-students/software/)**: Free student versions of Autodesk design and engineering software. *For: Students of the University of Galway.* Checked 2026-12-31 ✅ 🤖
 - **[Makerspace and 3D printing](https://library.universityofgalway.ie/studying/makerspace/)**: Use of a makerspace or 3D printers. *For: Students and staff.* Also for: Laptops and equipment to borrow, Printing. Checked 2026-12-30 ✅ 🤖
+
+## Science, maths and data · 3
+
+- **[Minitab](https://www.universityofgalway.ie/information-solutions-services/services-for-students/software/)**: Statistics software for data analysis and charts. Use is subject to the Usage of Software Policy. Download via the Minitab link on the page. *For: Students of University of Galway.* Checked 2026-12-31 ✅ 🤖
+- **[NVivo](https://www.universityofgalway.ie/information-solutions-services/services-for-students/software/)**: Software for analysing qualitative data such as interviews and text. Use is subject to the Usage of Software Policy. Download via the NVivo link on the page; complete the Copyright Acknowledgement Form. *For: Students of University of Galway.* Also for: Writing, languages, journalism and humanities. Checked 2026-12-31 ❔ 🤖
+- **[SPSS Statistics](https://www.universityofgalway.ie/information-solutions-services/services-for-students/software/)**: Statistics software for data analysis, hypothesis tests and predictive analytics. Use is subject to the Usage of Software Policy. Download via the SPSS link on the page; complete the Copyright Acknowledgement Form. *For: Students of University of Galway.* Checked 2026-12-31 ❔ 🤖
+
+## Writing, languages, journalism and humanities · 1
+
+- **[EndNote](https://www.universityofgalway.ie/information-solutions-services/services-for-students/software/)**: Reference manager for organising citations and building bibliographies. Use is subject to the Usage of Software Policy. Download via the EndNote link on the page. *For: Students of University of Galway.* Checked 2026-12-31 ❔ 🤖
 
 ## Papers, notes and storage · 1
 

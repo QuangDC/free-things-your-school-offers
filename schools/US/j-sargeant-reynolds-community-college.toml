@@ -55,3 +55,14 @@ who = "Students."
 source = "https://www.reynolds.edu/student_services/tutoring-and-library-central/index.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Google Drive"
+category = "storage"
+summary = "Google cloud file storage provided through your student account."
+who = "Students with VCCS student accounts"
+how = "Use your VCCS student account"
+limits = "You may lose access after you stop attending a VCCS institution"
+source = "https://www.reynolds.edu/register_for_classes/technology_support/default.html"
+checked = 2026-12-31
+found_by = "script"

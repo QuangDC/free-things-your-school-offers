@@ -57,3 +57,25 @@ who = "Students and staff."
 source = "https://www.uh.edu/infotech/services/softwaresc/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Gemini"
+category = "ai"
+summary = "Google's AI assistant for questions, plus a notebook tool that summarizes documents."
+who = "Students, faculty and staff"
+how = "Sign in with your CougarNet account at gemini.google.com."
+limits = "Use is limited to authorized university activities. Security and AI governance rules apply."
+source = "https://www.uh.edu/infotech/services/softwaresc/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "JAWS"
+category = "software"
+summary = "Screen reader and accessibility software for blind and low-vision users (also ZoomText and Fusion)."
+who = "Students, Faculty, Staff"
+how = "Request a home license on the Freedom Scientific home use portal, using your @uh.edu email address."
+limits = "Use your @uh.edu email address."
+source = "https://www.uh.edu/infotech/services/softwaresc/software-catalog.php"
+checked = 2026-12-31
+found_by = "script"

@@ -48,3 +48,35 @@ who = "Students."
 source = "https://www.jsums.edu/informationtechnology/dit-software/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "SPSS Statistics"
+category = "software"
+summary = "Statistics software for analysing social science and research data."
+who = "Faculty, staff and students, by request"
+how = "Request access through the SPSS Information & Request Page linked from the JSU IT software page."
+limits = "Available by request only."
+source = "https://www.jsums.edu/informationtechnology/dit-software/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Adobe Creative Cloud"
+category = "software"
+summary = "Adobe creative suite with Photoshop, Illustrator, Premiere Pro, InDesign and more."
+who = "Mass Communication and Art students"
+how = "Contact the JSU IT Help Desk for access instructions, installation and licensing support."
+limits = "Access is limited to Mass Communication and Art students."
+source = "https://www.jsums.edu/informationtechnology/dit-software/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Google Education Suite"
+category = "cloud"
+summary = "Google Docs, Sheets, Slides, Drive storage and Meet video calls."
+who = "Students, faculty and staff"
+how = "Sign in to The JSU Experience, open Gmail, then use the Google apps icon."
+source = "https://www.jsums.edu/informationtechnology/dit-software/"
+checked = 2026-12-31
+found_by = "script"

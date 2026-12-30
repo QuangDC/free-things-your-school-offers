@@ -41,3 +41,69 @@ how = "Sign up with your Swansea University email address."
 source = "https://hwb.swansea.ac.uk/student-support-services/togetherall/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "EndNote"
+category = "software"
+summary = "Tool to organise references and build bibliographies."
+who = "Current students and staff"
+how = "Download from the software enquiry page; Firefox or Chrome is recommended"
+limits = "Edge shows extra SmartScreen warnings during install"
+source = "https://hwb.swansea.ac.uk/it-services/software-enquiry/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "SPSS Statistics"
+category = "software"
+summary = "Statistics software for analysing data."
+who = "Current students and staff"
+how = "Download from the software enquiry page; Firefox or Chrome is recommended"
+limits = "Edge shows extra SmartScreen warnings during install"
+source = "https://hwb.swansea.ac.uk/it-services/software-enquiry/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "SPSS Amos"
+category = "software"
+summary = "Software for structural equation modelling and related statistics."
+who = "Current students and staff"
+how = "Download from the software enquiry page; Firefox or Chrome is recommended"
+limits = "Edge shows extra SmartScreen warnings during install"
+source = "https://hwb.swansea.ac.uk/it-services/software-enquiry/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "NVivo"
+category = "software"
+summary = "Software for analysing qualitative and rich text data."
+who = "Current students and staff"
+how = "Download from the software enquiry page; Firefox or Chrome is recommended"
+limits = "Edge shows extra SmartScreen warnings during install"
+source = "https://hwb.swansea.ac.uk/it-services/software-enquiry/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Mathematica"
+category = "software"
+summary = "Software for technical computing across science and mathematics."
+who = "Current students and staff"
+how = "Download from the software enquiry page; Firefox or Chrome is recommended"
+limits = "Edge shows extra SmartScreen warnings during install"
+source = "https://hwb.swansea.ac.uk/it-services/software-enquiry/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "MATLAB"
+category = "software"
+summary = "Software for numeric computing, data analysis and programming."
+who = "Current students and staff"
+how = "Download from the software enquiry page; Firefox or Chrome is recommended"
+limits = "Edge shows extra SmartScreen warnings during install"
+source = "https://hwb.swansea.ac.uk/it-services/software-enquiry/"
+checked = 2026-12-31
+found_by = "script"

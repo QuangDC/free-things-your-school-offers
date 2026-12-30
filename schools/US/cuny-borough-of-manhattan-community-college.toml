@@ -28,3 +28,13 @@ who = "Current BMCC students"
 source = "https://www.bmcc.cuny.edu/academics/digitaleducation/student-support/software-for-students/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "VoiceThread"
+category = "cloud"
+summary = "Online tool for sharing slides, videos and media with comments."
+who = "Students (listed as provided to students across CUNY)"
+how = "Access through the website with your CUNYfirst log-in or Brightspace assignments"
+source = "https://www.bmcc.cuny.edu/academics/digitaleducation/student-support/software-for-students/"
+checked = 2026-12-31
+found_by = "script"

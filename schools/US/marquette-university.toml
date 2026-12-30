@@ -48,3 +48,13 @@ limits = "Eligibility must be renewed every year; access is for educational use;
 source = "https://www.marquette.edu/engineering/coetech/autodesk-software.php"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "MATLAB and Simulink"
+category = "software"
+summary = "Numerical computing and Simulink modelling software"
+who = "Marquette engineering students"
+how = "Free download listed on the engineering software page"
+source = "https://www.marquette.edu/engineering/coetech/engineering-software.php"
+checked = 2026-12-31
+found_by = "script"

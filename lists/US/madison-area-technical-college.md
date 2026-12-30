@@ -1,18 +1,19 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Madison Area Technical College (Madison College)
 
-**9 offers** · [School website](https://madisoncollege.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/madison-area-technical-college.toml)
+**10 offers** · [School website](https://madisoncollege.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/madison-area-technical-college.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 3
+## Software and subscriptions · 4
 
-[Adobe Creative Cloud for required classes](https://libguides.madisoncollege.edu/technology/software), [LinkedIn Learning online courses](https://libguides.madisoncollege.edu/LiL), [Microsoft 365](https://libguides.madisoncollege.edu/technology/software)
+[Adobe Acrobat Pro DC](https://libguides.madisoncollege.edu/technology/software), [Adobe Creative Cloud for required classes](https://libguides.madisoncollege.edu/technology/software), [LinkedIn Learning online courses](https://libguides.madisoncollege.edu/LiL), [Microsoft 365](https://libguides.madisoncollege.edu/technology/software)
 
 Details for each one are under its field below.
 
-## Design, art, film and media · 1
+## Design, art, film and media · 2
 
+- **[Adobe Acrobat Pro DC](https://libguides.madisoncollege.edu/technology/software)**: PDF program for editing PDFs, used through the college virtual desktop. Use the college virtual desktop to run it. *For: Current students.* Also for: Papers, notes and storage. Checked 2026-12-31 ✅ 🤖
 - **[Adobe Creative Cloud for required classes](https://libguides.madisoncollege.edu/technology/software)**: Adobe Creative Cloud software, free for students who are enrolled in a class that needs it. Only for students in a class that requires Adobe Creative Cloud. *For: Current students enrolled in a class that requires Adobe Creative Cloud.* Checked 2026-12-31 ✅ 🤖
 
 ## Business, economics and marketing · 1

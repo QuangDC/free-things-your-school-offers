@@ -56,3 +56,13 @@ how = "Open Office 365 in a browser and log in with your full PFW email address 
 source = "https://www.pfw.edu/purdue-information-technology/services"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "EndNote"
+category = "software"
+summary = "Reference manager that saves sources and formats citations and bibliographies automatically."
+who = "Students, for their personal devices"
+how = "Use the download link in the Knowledge Base article"
+source = "https://www.pfw.edu/purdue-information-technology/services"
+checked = 2026-12-31
+found_by = "script"

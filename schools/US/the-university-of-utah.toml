@@ -48,3 +48,43 @@ limits = "Includes 100GB of storage."
 source = "https://attheu.utah.edu/announcements/save-on-software-get-it-from-the-u-for-free-or-close-to-it/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "MATLAB"
+category = "software"
+summary = "Software for numeric computing, data analysis, algorithms and models."
+who = "Current students, faculty and staff"
+how = "Get it through the Office of Software Licensing links on this page"
+source = "https://attheu.utah.edu/announcements/save-on-software-get-it-from-the-u-for-free-or-close-to-it/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Simulink"
+category = "software"
+summary = "MathWorks software for modelling and simulating dynamic systems."
+who = "Current students, faculty and staff"
+how = "Get it through the Office of Software Licensing links on this page"
+source = "https://attheu.utah.edu/announcements/save-on-software-get-it-from-the-u-for-free-or-close-to-it/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Zoom"
+category = "cloud"
+summary = "Video calls, meetings, team chat, digital whiteboards and file sharing."
+who = "All current students, faculty and staff"
+limits = "Webinars, large meetings and special features may need extra licensing"
+source = "https://attheu.utah.edu/announcements/save-on-software-get-it-from-the-u-for-free-or-close-to-it/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "UBox"
+category = "storage"
+summary = "Cloud storage of 1 TB for files, sharing and collaboration."
+who = "All current students, staff and faculty"
+limits = "50 GB file size limit"
+source = "https://attheu.utah.edu/announcements/save-on-software-get-it-from-the-u-for-free-or-close-to-it/"
+checked = 2026-12-31
+found_by = "script"

@@ -111,3 +111,24 @@ limits = "Only on campus"
 source = "https://www.arizona.edu/admissions/student-stories/university-arizona-student-perks-discounts-and-free-items"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Fusion"
+category = "software"
+summary = "Screen reader and screen magnifier for blind and low-vision users"
+who = "Users with a campus email address"
+how = "Sign up for a free home licence with your campus email address"
+limits = "Home licence; provided by the Disability Resource Center"
+source = "https://lib.arizona.edu/study/tech/software"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "MATLAB"
+category = "software"
+summary = "Numerical computing and programming software"
+who = "UA students"
+how = "Access through the campus site licence linked on the library page"
+source = "https://lib.arizona.edu/study/tech/software"
+checked = 2026-12-31
+found_by = "script"

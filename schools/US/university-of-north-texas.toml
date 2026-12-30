@@ -30,3 +30,77 @@ how = "Sign in with your UNT EUID and password through the enterprise login port
 source = "https://www.unt.edu/wellness/creative.html"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Zoom"
+category = "cloud"
+summary = "Video meetings, chat and online classes."
+who = "Active students, faculty and staff"
+how = "Sign in at unt.zoom.us."
+source = "https://it.unt.edu/helpdesk/software-downloads.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Freedom Scientific Fusion"
+category = "software"
+summary = "Screen reader (JAWS) and screen magnifier (ZoomText) in one package."
+who = "Students, faculty and staff with UNT email"
+how = "Use your UNT email address."
+source = "https://it.unt.edu/helpdesk/software-downloads.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "SPSS Statistics"
+category = "software"
+summary = "Statistical analysis software for research and classes."
+who = "Active students, faculty and staff"
+how = "Request a home-use license from the self-service License Portal."
+limits = "Home-use license only."
+source = "https://it.unt.edu/helpdesk/software-downloads.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "SAS"
+category = "software"
+summary = "Statistical and data analysis software."
+who = "Active students, faculty and staff"
+how = "Request a home-use license from the License Portal or through MyLab."
+limits = "Home-use license only."
+source = "https://it.unt.edu/helpdesk/software-downloads.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "MATLAB and Simulink"
+category = "software"
+summary = "Numeric computing, programming and model-based design tools."
+who = "Active students, faculty and staff"
+how = "Get it from MathWorks or through MyLab."
+limits = "Home-use license only."
+source = "https://it.unt.edu/helpdesk/software-downloads.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Mathematica"
+category = "software"
+summary = "Technical computing and math software with notebooks."
+who = "Active students, faculty and staff"
+how = "Get it from Wolfram or through MyLab."
+limits = "Home-use license only."
+source = "https://it.unt.edu/helpdesk/software-downloads.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Qualtrics"
+category = "cloud"
+summary = "Online survey and research data platform."
+who = "Active students, faculty and staff"
+limits = "For academic research."
+source = "https://it.unt.edu/helpdesk/software-downloads.html"
+checked = 2026-12-31
+found_by = "script"

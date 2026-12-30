@@ -49,3 +49,24 @@ who = "Students."
 source = "https://www.udel.edu/students/health-wellbeing/mental-health/timelycare/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "LinkedIn Learning"
+category = "cloud"
+summary = "Online library of instructional videos on business, software, technology and creative skills."
+who = "All UD faculty, staff and students"
+how = "Log in to LinkedIn Learning and create an account the first time you use it"
+source = "https://www.udel.edu/content/udel/en/home/it/ask-it/for-students/technology-resources"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Qualtrics"
+category = "cloud"
+summary = "Web tool for creating surveys and forms and collecting data."
+who = "UD students when a course requires it"
+how = "Create an account by logging in at delaware.qualtrics.com"
+limits = "Needed only when your instructor asks for it"
+source = "https://www.udel.edu/content/udel/en/home/it/ask-it/for-students/technology-resources"
+checked = 2026-12-31
+found_by = "script"

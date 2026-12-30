@@ -40,3 +40,34 @@ who = "Students and staff."
 source = "https://www.csulb.edu/academic-technology-services/campus-software/adobe"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Qualtrics"
+category = "cloud"
+summary = "Web-based survey tool for research, evaluations and data collection."
+who = "Students (campus license agreement)"
+how = "Log in with your CSULB ID number on the Qualtrics account page."
+limits = "10 active surveys, 300 responses per survey, 1,000 responses in total, 50 outgoing emails a week, 100 questions per survey"
+source = "https://www.csulb.edu/academic-technology-services/campus-software/qualtrics-surveys"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Microsoft Copilot"
+category = "ai"
+summary = "AI assistant that helps make study aids, first drafts and more."
+who = "Students"
+how = "Select the Copilot icon on your CSULB SSO dashboard."
+source = "https://www.csulb.edu/academic-technology-services/academic-technology-resources-for-students"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Dedoose"
+category = "cloud"
+summary = "Cloud tool to code and analyze qualitative research data such as interviews, audio and video."
+who = "Students (listed as available to students)"
+how = "Open Campus Software on CSULB SSO, add Dedoose to your cart and complete the no-cost checkout."
+source = "https://www.csulb.edu/information-technology/technology-deployment-services/campus-software"
+checked = 2026-12-31
+found_by = "script"

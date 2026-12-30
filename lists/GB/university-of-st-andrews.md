@@ -1,13 +1,13 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # University of St. Andrews
 
-**4 offers** · [School website](https://www.st-andrews.ac.uk/) · [All schools in United Kingdom](../GB.md) · [Edit this school](../../schools/GB/university-of-st-andrews.toml)
+**5 offers** · [School website](https://www.st-andrews.ac.uk/) · [All schools in United Kingdom](../GB.md) · [Edit this school](../../schools/GB/university-of-st-andrews.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 2
+## Software and subscriptions · 3
 
-[Adobe Creative Cloud](https://www.st-andrews.ac.uk/it-support/services/software/), [Microsoft 365](https://www.st-andrews.ac.uk/guides/download-microsoft-apps/)
+[Adobe Creative Cloud](https://www.st-andrews.ac.uk/it-support/services/software/), [Copilot](https://www.st-andrews.ac.uk/guides/download-microsoft-apps/), [Microsoft 365](https://www.st-andrews.ac.uk/guides/download-microsoft-apps/)
 
 Details for each one are under its field below.
 
@@ -18,6 +18,10 @@ Details for each one are under its field below.
 ## Papers, notes and storage · 1
 
 - **[Microsoft 365](https://www.st-andrews.ac.uk/guides/download-microsoft-apps/)**: Microsoft Office apps such as Word, Excel and PowerPoint. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
+
+## AI tools · 1
+
+- **[Copilot](https://www.st-andrews.ac.uk/guides/download-microsoft-apps/)**: AI assistant in Microsoft 365 for creating and summarising content. Log in to Microsoft 365 with your University username and password to use the apps. *For: Students and staff.* Checked 2026-12-31 ❔ 🤖
 
 ## Laptops and equipment to borrow · 1
 

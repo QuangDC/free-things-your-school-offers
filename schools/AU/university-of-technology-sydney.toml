@@ -57,3 +57,387 @@ how = "Apply through the UTS Financial Assistance Service."
 limits = "Usually up to $500, depending on circumstances and documents. Income and savings criteria apply."
 source = "https://www.uts.edu.au/current-students/support/financial-help/financial-assistance-programs"
 checked = 2026-12-30
+
+[[offers]]
+name = "Read&Write"
+category = "software"
+summary = "Reading and writing support toolbar: text-to-speech, highlighting, research tools"
+who = "UTS students (and staff)"
+how = "Install from the UTS Read&Write page, then sign in with your student email"
+source = "https://www.uts.edu.au/for-students/current-students/managing-your-course/using-uts-systems/software-available-students/readwrite"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "@RISK"
+category = "software"
+summary = "Risk analysis add-in for Excel."
+who = "UTS students"
+how = "Open the instructions for it from the list on this page and sign in with your UTS account."
+limits = "For home use while you are a UTS student."
+source = "https://www.uts.edu.au/for-students/current-students/managing-your-course/using-uts-systems/software-available-students"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Adobe Creative Cloud apps"
+category = "software"
+summary = "Photoshop, Illustrator, InDesign, Premiere Pro, After Effects and more."
+who = "UTS students"
+how = "Open the instructions for it from the list on this page and sign in with your UTS account."
+limits = "For home use while you are a UTS student."
+source = "https://www.uts.edu.au/for-students/current-students/managing-your-course/using-uts-systems/software-available-students"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "ArcGIS Desktop"
+category = "software"
+summary = "Maps and geographic data."
+who = "UTS students"
+how = "Open the instructions for it from the list on this page and sign in with your UTS account."
+limits = "For home use while you are a UTS student."
+source = "https://www.uts.edu.au/for-students/current-students/managing-your-course/using-uts-systems/software-available-students"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "ARCHICAD"
+category = "software"
+summary = "Building design."
+who = "UTS students"
+how = "Open the instructions for it from the list on this page and sign in with your UTS account."
+limits = "For home use while you are a UTS student."
+source = "https://www.uts.edu.au/for-students/current-students/managing-your-course/using-uts-systems/software-available-students"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "AutoCAD, 3ds Max, Maya and Revit"
+category = "software"
+summary = "Autodesk tools for drawing, 3D models, animation and buildings."
+who = "UTS students"
+how = "Open the instructions for it from the list on this page and sign in with your UTS account."
+limits = "For home use while you are a UTS student."
+source = "https://www.uts.edu.au/for-students/current-students/managing-your-course/using-uts-systems/software-available-students"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "BIOVIA Discovery Studio"
+category = "software"
+summary = "Models of molecules and proteins."
+who = "UTS students"
+how = "Open the instructions for it from the list on this page and sign in with your UTS account."
+limits = "For home use while you are a UTS student."
+source = "https://www.uts.edu.au/for-students/current-students/managing-your-course/using-uts-systems/software-available-students"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "CostX"
+category = "software"
+summary = "Cost estimates for building projects."
+who = "UTS students"
+how = "Open the instructions for it from the list on this page and sign in with your UTS account."
+limits = "For home use while you are a UTS student."
+source = "https://www.uts.edu.au/for-students/current-students/managing-your-course/using-uts-systems/software-available-students"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "EndNote"
+category = "software"
+summary = "Collects references and writes the reference list."
+who = "UTS students"
+how = "Open the instructions for it from the list on this page and sign in with your UTS account."
+limits = "For home use while you are a UTS student."
+source = "https://www.uts.edu.au/for-students/current-students/managing-your-course/using-uts-systems/software-available-students"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "EViews"
+category = "software"
+summary = "Statistics for economics."
+who = "UTS students"
+how = "Open the instructions for it from the list on this page and sign in with your UTS account."
+limits = "For home use while you are a UTS student."
+source = "https://www.uts.edu.au/for-students/current-students/managing-your-course/using-uts-systems/software-available-students"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "FlowJo"
+category = "software"
+summary = "Analysis of flow cytometry data."
+who = "UTS students"
+how = "Open the instructions for it from the list on this page and sign in with your UTS account."
+limits = "For home use while you are a UTS student."
+source = "https://www.uts.edu.au/for-students/current-students/managing-your-course/using-uts-systems/software-available-students"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "FoodWorks"
+category = "software"
+summary = "Nutrition analysis of foods and diets."
+who = "UTS students"
+how = "Open the instructions for it from the list on this page and sign in with your UTS account."
+limits = "For home use while you are a UTS student."
+source = "https://www.uts.edu.au/for-students/current-students/managing-your-course/using-uts-systems/software-available-students"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "KeyShot"
+category = "software"
+summary = "Realistic pictures of 3D models."
+who = "UTS students"
+how = "Open the instructions for it from the list on this page and sign in with your UTS account."
+limits = "For home use while you are a UTS student."
+source = "https://www.uts.edu.au/for-students/current-students/managing-your-course/using-uts-systems/software-available-students"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "LabVIEW"
+category = "software"
+summary = "Measurement and control of lab equipment."
+who = "UTS students"
+how = "Open the instructions for it from the list on this page and sign in with your UTS account."
+limits = "For home use while you are a UTS student."
+source = "https://www.uts.edu.au/for-students/current-students/managing-your-course/using-uts-systems/software-available-students"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "LINGO"
+category = "software"
+summary = "Solves optimisation problems."
+who = "UTS students"
+how = "Open the instructions for it from the list on this page and sign in with your UTS account."
+limits = "For home use while you are a UTS student."
+source = "https://www.uts.edu.au/for-students/current-students/managing-your-course/using-uts-systems/software-available-students"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Mathematica"
+category = "software"
+summary = "Maths, calculation and graphs."
+who = "UTS students"
+how = "Open the instructions for it from the list on this page and sign in with your UTS account."
+limits = "For home use while you are a UTS student."
+source = "https://www.uts.edu.au/for-students/current-students/managing-your-course/using-uts-systems/software-available-students"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "MathType"
+category = "software"
+summary = "Writes equations in documents."
+who = "UTS students"
+how = "Open the instructions for it from the list on this page and sign in with your UTS account."
+limits = "For home use while you are a UTS student."
+source = "https://www.uts.edu.au/for-students/current-students/managing-your-course/using-uts-systems/software-available-students"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Minitab"
+category = "software"
+summary = "Statistics."
+who = "UTS students"
+how = "Open the instructions for it from the list on this page and sign in with your UTS account."
+limits = "For home use while you are a UTS student."
+source = "https://www.uts.edu.au/for-students/current-students/managing-your-course/using-uts-systems/software-available-students"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "NVivo"
+category = "software"
+summary = "Analysis of interviews, texts and other research data."
+who = "UTS students"
+how = "Open the instructions for it from the list on this page and sign in with your UTS account."
+limits = "For home use while you are a UTS student."
+source = "https://www.uts.edu.au/for-students/current-students/managing-your-course/using-uts-systems/software-available-students"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "OrCAD"
+category = "software"
+summary = "Design of electronic circuits."
+who = "UTS students"
+how = "Open the instructions for it from the list on this page and sign in with your UTS account."
+limits = "For home use while you are a UTS student."
+source = "https://www.uts.edu.au/for-students/current-students/managing-your-course/using-uts-systems/software-available-students"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "PhotoModeler"
+category = "software"
+summary = "Turns photos into 3D measurements and models."
+who = "UTS students"
+how = "Open the instructions for it from the list on this page and sign in with your UTS account."
+limits = "For home use while you are a UTS student."
+source = "https://www.uts.edu.au/for-students/current-students/managing-your-course/using-uts-systems/software-available-students"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Plaxis 2D and 3D"
+category = "software"
+summary = "Soil and rock calculations for engineers."
+who = "UTS students"
+how = "Open the instructions for it from the list on this page and sign in with your UTS account."
+limits = "For home use while you are a UTS student."
+source = "https://www.uts.edu.au/for-students/current-students/managing-your-course/using-uts-systems/software-available-students"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "PowerFactory"
+category = "software"
+summary = "Analysis of electrical power networks."
+who = "UTS students"
+how = "Open the instructions for it from the list on this page and sign in with your UTS account."
+limits = "For home use while you are a UTS student."
+source = "https://www.uts.edu.au/for-students/current-students/managing-your-course/using-uts-systems/software-available-students"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "PTGui"
+category = "software"
+summary = "Joins photos into a panorama."
+who = "UTS students"
+how = "Open the instructions for it from the list on this page and sign in with your UTS account."
+limits = "For home use while you are a UTS student."
+source = "https://www.uts.edu.au/for-students/current-students/managing-your-course/using-uts-systems/software-available-students"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Rhinoceros and V-Ray"
+category = "software"
+summary = "3D modelling and rendering."
+who = "UTS students"
+how = "Open the instructions for it from the list on this page and sign in with your UTS account."
+limits = "For home use while you are a UTS student."
+source = "https://www.uts.edu.au/for-students/current-students/managing-your-course/using-uts-systems/software-available-students"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "SAP2000"
+category = "software"
+summary = "Structural analysis."
+who = "UTS students"
+how = "Open the instructions for it from the list on this page and sign in with your UTS account."
+limits = "For home use while you are a UTS student."
+source = "https://www.uts.edu.au/for-students/current-students/managing-your-course/using-uts-systems/software-available-students"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "SAS"
+category = "software"
+summary = "Statistics and data analysis."
+who = "UTS students"
+how = "Open the instructions for it from the list on this page and sign in with your UTS account."
+limits = "For home use while you are a UTS student."
+source = "https://www.uts.edu.au/for-students/current-students/managing-your-course/using-uts-systems/software-available-students"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "SketchUp Pro"
+category = "software"
+summary = "Quick 3D models of buildings and objects."
+who = "UTS students"
+how = "Open the instructions for it from the list on this page and sign in with your UTS account."
+limits = "For home use while you are a UTS student."
+source = "https://www.uts.edu.au/for-students/current-students/managing-your-course/using-uts-systems/software-available-students"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "SOLIDWORKS Education Edition"
+category = "software"
+summary = "3D design of parts and machines."
+who = "UTS students"
+how = "Open the instructions for it from the list on this page and sign in with your UTS account."
+limits = "For home use while you are a UTS student."
+source = "https://www.uts.edu.au/for-students/current-students/managing-your-course/using-uts-systems/software-available-students"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "SPSS Amos"
+category = "software"
+summary = "Structural equation models."
+who = "UTS students"
+how = "Open the instructions for it from the list on this page and sign in with your UTS account."
+limits = "For home use while you are a UTS student."
+source = "https://www.uts.edu.au/for-students/current-students/managing-your-course/using-uts-systems/software-available-students"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "SPSS Statistics"
+category = "software"
+summary = "Statistics."
+who = "UTS students"
+how = "Open the instructions for it from the list on this page and sign in with your UTS account."
+limits = "For home use while you are a UTS student."
+source = "https://www.uts.edu.au/for-students/current-students/managing-your-course/using-uts-systems/software-available-students"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Stata"
+category = "software"
+summary = "Statistics and data analysis."
+who = "UTS students"
+how = "Open the instructions for it from the list on this page and sign in with your UTS account."
+limits = "For home use while you are a UTS student."
+source = "https://www.uts.edu.au/for-students/current-students/managing-your-course/using-uts-systems/software-available-students"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Toon Boom Harmony"
+category = "software"
+summary = "Animation."
+who = "UTS students"
+how = "Open the instructions for it from the list on this page and sign in with your UTS account."
+limits = "For home use while you are a UTS student."
+source = "https://www.uts.edu.au/for-students/current-students/managing-your-course/using-uts-systems/software-available-students"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Vectorworks"
+category = "software"
+summary = "Design for buildings, landscapes and stages."
+who = "UTS students"
+how = "Open the instructions for it from the list on this page and sign in with your UTS account."
+limits = "For home use while you are a UTS student."
+source = "https://www.uts.edu.au/for-students/current-students/managing-your-course/using-uts-systems/software-available-students"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Visio Professional"
+category = "software"
+summary = "Diagrams and flowcharts."
+who = "UTS students"
+how = "Open the instructions for it from the list on this page and sign in with your UTS account."
+limits = "For home use while you are a UTS student."
+source = "https://www.uts.edu.au/for-students/current-students/managing-your-course/using-uts-systems/software-available-students"
+checked = 2026-12-31
+found_by = "script"

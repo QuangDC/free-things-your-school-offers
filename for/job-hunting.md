@@ -3,13 +3,13 @@
 
 **Good for:** Clothes for the interview, photos, skills for your CV.
 
-291 offers · 268 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+294 offers · 271 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
 - [Interview Cake](https://education.github.com/pack): Practice for programming job interviews.
 
-## United States · 227 schools
+## United States · 230 schools
 
 - **Adelphi University**: [LinkedIn Learning video courses](https://www.adelphi.edu/it-services/linkedin-learning/) 🤖
 - **Alabama A&M University**: [Career closet](https://www.aamu.edu/campus-life/student-activities/multicultural-affairs/career-closet.html) 🤖
@@ -26,6 +26,7 @@
 - **Auburn University at Montgomery**: [Career closet](https://www.aum.edu/career-development-center/student-career-services/curtiss-career-closet/) 🤖
 - **Avila University**: [Career closet](https://www.avila.edu/career-services/career-closet/) 🤖
 - **Bakersfield College**: [LinkedIn Learning](https://www.bakersfieldcollege.edu/academics/career-education/linkedin-learning-for-students.html) 🤖
+- **Ball State University**: [LinkedIn Learning](https://www.bsu.edu/about/administrativeoffices/information-technology/services) 🤖
 - **Binghamton University**: [Big Interview](https://careertools.binghamton.edu/resources/big-interview/) 🤖
 - **Blue Ridge Community College (brcc.edu)**: [Career closet](https://www.brcc.edu/student/student-support-services/career-services/career-closet-3/) 🤖
 - **Boise State University**: [Atkins Law Career Closet](https://www.boisestate.edu/cobe-careers/career-closet/)
@@ -169,6 +170,7 @@
 - **Stanford University**: [LinkedIn Learning](https://careered.stanford.edu/career-resources/xphub/self-paced-resources)
 - **State University of New York at Farmingdale**: [LinkedIn Learning](https://support.farmingdale.edu/TDClient/277/Portal/Requests/ServiceCatalog/Category/2230/Software-for-Home-Use) 🤖
 - **State University of New York College at Brockport**: [Career closet](https://www.brockport.edu/support/student-affairs/basic-needs/clothing/) 🤖
+- **Swarthmore College**: [LinkedIn Learning](https://blogs.swarthmore.edu/its/2024/04/04/dont-waste-time-teaching-software/) 🤖
 - **Syracuse University**: [LinkedIn Learning](https://ot.atlassian.syr.edu/wiki/spaces/ITHELP/pages/159941448/LinkedIn+Learning+at+Syracuse+University)
 - **Tacoma Community College**: [Microsoft 365](https://www.tacomacc.edu/about/newsroom/_summer2025_spring2026/mos-certification) 🤖
 - **Tallahassee State College**: [Career closet](https://www.tsc.fl.edu/student-life/career-services/talons-career-closet/) 🤖
@@ -193,6 +195,7 @@
 - **University of Central Florida**: [Free professional headshot booth](https://studentgovernment.ucf.edu/services/academic/)
 - **University of Cincinnati**: [LinkedIn Learning](https://www.online.uc.edu/student-experience/career-professional-development.html)
 - **University of Colorado Boulder**: [LinkedIn Learning](https://oit.colorado.edu/support/it-learning/linkedin-learning) 🤖, [Career Academy free certificates](https://www.colorado.edu/isss/2025/10/02/career-academy-through-cu-boulder-free-career-training-programs) 🤖
+- **University of Delaware**: [LinkedIn Learning](https://www.udel.edu/content/udel/en/home/it/ask-it/for-students/technology-resources) 🤖
 - **University of Denver**: [LinkedIn Learning access](https://www.du.edu/it/services/training/linkedin-learning) 🤖
 - **University of Findlay**: [Career closet](https://www.findlay.edu/campus-life/careers/) 🤖
 - **University of Florida**: [LinkedIn Learning](https://it.ufl.edu/training/linkedin/) 🤖

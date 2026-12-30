@@ -29,3 +29,35 @@ limits = "Installable on up to five personal Windows or Mac devices."
 source = "https://www.clarku.edu/information-technology-services/software/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Adobe Creative Cloud"
+category = "software"
+summary = "Full suite of Adobe creative apps such as Photoshop and Illustrator."
+who = "Students in the School of Media Arts, Computing, Technology, and Design"
+limits = "Full license for students with a major or graduate study in that school."
+source = "https://www.clarku.edu/information-technology-services/software/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "NVivo"
+category = "software"
+summary = "Qualitative data analysis software for research projects."
+who = "Students with an academic need (limited basis)"
+how = "Use the install link on Clark's software page (Clark login required)."
+limits = "Limited basis; installs on personal devices for an academic need."
+source = "https://www.clarku.edu/information-technology-services/software/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "SPSS Statistics"
+category = "software"
+summary = "Statistical analysis software for research and social science."
+who = "Students with an academic need (limited basis)"
+how = "Use the install link on Clark's software page (Clark login required)."
+limits = "Limited basis; installs on personal devices for an academic need."
+source = "https://www.clarku.edu/information-technology-services/software/"
+checked = 2026-12-31
+found_by = "script"

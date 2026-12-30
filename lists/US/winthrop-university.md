@@ -1,15 +1,19 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Winthrop University
 
-**4 offers** · [School website](https://www.winthrop.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/winthrop-university.toml)
+**5 offers** · [School website](https://www.winthrop.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/winthrop-university.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 2
+## Software and subscriptions · 3
 
-[Mathematica](https://www.winthrop.edu/technology/student-laptops.aspx), [Microsoft 365](https://www.winthrop.edu/technology/student-laptops.aspx)
+[Adobe Creative Suite](https://www.winthrop.edu/technology/student-laptops.aspx), [Mathematica](https://www.winthrop.edu/technology/student-laptops.aspx), [Microsoft 365](https://www.winthrop.edu/technology/student-laptops.aspx)
 
 Details for each one are under its field below.
+
+## Design, art, film and media · 1
+
+- **[Adobe Creative Suite](https://www.winthrop.edu/technology/student-laptops.aspx)**: Adobe creative apps such as Photoshop and Premiere Pro. Only for courses that require Adobe software. Contact your instructor about the software you need. *For: Students enrolled in courses that require Adobe software.* Checked 2026-12-31 ✅ 🤖
 
 ## Science, maths and data · 1
 

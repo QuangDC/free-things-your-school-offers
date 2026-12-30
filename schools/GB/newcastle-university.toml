@@ -29,3 +29,133 @@ how = "Check the university IT Service student software page for the copy you ne
 limits = "Only titles marked free are free. Origin Pro is for SAgE faculty students only. Adobe Creative Cloud is discounted, not free."
 source = "https://services.ncl.ac.uk/itservice/core-services/softwaredeals/student/"
 checked = 2026-12-30
+
+[[offers]]
+name = "Azure Dev Tools for Teaching"
+category = "software"
+summary = "Bundle of Microsoft developer and learning tools for STEM courses."
+who = "STEM students"
+limits = "Offer is for STEM students"
+source = "https://services.ncl.ac.uk/itservice/core-services/softwaredeals/student/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "ANSYS"
+category = "software"
+summary = "Engineering simulation software for stress, heat and fluid analysis."
+who = "Students"
+how = "Full details on the Newcastle IT Service software licences page."
+source = "https://services.ncl.ac.uk/itservice/core-services/softwaredeals/student/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "ArcGIS"
+category = "software"
+summary = "Desktop mapping and geographic information system (GIS) software."
+who = "Students"
+how = "Full details on the Newcastle IT Service software licences page."
+source = "https://services.ncl.ac.uk/itservice/core-services/softwaredeals/student/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "ChemDraw"
+category = "software"
+summary = "Software for drawing chemical structures and reactions for reports."
+who = "Students"
+how = "Full details on the Newcastle IT Service software licences page."
+source = "https://services.ncl.ac.uk/itservice/core-services/softwaredeals/student/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "ClaroRead Plus"
+category = "software"
+summary = "Reading support tool that reads text aloud for students."
+who = "Students"
+how = "Full details on the Newcastle IT Service software licences page."
+source = "https://services.ncl.ac.uk/itservice/core-services/softwaredeals/student/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "EndNote"
+category = "software"
+summary = "Reference manager for organising citations and building bibliographies."
+who = "Students"
+how = "Full details on the Newcastle IT Service software licences page."
+source = "https://services.ncl.ac.uk/itservice/core-services/softwaredeals/student/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "ERDAS"
+category = "software"
+summary = "Software for processing satellite and aerial images (remote sensing)."
+who = "Students"
+how = "Full details on the Newcastle IT Service software licences page."
+source = "https://services.ncl.ac.uk/itservice/core-services/softwaredeals/student/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "JMP"
+category = "software"
+summary = "Statistics software for visual data exploration and analysis."
+who = "Students"
+how = "Full details on the Newcastle IT Service software licences page."
+source = "https://services.ncl.ac.uk/itservice/core-services/softwaredeals/student/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "LabVIEW"
+category = "software"
+summary = "Visual programming software for test, measurement and control systems."
+who = "Students"
+how = "Full details on the Newcastle IT Service software licences page."
+source = "https://services.ncl.ac.uk/itservice/core-services/softwaredeals/student/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Maple"
+category = "software"
+summary = "Maths software for symbolic and numeric calculations."
+who = "Students"
+how = "Full details on the Newcastle IT Service software licences page."
+source = "https://services.ncl.ac.uk/itservice/core-services/softwaredeals/student/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "MindView"
+category = "software"
+summary = "Mind-mapping and diagram software for planning and notes."
+who = "Students"
+how = "Full details on the Newcastle IT Service software licences page."
+source = "https://services.ncl.ac.uk/itservice/core-services/softwaredeals/student/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Minitab"
+category = "software"
+summary = "Statistics software for data analysis, hypothesis tests and regression."
+who = "Students"
+how = "Full details on the Newcastle IT Service software licences page."
+source = "https://services.ncl.ac.uk/itservice/core-services/softwaredeals/student/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "SAS"
+category = "software"
+summary = "Software for data management, statistics and predictive analytics."
+who = "Students"
+how = "Full details on the Newcastle IT Service software licences page."
+source = "https://services.ncl.ac.uk/itservice/core-services/softwaredeals/student/"
+checked = 2026-12-31
+found_by = "script"

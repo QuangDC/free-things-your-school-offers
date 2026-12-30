@@ -1,19 +1,20 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Curtin University
 
-**7 offers** · [School website](https://www.curtin.edu.au) · [All schools in Australia](../AU.md) · [Edit this school](../../schools/AU/curtin-university.toml)
+**9 offers** · [School website](https://www.curtin.edu.au) · [All schools in Australia](../AU.md) · [Edit this school](../../schools/AU/curtin-university.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 5
+## Software and subscriptions · 7
 
-[Adobe Creative Cloud](https://www.curtin.edu.au/students/essentials/it/software/), [Grammarly Premium](https://www.curtin.edu.au/news/oasis-news/five-free-softwares-you-can-access-as-a-curtin-student/), [MATLAB](https://www.curtin.edu.au/news/oasis-news/five-free-softwares-you-can-access-as-a-curtin-student/), [Microsoft 365](https://www.curtin.edu.au/students/essentials/it/guides/microsoft-teams/), [NVivo home use download](https://www.curtin.edu.au/students/essentials/it/software/)
+[Adobe Creative Cloud](https://www.curtin.edu.au/students/essentials/it/software/), [Adobe Express](https://www.curtin.edu.au/news/oasis-news/five-free-softwares-you-can-access-as-a-curtin-student/), [EndNote](https://www.curtin.edu.au/news/oasis-news/five-free-softwares-you-can-access-as-a-curtin-student/), [Grammarly Premium](https://www.curtin.edu.au/news/oasis-news/five-free-softwares-you-can-access-as-a-curtin-student/), [MATLAB](https://www.curtin.edu.au/news/oasis-news/five-free-softwares-you-can-access-as-a-curtin-student/), [Microsoft 365](https://www.curtin.edu.au/students/essentials/it/guides/microsoft-teams/), [NVivo home use download](https://www.curtin.edu.au/students/essentials/it/software/)
 
 Details for each one are under its field below.
 
-## Design, art, film and media · 1
+## Design, art, film and media · 2
 
 - **[Adobe Creative Cloud](https://www.curtin.edu.au/students/essentials/it/software/)**: Adobe apps for design, photo and video. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Adobe Express](https://www.curtin.edu.au/news/oasis-news/five-free-softwares-you-can-access-as-a-curtin-student/)**: Easy browser design app for posters, videos, presentations and social graphics. *For: Curtin students.* Checked 2026-12-31 ✅ 🤖
 
 ## Engineering and architecture · 1
 
@@ -24,8 +25,9 @@ Details for each one are under its field below.
 - **[Library equipment loans](https://students.connect.curtin.edu.au/app/faq/a_id/3896)**: Borrow laptops, power packs, USB-C chargers and scientific calculators for the day. Same-day return; fees apply for late, lost or damaged items. Show your ID card at the help desk on level 2 of the TL Robertson Library. *For: Current students, staff and registered library users.* Also for: Laptops and equipment to borrow. Checked 2026-12-30
 - **[NVivo home use download](https://www.curtin.edu.au/students/essentials/it/software/)**: NVivo qualitative data analysis software that Curtin students can download to a personal device. Home Use Licences are only for currently enrolled students. Study and research use only. Search 'Home Use Software' in the SupportU portal in OASIS and request the download. *For: Currently enrolled Curtin students.* Also for: Writing, languages, journalism and humanities. Checked 2026-12-30 ✅
 
-## Writing, languages, journalism and humanities · 1
+## Writing, languages, journalism and humanities · 2
 
+- **[EndNote](https://www.curtin.edu.au/news/oasis-news/five-free-softwares-you-can-access-as-a-curtin-student/)**: Reference manager that stores sources and inserts citations into Word documents. *For: Curtin students (article lists it among free student software).* Checked 2026-12-31 ❔ 🤖
 - **[Grammarly Premium](https://www.curtin.edu.au/news/oasis-news/five-free-softwares-you-can-access-as-a-curtin-student/)**: The paid version of the writing assistant, covered by the library's subscription. Announced in May 2025; check that the library still offers it. Get access through the Curtin Library. *For: Curtin students.* Also for: AI tools. Checked 2026-12-30 ✅
 
 ## Papers, notes and storage · 1

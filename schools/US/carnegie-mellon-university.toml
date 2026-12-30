@@ -41,3 +41,13 @@ limits = "Educational use only, not for commercial or for-profit work."
 source = "https://www.cmu.edu/computing/software/titles/adobe-express/index.html"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Microsoft Azure Dev Tools for Teaching"
+category = "software"
+summary = "Microsoft developer tools, Visio and recent Windows versions for coursework."
+who = "Faculty and students"
+how = "Download through the OnTheHub software portal linked from the CMU software page."
+source = "https://www.cmu.edu/computing/software/titles/microsoft-office/index.html"
+checked = 2026-12-31
+found_by = "script"

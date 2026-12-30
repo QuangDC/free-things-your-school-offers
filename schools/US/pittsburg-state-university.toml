@@ -28,3 +28,13 @@ who = "Students."
 source = "https://www.pittstate.edu/studentlife/bus.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft Copilot"
+category = "ai"
+summary = "AI assistant in Microsoft 365 to draft, summarise and analyse content"
+who = "Students and employees with the PSU Microsoft 365 licence"
+how = "Go to the GUSPortal, select Office 365, and sign in with your PSU credentials"
+source = "https://www.pittstate.edu/it/pitt-start/ms-office.html"
+checked = 2026-12-31
+found_by = "script"

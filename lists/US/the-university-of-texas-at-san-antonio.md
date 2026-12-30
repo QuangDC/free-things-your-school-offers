@@ -1,23 +1,28 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # The University of Texas at San Antonio
 
-**7 offers** · [School website](https://www.utsa.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/the-university-of-texas-at-san-antonio.toml)
+**9 offers** · [School website](https://www.utsa.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/the-university-of-texas-at-san-antonio.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 4
+## Software and subscriptions · 6
 
-[Adobe Creative Cloud](https://innovation.utsa.edu/strategic-initiatives/adobe/), [MATLAB and ChemDraw](https://www.utsa.edu/techsolutions/students/software/), [Microsoft 365](https://www.utsa.edu/techsolutions/gateway/office-pro-plus-for-students.html), [TimelyCare](https://www.utsa.edu/students/wellbeing/services/timelycare.html)
+[Adobe Creative Cloud](https://innovation.utsa.edu/strategic-initiatives/adobe/), [Adobe Express](https://www.utsa.edu/techsolutions/students/software/), [EndNote](https://www.utsa.edu/techsolutions/students/software/), [MATLAB and ChemDraw](https://www.utsa.edu/techsolutions/students/software/), [Microsoft 365](https://www.utsa.edu/techsolutions/gateway/office-pro-plus-for-students.html), [TimelyCare](https://www.utsa.edu/students/wellbeing/services/timelycare.html)
 
 Details for each one are under its field below.
 
-## Design, art, film and media · 1
+## Design, art, film and media · 2
 
 - **[Adobe Creative Cloud](https://innovation.utsa.edu/strategic-initiatives/adobe/)**: Adobe apps for design, photo and video. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Adobe Express](https://www.utsa.edu/techsolutions/students/software/)**: Web and app tool for quick graphics, videos, web pages and other content. Activate your Adobe Access (steps on the page). *For: UTSA students.* Checked 2026-12-31 ✅ 🤖
 
 ## Engineering and architecture · 1
 
 - **[MATLAB and ChemDraw](https://www.utsa.edu/techsolutions/students/software/)**: Install MATLAB for computing and ChemDraw for chemistry drawings on your own device. Requires a UTSA login. Follow the download links on the Student Software page. *For: UTSA students, faculty and staff.* Also for: Science, maths and data. Checked 2026-12-30 ✅
+
+## Writing, languages, journalism and humanities · 1
+
+- **[EndNote](https://www.utsa.edu/techsolutions/students/software/)**: Reference software to organize references, make bibliographies and cite while writing. Log in and download the Mac or Windows version from the page. *For: UTSA students.* Checked 2026-12-31 ❔ 🤖
 
 ## Papers, notes and storage · 1
 

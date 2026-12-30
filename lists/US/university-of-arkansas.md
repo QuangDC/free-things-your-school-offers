@@ -1,19 +1,23 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # University of Arkansas
 
-**5 offers** · [School website](https://www.uark.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/university-of-arkansas.toml)
+**6 offers** · [School website](https://www.uark.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/university-of-arkansas.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 2
+## Software and subscriptions · 3
 
-[LinkedIn Learning, New York Times and Wall Street Journal](https://librariesblog.uark.edu/free-resources-at-the-university-of-arkansas-i-wish-i-knew-about-as-a-freshman/), [Microsoft 365](https://its.uark.edu/software/)
+[Autodesk](https://its.uark.edu/software/), [LinkedIn Learning, New York Times and Wall Street Journal](https://librariesblog.uark.edu/free-resources-at-the-university-of-arkansas-i-wish-i-knew-about-as-a-freshman/), [Microsoft 365](https://its.uark.edu/software/)
 
 Details for each one are under its field below.
 
 ## Design, art, film and media · 1
 
 - **[Student Technology Center and Digital Media Lab loans](https://librariesblog.uark.edu/free-resources-at-the-university-of-arkansas-i-wish-i-knew-about-as-a-freshman/)**: Borrow laptops, tablets, calculators, DSLR and 360-degree cameras, GoPros, tripods and microphones. Loan periods are not given; described in a February 2025 library post. Ask at the Student Technology Center or the library's Digital Media Lab. *For: University of Arkansas students.* Also for: Science, maths and data, Laptops and equipment to borrow. Checked 2026-12-30 ✅
+
+## Engineering and architecture · 1
+
+- **[Autodesk](https://its.uark.edu/software/)**: Large set of Autodesk CAD, 3D modelling and design software. Create an Autodesk account with your UARK email address. *For: Students and faculty.* Checked 2026-12-31 ✅ 🤖
 
 ## Business, economics and marketing · 1
 

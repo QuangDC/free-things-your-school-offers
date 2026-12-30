@@ -38,3 +38,13 @@ how = "Sign in with your HCC email account to use the cloud storage."
 source = "https://www.howardcc.edu/services--support/technology-resources/computer-labs/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office apps for your own personal computer or laptop."
+who = "HCC students"
+how = "Visit the Microsoft App site and log in with your HCC email address and password."
+source = "https://www.howardcc.edu/student-life/student-handbook/student-policies/information-technology/"
+checked = 2026-12-31
+found_by = "script"

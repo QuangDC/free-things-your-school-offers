@@ -1,19 +1,20 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Augusta University
 
-**3 offers** · [School website](https://www.augusta.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/augusta-university.toml)
+**4 offers** · [School website](https://www.augusta.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/augusta-university.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 1
+## Software and subscriptions · 2
 
-[JMP](https://www.augusta.edu/it/software.php)
+[JMP](https://www.augusta.edu/it/software.php), [NVivo](https://www.augusta.edu/it/software.php)
 
 Details for each one are under its field below.
 
-## Science, maths and data · 1
+## Science, maths and data · 2
 
 - **[JMP](https://www.augusta.edu/it/software.php)**: Explore data and make statistical charts. *For: Students.* Also for: Business, economics and marketing. Checked 2026-12-30 ✅ 🤖
+- **[NVivo](https://www.augusta.edu/it/software.php)**: Qualitative data analysis software for text, audio, video and surveys. Listed for faculty and graduate students. Download from the IT software page after authentication. *For: AU faculty and graduate students.* Also for: Writing, languages, journalism and humanities. Checked 2026-12-31 ❔ 🤖
 
 ## Help with classes · 1
 

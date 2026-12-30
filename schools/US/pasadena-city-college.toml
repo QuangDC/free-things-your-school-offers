@@ -66,3 +66,25 @@ limits = "One copy per student, for use on a personal device; student status mus
 source = "https://pasadena.edu/business-administrative-services/its/free-windows-for-students.php"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "AppStream 2.0"
+category = "cloud"
+summary = "Remote virtual access to class software from any computer, no download needed."
+who = "PCC students"
+how = "Log in with your LancerPoint credentials, then pick a virtual stack from the catalog."
+limits = "Catalog varies; some programs are marked offline or on hold."
+source = "https://pasadena.edu/business-administrative-services/its/appstream.php"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "AutoCAD"
+category = "software"
+summary = "Computer-aided design (CAD) software for drawing and modelling."
+who = "PCC students (AppStream catalog)"
+how = "Open it from the AppStream 2.0 catalog; no download needed."
+limits = "Listed in catalog under 'Free Software for Your Class'; availability can change."
+source = "https://pasadena.edu/business-administrative-services/its/appstream.php"
+checked = 2026-12-31
+found_by = "script"

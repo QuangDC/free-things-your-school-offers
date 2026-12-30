@@ -48,3 +48,25 @@ how = "Log in with your University of Bath account."
 limits = "Provided for education use."
 source = "https://www.bath.ac.uk/campaigns/considering-the-cost-of-studying-at-university/"
 checked = 2026-12-30
+
+[[offers]]
+name = "EndNote"
+category = "software"
+summary = "Reference manager for organising citations and building bibliographies."
+who = "University of Bath students with a University account"
+how = "Sign in with your University account in Secure Downloads to install it on your personal laptop"
+limits = "Shows only what is available to your account"
+source = "https://www.bath.ac.uk/guides/getting-it-software"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "SPSS Statistics"
+category = "software"
+summary = "Statistics software for data analysis and hypothesis testing."
+who = "University of Bath students with a University account"
+how = "Sign in with your University account in Secure Downloads to install it on your personal laptop"
+limits = "Shows only what is available to your account"
+source = "https://www.bath.ac.uk/guides/getting-it-software"
+checked = 2026-12-31
+found_by = "script"

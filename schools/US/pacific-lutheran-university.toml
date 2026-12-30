@@ -38,3 +38,23 @@ limits = "Up to five personal computers, while attending PLU."
 source = "https://kb.plu.edu/software-licenses"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "SPSS Statistics"
+category = "software"
+summary = "Statistical analysis software for data analysis."
+who = "Any PLU faculty, staff and student"
+how = "Visit https://www.plu.edu/spss/ to download and license a copy"
+limits = "Includes SPSS Base, Advanced and Regression modules; personal machine"
+source = "https://kb.plu.edu/software-licenses"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Qualtrics"
+category = "cloud"
+summary = "Online survey and data analysis tool for research and feedback."
+who = "PLU students (site licence covers students)"
+source = "https://kb.plu.edu/software-licenses"
+checked = 2026-12-31
+found_by = "script"

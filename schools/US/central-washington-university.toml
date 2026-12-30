@@ -21,3 +21,35 @@ limits = "Only for personally-owned devices"
 source = "https://www.cwu.edu/about/offices/information-services/computer-support-services/computer-software/licensed-software-for-faculty-students.php"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "SPSS Statistics"
+category = "software"
+summary = "Statistics software for data analysis."
+who = "Faculty and students"
+how = "Submit a software request via TeamDynamics (link on the page)"
+limits = "Site licence; usable on CWU computers and personal computers"
+source = "https://www.cwu.edu/about/offices/information-services/computer-support-services/computer-software/licensed-software-for-faculty-students.php"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Azure Dev Tools for Teaching"
+category = "software"
+summary = "Developer tools and learning resources for coding and teaching."
+who = "Faculty and students with CWU accounts"
+how = "Sign in at azureforeducation.microsoft.com/devtools with your CWU account"
+limits = "For use on personal computers"
+source = "https://www.cwu.edu/about/offices/information-services/computer-support-services/computer-software/licensed-software-for-faculty-students.php"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Mathematica"
+category = "software"
+summary = "Technical computing system for math, modeling and visualization."
+who = "Faculty and students (page section heading)"
+how = "Use the Wolfram link on the page for your personal computer"
+source = "https://www.cwu.edu/about/offices/information-services/computer-support-services/computer-software/licensed-software-for-faculty-students.php"
+checked = 2026-12-31
+found_by = "script"

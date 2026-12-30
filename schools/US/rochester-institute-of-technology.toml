@@ -93,3 +93,14 @@ who = "Students and staff."
 source = "https://www.rit.edu/its/software-personal-computers"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "SAS"
+category = "software"
+summary = "Statistics and data analysis software suite under a campus site licence."
+who = "RIT faculty, staff and registered students"
+how = "Reach out to your system administrator for more information"
+limits = "Site licence covers SAS for Windows"
+source = "https://www.rit.edu/its/software-personal-computers"
+checked = 2026-12-31
+found_by = "script"

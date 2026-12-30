@@ -39,3 +39,13 @@ limits = "Infobase requires college single sign-on. Content covers software skil
 source = "https://www.sbc.edu/technology-services/resources/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "JMP"
+category = "software"
+summary = "Statistical software for visual data exploration and analysis."
+who = "Active SBC students, faculty and staff"
+how = "Email helpdesktickets@sbc.edu to submit a work order for a subscription."
+source = "https://www.sbc.edu/technology-services/resources/"
+checked = 2026-12-31
+found_by = "script"

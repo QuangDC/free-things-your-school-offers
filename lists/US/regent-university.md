@@ -1,13 +1,13 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Regent University
 
-**4 offers** · [School website](https://www.regent.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/regent-university.toml)
+**5 offers** · [School website](https://www.regent.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/regent-university.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 1
+## Software and subscriptions · 2
 
-[Microsoft 365](https://www.regent.edu/information-technology/)
+[Google Workspace](https://www.regent.edu/information-technology/), [Microsoft 365](https://www.regent.edu/information-technology/)
 
 Details for each one are under its field below.
 
@@ -26,3 +26,7 @@ Details for each one are under its field below.
 ## Health, counselling and gym · 1
 
 - **[Counselling](https://www.regent.edu/resources/student-resources/mental-health/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+
+## Everything else · 1
+
+- **[Google Workspace](https://www.regent.edu/information-technology/)**: Docs, calendar and limited Google Drive cloud storage for students. Limited Google Drive storage. Accounts not used for 5+ years may be deactivated and content deleted. Log in through the MyRegent Portal at my.regent.edu to reach Google Workspace features. *For: All Regent University students.* Checked 2026-12-31 ❔ 🤖

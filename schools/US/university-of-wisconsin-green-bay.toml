@@ -28,3 +28,13 @@ who = "UW-Green Bay students (also faculty and staff)"
 source = "https://www.uwgb.edu/it/student-resources/discounts/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "SPSS Statistics"
+category = "software"
+summary = "Advanced statistical analysis and machine learning software."
+who = "UW-Green Bay students"
+how = "Use the SPSS Download link on the page."
+source = "https://www.uwgb.edu/it/student-resources/discounts/"
+checked = 2026-12-31
+found_by = "script"

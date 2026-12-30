@@ -1,23 +1,29 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # University of Wyoming
 
-**9 offers** · [School website](https://www.uwyo.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/university-of-wyoming.toml)
+**12 offers** · [School website](https://www.uwyo.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/university-of-wyoming.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 4
+## Software and subscriptions · 7
 
-[ChemOffice Professional and Autodesk](https://www.uwyo.edu/software/), [Mathematica](https://www.uwyo.edu/software/students/), [Microsoft 365](https://www.uwyo.edu/software/students/), [New York Times All Access](https://www.uwyo.edu/news/2026/10/uw-libraries-upgrades-new-york-times-access-to-include-games-cooking-wirecutter-and-the-athletic.html)
+[Azure Dev Tools for Teaching](https://www.uwyo.edu/software/), [ChemOffice Professional and Autodesk](https://www.uwyo.edu/software/), [Mathematica](https://www.uwyo.edu/software/students/), [MATLAB](https://www.uwyo.edu/software/), [Microsoft 365](https://www.uwyo.edu/software/students/), [New York Times All Access](https://www.uwyo.edu/news/2026/10/uw-libraries-upgrades-new-york-times-access-to-include-games-cooking-wirecutter-and-the-athletic.html), [SAS](https://www.uwyo.edu/software/)
 
 Details for each one are under its field below.
 
-## Engineering and architecture · 1
+## Computing and IT · 1
+
+- **[Azure Dev Tools for Teaching](https://www.uwyo.edu/software/)**: Microsoft developer and design tools, software and cloud services for science and engineering courses. Only for instructional and research use, not administrative or commercial use. Create an account using the UW TeamDynamix article, then sign in to the Azure portal. *For: UW faculty and students.* Checked 2026-12-31 ✅ 🤖
+
+## Engineering and architecture · 2
 
 - **[ChemOffice Professional and Autodesk](https://www.uwyo.edu/software/)**: Chemistry drawing and analysis software plus Autodesk design tools, alongside Microsoft Office. Each product has its own sign-up steps. MATLAB and Simulink are also provided to all students. Follow the links in the student section of the campus software page. *For: University of Wyoming students.* Also for: Science, maths and data. Checked 2026-12-30 ✅
+- **[MATLAB](https://www.uwyo.edu/software/)**: Programming and maths software with Simulink, plus free MathWorks online training. Follow the download instructions on the University of Wyoming MATLAB Portal. *For: All students, educators and researchers.* Also for: Science, maths and data. Checked 2026-12-31 ✅ 🤖
 
-## Science, maths and data · 1
+## Science, maths and data · 2
 
 - **[Mathematica](https://www.uwyo.edu/software/students/)**: Maths and computation notebooks. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[SAS](https://www.uwyo.edu/software/)**: Statistical analysis software listed among the free software for UW students. Find it on the UW software page under Free Software for UW Students. *For: UW students.* Checked 2026-12-31 ✅ 🤖
 
 ## Writing, languages, journalism and humanities · 1
 

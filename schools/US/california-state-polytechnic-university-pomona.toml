@@ -31,3 +31,23 @@ how = "Enable the free Adobe CC license from the Account tab of the Bronco Accou
 source = "https://www.cpp.edu/it/software-list.shtml"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Bentley Products"
+category = "software"
+summary = "Engineering software from Bentley that the college gives to its students for free."
+who = "College of Engineering students and faculty"
+source = "https://www.cpp.edu/it/software-list.shtml"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Fusion"
+category = "software"
+summary = "Screen reader and magnifier suite (JAWS and ZoomText) in one package."
+who = "Anyone with a current CPP email address"
+how = "Install with your CPP email on up to two personal devices."
+limits = "Up to two personal devices."
+source = "https://www.cpp.edu/it/software-list.shtml"
+checked = 2026-12-31
+found_by = "script"

@@ -19,3 +19,13 @@ who = "Students."
 source = "https://www.saintleo.edu/student-experience/support/department-of-information-technology"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Zoom"
+category = "cloud"
+summary = "Video meetings and virtual classes on a school-provided Zoom account."
+who = "Students"
+how = "Visit saintleo.zoom.us and click Sign In to create the account."
+source = "https://www.saintleo.edu/student-experience/support/department-of-information-technology/new-student"
+checked = 2026-12-31
+found_by = "script"

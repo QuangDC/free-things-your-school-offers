@@ -100,3 +100,46 @@ how = "Register through the link in the UNSW article to activate a subscription.
 limits = "Digital titles only, not print."
 source = "https://www.unsw.edu.au/newsroom/news/2026/09/unsw-students-and-staff-have-unlimited-access-to-the-australian"
 checked = 2026-12-30
+
+[[offers]]
+name = "LabVIEW"
+category = "software"
+summary = "Graphical programming tool for data analysis, hardware and custom interfaces."
+who = "UNSW students with a zID login"
+how = "Download with zID and password. Get a licence key from Software licensing for students."
+limits = "Personal or unmanaged devices need a licence key."
+source = "https://www.unsw.edu.au/myit/services/software-applications/software-study"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "ArcGIS Pro"
+category = "software"
+summary = "Mapping software to create, manage, share and analyse spatial data."
+who = "UNSW students enrolled in listed geography, GIS and built environment courses"
+how = "Available to students enrolled in one of the courses listed on the page."
+limits = "Only for students enrolled in one of the listed courses."
+source = "https://www.unsw.edu.au/myit/services/software-applications/software-study"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Gartner"
+category = "cloud"
+summary = "Online research on technology trends, market leaders and IT strategy."
+who = "UNSW students"
+how = "Sign in with the Gartner login link on the UNSW software page (Campus Access Program)."
+source = "https://www.unsw.edu.au/myit/services/software-applications/software-study"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "ChatGPT Edu"
+category = "ai"
+summary = "UNSW's managed ChatGPT workspace for study and learning support."
+who = "UNSW students and HDR candidates"
+how = "Open MyApps, select UNSW ChatGPT Edu, and sign in with your zID@ad.unsw.edu.au email."
+limits = "Do not enter assessment answers or personal, confidential or sensitive data."
+source = "https://www.unsw.edu.au/myit/services/software-applications/using-chat-gpt"
+checked = 2026-12-31
+found_by = "script"

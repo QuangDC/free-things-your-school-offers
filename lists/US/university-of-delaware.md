@@ -1,19 +1,27 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # University of Delaware
 
-**5 offers** · [School website](https://www.udel.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/university-of-delaware.toml)
+**7 offers** · [School website](https://www.udel.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/university-of-delaware.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 3
+## Software and subscriptions · 5
 
-[TimelyCare](https://www.udel.edu/students/health-wellbeing/mental-health/timelycare/), [UDeploy course software](https://www.udel.edu/home/it/ask-it/for-students/), [Zoom Pro account](https://www.udel.edu/home/it/ask-it/for-students/)
+[LinkedIn Learning](https://www.udel.edu/content/udel/en/home/it/ask-it/for-students/technology-resources), [Qualtrics](https://www.udel.edu/content/udel/en/home/it/ask-it/for-students/technology-resources), [TimelyCare](https://www.udel.edu/students/health-wellbeing/mental-health/timelycare/), [UDeploy course software](https://www.udel.edu/home/it/ask-it/for-students/), [Zoom Pro account](https://www.udel.edu/home/it/ask-it/for-students/)
 
 Details for each one are under its field below.
 
 ## Design, art, film and media · 1
 
 - **[Camera and equipment loans](https://library.udel.edu/equipment/)**: Borrow equipment such as cameras, projectors or calculators. *For: Students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
+
+## Science, maths and data · 1
+
+- **[Qualtrics](https://www.udel.edu/content/udel/en/home/it/ask-it/for-students/technology-resources)**: Web tool for creating surveys and forms and collecting data. Needed only when your instructor asks for it. Create an account by logging in at delaware.qualtrics.com. *For: UD students when a course requires it.* Also for: Business, economics and marketing. Checked 2026-12-31 ❔ 🤖
+
+## Business, economics and marketing · 1
+
+- **[LinkedIn Learning](https://www.udel.edu/content/udel/en/home/it/ask-it/for-students/technology-resources)**: Online library of instructional videos on business, software, technology and creative skills. Log in to LinkedIn Learning and create an account the first time you use it. *For: All UD faculty, staff and students.* Also for: Help with classes, Finding a job. Checked 2026-12-31 ❔ 🤖
 
 ## Papers, notes and storage · 2
 

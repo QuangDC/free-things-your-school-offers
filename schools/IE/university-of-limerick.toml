@@ -48,3 +48,14 @@ limits = "One peer tutoring booking at a time. Cancel at least two hours ahead. 
 source = "https://ul.ie/regional-writing-centre/faqs"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "SPSS Statistics"
+category = "software"
+summary = "Statistical analysis software that students can install on personal devices."
+who = "UL students and staff, including home use on personal devices"
+how = "Download the latest SPSS software via Topdesk; renew the licence code there."
+limits = "Use is subject to the vendor's terms and conditions."
+source = "https://www.ul.ie/itd/student-it-services/software-for-students"
+checked = 2026-12-31
+found_by = "script"

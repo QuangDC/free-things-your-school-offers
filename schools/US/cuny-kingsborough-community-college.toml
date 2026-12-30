@@ -46,3 +46,35 @@ who = "Students."
 source = "https://www.kbcc.cuny.edu/its/services.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "MATLAB"
+category = "software"
+summary = "Math software for programming, data analysis, visualization and numeric computation."
+who = "Students, faculty and staff (CUNY site licence)"
+how = "Contact your campus site licence coordinator to obtain it."
+limits = "Campus and home use. Home use is not allowed for Adobe, ESRI or SPSS, which are listed separately."
+source = "https://www.kbcc.cuny.edu/its/services.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Wolfram Mathematica"
+category = "software"
+summary = "Software for algorithmic computation, interactive math work, plots and simulations."
+who = "Students, faculty and staff (CUNY site licence)"
+how = "Contact your campus site licence coordinator to obtain it."
+limits = "Campus and home use under the CUNY site licence."
+source = "https://www.kbcc.cuny.edu/its/services.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "RefWorks"
+category = "cloud"
+summary = "Online tool to manage research sources, write, share and generate citations and bibliographies."
+who = "Students, faculty and staff (CUNY site licence)"
+how = "Contact your campus site licence coordinator to obtain it."
+source = "https://www.kbcc.cuny.edu/its/services.html"
+checked = 2026-12-31
+found_by = "script"

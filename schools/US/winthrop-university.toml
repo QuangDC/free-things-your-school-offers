@@ -37,3 +37,14 @@ who = "Students."
 source = "https://www.winthrop.edu/technology/student-laptops.aspx"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Adobe Creative Suite"
+category = "software"
+summary = "Adobe creative apps such as Photoshop and Premiere Pro."
+who = "Students enrolled in courses that require Adobe software"
+how = "Contact your instructor about the software you need"
+limits = "Only for courses that require Adobe software"
+source = "https://www.winthrop.edu/technology/student-laptops.aspx"
+checked = 2026-12-31
+found_by = "script"

@@ -68,3 +68,23 @@ limits = "Individual short-term counseling is up to 6 sessions per semester"
 source = "https://www.utsa.edu/students/wellbeing/services/counseling.html"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "EndNote"
+category = "software"
+summary = "Reference software to organize references, make bibliographies and cite while writing."
+who = "UTSA students"
+how = "Log in and download the Mac or Windows version from the page"
+source = "https://www.utsa.edu/techsolutions/students/software/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Adobe Express"
+category = "cloud"
+summary = "Web and app tool for quick graphics, videos, web pages and other content."
+who = "UTSA students"
+how = "Activate your Adobe Access (steps on the page)"
+source = "https://www.utsa.edu/techsolutions/students/software/"
+checked = 2026-12-31
+found_by = "script"

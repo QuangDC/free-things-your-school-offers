@@ -28,3 +28,13 @@ who = "All Swarthmore students"
 source = "https://blogs.swarthmore.edu/its/category/software/adobe-creative-cloud-suite/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "LinkedIn Learning"
+category = "cloud"
+summary = "Online video courses on many software tools, skills and life topics."
+who = "Faculty, staff and students"
+how = "Use the site license; students can take courses through the college."
+source = "https://blogs.swarthmore.edu/its/2024/04/04/dont-waste-time-teaching-software/"
+checked = 2026-12-31
+found_by = "script"

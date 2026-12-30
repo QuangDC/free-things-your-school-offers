@@ -37,3 +37,24 @@ who = "Students and staff."
 source = "https://lib.conestogac.on.ca/grammarly"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Bluebeam Revu"
+category = "software"
+summary = "PDF software for marking up, reviewing and editing documents."
+who = "Conestoga students"
+how = "Request a free subscription on Bluebeam's academic page with your Conestoga email, then download Revu"
+limits = "Approval can take up to a week or more"
+source = "https://it.conestogac.on.ca/downloads"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "QuickBooks Online"
+category = "software"
+summary = "Online accounting software for bookkeeping and business records."
+who = "Conestoga students"
+how = "Register for a free license through Intuit's education program student page"
+source = "https://it.conestogac.on.ca/downloads"
+checked = 2026-12-31
+found_by = "script"

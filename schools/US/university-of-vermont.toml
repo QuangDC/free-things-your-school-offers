@@ -20,3 +20,13 @@ how = "Sign in to Microsoft 365 with your UVM NetID."
 limits = "Up to 5 computers, 5 tablets and 5 mobile devices."
 source = "https://www.uvm.edu/it/it-software"
 checked = 2026-12-30
+
+[[offers]]
+name = "Qualtrics"
+category = "cloud"
+summary = "Online survey tool for building surveys and collecting responses."
+who = "Current faculty, staff, students and temporary employees"
+how = "Listed on the UVM recommended software page under Surveys."
+source = "https://www.uvm.edu/it/recommended-software"
+checked = 2026-12-31
+found_by = "script"
