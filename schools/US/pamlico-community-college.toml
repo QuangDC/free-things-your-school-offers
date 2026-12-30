@@ -28,3 +28,12 @@ who = "Students."
 source = "https://pamlicocc.edu/student-resources/advising-counseling/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Career Concourse career planning tool"
+category = "career"
+summary = "Online career planning tool the college offers to help students plan their next career step."
+who = "Pamlico Community College students"
+source = "https://pamlicocc.edu/career-services/"
+checked = 2026-12-31
+found_by = "script"

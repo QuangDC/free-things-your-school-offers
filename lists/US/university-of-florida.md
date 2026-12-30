@@ -1,13 +1,13 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # University of Florida
 
-**7 offers** · [School website](https://www.ufl.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/university-of-florida.toml)
+**9 offers** · [School website](https://www.ufl.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/university-of-florida.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 1
+## Software and subscriptions · 3
 
-[LinkedIn Learning](https://it.ufl.edu/training/linkedin/)
+[LinkedIn Learning](https://it.ufl.edu/training/linkedin/), [Microsoft 365](https://it.ufl.edu/services/for-students/), [UFApps software collection](https://it.ufl.edu/services/for-students/)
 
 Details for each one are under its field below.
 
@@ -18,6 +18,10 @@ Details for each one are under its field below.
 ## Business, economics and marketing · 1
 
 - **[LinkedIn Learning](https://it.ufl.edu/training/linkedin/)**: Online video courses on business, software and creative skills. *For: Students and staff.* Also for: Help with classes, Finding a job. Checked 2026-12-30 ✅ 🤖
+
+## Papers, notes and storage · 1
+
+- **[Microsoft 365](https://it.ufl.edu/services/for-students/)**: Microsoft Office 365 ProPlus apps, provided free to UF students. Up to five free copies. *For: UF students.* Checked 2026-12-31 ✅ 🤖
 
 ## Printing · 1
 
@@ -35,3 +39,7 @@ Details for each one are under its field below.
 
 - **[Free notary service](https://studentlegalservices.ufl.edu/services/)**: Get documents notarized in person or remotely. Some documents are refused, including I-20s, and very long ones may carry a fee. Walk in on a weekday with government-issued ID, or email the office for a remote session. *For: Registered UF students with a valid Gator1 ID.* Checked 2026-12-30 ✅
 - **[Student Legal Services](https://studentlegalservices.ufl.edu/eligibility-rules/)**: Advice and representation from attorneys, with no attorney's fees. Tied to a student fee; you pay court costs, and disputes with the university are excluded. Complete the client intake form on the Student Legal Services website. *For: Students registered for at least six credits who pay Activity and Service Fees, or finishing a degree.* Checked 2026-12-30 ✅
+
+## Everything else · 1
+
+- **[UFApps software collection](https://it.ufl.edu/services/for-students/)**: Over 180 free software applications for UF students and faculty. Requires active GatorLink credentials. *For: Students and faculty with active GatorLink credentials.* Checked 2026-12-31 ✅ 🤖

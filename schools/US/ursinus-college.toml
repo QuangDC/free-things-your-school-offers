@@ -28,3 +28,13 @@ who = "Students."
 source = "https://www.ursinus.edu/offices/wellness-center/counseling/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office that Ursinus students can install on their own computers."
+who = "Ursinus students"
+how = "Install it on your own device"
+source = "https://www.ursinus.edu/offices/information-technology/technology-services-support/computers-and-software/student-laptop-recommendations/"
+checked = 2026-12-31
+found_by = "script"

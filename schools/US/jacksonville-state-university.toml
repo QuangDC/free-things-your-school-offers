@@ -37,3 +37,14 @@ who = "Students and staff."
 source = "https://www.jsu.edu/it/linkedin-learning/index.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Jax Transit bus service"
+category = "transport"
+summary = "Campus bus service run by JSU on three fixed routes: Red (west campus), Blue (east campus) and Gold (off-campus)."
+who = "Currently enrolled JSU students, faculty and staff only; not open to the public"
+how = "Ride any Jax Transit route (Red, Blue or Gold) during service hours"
+limits = "Fixed routes only. Daytime service Monday to Thursday 7:00 am to 8:00 pm and Friday 7:00 am to 4:30 pm."
+source = "https://www.jsu.edu/transit/bus/index.html"
+checked = 2026-12-31
+found_by = "script"

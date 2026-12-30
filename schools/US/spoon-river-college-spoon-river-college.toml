@@ -19,3 +19,13 @@ who = "Students."
 source = "https://www.src.edu/student-services/counseling-and-mental-health-support"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "TRIO Student Support Services"
+category = "other"
+summary = "Federal TRIO program offering tutoring, advising, transfer help, and borrowable learning aids. The college says there is no cost to the student."
+who = "Credit students meeting TRIO rules: first-generation, income-eligible, or with a documented disability on file"
+limits = "Must be enrolled in credit courses working toward a degree or certificate; intake interview required"
+source = "https://www.src.edu/student-services/trio-student-support-services"
+checked = 2026-12-31
+found_by = "script"

@@ -1,22 +1,27 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # University of Galway (Spéir)
 
-**7 offers** · [School website](https://www.universityofgalway.ie) · [All schools in Ireland](../IE.md) · [Edit this school](../../schools/IE/university-of-galway.toml)
+**9 offers** · [School website](https://www.universityofgalway.ie) · [All schools in Ireland](../IE.md) · [Edit this school](../../schools/IE/university-of-galway.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 1
+## Software and subscriptions · 3
 
-[Microsoft 365 Copilot](https://www.universityofgalway.ie/copilot/)
+[Autodesk student software](https://www.universityofgalway.ie/information-solutions-services/services-for-students/software/), [Azure Dev Tools for Teaching](https://www.universityofgalway.ie/information-solutions-services/services-for-students/software/), [Microsoft 365 Copilot](https://www.universityofgalway.ie/copilot/)
 
 Details for each one are under its field below.
+
+## Computing and IT · 1
+
+- **[Azure Dev Tools for Teaching](https://www.universityofgalway.ie/information-solutions-services/services-for-students/software/)**: Free Microsoft developer and software tools through Azure Dev Tools for Teaching. Subject to the Academic Licensing Agreement; the software list changes over time. Sign up on the ADT4T site with your university account. *For: Students with a university account.* Checked 2026-12-31 ✅ 🤖
 
 ## Design, art, film and media · 1
 
 - **[Camera and equipment loans](https://library.universityofgalway.ie/studying/makerspace/)**: Borrow equipment such as cameras, projectors or calculators. *For: Students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ✅ 🤖
 
-## Engineering and architecture · 1
+## Engineering and architecture · 2
 
+- **[Autodesk student software](https://www.universityofgalway.ie/information-solutions-services/services-for-students/software/)**: Free student versions of Autodesk design and engineering software. *For: Students of the University of Galway.* Checked 2026-12-31 ✅ 🤖
 - **[Makerspace and 3D printing](https://library.universityofgalway.ie/studying/makerspace/)**: Use of a makerspace or 3D printers. *For: Students and staff.* Also for: Laptops and equipment to borrow, Printing. Checked 2026-12-30 ✅ 🤖
 
 ## Papers, notes and storage · 1

@@ -37,3 +37,13 @@ who = "Students."
 source = "https://www.greensboro.edu/library/collection-development-plan/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Library printing, copying and scanning"
+category = "printing"
+summary = "Students can copy, print and scan at the library machines on the Main Floor at no cost."
+who = "Greensboro College students"
+how = "Use the copy, print and scan machines on the Main Floor of the James Addison Jones Library."
+source = "https://www.greensboro.edu/library/"
+checked = 2026-12-31
+found_by = "script"

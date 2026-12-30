@@ -19,3 +19,13 @@ who = "Students."
 source = "https://www.shawu.edu/student-life/health-wellness/counseling-services/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Tutoring and coaching"
+category = "learning"
+summary = "Free tutoring and coaching in writing, math, science and other subjects, run by the Academic Support Center."
+who = "Shaw University students"
+how = "Contact the Academic Support Center or book through Upswing"
+source = "https://www.shawu.edu/academics/academic-support-center/"
+checked = 2026-12-31
+found_by = "script"

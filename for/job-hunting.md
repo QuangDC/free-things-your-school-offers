@@ -3,22 +3,25 @@
 
 **Good for:** Clothes for the interview, photos, skills for your CV.
 
-205 offers · 194 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+291 offers · 268 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
 - [Interview Cake](https://education.github.com/pack): Practice for programming job interviews.
 
-## United States · 161 schools
+## United States · 227 schools
 
+- **Adelphi University**: [LinkedIn Learning video courses](https://www.adelphi.edu/it-services/linkedin-learning/) 🤖
 - **Alabama A&M University**: [Career closet](https://www.aamu.edu/campus-life/student-activities/multicultural-affairs/career-closet.html) 🤖
 - **Alfred University**: [Career closet](https://www.alfred.edu/student-life/career-development-center/) 🤖
 - **Alvernia University**: [Career closet](https://www.alvernia.edu/current-students/solar-culture-care/alvernia-university-career-closet) 🤖
 - **Anderson University**: [Career closet](https://andersonuniversity.edu/resources/center-for-career-development-old/career-closet/) 🤖
+- **Arcadia University**: [LinkedIn Learning courses](https://www.arcadia.edu/library/library-support-teaching-learning-and-research/ebooks-streaming-media-and-more) 🤖
 - **Arizona Western College**: [Career closet](https://www.azwestern.edu/student-life/the-cubby) 🤖
 - **Arkansas State University - Mountain Home**: [Career closet](https://asumh.edu/student-perks-support/business-boutique/) 🤖
 - **Arkansas Tech University**: [Career closet](https://www.atu.edu/career/careercloset.php) 🤖
 - **Ashland University**: [Career closet](https://www.ashland.edu/student-resources) 🤖
+- **Assumption University**: [LinkedIn Learning courses](https://career.assumption.edu/career-development-and-internship-center-vision-mission/) 🤖
 - **Atlanta Technical College**: [LinkedIn Learning](https://www.atlantatech.edu/online-learning-opportunities-at-atlanta-technical-college/) 🤖
 - **Auburn University at Montgomery**: [Career closet](https://www.aum.edu/career-development-center/student-career-services/curtiss-career-closet/) 🤖
 - **Avila University**: [Career closet](https://www.avila.edu/career-services/career-closet/) 🤖
@@ -27,27 +30,35 @@
 - **Blue Ridge Community College (brcc.edu)**: [Career closet](https://www.brcc.edu/student/student-support-services/career-services/career-closet-3/) 🤖
 - **Boise State University**: [Atkins Law Career Closet](https://www.boisestate.edu/cobe-careers/career-closet/)
 - **Boston College**: [LinkedIn Learning](https://www.bc.edu/bc-web/offices/its/support/teaching-learning//linkedin-learning.html) 🤖
+- **Bowdoin College**: [LinkedIn Learning](https://www.bowdoin.edu/cxd/careers/business.html) 🤖
+- **Brigham Young University**: [LinkedIn Learning](https://www.cloud.byu.edu/training) 🤖
 - **Bristol Community College**: [Career closet](https://bristolcc.edu/studentservices/resources/careerservices/careerreadinessclothingcloset.html) 🤖
 - **Bucknell University**: [LinkedIn Learning](https://bucknell.teamdynamix.com/TDClient/40/IT/KB/Category/10/Software-Services) 🤖
 - **Calhoun Community College**: [Career closet](https://calhoun.edu/student-resources/career-services/) 🤖
+- **California State University**: [LinkedIn Learning courses](https://careercenter.csueastbay.edu/linkedin-learning/) 🤖
 - **California State University, Long Beach**: [LinkedIn Learning](https://www.csulb.edu/academic-technology-services/academic-technology-resources-for-students)
 - **California State University, San Bernardino**: [Career closet](https://www.csusb.edu/career-center/students/career-resources/career-clothing-resources) 🤖
 - **California State University, San Marcos**: [Career closet](https://www.csusm.edu/careers/signature_programs/suitup.html) 🤖
+- **Carroll University**: [Orange Thread campus boutique](https://www.carrollu.edu/campus-student-life/orange-thread/) 🤖
 - **Carson-Newman University**: [Career closet](https://www.cn.edu/student-success/the-store/) 🤖
 - **Carteret Community College**: [Career closet](https://carteret.edu/dress-for-success-carteret-ccs-professional-attire-closet/) 🤖
 - **Carthage College**: [LinkedIn Learning](https://www.carthage.edu/academics/library/computer-technology-services/student-software/) 🤖
+- **Central Virginia Community College**: [Career assessment and major finder](https://centralvirginia.edu/career-services) 🤖
 - **Central Washington University**: [Career closet](https://www.cwu.edu/student-life/student-support/index.php) 🤖
 - **Centre College**: [LinkedIn Learning](https://careers.centre.edu/resources/linkedin-learning/) 🤖
 - **Cerro Coso Community College**: [LinkedIn Learning](https://www.cerrocoso.edu/services-and-resources/career-center/linkedin-learning-for-students.html) 🤖
 - **Claremont McKenna College**: [LinkedIn Learning](https://its.cmc.edu/solutions/platforms/linkedin-learning.html) 🤖
 - **Clark State College**: [Career closet](https://www.clarkstate.edu/student-life/student-supports/basic-needs/) 🤖
+- **College of Charleston**: [LinkedIn Learning courses](https://charleston.edu/career-center/students.php) 🤖
 - **Colorado State University**: [LinkedIn Learning](https://ascsu.colostate.edu/on-campus-benefits/)
+- **Community College of Allegheny County**: [LinkedIn Learning course catalog](https://helpcenter.ccac.edu/121164-linkedin-learning/accessing-linkedin-learning) 🤖
+- **Connecticut College**: [LinkedIn Learning](https://www.conncoll.edu/library-information-technology/instructional-technology/technologies-for-teaching-and-learning/linkedin-learning/) 🤖
 - **Contra Costa College**: [Career Closet](https://www.contracosta.edu/student-support/career-services/career-closet/)
 - **CUNY Brooklyn College**: [LinkedIn Learning](https://students.brooklyn.edu/article-categories/linkedin-learning/) 🤖
 - **CUNY College of Staten Island**: [LinkedIn Learning](https://www.csi.cuny.edu/online-resources/linkedin-learning/linkedin-learning-faqs) 🤖
 - **CUNY York College**: [LinkedIn Learning](https://www.york.cuny.edu/ctlet/teaching-and-learning-tools/linkedin-learning) 🤖
 - **Dakota State University**: [Career closet](https://dsu.edu/student-life/career-professional-development/) 🤖
-- **Dallas College**: [Clothing closets](https://www.dallascollege.edu/resources/student-care-network/clothing/)
+- **Dallas College**: [Clothing closets](https://www.dallascollege.edu/resources/student-care-network/clothing/), [Microsoft and LinkedIn Learning courses](https://www.dallascollege.edu/online-learning/career-training/) 🤖
 - **Dalton State College**: [Career closet](https://www.daltonstate.edu/campus_life/the-nest/career-closet/) 🤖
 - **Del Mar College**: [Career closet](https://www.delmar.edu/offices/engage/basic-needs-resources.html) 🤖
 - **Delgado Community College**: [LinkedIn Learning](https://www.dcc.edu/linkedin-learning/default.aspx) 🤖
@@ -55,40 +66,56 @@
 - **DePaul University**: [LinkedIn Learning](https://offices.depaul.edu/information-services/getting-started/Pages/free-software-current-students.aspx) 🤖
 - **DePauw University**: [LinkedIn Learning](https://kb.depauw.edu/?page_id=14713) 🤖
 - **Diablo Valley College**: [Career closet](https://www.dvc.edu/student-services/career-services/career-closet) 🤖
+- **Dominican University**: [LinkedIn Learning training videos](https://www.dom.edu/information-technology/software) 🤖
 - **Eastern Arizona College**: [LinkedIn Learning](https://eac.edu/linkedin-learning/) 🤖
 - **Emporia State University**: [Career closet](https://www.emporia.edu/teachers-college/services-resources-centers/corkys-career-closet/) 🤖
 - **Fayetteville State University**: [Career closet](https://www.uncfsu.edu/fsus-mycareercloset-partnership-helps-broncos-dress-for-success) 🤖
+- **Florida State University**: [LinkedIn Learning](https://its.fsu.edu/node/12716) 🤖
 - **Fox Valley Technical College**: [LinkedIn Learning](https://library.fvtc.edu/DatabaseHelp/LIL) 🤖
+- **Franklin Pierce University**: [LinkedIn Learning course access](https://franklinpierce.edu/academics/colleges-centers/ctl/LinkedInLearning%20at%20FPU.html) 🤖
 - **Galveston College**: [Career closet](https://gc.edu/students/campus-resources/Professional-clothing.php) 🤖
-- **George C Wallace State Community College-Hanceville**: [Career closet](https://www.wallacestate.edu/student-resources.html) 🤖
+- **George C Wallace State Community College-Hanceville**: [Career closet](https://www.wallacestate.edu/student-resources.html) 🤖, [Work Wardrobe professional clothing](https://wallacestate.edu/student-resources.html) 🤖
 - **Georgetown University**: [LinkedIn Learning](https://library.georgetown.edu/linkedin-learning) 🤖
 - **Georgia College & State University**: [LinkedIn Learning](https://www.gcsu.edu/technology/student-technology-resources) 🤖
+- **Georgia Gwinnett College**: [LinkedIn Learning](https://itservices.ggc.edu/software-and-online-services/linkedin-learning/) 🤖
 - **Georgia Institute of Technology**: [Campus Closet](https://grad.gatech.edu/discounts-and-perks-grad-students)
+- **Georgia State University**: [LinkedIn Learning](https://sites.gsu.edu/assignmedia/?p=1293) 🤖
+- **Golden Gate University**: [Career services](https://ggu.edu/student-services/student-resources/) 🤖
 - **Goldey-Beacom College**: [Career closet](https://www.gbc.edu/student-life/community-service/) 🤖
+- **Green River College**: [LinkedIn Learning for students](https://libguides.greenriver.edu/logon/lynda) 🤖
 - **Greensboro College**: [LinkedIn Learning](https://www.greensboro.edu/academics/student-success/career-personal-development/linkedin-learning/) 🤖
 - **Grinnell College**: [LinkedIn Learning](https://www.grinnell.edu/about/leadership/offices-services/its/access-linkedin-learning) 🤖
 - **Hagerstown Community College**: [Career Closet Pop-Up Shop](https://www.hagerstowncc.edu/careercloset)
-- **Heartland Community College**: [Big Interview](https://www.heartland.edu/careerCenter/students.html) 🤖
+- **Haywood Community College**: [Career services and coaching](https://www.haywood.edu/career-services/index.php) 🤖
+- **Heartland Community College**: [Big Interview](https://www.heartland.edu/careerCenter/students.html) 🤖, [LinkedIn Learning](https://www.heartland.edu/success/) 🤖
 - **Hudson County Community College**: [Career Closet](https://www.hccc.edu/student-success/personal-support/hudsonhelps/career-closet.html)
 - **Huntingdon College**: [Career closet](https://www.huntingdon.edu/ccv-expands-career-closet/) 🤖
-- **Imperial Valley College**: [Career closet](https://www.imperial.edu/student-support/career-services-center/students-resources/professional-clothing-closet.html) 🤖
+- **Imperial Valley College**: [Career closet](https://www.imperial.edu/student-support/career-services-center/students-resources/professional-clothing-closet.html) 🤖, [VitaNavis career assessment](https://www.imperial.edu/student-support/career-services-center/students-resources/find-a-major-or-career-that-interests-you.html) 🤖
 - **Indian Hills Community College**: [LinkedIn Learning](https://indianhills.edu/online/linkedinlearning.php) 🤖
+- **Indiana University Indianapolis**: [LinkedIn Learning](https://luddy.indianapolis.iu.edu/student-portal/career-services/career-prep/linkedin-learning.html) 🤖
 - **Irvine Valley College**: [Career closet](https://www.ivc.edu/the-spot) 🤖
+- **Ithaca College**: [LinkedIn Learning](https://help.ithaca.edu/TDClient/34/Portal/KB/Article/535/Setting-up-Your-Linkedin-Learning-Account) 🤖
 - **Jacksonville State University**: [LinkedIn Learning](https://www.jsu.edu/it/linkedin-learning/index.html) 🤖
 - **James A Rhodes State College**: [Career closet](https://www.rhodesstate.edu/student-engagement-and-first-year-programs/the-shop/) 🤖
 - **Jamestown Community College**: [J. Hawk Career Closet](https://www.sunyjcc.edu/support/career-services/closet), [LinkedIn Learning](https://www.sunyjcc.edu/support/career-services/toolkit) 🤖
 - **Kaskaskia College**: [Career closet](https://www.kaskaskia.edu/campus-life/clubs--organizations/) 🤖
+- **Lakeshore College**: [StudentSHARE Closet clothing](https://lakeshore.edu/career-employment-services) 🤖
 - **Lamar State College Orange**: [Career closet](https://www.lsco.edu/student-life/resources-support/gator-food-pantry-clothing-closet.php) 🤖
 - **Laramie County Community College**: [Career closet](https://www.lccc.wy.edu/life/clothingBank.aspx) 🤖
 - **Lawson State Community College**: [Career closet](https://www.lawsonstate.edu/current_students/student_resources.aspx) 🤖
 - **Lewis-Clark State College**: [Career closet](https://www.lcsc.edu/student-employment/support-the-career-closet) 🤖
 - **Lindenwood University**: [LinkedIn Learning](https://www.lindenwood.edu/information-technology/it-applications/linkedin-learning/) 🤖
 - **Loyola Marymount University**: [LinkedIn Learning](https://careers.lmu.edu/) 🤖
+- **Madison Area Technical College**: [LinkedIn Learning online courses](https://libguides.madisoncollege.edu/LiL) 🤖
 - **Mansfield University of Pennsylvania**: [LinkedIn Learning](https://www.commonwealthu.edu/offices-directory/commonwealth-academic-technology-support-center/linkedin-learning) 🤖
 - **Marist University**: [Career closet](https://www.marist.edu/academic-resources/alc) 🤖
+- **Maryville University**: [LinkedIn Learning for online undergraduates](https://online.maryville.edu/?p=36191) 🤖
+- **Merced College**: [Eureka career and major matching tool](https://www.mccd.edu/student-support/transfer-careers/career-center/) 🤖
+- **Merritt College**: [Career Center services](https://merritt.edu/career-center) 🤖
 - **Metropolitan State College of Denver**: [Career closet](https://www.msudenver.edu/veterans/) 🤖
 - **Miami Dade College**: [Career closet](https://www.mdc.edu/padron/student-life.aspx) 🤖
 - **Minnesota State University, Mankato**: [LinkedIn Learning](https://services.mnsu.edu/TDClient/30/Portal/KB/Article/1128/Getting-Started-with-Technology-for-Students-Tech-Guide)
+- **Mississippi State University**: [LinkedIn Learning](https://www.linkedinlearning.msstate.edu/) 🤖
 - **Missouri State University**: [LinkedIn Learning](https://www.missouristate.edu/Human/linkedin-learning.htm)
 - **Montana State University**: [Career closet](https://www.montana.edu/studentsuccess/careers/career-ready/bobcat-career-closet.html) 🤖
 - **Montclair State University**: [Career closet](https://www.montclair.edu/campus-life/you-belong) 🤖
@@ -96,6 +123,7 @@
 - **Nashville State Community College**: [Career closet](https://www.nscc.edu/student-experience/welcome.php) 🤖
 - **Nebraska Wesleyan University**: [Career closet](https://www.nebrwesleyan.edu/inside-nwu/career-center/students-and-alumni/nwu-career-closet) 🤖
 - **New Jersey Institute of Technology**: [Career closet](https://www.njit.edu/foodpantry/careercloset) 🤖
+- **New Mexico State University**: [LinkedIn Learning](https://li.nmsu.edu/) 🤖
 - **New York Institute of Technology**: [LinkedIn Learning](https://www.nyit.edu/about/offices/academic-affairs/forms-and-resources/linkedin-learning/) 🤖
 - **NHTI-Concord's Community College**: [Career closet](https://lynx.nhti.edu/student-services/wellness-resources/lynx-pantry-and-lynx-closet/) 🤖
 - **North Carolina Agricultural and Technical State University**: [Aggie Rack professional clothing closet](https://www.ncat.edu/campus-life/student-affairs/aggie-source/aggie-rack.php), [LinkedIn Learning](https://hub.ncat.edu/administration/its/ittd/facilities-lab-reservation.php) 🤖
@@ -105,21 +133,28 @@
 - **Northern Illinois University**: [Huskie Closet](https://www.niu.edu/student-assistance/care-support/resource-toolkit.shtml)
 - **Northwest State Community College**: [Career closet](https://northweststate.edu/student-resources/) 🤖
 - **Northwestern State University**: [Big Interview](https://www.nsula.edu/student-resources/career-center/) 🤖
+- **Nova Southeastern University**: [LinkedIn Learning](https://libguides.nova.edu/LinkedIn) 🤖
 - **Ohio Northern University**: [Career closet](https://www.onu.edu/student-life/polar-career-center) 🤖
 - **Oregon State University**: [LinkedIn Learning](https://technology.oregonstate.edu/software/linkedin-learning)
 - **Owens Community College**: [Career closet](https://www.owens.edu/student-support-campus-life/student-services/career-transfer/) 🤖
-- **Pennsylvania State University**: [Free clothing and professional attire closets](https://studentaffairs.psu.edu/support-safety/care-concern/basic-needs)
-- **Porterville College**: [Career closet](https://www.portervillecollege.edu/student-services/basic-needs-center/index.html) 🤖
+- **Pace University**: [LinkedIn Learning](https://www.pace.edu/its/it-services/teaching-and-learning) 🤖
+- **Pamlico Community College**: [Career Concourse career planning tool](https://pamlicocc.edu/career-services/) 🤖
+- **Parkland College**: [LinkedIn Learning courses](https://www.parkland.edu/Main/About-Parkland/Administration/Dean-of-Students/Student-Handbook/Technology) 🤖
+- **Pennsylvania State University**: [Free clothing and professional attire closets](https://studentaffairs.psu.edu/support-safety/care-concern/basic-needs), [LinkedIn Learning access](https://www.it.psu.edu/services/linkedin-learning/) 🤖
+- **Porterville College**: [Career closet](https://www.portervillecollege.edu/student-services/basic-needs-center/index.html) 🤖, [LinkedIn Learning course access](https://www.portervillecollege.edu/programs-and-classes/innovation-centers/business-innovation-center/build-business-101.html) 🤖
+- **Presbyterian College**: [Coursera Career Academy micro-credentials](https://www.presby.edu/coursera/) 🤖
 - **Providence College**: [LinkedIn Learning](https://chirico-career-center.providence.edu/technology-certifications/) 🤖
 - **Pueblo Community College**: [Career Closet](https://pueblocc.edu/support-success/career-services/career-closet)
 - **Queens College, CUNY**: [Career closet](https://www.qc.cuny.edu/sdl/food-pantry/) 🤖
 - **Radford University**: [Career closet](https://www.radford.edu/career/students/career-closet.html) 🤖
 - **Rensselaer Polytechnic Institute**: [Career closet](https://doso.rpi.edu/campus-services-basic-needs) 🤖
 - **Rhodes College**: [Career closet](https://sites.rhodes.edu/careerservices/information-students/rhodes-career-closet) 🤖
+- **Rider University**: [LinkedIn Learning](https://guides.rider.edu/c.php?g=530239&p=6560788) 🤖
 - **Robert Morris University**: [LinkedIn Learning](https://careercenter.rmu.edu/) 🤖
 - **Rochester Institute of Technology**: [LinkedIn Learning](https://infoguides.rit.edu/linkedinlearning)
 - **Rock Valley College**: [Career closet](https://rockvalleycollege.edu/student-life/helpful-resources) 🤖
 - **Rockford University**: [Career closet](https://www.rockford.edu/calendar-item/ru-career-closet/) 🤖
+- **Rockland Community College**: [LinkedIn Learning courses](https://sunyrockland.edu/about/human-resources/linkedin-learning/) 🤖
 - **Rogers State University**: [Career closet](https://www.rsu.edu/campus-life/student-resources/career-services/) 🤖
 - **Roosevelt University**: [Career closet](https://www.roosevelt.edu/current-students/support-services/career-closet) 🤖
 - **Rutgers University**: [LinkedIn Learning](https://it.rutgers.edu/linkedin-learning/) 🤖
@@ -127,39 +162,64 @@
 - **Santa Ana College**: [Career closet](https://www.sac.edu/studentservices/thrivecenter/) 🤖
 - **School of the Art Institute of Chicago**: [LinkedIn Learning](https://www.saic.edu/crit/resources/linkedin-learning-online-training) 🤖, [Big Interview](https://www.saic.edu/capx/career-resources) 🤖
 - **Smith College**: [LinkedIn Learning](https://www.smith.edu/your-campus/offices-services/lazarus-center-career-development/resources/linkedin-learning-industry) 🤖
+- **South Central College**: [Employment Services career help](https://www.southcentral.edu/employment-services/employment-services.html) 🤖
 - **South Dakota State University**: [Professional Career Closet](https://careers.sdstate.edu/resources/professional-career-closet/)
-- **Southern Methodist University**: [Career closet](https://www.smu.edu/provost/saes/academic-support/hegi-career-center/career-closet) 🤖
+- **Southern Illinois University-Carbondale**: [LinkedIn Learning access](https://oit.siu.edu/students.php) 🤖
+- **Southern Methodist University**: [Career closet](https://www.smu.edu/provost/saes/academic-support/hegi-career-center/career-closet) 🤖, [LinkedIn Learning access](https://www.smu.edu/oit/services/linkedin) 🤖
 - **Stanford University**: [LinkedIn Learning](https://careered.stanford.edu/career-resources/xphub/self-paced-resources)
 - **State University of New York at Farmingdale**: [LinkedIn Learning](https://support.farmingdale.edu/TDClient/277/Portal/Requests/ServiceCatalog/Category/2230/Software-for-Home-Use) 🤖
 - **State University of New York College at Brockport**: [Career closet](https://www.brockport.edu/support/student-affairs/basic-needs/clothing/) 🤖
 - **Syracuse University**: [LinkedIn Learning](https://ot.atlassian.syr.edu/wiki/spaces/ITHELP/pages/159941448/LinkedIn+Learning+at+Syracuse+University)
+- **Tacoma Community College**: [Microsoft 365](https://www.tacomacc.edu/about/newsroom/_summer2025_spring2026/mos-certification) 🤖
 - **Tallahassee State College**: [Career closet](https://www.tsc.fl.edu/student-life/career-services/talons-career-closet/) 🤖
 - **Temple University**: [Interview clothes from The Wardrobe](https://careercenter.temple.edu/students/fly/interview-and-workplace-attire)
 - **Texas Southern University**: [LinkedIn Learning](https://cpc.tsu.edu/resources/linkedin-learning/) 🤖
+- **Texas State University**: [LinkedIn Learning online courses](https://services.txst.edu/TDClient/39/ITAC/Requests/ServiceDet?ID=138) 🤖
+- **The University of Iowa**: [LinkedIn Learning](https://its.uiowa.edu/news/2024/07/boost-skills-linkedin-learning-free) 🤖
 - **The University of Memphis**: [Career closet](https://www.memphis.edu/firstgen/careercloset/) 🤖
+- **The University of North Carolina at Greensboro**: [LinkedIn Learning](https://learningtech.uncg.edu/resources/instructional-resources/) 🤖
+- **the University of South Florida**: [LinkedIn Learning](https://www.usf.edu/student-affairs/student-government/tampa-sg/tampa-services-involvement/academic-toolbox.aspx) 🤖
+- **The University of Southern Mississippi**: [Coursera Career Academy courses](https://www.usm.edu/provost/coursera.php) 🤖
 - **The University of Texas at Arlington**: [LinkedIn Learning](https://oit.uta.edu/services/linked-in-learning/) 🤖
 - **The University of Texas at Dallas**: [LinkedIn Learning](https://library.utdallas.edu/find-materials/digital-media/linkedin-learning/) 🤖
 - **The University of Texas at Tyler**: [Career closet](https://www.uttyler.edu/offices/academic-affairs/career-success/career-closet/) 🤖
 - **Towson University**: [SuiTUp Closet](https://www.towson.edu/news/2024/impactful-first-impression-with-suitup-closet.html), [Tiger Threads clothing closet](https://www.towson.edu/studentaffairs/basic-needs-hub/tiger-threads.html), [LinkedIn Learning](https://www.towson.edu/technology/training/resources/linkedin-learning.html)
+- **Union College**: [LinkedIn Learning](https://www.union.edu/becker-career-center/skill-development-hub) 🤖
 - **Union County College**: [Career closet](https://www.ucc.edu/campus-life/student-services/owls-career-closet/) 🤖
 - **University of Arkansas**: [LinkedIn Learning, New York Times and Wall Street Journal](https://librariesblog.uark.edu/free-resources-at-the-university-of-arkansas-i-wish-i-knew-about-as-a-freshman/)
 - **University of Arkansas Community College at Batesville**: [Career closet](https://www.uaccb.edu/student-life/) 🤖
+- **University of California, Los Angeles**: [LinkedIn Learning via UCLA Anderson](https://www.anderson.ucla.edu/news-and-events/free-access-linkedin-learning) 🤖
 - **University of California, Riverside**: [LinkedIn Learning](https://careers.ucr.edu/linkedin-learning) 🤖
 - **University of Central Florida**: [Free professional headshot booth](https://studentgovernment.ucf.edu/services/academic/)
 - **University of Cincinnati**: [LinkedIn Learning](https://www.online.uc.edu/student-experience/career-professional-development.html)
-- **University of Colorado Boulder**: [LinkedIn Learning](https://oit.colorado.edu/support/it-learning/linkedin-learning) 🤖
+- **University of Colorado Boulder**: [LinkedIn Learning](https://oit.colorado.edu/support/it-learning/linkedin-learning) 🤖, [Career Academy free certificates](https://www.colorado.edu/isss/2025/10/02/career-academy-through-cu-boulder-free-career-training-programs) 🤖
+- **University of Denver**: [LinkedIn Learning access](https://www.du.edu/it/services/training/linkedin-learning) 🤖
 - **University of Findlay**: [Career closet](https://www.findlay.edu/campus-life/careers/) 🤖
 - **University of Florida**: [LinkedIn Learning](https://it.ufl.edu/training/linkedin/) 🤖
-- **University of Louisville**: [Supplies for Success, Free Store and Hire Attire](https://student.louisville.edu/student-success-center/savyguide)
+- **University of Louisville**: [Supplies for Success, Free Store and Hire Attire](https://student.louisville.edu/student-success-center/savyguide), [LinkedIn Learning](https://louisville.edu/digital-transformation/learn/linkedin-learning/students/students) 🤖
 - **University of Lynchburg**: [LinkedIn Learning](https://www.lynchburg.edu/linkedin-learning-available-at-no-cost-to-lynchburg-students-faculty-and-staff/) 🤖
+- **University of Massachusetts at Dartmouth**: [LinkedIn Learning](https://www.umassd.edu/cits/training/) 🤖
 - **University of Massachusetts Lowell**: [Microsoft Office, Zoom Premium and LinkedIn Learning](https://www.uml.edu/admissions/whats-included.aspx), [Career closet](https://www.uml.edu/msb/students/manning-career-closet.aspx) 🤖
-- **University of Missouri-Kansas City**: [Semester laptop loans and business clothes](https://www.umkc.edu/news/posts/2024/september/campus-resources-for-student-success-and-wellness.html)
+- **University of Missouri-Kansas City**: [Semester laptop loans and business clothes](https://www.umkc.edu/news/posts/2024/september/campus-resources-for-student-success-and-wellness.html), [Career guidance](https://www.umkc.edu/students/) 🤖
+- **University of Nevada, Las Vegas**: [LinkedIn Learning](https://www.it.unlv.edu/institutional-memberships/linkedinlearning) 🤖
+- **University of North Carolina Wilmington**: [LinkedIn Learning courses](https://uncw.edu/myuncw/academics/deel/online-teaching-strategies/linkedin-learning) 🤖
+- **University of North Dakota**: [LinkedIn Learning](https://und.edu/academics/ttada/academic-technologies/linkedin-learning.html) 🤖
+- **University of North Texas**: [LinkedIn Learning](https://www.unt.edu/wellness/creative.html) 🤖
+- **University of North Texas at Dallas**: [LinkedIn Learning](https://celcs.untdallas.edu/resources/linkedin-learning/) 🤖
+- **University of Northern Iowa**: [LinkedIn Learning courses](https://it.uni.edu/elearning/tools/linkedin-learning) 🤖
+- **University of Pennsylvania**: [LinkedIn Learning](https://careerservices.upenn.edu/resources/linkedin-learning/) 🤖
 - **University of Pikeville**: [Career closet](https://www.upike.edu/undergraduate/student-affairs/wellness/) 🤖
 - **University of Saint Thomas (TX)**: [Career closet](https://stthom.edu/campus-life/career-services/) 🤖
+- **University of Southern California**: [LinkedIn Learning for USC students](https://itservices.usc.edu/linkedin-learning/) 🤖
 - **University of St. Francis**: [Career closet](https://stfrancis.edu/student-life/house/) 🤖
+- **University of Washington**: [LinkedIn Learning](https://www.washington.edu/accesstech/linkedin-learning/) 🤖
+- **University of West Florida**: [LinkedIn Learning](https://uwf.edu/academic-affairs/departments/teaching-learning-and-technology/technology-resources/linkedin-learning/) 🤖
 - **University of Wisconsin - Eau Claire**: [Career closet](https://www.uwec.edu/offices-services/career-closet) 🤖
 - **University of Wisconsin - LaCrosse**: [Career closet](https://www.uwlax.edu/info/campus-life/) 🤖
+- **University of Wisconsin-Madison**: [LinkedIn Learning](https://it.wisc.edu/services/online-training/) 🤖
 - **University of Wisconsin-Milwaukee**: [Career Closet and headshots](https://uwm.edu/deanofstudents/student-resources/resources/)
+- **University of Wisconsin-River Falls**: [LinkedIn Learning](https://technology.uwrf.edu/TDClient/1979/Portal/KB/Article/83882/LinkedIn-Learning) 🤖
+- **University of Wisconsin-Stevens Point**: [LinkedIn Learning](https://www.uwsp.edu/tutoring-learning-center/student-resources/) 🤖
 - **University of Wisconsin-Whitewater**: [LinkedIn Learning](https://www.uww.edu/career/student-alumni-resources/linkedin-learning) 🤖, [Career closet](https://www.uww.edu/students) 🤖
 - **Virginia Commonwealth University**: [Suit Yourself Closets and free headshots](https://news.vcu.edu/article/2025/10/the-perks-of-being-a-vcucard-holder)
 - **Wake Forest University**: [LinkedIn Learning](https://canvas.wfu.edu/category/announcements/page/2/) 🤖
@@ -167,11 +227,17 @@
 - **Washington State University**: [Cougar Closet](https://ascc.wsu.edu/resources/cougar-closet/)
 - **Washington University, Saint Louis**: [Career closet](https://careers.washu.edu/career-closet/) 🤖
 - **Waynesburg University**: [Career closet](https://www.waynesburg.edu/campus-life/career-development) 🤖
+- **West Chester University of Pennsylvania**: [LinkedIn Learning account](https://www.wcupa.edu/hr/online-orientation/module-9.aspx) 🤖
+- **Western Governors University**: [LinkedIn Learning access](https://www.wgu.edu/student-experience/student-resources.html) 🤖
 - **Western Michigan University**: [Western Outfitters professional clothing](https://wmich.edu/education/western-outfitters)
+- **Western Oklahoma State College**: [Focus2 career exploration tool](https://www.wosc.edu/index.php?page=counseling) 🤖
 - **Wichita State University**: [Career closet](https://www.wichita.edu/student_life/careerdevelopment/career_closet.php) 🤖
 - **Widener University**: [LinkedIn Learning](https://mysuccess.widener.edu/s/career-success/career-growth-transitions) 🤖
 - **William Paterson University**: [Career closet](https://www.wpunj.edu/career-center/career-closet) 🤖
+- **Winona State University**: [LinkedIn Learning course library](https://www.winona.edu/student-life/support/tech-support/) 🤖
 - **Winston-Salem State University**: [LinkedIn Learning](https://www.wssu.edu/about/offices-and-departments/the-office-of-information-technology/departments/application-administration-services/tlc/linkedin-learning.html) 🤖
+- **Yale University**: [LinkedIn Learning subscription](https://studenttechnology.yale.edu/new-students/free-and-discounted-software) 🤖
+- **Yavapai College**: [Ruff's Closet free attire](https://www.yc.edu/v6/campus-activities/ruffs-closet.html) 🤖
 
 ## Australia · 7 schools
 
@@ -183,34 +249,42 @@
 - **Victoria University**: [LinkedIn Learning](https://www.vu.edu.au/library/find-resources) 🤖
 - **Western Sydney University**: [LinkedIn Learning courses](https://www.westernsydney.edu.au/orientation/new-student-hub/student-services/it-survival-guide)
 
-## United Kingdom · 20 schools
+## United Kingdom · 27 schools
 
+- **Anglia Ruskin University**: [LinkedIn Learning](https://www.aru.ac.uk/student-life/support-and-facilities/careers-and-employability/find-work-and-develop-skills/gaining-graduate-employment) 🤖
 - **Birkbeck, University of London**: [LinkedIn Learning](https://www.bbk.ac.uk/professional-services/information-services/training) 🤖
 - **Coventry University**: [LinkedIn Learning](https://www.coventry.ac.uk/study-at-coventry/student-support/academic-support/linkedin-courses/)
 - **De Montfort University**: [LinkedIn Learning](https://library.dmu.ac.uk//linkedin) 🤖
 - **Edge Hill University**: [LinkedIn Learning](https://www.edgehill.ac.uk/departments/support/ls/digitalskills/linkedinlearning/) 🤖
 - **Keele University**: [LinkedIn Learning](https://www.keele.ac.uk/it/training/)
+- **King's College London**: [LinkedIn Learning](https://www.kcl.ac.uk/digied/for-students/linkedin-learning) 🤖
 - **Liverpool John Moores University**: [LinkedIn Learning](https://www.ljmu.ac.uk/library/resources/linkedin-learning) 🤖
 - **Manchester Metropolitan University**: [LinkedIn Learning](https://www.mmu.ac.uk/library/referencing-and-study-support/types-resources/linkedin-learning) 🤖
+- **Queen Mary University of London**: [LinkedIn Learning](https://www.qmul.ac.uk/technology-enhanced-learning-team/telt-magazine/items/unlocking-learning-trends-the-top-2025-linkedin-learning-courses-youve-been-watching-at-qmul.html) 🤖
 - **Sheffield Hallam University**: [LinkedIn Learning](https://www.shu.ac.uk/welcome/prepare/linkedin-learning-for-students), [Graduates First practice tests and job simulations](https://www.shu.ac.uk/careers/resources)
 - **University of Bath**: [LinkedIn Learning](https://library.bath.ac.uk/linkedin-learning) 🤖
+- **University of Chester**: [LinkedIn Learning](https://chester.ac.uk/about/news/articles/free-services-for-all-students/) 🤖
 - **University of Cumbria**: [LinkedIn Learning courses](https://www.cumbria.ac.uk/support-package/)
 - **University of Edinburgh**: [LinkedIn Learning](https://information-services.ed.ac.uk/help-consultancy/is-skills/linkedin-learning/about-linkedin-learning)
+- **University of Hertfordshire**: [LinkedIn Learning courses](https://ask.herts.ac.uk/lrc-services-and-support-to-help-reduce-costs) 🤖
 - **University of Liverpool**: [LinkedIn Learning](https://libguides.liverpool.ac.uk/knowhow/linkedinlearning)
+- **University of Manchester**: [LinkedIn Learning](https://www.careers.manchester.ac.uk/study/onlinetrainingresources/lil/) 🤖
 - **University of Northampton**: [LinkedIn Learning](https://www.northampton.ac.uk/student-life/university-living-laptops-trips-and-internships/), [Guaranteed graduate internship](https://www.northampton.ac.uk/student-life/university-living-laptops-trips-and-internships/)
 - **University of Nottingham**: [First Microsoft certification exam attempt](https://www.nottingham.ac.uk/library/studying/digital/)
-- **University of Salford**: [LinkedIn Learning](https://www.salford.ac.uk/skills/support/linkedin-learning) 🤖
+- **University of Salford**: [LinkedIn Learning](https://www.salford.ac.uk/skills/support/linkedin-learning) 🤖, [Microsoft 365](https://www.salford.ac.uk/library/skills-for-learning/it-skills/microsoft-office-specialist) 🤖
 - **University of Sheffield**: [LinkedIn Learning](https://su.sheffield.ac.uk/advice-and-support/work-and-employability/developing-your-employability)
 - **University of Stirling**: [LinkedIn Learning](https://www.stir.ac.uk/about/professional-services/information-services-and-library/current-students-and-staff/it-support-and-resources/linkedin-learning/) 🤖
 - **University of Surrey**: [LinkedIn Learning](https://my.surrey.ac.uk/employability) 🤖
 - **University of the West of England, Bristol**: [LinkedIn Learning](https://www.uwe.ac.uk/study/library/browse-resources-a-z/linkedin-learning) 🤖
+- **University of Warwick**: [LinkedIn Learning](https://warwick.ac.uk/services/idg/learning-resources/knowledge/student-it-induction/) 🤖
 - **University of Westminster**: [LinkedIn Learning](https://www.westminster.ac.uk/current-students/studies/study-skills-and-training/digital-skills/linkedin-learning) 🤖
 
-## Canada · 4 schools
+## Canada · 5 schools
 
 - **Mohawk College**: [LinkedIn Learning](https://atf.mohawkcollege.ca/hc/en-ca/articles/25523491496340-LinkedIn-Learning-Guide) 🤖
-- **Seneca College**: [LinkedIn Learning](https://students.senecapolytechnic.ca/spaces/115/linkedin-learning/home) 🤖
+- **Seneca College**: [LinkedIn Learning](https://students.senecapolytechnic.ca/spaces/115/linkedin-learning/home) 🤖, [Seneca Works career services](https://www.senecapolytechnic.ca/student-services-and-support/financial-supports.html) 🤖
 - **Southern Alberta Institute of Technology**: [LinkedIn Learning](https://www.sait.ca/student-life/tech-tools-and-accounts/online-learning-tools-and-software) 🤖
+- **the University of Lethbridge**: [LinkedIn Learning for Dhillon students](https://www.ulethbridge.ca/dhillon/linkedin-learning) 🤖
 - **University of Waterloo**: [LinkedIn Learning](https://uwaterloo.atlassian.net/wiki/spaces/ISTSERV/pages/42582769897/LinkedIn+Learning)
 
 ## Ireland · 2 schools

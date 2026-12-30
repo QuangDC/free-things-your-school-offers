@@ -19,3 +19,12 @@ who = "Students."
 source = "https://www.wcupa.edu/_services/residenceLife/housing/campusLife.aspx"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "LinkedIn Learning account"
+category = "learning"
+summary = "Free LinkedIn Learning online course account for West Chester University students, stated on a WCU orientation page."
+who = "Currently enrolled West Chester University students and employees"
+source = "https://www.wcupa.edu/hr/online-orientation/module-9.aspx"
+checked = 2026-12-31
+found_by = "script"

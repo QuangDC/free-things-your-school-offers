@@ -1,9 +1,19 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # University of Louisiana at Monroe
 
-**2 offers** · [School website](https://www.ulm.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/university-of-louisiana-at-monroe.toml)
+**3 offers** · [School website](https://www.ulm.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/university-of-louisiana-at-monroe.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
+
+## Software and subscriptions · 1
+
+[Microsoft 365](https://www.ulm.edu/it/office365_help/)
+
+Details for each one are under its field below.
+
+## Papers, notes and storage · 1
+
+- **[Microsoft 365](https://www.ulm.edu/it/office365_help/)**: Full desktop Office apps installed on your own computers, plus the Office mobile apps. Up to five Windows PCs or Macs; for individual use only; access ends at graduation or when enrollment ends. *For: Students actively enrolled at ULM with a ULM email address.* Checked 2026-12-31 ❔ 🤖
 
 ## Help with classes · 1
 

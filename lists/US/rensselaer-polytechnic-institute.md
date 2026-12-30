@@ -1,19 +1,23 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Rensselaer Polytechnic Institute
 
-**3 offers** · [School website](https://www.rpi.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/rensselaer-polytechnic-institute.toml)
+**4 offers** · [School website](https://www.rpi.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/rensselaer-polytechnic-institute.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 1
+## Software and subscriptions · 2
 
-[New York Times](https://library.rpi.edu/announcements/new-york-times-site-license-through-rpi-libraries)
+[Microsoft 365](https://eng.rpi.edu/students/advising/school-engineering-advising-resources/faqs-forms), [New York Times](https://library.rpi.edu/announcements/new-york-times-site-license-through-rpi-libraries)
 
 Details for each one are under its field below.
 
 ## Writing, languages, journalism and humanities · 1
 
 - **[New York Times](https://library.rpi.edu/announcements/new-york-times-site-license-through-rpi-libraries)**: Digital access to the New York Times. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
+
+## Papers, notes and storage · 1
+
+- **[Microsoft 365](https://eng.rpi.edu/students/advising/school-engineering-advising-resources/faqs-forms)**: Microsoft Office apps such as Excel, which RPI students can download on their own computer. *For: RPI students.* Checked 2026-12-31 ✅ 🤖
 
 ## Getting around · 1
 

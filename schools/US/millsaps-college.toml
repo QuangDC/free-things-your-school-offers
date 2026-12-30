@@ -10,3 +10,14 @@ who = "Students."
 source = "https://millsaps.edu/campus-life/fitness-health/counseling/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Academic tutoring (CASE)"
+category = "learning"
+summary = "Subject-specific tutoring run through Millsaps Student Success Services, including the Writing Center."
+who = "Millsaps students"
+how = "Contact Student Success Services through the college website."
+limits = "The free-of-charge line is a general statement about all services on the FAQ."
+source = "https://millsaps.edu/academics/student-success-services/"
+checked = 2026-12-31
+found_by = "script"

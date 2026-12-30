@@ -28,3 +28,13 @@ who = "Students."
 source = "https://www.rccc.edu/lrc/equipment/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "A free copy of Microsoft Office for RCCC students to install on their own computers, listed in the college's student tech tools."
+who = "RCCC students"
+how = "Follow the step-by-step instructions on the college Help Desk site to download MS Office"
+source = "https://www.rccc.edu/elearning/student-support/"
+checked = 2026-12-31
+found_by = "script"

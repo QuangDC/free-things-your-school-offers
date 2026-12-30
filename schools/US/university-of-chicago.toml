@@ -30,3 +30,14 @@ who = "Students."
 source = "https://wellness.uchicago.edu/mental-health/timelycare/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "UGo campus shuttle rides"
+category = "transport"
+summary = "Free campus shuttle service that runs on and around the UChicago campus."
+who = "UChicago students with a UChicago ID"
+how = "Tap your UChicago ID card when you board a UGo shuttle"
+limits = "Shuttles run 5 a.m. to 12 a.m. year-round, except University-observed holidays"
+source = "https://csl.uchicago.edu/news/article/safety-and-transportation-autumn-quarter-2026/"
+checked = 2026-12-31
+found_by = "script"

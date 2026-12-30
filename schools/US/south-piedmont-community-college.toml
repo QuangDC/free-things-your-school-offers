@@ -19,3 +19,13 @@ who = "Students."
 source = "https://spcc.edu/student-life-resources/off-campus-support-services/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Digital literacy classes"
+category = "learning"
+summary = "Free college classes that teach basic computer skills and common office apps such as Word, Excel and PowerPoint."
+who = "Adults enrolled in the college's free digital literacy classes"
+limits = "Class schedule varies by location; some classes are in person."
+source = "https://spcc.edu/programs/digital-literacy/"
+checked = 2026-12-31
+found_by = "script"

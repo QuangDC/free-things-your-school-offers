@@ -37,3 +37,21 @@ who = "Students."
 source = "https://ncwu.edu/campus-life/student-resources/compass-center/online-tutoring/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office 365 suite provided free of charge to students of North Carolina Wesleyan University."
+who = "NCWU students"
+source = "https://ncwu.edu/about/departments/information-systems/technology-requirements/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Sqwire financial wellness platform"
+category = "learning"
+summary = "Online financial wellness platform with about 70 lessons, videos, worksheets, calculators and document guides."
+who = "NCWU students"
+source = "https://ncwu.edu/campus-life/student-resources/"
+checked = 2026-12-31
+found_by = "script"

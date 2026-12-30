@@ -10,3 +10,12 @@ who = "Students."
 source = "https://www.kzoo.edu/student-life/being-well-at-k/student-counseling-services/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Office 365 suite for K students: Word, Excel, PowerPoint, OneNote, Teams, plus OneDrive online file storage."
+who = "Current Kalamazoo College students (the page also covers faculty and staff)"
+source = "https://is.kzoo.edu/personalcomputing/office-365/"
+checked = 2026-12-31
+found_by = "script"

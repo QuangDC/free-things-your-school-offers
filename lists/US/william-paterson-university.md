@@ -1,9 +1,19 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # William Paterson University
 
-**2 offers** · [School website](https://www.wpunj.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/william-paterson-university.toml)
+**3 offers** · [School website](https://www.wpunj.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/william-paterson-university.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
+
+## Software and subscriptions · 1
+
+[Microsoft 365](https://itwiki.wpunj.edu/index.php/Microsoft_Office_365)
+
+Details for each one are under its field below.
+
+## Papers, notes and storage · 1
+
+- **[Microsoft 365](https://itwiki.wpunj.edu/index.php/Microsoft_Office_365)**: Free Microsoft Office apps for students, installable on several personal devices using the university login. Up to 5 computers, 5 phones and 5 tablets; access ends after you leave the university. Log in to WPConnect with your WPU account and download Office 365. *For: Enrolled WPU students with a university account.* Checked 2026-12-31 ✅ 🤖
 
 ## Getting around · 1
 

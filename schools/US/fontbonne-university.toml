@@ -10,3 +10,13 @@ who = "Students."
 source = "https://fontbonne.edu/student-life/student-services/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Griffin Market free food and toiletries"
+category = "food"
+summary = "A free food and toiletry shop run by Fontbonne Cares in Ryan Hall room 101, for people who need it."
+who = "Students, staff and faculty on campus"
+how = "Go to the Fontbonne Cares suite in Ryan Hall, room 101"
+source = "https://fontbonne.edu/student-life/student-affairs/fontbonne-cares/"
+checked = 2026-12-31
+found_by = "script"

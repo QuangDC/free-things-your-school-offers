@@ -1,13 +1,23 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Ursinus College
 
-**3 offers** · [School website](https://www.ursinus.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/ursinus-college.toml)
+**4 offers** · [School website](https://www.ursinus.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/ursinus-college.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
+
+## Software and subscriptions · 1
+
+[Microsoft 365](https://www.ursinus.edu/offices/information-technology/technology-services-support/computers-and-software/student-laptop-recommendations/)
+
+Details for each one are under its field below.
 
 ## Engineering and architecture · 1
 
 - **[Makerspace and 3D printing](https://www.ursinus.edu/academics/u-imagine/makerspace/)**: Use of a makerspace or 3D printers. *For: Students.* Also for: Laptops and equipment to borrow, Printing. Checked 2026-12-30 ✅ 🤖
+
+## Papers, notes and storage · 1
+
+- **[Microsoft 365](https://www.ursinus.edu/offices/information-technology/technology-services-support/computers-and-software/student-laptop-recommendations/)**: Microsoft Office that Ursinus students can install on their own computers. Install it on your own device. *For: Ursinus students.* Checked 2026-12-31 ✅ 🤖
 
 ## Help with classes · 1
 

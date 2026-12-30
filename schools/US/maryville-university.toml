@@ -19,3 +19,22 @@ who = "Students."
 source = "https://www.maryville.edu/technology-requirements/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Office 365 for Education with Word, Excel, PowerPoint, OneNote, Teams and OneDrive cloud storage."
+who = "Maryville students."
+source = "https://www.maryville.edu/technology-requirements/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "LinkedIn Learning for online undergraduates"
+category = "learning"
+summary = "Unlimited access to LinkedIn Learning courses and videos for Maryville Online undergraduate students."
+who = "Maryville Online undergraduate students, after they are accepted into the program."
+how = "Be accepted into the program; access then comes with it."
+source = "https://online.maryville.edu/?p=36191"
+checked = 2026-12-31
+found_by = "script"

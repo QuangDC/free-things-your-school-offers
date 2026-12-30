@@ -19,3 +19,13 @@ who = "Students."
 source = "https://www.conncoll.edu/campus-life/transportation/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "LinkedIn Learning"
+category = "learning"
+summary = "Online course library with business, tech and creative courses, provided through the college."
+who = "Current Connecticut College students, faculty and staff"
+limits = "Only current students, faculty and staff. Linking a personal LinkedIn account is optional and can be undone."
+source = "https://www.conncoll.edu/library-information-technology/instructional-technology/technologies-for-teaching-and-learning/linkedin-learning/"
+checked = 2026-12-31
+found_by = "script"

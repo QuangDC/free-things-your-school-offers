@@ -59,3 +59,23 @@ who = "Students."
 source = "https://www.uml.edu/class/tutoring/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Kanopy streaming videos"
+category = "library"
+summary = "Free streaming films and videos through the UML Library's Kanopy service."
+who = "UMass Lowell students"
+how = "Use the streaming service provided by the UML Library."
+source = "https://www.uml.edu/news/stories/2024/financial-life-hacks-for-river-hawks.aspx"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "River Hawk Division I sporting events"
+category = "culture"
+summary = "Free admission to River Hawk Division I sporting events with a UCard."
+who = "UMass Lowell students with a UCard"
+how = "Show your UCard at the event."
+source = "https://www.uml.edu/news/stories/2024/financial-life-hacks-for-river-hawks.aspx"
+checked = 2026-12-31
+found_by = "script"

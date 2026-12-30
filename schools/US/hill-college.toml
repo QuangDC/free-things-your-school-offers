@@ -10,3 +10,14 @@ who = "Students."
 source = "https://www.hillcollege.edu/Student/Advising/Brainfuse.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "In-person peer tutoring"
+category = "learning"
+summary = "Free in-person peer tutoring, with a tutor assigned for each course a student needs help with."
+who = "All Hill College students enrolled in the course"
+how = "Submit a Tutor Request Application through the Advising and Success Center."
+limits = "Depends on tutor availability and funding. Students must keep weekly appointments."
+source = "https://hillcollege.edu/Student/Advising/Tutoring.html"
+checked = 2026-12-31
+found_by = "script"

@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Daemen University
 
-**3 offers** · [School website](https://www.daemen.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/daemen-university.toml)
+**5 offers** · [School website](https://www.daemen.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/daemen-university.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -15,10 +15,15 @@ Details for each one are under its field below.
 
 - **[Microsoft 365](https://www.daemen.edu/student-life/student-services/technology-services/student-parent-information)**: Microsoft Office apps such as Word, Excel and PowerPoint. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
+## Help with classes · 1
+
+- **[Academic coaching (tutoring)](https://www.daemen.edu/student-life/student-services/student-success-center/academic-support-and-engagement)**: Free one-to-one academic coaching and help with study strategies from the Student Success Center. Students must email a coach to book. Coaches encourage meeting early in the semester. Email a coach to set up a meeting. Sessions are on Zoom or in person. *For: Daemen students.* Checked 2026-12-31 ✅ 🤖
+
 ## Getting around · 1
 
 - **[Bus, shuttle or transit rides](https://www.daemen.edu/student-life/student-activities/commuter-resources)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
-## Health, counselling and gym · 1
+## Health, counselling and gym · 2
 
+- **[Group fitness classes](https://www.daemen.edu/student-life/recreation)**: Free group fitness classes for beginners and more experienced students, run several times a week. Attend a scheduled Recreation group fitness class. *For: All Daemen students.* Checked 2026-12-31 ✅ 🤖
 - **[Period products](https://www.daemen.edu/student-life/hope-center)**: Pads and tampons on campus. *For: Students.* Checked 2026-12-30 ✅ 🤖

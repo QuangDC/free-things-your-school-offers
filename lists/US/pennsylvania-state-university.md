@@ -1,13 +1,13 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Pennsylvania State University
 
-**6 offers** · [School website](https://www.psu.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/pennsylvania-state-university.toml)
+**7 offers** · [School website](https://www.psu.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/pennsylvania-state-university.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 2
+## Software and subscriptions · 3
 
-[Adobe Creative Cloud](https://www.it.psu.edu/students/), [Student News Readership Program](https://studentaffairs.psu.edu/student-life/civic-engagement/student-news-readership)
+[Adobe Creative Cloud](https://www.it.psu.edu/students/), [LinkedIn Learning access](https://www.it.psu.edu/services/linkedin-learning/), [Student News Readership Program](https://studentaffairs.psu.edu/student-life/civic-engagement/student-news-readership)
 
 Details for each one are under its field below.
 
@@ -15,8 +15,9 @@ Details for each one are under its field below.
 
 - **[Adobe Creative Cloud](https://www.it.psu.edu/students/)**: Adobe apps for design, photo and video. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
-## Business, economics and marketing · 1
+## Business, economics and marketing · 2
 
+- **[LinkedIn Learning access](https://www.it.psu.edu/services/linkedin-learning/)**: Penn State gives free access to LinkedIn Learning video courses for online learning. Access depends on current enrollment or employment at Penn State. *For: Currently enrolled students, faculty and staff.* Also for: Help with classes, Finding a job. Checked 2026-12-31 ✅ 🤖
 - **[Student News Readership Program](https://studentaffairs.psu.edu/student-life/civic-engagement/student-news-readership)**: Digital access to the New York Times, Wall Street Journal and thousands of papers in PressReader. New York Times passes last four years and can then be renewed. Register for each paper using the steps on the Student Affairs page. *For: All Penn State students, including Commonwealth Campuses.* Also for: Writing, languages, journalism and humanities. Checked 2026-12-30 ✅
 
 ## Getting around · 1

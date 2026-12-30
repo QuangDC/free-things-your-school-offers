@@ -20,3 +20,13 @@ who = "Students and staff."
 source = "https://web.uri.edu/commuter-housing/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Microsoft Office 365 suite, including Word, Excel, PowerPoint and Teams, for URI students and others."
+who = "URI students with a URI account"
+limits = "Up to five installations per user."
+source = "https://its.uri.edu/services/945d3e053d288718a2a58e4f6ea7aa62f16ca4cc45/"
+checked = 2026-12-31
+found_by = "script"

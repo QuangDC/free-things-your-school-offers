@@ -37,3 +37,13 @@ who = "Students."
 source = "https://library.nwciowa.edu/services"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "NYT and WSJ digital access via library"
+category = "news"
+summary = "Free online access to The New York Times and The Wall Street Journal through the college library."
+who = "Northwestern students, faculty and staff with a college email account"
+how = "Activate or re-register your library account with your @nwciowa.edu email address"
+source = "https://library.nwciowa.edu/news/458/nyt--wsj-subscriptions"
+checked = 2026-12-31
+found_by = "script"

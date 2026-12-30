@@ -10,3 +10,13 @@ who = "Students."
 source = "https://www.clcmn.edu/library/tutoring-center/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "On-campus mental health counselling"
+category = "health"
+summary = "Mental health services on campus at Central Lakes College, provided at no cost."
+who = "Current CLC students"
+limits = "On-campus services only"
+source = "https://www.clcmn.edu/student-basic-needs-resources/"
+checked = 2026-12-31
+found_by = "script"

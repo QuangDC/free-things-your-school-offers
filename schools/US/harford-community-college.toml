@@ -10,3 +10,14 @@ who = "Students."
 source = "https://www.harford.edu/academics/library/borrow-and-request/index.php"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Printing credit each year"
+category = "printing"
+summary = "Registered credit students get a yearly printing allowance of $50 at the start of summer session."
+who = "Registered HCC credit students"
+how = "Automatic each academic year; print with your HCC ID and credentials at the card reader."
+limits = "All unused allotment expires after the spring semester."
+source = "https://www.harford.edu/academics/library/spaces-and-technology/printing-copying-scanning/index.php"
+checked = 2026-12-31
+found_by = "script"

@@ -19,3 +19,14 @@ who = "Students."
 source = "https://www.na.edu/campus-life/student-services/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Library scanning service"
+category = "printing"
+summary = "Students can scan documents at the library machine at no charge."
+who = "NAU students"
+how = "Use the scanning machine at the library; a valid email is needed to receive the file."
+limits = "Students must provide a valid email to get the scanned file."
+source = "https://www.na.edu/students/it-services/"
+checked = 2026-12-31
+found_by = "script"

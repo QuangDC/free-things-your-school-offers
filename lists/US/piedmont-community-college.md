@@ -1,9 +1,19 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Piedmont Community College
 
-**3 offers** · [School website](https://piedmontcc.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/piedmont-community-college.toml)
+**5 offers** · [School website](https://piedmontcc.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/piedmont-community-college.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
+
+## Software and subscriptions · 1
+
+[Microsoft 365](https://piedmontcc.edu/it/it-discounts/free-office-365/)
+
+Details for each one are under its field below.
+
+## Papers, notes and storage · 1
+
+- **[Microsoft 365](https://piedmontcc.edu/it/it-discounts/free-office-365/)**: Microsoft Office desktop software and Office 365 apps offered through the college's Microsoft partnership. *For: Current Piedmont Community College students, faculty and staff.* Checked 2026-12-31 ✅ 🤖
 
 ## Laptops and equipment to borrow · 1
 
@@ -12,6 +22,10 @@
 ## Help with classes · 1
 
 - **[Tutoring](https://piedmontcc.edu/student-life/pacer-cafe/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+
+## Printing · 1
+
+- **[100 printing credits each semester](https://piedmontcc.edu/student-life/academic-resources/)**: A set of print credits loaded into a PaperCut account at the start of each semester for printing on campus. 100 credits per semester, given at the start of each semester. Credits are added automatically to the PaperCut account at the start of each semester. *For: Students enrolled in classes at Piedmont Community College.* Checked 2026-12-31 ✅ 🤖
 
 ## Health, counselling and gym · 1
 

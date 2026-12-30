@@ -19,3 +19,14 @@ who = "Students."
 source = "https://www.redlandscc.edu/about/partnerships/student-support.php"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Fitness Center access"
+category = "health"
+summary = "Free use of the campus Fitness Center, including the wellness center, racquetball court and walking area."
+who = "Redlands students with a current student ID"
+how = "Show a current student ID to use the Fitness Center during its posted times."
+limits = "Needs a current student ID."
+source = "http://www.redlandscc.edu/fitness-center"
+checked = 2026-12-31
+found_by = "script"

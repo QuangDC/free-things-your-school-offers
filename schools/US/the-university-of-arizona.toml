@@ -64,3 +64,50 @@ who = "Students and staff."
 source = "https://lib.arizona.edu/study/tech/software"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Adobe Creative Cloud"
+category = "software"
+summary = "Full set of Adobe creative apps, such as Photoshop, Illustrator, InDesign and Premiere Pro."
+who = "Current University of Arizona students"
+source = "https://www.arizona.edu/admissions/student-stories/university-arizona-student-perks-discounts-and-free-items"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Office apps such as Word, Excel and PowerPoint, plus OneDrive cloud storage, for UA students."
+who = "Current University of Arizona students"
+source = "https://www.arizona.edu/admissions/student-stories/university-arizona-student-perks-discounts-and-free-items"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "New York Times digital access"
+category = "news"
+summary = "Free digital subscription to The New York Times for university students."
+who = "UA students who register with their university email"
+how = "Register with your university email"
+source = "https://www.arizona.edu/admissions/student-stories/university-arizona-student-perks-discounts-and-free-items"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Campus Pantry groceries"
+category = "food"
+summary = "Campus Pantry gives out free groceries to students who need food support."
+who = "All UA students"
+source = "https://www.arizona.edu/admissions/student-stories/university-arizona-student-perks-discounts-and-free-items"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Cat Wheels bike rentals"
+category = "transport"
+summary = "Free bike rentals for students on the UA campus."
+who = "UA students"
+limits = "Only on campus"
+source = "https://www.arizona.edu/admissions/student-stories/university-arizona-student-perks-discounts-and-free-items"
+checked = 2026-12-31
+found_by = "script"

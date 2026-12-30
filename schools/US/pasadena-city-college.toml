@@ -55,3 +55,14 @@ who = "Students."
 source = "https://www.pasadena.edu/current-students/guide-to-winter.php"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Windows 11 Education and Visual Studio"
+category = "software"
+summary = "PCC has a Microsoft agreement that gives students a free license for Windows 11 Education and Visual Studio."
+who = "Current PCC students"
+how = "Fill out the PCC application to verify academic status"
+limits = "One copy per student, for use on a personal device; student status must be verified"
+source = "https://pasadena.edu/business-administrative-services/its/free-windows-for-students.php"
+checked = 2026-12-31
+found_by = "script"

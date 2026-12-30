@@ -19,3 +19,13 @@ who = "Students."
 source = "https://www.assumption.edu/info-for/graduate-students/student-services/worcester-ma/buildings-facilities"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "LinkedIn Learning courses"
+category = "learning"
+summary = "Free access to LinkedIn Learning's online course library for every Assumption student."
+who = "Every Assumption University student"
+how = "Log in to LinkedIn Learning with your Assumption username and password."
+source = "https://career.assumption.edu/career-development-and-internship-center-vision-mission/"
+checked = 2026-12-31
+found_by = "script"

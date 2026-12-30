@@ -10,3 +10,12 @@ who = "Students."
 source = "https://www.ohio.edu/oit/tech-ready/software-mobile-apps"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Virtual desktop with licensed software"
+category = "software"
+summary = "Virtual computer service where students can use several licensed software titles without installing them on their own device."
+who = "Ohio University students and other users of the OIT virtual desktop service"
+source = "https://ohio.edu/oit/tech-ready/software-mobile-apps"
+checked = 2026-12-31
+found_by = "script"

@@ -50,3 +50,14 @@ who = "Students."
 source = "https://www.kent.edu/asc/univ-tutoring"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office apps (Word, Excel, PowerPoint and more) that Kent State provides to its students for personal devices."
+who = "Active full and part-time students who are registered for classes."
+how = "Sign in at portal.office.com/OLS/MySoftware.aspx with FlashLine login, then download and install Office."
+limits = "Installs on up to 5 PCs or Macs, plus Office mobile apps. University-owned computers already have it installed."
+source = "https://www.kent.edu/it/news/free-software-downloads-softwarekentedu"
+checked = 2026-12-31
+found_by = "script"

@@ -48,3 +48,23 @@ who = "Students and staff."
 source = "https://careertools.binghamton.edu/resources/big-interview/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Office apps such as Word, Excel and PowerPoint that current students can install on their own computers and devices."
+who = "Current Binghamton students with an active university account"
+how = "Download it through ITS Self Service for PC, Mac, iOS or Android."
+source = "https://www.binghamton.edu/its/helpdesk/microsoft-office-365.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Adobe Express Premium"
+category = "software"
+summary = "Premium version of Adobe Express, provided through the university's SUNY agreement."
+who = "Active Binghamton students"
+how = "License is set up automatically at the start of each semester."
+source = "https://www.binghamton.edu/its/new-to-bing/"
+checked = 2026-12-31
+found_by = "script"

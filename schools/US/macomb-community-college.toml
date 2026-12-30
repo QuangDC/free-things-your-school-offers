@@ -10,3 +10,14 @@ who = "Students."
 source = "https://www.macomb.edu/student-resources/index.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Adobe Creative Cloud app for MACA students"
+category = "software"
+summary = "Instructions for MACA students to install the Adobe Creative Cloud app on a personal device at no cost."
+who = "MACA students at Macomb Community College only"
+how = "Follow the Macomb knowledge base article on downloading the Adobe Creative Cloud application."
+limits = "The article does not say how long the free access lasts."
+source = "https://service.macomb.edu/TDClient/1953/Portal/KB/Article/161620/Downloading-Adobe-Creative-Cloud-Application-for-Free-MACA-Students-Only"
+checked = 2026-12-31
+found_by = "script"

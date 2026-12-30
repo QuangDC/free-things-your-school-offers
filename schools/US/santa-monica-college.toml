@@ -21,3 +21,13 @@ how = "Check one out at the SMC Library in the first week of the semester."
 limits = "It is a loan and must be returned to the library."
 source = "https://www.smc.edu/admission-aid/enrollment/back-to-school.php"
 checked = 2026-12-30
+
+[[offers]]
+name = "Azure for Education software downloads"
+category = "software"
+summary = "Free downloads of many popular programs, operating systems and programming tools, offered through the CSIS department's Azure for Education program."
+who = "SMC students in the CSIS program; ask the faculty member for access details"
+how = "Ask your faculty member how to access the Azure for Education program through CSIS"
+source = "https://www.smc.edu/academics/academic-departments/csis/free-software.php"
+checked = 2026-12-31
+found_by = "script"

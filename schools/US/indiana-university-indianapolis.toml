@@ -40,3 +40,12 @@ who = "Students."
 source = "https://indianapolis.iu.edu/student-support/academic-support/groups-scholars/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "LinkedIn Learning"
+category = "learning"
+summary = "Online library of expert-led video courses on work and tech skills, provided by the university through its Luddy School career services page."
+who = "Indiana University students"
+source = "https://luddy.indianapolis.iu.edu/student-portal/career-services/career-prep/linkedin-learning.html"
+checked = 2026-12-31
+found_by = "script"

@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Texas Southern University
 
-**4 offers** · [School website](https://www.tsu.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/texas-southern-university.toml)
+**5 offers** · [School website](https://www.tsu.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/texas-southern-university.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -18,6 +18,10 @@ Details for each one are under its field below.
 ## Laptops and equipment to borrow · 1
 
 - **[Laptops for students](https://tsu.edu/academics/library/libspace.php)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+
+## Help with classes · 1
+
+- **[UpSwing online tutoring](https://tsu.edu/academics/tigeradvisingandsupport/tutoring.php)**: Free online tutoring for TSU students, provided through a partnership with UpSwing. *For: All enrolled TSU students.* Checked 2026-12-31 ✅ 🤖
 
 ## Food · 1
 

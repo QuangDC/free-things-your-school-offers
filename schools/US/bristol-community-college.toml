@@ -64,3 +64,14 @@ who = "Students."
 source = "https://libguides.bristolcc.edu/tutoring_writing_services/brainfuse"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft 365 apps such as Office, PowerPoint and Excel, plus 1TB of OneDrive cloud storage."
+who = "Every student at Bristol Community College"
+how = "Sign in with your myBristol login or Bristol email to get Microsoft 365."
+limits = "Student cloud storage is wiped after three semesters away from the college."
+source = "https://bristolcc.edu/learnatbristol/prepareforcollege/digitalliteracyandtools.html"
+checked = 2026-12-31
+found_by = "script"

@@ -28,3 +28,13 @@ who = "Students and staff."
 source = "https://ndscs.edu/wildcat-life/campus-buildings-services/it-service-desk-email/software-downloads/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office apps (such as Word, Excel and PowerPoint) can be installed on a student's own computers and phones at no cost."
+who = "NDSCS students and employees"
+limits = "Up to five computers and five mobile devices; must be online once every 30 days to verify eligibility."
+source = "https://ndscs.edu/wildcat-life/campus-buildings-services/it-service-desk-email/software-downloads/"
+checked = 2026-12-31
+found_by = "script"

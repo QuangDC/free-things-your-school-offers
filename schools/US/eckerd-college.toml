@@ -19,3 +19,13 @@ who = "Students and staff."
 source = "https://libguides.eckerd.edu/az/databases"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office 365 suite (Word, Excel, PowerPoint and similar) provided to students by the college IT department."
+who = "Eckerd College students"
+how = "Log in to Office 365 with your full @eckerd.edu email address and password."
+source = "https://its.eckerd.edu/for-students"
+checked = 2026-12-31
+found_by = "script"

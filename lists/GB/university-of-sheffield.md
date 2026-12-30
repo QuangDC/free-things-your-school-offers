@@ -1,13 +1,13 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # University of Sheffield
 
-**2 offers** · [School website](https://www.sheffield.ac.uk) · [All schools in United Kingdom](../GB.md) · [Edit this school](../../schools/GB/university-of-sheffield.toml)
+**3 offers** · [School website](https://www.sheffield.ac.uk) · [All schools in United Kingdom](../GB.md) · [Edit this school](../../schools/GB/university-of-sheffield.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 1
+## Software and subscriptions · 2
 
-[LinkedIn Learning](https://su.sheffield.ac.uk/advice-and-support/work-and-employability/developing-your-employability)
+[LinkedIn Learning](https://su.sheffield.ac.uk/advice-and-support/work-and-employability/developing-your-employability), [Professional and academic software access](https://sheffield.ac.uk/it-services/prospective-students)
 
 Details for each one are under its field below.
 
@@ -18,3 +18,7 @@ Details for each one are under its field below.
 ## Writing, languages, journalism and humanities · 1
 
 - **[Languages for All fee waiver](https://sheffield.ac.uk/las/languages/learning/enrolment-and-fees)**: Eligible students can take a language module alongside their degree without paying a fee. Needs at least 60% attendance and all mandatory assessment, or later waivers are lost. PhD students can also have the fee waived under the Doctoral Development Programme; self-funded students pay 270 or 480 pounds. Check the fee waiver criteria and flowchart, then enrol as a not-for-credit student. *For: Undergraduates whose degree has no unrestricted credits; other groups have their own rules.* Also for: Help with classes. Checked 2026-12-30 ✅
+
+## Everything else · 1
+
+- **[Professional and academic software access](https://sheffield.ac.uk/it-services/prospective-students)**: Free access to a wide range of professional and academic software for study. *For: Students studying at the University of Sheffield.* Checked 2026-12-31 ✅ 🤖

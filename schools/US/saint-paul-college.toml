@@ -28,3 +28,14 @@ who = "Students and staff."
 source = "https://www.saintpaul.edu/campus/basic-needs/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft 365 suite, including Office apps, provided to Saint Paul College students at no charge."
+who = "Current Saint Paul College students"
+how = "Sign in with your StarID-based student account to activate Microsoft 365 apps"
+limits = "Web-only access at admission; desktop app access comes after registering for classes"
+source = "https://services.saintpaul.edu/TDClient/117/Portal/KB/Category/914/Office-365-for-Students"
+checked = 2026-12-31
+found_by = "script"

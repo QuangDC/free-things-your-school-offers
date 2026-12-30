@@ -51,3 +51,23 @@ how = "Fill in the one-time new student profile form, then check in with your Ca
 limits = "One visit per week; closed during winter break."
 source = "https://basicneeds.berkeley.edu/pantry"
 checked = 2026-12-30
+
+[[offers]]
+name = "New York Times and Wall Street Journal access"
+category = "news"
+summary = "Berkeley's Student Affairs page lists free news subscriptions for students, including the New York Times and Wall Street Journal."
+who = "Students enrolled at UC Berkeley"
+source = "https://studentaffairs.berkeley.edu/navigate-berkeley/subscriptions-software-and-technology/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Adobe and Microsoft software suites"
+category = "software"
+summary = "Berkeley's tech resources article says students get free access to Adobe and Microsoft application suites through the Software Library."
+who = "UC Berkeley students"
+how = "Browse the Software Catalog on the Berkeley software site."
+limits = "Available titles are listed in the Software Catalog and may change."
+source = "https://life.berkeley.edu/tech-resources-at-cal/"
+checked = 2026-12-31
+found_by = "script"

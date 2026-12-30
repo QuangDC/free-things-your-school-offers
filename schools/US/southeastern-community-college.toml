@@ -10,3 +10,25 @@ who = "Students."
 source = "https://www.scciowa.edu/meet/services/helpdesk/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "In-person tutoring (Academic Achievement Center)"
+category = "learning"
+summary = "Free in-person tutoring from professional and peer tutors at the Academic Achievement Center."
+who = "Currently enrolled SCC students"
+how = "Go to the Academic Achievement Center on campus."
+limits = "Only for currently enrolled students."
+source = "https://www.scciowa.edu/meet/services/academic-achievement-center.aspx"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Campus bike loan"
+category = "transport"
+summary = "Students can borrow a campus bike at no cost during the school year through the Blackhawk Bike Share program."
+who = "Current students of Southeastern Community College"
+how = "Borrow through the Blackhawk Bike Share program on campus."
+limits = "Available during the school year only."
+source = "https://www.scciowa.edu/meet/student-life/blackhawk-bike-share.aspx"
+checked = 2026-12-31
+found_by = "script"

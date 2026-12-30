@@ -19,3 +19,13 @@ who = "Students."
 source = "https://library.unca.edu/mdl"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Full Microsoft Office 365 suite for students, listed on the campus computer recommendations page."
+who = "UNC Asheville students"
+how = "Follow the Office 365 access guide on the ITS knowledge base."
+source = "https://kb.unca.edu/kb/student-personal-computer-recommendations"
+checked = 2026-12-31
+found_by = "script"

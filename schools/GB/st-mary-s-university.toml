@@ -28,3 +28,12 @@ who = "Students."
 source = "https://www.stmarys.ac.uk/content-hub/time-management-for-students"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Togetherall online mental health support"
+category = "health"
+summary = "Online mental health support community that St Mary's students can join for free."
+who = "All students at St Mary's University"
+source = "https://www.stmarys.ac.uk/student-services/resources/wellbeing.aspx"
+checked = 2026-12-31
+found_by = "script"

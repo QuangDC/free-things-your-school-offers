@@ -19,3 +19,12 @@ who = "Students."
 source = "https://library.unk.edu/about_us/about_us.php"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Endpoint protection (antivirus)"
+category = "software"
+summary = "Endpoint protection for your computers to guard against viruses and malware."
+who = "Students, faculty and staff at UNK"
+source = "https://www.unk.edu/offices/its/help_desk/dreamspark_onthehub.php"
+checked = 2026-12-31
+found_by = "script"

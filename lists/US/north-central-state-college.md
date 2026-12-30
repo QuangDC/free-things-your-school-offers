@@ -1,9 +1,20 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # North Central State College
 
-**1 offer** · [School website](https://ncstatecollege.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/north-central-state-college.toml)
+**3 offers** · [School website](https://ncstatecollege.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/north-central-state-college.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
+
+## Software and subscriptions · 2
+
+[Microsoft 365](https://ncstatecollege.edu/help-desk/), [Sophos Home antivirus for students](https://ncstatecollege.edu/help-desk/)
+
+Details for each one are under its field below.
+
+## Papers, notes and storage · 2
+
+- **[Microsoft 365](https://ncstatecollege.edu/help-desk/)**: Word, Excel, PowerPoint, Teams and 1 TB of OneDrive storage through the college's Microsoft 365 access. Installable on up to 5 personal devices. Sign in with your MyNC Hub login to reach the Microsoft 365 apps. *For: NC State College students with a MyNC Hub login (employees also eligible).* Checked 2026-12-31 ✅ 🤖
+- **[Sophos Home antivirus for students](https://ncstatecollege.edu/help-desk/)**: Sophos Home Commercial Edition antivirus that the college provides for personal devices. This is an optional benefit; NCSC cannot help install or troubleshoot it on personal devices. *For: All students (faculty and staff also eligible).* Checked 2026-12-31 ✅ 🤖
 
 ## Help with classes · 1
 

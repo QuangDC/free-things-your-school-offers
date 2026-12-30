@@ -1,9 +1,19 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # University of Idaho
 
-**2 offers** · [School website](https://www.uidaho.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/university-of-idaho.toml)
+**3 offers** · [School website](https://www.uidaho.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/university-of-idaho.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
+
+## Software and subscriptions · 1
+
+[Microsoft 365](https://support.uidaho.edu/TDClient/KB/ArticleDet?ID=1554)
+
+Details for each one are under its field below.
+
+## Papers, notes and storage · 1
+
+- **[Microsoft 365](https://support.uidaho.edu/TDClient/KB/ArticleDet?ID=1554)**: Microsoft Office can be downloaded at no cost by University of Idaho students. Follow the Microsoft Office install steps in the new student checklist, using your UI account. *For: University of Idaho students.* Checked 2026-12-31 ✅ 🤖
 
 ## Help with classes · 1
 

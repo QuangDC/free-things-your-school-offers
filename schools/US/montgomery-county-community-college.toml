@@ -28,3 +28,12 @@ who = "Students."
 source = "https://library.mc3.edu/about/borrowing"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free access to the Microsoft Office Suite for students and staff of the college."
+who = "Students and staff of Montgomery County Community College"
+source = "https://www.mc3.edu/knowledge-base/microsoft-office/install-office-365"
+checked = 2026-12-31
+found_by = "script"

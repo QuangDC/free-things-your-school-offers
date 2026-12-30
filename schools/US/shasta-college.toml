@@ -19,3 +19,13 @@ who = "Students and staff."
 source = "https://www.shastacollege.edu/student-resources/student-services/undocually-central/legal-resources/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Virtual peer tutoring"
+category = "learning"
+summary = "Free online peer tutoring for many courses, including math, business, science, writing and Canvas."
+who = "Shasta College students"
+limits = "Appointments are booked through the eSARS scheduler and need a student ID"
+source = "https://www.shastacollege.edu/student-resources/campus-centers/tutoring-learning-centers/tutoring-services/"
+checked = 2026-12-31
+found_by = "script"

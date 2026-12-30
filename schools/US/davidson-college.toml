@@ -46,3 +46,12 @@ who = "Students."
 source = "https://www.davidson.edu/offices-and-services/student-health-and-well-being/counseling-services/services-offered/timelycare-virtual-services"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Read&Write premium software"
+category = "software"
+summary = "Premium version of the Read&Write text-to-speech and study software, free to Davidson students."
+who = "Davidson students"
+source = "https://www.davidson.edu/offices-and-services/academic-access-disability-resources/academic-access/academic-success-toolkit"
+checked = 2026-12-31
+found_by = "script"

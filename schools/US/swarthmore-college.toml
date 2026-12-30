@@ -19,3 +19,12 @@ who = "Students."
 source = "https://www.swarthmore.edu/counseling-and-psychological-services/timelycare-virtual-mental-health-care"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Adobe Express for students"
+category = "software"
+summary = "Adobe Express design app, which the ITS page says is free for all Swarthmore students."
+who = "All Swarthmore students"
+source = "https://blogs.swarthmore.edu/its/category/software/adobe-creative-cloud-suite/"
+checked = 2026-12-31
+found_by = "script"

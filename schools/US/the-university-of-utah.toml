@@ -28,3 +28,23 @@ who = "Students."
 source = "https://studentaffairs.utah.edu/student-life.php"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Campus Microsoft 365 suite, free for current students through the University of Utah software program."
+who = "Current University of Utah students"
+limits = "Each user receives 1TB of secure storage."
+source = "https://attheu.utah.edu/announcements/save-on-software-get-it-from-the-u-for-free-or-close-to-it/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Adobe Creative Cloud for students"
+category = "software"
+summary = "Adobe Creative Cloud apps and suite access, available online to current University of Utah students."
+who = "Current University of Utah students"
+limits = "Includes 100GB of storage."
+source = "https://attheu.utah.edu/announcements/save-on-software-get-it-from-the-u-for-free-or-close-to-it/"
+checked = 2026-12-31
+found_by = "script"

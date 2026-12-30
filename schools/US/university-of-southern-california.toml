@@ -10,3 +10,25 @@ who = "Students."
 source = "https://transnet.usc.edu/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "LinkedIn Learning for USC students"
+category = "learning"
+summary = "Free access to LinkedIn Learning courses for current USC students."
+who = "Current USC students"
+how = "Log in with your USC email address as your organization account."
+limits = "Access depends on current USC affiliation. No usage caps are listed."
+source = "https://itservices.usc.edu/linkedin-learning/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Adobe Creative Cloud apps for USC students"
+category = "software"
+summary = "Adobe Creative Cloud products free for USC students, through campus computing centers and USC CloudApps."
+who = "Current USC students"
+how = "Use the campus computing centers or USC CloudApps."
+limits = "Some apps need a USC secure network or VPN. Faculty and staff are not covered by this free offer."
+source = "https://software.usc.edu/adobecc/"
+checked = 2026-12-31
+found_by = "script"

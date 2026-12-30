@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Jamestown Community College
 
-**3 offers** · [School website](https://www.sunyjcc.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/jamestown-community-college.toml)
+**4 offers** · [School website](https://www.sunyjcc.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/jamestown-community-college.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -18,6 +18,10 @@ Details for each one are under its field below.
 ## Food · 1
 
 - **[Student Food Pantry](https://www.sunyjcc.edu/support/get-help/food-pantry)**: Donated food and hygiene products, handed out privately on two campuses. Stock depends on donations. Visit the pantry on your campus. *For: Any student in need on the Jamestown or Cattaraugus County campuses.* Checked 2026-12-30 ✅
+
+## Health, counselling and gym · 1
+
+- **[BetterMynd online counselling](https://www.sunyjcc.edu/news-note/suny-jcc-partnering-bettermynd-deliver-free-online-mental-health-counseling-students)**: Online therapy sessions with licensed counsellors, offered to JCC students at no cost through BetterMynd. Follow the BetterMynd link from the JCC news item. *For: JCC students.* Checked 2026-12-31 ✅ 🤖
 
 ## Finding a job · 1
 

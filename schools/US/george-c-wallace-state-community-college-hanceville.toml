@@ -46,3 +46,14 @@ who = "Students."
 source = "https://www.wallacestate.edu/student-resources.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Work Wardrobe professional clothing"
+category = "career"
+summary = "Free professional clothes and styling tips for students who are looking for a job."
+who = "Students seeking employment"
+how = "Visit the Work Wardrobe in the Student Center."
+limits = "Only for students seeking employment."
+source = "https://wallacestate.edu/student-resources.html"
+checked = 2026-12-31
+found_by = "script"

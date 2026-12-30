@@ -10,3 +10,14 @@ who = "Students and staff."
 source = "https://bucknell.teamdynamix.com/TDClient/40/IT/KB/Category/10/Software-Services"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Bison Bikes semester loan"
+category = "transport"
+summary = "Campus bike share where students reserve a bike for the semester through a lottery."
+who = "Bucknell students"
+how = "Enter the semester lottery; the request form is posted before each semester."
+limits = "Lottery each semester; fall bikes run to end of November, spring from mid-March."
+source = "https://www.bucknell.edu/azdirectory/student-affairs/outdoor-education-leadership/rental-and-outfitting-center-bison-bikes"
+checked = 2026-12-31
+found_by = "script"

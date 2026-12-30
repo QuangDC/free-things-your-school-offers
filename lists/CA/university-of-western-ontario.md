@@ -1,15 +1,19 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # University of Western Ontario
 
-**1 offer** · [School website](https://www.uwo.ca/) · [All schools in Canada](../CA.md) · [Edit this school](../../schools/CA/university-of-western-ontario.toml)
+**2 offers** · [School website](https://www.uwo.ca/) · [All schools in Canada](../CA.md) · [Edit this school](../../schools/CA/university-of-western-ontario.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 1
+## Software and subscriptions · 2
 
-[Microsoft 365](https://wts.uwo.ca/microsoft-365/)
+[MATLAB for personal computers](https://ssts.uwo.ca/students/software-for-students.html), [Microsoft 365](https://wts.uwo.ca/microsoft-365/)
 
 Details for each one are under its field below.
+
+## Engineering and architecture · 1
+
+- **[MATLAB for personal computers](https://ssts.uwo.ca/students/software-for-students.html)**: MATLAB site licence that eligible Western students can install on their personal computers. The licence covers personal computers. *For: Eligible undergraduate and graduate students.* Also for: Science, maths and data. Checked 2026-12-31 ✅ 🤖
 
 ## Papers, notes and storage · 1
 

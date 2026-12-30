@@ -19,3 +19,22 @@ who = "Students."
 source = "https://jefferson.kctcs.edu/current-students/student-resources/libraries/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Full version of Microsoft Office 365 Pro Plus that students can install on their own computers and phones."
+who = "Students currently enrolled in a course at a KCTCS college"
+limits = "Up to 5 devices. Works only while enrolled in at least one class at a KCTCS college."
+source = "https://jefferson.kctcs.edu/current-students/faqs/technical/index.aspx"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Read & Write literary software"
+category = "software"
+summary = "Free literary software that helps with reading, writing and online research."
+who = "Current Jefferson students who use the student software downloads page"
+source = "https://jefferson.kctcs.edu/current-students/academic-resources/student-downloads.aspx"
+checked = 2026-12-31
+found_by = "script"

@@ -19,3 +19,13 @@ who = "Students."
 source = "https://www.tsc.fl.edu/student-life/student-resource-center/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Tutoring at Learning Commons"
+category = "learning"
+summary = "One-on-one tutoring and study support from the Learning Commons, offered at no charge to students."
+who = "Tallahassee State College students"
+how = "Visit the Learning Commons at TSC."
+source = "https://www.tsc.fl.edu/academics/academic-divisions/learning-commons/"
+checked = 2026-12-31
+found_by = "script"

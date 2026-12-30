@@ -1,9 +1,13 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Aurora University
 
-**3 offers** · [School website](https://aurora.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/aurora-university.toml)
+**4 offers** · [School website](https://aurora.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/aurora-university.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
+
+## Help with classes · 1
+
+- **[Academic Support Center tutoring](https://aurora.edu/academics/resources/academic-support-center/index.html)**: Free tutoring, study skills help and writing support from the university's Academic Support Center. Tutoring is offered for many undergraduate classes. *For: Aurora University students.* Checked 2026-12-31 ✅ 🤖
 
 ## Printing · 1
 

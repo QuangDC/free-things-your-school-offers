@@ -19,3 +19,13 @@ who = "Students and staff."
 source = "https://www.mtroyal.ca/AI/index.htm"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free access to Microsoft Office 365 apps for full-time Mount Royal students while they are enrolled."
+who = "Full-time students at Mount Royal University"
+limits = "Access is valid only while the student is enrolled at the University."
+source = "https://www.mtroyal.ca/CampusServices/CampusResources/InformationTechnology/student-apps.htm"
+checked = 2026-12-31
+found_by = "script"

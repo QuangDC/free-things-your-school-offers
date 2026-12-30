@@ -11,3 +11,23 @@ how = "Open the library's newspaper database link and register with your GSU ema
 limits = "You must re-register once a year."
 source = "https://research.library.gsu.edu/news/databases"
 checked = 2026-12-30
+
+[[offers]]
+name = "LinkedIn Learning"
+category = "learning"
+summary = "Online video courses on software, business and career skills, open to students with a campus ID login."
+who = "Georgia State students with a GSU campus ID"
+how = "Sign in with your GSU campus ID and password"
+source = "https://sites.gsu.edu/assignmedia/?p=1293"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "The full Microsoft Office suite, offered by the university library to its community for download."
+who = "Faculty, staff and currently enrolled Georgia State students"
+limits = "Only for faculty, staff and currently enrolled students"
+source = "https://answers.library.gsu.edu/faq/79005"
+checked = 2026-12-31
+found_by = "script"

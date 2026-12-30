@@ -10,3 +10,14 @@ who = "Students."
 source = "https://www.redwoods.edu/services/sass/alternate-media-assistive-technology.php"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Word, Excel, PowerPoint and other Office apps, used in the browser or installed on a personal computer."
+who = "All College of the Redwoods students with a CR student account."
+how = "Sign in to your CR account, open the MyCR Portal for web apps, or follow the Microsoft Apps installation guide to download Office."
+limits = "Needs a CR student account."
+source = "https://www.redwoods.edu/online/online-readiness/index.php"
+checked = 2026-12-31
+found_by = "script"

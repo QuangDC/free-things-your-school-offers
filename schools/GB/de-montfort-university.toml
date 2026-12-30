@@ -30,3 +30,14 @@ who = "Students."
 source = "https://library.dmu.ac.uk//linkedin"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Microsoft 365 subscription with the latest Office apps and 1 TB of OneDrive cloud storage."
+who = "DMU students"
+how = "Get the installers through MyDMU or Office.com, as the library guide describes."
+limits = "Install on up to 5 devices (PCs, Macs, tablets and phones)."
+source = "https://library.dmu.ac.uk/ms365"
+checked = 2026-12-31
+found_by = "script"

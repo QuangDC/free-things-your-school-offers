@@ -46,3 +46,14 @@ who = "Students."
 source = "https://www.leedstrinity.ac.uk/student-support-and-wellbeing/mental-health/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "IBM SPSS statistics software"
+category = "software"
+summary = "IBM SPSS statistics software, offered to students on their own devices at no cost while enrolled."
+who = "Leeds Trinity students"
+how = "Check the IT Support tile in myLTU for the current download."
+limits = "Free to use while you are a student."
+source = "https://www.leedstrinity.ac.uk/it-services/"
+checked = 2026-12-31
+found_by = "script"

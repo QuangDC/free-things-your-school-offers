@@ -19,3 +19,14 @@ who = "Students."
 source = "https://www.oxy.edu/offices-services/its"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Canva Pro"
+category = "software"
+summary = "Premium Canva design tool with Pro features, given to all Occidental students at no cost."
+who = "All Occidental College students, automatically, with an oxy.edu login."
+how = "Go to canva.com, choose login, pick Continue with Google, and sign in with your Oxy credentials."
+limits = "License expires when your Oxy login is disabled. Designs are visible only to you unless shared."
+source = "https://www.oxy.edu/offices-services/its/services/software/canva-pro-students"
+checked = 2026-12-31
+found_by = "script"

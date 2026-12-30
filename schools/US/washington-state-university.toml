@@ -67,3 +67,23 @@ who = "Students."
 source = "https://vancouver.wsu.edu/student-life-support/basic-needs/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Word, Excel, PowerPoint, Outlook and OneDrive through the WSU Microsoft license."
+who = "Enrolled WSU students"
+limits = "Access starts the first day of the semester for new students"
+source = "https://its.wsu.edu/student-technology-at-wsu/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Adobe Creative Cloud"
+category = "software"
+summary = "Adobe Creative Cloud and Adobe Express for WSU students in courses that need them."
+who = "Enrolled WSU students in courses that require Creative Cloud"
+limits = "Licenses are reserved for students in courses that require Creative Cloud access"
+source = "https://its.wsu.edu/student-technology-at-wsu/"
+checked = 2026-12-31
+found_by = "script"

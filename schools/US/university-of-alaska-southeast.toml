@@ -19,3 +19,13 @@ who = "Students."
 source = "https://uas.alaska.edu/helpdesk/sitemap.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Assistive text-to-speech software"
+category = "software"
+summary = "Text-to-speech assistive software that the Disability Services page lists as free for students."
+who = "Students, staff and faculty; download needs an alaska.edu login"
+limits = "Download requires alaska.edu login credentials."
+source = "https://uas.alaska.edu/dss/resources/assistive_technology.html"
+checked = 2026-12-31
+found_by = "script"

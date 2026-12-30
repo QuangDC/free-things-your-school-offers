@@ -28,3 +28,13 @@ who = "Students."
 source = "https://www.union.edu/counseling-center"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "LinkedIn Learning"
+category = "learning"
+summary = "Online video course library covering software, creative and business skills."
+who = "Union College students"
+how = "Log in with your Union College login."
+source = "https://www.union.edu/becker-career-center/skill-development-hub"
+checked = 2026-12-31
+found_by = "script"

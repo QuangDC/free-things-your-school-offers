@@ -19,3 +19,13 @@ who = "Students."
 source = "https://www.collegeofsanmateo.edu/personalcounseling/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Learning Center tutoring"
+category = "learning"
+summary = "Free individual and small-group tutoring in many subjects, offered by the CSM Learning Center."
+who = "Currently enrolled CSM students"
+limits = "Only for currently enrolled CSM students; students must follow the CSM code of conduct."
+source = "https://www.collegeofsanmateo.edu/learningcenter/tutoring.asp"
+checked = 2026-12-31
+found_by = "script"

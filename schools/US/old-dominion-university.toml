@@ -19,3 +19,14 @@ who = "Students."
 source = "https://www.odu.edu/career-leadership/pantry"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office apps and 100GB of OneDrive storage, covered by ODU's campus license with Microsoft."
+who = "Current ODU students, faculty and staff"
+how = "Sign in at office365.odu.edu with your ODU email and MIDAS password, then download Office."
+limits = "Install on up to five PCs or Macs plus mobile devices. For personal use only, not university-managed computers. Free only while you are part of ODU."
+source = "https://www.odu.edu/microsoft365"
+checked = 2026-12-31
+found_by = "script"

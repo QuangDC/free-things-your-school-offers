@@ -1,13 +1,13 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # The University of Texas at San Antonio
 
-**5 offers** · [School website](https://www.utsa.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/the-university-of-texas-at-san-antonio.toml)
+**7 offers** · [School website](https://www.utsa.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/the-university-of-texas-at-san-antonio.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 3
+## Software and subscriptions · 4
 
-[Adobe Creative Cloud](https://innovation.utsa.edu/strategic-initiatives/adobe/), [MATLAB and ChemDraw](https://www.utsa.edu/techsolutions/students/software/), [TimelyCare](https://www.utsa.edu/students/wellbeing/services/timelycare.html)
+[Adobe Creative Cloud](https://innovation.utsa.edu/strategic-initiatives/adobe/), [MATLAB and ChemDraw](https://www.utsa.edu/techsolutions/students/software/), [Microsoft 365](https://www.utsa.edu/techsolutions/gateway/office-pro-plus-for-students.html), [TimelyCare](https://www.utsa.edu/students/wellbeing/services/timelycare.html)
 
 Details for each one are under its field below.
 
@@ -19,6 +19,10 @@ Details for each one are under its field below.
 
 - **[MATLAB and ChemDraw](https://www.utsa.edu/techsolutions/students/software/)**: Install MATLAB for computing and ChemDraw for chemistry drawings on your own device. Requires a UTSA login. Follow the download links on the Student Software page. *For: UTSA students, faculty and staff.* Also for: Science, maths and data. Checked 2026-12-30 ✅
 
+## Papers, notes and storage · 1
+
+- **[Microsoft 365](https://www.utsa.edu/techsolutions/gateway/office-pro-plus-for-students.html)**: Office Professional Plus suite (Word, Excel, PowerPoint and similar) for UTSA students to install on personal devices. Install on up to five personal devices; Microsoft Teams is not licensed for students. *For: All UTSA students.* Checked 2026-12-31 ✅ 🤖
+
 ## Help with classes · 1
 
 - **[Tutoring](https://www.utsa.edu/studentsuccess/academic-support/tutoring.html)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
@@ -27,6 +31,7 @@ Details for each one are under its field below.
 
 - **[Bus, shuttle or transit rides](https://hcap.utsa.edu/student-success/)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
-## Health, counselling and gym · 1
+## Health, counselling and gym · 2
 
+- **[Counseling and mental health (Wellness 360)](https://www.utsa.edu/students/wellbeing/services/counseling.html)**: Counseling and mental health services from Wellness 360 at UTSA. Individual short-term counseling is up to 6 sessions per semester. Contact Wellness 360 Counseling and Psychiatry Services. *For: Registered UTSA students.* Checked 2026-12-31 ✅ 🤖
 - **[TimelyCare](https://www.utsa.edu/students/wellbeing/services/timelycare.html)**: Online counselling and health support. *For: Students.* Checked 2026-12-30 ✅ 🤖

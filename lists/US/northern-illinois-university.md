@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Northern Illinois University
 
-**7 offers** · [School website](https://www.niu.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/northern-illinois-university.toml)
+**8 offers** · [School website](https://www.niu.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/northern-illinois-university.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -19,8 +19,9 @@ Details for each one are under its field below.
 
 - **[Laptops for students](https://library.niu.edu/university-libraries/rooms/technology.shtml)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
 
-## Help with classes · 1
+## Help with classes · 2
 
+- **[Kaplan All Access platform](https://www.niu.edu/online/student-support/newsletters/niu-online-newsletter-april2025.html)**: Kaplan test prep, career credential and skill-building courses for NIU students. Newsletter dated April 2025. *For: NIU students.* Checked 2026-12-31 ✅ 🤖
 - **[Tutoring](https://www.niu.edu/student-life/huskie-guides/index.shtml)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Getting around · 1

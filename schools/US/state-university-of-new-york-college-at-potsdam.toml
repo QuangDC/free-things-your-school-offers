@@ -19,3 +19,13 @@ who = "Students."
 source = "https://www.potsdam.edu/academics/resources/tutoring"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office desktop apps (ProPlus) that active students can install on their own computers."
+who = "Active SUNY Potsdam students"
+limits = "Can be activated on 5 devices at the same time. Graduates and retirees do not qualify."
+source = "https://www.potsdam.edu/about/administrative-offices/computing-technology-services/services/office-365"
+checked = 2026-12-31
+found_by = "script"

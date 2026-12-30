@@ -19,3 +19,14 @@ who = "Students."
 source = "https://www.wpunj.edu/commuter/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Microsoft Office apps for students, installable on several personal devices using the university login."
+who = "Enrolled WPU students with a university account"
+how = "Log in to WPConnect with your WPU account and download Office 365."
+limits = "Up to 5 computers, 5 phones and 5 tablets; access ends after you leave the university."
+source = "https://itwiki.wpunj.edu/index.php/Microsoft_Office_365"
+checked = 2026-12-31
+found_by = "script"

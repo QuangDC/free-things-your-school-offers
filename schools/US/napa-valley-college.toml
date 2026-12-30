@@ -19,3 +19,14 @@ who = "Students."
 source = "https://www.napavalley.edu/student-services-and-resources/academic-support-programs/index.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "On-campus therapy (MENTIS)"
+category = "health"
+summary = "Free one-to-one therapy from the MENTIS mental health service at Napa Valley College, given in person on campus."
+who = "Active NVC students"
+how = "Contact the MENTIS mental health services on campus"
+limits = "In-person, on campus"
+source = "https://www.napavalley.edu/student-services-and-resources/basic-needs-center/health-and-wellness.html"
+checked = 2026-12-31
+found_by = "script"

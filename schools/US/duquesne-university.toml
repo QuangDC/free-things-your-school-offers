@@ -10,3 +10,14 @@ who = "Students."
 source = "https://www.duq.edu/life-at-duquesne/health-recreation-wellness/counseling-services/index.php"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office apps such as Word, Excel, PowerPoint, Outlook and OneNote, installed on the student's own computer or phone."
+who = "Students, faculty and full-time employees; part-time staff are excluded."
+how = "Sign in with your university email and download Microsoft Office from the university's services portal."
+limits = "Up to five student or personally owned devices. University-owned computers are handled through the Software Center or Self Service."
+source = "https://services.duq.edu/TDClient/30/Portal/Requests/ServiceDet?ID=125"
+checked = 2026-12-31
+found_by = "script"

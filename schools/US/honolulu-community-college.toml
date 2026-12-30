@@ -19,3 +19,13 @@ who = "Students."
 source = "https://www.honolulu.hawaii.edu/services/family-support-basic-needs/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Tutor.com online tutoring"
+category = "learning"
+summary = "Tutor.com is an online tutoring service that Honolulu CC says is free and open 24 hours a day."
+who = "All community college students in the University of Hawaii system"
+how = "Access it 24/7 through MyUH Services"
+source = "https://www.honolulu.hawaii.edu/services/tutoring/"
+checked = 2026-12-31
+found_by = "script"

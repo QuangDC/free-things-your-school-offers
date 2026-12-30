@@ -37,3 +37,14 @@ who = "Students and staff."
 source = "https://it.semo.edu/TDClient/93/IT/KB/Category/255/Software-Installation-Troubleshooting"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free download of Microsoft Office 365 desktop apps, with university email and OneDrive, for enrolled students."
+who = "All enrolled Southeast students (and current employees)."
+how = "Sign in at office.com with your SEMO account, then choose Install Apps > Microsoft 365 apps."
+limits = "Install on personal machines only, not campus PCs. Access ends about one year after graduation."
+source = "https://it.semo.edu/TDClient/93/IT/KB/ArticleDet?ID=862"
+checked = 2026-12-31
+found_by = "script"

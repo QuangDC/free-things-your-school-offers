@@ -28,3 +28,24 @@ who = "Students."
 source = "https://www.huntingdon.edu/campus-life/health-wellness/counseling-services/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "New York Times full digital access"
+category = "news"
+summary = "Huntingdon students can register with their school email for full access to The New York Times site."
+who = "Huntingdon students, faculty and staff with a Huntingdon email"
+how = "Complete the short registration on the library guide using your Huntingdon email address."
+source = "https://libguides.huntingdon.edu/English-105/106-Resources-LibGuide"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Wall Street Journal digital access"
+category = "news"
+summary = "Huntingdon students can register with their school email for full digital access to The Wall Street Journal."
+who = "Huntingdon students, faculty and staff with a Huntingdon email"
+how = "Complete the registration on the library guide using your Huntingdon email address."
+limits = "Access can be customised; newsletters can be chosen."
+source = "https://libguides.huntingdon.edu/English-105/106-Resources-LibGuide"
+checked = 2026-12-31
+found_by = "script"

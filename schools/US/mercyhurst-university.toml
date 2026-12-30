@@ -10,3 +10,24 @@ who = "Students."
 source = "https://www.mercyhurst.edu/student-life/commuters"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office suite, available to current students through their Mercyhurst Office 365 email account."
+who = "Current Mercyhurst University students"
+how = "Use your Mercyhurst Office 365 account to access Microsoft Office"
+source = "https://www.mercyhurst.edu/academics/distance-learning"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Cohen Student Health Center services"
+category = "health"
+summary = "Care at the Cohen Student Health Center, with no charge for the services themselves."
+who = "Registered students with health forms on file"
+how = "Register with the Health Center and file your health forms"
+limits = "Access is limited to registered students who have health forms on file"
+source = "https://www.mercyhurst.edu/campus-life/cohen-student-health-center"
+checked = 2026-12-31
+found_by = "script"

@@ -28,3 +28,12 @@ who = "Students."
 source = "https://willistonstate.edu/students/Information-Technology/Laptop-Checkout/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "NetTutor online tutoring"
+category = "learning"
+summary = "Online tutoring from NetTutor, which the college provides to its enrolled students."
+who = "All currently enrolled Williston State College students"
+source = "https://willistonstate.edu/academics/Tutoring-Services/"
+checked = 2026-12-31
+found_by = "script"

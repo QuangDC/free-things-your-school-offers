@@ -19,3 +19,24 @@ who = "Students."
 source = "https://wellness.nmsu.edu/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "LinkedIn Learning"
+category = "learning"
+summary = "Online video courses on work and tech skills, accessed through the NMSU single sign-on login."
+who = "Active students, faculty and staff at NMSU, DACC, Alamogordo and Grants"
+how = "Sign in to li.nmsu.edu with your NMSU Single Sign-On (SSO) login."
+limits = "Access is tied to an active NMSU account."
+source = "https://li.nmsu.edu/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft 365 desktop apps that NMSU students can download to their own computer."
+who = "NMSU students"
+how = "Sign in at office.com with your NMSU email and passphrase, then install from there."
+source = "https://help.nmsu.edu/TDClient/267/Portal/KB/ArticleDet?ID=3735"
+checked = 2026-12-31
+found_by = "script"

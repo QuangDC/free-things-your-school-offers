@@ -19,3 +19,14 @@ who = "Students."
 source = "https://stephens.edu/life-at-stephens/health-wellness/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Tutoring at Student Success Center"
+category = "learning"
+summary = "Free one-to-one or small-group academic support from tutors at the Margaret Campbell Student Success Center."
+who = "Full-time Stephens College students"
+how = "Contact the Margaret Campbell Student Success Center"
+limits = "Only for full-time students"
+source = "https://stephens.edu/why-stephens/leadership/office-of-academic-affairs/academic-services-support/"
+checked = 2026-12-31
+found_by = "script"

@@ -10,3 +10,13 @@ who = "Students."
 source = "https://carlalbert.edu/academics/tutoring/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Current students can get a free download of Microsoft Office 365, which includes Word, through the college IT team."
+who = "Current CASC students"
+limits = "Only for current CASC students."
+source = "https://online.carlalbert.edu/casc-online-resources/"
+checked = 2026-12-31
+found_by = "script"

@@ -10,3 +10,13 @@ who = "Students."
 source = "https://www.ntcc.edu/academics/tutoring"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office suite that NTCC students can install on up to five of their own devices."
+who = "Students enrolled at Northeast Texas Community College"
+limits = "Up to 5 devices. Must be a student at NTCC."
+source = "https://ntcc.edu/free-office-installation"
+checked = 2026-12-31
+found_by = "script"

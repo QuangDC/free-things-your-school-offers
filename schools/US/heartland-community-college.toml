@@ -37,3 +37,12 @@ who = "Students."
 source = "https://www.heartland.edu/careerCenter/students.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "LinkedIn Learning"
+category = "learning"
+summary = "Online courses from LinkedIn Learning on software and career skills, with thousands of expert-led lessons."
+who = "Heartland Community College students"
+source = "https://www.heartland.edu/success/"
+checked = 2026-12-31
+found_by = "script"

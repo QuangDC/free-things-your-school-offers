@@ -19,3 +19,12 @@ who = "Students."
 source = "https://www.wlc.edu/about-wlc/offices-resources/information-technology/index.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "BoodleBox AI models for all students"
+category = "ai"
+summary = "College-wide AI platform giving students access to advanced AI models such as GPT-4, Claude and Perplexity."
+who = "WLC students"
+source = "https://www.wlc.edu/news/academics/boodlebox.html"
+checked = 2026-12-31
+found_by = "script"

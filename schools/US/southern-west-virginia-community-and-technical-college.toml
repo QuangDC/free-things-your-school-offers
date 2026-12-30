@@ -28,3 +28,14 @@ who = "Students."
 source = "https://www.southernwv.edu/current-students/student-services/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "BetterMynd online therapy sessions"
+category = "health"
+summary = "Free 50-minute online therapy sessions with a licensed counselor through the BetterMynd service."
+who = "Southern students"
+how = "Book online at the BetterMynd students link, or call the listed phone line to reach a counselor."
+limits = "Sessions are 50 minutes long."
+source = "https://www.southernwv.edu/current-students/mental-health-wellness/"
+checked = 2026-12-31
+found_by = "script"

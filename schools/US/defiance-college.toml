@@ -10,3 +10,14 @@ who = "Students."
 source = "https://www.defiance.edu/accessibility-counseling/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Peer tutoring"
+category = "learning"
+summary = "Trained peer tutors offer one-to-one or group tutoring for most courses."
+who = "Defiance College students"
+how = "Schedule a tutor through the Academic Support Center."
+limits = "Offered for most courses only"
+source = "https://library.defiance.edu/ASC/Welcome"
+checked = 2026-12-31
+found_by = "script"

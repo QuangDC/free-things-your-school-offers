@@ -28,3 +28,13 @@ who = "Students."
 source = "https://www.csi.edu/apps/default.aspx"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Office 365 desktop and mobile apps for students, with Teams and online storage."
+who = "Active students."
+limits = "Up to 5TB of secure online storage."
+source = "https://www.csi.edu/apps/"
+checked = 2026-12-31
+found_by = "script"

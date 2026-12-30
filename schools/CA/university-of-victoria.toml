@@ -19,3 +19,12 @@ who = "Students."
 source = "https://www.uvic.ca/library/find-borrow/borrowing/index.php"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "UVic offers Microsoft 365 apps at no cost, on web, Windows, Mac, phone and tablet."
+who = "UVic students and employees"
+source = "https://www.uvic.ca/systems/services/pages/microsoft-365.php"
+checked = 2026-12-31
+found_by = "script"

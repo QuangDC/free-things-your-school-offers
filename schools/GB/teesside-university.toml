@@ -40,3 +40,12 @@ who = "Students."
 source = "https://www.tees.ac.uk/sections/stud/counselling.cfm"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Blackbullion money management"
+category = "learning"
+summary = "Online money-management resource with content on budgeting and managing debt."
+who = "All Teesside University students"
+source = "https://www.tees.ac.uk/sections/stud/money.cfm"
+checked = 2026-12-31
+found_by = "script"

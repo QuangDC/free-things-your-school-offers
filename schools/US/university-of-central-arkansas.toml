@@ -19,3 +19,24 @@ who = "Students."
 source = "https://uca.edu/counseling/transition-of-care-guide/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Office 365 desktop software that UCA students can download for free on personal devices."
+who = "UCA students"
+limits = "For personal use only."
+source = "https://uca.edu/online/microsoft-office-365-proplus/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "ReadSpeaker text-to-speech software"
+category = "software"
+summary = "Text-to-speech software from the accessibility office, integrated with Blackboard and Canvas."
+who = "Students, faculty and staff (students included)"
+how = "Available through the Office of Accessibility Resources and Services (OARS)."
+limits = "Integrates with Blackboard and Canvas; compatible with .xlsx, .docx and .pptx files."
+source = "https://uca.edu/oars/understanding-accessibility/assistive-technology/"
+checked = 2026-12-31
+found_by = "script"

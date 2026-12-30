@@ -19,3 +19,14 @@ who = "Students."
 source = "https://inside.wooster.edu/technology/knowledge-base/checking-out-equipment/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "WayGo fixed-route bus service"
+category = "transport"
+summary = "The college gives students a free fixed-route bus service run by the City of Wooster transit system, WayGo."
+who = "All College of Wooster students"
+how = "Show your College of Wooster ID card to the driver each time you ride."
+limits = "Riders must show the CoW ID. Hourly route, Monday to Saturday hours only, with no service on listed holidays or during snow emergencies."
+source = "https://inside.wooster.edu/facilities/the-transportation-department/"
+checked = 2026-12-31
+found_by = "script"

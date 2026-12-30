@@ -31,3 +31,12 @@ how = "Open the tools from the careers service's digital resources page."
 limits = "The page does not list limits; the job simulations come from an outside provider, The Forage."
 source = "https://www.shu.ac.uk/careers/resources"
 checked = 2026-12-30
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Office 365 apps (Word, PowerPoint, Excel, OneNote, Sway, OneDrive) that Hallam students can download and use free."
+who = "Sheffield Hallam University students"
+source = "https://www.shu.ac.uk/myhallam/it-and-library/it-help/software/free-and-discounted-software/microsoft-apps---office-365"
+checked = 2026-12-31
+found_by = "script"

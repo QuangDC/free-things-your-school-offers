@@ -10,3 +10,33 @@ who = "Students."
 source = "https://www.uncw.edu/myuncw/seahawk-life/health-wellness/healthy-hawks/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Word, Excel and PowerPoint from Microsoft 365, installed on personal computers and devices with a UNCW login."
+who = "UNCW students, faculty and staff"
+how = "Install the Microsoft 365 apps with your UNCW account through the university IT pages."
+limits = "Up to five personal devices."
+source = "https://www.uncw.edu/news/business-affairs/its/2026/09/cio-update"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Adobe Express"
+category = "software"
+summary = "Adobe Express design tool for making graphics, posts and short visual projects."
+who = "UNCW students, faculty and staff"
+source = "https://www.uncw.edu/news/business-affairs/its/2026/09/cio-update"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "LinkedIn Learning courses"
+category = "learning"
+summary = "Online video courses and certificates on work, software and technical skills from LinkedIn Learning."
+who = "UNCW students"
+limits = "Activation uses UNCW credentials."
+source = "https://uncw.edu/myuncw/academics/deel/online-teaching-strategies/linkedin-learning"
+checked = 2026-12-31
+found_by = "script"

@@ -19,3 +19,23 @@ who = "Students."
 source = "https://www.alextech.edu/college-services/counseling/basic-needs"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Students can download and install the most recent version of Microsoft Office for free on their own devices."
+who = "Students and employees"
+source = "https://www.alextech.edu/college-services/it-department"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Jennie's Cupboard food pantry"
+category = "food"
+summary = "Campus food pantry giving students free food, self-care and cleaning items."
+who = "ATCC students with a current ATCC student ID"
+how = "Show your current ATCC student ID at Jennie's Cupboard"
+limits = "Current ATCC student ID required. Hours: Mon-Thu 10 AM-6 PM, Fri 10 AM-2 PM; hours may vary."
+source = "https://www.alextech.edu/campus-amenities/jennies-cupboard"
+checked = 2026-12-31
+found_by = "script"

@@ -28,3 +28,13 @@ who = "Students."
 source = "https://www.nvcc.edu/about/offices/wellness/telehealth-services.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Office 365 cloud suite provided free to NOVA students while they stay enrolled and have paid."
+who = "Students actively enrolled in courses who have made payment"
+limits = "Free only while actively enrolled and paid. Installed at user's own risk; the IT Help Desk gives no support."
+source = "https://www.nvcc.edu/student-resources/technology/software.html"
+checked = 2026-12-31
+found_by = "script"

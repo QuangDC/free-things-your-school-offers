@@ -19,3 +19,13 @@ who = "Students."
 source = "https://louisiana.edu/current-students"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft 365 Office apps and online services through the university's Microsoft 365 subscription."
+who = "UL Lafayette students"
+how = "Sign in at m365.louisiana.edu to access your Microsoft 365 subscription."
+source = "https://servicedesk.louisiana.edu/TDClient/277/Portal/KB/Article/20182/Microsoft-365-Software"
+checked = 2026-12-31
+found_by = "script"

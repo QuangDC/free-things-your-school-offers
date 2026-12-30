@@ -19,3 +19,13 @@ who = "Students."
 source = "https://www.ncmich.edu/student-life/campus-housing/amenities.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office 365 apps, including OneNote, available through the student Portal at no cost."
+who = "Enrolled North Central Michigan College students (page does not state eligibility in full)"
+how = "Access Office 365 from your student Portal."
+source = "https://www.ncmich.edu/academics/learning-support-services/"
+checked = 2026-12-31
+found_by = "script"

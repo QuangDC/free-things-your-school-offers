@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Yavapai College
 
-**7 offers** · [School website](https://www.yc.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/yavapai-college.toml)
+**8 offers** · [School website](https://www.yc.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/yavapai-college.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -35,3 +35,7 @@ Details for each one are under its field below.
 
 - **[Campus gym](https://www.yc.edu/v6/schools/hewe/hper-pages/fitness-center.html)**: Use of the campus fitness or recreation center. *For: Students.* Checked 2026-12-30 ✅ 🤖
 - **[Counselling](https://www.yc.edu/v6/student-services/wellness/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+
+## Finding a job · 1
+
+- **[Ruff's Closet free attire](https://www.yc.edu/v6/campus-activities/ruffs-closet.html)**: Free business and business-casual clothing for students who need outfits for interviews, internships, work or presentations. Run by the student government. *For: Yavapai College students.* Checked 2026-12-31 ✅ 🤖

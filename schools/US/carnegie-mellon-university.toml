@@ -19,3 +19,25 @@ who = "Students."
 source = "https://www.cmu.edu/student-affairs/resources/cmu-pantry/index.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft applications (campus license)"
+category = "software"
+summary = "CMU campus license gives students access to many Microsoft applications through the Microsoft Office Portal."
+who = "Students, faculty and staff of Carnegie Mellon University"
+how = "Sign in to the Microsoft Office Portal with your CMU account."
+limits = "No end date is stated."
+source = "https://www.cmu.edu/computing/software/titles/microsoft-office/index.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Adobe Express (web version)"
+category = "software"
+summary = "Adobe Express design app, used in a web browser, offered to CMU students through the university's Adobe license."
+who = "All CMU students; students without a Creative Cloud license may request a free license"
+how = "Open Adobe Express in a web browser with your CMU account, or request a free license if you do not have one."
+limits = "Educational use only, not for commercial or for-profit work."
+source = "https://www.cmu.edu/computing/software/titles/adobe-express/index.html"
+checked = 2026-12-31
+found_by = "script"

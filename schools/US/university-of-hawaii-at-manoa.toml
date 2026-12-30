@@ -20,3 +20,13 @@ who = "Students."
 source = "https://manoa.hawaii.edu/counseling/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft 365 apps and services given to eligible University of Hawaii students across the system, including Manoa."
+who = "Eligible UH students (system-wide offer, includes Manoa)"
+how = "Use your UH email address to access Microsoft@UH."
+source = "https://www.hawaii.edu/news/2026/10/19/uh-expands-microsoft-365/"
+checked = 2026-12-31
+found_by = "script"

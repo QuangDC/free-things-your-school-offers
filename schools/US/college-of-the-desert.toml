@@ -10,3 +10,14 @@ who = "Students."
 source = "https://www.collegeofthedesert.edu/students/library/default.xml"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Microsoft Office 365 for current and new COD students, installable on up to 5 devices."
+who = "Current and new COD students"
+how = "Log into your mycod.us email account to get access."
+limits = "Install on up to 5 devices."
+source = "https://www.collegeofthedesert.edu/students/dsps/high-tech-center.php"
+checked = 2026-12-31
+found_by = "script"

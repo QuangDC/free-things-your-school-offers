@@ -1,15 +1,19 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Parker University
 
-**4 offers** · [School website](https://www.parker.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/parker-university.toml)
+**6 offers** · [School website](https://www.parker.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/parker-university.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 1
+## Software and subscriptions · 3
 
-[Tutor.com](https://www.parker.edu/library-student-development/)
+[Microsoft 365](https://catalog.parker.edu/admissions/tech-requirements), [TimelyCare virtual care](https://www.parker.edu/online-student-life/), [Tutor.com](https://www.parker.edu/library-student-development/)
 
 Details for each one are under its field below.
+
+## Papers, notes and storage · 1
+
+- **[Microsoft 365](https://catalog.parker.edu/admissions/tech-requirements)**: Microsoft Office365 access for active Parker students through their university account. Use your Parker university account to sign in to Office365. *For: Active Parker University students.* Checked 2026-12-31 ✅ 🤖
 
 ## Help with classes · 2
 
@@ -20,6 +24,7 @@ Details for each one are under its field below.
 
 - **[Food pantry](https://www.parker.edu/give/)**: Groceries from the school's food pantry. *For: Students.* Checked 2026-12-30 ❔ 🤖
 
-## Health, counselling and gym · 1
+## Health, counselling and gym · 2
 
 - **[Counselling](https://www.parker.edu/library-student-development/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[TimelyCare virtual care](https://www.parker.edu/online-student-life/)**: 24/7 virtual health care service for Parker students. Access the TimelyCare virtual care service through Parker's online student pages. *For: Parker students.* Checked 2026-12-31 ✅ 🤖

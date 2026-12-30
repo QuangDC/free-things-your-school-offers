@@ -1,13 +1,13 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # University of Louisville
 
-**5 offers** · [School website](https://louisville.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/university-of-louisville.toml)
+**6 offers** · [School website](https://louisville.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/university-of-louisville.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 1
+## Software and subscriptions · 2
 
-[Adobe, Gemini and Copilot software bundle](https://louisville.edu/its/its-students)
+[Adobe, Gemini and Copilot software bundle](https://louisville.edu/its/its-students), [LinkedIn Learning](https://louisville.edu/digital-transformation/learn/linkedin-learning/students/students)
 
 Details for each one are under its field below.
 
@@ -19,6 +19,10 @@ Details for each one are under its field below.
 ## Science, maths and data · 1
 
 - **[Supplies for Success, Free Store and Hire Attire](https://student.louisville.edu/student-success-center/savyguide)**: Free notebooks and pens, loans of calculators and lab goggles, free clothes and free interview wear. Calculators and lab goggles are loans; notebooks and pens are yours to keep. Visit each service on campus or ask your Student Success Coordinator. *For: UofL students.* Also for: Finding a job, Legal, tax and money help. Checked 2026-12-30 ✅
+
+## Business, economics and marketing · 1
+
+- **[LinkedIn Learning](https://louisville.edu/digital-transformation/learn/linkedin-learning/students/students)**: Online video courses on tech, business, software and creative skills, offered through the university's digital learning center. Access is for current members of the university. A LinkedIn profile is optional. *For: Current UofL students, signed in with their UofL email.* Also for: Help with classes, Finding a job. Checked 2026-12-31 ✅ 🤖
 
 ## Getting around · 1
 

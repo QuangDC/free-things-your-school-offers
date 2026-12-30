@@ -37,3 +37,13 @@ who = "Students."
 source = "https://www.ccri.edu/doss/deanstudents/counseling/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office 365 (O365) access for CCRI students while they are enrolled."
+who = "Students enrolled at CCRI"
+limits = "Free only while you are enrolled at CCRI"
+source = "https://www.ccri.edu/online/techcorner/techservices.html"
+checked = 2026-12-31
+found_by = "script"

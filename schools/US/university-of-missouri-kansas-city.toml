@@ -58,3 +58,23 @@ who = "Students."
 source = "https://www.umkc.edu/asm/umkc-tutoring/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Financial coaching"
+category = "other"
+summary = "Free, private one-on-one financial coaching sessions from the Financial Wellness Center."
+who = "UMKC students"
+how = "Contact the Financial Wellness Center at UMKC."
+source = "https://www.umkc.edu/students/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Career guidance"
+category = "career"
+summary = "Free career guidance from UMKC Career Services to help students move from college to work."
+who = "UMKC students"
+how = "Contact UMKC Career Services."
+source = "https://www.umkc.edu/students/"
+checked = 2026-12-31
+found_by = "script"

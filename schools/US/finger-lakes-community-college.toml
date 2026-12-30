@@ -19,3 +19,12 @@ who = "Students."
 source = "https://library.flcc.edu/services/printing/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft 365 with Outlook email, Office apps and OneDrive storage."
+who = "All active FLCC students"
+source = "https://www.flcc.edu/it/student-email/"
+checked = 2026-12-31
+found_by = "script"

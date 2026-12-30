@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # University of Colorado Boulder
 
-**6 offers** · [School website](https://www.colorado.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/university-of-colorado-boulder.toml)
+**7 offers** · [School website](https://www.colorado.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/university-of-colorado-boulder.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -34,3 +34,7 @@ Details for each one are under its field below.
 ## Health, counselling and gym · 1
 
 - **[Counselling](https://www.colorado.edu/counseling)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+
+## Finding a job · 1
+
+- **[Career Academy free certificates](https://www.colorado.edu/isss/2025/10/02/career-academy-through-cu-boulder-free-career-training-programs)**: Free online, self-paced career training certificates from companies such as Google, Adobe, Tableau and IBM. *For: CU Boulder students, staff and faculty.* Checked 2026-12-31 ✅ 🤖

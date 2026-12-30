@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # University of Missouri-Kansas City
 
-**6 offers** · [School website](https://www.umkc.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/university-of-missouri-kansas-city.toml)
+**8 offers** · [School website](https://www.umkc.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/university-of-missouri-kansas-city.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -28,3 +28,11 @@
 ## Health, counselling and gym · 1
 
 - **[Counselling](https://www.umkc.edu/wellness/services/counseling/types-of-therapy.php)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+
+## Finding a job · 1
+
+- **[Career guidance](https://www.umkc.edu/students/)**: Free career guidance from UMKC Career Services to help students move from college to work. Contact UMKC Career Services. *For: UMKC students.* Checked 2026-12-31 ✅ 🤖
+
+## Legal, tax and money help · 1
+
+- **[Financial coaching](https://www.umkc.edu/students/)**: Free, private one-on-one financial coaching sessions from the Financial Wellness Center. Contact the Financial Wellness Center at UMKC. *For: UMKC students.* Checked 2026-12-31 ✅ 🤖

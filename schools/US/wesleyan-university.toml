@@ -10,3 +10,22 @@ who = "Students."
 source = "https://www.wesleyan.edu/academics/academic-support/peer-tutoring.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "BeeLine Reader reading software"
+category = "learning"
+summary = "Reading software that the page says is free for Wesleyan users."
+who = "Wesleyan users"
+how = "Activate it through WesPortal by searching for BeeLine."
+source = "https://www.wesleyan.edu/sar/technology/digital-tools.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "SensusAccess document conversion"
+category = "learning"
+summary = "Document conversion tool that the page says is free for Wesleyan users."
+who = "Wesleyan users"
+source = "https://www.wesleyan.edu/sar/technology/digital-tools.html"
+checked = 2026-12-31
+found_by = "script"

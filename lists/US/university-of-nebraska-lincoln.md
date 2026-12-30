@@ -1,19 +1,27 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # University of Nebraska-Lincoln
 
-**4 offers** · [School website](https://www.unl.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/university-of-nebraska-lincoln.toml)
+**6 offers** · [School website](https://www.unl.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/university-of-nebraska-lincoln.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 1
+## Software and subscriptions · 3
 
-[Adobe Creative Cloud](https://gsa.unl.edu/services-resources/)
+[Adobe Creative Cloud](https://gsa.unl.edu/services-resources/), [Autodesk software for students](https://huskertech.unl.edu/shop/software), [Microsoft 365](https://huskertech.unl.edu/shop/software)
 
 Details for each one are under its field below.
 
 ## Design, art, film and media · 1
 
 - **[Adobe Creative Cloud](https://gsa.unl.edu/services-resources/)**: Adobe Creative Cloud apps without a personal subscription. Paid from the student technology fee. Since February 16, 2026, Creative Cloud is by request (coursework, research or creative projects) via its.nebraska.edu/adobe; all UNL students get Adobe Express. Sign in to Adobe with your student account. *For: University of Nebraska-Lincoln students.* Checked 2026-12-30 ✅
+
+## Engineering and architecture · 1
+
+- **[Autodesk software for students](https://huskertech.unl.edu/shop/software)**: Autodesk design software, including AutoCAD, Revit and Fusion, marked free for students. *For: UNL students.* Checked 2026-12-31 ✅ 🤖
+
+## Papers, notes and storage · 1
+
+- **[Microsoft 365](https://huskertech.unl.edu/shop/software)**: Microsoft Office 365 apps offered free through the university to people affiliated with it. *For: UNL students and others affiliated with the university.* Checked 2026-12-31 ✅ 🤖
 
 ## Laptops and equipment to borrow · 1
 

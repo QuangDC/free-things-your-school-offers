@@ -37,3 +37,13 @@ who = "Students."
 source = "https://www.nwtc.edu/student-experience/counseling"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Online tutoring through Tutor.com"
+category = "learning"
+summary = "Free in-person, virtual and online tutoring across many subjects, including Tutor.com online help."
+who = "NWTC students"
+how = "Open Tutor.com from Help and Resources in your Canvas student account, then Student Tools and Resources."
+source = "https://www.nwtc.edu/student-experience/academic-coaching/study-skills"
+checked = 2026-12-31
+found_by = "script"

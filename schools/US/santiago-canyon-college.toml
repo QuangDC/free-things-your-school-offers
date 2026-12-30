@@ -19,3 +19,12 @@ who = "Students."
 source = "https://www.sccollege.edu/students/studentresources/studenthelpdesk/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Tutoring for all students"
+category = "learning"
+summary = "Zero-cost tutoring for all SCC students, provided by the college."
+who = "All SCC students"
+source = "https://www.sccollege.edu/students/studentservices/fysc/tutoring-services"
+checked = 2026-12-31
+found_by = "script"

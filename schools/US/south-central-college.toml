@@ -28,3 +28,33 @@ who = "Students and staff."
 source = "https://www.southcentral.edu/department-of-information-technology/it-services.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Campus Cupboard food and personal care items"
+category = "food"
+summary = "Free food and personal care items from the Campus Cupboard for students in need."
+who = "SCC students in need"
+how = "Visit the Campus Cupboard in person."
+source = "https://southcentral.edu/Student-Life/student-support-services.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Social worker services"
+category = "health"
+summary = "Confidential social worker support for students facing challenges that may affect their studies."
+who = "Students facing challenges that may affect their academic success"
+how = "Contact Student Support Services at the college."
+source = "https://southcentral.edu/Student-Life/student-support-services.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Employment Services career help"
+category = "career"
+summary = "Free resume and cover letter help, mock interviews, job bank access and employer connections."
+who = "All SCC students"
+how = "Contact SCC Employment Services."
+source = "https://www.southcentral.edu/employment-services/employment-services.html"
+checked = 2026-12-31
+found_by = "script"

@@ -37,3 +37,14 @@ who = "Students."
 source = "https://www.valdosta.edu/campus-life/health-recreation-and-wellness/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Autodesk and Wolfram Mathematica software"
+category = "software"
+summary = "Free Autodesk design apps and Wolfram Mathematica software for students to install."
+who = "VSU students who verify with their VSU email address"
+how = "Enter your VSU email address on the school's verification step to get access."
+limits = "Needs VSU email verification. The notice is from 2024, so the steps may have changed."
+source = "https://www.valdosta.edu/about/news/releases/2024/10/technology-assistance-for-students-and-employees-during-virtual-instruction.php"
+checked = 2026-12-31
+found_by = "script"

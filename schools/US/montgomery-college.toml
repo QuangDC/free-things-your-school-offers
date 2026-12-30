@@ -29,3 +29,13 @@ who = "Students."
 source = "https://info.montgomerycollege.edu/offices/information-technology/training/linkedin_learning.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office 365 desktop apps that students can download and install on their own devices."
+who = "Montgomery College students"
+limits = "Office can be installed on up to 5 personal devices."
+source = "https://info.montgomerycollege.edu/offices/information-technology/services/office_365.html"
+checked = 2026-12-31
+found_by = "script"

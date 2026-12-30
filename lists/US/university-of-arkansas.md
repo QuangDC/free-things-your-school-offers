@@ -1,13 +1,13 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # University of Arkansas
 
-**4 offers** · [School website](https://www.uark.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/university-of-arkansas.toml)
+**5 offers** · [School website](https://www.uark.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/university-of-arkansas.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 1
+## Software and subscriptions · 2
 
-[LinkedIn Learning, New York Times and Wall Street Journal](https://librariesblog.uark.edu/free-resources-at-the-university-of-arkansas-i-wish-i-knew-about-as-a-freshman/)
+[LinkedIn Learning, New York Times and Wall Street Journal](https://librariesblog.uark.edu/free-resources-at-the-university-of-arkansas-i-wish-i-knew-about-as-a-freshman/), [Microsoft 365](https://its.uark.edu/software/)
 
 Details for each one are under its field below.
 
@@ -18,6 +18,10 @@ Details for each one are under its field below.
 ## Business, economics and marketing · 1
 
 - **[LinkedIn Learning, New York Times and Wall Street Journal](https://librariesblog.uark.edu/free-resources-at-the-university-of-arkansas-i-wish-i-knew-about-as-a-freshman/)**: Online courses plus subscriptions to two national newspapers. Needs an active UARK account. Sign up using your UARK email account. *For: Students with a UARK email account.* Also for: Writing, languages, journalism and humanities, Help with classes, Finding a job. Checked 2026-12-30 ✅
+
+## Papers, notes and storage · 1
+
+- **[Microsoft 365](https://its.uark.edu/software/)**: Microsoft 365 apps such as Word, Excel, PowerPoint, Outlook and OneDrive, plus online apps. *For: Students, faculty and staff with a university account.* Checked 2026-12-31 ✅ 🤖
 
 ## Printing · 1
 

@@ -31,3 +31,13 @@ how = "Download it from the Microsoft 365 page on the student site."
 limits = "Up to five devices, valid while you are a student."
 source = "https://hwb.swansea.ac.uk/it-services/software-enquiry/"
 checked = 2026-12-30
+
+[[offers]]
+name = "Togetherall digital mental health service"
+category = "health"
+summary = "Digital mental health service for online peer support, available to Swansea students."
+who = "Swansea University students who sign up with a Swansea University email address"
+how = "Sign up with your Swansea University email address."
+source = "https://hwb.swansea.ac.uk/student-support-services/togetherall/"
+checked = 2026-12-31
+found_by = "script"

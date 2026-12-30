@@ -10,3 +10,14 @@ who = "Students."
 source = "https://libraryguides.chabotcollege.edu/libraryinformation/studyareas"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Study resources at Learning Connection"
+category = "learning"
+summary = "Free study resources at the Learning Connection tutoring centers, which also have study computers."
+who = "Current Chabot College students"
+how = "Visit the Learning Connection tutoring centers (Building 600, STEM Center, WRAC Center)"
+limits = "Current students only"
+source = "https://www.chabotcollege.edu/academics/learning-connection/index.php"
+checked = 2026-12-31
+found_by = "script"

@@ -10,3 +10,14 @@ who = "Students."
 source = "https://cravencc.edu/studenthelpdesk"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free online access to Microsoft Office apps such as Word, Excel and PowerPoint through the Office web portal."
+who = "Craven Community College students, faculty and staff"
+how = "Sign in at office.com with your Panther ID plus @my.cravencc.edu as the username"
+limits = "Only for Craven faculty, staff and students. Do not change the password through Office 365; use Password Reset instead."
+source = "https://cravencc.edu/programs-and-courses/online-learning"
+checked = 2026-12-31
+found_by = "script"

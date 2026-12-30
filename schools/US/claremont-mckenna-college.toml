@@ -64,3 +64,14 @@ who = "Students."
 source = "https://www.cmc.edu/student-life/health-and-wellbeing/mental-health"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Word, Excel, PowerPoint and Outlook installed on your own laptop or computer with your college account."
+who = "CMC students with an active CMC account"
+how = "Install Office using the CMC IT install guide with your CMC account."
+limits = "Microsoft 365 licenses cover up to five PCs or Macs, plus tablets and phones, while the CMC account is active."
+source = "https://its.cmc.edu/guides/install-office.html"
+checked = 2026-12-31
+found_by = "script"

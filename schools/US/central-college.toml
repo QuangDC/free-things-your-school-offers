@@ -10,3 +10,23 @@ who = "Students."
 source = "https://central.edu/campus-life/student-services/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office software that the college provides free for students to finish assignments on their own computers."
+who = "Students, signed in with Central College credentials"
+how = "Sign in with Central College credentials on the IT knowledge base article to download Microsoft Office."
+limits = "Meant for academic assignments on personally-owned computers."
+source = "https://service.central.edu/TDClient/218/Portal/KB/PrintArticle?ID=10003"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counseling Services"
+category = "health"
+summary = "Counselling service run by the college that students can use for personal support at no charge."
+who = "All students"
+source = "https://central.edu/campus-life/student-services/"
+checked = 2026-12-31
+found_by = "script"

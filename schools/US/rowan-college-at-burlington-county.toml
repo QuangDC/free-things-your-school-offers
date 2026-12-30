@@ -19,3 +19,14 @@ who = "Students."
 source = "https://rcbc.edu/tutoring"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Student food pantry"
+category = "food"
+summary = "Campus food pantry where registered students can get free food and household items without questions."
+who = "Currently registered RCBC students with an RCBC ID"
+how = "Scan your student ID at the side door by the Food Pantry sign in the Student Success Center, 1st floor, then order with the QR code."
+limits = "Fall hours Monday to Thursday 11 am to 5 pm and Friday 11 am to 2 pm. Hours may change during the semester."
+source = "https://rcbc.edu/food-pantry"
+checked = 2026-12-31
+found_by = "script"

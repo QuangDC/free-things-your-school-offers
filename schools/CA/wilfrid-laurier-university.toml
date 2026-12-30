@@ -10,3 +10,14 @@ who = "Students."
 source = "https://students.wlu.ca/support-and-wellness/student-wellness-centre/assets/resources/menstrual-equity-program.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft 365 apps for installation on personal devices, plus 100 GB of OneDrive storage, offered to Laurier students."
+who = "Active Laurier students, not continuing education students or alumni"
+how = "Use your Laurier student account to get Microsoft 365"
+limits = "Installs on up to five PCs or Macs plus five tablets."
+source = "https://students.wlu.ca/campus-services/tech-services/software/microsoft-office-365.html"
+checked = 2026-12-31
+found_by = "script"

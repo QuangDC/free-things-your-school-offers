@@ -10,3 +10,13 @@ who = "Students."
 source = "https://www.coe.edu/what-is-coe-like/learning-commons-student-support.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office 365 apps that Coe students can use by logging in with their Coe email account."
+who = "Coe College students with a Coe email account"
+how = "Log in to Office 365 with your Coe email account"
+source = "https://www.coe.edu/student-life/student-life-resources/information-technology/faq"
+checked = 2026-12-31
+found_by = "script"

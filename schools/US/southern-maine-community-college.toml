@@ -10,3 +10,13 @@ who = "Students."
 source = "https://www.smccme.edu/student-life/safety-transportation/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Genio study tool"
+category = "learning"
+summary = "Genio, a note-taking and study tool, is free for students at the college."
+who = "Current Southern Maine Community College students"
+how = "Sign up at smccME.edu/genio, or scan the Genio QR code posted in classrooms at South Portland and Midcoast campuses"
+source = "https://www.smccme.edu/new-genio-study-tool-now-available-free-to-smcc-students/"
+checked = 2026-12-31
+found_by = "script"

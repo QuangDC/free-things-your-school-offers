@@ -10,3 +10,13 @@ who = "Students and staff."
 source = "https://calvin.edu/information-technology/support/office-365"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Therapy Assistance Online (TAO)"
+category = "health"
+summary = "Self-guided online mental health and wellness modules, available around the clock."
+who = "All Calvin students, faculty and staff"
+limits = "Self-guided only; no live counselling sessions"
+source = "https://www.calvin.edu/offices-services/counseling-and-wellness/services/therapy-assistance-online/index.html"
+checked = 2026-12-31
+found_by = "script"

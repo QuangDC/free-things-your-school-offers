@@ -37,3 +37,14 @@ who = "Students."
 source = "https://www.cincinnatistate.edu/library/for-students/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Surge Cupboard food pantry"
+category = "food"
+summary = "Campus pantry giving food and toiletries to registered students at no cost."
+who = "Currently-registered Cincinnati State students"
+how = "Show your SurgeCard (student ID) at the Surge Cupboard."
+limits = "One visit per month, with up to a 3-day supply of food and toiletries."
+source = "https://www.cincinnatistate.edu/campus-life/surge-cupboard-food-pantry/"
+checked = 2026-12-31
+found_by = "script"

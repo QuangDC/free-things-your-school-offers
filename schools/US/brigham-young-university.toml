@@ -10,3 +10,31 @@ who = "Students and staff."
 source = "https://sustainability.byu.edu/transportation"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Microsoft Office 365 apps, including Word, Excel, PowerPoint and OneDrive, for BYU students."
+who = "BYU students"
+source = "https://fye.byu.edu/tech-free-software"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "LinkedIn Learning"
+category = "learning"
+summary = "Large online course library taught by industry professionals, with free subscriptions for BYU users."
+who = "BYU students, faculty and staff"
+source = "https://www.cloud.byu.edu/training"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "BYU Library free software classes"
+category = "learning"
+summary = "Short hands-on classes on Photoshop, Premiere, InDesign, Illustrator and DSLR basics."
+who = "BYU students"
+limits = "Classes run 1-2 hours a day for one to two weeks."
+source = "https://fye.byu.edu/tech-free-software"
+checked = 2026-12-31
+found_by = "script"

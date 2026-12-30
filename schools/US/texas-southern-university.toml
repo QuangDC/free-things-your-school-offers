@@ -38,3 +38,12 @@ who = "Students."
 source = "https://cpc.tsu.edu/resources/linkedin-learning/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "UpSwing online tutoring"
+category = "learning"
+summary = "Free online tutoring for TSU students, provided through a partnership with UpSwing."
+who = "All enrolled TSU students"
+source = "https://tsu.edu/academics/tigeradvisingandsupport/tutoring.php"
+checked = 2026-12-31
+found_by = "script"

@@ -37,3 +37,13 @@ who = "Students."
 source = "https://www.lynchburg.edu/university-of-lynchburg-partners-with-timelycare-to-provide-additional-health-and-well-being-services/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Full Microsoft Office desktop apps for actively enrolled students. The PC and Mac versions include different apps."
+who = "Actively enrolled University of Lynchburg students"
+limits = "Access is for actively enrolled students. Accounts are deactivated 60 days after leaving the university."
+source = "https://www.lynchburg.edu/student-life/student-services/"
+checked = 2026-12-31
+found_by = "script"

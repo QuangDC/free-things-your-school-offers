@@ -19,3 +19,13 @@ who = "Students."
 source = "https://edgecombe.edu/current-students/student-support/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Office 365 apps, including Word, Excel, PowerPoint and OneNote, available to students through the Myapps portal."
+who = "Edgecombe Community College students and employees"
+how = "Open Myapps from the student portal and sign in."
+source = "https://edgecombe.edu/current-students/student-success-center/helpful-resources/"
+checked = 2026-12-31
+found_by = "script"

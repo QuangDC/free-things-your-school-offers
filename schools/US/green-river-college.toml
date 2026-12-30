@@ -28,3 +28,14 @@ who = "Students."
 source = "https://libguides.greenriver.edu/c.php?g=1402373&p=10376817"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "LinkedIn Learning for students"
+category = "learning"
+summary = "Students can use the college's LinkedIn Learning subscription for video courses and software tutorials."
+who = "Currently registered Green River students, faculty and staff"
+how = "Sign in to the college portal with your GRC student email"
+limits = "Access depends on current quarter enrolment and can lapse between quarters. Non-students in King County can use King County Library System instead."
+source = "https://libguides.greenriver.edu/logon/lynda"
+checked = 2026-12-31
+found_by = "script"

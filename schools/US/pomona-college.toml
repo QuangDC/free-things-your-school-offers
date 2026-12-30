@@ -10,3 +10,14 @@ who = "Students and staff."
 source = "https://www.pomona.edu/administration/sustainability/sustainable-campus/transportation"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Quantitative Skills Center study sessions and tutoring"
+category = "learning"
+summary = "Free peer-tutor study sessions and drop-in or booked help for math, science, computer science, economics and other quantitative courses."
+who = "All Pomona College students"
+how = "Attend a drop-in session or book an appointment with the Quantitative Skills Center"
+limits = "Study sessions are first-come, first-served."
+source = "https://www.pomona.edu/administration/quantitative-skills-center"
+checked = 2026-12-31
+found_by = "script"

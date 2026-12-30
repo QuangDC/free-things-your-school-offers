@@ -10,3 +10,14 @@ who = "Students."
 source = "https://www.sckans.edu/student-services/student-affairs/jinx-shelf-food-pantry/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Office 365 account with the Microsoft Office suite for Windows and macOS, provided during enrollment."
+who = "Enrolled students of Southwestern College (Professional Studies page)"
+how = "Sign in to the Office 365 account from the student email and choose Install Office"
+limits = "Free only while enrolled. Mac users who need Access must use Boot Camp or virtualization at their own cost, and the helpdesk does not fully support virtualization."
+source = "https://ps.sckans.edu/system-requirements/"
+checked = 2026-12-31
+found_by = "script"

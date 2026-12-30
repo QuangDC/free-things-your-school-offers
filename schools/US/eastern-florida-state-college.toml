@@ -19,3 +19,13 @@ who = "Students."
 source = "https://www.easternflorida.edu/library/guidelines-procedures.php"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft 365 ProPlus desktop applications that the college provides so enrolled students can install them on their own devices."
+who = "Currently enrolled students (also faculty and staff)"
+limits = "Up to five desktop and/or mobile devices. Some apps differ by platform (Access not on Mac or Chromebook). Graduates keep view-only access to most apps."
+source = "https://www.easternflorida.edu/it/microsoft365.php"
+checked = 2026-12-31
+found_by = "script"

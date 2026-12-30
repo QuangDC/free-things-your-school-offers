@@ -46,3 +46,13 @@ who = "Students."
 source = "https://www.rhodesstate.edu/information-technology/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "TimelyCare telehealth and medical care"
+category = "health"
+summary = "Free telehealth service giving enrolled students scheduled medical appointments and urgent low-acuity care, in addition to mental health support."
+who = "Currently enrolled Rhodes State students (College Credit Plus students are not eligible)"
+limits = "College Credit Plus students are not currently eligible."
+source = "https://www.rhodesstate.edu/student-affairs/timelycare/"
+checked = 2026-12-31
+found_by = "script"

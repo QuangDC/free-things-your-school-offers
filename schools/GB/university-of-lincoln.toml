@@ -20,3 +20,22 @@ who = "Students."
 source = "https://studentservices.lincoln.ac.uk/uol-advice/health-and-wellbeing/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Office 365 apps including Outlook, Word, Excel, PowerPoint, OneNote and Teams, plus OneDrive storage."
+who = "Students at the University of Lincoln"
+how = "Sign in to the university Office 365 portal with your student email and install the apps."
+source = "https://digital.lincoln.ac.uk/on-boarding/software-requirements/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Sophos anti-virus for personal devices"
+category = "software"
+summary = "Free Sophos Endpoint Security anti-virus for students' personal devices."
+who = "All students at the University of Lincoln"
+source = "https://digital.lincoln.ac.uk/on-boarding/software-requirements/"
+checked = 2026-12-31
+found_by = "script"

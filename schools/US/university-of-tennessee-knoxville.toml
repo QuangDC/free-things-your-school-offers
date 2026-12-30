@@ -28,3 +28,23 @@ who = "Students."
 source = "https://studentsuccess.utk.edu/faq/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Students can install Microsoft Office ProPlus desktop applications on their own computers through the university."
+who = "UT Knoxville students (also faculty and staff)"
+limits = "Access ends once you leave the university; you would then need a personal subscription."
+source = "https://oit.utk.edu/microsoft365/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Adobe Creative Cloud at Kao studio"
+category = "software"
+summary = "Students can use the full Adobe Creative Cloud apps for free at the Kao Innovation and Collaboration Studio."
+who = "Students who use the Kao Innovation and Collaboration Studio"
+how = "Use the Adobe software in person at the Kao Innovation and Collaboration Studio."
+source = "https://innovate.utk.edu/equipment/cad/"
+checked = 2026-12-31
+found_by = "script"

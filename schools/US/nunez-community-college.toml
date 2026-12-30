@@ -10,3 +10,14 @@ who = "Students."
 source = "https://www.nunez.edu/tutoring/online-tutoring"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Pelican Care Corner free food and clothing"
+category = "food"
+summary = "Pelican Care Corner in the Student Success Center gives out free food, hygiene items and professional clothing."
+who = "Students, faculty and staff"
+how = "Visit the Pelican Care Corner in the Student Success Center during its open hours."
+limits = "Open 8 a.m.-5 p.m. Monday to Thursday and 8 a.m.-12 p.m. on Fridays."
+source = "https://www.nunez.edu/news/1825941/nunez-opens-pelican-care-corner-to-provide-free-food-clothing-and-other-resources-to-students"
+checked = 2026-12-31
+found_by = "script"

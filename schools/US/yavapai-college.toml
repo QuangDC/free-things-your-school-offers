@@ -64,3 +64,12 @@ who = "Students."
 source = "https://www.yc.edu/v6/information-technology-services/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Ruff's Closet free attire"
+category = "career"
+summary = "Free business and business-casual clothing for students who need outfits for interviews, internships, work or presentations. Run by the student government."
+who = "Yavapai College students"
+source = "https://www.yc.edu/v6/campus-activities/ruffs-closet.html"
+checked = 2026-12-31
+found_by = "script"

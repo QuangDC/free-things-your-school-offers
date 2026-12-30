@@ -19,3 +19,13 @@ who = "Students."
 source = "https://unity.edu/distance-education/student-resources/student-wellness-support/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Tutoring via Tutor.com"
+category = "learning"
+summary = "Free, unlimited online tutoring and writing help from Tutor.com, including live one-on-one sessions."
+who = "Degree-seeking students"
+limits = "Degree-seeking students only."
+source = "https://unity.edu/distance-education/student-resources/"
+checked = 2026-12-31
+found_by = "script"

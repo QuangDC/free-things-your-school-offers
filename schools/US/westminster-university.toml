@@ -19,3 +19,21 @@ who = "Students."
 source = "https://westminsteru.edu/student-life/integrated-wellness/timelycare.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "UTA bus and TRAX access"
+category = "transport"
+summary = "Students get free rides on the UTA bus and TRAX train system."
+who = "Westminster students"
+source = "https://westminsteru.edu/student-life/residence-life/packing-list.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Bike rentals (Bike Collective)"
+category = "transport"
+summary = "Free bike rentals through Westminster's Bike Collective program."
+who = "Westminster students"
+source = "https://westminsteru.edu/student-life/residence-life/packing-list.html"
+checked = 2026-12-31
+found_by = "script"

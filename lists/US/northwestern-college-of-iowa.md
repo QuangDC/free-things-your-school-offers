@@ -1,15 +1,19 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Northwestern College of Iowa
 
-**4 offers** · [School website](https://www.nwciowa.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/northwestern-college-of-iowa.toml)
+**5 offers** · [School website](https://www.nwciowa.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/northwestern-college-of-iowa.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 1
+## Software and subscriptions · 2
 
-[Microsoft 365](https://www.nwciowa.edu/red-checklist/laptop)
+[Microsoft 365](https://www.nwciowa.edu/red-checklist/laptop), [NYT and WSJ digital access via library](https://library.nwciowa.edu/news/458/nyt--wsj-subscriptions)
 
 Details for each one are under its field below.
+
+## Business, economics and marketing · 1
+
+- **[NYT and WSJ digital access via library](https://library.nwciowa.edu/news/458/nyt--wsj-subscriptions)**: Free online access to The New York Times and The Wall Street Journal through the college library. Activate or re-register your library account with your @nwciowa.edu email address. *For: Northwestern students, faculty and staff with a college email account.* Also for: Writing, languages, journalism and humanities. Checked 2026-12-31 ❔ 🤖
 
 ## Papers, notes and storage · 1
 

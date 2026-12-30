@@ -10,3 +10,23 @@ who = "Students."
 source = "https://www.algonquincollege.com/counselling/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Coaching Lab individual and group coaching"
+category = "learning"
+summary = "The Coaching Lab gives individual and small group coaching in writing, math, presentation skills, ESL and study skills."
+who = "Algonquin College students"
+limits = "Coaching areas listed: writing, math, presentation skills, ESL, study skills, computer, anatomy and physiology."
+source = "https://www.algonquincollege.com/slc/?p=1957"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Academic skills workshops"
+category = "learning"
+summary = "Free academic skills workshops from the Student Learning Centre and Library, covering research, citation, academic writing and study strategies."
+who = "Current Algonquin College students"
+limits = "Offered online and in person."
+source = "https://www.algonquincollege.com/slc/?p=1957"
+checked = 2026-12-31
+found_by = "script"

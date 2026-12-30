@@ -10,3 +10,13 @@ who = "Students."
 source = "https://www.hutchcc.edu/rlrc-tutoring"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Grayscale printing at Rimmer LRC"
+category = "printing"
+summary = "Black-and-white printing at the Rimmer Learning Resource Center costs nothing for patrons."
+who = "Students and other patrons (public patrons get 10 pages a month)"
+limits = "Free color printing is only for HutchCC courses and legal documents. Public patrons are limited to 10 pages per month."
+source = "https://www.hutchcc.edu/rlrc-resources"
+checked = 2026-12-31
+found_by = "script"

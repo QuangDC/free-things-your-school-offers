@@ -46,3 +46,13 @@ who = "Students and staff."
 source = "https://library.stlawu.edu/guide/newspapers"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Word, PowerPoint, Excel and other Office 365 apps. They can be installed on a personal computer or used on the web."
+who = "Current St. Lawrence University students"
+how = "Follow the school's Office 365 install guide."
+source = "https://www.stlawu.edu/article/install-microsoft-office-365-applications-your-computer"
+checked = 2026-12-31
+found_by = "script"

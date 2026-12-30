@@ -1,15 +1,23 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Georgia Gwinnett College
 
-**2 offers** · [School website](https://www.ggc.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/georgia-gwinnett-college.toml)
+**4 offers** · [School website](https://www.ggc.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/georgia-gwinnett-college.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 1
+## Software and subscriptions · 3
 
-[Microsoft 365](https://www.ggc.edu/academics/schools/school-of-business/laptop-recommendations)
+[Adobe Express](https://itservices.ggc.edu/adobe-express/), [LinkedIn Learning](https://itservices.ggc.edu/software-and-online-services/linkedin-learning/), [Microsoft 365](https://www.ggc.edu/academics/schools/school-of-business/laptop-recommendations)
 
 Details for each one are under its field below.
+
+## Design, art, film and media · 1
+
+- **[Adobe Express](https://itservices.ggc.edu/adobe-express/)**: Online design tool from Adobe for making graphics, videos and documents, part of Adobe Creative Cloud. Premium features need a GGC login; single sign-on is required. *For: Current GGC faculty, staff and students.* Checked 2026-12-31 ✅ 🤖
+
+## Business, economics and marketing · 1
+
+- **[LinkedIn Learning](https://itservices.ggc.edu/software-and-online-services/linkedin-learning/)**: Online video courses and learning paths on many work and tech skills, open through the college IT services page. Single videos in collections give no certificate; some learning paths give one on completion. *For: Anyone with a GGC account, including students.* Also for: Help with classes, Finding a job. Checked 2026-12-31 ✅ 🤖
 
 ## Papers, notes and storage · 1
 

@@ -20,3 +20,13 @@ who = "Students."
 source = "https://www.coventry.ac.uk/cul/life-at-cul/student-support/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Coventry students get Microsoft Office 365 at no cost as one of the services in their student account."
+who = "Enrolled Coventry students"
+how = "Create your student account and register for IT; Office 365 access comes with it."
+source = "https://www.coventry.ac.uk/student-central/coventry/before-you-start/create-your-student-account/"
+checked = 2026-12-31
+found_by = "script"

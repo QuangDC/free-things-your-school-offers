@@ -28,3 +28,13 @@ who = "Students."
 source = "https://www.minotstateu.edu/counseling/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office apps such as Word, Excel, PowerPoint and OneNote, installed on the student's own computer."
+who = "Currently enrolled Minot State University students"
+limits = "Install on up to 5 Windows PCs or Macs; access depends on being enrolled."
+source = "https://www.minotstateu.edu/Online/services.shtml"
+checked = 2026-12-31
+found_by = "script"

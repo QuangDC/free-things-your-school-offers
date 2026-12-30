@@ -1,13 +1,13 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Southern Alberta Institute of Technology
 
-**2 offers** · [School website](https://www.sait.ca/) · [All schools in Canada](../CA.md) · [Edit this school](../../schools/CA/southern-alberta-institute-of-technology.toml)
+**3 offers** · [School website](https://www.sait.ca/) · [All schools in Canada](../CA.md) · [Edit this school](../../schools/CA/southern-alberta-institute-of-technology.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 2
+## Software and subscriptions · 3
 
-[LinkedIn Learning](https://www.sait.ca/student-life/tech-tools-and-accounts/online-learning-tools-and-software), [Microsoft 365](https://www.sait.ca/student-life/tech-tools-and-accounts/online-learning-tools-and-software)
+[LinkedIn Learning](https://www.sait.ca/student-life/tech-tools-and-accounts/online-learning-tools-and-software), [Microsoft 365](https://www.sait.ca/student-life/tech-tools-and-accounts/online-learning-tools-and-software), [ReadSpeaker text-to-speech in Brightspace](https://www.sait.ca/student-life/technical-support-and-resources/online-learning-tools-and-software)
 
 Details for each one are under its field below.
 
@@ -18,3 +18,7 @@ Details for each one are under its field below.
 ## Papers, notes and storage · 1
 
 - **[Microsoft 365](https://www.sait.ca/student-life/tech-tools-and-accounts/online-learning-tools-and-software)**: Microsoft Office apps such as Word, Excel and PowerPoint. *For: Students.* Checked 2026-12-30 ❔ 🤖
+
+## Everything else · 1
+
+- **[ReadSpeaker text-to-speech in Brightspace](https://www.sait.ca/student-life/technical-support-and-resources/online-learning-tools-and-software)**: Text-to-speech tool built into Brightspace that reads content aloud, useful for students with reading difficulty. Use the ReadSpeaker tool inside Brightspace. *For: All SAIT students.* Checked 2026-12-31 ❔ 🤖

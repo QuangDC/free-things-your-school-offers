@@ -28,3 +28,12 @@ who = "Students."
 source = "https://www.uncg.edu/academics-support/academic-support/tutoring-academic-support-services/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "LinkedIn Learning"
+category = "learning"
+summary = "Online video courses on many work and study topics, offered through the university."
+who = "UNCG students, faculty and staff"
+source = "https://learningtech.uncg.edu/resources/instructional-resources/"
+checked = 2026-12-31
+found_by = "script"

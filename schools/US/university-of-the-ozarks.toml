@@ -10,3 +10,22 @@ who = "Students."
 source = "https://ozarks.edu/life-at-ozarks/shuttle-services/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office 365 apps and OneDrive storage provided by the school to its students."
+who = "Current students of the university"
+limits = "Free only while the student is enrolled and the Microsoft program continues."
+source = "https://ozarks.edu/current-students/information-technology/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Student Success Center support"
+category = "learning"
+summary = "Academic support services from the Student Success Center, which the page says are free."
+who = "All Ozarks students"
+source = "https://ozarks.edu/academics/student-success-center/"
+checked = 2026-12-31
+found_by = "script"

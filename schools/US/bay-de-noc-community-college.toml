@@ -10,3 +10,12 @@ who = "Students."
 source = "https://www.baycollege.edu/students/health-safety/counseling-services.php"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Microsoft Office download for PC or Mac, offered to Bay College students and employees."
+who = "Students and employees of Bay College"
+source = "https://baycollege.edu/student-life/bay-perks.php"
+checked = 2026-12-31
+found_by = "script"

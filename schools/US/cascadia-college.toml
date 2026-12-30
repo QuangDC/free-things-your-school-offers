@@ -37,3 +37,25 @@ who = "Students."
 source = "https://www.cascadia.edu/student-resources/academic-support/accessibility.aspx"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Office 365 applications can be installed free on personal computers and phones for active students."
+who = "Currently active Cascadia students"
+how = "Use the Office 365 download guide linked from the Computing Services software section."
+limits = "Up to five personal devices."
+source = "https://www.cascadia.edu/student-resources/computing-services/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Kodiak Cave food pantry"
+category = "food"
+summary = "Campus food pantry where enrolled students can get food at no cost, paid for by tuition and fees."
+who = "Currently enrolled Cascadia students"
+how = "Show a photo ID and your student ID number to verify enrollment."
+limits = "Not open to faculty, staff, or friends and family who are not enrolled."
+source = "https://www.cascadia.edu/student-resources/health-and-wellness-support/kodiak_cave.aspx"
+checked = 2026-12-31
+found_by = "script"

@@ -1,9 +1,19 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Green River College
 
-**3 offers** · [School website](https://www.greenriver.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/green-river-college.toml)
+**4 offers** · [School website](https://www.greenriver.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/green-river-college.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
+
+## Software and subscriptions · 1
+
+[LinkedIn Learning for students](https://libguides.greenriver.edu/logon/lynda)
+
+Details for each one are under its field below.
+
+## Business, economics and marketing · 1
+
+- **[LinkedIn Learning for students](https://libguides.greenriver.edu/logon/lynda)**: Students can use the college's LinkedIn Learning subscription for video courses and software tutorials. Access depends on current quarter enrolment and can lapse between quarters. Non-students in King County can use King County Library System instead. Sign in to the college portal with your GRC student email. *For: Currently registered Green River students, faculty and staff.* Also for: Help with classes, Finding a job. Checked 2026-12-31 ✅ 🤖
 
 ## Laptops and equipment to borrow · 1
 

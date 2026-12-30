@@ -37,3 +37,14 @@ who = "Students."
 source = "https://library.atlanticcape.edu/Tutoring4Students"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free online access to Microsoft 365 apps for students, via the college portal."
+who = "Atlantic Cape students"
+how = "Go to Atlantic Cape Connect to get started."
+limits = "Products can be installed on up to 5 devices at home."
+source = "https://library.atlanticcape.edu/TechnologyFacilities/Software"
+checked = 2026-12-31
+found_by = "script"

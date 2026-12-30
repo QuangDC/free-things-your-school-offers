@@ -1,9 +1,23 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # University of the Ozarks
 
-**1 offer** · [School website](https://ozarks.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/university-of-the-ozarks.toml)
+**3 offers** · [School website](https://ozarks.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/university-of-the-ozarks.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
+
+## Software and subscriptions · 1
+
+[Microsoft 365](https://ozarks.edu/current-students/information-technology/)
+
+Details for each one are under its field below.
+
+## Papers, notes and storage · 1
+
+- **[Microsoft 365](https://ozarks.edu/current-students/information-technology/)**: Microsoft Office 365 apps and OneDrive storage provided by the school to its students. Free only while the student is enrolled and the Microsoft program continues. *For: Current students of the university.* Checked 2026-12-31 ✅ 🤖
+
+## Help with classes · 1
+
+- **[Student Success Center support](https://ozarks.edu/academics/student-success-center/)**: Academic support services from the Student Success Center, which the page says are free. *For: All Ozarks students.* Checked 2026-12-31 ✅ 🤖
 
 ## Getting around · 1
 

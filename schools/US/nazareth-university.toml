@@ -10,3 +10,23 @@ who = "Students."
 source = "https://www2.naz.edu/dept/social-work/oak-tree-pantry/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft 365 apps for Nazareth University students at no charge."
+who = "Nazareth University students"
+source = "https://www2.naz.edu/its/services/students/recommended-technology-purchases/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Read&Write app"
+category = "software"
+summary = "Read&Write app the university provides to students across campus."
+who = "Nazareth University students"
+how = "Download the Group/Unlimited version and sign in with your mail.naz.edu school account"
+limits = "For use across campus"
+source = "https://www2.naz.edu/academic-success-accessibility/resources-students/tech-corner"
+checked = 2026-12-31
+found_by = "script"

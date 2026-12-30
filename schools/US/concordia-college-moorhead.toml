@@ -10,3 +10,14 @@ who = "Students."
 source = "https://www.concordiacollege.edu/student-life/residence-life/faq/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Cobber Food Pantry"
+category = "food"
+summary = "A campus food pantry where students can take free groceries and food, run through the Center for Holistic Health."
+who = "Concordia College Moorhead students"
+how = "Visit the Cobber Food Pantry on campus; contact the Center for Student Success at 218.299.4551 if unsure where to go"
+limits = "Students may take what they need, with no limit on total food picked up."
+source = "https://www.concordiacollege.edu/news/details/concordia-cobbers-tackle-food-insecurity-with-state-grant/"
+checked = 2026-12-31
+found_by = "script"

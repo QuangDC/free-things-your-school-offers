@@ -10,3 +10,12 @@ who = "Students."
 source = "http://www.kvcc.me.edu/life-at-kvcc/student-services/counseling-support/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "TalkCampus peer mental health app"
+category = "health"
+summary = "A peer support app for mental health, offered to KVCC students through the college's counseling support page."
+who = "KVCC students"
+source = "https://www.kvcc.me.edu/life-at-kvcc/student-services/counseling-support/"
+checked = 2026-12-31
+found_by = "script"

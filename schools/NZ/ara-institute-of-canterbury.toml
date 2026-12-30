@@ -19,3 +19,14 @@ who = "Students."
 source = "https://www.ara.ac.nz/student-services/transport/by-bus/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Microsoft Office 365 apps (Word, Excel, PowerPoint, OneNote, Outlook, Sway) with OneDrive cloud storage."
+who = "All Ara students and staff"
+how = "Follow the first-time login guide on the Ara getting set up for study subject guide."
+limits = "It does not list a device limit."
+source = "https://subjectguides.ara.ac.nz/getsetupforstudy/howdoi"
+checked = 2026-12-31
+found_by = "script"

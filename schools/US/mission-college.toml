@@ -46,3 +46,12 @@ who = "Students."
 source = "https://missioncollege.edu/student-services/mesa/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Campus meals"
+category = "food"
+summary = "Free meals on campus for eligible students as part of the fall 2026 basic needs support."
+who = "Eligible Mission College students this term; eligibility rules are not defined on the page"
+source = "https://missioncollege.edu/news/mission-fall-2026-your-mission-your-way-free-tuition-support.html"
+checked = 2026-12-31
+found_by = "script"

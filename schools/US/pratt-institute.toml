@@ -10,3 +10,14 @@ who = "Students."
 source = "https://www.pratt.edu/administrative-departments/technology/technology-resources/laptop-software-guidelines/architecture-b-arch/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Adobe Creative Cloud through Pratt LaunchPad"
+category = "software"
+summary = "Adobe Creative Cloud apps for design, photo, video and layout work, reached through Pratt's LaunchPad cloud lab."
+who = "Full-time Pratt Institute students"
+how = "Visit the Pratt Technology Desk walk-in facility to learn how to get set up"
+limits = "Free only while the student is full-time."
+source = "https://www.pratt.edu/services/pratt-technology-desk/"
+checked = 2026-12-31
+found_by = "script"

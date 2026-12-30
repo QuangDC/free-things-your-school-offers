@@ -32,3 +32,14 @@ how = "Set up your UTokyo Account and follow the utelecon guide."
 limits = "Requires the university account, not a personal Microsoft account."
 source = "https://utelecon.adm.u-tokyo.ac.jp/en/oc/"
 checked = 2026-12-30
+
+[[offers]]
+name = "Stata/SE via Remote Windows Environment"
+category = "software"
+summary = "Stata/SE statistics software, licensed by the university, used in a remote Windows desktop."
+who = "Members of the University of Tokyo with a UTokyo Account, including students."
+how = "Use the Remote Windows Environment service with your UTokyo Account."
+limits = "Up to 200 users connected at once, 18 slots open without reservation. Sessions end when idle. No app installs."
+source = "https://utelecon.adm.u-tokyo.ac.jp/en/eccs/vdi-windows/"
+checked = 2026-12-31
+found_by = "script"

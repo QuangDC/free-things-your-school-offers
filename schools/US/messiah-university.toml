@@ -19,3 +19,13 @@ who = "Students."
 source = "https://www.messiah.edu/student-engagement/transportation-services/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office 365 suite, including the Office apps, that Messiah provides for its enrolled students."
+who = "Active Messiah University students"
+limits = "Access is tied to active student status."
+source = "https://www.messiah.edu/its/pages/student_computer_services_scs"
+checked = 2026-12-31
+found_by = "script"

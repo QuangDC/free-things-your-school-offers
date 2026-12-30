@@ -19,3 +19,12 @@ who = "Students and staff."
 source = "https://library.alamancecc.edu/mentalhealth"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Office 365, which includes Microsoft Office apps, is offered free by the college to students."
+who = "Students, faculty and staff"
+source = "https://www.alamancecc.edu/curriculum_programs/online-programs/course-requirements/index.php"
+checked = 2026-12-31
+found_by = "script"

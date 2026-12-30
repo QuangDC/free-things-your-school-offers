@@ -19,3 +19,24 @@ who = "Students."
 source = "https://www.angelina.edu/technology-tools/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Roadrunner Market food pantry"
+category = "food"
+summary = "On-campus pantry where students in need can shop for groceries free of charge."
+who = "Qualifying AC students in need"
+how = "Visit Roadrunner Market on Tuesdays or Wednesdays, 11 am to 2 pm"
+limits = "Once a week. Open Tuesdays and Wednesdays only."
+source = "https://www.angelina.edu/roadrunner-market/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Google Drive storage for students"
+category = "storage"
+summary = "Students get a Google Drive storage allowance from the college."
+who = "Students"
+limits = "Storage limit for students is 20 GB."
+source = "https://www.angelina.edu/technology-tools/"
+checked = 2026-12-31
+found_by = "script"

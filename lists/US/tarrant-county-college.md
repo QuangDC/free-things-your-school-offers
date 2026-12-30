@@ -1,9 +1,19 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Tarrant County College
 
-**2 offers** · [School website](https://www.tccd.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/tarrant-county-college.toml)
+**3 offers** · [School website](https://www.tccd.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/tarrant-county-college.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
+
+## Software and subscriptions · 1
+
+[Microsoft 365](https://libguides.tccd.edu/studentsupport/computers)
+
+Details for each one are under its field below.
+
+## Papers, notes and storage · 1
+
+- **[Microsoft 365](https://libguides.tccd.edu/studentsupport/computers)**: Microsoft Office apps that TCC makes available to its students at no cost. *For: TCC students (the page also names staff and faculty).* Checked 2026-12-31 ✅ 🤖
 
 ## Getting around · 1
 

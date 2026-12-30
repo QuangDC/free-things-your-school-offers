@@ -10,3 +10,13 @@ who = "Students."
 source = "https://www.mga.edu/student-affairs/bewell/index.php"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Tutoring for students, offered online and in person at several sites."
+who = "All students"
+how = "Use the Student Success Center tutoring services"
+source = "https://www.mga.edu/student-success-center/tutoring.php"
+checked = 2026-12-31
+found_by = "script"

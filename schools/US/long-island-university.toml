@@ -19,3 +19,14 @@ who = "Students and staff."
 source = "https://it.liu.edu/microsoft/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Learning Center tutoring"
+category = "learning"
+summary = "Learning Center services, including tutoring, that LIU provides to its students at no charge."
+who = "All LIU students"
+how = "Use the Learning Center services through LIU during the academic year."
+limits = "Free access applies only during the academic year."
+source = "https://www.liu.edu/student-success/learning-center"
+checked = 2026-12-31
+found_by = "script"

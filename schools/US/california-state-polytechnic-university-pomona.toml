@@ -21,3 +21,13 @@ who = "Students."
 source = "https://www.cpp.edu/campus-life/index.shtml"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Adobe Creative Cloud free license"
+category = "software"
+summary = "Free annual Adobe Creative Cloud license that enrolled students can turn on from their student account portal."
+who = "Enrolled students at Cal Poly Pomona"
+how = "Enable the free Adobe CC license from the Account tab of the Bronco Account Portal."
+source = "https://www.cpp.edu/it/software-list.shtml"
+checked = 2026-12-31
+found_by = "script"

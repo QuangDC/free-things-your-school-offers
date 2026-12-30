@@ -12,3 +12,24 @@ how = "Use your student account and card at the library."
 limits = "Loan rules are not given on this page."
 source = "https://www.hoasen.edu.vn/mo-khoa-hanh-trinh-dai-hoc-cung-cam-nang-tan-sinh-vien-hoa-sen/"
 checked = 2026-12-30
+
+[[offers]]
+name = "Canva Pro Education for students"
+category = "software"
+summary = "Canva Pro design tool, free through a Canva Pro Education account for Hoa Sen students. Sign-up is done with the school email."
+who = "Hoa Sen University students who sign up with a Hoa Sen student email"
+how = "Go to canva.com, sign up with your Hoa Sen student email, pick university as your school, then wait for the school to approve the account."
+limits = "Needs school approval after sign-up."
+source = "https://www.hoasen.edu.vn/tuyensinh/huong-dan-cai-dat-canva-pro-danh-cho-sinh-vien-hoa-sen/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Metric.vn e-commerce data reports"
+category = "other"
+summary = "Access to e-commerce data and market reports on the Metric.vn platform, provided through a partnership between Hoa Sen and Metric Vietnam."
+who = "Hoa Sen students; the article is about e-commerce majors but its headline says all HSU students"
+limits = "The article does not state any limits, duration or sign-up steps."
+source = "https://www.hoasen.edu.vn/sv-hsu-duoc-huong-nguon-bao-cao-data-cua-tat-ca-linh-vuc-thong-qua-phan-mem-metric-vn/"
+checked = 2026-12-31
+found_by = "script"

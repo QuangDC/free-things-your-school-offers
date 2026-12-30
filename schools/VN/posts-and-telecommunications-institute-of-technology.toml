@@ -12,3 +12,12 @@ how = "Sign in at mail.ptit.edu.vn with the issued account."
 limits = "The page does not say which Office 365 plan it is or use the word free."
 source = "https://tsv.ptit.edu.vn/"
 checked = 2026-12-30
+
+[[offers]]
+name = "English Presentation Skills course for CLC students"
+category = "learning"
+summary = "A short English presentation skills course run by PTIT's CLC program for its own students. The school's CLC page calls it a free programme."
+who = "Students in PTIT's CLC (high-quality) programme"
+source = "https://clc.ptit.edu.vn/en/khoa-hoc-english-presentation-skills-mien-phi-danh-cho-sinh-vien-clc-ptit-noi-su-tu-tin-duoc-bat-mic/"
+checked = 2026-12-31
+found_by = "script"

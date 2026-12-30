@@ -1,19 +1,23 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # California Institute of Technology
 
-**4 offers** · [School website](https://www.caltech.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/california-institute-of-technology.toml)
+**5 offers** · [School website](https://www.caltech.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/california-institute-of-technology.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 1
+## Software and subscriptions · 2
 
-[TimelyCare](https://wellness.caltech.edu/resources/timelycare-and-other-tools)
+[Microsoft 365](https://www.imss.caltech.edu/services/computers-printers-software/software/microsoft-office), [TimelyCare](https://wellness.caltech.edu/resources/timelycare-and-other-tools)
 
 Details for each one are under its field below.
 
 ## Design, art, film and media · 1
 
 - **[Camera and equipment loans](https://library.caltech.edu/borrow)**: Borrow equipment such as cameras, projectors or calculators. *For: Students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ✅ 🤖
+
+## Papers, notes and storage · 1
+
+- **[Microsoft 365](https://www.imss.caltech.edu/services/computers-printers-software/software/microsoft-office)**: Full Microsoft Office desktop install through Caltech's Office 365 license, with Office Online for most users. Full client install is for full-time students and some staff. An internet connection is needed to validate the license. Activate Office 365 for your account with your access.caltech login, then install it. *For: Full-time students, plus some faculty and staff.* Checked 2026-12-31 ✅ 🤖
 
 ## Laptops and equipment to borrow · 1
 

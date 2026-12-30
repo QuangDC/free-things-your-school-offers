@@ -28,3 +28,13 @@ who = "Students."
 source = "https://jjc.edu/student-resources/mental-health-wellness"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office 365 programs (Word, Excel, PowerPoint, Outlook, OneNote, Teams and more) that JJC students can use free."
+who = "JJC students"
+how = "Get the software through your JJC student email account settings."
+source = "https://jjc.edu/technology-resources/student-technology-resources"
+checked = 2026-12-31
+found_by = "script"

@@ -19,3 +19,12 @@ who = "Students."
 source = "https://www.uwgb.edu/urec/fitness/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "MATLAB for personal computers"
+category = "software"
+summary = "MATLAB numerical computing software, installed on your own Windows, Mac or Linux computer."
+who = "UW-Green Bay students (also faculty and staff)"
+source = "https://www.uwgb.edu/it/student-resources/discounts/"
+checked = 2026-12-31
+found_by = "script"

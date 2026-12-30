@@ -10,3 +10,13 @@ who = "Students."
 source = "https://libguides.roanokechowan.edu/home"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "EBooks and audiobooks through Libby"
+category = "library"
+summary = "Borrow eBooks and audiobooks from the college library using the Libby app or website."
+who = "Roanoke-Chowan students who use the college library's Libby service"
+how = "Open the library eBooks guide and use the Libby (dogwood.overdrive.com) link"
+source = "https://libguides.roanokechowan.edu/home/ebooks"
+checked = 2026-12-31
+found_by = "script"

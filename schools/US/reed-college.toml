@@ -55,3 +55,13 @@ who = "Students."
 source = "https://library.reed.edu/hours.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "ArcGIS copy for one year"
+category = "software"
+summary = "Reed students can get a free copy of the ArcGIS mapping software for one year."
+who = "Currently enrolled Reed students"
+limits = "Free for one year while enrolled in classes"
+source = "https://www.reed.edu/it/help/software/gis.html"
+checked = 2026-12-31
+found_by = "script"

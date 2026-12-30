@@ -10,3 +10,12 @@ who = "Students."
 source = "https://www.fgcu.edu/studentlife/gettingaround"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free download of the Microsoft Office suite for students' own devices, with 5TB OneDrive cloud storage and Microsoft Teams for collaboration."
+who = "Students at Florida Gulf Coast University"
+source = "https://fgcu.edu/aets/labs"
+checked = 2026-12-31
+found_by = "script"

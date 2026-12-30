@@ -10,3 +10,12 @@ who = "Students and staff."
 source = "https://www.smith.edu/your-campus/offices-services/lazarus-center-career-development/resources/linkedin-learning-industry"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Autodesk software for science students"
+category = "software"
+summary = "Autodesk software that Smith's science center (CATS) lists as free for students and faculty."
+who = "Smith students, with a Smith account"
+source = "https://www.science.smith.edu/cats/autodesk-3/"
+checked = 2026-12-31
+found_by = "script"

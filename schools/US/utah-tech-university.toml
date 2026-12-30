@@ -10,3 +10,14 @@ who = "Students."
 source = "https://utahtech.edu/adcenter/adc-tutoring/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Adobe Creative Cloud license"
+category = "software"
+summary = "A free license for the Adobe Creative Cloud suite, including Photoshop, Illustrator, Premiere Pro and InDesign."
+who = "Current Utah Tech students"
+how = "Go to the Adobe request site and log in with your Digital ID. Adobe must approve the request first, then you get install instructions by email."
+limits = "Only for current students."
+source = "https://help.utahtech.edu/kb/article/179-access-to-adobe-creative-cloud-software/"
+checked = 2026-12-31
+found_by = "script"

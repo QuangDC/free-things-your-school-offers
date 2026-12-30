@@ -10,3 +10,12 @@ who = "Students."
 source = "https://www.du.edu/cse/food-pantry"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "LinkedIn Learning access"
+category = "learning"
+summary = "Online courses on career skills and software, open to all DU students through DU single sign-on."
+who = "All DU students, faculty and staff"
+source = "https://www.du.edu/it/services/training/linkedin-learning"
+checked = 2026-12-31
+found_by = "script"

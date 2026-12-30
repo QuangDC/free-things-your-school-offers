@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # California State University, San Bernardino
 
-**5 offers** · [School website](https://www.csusb.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/california-state-university-san-bernardino.toml)
+**6 offers** · [School website](https://www.csusb.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/california-state-university-san-bernardino.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -18,6 +18,10 @@ Details for each one are under its field below.
 ## Papers, notes and storage · 1
 
 - **[Microsoft 365](https://www.csusb.edu/its)**: Microsoft Office apps such as Word, Excel and PowerPoint. *For: Students.* Checked 2026-12-30 ✅ 🤖
+
+## Help with classes · 1
+
+- **[Over 300 online practice exams (HETS)](https://www.csusb.edu/its/software/student-software)**: Over 300 online practice exams through the HETS Virtual Plaza. *For: CSUSB students.* Checked 2026-12-31 ✅ 🤖
 
 ## Getting around · 1
 

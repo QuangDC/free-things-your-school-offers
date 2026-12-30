@@ -19,3 +19,12 @@ who = "Students."
 source = "https://www.genesee.edu/about/offices-departments/tutoring-center/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft 365 apps such as Word, Excel and PowerPoint, provided by the college at no cost to its students."
+who = "GCC students and employees"
+source = "https://genesee.edu/library/library-services/technology"
+checked = 2026-12-31
+found_by = "script"

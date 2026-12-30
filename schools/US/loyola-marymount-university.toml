@@ -28,3 +28,14 @@ who = "Students."
 source = "https://careers.lmu.edu/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "New York Times access"
+category = "news"
+summary = "Free New York Times access for LMU students, provided through the student government (ASLMU)."
+who = "LMU students"
+how = "Provided through ASLMU."
+limits = "The article is dated 2019."
+source = "https://newsroom.lmu.edu/campusnews/10-free-services-you-didnt-know-you-had-access-to-at-lmu/"
+checked = 2026-12-31
+found_by = "script"

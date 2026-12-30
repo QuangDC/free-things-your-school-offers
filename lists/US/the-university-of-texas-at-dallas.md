@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # The University of Texas at Dallas
 
-**5 offers** · [School website](https://utdallas.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/the-university-of-texas-at-dallas.toml)
+**6 offers** · [School website](https://utdallas.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/the-university-of-texas-at-dallas.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -26,6 +26,10 @@ Details for each one are under its field below.
 ## Laptops and equipment to borrow · 1
 
 - **[Laptops for students](https://library.utdallas.edu/)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+
+## Help with classes · 1
+
+- **[Tutoring (Student Success Center)](https://basicneeds.utdallas.edu/resource-hub/)**: Free tutoring and academic support from the Student Success Center for selected math, science, writing and communication courses. Only for selected math, science, writing and communication courses and assignments. Contact the Student Success Center to book tutoring. *For: Currently enrolled UT Dallas students.* Checked 2026-12-31 ✅ 🤖
 
 ## Health, counselling and gym · 1
 

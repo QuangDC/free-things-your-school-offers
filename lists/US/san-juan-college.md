@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # San Juan College
 
-**6 offers** · [School website](https://www.sanjuancollege.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/san-juan-college.toml)
+**7 offers** · [School website](https://www.sanjuancollege.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/san-juan-college.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -18,6 +18,10 @@ Details for each one are under its field below.
 ## Papers, notes and storage · 1
 
 - **[Microsoft 365](https://www.sanjuancollege.edu/current-students/tech-support/)**: Microsoft Office apps such as Word, Excel and PowerPoint. *For: Students.* Checked 2026-12-30 ✅ 🤖
+
+## Laptops and equipment to borrow · 1
+
+- **[Short-term laptop loan](https://www.sanjuancollege.edu/support/student-resource-center/)**: Students can borrow a laptop from the Student Resource Center for a short period. Loan lasts up to 30 days; first-come, first-serve. Go to Room 1606 in the Student Center. No appointment is needed. Weekdays 8 a.m. to 5 p.m. *For: San Juan College students (the page does not state a specific eligibility rule).* Checked 2026-12-31 ✅ 🤖
 
 ## Help with classes · 1
 

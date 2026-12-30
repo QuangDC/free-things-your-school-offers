@@ -46,3 +46,13 @@ who = "Students."
 source = "https://libraries.wright.edu/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Antivirus software"
+category = "software"
+summary = "Antivirus software that Wright State IT (CaTS) offers to its community at no charge."
+who = "Current students, faculty and staff of Wright State University"
+how = "Students keep their operating system patches and virus tools up to date."
+source = "https://www.wright.edu/information-technology/antivirus-software"
+checked = 2026-12-31
+found_by = "script"

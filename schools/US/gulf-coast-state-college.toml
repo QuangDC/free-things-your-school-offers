@@ -10,3 +10,14 @@ who = "Students."
 source = "https://www.gulfcoast.edu/current-students/index.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "TRIO Student Support Services"
+category = "learning"
+summary = "Free federally funded support program with tutoring in several subjects and desktop computers for homework and study."
+who = "Eligible associate's degree-seeking students who are low-income, first-generation or have disabilities"
+how = "Apply through the GCSC TRIO Student Support Services office."
+limits = "Only for students who meet the eligibility rules, including U.S. citizens or nationals and those needing academic support."
+source = "https://www.gulfcoast.edu/academics/academic-support-tutoring/trio/student-support-services.html"
+checked = 2026-12-31
+found_by = "script"

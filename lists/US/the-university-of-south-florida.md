@@ -1,9 +1,19 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # the University of South Florida
 
-**2 offers** · [School website](https://www.usf.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/the-university-of-south-florida.toml)
+**3 offers** · [School website](https://www.usf.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/the-university-of-south-florida.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
+
+## Software and subscriptions · 1
+
+[LinkedIn Learning](https://www.usf.edu/student-affairs/student-government/tampa-sg/tampa-services-involvement/academic-toolbox.aspx)
+
+Details for each one are under its field below.
+
+## Business, economics and marketing · 1
+
+- **[LinkedIn Learning](https://www.usf.edu/student-affairs/student-government/tampa-sg/tampa-services-involvement/academic-toolbox.aspx)**: Online course library for career and software skills, open to all USF students. Submit a request through the USF Information Technology portal at software.usf.edu/linkedin-learning. *For: All active USF students.* Also for: Help with classes, Finding a job. Checked 2026-12-31 ✅ 🤖
 
 ## Laptops and equipment to borrow · 1
 

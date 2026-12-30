@@ -37,3 +37,13 @@ who = "Students."
 source = "https://www.abertay.ac.uk/life/student-support-and-services/cost-of-living/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Adobe Express Premium"
+category = "software"
+summary = "Online design tool for making videos, PDFs, web pages and graphics. Abertay gives all students a premium licence through its Adobe Creative Campus partnership."
+who = "All Abertay University students"
+how = "Access through the university's Adobe partnership, usable on campus and at home"
+source = "https://www.abertay.ac.uk/news/2024/abertay-university-announces-new-partnership-with-adobe-to-become-the-first-creative-campus-in-scotland/"
+checked = 2026-12-31
+found_by = "script"

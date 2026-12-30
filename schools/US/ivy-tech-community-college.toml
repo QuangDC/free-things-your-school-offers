@@ -28,3 +28,12 @@ who = "Students."
 source = "https://www.ivytech.edu/student-services/advising/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Desktop Microsoft Office suite (Word, Excel, PowerPoint and more) that Ivy Tech offers to its students as a download."
+who = "Ivy Tech students"
+source = "https://library.ivytech.edu/terrehaute/lrc/technology/microsoft"
+checked = 2026-12-31
+found_by = "script"

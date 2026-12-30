@@ -10,3 +10,14 @@ who = "Students."
 source = "https://www.twu.ca/life-twu/health-wellness/mental-health-services"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft 365 desktop apps such as Word and Excel, which current TWU students can download at no cost."
+who = "Current TWU students"
+how = "Download through the TWU IT service hub Microsoft 365 student article"
+limits = "Valid only while enrolled at TWU."
+source = "https://servicehub.twu.ca/TDClient/1904/Portal/KB/ArticleDet?ID=15119"
+checked = 2026-12-31
+found_by = "script"

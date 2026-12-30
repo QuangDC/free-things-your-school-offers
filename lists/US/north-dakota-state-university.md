@@ -1,19 +1,20 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # North Dakota State University
 
-**6 offers** · [School website](https://www.ndsu.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/north-dakota-state-university.toml)
+**7 offers** · [School website](https://www.ndsu.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/north-dakota-state-university.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 1
+## Software and subscriptions · 2
 
-[Microsoft 365](https://kb.ndsu.edu/100617)
+[Microsoft 365](https://kb.ndsu.edu/100617), [Non-Microsoft software and anti-virus](https://kb.ndsu.edu/it/99782)
 
 Details for each one are under its field below.
 
-## Papers, notes and storage · 1
+## Papers, notes and storage · 2
 
 - **[Microsoft 365](https://kb.ndsu.edu/100617)**: Microsoft Office apps such as Word, Excel and PowerPoint. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
+- **[Non-Microsoft software and anti-virus](https://kb.ndsu.edu/it/99782)**: NDSU licenses several programs, including anti-virus, anti-spam and utility software, that students can download at no charge. *For: Students, faculty and staff with an NDSU login.* Checked 2026-12-31 ✅ 🤖
 
 ## Laptops and equipment to borrow · 1
 

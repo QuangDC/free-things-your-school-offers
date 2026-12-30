@@ -19,3 +19,24 @@ who = "Students."
 source = "https://www.linfield.edu/library/about/index.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Canva Pro personal account"
+category = "software"
+summary = "Free personal Canva Pro account for Linfield students, provided through the Canva for Campus licence."
+who = "Full-time Linfield students"
+limits = "Only full-time students qualify; the article does not state an end date."
+source = "https://news.linfield.edu/free-canva-pro-for-linfield-students/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "BetterYou wellness app"
+category = "health"
+summary = "BetterYou health and wellness app made available to Linfield University students."
+who = "Linfield University students"
+how = "Register with your linfield.edu email address."
+limits = "No usage limit stated in the article."
+source = "https://news.linfield.edu/free-access-to-betteryou/"
+checked = 2026-12-31
+found_by = "script"

@@ -1,9 +1,19 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # State University of New York College at Potsdam
 
-**2 offers** · [School website](https://www.potsdam.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/state-university-of-new-york-college-at-potsdam.toml)
+**3 offers** · [School website](https://www.potsdam.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/state-university-of-new-york-college-at-potsdam.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
+
+## Software and subscriptions · 1
+
+[Microsoft 365](https://www.potsdam.edu/about/administrative-offices/computing-technology-services/services/office-365)
+
+Details for each one are under its field below.
+
+## Papers, notes and storage · 1
+
+- **[Microsoft 365](https://www.potsdam.edu/about/administrative-offices/computing-technology-services/services/office-365)**: Microsoft Office desktop apps (ProPlus) that active students can install on their own computers. Can be activated on 5 devices at the same time. Graduates and retirees do not qualify. *For: Active SUNY Potsdam students.* Checked 2026-12-31 ✅ 🤖
 
 ## Help with classes · 1
 

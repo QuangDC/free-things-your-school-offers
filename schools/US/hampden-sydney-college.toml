@@ -10,3 +10,13 @@ who = "Students."
 source = "https://libguides.hsc.edu/FTC/laptops"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Kaplan exam prep and courses"
+category = "learning"
+summary = "Free access to Kaplan exam prep for graduate school and industry tests such as GRE, LSAT, MCAT and DAT, plus professional courses."
+who = "All Hampden-Sydney students and alumni (alumni must request access by email)"
+how = "Sign in to Kaplan through Handshake with your H-SC login, choosing Sign in with Hampden-Sydney."
+source = "https://www.hsc.edu/news-index/kaplan-partnership"
+checked = 2026-12-31
+found_by = "script"

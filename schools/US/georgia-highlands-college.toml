@@ -10,3 +10,14 @@ who = "Students."
 source = "https://getlibraryhelp.highlands.edu/laptoplendinginstructions"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft 365 apps (Word, Excel, PowerPoint, OneDrive and more) that students can install on their own computers and phones."
+who = "Currently enrolled Georgia Highlands College students"
+how = "Download and install the Microsoft 365 apps using your GHC student account."
+limits = "Up to five personal devices."
+source = "https://sites.highlands.edu/information-technology/ghcit/student-technology-at-ghc/"
+checked = 2026-12-31
+found_by = "script"

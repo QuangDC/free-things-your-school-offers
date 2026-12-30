@@ -10,3 +10,13 @@ who = "Students."
 source = "https://wit.edu/student-life/campus-services"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Accelerate makerspace tools and equipment"
+category = "other"
+summary = "Makerspace with free tools, equipment and materials for student projects, with maker workshops."
+who = "All Wentworth students, any major"
+limits = "One-on-one sessions need a booked time slot."
+source = "https://wit.edu/accelerate"
+checked = 2026-12-31
+found_by = "script"

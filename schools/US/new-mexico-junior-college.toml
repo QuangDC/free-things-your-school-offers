@@ -19,3 +19,13 @@ who = "Students."
 source = "https://www.nmjc.edu/resource_service/safety_health_wellness/title_IX.aspx"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Brainfuse online tutoring"
+category = "learning"
+summary = "Live online tutors for core college subjects, offered daily in the evening."
+who = "Students enrolled in NMJC courses"
+how = "Click My Account in the upper right corner to set up a username and password."
+source = "https://www.nmjc.edu/community/distance_learning/student_resources.aspx"
+checked = 2026-12-31
+found_by = "script"

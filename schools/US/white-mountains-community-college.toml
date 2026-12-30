@@ -28,3 +28,14 @@ who = "Students."
 source = "https://www.wmcc.edu/student-experience/services-at-a-glance/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "The Cabinet food staples"
+category = "food"
+summary = "The Cabinet on campus stocks food staples that students can take home to prepare."
+who = "Enrolled WMCC students"
+how = "Visit The Cabinet on campus"
+limits = "Food staples for home preparation only"
+source = "https://www.wmcc.edu/student-experience/services-at-a-glance/"
+checked = 2026-12-31
+found_by = "script"

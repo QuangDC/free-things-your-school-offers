@@ -19,3 +19,23 @@ who = "Students."
 source = "https://www.chaffey.edu/studentsupport/success-centers/index.php"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Panther Bucks farmers market vouchers"
+category = "food"
+summary = "Vouchers that let students buy fresh fruits and vegetables at the college Farmer's Market at no cost to them."
+who = "Students who are actively enrolled at Chaffey College"
+how = "Ask through the Panther Care program at Chaffey."
+limits = "Students must be actively enrolled to receive a voucher."
+source = "https://www.chaffey.edu/spops/panther-care/index.php"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Chromebook through Course Combo-Pack"
+category = "hardware"
+summary = "Chaffey staff help eligible students get a free Chromebook laptop when they register for a Course Combo-Pack."
+who = "Students who sign up for a Course Combo-Pack"
+source = "https://www.chaffey.edu/counseling/course-combo-pack.php"
+checked = 2026-12-31
+found_by = "script"

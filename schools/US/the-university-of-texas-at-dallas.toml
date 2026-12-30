@@ -46,3 +46,14 @@ who = "Students and staff."
 source = "https://library.utdallas.edu/find-materials/digital-media/linkedin-learning/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Tutoring (Student Success Center)"
+category = "learning"
+summary = "Free tutoring and academic support from the Student Success Center for selected math, science, writing and communication courses."
+who = "Currently enrolled UT Dallas students"
+how = "Contact the Student Success Center to book tutoring"
+limits = "Only for selected math, science, writing and communication courses and assignments"
+source = "https://basicneeds.utdallas.edu/resource-hub/"
+checked = 2026-12-31
+found_by = "script"

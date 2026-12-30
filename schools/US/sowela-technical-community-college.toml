@@ -37,3 +37,12 @@ who = "Students."
 source = "https://www.sowela.edu/student/services/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Office 365 accounts that SOWELA gives its students, including Word, Excel and other Office apps."
+who = "SOWELA students"
+source = "https://libguides.sowela.edu/accounting/microsoft"
+checked = 2026-12-31
+found_by = "script"

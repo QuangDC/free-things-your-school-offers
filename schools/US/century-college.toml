@@ -19,3 +19,12 @@ who = "Students."
 source = "https://www.century.edu/support-services/campus-technology-resources/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "On-demand tutoring through Tutor.com"
+category = "learning"
+summary = "Online 24/7 tutoring on demand through Tutor.com, offered free by Century College to its students."
+who = "Century College students"
+source = "https://www.century.edu/support-services/academic-support/"
+checked = 2026-12-31
+found_by = "script"

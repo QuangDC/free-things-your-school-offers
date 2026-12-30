@@ -1,13 +1,13 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # New York Institute of Technology
 
-**5 offers** · [School website](https://www.nyit.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/new-york-institute-of-technology.toml)
+**7 offers** · [School website](https://www.nyit.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/new-york-institute-of-technology.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 1
+## Software and subscriptions · 2
 
-[LinkedIn Learning](https://www.nyit.edu/about/offices/academic-affairs/forms-and-resources/linkedin-learning/)
+[LinkedIn Learning](https://www.nyit.edu/about/offices/academic-affairs/forms-and-resources/linkedin-learning/), [Microsoft 365](https://www.nyit.edu/student-life/support/financial-success-and-wellness/student-freebies-and-discounts/)
 
 Details for each one are under its field below.
 
@@ -18,6 +18,14 @@ Details for each one are under its field below.
 ## Business, economics and marketing · 1
 
 - **[LinkedIn Learning](https://www.nyit.edu/about/offices/academic-affairs/forms-and-resources/linkedin-learning/)**: Online video courses on business, software and creative skills. *For: Students and staff.* Also for: Help with classes, Finding a job. Checked 2026-12-30 ✅ 🤖
+
+## Writing, languages, journalism and humanities · 1
+
+- **[Student tickets to the Met museum](https://www.nyit.edu/student-life/support/financial-success-and-wellness/student-freebies-and-discounts/)**: Student tickets to The Metropolitan Museum of Art are free for NYIT students. *For: New York Tech students.* Also for: Museums, films, sport and fun. Checked 2026-12-31 ✅ 🤖
+
+## Papers, notes and storage · 1
+
+- **[Microsoft 365](https://www.nyit.edu/student-life/support/financial-success-and-wellness/student-freebies-and-discounts/)**: Free downloads of software such as Adobe, Microsoft Office 365, Autodesk and anti-virus software for NYIT students. Depending on your major, you may need to install some items. Ask your department chair with questions. Download with your New York Tech login from the college software pages. *For: New York Tech students.* Checked 2026-12-31 ✅ 🤖
 
 ## Laptops and equipment to borrow · 1
 

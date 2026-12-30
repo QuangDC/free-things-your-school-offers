@@ -1,9 +1,13 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Laramie County Community College
 
-**4 offers** · [School website](https://www.lccc.wy.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/laramie-county-community-college.toml)
+**5 offers** · [School website](https://www.lccc.wy.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/laramie-county-community-college.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
+
+## Laptops and equipment to borrow · 1
+
+- **[Semester laptop checkout from library](https://libguides.lccc.wy.edu/aboutcollections/laptops)**: Ludden Library lends laptops for a semester, run with the IT department and partly funded by student fees. One semester loan; subject to availability; students under 18 need a parent or guardian to sign; borrowed laptops may be remotely wiped. Visit Ludden Library early, since laptops are in high demand, and sign the checkout agreement. *For: Current LCCC students, as laptops are available.* Checked 2026-12-31 ❔ 🤖
 
 ## Help with classes · 1
 

@@ -10,3 +10,12 @@ who = "Students."
 source = "https://centralvirginia.edu/tutoring-services"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Career assessment and major finder"
+category = "career"
+summary = "Career Coach tool with a free career assessment, careers and salaries browser, and major finder."
+who = "CVCC students"
+source = "https://centralvirginia.edu/career-services"
+checked = 2026-12-31
+found_by = "script"

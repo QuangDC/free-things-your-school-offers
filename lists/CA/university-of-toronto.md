@@ -1,15 +1,23 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # University of Toronto
 
-**10 offers** · [School website](https://www.utoronto.ca) · [All schools in Canada](../CA.md) · [Edit this school](../../schools/CA/university-of-toronto.toml)
+**12 offers** · [School website](https://www.utoronto.ca) · [All schools in Canada](../CA.md) · [Edit this school](../../schools/CA/university-of-toronto.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 2
+## Software and subscriptions · 4
 
-[Microsoft Office apps](https://www.viceprovoststudents.utoronto.ca/faq/where-can-i-access-downloads-of-productivity-software-such-as-microsoft-office/), [New York Times digital access](https://guides.library.utoronto.ca/az/nyt)
+[Autodesk engineering software](https://orientation.engsci.utoronto.ca/free-software-from-u-of-t/), [Microsoft Office apps](https://www.viceprovoststudents.utoronto.ca/faq/where-can-i-access-downloads-of-productivity-software-such-as-microsoft-office/), [New York Times digital access](https://guides.library.utoronto.ca/az/nyt), [NVivo qualitative analysis software](https://www.dlsph.utoronto.ca/students/current-students/student-resources/software-for-students/)
 
 Details for each one are under its field below.
+
+## Engineering and architecture · 1
+
+- **[Autodesk engineering software](https://orientation.engsci.utoronto.ca/free-software-from-u-of-t/)**: Autodesk engineering software such as AutoCAD, offered free through an Autodesk page. *For: U of T students, per the engineering orientation page.* Checked 2026-12-31 ✅ 🤖
+
+## Science, maths and data · 1
+
+- **[NVivo qualitative analysis software](https://www.dlsph.utoronto.ca/students/current-students/student-resources/software-for-students/)**: NVivo research software for analysing qualitative data, listed as free for U of T students. *For: U of T students.* Also for: Writing, languages, journalism and humanities. Checked 2026-12-31 ✅ 🤖
 
 ## Writing, languages, journalism and humanities · 1
 

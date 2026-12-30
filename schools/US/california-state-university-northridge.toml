@@ -47,3 +47,12 @@ who = "Students and staff."
 source = "https://www.csun.edu/it/software-services/chatgpt"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Adobe Creative Cloud apps"
+category = "software"
+summary = "Adobe Creative Cloud apps such as Photoshop and Illustrator, offered to CSUN students."
+who = "CSUN students"
+source = "https://news.csun.edu/faculty-and-staff/free-tech-tools-to-help-your-students-thrive/"
+checked = 2026-12-31
+found_by = "script"

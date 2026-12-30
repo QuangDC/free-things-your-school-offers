@@ -68,3 +68,23 @@ who = "Students."
 source = "https://www.universityofgalway.ie/counsellors/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Autodesk student software"
+category = "software"
+summary = "Free student versions of Autodesk design and engineering software."
+who = "Students of the University of Galway"
+source = "https://www.universityofgalway.ie/information-solutions-services/services-for-students/software/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Azure Dev Tools for Teaching"
+category = "software"
+summary = "Free Microsoft developer and software tools through Azure Dev Tools for Teaching."
+who = "Students with a university account"
+how = "Sign up on the ADT4T site with your university account"
+limits = "Subject to the Academic Licensing Agreement; the software list changes over time"
+source = "https://www.universityofgalway.ie/information-solutions-services/services-for-students/software/"
+checked = 2026-12-31
+found_by = "script"

@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Midlands Technical College
 
-**3 offers** · [School website](https://www.midlandstech.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/midlands-technical-college.toml)
+**4 offers** · [School website](https://www.midlandstech.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/midlands-technical-college.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -19,3 +19,7 @@ Details for each one are under its field below.
 ## Getting around · 1
 
 - **[Bus, shuttle or transit rides](https://www.midlandstech.edu/transportation-mtc-students)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
+
+## Food · 1
+
+- **[Maverick Market campus pantry](https://www.midlandstech.edu/maverickmarket)**: Free on-campus pantry at Midlands Tech that gives snacks and essentials to students, funded by donations. Access through the college intranet, then visit Maverick Market on campus. *For: MTC students.* Checked 2026-12-31 ✅ 🤖

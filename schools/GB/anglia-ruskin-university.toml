@@ -19,3 +19,12 @@ who = "Students."
 source = "https://www.aru.ac.uk/student-life/preparing-for-study/starting-your-course"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "LinkedIn Learning"
+category = "learning"
+summary = "Online video courses on work and technical skills, such as interview skills, leadership and digital topics."
+who = "ARU students"
+source = "https://www.aru.ac.uk/student-life/support-and-facilities/careers-and-employability/find-work-and-develop-skills/gaining-graduate-employment"
+checked = 2026-12-31
+found_by = "script"

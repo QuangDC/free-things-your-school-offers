@@ -10,3 +10,13 @@ who = "Students."
 source = "https://franklinpierce.edu/student-experience/support/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "LinkedIn Learning course access"
+category = "learning"
+summary = "Online video courses on career and work skills, reached through the university's single sign-on."
+who = "Faculty, staff and current students"
+how = "Sign in with the university single sign-on, then open LinkedIn Learning"
+source = "https://franklinpierce.edu/academics/colleges-centers/ctl/LinkedInLearning%20at%20FPU.html"
+checked = 2026-12-31
+found_by = "script"

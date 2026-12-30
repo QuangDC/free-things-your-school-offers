@@ -55,3 +55,12 @@ who = "Students and staff."
 source = "https://www.tamucc.edu/student-success-initiatives/coursera-career-academy.php"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "CircleIn AI study support"
+category = "learning"
+summary = "AI-powered academic support platform with study tools and tutoring help across all courses."
+who = "All Texas A&M University-Corpus Christi students."
+source = "https://www.tamucc.edu/academics/support/tutoring-learning-services/circlein/index.php"
+checked = 2026-12-31
+found_by = "script"

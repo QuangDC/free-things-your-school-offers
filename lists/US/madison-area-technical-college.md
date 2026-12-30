@@ -1,15 +1,23 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Madison Area Technical College (Madison College)
 
-**7 offers** · [School website](https://madisoncollege.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/madison-area-technical-college.toml)
+**9 offers** · [School website](https://madisoncollege.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/madison-area-technical-college.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 1
+## Software and subscriptions · 3
 
-[Microsoft 365](https://libguides.madisoncollege.edu/technology/software)
+[Adobe Creative Cloud for required classes](https://libguides.madisoncollege.edu/technology/software), [LinkedIn Learning online courses](https://libguides.madisoncollege.edu/LiL), [Microsoft 365](https://libguides.madisoncollege.edu/technology/software)
 
 Details for each one are under its field below.
+
+## Design, art, film and media · 1
+
+- **[Adobe Creative Cloud for required classes](https://libguides.madisoncollege.edu/technology/software)**: Adobe Creative Cloud software, free for students who are enrolled in a class that needs it. Only for students in a class that requires Adobe Creative Cloud. *For: Current students enrolled in a class that requires Adobe Creative Cloud.* Checked 2026-12-31 ✅ 🤖
+
+## Business, economics and marketing · 1
+
+- **[LinkedIn Learning online courses](https://libguides.madisoncollege.edu/LiL)**: Online video courses on many subjects, with access through the college's LinkedIn Learning account. Must log in with your own Madison College account. Does not replace instructors or class. Log in with your own Madison College LinkedIn Learning account. *For: Current Madison College students with their own college LinkedIn Learning account.* Also for: Help with classes, Finding a job. Checked 2026-12-31 ✅ 🤖
 
 ## Papers, notes and storage · 1
 

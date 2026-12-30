@@ -19,3 +19,23 @@ who = "Students."
 source = "https://www.sinclair.edu/student-life/wellness/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Office apps for PC, Mac and mobile, plus cloud storage, for eligible Sinclair students."
+who = "Eligible Sinclair students who sign in with their Sinclair email"
+limits = "Install on up to 5 PCs or Macs. Storage is 5 TB shared between OneDrive and Outlook and managed by Sinclair."
+source = "https://it.sinclair.edu/student-tech-help/getting-started-sinclair/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "PC Repair Lab free services"
+category = "other"
+summary = "Free computer help: virus removal, hard drive backups, new PC setup and some hardware repairs."
+who = "Current Sinclair students, faculty and staff"
+how = "Visit the PC Repair Lab in Building 8, Room 036."
+source = "https://www.sinclair.edu/student-life/wellness/resources/technology-assistance/"
+checked = 2026-12-31
+found_by = "script"

@@ -1,9 +1,23 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Washington State University
 
-**7 offers** · [School website](https://wsu.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/washington-state-university.toml)
+**9 offers** · [School website](https://wsu.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/washington-state-university.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
+
+## Software and subscriptions · 2
+
+[Adobe Creative Cloud](https://its.wsu.edu/student-technology-at-wsu/), [Microsoft 365](https://its.wsu.edu/student-technology-at-wsu/)
+
+Details for each one are under its field below.
+
+## Design, art, film and media · 1
+
+- **[Adobe Creative Cloud](https://its.wsu.edu/student-technology-at-wsu/)**: Adobe Creative Cloud and Adobe Express for WSU students in courses that need them. Licenses are reserved for students in courses that require Creative Cloud access. *For: Enrolled WSU students in courses that require Creative Cloud.* Checked 2026-12-31 ✅ 🤖
+
+## Papers, notes and storage · 1
+
+- **[Microsoft 365](https://its.wsu.edu/student-technology-at-wsu/)**: Word, Excel, PowerPoint, Outlook and OneDrive through the WSU Microsoft license. Access starts the first day of the semester for new students. *For: Enrolled WSU students.* Checked 2026-12-31 ✅ 🤖
 
 ## Laptops and equipment to borrow · 1
 

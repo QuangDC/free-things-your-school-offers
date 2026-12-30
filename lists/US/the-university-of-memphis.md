@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # The University of Memphis
 
-**4 offers** · [School website](https://www.memphis.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/the-university-of-memphis.toml)
+**5 offers** · [School website](https://www.memphis.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/the-university-of-memphis.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -18,6 +18,10 @@ Details for each one are under its field below.
 ## Papers, notes and storage · 1
 
 - **[Microsoft 365 with Copilot](https://www.memphis.edu/umtech/solutions/software/software.php)**: Word, Excel, Outlook, Teams and Copilot on personal computers under the campus licence. University sign-in required; the licence is funded by a compulsory student technology fee. Sign in with your UofM account and install from the umTech software page. *For: UofM students, faculty and staff.* Also for: AI tools. Checked 2026-12-30 ❔
+
+## Help with classes · 1
+
+- **[Online tutoring (CASA)](https://www.memphis.edu/casa/tutoring/)**: Online tutoring from CASA, where you connect with a tutor or submit questions online. *For: All UofM students.* Checked 2026-12-31 ✅ 🤖
 
 ## Health, counselling and gym · 1
 

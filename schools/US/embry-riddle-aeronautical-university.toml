@@ -28,3 +28,12 @@ who = "Students."
 source = "https://erau.edu/student-experience/student-services/support-and-tutoring"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "TELUS Health mental health app"
+category = "health"
+summary = "A free-to-use app giving 24/7 confidential mental health support and guidance, with access to Student Support Advisors."
+who = "All Embry-Riddle students"
+source = "https://erau.edu/hub-spoke/stories/resources-available-to-embry-riddle-students"
+checked = 2026-12-31
+found_by = "script"

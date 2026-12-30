@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Foothill College
 
-**5 offers** · [School website](https://www.foothill.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/foothill-college.toml)
+**6 offers** · [School website](https://www.foothill.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/foothill-college.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -23,8 +23,9 @@ Details for each one are under its field below.
 
 - **[Tutoring](https://www.foothill.edu/current-students/index.html)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
-## Health, counselling and gym · 1
+## Health, counselling and gym · 2
 
+- **[Mental health care through Uwill](https://www.foothill.edu/mental-health-wellness/index.html)**: Virtual one-on-one mental health support available 24/7 through the Uwill service. *For: Foothill students.* Checked 2026-12-31 ✅ 🤖
 - **[Period products](https://www.foothill.edu/owls-nest/index.html)**: Pads and tampons on campus. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Legal, tax and money help · 1

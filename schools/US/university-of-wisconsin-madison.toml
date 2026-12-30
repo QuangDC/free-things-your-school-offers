@@ -31,3 +31,13 @@ how = "Visit one of more than 20 InfoLab locations."
 limits = "This entry covers use on lab computers; printing is charged separately."
 source = "https://it.wisc.edu/user-services/departmental-support/free-access-to-computers-printing-equipment-on-campus-infolabs-explained/"
 checked = 2026-12-30
+
+[[offers]]
+name = "LinkedIn Learning"
+category = "learning"
+summary = "Online courses on software and general skills, provided by the university IT team."
+who = "Current UW-Madison students, faculty and staff"
+limits = "Only while you are a current UW-Madison student, faculty or staff member"
+source = "https://it.wisc.edu/services/online-training/"
+checked = 2026-12-31
+found_by = "script"

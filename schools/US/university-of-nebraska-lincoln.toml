@@ -39,3 +39,21 @@ who = "Students."
 source = "https://libraries.unl.edu/laptop-checkout/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office 365 apps offered free through the university to people affiliated with it."
+who = "UNL students and others affiliated with the university"
+source = "https://huskertech.unl.edu/shop/software"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Autodesk software for students"
+category = "software"
+summary = "Autodesk design software, including AutoCAD, Revit and Fusion, marked free for students."
+who = "UNL students"
+source = "https://huskertech.unl.edu/shop/software"
+checked = 2026-12-31
+found_by = "script"

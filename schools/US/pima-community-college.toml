@@ -10,3 +10,23 @@ who = "Students."
 source = "https://pima.edu/student-resources/pima-creates/faq"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "A complimentary Office 365 Education account for academic work, signed in with the Pima login."
+who = "Pima Community College students"
+how = "Sign in at Office.com with your Pima login."
+limits = "Academic use only."
+source = "https://pima.edu/student-resources/support-services/computing-resources/software-purchase.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "AutoCAD student licences"
+category = "software"
+summary = "Autodesk offers free AutoCAD-licensed products to students through Pima."
+who = "Pima Community College students"
+source = "https://pima.edu/student-resources/support-services/computing-resources/software-purchase.html"
+checked = 2026-12-31
+found_by = "script"

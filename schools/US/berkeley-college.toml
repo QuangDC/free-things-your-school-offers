@@ -19,3 +19,12 @@ who = "Students."
 source = "https://berkeleycollege.edu/student-life/index.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free download of Microsoft Office programs such as Word, Excel, Access and PowerPoint for enrolled students."
+who = "Students with a Berkeley College MyMail account"
+source = "https://berkeleycollege.edu/student-life/student-support/computer-requirements-assistance/index.html"
+checked = 2026-12-31
+found_by = "script"

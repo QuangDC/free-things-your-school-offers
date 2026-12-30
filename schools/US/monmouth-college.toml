@@ -19,3 +19,14 @@ who = "Students and staff."
 source = "https://www.monmouthcollege.edu/offices/information-services/get-help/office-365/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "300 free printed pages each semester"
+category = "printing"
+summary = "Students can print 300 black-and-white pages each semester on Monmouth printers at no charge."
+who = "Students of Monmouth College"
+how = "Print on the college printers. A warning appears when you near the limit."
+limits = "Black-and-white only. Unused pages do not carry over to the next semester."
+source = "https://www.monmouthcollege.edu/offices/information-services/services/printing/"
+checked = 2026-12-31
+found_by = "script"

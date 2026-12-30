@@ -1,13 +1,23 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # University College Cork
 
-**4 offers** · [School website](https://www.ucc.ie) · [All schools in Ireland](../IE.md) · [Edit this school](../../schools/IE/university-college-cork.toml)
+**5 offers** · [School website](https://www.ucc.ie) · [All schools in Ireland](../IE.md) · [Edit this school](../../schools/IE/university-college-cork.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
+
+## Software and subscriptions · 1
+
+[Microsoft 365](https://askus.booleweb.ucc.ie/itsupport/faq/171923)
+
+Details for each one are under its field below.
 
 ## Engineering and architecture · 1
 
 - **[Library 3D printing](https://libguides.ucc.ie/3D-printing)**: The library prints your 3D models for you. Very large requests may be charged, and fees could be added later. Send a request through the library's 3D printing guide. *For: UCC library users such as registered students and staff.* Also for: Printing. Checked 2026-12-30 ✅
+
+## Papers, notes and storage · 1
+
+- **[Microsoft 365](https://askus.booleweb.ucc.ie/itsupport/faq/171923)**: Microsoft Office apps that UCC students can install on their own devices at no charge. Can be installed on up to 5 devices, including PC, Mac and mobile. *For: Current UCC students.* Checked 2026-12-31 ✅ 🤖
 
 ## Getting around · 1
 

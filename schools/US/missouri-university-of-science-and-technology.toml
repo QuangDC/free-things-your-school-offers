@@ -28,3 +28,13 @@ who = "Students."
 source = "https://wellbeing.mst.edu/counseling/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office and other key software that students can download from the school's AppsAnywhere portal."
+who = "Enrolled Missouri S&T students"
+how = "Download from AppsAnywhere after signing in with your student account."
+source = "https://it.mst.edu/resources/hardware/computer-recommendations/"
+checked = 2026-12-31
+found_by = "script"

@@ -19,3 +19,12 @@ who = "Students."
 source = "https://www.fairfield.edu/student-life/health-and-wellness/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Writing Center help"
+category = "learning"
+summary = "Free one-to-one writing help from the Writing Center for students."
+who = "All Fairfield University students"
+source = "https://www.fairfield.edu/academics/academic-support/"
+checked = 2026-12-31
+found_by = "script"

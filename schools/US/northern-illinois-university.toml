@@ -68,3 +68,13 @@ who = "Students."
 source = "https://www.niu.edu/student-life/huskie-guides/health-wellness-safety/togetherall-mental-health-support.shtml"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Kaplan All Access platform"
+category = "learning"
+summary = "Kaplan test prep, career credential and skill-building courses for NIU students."
+who = "NIU students"
+limits = "Newsletter dated April 2025."
+source = "https://www.niu.edu/online/student-support/newsletters/niu-online-newsletter-april2025.html"
+checked = 2026-12-31
+found_by = "script"

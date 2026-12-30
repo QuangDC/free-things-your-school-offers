@@ -30,3 +30,14 @@ who = "Students."
 source = "https://www.bsu.edu/campuslife"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office 365 ProPlus apps, provided free by the university to its current students and employees."
+who = "Current Ball State students (and employees)"
+how = "Use your Ball State account to get the software"
+limits = "Only while you are a current Ball State student or employee."
+source = "https://www.bsu.edu/about/administrativeoffices/information-technology/services"
+checked = 2026-12-31
+found_by = "script"

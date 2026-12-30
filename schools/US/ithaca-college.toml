@@ -28,3 +28,14 @@ who = "Students."
 source = "https://www.ithaca.edu/information-technology-and-analytics"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "LinkedIn Learning"
+category = "learning"
+summary = "Online video courses on business, technology and creative skills, free for current Ithaca College students, faculty and staff."
+who = "Current Ithaca College students, faculty and staff"
+how = "Log in with your Ithaca Netpass credentials to verify membership, then link or create a basic LinkedIn account."
+limits = "Ithaca's license does not cover LinkedIn Premium; Premium features need your own subscription."
+source = "https://help.ithaca.edu/TDClient/34/Portal/KB/Article/535/Setting-up-Your-Linkedin-Learning-Account"
+checked = 2026-12-31
+found_by = "script"

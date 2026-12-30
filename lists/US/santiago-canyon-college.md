@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Santiago Canyon College
 
-**2 offers** · [School website](https://www.sccollege.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/santiago-canyon-college.toml)
+**3 offers** · [School website](https://www.sccollege.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/santiago-canyon-college.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -18,3 +18,7 @@ Details for each one are under its field below.
 ## Laptops and equipment to borrow · 1
 
 - **[Laptops for students](https://www.sccollege.edu/students/laptop-loaner-program)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+
+## Help with classes · 1
+
+- **[Tutoring for all students](https://www.sccollege.edu/students/studentservices/fysc/tutoring-services)**: Zero-cost tutoring for all SCC students, provided by the college. *For: All SCC students.* Checked 2026-12-31 ✅ 🤖

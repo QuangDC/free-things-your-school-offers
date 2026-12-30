@@ -19,3 +19,14 @@ who = "Students."
 source = "https://www.lambtoncollege.ca/future-students/educators-counsellors"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Lion's Heart emergency food bank"
+category = "food"
+summary = "Emergency food bank and clothing closet for students facing food or clothing insecurity, stocked by staff and donations."
+who = "Lambton College students in need or in crisis"
+how = "Contact the Lion's Heart team at lionsheart@lambtoncollege.ca."
+limits = "Aimed at students in need or crisis related to food or clothing insecurity."
+source = "https://www.lambtoncollege.ca/student-supports/lions-heart"
+checked = 2026-12-31
+found_by = "script"

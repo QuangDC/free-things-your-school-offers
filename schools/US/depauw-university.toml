@@ -19,3 +19,13 @@ who = "Students and staff."
 source = "https://kb.depauw.edu/?page_id=14713"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Symantec Endpoint Protection antivirus"
+category = "software"
+summary = "University-licensed antivirus and anti-malware program that DePauw students can install on their own computers."
+who = "Currently enrolled DePauw University students"
+limits = "Software and updates are free only while you are a student."
+source = "https://www.depauw.edu/it/laptop/softwareservice/"
+checked = 2026-12-31
+found_by = "script"

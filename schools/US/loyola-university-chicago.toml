@@ -19,3 +19,13 @@ who = "Students."
 source = "https://www.luc.edu/facilities/resources/menstrualequityproject/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Word, Excel, PowerPoint, OneNote desktop apps, plus Office365 online tools like OneDrive and Teams."
+who = "Loyola students, faculty and staff"
+limits = "Install on up to 5 personal devices."
+source = "https://www.luc.edu/its/dms/techconnect/"
+checked = 2026-12-31
+found_by = "script"

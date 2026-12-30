@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Portland State University
 
-**4 offers** · [School website](https://www.pdx.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/portland-state-university.toml)
+**5 offers** · [School website](https://www.pdx.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/portland-state-university.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -18,6 +18,10 @@ Details for each one are under its field below.
 ## Papers, notes and storage · 1
 
 - **[Microsoft Office](https://www.pdx.edu/technology/microsoft-office)**: Word, Excel and PowerPoint for your own computer. For active students only. Get it through the Microsoft Office page of the technology office. *For: Active PSU students and most full-time employees.* Checked 2026-12-30 ✅
+
+## Help with classes · 1
+
+- **[Student Lingo study resource](https://www.pdx.edu/student-academic-support-services/student-lingo)**: Free academic success resource with study help and student success workshops. *For: All PSU students.* Checked 2026-12-31 ✅ 🤖
 
 ## Printing · 1
 

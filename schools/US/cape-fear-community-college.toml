@@ -19,3 +19,12 @@ who = "Students."
 source = "https://cfcc.edu/food-pantry/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Library tech lending (laptops and more)"
+category = "hardware"
+summary = "The CFCC library lends laptops, headphones, graphing calculators and other tech equipment at no cost."
+who = "People borrowing from the CFCC library"
+source = "https://cfcc.edu/technology-at-the-cfcc-library/"
+checked = 2026-12-31
+found_by = "script"

@@ -49,3 +49,25 @@ who = "Students."
 source = "https://www.boisestate.edu/library/using-the-library/computers/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Microsoft 365 desktop software, including Word, Excel and PowerPoint, for enrolled students on personal devices."
+who = "Actively enrolled Boise State students"
+how = "Download through the Microsoft 365 for Students program."
+limits = "Up to five devices. Licence expires 30 days after graduation or when no longer enrolled. OneDrive not included."
+source = "https://www.boisestate.edu/oit/software/microsoft-office/microsoft-365-for-students/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Boisestate.ai AI platform"
+category = "ai"
+summary = "Boise State's own AI platform for students, offered with a Boise State login."
+who = "Boise State students, staff and faculty who are currently enrolled or employed"
+how = "Sign in at boisestate.ai with your Boise State login."
+limits = "Access needs enrolment and active course work. It stops when you are no longer enrolled or employed."
+source = "https://talk.confluence.boisestate.edu/wiki/spaces/LTS/pages/2821980180/boisestate.ai+FAQs"
+checked = 2026-12-31
+found_by = "script"

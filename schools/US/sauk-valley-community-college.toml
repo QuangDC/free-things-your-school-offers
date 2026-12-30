@@ -28,3 +28,14 @@ who = "Students."
 source = "https://www.svcc.edu/students/technology/computer-lab-hours.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Office 365 apps such as Word, Excel, PowerPoint and OneNote that SVCC students can install at no cost."
+who = "SVCC students who register with their Sauk email address"
+how = "Register and download at office.com/getoffice365 using your Sauk email address."
+limits = "Must register with the Sauk email address; can be installed on up to five devices including mobile devices."
+source = "https://www.svcc.edu/students/handbook/5-technology-resources.html"
+checked = 2026-12-31
+found_by = "script"

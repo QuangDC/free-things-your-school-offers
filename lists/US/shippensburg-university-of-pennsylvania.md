@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Shippensburg University of Pennsylvania
 
-**6 offers** · [School website](https://www.ship.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/shippensburg-university-of-pennsylvania.toml)
+**7 offers** · [School website](https://www.ship.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/shippensburg-university-of-pennsylvania.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -28,3 +28,7 @@ Details for each one are under its field below.
 ## Help with classes · 1
 
 - **[Tutoring](https://www.ship.edu/life/dean-students/NonTraditional/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+
+## Food · 1
+
+- **[Big Red's Cupboard food pantry](https://www.ship.edu/life/cub/big-reds-cupboard/)**: Campus food and hygiene pantry in the Ceddia Union Building, room 218, run with grants and donations. Visit room 218 in the Ceddia Union Building. No application is needed. *For: Students enrolled at Shippensburg University who need food or hygiene items.* Checked 2026-12-31 ✅ 🤖

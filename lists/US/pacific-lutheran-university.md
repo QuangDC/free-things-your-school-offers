@@ -1,15 +1,19 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Pacific Lutheran University
 
-**3 offers** · [School website](https://www.plu.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/pacific-lutheran-university.toml)
+**4 offers** · [School website](https://www.plu.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/pacific-lutheran-university.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 1
+## Software and subscriptions · 2
 
-[TimelyCare](https://www.plu.edu/counseling/timelycare/)
+[Microsoft 365](https://kb.plu.edu/software-licenses), [TimelyCare](https://www.plu.edu/counseling/timelycare/)
 
 Details for each one are under its field below.
+
+## Papers, notes and storage · 1
+
+- **[Microsoft 365](https://kb.plu.edu/software-licenses)**: University site license for Microsoft Office 365 that students can install on their own computers. Up to five personal computers, while attending PLU. *For: PLU students, faculty and staff.* Checked 2026-12-31 ✅ 🤖
 
 ## Health, counselling and gym · 3
 

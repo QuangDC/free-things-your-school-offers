@@ -1,15 +1,19 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Technical University of Munich (Technische Universität München)
 
-**3 offers** · [School website](https://www.tum.de) · [All schools in Germany](../DE.md) · [Edit this school](../../schools/DE/technical-university-of-munich.toml)
+**4 offers** · [School website](https://www.tum.de) · [All schools in Germany](../DE.md) · [Edit this school](../../schools/DE/technical-university-of-munich.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 1
+## Software and subscriptions · 2
 
-[LRZ Cloud Storage](https://doku.lrz.de/cloud-storage-kurzbeschreibung-11476147.html)
+[Campus-licensed software (Microsoft, MATLAB, anti-virus)](https://www.tum.de/en/news-and-events/all-news/press-releases/details/34279), [LRZ Cloud Storage](https://doku.lrz.de/cloud-storage-kurzbeschreibung-11476147.html)
 
 Details for each one are under its field below.
+
+## Engineering and architecture · 1
+
+- **[Campus-licensed software (Microsoft, MATLAB, anti-virus)](https://www.tum.de/en/news-and-events/all-news/press-releases/details/34279)**: TUM provides software such as Microsoft Office, MATLAB and anti-virus protection through campus licences, with installation guides on the central IT wiki. Usage conditions apply; see the central software wiki. *For: TUM students and members.* Also for: Science, maths and data, Papers, notes and storage. Checked 2026-12-31 ✅ 🤖
 
 ## Writing, languages, journalism and humanities · 1
 

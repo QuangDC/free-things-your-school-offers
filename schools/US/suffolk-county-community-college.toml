@@ -19,3 +19,13 @@ who = "Students."
 source = "https://www.sunysuffolk.edu/about-suffolk/campus-information/transportation.jsp"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Campus food pantries"
+category = "food"
+summary = "Free food from the food pantries at each of the college's three campuses."
+who = "Students at the Ammerman, Grant and Eastern campuses, per the college resources page"
+how = "Email the food pantry for your campus at sunysuffolk.edu (ammrfoodpantry, grantfoodpantry or eastfoodpantry) for hours"
+source = "https://sunysuffolk.edu/current-students/student-resources-content.jsp"
+checked = 2026-12-31
+found_by = "script"

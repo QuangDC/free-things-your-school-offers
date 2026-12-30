@@ -37,3 +37,12 @@ who = "Students."
 source = "https://www.pierce.ctc.edu/library/index.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Mantra Health virtual mental health support"
+category = "health"
+summary = "Virtual mental health support from Mantra Health, open 24 hours a day with no appointment needed."
+who = "Enrolled Pierce College students"
+source = "https://www.pierce.ctc.edu/news/2026/pierce-college-mantra-health.html"
+checked = 2026-12-31
+found_by = "script"

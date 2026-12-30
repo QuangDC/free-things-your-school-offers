@@ -19,3 +19,23 @@ who = "Students."
 source = "https://www.skidmore.edu/counseling/timelycare/index.php"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Canva Pro for students"
+category = "software"
+summary = "Design tool with a professional (Pro) account that the college covers for its students, used for presentations and posters."
+who = "Current Skidmore students, with a Skidmore email account"
+how = "Sign in through the Okta portal with your Skidmore email and join the Skidmore Student Canva Team."
+source = "https://libanswers.skidmore.edu/faq/409543"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Black-and-white printing in library"
+category = "printing"
+summary = "Black-and-white printers in the Library and Case Center that Skidmore members can use without paying."
+who = "Skidmore members (students, faculty and staff)"
+how = "Use the black-and-white printers in the Library or the Case Center."
+source = "https://www.skidmore.edu/it/computingandprinting/index.php"
+checked = 2026-12-31
+found_by = "script"

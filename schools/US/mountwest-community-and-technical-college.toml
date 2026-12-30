@@ -64,3 +64,13 @@ who = "Students."
 source = "https://www.mctc.edu/academics/online-learning/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Printing at the Learning Commons"
+category = "printing"
+summary = "Free printing for students at the Library and Learning Commons, Room 104."
+who = "Mountwest students"
+how = "Print at the Learning Commons during open building hours."
+source = "https://www.mctc.edu/academics/academic-services/library/"
+checked = 2026-12-31
+found_by = "script"

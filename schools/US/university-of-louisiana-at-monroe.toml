@@ -19,3 +19,13 @@ who = "Students and staff."
 source = "https://www.ulm.edu/recserv/ulmfoodpantry.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Full desktop Office apps installed on your own computers, plus the Office mobile apps."
+who = "Students actively enrolled at ULM with a ULM email address"
+limits = "Up to five Windows PCs or Macs; for individual use only; access ends at graduation or when enrollment ends."
+source = "https://www.ulm.edu/it/office365_help/"
+checked = 2026-12-31
+found_by = "script"

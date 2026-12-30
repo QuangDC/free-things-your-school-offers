@@ -46,3 +46,12 @@ who = "Students and staff."
 source = "https://www.columbiagreene.edu/academics/library/collections/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Read&Write literacy software"
+category = "software"
+summary = "Read&Write reading and writing support tool with Windows and Mac downloads, given free by the college."
+who = "C-GCC students (also faculty and staff)"
+source = "https://www.columbiagreene.edu/student-life/accessibility-services/tools-for-students/"
+checked = 2026-12-31
+found_by = "script"

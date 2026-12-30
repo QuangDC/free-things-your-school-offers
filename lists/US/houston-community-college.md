@@ -1,9 +1,19 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Houston Community College
 
-**2 offers** · [School website](https://www.hccs.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/houston-community-college.toml)
+**3 offers** · [School website](https://www.hccs.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/houston-community-college.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
+
+## Software and subscriptions · 1
+
+[Software (Microsoft, Adobe and more)](https://www.hccs.edu/paying-for-college/financial-aid--scholarships/grants/emergency-help/)
+
+Details for each one are under its field below.
+
+## Design, art, film and media · 1
+
+- **[Software (Microsoft, Adobe and more)](https://www.hccs.edu/paying-for-college/financial-aid--scholarships/grants/emergency-help/)**: HCC lists free software such as Microsoft and Adobe products in its emergency help technology resources section. *For: All HCC students.* Also for: Papers, notes and storage. Checked 2026-12-31 ✅ 🤖
 
 ## Laptops and equipment to borrow · 1
 

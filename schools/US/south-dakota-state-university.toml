@@ -66,3 +66,13 @@ who = "Students and staff."
 source = "https://www.sdstate.edu/center-online-professional-education/continuing-education/career-academy-plus-coursera"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "VitalSource e-textbooks"
+category = "library"
+summary = "Free access to selected e-textbooks from VitalSource and participating publishers."
+who = "SDSU students and faculty"
+limits = "Up to seven titles"
+source = "https://help.sdstate.edu/TDClient/2744/Portal/KB/Article/147608/Free-Software"
+checked = 2026-12-31
+found_by = "script"

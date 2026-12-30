@@ -29,3 +29,13 @@ who = "Students."
 source = "https://www.nsu.edu/Campus-Life/Services-and-Resources/Counseling-Center/Timely-Care"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Office 365 apps (Word, Excel, PowerPoint, Outlook, OneDrive, OneNote, Teams) for students, on web, Windows, Mac and mobile."
+who = "NSU students who are enrolled in credit hours"
+limits = "Access is provided only as long as the student is enrolled in credit hours at NSU."
+source = "https://www.nsu.edu/About/Administrative-Offices-Services/oit/Departments/Client-Services/Student-Software"
+checked = 2026-12-31
+found_by = "script"

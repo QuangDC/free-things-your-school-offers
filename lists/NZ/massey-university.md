@@ -1,15 +1,19 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Massey University
 
-**4 offers** · [School website](https://www.massey.ac.nz) · [All schools in New Zealand](../NZ.md) · [Edit this school](../../schools/NZ/massey-university.toml)
+**5 offers** · [School website](https://www.massey.ac.nz) · [All schools in New Zealand](../NZ.md) · [Edit this school](../../schools/NZ/massey-university.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 1
+## Software and subscriptions · 2
 
-[Microsoft 365](https://www.massey.ac.nz/student-life/starting-university/get-set-up-on-masseys-systems/)
+[EndNote reference manager](https://www.massey.ac.nz/study/library/referencing-software-and-tools/download-and-use-endnote/), [Microsoft 365](https://www.massey.ac.nz/student-life/starting-university/get-set-up-on-masseys-systems/)
 
 Details for each one are under its field below.
+
+## Writing, languages, journalism and humanities · 1
+
+- **[EndNote reference manager](https://www.massey.ac.nz/study/library/referencing-software-and-tools/download-and-use-endnote/)**: Reference and citation manager that Massey students can download free from the library referencing tools page. Installs on no more than three computers per download; only for Massey-related work or study. *For: Massey University students and staff.* Checked 2026-12-31 ✅ 🤖
 
 ## Papers, notes and storage · 1
 

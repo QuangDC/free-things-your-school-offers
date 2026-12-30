@@ -10,3 +10,13 @@ who = "Students and staff."
 source = "https://www.bluffton.edu/studentlife/wellness/index.aspx"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office download at no charge for Bluffton students, for PC or Mac."
+who = "Currently enrolled or registered Bluffton students"
+limits = "Meant for use on the student's personal computers."
+source = "https://www.bluffton.edu/tech/"
+checked = 2026-12-31
+found_by = "script"

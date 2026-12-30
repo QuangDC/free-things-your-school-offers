@@ -3,12 +3,19 @@
 
 **Good for:** Textbooks, articles and databases you would otherwise pay for.
 
-18 offers · 18 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+26 offers · 26 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
-## United States · 2 schools
+## United States · 9 schools
 
+- **Mendocino College**: [Textbook lending library](https://www.mendocino.edu/support-services/services/basic-needs) 🤖
+- **Morehead State University**: [University Press of Kentucky backlist e-books](https://www.moreheadstate.edu/academics/academic-affairs/instructional-design-online-learning/resources-software-research-tools) 🤖
 - **North Carolina Agricultural and Technical State University**: [Interlibrary loan at Bluford Library](https://www.ncat.edu/library/services/index.php)
+- **Pitzer College**: [Student Success lending library](https://www.pitzer.edu/offices/student-success-initiatives-ssi/student-success-lending-library-lib) 🤖
+- **Roanoke-Chowan Community College**: [EBooks and audiobooks through Libby](https://libguides.roanokechowan.edu/home/ebooks) 🤖
+- **South Dakota State University**: [VitalSource e-textbooks](https://help.sdstate.edu/TDClient/2744/Portal/KB/Article/147608/Free-Software) 🤖
+- **University of Massachusetts Lowell**: [Kanopy streaming videos](https://www.uml.edu/news/stories/2024/financial-life-hacks-for-river-hawks.aspx) 🤖
 - **University of New Hampshire**: [Library of Things, including a telescope](https://library.unh.edu/services/computers-printing/equipment)
+- **Virginia Tech**: [Equipment lending at Studios lending desk](https://lib.vt.edu/create-share/studios-tech-lending-desk.html) 🤖
 
 ## United Kingdom · 4 schools
 
@@ -17,8 +24,9 @@
 - **University of Hertfordshire**: [Libby e-books, interlibrary loans and no overdue fines](https://ask.herts.ac.uk/lrc-services-and-support-to-help-reduce-costs)
 - **University of Oxford**: [Bodleian online library from anywhere](https://www.bodleian.ox.ac.uk/services/remote-access)
 
-## Canada · 1 school
+## Canada · 2 schools
 
+- **St. Paul University**: [Mango Languages online courses via library](https://ustpaul.ca/en/jean-leon-allie-library-and-archives/) 🤖
 - **University of Toronto**: [UTSU Little Library textbook lending](https://www.utsu.ca/little-library/)
 
 ## New Zealand · 1 school

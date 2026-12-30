@@ -10,3 +10,12 @@ who = "Students."
 source = "https://www.schiller.edu/study-with-us/library/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "SAS software for students"
+category = "software"
+summary = "Free SAS analytics software that Schiller lists as a technology partner benefit for students."
+who = "Students, as listed on the Data Science program page"
+source = "https://www.schiller.edu/programs/master-of-science-in-data-science/"
+checked = 2026-12-31
+found_by = "script"

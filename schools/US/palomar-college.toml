@@ -19,3 +19,34 @@ who = "Students."
 source = "https://www.palomar.edu/triosss/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Groceries at Food and Nutrition Center"
+category = "food"
+summary = "Free groceries, hygiene items and snacks offered at Palomar's Food and Nutrition Center."
+who = "Palomar College students who are enrolled in at least one class."
+how = "Visit the Food and Nutrition Center on campus."
+limits = "Students must be enrolled in at least one class to access services."
+source = "https://www.palomar.edu/basicneeds/food-nutrition-center/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Adobe web apps for active students"
+category = "software"
+summary = "Web versions of most Adobe products, licensed to active students at no cost."
+who = "Active Palomar College students."
+how = "Use the Adobe web products through the college's student technology help pages."
+source = "https://www.palomar.edu/is/studenttechnologyhelp/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Office 365 Applications for Education, including web versions of the apps."
+who = "Active Palomar College students and employees."
+how = "Access through the college's student technology help pages."
+source = "https://www.palomar.edu/is/studenttechnologyhelp/"
+checked = 2026-12-31
+found_by = "script"

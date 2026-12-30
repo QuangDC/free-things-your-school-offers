@@ -37,3 +37,25 @@ who = "Students."
 source = "https://www.suu.edu/library/map.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Adobe Creative Cloud"
+category = "software"
+summary = "Adobe design and creative apps that SUU provides for free through its campus agreements."
+who = "SUU students"
+how = "Use the IT Help Desk or the Academic Software Center link in mySUU to get access."
+limits = "Certain computer labs have more programs installed than others."
+source = "https://www.suu.edu/blog/2024/03/computer-usage-and-it-support.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office apps that SUU provides for free, listed on its IT help page."
+who = "SUU students"
+how = "Use the IT Help Desk or the Academic Software Center link in mySUU to get access."
+limits = "Certain computer labs have more programs installed than others."
+source = "https://www.suu.edu/blog/2024/03/computer-usage-and-it-support.html"
+checked = 2026-12-31
+found_by = "script"

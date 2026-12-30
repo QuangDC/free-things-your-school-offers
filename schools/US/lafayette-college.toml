@@ -10,3 +10,13 @@ who = "Students."
 source = "https://counselingcenter.lafayette.edu/faqs/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office suite (Word, Excel, PowerPoint, OneNote, OneDrive) that students can install on their own computers."
+who = "Lafayette College students"
+limits = "Covers personal devices only."
+source = "https://help.lafayette.edu/technology-guide-for-students/"
+checked = 2026-12-31
+found_by = "script"

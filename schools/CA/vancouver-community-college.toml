@@ -19,3 +19,13 @@ who = "Students."
 source = "https://www.vcc.ca/student-life/medical-insurance/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Word, Excel, PowerPoint and OneNote through Office 365. Use them online or download them to use offline."
+who = "Current VCC students"
+how = "Log in with your VCC student account."
+source = "https://www.vcc.ca/student-life/new-student-orientation/getting-set-up/"
+checked = 2026-12-31
+found_by = "script"

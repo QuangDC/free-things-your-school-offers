@@ -28,3 +28,12 @@ who = "Students."
 source = "https://www.portervillecollege.edu/student-services/student-health-and-wellness/index.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "LinkedIn Learning course access"
+category = "learning"
+summary = "Online courses from LinkedIn Learning, with a set of small-business courses promoted on the college's Build a Business 101 page."
+who = "Porterville College students"
+source = "https://www.portervillecollege.edu/programs-and-classes/innovation-centers/business-innovation-center/build-business-101.html"
+checked = 2026-12-31
+found_by = "script"

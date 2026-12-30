@@ -55,3 +55,12 @@ who = "Students and staff."
 source = "https://oit.colorado.edu/services/messaging-collaboration/chatgpt-edu"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Career Academy free certificates"
+category = "career"
+summary = "Free online, self-paced career training certificates from companies such as Google, Adobe, Tableau and IBM."
+who = "CU Boulder students, staff and faculty."
+source = "https://www.colorado.edu/isss/2025/10/02/career-academy-through-cu-boulder-free-career-training-programs"
+checked = 2026-12-31
+found_by = "script"

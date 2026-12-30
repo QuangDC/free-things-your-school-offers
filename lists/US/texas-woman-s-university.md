@@ -1,13 +1,13 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Texas Woman's University
 
-**5 offers** · [School website](https://twu.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/texas-woman-s-university.toml)
+**7 offers** · [School website](https://twu.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/texas-woman-s-university.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 1
+## Software and subscriptions · 2
 
-[Microsoft Copilot](https://servicecenter.twu.edu/TDClient/1956/Portal/KB/Category/3735/Productivity-Software)
+[Microsoft 365](https://servicecenter.twu.edu/TDClient/1956/Portal/KB/ArticleDet?ID=161403), [Microsoft Copilot](https://servicecenter.twu.edu/TDClient/1956/Portal/KB/Category/3735/Productivity-Software)
 
 Details for each one are under its field below.
 
@@ -15,8 +15,9 @@ Details for each one are under its field below.
 
 - **[Makerspace and 3D printing](https://twu.edu/housing/resources/makerspace/)**: Use of a makerspace or 3D printers. *For: Students.* Also for: Laptops and equipment to borrow, Printing. Checked 2026-12-30 ✅ 🤖
 
-## Papers, notes and storage · 1
+## Papers, notes and storage · 2
 
+- **[Microsoft 365](https://servicecenter.twu.edu/TDClient/1956/Portal/KB/ArticleDet?ID=161403)**: Online version of Office tools (Word, Excel, PowerPoint and similar) through the university Office 365 account. Online version only since August 1, 2024; no free desktop downloads; add-ons disabled. Sign in with your TWU Office 365 account through the IT service center. *For: Active TWU students, staff and faculty.* Checked 2026-12-31 ✅ 🤖
 - **[Microsoft Copilot](https://servicecenter.twu.edu/TDClient/1956/Portal/KB/Category/3735/Productivity-Software)**: Microsoft's AI chat assistant. *For: Students and staff.* Also for: AI tools. Checked 2026-12-30 ❔ 🤖
 
 ## Laptops and equipment to borrow · 1
@@ -26,6 +27,10 @@ Details for each one are under its field below.
 ## Food · 1
 
 - **[Food pantry](https://twu.edu/social-work/food-pantry/)**: Groceries from the school's food pantry. *For: Students.* Checked 2026-12-30 ✅ 🤖
+
+## Health, counselling and gym · 1
+
+- **[Fitness center (Dallas campus)](https://twu.edu/student-life-dallas/resources-and-services/fitness-center/)**: Gym at the Dallas campus of Texas Woman's University, open to students with an activated student ID. Not available to alumni or community members. Activate your student ID, then use the fitness center. *For: Students with an activated student ID at the Dallas campus.* Checked 2026-12-31 ✅ 🤖
 
 ## Legal, tax and money help · 1
 

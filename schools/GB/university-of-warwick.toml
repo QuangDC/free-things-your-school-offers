@@ -19,3 +19,12 @@ who = "Students."
 source = "https://warwick.ac.uk/services/idg/learning-resources/knowledge/student-it-induction/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "LinkedIn Learning"
+category = "learning"
+summary = "Online course library covering business, technology, software, creative skills and personal development."
+who = "All University of Warwick staff and students"
+source = "https://warwick.ac.uk/services/idg/learning-resources/knowledge/student-it-induction/"
+checked = 2026-12-31
+found_by = "script"

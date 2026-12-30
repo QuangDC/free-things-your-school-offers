@@ -98,3 +98,21 @@ who = "Students."
 source = "https://www.utsc.utoronto.ca/hwc/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "NVivo qualitative analysis software"
+category = "software"
+summary = "NVivo research software for analysing qualitative data, listed as free for U of T students."
+who = "U of T students"
+source = "https://www.dlsph.utoronto.ca/students/current-students/student-resources/software-for-students/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Autodesk engineering software"
+category = "software"
+summary = "Autodesk engineering software such as AutoCAD, offered free through an Autodesk page."
+who = "U of T students, per the engineering orientation page"
+source = "https://orientation.engsci.utoronto.ca/free-software-from-u-of-t/"
+checked = 2026-12-31
+found_by = "script"

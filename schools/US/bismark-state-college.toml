@@ -10,3 +10,12 @@ who = "Students."
 source = "https://bismarckstate.edu/students/resources/itsupport/office/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "InfoBase online training"
+category = "learning"
+summary = "Online training site with courses on Microsoft Office, Adobe Creative Cloud, Blackboard and many other programs."
+who = "Bismarck State College students, staff and faculty"
+source = "https://bismarckstate.edu/bsc-online/"
+checked = 2026-12-31
+found_by = "script"

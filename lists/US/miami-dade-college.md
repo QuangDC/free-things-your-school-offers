@@ -1,9 +1,19 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Miami Dade College
 
-**7 offers** · [School website](https://www.mdc.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/miami-dade-college.toml)
+**8 offers** · [School website](https://www.mdc.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/miami-dade-college.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
+
+## Software and subscriptions · 1
+
+[Microsoft 365](https://www.mdc.edu/remote-learning-students/tools-and-resources/free-resources-and-digital-materials/)
+
+Details for each one are under its field below.
+
+## Papers, notes and storage · 1
+
+- **[Microsoft 365](https://www.mdc.edu/remote-learning-students/tools-and-resources/free-resources-and-digital-materials/)**: Microsoft Office apps for enrolled MDC students, with browser apps and OneDrive storage. Desktop apps are Office 2016; cloud apps are browser and device based. Sign in at myoffice.mdc.edu with your MyMDC student email. *For: MDC students enrolled in at least one credit.* Checked 2026-12-31 ✅ 🤖
 
 ## Laptops and equipment to borrow · 1
 

@@ -46,3 +46,14 @@ who = "Students."
 source = "https://www.mjc.edu/health/mentalhealth.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Word, Excel, PowerPoint and Outlook from Office 365, offered to enrolled students through the college's accessibility resources page."
+who = "Currently enrolled MJC students"
+how = "Log in with your MJC student email and select Install Office from the Office 365 website."
+limits = "Only for currently enrolled students."
+source = "https://www.mjc.edu/asc/alternatemedia.html"
+checked = 2026-12-31
+found_by = "script"

@@ -19,3 +19,13 @@ who = "Students."
 source = "https://www.aamu.edu/campus-life/student-activities/multicultural-affairs/career-closet.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Tutoring (Tutorial Assistance Network)"
+category = "learning"
+summary = "Free campus tutoring, Supplemental Instruction and Structured Learning Assistance run by the Tutorial Assistance Network."
+who = "Undergraduate students at Alabama A&M University"
+how = "Use the Tutorial Assistance Network services on campus."
+source = "https://www.aamu.edu/academics/office-student-success/academic-success-center/"
+checked = 2026-12-31
+found_by = "script"

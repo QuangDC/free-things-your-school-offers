@@ -10,3 +10,14 @@ who = "Students."
 source = "https://www.umfk.edu/releases/hannaford-grant/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office can be downloaded for free from Microsoft Education using a University of Maine login."
+who = "Students and staff with a University of Maine email login"
+how = "Download from Microsoft Education using your University of Maine email and password"
+limits = "You need your University of Maine login credentials"
+source = "https://www.umfk.edu/offices/distance-education/technical-support/"
+checked = 2026-12-31
+found_by = "script"

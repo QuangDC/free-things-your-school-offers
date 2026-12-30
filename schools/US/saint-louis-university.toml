@@ -46,3 +46,12 @@ who = "Students."
 source = "https://www.slu.edu/life-at-slu/campus-recreation-wellness/mental-health-resources.php"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Microsoft Office University 365 licences provided by SLU IT for students' academic use."
+who = "SLU students (also faculty and staff)."
+source = "https://www.slu.edu/its/downloads-and-discounts/index.php"
+checked = 2026-12-31
+found_by = "script"

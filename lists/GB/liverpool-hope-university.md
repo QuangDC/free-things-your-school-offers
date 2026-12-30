@@ -1,19 +1,23 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Liverpool Hope University
 
-**2 offers** · [School website](https://www.hope.ac.uk) · [All schools in United Kingdom](../GB.md) · [Edit this school](../../schools/GB/liverpool-hope-university.toml)
+**3 offers** · [School website](https://www.hope.ac.uk) · [All schools in United Kingdom](../GB.md) · [Edit this school](../../schools/GB/liverpool-hope-university.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 1
+## Software and subscriptions · 2
 
-[Microsoft 365](https://www.hope.ac.uk/gateway/students/costoflivingsupport/)
+[Microsoft 365](https://www.hope.ac.uk/gateway/students/costoflivingsupport/), [Studiosity+ AI writing feedback](https://www.hope.ac.uk/gateway/students/libraryservices/academicskillsmentorsandstudyskills/)
 
 Details for each one are under its field below.
 
 ## Papers, notes and storage · 1
 
 - **[Microsoft 365](https://www.hope.ac.uk/gateway/students/costoflivingsupport/)**: Microsoft Office apps such as Word, Excel and PowerPoint. *For: Students.* Checked 2026-12-30 ✅ 🤖
+
+## Help with classes · 1
+
+- **[Studiosity+ AI writing feedback](https://www.hope.ac.uk/gateway/students/libraryservices/academicskillsmentorsandstudyskills/)**: AI-powered writing feedback, plus live chat with a subject specialist, to help with assignments. *For: Students at Hope Park and Creative Campus.* Checked 2026-12-31 ✅ 🤖
 
 ## Getting around · 1
 

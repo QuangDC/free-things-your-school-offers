@@ -19,3 +19,13 @@ who = "Students."
 source = "https://www.sacredheart.edu/sacred-heart-life/wellness-and-safety/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Pioneer Pantry basic items"
+category = "food"
+summary = "Free basic items from the Agape Center pantry, including nonperishable food, menstrual products, and dental supplies."
+who = "Sacred Heart students who need basic items; the page talks about helping students."
+how = "Visit the Pioneer Pantry through the Agape Center for Human Dignity."
+source = "https://www.sacredheart.edu/offices--departments-directory/mission-and-culture/agape-center-for-human-dignity/pioneer-pantry/"
+checked = 2026-12-31
+found_by = "script"

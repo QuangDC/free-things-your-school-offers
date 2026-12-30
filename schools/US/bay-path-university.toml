@@ -19,3 +19,12 @@ who = "Students."
 source = "https://www.baypath.edu/student-life/residential-life/graduate-students/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free home-use copy of Microsoft Office for degree-seeking Bay Path students, listed on the open courseware resources page."
+who = "Degree-seeking Bay Path students"
+source = "https://open.baypath.edu/courseresources/chapter/office/"
+checked = 2026-12-31
+found_by = "script"

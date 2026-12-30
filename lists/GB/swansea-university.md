@@ -1,13 +1,13 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Swansea University
 
-**3 offers** · [School website](https://www.swansea.ac.uk) · [All schools in United Kingdom](../GB.md) · [Edit this school](../../schools/GB/swansea-university.toml)
+**4 offers** · [School website](https://www.swansea.ac.uk) · [All schools in United Kingdom](../GB.md) · [Edit this school](../../schools/GB/swansea-university.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 1
+## Software and subscriptions · 2
 
-[Microsoft 365 for personal devices](https://hwb.swansea.ac.uk/it-services/software-enquiry/)
+[Microsoft 365 for personal devices](https://hwb.swansea.ac.uk/it-services/software-enquiry/), [Togetherall digital mental health service](https://hwb.swansea.ac.uk/student-support-services/togetherall/)
 
 Details for each one are under its field below.
 
@@ -22,3 +22,7 @@ Details for each one are under its field below.
 ## Food · 1
 
 - **[Surplus food fridge and Monday free food](https://hwb.swansea.ac.uk/support-wellbeing/cost-of-living/)**: A campus fridge restocked daily with surplus food, plus a weekly free food morning. The free food session is on Monday mornings; stock depends on surplus. Go to the Multifaith Centre on campus. *For: Swansea University students.* Checked 2026-12-30 ✅
+
+## Health, counselling and gym · 1
+
+- **[Togetherall digital mental health service](https://hwb.swansea.ac.uk/student-support-services/togetherall/)**: Digital mental health service for online peer support, available to Swansea students. Sign up with your Swansea University email address. *For: Swansea University students who sign up with a Swansea University email address.* Checked 2026-12-31 ❔ 🤖

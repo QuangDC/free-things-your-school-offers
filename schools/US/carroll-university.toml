@@ -10,3 +10,14 @@ who = "Students."
 source = "https://carrollu.edu/student-services/counseling/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Orange Thread campus boutique"
+category = "career"
+summary = "A campus boutique with professional and casual clothing, food, household items and personal care products, all free to students."
+who = "Carroll University students"
+how = "Visit the Orange Thread boutique during its posted hours on campus."
+limits = "For Carroll students only. Closed on Carroll holidays and breaks."
+source = "https://www.carrollu.edu/campus-student-life/orange-thread/"
+checked = 2026-12-31
+found_by = "script"

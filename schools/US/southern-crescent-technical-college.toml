@@ -28,3 +28,23 @@ who = "Students."
 source = "https://www.sctech.edu/library/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Registered students can download and install a copy of Office 365 at no charge while enrolled."
+who = "Currently registered students"
+how = "Download and install from the college's Office 365 instructions."
+limits = "Microsoft Access is not included in this version of Microsoft Office. Free while the student remains registered."
+source = "https://www.sctech.edu/online-learning/faqs/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Uwill free counselling"
+category = "health"
+summary = "Free teletherapy and crisis support through the Uwill partner service."
+who = "Students"
+source = "https://www.sctech.edu/personal-counseling/"
+checked = 2026-12-31
+found_by = "script"

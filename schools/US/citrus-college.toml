@@ -10,3 +10,13 @@ who = "Students."
 source = "https://www.citruscollege.edu/academics/articles/patch-tutoring-glendora.xml"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Campus food pantry"
+category = "food"
+summary = "A campus food pantry that gives non-perishable food to students in need, plus a mobile pantry on campus during the school year."
+who = "All enrolled Citrus College students"
+how = "Visit the campus food pantry, or the mobile food pantry when it is on campus."
+source = "https://citruscollege.edu/stdntsrv/studentaffairs/Pages/ResourcesInNeed.aspx"
+checked = 2026-12-31
+found_by = "script"

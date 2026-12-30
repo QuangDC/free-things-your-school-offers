@@ -10,3 +10,14 @@ who = "Students."
 source = "https://www.plymouth.edu/current-students"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Plymouth State gives students free Microsoft Office through the myPlymouth portal."
+who = "Plymouth State students who are actively enrolled in the current term"
+how = "Sign in to myPlymouth, open the Services tab, go to My Software, and click Microsoft Office."
+limits = "Must be actively enrolled in the current academic term."
+source = "https://libanswers.plymouth.edu/faq/26443"
+checked = 2026-12-31
+found_by = "script"

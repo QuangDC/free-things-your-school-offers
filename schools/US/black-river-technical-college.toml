@@ -10,3 +10,12 @@ who = "Students."
 source = "https://www.blackrivertech.edu/college-classes/academic-support/tutoring-center"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Microsoft Office 365 apps, including Word, Excel and PowerPoint, for BRTC students."
+who = "BRTC students"
+source = "https://www.blackrivertech.edu/college-classes/academic-support/online-distance-education"
+checked = 2026-12-31
+found_by = "script"

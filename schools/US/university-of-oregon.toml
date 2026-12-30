@@ -10,3 +10,22 @@ who = "Students."
 source = "https://www.uoregon.edu/student-life/living-in-oregon/life-in-eugene/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "A free Microsoft Office 365 subscription for people with a UO affiliation, including students."
+who = "UO students, based on their UO affiliation"
+source = "https://basicneeds.uoregon.edu/technology"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "1 TB OneDrive storage for UO students"
+category = "storage"
+summary = "Free 1 TB of OneDrive cloud storage that comes with the UO Microsoft 365 subscription."
+who = "UO students, based on their UO affiliation"
+limits = "1 TB of storage space"
+source = "https://basicneeds.uoregon.edu/technology"
+checked = 2026-12-31
+found_by = "script"

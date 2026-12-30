@@ -1,9 +1,19 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Cuyamaca College
 
-**2 offers** · [School website](https://www.cuyamaca.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/cuyamaca-college.toml)
+**3 offers** · [School website](https://www.cuyamaca.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/cuyamaca-college.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
+
+## Software and subscriptions · 1
+
+[Microsoft 365](https://www.cuyamaca.edu/academics/academic-and-career-pathways/environmental-and-applied-technology/computer-and-information-science/free-microsoft-office.php)
+
+Details for each one are under its field below.
+
+## Papers, notes and storage · 1
+
+- **[Microsoft 365](https://www.cuyamaca.edu/academics/academic-and-career-pathways/environmental-and-applied-technology/computer-and-information-science/free-microsoft-office.php)**: Free Microsoft Office download offered to enrolled Cuyamaca College students through Microsoft's student offer. Must be enrolled in at least one class and have a students.gcccd.edu email. *For: Cuyamaca College students enrolled in at least one class.* Checked 2026-12-31 ✅ 🤖
 
 ## Help with classes · 1
 

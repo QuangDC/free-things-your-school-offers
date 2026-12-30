@@ -3,13 +3,13 @@
 
 **Good for:** Trouble with a landlord, a contract, a tax form or a bill.
 
-117 offers · 106 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+119 offers · 108 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
 - [YNAB for college students](https://www.ynab.com/college): Plan your budget and follow what you spend.
 
-## United States · 76 schools
+## United States · 78 schools
 
 - **Aquinas College**: [Tax return help](https://www.aquinas.edu/academics/accounting/volunteer-income-tax-assistance-program.html) 🤖
 - **Bakersfield College**: [Legal help](https://www.bakersfieldcollege.edu/campus-life/student-communities/undocumented-students/legal-services.html) 🤖
@@ -24,6 +24,7 @@
 - **CUNY Medgar Evers College**: [Legal help](https://www.mec.cuny.edu/student-success/know-your-rights/) 🤖
 - **Diablo Valley College**: [Legal help](https://www.dvc.edu/life-dvc/inclusivity-and-wellness) 🤖
 - **Eastern Illinois University**: [Legal help](https://www.eiu.edu/sls/) 🤖
+- **Eastern Shore Community College**: [Single Stop benefits help](https://es.vccs.edu/student-services/single-stop/) 🤖
 - **Edison State Community College**: [Tax return help](https://www.edisonohio.edu/student-life/service-learning) 🤖
 - **Folsom Lake College**: [Legal help](https://flc.losrios.edu/student-resources/support-services/undocu-falcons-center/legal-services-for-undocumented-students) 🤖
 - **Foothill College**: [Legal help](https://www.foothill.edu/dreamers/legal-services.html) 🤖
@@ -72,6 +73,7 @@
 - **University of Kentucky**: [Student Government legal services](https://uknow.uky.edu/student-news/resources-every-uk-student-should-know-about)
 - **University of Louisville**: [Supplies for Success, Free Store and Hire Attire](https://student.louisville.edu/student-success-center/savyguide)
 - **University of Maine**: [Student Government legal aid](https://umaine.edu/studentsuccesshub/health-wellness/student-support-services-and-accessibility/)
+- **University of Missouri-Kansas City**: [Financial coaching](https://www.umkc.edu/students/) 🤖
 - **University of Nebraska at Omaha**: [Legal help](https://www.unomaha.edu/student-life/student-safety/student-legal-services/index.php) 🤖
 - **University of Nebraska-Lincoln**: [Student Legal Services](https://gsa.unl.edu/services-resources/)
 - **University of North Carolina at Charlotte**: [Student Legal Services](https://studentlegal.charlotte.edu/)

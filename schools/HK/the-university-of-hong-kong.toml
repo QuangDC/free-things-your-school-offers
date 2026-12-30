@@ -22,3 +22,21 @@ how = "Visit the University Health Service with your student card."
 limits = "Some medicines and preventive services are charged, as are dental care and physiotherapy."
 source = "https://www.uhs.hku.hk/eligibility-student/"
 checked = 2026-12-30
+
+[[offers]]
+name = "Camtasia screen recording software"
+category = "software"
+summary = "Camtasia is a screen recording and video editing program that HKU provides to its staff and students at no cost."
+who = "HKU staff and students"
+source = "https://commoncore.hku.hk/teaching/digital-tools/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Zoom video conferencing"
+category = "software"
+summary = "Zoom is a video meeting service that HKU makes free for staff and students to use for their work and studies."
+who = "All HKU staff and students"
+source = "https://commoncore.hku.hk/teaching/digital-tools/"
+checked = 2026-12-31
+found_by = "script"

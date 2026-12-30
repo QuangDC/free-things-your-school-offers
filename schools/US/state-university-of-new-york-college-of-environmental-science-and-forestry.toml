@@ -19,3 +19,12 @@ who = "Students."
 source = "https://www.esf.edu/graduate/life/transportation.php"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Adobe Creative Suite"
+category = "software"
+summary = "Adobe Creative Suite design and editing software. The ESF software page says the school gives its community access to it at no cost."
+who = "ESF students, staff and faculty"
+source = "https://www.esf.edu/computing/services/software.php"
+checked = 2026-12-31
+found_by = "script"

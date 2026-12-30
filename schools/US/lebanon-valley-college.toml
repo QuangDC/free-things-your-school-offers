@@ -10,3 +10,14 @@ who = "Students."
 source = "https://www.lvc.edu/counseling-services/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft 365 desktop and online Office apps (Word, Excel, PowerPoint, OneNote) plus 1TB OneDrive storage, provided through the college."
+who = "Current LVC students and employees"
+how = "Log in through the college portal (MyLVC), open the Office 365 section and install from there, or sign in with the LVC email on mobile."
+limits = "Up to 5 PC or Mac computers plus 5 tablets; access lasts only while enrolled or employed at LVC."
+source = "https://www.lvc.edu/offices/information-technology/technology-assistance/office-365/"
+checked = 2026-12-31
+found_by = "script"

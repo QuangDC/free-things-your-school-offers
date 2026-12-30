@@ -19,3 +19,13 @@ who = "Students."
 source = "https://www.mnwest.edu/student-services/health-safety/mental-health-and-wellness/togetherall-peer-to-peer-support.php"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Intercampus shuttle"
+category = "transport"
+summary = "A free shuttle service that moves students between the college's campuses."
+who = "Current registered students"
+limits = "Limited number of seats. If the shuttle is full, students go on a waitlist and are notified when a seat opens."
+source = "https://www.mnwest.edu/student-life/intercampus-shuttle.php"
+checked = 2026-12-31
+found_by = "script"

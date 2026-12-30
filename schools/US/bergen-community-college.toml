@@ -10,3 +10,14 @@ who = "Students."
 source = "https://bergen.edu/tutoring/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office 365 desktop programs that Bergen students can download and install on their home computer."
+who = "Bergen Community College students with a Bergen student email account"
+how = "Log in at my.bergen.edu with your Bergen username, click Office 365 in the Bergen Links box, then install. Activate with your Bergen student email and Portal password."
+limits = "Installs on a home computer. Activation needs the Bergen student email and Portal password."
+source = "https://bergen.edu/helpdesk/office-365-free-software-download-for-students/"
+checked = 2026-12-31
+found_by = "script"

@@ -40,3 +40,13 @@ who = "Students."
 source = "https://www.massey.ac.nz/student-life/starting-university/get-set-up-on-masseys-systems/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "EndNote reference manager"
+category = "software"
+summary = "Reference and citation manager that Massey students can download free from the library referencing tools page."
+who = "Massey University students and staff"
+limits = "Installs on no more than three computers per download; only for Massey-related work or study"
+source = "https://www.massey.ac.nz/study/library/referencing-software-and-tools/download-and-use-endnote/"
+checked = 2026-12-31
+found_by = "script"

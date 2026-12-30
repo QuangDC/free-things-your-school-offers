@@ -19,3 +19,12 @@ who = "Students."
 source = "https://www.bmcc.cuny.edu/student-affairs/arc/tax-preparation/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Word, PowerPoint and Excel from Office 365, plus Copilot, offered to BMCC students."
+who = "Current BMCC students"
+source = "https://www.bmcc.cuny.edu/academics/digitaleducation/student-support/software-for-students/"
+checked = 2026-12-31
+found_by = "script"

@@ -46,3 +46,23 @@ who = "Students."
 source = "https://www.lib.uci.edu/get-help/getting-started-at-the-libraries"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "UCI's software catalog lists Microsoft 365 Apps, Autodesk, ArcGIS Pro and MATLAB as free through campus licenses."
+who = "All UCI students"
+source = "https://its.uci.edu/software-catelog/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "AWS Credits Portal for cloud computing"
+category = "cloud"
+summary = "UCI's IT office runs an AWS Credits Portal that gives eligible members sandbox cloud accounts with starter credits."
+who = "Eligible UCI students and faculty"
+how = "Open the AWS Credits Portal, which launched in February 2025."
+limits = "Sandbox accounts come pre-loaded with $25 in credits."
+source = "https://www.oit.uci.edu/tag/aws/"
+checked = 2026-12-31
+found_by = "script"

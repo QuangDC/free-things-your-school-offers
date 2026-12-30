@@ -1,19 +1,23 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # University of Wisconsin-Whitewater
 
-**6 offers** · [School website](https://www.uww.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/university-of-wisconsin-whitewater.toml)
+**7 offers** · [School website](https://www.uww.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/university-of-wisconsin-whitewater.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 1
+## Software and subscriptions · 2
 
-[LinkedIn Learning](https://www.uww.edu/career/student-alumni-resources/linkedin-learning)
+[LinkedIn Learning](https://www.uww.edu/career/student-alumni-resources/linkedin-learning), [Microsoft 365](https://www.uww.edu/its/4u)
 
 Details for each one are under its field below.
 
 ## Business, economics and marketing · 1
 
 - **[LinkedIn Learning](https://www.uww.edu/career/student-alumni-resources/linkedin-learning)**: Online video courses on business, software and creative skills. *For: Students and staff.* Also for: Help with classes, Finding a job. Checked 2026-12-30 ✅ 🤖
+
+## Papers, notes and storage · 1
+
+- **[Microsoft 365](https://www.uww.edu/its/4u)**: Microsoft 365 Office apps that UW-Whitewater IT lists under its free software for students. Access ends when enrollment at UW-Whitewater is discontinued. Sign in to the Office 365 apps with your UWW email address. *For: UW-Whitewater students and employees.* Checked 2026-12-31 ✅ 🤖
 
 ## Printing · 1
 

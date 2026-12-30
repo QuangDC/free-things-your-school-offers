@@ -1,13 +1,13 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # University of Edinburgh
 
-**5 offers** · [School website](https://www.ed.ac.uk) · [All schools in United Kingdom](../GB.md) · [Edit this school](../../schools/GB/university-of-edinburgh.toml)
+**6 offers** · [School website](https://www.ed.ac.uk) · [All schools in United Kingdom](../GB.md) · [Edit this school](../../schools/GB/university-of-edinburgh.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 1
+## Software and subscriptions · 2
 
-[LinkedIn Learning](https://information-services.ed.ac.uk/help-consultancy/is-skills/linkedin-learning/about-linkedin-learning)
+[LinkedIn Learning](https://information-services.ed.ac.uk/help-consultancy/is-skills/linkedin-learning/about-linkedin-learning), [Microsoft 365](https://information-services.ed.ac.uk/help-consultancy/is-skills/programmes-courses-and-toolkits/tailored-courses-and-presentations/making-the-most-of-it)
 
 Details for each one are under its field below.
 
@@ -18,6 +18,10 @@ Details for each one are under its field below.
 ## Business, economics and marketing · 1
 
 - **[LinkedIn Learning](https://information-services.ed.ac.uk/help-consultancy/is-skills/linkedin-learning/about-linkedin-learning)**: Full access to over 25,000 video courses, with completion certificates and offline viewing. Not open to alumni or to students who have not yet matriculated. Create an account through the University's LinkedIn Learning pages. *For: Matriculated students and staff.* Also for: Help with classes, Finding a job. Checked 2026-12-30 ✅
+
+## Papers, notes and storage · 1
+
+- **[Microsoft 365](https://information-services.ed.ac.uk/help-consultancy/is-skills/programmes-courses-and-toolkits/tailored-courses-and-presentations/making-the-most-of-it)**: Full Microsoft Office software, including Word, Excel and PowerPoint, free for enrolled students. Can be installed on up to five devices for the whole time you are a student. *For: Current University of Edinburgh students.* Checked 2026-12-31 ✅ 🤖
 
 ## Getting around · 1
 

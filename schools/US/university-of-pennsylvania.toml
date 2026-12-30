@@ -19,3 +19,22 @@ who = "Students."
 source = "https://wellness.upenn.edu/peer-support"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "LinkedIn Learning"
+category = "learning"
+summary = "On-demand online training library covering professional, career and software skills."
+who = "Current Penn students and postdocs with a PennKey"
+how = "Sign in with your PennKey login."
+source = "https://careerservices.upenn.edu/resources/linkedin-learning/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Penn Software Licensing (MATLAB, SPSS, Qualtrics)"
+category = "software"
+summary = "Penn Software Licensing gives students statistical and other software, including MATLAB, SPSS and Qualtrics."
+who = "Penn students"
+source = "https://www.med.upenn.edu/bgs/research-resources-and-policies.html"
+checked = 2026-12-31
+found_by = "script"

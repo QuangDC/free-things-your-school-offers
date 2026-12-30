@@ -28,3 +28,14 @@ who = "Students."
 source = "https://rockinghamcc.edu/student-services/academic-support/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office for students, as free web apps or a full desktop install."
+who = "RCC students"
+how = "Use the Office web apps, or install the full version on a PC or Mac."
+limits = "Students may run Office on up to five machines. Web apps have limited features. Chromebook users cannot install the software."
+source = "https://rockinghamcc.edu/student-services/technology-support/faq-and-resources/"
+checked = 2026-12-31
+found_by = "script"

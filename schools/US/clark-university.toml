@@ -19,3 +19,13 @@ who = "Students."
 source = "https://www.clarku.edu/library/student-services/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Clark offers Microsoft Office 365 (Word, Excel, PowerPoint and more) free to current students, installable on up to five personal devices."
+who = "Current Clark University students, faculty and staff"
+limits = "Installable on up to five personal Windows or Mac devices."
+source = "https://www.clarku.edu/information-technology-services/software/"
+checked = 2026-12-31
+found_by = "script"

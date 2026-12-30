@@ -37,3 +37,12 @@ who = "Students."
 source = "https://www.lee.edu/cares-team/timelycare/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Microsoft Office apps offered through the Lee College IT services list, linked to an Office 365 page."
+who = "Students, faculty and staff"
+source = "https://www.lee.edu/it/information/"
+checked = 2026-12-31
+found_by = "script"

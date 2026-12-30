@@ -37,3 +37,14 @@ who = "Students."
 source = "https://wellness.caltech.edu/resources/timelycare-and-other-tools"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Full Microsoft Office desktop install through Caltech's Office 365 license, with Office Online for most users."
+who = "Full-time students, plus some faculty and staff"
+how = "Activate Office 365 for your account with your access.caltech login, then install it."
+limits = "Full client install is for full-time students and some staff. An internet connection is needed to validate the license."
+source = "https://www.imss.caltech.edu/services/computers-printers-software/software/microsoft-office"
+checked = 2026-12-31
+found_by = "script"

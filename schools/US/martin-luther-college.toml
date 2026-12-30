@@ -10,3 +10,14 @@ who = "Students."
 source = "https://mlc-wels.edu/student-life/residential-life/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Google Workspace for Education (web-based)"
+category = "cloud"
+summary = "Web-based Google Workspace for Education apps for coursework, such as email, documents and cloud file storage, run in a browser."
+who = "Instructors and students at Martin Luther College"
+how = "Use it in a web browser with your MLC account."
+limits = "Web-based only, so it is accessed through a browser."
+source = "https://help.mlc-wels.edu/books/it-services/page/mlc-student-owned-devices-policy"
+checked = 2026-12-31
+found_by = "script"

@@ -10,3 +10,22 @@ who = "Students."
 source = "https://uiowa.edu/student-life/living-campus"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office apps through Office 365 for University of Iowa students, free of charge."
+who = "All University of Iowa students, faculty, and staff"
+how = "Sign in to office365.uiowa.edu with your university account to get Office."
+source = "https://its.uiowa.edu/services/microsoft-office"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "LinkedIn Learning"
+category = "learning"
+summary = "Online library with thousands of courses on programming, design, productivity and Microsoft Office skills."
+who = "University of Iowa students, faculty, and staff"
+source = "https://its.uiowa.edu/news/2024/07/boost-skills-linkedin-learning-free"
+checked = 2026-12-31
+found_by = "script"

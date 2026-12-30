@@ -10,3 +10,13 @@ who = "Students."
 source = "https://www.pacific.edu/student-life/health-and-wellness"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Peer tutoring"
+category = "learning"
+summary = "Course-based peer tutoring offered at no cost through the academic support services hub."
+who = "Current Pacific students"
+how = "Book through the Student Academic Support Services Hub"
+source = "https://www.pacific.edu/university-libraries/services/student-academic-support-services-hub"
+checked = 2026-12-31
+found_by = "script"

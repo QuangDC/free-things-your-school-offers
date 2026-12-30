@@ -37,3 +37,14 @@ who = "Students."
 source = "https://guides.library.tulsacc.edu/hllp"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office software that current TCC students can download from the college's software downloads page."
+who = "Current TCC students"
+how = "Log in to MyTCC, open the Student tab, and choose Software Downloads under Quick Links."
+limits = "The offer applies only to current TCC students."
+source = "https://bootcamps.tulsacc.edu/about-tcc/policies-procedures/information-technology-services/instructions"
+checked = 2026-12-31
+found_by = "script"

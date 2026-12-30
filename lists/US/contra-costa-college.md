@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Contra Costa College
 
-**6 offers** · [School website](https://www.contracosta.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/contra-costa-college.toml)
+**7 offers** · [School website](https://www.contracosta.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/contra-costa-college.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -19,9 +19,10 @@ Details for each one are under its field below.
 
 - **[Tutoring](https://www.contracosta.edu/student-support/tutoring/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
-## Food · 1
+## Food · 2
 
 - **[Compass Market](https://www.contracosta.edu/student-support/basic-needs/)**: An on-campus hub where students pick up food, clothing, hygiene products and school supplies. No specific limits stated on the page. Visit the Compass Center in the Student and Administration Building, Room 120. *For: Any student who needs it; you do not have to be in crisis.* Checked 2026-12-30 ✅
+- **[Student meals program](https://www.contracosta.edu/student-support/basic-needs/campus-resource-guide/)**: Free meals served on campus during the fall and spring semesters, run through the campus cafeteria. Offered during fall and spring semesters only. Breakfast and lunch run on set weekdays and times. *For: Contra Costa College students.* Checked 2026-12-31 ✅ 🤖
 
 ## Health, counselling and gym · 2
 

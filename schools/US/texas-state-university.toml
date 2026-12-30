@@ -49,3 +49,12 @@ who = "Students."
 source = "https://brand.txst.edu/resources/templates/canva.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "LinkedIn Learning online courses"
+category = "learning"
+summary = "Video courses taught by industry experts on software, creative and business topics. Students activate a free account with their NetID."
+who = "Texas State students, faculty and staff"
+source = "https://services.txst.edu/TDClient/39/ITAC/Requests/ServiceDet?ID=138"
+checked = 2026-12-31
+found_by = "script"

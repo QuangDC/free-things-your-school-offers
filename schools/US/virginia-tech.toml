@@ -19,3 +19,14 @@ who = "Students."
 source = "https://ucc.vt.edu/timelycare.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Equipment lending at Studios lending desk"
+category = "library"
+summary = "University library desk where students can borrow equipment for free, with a Media Production Suite on the same floor."
+who = "Virginia Tech students, faculty, staff and affiliates with a Virginia Tech account"
+how = "Reserve items in advance at bookings.lib.vt.edu. Loans are generally up to 7 days."
+limits = "Late fees (most equipment $25 per day), charges for lost or damaged items, and a $25 cleaning fee if returned dirty."
+source = "https://lib.vt.edu/create-share/studios-tech-lending-desk.html"
+checked = 2026-12-31
+found_by = "script"

@@ -10,3 +10,23 @@ who = "Students."
 source = "https://lib.siu.edu/help/renew.php"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Saluki Food Pantry"
+category = "food"
+summary = "Free food pantry in the Student Center giving groceries to students facing food insecurity."
+who = "Salukis (SIU students) facing food insecurity"
+how = "Visit the Saluki Food Pantry in the Student Center. First-time guests fill in a short survey."
+limits = "About three days of food per visit. Closed for Fall 2026; Spring 2027 hours start January 12, 2027."
+source = "https://studentcenter.siu.edu/services/food-pantry/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "LinkedIn Learning access"
+category = "learning"
+summary = "Free access to LinkedIn Learning online courses, provided through SIU IT services."
+who = "SIU students"
+source = "https://oit.siu.edu/students.php"
+checked = 2026-12-31
+found_by = "script"

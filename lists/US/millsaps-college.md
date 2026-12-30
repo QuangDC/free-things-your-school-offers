@@ -1,9 +1,13 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Millsaps College
 
-**1 offer** · [School website](https://millsaps.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/millsaps-college.toml)
+**2 offers** · [School website](https://millsaps.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/millsaps-college.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
+
+## Help with classes · 1
+
+- **[Academic tutoring (CASE)](https://millsaps.edu/academics/student-success-services/)**: Subject-specific tutoring run through Millsaps Student Success Services, including the Writing Center. The free-of-charge line is a general statement about all services on the FAQ. Contact Student Success Services through the college website. *For: Millsaps students.* Checked 2026-12-31 ✅ 🤖
 
 ## Health, counselling and gym · 1
 

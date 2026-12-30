@@ -19,3 +19,13 @@ who = "Students."
 source = "https://www.rwu.edu/library"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Printing in the university library"
+category = "printing"
+summary = "Students can print for free on the first floor of the Main University Library."
+who = "Roger Williams University students"
+how = "Print at the Main University Library, 1st floor."
+source = "https://www.rwu.edu/undergraduate/new-hawks"
+checked = 2026-12-31
+found_by = "script"

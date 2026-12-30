@@ -28,3 +28,12 @@ who = "Students."
 source = "https://sunyrockland.edu/services/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "LinkedIn Learning courses"
+category = "learning"
+summary = "Online video courses on work and technical skills, run through LinkedIn Learning. Students create or link a LinkedIn account to sign in."
+who = "Active RCC students, along with faculty and staff"
+source = "https://sunyrockland.edu/about/human-resources/linkedin-learning/"
+checked = 2026-12-31
+found_by = "script"

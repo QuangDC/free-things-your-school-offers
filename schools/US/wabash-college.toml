@@ -10,3 +10,13 @@ who = "Students."
 source = "https://www.wabash.edu/studentlife/wellness/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Mathematica for students"
+category = "software"
+summary = "Wabash students and employees can install Mathematica under the college's campus license."
+who = "Wabash students and employees"
+limits = "Under Wabash's campus license."
+source = "https://wabash.edu/technology/software"
+checked = 2026-12-31
+found_by = "script"

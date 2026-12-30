@@ -28,3 +28,14 @@ who = "Students and staff."
 source = "https://www.sbc.edu/technology-services/resources/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Software tutorials and training courses"
+category = "learning"
+summary = "Free online software training videos and courses for students, including Canvas Guides, Infobase Learning Cloud and KnowBe4 training."
+who = "Current students, faculty and staff"
+how = "Use your college single sign-on to access the training resources; requests go to the help desk."
+limits = "Infobase requires college single sign-on. Content covers software skills and cybersecurity awareness."
+source = "https://www.sbc.edu/technology-services/resources/"
+checked = 2026-12-31
+found_by = "script"

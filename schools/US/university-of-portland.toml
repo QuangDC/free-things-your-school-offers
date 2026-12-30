@@ -10,3 +10,13 @@ who = "Students."
 source = "https://www.up.edu/library/borrow-request/index.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Counseling at the Counseling Center"
+category = "health"
+summary = "Free counseling for University of Portland students through the Counseling Center."
+who = "UP students"
+how = "Call the Counseling Center at 503-943-7134."
+source = "https://www.up.edu/student-life/health-wellness/care-team/resources/resources-for-students.html"
+checked = 2026-12-31
+found_by = "script"

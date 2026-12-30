@@ -46,3 +46,13 @@ who = "Students."
 source = "https://help.jmu.edu/TDClient/277/Portal/Requests/ServiceOffering/20/General-Software-Assistance"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "JAWS, ZoomText and Fusion screen software"
+category = "software"
+summary = "Free screen-reader and magnification software (JAWS, ZoomText, Fusion) for installing on your own computer through JMU accessibility services."
+who = "JMU students, faculty and staff with an active JMU email address"
+limits = "Installed on personally owned equipment; the license is annual."
+source = "https://www.jmu.edu/ods/accommodations/accessible-media/free_assistive_technology.shtml"
+checked = 2026-12-31
+found_by = "script"

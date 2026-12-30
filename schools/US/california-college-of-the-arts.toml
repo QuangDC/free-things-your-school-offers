@@ -10,3 +10,13 @@ who = "Students."
 source = "https://www.cca.edu/community/student-life/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "CreativeStudy learning platform"
+category = "learning"
+summary = "Free online creative courses and videos on a third-party platform, provided through CCA's subscription."
+who = "CCA community members (students included)"
+limits = "Limited 500-seat subscription, so access cannot be guaranteed; the provider's terms apply to extra purchases"
+source = "https://portal.cca.edu/learning/career-development/creativestudy"
+checked = 2026-12-31
+found_by = "script"

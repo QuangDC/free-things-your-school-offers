@@ -10,3 +10,13 @@ who = "Students and staff."
 source = "https://www.meredith.edu/technology-services/campus-software/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Antivirus software download"
+category = "software"
+summary = "Antivirus software that any student can download for free from the MyMeredith portal."
+who = "Any Meredith College student"
+how = "Download it from the MyMeredith portal"
+source = "https://www.meredith.edu/technology-services/campus-software/"
+checked = 2026-12-31
+found_by = "script"

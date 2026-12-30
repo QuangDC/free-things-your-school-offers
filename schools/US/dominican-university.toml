@@ -19,3 +19,23 @@ who = "Students."
 source = "https://www.dom.edu/student-support/sse/support-your-health"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Office 365 desktop apps (Word, Excel, PowerPoint, Outlook and more) that the university lets students install on their own computers."
+who = "Current students, full-time faculty and staff"
+how = "Follow the 'How Do I Download Microsoft Office 365?' steps in the university IT help article."
+limits = "Up to five PCs or Macs and five tablets. Access app not on Mac. Licenses stay available while the student email account is active, about 6 months after graduation."
+source = "https://support.dom.edu/TDClient/2074/Portal/KB/ArticleDet?ID=45438"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "LinkedIn Learning training videos"
+category = "learning"
+summary = "Online training library of video courses from LinkedIn Learning, provided through the university's agreement with the vendor."
+who = "Faculty, staff and students"
+source = "https://www.dom.edu/information-technology/software"
+checked = 2026-12-31
+found_by = "script"

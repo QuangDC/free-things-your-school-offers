@@ -1,13 +1,13 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Northern Arizona University
 
-**4 offers** · [School website](https://nau.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/northern-arizona-university.toml)
+**5 offers** · [School website](https://nau.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/northern-arizona-university.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 1
+## Software and subscriptions · 2
 
-[Virtual desktop and cloud apps](https://in.nau.edu/its/software/)
+[Microsoft 365](https://in.nau.edu/its/software/), [Virtual desktop and cloud apps](https://in.nau.edu/its/software/)
 
 Details for each one are under its field below.
 
@@ -18,6 +18,10 @@ Details for each one are under its field below.
 ## Design, art, film and media · 1
 
 - **[Cline Library technology and craft kit loans](https://in.nau.edu/library-cline/laptops-equipment/)**: Borrow laptops, DSLR and GoPro cameras, a button maker and jewelry tool kits from the library. Standard laptops are 30-day loans, many other items 7 days; late fees can be $25 a day. Check out items at Cline Library; laptops include a full academic year option. *For: Currently enrolled students with ID.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ✅
+
+## Papers, notes and storage · 1
+
+- **[Microsoft 365](https://in.nau.edu/its/software/)**: Microsoft 365 applications provided at no cost to NAU students. Sign in with your NAU user ID and password. *For: NAU students.* Checked 2026-12-31 ✅ 🤖
 
 ## Getting around · 1
 

@@ -28,3 +28,12 @@ who = "Students."
 source = "https://www.westernu.edu/library/services/study-aids-equipment/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "LEAD peer tutoring"
+category = "learning"
+summary = "LEAD Department offers academic counselling and peer tutoring to WesternU students."
+who = "All WesternU students"
+source = "https://www.westernu.edu/lead/lead-about"
+checked = 2026-12-31
+found_by = "script"

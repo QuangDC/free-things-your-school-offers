@@ -28,3 +28,35 @@ who = "Students."
 source = "https://lits.mtholyoke.edu/about-lits/service-desks/media-services"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Microsoft Office 365 for Education, with Word, Excel and PowerPoint on the web or as downloads."
+who = "Mount Holyoke students, staff and faculty"
+how = "Licenses are given automatically; use Microsoft apps on the web or download them."
+limits = "The LITS help desk does not support OneDrive."
+source = "https://lits.mtholyoke.edu/news/2024-09-09/free-office-365-education"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Printing allowance"
+category = "printing"
+summary = "A printing credit of $20 each semester, loaded onto the student OneCard."
+who = "Mount Holyoke students"
+how = "Given each semester on the OneCard as LITS Lyra printing credit."
+limits = "Print jobs after the $20 runs out are charged to the MHCXpress account."
+source = "https://asklits.mtholyoke.edu/TDClient/50/Portal/Requests/ServiceDet?ID=393"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Friends of Art student membership"
+category = "culture"
+summary = "A free student membership in the art museum's Friends of Art program, with complimentary admission at participating museums."
+who = "Mount Holyoke students"
+limits = "Benefit applies only at participating museums; some benefits are discounts."
+source = "https://artmuseum.mtholyoke.edu/students/free-student-membership/"
+checked = 2026-12-31
+found_by = "script"

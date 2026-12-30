@@ -28,3 +28,14 @@ who = "Students."
 source = "https://www.regent.edu/resources/student-resources/mental-health/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Student food pantry"
+category = "food"
+summary = "Campus food pantry in the Dede Robertson Student Center, Room 235, run by Student Life."
+who = "Regent University students"
+how = "Visit Room 235 in the Dede Robertson Student Center on Mondays or Thursdays, 11 a.m. to 1 p.m. during the academic year. Contact asteele@regent.edu for access."
+limits = "Open on Mondays and Thursdays during the academic year only."
+source = "https://cdn.regent.edu/student-life/regent-university-student-life-establishes-campus-food-pantry/"
+checked = 2026-12-31
+found_by = "script"

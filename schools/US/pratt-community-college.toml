@@ -37,3 +37,12 @@ who = "Students."
 source = "https://prattcc.edu/tutoring/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Mental health counseling"
+category = "health"
+summary = "Mental health services and outreach for students, given by the college counseling office."
+who = "PrattCC students"
+source = "https://prattcc.edu/counseling/"
+checked = 2026-12-31
+found_by = "script"

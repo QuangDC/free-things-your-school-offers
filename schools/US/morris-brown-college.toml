@@ -10,3 +10,14 @@ who = "Students."
 source = "https://morrisbrown.edu/counseling-wellness/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Microsoft 365 apps such as Word and Excel for Morris Brown students."
+who = "All Morris Brown College students"
+how = "Sign in with your MBC email account"
+limits = "Needs an MBC email account"
+source = "https://morrisbrown.edu/online-learning/"
+checked = 2026-12-31
+found_by = "script"

@@ -37,3 +37,14 @@ who = "Students."
 source = "https://www.winona.edu/winona-campus/library/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "LinkedIn Learning course library"
+category = "learning"
+summary = "Online video courses on software, business and job skills, licensed by the university for its students."
+who = "Winona State students and employees"
+how = "Sign in to LinkedIn Learning with your Winona State email address using single sign-on."
+limits = "Access stays active only while you are a Winona State student or employee."
+source = "https://www.winona.edu/student-life/support/tech-support/"
+checked = 2026-12-31
+found_by = "script"

@@ -10,3 +10,24 @@ who = "Students."
 source = "https://www.smu.edu/provost/saes/academic-support/hegi-career-center/career-closet"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "LinkedIn Learning access"
+category = "learning"
+summary = "Free access to LinkedIn Learning, with thousands of on-demand courses, provided by the IT office."
+who = "All active SMU students, faculty and staff"
+limits = "Duo logon required. A new browser may also ask for the linked LinkedIn password."
+source = "https://www.smu.edu/oit/services/linkedin"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "The Shop food pantry"
+category = "food"
+summary = "A campus food pantry giving non-perishable food and everyday essentials to students facing food insecurity."
+who = "Current SMU students experiencing food insecurity"
+how = "Complete the New User Form on SMU360 and attend an intake meeting with The Shop Coordinator"
+limits = "From Fall 2026: Mondays 1-6 p.m. and Thursdays 1-5 p.m. Food is non-perishable."
+source = "https://www.smu.edu/studentaffairs/dean-of-students/student-support/the-shop"
+checked = 2026-12-31
+found_by = "script"

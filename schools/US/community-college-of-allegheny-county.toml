@@ -10,3 +10,14 @@ who = "Students and staff."
 source = "https://libguides.ccac.edu/NYTimesAccess"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "LinkedIn Learning course catalog"
+category = "learning"
+summary = "Full access to the LinkedIn Learning catalog of online courses, licensed to all CCAC students."
+who = "All CCAC students."
+how = "Open the MyCCAC Hub at my.ccac.edu, go to Student Quick Links, and follow the first-time setup steps for LinkedIn Learning."
+limits = "Access uses CCAC credentials."
+source = "https://helpcenter.ccac.edu/121164-linkedin-learning/accessing-linkedin-learning"
+checked = 2026-12-31
+found_by = "script"

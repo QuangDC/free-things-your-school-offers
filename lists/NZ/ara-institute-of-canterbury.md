@@ -1,9 +1,19 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Ara Institute of Canterbury
 
-**2 offers** · [School website](https://www.ara.ac.nz/) · [All schools in New Zealand](../NZ.md) · [Edit this school](../../schools/NZ/ara-institute-of-canterbury.toml)
+**3 offers** · [School website](https://www.ara.ac.nz/) · [All schools in New Zealand](../NZ.md) · [Edit this school](../../schools/NZ/ara-institute-of-canterbury.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
+
+## Software and subscriptions · 1
+
+[Microsoft 365](https://subjectguides.ara.ac.nz/getsetupforstudy/howdoi)
+
+Details for each one are under its field below.
+
+## Papers, notes and storage · 1
+
+- **[Microsoft 365](https://subjectguides.ara.ac.nz/getsetupforstudy/howdoi)**: Free Microsoft Office 365 apps (Word, Excel, PowerPoint, OneNote, Outlook, Sway) with OneDrive cloud storage. It does not list a device limit. Follow the first-time login guide on the Ara getting set up for study subject guide. *For: All Ara students and staff.* Checked 2026-12-31 ✅ 🤖
 
 ## Getting around · 1
 

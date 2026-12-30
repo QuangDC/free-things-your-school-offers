@@ -10,3 +10,13 @@ who = "Students."
 source = "https://gustavus.edu/student-experience/health-wellness"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Coursera guided projects"
+category = "learning"
+summary = "Unlimited short Coursera guided projects, such as Google Sheets and GitHub web page courses, for Gustavus users."
+who = "Anyone with a @gustavus.edu email address"
+how = "Sign up on Coursera with your Gustavus email username and a separate password."
+source = "https://career.gustavus.edu/experiences/coursera-guided-projects/"
+checked = 2026-12-31
+found_by = "script"

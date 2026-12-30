@@ -19,3 +19,33 @@ who = "Students."
 source = "https://ridgewater.edu/library/library-services/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Mental health counselling"
+category = "health"
+summary = "Free, confidential mental health support for students, booked by phone or through an online form."
+who = "Ridgewater students"
+source = "https://ridgewater.edu/student-services-activities/student-health-counseling/personal-counseling/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Tutor.com online tutoring"
+category = "learning"
+summary = "Online tutoring service that students can reach through the D2L learning system at no cost."
+who = "Ridgewater students"
+how = "Log in to D2L (Brightspace) through the college login menu and open Tutor.com."
+source = "https://ridgewater.edu/student-services-activities/academic-support-tutoring-disability/academic-support-center/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Campus meal on Tuesdays and Wednesdays"
+category = "food"
+summary = "Free meal offered by Campus Ministry to students during the semester."
+who = "Ridgewater students"
+how = "Go to the Campus Ministry Center across from the Willmar campus during meal hours."
+limits = "Tuesdays and Wednesdays, 11:00 am to 2:00 pm, during the semester."
+source = "https://ridgewater.edu/student-services-activities/basic-needs/food/"
+checked = 2026-12-31
+found_by = "script"

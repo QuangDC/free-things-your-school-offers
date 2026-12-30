@@ -10,3 +10,14 @@ who = "Students."
 source = "https://www.usao.edu/academics/ssc.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "TimelyCare 24/7 virtual care"
+category = "health"
+summary = "Round-the-clock virtual medical care through TimelyCare, offered to enrolled USAO students at no cost."
+who = "Enrolled USAO students"
+how = "Register with your school email address."
+limits = "Visits are only available from inside the United States."
+source = "https://www.usao.edu/student-life/timely-care.html"
+checked = 2026-12-31
+found_by = "script"

@@ -28,3 +28,13 @@ who = "Students."
 source = "https://www.montcalm.edu/campus-life/student-services-resources/library/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Uwill teletherapy and crisis support"
+category = "health"
+summary = "Free online teletherapy, crisis support, wellness programs and telehealth, run with the company Uwill."
+who = "Currently enrolled Montcalm Community College students"
+how = "Register with your school email address on the Uwill platform."
+source = "https://www.montcalm.edu/campus-life/student-services-resources/uwill/"
+checked = 2026-12-31
+found_by = "script"

@@ -1,9 +1,19 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Lesley University
 
-**2 offers** · [School website](https://lesley.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/lesley-university.toml)
+**3 offers** · [School website](https://lesley.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/lesley-university.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
+
+## Software and subscriptions · 1
+
+[Microsoft 365](https://support.lesley.edu/support/solutions/articles/4000202915-technology-discounts)
+
+Details for each one are under its field below.
+
+## Papers, notes and storage · 1
+
+- **[Microsoft 365](https://support.lesley.edu/support/solutions/articles/4000202915-technology-discounts)**: Microsoft Office suite (Word, Excel, PowerPoint and similar) provided by Lesley University to its students. Available for as long as the student is enrolled and the program continues. *For: Students enrolled at Lesley University.* Checked 2026-12-31 ✅ 🤖
 
 ## Help with classes · 1
 

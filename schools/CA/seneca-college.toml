@@ -46,3 +46,23 @@ who = "Students and staff."
 source = "https://students.senecapolytechnic.ca/spaces/115/linkedin-learning/home"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Seneca Soup Program"
+category = "food"
+summary = "A free hot soup made fresh each day on campus for students who need a meal. Students sign up first."
+who = "Students who are in need"
+limits = "You will need to sign up, but there's no cost to participate."
+source = "https://www.senecapolytechnic.ca/student-services-and-support/financial-supports.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Seneca Works career services"
+category = "career"
+summary = "Career help from Seneca Works, including resume reviews, interview practice and career fairs."
+who = "Seneca students"
+how = "Contact Seneca Works through the college website"
+source = "https://www.senecapolytechnic.ca/student-services-and-support/financial-supports.html"
+checked = 2026-12-31
+found_by = "script"

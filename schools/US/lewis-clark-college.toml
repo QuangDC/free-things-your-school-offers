@@ -28,3 +28,13 @@ who = "Students."
 source = "https://www.lclark.edu/live/profiles/23183-libraries"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office 365 Education apps that the college IT office says students can download and use at no charge."
+who = "Current and active students, faculty and staff with a Lewis & Clark account"
+limits = "The online Office version with OneDrive does not work with school accounts."
+source = "https://www.lclark.edu/information_technology/client_services/supported_software/office/"
+checked = 2026-12-31
+found_by = "script"

@@ -20,3 +20,12 @@ who = "Students."
 source = "https://www.lsu.edu/police/safety/campus-transit-tiger-trails.php"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office apps, plus the Copilot 365 AI tool, provided to LSU students."
+who = "LSU students"
+source = "https://www.lsu.edu/career/blog/2026/04/tech-savings-for-students.php"
+checked = 2026-12-31
+found_by = "script"

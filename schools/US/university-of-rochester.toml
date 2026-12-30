@@ -28,3 +28,12 @@ who = "Students and staff."
 source = "https://tech.rochester.edu/software/arcgis/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Coursera for Campus courses"
+category = "learning"
+summary = "Online course catalog from Coursera with over 3,000 free courses for students to take on their own time."
+who = "All University of Rochester students"
+source = "https://careereducation.rochester.edu/resources/coursera/"
+checked = 2026-12-31
+found_by = "script"

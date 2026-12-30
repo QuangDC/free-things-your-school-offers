@@ -19,3 +19,25 @@ who = "Students."
 source = "https://www.averett.edu/student-tools/nettutor/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Cougar Express shuttle"
+category = "transport"
+summary = "Free shuttle between Averett's Main Campus and North Campus in Danville."
+who = "Riders on the Main Campus to North Campus route"
+how = "Ride the shuttle; runs Monday to Friday when classes are in session"
+limits = "Route can be cancelled without ridership; door-to-door trips limited to Danville city limits"
+source = "https://www.averett.edu/student-life/transportation/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Writing Center"
+category = "learning"
+summary = "Free writing help from the Writing Center, offered as drop-in visits or booked appointments."
+who = "Students, faculty and staff at Averett University"
+how = "Drop in or book an appointment"
+limits = "Sessions are 30 to 60 minutes; midterm and end-of-term appointments may be 30 minutes"
+source = "https://www.averett.edu/academics/student-faqs/"
+checked = 2026-12-31
+found_by = "script"

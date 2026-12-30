@@ -37,3 +37,13 @@ who = "Students."
 source = "https://hilo.hawaii.edu/sssp/tutoring.php"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Browser-based Microsoft Office apps offered free to students and educators at UH Hilo."
+who = "UH Hilo students with a UH email address"
+limits = "Browser version only."
+source = "https://hilo.hawaii.edu/distancelearning/technology/microsoft365.php"
+checked = 2026-12-31
+found_by = "script"

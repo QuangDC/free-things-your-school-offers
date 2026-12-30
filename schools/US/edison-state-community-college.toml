@@ -28,3 +28,12 @@ who = "Students and staff."
 source = "https://www.edisonohio.edu/student-life/student-wellness-center"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Level All free digital platform"
+category = "learning"
+summary = "A free online platform for Edison State students with support resources for money, career planning and study skills."
+who = "All Edison State students"
+source = "https://www.edisonohio.edu/services-support/student-resources"
+checked = 2026-12-31
+found_by = "script"

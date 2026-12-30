@@ -66,3 +66,14 @@ who = "Students."
 source = "https://cyclonehealth.iastate.edu/basic-needs-support"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft 365 desktop apps such as Word, Excel and PowerPoint, provided by Iowa State to its students."
+who = "All Iowa State students with an active Net-ID"
+how = "Log into the Sign On Dashboard, open the Office 365 app, choose Install Office, then Microsoft 365 Apps."
+limits = "Access requires an active Net-ID."
+source = "https://it.iastate.edu/get-microsoft"
+checked = 2026-12-31
+found_by = "script"

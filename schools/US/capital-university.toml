@@ -10,3 +10,12 @@ who = "Students."
 source = "https://www.capital.edu/student-life/health-and-wellness/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office 365 suite that Capital University provides to its students at no charge."
+who = "All Capital University students"
+source = "https://www.capital.edu/current-students/information-technology/what-technology-do-students-need/"
+checked = 2026-12-31
+found_by = "script"

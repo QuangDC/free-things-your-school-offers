@@ -28,3 +28,13 @@ who = "Students."
 source = "https://www.davenport.edu/campus-life/housing/housing-faq"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Microsoft Office apps such as Word, Excel and PowerPoint, which students can install on their own computers."
+who = "Davenport students who sign up with their Davenport email address"
+limits = "Requires signing up with a Davenport email address."
+source = "https://my.davenport.edu/academics/colleges-and-departments/college-of-technology/software-resources"
+checked = 2026-12-31
+found_by = "script"

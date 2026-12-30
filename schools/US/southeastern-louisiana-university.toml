@@ -28,3 +28,13 @@ who = "Students and staff."
 source = "https://www.southeastern.edu/admin/counseling/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free download of Microsoft Office programs for installing on personal devices."
+who = "Current students, faculty and staff"
+limits = "Installation is on personal devices."
+source = "https://www.southeastern.edu/about/outreach/resources/offers/"
+checked = 2026-12-31
+found_by = "script"

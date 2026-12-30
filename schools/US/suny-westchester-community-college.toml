@@ -46,3 +46,14 @@ who = "Students."
 source = "https://www.sunywcc.edu/about/offices-resources/student-affairs/student-life/department-of-mental-health-counseling-services/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Printing in library and computer labs"
+category = "printing"
+summary = "Printing in the library and other computer labs is free for students, with a semester cap."
+who = "Westchester Community College students."
+how = "Print from the library or a computer lab; ask the Helpdesk for a one-time paper replenishment if needed."
+limits = "Capped: students get one ream of paper per semester; a one-time replenishment can be requested by emailing the Helpdesk."
+source = "https://library.sunywcc.edu/newguide"
+checked = 2026-12-31
+found_by = "script"

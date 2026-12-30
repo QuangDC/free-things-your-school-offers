@@ -3,7 +3,7 @@
 
 **Good for:** Writing code, putting a site or app online, practising cloud and databases.
 
-76 offers · 7 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+85 offers · 16 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -76,15 +76,33 @@
 - [Qt educational licence](https://www.qt.io/development/qt-educational-license): Build apps for desktop, phones and devices.
 - [AWS Educate](https://aws.amazon.com/education/awseducate/): Free cloud and AI lessons with hands-on labs from Amazon.
 
-## United States · 5 schools
+## United States · 11 schools
 
 - **California State University, Long Beach**: [Student Virtual Lab](https://www.csulb.edu/academic-technology-services/academic-technology-resources-for-students)
 - **California State University, Sacramento**: [Virtual computer lab](https://www.csus.edu/information-resources-technology/campus-tech-resources/student-tech-resources.html)
 - **Indiana University Indianapolis**: [UITS IT Training](https://learning.iu.edu/find-resources/resources_campus.html)
 - **Northern Arizona University**: [Virtual desktop and cloud apps](https://in.nau.edu/its/software/)
+- **Ohio University**: [Virtual desktop with licensed software](https://ohio.edu/oit/tech-ready/software-mobile-apps) 🤖
+- **Oregon State University**: [Microsoft Azure Dev Tools for Teaching](https://technology.oregonstate.edu/software/microsoft-azure-dev-tools-teaching) 🤖
+- **Santa Monica College**: [Azure for Education software downloads](https://www.smc.edu/academics/academic-departments/csis/free-software.php) 🤖
+- **St. Cloud Technical & Community College**: [AzureDev developer tools](https://sctcc.edu/technology-services) 🤖
 - **University of California, Berkeley**: [Jacobs Institute tool lending](https://life.berkeley.edu/borrowing-at-berkeley/)
+- **University of Houston-Downtown**: [Microsoft Azure Dev Tools for Teaching](https://www.uhd.edu/computing/uss/azure-dev-tools-for-teaching.aspx) 🤖
+- **Wilmington University**: [Adobe Creative Suite and SPSS virtual lab](https://www.wilmu.edu/techres/online-software-access-for-students.aspx) 🤖
 
 ## Australia · 2 schools
 
 - **Monash University**: [VMware VMAP](https://www.monash.edu/esolutions/software/catalogue), [MoVE virtual workspace](https://www.monash.edu/esolutions/software/catalogue)
 - **University of Sydney**: [Downloadable study apps (MATLAB, Mathematica, EndNote and more)](https://www.sydney.edu.au/students/student-it/apps.html)
+
+## United Kingdom · 1 school
+
+- **University of Westminster**: [Microsoft Azure DevTools software](https://www.westminster.ac.uk/current-students/studies/study-skills-and-training/digital-skills/microsoft-azure) 🤖
+
+## Ireland · 1 school
+
+- **University of Galway**: [Azure Dev Tools for Teaching](https://www.universityofgalway.ie/information-solutions-services/services-for-students/software/) 🤖
+
+## New Zealand · 1 school
+
+- **University of Canterbury**: [Microsoft Azure dev tools (CSSE papers)](https://www.canterbury.ac.nz/study/academic-study/engineering/schools-and-departments-engineering-forestry-product-design/computer-science-and-software-engineering-department/additional-resources/resources-for-students/microsoft-azure-dev-tools-for-teaching) 🤖

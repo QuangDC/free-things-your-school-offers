@@ -1,9 +1,19 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Howard Community College
 
-**3 offers** · [School website](https://www.howardcc.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/howard-community-college.toml)
+**4 offers** · [School website](https://www.howardcc.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/howard-community-college.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
+
+## Software and subscriptions · 1
+
+[OneDrive and Google Drive storage](https://www.howardcc.edu/services--support/technology-resources/computer-labs/)
+
+Details for each one are under its field below.
+
+## Papers, notes and storage · 1
+
+- **[OneDrive and Google Drive storage](https://www.howardcc.edu/services--support/technology-resources/computer-labs/)**: Howard Community College offers free cloud storage through Microsoft OneDrive and Google Drive. Sign in with your HCC email account to use the cloud storage. *For: HCC students.* Checked 2026-12-31 ✅ 🤖
 
 ## Printing · 1
 

@@ -28,3 +28,13 @@ who = "Students."
 source = "https://www.loyno.edu/campus-life/student-services"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office desktop apps such as Word, Excel and PowerPoint, installed on the student's own computer."
+who = "Currently enrolled students, faculty and staff"
+limits = "Account is removed after leaving the university; OneDrive data is deleted. Loyola-owned computers need the Help Desk."
+source = "https://it.loyno.edu/downloads/microsoft-office-365"
+checked = 2026-12-31
+found_by = "script"

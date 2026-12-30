@@ -37,3 +37,21 @@ who = "Students."
 source = "https://www.mccd.edu/student-support/tech-support/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Calm app subscription"
+category = "health"
+summary = "A free Calm subscription for stress relief, meditation and sleep, given by Merced College to its students."
+who = "Merced College students"
+source = "https://www.mccd.edu/student-support/digital-backpack/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Eureka career and major matching tool"
+category = "career"
+summary = "Career Center software that matches a student's interests to careers, colleges and majors."
+who = "Merced College students"
+source = "https://www.mccd.edu/student-support/transfer-careers/career-center/"
+checked = 2026-12-31
+found_by = "script"

@@ -19,3 +19,13 @@ who = "Students."
 source = "https://www.grandview.edu/student-life/services"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Web versions of Word, PowerPoint, Excel, Outlook and OneDrive, listed in the IT page's Free Software section."
+who = "Grand View University students"
+how = "Log in at office.com in a web browser with your GV username."
+source = "https://www.grandview.edu/student-life/services/information-technology"
+checked = 2026-12-31
+found_by = "script"

@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Temple College
 
-**3 offers** · [School website](https://www.templecollege.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/temple-college.toml)
+**4 offers** · [School website](https://www.templecollege.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/temple-college.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -22,3 +22,7 @@ Details for each one are under its field below.
 ## Help with classes · 1
 
 - **[Tutoring](https://www.templecollege.edu/resources/tutoring/index.html)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+
+## Printing · 1
+
+- **[Printing and copying at Hutto library](https://www.templecollege.edu/hutto/hutto-library.html)**: The Hutto library branch lets students print, copy and scan for free for academic work. Academic use only and must follow copyright rules. The librarian can refuse excessive or irrelevant printing. Use the printing and copying services at the Hutto library. *For: Students of Temple College using the Hutto library.* Checked 2026-12-31 ✅ 🤖

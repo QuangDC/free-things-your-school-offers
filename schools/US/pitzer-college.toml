@@ -19,3 +19,14 @@ who = "Students."
 source = "https://www.pitzer.edu/offices/campus-life/student-senate"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Student Success lending library"
+category = "library"
+summary = "Free loans of textbooks, technology and other course materials for a semester."
+who = "Currently enrolled Pitzer College students."
+how = "Request items through the lending library form or by emailing ssuccess@pitzer.edu."
+limits = "Subject to availability; items are checked out for a semester at a time."
+source = "https://www.pitzer.edu/offices/student-success-initiatives-ssi/student-success-lending-library-lib"
+checked = 2026-12-31
+found_by = "script"

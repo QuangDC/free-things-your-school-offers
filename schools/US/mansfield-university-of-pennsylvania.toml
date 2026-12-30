@@ -19,3 +19,13 @@ who = "Students and staff."
 source = "https://www.commonwealthu.edu/offices-directory/commonwealth-academic-technology-support-center/linkedin-learning"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Office apps such as Word and Excel, which the school help desk says students can install at home."
+who = "Students (the page says students, not staff)."
+limits = "Personal use on up to five devices."
+source = "https://helpdesk.commonwealthu.edu/TDClient/66/Portal/KB/Article/3452/Personal-Computer-Software-Purchasing-Info"
+checked = 2026-12-31
+found_by = "script"

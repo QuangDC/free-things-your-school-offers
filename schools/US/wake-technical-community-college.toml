@@ -30,3 +30,13 @@ who = "Students."
 source = "https://www.waketech.edu/student-services/tutoring-learning-center"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Bus pass help from Care Center"
+category = "transport"
+summary = "The Care Center helps students get a free bus pass or find classmates for carpooling."
+who = "Wake Tech students who need transport to campus and classes"
+how = "Ask the Care Center on campus"
+source = "https://www.waketech.edu/catalog/learning-resources-support-and-services"
+checked = 2026-12-31
+found_by = "script"

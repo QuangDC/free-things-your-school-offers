@@ -46,3 +46,13 @@ who = "Students and staff."
 source = "https://library.pfw.edu/NYTimesAccess"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Web and download versions of Word, Excel, PowerPoint, OneNote and Outlook through Office 365."
+who = "PFW students with a Purdue Fort Wayne email account"
+how = "Open Office 365 in a browser and log in with your full PFW email address and password."
+source = "https://www.pfw.edu/purdue-information-technology/services"
+checked = 2026-12-31
+found_by = "script"

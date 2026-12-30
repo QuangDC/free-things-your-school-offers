@@ -19,3 +19,13 @@ who = "Students."
 source = "https://www.wlu.edu/campus-life/health-and-wellness/health-library/headspace"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Wolfram Alpha Pro account"
+category = "software"
+summary = "Pro account for Wolfram Alpha with extra features such as file uploads, more computation time and downloadable data."
+who = "Washington and Lee faculty, staff and students"
+limits = "Eligibility is limited to Washington and Lee faculty, staff and students."
+source = "https://www.wlu.edu/information-technology-services/services/research-computing/additional-research-software"
+checked = 2026-12-31
+found_by = "script"

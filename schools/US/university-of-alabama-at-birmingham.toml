@@ -29,3 +29,13 @@ who = "Students."
 source = "https://www.uab.edu/students/home/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Adobe Creative Cloud"
+category = "software"
+summary = "Adobe Creative Cloud apps, provided free to UAB students through UAB IT."
+who = "UAB students"
+limits = "Student access lasts while you are enrolled or employed at UAB."
+source = "https://www.uab.edu/it/home/tech-solutions/adobe"
+checked = 2026-12-31
+found_by = "script"

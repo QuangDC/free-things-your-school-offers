@@ -28,3 +28,13 @@ who = "Students."
 source = "https://aurora.edu/student-life/residence/halls.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Academic Support Center tutoring"
+category = "learning"
+summary = "Free tutoring, study skills help and writing support from the university's Academic Support Center."
+who = "Aurora University students"
+limits = "Tutoring is offered for many undergraduate classes."
+source = "https://aurora.edu/academics/resources/academic-support-center/index.html"
+checked = 2026-12-31
+found_by = "script"

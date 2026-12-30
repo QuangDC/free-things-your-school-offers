@@ -19,3 +19,22 @@ who = "Students and staff."
 source = "https://www.cerrocoso.edu/services-and-resources/career-center/linkedin-learning-for-students.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Uwill mental health and medical support"
+category = "health"
+summary = "Online mental health, medical and wellness visits, including 24/7 crisis support, provided free by the college through Uwill."
+who = "Regularly admitted, enrolled Cerro Coso students"
+limits = "Only for regularly admitted students enrolled in the college."
+source = "https://www.cerrocoso.edu/services-and-resources/health-wellness/index.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "CC Marketplace free food and supplies"
+category = "food"
+summary = "Campus marketplace that gives out free nutritious food, snacks, clothing, household and baby items, and travel kits."
+who = "Students using the CC Marketplace (eligibility not stated in the text checked)"
+source = "https://www.cerrocoso.edu/services-and-resources/basic-needs/cc-marketplace.html"
+checked = 2026-12-31
+found_by = "script"

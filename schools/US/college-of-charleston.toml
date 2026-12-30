@@ -28,3 +28,13 @@ who = "Students."
 source = "https://charleston.edu/counseling/index.php"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "LinkedIn Learning courses"
+category = "learning"
+summary = "Online LinkedIn Learning video courses for current students."
+who = "Current College of Charleston students."
+how = "Open LinkedIn Learning through MyPortal (myportal.charleston.edu)."
+source = "https://charleston.edu/career-center/students.php"
+checked = 2026-12-31
+found_by = "script"

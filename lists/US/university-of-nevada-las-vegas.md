@@ -1,15 +1,19 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # University of Nevada, Las Vegas
 
-**3 offers** · [School website](https://www.unlv.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/university-of-nevada-las-vegas.toml)
+**4 offers** · [School website](https://www.unlv.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/university-of-nevada-las-vegas.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 1
+## Software and subscriptions · 2
 
-[New York Times academic pass](https://guides.library.unlv.edu/today/nytpass)
+[LinkedIn Learning](https://www.it.unlv.edu/institutional-memberships/linkedinlearning), [New York Times academic pass](https://guides.library.unlv.edu/today/nytpass)
 
 Details for each one are under its field below.
+
+## Business, economics and marketing · 1
+
+- **[LinkedIn Learning](https://www.it.unlv.edu/institutional-memberships/linkedinlearning)**: Online video training library for courses on software, design, business and career skills. *For: UNLV students, faculty and staff.* Also for: Help with classes, Finding a job. Checked 2026-12-31 ✅ 🤖
 
 ## Writing, languages, journalism and humanities · 1
 

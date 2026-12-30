@@ -19,3 +19,23 @@ who = "Students."
 source = "https://www.coastline.edu/student-services/health-services/timelycare.php"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Mental health services"
+category = "health"
+summary = "Counselling and mental health support in person or by video for Coastline students, provided at no cost."
+who = "Enrolled Coastline College students"
+limits = "Only for enrolled students; weekday services; no walk-ins or after-hours emergencies; winter closure."
+source = "https://www.coastline.edu/student-services/health-services/student-mental-health-services.php"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Math Center one-on-one tutoring"
+category = "learning"
+summary = "Free one-on-one tutoring sessions with Coastline math professors, held online or in person for help with math courses."
+who = "Current Coastline College students taking math courses"
+limits = "Focused on math courses."
+source = "https://www.coastline.edu/academics/academic-support/student-success-resource-center/online-tutoring.php"
+checked = 2026-12-31
+found_by = "script"

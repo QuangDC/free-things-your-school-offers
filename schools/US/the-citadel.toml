@@ -28,3 +28,14 @@ who = "Students."
 source = "https://www.citadel.edu/veterans/veteran-and-active-duty-student-resources/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft 365 apps such as Word, which students can download and use on personal devices."
+who = "Active Citadel students (also faculty and staff); sponsored employees do not qualify"
+how = "Download with your Citadel email account, as the IT Office 365 FAQ explains."
+limits = "Only while the person keeps an active Citadel status."
+source = "https://www.citadel.edu/its/office-365-faq/microsoft-office-for-personal-devices-faq/"
+checked = 2026-12-31
+found_by = "script"

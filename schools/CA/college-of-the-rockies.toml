@@ -10,3 +10,14 @@ who = "Students."
 source = "https://cotr.bc.ca/student-services/student-support/health-and-wellbeing/counselling/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "A free copy of Office 365 (Word, Excel, PowerPoint, Outlook, Teams, OneNote, OneDrive storage) for enrolled students."
+who = "All students while they are enrolled at the college."
+how = "Use the college's technology support pages to get the Office 365 install and sign-in steps."
+limits = "Only while enrolled at the college. Mac version does not include MS Access."
+source = "https://cotr.bc.ca/student-services/student-resources/technology-support-2/student-computer-requirements/"
+checked = 2026-12-31
+found_by = "script"

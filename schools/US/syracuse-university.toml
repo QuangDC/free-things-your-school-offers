@@ -57,3 +57,13 @@ who = "Students."
 source = "https://experience.syracuse.edu/bewell/mental-health/headspace/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Wellness Portal app"
+category = "health"
+summary = "Digital platform and app to register for wellness activities, fitness classes and reservations."
+who = "Syracuse students and campus community members, signed in with their NetID."
+how = "Log in with your NetID through the university's Wellness Portal."
+source = "https://experience.syracuse.edu/new-students/be-involved/digital-resources/"
+checked = 2026-12-31
+found_by = "script"

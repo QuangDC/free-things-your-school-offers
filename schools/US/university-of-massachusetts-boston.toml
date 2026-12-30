@@ -37,3 +37,24 @@ who = "Students."
 source = "https://www.umb.edu/campus-life/health-wellness/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "MATLAB with 16 modules"
+category = "software"
+summary = "MATLAB plus 16 add-on modules, provided free by the university for its students."
+who = "UMass Boston students"
+how = "Download through umb.onthehub.com"
+limits = "Only for UMass Boston students."
+source = "http://www.umb.edu/it/software-systems/student-it-discounts/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Mathematica through Wolfram agreement"
+category = "software"
+summary = "Wolfram Mathematica, free to users under the university's licence agreement with Wolfram."
+who = "UMass Boston students"
+limits = "Depends on the university's agreement with Wolfram."
+source = "http://www.umb.edu/it/software-systems/student-it-discounts/"
+checked = 2026-12-31
+found_by = "script"

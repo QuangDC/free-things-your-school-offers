@@ -28,3 +28,13 @@ who = "Students."
 source = "https://www.howardcc.edu/student-life/wellness-center/wellness-center-services/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "OneDrive and Google Drive storage"
+category = "storage"
+summary = "Howard Community College offers free cloud storage through Microsoft OneDrive and Google Drive."
+who = "HCC students"
+how = "Sign in with your HCC email account to use the cloud storage."
+source = "https://www.howardcc.edu/services--support/technology-resources/computer-labs/"
+checked = 2026-12-31
+found_by = "script"

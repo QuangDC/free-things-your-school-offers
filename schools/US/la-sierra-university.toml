@@ -10,3 +10,14 @@ who = "Students."
 source = "https://lasierra.edu/library/services/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Medical care at the campus clinic"
+category = "health"
+summary = "The campus clinic gives free basic medical care, such as checkups, vaccinations and referrals, to all students."
+who = "All La Sierra University students"
+how = "Visit the campus clinic."
+limits = "Covers vaccinations, physical checkups, referrals and over-the-counter medicine. Emergencies go to outside hospitals; prescriptions are filled at outside pharmacies."
+source = "https://lasierra.edu/information-for-parents/wellness-safety/"
+checked = 2026-12-31
+found_by = "script"

@@ -20,3 +20,12 @@ who = "Students."
 source = "https://www.hope.ac.uk/gateway/students/costoflivingsupport/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Studiosity+ AI writing feedback"
+category = "learning"
+summary = "AI-powered writing feedback, plus live chat with a subject specialist, to help with assignments."
+who = "Students at Hope Park and Creative Campus"
+source = "https://www.hope.ac.uk/gateway/students/libraryservices/academicskillsmentorsandstudyskills/"
+checked = 2026-12-31
+found_by = "script"

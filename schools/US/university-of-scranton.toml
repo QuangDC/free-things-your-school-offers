@@ -28,3 +28,14 @@ who = "Students."
 source = "https://www.scranton.edu/information-technology/about-us/tsc.shtml"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Office apps such as Word, Excel and PowerPoint, installed on students' own computers through the university Office 365 portal."
+who = "Current University of Scranton students (must be enrolled and have a university account)"
+how = "Sign in to the university portal and open Office 365 to download and install the apps."
+limits = "Access stays active only while the student attends or works at the university."
+source = "https://www.scranton.edu/information-technology/services/office365.html"
+checked = 2026-12-31
+found_by = "script"

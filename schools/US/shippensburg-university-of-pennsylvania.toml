@@ -55,3 +55,13 @@ who = "Students."
 source = "https://www.ship.edu/about/offices/technology/student/software_access/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Big Red's Cupboard food pantry"
+category = "food"
+summary = "Campus food and hygiene pantry in the Ceddia Union Building, room 218, run with grants and donations."
+who = "Students enrolled at Shippensburg University who need food or hygiene items"
+how = "Visit room 218 in the Ceddia Union Building. No application is needed."
+source = "https://www.ship.edu/life/cub/big-reds-cupboard/"
+checked = 2026-12-31
+found_by = "script"

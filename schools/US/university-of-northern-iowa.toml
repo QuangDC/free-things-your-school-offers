@@ -10,3 +10,12 @@ who = "Students and staff."
 source = "https://library.uni.edu"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "LinkedIn Learning courses"
+category = "learning"
+summary = "Online courses on software, business and creative skills from LinkedIn Learning, with access through the UNI login."
+who = "UNI students, faculty and staff"
+source = "https://it.uni.edu/elearning/tools/linkedin-learning"
+checked = 2026-12-31
+found_by = "script"

@@ -19,3 +19,23 @@ who = "Students and staff."
 source = "https://ss.marin.edu/immigration-legal-services"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "TimelyCare free telehealth"
+category = "health"
+summary = "24/7 virtual health care from TimelyCare, offered free to College of Marin students for medical and wellbeing concerns."
+who = "All currently enrolled College of Marin students"
+limits = "For currently enrolled students only."
+source = "https://ss.marin.edu/our-services"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Psychological services"
+category = "health"
+summary = "Confidential psychological services at College of Marin, including consultation, mental health support and individual therapy."
+who = "College of Marin students"
+how = "Contact the Psychological Services office through the student services site."
+source = "https://ss.marin.edu/counseling/psychological-services"
+checked = 2026-12-31
+found_by = "script"

@@ -1,15 +1,19 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # University of West Florida
 
-**3 offers** · [School website](https://uwf.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/university-of-west-florida.toml)
+**4 offers** · [School website](https://uwf.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/university-of-west-florida.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 1
+## Software and subscriptions · 2
 
-[Microsoft 365](https://uwf.edu/academic-affairs/departments/help-desk/software/microsoft-365-student-advantage/)
+[LinkedIn Learning](https://uwf.edu/academic-affairs/departments/teaching-learning-and-technology/technology-resources/linkedin-learning/), [Microsoft 365](https://uwf.edu/academic-affairs/departments/help-desk/software/microsoft-365-student-advantage/)
 
 Details for each one are under its field below.
+
+## Business, economics and marketing · 1
+
+- **[LinkedIn Learning](https://uwf.edu/academic-affairs/departments/teaching-learning-and-technology/technology-resources/linkedin-learning/)**: Online video courses on software and job skills, opened with the university login. Access ends after you graduate or leave UWF; save your history by linking a personal email first. Log in with your Argonet username and password. *For: Active UWF students, faculty and staff.* Also for: Help with classes, Finding a job. Checked 2026-12-31 ✅ 🤖
 
 ## Papers, notes and storage · 1
 

@@ -39,3 +39,13 @@ who = "Students."
 source = "https://nau.edu/flagstaff-campus/health-wellness/mental-health-support/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft 365 applications provided at no cost to NAU students."
+who = "NAU students"
+how = "Sign in with your NAU user ID and password."
+source = "https://in.nau.edu/its/software/"
+checked = 2026-12-31
+found_by = "script"

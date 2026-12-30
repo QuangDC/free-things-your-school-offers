@@ -10,3 +10,13 @@ who = "Students."
 source = "https://www.wcc.vccs.edu/tutoring"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Web versions of Microsoft Office apps that WCC students can use for school work, provided through a Microsoft and VCCS partnership."
+who = "Current Wytheville Community College students"
+how = "Log in with your student credentials. The apps can be used on up to five devices."
+source = "https://www.wcc.vccs.edu/microsoft-student-advantage-wcc-students"
+checked = 2026-12-31
+found_by = "script"

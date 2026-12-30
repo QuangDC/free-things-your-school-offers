@@ -10,3 +10,12 @@ who = "Students and staff."
 source = "https://lib.presby.edu/print-copy-scan"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Coursera Career Academy micro-credentials"
+category = "learning"
+summary = "Free access to Coursera Career Academy courses and certificates, such as data analytics and cybersecurity micro-credentials."
+who = "Presbyterian College students, also faculty, staff and alumni"
+source = "https://www.presby.edu/coursera/"
+checked = 2026-12-31
+found_by = "script"

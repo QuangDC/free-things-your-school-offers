@@ -10,3 +10,14 @@ who = "Students."
 source = "https://www.transy.edu/campus/student-life/campus-engagement/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Google Workspace: Drive, Docs, Calendar, Sites"
+category = "cloud"
+summary = "Online cloud storage (Google Drive) plus Docs, Calendar and Sites, through the school's Google Workspace account."
+who = "Every Transylvania student who has a Google Workspace account"
+how = "Use your Transy Google Workspace account. New students set it up through MyTransy."
+limits = "Needs the Transy Google Workspace account, set up through MyTransy with Multi-Factor Authentication. No end date stated."
+source = "https://www.transy.edu/campus/technology-services/"
+checked = 2026-12-31
+found_by = "script"

@@ -10,3 +10,13 @@ who = "Students and staff."
 source = "https://www.haywood.edu/information-technology/index.php"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Career services and coaching"
+category = "career"
+summary = "Free career help: exploring careers, job and internship search, resume and cover letter help, and mock interviews."
+who = "Students of Haywood Community College"
+how = "Book a meeting with the Career Services office, in person or virtually."
+source = "https://www.haywood.edu/career-services/index.php"
+checked = 2026-12-31
+found_by = "script"

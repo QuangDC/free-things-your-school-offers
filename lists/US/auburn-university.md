@@ -1,9 +1,19 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Auburn University
 
-**2 offers** · [School website](https://www.auburn.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/auburn-university.toml)
+**3 offers** · [School website](https://www.auburn.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/auburn-university.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
+
+## Software and subscriptions · 1
+
+[Adobe Creative Cloud](https://career.auburn.edu/resources/adobe-auburn/)
+
+Details for each one are under its field below.
+
+## Design, art, film and media · 1
+
+- **[Adobe Creative Cloud](https://career.auburn.edu/resources/adobe-auburn/)**: Adobe Creative Cloud app suite, offered to Auburn students for school and personal projects. *For: Enrolled Auburn University students.* Checked 2026-12-31 ✅ 🤖
 
 ## Getting around · 1
 

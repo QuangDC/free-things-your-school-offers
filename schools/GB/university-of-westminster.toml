@@ -46,3 +46,24 @@ who = "Students and staff."
 source = "https://www.westminster.ac.uk/current-students/studies/study-skills-and-training/digital-skills/linkedin-learning"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Grammarly Premium"
+category = "software"
+summary = "Premium writing and grammar checker that students can use with their Westminster email sign-up."
+who = "University of Westminster students"
+how = "Sign up with your Westminster email address."
+limits = "Students with a personal Grammarly account can sync it and keep Premium."
+source = "https://www.westminster.ac.uk/current-students/news/hitting-snooze-on-revision-download-grammarly-premium-for-free"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Microsoft Azure DevTools software"
+category = "software"
+summary = "Microsoft developer and design software, such as Visual Studio, Visio and Project, for use on personal devices."
+who = "University of Westminster students"
+limits = "Personal devices only, not library or lab computers. Service Desk supports only university devices. After leaving, no new free versions."
+source = "https://www.westminster.ac.uk/current-students/studies/study-skills-and-training/digital-skills/microsoft-azure"
+checked = 2026-12-31
+found_by = "script"

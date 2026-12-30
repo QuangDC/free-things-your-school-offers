@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Southern West Virginia Community and Technical College
 
-**3 offers** · [School website](https://www.southernwv.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/southern-west-virginia-community-and-technical-college.toml)
+**4 offers** · [School website](https://www.southernwv.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/southern-west-virginia-community-and-technical-college.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -19,3 +19,7 @@ Details for each one are under its field below.
 
 - **[Brainfuse](https://www.southernwv.edu/current-students/student-services/)**: Live online tutoring. *For: Students.* Checked 2026-12-30 ❔ 🤖
 - **[Tutoring](https://www.southernwv.edu/current-students/student-services/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+
+## Health, counselling and gym · 1
+
+- **[BetterMynd online therapy sessions](https://www.southernwv.edu/current-students/mental-health-wellness/)**: Free 50-minute online therapy sessions with a licensed counselor through the BetterMynd service. Sessions are 50 minutes long. Book online at the BetterMynd students link, or call the listed phone line to reach a counselor. *For: Southern students.* Checked 2026-12-31 ✅ 🤖

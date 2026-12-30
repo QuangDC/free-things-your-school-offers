@@ -28,3 +28,12 @@ who = "Students."
 source = "https://www.massbay.edu/student/support-services/online-tutors"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "A free Microsoft Office suite listed on the student resources page, tied to the college's Office 365 student email."
+who = "Students (eligibility not stated on the page)"
+source = "https://www.massbay.edu/studentresources"
+checked = 2026-12-31
+found_by = "script"

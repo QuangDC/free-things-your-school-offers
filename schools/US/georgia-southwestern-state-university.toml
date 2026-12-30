@@ -19,3 +19,14 @@ who = "Students and staff."
 source = "https://www.gsw.edu/library/services"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Counseling services"
+category = "health"
+summary = "Short-term individual and group counseling, with testing and assessment, offered on campus by the student services team."
+who = "Students"
+how = "Book a scheduled appointment through the counseling services office."
+limits = "Short-term care only; longer or specialized care is referred to off-campus providers."
+source = "https://www.gsw.edu/health-counseling/counseling-services"
+checked = 2026-12-31
+found_by = "script"

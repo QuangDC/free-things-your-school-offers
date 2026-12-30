@@ -1,13 +1,17 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Valencia College
 
-**2 offers** · [School website](https://valenciacollege.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/valencia-college.toml)
+**3 offers** · [School website](https://valenciacollege.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/valencia-college.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
 ## Laptops and equipment to borrow · 1
 
 - **[Laptops for students](https://www.valenciacollege.edu/students/library/services/study-areas.php)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+
+## Getting around · 1
+
+- **[LYNX bus rides for enrolled students](https://valenciacollege.edu/lynx)**: Free rides on all LYNX fixed-route and NeighborLink buses in Orlando for Valencia students who show a Valencia ID. Free rides end when a student graduates or is no longer actively enrolled. Family and friends cannot ride free with a Valencia ID. Some schedules change or stop on Sundays and holidays. Get a Valencia College ID card from the Security office on any campus after you register and pay for classes, then show it to ride. *For: Currently enrolled Valencia College students (degree-seeking and continuing education) and part-time or full-time employees.* Checked 2026-12-31 ✅ 🤖
 
 ## Food · 1
 

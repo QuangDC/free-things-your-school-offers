@@ -10,3 +10,13 @@ who = "Students."
 source = "https://www.uiw.edu/studentlife/via-u-pass-benefit.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Tutoring included with tuition"
+category = "learning"
+summary = "Writing and Learning Center tutoring, which the FAQ says costs nothing extra beyond tuition."
+who = "Current undergraduate students taking courses at the Broadway campus"
+limits = "Covers undergraduate courses at the Broadway campus only; graduate coursework is referred elsewhere."
+source = "https://my.uiw.edu/wlc/frequently-asked-questions.html"
+checked = 2026-12-31
+found_by = "script"

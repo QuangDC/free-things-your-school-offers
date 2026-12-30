@@ -10,3 +10,14 @@ who = "Students."
 source = "https://www.bw.edu/about/offices/counseling/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Meals app at Food Stops"
+category = "food"
+summary = "Smartphone app that gives students free meals from surplus dining food at campus Food Stops."
+who = "BW students"
+how = "Use the smartphone app run by the Student Resource Center."
+limits = "Meals are available around campus five days per week."
+source = "https://www.bw.edu/student-life/service-leadership/student-resource-center/"
+checked = 2026-12-31
+found_by = "script"

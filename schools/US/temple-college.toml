@@ -28,3 +28,14 @@ who = "Students."
 source = "https://www.templecollege.edu/resources/it-services/it-help-desk.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Printing and copying at Hutto library"
+category = "printing"
+summary = "The Hutto library branch lets students print, copy and scan for free for academic work."
+who = "Students of Temple College using the Hutto library"
+how = "Use the printing and copying services at the Hutto library."
+limits = "Academic use only and must follow copyright rules. The librarian can refuse excessive or irrelevant printing."
+source = "https://www.templecollege.edu/hutto/hutto-library.html"
+checked = 2026-12-31
+found_by = "script"

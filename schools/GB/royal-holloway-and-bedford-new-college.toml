@@ -19,3 +19,14 @@ who = "Students."
 source = "https://www.royalholloway.ac.uk/about-us/more/legal-advice-centre/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft 365 apps such as Word, Excel, PowerPoint and Teams, provided free to Royal Holloway students."
+who = "Current Royal Holloway students with a live.rhul.ac.uk email address."
+how = "Sign in with your Royal Holloway student email and install from your Microsoft account."
+limits = "Up to five devices, for as long as you are studying at the university."
+source = "https://intranet.royalholloway.ac.uk/students/help-support/it-services/faq/software/can-i-get-office-365-for-free.aspx"
+checked = 2026-12-31
+found_by = "script"

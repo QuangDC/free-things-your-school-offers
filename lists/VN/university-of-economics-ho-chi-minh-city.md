@@ -1,13 +1,17 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # University of Economics Ho Chi Minh City (Đại học Kinh tế TP. Hồ Chí Minh)
 
-**3 offers** · [School website](https://ueh.edu.vn) · [All schools in Vietnam](../VN.md) · [Edit this school](../../schools/VN/university-of-economics-ho-chi-minh-city.toml)
+**4 offers** · [School website](https://ueh.edu.vn) · [All schools in Vietnam](../VN.md) · [Edit this school](../../schools/VN/university-of-economics-ho-chi-minh-city.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
 ## Books and library · 1
 
 - **[Smart Library data sets and e-journals](https://nhaphoc.ueh.edu.vn/dinh-huong-sau-nhap-hoc/hoc-tap-tai-ueh/khai-thac-nguon-hoc-lieu/khai-thac-nguon-hoc-lieu-tai-ueh/)**: Library access to e-book and journal databases plus Statista, FiinPro-X and LSEG Workspace. Two of the financial data sets need a booking; the page does not mention any fee. Log in to the library site or app with the UEH email; book a slot for the financial data sets. *For: UEH students using a UEH email account.* Checked 2026-12-30 ❔
+
+## Printing · 1
+
+- **[500 free print or photocopy pages per year](https://nhaphoc.ueh.edu.vn/dinh-huong-sau-nhap-hoc/ho-tro-va-cham-soc/dich-vu/)**: Yearly free print and photocopy quota on the student card system at UEH campuses and dorms. 500 single-sided pages per student per year. Print or copy with your student ID card on the UEH print and photocopy systems. *For: UEH learners (students) with a student card.* Checked 2026-12-31 ✅ 🤖
 
 ## Getting around · 1
 

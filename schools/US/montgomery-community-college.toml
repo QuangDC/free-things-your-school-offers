@@ -10,3 +10,13 @@ who = "Students."
 source = "https://www.montgomery.edu/tutoring/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office desktop apps that Montgomery Community College students can install on their own computers at no charge."
+who = "MCC students with an MCC student email account"
+limits = "Up to five devices per student."
+source = "https://www.montgomery.edu/technical-help/"
+checked = 2026-12-31
+found_by = "script"

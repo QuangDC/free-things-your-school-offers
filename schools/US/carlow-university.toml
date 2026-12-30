@@ -10,3 +10,13 @@ who = "Students."
 source = "https://www.carlow.edu/student-life/campus-life/parking-public-transportation/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Purple Door free food, clothing and household items"
+category = "food"
+summary = "The Purple Door is a free campus resource giving out food, clothing and household necessities to people in need."
+who = "Any Carlow student in need"
+how = "Visit The Purple Door on campus. Open to anyone who needs it."
+source = "https://www.carlow.edu/student-life/student-services/the-purple-door/"
+checked = 2026-12-31
+found_by = "script"

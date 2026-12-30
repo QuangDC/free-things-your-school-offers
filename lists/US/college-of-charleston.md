@@ -1,9 +1,19 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # College of Charleston
 
-**3 offers** · [School website](https://charleston.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/college-of-charleston.toml)
+**4 offers** · [School website](https://charleston.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/college-of-charleston.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
+
+## Software and subscriptions · 1
+
+[LinkedIn Learning courses](https://charleston.edu/career-center/students.php)
+
+Details for each one are under its field below.
+
+## Business, economics and marketing · 1
+
+- **[LinkedIn Learning courses](https://charleston.edu/career-center/students.php)**: Online LinkedIn Learning video courses for current students. Open LinkedIn Learning through MyPortal (myportal.charleston.edu). *For: Current College of Charleston students.* Also for: Help with classes, Finding a job. Checked 2026-12-31 ✅ 🤖
 
 ## Getting around · 1
 

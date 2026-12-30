@@ -10,3 +10,12 @@ who = "Students and staff."
 source = "https://www.iccms.edu/Technology"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Fitness center membership"
+category = "health"
+summary = "Free membership at the college fitness center on the Fulton Campus."
+who = "Currently registered ICC students"
+source = "https://www.iccms.edu/FitnessCenter"
+checked = 2026-12-31
+found_by = "script"

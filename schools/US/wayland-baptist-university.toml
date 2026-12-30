@@ -10,3 +10,12 @@ who = "Students."
 source = "https://www.wbu.edu/academics/writing-center/index.htm"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free access to Microsoft Office 365 for all students, which the school expects them to use for assignments such as Word."
+who = "All Wayland Baptist University students"
+source = "https://www.wbu.edu/wbu-online/current-students/technical-requirements.htm"
+checked = 2026-12-31
+found_by = "script"

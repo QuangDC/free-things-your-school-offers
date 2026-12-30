@@ -19,3 +19,14 @@ who = "Students."
 source = "https://www.shoreline.edu/counseling-center/faq.aspx"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Campus shuttle"
+category = "transport"
+summary = "Free shuttle around campus and to the Shoreline North/185th light rail station."
+who = "Students (staff, faculty and visitors also ride)"
+how = "Ride the campus shuttle at its listed stops during service hours."
+limits = "Weekdays 7:45am to 3:45pm in fall, winter and spring; Mon to Thu 7:15am to 5:15pm in summer. Fixed route, no off-route stops."
+source = "https://www.shoreline.edu/safetyandsecurity/parking.aspx"
+checked = 2026-12-31
+found_by = "script"

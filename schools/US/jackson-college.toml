@@ -19,3 +19,13 @@ who = "Students."
 source = "https://www.jccmi.edu/services-support/health-personal/mental-health/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Harriet's Hub free food and hygiene items"
+category = "food"
+summary = "Harriet's Hub on campus gives students free food, hygiene products and professional clothing."
+who = "Jackson College students"
+how = "Visit Harriet's Hub in William Atkinson Hall on campus"
+source = "https://www.jccmi.edu/services-support/health-personal/food/"
+checked = 2026-12-31
+found_by = "script"

@@ -41,3 +41,23 @@ how = "Use the library website and the Libby app."
 limits = "The no-fine rule applies to items that are returned correctly."
 source = "https://ask.herts.ac.uk/lrc-services-and-support-to-help-reduce-costs"
 checked = 2026-12-30
+
+[[offers]]
+name = "LinkedIn Learning courses"
+category = "learning"
+summary = "Online courses for academic, professional and technical skills on LinkedIn Learning."
+who = "University of Hertfordshire students"
+source = "https://ask.herts.ac.uk/lrc-services-and-support-to-help-reduce-costs"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "NVivo research software"
+category = "software"
+summary = "Research software for organising and analysing interviews, surveys, documents and media, installed on a personal device."
+who = "University of Hertfordshire students"
+how = "Contact the Helpdesk, complete the licence request form, and receive a licence code."
+limits = "Must only be used for University-related work."
+source = "https://ask.herts.ac.uk/software-availability-at-uh"
+checked = 2026-12-31
+found_by = "script"

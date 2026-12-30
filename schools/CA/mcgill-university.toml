@@ -58,3 +58,12 @@ who = "Students."
 source = "https://www.mcgill.ca/transport/shuttle"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Software for registered students"
+category = "software"
+summary = "McGill IT says registered students can get free software through its Software and tools section."
+who = "Registered McGill students"
+source = "https://www.mcgill.ca/it/students"
+checked = 2026-12-31
+found_by = "script"

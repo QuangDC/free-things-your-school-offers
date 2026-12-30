@@ -1,9 +1,23 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Nova Southeastern University
 
-**3 offers** · [School website](https://www.nova.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/nova-southeastern-university.toml)
+**5 offers** · [School website](https://www.nova.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/nova-southeastern-university.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
+
+## Software and subscriptions · 2
+
+[Fusion with JAWS and ZoomText](https://www.nova.edu/it-help/), [LinkedIn Learning](https://libguides.nova.edu/LinkedIn)
+
+Details for each one are under its field below.
+
+## Business, economics and marketing · 1
+
+- **[LinkedIn Learning](https://libguides.nova.edu/LinkedIn)**: Online video courses on software and career skills, given free through the Alvin Sherman Library. Needs a SharkLink ID or library card. Linking a personal LinkedIn account is optional. Log in with your SharkLink ID or an Alvin Sherman Library card. *For: Current NSU students, plus library cardholders aged 16 and over.* Also for: Help with classes, Finding a job. Checked 2026-12-31 ✅ 🤖
+
+## Papers, notes and storage · 1
+
+- **[Fusion with JAWS and ZoomText](https://www.nova.edu/it-help/)**: Screen reader and magnification software for students who need help with vision, reading or speech. Annual license good until 12/31/2026. Meant for personal computers. *For: NSU students who need vision, reading or speech access support.* Checked 2026-12-31 ✅ 🤖
 
 ## Help with classes · 1
 

@@ -28,3 +28,13 @@ who = "Students."
 source = "https://its.fsu.edu/help/it-support/students"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "LinkedIn Learning"
+category = "learning"
+summary = "Online library of expert-led video courses on many work and study skills, provided by FSU."
+who = "FSU students, faculty and staff"
+how = "Open the access link in the ITS article and sign in with FSU credentials."
+source = "https://its.fsu.edu/node/12716"
+checked = 2026-12-31
+found_by = "script"

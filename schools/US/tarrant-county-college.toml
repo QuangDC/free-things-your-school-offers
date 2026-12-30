@@ -20,3 +20,12 @@ who = "Students."
 source = "https://www.tccd.edu/services/support-services/counseling/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office apps that TCC makes available to its students at no cost."
+who = "TCC students (the page also names staff and faculty)"
+source = "https://libguides.tccd.edu/studentsupport/computers"
+checked = 2026-12-31
+found_by = "script"

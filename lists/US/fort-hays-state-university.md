@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Fort Hays State University
 
-**6 offers** · [School website](https://www.fhsu.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/fort-hays-state-university.toml)
+**7 offers** · [School website](https://www.fhsu.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/fort-hays-state-university.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -30,6 +30,10 @@ Details for each one are under its field below.
 ## Laptops and equipment to borrow · 1
 
 - **[Laptops for students](https://www.fhsu.edu/library/collections/borrowing)**: Laptops provided by the school. *For: Students and staff.* Checked 2026-12-30 ❔ 🤖
+
+## Help with classes · 1
+
+- **[Peer tutoring](http://www.fhsu.edu/success/asp/free-tutoring/)**: Free peer tutors help with most general education courses, with drop-in tutoring in some departments. Available courses vary by department. Some departments need to be contacted directly for their schedule. Contact Academic Success Programs or the department offering tutoring. Online tutoring is the backup option. *For: FHSU students.* Checked 2026-12-31 ✅ 🤖
 
 ## Health, counselling and gym · 1
 

@@ -10,3 +10,14 @@ who = "Students."
 source = "https://www.sru.edu/life-at-sru/health-and-wellness/counseling-center"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Rock Pantry+ food and toiletries"
+category = "food"
+summary = "Campus food pantry where students shop for free groceries, meal-prep tools and toiletries."
+who = "Active Slippery Rock University students"
+how = "Walk in Monday to Friday during posted hours during the academic year, or book an appointment to shop."
+limits = "Break hours are limited and depend on staffing. New shoppers get a reusable tote; returning shoppers bring it."
+source = "https://www.sru.edu/life-at-sru/health-and-wellness/student-support/basic-needs/rockpantry"
+checked = 2026-12-31
+found_by = "script"

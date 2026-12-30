@@ -1,13 +1,27 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Alexandria Technical & Community College
 
-**2 offers** · [School website](https://www.alextech.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/alexandria-technical-community-college.toml)
+**4 offers** · [School website](https://www.alextech.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/alexandria-technical-community-college.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
+
+## Software and subscriptions · 1
+
+[Microsoft 365](https://www.alextech.edu/college-services/it-department)
+
+Details for each one are under its field below.
+
+## Papers, notes and storage · 1
+
+- **[Microsoft 365](https://www.alextech.edu/college-services/it-department)**: Students can download and install the most recent version of Microsoft Office for free on their own devices. *For: Students and employees.* Checked 2026-12-31 ✅ 🤖
 
 ## Help with classes · 1
 
 - **[Tutoring](https://www.alextech.edu/student-success)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+
+## Food · 1
+
+- **[Jennie's Cupboard food pantry](https://www.alextech.edu/campus-amenities/jennies-cupboard)**: Campus food pantry giving students free food, self-care and cleaning items. Current ATCC student ID required. Hours: Mon-Thu 10 AM-6 PM, Fri 10 AM-2 PM; hours may vary. Show your current ATCC student ID at Jennie's Cupboard. *For: ATCC students with a current ATCC student ID.* Checked 2026-12-31 ✅ 🤖
 
 ## Health, counselling and gym · 1
 

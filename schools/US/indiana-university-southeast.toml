@@ -10,3 +10,14 @@ who = "Students."
 source = "https://southeast.iu.edu/personal-counseling/index.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "South Eats Pantry"
+category = "food"
+summary = "Free food and personal care items from a campus pantry run by counseling services, for students in need."
+who = "IU Southeast community members in need"
+how = "Pick up in University Center South, Room 207, weekdays 8 a.m. to 5 p.m."
+limits = "Meant for those in need"
+source = "https://southeast.iu.edu/personal-counseling/supportive-services.html"
+checked = 2026-12-31
+found_by = "script"

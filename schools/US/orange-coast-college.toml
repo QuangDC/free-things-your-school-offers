@@ -37,3 +37,13 @@ who = "Students."
 source = "https://orangecoastcollege.edu/academics/library/student_resources.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Microsoft Office 365 subscription for OCC students, available through the college computing center."
+who = "OCC students"
+how = "Log into Office.com with your student account to use it"
+source = "https://orangecoastcollege.edu/services-support/support/computing-center/index.html"
+checked = 2026-12-31
+found_by = "script"

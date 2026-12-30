@@ -19,3 +19,14 @@ who = "Students."
 source = "https://recwellness.uccs.edu/nutrition-services"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Office 365 desktop and web apps with 1 TB of OneDrive storage for UCCS students."
+who = "Active UCCS students"
+how = "Use your UCCS account to sign in to the Office 365 service and install Office."
+limits = "Free only while you stay an active UCCS student. Up to 5 devices can use it at the same time."
+source = "https://oit.uccs.edu/services/personal-computing-and-devices/office365"
+checked = 2026-12-31
+found_by = "script"

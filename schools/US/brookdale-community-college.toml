@@ -10,3 +10,23 @@ who = "Students."
 source = "https://www.brookdalecc.edu/academic-tutoring/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Word, Excel, PowerPoint, Access and OneNote for enrolled students, on PCs, Macs and phones."
+who = "Currently enrolled Brookdale students"
+limits = "Access lasts while enrolled and the program is still offered; account stays active one year after the last semester."
+source = "https://www.brookdalecc.edu/oit/office365-for-all/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Nutrition Hub food and essentials"
+category = "food"
+summary = "Free food, household essentials and personal care items from the Caroline Huber Wellness Center Nutrition Hub."
+who = "Brookdale students facing food insecurity"
+how = "Visit the Caroline Huber Wellness Center and Nutrition Hub."
+source = "https://www.brookdalecc.edu/mental-health-wellness-resources/wellness-center/feed-the-future/"
+checked = 2026-12-31
+found_by = "script"

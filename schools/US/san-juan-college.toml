@@ -55,3 +55,14 @@ who = "Students."
 source = "https://mysjc.sanjuancollege.edu/software-at-sjc/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Short-term laptop loan"
+category = "hardware"
+summary = "Students can borrow a laptop from the Student Resource Center for a short period."
+who = "San Juan College students (the page does not state a specific eligibility rule)"
+how = "Go to Room 1606 in the Student Center. No appointment is needed. Weekdays 8 a.m. to 5 p.m."
+limits = "Loan lasts up to 30 days; first-come, first-serve"
+source = "https://www.sanjuancollege.edu/support/student-resource-center/"
+checked = 2026-12-31
+found_by = "script"

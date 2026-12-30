@@ -37,3 +37,13 @@ who = "Students."
 source = "https://www.tri-c.edu/stomp-card/student-printing.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Latest Microsoft Office on the web and desktop for active Tri-C students."
+who = "Active Tri-C students (credit students)"
+limits = "Install on up to five personal devices"
+source = "https://www.tri-c.edu/online-learning/student-resources/index.html"
+checked = 2026-12-31
+found_by = "script"

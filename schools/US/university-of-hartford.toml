@@ -19,3 +19,14 @@ who = "Students and staff."
 source = "https://www.hartford.edu/academics/library/default.aspx"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office 365 for current students, with 1 TB of OneDrive storage and installs on personal devices."
+who = "Current University of Hartford students"
+how = "Sign in with your university Office 365 account and install Office on your own devices."
+limits = "Only for current students, faculty and staff. Up to 5 personal PCs or Macs and 5 personal phones or tablets."
+source = "https://www.hartford.edu/about/offices-divisions/finance-administration/information-technology-services/office-365.aspx"
+checked = 2026-12-31
+found_by = "script"

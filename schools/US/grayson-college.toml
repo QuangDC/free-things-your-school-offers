@@ -19,3 +19,13 @@ who = "Students."
 source = "https://www.grayson.edu/grayson-cares/laptop-loan-program/index.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Full Microsoft Office suite offered by Grayson College to current students at no cost."
+who = "Current students, faculty and staff"
+limits = "Office365 for CWL courses (non-credit) is not offered at this time."
+source = "https://www.grayson.edu/employment/discounts-for-employees.html"
+checked = 2026-12-31
+found_by = "script"

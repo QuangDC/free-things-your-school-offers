@@ -19,3 +19,13 @@ who = "Students."
 source = "https://www.yorktech.edu/current-students/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Subject tutoring"
+category = "learning"
+summary = "Free one-to-one subject tutoring and academic coaching at the Learning Commons, plus 24-hour online tutoring."
+who = "Currently enrolled York Technical College students"
+how = "Book in-person sessions through Navigate at the Learning Commons, or use Tutor.com online."
+source = "https://www.yorktech.edu/campus-life/support-resources/learning-support-services/"
+checked = 2026-12-31
+found_by = "script"

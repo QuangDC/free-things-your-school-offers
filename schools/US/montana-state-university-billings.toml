@@ -28,3 +28,13 @@ who = "Students."
 source = "https://www.msubillings.edu/it/loanerlaptop.htm"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Read&Write text-to-speech toolbar"
+category = "software"
+summary = "Reading support toolbar that reads textbooks, tests and PDF documents aloud."
+who = "MSUB and City College students, through the Disability Support Services office"
+how = "Ask the Disability Support Services office for access."
+source = "https://www.msubillings.edu/dss/current-students.htm"
+checked = 2026-12-31
+found_by = "script"

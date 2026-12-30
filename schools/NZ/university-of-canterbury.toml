@@ -40,3 +40,23 @@ who = "Students."
 source = "https://www.canterbury.ac.nz/life/sports-fitness-and-recreation"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Academic Skills Centre advice"
+category = "learning"
+summary = "Free help with writing and study skills, including one-to-one consultations and workshops."
+who = "UC students at all levels, including distance students"
+limits = "Appointments run 9 am to 4:30 pm, Monday to Friday."
+source = "https://canterbury.ac.nz/support/asc"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Microsoft Azure dev tools (CSSE papers)"
+category = "software"
+summary = "Free Microsoft development software titles for students on Computer Science and Software Engineering papers."
+who = "Students enrolled in CSSE papers at UC"
+limits = "Only for CSSE papers, not all students. Office is not included. Accounts can expire, so keep your own copies."
+source = "https://www.canterbury.ac.nz/study/academic-study/engineering/schools-and-departments-engineering-forestry-product-design/computer-science-and-software-engineering-department/additional-resources/resources-for-students/microsoft-azure-dev-tools-for-teaching"
+checked = 2026-12-31
+found_by = "script"

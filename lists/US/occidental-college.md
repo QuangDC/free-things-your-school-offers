@@ -1,19 +1,20 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Occidental College
 
-**2 offers** · [School website](https://www.oxy.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/occidental-college.toml)
+**3 offers** · [School website](https://www.oxy.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/occidental-college.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 1
+## Software and subscriptions · 2
 
-[Adobe Creative Cloud](https://www.oxy.edu/offices-services/its)
+[Adobe Creative Cloud](https://www.oxy.edu/offices-services/its), [Canva Pro](https://www.oxy.edu/offices-services/its/services/software/canva-pro-students)
 
 Details for each one are under its field below.
 
-## Design, art, film and media · 1
+## Design, art, film and media · 2
 
 - **[Adobe Creative Cloud](https://www.oxy.edu/offices-services/its)**: Adobe apps for design, photo and video. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Canva Pro](https://www.oxy.edu/offices-services/its/services/software/canva-pro-students)**: Premium Canva design tool with Pro features, given to all Occidental students at no cost. License expires when your Oxy login is disabled. Designs are visible only to you unless shared. Go to canva.com, choose login, pick Continue with Google, and sign in with your Oxy credentials. *For: All Occidental College students, automatically, with an oxy.edu login.* Also for: Business, economics and marketing. Checked 2026-12-31 ✅ 🤖
 
 ## Getting around · 1
 

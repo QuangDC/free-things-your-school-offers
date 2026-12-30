@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Texas A&M University-Corpus Christi
 
-**6 offers** · [School website](https://www.tamucc.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/texas-a-m-university-corpus-christi.toml)
+**7 offers** · [School website](https://www.tamucc.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/texas-a-m-university-corpus-christi.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -22,6 +22,10 @@ Details for each one are under its field below.
 ## Papers, notes and storage · 1
 
 - **[Microsoft 365](https://www.tamucc.edu/dlai/resources/office365.php)**: Microsoft Office apps such as Word, Excel and PowerPoint. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
+
+## Help with classes · 1
+
+- **[CircleIn AI study support](https://www.tamucc.edu/academics/support/tutoring-learning-services/circlein/index.php)**: AI-powered academic support platform with study tools and tutoring help across all courses. *For: All Texas A&M University-Corpus Christi students.* Checked 2026-12-31 ✅ 🤖
 
 ## Getting around · 1
 

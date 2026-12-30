@@ -19,3 +19,31 @@ who = "Students."
 source = "https://rlc.edu/experience"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Lunch on the Lake free meals"
+category = "food"
+summary = "Monthly free lunch on campus for students, run by the RL-Cares team, with social service resources set up on tables."
+who = "Rend Lake students"
+limits = "Held on campus once a month."
+source = "https://rlc.edu/rl-cares"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "TimelyCare virtual health care"
+category = "health"
+summary = "Online health coaching, basic needs help, self-care tools and peer support through TimelyCare, provided by the college."
+who = "Rend Lake students"
+source = "https://rlc.edu/rl-cares"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "BetterMynd self-help and workshops"
+category = "health"
+summary = "Free online self-help resources and free group workshops for mental health, provided to all Rend Lake students."
+who = "Rend Lake students"
+source = "https://rlc.edu/rl-cares"
+checked = 2026-12-31
+found_by = "script"

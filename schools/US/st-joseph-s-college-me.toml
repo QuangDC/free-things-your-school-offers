@@ -10,3 +10,14 @@ who = "Students."
 source = "https://www.sjcme.edu/academics/oncampus/student-resources/academic-center/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Anti-virus software from Help Desk"
+category = "software"
+summary = "Anti-virus software that the college IT Help Desk gives out for computers that use the college network."
+who = "People whose computer needs anti-virus to use the college network"
+how = "Ask the college IT Help Desk for the anti-virus software"
+limits = "The computer must have the authorized anti-virus installed and updated to access the network"
+source = "https://www.sjcme.edu/academics/oncampus/student-resources/"
+checked = 2026-12-31
+found_by = "script"

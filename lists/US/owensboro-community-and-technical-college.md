@@ -1,9 +1,19 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Owensboro Community and Technical College
 
-**3 offers** · [School website](https://owensboro.kctcs.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/owensboro-community-and-technical-college.toml)
+**4 offers** · [School website](https://owensboro.kctcs.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/owensboro-community-and-technical-college.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
+
+## Software and subscriptions · 1
+
+[Microsoft 365](https://owensboro.kctcs.edu/dual-credit/secondary-partner-resources/minimal-computer-requirements.aspx)
+
+Details for each one are under its field below.
+
+## Papers, notes and storage · 1
+
+- **[Microsoft 365](https://owensboro.kctcs.edu/dual-credit/secondary-partner-resources/minimal-computer-requirements.aspx)**: Free license for Microsoft Office 365 applications that KCTCS gives its students. *For: All KCTCS students.* Checked 2026-12-31 ✅ 🤖
 
 ## Help with classes · 1
 

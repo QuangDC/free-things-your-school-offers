@@ -1,19 +1,23 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Marquette University
 
-**4 offers** · [School website](https://www.marquette.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/marquette-university.toml)
+**5 offers** · [School website](https://www.marquette.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/marquette-university.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 1
+## Software and subscriptions · 2
 
-[Microsoft 365](https://www.marquette.edu/its/help/softwarediscounts.shtml)
+[Autodesk software for engineering](https://www.marquette.edu/engineering/coetech/autodesk-software.php), [Microsoft 365](https://www.marquette.edu/its/help/softwarediscounts.shtml)
 
 Details for each one are under its field below.
 
 ## Design, art, film and media · 1
 
 - **[Camera and equipment loans](https://www.marquette.edu/library/resources/equipment/)**: Borrow equipment such as cameras, projectors or calculators. *For: Students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
+
+## Engineering and architecture · 1
+
+- **[Autodesk software for engineering](https://www.marquette.edu/engineering/coetech/autodesk-software.php)**: Free educational access to Autodesk design products for Marquette engineering students. Eligibility must be renewed every year; access is for educational use; Autodesk may ask for extra documents. Create an Autodesk account with your Marquette email and confirm your student status. *For: Marquette Engineering students.* Checked 2026-12-31 ✅ 🤖
 
 ## Papers, notes and storage · 1
 

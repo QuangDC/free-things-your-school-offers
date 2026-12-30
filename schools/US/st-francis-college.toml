@@ -10,3 +10,14 @@ who = "Students."
 source = "https://www.sfc.edu/student-life/cll"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "SFC Resource Pantry (food and essentials)"
+category = "food"
+summary = "Campus pantry in the Student Union where students can get food, personal care items and everyday essentials."
+who = "All St. Francis College students"
+how = "Visit Student Union Room 5206 during posted hours (Mon/Thu 3-5 PM; Tue/Wed/Fri 11 AM-1 PM); other times need an appointment"
+limits = "No proof of financial need needed; stock depends on donations; visits outside posted hours need an appointment"
+source = "https://www.sfc.edu/student-life/sfc-resource-pantry"
+checked = 2026-12-31
+found_by = "script"

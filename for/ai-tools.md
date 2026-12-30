@@ -3,18 +3,21 @@
 
 **Good for:** Explaining, summarising, coding help. Check your course rules first.
 
-66 offers · 63 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+72 offers · 69 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
 - [GitHub Copilot Student](https://docs.github.com/en/copilot/how-tos/copilot-on-github/set-up-copilot/enable-copilot/set-up-for-students): AI coding assistant with unlimited code completions plus a set allowance for chat and agent use.
 - [Camber Student plan](https://education.github.com/pack): An AI agent for data and scientific work.
 
-## United States · 43 schools
+## United States · 48 schools
 
+- **Alvernia University**: [Grammarly Premium](https://www.alvernia.edu/current-students/academic-success-center) 🤖
 - **Arizona State University**: [ChatGPT Edu](https://ai.asu.edu/ai-tools/chatgpt-edu)
+- **Boise State University**: [Boisestate.ai AI platform](https://talk.confluence.boisestate.edu/wiki/spaces/LTS/pages/2821980180/boisestate.ai+FAQs) 🤖
 - **Brigham Young University–Idaho**: [ChatGPT Edu](https://www.byui.edu/ai/tools/chatgpt) 🤖
 - **California Baptist University**: [Grammarly](https://calbaptist.edu/life-at-cbu/student-support-services/writing-center/grammarly) 🤖
+- **California State University, Chico**: [Campus software apps (MS Office, Zoom, ChatGPT Edu)](https://support.csuchico.edu/TDClient/1984/Portal/KB/ArticleDet?ID=115134) 🤖
 - **California State University, Northridge**: [ChatGPT Edu](https://www.csun.edu/it/software-services/chatgpt) 🤖
 - **California State University, Sacramento**: [ChatGPT](https://www.csus.edu/information-resources-technology/ai/ai-enabled-software-and-tools.html) 🤖
 - **California State University, San Marcos**: [ChatGPT Edu](https://www.csusm.edu/iits/iitsforyou/generativeai/chatgpt/index.html) 🤖
@@ -33,6 +36,7 @@
 - **Northern Kentucky University**: [Grammarly](https://servicedesk.nku.edu/TDClient/2436/Portal/KB/Category/20649/Software) 🤖
 - **Norwich University**: [Grammarly](https://guides.norwich.edu/grammarly) 🤖
 - **Ohio State University Agricultural Technical Institute**: [Google Gemini](https://ccs.osu.edu/outreach-and-education/education/ai-and-mental-health) 🤖
+- **Salt Lake Community College**: [Microsoft Copilot AI for students](https://support.slcc.edu/TDClient/105/Portal/KB/Article/5277/An-AI-for-Students-Copilot) 🤖
 - **San Diego State University**: [ChatGPT Edu](https://it.sdsu.edu/services/ai/chatgpt-edu)
 - **San José State University**: [ChatGPT](https://www.sjsu.edu/it/services/applications/chatgpt/index.php)
 - **South Central College**: [Grammarly](https://www.southcentral.edu/my-scc/current-students.html) 🤖
@@ -53,6 +57,7 @@
 - **University of Pittsburgh at Johnstown**: [Claude for Education](https://www.digital.pitt.edu/) 🤖, [Google Gemini](https://www.digital.pitt.edu/) 🤖
 - **Utah Valley University**: [Grammarly](https://www.uvu.edu/euts/software/index.html) 🤖
 - **Wake Forest University**: [Microsoft Copilot](https://is.wfu.edu/software/) 🤖
+- **Wisconsin Lutheran College**: [BoodleBox AI models for all students](https://www.wlc.edu/news/academics/boodlebox.html) 🤖
 - **Yale University**: [Clarity AI platform and other AI tools](https://ai.yale.edu/yales-ai-tools-and-resources/students)
 - **Yavapai College**: [Grammarly](https://www.yc.edu/v6/information-technology-services/) 🤖
 
@@ -66,10 +71,11 @@
 - **Southern Cross University**: [Free Grammarly Premium account](https://www.scu.edu.au/current-students/services-and-support/financial-support/financial-hardship/)
 - **University of Sydney**: [Microsoft Copilot (university version)](http://www.sydney.edu.au/students/it-support/student-it/apps.html)
 
-## United Kingdom · 4 schools
+## United Kingdom · 5 schools
 
 - **Northumbria University**: [Claude for Education access](https://www.northumbria.ac.uk/about-us/news-events/news/results-day-2026/)
 - **University of Kent**: [ChatGPT Edu](https://student.kent.ac.uk/studies/using-generative-ai-in-your-studies/chatgpt-edu-onboarding)
+- **University of Westminster**: [Grammarly Premium](https://www.westminster.ac.uk/current-students/news/hitting-snooze-on-revision-download-grammarly-premium-for-free) 🤖
 - **University of Wolverhampton**: [Microsoft Copilot](https://www.wlv.ac.uk/its/get-your-digital-on/microsoft-365/copilot-chat/) 🤖
 - **University of York**: [Google Gemini](https://www.york.ac.uk/about/ai/education/) 🤖
 

@@ -28,3 +28,12 @@ who = "Students."
 source = "https://www.utpb.edu/life-at-utpb/health-and-wellness/health-services/counseling-psychological-services/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office 365 apps, listed on UTPB's software distribution page as a free student product."
+who = "UTPB students"
+source = "https://www.utpb.edu/university-offices/information-technology/students/software-distribution"
+checked = 2026-12-31
+found_by = "script"

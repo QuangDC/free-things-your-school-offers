@@ -30,3 +30,13 @@ who = "Students."
 source = "https://www.sunyjcc.edu/support/career-services/toolkit"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "BetterMynd online counselling"
+category = "health"
+summary = "Online therapy sessions with licensed counsellors, offered to JCC students at no cost through BetterMynd."
+who = "JCC students"
+how = "Follow the BetterMynd link from the JCC news item."
+source = "https://www.sunyjcc.edu/news-note/suny-jcc-partnering-bettermynd-deliver-free-online-mental-health-counseling-students"
+checked = 2026-12-31
+found_by = "script"

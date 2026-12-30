@@ -47,3 +47,13 @@ who = "Students."
 source = "https://pueblocc.edu/Library/Information"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Online Microsoft Office apps, OneDrive storage and other productivity tools for PCC students at no cost."
+who = "PCC students"
+limits = "Desktop Office can be installed on up to five personal devices, only while enrolled."
+source = "https://pueblocc.edu/IT"
+checked = 2026-12-31
+found_by = "script"

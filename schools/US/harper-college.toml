@@ -10,3 +10,23 @@ who = "Students."
 source = "https://www.harpercollege.edu/academic-support/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Semester loan of Chromebooks"
+category = "hardware"
+summary = "The library lends Chromebooks, graphing calculators and Wi-Fi hotspots for a semester at no cost."
+who = "Students registered in at least one credit class"
+how = "Borrow from the library Semester Loan Technology program with a HarperCard or photo ID."
+limits = "First-come, first-served while supplies last; items are due on the last day of the semester; must return if you withdraw from all credit classes."
+source = "https://www.harpercollege.edu/library/services/semester-loan-technology.php"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Harper gives credit students a complimentary copy of Microsoft Office 365."
+who = "Credit students"
+source = "https://libguides.harpercollege.edu/c.php?g=1200015&p=8776303"
+checked = 2026-12-31
+found_by = "script"

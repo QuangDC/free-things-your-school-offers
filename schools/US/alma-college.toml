@@ -19,3 +19,12 @@ who = "Students."
 source = "https://www.alma.edu/about/offices-services/information-technology-services/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Confidential counselling and therapy"
+category = "health"
+summary = "Free, confidential therapy and consultation services for enrolled students at the Wilcox Health Center."
+who = "All currently enrolled students"
+source = "https://www.alma.edu/wilcox-health-center/"
+checked = 2026-12-31
+found_by = "script"

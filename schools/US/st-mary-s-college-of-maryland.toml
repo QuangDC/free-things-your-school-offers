@@ -10,3 +10,13 @@ who = "Students."
 source = "https://library.smcm.edu/services/borrow-renew-request/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "EndNote citation software"
+category = "software"
+summary = "Citation manager for organizing sources and building bibliographies for papers."
+who = "All St. Mary's College of Maryland students"
+how = "Get it for PC or Mac from the student Portal under the My Academics tab"
+source = "https://libguides.smcm.edu/newstudent"
+checked = 2026-12-31
+found_by = "script"

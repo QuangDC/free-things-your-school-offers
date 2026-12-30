@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Harvard University
 
-**2 offers** · [School website](https://www.harvard.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/harvard-university.toml)
+**3 offers** · [School website](https://www.harvard.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/harvard-university.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -18,3 +18,7 @@ Details for each one are under its field below.
 ## Writing, languages, journalism and humanities · 1
 
 - **[Harvard Museums of Science & Culture](https://hmsc.harvard.edu/visit/)**: Free entry to the university's science and culture museums, and you can bring a guest. One guest per ID. Show your Harvard ID at admission. *For: Current Harvard ID holders.* Also for: Museums, films, sport and fun. Checked 2026-12-30 ✅
+
+## Museums, films, sport and fun · 1
+
+- **[Harvard Film Archive screenings](https://guides.library.harvard.edu/perks)**: Films at the Harvard Film Archive, a division of the Harvard Library, are free for students to watch. Students must check the online calendar for screenings. Check the Harvard Film Archive online calendar for screenings and go to one. *For: Harvard students.* Checked 2026-12-31 ✅ 🤖

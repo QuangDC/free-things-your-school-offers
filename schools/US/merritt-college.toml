@@ -37,3 +37,12 @@ who = "Students."
 source = "https://merritt.edu/campus-life/basic-needs"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Career Center services"
+category = "career"
+summary = "Career planning course, career counselor visits, resume help, job search tools and interview coaching."
+who = "Merritt College students"
+source = "https://merritt.edu/career-center"
+checked = 2026-12-31
+found_by = "script"

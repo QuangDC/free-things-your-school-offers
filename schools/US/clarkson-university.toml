@@ -37,3 +37,14 @@ who = "Students."
 source = "https://www.clarkson.edu/oit"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Office 365 for Education account with OneDrive, Word, Excel, PowerPoint and OneNote."
+who = "Clarkson students and teachers"
+how = "Create the account with your clarkson.edu email, following the Office 365 for Education guide."
+limits = "To store or share OneNote notebooks online, you need a Microsoft account tied to your clarkson.edu email."
+source = "https://bookstack.clarkson.edu/books/general-knowledge-base/page/microsoft-office-365-for-education-create-account"
+checked = 2026-12-31
+found_by = "script"

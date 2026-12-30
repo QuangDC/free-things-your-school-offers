@@ -28,3 +28,13 @@ who = "Students."
 source = "https://jscc.edu/campus-life-services/resources/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office apps such as PowerPoint, Excel, Word and OneDrive, provided to Jackson State students through their student email account."
+who = "Enrolled Jackson State students"
+how = "Use your JSCC student email account to sign in to Microsoft Office."
+source = "https://jscc.edu/campus-life-services/resources/"
+checked = 2026-12-31
+found_by = "script"

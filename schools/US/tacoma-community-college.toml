@@ -28,3 +28,13 @@ who = "Students."
 source = "https://www.tacomacc.edu/academics-programs/academic-support/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "career"
+summary = "Free Microsoft Office Specialist (MOS) certification testing for students, paid for by a campus-funded one-year license. Normally each test costs $125."
+who = "TCC students"
+limits = "License covers up to 500 tests, running January 2026 to January 2027."
+source = "https://www.tacomacc.edu/about/newsroom/_summer2025_spring2026/mos-certification"
+checked = 2026-12-31
+found_by = "script"

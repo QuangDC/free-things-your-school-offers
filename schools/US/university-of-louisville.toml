@@ -50,3 +50,13 @@ who = "Students."
 source = "https://student.louisville.edu/campus-recreation/play/campus-recreation-sport-equipment-availability"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "LinkedIn Learning"
+category = "learning"
+summary = "Online video courses on tech, business, software and creative skills, offered through the university's digital learning center."
+who = "Current UofL students, signed in with their UofL email."
+limits = "Access is for current members of the university. A LinkedIn profile is optional."
+source = "https://louisville.edu/digital-transformation/learn/linkedin-learning/students/students"
+checked = 2026-12-31
+found_by = "script"

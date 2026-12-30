@@ -1,15 +1,19 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Golden West College
 
-**6 offers** · [School website](https://www.goldenwestcollege.edu/index.html) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/golden-west-college.toml)
+**7 offers** · [School website](https://www.goldenwestcollege.edu/index.html) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/golden-west-college.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 1
+## Software and subscriptions · 2
 
-[TimelyCare](https://www.goldenwestcollege.edu/student-health-center/timelycare/index.html)
+[Microsoft 365](https://www.goldenwestcollege.edu/tech-support/index.html), [TimelyCare](https://www.goldenwestcollege.edu/student-health-center/timelycare/index.html)
 
 Details for each one are under its field below.
+
+## Papers, notes and storage · 1
+
+- **[Microsoft 365](https://www.goldenwestcollege.edu/tech-support/index.html)**: A free Office 365 subscription for students, with Word, Excel, PowerPoint and OneNote. *For: Enrolled students at Golden West College.* Checked 2026-12-31 ✅ 🤖
 
 ## Help with classes · 1
 

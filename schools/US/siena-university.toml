@@ -10,3 +10,13 @@ who = "Students."
 source = "https://www.siena.edu/offices/student-life/transportation/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office 365 Education, made available free to the school community through the school's Microsoft agreement."
+who = "The Siena community; the page does not name exact groups"
+how = "Ask the ITS Help Desk or see the Microsoft Office FAQ on the ITS site"
+source = "https://www.siena.edu/offices/its/working-remotely-get-ready/resources-for-students/"
+checked = 2026-12-31
+found_by = "script"

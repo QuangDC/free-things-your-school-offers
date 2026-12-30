@@ -10,3 +10,13 @@ who = "Students and staff."
 source = "https://virtual.yccc.edu/library"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Online therapy (BetterMynd)"
+category = "health"
+summary = "Free private online therapy sessions for York County Community College students through a partnership with BetterMynd."
+who = "Any York County Community College student"
+how = "Access the online therapy sessions through the college's BetterMynd partnership."
+source = "https://virtual.yccc.edu/studentsuccesscommons/counseling"
+checked = 2026-12-31
+found_by = "script"

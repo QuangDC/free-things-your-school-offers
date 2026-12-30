@@ -10,3 +10,22 @@ who = "Students and staff."
 source = "https://www.stkate.edu/life/health-and-wellness"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Laptop, charger and camera loans"
+category = "hardware"
+summary = "St. Kate's lends out laptops, power adapters, cameras and other equipment for students to borrow."
+who = "St. Kate's students (the page does not name a narrower group)"
+source = "https://www.stkate.edu/node/288397"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free software for St. Kate's students: Microsoft Office, Grammarly and Box, available with a St. Kate's email account."
+who = "St. Kate's students with a St. Kate's email"
+how = "Use your St. Kate's email to access the software."
+source = "https://www.stkate.edu/node/288401"
+checked = 2026-12-31
+found_by = "script"

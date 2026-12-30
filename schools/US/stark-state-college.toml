@@ -10,3 +10,12 @@ who = "Students."
 source = "https://www.starkstate.edu/academics/explore-all-programs/tax/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office 365 apps that Stark State gives to its students through the eStudent tech support page."
+who = "Stark State College students"
+source = "https://estudent.starkstate.edu/tech-support/"
+checked = 2026-12-31
+found_by = "script"

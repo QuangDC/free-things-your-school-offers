@@ -10,3 +10,14 @@ who = "Students and staff."
 source = "https://www.umassd.edu/cits/software/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "LinkedIn Learning"
+category = "learning"
+summary = "Free online training videos from LinkedIn Learning, provided by the campus IT group (CITS)."
+who = "Students, faculty and staff of UMass Dartmouth"
+how = "Access LinkedIn Learning via the myUMassD Portal"
+limits = "Only open to the UMass Dartmouth community"
+source = "https://www.umassd.edu/cits/training/"
+checked = 2026-12-31
+found_by = "script"

@@ -19,3 +19,12 @@ who = "Students and staff."
 source = "https://www.nctc.edu/lions/timelycare/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Student Lingo study skills seminars"
+category = "learning"
+summary = "Online study skills workshops and seminars for NCTC students."
+who = "All NCTC students"
+source = "https://www.nctc.edu/lions/career-services/student-resources/"
+checked = 2026-12-31
+found_by = "script"

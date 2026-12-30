@@ -19,3 +19,23 @@ who = "Students."
 source = "https://campuslife.byuh.edu/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Adobe Creative Cloud for students"
+category = "software"
+summary = "Adobe Creative Cloud apps offered to BYUH students for free use with their school email."
+who = "BYUH students with a BYUH email account"
+how = "Sign in with your BYUH email to the Adobe Creative Cloud access listed by BYUH IT"
+source = "https://oit.byuh.edu/student-it-resources"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Canva Premium for students"
+category = "software"
+summary = "Canva Premium account that BYUH provides to students through their BYUH account."
+who = "Current BYUH students"
+how = "Log in to Canva with your BYUH account"
+source = "https://oit.byuh.edu/student-it-resources"
+checked = 2026-12-31
+found_by = "script"

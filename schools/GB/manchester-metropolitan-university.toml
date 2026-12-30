@@ -30,3 +30,13 @@ who = "Students."
 source = "https://www.mmu.ac.uk/library/referencing-and-study-support/types-resources/linkedin-learning"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Adobe Creative Cloud access for MMU students"
+category = "software"
+summary = "Manchester Met is an Adobe Creative Campus, so students can use Adobe Creative Cloud products at no cost."
+who = "Students and staff at Manchester Met"
+how = "Find the Adobe products on the university's IT software pages."
+source = "https://www.mmu.ac.uk/about-us/professional-services/itd/software/adobe"
+checked = 2026-12-31
+found_by = "script"

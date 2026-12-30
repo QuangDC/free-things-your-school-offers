@@ -1,9 +1,19 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Alverno College
 
-**1 offer** · [School website](https://www.alverno.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/alverno-college.toml)
+**2 offers** · [School website](https://www.alverno.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/alverno-college.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
+
+## Software and subscriptions · 1
+
+[Microsoft 365](https://www.alverno.edu/tech-services/student-links)
+
+Details for each one are under its field below.
+
+## Papers, notes and storage · 1
+
+- **[Microsoft 365](https://www.alverno.edu/tech-services/student-links)**: Office 365 Pro Plus desktop apps for students, listed on Alverno's student tech links page. *For: Alverno students.* Checked 2026-12-31 ✅ 🤖
 
 ## Food · 1
 

@@ -19,3 +19,12 @@ who = "Students."
 source = "https://www.midwestern.edu/student-experience/student-services/timelycare"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Learning specialist appointments"
+category = "learning"
+summary = "One-on-one appointments with a Learning Specialist for current students, offered by Midwestern University student services."
+who = "Current Midwestern University students"
+source = "https://www.midwestern.edu/student-experience/student-services/learning-specialists"
+checked = 2026-12-31
+found_by = "script"

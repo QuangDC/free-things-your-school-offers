@@ -1,9 +1,19 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # University of Louisiana at Lafeyette
 
-**2 offers** · [School website](https://louisiana.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/university-of-louisiana-at-lafeyette.toml)
+**3 offers** · [School website](https://louisiana.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/university-of-louisiana-at-lafeyette.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
+
+## Software and subscriptions · 1
+
+[Microsoft 365](https://servicedesk.louisiana.edu/TDClient/277/Portal/KB/Article/20182/Microsoft-365-Software)
+
+Details for each one are under its field below.
+
+## Papers, notes and storage · 1
+
+- **[Microsoft 365](https://servicedesk.louisiana.edu/TDClient/277/Portal/KB/Article/20182/Microsoft-365-Software)**: Microsoft 365 Office apps and online services through the university's Microsoft 365 subscription. Sign in at m365.louisiana.edu to access your Microsoft 365 subscription. *For: UL Lafayette students.* Checked 2026-12-31 ✅ 🤖
 
 ## Help with classes · 1
 

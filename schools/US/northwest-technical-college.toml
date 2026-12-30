@@ -10,3 +10,25 @@ who = "Students."
 source = "https://www.ntcmn.edu/myntc/academic-resources/tutoring/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft 365 online apps, plus a download of Microsoft Office for Windows or Mac, given to NTC students."
+who = "NTC students with an active NTC account"
+how = "Use your NTC account to sign in to Microsoft 365 or download Office."
+limits = "The downloaded Office is free only while the NTC account remains active."
+source = "https://www.ntcmn.edu/offices/its/software-services/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "NTC Market free food and goods"
+category = "food"
+summary = "Donated food, personal care items and gently used clothing that students can take from the NTC Market."
+who = "Any current NTC student"
+how = "Stop by the Student Success Center and ask."
+limits = "Access depends on what is donated."
+source = "https://www.ntcmn.edu/myntc/support-services/ntc-market/"
+checked = 2026-12-31
+found_by = "script"

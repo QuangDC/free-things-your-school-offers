@@ -19,3 +19,13 @@ who = "Students."
 source = "https://www.hull.ac.uk/life-at-hull/our-campus/library"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "IBM SPSS Statistics download"
+category = "software"
+summary = "IBM SPSS Statistics, a data analysis program, free to download for Windows, macOS and Linux."
+who = "Students and staff at the University of Hull"
+how = "Search for IBM SPSS on the university Support Portal and sign in to download it."
+source = "https://libguides.hull.ac.uk/dataanalysis/SPSS"
+checked = 2026-12-31
+found_by = "script"

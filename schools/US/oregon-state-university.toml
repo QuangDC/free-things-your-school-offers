@@ -40,3 +40,14 @@ who = "Students."
 source = "https://basicneeds.oregonstate.edu/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft Azure Dev Tools for Teaching"
+category = "software"
+summary = "Microsoft software package for students, offered through the university's software list."
+who = "Enrolled OSU students"
+how = "Log in to the Azure Dev Tools for Teaching portal with your OSU account."
+limits = "Non-commercial use only."
+source = "https://technology.oregonstate.edu/software/microsoft-azure-dev-tools-teaching"
+checked = 2026-12-31
+found_by = "script"

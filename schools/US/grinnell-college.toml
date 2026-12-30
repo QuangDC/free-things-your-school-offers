@@ -10,3 +10,13 @@ who = "Students and staff."
 source = "https://www.grinnell.edu/about/leadership/offices-services/its/access-linkedin-learning"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft 365 apps such as Word, Excel and PowerPoint, which Grinnell IT says students can use at no charge."
+who = "Grinnell College students"
+how = "Sign in with your Grinnell account to use the Microsoft 365 apps."
+source = "https://www.grinnell.edu/news/your-top-tech-questions-answered"
+checked = 2026-12-31
+found_by = "script"

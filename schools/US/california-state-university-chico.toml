@@ -37,3 +37,13 @@ who = "Students."
 source = "https://library.csuchico.edu/innovation-lab"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Campus software apps (MS Office, Zoom, ChatGPT Edu)"
+category = "software"
+summary = "Chico State gives enrolled students several campus software apps, including MS Office, ChatGPT Edu and Zoom."
+who = "Enrolled Chico State students"
+limits = "Availability may vary based on academic program."
+source = "https://support.csuchico.edu/TDClient/1984/Portal/KB/ArticleDet?ID=115134"
+checked = 2026-12-31
+found_by = "script"

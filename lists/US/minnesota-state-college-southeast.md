@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Minnesota State College Southeast
 
-**3 offers** · [School website](https://www.southeastmn.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/minnesota-state-college-southeast.toml)
+**4 offers** · [School website](https://www.southeastmn.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/minnesota-state-college-southeast.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -22,3 +22,7 @@ Details for each one are under its field below.
 ## Getting around · 1
 
 - **[Bus, shuttle or transit rides](https://www.southeastmn.edu/current-students/basic-needs/transportation/)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
+
+## Food · 1
+
+- **[Campus food pantries (Winona and Red Wing)](https://www.southeastmn.edu/current-students/basic-needs/food/)**: Free food pantries on both Southeast campuses where enrolled students who need extra food can shop. Registration once per academic year (and once in summer); up to three visits per week; open only when classes are in session. Complete a short registration form, then visit the pantry in Winona (Student Commons) or Red Wing (Room 313). *For: Enrolled students who need supplemental food.* Checked 2026-12-31 ✅ 🤖

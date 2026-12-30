@@ -19,3 +19,14 @@ who = "Students."
 source = "https://windward.hawaii.edu/services-for-students/tutoring/tutor-com/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office apps (Word, Excel, PowerPoint) that students can install on their own devices."
+who = "Windward CC students"
+how = "Install Office on your own devices; Ka Piko Student Tech Support can help with setup."
+limits = "Up to five personal devices."
+source = "https://windward.hawaii.edu/services-for-students/tutoring/ka-piko/student-tech-support/"
+checked = 2026-12-31
+found_by = "script"

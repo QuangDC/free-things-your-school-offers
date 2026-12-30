@@ -19,3 +19,14 @@ who = "Students."
 source = "https://www.stevenscollege.edu/student-support/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office (latest version) that students can download from the college for free once classes start."
+who = "Students at Thaddeus Stevens College of Technology after they start classes"
+how = "Download it from the college once you start classes."
+limits = "Only available after the student starts classes. Listed as optional."
+source = "https://www.stevenscollege.edu/admissions/accepted-students/academics/"
+checked = 2026-12-31
+found_by = "script"

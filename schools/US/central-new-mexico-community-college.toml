@@ -10,3 +10,23 @@ who = "Students."
 source = "https://www.cnm.edu/depts/dean-of-students/wellness-cnm"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Tutoring and computer labs"
+category = "learning"
+summary = "Free tutoring, in person and online, plus computer labs at CNM."
+who = "CNM students (the page also says the community)"
+limits = "Hours vary by campus; South Valley Campus does not offer tutoring"
+source = "https://www.cnm.edu/depts/the-learning-and-computer-center-tlcc"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Software access at Studio G"
+category = "software"
+summary = "Studio G membership gives free software access, including 3D modeling and 3D printing."
+who = "Current CNM students and recent CNM alumni"
+limits = "Limited to current CNM students and recent alumni"
+source = "https://www.cnm.edu/depts/business-development/studio-g"
+checked = 2026-12-31
+found_by = "script"

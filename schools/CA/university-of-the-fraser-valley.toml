@@ -19,3 +19,14 @@ who = "Students."
 source = "https://www.ufv.ca/student-experience-office/wellness-programs/ufv-food-pantry/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Campus shuttlebus"
+category = "transport"
+summary = "The Student Union runs a free shuttlebus between the Abbotsford and Chilliwack campuses."
+who = "UFV students"
+how = "Board with your UFV student ID card."
+limits = "Students use their UFV student ID card to board"
+source = "https://www.ufv.ca/current-students/campus-services/"
+checked = 2026-12-31
+found_by = "script"

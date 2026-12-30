@@ -40,3 +40,12 @@ who = "Students."
 source = "https://www.pdx.edu/trio-student-support-services/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Student Lingo study resource"
+category = "learning"
+summary = "Free academic success resource with study help and student success workshops."
+who = "All PSU students"
+source = "https://www.pdx.edu/student-academic-support-services/student-lingo"
+checked = 2026-12-31
+found_by = "script"

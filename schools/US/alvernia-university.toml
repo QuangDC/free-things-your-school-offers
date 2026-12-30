@@ -10,3 +10,24 @@ who = "Students."
 source = "https://www.alvernia.edu/current-students/solar-culture-care/alvernia-university-career-closet"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Grammarly Premium"
+category = "software"
+summary = "Grammarly Premium writing and grammar checker, provided free by Alvernia to its students."
+who = "Alvernia students with an active Alvernia email"
+how = "Log in to Grammarly with your alvernia.edu email address"
+limits = "Needs an active Alvernia email"
+source = "https://www.alvernia.edu/current-students/academic-success-center"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Alvernia's Academic Success Center offers tutoring at no cost, in person or online."
+who = "Alvernia students"
+how = "Contact the Academic Success Center"
+source = "https://www.alvernia.edu/current-students/academic-success-center"
+checked = 2026-12-31
+found_by = "script"

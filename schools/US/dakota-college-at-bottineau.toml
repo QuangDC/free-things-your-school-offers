@@ -10,3 +10,22 @@ who = "Students."
 source = "https://www.dakotacollege.edu/student-life/computer-services/microsoft-office-365"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Mental health counseling"
+category = "health"
+summary = "Mental health counseling services run by the college for its students."
+who = "DCB students"
+source = "https://www.dakotacollege.edu/student-life/counseling"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Academic support and online tutoring"
+category = "learning"
+summary = "Free academic support through the library, plus NetTutor online tutoring for DCB classes."
+who = "All DCB students"
+how = "Get help through the library in Thatcher Hall."
+source = "https://www.dakotacollege.edu/student-life/academic-center-excellence/library"
+checked = 2026-12-31
+found_by = "script"

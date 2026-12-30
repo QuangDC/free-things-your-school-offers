@@ -19,3 +19,12 @@ who = "Students."
 source = "https://www.bcit.ca/learning-commons/peer-tutoring/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft software for BCIT students"
+category = "software"
+summary = "BCIT gives students free access to Microsoft software. The page names Windows 11 as one example."
+who = "BCIT students"
+source = "https://www.bcit.ca/it-services/for-students/student-discounts/"
+checked = 2026-12-31
+found_by = "script"

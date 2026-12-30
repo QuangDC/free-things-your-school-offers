@@ -1,9 +1,19 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Santa Monica College
 
-**2 offers** · [School website](https://www.smc.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/santa-monica-college.toml)
+**3 offers** · [School website](https://www.smc.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/santa-monica-college.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
+
+## Software and subscriptions · 1
+
+[Azure for Education software downloads](https://www.smc.edu/academics/academic-departments/csis/free-software.php)
+
+Details for each one are under its field below.
+
+## Computing and IT · 1
+
+- **[Azure for Education software downloads](https://www.smc.edu/academics/academic-departments/csis/free-software.php)**: Free downloads of many popular programs, operating systems and programming tools, offered through the CSIS department's Azure for Education program. Ask your faculty member how to access the Azure for Education program through CSIS. *For: SMC students in the CSIS program; ask the faculty member for access details.* Also for: Papers, notes and storage. Checked 2026-12-31 ❔ 🤖
 
 ## Laptops and equipment to borrow · 1
 

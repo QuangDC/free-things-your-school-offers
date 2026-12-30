@@ -19,3 +19,14 @@ who = "Students."
 source = "https://www.dccc.edu/student-support-services/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Confidential counseling (AllOne Health)"
+category = "health"
+summary = "Short-term confidential counseling with licensed mental health clinicians, provided through a partnership with AllOne Health."
+who = "DCCC students; the no-cost support also covers household members"
+how = "Log in to delaGATE, then go to Students, Student Services, and Counseling Services."
+limits = "Short-term counseling; access details are in delaGATE."
+source = "https://www.dccc.edu/student-support-services/counseling-services/"
+checked = 2026-12-31
+found_by = "script"

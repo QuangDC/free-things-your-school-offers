@@ -19,3 +19,14 @@ who = "Students."
 source = "https://www.berkshirecc.edu/about-bcc/map-directions-transportation/index.php"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office 365 that students can download and install on a PC, licensed through the college."
+who = "Students with a BCC email account (also faculty and most staff)"
+how = "Install Office 365 from the college's install guide, then sign in with your BCC email and password."
+limits = "You must sign in with your BCC email; some returning accounts may need the license fixed."
+source = "https://www.berkshirecc.edu/knowledge/microsoft-office/download-and-install-office-365-pc.php"
+checked = 2026-12-31
+found_by = "script"

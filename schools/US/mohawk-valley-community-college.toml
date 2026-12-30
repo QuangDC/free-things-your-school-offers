@@ -10,3 +10,14 @@ who = "Students."
 source = "https://www.mvcc.edu/student-success/tutor.php"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Campus Cupboard food and supplies (Rome)"
+category = "food"
+summary = "Free meals, snacks, take-home food, hygiene items and school supplies at the Rome campus food pantry."
+who = "Students in need at the Rome campus."
+how = "Walk in or call to schedule an appointment. Room PC102A, Library Wing, Rome Campus."
+limits = "Open when the Rome Campus is open. Serves students in need."
+source = "https://mvcc.edu/c3/daily-living-needs.php"
+checked = 2026-12-31
+found_by = "script"

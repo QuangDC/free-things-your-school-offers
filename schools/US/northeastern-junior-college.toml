@@ -28,3 +28,14 @@ who = "Students."
 source = "https://www.njc.edu/it/frequently-asked-technology-questions"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "AcademicLiveCare virtual health visits"
+category = "health"
+summary = "Free virtual doctor, therapy, psychiatry and nutritionist visits through the AcademicLiveCare service."
+who = "NJC students"
+how = "Use the AcademicLiveCare app or service"
+limits = "Only for NJC students; the pharmacy access on the same service is a discount, not free."
+source = "https://www.njc.edu/student-success-center/mental-health-resources"
+checked = 2026-12-31
+found_by = "script"

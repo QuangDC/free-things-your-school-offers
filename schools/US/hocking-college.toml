@@ -10,3 +10,13 @@ who = "Students."
 source = "https://www.hocking.edu/academic-support"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "A free Office 365 Education plan for students, with desktop Word, Excel and PowerPoint and 1TB of OneDrive storage."
+who = "Active Hocking College students"
+limits = "The plan ends when enrollment ends."
+source = "https://www.hocking.edu/the-computer-helpdesk"
+checked = 2026-12-31
+found_by = "script"

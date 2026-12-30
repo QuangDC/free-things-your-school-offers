@@ -37,3 +37,13 @@ who = "Students."
 source = "https://www.owens.edu/student-support-campus-life/student-services/counseling/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Full Microsoft Office suite that Owens students can install on their own devices."
+who = "Owens students"
+limits = "Installs on up to five personal computers plus mobile devices."
+source = "https://www.owens.edu/office365/"
+checked = 2026-12-31
+found_by = "script"

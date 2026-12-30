@@ -37,3 +37,13 @@ who = "Students."
 source = "https://www.ric.edu/student-life/live-campus"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Desktop Microsoft Office Suite, available through the college's Microsoft Campus Agreement."
+who = "Rhode Island College students (faculty and staff also listed)."
+limits = "Installs on up to 5 machines."
+source = "https://our.ric.edu/department-directory/help-center/microsoft-campus-agreement"
+checked = 2026-12-31
+found_by = "script"

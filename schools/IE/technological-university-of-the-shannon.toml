@@ -19,3 +19,14 @@ who = "Students."
 source = "https://tus.ie/smarter-travel/moylish-coonagh-shuttle-bus/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Sexual health and contraception clinic"
+category = "health"
+summary = "Nurse-led sexual health, contraception and health promotion service at the TUS Midlands on-campus clinics."
+who = "TUS students who self-refer to the TUS Midlands clinic"
+how = "Self-referral to the on-campus clinic."
+limits = "Students only, through self-referral. Source article is from 2022, so check current details."
+source = "https://tus.ie/news/tus-midlands-launches-free-student-sexual-health-service/"
+checked = 2026-12-31
+found_by = "script"

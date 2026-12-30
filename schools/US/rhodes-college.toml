@@ -19,3 +19,12 @@ who = "Students."
 source = "https://sites.rhodes.edu/careerservices/information-students/rhodes-career-closet"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Peer tutoring"
+category = "learning"
+summary = "Peer tutoring run by Rhodes' academic and learning resources office for students."
+who = "Rhodes students"
+source = "https://sites.rhodes.edu/academic-and-learning-resources/campus-support-services/peer-tutoring"
+checked = 2026-12-31
+found_by = "script"

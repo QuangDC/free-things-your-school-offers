@@ -28,3 +28,14 @@ who = "Students."
 source = "https://www.southeastmn.edu/current-students/academic-support-center/tutoring-services/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Campus food pantries (Winona and Red Wing)"
+category = "food"
+summary = "Free food pantries on both Southeast campuses where enrolled students who need extra food can shop."
+who = "Enrolled students who need supplemental food"
+how = "Complete a short registration form, then visit the pantry in Winona (Student Commons) or Red Wing (Room 313)."
+limits = "Registration once per academic year (and once in summer); up to three visits per week; open only when classes are in session."
+source = "https://www.southeastmn.edu/current-students/basic-needs/food/"
+checked = 2026-12-31
+found_by = "script"

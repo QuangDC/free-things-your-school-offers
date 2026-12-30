@@ -10,3 +10,13 @@ who = "Students."
 source = "https://www.millersville.edu/onlineprograms/current-students/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Campus Cupboard free groceries at The HUB"
+category = "food"
+summary = "A campus pantry at The HUB that gives free groceries and hygiene products to students who need them."
+who = "Millersville students in need"
+how = "Go to The HUB on campus during weekday opening hours."
+source = "https://www.millersville.edu/sa/student-resources/dining-resources.php"
+checked = 2026-12-31
+found_by = "script"

@@ -37,3 +37,12 @@ who = "Students and staff."
 source = "https://www.york.ac.uk/about/ai/education/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "York has paid for Microsoft 365, so students can get a free copy of the Office apps for their own computer."
+who = "York students"
+source = "https://www.york.ac.uk/students/news/2024/new-device/"
+checked = 2026-12-31
+found_by = "script"

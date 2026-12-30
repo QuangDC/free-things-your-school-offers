@@ -28,3 +28,13 @@ who = "Students."
 source = "https://library.daytonastate.edu/c.php?g=1263773"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Office 365 download for students who do not already have Word, Excel and PowerPoint."
+who = "Daytona State College students"
+limits = "Only if you do not already have Microsoft Word, Excel and PowerPoint"
+source = "https://library.daytonastate.edu/DSCBasics/StudentLife"
+checked = 2026-12-31
+found_by = "script"

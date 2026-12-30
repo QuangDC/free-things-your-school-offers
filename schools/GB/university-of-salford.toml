@@ -47,3 +47,13 @@ who = "Students."
 source = "https://www.salford.ac.uk/contact-us/student-support-teams"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "career"
+summary = "Free Microsoft Office Specialist certification, with free GMetrix practice software for exam preparation."
+who = "Current University of Salford students and staff"
+limits = "Score at least 70% in a GMetrix practice exam before booking. GMetrix runs on Windows only; library computers use AppsAnywhere."
+source = "https://www.salford.ac.uk/library/skills-for-learning/it-skills/microsoft-office-specialist"
+checked = 2026-12-31
+found_by = "script"

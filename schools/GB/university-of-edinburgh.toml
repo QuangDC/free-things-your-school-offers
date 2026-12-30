@@ -51,3 +51,13 @@ how = "Pick up at campus locations or request home delivery through the period p
 limits = "None stated on the overview page."
 source = "https://www.ed.ac.uk/students/finance/cost-of-living-help/free-services-and-discounts-for-students"
 checked = 2026-12-30
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Full Microsoft Office software, including Word, Excel and PowerPoint, free for enrolled students."
+who = "Current University of Edinburgh students"
+limits = "Can be installed on up to five devices for the whole time you are a student."
+source = "https://information-services.ed.ac.uk/help-consultancy/is-skills/programmes-courses-and-toolkits/tailored-courses-and-presentations/making-the-most-of-it"
+checked = 2026-12-31
+found_by = "script"

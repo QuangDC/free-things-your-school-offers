@@ -19,3 +19,13 @@ who = "Students."
 source = "https://www.noc.edu/it/loaner-laptop-program/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office desktop apps offered through the college's IT resources page."
+who = "Current NOC students"
+limits = "Only current NOC students qualify."
+source = "https://www.noc.edu/it/it-resources/"
+checked = 2026-12-31
+found_by = "script"

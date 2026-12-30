@@ -19,3 +19,23 @@ who = "Students and staff."
 source = "https://answers.sc4.edu/faq/355009"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office applications for SC4 students, usable in a web browser or installed on a computer."
+who = "SC4 students"
+how = "Use the Office apps in a web browser or install them on a computer. Sign in through the SC4 Portal."
+source = "https://sc4.edu/support-services/tools-and-technology/office-365/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "OneDrive cloud storage"
+category = "storage"
+summary = "Free Microsoft OneDrive cloud storage for SC4 students."
+who = "SC4 students"
+limits = "Up to 1 TB"
+source = "https://sc4.edu/support-services/tools-and-technology/office-365/"
+checked = 2026-12-31
+found_by = "script"

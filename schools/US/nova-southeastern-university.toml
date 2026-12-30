@@ -28,3 +28,24 @@ who = "Students."
 source = "https://www.nova.edu/tutoring-testing/index.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "LinkedIn Learning"
+category = "learning"
+summary = "Online video courses on software and career skills, given free through the Alvin Sherman Library."
+who = "Current NSU students, plus library cardholders aged 16 and over"
+how = "Log in with your SharkLink ID or an Alvin Sherman Library card"
+limits = "Needs a SharkLink ID or library card. Linking a personal LinkedIn account is optional."
+source = "https://libguides.nova.edu/LinkedIn"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Fusion with JAWS and ZoomText"
+category = "software"
+summary = "Screen reader and magnification software for students who need help with vision, reading or speech."
+who = "NSU students who need vision, reading or speech access support"
+limits = "Annual license good until 12/31/2026. Meant for personal computers."
+source = "https://www.nova.edu/it-help/"
+checked = 2026-12-31
+found_by = "script"

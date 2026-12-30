@@ -28,3 +28,14 @@ who = "Students."
 source = "https://libraries.santarosa.edu/computers"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free browser versions of Microsoft Office apps such as Word and Excel for enrolled SRJC students."
+who = "Currently enrolled SRJC students with an active BearCubs email account"
+how = "Request a BearCubs email account, then sign up at Microsoft Education with that address."
+limits = "Web browser only; free desktop apps are only on campus computers. Home desktop install costs $4.99/month."
+source = "https://it.santarosa.edu/o365-students"
+checked = 2026-12-31
+found_by = "script"

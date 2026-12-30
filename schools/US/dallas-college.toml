@@ -58,3 +58,23 @@ who = "Students."
 source = "https://www.dallascollege.edu/resources/basic-needs/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft and LinkedIn Learning courses"
+category = "learning"
+summary = "Free online courses and certificates in AI, technology and business skills from Microsoft and LinkedIn Learning."
+who = "Dallas College learners using its online training page (eligibility not stated on the page)"
+source = "https://www.dallascollege.edu/online-learning/career-training/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Campus food pantries"
+category = "food"
+summary = "On-campus food pantries that offer free snacks, meals and other supplies to students."
+who = "Dallas College students"
+how = "Visit a campus food pantry on a day it is open."
+limits = "Pantries only give out food when they are open. Community members use it only on special days."
+source = "https://www.dallascollege.edu/resources/food-pantries/"
+checked = 2026-12-31
+found_by = "script"

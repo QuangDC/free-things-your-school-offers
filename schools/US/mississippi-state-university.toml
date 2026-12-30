@@ -48,3 +48,12 @@ who = "Students."
 source = "https://www.saffairs.msstate.edu/student-resources"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "LinkedIn Learning"
+category = "learning"
+summary = "Online course library for business, technology, creative skills and certification prep, linked to Canvas."
+who = "Current MSU students, faculty and staff with an MSU NetID login"
+source = "https://www.linkedinlearning.msstate.edu/"
+checked = 2026-12-31
+found_by = "script"

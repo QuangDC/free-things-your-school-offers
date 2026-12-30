@@ -28,3 +28,13 @@ who = "Students."
 source = "https://library.rpcc.edu/services/user-services"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft 365 apps (Word, Excel, PowerPoint and more) that RPCC gives to students at no cost."
+who = "RPCC students"
+limits = "Free for up to 5 devices."
+source = "https://www.rpcc.edu/campus-email"
+checked = 2026-12-31
+found_by = "script"

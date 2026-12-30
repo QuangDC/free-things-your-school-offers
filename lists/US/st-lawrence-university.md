@@ -1,13 +1,13 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # St. Lawrence University
 
-**5 offers** · [School website](https://www.stlawu.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/st-lawrence-university.toml)
+**6 offers** · [School website](https://www.stlawu.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/st-lawrence-university.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 3
+## Software and subscriptions · 4
 
-[New York Times](https://library.stlawu.edu/guide/newspapers), [Wall Street Journal](https://library.stlawu.edu/guide/newspapers), [Washington Post](https://library.stlawu.edu/guide/newspapers)
+[Microsoft 365](https://www.stlawu.edu/article/install-microsoft-office-365-applications-your-computer), [New York Times](https://library.stlawu.edu/guide/newspapers), [Wall Street Journal](https://library.stlawu.edu/guide/newspapers), [Washington Post](https://library.stlawu.edu/guide/newspapers)
 
 Details for each one are under its field below.
 
@@ -23,6 +23,10 @@ Details for each one are under its field below.
 
 - **[New York Times](https://library.stlawu.edu/guide/newspapers)**: Digital access to the New York Times. *For: Students and staff.* Checked 2026-12-30 ❔ 🤖
 - **[Washington Post](https://library.stlawu.edu/guide/newspapers)**: Digital access to the Washington Post. *For: Students and staff.* Checked 2026-12-30 ❔ 🤖
+
+## Papers, notes and storage · 1
+
+- **[Microsoft 365](https://www.stlawu.edu/article/install-microsoft-office-365-applications-your-computer)**: Word, PowerPoint, Excel and other Office 365 apps. They can be installed on a personal computer or used on the web. Follow the school's Office 365 install guide. *For: Current St. Lawrence University students.* Checked 2026-12-31 ✅ 🤖
 
 ## Laptops and equipment to borrow · 1
 

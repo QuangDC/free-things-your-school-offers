@@ -21,3 +21,14 @@ how = "Submit a ticket to the ETS service desk online, by email or at the walk-u
 limits = "The list was published for fall 2025, so confirm that a title is still offered."
 source = "https://technology.howard.edu/articles/unlock-your-free-tech-tools-today"
 checked = 2026-12-30
+
+[[offers]]
+name = "Coursera premium access for Howard students"
+category = "learning"
+summary = "Free premium access to Howard-developed Coursera courses and Specializations, with completion certificates."
+who = "Current Howard University students, faculty and staff, logging in through the Howard portal on Coursera"
+how = "Log in to Coursera through the Howard University portal with Howard credentials"
+limits = "Certificates are not university credit and do not appear on a Howard transcript. Help via Coursera Help Center or oai@howard.edu."
+source = "https://provost.howard.edu/oai/coursera-hu"
+checked = 2026-12-31
+found_by = "script"

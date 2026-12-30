@@ -19,3 +19,14 @@ who = "Students."
 source = "https://libguides.longwood.edu/home/borrowing"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Word, Excel, Outlook, PowerPoint and OneNote, usable online or as downloads."
+who = "Current Longwood students"
+how = "Available through the Longwood student resources software section"
+limits = "Available to current students only; access removed upon graduation."
+source = "https://www.longwood.edu/usersupport/student-resources/"
+checked = 2026-12-31
+found_by = "script"

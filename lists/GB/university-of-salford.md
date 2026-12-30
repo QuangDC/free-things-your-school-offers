@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # University of Salford
 
-**5 offers** · [School website](https://www.salford.ac.uk) · [All schools in United Kingdom](../GB.md) · [Edit this school](../../schools/GB/university-of-salford.toml)
+**6 offers** · [School website](https://www.salford.ac.uk) · [All schools in United Kingdom](../GB.md) · [Edit this school](../../schools/GB/university-of-salford.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -14,6 +14,10 @@ Details for each one are under its field below.
 ## Business, economics and marketing · 1
 
 - **[LinkedIn Learning](https://www.salford.ac.uk/skills/support/linkedin-learning)**: Online video courses on business, software and creative skills. *For: Students and staff.* Also for: Help with classes, Finding a job. Checked 2026-12-30 ✅ 🤖
+
+## Papers, notes and storage · 1
+
+- **[Microsoft 365](https://www.salford.ac.uk/library/skills-for-learning/it-skills/microsoft-office-specialist)**: Free Microsoft Office Specialist certification, with free GMetrix practice software for exam preparation. Score at least 70% in a GMetrix practice exam before booking. GMetrix runs on Windows only; library computers use AppsAnywhere. *For: Current University of Salford students and staff.* Also for: Finding a job. Checked 2026-12-31 ✅ 🤖
 
 ## Laptops and equipment to borrow · 1
 

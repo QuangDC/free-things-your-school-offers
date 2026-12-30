@@ -37,3 +37,22 @@ who = "Students."
 source = "https://www.nr.edu/here4u/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office 365 ProPlus desktop suite that students can download for free from the college online tips page."
+who = "Online students at New River Community College, per the NRCC Online tips page"
+source = "https://www.nr.edu/online/onlinetips.php"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Library printing for course work"
+category = "printing"
+summary = "Students can print from library computers for course assignments without paying."
+who = "NRCC students printing for course-related assignments"
+how = "Print from the computers in the library for course assignments."
+source = "https://www.nr.edu/library/services.php"
+checked = 2026-12-31
+found_by = "script"

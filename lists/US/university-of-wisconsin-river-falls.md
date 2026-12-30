@@ -1,9 +1,23 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # University of Wisconsin-River Falls
 
-**2 offers** · [School website](https://www.uwrf.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/university-of-wisconsin-river-falls.toml)
+**4 offers** · [School website](https://www.uwrf.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/university-of-wisconsin-river-falls.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
+
+## Software and subscriptions · 2
+
+[Adobe Express Premium](https://technology.uwrf.edu/TDClient/1979/Portal/KB/Article/148421/Students-Welcome-to-UWRF-a-technology-overview), [LinkedIn Learning](https://technology.uwrf.edu/TDClient/1979/Portal/KB/Article/83882/LinkedIn-Learning)
+
+Details for each one are under its field below.
+
+## Design, art, film and media · 1
+
+- **[Adobe Express Premium](https://technology.uwrf.edu/TDClient/1979/Portal/KB/Article/148421/Students-Welcome-to-UWRF-a-technology-overview)**: Adobe Express Premium for creating and editing content, listed by UWRF as a core free application. Use the list of free applications in the UWRF technology overview for students. *For: UWRF students.* Checked 2026-12-31 ❔ 🤖
+
+## Business, economics and marketing · 1
+
+- **[LinkedIn Learning](https://technology.uwrf.edu/TDClient/1979/Portal/KB/Article/83882/LinkedIn-Learning)**: Online videos, courses and practice exercises from LinkedIn Learning. Log in through the UWRF portal with your Falcon Account. *For: Current UWRF students.* Also for: Help with classes, Finding a job. Checked 2026-12-31 ✅ 🤖
 
 ## Help with classes · 1
 

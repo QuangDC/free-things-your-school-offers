@@ -69,3 +69,14 @@ who = "Students."
 source = "https://www.mdc.edu/padron/student-life.aspx"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office apps for enrolled MDC students, with browser apps and OneDrive storage."
+who = "MDC students enrolled in at least one credit"
+how = "Sign in at myoffice.mdc.edu with your MyMDC student email."
+limits = "Desktop apps are Office 2016; cloud apps are browser and device based."
+source = "https://www.mdc.edu/remote-learning-students/tools-and-resources/free-resources-and-digital-materials/"
+checked = 2026-12-31
+found_by = "script"

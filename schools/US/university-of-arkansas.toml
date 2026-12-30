@@ -41,3 +41,12 @@ how = "Board a Razorback Transit bus, or use the Safe Ride Program at night."
 limits = "Safe Ride is for late-night trips home."
 source = "https://librariesblog.uark.edu/free-resources-at-the-university-of-arkansas-i-wish-i-knew-about-as-a-freshman/"
 checked = 2026-12-30
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft 365 apps such as Word, Excel, PowerPoint, Outlook and OneDrive, plus online apps."
+who = "Students, faculty and staff with a university account"
+source = "https://its.uark.edu/software/"
+checked = 2026-12-31
+found_by = "script"

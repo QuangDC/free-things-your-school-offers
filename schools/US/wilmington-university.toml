@@ -19,3 +19,13 @@ who = "Students."
 source = "https://www.wilmu.edu/ssc/tutoring.aspx"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Adobe Creative Suite and SPSS virtual lab"
+category = "software"
+summary = "Remote virtual computer with Adobe Creative Suite and SPSS, used without buying or installing them yourself."
+who = "Active Wilmington University students"
+limits = "Use is tied to being an enrolled student through the university."
+source = "https://www.wilmu.edu/techres/online-software-access-for-students.aspx"
+checked = 2026-12-31
+found_by = "script"

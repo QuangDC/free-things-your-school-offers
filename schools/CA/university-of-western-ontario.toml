@@ -10,3 +10,13 @@ who = "Students and staff."
 source = "https://wts.uwo.ca/microsoft-365/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "MATLAB for personal computers"
+category = "software"
+summary = "MATLAB site licence that eligible Western students can install on their personal computers."
+who = "Eligible undergraduate and graduate students"
+limits = "The licence covers personal computers."
+source = "https://ssts.uwo.ca/students/software-for-students.html"
+checked = 2026-12-31
+found_by = "script"

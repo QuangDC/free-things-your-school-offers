@@ -28,3 +28,13 @@ who = "Students."
 source = "https://www.mccc.edu/student_services_tutoring.shtml"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Counselling for enrolled students"
+category = "health"
+summary = "On-campus counselling and wellness center offering mental health sessions with licensed staff and supervised interns."
+who = "Enrolled students at MCCC"
+limits = "Only enrolled students; West Windsor and James Kerney campuses have set hours."
+source = "https://www.mccc.edu/student_services_counseling.shtml"
+checked = 2026-12-31
+found_by = "script"

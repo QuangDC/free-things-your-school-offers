@@ -10,3 +10,14 @@ who = "Students."
 source = "https://www.vanderbilt.edu/student-life/health-safety/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft Windows upgrade (student benefit)"
+category = "software"
+summary = "Vanderbilt licenses every student for a Microsoft Windows upgrade through its Microsoft Student Use Benefit program."
+who = "Vanderbilt students"
+how = "Get it from the Vanderbilt Software Store with your VUnet ID and password."
+limits = "If you leave without graduating, or if Vanderbilt does not renew its agreement, you must remove the software from your computer."
+source = "https://it.vanderbilt.edu/software-store"
+checked = 2026-12-31
+found_by = "script"

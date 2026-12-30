@@ -46,3 +46,23 @@ who = "Students."
 source = "https://www.saic.edu/capx/career-resources"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Writing tutorials"
+category = "learning"
+summary = "The Writing Center offers free fifty-minute writing tutorials with tutors who help with prompts, arguments and citations."
+who = "SAIC degree-seeking and currently enrolled students."
+how = "Book through the Writing Center (writingcenter@saic.edu or 312.499.4138); tutorials are in person or online."
+limits = "Tutors help students solve problems themselves rather than editing papers."
+source = "https://www.saic.edu/writing-center"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Food pantry"
+category = "food"
+summary = "SAIC's Food Pantry gives prepackaged bags of nonperishable groceries to students who struggle to get food."
+who = "Current SAIC students facing a financial emergency or ongoing financial constraints."
+source = "https://www.saic.edu/life-saic/mind-body/supporting-students/getting-and-giving-help"
+checked = 2026-12-31
+found_by = "script"

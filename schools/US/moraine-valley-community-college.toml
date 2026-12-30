@@ -28,3 +28,13 @@ who = "Students."
 source = "https://www.morainevalley.edu/student-resources/counseling/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office 365 apps that Moraine Valley students can open in a web browser."
+who = "Moraine Valley students with student email"
+how = "Log in to student email and open the app menu in the top left corner."
+source = "https://searchtips.lib.morainevalley.edu/free-office-365/"
+checked = 2026-12-31
+found_by = "script"

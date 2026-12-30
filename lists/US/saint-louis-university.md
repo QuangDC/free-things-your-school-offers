@@ -1,13 +1,13 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Saint Louis University
 
-**5 offers** · [School website](https://www.slu.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/saint-louis-university.toml)
+**6 offers** · [School website](https://www.slu.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/saint-louis-university.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 3
+## Software and subscriptions · 4
 
-[New York Times](https://libguides.slu.edu/newspapers/nyt), [TimelyCare](https://www.slu.edu/life-at-slu/campus-recreation-wellness/mental-health-resources.php), [Wall Street Journal](https://www.slu.edu/business/current-students/wall-street-journal.php)
+[Microsoft 365](https://www.slu.edu/its/downloads-and-discounts/index.php), [New York Times](https://libguides.slu.edu/newspapers/nyt), [TimelyCare](https://www.slu.edu/life-at-slu/campus-recreation-wellness/mental-health-resources.php), [Wall Street Journal](https://www.slu.edu/business/current-students/wall-street-journal.php)
 
 Details for each one are under its field below.
 
@@ -18,6 +18,10 @@ Details for each one are under its field below.
 ## Writing, languages, journalism and humanities · 1
 
 - **[New York Times](https://libguides.slu.edu/newspapers/nyt)**: Digital access to the New York Times. *For: Students and staff.* Checked 2026-12-30 ❔ 🤖
+
+## Papers, notes and storage · 1
+
+- **[Microsoft 365](https://www.slu.edu/its/downloads-and-discounts/index.php)**: Free Microsoft Office University 365 licences provided by SLU IT for students' academic use. *For: SLU students (also faculty and staff).* Checked 2026-12-31 ✅ 🤖
 
 ## Laptops and equipment to borrow · 1
 

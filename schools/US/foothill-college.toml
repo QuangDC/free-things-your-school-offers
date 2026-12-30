@@ -46,3 +46,12 @@ who = "Students."
 source = "https://www.foothill.edu/current-students/index.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Mental health care through Uwill"
+category = "health"
+summary = "Virtual one-on-one mental health support available 24/7 through the Uwill service."
+who = "Foothill students"
+source = "https://www.foothill.edu/mental-health-wellness/index.html"
+checked = 2026-12-31
+found_by = "script"

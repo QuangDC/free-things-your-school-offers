@@ -10,3 +10,25 @@ who = "Students."
 source = "https://www.scsu.edu/counseling_center/index.php"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Bulldog Pantry free weekly items"
+category = "food"
+summary = "Student-run pantry where students pick up free food, toiletries and hygiene items."
+who = "South Carolina State University students"
+how = "Visit the Bulldog Pantry run by the Student Government Association."
+limits = "Up to five free items per week; students can return the next week as needed."
+source = "http://www.scsu.edu/news/2026_08_27_pack_the_pantry.php"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Kaplan test prep courses"
+category = "learning"
+summary = "Free access for SC State students and alumni to Kaplan test prep and skills courses."
+who = "Current SC State students and alumni"
+how = "Use the portal link given in the university announcement."
+limits = "No time limit or other conditions are stated in the article."
+source = "https://scsu.edu/news/2026_03_25_kaplan_test_prep.php"
+checked = 2026-12-31
+found_by = "script"

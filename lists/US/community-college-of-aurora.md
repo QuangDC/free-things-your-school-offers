@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Community College of Aurora
 
-**5 offers** · [School website](https://ccaurora.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/community-college-of-aurora.toml)
+**6 offers** · [School website](https://ccaurora.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/community-college-of-aurora.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -24,3 +24,7 @@
 ## Health, counselling and gym · 1
 
 - **[Counselling](https://ccaurora.edu/students/division-of-student-success/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+
+## Everything else · 1
+
+- **[School supplies at Success Station](https://ccaurora.edu/news-press/press-release/fitzsimons-credit-union-success-station-opens/)**: Free school supplies offered at the Fitzsimons Credit Union Success Station on campus. Visit the Fitzsimons Credit Union Success Station. *For: CCA students.* Checked 2026-12-31 ✅ 🤖

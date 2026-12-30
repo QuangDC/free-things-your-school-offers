@@ -19,3 +19,13 @@ who = "Students."
 source = "https://www.moreheadstate.edu/student-life/wellness-safety/student-emergency-resources/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "University Press of Kentucky backlist e-books"
+category = "library"
+summary = "Free online reading of older University Press of Kentucky book titles, offered through the Kentucky university consortium."
+who = "Students, faculty and staff at consortium universities, including Morehead State"
+limits = "Only backlist titles (older books) are covered."
+source = "https://www.moreheadstate.edu/academics/academic-affairs/instructional-design-online-learning/resources-software-research-tools"
+checked = 2026-12-31
+found_by = "script"

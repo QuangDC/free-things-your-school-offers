@@ -19,3 +19,13 @@ who = "Students."
 source = "https://www.sait.ca/student-life/tech-tools-and-accounts/online-learning-tools-and-software"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "ReadSpeaker text-to-speech in Brightspace"
+category = "software"
+summary = "Text-to-speech tool built into Brightspace that reads content aloud, useful for students with reading difficulty."
+who = "All SAIT students"
+how = "Use the ReadSpeaker tool inside Brightspace."
+source = "https://www.sait.ca/student-life/technical-support-and-resources/online-learning-tools-and-software"
+checked = 2026-12-31
+found_by = "script"

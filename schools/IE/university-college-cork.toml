@@ -40,3 +40,13 @@ who = "Students and staff."
 source = "https://www.ucc.ie/en/build/commuting/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office apps that UCC students can install on their own devices at no charge."
+who = "Current UCC students"
+limits = "Can be installed on up to 5 devices, including PC, Mac and mobile."
+source = "https://askus.booleweb.ucc.ie/itsupport/faq/171923"
+checked = 2026-12-31
+found_by = "script"

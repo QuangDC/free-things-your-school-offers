@@ -28,3 +28,13 @@ who = "Students."
 source = "https://www.radford.edu/student-counseling/index.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Full Microsoft Office suite (Office Pro Plus) for students to install on their own computers."
+who = "All Radford University students, faculty and staff, while enrolled or employed"
+limits = "Install on up to 5 personal computers. Access ends after you leave; inactive accounts cannot install new copies."
+source = "https://www.radford.edu/information-technology-services/services/computers-and-software.html"
+checked = 2026-12-31
+found_by = "script"

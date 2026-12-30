@@ -37,3 +37,13 @@ who = "Students."
 source = "https://www.trine.edu/library/services.aspx"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Academic coaching and tutoring"
+category = "learning"
+summary = "Free academic coaching and tutoring from the Academic Success Center."
+who = "Trine students"
+how = "Visit the Academic Success Center."
+source = "https://www.trine.edu/student-affairs/student-success/academic-support-services.aspx"
+checked = 2026-12-31
+found_by = "script"

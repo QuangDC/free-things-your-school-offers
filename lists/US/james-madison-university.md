@@ -1,13 +1,13 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # James Madison University
 
-**5 offers** · [School website](https://www.jmu.edu/index.shtml) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/james-madison-university.toml)
+**6 offers** · [School website](https://www.jmu.edu/index.shtml) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/james-madison-university.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 1
+## Software and subscriptions · 2
 
-[Microsoft 365](https://help.jmu.edu/TDClient/277/Portal/Requests/ServiceOffering/20/General-Software-Assistance)
+[JAWS, ZoomText and Fusion screen software](https://www.jmu.edu/ods/accommodations/accessible-media/free_assistive_technology.shtml), [Microsoft 365](https://help.jmu.edu/TDClient/277/Portal/Requests/ServiceOffering/20/General-Software-Assistance)
 
 Details for each one are under its field below.
 
@@ -15,8 +15,9 @@ Details for each one are under its field below.
 
 - **[Camera and equipment loans](https://www.lib.jmu.edu/)**: Borrow equipment such as cameras, projectors or calculators. *For: Students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
 
-## Papers, notes and storage · 1
+## Papers, notes and storage · 2
 
+- **[JAWS, ZoomText and Fusion screen software](https://www.jmu.edu/ods/accommodations/accessible-media/free_assistive_technology.shtml)**: Free screen-reader and magnification software (JAWS, ZoomText, Fusion) for installing on your own computer through JMU accessibility services. Installed on personally owned equipment; the license is annual. *For: JMU students, faculty and staff with an active JMU email address.* Checked 2026-12-31 ✅ 🤖
 - **[Microsoft 365](https://help.jmu.edu/TDClient/277/Portal/Requests/ServiceOffering/20/General-Software-Assistance)**: Microsoft Office apps such as Word, Excel and PowerPoint. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Laptops and equipment to borrow · 1

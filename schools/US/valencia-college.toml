@@ -20,3 +20,14 @@ who = "Students."
 source = "https://www.valenciacollege.edu/students/library/services/study-areas.php"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "LYNX bus rides for enrolled students"
+category = "transport"
+summary = "Free rides on all LYNX fixed-route and NeighborLink buses in Orlando for Valencia students who show a Valencia ID."
+who = "Currently enrolled Valencia College students (degree-seeking and continuing education) and part-time or full-time employees."
+how = "Get a Valencia College ID card from the Security office on any campus after you register and pay for classes, then show it to ride."
+limits = "Free rides end when a student graduates or is no longer actively enrolled. Family and friends cannot ride free with a Valencia ID. Some schedules change or stop on Sundays and holidays."
+source = "https://valenciacollege.edu/lynx"
+checked = 2026-12-31
+found_by = "script"

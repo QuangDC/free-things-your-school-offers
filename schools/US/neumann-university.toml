@@ -10,3 +10,14 @@ who = "Students."
 source = "https://www.neumann.edu/life/counseling"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Knights' Pantry food pantry"
+category = "food"
+summary = "Campus food pantry run by the university that gives students food and essential items, with a Knights' Kart pilot for meal kits when the pantry is closed."
+who = "All Neumann students (graduate and undergraduate) with a current ID"
+how = "Go to the Knights' Pantry on the 5th floor of the Rocco Abessinio Building, or ask about Knights' Kart by email or phone."
+limits = "Students can use the pantry once a week."
+source = "https://www.neumann.edu/knightspantry"
+checked = 2026-12-31
+found_by = "script"

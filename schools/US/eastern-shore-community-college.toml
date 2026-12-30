@@ -19,3 +19,14 @@ who = "Students."
 source = "https://es.vccs.edu/student-services/academic-support/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Single Stop benefits help"
+category = "other"
+summary = "Single Stop staff help students find and apply for community resources and benefits for non-academic needs."
+who = "Eastern Shore Community College students"
+how = "Contact Single Stop through the Student Services office."
+limits = "Help connects students to community resources; the resources themselves are not run by the college."
+source = "https://es.vccs.edu/student-services/single-stop/"
+checked = 2026-12-31
+found_by = "script"

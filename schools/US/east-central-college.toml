@@ -46,3 +46,13 @@ who = "Students and staff."
 source = "https://www.eastcentral.edu/wellness-services/student-counseling/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Daily meal (Food for Falcons)"
+category = "food"
+summary = "A donor-funded meal program at the college. Students get one free meal a day on weekdays, cooked in the school kitchen."
+who = "Any student at East Central College"
+limits = "One meal per day, Monday through Thursday only."
+source = "https://www.eastcentral.edu/foundation/food-for-falcons/"
+checked = 2026-12-31
+found_by = "script"

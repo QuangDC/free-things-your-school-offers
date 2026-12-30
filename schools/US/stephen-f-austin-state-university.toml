@@ -10,3 +10,14 @@ who = "Students."
 source = "https://www.sfasu.edu/aarc/student-resources"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office 365 apps that SFA makes freely available to its students."
+who = "SFA students and employees"
+how = "Open Office 365 from the homepage section of mySFA."
+limits = "Download and install Microsoft Office on up to 5 devices."
+source = "https://help.sfasu.edu/TDClient/2027/Portal/KB/ArticleDet?ID=61485"
+checked = 2026-12-31
+found_by = "script"

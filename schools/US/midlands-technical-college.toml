@@ -28,3 +28,13 @@ who = "Students."
 source = "https://www.midlandstech.edu/student-resources/academic-success-center/asc-online-tutoring-tutorcom"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Maverick Market campus pantry"
+category = "food"
+summary = "Free on-campus pantry at Midlands Tech that gives snacks and essentials to students, funded by donations."
+who = "MTC students"
+how = "Access through the college intranet, then visit Maverick Market on campus."
+source = "https://www.midlandstech.edu/maverickmarket"
+checked = 2026-12-31
+found_by = "script"

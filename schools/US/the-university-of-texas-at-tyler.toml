@@ -10,3 +10,13 @@ who = "Students."
 source = "https://www.uttyler.edu/offices/academic-affairs/career-success/career-closet/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Tutoring (Knack partnership)"
+category = "learning"
+summary = "Peer-led academic tutoring for select courses, launched through a partnership with Knack."
+who = "UT Tyler first-year undergraduate students and graduate students in targeted courses"
+how = "Available through the university tutoring program for the targeted courses; check the university academic support pages to sign up."
+source = "https://www.uttyler.edu/about/news/pressrelease/2025/07212025.php"
+checked = 2026-12-31
+found_by = "script"

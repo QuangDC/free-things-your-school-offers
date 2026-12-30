@@ -28,3 +28,24 @@ who = "Students."
 source = "https://www.daemen.edu/student-life/hope-center"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Academic coaching (tutoring)"
+category = "learning"
+summary = "Free one-to-one academic coaching and help with study strategies from the Student Success Center."
+who = "Daemen students"
+how = "Email a coach to set up a meeting. Sessions are on Zoom or in person."
+limits = "Students must email a coach to book. Coaches encourage meeting early in the semester."
+source = "https://www.daemen.edu/student-life/student-services/student-success-center/academic-support-and-engagement"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Group fitness classes"
+category = "health"
+summary = "Free group fitness classes for beginners and more experienced students, run several times a week."
+who = "All Daemen students"
+how = "Attend a scheduled Recreation group fitness class."
+source = "https://www.daemen.edu/student-life/recreation"
+checked = 2026-12-31
+found_by = "script"

@@ -19,3 +19,13 @@ who = "Students."
 source = "https://lib.usf.edu/services/printing/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "LinkedIn Learning"
+category = "learning"
+summary = "Online course library for career and software skills, open to all USF students."
+who = "All active USF students"
+how = "Submit a request through the USF Information Technology portal at software.usf.edu/linkedin-learning."
+source = "https://www.usf.edu/student-affairs/student-government/tampa-sg/tampa-services-involvement/academic-toolbox.aspx"
+checked = 2026-12-31
+found_by = "script"

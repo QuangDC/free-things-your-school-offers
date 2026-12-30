@@ -69,3 +69,24 @@ who = "Students and staff."
 source = "https://libguides.madisoncollege.edu/technology/software"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Adobe Creative Cloud for required classes"
+category = "software"
+summary = "Adobe Creative Cloud software, free for students who are enrolled in a class that needs it."
+who = "Current students enrolled in a class that requires Adobe Creative Cloud"
+limits = "Only for students in a class that requires Adobe Creative Cloud."
+source = "https://libguides.madisoncollege.edu/technology/software"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "LinkedIn Learning online courses"
+category = "learning"
+summary = "Online video courses on many subjects, with access through the college's LinkedIn Learning account."
+who = "Current Madison College students with their own college LinkedIn Learning account"
+how = "Log in with your own Madison College LinkedIn Learning account."
+limits = "Must log in with your own Madison College account. Does not replace instructors or class."
+source = "https://libguides.madisoncollege.edu/LiL"
+checked = 2026-12-31
+found_by = "script"

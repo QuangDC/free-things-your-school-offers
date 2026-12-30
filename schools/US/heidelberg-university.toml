@@ -10,3 +10,24 @@ who = "Students."
 source = "https://www.heidelberg.edu/offices/computer-network-information-technology-cnit"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Academic support and peer tutoring"
+category = "learning"
+summary = "Free peer tutoring, academic coaching, writing coaching and small-group review sessions through the Owen Center."
+who = "All Heidelberg University students"
+how = "Contact the Owen Center for Teaching and Learning."
+limits = "Supplemental instruction covers only high-risk, gateway and challenging courses. Writing Center coaches do not proofread or rewrite papers."
+source = "https://inside.heidelberg.edu/departments-offices/owen-center/academic-support"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling and mental health care"
+category = "health"
+summary = "Free and confidential counselling from licensed professional counsellors at the Health and Counseling Center."
+who = "All Heidelberg University students"
+how = "Contact the Health and Counseling Center."
+source = "https://www.heidelberg.edu/student-life/health-and-safety/health-counseling-center"
+checked = 2026-12-31
+found_by = "script"

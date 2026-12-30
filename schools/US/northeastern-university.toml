@@ -19,3 +19,22 @@ who = "Students and staff."
 source = "https://its.northeastern.edu/ai/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Adobe Creative Cloud suite"
+category = "software"
+summary = "Full Adobe Creative Cloud software suite for Northeastern students, installed on their own computers."
+who = "Northeastern students"
+source = "https://adobe.northeastern.edu"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Microsoft software (College of Engineering)"
+category = "software"
+summary = "Free Microsoft software for academic, non-commercial use on personal computers, through the College of Engineering."
+who = "College of Engineering students, faculty and staff"
+limits = "Academic, non-commercial use on personal computers only."
+source = "https://coe.northeastern.edu/computer/student-resources/engineering-software/"
+checked = 2026-12-31
+found_by = "script"

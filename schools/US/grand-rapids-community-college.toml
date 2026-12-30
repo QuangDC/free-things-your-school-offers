@@ -50,3 +50,13 @@ who = "Students."
 source = "https://www.grcc.edu/students-resources/student-life-leadership/get-help"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft Word, Excel and PowerPoint for students"
+category = "software"
+summary = "Free Microsoft Office apps (Word, Excel, PowerPoint and more) for GRCC students through the college IT resources page."
+who = "GRCC students"
+limits = "Desktop app access may depend on being enrolled in a class that semester, per a GRCC support article."
+source = "https://www.grcc.edu/faculty-staff/information-technology/student-it-resources"
+checked = 2026-12-31
+found_by = "script"

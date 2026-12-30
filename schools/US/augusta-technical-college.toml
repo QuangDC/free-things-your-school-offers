@@ -19,3 +19,14 @@ who = "Students."
 source = "https://www.augustatech.edu/paws-pantry.cms"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Tutoring at the Success Center"
+category = "learning"
+summary = "Free tutoring at the Success Center for credit classes such as math, biology, chemistry and English."
+who = "Students taking credit classes at Augusta Technical College"
+how = "Walk in or book an appointment online"
+limits = "Hours vary by site; some sites close on Fridays. No session caps stated."
+source = "https://www.augustatech.edu/student-resources/success-center.cms?contentType=textonly"
+checked = 2026-12-31
+found_by = "script"

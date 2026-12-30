@@ -19,3 +19,13 @@ who = "Students."
 source = "https://jewell.edu/technology-resources/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Tutoring at Student Success Center"
+category = "learning"
+summary = "Free tutoring and success coaching for currently enrolled students at the Student Success Center."
+who = "Currently enrolled Jewell students"
+how = "Visit or contact the Student Success Center."
+source = "https://www.jewell.edu/learn/resources/student-success-center"
+checked = 2026-12-31
+found_by = "script"

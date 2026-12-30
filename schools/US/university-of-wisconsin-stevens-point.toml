@@ -28,3 +28,13 @@ who = "Students."
 source = "https://spin.uwsp.edu/dawgfit/home/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "LinkedIn Learning"
+category = "learning"
+summary = "Thousands of expert-led video courses on software and career skills."
+who = "UWSP students"
+limits = "Needs a UWSP account sign-in"
+source = "https://www.uwsp.edu/tutoring-learning-center/student-resources/"
+checked = 2026-12-31
+found_by = "script"

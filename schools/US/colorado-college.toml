@@ -19,3 +19,14 @@ who = "Students."
 source = "https://www.coloradocollege.edu/offices/counseling/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Mountain Metro bus pass with Gold Card"
+category = "transport"
+summary = "A student's Gold Card works as a free bus pass on Mountain Metro buses in Colorado Springs."
+who = "Colorado College students only, not staff or faculty"
+how = "Use your Gold Card when you board a Mountain Metro bus."
+limits = "Covers the academic year. The Gold Card is the required card."
+source = "https://www.coloradocollege.edu/offices/cce/for-students/getting-around-town.html"
+checked = 2026-12-31
+found_by = "script"

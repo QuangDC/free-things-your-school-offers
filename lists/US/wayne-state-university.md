@@ -1,13 +1,13 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Wayne State University
 
-**6 offers** · [School website](https://wayne.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/wayne-state-university.toml)
+**7 offers** · [School website](https://wayne.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/wayne-state-university.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 1
+## Software and subscriptions · 2
 
-[SPSS for Students](https://shop.prod.wayne.edu/helpdesk/helpdesk/faq)
+[Microsoft 365](https://tech.wayne.edu/software-hardware/software/microsoft-office), [SPSS for Students](https://shop.prod.wayne.edu/helpdesk/helpdesk/faq)
 
 Details for each one are under its field below.
 
@@ -18,6 +18,10 @@ Details for each one are under its field below.
 ## Science, maths and data · 1
 
 - **[SPSS for Students](https://shop.prod.wayne.edu/helpdesk/helpdesk/faq)**: SPSS statistics software at no cost from the campus help desk store. Medical residents have to buy a licence instead. Find it under the Student Software tab in the Help Desk online store. *For: Students in an enrolled course, or graduate students doing research.* Checked 2026-12-30 ✅
+
+## Papers, notes and storage · 1
+
+- **[Microsoft 365](https://tech.wayne.edu/software-hardware/software/microsoft-office)**: A free full copy of Microsoft Office for Apple and PC computers and some mobile devices. Install on up to five devices and five computers. *For: Most enrolled Wayne State students (most full-time staff also qualify).* Checked 2026-12-31 ✅ 🤖
 
 ## Laptops and equipment to borrow · 1
 

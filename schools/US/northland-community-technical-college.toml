@@ -10,3 +10,13 @@ who = "Students."
 source = "https://www.northlandcollege.edu/about/offices/counseling-services/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office 365 suite, which the college provides to its students through their school email account."
+who = "Northland students"
+how = "Find Office 365 in your school email account."
+source = "https://www.northlandcollege.edu/about/offices/its/faq/"
+checked = 2026-12-31
+found_by = "script"

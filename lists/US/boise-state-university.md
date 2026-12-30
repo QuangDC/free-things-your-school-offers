@@ -1,13 +1,13 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Boise State University
 
-**5 offers** · [School website](https://www.boisestate.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/boise-state-university.toml)
+**7 offers** · [School website](https://www.boisestate.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/boise-state-university.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 1
+## Software and subscriptions · 3
 
-[New York Times online subscription](https://guides.boisestate.edu/new-york-times)
+[Boisestate.ai AI platform](https://talk.confluence.boisestate.edu/wiki/spaces/LTS/pages/2821980180/boisestate.ai+FAQs), [Microsoft 365](https://www.boisestate.edu/oit/software/microsoft-office/microsoft-365-for-students/), [New York Times online subscription](https://guides.boisestate.edu/new-york-times)
 
 Details for each one are under its field below.
 
@@ -18,6 +18,14 @@ Details for each one are under its field below.
 ## Writing, languages, journalism and humanities · 1
 
 - **[New York Times online subscription](https://guides.boisestate.edu/new-york-times)**: All Access subscription, including Games, Cooking, The Athletic and Wirecutter. Student access lasts until December of your graduation year. Create a student account using the library's Getting Started Guide. *For: All students, faculty and staff.* Checked 2026-12-30 ✅
+
+## Papers, notes and storage · 1
+
+- **[Microsoft 365](https://www.boisestate.edu/oit/software/microsoft-office/microsoft-365-for-students/)**: Free Microsoft 365 desktop software, including Word, Excel and PowerPoint, for enrolled students on personal devices. Up to five devices. Licence expires 30 days after graduation or when no longer enrolled. OneDrive not included. Download through the Microsoft 365 for Students program. *For: Actively enrolled Boise State students.* Checked 2026-12-31 ✅ 🤖
+
+## AI tools · 1
+
+- **[Boisestate.ai AI platform](https://talk.confluence.boisestate.edu/wiki/spaces/LTS/pages/2821980180/boisestate.ai+FAQs)**: Boise State's own AI platform for students, offered with a Boise State login. Access needs enrolment and active course work. It stops when you are no longer enrolled or employed. Sign in at boisestate.ai with your Boise State login. *For: Boise State students, staff and faculty who are currently enrolled or employed.* Checked 2026-12-31 ✅ 🤖
 
 ## Laptops and equipment to borrow · 1
 

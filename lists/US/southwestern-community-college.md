@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Southwestern Community College
 
-**2 offers** · [School website](https://www.swcciowa.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/southwestern-community-college.toml)
+**3 offers** · [School website](https://www.swcciowa.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/southwestern-community-college.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -18,3 +18,7 @@ Details for each one are under its field below.
 ## Help with classes · 1
 
 - **[Tutoring](https://www.swcciowa.edu/campus-services/tutoring-academic-support)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+
+## Everything else · 1
+
+- **[TRIO Student Support Services](https://www.swcciowa.edu/campus-services/trio-sss)**: Federal TRIO program with advising and academic support for eligible students. The college says its services are free. Only for students who meet at least one eligibility rule. *For: Students who are first in family to attend college, low-income, or have a documented disability.* Checked 2026-12-31 ✅ 🤖

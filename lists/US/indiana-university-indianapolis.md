@@ -1,13 +1,13 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Indiana University Indianapolis
 
-**4 offers** · [School website](https://indianapolis.iu.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/indiana-university-indianapolis.toml)
+**5 offers** · [School website](https://indianapolis.iu.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/indiana-university-indianapolis.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 1
+## Software and subscriptions · 2
 
-[IUanyWare and IUware software](https://learning.iu.edu/find-resources/resources_campus.html)
+[IUanyWare and IUware software](https://learning.iu.edu/find-resources/resources_campus.html), [LinkedIn Learning](https://luddy.indianapolis.iu.edu/student-portal/career-services/career-prep/linkedin-learning.html)
 
 Details for each one are under its field below.
 
@@ -18,6 +18,10 @@ Details for each one are under its field below.
 ## Design, art, film and media · 1
 
 - **[IUanyWare and IUware software](https://learning.iu.edu/find-resources/resources_campus.html)**: Stream or download titles such as Adobe Creative Cloud and Microsoft Office. Needs a university login; available titles can vary. Use IUanyWare to stream apps or IUware to download them. *For: Indiana University students, including those in Indianapolis.* Also for: Papers, notes and storage. Checked 2026-12-30 ✅
+
+## Business, economics and marketing · 1
+
+- **[LinkedIn Learning](https://luddy.indianapolis.iu.edu/student-portal/career-services/career-prep/linkedin-learning.html)**: Online library of expert-led video courses on work and tech skills, provided by the university through its Luddy School career services page. *For: Indiana University students.* Also for: Help with classes, Finding a job. Checked 2026-12-31 ✅ 🤖
 
 ## Help with classes · 1
 

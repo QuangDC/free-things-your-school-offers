@@ -10,3 +10,13 @@ who = "Students."
 source = "https://pensacolastate.edu/current-students/student-services/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Students can install the Microsoft Office apps on their own computers and get 1 TB of OneDrive storage."
+who = "Enrolled students at Pensacola State College"
+limits = "Install on up to 5 compatible devices. Available only while the student stays enrolled."
+source = "https://www.pensacolastate.edu/office-365/"
+checked = 2026-12-31
+found_by = "script"

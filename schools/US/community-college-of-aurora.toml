@@ -46,3 +46,13 @@ who = "Students."
 source = "https://ccaurora.edu/students/division-of-student-success/office-of-student-advocacy/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "School supplies at Success Station"
+category = "other"
+summary = "Free school supplies offered at the Fitzsimons Credit Union Success Station on campus."
+who = "CCA students"
+how = "Visit the Fitzsimons Credit Union Success Station."
+source = "https://ccaurora.edu/news-press/press-release/fitzsimons-credit-union-success-station-opens/"
+checked = 2026-12-31
+found_by = "script"

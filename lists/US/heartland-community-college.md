@@ -1,15 +1,19 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Heartland Community College
 
-**4 offers** · [School website](https://www.heartland.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/heartland-community-college.toml)
+**5 offers** · [School website](https://www.heartland.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/heartland-community-college.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 1
+## Software and subscriptions · 2
 
-[Big Interview](https://www.heartland.edu/careerCenter/students.html)
+[Big Interview](https://www.heartland.edu/careerCenter/students.html), [LinkedIn Learning](https://www.heartland.edu/success/)
 
 Details for each one are under its field below.
+
+## Business, economics and marketing · 1
+
+- **[LinkedIn Learning](https://www.heartland.edu/success/)**: Online courses from LinkedIn Learning on software and career skills, with thousands of expert-led lessons. *For: Heartland Community College students.* Also for: Help with classes, Finding a job. Checked 2026-12-31 ✅ 🤖
 
 ## Printing · 1
 

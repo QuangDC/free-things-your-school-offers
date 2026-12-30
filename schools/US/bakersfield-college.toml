@@ -37,3 +37,14 @@ who = "Students."
 source = "https://www.bakersfieldcollege.edu/campus-life/student-communities/undocumented-students/legal-services.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Microsoft Office 365 apps, including Word, Excel and PowerPoint, that students can use online or install."
+who = "Bakersfield College students with a current BC student ID"
+how = "Go to Office.com and sign in with your BC email and password."
+limits = "Must sign in with BC email. Desktop install depends on whether your computer meets the requirements."
+source = "https://www.bakersfieldcollege.edu/about/faqs.html"
+checked = 2026-12-31
+found_by = "script"

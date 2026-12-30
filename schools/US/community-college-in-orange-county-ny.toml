@@ -19,3 +19,14 @@ who = "Students."
 source = "https://sunyorange.edu/wellness/timelycare/index.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Campus shuttle (Newburgh and Middletown)"
+category = "transport"
+summary = "A free shuttle bus runs between SUNY Orange's Newburgh and Middletown campuses."
+who = "SUNY Orange students with a current student ID"
+how = "Show your current student ID to ride the shuttle."
+limits = "Runs only in fall and spring semesters. Does not run in summer or during holiday breaks."
+source = "https://sunyorange.edu/newburgh/shuttlebus.html"
+checked = 2026-12-31
+found_by = "script"

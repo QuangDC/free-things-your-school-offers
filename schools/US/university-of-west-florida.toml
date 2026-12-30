@@ -28,3 +28,14 @@ who = "Students."
 source = "https://uwf.edu/offices/general-counsel/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "LinkedIn Learning"
+category = "learning"
+summary = "Online video courses on software and job skills, opened with the university login."
+who = "Active UWF students, faculty and staff"
+how = "Log in with your Argonet username and password"
+limits = "Access ends after you graduate or leave UWF; save your history by linking a personal email first"
+source = "https://uwf.edu/academic-affairs/departments/teaching-learning-and-technology/technology-resources/linkedin-learning/"
+checked = 2026-12-31
+found_by = "script"

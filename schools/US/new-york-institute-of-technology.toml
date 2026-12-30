@@ -46,3 +46,23 @@ who = "Students."
 source = "https://www.nyit.edu/student-life/counseling-and-wellness/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free downloads of software such as Adobe, Microsoft Office 365, Autodesk and anti-virus software for NYIT students."
+who = "New York Tech students"
+how = "Download with your New York Tech login from the college software pages."
+limits = "Depending on your major, you may need to install some items. Ask your department chair with questions."
+source = "https://www.nyit.edu/student-life/support/financial-success-and-wellness/student-freebies-and-discounts/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Student tickets to the Met museum"
+category = "culture"
+summary = "Student tickets to The Metropolitan Museum of Art are free for NYIT students."
+who = "New York Tech students"
+source = "https://www.nyit.edu/student-life/support/financial-success-and-wellness/student-freebies-and-discounts/"
+checked = 2026-12-31
+found_by = "script"

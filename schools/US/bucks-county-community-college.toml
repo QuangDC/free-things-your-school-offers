@@ -10,3 +10,24 @@ who = "Students."
 source = "https://www.bucks.edu/academics/asc/subjects/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Online Word, Excel and PowerPoint, plus full Office installs on Mac or Windows, built into the student email account."
+who = "Bucks students with a student email account"
+how = "Sign in with the Bucks student email and password to use or install Office"
+source = "https://www.bucks.edu/resources/basicneeds/technology--software.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "OneDrive online storage"
+category = "storage"
+summary = "Cloud storage that comes with the student Microsoft account, synced to phones and computers."
+who = "Bucks students with a student email account"
+how = "Use OneDrive from the student Microsoft account"
+limits = "1TB of online storage"
+source = "https://www.bucks.edu/resources/basicneeds/technology--software.html"
+checked = 2026-12-31
+found_by = "script"

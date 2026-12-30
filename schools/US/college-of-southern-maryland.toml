@@ -46,3 +46,13 @@ who = "Students and staff."
 source = "https://www.csmd.edu/about/locations/la-plata-campus/fitness-center.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft software for ITS credit students"
+category = "software"
+summary = "Certain Microsoft software that the college gives free to students in its IT credit courses. Microsoft Office is not part of this offer."
+who = "Students taking ITS credit courses in the Business, Technology, and Public Service Division"
+limits = "Does not include Microsoft Office, which comes with the college Office 365 account."
+source = "https://www.csmd.edu/programs-courses/credit/school-of-stem/cyber-center/index.html"
+checked = 2026-12-31
+found_by = "script"

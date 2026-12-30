@@ -19,3 +19,13 @@ who = "Students."
 source = "https://www.swcciowa.edu/campus-services/tutoring-academic-support"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "TRIO Student Support Services"
+category = "other"
+summary = "Federal TRIO program with advising and academic support for eligible students. The college says its services are free."
+who = "Students who are first in family to attend college, low-income, or have a documented disability"
+limits = "Only for students who meet at least one eligibility rule"
+source = "https://www.swcciowa.edu/campus-services/trio-sss"
+checked = 2026-12-31
+found_by = "script"

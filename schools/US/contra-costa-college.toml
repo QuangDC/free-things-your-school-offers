@@ -59,3 +59,13 @@ who = "Students."
 source = "https://www.contracosta.edu/student-support/lgbtq-support/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Student meals program"
+category = "food"
+summary = "Free meals served on campus during the fall and spring semesters, run through the campus cafeteria."
+who = "Contra Costa College students"
+limits = "Offered during fall and spring semesters only. Breakfast and lunch run on set weekdays and times."
+source = "https://www.contracosta.edu/student-support/basic-needs/campus-resource-guide/"
+checked = 2026-12-31
+found_by = "script"

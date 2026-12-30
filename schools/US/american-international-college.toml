@@ -10,3 +10,12 @@ who = "Students."
 source = "https://www.aic.edu/academics/academic-support/noonan-tutoring-services/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free access to Microsoft Office, both web-based and installed on your computer, listed for distance and online students."
+who = "AIC distance and online students"
+source = "https://www.aic.edu/academics/academic-support/services-for-distance-and-online-students/"
+checked = 2026-12-31
+found_by = "script"

@@ -37,3 +37,13 @@ who = "Students and staff."
 source = "https://www.csi.cuny.edu/online-resources/linkedin-learning/linkedin-learning-faqs"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free online access to select Office 365 apps such as Word, Excel, PowerPoint, OneNote, Teams and OneDrive."
+who = "Students at participating CUNY colleges, including CSI"
+limits = "Online versions of select apps only."
+source = "https://www.csi.cuny.edu/students/digital-back-pack"
+checked = 2026-12-31
+found_by = "script"

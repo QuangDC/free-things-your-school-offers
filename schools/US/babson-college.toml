@@ -19,3 +19,12 @@ who = "Students."
 source = "https://www.babson.edu/graduate/student-experience/health-and-wellness/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Adobe Creative Cloud suite"
+category = "software"
+summary = "Full Adobe Suite of creative software, provided to Babson undergraduates through the Weissman Foundry software page."
+who = "Babson undergraduate students"
+source = "https://www.foundry.babson.edu/software-trainings-1"
+checked = 2026-12-31
+found_by = "script"

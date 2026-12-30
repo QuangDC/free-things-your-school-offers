@@ -10,3 +10,24 @@ who = "Students."
 source = "https://ncstatecollege.edu/student-services/tutoring/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Sophos Home antivirus for students"
+category = "software"
+summary = "Sophos Home Commercial Edition antivirus that the college provides for personal devices."
+who = "All students (faculty and staff also eligible)"
+limits = "This is an optional benefit; NCSC cannot help install or troubleshoot it on personal devices."
+source = "https://ncstatecollege.edu/help-desk/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Word, Excel, PowerPoint, Teams and 1 TB of OneDrive storage through the college's Microsoft 365 access."
+who = "NC State College students with a MyNC Hub login (employees also eligible)"
+how = "Sign in with your MyNC Hub login to reach the Microsoft 365 apps."
+limits = "Installable on up to 5 personal devices."
+source = "https://ncstatecollege.edu/help-desk/"
+checked = 2026-12-31
+found_by = "script"

@@ -19,3 +19,22 @@ who = "Students and staff."
 source = "https://www.kcl.ac.uk/sport/gyms/the-strand-gym"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "LinkedIn Learning"
+category = "learning"
+summary = "Online library of video courses on software, business and creative skills, run by King's."
+who = "All King's students and staff, with King's login"
+source = "https://www.kcl.ac.uk/digied/for-students/linkedin-learning"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Core Office apps such as Word, Excel, PowerPoint and Outlook, provided free by King's to students."
+who = "King's students and staff; short course students may not be eligible for all benefits"
+how = "Sign in with your King's details and download the apps from the Office 365 portal."
+source = "https://www.kcl.ac.uk/it/services-and-software"
+checked = 2026-12-31
+found_by = "script"

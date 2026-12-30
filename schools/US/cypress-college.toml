@@ -28,3 +28,14 @@ who = "Students."
 source = "https://www.cypresscollege.edu/academics/divisions-special-programs/librarylrc/library-learning-resource-center/learning-resource-center/mathematics-learning-center/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Campus food pantry"
+category = "food"
+summary = "On-campus food pantry giving free food services to currently enrolled Cypress College students."
+who = "Currently enrolled Cypress College students"
+how = "Visit the campus food pantry during the academic year."
+limits = "Only currently enrolled students. Available throughout the academic year. No hours or ID rules listed."
+source = "https://www.cypresscollege.edu/financial-aid/cypress-college-aid-programs/"
+checked = 2026-12-31
+found_by = "script"

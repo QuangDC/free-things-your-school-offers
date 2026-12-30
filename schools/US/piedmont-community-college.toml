@@ -28,3 +28,23 @@ who = "Students."
 source = "https://piedmontcc.edu/student-life/academic-resources/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "100 printing credits each semester"
+category = "printing"
+summary = "A set of print credits loaded into a PaperCut account at the start of each semester for printing on campus."
+who = "Students enrolled in classes at Piedmont Community College"
+how = "Credits are added automatically to the PaperCut account at the start of each semester"
+limits = "100 credits per semester, given at the start of each semester"
+source = "https://piedmontcc.edu/student-life/academic-resources/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office desktop software and Office 365 apps offered through the college's Microsoft partnership."
+who = "Current Piedmont Community College students, faculty and staff"
+source = "https://piedmontcc.edu/it/it-discounts/free-office-365/"
+checked = 2026-12-31
+found_by = "script"

@@ -19,3 +19,23 @@ who = "Students."
 source = "https://www.ggc.edu/student-life/bewellggc"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "LinkedIn Learning"
+category = "learning"
+summary = "Online video courses and learning paths on many work and tech skills, open through the college IT services page."
+who = "Anyone with a GGC account, including students"
+limits = "Single videos in collections give no certificate; some learning paths give one on completion."
+source = "https://itservices.ggc.edu/software-and-online-services/linkedin-learning/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Adobe Express"
+category = "software"
+summary = "Online design tool from Adobe for making graphics, videos and documents, part of Adobe Creative Cloud."
+who = "Current GGC faculty, staff and students"
+limits = "Premium features need a GGC login; single sign-on is required."
+source = "https://itservices.ggc.edu/adobe-express/"
+checked = 2026-12-31
+found_by = "script"

@@ -10,3 +10,13 @@ who = "Students."
 source = "https://www.atlantatech.edu/online-learning-opportunities-at-atlanta-technical-college/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Uwill teletherapy counseling"
+category = "health"
+summary = "Free teletherapy and a direct crisis connection through Uwill, an online mental health platform."
+who = "Atlanta Technical College students"
+how = "Create a profile with Uwill and choose a therapist."
+source = "https://www.atlantatech.edu/student-life/student-support-services/"
+checked = 2026-12-31
+found_by = "script"

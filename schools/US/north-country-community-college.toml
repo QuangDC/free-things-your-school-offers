@@ -19,3 +19,22 @@ who = "Students."
 source = "https://www.nccc.edu/counseling/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Online tutoring (STAR-NY evening sessions)"
+category = "learning"
+summary = "Evening online tutoring sessions run through the STAR-NY service for NCCC students."
+who = "NCCC students"
+limits = "Listed hours apply to a specific term and may change."
+source = "https://www.nccc.edu/lac/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Online New York Times and Chronicle access"
+category = "news"
+summary = "Free online subscriptions to The New York Times and The Chronicle of Higher Education through the college library."
+who = "NCCC students, faculty and staff"
+source = "https://www.nccc.edu/library/what-we-have"
+checked = 2026-12-31
+found_by = "script"

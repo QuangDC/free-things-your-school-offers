@@ -19,3 +19,13 @@ who = "Students."
 source = "https://www.qmul.ac.uk/its/its-tools-for-staff-and-students/digital-tools-for-staff-and-students/printing/printing-for-students/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "LinkedIn Learning"
+category = "learning"
+summary = "Large library of online courses on software, business and creative skills, offered by QMUL."
+who = "QMUL students and staff with a QMUL IT account"
+how = "Sign in to the university LinkedIn Learning portal with your QMUL username; a LinkedIn account is not needed."
+source = "https://www.qmul.ac.uk/technology-enhanced-learning-team/telt-magazine/items/unlocking-learning-trends-the-top-2025-linkedin-learning-courses-youve-been-watching-at-qmul.html"
+checked = 2026-12-31
+found_by = "script"

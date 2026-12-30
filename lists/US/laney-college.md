@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Laney College
 
-**5 offers** · [School website](https://laney.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/laney-college.toml)
+**6 offers** · [School website](https://laney.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/laney-college.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -14,6 +14,10 @@ Details for each one are under its field below.
 ## Writing, languages, journalism and humanities · 1
 
 - **[New York Times](https://laney.edu/library/library-services)**: Digital access to the New York Times. *For: Students.* Checked 2026-12-30 ✅ 🤖
+
+## Laptops and equipment to borrow · 1
+
+- **[FabLab equipment, software and training](https://laney.edu/news/inside-laney-colleges-fablab)**: Laney College's FabLab digital fabrication lab, where students can use equipment and software and take training. Only many of the materials are free to students, through the California Strong Workforce Program. Closed-toed shoes are required. *For: Current Laney College students, faculty and staff.* Checked 2026-12-31 ✅ 🤖
 
 ## Printing · 1
 

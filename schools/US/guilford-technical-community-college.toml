@@ -19,3 +19,13 @@ who = "Students."
 source = "https://www.gtcc.edu/student-life/tutoring-center-for-academic-engagement/index.php"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "A limited copy of Office 365 that GTCC provides to students, faculty and staff."
+who = "Students, faculty and staff at GTCC"
+limits = "Once your account with GTCC is disabled, your MS Office license will end."
+source = "https://www.gtcc.edu/help-center/faculty-staff-tech-support.php"
+checked = 2026-12-31
+found_by = "script"

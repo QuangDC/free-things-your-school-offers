@@ -28,3 +28,12 @@ who = "Students and staff."
 source = "https://library.rpi.edu/announcements/new-york-times-site-license-through-rpi-libraries"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office apps such as Excel, which RPI students can download on their own computer."
+who = "RPI students"
+source = "https://eng.rpi.edu/students/advising/school-engineering-advising-resources/faqs-forms"
+checked = 2026-12-31
+found_by = "script"

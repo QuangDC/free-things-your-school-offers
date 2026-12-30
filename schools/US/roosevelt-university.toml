@@ -46,3 +46,33 @@ who = "Students."
 source = "https://mobile.roosevelt.edu/students/student_portal_prod/_/student_dashboard"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office (Microsoft 365) software that enrolled students can download and use at no cost."
+who = "Currently enrolled Roosevelt students."
+limits = "Only for currently enrolled students; needs your student email login."
+source = "https://mobile.roosevelt.edu/students/new_student_tech_guide/index"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "SPSS and Mathematica via Remote Lab"
+category = "software"
+summary = "Statistical software SPSS and Mathematica that students can use remotely through the university Remote Lab."
+who = "Roosevelt students."
+how = "Use the Remote Lab access described in the university's Student Tech Guide article on Remote Lab access."
+source = "https://mobile.roosevelt.edu/students/new_student_tech_guide/index"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "SensusAccess document conversion"
+category = "learning"
+summary = "Free online service that converts PDFs, Word files and scans into accessible formats such as audio, e-book or Braille."
+who = "Roosevelt students, faculty and staff with a valid Roosevelt email address."
+limits = "Scans may convert less accurately; converted files are deleted automatically; no personal or sensitive data should be submitted."
+source = "https://www.roosevelt.edu/current-students/support-services/sensusaccess"
+checked = 2026-12-31
+found_by = "script"

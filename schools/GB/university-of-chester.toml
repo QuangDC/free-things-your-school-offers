@@ -59,3 +59,13 @@ who = "Students."
 source = "https://www.chester.ac.uk/student-life/student-support/libraries/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "LinkedIn Learning"
+category = "learning"
+summary = "Online library of video courses on software and work skills, with over 15,000 tutorials."
+who = "University of Chester students who sign in with their university login"
+how = "Sign in with your university login."
+source = "https://chester.ac.uk/about/news/articles/free-services-for-all-students/"
+checked = 2026-12-31
+found_by = "script"

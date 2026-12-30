@@ -28,3 +28,21 @@ who = "Students."
 source = "https://www.northampton.edu/student-experience-and-support/counseling-services/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "A web-based version of Microsoft Office, called Office 365, that NCC students can use for free."
+who = "NCC students"
+source = "https://www.northampton.edu/student-experience-and-support/technology-help/course-technology-help.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Read and Write literacy software"
+category = "software"
+summary = "Read and Write literacy software with features such as screen reading, usable on several devices."
+who = "NCC students, faculty and staff"
+source = "https://www.northampton.edu/student-experience-and-support/technology-help/course-technology-help.html"
+checked = 2026-12-31
+found_by = "script"

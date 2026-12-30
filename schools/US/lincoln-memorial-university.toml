@@ -19,3 +19,13 @@ who = "Students."
 source = "https://library.lmunet.edu/about"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "TextCare virtual health care"
+category = "health"
+summary = "24/7 text-based virtual health care service offered by Lincoln Memorial University to eligible students."
+who = "Eligible students whose programs do not require separate health insurance"
+limits = "Students must be actively enrolled at the end of each month to stay eligible; exclusions apply."
+source = "https://www.lmunet.edu/news/2025/08/LMUTextCare"
+checked = 2026-12-31
+found_by = "script"

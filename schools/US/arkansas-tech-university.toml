@@ -10,3 +10,12 @@ who = "Students."
 source = "https://www.atu.edu/career/careercloset.php"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Counseling Services"
+category = "health"
+summary = "Professional counseling for enrolled students, run by the Health and Wellness Center."
+who = "Enrolled ATU students"
+source = "https://www.atu.edu/hwc/counselingservices/services.php"
+checked = 2026-12-31
+found_by = "script"

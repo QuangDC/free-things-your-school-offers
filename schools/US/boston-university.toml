@@ -19,3 +19,23 @@ who = "Students and staff."
 source = "https://www.bu.edu/library/find-access/searching-online/news-newspapers/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Adobe Creative Cloud (university license)"
+category = "software"
+summary = "University-sponsored Adobe Creative Cloud license for BU students, attached to their BU email as a named user."
+who = "Undergraduate, graduate and professional students with a BU account"
+limits = "Named user license tied to a BU email address"
+source = "https://www.bu.edu/tech/services/teaching/digital-multimedia-production/adobe-creative-cloud/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "MATLAB (no charge for students)"
+category = "software"
+summary = "MATLAB software listed by BU IT as no charge for students."
+who = "BU students"
+how = "See the BU TechWeb software list for the MATLAB entry"
+source = "https://www.bu.edu/tech/support/software/"
+checked = 2026-12-31
+found_by = "script"

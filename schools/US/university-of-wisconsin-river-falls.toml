@@ -19,3 +19,23 @@ who = "Students."
 source = "https://www.uwrf.edu/student-life/support-and-services"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "LinkedIn Learning"
+category = "learning"
+summary = "Online videos, courses and practice exercises from LinkedIn Learning."
+who = "Current UWRF students"
+how = "Log in through the UWRF portal with your Falcon Account."
+source = "https://technology.uwrf.edu/TDClient/1979/Portal/KB/Article/83882/LinkedIn-Learning"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Adobe Express Premium"
+category = "software"
+summary = "Adobe Express Premium for creating and editing content, listed by UWRF as a core free application."
+who = "UWRF students"
+how = "Use the list of free applications in the UWRF technology overview for students."
+source = "https://technology.uwrf.edu/TDClient/1979/Portal/KB/Article/148421/Students-Welcome-to-UWRF-a-technology-overview"
+checked = 2026-12-31
+found_by = "script"

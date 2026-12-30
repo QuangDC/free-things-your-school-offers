@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # University of Findlay
 
-**6 offers** · [School website](https://www.findlay.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/university-of-findlay.toml)
+**7 offers** · [School website](https://www.findlay.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/university-of-findlay.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -27,9 +27,10 @@ Details for each one are under its field below.
 
 - **[Tutoring](https://www.findlay.edu/campus-life/academic-support/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
-## Health, counselling and gym · 1
+## Health, counselling and gym · 2
 
 - **[Counselling](https://www.findlay.edu/campus-life/counseling/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Group exercise classes](https://www.findlay.edu/offices/student-affairs/recreational-services/exercise-classes)**: Free group fitness classes such as spinning, Zumba, yoga, Pilates and cardio kickboxing. *For: All University of Findlay students, faculty and staff.* Checked 2026-12-31 ✅ 🤖
 
 ## Finding a job · 1
 

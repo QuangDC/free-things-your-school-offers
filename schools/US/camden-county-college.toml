@@ -19,3 +19,12 @@ who = "Students."
 source = "https://www.camdencc.edu/student_life/student-services/tutoring-center/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Microsoft Office 365 installed through the student email account, with a guide on the college site."
+who = "Camden County College students with a student email account"
+source = "https://www.camdencc.edu/student_life/student-perks/software/"
+checked = 2026-12-31
+found_by = "script"

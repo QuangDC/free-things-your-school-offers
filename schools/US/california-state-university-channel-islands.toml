@@ -10,3 +10,13 @@ who = "Students and staff."
 source = "https://www.csuci.edu/student-life/cultural-centers/center/free-immigration-legal-service.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Dolphin Pantry food and basics"
+category = "food"
+summary = "On-campus pantry giving free food, toiletries and hygiene products to students in need."
+who = "CSUCI students in need"
+how = "Visit the Dolphin Pantry in Arroyo Hall, room 114"
+source = "https://www.csuci.edu/student-life/basic-needs/resources.html"
+checked = 2026-12-31
+found_by = "script"

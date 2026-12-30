@@ -37,3 +37,12 @@ who = "Students."
 source = "https://sctcc.edu/international-student-services"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "AzureDev developer tools"
+category = "software"
+summary = "Free Microsoft developer toolkit, including Visual Studio Enterprise, for students and faculty."
+who = "SCTCC students and faculty"
+source = "https://sctcc.edu/technology-services"
+checked = 2026-12-31
+found_by = "script"

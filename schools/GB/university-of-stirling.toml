@@ -38,3 +38,12 @@ who = "Students and staff."
 source = "https://www.stir.ac.uk/about/professional-services/information-services-and-library/current-students-and-staff/it-support-and-resources/linkedin-learning/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Stirling's Information Services A-Z lists free Microsoft Office software for current students and staff."
+who = "Current students (the same page also covers staff)"
+source = "https://www.stir.ac.uk/about/professional-services/information-services-and-library/current-students-and-staff/information-services-a-z/"
+checked = 2026-12-31
+found_by = "script"

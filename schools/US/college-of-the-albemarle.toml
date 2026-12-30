@@ -19,3 +19,13 @@ who = "Students."
 source = "https://www.albemarle.edu/student-resources/technology-faq/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "COA Cares on-site food pantries"
+category = "food"
+summary = "Free food from pantries on site at each COA campus location, run through the COA Cares program."
+who = "Students of College of The Albemarle"
+how = "Contact the COA Cares coordinator in Student Life and Leadership, or use the on-site pantry at your campus."
+source = "https://www.albemarle.edu/student-resources/findhelp/coa-cares/"
+checked = 2026-12-31
+found_by = "script"

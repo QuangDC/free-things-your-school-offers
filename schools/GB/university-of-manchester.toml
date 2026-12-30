@@ -60,3 +60,12 @@ who = "Students."
 source = "https://www.manchester.ac.uk/study/undergraduate/student-support/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "LinkedIn Learning"
+category = "learning"
+summary = "Online library of video courses on software and career skills, open to Manchester students."
+who = "All University of Manchester students"
+source = "https://www.careers.manchester.ac.uk/study/onlinetrainingresources/lil/"
+checked = 2026-12-31
+found_by = "script"

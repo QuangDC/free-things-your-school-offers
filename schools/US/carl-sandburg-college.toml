@@ -46,3 +46,13 @@ who = "Students."
 source = "https://www.sandburg.edu/sandburg-experience/student-development/counseling-services/index.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Kaplan test prep courses"
+category = "learning"
+summary = "Free Kaplan test preparation for students taking credit-bearing courses."
+who = "Students actively enrolled in credit-bearing courses for fall 2026 or spring 2027"
+limits = "Courses must be registered for before June 30, 2027"
+source = "https://www.sandburg.edu/sandburg-experience/student-development/Kaplan%20test%20prep.html"
+checked = 2026-12-31
+found_by = "script"

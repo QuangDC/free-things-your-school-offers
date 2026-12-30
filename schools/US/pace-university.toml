@@ -10,3 +10,13 @@ who = "Students."
 source = "https://www.pace.edu/iss/legal-and-financial-resources/international-student-and-scholar-tax-obligations"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "LinkedIn Learning"
+category = "learning"
+summary = "Online video library of courses on business, technology, creative and career skills, provided by Pace ITS to its community."
+who = "Current Pace University students, faculty and staff"
+limits = "Access ends for students who are no longer active at Pace."
+source = "https://www.pace.edu/its/it-services/teaching-and-learning"
+checked = 2026-12-31
+found_by = "script"

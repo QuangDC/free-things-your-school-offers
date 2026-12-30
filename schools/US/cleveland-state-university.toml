@@ -28,3 +28,14 @@ who = "Students."
 source = "https://www.csuohio.edu/services-for-students/lab-printing"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Up to five free downloads of Microsoft Office for personal computers, through the university's Office 365 page."
+who = "Holders of an eligible CSU account; the page does not say every account qualifies."
+how = "Sign in to email in a supported browser, open the App Launcher, choose Office 365, then activate with CSU ID email and CampusNet password."
+limits = "Up to 5 downloads; personal devices only; not all accounts are eligible."
+source = "https://www.csuohio.edu/messaging-services/office-365-proplus"
+checked = 2026-12-31
+found_by = "script"

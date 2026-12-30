@@ -1,16 +1,31 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Roosevelt University
 
-**5 offers** · [School website](https://www.roosevelt.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/roosevelt-university.toml)
+**8 offers** · [School website](https://www.roosevelt.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/roosevelt-university.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
+
+## Software and subscriptions · 2
+
+[Microsoft 365](https://mobile.roosevelt.edu/students/new_student_tech_guide/index), [SPSS and Mathematica via Remote Lab](https://mobile.roosevelt.edu/students/new_student_tech_guide/index)
+
+Details for each one are under its field below.
+
+## Science, maths and data · 1
+
+- **[SPSS and Mathematica via Remote Lab](https://mobile.roosevelt.edu/students/new_student_tech_guide/index)**: Statistical software SPSS and Mathematica that students can use remotely through the university Remote Lab. Use the Remote Lab access described in the university's Student Tech Guide article on Remote Lab access. *For: Roosevelt students.* Checked 2026-12-31 ✅ 🤖
+
+## Papers, notes and storage · 1
+
+- **[Microsoft 365](https://mobile.roosevelt.edu/students/new_student_tech_guide/index)**: Microsoft Office (Microsoft 365) software that enrolled students can download and use at no cost. Only for currently enrolled students; needs your student email login. *For: Currently enrolled Roosevelt students.* Checked 2026-12-31 ✅ 🤖
 
 ## Laptops and equipment to borrow · 1
 
 - **[Laptops for students](https://www.roosevelt.edu/student-affairs/resources)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
-## Help with classes · 1
+## Help with classes · 2
 
+- **[SensusAccess document conversion](https://www.roosevelt.edu/current-students/support-services/sensusaccess)**: Free online service that converts PDFs, Word files and scans into accessible formats such as audio, e-book or Braille. Scans may convert less accurately; converted files are deleted automatically; no personal or sensitive data should be submitted. *For: Roosevelt students, faculty and staff with a valid Roosevelt email address.* Checked 2026-12-31 ✅ 🤖
 - **[Tutoring](https://mobile.roosevelt.edu/students/student_portal_prod/_/student_dashboard)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Food · 1

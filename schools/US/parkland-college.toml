@@ -28,3 +28,12 @@ who = "Students and staff."
 source = "https://library.parkland.edu/nyt"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "LinkedIn Learning courses"
+category = "learning"
+summary = "Online video courses on business, software and creative skills, offered to Parkland students."
+who = "Current Parkland College students"
+source = "https://www.parkland.edu/Main/About-Parkland/Administration/Dean-of-Students/Student-Handbook/Technology"
+checked = 2026-12-31
+found_by = "script"

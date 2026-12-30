@@ -1,15 +1,19 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Seattle University
 
-**5 offers** · [School website](https://www.seattleu.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/seattle-university.toml)
+**6 offers** · [School website](https://www.seattleu.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/seattle-university.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 1
+## Software and subscriptions · 2
 
-[TimelyCare](https://www.seattleu.edu/life-at-seattle-u/health-wellness/timelycare/)
+[Microsoft 365](https://answers.seattleu.edu/student-support/faq/391158), [TimelyCare](https://www.seattleu.edu/life-at-seattle-u/health-wellness/timelycare/)
 
 Details for each one are under its field below.
+
+## Papers, notes and storage · 1
+
+- **[Microsoft 365](https://answers.seattleu.edu/student-support/faq/391158)**: Word, Excel, PowerPoint and other Office apps. Students get free access through the school's IT services. *For: Seattle University students.* Checked 2026-12-31 ✅ 🤖
 
 ## Help with classes · 1
 

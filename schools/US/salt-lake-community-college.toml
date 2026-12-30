@@ -28,3 +28,14 @@ who = "Students."
 source = "https://www.slcc.edu/thaynecenter/basic-needs/index.aspx"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft Copilot AI for students"
+category = "ai"
+summary = "An AI assistant, Copilot, that comes with the college Microsoft 365 account for students."
+who = "SLCC students with an SLCC Microsoft 365 account"
+how = "Log in with your SLCC credentials and open Copilot through your Microsoft 365 account."
+limits = "Needs SLCC login; the college asks users to follow instructors' guidelines on AI use."
+source = "https://support.slcc.edu/TDClient/105/Portal/KB/Article/5277/An-AI-for-Students-Copilot"
+checked = 2026-12-31
+found_by = "script"

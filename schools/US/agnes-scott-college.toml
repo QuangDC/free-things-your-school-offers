@@ -10,3 +10,13 @@ who = "Students."
 source = "https://www.agnesscott.edu/wellnesscenter/timelycare.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Office 365 Pro Plus cloud access for Agnes Scott students, signed up with the college email."
+who = "Agnes Scott students with an Agnes Scott email address."
+how = "Self-serve sign up with your Agnes Scott email address."
+source = "https://www.agnesscott.edu/its/new-student-faqs.html"
+checked = 2026-12-31
+found_by = "script"

@@ -67,3 +67,23 @@ who = "Students and staff."
 source = "https://it.ufl.edu/training/linkedin/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office 365 ProPlus apps, provided free to UF students."
+who = "UF students"
+limits = "Up to five free copies"
+source = "https://it.ufl.edu/services/for-students/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "UFApps software collection"
+category = "software"
+summary = "Over 180 free software applications for UF students and faculty."
+who = "Students and faculty with active GatorLink credentials"
+limits = "Requires active GatorLink credentials"
+source = "https://it.ufl.edu/services/for-students/"
+checked = 2026-12-31
+found_by = "script"

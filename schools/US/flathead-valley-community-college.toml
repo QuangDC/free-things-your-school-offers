@@ -19,3 +19,14 @@ who = "Students."
 source = "https://www.fvcc.edu/student-services/mental-health-support"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Food pantry"
+category = "food"
+summary = "Free food pantry for students who face an urgent food shortage."
+who = "Students actively taking courses who face an urgent food shortage"
+how = "Show your student ID"
+limits = "Must show a student ID"
+source = "https://www.fvcc.edu/student-services/health-wellness/food-pantry"
+checked = 2026-12-31
+found_by = "script"

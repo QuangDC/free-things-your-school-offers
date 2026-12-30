@@ -31,3 +31,12 @@ how = "Contact the Basic Needs Program listed on the student page."
 limits = "For students experiencing hardship."
 source = "https://www.unlv.edu/students"
 checked = 2026-12-30
+
+[[offers]]
+name = "LinkedIn Learning"
+category = "learning"
+summary = "Online video training library for courses on software, design, business and career skills."
+who = "UNLV students, faculty and staff"
+source = "https://www.it.unlv.edu/institutional-memberships/linkedinlearning"
+checked = 2026-12-31
+found_by = "script"

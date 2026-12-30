@@ -11,3 +11,13 @@ how = "Pick a location from the hub page; the main pantry is Miller Morgan 204C.
 limits = "Stock varies; one pantry is only for nursing students."
 source = "https://www.nccu.edu/dsa/nccu-resources/basic-needs-hub"
 checked = 2026-12-30
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office apps licensed by the university through its Microsoft Office Distribution Program."
+who = "Currently enrolled and future NCCU students (employees also eligible)"
+limits = "Up to 5 desktops or laptops, 5 tablets and 5 smartphones; annual subscription renewed each year; for NCCU-related use only."
+source = "https://nccu.edu/administration/its/microsoftatnccu.cfm"
+checked = 2026-12-31
+found_by = "script"

@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Pierce College at Puyallup
 
-**4 offers** · [School website](https://www.pierce.ctc.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/pierce-college-at-puyallup.toml)
+**5 offers** · [School website](https://www.pierce.ctc.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/pierce-college-at-puyallup.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -20,3 +20,7 @@
 ## Food · 1
 
 - **[Food pantry](https://www.pierce.ctc.edu/student-life-support/student-life/food-hygiene-pantry.html)**: Groceries from the school's food pantry. *For: Students.* Checked 2026-12-30 ✅ 🤖
+
+## Health, counselling and gym · 1
+
+- **[Mantra Health virtual mental health support](https://www.pierce.ctc.edu/news/2026/pierce-college-mantra-health.html)**: Virtual mental health support from Mantra Health, open 24 hours a day with no appointment needed. *For: Enrolled Pierce College students.* Checked 2026-12-31 ✅ 🤖

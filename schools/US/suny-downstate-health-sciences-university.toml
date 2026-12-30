@@ -10,3 +10,22 @@ who = "Students."
 source = "https://www.downstate.edu/education-training/student-services/student-counseling/index.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Adobe Express for students"
+category = "software"
+summary = "A web-based design tool for making graphics, videos, flyers and presentations, offered through the school's software knowledge base."
+who = "SUNY Downstate students"
+how = "Find the Adobe Express article in the school's Software and Applications knowledge base."
+source = "https://services.downstate.edu/TDClient/277/Portal/KB/Category/863/Software-Applications"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "EndNote citation tool"
+category = "software"
+summary = "EndNote, a citation and reference manager, which the school's public health resources page says students can get for free."
+who = "SUNY Downstate students"
+source = "https://www.downstate.edu/education-training/school-of-public-health/for-current-students/academic-resources.html"
+checked = 2026-12-31
+found_by = "script"

@@ -28,3 +28,12 @@ who = "Students."
 source = "https://www.wosc.edu/index.php?page=counseling"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Focus2 career exploration tool"
+category = "career"
+summary = "Online career exploration tool that the college provides to its students at no charge."
+who = "Western Oklahoma State College students"
+source = "https://www.wosc.edu/index.php?page=counseling"
+checked = 2026-12-31
+found_by = "script"

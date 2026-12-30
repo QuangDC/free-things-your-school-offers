@@ -19,3 +19,13 @@ who = "Students."
 source = "https://www.uidaho.edu/student-resources/academic-support/tutoring"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office can be downloaded at no cost by University of Idaho students."
+who = "University of Idaho students"
+how = "Follow the Microsoft Office install steps in the new student checklist, using your UI account."
+source = "https://support.uidaho.edu/TDClient/KB/ArticleDet?ID=1554"
+checked = 2026-12-31
+found_by = "script"

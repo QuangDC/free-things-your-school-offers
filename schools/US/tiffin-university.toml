@@ -46,3 +46,25 @@ who = "Students."
 source = "https://www.tiffin.edu/student-support/pfeiffer-library/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office 365 through the Tiffin University Microsoft volume license, installed on personal computers."
+who = "All current TU students"
+how = "Set up with your TU email address, following the IT office instructions"
+limits = "Install on up to 5 devices at a time; personal computers only"
+source = "https://www.tiffin.edu/student-support/information-technology-services/pc-recommendations/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "IT computing support (Walkup Help Desk)"
+category = "other"
+summary = "Walk-up IT help in the Hertzer Technology Center for connectivity, software problems and malware removal."
+who = "TU students"
+how = "Visit the Walkup Help Desk in the Hertzer Technology Center"
+limits = "Staff can inspect hardware but not repair or replace it; back up data first; first come, first served"
+source = "https://www.tiffin.edu/student-support/information-technology-services/walkup-help-desk/"
+checked = 2026-12-31
+found_by = "script"

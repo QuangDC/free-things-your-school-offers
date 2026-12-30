@@ -19,3 +19,14 @@ who = "Students."
 source = "https://www.apu.edu/counseling-center/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Student Health Center"
+category = "health"
+summary = "Campus health center offering free, confidential care to students, with or without outside insurance."
+who = "All APU students, with or without outside health insurance"
+how = "Visit the Student Health Center during clinic hours"
+limits = "Most treatments and tests are free, but some may cost money. Open Monday to Friday, 8 am to 5 pm."
+source = "https://www.apu.edu/articles/student-health-center-offers-accessible-and-affordable-care/"
+checked = 2026-12-31
+found_by = "script"

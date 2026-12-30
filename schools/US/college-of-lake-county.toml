@@ -10,3 +10,13 @@ who = "Students and staff."
 source = "https://www.clcillinois.edu/community/athletics-and-fitness-center"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Microsoft Office 365 access for current CLC students. The same page also mentions free Canva access."
+who = "Current CLC students"
+limits = "Free access lasts for as long as you are a current student at CLC."
+source = "https://www.clcillinois.edu/why-clc/how-will-clc-help-me-to-be-successful/supporting-your-academic-journey"
+checked = 2026-12-31
+found_by = "script"

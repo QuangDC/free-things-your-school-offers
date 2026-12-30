@@ -1,15 +1,19 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Norfolk State University
 
-**3 offers** · [School website](https://www.nsu.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/norfolk-state-university.toml)
+**4 offers** · [School website](https://www.nsu.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/norfolk-state-university.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 1
+## Software and subscriptions · 2
 
-[TimelyCare](https://www.nsu.edu/Campus-Life/Services-and-Resources/Counseling-Center/Timely-Care)
+[Microsoft 365](https://www.nsu.edu/About/Administrative-Offices-Services/oit/Departments/Client-Services/Student-Software), [TimelyCare](https://www.nsu.edu/Campus-Life/Services-and-Resources/Counseling-Center/Timely-Care)
 
 Details for each one are under its field below.
+
+## Papers, notes and storage · 1
+
+- **[Microsoft 365](https://www.nsu.edu/About/Administrative-Offices-Services/oit/Departments/Client-Services/Student-Software)**: Office 365 apps (Word, Excel, PowerPoint, Outlook, OneDrive, OneNote, Teams) for students, on web, Windows, Mac and mobile. Access is provided only as long as the student is enrolled in credit hours at NSU. *For: NSU students who are enrolled in credit hours.* Checked 2026-12-31 ❔ 🤖
 
 ## Help with classes · 1
 

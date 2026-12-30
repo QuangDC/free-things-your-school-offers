@@ -55,3 +55,12 @@ who = "Students."
 source = "https://www.findlay.edu/campus-life/academic-support/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Group exercise classes"
+category = "health"
+summary = "Free group fitness classes such as spinning, Zumba, yoga, Pilates and cardio kickboxing."
+who = "All University of Findlay students, faculty and staff."
+source = "https://www.findlay.edu/offices/student-affairs/recreational-services/exercise-classes"
+checked = 2026-12-31
+found_by = "script"

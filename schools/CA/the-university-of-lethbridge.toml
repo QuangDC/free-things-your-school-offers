@@ -10,3 +10,13 @@ who = "Students."
 source = "https://www.ulethbridge.ca/campus-life/ask-help"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "LinkedIn Learning for Dhillon students"
+category = "learning"
+summary = "Online library of video courses on business and tech skills, open to students of the Dhillon School of Business."
+who = "Dhillon School of Business students"
+limits = "Only for Dhillon School of Business students."
+source = "https://www.ulethbridge.ca/dhillon/linkedin-learning"
+checked = 2026-12-31
+found_by = "script"

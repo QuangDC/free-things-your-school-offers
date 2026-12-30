@@ -1,9 +1,19 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Sauk Valley Community College
 
-**3 offers** · [School website](https://www.svcc.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/sauk-valley-community-college.toml)
+**4 offers** · [School website](https://www.svcc.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/sauk-valley-community-college.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
+
+## Software and subscriptions · 1
+
+[Microsoft 365](https://www.svcc.edu/students/handbook/5-technology-resources.html)
+
+Details for each one are under its field below.
+
+## Papers, notes and storage · 1
+
+- **[Microsoft 365](https://www.svcc.edu/students/handbook/5-technology-resources.html)**: Office 365 apps such as Word, Excel, PowerPoint and OneNote that SVCC students can install at no cost. Must register with the Sauk email address; can be installed on up to five devices including mobile devices. Register and download at office.com/getoffice365 using your Sauk email address. *For: SVCC students who register with their Sauk email address.* Checked 2026-12-31 ✅ 🤖
 
 ## Laptops and equipment to borrow · 1
 

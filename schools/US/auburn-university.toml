@@ -19,3 +19,12 @@ who = "Students."
 source = "https://studentaffairs.auburn.edu/acsc/programs-resources/campus-food-pantry/index.php"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Adobe Creative Cloud"
+category = "software"
+summary = "Adobe Creative Cloud app suite, offered to Auburn students for school and personal projects."
+who = "Enrolled Auburn University students"
+source = "https://career.auburn.edu/resources/adobe-auburn/"
+checked = 2026-12-31
+found_by = "script"

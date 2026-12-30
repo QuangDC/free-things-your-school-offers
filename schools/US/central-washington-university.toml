@@ -10,3 +10,14 @@ who = "Students."
 source = "https://www.cwu.edu/student-life/student-support/index.php"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft 365 apps (Word, Excel, PowerPoint, Outlook, OneNote, OneDrive) provided free by CWU."
+who = "CWU students"
+how = "Access through office.microsoft.com"
+limits = "Only for personally-owned devices"
+source = "https://www.cwu.edu/about/offices/information-services/computer-support-services/computer-software/licensed-software-for-faculty-students.php"
+checked = 2026-12-31
+found_by = "script"

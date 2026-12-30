@@ -1,15 +1,19 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # St. Cloud Technical & Community College
 
-**4 offers** · [School website](https://sctcc.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/st-cloud-technical-community-college.toml)
+**5 offers** · [School website](https://sctcc.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/st-cloud-technical-community-college.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 1
+## Software and subscriptions · 2
 
-[Microsoft 365](https://sctcc.edu/technology-services)
+[AzureDev developer tools](https://sctcc.edu/technology-services), [Microsoft 365](https://sctcc.edu/technology-services)
 
 Details for each one are under its field below.
+
+## Computing and IT · 1
+
+- **[AzureDev developer tools](https://sctcc.edu/technology-services)**: Free Microsoft developer toolkit, including Visual Studio Enterprise, for students and faculty. *For: SCTCC students and faculty.* Checked 2026-12-31 ✅ 🤖
 
 ## Papers, notes and storage · 1
 

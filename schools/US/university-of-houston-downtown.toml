@@ -19,3 +19,14 @@ who = "Students and staff."
 source = "https://www.uhd.edu/computing/uss/microsoft-teams.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft Azure Dev Tools for Teaching"
+category = "software"
+summary = "Free access to a set of Microsoft developer and server tools, such as Visual Studio, SQL Server and Project."
+who = "UHD students, after verifying their UHD student email"
+how = "Verify your UHD student email, then download through the Azure for Education portal."
+limits = "For academic use. Students must verify their status first."
+source = "https://www.uhd.edu/computing/uss/azure-dev-tools-for-teaching.aspx"
+checked = 2026-12-31
+found_by = "script"

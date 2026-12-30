@@ -19,3 +19,13 @@ who = "Students."
 source = "https://www.gvltec.edu/student_resources/student_support/tutoring/online-tutoring.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office 365 programs provided by Greenville Technical College to its students at no cost."
+who = "GTC students and employees"
+how = "Access it through GTC4me, following the instructions in the college video."
+source = "https://askus.library.gvltec.edu/faq?gid=489&qid=151591"
+checked = 2026-12-31
+found_by = "script"

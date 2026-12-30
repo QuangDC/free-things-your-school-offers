@@ -55,3 +55,14 @@ who = "Students."
 source = "https://www.uww.edu/uhcs"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft 365 Office apps that UW-Whitewater IT lists under its free software for students."
+who = "UW-Whitewater students and employees"
+how = "Sign in to the Office 365 apps with your UWW email address."
+limits = "Access ends when enrollment at UW-Whitewater is discontinued."
+source = "https://www.uww.edu/its/4u"
+checked = 2026-12-31
+found_by = "script"

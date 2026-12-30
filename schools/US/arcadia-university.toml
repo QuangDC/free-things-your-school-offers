@@ -10,3 +10,22 @@ who = "Students."
 source = "https://www.arcadia.edu/academics/resources/peer-tutoring/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Word, Excel, PowerPoint, OneNote and Teams for students, signed up through Office 365 Education with a school email address."
+who = "Arcadia students and educators with a valid school email address"
+how = "Sign up for Office 365 Education using your Arcadia school email address."
+source = "https://www.arcadia.edu/life-arcadia/campus-life-resources/student-handbook/student-services-and-facilities/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "LinkedIn Learning courses"
+category = "learning"
+summary = "Online courses from industry experts, offered through the Landman Library's online resources."
+who = "Arcadia faculty and students"
+source = "https://www.arcadia.edu/library/library-support-teaching-learning-and-research/ebooks-streaming-media-and-more"
+checked = 2026-12-31
+found_by = "script"

@@ -37,3 +37,14 @@ who = "Students."
 source = "https://www.lccc.wy.edu/life/clothingBank.aspx"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Semester laptop checkout from library"
+category = "hardware"
+summary = "Ludden Library lends laptops for a semester, run with the IT department and partly funded by student fees."
+who = "Current LCCC students, as laptops are available"
+how = "Visit Ludden Library early, since laptops are in high demand, and sign the checkout agreement."
+limits = "One semester loan; subject to availability; students under 18 need a parent or guardian to sign; borrowed laptops may be remotely wiped."
+source = "https://libguides.lccc.wy.edu/aboutcollections/laptops"
+checked = 2026-12-31
+found_by = "script"

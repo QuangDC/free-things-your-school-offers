@@ -46,3 +46,12 @@ who = "Students."
 source = "https://www.seattleu.edu/life-at-seattle-u/health-wellness/timelycare/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Word, Excel, PowerPoint and other Office apps. Students get free access through the school's IT services."
+who = "Seattle University students"
+source = "https://answers.seattleu.edu/student-support/faq/391158"
+checked = 2026-12-31
+found_by = "script"

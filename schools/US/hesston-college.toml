@@ -10,3 +10,12 @@ who = "Students."
 source = "https://hesston.edu/student-life/counseling-services/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "A free Microsoft Office 365 account with Office apps for students and OneDrive cloud storage."
+who = "Current Hesston College students with a college network account"
+source = "https://it.hesston.edu/STARTHERE/accounts"
+checked = 2026-12-31
+found_by = "script"

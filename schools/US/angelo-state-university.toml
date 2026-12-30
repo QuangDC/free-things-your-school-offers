@@ -28,3 +28,13 @@ who = "Students and staff."
 source = "https://www.angelo.edu/academics/coursera.php"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Office 365 desktop apps and 1 TB of OneDrive storage, offered by ASU IT through a Microsoft licensing agreement."
+who = "Currently enrolled ASU students (the offer also covers active faculty and staff)"
+limits = "1 TB OneDrive storage. Access lasts two months after a student is no longer enrolled."
+source = "https://www.angelo.edu/administrative-support/information-technology/support/purchasing/"
+checked = 2026-12-31
+found_by = "script"

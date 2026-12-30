@@ -10,3 +10,14 @@ who = "Students."
 source = "https://vermontstate.edu/academics/student-success/academic-support/tutoring/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "A licensed copy of Microsoft Office 365 (Word, Excel, PowerPoint, Outlook, Teams, OneNote and more) to install on your own computer."
+who = "All Vermont State University students"
+how = "Install the licensed version of Office 365 on your own computer using your university account."
+limits = "The license stays active only until the student leaves or graduates."
+source = "https://vermontstate.edu/about/governance-compliance/policies-and-handbooks/student-tech-requirements/"
+checked = 2026-12-31
+found_by = "script"

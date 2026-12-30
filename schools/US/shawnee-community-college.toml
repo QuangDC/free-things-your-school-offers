@@ -19,3 +19,13 @@ who = "Students."
 source = "https://www.shawneecc.edu/trio/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Online tutoring (eTutoring)"
+category = "learning"
+summary = "Online help from tutors: a writing lab, live chat tutoring, a question board and a resource library."
+who = "All Shawnee Community College students"
+limits = "Writing feedback takes 24 to 48 hours. Tutors do not edit papers or solve math, statistics or chemistry problems for you."
+source = "https://shawneecc.edu/student-success-center/tutoring-center/etutoring/"
+checked = 2026-12-31
+found_by = "script"

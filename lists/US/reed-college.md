@@ -1,19 +1,23 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Reed College
 
-**6 offers** · [School website](https://www.reed.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/reed-college.toml)
+**7 offers** · [School website](https://www.reed.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/reed-college.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 1
+## Software and subscriptions · 2
 
-[Microsoft 365](https://www.reed.edu/it/facilities/getting-equipment.html)
+[ArcGIS copy for one year](https://www.reed.edu/it/help/software/gis.html), [Microsoft 365](https://www.reed.edu/it/facilities/getting-equipment.html)
 
 Details for each one are under its field below.
 
 ## Design, art, film and media · 1
 
 - **[Camera and equipment loans](https://library.reed.edu/hours.html)**: Borrow equipment such as cameras, projectors or calculators. *For: Students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
+
+## Engineering and architecture · 1
+
+- **[ArcGIS copy for one year](https://www.reed.edu/it/help/software/gis.html)**: Reed students can get a free copy of the ArcGIS mapping software for one year. Free for one year while enrolled in classes. *For: Currently enrolled Reed students.* Also for: Science, maths and data. Checked 2026-12-31 ✅ 🤖
 
 ## Papers, notes and storage · 1
 

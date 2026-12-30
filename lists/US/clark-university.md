@@ -1,13 +1,23 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Clark University
 
-**2 offers** · [School website](https://www.clarku.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/clark-university.toml)
+**3 offers** · [School website](https://www.clarku.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/clark-university.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
+
+## Software and subscriptions · 1
+
+[Microsoft 365](https://www.clarku.edu/information-technology-services/software/)
+
+Details for each one are under its field below.
 
 ## Design, art, film and media · 1
 
 - **[Camera and equipment loans](https://www.clarku.edu/library/student-services/)**: Borrow equipment such as cameras, projectors or calculators. *For: Students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
+
+## Papers, notes and storage · 1
+
+- **[Microsoft 365](https://www.clarku.edu/information-technology-services/software/)**: Clark offers Microsoft Office 365 (Word, Excel, PowerPoint and more) free to current students, installable on up to five personal devices. Installable on up to five personal Windows or Mac devices. *For: Current Clark University students, faculty and staff.* Checked 2026-12-31 ✅ 🤖
 
 ## Laptops and equipment to borrow · 1
 

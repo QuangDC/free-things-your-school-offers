@@ -10,3 +10,14 @@ who = "Students."
 source = "https://www.kilgore.edu/academics/tutoring-labs/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Computer access and printing at The Zone"
+category = "printing"
+summary = "Free computer use and printing at The Zone tutoring labs in Kilgore and Longview-North."
+who = "Kilgore College students who use The Zone labs"
+how = "Go to The Zone tutoring lab in Kilgore or the Longview-North Zone during opening hours."
+limits = "Listed for The Zone locations only. Open Monday to Thursday, 8 a.m. to 5 p.m.; hours may change for holidays."
+source = "https://www.kilgore.edu/academics/tutoring-labs/"
+checked = 2026-12-31
+found_by = "script"

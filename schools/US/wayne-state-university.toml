@@ -59,3 +59,13 @@ who = "Students."
 source = "https://library.wayne.edu/spaces-tech/computing"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "A free full copy of Microsoft Office for Apple and PC computers and some mobile devices."
+who = "Most enrolled Wayne State students (most full-time staff also qualify)"
+limits = "Install on up to five devices and five computers."
+source = "https://tech.wayne.edu/software-hardware/software/microsoft-office"
+checked = 2026-12-31
+found_by = "script"

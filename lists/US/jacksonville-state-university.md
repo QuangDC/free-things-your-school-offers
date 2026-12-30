@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Jacksonville State University
 
-**4 offers** · [School website](https://www.jsu.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/jacksonville-state-university.toml)
+**5 offers** · [School website](https://www.jsu.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/jacksonville-state-university.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -22,6 +22,10 @@ Details for each one are under its field below.
 ## Help with classes · 1
 
 - **[Tutoring](https://www.jsu.edu/studentsuccess/academic-support/tutoring.html)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+
+## Getting around · 1
+
+- **[Jax Transit bus service](https://www.jsu.edu/transit/bus/index.html)**: Campus bus service run by JSU on three fixed routes: Red (west campus), Blue (east campus) and Gold (off-campus). Fixed routes only. Daytime service Monday to Thursday 7:00 am to 8:00 pm and Friday 7:00 am to 4:30 pm. Ride any Jax Transit route (Red, Blue or Gold) during service hours. *For: Currently enrolled JSU students, faculty and staff only; not open to the public.* Checked 2026-12-31 ✅ 🤖
 
 ## Health, counselling and gym · 1
 

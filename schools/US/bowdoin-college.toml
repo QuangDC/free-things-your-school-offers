@@ -10,3 +10,12 @@ who = "Students."
 source = "https://www.bowdoin.edu/security/bowdoin-shuttle/index.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "LinkedIn Learning"
+category = "learning"
+summary = "Online business and skills courses through LinkedIn Learning, offered free to Bowdoin students."
+who = "Bowdoin students"
+source = "https://www.bowdoin.edu/cxd/careers/business.html"
+checked = 2026-12-31
+found_by = "script"

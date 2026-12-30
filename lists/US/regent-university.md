@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Regent University
 
-**3 offers** · [School website](https://www.regent.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/regent-university.toml)
+**4 offers** · [School website](https://www.regent.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/regent-university.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -18,6 +18,10 @@ Details for each one are under its field below.
 ## Getting around · 1
 
 - **[Bus, shuttle or transit rides](https://www.regent.edu/student-life/student-housing/)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
+
+## Food · 1
+
+- **[Student food pantry](https://cdn.regent.edu/student-life/regent-university-student-life-establishes-campus-food-pantry/)**: Campus food pantry in the Dede Robertson Student Center, Room 235, run by Student Life. Open on Mondays and Thursdays during the academic year only. Visit Room 235 in the Dede Robertson Student Center on Mondays or Thursdays, 11 a.m. to 1 p.m. during the academic year. Contact asteele@regent.edu for access. *For: Regent University students.* Checked 2026-12-31 ✅ 🤖
 
 ## Health, counselling and gym · 1
 

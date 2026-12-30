@@ -10,3 +10,13 @@ who = "Students."
 source = "https://www.mcad.edu/student-life/health-and-wellness"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Adobe Creative Cloud for degree students"
+category = "software"
+summary = "Adobe Creative Cloud apps that MCAD provides to eligible students through their college account, for use on a personal computer."
+who = "Degree-seeking students, including graduate students, with an MCAD account."
+how = "Sign in with your MCAD account to install Adobe CC on a personal computer. Helpdesk details are on the MCAD intranet."
+source = "https://intranet.mcad.edu/tags/adobe"
+checked = 2026-12-31
+found_by = "script"

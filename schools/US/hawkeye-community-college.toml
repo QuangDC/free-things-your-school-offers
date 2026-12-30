@@ -28,3 +28,21 @@ who = "Students."
 source = "https://www.hawkeyecollege.edu/students/resources/library/borrowing-materials"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Glean lecture and note tool"
+category = "learning"
+summary = "Glean, a lecture-recording and note-taking app, offered through the college's Student Accessibility Services office."
+who = "Hawkeye Community College students, through Student Accessibility Services"
+source = "https://www.hawkeyecollege.edu/students/support/accessibility-services/apps"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Kurzweil 3000 text-to-speech reader"
+category = "learning"
+summary = "Kurzweil 3000, a text-to-speech reader, offered through the college's Student Accessibility Services office."
+who = "Hawkeye Community College students, through Student Accessibility Services"
+source = "https://www.hawkeyecollege.edu/students/support/accessibility-services/apps"
+checked = 2026-12-31
+found_by = "script"

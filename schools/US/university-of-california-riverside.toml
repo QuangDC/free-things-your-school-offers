@@ -46,3 +46,14 @@ who = "Students."
 source = "https://careers.ucr.edu/linkedin-learning"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "UCR's IT blog says students can get academic software such as Microsoft Office 365, ArcGIS and MATLAB from the ITS catalog at no charge."
+who = "UC Riverside students"
+how = "Find the titles in the ITS Software Catalog in the IT service portal and download them."
+limits = "Only titles in the catalog are offered."
+source = "https://its.ucr.edu/blog/2024/09/20/student-technology-fee-offers-tech-tools-and-services-all-highlanders"
+checked = 2026-12-31
+found_by = "script"

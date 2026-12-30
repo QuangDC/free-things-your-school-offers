@@ -19,3 +19,22 @@ who = "Students."
 source = "https://library.pitt.edu/media-services"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office apps that Pitt students can use at no cost through their Pitt account."
+who = "Pitt-Bradford students with a Pitt account"
+source = "https://www.upb.pitt.edu/techfaq"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "OneDrive cloud storage"
+category = "cloud"
+summary = "Free Microsoft OneDrive cloud storage for students, reached through their Pitt account."
+who = "All students with a Pitt account"
+how = "Access it through your Pitt account in My Pitt."
+source = "https://www.upb.pitt.edu/techfaq"
+checked = 2026-12-31
+found_by = "script"

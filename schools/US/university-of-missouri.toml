@@ -19,3 +19,12 @@ who = "Students."
 source = "https://wellbeing.missouri.edu/timelycare/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Software Anywhere (online university software)"
+category = "software"
+summary = "Online access to university software that runs from any internet-connected computer."
+who = "Enrolled Mizzou students and staff"
+source = "https://doit.missouri.edu/services/software/supported-software/"
+checked = 2026-12-31
+found_by = "script"

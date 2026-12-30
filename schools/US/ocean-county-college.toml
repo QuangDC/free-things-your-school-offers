@@ -28,3 +28,13 @@ who = "Students."
 source = "https://www.ocean.edu/campus-life/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Web-based Microsoft Office apps the college provides to students at no charge, reached through its student portal."
+who = "Students (sign in with OCC email)"
+how = "Sign in to Ocean Connect with your OCC email address and open OneDrive to reach Office."
+source = "https://www.ocean.edu/programs-courses/welcome-to-e-learning-and-learning-enterprises/student-resources/"
+checked = 2026-12-31
+found_by = "script"

@@ -19,3 +19,13 @@ who = "Students."
 source = "https://www.frc.edu/studentservices/health-services"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft 365 Office apps installed free on personal devices."
+who = "All current FRC students"
+limits = "Up to 5 individual-use devices"
+source = "https://www.frc.edu/distanceeducation/online-student-services"
+checked = 2026-12-31
+found_by = "script"

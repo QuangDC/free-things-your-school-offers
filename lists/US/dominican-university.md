@@ -1,9 +1,23 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Dominican University
 
-**2 offers** · [School website](https://www.dom.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/dominican-university.toml)
+**4 offers** · [School website](https://www.dom.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/dominican-university.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
+
+## Software and subscriptions · 2
+
+[LinkedIn Learning training videos](https://www.dom.edu/information-technology/software), [Microsoft 365](https://support.dom.edu/TDClient/2074/Portal/KB/ArticleDet?ID=45438)
+
+Details for each one are under its field below.
+
+## Business, economics and marketing · 1
+
+- **[LinkedIn Learning training videos](https://www.dom.edu/information-technology/software)**: Online training library of video courses from LinkedIn Learning, provided through the university's agreement with the vendor. *For: Faculty, staff and students.* Also for: Help with classes, Finding a job. Checked 2026-12-31 ✅ 🤖
+
+## Papers, notes and storage · 1
+
+- **[Microsoft 365](https://support.dom.edu/TDClient/2074/Portal/KB/ArticleDet?ID=45438)**: Office 365 desktop apps (Word, Excel, PowerPoint, Outlook and more) that the university lets students install on their own computers. Up to five PCs or Macs and five tablets. Access app not on Mac. Licenses stay available while the student email account is active, about 6 months after graduation. Follow the 'How Do I Download Microsoft Office 365?' steps in the university IT help article. *For: Current students, full-time faculty and staff.* Checked 2026-12-31 ✅ 🤖
 
 ## Help with classes · 1
 

@@ -19,3 +19,12 @@ who = "Students."
 source = "https://www.hccs.edu/student-life--services/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Software (Microsoft, Adobe and more)"
+category = "software"
+summary = "HCC lists free software such as Microsoft and Adobe products in its emergency help technology resources section."
+who = "All HCC students"
+source = "https://www.hccs.edu/paying-for-college/financial-aid--scholarships/grants/emergency-help/"
+checked = 2026-12-31
+found_by = "script"

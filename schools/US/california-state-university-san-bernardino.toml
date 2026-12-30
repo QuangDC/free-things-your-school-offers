@@ -46,3 +46,12 @@ who = "Students."
 source = "https://www.csusb.edu/its/software/student-software"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Over 300 online practice exams (HETS)"
+category = "learning"
+summary = "Over 300 online practice exams through the HETS Virtual Plaza."
+who = "CSUSB students"
+source = "https://www.csusb.edu/its/software/student-software"
+checked = 2026-12-31
+found_by = "script"

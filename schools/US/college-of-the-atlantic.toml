@@ -37,3 +37,23 @@ who = "Students."
 source = "https://www.coa.edu/student-life/health-wellness/timelycare/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Word, Excel, PowerPoint and other Office apps, provided to enrolled students through the college."
+who = "Enrolled College of the Atlantic students"
+limits = "Install on up to five personal devices"
+source = "https://www.coa.edu/resources/computer-services/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Adobe Creative Cloud apps"
+category = "software"
+summary = "Photoshop, Illustrator, InDesign and related Adobe creative apps, available to students at no cost."
+who = "Enrolled College of the Atlantic students"
+limits = "Install on up to three personal devices"
+source = "https://www.coa.edu/resources/computer-services/"
+checked = 2026-12-31
+found_by = "script"

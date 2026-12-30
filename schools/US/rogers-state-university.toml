@@ -28,3 +28,13 @@ who = "Students and staff."
 source = "https://libguides.rsu.edu/az/databases"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft 365 online versions of Word, Excel, PowerPoint and other Office apps, provided to RSU students through their university account."
+who = "RSU students with an RSU email account"
+how = "Sign in at office.com with your RSU email address and password"
+source = "https://my.rsu.edu/ICS/System_Requirements.jnz"
+checked = 2026-12-31
+found_by = "script"

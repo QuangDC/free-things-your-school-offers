@@ -1,9 +1,19 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Montgomery Community College
 
-**1 offer** · [School website](https://www.montgomery.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/montgomery-community-college.toml)
+**2 offers** · [School website](https://www.montgomery.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/montgomery-community-college.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
+
+## Software and subscriptions · 1
+
+[Microsoft 365](https://www.montgomery.edu/technical-help/)
+
+Details for each one are under its field below.
+
+## Papers, notes and storage · 1
+
+- **[Microsoft 365](https://www.montgomery.edu/technical-help/)**: Microsoft Office desktop apps that Montgomery Community College students can install on their own computers at no charge. Up to five devices per student. *For: MCC students with an MCC student email account.* Checked 2026-12-31 ✅ 🤖
 
 ## Help with classes · 1
 

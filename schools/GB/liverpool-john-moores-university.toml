@@ -37,3 +37,12 @@ who = "Students."
 source = "https://www.ljmu.ac.uk/discover/student-support/cost-of-living-support"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "MindGenius mind mapping software"
+category = "software"
+summary = "Mind map tool for project planning and exploring new topics. LJMU lists it among its free software packages that students can download and use on personal devices."
+who = "LJMU students"
+source = "https://www.ljmu.ac.uk/students/before-you-arrive/free-it-software-and-services"
+checked = 2026-12-31
+found_by = "script"

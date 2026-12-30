@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Sweet Briar College
 
-**3 offers** · [School website](https://www.sbc.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/sweet-briar-college.toml)
+**4 offers** · [School website](https://www.sbc.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/sweet-briar-college.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -22,3 +22,7 @@ Details for each one are under its field below.
 ## Laptops and equipment to borrow · 1
 
 - **[Laptops for students](https://www.sbc.edu/technology-services/faqs/)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+
+## Help with classes · 1
+
+- **[Software tutorials and training courses](https://www.sbc.edu/technology-services/resources/)**: Free online software training videos and courses for students, including Canvas Guides, Infobase Learning Cloud and KnowBe4 training. Infobase requires college single sign-on. Content covers software skills and cybersecurity awareness. Use your college single sign-on to access the training resources; requests go to the help desk. *For: Current students, faculty and staff.* Checked 2026-12-31 ✅ 🤖

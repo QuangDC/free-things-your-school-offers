@@ -37,3 +37,14 @@ who = "Students and staff."
 source = "https://www.adelphi.edu/it-services/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "LinkedIn Learning video courses"
+category = "learning"
+summary = "Online library of video courses on business, creative and tech skills, taught by industry experts."
+who = "Adelphi students, signing in through eCampus single sign-on"
+how = "Log in to eCampus with single sign-on, then open LinkedIn Learning and link your LinkedIn account."
+limits = "LinkedIn session must stay active (6 months maximum). Only your learning activity is shared with the university."
+source = "https://www.adelphi.edu/it-services/linkedin-learning/"
+checked = 2026-12-31
+found_by = "script"

@@ -19,3 +19,13 @@ who = "Students."
 source = "https://germanna.edu/student-experience/personal-support/mental-health-resources"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Office 365 cloud subscription that Germanna students can install on their own devices using their student email."
+who = "Germanna Community College students"
+how = "Sign in to the Office 365 portal with your VCCS student email and password, then follow Microsoft's install steps."
+source = "https://germanna.edu/node/755"
+checked = 2026-12-31
+found_by = "script"

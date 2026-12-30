@@ -37,3 +37,14 @@ who = "Students and staff."
 source = "https://www.ul.ie/brightspace/articles/sharing-linkedin-learning-content-on-your-brightspace-courses"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Regional Writing Centre tutoring"
+category = "learning"
+summary = "Free writing support at the Regional Writing Centre, with workshops and peer tutoring sessions."
+who = "UL students, undergraduate and postgraduate"
+how = "Drop in during opening hours or book a peer tutoring session."
+limits = "One peer tutoring booking at a time. Cancel at least two hours ahead. The centre does not proofread."
+source = "https://ul.ie/regional-writing-centre/faqs"
+checked = 2026-12-31
+found_by = "script"

@@ -10,3 +10,14 @@ who = "Students."
 source = "https://www.northark.edu/tutoring/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Laptop checkout for a full semester"
+category = "hardware"
+summary = "Students can borrow a laptop from the Learning Resource Center for a whole semester."
+who = "North Arkansas College students"
+how = "Check out a laptop at the Learning Resource Center (library)."
+limits = "Late returns of equipment, books or DVDs incur a non-refundable $10.00 late fee."
+source = "https://www.northark.edu/learning-resource-center/"
+checked = 2026-12-31
+found_by = "script"

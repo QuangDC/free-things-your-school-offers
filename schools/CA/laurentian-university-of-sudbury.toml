@@ -28,3 +28,12 @@ who = "Students and staff."
 source = "https://biblio.laurentian.ca/guides/equipment"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Laurentian students can sign up for free desktop Word, Excel and PowerPoint through the Microsoft 365 Education link on the recommended technology page."
+who = "Laurentian students, with their student login"
+source = "https://laurentian.ca/academics/online-distance-education/recommended-technology"
+checked = 2026-12-31
+found_by = "script"

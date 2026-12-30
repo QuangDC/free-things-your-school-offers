@@ -10,3 +10,13 @@ who = "Students."
 source = "https://www.mscc.edu/academics/programs/tutoring/index.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office installed free of charge on up to five of a student's devices."
+who = "Motlow State students"
+limits = "Up to five devices"
+source = "https://www.mscc.edu/students/great-start.html"
+checked = 2026-12-31
+found_by = "script"

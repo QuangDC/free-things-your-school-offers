@@ -19,3 +19,12 @@ who = "Students."
 source = "https://www.ferris.edu/student-life/deanofstudents/bulldog-pantry.htm"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft products for KCAD students"
+category = "software"
+summary = "Free Microsoft Office products offered by KCAD, the Ferris art and design college."
+who = "Current KCAD students"
+source = "https://www.ferris.edu/redirects/kcad/current-students/technology.html"
+checked = 2026-12-31
+found_by = "script"

@@ -19,3 +19,14 @@ who = "Students."
 source = "https://www.wku.edu/its/students/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "SPSS software license"
+category = "software"
+summary = "WKU offers students a free SPSS statistics software license for use on their own personal devices."
+who = "WKU students"
+how = "Contact the ITS Service Desk or submit the online service request to get a license."
+limits = "License is for personal device use only."
+source = "https://td.wku.edu/TDClient/34/Portal/KB/Article/2346/SPSS-License-Cost"
+checked = 2026-12-31
+found_by = "script"

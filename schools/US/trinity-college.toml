@@ -19,3 +19,14 @@ who = "Students."
 source = "https://www.trincoll.edu/dean-of-students/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office apps and OneDrive storage through the Trinity student account, downloaded from the Microsoft 365 portal."
+who = "Current Trinity College students with a Trinity login"
+how = "Sign in at m365.cloud.microsoft/apps with your Trinity login, then download the Office applications."
+limits = "Access ends when you graduate or leave the college, including OneDrive. Access also stops while you are withdrawn."
+source = "https://www.trincoll.edu/tdi/technology/software/office365/"
+checked = 2026-12-31
+found_by = "script"

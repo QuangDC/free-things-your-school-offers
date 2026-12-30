@@ -55,3 +55,12 @@ who = "Students."
 source = "https://www.goldenwestcollege.edu/student-health-center/timelycare/index.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "A free Office 365 subscription for students, with Word, Excel, PowerPoint and OneNote."
+who = "Enrolled students at Golden West College"
+source = "https://www.goldenwestcollege.edu/tech-support/index.html"
+checked = 2026-12-31
+found_by = "script"

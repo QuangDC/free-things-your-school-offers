@@ -10,3 +10,23 @@ who = "Students."
 source = "https://www.lycoming.edu/student-affairs-and-success/international-students.aspx"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Microsoft Office 365 access for Lycoming students, installed through the Microsoft portal."
+who = "Lycoming College students"
+how = "Go to portal.office.com, sign in with your Lycoming email, then use the install option and follow the steps."
+source = "https://www.lycoming.edu/its/information-commons/office-365.aspx"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Adobe Suite and DaVinci Resolve in editing lab"
+category = "software"
+summary = "Free use of the Adobe Suite, DaVinci Resolve and other editing software in the Film and Video Arts editing lab."
+who = "Film and Video Arts students at Lycoming College"
+how = "Use the film and video editing lab on campus."
+source = "https://www.lycoming.edu/film-video-arts/"
+checked = 2026-12-31
+found_by = "script"

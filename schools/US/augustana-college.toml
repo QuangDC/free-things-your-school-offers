@@ -28,3 +28,13 @@ who = "Students."
 source = "https://www.augustana.edu/student-life/student-counseling-service"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office desktop and mobile apps that Augustana ITS provides to current students at no charge."
+who = "Current Augustana students"
+limits = "Install on five desktop or laptop computers and five mobile devices. License is active until students graduate."
+source = "https://www.augustana.edu/about-us/offices/ITS/FAQ/Incoming"
+checked = 2026-12-31
+found_by = "script"

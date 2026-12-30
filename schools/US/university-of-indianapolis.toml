@@ -19,3 +19,13 @@ who = "Students."
 source = "https://uindy.edu/studentcounseling/timelycare"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "A free Microsoft 365 account for UIndy students and employees, with Office apps and OneDrive storage."
+who = "UIndy students and employees"
+how = "Follow the UIndy guide to access your free Microsoft 365 account."
+source = "https://techguides.uindy.edu/a/927911"
+checked = 2026-12-31
+found_by = "script"

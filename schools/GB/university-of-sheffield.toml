@@ -21,3 +21,12 @@ how = "Log in to MUSE, open 'My services' and choose LinkedIn Learning."
 limits = "Needs a University login; the page does not mention access after graduating."
 source = "https://su.sheffield.ac.uk/advice-and-support/work-and-employability/developing-your-employability"
 checked = 2026-12-30
+
+[[offers]]
+name = "Professional and academic software access"
+category = "software"
+summary = "Free access to a wide range of professional and academic software for study."
+who = "Students studying at the University of Sheffield"
+source = "https://sheffield.ac.uk/it-services/prospective-students"
+checked = 2026-12-31
+found_by = "script"

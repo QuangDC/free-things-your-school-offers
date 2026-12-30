@@ -39,3 +39,12 @@ who = "Students."
 source = "https://www.memphis.edu/firstgen/careercloset/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Online tutoring (CASA)"
+category = "learning"
+summary = "Online tutoring from CASA, where you connect with a tutor or submit questions online."
+who = "All UofM students"
+source = "https://www.memphis.edu/casa/tutoring/"
+checked = 2026-12-31
+found_by = "script"

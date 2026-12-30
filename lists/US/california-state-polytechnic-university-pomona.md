@@ -1,9 +1,19 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # California State Polytechnic University, Pomona (Cal Poly Pomona)
 
-**2 offers** · [School website](https://www.cpp.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/california-state-polytechnic-university-pomona.toml)
+**3 offers** · [School website](https://www.cpp.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/california-state-polytechnic-university-pomona.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
+
+## Software and subscriptions · 1
+
+[Adobe Creative Cloud free license](https://www.cpp.edu/it/software-list.shtml)
+
+Details for each one are under its field below.
+
+## Design, art, film and media · 1
+
+- **[Adobe Creative Cloud free license](https://www.cpp.edu/it/software-list.shtml)**: Free annual Adobe Creative Cloud license that enrolled students can turn on from their student account portal. Enable the free Adobe CC license from the Account tab of the Bronco Account Portal. *For: Enrolled students at Cal Poly Pomona.* Checked 2026-12-31 ✅ 🤖
 
 ## Help with classes · 1
 

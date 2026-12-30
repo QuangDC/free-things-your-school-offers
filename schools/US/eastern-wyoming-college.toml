@@ -19,3 +19,13 @@ who = "Students."
 source = "https://ewc.wy.edu/student-resources/student-success-center/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Printing at Student Success Center"
+category = "printing"
+summary = "Printing at the Student Success Center is free for students, which also has a computer lab."
+who = "Eastern Wyoming College students"
+how = "Use the printers at the Student Success Center."
+source = "https://ewc.wy.edu/student-resources/student-success-center/"
+checked = 2026-12-31
+found_by = "script"

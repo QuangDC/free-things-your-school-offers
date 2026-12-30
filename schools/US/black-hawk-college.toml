@@ -37,3 +37,14 @@ who = "Students."
 source = "https://www.bhc.edu/student-life/tutoring/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "MS Office for BHC students"
+category = "software"
+summary = "Microsoft Office, including MS Word, that Black Hawk College students can get for their coursework."
+who = "Black Hawk College students"
+how = "Follow the college guide for downloading MS Office."
+limits = "Only for BHC students."
+source = "https://www.bhc.edu/academics/online-learning/online-learning-tech-requirements/"
+checked = 2026-12-31
+found_by = "script"

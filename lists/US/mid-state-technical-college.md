@@ -1,9 +1,19 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Mid-State Technical College
 
-**4 offers** · [School website](https://www.mstc.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/mid-state-technical-college.toml)
+**5 offers** · [School website](https://www.mstc.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/mid-state-technical-college.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
+
+## Software and subscriptions · 1
+
+[Microsoft 365](https://www.mstc.edu/technology/software)
+
+Details for each one are under its field below.
+
+## Papers, notes and storage · 1
+
+- **[Microsoft 365](https://www.mstc.edu/technology/software)**: Five installable copies of Microsoft Office 365 Pro for current Mid-State students to use on their own devices. Stops working after 180 days without enrollment. *For: Current Mid-State students.* Checked 2026-12-31 ✅ 🤖
 
 ## Laptops and equipment to borrow · 1
 

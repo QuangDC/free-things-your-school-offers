@@ -21,3 +21,23 @@ how = "Open the Clarity Platform from Yale's student AI page."
 limits = "Clarity API access is not free."
 source = "https://ai.yale.edu/yales-ai-tools-and-resources/students"
 checked = 2026-12-30
+
+[[offers]]
+name = "LinkedIn Learning subscription"
+category = "learning"
+summary = "Free online course library for building job and study skills, given to students by Yale."
+who = "Yale students"
+how = "Students are given a free subscription through Yale student technology services."
+source = "https://studenttechnology.yale.edu/new-students/free-and-discounted-software"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Online news subscriptions"
+category = "news"
+summary = "Free online subscriptions to major newspapers for Yale students."
+who = "Yale students with a Yale email address"
+limits = "Requires a Yale email address"
+source = "https://studenttechnology.yale.edu/new-students/free-and-discounted-software"
+checked = 2026-12-31
+found_by = "script"

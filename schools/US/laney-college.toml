@@ -46,3 +46,13 @@ who = "Students."
 source = "https://laney.edu/library/library-services"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "FabLab equipment, software and training"
+category = "other"
+summary = "Laney College's FabLab digital fabrication lab, where students can use equipment and software and take training."
+who = "Current Laney College students, faculty and staff."
+limits = "Only many of the materials are free to students, through the California Strong Workforce Program. Closed-toed shoes are required."
+source = "https://laney.edu/news/inside-laney-colleges-fablab"
+checked = 2026-12-31
+found_by = "script"

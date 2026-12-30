@@ -28,3 +28,12 @@ who = "Students."
 source = "https://www.exeter.ac.uk/students/wellbeing/devon/support/counselling/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "MATLAB and Simulink on personal PC"
+category = "software"
+summary = "MATLAB and Simulink software that students can install on their own computer."
+who = "Registered students at the University of Exeter"
+source = "https://www.exeter.ac.uk/departments/it/help/new/softwarecatalogue/"
+checked = 2026-12-31
+found_by = "script"

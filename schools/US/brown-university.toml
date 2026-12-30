@@ -10,3 +10,14 @@ who = "Students."
 source = "https://caps.brown.edu/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "RIPTA bus and trolley rides with Brown ID"
+category = "transport"
+summary = "Free rides on any RIPTA bus or trolley in Rhode Island, paid for by Brown through the U-PASS program."
+who = "Current Brown students, faculty and staff with a valid Brown ID"
+how = "Swipe your Brown ID through the RIPTA fareboxes."
+limits = "Brown Visitor IDs are not eligible; sharing an ID is prohibited."
+source = "https://transportation.brown.edu/public-transit"
+checked = 2026-12-31
+found_by = "script"

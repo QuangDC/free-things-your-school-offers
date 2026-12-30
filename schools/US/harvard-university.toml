@@ -21,3 +21,14 @@ how = "Show your Harvard ID at admission."
 limits = "One guest per ID."
 source = "https://hmsc.harvard.edu/visit/"
 checked = 2026-12-30
+
+[[offers]]
+name = "Harvard Film Archive screenings"
+category = "culture"
+summary = "Films at the Harvard Film Archive, a division of the Harvard Library, are free for students to watch."
+who = "Harvard students"
+how = "Check the Harvard Film Archive online calendar for screenings and go to one."
+limits = "Students must check the online calendar for screenings."
+source = "https://guides.library.harvard.edu/perks"
+checked = 2026-12-31
+found_by = "script"

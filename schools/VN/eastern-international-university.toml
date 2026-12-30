@@ -12,3 +12,12 @@ how = "Use the EIU bus; free passes for the separate public bus are offered in y
 limits = "The public Becamex Tokyu bus charges a fare unless you got a free pass."
 source = "https://eiu.edu.vn/tin-tuyen-sinh/hoc-phi-va-cac-chi-phi-khac-tai-eiu/"
 checked = 2026-12-30
+
+[[offers]]
+name = "FabLab workspace and equipment"
+category = "other"
+summary = "Students can use the FabLab workspace and equipment free during their studies."
+who = "EIU students"
+source = "https://eiu.edu.vn/en/study/undergraduate-programs/electrical-engineering/"
+checked = 2026-12-31
+found_by = "script"

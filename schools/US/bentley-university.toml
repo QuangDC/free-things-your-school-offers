@@ -55,3 +55,14 @@ who = "Students and staff."
 source = "https://www.bentley.edu/library/in-the-know/tags/financial-times"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Bloomberg.com online access"
+category = "news"
+summary = "Free online access to Bloomberg.com news for current Bentley students through the university library."
+who = "Current Bentley students, staff, and faculty"
+how = "Sign in through the library's single sign-on link."
+limits = "Does not include Bloomberg Terminal or Bloomberg Anywhere; requires single sign-on."
+source = "https://www.bentley.edu/library/in-the-know/resource-spotlight-free-online-subscriptions-nytimes-wsj-economist-financial"
+checked = 2026-12-31
+found_by = "script"

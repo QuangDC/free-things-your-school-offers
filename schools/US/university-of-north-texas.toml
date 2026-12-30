@@ -20,3 +20,13 @@ who = "Students and staff."
 source = "https://it.unt.edu/helpdesk/software-downloads.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "LinkedIn Learning"
+category = "learning"
+summary = "Free online video library with more than 10,000 courses on professional and career skills."
+who = "All UNT students, faculty and staff"
+how = "Sign in with your UNT EUID and password through the enterprise login portal."
+source = "https://www.unt.edu/wellness/creative.html"
+checked = 2026-12-31
+found_by = "script"

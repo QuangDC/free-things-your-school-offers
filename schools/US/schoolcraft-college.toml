@@ -10,3 +10,13 @@ who = "Students."
 source = "https://www.schoolcraft.edu/information-technology/technology/microsoft-365/ms365-first-time-access/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Campus Cupboard food pantry"
+category = "food"
+summary = "Free food pantry run by the Hinkle Student Resource Center, giving groceries and other essentials to students in need."
+who = "Currently enrolled Schoolcraft students experiencing food insecurity"
+how = "Contact the Campus Cupboard through the Hinkle Student Resource Center pages on the school website"
+source = "https://www.schoolcraft.edu/hinkle-center/campus-cupboard/"
+checked = 2026-12-31
+found_by = "script"

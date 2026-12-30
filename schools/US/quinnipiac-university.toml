@@ -19,3 +19,13 @@ who = "Students and staff."
 source = "https://qilt.qu.edu/technology/explore/coursera"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Adobe Express"
+category = "software"
+summary = "Online design app for posters, videos and social posts. Quinnipiac says students can use it free with a personal Adobe account."
+who = "Quinnipiac students"
+limits = "Quinnipiac does not provide Adobe Creative Cloud accounts to students."
+source = "https://qilt.qu.edu/knowledge-resources-learnings-posts/adobe-express-how-do-i-access-adobe-express"
+checked = 2026-12-31
+found_by = "script"

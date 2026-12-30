@@ -1,13 +1,17 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Cypress College
 
-**3 offers** · [School website](https://www.cypresscollege.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/cypress-college.toml)
+**4 offers** · [School website](https://www.cypresscollege.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/cypress-college.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
 ## Help with classes · 1
 
 - **[Tutoring](https://www.cypresscollege.edu/academics/divisions-special-programs/librarylrc/library-learning-resource-center/learning-resource-center/mathematics-learning-center/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+
+## Food · 1
+
+- **[Campus food pantry](https://www.cypresscollege.edu/financial-aid/cypress-college-aid-programs/)**: On-campus food pantry giving free food services to currently enrolled Cypress College students. Only currently enrolled students. Available throughout the academic year. No hours or ID rules listed. Visit the campus food pantry during the academic year. *For: Currently enrolled Cypress College students.* Checked 2026-12-31 ✅ 🤖
 
 ## Health, counselling and gym · 2
 

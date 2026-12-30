@@ -10,3 +10,23 @@ who = "Students and staff."
 source = "https://www.southeast.edu/helpdesk/index.php"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Tutoring (Academic Success Center)"
+category = "learning"
+summary = "Tutoring in all subject areas at the college's Academic Success Center, run by the college."
+who = "All SCC students"
+source = "https://www.southeast.edu/current-students/tutoring-and-transitions.php"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counseling (CAPS)"
+category = "health"
+summary = "Confidential counseling for students through the college's Counseling and Assistance Program for Students (CAPS)."
+who = "Students currently enrolled in a credit-earning course"
+how = "Contact CAPS through the college's student services pages."
+limits = "Only for students enrolled in credit-earning courses."
+source = "https://www.southeast.edu/current-students/caps/index.php"
+checked = 2026-12-31
+found_by = "script"

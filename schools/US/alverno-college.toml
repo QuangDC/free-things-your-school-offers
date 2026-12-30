@@ -10,3 +10,12 @@ who = "Students."
 source = "https://www.alverno.edu/dean-of-students-office/food-pantry"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Office 365 Pro Plus desktop apps for students, listed on Alverno's student tech links page."
+who = "Alverno students"
+source = "https://www.alverno.edu/tech-services/student-links"
+checked = 2026-12-31
+found_by = "script"

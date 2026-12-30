@@ -19,3 +19,14 @@ who = "Students."
 source = "https://www.mendocino.edu/support-services/services/welcome-learning-center"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Textbook lending library"
+category = "library"
+summary = "Mendocino College lends required textbooks and class materials to students at no charge."
+who = "Students in CAMP, EOPS, Student Equity and Achievement, or Promise programs"
+how = "Contact the Basic Needs office or the program that runs the lending library."
+limits = "Only for students in the listed programs. Not open to every student."
+source = "https://www.mendocino.edu/support-services/services/basic-needs"
+checked = 2026-12-31
+found_by = "script"

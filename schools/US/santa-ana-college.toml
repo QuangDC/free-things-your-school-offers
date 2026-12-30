@@ -19,3 +19,14 @@ who = "Students."
 source = "https://www.sac.edu/studentservices/digitaldons/laptop"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Online Word, Excel, OneNote and PowerPoint, plus cloud saving of documents, for SAC students."
+who = "Active Santa Ana College students with an SAC student email account"
+how = "Create your SAC email account first, then log in to the Microsoft 365 site with it"
+limits = "Requires an SAC email account."
+source = "https://sac.edu/division/de/student_software_instructions/microsoft_instructions"
+checked = 2026-12-31
+found_by = "script"

@@ -28,3 +28,25 @@ who = "Students."
 source = "https://www.mercy.edu/student-support/pact"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Mercy IT offers free download of most popular Microsoft Office apps, such as Word, Excel and PowerPoint, for students to install on their own computer."
+who = "Mercy students, signing in with their Mercy email"
+how = "Sign in at office.com with the Mercy email address, then choose Install Office."
+limits = "Installs on a personal computer only; covers most, not all, Microsoft software."
+source = "https://mercy.edu/information-technology/free-software-mercy-students"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Mav Market campus food pantry"
+category = "food"
+summary = "Mercy's campus food and resource pantry giving free food, snacks and toiletries to students."
+who = "Mercy students (page says open to all); must register through PantrySoft"
+how = "Sign up through PantrySoft, then shop in person at Mav Market."
+limits = "One visit per week; registration renewed each academic year; closed or by appointment in winter."
+source = "https://www.mercy.edu/student-support/mav-market"
+checked = 2026-12-31
+found_by = "script"

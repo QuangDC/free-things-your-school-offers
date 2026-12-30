@@ -10,3 +10,14 @@ who = "Students."
 source = "https://www.ccsnh.edu/admissions/student-resources/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office 365 apps listed on the CCSNH student resources page as free software."
+who = "CCSNH students with CCSNH EasyLogin credentials."
+how = "Sign in with your CCSNH EasyLogin credentials and follow the CCSNH Office 365 guide to install the apps."
+limits = "Requires CCSNH EasyLogin credentials."
+source = "https://www.ccsnh.edu/admissions/student-resources/"
+checked = 2026-12-31
+found_by = "script"

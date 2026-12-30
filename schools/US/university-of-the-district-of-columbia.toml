@@ -28,3 +28,23 @@ who = "Students."
 source = "https://www.udc.edu/students/counseling-wellness/services"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Upswing online tutoring"
+category = "learning"
+summary = "Free, confidential online academic support (tutoring) for UDC students."
+who = "UDC students"
+source = "https://www.udc.edu/students/orientation/digital-backpack"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Kurzweil 3000 reading software"
+category = "software"
+summary = "Assistive reading and study software for reading, writing and note-taking, provided by the Accessibility Resource Center."
+who = "UDC students, faculty and staff with a valid UDC email"
+how = "Contact the Accessibility Resource Center to get access"
+limits = "Needs a valid UDC email address"
+source = "https://www.udc.edu/students/arc/resources/assistive-technology"
+checked = 2026-12-31
+found_by = "script"

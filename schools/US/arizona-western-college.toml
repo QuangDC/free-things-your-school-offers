@@ -19,3 +19,13 @@ who = "Students."
 source = "https://www.azwestern.edu/student-life/the-cubby"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "The Cubby food pantry"
+category = "food"
+summary = "Campus food pantry offering free nutritious food and personal care items to students."
+who = "Active Arizona Western College students and staff with a school ID"
+how = "Show your school ID at The Cubby on campus."
+source = "https://www.azwestern.edu/student-life/the-cubby"
+checked = 2026-12-31
+found_by = "script"

@@ -1,15 +1,23 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Northeastern University
 
-**2 offers** · [School website](https://www.northeastern.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/northeastern-university.toml)
+**4 offers** · [School website](https://www.northeastern.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/northeastern-university.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 1
+## Software and subscriptions · 3
 
-[Claude for Education](https://its.northeastern.edu/ai/)
+[Adobe Creative Cloud suite](https://adobe.northeastern.edu), [Claude for Education](https://its.northeastern.edu/ai/), [Microsoft software (College of Engineering)](https://coe.northeastern.edu/computer/student-resources/engineering-software/)
 
 Details for each one are under its field below.
+
+## Design, art, film and media · 1
+
+- **[Adobe Creative Cloud suite](https://adobe.northeastern.edu)**: Full Adobe Creative Cloud software suite for Northeastern students, installed on their own computers. *For: Northeastern students.* Checked 2026-12-31 ✅ 🤖
+
+## Engineering and architecture · 1
+
+- **[Microsoft software (College of Engineering)](https://coe.northeastern.edu/computer/student-resources/engineering-software/)**: Free Microsoft software for academic, non-commercial use on personal computers, through the College of Engineering. Academic, non-commercial use on personal computers only. *For: College of Engineering students, faculty and staff.* Also for: Papers, notes and storage. Checked 2026-12-31 ✅ 🤖
 
 ## AI tools · 1
 

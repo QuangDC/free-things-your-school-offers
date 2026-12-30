@@ -58,3 +58,13 @@ who = "Students."
 source = "https://www.it.psu.edu/students/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "LinkedIn Learning access"
+category = "learning"
+summary = "Penn State gives free access to LinkedIn Learning video courses for online learning."
+who = "Currently enrolled students, faculty and staff"
+limits = "Access depends on current enrollment or employment at Penn State"
+source = "https://www.it.psu.edu/services/linkedin-learning/"
+checked = 2026-12-31
+found_by = "script"

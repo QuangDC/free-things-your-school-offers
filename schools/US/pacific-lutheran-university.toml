@@ -28,3 +28,13 @@ who = "Students."
 source = "https://www.plu.edu/counseling/timelycare/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "University site license for Microsoft Office 365 that students can install on their own computers."
+who = "PLU students, faculty and staff"
+limits = "Up to five personal computers, while attending PLU."
+source = "https://kb.plu.edu/software-licenses"
+checked = 2026-12-31
+found_by = "script"

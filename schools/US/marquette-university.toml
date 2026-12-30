@@ -37,3 +37,14 @@ who = "Students."
 source = "https://www.marquette.edu/library/resources/equipment/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Autodesk software for engineering"
+category = "software"
+summary = "Free educational access to Autodesk design products for Marquette engineering students."
+who = "Marquette Engineering students"
+how = "Create an Autodesk account with your Marquette email and confirm your student status."
+limits = "Eligibility must be renewed every year; access is for educational use; Autodesk may ask for extra documents."
+source = "https://www.marquette.edu/engineering/coetech/autodesk-software.php"
+checked = 2026-12-31
+found_by = "script"

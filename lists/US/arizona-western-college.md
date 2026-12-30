@@ -1,13 +1,17 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Arizona Western College
 
-**2 offers** · [School website](https://www.azwestern.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/arizona-western-college.toml)
+**3 offers** · [School website](https://www.azwestern.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/arizona-western-college.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
 ## Help with classes · 1
 
 - **[Tutoring](https://www.azwestern.edu/student-success-center)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+
+## Food · 1
+
+- **[The Cubby food pantry](https://www.azwestern.edu/student-life/the-cubby)**: Campus food pantry offering free nutritious food and personal care items to students. Show your school ID at The Cubby on campus. *For: Active Arizona Western College students and staff with a school ID.* Checked 2026-12-31 ✅ 🤖
 
 ## Finding a job · 1
 

@@ -11,3 +11,13 @@ how = "Submit an Academic Equipment Loan request on the IT service portal."
 limits = "Limited stock; up to two extra semesters, and you pay for loss or damage."
 source = "https://service.alaska.edu/TDClient/36/Portal/Requests/ServiceDet?ID=255"
 checked = 2026-12-30
+
+[[offers]]
+name = "Tickets to SeawolfNation games"
+category = "culture"
+summary = "Students can get free tickets to many UAA athletic games by cheering for SeawolfNation."
+who = "UAA students."
+limits = "Only for many games, not all."
+source = "https://www.uaa.alaska.edu/students/"
+checked = 2026-12-31
+found_by = "script"

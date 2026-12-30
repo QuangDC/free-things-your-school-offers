@@ -28,3 +28,12 @@ who = "Students."
 source = "https://www.frontrange.edu/student-experience/support-services/index.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office 365 ProPlus desktop apps that FRCC provides to its students."
+who = "All FRCC students"
+source = "http://news.frontrange.edu/2025/08/22/wolf-welcome-at-frcc-your-questions-answered-resources-to-help-you-thrive/"
+checked = 2026-12-31
+found_by = "script"

@@ -28,3 +28,13 @@ who = "Students."
 source = "https://www.wichita.edu/student_life/sga/Menstrual_Project/about.php"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft 365 web apps and desktop software that Wichita State provides to its students through the myWSU portal."
+who = "Wichita State students, through myWSU"
+how = "Sign in with your myWSU account to access Microsoft 365."
+source = "https://www.wichita.edu/services/its/userservices/StudentResources.php"
+checked = 2026-12-31
+found_by = "script"

@@ -10,3 +10,12 @@ who = "Students."
 source = "https://www.ubishops.ca/student-services/faq/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Sexual violence support health and psychosocial help"
+category = "health"
+summary = "Confidential health and psychosocial support in English and French, 24/7, for non-urgent issues related to sexual violence."
+who = "Bishop's community members with non-urgent health or psychosocial needs"
+source = "https://www.ubishops.ca/student-services/sexual-assault/"
+checked = 2026-12-31
+found_by = "script"

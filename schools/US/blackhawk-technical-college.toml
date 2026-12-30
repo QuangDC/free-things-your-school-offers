@@ -28,3 +28,14 @@ who = "Students."
 source = "https://catalog.blackhawk.edu/student-support-services/career-services/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Printing budget"
+category = "printing"
+summary = "A set amount of free printing credit added to registered students' accounts each semester."
+who = "Registered Blackhawk students"
+how = "Added automatically at the start of each semester"
+limits = "Fall and Spring $15; Summer $5"
+source = "https://catalog.blackhawk.edu/student-support-services/computers/"
+checked = 2026-12-31
+found_by = "script"

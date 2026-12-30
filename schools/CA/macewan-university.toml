@@ -19,3 +19,22 @@ who = "Students and staff."
 source = "https://library.macewan.ca/research-and-writing/grammarly"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Word, Excel, PowerPoint and OneNote apps that students can download to a computer, tablet or phone."
+who = "MacEwan students, signing in with their MacEwan username and password"
+how = "Log into portal.office.com with your MacEwan login and download the Office apps."
+source = "https://www.macewan.ca/campus-life/news/primer/news-primer-biggest-tech-problems/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Student counselling"
+category = "health"
+summary = "MacEwan mental health resources, including counselling that the university offers to students at no charge."
+who = "MacEwan students"
+source = "https://www.macewan.ca/campus-life/news/primer/news-primer-first-weeks-of-fall/"
+checked = 2026-12-31
+found_by = "script"

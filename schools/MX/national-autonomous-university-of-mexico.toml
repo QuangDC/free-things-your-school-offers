@@ -22,3 +22,13 @@ how = "Board at Pumabús stops on campus."
 limits = "Main campus only; the source is a faculty article from August 2025."
 source = "https://gaceta.facmed.unam.mx/index.php/2025/08/12/movilidad-prevencion-y-seguridad-universitaria/"
 checked = 2026-12-30
+
+[[offers]]
+name = "Mathematica (Wolfram) licence"
+category = "software"
+summary = "UNAM holds a Mathematica licence that students can install at no charge through the UNAM software store."
+who = "UNAM students at high school, undergraduate and postgraduate level"
+how = "Download it from the UNAM software store at software.unam.mx"
+source = "https://docencia.tic.unam.mx/wordpress/wolfram-academy/"
+checked = 2026-12-31
+found_by = "script"

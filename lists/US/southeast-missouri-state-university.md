@@ -1,13 +1,13 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Southeast Missouri State University
 
-**4 offers** · [School website](https://semo.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/southeast-missouri-state-university.toml)
+**5 offers** · [School website](https://semo.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/southeast-missouri-state-university.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 2
+## Software and subscriptions · 3
 
-[ArcGIS](https://it.semo.edu/TDClient/93/IT/KB/Category/255/Software-Installation-Troubleshooting), [SPSS Statistics](https://it.semo.edu/TDClient/93/IT/KB/Category/255/Software-Installation-Troubleshooting)
+[ArcGIS](https://it.semo.edu/TDClient/93/IT/KB/Category/255/Software-Installation-Troubleshooting), [Microsoft 365](https://it.semo.edu/TDClient/93/IT/KB/ArticleDet?ID=862), [SPSS Statistics](https://it.semo.edu/TDClient/93/IT/KB/Category/255/Software-Installation-Troubleshooting)
 
 Details for each one are under its field below.
 
@@ -18,6 +18,10 @@ Details for each one are under its field below.
 ## Science, maths and data · 1
 
 - **[SPSS Statistics](https://it.semo.edu/TDClient/93/IT/KB/Category/255/Software-Installation-Troubleshooting)**: Statistics software for surveys, experiments and reports. *For: Students and staff.* Checked 2026-12-30 ❔ 🤖
+
+## Papers, notes and storage · 1
+
+- **[Microsoft 365](https://it.semo.edu/TDClient/93/IT/KB/ArticleDet?ID=862)**: Free download of Microsoft Office 365 desktop apps, with university email and OneDrive, for enrolled students. Install on personal machines only, not campus PCs. Access ends about one year after graduation. Sign in at office.com with your SEMO account, then choose Install Apps \> Microsoft 365 apps. *For: All enrolled Southeast students (and current employees).* Checked 2026-12-31 ✅ 🤖
 
 ## Help with classes · 1
 

@@ -10,3 +10,12 @@ who = "Students and staff."
 source = "https://library.webster.edu/library-services/computers"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Full Microsoft Office suite for personal devices, plus 1TB of online OneDrive file storage for students."
+who = "Webster students"
+source = "https://www.webster.edu/online/services-online-learners.php"
+checked = 2026-12-31
+found_by = "script"

@@ -46,3 +46,13 @@ who = "Students."
 source = "https://www.emcc.edu/programs-training/academic-support/library/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Gym access (Johnston Gym)"
+category = "health"
+summary = "The Johnston Gym and Fitness Center, with its weight room and court, can be used by students at no charge."
+who = "Current EMCC students with a valid student ID"
+how = "Show your current EMCC student ID at the gym."
+source = "https://www.emcc.edu/student-life/life-at-emcc/johnston-gym-fitness-center/"
+checked = 2026-12-31
+found_by = "script"

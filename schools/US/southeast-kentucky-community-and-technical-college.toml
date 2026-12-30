@@ -10,3 +10,13 @@ who = "Students."
 source = "https://southeast.kctcs.edu/current-students/talkcampus.aspx"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Full Microsoft Office 365 Pro Plus suite for PC, Mac and mobile, provided by the college to its students."
+who = "Students enrolled in at least one KCTCS class"
+limits = "Install on up to five devices. Access lasts only while the student stays enrolled in at least one KCTCS class."
+source = "https://southeast.kctcs.edu/news/news-archive/the-microsoft-office-365-suite-of-software-for-pc-mac-and-mobile-phones-is-now-free-for-all-southeast-students.aspx"
+checked = 2026-12-31
+found_by = "script"

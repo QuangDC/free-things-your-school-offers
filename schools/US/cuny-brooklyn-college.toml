@@ -28,3 +28,21 @@ who = "Students and staff."
 source = "https://students.brooklyn.edu/article-categories/linkedin-learning/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Office apps such as Word, Excel, PowerPoint, Outlook and Teams, plus OneDrive storage, listed as free services for CUNY students."
+who = "CUNY students at Brooklyn College"
+source = "https://students.brooklyn.edu/knowledge-base/what-are-some-free-services-available-to-cuny-students/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Digital newspapers and database search"
+category = "news"
+summary = "Free digital newspaper access, including the New York Times with archives back to 1923, and database search, listed for CUNY students."
+who = "CUNY students at Brooklyn College"
+source = "https://students.brooklyn.edu/knowledge-base/what-are-some-free-services-available-to-cuny-students/"
+checked = 2026-12-31
+found_by = "script"

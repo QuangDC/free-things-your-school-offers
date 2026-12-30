@@ -19,3 +19,12 @@ who = "Students."
 source = "https://ggu.edu/student-services/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Career services"
+category = "career"
+summary = "Career consulting, workshops, networking events, job search help and job listings from GGU Career Services."
+who = "Golden Gate University students"
+source = "https://ggu.edu/student-services/student-resources/"
+checked = 2026-12-31
+found_by = "script"

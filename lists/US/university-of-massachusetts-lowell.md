@@ -1,13 +1,13 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # University of Massachusetts Lowell
 
-**6 offers** · [School website](https://www.uml.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/university-of-massachusetts-lowell.toml)
+**8 offers** · [School website](https://www.uml.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/university-of-massachusetts-lowell.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 1
+## Software and subscriptions · 2
 
-[Microsoft Office, Zoom Premium and LinkedIn Learning](https://www.uml.edu/admissions/whats-included.aspx)
+[Kanopy streaming videos](https://www.uml.edu/news/stories/2024/financial-life-hacks-for-river-hawks.aspx), [Microsoft Office, Zoom Premium and LinkedIn Learning](https://www.uml.edu/admissions/whats-included.aspx)
 
 Details for each one are under its field below.
 
@@ -18,6 +18,10 @@ Details for each one are under its field below.
 ## Help with classes · 1
 
 - **[Tutoring](https://www.uml.edu/class/tutoring/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+
+## Books and library · 1
+
+- **[Kanopy streaming videos](https://www.uml.edu/news/stories/2024/financial-life-hacks-for-river-hawks.aspx)**: Free streaming films and videos through the UML Library's Kanopy service. Use the streaming service provided by the UML Library. *For: UMass Lowell students.* Also for: Museums, films, sport and fun. Checked 2026-12-31 ✅ 🤖
 
 ## Getting around · 2
 
@@ -31,3 +35,7 @@ Details for each one are under its field below.
 ## Finding a job · 1
 
 - **[Career closet](https://www.uml.edu/msb/students/manning-career-closet.aspx)**: Professional clothes for interviews and career events. *For: Students.* Checked 2026-12-30 ✅ 🤖
+
+## Museums, films, sport and fun · 1
+
+- **[River Hawk Division I sporting events](https://www.uml.edu/news/stories/2024/financial-life-hacks-for-river-hawks.aspx)**: Free admission to River Hawk Division I sporting events with a UCard. Show your UCard at the event. *For: UMass Lowell students with a UCard.* Checked 2026-12-31 ✅ 🤖

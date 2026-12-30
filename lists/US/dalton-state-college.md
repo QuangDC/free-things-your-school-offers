@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Dalton State College
 
-**5 offers** · [School website](https://www.daltonstate.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/dalton-state-college.toml)
+**6 offers** · [School website](https://www.daltonstate.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/dalton-state-college.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -23,9 +23,10 @@ Details for each one are under its field below.
 
 - **[Free printing](https://www.daltonstate.edu/campus_life/campus-services/campus-printing/)**: A number of free printed pages or free printing on campus. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
-## Health, counselling and gym · 1
+## Health, counselling and gym · 2
 
 - **[Counselling](https://www.daltonstate.edu/campus_life/health-and-wellness/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Student health center visits](https://www.daltonstate.edu/campus_life/health-and-wellness/student-health-services/)**: Free in-person and telehealth appointments at the Dalton State student health center. Only for currently enrolled students. *For: Students currently enrolled at Dalton State.* Checked 2026-12-31 ✅ 🤖
 
 ## Finding a job · 1
 

@@ -28,3 +28,14 @@ who = "Students."
 source = "https://www.grossmont.edu/library/for-students.php"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Enrolled students can install the free desktop versions of Microsoft Office apps on their own Windows or Mac computer."
+who = "Currently enrolled students (full-time faculty also qualify)"
+how = "Install from the Microsoft 365 for students guide, using your @gcccd.edu login. Web apps at office.com are also available"
+limits = "Access starts when classes begin. Personal Windows PCs and Macs only, not Chromebooks. Requires multi-factor authentication. Use is restricted to the United States and Mexico."
+source = "https://www.grossmont.edu/technology/helpdesk/guides/mso365edusof.php"
+checked = 2026-12-31
+found_by = "script"

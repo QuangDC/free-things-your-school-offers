@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Syracuse University
 
-**6 offers** · [School website](https://www.syracuse.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/syracuse-university.toml)
+**7 offers** · [School website](https://www.syracuse.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/syracuse-university.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -27,9 +27,10 @@ Details for each one are under its field below.
 
 - **[Food pantry](https://chapel.syracuse.edu/student-support/food-pantry/)**: Groceries from the school's food pantry. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
-## Health, counselling and gym · 1
+## Health, counselling and gym · 2
 
 - **[Headspace](https://experience.syracuse.edu/bewell/mental-health/headspace/)**: Meditation, sleep and stress app. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Wellness Portal app](https://experience.syracuse.edu/new-students/be-involved/digital-resources/)**: Digital platform and app to register for wellness activities, fitness classes and reservations. Log in with your NetID through the university's Wellness Portal. *For: Syracuse students and campus community members, signed in with their NetID.* Checked 2026-12-31 ✅ 🤖
 
 ## Legal, tax and money help · 1
 

@@ -19,3 +19,14 @@ who = "Students."
 source = "https://www.openpolytechnic.ac.nz/current-students/wellbeing/new-te-whare-tapa-wha/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Helperbird assistive technology browser tool"
+category = "software"
+summary = "Browser extension for changing how web pages, PDFs and documents look and read, for learners with study tools."
+who = "Open Polytechnic learners"
+how = "Available for Chrome and Edge while you study with Open Polytechnic."
+limits = "Free while you study with Open Polytechnic."
+source = "https://www.openpolytechnic.ac.nz/current-students/open-polytechnic-online/assistive-technology-tools/"
+checked = 2026-12-31
+found_by = "script"

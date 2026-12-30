@@ -37,3 +37,13 @@ who = "Students."
 source = "https://www.otterbein.edu/information-technology/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Windows 10 through OnTheHub"
+category = "software"
+summary = "Free Windows 10 licence for Otterbein students, got through the university's OnTheHub store."
+who = "Otterbein students"
+how = "Get it from the university's OnTheHub portal."
+source = "https://www.otterbein.edu/information-technology/"
+checked = 2026-12-31
+found_by = "script"

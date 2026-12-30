@@ -57,3 +57,12 @@ who = "Students and staff."
 source = "https://kb.ndsu.edu/100617"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Non-Microsoft software and anti-virus"
+category = "software"
+summary = "NDSU licenses several programs, including anti-virus, anti-spam and utility software, that students can download at no charge."
+who = "Students, faculty and staff with an NDSU login"
+source = "https://kb.ndsu.edu/it/99782"
+checked = 2026-12-31
+found_by = "script"

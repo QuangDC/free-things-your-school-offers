@@ -32,3 +32,14 @@ how = "Log in to the library site or app with the UEH email; book a slot for the
 limits = "Two of the financial data sets need a booking; the page does not mention any fee."
 source = "https://nhaphoc.ueh.edu.vn/dinh-huong-sau-nhap-hoc/hoc-tap-tai-ueh/khai-thac-nguon-hoc-lieu/khai-thac-nguon-hoc-lieu-tai-ueh/"
 checked = 2026-12-30
+
+[[offers]]
+name = "500 free print or photocopy pages per year"
+category = "printing"
+summary = "Yearly free print and photocopy quota on the student card system at UEH campuses and dorms."
+who = "UEH learners (students) with a student card."
+how = "Print or copy with your student ID card on the UEH print and photocopy systems."
+limits = "500 single-sided pages per student per year."
+source = "https://nhaphoc.ueh.edu.vn/dinh-huong-sau-nhap-hoc/ho-tro-va-cham-soc/dich-vu/"
+checked = 2026-12-31
+found_by = "script"

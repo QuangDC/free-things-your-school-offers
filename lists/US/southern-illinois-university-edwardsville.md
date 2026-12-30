@@ -1,15 +1,19 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Southern Illinois University Edwardsville
 
-**3 offers** · [School website](https://www.siue.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/southern-illinois-university-edwardsville.toml)
+**4 offers** · [School website](https://www.siue.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/southern-illinois-university-edwardsville.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 1
+## Software and subscriptions · 2
 
-[TimelyCare](https://www.siue.edu/student-life/healthy-living.shtml)
+[AutoCAD and Revit from Autodesk](https://www.siue.edu/its/labsclassrooms/vlab/autodesk.shtml), [TimelyCare](https://www.siue.edu/student-life/healthy-living.shtml)
 
 Details for each one are under its field below.
+
+## Engineering and architecture · 1
+
+- **[AutoCAD and Revit from Autodesk](https://www.siue.edu/its/labsclassrooms/vlab/autodesk.shtml)**: Students can download AutoCAD and Revit by making a free Autodesk account. The license is only to be used while you are an enrolled student at SIUE. Create a free account on the Autodesk site, then download. *For: Enrolled SIUE students.* Checked 2026-12-31 ✅ 🤖
 
 ## Laptops and equipment to borrow · 1
 

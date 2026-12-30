@@ -28,3 +28,14 @@ who = "Students and staff."
 source = "https://www.carthage.edu/academics/library/computer-technology-services/student-software/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office software that current Carthage students can use at no cost, provided through the college."
+who = "Active current Carthage students; not former students or alumni"
+how = "Full-time undergraduate students get access automatically."
+limits = "Available to active students only, not former students or alumni."
+source = "https://www.carthage.edu/academics/library/computer-technology-services/student-software/"
+checked = 2026-12-31
+found_by = "script"

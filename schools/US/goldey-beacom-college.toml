@@ -28,3 +28,14 @@ who = "Students."
 source = "https://www.gbc.edu/student-life/community-service/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Zoom account for students"
+category = "software"
+summary = "Students get a free Zoom account for online meetings and classes, signed in with their school network account."
+who = "Currently enrolled students, plus current staff and faculty"
+how = "Sign in to the Zoom account with your GBC Network Account"
+limits = "Only for enrolled students and current staff and faculty. Use must follow college computing policies and is for educational purposes only."
+source = "https://www.gbc.edu/academics/academic-resources/technology-services/technology-policies/"
+checked = 2026-12-31
+found_by = "script"

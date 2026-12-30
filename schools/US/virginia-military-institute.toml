@@ -10,3 +10,14 @@ who = "Students."
 source = "https://www.vmi.edu/life-on-post/health-wellness-and-safety-at-vmi/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft Windows and Office for cadets"
+category = "software"
+summary = "VMI gives current cadets the Windows operating system and the Office suite at no cost. Office is downloaded from Outlook with a cadet email account."
+who = "Current VMI cadets"
+how = "Download Office from Outlook using your cadet VMI email account. Download Windows from On the Hub with the same account."
+limits = "Only for current cadets. Needs a cadet VMI email account."
+source = "https://www.vmi.edu/?p=11843"
+checked = 2026-12-31
+found_by = "script"

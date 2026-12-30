@@ -10,3 +10,13 @@ who = "Students."
 source = "https://www.westga.edu/library/borrowing.php"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Campus Center membership"
+category = "health"
+summary = "A free Campus Center membership that UWG gives students as part of the Campus Center fee. The membership gives access to campus recreation facilities."
+who = "UWG students who pay the mandatory Campus Center fee"
+limits = "Included as part of the mandatory fee."
+source = "https://www.westga.edu/student-services/bursar/mandatory-fees.php"
+checked = 2026-12-31
+found_by = "script"

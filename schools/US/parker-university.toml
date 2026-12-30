@@ -37,3 +37,23 @@ who = "Students."
 source = "https://www.parker.edu/library-student-development/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office365 access for active Parker students through their university account."
+who = "Active Parker University students"
+how = "Use your Parker university account to sign in to Office365."
+source = "https://catalog.parker.edu/admissions/tech-requirements"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "TimelyCare virtual care"
+category = "health"
+summary = "24/7 virtual health care service for Parker students."
+who = "Parker students"
+how = "Access the TimelyCare virtual care service through Parker's online student pages."
+source = "https://www.parker.edu/online-student-life/"
+checked = 2026-12-31
+found_by = "script"

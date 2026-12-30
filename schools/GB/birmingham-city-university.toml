@@ -28,3 +28,12 @@ who = "Students."
 source = "https://www.bcu.ac.uk/subject-areas/psychology/counselling-clinic"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Office 365 suite (Word, Excel, PowerPoint, Teams) that BCU students can use at no charge after signing in."
+who = "All BCU students"
+source = "https://www.bcu.ac.uk/student-info/welcome/when-you-get-here/using-it"
+checked = 2026-12-31
+found_by = "script"

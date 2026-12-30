@@ -10,3 +10,13 @@ who = "Students."
 source = "https://www.wittenberg.edu/administration/healthwellness"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Math Workshop tutoring"
+category = "learning"
+summary = "Free walk-in tutoring at the Math Workshop for math, physics, chemistry, statistics, computer science and other subjects, plus solutions manuals to check work."
+who = "Wittenberg students"
+how = "Check the posted tutor schedule and stop in. No appointment is needed."
+source = "https://wittenberg.edu/node/17825"
+checked = 2026-12-31
+found_by = "script"

@@ -19,3 +19,14 @@ who = "Students."
 source = "https://www.mec.cuny.edu/student-success/counseling-psychological-services/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Cougar Country food pantry"
+category = "food"
+summary = "Pantry giving nonperishable, nutritious food to students facing food insecurity."
+who = "Enrolled Medgar Evers students facing food insecurity"
+how = "Bring student ID and course schedule; email transitionacademy@mec.cuny.edu for a pantry pack"
+limits = "Must be enrolled each semester; visits limited to once a week"
+source = "https://www.mec.cuny.edu/student-success/transition-academy/"
+checked = 2026-12-31
+found_by = "script"

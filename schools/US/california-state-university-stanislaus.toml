@@ -37,3 +37,13 @@ who = "Students."
 source = "https://www.csustan.edu/oit/contact-support/licensed-software-tools"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office can be installed free on a personal computer from the Microsoft 365 dashboard."
+who = "Current Stan State students"
+how = "Download it from your Microsoft 365 dashboard."
+source = "https://www.csustan.edu/oit/licensed-software-tools"
+checked = 2026-12-31
+found_by = "script"

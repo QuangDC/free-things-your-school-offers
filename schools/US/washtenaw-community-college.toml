@@ -19,3 +19,13 @@ who = "Students."
 source = "https://www.wccnet.edu/library/library-news/nytimes.php"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "OneNote for current students"
+category = "software"
+summary = "OneNote, a Microsoft note-taking app, is labelled free for current WCC students on the college assistive technology page."
+who = "Current Washtenaw Community College students"
+limits = "Label says free for current WCC students only"
+source = "https://sites.wccnet.edu/succeed/disability/services/assistive-technology.php"
+checked = 2026-12-31
+found_by = "script"

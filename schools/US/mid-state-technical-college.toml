@@ -37,3 +37,13 @@ who = "Students."
 source = "https://www.mstc.edu/experience-mid-state/student-services-and-support/tools-and-technology"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Five installable copies of Microsoft Office 365 Pro for current Mid-State students to use on their own devices."
+who = "Current Mid-State students"
+limits = "Stops working after 180 days without enrollment."
+source = "https://www.mstc.edu/technology/software"
+checked = 2026-12-31
+found_by = "script"

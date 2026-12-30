@@ -19,3 +19,13 @@ who = "Students."
 source = "https://www.cuyamaca.edu/student-support/student-affairs/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Microsoft Office download offered to enrolled Cuyamaca College students through Microsoft's student offer."
+who = "Cuyamaca College students enrolled in at least one class"
+limits = "Must be enrolled in at least one class and have a students.gcccd.edu email."
+source = "https://www.cuyamaca.edu/academics/academic-and-career-pathways/environmental-and-applied-technology/computer-and-information-science/free-microsoft-office.php"
+checked = 2026-12-31
+found_by = "script"

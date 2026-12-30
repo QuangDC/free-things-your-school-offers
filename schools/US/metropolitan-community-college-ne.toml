@@ -10,3 +10,13 @@ who = "Students."
 source = "https://www.mccneb.edu/about-mcc/mission-vision-values/mission-strategic-focus-and-budget/sustainability-plan/goals-and-resources/transportation"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Tutoring and academic help"
+category = "learning"
+summary = "Free tutoring, academic assistance and technology access at the Learning and Tutoring Centers."
+who = "MCC students"
+how = "Visit a Learning and Tutoring Center"
+source = "https://www.mccneb.edu/student-resources/academic-support-and-tutoring/learning-and-tutoring-center"
+checked = 2026-12-31
+found_by = "script"

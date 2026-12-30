@@ -1,13 +1,13 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Wright State University
 
-**5 offers** · [School website](https://www.wright.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/wright-state-university.toml)
+**6 offers** · [School website](https://www.wright.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/wright-state-university.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 2
+## Software and subscriptions · 3
 
-[MATLAB](https://www.wright.edu/information-technology/matlab-software), [Microsoft 365](https://www.wright.edu/information-technology/microsoft-365)
+[Antivirus software](https://www.wright.edu/information-technology/antivirus-software), [MATLAB](https://www.wright.edu/information-technology/matlab-software), [Microsoft 365](https://www.wright.edu/information-technology/microsoft-365)
 
 Details for each one are under its field below.
 
@@ -19,8 +19,9 @@ Details for each one are under its field below.
 
 - **[MATLAB](https://www.wright.edu/information-technology/matlab-software)**: MATLAB technical computing software. *For: Students and staff.* Also for: Science, maths and data. Checked 2026-12-30 ✅ 🤖
 
-## Papers, notes and storage · 1
+## Papers, notes and storage · 2
 
+- **[Antivirus software](https://www.wright.edu/information-technology/antivirus-software)**: Antivirus software that Wright State IT (CaTS) offers to its community at no charge. Students keep their operating system patches and virus tools up to date. *For: Current students, faculty and staff of Wright State University.* Checked 2026-12-31 ✅ 🤖
 - **[Microsoft 365](https://www.wright.edu/information-technology/microsoft-365)**: Microsoft Office apps such as Word, Excel and PowerPoint. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Getting around · 1

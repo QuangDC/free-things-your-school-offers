@@ -10,3 +10,13 @@ who = "Students."
 source = "https://www.utmb.edu/studentlife/student-food-pantry1"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Faxing and scanning at Student Life"
+category = "printing"
+summary = "Free fax and scan service offered by the UTMB Office of Student Life."
+who = "UTMB students"
+how = "Stop by the Office of Student Life."
+source = "https://www.utmb.edu/studentlife/home"
+checked = 2026-12-31
+found_by = "script"

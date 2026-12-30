@@ -10,3 +10,13 @@ who = "Students."
 source = "https://www.asub.edu/tutoring/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free download of Microsoft Office 365 for all ASU-Beebe students, from the college IT help desk page."
+who = "All ASU-Beebe students"
+limits = "Each person is allotted five free downloads to any PC or mobile device."
+source = "https://www.asub.edu/technical-support/"
+checked = 2026-12-31
+found_by = "script"

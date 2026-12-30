@@ -10,3 +10,14 @@ who = "Students."
 source = "https://www.middlesex.edu/campus/transportation.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Student food pantries (Bedford and Lowell)"
+category = "food"
+summary = "Two campus food pantries stocked with fresh, frozen and shelf-stable food, with weekly produce from partner groups."
+who = "Currently enrolled Middlesex students"
+how = "Visit a pantry on the Bedford or Lowell campus during opening hours; ask Public Safety for access to a locked room during regular hours."
+limits = "Open Mon, Tue, Thu, Fri 9 a.m. to 4 p.m. and Wed 10 a.m. to 4 p.m.; closed weekends. Evening or weekend access needs an email at least 48 hours ahead."
+source = "https://www.middlesex.edu/students/wellnessresourcecenter/foodpantries.html"
+checked = 2026-12-31
+found_by = "script"

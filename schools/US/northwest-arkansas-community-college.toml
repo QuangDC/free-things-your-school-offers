@@ -37,3 +37,13 @@ who = "Students and staff."
 source = "https://library.nwacc.edu/home"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free access to Office 365 apps such as Word, Excel and PowerPoint for NWACC students."
+who = "NWACC credit students"
+limits = "Begins at the beginning of the semester, for credit students only."
+source = "https://libanswers.nwacc.edu/faq/233891"
+checked = 2026-12-31
+found_by = "script"

@@ -46,3 +46,13 @@ who = "Students."
 source = "https://www.daltonstate.edu/academics/student-support/peer-education/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Student health center visits"
+category = "health"
+summary = "Free in-person and telehealth appointments at the Dalton State student health center."
+who = "Students currently enrolled at Dalton State"
+limits = "Only for currently enrolled students"
+source = "https://www.daltonstate.edu/campus_life/health-and-wellness/student-health-services/"
+checked = 2026-12-31
+found_by = "script"

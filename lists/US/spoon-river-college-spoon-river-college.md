@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Spoon River College - Spoon River College
 
-**2 offers** · [School website](https://www.src.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/spoon-river-college-spoon-river-college.toml)
+**3 offers** · [School website](https://www.src.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/spoon-river-college-spoon-river-college.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -18,3 +18,7 @@ Details for each one are under its field below.
 ## Health, counselling and gym · 1
 
 - **[TimelyCare](https://www.src.edu/student-services/counseling-and-mental-health-support)**: Online counselling and health support. *For: Students.* Checked 2026-12-30 ✅ 🤖
+
+## Everything else · 1
+
+- **[TRIO Student Support Services](https://www.src.edu/student-services/trio-student-support-services)**: Federal TRIO program offering tutoring, advising, transfer help, and borrowable learning aids. The college says there is no cost to the student. Must be enrolled in credit courses working toward a degree or certificate; intake interview required. *For: Credit students meeting TRIO rules: first-generation, income-eligible, or with a documented disability on file.* Checked 2026-12-31 ❔ 🤖

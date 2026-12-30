@@ -28,3 +28,13 @@ who = "Students."
 source = "https://www.cnc.bc.ca/current-students/technology"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "U-PASS free bus transit"
+category = "transport"
+summary = "CNC U-PASS gives students free bus rides in Prince George and Quesnel, plus free access to some recreation facilities."
+who = "CNC students who hold a U-PASS"
+how = "Create a UMO account, download the UMO app, then get a redemption code from the CNC Students' Union Office and redeem it in the app."
+source = "https://cnc.bc.ca/current-students/campus-life/student-perks/u-pass"
+checked = 2026-12-31
+found_by = "script"

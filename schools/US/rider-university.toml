@@ -10,3 +10,13 @@ who = "Students."
 source = "https://www.rider.edu/info-for/current-students"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "LinkedIn Learning"
+category = "learning"
+summary = "Online library of video courses on software, business, data and creative skills, funded by Rider's IT office."
+who = "Rider students, faculty and staff with a RIDER KEY login"
+how = "Log in with your RIDER KEY through the LinkedIn Learning link on the Rider library guide"
+source = "https://guides.rider.edu/c.php?g=530239&p=6560788"
+checked = 2026-12-31
+found_by = "script"

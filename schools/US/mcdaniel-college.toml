@@ -10,3 +10,14 @@ who = "Students."
 source = "https://www.mcdaniel.edu/student-life/health-wellness"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Infobase video training portal"
+category = "learning"
+summary = "Online portal with over 5,000 video tutorials on software applications and soft-skill topics, subscribed by the college."
+who = "McDaniel students, through the McDaniel portal"
+how = "Open the McDaniel portal and select the Infobase icon in the Quick Links menu."
+limits = "Access only through the McDaniel portal Quick Links menu."
+source = "https://mcdaniel.edu/online-learning/technology-support"
+checked = 2026-12-31
+found_by = "script"

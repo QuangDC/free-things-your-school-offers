@@ -47,3 +47,24 @@ who = "Students."
 source = "https://www.utsa.edu/students/wellbeing/services/timelycare.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Office Professional Plus suite (Word, Excel, PowerPoint and similar) for UTSA students to install on personal devices."
+who = "All UTSA students"
+limits = "Install on up to five personal devices; Microsoft Teams is not licensed for students"
+source = "https://www.utsa.edu/techsolutions/gateway/office-pro-plus-for-students.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counseling and mental health (Wellness 360)"
+category = "health"
+summary = "Counseling and mental health services from Wellness 360 at UTSA."
+who = "Registered UTSA students"
+how = "Contact Wellness 360 Counseling and Psychiatry Services"
+limits = "Individual short-term counseling is up to 6 sessions per semester"
+source = "https://www.utsa.edu/students/wellbeing/services/counseling.html"
+checked = 2026-12-31
+found_by = "script"

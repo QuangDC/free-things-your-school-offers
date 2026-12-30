@@ -10,3 +10,13 @@ who = "Students."
 source = "https://www.usm.edu/dean-students/eagles-nest-food-pantry.php"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Coursera Career Academy courses"
+category = "learning"
+summary = "Online career courses and professional certificates from Coursera, offered through a university sign-up form."
+who = "Southern Miss students, faculty and staff, and Alumni Association members"
+limits = "Only selected Professional Certificates and curated courses; enrolling outside the university catalog may not be free."
+source = "https://www.usm.edu/provost/coursera.php"
+checked = 2026-12-31
+found_by = "script"

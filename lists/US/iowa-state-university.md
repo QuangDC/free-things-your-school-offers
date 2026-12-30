@@ -1,13 +1,23 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Iowa State University
 
-**7 offers** · [School website](https://www.iastate.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/iowa-state-university.toml)
+**8 offers** · [School website](https://www.iastate.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/iowa-state-university.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
+
+## Software and subscriptions · 1
+
+[Microsoft 365](https://it.iastate.edu/get-microsoft)
+
+Details for each one are under its field below.
 
 ## Design, art, film and media · 1
 
 - **[Camera and equipment loans](https://www.lib.iastate.edu/visit-and-study/library-locations/parks-library)**: Borrow equipment such as cameras, projectors or calculators. *For: Students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
+
+## Papers, notes and storage · 1
+
+- **[Microsoft 365](https://it.iastate.edu/get-microsoft)**: Microsoft 365 desktop apps such as Word, Excel and PowerPoint, provided by Iowa State to its students. Access requires an active Net-ID. Log into the Sign On Dashboard, open the Office 365 app, choose Install Office, then Microsoft 365 Apps. *For: All Iowa State students with an active Net-ID.* Checked 2026-12-31 ❔ 🤖
 
 ## Laptops and equipment to borrow · 1
 

@@ -37,3 +37,12 @@ who = "Students and staff."
 source = "https://www.nmc.edu/library/index.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free version of Microsoft Office 365 for use on PCs, Macs, tablets and other devices."
+who = "NMC students and employees"
+source = "https://teaching.nmc.edu/free-office-365/"
+checked = 2026-12-31
+found_by = "script"
