@@ -3,9 +3,9 @@
 
 **Good for:** Groceries and meals when money is short.
 
-366 offers · 356 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+368 offers · 358 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
-## United States · 304 schools
+## United States · 306 schools
 
 - **Abraham Baldwin Agricultural College**: [Food pantry](https://www.abac.edu/campus_life/pantry.html) 🤖
 - **Adelphi University**: [Food pantry](https://www.adelphi.edu/student-life/health-wellness-safety/) 🤖
@@ -137,6 +137,7 @@
 - **Louisiana State University - Shreveport**: [Food pantry](https://www.lsus.edu/student-life/food-pantry) 🤖
 - **Louisiana State University at Alexandria**: [Food pantry](https://www.lsua.edu/student-engagement/student-support/basic-needs/) 🤖
 - **Macalester College**: [Food pantry](https://www.macalester.edu/leadership-engagement/campus-center/open-pantry/) 🤖
+- **Massasoit Community College**: [Campus food pantry (The Pantry)](https://massasoit.edu/student-success/wellbeing/pantry.html) 🤖
 - **McDowell Technical Community College**: [Food pantry](https://www.mcdowelltech.edu/kim-ledbetter-food-pantry) 🤖
 - **Mendocino College**: [Food pantry](https://www.mendocino.edu/support-services/services/basic-needs) 🤖
 - **Mercy University**: [Mav Market campus food pantry](https://www.mercy.edu/student-support/mav-market) 🤖
@@ -189,6 +190,7 @@
 - **Old Dominion University**: [Food pantry](https://www.odu.edu/career-leadership/pantry) 🤖
 - **Owens Community College**: [Food pantry](https://www.owens.edu/student-support-campus-life/student-services/campus-community-connections/basic-needs/) 🤖
 - **Owensboro Community and Technical College**: [Food pantry](https://owensboro.kctcs.edu/current-students/academic-resources/pathfinder-den/pfd-pathfinder-pantry.aspx) 🤖
+- **Palm Beach State College**: [Panther's Pantry](https://www.pbsc.edu/wellbeing/food-assistance.php) 🤖
 - **Palomar College**: [Groceries at Food and Nutrition Center](https://www.palomar.edu/basicneeds/food-nutrition-center/) 🤖
 - **Pamlico Community College**: [Food pantry](https://pamlicocc.edu/student-resources/pamlico-pantry/) 🤖
 - **Park University**: [Food pantry](https://www.park.edu/life-park/parkville/park-pantry/) 🤖

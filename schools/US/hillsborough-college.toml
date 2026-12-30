@@ -1,0 +1,13 @@
+name = "Hillsborough College"
+country = "US"
+website = "https://www.hcfl.edu/"
+
+[[offers]]
+name = "Personal counselling"
+category = "health"
+summary = "Free, confidential counselling and short-term individual counselling, provided through BayCare Life Management."
+who = "HC students"
+how = "Contact HC Student Services counselling"
+source = "https://www.hcfl.edu/student-services/counseling/counselors.php"
+checked = 2026-12-31
+found_by = "script"

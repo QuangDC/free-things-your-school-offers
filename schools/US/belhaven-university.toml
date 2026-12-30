@@ -1,0 +1,13 @@
+name = "Belhaven University"
+country = "US"
+website = "https://www.belhaven.edu/"
+
+[[offers]]
+name = "Printing in the Student Computer Lab"
+category = "printing"
+summary = "Students can print for free from any computer in the upstairs Student Computer Lab of the library."
+who = "Students"
+how = "Print from any computer in the Student Computer Lab (2 printers, 18+ computers)."
+source = "https://www.belhaven.edu/academics/resources/library/"
+checked = 2026-12-31
+found_by = "script"

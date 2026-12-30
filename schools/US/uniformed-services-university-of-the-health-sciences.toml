@@ -1,0 +1,13 @@
+name = "Uniformed Services University of the Health Sciences"
+country = "US"
+website = "https://www.usuhs.edu/"
+
+[[offers]]
+name = "Metro rides (active duty students)"
+category = "transport"
+summary = "Active duty students can ride the Metro for free."
+who = "Active duty students"
+limits = "Active duty students only"
+source = "https://www.usuhs.edu/campus-life"
+checked = 2026-12-31
+found_by = "script"

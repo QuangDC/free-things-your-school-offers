@@ -1,0 +1,13 @@
+name = "Thomas Edison State University"
+country = "US"
+website = "https://www.tesu.edu/"
+
+[[offers]]
+name = "Virtual career fairs for students with disabilities"
+category = "career"
+summary = "Free online career fairs where students and alumni with disabilities meet employers such as Verizon, Epic and NSA."
+who = "Students and alumni with disabilities"
+how = "Visit the Bender Consulting Career Fairs link on the TESU outside resources page."
+source = "https://www.tesu.edu/student-resources/accessibility-services/outside-resources.php"
+checked = 2026-12-31
+found_by = "script"

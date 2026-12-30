@@ -3,14 +3,14 @@
 
 **Good for:** Reading the news, checking your writing, citing sources, learning a language.
 
-272 offers · 217 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+273 offers · 218 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
 - [Xojo Pro](https://education.github.com/pack): Build desktop, web and mobile apps with one language.
 - [POEditor Plus](https://education.github.com/pack): Translate your app into other languages.
 
-## United States · 141 schools
+## United States · 142 schools
 
 - **Adelphi University**: [Wall Street Journal](https://www.adelphi.edu/library-services/) 🤖
 - **Alamo Colleges District**: [3 for Free museum admission](https://www.alamo.edu/3forfree)
@@ -146,6 +146,7 @@
 - **Virginia Commonwealth University**: [Personal accounts for four major newspapers](https://news.vcu.edu/article/2025/10/the-perks-of-being-a-vcucard-holder)
 - **Washtenaw Community College**: [New York Times](https://www.wccnet.edu/library/library-news/nytimes.php) 🤖
 - **Weber State University**: [New York Times](https://www.weber.edu/walkerinstitute/nyt-access.html) 🤖
+- **Western Carolina University**: [New York Times digital subscription](https://www-test.wcu.edu/hunter-library/index.aspx) 🤖
 - **Western New Mexico University**: [New York Times](https://millerlibrary.wnmu.edu/research-guides/) 🤖
 - **Whitman College**: [New York Times](https://libguides.whitman.edu/newspapers) 🤖
 - **Widener University**: [NVivo](https://widener.teamdynamix.com/TDClient/59/Portal/KB/Category/4199/Software-Licenses) 🤖

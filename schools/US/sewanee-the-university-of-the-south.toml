@@ -1,0 +1,14 @@
+name = "Sewanee: The University of the South"
+country = "US"
+website = "http://www.sewanee.edu/"
+
+[[offers]]
+name = "ScreenU (substance use screening)"
+category = "health"
+summary = "Free, anonymous online screening for alcohol, cannabis and prescription drug use."
+who = "Sewanee students"
+how = "Use the ScreenU screenings linked from the Sewanee Wellness page"
+limits = "Anonymous"
+source = "https://new.sewanee.edu/campus-life/flourishing/wellness-commons/"
+checked = 2026-12-31
+found_by = "script"

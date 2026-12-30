@@ -1,0 +1,13 @@
+name = "Virginia University of Lynchburg"
+country = "US"
+website = "https://www.vul.edu/"
+
+[[offers]]
+name = "Community Crisis Response Program"
+category = "health"
+summary = "Free crisis response run with Horizon Behavioral Health Services to keep students safe in the best setting."
+who = "VUL students"
+how = "See the crisis prevention page and brochure on the VUL website."
+source = "https://wp.vul.edu/index.php/student-services/crisis-prevention/"
+checked = 2026-12-31
+found_by = "script"

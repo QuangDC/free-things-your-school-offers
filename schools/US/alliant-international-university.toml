@@ -1,0 +1,23 @@
+name = "Alliant International University"
+country = "US"
+website = "https://www.alliant.edu/"
+
+[[offers]]
+name = "StudentLinc free interpretation"
+category = "other"
+summary = "Free interpretation (translation) services for students through StudentLinc."
+who = "Students"
+how = "Go to mystudentlinc.com"
+source = "https://studentservices.alliant.edu/alliant-student-services/student-support-programs/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Alliant library resources"
+category = "library"
+summary = "Library articles, books, videos and statistical reports for research, free for Alliant students."
+who = "Alliant students"
+how = "Ask your student advisor or use the library PDF guides"
+source = "https://studentservices.alliant.edu/alliant-student-services/student-advising/"
+checked = 2026-12-31
+found_by = "script"

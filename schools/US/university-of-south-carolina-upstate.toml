@@ -1,0 +1,45 @@
+name = "University of South Carolina Upstate"
+country = "US"
+website = "https://uscupstate.edu/"
+
+[[offers]]
+name = "Peer Wellness Coaching (Spartans Helping Spartans)"
+category = "health"
+summary = "Free peer-to-peer program with one-on-one wellness coaching, wellness assessments and QPR training."
+who = "USC Upstate students"
+how = "Book a one-on-one session through USC Upstate Counseling Services."
+source = "https://uscupstate.edu/student-experience/student-services-resources/counseling-services/peer-wellness-coaching/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Let's Talk consultation"
+category = "health"
+summary = "Brief walk-in consultation with a clinician to help students who are unsure which support to use."
+who = "Currently enrolled USC Upstate students"
+how = "No appointment needed. Contact Counseling Services at 864-503-5195 (option 1)."
+limits = "Consultation lasts about 15-20 minutes."
+source = "https://uscupstate.edu/student-experience/student-services-resources/counseling-services/lets-talk/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counseling Services (individual, couples, group)"
+category = "health"
+summary = "Free, unlimited and confidential counseling: individual, couples and group sessions, plus referrals."
+who = "Currently enrolled USC Upstate students"
+how = "Call 864-503-5195 and select option 1 during business hours."
+limits = "Abbreviated testing services are available for a fee."
+source = "https://uscupstate.edu/student-experience/student-services-resources/counseling-services/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Welltrack Boost"
+category = "health"
+summary = "Free mental health and wellness app and web platform with self-guided tools for stress and healthy coping."
+who = "USC Upstate students, faculty and staff"
+how = "Download the app from the Apple App Store or Google Play and register with your @uscupstate.edu email."
+source = "https://uscupstate.edu/student-experience/student-services-resources/counseling-services/peer-wellness-coaching/"
+checked = 2026-12-31
+found_by = "script"

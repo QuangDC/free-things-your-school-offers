@@ -1,0 +1,14 @@
+<!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
+# City University of Seattle
+
+**2 offers** · [School website](http://www.cityu.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/city-university-of-seattle.toml)
+
+✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
+
+## Health, counselling and gym · 1
+
+- **[Online Counseling Center (free sessions)](https://cityu.edu/student-services/counseling-center/)**: Online individual, couples and group counselling by supervised graduate students, with free and unlimited sessions. Online only; no psychiatric care provided. Schedule through the Counseling Center page on cityu.edu. *For: CityU students and staff; also public in Washington, 18+.* Checked 2026-12-31 ✅ 🤖
+
+## Finding a job · 1
+
+- **[Year Up United Career Connect](https://cityu.edu/year-up-united-career-connect/)**: Six-week online course on career skills such as communication, networking and personal branding. Two to four hours a week; virtual workshops. *For: CityU students.* Checked 2026-12-31 ✅ 🤖

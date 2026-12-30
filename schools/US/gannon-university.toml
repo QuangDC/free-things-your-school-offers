@@ -1,0 +1,14 @@
+name = "Gannon University"
+country = "US"
+website = "http://www.gannon.edu/"
+
+[[offers]]
+name = "Interlibrary loan (ILL)"
+category = "library"
+summary = "Gannon students can borrow books and articles from other libraries through interlibrary loan, with no request cost."
+who = "Current Gannon students, faculty and staff"
+how = "Place requests in the ILLiad system from the library website"
+limits = "Textbooks cannot be requested through ILL; library covers only select item and shipping costs"
+source = "https://library.gannon.edu/ILL"
+checked = 2026-12-31
+found_by = "script"

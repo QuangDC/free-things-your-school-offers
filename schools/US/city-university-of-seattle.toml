@@ -1,0 +1,24 @@
+name = "City University of Seattle"
+country = "US"
+website = "http://www.cityu.edu/"
+
+[[offers]]
+name = "Year Up United Career Connect"
+category = "career"
+summary = "Six-week online course on career skills such as communication, networking and personal branding."
+who = "CityU students"
+limits = "Two to four hours a week; virtual workshops"
+source = "https://cityu.edu/year-up-united-career-connect/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Online Counseling Center (free sessions)"
+category = "health"
+summary = "Online individual, couples and group counselling by supervised graduate students, with free and unlimited sessions."
+who = "CityU students and staff; also public in Washington, 18+"
+how = "Schedule through the Counseling Center page on cityu.edu"
+limits = "Online only; no psychiatric care provided"
+source = "https://cityu.edu/student-services/counseling-center/"
+checked = 2026-12-31
+found_by = "script"

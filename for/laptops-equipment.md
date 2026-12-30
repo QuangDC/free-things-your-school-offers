@@ -3,9 +3,9 @@
 
 **Good for:** When yours breaks, or you never had one.
 
-661 offers · 540 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+662 offers · 541 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
-## United States · 449 schools
+## United States · 450 schools
 
 - **Adelphi University**: [Laptops for students](https://www.adelphi.edu/library-services/) 🤖
 - **Alamance Community College**: [Laptops for students](https://library.alamancecc.edu/library/laptops) 🤖
@@ -442,6 +442,7 @@
 - **Wenatchee Valley College**: [Laptops for students](https://library.wvc.edu/FAQ/devices) 🤖, [Camera and equipment loans](https://library.wvc.edu/FAQ/devices) 🤖
 - **Wentworth Institute of Technology**: [Accelerate makerspace tools and equipment](https://wit.edu/accelerate) 🤖
 - **West Valley College**: [Laptops for students](https://www.westvalley.edu/library/) 🤖, [Camera and equipment loans](https://www.westvalley.edu/library/) 🤖
+- **Western Carolina University**: [Equipment checkout (Technology Commons)](https://www-test.wcu.edu/learn/academic-services/it/technology-commons/index.aspx) 🤖
 - **Western Governors University**: [Camera and equipment loans](https://www.wgu.edu/student-experience/military.html) 🤖
 - **Western New England University**: [Laptops for students](https://library.wne.edu/circulation) 🤖, [Camera and equipment loans](https://library.wne.edu/circulation) 🤖
 - **Western University of Health Sciences**: [Camera and equipment loans](https://www.westernu.edu/library/services/study-aids-equipment/) 🤖

@@ -1,0 +1,36 @@
+name = "Palm Beach State College"
+country = "US"
+website = "https://www.pbsc.edu/"
+
+[[offers]]
+name = "Panther's Pantry"
+category = "food"
+summary = "A free food pantry offering canned food, frozen meat, fresh produce, snacks and toiletries."
+who = "PBSC students, faculty and staff"
+how = "Book a pre-packed pickup appointment on the Panther's Pantry website"
+limits = "Locations on all five campuses"
+source = "https://www.pbsc.edu/wellbeing/food-assistance.php"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counseling Center (mental health)"
+category = "health"
+summary = "Free, confidential mental health counseling, including individual sessions and groups."
+who = "Enrolled PBSC students"
+how = "Visit the Counseling Center"
+limits = "Enrolled students only"
+source = "https://www.pbsc.edu/wellbeing/index.php"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Creating a Healthier Life workbook"
+category = "other"
+summary = "A free copy of the wellness workbook for students who join the online Creating a Healthier Life group."
+who = "Students who register for the group"
+how = "After registering, pick up the workbook at the Center for Student Well-being"
+limits = "The workbook is not required to join the group"
+source = "https://www.pbsc.edu/wellbeing/wellbeing-groups.php"
+checked = 2026-12-31
+found_by = "script"

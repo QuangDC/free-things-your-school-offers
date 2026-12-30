@@ -1,0 +1,23 @@
+name = "University of Richmond"
+country = "US"
+website = "https://www.richmond.edu/"
+
+[[offers]]
+name = "LastPass"
+category = "software"
+summary = "Password manager that Richmond students can use for free to store and manage passwords."
+who = "Richmond students, faculty and staff"
+source = "https://create.richmond.edu/lawlibrary/?tag=technology"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "ADHD-specific assessment (CAPS)"
+category = "health"
+summary = "No-cost ADHD assessment at the counselling centre, used to set up school accommodations."
+who = "Students"
+how = "Start counselling with a CAPS counsellor first; the assessment takes 4 to 6 weeks or longer"
+limits = "Results are for UR accommodations only, not high-stakes exam documents"
+source = "https://caps.richmond.edu/Appointments-and-Services/index.html"
+checked = 2026-12-31
+found_by = "script"

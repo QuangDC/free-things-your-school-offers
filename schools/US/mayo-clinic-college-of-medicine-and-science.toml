@@ -1,0 +1,35 @@
+name = "Mayo Clinic College of Medicine and Science"
+country = "US"
+website = "https://www.mayo.edu/"
+
+[[offers]]
+name = "MCCMS Mental Health Counseling"
+category = "health"
+summary = "Free, confidential therapy from licensed Mayo clinicians. No referral is needed."
+who = "Learners in Mayo Clinic College of Medicine and Science"
+how = "Contact MCCMS Counseling Services directly. No referral is needed."
+source = "https://college.mayo.edu/academics/academic-support-and-wellness/counseling-services/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "WellConnect financial consultation"
+category = "other"
+summary = "Free 30-minute consultation with a financial expert on budgeting, debt management or credit issues."
+who = "Learners (MCCMS)"
+how = "Arrange through WellConnect, the 24/7 learner assistance program."
+limits = "One 30-minute consultation."
+source = "https://college.mayo.edu/academics/academic-support-and-wellness/counseling-services/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "WellConnect legal consultation"
+category = "other"
+summary = "Referral to a free 30-minute legal consultation with an attorney in your area."
+who = "Learners (MCCMS)"
+how = "Request a referral through WellConnect, the 24/7 learner assistance program."
+limits = "Any legal fees after the consultation are discounted, not free."
+source = "https://college.mayo.edu/academics/academic-support-and-wellness/counseling-services/"
+checked = 2026-12-31
+found_by = "script"

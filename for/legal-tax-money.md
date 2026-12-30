@@ -3,13 +3,13 @@
 
 **Good for:** Trouble with a landlord, a contract, a tax form or a bill.
 
-124 offers · 113 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+125 offers · 114 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
 - [YNAB for college students](https://www.ynab.com/college): Plan your budget and follow what you spend.
 
-## United States · 78 schools
+## United States · 79 schools
 
 - **Aquinas College**: [Tax return help](https://www.aquinas.edu/academics/accounting/volunteer-income-tax-assistance-program.html) 🤖
 - **Bakersfield College**: [Legal help](https://www.bakersfieldcollege.edu/campus-life/student-communities/undocumented-students/legal-services.html) 🤖
@@ -38,6 +38,7 @@
 - **Kennesaw State University**: [Tax return help](https://campus.kennesaw.edu/current-students/student-affairs/wellbeing/) 🤖
 - **Lakeshore College**: [Legal help](https://lakeshore.edu/current-students/legal-help) 🤖
 - **Madison Area Technical College**: [Legal help](https://madisoncollege.edu/about/community/facilities/legal-clinic) 🤖
+- **Mayo Clinic College of Medicine and Science**: [WellConnect legal consultation](https://college.mayo.edu/academics/academic-support-and-wellness/counseling-services/) 🤖
 - **Miami Dade College**: [Single Stop financial and tax help](https://mdc.edu/singlestop/), [Single Stop support services](https://www.mdc.edu/singlestop/), [Free tax preparation](https://www.mdc.edu/singlestop/services/tax-preparation/)
 - **Mid-State Technical College**: [Legal help](https://www.mstc.edu/experience-mid-state/student-services-and-support) 🤖
 - **Middlebury College**: [Tax return help](https://www.middlebury.edu/finance-and-administration/controller/tax-office) 🤖

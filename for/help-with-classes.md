@@ -3,7 +3,7 @@
 
 **Good for:** Someone to explain a hard subject, free courses, exam practice.
 
-1029 offers · 901 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+1031 offers · 903 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -20,7 +20,7 @@
 - [AlgoExpert questions](https://education.github.com/pack): Practice questions for programming job interviews.
 - [AWS Educate](https://aws.amazon.com/education/awseducate/): Free cloud and AI lessons with hands-on labs from Amazon.
 
-## United States · 768 schools
+## United States · 770 schools
 
 - **Adelphi University**: [LinkedIn Learning video courses](https://www.adelphi.edu/it-services/linkedin-learning/) 🤖
 - **Adirondack Community College**: [Tutoring](https://www.sunyacc.edu/student-success/academic-support/tutoring) 🤖
@@ -368,6 +368,7 @@
 - **Maryville University**: [Tutoring](https://www.maryville.edu/fye/peer-tutoring/) 🤖, [LinkedIn Learning for online undergraduates](https://online.maryville.edu/?p=36191) 🤖
 - **Marywood University**: [Tutoring](https://www.marywood.edu/academics/success/tutoring/) 🤖
 - **Massachusetts Bay Community College**: [Brainfuse](https://www.massbay.edu/student/support-services/online-tutors) 🤖
+- **Massasoit Community College**: [QPR Gatekeeper Training for Suicide Prevention](https://massasoit.edu/student-success/wellbeing/mental-health-resources.html) 🤖
 - **Mayland Community College**: [Tutoring](https://www.mayland.edu/tutoring-services/) 🤖
 - **McDaniel College**: [Infobase video training portal](https://mcdaniel.edu/online-learning/technology-support) 🤖
 - **McDowell Technical Community College**: [Tutoring](https://www.mcdowelltech.edu/tutoring) 🤖
@@ -489,6 +490,7 @@
 - **Pasco-Hernando State College**: [Tutoring](https://advising.phsc.edu/resources/tutoring) 🤖
 - **Patrick & Henry Community College**: [Tutoring](https://www.patrickhenry.edu/student-resources/academic-services/) 🤖
 - **Paul D Camp Community College**: [Tutoring](https://www.pdc.edu/student-services/academic-support/brainfuse-online-tutoring) 🤖, [Brainfuse](https://www.pdc.edu/student-services/academic-support/brainfuse-online-tutoring) 🤖
+- **Pellissippi State Community College**: [Academic Tutoring Center](https://lib.pstcc.edu/c.php?g=106816) 🤖
 - **Pennsylvania Highlands Community College**: [Tutoring](https://www.pennhighlands.edu/student-life/student-success-center/tutoring/) 🤖
 - **Pennsylvania State University**: [LinkedIn Learning access](https://www.it.psu.edu/services/linkedin-learning/) 🤖
 - **Pensacola State College**: [Tutoring](https://pensacolastate.edu/current-students/student-services/) 🤖

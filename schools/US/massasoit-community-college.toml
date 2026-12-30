@@ -1,0 +1,54 @@
+name = "Massasoit Community College"
+country = "US"
+website = "https://www.massasoit.edu/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office 365 suite (Word, Excel, PowerPoint and more), offered as a free download for active students."
+who = "Active students (also faculty and staff)"
+how = "Follow the Massasoit IT knowledge base article on downloading Office 365 on your personal device."
+source = "https://massasoit.teamdynamix.com/TDClient/1991/CampusServices/KB/Search?SearchText=%2523microsoft"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Uwill free counselling"
+category = "health"
+summary = "Free, confidential sessions with a licensed counselor, plus free wellness content such as yoga and meditation."
+who = "Massasoit students"
+how = "Start with Uwill from the Massasoit mental health resources page."
+source = "https://massasoit.edu/student-success/wellbeing/mental-health-resources.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Whitman Counseling"
+category = "health"
+summary = "Partner counseling service that offers Massasoit students free mental health counseling."
+who = "Massasoit students"
+how = "Call 781.447.6425 (then dial 0) and say you are a Massasoit student."
+source = "https://massasoit.edu/student-success/wellbeing/mental-health-resources.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "QPR Gatekeeper Training for Suicide Prevention"
+category = "learning"
+summary = "Free online QPR gatekeeper training to learn how to question, persuade and refer people at risk of suicide."
+who = "Massasoit students, faculty and staff"
+how = "Use the QPR Institute link on the Massasoit mental health resources page."
+source = "https://massasoit.edu/student-success/wellbeing/mental-health-resources.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Campus food pantry (The Pantry)"
+category = "food"
+summary = "Campus pantry with free groceries; students can also pick up a free lunch, snack and drink on weekdays."
+who = "Students (groceries also open to community members)"
+how = "Visit The Pantry on the lower level of the Brockton Campus Student Center."
+limits = "Groceries once a month. Lunch daily Monday to Thursday, 9:30 am to 2:30 pm."
+source = "https://massasoit.edu/student-success/wellbeing/pantry.html"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,24 @@
+name = "Pellissippi State Community College"
+country = "US"
+website = "http://www.pstcc.edu/"
+
+[[offers]]
+name = "Microsoft Office Specialist exam"
+category = "career"
+summary = "Students in certain courses can take a Microsoft Office Specialist certification exam for free."
+who = "Students enrolled in INFS 1010, ADMN 1311 or ADMN 1313"
+how = "Get permission from your instructor, then schedule the exam at the Testing Center"
+limits = "Only for the listed courses and with instructor permission"
+source = "https://lib.pstcc.edu/itacademy"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Academic Tutoring Center"
+category = "learning"
+summary = "Free help from faculty and professional tutors in all subject areas."
+who = "Students"
+how = "Visit the Academic Tutoring Center from the library site"
+source = "https://lib.pstcc.edu/c.php?g=106816"
+checked = 2026-12-31
+found_by = "script"

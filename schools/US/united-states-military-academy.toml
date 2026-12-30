@@ -1,0 +1,14 @@
+name = "United States Military Academy"
+country = "US"
+website = "https://www.westpoint.edu/"
+
+[[offers]]
+name = "Official transcripts at no cost"
+category = "other"
+summary = "Cadets can request official paper transcripts from the registrar at no cost through the Cadet Information System."
+who = "Current cadets"
+how = "Request through the Cadet Information System (CIS) with WREN login"
+limits = "Electronic delivery through Parchment costs a small fee"
+source = "https://www.westpoint.edu/about/academy-leadership/office-of-the-dean/registrar"
+checked = 2026-12-31
+found_by = "script"

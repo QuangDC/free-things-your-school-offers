@@ -3,13 +3,13 @@
 
 **Good for:** Clothes for the interview, photos, skills for your CV.
 
-322 offers · 297 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+325 offers · 300 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
 - [Interview Cake](https://education.github.com/pack): Practice for programming job interviews.
 
-## United States · 231 schools
+## United States · 234 schools
 
 - **Adelphi University**: [LinkedIn Learning video courses](https://www.adelphi.edu/it-services/linkedin-learning/) 🤖
 - **Alabama A&M University**: [Career closet](https://www.aamu.edu/campus-life/student-activities/multicultural-affairs/career-closet.html) 🤖
@@ -48,6 +48,7 @@
 - **Central Washington University**: [Career closet](https://www.cwu.edu/student-life/student-support/index.php) 🤖
 - **Centre College**: [LinkedIn Learning](https://careers.centre.edu/resources/linkedin-learning/) 🤖
 - **Cerro Coso Community College**: [LinkedIn Learning](https://www.cerrocoso.edu/services-and-resources/career-center/linkedin-learning-for-students.html) 🤖
+- **City University of Seattle**: [Year Up United Career Connect](https://cityu.edu/year-up-united-career-connect/) 🤖
 - **Claremont McKenna College**: [LinkedIn Learning](https://its.cmc.edu/solutions/platforms/linkedin-learning.html) 🤖
 - **Clark State College**: [Career closet](https://www.clarkstate.edu/student-life/student-supports/basic-needs/) 🤖
 - **College of Charleston**: [LinkedIn Learning courses](https://charleston.edu/career-center/students.php) 🤖, [Coursera Career Academy](https://charleston.edu/it/empowering-students.php) 🤖
@@ -141,6 +142,7 @@
 - **Pace University**: [LinkedIn Learning](https://www.pace.edu/its/it-services/teaching-and-learning) 🤖
 - **Pamlico Community College**: [Career Concourse career planning tool](https://pamlicocc.edu/career-services/) 🤖
 - **Parkland College**: [LinkedIn Learning courses](https://www.parkland.edu/Main/About-Parkland/Administration/Dean-of-Students/Student-Handbook/Technology) 🤖
+- **Pellissippi State Community College**: [Microsoft Office Specialist exam](https://lib.pstcc.edu/itacademy) 🤖
 - **Pennsylvania State University**: [Free clothing and professional attire closets](https://studentaffairs.psu.edu/support-safety/care-concern/basic-needs), [LinkedIn Learning access](https://www.it.psu.edu/services/linkedin-learning/) 🤖
 - **Porterville College**: [Career closet](https://www.portervillecollege.edu/student-services/basic-needs-center/index.html) 🤖, [LinkedIn Learning course access](https://www.portervillecollege.edu/programs-and-classes/innovation-centers/business-innovation-center/build-business-101.html) 🤖
 - **Presbyterian College**: [Coursera Career Academy micro-credentials](https://www.presby.edu/coursera/) 🤖
@@ -186,6 +188,7 @@
 - **The University of Texas at Arlington**: [LinkedIn Learning](https://oit.uta.edu/services/linked-in-learning/) 🤖
 - **The University of Texas at Dallas**: [LinkedIn Learning](https://library.utdallas.edu/find-materials/digital-media/linkedin-learning/) 🤖
 - **The University of Texas at Tyler**: [Career closet](https://www.uttyler.edu/offices/academic-affairs/career-success/career-closet/) 🤖
+- **Thomas Edison State University**: [Virtual career fairs for students with disabilities](https://www.tesu.edu/student-resources/accessibility-services/outside-resources.php) 🤖
 - **Towson University**: [SuiTUp Closet](https://www.towson.edu/news/2024/impactful-first-impression-with-suitup-closet.html), [Tiger Threads clothing closet](https://www.towson.edu/studentaffairs/basic-needs-hub/tiger-threads.html), [LinkedIn Learning](https://www.towson.edu/technology/training/resources/linkedin-learning.html)
 - **Union College**: [LinkedIn Learning](https://www.union.edu/becker-career-center/skill-development-hub) 🤖
 - **Union County College**: [Career closet](https://www.ucc.edu/campus-life/student-services/owls-career-closet/) 🤖

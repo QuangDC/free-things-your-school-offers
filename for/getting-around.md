@@ -3,9 +3,9 @@
 
 **Good for:** Buses, trains, shuttles, bikes and safe rides home.
 
-390 offers · 375 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+391 offers · 376 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
-## United States · 295 schools
+## United States · 296 schools
 
 - **Adirondack Community College**: [Bus, shuttle or transit rides](https://www.sunyacc.edu/campus-life/commuting-and-parking) 🤖
 - **Alamo Colleges District**: [VIA U-PASS](https://www.alamo.edu/VIA)
@@ -243,6 +243,7 @@
 - **Towson University**: [Bus, shuttle or transit rides](https://www.towson.edu/transportation/shuttle/) 🤖
 - **Trinity College**: [Bus, shuttle or transit rides](https://www.trincoll.edu/studentlife/transportation/) 🤖
 - **Tulsa Community College**: [Bus, shuttle or transit rides](https://www.tulsacc.edu/experience/student-life) 🤖
+- **Uniformed Services University of the Health Sciences**: [Metro rides (active duty students)](https://www.usuhs.edu/campus-life) 🤖
 - **University of Arkansas**: [Safe Ride and Razorback Transit](https://librariesblog.uark.edu/free-resources-at-the-university-of-arkansas-i-wish-i-knew-about-as-a-freshman/)
 - **University of California, Los Angeles**: [Bus, shuttle or transit rides](https://transportation.ucla.edu/getting-to-ucla/public-transit) 🤖
 - **University of California, Riverside**: [Bus, shuttle or transit rides](https://www.ucr.edu/current-students) 🤖

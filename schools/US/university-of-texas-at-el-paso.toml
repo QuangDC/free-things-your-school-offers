@@ -1,0 +1,25 @@
+name = "University of Texas at El Paso"
+country = "US"
+website = "http://www.utep.edu/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office apps (Word, Excel, PowerPoint, Outlook, OneNote) that students can install at home at no cost."
+who = "Students, faculty and staff"
+how = "Download through the Microsoft Office Portal with your UTEP login"
+limits = "Up to 5 personal computers or Macs, plus mobile devices"
+source = "https://www.utep.edu/technologysupport/learningremotely.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Computer Clinic tech support"
+category = "other"
+summary = "Free help with software and OS installs, virus and malware removal for your personal computer."
+who = "Students"
+how = "Visit the Computer Clinic, open Mon-Fri 8:00 am to 5:00 pm"
+limits = "Services for students are offered onsite"
+source = "https://www.utep.edu/technologysupport/learningremotely.html"
+checked = 2026-12-31
+found_by = "script"

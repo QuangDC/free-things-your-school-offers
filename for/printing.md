@@ -3,15 +3,17 @@
 
 **Good for:** Paper pages, posters and 3D prints.
 
-173 offers · 171 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+175 offers · 173 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
-## United States · 132 schools
+## United States · 134 schools
 
 - **A.T. Still University**: [Free printing](https://guides.atsu.edu/print) 🤖
+- **Albert Einstein College of Medicine**: [Comb binding service](https://library.einsteinmed.edu/c.php?g=320741&p=7782043) 🤖
 - **Alfred University**: [Free printing](https://my.alfred.edu/information-technology-services/print/) 🤖
 - **Anderson University**: [Free printing](https://library.andersonuniversity.edu/printing-and-copying) 🤖
 - **Assumption University**: [Free printing](https://www.assumption.edu/info-for/graduate-students/student-services/worcester-ma/buildings-facilities) 🤖
 - **Aurora University**: [Free printing](https://aurora.edu/student-life/residence/halls.html) 🤖
+- **Belhaven University**: [Printing in the Student Computer Lab](https://www.belhaven.edu/academics/resources/library/) 🤖
 - **Benedict College**: [Free printing](https://benedict.edu/print-copy-scan/) 🤖
 - **Blackhawk Technical College**: [Printing budget](https://catalog.blackhawk.edu/student-support-services/computers/) 🤖
 - **Blue Ridge Community College (brcc.edu)**: [Free printing](https://www.brcc.edu/library/library-resources/wireless-printing/) 🤖

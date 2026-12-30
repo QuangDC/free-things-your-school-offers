@@ -1,0 +1,14 @@
+name = "Monroe University"
+country = "US"
+website = "https://www.monroeu.edu/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Students can download the Microsoft 365 apps (Word, Excel, PowerPoint and more) for free and install them on a home computer."
+who = "Students with a Monroe email account"
+how = "Sign in at office.com with your Monroe email, then install Microsoft 365 apps from Apps > Install Apps"
+limits = "Requires Multi-Factor Authentication registration; product activates with Monroe sign-in"
+source = "https://www.monroeu.edu/right-know/it-department-frequently-asked-questions"
+checked = 2026-12-31
+found_by = "script"

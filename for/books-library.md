@@ -3,10 +3,13 @@
 
 **Good for:** Textbooks, articles and databases you would otherwise pay for.
 
-87 offers · 80 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+90 offers · 83 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
-## United States · 9 schools
+## United States · 12 schools
 
+- **Albert Einstein College of Medicine**: [Interlibrary loan](https://library.einsteinmed.edu/FAQs) 🤖
+- **Alliant International University**: [Alliant library resources](https://studentservices.alliant.edu/alliant-student-services/student-advising/) 🤖
+- **Gannon University**: [Interlibrary loan (ILL)](https://library.gannon.edu/ILL) 🤖
 - **Mendocino College**: [Textbook lending library](https://www.mendocino.edu/support-services/services/basic-needs) 🤖
 - **Morehead State University**: [University Press of Kentucky backlist e-books](https://www.moreheadstate.edu/academics/academic-affairs/instructional-design-online-learning/resources-software-research-tools) 🤖
 - **North Carolina Agricultural and Technical State University**: [Interlibrary loan at Bluford Library](https://www.ncat.edu/library/services/index.php)

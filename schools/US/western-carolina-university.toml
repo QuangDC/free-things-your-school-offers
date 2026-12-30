@@ -1,0 +1,34 @@
+name = "Western Carolina University"
+country = "US"
+website = "http://www.wcu.edu/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft 365 Suite (Office apps) provided free to students using their student account."
+who = "Students"
+how = "Sign in with your student account. The Device Setup Guide explains setup."
+source = "https://www-test.wcu.edu/learn/academic-services/it/technology-commons/index.aspx"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Equipment checkout (Technology Commons)"
+category = "hardware"
+summary = "Borrow laptops, iPads, DSLR cameras, microphones, chargers and more for free."
+who = "Students, faculty and staff"
+how = "Reserve at checkout.wcu.edu and pick up at the service desk on the ground floor of Hunter Library."
+limits = "Rented one week at a time, for up to six weeks a semester."
+source = "https://www-test.wcu.edu/learn/academic-services/it/technology-commons/index.aspx"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "New York Times digital subscription"
+category = "news"
+summary = "Free access to NYTimes.com and the NY Times mobile app for WCU students."
+who = "WCU students, faculty and staff"
+how = "Find out more through the Hunter Library research guide."
+source = "https://www-test.wcu.edu/hunter-library/index.aspx"
+checked = 2026-12-31
+found_by = "script"

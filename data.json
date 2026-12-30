@@ -32987,6 +32987,48 @@
   ]
  },
  {
+  "file": "schools/US/albert-einstein-college-of-medicine.toml",
+  "name": "Albert Einstein College of Medicine",
+  "country": "US",
+  "website": "https://www.einsteinmed.edu/",
+  "offers": [
+   {
+    "name": "Interlibrary loan",
+    "category": "library",
+    "summary": "Books and articles the library does not own can be borrowed from other libraries at no charge.",
+    "who": "Students, faculty and staff",
+    "how": "Register for or log in to an ILLiad account and fill in the Interlibrary Loan form",
+    "limits": "Registered students, faculty and staff; items are borrowed from other libraries",
+    "source": "https://library.einsteinmed.edu/FAQs",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "books-library"
+    ]
+   },
+   {
+    "name": "Comb binding service",
+    "category": "printing",
+    "summary": "The library binds your printouts with comb binding at no charge.",
+    "who": "Students and library users",
+    "source": "https://library.einsteinmed.edu/c.php?g=320741&p=7782043",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "printing"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/US/albion-college.toml",
   "name": "Albion College",
   "country": "US",
@@ -33308,6 +33350,48 @@
     },
     "groups": [
      "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/US/alliant-international-university.toml",
+  "name": "Alliant International University",
+  "country": "US",
+  "website": "https://www.alliant.edu/",
+  "offers": [
+   {
+    "name": "StudentLinc free interpretation",
+    "category": "other",
+    "summary": "Free interpretation (translation) services for students through StudentLinc.",
+    "who": "Students",
+    "how": "Go to mystudentlinc.com",
+    "source": "https://studentservices.alliant.edu/alliant-student-services/student-support-programs/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
+   },
+   {
+    "name": "Alliant library resources",
+    "category": "library",
+    "summary": "Library articles, books, videos and statistical reports for research, free for Alliant students.",
+    "who": "Alliant students",
+    "how": "Ask your student advisor or use the library PDF guides",
+    "source": "https://studentservices.alliant.edu/alliant-student-services/student-advising/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "books-library"
     ]
    }
   ]
@@ -36466,6 +36550,31 @@
     },
     "groups": [
      "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/US/belhaven-university.toml",
+  "name": "Belhaven University",
+  "country": "US",
+  "website": "https://www.belhaven.edu/",
+  "offers": [
+   {
+    "name": "Printing in the Student Computer Lab",
+    "category": "printing",
+    "summary": "Students can print for free from any computer in the upstairs Student Computer Lab of the library.",
+    "who": "Students",
+    "how": "Print from any computer in the Student Computer Lab (2 printers, 18+ computers).",
+    "source": "https://www.belhaven.edu/academics/resources/library/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "printing"
     ]
    }
   ]
@@ -44478,6 +44587,49 @@
     },
     "groups": [
      "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/US/city-university-of-seattle.toml",
+  "name": "City University of Seattle",
+  "country": "US",
+  "website": "http://www.cityu.edu/",
+  "offers": [
+   {
+    "name": "Year Up United Career Connect",
+    "category": "career",
+    "summary": "Six-week online course on career skills such as communication, networking and personal branding.",
+    "who": "CityU students",
+    "limits": "Two to four hours a week; virtual workshops",
+    "source": "https://cityu.edu/year-up-united-career-connect/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "job-hunting"
+    ]
+   },
+   {
+    "name": "Online Counseling Center (free sessions)",
+    "category": "health",
+    "summary": "Online individual, couples and group counselling by supervised graduate students, with free and unlimited sessions.",
+    "who": "CityU students and staff; also public in Washington, 18+",
+    "how": "Schedule through the Counseling Center page on cityu.edu",
+    "limits": "Online only; no psychiatric care provided",
+    "source": "https://cityu.edu/student-services/counseling-center/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -56169,6 +56321,32 @@
   ]
  },
  {
+  "file": "schools/US/gannon-university.toml",
+  "name": "Gannon University",
+  "country": "US",
+  "website": "http://www.gannon.edu/",
+  "offers": [
+   {
+    "name": "Interlibrary loan (ILL)",
+    "category": "library",
+    "summary": "Gannon students can borrow books and articles from other libraries through interlibrary loan, with no request cost.",
+    "who": "Current Gannon students, faculty and staff",
+    "how": "Place requests in the ILLiad system from the library website",
+    "limits": "Textbooks cannot be requested through ILL; library covers only select item and shipping costs",
+    "source": "https://library.gannon.edu/ILL",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "books-library"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/US/gateway-community-and-technical-college.toml",
   "name": "Gateway Community and Technical College",
   "country": "US",
@@ -60045,6 +60223,31 @@
     },
     "groups": [
      "help-with-classes"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/US/hillsborough-college.toml",
+  "name": "Hillsborough College",
+  "country": "US",
+  "website": "https://www.hcfl.edu/",
+  "offers": [
+   {
+    "name": "Personal counselling",
+    "category": "health",
+    "summary": "Free, confidential counselling and short-term individual counselling, provided through BayCare Life Management.",
+    "who": "HC students",
+    "how": "Contact HC Student Services counselling",
+    "source": "https://www.hcfl.edu/student-services/counseling/counselors.php",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -69958,6 +70161,100 @@
   ]
  },
  {
+  "file": "schools/US/massasoit-community-college.toml",
+  "name": "Massasoit Community College",
+  "country": "US",
+  "website": "https://www.massasoit.edu/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft Office 365 suite (Word, Excel, PowerPoint and more), offered as a free download for active students.",
+    "who": "Active students (also faculty and staff)",
+    "how": "Follow the Massasoit IT knowledge base article on downloading Office 365 on your personal device.",
+    "source": "https://massasoit.teamdynamix.com/TDClient/1991/CampusServices/KB/Search?SearchText=%2523microsoft",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Uwill free counselling",
+    "category": "health",
+    "summary": "Free, confidential sessions with a licensed counselor, plus free wellness content such as yoga and meditation.",
+    "who": "Massasoit students",
+    "how": "Start with Uwill from the Massasoit mental health resources page.",
+    "source": "https://massasoit.edu/student-success/wellbeing/mental-health-resources.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "Whitman Counseling",
+    "category": "health",
+    "summary": "Partner counseling service that offers Massasoit students free mental health counseling.",
+    "who": "Massasoit students",
+    "how": "Call 781.447.6425 (then dial 0) and say you are a Massasoit student.",
+    "source": "https://massasoit.edu/student-success/wellbeing/mental-health-resources.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "QPR Gatekeeper Training for Suicide Prevention",
+    "category": "learning",
+    "summary": "Free online QPR gatekeeper training to learn how to question, persuade and refer people at risk of suicide.",
+    "who": "Massasoit students, faculty and staff",
+    "how": "Use the QPR Institute link on the Massasoit mental health resources page.",
+    "source": "https://massasoit.edu/student-success/wellbeing/mental-health-resources.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "help-with-classes"
+    ]
+   },
+   {
+    "name": "Campus food pantry (The Pantry)",
+    "category": "food",
+    "summary": "Campus pantry with free groceries; students can also pick up a free lunch, snack and drink on weekdays.",
+    "who": "Students (groceries also open to community members)",
+    "how": "Visit The Pantry on the lower level of the Brockton Campus Student Center.",
+    "limits": "Groceries once a month. Lunch daily Monday to Thursday, 9:30 am to 2:30 pm.",
+    "source": "https://massasoit.edu/student-success/wellbeing/pantry.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "food"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/US/mat-su-college.toml",
   "name": "Mat-Su College",
   "country": "US",
@@ -70033,6 +70330,67 @@
     },
     "groups": [
      "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/US/mayo-clinic-college-of-medicine-and-science.toml",
+  "name": "Mayo Clinic College of Medicine and Science",
+  "country": "US",
+  "website": "https://www.mayo.edu/",
+  "offers": [
+   {
+    "name": "MCCMS Mental Health Counseling",
+    "category": "health",
+    "summary": "Free, confidential therapy from licensed Mayo clinicians. No referral is needed.",
+    "who": "Learners in Mayo Clinic College of Medicine and Science",
+    "how": "Contact MCCMS Counseling Services directly. No referral is needed.",
+    "source": "https://college.mayo.edu/academics/academic-support-and-wellness/counseling-services/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "WellConnect financial consultation",
+    "category": "other",
+    "summary": "Free 30-minute consultation with a financial expert on budgeting, debt management or credit issues.",
+    "who": "Learners (MCCMS)",
+    "how": "Arrange through WellConnect, the 24/7 learner assistance program.",
+    "limits": "One 30-minute consultation.",
+    "source": "https://college.mayo.edu/academics/academic-support-and-wellness/counseling-services/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
+   },
+   {
+    "name": "WellConnect legal consultation",
+    "category": "other",
+    "summary": "Referral to a free 30-minute legal consultation with an attorney in your area.",
+    "who": "Learners (MCCMS)",
+    "how": "Request a referral through WellConnect, the 24/7 learner assistance program.",
+    "limits": "Any legal fees after the consultation are discounted, not free.",
+    "source": "https://college.mayo.edu/academics/academic-support-and-wellness/counseling-services/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "legal-tax-money"
     ]
    }
   ]
@@ -73676,6 +74034,32 @@
     "found_by": "script",
     "link": {
      "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/US/monroe-university.toml",
+  "name": "Monroe University",
+  "country": "US",
+  "website": "https://www.monroeu.edu/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Students can download the Microsoft 365 apps (Word, Excel, PowerPoint and more) for free and install them on a home computer.",
+    "who": "Students with a Monroe email account",
+    "how": "Sign in at office.com with your Monroe email, then install Microsoft 365 apps from Apps > Install Apps",
+    "limits": "Requires Multi-Factor Authentication registration; product activates with Monroe sign-in",
+    "source": "https://www.monroeu.edu/right-know/it-department-frequently-asked-questions",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
      "day": "2026-12-31"
     },
     "groups": [
@@ -81599,6 +81983,68 @@
   ]
  },
  {
+  "file": "schools/US/palm-beach-state-college.toml",
+  "name": "Palm Beach State College",
+  "country": "US",
+  "website": "https://www.pbsc.edu/",
+  "offers": [
+   {
+    "name": "Panther's Pantry",
+    "category": "food",
+    "summary": "A free food pantry offering canned food, frozen meat, fresh produce, snacks and toiletries.",
+    "who": "PBSC students, faculty and staff",
+    "how": "Book a pre-packed pickup appointment on the Panther's Pantry website",
+    "limits": "Locations on all five campuses",
+    "source": "https://www.pbsc.edu/wellbeing/food-assistance.php",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "food"
+    ]
+   },
+   {
+    "name": "Counseling Center (mental health)",
+    "category": "health",
+    "summary": "Free, confidential mental health counseling, including individual sessions and groups.",
+    "who": "Enrolled PBSC students",
+    "how": "Visit the Counseling Center",
+    "limits": "Enrolled students only",
+    "source": "https://www.pbsc.edu/wellbeing/index.php",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "Creating a Healthier Life workbook",
+    "category": "other",
+    "summary": "A free copy of the wellness workbook for students who join the online Creating a Healthier Life group.",
+    "who": "Students who register for the group",
+    "how": "After registering, pick up the workbook at the Center for Student Well-being",
+    "limits": "The workbook is not required to join the group",
+    "source": "https://www.pbsc.edu/wellbeing/wellbeing-groups.php",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/US/palomar-college.toml",
   "name": "Palomar College",
   "country": "US",
@@ -82462,6 +82908,50 @@
     },
     "groups": [
      "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/US/pellissippi-state-community-college.toml",
+  "name": "Pellissippi State Community College",
+  "country": "US",
+  "website": "http://www.pstcc.edu/",
+  "offers": [
+   {
+    "name": "Microsoft Office Specialist exam",
+    "category": "career",
+    "summary": "Students in certain courses can take a Microsoft Office Specialist certification exam for free.",
+    "who": "Students enrolled in INFS 1010, ADMN 1311 or ADMN 1313",
+    "how": "Get permission from your instructor, then schedule the exam at the Testing Center",
+    "limits": "Only for the listed courses and with instructor permission",
+    "source": "https://lib.pstcc.edu/itacademy",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage",
+     "job-hunting"
+    ]
+   },
+   {
+    "name": "Academic Tutoring Center",
+    "category": "learning",
+    "summary": "Free help from faculty and professional tutors in all subject areas.",
+    "who": "Students",
+    "how": "Visit the Academic Tutoring Center from the library site",
+    "source": "https://lib.pstcc.edu/c.php?g=106816",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "help-with-classes"
     ]
    }
   ]
@@ -90551,6 +91041,32 @@
     "link": {
      "result": "free",
      "day": "2026-12-30"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/US/sewanee-the-university-of-the-south.toml",
+  "name": "Sewanee: The University of the South",
+  "country": "US",
+  "website": "http://www.sewanee.edu/",
+  "offers": [
+   {
+    "name": "ScreenU (substance use screening)",
+    "category": "health",
+    "summary": "Free, anonymous online screening for alcohol, cannabis and prescription drug use.",
+    "who": "Sewanee students",
+    "how": "Use the ScreenU screenings linked from the Sewanee Wellness page",
+    "limits": "Anonymous",
+    "source": "https://new.sewanee.edu/campus-life/flourishing/wellness-commons/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
     },
     "groups": [
      "health"
@@ -100169,6 +100685,31 @@
   ]
  },
  {
+  "file": "schools/US/thomas-edison-state-university.toml",
+  "name": "Thomas Edison State University",
+  "country": "US",
+  "website": "https://www.tesu.edu/",
+  "offers": [
+   {
+    "name": "Virtual career fairs for students with disabilities",
+    "category": "career",
+    "summary": "Free online career fairs where students and alumni with disabilities meet employers such as Verizon, Epic and NSA.",
+    "who": "Students and alumni with disabilities",
+    "how": "Visit the Bender Consulting Career Fairs link on the TESU outside resources page.",
+    "source": "https://www.tesu.edu/student-resources/accessibility-services/outside-resources.php",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "job-hunting"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/US/thomas-more-university.toml",
   "name": "Thomas More University",
   "country": "US",
@@ -101201,6 +101742,31 @@
   ]
  },
  {
+  "file": "schools/US/uniformed-services-university-of-the-health-sciences.toml",
+  "name": "Uniformed Services University of the Health Sciences",
+  "country": "US",
+  "website": "https://www.usuhs.edu/",
+  "offers": [
+   {
+    "name": "Metro rides (active duty students)",
+    "category": "transport",
+    "summary": "Active duty students can ride the Metro for free.",
+    "who": "Active duty students",
+    "limits": "Active duty students only",
+    "source": "https://www.usuhs.edu/campus-life",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "getting-around"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/US/union-college.toml",
   "name": "Union College",
   "country": "US",
@@ -101295,6 +101861,32 @@
     },
     "groups": [
      "job-hunting"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/US/united-states-military-academy.toml",
+  "name": "United States Military Academy",
+  "country": "US",
+  "website": "https://www.westpoint.edu/",
+  "offers": [
+   {
+    "name": "Official transcripts at no cost",
+    "category": "other",
+    "summary": "Cadets can request official paper transcripts from the registrar at no cost through the Cadet Information System.",
+    "who": "Current cadets",
+    "how": "Request through the Cadet Information System (CIS) with WREN login",
+    "limits": "Electronic delivery through Parchment costs a small fee",
+    "source": "https://www.westpoint.edu/about/academy-leadership/office-of-the-dean/registrar",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
     ]
    }
   ]
@@ -107961,6 +108553,48 @@
   ]
  },
  {
+  "file": "schools/US/university-of-richmond.toml",
+  "name": "University of Richmond",
+  "country": "US",
+  "website": "https://www.richmond.edu/",
+  "offers": [
+   {
+    "name": "LastPass",
+    "category": "software",
+    "summary": "Password manager that Richmond students can use for free to store and manage passwords.",
+    "who": "Richmond students, faculty and staff",
+    "source": "https://create.richmond.edu/lawlibrary/?tag=technology",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
+   },
+   {
+    "name": "ADHD-specific assessment (CAPS)",
+    "category": "health",
+    "summary": "No-cost ADHD assessment at the counselling centre, used to set up school accommodations.",
+    "who": "Students",
+    "how": "Start counselling with a CAPS counsellor first; the assessment takes 4 to 6 weeks or longer",
+    "limits": "Results are for UR accommodations only, not high-stakes exam documents",
+    "source": "https://caps.richmond.edu/Appointments-and-Services/index.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/US/university-of-rochester.toml",
   "name": "University of Rochester",
   "country": "US",
@@ -108372,6 +109006,84 @@
     },
     "groups": [
      "laptops-equipment"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/US/university-of-south-carolina-upstate.toml",
+  "name": "University of South Carolina Upstate",
+  "country": "US",
+  "website": "https://uscupstate.edu/",
+  "offers": [
+   {
+    "name": "Peer Wellness Coaching (Spartans Helping Spartans)",
+    "category": "health",
+    "summary": "Free peer-to-peer program with one-on-one wellness coaching, wellness assessments and QPR training.",
+    "who": "USC Upstate students",
+    "how": "Book a one-on-one session through USC Upstate Counseling Services.",
+    "source": "https://uscupstate.edu/student-experience/student-services-resources/counseling-services/peer-wellness-coaching/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "Let's Talk consultation",
+    "category": "health",
+    "summary": "Brief walk-in consultation with a clinician to help students who are unsure which support to use.",
+    "who": "Currently enrolled USC Upstate students",
+    "how": "No appointment needed. Contact Counseling Services at 864-503-5195 (option 1).",
+    "limits": "Consultation lasts about 15-20 minutes.",
+    "source": "https://uscupstate.edu/student-experience/student-services-resources/counseling-services/lets-talk/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "Counseling Services (individual, couples, group)",
+    "category": "health",
+    "summary": "Free, unlimited and confidential counseling: individual, couples and group sessions, plus referrals.",
+    "who": "Currently enrolled USC Upstate students",
+    "how": "Call 864-503-5195 and select option 1 during business hours.",
+    "limits": "Abbreviated testing services are available for a fee.",
+    "source": "https://uscupstate.edu/student-experience/student-services-resources/counseling-services/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "Welltrack Boost",
+    "category": "health",
+    "summary": "Free mental health and wellness app and web platform with self-guided tools for stress and healthy coping.",
+    "who": "USC Upstate students, faculty and staff",
+    "how": "Download the app from the Apple App Store or Google Play and register with your @uscupstate.edu email.",
+    "source": "https://uscupstate.edu/student-experience/student-services-resources/counseling-services/peer-wellness-coaching/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -109041,6 +109753,50 @@
     },
     "groups": [
      "design-media"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/US/university-of-texas-at-el-paso.toml",
+  "name": "University of Texas at El Paso",
+  "country": "US",
+  "website": "http://www.utep.edu/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft Office apps (Word, Excel, PowerPoint, Outlook, OneNote) that students can install at home at no cost.",
+    "who": "Students, faculty and staff",
+    "how": "Download through the Microsoft Office Portal with your UTEP login",
+    "limits": "Up to 5 personal computers or Macs, plus mobile devices",
+    "source": "https://www.utep.edu/technologysupport/learningremotely.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Computer Clinic tech support",
+    "category": "other",
+    "summary": "Free help with software and OS installs, virus and malware removal for your personal computer.",
+    "who": "Students",
+    "how": "Visit the Computer Clinic, open Mon-Fri 8:00 am to 5:00 pm",
+    "limits": "Services for students are offered onsite",
+    "source": "https://www.utep.edu/technologysupport/learningremotely.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
     ]
    }
   ]
@@ -112435,6 +113191,31 @@
   ]
  },
  {
+  "file": "schools/US/virginia-university-of-lynchburg.toml",
+  "name": "Virginia University of Lynchburg",
+  "country": "US",
+  "website": "https://www.vul.edu/",
+  "offers": [
+   {
+    "name": "Community Crisis Response Program",
+    "category": "health",
+    "summary": "Free crisis response run with Horizon Behavioral Health Services to keep students safe in the best setting.",
+    "who": "VUL students",
+    "how": "See the crisis prevention page and brochure on the VUL website.",
+    "source": "https://wp.vul.edu/index.php/student-services/crisis-prevention/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/US/virginia-western-community-college.toml",
   "name": "Virginia Western Community College",
   "country": "US",
@@ -114176,6 +114957,66 @@
     },
     "groups": [
      "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/US/western-carolina-university.toml",
+  "name": "Western Carolina University",
+  "country": "US",
+  "website": "http://www.wcu.edu/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft 365 Suite (Office apps) provided free to students using their student account.",
+    "who": "Students",
+    "how": "Sign in with your student account. The Device Setup Guide explains setup.",
+    "source": "https://www-test.wcu.edu/learn/academic-services/it/technology-commons/index.aspx",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Equipment checkout (Technology Commons)",
+    "category": "hardware",
+    "summary": "Borrow laptops, iPads, DSLR cameras, microphones, chargers and more for free.",
+    "who": "Students, faculty and staff",
+    "how": "Reserve at checkout.wcu.edu and pick up at the service desk on the ground floor of Hunter Library.",
+    "limits": "Rented one week at a time, for up to six weeks a semester.",
+    "source": "https://www-test.wcu.edu/learn/academic-services/it/technology-commons/index.aspx",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "laptops-equipment"
+    ]
+   },
+   {
+    "name": "New York Times digital subscription",
+    "category": "news",
+    "summary": "Free access to NYTimes.com and the NY Times mobile app for WCU students.",
+    "who": "WCU students, faculty and staff",
+    "how": "Find out more through the Hunter Library research guide.",
+    "source": "https://www-test.wcu.edu/hunter-library/index.aspx",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "writing-languages-humanities"
     ]
    }
   ]

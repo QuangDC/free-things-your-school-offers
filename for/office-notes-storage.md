@@ -3,7 +3,7 @@
 
 **Good for:** Writing essays, making slides, keeping files safe. Useful in every field.
 
-979 offers · 866 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+984 offers · 871 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -17,7 +17,7 @@
 - [PomoDone Lite](https://education.github.com/pack): A timer for studying in short blocks.
 - [Lucidchart Education account](https://lucid.co/lucidchart/use-cases/education): Draw flowcharts and diagrams, also together.
 
-## United States · 615 schools
+## United States · 620 schools
 
 - **Abraham Baldwin Agricultural College**: [Microsoft 365](https://www.abac.edu/campus_life/technology.html) 🤖
 - **Adelphi University**: [Microsoft 365](https://www.adelphi.edu/it-services/) 🤖
@@ -294,6 +294,7 @@
 - **Maryville University**: [Microsoft 365](https://www.maryville.edu/technology-requirements/) 🤖
 - **Marywood University**: [Microsoft 365](https://www.marywood.edu/depts/IT/faq) 🤖
 - **Massachusetts Bay Community College**: [Microsoft 365](https://www.massbay.edu/studentresources) 🤖
+- **Massasoit Community College**: [Microsoft 365](https://massasoit.teamdynamix.com/TDClient/1991/CampusServices/KB/Search?SearchText=%2523microsoft) 🤖
 - **McHenry County College**: [Microsoft 365](https://www.mchenry.edu/365/index.html) 🤖
 - **Merced College**: [Microsoft 365](https://www.mccd.edu/student-support/tech-support/) 🤖
 - **Mercy University**: [Microsoft 365](https://mercy.edu/information-technology/free-software-mercy-students) 🤖
@@ -320,6 +321,7 @@
 - **Mohawk Valley Community College**: [OneDrive](https://www.mvcc.edu/information-technology/studenttechguide.php) 🤖
 - **Monmouth College**: [Microsoft 365](https://www.monmouthcollege.edu/offices/information-services/get-help/office-365/) 🤖
 - **Monroe County Community College**: [Microsoft 365](https://www.monroeccc.edu/husky-portal-microsoft-365-how-to) 🤖
+- **Monroe University**: [Microsoft 365](https://www.monroeu.edu/right-know/it-department-frequently-asked-questions) 🤖
 - **Montana State University - Northern**: [Microsoft 365](https://www.msun.edu/its/o365/students/index.aspx) 🤖
 - **Montana State University Billings**: [Microsoft 365](https://www.msubillings.edu/it/software/office365/index.htm) 🤖, [Read&Write text-to-speech toolbar](https://www.msubillings.edu/dss/current-students.htm) 🤖
 - **Montclair State University**: [Microsoft 365](https://inside.montclair.edu/news/free-microsoft-office) 🤖
@@ -392,6 +394,7 @@
 - **Pasadena City College**: [Microsoft 365](https://pasadena.edu/business-administrative-services/its/microsoft-office.php) 🤖
 - **Paul D Camp Community College**: [Microsoft 365](https://www.pdc.edu/student-services/campus-resources/microsoft-student-advantage-program) 🤖
 - **Pearl River Community College**: [Microsoft 365](https://prcc.edu/about/office-of-information-technology/) 🤖
+- **Pellissippi State Community College**: [Microsoft Office Specialist exam](https://lib.pstcc.edu/itacademy) 🤖
 - **Pennsylvania College of Technology**: [OneDrive](https://www.pct.edu/student-life/information-technology-services/student-accounts-services) 🤖
 - **Pensacola Christian College**: [Microsoft 365](https://www.pcci.edu/current-students/computer-requirements.aspx) 🤖
 - **Pensacola State College**: [Microsoft 365](https://www.pensacolastate.edu/office-365/) 🤖
@@ -586,6 +589,7 @@
 - **University of South Dakota**: [Microsoft 365](https://www.usd.edu/Resources-For/Current-Students) 🤖
 - **University of Southern Indiana**: [Microsoft 365](https://www.usi.edu/it/microsoft-365email) 🤖, [OneDrive](https://services.usi.edu/TDClient/315/Portal/KB/ArticleDet?ID=9762) 🤖
 - **University of Tennessee, Knoxville**: [Microsoft 365](https://oit.utk.edu/microsoft365/) 🤖
+- **University of Texas at El Paso**: [Microsoft 365](https://www.utep.edu/technologysupport/learningremotely.html) 🤖
 - **University of the Ozarks**: [Microsoft 365](https://ozarks.edu/current-students/information-technology/) 🤖
 - **University of the People**: [Microsoft 365](https://www.uopeople.edu/programs/online-masters/information-technology/) 🤖
 - **University of Vermont**: [Microsoft 365 with 1TB OneDrive](https://www.uvm.edu/it/it-software)
@@ -616,6 +620,7 @@
 - **Wenatchee Valley College**: [Microsoft 365](https://wvc.edu/student-life-support/technology-support/student-landing.html) 🤖
 - **West Texas A&M University**: [Microsoft 365](https://www.wtamu.edu/it/office365.html) 🤖
 - **West Virginia State University**: [Microsoft 365](https://wvstateu.edu/academics/wvsu-online-programs/center-for-online-learning/center-for-online-learning-student-resources/) 🤖
+- **Western Carolina University**: [Microsoft 365](https://www-test.wcu.edu/learn/academic-services/it/technology-commons/index.aspx) 🤖
 - **Western Dakota Technical College**: [Microsoft 365](https://www.wdt.edu/current-students/tech-support/) 🤖
 - **Western Illinois University**: [Microsoft 365](https://www.wiu.edu/university_technology/student_resources/software.php) 🤖
 - **Western Kentucky University**: [Microsoft 365](https://www.wku.edu/its/students/) 🤖

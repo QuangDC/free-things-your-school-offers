@@ -1,0 +1,23 @@
+name = "Albert Einstein College of Medicine"
+country = "US"
+website = "https://www.einsteinmed.edu/"
+
+[[offers]]
+name = "Interlibrary loan"
+category = "library"
+summary = "Books and articles the library does not own can be borrowed from other libraries at no charge."
+who = "Students, faculty and staff"
+how = "Register for or log in to an ILLiad account and fill in the Interlibrary Loan form"
+limits = "Registered students, faculty and staff; items are borrowed from other libraries"
+source = "https://library.einsteinmed.edu/FAQs"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Comb binding service"
+category = "printing"
+summary = "The library binds your printouts with comb binding at no charge."
+who = "Students and library users"
+source = "https://library.einsteinmed.edu/c.php?g=320741&p=7782043"
+checked = 2026-12-31
+found_by = "script"

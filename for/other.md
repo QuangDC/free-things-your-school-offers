@@ -3,10 +3,11 @@
 
 **Good for:** Wi-Fi, laundry, child care and other things that fit nowhere else.
 
-247 offers · 176 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+253 offers · 182 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
-## United States · 87 schools
+## United States · 93 schools
 
+- **Alliant International University**: [StudentLinc free interpretation](https://studentservices.alliant.edu/alliant-student-services/student-support-programs/) 🤖
 - **Arapahoe Community College**: [Zoom](https://www.arapahoe.edu/campus-community/technology-acc) 🤖
 - **Atlantic Cape Community College**: [Google Workspace](https://library.atlanticcape.edu/TechnologyFacilities/Software) 🤖
 - **Austin Community College**: [Google Workspace](https://students.austincc.edu/student-technology-access/additional-resources/) 🤖
@@ -44,6 +45,7 @@
 - **Louisiana State University**: [Zoom](https://itservice.lsu.edu/TDClient/30/Portal/Requests/ServiceCatalog?CategoryID=18) 🤖
 - **Macalester College**: [Zoom](https://www.macalester.edu/its/student-technology-checklist/) 🤖
 - **Martin Luther College**: [Google Workspace for Education (web-based)](https://help.mlc-wels.edu/books/it-services/page/mlc-student-owned-devices-policy) 🤖
+- **Mayo Clinic College of Medicine and Science**: [WellConnect financial consultation](https://college.mayo.edu/academics/academic-support-and-wellness/counseling-services/) 🤖
 - **Meredith College**: [Google Workspace](https://www.meredith.edu/technology-services/campus-software/) 🤖
 - **Mid Michigan College**: [Google Workspace](https://midmich.edu/services/tech/home) 🤖
 - **Middlebury College**: [ChemBioDraw](https://www.middlebury.edu/information-technology-services/services/software/software-personally-owned-computers) 🤖
@@ -51,6 +53,7 @@
 - **Northampton Community College**: [Read and Write literacy software](https://www.northampton.edu/student-experience-and-support/technology-help/course-technology-help.html) 🤖
 - **Northern Virginia Community College**: [Google Docs](https://www.nvcc.edu/student-resources/technology/software.html) 🤖, [Multisim](https://www.nvcc.edu/student-resources/technology/computer-labs.html) 🤖, [MS Project](https://www.nvcc.edu/student-resources/technology/computer-labs.html) 🤖
 - **Otterbein University**: [Windows 10 through OnTheHub](https://www.otterbein.edu/information-technology/) 🤖
+- **Palm Beach State College**: [Creating a Healthier Life workbook](https://www.pbsc.edu/wellbeing/wellbeing-groups.php) 🤖
 - **Park University**: [Sage 50](https://www.park.edu/current-students/information-technology-services/virtual-desktops-apps/) 🤖
 - **Pasadena City College**: [Windows 11 Education and Visual Studio](https://pasadena.edu/business-administrative-services/its/free-windows-for-students.php) 🤖, [AppStream 2.0](https://pasadena.edu/business-administrative-services/its/appstream.php) 🤖
 - **Pennsylvania State University**: [Google Workspace](http://it.psu.edu/students) 🤖
@@ -68,6 +71,7 @@
 - **The University of Utah**: [Zoom](https://attheu.utah.edu/announcements/save-on-software-get-it-from-the-u-for-free-or-close-to-it/) 🤖
 - **Tiffin University**: [IT computing support (Walkup Help Desk)](https://www.tiffin.edu/student-support/information-technology-services/walkup-help-desk/) 🤖
 - **Transylvania University**: [Google Workspace: Drive, Docs, Calendar, Sites](https://www.transy.edu/campus/technology-services/) 🤖
+- **United States Military Academy**: [Official transcripts at no cost](https://www.westpoint.edu/about/academy-leadership/office-of-the-dean/registrar) 🤖
 - **University of Alaska Southeast**: [Assistive text-to-speech software](https://uas.alaska.edu/dss/resources/assistive_technology.html) 🤖
 - **University of California, Irvine**: [AWS Credits Portal for cloud computing](https://www.oit.uci.edu/tag/aws/) 🤖
 - **University of California, Riverside**: [COMSOL](https://its.ucr.edu/blog/2024/09/20/student-technology-fee-offers-tech-tools-and-services-all-highlanders) 🤖
@@ -84,7 +88,9 @@
 - **University of North Carolina Wilmington**: [Percipio](https://www.uncw.edu/news/business-affairs/its/2026/09/cio-update) 🤖
 - **University of North Texas**: [Zoom](https://it.unt.edu/helpdesk/software-downloads.html) 🤖, [Freedom Scientific Fusion](https://it.unt.edu/helpdesk/software-downloads.html) 🤖
 - **University of Pittsburgh at Bradford**: [Pitt Virtual Computing Lab](https://www.upb.pitt.edu/techfaq) 🤖
+- **University of Richmond**: [LastPass](https://create.richmond.edu/lawlibrary/?tag=technology) 🤖
 - **University of Southern California**: [Mestrelab Mnova NMR](https://software.usc.edu/free-to-campus/) 🤖, [REDCap](https://software.usc.edu/free-to-campus/) 🤖, [SentinelOne](https://software.usc.edu/free-to-campus/) 🤖
+- **University of Texas at El Paso**: [Computer Clinic tech support](https://www.utep.edu/technologysupport/learningremotely.html) 🤖
 - **University of the District of Columbia**: [Kurzweil 3000 reading software](https://www.udc.edu/students/arc/resources/assistive-technology) 🤖
 - **University of Wisconsin-Milwaukee**: [think-cell](https://uwm.edu/information-technology/software/student/) 🤖
 - **Utah Valley University**: [Avid Media Composer](https://www.uvu.edu/euts/software/index.html) 🤖, [Cinema 4D](https://www.uvu.edu/euts/software/index.html) 🤖, [VEGAS Pro](https://www.uvu.edu/euts/software/index.html) 🤖, [Civil 3D](https://www.uvu.edu/euts/software/index.html) 🤖, [Navisworks Manage](https://www.uvu.edu/euts/software/index.html) 🤖, [Tekla Structures](https://www.uvu.edu/euts/software/index.html) 🤖, [Bluebeam Revu](https://www.uvu.edu/euts/software/index.html) 🤖, [Carlson Civil Suite](https://www.uvu.edu/euts/software/index.html) 🤖, [ERDAS](https://www.uvu.edu/euts/software/index.html) 🤖
