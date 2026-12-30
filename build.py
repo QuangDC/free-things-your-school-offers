@@ -86,13 +86,36 @@ def cell(s):
     return re.sub(r"([\\`*_\[\]<>|#~])", r"\\\1", s)
 
 
+TITLES = {g[0]: g[1] for g in ALL} | {"other": "Everything else"}
+STUDY_FILES = {g[0] for g in STUDY}
+
+
 def table(offers, today):
-    out = ["| What | Kind | What you get | Who | How to get it | Checked |", "|---|---|---|---|---|---|"]
-    for o in sorted(offers, key=lambda o: (CATEGORIES.index(o["category"]), o["name"].lower())):
+    """Rows are (offer, titles of the other groups it fits)."""
+    out = ["| What | What you get | Who | How to get it | Also for | Checked |", "|---|---|---|---|---|---|"]
+    for o, also in sorted(offers, key=lambda x: x[0]["name"].lower()):
         get = cell(o["summary"]) + (f"<br>*{cell(o['limits'])}*" if o.get("limits", "").strip() else "")
         old = " ⚠️ old" if (today - o["checked"]).days > 365 else ""
         old += " 🤖" if o.get("found_by") else ""
-        out.append(f"| [{cell(o['name'])}]({o['source']}) | {o['category']} | {get} | {cell(o['who'])} | {cell(o.get('how', '') or 'See the link')} | {o['checked']}{old} |")
+        out.append(f"| [{cell(o['name'])}]({o['source']}) | {get} | {cell(o['who'])} | {cell(o.get('how', '') or 'See the link')} | {', '.join(also)} | {o['checked']}{old} |")
+    return "\n".join(out)
+
+
+def by_field(offers, today):
+    """One school's offers: fields of study first, then things every student can use. Each offer is shown once."""
+    parts = {}
+    for o in offers:
+        first, *rest = groups_of(o)
+        parts.setdefault(first, []).append((o, [TITLES[g] for g in rest]))
+    out = []
+    for kind, wanted in (("For your field", True), ("For every student", False)):
+        some = [g for g in TITLES if g in parts and (g in STUDY_FILES) == wanted]
+        if some:
+            out.append(f"**{kind}**\n")
+        for g in some:
+            n = len(parts[g])
+            out.append(f"<details>\n<summary>{TITLES[g]} · {n}</summary>\n\n{table(parts[g], today)}\n\n</details>\n" if len(offers) > 3
+                       else f"*{TITLES[g]}*\n\n{table(parts[g], today)}\n")
     return "\n".join(out)
 
 
@@ -127,7 +150,7 @@ def by_group(data, codes):
         rows[slug] = f"| **[{title}](for/{slug}.md)** | {use} | {count} | {n} |"
     head = "| {} | Good for | Offers | Schools |\n|---|---|---|---|\n"
     pick = lambda groups: "\n".join(rows[g[0]] for g in groups if g[0] in rows)
-    return ("## By what you study\n\n" + head.format("Field") + pick(STUDY) + "\n\n## By what you need\n\n" + head.format("Need") + pick(NEEDS)
+    return ("## 3. Compare schools by field\n\n" + head.format("Field") + pick(STUDY) + "\n\n**By what you need**\n\n" + head.format("Need") + pick(NEEDS)
             + ("\n" + rows["other"] if "other" in rows else "") + "\n\nOne offer can be in several groups.\n")
 
 
@@ -157,11 +180,7 @@ def main():
     total = sum(len(d["offers"]) for d in data.values())
     robot = sum(bool(o.get("found_by")) for d in data.values() for o in d["offers"])
     parts.append(f"**{total} offers · {len(schools)} schools · {len(codes)} countries**\n\n{total - robot} offers were read and confirmed on the official page. {robot} are marked 🤖: a script found them and they still need a reader.\n")
-    parts.append(by_group(data, codes))
-    anyone = next((d for f, d in data.items() if f.name == "any-school.toml"), None)
-    if anyone:
-        parts.append("## Any school\n\nOpen to students of any eligible school, once you prove you study there.\n\n" + table(anyone["offers"], today) + "\n")
-    parts.append("## By country\n\n| Country | Schools | Offers |\n|---|---|---|")
+    parts.append("## 1. Find your school\n\nPick a country, then your school. Inside, everything is sorted by field of study.\n\n| Country | Schools | Offers |\n|---|---|---|")
     (ROOT / "lists").mkdir(exist_ok=True)
     for old in (ROOT / "lists").glob("*.md"):
         old.unlink()
@@ -174,15 +193,19 @@ def main():
         for f, d in here:
             local = f" ({html.escape(d['local_name'])})" if d.get("local_name") and d["local_name"] != d["name"] else ""
             n = len(d["offers"])
-            blocks.append(f"<details>\n<summary><b>{html.escape(d['name'])}</b>{local} · {n} offer{'s' if n > 1 else ''}</summary>\n\n[School website]({d['website']}) · [Edit this school](../{f.relative_to(ROOT).as_posix()})\n\n{table(d['offers'], today)}\n\n</details>\n")
+            blocks.append(f"<details>\n<summary><b>{html.escape(d['name'])}</b>{local} · {n} offer{'s' if n > 1 else ''}</summary>\n\n[School website]({d['website']}) · [Edit this school](../{f.relative_to(ROOT).as_posix()})\n\n{by_field(d['offers'], today)}\n</details>\n")
         # GitHub stops showing files near 500 KB, so a long country gets one page per 100 schools and an index
         pages = [(f"{c}.md", 0, len(here))] if len(here) <= 150 else [(f"{c}-{i // 100 + 1}.md", i, i + 100) for i in range(0, len(here), 100)]
         for file, a, b in pages:
             back = f"\n[Back to all schools in {COUNTRIES[c]}]({c}.md)\n" if len(pages) > 1 else ""
-            (ROOT / "lists" / file).write_text("\n".join([NOTE, top + back + "\nPress a school to open it.\n"] + blocks[a:b]).rstrip() + "\n", "utf-8")
+            (ROOT / "lists" / file).write_text("\n".join([NOTE, top + back + "\nPress a school to open it, then a field.\n"] + blocks[a:b]).rstrip() + "\n", "utf-8")
         if len(pages) > 1:
             index = [f"- [{cell(d['name'])}]({pages[k // 100][0]}) · {len(d['offers'])}" for k, (_, d) in enumerate(here)]
             (ROOT / "lists" / f"{c}.md").write_text("\n".join([NOTE, top + "\nPress a school to go to its page. The number is how many offers it has.\n"] + index) + "\n", "utf-8")
+    anyone = next((d for f, d in data.items() if f.name == "any-school.toml"), None)
+    if anyone:
+        parts.append("\n## 2. Free at any school\n\nOpen to students of any eligible school, once you prove you study there.\n\n" + by_field(anyone["offers"], today) + "\n")
+    parts.append("\n" + by_group(data, codes))
     head = (ROOT / "intro.md").read_text("utf-8")
     (ROOT / "README.md").write_text(NOTE + "\n" + head.replace("{{LIST}}", "\n".join(parts).rstrip()), "utf-8")
     (ROOT / "data.json").write_text(json.dumps([{"file": f.relative_to(ROOT).as_posix(), **d, "offers": [{**o, "groups": groups_of(o)} for o in d["offers"]]} for f, d in data.items()], ensure_ascii=False, indent=1, default=str) + "\n", "utf-8")

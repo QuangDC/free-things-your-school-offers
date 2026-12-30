@@ -9,77 +9,9 @@ Your school probably pays for things you never heard about: software, news subsc
 
 633 offers were read and confirmed on the official page. 3134 are marked 🤖: a script found them and they still need a reader.
 
-## By what you study
+## 1. Find your school
 
-| Field | Good for | Offers | Schools |
-|---|---|---|---|
-| **[Computing and IT](for/computing.md)** | Writing code, putting a site or app online, practising cloud and databases. | 26 | 6 |
-| **[Design, art, film and media](for/design-media.md)** | Editing photos and video, drawing screens, filming, building a portfolio. | 252 | 238 |
-| **[Engineering and architecture](for/engineering-architecture.md)** | Drawing and testing parts and buildings, making prototypes. | 64 | 52 |
-| **[Science, maths and data](for/science-maths-data.md)** | Statistics, modelling, maps, chemistry drawings, thesis data. | 65 | 39 |
-| **[Business, economics and marketing](for/business.md)** | Following markets and companies, learning job skills. For Excel and PowerPoint, see Papers, notes and storage. | 63 | 57 |
-| **[Writing, languages, journalism and humanities](for/writing-languages-humanities.md)** | Reading the news, checking your writing, citing sources, learning a language. | 125 | 107 |
-
-## By what you need
-
-| Need | Good for | Offers | Schools |
-|---|---|---|---|
-| **[Papers, notes and storage](for/office-notes-storage.md)** | Writing essays, making slides, keeping files safe. Useful in every field. | 342 | 331 |
-| **[AI tools](for/ai-tools.md)** | Explaining, summarising, coding help. Check your course rules first. | 34 | 33 |
-| **[Laptops and equipment to borrow](for/laptops-equipment.md)** | When yours breaks, or you never had one. | 685 | 558 |
-| **[Help with classes](for/help-with-classes.md)** | Someone to explain a hard subject, free courses, exam practice. | 672 | 655 |
-| **[Books and library](for/books-library.md)** | Textbooks, articles and databases you would otherwise pay for. | 17 | 17 |
-| **[Printing](for/printing.md)** | Paper pages, posters and 3D prints. | 145 | 142 |
-| **[Getting around](for/getting-around.md)** | Buses, trains, shuttles, bikes and safe rides home. | 350 | 339 |
-| **[Food](for/food.md)** | Groceries and meals when money is short. | 289 | 285 |
-| **[Health, counselling and gym](for/health.md)** | Someone to talk to, check-ups, a place to exercise, period products. | 762 | 689 |
-| **[Finding a job](for/job-hunting.md)** | Clothes for the interview, photos, skills for your CV. | 141 | 134 |
-| **[Legal, tax and money help](for/legal-tax-money.md)** | Trouble with a landlord, a contract, a tax form or a bill. | 147 | 136 |
-| **[Museums, films, sport and fun](for/fun-culture.md)** | Cheap ways to have a good weekend. | 35 | 30 |
-| **[Everything else](for/other.md)** | Wi-Fi, laundry, child care and other things that fit nowhere else. | 6 | 6 |
-
-One offer can be in several groups.
-
-## Any school
-
-Open to students of any eligible school, once you prove you study there.
-
-| What | Kind | What you get | Who | How to get it | Checked |
-|---|---|---|---|---|---|
-| [1Password for students](https://1password.com/developers/students) | software | Password manager with developer tools for SSH keys and secrets.<br>*Free for two years, and can be redeemed only once.* | Verified post-secondary students. | Sign in with GitHub on 1Password's student page. | 2026-12-30 |
-| [Ansys Student](https://ansys.synopsys.com/academic/students/ansys-student) | software | Engineering simulation software covering structures, fluids and more.<br>*Educational use only, capped model sizes, and a renewable 12-month license that runs from the release date.* | Registered students, and employed educators at educational institutions. | Sign in to an Ansys ID with your school email and complete the education eligibility form. | 2026-12-30 |
-| [Archicad educational license](https://www.graphisoft.com/en-us/plans-and-products/education/) | software | Fully functional Archicad building design software for study projects.<br>*One year at a time and extendable during studies; files carry a permanent educational watermark.* | Students and teachers with a valid student or teacher ID, in fields such as architecture. | Register for a MyArchicad account and upload proof of status. | 2026-12-30 |
-| [Bootstrap Studio student license](https://bootstrapstudio.io/student-pack) | software | Desktop app for designing responsive websites with Bootstrap.<br>*Needs an active pack membership; the Lifetime edition with commercial use is a paid upgrade.* | Students in the GitHub Student Developer Pack. | Sign in with GitHub on the Bootstrap Studio student page to receive a license key. | 2026-12-30 |
-| [Datadog Student Developer program](https://studentpack.datadoghq.com/) | software | Monitoring for servers, apps, logs and tests, with set monthly amounts.<br>*Up to two years, 10 hosts, and existing Datadog accounts cannot be converted.* | Students in the GitHub Student Developer Pack. | Sign up for a new account through Datadog's student pack portal. | 2026-12-30 |
-| [Figma for Education](https://www.figma.com/education/) | software | Design, prototyping and whiteboard tools, including Figma's AI features for eligible education users.<br>*Students under 13 need their school to sign up for them.* | Verified students and educators; those over 13 can sign up on their own. | Apply at figma.com/education/apply, verify your status and create an Education team. | 2026-12-30 |
-| [Foundry Education Collective (Nuke, Mari, Katana)](https://www.foundry.com/education/students) | software | Visual effects tools including Nuke Studio, NukeX, Mari and Katana.<br>*Students at other schools must pay; the license lasts one year and is renewable while full-time.* | Full-time students at schools that teach with Foundry tools. | Apply on Foundry's student page with proof of enrolment. | 2026-12-30 |
-| [GitHub Student Developer Pack](https://docs.github.com/en/education/about-github-education/github-education-for-students/about-github-education-for-students) | software | A bundle of developer tools, credits, domains and courses from GitHub and its partners, unlocked by one verification.<br>*Each partner sets its own terms; many offers run only 1 to 24 months and partners can change.* | Students verified through GitHub Education. | Apply to GitHub Education as a student, then claim each partner offer from the pack page. | 2026-12-30 |
-| [GitKraken Student Plan](https://www.gitkraken.com/github-student-developer-pack-bundle) | software | Visual Git client plus GitLens Pro for code editors.<br>*Free for 6 months, then a paid discounted plan; it asks for a payment method, so cancel before renewal.* | Students verified through the GitHub Student Developer Pack. | Claim it from the pack dashboard or GitKraken's student page. | 2026-12-30 |
-| [Gurobi academic license](https://www.gurobi.com/academics) | software | Full Gurobi Optimizer for mathematical optimization, with no model size limit.<br>*One person on one machine, valid for up to one year; new licenses can be requested while eligible.* | Students, academics and recent graduates of eligible institutions. | Register as an academic, install Gurobi, then request a Named-User License in the user portal. | 2026-12-30 |
-| [JetBrains Student Pack](https://sales.jetbrains.com/hc/en-gb/articles/207241195-Do-you-offer-free-educational-licenses-for-students-and-teachers) | software | All JetBrains desktop IDEs and .NET tools, including IntelliJ IDEA Ultimate and ReSharper.<br>*No commercial work, and JetBrains AI Pro is not included.* | Students and teachers. | Apply on the JetBrains student page and prove your status. | 2026-12-30 |
-| [JMP Student Edition](https://www.jmp.com/en/academic/jmp-student-edition) | software | Menu-driven statistics and data visualization software for Windows and macOS.<br>*Academic use only; renew every 12 months at no cost while eligible.* | Students, instructors and academic researchers at degree-granting institutions. | Request it from the JMP Student Edition page. | 2026-12-30 |
-| [Miro Education (student plan)](https://miro.com/education-whiteboard/) | software | Online whiteboard with unlimited boards for a team of up to 10.<br>*The student plan lasts 2 years, with 10 members and 100 AI credits per team each month.* | Students; educators have a separate free plan for up to 100 members. | Apply as a student on Miro's education page. | 2026-12-30 |
-| [MOSEK Personal Academic License](https://www.mosek.com/products/academic-licenses/) | software | MOSEK optimization solver without size restrictions.<br>*Research or teaching use only, valid 365 days and renewable; the AMPL shell is excluded.* | Students, faculty and staff at degree-granting academic institutions. | Request the license on the MOSEK site using your academic email. | 2026-12-30 |
-| [Notion Education Plan](https://www.notion.com/product/notion-for-education) | software | Notes, planning and project workspace with 30-day version history.<br>*One-member workspace, yearly email check, no student ID accepted, and K-12 is not eligible.* | Students and educators at accredited colleges or universities who have a school email. | In Notion settings, open Upgrade plan and choose the free education plan while signed in with your school email. | 2026-12-30 |
-| [Office 365 A1](https://www.microsoft.com/en-us/education/products/office) | software | Web versions of Word, Excel, PowerPoint, OneNote and Outlook.<br>*Core apps are web versions, and Microsoft may recheck eligibility at any time.* | Students and educators with an email address from an eligible school. | Enter your school email on Microsoft's education page. | 2026-12-30 |
-| [SAS Viya for Learners](https://www.sas.com/en_us/software/viya-for-learners.html) | software | Cloud platform for data science, machine learning and statistics using SAS, Python or R.<br>*Academic, noncommercial use only.* | Students and educators with a university email. | Sign in from the SAS Viya for Learners page with your university email. | 2026-12-30 |
-| [Sentry for Education](https://sentry.io/for/education/) | software | Error and performance monitoring for your projects with monthly event quotas.<br>*The education plan lasts 1 year and has monthly quotas.* | Students in the GitHub Student Developer Pack; the page also invites teachers and university researchers. | Get the GitHub Student Developer Pack, then follow the activation steps on Sentry's education page. | 2026-12-30 |
-| [Sketch for Education](https://www.sketch.com/education/) | software | Sketch design platform with Mac app access and a 50 GB workspace.<br>*Lasts one year, renewal is reviewed on request, and use must be part of your studies.* | Verified students and educators. | Fill in the education application form with proof of status. | 2026-12-30 |
-| [Termius for students](https://termius.com/education) | software | SSH client for desktop and mobile with all Pro and Team features.<br>*Needs an active Student Developer Pack.* | Anyone with an active GitHub Student Developer Pack. | Link your GitHub account on the Termius education page. | 2026-12-30 |
-| [Tower Pro for students](https://www.git-tower.com/education) | software | Desktop Git client with all Pro features.<br>*Free for 6 months only, then a discounted price; high school students are not eligible.* | Students currently enrolled at an accredited college or university. | Apply on Tower's education page with an academic email or GitHub student status. | 2026-12-30 |
-| [Unity Student Plan](https://unity.com/products/unity-student) | software | Unity Pro editor for building games and 3D apps, plus an Odin license and a Synty asset bundle.<br>*Valid for one year and renewable while enrolled; for individual use, not classrooms.* | Students aged 16 or over at an accredited school. | Apply on the Unity Student page and verify through SheerID; a school email is not required. | 2026-12-30 |
-| [Vectorworks Design Suite educational license](https://www.vectorworks.net/en-US/education) | software | Professional design software for buildings, landscapes and entertainment, with cloud services.<br>*Not offered in every country; the page read does not state the license length.* | Students and educators in selected countries. | Request the license from the Vectorworks education page. | 2026-12-30 |
-| [Working Copy Pro for students](https://workingcopy.app/education/) | software | Git client for iPhone and iPad with the paid Pro features unlocked.<br>*Works only while logged into your student GitHub account.* | Students in the GitHub Student Developer Pack. | Install the app, then verify student status from the Working Copy education page on your device. | 2026-12-30 |
-| [Azure for Students](https://azure.microsoft.com/en-us/free/students) | cloud | Microsoft Azure account with 100 US dollars of credit and free monthly amounts of common services.<br>*Credit must be used within 12 months; renew each year while still a student.* | Full-time university students with a school email. | Sign up on the Azure for Students page with your school email; no credit card is needed. | 2026-12-30 |
-| [GitHub Codespaces for students](https://docs.github.com/en/education/about-github-education/github-education-for-students/about-github-education-for-students) | cloud | Cloud development environments that run from your GitHub repositories.<br>*Up to 180 core hours a month on a personal account, with storage at the GitHub Pro level.* | Students verified through GitHub Education. | Get verified on GitHub Education, then create a codespace from your personal account. | 2026-12-30 |
-| [Heroku for GitHub Students](https://www.heroku.com/github-students/) | cloud | Monthly platform credit for hosting apps and databases on Heroku.<br>*13 US dollars a month for 24 months; unused credit does not roll over.* | Students aged 18 or over in the GitHub Student Developer Pack. | Apply on Heroku's GitHub students page. | 2026-12-30 |
-| [LocalStack Student Plan](https://www.localstack.cloud/localstack-for-students) | cloud | Emulator that runs AWS services on your own laptop, plus 1,000 monthly CI credits.<br>*Needs an active Student Developer Pack membership.* | Students in the GitHub Student Developer Pack. | Link your GitHub account from the LocalStack for Students page. | 2026-12-30 |
-| [MongoDB for Students](https://www.mongodb.com/students) | cloud | 50 US dollars of Atlas database credit and a free MongoDB certification exam.<br>*The free exam requires finishing all courses in a certification learning path.* | Students in the GitHub Student Developer Pack. | Sign in with GitHub at mongodb.com/students. | 2026-12-30 |
-| [GitHub Copilot Student](https://docs.github.com/en/copilot/how-tos/copilot-on-github/set-up-copilot/enable-copilot/set-up-for-students) | ai | AI coding assistant with unlimited code completions plus a set allowance for chat and agent use.<br>*Chat and agent use is capped and models are auto-selected; eligibility is rechecked every month.* | Students verified through GitHub Education. | Get verified on GitHub Education, then turn on Copilot in GitHub settings; it can take several days to appear. | 2026-12-30 |
-| [Google Skills credits for students](https://cloud.google.com/edu/students) | learning | 200 credits for Google Cloud hands-on labs, courses and skill badges.<br>*Credits expire one year after they are issued.* | Students who request access. | Request credits from the Google Cloud for students page. | 2026-12-30 |
-| [Master.dev (formerly linked as Frontend Masters) student access](https://master.dev/welcome/github-student-developers/) | learning | Video courses on front-end and web development.<br>*Free for 6 months only.* | Students in the GitHub Student Developer Pack. | Register or log in on the Master.dev GitHub student page; no credit card is needed. | 2026-12-30 |
-
-## By country
+Pick a country, then your school. Inside, everything is sorted by field of study.
 
 | Country | Schools | Offers |
 |---|---|---|
@@ -99,6 +31,119 @@ Open to students of any eligible school, once you prove you study there.
 | **[South Africa](lists/ZA.md)** | 1 | 2 |
 | **[Switzerland](lists/CH.md)** | 1 | 3 |
 | **[Vietnam](lists/VN.md)** | 21 | 34 |
+
+## 2. Free at any school
+
+Open to students of any eligible school, once you prove you study there.
+
+**For your field**
+
+<details>
+<summary>Computing and IT · 19</summary>
+
+| What | What you get | Who | How to get it | Also for | Checked |
+|---|---|---|---|---|---|
+| [1Password for students](https://1password.com/developers/students) | Password manager with developer tools for SSH keys and secrets.<br>*Free for two years, and can be redeemed only once.* | Verified post-secondary students. | Sign in with GitHub on 1Password's student page. |  | 2026-12-30 |
+| [Azure for Students](https://azure.microsoft.com/en-us/free/students) | Microsoft Azure account with 100 US dollars of credit and free monthly amounts of common services.<br>*Credit must be used within 12 months; renew each year while still a student.* | Full-time university students with a school email. | Sign up on the Azure for Students page with your school email; no credit card is needed. |  | 2026-12-30 |
+| [Bootstrap Studio student license](https://bootstrapstudio.io/student-pack) | Desktop app for designing responsive websites with Bootstrap.<br>*Needs an active pack membership; the Lifetime edition with commercial use is a paid upgrade.* | Students in the GitHub Student Developer Pack. | Sign in with GitHub on the Bootstrap Studio student page to receive a license key. |  | 2026-12-30 |
+| [Datadog Student Developer program](https://studentpack.datadoghq.com/) | Monitoring for servers, apps, logs and tests, with set monthly amounts.<br>*Up to two years, 10 hosts, and existing Datadog accounts cannot be converted.* | Students in the GitHub Student Developer Pack. | Sign up for a new account through Datadog's student pack portal. |  | 2026-12-30 |
+| [GitHub Codespaces for students](https://docs.github.com/en/education/about-github-education/github-education-for-students/about-github-education-for-students) | Cloud development environments that run from your GitHub repositories.<br>*Up to 180 core hours a month on a personal account, with storage at the GitHub Pro level.* | Students verified through GitHub Education. | Get verified on GitHub Education, then create a codespace from your personal account. |  | 2026-12-30 |
+| [GitHub Copilot Student](https://docs.github.com/en/copilot/how-tos/copilot-on-github/set-up-copilot/enable-copilot/set-up-for-students) | AI coding assistant with unlimited code completions plus a set allowance for chat and agent use.<br>*Chat and agent use is capped and models are auto-selected; eligibility is rechecked every month.* | Students verified through GitHub Education. | Get verified on GitHub Education, then turn on Copilot in GitHub settings; it can take several days to appear. | AI tools | 2026-12-30 |
+| [GitHub Student Developer Pack](https://docs.github.com/en/education/about-github-education/github-education-for-students/about-github-education-for-students) | A bundle of developer tools, credits, domains and courses from GitHub and its partners, unlocked by one verification.<br>*Each partner sets its own terms; many offers run only 1 to 24 months and partners can change.* | Students verified through GitHub Education. | Apply to GitHub Education as a student, then claim each partner offer from the pack page. |  | 2026-12-30 |
+| [GitKraken Student Plan](https://www.gitkraken.com/github-student-developer-pack-bundle) | Visual Git client plus GitLens Pro for code editors.<br>*Free for 6 months, then a paid discounted plan; it asks for a payment method, so cancel before renewal.* | Students verified through the GitHub Student Developer Pack. | Claim it from the pack dashboard or GitKraken's student page. |  | 2026-12-30 |
+| [Google Skills credits for students](https://cloud.google.com/edu/students) | 200 credits for Google Cloud hands-on labs, courses and skill badges.<br>*Credits expire one year after they are issued.* | Students who request access. | Request credits from the Google Cloud for students page. | Help with classes | 2026-12-30 |
+| [Heroku for GitHub Students](https://www.heroku.com/github-students/) | Monthly platform credit for hosting apps and databases on Heroku.<br>*13 US dollars a month for 24 months; unused credit does not roll over.* | Students aged 18 or over in the GitHub Student Developer Pack. | Apply on Heroku's GitHub students page. |  | 2026-12-30 |
+| [JetBrains Student Pack](https://sales.jetbrains.com/hc/en-gb/articles/207241195-Do-you-offer-free-educational-licenses-for-students-and-teachers) | All JetBrains desktop IDEs and .NET tools, including IntelliJ IDEA Ultimate and ReSharper.<br>*No commercial work, and JetBrains AI Pro is not included.* | Students and teachers. | Apply on the JetBrains student page and prove your status. |  | 2026-12-30 |
+| [LocalStack Student Plan](https://www.localstack.cloud/localstack-for-students) | Emulator that runs AWS services on your own laptop, plus 1,000 monthly CI credits.<br>*Needs an active Student Developer Pack membership.* | Students in the GitHub Student Developer Pack. | Link your GitHub account from the LocalStack for Students page. |  | 2026-12-30 |
+| [Master.dev (formerly linked as Frontend Masters) student access](https://master.dev/welcome/github-student-developers/) | Video courses on front-end and web development.<br>*Free for 6 months only.* | Students in the GitHub Student Developer Pack. | Register or log in on the Master.dev GitHub student page; no credit card is needed. | Help with classes | 2026-12-30 |
+| [MongoDB for Students](https://www.mongodb.com/students) | 50 US dollars of Atlas database credit and a free MongoDB certification exam.<br>*The free exam requires finishing all courses in a certification learning path.* | Students in the GitHub Student Developer Pack. | Sign in with GitHub at mongodb.com/students. |  | 2026-12-30 |
+| [Sentry for Education](https://sentry.io/for/education/) | Error and performance monitoring for your projects with monthly event quotas.<br>*The education plan lasts 1 year and has monthly quotas.* | Students in the GitHub Student Developer Pack; the page also invites teachers and university researchers. | Get the GitHub Student Developer Pack, then follow the activation steps on Sentry's education page. |  | 2026-12-30 |
+| [Termius for students](https://termius.com/education) | SSH client for desktop and mobile with all Pro and Team features.<br>*Needs an active Student Developer Pack.* | Anyone with an active GitHub Student Developer Pack. | Link your GitHub account on the Termius education page. |  | 2026-12-30 |
+| [Tower Pro for students](https://www.git-tower.com/education) | Desktop Git client with all Pro features.<br>*Free for 6 months only, then a discounted price; high school students are not eligible.* | Students currently enrolled at an accredited college or university. | Apply on Tower's education page with an academic email or GitHub student status. |  | 2026-12-30 |
+| [Unity Student Plan](https://unity.com/products/unity-student) | Unity Pro editor for building games and 3D apps, plus an Odin license and a Synty asset bundle.<br>*Valid for one year and renewable while enrolled; for individual use, not classrooms.* | Students aged 16 or over at an accredited school. | Apply on the Unity Student page and verify through SheerID; a school email is not required. | Design, art, film and media | 2026-12-30 |
+| [Working Copy Pro for students](https://workingcopy.app/education/) | Git client for iPhone and iPad with the paid Pro features unlocked.<br>*Works only while logged into your student GitHub account.* | Students in the GitHub Student Developer Pack. | Install the app, then verify student status from the Working Copy education page on your device. |  | 2026-12-30 |
+
+</details>
+
+<details>
+<summary>Design, art, film and media · 3</summary>
+
+| What | What you get | Who | How to get it | Also for | Checked |
+|---|---|---|---|---|---|
+| [Figma for Education](https://www.figma.com/education/) | Design, prototyping and whiteboard tools, including Figma's AI features for eligible education users.<br>*Students under 13 need their school to sign up for them.* | Verified students and educators; those over 13 can sign up on their own. | Apply at figma.com/education/apply, verify your status and create an Education team. |  | 2026-12-30 |
+| [Foundry Education Collective (Nuke, Mari, Katana)](https://www.foundry.com/education/students) | Visual effects tools including Nuke Studio, NukeX, Mari and Katana.<br>*Students at other schools must pay; the license lasts one year and is renewable while full-time.* | Full-time students at schools that teach with Foundry tools. | Apply on Foundry's student page with proof of enrolment. |  | 2026-12-30 |
+| [Sketch for Education](https://www.sketch.com/education/) | Sketch design platform with Mac app access and a 50 GB workspace.<br>*Lasts one year, renewal is reviewed on request, and use must be part of your studies.* | Verified students and educators. | Fill in the education application form with proof of status. |  | 2026-12-30 |
+
+</details>
+
+<details>
+<summary>Engineering and architecture · 3</summary>
+
+| What | What you get | Who | How to get it | Also for | Checked |
+|---|---|---|---|---|---|
+| [Ansys Student](https://ansys.synopsys.com/academic/students/ansys-student) | Engineering simulation software covering structures, fluids and more.<br>*Educational use only, capped model sizes, and a renewable 12-month license that runs from the release date.* | Registered students, and employed educators at educational institutions. | Sign in to an Ansys ID with your school email and complete the education eligibility form. |  | 2026-12-30 |
+| [Archicad educational license](https://www.graphisoft.com/en-us/plans-and-products/education/) | Fully functional Archicad building design software for study projects.<br>*One year at a time and extendable during studies; files carry a permanent educational watermark.* | Students and teachers with a valid student or teacher ID, in fields such as architecture. | Register for a MyArchicad account and upload proof of status. |  | 2026-12-30 |
+| [Vectorworks Design Suite educational license](https://www.vectorworks.net/en-US/education) | Professional design software for buildings, landscapes and entertainment, with cloud services.<br>*Not offered in every country; the page read does not state the license length.* | Students and educators in selected countries. | Request the license from the Vectorworks education page. |  | 2026-12-30 |
+
+</details>
+
+<details>
+<summary>Science, maths and data · 4</summary>
+
+| What | What you get | Who | How to get it | Also for | Checked |
+|---|---|---|---|---|---|
+| [Gurobi academic license](https://www.gurobi.com/academics) | Full Gurobi Optimizer for mathematical optimization, with no model size limit.<br>*One person on one machine, valid for up to one year; new licenses can be requested while eligible.* | Students, academics and recent graduates of eligible institutions. | Register as an academic, install Gurobi, then request a Named-User License in the user portal. |  | 2026-12-30 |
+| [JMP Student Edition](https://www.jmp.com/en/academic/jmp-student-edition) | Menu-driven statistics and data visualization software for Windows and macOS.<br>*Academic use only; renew every 12 months at no cost while eligible.* | Students, instructors and academic researchers at degree-granting institutions. | Request it from the JMP Student Edition page. | Business, economics and marketing | 2026-12-30 |
+| [MOSEK Personal Academic License](https://www.mosek.com/products/academic-licenses/) | MOSEK optimization solver without size restrictions.<br>*Research or teaching use only, valid 365 days and renewable; the AMPL shell is excluded.* | Students, faculty and staff at degree-granting academic institutions. | Request the license on the MOSEK site using your academic email. |  | 2026-12-30 |
+| [SAS Viya for Learners](https://www.sas.com/en_us/software/viya-for-learners.html) | Cloud platform for data science, machine learning and statistics using SAS, Python or R.<br>*Academic, noncommercial use only.* | Students and educators with a university email. | Sign in from the SAS Viya for Learners page with your university email. |  | 2026-12-30 |
+
+</details>
+
+**For every student**
+
+<details>
+<summary>Papers, notes and storage · 3</summary>
+
+| What | What you get | Who | How to get it | Also for | Checked |
+|---|---|---|---|---|---|
+| [Miro Education (student plan)](https://miro.com/education-whiteboard/) | Online whiteboard with unlimited boards for a team of up to 10.<br>*The student plan lasts 2 years, with 10 members and 100 AI credits per team each month.* | Students; educators have a separate free plan for up to 100 members. | Apply as a student on Miro's education page. |  | 2026-12-30 |
+| [Notion Education Plan](https://www.notion.com/product/notion-for-education) | Notes, planning and project workspace with 30-day version history.<br>*One-member workspace, yearly email check, no student ID accepted, and K-12 is not eligible.* | Students and educators at accredited colleges or universities who have a school email. | In Notion settings, open Upgrade plan and choose the free education plan while signed in with your school email. |  | 2026-12-30 |
+| [Office 365 A1](https://www.microsoft.com/en-us/education/products/office) | Web versions of Word, Excel, PowerPoint, OneNote and Outlook.<br>*Core apps are web versions, and Microsoft may recheck eligibility at any time.* | Students and educators with an email address from an eligible school. | Enter your school email on Microsoft's education page. |  | 2026-12-30 |
+
+</details>
+
+
+
+## 3. Compare schools by field
+
+| Field | Good for | Offers | Schools |
+|---|---|---|---|
+| **[Computing and IT](for/computing.md)** | Writing code, putting a site or app online, practising cloud and databases. | 26 | 6 |
+| **[Design, art, film and media](for/design-media.md)** | Editing photos and video, drawing screens, filming, building a portfolio. | 252 | 238 |
+| **[Engineering and architecture](for/engineering-architecture.md)** | Drawing and testing parts and buildings, making prototypes. | 64 | 52 |
+| **[Science, maths and data](for/science-maths-data.md)** | Statistics, modelling, maps, chemistry drawings, thesis data. | 65 | 39 |
+| **[Business, economics and marketing](for/business.md)** | Following markets and companies, learning job skills. For Excel and PowerPoint, see Papers, notes and storage. | 63 | 57 |
+| **[Writing, languages, journalism and humanities](for/writing-languages-humanities.md)** | Reading the news, checking your writing, citing sources, learning a language. | 125 | 107 |
+
+**By what you need**
+
+| Need | Good for | Offers | Schools |
+|---|---|---|---|
+| **[Papers, notes and storage](for/office-notes-storage.md)** | Writing essays, making slides, keeping files safe. Useful in every field. | 342 | 331 |
+| **[AI tools](for/ai-tools.md)** | Explaining, summarising, coding help. Check your course rules first. | 34 | 33 |
+| **[Laptops and equipment to borrow](for/laptops-equipment.md)** | When yours breaks, or you never had one. | 685 | 558 |
+| **[Help with classes](for/help-with-classes.md)** | Someone to explain a hard subject, free courses, exam practice. | 672 | 655 |
+| **[Books and library](for/books-library.md)** | Textbooks, articles and databases you would otherwise pay for. | 17 | 17 |
+| **[Printing](for/printing.md)** | Paper pages, posters and 3D prints. | 145 | 142 |
+| **[Getting around](for/getting-around.md)** | Buses, trains, shuttles, bikes and safe rides home. | 350 | 339 |
+| **[Food](for/food.md)** | Groceries and meals when money is short. | 289 | 285 |
+| **[Health, counselling and gym](for/health.md)** | Someone to talk to, check-ups, a place to exercise, period products. | 762 | 689 |
+| **[Finding a job](for/job-hunting.md)** | Clothes for the interview, photos, skills for your CV. | 141 | 134 |
+| **[Legal, tax and money help](for/legal-tax-money.md)** | Trouble with a landlord, a contract, a tax form or a bill. | 147 | 136 |
+| **[Museums, films, sport and fun](for/fun-culture.md)** | Cheap ways to have a good weekend. | 35 | 30 |
+| **[Everything else](for/other.md)** | Wi-Fi, laundry, child care and other things that fit nowhere else. | 6 | 6 |
+
+One offer can be in several groups.
 
 ## Good to know
 
