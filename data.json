@@ -1475,8 +1475,8 @@
   ]
  },
  {
-  "file": "schools/CA/toronto-metropolitan-university-home.toml",
-  "name": "Toronto Metropolitan University Home",
+  "file": "schools/CA/toronto-metropolitan-university.toml",
+  "name": "Toronto Metropolitan University",
   "country": "CA",
   "website": "https://www.torontomu.ca/",
   "offers": [
@@ -4309,8 +4309,8 @@
   ]
  },
  {
-  "file": "schools/US/ashland-university-home.toml",
-  "name": "Ashland University Home",
+  "file": "schools/US/ashland-university.toml",
+  "name": "Ashland University",
   "country": "US",
   "website": "https://www.ashland.edu/",
   "offers": [
@@ -6524,8 +6524,8 @@
   ]
  },
  {
-  "file": "schools/US/columbus-state-university-home.toml",
-  "name": "Columbus State University Home",
+  "file": "schools/US/columbus-state-university.toml",
+  "name": "Columbus State University",
   "country": "US",
   "website": "https://www.columbusstate.edu/",
   "offers": [
@@ -7975,7 +7975,7 @@
  },
  {
   "file": "schools/US/fox-valley-technical-college.toml",
-  "name": "Fox Valley Technical College®",
+  "name": "Fox Valley Technical College",
   "country": "US",
   "website": "https://www.fvtc.edu/",
   "offers": [
@@ -10393,8 +10393,8 @@
   ]
  },
  {
-  "file": "schools/US/lincoln-university-home.toml",
-  "name": "Lincoln University Home",
+  "file": "schools/US/lincoln-university.toml",
+  "name": "Lincoln University",
   "country": "US",
   "website": "https://www.lincoln.edu/",
   "offers": [
@@ -11684,8 +11684,8 @@
   ]
  },
  {
-  "file": "schools/US/mohawk-valley-community-college-home.toml",
-  "name": "Mohawk Valley Community College Home",
+  "file": "schools/US/mohawk-valley-community-college.toml",
+  "name": "Mohawk Valley Community College",
   "country": "US",
   "website": "https://www.mvcc.edu/",
   "offers": [

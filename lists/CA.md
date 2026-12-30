@@ -166,9 +166,9 @@ Press a school to open it.
 </details>
 
 <details>
-<summary><b>Toronto Metropolitan University Home</b> · 1 offer</summary>
+<summary><b>Toronto Metropolitan University</b> · 1 offer</summary>
 
-[School website](https://www.torontomu.ca/) · [Edit this school](../schools/CA/toronto-metropolitan-university-home.toml)
+[School website](https://www.torontomu.ca/) · [Edit this school](../schools/CA/toronto-metropolitan-university.toml)
 
 | What | Kind | What you get | Who | How to get it | Checked |
 |---|---|---|---|---|---|

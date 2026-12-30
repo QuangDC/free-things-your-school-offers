@@ -30,7 +30,7 @@ Press a school to go to its page. The number is how many offers it has.
 - [Arkansas State University-Beebe](US-1.md) · 1
 - [Arkansas State University-Newport](US-1.md) · 1
 - [Arkansas Tech University](US-1.md) · 1
-- [Ashland University Home](US-1.md) · 1
+- [Ashland University](US-1.md) · 1
 - [Athens State University](US-1.md) · 1
 - [Augusta University](US-1.md) · 1
 - [Austin Community College](US-1.md) · 6
@@ -129,7 +129,7 @@ Press a school to go to its page. The number is how many offers it has.
 - [Colorado State University](US-2.md) · 4
 - [Columbia College](US-2.md) · 2
 - [Columbia State Community College](US-2.md) · 1
-- [Columbus State University Home](US-2.md) · 1
+- [Columbus State University](US-2.md) · 1
 - [Community College of Denver](US-2.md) · 1
 - [Community College Rhode Island](US-2.md) · 1
 - [Community College System of New Hampshire](US-2.md) · 1
@@ -194,7 +194,7 @@ Press a school to go to its page. The number is how many offers it has.
 - [Folsom Lake College](US-2.md) · 2
 - [Foothill College](US-2.md) · 1
 - [Fort Hays State University](US-2.md) · 1
-- [Fox Valley Technical College®](US-2.md) · 1
+- [Fox Valley Technical College](US-2.md) · 1
 - [Frank Phillips College](US-2.md) · 1
 - [Franklin University](US-2.md) · 1
 - [Frederick Community College](US-2.md) · 1
@@ -299,7 +299,7 @@ Press a school to go to its page. The number is how many offers it has.
 - [Lehigh Carbon Community College](US-3.md) · 1
 - [Lewis-Clark State College](US-3.md) · 2
 - [Lincoln Land Community College](US-3.md) · 1
-- [Lincoln University Home](US-3.md) · 1
+- [Lincoln University](US-3.md) · 1
 - [Livingstone College](US-3.md) · 1
 - [Lone Star College System](US-3.md) · 1
 - [Long Beach City College](US-3.md) · 1
@@ -354,7 +354,7 @@ Press a school to go to its page. The number is how many offers it has.
 - [Missouri State University](US-4.md) · 2
 - [Mitchell Community College](US-4.md) · 1
 - [Moberly Area Community College](US-4.md) · 2
-- [Mohawk Valley Community College Home](US-4.md) · 1
+- [Mohawk Valley Community College](US-4.md) · 1
 - [Monmouth College](US-4.md) · 2
 - [Monroe County Community College](US-4.md) · 1
 - [Montana State University](US-4.md) · 3

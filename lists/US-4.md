@@ -576,9 +576,9 @@ Press a school to open it.
 </details>
 
 <details>
-<summary><b>Mohawk Valley Community College Home</b> · 1 offer</summary>
+<summary><b>Mohawk Valley Community College</b> · 1 offer</summary>
 
-[School website](https://www.mvcc.edu/) · [Edit this school](../schools/US/mohawk-valley-community-college-home.toml)
+[School website](https://www.mvcc.edu/) · [Edit this school](../schools/US/mohawk-valley-community-college.toml)
 
 | What | Kind | What you get | Who | How to get it | Checked |
 |---|---|---|---|---|---|

@@ -1,6 +1,6 @@
-name = "Columbus State University Home"
+name = "Ashland University"
 country = "US"
-website = "https://www.columbusstate.edu/"
+website = "https://www.ashland.edu/"
 
 [[offers]]
 name = "Tutoring"
@@ -8,6 +8,6 @@ category = "learning"
 summary = "Tutoring outside class to help with your courses."
 who = "Students."
 limits = "See the page for the exact rules."
-source = "https://www.columbusstate.edu/academic-center-for-tutoring/"
+source = "https://www.ashland.edu/academic-support"
 checked = 2026-12-30
 found_by = "script"

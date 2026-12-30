@@ -1092,9 +1092,9 @@ Press a school to open it.
 </details>
 
 <details>
-<summary><b>Lincoln University Home</b> · 1 offer</summary>
+<summary><b>Lincoln University</b> · 1 offer</summary>
 
-[School website](https://www.lincoln.edu/) · [Edit this school](../schools/US/lincoln-university-home.toml)
+[School website](https://www.lincoln.edu/) · [Edit this school](../schools/US/lincoln-university.toml)
 
 | What | Kind | What you get | Who | How to get it | Checked |
 |---|---|---|---|---|---|

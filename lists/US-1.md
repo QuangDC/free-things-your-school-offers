@@ -292,9 +292,9 @@ Press a school to open it.
 </details>
 
 <details>
-<summary><b>Ashland University Home</b> · 1 offer</summary>
+<summary><b>Ashland University</b> · 1 offer</summary>
 
-[School website](https://www.ashland.edu/) · [Edit this school](../schools/US/ashland-university-home.toml)
+[School website](https://www.ashland.edu/) · [Edit this school](../schools/US/ashland-university.toml)
 
 | What | Kind | What you get | Who | How to get it | Checked |
 |---|---|---|---|---|---|

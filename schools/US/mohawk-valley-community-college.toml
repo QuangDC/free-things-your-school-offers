@@ -1,6 +1,6 @@
-name = "Ashland University Home"
+name = "Mohawk Valley Community College"
 country = "US"
-website = "https://www.ashland.edu/"
+website = "https://www.mvcc.edu/"
 
 [[offers]]
 name = "Tutoring"
@@ -8,6 +8,6 @@ category = "learning"
 summary = "Tutoring outside class to help with your courses."
 who = "Students."
 limits = "See the page for the exact rules."
-source = "https://www.ashland.edu/academic-support"
+source = "https://www.mvcc.edu/student-success/tutor.php"
 checked = 2026-12-30
 found_by = "script"

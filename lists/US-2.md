@@ -282,9 +282,9 @@ Press a school to open it.
 </details>
 
 <details>
-<summary><b>Columbus State University Home</b> · 1 offer</summary>
+<summary><b>Columbus State University</b> · 1 offer</summary>
 
-[School website](https://www.columbusstate.edu/) · [Edit this school](../schools/US/columbus-state-university-home.toml)
+[School website](https://www.columbusstate.edu/) · [Edit this school](../schools/US/columbus-state-university.toml)
 
 | What | Kind | What you get | Who | How to get it | Checked |
 |---|---|---|---|---|---|
@@ -1025,7 +1025,7 @@ Press a school to open it.
 </details>
 
 <details>
-<summary><b>Fox Valley Technical College®</b> · 1 offer</summary>
+<summary><b>Fox Valley Technical College</b> · 1 offer</summary>
 
 [School website](https://www.fvtc.edu/) · [Edit this school](../schools/US/fox-valley-technical-college.toml)
 
