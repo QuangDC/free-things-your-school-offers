@@ -1,0 +1,147 @@
+#!/usr/bin/env python3
+"""Checks every file in schools/ and writes README.md, lists/ and data.json. Needs Python 3.11 or newer, nothing else.
+
+  python3 build.py --check   only check the files (used on pull requests)
+  python3 build.py           check, then rewrite README.md, lists/ and data.json
+"""
+import datetime
+import html
+import json
+import pathlib
+import re
+import sys
+import tomllib
+
+ROOT = pathlib.Path(__file__).parent
+CATEGORIES = ["software", "cloud", "storage", "ai", "learning", "library", "news", "hardware", "transport", "health", "food", "culture", "printing", "career", "other"]
+COUNTRIES = json.loads((ROOT / "countries.json").read_text("utf-8"))
+OFFER = {"name", "category", "summary", "who", "how", "limits", "source", "checked", "found_by"}
+NOTE = "<!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->"
+FIRST = ["US", "AU", "GB"]  # shown before the other countries, which follow by name
+LINK = r"https?://[^\s<>|()\[\]\"]+"
+NEEDED = OFFER - {"limits", "how", "found_by"}
+
+
+def read(path, today):
+    """Returns (data, problems) for one file."""
+    bad = []
+    try:
+        d = tomllib.loads(path.read_text("utf-8"))
+    except (tomllib.TOMLDecodeError, UnicodeDecodeError) as e:
+        return None, [f"cannot be read: {e}"]
+    anyone = path.name == "any-school.toml"
+    if not anyone:
+        for k in ("name", "country", "website"):
+            if not isinstance(d.get(k), str) or not d[k].strip():
+                bad.append(f"`{k}` is missing")
+        if d.get("website") and not re.fullmatch(LINK, str(d["website"])):
+            bad.append("`website` must be one full web address")
+        if d.get("country") and d["country"] not in COUNTRIES:
+            bad.append(f"country `{d['country']}` is not a known two-letter code (see countries.json)")
+        elif d.get("country") and path.parent.name != d["country"]:
+            bad.append(f"the file should be in schools/{d['country']}/")
+        if not re.fullmatch(r"[a-z0-9-]+\.toml", path.name):
+            bad.append("use only small letters, numbers and - in the file name")
+    extra = set(d) - {"name", "local_name", "country", "website", "offers"}
+    if extra:
+        bad.append(f"unknown field: {', '.join(sorted(extra))}")
+    offers = d.get("offers")
+    if not isinstance(offers, list) or not offers or not all(isinstance(o, dict) for o in offers):
+        return d, bad + ["add at least one [[offers]] block"]
+    seen = set()
+    for n, o in enumerate(offers, 1):
+        at = f"offer {n} ({o.get('name', 'no name')})"
+        for k in sorted(NEEDED):
+            if not str(o.get(k, "")).strip():
+                bad.append(f"{at}: `{k}` is missing")
+        if set(o) - OFFER:
+            bad.append(f"{at}: unknown field: {', '.join(sorted(set(o) - OFFER))}")
+        if o.get("category") and o["category"] not in CATEGORIES:
+            bad.append(f"{at}: category must be one of: {', '.join(CATEGORIES)}")
+        if o.get("source") and not re.fullmatch(LINK, str(o["source"])):
+            bad.append(f"{at}: `source` must be one full web address (write brackets as %28 and %29)")
+        if o.get("found_by", "script") != "script":
+            bad.append(f"{at}: `found_by` can only be \"script\"; remove the line once you have read the page yourself")
+        if o.get("checked"):
+            c = o["checked"]
+            if type(c) is not datetime.date:
+                bad.append(f"{at}: write `checked` as a date without quotes, for example 2026-12-30")
+            elif c > today + datetime.timedelta(days=1):
+                bad.append(f"{at}: `checked` is in the future")
+        for k in ("name", "summary", "who", "how", "limits"):
+            if len(str(o.get(k, ""))) > 260:
+                bad.append(f"{at}: `{k}` is too long, keep it under 260 characters")
+        key = str(o.get("name", "")).strip().lower()
+        if key and key in seen:
+            bad.append(f"{at}: listed twice")
+        seen.add(key)
+    return d, bad
+
+
+def cell(s):
+    """Plain text that cannot break the table or add its own formatting."""
+    s = " ".join(str(s).split())
+    return re.sub(r"([\\`*_\[\]<>|#~])", r"\\\1", s)
+
+
+def table(offers, today):
+    out = ["| What | Kind | What you get | Who | How to get it | Checked |", "|---|---|---|---|---|---|"]
+    for o in sorted(offers, key=lambda o: (CATEGORIES.index(o["category"]), o["name"].lower())):
+        get = cell(o["summary"]) + (f"<br>*{cell(o['limits'])}*" if o.get("limits", "").strip() else "")
+        old = " ⚠️ old" if (today - o["checked"]).days > 365 else ""
+        old += " 🤖" if o.get("found_by") else ""
+        out.append(f"| [{cell(o['name'])}]({o['source']}) | {o['category']} | {get} | {cell(o['who'])} | {cell(o.get('how', '') or 'See the link')} | {o['checked']}{old} |")
+    return "\n".join(out)
+
+
+def main():
+    today = datetime.date.today()
+    files = sorted((ROOT / "schools").rglob("*.toml"))
+    data, failed = {}, 0
+    for f in files:
+        d, bad = read(f, today)
+        for b in bad:
+            failed += 1
+            print(f"{f.relative_to(ROOT)}: {b}")
+        data[f] = d
+    stray = [f for f in (ROOT / "schools").rglob("*") if f.is_file() and f.suffix != ".toml" and not f.name.startswith(".")]
+    for f in stray:
+        failed += 1
+        print(f"{f.relative_to(ROOT)}: only .toml files belong here")
+    if failed:
+        print(f"\n{failed} thing(s) to fix.")
+        return 1
+    schools = [(f, d) for f, d in data.items() if f.name != "any-school.toml"]
+    print(f"All good: {len(schools)} schools, {sum(len(d['offers']) for d in data.values())} offers.")
+    if "--check" in sys.argv:
+        return 0
+
+    parts, codes = [], sorted({d["country"] for _, d in schools}, key=lambda c: (FIRST.index(c) if c in FIRST else len(FIRST), COUNTRIES[c]))
+    total = sum(len(d["offers"]) for d in data.values())
+    parts.append(f"**{total} offers · {len(schools)} schools · {len(codes)} countries**\n")
+    anyone = next((d for f, d in data.items() if f.name == "any-school.toml"), None)
+    if anyone:
+        parts.append("## Any school\n\nOpen to students of any eligible school, once you prove you study there.\n\n" + table(anyone["offers"], today) + "\n")
+    parts.append("## By country\n\n| Country | Schools | Offers |\n|---|---|---|")
+    (ROOT / "lists").mkdir(exist_ok=True)
+    for old in (ROOT / "lists").glob("*.md"):
+        if old.stem not in codes:
+            old.unlink()
+    for c in codes:
+        here = sorted((x for x in schools if x[1]["country"] == c), key=lambda x: x[1]["name"].lower())
+        count = sum(len(d["offers"]) for _, d in here)
+        parts.append(f"| **[{COUNTRIES[c]}](lists/{c}.md)** | {len(here)} | {count} |")
+        page = [NOTE, f"# {COUNTRIES[c]}\n\n**{count} offers · {len(here)} schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)\n\nPress a school to open it.\n"]
+        for f, d in here:
+            local = f" ({html.escape(d['local_name'])})" if d.get("local_name") and d["local_name"] != d["name"] else ""
+            n = len(d["offers"])
+            page.append(f"<details>\n<summary><b>{html.escape(d['name'])}</b>{local} · {n} offer{'s' if n > 1 else ''}</summary>\n\n[School website]({d['website']}) · [Edit this school](../{f.relative_to(ROOT).as_posix()})\n\n{table(d['offers'], today)}\n\n</details>\n")
+        (ROOT / "lists" / f"{c}.md").write_text("\n".join(page).rstrip() + "\n", "utf-8")
+    head = (ROOT / "intro.md").read_text("utf-8")
+    (ROOT / "README.md").write_text(NOTE + "\n" + head.replace("{{LIST}}", "\n".join(parts).rstrip()), "utf-8")
+    (ROOT / "data.json").write_text(json.dumps([{"file": f.relative_to(ROOT).as_posix(), **d} for f, d in data.items()], ensure_ascii=False, indent=1, default=str) + "\n", "utf-8")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

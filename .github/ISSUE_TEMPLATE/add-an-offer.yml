@@ -1,0 +1,19 @@
+name: Add a free thing my school offers
+description: No files needed. Fill in what you know.
+labels: ["new offer"]
+body:
+  - type: input
+    id: school
+    attributes: {label: School and country}
+    validations: {required: true}
+  - type: input
+    id: what
+    attributes: {label: What is free?}
+    validations: {required: true}
+  - type: input
+    id: source
+    attributes: {label: Link to the official page}
+    validations: {required: true}
+  - type: textarea
+    id: more
+    attributes: {label: Who can get it, how, and any limits}

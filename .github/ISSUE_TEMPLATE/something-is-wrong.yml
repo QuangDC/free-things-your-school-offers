@@ -1,0 +1,12 @@
+name: Something is wrong or gone
+description: An offer ended, a link is broken, or a detail is not right.
+labels: ["fix"]
+body:
+  - type: input
+    id: which
+    attributes: {label: School and offer}
+    validations: {required: true}
+  - type: textarea
+    id: what
+    attributes: {label: What is wrong?, description: A link to the official page helps.}
+    validations: {required: true}
