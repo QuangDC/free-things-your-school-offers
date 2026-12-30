@@ -3,7 +3,7 @@
 
 **Good for:** Cheap ways to have a good weekend.
 
-77 offers · 65 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+79 offers · 67 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## United States · 26 schools
 
@@ -110,6 +110,11 @@
 ## Peru · 1 school
 
 - **Universidad de Lima**: [Art workshops (Talleres Artísticos)](https://www.ulima.edu.pe/internacional/para-alumnos-extranjeros) 🤖
+
+## Russia · 2 schools
+
+- **Adyghe State University**: [Museum and KVN tickets (профсоюз студентов)](https://www.adygnet.ru/zhizn-v-agu/studencheskie-obedineniya-i-podrazdeleniya/profsoyuznaya-organizatsiya-studentov/) 🤖
+- **Moscow Technical University of Communications and Informatics**: [Museum visits (бесплатного посещения музеев)](https://mtuci.ru/students/) 🤖
 
 ## Vietnam · 1 school
 

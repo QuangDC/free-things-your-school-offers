@@ -1,0 +1,13 @@
+name = "Northern (Arctic) Federal University"
+country = "RU"
+website = "https://www.narfu.ru/"
+
+[[offers]]
+name = "Basic library services (библиотечно-информационные услуги)"
+category = "library"
+summary = "Basic library and information services, such as borrowing and using library materials, are free for students."
+who = "All students of all study forms"
+limits = "Additional library services are paid"
+source = "https://narfu.ru/agtu/www.agtu.ru/30d2f0888a37666c81b0997849fccedcpravila_polbzovaniya_bibliotekoy.html"
+checked = 2026-12-31
+found_by = "script"

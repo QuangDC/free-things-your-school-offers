@@ -1,0 +1,13 @@
+name = "Tyumen State University"
+country = "RU"
+website = "https://www.utmn.ru/"
+
+[[offers]]
+name = "Psychological support (Центр психологической поддержки)"
+category = "health"
+summary = "Free online lectures on psychological topics, individual counselling, moral support and self-development trainings for students."
+who = "Any student who wishes to take part"
+how = "Contact the student psychological support centre of the dormitories department"
+source = "https://www.utmn.ru/studentam/obshchezhitiya/studencheskie-obshchezhitiya/psikhologo-pedagogicheskaya-podderzhka/"
+checked = 2026-12-31
+found_by = "script"

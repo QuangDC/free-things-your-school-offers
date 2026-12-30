@@ -1,0 +1,24 @@
+name = "Gulf University"
+country = "BH"
+website = "http://www.gulfuniversity.net/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Word, Excel and PowerPoint, given free to students through a university Microsoft 365 account."
+who = "Students"
+how = "Get the account through the university IT Department"
+source = "https://www.gulfuniversity.net/supporting-units/information-technology"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "OneDrive personal storage (5 TB)"
+category = "storage"
+summary = "Personal online cloud storage through OneDrive, provided to students by the university."
+who = "Students"
+how = "Available through the university Microsoft 365 account"
+limits = "5 TB of personal storage"
+source = "https://www.gulfuniversity.net/supporting-units/information-technology"
+checked = 2026-12-31
+found_by = "script"

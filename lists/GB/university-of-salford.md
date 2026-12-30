@@ -17,7 +17,7 @@ Details for each one are under its field below.
 
 ## Papers, notes and storage · 1
 
-- **[Microsoft 365](https://www.salford.ac.uk/library/skills-for-learning/it-skills/microsoft-office-specialist)**: Free Microsoft Office Specialist certification, with free GMetrix practice software for exam preparation. Score at least 70% in a GMetrix practice exam before booking. GMetrix runs on Windows only; library computers use AppsAnywhere. *For: Current University of Salford students and staff.* Also for: Finding a job. Checked 2026-12-31 ✅ 🤖
+- **[Microsoft Office Specialist certification](https://www.salford.ac.uk/library/skills-for-learning/it-skills/microsoft-office-specialist)**: Free Microsoft Office Specialist certification, with free GMetrix practice software for exam preparation. Score at least 70% in a GMetrix practice exam before booking. GMetrix runs on Windows only; library computers use AppsAnywhere. *For: Current University of Salford students and staff.* Also for: Finding a job. Checked 2026-12-31 ✅ 🤖
 
 ## Laptops and equipment to borrow · 1
 

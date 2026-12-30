@@ -3,7 +3,7 @@
 
 **Good for:** Groceries and meals when money is short.
 
-368 offers · 358 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+370 offers · 360 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## United States · 306 schools
 
@@ -410,3 +410,8 @@
 ## Romania · 1 school
 
 - **University of Medicine and Pharmacy of Timisoara**: [Hot meals (masă caldă gratuită)](https://www.umft.ro/ro/masa-calda-gratuita-an-universitar-2026-2027/) 🤖
+
+## Russia · 2 schools
+
+- **Moscow State Technical University of Civil Aviation**: [Meals for students (бесплатное питание)](https://www.mstuca.ru/students/Nutrition/) 🤖
+- **Ulyanovsk Institute of Civil Aviation**: [Meals for orphan cadets (бесплатным питанием)](https://uvauga.ru/2137-lgotysirotam) 🤖

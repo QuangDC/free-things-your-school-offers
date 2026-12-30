@@ -1,0 +1,24 @@
+name = "Russian State University for the Humanities"
+country = "RU"
+website = "http://www.rsuh.ru/"
+
+[[offers]]
+name = "Psychological help (Бесплатная психологическая помощь)"
+category = "health"
+summary = "Free psychological help for students with children and young families."
+who = "Students with children and young families"
+how = "Follow the procedure on the university support page"
+source = "https://www.rsuh.ru/student/about-department/podderzhka-studencheskih-semey/Index.php"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Legal help (Бесплатная юридическая помощь)"
+category = "other"
+summary = "Free legal help on family issues for students with children and young families."
+who = "Students with children and young families"
+how = "Follow the procedure on the university support page"
+limits = "Family-related questions only"
+source = "https://www.rsuh.ru/student/about-department/podderzhka-studencheskih-semey/Index.php"
+checked = 2026-12-31
+found_by = "script"

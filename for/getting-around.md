@@ -3,7 +3,7 @@
 
 **Good for:** Buses, trains, shuttles, bikes and safe rides home.
 
-391 offers · 376 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+397 offers · 382 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## United States · 296 schools
 
@@ -353,6 +353,10 @@
 
 - **University of São Paulo**: [BUSP bus pass to the metro](https://www.fea.usp.br/fea/bilhete-unico-e-busp)
 
+## Cameroon · 1 school
+
+- **University of Buea**: [Campus shuttle service](https://www.ubuea.cm/index.php/student-services/transportation/) 🤖
+
 ## Canada · 13 schools
 
 - **Acadia University**: [Bus, shuttle or transit rides](https://www2.acadiau.ca/safety-security/shuttle-service.html) 🤖
@@ -402,6 +406,10 @@
 - **Nippon Bunri University**: [University school bus (大学スクールバス)](https://www.nbu.ac.jp/access/) 🤖
 - **Toyama University of International Studies**: [School shuttle bus (スクールバス)](https://www.tuins.ac.jp/campuslife/higashikuromaki/bus/) 🤖
 
+## Kosovo · 1 school
+
+- **Universum International College**: [Hourly campus transport](https://www.universum-ks.org/en/student-life) 🤖
+
 ## Malaysia · 3 schools
 
 - **Darul Takzim Institute of Technology**: [Student shuttle bus](https://instedt.edu.my/student-life-f-a-q/) 🤖
@@ -420,6 +428,16 @@
 
 - **Ara Institute of Canterbury**: [Bus, shuttle or transit rides](https://www.ara.ac.nz/student-services/transport/by-bus/) 🤖
 - **University of Waikato**: [Kaimai Shuttle between campuses](https://www.waikato.ac.nz/students/transport/kaimai-shuttle/)
+
+## Oman · 2 schools
+
+- **Dhofar University**: [Transport for male students with disabilities](https://www.du.edu.om/campus-life-in-du/) 🤖
+- **Majan University College**: [Transport (النقل المجاني)](https://majancollege.edu.om/ar/students-ar/student-support-ar/student-services-and-guidance-department-ar) 🤖
+
+## Russia · 2 schools
+
+- **Adyghe State University**: [Yearly trip home (проезд к месту жительства)](https://www.adygnet.ru/zhizn-v-agu/sotsialnaya-podderzhka-studentov/polnoe-gosudarstvennoe-obespechenie-studentov-iz-chisla-detey-sirot-i-detey-ostavshikhsya-bez-popech/) 🤖
+- **NUST MISIS**: [Transport for orphan students (бесплатный проезд)](https://misis.ru/students/sto-services/studserv/mery/support/sp2/) 🤖
 
 ## Singapore · 1 school
 

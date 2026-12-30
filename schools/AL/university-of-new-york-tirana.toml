@@ -1,0 +1,14 @@
+name = "University of New York Tirana"
+country = "AL"
+website = "http://www.unyt.edu.al/"
+
+[[offers]]
+name = "Student Counseling Center"
+category = "health"
+summary = "Short-term counselling and consultation at no fee, run by UNYT psychology staff."
+who = "Students (UNYT)"
+how = "Visit the Student Counseling Center in the UNYT building, Office 3C"
+limits = "Up to 3-4 sessions of 40 minutes; longer cases are referred outside UNYT"
+source = "https://new.unyt.edu.al/units/student-counseling-center/"
+checked = 2026-12-31
+found_by = "script"

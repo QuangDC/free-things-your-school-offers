@@ -1,0 +1,40 @@
+name = "Universum International College"
+country = "XK"
+website = "http://www.universum-ks.org/"
+
+[[offers]]
+name = "Wellbeing counselling"
+category = "health"
+summary = "Free wellbeing counselling with the university psychologist, with extra sessions for students who need more support."
+who = "Students"
+source = "https://www.universum-ks.org/en/student-life"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Campus libraries"
+category = "library"
+summary = "Three campus libraries with over 20,000 titles from local and international authors, plus digital library access."
+who = "All UNI students"
+limits = "Open daily, 08:30 - 19:00"
+source = "https://www.universum-ks.org/en/student-life"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Hourly campus transport"
+category = "transport"
+summary = "Free shuttle that runs every hour from Prishtina (Flag Roundabout) to campus and back."
+who = "Students"
+source = "https://www.universum-ks.org/en/student-life"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Azure for Education"
+category = "cloud"
+summary = "Cloud-based Microsoft software access with free tools, databases, programs and technical services."
+who = "Students"
+source = "https://www.universum-ks.org/en/student-life"
+checked = 2026-12-31
+found_by = "script"

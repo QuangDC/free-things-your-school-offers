@@ -1,0 +1,13 @@
+name = "Muscat College"
+country = "OM"
+website = "http://www.muscatcollege.edu.om/"
+
+[[offers]]
+name = "General health consultation"
+category = "health"
+summary = "College medical service gives registered students a free consultation on general health care."
+who = "Registered students"
+how = "Use the college medical service during its visiting hours"
+source = "https://muscatcollege.edu.om/student-services/"
+checked = 2026-12-31
+found_by = "script"

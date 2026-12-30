@@ -1,0 +1,35 @@
+name = "Dhofar University"
+country = "OM"
+website = "http://www.du.edu.om/"
+
+[[offers]]
+name = "Transport for male students with disabilities"
+category = "transport"
+summary = "Free transport between the accommodation and the campus for male students with disabilities."
+who = "Male students with disabilities"
+how = "Ask the university student affairs office"
+source = "https://www.du.edu.om/campus-life-in-du/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Accommodation for male students with disabilities"
+category = "other"
+summary = "The university arranges free accommodation for male students with disabilities who need it."
+who = "Male students with disabilities"
+how = "Ask the university student affairs office"
+limits = "Only if the student needs it"
+source = "https://www.du.edu.om/campus-life-in-du/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "On-campus clinic (free medical care)"
+category = "health"
+summary = "Free basic medical care at the campus clinic; a 24/7 clinic for female students in the hostel."
+who = "All students"
+how = "Visit the campus clinic in the Students' Affairs Building"
+limits = "Clinic covers minor injuries and sickness only; serious cases are referred to the Ministry of Health hospitals; main clinic during working hours"
+source = "https://www.du.edu.om/campus-life-in-du/"
+checked = 2026-12-31
+found_by = "script"

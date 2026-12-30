@@ -1,0 +1,14 @@
+name = "University of Buea"
+country = "CM"
+website = "http://www.ubuea.cm/"
+
+[[offers]]
+name = "Campus shuttle service"
+category = "transport"
+summary = "Free campus shuttle on set routes, running at regular intervals in peak hours between key campus sites."
+who = "Students and staff"
+how = "Ride the shuttle at its stops on campus."
+limits = "Runs on designated routes; regular intervals during peak hours."
+source = "https://www.ubuea.cm/index.php/student-services/transportation/"
+checked = 2026-12-31
+found_by = "script"

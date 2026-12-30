@@ -1,0 +1,14 @@
+name = "ITMO University"
+country = "RU"
+website = "https://www.itmo.ru/"
+
+[[offers]]
+name = "Psychological support (Психологическая поддержка)"
+category = "health"
+summary = "Free psychological help for every ITMO student, including volunteer psychologists in a chat-bot."
+who = "Every ITMO student"
+how = "Contact the medical-psychological-social centre, or write to the #МыВместе chat-bot."
+limits = "If no counsellor slots are free, urgent help is by phone."
+source = "https://student.itmo.ru/ru/services/health/psychological_help"
+checked = 2026-12-31
+found_by = "script"

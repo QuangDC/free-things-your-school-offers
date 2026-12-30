@@ -1,0 +1,25 @@
+name = "Volgograd State Technical University"
+country = "RU"
+website = "http://www.vstu.ru/"
+
+[[offers]]
+name = "Sanatorium voucher (санаторий-профилакторий)"
+category = "health"
+summary = "One free voucher a year to the university's sanatorium-profilactorium (health resort)."
+who = "Students (per the student union page)"
+how = "Ask the student union committee (room 147, GUK building)."
+limits = "Once per calendar year."
+source = "https://www.vstu.ru/student/pom/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Trip to university camp (СОЛ Tumak / UTL Sakharny)"
+category = "other"
+summary = "Free trip to one of the university's camps, SOL Tumak or UTL Sakharny, once a year."
+who = "Students (per the student union page)"
+how = "Ask the student union committee (room 147, GUK building)."
+limits = "Once per calendar year."
+source = "https://www.vstu.ru/student/pom/"
+checked = 2026-12-31
+found_by = "script"

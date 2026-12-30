@@ -1,0 +1,14 @@
+name = "Gnesin Russian Academy of Music"
+country = "RU"
+website = "http://www.gnesin-academy.ru/"
+
+[[offers]]
+name = "E-library systems: Lan, Yurait, Univ. Library (ЭБС)"
+category = "library"
+summary = "Students get free full-text access to the e-library systems Lan, Yurait and University Library Online."
+who = "Students and teaching staff"
+how = "Access through the academy library, logged in from academy IP or Wi-Fi"
+limits = "Access may depend on academy IP address"
+source = "https://gnesin-academy.ru/sveden/struct/library/"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,14 @@
+name = "Fiji National University"
+country = "FJ"
+website = "http://www.fnu.ac.fj/"
+
+[[offers]]
+name = "Counselling Services"
+category = "health"
+summary = "Free, confidential counselling to help with personal and study difficulties."
+who = "Students and staff"
+how = "Book a session in advance, 8 am to 5 pm"
+limits = "Sessions by prior appointment only"
+source = "https://www.fnu.ac.fj/study/student-support/academic-counselling/"
+checked = 2026-12-31
+found_by = "script"

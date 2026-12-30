@@ -1,0 +1,13 @@
+name = "Moscow University for the Humanities"
+country = "RU"
+website = "https://mosgu.ru/"
+
+[[offers]]
+name = "Psychological service (Психологическая служба)"
+category = "health"
+summary = "Free, confidential psychological help and group sessions for students and staff."
+who = "Students and staff"
+how = "Contact the university psychological service"
+source = "https://mosgu.ru/students/psikhologicheskaya-sluzhba/"
+checked = 2026-12-31
+found_by = "script"

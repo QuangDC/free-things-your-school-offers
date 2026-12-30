@@ -1,0 +1,14 @@
+name = "University of Papua New Guinea"
+country = "PG"
+website = "http://www.upng.ac.pg/"
+
+[[offers]]
+name = "University Clinic health care"
+category = "health"
+summary = "The University Clinic provides free general (outpatient) health care to all UPNG students."
+who = "UPNG students"
+how = "Show your current student ID card or registration form at the University Clinic"
+limits = "Outpatient visits are free for UPNG students; others pay K2.00"
+source = "https://www.upng.ac.pg/about-upng/facilities-services/health-services"
+checked = 2026-12-31
+found_by = "script"

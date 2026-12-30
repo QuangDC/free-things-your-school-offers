@@ -3,7 +3,7 @@
 
 **Good for:** Clothes for the interview, photos, skills for your CV.
 
-325 offers · 300 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+327 offers · 302 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -175,7 +175,7 @@
 - **State University of New York College at Brockport**: [Career closet](https://www.brockport.edu/support/student-affairs/basic-needs/clothing/) 🤖
 - **Swarthmore College**: [LinkedIn Learning](https://blogs.swarthmore.edu/its/2024/04/04/dont-waste-time-teaching-software/) 🤖
 - **Syracuse University**: [LinkedIn Learning](https://ot.atlassian.syr.edu/wiki/spaces/ITHELP/pages/159941448/LinkedIn+Learning+at+Syracuse+University)
-- **Tacoma Community College**: [Microsoft 365](https://www.tacomacc.edu/about/newsroom/_summer2025_spring2026/mos-certification) 🤖
+- **Tacoma Community College**: [Microsoft Office Specialist certification](https://www.tacomacc.edu/about/newsroom/_summer2025_spring2026/mos-certification) 🤖
 - **Tallahassee State College**: [Career closet](https://www.tsc.fl.edu/student-life/career-services/talons-career-closet/) 🤖
 - **Temple University**: [Interview clothes from The Wardrobe](https://careercenter.temple.edu/students/fly/interview-and-workplace-attire)
 - **Texas Southern University**: [LinkedIn Learning](https://cpc.tsu.edu/resources/linkedin-learning/) 🤖
@@ -278,7 +278,7 @@
 - **University of Manchester**: [LinkedIn Learning](https://www.careers.manchester.ac.uk/study/onlinetrainingresources/lil/) 🤖
 - **University of Northampton**: [LinkedIn Learning](https://www.northampton.ac.uk/student-life/university-living-laptops-trips-and-internships/), [Guaranteed graduate internship](https://www.northampton.ac.uk/student-life/university-living-laptops-trips-and-internships/)
 - **University of Nottingham**: [First Microsoft certification exam attempt](https://www.nottingham.ac.uk/library/studying/digital/)
-- **University of Salford**: [LinkedIn Learning](https://www.salford.ac.uk/skills/support/linkedin-learning) 🤖, [Microsoft 365](https://www.salford.ac.uk/library/skills-for-learning/it-skills/microsoft-office-specialist) 🤖
+- **University of Salford**: [LinkedIn Learning](https://www.salford.ac.uk/skills/support/linkedin-learning) 🤖, [Microsoft Office Specialist certification](https://www.salford.ac.uk/library/skills-for-learning/it-skills/microsoft-office-specialist) 🤖
 - **University of Sheffield**: [LinkedIn Learning](https://su.sheffield.ac.uk/advice-and-support/work-and-employability/developing-your-employability)
 - **University of Stirling**: [LinkedIn Learning](https://www.stir.ac.uk/about/professional-services/information-services-and-library/current-students-and-staff/it-support-and-resources/linkedin-learning/) 🤖
 - **University of Surrey**: [LinkedIn Learning](https://my.surrey.ac.uk/employability) 🤖
@@ -314,6 +314,10 @@
 - **Université Claude Bernard Lyon 1**: [Career-prep workshops (Ateliers Insertion Pro)](https://etu.univ-lyon1.fr) 🤖
 - **Université Marie et Louis Pasteur**: [Student entrepreneur support (PÉPITE BFC)](https://www.umlp.fr/formation/parcours-sur-mesure/entrepreneuriat-etudiant) 🤖
 
+## Gambia · 1 school
+
+- **EUCLID University**: [Career advisor sessions](https://careers.euclid.int/services/) 🤖
+
 ## Hungary · 2 schools
 
 - **Budapest University of Technology and Economics**: [Career counselling (önismereti és karriertanácsadás)](https://www.bme.hu/BME-s-lettem) 🤖
@@ -332,6 +336,10 @@
 ## Japan · 1 school
 
 - **Kyoritsu Women's University**: [Resume and envelope (履歴書・自己紹介書)](http://www.kyoritsu-wu.ac.jp/career/message/students/) 🤖
+
+## Kuwait · 1 school
+
+- **American University of Kuwait**: [Career guidance](https://www.auk.edu.kw/academics/student-resources) 🤖
 
 ## Lithuania · 1 school
 

@@ -1,0 +1,14 @@
+name = "University of Zimbabwe"
+country = "ZW"
+website = "http://www.uz.ac.zw/"
+
+[[offers]]
+name = "Counselling and advisory services"
+category = "health"
+summary = "Free, confidential counselling and advisory help for all students from the Department of Counselling."
+who = "All students"
+how = "Contact the Department of Counselling and Advisory Services."
+limits = "Counselling is confidential."
+source = "https://www.uz.ac.zw/index.php/current-students/student-affairs/counseling-and-advisory-services"
+checked = 2026-12-31
+found_by = "script"

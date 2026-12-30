@@ -3,7 +3,7 @@
 
 **Good for:** Writing code, putting a site or app online, practising cloud and databases.
 
-112 offers · 42 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+113 offers · 43 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -132,6 +132,10 @@
 ## Ireland · 1 school
 
 - **University of Galway**: [Azure Dev Tools for Teaching](https://www.universityofgalway.ie/information-solutions-services/services-for-students/software/) 🤖
+
+## Kosovo · 1 school
+
+- **Universum International College**: [Azure for Education](https://www.universum-ks.org/en/student-life) 🤖
 
 ## New Zealand · 1 school
 

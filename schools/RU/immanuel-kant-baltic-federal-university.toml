@@ -1,0 +1,13 @@
+name = "Immanuel Kant Baltic Federal University"
+country = "RU"
+website = "https://www.kantiana.ru/"
+
+[[offers]]
+name = "Psychological help (Психологическая помощь)"
+category = "health"
+summary = "Free psychological support for students with study difficulties or stress, with a 24-hour helpline."
+who = "Students and staff"
+how = "Call the 24-hour helpline or visit the psychological service"
+source = "https://kantiana.ru/students/psikhologicheskaya-pomoshch-studentam/"
+checked = 2026-12-31
+found_by = "script"

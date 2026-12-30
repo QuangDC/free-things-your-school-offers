@@ -7,7 +7,7 @@
 
 ## Papers, notes and storage · 1
 
-- **[Microsoft 365](https://www.tacomacc.edu/about/newsroom/_summer2025_spring2026/mos-certification)**: Free Microsoft Office Specialist (MOS) certification testing for students, paid for by a campus-funded one-year license. Normally each test costs $125. License covers up to 500 tests, running January 2026 to January 2027. *For: TCC students.* Also for: Finding a job. Checked 2026-12-31 ✅ 🤖
+- **[Microsoft Office Specialist certification](https://www.tacomacc.edu/about/newsroom/_summer2025_spring2026/mos-certification)**: Free Microsoft Office Specialist (MOS) certification testing for students, paid for by a campus-funded one-year license. Normally each test costs $125. License covers up to 500 tests, running January 2026 to January 2027. *For: TCC students.* Also for: Finding a job. Checked 2026-12-31 ✅ 🤖
 
 ## Help with classes · 1
 

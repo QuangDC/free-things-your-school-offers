@@ -3,7 +3,7 @@
 
 **Good for:** Reading the news, checking your writing, citing sources, learning a language.
 
-273 offers · 218 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+275 offers · 220 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -269,6 +269,11 @@
 
 - **Polish-Japanese Academy of Information Technology**: [Language courses (Darmowe kursy językowe)](https://pja.edu.pl/dla-kandydata/) 🤖
 - **VIZJA University**: [CELI Italian language exam](https://vizja.pl/specjalizacja/italianistyka/) 🤖
+
+## Russia · 2 schools
+
+- **Adyghe State University**: [Museum and KVN tickets (профсоюз студентов)](https://www.adygnet.ru/zhizn-v-agu/studencheskie-obedineniya-i-podrazdeleniya/profsoyuznaya-organizatsiya-studentov/) 🤖
+- **Moscow Technical University of Communications and Informatics**: [Museum visits (бесплатного посещения музеев)](https://mtuci.ru/students/) 🤖
 
 ## Saudi Arabia · 1 school
 

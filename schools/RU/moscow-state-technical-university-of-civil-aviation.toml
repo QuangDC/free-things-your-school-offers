@@ -1,0 +1,13 @@
+name = "Moscow State Technical University of Civil Aviation"
+country = "RU"
+website = "http://www.mstuca.ru/"
+
+[[offers]]
+name = "Meals for students (бесплатное питание)"
+category = "food"
+summary = "Free meals for MSTUCA students under the university's 2026 meal arrangements."
+who = "Full-time students (see the 2026 notice)"
+how = "Check the menu and ordering instructions on the page"
+source = "https://www.mstuca.ru/students/Nutrition/"
+checked = 2026-12-31
+found_by = "script"

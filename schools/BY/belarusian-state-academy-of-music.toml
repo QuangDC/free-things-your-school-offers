@@ -1,0 +1,13 @@
+name = "Belarusian State Academy of Music"
+country = "BY"
+website = "https://bgam.by/"
+
+[[offers]]
+name = "Textbooks and study guides (Учебники и учебные пособия)"
+category = "library"
+summary = "Students in higher education programmes get textbooks and study guides free of charge while they study."
+who = "Students in higher education programmes"
+limits = "Provided for the time of study."
+source = "https://bgam.by/molodezhnaya-politika/sotsialnaya-podderzhka/"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,13 @@
+name = "Tver State Technical University"
+country = "RU"
+website = "http://www.tstu.tver.ru/"
+
+[[offers]]
+name = "Counselling (психологических консультаций)"
+category = "health"
+summary = "Free psychological consultations for students who have families and children."
+who = "Students with families"
+how = "Ask the university's family-student support office"
+source = "https://www.tstu.tver.ru/learner/stud_family/"
+checked = 2026-12-31
+found_by = "script"

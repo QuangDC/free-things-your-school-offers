@@ -1,0 +1,12 @@
+name = "Jigjiga University"
+country = "ET"
+website = "http://www.jju.edu.et/"
+
+[[offers]]
+name = "Software training"
+category = "learning"
+summary = "Civil and Hydraulics Engineering departments offered free software training to their 5th-year students."
+who = "5th-year students of Civil and Hydraulics Engineering"
+source = "https://www.jju.edu.et/eng&tech.php"
+checked = 2026-12-31
+found_by = "script"

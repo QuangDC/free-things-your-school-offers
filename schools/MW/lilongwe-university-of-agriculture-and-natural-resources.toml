@@ -1,0 +1,14 @@
+name = "Lilongwe University of Agriculture and Natural Resources"
+country = "MW"
+website = "http://www.luanar.ac.mw/"
+
+[[offers]]
+name = "HIV counselling and testing"
+category = "health"
+summary = "The University clinic offers free, voluntary HIV counselling and testing, support counselling for students living with HIV and AIDS, and referrals."
+who = "Students"
+how = "Ask at the University clinic"
+limits = "Testing is voluntary"
+source = "https://www.luanar.ac.mw/students/student_rules_and_regulations.php"
+checked = 2026-12-31
+found_by = "script"

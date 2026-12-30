@@ -1,0 +1,13 @@
+name = "Fasa University of Medical Sciences"
+country = "IR"
+website = "http://www.fums.ac.ir/"
+
+[[offers]]
+name = "Scientific databases via Digital Library Portal"
+category = "library"
+summary = "Free access to international scientific databases, research articles and reference data."
+who = "Students, faculty members and researchers"
+how = "Access through the Digital Library Portal of Fasa University of Medical Sciences."
+source = "https://en.fums.ac.ir"
+checked = 2026-12-31
+found_by = "script"

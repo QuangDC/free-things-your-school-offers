@@ -1,0 +1,14 @@
+name = "Université de Yaoundé I"
+country = "CM"
+website = "http://www.uy1.uninet.cm/"
+
+[[offers]]
+name = "ScienceDirect"
+category = "library"
+summary = "Free online access to ScienceDirect scientific resources for students and teachers of the University of Yaounde I."
+who = "Students and teachers of the University of Yaounde I"
+how = "Use your institutional email address; faculty heads organise training sessions"
+limits = "Access is tied to institutional email addresses"
+source = "https://uy1.uninet.cm/lacces-a-sciencedirect-dorenavant-gratis-pour-etudiants-et-enseignants-de-luyi/"
+checked = 2026-12-31
+found_by = "script"

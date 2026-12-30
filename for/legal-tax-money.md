@@ -3,7 +3,7 @@
 
 **Good for:** Trouble with a landlord, a contract, a tax form or a bill.
 
-125 offers · 114 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+129 offers · 118 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -144,6 +144,13 @@
 ## New Zealand · 1 school
 
 - **University of Auckland**: [AUSA independent student advice](https://ausa.org.nz/find-support/support-services/)
+
+## Russia · 4 schools
+
+- **Adyghe State University**: [Legal help (бесплатная юридическая помощь)](https://adygnet.ru/students/edinoe-okno-po-podderzhke-molodykh-semey.php) 🤖
+- **Moscow State Academy of Veterinary Medicine and Biotechnology**: [Legal advice (Юридическая помощь)](https://mgavm.ru/academy/young_family_support/) 🤖
+- **Russian State University for the Humanities**: [Legal help (Бесплатная юридическая помощь)](https://www.rsuh.ru/student/about-department/podderzhka-studencheskih-semey/Index.php) 🤖
+- **Ural Federal University**: [Legal consultations (юридические консультации)](https://urfu.ru/ru/students/leisure/student-union/) 🤖
 
 ## Switzerland · 1 school
 

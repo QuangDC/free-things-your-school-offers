@@ -1,0 +1,14 @@
+name = "EUCLID University"
+country = "GM"
+website = "http://www.euclid.int/"
+
+[[offers]]
+name = "Career advisor sessions"
+category = "career"
+summary = "Video sessions with a career advisor for current students, to plan careers and UN job applications."
+who = "Current EUCLID students"
+how = "Request an appointment on the careers website."
+limits = "Two complimentary sessions for current students; additional sessions cost a fee."
+source = "https://careers.euclid.int/services/"
+checked = 2026-12-31
+found_by = "script"

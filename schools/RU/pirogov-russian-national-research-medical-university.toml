@@ -1,0 +1,12 @@
+name = "Pirogov Russian National Research Medical University"
+country = "RU"
+website = "http://www.rsmu.ru/"
+
+[[offers]]
+name = "Second qualification (Программы вторых квалификаций)"
+category = "learning"
+summary = "Free professional retraining for RNIMU students, so they can gain a second diploma or worker qualification alongside their degree."
+who = "RNIMU students"
+source = "https://rsmu.ru/students/cnn/dpo-students"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,23 @@
+name = "Moscow State Academy of Veterinary Medicine and Biotechnology"
+country = "RU"
+website = "http://www.mgavm.ru/"
+
+[[offers]]
+name = "Legal advice (Юридическая помощь)"
+category = "other"
+summary = "Free legal consultations for student families, given by the academy's legal department."
+who = "Student families"
+how = "Contact the academy's legal department (contacts are on the page)"
+source = "https://mgavm.ru/academy/young_family_support/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling (Психологическое консультирование)"
+category = "health"
+summary = "Free counselling by a psychologist from the youth affairs department, for student families."
+who = "Student families"
+how = "Contact the youth affairs department (contacts are on the page)"
+source = "https://mgavm.ru/academy/young_family_support/"
+checked = 2026-12-31
+found_by = "script"

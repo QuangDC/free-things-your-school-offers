@@ -1,0 +1,14 @@
+name = "NUST MISIS"
+country = "RU"
+website = "http://www.misis.ru/"
+
+[[offers]]
+name = "Transport for orphan students (бесплатный проезд)"
+category = "transport"
+summary = "Free travel on city, suburban and local rural public transport for orphan students under the state guarantee."
+who = "Orphan students (students-sirota) under the state guarantee"
+how = "Apply to the Student Office (room G-207) for the state guarantee registration."
+limits = "Only for students who are orphans or lost a parent; registration by university order."
+source = "https://misis.ru/students/sto-services/studserv/mery/support/sp2/"
+checked = 2026-12-31
+found_by = "script"

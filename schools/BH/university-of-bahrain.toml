@@ -1,0 +1,23 @@
+name = "University of Bahrain"
+country = "BH"
+website = "http://www.uob.edu.bh/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Microsoft Office suite that students can use with their university email account."
+who = "Students with a university email account"
+how = "Sign in at www.microsoft.com with your university email."
+source = "https://www.uob.edu.bh/students/current-students/uob-it-resources/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "OneDrive"
+category = "cloud"
+summary = "Free cloud storage with collaboration tools, included with the university Microsoft account."
+who = "Students with a university email account"
+how = "Sign in at www.microsoft.com with your university email."
+source = "https://www.uob.edu.bh/students/current-students/uob-it-resources/"
+checked = 2026-12-31
+found_by = "script"

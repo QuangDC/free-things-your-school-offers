@@ -3,7 +3,7 @@
 
 **Good for:** Someone to explain a hard subject, free courses, exam practice.
 
-1031 offers · 903 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+1036 offers · 908 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -852,6 +852,10 @@
 - **Universidad Juan Agustín Maza**: [Educational advisory (Asesoría Educativa Universitaria)](http://www.umaza.edu.ar/asesoria-educativa-universitaria) 🤖
 - **Universidad Nacional de Chilecito**: [Research skills workshop (Aprender a investigar)](https://www.undec.edu.ar/biblioteca/) 🤖
 
+## Bahrain · 1 school
+
+- **Kingdom University**: [Oracle Academy](https://www.ku.edu.bh/college-of-information-technology/) 🤖
+
 ## Bangladesh · 1 school
 
 - **University of Liberal Arts Bangladesh**: [Drillbit](https://library.ulab.edu.bd/library_a-z/helpdesk) 🤖
@@ -907,6 +911,10 @@
 ## Ecuador · 1 school
 
 - **Universidad San Francisco de Quito**: [Academic tutoring (Learning Center)](https://www.usfq.edu.ec/es/campus-life/bienestar-estudiantil) 🤖
+
+## Ethiopia · 1 school
+
+- **Jigjiga University**: [Software training](https://www.jju.edu.et/eng&tech.php) 🤖
 
 ## Finland · 1 school
 
@@ -969,6 +977,10 @@
 - **Kyoritsu Women's University**: [E-learning English course (e-learning 英語塾)](http://www.kyoritsu-wu.ac.jp/about/effort/it-support.html) 🤖
 - **Sapporo University**: [Learning support centre SULAC (スーラック)](https://www.sapporo-u.ac.jp/campuslife/) 🤖
 
+## Kuwait · 1 school
+
+- **American University of the Middle East**: [Tutoring Center](https://integration.aum.edu.kw/) 🤖
+
 ## Malaysia · 1 school
 
 - **Quest International University**: [Enhanced Academic Support (EASY)](https://qiu.edu.my/students/) 🤖
@@ -1002,6 +1014,10 @@
 - **Academia de Studii Economice din Bucuresti**: [Maths and Microeconomics courses (Cursuri gratuite)](https://ase.ro/comunicare/noutati/cursuri-suplimentare-gratuite-la-matematica-si-microeconomie/) 🤖
 - **University of Petrosani**: [Course materials (suporturi de curs gratuite)](https://ghidul-studentului.upet.ro/) 🤖
 
+## Russia · 1 school
+
+- **Pirogov Russian National Research Medical University**: [Second qualification (Программы вторых квалификаций)](https://rsmu.ru/students/cnn/dpo-students) 🤖
+
 ## Spain · 2 schools
 
 - **GBSB Global Business School**: [Business resources and workshops](https://www.global-business-school.org/entrepreneurship-center/) 🤖
@@ -1010,6 +1026,10 @@
 ## Switzerland · 1 school
 
 - **EHL Hospitality Business School**: [Writing Center](https://www.ehl.edu/en/life-at-ehl/wellbeing-and-support) 🤖
+
+## Uganda · 1 school
+
+- **Kampala International University**: [Trainings: workshops and seminars (counselling)](https://kiu.ac.ug/students/counselling) 🤖
 
 ## Uzbekistan · 1 school
 

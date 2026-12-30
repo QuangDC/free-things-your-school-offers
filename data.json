@@ -125,6 +125,32 @@
   ]
  },
  {
+  "file": "schools/AL/university-of-new-york-tirana.toml",
+  "name": "University of New York Tirana",
+  "country": "AL",
+  "website": "http://www.unyt.edu.al/",
+  "offers": [
+   {
+    "name": "Student Counseling Center",
+    "category": "health",
+    "summary": "Short-term counselling and consultation at no fee, run by UNYT psychology staff.",
+    "who": "Students (UNYT)",
+    "how": "Visit the Student Counseling Center in the UNYT building, Office 3C",
+    "limits": "Up to 3-4 sessions of 40 minutes; longer cases are referred outside UNYT",
+    "source": "https://new.unyt.edu.al/units/student-counseling-center/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/AR/instituto-universitario-de-la-policia-federal.toml",
   "name": "Instituto Universitario de la Policía Federal",
   "country": "AR",
@@ -6077,6 +6103,116 @@
   ]
  },
  {
+  "file": "schools/BH/gulf-university.toml",
+  "name": "Gulf University",
+  "country": "BH",
+  "website": "http://www.gulfuniversity.net/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Word, Excel and PowerPoint, given free to students through a university Microsoft 365 account.",
+    "who": "Students",
+    "how": "Get the account through the university IT Department",
+    "source": "https://www.gulfuniversity.net/supporting-units/information-technology",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "OneDrive personal storage (5 TB)",
+    "category": "storage",
+    "summary": "Personal online cloud storage through OneDrive, provided to students by the university.",
+    "who": "Students",
+    "how": "Available through the university Microsoft 365 account",
+    "limits": "5 TB of personal storage",
+    "source": "https://www.gulfuniversity.net/supporting-units/information-technology",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/BH/kingdom-university.toml",
+  "name": "Kingdom University",
+  "country": "BH",
+  "website": "http://www.ku.edu.bh/",
+  "offers": [
+   {
+    "name": "Oracle Academy",
+    "category": "learning",
+    "summary": "Oracle technology learning content that the academy provides free of charge to the university's members, for its students.",
+    "who": "Students of Kingdom University",
+    "how": "Through the university's Oracle Academy membership.",
+    "source": "https://www.ku.edu.bh/college-of-information-technology/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "help-with-classes"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/BH/university-of-bahrain.toml",
+  "name": "University of Bahrain",
+  "country": "BH",
+  "website": "http://www.uob.edu.bh/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Free Microsoft Office suite that students can use with their university email account.",
+    "who": "Students with a university email account",
+    "how": "Sign in at www.microsoft.com with your university email.",
+    "source": "https://www.uob.edu.bh/students/current-students/uob-it-resources/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "OneDrive",
+    "category": "cloud",
+    "summary": "Free cloud storage with collaboration tools, included with the university Microsoft account.",
+    "who": "Students with a university email account",
+    "how": "Sign in at www.microsoft.com with your university email.",
+    "source": "https://www.uob.edu.bh/students/current-students/uob-it-resources/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/BR/centro-universitario-de-goias-unigoias.toml",
   "name": "Centro Universitário De Goiás - UNIGOIÁS",
   "country": "BR",
@@ -6454,6 +6590,57 @@
     },
     "groups": [
      "food"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/BY/belarusian-state-academy-of-music.toml",
+  "name": "Belarusian State Academy of Music",
+  "country": "BY",
+  "website": "https://bgam.by/",
+  "offers": [
+   {
+    "name": "Textbooks and study guides (Учебники и учебные пособия)",
+    "category": "library",
+    "summary": "Students in higher education programmes get textbooks and study guides free of charge while they study.",
+    "who": "Students in higher education programmes",
+    "limits": "Provided for the time of study.",
+    "source": "https://bgam.by/molodezhnaya-politika/sotsialnaya-podderzhka/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "books-library"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/BY/polotsk-state-university.toml",
+  "name": "Polotsk State University",
+  "country": "BY",
+  "website": "http://www.psu.by/",
+  "offers": [
+   {
+    "name": "Google cloud account (облачный сервис Google)",
+    "category": "cloud",
+    "summary": "Free student account with the Google cloud service and Google Classroom during studies.",
+    "who": "Students during their studies",
+    "how": "Account is created automatically; first-years find it in the Abiturient system",
+    "limits": "Only while studying at PSU",
+    "source": "https://www.psu.by/ru/studentam/uchebnye-akkaunty-studentov",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
     ]
    }
   ]
@@ -10460,6 +10647,102 @@
   ]
  },
  {
+  "file": "schools/CM/universite-de-dschang.toml",
+  "name": "Université de Dschang",
+  "country": "CM",
+  "website": "http://www.univ-dschang.org/",
+  "offers": [
+   {
+    "name": "Clinic visits (Consultations gratuites)",
+    "category": "health",
+    "summary": "Students can see doctors at the university Medical-Social Centre (CMS) for free.",
+    "who": "Students who have paid fees and health insurance",
+    "how": "Bring fee receipts and student card to the CMS",
+    "limits": "Only after fees are paid; student card is needed",
+    "source": "https://www.univ-dschang.org/assurance-maladie/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "Clinic medicines (Médicaments disponibles)",
+    "category": "health",
+    "summary": "Needed medicines are given free at the university Medical-Social Centre (CMS).",
+    "who": "Students who have paid fees and health insurance",
+    "how": "Bring fee receipts and student card to the CMS",
+    "limits": "If a medicine is not in stock at the CMS, get a proforma invoice for a pharmacy",
+    "source": "https://www.univ-dschang.org/assurance-maladie/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/CM/universite-de-yaounde-i.toml",
+  "name": "Université de Yaoundé I",
+  "country": "CM",
+  "website": "http://www.uy1.uninet.cm/",
+  "offers": [
+   {
+    "name": "ScienceDirect",
+    "category": "library",
+    "summary": "Free online access to ScienceDirect scientific resources for students and teachers of the University of Yaounde I.",
+    "who": "Students and teachers of the University of Yaounde I",
+    "how": "Use your institutional email address; faculty heads organise training sessions",
+    "limits": "Access is tied to institutional email addresses",
+    "source": "https://uy1.uninet.cm/lacces-a-sciencedirect-dorenavant-gratis-pour-etudiants-et-enseignants-de-luyi/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "books-library"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/CM/university-of-buea.toml",
+  "name": "University of Buea",
+  "country": "CM",
+  "website": "http://www.ubuea.cm/",
+  "offers": [
+   {
+    "name": "Campus shuttle service",
+    "category": "transport",
+    "summary": "Free campus shuttle on set routes, running at regular intervals in peak hours between key campus sites.",
+    "who": "Students and staff",
+    "how": "Ride the shuttle at its stops on campus.",
+    "limits": "Runs on designated routes; regular intervals during peak hours.",
+    "source": "https://www.ubuea.cm/index.php/student-services/transportation/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "getting-around"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/CN/anhui-university-of-finance-and-economics.toml",
   "name": "Anhui University of Finance and Economics",
   "country": "CN",
@@ -13041,6 +13324,30 @@
   ]
  },
  {
+  "file": "schools/ET/jigjiga-university.toml",
+  "name": "Jigjiga University",
+  "country": "ET",
+  "website": "http://www.jju.edu.et/",
+  "offers": [
+   {
+    "name": "Software training",
+    "category": "learning",
+    "summary": "Civil and Hydraulics Engineering departments offered free software training to their 5th-year students.",
+    "who": "5th-year students of Civil and Hydraulics Engineering",
+    "source": "https://www.jju.edu.et/eng&tech.php",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "help-with-classes"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/FI/aalto-university.toml",
   "name": "Aalto University",
   "country": "FI",
@@ -13129,6 +13436,32 @@
     },
     "groups": [
      "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/FJ/fiji-national-university.toml",
+  "name": "Fiji National University",
+  "country": "FJ",
+  "website": "http://www.fnu.ac.fj/",
+  "offers": [
+   {
+    "name": "Counselling Services",
+    "category": "health",
+    "summary": "Free, confidential counselling to help with personal and study difficulties.",
+    "who": "Students and staff",
+    "how": "Book a session in advance, 8 am to 5 pm",
+    "limits": "Sessions by prior appointment only",
+    "source": "https://www.fnu.ac.fj/study/student-support/academic-counselling/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -20776,7 +21109,7 @@
     ]
    },
    {
-    "name": "Microsoft 365",
+    "name": "Microsoft Office Specialist certification",
     "category": "career",
     "summary": "Free Microsoft Office Specialist certification, with free GMetrix practice software for exam preparation.",
     "who": "Current University of Salford students and staff",
@@ -21862,6 +22195,30 @@
   ]
  },
  {
+  "file": "schools/GE/georgian-technical-university.toml",
+  "name": "Georgian Technical University",
+  "country": "GE",
+  "website": "http://www.gtu.edu.ge/",
+  "offers": [
+   {
+    "name": "Student psychological counselling",
+    "category": "health",
+    "summary": "Free individual psychological support for students at the GTU Student Psychological Counseling Center, running since 2023.",
+    "who": "GTU students",
+    "source": "https://www.gtu.edu.ge/en/research/scientific-research-centers/self-funded/it-konsaltingis-sametsniero-kvlevis-tsentri/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/GH/central-university-ghana.toml",
   "name": "Central University, Ghana",
   "country": "GH",
@@ -21883,6 +22240,32 @@
     },
     "groups": [
      "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/GM/euclid-university.toml",
+  "name": "EUCLID University",
+  "country": "GM",
+  "website": "http://www.euclid.int/",
+  "offers": [
+   {
+    "name": "Career advisor sessions",
+    "category": "career",
+    "summary": "Video sessions with a career advisor for current students, to plan careers and UN job applications.",
+    "who": "Current EUCLID students",
+    "how": "Request an appointment on the careers website.",
+    "limits": "Two complimentary sessions for current students; additional sessions cost a fee.",
+    "source": "https://careers.euclid.int/services/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "job-hunting"
     ]
    }
   ]
@@ -23896,6 +24279,56 @@
     },
     "groups": [
      "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/IQ/university-of-human-development-kurdistan-region.toml",
+  "name": "University of Human Development (Kurdistan Region)",
+  "country": "IQ",
+  "website": "http://www.uhd.edu.iq/",
+  "offers": [
+   {
+    "name": "JSTOR",
+    "category": "library",
+    "summary": "One of the world's biggest digital libraries of journals and books. Students can get free access through a university account.",
+    "who": "Students, teachers and researchers",
+    "how": "Open an account through the university's website.",
+    "source": "https://www.uhd.edu.iq/Library",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "books-library"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/IR/fasa-university-of-medical-sciences.toml",
+  "name": "Fasa University of Medical Sciences",
+  "country": "IR",
+  "website": "http://www.fums.ac.ir/",
+  "offers": [
+   {
+    "name": "Scientific databases via Digital Library Portal",
+    "category": "library",
+    "summary": "Free access to international scientific databases, research articles and reference data.",
+    "who": "Students, faculty members and researchers",
+    "how": "Access through the Digital Library Portal of Fasa University of Medical Sciences.",
+    "source": "https://en.fums.ac.ir",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "books-library"
     ]
    }
   ]
@@ -28166,6 +28599,74 @@
   ]
  },
  {
+  "file": "schools/KW/american-university-of-kuwait.toml",
+  "name": "American University of Kuwait",
+  "country": "KW",
+  "website": "http://www.auk.edu.kw/",
+  "offers": [
+   {
+    "name": "Photocopying and printing balance",
+    "category": "printing",
+    "summary": "Each student gets a free balance for printing, copying and scanning in the AUK library each semester.",
+    "who": "Students",
+    "how": "Generate a pin code with your AUK login, then use any library copier or printer",
+    "limits": "250 pages each fall and spring semester, 100 in summer; unused balance resets each semester",
+    "source": "https://www.auk.edu.kw/academics/library/services",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "printing"
+    ]
+   },
+   {
+    "name": "Career guidance",
+    "category": "career",
+    "summary": "Free career guidance from the Alumni Affairs and Career Development office, including meetings with career coordinators.",
+    "who": "AUK students and alumni",
+    "how": "Request a meeting with the career coordinators",
+    "source": "https://www.auk.edu.kw/academics/student-resources",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "job-hunting"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/KW/american-university-of-the-middle-east.toml",
+  "name": "American University of the Middle East",
+  "country": "KW",
+  "website": "http://www.aum.edu.kw/",
+  "offers": [
+   {
+    "name": "Tutoring Center",
+    "category": "learning",
+    "summary": "Free one-to-one and group academic tutoring for enrolled AUM students, on drop-in or by appointment.",
+    "who": "Currently enrolled AUM students",
+    "how": "Drop in or book an appointment at the Tutoring Center",
+    "source": "https://integration.aum.edu.kw/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "help-with-classes"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/LK/sri-lanka-institute-of-information-technology-sliit.toml",
   "name": "Sri Lanka Institute of Information Technology (SLIIT)",
   "country": "LK",
@@ -28435,6 +28936,32 @@
     },
     "groups": [
      "getting-around"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/MW/lilongwe-university-of-agriculture-and-natural-resources.toml",
+  "name": "Lilongwe University of Agriculture and Natural Resources",
+  "country": "MW",
+  "website": "http://www.luanar.ac.mw/",
+  "offers": [
+   {
+    "name": "HIV counselling and testing",
+    "category": "health",
+    "summary": "The University clinic offers free, voluntary HIV counselling and testing, support counselling for students living with HIV and AIDS, and referrals.",
+    "who": "Students",
+    "how": "Ask at the University clinic",
+    "limits": "Testing is voluntary",
+    "source": "https://www.luanar.ac.mw/students/student_rules_and_regulations.php",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -29827,6 +30354,117 @@
   ]
  },
  {
+  "file": "schools/OM/dhofar-university.toml",
+  "name": "Dhofar University",
+  "country": "OM",
+  "website": "http://www.du.edu.om/",
+  "offers": [
+   {
+    "name": "Transport for male students with disabilities",
+    "category": "transport",
+    "summary": "Free transport between the accommodation and the campus for male students with disabilities.",
+    "who": "Male students with disabilities",
+    "how": "Ask the university student affairs office",
+    "source": "https://www.du.edu.om/campus-life-in-du/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "getting-around"
+    ]
+   },
+   {
+    "name": "Accommodation for male students with disabilities",
+    "category": "other",
+    "summary": "The university arranges free accommodation for male students with disabilities who need it.",
+    "who": "Male students with disabilities",
+    "how": "Ask the university student affairs office",
+    "limits": "Only if the student needs it",
+    "source": "https://www.du.edu.om/campus-life-in-du/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
+   },
+   {
+    "name": "On-campus clinic (free medical care)",
+    "category": "health",
+    "summary": "Free basic medical care at the campus clinic; a 24/7 clinic for female students in the hostel.",
+    "who": "All students",
+    "how": "Visit the campus clinic in the Students' Affairs Building",
+    "limits": "Clinic covers minor injuries and sickness only; serious cases are referred to the Ministry of Health hospitals; main clinic during working hours",
+    "source": "https://www.du.edu.om/campus-life-in-du/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/OM/majan-university-college.toml",
+  "name": "Majan University College",
+  "country": "OM",
+  "website": "http://www.majancollege.edu.om/",
+  "offers": [
+   {
+    "name": "Transport (النقل المجاني)",
+    "category": "transport",
+    "summary": "Students registered in college housing get free transport to and from the college.",
+    "who": "Students registered in college housing",
+    "how": "Register for college housing",
+    "source": "https://majancollege.edu.om/ar/students-ar/student-support-ar/student-services-and-guidance-department-ar",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "getting-around"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/OM/muscat-college.toml",
+  "name": "Muscat College",
+  "country": "OM",
+  "website": "http://www.muscatcollege.edu.om/",
+  "offers": [
+   {
+    "name": "General health consultation",
+    "category": "health",
+    "summary": "College medical service gives registered students a free consultation on general health care.",
+    "who": "Registered students",
+    "how": "Use the college medical service during its visiting hours",
+    "source": "https://muscatcollege.edu.om/student-services/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/PE/universidad-de-lima.toml",
   "name": "Universidad de Lima",
   "country": "PE",
@@ -29978,6 +30616,32 @@
     "who": "Students",
     "limits": "Personal accident cover only.",
     "source": "https://www.uss.edu.pe/acompanamiento-estudiante",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/PG/university-of-papua-new-guinea.toml",
+  "name": "University of Papua New Guinea",
+  "country": "PG",
+  "website": "http://www.upng.ac.pg/",
+  "offers": [
+   {
+    "name": "University Clinic health care",
+    "category": "health",
+    "summary": "The University Clinic provides free general (outpatient) health care to all UPNG students.",
+    "who": "UPNG students",
+    "how": "Show your current student ID card or registration form at the University Clinic",
+    "limits": "Outpatient visits are free for UPNG students; others pay K2.00",
+    "source": "https://www.upng.ac.pg/about-upng/facilities-services/health-services",
     "checked": "2026-12-31",
     "found_by": "script",
     "link": {
@@ -31285,6 +31949,801 @@
   ]
  },
  {
+  "file": "schools/RU/adyghe-state-university.toml",
+  "name": "Adyghe State University",
+  "country": "RU",
+  "website": "http://www.adygnet.ru/",
+  "offers": [
+   {
+    "name": "Legal help (бесплатная юридическая помощь)",
+    "category": "other",
+    "summary": "Free legal advice for students from the Legal Clinic of the Institute of Law at Adyghe State University (AGU).",
+    "who": "Students (bachelor, specialist, master, postgraduate) and staff",
+    "how": "Visit the Legal Clinic of the AGU Institute of Law in Maikop during its office hours",
+    "limits": "Office hours: Mon, Wed, Thu 15:00-18:00",
+    "source": "https://adygnet.ru/students/edinoe-okno-po-podderzhke-molodykh-semey.php",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "legal-tax-money"
+    ]
+   },
+   {
+    "name": "Social help (бесплатная социальная помощь)",
+    "category": "other",
+    "summary": "Free social support for students, run by the AGU social issues and careers office.",
+    "who": "Students (bachelor, specialist, master) and staff",
+    "how": "Go to the social issues office, room 245, Pervomayskaya 208, Maikop",
+    "source": "https://adygnet.ru/students/edinoe-okno-po-podderzhke-molodykh-semey.php",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
+   },
+   {
+    "name": "Psychological help (психологическая помощь)",
+    "category": "health",
+    "summary": "Free psychological counselling at the AGU Centre for Socio-Psychological Problems.",
+    "who": "Students and staff of AGU",
+    "how": "Book through the Centre for Socio-Psychological Problems (phone number on the support page)",
+    "source": "https://www.adygnet.ru/zhizn-v-agu/sotsialnaya-podderzhka-studentov/psikhologicheskaya-podderzhka/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "Yearly trip home (проезд к месту жительства)",
+    "category": "transport",
+    "summary": "Once a year, a free trip to the home address and back for orphan students and students who lost their parents.",
+    "who": "Orphan students and students who lost one or both parents",
+    "how": "Apply through the university's social support office",
+    "source": "https://www.adygnet.ru/zhizn-v-agu/sotsialnaya-podderzhka-studentov/polnoe-gosudarstvennoe-obespechenie-studentov-iz-chisla-detey-sirot-i-detey-ostavshikhsya-bez-popech/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "getting-around"
+    ]
+   },
+   {
+    "name": "Museum and KVN tickets (профсоюз студентов)",
+    "category": "culture",
+    "summary": "Student union members get free city museum tickets and KVN tickets.",
+    "who": "Members of the AGU student trade union",
+    "how": "Join the AGU student union (ППОС АГУ)",
+    "limits": "Only for union members",
+    "source": "https://www.adygnet.ru/zhizn-v-agu/studencheskie-obedineniya-i-podrazdeleniya/profsoyuznaya-organizatsiya-studentov/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "writing-languages-humanities",
+     "fun-culture"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/RU/belgorod-state-technological-university.toml",
+  "name": "Belgorod State Technological University",
+  "country": "RU",
+  "website": "http://www.bstu.ru/",
+  "offers": [
+   {
+    "name": "Network e-library (Сетевая электронная библиотека)",
+    "category": "library",
+    "summary": "Free access to scientific and textbook literature published by the partner technical universities, through the Lan e-library system.",
+    "who": "Students, postgraduates and teachers",
+    "how": "Register in the Lan e-library system; direct access is in the student personal account",
+    "limits": "Registration in the Lan system is required",
+    "source": "https://ntb.bstu.ru/jirbis2/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "books-library"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/RU/gnesin-russian-academy-of-music.toml",
+  "name": "Gnesin Russian Academy of Music",
+  "country": "RU",
+  "website": "http://www.gnesin-academy.ru/",
+  "offers": [
+   {
+    "name": "E-library systems: Lan, Yurait, Univ. Library (ЭБС)",
+    "category": "library",
+    "summary": "Students get free full-text access to the e-library systems Lan, Yurait and University Library Online.",
+    "who": "Students and teaching staff",
+    "how": "Access through the academy library, logged in from academy IP or Wi-Fi",
+    "limits": "Access may depend on academy IP address",
+    "source": "https://gnesin-academy.ru/sveden/struct/library/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "books-library"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/RU/immanuel-kant-baltic-federal-university.toml",
+  "name": "Immanuel Kant Baltic Federal University",
+  "country": "RU",
+  "website": "https://www.kantiana.ru/",
+  "offers": [
+   {
+    "name": "Psychological help (Психологическая помощь)",
+    "category": "health",
+    "summary": "Free psychological support for students with study difficulties or stress, with a 24-hour helpline.",
+    "who": "Students and staff",
+    "how": "Call the 24-hour helpline or visit the psychological service",
+    "source": "https://kantiana.ru/students/psikhologicheskaya-pomoshch-studentam/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/RU/irkutsk-national-research-technical-university.toml",
+  "name": "Irkutsk National Research Technical University",
+  "country": "RU",
+  "website": "https://www.istu.edu/",
+  "offers": [
+   {
+    "name": "Software for home use (Программное обеспечение студентам)",
+    "category": "software",
+    "summary": "Students can install university-licensed software on home computers at no cost.",
+    "who": "Students",
+    "how": "Ask the IT department for the licensed software list",
+    "source": "https://www.istu.edu/deyatelnost/it/ui/pps/studentam",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/RU/itmo-university.toml",
+  "name": "ITMO University",
+  "country": "RU",
+  "website": "https://www.itmo.ru/",
+  "offers": [
+   {
+    "name": "Psychological support (Психологическая поддержка)",
+    "category": "health",
+    "summary": "Free psychological help for every ITMO student, including volunteer psychologists in a chat-bot.",
+    "who": "Every ITMO student",
+    "how": "Contact the medical-psychological-social centre, or write to the #МыВместе chat-bot.",
+    "limits": "If no counsellor slots are free, urgent help is by phone.",
+    "source": "https://student.itmo.ru/ru/services/health/psychological_help",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/RU/kaliningrad-state-technical-university.toml",
+  "name": "Kaliningrad State Technical University",
+  "country": "RU",
+  "website": "https://klgtu.ru/",
+  "offers": [
+   {
+    "name": "E-book library (Университетская библиотека онлайн)",
+    "category": "library",
+    "summary": "Online library of textbooks, e-books, interactive content and e-courses. Students get free unlimited remote access.",
+    "who": "Students and staff",
+    "how": "Register yourself from any computer on the university network.",
+    "limits": "Access is through the organisation's annual subscription; after registration it also works from home devices.",
+    "source": "https://klgtu.ru/library/elib/ebs/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "books-library"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/RU/moscow-state-academy-of-veterinary-medicine-and-biotechnology.toml",
+  "name": "Moscow State Academy of Veterinary Medicine and Biotechnology",
+  "country": "RU",
+  "website": "http://www.mgavm.ru/",
+  "offers": [
+   {
+    "name": "Legal advice (Юридическая помощь)",
+    "category": "other",
+    "summary": "Free legal consultations for student families, given by the academy's legal department.",
+    "who": "Student families",
+    "how": "Contact the academy's legal department (contacts are on the page)",
+    "source": "https://mgavm.ru/academy/young_family_support/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "legal-tax-money"
+    ]
+   },
+   {
+    "name": "Counselling (Психологическое консультирование)",
+    "category": "health",
+    "summary": "Free counselling by a psychologist from the youth affairs department, for student families.",
+    "who": "Student families",
+    "how": "Contact the youth affairs department (contacts are on the page)",
+    "source": "https://mgavm.ru/academy/young_family_support/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/RU/moscow-state-technical-university-of-civil-aviation.toml",
+  "name": "Moscow State Technical University of Civil Aviation",
+  "country": "RU",
+  "website": "http://www.mstuca.ru/",
+  "offers": [
+   {
+    "name": "Meals for students (бесплатное питание)",
+    "category": "food",
+    "summary": "Free meals for MSTUCA students under the university's 2026 meal arrangements.",
+    "who": "Full-time students (see the 2026 notice)",
+    "how": "Check the menu and ordering instructions on the page",
+    "source": "https://www.mstuca.ru/students/Nutrition/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "food"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/RU/moscow-technical-university-of-communications-and-informatics.toml",
+  "name": "Moscow Technical University of Communications and Informatics",
+  "country": "RU",
+  "website": "http://www.mtuci.ru/",
+  "offers": [
+   {
+    "name": "Museum visits (бесплатного посещения музеев)",
+    "category": "culture",
+    "summary": "Students of main professional education programmes can visit museums for free under a Culture Ministry order.",
+    "who": "Students of main professional education programmes",
+    "source": "https://mtuci.ru/students/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "writing-languages-humanities",
+     "fun-culture"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/RU/moscow-university-for-the-humanities.toml",
+  "name": "Moscow University for the Humanities",
+  "country": "RU",
+  "website": "https://mosgu.ru/",
+  "offers": [
+   {
+    "name": "Psychological service (Психологическая служба)",
+    "category": "health",
+    "summary": "Free, confidential psychological help and group sessions for students and staff.",
+    "who": "Students and staff",
+    "how": "Contact the university psychological service",
+    "source": "https://mosgu.ru/students/psikhologicheskaya-sluzhba/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/RU/northern-arctic-federal-university.toml",
+  "name": "Northern (Arctic) Federal University",
+  "country": "RU",
+  "website": "https://www.narfu.ru/",
+  "offers": [
+   {
+    "name": "Basic library services (библиотечно-информационные услуги)",
+    "category": "library",
+    "summary": "Basic library and information services, such as borrowing and using library materials, are free for students.",
+    "who": "All students of all study forms",
+    "limits": "Additional library services are paid",
+    "source": "https://narfu.ru/agtu/www.agtu.ru/30d2f0888a37666c81b0997849fccedcpravila_polbzovaniya_bibliotekoy.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "books-library"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/RU/novosibirsk-state-technical-university.toml",
+  "name": "Novosibirsk State Technical University",
+  "country": "RU",
+  "website": "http://www.nstu.ru/",
+  "offers": [
+   {
+    "name": "Basic library services (библиотечно-информационные услуги)",
+    "category": "library",
+    "summary": "Free basic library and information services at the NSTU scientific library, including reading room and loans.",
+    "who": "NSTU students, master's and PhD students",
+    "how": "Register with your campus card or the YOUR NETI app",
+    "limits": "Some extra library services are paid, per the price list",
+    "source": "https://library.nstu.ru/for-readers/rules-of-use-of-scientific-library/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "books-library"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/RU/novosibirsk-state-university.toml",
+  "name": "Novosibirsk State University",
+  "country": "RU",
+  "website": "https://www.nsu.ru/",
+  "offers": [
+   {
+    "name": "Psychological counselling (Психологические консультации)",
+    "category": "health",
+    "summary": "Free one-to-one consultations with university psychologists on study, adaptation, relationships or any personal concern.",
+    "who": "Students (bachelor, specialist, master), postgraduates",
+    "how": "Sign up for a consultation using the form on the university psychological support page",
+    "limits": "Confidential, except where life or health is at risk",
+    "source": "https://www.nsu.ru/n/life/psikhologicheskaya-podderzhka.php",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/RU/nust-misis.toml",
+  "name": "NUST MISIS",
+  "country": "RU",
+  "website": "http://www.misis.ru/",
+  "offers": [
+   {
+    "name": "Transport for orphan students (бесплатный проезд)",
+    "category": "transport",
+    "summary": "Free travel on city, suburban and local rural public transport for orphan students under the state guarantee.",
+    "who": "Orphan students (students-sirota) under the state guarantee",
+    "how": "Apply to the Student Office (room G-207) for the state guarantee registration.",
+    "limits": "Only for students who are orphans or lost a parent; registration by university order.",
+    "source": "https://misis.ru/students/sto-services/studserv/mery/support/sp2/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "getting-around"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/RU/pirogov-russian-national-research-medical-university.toml",
+  "name": "Pirogov Russian National Research Medical University",
+  "country": "RU",
+  "website": "http://www.rsmu.ru/",
+  "offers": [
+   {
+    "name": "Second qualification (Программы вторых квалификаций)",
+    "category": "learning",
+    "summary": "Free professional retraining for RNIMU students, so they can gain a second diploma or worker qualification alongside their degree.",
+    "who": "RNIMU students",
+    "source": "https://rsmu.ru/students/cnn/dpo-students",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "help-with-classes"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/RU/russian-state-university-for-the-humanities.toml",
+  "name": "Russian State University for the Humanities",
+  "country": "RU",
+  "website": "http://www.rsuh.ru/",
+  "offers": [
+   {
+    "name": "Psychological help (Бесплатная психологическая помощь)",
+    "category": "health",
+    "summary": "Free psychological help for students with children and young families.",
+    "who": "Students with children and young families",
+    "how": "Follow the procedure on the university support page",
+    "source": "https://www.rsuh.ru/student/about-department/podderzhka-studencheskih-semey/Index.php",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "Legal help (Бесплатная юридическая помощь)",
+    "category": "other",
+    "summary": "Free legal help on family issues for students with children and young families.",
+    "who": "Students with children and young families",
+    "how": "Follow the procedure on the university support page",
+    "limits": "Family-related questions only",
+    "source": "https://www.rsuh.ru/student/about-department/podderzhka-studencheskih-semey/Index.php",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "legal-tax-money"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/RU/siberian-state-transport-university.toml",
+  "name": "Siberian State Transport University",
+  "country": "RU",
+  "website": "http://www.stu.ru/",
+  "offers": [
+   {
+    "name": "Psychological counselling (Психологическая помощь)",
+    "category": "health",
+    "summary": "Free psychological support in the psychology room at the first dormitory, for emotional state, adaptation, study and relationship problems.",
+    "who": "Students (and staff working with students)",
+    "how": "Book by phone or by the QR code in the university chat (MAX)",
+    "limits": "Confidential, except where life or health is at risk",
+    "source": "https://www.stu.ru/info/index.php?page=3773",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/RU/togliatti-state-university.toml",
+  "name": "Togliatti State University",
+  "country": "RU",
+  "website": "http://www.tltsu.ru/",
+  "offers": [
+   {
+    "name": "Pool and bowling passes (абонементы в бассейн и боулинг)",
+    "category": "other",
+    "summary": "Free pool and bowling passes given in turn to members of the student trade union (profkom).",
+    "who": "Members of the student trade union (profkom)",
+    "how": "Join the student trade union and queue for a pass",
+    "limits": "First come, first served in a queue",
+    "source": "https://www.tltsu.ru/life-outside-of-school/profkom",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/RU/tomsk-state-university.toml",
+  "name": "Tomsk State University",
+  "country": "RU",
+  "website": "http://www.tsu.ru/",
+  "offers": [
+   {
+    "name": "Basic library services (Основные библиотечные услуги)",
+    "category": "library",
+    "summary": "The TSU Scientific Library provides basic library services free of charge to students, postgraduates and teachers.",
+    "who": "Students, postgraduates and teachers of TSU",
+    "how": "Contact the library; contacts are listed on its services page",
+    "limits": "Some services require a TSU library card",
+    "source": "https://www.lib.tsu.ru/ru/servis",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "books-library"
+    ]
+   },
+   {
+    "name": "Laptop loan (Выдача ноутбуков)",
+    "category": "hardware",
+    "summary": "Laptops can be borrowed free of charge to work in the English reading room of the TSU library.",
+    "who": "Library users with a TSU library card",
+    "how": "Ask the librarian at the International Resource Centre on weekdays, 9:00-18:30, showing photo ID",
+    "limits": "For use inside the library only; free for up to 2 hours a day",
+    "source": "https://www.lib.tsu.ru/ru/servis",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "laptops-equipment"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/RU/tver-state-technical-university.toml",
+  "name": "Tver State Technical University",
+  "country": "RU",
+  "website": "http://www.tstu.tver.ru/",
+  "offers": [
+   {
+    "name": "Counselling (психологических консультаций)",
+    "category": "health",
+    "summary": "Free psychological consultations for students who have families and children.",
+    "who": "Students with families",
+    "how": "Ask the university's family-student support office",
+    "source": "https://www.tstu.tver.ru/learner/stud_family/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/RU/tyumen-state-university.toml",
+  "name": "Tyumen State University",
+  "country": "RU",
+  "website": "https://www.utmn.ru/",
+  "offers": [
+   {
+    "name": "Psychological support (Центр психологической поддержки)",
+    "category": "health",
+    "summary": "Free online lectures on psychological topics, individual counselling, moral support and self-development trainings for students.",
+    "who": "Any student who wishes to take part",
+    "how": "Contact the student psychological support centre of the dormitories department",
+    "source": "https://www.utmn.ru/studentam/obshchezhitiya/studencheskie-obshchezhitiya/psikhologo-pedagogicheskaya-podderzhka/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/RU/ulyanovsk-institute-of-civil-aviation.toml",
+  "name": "Ulyanovsk Institute of Civil Aviation",
+  "country": "RU",
+  "website": "http://www.uvauga.ru/",
+  "offers": [
+   {
+    "name": "Meals for orphan cadets (бесплатным питанием)",
+    "category": "food",
+    "summary": "Free meals for orphan cadets who study full-time on the federal budget.",
+    "who": "Orphan cadets funded by the federal budget (full-time)",
+    "limits": "The student may choose a cash compensation instead.",
+    "source": "https://uvauga.ru/2137-lgotysirotam",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "food"
+    ]
+   },
+   {
+    "name": "Clothing kit for orphan cadets (комплект одежды)",
+    "category": "other",
+    "summary": "Free set of clothing, shoes and soft kit (linen and bedding) for orphan cadets.",
+    "who": "Orphan cadets funded by the federal budget (full-time)",
+    "limits": "The student may choose a cash compensation instead.",
+    "source": "https://uvauga.ru/2137-lgotysirotam",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/RU/ural-federal-university.toml",
+  "name": "Ural Federal University",
+  "country": "RU",
+  "website": "https://urfu.ru/",
+  "offers": [
+   {
+    "name": "Legal consultations (юридические консультации)",
+    "category": "other",
+    "summary": "Free legal consultations on any question under Russian law, run by the student union for its members.",
+    "who": "Members of the student union (students)",
+    "how": "Follow the consultation link on the student union page. You must be a union member.",
+    "limits": "Only for union members. Covers questions about Russian Federation law.",
+    "source": "https://urfu.ru/ru/students/leisure/student-union/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "legal-tax-money"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/RU/volgograd-state-technical-university.toml",
+  "name": "Volgograd State Technical University",
+  "country": "RU",
+  "website": "http://www.vstu.ru/",
+  "offers": [
+   {
+    "name": "Sanatorium voucher (санаторий-профилакторий)",
+    "category": "health",
+    "summary": "One free voucher a year to the university's sanatorium-profilactorium (health resort).",
+    "who": "Students (per the student union page)",
+    "how": "Ask the student union committee (room 147, GUK building).",
+    "limits": "Once per calendar year.",
+    "source": "https://www.vstu.ru/student/pom/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "Trip to university camp (СОЛ Tumak / UTL Sakharny)",
+    "category": "other",
+    "summary": "Free trip to one of the university's camps, SOL Tumak or UTL Sakharny, once a year.",
+    "who": "Students (per the student union page)",
+    "how": "Ask the student union committee (room 147, GUK building).",
+    "limits": "Once per calendar year.",
+    "source": "https://www.vstu.ru/student/pom/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/SA/alfaisal-university.toml",
   "name": "Alfaisal University",
   "country": "SA",
@@ -31365,6 +32824,64 @@
     },
     "groups": [
      "writing-languages-humanities",
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/SC/university-of-seychelles-american-institute-of-medicine.toml",
+  "name": "University of Seychelles - American Institute of Medicine",
+  "country": "SC",
+  "website": "http://www.usaim.edu/",
+  "offers": [
+   {
+    "name": "Student health clinic (medical care)",
+    "category": "health",
+    "summary": "On-campus Student Health Clinic giving every enrolled student free medical care.",
+    "who": "Every enrolled student",
+    "how": "Use the USAIM Student Health Clinic on campus.",
+    "limits": "On-call physician coverage 24/7 during the academic year.",
+    "source": "http://www.usaim.edu/campus-life",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "Confidential mental-health counseling",
+    "category": "health",
+    "summary": "Confidential counseling from licensed mental-health counselors, free for students.",
+    "who": "Enrolled students",
+    "source": "http://www.usaim.edu/campus-life",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "Year-round wellness program",
+    "category": "health",
+    "summary": "Free year-round wellness program led by the Office of Student Affairs, with mindfulness, yoga and resilience workshops.",
+    "who": "Enrolled students",
+    "source": "http://www.usaim.edu/campus-life",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
      "health"
     ]
    }
@@ -31811,6 +33328,30 @@
     },
     "groups": [
      "fun-culture"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/SY/ittihad-private-university.toml",
+  "name": "Ittihad Private University",
+  "country": "SY",
+  "website": "http://www.ipu.edu.sy/",
+  "offers": [
+   {
+    "name": "On-campus medical clinic (العيادة الطبية)",
+    "category": "health",
+    "summary": "University clinic with a doctor on duty around the clock to treat emergencies, and medicine given free.",
+    "who": "University students",
+    "source": "https://www.ipu.edu.sy/?page=category&category_id=29&lang=ar",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -32426,6 +33967,50 @@
     },
     "groups": [
      "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/UG/kampala-international-university.toml",
+  "name": "Kampala International University",
+  "country": "UG",
+  "website": "http://www.kiu.ac.ug/",
+  "offers": [
+   {
+    "name": "University medical clinic",
+    "category": "health",
+    "summary": "A free university clinic gives outpatient care for common illnesses and minor injuries.",
+    "who": "Students",
+    "how": "Visit the student health clinic on campus",
+    "limits": "Outpatient care for acute, minor conditions; not for advanced imaging or reconstructive surgery",
+    "source": "https://kiu.ac.ug/students/student-health",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "Trainings: workshops and seminars (counselling)",
+    "category": "learning",
+    "summary": "Free workshops and seminars run through the student counselling service.",
+    "who": "Students",
+    "how": "Through the counselling service",
+    "source": "https://kiu.ac.ug/students/counselling",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "help-with-classes",
+     "health"
     ]
    }
   ]
@@ -97469,7 +99054,7 @@
     ]
    },
    {
-    "name": "Microsoft 365",
+    "name": "Microsoft Office Specialist certification",
     "category": "career",
     "summary": "Free Microsoft Office Specialist (MOS) certification testing for students, paid for by a campus-funded one-year license. Normally each test costs $125.",
     "who": "TCC students",
@@ -119143,6 +120728,79 @@
   ]
  },
  {
+  "file": "schools/XK/universum-international-college.toml",
+  "name": "Universum International College",
+  "country": "XK",
+  "website": "http://www.universum-ks.org/",
+  "offers": [
+   {
+    "name": "Wellbeing counselling",
+    "category": "health",
+    "summary": "Free wellbeing counselling with the university psychologist, with extra sessions for students who need more support.",
+    "who": "Students",
+    "source": "https://www.universum-ks.org/en/student-life",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "Campus libraries",
+    "category": "library",
+    "summary": "Three campus libraries with over 20,000 titles from local and international authors, plus digital library access.",
+    "who": "All UNI students",
+    "limits": "Open daily, 08:30 - 19:00",
+    "source": "https://www.universum-ks.org/en/student-life",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "books-library"
+    ]
+   },
+   {
+    "name": "Hourly campus transport",
+    "category": "transport",
+    "summary": "Free shuttle that runs every hour from Prishtina (Flag Roundabout) to campus and back.",
+    "who": "Students",
+    "source": "https://www.universum-ks.org/en/student-life",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "getting-around"
+    ]
+   },
+   {
+    "name": "Azure for Education",
+    "category": "cloud",
+    "summary": "Cloud-based Microsoft software access with free tools, databases, programs and technical services.",
+    "who": "Students",
+    "source": "https://www.universum-ks.org/en/student-life",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "computing"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/ZA/north-west-university.toml",
   "name": "North-West University",
   "country": "ZA",
@@ -119312,6 +120970,32 @@
     "how": "Search for ICAS On-the-Go in the Google Play Store or Apple App Store, download it and register with the Wits company code.",
     "limits": "Needs network coverage. Available in South Africa.",
     "source": "https://www.wits.ac.za/ccdu/contact-us/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/ZW/university-of-zimbabwe.toml",
+  "name": "University of Zimbabwe",
+  "country": "ZW",
+  "website": "http://www.uz.ac.zw/",
+  "offers": [
+   {
+    "name": "Counselling and advisory services",
+    "category": "health",
+    "summary": "Free, confidential counselling and advisory help for all students from the Department of Counselling.",
+    "who": "All students",
+    "how": "Contact the Department of Counselling and Advisory Services.",
+    "limits": "Counselling is confidential.",
+    "source": "https://www.uz.ac.zw/index.php/current-students/student-affairs/counseling-and-advisory-services",
     "checked": "2026-12-31",
     "found_by": "script",
     "link": {

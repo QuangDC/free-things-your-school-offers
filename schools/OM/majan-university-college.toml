@@ -1,0 +1,13 @@
+name = "Majan University College"
+country = "OM"
+website = "http://www.majancollege.edu.om/"
+
+[[offers]]
+name = "Transport (النقل المجاني)"
+category = "transport"
+summary = "Students registered in college housing get free transport to and from the college."
+who = "Students registered in college housing"
+how = "Register for college housing"
+source = "https://majancollege.edu.om/ar/students-ar/student-support-ar/student-services-and-guidance-department-ar"
+checked = 2026-12-31
+found_by = "script"

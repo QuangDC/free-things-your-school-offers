@@ -1,0 +1,12 @@
+name = "Georgian Technical University"
+country = "GE"
+website = "http://www.gtu.edu.ge/"
+
+[[offers]]
+name = "Student psychological counselling"
+category = "health"
+summary = "Free individual psychological support for students at the GTU Student Psychological Counseling Center, running since 2023."
+who = "GTU students"
+source = "https://www.gtu.edu.ge/en/research/scientific-research-centers/self-funded/it-konsaltingis-sametsniero-kvlevis-tsentri/"
+checked = 2026-12-31
+found_by = "script"

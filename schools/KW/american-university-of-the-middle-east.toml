@@ -1,0 +1,13 @@
+name = "American University of the Middle East"
+country = "KW"
+website = "http://www.aum.edu.kw/"
+
+[[offers]]
+name = "Tutoring Center"
+category = "learning"
+summary = "Free one-to-one and group academic tutoring for enrolled AUM students, on drop-in or by appointment."
+who = "Currently enrolled AUM students"
+how = "Drop in or book an appointment at the Tutoring Center"
+source = "https://integration.aum.edu.kw/"
+checked = 2026-12-31
+found_by = "script"

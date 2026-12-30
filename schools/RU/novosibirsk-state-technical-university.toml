@@ -1,0 +1,14 @@
+name = "Novosibirsk State Technical University"
+country = "RU"
+website = "http://www.nstu.ru/"
+
+[[offers]]
+name = "Basic library services (библиотечно-информационные услуги)"
+category = "library"
+summary = "Free basic library and information services at the NSTU scientific library, including reading room and loans."
+who = "NSTU students, master's and PhD students"
+how = "Register with your campus card or the YOUR NETI app"
+limits = "Some extra library services are paid, per the price list"
+source = "https://library.nstu.ru/for-readers/rules-of-use-of-scientific-library/"
+checked = 2026-12-31
+found_by = "script"

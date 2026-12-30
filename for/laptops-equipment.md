@@ -3,7 +3,7 @@
 
 **Good for:** When yours breaks, or you never had one.
 
-662 offers · 541 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+663 offers · 542 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## United States · 450 schools
 
@@ -571,6 +571,10 @@
 - **Nagoya Institute of Technology**: [Loan of assistive devices (Roger NeckLoop)](https://www.nitech.ac.jp/campus/counsel/all_rental.html) 🤖
 - **Nagoya University of Commerce and Business**: [MacBook Neo](https://www.nucba.ac.jp/it/it.html) 🤖
 - **Tottori University of Environmental Studies**: [Replacement laptop loan (学生用代替パソコン)](http://www.kankyo-u.ac.jp/about/media/) 🤖
+
+## Russia · 1 school
+
+- **Tomsk State University**: [Laptop loan (Выдача ноутбуков)](https://www.lib.tsu.ru/ru/servis) 🤖
 
 ## Vietnam · 1 school
 

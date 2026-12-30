@@ -1,0 +1,23 @@
+name = "Ulyanovsk Institute of Civil Aviation"
+country = "RU"
+website = "http://www.uvauga.ru/"
+
+[[offers]]
+name = "Meals for orphan cadets (бесплатным питанием)"
+category = "food"
+summary = "Free meals for orphan cadets who study full-time on the federal budget."
+who = "Orphan cadets funded by the federal budget (full-time)"
+limits = "The student may choose a cash compensation instead."
+source = "https://uvauga.ru/2137-lgotysirotam"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Clothing kit for orphan cadets (комплект одежды)"
+category = "other"
+summary = "Free set of clothing, shoes and soft kit (linen and bedding) for orphan cadets."
+who = "Orphan cadets funded by the federal budget (full-time)"
+limits = "The student may choose a cash compensation instead."
+source = "https://uvauga.ru/2137-lgotysirotam"
+checked = 2026-12-31
+found_by = "script"

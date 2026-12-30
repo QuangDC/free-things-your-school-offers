@@ -1,0 +1,13 @@
+name = "Kingdom University"
+country = "BH"
+website = "http://www.ku.edu.bh/"
+
+[[offers]]
+name = "Oracle Academy"
+category = "learning"
+summary = "Oracle technology learning content that the academy provides free of charge to the university's members, for its students."
+who = "Students of Kingdom University"
+how = "Through the university's Oracle Academy membership."
+source = "https://www.ku.edu.bh/college-of-information-technology/"
+checked = 2026-12-31
+found_by = "script"

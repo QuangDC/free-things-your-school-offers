@@ -1,0 +1,14 @@
+name = "Belgorod State Technological University"
+country = "RU"
+website = "http://www.bstu.ru/"
+
+[[offers]]
+name = "Network e-library (Сетевая электронная библиотека)"
+category = "library"
+summary = "Free access to scientific and textbook literature published by the partner technical universities, through the Lan e-library system."
+who = "Students, postgraduates and teachers"
+how = "Register in the Lan e-library system; direct access is in the student personal account"
+limits = "Registration in the Lan system is required"
+source = "https://ntb.bstu.ru/jirbis2/"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,14 @@
+name = "Kaliningrad State Technical University"
+country = "RU"
+website = "https://klgtu.ru/"
+
+[[offers]]
+name = "E-book library (Университетская библиотека онлайн)"
+category = "library"
+summary = "Online library of textbooks, e-books, interactive content and e-courses. Students get free unlimited remote access."
+who = "Students and staff"
+how = "Register yourself from any computer on the university network."
+limits = "Access is through the organisation's annual subscription; after registration it also works from home devices."
+source = "https://klgtu.ru/library/elib/ebs/"
+checked = 2026-12-31
+found_by = "script"

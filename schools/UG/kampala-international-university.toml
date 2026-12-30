@@ -1,0 +1,24 @@
+name = "Kampala International University"
+country = "UG"
+website = "http://www.kiu.ac.ug/"
+
+[[offers]]
+name = "University medical clinic"
+category = "health"
+summary = "A free university clinic gives outpatient care for common illnesses and minor injuries."
+who = "Students"
+how = "Visit the student health clinic on campus"
+limits = "Outpatient care for acute, minor conditions; not for advanced imaging or reconstructive surgery"
+source = "https://kiu.ac.ug/students/student-health"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Trainings: workshops and seminars (counselling)"
+category = "learning"
+summary = "Free workshops and seminars run through the student counselling service."
+who = "Students"
+how = "Through the counselling service"
+source = "https://kiu.ac.ug/students/counselling"
+checked = 2026-12-31
+found_by = "script"

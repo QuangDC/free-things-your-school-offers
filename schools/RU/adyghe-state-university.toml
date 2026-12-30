@@ -1,0 +1,55 @@
+name = "Adyghe State University"
+country = "RU"
+website = "http://www.adygnet.ru/"
+
+[[offers]]
+name = "Legal help (бесплатная юридическая помощь)"
+category = "other"
+summary = "Free legal advice for students from the Legal Clinic of the Institute of Law at Adyghe State University (AGU)."
+who = "Students (bachelor, specialist, master, postgraduate) and staff"
+how = "Visit the Legal Clinic of the AGU Institute of Law in Maikop during its office hours"
+limits = "Office hours: Mon, Wed, Thu 15:00-18:00"
+source = "https://adygnet.ru/students/edinoe-okno-po-podderzhke-molodykh-semey.php"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Social help (бесплатная социальная помощь)"
+category = "other"
+summary = "Free social support for students, run by the AGU social issues and careers office."
+who = "Students (bachelor, specialist, master) and staff"
+how = "Go to the social issues office, room 245, Pervomayskaya 208, Maikop"
+source = "https://adygnet.ru/students/edinoe-okno-po-podderzhke-molodykh-semey.php"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Psychological help (психологическая помощь)"
+category = "health"
+summary = "Free psychological counselling at the AGU Centre for Socio-Psychological Problems."
+who = "Students and staff of AGU"
+how = "Book through the Centre for Socio-Psychological Problems (phone number on the support page)"
+source = "https://www.adygnet.ru/zhizn-v-agu/sotsialnaya-podderzhka-studentov/psikhologicheskaya-podderzhka/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Yearly trip home (проезд к месту жительства)"
+category = "transport"
+summary = "Once a year, a free trip to the home address and back for orphan students and students who lost their parents."
+who = "Orphan students and students who lost one or both parents"
+how = "Apply through the university's social support office"
+source = "https://www.adygnet.ru/zhizn-v-agu/sotsialnaya-podderzhka-studentov/polnoe-gosudarstvennoe-obespechenie-studentov-iz-chisla-detey-sirot-i-detey-ostavshikhsya-bez-popech/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Museum and KVN tickets (профсоюз студентов)"
+category = "culture"
+summary = "Student union members get free city museum tickets and KVN tickets."
+who = "Members of the AGU student trade union"
+how = "Join the AGU student union (ППОС АГУ)"
+limits = "Only for union members"
+source = "https://www.adygnet.ru/zhizn-v-agu/studencheskie-obedineniya-i-podrazdeleniya/profsoyuznaya-organizatsiya-studentov/"
+checked = 2026-12-31
+found_by = "script"

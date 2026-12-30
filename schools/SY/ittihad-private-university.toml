@@ -1,0 +1,12 @@
+name = "Ittihad Private University"
+country = "SY"
+website = "http://www.ipu.edu.sy/"
+
+[[offers]]
+name = "On-campus medical clinic (العيادة الطبية)"
+category = "health"
+summary = "University clinic with a doctor on duty around the clock to treat emergencies, and medicine given free."
+who = "University students"
+source = "https://www.ipu.edu.sy/?page=category&category_id=29&lang=ar"
+checked = 2026-12-31
+found_by = "script"

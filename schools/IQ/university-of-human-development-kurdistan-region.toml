@@ -1,0 +1,13 @@
+name = "University of Human Development (Kurdistan Region)"
+country = "IQ"
+website = "http://www.uhd.edu.iq/"
+
+[[offers]]
+name = "JSTOR"
+category = "library"
+summary = "One of the world's biggest digital libraries of journals and books. Students can get free access through a university account."
+who = "Students, teachers and researchers"
+how = "Open an account through the university's website."
+source = "https://www.uhd.edu.iq/Library"
+checked = 2026-12-31
+found_by = "script"

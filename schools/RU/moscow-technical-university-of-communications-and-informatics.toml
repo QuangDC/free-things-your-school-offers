@@ -1,0 +1,12 @@
+name = "Moscow Technical University of Communications and Informatics"
+country = "RU"
+website = "http://www.mtuci.ru/"
+
+[[offers]]
+name = "Museum visits (бесплатного посещения музеев)"
+category = "culture"
+summary = "Students of main professional education programmes can visit museums for free under a Culture Ministry order."
+who = "Students of main professional education programmes"
+source = "https://mtuci.ru/students/"
+checked = 2026-12-31
+found_by = "script"

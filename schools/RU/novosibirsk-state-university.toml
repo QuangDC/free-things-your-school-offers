@@ -1,0 +1,14 @@
+name = "Novosibirsk State University"
+country = "RU"
+website = "https://www.nsu.ru/"
+
+[[offers]]
+name = "Psychological counselling (Психологические консультации)"
+category = "health"
+summary = "Free one-to-one consultations with university psychologists on study, adaptation, relationships or any personal concern."
+who = "Students (bachelor, specialist, master), postgraduates"
+how = "Sign up for a consultation using the form on the university psychological support page"
+limits = "Confidential, except where life or health is at risk"
+source = "https://www.nsu.ru/n/life/psikhologicheskaya-podderzhka.php"
+checked = 2026-12-31
+found_by = "script"

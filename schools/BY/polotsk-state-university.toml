@@ -1,0 +1,14 @@
+name = "Polotsk State University"
+country = "BY"
+website = "http://www.psu.by/"
+
+[[offers]]
+name = "Google cloud account (облачный сервис Google)"
+category = "cloud"
+summary = "Free student account with the Google cloud service and Google Classroom during studies."
+who = "Students during their studies"
+how = "Account is created automatically; first-years find it in the Abiturient system"
+limits = "Only while studying at PSU"
+source = "https://www.psu.by/ru/studentam/uchebnye-akkaunty-studentov"
+checked = 2026-12-31
+found_by = "script"

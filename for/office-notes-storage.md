@@ -3,7 +3,7 @@
 
 **Good for:** Writing essays, making slides, keeping files safe. Useful in every field.
 
-984 offers · 871 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+988 offers · 873 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -503,7 +503,7 @@
 - **SUNY Westchester Community College**: [Microsoft 365](https://www.sunywcc.edu/about/offices-resources/information-technology/it-student-services/student-email-office-365/) 🤖
 - **Sussex County Community College**: [Microsoft 365](https://sussex.edu/current-students/canvas-online-learning/) 🤖
 - **Sweet Briar College**: [Microsoft 365](https://www.sbc.edu/technology-services/resources/) 🤖
-- **Tacoma Community College**: [Microsoft 365](https://www.tacomacc.edu/about/newsroom/_summer2025_spring2026/mos-certification) 🤖
+- **Tacoma Community College**: [Microsoft Office Specialist certification](https://www.tacomacc.edu/about/newsroom/_summer2025_spring2026/mos-certification) 🤖
 - **Tarleton State University**: [Microsoft 365](https://www.tarleton.edu/technology/email/) 🤖
 - **Tarrant County College**: [Microsoft 365](https://libguides.tccd.edu/studentsupport/computers) 🤖
 - **Technical College of the Lowcountry**: [Microsoft 365](https://www.tcl.edu/campus-life/social/student-email/) 🤖
@@ -719,7 +719,7 @@
 - **University of Northampton**: [Microsoft 365](https://www.northampton.ac.uk/student-life/new-students/welcome-packs/) 🤖
 - **University of Nottingham**: [First Microsoft certification exam attempt](https://www.nottingham.ac.uk/library/studying/digital/)
 - **University of Plymouth**: [Microsoft 365](https://www.plymouth.ac.uk/student-life/cost-of-living) 🤖
-- **University of Salford**: [Microsoft 365](https://www.salford.ac.uk/library/skills-for-learning/it-skills/microsoft-office-specialist) 🤖
+- **University of Salford**: [Microsoft Office Specialist certification](https://www.salford.ac.uk/library/skills-for-learning/it-skills/microsoft-office-specialist) 🤖
 - **University of Southampton**: [Microsoft 365](https://www.southampton.ac.uk/isolutions/office365/index.page) 🤖
 - **University of St. Andrews**: [Microsoft 365](https://www.st-andrews.ac.uk/guides/download-microsoft-apps/) 🤖
 - **University of Staffordshire**: [Microsoft 365](https://www.staffs.ac.uk/student-life/student-support/academic-support) 🤖
@@ -740,6 +740,11 @@
 ## Austria · 1 school
 
 - **IMC University of Applied Sciences Krems**: [Microsoft 365](https://www.imc.ac.at/en/services/services-for-students/it-services/) 🤖, [Microsoft Windows](https://www.imc.ac.at/en/services/services-for-students/it-services/) 🤖, [Cloud storage (1 TB)](https://www.imc.ac.at/en/services/services-for-students/it-services/) 🤖
+
+## Bahrain · 2 schools
+
+- **Gulf University**: [Microsoft 365](https://www.gulfuniversity.net/supporting-units/information-technology) 🤖, [OneDrive personal storage (5 TB)](https://www.gulfuniversity.net/supporting-units/information-technology) 🤖
+- **University of Bahrain**: [Microsoft 365](https://www.uob.edu.bh/students/current-students/uob-it-resources/) 🤖, [OneDrive](https://www.uob.edu.bh/students/current-students/uob-it-resources/) 🤖
 
 ## Belgium · 3 schools
 

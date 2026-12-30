@@ -3,7 +3,7 @@
 
 **Good for:** Textbooks, articles and databases you would otherwise pay for.
 
-90 offers · 83 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+101 offers · 94 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## United States · 12 schools
 
@@ -33,6 +33,10 @@
 - **Universidad Nacional de Río Cuarto**: [Library database searches (consulta a bases de datos)](https://www.juanfilloy.bib.unrc.edu.ar/servicios) 🤖
 - **Universidad Nacional de Río Negro**: [Library membership and services (Bibliotecas)](https://www.unrn.edu.ar/section/59/bibliotecas.html) 🤖
 
+## Belarus · 1 school
+
+- **Belarusian State Academy of Music**: [Textbooks and study guides (Учебники и учебные пособия)](https://bgam.by/molodezhnaya-politika/sotsialnaya-podderzhka/) 🤖
+
 ## Belgium · 1 school
 
 - **Hogeschool Gent**: [Library book loans (Lenen van werken)](https://www.hogent.be/student/bibliotheken/bibliotheekreglement/) 🤖, [Interlibrary loan (Interbibliothecair leenverkeer)](https://www.hogent.be/student/bibliotheken/bibliotheekreglement/) 🤖
@@ -51,6 +55,10 @@
 ## Cambodia · 1 school
 
 - **Royal University of Phnom Penh**: [RUPP library service (no annual fee)](https://www.rupp.edu.kh/office-and-center/center/library_service) 🤖
+
+## Cameroon · 1 school
+
+- **Université de Yaoundé I**: [ScienceDirect](https://uy1.uninet.cm/lacces-a-sciencedirect-dorenavant-gratis-pour-etudiants-et-enseignants-de-luyi/) 🤖
 
 ## Canada · 2 schools
 
@@ -93,6 +101,14 @@
 - **Universitas Muhammadiyah Makassar**: [Digital library access (perpustakaan digital)](https://kemahasiswaan.unismuh.ac.id) 🤖
 - **Universitas Muslim Indonesia**: [Subscribed journal access (Portal Akses Jurnal Langganan)](https://umi.ac.id/lembaga/perpustakaan-utsman-bin-affan) 🤖
 
+## Iran · 1 school
+
+- **Fasa University of Medical Sciences**: [Scientific databases via Digital Library Portal](https://en.fums.ac.ir) 🤖
+
+## Iraq · 1 school
+
+- **University of Human Development (Kurdistan Region)**: [JSTOR](https://www.uhd.edu.iq/Library) 🤖
+
 ## Italy · 1 school
 
 - **University of Italian Studies for Foreigners of Siena**: [Interlibrary loan (Prestito interbibliotecario)](https://www.unistrasi.it/1/109/299/Biblioteca_di_Ateneo.htm) 🤖
@@ -107,6 +123,10 @@
 - **Kyoto Prefectural University of Medicine**: [Book loans from Kyoto public libraries](https://www.kpu-m.ac.jp/k/library/webservice/k-libnet.html) 🤖
 - **Meiji University**: [Kanagawa university shared library pass (共通閲覧証)](https://www.meiji.ac.jp/library/use/otherlibraries.html) 🤖
 - **Naragakuen University**: [Loans from Nara Prefectural Library](https://www.naragakuen-u.jp/campus/library/guide.html) 🤖
+
+## Kosovo · 1 school
+
+- **Universum International College**: [Campus libraries](https://www.universum-ks.org/en/student-life) 🤖
 
 ## Lithuania · 2 schools
 
@@ -142,6 +162,15 @@
 - **Transilvania University of Brasov**: [Library card](https://unitbv.ro/en/library) 🤖
 - **University of Oradea**: [Library card](https://www.uoradea.ro/en/library/services-and-fees/) 🤖
 - **University of Petrosani**: [Scientific databases (bazele de date științifice)](https://ghidul-studentului.upet.ro/) 🤖, [Library card (permis de bibliotecă gratuit)](https://ghidul-studentului.upet.ro/) 🤖
+
+## Russia · 6 schools
+
+- **Belgorod State Technological University**: [Network e-library (Сетевая электронная библиотека)](https://ntb.bstu.ru/jirbis2/) 🤖
+- **Gnesin Russian Academy of Music**: [E-library systems: Lan, Yurait, Univ. Library (ЭБС)](https://gnesin-academy.ru/sveden/struct/library/) 🤖
+- **Kaliningrad State Technical University**: [E-book library (Университетская библиотека онлайн)](https://klgtu.ru/library/elib/ebs/) 🤖
+- **Northern (Arctic) Federal University**: [Basic library services (библиотечно-информационные услуги)](https://narfu.ru/agtu/www.agtu.ru/30d2f0888a37666c81b0997849fccedcpravila_polbzovaniya_bibliotekoy.html) 🤖
+- **Novosibirsk State Technical University**: [Basic library services (библиотечно-информационные услуги)](https://library.nstu.ru/for-readers/rules-of-use-of-scientific-library/) 🤖
+- **Tomsk State University**: [Basic library services (Основные библиотечные услуги)](https://www.lib.tsu.ru/ru/servis) 🤖
 
 ## Taiwan · 1 school
 

@@ -1,0 +1,13 @@
+name = "Irkutsk National Research Technical University"
+country = "RU"
+website = "https://www.istu.edu/"
+
+[[offers]]
+name = "Software for home use (Программное обеспечение студентам)"
+category = "software"
+summary = "Students can install university-licensed software on home computers at no cost."
+who = "Students"
+how = "Ask the IT department for the licensed software list"
+source = "https://www.istu.edu/deyatelnost/it/ui/pps/studentam"
+checked = 2026-12-31
+found_by = "script"

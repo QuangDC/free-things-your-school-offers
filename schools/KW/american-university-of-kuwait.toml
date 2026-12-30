@@ -1,0 +1,24 @@
+name = "American University of Kuwait"
+country = "KW"
+website = "http://www.auk.edu.kw/"
+
+[[offers]]
+name = "Photocopying and printing balance"
+category = "printing"
+summary = "Each student gets a free balance for printing, copying and scanning in the AUK library each semester."
+who = "Students"
+how = "Generate a pin code with your AUK login, then use any library copier or printer"
+limits = "250 pages each fall and spring semester, 100 in summer; unused balance resets each semester"
+source = "https://www.auk.edu.kw/academics/library/services"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Career guidance"
+category = "career"
+summary = "Free career guidance from the Alumni Affairs and Career Development office, including meetings with career coordinators."
+who = "AUK students and alumni"
+how = "Request a meeting with the career coordinators"
+source = "https://www.auk.edu.kw/academics/student-resources"
+checked = 2026-12-31
+found_by = "script"

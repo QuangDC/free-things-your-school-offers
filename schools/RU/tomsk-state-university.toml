@@ -1,0 +1,25 @@
+name = "Tomsk State University"
+country = "RU"
+website = "http://www.tsu.ru/"
+
+[[offers]]
+name = "Basic library services (Основные библиотечные услуги)"
+category = "library"
+summary = "The TSU Scientific Library provides basic library services free of charge to students, postgraduates and teachers."
+who = "Students, postgraduates and teachers of TSU"
+how = "Contact the library; contacts are listed on its services page"
+limits = "Some services require a TSU library card"
+source = "https://www.lib.tsu.ru/ru/servis"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Laptop loan (Выдача ноутбуков)"
+category = "hardware"
+summary = "Laptops can be borrowed free of charge to work in the English reading room of the TSU library."
+who = "Library users with a TSU library card"
+how = "Ask the librarian at the International Resource Centre on weekdays, 9:00-18:30, showing photo ID"
+limits = "For use inside the library only; free for up to 2 hours a day"
+source = "https://www.lib.tsu.ru/ru/servis"
+checked = 2026-12-31
+found_by = "script"

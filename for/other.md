@@ -3,7 +3,7 @@
 
 **Good for:** Wi-Fi, laundry, child care and other things that fit nowhere else.
 
-253 offers · 182 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+260 offers · 189 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## United States · 93 schools
 
@@ -141,6 +141,10 @@
 
 - **Medizinische Universität Wien**: [Think-cell](https://www.meduniwien.ac.at/web/studierende/service-center/it-services-fuer-studierende/softwarebestellung/) 🤖, [Eye-Able](https://www.meduniwien.ac.at/web/studierende/service-center/it-services-fuer-studierende/softwarebestellung/) 🤖
 
+## Belarus · 1 school
+
+- **Polotsk State University**: [Google cloud account (облачный сервис Google)](https://www.psu.by/ru/studentam/uchebnye-akkaunty-studentov) 🤖
+
 ## Belgium · 2 schools
 
 - **Hogeschool Gent**: [Windows 11 Education](https://www.hogent.be/helpdesk/) 🤖
@@ -241,10 +245,22 @@
 - **Open Polytechnic**: [Helperbird assistive technology browser tool](https://www.openpolytechnic.ac.nz/current-students/open-polytechnic-online/assistive-technology-tools/) 🤖
 - **University of Auckland**: [Google Workspace](https://www.auckland.ac.nz/en/students/digital-tools-support/software-storage/software-applications-students.html) 🤖
 
+## Oman · 1 school
+
+- **Dhofar University**: [Accommodation for male students with disabilities](https://www.du.edu.om/campus-life-in-du/) 🤖
+
 ## Romania · 2 schools
 
 - **Technical University of Iasi**: [Windows](https://dicd.tuiasi.ro/ro/) 🤖
 - **University of Oradea**: [Individual study cabinets](https://www.uoradea.ro/en/library/services-and-fees/) 🤖
+
+## Russia · 5 schools
+
+- **Adyghe State University**: [Social help (бесплатная социальная помощь)](https://adygnet.ru/students/edinoe-okno-po-podderzhke-molodykh-semey.php) 🤖
+- **Irkutsk National Research Technical University**: [Software for home use (Программное обеспечение студентам)](https://www.istu.edu/deyatelnost/it/ui/pps/studentam) 🤖
+- **Togliatti State University**: [Pool and bowling passes (абонементы в бассейн и боулинг)](https://www.tltsu.ru/life-outside-of-school/profkom) 🤖
+- **Ulyanovsk Institute of Civil Aviation**: [Clothing kit for orphan cadets (комплект одежды)](https://uvauga.ru/2137-lgotysirotam) 🤖
+- **Volgograd State Technical University**: [Trip to university camp (СОЛ Tumak / UTL Sakharny)](https://www.vstu.ru/student/pom/) 🤖
 
 ## Serbia · 1 school
 

@@ -1,0 +1,14 @@
+name = "Togliatti State University"
+country = "RU"
+website = "http://www.tltsu.ru/"
+
+[[offers]]
+name = "Pool and bowling passes (абонементы в бассейн и боулинг)"
+category = "other"
+summary = "Free pool and bowling passes given in turn to members of the student trade union (profkom)."
+who = "Members of the student trade union (profkom)"
+how = "Join the student trade union and queue for a pass"
+limits = "First come, first served in a queue"
+source = "https://www.tltsu.ru/life-outside-of-school/profkom"
+checked = 2026-12-31
+found_by = "script"

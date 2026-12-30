@@ -3,7 +3,7 @@
 
 **Good for:** Paper pages, posters and 3D prints.
 
-175 offers · 173 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+176 offers · 174 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## United States · 134 schools
 
@@ -191,6 +191,10 @@
 
 - **Kyoto Notre Dame University**: [Printing service (印刷サービス)](https://www.notredame.ac.jp/education/technology/dx/) 🤖
 - **Wako University**: [Copies for note-taking (ノートテイク)](https://www.wako.ac.jp/campuslife/barrier-free/study.html) 🤖
+
+## Kuwait · 1 school
+
+- **American University of Kuwait**: [Photocopying and printing balance](https://www.auk.edu.kw/academics/library/services) 🤖
 
 ## Lithuania · 2 schools
 

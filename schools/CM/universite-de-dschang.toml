@@ -1,0 +1,25 @@
+name = "Université de Dschang"
+country = "CM"
+website = "http://www.univ-dschang.org/"
+
+[[offers]]
+name = "Clinic visits (Consultations gratuites)"
+category = "health"
+summary = "Students can see doctors at the university Medical-Social Centre (CMS) for free."
+who = "Students who have paid fees and health insurance"
+how = "Bring fee receipts and student card to the CMS"
+limits = "Only after fees are paid; student card is needed"
+source = "https://www.univ-dschang.org/assurance-maladie/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Clinic medicines (Médicaments disponibles)"
+category = "health"
+summary = "Needed medicines are given free at the university Medical-Social Centre (CMS)."
+who = "Students who have paid fees and health insurance"
+how = "Bring fee receipts and student card to the CMS"
+limits = "If a medicine is not in stock at the CMS, get a proforma invoice for a pharmacy"
+source = "https://www.univ-dschang.org/assurance-maladie/"
+checked = 2026-12-31
+found_by = "script"

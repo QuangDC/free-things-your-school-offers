@@ -1,0 +1,32 @@
+name = "University of Seychelles - American Institute of Medicine"
+country = "SC"
+website = "http://www.usaim.edu/"
+
+[[offers]]
+name = "Student health clinic (medical care)"
+category = "health"
+summary = "On-campus Student Health Clinic giving every enrolled student free medical care."
+who = "Every enrolled student"
+how = "Use the USAIM Student Health Clinic on campus."
+limits = "On-call physician coverage 24/7 during the academic year."
+source = "http://www.usaim.edu/campus-life"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Confidential mental-health counseling"
+category = "health"
+summary = "Confidential counseling from licensed mental-health counselors, free for students."
+who = "Enrolled students"
+source = "http://www.usaim.edu/campus-life"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Year-round wellness program"
+category = "health"
+summary = "Free year-round wellness program led by the Office of Student Affairs, with mindfulness, yoga and resilience workshops."
+who = "Enrolled students"
+source = "http://www.usaim.edu/campus-life"
+checked = 2026-12-31
+found_by = "script"
