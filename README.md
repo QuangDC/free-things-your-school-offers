@@ -46,7 +46,7 @@ Open to students of any eligible school, once you prove you study there.
 
 Details for each one are under its field below.
 
-### Computing and IT · 66
+### Computing and IT · 68
 
 - **[.TECH domain](https://education.github.com/pack)**: A web address ending in .tech. Free for 1 year. Join the GitHub Student Developer Pack, then claim it on the pack page. *For: Students with the GitHub Student Developer Pack.* Checked 2026-12-30 ✅
 - **[1Password for students](https://1password.com/developers/students)**: Password manager with developer tools for SSH keys and secrets. Free for two years, and can be redeemed only once. Sign in with GitHub on 1Password's student page. *For: Verified post-secondary students.* Checked 2026-12-30 ✅
@@ -91,6 +91,8 @@ Details for each one are under its field below.
 - **[LocalStack Student Plan](https://www.localstack.cloud/localstack-for-students)**: Emulator that runs AWS services on your own laptop, plus 1,000 monthly CI credits. Needs an active Student Developer Pack membership. Link your GitHub account from the LocalStack for Students page. *For: Students in the GitHub Student Developer Pack.* Checked 2026-12-30 ✅
 - **[Master.dev (formerly linked as Frontend Masters) student access](https://master.dev/welcome/github-student-developers/)**: Video courses on front-end and web development. Free for 6 months only. Register or log in on the Master.dev GitHub student page; no credit card is needed. *For: Students in the GitHub Student Developer Pack.* Also for: Help with classes. Checked 2026-12-30 ✅
 - **[MongoDB for Students](https://www.mongodb.com/students)**: 50 US dollars of Atlas database credit and a free MongoDB certification exam. The free exam requires finishing all courses in a certification learning path. Sign in with GitHub at mongodb.com/students. *For: Students in the GitHub Student Developer Pack.* Checked 2026-12-30 ✅
+- **[Name.com domain](https://education.github.com/pack)**: A web address of your own, such as .dev, .app, .live or .studio. One domain from a chosen set of endings. Join the GitHub Student Developer Pack, then claim it on the pack page. *For: Students with the GitHub Student Developer Pack.* Checked 2026-12-30 ✅
+- **[Namecheap .me domain](https://education.github.com/pack)**: A .me web address with an SSL certificate, good for a portfolio. Free for 1 year. Join the GitHub Student Developer Pack, then claim it on the pack page. *For: Students with the GitHub Student Developer Pack.* Checked 2026-12-30 ✅
 - **[Neve WordPress theme](https://education.github.com/pack)**: A ready-made design for a WordPress website. Agency version, free for 1 year. Join the GitHub Student Developer Pack, then claim it on the pack page. *For: Students with the GitHub Student Developer Pack.* Also for: Design, art, film and media. Checked 2026-12-30 ✅
 - **[New Relic](https://education.github.com/pack)**: Watch how your app or server is running. While you are a student. Join the GitHub Student Developer Pack, then claim it on the pack page. *For: Students with the GitHub Student Developer Pack.* Checked 2026-12-30 ✅
 - **[Pageclip](https://education.github.com/pack)**: Receive form entries from a simple website. Basic plan, while you are a student. Join the GitHub Student Developer Pack, then claim it on the pack page. *For: Students with the GitHub Student Developer Pack.* Checked 2026-12-30 ✅
@@ -158,18 +160,13 @@ Details for each one are under its field below.
 
 - **[YNAB for college students](https://www.ynab.com/college)**: Plan your budget and follow what you spend. Free for 1 year. Send proof that you are enrolled, such as a student ID card. *For: College and university students.* Checked 2026-12-30 ✅
 
-### Everything else · 2
-
-- **[Name.com domain](https://education.github.com/pack)**: A web address of your own, such as .dev, .app, .live or .studio. One domain from a chosen set of endings. Join the GitHub Student Developer Pack, then claim it on the pack page. *For: Students with the GitHub Student Developer Pack.* Checked 2026-12-30 ✅
-- **[Namecheap .me domain](https://education.github.com/pack)**: A .me web address with an SSL certificate, good for a portfolio. Free for 1 year. Join the GitHub Student Developer Pack, then claim it on the pack page. *For: Students with the GitHub Student Developer Pack.* Checked 2026-12-30 ✅
-
 
 
 ## 3. Compare schools by field
 
 | Field | Good for | Offers | Schools |
 |---|---|---|---|
-| **[Computing and IT](for/computing.md)** | Writing code, putting a site or app online, practising cloud and databases. | 74 | 7 |
+| **[Computing and IT](for/computing.md)** | Writing code, putting a site or app online, practising cloud and databases. | 76 | 7 |
 | **[Design, art, film and media](for/design-media.md)** | Editing photos and video, drawing screens, filming, building a portfolio. | 269 | 245 |
 | **[Engineering and architecture](for/engineering-architecture.md)** | Drawing and testing parts and buildings, making prototypes. | 89 | 68 |
 | **[Science, maths and data](for/science-maths-data.md)** | Statistics, modelling, maps, chemistry drawings, thesis data. | 118 | 62 |
@@ -192,7 +189,7 @@ Details for each one are under its field below.
 | **[Finding a job](for/job-hunting.md)** | Clothes for the interview, photos, skills for your CV. | 199 | 188 |
 | **[Legal, tax and money help](for/legal-tax-money.md)** | Trouble with a landlord, a contract, a tax form or a bill. | 117 | 106 |
 | **[Museums, films, sport and fun](for/fun-culture.md)** | Cheap ways to have a good weekend. | 41 | 35 |
-| **[Everything else](for/other.md)** | Wi-Fi, laundry, child care and other things that fit nowhere else. | 8 | 6 |
+| **[Everything else](for/other.md)** | Wi-Fi, laundry, child care and other things that fit nowhere else. | 6 | 6 |
 
 One offer can be in several groups.
 

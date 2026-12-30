@@ -3,7 +3,7 @@
 
 **Good for:** Writing code, putting a site or app online, practising cloud and databases.
 
-74 offers · 7 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+76 offers · 7 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -26,6 +26,8 @@
 - [GitKraken Student Plan](https://www.gitkraken.com/github-student-developer-pack-bundle): Visual Git client plus GitLens Pro for code editors.
 - [Master.dev (formerly linked as Frontend Masters) student access](https://master.dev/welcome/github-student-developers/): Video courses on front-end and web development.
 - [Google Skills credits for students](https://cloud.google.com/edu/students): 200 credits for Google Cloud hands-on labs, courses and skill badges.
+- [Name.com domain](https://education.github.com/pack): A web address of your own, such as .dev, .app, .live or .studio.
+- [Namecheap .me domain](https://education.github.com/pack): A .me web address with an SSL certificate, good for a portfolio.
 - [.TECH domain](https://education.github.com/pack): A web address ending in .tech.
 - [GitHub Pro](https://education.github.com/pack): Private projects and extra tools on GitHub.
 - [Boot.dev](https://education.github.com/pack): Learn backend programming by doing exercises.
