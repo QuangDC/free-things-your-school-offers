@@ -3,7 +3,7 @@
 
 **3 offers** · [School website](https://www.mmu.ac.uk) · [All schools in United Kingdom](../GB.md) · [Edit this school](../../schools/GB/manchester-metropolitan-university.toml)
 
-🤖 = found by a script, not read yet
+✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
 ## Software and subscriptions · 2
 
@@ -13,12 +13,12 @@ Details for each one are under its field below.
 
 ## Science, maths and data · 1
 
-- **[Self-service laptop loans (Windows and Mac)](https://www.mmu.ac.uk/about-us/professional-services/itd/devices/laptop-loans)**: Borrow a laptop for one or seven days, with SPSS, Stata, EndNote and Microsoft 365 installed. One laptop at a time, subject to availability; only seven-day loans come with a charger. Macs are at the School of Art; the Library and Brooks lockers hold Windows laptops. Swipe your student ID at the lockers in the Library, Brooks building or School of Art, or reserve online. *For: All students and staff.* Also for: Writing, languages, journalism and humanities, Laptops and equipment to borrow. Checked 2026-12-30
+- **[Self-service laptop loans (Windows and Mac)](https://www.mmu.ac.uk/about-us/professional-services/itd/devices/laptop-loans)**: Borrow a laptop for one or seven days, with SPSS, Stata, EndNote and Microsoft 365 installed. One laptop at a time, subject to availability; only seven-day loans come with a charger. Macs are at the School of Art; the Library and Brooks lockers hold Windows laptops. Swipe your student ID at the lockers in the Library, Brooks building or School of Art, or reserve online. *For: All students and staff.* Also for: Writing, languages, journalism and humanities, Laptops and equipment to borrow. Checked 2026-12-30 ✅
 
 ## Business, economics and marketing · 1
 
-- **[LinkedIn Learning](https://www.mmu.ac.uk/library/referencing-and-study-support/types-resources/linkedin-learning)**: Online video courses on business, software and creative skills. See the page for the exact rules. *For: Students.* Also for: Help with classes, Finding a job. Checked 2026-12-30 🤖
+- **[LinkedIn Learning](https://www.mmu.ac.uk/library/referencing-and-study-support/types-resources/linkedin-learning)**: Online video courses on business, software and creative skills. *For: Students.* Also for: Help with classes, Finding a job. Checked 2026-12-30 ✅ 🤖
 
 ## Papers, notes and storage · 1
 
-- **[Microsoft 365](https://www.mmu.ac.uk/about-us/professional-services/itd/software/software-download-centre/office-365)**: The full set of Microsoft Office apps for your own devices. No limits are stated on the page. Download it from the university's software download centre. *For: All students and staff.* Checked 2026-12-30
+- **[Microsoft 365](https://www.mmu.ac.uk/about-us/professional-services/itd/software/software-download-centre/office-365)**: The full set of Microsoft Office apps for your own devices. No limits are stated on the page. Download it from the university's software download centre. *For: All students and staff.* Checked 2026-12-30 ✅

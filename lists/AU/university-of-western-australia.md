@@ -3,7 +3,7 @@
 
 **4 offers** · [School website](https://www.uwa.edu.au) · [All schools in Australia](../AU.md) · [Edit this school](../../schools/AU/university-of-western-australia.toml)
 
-🤖 = found by a script, not read yet
+✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
 ## Software and subscriptions · 1
 
@@ -13,16 +13,16 @@ Details for each one are under its field below.
 
 ## Design, art, film and media · 1
 
-- **[Adobe Express Premium, Microsoft Office and LinkedIn Learning](https://www.uwa.edu.au/students/your-studies)**: Design, office and online course tools to build digital skills. Covers Adobe Express, not the full Creative Cloud. Follow the links under Digital & Software Resources on the Your studies page. *For: UWA students.* Also for: Business, economics and marketing, Papers, notes and storage, Help with classes, Finding a job. Checked 2026-12-30
+- **[Adobe Express Premium, Microsoft Office and LinkedIn Learning](https://www.uwa.edu.au/students/your-studies)**: Design, office and online course tools to build digital skills. Covers Adobe Express, not the full Creative Cloud. Follow the links under Digital & Software Resources on the Your studies page. *For: UWA students.* Also for: Business, economics and marketing, Papers, notes and storage, Help with classes, Finding a job. Checked 2026-12-30 ✅
 
 ## Laptops and equipment to borrow · 1
 
-- **[SOS semester laptop loan](https://www.uwa.edu.au/students/support/financial-assistance)**: A loan laptop with standard software for a whole teaching semester. Hardship evidence needed; first-semester students are normally not eligible. Apply with the Online Referral Form and supporting documents. *For: Students who cannot buy a laptop because of hardship or misadventure.* Checked 2026-12-30
+- **[SOS semester laptop loan](https://www.uwa.edu.au/students/support/financial-assistance)**: A loan laptop with standard software for a whole teaching semester. Hardship evidence needed; first-semester students are normally not eligible. Apply with the Online Referral Form and supporting documents. *For: Students who cannot buy a laptop because of hardship or misadventure.* Checked 2026-12-30 ✅
 
 ## Food · 1
 
-- **[Free fruit, snacks and period products](https://www.uwa.edu.au/students/support/financial-assistance)**: Fruit and snacks in a library and the international lounge, plus period products in the libraries. Funded by the Student Services and Amenities Fee; food is offered in semester, study break and exams. During study break and exams the fruit and snacks are in Barry J Marshall and Reid libraries; the International Student Lounge is listed for semester. Pick them up at Barry J Marshall Library or the International Student Lounge. *For: UWA students.* Also for: Health, counselling and gym. Checked 2026-12-30
+- **[Free fruit, snacks and period products](https://www.uwa.edu.au/students/support/financial-assistance)**: Fruit and snacks in a library and the international lounge, plus period products in the libraries. Funded by the Student Services and Amenities Fee; food is offered in semester, study break and exams. During study break and exams the fruit and snacks are in Barry J Marshall and Reid libraries; the International Student Lounge is listed for semester. Pick them up at Barry J Marshall Library or the International Student Lounge. *For: UWA students.* Also for: Health, counselling and gym. Checked 2026-12-30 ✅
 
 ## Finding a job · 1
 
-- **[Work certificate reimbursement](https://www.uwa.edu.au/students/support/financial-assistance)**: Get back up to $150 for certificates often needed for casual jobs, such as responsible alcohol service. Funded by the student fee (SSAF), capped at $150, limited funds with priority for hardship. Get pre-approval, pay for and finish the training, then send the invoice and certificate. *For: Domestic students; international students can apply for the First Aid Certificate only.* Checked 2026-12-30
+- **[Work certificate reimbursement](https://www.uwa.edu.au/students/support/financial-assistance)**: Get back up to $150 for certificates often needed for casual jobs, such as responsible alcohol service. Funded by the student fee (SSAF), capped at $150, limited funds with priority for hardship. Get pre-approval, pay for and finish the training, then send the invoice and certificate. *For: Domestic students; international students can apply for the First Aid Certificate only.* Checked 2026-12-30 ✅

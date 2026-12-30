@@ -17,7 +17,6 @@ name = "Tax return help"
 category = "other"
 summary = "Help with preparing a tax return."
 who = "Students."
-limits = "See the page for the exact rules."
 source = "https://business.sdsu.edu/engage/vita"
 checked = 2026-12-30
 found_by = "script"

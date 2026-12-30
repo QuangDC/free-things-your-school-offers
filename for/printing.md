@@ -3,9 +3,9 @@
 
 **Good for:** Paper pages, posters and 3D prints.
 
-145 offers · 142 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+137 offers · 135 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
-## United States · 121 schools
+## United States · 115 schools
 
 - **A.T. Still University**: [Free printing](https://guides.atsu.edu/print) 🤖
 - **Alfred University**: [Free printing](https://my.alfred.edu/information-technology-services/print/) 🤖
@@ -47,7 +47,6 @@
 - **Heartland Community College**: [Free printing](https://www.heartland.edu/library/index.html) 🤖
 - **Horry-Georgetown Technical College**: [Free printing](https://www.hgtc.edu/about_hgtc/library/) 🤖
 - **Howard Community College**: [Free printing](https://www.howardcc.edu/services--support/technology-resources/student-printing/) 🤖
-- **Kapiolani Community College**: [Free printing](https://www.kapiolani.hawaii.edu/support-and-campus-life/wi-fi-computers-and-printing/) 🤖
 - **Kent State University**: [Student Multimedia Studio and 3D printing](https://www.library.kent.edu/about/departments/student-multimedia-studio/facilities-0)
 - **Labette Community College**: [Free printing](https://www.labette.edu/studentlife/index.html) 🤖
 - **Laney College**: [Free printing](https://laney.edu/library/library-services) 🤖
@@ -56,15 +55,13 @@
 - **Los Medanos College**: [Free printing](https://www.losmedanos.edu/brentwood/library.aspx) 🤖
 - **Louisburg College**: [Free printing](https://www.louisburg.edu/academics/library) 🤖
 - **Lower Columbia College**: [Free printing](https://lowercolumbia.edu/library/FAQ/) 🤖
-- **Massachusetts Institute of Technology**: [Makerspace and 3D printing](https://project-manus.mit.edu/making-at-mit/met-makerspace.html) 🤖
 - **Metropolitan Community College (MO)**: [Free printing](https://www.mcckc.edu/student-resources/) 🤖
-- **Middle Tennessee State University**: [Free printing](https://library.mtsu.edu/technology/3dprinter) 🤖, [Makerspace and 3D printing](https://library.mtsu.edu/technology/printing) 🤖
+- **Middle Tennessee State University**: [Makerspace and 3D printing](https://library.mtsu.edu/technology/printing) 🤖
 - **Minnesota State University, Mankato**: [MavPrint page allowance](https://services.mnsu.edu/TDClient/30/Portal/KB/Article/1128/Getting-Started-with-Technology-for-Students-Tech-Guide)
 - **Mission College**: [Free printing](https://missioncollege.edu/student-services/mesa/) 🤖
 - **Montclair State University**: [Free printing](https://inside.montclair.edu/campus-life-and-recreation/commuter-life-office) 🤖
 - **New Jersey Institute of Technology**: [Free printing](https://askthelibrary.njit.edu/faq/195654) 🤖
 - **North Carolina Agricultural and Technical State University**: [Free conference poster printing](https://www.ncat.edu/library/computing.php)
-- **North Hennepin Community College**: [Free printing](https://www.nhcc.edu/student-resources/military-and-veteran-services) 🤖
 - **North Idaho College**: [Free printing](https://www.nic.edu/trio/) 🤖
 - **Northeast Community College**: [Free printing](https://northeast.edu/support-services/library/rules-guidelines) 🤖
 - **Northern Kentucky University**: [Makerspace and 3D printing](https://www.nku.edu/library/spaces/makerspace/index.html) 🤖
@@ -115,13 +112,10 @@
 - **University of Rhode Island**: [Engineering printing allowance](https://web.uri.edu/ecc/guide-to-services/)
 - **University of South Carolina Aiken**: [Free printing](https://www.usca.edu/departments/business-services/pacer-print/) 🤖
 - **University of Tennessee, Knoxville**: [Free printing](https://studentsuccess.utk.edu/faq/) 🤖
-- **University of Vermont**: [Free printing](https://libraries.uvm.edu/visit/print-scan) 🤖
 - **University of Wisconsin-Whitewater**: [Free printing](https://www.uww.edu/its/services/printing) 🤖
 - **University of Wyoming**: [Free printing](https://microlab.uwyo.edu/print/) 🤖
 - **Ursinus College**: [Makerspace and 3D printing](https://www.ursinus.edu/academics/u-imagine/makerspace/) 🤖
-- **Valdosta State University**: [Free printing](https://www.valdosta.edu/academics/odum-library/departments/media-center/services/3d-printing.php) 🤖
 - **Vermilion Community College**: [Free printing](https://www.vcc.edu/students) 🤖
-- **Washington State University**: [Free printing](https://vancouver.wsu.edu/student-life-support/veterans-affairs/) 🤖
 - **Washtenaw Community College**: [Free printing](https://www.wccnet.edu/succeed/academic-success-center/) 🤖
 - **Wayne Community College**: [Free printing](https://library.waynecc.edu/dental) 🤖
 - **Webster University**: [Free printing](https://library.webster.edu/library-services/computers) 🤖
@@ -147,9 +141,8 @@
 - **University of the West of England, Bristol**: [Free printing](https://www.uwe.ac.uk/study/it-services/printing) 🤖
 - **University of Worcester**: [Yearly print credit](https://it.wp.worc.ac.uk/students/study-anywhere/print-copy/)
 
-## Canada · 4 schools
+## Canada · 3 schools
 
-- **Centennial College**: [Free printing](https://library.centennialcollege.ca/spaces-technology/3d-printer/) 🤖
 - **Kwantlen Polytechnic University**: [Free printing](https://www.kpu.ca/it/printing) 🤖
 - **Simon Fraser University**: [Surrey fabricommons makerspace](https://www.sfu.ca/surrey/news-and-events/news-all/campus-news-and-updates/stitching-together-sustainability-and-innovation-at-sfu-surrey-s/)
 - **Toronto Metropolitan University**: [Makerspace and 3D printing](https://library.torontomu.ca/dmelab/home/3dprinting/) 🤖

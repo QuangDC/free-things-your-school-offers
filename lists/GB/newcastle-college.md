@@ -3,8 +3,8 @@
 
 **1 offer** · [School website](https://www.ncl-coll.ac.uk/) · [All schools in United Kingdom](../GB.md) · [Edit this school](../../schools/GB/newcastle-college.toml)
 
-🤖 = found by a script, not read yet
+✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://www.ncl-coll.ac.uk/about-the-college/library/)**: Laptops provided by the school. The page does not say in so many words that it is free; check the rules there. *For: Students.* Checked 2026-12-30 🤖
+- **[Laptops for students](https://www.ncl-coll.ac.uk/about-the-college/library/)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖

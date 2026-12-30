@@ -3,13 +3,19 @@
 
 **Good for:** Drawing and testing parts and buildings, making prototypes.
 
-84 offers · 68 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+89 offers · 68 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
 - [Archicad educational license](https://www.graphisoft.com/en-us/plans-and-products/education/): Fully functional Archicad building design software for study projects.
 - [Vectorworks Design Suite educational license](https://www.vectorworks.net/en-US/education): Professional design software for buildings, landscapes and entertainment, with cloud services.
 - [Ansys Student](https://ansys.synopsys.com/academic/students/ansys-student): Engineering simulation software covering structures, fluids and more.
+- [Arduino Cloud](https://education.github.com/pack): Program and connect Arduino boards online.
+- [Adafruit IO+](https://education.github.com/pack): Collect and show data from sensors and small devices.
+- [Autodesk education plan](https://www.autodesk.com/education/edu-software/overview): AutoCAD, Revit, Fusion, Maya and other design software.
+- [Lumion Student](https://lumion.com/product/students): Turn 3D building models into images and video. Same tools as Lumion Pro.
+- [Shapr3D education licence](https://www.shapr3d.com/education): 3D modelling on iPad, Mac and Windows.
+- [PTC Creo for students](https://www.ptc.com/en/education/free-software): CAD software for designing parts and machines.
 
 ## United States · 49 schools
 
@@ -28,7 +34,7 @@
 - **Humboldt State University**: [Autodesk software](https://hsu-forms.humboldt.edu/software/) 🤖
 - **Kent State University**: [Student Multimedia Studio and 3D printing](https://www.library.kent.edu/about/departments/student-multimedia-studio/facilities-0)
 - **Loyola University Chicago**: [MATLAB](https://www.luc.edu/its/learningtechnologies/academicresearchtechnologies/matlab/) 🤖
-- **Massachusetts Institute of Technology**: [Adobe Creative Cloud, MATLAB, SolidWorks and other software](https://ist.mit.edu/start-students), [Makerspace and 3D printing](https://project-manus.mit.edu/making-at-mit/met-makerspace.html) 🤖
+- **Massachusetts Institute of Technology**: [Adobe Creative Cloud, MATLAB, SolidWorks and other software](https://ist.mit.edu/start-students)
 - **Middle Tennessee State University**: [Makerspace and 3D printing](https://library.mtsu.edu/technology/printing) 🤖
 - **Mississippi State University**: [Autodesk, Camtasia and Microsoft Office](https://catalog.msstate.edu/graduate/student-life/information-technology/)
 - **North Carolina Agricultural and Technical State University**: [Creative and engineering software by remote access](https://www.ncat.edu/library/computing.php)

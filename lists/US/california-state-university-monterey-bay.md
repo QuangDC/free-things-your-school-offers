@@ -3,7 +3,7 @@
 
 **2 offers** · [School website](https://csumb.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/california-state-university-monterey-bay.toml)
 
-🤖 = found by a script, not read yet
+✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
 ## Software and subscriptions · 1
 
@@ -13,8 +13,8 @@ Details for each one are under its field below.
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://csumb.edu/transportation/)**: Rides on a campus shuttle or local public transport. See the page for the exact rules. *For: Students.* Checked 2026-12-30 🤖
+- **[Bus, shuttle or transit rides](https://csumb.edu/transportation/)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[TimelyCare](https://csumb.edu/health/timelycare/)**: Online counselling and health support. The page does not say in so many words that it is free; check the rules there. *For: Students.* Checked 2026-12-30 🤖
+- **[TimelyCare](https://csumb.edu/health/timelycare/)**: Online counselling and health support. *For: Students.* Checked 2026-12-30 ✅ 🤖

@@ -7,7 +7,6 @@ name = "Free printing"
 category = "printing"
 summary = "A number of free printed pages or free printing on campus."
 who = "Students and staff."
-limits = "See the page for the exact rules."
 source = "https://lib.presby.edu/print-copy-scan"
 checked = 2026-12-30
 found_by = "script"

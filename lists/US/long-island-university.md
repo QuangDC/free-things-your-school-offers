@@ -3,7 +3,7 @@
 
 **2 offers** · [School website](https://www.liu.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/long-island-university.toml)
 
-🤖 = found by a script, not read yet
+✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
 ## Software and subscriptions · 2
 
@@ -13,8 +13,8 @@ Details for each one are under its field below.
 
 ## Design, art, film and media · 1
 
-- **[Adobe Express](https://it.liu.edu/adobe/)**: Adobe's online tool for quick designs and video. The page does not say in so many words that it is free; check the rules there. *For: Students.* Checked 2026-12-30 🤖
+- **[Adobe Express](https://it.liu.edu/adobe/)**: Adobe's online tool for quick designs and video. *For: Students.* Checked 2026-12-30 ❔ 🤖
 
 ## Papers, notes and storage · 1
 
-- **[Microsoft 365](https://it.liu.edu/microsoft/)**: Microsoft Office apps such as Word, Excel and PowerPoint. The page does not say in so many words that it is free; check the rules there. *For: Students and staff.* Checked 2026-12-30 🤖
+- **[Microsoft 365](https://it.liu.edu/microsoft/)**: Microsoft Office apps such as Word, Excel and PowerPoint. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖

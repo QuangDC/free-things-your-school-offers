@@ -3,12 +3,12 @@
 
 **2 offers** · [School website](https://www.bhcc.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/bunker-hill-community-college.toml)
 
-🤖 = found by a script, not read yet
+✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
 ## Writing, languages, journalism and humanities · 1
 
-- **[Museum of Fine Arts Boston admission](https://bhcc.edu/artgallery/museumpasses/)**: Free entry to the Museum of Fine Arts, Boston, through the Pozen Community College Access program. Other museum passes on the page have their own rules, such as one-day library loans. Show your college ID at the museum. *For: Students, faculty and staff with a valid college ID.* Also for: Museums, films, sport and fun. Checked 2026-12-30
+- **[Museum of Fine Arts Boston admission](https://bhcc.edu/artgallery/museumpasses/)**: Free entry to the Museum of Fine Arts, Boston, through the Pozen Community College Access program. Other museum passes on the page have their own rules, such as one-day library loans. Show your college ID at the museum. *For: Students, faculty and staff with a valid college ID.* Also for: Museums, films, sport and fun. Checked 2026-12-30 ✅
 
 ## Food · 1
 
-- **[DISH Food Pantry with pickup lockers](https://www.bhcc.edu/dishfoodpantry/usingthedish/)**: Order groceries, frozen protein, produce and baby items, then collect them from staff or refrigerated lockers. One order a month within 35 points; points do not roll over and popular items may be capped. Register, order in the Smart Choice system and choose a pickup time at Charlestown or Chelsea. *For: Current students, faculty and staff.* Checked 2026-12-30
+- **[DISH Food Pantry with pickup lockers](https://www.bhcc.edu/dishfoodpantry/usingthedish/)**: Order groceries, frozen protein, produce and baby items, then collect them from staff or refrigerated lockers. One order a month within 35 points; points do not roll over and popular items may be capped. Register, order in the Smart Choice system and choose a pickup time at Charlestown or Chelsea. *For: Current students, faculty and staff.* Checked 2026-12-30 ✅

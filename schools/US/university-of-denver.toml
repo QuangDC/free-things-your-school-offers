@@ -3,21 +3,10 @@ country = "US"
 website = "https://www.du.edu/"
 
 [[offers]]
-name = "Counselling"
-category = "health"
-summary = "Talk with a counsellor through the school."
-who = "Students."
-limits = "See the page for the exact rules."
-source = "https://www.du.edu/campus-life/overview"
-checked = 2026-12-30
-found_by = "script"
-
-[[offers]]
 name = "Food pantry"
 category = "food"
 summary = "Groceries from the school's food pantry."
 who = "Students."
-limits = "See the page for the exact rules."
 source = "https://www.du.edu/cse/food-pantry"
 checked = 2026-12-30
 found_by = "script"

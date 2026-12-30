@@ -3,7 +3,7 @@
 
 **4 offers** · [School website](https://indianapolis.iu.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/indiana-university-indianapolis.toml)
 
-🤖 = found by a script, not read yet
+✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
 ## Software and subscriptions · 1
 
@@ -13,16 +13,16 @@ Details for each one are under its field below.
 
 ## Computing and IT · 1
 
-- **[UITS IT Training](https://learning.iu.edu/find-resources/resources_campus.html)**: Self-paced online technology courses, some leading to a digital certification. Online and self-paced. Go to UITS IT Training from the university's Learning site. *For: Indiana University students, including those in Indianapolis.* Also for: Help with classes. Checked 2026-12-30
+- **[UITS IT Training](https://learning.iu.edu/find-resources/resources_campus.html)**: Self-paced online technology courses, some leading to a digital certification. Online and self-paced. Go to UITS IT Training from the university's Learning site. *For: Indiana University students, including those in Indianapolis.* Also for: Help with classes. Checked 2026-12-30 ✅
 
 ## Design, art, film and media · 1
 
-- **[IUanyWare and IUware software](https://learning.iu.edu/find-resources/resources_campus.html)**: Stream or download titles such as Adobe Creative Cloud and Microsoft Office. Needs a university login; available titles can vary. Use IUanyWare to stream apps or IUware to download them. *For: Indiana University students, including those in Indianapolis.* Also for: Papers, notes and storage. Checked 2026-12-30
+- **[IUanyWare and IUware software](https://learning.iu.edu/find-resources/resources_campus.html)**: Stream or download titles such as Adobe Creative Cloud and Microsoft Office. Needs a university login; available titles can vary. Use IUanyWare to stream apps or IUware to download them. *For: Indiana University students, including those in Indianapolis.* Also for: Papers, notes and storage. Checked 2026-12-30 ✅
 
 ## Help with classes · 1
 
-- **[Tutoring](https://indianapolis.iu.edu/student-support/academic-support/groups-scholars/)**: Tutoring outside class to help with your courses. See the page for the exact rules. *For: Students.* Checked 2026-12-30 🤖
+- **[Tutoring](https://indianapolis.iu.edu/student-support/academic-support/groups-scholars/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Food · 1
 
-- **[Paws' Pantry](https://studentaffairs.indianapolis.iu.edu/care-support/paws-pantry.html)**: Free groceries, hygiene products and household items on campus. One 15-minute visit a week. Register on the pantry portal and book a visit at least 24 hours ahead. *For: Students, staff and faculty with a valid CrimsonCard; no income test.* Checked 2026-12-30
+- **[Paws' Pantry](https://studentaffairs.indianapolis.iu.edu/care-support/paws-pantry.html)**: Free groceries, hygiene products and household items on campus. One 15-minute visit a week. Register on the pantry portal and book a visit at least 24 hours ahead. *For: Students, staff and faculty with a valid CrimsonCard; no income test.* Checked 2026-12-30 ✅

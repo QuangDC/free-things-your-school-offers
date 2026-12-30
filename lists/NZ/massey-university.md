@@ -3,7 +3,7 @@
 
 **4 offers** · [School website](https://www.massey.ac.nz) · [All schools in New Zealand](../NZ.md) · [Edit this school](../../schools/NZ/massey-university.toml)
 
-🤖 = found by a script, not read yet
+✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
 ## Software and subscriptions · 1
 
@@ -13,16 +13,16 @@ Details for each one are under its field below.
 
 ## Papers, notes and storage · 1
 
-- **[Microsoft 365](https://www.massey.ac.nz/student-life/starting-university/get-set-up-on-masseys-systems/)**: Microsoft Office apps such as Word, Excel and PowerPoint. See the page for the exact rules. *For: Students.* Checked 2026-12-30 🤖
+- **[Microsoft 365](https://www.massey.ac.nz/student-life/starting-university/get-set-up-on-masseys-systems/)**: Microsoft Office apps such as Word, Excel and PowerPoint. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Books and library · 1
 
-- **[Free return post for library books](https://www.massey.ac.nz/study/library/borrowing-requesting-and-logging-in/requesting-items-from-massey-and-other-libraries/)**: Library books can be couriered to you and posted back without paying postage. The free returns are through Post Shops in New Zealand; urgent interlibrary loans cost extra. Choose courier delivery when you request a book, then use the return label in the parcel. *For: Library users who have books couriered to them, such as distance students.* Checked 2026-12-30
+- **[Free return post for library books](https://www.massey.ac.nz/study/library/borrowing-requesting-and-logging-in/requesting-items-from-massey-and-other-libraries/)**: Library books can be couriered to you and posted back without paying postage. The free returns are through Post Shops in New Zealand; urgent interlibrary loans cost extra. Choose courier delivery when you request a book, then use the return label in the parcel. *For: Library users who have books couriered to them, such as distance students.* Checked 2026-12-30 ✅
 
 ## Printing · 1
 
-- **[Library printing, copying and scanning](https://www.massey.ac.nz/study/library/campus-libraries-and-off-campus-library-services/wellington-campus-library-services/)**: Print in colour or black and white, copy and scan at the Wellington campus library. Use is monitored, and the university may recover excessive costs. Use the library printers with your Massey ID card. *For: Massey students.* Checked 2026-12-30
+- **[Library printing, copying and scanning](https://www.massey.ac.nz/study/library/campus-libraries-and-off-campus-library-services/wellington-campus-library-services/)**: Print in colour or black and white, copy and scan at the Wellington campus library. Use is monitored, and the university may recover excessive costs. Use the library printers with your Massey ID card. *For: Massey students.* Checked 2026-12-30 ✅
 
 ## Health, counselling and gym · 1
 
-- **[Counselling, on campus or remote](https://www.massey.ac.nz/student-life/services-and-support-for-students/counselling-services/)**: Confidential appointments with professional counsellors, in person or remotely. Paid for by the student services fee; remote sessions are for students living in New Zealand. Book through the counselling services page. *For: Massey students living in New Zealand; overseas students are pointed to TalkCampus.* Checked 2026-12-30
+- **[Counselling, on campus or remote](https://www.massey.ac.nz/student-life/services-and-support-for-students/counselling-services/)**: Confidential appointments with professional counsellors, in person or remotely. Paid for by the student services fee; remote sessions are for students living in New Zealand. Book through the counselling services page. *For: Massey students living in New Zealand; overseas students are pointed to TalkCampus.* Checked 2026-12-30 ✅

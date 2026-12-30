@@ -47,7 +47,6 @@ name = "Counselling"
 category = "health"
 summary = "Talk with a counsellor through the school."
 who = "Students."
-limits = "See the page for the exact rules."
 source = "https://www.unsw.edu.au/student/support/health-wellbeing/mental-health/counselling"
 checked = 2026-12-30
 found_by = "script"

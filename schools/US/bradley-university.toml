@@ -3,21 +3,10 @@ country = "US"
 website = "https://www.bradley.edu/"
 
 [[offers]]
-name = "Laptops for students"
-category = "hardware"
-summary = "Laptops provided by the school."
-who = "Students."
-limits = "The page does not say in so many words that it is free; check the rules there."
-source = "https://www.bradley.edu/about/admin-offices/information-technology/it-support-services/"
-checked = 2026-12-30
-found_by = "script"
-
-[[offers]]
 name = "Qualtrics"
 category = "software"
 summary = "Build online surveys and analyse the answers."
 who = "Students and staff."
-limits = "The page does not say in so many words that it is free; check the rules there."
 source = "https://www.bradley.edu/about/admin-offices/information-technology/it-service-desk/"
 checked = 2026-12-30
 found_by = "script"
@@ -27,7 +16,6 @@ name = "MATLAB"
 category = "software"
 summary = "MATLAB technical computing software."
 who = "Students and staff."
-limits = "The page does not say in so many words that it is free; check the rules there."
 source = "https://www.bradley.edu/about/admin-offices/information-technology/it-service-desk/"
 checked = 2026-12-30
 found_by = "script"
@@ -37,7 +25,6 @@ name = "Microsoft 365"
 category = "software"
 summary = "Microsoft Office apps such as Word, Excel and PowerPoint."
 who = "Students and staff."
-limits = "See the page for the exact rules."
 source = "https://www.bradley.edu/about/admin-offices/information-technology/it-service-desk/"
 checked = 2026-12-30
 found_by = "script"

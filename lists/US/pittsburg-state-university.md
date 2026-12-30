@@ -3,7 +3,7 @@
 
 **3 offers** · [School website](https://www.pittstate.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/pittsburg-state-university.toml)
 
-🤖 = found by a script, not read yet
+✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
 ## Software and subscriptions · 1
 
@@ -13,12 +13,12 @@ Details for each one are under its field below.
 
 ## Papers, notes and storage · 1
 
-- **[Microsoft 365](https://www.pittstate.edu/it/pitt-start/ms-office.html)**: Microsoft Office apps such as Word, Excel and PowerPoint. See the page for the exact rules. *For: Students and staff.* Checked 2026-12-30 🤖
+- **[Microsoft 365](https://www.pittstate.edu/it/pitt-start/ms-office.html)**: Microsoft Office apps such as Word, Excel and PowerPoint. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://www.pittstate.edu/studentlife/bus.html)**: Rides on a campus shuttle or local public transport. See the page for the exact rules. *For: Students.* Checked 2026-12-30 🤖
+- **[Bus, shuttle or transit rides](https://www.pittstate.edu/studentlife/bus.html)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Legal, tax and money help · 1
 
-- **[Legal help](https://www.pittstate.edu/studentlife/get-help/index.html)**: Basic legal advice or help. See the page for the exact rules. *For: Students.* Checked 2026-12-30 🤖
+- **[Legal help](https://www.pittstate.edu/studentlife/get-help/index.html)**: Basic legal advice or help. *For: Students.* Checked 2026-12-30 ✅ 🤖

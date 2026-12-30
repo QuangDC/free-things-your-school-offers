@@ -3,7 +3,7 @@
 
 **4 offers** · [School website](https://www.tees.ac.uk) · [All schools in United Kingdom](../GB.md) · [Edit this school](../../schools/GB/teesside-university.toml)
 
-🤖 = found by a script, not read yet
+✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
 ## Software and subscriptions · 1
 
@@ -13,7 +13,7 @@ Details for each one are under its field below.
 
 ## Design, art, film and media · 1
 
-- **[Adobe Creative Campus access](https://www.tees.ac.uk/sections/teessidelife/adobe_creative_campus.cfm)**: Use Adobe's creative apps on your own devices without paying for a subscription, with training and tutorials. The set of apps is matched to your course. Log in to Adobe Studio with your Teesside University credentials. *For: Undergraduate and postgraduate students in any subject.* Checked 2026-12-30
+- **[Adobe Creative Campus access](https://www.tees.ac.uk/sections/teessidelife/adobe_creative_campus.cfm)**: Use Adobe's creative apps on your own devices without paying for a subscription, with training and tutorials. The set of apps is matched to your course. Log in to Adobe Studio with your Teesside University credentials. *For: Undergraduate and postgraduate students in any subject.* Checked 2026-12-30 ✅
 
 ## Laptops and equipment to borrow · 1
 
@@ -21,5 +21,5 @@ Details for each one are under its field below.
 
 ## Health, counselling and gym · 2
 
-- **[Counselling](https://www.tees.ac.uk/sections/stud/counselling.cfm)**: Talk with a counsellor through the school. See the page for the exact rules. *For: Students.* Checked 2026-12-30 🤖
-- **[Sports therapy, massage and rehabilitation clinic](https://www.tees.ac.uk/schools/shls/rehabilitation.cfm)**: Massage, injury assessment and rehabilitation sessions delivered by supervised sports therapy students. Runs late September to mid-May, not over Easter or Christmas; shockwave therapy is priced separately. Email the clinic to make an appointment. *For: All university students and staff.* Checked 2026-12-30
+- **[Counselling](https://www.tees.ac.uk/sections/stud/counselling.cfm)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Sports therapy, massage and rehabilitation clinic](https://www.tees.ac.uk/schools/shls/rehabilitation.cfm)**: Massage, injury assessment and rehabilitation sessions delivered by supervised sports therapy students. Runs late September to mid-May, not over Easter or Christmas; shockwave therapy is priced separately. Email the clinic to make an appointment. *For: All university students and staff.* Checked 2026-12-30 ✅

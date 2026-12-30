@@ -3,7 +3,7 @@
 
 **6 offers** · [School website](https://www.uml.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/university-of-massachusetts-lowell.toml)
 
-🤖 = found by a script, not read yet
+✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
 ## Software and subscriptions · 1
 
@@ -13,21 +13,21 @@ Details for each one are under its field below.
 
 ## Business, economics and marketing · 1
 
-- **[Microsoft Office, Zoom Premium and LinkedIn Learning](https://www.uml.edu/admissions/whats-included.aspx)**: Office apps, upgraded Zoom and an online course library. Listed as included in tuition. Sign in with your university account. *For: UMass Lowell students.* Also for: Papers, notes and storage, Help with classes, Finding a job. Checked 2026-12-30
+- **[Microsoft Office, Zoom Premium and LinkedIn Learning](https://www.uml.edu/admissions/whats-included.aspx)**: Office apps, upgraded Zoom and an online course library. Listed as included in tuition. Sign in with your university account. *For: UMass Lowell students.* Also for: Papers, notes and storage, Help with classes, Finding a job. Checked 2026-12-30 ✅
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.uml.edu/class/tutoring/)**: Tutoring outside class to help with your courses. See the page for the exact rules. *For: Students.* Checked 2026-12-30 🤖
+- **[Tutoring](https://www.uml.edu/class/tutoring/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Getting around · 2
 
-- **[FreeWheelers bike share](https://www.uml.edu/admissions/whats-included.aspx)**: Borrow a bike for the day. Daily rentals only. Check out a bike from the FreeWheelers programme on campus. *For: UMass Lowell students.* Checked 2026-12-30
-- **[Lowell Regional Transit Authority buses](https://www.uml.edu/student-services/transportation-services/public-transit.aspx)**: Ride local city buses without a fare. Does not cover MBTA subway or commuter rail. Students must be registered for the current term or living in on-campus housing. Scan your UCard when boarding. *For: Students and employees.* Checked 2026-12-30
+- **[FreeWheelers bike share](https://www.uml.edu/admissions/whats-included.aspx)**: Borrow a bike for the day. Daily rentals only. Check out a bike from the FreeWheelers programme on campus. *For: UMass Lowell students.* Checked 2026-12-30 ✅
+- **[Lowell Regional Transit Authority buses](https://www.uml.edu/student-services/transportation-services/public-transit.aspx)**: Ride local city buses without a fare. Does not cover MBTA subway or commuter rail. Students must be registered for the current term or living in on-campus housing. Scan your UCard when boarding. *For: Students and employees.* Checked 2026-12-30 ✅
 
 ## Health, counselling and gym · 1
 
-- **[Physical therapy](https://www.uml.edu/admissions/whats-included.aspx)**: Physical therapy sessions listed among the services included for students. Listed as included in tuition; the page gives no session limits. Ask at the Campus Recreation Center; the page does not explain booking. *For: UMass Lowell students.* Checked 2026-12-30
+- **[Physical therapy](https://www.uml.edu/admissions/whats-included.aspx)**: Physical therapy sessions listed among the services included for students. Listed as included in tuition; the page gives no session limits. Ask at the Campus Recreation Center; the page does not explain booking. *For: UMass Lowell students.* Checked 2026-12-30 ✅
 
 ## Finding a job · 1
 
-- **[Career closet](https://www.uml.edu/msb/students/manning-career-closet.aspx)**: Professional clothes for interviews and career events. See the page for the exact rules. *For: Students.* Checked 2026-12-30 🤖
+- **[Career closet](https://www.uml.edu/msb/students/manning-career-closet.aspx)**: Professional clothes for interviews and career events. *For: Students.* Checked 2026-12-30 ✅ 🤖

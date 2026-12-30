@@ -3,7 +3,7 @@
 
 **1 offer** · [School website](https://www.dewv.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/davis-elkins-college.toml)
 
-🤖 = found by a script, not read yet
+✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
 ## Software and subscriptions · 1
 
@@ -13,4 +13,4 @@ Details for each one are under its field below.
 
 ## Writing, languages, journalism and humanities · 1
 
-- **[Grammarly](https://library.dewv.edu/FormattingPaper_Bibliography)**: Paid version of the writing assistant. See the page for the exact rules. *For: Students.* Also for: AI tools. Checked 2026-12-30 🤖
+- **[Grammarly](https://library.dewv.edu/FormattingPaper_Bibliography)**: Paid version of the writing assistant. *For: Students.* Also for: AI tools. Checked 2026-12-30 ✅ 🤖

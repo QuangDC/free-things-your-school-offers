@@ -3,16 +3,16 @@
 
 **3 offers** · [School website](https://dsu.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/dakota-state-university.toml)
 
-🤖 = found by a script, not read yet
+✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
 ## Help with classes · 1
 
-- **[Tutoring](https://dsu.edu/academics/academic-support-advising/tutoring.html)**: Tutoring outside class to help with your courses. See the page for the exact rules. *For: Students.* Checked 2026-12-30 🤖
+- **[Tutoring](https://dsu.edu/academics/academic-support-advising/tutoring.html)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Food · 1
 
-- **[Food pantry](https://dsu.edu/student-life/counseling-center/trojan-pantry.html)**: Groceries from the school's food pantry. See the page for the exact rules. *For: Students.* Checked 2026-12-30 🤖
+- **[Food pantry](https://dsu.edu/student-life/counseling-center/trojan-pantry.html)**: Groceries from the school's food pantry. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Finding a job · 1
 
-- **[Career closet](https://dsu.edu/student-life/career-professional-development/)**: Professional clothes for interviews and career events. See the page for the exact rules. *For: Students.* Checked 2026-12-30 🤖
+- **[Career closet](https://dsu.edu/student-life/career-professional-development/)**: Professional clothes for interviews and career events. *For: Students.* Checked 2026-12-30 ✅ 🤖

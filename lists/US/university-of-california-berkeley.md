@@ -3,24 +3,24 @@
 
 **5 offers** · [School website](https://www.berkeley.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/university-of-california-berkeley.toml)
 
-🤖 = found by a script, not read yet
+✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
+
+## Computing and IT · 1
+
+- **[Jacobs Institute tool lending](https://life.berkeley.edu/borrowing-at-berkeley/)**: Borrow hand tools and prototyping parts such as pliers, wrenches and Arduino boards. Loans last two weeks and items must be returned. Check tools out from the Jacobs Institute for Design Innovation. *For: UC Berkeley affiliates, including all undergraduates.* Also for: Engineering and architecture, Laptops and equipment to borrow. Checked 2026-12-30 ✅
 
 ## Design, art, film and media · 1
 
-- **[Graphic Arts Loan Collection (borrow framed art)](https://life.berkeley.edu/borrowing-at-berkeley/)**: The library lends framed original prints, such as lithographs and etchings, to hang in your room. Up to two prints per academic year, and they must be returned. Reserve prints through the library's Graphic Arts Loan Collection when reservations open in August or January. *For: UC Berkeley students.* Also for: Museums, films, sport and fun. Checked 2026-12-30
-
-## Engineering and architecture · 1
-
-- **[Jacobs Institute tool lending](https://life.berkeley.edu/borrowing-at-berkeley/)**: Borrow hand tools and prototyping parts such as pliers, wrenches and Arduino boards. Loans last two weeks and items must be returned. Check tools out from the Jacobs Institute for Design Innovation. *For: UC Berkeley affiliates, including all undergraduates.* Also for: Laptops and equipment to borrow. Checked 2026-12-30
+- **[Graphic Arts Loan Collection (borrow framed art)](https://life.berkeley.edu/borrowing-at-berkeley/)**: The library lends framed original prints, such as lithographs and etchings, to hang in your room. Up to two prints per academic year, and they must be returned. Reserve prints through the library's Graphic Arts Loan Collection when reservations open in August or January. *For: UC Berkeley students.* Also for: Museums, films, sport and fun. Checked 2026-12-30 ✅
 
 ## Laptops and equipment to borrow · 1
 
-- **[Student Technology Equity Program (STEP)](https://life.berkeley.edu/borrowing-at-berkeley/)**: Long-term free loans of laptops, headphones, i-clickers and similar study hardware. Need-based, with fixed application windows; funded by a campus fee. Apply on the STEP website during the window for the term you need. *For: Undergraduate, graduate and professional students with financial need.* Checked 2026-12-30
+- **[Student Technology Equity Program (STEP)](https://life.berkeley.edu/borrowing-at-berkeley/)**: Long-term free loans of laptops, headphones, i-clickers and similar study hardware. Need-based, with fixed application windows; funded by a campus fee. Apply on the STEP website during the window for the term you need. *For: Undergraduate, graduate and professional students with financial need.* Checked 2026-12-30 ✅
 
 ## Printing · 1
 
-- **[Open Computing Facility free printing](https://life.berkeley.edu/borrowing-at-berkeley/)**: A student-run computer lab with free computers, scanners and printing in the student union. Printing is capped at 200 pages per semester. Go to 171 MLK Student Union during opening hours, Monday to Saturday. *For: All UC Berkeley students.* Checked 2026-12-30
+- **[Open Computing Facility free printing](https://life.berkeley.edu/borrowing-at-berkeley/)**: A student-run computer lab with free computers, scanners and printing in the student union. Printing is capped at 200 pages per semester. Go to 171 MLK Student Union during opening hours, Monday to Saturday. *For: All UC Berkeley students.* Checked 2026-12-30 ✅
 
 ## Food · 1
 
-- **[Basic Needs Center Food Pantry](https://basicneeds.berkeley.edu/pantry)**: A campus pantry where students pick out groceries at no charge. One visit per week; closed during winter break. Fill in the one-time new student profile form, then check in with your Cal ID at the pantry. *For: UC Berkeley students.* Checked 2026-12-30
+- **[Basic Needs Center Food Pantry](https://basicneeds.berkeley.edu/pantry)**: A campus pantry where students pick out groceries at no charge. One visit per week; closed during winter break. Fill in the one-time new student profile form, then check in with your Cal ID at the pantry. *For: UC Berkeley students.* Checked 2026-12-30 ✅

@@ -47,7 +47,6 @@ name = "Campus gym"
 category = "health"
 summary = "Use of the campus fitness or recreation center."
 who = "Students."
-limits = "See the page for the exact rules."
 source = "https://student.louisville.edu/campus-recreation/play/campus-recreation-sport-equipment-availability"
 checked = 2026-12-30
 found_by = "script"

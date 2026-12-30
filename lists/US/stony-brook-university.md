@@ -3,7 +3,7 @@
 
 **2 offers** · [School website](https://www.stonybrook.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/stony-brook-university.toml)
 
-🤖 = found by a script, not read yet
+✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
 ## Software and subscriptions · 2
 
@@ -13,8 +13,8 @@ Details for each one are under its field below.
 
 ## Writing, languages, journalism and humanities · 1
 
-- **[New York Times subscription](https://guides.library.stonybrook.edu/journalism)**: Library-paid New York Times subscription for the web and the app. Needs a Stony Brook email account. Go to accessnyt.com, search for the university and register with a Stony Brook email. *For: Current students.* Checked 2026-12-30
+- **[New York Times subscription](https://guides.library.stonybrook.edu/journalism)**: Library-paid New York Times subscription for the web and the app. Needs a Stony Brook email account. Go to accessnyt.com, search for the university and register with a Stony Brook email. *For: Current students.* Checked 2026-12-30 ✅
 
 ## Health, counselling and gym · 1
 
-- **[TimelyCare](https://www.stonybrook.edu/commcms/studentaffairs/shs/TimelyCareSBU.php)**: Online counselling and health support. The page does not say in so many words that it is free; check the rules there. *For: Students.* Checked 2026-12-30 🤖
+- **[TimelyCare](https://www.stonybrook.edu/commcms/studentaffairs/shs/TimelyCareSBU.php)**: Online counselling and health support. *For: Students.* Checked 2026-12-30 ❔ 🤖

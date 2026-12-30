@@ -3,7 +3,7 @@
 
 **2 offers** · [School website](https://www.sulross.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/sul-ross-state-university.toml)
 
-🤖 = found by a script, not read yet
+✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
 ## Software and subscriptions · 1
 
@@ -13,8 +13,8 @@ Details for each one are under its field below.
 
 ## Printing · 1
 
-- **[Free printing](https://library.sulross.edu/spaces-technology/print-copy-scan/)**: A number of free printed pages or free printing on campus. See the page for the exact rules. *For: Students and staff.* Checked 2026-12-30 🤖
+- **[Free printing](https://library.sulross.edu/spaces-technology/print-copy-scan/)**: A number of free printed pages or free printing on campus. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[TimelyCare](https://www.sulross.edu/counseling-and-accessibility-services/mental-health-counseling-services/)**: Online counselling and health support. The page does not say in so many words that it is free; check the rules there. *For: Students.* Checked 2026-12-30 🤖
+- **[TimelyCare](https://www.sulross.edu/counseling-and-accessibility-services/mental-health-counseling-services/)**: Online counselling and health support. *For: Students.* Checked 2026-12-30 ✅ 🤖

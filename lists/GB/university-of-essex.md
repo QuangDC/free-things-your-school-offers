@@ -3,7 +3,7 @@
 
 **2 offers** · [School website](https://www.essex.ac.uk) · [All schools in United Kingdom](../GB.md) · [Edit this school](../../schools/GB/university-of-essex.toml)
 
-🤖 = found by a script, not read yet
+✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
 ## Writing, languages, journalism and humanities · 1
 

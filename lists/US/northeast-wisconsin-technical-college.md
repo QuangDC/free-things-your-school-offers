@@ -3,20 +3,20 @@
 
 **4 offers** · [School website](https://www.nwtc.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/northeast-wisconsin-technical-college.toml)
 
-🤖 = found by a script, not read yet
+✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
 ## Food · 1
 
-- **[Food pantry](https://www.nwtc.edu/student-experience/help-for-students)**: Groceries from the school's food pantry. See the page for the exact rules. *For: Students.* Checked 2026-12-30 🤖
+- **[Food pantry](https://www.nwtc.edu/student-experience/help-for-students)**: Groceries from the school's food pantry. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.nwtc.edu/student-experience/counseling)**: Talk with a counsellor through the school. See the page for the exact rules. *For: Students.* Checked 2026-12-30 🤖
+- **[Counselling](https://www.nwtc.edu/student-experience/counseling)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Finding a job · 1
 
-- **[Career closet](https://www.nwtc.edu/student-experience/career-services/career-closet)**: Professional clothes for interviews and career events. See the page for the exact rules. *For: Students.* Checked 2026-12-30 🤖
+- **[Career closet](https://www.nwtc.edu/student-experience/career-services/career-closet)**: Professional clothes for interviews and career events. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Legal, tax and money help · 1
 
-- **[Legal help](https://www.nwtc.edu/student-experience/help-for-students)**: Basic legal advice or help. See the page for the exact rules. *For: Students.* Checked 2026-12-30 🤖
+- **[Legal help](https://www.nwtc.edu/student-experience/help-for-students)**: Basic legal advice or help. *For: Students.* Checked 2026-12-30 ✅ 🤖

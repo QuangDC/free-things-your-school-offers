@@ -3,8 +3,8 @@
 
 **1 offer** · [School website](https://www.fnuniv.ca/) · [All schools in Canada](../CA.md) · [Edit this school](../../schools/CA/first-nations-university-of-canada.toml)
 
-🤖 = found by a script, not read yet
+✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.fnuniv.ca/university-services/student-success-services-elder-services/student-success-services/)**: Tutoring outside class to help with your courses. See the page for the exact rules. *For: Students.* Checked 2026-12-30 🤖
+- **[Tutoring](https://www.fnuniv.ca/university-services/student-success-services-elder-services/student-success-services/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖

@@ -3,7 +3,12 @@
 
 **Good for:** Wi-Fi, laundry, child care and other things that fit nowhere else.
 
-6 offers · 6 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+8 offers · 6 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+
+## Open to students of any eligible school
+
+- [Name.com domain](https://education.github.com/pack): A web address of your own, such as .dev, .app, .live or .studio.
+- [Namecheap .me domain](https://education.github.com/pack): A .me web address with an SSL certificate, good for a portfolio.
 
 ## United States · 4 schools
 

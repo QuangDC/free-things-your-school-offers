@@ -37,7 +37,6 @@ name = "Campus gym"
 category = "health"
 summary = "Use of the campus fitness or recreation center."
 who = "Students."
-limits = "See the page for the exact rules."
 source = "https://www.canterbury.ac.nz/life/sports-fitness-and-recreation"
 checked = 2026-12-30
 found_by = "script"

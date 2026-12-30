@@ -3,7 +3,7 @@
 
 **Good for:** Statistics, modelling, maps, chemistry drawings, thesis data.
 
-111 offers · 62 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+118 offers · 62 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -11,6 +11,14 @@
 - [MOSEK Personal Academic License](https://www.mosek.com/products/academic-licenses/): MOSEK optimization solver without size restrictions.
 - [JMP Student Edition](https://www.jmp.com/en/academic/jmp-student-edition): Menu-driven statistics and data visualization software for Windows and macOS.
 - [SAS Viya for Learners](https://www.sas.com/en_us/software/viya-for-learners.html): Cloud platform for data science, machine learning and statistics using SAS, Python or R.
+- [DataCamp](https://education.github.com/pack): Courses in data science, Python, R and SQL.
+- [CARTO](https://education.github.com/pack): Make maps from data and analyse places.
+- [Simple Analytics](https://education.github.com/pack): Visitor statistics for your website, without cookies.
+- [Deepnote Team plan](https://education.github.com/pack): Shared notebooks for data analysis in Python and SQL.
+- [Camber Student plan](https://education.github.com/pack): An AI agent for data and scientific work.
+- [SQLGate](https://education.github.com/pack): Work with databases on Windows.
+- [PopSQL Premium](https://education.github.com/pack): Write and share database queries.
+- [Appfigures](https://education.github.com/pack): Statistics about apps in the app stores.
 
 ## United States · 45 schools
 
@@ -53,7 +61,7 @@
 - **University of Rochester**: [ArcGIS](https://tech.rochester.edu/software/arcgis/) 🤖
 - **University of Wisconsin-Madison**: [Specialized software in InfoLabs](https://it.wisc.edu/user-services/departmental-support/free-access-to-computers-printing-equipment-on-campus-infolabs-explained/)
 - **University of Wisconsin-Milwaukee**: [Student software for personal devices](https://uwm.edu/information-technology/software/student/), [JMP](https://uwm.edu/information-technology/software/student/) 🤖
-- **University of Wyoming**: [ChemOffice Professional and Autodesk](https://www.uwyo.edu/software/), [Mathematica](https://www.uwyo.edu/software/students/) 🤖, [ChemDraw](https://www.uwyo.edu/software/students/) 🤖
+- **University of Wyoming**: [ChemOffice Professional and Autodesk](https://www.uwyo.edu/software/), [Mathematica](https://www.uwyo.edu/software/students/) 🤖
 - **Utah State University**: [Adobe, MATLAB and SolidWorks for personal computers](https://engineering.usu.edu/students/engineering-computer-lab/index)
 - **Virginia Commonwealth University**: [The Workshop equipment loans](https://library.vcu.edu/spaces-tech/the-workshop/equipment-loan/)
 - **Wayne State University**: [SPSS for Students](https://shop.prod.wayne.edu/helpdesk/helpdesk/faq)

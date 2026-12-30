@@ -37,7 +37,6 @@ name = "Adobe Creative Cloud"
 category = "software"
 summary = "Adobe apps for design, photo and video."
 who = "Students and staff."
-limits = "See the page for the exact rules."
 source = "https://www.csulb.edu/academic-technology-services/campus-software/adobe"
 checked = 2026-12-30
 found_by = "script"

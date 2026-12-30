@@ -3,7 +3,7 @@
 
 **2 offers** · [School website](https://www.harvard.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/harvard-university.toml)
 
-🤖 = found by a script, not read yet
+✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
 ## Software and subscriptions · 1
 
@@ -17,4 +17,4 @@ Details for each one are under its field below.
 
 ## Writing, languages, journalism and humanities · 1
 
-- **[Harvard Museums of Science & Culture](https://hmsc.harvard.edu/visit/)**: Free entry to the university's science and culture museums, and you can bring a guest. One guest per ID. Show your Harvard ID at admission. *For: Current Harvard ID holders.* Also for: Museums, films, sport and fun. Checked 2026-12-30
+- **[Harvard Museums of Science & Culture](https://hmsc.harvard.edu/visit/)**: Free entry to the university's science and culture museums, and you can bring a guest. One guest per ID. Show your Harvard ID at admission. *For: Current Harvard ID holders.* Also for: Museums, films, sport and fun. Checked 2026-12-30 ✅

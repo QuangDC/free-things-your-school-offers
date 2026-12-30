@@ -3,7 +3,7 @@
 
 **2 offers** · [School website](https://www.esf.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/state-university-of-new-york-college-of-environmental-science-and-forestry.toml)
 
-🤖 = found by a script, not read yet
+✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
 ## Software and subscriptions · 1
 
@@ -13,8 +13,8 @@ Details for each one are under its field below.
 
 ## Papers, notes and storage · 1
 
-- **[Microsoft 365](https://www.esf.edu/computing/services/software.php)**: Microsoft Office apps such as Word, Excel and PowerPoint. See the page for the exact rules. *For: Students and staff.* Checked 2026-12-30 🤖
+- **[Microsoft 365](https://www.esf.edu/computing/services/software.php)**: Microsoft Office apps such as Word, Excel and PowerPoint. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://www.esf.edu/graduate/life/transportation.php)**: Rides on a campus shuttle or local public transport. See the page for the exact rules. *For: Students.* Checked 2026-12-30 🤖
+- **[Bus, shuttle or transit rides](https://www.esf.edu/graduate/life/transportation.php)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖

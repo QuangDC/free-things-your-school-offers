@@ -43,21 +43,10 @@ source = "https://www.grcc.edu/employers-community/ford-fieldhouse/membership-in
 checked = 2026-12-30
 
 [[offers]]
-name = "Legal help"
-category = "other"
-summary = "Basic legal advice or help."
-who = "Students."
-limits = "See the page for the exact rules."
-source = "https://www.grcc.edu/students-resources/student-life-leadership/get-help/legal-aid"
-checked = 2026-12-30
-found_by = "script"
-
-[[offers]]
 name = "Counselling"
 category = "health"
 summary = "Talk with a counsellor through the school."
 who = "Students."
-limits = "See the page for the exact rules."
 source = "https://www.grcc.edu/students-resources/student-life-leadership/get-help"
 checked = 2026-12-30
 found_by = "script"

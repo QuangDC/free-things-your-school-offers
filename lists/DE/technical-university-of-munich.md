@@ -3,7 +3,7 @@
 
 **3 offers** · [School website](https://www.tum.de) · [All schools in Germany](../DE.md) · [Edit this school](../../schools/DE/technical-university-of-munich.toml)
 
-🤖 = found by a script, not read yet
+✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
 ## Software and subscriptions · 1
 
@@ -13,12 +13,12 @@ Details for each one are under its field below.
 
 ## Writing, languages, journalism and humanities · 1
 
-- **[Online German courses from the Virtual University of Bavaria](https://www.sprachenzentrum.tum.de/en/sz/languages/german/)**: TUM students can take online German-as-a-foreign-language courses from the vhb without paying. The Language Center recommends them mainly if you do not need ECTS credits. Register at the vhb with your TUM ID. *For: TUM students.* Also for: Help with classes. Checked 2026-12-30
+- **[Online German courses from the Virtual University of Bavaria](https://www.sprachenzentrum.tum.de/en/sz/languages/german/)**: TUM students can take online German-as-a-foreign-language courses from the vhb without paying. The Language Center recommends them mainly if you do not need ECTS credits. Register at the vhb with your TUM ID. *For: TUM students.* Also for: Help with classes. Checked 2026-12-30 ✅
 
 ## Papers, notes and storage · 1
 
-- **[LRZ Cloud Storage](https://doku.lrz.de/cloud-storage-kurzbeschreibung-11476147.html)**: The Leibniz computing centre gives each student a personal online file space at a basic level. A personal quota applies; the current size is on the LRZ quota page. Use your registered LRZ or TUM login. *For: Students and staff of TUM, LMU and the Bavarian Academy of Sciences.* Checked 2026-12-30
+- **[LRZ Cloud Storage](https://doku.lrz.de/cloud-storage-kurzbeschreibung-11476147.html)**: The Leibniz computing centre gives each student a personal online file space at a basic level. A personal quota applies; the current size is on the LRZ quota page. Use your registered LRZ or TUM login. *For: Students and staff of TUM, LMU and the Bavarian Academy of Sciences.* Checked 2026-12-30 ✅
 
 ## Legal, tax and money help · 1
 
-- **[Student legal advisory service](https://www.studierendenwerk-muenchen-oberbayern.de/en/advice-and-counselling/legal-advisory-service/)**: The Munich student services body gives confidential legal advice to students. Phone only, at set weekly hours. Call the advisory line during the hours on its page. *For: Students of universities served by Studierendenwerk München Oberbayern, which include TUM.* Checked 2026-12-30
+- **[Student legal advisory service](https://www.studierendenwerk-muenchen-oberbayern.de/en/advice-and-counselling/legal-advisory-service/)**: The Munich student services body gives confidential legal advice to students. Phone only, at set weekly hours. Call the advisory line during the hours on its page. *For: Students of universities served by Studierendenwerk München Oberbayern, which include TUM.* Checked 2026-12-30 ❔

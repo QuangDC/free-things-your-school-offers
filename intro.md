@@ -8,8 +8,9 @@ Your school probably pays for things you never heard about: software, news subsc
 
 ## Good to know
 
-- Every entry links to a page of the school or the company itself. "Checked" is the day somebody last opened that page.
+- Every entry links to a page of the school or the company itself. "Checked" is the day it was added or last read.
 - 🤖 means a small script found the offer on the school's page and nobody has read that page closely yet. Reading one and removing its `found_by` line is a quick first contribution.
+- A script opens every link again each week and marks the ones that changed. It can miss things: it only reads the page, it cannot sign in.
 - Offers change. If something is wrong or gone, [tell us](../../issues/new/choose) or fix the file.
 - Only free things are listed here, not discounts.
 - This is a community list. It is not run by, or connected to, any school or company named in it.

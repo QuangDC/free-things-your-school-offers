@@ -7,7 +7,6 @@ name = "Free printing"
 category = "printing"
 summary = "A number of free printed pages or free printing on campus."
 who = "Students."
-limits = "See the page for the exact rules."
 source = "https://www.stedwards.edu/campus-life/campus-services/commuter-resources"
 checked = 2026-12-30
 found_by = "script"
@@ -17,17 +16,6 @@ name = "Bus, shuttle or transit rides"
 category = "transport"
 summary = "Rides on a campus shuttle or local public transport."
 who = "Students."
-limits = "See the page for the exact rules."
 source = "https://www.stedwards.edu/campus-life/student-support/campus-safety/parking-commute-options"
-checked = 2026-12-30
-found_by = "script"
-
-[[offers]]
-name = "Laptops for students"
-category = "hardware"
-summary = "Laptops provided by the school."
-who = "Students."
-limits = "See the page for the exact rules."
-source = "https://library.stedwards.edu/about.html"
 checked = 2026-12-30
 found_by = "script"

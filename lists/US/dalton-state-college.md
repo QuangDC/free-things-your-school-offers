@@ -3,7 +3,7 @@
 
 **5 offers** · [School website](https://www.daltonstate.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/dalton-state-college.toml)
 
-🤖 = found by a script, not read yet
+✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
 ## Software and subscriptions · 1
 
@@ -13,20 +13,20 @@ Details for each one are under its field below.
 
 ## Writing, languages, journalism and humanities · 1
 
-- **[Grammarly](https://www.daltonstate.edu/academics/student-support/peer-education/)**: Paid version of the writing assistant. See the page for the exact rules. *For: Students.* Also for: AI tools. Checked 2026-12-30 🤖
+- **[Grammarly](https://www.daltonstate.edu/academics/student-support/peer-education/)**: Paid version of the writing assistant. *For: Students.* Also for: AI tools. Checked 2026-12-30 ✅ 🤖
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://www.daltonstate.edu/academics/library/)**: Laptops provided by the school. The page does not say in so many words that it is free; check the rules there. *For: Students.* Checked 2026-12-30 🤖
+- **[Laptops for students](https://www.daltonstate.edu/academics/library/)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
 
 ## Printing · 1
 
-- **[Free printing](https://www.daltonstate.edu/campus_life/campus-services/campus-printing/)**: A number of free printed pages or free printing on campus. See the page for the exact rules. *For: Students.* Checked 2026-12-30 🤖
+- **[Free printing](https://www.daltonstate.edu/campus_life/campus-services/campus-printing/)**: A number of free printed pages or free printing on campus. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.daltonstate.edu/campus_life/health-and-wellness/)**: Talk with a counsellor through the school. See the page for the exact rules. *For: Students.* Checked 2026-12-30 🤖
+- **[Counselling](https://www.daltonstate.edu/campus_life/health-and-wellness/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Finding a job · 1
 
-- **[Career closet](https://www.daltonstate.edu/campus_life/the-nest/career-closet/)**: Professional clothes for interviews and career events. See the page for the exact rules. *For: Students.* Checked 2026-12-30 🤖
+- **[Career closet](https://www.daltonstate.edu/campus_life/the-nest/career-closet/)**: Professional clothes for interviews and career events. *For: Students.* Checked 2026-12-30 ✅ 🤖

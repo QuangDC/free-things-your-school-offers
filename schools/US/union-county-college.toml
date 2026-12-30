@@ -7,7 +7,6 @@ name = "Career closet"
 category = "career"
 summary = "Professional clothes for interviews and career events."
 who = "Students and staff."
-limits = "See the page for the exact rules."
 source = "https://www.ucc.edu/campus-life/student-services/owls-career-closet/"
 checked = 2026-12-30
 found_by = "script"

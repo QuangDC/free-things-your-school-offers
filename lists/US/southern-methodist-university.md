@@ -3,8 +3,8 @@
 
 **1 offer** · [School website](https://www.smu.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/southern-methodist-university.toml)
 
-🤖 = found by a script, not read yet
+✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
 ## Finding a job · 1
 
-- **[Career closet](https://www.smu.edu/provost/saes/academic-support/hegi-career-center/career-closet)**: Professional clothes for interviews and career events. See the page for the exact rules. *For: Students.* Checked 2026-12-30 🤖
+- **[Career closet](https://www.smu.edu/provost/saes/academic-support/hegi-career-center/career-closet)**: Professional clothes for interviews and career events. *For: Students.* Checked 2026-12-30 ✅ 🤖

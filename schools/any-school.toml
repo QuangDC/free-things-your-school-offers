@@ -317,3 +317,636 @@ how = "Request credits from the Google Cloud for students page."
 limits = "Credits expire one year after they are issued."
 source = "https://cloud.google.com/edu/students"
 checked = 2026-12-30
+
+[[offers]]
+name = "Name.com domain"
+category = "cloud"
+summary = "A web address of your own, such as .dev, .app, .live or .studio."
+who = "Students with the GitHub Student Developer Pack."
+how = "Join the GitHub Student Developer Pack, then claim it on the pack page."
+limits = "One domain from a chosen set of endings."
+source = "https://education.github.com/pack"
+checked = 2026-12-30
+
+[[offers]]
+name = "Namecheap .me domain"
+category = "cloud"
+summary = "A .me web address with an SSL certificate, good for a portfolio."
+who = "Students with the GitHub Student Developer Pack."
+how = "Join the GitHub Student Developer Pack, then claim it on the pack page."
+limits = "Free for 1 year."
+source = "https://education.github.com/pack"
+checked = 2026-12-30
+
+[[offers]]
+name = ".TECH domain"
+category = "cloud"
+summary = "A web address ending in .tech."
+who = "Students with the GitHub Student Developer Pack."
+how = "Join the GitHub Student Developer Pack, then claim it on the pack page."
+limits = "Free for 1 year."
+source = "https://education.github.com/pack"
+checked = 2026-12-30
+
+[[offers]]
+name = "GitHub Pro"
+category = "software"
+summary = "Private projects and extra tools on GitHub."
+who = "Students with the GitHub Student Developer Pack."
+how = "Join the GitHub Student Developer Pack, then claim it on the pack page."
+limits = "While you are a student."
+source = "https://education.github.com/pack"
+checked = 2026-12-30
+
+[[offers]]
+name = "DataCamp"
+category = "learning"
+summary = "Courses in data science, Python, R and SQL."
+who = "Students with the GitHub Student Developer Pack."
+how = "Join the GitHub Student Developer Pack, then claim it on the pack page."
+limits = "Free for 3 months."
+source = "https://education.github.com/pack"
+checked = 2026-12-30
+
+[[offers]]
+name = "Boot.dev"
+category = "learning"
+summary = "Learn backend programming by doing exercises."
+who = "Students with the GitHub Student Developer Pack."
+how = "Join the GitHub Student Developer Pack, then claim it on the pack page."
+limits = "Free for 3 months."
+source = "https://education.github.com/pack"
+checked = 2026-12-30
+
+[[offers]]
+name = "Educative"
+category = "learning"
+summary = "More than 70 practical programming courses."
+who = "Students with the GitHub Student Developer Pack."
+how = "Join the GitHub Student Developer Pack, then claim it on the pack page."
+limits = "Free for 6 months."
+source = "https://education.github.com/pack"
+checked = 2026-12-30
+
+[[offers]]
+name = "Codédex Club"
+category = "learning"
+summary = "Beginner courses in Python, web development and Git."
+who = "Students with the GitHub Student Developer Pack."
+how = "Join the GitHub Student Developer Pack, then claim it on the pack page."
+limits = "Free for 1 month."
+source = "https://education.github.com/pack"
+checked = 2026-12-30
+
+[[offers]]
+name = "Scrimba Pro"
+category = "learning"
+summary = "Interactive courses in web development."
+who = "Students with the GitHub Student Developer Pack."
+how = "Join the GitHub Student Developer Pack, then claim it on the pack page."
+limits = "Free for 1 month."
+source = "https://education.github.com/pack"
+checked = 2026-12-30
+
+[[offers]]
+name = "SymfonyCasts"
+category = "learning"
+summary = "Video lessons on PHP and Symfony."
+who = "Students with the GitHub Student Developer Pack."
+how = "Join the GitHub Student Developer Pack, then claim it on the pack page."
+limits = "Free for 3 months."
+source = "https://education.github.com/pack"
+checked = 2026-12-30
+
+[[offers]]
+name = "GoRails"
+category = "learning"
+summary = "Video lessons on Ruby on Rails."
+who = "Students with the GitHub Student Developer Pack."
+how = "Join the GitHub Student Developer Pack, then claim it on the pack page."
+limits = "Free for 12 months."
+source = "https://education.github.com/pack"
+checked = 2026-12-30
+
+[[offers]]
+name = "Interview Cake"
+category = "learning"
+summary = "Practice for programming job interviews."
+who = "Students with the GitHub Student Developer Pack."
+how = "Join the GitHub Student Developer Pack, then claim it on the pack page."
+limits = "Free for 1 week."
+source = "https://education.github.com/pack"
+checked = 2026-12-30
+
+[[offers]]
+name = "AlgoExpert questions"
+category = "learning"
+summary = "Practice questions for programming job interviews."
+who = "Students with the GitHub Student Developer Pack."
+how = "Join the GitHub Student Developer Pack, then claim it on the pack page."
+limits = "20 questions are free."
+source = "https://education.github.com/pack"
+checked = 2026-12-30
+
+[[offers]]
+name = "Azure for students aged 13 to 17"
+category = "cloud"
+summary = "Microsoft cloud services for building web apps."
+who = "Students with the GitHub Student Developer Pack."
+how = "Join the GitHub Student Developer Pack, then claim it on the pack page."
+limits = "Fewer services than Azure for Students, which is for ages 18 and over."
+source = "https://education.github.com/pack"
+checked = 2026-12-30
+
+[[offers]]
+name = "Stripe credits"
+category = "cloud"
+summary = "Take card payments in a project of your own."
+who = "Students with the GitHub Student Developer Pack."
+how = "Join the GitHub Student Developer Pack, then claim it on the pack page."
+limits = "25 US dollars of credit against fees."
+source = "https://education.github.com/pack"
+checked = 2026-12-30
+
+[[offers]]
+name = "Appwrite Education plan"
+category = "cloud"
+summary = "A ready-made backend for web and mobile apps."
+who = "Students with the GitHub Student Developer Pack."
+how = "Join the GitHub Student Developer Pack, then claim it on the pack page."
+limits = "2 projects, free for 6 months."
+source = "https://education.github.com/pack"
+checked = 2026-12-30
+
+[[offers]]
+name = "Clerk Pro"
+category = "cloud"
+summary = "Sign-in and user accounts for your app."
+who = "Students with the GitHub Student Developer Pack."
+how = "Join the GitHub Student Developer Pack, then claim it on the pack page."
+limits = "While you are a student."
+source = "https://education.github.com/pack"
+checked = 2026-12-30
+
+[[offers]]
+name = "New Relic"
+category = "cloud"
+summary = "Watch how your app or server is running."
+who = "Students with the GitHub Student Developer Pack."
+how = "Join the GitHub Student Developer Pack, then claim it on the pack page."
+limits = "While you are a student."
+source = "https://education.github.com/pack"
+checked = 2026-12-30
+
+[[offers]]
+name = "Doppler Team"
+category = "software"
+summary = "Keep the passwords and keys of your projects safe."
+who = "Students with the GitHub Student Developer Pack."
+how = "Join the GitHub Student Developer Pack, then claim it on the pack page."
+limits = "While you are a student."
+source = "https://education.github.com/pack"
+checked = 2026-12-30
+
+[[offers]]
+name = "Zyte Scrapy Cloud"
+category = "cloud"
+summary = "Run web scrapers in the cloud."
+who = "Students with the GitHub Student Developer Pack."
+how = "Join the GitHub Student Developer Pack, then claim it on the pack page."
+limits = "One unit, with 120 days of data kept."
+source = "https://education.github.com/pack"
+checked = 2026-12-30
+
+[[offers]]
+name = "Arduino Cloud"
+category = "cloud"
+summary = "Program and connect Arduino boards online."
+who = "Students with the GitHub Student Developer Pack."
+how = "Join the GitHub Student Developer Pack, then claim it on the pack page."
+limits = "Free for 6 months."
+source = "https://education.github.com/pack"
+checked = 2026-12-30
+
+[[offers]]
+name = "Adafruit IO+"
+category = "cloud"
+summary = "Collect and show data from sensors and small devices."
+who = "Students with the GitHub Student Developer Pack."
+how = "Join the GitHub Student Developer Pack, then claim it on the pack page."
+limits = "Free for 1 year."
+source = "https://education.github.com/pack"
+checked = 2026-12-30
+
+[[offers]]
+name = "Pageclip"
+category = "cloud"
+summary = "Receive form entries from a simple website."
+who = "Students with the GitHub Student Developer Pack."
+how = "Join the GitHub Student Developer Pack, then claim it on the pack page."
+limits = "Basic plan, while you are a student."
+source = "https://education.github.com/pack"
+checked = 2026-12-30
+
+[[offers]]
+name = "CARTO"
+category = "cloud"
+summary = "Make maps from data and analyse places."
+who = "Students with the GitHub Student Developer Pack."
+how = "Join the GitHub Student Developer Pack, then claim it on the pack page."
+limits = "Free for 2 years."
+source = "https://education.github.com/pack"
+checked = 2026-12-30
+
+[[offers]]
+name = "Simple Analytics"
+category = "cloud"
+summary = "Visitor statistics for your website, without cookies."
+who = "Students with the GitHub Student Developer Pack."
+how = "Join the GitHub Student Developer Pack, then claim it on the pack page."
+limits = "100,000 page views a month, free for 1 year."
+source = "https://education.github.com/pack"
+checked = 2026-12-30
+
+[[offers]]
+name = "Astra Security"
+category = "cloud"
+summary = "A firewall and malware scanner for your website."
+who = "Students with the GitHub Student Developer Pack."
+how = "Join the GitHub Student Developer Pack, then claim it on the pack page."
+limits = "Free for 6 months."
+source = "https://education.github.com/pack"
+checked = 2026-12-30
+
+[[offers]]
+name = "Deepnote Team plan"
+category = "software"
+summary = "Shared notebooks for data analysis in Python and SQL."
+who = "Students with the GitHub Student Developer Pack."
+how = "Join the GitHub Student Developer Pack, then claim it on the pack page."
+limits = "While you are a student."
+source = "https://education.github.com/pack"
+checked = 2026-12-30
+
+[[offers]]
+name = "Camber Student plan"
+category = "ai"
+summary = "An AI agent for data and scientific work."
+who = "Students with the GitHub Student Developer Pack."
+how = "Join the GitHub Student Developer Pack, then claim it on the pack page."
+limits = "While you are a student."
+source = "https://education.github.com/pack"
+checked = 2026-12-30
+
+[[offers]]
+name = "Testmail Essential"
+category = "software"
+summary = "Test the emails that your app sends."
+who = "Students with the GitHub Student Developer Pack."
+how = "Join the GitHub Student Developer Pack, then claim it on the pack page."
+limits = "While you are a student."
+source = "https://education.github.com/pack"
+checked = 2026-12-30
+
+[[offers]]
+name = "BrowserStack Automate"
+category = "software"
+summary = "Test websites on real phones."
+who = "Students with the GitHub Student Developer Pack."
+how = "Join the GitHub Student Developer Pack, then claim it on the pack page."
+limits = "1 user, free for 1 year."
+source = "https://education.github.com/pack"
+checked = 2026-12-30
+
+[[offers]]
+name = "LambdaTest Live"
+category = "software"
+summary = "Test websites in many browsers."
+who = "Students with the GitHub Student Developer Pack."
+how = "Join the GitHub Student Developer Pack, then claim it on the pack page."
+limits = "Free for 1 year."
+source = "https://education.github.com/pack"
+checked = 2026-12-30
+
+[[offers]]
+name = "Polypane"
+category = "software"
+summary = "See a website at several screen sizes at once."
+who = "Students with the GitHub Student Developer Pack."
+how = "Join the GitHub Student Developer Pack, then claim it on the pack page."
+limits = "Free for 1 year."
+source = "https://education.github.com/pack"
+checked = 2026-12-30
+
+[[offers]]
+name = "Requestly Professional"
+category = "software"
+summary = "Change and test web requests while programming."
+who = "Students with the GitHub Student Developer Pack."
+how = "Join the GitHub Student Developer Pack, then claim it on the pack page."
+limits = "Free for 1 year."
+source = "https://education.github.com/pack"
+checked = 2026-12-30
+
+[[offers]]
+name = "Travis CI"
+category = "software"
+summary = "Test and build your code automatically, also in private projects."
+who = "Students with the GitHub Student Developer Pack."
+how = "Join the GitHub Student Developer Pack, then claim it on the pack page."
+limits = "While you are a student."
+source = "https://education.github.com/pack"
+checked = 2026-12-30
+
+[[offers]]
+name = "CodeScene"
+category = "software"
+summary = "Find the weak spots in your code."
+who = "Students with the GitHub Student Developer Pack."
+how = "Join the GitHub Student Developer Pack, then claim it on the pack page."
+limits = "For private GitHub projects."
+source = "https://education.github.com/pack"
+checked = 2026-12-30
+
+[[offers]]
+name = "Codecov"
+category = "software"
+summary = "See how much of your code is tested."
+who = "Students with the GitHub Student Developer Pack."
+how = "Join the GitHub Student Developer Pack, then claim it on the pack page."
+source = "https://education.github.com/pack"
+checked = 2026-12-30
+
+[[offers]]
+name = "DeepScan"
+category = "software"
+summary = "Find mistakes in JavaScript code."
+who = "Students with the GitHub Student Developer Pack."
+how = "Join the GitHub Student Developer Pack, then claim it on the pack page."
+limits = "Free for 6 months."
+source = "https://education.github.com/pack"
+checked = 2026-12-30
+
+[[offers]]
+name = "Blackfire"
+category = "software"
+summary = "Find out why PHP or Python code is slow."
+who = "Students with the GitHub Student Developer Pack."
+how = "Join the GitHub Student Developer Pack, then claim it on the pack page."
+source = "https://education.github.com/pack"
+checked = 2026-12-30
+
+[[offers]]
+name = "Honeybadger"
+category = "software"
+summary = "Get told when your app has an error."
+who = "Students with the GitHub Student Developer Pack."
+how = "Join the GitHub Student Developer Pack, then claim it on the pack page."
+limits = "Small account, free for 1 year."
+source = "https://education.github.com/pack"
+checked = 2026-12-30
+
+[[offers]]
+name = "DevCycle"
+category = "software"
+summary = "Turn features of your app on and off."
+who = "Students with the GitHub Student Developer Pack."
+how = "Join the GitHub Student Developer Pack, then claim it on the pack page."
+limits = "Starter plan, free for 1 year."
+source = "https://education.github.com/pack"
+checked = 2026-12-30
+
+[[offers]]
+name = "SQLGate"
+category = "software"
+summary = "Work with databases on Windows."
+who = "Students with the GitHub Student Developer Pack."
+how = "Join the GitHub Student Developer Pack, then claim it on the pack page."
+limits = "Free for 1 year."
+source = "https://education.github.com/pack"
+checked = 2026-12-30
+
+[[offers]]
+name = "PopSQL Premium"
+category = "software"
+summary = "Write and share database queries."
+who = "Students with the GitHub Student Developer Pack."
+how = "Join the GitHub Student Developer Pack, then claim it on the pack page."
+limits = "While you are a student."
+source = "https://education.github.com/pack"
+checked = 2026-12-30
+
+[[offers]]
+name = "Vaadin Pro"
+category = "software"
+summary = "Build web apps in Java."
+who = "Students with the GitHub Student Developer Pack."
+how = "Join the GitHub Student Developer Pack, then claim it on the pack page."
+source = "https://education.github.com/pack"
+checked = 2026-12-30
+
+[[offers]]
+name = "Xojo Pro"
+category = "software"
+summary = "Build desktop, web and mobile apps with one language."
+who = "Students with the GitHub Student Developer Pack."
+how = "Join the GitHub Student Developer Pack, then claim it on the pack page."
+limits = "While you are a student."
+source = "https://education.github.com/pack"
+checked = 2026-12-30
+
+[[offers]]
+name = "POEditor Plus"
+category = "software"
+summary = "Translate your app into other languages."
+who = "Students with the GitHub Student Developer Pack."
+how = "Join the GitHub Student Developer Pack, then claim it on the pack page."
+limits = "Free for 1 year."
+source = "https://education.github.com/pack"
+checked = 2026-12-30
+
+[[offers]]
+name = "Appfigures"
+category = "software"
+summary = "Statistics about apps in the app stores."
+who = "Students with the GitHub Student Developer Pack."
+how = "Join the GitHub Student Developer Pack, then claim it on the pack page."
+limits = "Free for 1 year."
+source = "https://education.github.com/pack"
+checked = 2026-12-30
+
+[[offers]]
+name = "IconScout icons"
+category = "software"
+summary = "60 premium icons a month for your designs."
+who = "Students with the GitHub Student Developer Pack."
+how = "Join the GitHub Student Developer Pack, then claim it on the pack page."
+limits = "Free for 1 year."
+source = "https://education.github.com/pack"
+checked = 2026-12-30
+
+[[offers]]
+name = "Icons8"
+category = "software"
+summary = "Icons, photos, illustrations and music for your projects."
+who = "Students with the GitHub Student Developer Pack."
+how = "Join the GitHub Student Developer Pack, then claim it on the pack page."
+limits = "Free for 3 months."
+source = "https://education.github.com/pack"
+checked = 2026-12-30
+
+[[offers]]
+name = "Visme Starter plan"
+category = "software"
+summary = "Make presentations, infographics and posters."
+who = "Students with the GitHub Student Developer Pack."
+how = "Join the GitHub Student Developer Pack, then claim it on the pack page."
+limits = "Free for 3 months."
+source = "https://education.github.com/pack"
+checked = 2026-12-30
+
+[[offers]]
+name = "ToDiagram Pro"
+category = "software"
+summary = "Turn data into diagrams."
+who = "Students with the GitHub Student Developer Pack."
+how = "Join the GitHub Student Developer Pack, then claim it on the pack page."
+limits = "10 documents in the cloud, AI assistant not included."
+source = "https://education.github.com/pack"
+checked = 2026-12-30
+
+[[offers]]
+name = "Neve WordPress theme"
+category = "software"
+summary = "A ready-made design for a WordPress website."
+who = "Students with the GitHub Student Developer Pack."
+how = "Join the GitHub Student Developer Pack, then claim it on the pack page."
+limits = "Agency version, free for 1 year."
+source = "https://education.github.com/pack"
+checked = 2026-12-30
+
+[[offers]]
+name = "Imgbot"
+category = "software"
+summary = "Makes the images in your GitHub projects smaller."
+who = "Students with the GitHub Student Developer Pack."
+how = "Join the GitHub Student Developer Pack, then claim it on the pack page."
+limits = "While you are a student."
+source = "https://education.github.com/pack"
+checked = 2026-12-30
+
+[[offers]]
+name = "Dashlane Premium"
+category = "software"
+summary = "Password manager."
+who = "Students with the GitHub Student Developer Pack."
+how = "Join the GitHub Student Developer Pack, then claim it on the pack page."
+limits = "Free for 6 months."
+source = "https://education.github.com/pack"
+checked = 2026-12-30
+
+[[offers]]
+name = "HazeOver"
+category = "software"
+summary = "Dims background windows on a Mac so you can focus."
+who = "Students with the GitHub Student Developer Pack."
+how = "Join the GitHub Student Developer Pack, then claim it on the pack page."
+limits = "Minor updates included."
+source = "https://education.github.com/pack"
+checked = 2026-12-30
+
+[[offers]]
+name = "PomoDone Lite"
+category = "software"
+summary = "A timer for studying in short blocks."
+who = "Students with the GitHub Student Developer Pack."
+how = "Join the GitHub Student Developer Pack, then claim it on the pack page."
+limits = "Free for 2 years."
+source = "https://education.github.com/pack"
+checked = 2026-12-30
+
+[[offers]]
+name = "Autodesk education plan"
+category = "software"
+summary = "AutoCAD, Revit, Fusion, Maya and other design software."
+who = "Students and teachers at an eligible school."
+how = "Create an Autodesk account and prove you study there."
+limits = "One year at a time, renewable, for study only."
+source = "https://www.autodesk.com/education/edu-software/overview"
+checked = 2026-12-30
+
+[[offers]]
+name = "Lumion Student"
+category = "software"
+summary = "Turn 3D building models into images and video. Same tools as Lumion Pro."
+who = "Eligible students."
+how = "Apply on the page."
+limits = "While enrolled. Images carry a small watermark."
+source = "https://lumion.com/product/students"
+checked = 2026-12-30
+
+[[offers]]
+name = "Shapr3D education licence"
+category = "software"
+summary = "3D modelling on iPad, Mac and Windows."
+who = "Students and teachers at accredited schools."
+how = "Fill in the request form. The answer comes within 3 business days."
+source = "https://www.shapr3d.com/education"
+checked = 2026-12-30
+
+[[offers]]
+name = "PTC Creo for students"
+category = "software"
+summary = "CAD software for designing parts and machines."
+who = "Students and teachers at any school level."
+how = "Choose your school level on the page."
+source = "https://www.ptc.com/en/education/free-software"
+checked = 2026-12-30
+
+[[offers]]
+name = "Axure RP for students"
+category = "software"
+summary = "Make clickable prototypes of apps and websites."
+who = "Students in a degree program."
+how = "Send the request form."
+limits = "One year at a time, renewable while you study."
+source = "https://www.axure.com/edu"
+checked = 2026-12-30
+
+[[offers]]
+name = "Qt educational licence"
+category = "software"
+summary = "Build apps for desktop, phones and devices."
+who = "Students and teachers with a school email address."
+how = "Request it on the page."
+limits = "For learning only, without support."
+source = "https://www.qt.io/development/qt-educational-license"
+checked = 2026-12-30
+
+[[offers]]
+name = "Lucidchart Education account"
+category = "software"
+summary = "Draw flowcharts and diagrams, also together."
+who = "Students and teachers."
+how = "Sign up with your school email."
+source = "https://lucid.co/lucidchart/use-cases/education"
+checked = 2026-12-30
+
+[[offers]]
+name = "YNAB for college students"
+category = "software"
+summary = "Plan your budget and follow what you spend."
+who = "College and university students."
+how = "Send proof that you are enrolled, such as a student ID card."
+limits = "Free for 1 year."
+source = "https://www.ynab.com/college"
+checked = 2026-12-30
+
+[[offers]]
+name = "AWS Educate"
+category = "learning"
+summary = "Free cloud and AI lessons with hands-on labs from Amazon."
+who = "Anyone aged 13 or over, students or not."
+how = "Sign up with an email address."
+source = "https://aws.amazon.com/education/awseducate/"
+checked = 2026-12-30

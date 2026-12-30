@@ -3,7 +3,7 @@
 
 **3 offers** · [School website](https://www.mayland.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/mayland-community-college.toml)
 
-🤖 = found by a script, not read yet
+✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
 ## Software and subscriptions · 1
 
@@ -13,9 +13,9 @@ Details for each one are under its field below.
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.mayland.edu/tutoring-services/)**: Tutoring outside class to help with your courses. See the page for the exact rules. *For: Students.* Checked 2026-12-30 🤖
+- **[Tutoring](https://www.mayland.edu/tutoring-services/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 🤖
 
 ## Health, counselling and gym · 2
 
-- **[Counselling](https://www.mayland.edu/student-life/timelycare/)**: Talk with a counsellor through the school. See the page for the exact rules. *For: Students and staff.* Checked 2026-12-30 🤖
-- **[TimelyCare](https://www.mayland.edu/student-life/timelycare/)**: Online counselling and health support. See the page for the exact rules. *For: Students and staff.* Checked 2026-12-30 🤖
+- **[Counselling](https://www.mayland.edu/student-life/timelycare/)**: Talk with a counsellor through the school. *For: Students and staff.* Checked 2026-12-30 🤖
+- **[TimelyCare](https://www.mayland.edu/student-life/timelycare/)**: Online counselling and health support. *For: Students and staff.* Checked 2026-12-30 🤖

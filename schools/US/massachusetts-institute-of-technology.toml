@@ -51,13 +51,3 @@ how = "Get it through MIT Information Systems and Technology (IS&T)."
 limits = "The overview page gives no per-product terms, so check each licence."
 source = "https://ist.mit.edu/start-students"
 checked = 2026-12-30
-
-[[offers]]
-name = "Makerspace and 3D printing"
-category = "hardware"
-summary = "Use of a makerspace or 3D printers."
-who = "Students and staff."
-limits = "See the page for the exact rules."
-source = "https://project-manus.mit.edu/making-at-mit/met-makerspace.html"
-checked = 2026-12-30
-found_by = "script"

@@ -31,13 +31,3 @@ how = "Contact the Basic Needs Program listed on the student page."
 limits = "For students experiencing hardship."
 source = "https://www.unlv.edu/students"
 checked = 2026-12-30
-
-[[offers]]
-name = "Legal help"
-category = "other"
-summary = "Basic legal advice or help."
-who = "Students and staff."
-limits = "See the page for the exact rules."
-source = "https://law.unlv.edu/christine-smith-community-service-program"
-checked = 2026-12-30
-found_by = "script"

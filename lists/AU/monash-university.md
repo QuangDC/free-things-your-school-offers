@@ -3,7 +3,7 @@
 
 **34 offers** · [School website](https://www.monash.edu) · [All schools in Australia](../AU.md) · [Edit this school](../../schools/AU/monash-university.toml)
 
-🤖 = found by a script, not read yet
+✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
 ## Software and subscriptions · 30
 
@@ -58,16 +58,16 @@ Details for each one are under its field below.
 
 ## Getting around · 1
 
-- **[MSA 7-day public transport pass](https://msa.monash.edu/support/getting-around/free-travel-pass/)**: A week of travel on trains, trams and buses anywhere in Victoria. Limited number, judged case by case, with priority to first-time applicants. Apply on the MSA form at least 7 working days ahead, then collect the pass from the SURLY library. *For: Students in financial hardship.* Checked 2026-12-30
+- **[MSA 7-day public transport pass](https://msa.monash.edu/support/getting-around/free-travel-pass/)**: A week of travel on trains, trams and buses anywhere in Victoria. Limited number, judged case by case, with priority to first-time applicants. Apply on the MSA form at least 7 working days ahead, then collect the pass from the SURLY library. *For: Students in financial hardship.* Checked 2026-12-30 ✅
 
 ## Food · 1
 
-- **[MSA Breakfast Club, Pantry and Free Food Mondays](https://msa.monash.edu/support/food-and-essentials/)**: Weekday breakfasts, weekly groceries and Monday dinners at Clayton campus. Semester only (breakfast and groceries weeks 1-12), while stock lasts. Monday dinners are at Wholefoods and the Thursday groceries are handed out on the Campus Centre Ground Floor. Go to the MSA Pantry in the Campus Centre 9-10:30am weekdays, or Thursday 12-1:30pm for groceries. *For: Monash students.* Checked 2026-12-30
+- **[MSA Breakfast Club, Pantry and Free Food Mondays](https://msa.monash.edu/support/food-and-essentials/)**: Weekday breakfasts, weekly groceries and Monday dinners at Clayton campus. Semester only (breakfast and groceries weeks 1-12), while stock lasts. Monday dinners are at Wholefoods and the Thursday groceries are handed out on the Campus Centre Ground Floor. Go to the MSA Pantry in the Campus Centre 9-10:30am weekdays, or Thursday 12-1:30pm for groceries. *For: Monash students.* Checked 2026-12-30 ✅
 
 ## Health, counselling and gym · 1
 
-- **[Free pads and tampons on campus](https://msa.monash.edu/support/food-and-essentials/)**: Bathroom dispensers across several campuses supply free period products. Located at certain bathrooms only, and supply depends on refills. Use a dispenser; the MSA page lists the locations. *For: Anyone on campus who needs them.* Checked 2026-12-30
+- **[Free pads and tampons on campus](https://msa.monash.edu/support/food-and-essentials/)**: Bathroom dispensers across several campuses supply free period products. Located at certain bathrooms only, and supply depends on refills. Use a dispenser; the MSA page lists the locations. *For: Anyone on campus who needs them.* Checked 2026-12-30 ✅
 
 ## Legal, tax and money help · 1
 
-- **[Tax Help Centre](https://msa.monash.edu/support/money-and-work/tax-help/)**: Volunteers trained by the tax office help you complete your tax return online. Runs 20 July to 31 October each year; the 2026 season has closed. Book an appointment on the MSA page and bring the listed documents. *For: People who meet the Tax Help eligibility rules on the page.* Checked 2026-12-30
+- **[Tax Help Centre](https://msa.monash.edu/support/money-and-work/tax-help/)**: Volunteers trained by the tax office help you complete your tax return online. Runs 20 July to 31 October each year; the 2026 season has closed. Book an appointment on the MSA page and bring the listed documents. *For: People who meet the Tax Help eligibility rules on the page.* Checked 2026-12-30 ✅

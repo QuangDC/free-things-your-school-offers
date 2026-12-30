@@ -3,7 +3,7 @@
 
 **3 offers** · [School website](https://www.u-tokyo.ac.jp) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/the-university-of-tokyo.toml)
 
-🤖 = found by a script, not read yet
+✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
 ## Software and subscriptions · 2
 
@@ -17,8 +17,8 @@ Details for each one are under its field below.
 
 ## Engineering and architecture · 1
 
-- **[MATLAB campus-wide licence](https://utelecon.adm.u-tokyo.ac.jp/en/matlab/)**: All university members can run MATLAB on their own devices under the campus agreement. Education and research only, no commercial use. Follow the setup steps on the utelecon site with your UTokyo Account. *For: All members of the University of Tokyo.* Also for: Science, maths and data. Checked 2026-12-30
+- **[MATLAB campus-wide licence](https://utelecon.adm.u-tokyo.ac.jp/en/matlab/)**: All university members can run MATLAB on their own devices under the campus agreement. Education and research only, no commercial use. Follow the setup steps on the utelecon site with your UTokyo Account. *For: All members of the University of Tokyo.* Also for: Science, maths and data. Checked 2026-12-30 ❔
 
 ## Papers, notes and storage · 1
 
-- **[UTokyo Microsoft License](https://utelecon.adm.u-tokyo.ac.jp/en/oc/)**: Students can download Word, Excel and other Office apps and use Microsoft's online tools. Requires the university account, not a personal Microsoft account. Set up your UTokyo Account and follow the utelecon guide. *For: UTokyo Account holders, including students.* Checked 2026-12-30
+- **[UTokyo Microsoft License](https://utelecon.adm.u-tokyo.ac.jp/en/oc/)**: Students can download Word, Excel and other Office apps and use Microsoft's online tools. Requires the university account, not a personal Microsoft account. Set up your UTokyo Account and follow the utelecon guide. *For: UTokyo Account holders, including students.* Checked 2026-12-30 ✅

@@ -3,7 +3,7 @@
 
 **2 offers** · [School website](https://howard.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/howard-university.toml)
 
-🤖 = found by a script, not read yet
+✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
 ## Software and subscriptions · 1
 
@@ -17,4 +17,4 @@ Details for each one are under its field below.
 
 ## Food · 1
 
-- **[Nourish HU student pantry](https://studentaffairs.howard.edu/pantry)**: Free food plus hygiene items, school supplies and cleaning products. By appointment only. Book an appointment through Student Affairs. *For: Currently enrolled Howard students experiencing food insecurity.* Checked 2026-12-30
+- **[Nourish HU student pantry](https://studentaffairs.howard.edu/pantry)**: Free food plus hygiene items, school supplies and cleaning products. By appointment only. Book an appointment through Student Affairs. *For: Currently enrolled Howard students experiencing food insecurity.* Checked 2026-12-30 ✅

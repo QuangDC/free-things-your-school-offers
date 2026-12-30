@@ -3,26 +3,26 @@
 
 **7 offers** · [School website](https://www.mdc.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/miami-dade-college.toml)
 
-🤖 = found by a script, not read yet
+✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://www.mdc.edu/learning-resources/tutoring-labs-technology/borrow-a-mobile-device/)**: Laptops provided by the school. The page does not say in so many words that it is free; check the rules there. *For: Students.* Checked 2026-12-30 🤖
+- **[Laptops for students](https://www.mdc.edu/learning-resources/tutoring-labs-technology/borrow-a-mobile-device/)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
 
 ## Food · 1
 
-- **[Student Food Pantry](https://mdc.edu/pantry/)**: Non-perishable food for students going through money trouble. Supplies are limited and first come, first served. Show your college ID card at the pantry; bring your own bag if you can. *For: Students enrolled in the current semester.* Checked 2026-12-30
+- **[Student Food Pantry](https://mdc.edu/pantry/)**: Non-perishable food for students going through money trouble. Supplies are limited and first come, first served. Show your college ID card at the pantry; bring your own bag if you can. *For: Students enrolled in the current semester.* Checked 2026-12-30 ❔
 
 ## Health, counselling and gym · 1
 
-- **[Confidential counseling sessions](https://libraryguides.mdc.edu/student-success-toolkit)**: Hour-long sessions with licensed counselors, on campus or online through Mantra Health. Up to 10 sessions. Ask through the Single Stop program at your campus. *For: Miami Dade College students.* Checked 2026-12-30
+- **[Confidential counseling sessions](https://libraryguides.mdc.edu/student-success-toolkit)**: Hour-long sessions with licensed counselors, on campus or online through Mantra Health. Up to 10 sessions. Ask through the Single Stop program at your campus. *For: Miami Dade College students.* Checked 2026-12-30 ✅
 
 ## Finding a job · 1
 
-- **[Career closet](https://www.mdc.edu/padron/student-life.aspx)**: Professional clothes for interviews and career events. See the page for the exact rules. *For: Students.* Checked 2026-12-30 🤖
+- **[Career closet](https://www.mdc.edu/padron/student-life.aspx)**: Professional clothes for interviews and career events. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Legal, tax and money help · 3
 
-- **[Free tax preparation](https://www.mdc.edu/singlestop/services/tax-preparation/)**: An IRS-certified preparer completes your tax return with you. Original documents are required, not copies; check the college's page for dates and income rules. Contact your campus Single Stop coordinator and bring ID, Social Security card and income forms. *For: MDC students and immediate family, through Single Stop.* Checked 2026-12-30
-- **[Single Stop financial and tax help](https://mdc.edu/singlestop/)**: One office for benefits screening, financial coaching, counseling, tax preparation and the food pantry. Services depend on your campus coordinator. Contact the Single Stop coordinator at your campus. *For: Students and their immediate family members.* Checked 2026-12-30
-- **[Single Stop support services](https://www.mdc.edu/singlestop/)**: One office for benefits screening, financial coaching, counseling and other practical help. Legal help is by referral to outside nonprofits, which may be free or low-cost. Contact the Single Stop coordinator at your campus. *For: MDC students and their immediate family members.* Checked 2026-12-30
+- **[Free tax preparation](https://www.mdc.edu/singlestop/services/tax-preparation/)**: An IRS-certified preparer completes your tax return with you. Original documents are required, not copies; check the college's page for dates and income rules. Contact your campus Single Stop coordinator and bring ID, Social Security card and income forms. *For: MDC students and immediate family, through Single Stop.* Checked 2026-12-30 ✅
+- **[Single Stop financial and tax help](https://mdc.edu/singlestop/)**: One office for benefits screening, financial coaching, counseling, tax preparation and the food pantry. Services depend on your campus coordinator. Contact the Single Stop coordinator at your campus. *For: Students and their immediate family members.* Checked 2026-12-30 ✅
+- **[Single Stop support services](https://www.mdc.edu/singlestop/)**: One office for benefits screening, financial coaching, counseling and other practical help. Legal help is by referral to outside nonprofits, which may be free or low-cost. Contact the Single Stop coordinator at your campus. *For: MDC students and their immediate family members.* Checked 2026-12-30 ✅

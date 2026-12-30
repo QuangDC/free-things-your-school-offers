@@ -3,7 +3,7 @@
 
 **1 offer** · [School website](https://www.atlantatech.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/atlanta-technical-college.toml)
 
-🤖 = found by a script, not read yet
+✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
 ## Software and subscriptions · 1
 
@@ -13,4 +13,4 @@ Details for each one are under its field below.
 
 ## Business, economics and marketing · 1
 
-- **[LinkedIn Learning](https://www.atlantatech.edu/online-learning-opportunities-at-atlanta-technical-college/)**: Online video courses on business, software and creative skills. The page does not say in so many words that it is free; check the rules there. *For: Students.* Also for: Help with classes, Finding a job. Checked 2026-12-30 🤖
+- **[LinkedIn Learning](https://www.atlantatech.edu/online-learning-opportunities-at-atlanta-technical-college/)**: Online video courses on business, software and creative skills. *For: Students.* Also for: Help with classes, Finding a job. Checked 2026-12-30 ❔ 🤖

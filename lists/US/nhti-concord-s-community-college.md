@@ -3,12 +3,12 @@
 
 **2 offers** · [School website](https://www.nhti.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/nhti-concord-s-community-college.toml)
 
-🤖 = found by a script, not read yet
+✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
 ## Food · 1
 
-- **[Food pantry](https://lynx.nhti.edu/student-services/wellness-resources/)**: Groceries from the school's food pantry. See the page for the exact rules. *For: Students.* Checked 2026-12-30 🤖
+- **[Food pantry](https://lynx.nhti.edu/student-services/wellness-resources/)**: Groceries from the school's food pantry. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Finding a job · 1
 
-- **[Career closet](https://lynx.nhti.edu/student-services/wellness-resources/lynx-pantry-and-lynx-closet/)**: Professional clothes for interviews and career events. See the page for the exact rules. *For: Students.* Checked 2026-12-30 🤖
+- **[Career closet](https://lynx.nhti.edu/student-services/wellness-resources/lynx-pantry-and-lynx-closet/)**: Professional clothes for interviews and career events. *For: Students.* Checked 2026-12-30 ✅ 🤖

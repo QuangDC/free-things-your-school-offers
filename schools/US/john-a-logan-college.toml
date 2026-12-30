@@ -7,18 +7,7 @@ name = "Microsoft 365"
 category = "software"
 summary = "Microsoft Office apps such as Word, Excel and PowerPoint."
 who = "Students."
-limits = "See the page for the exact rules."
 source = "https://www.jalc.edu/it/onedrive-office-365/"
-checked = 2026-12-30
-found_by = "script"
-
-[[offers]]
-name = "Tutoring"
-category = "learning"
-summary = "Tutoring outside class to help with your courses."
-who = "Students."
-limits = "See the page for the exact rules."
-source = "https://www.jalc.edu/student-success-center/nettutor/"
 checked = 2026-12-30
 found_by = "script"
 
@@ -27,7 +16,6 @@ name = "Counselling"
 category = "health"
 summary = "Talk with a counsellor through the school."
 who = "Students."
-limits = "See the page for the exact rules."
 source = "https://www.jalc.edu/student-success-center/free-virtual-counseling/"
 checked = 2026-12-30
 found_by = "script"

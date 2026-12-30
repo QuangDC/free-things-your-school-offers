@@ -3,7 +3,7 @@
 
 **Good for:** Writing code, putting a site or app online, practising cloud and databases.
 
-26 offers · 6 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+74 offers · 7 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -26,13 +26,61 @@
 - [GitKraken Student Plan](https://www.gitkraken.com/github-student-developer-pack-bundle): Visual Git client plus GitLens Pro for code editors.
 - [Master.dev (formerly linked as Frontend Masters) student access](https://master.dev/welcome/github-student-developers/): Video courses on front-end and web development.
 - [Google Skills credits for students](https://cloud.google.com/edu/students): 200 credits for Google Cloud hands-on labs, courses and skill badges.
+- [.TECH domain](https://education.github.com/pack): A web address ending in .tech.
+- [GitHub Pro](https://education.github.com/pack): Private projects and extra tools on GitHub.
+- [Boot.dev](https://education.github.com/pack): Learn backend programming by doing exercises.
+- [Educative](https://education.github.com/pack): More than 70 practical programming courses.
+- [Codédex Club](https://education.github.com/pack): Beginner courses in Python, web development and Git.
+- [Scrimba Pro](https://education.github.com/pack): Interactive courses in web development.
+- [SymfonyCasts](https://education.github.com/pack): Video lessons on PHP and Symfony.
+- [GoRails](https://education.github.com/pack): Video lessons on Ruby on Rails.
+- [Interview Cake](https://education.github.com/pack): Practice for programming job interviews.
+- [AlgoExpert questions](https://education.github.com/pack): Practice questions for programming job interviews.
+- [Azure for students aged 13 to 17](https://education.github.com/pack): Microsoft cloud services for building web apps.
+- [Stripe credits](https://education.github.com/pack): Take card payments in a project of your own.
+- [Appwrite Education plan](https://education.github.com/pack): A ready-made backend for web and mobile apps.
+- [Clerk Pro](https://education.github.com/pack): Sign-in and user accounts for your app.
+- [New Relic](https://education.github.com/pack): Watch how your app or server is running.
+- [Doppler Team](https://education.github.com/pack): Keep the passwords and keys of your projects safe.
+- [Zyte Scrapy Cloud](https://education.github.com/pack): Run web scrapers in the cloud.
+- [Arduino Cloud](https://education.github.com/pack): Program and connect Arduino boards online.
+- [Adafruit IO+](https://education.github.com/pack): Collect and show data from sensors and small devices.
+- [Pageclip](https://education.github.com/pack): Receive form entries from a simple website.
+- [Simple Analytics](https://education.github.com/pack): Visitor statistics for your website, without cookies.
+- [Astra Security](https://education.github.com/pack): A firewall and malware scanner for your website.
+- [Deepnote Team plan](https://education.github.com/pack): Shared notebooks for data analysis in Python and SQL.
+- [Camber Student plan](https://education.github.com/pack): An AI agent for data and scientific work.
+- [Testmail Essential](https://education.github.com/pack): Test the emails that your app sends.
+- [BrowserStack Automate](https://education.github.com/pack): Test websites on real phones.
+- [LambdaTest Live](https://education.github.com/pack): Test websites in many browsers.
+- [Polypane](https://education.github.com/pack): See a website at several screen sizes at once.
+- [Requestly Professional](https://education.github.com/pack): Change and test web requests while programming.
+- [Travis CI](https://education.github.com/pack): Test and build your code automatically, also in private projects.
+- [CodeScene](https://education.github.com/pack): Find the weak spots in your code.
+- [Codecov](https://education.github.com/pack): See how much of your code is tested.
+- [DeepScan](https://education.github.com/pack): Find mistakes in JavaScript code.
+- [Blackfire](https://education.github.com/pack): Find out why PHP or Python code is slow.
+- [Honeybadger](https://education.github.com/pack): Get told when your app has an error.
+- [DevCycle](https://education.github.com/pack): Turn features of your app on and off.
+- [SQLGate](https://education.github.com/pack): Work with databases on Windows.
+- [PopSQL Premium](https://education.github.com/pack): Write and share database queries.
+- [Vaadin Pro](https://education.github.com/pack): Build web apps in Java.
+- [Xojo Pro](https://education.github.com/pack): Build desktop, web and mobile apps with one language.
+- [POEditor Plus](https://education.github.com/pack): Translate your app into other languages.
+- [Appfigures](https://education.github.com/pack): Statistics about apps in the app stores.
+- [Neve WordPress theme](https://education.github.com/pack): A ready-made design for a WordPress website.
+- [Imgbot](https://education.github.com/pack): Makes the images in your GitHub projects smaller.
+- [Axure RP for students](https://www.axure.com/edu): Make clickable prototypes of apps and websites.
+- [Qt educational licence](https://www.qt.io/development/qt-educational-license): Build apps for desktop, phones and devices.
+- [AWS Educate](https://aws.amazon.com/education/awseducate/): Free cloud and AI lessons with hands-on labs from Amazon.
 
-## United States · 4 schools
+## United States · 5 schools
 
 - **California State University, Long Beach**: [Student Virtual Lab](https://www.csulb.edu/academic-technology-services/academic-technology-resources-for-students)
 - **California State University, Sacramento**: [Virtual computer lab](https://www.csus.edu/information-resources-technology/campus-tech-resources/student-tech-resources.html)
 - **Indiana University Indianapolis**: [UITS IT Training](https://learning.iu.edu/find-resources/resources_campus.html)
 - **Northern Arizona University**: [Virtual desktop and cloud apps](https://in.nau.edu/its/software/)
+- **University of California, Berkeley**: [Jacobs Institute tool lending](https://life.berkeley.edu/borrowing-at-berkeley/)
 
 ## Australia · 2 schools
 

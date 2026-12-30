@@ -3,7 +3,7 @@
 
 **4 offers** · [School website](https://www.unh.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/university-of-new-hampshire.toml)
 
-🤖 = found by a script, not read yet
+✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
 ## Software and subscriptions · 2
 
@@ -13,16 +13,16 @@ Details for each one are under its field below.
 
 ## Design, art, film and media · 1
 
-- **[Library of Things, including a telescope](https://library.unh.edu/services/computers-printing/equipment)**: Borrow GoPro, 360 and DSLR cameras, a telescope, microphones, umbrellas and laptops. Items differ between the Dimond, Kingsbury and Manchester libraries. The telescope and cameras are listed under Dimond Library. Borrow from a library information desk; renew through your library account. *For: UNH library account holders.* Also for: Science, maths and data, Books and library. Checked 2026-12-30
+- **[Library of Things, including a telescope](https://library.unh.edu/services/computers-printing/equipment)**: Borrow GoPro, 360 and DSLR cameras, a telescope, microphones, umbrellas and laptops. Items differ between the Dimond, Kingsbury and Manchester libraries. The telescope and cameras are listed under Dimond Library. Borrow from a library information desk; renew through your library account. *For: UNH library account holders.* Also for: Science, maths and data, Books and library. Checked 2026-12-30 ❔
 
 ## Business, economics and marketing · 1
 
-- **[The Economist](https://library.unh.edu/find/newspapers-microforms)**: Digital access to The Economist. The page does not say in so many words that it is free; check the rules there. *For: Students and staff.* Also for: Writing, languages, journalism and humanities. Checked 2026-12-30 🤖
+- **[The Economist](https://library.unh.edu/find/newspapers-microforms)**: Digital access to The Economist. *For: Students and staff.* Also for: Writing, languages, journalism and humanities. Checked 2026-12-30 ❔ 🤖
 
 ## Writing, languages, journalism and humanities · 1
 
-- **[New York Times](https://library.unh.edu/find/newspapers-microforms)**: Digital access to the New York Times. The page does not say in so many words that it is free; check the rules there. *For: Students and staff.* Checked 2026-12-30 🤖
+- **[New York Times](https://library.unh.edu/find/newspapers-microforms)**: Digital access to the New York Times. *For: Students and staff.* Checked 2026-12-30 ❔ 🤖
 
 ## Laptops and equipment to borrow · 1
 
-- **[Semester laptop loan](https://students.unh.edu/support-advocacy/basic-needs/additional-resources)**: A loaner laptop for a full semester. Needs approval each semester; stock is low and there is a waitlist. Fill in the Loaner Laptop Request Form. *For: Undergraduate and graduate students who cannot afford the technology they need.* Checked 2026-12-30
+- **[Semester laptop loan](https://students.unh.edu/support-advocacy/basic-needs/additional-resources)**: A loaner laptop for a full semester. Needs approval each semester; stock is low and there is a waitlist. Fill in the Loaner Laptop Request Form. *For: Undergraduate and graduate students who cannot afford the technology they need.* Checked 2026-12-30 ❔

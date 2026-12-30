@@ -3,7 +3,7 @@
 
 **10 offers** · [School website](https://www.utoronto.ca) · [All schools in Canada](../CA.md) · [Edit this school](../../schools/CA/university-of-toronto.toml)
 
-🤖 = found by a script, not read yet
+✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
 ## Software and subscriptions · 2
 
@@ -13,15 +13,15 @@ Details for each one are under its field below.
 
 ## Writing, languages, journalism and humanities · 1
 
-- **[New York Times digital access](https://guides.library.utoronto.ca/az/nyt)**: Library-paid access to The New York Times online, on or off campus. The library warns of intermittent sign-in errors, and NYT collects some personal data. Use the library's New York Times link and create an NYT account with your U of T email. *For: All current students, staff and faculty.* Checked 2026-12-30
+- **[New York Times digital access](https://guides.library.utoronto.ca/az/nyt)**: Library-paid access to The New York Times online, on or off campus. The library warns of intermittent sign-in errors, and NYT collects some personal data. Use the library's New York Times link and create an NYT account with your U of T email. *For: All current students, staff and faculty.* Checked 2026-12-30 ❔
 
 ## Papers, notes and storage · 1
 
-- **[Microsoft Office apps](https://www.viceprovoststudents.utoronto.ca/faq/where-can-i-access-downloads-of-productivity-software-such-as-microsoft-office/)**: Word, Excel, PowerPoint and other Office apps, online or installed on your computer. Needs an active UTORid and U of T email address. Sign in to your U of T email with your UTORid, open the Office 365 page and choose Install Office. *For: University of Toronto students.* Checked 2026-12-30
+- **[Microsoft Office apps](https://www.viceprovoststudents.utoronto.ca/faq/where-can-i-access-downloads-of-productivity-software-such-as-microsoft-office/)**: Word, Excel, PowerPoint and other Office apps, online or installed on your computer. Needs an active UTORid and U of T email address. Sign in to your U of T email with your UTORid, open the Office 365 page and choose Install Office. *For: University of Toronto students.* Checked 2026-12-30 ✅
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://library.utoronto.ca/use/service/technology-loans)**: Laptops provided by the school. The page does not say in so many words that it is free; check the rules there. *For: Students.* Checked 2026-12-30 🤖
+- **[Laptops for students](https://library.utoronto.ca/use/service/technology-loans)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
 
 ## Books and library · 1
 
@@ -29,7 +29,7 @@ Details for each one are under its field below.
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://www.utm.utoronto.ca/shuttle/)**: Rides on a campus shuttle or local public transport. See the page for the exact rules. *For: Students.* Checked 2026-12-30 🤖
+- **[Bus, shuttle or transit rides](https://www.utm.utoronto.ca/shuttle/)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Food · 1
 
@@ -37,10 +37,10 @@ Details for each one are under its field below.
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.utsc.utoronto.ca/hwc/)**: Talk with a counsellor through the school. See the page for the exact rules. *For: Students.* Checked 2026-12-30 🤖
+- **[Counselling](https://www.utsc.utoronto.ca/hwc/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Legal, tax and money help · 3
 
-- **[Downtown Legal Services](https://jackmanlaw.utoronto.ca/dls/about-us)**: Legal clinic where supervised law students help with cases, including academic offences and appeals. Eight areas of law; students pay for it through a levy. Contact the clinic, run by the Jackman Faculty of Law. *For: Full-time U of T students living in Toronto who have not opted out of the levy, and low-income Toronto residents.* Checked 2026-12-30
-- **[U of T Free Store](https://www.fs.utoronto.ca/sustainability/free-store/)**: A campus reuse shop where you can take clothes, shoes, furniture, books and office supplies without paying. Closed in reading weeks, exam periods and holidays; entry requires using stairs. Go to the store at 487 Spadina Crescent during opening hours and show your TCard. *For: Current U of T students, staff and faculty from all three campuses.* Checked 2026-12-30
+- **[Downtown Legal Services](https://jackmanlaw.utoronto.ca/dls/about-us)**: Legal clinic where supervised law students help with cases, including academic offences and appeals. Eight areas of law; students pay for it through a levy. Contact the clinic, run by the Jackman Faculty of Law. *For: Full-time U of T students living in Toronto who have not opted out of the levy, and low-income Toronto residents.* Checked 2026-12-30 ✅
+- **[U of T Free Store](https://www.fs.utoronto.ca/sustainability/free-store/)**: A campus reuse shop where you can take clothes, shoes, furniture, books and office supplies without paying. Closed in reading weeks, exam periods and holidays; entry requires using stairs. Go to the store at 487 Spadina Crescent during opening hours and show your TCard. *For: Current U of T students, staff and faculty from all three campuses.* Checked 2026-12-30 ✅
 - **[UTSU tax clinics](https://www.utsu.ca/)**: Volunteers help students prepare and submit their tax returns. Clinics are annual rather than always open. Look for the Tax Clinics and Workshops section on the UTSU site. *For: U of T students served by the UTSU.* Checked 2026-12-30

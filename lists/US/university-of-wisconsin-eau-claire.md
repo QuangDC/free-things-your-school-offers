@@ -3,7 +3,7 @@
 
 **5 offers** · [School website](https://www.uwec.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/university-of-wisconsin-eau-claire.toml)
 
-🤖 = found by a script, not read yet
+✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
 ## Software and subscriptions · 1
 
@@ -13,20 +13,20 @@ Details for each one are under its field below.
 
 ## Design, art, film and media · 1
 
-- **[Camera and equipment loans](https://library.uwec.edu/using-the-library/services/)**: Borrow equipment such as cameras, projectors or calculators. The page does not say in so many words that it is free; check the rules there. *For: Students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 🤖
+- **[Camera and equipment loans](https://library.uwec.edu/using-the-library/services/)**: Borrow equipment such as cameras, projectors or calculators. *For: Students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
 
 ## Papers, notes and storage · 1
 
-- **[Microsoft 365](https://www.uwec.edu/social-work-department/social-work-laptop-requirements)**: Microsoft Office apps such as Word, Excel and PowerPoint. See the page for the exact rules. *For: Students.* Checked 2026-12-30 🤖
+- **[Microsoft 365](https://www.uwec.edu/social-work-department/social-work-laptop-requirements)**: Microsoft Office apps such as Word, Excel and PowerPoint. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://library.uwec.edu/using-the-library/services/)**: Laptops provided by the school. The page does not say in so many words that it is free; check the rules there. *For: Students.* Checked 2026-12-30 🤖
+- **[Laptops for students](https://library.uwec.edu/using-the-library/services/)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.uwec.edu/offices-services/counseling-services)**: Talk with a counsellor through the school. See the page for the exact rules. *For: Students.* Checked 2026-12-30 🤖
+- **[Counselling](https://www.uwec.edu/offices-services/counseling-services)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Finding a job · 1
 
-- **[Career closet](https://www.uwec.edu/offices-services/career-closet)**: Professional clothes for interviews and career events. See the page for the exact rules. *For: Students.* Checked 2026-12-30 🤖
+- **[Career closet](https://www.uwec.edu/offices-services/career-closet)**: Professional clothes for interviews and career events. *For: Students.* Checked 2026-12-30 ✅ 🤖

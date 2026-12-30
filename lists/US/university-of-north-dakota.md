@@ -3,7 +3,7 @@
 
 **3 offers** · [School website](https://und.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/university-of-north-dakota.toml)
 
-🤖 = found by a script, not read yet
+✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
 ## Software and subscriptions · 1
 
@@ -13,9 +13,9 @@ Details for each one are under its field below.
 
 ## Design, art, film and media · 1
 
-- **[Adobe Acrobat Pro and Adobe Express](https://campus.und.edu/campus-services/uit/cio/adobe-rollout.html)**: Licences for Adobe's PDF editor and its web design tool. Photoshop, Illustrator and similar apps need a separate request. Sign in to Adobe with your university account. *For: Everyone in the university community, including students.* Also for: Papers, notes and storage. Checked 2026-12-30
+- **[Adobe Acrobat Pro and Adobe Express](https://campus.und.edu/campus-services/uit/cio/adobe-rollout.html)**: Licences for Adobe's PDF editor and its web design tool. Photoshop, Illustrator and similar apps need a separate request. Sign in to Adobe with your university account. *For: Everyone in the university community, including students.* Also for: Papers, notes and storage. Checked 2026-12-30 ❔
 
 ## Getting around · 2
 
-- **[Cities Area Transit bus rides](https://und.edu/student-life/student-government/services.html)**: Free rides on Grand Forks city buses, funded by Student Government. Requires your student ID. Swipe your student ID on the bus. *For: University of North Dakota students.* Checked 2026-12-30
-- **[Grand Rides Bike Share](https://und.edu/student-life/student-government/services.html)**: Free use of the local bike-share program. Needs the Movatic app; the page does not state a ride time limit. Download the Movatic app to unlock a bike. *For: All University of North Dakota students.* Checked 2026-12-30
+- **[Cities Area Transit bus rides](https://und.edu/student-life/student-government/services.html)**: Free rides on Grand Forks city buses, funded by Student Government. Requires your student ID. Swipe your student ID on the bus. *For: University of North Dakota students.* Checked 2026-12-30 ✅
+- **[Grand Rides Bike Share](https://und.edu/student-life/student-government/services.html)**: Free use of the local bike-share program. Needs the Movatic app; the page does not state a ride time limit. Download the Movatic app to unlock a bike. *For: All University of North Dakota students.* Checked 2026-12-30 ✅

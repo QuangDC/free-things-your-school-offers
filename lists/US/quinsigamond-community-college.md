@@ -3,7 +3,7 @@
 
 **5 offers** · [School website](https://www.qcc.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/quinsigamond-community-college.toml)
 
-🤖 = found by a script, not read yet
+✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
 ## Software and subscriptions · 1
 
@@ -13,20 +13,20 @@ Details for each one are under its field below.
 
 ## Design, art, film and media · 1
 
-- **[Worcester Art Museum admission](https://www.qcc.edu/news/2026/02/04/free-admission-worcester-art-museum-dont-miss-out)**: Free general admission to the Worcester Art Museum through a college partnership. Covers general admission; announced February 2026, so check it is still running. Show your college ID at the ticket desk, or use the college's code when booking online. *For: Students, faculty and staff.* Also for: Writing, languages, journalism and humanities, Museums, films, sport and fun. Checked 2026-12-30
+- **[Worcester Art Museum admission](https://www.qcc.edu/news/2026/02/04/free-admission-worcester-art-museum-dont-miss-out)**: Free general admission to the Worcester Art Museum through a college partnership. Covers general admission; announced February 2026, so check it is still running. Show your college ID at the ticket desk, or use the college's code when booking online. *For: Students, faculty and staff.* Also for: Writing, languages, journalism and humanities, Museums, films, sport and fun. Checked 2026-12-30 ✅
 
 ## Papers, notes and storage · 1
 
-- **[Microsoft 365 Education](https://www.qcc.edu/support/it-service-desk/technical-recommendations)**: Microsoft Office apps through a Microsoft 365 Education account. For current students only. See the IT Service Desk's technical recommendations page. *For: Current students.* Checked 2026-12-30
+- **[Microsoft 365 Education](https://www.qcc.edu/support/it-service-desk/technical-recommendations)**: Microsoft Office apps through a Microsoft 365 Education account. For current students only. See the IT Service Desk's technical recommendations page. *For: Current students.* Checked 2026-12-30 ✅
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://www.qcc.edu/library)**: Laptops provided by the school. The page does not say in so many words that it is free; check the rules there. *For: Students.* Checked 2026-12-30 🤖
+- **[Laptops for students](https://www.qcc.edu/library)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[Counseling and Wellness](https://www.qcc.edu/support/wellness-support)**: Confidential personal counseling and referrals to community services. No session limit is stated on the page. Contact the Office of Counseling and Wellness. *For: Quinsigamond Community College students.* Checked 2026-12-30
+- **[Counseling and Wellness](https://www.qcc.edu/support/wellness-support)**: Confidential personal counseling and referrals to community services. No session limit is stated on the page. Contact the Office of Counseling and Wellness. *For: Quinsigamond Community College students.* Checked 2026-12-30 ✅
 
 ## Legal, tax and money help · 1
 
-- **[Tax return help](https://www.qcc.edu/support/specialized-support/income-tax-assistance)**: Help with preparing a tax return. See the page for the exact rules. *For: Students.* Checked 2026-12-30 🤖
+- **[Tax return help](https://www.qcc.edu/support/specialized-support/income-tax-assistance)**: Help with preparing a tax return. *For: Students.* Checked 2026-12-30 ✅ 🤖

@@ -3,8 +3,8 @@
 
 **1 offer** · [School website](https://www.ucc.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/union-county-college.toml)
 
-🤖 = found by a script, not read yet
+✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
 ## Finding a job · 1
 
-- **[Career closet](https://www.ucc.edu/campus-life/student-services/owls-career-closet/)**: Professional clothes for interviews and career events. See the page for the exact rules. *For: Students and staff.* Checked 2026-12-30 🤖
+- **[Career closet](https://www.ucc.edu/campus-life/student-services/owls-career-closet/)**: Professional clothes for interviews and career events. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖

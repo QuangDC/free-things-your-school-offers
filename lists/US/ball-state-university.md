@@ -3,7 +3,7 @@
 
 **3 offers** · [School website](https://www.bsu.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/ball-state-university.toml)
 
-🤖 = found by a script, not read yet
+✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
 ## Software and subscriptions · 1
 
@@ -13,12 +13,12 @@ Details for each one are under its field below.
 
 ## Design, art, film and media · 1
 
-- **[Adobe Creative Cloud](https://www.bsu.edu/about/administrativeoffices/information-technology/services)**: The full set of Adobe Creative Cloud apps. Students must request access again every semester. Get it through the university's Information Technology digital tools page. *For: Students currently enrolled in courses, and employees.* Checked 2026-12-30
+- **[Adobe Creative Cloud](https://www.bsu.edu/about/administrativeoffices/information-technology/services)**: The full set of Adobe Creative Cloud apps. Students must request access again every semester. Get it through the university's Information Technology digital tools page. *For: Students currently enrolled in courses, and employees.* Checked 2026-12-30 ✅
 
 ## Food · 1
 
-- **[Community Garden produce](https://www.bsu.edu/about/administrativeoffices/dean-of-students/basic-needs-hub/food-security)**: Free fresh produce from an organically grown campus garden. Fresh garden produce, so expect supply to depend on the season. Check with studentlife@bsu.edu or the garden's Instagram for harvesting instructions before visiting. Visit the garden near Worthen Arena. *For: All Ball State students.* Checked 2026-12-30
+- **[Community Garden produce](https://www.bsu.edu/about/administrativeoffices/dean-of-students/basic-needs-hub/food-security)**: Free fresh produce from an organically grown campus garden. Fresh garden produce, so expect supply to depend on the season. Check with studentlife@bsu.edu or the garden's Instagram for harvesting instructions before visiting. Visit the garden near Worthen Arena. *For: All Ball State students.* Checked 2026-12-30 ✅
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.bsu.edu/campuslife)**: Talk with a counsellor through the school. See the page for the exact rules. *For: Students.* Checked 2026-12-30 🤖
+- **[Counselling](https://www.bsu.edu/campuslife)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖

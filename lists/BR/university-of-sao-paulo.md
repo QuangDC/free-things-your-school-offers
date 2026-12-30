@@ -3,11 +3,11 @@
 
 **2 offers** · [School website](https://www5.usp.br) · [All schools in Brazil](../BR.md) · [Edit this school](../../schools/BR/university-of-sao-paulo.toml)
 
-🤖 = found by a script, not read yet
+✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
 ## Getting around · 1
 
-- **[BUSP bus pass to the metro](https://www.fea.usp.br/fea/bilhete-unico-e-busp)**: A USP transit card covers the circular buses linking the main campus with Butantã metro station. Valid only on certain campus circular lines, with limited use. Request the Bilhete USP in your USP student system under Cartão USP. *For: USP students, teachers and staff at the São Paulo main campus.* Checked 2026-12-30
+- **[BUSP bus pass to the metro](https://www.fea.usp.br/fea/bilhete-unico-e-busp)**: A USP transit card covers the circular buses linking the main campus with Butantã metro station. Valid only on certain campus circular lines, with limited use. Request the Bilhete USP in your USP student system under Cartão USP. *For: USP students, teachers and staff at the São Paulo main campus.* Checked 2026-12-30 ✅
 
 ## Food · 1
 

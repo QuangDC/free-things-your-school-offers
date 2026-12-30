@@ -3,7 +3,7 @@
 
 **5 offers** · [School website](https://www.curtin.edu.au) · [All schools in Australia](../AU.md) · [Edit this school](../../schools/AU/curtin-university.toml)
 
-🤖 = found by a script, not read yet
+✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
 ## Software and subscriptions · 3
 
@@ -13,7 +13,7 @@ Details for each one are under its field below.
 
 ## Design, art, film and media · 1
 
-- **[Adobe Creative Cloud](https://www.curtin.edu.au/students/essentials/it/software/)**: Adobe apps for design, photo and video. See the page for the exact rules. *For: Students.* Checked 2026-12-30 🤖
+- **[Adobe Creative Cloud](https://www.curtin.edu.au/students/essentials/it/software/)**: Adobe apps for design, photo and video. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Science, maths and data · 1
 
@@ -21,11 +21,11 @@ Details for each one are under its field below.
 
 ## Writing, languages, journalism and humanities · 1
 
-- **[Grammarly Premium](https://www.curtin.edu.au/news/oasis-news/five-free-softwares-you-can-access-as-a-curtin-student/)**: The paid version of the writing assistant, covered by the library's subscription. Announced in May 2025; check that the library still offers it. Get access through the Curtin Library. *For: Curtin students.* Also for: AI tools. Checked 2026-12-30
+- **[Grammarly Premium](https://www.curtin.edu.au/news/oasis-news/five-free-softwares-you-can-access-as-a-curtin-student/)**: The paid version of the writing assistant, covered by the library's subscription. Announced in May 2025; check that the library still offers it. Get access through the Curtin Library. *For: Curtin students.* Also for: AI tools. Checked 2026-12-30 ✅
 
 ## Papers, notes and storage · 1
 
-- **[Microsoft 365](https://www.curtin.edu.au/students/essentials/it/guides/microsoft-teams/)**: Microsoft Office apps such as Word, Excel and PowerPoint. See the page for the exact rules. *For: Students.* Checked 2026-12-30 🤖
+- **[Microsoft 365](https://www.curtin.edu.au/students/essentials/it/guides/microsoft-teams/)**: Microsoft Office apps such as Word, Excel and PowerPoint. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Getting around · 1
 

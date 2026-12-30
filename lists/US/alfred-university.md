@@ -3,16 +3,16 @@
 
 **3 offers** · [School website](https://www.alfred.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/alfred-university.toml)
 
-🤖 = found by a script, not read yet
+✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://my.alfred.edu/information-technology-services/helpdesk/equipment-lending-student.cfm)**: Laptops provided by the school. The page does not say in so many words that it is free; check the rules there. *For: Students.* Checked 2026-12-30 🤖
+- **[Laptops for students](https://my.alfred.edu/information-technology-services/helpdesk/equipment-lending-student.cfm)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
 
 ## Printing · 1
 
-- **[Free printing](https://my.alfred.edu/information-technology-services/print/)**: A number of free printed pages or free printing on campus. See the page for the exact rules. *For: Students.* Checked 2026-12-30 🤖
+- **[Free printing](https://my.alfred.edu/information-technology-services/print/)**: A number of free printed pages or free printing on campus. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Finding a job · 1
 
-- **[Career closet](https://www.alfred.edu/student-life/career-development-center/)**: Professional clothes for interviews and career events. See the page for the exact rules. *For: Students.* Checked 2026-12-30 🤖
+- **[Career closet](https://www.alfred.edu/student-life/career-development-center/)**: Professional clothes for interviews and career events. *For: Students.* Checked 2026-12-30 ✅ 🤖

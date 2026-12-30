@@ -17,7 +17,6 @@ name = "Microsoft 365"
 category = "software"
 summary = "Microsoft Office apps such as Word, Excel and PowerPoint."
 who = "Students."
-limits = "The page does not say in so many words that it is free; check the rules there."
 source = "https://www.strath.ac.uk/professionalservices/is/software/"
 checked = 2026-12-30
 found_by = "script"

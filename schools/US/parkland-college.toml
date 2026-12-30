@@ -7,18 +7,7 @@ name = "Counselling"
 category = "health"
 summary = "Talk with a counsellor through the school."
 who = "Students."
-limits = "See the page for the exact rules."
 source = "https://www.parkland.edu/Main/About-Parkland/Department-Office-Directory/Counseling-Services"
-checked = 2026-12-30
-found_by = "script"
-
-[[offers]]
-name = "Food pantry"
-category = "food"
-summary = "Groceries from the school's food pantry."
-who = "Students."
-limits = "See the page for the exact rules."
-source = "https://library.parkland.edu/tutoring"
 checked = 2026-12-30
 found_by = "script"
 
@@ -27,7 +16,6 @@ name = "Free printing"
 category = "printing"
 summary = "A number of free printed pages or free printing on campus."
 who = "Students."
-limits = "See the page for the exact rules."
 source = "https://www.parkland.edu/Main/About-Parkland/Department-Office-Directory/Counseling-Services/TRiO"
 checked = 2026-12-30
 found_by = "script"
@@ -37,7 +25,6 @@ name = "New York Times"
 category = "news"
 summary = "Digital access to the New York Times."
 who = "Students and staff."
-limits = "The page does not say in so many words that it is free; check the rules there."
 source = "https://library.parkland.edu/nyt"
 checked = 2026-12-30
 found_by = "script"

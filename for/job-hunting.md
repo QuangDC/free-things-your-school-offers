@@ -3,7 +3,11 @@
 
 **Good for:** Clothes for the interview, photos, skills for your CV.
 
-198 offers · 188 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+199 offers · 188 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+
+## Open to students of any eligible school
+
+- [Interview Cake](https://education.github.com/pack): Practice for programming job interviews.
 
 ## United States · 161 schools
 

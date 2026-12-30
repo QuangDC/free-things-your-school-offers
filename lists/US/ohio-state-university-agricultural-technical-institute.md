@@ -3,7 +3,7 @@
 
 **3 offers** · [School website](https://ati.osu.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/ohio-state-university-agricultural-technical-institute.toml)
 
-🤖 = found by a script, not read yet
+✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
 ## Software and subscriptions · 1
 
@@ -13,12 +13,12 @@ Details for each one are under its field below.
 
 ## AI tools · 1
 
-- **[Google Gemini](https://ccs.osu.edu/outreach-and-education/education/ai-and-mental-health)**: Google's AI assistant through your school account. The page does not say in so many words that it is free; check the rules there. *For: Students and staff.* Checked 2026-12-30 🤖
+- **[Google Gemini](https://ccs.osu.edu/outreach-and-education/education/ai-and-mental-health)**: Google's AI assistant through your school account. *For: Students and staff.* Checked 2026-12-30 ❔ 🤖
 
 ## Help with classes · 1
 
-- **[Tutoring](https://ati.osu.edu/current-students/ohio-state-ati-students/get-help-and-support/learning-lab)**: Tutoring outside class to help with your courses. See the page for the exact rules. *For: Students.* Checked 2026-12-30 🤖
+- **[Tutoring](https://ati.osu.edu/current-students/ohio-state-ati-students/get-help-and-support/learning-lab)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Food · 1
 
-- **[Food pantry](https://ati.osu.edu/current-students/campus-services/buck-i-eats-pantry)**: Groceries from the school's food pantry. See the page for the exact rules. *For: Students.* Checked 2026-12-30 🤖
+- **[Food pantry](https://ati.osu.edu/current-students/campus-services/buck-i-eats-pantry)**: Groceries from the school's food pantry. *For: Students.* Checked 2026-12-30 ✅ 🤖

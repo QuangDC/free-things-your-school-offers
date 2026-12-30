@@ -3,7 +3,7 @@
 
 **5 offers** · [School website](https://necc.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/northern-essex-community-college.toml)
 
-🤖 = found by a script, not read yet
+✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
 ## Software and subscriptions · 2
 
@@ -13,17 +13,17 @@ Details for each one are under its field below.
 
 ## Business, economics and marketing · 1
 
-- **[LinkedIn Learning](https://necc.edu/workforce/career-services/linkedin-learning/)**: Online video courses on business, software and creative skills. See the page for the exact rules. *For: Students and staff.* Also for: Help with classes, Finding a job. Checked 2026-12-30 🤖
+- **[LinkedIn Learning](https://necc.edu/workforce/career-services/linkedin-learning/)**: Online video courses on business, software and creative skills. *For: Students and staff.* Also for: Help with classes, Finding a job. Checked 2026-12-30 ✅ 🤖
 
 ## Help with classes · 2
 
-- **[ThinkingStorm](https://necc.edu/academics/online-programs-courses/online-learning-help/)**: Live online tutoring. See the page for the exact rules. *For: Students.* Checked 2026-12-30 🤖
-- **[Tutoring](https://necc.edu/academics/academic-support-services/tutoring-center/)**: Tutoring outside class to help with your courses. See the page for the exact rules. *For: Students.* Checked 2026-12-30 🤖
+- **[ThinkingStorm](https://necc.edu/academics/online-programs-courses/online-learning-help/)**: Live online tutoring. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://necc.edu/academics/academic-support-services/tutoring-center/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://necc.edu/contact-us/directions-maps/inter-campus-public-transportation/)**: Rides on a campus shuttle or local public transport. See the page for the exact rules. *For: Students.* Checked 2026-12-30 🤖
+- **[Bus, shuttle or transit rides](https://necc.edu/contact-us/directions-maps/inter-campus-public-transportation/)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://necc.edu/student-life/support-services/)**: Talk with a counsellor through the school. See the page for the exact rules. *For: Students.* Checked 2026-12-30 🤖
+- **[Counselling](https://necc.edu/student-life/support-services/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖

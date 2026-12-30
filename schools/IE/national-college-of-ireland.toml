@@ -7,7 +7,6 @@ name = "SilverCloud"
 category = "health"
 summary = "Online self-help courses for mental health."
 who = "Students."
-limits = "See the page for the exact rules."
 source = "https://www.ncirl.ie/Students/Student-Services/Support-Services/Counselling-Service/SilverCloud"
 checked = 2026-12-30
 found_by = "script"

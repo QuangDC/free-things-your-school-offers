@@ -3,9 +3,9 @@
 
 **Good for:** Groceries and meals when money is short.
 
-289 offers · 285 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+285 offers · 281 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
-## United States · 257 schools
+## United States · 253 schools
 
 - **Abraham Baldwin Agricultural College**: [Food pantry](https://www.abac.edu/campus_life/pantry.html) 🤖
 - **Adelphi University**: [Food pantry](https://www.adelphi.edu/student-life/health-wellness-safety/) 🤖
@@ -94,7 +94,6 @@
 - **Indian Hills Community College**: [Food pantry](https://indianhills.edu/life/studentlife/wallysminimarket.php) 🤖
 - **Indian River State College**: [Food pantry](https://irsc.edu/student-life/health-wellness/) 🤖
 - **Indiana University Indianapolis**: [Paws' Pantry](https://studentaffairs.indianapolis.iu.edu/care-support/paws-pantry.html)
-- **Indiana University of Pennsylvania**: [Food pantry](https://www.iup.edu/studentlife/food-pantry/index.html) 🤖
 - **Indiana University South Bend**: [Food pantry](https://southbend.iu.edu/students/student-support-services/aes/index.html) 🤖
 - **Indiana University/Purdue University at Columbus**: [Food pantry](https://columbus.iu.edu/campus-life/pride-pantry/index.html) 🤖
 - **Iowa State University**: [Food pantry](https://cyclonehealth.iastate.edu/basic-needs-support) 🤖
@@ -161,7 +160,6 @@
 - **Pamlico Community College**: [Food pantry](https://pamlicocc.edu/student-resources/pamlico-pantry/) 🤖
 - **Park University**: [Food pantry](https://www.park.edu/life-park/parkville/park-pantry/) 🤖
 - **Parker University**: [Food pantry](https://www.parker.edu/give/) 🤖
-- **Parkland College**: [Food pantry](https://library.parkland.edu/tutoring) 🤖
 - **Pasadena City College**: [Food pantry](https://www.pasadena.edu/campus-life/lancer-pantry/index.php) 🤖
 - **Pasco-Hernando State College**: [Food pantry](https://phsc.edu/bobcat-pantry) 🤖
 - **Pearl River Community College**: [Food pantry](https://prcc.edu/prcc-opens-food-pantry-on-campus/) 🤖
@@ -246,13 +244,11 @@
 - **University of Texas Medical Branch**: [Food pantry](https://www.utmb.edu/studentlife/student-food-pantry1) 🤖
 - **University of Wisconsin - LaCrosse**: [Food pantry](https://www.uwlax.edu/info/campus-life/) 🤖
 - **University of Wisconsin-Platteville**: [Food pantry](https://www.uwplatt.edu/wellness) 🤖
-- **University of Wisconsin-Whitewater**: [Food pantry](https://www.uww.edu/students) 🤖
 - **University of Wyoming**: [Food pantry](https://www.uwyo.edu/dos/student-resources/food-pantry.html) 🤖
 - **Valencia College**: [VCentials](https://valenciacollege.edu/about/resource-development/grants/vcentials.php)
 - **Vernon College**: [Food pantry](https://www.vernoncollege.edu/food-pantry) 🤖
 - **Wake Technical Community College**: [The Nest food pantries](https://www.waketech.edu/catalog/learning-resources-support-and-services)
 - **Washington State University**: [Food pantry](https://vancouver.wsu.edu/student-life-support/basic-needs/cougar-food-pantry/) 🤖
-- **Washtenaw Community College**: [Food pantry](https://www.wccnet.edu/succeed/personal/food-pantry/) 🤖
 - **Waukesha County Technical College**: [Food pantry](https://www.wctc.edu/WCTC/Campus-Life/Wellness-and-Support) 🤖
 - **Weber State University**: [Food pantry](https://www.weber.edu/student-access-success/essentials.html) 🤖
 - **West Virginia State University**: [Food pantry](https://wvstateu.edu/students/current-students/counseling-and-wellness-services/wvsu-food-pantry/) 🤖

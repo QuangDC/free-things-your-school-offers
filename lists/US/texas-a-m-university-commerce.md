@@ -3,7 +3,7 @@
 
 **1 offer** · [School website](https://www.etamu.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/texas-a-m-university-commerce.toml)
 
-🤖 = found by a script, not read yet
+✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
 ## Software and subscriptions · 1
 
@@ -13,4 +13,4 @@ Details for each one are under its field below.
 
 ## Design, art, film and media · 1
 
-- **[Adobe Creative Cloud](https://www.etamu.edu/adobe/)**: Adobe apps for design, photo and video. See the page for the exact rules. *For: Students and staff.* Checked 2026-12-30 🤖
+- **[Adobe Creative Cloud](https://www.etamu.edu/adobe/)**: Adobe apps for design, photo and video. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖

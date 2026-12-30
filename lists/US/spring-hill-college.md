@@ -3,8 +3,8 @@
 
 **1 offer** · [School website](https://www.shc.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/spring-hill-college.toml)
 
-🤖 = found by a script, not read yet
+✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.shc.edu/student-life/campus-life/campus-safety/)**: Talk with a counsellor through the school. See the page for the exact rules. *For: Students.* Checked 2026-12-30 🤖
+- **[Counselling](https://www.shc.edu/student-life/campus-life/campus-safety/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖

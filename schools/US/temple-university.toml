@@ -37,7 +37,6 @@ name = "Food pantry"
 category = "food"
 summary = "Groceries from the school's food pantry."
 who = "Students and staff."
-limits = "See the page for the exact rules."
 source = "https://studentaffairs.temple.edu/sfc/hsc-cherry-pantry"
 checked = 2026-12-30
 found_by = "script"

@@ -3,7 +3,7 @@
 
 **3 offers** · [School website](https://www.swansea.ac.uk) · [All schools in United Kingdom](../GB.md) · [Edit this school](../../schools/GB/swansea-university.toml)
 
-🤖 = found by a script, not read yet
+✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
 ## Software and subscriptions · 1
 
@@ -13,12 +13,12 @@ Details for each one are under its field below.
 
 ## Papers, notes and storage · 1
 
-- **[Microsoft 365 for personal devices](https://hwb.swansea.ac.uk/it-services/software-enquiry/)**: Install the full Microsoft Office apps on your own computers and mobile devices. Up to five devices, valid while you are a student. Download it from the Microsoft 365 page on the student site. *For: All registered students and current staff.* Checked 2026-12-30
+- **[Microsoft 365 for personal devices](https://hwb.swansea.ac.uk/it-services/software-enquiry/)**: Install the full Microsoft Office apps on your own computers and mobile devices. Up to five devices, valid while you are a student. Download it from the Microsoft 365 page on the student site. *For: All registered students and current staff.* Checked 2026-12-30 ✅
 
 ## Laptops and equipment to borrow · 1
 
-- **[Two-week laptop loans](https://hwb.swansea.ac.uk/support-wellbeing/cost-of-living/)**: Borrow a laptop from library lockers for up to two weeks. Up to two weeks per loan. Use the laptop lockers at Singleton Park or Bay Campus. *For: Swansea University students.* Checked 2026-12-30
+- **[Two-week laptop loans](https://hwb.swansea.ac.uk/support-wellbeing/cost-of-living/)**: Borrow a laptop from library lockers for up to two weeks. Up to two weeks per loan. Use the laptop lockers at Singleton Park or Bay Campus. *For: Swansea University students.* Checked 2026-12-30 ✅
 
 ## Food · 1
 
-- **[Surplus food fridge and Monday free food](https://hwb.swansea.ac.uk/support-wellbeing/cost-of-living/)**: A campus fridge restocked daily with surplus food, plus a weekly free food morning. The free food session is on Monday mornings; stock depends on surplus. Go to the Multifaith Centre on campus. *For: Swansea University students.* Checked 2026-12-30
+- **[Surplus food fridge and Monday free food](https://hwb.swansea.ac.uk/support-wellbeing/cost-of-living/)**: A campus fridge restocked daily with surplus food, plus a weekly free food morning. The free food session is on Monday mornings; stock depends on surplus. Go to the Multifaith Centre on campus. *For: Swansea University students.* Checked 2026-12-30 ✅

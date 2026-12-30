@@ -3,7 +3,7 @@
 
 **3 offers** · [School website](https://www.ucd.ie) · [All schools in Ireland](../IE.md) · [Edit this school](../../schools/IE/university-college-dublin.toml)
 
-🤖 = found by a script, not read yet
+✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
 ## Software and subscriptions · 1
 

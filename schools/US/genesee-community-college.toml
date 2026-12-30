@@ -7,7 +7,6 @@ name = "Counselling"
 category = "health"
 summary = "Talk with a counsellor through the school."
 who = "Students."
-limits = "See the page for the exact rules."
 source = "https://www.genesee.edu/campus-life/health/counseling-center/"
 checked = 2026-12-30
 found_by = "script"
@@ -17,17 +16,6 @@ name = "Tutoring"
 category = "learning"
 summary = "Tutoring outside class to help with your courses."
 who = "Students."
-limits = "See the page for the exact rules."
 source = "https://www.genesee.edu/about/offices-departments/tutoring-center/"
-checked = 2026-12-30
-found_by = "script"
-
-[[offers]]
-name = "Legal help"
-category = "other"
-summary = "Basic legal advice or help."
-who = "Students."
-limits = "See the page for the exact rules."
-source = "https://www.genesee.edu/basicneeds/"
 checked = 2026-12-30
 found_by = "script"

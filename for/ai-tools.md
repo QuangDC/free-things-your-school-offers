@@ -3,11 +3,12 @@
 
 **Good for:** Explaining, summarising, coding help. Check your course rules first.
 
-60 offers · 58 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+61 offers · 58 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
 - [GitHub Copilot Student](https://docs.github.com/en/copilot/how-tos/copilot-on-github/set-up-copilot/enable-copilot/set-up-for-students): AI coding assistant with unlimited code completions plus a set allowance for chat and agent use.
+- [Camber Student plan](https://education.github.com/pack): An AI agent for data and scientific work.
 
 ## United States · 43 schools
 

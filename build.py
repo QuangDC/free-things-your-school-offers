@@ -20,7 +20,9 @@ COUNTRIES = json.loads((ROOT / "countries.json").read_text("utf-8"))
 OFFER = {"name", "category", "summary", "who", "how", "limits", "source", "checked", "found_by"}
 NOTE = "<!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->"
 FIRST = ["US", "AU", "GB"]  # shown before the other countries, which follow by name
+CHECKS = json.loads((ROOT / "checks.json").read_text("utf-8")) if (ROOT / "checks.json").exists() else {"opened": "", "offers": {}}  # made by recheck.py
 LINK = r"https?://[^\s<>|()\[\]\"]+"
+LEGEND = "✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet"
 NEEDED = OFFER - {"limits", "how", "found_by"}
 
 
@@ -95,6 +97,14 @@ def digital(o):
     return o["category"] in {"software", "cloud", "storage", "ai", "news"} or bool(re.search(r"linkedin learning|coursera|udemy|datacamp|o'reilly|skillshare|pluralsight|codecademy|duolingo|mango languages|rosetta|kanopy|naxos|medici\.tv|headspace|togetherall|talkcampus|timelycare|welltrack|silvercloud|big interview|studiosity|tutor\.com|brainfuse|nettutor|thinkingstorm|smarthinking", o["name"], re.I))
 
 
+def mark(o):
+    """What the last automatic visit to the page found."""
+    c = o.get("link", {})
+    if c.get("result") in ("gone", "missing", "doubt"):
+        return " ⚠️" if c.get("times", 0) >= 2 and (c["result"] == "gone" or c.get("was")) else ""
+    return {"free": " ✅", "listed": " ❔"}.get(c.get("result"), "")
+
+
 def items(offers, today):
     """A plain list: no tables and no folded sections, so it also shows in the GitHub phone app. Rows are (offer, other groups)."""
     out = []
@@ -104,7 +114,7 @@ def items(offers, today):
         old = " ⚠️ old" if (today - o["checked"]).days > 365 else ""
         old += " 🤖" if o.get("found_by") else ""
         more = f" Also for: {', '.join(also)}." if also else ""
-        out.append(f"- **[{cell(o['name'])}]({o['source']})**: {text} *For: {end(cell(o['who']))}*{more} Checked {o['checked']}{old}")
+        out.append(f"- **[{cell(o['name'])}]({o['source']})**: {text} *For: {end(cell(o['who']))}*{more} Checked {o['checked']}{mark(o)}{old}")
     return "\n".join(out)
 
 
@@ -167,6 +177,9 @@ def main():
             failed += 1
             print(f"{f.relative_to(ROOT)}: {b}")
         data[f] = d
+        if not bad:
+            for o in d["offers"]:
+                o["link"] = CHECKS["offers"].get(f.relative_to(ROOT / "schools").as_posix() + "#" + o["name"], {})
     stray = [f for f in (ROOT / "schools").rglob("*") if f.is_file() and f.suffix != ".toml" and not f.name.startswith(".")]
     for f in stray:
         failed += 1
@@ -182,7 +195,7 @@ def main():
     parts, codes = [], sorted({d["country"] for _, d in schools}, key=lambda c: (FIRST.index(c) if c in FIRST else len(FIRST), COUNTRIES[c]))
     total = sum(len(d["offers"]) for d in data.values())
     robot = sum(bool(o.get("found_by")) for d in data.values() for o in d["offers"])
-    parts.append(f"**{total} offers · {len(schools)} schools · {len(codes)} countries**\n\n{total - robot} offers were read and confirmed on the official page. {robot} are marked 🤖: a script found them and they still need a reader.\n")
+    parts.append(f"**{total} offers · {len(schools)} schools · {len(codes)} countries**\n\n{total - robot} offers were read and confirmed on the official page. {robot} are marked 🤖: a script found them and they still need a reader." + (f"\n\nEvery link was last opened by a script on **{CHECKS['opened']}**: {sum(mark(o) == ' ✅' for d in data.values() for o in d['offers'])} pages say in so many words that the offer is free." if CHECKS["opened"] else "") + f"\n\n{LEGEND}\n")
     parts.append("## 1. Find your school\n\nPick a country, then your school. Inside, everything is sorted by field of study.\n\n| Country | Schools | Offers |\n|---|---|---|")
     (ROOT / "lists").mkdir(exist_ok=True)
     for old in (ROOT / "lists").rglob("*.md"):
@@ -198,7 +211,7 @@ def main():
             local = f" ({cell(d['local_name'])})" if d.get("local_name") and d["local_name"] != d["name"] else ""
             n, apps = len(d["offers"]), sum(map(digital, d["offers"]))
             index.append(f"- **[{cell(d['name'])}]({c}/{f.stem}.md)**{local} · {n} offer{'s' if n > 1 else ''}" + (f", {apps} software and subscriptions" if apps else ""))
-            page = f"# {cell(d['name'])}{local}\n\n**{n} offer{'s' if n > 1 else ''}** · [School website]({d['website']}) · [All schools in {COUNTRIES[c]}](../{c}.md) · [Edit this school](../../{f.relative_to(ROOT).as_posix()})\n\n🤖 = found by a script, not read yet\n"
+            page = f"# {cell(d['name'])}{local}\n\n**{n} offer{'s' if n > 1 else ''}** · [School website]({d['website']}) · [All schools in {COUNTRIES[c]}](../{c}.md) · [Edit this school](../../{f.relative_to(ROOT).as_posix()})\n\n{LEGEND}\n"
             (ROOT / "lists" / c / f"{f.stem}.md").write_text("\n".join([NOTE, page, by_field(d["offers"], today)]).rstrip() + "\n", "utf-8")
         (ROOT / "lists" / f"{c}.md").write_text("\n".join([NOTE, top + "\nPress a school to see what it offers, sorted by field of study.\n"] + index) + "\n", "utf-8")
     anyone = next((d for f, d in data.items() if f.name == "any-school.toml"), None)

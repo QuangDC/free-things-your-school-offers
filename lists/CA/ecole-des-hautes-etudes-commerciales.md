@@ -3,8 +3,8 @@
 
 **1 offer** · [School website](https://www.hec.ca/) · [All schools in Canada](../CA.md) · [Edit this school](../../schools/CA/ecole-des-hautes-etudes-commerciales.toml)
 
-🤖 = found by a script, not read yet
+✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://www.hec.ca/en/library/services/borrowing-ill)**: Laptops provided by the school. The page does not say in so many words that it is free; check the rules there. *For: Students.* Checked 2026-12-30 🤖
+- **[Laptops for students](https://www.hec.ca/en/library/services/borrowing-ill)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖

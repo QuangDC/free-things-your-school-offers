@@ -7,7 +7,6 @@ name = "Free printing"
 category = "printing"
 summary = "A number of free printed pages or free printing on campus."
 who = "Students."
-limits = "See the page for the exact rules."
 source = "https://libraryguides.chabotcollege.edu/libraryinformation/studyareas"
 checked = 2026-12-30
 found_by = "script"

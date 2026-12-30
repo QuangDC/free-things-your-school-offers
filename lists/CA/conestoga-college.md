@@ -3,7 +3,7 @@
 
 **4 offers** · [School website](https://www.conestogac.on.ca/) · [All schools in Canada](../CA.md) · [Edit this school](../../schools/CA/conestoga-college.toml)
 
-🤖 = found by a script, not read yet
+✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
 ## Software and subscriptions · 2
 
@@ -13,16 +13,16 @@ Details for each one are under its field below.
 
 ## Writing, languages, journalism and humanities · 1
 
-- **[Grammarly](https://lib.conestogac.on.ca/grammarly)**: Paid version of the writing assistant. See the page for the exact rules. *For: Students and staff.* Also for: AI tools. Checked 2026-12-30 🤖
+- **[Grammarly](https://lib.conestogac.on.ca/grammarly)**: Paid version of the writing assistant. *For: Students and staff.* Also for: AI tools. Checked 2026-12-30 ✅ 🤖
 
 ## Papers, notes and storage · 1
 
-- **[Microsoft 365](https://it.conestogac.on.ca/downloads)**: Microsoft Office apps such as Word, Excel and PowerPoint. See the page for the exact rules. *For: Students.* Checked 2026-12-30 🤖
+- **[Microsoft 365](https://it.conestogac.on.ca/downloads)**: Microsoft Office apps such as Word, Excel and PowerPoint. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Help with classes · 1
 
-- **[Tutoring](https://studentsuccess.conestogac.on.ca/academic-guidance)**: Tutoring outside class to help with your courses. See the page for the exact rules. *For: Students.* Checked 2026-12-30 🤖
+- **[Tutoring](https://studentsuccess.conestogac.on.ca/academic-guidance)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://studentsuccess.conestogac.on.ca/health-and-wellness)**: Talk with a counsellor through the school. See the page for the exact rules. *For: Students.* Checked 2026-12-30 🤖
+- **[Counselling](https://studentsuccess.conestogac.on.ca/health-and-wellness)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖

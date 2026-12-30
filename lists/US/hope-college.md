@@ -3,7 +3,7 @@
 
 **3 offers** · [School website](https://www.hope.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/hope-college.toml)
 
-🤖 = found by a script, not read yet
+✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
 ## Software and subscriptions · 2
 
@@ -13,12 +13,12 @@ Details for each one are under its field below.
 
 ## Business, economics and marketing · 1
 
-- **[Wall Street Journal](https://hope.edu/library/services/information-literacy/online-tutorials.html)**: Digital access to the Wall Street Journal. See the page for the exact rules. *For: Students.* Also for: Writing, languages, journalism and humanities. Checked 2026-12-30 🤖
+- **[Wall Street Journal](https://hope.edu/library/services/information-literacy/online-tutorials.html)**: Digital access to the Wall Street Journal. *For: Students.* Also for: Writing, languages, journalism and humanities. Checked 2026-12-30 ✅ 🤖
 
 ## Writing, languages, journalism and humanities · 1
 
-- **[New York Times](https://hope.edu/library/services/information-literacy/online-tutorials.html)**: Digital access to the New York Times. See the page for the exact rules. *For: Students.* Checked 2026-12-30 🤖
+- **[New York Times](https://hope.edu/library/services/information-literacy/online-tutorials.html)**: Digital access to the New York Times. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://libguides.hope.edu/tech-lending)**: Laptops provided by the school. The page does not say in so many words that it is free; check the rules there. *For: Students.* Checked 2026-12-30 🤖
+- **[Laptops for students](https://libguides.hope.edu/tech-lending)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖

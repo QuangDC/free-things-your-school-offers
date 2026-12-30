@@ -4,13 +4,13 @@ import re
 
 STUDY = [
     ("computing", "Computing and IT", "Writing code, putting a site or app online, practising cloud and databases.",
-     r"github|jetbrains|gitkraken|\btower pro|termius|working copy|datadog|sentry|\bazure\b|heroku|mongodb|localstack|codespace|google skills|master\.dev|bootstrap|\bunity\b|git client|developer|virtual (student )?(lab|computer|desktop|workspace)|vmware|it training", ()),
+     r"\bdomain$|domain with|\.tech\b|stripe|appwrite|clerk|new relic|doppler|zyte|arduino|adafruit|pageclip|simple analytics|astra security|deepnote|camber|testmail|browserstack|lambdatest|polypane|requestly|travis ci|codescene|codecov|deepscan|blackfire|honeybadger|devcycle|sqlgate|popsql|vaadin|xojo|poeditor|appfigures|imgbot|qt educational|boot\.dev|educative|cod[eé]dex|scrimba|symfonycasts|gorails|interview cake|algoexpert|aws educate|neve wordpress|axure|github|jetbrains|gitkraken|\btower pro|termius|working copy|datadog|sentry|\bazure\b|heroku|mongodb|localstack|codespace|google skills|master\.dev|bootstrap|\bunity\b|git client|developer|virtual (student )?(lab|computer|desktop|workspace)|vmware|it training", ()),
     ("design-media", "Design, art, film and media", "Editing photos and video, drawing screens, filming, building a portfolio.",
-     r"adobe|\bcanva\b|figma|\bsketch (for|design)|foundry|nuke|\bunity\b|camtasia|camera|microphone|lighting|drawing tablet|\bav equipment|media (lab|studio)|multimedia|creative technology|creative and engineering|art and design|\bart\b|box of broadcasts|film stream|film(s|making)", ()),
+     r"iconscout|icons8|visme|axure|neve wordpress|lumion|polypane|adobe|\bcanva\b|figma|\bsketch (for|design)|foundry|nuke|\bunity\b|camtasia|camera|microphone|lighting|drawing tablet|\bav equipment|media (lab|studio)|multimedia|creative technology|creative and engineering|art and design|\bart\b|box of broadcasts|film stream|film(s|making)", ()),
     ("engineering-architecture", "Engineering and architecture", "Drawing and testing parts and buildings, making prototypes.",
-     r"autodesk|autocad|solidworks|\bansys\b|archicad|vectorworks|matlab|simulink|maker ?space|3d print|fabricat|tool lending|hand tools|invention studio|co-lab|arcgis|cityengine|labview|engineering|\bVR\b", ()),
+     r"lumion|shapr3d|\bcreo\b|arduino|adafruit|autodesk|autocad|solidworks|\bansys\b|archicad|vectorworks|matlab|simulink|maker ?space|3d print|fabricat|tool lending|hand tools|invention studio|co-lab|arcgis|cityengine|labview|engineering|\bVR\b", ()),
     ("science-maths-data", "Science, maths and data", "Statistics, modelling, maps, chemistry drawings, thesis data.",
-     r"matlab|mathematica|\bspss\b|\bsas\b|\bjmp\b|gurobi|mosek|nvivo|chemdraw|chemoffice|arcgis|statistic|calculator|planetarium|telescope|data science|research software|\beviews\b|\bstata\b|sigmaplot|\bsystat\b|labview|pymol|singlecrystal|\bcapstone\b|qualtrics|\brevman\b|survey software|structural equation|minitab|\bmaple\b|graphpad", ()),
+     r"\bcarto\b|deepnote|camber|sqlgate|popsql|datacamp|matlab|mathematica|\bspss\b|\bsas\b|\bjmp\b|gurobi|mosek|nvivo|chemdraw|chemoffice|arcgis|statistic|calculator|planetarium|telescope|data science|research software|\beviews\b|\bstata\b|sigmaplot|\bsystat\b|labview|pymol|singlecrystal|\bcapstone\b|qualtrics|\brevman\b|survey software|structural equation|minitab|\bmaple\b|graphpad", ()),
     ("business", "Business, economics and marketing", "Following markets and companies, learning job skills. For Excel and PowerPoint, see Papers, notes and storage.",
      r"wall street journal|\bwsj\b|financial times|the economist|linkedin learning|coursera|\beviews\b|economics|qualtrics|survey software|\bcanva\b|job simulation|\bjmp\b", ()),
     ("writing-languages-humanities", "Writing, languages, journalism and humanities", "Reading the news, checking your writing, citing sources, learning a language.",
@@ -19,7 +19,7 @@ STUDY = [
 # No groups yet for law or medicine: almost nothing in the list is made for those students.
 NEEDS = [
     ("office-notes-storage", "Papers, notes and storage", "Writing essays, making slides, keeping files safe. Useful in every field.",
-     r"microsoft|office 365|onedrive|notion|\bmiro\b|zoom pro|acrobat|mailbox|password manager|anti-?virus|security software|jaws|zoomtext|panopto|mirrorop|read ?& ?write|software (bundle|for personal|downloads?)|study (apps|software)|course software|it shop|tigerware|iuware|appsanywhere", ("storage",)),
+     r"dashlane|hazeover|pomodone|lucidchart|todiagram|visme|microsoft|office 365|onedrive|notion|\bmiro\b|zoom pro|acrobat|mailbox|password manager|anti-?virus|security software|jaws|zoomtext|panopto|mirrorop|read ?& ?write|software (bundle|for personal|downloads?)|study (apps|software)|course software|it shop|tigerware|iuware|appsanywhere", ("storage",)),
     ("ai-tools", "AI tools", "Explaining, summarising, coding help. Check your course rules first.", r"chatgpt|copilot|gemini|notebooklm|clarity ai|grammarly|firefly|ai assistant", ("ai",)),
     ("laptops-equipment", "Laptops and equipment to borrow", "When yours breaks, or you never had one.", r"laptop|chromebook|ipad|hotspot|equipment|headphone|calculator|camera|power charger", ("hardware",)),
     ("help-with-classes", "Help with classes", "Someone to explain a hard subject, free courses, exam practice.", r"tutor|study (help|sessions)|exam practice|learning (skills|labs?|hub)|writing (advice|lab|cent)|linkedin learning|coursera|studiosity|brainfuse|nettutor|thinkingstorm|smarthinking", ("learning",)),
@@ -29,7 +29,7 @@ NEEDS = [
     ("food", "Food", "Groceries and meals when money is short.", r"pantry|food bank|groceries|breakfast", ("food",)),
     ("health", "Health, counselling and gym", "Someone to talk to, check-ups, a place to exercise, period products.", r"counsell?ing|\bgym\b|fitness|period products", ("health",)),
     ("job-hunting", "Finding a job", "Clothes for the interview, photos, skills for your CV.", r"career|interview|headshot|professional cloth|linkedin learning|internship|closet", ("career",)),
-    ("legal-tax-money", "Legal, tax and money help", "Trouble with a landlord, a contract, a tax form or a bill.", r"legal (?!database)|legal$|attorney|law for learners|\btax\b|notary|financial (help|counselling|coaching)|advice (bureau|centre)|student advice|casework|single stop|free store", ()),
+    ("legal-tax-money", "Legal, tax and money help", "Trouble with a landlord, a contract, a tax form or a bill.", r"\bynab\b|legal (?!database)|legal$|attorney|law for learners|\btax\b|notary|financial (help|counselling|coaching)|advice (bureau|centre)|student advice|casework|single stop|free store", ()),
     ("fun-culture", "Museums, films, sport and fun", "Cheap ways to have a good weekend.", r"museum|botanic|kanopy|film|movie|tickets?\b|game|kayak|music|artspass|art collection", ("culture",)),
 ]
 ALL = [(*g[:3], re.compile(g[3], re.I), g[4]) for g in STUDY + NEEDS]

@@ -3,7 +3,7 @@
 
 **1 offer** · [School website](https://www.ncl.ac.uk/) · [All schools in United Kingdom](../GB.md) · [Edit this school](../../schools/GB/newcastle-university.toml)
 
-🤖 = found by a script, not read yet
+✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
 ## Software and subscriptions · 1
 
@@ -13,4 +13,4 @@ Details for each one are under its field below.
 
 ## Health, counselling and gym · 1
 
-- **[TalkCampus](https://www.ncl.ac.uk/wellbeing/mental-health/feeling-lonely/)**: Online peer support between students. See the page for the exact rules. *For: Students.* Checked 2026-12-30 🤖
+- **[TalkCampus](https://www.ncl.ac.uk/wellbeing/mental-health/feeling-lonely/)**: Online peer support between students. *For: Students.* Checked 2026-12-30 ✅ 🤖

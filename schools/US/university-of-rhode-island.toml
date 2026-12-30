@@ -17,7 +17,6 @@ name = "Bus, shuttle or transit rides"
 category = "transport"
 summary = "Rides on a campus shuttle or local public transport."
 who = "Students and staff."
-limits = "See the page for the exact rules."
 source = "https://web.uri.edu/commuter-housing/"
 checked = 2026-12-30
 found_by = "script"

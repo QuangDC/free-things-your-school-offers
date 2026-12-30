@@ -1,14 +1,14 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Australia
 
-**154 offers · 31 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**152 offers · 31 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
 - **[Adelaide University](AU/adelaide-university.md)** · 8 offers
 - **[Australian National University](AU/australian-national-university.md)** · 4 offers, 1 software and subscriptions
 - **[Avondale University](AU/avondale-university.md)** · 2 offers, 2 software and subscriptions
-- **[Bond University](AU/bond-university.md)** · 3 offers, 1 software and subscriptions
+- **[Bond University](AU/bond-university.md)** · 2 offers, 1 software and subscriptions
 - **[Charles Darwin University](AU/charles-darwin-university.md)** · 6 offers, 1 software and subscriptions
 - **[Curtin University](AU/curtin-university.md)** · 5 offers, 3 software and subscriptions
 - **[Federation University Australia](AU/federation-university-australia.md)** · 2 offers, 1 software and subscriptions
@@ -24,7 +24,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[TAFE Queensland](AU/tafe-queensland.md)** · 2 offers, 1 software and subscriptions
 - **[TAFE SA](AU/tafe-sa.md)** · 2 offers, 1 software and subscriptions
 - **[Torrens University Australia](AU/torrens-university-australia.md)** · 1 offer
-- **[University of Canberra](AU/university-of-canberra.md)** · 6 offers, 1 software and subscriptions
+- **[University of Canberra](AU/university-of-canberra.md)** · 5 offers, 1 software and subscriptions
 - **[University of Melbourne](AU/university-of-melbourne.md)** · 4 offers, 2 software and subscriptions
 - **[University of Queensland](AU/university-of-queensland.md)** · 4 offers, 1 software and subscriptions
 - **[University of Southern Queensland](AU/university-of-southern-queensland.md)** · 5 offers, 4 software and subscriptions

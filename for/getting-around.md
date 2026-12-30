@@ -3,9 +3,9 @@
 
 **Good for:** Buses, trains, shuttles, bikes and safe rides home.
 
-350 offers · 339 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+346 offers · 335 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
-## United States · 284 schools
+## United States · 282 schools
 
 - **Adirondack Community College**: [Bus, shuttle or transit rides](https://www.sunyacc.edu/campus-life/commuting-and-parking) 🤖
 - **Alamo Colleges District**: [VIA U-PASS](https://www.alamo.edu/VIA)
@@ -91,7 +91,6 @@
 - **Fox Valley Technical College**: [Bus, shuttle or transit rides](https://www.fvtc.edu/student-services/basic-needs-resources) 🤖
 - **Frederick Community College**: [Bus, shuttle or transit rides](https://www.frederick.edu/student-life/live-well.html) 🤖
 - **Frostburg State University**: [Bus, shuttle or transit rides](https://www.frostburg.edu/students/) 🤖
-- **Fullerton College**: [Bus, shuttle or transit rides](https://studentsupport.fullcoll.edu/resources/) 🤖
 - **Gateway Community and Technical College**: [Bus, shuttle or transit rides](https://gateway.kctcs.edu/current-students/student-life/student-id/index.aspx) 🤖
 - **George Mason University**: [Bus, shuttle or transit rides](https://www.gmu.edu/student-life/transportation) 🤖
 - **Georgetown University**: [Bus, shuttle or transit rides](https://transportation.georgetown.edu/guts/) 🤖
@@ -209,7 +208,6 @@
 - **Southern Utah University**: [Bus, shuttle or transit rides](https://www.suu.edu/iss/shuttle.html) 🤖
 - **Southwest Minnesota State University**: [Bus, shuttle or transit rides](https://www.smsu.edu/administration/deanofstudents/supporting-student-basic-needs.html) 🤖
 - **St. Cloud Technical & Community College**: [Bus, shuttle or transit rides](https://sctcc.edu/student-resources) 🤖
-- **St. Joseph College (CT)**: [Bus, shuttle or transit rides](https://www.sjc.edu/student-life/annapolis/student-services/parking-transportation) 🤖
 - **St. Petersburg College**: [Bus, shuttle or transit rides](https://studentsupport.spcollege.edu/hc/en-us) 🤖
 - **Stanford University**: [Caltrain GoPass for commuting graduate students](https://transportation.stanford.edu/getting-stanford/public-transit/caltrain-gopass/caltrain-gopass-commuting-graduate-students)
 - **State University of New York at Oswego**: [Bus, shuttle or transit rides](https://ww1.oswego.edu/transportation) 🤖
@@ -292,12 +290,11 @@
 - **Wright State University**: [Bus, shuttle or transit rides](https://www.wright.edu/facility-operations/transportation) 🤖
 - **Yeshiva University**: [Bus, shuttle or transit rides](https://library.yu.edu/katz) 🤖
 
-## Australia · 8 schools
+## Australia · 7 schools
 
 - **Curtin University**: [curtinlink on-demand bus](https://students.connect.curtin.edu.au/app/faq/a_id/3613)
 - **Flinders University**: [Campus loop buses](https://students.flinders.edu.au/uni-life/bedford-park/location/campus-bus-service), [Security escort on campus](https://students.flinders.edu.au/support)
 - **Monash University**: [MSA 7-day public transport pass](https://msa.monash.edu/support/getting-around/free-travel-pass/)
-- **University of Canberra**: [Bus, shuttle or transit rides](https://www.canberra.edu.au/future-students/life-at-uc/student-life) 🤖
 - **University of Queensland**: [St Lucia to Gatton intercampus bus](https://campuses.uq.edu.au/information-and-services/parking-transport/campus-bus/intercampus), [St Lucia after-hours safety bus](https://about.uq.edu.au/safety-and-security/keeping-safe-campus/st-lucia-after-hours-safety-bus)
 - **University of Sydney**: [Bus, shuttle or transit rides](https://www.sydney.edu.au/students/fees/materials-equipment.html) 🤖
 - **University of Wollongong**: [Electric shuttle buses](https://www.uow.edu.au/about/locations/wollongong/getting-to-campus/)
@@ -335,14 +332,13 @@
 
 - **University of São Paulo**: [BUSP bus pass to the metro](https://www.fea.usp.br/fea/bilhete-unico-e-busp)
 
-## Canada · 12 schools
+## Canada · 11 schools
 
 - **Acadia University**: [Bus, shuttle or transit rides](https://www2.acadiau.ca/safety-security/shuttle-service.html) 🤖
 - **Concordia University**: [Bus, shuttle or transit rides](https://www.concordia.ca/maps/shuttle-bus.html) 🤖
 - **Dalhousie University**: [Bus, shuttle or transit rides](https://www.dal.ca/life-at-dal/upass.html) 🤖
 - **Fanshawe College**: [Bus, shuttle or transit rides](https://www.fanshawec.ca/why-fanshawe/campuses/london-downtown/faq) 🤖
 - **McGill University**: [Bus, shuttle or transit rides](https://www.mcgill.ca/transport/shuttle) 🤖
-- **Niagara College Canada**: [Bus, shuttle or transit rides](https://www.niagaracollege.ca/studentlife/parking/) 🤖
 - **Northern Alberta Institute of Technology**: [Bus, shuttle or transit rides](https://www.nait.ca/nait/international/arriving-in-edmonton/housing) 🤖
 - **Seneca College**: [Bus, shuttle or transit rides](https://www.senecapolytechnic.ca/student-services-and-support/financial-supports.html) 🤖
 - **St. Paul University**: [Bus, shuttle or transit rides](https://ustpaul.ca/en/u-pass/) 🤖

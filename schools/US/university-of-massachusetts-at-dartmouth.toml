@@ -7,7 +7,6 @@ name = "Adobe Creative Cloud"
 category = "software"
 summary = "Adobe apps for design, photo and video."
 who = "Students and staff."
-limits = "The page does not say in so many words that it is free; check the rules there."
 source = "https://www.umassd.edu/cits/software/"
 checked = 2026-12-30
 found_by = "script"

@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Canada
 
-**141 offers · 62 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**137 offers · 61 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
@@ -13,10 +13,10 @@ Press a school to see what it offers, sorted by field of study.
 - **[British Columbia Institute of Technology](CA/british-columbia-institute-of-technology.md)** · 2 offers
 - **[Camosun College](CA/camosun-college.md)** · 3 offers
 - **[Canadian Mennonite University](CA/canadian-mennonite-university.md)** · 2 offers
-- **[Centennial College](CA/centennial-college.md)** · 2 offers
+- **[Centennial College](CA/centennial-college.md)** · 1 offer
 - **[College of New Caledonia](CA/college-of-new-caledonia.md)** · 3 offers, 1 software and subscriptions
 - **[College of the Rockies](CA/college-of-the-rockies.md)** · 1 offer
-- **[Concordia University](CA/concordia-university.md)** · 4 offers, 1 software and subscriptions
+- **[Concordia University](CA/concordia-university.md)** · 3 offers, 1 software and subscriptions
 - **[Concordia University College of Alberta](CA/concordia-university-college-of-alberta.md)** · 2 offers
 - **[Conestoga College](CA/conestoga-college.md)** · 4 offers, 2 software and subscriptions
 - **[Dalhousie University](CA/dalhousie-university.md)** · 2 offers
@@ -35,7 +35,6 @@ Press a school to see what it offers, sorted by field of study.
 - **[Mount Allison University](CA/mount-allison-university.md)** · 5 offers, 1 software and subscriptions
 - **[Mount Royal University](CA/mount-royal-university.md)** · 2 offers, 1 software and subscriptions
 - **[Mount Saint Vincent University](CA/mount-saint-vincent-university.md)** · 2 offers, 1 software and subscriptions
-- **[Niagara College Canada](CA/niagara-college-canada.md)** · 1 offer
 - **[North Island College](CA/north-island-college.md)** · 1 offer
 - **[Northern Alberta Institute of Technology](CA/northern-alberta-institute-of-technology.md)** · 1 offer
 - **[Okanagan College](CA/okanagan-college.md)** · 3 offers
@@ -45,7 +44,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[Seneca College](CA/seneca-college.md)** · 5 offers, 2 software and subscriptions
 - **[Sheridan College](CA/sheridan-college.md)** · 1 offer
 - **[Simon Fraser University](CA/simon-fraser-university.md)** · 3 offers, 2 software and subscriptions
-- **[Southern Alberta Institute of Technology](CA/southern-alberta-institute-of-technology.md)** · 3 offers, 2 software and subscriptions
+- **[Southern Alberta Institute of Technology](CA/southern-alberta-institute-of-technology.md)** · 2 offers, 2 software and subscriptions
 - **[St. Paul University](CA/st-paul-university.md)** · 1 offer
 - **[the University of Lethbridge](CA/the-university-of-lethbridge.md)** · 1 offer
 - **[Toronto Metropolitan University](CA/toronto-metropolitan-university.md)** · 2 offers

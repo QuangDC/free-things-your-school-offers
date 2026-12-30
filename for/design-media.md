@@ -3,7 +3,7 @@
 
 **Good for:** Editing photos and video, drawing screens, filming, building a portfolio.
 
-263 offers · 246 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+269 offers · 245 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -11,8 +11,15 @@
 - [Sketch for Education](https://www.sketch.com/education/): Sketch design platform with Mac app access and a 50 GB workspace.
 - [Unity Student Plan](https://unity.com/products/unity-student): Unity Pro editor for building games and 3D apps, plus an Odin license and a Synty asset bundle.
 - [Foundry Education Collective (Nuke, Mari, Katana)](https://www.foundry.com/education/students): Visual effects tools including Nuke Studio, NukeX, Mari and Katana.
+- [Polypane](https://education.github.com/pack): See a website at several screen sizes at once.
+- [IconScout icons](https://education.github.com/pack): 60 premium icons a month for your designs.
+- [Icons8](https://education.github.com/pack): Icons, photos, illustrations and music for your projects.
+- [Visme Starter plan](https://education.github.com/pack): Make presentations, infographics and posters.
+- [Neve WordPress theme](https://education.github.com/pack): A ready-made design for a WordPress website.
+- [Lumion Student](https://lumion.com/product/students): Turn 3D building models into images and video. Same tools as Lumion Pro.
+- [Axure RP for students](https://www.axure.com/edu): Make clickable prototypes of apps and websites.
 
-## United States · 209 schools
+## United States · 208 schools
 
 - **Alamo Colleges District**: [3 for Free museum admission](https://www.alamo.edu/3forfree)
 - **American River College**: [Camera and equipment loans](https://arc.losrios.edu/student-resources/library/about-the-library/computers-printing-scanning-and-wifi) 🤖
@@ -170,7 +177,6 @@
 - **The University of Alabama**: [Adobe Creative Cloud](https://oit.ua.edu/software/adobe-creative-cloud/) 🤖
 - **The University of Arizona**: [Camera and equipment loans](https://lib.arizona.edu/borrow/tech) 🤖
 - **The University of Memphis**: [McWherter Library technology checkout](https://www.memphis.edu/libraries/technology/checkouttech.php)
-- **The University of New Mexico**: [Camera and equipment loans](https://elibrary.unm.edu/) 🤖
 - **The University of Texas at Dallas**: [Camera and equipment loans](https://library.utdallas.edu/) 🤖
 - **The University of Texas at San Antonio**: [Adobe Creative Cloud](https://innovation.utsa.edu/strategic-initiatives/adobe/) 🤖
 - **The University of Texas Permian Basin**: [Camera and equipment loans](https://www.utpb.edu/library/services/) 🤖

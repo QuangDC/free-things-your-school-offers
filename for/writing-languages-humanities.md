@@ -3,7 +3,12 @@
 
 **Good for:** Reading the news, checking your writing, citing sources, learning a language.
 
-170 offers · 143 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+172 offers · 143 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+
+## Open to students of any eligible school
+
+- [Xojo Pro](https://education.github.com/pack): Build desktop, web and mobile apps with one language.
+- [POEditor Plus](https://education.github.com/pack): Translate your app into other languages.
 
 ## United States · 112 schools
 

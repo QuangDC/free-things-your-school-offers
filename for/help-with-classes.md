@@ -3,14 +3,24 @@
 
 **Good for:** Someone to explain a hard subject, free courses, exam practice.
 
-778 offers · 714 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+782 offers · 708 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
 - [Master.dev (formerly linked as Frontend Masters) student access](https://master.dev/welcome/github-student-developers/): Video courses on front-end and web development.
 - [Google Skills credits for students](https://cloud.google.com/edu/students): 200 credits for Google Cloud hands-on labs, courses and skill badges.
+- [DataCamp](https://education.github.com/pack): Courses in data science, Python, R and SQL.
+- [Boot.dev](https://education.github.com/pack): Learn backend programming by doing exercises.
+- [Educative](https://education.github.com/pack): More than 70 practical programming courses.
+- [Codédex Club](https://education.github.com/pack): Beginner courses in Python, web development and Git.
+- [Scrimba Pro](https://education.github.com/pack): Interactive courses in web development.
+- [SymfonyCasts](https://education.github.com/pack): Video lessons on PHP and Symfony.
+- [GoRails](https://education.github.com/pack): Video lessons on Ruby on Rails.
+- [Interview Cake](https://education.github.com/pack): Practice for programming job interviews.
+- [AlgoExpert questions](https://education.github.com/pack): Practice questions for programming job interviews.
+- [AWS Educate](https://aws.amazon.com/education/awseducate/): Free cloud and AI lessons with hands-on labs from Amazon.
 
-## United States · 661 schools
+## United States · 655 schools
 
 - **Adirondack Community College**: [Tutoring](https://www.sunyacc.edu/student-success/academic-support/tutoring) 🤖
 - **Aiken Technical College**: [Tutoring](https://www.atc.edu/student-life/student-services) 🤖
@@ -85,7 +95,6 @@
 - **Campbellsville University**: [Tutoring](https://www.campbellsville.edu/academics/academic-affairs/basc/tutoring-writing-center.html) 🤖
 - **Cape Cod Community College**: [Tutoring](https://capecod.edu/library/) 🤖
 - **Cape Fear Community College**: [Tutoring](https://cfcc.edu/learning-lab/tutoring/) 🤖
-- **Capitol Technology University**: [Tutoring](https://www.captechu.edu/student-experience/clubs-and-organizations) 🤖
 - **Carl Albert State College**: [Tutoring](https://carlalbert.edu/academics/tutoring/) 🤖
 - **Carl Sandburg College**: [Tutoring](https://www.sandburg.edu/sandburg-experience/student-development/tutoring.html) 🤖
 - **Carson-Newman University**: [Tutoring](https://www.cn.edu/student-success/peer-tutoring/) 🤖
@@ -169,7 +178,6 @@
 - **Eastern Maine Community College**: [Tutoring](http://www.emcc.edu/programs-training/academic-support/tutoring/) 🤖
 - **Eastern New Mexico University**: [Tutoring](https://www.enmu.edu/academics/academic-resources-services/student-success-center/tutoring-services) 🤖
 - **Eastern Oklahoma State College**: [Tutoring](https://www.eosc.edu/academics/academic-support/tutoring) 🤖
-- **Eastern Oregon University**: [Tutoring](https://www.eou.edu/reading-clinic/tutoring-clinic/) 🤖
 - **Eastern Shore Community College**: [Tutoring](https://es.vccs.edu/student-services/academic-support/) 🤖
 - **Eastern Washington University**: [Tutoring](https://www.ewu.edu/about/student-life/commuting/) 🤖
 - **Eastern Wyoming College**: [Tutoring](https://ewc.wy.edu/student-resources/student-success-center/) 🤖
@@ -264,7 +272,6 @@
 - **Jefferson College**: [Tutoring](https://www.jeffco.edu/asc/peer-tutoring/) 🤖
 - **Jefferson Community and Technical College**: [Tutoring](https://jefferson.kctcs.edu/current-students/student-resources/libraries/) 🤖
 - **Jefferson State Community College**: [Tutor.com](https://library.jeffersonstate.edu/mathlab) 🤖
-- **John A. Logan College**: [Tutoring](https://www.jalc.edu/student-success-center/nettutor/) 🤖
 - **John Wood Community College**: [Tutoring](https://www.jwcc.edu/tutoring/) 🤖
 - **Johnson C. Smith University**: [Tutoring](https://www.library.jcsu.edu/online-tutoring/) 🤖, [Tutor.com](https://www.library.jcsu.edu/online-tutoring/) 🤖
 - **Johnston Community College**: [Tutoring](https://www.johnstoncc.edu/student-support/academic-support/library-and-tutoring-services.html) 🤖
@@ -409,7 +416,6 @@
 - **Northwest State Community College**: [Tutoring](https://northweststate.edu/student-resources/) 🤖
 - **Northwest Technical College**: [Tutoring](https://www.ntcmn.edu/myntc/academic-resources/tutoring/) 🤖
 - **Northwestern College of Iowa**: [Tutoring](https://www.nwciowa.edu/student-success) 🤖
-- **Northwestern State University**: [Tutoring](https://www.nsula.edu/student-resources/) 🤖
 - **Nova Southeastern University**: [Tutoring](https://www.nova.edu/tutoring-testing/index.html) 🤖
 - **Nunez Community College**: [Tutoring](https://www.nunez.edu/tutoring/online-tutoring) 🤖
 - **Oakland University**: [Tutoring](https://www.oakland.edu/online/online-student-services/) 🤖
@@ -619,7 +625,6 @@
 - **University of Southern Indiana**: [Tutoring](https://www.usi.edu/university-division/academic-success-center/tutoring) 🤖
 - **University of Texas Southwestern Medical Center**: [Tutoring](https://www.utsouthwestern.edu/education/students/academic/tutoring.html) 🤖
 - **University of Wisconsin - LaCrosse**: [Tutoring](https://www.uwlax.edu/tutoring-and-learning-center/) 🤖
-- **University of Wisconsin-Milwaukee**: [Tutoring](https://uwm.edu/studentsuccess/) 🤖
 - **University of Wisconsin-Platteville**: [Tutoring](https://www.uwplatt.edu/department/student-advising-academic-resources/tutoring-services) 🤖
 - **University of Wisconsin-River Falls**: [Tutoring](https://www.uwrf.edu/student-life/support-and-services) 🤖
 - **University of Wisconsin-Superior**: [Tutoring](https://uwsuper.edu/academics/academic-support/educational-success-center/services-and-programs/tutoring/) 🤖
@@ -632,7 +637,6 @@
 - **Valdosta State University**: [Tutoring](https://www.valdosta.edu/academic-support-center/tutoring.php) 🤖
 - **Valparaiso University**: [Tutoring](https://www.valpo.edu/academics/learning-centers/academic-success/peer-tutoring/) 🤖
 - **Vermont State University**: [Tutoring](https://vermontstate.edu/academics/student-success/academic-support/tutoring/) 🤖
-- **Vernon College**: [Tutoring](https://www.vernoncollege.edu/tutoring-centers) 🤖
 - **Virginia Highlands Community College**: [Tutoring](https://www.vhcc.edu/online-tutoring) 🤖
 - **Virginia Tech**: [Tutoring](https://studentsuccess.vt.edu/tutoring-program.html) 🤖
 - **Virginia Western Community College**: [Tutoring](https://www.virginiawestern.edu/trio/tutoring/) 🤖

@@ -1,0 +1,41 @@
+name: Open every link again
+on:
+  schedule:
+    - cron: "17 3 * * 1"   # every Monday
+  workflow_dispatch:
+permissions:
+  contents: write
+  issues: write
+concurrency: update
+jobs:
+  recheck:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: {python-version: "3.13"}
+      - run: python recheck.py
+      - run: python build.py
+      - name: Save the results
+        run: |
+          git add checks.json README.md lists for data.json
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Open every link again"
+          git pull --rebase
+          git push
+      - name: List the links that need a person, in one issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python recheck.py --problems > problems.md
+          title="Links that need a look"
+          number=$(gh issue list --state open --search "in:title \"$title\"" --json number --jq '.[0].number // empty')
+          if [ -s problems.md ]; then
+            { echo "These pages changed or disappeared. Open one, then fix or remove the entry in its file."; echo; cat problems.md; } > body.md
+            if [ -n "$number" ]; then gh issue edit "$number" --body-file body.md; else gh issue create --title "$title" --body-file body.md; fi
+          elif [ -n "$number" ]; then
+            gh issue close "$number" --comment "Nothing left to look at."
+          fi

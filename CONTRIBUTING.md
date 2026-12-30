@@ -34,7 +34,7 @@ checked = 2026-12-30
 4. Copy the `[[offers]]` block for each further thing. `how` and `limits` may be left out.
 5. Choose **Commit changes → Propose changes → Create pull request**.
 
-An automatic check reads your file and says in plain words if something is missing. You do not need to touch `README.md`, `lists`, `for` or `data.json`: they update by themselves.
+An automatic check reads your file and says in plain words if something is missing. You do not need to touch `README.md`, `lists`, `for`, `checks.json` or `data.json`: they update by themselves.
 
 **Categories:** software, cloud, storage, ai, learning, library, news, hardware, transport, health, food, culture, printing, career, other.
 

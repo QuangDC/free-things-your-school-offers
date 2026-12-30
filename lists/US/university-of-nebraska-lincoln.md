@@ -3,7 +3,7 @@
 
 **4 offers** · [School website](https://www.unl.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/university-of-nebraska-lincoln.toml)
 
-🤖 = found by a script, not read yet
+✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
 ## Software and subscriptions · 1
 
@@ -13,16 +13,16 @@ Details for each one are under its field below.
 
 ## Design, art, film and media · 1
 
-- **[Adobe Creative Cloud](https://gsa.unl.edu/services-resources/)**: Adobe Creative Cloud apps without a personal subscription. Paid from the student technology fee. Since February 16, 2026, Creative Cloud is by request (coursework, research or creative projects) via its.nebraska.edu/adobe; all UNL students get Adobe Express. Sign in to Adobe with your student account. *For: University of Nebraska-Lincoln students.* Checked 2026-12-30
+- **[Adobe Creative Cloud](https://gsa.unl.edu/services-resources/)**: Adobe Creative Cloud apps without a personal subscription. Paid from the student technology fee. Since February 16, 2026, Creative Cloud is by request (coursework, research or creative projects) via its.nebraska.edu/adobe; all UNL students get Adobe Express. Sign in to Adobe with your student account. *For: University of Nebraska-Lincoln students.* Checked 2026-12-30 ✅
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://libraries.unl.edu/laptop-checkout/)**: Laptops provided by the school. The page does not say in so many words that it is free; check the rules there. *For: Students.* Checked 2026-12-30 🤖
+- **[Laptops for students](https://libraries.unl.edu/laptop-checkout/)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://ncta.unl.edu/counseling-and-mental-health/)**: Talk with a counsellor through the school. See the page for the exact rules. *For: Students.* Checked 2026-12-30 🤖
+- **[Counselling](https://ncta.unl.edu/counseling-and-mental-health/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Legal, tax and money help · 1
 
-- **[Student Legal Services](https://gsa.unl.edu/services-resources/)**: Legal advice and representation from practising attorneys. Funded by student fees. Contact Student Legal Services, run by the ASUN student government. *For: University of Nebraska-Lincoln students only.* Checked 2026-12-30
+- **[Student Legal Services](https://gsa.unl.edu/services-resources/)**: Legal advice and representation from practising attorneys. Funded by student fees. Contact Student Legal Services, run by the ASUN student government. *For: University of Nebraska-Lincoln students only.* Checked 2026-12-30 ✅

@@ -47,7 +47,6 @@ name = "Welltrack Boost"
 category = "health"
 summary = "Self-help tools for stress, mood and anxiety."
 who = "Students and staff."
-limits = "See the page for the exact rules."
 source = "https://wmich.edu/healthcenter/counseling/useful-apps/welltrack"
 checked = 2026-12-30
 found_by = "script"

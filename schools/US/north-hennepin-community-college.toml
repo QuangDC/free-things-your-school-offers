@@ -7,7 +7,6 @@ name = "Tutoring"
 category = "learning"
 summary = "Tutoring outside class to help with your courses."
 who = "Students."
-limits = "See the page for the exact rules."
 source = "https://www.nhcc.edu/student-resources/academic-support/tutoring"
 checked = 2026-12-30
 found_by = "script"
@@ -17,27 +16,6 @@ name = "Food pantry"
 category = "food"
 summary = "Groceries from the school's food pantry."
 who = "Students."
-limits = "The page does not say in so many words that it is free; check the rules there."
 source = "https://www.nhcc.edu/student-resources"
-checked = 2026-12-30
-found_by = "script"
-
-[[offers]]
-name = "Laptops for students"
-category = "hardware"
-summary = "Laptops provided by the school."
-who = "Students."
-limits = "See the page for the exact rules."
-source = "https://www.nhcc.edu/student-resources/technology-resources"
-checked = 2026-12-30
-found_by = "script"
-
-[[offers]]
-name = "Free printing"
-category = "printing"
-summary = "A number of free printed pages or free printing on campus."
-who = "Students."
-limits = "See the page for the exact rules."
-source = "https://www.nhcc.edu/student-resources/military-and-veteran-services"
 checked = 2026-12-30
 found_by = "script"

@@ -3,12 +3,12 @@
 
 **2 offers** · [School website](https://concordia.ab.ca/) · [All schools in Canada](../CA.md) · [Edit this school](../../schools/CA/concordia-university-college-of-alberta.toml)
 
-🤖 = found by a script, not read yet
+✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
 ## Help with classes · 1
 
-- **[Tutoring](https://concordia.ab.ca/student-services/student-life-learning/learning-services/tutoring-and-registry/)**: Tutoring outside class to help with your courses. See the page for the exact rules. *For: Students.* Checked 2026-12-30 🤖
+- **[Tutoring](https://concordia.ab.ca/student-services/student-life-learning/learning-services/tutoring-and-registry/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://concordia.ab.ca/student-services/student-life-learning/)**: Talk with a counsellor through the school. See the page for the exact rules. *For: Students.* Checked 2026-12-30 🤖
+- **[Counselling](https://concordia.ab.ca/student-services/student-life-learning/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖

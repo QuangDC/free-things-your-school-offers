@@ -3,7 +3,7 @@
 
 **5 offers** · [School website](https://louisville.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/university-of-louisville.toml)
 
-🤖 = found by a script, not read yet
+✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
 ## Software and subscriptions · 1
 
@@ -13,17 +13,17 @@ Details for each one are under its field below.
 
 ## Design, art, film and media · 2
 
-- **[Adobe, Gemini and Copilot software bundle](https://louisville.edu/its/its-students)**: Free Adobe apps including Firefly, plus Google Gemini and Notebook, Microsoft Copilot and Office. Needs a UofL account; the page does not state usage caps. Start from the ITS for Students page and sign in with your UofL account. *For: UofL students.* Also for: Papers, notes and storage, AI tools. Checked 2026-12-30
-- **[Free entry to the Speed Art Museum](https://louisville.edu/news/key-perks-city-your-cardinal-card)**: Free admission to the Speed Art Museum with a university ID. Normal business hours only. Show your Cardinal Card at the museum. *For: UofL students, faculty and staff.* Also for: Writing, languages, journalism and humanities, Museums, films, sport and fun. Checked 2026-12-30
+- **[Adobe, Gemini and Copilot software bundle](https://louisville.edu/its/its-students)**: Free Adobe apps including Firefly, plus Google Gemini and Notebook, Microsoft Copilot and Office. Needs a UofL account; the page does not state usage caps. Start from the ITS for Students page and sign in with your UofL account. *For: UofL students.* Also for: Papers, notes and storage, AI tools. Checked 2026-12-30 ✅
+- **[Free entry to the Speed Art Museum](https://louisville.edu/news/key-perks-city-your-cardinal-card)**: Free admission to the Speed Art Museum with a university ID. Normal business hours only. Show your Cardinal Card at the museum. *For: UofL students, faculty and staff.* Also for: Writing, languages, journalism and humanities, Museums, films, sport and fun. Checked 2026-12-30 ✅
 
 ## Science, maths and data · 1
 
-- **[Supplies for Success, Free Store and Hire Attire](https://student.louisville.edu/student-success-center/savyguide)**: Free notebooks and pens, loans of calculators and lab goggles, free clothes and free interview wear. Calculators and lab goggles are loans; notebooks and pens are yours to keep. Visit each service on campus or ask your Student Success Coordinator. *For: UofL students.* Also for: Finding a job, Legal, tax and money help. Checked 2026-12-30
+- **[Supplies for Success, Free Store and Hire Attire](https://student.louisville.edu/student-success-center/savyguide)**: Free notebooks and pens, loans of calculators and lab goggles, free clothes and free interview wear. Calculators and lab goggles are loans; notebooks and pens are yours to keep. Visit each service on campus or ask your Student Success Coordinator. *For: UofL students.* Also for: Finding a job, Legal, tax and money help. Checked 2026-12-30 ✅
 
 ## Getting around · 1
 
-- **[Free TARC buses](https://student.louisville.edu/student-success-center/savyguide)**: Ride any TARC city bus free, including the 94 Cardinal Shuttle. The free ride requires the Token Transit app. Redeem the UofL pass in the Token Transit app and show or scan it on boarding. *For: UofL students and employees.* Checked 2026-12-30
+- **[Free TARC buses](https://student.louisville.edu/student-success-center/savyguide)**: Ride any TARC city bus free, including the 94 Cardinal Shuttle. The free ride requires the Token Transit app. Redeem the UofL pass in the Token Transit app and show or scan it on boarding. *For: UofL students and employees.* Checked 2026-12-30 ✅
 
 ## Health, counselling and gym · 1
 
-- **[Campus gym](https://student.louisville.edu/campus-recreation/play/campus-recreation-sport-equipment-availability)**: Use of the campus fitness or recreation center. See the page for the exact rules. *For: Students.* Checked 2026-12-30 🤖
+- **[Campus gym](https://student.louisville.edu/campus-recreation/play/campus-recreation-sport-equipment-availability)**: Use of the campus fitness or recreation center. *For: Students.* Checked 2026-12-30 ✅ 🤖
