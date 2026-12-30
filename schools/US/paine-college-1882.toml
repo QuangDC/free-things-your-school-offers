@@ -1,0 +1,13 @@
+name = "Paine College 1882"
+country = "US"
+website = "https://paine.edu/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://paine.edu/student-success/student-support/counseling-and-wellness/"
+checked = 2026-12-30
+found_by = "script"

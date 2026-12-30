@@ -1,0 +1,13 @@
+name = "Calhoun Community College"
+country = "US"
+website = "https://calhoun.edu/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students and staff."
+limits = "See the page for the exact rules."
+source = "https://calhoun.edu/student-resources/counseling-services/"
+checked = 2026-12-30
+found_by = "script"

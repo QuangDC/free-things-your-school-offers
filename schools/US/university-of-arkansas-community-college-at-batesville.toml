@@ -1,0 +1,13 @@
+name = "University of Arkansas Community College at Batesville"
+country = "US"
+website = "https://www.uaccb.edu/"
+
+[[offers]]
+name = "Career closet"
+category = "career"
+summary = "Professional clothes for interviews and career events."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.uaccb.edu/student-life/"
+checked = 2026-12-30
+found_by = "script"

@@ -1,0 +1,13 @@
+name = "Orange Coast College"
+country = "US"
+website = "https://orangecoastcollege.edu/"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Tutoring outside class to help with your courses."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://orangecoastcollege.edu/academics/lit-lang/writing-tutoring-center/index.html"
+checked = 2026-12-30
+found_by = "script"

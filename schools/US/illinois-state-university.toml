@@ -21,3 +21,13 @@ how = "Call the Dean of Students Office to book an appointment."
 limits = "By appointment, during office hours only."
 source = "https://deanofstudents.illinoisstate.edu/services/"
 checked = 2026-12-30
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Tutoring outside class to help with your courses."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://illinoisstate.edu/academics/support/"
+checked = 2026-12-30
+found_by = "script"

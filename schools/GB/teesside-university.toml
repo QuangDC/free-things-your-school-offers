@@ -31,3 +31,13 @@ how = "Email the clinic to make an appointment."
 limits = "Runs late September to mid-May, not over Easter or Christmas; shockwave therapy is priced separately."
 source = "https://www.tees.ac.uk/schools/shls/rehabilitation.cfm"
 checked = 2026-12-30
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.tees.ac.uk/sections/stud/counselling.cfm"
+checked = 2026-12-30
+found_by = "script"

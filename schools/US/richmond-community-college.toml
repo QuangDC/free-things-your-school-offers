@@ -1,0 +1,13 @@
+name = "Richmond Community College"
+country = "US"
+website = "https://richmondcc.edu/"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Tutoring outside class to help with your courses."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://richmondcc.edu/Student-Resources/Student-Services-and-Supports/Learning-Resources-Center/Tutoring-Services"
+checked = 2026-12-30
+found_by = "script"

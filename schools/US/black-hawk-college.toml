@@ -1,0 +1,23 @@
+name = "Black Hawk College"
+country = "US"
+website = "https://www.bhc.edu/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.bhc.edu/student-life/student-support-resources/bhc-food-pantry/"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Tutoring outside class to help with your courses."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.bhc.edu/student-life/"
+checked = 2026-12-30
+found_by = "script"

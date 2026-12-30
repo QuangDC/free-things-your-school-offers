@@ -12,3 +12,13 @@ how = "Claim the pass by following the steps on the campus Class Pass page."
 limits = "Must be used within two weeks to activate; extended education and certificate students are excluded. Commuter Express lines (490, 493, 495, 498, 499, 699) are not included."
 source = "https://www.cpp.edu/transportation/classpass.shtml"
 checked = 2026-12-30
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Tutoring outside class to help with your courses."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.cpp.edu/campus-life/index.shtml"
+checked = 2026-12-30
+found_by = "script"

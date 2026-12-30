@@ -1,0 +1,13 @@
+name = "Southeast Community College Area"
+country = "US"
+website = "https://www.southeast.edu/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office apps such as Word, Excel and PowerPoint."
+who = "Students and staff."
+limits = "See the page for the exact rules."
+source = "https://www.southeast.edu/helpdesk/index.php"
+checked = 2026-12-30
+found_by = "script"

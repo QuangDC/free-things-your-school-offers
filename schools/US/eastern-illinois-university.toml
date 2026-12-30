@@ -1,0 +1,33 @@
+name = "Eastern Illinois University"
+country = "US"
+website = "https://www.eiu.edu/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office apps such as Word, Excel and PowerPoint."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.eiu.edu/art/laptop.php"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Adobe Creative Cloud"
+category = "software"
+summary = "Adobe apps for design, photo and video."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.eiu.edu/art/laptop.php"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Laptops for students"
+category = "hardware"
+summary = "Laptops provided by the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.eiu.edu/studentsuccess/laptops.php"
+checked = 2026-12-30
+found_by = "script"

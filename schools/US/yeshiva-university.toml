@@ -1,0 +1,13 @@
+name = "Yeshiva University"
+country = "US"
+website = "https://www.yu.edu/"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Tutoring outside class to help with your courses."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.yu.edu/academic-advising/undergraduate-men/tutorial"
+checked = 2026-12-30
+found_by = "script"

@@ -1,0 +1,13 @@
+name = "University of Lynchburg"
+country = "US"
+website = "https://www.lynchburg.edu/"
+
+[[offers]]
+name = "LinkedIn Learning"
+category = "learning"
+summary = "Online video courses on business, software and creative skills."
+who = "Students and staff."
+limits = "See the page for the exact rules."
+source = "https://www.lynchburg.edu/linkedin-learning-available-at-no-cost-to-lynchburg-students-faculty-and-staff/"
+checked = 2026-12-30
+found_by = "script"

@@ -1,0 +1,23 @@
+name = "Lewis-Clark State College"
+country = "US"
+website = "https://www.lcsc.edu/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.lcsc.edu/student-counseling"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Career closet"
+category = "career"
+summary = "Professional clothes for interviews and career events."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.lcsc.edu/student-employment/support-the-career-closet"
+checked = 2026-12-30
+found_by = "script"

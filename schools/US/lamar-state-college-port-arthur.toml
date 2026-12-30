@@ -1,0 +1,33 @@
+name = "Lamar State College-Port Arthur"
+country = "US"
+website = "https://www.lamarpa.edu/"
+
+[[offers]]
+name = "Food pantry"
+category = "food"
+summary = "Groceries from the school's food pantry."
+who = "Students and staff."
+limits = "See the page for the exact rules."
+source = "https://www.lamarpa.edu/student-services/"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.lamarpa.edu/student-services/"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Laptops for students"
+category = "hardware"
+summary = "Laptops provided by the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.lamarpa.edu/student-services/"
+checked = 2026-12-30
+found_by = "script"

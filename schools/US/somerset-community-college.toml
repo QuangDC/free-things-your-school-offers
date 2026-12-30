@@ -1,0 +1,13 @@
+name = "Somerset Community College"
+country = "US"
+website = "https://somerset.kctcs.edu/"
+
+[[offers]]
+name = "Food pantry"
+category = "food"
+summary = "Groceries from the school's food pantry."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://somerset.kctcs.edu/current-students/student-resources/share-and-care-center.aspx"
+checked = 2026-12-30
+found_by = "script"

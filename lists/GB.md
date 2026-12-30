@@ -1,9 +1,21 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # United Kingdom
 
-**80 offers · 34 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**102 offers · 46 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to open it.
+
+<details>
+<summary><b>Abertay University Dundee</b> · 2 offers</summary>
+
+[School website](https://www.abertay.ac.uk/) · [Edit this school](../schools/GB/abertay-university-dundee.toml)
+
+| What | Kind | What you get | Who | How to get it | Checked |
+|---|---|---|---|---|---|
+| [Bus, shuttle or transit rides](https://www.abertay.ac.uk/life/student-support-and-services/cost-of-living/) | transport | Rides on a campus shuttle or local public transport.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Counselling](https://www.abertay.ac.uk/life/student-support-and-services/counselling-and-mental-health/) | health | Talk with a counsellor through the school.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+
+</details>
 
 <details>
 <summary><b>Bangor University</b> · 2 offers</summary>
@@ -18,13 +30,25 @@ Press a school to open it.
 </details>
 
 <details>
-<summary><b>Coventry University</b> · 1 offer</summary>
+<summary><b>Birmingham City University</b> · 1 offer</summary>
+
+[School website](https://www.bcu.ac.uk/) · [Edit this school](../schools/GB/birmingham-city-university.toml)
+
+| What | Kind | What you get | Who | How to get it | Checked |
+|---|---|---|---|---|---|
+| [Legal help](https://www.bcu.ac.uk/subject-areas/law/law-clinic/get-free-legal-advice) | other | Basic legal advice or help.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+
+</details>
+
+<details>
+<summary><b>Coventry University</b> · 2 offers</summary>
 
 [School website](https://www.coventry.ac.uk) · [Edit this school](../schools/GB/coventry-university.toml)
 
 | What | Kind | What you get | Who | How to get it | Checked |
 |---|---|---|---|---|---|
 | [LinkedIn Learning](https://www.coventry.ac.uk/study-at-coventry/student-support/academic-support/linkedin-courses/) | learning | Over 7,500 video courses in digital, creative and business skills, with completion certificates.<br>*No limits are stated on the page.* | All Coventry University students. | Activate your account from the university's LinkedIn Learning page. | 2026-12-30 |
+| [Laptops for students](https://www.coventry.ac.uk/cul/life-at-cul/student-support/) | hardware | Laptops provided by the school.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
 
 </details>
 
@@ -41,13 +65,15 @@ Press a school to open it.
 </details>
 
 <details>
-<summary><b>Edge Hill University</b> · 1 offer</summary>
+<summary><b>Edge Hill University</b> · 3 offers</summary>
 
 [School website](https://www.edgehill.ac.uk) · [Edit this school](../schools/GB/edge-hill-university.toml)
 
 | What | Kind | What you get | Who | How to get it | Checked |
 |---|---|---|---|---|---|
+| [Bus, shuttle or transit rides](https://www.edgehill.ac.uk/study/student-experience/) | transport | Rides on a campus shuttle or local public transport.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
 | [Starter print credit](https://www.edgehill.ac.uk/service/printing/) | printing | Print credit is added automatically the first time you print.<br>*£5 per student; the page describes it as a one-time credit at your first print.* | All students. | Send your first print job to a campus printer. | 2026-12-30 |
+| [Legal help](https://www.edgehill.ac.uk/departments/academic/law/free-legal-advice-law-clinic/) | other | Basic legal advice or help.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
 
 </details>
 
@@ -75,6 +101,17 @@ Press a school to open it.
 </details>
 
 <details>
+<summary><b>Leeds Trinity University</b> · 1 offer</summary>
+
+[School website](https://www.leedstrinity.ac.uk/) · [Edit this school](../schools/GB/leeds-trinity-university.toml)
+
+| What | Kind | What you get | Who | How to get it | Checked |
+|---|---|---|---|---|---|
+| [Bus, shuttle or transit rides](https://www.leedstrinity.ac.uk/contact/shuttle-bus/) | transport | Rides on a campus shuttle or local public transport.<br>*See the page for the exact rules.* | Students and staff. | See the link | 2026-12-30 🤖 |
+
+</details>
+
+<details>
 <summary><b>Liverpool Hope University</b> · 1 offer</summary>
 
 [School website](https://www.hope.ac.uk) · [Edit this school](../schools/GB/liverpool-hope-university.toml)
@@ -82,6 +119,29 @@ Press a school to open it.
 | What | Kind | What you get | Who | How to get it | Checked |
 |---|---|---|---|---|---|
 | [Inter-campus shuttle bus](https://www.hope.ac.uk/gateway/shuttlebus/) | transport | Weekday daytime bus linking Hope Park, Creative Campus and Aigburth Park.<br>*Weekdays in term time; no service 22 March to 2 April 2027.* | Students travelling between the campuses. | Check the timetable and show your student ID card to the driver. | 2026-12-30 |
+
+</details>
+
+<details>
+<summary><b>Liverpool John Moores University</b> · 2 offers</summary>
+
+[School website](https://www.ljmu.ac.uk/) · [Edit this school](../schools/GB/liverpool-john-moores-university.toml)
+
+| What | Kind | What you get | Who | How to get it | Checked |
+|---|---|---|---|---|---|
+| [Microsoft 365](https://www.ljmu.ac.uk/students/before-you-arrive/free-it-software-and-services) | software | Microsoft Office apps such as Word, Excel and PowerPoint.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [LinkedIn Learning](https://www.ljmu.ac.uk/library/resources/linkedin-learning) | learning | Online video courses on business, software and creative skills.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+
+</details>
+
+<details>
+<summary><b>Loughborough University</b> · 1 offer</summary>
+
+[School website](https://www.lboro.ac.uk/) · [Edit this school](../schools/GB/loughborough-university.toml)
+
+| What | Kind | What you get | Who | How to get it | Checked |
+|---|---|---|---|---|---|
+| [Bus, shuttle or transit rides](https://www.lboro.ac.uk/services/sustainability/campaigns/campus-shuttle/) | transport | Rides on a campus shuttle or local public transport.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
 
 </details>
 
@@ -94,6 +154,28 @@ Press a school to open it.
 |---|---|---|---|---|---|
 | [Microsoft 365](https://www.mmu.ac.uk/about-us/professional-services/itd/software/software-download-centre/office-365) | software | The full set of Microsoft Office apps for your own devices.<br>*No limits are stated on the page.* | All students and staff. | Download it from the university's software download centre. | 2026-12-30 |
 | [Self-service laptop loans (Windows and Mac)](https://www.mmu.ac.uk/about-us/professional-services/itd/devices/laptop-loans) | hardware | Borrow a laptop for one or seven days, with SPSS, Stata, EndNote and Microsoft 365 installed.<br>*One laptop at a time, subject to availability; only seven-day loans come with a charger. Macs are at the School of Art; the Library and Brooks lockers hold Windows laptops.* | All students and staff. | Swipe your student ID at the lockers in the Library, Brooks building or School of Art, or reserve online. | 2026-12-30 |
+
+</details>
+
+<details>
+<summary><b>Middlesex University - London</b> · 1 offer</summary>
+
+[School website](https://www.mdx.ac.uk/) · [Edit this school](../schools/GB/middlesex-university-london.toml)
+
+| What | Kind | What you get | Who | How to get it | Checked |
+|---|---|---|---|---|---|
+| [Bus, shuttle or transit rides](https://www.mdx.ac.uk/psrr-25677/london-campus-life/) | transport | Rides on a campus shuttle or local public transport.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+
+</details>
+
+<details>
+<summary><b>Richmond University - The American International University in London</b> · 1 offer</summary>
+
+[School website](https://www.richmond.ac.uk/) · [Edit this school](../schools/GB/richmond-university-the-american-international-university-in-london.toml)
+
+| What | Kind | What you get | Who | How to get it | Checked |
+|---|---|---|---|---|---|
+| [Counselling](https://www.richmond.ac.uk/student-life/health-care-and-counselling/) | health | Talk with a counsellor through the school.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
 
 </details>
 
@@ -124,7 +206,7 @@ Press a school to open it.
 </details>
 
 <details>
-<summary><b>Teesside University</b> · 3 offers</summary>
+<summary><b>Teesside University</b> · 4 offers</summary>
 
 [School website](https://www.tees.ac.uk) · [Edit this school](../schools/GB/teesside-university.toml)
 
@@ -132,7 +214,30 @@ Press a school to open it.
 |---|---|---|---|---|---|
 | [Adobe Creative Campus access](https://www.tees.ac.uk/sections/teessidelife/adobe_creative_campus.cfm) | software | Use Adobe's creative apps on your own devices without paying for a subscription, with training and tutorials.<br>*The set of apps is matched to your course.* | Undergraduate and postgraduate students in any subject. | Log in to Adobe Studio with your Teesside University credentials. | 2026-12-30 |
 | [Teesside University Advance (iPad loan plus book credit)](https://www.tees.ac.uk/undergraduate/advance.cfm) | hardware | Borrow an iPad with a keyboard, and get £100 credit each academic year for books and learning resources.<br>*The iPad is a loan; charges are listed for the kit. Direct Year 3 entrants and part-timers get a reduced version. No application needed: the package is given on campus at enrolment. Partner-institution students and higher degree apprentices are excluded.* | Home or international students starting a full-time undergraduate degree of at least 360 credits at Middlesbrough or Darlington. | Enrol on an eligible course and use the Advance scheme's online portal for the learning credit. | 2026-12-30 |
+| [Counselling](https://www.tees.ac.uk/sections/stud/counselling.cfm) | health | Talk with a counsellor through the school.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
 | [Sports therapy, massage and rehabilitation clinic](https://www.tees.ac.uk/schools/shls/rehabilitation.cfm) | health | Massage, injury assessment and rehabilitation sessions delivered by supervised sports therapy students.<br>*Runs late September to mid-May, not over Easter or Christmas; shockwave therapy is priced separately.* | All university students and staff. | Email the clinic to make an appointment. | 2026-12-30 |
+
+</details>
+
+<details>
+<summary><b>The Glasgow School of Art</b> · 1 offer</summary>
+
+[School website](https://www.gsa.ac.uk/) · [Edit this school](../schools/GB/the-glasgow-school-of-art.toml)
+
+| What | Kind | What you get | Who | How to get it | Checked |
+|---|---|---|---|---|---|
+| [Counselling](https://www.gsa.ac.uk/study-at-the-gsa/student-support) | health | Talk with a counsellor through the school.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+
+</details>
+
+<details>
+<summary><b>The University of Sunderland</b> · 1 offer</summary>
+
+[School website](https://www.sunderland.ac.uk/) · [Edit this school](../schools/GB/the-university-of-sunderland.toml)
+
+| What | Kind | What you get | Who | How to get it | Checked |
+|---|---|---|---|---|---|
+| [Bus, shuttle or transit rides](https://www.sunderland.ac.uk/student-life/campus-life) | transport | Rides on a campus shuttle or local public transport.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
 
 </details>
 
@@ -156,6 +261,17 @@ Press a school to open it.
 | What | Kind | What you get | Who | How to get it | Checked |
 |---|---|---|---|---|---|
 | [Laptop and noise-cancelling headphone lockers](https://www.abdn.ac.uk/it/student/lapsafe/) | hardware | Self-service lockers lend Windows laptops, and noise-cancelling headphones at two libraries.<br>*Laptop loans last up to 24 hours, come without a charger and cannot be renewed.* | Students and staff. | Scan your student ID card at a LapSafe locker on campus. | 2026-12-30 |
+
+</details>
+
+<details>
+<summary><b>University of Bath</b> · 1 offer</summary>
+
+[School website](https://www.bath.ac.uk/) · [Edit this school](../schools/GB/university-of-bath.toml)
+
+| What | Kind | What you get | Who | How to get it | Checked |
+|---|---|---|---|---|---|
+| [LinkedIn Learning](https://library.bath.ac.uk/linkedin-learning) | learning | Online video courses on business, software and creative skills.<br>*See the page for the exact rules.* | Students and staff. | See the link | 2026-12-30 🤖 |
 
 </details>
 
@@ -244,6 +360,17 @@ Press a school to open it.
 </details>
 
 <details>
+<summary><b>University of Hull</b> · 1 offer</summary>
+
+[School website](https://www.hull.ac.uk/) · [Edit this school](../schools/GB/university-of-hull.toml)
+
+| What | Kind | What you get | Who | How to get it | Checked |
+|---|---|---|---|---|---|
+| [Counselling](https://www.hull.ac.uk/help-centre/student-support/do-you-offer-free-counselling-to-students-of-the-university) | health | Talk with a counsellor through the school.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+
+</details>
+
+<details>
 <summary><b>University of Kent</b> · 1 offer</summary>
 
 [School website](https://www.kent.ac.uk) · [Edit this school](../schools/GB/university-of-kent.toml)
@@ -291,7 +418,7 @@ Press a school to open it.
 </details>
 
 <details>
-<summary><b>University of Manchester</b> · 5 offers</summary>
+<summary><b>University of Manchester</b> · 6 offers</summary>
 
 [School website](https://www.manchester.ac.uk) · [Edit this school](../schools/GB/university-of-manchester.toml)
 
@@ -299,6 +426,7 @@ Press a school to open it.
 |---|---|---|---|---|---|
 | [AppsAnywhere study software](https://studentnews.manchester.ac.uk/2025/09/22/your-software-your-way-discover-whats-new-with-appsanywhere/) | software | A portal that streams over 100 study apps on campus PCs, with some also usable on your own computer.<br>*Own-device use is Windows only, within the UK, and covers only some apps.* | University of Manchester students. | Log in to the AppsAnywhere portal, linked from the support page in Connect. | 2026-12-30 |
 | [Free 147 and 41 buses to the city centre](https://www.manchester.ac.uk/about/social-responsibility/environmental-sustainability/sustainability-on-campus/travel-and-transport/student-travel/) | transport | Free bus rides between campus and Piccadilly or Victoria stations.<br>*Monday to Friday only, and only for trips between the University and the city centre.* | University students and staff, and Students' Union staff. | Show valid University ID when boarding. | 2026-12-30 |
+| [Counselling](https://www.manchester.ac.uk/study/undergraduate/student-support/) | health | Talk with a counsellor through the school.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
 | [Free eye tests and contact lens fittings](https://www.studentsupport.manchester.ac.uk/finances/unexpected-financial-need/) | health | The University's optometry clinic gives students full eye examinations and contact lens fittings.<br>*By appointment; the page does not mention free glasses or lenses.* | All students over 18. | Contact the main optometry clinic reception to book. | 2026-12-30 |
 | [Community fridge and SU Eats meal kits](https://www.studentsupport.manchester.ac.uk/finances/unexpected-financial-need/) | food | The Students' Union gives out free food from a fridge at The Nest and runs meal kit giveaways.<br>*Meal kits come through occasional giveaways; the page gives no quantities.* | University of Manchester students. | Visit The Nest, and watch for SU Eats giveaways. | 2026-12-30 |
 | [Free breakfasts at the Learning Commons and in exam season](https://www.studentsupport.manchester.ac.uk/finances/unexpected-financial-need/) | food | Free Wednesday breakfasts at the Alan Gilbert Learning Commons, plus School breakfasts and snacks during exams.<br>*School breakfasts run around exams and assessments, and what is offered varies by School.* | University of Manchester students. | Check Student News or ask at your local Student Support Hub. | 2026-12-30 |
@@ -347,12 +475,14 @@ Press a school to open it.
 </details>
 
 <details>
-<summary><b>University of Salford</b> · 1 offer</summary>
+<summary><b>University of Salford</b> · 3 offers</summary>
 
 [School website](https://www.salford.ac.uk) · [Edit this school](../schools/GB/university-of-salford.toml)
 
 | What | Kind | What you get | Who | How to get it | Checked |
 |---|---|---|---|---|---|
+| [LinkedIn Learning](https://www.salford.ac.uk/skills/support/linkedin-learning) | learning | Online video courses on business, software and creative skills.<br>*See the page for the exact rules.* | Students and staff. | See the link | 2026-12-30 🤖 |
+| [Bus, shuttle or transit rides](https://www.salford.ac.uk/askus/wellbeing-and-counselling) | transport | Rides on a campus shuttle or local public transport.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
 | [Sports Injury Clinic](https://www.salford.ac.uk/our-facilities/sports-injury-clinic) | health | Injury assessment, soft tissue treatment and rehabilitation plans from supervised sport rehabilitation students.<br>*Student-led; open Monday, Tuesday, Thursday and Friday, 09:00 to 15:00.* | University of Salford students and staff. | Contact the clinic by email or phone. | 2026-12-30 |
 
 </details>
@@ -366,6 +496,18 @@ Press a school to open it.
 |---|---|---|---|---|---|
 | [Languages for All fee waiver](https://sheffield.ac.uk/las/languages/learning/enrolment-and-fees) | learning | Eligible students can take a language module alongside their degree without paying a fee.<br>*Needs at least 60% attendance and all mandatory assessment, or later waivers are lost. PhD students can also have the fee waived under the Doctoral Development Programme; self-funded students pay 270 or 480 pounds.* | Undergraduates whose degree has no unrestricted credits; other groups have their own rules. | Check the fee waiver criteria and flowchart, then enrol as a not-for-credit student. | 2026-12-30 |
 | [LinkedIn Learning](https://su.sheffield.ac.uk/advice-and-support/work-and-employability/developing-your-employability) | learning | Video courses in software, creative and business skills through the University login.<br>*Needs a University login; the page does not mention access after graduating.* | All University of Sheffield students. | Log in to MUSE, open 'My services' and choose LinkedIn Learning. | 2026-12-30 |
+
+</details>
+
+<details>
+<summary><b>University of St. Andrews</b> · 2 offers</summary>
+
+[School website](https://www.st-andrews.ac.uk/) · [Edit this school](../schools/GB/university-of-st-andrews.toml)
+
+| What | Kind | What you get | Who | How to get it | Checked |
+|---|---|---|---|---|---|
+| [Adobe Creative Cloud](https://www.st-andrews.ac.uk/it-support/services/software/) | software | Adobe apps for design, photo and video.<br>*See the page for the exact rules.* | Students and staff. | See the link | 2026-12-30 🤖 |
+| [Laptops for students](https://www.st-andrews.ac.uk/it-support/services/facilities/short-loan-laptops/) | hardware | Laptops provided by the school.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
 
 </details>
 

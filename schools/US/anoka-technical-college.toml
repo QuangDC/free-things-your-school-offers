@@ -1,0 +1,23 @@
+name = "Anoka Technical College"
+country = "US"
+website = "https://www.anokatech.edu/"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Tutoring outside class to help with your courses."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.anokatech.edu/student-services/tutoring-services/"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Food pantry"
+category = "food"
+summary = "Groceries from the school's food pantry."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.anokatech.edu/student-services/student-basic-needs-resources/"
+checked = 2026-12-30
+found_by = "script"

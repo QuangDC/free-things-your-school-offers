@@ -1,0 +1,23 @@
+name = "Oakton College"
+country = "US"
+website = "https://www.oakton.edu/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.oakton.edu/life-at-oakton/health-and-wellness/counseling.php"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Tutoring outside class to help with your courses."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.oakton.edu/academics/academic-services/learning-center/tutoring.php"
+checked = 2026-12-30
+found_by = "script"

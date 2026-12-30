@@ -1,0 +1,13 @@
+name = "Yuba College"
+country = "US"
+website = "https://yc.yccd.edu/"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Tutoring outside class to help with your courses."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://yc.yccd.edu/student/tutoring/"
+checked = 2026-12-30
+found_by = "script"

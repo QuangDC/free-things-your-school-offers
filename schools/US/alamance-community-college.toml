@@ -1,0 +1,13 @@
+name = "Alamance Community College"
+country = "US"
+website = "https://www.alamancecc.edu/"
+
+[[offers]]
+name = "Laptops for students"
+category = "hardware"
+summary = "Laptops provided by the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://library.alamancecc.edu/library/laptops"
+checked = 2026-12-30
+found_by = "script"

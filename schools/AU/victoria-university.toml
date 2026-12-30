@@ -31,3 +31,13 @@ how = "Create a MathWorks account through the university's MATLAB portal."
 limits = "Only while you are enrolled."
 source = "https://www.vu.edu.au/about-vu/facilities-services-retail/services-retail/it-services/download-apps-software"
 checked = 2026-12-30
+
+[[offers]]
+name = "LinkedIn Learning"
+category = "learning"
+summary = "Online video courses on business, software and creative skills."
+who = "Students and staff."
+limits = "See the page for the exact rules."
+source = "https://www.vu.edu.au/library/find-resources"
+checked = 2026-12-30
+found_by = "script"

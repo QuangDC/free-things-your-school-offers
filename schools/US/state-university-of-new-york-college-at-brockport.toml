@@ -1,0 +1,13 @@
+name = "State University of New York College at Brockport"
+country = "US"
+website = "https://www.brockport.edu/"
+
+[[offers]]
+name = "Career closet"
+category = "career"
+summary = "Professional clothes for interviews and career events."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.brockport.edu/support/student-affairs/basic-needs/clothing/"
+checked = 2026-12-30
+found_by = "script"

@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Australia
 
-**82 offers · 24 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**91 offers · 28 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to open it.
 
@@ -36,6 +36,18 @@ Press a school to open it.
 </details>
 
 <details>
+<summary><b>Bond University</b> · 2 offers</summary>
+
+[School website](https://bond.edu.au/) · [Edit this school](../schools/AU/bond-university.toml)
+
+| What | Kind | What you get | Who | How to get it | Checked |
+|---|---|---|---|---|---|
+| [Adobe Express](https://bond.edu.au/adobe) | software | Adobe's online tool for quick designs and video.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Legal help](https://bond.edu.au/current-students/opportunities/bond-legal-clinics-program) | other | Basic legal advice or help.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+
+</details>
+
+<details>
 <summary><b>Charles Darwin University</b> · 5 offers</summary>
 
 [School website](https://www.cdu.edu.au) · [Edit this school](../schools/AU/charles-darwin-university.toml)
@@ -51,12 +63,14 @@ Press a school to open it.
 </details>
 
 <details>
-<summary><b>Curtin University</b> · 3 offers</summary>
+<summary><b>Curtin University</b> · 5 offers</summary>
 
 [School website](https://www.curtin.edu.au) · [Edit this school](../schools/AU/curtin-university.toml)
 
 | What | Kind | What you get | Who | How to get it | Checked |
 |---|---|---|---|---|---|
+| [Adobe Creative Cloud](https://www.curtin.edu.au/students/essentials/it/software/) | software | Adobe apps for design, photo and video.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Microsoft 365](https://www.curtin.edu.au/students/essentials/it/guides/microsoft-teams/) | software | Microsoft Office apps such as Word, Excel and PowerPoint.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
 | [Grammarly Premium](https://www.curtin.edu.au/news/oasis-news/five-free-softwares-you-can-access-as-a-curtin-student/) | ai | The paid version of the writing assistant, covered by the library's subscription.<br>*Announced in May 2025; check that the library still offers it.* | Curtin students | Get access through the Curtin Library. | 2026-12-30 |
 | [Library equipment loans](https://students.connect.curtin.edu.au/app/faq/a_id/3896) | hardware | Borrow laptops, power packs, USB-C chargers and scientific calculators for the day.<br>*Same-day return; fees apply for late, lost or damaged items.* | Current students, staff and registered library users | Show your ID card at the help desk on level 2 of the TL Robertson Library. | 2026-12-30 |
 | [curtinlink on-demand bus](https://students.connect.curtin.edu.au/app/faq/a_id/3613) | transport | Book a minibus in an app to reach campus, with no fare or fixed route.<br>*Weekdays 7am to 7pm in semester, nearby suburbs only.* | People travelling to the Perth Bentley campus from the local area | Book a ride in the curtinlink app. | 2026-12-30 |
@@ -123,6 +137,29 @@ Press a school to open it.
 | What | Kind | What you get | Who | How to get it | Checked |
 |---|---|---|---|---|---|
 | [Microsoft 365 with 500GB OneDrive](https://www.northmetrotafe.wa.edu.au/activating-your-microsoft-365-account) | storage | Word, Excel, PowerPoint and 500GB of cloud storage come with your student account.<br>*Five devices; deleted 85 days after finishing, or closed at once if you withdraw. The page mentions no fee.* | North Metropolitan TAFE students | Activate your Microsoft 365 student account using the page's steps. | 2026-12-30 |
+
+</details>
+
+<details>
+<summary><b>Royal Melbourne Institute of Technology</b> · 2 offers</summary>
+
+[School website](https://www.rmit.edu.au/) · [Edit this school](../schools/AU/royal-melbourne-institute-of-technology.toml)
+
+| What | Kind | What you get | Who | How to get it | Checked |
+|---|---|---|---|---|---|
+| [Adobe Express](https://www.rmit.edu.au/library/teach) | software | Adobe's online tool for quick designs and video.<br>*See the page for the exact rules.* | Students and staff. | See the link | 2026-12-30 🤖 |
+| [Tutoring](https://www.rmit.edu.au/students/support-services/indigenous/tutoring) | learning | Tutoring outside class to help with your courses.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+
+</details>
+
+<details>
+<summary><b>Southern Cross University</b> · 1 offer</summary>
+
+[School website](https://www.scu.edu.au/) · [Edit this school](../schools/AU/southern-cross-university.toml)
+
+| What | Kind | What you get | Who | How to get it | Checked |
+|---|---|---|---|---|---|
+| [Legal help](https://www.scu.edu.au/current-students/services-and-support/student-legal-service/) | other | Basic legal advice or help.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
 
 </details>
 
@@ -258,6 +295,17 @@ Press a school to open it.
 </details>
 
 <details>
+<summary><b>University of Technology Sydney</b> · 1 offer</summary>
+
+[School website](https://www.uts.edu.au/) · [Edit this school](../schools/AU/university-of-technology-sydney.toml)
+
+| What | Kind | What you get | Who | How to get it | Checked |
+|---|---|---|---|---|---|
+| [Legal help](https://www.uts.edu.au/for-students/current-students/support/when-things-go-wrong/student-legal-service) | other | Basic legal advice or help.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+
+</details>
+
+<details>
 <summary><b>University of Western Australia</b> · 4 offers</summary>
 
 [School website](https://www.uwa.edu.au) · [Edit this school](../schools/AU/university-of-western-australia.toml)
@@ -301,7 +349,7 @@ Press a school to open it.
 </details>
 
 <details>
-<summary><b>Victoria University</b> · 3 offers</summary>
+<summary><b>Victoria University</b> · 4 offers</summary>
 
 [School website](https://www.vu.edu.au) · [Edit this school](../schools/AU/victoria-university.toml)
 
@@ -310,6 +358,7 @@ Press a school to open it.
 | [MATLAB and Simulink](https://www.vu.edu.au/about-vu/facilities-services-retail/services-retail/it-services/download-apps-software) | software | The campus-wide licence covers MATLAB, Simulink and add-on toolboxes, with a browser version too.<br>*Only while you are enrolled.* | Enrolled students | Create a MathWorks account through the university's MATLAB portal. | 2026-12-30 |
 | [Read&Write and OrbitNote](https://www.vu.edu.au/about-vu/facilities-services-retail/services-retail/it-services/download-apps-software) | software | Reading and writing support tools for people who learn in different ways.<br>*Needs an active student email account.* | Victoria University students | Sign in with your student email account. | 2026-12-30 |
 | [Learning Hub and English Conversation Club](https://www.vu.edu.au/student-experience/advice-support/learning-hub) | learning | Study skills help, drop-in sessions and a casual English conversation club.<br>*Times vary by campus.* | All Victoria University students | Drop in with your study materials; check the Student Hub for club times. | 2026-12-30 |
+| [LinkedIn Learning](https://www.vu.edu.au/library/find-resources) | learning | Online video courses on business, software and creative skills.<br>*See the page for the exact rules.* | Students and staff. | See the link | 2026-12-30 🤖 |
 
 </details>
 

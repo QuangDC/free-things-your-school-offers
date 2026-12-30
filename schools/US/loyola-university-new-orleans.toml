@@ -1,0 +1,13 @@
+name = "Loyola University New Orleans"
+country = "US"
+website = "https://www.loyno.edu/"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Tutoring outside class to help with your courses."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://success.loyno.edu"
+checked = 2026-12-30
+found_by = "script"

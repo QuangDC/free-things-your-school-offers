@@ -1,0 +1,23 @@
+name = "Northern Essex Community College"
+country = "US"
+website = "https://necc.edu/"
+
+[[offers]]
+name = "LinkedIn Learning"
+category = "learning"
+summary = "Online video courses on business, software and creative skills."
+who = "Students and staff."
+limits = "See the page for the exact rules."
+source = "https://necc.edu/workforce/career-services/linkedin-learning/"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Tutoring outside class to help with your courses."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://necc.edu/academics/academic-support-services/tutoring-center/"
+checked = 2026-12-30
+found_by = "script"

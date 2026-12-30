@@ -1,0 +1,13 @@
+name = "University of Nebraska at Kearney"
+country = "US"
+website = "https://www.unk.edu/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office apps such as Word, Excel and PowerPoint."
+who = "Students and staff."
+limits = "See the page for the exact rules."
+source = "https://www.unk.edu/offices/its/help_desk/dreamspark_onthehub.php"
+checked = 2026-12-30
+found_by = "script"

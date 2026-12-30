@@ -1,0 +1,13 @@
+name = "University of Dayton"
+country = "US"
+website = "https://udayton.edu/"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Tutoring outside class to help with your courses."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://udayton.edu/success/learning-resources/tutoring.php"
+checked = 2026-12-30
+found_by = "script"

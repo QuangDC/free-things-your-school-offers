@@ -1,0 +1,13 @@
+name = "Northeast Wisconsin Technical College"
+country = "US"
+website = "https://www.nwtc.edu/"
+
+[[offers]]
+name = "Legal help"
+category = "other"
+summary = "Basic legal advice or help."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.nwtc.edu/student-experience/help-for-students"
+checked = 2026-12-30
+found_by = "script"

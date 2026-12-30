@@ -1,0 +1,13 @@
+name = "Kalamazoo College"
+country = "US"
+website = "https://www.kzoo.edu/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.kzoo.edu/student-life/being-well-at-k/student-counseling-services/"
+checked = 2026-12-30
+found_by = "script"

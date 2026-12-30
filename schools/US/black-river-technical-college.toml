@@ -1,0 +1,13 @@
+name = "Black River Technical College"
+country = "US"
+website = "https://www.blackrivertech.edu/"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Tutoring outside class to help with your courses."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.blackrivertech.edu/college-classes/academic-support/tutoring-center"
+checked = 2026-12-30
+found_by = "script"

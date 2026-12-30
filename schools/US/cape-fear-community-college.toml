@@ -1,0 +1,13 @@
+name = "Cape Fear Community College"
+country = "US"
+website = "https://cfcc.edu/"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Tutoring outside class to help with your courses."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://cfcc.edu/learning-lab/tutoring/"
+checked = 2026-12-30
+found_by = "script"

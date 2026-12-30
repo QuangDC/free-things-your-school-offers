@@ -1,0 +1,13 @@
+name = "Andrews University"
+country = "US"
+website = "https://www.andrews.edu/"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Tutoring outside class to help with your courses."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.andrews.edu/services/sscenter/"
+checked = 2026-12-30
+found_by = "script"

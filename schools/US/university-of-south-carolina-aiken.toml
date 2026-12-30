@@ -1,0 +1,23 @@
+name = "University of South Carolina Aiken"
+country = "US"
+website = "https://www.usca.edu/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.usca.edu/departments/counseling-center/"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Tutoring outside class to help with your courses."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.usca.edu/departments/student-success-center/tutoring/"
+checked = 2026-12-30
+found_by = "script"

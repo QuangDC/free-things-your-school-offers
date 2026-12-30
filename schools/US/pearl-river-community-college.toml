@@ -1,0 +1,13 @@
+name = "Pearl River Community College"
+country = "US"
+website = "https://prcc.edu/"
+
+[[offers]]
+name = "Food pantry"
+category = "food"
+summary = "Groceries from the school's food pantry."
+who = "Students and staff."
+limits = "See the page for the exact rules."
+source = "https://prcc.edu/prcc-opens-food-pantry-on-campus/"
+checked = 2026-12-30
+found_by = "script"

@@ -51,3 +51,23 @@ how = "Create an account with Mantra Health."
 limits = "12 free sessions per academic year."
 source = "https://mankato.mnsu.edu/university-life/campus-services/student-affairs/student-emergency-resources/"
 checked = 2026-12-30
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://mankato.mnsu.edu/university-life/campus-services/student-affairs/student-emergency-resources/"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Legal help"
+category = "other"
+summary = "Basic legal advice or help."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://mankato.mnsu.edu/university-life/campus-services/student-affairs/student-emergency-resources/"
+checked = 2026-12-30
+found_by = "script"

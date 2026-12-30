@@ -21,3 +21,13 @@ how = "Use your MavCARD as your bus pass."
 limits = "Only while you are a current student or employee."
 source = "https://www.unomaha.edu/office-of-graduate-studies/resources/index.php"
 checked = 2026-12-30
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.unomaha.edu/counseling-and-psychological-services/index.php"
+checked = 2026-12-30
+found_by = "script"

@@ -1,0 +1,23 @@
+name = "Williston State College"
+country = "US"
+website = "https://willistonstate.edu/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://willistonstate.edu/students/Student-Services/Counseling/"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office apps such as Word, Excel and PowerPoint."
+who = "Students and staff."
+limits = "See the page for the exact rules."
+source = "https://willistonstate.edu/students/Information-Technology/Microsoft-365/"
+checked = 2026-12-30
+found_by = "script"

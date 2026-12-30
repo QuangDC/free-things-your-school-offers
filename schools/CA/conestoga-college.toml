@@ -1,0 +1,13 @@
+name = "Conestoga College"
+country = "CA"
+website = "https://www.conestogac.on.ca/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://studentsuccess.conestogac.on.ca/health-and-wellness"
+checked = 2026-12-30
+found_by = "script"

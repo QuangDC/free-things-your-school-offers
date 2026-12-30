@@ -1,9 +1,20 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # New Zealand
 
-**16 offers · 5 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**17 offers · 6 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to open it.
+
+<details>
+<summary><b>Ara Institute of Canterbury</b> · 1 offer</summary>
+
+[School website](https://www.ara.ac.nz/) · [Edit this school](../schools/NZ/ara-institute-of-canterbury.toml)
+
+| What | Kind | What you get | Who | How to get it | Checked |
+|---|---|---|---|---|---|
+| [Counselling](https://www.ara.ac.nz/student-services/health-and-wellbeing/counselling/) | health | Talk with a counsellor through the school.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+
+</details>
 
 <details>
 <summary><b>Massey University</b> · 3 offers</summary>

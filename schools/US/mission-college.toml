@@ -1,0 +1,13 @@
+name = "Mission College"
+country = "US"
+website = "https://missioncollege.edu/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://missioncollege.edu/student-services/basic-needs/"
+checked = 2026-12-30
+found_by = "script"

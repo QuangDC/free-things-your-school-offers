@@ -21,3 +21,23 @@ how = "Apply online during the fall or spring application window."
 limits = "Competitive: 7 to 10 awards a semester, up to $500 at first; winners attend training and present their project."
 source = "https://www.rit.edu/shed/makerspaces"
 checked = 2026-12-30
+
+[[offers]]
+name = "Adobe Express"
+category = "software"
+summary = "Adobe's online tool for quick designs and video."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.rit.edu/adobe"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Tutoring outside class to help with your courses."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.rit.edu/tutoring-at-rit"
+checked = 2026-12-30
+found_by = "script"

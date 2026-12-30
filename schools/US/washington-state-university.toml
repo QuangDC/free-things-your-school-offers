@@ -31,3 +31,23 @@ how = "Show your Cougar Card when boarding."
 limits = "Pullman only."
 source = "https://pullman.wsu.edu/community-life/transportation/"
 checked = 2026-12-30
+
+[[offers]]
+name = "Food pantry"
+category = "food"
+summary = "Groceries from the school's food pantry."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://vancouver.wsu.edu/student-life-support/basic-needs/cougar-food-pantry/"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://vancouver.wsu.edu/student-life-support/student-wellness/counseling-services/"
+checked = 2026-12-30
+found_by = "script"

@@ -1,0 +1,23 @@
+name = "Champlain College"
+country = "US"
+website = "https://www.champlain.edu/"
+
+[[offers]]
+name = "Bus, shuttle or transit rides"
+category = "transport"
+summary = "Rides on a campus shuttle or local public transport."
+who = "Students and staff."
+limits = "See the page for the exact rules."
+source = "https://shuttle.champlain.edu/"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.champlain.edu/office/champlain-counseling-center/"
+checked = 2026-12-30
+found_by = "script"

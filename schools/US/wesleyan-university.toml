@@ -1,0 +1,13 @@
+name = "Wesleyan University"
+country = "US"
+website = "https://www.wesleyan.edu/"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Tutoring outside class to help with your courses."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.wesleyan.edu/academics/academic-support/peer-tutoring.html"
+checked = 2026-12-30
+found_by = "script"

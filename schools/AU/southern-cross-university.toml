@@ -1,0 +1,13 @@
+name = "Southern Cross University"
+country = "AU"
+website = "https://www.scu.edu.au/"
+
+[[offers]]
+name = "Legal help"
+category = "other"
+summary = "Basic legal advice or help."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.scu.edu.au/current-students/services-and-support/student-legal-service/"
+checked = 2026-12-30
+found_by = "script"

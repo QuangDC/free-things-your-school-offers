@@ -1,0 +1,23 @@
+name = "Fullerton College"
+country = "US"
+website = "https://www.fullcoll.edu/"
+
+[[offers]]
+name = "Laptops for students"
+category = "hardware"
+summary = "Laptops provided by the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://library.fullcoll.edu/laptop-semester-loan-program/"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office apps such as Word, Excel and PowerPoint."
+who = "Students and staff."
+limits = "See the page for the exact rules."
+source = "https://library.fullcoll.edu/laptop-semester-loan-program/"
+checked = 2026-12-30
+found_by = "script"

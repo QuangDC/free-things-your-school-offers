@@ -1,0 +1,13 @@
+name = "University of South Carolina"
+country = "US"
+website = "https://www.sc.edu/"
+
+[[offers]]
+name = "Wall Street Journal"
+category = "news"
+summary = "Digital access to the Wall Street Journal."
+who = "Students and staff."
+limits = "See the page for the exact rules."
+source = "https://guides.library.sc.edu/az/databases"
+checked = 2026-12-30
+found_by = "script"

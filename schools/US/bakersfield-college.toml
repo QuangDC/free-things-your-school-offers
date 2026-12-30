@@ -1,0 +1,33 @@
+name = "Bakersfield College"
+country = "US"
+website = "https://www.bakersfieldcollege.edu/"
+
+[[offers]]
+name = "Bus, shuttle or transit rides"
+category = "transport"
+summary = "Rides on a campus shuttle or local public transport."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.bakersfieldcollege.edu/campus-life/transportation.html"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Tutoring outside class to help with your courses."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.bakersfieldcollege.edu/services-and-resources/tutoring-labs/index.html"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "LinkedIn Learning"
+category = "learning"
+summary = "Online video courses on business, software and creative skills."
+who = "Students and staff."
+limits = "See the page for the exact rules."
+source = "https://www.bakersfieldcollege.edu/academics/career-education/linkedin-learning-for-students.html"
+checked = 2026-12-30
+found_by = "script"

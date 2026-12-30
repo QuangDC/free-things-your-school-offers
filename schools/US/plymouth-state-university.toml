@@ -1,0 +1,13 @@
+name = "Plymouth State University"
+country = "US"
+website = "https://www.plymouth.edu/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.plymouth.edu/current-students"
+checked = 2026-12-30
+found_by = "script"

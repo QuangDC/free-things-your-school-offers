@@ -1,0 +1,13 @@
+name = "University of Bath"
+country = "GB"
+website = "https://www.bath.ac.uk/"
+
+[[offers]]
+name = "LinkedIn Learning"
+category = "learning"
+summary = "Online video courses on business, software and creative skills."
+who = "Students and staff."
+limits = "See the page for the exact rules."
+source = "https://library.bath.ac.uk/linkedin-learning"
+checked = 2026-12-30
+found_by = "script"

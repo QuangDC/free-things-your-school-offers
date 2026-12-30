@@ -1,0 +1,13 @@
+name = "Ara Institute of Canterbury"
+country = "NZ"
+website = "https://www.ara.ac.nz/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.ara.ac.nz/student-services/health-and-wellbeing/counselling/"
+checked = 2026-12-30
+found_by = "script"

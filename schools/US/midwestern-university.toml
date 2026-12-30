@@ -1,0 +1,13 @@
+name = "Midwestern University"
+country = "US"
+website = "https://www.midwestern.edu/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.midwestern.edu/student-experience/student-services/counseling-services"
+checked = 2026-12-30
+found_by = "script"

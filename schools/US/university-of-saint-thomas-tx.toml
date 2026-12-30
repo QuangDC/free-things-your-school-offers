@@ -1,0 +1,13 @@
+name = "University of Saint Thomas (TX)"
+country = "US"
+website = "https://stthom.edu/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://stthom.edu/campus-life/counseling-and-wellness-services/"
+checked = 2026-12-30
+found_by = "script"

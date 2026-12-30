@@ -1,0 +1,13 @@
+name = "University of South Dakota"
+country = "US"
+website = "https://www.usd.edu/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.usd.edu/About/Departments-Offices-and-Resources/Student-Counseling-Center"
+checked = 2026-12-30
+found_by = "script"

@@ -11,3 +11,13 @@ how = "Sign in at tigerware.lsu.edu and pick a title."
 limits = "Some titles are free and others are only discounted."
 source = "https://tigerware.lsu.edu/Help"
 checked = 2026-12-30
+
+[[offers]]
+name = "Bus, shuttle or transit rides"
+category = "transport"
+summary = "Rides on a campus shuttle or local public transport."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.lsu.edu/police/safety/campus-transit-tiger-trails.php"
+checked = 2026-12-30
+found_by = "script"

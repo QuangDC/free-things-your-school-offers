@@ -1,0 +1,13 @@
+name = "Santa Rosa Junior College"
+country = "US"
+website = "https://www.santarosa.edu/"
+
+[[offers]]
+name = "Bus, shuttle or transit rides"
+category = "transport"
+summary = "Rides on a campus shuttle or local public transport."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://maps.santarosa.edu/getting-to-campus"
+checked = 2026-12-30
+found_by = "script"

@@ -21,3 +21,13 @@ how = "Bring your student ID and a reusable bag to Ben Reifel Hall."
 limits = "One visit a week."
 source = "https://www.sdstate.edu/student-life/division-student-affairs-enrollment-management/jacks-cupboard"
 checked = 2026-12-30
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office apps such as Word, Excel and PowerPoint."
+who = "Students and staff."
+limits = "See the page for the exact rules."
+source = "https://www.sdstate.edu/information-technology/technology-support-desk/student-software"
+checked = 2026-12-30
+found_by = "script"

@@ -1,0 +1,13 @@
+name = "Wilmington University"
+country = "US"
+website = "https://www.wilmu.edu/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office apps such as Word, Excel and PowerPoint."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.wilmu.edu/techres/online-software-access-for-students.aspx"
+checked = 2026-12-30
+found_by = "script"

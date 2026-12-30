@@ -1,0 +1,13 @@
+name = "Texas A&M University - College Station"
+country = "US"
+website = "https://www.tamu.edu/"
+
+[[offers]]
+name = "Legal help"
+category = "other"
+summary = "Basic legal advice or help."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://studentlife.tamu.edu/program-areas/"
+checked = 2026-12-30
+found_by = "script"

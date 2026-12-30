@@ -11,3 +11,23 @@ how = "Contact the clinic by email or phone."
 limits = "Student-led; open Monday, Tuesday, Thursday and Friday, 09:00 to 15:00."
 source = "https://www.salford.ac.uk/our-facilities/sports-injury-clinic"
 checked = 2026-12-30
+
+[[offers]]
+name = "Bus, shuttle or transit rides"
+category = "transport"
+summary = "Rides on a campus shuttle or local public transport."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.salford.ac.uk/askus/wellbeing-and-counselling"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "LinkedIn Learning"
+category = "learning"
+summary = "Online video courses on business, software and creative skills."
+who = "Students and staff."
+limits = "See the page for the exact rules."
+source = "https://www.salford.ac.uk/skills/support/linkedin-learning"
+checked = 2026-12-30
+found_by = "script"

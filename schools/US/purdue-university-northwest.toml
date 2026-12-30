@@ -1,0 +1,13 @@
+name = "Purdue University Northwest"
+country = "US"
+website = "https://www.pnw.edu/"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Tutoring outside class to help with your courses."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.pnw.edu/student-academic-support/"
+checked = 2026-12-30
+found_by = "script"

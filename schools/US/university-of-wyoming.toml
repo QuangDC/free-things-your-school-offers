@@ -31,3 +31,23 @@ how = "Follow the links in the student section of the campus software page."
 limits = "Each product has its own sign-up steps. MATLAB and Simulink are also provided to all students."
 source = "https://www.uwyo.edu/software/"
 checked = 2026-12-30
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.uwyo.edu/ucc/index.html"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office apps such as Word, Excel and PowerPoint."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.uwyo.edu/software/students/"
+checked = 2026-12-30
+found_by = "script"

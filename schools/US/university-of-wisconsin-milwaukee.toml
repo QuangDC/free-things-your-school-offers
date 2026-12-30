@@ -41,3 +41,23 @@ how = "Follow each title's instructions on the student software page."
 limits = "Most titles are free but not all, and some need a separate vendor account."
 source = "https://uwm.edu/information-technology/software/student/"
 checked = 2026-12-30
+
+[[offers]]
+name = "Laptops for students"
+category = "hardware"
+summary = "Laptops provided by the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://uwm.edu/studentsuccess/"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Tutoring outside class to help with your courses."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://uwm.edu/studentsuccess/"
+checked = 2026-12-30
+found_by = "script"

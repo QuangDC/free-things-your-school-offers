@@ -1,0 +1,33 @@
+name = "Rock Valley College"
+country = "US"
+website = "https://www.rockvalleycollege.edu/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://rockvalleycollege.edu/campus-services/personal-and-success-counseling"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Tutoring outside class to help with your courses."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://rockvalleycollege.edu/academics/academic-support-services/tutoring/index"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Career closet"
+category = "career"
+summary = "Professional clothes for interviews and career events."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://rockvalleycollege.edu/student-life/helpful-resources"
+checked = 2026-12-30
+found_by = "script"

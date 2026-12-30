@@ -1,0 +1,23 @@
+name = "Liverpool John Moores University"
+country = "GB"
+website = "https://www.ljmu.ac.uk/"
+
+[[offers]]
+name = "LinkedIn Learning"
+category = "learning"
+summary = "Online video courses on business, software and creative skills."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.ljmu.ac.uk/library/resources/linkedin-learning"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office apps such as Word, Excel and PowerPoint."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.ljmu.ac.uk/students/before-you-arrive/free-it-software-and-services"
+checked = 2026-12-30
+found_by = "script"

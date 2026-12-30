@@ -21,3 +21,13 @@ how = "Sign in to Adobe with your student account."
 limits = "Paid from the student technology fee. Since February 16, 2026, Creative Cloud is by request (coursework, research or creative projects) via its.nebraska.edu/adobe; all UNL students get Adobe Express."
 source = "https://gsa.unl.edu/services-resources/"
 checked = 2026-12-30
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://ncta.unl.edu/counseling-and-mental-health/"
+checked = 2026-12-30
+found_by = "script"

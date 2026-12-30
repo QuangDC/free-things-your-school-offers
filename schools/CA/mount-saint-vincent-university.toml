@@ -1,0 +1,13 @@
+name = "Mount Saint Vincent University"
+country = "CA"
+website = "https://www.msvu.ca/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office apps such as Word, Excel and PowerPoint."
+who = "Students and staff."
+limits = "See the page for the exact rules."
+source = "https://www.msvu.ca/campus-life/campus-services/it-services/office-365-at-the-mount/"
+checked = 2026-12-30
+found_by = "script"

@@ -1,0 +1,23 @@
+name = "Folsom Lake College"
+country = "US"
+website = "https://flc.losrios.edu/"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Tutoring outside class to help with your courses."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://flc.losrios.edu/student-resources/tutoring-and-academic-assistance"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Bus, shuttle or transit rides"
+category = "transport"
+summary = "Rides on a campus shuttle or local public transport."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://flc.losrios.edu/student-resources/technology-resources/apps-and-software-for-students/sacramento-regional-transit-transit-connect-and-universal-transit-pass"
+checked = 2026-12-30
+found_by = "script"

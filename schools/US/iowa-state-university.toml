@@ -21,3 +21,13 @@ how = "Follow the steps on the university's page."
 limits = "Paid through a compulsory student fee; fully online students are not charged it."
 source = "https://www.registrar.iastate.edu/mandatory-fees"
 checked = 2026-12-30
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Tutoring outside class to help with your courses."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://asc.dso.iastate.edu/tutoring"
+checked = 2026-12-30
+found_by = "script"

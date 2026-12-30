@@ -21,3 +21,13 @@ how = "Go to Student Center room 163 and show your ID card with the current seme
 limits = "Up to 5 items a day upstairs and 25 items a week from the storeroom."
 source = "https://www.hagerstowncc.edu/student-pantry"
 checked = 2026-12-30
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office apps such as Word, Excel and PowerPoint."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.hagerstowncc.edu/current-students/email"
+checked = 2026-12-30
+found_by = "script"

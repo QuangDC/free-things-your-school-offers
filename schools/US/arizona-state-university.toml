@@ -41,3 +41,13 @@ how = "Students complete the Student ASU Adobe Request Form; access follows with
 limits = "This is Adobe Express, not the full Creative Cloud suite."
 source = "https://tech.asu.edu/adobe"
 checked = 2026-12-30
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://eoss.asu.edu/counseling"
+checked = 2026-12-30
+found_by = "script"

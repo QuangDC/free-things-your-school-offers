@@ -1,0 +1,13 @@
+name = "Richmond University - The American International University in London"
+country = "GB"
+website = "https://www.richmond.ac.uk/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.richmond.ac.uk/student-life/health-care-and-counselling/"
+checked = 2026-12-30
+found_by = "script"

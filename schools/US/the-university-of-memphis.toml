@@ -21,3 +21,13 @@ how = "Sign in with your UofM account and install from the umTech software page.
 limits = "University sign-in required; the licence is funded by a compulsory student technology fee."
 source = "https://www.memphis.edu/umtech/solutions/software/software.php"
 checked = 2026-12-30
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.memphis.edu/counseling/"
+checked = 2026-12-30
+found_by = "script"

@@ -1,0 +1,13 @@
+name = "State University of New York College at Potsdam"
+country = "US"
+website = "https://www.potsdam.edu/"
+
+[[offers]]
+name = "Bus, shuttle or transit rides"
+category = "transport"
+summary = "Rides on a campus shuttle or local public transport."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.potsdam.edu/current/bear-shuttle"
+checked = 2026-12-30
+found_by = "script"

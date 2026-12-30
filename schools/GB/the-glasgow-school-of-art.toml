@@ -1,0 +1,13 @@
+name = "The Glasgow School of Art"
+country = "GB"
+website = "https://www.gsa.ac.uk/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.gsa.ac.uk/study-at-the-gsa/student-support"
+checked = 2026-12-30
+found_by = "script"

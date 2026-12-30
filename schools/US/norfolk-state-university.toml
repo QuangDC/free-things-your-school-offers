@@ -11,3 +11,13 @@ how = "Visit the Dean of Students Office or Residential Complex-North on weekday
 limits = "One shop per week. Bring your NSU ID and be registered for the current semester."
 source = "https://www.nsu.edu/Campus-Life/Services-and-Resources/Campus-Life-and-Diversity/Spartan-Food-Pantry-Program"
 checked = 2026-12-30
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Tutoring outside class to help with your courses."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.nsu.edu/Academics/Academic-Engagement/Tutoring/FAQs"
+checked = 2026-12-30
+found_by = "script"

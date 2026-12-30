@@ -1,0 +1,23 @@
+name = "Carson-Newman University"
+country = "US"
+website = "https://www.cn.edu/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.cn.edu/life-at-c-n/wellness-center/counseling-services/"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Career closet"
+category = "career"
+summary = "Professional clothes for interviews and career events."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.cn.edu/student-success/the-store/"
+checked = 2026-12-30
+found_by = "script"

@@ -1,0 +1,13 @@
+name = "Rochester Community and Technical College"
+country = "US"
+website = "https://www.rctc.edu/"
+
+[[offers]]
+name = "Food pantry"
+category = "food"
+summary = "Groceries from the school's food pantry."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.rctc.edu/services/student-affairs/basic-needs/hivesupply/"
+checked = 2026-12-30
+found_by = "script"

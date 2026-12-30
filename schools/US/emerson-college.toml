@@ -1,0 +1,13 @@
+name = "Emerson College"
+country = "US"
+website = "https://emerson.edu/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://emerson.edu/life-at-emerson/health-wellness/the-emerson-wellness-center/"
+checked = 2026-12-30
+found_by = "script"

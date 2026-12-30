@@ -1,0 +1,13 @@
+name = "Eastern Florida State College"
+country = "US"
+website = "https://www.easternflorida.edu/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.easternflorida.edu/counseling-efscares/"
+checked = 2026-12-30
+found_by = "script"

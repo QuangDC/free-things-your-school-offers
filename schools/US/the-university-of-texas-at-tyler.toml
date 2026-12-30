@@ -1,0 +1,13 @@
+name = "The University of Texas at Tyler"
+country = "US"
+website = "https://www.uttyler.edu/"
+
+[[offers]]
+name = "Career closet"
+category = "career"
+summary = "Professional clothes for interviews and career events."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.uttyler.edu/offices/academic-affairs/career-success/career-closet/"
+checked = 2026-12-30
+found_by = "script"

@@ -1,0 +1,13 @@
+name = "Warren Wilson College"
+country = "US"
+website = "https://www.warren-wilson.edu/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.warren-wilson.edu/student-life/health-and-safety/counseling/"
+checked = 2026-12-30
+found_by = "script"

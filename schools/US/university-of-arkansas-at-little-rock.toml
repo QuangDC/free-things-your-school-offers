@@ -1,0 +1,13 @@
+name = "University of Arkansas at Little Rock"
+country = "US"
+website = "https://ualr.edu/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://ualr.edu/student-experience/"
+checked = 2026-12-30
+found_by = "script"

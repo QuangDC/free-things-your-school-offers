@@ -1,0 +1,13 @@
+name = "Arkansas State University - Mountain Home"
+country = "US"
+website = "https://asumh.edu/"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Tutoring outside class to help with your courses."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://asumh.edu/student-perks-support/tutoring/"
+checked = 2026-12-30
+found_by = "script"

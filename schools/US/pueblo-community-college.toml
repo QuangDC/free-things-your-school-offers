@@ -11,3 +11,23 @@ how = "Contact the Career Center for an appointment; the closet is in the Academ
 limits = "Located on the Orman Campus only, according to the page."
 source = "https://pueblocc.edu/support-success/career-services/career-closet"
 checked = 2026-12-30
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Tutoring outside class to help with your courses."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://pueblocc.edu/Tutoring"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Bus, shuttle or transit rides"
+category = "transport"
+summary = "Rides on a campus shuttle or local public transport."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://pueblocc.edu/pueblo-campus/pueblo-transit-pcc-partner-offer-students-free-bus-access-october-16-2025"
+checked = 2026-12-30
+found_by = "script"

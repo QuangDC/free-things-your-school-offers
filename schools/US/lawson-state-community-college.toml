@@ -1,0 +1,23 @@
+name = "Lawson State Community College"
+country = "US"
+website = "https://www.lawsonstate.edu/"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Tutoring outside class to help with your courses."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.lawsonstate.edu/current_students/student_resources.aspx"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Career closet"
+category = "career"
+summary = "Professional clothes for interviews and career events."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.lawsonstate.edu/current_students/student_resources.aspx"
+checked = 2026-12-30
+found_by = "script"

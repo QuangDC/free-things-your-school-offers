@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Ireland
 
-**12 offers · 4 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**15 offers · 6 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to open it.
 
@@ -15,6 +15,18 @@ Press a school to open it.
 | [Microsoft Office 365](https://www.dcu.ie/dts/news/2026/sep/welcome-new-students) | software | Word, Excel, PowerPoint, Teams and more.<br>*Only while you are studying at DCU.* | All DCU students. | Follow the account setup guide on the new student IT page. | 2026-12-30 |
 | [Counselling and personal development](https://www.dcu.ie/counselling) | health | Professional, confidential counselling run by the university.<br>*Registered students only.* | All registered undergraduate and postgraduate students. | Contact the Counselling and Personal Development Service through its page. | 2026-12-30 |
 | [The Pantry and student breakfast](https://www.dcu.ie/studentsupport/z-finance) | food | Six non-perishable food or hygiene items a week, plus a separate breakfast service.<br>*One Pantry visit a week, six items each time.* | DCU students struggling with the cost of living. | Visit the Pantry on the Glasnevin or St Patrick's campus; see the student life page for times. | 2026-12-30 |
+
+</details>
+
+<details>
+<summary><b>Technological University of the Shannon</b> · 2 offers</summary>
+
+[School website](https://tus.ie/) · [Edit this school](../schools/IE/technological-university-of-the-shannon.toml)
+
+| What | Kind | What you get | Who | How to get it | Checked |
+|---|---|---|---|---|---|
+| [Bus, shuttle or transit rides](https://tus.ie/smarter-travel/moylish-coonagh-shuttle-bus/) | transport | Rides on a campus shuttle or local public transport.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
+| [Counselling](https://tus.ie/counselling/) | health | Talk with a counsellor through the school.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
 
 </details>
 
@@ -54,5 +66,16 @@ Press a school to open it.
 | [Microsoft 365 Copilot](https://www.universityofgalway.ie/copilot/) | ai | Microsoft's AI assistant through the university's Microsoft 365 portal.<br>*Tied to your student account.* | University of Galway students. | Sign in to the Microsoft 365 portal with your university account. | 2026-12-30 |
 | [Student Health Unit visits](https://www.universityofgalway.ie/health_unit/servicesfees/) | health | Doctor and nurse consultations on campus.<br>*Usually free, but some services on the price list are charged.* | University of Galway students. | Book first with the online appointment request form. | 2026-12-30 |
 | [Students' Union food pantry](https://su.universityofgalway.ie/news/su-weekly-email-1-3rd-september-2026/) | food | Surplus supermarket food shared out to students to cut waste.<br>*Open Monday and Friday in term; slots are given out at random.* | University of Galway students. | Apply online for a pantry slot. | 2026-12-30 |
+
+</details>
+
+<details>
+<summary><b>University of Limerick</b> · 1 offer</summary>
+
+[School website](https://www.ul.ie/) · [Edit this school](../schools/IE/university-of-limerick.toml)
+
+| What | Kind | What you get | Who | How to get it | Checked |
+|---|---|---|---|---|---|
+| [MATLAB](https://www.ul.ie/itd/student-it-services/software-for-students) | software | MATLAB technical computing software.<br>*See the page for the exact rules.* | Students. | See the link | 2026-12-30 🤖 |
 
 </details>

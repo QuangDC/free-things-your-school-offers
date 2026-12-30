@@ -1,0 +1,13 @@
+name = "Southwestern Illinois College"
+country = "US"
+website = "https://www.swic.edu/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office apps such as Word, Excel and PowerPoint."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.swic.edu/academics/online-learning/software-faqs/"
+checked = 2026-12-30
+found_by = "script"

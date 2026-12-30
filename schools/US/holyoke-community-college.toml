@@ -1,0 +1,13 @@
+name = "Holyoke Community College"
+country = "US"
+website = "https://www.hcc.edu/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students and staff."
+limits = "See the page for the exact rules."
+source = "https://www.hcc.edu/student-life/caring-for-yourself/mental-health-counseling-and-stress-mgmt"
+checked = 2026-12-30
+found_by = "script"

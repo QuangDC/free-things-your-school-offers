@@ -1,0 +1,13 @@
+name = "Utah Valley University"
+country = "US"
+website = "https://www.uvu.edu/"
+
+[[offers]]
+name = "Laptops for students"
+category = "hardware"
+summary = "Laptops provided by the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.uvu.edu/library/services/equipment/laptop.html"
+checked = 2026-12-30
+found_by = "script"

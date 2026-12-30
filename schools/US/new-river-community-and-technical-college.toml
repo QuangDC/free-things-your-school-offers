@@ -1,0 +1,13 @@
+name = "New River Community and Technical College"
+country = "US"
+website = "https://www.newriver.edu/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.newriver.edu/counseling-resources/"
+checked = 2026-12-30
+found_by = "script"

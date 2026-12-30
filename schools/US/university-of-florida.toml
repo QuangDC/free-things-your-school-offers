@@ -31,3 +31,13 @@ how = "Register for a PantrySoft account during your first visit."
 limits = "Each food group has a points limit per visit."
 source = "https://pantry.fieldandfork.ufl.edu/about/"
 checked = 2026-12-30
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.ufl.edu/current-students/"
+checked = 2026-12-30
+found_by = "script"

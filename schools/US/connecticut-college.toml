@@ -1,0 +1,13 @@
+name = "Connecticut College"
+country = "US"
+website = "https://www.conncoll.edu/"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Tutoring outside class to help with your courses."
+who = "Students and staff."
+limits = "See the page for the exact rules."
+source = "https://www.conncoll.edu/academics/office-of-academic-support/academic-resource-center/peer-tutoring/index.html"
+checked = 2026-12-30
+found_by = "script"

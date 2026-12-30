@@ -1,0 +1,13 @@
+name = "Fort Hays State University"
+country = "US"
+website = "https://www.fhsu.edu/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office apps such as Word, Excel and PowerPoint."
+who = "Students and staff."
+limits = "See the page for the exact rules."
+source = "https://www.fhsu.edu/tigertech/software/"
+checked = 2026-12-30
+found_by = "script"

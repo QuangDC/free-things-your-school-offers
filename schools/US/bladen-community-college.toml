@@ -1,0 +1,13 @@
+name = "Bladen Community College"
+country = "US"
+website = "https://bladencc.edu/"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Tutoring outside class to help with your courses."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://bladencc.edu/academic-support/tutorial-services/"
+checked = 2026-12-30
+found_by = "script"

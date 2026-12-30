@@ -1,0 +1,13 @@
+name = "South Suburban College"
+country = "US"
+website = "https://www.ssc.edu/"
+
+[[offers]]
+name = "Laptops for students"
+category = "hardware"
+summary = "Laptops provided by the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.ssc.edu/students-who-register-for-12-week-virtual-classes-at-ssc-may-benefit-from-free-class-waiver-free-laptops/"
+checked = 2026-12-30
+found_by = "script"

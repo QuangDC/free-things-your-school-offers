@@ -1,0 +1,23 @@
+name = "Richard Bland College of the College of William and Mary"
+country = "US"
+website = "https://www.rbc.edu/"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Tutoring outside class to help with your courses."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.rbc.edu/academics/tutoring/"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.rbc.edu/academics/counseling-services/"
+checked = 2026-12-30
+found_by = "script"

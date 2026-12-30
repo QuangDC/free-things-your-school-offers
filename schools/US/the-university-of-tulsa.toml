@@ -1,0 +1,23 @@
+name = "The University of Tulsa"
+country = "US"
+website = "https://utulsa.edu/"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Tutoring outside class to help with your courses."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://utulsa.edu/academics/tutoring-services/"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Bus, shuttle or transit rides"
+category = "transport"
+summary = "Rides on a campus shuttle or local public transport."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://utulsa.edu/student-life/"
+checked = 2026-12-30
+found_by = "script"

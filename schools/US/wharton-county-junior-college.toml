@@ -1,0 +1,13 @@
+name = "Wharton County Junior College"
+country = "US"
+website = "https://www.wcjc.edu/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://wcjc.edu/support/health-and-safety/counseling-and-mental-health.aspx"
+checked = 2026-12-30
+found_by = "script"

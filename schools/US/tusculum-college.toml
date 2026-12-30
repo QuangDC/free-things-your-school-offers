@@ -1,0 +1,13 @@
+name = "Tusculum College"
+country = "US"
+website = "https://site.tusculum.edu/"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Tutoring outside class to help with your courses."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://site.tusculum.edu/student-success/academic-affairs/tutoring/"
+checked = 2026-12-30
+found_by = "script"

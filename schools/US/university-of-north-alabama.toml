@@ -1,0 +1,13 @@
+name = "University of North Alabama"
+country = "US"
+website = "https://www.una.edu/"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Tutoring outside class to help with your courses."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.una.edu/student-success/"
+checked = 2026-12-30
+found_by = "script"

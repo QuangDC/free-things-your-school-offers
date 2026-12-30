@@ -1,0 +1,13 @@
+name = "William Paterson University"
+country = "US"
+website = "https://www.wpunj.edu/"
+
+[[offers]]
+name = "Career closet"
+category = "career"
+summary = "Professional clothes for interviews and career events."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.wpunj.edu/career-center/career-closet"
+checked = 2026-12-30
+found_by = "script"

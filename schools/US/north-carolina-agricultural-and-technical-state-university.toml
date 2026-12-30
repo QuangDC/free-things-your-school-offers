@@ -41,3 +41,13 @@ how = "Submit an interlibrary loan request on the library website."
 limits = "Free only for items held by the library's partner network."
 source = "https://www.ncat.edu/library/services/index.php"
 checked = 2026-12-30
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Tutoring outside class to help with your courses."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.ncat.edu/academics/academic-resources/index.php"
+checked = 2026-12-30
+found_by = "script"

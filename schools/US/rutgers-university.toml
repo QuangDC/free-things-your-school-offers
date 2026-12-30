@@ -1,0 +1,13 @@
+name = "Rutgers University"
+country = "US"
+website = "https://www.rutgers.edu/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://studentaffairs.newark.rutgers.edu/health-wellness/counseling-center"
+checked = 2026-12-30
+found_by = "script"

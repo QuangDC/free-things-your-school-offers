@@ -1,0 +1,13 @@
+name = "Livingstone College"
+country = "US"
+website = "https://livingstone.edu/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "http://livingstone.edu/students/counseling-services/"
+checked = 2026-12-30
+found_by = "script"

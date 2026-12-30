@@ -1,0 +1,13 @@
+name = "Delgado Community College"
+country = "US"
+website = "https://www.dcc.edu/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office apps such as Word, Excel and PowerPoint."
+who = "Students and staff."
+limits = "See the page for the exact rules."
+source = "https://www.dcc.edu/administration/offices/information-technology/services.aspx"
+checked = 2026-12-30
+found_by = "script"

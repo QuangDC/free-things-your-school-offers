@@ -1,0 +1,33 @@
+name = "Bristol Community College"
+country = "US"
+website = "https://www.bristolcc.edu/"
+
+[[offers]]
+name = "Food pantry"
+category = "food"
+summary = "Groceries from the school's food pantry."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://bristolcc.edu/studentservices/resources/foodpantry.html"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://bristolcc.edu/studentservices/resources/mentalhealthcounseling/"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Career closet"
+category = "career"
+summary = "Professional clothes for interviews and career events."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://bristolcc.edu/studentservices/resources/careerservices/careerreadinessclothingcloset.html"
+checked = 2026-12-30
+found_by = "script"

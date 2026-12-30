@@ -1,0 +1,13 @@
+name = "Golden West College"
+country = "US"
+website = "https://www.goldenwestcollege.edu/index.html"
+
+[[offers]]
+name = "Legal help"
+category = "other"
+summary = "Basic legal advice or help."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.goldenwestcollege.edu/student-resources/undoc-src/legal-services.html"
+checked = 2026-12-30
+found_by = "script"

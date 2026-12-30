@@ -1,0 +1,13 @@
+name = "Johnson C. Smith University"
+country = "US"
+website = "https://www.jcsu.edu/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.jcsu.edu/life-jcsu/health-and-wellness/office-counseling-services"
+checked = 2026-12-30
+found_by = "script"

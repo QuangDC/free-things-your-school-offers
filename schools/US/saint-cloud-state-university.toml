@@ -1,0 +1,13 @@
+name = "Saint Cloud State University"
+country = "US"
+website = "https://www.stcloudstate.edu/"
+
+[[offers]]
+name = "Legal help"
+category = "other"
+summary = "Basic legal advice or help."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.stcloudstate.edu/campuslife/student-services.aspx"
+checked = 2026-12-30
+found_by = "script"

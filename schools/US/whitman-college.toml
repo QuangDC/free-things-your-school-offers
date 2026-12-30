@@ -1,0 +1,23 @@
+name = "Whitman College"
+country = "US"
+website = "https://www.whitman.edu/"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Tutoring outside class to help with your courses."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.whitman.edu/academics/academic-resource-center/tutoring-at-whitman"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.whitman.edu/dean-of-students/student-life"
+checked = 2026-12-30
+found_by = "script"

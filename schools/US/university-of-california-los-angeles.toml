@@ -1,0 +1,13 @@
+name = "University of California, Los Angeles"
+country = "US"
+website = "https://www.ucla.edu/"
+
+[[offers]]
+name = "Bus, shuttle or transit rides"
+category = "transport"
+summary = "Rides on a campus shuttle or local public transport."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://transportation.ucla.edu/getting-to-ucla/public-transit"
+checked = 2026-12-30
+found_by = "script"

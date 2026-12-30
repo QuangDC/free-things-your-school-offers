@@ -11,3 +11,13 @@ how = "Self-service through Adobe's site; the IT page links a user guide."
 limits = "Students do not get full Creative Cloud licences."
 source = "https://inside.montclair.edu/administration/information-technology-division/software-enterprise-applications/adobe-products"
 checked = 2026-12-30
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Tutoring outside class to help with your courses."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://inside.montclair.edu/resources/academic-success-and-tutoring"
+checked = 2026-12-30
+found_by = "script"

@@ -1,0 +1,13 @@
+name = "Nebraska Wesleyan University"
+country = "US"
+website = "https://www.nebrwesleyan.edu/"
+
+[[offers]]
+name = "Career closet"
+category = "career"
+summary = "Professional clothes for interviews and career events."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.nebrwesleyan.edu/inside-nwu/career-center/students-and-alumni/nwu-career-closet"
+checked = 2026-12-30
+found_by = "script"

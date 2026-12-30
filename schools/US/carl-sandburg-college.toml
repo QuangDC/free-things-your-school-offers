@@ -1,0 +1,13 @@
+name = "Carl Sandburg College"
+country = "US"
+website = "https://www.sandburg.edu/"
+
+[[offers]]
+name = "Food pantry"
+category = "food"
+summary = "Groceries from the school's food pantry."
+who = "Students and staff."
+limits = "See the page for the exact rules."
+source = "https://www.sandburg.edu/sandburg-experience/student-development/food-pantry.html"
+checked = 2026-12-30
+found_by = "script"

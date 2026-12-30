@@ -1,0 +1,13 @@
+name = "California State University Stanislaus"
+country = "US"
+website = "https://www.csustan.edu/"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Tutoring outside class to help with your courses."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.csustan.edu/learning-commons/tutoring-center"
+checked = 2026-12-30
+found_by = "script"

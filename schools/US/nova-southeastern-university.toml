@@ -1,0 +1,13 @@
+name = "Nova Southeastern University"
+country = "US"
+website = "https://www.nova.edu/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.nova.edu/student-counseling/faq.html"
+checked = 2026-12-30
+found_by = "script"

@@ -1,0 +1,13 @@
+name = "James Madison University"
+country = "US"
+website = "https://www.jmu.edu/index.shtml"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Tutoring outside class to help with your courses."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.jmu.edu/cise/cs/tutoring.shtml"
+checked = 2026-12-30
+found_by = "script"

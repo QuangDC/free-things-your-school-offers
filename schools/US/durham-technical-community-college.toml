@@ -1,0 +1,23 @@
+name = "Durham Technical Community College"
+country = "US"
+website = "https://www.durhamtech.edu/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office apps such as Word, Excel and PowerPoint."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.durhamtech.edu/student-services/office-365"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Laptops for students"
+category = "hardware"
+summary = "Laptops provided by the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.durhamtech.edu/library"
+checked = 2026-12-30
+found_by = "script"

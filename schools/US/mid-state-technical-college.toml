@@ -1,0 +1,13 @@
+name = "Mid-State Technical College"
+country = "US"
+website = "https://www.mstc.edu/"
+
+[[offers]]
+name = "Legal help"
+category = "other"
+summary = "Basic legal advice or help."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.mstc.edu/experience-mid-state/student-services-and-support"
+checked = 2026-12-30
+found_by = "script"

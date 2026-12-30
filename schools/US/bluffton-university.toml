@@ -1,0 +1,13 @@
+name = "Bluffton University"
+country = "US"
+website = "https://www.bluffton.edu/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students and staff."
+limits = "See the page for the exact rules."
+source = "https://www.bluffton.edu/studentlife/wellness/index.aspx"
+checked = 2026-12-30
+found_by = "script"

@@ -1,0 +1,13 @@
+name = "Eastern Oklahoma State College"
+country = "US"
+website = "https://www.eosc.edu/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office apps such as Word, Excel and PowerPoint."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.eosc.edu/about/computer-services"
+checked = 2026-12-30
+found_by = "script"

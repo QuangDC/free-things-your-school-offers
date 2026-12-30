@@ -1,0 +1,13 @@
+name = "Camosun College"
+country = "CA"
+website = "https://www.camosun.bc.ca/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.camosun.bc.ca/services/health-and-wellness/counselling-centre"
+checked = 2026-12-30
+found_by = "script"

@@ -1,0 +1,13 @@
+name = "Mat-Su College"
+country = "US"
+website = "https://matsu.alaska.edu/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://matsu.alaska.edu/offices/student-services/counseling-services.cshtml"
+checked = 2026-12-30
+found_by = "script"

@@ -1,0 +1,13 @@
+name = "University of Hull"
+country = "GB"
+website = "https://www.hull.ac.uk/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.hull.ac.uk/help-centre/student-support/do-you-offer-free-counselling-to-students-of-the-university"
+checked = 2026-12-30
+found_by = "script"

@@ -1,0 +1,13 @@
+name = "University of Findlay"
+country = "US"
+website = "https://www.findlay.edu/"
+
+[[offers]]
+name = "Career closet"
+category = "career"
+summary = "Professional clothes for interviews and career events."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.findlay.edu/campus-life/careers/"
+checked = 2026-12-30
+found_by = "script"

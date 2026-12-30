@@ -1,0 +1,13 @@
+name = "Catawba Valley Community College"
+country = "US"
+website = "https://cvcc.edu/"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Tutoring outside class to help with your courses."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://cvcc.edu/soar-commons/"
+checked = 2026-12-30
+found_by = "script"

@@ -1,0 +1,13 @@
+name = "Reed College"
+country = "US"
+website = "https://www.reed.edu/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.reed.edu/health-and-counseling-services/counseling_services/faq.html"
+checked = 2026-12-30
+found_by = "script"

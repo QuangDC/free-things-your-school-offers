@@ -1,0 +1,13 @@
+name = "University of Missouri - Saint Louis"
+country = "US"
+website = "https://www.umsl.edu/"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Tutoring outside class to help with your courses."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.umsl.edu/outreach-and-support/utc/index.html"
+checked = 2026-12-30
+found_by = "script"

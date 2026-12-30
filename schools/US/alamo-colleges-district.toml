@@ -31,3 +31,23 @@ how = "Request one from your home college's IT department."
 limits = "It is a loan; ask your college about return dates and supply."
 source = "https://www.alamo.edu/experience-the-alamo-colleges/current-students/student-resource-hub/"
 checked = 2026-12-30
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.alamo.edu/nvc/experience-nvc/current-students/counseling-services/"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Tutoring outside class to help with your courses."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.alamo.edu/academics/academic-resources/"
+checked = 2026-12-30
+found_by = "script"

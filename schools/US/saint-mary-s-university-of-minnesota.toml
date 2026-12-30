@@ -1,0 +1,13 @@
+name = "Saint Mary's University of Minnesota"
+country = "US"
+website = "https://www.smumn.edu/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://wellness.smumn.edu/counseling-services/"
+checked = 2026-12-30
+found_by = "script"

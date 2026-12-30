@@ -1,0 +1,13 @@
+name = "Hawaii Pacific University"
+country = "US"
+website = "https://www.hpu.edu/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.hpu.edu/health-services/counseling.html"
+checked = 2026-12-30
+found_by = "script"

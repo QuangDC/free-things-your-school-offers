@@ -125,18 +125,25 @@ def main():
     parts.append("## By country\n\n| Country | Schools | Offers |\n|---|---|---|")
     (ROOT / "lists").mkdir(exist_ok=True)
     for old in (ROOT / "lists").glob("*.md"):
-        if old.stem not in codes:
-            old.unlink()
+        old.unlink()
     for c in codes:
         here = sorted((x for x in schools if x[1]["country"] == c), key=lambda x: x[1]["name"].lower())
         count = sum(len(d["offers"]) for _, d in here)
         parts.append(f"| **[{COUNTRIES[c]}](lists/{c}.md)** | {len(here)} | {count} |")
-        page = [NOTE, f"# {COUNTRIES[c]}\n\n**{count} offers · {len(here)} schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)\n\nPress a school to open it.\n"]
+        top = f"# {COUNTRIES[c]}\n\n**{count} offers · {len(here)} schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)\n"
+        blocks = []
         for f, d in here:
             local = f" ({html.escape(d['local_name'])})" if d.get("local_name") and d["local_name"] != d["name"] else ""
             n = len(d["offers"])
-            page.append(f"<details>\n<summary><b>{html.escape(d['name'])}</b>{local} · {n} offer{'s' if n > 1 else ''}</summary>\n\n[School website]({d['website']}) · [Edit this school](../{f.relative_to(ROOT).as_posix()})\n\n{table(d['offers'], today)}\n\n</details>\n")
-        (ROOT / "lists" / f"{c}.md").write_text("\n".join(page).rstrip() + "\n", "utf-8")
+            blocks.append(f"<details>\n<summary><b>{html.escape(d['name'])}</b>{local} · {n} offer{'s' if n > 1 else ''}</summary>\n\n[School website]({d['website']}) · [Edit this school](../{f.relative_to(ROOT).as_posix()})\n\n{table(d['offers'], today)}\n\n</details>\n")
+        # GitHub stops showing files near 500 KB, so a long country gets one page per 100 schools and an index
+        pages = [(f"{c}.md", 0, len(here))] if len(here) <= 150 else [(f"{c}-{i // 100 + 1}.md", i, i + 100) for i in range(0, len(here), 100)]
+        for file, a, b in pages:
+            back = f"\n[Back to all schools in {COUNTRIES[c]}]({c}.md)\n" if len(pages) > 1 else ""
+            (ROOT / "lists" / file).write_text("\n".join([NOTE, top + back + "\nPress a school to open it.\n"] + blocks[a:b]).rstrip() + "\n", "utf-8")
+        if len(pages) > 1:
+            index = [f"- [{cell(d['name'])}]({pages[k // 100][0]}) · {len(d['offers'])}" for k, (_, d) in enumerate(here)]
+            (ROOT / "lists" / f"{c}.md").write_text("\n".join([NOTE, top + "\nPress a school to go to its page. The number is how many offers it has.\n"] + index) + "\n", "utf-8")
     head = (ROOT / "intro.md").read_text("utf-8")
     (ROOT / "README.md").write_text(NOTE + "\n" + head.replace("{{LIST}}", "\n".join(parts).rstrip()), "utf-8")
     (ROOT / "data.json").write_text(json.dumps([{"file": f.relative_to(ROOT).as_posix(), **d} for f, d in data.items()], ensure_ascii=False, indent=1, default=str) + "\n", "utf-8")

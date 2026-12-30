@@ -1,0 +1,23 @@
+name = "Northwest State Community College"
+country = "US"
+website = "https://northweststate.edu/"
+
+[[offers]]
+name = "Food pantry"
+category = "food"
+summary = "Groceries from the school's food pantry."
+who = "Students and staff."
+limits = "See the page for the exact rules."
+source = "https://northweststate.edu/student-supports/"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office apps such as Word, Excel and PowerPoint."
+who = "Students and staff."
+limits = "See the page for the exact rules."
+source = "https://it.northweststate.edu/"
+checked = 2026-12-30
+found_by = "script"

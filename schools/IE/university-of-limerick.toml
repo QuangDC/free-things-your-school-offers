@@ -1,0 +1,13 @@
+name = "University of Limerick"
+country = "IE"
+website = "https://www.ul.ie/"
+
+[[offers]]
+name = "MATLAB"
+category = "software"
+summary = "MATLAB technical computing software."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.ul.ie/itd/student-it-services/software-for-students"
+checked = 2026-12-30
+found_by = "script"

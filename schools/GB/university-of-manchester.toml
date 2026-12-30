@@ -51,3 +51,13 @@ how = "Log in to the AppsAnywhere portal, linked from the support page in Connec
 limits = "Own-device use is Windows only, within the UK, and covers only some apps."
 source = "https://studentnews.manchester.ac.uk/2025/09/22/your-software-your-way-discover-whats-new-with-appsanywhere/"
 checked = 2026-12-30
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.manchester.ac.uk/study/undergraduate/student-support/"
+checked = 2026-12-30
+found_by = "script"

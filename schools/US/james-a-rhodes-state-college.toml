@@ -1,0 +1,23 @@
+name = "James A Rhodes State College"
+country = "US"
+website = "https://www.rhodesstate.edu/"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Tutoring outside class to help with your courses."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.rhodesstate.edu/tutoring-center/"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Career closet"
+category = "career"
+summary = "Professional clothes for interviews and career events."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.rhodesstate.edu/student-engagement-and-first-year-programs/the-shop/"
+checked = 2026-12-30
+found_by = "script"

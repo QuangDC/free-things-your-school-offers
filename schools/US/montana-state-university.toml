@@ -11,3 +11,23 @@ how = "See the transportation section of the Off-Campus Student Life page."
 limits = "Airport buses run around breaks; cab vouchers are for weekends. CatCab: one $20 Uber voucher per semester, Thu-Sat 5pm-5am, within 15 miles, expires at semester end. Airport: Streamline Pinkline stops there Mon-Fri since Nov 16, 2026."
 source = "https://www.montana.edu/offcampusstudentlife/"
 checked = 2026-12-30
+
+[[offers]]
+name = "Career closet"
+category = "career"
+summary = "Professional clothes for interviews and career events."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.montana.edu/studentsuccess/careers/career-ready/bobcat-career-closet.html"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Food pantry"
+category = "food"
+summary = "Groceries from the school's food pantry."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.montana.edu/wellness/health-ed-and-promotion/basic-needs/bounty-of-the-bridgers.html"
+checked = 2026-12-30
+found_by = "script"

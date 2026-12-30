@@ -1,0 +1,13 @@
+name = "Sampson Community College"
+country = "US"
+website = "https://sampsoncc.edu/"
+
+[[offers]]
+name = "Food pantry"
+category = "food"
+summary = "Groceries from the school's food pantry."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://sampsoncc.edu/students/student-resources/food-pantry/"
+checked = 2026-12-30
+found_by = "script"

@@ -1,0 +1,23 @@
+name = "Merritt College"
+country = "US"
+website = "https://merritt.edu/home"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Tutoring outside class to help with your courses."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://merritt.edu/learning-center-tutoring"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Legal help"
+category = "other"
+summary = "Basic legal advice or help."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://merritt.edu/campus-life"
+checked = 2026-12-30
+found_by = "script"

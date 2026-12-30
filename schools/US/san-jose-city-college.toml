@@ -1,0 +1,13 @@
+name = "San Jose City College"
+country = "US"
+website = "https://www.sjcc.edu/"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Tutoring outside class to help with your courses."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.sjcc.edu/on-campus-resources/lrc/tutoring.aspx"
+checked = 2026-12-30
+found_by = "script"

@@ -31,3 +31,13 @@ how = "Walk in to Clark Hall, Suite 140 during opening hours."
 limits = "One professional outfit per semester. Also only while supplies last."
 source = "https://careercenter.sjsu.edu/resources/career-closet/"
 checked = 2026-12-30
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Tutoring outside class to help with your courses."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.sjsu.edu/peerconnections/programs/tutoring.php"
+checked = 2026-12-30
+found_by = "script"

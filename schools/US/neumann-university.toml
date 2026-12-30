@@ -1,0 +1,13 @@
+name = "Neumann University"
+country = "US"
+website = "https://www.neumann.edu/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.neumann.edu/life/counseling"
+checked = 2026-12-30
+found_by = "script"

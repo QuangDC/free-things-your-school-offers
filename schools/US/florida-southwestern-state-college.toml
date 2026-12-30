@@ -1,0 +1,13 @@
+name = "Florida SouthWestern State College"
+country = "US"
+website = "https://www.fsw.edu/"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Tutoring outside class to help with your courses."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://researchguides.fsw.edu/tutoring"
+checked = 2026-12-30
+found_by = "script"

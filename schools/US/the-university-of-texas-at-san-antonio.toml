@@ -11,3 +11,13 @@ how = "Follow the download links on the Student Software page."
 limits = "Requires a UTSA login."
 source = "https://www.utsa.edu/techsolutions/students/software/"
 checked = 2026-12-30
+
+[[offers]]
+name = "Adobe Creative Cloud"
+category = "software"
+summary = "Adobe apps for design, photo and video."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://innovation.utsa.edu/strategic-initiatives/adobe/"
+checked = 2026-12-30
+found_by = "script"

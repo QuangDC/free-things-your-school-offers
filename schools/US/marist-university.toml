@@ -1,0 +1,13 @@
+name = "Marist University"
+country = "US"
+website = "https://www.marist.edu/"
+
+[[offers]]
+name = "Career closet"
+category = "career"
+summary = "Professional clothes for interviews and career events."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.marist.edu/academic-resources/alc"
+checked = 2026-12-30
+found_by = "script"

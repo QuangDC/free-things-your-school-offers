@@ -1,0 +1,13 @@
+name = "New York Medical College"
+country = "US"
+website = "https://www.nymc.edu/"
+
+[[offers]]
+name = "Wall Street Journal"
+category = "news"
+summary = "Digital access to the Wall Street Journal."
+who = "Students and staff."
+limits = "See the page for the exact rules."
+source = "https://ask.library.nymc.edu/faq/377632"
+checked = 2026-12-30
+found_by = "script"

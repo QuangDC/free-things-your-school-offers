@@ -1,0 +1,13 @@
+name = "University of California San Diego"
+country = "US"
+website = "https://www.ucsd.edu/"
+
+[[offers]]
+name = "Food pantry"
+category = "food"
+summary = "Groceries from the school's food pantry."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://basicneeds.ucsd.edu/food-security/pantry/index.html"
+checked = 2026-12-30
+found_by = "script"

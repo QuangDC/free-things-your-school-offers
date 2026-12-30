@@ -1,0 +1,13 @@
+name = "SUNY Broome Community College"
+country = "US"
+website = "https://sunybroome.edu/"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Tutoring outside class to help with your courses."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://sunybroome.edu/studentsuccesscenter/"
+checked = 2026-12-30
+found_by = "script"

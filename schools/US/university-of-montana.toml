@@ -1,0 +1,13 @@
+name = "University of Montana"
+country = "US"
+website = "https://www.umt.edu/"
+
+[[offers]]
+name = "Food pantry"
+category = "food"
+summary = "Groceries from the school's food pantry."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.umt.edu/asum/agencies/food-pantry/default.php"
+checked = 2026-12-30
+found_by = "script"

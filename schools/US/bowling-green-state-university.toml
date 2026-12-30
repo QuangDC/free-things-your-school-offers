@@ -11,3 +11,13 @@ how = "Bring your university ID card to the pantry."
 limits = "One visit a week."
 source = "https://www.bgsu.edu/ffrc/falcon-food-pantry.html"
 checked = 2026-12-30
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office apps such as Word, Excel and PowerPoint."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.bgsu.edu/its/support/software"
+checked = 2026-12-30
+found_by = "script"

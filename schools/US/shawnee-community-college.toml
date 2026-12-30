@@ -1,0 +1,13 @@
+name = "Shawnee Community College"
+country = "US"
+website = "https://www.shawneecc.edu/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://shawneecc.edu/counseling/"
+checked = 2026-12-30
+found_by = "script"

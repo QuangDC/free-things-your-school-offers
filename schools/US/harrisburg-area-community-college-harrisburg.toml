@@ -1,0 +1,23 @@
+name = "Harrisburg Area Community College-Harrisburg"
+country = "US"
+website = "https://www.hacc.edu/"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Tutoring outside class to help with your courses."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://libguides.hacc.edu/learningcommons/tutoring"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office apps such as Word, Excel and PowerPoint."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://libguides.hacc.edu/learningcommons/usersupport/microsofttools"
+checked = 2026-12-30
+found_by = "script"

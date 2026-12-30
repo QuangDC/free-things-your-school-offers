@@ -1,0 +1,23 @@
+name = "Jefferson College"
+country = "US"
+website = "https://www.jeffco.edu/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office apps such as Word, Excel and PowerPoint."
+who = "Students and staff."
+limits = "See the page for the exact rules."
+source = "https://www.jeffco.edu/online-learning/help-desk/"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.jeffco.edu/campus-life/"
+checked = 2026-12-30
+found_by = "script"

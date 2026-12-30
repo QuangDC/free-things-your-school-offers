@@ -1,0 +1,13 @@
+name = "Queens College, CUNY"
+country = "US"
+website = "https://www.qc.cuny.edu/"
+
+[[offers]]
+name = "Career closet"
+category = "career"
+summary = "Professional clothes for interviews and career events."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.qc.cuny.edu/sdl/food-pantry/"
+checked = 2026-12-30
+found_by = "script"

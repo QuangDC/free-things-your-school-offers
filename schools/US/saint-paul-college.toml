@@ -1,0 +1,23 @@
+name = "Saint Paul College"
+country = "US"
+website = "https://www.saintpaul.edu/"
+
+[[offers]]
+name = "Bus, shuttle or transit rides"
+category = "transport"
+summary = "Rides on a campus shuttle or local public transport."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.saintpaul.edu/putting-student-basic-needs-at-the-forefront-a-top-priority-at-spc/"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.saintpaul.edu/student-services/"
+checked = 2026-12-30
+found_by = "script"

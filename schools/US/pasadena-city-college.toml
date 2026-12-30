@@ -1,0 +1,23 @@
+name = "Pasadena City College"
+country = "US"
+website = "https://www.pasadena.edu/"
+
+[[offers]]
+name = "Bus, shuttle or transit rides"
+category = "transport"
+summary = "Rides on a campus shuttle or local public transport."
+who = "Students and staff."
+limits = "See the page for the exact rules."
+source = "https://pasadena.edu/noncredit/student-services/shuttle.php"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office apps such as Word, Excel and PowerPoint."
+who = "Students and staff."
+limits = "See the page for the exact rules."
+source = "https://pasadena.edu/business-administrative-services/its/microsoft-office.php"
+checked = 2026-12-30
+found_by = "script"

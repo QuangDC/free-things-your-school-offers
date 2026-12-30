@@ -1,0 +1,13 @@
+name = "Orangeburg-Calhoun Technical College"
+country = "US"
+website = "https://www.octech.edu/"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Tutoring outside class to help with your courses."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.octech.edu/student-resources/"
+checked = 2026-12-30
+found_by = "script"

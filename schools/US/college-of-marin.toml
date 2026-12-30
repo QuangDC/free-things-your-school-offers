@@ -1,0 +1,13 @@
+name = "College of Marin"
+country = "US"
+website = "https://marin.edu/"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Tutoring outside class to help with your courses."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://ss.marin.edu/tlc"
+checked = 2026-12-30
+found_by = "script"

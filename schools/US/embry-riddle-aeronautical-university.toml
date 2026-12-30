@@ -1,0 +1,13 @@
+name = "Embry-Riddle Aeronautical University"
+country = "US"
+website = "https://erau.edu/"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Tutoring outside class to help with your courses."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://erau.edu/student-experience/student-services/support-and-tutoring"
+checked = 2026-12-30
+found_by = "script"

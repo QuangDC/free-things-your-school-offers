@@ -31,3 +31,13 @@ how = "Use the Coursera for Campus details on the UC Online career page."
 limits = "The page offers this to UC Online students only, not to everyone on campus."
 source = "https://www.online.uc.edu/student-experience/career-professional-development.html"
 checked = 2026-12-30
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Tutoring outside class to help with your courses."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.uc.edu/campus-life/learning-commons/programs/peer-tutoring.html"
+checked = 2026-12-30
+found_by = "script"

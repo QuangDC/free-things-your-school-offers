@@ -1,0 +1,13 @@
+name = "Loughborough University"
+country = "GB"
+website = "https://www.lboro.ac.uk/"
+
+[[offers]]
+name = "Bus, shuttle or transit rides"
+category = "transport"
+summary = "Rides on a campus shuttle or local public transport."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.lboro.ac.uk/services/sustainability/campaigns/campus-shuttle/"
+checked = 2026-12-30
+found_by = "script"

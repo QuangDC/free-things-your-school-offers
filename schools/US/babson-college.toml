@@ -1,0 +1,13 @@
+name = "Babson College"
+country = "US"
+website = "https://www.babson.edu/"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Tutoring outside class to help with your courses."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.babson.edu/health-and-wellness/advising-and-support/peer-tutoring/"
+checked = 2026-12-30
+found_by = "script"

@@ -21,3 +21,13 @@ how = "Contact the college's Care Center."
 limits = "Students can shop once a month."
 source = "https://www.waketech.edu/catalog/learning-resources-support-and-services"
 checked = 2026-12-30
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Tutoring outside class to help with your courses."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.waketech.edu/student-services/tutoring-learning-center"
+checked = 2026-12-30
+found_by = "script"

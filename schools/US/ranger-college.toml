@@ -1,0 +1,13 @@
+name = "Ranger College"
+country = "US"
+website = "https://www.rangercollege.edu/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office apps such as Word, Excel and PowerPoint."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.rangercollege.edu/student-services/student-resources/office-365-for-students/office365-for-students.php"
+checked = 2026-12-30
+found_by = "script"

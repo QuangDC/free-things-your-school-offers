@@ -1,0 +1,33 @@
+name = "Greensboro College"
+country = "US"
+website = "https://www.greensboro.edu/"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Tutoring outside class to help with your courses."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.greensboro.edu/academics/student-success/sip-tutoring/"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.greensboro.edu/current-students/health-services/counseling-services/"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "LinkedIn Learning"
+category = "learning"
+summary = "Online video courses on business, software and creative skills."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.greensboro.edu/academics/student-success/career-personal-development/linkedin-learning/"
+checked = 2026-12-30
+found_by = "script"

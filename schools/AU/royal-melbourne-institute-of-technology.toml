@@ -1,0 +1,23 @@
+name = "Royal Melbourne Institute of Technology"
+country = "AU"
+website = "https://www.rmit.edu.au/"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Tutoring outside class to help with your courses."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.rmit.edu.au/students/support-services/indigenous/tutoring"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Adobe Express"
+category = "software"
+summary = "Adobe's online tool for quick designs and video."
+who = "Students and staff."
+limits = "See the page for the exact rules."
+source = "https://www.rmit.edu.au/library/teach"
+checked = 2026-12-30
+found_by = "script"

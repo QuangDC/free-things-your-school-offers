@@ -1,0 +1,23 @@
+name = "Florida State University"
+country = "US"
+website = "https://www.fsu.edu/"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Tutoring outside class to help with your courses."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://tutoring.fsu.edu/"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Bus, shuttle or transit rides"
+category = "transport"
+summary = "Rides on a campus shuttle or local public transport."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://admissions.fsu.edu/studentlife"
+checked = 2026-12-30
+found_by = "script"

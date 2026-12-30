@@ -1,0 +1,13 @@
+name = "University of Colorado Anschutz Medical Campus"
+country = "US"
+website = "https://www.cuanschutz.edu/"
+
+[[offers]]
+name = "Food pantry"
+category = "food"
+summary = "Groceries from the school's food pantry."
+who = "Students and staff."
+limits = "See the page for the exact rules."
+source = "https://www.cuanschutz.edu/student/support/student-food-pantry"
+checked = 2026-12-30
+found_by = "script"

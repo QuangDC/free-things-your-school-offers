@@ -1,0 +1,13 @@
+name = "Great Falls College Montana State University"
+country = "US"
+website = "https://www.gfcmsu.edu/"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Tutoring outside class to help with your courses."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.gfcmsu.edu/current-students/asc/"
+checked = 2026-12-30
+found_by = "script"

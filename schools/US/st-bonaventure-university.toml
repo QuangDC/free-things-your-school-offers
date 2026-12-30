@@ -1,0 +1,13 @@
+name = "St. Bonaventure University"
+country = "US"
+website = "https://www.sbu.edu/"
+
+[[offers]]
+name = "New York Times"
+category = "news"
+summary = "Digital access to the New York Times."
+who = "Students and staff."
+limits = "See the page for the exact rules."
+source = "https://www.sbu.edu/academics/library"
+checked = 2026-12-30
+found_by = "script"

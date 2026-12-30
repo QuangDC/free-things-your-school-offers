@@ -1,0 +1,13 @@
+name = "Millsaps College"
+country = "US"
+website = "https://millsaps.edu/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://millsaps.edu/campus-life/fitness-health/counseling/"
+checked = 2026-12-30
+found_by = "script"

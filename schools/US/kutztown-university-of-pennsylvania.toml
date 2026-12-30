@@ -1,0 +1,13 @@
+name = "Kutztown University of Pennsylvania"
+country = "US"
+website = "https://www.kutztown.edu/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.kutztown.edu/about-ku/administrative-offices/health-and-wellness-services/counseling-center"
+checked = 2026-12-30
+found_by = "script"

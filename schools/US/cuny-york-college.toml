@@ -1,0 +1,13 @@
+name = "CUNY York College"
+country = "US"
+website = "https://www.york.cuny.edu/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.york.cuny.edu/counseling-center"
+checked = 2026-12-30
+found_by = "script"

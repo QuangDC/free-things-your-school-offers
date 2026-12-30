@@ -11,3 +11,23 @@ how = "Go to accessnyt.com, choose the college and create an account with your c
 limits = "Lasts until graduation; Cooking, Crosswords and games are not included."
 source = "https://libguides.lcc.edu/nytdigitaled"
 checked = 2026-12-30
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.lcc.edu/services/counseling/index.html"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office apps such as Word, Excel and PowerPoint."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.lcc.edu/library/study-spaces-and-tech/computers-software.html"
+checked = 2026-12-30
+found_by = "script"

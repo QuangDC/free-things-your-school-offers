@@ -1,0 +1,13 @@
+name = "University of Wisconsin-Whitewater"
+country = "US"
+website = "https://www.uww.edu/"
+
+[[offers]]
+name = "LinkedIn Learning"
+category = "learning"
+summary = "Online video courses on business, software and creative skills."
+who = "Students and staff."
+limits = "See the page for the exact rules."
+source = "https://www.uww.edu/career/student-alumni-resources/linkedin-learning"
+checked = 2026-12-30
+found_by = "script"

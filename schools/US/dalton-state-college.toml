@@ -1,0 +1,13 @@
+name = "Dalton State College"
+country = "US"
+website = "https://www.daltonstate.edu/"
+
+[[offers]]
+name = "Career closet"
+category = "career"
+summary = "Professional clothes for interviews and career events."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.daltonstate.edu/campus_life/the-nest/career-closet/"
+checked = 2026-12-30
+found_by = "script"

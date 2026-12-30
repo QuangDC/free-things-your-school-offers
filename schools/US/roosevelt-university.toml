@@ -1,0 +1,23 @@
+name = "Roosevelt University"
+country = "US"
+website = "https://www.roosevelt.edu/"
+
+[[offers]]
+name = "Career closet"
+category = "career"
+summary = "Professional clothes for interviews and career events."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.roosevelt.edu/current-students/support-services/career-closet"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Laptops for students"
+category = "hardware"
+summary = "Laptops provided by the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.roosevelt.edu/student-affairs/resources"
+checked = 2026-12-30
+found_by = "script"

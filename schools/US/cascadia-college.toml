@@ -1,0 +1,13 @@
+name = "Cascadia College"
+country = "US"
+website = "https://www.cascadia.edu/"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Tutoring outside class to help with your courses."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.cascadia.edu/student-resources/academic-support/learning-center/default.aspx"
+checked = 2026-12-30
+found_by = "script"

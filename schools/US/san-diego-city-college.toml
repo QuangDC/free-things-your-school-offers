@@ -1,0 +1,23 @@
+name = "San Diego City College"
+country = "US"
+website = "https://www.sdcity.edu/"
+
+[[offers]]
+name = "New York Times"
+category = "news"
+summary = "Digital access to the New York Times."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://library.sdcity.edu/nytimes"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Tutoring outside class to help with your courses."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.sdcity.edu/students/services/tlc/index.aspx"
+checked = 2026-12-30
+found_by = "script"

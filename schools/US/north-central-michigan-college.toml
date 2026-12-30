@@ -1,0 +1,13 @@
+name = "North Central Michigan College"
+country = "US"
+website = "https://www.ncmich.edu/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.ncmich.edu/student-life/resources-for-success/counseling-services.html"
+checked = 2026-12-30
+found_by = "script"

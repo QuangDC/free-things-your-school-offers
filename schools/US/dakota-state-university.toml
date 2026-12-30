@@ -1,0 +1,13 @@
+name = "Dakota State University"
+country = "US"
+website = "https://dsu.edu/"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Tutoring outside class to help with your courses."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://dsu.edu/academics/academic-support-advising/tutoring.html"
+checked = 2026-12-30
+found_by = "script"

@@ -1,0 +1,13 @@
+name = "Western Illinois University"
+country = "US"
+website = "https://www.wiu.edu/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office apps such as Word, Excel and PowerPoint."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.wiu.edu/university_technology/student_resources/software.php"
+checked = 2026-12-30
+found_by = "script"

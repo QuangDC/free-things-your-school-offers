@@ -1,0 +1,23 @@
+name = "Valdosta State University"
+country = "US"
+website = "https://www.valdosta.edu/"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Tutoring outside class to help with your courses."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.valdosta.edu/academic-support-center/tutoring.php"
+checked = 2026-12-30
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.valdosta.edu/campus-life/health-recreation-and-wellness/counseling-center/faqs.php"
+checked = 2026-12-30
+found_by = "script"

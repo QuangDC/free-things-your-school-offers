@@ -21,3 +21,13 @@ how = "Sign in to Office 365 with your iRattler username and password."
 limits = "Up to five devices, only while you are a student or employee."
 source = "https://www.famu.edu/administration/campus-services/information-technology-services/about-its/helpdesk/famu-email-office-365.php"
 checked = 2026-12-30
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www.famu.edu/students/student-resources/health-and-wellbeing/counseling-services/index.php"
+checked = 2026-12-30
+found_by = "script"

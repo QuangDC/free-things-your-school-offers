@@ -11,3 +11,13 @@ how = "Tap your Mānoa One Card with a HOLO number on the bus scanner."
 limits = "Paid through a compulsory fee; check first if you are a graduate or part-time student."
 source = "https://manoa.hawaii.edu/commuter/u-pass-and-holo-card/"
 checked = 2026-12-30
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Talk with a counsellor through the school."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://manoa.hawaii.edu/counseling/"
+checked = 2026-12-30
+found_by = "script"

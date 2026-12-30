@@ -1,0 +1,13 @@
+name = "State University of New York College at Cortland"
+country = "US"
+website = "https://www2.cortland.edu/home/"
+
+[[offers]]
+name = "Food pantry"
+category = "food"
+summary = "Groceries from the school's food pantry."
+who = "Students."
+limits = "See the page for the exact rules."
+source = "https://www2.cortland.edu/information/cortland-cupboard/"
+checked = 2026-12-30
+found_by = "script"
