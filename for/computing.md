@@ -3,7 +3,7 @@
 
 **Good for:** Writing code, putting a site or app online, practising cloud and databases.
 
-24 offers · 5 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+26 offers · 6 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -38,8 +38,9 @@
 </details>
 
 <details>
-<summary><b>Australia</b> · 1 school</summary>
+<summary><b>Australia</b> · 2 schools</summary>
 
+- **Monash University**: [VMware VMAP](https://www.monash.edu/esolutions/software/catalogue), [MoVE virtual workspace](https://www.monash.edu/esolutions/software/catalogue)
 - **University of Sydney**: [Downloadable study apps (MATLAB, Mathematica, EndNote and more)](https://www.sydney.edu.au/students/student-it/apps.html)
 
 </details>

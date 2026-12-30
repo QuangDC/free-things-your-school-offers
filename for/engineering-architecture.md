@@ -3,7 +3,7 @@
 
 **Good for:** Drawing and testing parts and buildings, making prototypes.
 
-56 offers · 51 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+64 offers · 52 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -53,9 +53,10 @@
 </details>
 
 <details>
-<summary><b>Australia</b> · 4 schools</summary>
+<summary><b>Australia</b> · 5 schools</summary>
 
 - **Australian National University**: [ANU MakerSpace membership](https://makerspace.anu.edu.au/page/find_us.html)
+- **Monash University**: [ArcGIS Online](https://www.monash.edu/esolutions/software/catalogue), [ArcGIS Pro](https://www.monash.edu/esolutions/software/catalogue), [ArcGIS CityEngine](https://www.monash.edu/esolutions/software/catalogue), [LabVIEW](https://www.monash.edu/esolutions/software/catalogue), [MATLAB and Simulink](https://www.monash.edu/esolutions/software/catalogue), [MATLAB Online](https://www.monash.edu/esolutions/software/catalogue), [PASCO Capstone](https://www.monash.edu/esolutions/software/catalogue), [SOLIDWORKS Student Edition](https://www.monash.edu/esolutions/software/catalogue)
 - **University of Southern Queensland**: [Makerspace and 3D printing](https://www.unisq.edu.au/library/unisq-libraries/makerspace) 🤖
 - **University of Sydney**: [3D printing at ThinkSpace and CreateSpace](https://www.library.sydney.edu.au/support/creative-technology/3d-printing), [Downloadable study apps (MATLAB, Mathematica, EndNote and more)](https://www.sydney.edu.au/students/student-it/apps.html)
 - **Victoria University**: [MATLAB and Simulink](https://www.vu.edu.au/about-vu/facilities-services-retail/services-retail/it-services/download-apps-software)

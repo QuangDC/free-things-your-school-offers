@@ -3,7 +3,7 @@
 
 **Good for:** Writing essays, making slides, keeping files safe. Useful in every field.
 
-339 offers · 330 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+342 offers · 331 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -272,10 +272,11 @@
 </details>
 
 <details>
-<summary><b>Australia</b> · 14 schools</summary>
+<summary><b>Australia</b> · 15 schools</summary>
 
 - **Charles Darwin University**: [Microsoft Office 365 on your own devices](https://www.cdu.edu.au/dts/cdu-portal/microsoft-office-365)
 - **Curtin University**: [Microsoft 365](https://www.curtin.edu.au/students/essentials/it/guides/microsoft-teams/) 🤖
+- **Monash University**: [Microsoft 365](https://www.monash.edu/esolutions/software/catalogue), [MirrorOp](https://www.monash.edu/esolutions/software/catalogue), [Panopto](https://www.monash.edu/esolutions/software/catalogue)
 - **Murdoch University**: [Microsoft 365](https://www.murdoch.edu.au/mymurdoch/support-advice/get-involved/discounts-and-benefits)
 - **North Metropolitan TAFE**: [Microsoft 365 with 500GB OneDrive](https://www.northmetrotafe.wa.edu.au/activating-your-microsoft-365-account)
 - **TAFE NSW**: [Microsoft 365 A5 student benefit](https://www.tafensw.edu.au/study/get-started/downloading-software)

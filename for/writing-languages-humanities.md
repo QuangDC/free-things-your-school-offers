@@ -3,10 +3,10 @@
 
 **Good for:** Reading the news, checking your writing, citing sources, learning a language.
 
-121 offers · 105 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+125 offers · 107 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 <details>
-<summary><b>United States</b> · 79 schools</summary>
+<summary><b>United States</b> · 80 schools</summary>
 
 - **Adelphi University**: [Wall Street Journal](https://www.adelphi.edu/library-services/) 🤖
 - **Alamo Colleges District**: [3 for Free museum admission](https://www.alamo.edu/3forfree)
@@ -29,6 +29,7 @@
 - **Georgia State University**: [Atlanta Journal-Constitution online](https://research.library.gsu.edu/news/databases)
 - **Harvard University**: [Four major newspaper subscriptions](https://guides.library.harvard.edu/uraf/relax), [Harvard Museums of Science & Culture](https://hmsc.harvard.edu/visit/)
 - **Hope College**: [New York Times](https://hope.edu/library/services/information-literacy/online-tutorials.html) 🤖, [Wall Street Journal](https://hope.edu/library/services/information-literacy/online-tutorials.html) 🤖
+- **Howard University**: [Free software bundle](https://technology.howard.edu/articles/unlock-your-free-tech-tools-today)
 - **Hudson County Community College**: [Tutoring and 24/7 Brainfuse Writing Lab](https://www.hccc.edu/student-success/tutoring-services.html)
 - **Iona University**: [New York Times](https://www.iona.edu/libraries) 🤖
 - **J Sargeant Reynolds Community College**: [New York Times](https://libguides.reynolds.edu/nyt) 🤖
@@ -91,11 +92,12 @@
 </details>
 
 <details>
-<summary><b>Australia</b> · 7 schools</summary>
+<summary><b>Australia</b> · 8 schools</summary>
 
 - **Australian National University**: [Newspapers through ANU Library](https://libguides.anu.edu.au/newspapers)
 - **Avondale University**: [Grammarly](https://www.avondale.edu.au/library/resources/) 🤖
 - **Curtin University**: [Grammarly Premium](https://www.curtin.edu.au/news/oasis-news/five-free-softwares-you-can-access-as-a-curtin-student/)
+- **Monash University**: [EndNote](https://www.monash.edu/esolutions/software/catalogue), [NVivo](https://www.monash.edu/esolutions/software/catalogue), [RevMan Web](https://www.monash.edu/esolutions/software/catalogue)
 - **Murdoch University**: [Grammarly](https://www.murdoch.edu.au/mymurdoch/support-advice/tools-apps) 🤖
 - **University of Southern Queensland**: [Research software: NVivo and EndNote](https://www.unisq.edu.au/current-students/services-and-support/ict-support/access-free-software)
 - **University of Sydney**: [Downloadable study apps (MATLAB, Mathematica, EndNote and more)](https://www.sydney.edu.au/students/student-it/apps.html)

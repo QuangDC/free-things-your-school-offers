@@ -3,7 +3,7 @@
 
 **Good for:** Following markets and companies, learning job skills. For Excel and PowerPoint, see Papers, notes and storage.
 
-59 offers · 56 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+63 offers · 57 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -54,8 +54,9 @@
 </details>
 
 <details>
-<summary><b>Australia</b> · 6 schools</summary>
+<summary><b>Australia</b> · 7 schools</summary>
 
+- **Monash University**: [EViews](https://www.monash.edu/esolutions/software/catalogue), [JMP Student Edition](https://www.monash.edu/esolutions/software/catalogue), [Qualtrics](https://www.monash.edu/esolutions/software/catalogue), [Survey software for students](https://www.monash.edu/esolutions/software/catalogue)
 - **TAFE NSW**: [LinkedIn Learning](https://www.tafensw.edu.au/study/get-started/downloading-software)
 - **University of Melbourne**: [JMP Student Edition](https://studentsoftware.unimelb.edu.au/)
 - **University of Queensland**: [LinkedIn Learning](https://web.library.uq.edu.au/study-and-learning-support/resources-and-support-teaching/use-our-online-learning-modules)

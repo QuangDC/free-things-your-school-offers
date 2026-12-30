@@ -3,7 +3,7 @@
 
 **Good for:** Statistics, modelling, maps, chemistry drawings, thesis data.
 
-42 offers · 38 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+65 offers · 39 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -44,9 +44,10 @@
 </details>
 
 <details>
-<summary><b>Australia</b> · 5 schools</summary>
+<summary><b>Australia</b> · 6 schools</summary>
 
 - **Curtin University**: [Library equipment loans](https://students.connect.curtin.edu.au/app/faq/a_id/3896)
+- **Monash University**: [ArcGIS Online](https://www.monash.edu/esolutions/software/catalogue), [ArcGIS Pro](https://www.monash.edu/esolutions/software/catalogue), [ArcGIS CityEngine](https://www.monash.edu/esolutions/software/catalogue), [ChemDraw](https://www.monash.edu/esolutions/software/catalogue), [EViews](https://www.monash.edu/esolutions/software/catalogue), [JMP Student Edition](https://www.monash.edu/esolutions/software/catalogue), [LabVIEW](https://www.monash.edu/esolutions/software/catalogue), [Mathematica](https://www.monash.edu/esolutions/software/catalogue), [MATLAB and Simulink](https://www.monash.edu/esolutions/software/catalogue), [MATLAB Online](https://www.monash.edu/esolutions/software/catalogue), [NVivo](https://www.monash.edu/esolutions/software/catalogue), [PASCO Capstone](https://www.monash.edu/esolutions/software/catalogue), [PyMOL](https://www.monash.edu/esolutions/software/catalogue), [Qualtrics](https://www.monash.edu/esolutions/software/catalogue), [RevMan Web](https://www.monash.edu/esolutions/software/catalogue), [SAS](https://www.monash.edu/esolutions/software/catalogue), [SigmaPlot](https://www.monash.edu/esolutions/software/catalogue), [SingleCrystal](https://www.monash.edu/esolutions/software/catalogue), [SPSS Statistics](https://www.monash.edu/esolutions/software/catalogue), [SPSS AMOS](https://www.monash.edu/esolutions/software/catalogue), [Stata](https://www.monash.edu/esolutions/software/catalogue), [Survey software for students](https://www.monash.edu/esolutions/software/catalogue), [SYSTAT](https://www.monash.edu/esolutions/software/catalogue)
 - **University of Melbourne**: [JMP Student Edition](https://studentsoftware.unimelb.edu.au/)
 - **University of Southern Queensland**: [Research software: NVivo and EndNote](https://www.unisq.edu.au/current-students/services-and-support/ict-support/access-free-software)
 - **University of Sydney**: [Downloadable study apps (MATLAB, Mathematica, EndNote and more)](https://www.sydney.edu.au/students/student-it/apps.html)

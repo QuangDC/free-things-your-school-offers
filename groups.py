@@ -4,22 +4,22 @@ import re
 
 STUDY = [
     ("computing", "Computing and IT", "Writing code, putting a site or app online, practising cloud and databases.",
-     r"github|jetbrains|gitkraken|\btower pro|termius|working copy|datadog|sentry|\bazure\b|heroku|mongodb|localstack|codespace|google skills|master\.dev|bootstrap|\bunity\b|git client|developer|virtual (student )?(lab|computer|desktop)|it training", ()),
+     r"github|jetbrains|gitkraken|\btower pro|termius|working copy|datadog|sentry|\bazure\b|heroku|mongodb|localstack|codespace|google skills|master\.dev|bootstrap|\bunity\b|git client|developer|virtual (student )?(lab|computer|desktop|workspace)|vmware|it training", ()),
     ("design-media", "Design, art, film and media", "Editing photos and video, drawing screens, filming, building a portfolio.",
      r"adobe|\bcanva\b|figma|\bsketch (for|design)|foundry|nuke|\bunity\b|camtasia|camera|microphone|lighting|drawing tablet|\bav equipment|media (lab|studio)|multimedia|creative technology|creative and engineering|art and design|\bart\b|box of broadcasts|film stream|film(s|making)", ()),
     ("engineering-architecture", "Engineering and architecture", "Drawing and testing parts and buildings, making prototypes.",
-     r"autodesk|autocad|solidworks|\bansys\b|archicad|vectorworks|matlab|simulink|maker ?space|3d print|fabricat|tool lending|hand tools|invention studio|co-lab|arcgis|engineering|\bVR\b", ()),
+     r"autodesk|autocad|solidworks|\bansys\b|archicad|vectorworks|matlab|simulink|maker ?space|3d print|fabricat|tool lending|hand tools|invention studio|co-lab|arcgis|cityengine|labview|engineering|\bVR\b", ()),
     ("science-maths-data", "Science, maths and data", "Statistics, modelling, maps, chemistry drawings, thesis data.",
-     r"matlab|mathematica|\bspss\b|\bsas\b|\bjmp\b|gurobi|mosek|nvivo|chemdraw|chemoffice|arcgis|statistic|calculator|planetarium|telescope|data science|research software", ()),
+     r"matlab|mathematica|\bspss\b|\bsas\b|\bjmp\b|gurobi|mosek|nvivo|chemdraw|chemoffice|arcgis|statistic|calculator|planetarium|telescope|data science|research software|\beviews\b|\bstata\b|sigmaplot|\bsystat\b|labview|pymol|singlecrystal|\bcapstone\b|qualtrics|\brevman\b|survey software|structural equation", ()),
     ("business", "Business, economics and marketing", "Following markets and companies, learning job skills. For Excel and PowerPoint, see Papers, notes and storage.",
-     r"wall street journal|\bwsj\b|financial times|linkedin learning|coursera|\bcanva\b|job simulation|\bjmp\b", ()),
+     r"wall street journal|\bwsj\b|financial times|linkedin learning|coursera|\beviews\b|economics|qualtrics|survey software|\bcanva\b|job simulation|\bjmp\b", ()),
     ("writing-languages-humanities", "Writing, languages, journalism and humanities", "Reading the news, checking your writing, citing sources, learning a language.",
-     r"grammarly|new york times|newspaper|pressreader|telegraph|journal-constitution|endnote|languages?\b|english conversation|rosetta|writing (advice|lab|cent)|read ?& ?write|box of broadcasts|museum", ("news",)),
+     r"grammarly|new york times|newspaper|pressreader|telegraph|journal-constitution|endnote|nvivo|\brevman\b|languages?\b|english conversation|rosetta|writing (advice|lab|cent)|read ?& ?write|box of broadcasts|museum", ("news",)),
 ]
 # No groups yet for law or medicine: almost nothing in the list is made for those students.
 NEEDS = [
     ("office-notes-storage", "Papers, notes and storage", "Writing essays, making slides, keeping files safe. Useful in every field.",
-     r"microsoft|office 365|onedrive|notion|\bmiro\b|zoom pro|acrobat|mailbox|password manager|anti-?virus|security software|jaws|zoomtext|read ?& ?write|software (bundle|for personal|downloads?)|study (apps|software)|course software|it shop|tigerware|iuware|appsanywhere", ("storage",)),
+     r"microsoft|office 365|onedrive|notion|\bmiro\b|zoom pro|acrobat|mailbox|password manager|anti-?virus|security software|jaws|zoomtext|panopto|mirrorop|read ?& ?write|software (bundle|for personal|downloads?)|study (apps|software)|course software|it shop|tigerware|iuware|appsanywhere", ("storage",)),
     ("ai-tools", "AI tools", "Explaining, summarising, coding help. Check your course rules first.", r"chatgpt|copilot|gemini|notebooklm|clarity ai|grammarly|firefly|ai assistant", ("ai",)),
     ("laptops-equipment", "Laptops and equipment to borrow", "When yours breaks, or you never had one.", r"laptop|chromebook|ipad|hotspot|equipment|headphone|calculator|camera|power charger", ("hardware",)),
     ("help-with-classes", "Help with classes", "Someone to explain a hard subject, free courses, exam practice.", r"tutor|study (help|sessions)|exam practice|learning (skills|labs?|hub)|writing (advice|lab|cent)|linkedin learning|coursera", ("learning",)),

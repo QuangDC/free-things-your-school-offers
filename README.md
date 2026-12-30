@@ -5,26 +5,26 @@ Your school probably pays for things you never heard about: software, news subsc
 
 **Your school is missing? [Add it](CONTRIBUTING.md).** It takes about five minutes in the browser, and you do not need to know how to code.
 
-**3737 offers · 1558 schools · 16 countries**
+**3767 offers · 1558 schools · 16 countries**
 
-603 offers were read and confirmed on the official page. 3134 are marked 🤖: a script found them and they still need a reader.
+633 offers were read and confirmed on the official page. 3134 are marked 🤖: a script found them and they still need a reader.
 
 ## By what you study
 
 | Field | Good for | Offers | Schools |
 |---|---|---|---|
-| **[Computing and IT](for/computing.md)** | Writing code, putting a site or app online, practising cloud and databases. | 24 | 5 |
+| **[Computing and IT](for/computing.md)** | Writing code, putting a site or app online, practising cloud and databases. | 26 | 6 |
 | **[Design, art, film and media](for/design-media.md)** | Editing photos and video, drawing screens, filming, building a portfolio. | 252 | 238 |
-| **[Engineering and architecture](for/engineering-architecture.md)** | Drawing and testing parts and buildings, making prototypes. | 56 | 51 |
-| **[Science, maths and data](for/science-maths-data.md)** | Statistics, modelling, maps, chemistry drawings, thesis data. | 42 | 38 |
-| **[Business, economics and marketing](for/business.md)** | Following markets and companies, learning job skills. For Excel and PowerPoint, see Papers, notes and storage. | 59 | 56 |
-| **[Writing, languages, journalism and humanities](for/writing-languages-humanities.md)** | Reading the news, checking your writing, citing sources, learning a language. | 121 | 105 |
+| **[Engineering and architecture](for/engineering-architecture.md)** | Drawing and testing parts and buildings, making prototypes. | 64 | 52 |
+| **[Science, maths and data](for/science-maths-data.md)** | Statistics, modelling, maps, chemistry drawings, thesis data. | 65 | 39 |
+| **[Business, economics and marketing](for/business.md)** | Following markets and companies, learning job skills. For Excel and PowerPoint, see Papers, notes and storage. | 63 | 57 |
+| **[Writing, languages, journalism and humanities](for/writing-languages-humanities.md)** | Reading the news, checking your writing, citing sources, learning a language. | 125 | 107 |
 
 ## By what you need
 
 | Need | Good for | Offers | Schools |
 |---|---|---|---|
-| **[Papers, notes and storage](for/office-notes-storage.md)** | Writing essays, making slides, keeping files safe. Useful in every field. | 339 | 330 |
+| **[Papers, notes and storage](for/office-notes-storage.md)** | Writing essays, making slides, keeping files safe. Useful in every field. | 342 | 331 |
 | **[AI tools](for/ai-tools.md)** | Explaining, summarising, coding help. Check your course rules first. | 34 | 33 |
 | **[Laptops and equipment to borrow](for/laptops-equipment.md)** | When yours breaks, or you never had one. | 685 | 558 |
 | **[Help with classes](for/help-with-classes.md)** | Someone to explain a hard subject, free courses, exam practice. | 672 | 655 |
@@ -84,7 +84,7 @@ Open to students of any eligible school, once you prove you study there.
 | Country | Schools | Offers |
 |---|---|---|
 | **[United States](lists/US.md)** | 1331 | 3131 |
-| **[Australia](lists/AU.md)** | 31 | 118 |
+| **[Australia](lists/AU.md)** | 31 | 148 |
 | **[United Kingdom](lists/GB.md)** | 90 | 226 |
 | **[Brazil](lists/BR.md)** | 1 | 2 |
 | **[Canada](lists/CA.md)** | 60 | 129 |

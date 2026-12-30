@@ -600,6 +600,409 @@
     "groups": [
      "legal-tax-money"
     ]
+   },
+   {
+    "name": "ArcGIS Online",
+    "category": "software",
+    "summary": "Make interactive maps from your own data in the browser.",
+    "who": "Monash students in Australia, Malaysia and Indonesia.",
+    "how": "Find it under Personal devices in the eSolutions software catalogue.",
+    "limits": "For Windows, macOS and Linux.",
+    "source": "https://www.monash.edu/esolutions/software/catalogue",
+    "checked": "2026-12-30",
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "ArcGIS Pro",
+    "category": "software",
+    "summary": "Full desktop mapping and spatial analysis software.",
+    "who": "Monash students in Australia.",
+    "how": "Find it under Personal devices in the eSolutions software catalogue.",
+    "limits": "For Windows.",
+    "source": "https://www.monash.edu/esolutions/software/catalogue",
+    "checked": "2026-12-30",
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "ArcGIS CityEngine",
+    "category": "software",
+    "summary": "Model cities in 3D for planning, architecture and design.",
+    "who": "Monash students in Australia.",
+    "how": "Find it under Personal devices in the eSolutions software catalogue.",
+    "limits": "For Windows and Linux.",
+    "source": "https://www.monash.edu/esolutions/software/catalogue",
+    "checked": "2026-12-30",
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "ChemDraw",
+    "category": "software",
+    "summary": "Draw chemical structures and biological pathways.",
+    "who": "Monash students in Australia and Malaysia.",
+    "how": "Find it under Personal devices in the eSolutions software catalogue.",
+    "limits": "For Windows and macOS.",
+    "source": "https://www.monash.edu/esolutions/software/catalogue",
+    "checked": "2026-12-30",
+    "groups": [
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "EndNote",
+    "category": "software",
+    "summary": "Collect references and PDFs, and build your bibliography.",
+    "who": "Monash students in Australia, Italy and Malaysia.",
+    "how": "Find it under Personal devices in the eSolutions software catalogue.",
+    "limits": "For Windows and macOS.",
+    "source": "https://www.monash.edu/esolutions/software/catalogue",
+    "checked": "2026-12-30",
+    "groups": [
+     "writing-languages-humanities"
+    ]
+   },
+   {
+    "name": "EViews",
+    "category": "software",
+    "summary": "Statistics, forecasting and modelling, widely used in economics.",
+    "who": "Monash students, Caulfield, Clayton and Peninsula campuses.",
+    "how": "Find it under Personal devices in the eSolutions software catalogue.",
+    "limits": "For Windows.",
+    "source": "https://www.monash.edu/esolutions/software/catalogue",
+    "checked": "2026-12-30",
+    "groups": [
+     "science-maths-data",
+     "business"
+    ]
+   },
+   {
+    "name": "JMP Student Edition",
+    "category": "software",
+    "summary": "Prepare, analyse and chart data for statistics work.",
+    "who": "Monash students in Australia.",
+    "how": "Find it under Personal devices in the eSolutions software catalogue.",
+    "limits": "Must be renewed every 12 months. For Windows and macOS.",
+    "source": "https://www.monash.edu/esolutions/software/catalogue",
+    "checked": "2026-12-30",
+    "groups": [
+     "science-maths-data",
+     "business"
+    ]
+   },
+   {
+    "name": "LabVIEW",
+    "category": "software",
+    "summary": "Graphical programming for measurement, hardware and engineering labs.",
+    "who": "Monash students in Australia.",
+    "how": "Find it under Personal devices in the eSolutions software catalogue.",
+    "limits": "For Windows and Linux.",
+    "source": "https://www.monash.edu/esolutions/software/catalogue",
+    "checked": "2026-12-30",
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "Mathematica",
+    "category": "software",
+    "summary": "Maths and computation notebooks.",
+    "who": "Monash students in Australia.",
+    "how": "Find it under Personal devices in the eSolutions software catalogue.",
+    "limits": "For Windows, macOS and Linux.",
+    "source": "https://www.monash.edu/esolutions/software/catalogue",
+    "checked": "2026-12-30",
+    "groups": [
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "MATLAB and Simulink",
+    "category": "software",
+    "summary": "MATLAB with all toolboxes, for calculation, modelling and charts.",
+    "who": "Monash students in Australia and Malaysia.",
+    "how": "Find it under Personal devices in the eSolutions software catalogue.",
+    "limits": "For Windows and macOS.",
+    "source": "https://www.monash.edu/esolutions/software/catalogue",
+    "checked": "2026-12-30",
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "MATLAB Online",
+    "category": "software",
+    "summary": "MATLAB in the web browser, nothing to install.",
+    "who": "Monash students in Australia.",
+    "how": "Find it under Personal devices in the eSolutions software catalogue.",
+    "limits": "For Windows, macOS and Linux.",
+    "source": "https://www.monash.edu/esolutions/software/catalogue",
+    "checked": "2026-12-30",
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Word, Excel, PowerPoint, Outlook, Teams and OneDrive.",
+    "who": "Monash students in Australia.",
+    "how": "Find it under Personal devices in the eSolutions software catalogue.",
+    "limits": "For Windows and macOS.",
+    "source": "https://www.monash.edu/esolutions/software/catalogue",
+    "checked": "2026-12-30",
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "MirrorOp",
+    "category": "software",
+    "summary": "Show your laptop, tablet or phone screen wirelessly when presenting.",
+    "who": "Monash students in Australia.",
+    "how": "Find it under Personal devices in the eSolutions software catalogue.",
+    "limits": "For Windows and macOS.",
+    "source": "https://www.monash.edu/esolutions/software/catalogue",
+    "checked": "2026-12-30",
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "NVivo",
+    "category": "software",
+    "summary": "Sort and code interviews, texts and other unstructured research data.",
+    "who": "Monash students in Australia and Malaysia.",
+    "how": "Find it under Personal devices in the eSolutions software catalogue.",
+    "limits": "For Windows and macOS.",
+    "source": "https://www.monash.edu/esolutions/software/catalogue",
+    "checked": "2026-12-30",
+    "groups": [
+     "science-maths-data",
+     "writing-languages-humanities"
+    ]
+   },
+   {
+    "name": "Panopto",
+    "category": "software",
+    "summary": "Record presentations with slides, video and sound.",
+    "who": "Monash students in Australia and Malaysia.",
+    "how": "Find it under Personal devices in the eSolutions software catalogue.",
+    "limits": "For Windows and macOS.",
+    "source": "https://www.monash.edu/esolutions/software/catalogue",
+    "checked": "2026-12-30",
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "PASCO Capstone",
+    "category": "software",
+    "summary": "Collect and chart measurements in physics and engineering labs.",
+    "who": "Monash students in Australia.",
+    "how": "Find it under Personal devices in the eSolutions software catalogue.",
+    "limits": "For Windows and macOS.",
+    "source": "https://www.monash.edu/esolutions/software/catalogue",
+    "checked": "2026-12-30",
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "PyMOL",
+    "category": "software",
+    "summary": "View and animate molecules and proteins in 3D.",
+    "who": "Monash students in Australia and Malaysia.",
+    "how": "Find it under Personal devices in the eSolutions software catalogue.",
+    "limits": "For Windows and macOS.",
+    "source": "https://www.monash.edu/esolutions/software/catalogue",
+    "checked": "2026-12-30",
+    "groups": [
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "Qualtrics",
+    "category": "software",
+    "summary": "Build online surveys, collect answers and analyse them.",
+    "who": "Monash students in Australia and Malaysia.",
+    "how": "Find it under Personal devices in the eSolutions software catalogue.",
+    "limits": "For Windows and macOS.",
+    "source": "https://www.monash.edu/esolutions/software/catalogue",
+    "checked": "2026-12-30",
+    "groups": [
+     "science-maths-data",
+     "business"
+    ]
+   },
+   {
+    "name": "RevMan Web",
+    "category": "software",
+    "summary": "Write systematic reviews and meta-analyses, common in health research.",
+    "who": "Monash students in Australia.",
+    "how": "Find it under Personal devices in the eSolutions software catalogue.",
+    "limits": "For Windows and macOS.",
+    "source": "https://www.monash.edu/esolutions/software/catalogue",
+    "checked": "2026-12-30",
+    "groups": [
+     "science-maths-data",
+     "writing-languages-humanities"
+    ]
+   },
+   {
+    "name": "SAS",
+    "category": "software",
+    "summary": "Statistics, data mining and forecasting software.",
+    "who": "Monash students in Australia, Malaysia and Indonesia.",
+    "how": "Find it under Personal devices in the eSolutions software catalogue.",
+    "limits": "For Windows.",
+    "source": "https://www.monash.edu/esolutions/software/catalogue",
+    "checked": "2026-12-30",
+    "groups": [
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "SigmaPlot",
+    "category": "software",
+    "summary": "Plot data as detailed 2D and 3D scientific graphs.",
+    "who": "Monash students in Australia.",
+    "how": "Find it under Personal devices in the eSolutions software catalogue.",
+    "limits": "For Windows.",
+    "source": "https://www.monash.edu/esolutions/software/catalogue",
+    "checked": "2026-12-30",
+    "groups": [
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "SingleCrystal",
+    "category": "software",
+    "summary": "Simulate diffraction patterns of crystals.",
+    "who": "Monash students, Clayton campus, Faculty of Engineering.",
+    "how": "Find it under Personal devices in the eSolutions software catalogue.",
+    "limits": "For Windows.",
+    "source": "https://www.monash.edu/esolutions/software/catalogue",
+    "checked": "2026-12-30",
+    "groups": [
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "SOLIDWORKS Student Edition",
+    "category": "software",
+    "summary": "Design parts and products in 3D.",
+    "who": "Monash students in Australia.",
+    "how": "Find it under Personal devices in the eSolutions software catalogue.",
+    "limits": "For Windows and macOS.",
+    "source": "https://www.monash.edu/esolutions/software/catalogue",
+    "checked": "2026-12-30",
+    "groups": [
+     "engineering-architecture"
+    ]
+   },
+   {
+    "name": "SPSS Statistics",
+    "category": "software",
+    "summary": "Statistics software for surveys, experiments and reports.",
+    "who": "Monash students in Australia, Malaysia and Indonesia.",
+    "how": "Find it under Personal devices in the eSolutions software catalogue.",
+    "limits": "There is a paid and a free option; pick the free one. For Windows and macOS.",
+    "source": "https://www.monash.edu/esolutions/software/catalogue",
+    "checked": "2026-12-30",
+    "groups": [
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "SPSS AMOS",
+    "category": "software",
+    "summary": "Structural equation modelling, to test how variables relate.",
+    "who": "Monash students in Australia, Malaysia and Indonesia.",
+    "how": "Find it under Personal devices in the eSolutions software catalogue.",
+    "limits": "There is a paid and a free option; pick the free one. For Windows.",
+    "source": "https://www.monash.edu/esolutions/software/catalogue",
+    "checked": "2026-12-30",
+    "groups": [
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "Stata",
+    "category": "software",
+    "summary": "Full statistics package for data analysis and charts.",
+    "who": "Monash students in Australia.",
+    "how": "Find it under Personal devices in the eSolutions software catalogue.",
+    "limits": "For Windows and macOS.",
+    "source": "https://www.monash.edu/esolutions/software/catalogue",
+    "checked": "2026-12-30",
+    "groups": [
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "Survey software for students",
+    "category": "software",
+    "summary": "Survey tools you can use for class projects.",
+    "who": "Monash students in Australia.",
+    "how": "Find it under Personal devices in the eSolutions software catalogue.",
+    "limits": "For Windows and macOS.",
+    "source": "https://www.monash.edu/esolutions/software/catalogue",
+    "checked": "2026-12-30",
+    "groups": [
+     "science-maths-data",
+     "business"
+    ]
+   },
+   {
+    "name": "SYSTAT",
+    "category": "software",
+    "summary": "Statistical analysis with 2D and 3D graphs.",
+    "who": "Monash students in Australia.",
+    "how": "Find it under Personal devices in the eSolutions software catalogue.",
+    "limits": "For Windows.",
+    "source": "https://www.monash.edu/esolutions/software/catalogue",
+    "checked": "2026-12-30",
+    "groups": [
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "VMware VMAP",
+    "category": "software",
+    "summary": "Try virtual machines and other virtualisation tools.",
+    "who": "Monash students in Australia, Faculty of Engineering.",
+    "how": "Find it under Personal devices in the eSolutions software catalogue.",
+    "limits": "For Windows and macOS.",
+    "source": "https://www.monash.edu/esolutions/software/catalogue",
+    "checked": "2026-12-30",
+    "groups": [
+     "computing"
+    ]
+   },
+   {
+    "name": "MoVE virtual workspace",
+    "category": "cloud",
+    "summary": "Open specialised software in your browser, without installing it on your own device.",
+    "who": "Monash students and staff.",
+    "how": "Log in to MoVE with your Monash account.",
+    "limits": "Some programs have fewer functions than the installed version.",
+    "source": "https://www.monash.edu/esolutions/software/catalogue",
+    "checked": "2026-12-30",
+    "groups": [
+     "computing"
+    ]
    }
   ]
  },
@@ -25827,6 +26230,7 @@
      "design-media",
      "engineering-architecture",
      "science-maths-data",
+     "writing-languages-humanities",
      "office-notes-storage"
     ]
    }
