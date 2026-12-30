@@ -28460,7 +28460,7 @@
     "checked": "2026-12-30",
     "found_by": "script",
     "link": {
-     "result": "blocked",
+     "result": "free",
      "day": "2026-12-30"
     },
     "groups": [
@@ -78804,10 +78804,8 @@
     "source": "https://icts.uct.ac.za/services-hardware-and-software-software-microsoft-software/office-365-students",
     "checked": "2026-12-30",
     "link": {
-     "result": "missing",
-     "day": "2026-12-30",
-     "times": 1,
-     "was": "free"
+     "result": "free",
+     "day": "2026-12-30"
     },
     "groups": [
      "office-notes-storage"

@@ -7,4 +7,4 @@
 
 ## Food · 1
 
-- **[Food pantry](https://www.everettcc.edu/student-resources/basic-needs/school-supplies-pantry/)**: Groceries from the school's food pantry. *For: Students.* Checked 2026-12-30 🤖
+- **[Food pantry](https://www.everettcc.edu/student-resources/basic-needs/school-supplies-pantry/)**: Groceries from the school's food pantry. *For: Students.* Checked 2026-12-30 ✅ 🤖

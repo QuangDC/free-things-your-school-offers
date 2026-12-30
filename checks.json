@@ -5861,7 +5861,7 @@
 "day": "2026-12-30"
 },
 "US/everett-community-college.toml#Food pantry": {
-"result": "blocked",
+"result": "free",
 "day": "2026-12-30"
 },
 "US/evergreen-valley-college.toml#Laptops for students": {
@@ -16235,10 +16235,8 @@
 "day": "2026-12-30"
 },
 "ZA/university-of-cape-town.toml#Microsoft 365 on up to five devices": {
-"result": "missing",
-"day": "2026-12-30",
-"times": 1,
-"was": "free"
+"result": "free",
+"day": "2026-12-30"
 },
 "ZA/university-of-cape-town.toml#Trellix anti-virus": {
 "result": "free",
