@@ -177,7 +177,8 @@ def main():
     checks = json.loads(FILE.read_text("utf-8")) if FILE.exists() else {"opened": "", "offers": {}}
     if "--problems" in sys.argv:
         found = problems(checks)
-        print("\n".join(found[:300]))
+        if found:
+            print("\n".join(found[:300]))
         return
     today, start = datetime.date.today().isoformat(), time.time()
     jobs = collections.defaultdict(lambda: collections.defaultdict(list))
