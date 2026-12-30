@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Checks every file in schools/ and writes README.md, lists/ and data.json. Needs Python 3.11 or newer, nothing else.
+"""Checks every file in schools/ and writes README.md, lists/, for/ and data.json. Needs Python 3.11 or newer, nothing else.
 
   python3 build.py --check   only check the files (used on pull requests)
   python3 build.py           check, then rewrite README.md, lists/ and data.json
@@ -11,6 +11,8 @@ import pathlib
 import re
 import sys
 import tomllib
+
+from groups import ALL, NEEDS, STUDY, groups_of
 
 ROOT = pathlib.Path(__file__).parent
 CATEGORIES = ["software", "cloud", "storage", "ai", "learning", "library", "news", "hardware", "transport", "health", "food", "culture", "printing", "career", "other"]
@@ -94,6 +96,41 @@ def table(offers, today):
     return "\n".join(out)
 
 
+def by_group(data, codes):
+    """Writes one page per field of study and per need in for/, returns the two tables for README.md."""
+    (ROOT / "for").mkdir(exist_ok=True)
+    for old in (ROOT / "for").glob("*.md"):
+        old.unlink()
+    found = {}
+    for f, d in sorted(data.items(), key=lambda x: x[1].get("name", "").lower()):
+        for o in d["offers"]:
+            for g in groups_of(o):
+                found.setdefault(g, {}).setdefault(d.get("country", ""), {}).setdefault(f, (d, []))[1].append(o)
+    rows = {}
+    titles = [g[:3] for g in ALL] + [("other", "Everything else", "Wi-Fi, laundry, child care and other things that fit nowhere else.")]
+    for slug, title, use in titles:
+        places = found.get(slug, {})
+        if not places:
+            continue
+        count = sum(len(o) for c in places.values() for _, o in c.values())
+        n = sum(len(c) for k, c in places.items() if k)
+        page = [NOTE, f"# {title}\n\n**Good for:** {use}\n\n{count} offers · {n} schools · [All groups](../README.md) · 🤖 = found by a script, not read yet\n"]
+        if "" in places:
+            page.append("## Open to students of any eligible school\n\n" + "\n".join(f"- [{cell(o['name'])}]({o['source']}): {cell(o['summary'])}" for _, L in places[""].values() for o in L) + "\n")
+        for c in codes:
+            if c in places:
+                page.append(f"<details>\n<summary><b>{COUNTRIES[c]}</b> · {len(places[c])} school{'s' if len(places[c]) > 1 else ''}</summary>\n")
+                for d, L in places[c].values():
+                    page.append(f"- **{cell(d['name'])}**: " + ", ".join(f"[{cell(o['name'])}]({o['source']}){' 🤖' if o.get('found_by') else ''}" for o in L))
+                page.append("\n</details>\n")
+        (ROOT / "for" / f"{slug}.md").write_text("\n".join(page).rstrip() + "\n", "utf-8")
+        rows[slug] = f"| **[{title}](for/{slug}.md)** | {use} | {count} | {n} |"
+    head = "| {} | Good for | Offers | Schools |\n|---|---|---|---|\n"
+    pick = lambda groups: "\n".join(rows[g[0]] for g in groups if g[0] in rows)
+    return ("## By what you study\n\n" + head.format("Field") + pick(STUDY) + "\n\n## By what you need\n\n" + head.format("Need") + pick(NEEDS)
+            + ("\n" + rows["other"] if "other" in rows else "") + "\n\nOne offer can be in several groups.\n")
+
+
 def main():
     today = datetime.date.today()
     files = sorted((ROOT / "schools").rglob("*.toml"))
@@ -120,6 +157,7 @@ def main():
     total = sum(len(d["offers"]) for d in data.values())
     robot = sum(bool(o.get("found_by")) for d in data.values() for o in d["offers"])
     parts.append(f"**{total} offers · {len(schools)} schools · {len(codes)} countries**\n\n{total - robot} offers were read and confirmed on the official page. {robot} are marked 🤖: a script found them and they still need a reader.\n")
+    parts.append(by_group(data, codes))
     anyone = next((d for f, d in data.items() if f.name == "any-school.toml"), None)
     if anyone:
         parts.append("## Any school\n\nOpen to students of any eligible school, once you prove you study there.\n\n" + table(anyone["offers"], today) + "\n")
@@ -147,7 +185,7 @@ def main():
             (ROOT / "lists" / f"{c}.md").write_text("\n".join([NOTE, top + "\nPress a school to go to its page. The number is how many offers it has.\n"] + index) + "\n", "utf-8")
     head = (ROOT / "intro.md").read_text("utf-8")
     (ROOT / "README.md").write_text(NOTE + "\n" + head.replace("{{LIST}}", "\n".join(parts).rstrip()), "utf-8")
-    (ROOT / "data.json").write_text(json.dumps([{"file": f.relative_to(ROOT).as_posix(), **d} for f, d in data.items()], ensure_ascii=False, indent=1, default=str) + "\n", "utf-8")
+    (ROOT / "data.json").write_text(json.dumps([{"file": f.relative_to(ROOT).as_posix(), **d, "offers": [{**o, "groups": groups_of(o)} for o in d["offers"]]} for f, d in data.items()], ensure_ascii=False, indent=1, default=str) + "\n", "utf-8")
     return 0
 
 

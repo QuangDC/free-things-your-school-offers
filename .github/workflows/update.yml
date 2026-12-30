@@ -2,7 +2,7 @@ name: Update the list
 on:
   push:
     branches: [main]
-    paths: ["schools/**", "intro.md", "build.py", "countries.json"]
+    paths: ["schools/**", "intro.md", "build.py", "groups.py", "countries.json"]
 permissions:
   contents: write
 concurrency: update
@@ -15,7 +15,7 @@ jobs:
         with: {python-version: "3.13"}
       - run: python build.py
       - run: |
-          git add README.md lists data.json
+          git add README.md lists for data.json
           git diff --cached --quiet && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

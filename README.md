@@ -9,6 +9,37 @@ Your school probably pays for things you never heard about: software, news subsc
 
 603 offers were read and confirmed on the official page. 3134 are marked 🤖: a script found them and they still need a reader.
 
+## By what you study
+
+| Field | Good for | Offers | Schools |
+|---|---|---|---|
+| **[Computing and IT](for/computing.md)** | Writing code, putting a site or app online, practising cloud and databases. | 24 | 5 |
+| **[Design, art, film and media](for/design-media.md)** | Editing photos and video, drawing screens, filming, building a portfolio. | 252 | 238 |
+| **[Engineering and architecture](for/engineering-architecture.md)** | Drawing and testing parts and buildings, making prototypes. | 56 | 51 |
+| **[Science, maths and data](for/science-maths-data.md)** | Statistics, modelling, maps, chemistry drawings, thesis data. | 42 | 38 |
+| **[Business, economics and marketing](for/business.md)** | Following markets and companies, learning job skills. For Excel and PowerPoint, see Papers, notes and storage. | 59 | 56 |
+| **[Writing, languages, journalism and humanities](for/writing-languages-humanities.md)** | Reading the news, checking your writing, citing sources, learning a language. | 121 | 105 |
+
+## By what you need
+
+| Need | Good for | Offers | Schools |
+|---|---|---|---|
+| **[Papers, notes and storage](for/office-notes-storage.md)** | Writing essays, making slides, keeping files safe. Useful in every field. | 339 | 330 |
+| **[AI tools](for/ai-tools.md)** | Explaining, summarising, coding help. Check your course rules first. | 34 | 33 |
+| **[Laptops and equipment to borrow](for/laptops-equipment.md)** | When yours breaks, or you never had one. | 685 | 558 |
+| **[Help with classes](for/help-with-classes.md)** | Someone to explain a hard subject, free courses, exam practice. | 672 | 655 |
+| **[Books and library](for/books-library.md)** | Textbooks, articles and databases you would otherwise pay for. | 17 | 17 |
+| **[Printing](for/printing.md)** | Paper pages, posters and 3D prints. | 145 | 142 |
+| **[Getting around](for/getting-around.md)** | Buses, trains, shuttles, bikes and safe rides home. | 350 | 339 |
+| **[Food](for/food.md)** | Groceries and meals when money is short. | 289 | 285 |
+| **[Health, counselling and gym](for/health.md)** | Someone to talk to, check-ups, a place to exercise, period products. | 762 | 689 |
+| **[Finding a job](for/job-hunting.md)** | Clothes for the interview, photos, skills for your CV. | 141 | 134 |
+| **[Legal, tax and money help](for/legal-tax-money.md)** | Trouble with a landlord, a contract, a tax form or a bill. | 147 | 136 |
+| **[Museums, films, sport and fun](for/fun-culture.md)** | Cheap ways to have a good weekend. | 35 | 30 |
+| **[Everything else](for/other.md)** | Wi-Fi, laundry, child care and other things that fit nowhere else. | 6 | 6 |
+
+One offer can be in several groups.
+
 ## Any school
 
 Open to students of any eligible school, once you prove you study there.

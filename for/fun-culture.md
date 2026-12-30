@@ -1,0 +1,72 @@
+<!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
+# Museums, films, sport and fun
+
+**Good for:** Cheap ways to have a good weekend.
+
+35 offers · 30 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+
+<details>
+<summary><b>United States</b> · 19 schools</summary>
+
+- **Alamo Colleges District**: [3 for Free museum admission](https://www.alamo.edu/3forfree)
+- **Arizona State University**: [Tickets to Sun Devil athletic events](https://heysunny.asu.edu/blog/free-tuition)
+- **Bunker Hill Community College**: [Museum of Fine Arts Boston admission](https://bhcc.edu/artgallery/museumpasses/)
+- **California State University, Fresno**: [Entry to home sports games](https://studentaffairs.fresnostate.edu/mentoru/support.html)
+- **Drexel University**: [Philadelphia Art Museum student membership](https://drexel.edu/news/archive/2025/November/how-to-use-dragoncard), [Free Penn Museum entry on weekday afternoons](https://drexel.edu/news/archive/2025/November/how-to-use-dragoncard)
+- **Harvard University**: [Harvard Museums of Science & Culture](https://hmsc.harvard.edu/visit/)
+- **Massachusetts Institute of Technology**: [Student Lending Art Program](https://listart.mit.edu/exhibitions/2026-student-lending-art-program-exhibition-lottery), [Free entry to three Boston art museums](https://arts.mit.edu/opportunities/arts-access/)
+- **Minnesota State University, Mankato**: [Esports and gaming space](https://services.mnsu.edu/TDClient/30/Portal/KB/Article/1128/Getting-Started-with-Technology-for-Students-Tech-Guide)
+- **New York University**: [Museum Gateway](https://meet.nyu.edu/life/city-life/discover-10-museums-you-can-visit-for-free-as-an-nyu-student/)
+- **Quinsigamond Community College**: [Worcester Art Museum admission](https://www.qcc.edu/news/2026/02/04/free-admission-worcester-art-museum-dont-miss-out)
+- **Towson University**: [Planetarium shows](https://www.towson.edu/news/articles/2025/tiger-perks.html)
+- **University at Buffalo**: [Kayaking on Lake LaSalle](https://sa.buffalo.edu/services)
+- **University of California, Berkeley**: [Graphic Arts Loan Collection (borrow framed art)](https://life.berkeley.edu/borrowing-at-berkeley/)
+- **University of Chicago**: [ArtsPass](https://artshumanities.uchicago.edu/uchicago-arts/artspass)
+- **University of Louisville**: [Free entry to the Speed Art Museum](https://louisville.edu/news/key-perks-city-your-cardinal-card)
+- **University of Maine**: [Wednesday movie tickets](https://umaine.edu/mainecard/use/)
+- **University of Missouri-Kansas City**: [National Museum of Toys and Miniatures entry](https://www.umkc.edu/get-involved/events/stress-less-fest.php)
+- **University of Nebraska at Omaha**: [Home sports tickets](https://www.unomaha.edu/milo-bail-student-center/mavcard/index.php)
+- **University of Nevada, Las Vegas**: [Student sports tickets](https://www.unlv.edu/gpsa/recreational-resources)
+
+</details>
+
+<details>
+<summary><b>Australia</b> · 2 schools</summary>
+
+- **University of Canberra**: [UCX membership with a UC Capitals ticket](https://ucx.canberra.edu.au/life-at-uc/ucx-membership/)
+- **Western Sydney University**: [Western Sydney Wanderers match tickets](https://www.westernsydney.edu.au/students)
+
+</details>
+
+<details>
+<summary><b>United Kingdom</b> · 5 schools</summary>
+
+- **Leeds Beckett University**: [Box of Broadcasts](https://libguides.leedsbeckett.ac.uk/subject_support/public_relations_and_journalism/news_media)
+- **University of Cambridge**: [Free entry to Cambridge University Botanic Garden](https://www.botanic.cam.ac.uk/book-tickets/), [Free tickets to the Kettle's Yard house](https://www.kettlesyard.cam.ac.uk/plan-your-visit/)
+- **University of Chester**: [Kanopy films, Box of Broadcasts and Libby books](https://www.chester.ac.uk/about/news/articles/free-services-for-all-students/)
+- **University of Leeds**: [BFI Player and Kanopy film streaming](https://library.leeds.ac.uk/news/article/1000/library/328/fresh-start-2026-at-your-libraries)
+- **University of Oxford**: [Free entry to Oxford Botanic Garden](https://www.botanic-garden.ox.ac.uk/visit-garden), [Free entry to Harcourt Arboretum](https://www.botanic-garden.ox.ac.uk/visit-arboretum), [Ashmolean ticketed exhibition: Aphrodite](https://www.ashmolean.org/exhibition/aphrodite-the-making-of-a-goddess)
+
+</details>
+
+<details>
+<summary><b>Canada</b> · 2 schools</summary>
+
+- **McGill University**: [Bookable music jam space](https://www.mcgill.ca/student-accounts/tuition-fees/fee-descriptions)
+- **University of British Columbia**: [Museum of Anthropology admission](https://moa.ubc.ca/faq/)
+
+</details>
+
+<details>
+<summary><b>Japan</b> · 1 school</summary>
+
+- **The University of Tokyo**: [National museums' permanent collections](https://www.u-tokyo.ac.jp/ja/students/facility/h17.html)
+
+</details>
+
+<details>
+<summary><b>Vietnam</b> · 1 school</summary>
+
+- **University of Economics Ho Chi Minh City**: [UEH Shuttle Bus tickets for students with disabilities](https://dsa.ueh.edu.vn/ho-tro-nguoi-hoc-khuyet-tat-cac-truong-hop-dot-xuat/ho-tro-nguoi-hoc-khuyet-tat/ueh-mien-phi-su-dung-dich-vu-shuttle-bus-cho-nguoi-hoc-khuyet-tat/)
+
+</details>
