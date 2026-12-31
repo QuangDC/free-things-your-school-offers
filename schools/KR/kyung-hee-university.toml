@@ -8,6 +8,7 @@ category = "software"
 summary = "Shared software under a campus licence that enrolled students can use for free on campus, downloaded from the IT office site."
 who = "Enrolled students and staff"
 how = "Download from the IT office (정보처) website."
+limits = "Free for use on campus only."
 source = "https://www.khu.ac.kr/kor/user/contents/view.do?menuNo=200169"
 checked = 2026-12-31
 found_by = "script"

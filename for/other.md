@@ -3,7 +3,7 @@
 
 **Good for:** Wi-Fi, laundry, child care and other things that fit nowhere else.
 
-474 offers · 353 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+471 offers · 351 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## United States · 109 schools
 
@@ -117,7 +117,7 @@
 - **Yavapai College**: [Zoom](https://www.yc.edu/v6/information-technology-services/) 🤖
 - **York University**: [York Community Center](https://www.york.edu/student-life/) 🤖
 
-## Australia · 12 schools
+## Australia · 11 schools
 
 - **Avondale University**: [ClickView](https://www.avondale.edu.au/tech-services/tech-and-perks-for-students/) 🤖
 - **Bendigo TAFE**: [Safer Community](https://www.bendigotafe.edu.au/study-with-us/student-support/safer-community) 🤖
@@ -125,7 +125,6 @@
 - **Federation University Australia**: [Student Advocacy help](https://www.federation.edu.au/students/wellbeing/student-advocacy/)
 - **Southern Cross University**: [Financial wellbeing advice service](https://www.scu.edu.au/current-students/services-and-support/financial-support/)
 - **Swinburne University of Technology**: [CES EduPack](https://www.swinburne.edu.au/life-at-swinburne/student-support-services/study-learning-support/student-systems-hardware-software/) 🤖
-- **TAFE Queensland**: [Substance 3D](https://tafeqld.edu.au/current-students/it/adobe-creative-cloud) 🤖
 - **University of Southern Queensland**: [MathType equation editor](https://www.unisq.edu.au/current-students/services-and-support/ict-support/access-free-software), [UniSQ Zoom account](https://www.unisq.edu.au/current-students/services-and-support/ict-support/access-free-software)
 - **University of Sydney**: [Zoom](https://www.sydney.edu.au/students/student-it/apps.html) 🤖
 - **University of Technology Sydney**: [Financial Support Grant](https://www.uts.edu.au/current-students/support/financial-help/financial-assistance-programs), [@RISK](https://www.uts.edu.au/for-students/current-students/managing-your-course/using-uts-systems/software-available-students) 🤖, [BIOVIA Discovery Studio](https://www.uts.edu.au/for-students/current-students/managing-your-course/using-uts-systems/software-available-students) 🤖, [CostX](https://www.uts.edu.au/for-students/current-students/managing-your-course/using-uts-systems/software-available-students) 🤖, [FlowJo](https://www.uts.edu.au/for-students/current-students/managing-your-course/using-uts-systems/software-available-students) 🤖, [FoodWorks](https://www.uts.edu.au/for-students/current-students/managing-your-course/using-uts-systems/software-available-students) 🤖, [KeyShot](https://www.uts.edu.au/for-students/current-students/managing-your-course/using-uts-systems/software-available-students) 🤖, [LINGO](https://www.uts.edu.au/for-students/current-students/managing-your-course/using-uts-systems/software-available-students) 🤖, [MathType](https://www.uts.edu.au/for-students/current-students/managing-your-course/using-uts-systems/software-available-students) 🤖, [OrCAD](https://www.uts.edu.au/for-students/current-students/managing-your-course/using-uts-systems/software-available-students) 🤖, [PhotoModeler](https://www.uts.edu.au/for-students/current-students/managing-your-course/using-uts-systems/software-available-students) 🤖, [Plaxis 2D and 3D](https://www.uts.edu.au/for-students/current-students/managing-your-course/using-uts-systems/software-available-students) 🤖, [PowerFactory](https://www.uts.edu.au/for-students/current-students/managing-your-course/using-uts-systems/software-available-students) 🤖, [PTGui](https://www.uts.edu.au/for-students/current-students/managing-your-course/using-uts-systems/software-available-students) 🤖, [Rhinoceros and V-Ray](https://www.uts.edu.au/for-students/current-students/managing-your-course/using-uts-systems/software-available-students) 🤖, [SAP2000](https://www.uts.edu.au/for-students/current-students/managing-your-course/using-uts-systems/software-available-students) 🤖, [SketchUp Pro](https://www.uts.edu.au/for-students/current-students/managing-your-course/using-uts-systems/software-available-students) 🤖, [Toon Boom Harmony](https://www.uts.edu.au/for-students/current-students/managing-your-course/using-uts-systems/software-available-students) 🤖, [Visio Professional](https://www.uts.edu.au/for-students/current-students/managing-your-course/using-uts-systems/software-available-students) 🤖
@@ -240,7 +239,7 @@
 
 ## Czechia · 3 schools
 
-- **Czech Technical University in Prague**: [Windows 11 Education](https://ist.cvut.cz/en/our-services/microsoft-campus-licence/) 🤖, [ESET Endpoint Security](https://ist.cvut.cz/en/our-services/antivirus-software/) 🤖
+- **Czech Technical University in Prague**: [Windows 11 Education](https://ist.cvut.cz/en/our-services/microsoft-campus-licence/) 🤖
 - **University of Ostrava**: [Coaching](https://www.osu.eu/counseling-and-career-centre/coaching/) 🤖
 - **Škoda Auto University**: [Special-needs support advising](https://www.savs.cz/student/podpora/studenti-se-specifickymi-potrebami) 🤖
 
@@ -278,7 +277,7 @@
 - **Université Paris 8 Vincennes-Saint-Denis**: [Sports hall (Salle des sports)](https://www.univ-paris8.fr/-DU-Passerelle-de-FLE-pour-etudiant-e-s-en-exil-en-insertion-universitaire-) 🤖, [Student house (Maison de l’étudiant)](https://www.univ-paris8.fr/-DU-Passerelle-de-FLE-pour-etudiant-e-s-en-exil-en-insertion-universitaire-) 🤖
 - **Université Savoie Mont Blanc**: [Educational software (logiciels gratuits)](https://www.univ-smb.fr/vie-etudiante-campus/) 🤖
 
-## Germany · 31 schools
+## Germany · 32 schools
 
 - **Catholic University of Eichstätt-Ingolstadt**: [Citavi](https://www.ku.de/rechenzentrum/it-services/hard-und-software/software) 🤖, [MAXQDA Standard](https://www.ku.de/rechenzentrum/it-services/hard-und-software/software) 🤖
 - **Duale Hochschule Baden-Württemberg Villingen-Schwenningen**: [f4tranSkript](https://www.dhbw-vs.de/en/about-us/central-departments/it-service-center/software-24610139.html) 🤖, [f4analyse](https://www.dhbw-vs.de/en/about-us/central-departments/it-service-center/software-24610139.html) 🤖, [DATEV Students Online](https://www.dhbw-vs.de/en/about-us/central-departments/it-service-center/software-24610139.html) 🤖
@@ -289,6 +288,7 @@
 - **Friedrich-Schiller-Universität Jena**: [Citavi](https://wiki.uni-jena.de/spaces/URZ010SD/pages/22453199/Software+f%C3%BCr+Studierende+Promovenden) 🤖, [Sketch Engine](https://wiki.uni-jena.de/spaces/URZ010SD/pages/22453199/Software+f%C3%BCr+Studierende+Promovenden) 🤖, [OriginPro](https://wiki.uni-jena.de/spaces/URZ010SD/pages/22453199/Software+f%C3%BCr+Studierende+Promovenden) 🤖
 - **HFH Hamburger Fern-Hochschule**: [Citavi](https://www.hfh-fernstudium.de/fernstudium-studieren-bibliothek-literaturrecherche) 🤖
 - **Hochschule Bremen**: [Sophos Endpoint](https://www.hs-bremen.de/studieren/im-studium/zugaenge-und-portale/) 🤖, [LimeSurvey](https://www.hs-bremen.de/studieren/im-studium/zugaenge-und-portale/) 🤖, [Zoom](https://www.hs-bremen.de/studieren/im-studium/zugaenge-und-portale/) 🤖
+- **Hochschule Coburg**: [IT helpdesk support](https://www.hs-coburg.de/hochschule/organisation/servicestellen/it-zentrum/) 🤖
 - **Hochschule Fulda**: [Sophos Home Commercial Edition](https://www.hs-fulda.de/hochschule/zentrale-einheiten/rechenzentrum/service-desk-fuer-studierende/infos-fuer-erstis) 🤖
 - **Hochschule für Musik und Theater Leipzig**: [Speicherwolke Uni Leipzig](https://www.hmt-leipzig.de/service/it/datenaustausch) 🤖
 - **Hochschule Osnabrück**: [NetCase](https://www.hs-osnabrueck.de/servicedesk/weitere-it-dienste/) 🤖, [Academic Cloud](https://www.hs-osnabrueck.de/en/servicedesk/other-it-services/) 🤖, [Zoom](https://www.hs-osnabrueck.de/en/servicedesk/other-it-services/) 🤖
@@ -348,9 +348,8 @@
 
 - **Mallow College of Further Education**: [Google Workspace](https://mallowcampus.ie/student-life/student-supports/) 🤖
 
-## Israel · 2 schools
+## Israel · 1 school
 
-- **Bezalel Academy of Art and Design**: [Cinema 4D](https://www.bezalel.ac.il/en/services/computer-labs-and-print-center/software) 🤖
 - **Tel Aviv University**: [Vgate](https://www.tau.ac.il/students/free-digital-tools) 🤖
 
 ## Italy · 8 schools
@@ -463,10 +462,9 @@
 - **Slovak University of Technology in Bratislava**: [Visual Studio](https://www.stuba.sk/sk/univerzita/organizacna-struktura/univerzitne-pracoviska/centrum-vypoctovej-techniky/navody/microsoft-365-education/azure-dev-tools-for-teaching) 🤖, [Project Professional](https://www.stuba.sk/sk/univerzita/organizacna-struktura/univerzitne-pracoviska/centrum-vypoctovej-techniky/navody/microsoft-365-education/azure-dev-tools-for-teaching) 🤖, [Visio](https://www.stuba.sk/sk/univerzita/organizacna-struktura/univerzitne-pracoviska/centrum-vypoctovej-techniky/navody/microsoft-365-education/azure-dev-tools-for-teaching) 🤖, [Access](https://www.stuba.sk/sk/univerzita/organizacna-struktura/univerzitne-pracoviska/centrum-vypoctovej-techniky/navody/microsoft-365-education/azure-dev-tools-for-teaching) 🤖, [Windows Server](https://www.stuba.sk/sk/univerzita/organizacna-struktura/univerzitne-pracoviska/centrum-vypoctovej-techniky/navody/microsoft-365-education/azure-dev-tools-for-teaching) 🤖, [Hyper-V](https://www.stuba.sk/sk/univerzita/organizacna-struktura/univerzitne-pracoviska/centrum-vypoctovej-techniky/navody/microsoft-365-education/azure-dev-tools-for-teaching) 🤖, [Windows 11 Education (Student Use Benefit)](https://www.stuba.sk/sk/univerzita/organizacna-struktura/univerzitne-pracoviska/centrum-vypoctovej-techniky/navody/microsoft-365-education/azure-dev-tools-for-teaching) 🤖
 - **Technical Institute of Dubnica in Dubnica nad Váhom**: [Municipal sports facilities (mestské športoviská)](https://www.dti.sk/p/126-spolocenske-sportove-a-kulturne-vyzitie-pre-studentov) 🤖
 
-## South Korea · 5 schools
+## South Korea · 4 schools
 
 - **Daegu National University of Education**: [Windows](http://www.dnue.ac.kr/kor/CMS/Contents/Contents.do?mCode=MN223) 🤖
-- **Hoseo University**: [Windows 10 Education (upgrade licence)](https://www.hoseo.ac.kr/Home/Contents.mbz?action=MAPP_1912021497) 🤖
 - **Korea University**: [Domestic fax service (FAX 무료 송/수신 서비스)](https://www.korea.ac.kr/ko/514/subview.do) 🤖
 - **Kyung Hee University**: [Campus-licensed software (캠퍼스 라이센스)](https://www.khu.ac.kr/kor/user/contents/view.do?menuNo=200169) 🤖
 - **Seoul National University**: [Windows](https://www.snu.ac.kr/campuslife/aid/it) 🤖, [Hancom Hangul](https://www.snu.ac.kr/campuslife/aid/it) 🤖, [V3](https://www.snu.ac.kr/campuslife/aid/it) 🤖, [ALTools](https://www.snu.ac.kr/campuslife/aid/it) 🤖
@@ -496,7 +494,7 @@
 
 ## Thailand · 2 schools
 
-- **King Mongkut's University of Technology North Bangkok**: [Windows](https://icit.kmutnb.ac.th/microsoft-azure-dev-tools-for-teaching/) 🤖, [Visio Professional](https://icit.kmutnb.ac.th/microsoft-azure-dev-tools-for-teaching/) 🤖, [Visual Studio](https://icit.kmutnb.ac.th/microsoft-azure-dev-tools-for-teaching/) 🤖, [SQL Server 2019](https://icit.kmutnb.ac.th/microsoft-azure-dev-tools-for-teaching/) 🤖, [Project Professional](https://icit.kmutnb.ac.th/microsoft-azure-dev-tools-for-teaching/) 🤖, [Google Workspace](https://icit.kmutnb.ac.th/microsoft-azure-dev-tools-for-teaching/) 🤖
+- **King Mongkut's University of Technology North Bangkok**: [Windows](https://icit.kmutnb.ac.th/microsoft-azure-dev-tools-for-teaching/) 🤖, [Visio Professional](https://icit.kmutnb.ac.th/microsoft-azure-dev-tools-for-teaching/) 🤖, [Visual Studio](https://icit.kmutnb.ac.th/microsoft-azure-dev-tools-for-teaching/) 🤖, [SQL Server 2019](https://icit.kmutnb.ac.th/microsoft-azure-dev-tools-for-teaching/) 🤖, [Project Professional](https://icit.kmutnb.ac.th/microsoft-azure-dev-tools-for-teaching/) 🤖, [Google Workspace](https://icit.kmutnb.ac.th/kmutnb-cloud-service/) 🤖
 - **Siam University**: [Foxit PDF Editor](https://it.siam.edu/foxit-pdf-editor-education-bundle/) 🤖
 
 ## Türkiye · 2 schools

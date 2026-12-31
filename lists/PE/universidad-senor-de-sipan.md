@@ -7,4 +7,4 @@
 
 ## Health, counselling and gym · 1
 
-- **[Accident insurance (Seguro de Accidentes Personales)](https://www.uss.edu.pe/acompanamiento-estudiante)**: Free personal accident insurance for students, giving cover for unexpected accidents. Personal accident cover only. *For: Students.* Checked 2026-12-31 ✅ 🤖
+- **[Accident insurance (Seguro de Accidentes Personales)](https://www.uss.edu.pe/acompanamiento-estudiante)**: Free personal accident insurance for students, giving cover for unexpected accidents. Personal accident cover only; you must be enrolled for the current semester to activate it. *For: Students.* Checked 2026-12-31 ✅ 🤖

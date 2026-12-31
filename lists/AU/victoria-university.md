@@ -26,7 +26,7 @@ Details for each one are under its field below.
 
 ## Papers, notes and storage · 1
 
-- **[Microsoft 365](https://www.vu.edu.au/about-vu/facilities-services-retail/services-retail/it-services/download-apps-software/office-365-for-students-staff)**: Microsoft Office apps such as Word, Excel and PowerPoint. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
+- **[Microsoft 365](https://www.vu.edu.au/about-vu/facilities-services-retail/services-retail/it-services/download-apps-software/office-365-for-students-staff)**: Microsoft Office apps such as Word, Excel and PowerPoint. Up to 5 devices; go online at least every 30 days; licence expires when you graduate. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
 
 ## Getting around · 1
 

@@ -7,7 +7,7 @@
 
 ## Software and subscriptions · 9
 
-[EndNote](https://nic.xjtu.edu.cn/xxhjs/jcyyfw/xyzbhfwpt.htm), [ESET NOD32](https://nic.xjtu.edu.cn/xxhjs/jcyyfw/xyzbhfwpt.htm), [Foxit PDF Editor (福昕 PDF 文档编辑阅读器)](https://nic.xjtu.edu.cn/xxhjs/jcyyfw/xyzbhfwpt.htm), [Kingsoft cloud documents (金山办公云文档)](https://nic.xjtu.edu.cn/xxhjs/jcyyfw/xyzbhfwpt.htm), [MATLAB](https://nic.xjtu.edu.cn/xxhjs/jcyyfw/xyzbhfwpt.htm), [Microsoft 365](https://nic.xjtu.edu.cn/xxhjs/jcyyfw/xyzbhfwpt.htm), [Visio](https://nic.xjtu.edu.cn/xxhjs/jcyyfw/xyzbhfwpt.htm), [Windows](https://nic.xjtu.edu.cn/xxhjs/jcyyfw/xyzbhfwpt.htm), [WPS Office](https://nic.xjtu.edu.cn/xxhjs/jcyyfw/xyzbhfwpt.htm)
+[EndNote](https://nic.xjtu.edu.cn/xxhjs/jcyyfw/xyzbhfwpt.htm), [ESET NOD32](https://nic.xjtu.edu.cn/xxhjs/jcyyfw/xyzbhfwpt.htm), [Foxit PDF Editor (福昕 PDF 文档编辑阅读器)](https://nic.xjtu.edu.cn/xxhjs/jcyyfw/xyzbhfwpt.htm), [Kingsoft cloud documents (金山办公云文档)](https://nic.xjtu.edu.cn/xxhjs/jcyyfw/xyzbhfwpt.htm), [MATLAB](https://nic.xjtu.edu.cn/xxhjs/jcyyfw/xyzbhfwpt.htm), [Microsoft Office](https://nic.xjtu.edu.cn/xxhjs/jcyyfw/xyzbhfwpt.htm), [Visio](https://nic.xjtu.edu.cn/xxhjs/jcyyfw/xyzbhfwpt.htm), [Windows](https://nic.xjtu.edu.cn/xxhjs/jcyyfw/xyzbhfwpt.htm), [WPS Office](https://nic.xjtu.edu.cn/xxhjs/jcyyfw/xyzbhfwpt.htm)
 
 Details for each one are under its field below.
 
@@ -21,7 +21,7 @@ Details for each one are under its field below.
 
 ## Papers, notes and storage · 1
 
-- **[Microsoft 365](https://nic.xjtu.edu.cn/xxhjs/jcyyfw/xyzbhfwpt.htm)**: Genuine Office software free to download, install and activate through the campus platform. Activation needs campus network; off campus you need SSLVPN first. Use the campus genuine-software service platform (ms.xjtu.edu.cn). *For: Teachers and students.* Checked 2026-12-31 ✅ 🤖
+- **[Microsoft Office](https://nic.xjtu.edu.cn/xxhjs/jcyyfw/xyzbhfwpt.htm)**: Genuine Office software free to download, install and activate through the campus platform. Activation needs campus network; off campus you need SSLVPN first. Use the campus genuine-software service platform (ms.xjtu.edu.cn). *For: Teachers and students.* Checked 2026-12-31 ✅ 🤖
 
 ## Everything else · 6
 

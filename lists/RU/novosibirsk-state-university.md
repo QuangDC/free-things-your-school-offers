@@ -7,4 +7,4 @@
 
 ## Health, counselling and gym · 1
 
-- **[Psychological counselling (Психологические консультации)](https://www.nsu.ru/n/life/psikhologicheskaya-podderzhka.php)**: Free one-to-one consultations with university psychologists on study, adaptation, relationships or any personal concern. Confidential, except where life or health is at risk. Sign up for a consultation using the form on the university psychological support page. *For: Students (bachelor, specialist, master), postgraduates.* Checked 2026-12-31 ✅ 🤖
+- **[Psychological counselling (Психологические консультации)](https://www.nsu.ru/n/life/psikhologicheskaya-podderzhka.php)**: Free one-to-one consultations with university psychologists on study, adaptation, relationships or any personal concern. 1 to 3 individual sessions guaranteed per calendar year, at most one a week. Confidential unless life or health is at risk. Sign up for a consultation using the form on the university psychological support page. *For: Students (bachelor, specialist, master), postgraduates.* Checked 2026-12-31 ✅ 🤖

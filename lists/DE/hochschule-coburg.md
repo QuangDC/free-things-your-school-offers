@@ -5,6 +5,6 @@
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Printing · 1
+## Everything else · 1
 
-- **[FollowMe print system (Drucksystem)](https://www.hs-coburg.de/hochschule/organisation/servicestellen/it-zentrum/)**: FollowMe printing system offered by the IT centre; the page says the IT centre offer is free for students. Ask the IT service or see the student portal mycampus. *For: Students.* Checked 2026-12-31 ✅ 🤖
+- **[IT helpdesk support](https://www.hs-coburg.de/hochschule/organisation/servicestellen/it-zentrum/)**: Free IT help for students with university IT on their own devices, eduroam Wi-Fi and the FollowMe print system. Ask the IT service or see the student portal mycampus. *For: Students.* Checked 2026-12-31 ✅ 🤖

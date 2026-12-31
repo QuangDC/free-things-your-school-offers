@@ -3,7 +3,7 @@
 
 **Good for:** Textbooks, articles and databases you would otherwise pay for.
 
-244 offers · 230 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+243 offers · 229 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## United States · 43 schools
 
@@ -297,11 +297,10 @@
 
 - **Air University**: [Interlibrary loan](https://webdata.au.edu.pk/Pages/Library/library-services.aspx) 🤖
 
-## Philippines · 3 schools
+## Philippines · 2 schools
 
 - **Centro Escolar University**: [Cybrary free internet hours](https://www.ceu.edu.ph/static/campus-life/10.html) 🤖
 - **Cor Jesu College**: [Partner library access (DPSLA)](https://www.cjc.edu.ph/about/offices/learning-and-information-resource-center/) 🤖
-- **Samar State University**: [E-books and e-journals (SSU Library)](https://www.ssu.edu.ph/2021/09/10/ssu-library-students-get-access-to-more-free-e-books-e-journals/) 🤖
 
 ## Poland · 5 schools
 

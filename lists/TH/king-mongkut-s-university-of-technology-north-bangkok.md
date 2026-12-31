@@ -7,7 +7,7 @@
 
 ## Software and subscriptions · 9
 
-[Google Workspace](https://icit.kmutnb.ac.th/microsoft-azure-dev-tools-for-teaching/), [Microsoft 365](https://icit.kmutnb.ac.th/microsoft-azure-dev-tools-for-teaching/), [Microsoft Access](https://icit.kmutnb.ac.th/microsoft-azure-dev-tools-for-teaching/), [Microsoft Azure Dev Tools for Teaching](https://icit.kmutnb.ac.th/microsoft-azure-dev-tools-for-teaching/), [Project Professional](https://icit.kmutnb.ac.th/microsoft-azure-dev-tools-for-teaching/), [SQL Server 2019](https://icit.kmutnb.ac.th/microsoft-azure-dev-tools-for-teaching/), [Visio Professional](https://icit.kmutnb.ac.th/microsoft-azure-dev-tools-for-teaching/), [Visual Studio](https://icit.kmutnb.ac.th/microsoft-azure-dev-tools-for-teaching/), [Windows](https://icit.kmutnb.ac.th/microsoft-azure-dev-tools-for-teaching/)
+[Google Workspace](https://icit.kmutnb.ac.th/kmutnb-cloud-service/), [Microsoft 365](https://icit.kmutnb.ac.th/kmutnb-cloud-service/), [Microsoft Access](https://icit.kmutnb.ac.th/microsoft-azure-dev-tools-for-teaching/), [Microsoft Azure Dev Tools for Teaching](https://icit.kmutnb.ac.th/microsoft-azure-dev-tools-for-teaching/), [Project Professional](https://icit.kmutnb.ac.th/microsoft-azure-dev-tools-for-teaching/), [SQL Server 2019](https://icit.kmutnb.ac.th/microsoft-azure-dev-tools-for-teaching/), [Visio Professional](https://icit.kmutnb.ac.th/microsoft-azure-dev-tools-for-teaching/), [Visual Studio](https://icit.kmutnb.ac.th/microsoft-azure-dev-tools-for-teaching/), [Windows](https://icit.kmutnb.ac.th/microsoft-azure-dev-tools-for-teaching/)
 
 Details for each one are under its field below.
 
@@ -17,12 +17,12 @@ Details for each one are under its field below.
 
 ## Papers, notes and storage · 2
 
-- **[Microsoft 365](https://icit.kmutnb.ac.th/microsoft-azure-dev-tools-for-teaching/)**: School-provided Microsoft 365 account with cloud storage. *For: Students (the storage guideline covers students).* Checked 2026-12-31 ❔ 🤖
+- **[Microsoft 365](https://icit.kmutnb.ac.th/kmutnb-cloud-service/)**: School-provided Microsoft 365 account with cloud storage. 5 GB of storage. Suspended on 12 December of the year you stop being a student, or after a year of inactivity. *For: Students (the storage guideline covers students).* Checked 2026-12-31 ❔ 🤖
 - **[Microsoft Access](https://icit.kmutnb.ac.th/microsoft-azure-dev-tools-for-teaching/)**: Microsoft Access 2021 database application software. Sign in with the university Microsoft account (@kmutnb.ac.th). *For: Students and staff of the university.* Checked 2026-12-31 ✅ 🤖
 
 ## Everything else · 6
 
-- **[Google Workspace](https://icit.kmutnb.ac.th/microsoft-azure-dev-tools-for-teaching/)**: School-provided Google Workspace for Education account with cloud storage. *For: Students (the storage guideline covers students).* Checked 2026-12-31 ❔ 🤖
+- **[Google Workspace](https://icit.kmutnb.ac.th/kmutnb-cloud-service/)**: School-provided Google Workspace for Education account with cloud storage. 20 GB of storage. Suspended on 12 December of the year you stop being a student, or after a year of inactivity. *For: Students (the storage guideline covers students).* Checked 2026-12-31 ❔ 🤖
 - **[Project Professional](https://icit.kmutnb.ac.th/microsoft-azure-dev-tools-for-teaching/)**: Microsoft Project Professional 2021 project planning software. Sign in with the university Microsoft account (@kmutnb.ac.th). *For: Students and staff of the university.* Checked 2026-12-31 ❔ 🤖
 - **[SQL Server 2019](https://icit.kmutnb.ac.th/microsoft-azure-dev-tools-for-teaching/)**: Microsoft SQL Server database software. Sign in with the university Microsoft account (@kmutnb.ac.th). *For: Students and staff of the university.* Checked 2026-12-31 ❔ 🤖
 - **[Visio Professional](https://icit.kmutnb.ac.th/microsoft-azure-dev-tools-for-teaching/)**: Microsoft Visio Professional 2021 software for diagrams and flowcharts. Sign in with the university Microsoft account (@kmutnb.ac.th). *For: Students and staff of the university.* Checked 2026-12-31 ❔ 🤖

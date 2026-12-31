@@ -48,7 +48,7 @@ found_by = "script"
 name = "VMware Horizon"
 category = "cloud"
 summary = "Remote Windows 10 desktops with the licensed software for the course."
-who = "Students of IT-Forensik, IT-Sicherheit und Forensik and Wirtschaftsingenieurwesen"
+who = "WINGS distance-learning students of IT forensics, IT security and business engineering"
 how = "Use the virtual computers on the VMware Horizon platform"
 limits = "Only for the listed degree programmes"
 source = "https://www.hs-wismar.de/hochschule/einrichtungen/itsmz/it-info/"
@@ -56,7 +56,7 @@ checked = 2026-12-31
 found_by = "script"
 
 [[offers]]
-name = "CampusCloud"
+name = "Personal network drive (H:)"
 category = "storage"
 summary = "Network drive H: for personal files, stored on university servers."
 who = "Students and staff of the Faculty of Economics"

@@ -13,8 +13,8 @@ Details for each one are under its field below.
 
 ## Papers, notes and storage · 2
 
-- **[Microsoft 365](https://www.student.universiteitleiden.nl/alle-faciliteiten/it-faciliteiten/overige-software/wiskunde-en-natuurwetenschappen)**: Word, Excel, PowerPoint and OneNote, usable on several computers and mobile devices. Login needs multi-factor authentication; uMail and files are deleted after de-registration. Read more and install via the Leiden student IT facilities pages; sign in with MFA. *For: Students.* Checked 2026-12-31 ✅ 🤖
-- **[OneDrive](https://www.student.universiteitleiden.nl/alle-faciliteiten/it-faciliteiten/overige-software/wiskunde-en-natuurwetenschappen)**: Cloud storage included with the student Microsoft 365 account, to store and share files. Account and files are deleted automatically when you de-register as a student. Included with your Microsoft 365 account; see the Leiden student IT pages. *For: Students.* Checked 2026-12-31 ✅ 🤖
+- **[Microsoft 365](https://www.student.universiteitleiden.nl/alle-faciliteiten/it-faciliteiten/overige-software/wiskunde-en-natuurwetenschappen)**: Word, Excel, PowerPoint and OneNote, usable on several computers and mobile devices. Login needs multi-factor authentication; your uMail account is deleted when you de-register. Read more and install via the Leiden student IT facilities pages; sign in with MFA. *For: Students.* Checked 2026-12-31 ✅ 🤖
+- **[OneDrive](https://www.student.universiteitleiden.nl/alle-faciliteiten/it-faciliteiten/overige-software/wiskunde-en-natuurwetenschappen)**: Cloud storage included with the student Microsoft 365 account, to store and share files. Signing in to Microsoft 365 needs multi-factor authentication. Included with your Microsoft 365 account; see the Leiden student IT pages. *For: Students.* Checked 2026-12-31 ✅ 🤖
 
 ## Books and library · 1
 

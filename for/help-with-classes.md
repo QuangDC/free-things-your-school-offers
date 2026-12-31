@@ -3,7 +3,7 @@
 
 **Good for:** Someone to explain a hard subject, free courses, exam practice.
 
-1218 offers · 1078 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+1211 offers · 1072 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -904,11 +904,10 @@
 - **University of Warwick**: [LinkedIn Learning](https://warwick.ac.uk/services/idg/learning-resources/knowledge/student-it-induction/) 🤖
 - **University of Westminster**: [LinkedIn Learning](https://www.westminster.ac.uk/current-students/studies/study-skills-and-training/digital-skills/linkedin-learning) 🤖
 
-## Argentina · 3 schools
+## Argentina · 2 schools
 
 - **Universidad Argentina de la Empresa**: [Google Cloud Career Launchpad](https://www.uade.edu.ar/facultad-de-ingenieria-y-ciencias-exactas/tecnicatura-universitaria-en-desarrollo-de-software-costa-argentina/) 🤖
 - **Universidad Juan Agustín Maza**: [Educational advisory (Asesoría Educativa Universitaria)](http://www.umaza.edu.ar/asesoria-educativa-universitaria) 🤖
-- **Universidad Nacional de Chilecito**: [Research skills workshop (Aprender a investigar)](https://www.undec.edu.ar/biblioteca/) 🤖
 
 ## Bahrain · 2 schools
 
@@ -1007,16 +1006,10 @@
 
 - **Universidad San Francisco de Quito**: [Academic tutoring (Learning Center)](https://www.usfq.edu.ec/es/campus-life/bienestar-estudiantil) 🤖
 
-## Egypt · 4 schools
+## Egypt · 2 schools
 
 - **Alamein International University**: [Coursera](https://aiu.edu.eg/coursera-partnership/) 🤖
-- **Assiut University**: [Digilians digital training (الرواد الرقميون)](https://aun.edu.eg/student/index.php/ar/node/35569) 🤖
-- **Benha University**: [Digilians digital skills programme (الرواد الرقميون)](https://stud.bu.edu.eg/index.php?option=com_k2&view=item&id=632:digilians&Itemid=781) 🤖
 - **British University in Egypt**: [Disability and learning support](https://www.bue.edu.eg/student-support-and-wellbeing/disability-and-specific-learning-difficulty-servicesdisability-and-specific-learning-difficulty-services-bue) 🤖
-
-## Ethiopia · 1 school
-
-- **Jigjiga University**: [Software training](https://www.jju.edu.et/eng&tech.php) 🤖
 
 ## Finland · 1 school
 
@@ -1174,10 +1167,6 @@
 
 - **Superior University**: [Workshops and awareness sessions](https://swc.superior.edu.pk/) 🤖
 
-## Paraguay · 1 school
-
-- **Universidad Autónoma de Asunción**: [English module (Módulo de inglés gratuito)](http://www.uaa.edu.py/programas-movilidad) 🤖
-
 ## Peru · 2 schools
 
 - **Universidad de Lima**: [MOOC courses (Cursos gratuitos MOOC)](https://www.ulima.edu.pe/educacion-ejecutiva/mooc) 🤖
@@ -1253,10 +1242,6 @@
 ## Trinidad & Tobago · 1 school
 
 - **College of Science, Technology and Applied Arts of Trinidad and Tobago**: [Study skills seminars](https://costaatt.edu.tt/student-life/campus-facilities-at-costaatt/) 🤖, [Tutoring](https://costaatt.edu.tt/student-life/campus-facilities-at-costaatt/) 🤖
-
-## Türkiye · 1 school
-
-- **Yozgat Bozok University**: [Digital accessibility courses (W3C, ITU)](https://bozok.edu.tr/birim/eob/duyuru/aralik-etkinlik/59445) 🤖, [Online Turkish Sign Language courses (TİD)](https://bozok.edu.tr/birim/eob) 🤖
 
 ## Uganda · 2 schools
 

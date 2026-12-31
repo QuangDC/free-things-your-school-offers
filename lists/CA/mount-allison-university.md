@@ -17,7 +17,7 @@ Details for each one are under its field below.
 
 ## Papers, notes and storage · 2
 
-- **[Microsoft 365](https://mta.ca/current-students/tech-help-students/e-mail-and-office-365-students)**: Microsoft Office apps such as Word, Excel and PowerPoint. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Microsoft 365](https://mta.ca/current-students/tech-help-students/e-mail-and-office-365-students)**: Microsoft Office apps such as Word, Excel and PowerPoint. Only while you are a student. *For: Students.* Checked 2026-12-30 ✅ 🤖
 - **[OneDrive](https://mta.ca/current-students/tech-help-students/email-and-office-365-students)**: Cloud file storage in Office 365 for school work. Log in to Office 365 with your MtA email and password. *For: Students.* Checked 2026-12-31 ❔ 🤖
 
 ## Laptops and equipment to borrow · 1
@@ -30,4 +30,4 @@ Details for each one are under its field below.
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://mta.ca/current-students/health-and-wellness/counselling-and-social-work-support)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://mta.ca/current-students/health-and-wellness/counselling-and-social-work-support)**: Talk with a counsellor through the school. Short-term, up to 4 full sessions; fall and winter terms only. *For: Students.* Checked 2026-12-30 ✅ 🤖

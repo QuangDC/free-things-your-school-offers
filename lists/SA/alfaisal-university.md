@@ -7,7 +7,7 @@
 
 ## Health, counselling and gym · 2
 
-- **[Counselling and mental health support](https://admissions.alfaisal.edu/en/counseling-and-skills-development-unit-csdu)**: Free counselling, mental health support, workshops and academic skills help run by the CSDU. Services are provided based on documented need, decided by the CSDU office. Register with the CSDU, ideally soon after admission. *For: Alfaisal University students.* Checked 2026-12-31 ✅ 🤖
+- **[Counselling and mental health support](https://admissions.alfaisal.edu/en/counseling-and-skills-development-unit-csdu)**: Free counselling, mental health support, workshops and academic skills help run by the CSDU. Only disability support needs documentation and an eligibility decision; counselling is free for all students. Register with the CSDU, ideally soon after admission. *For: Alfaisal University students.* Checked 2026-12-31 ✅ 🤖
 - **[Sexual and reproductive health services](https://auwho.alfaisal.edu/health-counseling-support)**: Sexual and reproductive health information, education, online workshops and an anonymous Q&A with professionals. Use the services listed on the Health Counseling & Support page. *For: Alfaisal University students.* Checked 2026-12-31 ✅ 🤖
 
 ## Finding a job · 1

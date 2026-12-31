@@ -17,7 +17,7 @@ Details for each one are under its field below.
 
 ## Help with classes · 1
 
-- **[E-learning English course (e-learning 英語塾)](http://www.kyoritsu-wu.ac.jp/about/effort/it-support.html)**: Free English courses sent through kyonet, with weekly quizzes and a completion certificate. No academic credit; 6-8 lessons per half-year, 2 courses a year. Students who want it can sign up; sign-up details are not on the page. *For: Students who ask to join.* Checked 2026-12-31 ✅ 🤖
+- **[E-learning English course (e-learning 英語塾)](http://www.kyoritsu-wu.ac.jp/about/effort/it-support.html)**: Free English courses sent through kyonet, with a quiz each lesson and a completion certificate. No academic credit; 6-8 lessons per half-year, 2 courses a year. Students who want it can sign up; sign-up details are not on the page. *For: Students who ask to join.* Checked 2026-12-31 ✅ 🤖
 
 ## Finding a job · 1
 

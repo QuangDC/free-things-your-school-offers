@@ -3,7 +3,7 @@
 
 **Good for:** Paper pages, posters and 3D prints.
 
-223 offers · 221 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+221 offers · 219 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## United States · 161 schools
 
@@ -187,10 +187,9 @@
 - **University of the West of England, Bristol**: [Free printing](https://www.uwe.ac.uk/study/it-services/printing) 🤖
 - **University of Worcester**: [Yearly print credit](https://it.wp.worc.ac.uk/students/study-anywhere/print-copy/)
 
-## Canada · 5 schools
+## Canada · 4 schools
 
 - **Alberta Bible College**: [Printing](https://www.abccampus.ca/current-students/library/) 🤖
-- **Kwantlen Polytechnic University**: [Free printing](https://www.kpu.ca/it/printing) 🤖
 - **Red Crow Community College**: [Photocopying](https://www.redcrowcollege.com/students/library) 🤖
 - **Simon Fraser University**: [Surrey fabricommons makerspace](https://www.sfu.ca/surrey/news-and-events/news-all/campus-news-and-updates/stitching-together-sustainability-and-innovation-at-sfu-surrey-s/)
 - **Toronto Metropolitan University**: [Makerspace and 3D printing](https://library.torontomu.ca/dmelab/home/3dprinting/) 🤖
@@ -219,10 +218,9 @@
 - **Université Savoie Mont Blanc**: [Printing quota (quota d’impression)](https://www.univ-smb.fr/vie-etudiante-campus/) 🤖
 - **Université Toulouse - Jean Jaurès**: [Photocopies (photocopies gratuites)](https://www.univ-tlse2.fr/accueil/universite/organisation/pole-etudiant-situation-handicap) 🤖
 
-## Germany · 3 schools
+## Germany · 2 schools
 
 - **Film Academy Baden-Württemberg**: [Printing (Drucker)](https://www.filmakademie.de/de/studium/waehrend-des-studiums/filmakademie-abc) 🤖
-- **Hochschule Coburg**: [FollowMe print system (Drucksystem)](https://www.hs-coburg.de/hochschule/organisation/servicestellen/it-zentrum/) 🤖
 - **RWU Hochschule Ravensburg-Weingarten**: [Thesis binding (Abschlussarbeiten binden lassen)](https://vs.rwu.de/) 🤖
 
 ## Haiti · 1 school

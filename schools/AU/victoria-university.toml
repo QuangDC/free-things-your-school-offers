@@ -46,6 +46,7 @@ name = "Microsoft 365"
 category = "software"
 summary = "Microsoft Office apps such as Word, Excel and PowerPoint."
 who = "Students and staff."
+limits = "Up to 5 devices; go online at least every 30 days; licence expires when you graduate"
 source = "https://www.vu.edu.au/about-vu/facilities-services-retail/services-retail/it-services/download-apps-software/office-365-for-students-staff"
 checked = 2026-12-30
 found_by = "script"

@@ -3,7 +3,7 @@
 
 **Good for:** Reading the news, checking your writing, citing sources, learning a language.
 
-332 offers · 272 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+330 offers · 270 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -150,7 +150,7 @@
 - **Virginia Commonwealth University**: [Personal accounts for four major newspapers](https://news.vcu.edu/article/2025/10/the-perks-of-being-a-vcucard-holder)
 - **Washtenaw Community College**: [New York Times](https://www.wccnet.edu/library/library-news/nytimes.php) 🤖
 - **Weber State University**: [New York Times](https://www.weber.edu/walkerinstitute/nyt-access.html) 🤖
-- **Western Carolina University**: [New York Times digital subscription](https://www-test.wcu.edu/hunter-library/index.aspx) 🤖
+- **Western Carolina University**: [New York Times digital subscription](https://www.wcu.edu/hunter-library/) 🤖
 - **Western New Mexico University**: [New York Times](https://millerlibrary.wnmu.edu/research-guides/) 🤖
 - **Whitman College**: [New York Times](https://libguides.whitman.edu/newspapers) 🤖
 - **Widener University**: [NVivo](https://widener.teamdynamix.com/TDClient/59/Portal/KB/Category/4199/Software-Licenses) 🤖
@@ -332,10 +332,9 @@
 
 - **Universidade do Porto**: [EndNote](https://www.up.pt/portal/en/updigital/software/community/) 🤖
 
-## Russia · 3 schools
+## Russia · 2 schools
 
 - **Adyghe State University**: [Museum and KVN tickets (профсоюз студентов)](https://www.adygnet.ru/zhizn-v-agu/studencheskie-obedineniya-i-podrazdeleniya/profsoyuznaya-organizatsiya-studentov/) 🤖
-- **Moscow Technical University of Communications and Informatics**: [Museum visits (бесплатного посещения музеев)](https://mtuci.ru/students/) 🤖
 - **Udmurt State University**: [Russian language course (Русский как иностранный)](https://udsu.ru/international/students/studentam-iz-partnerskih-vuzov) 🤖
 
 ## Saudi Arabia · 2 schools
@@ -364,10 +363,6 @@
 
 - **Meiho University**: [The New York Times](https://library.meiho.edu.tw/p/406-1014-67093,r11.php?Lang=zh-tw) 🤖
 - **National Chiayi University**: [The New York Times](https://website.ncyu.edu.tw/lib/) 🤖
-
-## Türkiye · 1 school
-
-- **Yozgat Bozok University**: [Online Turkish Sign Language courses (TİD)](https://bozok.edu.tr/birim/eob) 🤖
 
 ## Uzbekistan · 2 schools
 

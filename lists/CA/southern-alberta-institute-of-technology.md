@@ -21,7 +21,7 @@ Details for each one are under its field below.
 
 ## Papers, notes and storage · 1
 
-- **[Microsoft 365](https://www.sait.ca/student-life/tech-tools-and-accounts/online-learning-tools-and-software)**: Microsoft Office apps such as Word, Excel and PowerPoint. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Microsoft 365](https://www.sait.ca/student-life/tech-tools-and-accounts/online-learning-tools-and-software)**: Microsoft Office apps such as Word, Excel and PowerPoint. Some courses or programmes only get web-based (online) licences. *For: Students.* Checked 2026-12-30 ❔ 🤖
 
 ## Everything else · 1
 

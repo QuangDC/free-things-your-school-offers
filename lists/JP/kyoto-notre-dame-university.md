@@ -17,4 +17,4 @@ Details for each one are under its field below.
 
 ## Printing · 1
 
-- **[Printing service (印刷サービス)](https://www.notredame.ac.jp/education/technology/dx/)**: Printing service that the university offers free of charge on campus. *For: Students.* Checked 2026-12-31 ✅ 🤖
+- **[Printing service (印刷サービス)](https://www.notredame.ac.jp/education/technology/dx/)**: Printing service that the university offers free of charge on campus. There is an annual page limit. *For: Students.* Checked 2026-12-31 ✅ 🤖

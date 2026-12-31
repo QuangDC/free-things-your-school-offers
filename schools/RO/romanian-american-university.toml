@@ -5,9 +5,9 @@ website = "http://www.rau.ro/"
 [[offers]]
 name = "RAU Library online databases"
 category = "library"
-summary = "Students and faculty can search paid international databases such as Cambridge Journals, DOAJ and REPEC at no cost."
+summary = "Students and faculty get free access to subscription databases such as Cambridge Journals, ProQuest and ScienceDirect, paid for by RAU."
 who = "RAU students and faculty"
-how = "Access the databases through the RAU Library website."
+how = "Use the RAU Library website; create your account with your @student.rau.ro or @profesor.rau.ro email."
 source = "https://www.rau.ro/library/?lang=en"
 checked = 2026-12-31
 found_by = "script"

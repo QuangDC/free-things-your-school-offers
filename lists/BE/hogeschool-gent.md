@@ -22,4 +22,4 @@ Details for each one are under its field below.
 
 ## Everything else · 1
 
-- **[Windows 11 Education](https://www.hogent.be/helpdesk/)**: A free version of Windows 11 Education that students can use on their own laptop for the length of their study. Only while studying at HOGENT. Windows 11 Pro is the paid option. Free for the duration of your study at HOGENT, as stated on the helpdesk page. *For: Students.* Checked 2026-12-31 ✅ 🤖
+- **[Windows 11 Education](https://www.hogent.be/helpdesk/)**: A free version of Windows 11 Education that students can use on their own laptop for the length of their study. Only while studying at HOGENT; Windows 11 Home is allowed but some software needs Education or Pro. Free for the duration of your study at HOGENT, as stated on the helpdesk page. *For: Students.* Checked 2026-12-31 ✅ 🤖

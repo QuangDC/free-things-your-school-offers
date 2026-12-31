@@ -7,6 +7,7 @@ name = "Counselling"
 category = "health"
 summary = "Talk with a counsellor through the school."
 who = "Students."
+limits = "Short-term counselling"
 source = "https://www.cmu.ca/student-life/services"
 checked = 2026-12-30
 found_by = "script"

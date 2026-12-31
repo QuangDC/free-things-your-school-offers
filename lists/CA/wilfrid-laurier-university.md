@@ -25,4 +25,4 @@ Details for each one are under its field below.
 
 ## Everything else · 1
 
-- **[Namecoach](https://students.wlu.ca/campus-services/tech-services/software/index.html)**: Tool to record and share the correct pronunciation of your name. Not for continuing education students or alumni. SPSS is excluded from the free list. *For: Active undergraduate and graduate students.* Checked 2026-12-31 ❔ 🤖
+- **[Namecoach](https://students.wlu.ca/campus-services/tech-services/software/index.html)**: Tool to record and share the correct pronunciation of your name. Not for continuing education students or alumni. *For: Active undergraduate and graduate students.* Checked 2026-12-31 ❔ 🤖

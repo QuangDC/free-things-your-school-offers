@@ -7,4 +7,4 @@
 
 ## Books and library · 1
 
-- **[Scientific databases via Digital Library Portal](https://en.fums.ac.ir)**: Free access to international scientific databases, research articles and reference data. Access through the Digital Library Portal of Fasa University of Medical Sciences. *For: Students, faculty members and researchers.* Checked 2026-12-31 ✅ 🤖
+- **[Scientific databases via Digital Library Portal](https://en.fums.ac.ir)**: The university home page announces free access to scientific databases. See the Digital Library link on the university website. *For: Not stated on the page.* Checked 2026-12-31 ✅ 🤖

@@ -1,13 +1,13 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Czechia
 
-**19 offers · 10 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**18 offers · 10 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
 - **[Anglo-American University](CZ/anglo-american-university.md)** · 4 offers, 1 software and subscriptions
 - **[Brno University of Technology](CZ/brno-university-of-technology.md)** · 1 offer
-- **[Czech Technical University in Prague](CZ/czech-technical-university-in-prague.md)** · 3 offers, 3 software and subscriptions
+- **[Czech Technical University in Prague](CZ/czech-technical-university-in-prague.md)** · 2 offers, 2 software and subscriptions
 - **[Janáček Academy of Music and Performing Arts](CZ/janacek-academy-of-music-and-performing-arts.md)** · 1 offer
 - **[Technical University of Liberec](CZ/technical-university-of-liberec.md)** · 3 offers, 3 software and subscriptions
 - **[University of Hradec Králové](CZ/university-of-hradec-kralove.md)** · 1 offer, 1 software and subscriptions

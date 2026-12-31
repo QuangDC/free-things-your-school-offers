@@ -19,7 +19,7 @@ Details for each one are under its field below.
 
 - **[Microsoft 365](https://it-help.unilu.ch/de_DE/m365/license-terms)**: Microsoft 365 apps such as Word, Excel, PowerPoint and Teams, installed on up to five personal devices under the campus licence. Only while actively enrolled or employed; access ends when you leave; not for commercial use; helpdesk support for private devices is limited. Use the Uni Luzern Microsoft 365 account and install the apps on your devices. *For: Students and staff of Uni Luzern.* Checked 2026-12-31 ✅ 🤖
 - **[Microsoft 365 Copilot Chat](https://it-help.unilu.ch/de_DE/microsoft-365-copilot-chat/info-microsoft-365-copilot-chat)**: Microsoft AI chat assistant based on GPT-4o for questions and text. Agents are not allowed (they cost money); no confidential or personal data in prompts. Sign in at copilot.cloud.microsoft with your university M365 account. *For: Staff and students.* Also for: AI tools. Checked 2026-12-31 ✅ 🤖
-- **[SWITCHfilesender](https://it-help.unilu.ch/de_DE/software-catalog)**: Web service for sending large files up to 50 GB. Files up to 50 GB. Open SWITCHfilesender in your browser, log in, upload the file and enter the recipient email. *For: University members with AAI or voucher login.* Checked 2026-12-31 ✅ 🤖
+- **[SWITCHfilesender](https://it-help.unilu.ch/de_DE/software-catalog)**: Web service for sending large files up to 50 GB. Up to 50 GB per file, one file per upload; files are deleted after 20 days at most. Open SWITCHfilesender in your browser, log in, upload the file and enter the recipient email. *For: University members with AAI or voucher login.* Checked 2026-12-31 ✅ 🤖
 
 ## Everything else · 1
 

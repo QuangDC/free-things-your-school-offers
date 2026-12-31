@@ -7,8 +7,8 @@
 
 ## Health, counselling and gym · 1
 
-- **[Sanatorium voucher (санаторий-профилакторий)](https://www.vstu.ru/student/pom/)**: One free voucher a year to the university's sanatorium-profilactorium (health resort). Once per calendar year. Ask the student union committee (room 147, GUK building). *For: Students (per the student union page).* Checked 2026-12-31 ✅ 🤖
+- **[Sanatorium voucher (санаторий-профилакторий)](https://www.vstu.ru/student/pom/)**: One free voucher a year to the university's sanatorium-profilactorium (health resort). Once per calendar year. Ask the student union committee (room 147, GUK building). *For: Students with families (young-family support).* Checked 2026-12-31 ✅ 🤖
 
 ## Everything else · 1
 
-- **[Trip to university camp (СОЛ Tumak / UTL Sakharny)](https://www.vstu.ru/student/pom/)**: Free trip to one of the university's camps, SOL Tumak or UTL Sakharny, once a year. Once per calendar year. Ask the student union committee (room 147, GUK building). *For: Students (per the student union page).* Checked 2026-12-31 ✅ 🤖
+- **[Trip to university camp (СОЛ Tumak / UTL Sakharny)](https://www.vstu.ru/student/pom/)**: Free trip to one of the university's camps, SOL Tumak or UTL Sakharny, once a year. Once per calendar year. Ask the student union committee (room 147, GUK building). *For: Students with families (young-family support).* Checked 2026-12-31 ✅ 🤖

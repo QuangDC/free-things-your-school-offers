@@ -7,4 +7,4 @@
 
 ## Health, counselling and gym · 1
 
-- **[Psychological counselling and career guidance](https://umfcluj.ro/en/university/didactic-prorectorate/psychological-counselling-career-guidance-centre/)**: Free individual and group counselling and career guidance at the university's psychological counselling centre. Services available in Romanian, English and French. Visit the Psychological Counseling and Career Guidance Centre, Dorm 7, Hasdeu campus. *For: Students in any faculty, medical residents, PhD candidates.* Also for: Finding a job. Checked 2026-12-31 ✅ 🤖
+- **[Psychological counselling and career guidance](https://umfcluj.ro/en/university/didactic-prorectorate/psychological-counselling-career-guidance-centre/)**: Free individual and group counselling and career guidance at the university's psychological counselling centre. By appointment only. Services available in Romanian, English and French. Book an appointment by email (tegzesiu.anamaria@umfcluj.ro); the centre is in Dorm 7, Hasdeu campus. *For: Students in any faculty, medical residents, PhD candidates.* Also for: Finding a job. Checked 2026-12-31 ✅ 🤖

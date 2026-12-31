@@ -15,4 +15,4 @@
 
 ## Health, counselling and gym · 1
 
-- **[Student health service (Service de santé étudiante)](https://www.univ-lehavre.fr/fr/vie-de-campus/sante-handicap/sante-medecine-preventive/)**: Free nurse drop-in care, health check-ups, midwife and addiction-care visits, free vaccinations and sophrology workshops. Midwife and addiction visits are by appointment; vaccination needs the prescription and health book. Walk in to a nurse without an appointment, or book with the service at any of the 3 university sites. *For: Students.* Checked 2026-12-31 ✅ 🤖
+- **[Student health service (Service de santé étudiante)](https://www.univ-lehavre.fr/fr/vie-de-campus/sante-handicap/sante-medecine-preventive/)**: Free nurse drop-in care, health check-ups, midwife and addiction-care visits, free vaccinations and sophrology workshops. Midwife and addiction visits by appointment; for vaccines bring the prescription, vaccine and health book. Walk in to a nurse without an appointment, or book with the service at any of the 3 university sites. *For: Students.* Checked 2026-12-31 ✅ 🤖

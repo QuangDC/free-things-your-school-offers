@@ -7,4 +7,4 @@
 
 ## Books and library · 1
 
-- **[RAU Library online databases](https://www.rau.ro/library/?lang=en)**: Students and faculty can search paid international databases such as Cambridge Journals, DOAJ and REPEC at no cost. Access the databases through the RAU Library website. *For: RAU students and faculty.* Checked 2026-12-31 ✅ 🤖
+- **[RAU Library online databases](https://www.rau.ro/library/?lang=en)**: Students and faculty get free access to subscription databases such as Cambridge Journals, ProQuest and ScienceDirect, paid for by RAU. Use the RAU Library website; create your account with your @student.rau.ro or @profesor.rau.ro email. *For: RAU students and faculty.* Checked 2026-12-31 ✅ 🤖

@@ -15,4 +15,4 @@
 
 ## Printing · 1
 
-- **[Scanning, printing and copying](https://www.ensta.fr/en/campus/brest-campus/media-library-brest-campus)**: The media library gives free access to a machine for scanning, printing and photocopying. Use the machine at the Brest media library. *For: Library users with a reader account.* Checked 2026-12-31 ❔ 🤖
+- **[Scanning, printing and copying](https://www.ensta.fr/en/campus/brest-campus/media-library-brest-campus)**: The media library gives free access to a machine for scanning, printing and photocopying. Use the machine at the Brest media library. *For: Students using the Brest media library.* Checked 2026-12-31 ❔ 🤖

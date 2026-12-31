@@ -13,4 +13,4 @@ Details for each one are under its field below.
 
 ## Everything else · 1
 
-- **[Campus-licensed software (캠퍼스 라이센스)](https://www.khu.ac.kr/kor/user/contents/view.do?menuNo=200169)**: Shared software under a campus licence that enrolled students can use for free on campus, downloaded from the IT office site. Download from the IT office (정보처) website. *For: Enrolled students and staff.* Checked 2026-12-31 ✅ 🤖
+- **[Campus-licensed software (캠퍼스 라이센스)](https://www.khu.ac.kr/kor/user/contents/view.do?menuNo=200169)**: Shared software under a campus licence that enrolled students can use for free on campus, downloaded from the IT office site. Free for use on campus only. Download from the IT office (정보처) website. *For: Enrolled students and staff.* Checked 2026-12-31 ✅ 🤖

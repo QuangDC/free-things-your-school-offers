@@ -13,9 +13,9 @@ Details for each one are under its field below.
 
 ## Design, art, film and media · 1
 
-- **[Canva for Education](https://www.unibe.edu.do/direccion-de-tecnologias-de-la-informacion-y-la-comunicacion-tic/)**: Design tool with premium templates and AI features for presentations and teaching material. Benefits may vary by platform and country and usually need an academic status check. Register with the institutional email ending in .edu.do. *For: Students and staff with an institutional account.* Also for: Business, economics and marketing. Checked 2026-12-31 ❔ 🤖
+- **[Canva for Education](https://www.unibe.edu.do/direccion-de-tecnologias-de-la-informacion-y-la-comunicacion-tic/)**: Design tool with premium templates and AI features for presentations and teaching material. Register with the institutional email ending in .edu.do. *For: Students and staff with an institutional account.* Also for: Business, economics and marketing. Checked 2026-12-31 ❔ 🤖
 
 ## Papers, notes and storage · 2
 
-- **[Microsoft 365](https://www.unibe.edu.do/direccion-de-tecnologias-de-la-informacion-y-la-comunicacion-tic/)**: Word, Excel, PowerPoint and OneNote, free through the institutional email account. Benefits may vary by platform and country and usually need an academic status check. Register or sign in with the institutional email ending in .edu.do. *For: Students and staff with an institutional account.* Checked 2026-12-31 ❔ 🤖
-- **[OneDrive](https://www.unibe.edu.do/direccion-de-tecnologias-de-la-informacion-y-la-comunicacion-tic/)**: Cloud storage to save, organise and share academic documents. Benefits may vary by platform and country and usually need an academic status check. Sign in with the institutional email ending in .edu.do. *For: Students and staff with an institutional account.* Checked 2026-12-31 ❔ 🤖
+- **[Microsoft 365](https://www.unibe.edu.do/direccion-de-tecnologias-de-la-informacion-y-la-comunicacion-tic/)**: Word, Excel, PowerPoint and OneNote, free through the institutional email account. Register or sign in with the institutional email ending in .edu.do. *For: Students and staff with an institutional account.* Checked 2026-12-31 ❔ 🤖
+- **[OneDrive](https://www.unibe.edu.do/direccion-de-tecnologias-de-la-informacion-y-la-comunicacion-tic/)**: Cloud storage to save, organise and share academic documents. Sign in with the institutional email ending in .edu.do. *For: Students and staff with an institutional account.* Checked 2026-12-31 ❔ 🤖

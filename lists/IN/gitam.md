@@ -7,7 +7,7 @@
 
 ## Getting around · 1
 
-- **[Complimentary shuttle bus to the city](https://www.gitam.edu/hyderabad/campus-life/residential-life)**: Free shuttle bus service from the campus to the city at scheduled times. Runs at scheduled intervals; weekend service listed as only for certain residents. Take the shuttle at the scheduled intervals from the residential campus. *For: Hostel residents (students).* Checked 2026-12-31 ✅ 🤖
+- **[Complimentary shuttle bus to the city](https://www.gitam.edu/hyderabad/campus-life/residential-life)**: Free shuttle bus service from the campus to the city at scheduled times. Runs at scheduled intervals; for hostel residents. Take the shuttle at the scheduled intervals from the residential campus. *For: Hostel residents (students).* Checked 2026-12-31 ✅ 🤖
 
 ## Health, counselling and gym · 1
 

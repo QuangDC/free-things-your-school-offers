@@ -13,8 +13,8 @@ Details for each one are under its field below.
 
 ## Design, art, film and media · 2
 
-- **[Adobe Creative Cloud](https://itsc.ynu.ac.jp/class/adobe_apply.html)**: Adobe design, photo and video apps installed free on student PCs. Students cannot use the user-designated licence. Includes 100GB Creative Cloud storage. Apply through the university Creative Cloud application form, then sign in with your YNU mail account. *For: Students who can use the university PCs under the Adobe licence.* Checked 2026-12-31 ✅ 🤖
-- **[Adobe Express](https://itsc.ynu.ac.jp/class/adobe_apply.html)**: Easy online design tool for making graphics and content. Only for users eligible for Creative Cloud. Sign in with YNU mail account; staff submit the application. *For: Users who are eligible for Adobe Creative Cloud (students included).* Checked 2026-12-31 ✅ 🤖
+- **[Adobe Creative Cloud](https://itsc.ynu.ac.jp/class/adobe_apply.html)**: Adobe Creative Cloud apps on shared university computers, such as lab PCs, under a shared-device licence. Shared PCs on the campus network only, not personal PCs; 2GB cloud storage; only some Adobe Fonts; no mobile use. Sign in with your YNU mail account on a shared PC that has the apps; only staff can submit the install application. *For: Students using shared university PCs.* Checked 2026-12-31 ✅ 🤖
+- **[Adobe Express](https://itsc.ynu.ac.jp/class/adobe_apply.html)**: Easy online design tool for making graphics and content. Only for users eligible for Creative Cloud. Sign in to Adobe Express with your YNU mail account. *For: Users who are eligible for Adobe Creative Cloud (students included).* Checked 2026-12-31 ✅ 🤖
 
 ## Engineering and architecture · 1
 
@@ -27,5 +27,5 @@ Details for each one are under its field below.
 ## Everything else · 3
 
 - **[Apex One](https://itsc.ynu.ac.jp/security/vb_haifu.html)**: Antivirus and security software that the university IT Centre gives out free. Only while enrolled. Covers university-lent PCs and personal PCs. Get it from the university IT Centre (情報基盤センター). *For: Enrolled students.* Checked 2026-12-31 ❔ 🤖
-- **[Visio](https://itsc.ynu.ac.jp/class/software_list.html)**: Microsoft diagram tool for flowcharts and layouts. *For: Staff and students (教職員及び学生) under the university licence.* Checked 2026-12-31 ❔ 🤖
-- **[Visual Studio](https://itsc.ynu.ac.jp/class/software_list.html)**: Microsoft development tool for writing and building code programs. *For: Staff and students (教職員及び学生) under the university licence.* Checked 2026-12-31 ❔ 🤖
+- **[Visio](https://itsc.ynu.ac.jp/class/software_list.html)**: Microsoft diagram tool for flowcharts and layouts. Not usable after graduation; for university-owned PCs check with the staff member responsible. *For: Staff and students (教職員及び学生) under the university licence.* Checked 2026-12-31 ❔ 🤖
+- **[Visual Studio](https://itsc.ynu.ac.jp/class/software_list.html)**: Microsoft development tool for writing and building code programs. Not usable after graduation; for university-owned PCs check with the staff member responsible. *For: Staff and students (教職員及び学生) under the university licence.* Checked 2026-12-31 ❔ 🤖

@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Italy
 
-**69 offers · 39 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**67 offers · 39 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
@@ -32,7 +32,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[Siena Conservatory](IT/siena-conservatory.md)** · 2 offers
 - **[Suor Orsola Benincasa University of Naples](IT/suor-orsola-benincasa-university-of-naples.md)** · 2 offers, 1 software and subscriptions
 - **[Tuscia University](IT/tuscia-university.md)** · 1 offer, 1 software and subscriptions
-- **[University of Calabria](IT/university-of-calabria.md)** · 5 offers
+- **[University of Calabria](IT/university-of-calabria.md)** · 3 offers
 - **[University of Camerino](IT/university-of-camerino.md)** · 1 offer
 - **[University of Campania Luigi Vanvitelli](IT/university-of-campania-luigi-vanvitelli.md)** · 1 offer, 1 software and subscriptions
 - **[University of Cassino](IT/university-of-cassino.md)** · 1 offer

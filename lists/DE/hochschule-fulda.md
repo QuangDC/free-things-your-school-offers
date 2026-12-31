@@ -21,7 +21,7 @@ Details for each one are under its field below.
 
 ## Help with classes · 1
 
-- **[German courses (Deutschkurse)](https://www.hs-fulda.de/international/internationale-studierende/austauschstudierende-incoming)**: German language courses alongside your studies at the Language Centre (Sprachenzentrum), at no cost. Courses in German need B1 German; English courses need B2 English. Attend the courses at the Sprachenzentrum (Language Centre). *For: Incoming exchange students.* Checked 2026-12-31 ✅ 🤖
+- **[German courses (Deutschkurse)](https://www.hs-fulda.de/international/internationale-studierende/austauschstudierende-incoming)**: German language courses alongside your studies at the Language Centre (Sprachenzentrum), at no cost. For exchange students, taken alongside their studies. Attend the courses at the Sprachenzentrum (Language Centre). *For: Incoming exchange students.* Checked 2026-12-31 ✅ 🤖
 
 ## Everything else · 1
 

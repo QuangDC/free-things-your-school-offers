@@ -7,6 +7,7 @@ name = "Microsoft 365"
 category = "software"
 summary = "Microsoft Office apps such as Word, Excel and PowerPoint."
 who = "Students."
+limits = "Up to 5 computers and 5 phones or tablets"
 source = "https://lethpolytech.ca/departments/information-technology-services/get-office-365"
 checked = 2026-12-30
 found_by = "script"

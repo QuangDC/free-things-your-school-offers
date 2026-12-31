@@ -7,4 +7,4 @@
 
 ## Health, counselling and gym · 1
 
-- **[Psychological counselling (Asesorías Psicológicas)](https://unisinucartagena.edu.co/atencion-virtual-bienestar/)**: Free psychological counselling from Bienestar Universitario psychologists for life and study problems. Serious cases are referred to outside specialist mental health care. Use the virtual care link on the Bienestar Universitario page. *For: All members of the Unisinú community.* Checked 2026-12-31 ✅ 🤖
+- **[Psychological counselling (Asesorías Psicológicas)](https://unisinucartagena.edu.co/atencion-virtual-bienestar/)**: Free psychological counselling from Bienestar Universitario psychologists for life and study problems. Up to 4 sessions per case. Serious cases are referred to outside specialist mental health care. Use the virtual care link on the Bienestar Universitario page. *For: All members of the Unisinú community.* Checked 2026-12-31 ✅ 🤖

@@ -7,4 +7,4 @@
 
 ## Everything else · 1
 
-- **[Educational insurance (Seguro Educacional)](https://unifor.br/web/guest/alunos)**: Free insurance that keeps paying tuition fees if the financial guarantor loses work, is injured or dies. Up to six monthly fees for unemployment or injury; short courses only if up to six months. *For: Students in undergraduate, distance and postgraduate courses.* Checked 2026-12-31 ✅ 🤖
+- **[Educational insurance (Seguro Educacional)](https://unifor.br/web/guest/alunos)**: Free educational insurance (Seguro Educacional) for enrolled students. For regularly enrolled undergraduate, distance-learning and postgraduate students. *For: Students in undergraduate, distance and postgraduate courses.* Checked 2026-12-31 ✅ 🤖

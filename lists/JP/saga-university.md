@@ -21,7 +21,7 @@ Details for each one are under its field below.
 
 ## Papers, notes and storage · 2
 
-- **[Microsoft 365](https://www.cc.saga-u.ac.jp/use/microsoft)**: Desktop Office apps (Word, Excel, PowerPoint and more) under the university Microsoft licence. *For: Staff and students.* Checked 2026-12-31 ❔ 🤖
+- **[Microsoft 365](https://www.cc.saga-u.ac.jp/use/microsoft)**: Desktop Office apps (Word, Excel, PowerPoint and more) under the university Microsoft licence. Up to 5 devices per person; applies to A3 licences only. Install from the Microsoft 365 portal start screen using the Office install button. *For: Staff and students.* Checked 2026-12-31 ❔ 🤖
 - **[OneDrive](https://www.cc.saga-u.ac.jp/use/microsoft)**: Microsoft cloud file storage, free for students and staff through the university Microsoft 365 account. Sign in to the Microsoft 365 portal with the university account. *For: Students and staff.* Checked 2026-12-31 ❔ 🤖
 
 ## Everything else · 1

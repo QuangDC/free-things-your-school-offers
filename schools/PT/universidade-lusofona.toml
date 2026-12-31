@@ -28,6 +28,7 @@ name = "OneDrive"
 category = "storage"
 summary = "Cloud file storage, provided with Office 365"
 who = "Students"
+how = "Use your automatic student email account to sign in to Office 365."
 source = "https://bemvindo.ulusofona.pt/pt/"
 checked = 2026-12-31
 found_by = "script"

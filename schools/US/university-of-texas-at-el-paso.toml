@@ -5,10 +5,9 @@ website = "http://www.utep.edu/"
 [[offers]]
 name = "Microsoft 365"
 category = "software"
-summary = "Microsoft Office apps (Word, Excel, PowerPoint, Outlook, OneNote) that students can install at home at no cost."
+summary = "Microsoft Office apps (Word, Excel, PowerPoint, Outlook) and Teams that students can install on their own computers at no cost."
 who = "Students, faculty and staff"
 how = "Download through the Microsoft Office Portal with your UTEP login"
-limits = "Up to 5 personal computers or Macs, plus mobile devices"
 source = "https://www.utep.edu/technologysupport/learningremotely.html"
 checked = 2026-12-31
 found_by = "script"

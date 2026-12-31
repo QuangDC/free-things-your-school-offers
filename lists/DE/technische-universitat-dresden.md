@@ -17,4 +17,4 @@ Details for each one are under its field below.
 
 ## Health, counselling and gym · 1
 
-- **[First-aid courses (Erste-Hilfe-Kurse)](https://tu-dresden.de/studium/rund-ums-studium/studentisches-engagement/ehrenamt-insights)**: Free first-aid courses run by the student first-aid service (Unisanis), tailored to the group taking the course. Course content is agreed with the group in advance. Contact the Unisanis student first-aid service. *For: Students and staff of TU Dresden.* Checked 2026-12-31 ✅ 🤖
+- **[First-aid courses (Erste-Hilfe-Kurse)](https://tu-dresden.de/studium/rund-ums-studium/studentisches-engagement/ehrenamt-insights)**: Free first-aid courses run by the student first-aid service (Unisanis), tailored to the group taking the course. No certificates, so not valid for a driving licence or workplace first aider. Contact the Unisanis student first-aid service. *For: Students and staff of TU Dresden.* Checked 2026-12-31 ✅ 🤖

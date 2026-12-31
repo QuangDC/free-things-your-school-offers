@@ -7,4 +7,4 @@
 
 ## Getting around · 1
 
-- **[Student bus trips (Boleto Estudiantil)](https://uno.edu.ar/estudiantes-uno/boleto-estudiantil.html)**: 45 free bus trips a month on the SUBE card for regular students who live far from campus. 45 trips a month, Monday to Saturday; only for regular students. Apply online through the Buenos Aires Province government. *For: Regular undergraduate students who live more than 20 blocks from campus.* Checked 2026-12-31 ✅ 🤖
+- **[Student bus trips (Boleto Estudiantil)](https://uno.edu.ar/estudiantes-uno/boleto-estudiantil.html)**: 45 free bus trips a month on the SUBE card for regular students who live far from campus. 45 trips a month, Mon to Sat. From year 2 you need passed courses (3 last year, 1 last semester); not with a previous higher degree. Apply online through the Buenos Aires Province government. *For: Regular undergraduate students who live more than 20 blocks from campus.* Checked 2026-12-31 ✅ 🤖

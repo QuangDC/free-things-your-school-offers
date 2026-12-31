@@ -3,7 +3,7 @@
 
 **Good for:** Writing code, putting a site or app online, practising cloud and databases.
 
-133 offers · 61 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+132 offers · 60 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -134,12 +134,11 @@
 
 - **Häme University of Applied Sciences**: [HAMK Virtual Desktop](https://www.hamk.fi/opiskelijalle/palvelut-opiskelijalle/opiskelijan-it-palvelut/opiskelijan-it-ohjeet/) 🤖
 
-## Germany · 4 schools
+## Germany · 3 schools
 
 - **Fachhochschule Erfurt**: [Azure Dev Tools for Teaching](https://www.fh-erfurt.de/zentrale-einrichtungen/hochschulrechenzentrum/software) 🤖
 - **Hochschule Osnabrück**: [Microsoft Azure Dev Tools for Teaching](https://www.hs-osnabrueck.de/en/servicedesk/other-it-services/) 🤖, [Virtual desktops](https://www.hs-osnabrueck.de/en/servicedesk/other-it-services/) 🤖
 - **Hochschule Wismar**: [Microsoft Azure Dev Tools for Teaching](https://www.hs-wismar.de/hochschule/einrichtungen/itsmz/it-info/software-und-lizenzen/microsoft-azure-dev-tools-for-teaching/) 🤖, [VMware Horizon](https://www.hs-wismar.de/hochschule/einrichtungen/itsmz/it-info/) 🤖
-- **Universität Stuttgart**: [Microsoft Azure Dev Tools for Teaching](https://www.tik.uni-stuttgart.de/dienste-a-z/software-und-lizenzen-fuer-studierende/) 🤖
 
 ## Greece · 2 schools
 

@@ -7,8 +7,8 @@
 
 ## Health, counselling and gym · 1
 
-- **[University health room (大学保健室)](https://www.seijo.ac.jp/students/campus-life/medical-service/)**: Campus health room where all services are free, including nurse health consultations. Scheduled nurse hours on 2nd and 4th Tuesdays 13:00-15:00; other times also accepted. Walk in to the health room on the 1st floor of Building 1. *For: Students.* Checked 2026-12-31 ✅ 🤖
+- **[University health room (大学保健室)](https://www.seijo.ac.jp/students/campus-life/medical-service/)**: Campus health room where all services are free, including nurse health consultations. Doctor consultations are by appointment on set days; nurse health consultations are accepted at any time. Walk in to the health room on the 1st floor of Building 1. *For: Students.* Checked 2026-12-31 ✅ 🤖
 
 ## Legal, tax and money help · 1
 
-- **[Student legal consultation (学生法律相談)](https://www.seijo.ac.jp/students/campus-life/law-service/index.html)**: Free legal advice by email or in person, arranged with a partner law firm, for personal legal problems. Personal legal problems only. Contact through the student services office (see the page). *For: Students.* Checked 2026-12-31 ✅ 🤖
+- **[Student legal consultation (学生法律相談)](https://www.seijo.ac.jp/students/campus-life/law-service/index.html)**: Free legal advice by email or in person, arranged with a partner law firm, for personal legal problems. Personal legal problems only; disputes with the university are not handled. Email 24 hours a day (address from the Student Counselling Room), or book the monthly in-person session at that room, Building 4, 1F. *For: Students.* Checked 2026-12-31 ✅ 🤖

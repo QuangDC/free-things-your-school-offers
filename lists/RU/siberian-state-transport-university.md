@@ -7,4 +7,4 @@
 
 ## Health, counselling and gym · 1
 
-- **[Psychological counselling (Психологическая помощь)](https://www.stu.ru/info/index.php?page=3773)**: Free psychological support in the psychology room at the first dormitory, for emotional state, adaptation, study and relationship problems. Confidential, except where life or health is at risk. Book by phone or by the QR code in the university chat (MAX). *For: Students (and staff working with students).* Checked 2026-12-31 ✅ 🤖
+- **[Psychological counselling (Психологическая помощь)](https://www.stu.ru/info/index.php?page=3773)**: Free psychological support in the psychology room at the first dormitory, for emotional state, adaptation, study and relationship problems. At most one session a week; weekdays only. Confidential, except where life or health is at risk. Book by phone or by the QR code in the university chat (MAX). *For: Students (and staff working with students).* Checked 2026-12-31 ✅ 🤖

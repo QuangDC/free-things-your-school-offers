@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Germany
 
-**210 offers · 93 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**209 offers · 93 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
@@ -92,7 +92,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[Universität Köln](DE/universitat-koln.md)** · 4 offers, 3 software and subscriptions
 - **[Universität Potsdam](DE/universitat-potsdam.md)** · 1 offer
 - **[Universität Rostock](DE/universitat-rostock.md)** · 3 offers, 3 software and subscriptions
-- **[Universität Stuttgart](DE/universitat-stuttgart.md)** · 10 offers, 10 software and subscriptions
+- **[Universität Stuttgart](DE/universitat-stuttgart.md)** · 9 offers, 9 software and subscriptions
 - **[Universität Ulm](DE/universitat-ulm.md)** · 1 offer
 - **[Universität Vechta](DE/universitat-vechta.md)** · 2 offers, 2 software and subscriptions
 - **[Universität Witten/Herdecke](DE/universitat-witten-herdecke.md)** · 1 offer

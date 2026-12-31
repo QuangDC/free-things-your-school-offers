@@ -7,4 +7,4 @@
 
 ## Health, counselling and gym · 1
 
-- **[Short-term counselling (Counselling Unit)](https://www.utech.edu.jm/campus-life/medical-centre/counselling-unit/)**: Free short-term one-on-one supportive psychotherapy from the Counselling Unit team of licensed counsellors and psychologists. Short-term support only; Western Campus counsellor available Mon-Fri 8am-4pm by Zoom or phone. Schedule by phone: (876) 940-1621 ext. 2717. *For: All students.* Checked 2026-12-31 ✅ 🤖
+- **[Short-term counselling (Counselling Unit)](https://www.utech.edu.jm/campus-life/medical-centre/counselling-unit/)**: Free short-term one-on-one supportive psychotherapy from the Counselling Unit team of licensed counsellors and psychologists. Short-term support only; Western Campus counsellor available Mon-Fri 8am-4pm by Zoom or phone. Call 970-5029 (Papine campus); Western Campus students call (876) 940-1621 ext. 2717. *For: All students.* Checked 2026-12-31 ✅ 🤖

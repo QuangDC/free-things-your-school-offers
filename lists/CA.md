@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Canada
 
-**259 offers · 104 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**258 offers · 104 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
@@ -43,7 +43,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[Huron University College](CA/huron-university-college.md)** · 2 offers
 - **[Justice Institute of British Columbia](CA/justice-institute-of-british-columbia.md)** · 1 offer
 - **[Keyano College](CA/keyano-college.md)** · 5 offers, 2 software and subscriptions
-- **[Kwantlen Polytechnic University](CA/kwantlen-polytechnic-university.md)** · 5 offers, 2 software and subscriptions
+- **[Kwantlen Polytechnic University](CA/kwantlen-polytechnic-university.md)** · 4 offers, 2 software and subscriptions
 - **[Lakeland College](CA/lakeland-college.md)** · 1 offer
 - **[Lambton College](CA/lambton-college.md)** · 3 offers
 - **[Langara College](CA/langara-college.md)** · 2 offers

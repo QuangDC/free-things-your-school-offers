@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Adelaide University
 
-**8 offers** · [School website](https://adelaide.edu.au) · [All schools in Australia](../AU.md) · [Edit this school](../../schools/AU/adelaide-university.toml)
+**7 offers** · [School website](https://adelaide.edu.au) · [All schools in Australia](../AU.md) · [Edit this school](../../schools/AU/adelaide-university.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -23,7 +23,3 @@
 ## Health, counselling and gym · 1
 
 - **[Counselling on campus, online or by phone](https://adelaideuni.edu.au/students/student-services/health-and-wellbeing/)**: Confidential short-term counselling and wellbeing support, including at regional campuses. Short-term and solution focused; staff help plan longer-term options. Book through the Student wellbeing and safety page. *For: Adelaide University students.* Checked 2026-12-30 ✅
-
-## Legal, tax and money help · 1
-
-- **[Legal help](https://adelaide.edu.au/students/student-services/wellbeing-safety/)**: Basic legal advice or help. *For: Students.* Checked 2026-12-30 ✅ 🤖

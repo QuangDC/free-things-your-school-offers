@@ -7,4 +7,4 @@
 
 ## Health, counselling and gym · 1
 
-- **[Psychosocial support (Acompañamiento psicosocial)](https://upb.edu.co/apoyo-financiero/acompanamiento-psicosocial-para-estudiantes)**: Psychosocial support for students, offered free of charge. Free in virtual mode; costs will be reviewed when in-person service resumes. Contact bienestaruniversitario.med@upb.edu.co. *For: Undergraduate and postgraduate students, and applicants.* Checked 2026-12-31 ❔ 🤖
+- **[Psychological advice (Asesoría psicológica)](https://upb.edu.co/apoyo-financiero/acompanamiento-psicosocial-para-estudiantes)**: Free individual psychological advice to identify risk and guide students to the right support. Listed for Medellín. Further therapy through the university's centres is discounted, not free. Contact bienestaruniversitario.med@upb.edu.co. *For: UPB undergraduate and postgraduate students.* Checked 2026-12-31 ❔ 🤖

@@ -11,7 +11,7 @@
 
 ## Help with classes · 1
 
-- **[French courses for international students (FLE Lansad)](https://fle-iief.unistra.fr/formations/fle-en-licence-et-master/)**: Free courses in French as a foreign language, offered by the French Institute language centre to international students. Only for international students in licence and master, regular or mobility programmes. Register on the Moodle platform during the sign-up periods listed on the page. *For: International students in licence or master.* Checked 2026-12-31 ✅ 🤖
+- **[French courses for international students (FLE Lansad)](https://fle-iief.unistra.fr/formations/fle-en-licence-et-master/)**: Free courses in French as a foreign language, offered by the French Institute language centre to international students. International licence and master students only (regular or mobility); minimum level B1. Register on the Moodle platform during the sign-up periods listed on the page. *For: International students in licence or master.* Checked 2026-12-31 ✅ 🤖
 
 ## Health, counselling and gym · 1
 

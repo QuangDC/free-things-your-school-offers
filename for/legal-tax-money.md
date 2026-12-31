@@ -3,7 +3,7 @@
 
 **Good for:** Trouble with a landlord, a contract, a tax form or a bill.
 
-150 offers · 138 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+149 offers · 137 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -96,9 +96,8 @@
 - **Washington State University**: [Student Legal Services consultations](https://sls.wsu.edu/services/free-consultations/)
 - **Yuba College**: [Legal help](https://yc.yccd.edu/student/undocumented-students/) 🤖
 
-## Australia · 13 schools
+## Australia · 12 schools
 
-- **Adelaide University**: [Legal help](https://adelaide.edu.au/students/student-services/wellbeing-safety/) 🤖
 - **Australian National University**: [ANUSA Legal Service](https://anusa.com.au/services/legal/)
 - **Flinders University**: [Legal help](https://www.flinders.edu.au/engage/community/clinics/flinders-legal-centre) 🤖
 - **Monash University**: [Tax Help Centre](https://msa.monash.edu/support/money-and-work/tax-help/)
@@ -142,7 +141,7 @@
 
 ## Germany · 5 schools
 
-- **Hochschule für Musik Detmold**: [Legal first consultation (Rechtliche Erstberatung)](https://www.hfm-detmold.de/beratung/hilfe/) 🤖
+- **Hochschule für Musik Detmold**: [Legal advice on abuse of power](https://www.hfm-detmold.de/beratung/hilfe/) 🤖
 - **Konrad Wolf Film University of Babelsberg**: [Themis psychological & legal advice](https://www.filmuniversitaet.de/en/about-us/counseling-support/translate-to-englisch-gleichstellung-diversitaet-antidiskriminierung) 🤖
 - **Staatliche Studienakademie Dresden**: [Legal help (Rechtsberatung)](https://www.dhsn.de/dresden/fuer-studierende/beratungsangebote-des-studentenwerks-dresden) 🤖
 - **Technical University of Munich**: [Student legal advisory service](https://www.studierendenwerk-muenchen-oberbayern.de/en/advice-and-counselling/legal-advisory-service/)

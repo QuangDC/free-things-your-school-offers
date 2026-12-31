@@ -8,6 +8,7 @@ category = "health"
 summary = "Free dispenser with more than 20 basic hygiene products for all students at Nîmes Université."
 who = "All students of Nîmes Université"
 how = "Use the Distr'HYb dispenser on campus."
+limits = "2 items per month; show your student card."
 source = "https://www.unimes.fr/fr/vie-de-campus/lutte-contre-la-precarite-etudiante/le-distr-hyb-un-distributeur-de-produits-d-hygiene-gratuits.html"
 checked = 2026-12-31
 found_by = "script"

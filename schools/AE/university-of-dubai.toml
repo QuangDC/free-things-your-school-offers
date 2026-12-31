@@ -7,6 +7,7 @@ name = "Printing quota"
 category = "printing"
 summary = "Each student gets a free quota of 100 printed pages per semester at the library printing service."
 who = "Students"
+limits = "100 free pages per semester; after that 10 fils per page"
 source = "https://ud.ac.ae/library/"
 checked = 2026-12-31
 found_by = "script"

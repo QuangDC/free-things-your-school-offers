@@ -8,7 +8,7 @@ category = "health"
 summary = "Free psychological support in the psychology room at the first dormitory, for emotional state, adaptation, study and relationship problems."
 who = "Students (and staff working with students)"
 how = "Book by phone or by the QR code in the university chat (MAX)"
-limits = "Confidential, except where life or health is at risk"
+limits = "At most one session a week; weekdays only. Confidential, except where life or health is at risk."
 source = "https://www.stu.ru/info/index.php?page=3773"
 checked = 2026-12-31
 found_by = "script"

@@ -11,4 +11,4 @@
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.fanshawec.ca/students/support/health-wellness/counselling)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.fanshawec.ca/students/support/health-wellness/counselling)**: Talk with a counsellor through the school. Single-session or short-term counselling only; no long-term therapy. *For: Students.* Checked 2026-12-30 ✅ 🤖

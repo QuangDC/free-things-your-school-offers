@@ -7,4 +7,4 @@
 
 ## Help with classes · 1
 
-- **[Tutoring (Tutorías, CFAEE)](https://ucb.edu.pr/centro-para-el-fortalecimiento-del-aprendizaje-y-el-exito-estudiantil/)**: Regular, flexible tutoring from the learning and student success centre to help clarify class material. Tutoring is scheduled around the student's available times. Ask the CFAEE (Centro para el Fortalecimiento del Aprendizaje y el Éxito Estudiantil) for tutoring. *For: Students.* Checked 2026-12-31 ✅ 🤖
+- **[Tutoring (Tutorías, CFAEE)](https://ucb.edu.pr/centro-para-el-fortalecimiento-del-aprendizaje-y-el-exito-estudiantil/)**: Regular, flexible tutoring from the learning and student success centre to help clarify class material. Tutoring is scheduled around the student's available times. Ask the CFAEE (Centro para el Fortalecimiento del Aprendizaje y el Éxito Estudiantil) for tutoring. *For: Undergraduate students.* Checked 2026-12-31 ✅ 🤖

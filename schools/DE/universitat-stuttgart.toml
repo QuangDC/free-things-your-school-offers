@@ -35,16 +35,6 @@ checked = 2026-12-31
 found_by = "script"
 
 [[offers]]
-name = "Microsoft Azure Dev Tools for Teaching"
-category = "software"
-summary = "Microsoft developer and IT tools for students in STEM subjects."
-who = "All students; Premium tools only for STEM faculties"
-how = "Obtained through the Azure Dev Tools for Teaching website."
-source = "https://www.tik.uni-stuttgart.de/dienste-a-z/software-und-lizenzen-fuer-studierende/"
-checked = 2026-12-31
-found_by = "script"
-
-[[offers]]
 name = "SolidWorks"
 category = "software"
 summary = "CAD software for 3D mechanical design and technical drawings."

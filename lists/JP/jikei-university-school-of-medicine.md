@@ -7,4 +7,4 @@
 
 ## Health, counselling and gym · 1
 
-- **[Student counselling room (学生相談室)](https://www.jikei.ac.jp/university/student-support-counselingroom/)**: Counselling for students, with no consultation fee, and a doctor referral if wanted. About 50 minutes per session; mainly in person. Set a meeting time with the counselling room. *For: Students (Kokuryo campus, medicine and nursing).* Checked 2026-12-31 ❔ 🤖
+- **[Student counselling room (学生相談室)](https://www.jikei.ac.jp/university/student-support-counselingroom/)**: Counselling for students, with no consultation fee, and a doctor referral if wanted. About 50 minutes per session; mainly in person. Email your campus counselling room to arrange a meeting time. *For: Medical and nursing students (Kokuryo and Nishi-Shinbashi campuses).* Checked 2026-12-31 ❔ 🤖

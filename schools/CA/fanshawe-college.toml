@@ -16,6 +16,7 @@ name = "Counselling"
 category = "health"
 summary = "Talk with a counsellor through the school."
 who = "Students."
+limits = "Single-session or short-term counselling only; no long-term therapy"
 source = "https://www.fanshawec.ca/students/support/health-wellness/counselling"
 checked = 2026-12-30
 found_by = "script"

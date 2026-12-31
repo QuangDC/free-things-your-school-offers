@@ -13,4 +13,4 @@ Details for each one are under its field below.
 
 ## Computing and IT · 1
 
-- **[Microsoft Azure Dev Tools for Teaching](https://arit.dusit.ac.th/azuredev.html)**: Free licensed Microsoft software for study, including Windows and developer tools, that students can download. Download via https://aka.ms/devtoolsforteaching. *For: Students.* Also for: Papers, notes and storage. Checked 2026-12-31 ✅ 🤖
+- **[Microsoft Azure Dev Tools for Teaching](https://arit.dusit.ac.th/azuredev.html)**: Free licensed Microsoft software for study, including Windows and developer tools, that students can download. Download via https://aka.ms/devtoolsforteaching. *For: Students in science, IT, engineering and mathematics faculties.* Also for: Papers, notes and storage. Checked 2026-12-31 ✅ 🤖

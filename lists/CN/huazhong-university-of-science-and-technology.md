@@ -13,16 +13,16 @@ Details for each one are under its field below.
 
 ## Engineering and architecture · 1
 
-- **[MATLAB](http://ncc.hust.edu.cn/sjyyyfw/fwlb/rjzbh.htm)**: Genuine MATLAB software, free for staff and students through an online genuine-activation service. Apply online through the genuine software activation service. *For: Students and staff.* Also for: Science, maths and data. Checked 2026-12-31 ✅ 🤖
+- **[MATLAB](http://ncc.hust.edu.cn/sjyyyfw/fwlb/rjzbh.htm)**: Genuine MATLAB software, free for staff and students through an online genuine-activation service. Only from the campus network; the platform cannot be used from off campus. Apply online through the genuine software activation service. *For: Students and staff.* Also for: Science, maths and data. Checked 2026-12-31 ✅ 🤖
 
 ## Science, maths and data · 1
 
-- **[SAS](http://ncc.hust.edu.cn/sjyyyfw/fwlb/rjzbh.htm)**: Genuine SAS software, free for staff and students through an online genuine-activation service. Apply online through the genuine software activation service. *For: Students and staff.* Checked 2026-12-31 ✅ 🤖
+- **[SAS](http://ncc.hust.edu.cn/sjyyyfw/fwlb/rjzbh.htm)**: Genuine SAS software, free for staff and students through an online genuine-activation service. Only from the campus network; the platform cannot be used from off campus. Apply online through the genuine software activation service. *For: Students and staff.* Checked 2026-12-31 ✅ 🤖
 
 ## Papers, notes and storage · 1
 
-- **[Microsoft software series (微软系列软件)](http://ncc.hust.edu.cn/sjyyyfw/fwlb/rjzbh.htm)**: Genuine Microsoft software, free for staff and students through an online genuine-activation service. Apply online through the genuine software activation service. *For: Students and staff.* Checked 2026-12-31 ✅ 🤖
+- **[Microsoft software series (微软系列软件)](http://ncc.hust.edu.cn/sjyyyfw/fwlb/rjzbh.htm)**: Genuine Microsoft software, free for staff and students through an online genuine-activation service. Only from the campus network; the platform cannot be used from off campus. Apply online through the genuine software activation service. *For: Students and staff.* Checked 2026-12-31 ✅ 🤖
 
 ## Everything else · 1
 
-- **[WPS](http://ncc.hust.edu.cn/sjyyyfw/fwlb/rjzbh.htm)**: Genuine WPS Office, free for staff and students through an online genuine-activation service. Apply online through the genuine software activation service. *For: Students and staff.* Checked 2026-12-31 ✅ 🤖
+- **[WPS](http://ncc.hust.edu.cn/sjyyyfw/fwlb/rjzbh.htm)**: Genuine WPS Office, free for staff and students through an online genuine-activation service. Only from the campus network; the platform cannot be used from off campus. Apply online through the genuine software activation service. *For: Students and staff.* Checked 2026-12-31 ✅ 🤖

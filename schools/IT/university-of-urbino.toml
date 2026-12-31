@@ -18,6 +18,7 @@ category = "health"
 summary = "Free counselling and psychological support for students facing personal, emotional or study-related difficulties."
 who = "All students of the University of Urbino"
 how = "Contact the service using the contacts on the page"
+limits = "Counselling up to 4 sessions; psychological support up to 8; no psychiatric care."
 source = "https://www.uniurb.it/studiaconnoi/futuri-studenti/orientarsi-e-scegliere/counseling-e-sostegno-psicologico"
 checked = 2026-12-31
 found_by = "script"

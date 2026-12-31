@@ -18,6 +18,7 @@ category = "learning"
 summary = "Free training to improve your communication and listening skills."
 who = "Enrolled students"
 how = "Register through the university counselling service."
+limits = "Max 12 participants after a preliminary interview; 4 in-person sessions of 3-4 hours."
 source = "https://www.unict.it/it/servizi/counseling-psicologico"
 checked = 2026-12-31
 found_by = "script"

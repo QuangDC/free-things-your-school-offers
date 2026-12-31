@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Japan
 
-**287 offers · 201 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**286 offers · 200 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
@@ -168,7 +168,6 @@ Press a school to see what it offers, sorted by field of study.
 - **[Surugadai University](JP/surugadai-university.md)** · 2 offers, 2 software and subscriptions
 - **[Suwa University of Science](JP/suwa-university-of-science.md)** · 2 offers
 - **[Taisei Gakuin University](JP/taisei-gakuin-university.md)** · 1 offer
-- **[Takasaki City University of Economics](JP/takasaki-city-university-of-economics.md)** · 1 offer, 1 software and subscriptions
 - **[Takushoku University](JP/takushoku-university.md)** · 2 offers, 2 software and subscriptions
 - **[Tama University](JP/tama-university.md)** · 1 offer
 - **[Teikyo Heisei University](JP/teikyo-heisei-university.md)** · 1 offer

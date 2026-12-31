@@ -7,6 +7,7 @@ name = "Adobe Creative Cloud"
 category = "software"
 summary = "Adobe apps for design, photo and video."
 who = "Students."
+limits = "Needs consent to store your data outside Canada; account deleted after exams or if you drop the course"
 source = "https://www.kpu.ca/it/students/adobe"
 checked = 2026-12-30
 found_by = "script"
@@ -17,15 +18,6 @@ category = "hardware"
 summary = "Laptops provided by the school."
 who = "Students."
 source = "https://www.kpu.ca/library/studentlaptoploans"
-checked = 2026-12-30
-found_by = "script"
-
-[[offers]]
-name = "Free printing"
-category = "printing"
-summary = "A number of free printed pages or free printing on campus."
-who = "Students."
-source = "https://www.kpu.ca/it/printing"
 checked = 2026-12-30
 found_by = "script"
 

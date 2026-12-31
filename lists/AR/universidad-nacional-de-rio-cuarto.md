@@ -7,4 +7,4 @@
 
 ## Books and library · 1
 
-- **[Library database searches (consulta a bases de datos)](https://www.juanfilloy.bib.unrc.edu.ar/servicios)**: Searching the library's CD-ROM databases through the library computer network is free. Database collection is old (CD-ROM era). Use the library's computer network at the central library. *For: Members of the university community.* Checked 2026-12-31 ✅ 🤖
+- **[Library database searches (consulta a bases de datos)](https://www.juanfilloy.bib.unrc.edu.ar/servicios)**: Searching the library's CD-ROM databases through the library computer network is free. Covers the CD-ROM databases on the library network. Use the library's computer network at the central library. *For: Members of the university community.* Checked 2026-12-31 ✅ 🤖

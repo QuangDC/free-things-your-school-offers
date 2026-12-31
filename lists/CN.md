@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # China mainland
 
-**50 offers · 29 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**49 offers · 28 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
@@ -19,7 +19,6 @@ Press a school to see what it offers, sorted by field of study.
 - **[Leshan Vocational & Technical College](CN/leshan-vocational-technical-college.md)** · 1 offer
 - **[Minzu University of China](CN/minzu-university-of-china.md)** · 1 offer
 - **[Nanjing Audit University](CN/nanjing-audit-university.md)** · 2 offers, 2 software and subscriptions
-- **[North China University of Science and Technology](CN/north-china-university-of-science-and-technology.md)** · 1 offer
 - **[Northeastern University (China)](CN/northeastern-university-china.md)** · 2 offers, 2 software and subscriptions
 - **[Ocean University of China](CN/ocean-university-of-china.md)** · 1 offer
 - **[Peking University](CN/peking-university.md)** · 1 offer

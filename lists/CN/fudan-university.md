@@ -7,7 +7,7 @@
 
 ## Software and subscriptions · 3
 
-[Microsoft 365](https://ecampus.fudan.edu.cn/15/67/c31356a398695/page.htm), [Microsoft Windows](https://ecampus.fudan.edu.cn/15/67/c31356a398695/page.htm), [SPSS](https://ecampus.fudan.edu.cn/15/67/c31356a398695/page.htm)
+[Microsoft Office](https://ecampus.fudan.edu.cn/15/67/c31356a398695/page.htm), [Microsoft Windows](https://ecampus.fudan.edu.cn/15/67/c31356a398695/page.htm), [SPSS](https://ecampus.fudan.edu.cn/15/67/c31356a398695/page.htm)
 
 Details for each one are under its field below.
 
@@ -17,5 +17,5 @@ Details for each one are under its field below.
 
 ## Papers, notes and storage · 2
 
-- **[Microsoft 365](https://ecampus.fudan.edu.cn/15/67/c31356a398695/page.htm)**: Genuine Microsoft Office suite provided free under the university's Microsoft licence. Licence covers campus labs, computer rooms and offices. Off-campus access to the platform needs VPN. Download from the software platform at zb.fudan.edu.cn. *For: All students and staff.* Checked 2026-12-31 ✅ 🤖
+- **[Microsoft Office](https://ecampus.fudan.edu.cn/15/67/c31356a398695/page.htm)**: Genuine Microsoft Office suite provided free under the university's Microsoft licence. Licence covers campus labs, computer rooms and offices. Off-campus access to the platform needs VPN. Download from the software platform at zb.fudan.edu.cn. *For: All students and staff.* Checked 2026-12-31 ✅ 🤖
 - **[Microsoft Windows](https://ecampus.fudan.edu.cn/15/67/c31356a398695/page.htm)**: Genuine Microsoft Windows operating system provided free under the university's Microsoft licence. Licence covers campus labs, computer rooms and offices. Off-campus access to the platform needs VPN. Download from the software platform at zb.fudan.edu.cn. *For: All students and staff.* Checked 2026-12-31 ✅ 🤖

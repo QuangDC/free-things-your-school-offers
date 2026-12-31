@@ -36,7 +36,7 @@ Details for each one are under its field below.
 
 - **[Exam practice book loan (問題集の貸出)](https://ciec.kwansei.ac.jp/abroad/preparation/english-support/free-courses)**: Students can borrow practice books for foreign-language proficiency tests at no cost. Ask at the Language Education Research Centre AV room (Nishinomiya Kamigahara, G building 1F). *For: Students.* Also for: Books and library. Checked 2026-12-31 ✅ 🤖
 - **[IELTS preparation course (IELTS無料対策講座)](https://ciec.kwansei.ac.jp/abroad/preparation/english-support/free-courses)**: A free IELTS test-prep course taught by professional instructors through the international education centre. Only the selected participants get a place. Watch for course notices on kwic; selected applicants are notified. *For: Students.* Checked 2026-12-31 ✅ 🤖
-- **[TOEFL ITP (free test)](https://www.kwansei.ac.jp/campuslife/)**: Students can take the TOEFL ITP test for free, listed with English e-learning materials. Ask the language education office about the test schedule. *For: Students.* Checked 2026-12-31 ✅ 🤖
+- **[TOEFL ITP (free test)](https://www.kwansei.ac.jp/campuslife/)**: Students can take the TOEFL ITP test for free, listed with English e-learning materials. Follow the English e-learning and free TOEFL ITP link on the Student Life page. *For: Students.* Checked 2026-12-31 ✅ 🤖
 
 ## Food · 1
 

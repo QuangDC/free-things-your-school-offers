@@ -7,4 +7,4 @@
 
 ## Help with classes · 1
 
-- **[Online courses](https://itpu.uz/en/master)**: Students can take free online courses, in addition to online and on-campus professional training. *For: Students.* Checked 2026-12-31 ✅ 🤖
+- **[Online courses](https://itpu.uz/en/master)**: Students can take free online courses, in addition to online and on-campus professional training. *For: Master's students.* Checked 2026-12-31 ✅ 🤖

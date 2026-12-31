@@ -5,10 +5,10 @@ website = "http://www.udesc.br/"
 [[offers]]
 name = "Microsoft 365"
 category = "software"
-summary = "Free Microsoft Office suite (Word, Excel, PowerPoint, Outlook and more) for students to install on personal computers."
+summary = "Free Microsoft Office 365 Education (Word, Excel, PowerPoint, Outlook and more), used in the web browser."
 who = "Students (undergraduate and postgraduate) enrolled and active in SIGA"
-how = "Log in at office.udesc.br with your institutional account and click Install Office."
-limits = "Up to 5 personal computers (Windows or Mac); licence lasts only while you are enrolled."
+how = "Log in at office.udesc.br with your institutional account."
+limits = "Students must be enrolled and active in SIGA"
 source = "https://www.udesc.br/sistemas/office365"
 checked = 2026-12-31
 found_by = "script"

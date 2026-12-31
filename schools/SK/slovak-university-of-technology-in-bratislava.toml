@@ -84,6 +84,7 @@ name = "Windows 11 Education (Student Use Benefit)"
 category = "software"
 summary = "Students can upgrade Windows on their personal computer to Windows 11 Education free of charge."
 who = "Students"
+how = "Sign in at Azure Education Hub with your stuba.sk Microsoft account and complete academic verification."
 limits = "Applies to the student's personal computer."
 source = "https://www.stuba.sk/sk/univerzita/organizacna-struktura/univerzitne-pracoviska/centrum-vypoctovej-techniky/navody/microsoft-365-education/azure-dev-tools-for-teaching"
 checked = 2026-12-31

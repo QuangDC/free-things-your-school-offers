@@ -12,13 +12,3 @@ limits = "Cloud 365 services end at graduation except the email account. Local O
 source = "https://www.bezalel.ac.il/en/services/computer-labs-and-print-center/software"
 checked = 2026-12-31
 found_by = "script"
-
-[[offers]]
-name = "Cinema 4D"
-category = "software"
-summary = "3D design and animation software that offers free licenses to design students."
-who = "Design students"
-how = "Apply for a free license through the Maxon website, or contact their Raanana representative."
-source = "https://www.bezalel.ac.il/en/services/computer-labs-and-print-center/software"
-checked = 2026-12-31
-found_by = "script"

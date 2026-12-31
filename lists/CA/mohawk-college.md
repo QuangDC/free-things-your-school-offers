@@ -17,4 +17,4 @@ Details for each one are under its field below.
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://www.mohawkcollege.ca/information-technology-services/explore-it-services/laptop-and-av-equipment-loans)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://www.mohawkcollege.ca/information-technology-services/explore-it-services/laptop-and-av-equipment-loans)**: Laptops provided by the school. Up to 3 bookings a week; for College purposes only; OneCard required. *For: Students.* Checked 2026-12-30 ❔ 🤖

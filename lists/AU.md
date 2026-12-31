@@ -1,11 +1,11 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Australia
 
-**284 offers · 41 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**281 offers · 41 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
-- **[Adelaide University](AU/adelaide-university.md)** · 8 offers
+- **[Adelaide University](AU/adelaide-university.md)** · 7 offers
 - **[Alphacrucis College](AU/alphacrucis-college.md)** · 2 offers, 1 software and subscriptions
 - **[Australian Film Television and Radio School](AU/australian-film-television-and-radio-school.md)** · 1 offer
 - **[Australian National University](AU/australian-national-university.md)** · 6 offers, 3 software and subscriptions
@@ -29,7 +29,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[Southern Cross University](AU/southern-cross-university.md)** · 6 offers, 1 software and subscriptions
 - **[Swinburne University of Technology](AU/swinburne-university-of-technology.md)** · 8 offers, 6 software and subscriptions
 - **[TAFE NSW](AU/tafe-nsw.md)** · 4 offers, 3 software and subscriptions
-- **[TAFE Queensland](AU/tafe-queensland.md)** · 6 offers, 5 software and subscriptions
+- **[TAFE Queensland](AU/tafe-queensland.md)** · 4 offers, 3 software and subscriptions
 - **[TAFE SA](AU/tafe-sa.md)** · 3 offers, 2 software and subscriptions
 - **[Torrens University Australia](AU/torrens-university-australia.md)** · 3 offers, 2 software and subscriptions
 - **[University of Canberra](AU/university-of-canberra.md)** · 6 offers, 2 software and subscriptions

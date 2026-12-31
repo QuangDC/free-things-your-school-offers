@@ -3,12 +3,12 @@ country = "CO"
 website = "http://www.upb.edu.co/"
 
 [[offers]]
-name = "Psychosocial support (Acompañamiento psicosocial)"
+name = "Psychological advice (Asesoría psicológica)"
 category = "health"
-summary = "Psychosocial support for students, offered free of charge."
-who = "Undergraduate and postgraduate students, and applicants"
+summary = "Free individual psychological advice to identify risk and guide students to the right support."
+who = "UPB undergraduate and postgraduate students"
 how = "Contact bienestaruniversitario.med@upb.edu.co"
-limits = "Free in virtual mode; costs will be reviewed when in-person service resumes."
+limits = "Listed for Medellín. Further therapy through the university's centres is discounted, not free."
 source = "https://upb.edu.co/apoyo-financiero/acompanamiento-psicosocial-para-estudiantes"
 checked = 2026-12-31
 found_by = "script"

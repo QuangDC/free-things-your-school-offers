@@ -8,6 +8,7 @@ category = "health"
 summary = "College medical service gives registered students a free consultation on general health care."
 who = "Registered students"
 how = "Use the college medical service during its visiting hours"
+limits = "Nurse Sunday to Thursday 8:30am-2:30pm; doctor on Tuesdays 10am-12pm."
 source = "https://muscatcollege.edu.om/student-services/"
 checked = 2026-12-31
 found_by = "script"

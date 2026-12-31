@@ -17,7 +17,7 @@ Details for each one are under its field below.
 
 ## Papers, notes and storage · 1
 
-- **[Microsoft 365](https://it.conestogac.on.ca/downloads)**: Microsoft Office apps such as Word, Excel and PowerPoint. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Microsoft 365](https://it.conestogac.on.ca/downloads)**: Microsoft Office apps such as Word, Excel and PowerPoint. Up to 5 personal devices; licensed while your Conestoga email stays active. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Help with classes · 1
 
@@ -25,7 +25,7 @@ Details for each one are under its field below.
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://studentsuccess.conestogac.on.ca/health-and-wellness)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://studentsuccess.conestogac.on.ca/health-and-wellness)**: Talk with a counsellor through the school. Only for enrolled students living in Ontario; by appointment. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Everything else · 2
 

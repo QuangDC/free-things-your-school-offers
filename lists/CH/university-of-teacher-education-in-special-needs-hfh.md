@@ -13,7 +13,7 @@ Details for each one are under its field below.
 
 ## Science, maths and data · 1
 
-- **[SPSS Statistics](https://www.hfh.ch/studierendenportal/werkzeuge/software)**: Statistics analysis software; IT services installs it on your device. Installation in person; versions 29, 30 and 31 listed. Bring your device to IT-Services office 101a for installation. *For: HfH students (page is for students).* Checked 2026-12-31 ❔ 🤖
+- **[SPSS Statistics](https://www.hfh.ch/studierendenportal/werkzeuge/software)**: Statistics analysis software; IT services installs it on your device. Installation in person; versions 29, 30 and 31 listed. Bring your device to IT-Services office 101a for installation. *For: HfH students.* Checked 2026-12-31 ❔ 🤖
 
 ## Papers, notes and storage · 1
 

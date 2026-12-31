@@ -3,10 +3,10 @@ country = "CA"
 website = "https://www.ocadu.ca/"
 
 [[offers]]
-name = "Laptops for students"
+name = "Library Learning Zone"
 category = "hardware"
-summary = "Laptops provided by the school."
-who = "Students."
+summary = "Study space with desktop and laptop work spaces, printers, scanners, equipment loans and table space for studio work."
+who = "Students"
 source = "https://www.ocadu.ca/student-services/library/about-library"
 checked = 2026-12-30
 found_by = "script"

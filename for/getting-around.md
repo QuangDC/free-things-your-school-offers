@@ -3,7 +3,7 @@
 
 **Good for:** Buses, trains, shuttles, bikes and safe rides home.
 
-458 offers · 443 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+457 offers · 442 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## United States · 304 schools
 
@@ -399,10 +399,6 @@
 
 - **Universidad de Tarapacá**: [Campus shuttle buses (Buses de Acercamiento)](https://webdae.uta.cl) 🤖
 - **Universidad Mayor**: [Campus shuttle bus (Campus Huechuraba)](https://www.umayor.cl/um/servicios-estudiantiles/Buses) 🤖
-
-## China mainland · 1 school
-
-- **North China University of Science and Technology**: [Campus shuttle (student residences)](http://www.hebeiuniteduniversity.com/student-life/student-council/resident-life) 🤖
 
 ## Cyprus · 2 schools
 

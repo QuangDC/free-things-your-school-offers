@@ -5,7 +5,7 @@ website = "http://www.kyoritsu-wu.ac.jp/"
 [[offers]]
 name = "E-learning English course (e-learning 英語塾)"
 category = "learning"
-summary = "Free English courses sent through kyonet, with weekly quizzes and a completion certificate."
+summary = "Free English courses sent through kyonet, with a quiz each lesson and a completion certificate."
 who = "Students who ask to join"
 how = "Students who want it can sign up; sign-up details are not on the page."
 limits = "No academic credit; 6-8 lessons per half-year, 2 courses a year."

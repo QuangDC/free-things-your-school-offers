@@ -7,14 +7,14 @@
 
 ## Software and subscriptions · 2
 
-[Microsoft 365](https://txzx.aufe.edu.cn/wrzbh/list.htm), [Windows](https://txzx.aufe.edu.cn/wrzbh/list.htm)
+[Microsoft Office](https://txzx.aufe.edu.cn/wrzbh/list.htm), [Windows](https://txzx.aufe.edu.cn/wrzbh/list.htm)
 
 Details for each one are under its field below.
 
 ## Papers, notes and storage · 1
 
-- **[Microsoft 365](https://txzx.aufe.edu.cn/wrzbh/list.htm)**: Genuine Office Professional Plus (2013 to 2021) and Mac Office from the school's genuine software platform, with free activation. Windows Office 2013 to 2021 Professional Plus; Mac Office 2019 and 2021 Standard. Use the school's genuine software platform at ms.aufe.edu.cn. *For: Students and staff.* Checked 2026-12-31 ❔ 🤖
+- **[Microsoft Office](https://txzx.aufe.edu.cn/wrzbh/list.htm)**: Genuine Office Professional Plus (2013 to 2021) and Mac Office from the school's genuine software platform, with free activation. Office Professional Plus 2013-2021 and Mac Office 2019/2021. Campus network only (VPN from outside). Use the school's genuine software platform at ms.aufe.edu.cn. *For: Students and staff.* Checked 2026-12-31 ❔ 🤖
 
 ## Everything else · 1
 
-- **[Windows](https://txzx.aufe.edu.cn/wrzbh/list.htm)**: Genuine Windows Professional licences from the school's genuine software platform. Activation is free and updates are online. Professional editions of Windows 8 to Windows 11. Use the school's genuine software platform at ms.aufe.edu.cn. *For: Students and staff.* Checked 2026-12-31 ❔ 🤖
+- **[Windows](https://txzx.aufe.edu.cn/wrzbh/list.htm)**: Genuine Windows Professional licences from the school's genuine software platform. Activation is free and updates are online. Professional editions of Windows 8 to 11. Download and activation only on the campus network (VPN from outside). Use the school's genuine software platform at ms.aufe.edu.cn. *For: Students and staff.* Checked 2026-12-31 ❔ 🤖

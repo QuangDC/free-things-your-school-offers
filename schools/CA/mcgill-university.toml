@@ -37,6 +37,7 @@ name = "Laptops for students"
 category = "hardware"
 summary = "Laptops provided by the school."
 who = "Students."
+limits = "Short loans (1 day at Schulich Library, 12 laptops); late fines; music library laptops only for School of Music members"
 source = "https://www.mcgill.ca/libraries/using-libraries/computers"
 checked = 2026-12-30
 found_by = "script"

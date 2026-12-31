@@ -451,7 +451,7 @@
 - **Wenatchee Valley College**: [Laptops for students](https://library.wvc.edu/FAQ/devices) 🤖, [Camera and equipment loans](https://library.wvc.edu/FAQ/devices) 🤖
 - **Wentworth Institute of Technology**: [Accelerate makerspace tools and equipment](https://wit.edu/accelerate) 🤖
 - **West Valley College**: [Laptops for students](https://www.westvalley.edu/library/) 🤖, [Camera and equipment loans](https://www.westvalley.edu/library/) 🤖
-- **Western Carolina University**: [Equipment checkout (Technology Commons)](https://www-test.wcu.edu/learn/academic-services/it/technology-commons/index.aspx) 🤖
+- **Western Carolina University**: [Equipment checkout (Technology Commons)](https://www.wcu.edu/learn/academic-services/it/technology-commons/index.aspx) 🤖
 - **Western Governors University**: [Camera and equipment loans](https://www.wgu.edu/student-experience/military.html) 🤖
 - **Western New England University**: [Laptops for students](https://library.wne.edu/circulation) 🤖, [Camera and equipment loans](https://library.wne.edu/circulation) 🤖
 - **Western University of Health Sciences**: [Camera and equipment loans](https://www.westernu.edu/library/services/study-aids-equipment/) 🤖
@@ -473,7 +473,7 @@
 - **Australian National University**: [ANU MakerSpace membership](https://makerspace.anu.edu.au/page/find_us.html)
 - **Curtin University**: [Library equipment loans](https://students.connect.curtin.edu.au/app/faq/a_id/3896)
 - **Murdoch University**: [Semester-long laptop loans](https://www.murdoch.edu.au/library/borrow/laptop-loans)
-- **Southern Cross University**: [Camera and equipment loans](https://www.scu.edu.au/library/borrowing/) 🤖
+- **Southern Cross University**: [Audiovisual equipment loans](https://www.scu.edu.au/library/borrowing/) 🤖
 - **TAFE SA**: [Self-service laptop loan](https://www.tafesa.edu.au/services/ict-support/self-service-laptop-loan)
 - **University of Queensland**: [Library laptop loans for up to 28 days](https://web.library.uq.edu.au/library-and-student-it-help/using-library-devices/laptop-loans)
 - **University of Southern Queensland**: [Makerspace and 3D printing](https://www.unisq.edu.au/library/unisq-libraries/makerspace) 🤖
@@ -554,7 +554,7 @@
 - **Mount Allison University**: [Laptops for students](https://libraryguides.mta.ca/faq) 🤖, [Camera and equipment loans](https://libraryguides.mta.ca/faq) 🤖
 - **Mount Royal University**: [Laptops for students](https://library.mtroyal.ca/borrowing) 🤖
 - **Okanagan College**: [Laptops for students](https://www.okanagancollege.ca/library/use-the-library) 🤖
-- **Ontario College of Art and Design**: [Laptops for students](https://www.ocadu.ca/student-services/library/about-library) 🤖
+- **Ontario College of Art and Design**: [Library Learning Zone](https://www.ocadu.ca/student-services/library/about-library) 🤖
 - **Ontario Tech University**: [Laptops for students](https://ontariotechu.ca/sites/library/services/equipment-loans.php) 🤖
 - **Toronto Metropolitan University**: [Makerspace and 3D printing](https://library.torontomu.ca/dmelab/home/3dprinting/) 🤖
 - **University of Manitoba**: [Laptops for students](https://www.umanitoba.ca/libraries/help-and-services/using-libraries) 🤖, [Camera and equipment loans](https://www.umanitoba.ca/libraries/help-and-services/using-libraries) 🤖

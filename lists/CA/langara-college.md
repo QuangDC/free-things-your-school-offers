@@ -11,4 +11,4 @@
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://langara.ca/student-services/student-support/counselling)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://langara.ca/student-services/student-support/counselling)**: Talk with a counsellor through the school. Short-term counselling for currently enrolled students. *For: Students.* Checked 2026-12-30 ✅ 🤖

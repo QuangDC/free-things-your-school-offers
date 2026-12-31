@@ -19,7 +19,7 @@ Details for each one are under its field below.
 
 ## Papers, notes and storage · 4
 
-- **[Microsoft 365](https://www.utep.edu/technologysupport/learningremotely.html)**: Microsoft Office apps (Word, Excel, PowerPoint, Outlook, OneNote) that students can install at home at no cost. Up to 5 personal computers or Macs, plus mobile devices. Download through the Microsoft Office Portal with your UTEP login. *For: Students, faculty and staff.* Checked 2026-12-31 ❔ 🤖
+- **[Microsoft 365](https://www.utep.edu/technologysupport/learningremotely.html)**: Microsoft Office apps (Word, Excel, PowerPoint, Outlook) and Teams that students can install on their own computers at no cost. Download through the Microsoft Office Portal with your UTEP login. *For: Students, faculty and staff.* Checked 2026-12-31 ❔ 🤖
 - **[Microsoft OneDrive](https://www.utep.edu/technologysupport/learningremotely.html)**: Cloud storage to save, sync and share Word, Excel and PowerPoint files. Download the OneDrive app for Mac or Windows. *For: UTEP students, faculty and staff, on personal computers.* Checked 2026-12-31 ❔ 🤖
 - **[Microsoft Project](https://www.utep.edu/technologysupport/learningremotely.html)**: Project planning and task management software. Listed as no cost for personal computers. Listed on the UTEP Technology Support page for personal computers. *For: Students, faculty and staff (personal computers).* Checked 2026-12-31 ❔ 🤖
 - **[Microsoft Visio Professional](https://www.utep.edu/technologysupport/learningremotely.html)**: Diagramming and vector graphics application. Listed as no cost for personal computers. Listed on the UTEP Technology Support page for personal computers. *For: Students, faculty and staff (personal computers).* Checked 2026-12-31 ❔ 🤖

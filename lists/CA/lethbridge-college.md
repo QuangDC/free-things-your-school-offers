@@ -13,7 +13,7 @@ Details for each one are under its field below.
 
 ## Papers, notes and storage · 1
 
-- **[Microsoft 365](https://lethpolytech.ca/departments/information-technology-services/get-office-365)**: Microsoft Office apps such as Word, Excel and PowerPoint. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Microsoft 365](https://lethpolytech.ca/departments/information-technology-services/get-office-365)**: Microsoft Office apps such as Word, Excel and PowerPoint. Up to 5 computers and 5 phones or tablets. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 

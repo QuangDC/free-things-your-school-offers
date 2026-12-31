@@ -13,4 +13,4 @@ Details for each one are under its field below.
 
 ## Papers, notes and storage · 1
 
-- **[Microsoft 365](https://www.uni-ruse.bg/students/it-services/software/office-365-education)**: Full Microsoft Office desktop and online apps (Word, Excel, PowerPoint, Outlook) that students can download free. Up to 5 PCs or Macs, 5 tablets and 5 phones; subscription ends when you graduate. Sign up with your student email at Microsoft's education sign-up page, then install from the Office portal. *For: Students.* Checked 2026-12-31 ✅ 🤖
+- **[Microsoft 365](https://www.uni-ruse.bg/students/it-services/software/office-365-education)**: Full Microsoft Office desktop and online apps (Word, Excel, PowerPoint, Outlook) that students can download free. Up to 5 PCs or Macs and 5 tablets, plus mobile phone apps; subscription ends when you graduate. Sign up with your student email at Microsoft's education sign-up page, then install from the Office portal. *For: Students.* Checked 2026-12-31 ✅ 🤖

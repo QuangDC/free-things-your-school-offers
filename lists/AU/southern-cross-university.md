@@ -11,10 +11,6 @@
 
 Details for each one are under its field below.
 
-## Design, art, film and media · 1
-
-- **[Camera and equipment loans](https://www.scu.edu.au/library/borrowing/)**: Borrow equipment such as cameras, projectors or calculators. *For: Students and staff.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
-
 ## Writing, languages, journalism and humanities · 1
 
 - **[Free Grammarly Premium account](https://www.scu.edu.au/current-students/services-and-support/financial-support/financial-hardship/)**: A free Premium Grammarly account to help with writing and checking English in assignments. Follow the access instructions on the SCU financial hardship page to set up the account. *For: SCU students.* Also for: AI tools, Help with classes. Checked 2026-12-30 ✅
@@ -22,6 +18,10 @@ Details for each one are under its field below.
 ## Papers, notes and storage · 1
 
 - **[Microsoft 365](https://www.scu.edu.au/current-students/services-and-support/financial-support/financial-hardship/)**: Free Microsoft Office apps for enrolled SCU students, installed on their own computers and phones. Can be installed on up to five personal devices. Use the Microsoft Office download guide from SCU Technology Services and sign in with your SCU account. *For: All enrolled SCU students.* Checked 2026-12-30 ✅
+
+## Laptops and equipment to borrow · 1
+
+- **[Audiovisual equipment loans](https://www.scu.edu.au/library/borrowing/)**: Borrow audiovisual equipment from the library. On-campus students and staff only; loan period varies by equipment. *For: On-campus students and staff.* Checked 2026-12-30 ❔ 🤖
 
 ## Food · 1
 

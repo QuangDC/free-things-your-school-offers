@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Russia
 
-**87 offers · 64 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**86 offers · 63 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
@@ -27,7 +27,6 @@ Press a school to see what it offers, sorted by field of study.
 - **[Moscow Polytechnic University](RU/moscow-polytechnic-university.md)** · 2 offers
 - **[Moscow State Academy of Veterinary Medicine and Biotechnology](RU/moscow-state-academy-of-veterinary-medicine-and-biotechnology.md)** · 2 offers
 - **[Moscow State Technical University of Civil Aviation](RU/moscow-state-technical-university-of-civil-aviation.md)** · 1 offer
-- **[Moscow Technical University of Communications and Informatics](RU/moscow-technical-university-of-communications-and-informatics.md)** · 1 offer
 - **[Moscow University for the Humanities](RU/moscow-university-for-the-humanities.md)** · 1 offer
 - **[Nizhny Novgorod State Pedagogical University](RU/nizhny-novgorod-state-pedagogical-university.md)** · 1 offer
 - **[Nizhny Novgorod State Technical University](RU/nizhny-novgorod-state-technical-university.md)** · 2 offers

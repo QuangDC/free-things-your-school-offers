@@ -1,19 +1,15 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Universität Stuttgart
 
-**10 offers** · [School website](http://www.uni-stuttgart.de/) · [All schools in Germany](../DE.md) · [Edit this school](../../schools/DE/universitat-stuttgart.toml)
+**9 offers** · [School website](http://www.uni-stuttgart.de/) · [All schools in Germany](../DE.md) · [Edit this school](../../schools/DE/universitat-stuttgart.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 10
+## Software and subscriptions · 9
 
-[ArcGIS Pro](https://www.tik.uni-stuttgart.de/dienste-a-z/software-und-lizenzen-fuer-studierende/), [ChemDraw](https://www.tik.uni-stuttgart.de/dienste-a-z/software-und-lizenzen-fuer-studierende/), [Citavi](https://www.tik.uni-stuttgart.de/en/services-a-z/software-for-students/), [Creo](https://www.tik.uni-stuttgart.de/en/services-a-z/software-for-students/), [FlexPro](https://www.tik.uni-stuttgart.de/dienste-a-z/software-und-lizenzen-fuer-studierende/), [MATLAB](https://www.tik.uni-stuttgart.de/en/services-a-z/software-for-students/), [Microsoft Azure Dev Tools for Teaching](https://www.tik.uni-stuttgart.de/dienste-a-z/software-und-lizenzen-fuer-studierende/), [Simulink](https://www.tik.uni-stuttgart.de/en/services-a-z/software-for-students/), [SolidWorks](https://www.tik.uni-stuttgart.de/dienste-a-z/software-und-lizenzen-fuer-studierende/), [SPSS Statistics](https://www.tik.uni-stuttgart.de/dienste-a-z/software-und-lizenzen-fuer-studierende/)
+[ArcGIS Pro](https://www.tik.uni-stuttgart.de/dienste-a-z/software-und-lizenzen-fuer-studierende/), [ChemDraw](https://www.tik.uni-stuttgart.de/dienste-a-z/software-und-lizenzen-fuer-studierende/), [Citavi](https://www.tik.uni-stuttgart.de/en/services-a-z/software-for-students/), [Creo](https://www.tik.uni-stuttgart.de/en/services-a-z/software-for-students/), [FlexPro](https://www.tik.uni-stuttgart.de/dienste-a-z/software-und-lizenzen-fuer-studierende/), [MATLAB](https://www.tik.uni-stuttgart.de/en/services-a-z/software-for-students/), [Simulink](https://www.tik.uni-stuttgart.de/en/services-a-z/software-for-students/), [SolidWorks](https://www.tik.uni-stuttgart.de/dienste-a-z/software-und-lizenzen-fuer-studierende/), [SPSS Statistics](https://www.tik.uni-stuttgart.de/dienste-a-z/software-und-lizenzen-fuer-studierende/)
 
 Details for each one are under its field below.
-
-## Computing and IT · 1
-
-- **[Microsoft Azure Dev Tools for Teaching](https://www.tik.uni-stuttgart.de/dienste-a-z/software-und-lizenzen-fuer-studierende/)**: Microsoft developer and IT tools for students in STEM subjects. Obtained through the Azure Dev Tools for Teaching website. *For: All students; Premium tools only for STEM faculties.* Also for: Papers, notes and storage. Checked 2026-12-31 ✅ 🤖
 
 ## Engineering and architecture · 5
 

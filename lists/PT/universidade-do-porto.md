@@ -13,7 +13,7 @@ Details for each one are under its field below.
 
 ## Computing and IT · 1
 
-- **[Azure Dev Tools for Teaching](https://www.up.pt/portal/en/updigital/software/community/)**: Microsoft developer tools and software for teaching, learning and student projects, installable on own PCs. Only for teaching, learning and research; cannot support departmental infrastructure. Register on Azure Dev Tools for Teaching and accept the terms; needs a U.Porto Office 365 account. Joining is not automatic. *For: Students and staff.* Checked 2026-12-31 ✅ 🤖
+- **[Azure Dev Tools for Teaching](https://www.up.pt/portal/en/updigital/software/community/)**: Microsoft developer tools and software for teaching, learning and student projects, installable on own PCs. Only for teaching, learning and research; cannot support departmental infrastructure. Register on Azure Dev Tools for Teaching and accept the terms; needs a U.Porto Office 365 account. Joining is not automatic. *For: Students and lecturers in science, technology, engineering and maths (STEM).* Checked 2026-12-31 ✅ 🤖
 
 ## Engineering and architecture · 2
 
@@ -41,4 +41,4 @@ Details for each one are under its field below.
 
 ## Everything else · 1
 
-- **[Google Workspace Education](https://www.up.pt/portal/en/updigital/software/licensed/)**: School suite of Google apps such as Drive, Docs and Sheets, for U.Porto Google accounts. Use your U.Porto Google account (up number @g.uporto.pt). *For: Students with U.Porto Google accounts (student number based).* Checked 2026-12-31 ❔ 🤖
+- **[Google Workspace Education](https://www.up.pt/portal/en/updigital/software/licensed/)**: School suite of Google apps such as Drive, Docs and Sheets, for U.Porto Google accounts. Only at faculties that subscribe, with limited licences. Students get 15 GB; account removed 3 months after you stop attending. Use your U.Porto Google account (up number @g.uporto.pt). *For: Students with U.Porto Google accounts (student number based).* Checked 2026-12-31 ❔ 🤖

@@ -11,7 +11,7 @@
 
 ## Help with classes · 1
 
-- **[Communication training (Comunicazione e ascolto)](https://www.unict.it/it/servizi/counseling-psicologico)**: Free training to improve your communication and listening skills. Register through the university counselling service. *For: Enrolled students.* Checked 2026-12-31 ✅ 🤖
+- **[Communication training (Comunicazione e ascolto)](https://www.unict.it/it/servizi/counseling-psicologico)**: Free training to improve your communication and listening skills. Max 12 participants after a preliminary interview; 4 in-person sessions of 3-4 hours. Register through the university counselling service. *For: Enrolled students.* Checked 2026-12-31 ✅ 🤖
 
 ## Health, counselling and gym · 1
 

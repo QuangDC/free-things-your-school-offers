@@ -7,4 +7,4 @@
 
 ## Printing · 1
 
-- **[Printing quota](https://ud.ac.ae/library/)**: Each student gets a free quota of 100 printed pages per semester at the library printing service. *For: Students.* Checked 2026-12-31 ✅ 🤖
+- **[Printing quota](https://ud.ac.ae/library/)**: Each student gets a free quota of 100 printed pages per semester at the library printing service. 100 free pages per semester; after that 10 fils per page. *For: Students.* Checked 2026-12-31 ✅ 🤖

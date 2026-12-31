@@ -13,5 +13,5 @@ Details for each one are under its field below.
 
 ## Papers, notes and storage · 2
 
-- **[Microsoft 365](https://www.uob.edu.bh/students/current-students/uob-it-resources/)**: Free Microsoft Office suite that students can use with their university email account. Sign in at www.microsoft.com with your university email. *For: Students with a university email account.* Checked 2026-12-31 ✅ 🤖
-- **[OneDrive](https://www.uob.edu.bh/students/current-students/uob-it-resources/)**: Free cloud storage with collaboration tools, included with the university Microsoft account. Sign in at www.microsoft.com with your university email. *For: Students with a university email account.* Checked 2026-12-31 ✅ 🤖
+- **[Microsoft 365](https://www.uob.edu.bh/students/current-students/uob-it-resources/)**: Free Microsoft Office suite that students can use with their university email account. Use your university student email (StudentID@stu.uob.edu.bh). *For: Students with a university email account.* Checked 2026-12-31 ✅ 🤖
+- **[OneDrive](https://www.uob.edu.bh/students/current-students/uob-it-resources/)**: Free cloud storage with collaboration tools, included with the university Microsoft account. Use your university student email (StudentID@stu.uob.edu.bh). *For: Students with a university email account.* Checked 2026-12-31 ✅ 🤖

@@ -7,14 +7,14 @@
 
 ## Software and subscriptions · 8
 
-[CampusCloud](https://www.hs-wismar.de/hochschule/einrichtungen/itsmz/it-info/), [Citavi](https://www.hs-wismar.de/hochschule/einrichtungen/itsmz/it-info/), [DATEV Students online](https://www.hs-wismar.de/hochschule/einrichtungen/itsmz/it-info/), [KI-Chat (open source)](https://www.hs-wismar.de/hochschule/einrichtungen/itsmz/it-info/), [MATLAB](https://www.hs-wismar.de/hochschule/einrichtungen/itsmz/it-info/), [Microsoft 365](https://www.hs-wismar.de/hochschule/einrichtungen/itsmz/it-info/), [Microsoft Azure Dev Tools for Teaching](https://www.hs-wismar.de/hochschule/einrichtungen/itsmz/it-info/software-und-lizenzen/microsoft-azure-dev-tools-for-teaching/), [VMware Horizon](https://www.hs-wismar.de/hochschule/einrichtungen/itsmz/it-info/)
+[Citavi](https://www.hs-wismar.de/hochschule/einrichtungen/itsmz/it-info/), [DATEV Students online](https://www.hs-wismar.de/hochschule/einrichtungen/itsmz/it-info/), [KI-Chat (open source)](https://www.hs-wismar.de/hochschule/einrichtungen/itsmz/it-info/), [MATLAB](https://www.hs-wismar.de/hochschule/einrichtungen/itsmz/it-info/), [Microsoft 365](https://www.hs-wismar.de/hochschule/einrichtungen/itsmz/it-info/), [Microsoft Azure Dev Tools for Teaching](https://www.hs-wismar.de/hochschule/einrichtungen/itsmz/it-info/software-und-lizenzen/microsoft-azure-dev-tools-for-teaching/), [Personal network drive (H:)](https://www.hs-wismar.de/hochschule/einrichtungen/itsmz/it-info/), [VMware Horizon](https://www.hs-wismar.de/hochschule/einrichtungen/itsmz/it-info/)
 
 Details for each one are under its field below.
 
 ## Computing and IT · 2
 
 - **[Microsoft Azure Dev Tools for Teaching](https://www.hs-wismar.de/hochschule/einrichtungen/itsmz/it-info/software-und-lizenzen/microsoft-azure-dev-tools-for-teaching/)**: Free Microsoft software for teaching and research, such as Visual Studio and Visio, through Microsoft's teaching programme. Only for academic training and research. Only @hs-wismar.de or @stud.hs-wismar.de addresses accepted. Sign up with a personal account and verify it with your university email address. *For: Students and lecturers.* Also for: Papers, notes and storage. Checked 2026-12-31 ✅ 🤖
-- **[VMware Horizon](https://www.hs-wismar.de/hochschule/einrichtungen/itsmz/it-info/)**: Remote Windows 10 desktops with the licensed software for the course. Only for the listed degree programmes. Use the virtual computers on the VMware Horizon platform. *For: Students of IT-Forensik, IT-Sicherheit und Forensik and Wirtschaftsingenieurwesen.* Checked 2026-12-31 ❔ 🤖
+- **[VMware Horizon](https://www.hs-wismar.de/hochschule/einrichtungen/itsmz/it-info/)**: Remote Windows 10 desktops with the licensed software for the course. Only for the listed degree programmes. Use the virtual computers on the VMware Horizon platform. *For: WINGS distance-learning students of IT forensics, IT security and business engineering.* Checked 2026-12-31 ❔ 🤖
 
 ## Engineering and architecture · 1
 
@@ -22,8 +22,8 @@ Details for each one are under its field below.
 
 ## Papers, notes and storage · 2
 
-- **[CampusCloud](https://www.hs-wismar.de/hochschule/einrichtungen/itsmz/it-info/)**: Network drive H: for personal files, stored on university servers. Daily backup. Automatic after logging in on a Windows computer. *For: Students and staff of the Faculty of Economics.* Checked 2026-12-31 ❔ 🤖
 - **[Microsoft 365](https://www.hs-wismar.de/hochschule/einrichtungen/itsmz/it-info/)**: Microsoft Office desktop apps (Word, Excel, PowerPoint) under the campus contract. Can be installed on up to 5 devices. *For: Students of Hochschule Wismar.* Checked 2026-12-31 ✅ 🤖
+- **[Personal network drive (H:)](https://www.hs-wismar.de/hochschule/einrichtungen/itsmz/it-info/)**: Network drive H: for personal files, stored on university servers. Daily backup. Automatic after logging in on a Windows computer. *For: Students and staff of the Faculty of Economics.* Checked 2026-12-31 ❔ 🤖
 
 ## AI tools · 1
 

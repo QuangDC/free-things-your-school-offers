@@ -7,4 +7,4 @@
 
 ## Everything else · 1
 
-- **[Emergency cash aid (грошова допомога)](https://nung.edu.ua/department/student-union/01-osnovna-informaciya)**: Cash help from the student union for a student who has an accident or falls ill. Apply to the student union. *For: Students (student union).* Checked 2026-12-31 ❔ 🤖
+- **[Emergency cash aid (грошова допомога)](https://nung.edu.ua/department/student-union/01-osnovna-informaciya)**: Cash help from the student union for a student who has an accident or falls ill. Only for union members, who pay regular membership dues. Apply to the student union. *For: Members of the student trade union.* Checked 2026-12-31 ❔ 🤖

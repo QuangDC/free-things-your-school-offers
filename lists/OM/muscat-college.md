@@ -7,4 +7,4 @@
 
 ## Health, counselling and gym · 1
 
-- **[General health consultation](https://muscatcollege.edu.om/student-services/)**: College medical service gives registered students a free consultation on general health care. Use the college medical service during its visiting hours. *For: Registered students.* Checked 2026-12-31 ✅ 🤖
+- **[General health consultation](https://muscatcollege.edu.om/student-services/)**: College medical service gives registered students a free consultation on general health care. Nurse Sunday to Thursday 8:30am-2:30pm; doctor on Tuesdays 10am-12pm. Use the college medical service during its visiting hours. *For: Registered students.* Checked 2026-12-31 ✅ 🤖

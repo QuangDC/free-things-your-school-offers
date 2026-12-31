@@ -11,4 +11,4 @@
 
 ## Finding a job · 1
 
-- **[Year Up United Career Connect](https://cityu.edu/year-up-united-career-connect/)**: Six-week online course on career skills such as communication, networking and personal branding. Two to four hours a week; virtual workshops. *For: CityU students.* Checked 2026-12-31 ✅ 🤖
+- **[Year Up United Career Connect](https://cityu.edu/year-up-united-career-connect/)**: Six-week online course on career skills such as communication, networking and personal branding. Two to four hours a week, virtual. The fall 2026 cohort began 13 Oct 2026; registration for it closed 7 Oct. Apply at www.yearup.org/cityu. *For: CityU students.* Checked 2026-12-31 ✅ 🤖

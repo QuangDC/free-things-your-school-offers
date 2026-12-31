@@ -7,4 +7,4 @@
 
 ## Legal, tax and money help · 1
 
-- **[Legal first consultation (Rechtliche Erstberatung)](https://www.hfm-detmold.de/beratung/hilfe/)**: Free, confidential and independent first legal advice on incidents and complaint routes, anonymous on request. Offered to people affected; anonymous on request. See the advice page on hfm-detmold.de for contact details. *For: University members, including students.* Checked 2026-12-31 ❔ 🤖
+- **[Legal advice on abuse of power](https://www.hfm-detmold.de/beratung/hilfe/)**: Free, confidential, independent first legal advice on incidents of abuse of power and ways to complain. Offered to people affected; anonymous on request. See the advice page on hfm-detmold.de for contact details. *For: University members, including students.* Checked 2026-12-31 ❔ 🤖

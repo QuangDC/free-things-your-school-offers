@@ -3,7 +3,7 @@
 
 **Good for:** Editing photos and video, drawing screens, filming, building a portfolio.
 
-394 offers · 339 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+392 offers · 338 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -281,16 +281,15 @@
 - **Yavapai College**: [Camera and equipment loans](https://www.yc.edu/v6/library/equipment.html) 🤖
 - **YTI Career Institute**: [Camera and equipment loans](https://yti.edu/student-life/transportation/) 🤖
 
-## Australia · 15 schools
+## Australia · 14 schools
 
 - **Avondale University**: [Canva](https://www.avondale.edu.au/tech-services/tech-and-perks-for-students/) 🤖
 - **Bond University**: [Adobe Express](https://bond.edu.au/adobe) 🤖
 - **Curtin University**: [Adobe Creative Cloud](https://www.curtin.edu.au/students/essentials/it/software/) 🤖, [Adobe Express](https://www.curtin.edu.au/news/oasis-news/five-free-softwares-you-can-access-as-a-curtin-student/) 🤖
 - **Royal Melbourne Institute of Technology**: [Adobe Express](https://www.rmit.edu.au/library/teach) 🤖, [Adobe Creative Cloud](https://www.rmit.edu.au/students/support-services/it-support-systems/software-apps) 🤖
-- **Southern Cross University**: [Camera and equipment loans](https://www.scu.edu.au/library/borrowing/) 🤖
 - **Swinburne University of Technology**: [Adobe Creative Cloud](https://www.swinburne.edu.au/life-at-swinburne/student-support-services/study-learning-support/student-systems-hardware-software/adobe-creative-cloud/)
 - **TAFE NSW**: [Adobe Creative Cloud](https://www.tafensw.edu.au/study/get-started/downloading-software)
-- **TAFE Queensland**: [Acrobat Studio for Education](https://tafeqld.edu.au/current-students/it/adobe-creative-cloud), [Adobe Stock](https://tafeqld.edu.au/current-students/it/adobe-creative-cloud) 🤖
+- **TAFE Queensland**: [Acrobat Studio for Education](https://tafeqld.edu.au/current-students/it/adobe-creative-cloud)
 - **Torrens University Australia**: [Adobe Express](https://studenthub.torrens.edu.au/Hub/Adobe-Creative-Campus) 🤖
 - **University of Canberra**: [Adobe Express and Creative Cloud](https://www.canberra.edu.au/library)
 - **University of Queensland**: [Adobe software on UQ computers](https://my.uq.edu.au/information-and-services/information-technology/software-and-web-apps/uq-software-catalogue/adobe-software)

@@ -7,4 +7,4 @@
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://www.ocadu.ca/student-services/library/about-library)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Library Learning Zone](https://www.ocadu.ca/student-services/library/about-library)**: Study space with desktop and laptop work spaces, printers, scanners, equipment loans and table space for studio work. *For: Students.* Checked 2026-12-30 ❔ 🤖

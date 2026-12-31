@@ -12,10 +12,11 @@ checked = 2026-12-30
 found_by = "script"
 
 [[offers]]
-name = "Camera and equipment loans"
+name = "Audiovisual equipment loans"
 category = "hardware"
-summary = "Borrow equipment such as cameras, projectors or calculators."
-who = "Students and staff."
+summary = "Borrow audiovisual equipment from the library."
+who = "On-campus students and staff"
+limits = "On-campus students and staff only; loan period varies by equipment"
 source = "https://www.scu.edu.au/library/borrowing/"
 checked = 2026-12-30
 found_by = "script"

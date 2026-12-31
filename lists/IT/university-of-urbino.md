@@ -17,4 +17,4 @@ Details for each one are under its field below.
 
 ## Health, counselling and gym · 1
 
-- **[Psychological counselling (Sostegno Psicologico)](https://www.uniurb.it/studiaconnoi/futuri-studenti/orientarsi-e-scegliere/counseling-e-sostegno-psicologico)**: Free counselling and psychological support for students facing personal, emotional or study-related difficulties. Contact the service using the contacts on the page. *For: All students of the University of Urbino.* Checked 2026-12-31 ✅ 🤖
+- **[Psychological counselling (Sostegno Psicologico)](https://www.uniurb.it/studiaconnoi/futuri-studenti/orientarsi-e-scegliere/counseling-e-sostegno-psicologico)**: Free counselling and psychological support for students facing personal, emotional or study-related difficulties. Counselling up to 4 sessions; psychological support up to 8; no psychiatric care. Contact the service using the contacts on the page. *For: All students of the University of Urbino.* Checked 2026-12-31 ✅ 🤖

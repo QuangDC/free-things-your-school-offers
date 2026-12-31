@@ -23,14 +23,3 @@ limits = "Not usable after graduation or withdrawal."
 source = "https://www.hoseo.ac.kr/Home/Contents.mbz?action=MAPP_1912021497"
 checked = 2026-12-31
 found_by = "script"
-
-[[offers]]
-name = "Windows 10 Education (upgrade licence)"
-category = "software"
-summary = "Free upgrade from Windows 7 or 8 to Windows 10 Education on one personal PC."
-who = "Students of schools with a Microsoft campus agreement"
-how = "Follow the Windows 10 edu upgrade guide on the school page."
-limits = "One personal PC; usable during and after study."
-source = "https://www.hoseo.ac.kr/Home/Contents.mbz?action=MAPP_1912021497"
-checked = 2026-12-31
-found_by = "script"

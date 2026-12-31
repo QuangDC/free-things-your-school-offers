@@ -13,4 +13,4 @@ Details for each one are under its field below.
 
 ## Papers, notes and storage · 1
 
-- **[Microsoft 365](https://www.umu.se/en/student/help-and-support/it-services/software-and-services/)**: Free access to Microsoft 365 applications such as Word, Excel, PowerPoint and Teams during studies. Access during your studies; the account stays active for two years after studies end. Sign in with your UMU-id. *For: Students.* Checked 2026-12-31 ✅ 🤖
+- **[Microsoft 365](https://www.umu.se/en/student/help-and-support/it-services/software-and-services/)**: Free access to Microsoft 365 applications such as Word, Excel, PowerPoint and Teams during studies. Access during your studies. Sign in with your UMU-id. *For: Students.* Checked 2026-12-31 ✅ 🤖

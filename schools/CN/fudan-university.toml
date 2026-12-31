@@ -14,7 +14,7 @@ checked = 2026-12-31
 found_by = "script"
 
 [[offers]]
-name = "Microsoft 365"
+name = "Microsoft Office"
 category = "software"
 summary = "Genuine Microsoft Office suite provided free under the university's Microsoft licence."
 who = "All students and staff"

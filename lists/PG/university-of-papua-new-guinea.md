@@ -7,4 +7,4 @@
 
 ## Health, counselling and gym · 1
 
-- **[University Clinic health care](https://www.upng.ac.pg/about-upng/facilities-services/health-services)**: The University Clinic provides free general (outpatient) health care to all UPNG students. Outpatient visits are free for UPNG students; others pay K2.00. Show your current student ID card or registration form at the University Clinic. *For: UPNG students.* Checked 2026-12-31 ✅ 🤖
+- **[University Clinic health care](https://www.upng.ac.pg/about-upng/facilities-services/health-services)**: The University Clinic provides free general (outpatient) health care to all UPNG students. Outpatient visits are free for UPNG students; a doctor's consultation is listed at K10.00 and tests and procedures cost extra. Show your current student ID card or registration form at the University Clinic. *For: UPNG students.* Checked 2026-12-31 ✅ 🤖

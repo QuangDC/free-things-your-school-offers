@@ -11,7 +11,7 @@
 
 ## Getting around · 1
 
-- **[Yearly trip home (проезд к месту жительства)](https://www.adygnet.ru/zhizn-v-agu/sotsialnaya-podderzhka-studentov/polnoe-gosudarstvennoe-obespechenie-studentov-iz-chisla-detey-sirot-i-detey-ostavshikhsya-bez-popech/)**: Once a year, a free trip to the home address and back for orphan students and students who lost their parents. Apply through the university's social support office. *For: Orphan students and students who lost one or both parents.* Checked 2026-12-31 ✅ 🤖
+- **[Yearly trip home (проезд к месту жительства)](https://www.adygnet.ru/zhizn-v-agu/sotsialnaya-podderzhka-studentov/polnoe-gosudarstvennoe-obespechenie-studentov-iz-chisla-detey-sirot-i-detey-ostavshikhsya-bez-popech/)**: Once a year, a free trip to the home address and back for orphan students and students who lost their parents. Full-time, federally funded students on full state support; fare is refunded when you hand in tickets within a month after travel. Apply through the university's social support office. *For: Orphan students and students who lost one or both parents.* Checked 2026-12-31 ✅ 🤖
 
 ## Health, counselling and gym · 1
 

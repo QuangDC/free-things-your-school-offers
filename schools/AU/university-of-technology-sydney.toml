@@ -16,6 +16,7 @@ name = "Microsoft 365"
 category = "software"
 summary = "Microsoft Office apps such as Word, Excel and PowerPoint."
 who = "Students."
+limits = "Office apps can be installed on up to 5 devices"
 source = "https://www.uts.edu.au/for-students/current-students/managing-your-course/using-uts-systems/software-available-students/office-365"
 checked = 2026-12-30
 found_by = "script"

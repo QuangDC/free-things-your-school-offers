@@ -21,7 +21,7 @@ Details for each one are under its field below.
 
 ## Papers, notes and storage · 1
 
-- **[Microsoft 365](https://unitbv.ro/servicii-it.html)**: Free Microsoft subscriptions, including Windows and MS Office, that students can install on their own computers during studies. Available for the period of studies. Register through the Intranet under Servicii IT \> Subscriptii Microsoft. *For: Students and university members.* Checked 2026-12-31 ✅ 🤖
+- **[Microsoft 365](https://unitbv.ro/servicii-it.html)**: Free Microsoft subscriptions, including Windows and MS Office, that students can install on their own computers during studies. Available for the period of studies. Register through the Intranet under Servicii IT \> Subscriptii Microsoft. *For: Students, during their studies.* Checked 2026-12-31 ✅ 🤖
 
 ## Books and library · 1
 

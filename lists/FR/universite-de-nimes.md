@@ -7,5 +7,5 @@
 
 ## Health, counselling and gym · 2
 
-- **[Hygiene products (Distr'HYb)](https://www.unimes.fr/fr/vie-de-campus/lutte-contre-la-precarite-etudiante/le-distr-hyb-un-distributeur-de-produits-d-hygiene-gratuits.html)**: Free dispenser with more than 20 basic hygiene products for all students at Nîmes Université. Use the Distr'HYb dispenser on campus. *For: All students of Nîmes Université.* Checked 2026-12-31 ✅ 🤖
+- **[Hygiene products (Distr'HYb)](https://www.unimes.fr/fr/vie-de-campus/lutte-contre-la-precarite-etudiante/le-distr-hyb-un-distributeur-de-produits-d-hygiene-gratuits.html)**: Free dispenser with more than 20 basic hygiene products for all students at Nîmes Université. 2 items per month; show your student card. Use the Distr'HYb dispenser on campus. *For: All students of Nîmes Université.* Checked 2026-12-31 ✅ 🤖
 - **[Period products (protections hygiéniques)](https://www.unimes.fr/fr/vie-de-campus/associations_etudiantes/fsdie.html)**: Period products are free in dispensers across the whole university, set up by the TRACE student association. Take them from the dispensers on campus. *For: All students of Nîmes Université.* Checked 2026-12-31 ✅ 🤖

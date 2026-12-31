@@ -29,7 +29,7 @@ Details for each one are under its field below.
 
 ## AI tools · 1
 
-- **[ChatGPT Edu](https://www.unsw.edu.au/myit/services/software-applications/using-chat-gpt)**: UNSW's managed ChatGPT workspace for study and learning support. Do not enter assessment answers or personal, confidential or sensitive data. Open MyApps, select UNSW ChatGPT Edu, and sign in with your zID@ad.unsw.edu.au email. *For: UNSW students and HDR candidates.* Checked 2026-12-31 ✅ 🤖
+- **[ChatGPT Edu](https://www.unsw.edu.au/myit/services/software-applications/using-chat-gpt)**: UNSW's managed ChatGPT workspace for study and learning support. Listed only for research (HDR) candidates and staff; monthly credit allocation; no assessment answers or sensitive data. Open MyApps, select UNSW ChatGPT Edu, and sign in with your zID@ad.unsw.edu.au email. *For: UNSW higher degree research (HDR) candidates; also staff.* Checked 2026-12-31 ✅ 🤖
 
 ## Laptops and equipment to borrow · 2
 

@@ -17,6 +17,7 @@ name = "Printing service (印刷サービス)"
 category = "printing"
 summary = "Printing service that the university offers free of charge on campus."
 who = "Students"
+limits = "There is an annual page limit."
 source = "https://www.notredame.ac.jp/education/technology/dx/"
 checked = 2026-12-31
 found_by = "script"

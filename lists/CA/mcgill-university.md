@@ -21,7 +21,7 @@ Details for each one are under its field below.
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://www.mcgill.ca/libraries/using-libraries/computers)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://www.mcgill.ca/libraries/using-libraries/computers)**: Laptops provided by the school. Short loans (1 day at Schulich Library, 12 laptops); late fines; music library laptops only for School of Music members. *For: Students.* Checked 2026-12-30 ❔ 🤖
 
 ## Getting around · 1
 

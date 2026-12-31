@@ -65,6 +65,7 @@ name = "Microsoft 365"
 category = "software"
 summary = "Microsoft Office apps such as Word, Excel and PowerPoint."
 who = "Students."
+limits = "Up to 5 PCs or Macs and 5 tablets; ends when you graduate"
 source = "https://students.flinders.edu.au/support/computing"
 checked = 2026-12-30
 found_by = "script"

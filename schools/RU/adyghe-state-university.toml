@@ -39,6 +39,7 @@ category = "transport"
 summary = "Once a year, a free trip to the home address and back for orphan students and students who lost their parents."
 who = "Orphan students and students who lost one or both parents"
 how = "Apply through the university's social support office"
+limits = "Full-time, federally funded students on full state support; fare is refunded when you hand in tickets within a month after travel."
 source = "https://www.adygnet.ru/zhizn-v-agu/sotsialnaya-podderzhka-studentov/polnoe-gosudarstvennoe-obespechenie-studentov-iz-chisla-detey-sirot-i-detey-ostavshikhsya-bez-popech/"
 checked = 2026-12-31
 found_by = "script"

@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Indonesia
 
-**30 offers · 29 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**29 offers · 28 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
@@ -31,6 +31,5 @@ Press a school to see what it offers, sorted by field of study.
 - **[Universitas Pradita](ID/universitas-pradita.md)** · 1 offer
 - **[Universitas Teknologi Mataram](ID/universitas-teknologi-mataram.md)** · 1 offer
 - **[Universitas Trunojoyo Madura](ID/universitas-trunojoyo-madura.md)** · 1 offer
-- **[Universitas Wijaya Kusuma Purwokerto](ID/universitas-wijaya-kusuma-purwokerto.md)** · 1 offer
 - **[University of National Education](ID/university-of-national-education.md)** · 1 offer
 - **[Widya Mandala Catholic University](ID/widya-mandala-catholic-university.md)** · 1 offer

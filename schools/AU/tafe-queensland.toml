@@ -40,25 +40,3 @@ how = "Use your TAFE Queensland-provided email address to sign in to Microsoft 3
 limits = "Desktop apps excluded for trainees and micro-credential or non-accredited short courses. Mailbox up to 50GB; OneDrive up to 100GB."
 source = "https://tafeqld.edu.au/current-students/it/office-365"
 checked = 2026-12-30
-
-[[offers]]
-name = "Adobe Stock"
-category = "cloud"
-summary = "Library of licensed photos, illustrations, vectors and templates, used inside Adobe apps."
-who = "TAFE Queensland students, via the TAFE Adobe Enterprise Agreement"
-how = "Included in the Adobe Enterprise Agreement; use it in Adobe apps or the Enterprise Stock Portal."
-limits = "Tied to the TAFE Adobe subscription; access ends after the course or up to 12 months."
-source = "https://tafeqld.edu.au/current-students/it/adobe-creative-cloud"
-checked = 2026-12-31
-found_by = "script"
-
-[[offers]]
-name = "Substance 3D"
-category = "software"
-summary = "3D design apps (Stager, Painter, Sampler, Designer, Modeler) for making 3D digital content."
-who = "TAFE Queensland students, via the TAFE Adobe Enterprise Agreement"
-how = "Download and install from the Creative Cloud online portal on your personal computer."
-limits = "Tied to the TAFE Adobe subscription; access ends after the course or up to 12 months."
-source = "https://tafeqld.edu.au/current-students/it/adobe-creative-cloud"
-checked = 2026-12-31
-found_by = "script"

@@ -7,4 +7,4 @@
 
 ## Help with classes · 1
 
-- **[Courses and training (bezpłatne kursy)](https://chopin.edu.pl/student/dzial-nauczania)**: Free courses and trainings are being developed for students of the academy. Information is provided by the Dział Nauczania to enrolled students. *For: Students.* Checked 2026-12-31 ❔ 🤖
+- **[Courses and training (bezpłatne kursy)](https://chopin.edu.pl/student/dzial-nauczania)**: Free courses and trainings are being developed for students of the academy. Check your UMFC academic e-mail account regularly; access to the courses is one of the things it gives you. *For: Students.* Checked 2026-12-31 ❔ 🤖

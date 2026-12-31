@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # France
 
-**133 offers · 74 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**132 offers · 74 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
@@ -25,7 +25,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[Ecole Nationale Supérieure en Electrotechnique, Electronique, Informatique et Hydraulique de Toulouse](FR/ecole-nationale-superieure-en-electrotechnique-electronique-informatiq.md)** · 1 offer
 - **[Ecole Nationale Vétérinaire de Toulouse](FR/ecole-nationale-veterinaire-de-toulouse.md)** · 1 offer
 - **[Ecole Polytechnique Universitaire de Lille](FR/ecole-polytechnique-universitaire-de-lille.md)** · 1 offer
-- **[Ecole Supérieure d'Ingénieurs en Génie Electrique](FR/ecole-superieure-d-ingenieurs-en-genie-electrique.md)** · 2 offers
+- **[Ecole Supérieure d'Ingénieurs en Génie Electrique](FR/ecole-superieure-d-ingenieurs-en-genie-electrique.md)** · 1 offer
 - **[ESIEE](FR/esiee.md)** · 1 offer
 - **[Esmod](FR/esmod.md)** · 5 offers, 3 software and subscriptions
 - **[ESSEC Business School](FR/essec-business-school.md)** · 2 offers

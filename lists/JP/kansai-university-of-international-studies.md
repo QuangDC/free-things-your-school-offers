@@ -7,4 +7,4 @@
 
 ## Health, counselling and gym · 1
 
-- **[Student counselling room (学生相談室)](https://www.kuins.ac.jp/campuslife/support/counseling.html)**: Counsellors help students sort out worries face-to-face; appointments can be made in advance. Opening days change in long holidays; email is for enquiries only. Visit the counselling room on the 3rd floor of Building 5 or book ahead. *For: Students.* Checked 2026-12-31 ✅ 🤖
+- **[Student counselling room (学生相談室)](https://www.kuins.ac.jp/campuslife/support/counseling.html)**: Counsellors help students sort out worries face-to-face; appointments can be made in advance. Opening days change in long holidays; email is for enquiries only. Drop in at your campus counselling room (Kobe Yamate, Amagasaki or Miki) or book ahead. *For: Students.* Checked 2026-12-31 ✅ 🤖

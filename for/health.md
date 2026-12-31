@@ -3,7 +3,7 @@
 
 **Good for:** Someone to talk to, check-ups, a place to exercise, period products.
 
-1874 offers · 1543 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+1869 offers · 1541 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## United States · 843 schools
 
@@ -1037,7 +1037,7 @@
 
 - **Galen University**: [Counselling](https://www.galen.edu.bz/counseling/) 🤖
 
-## Brazil · 7 schools
+## Brazil · 6 schools
 
 - **Centro Universitário Octávio Bastos**: [Counselling (CAEP & NAP)](https://unifeob.edu.br/caep-nap/) 🤖
 - **Federal Institute of Mato Grosso**: [Menstrual pads (absorventes higiênicos)](https://ifmt.edu.br/diretorias-sistemicas/assistencia-estudantil-inclusao-e-diversidades/politicas/) 🤖
@@ -1045,7 +1045,6 @@
 - **Pontifícia Universidade Católica do Rio de Janeiro**: [Psychological guidance (PSICOM)](http://www.puc-rio.br/atendimento/) 🤖
 - **State University of Minas Gerais**: [Counselling (CENPA)](https://estudante.uemg.br/) 🤖
 - **UNINOVE**: [Health clinic (Ambulatório Integrado de Saúde)](https://digital.uninove.br/ambulatorio/) 🤖, [Mental health care (Atendimento à Saúde Mental)](https://www.uninove.br/beneficios-ao-aluno) 🤖
-- **Universidade Federal de Ouro Preto**: [Sanitary pads (absorventes)](https://www.ufop.br/noticias/assistencia-estudantil/ufop-lanca-programa-ciclo-saudavel-cuidado-e-dignidade-menstrual) 🤖
 
 ## Bulgaria · 1 school
 
@@ -1131,7 +1130,7 @@
 
 - **Tecnológico de Antioquia**: [Counselling](https://tdea.edu.co/micrositios/bienestar-universitario/) 🤖
 - **Universidad del Sinú**: [Psychological counselling (Asesorías Psicológicas)](https://unisinucartagena.edu.co/atencion-virtual-bienestar/) 🤖
-- **Universidad Pontificia Bolivariana**: [Psychosocial support (Acompañamiento psicosocial)](https://upb.edu.co/apoyo-financiero/acompanamiento-psicosocial-para-estudiantes) 🤖
+- **Universidad Pontificia Bolivariana**: [Psychological advice (Asesoría psicológica)](https://upb.edu.co/apoyo-financiero/acompanamiento-psicosocial-para-estudiantes) 🤖
 
 ## Congo - Brazzaville · 1 school
 
@@ -1215,7 +1214,7 @@
 - **Ecole Nationale d'Ingénieurs de Metz**: [Health consultations (consultations gratuites)](https://www.enim.fr/vie-du-campus/vie-etudiante) 🤖
 - **Ecole Nationale Supérieure des Mines de St-Etienne**: [Medical teleconsultation (Qare)](https://www.mines-stetienne.fr/programmes/ingenieur-systemes-microelectronique-et-informatique-ismin/ismin-vie-etudiante/ismin-accompagnement-et-bien-etre) 🤖, [Period products (protections menstruelles)](https://www.mines-stetienne.fr/programmes/ingenieur-systemes-microelectronique-et-informatique-ismin/ismin-vie-etudiante/ismin-accompagnement-et-bien-etre) 🤖, [Psychological support (cellule d'écoute)](https://www.mines-stetienne.fr/programmes/ingenieur-systemes-microelectronique-et-informatique-ismin/ismin-vie-etudiante/ismin-accompagnement-et-bien-etre) 🤖
 - **Ecole Nationale Vétérinaire de Toulouse**: [SIMPPS health and support services](https://envt.fr/decouvrir-campus/) 🤖
-- **Ecole Supérieure d'Ingénieurs en Génie Electrique**: [Preventive medicine service (médecine préventive)](http://www.esigelec.fr/fr/la-vie-etudiante-et-le-logement) 🤖, [Psychological support (Soutien psychologique)](http://www.esigelec.fr/fr/contribution-de-vie-etudiante-et-de-campus) 🤖
+- **Ecole Supérieure d'Ingénieurs en Génie Electrique**: [Preventive medicine service (médecine préventive)](http://www.esigelec.fr/fr/la-vie-etudiante-et-le-logement) 🤖
 - **ESIEE**: [Counselling and psychologist appointments](https://www.esiee.fr/en/campus-life/student-services/health) 🤖
 - **Esmod**: [Counselling](https://www.esmod.com/en/schools/student-life/) 🤖, [Group sophrology workshops](https://www.esmod.com/en/schools/student-life/) 🤖
 - **Institut d'études politiques de Saint-Germain-en-Laye**: [Health care (service de santé étudiante)](https://www.sciencespo-saintgermainenlaye.fr/vie-etudiante/prevention-et-accompagnement/) 🤖, [Osteopathy (consultations d’ostéopathie)](https://www.sciencespo-saintgermainenlaye.fr/vie-etudiante/prevention-et-accompagnement/) 🤖, [Counselling (consultations psychologiques)](https://www.sciencespo-saintgermainenlaye.fr/vie-etudiante/prevention-et-accompagnement/) 🤖
@@ -1357,7 +1356,7 @@
 - **University of Hyderabad**: [Counselling](https://www.uohyd.ac.in:443/services/health-centre) 🤖
 - **Williams International College**: [Counselling](https://williamsinternationalcollege.com/counsellingcell.html) 🤖
 
-## Indonesia · 12 schools
+## Indonesia · 11 schools
 
 - **Abdurrab University**: [Counselling and medical support (Konseling & Kesehatan)](https://adc.univrab.ac.id/) 🤖
 - **Alma Ata University**: [Campus medical clinic (Alma Ata Medical Center)](https://kemahasiswaan.almaata.ac.id/kemahasiswaan-universitas-alma-ata/layanan-kesehatan-aamc) 🤖
@@ -1368,7 +1367,6 @@
 - **Universitas Muhammadiyah Bengkulu**: [Campus health clinics](https://umb.ac.id/sarana-dan-prasarana/) 🤖
 - **Universitas Muhammadiyah Palu**: [Campus clinic (Klinik Utama PKU)](https://unismuhpalu.ac.id/fasilitas/) 🤖
 - **Universitas Pancasakti Tegal**: [Student health clinic](https://upstegal.ac.id/akademik/fasilitas) 🤖
-- **Universitas Wijaya Kusuma Purwokerto**: [Health check (Cek Kesehatan Gratis)](https://unwiku.ac.id/pengumuman/cek-kesehatan-gratis-ckg-untuk-mahasiswa-baru-universitas-wijayakusuma-purwokerto/) 🤖
 - **University of National Education**: [Student health care](https://undiknas.ac.id/poliklinik-pelayanan-kesehatan/) 🤖
 - **Widya Mandala Catholic University**: [Counselling (Unit Layanan Konseling)](https://ukwms.ac.id/unit-kerja/unit-layanan-konseling/) 🤖
 
@@ -1412,7 +1410,7 @@
 - **Luiss Guido Carli University**: [Luiss Listens to You](https://www.luiss.it/en/university/luiss-life/services-and-opportunities) 🤖
 - **Politecnico di Milano**: [Uno spazio con te (Sportello di ascolto psicologico)](https://www.polimi.it/en/students) 🤖
 - **Suor Orsola Benincasa University of Naples**: [Counselling service (Servizio di Counseling)](https://www.unisob.na.it/universita/sot/b003_z.htm) 🤖
-- **University of Calabria**: [Experiential wellbeing workshops (Laboratori esperienziali)](https://www.unical.it/didattica/orientamento/counseling/progetto-pro-bene-comune/) 🤖, [Yoga and mindfulness course (Percorso di Yoga)](https://www.unical.it/didattica/orientamento/counseling/progetto-pro-bene-comune/) 🤖, [Psychological counselling (Counseling Clinico-Psicologico)](https://www.unical.it/didattica/orientamento/counseling/) 🤖, [Nutrition counselling (Counseling Nutrizionale)](https://www.unical.it/didattica/orientamento/counseling/) 🤖, [Walking, running and fitness sessions](https://www.unical.it/didattica/orientamento/counseling/progetto-pro-bene-comune/) 🤖
+- **University of Calabria**: [Psychological counselling (Counseling Clinico-Psicologico)](https://www.unical.it/didattica/orientamento/counseling/) 🤖, [Nutrition counselling (Counseling Nutrizionale)](https://www.unical.it/didattica/orientamento/counseling/) 🤖, [Walking, running and fitness sessions](https://www.unical.it/didattica/orientamento/counseling/progetto-pro-bene-comune/) 🤖
 - **University of Camerino**: [Psychological counselling (consulenza psicologica)](https://www.unicam.it/studente/servizi-studenti/servizio-di-consulenza-psicologica) 🤖
 - **University of Cassino**: [Psychological counselling (Counseling Psicologico)](https://www.unicas.it/servizio-di-counseling-psicologico-di-ateneo-scpa/) 🤖
 - **University of Catania**: [Psychological counselling (counseling psicologico)](https://www.unict.it/it/servizi/counseling-psicologico) 🤖

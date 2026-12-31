@@ -3,9 +3,9 @@ country = "DE"
 website = "https://www.hfm-detmold.de/"
 
 [[offers]]
-name = "Legal first consultation (Rechtliche Erstberatung)"
+name = "Legal advice on abuse of power"
 category = "other"
-summary = "Free, confidential and independent first legal advice on incidents and complaint routes, anonymous on request."
+summary = "Free, confidential, independent first legal advice on incidents of abuse of power and ways to complain."
 who = "University members, including students"
 how = "See the advice page on hfm-detmold.de for contact details."
 limits = "Offered to people affected; anonymous on request."

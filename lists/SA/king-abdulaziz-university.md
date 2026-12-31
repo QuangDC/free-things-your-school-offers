@@ -17,4 +17,4 @@ Details for each one are under its field below.
 
 ## Help with classes · 1
 
-- **[Academic writing consultation and proofreading](https://kau.edu.sa/en/announcement/consultation-proofreading-services)**: The Academic Writing Center offers free English consultation and proofreading for essays, theses, assignments and research papers. Help is given in English only. *For: Students (essays, theses, PhD and MA research).* Checked 2026-12-31 ✅ 🤖
+- **[Academic writing consultation and proofreading](https://kau.edu.sa/en/announcement/consultation-proofreading-services)**: The Academic Writing Center offers free English consultation and proofreading for essays, theses, assignments and research papers. English only; up to 2,000 words; 30 or 60 minute sessions. Announcement runs 1 Nov 2026 to 7 Jan 2027. *For: Students (essays, theses, PhD and MA research).* Checked 2026-12-31 ✅ 🤖

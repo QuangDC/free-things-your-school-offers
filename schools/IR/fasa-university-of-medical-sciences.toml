@@ -5,9 +5,9 @@ website = "http://www.fums.ac.ir/"
 [[offers]]
 name = "Scientific databases via Digital Library Portal"
 category = "library"
-summary = "Free access to international scientific databases, research articles and reference data."
-who = "Students, faculty members and researchers"
-how = "Access through the Digital Library Portal of Fasa University of Medical Sciences."
+summary = "The university home page announces free access to scientific databases."
+who = "Not stated on the page"
+how = "See the Digital Library link on the university website."
 source = "https://en.fums.ac.ir"
 checked = 2026-12-31
 found_by = "script"
