@@ -51,3 +51,13 @@ limits = "Windows only; accessible only to Engineering students"
 source = "https://www.uregina.ca/is/software-downloads.html"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Counselling (Student Mental Health)"
+category = "health"
+summary = "Brief, goal-directed mental health therapy offered in person at the Student Wellness Centre or via Zoom for Healthcare."
+who = "Registered University of Regina students"
+limits = "Must be physically located in Saskatchewan; no therapy by phone, text, or email; Saskatoon satellite campus has no in-person appointments."
+source = "https://www.uregina.ca/student-mental-health/"
+checked = 2027-01-01
+found_by = "script"

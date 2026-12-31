@@ -50,3 +50,13 @@ limits = "Short-term counselling."
 source = "https://www.raritanval.edu/student-experience/support/counseling/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "The New York Times"
+category = "news"
+summary = "Free digital access to The New York Times, including the mobile app and digital archive back to 1851."
+who = "Raritan Valley Community College students"
+how = "Sign up using your RVCC email address; instructions are at raritanval.libanswers.com/faq/298496."
+source = "https://library.raritanval.edu/blogs/newsletter"
+checked = 2027-01-01
+found_by = "script"

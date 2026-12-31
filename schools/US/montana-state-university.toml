@@ -44,3 +44,13 @@ limits = "Short-term; longer care is referred to community providers."
 source = "https://www.montana.edu/wellness/services.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Microsoft Office 365 listed among Montana State University student IT resources."
+who = "Montana State University students"
+how = "Access via the MSU student resources portal."
+source = "https://www.montana.edu/students/"
+checked = 2027-01-01
+found_by = "script"

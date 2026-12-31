@@ -20,3 +20,22 @@ how = "Sign up on Coursera with your Gustavus email username and a separate pass
 source = "https://career.gustavus.edu/experiences/coursera-guided-projects/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Canva Pro"
+category = "software"
+summary = "Free access to Canva Pro for designing graphics and print materials."
+who = "Gustavus Adolphus College students"
+source = "https://gustavus.edu/about/administrative-offices/print-and-mail/printing-print-and-mail"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Light therapy lamp and book loans"
+category = "health"
+summary = "Free lending library of seasonal affective disorder (SAD) light therapy lamps and books at the Counseling Center."
+who = "Gustavus Adolphus College students"
+how = "Contact the Counseling Center front desk (Johnson Student Union 204) to check items out."
+source = "https://gustavus.edu/about/administrative-offices/counseling-center"
+checked = 2027-01-01
+found_by = "script"

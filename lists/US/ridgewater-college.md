@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Ridgewater College
 
-**5 offers** · [School website](https://ridgewater.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/ridgewater-college.toml)
+**6 offers** · [School website](https://ridgewater.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/ridgewater-college.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -27,6 +27,7 @@ Details for each one are under its field below.
 
 - **[Campus meal on Tuesdays and Wednesdays](https://ridgewater.edu/student-services-activities/basic-needs/food/)**: Free meal offered by Campus Ministry to students during the semester. Tuesdays and Wednesdays, 11:00 am to 2:00 pm, during the semester. Go to the Campus Ministry Center across from the Willmar campus during meal hours. *For: Ridgewater students.* Checked 2026-12-31 ✅ 🤖
 
-## Health, counselling and gym · 1
+## Health, counselling and gym · 2
 
+- **[FitOn Pro](https://ridgewater.edu/student-services-activities/student-health-counseling/health-resources/)**: Free Pro membership to the FitOn fitness and wellness app with workouts, personalized meal plans, and mindfulness classes. Each membership lasts through July 31 and must be renewed each school year. Sign up via the Student Life online form. *For: Ridgewater College students.* Checked 2027-01-01 ✅ 🤖
 - **[Mental health counselling](https://ridgewater.edu/student-services-activities/student-health-counseling/personal-counseling/)**: Free, confidential mental health support for students, booked by phone or through an online form. *For: Ridgewater students.* Checked 2026-12-31 ✅ 🤖

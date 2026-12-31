@@ -11,3 +11,35 @@ how = "Visit a campus Student Success Center, book a Teams session, or use Tutor
 source = "https://northgatech.edu/student-resources/student-success-centers/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Printing (10 pages/day)"
+category = "printing"
+summary = "Black-and-white library laser printing with the first 10 pages free each day."
+who = "NGTC students"
+how = "Print using the black-and-white laser printer in the library."
+limits = "Clarkesville Library; first 10 B&W pages per day free, $0.05 per page thereafter."
+source = "https://libguides.northgatech.edu/c.php?g=699848&p=4964398"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Interlibrary loan"
+category = "library"
+summary = "Request physical loans or electronic copies from other libraries through NGTC interlibrary loan."
+who = "Current NGTC students, faculty, and staff"
+how = "Submit an interlibrary loan request through the NGTC library."
+limits = "Almost always free; you are asked before any fee is charged."
+source = "https://libguides.northgatech.edu/c.php?g=699848&p=4964398"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Uwill"
+category = "health"
+summary = "24/7/365 online teletherapy, mental health crisis line, and wellness programming via web and mobile app."
+who = "NGTC students"
+how = "Register and log in to Uwill with your NGTC student email to schedule teletherapy."
+source = "https://northgatech.edu/student-resources/counseling-services/"
+checked = 2027-01-01
+found_by = "script"

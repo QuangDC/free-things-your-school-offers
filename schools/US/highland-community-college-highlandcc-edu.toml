@@ -34,3 +34,12 @@ limits = "Only the Highland, Atchison and Baileyville campuses; high school grad
 source = "https://www.highlandcc.edu/studentlife/student-resources/health-counseling/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Free academic peer tutoring for help with assignments, concepts, and study support."
+who = "Highland Community College students"
+source = "https://www.highlandcc.edu/studentlife/tutoring/"
+checked = 2027-01-01
+found_by = "script"

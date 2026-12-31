@@ -61,3 +61,13 @@ who = "University of Auckland students"
 source = "https://www.auckland.ac.nz/en/students/digital-tools-support/software-storage/software-applications-students.html"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "OneDrive"
+category = "storage"
+summary = "Free Microsoft OneDrive cloud file storage."
+who = "University of Auckland students"
+how = "Install and access using your University of Auckland account."
+source = "https://www.auckland.ac.nz/en/students/digital-tools-support/software-storage/onedrive.html"
+checked = 2027-01-01
+found_by = "script"

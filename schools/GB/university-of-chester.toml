@@ -69,3 +69,24 @@ how = "Sign in with your university login."
 source = "https://chester.ac.uk/about/news/articles/free-services-for-all-students/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Counselling (Student Assistance Programme)"
+category = "health"
+summary = "Therapy sessions plus access to legal advisers, medical professionals, and an interpreter language line."
+who = "All University of Chester students"
+how = "Access through the university's Student Assistance Programme."
+limits = "Up to six counselling sessions per issue, per academic year."
+source = "https://www.chester.ac.uk/student-life/student-support/wellbeing-and-mental-health/"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Wisdom app"
+category = "health"
+summary = "Live Chat support with counsellors plus wellbeing trackers and mini health checks."
+who = "All current University of Chester students"
+how = "Use the Live Chat feature on the Wisdom app when a counsellor is online."
+source = "https://www.chester.ac.uk/student-life/student-support/wellbeing-and-mental-health/"
+checked = 2027-01-01
+found_by = "script"

@@ -11,3 +11,34 @@ how = "Check one out at the Library Services Desk."
 source = "https://library.schreiner.edu/about/libtech"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Over-the-counter medications"
+category = "health"
+summary = "Free over-the-counter medications at the Schreiner Clinic (prescription meds are purchased at local pharmacies; tests are billed to insurance)."
+who = "Schreiner University students, faculty, staff, and dependents"
+how = "Visit the Schreiner Clinic."
+limits = "Prescription medications are not free; lab tests (strep, flu, etc.) are billed to insurance."
+source = "https://schreiner.edu/campus-life/campus-services/health-services/"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "TimelyCare"
+category = "health"
+summary = "Free 24/7 virtual mental health and wellness platform connecting students with licensed providers and certified health coaches."
+who = "Schreiner University students"
+how = "Use the TimelyCare app on your phone."
+limits = "6 counseling sessions per academic year (reset each August); unlimited health coaching and TalkNow; no insurance required."
+source = "https://schreiner.edu/campus-life/campus-services/health-services/"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Required course materials"
+category = "library"
+summary = "Students receive all required course materials from day one at no additional cost."
+who = "Schreiner University students"
+source = "https://schreiner.edu/campus-life/sport-competitive-programs/"
+checked = 2027-01-01
+found_by = "script"

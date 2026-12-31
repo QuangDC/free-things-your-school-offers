@@ -3,9 +3,9 @@
 
 **Good for:** Textbooks, articles and databases you would otherwise pay for.
 
-294 offers · 275 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+298 offers · 279 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
-## United States · 82 schools
+## United States · 86 schools
 
 - **Albert Einstein College of Medicine**: [Interlibrary loan](https://library.einsteinmed.edu/FAQs) 🤖
 - **Albright College**: [Interlibrary Loan](https://library.albright.edu/interlibraryloan) 🤖
@@ -49,6 +49,7 @@
 - **Longwood University**: [Interlibrary loan](https://libguides.longwood.edu/home/interlibraryloan) 🤖
 - **Madonna University**: [Interlibrary loan](https://library.madonna.edu/interlibraryloan) 🤖
 - **Mendocino College**: [Textbook lending library](https://www.mendocino.edu/support-services/services/basic-needs) 🤖
+- **Metropolitan Community College (NE)**: [Interlibrary loan](https://www.mccneb.edu/student-resources/library-research/requesting-library-materials) 🤖
 - **Missouri University of Science and Technology**: [Online course textbooks](https://libguides.mst.edu/studentservices/coursereserves) 🤖
 - **Missouri Valley University**: [Interlibrary loan](https://www.moval.edu/library/interlibrary-loans/) 🤖
 - **Morehead State University**: [University Press of Kentucky backlist e-books](https://www.moreheadstate.edu/academics/academic-affairs/instructional-design-online-learning/resources-software-research-tools) 🤖
@@ -56,6 +57,7 @@
 - **New York Medical College**: [Article Galaxy Scholar article delivery](https://guides.library.nymc.edu/blogs/fyi) 🤖
 - **North Carolina Agricultural and Technical State University**: [Interlibrary loan at Bluford Library](https://www.ncat.edu/library/services/index.php)
 - **North Central University**: [Textbook eBooks](https://libguides.northcentral.edu/c.php?g=1300106) 🤖
+- **North Georgia Technical College**: [Interlibrary loan](https://libguides.northgatech.edu/c.php?g=699848&p=4964398) 🤖
 - **North Iowa Area Community College**: [Interlibrary loan](https://www.niacc.edu/student-life/library/library-policies/) 🤖
 - **North Shore Community College**: [Learning Ally](https://www.northshore.edu/support/accessibility/assistive-labs.html) 🤖
 - **Northampton Community College**: [Library book delivery](https://www.northampton.edu/student-experience-and-support/library/library-to-go.html) 🤖
@@ -73,6 +75,7 @@
 - **Saint Francis University**: [Interlibrary loan](https://libguides.francis.edu/c.php?g=1131657&p=8261090) 🤖
 - **Sam Houston State University**: [TexShare Card](https://www.shsu.edu/academics/library/services/undergraduate-student-services) 🤖
 - **Samuel Merritt University**: [Interlibrary loan delivery](https://www.samuelmerritt.edu/library/site-and-remote-access) 🤖
+- **Schreiner University**: [Required course materials](https://schreiner.edu/campus-life/sport-competitive-programs/) 🤖
 - **Southeastern Oklahoma State University**: [Interlibrary loan](https://www.se.edu/library/library-faqs/) 🤖
 - **Southern Arkansas University Tech**: [Interlibrary loan](https://www.sautech.edu/rocket-success-center) 🤖
 - **Southern Wesleyan University**: [Interlibrary loan (articles)](https://www.swu.edu/academics/library/interlibrary-loan/) 🤖
@@ -89,6 +92,7 @@
 - **Western New Mexico University**: [Interlibrary loan](https://millerlibrary.wnmu.edu/interlibrary-loan/) 🤖
 - **Wilkes University**: [Textbooks (Colonels are Covered)](https://www.wilkes.edu/academics/technology-teaching-learning/policies-procedures.aspx) 🤖
 - **William Woods University**: [Interlibrary loan](https://library.williamwoods.edu/interlibrary-loan) 🤖
+- **Woodbury University**: [Interlibrary loan](https://library.woodbury.edu/loan) 🤖
 
 ## Australia · 2 schools
 

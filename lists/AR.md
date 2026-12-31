@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Argentina
 
-**33 offers · 21 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**37 offers · 21 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
@@ -11,15 +11,15 @@ Press a school to see what it offers, sorted by field of study.
 - **[Universidad Católica de Santa Fe](AR/universidad-catolica-de-santa-fe.md)** · 1 offer
 - **[Universidad de Flores - Buenos Aires](AR/universidad-de-flores-buenos-aires.md)** · 3 offers
 - **[Universidad Juan Agustín Maza](AR/universidad-juan-agustin-maza.md)** · 1 offer
-- **[Universidad Nacional de Avellaneda](AR/universidad-nacional-de-avellaneda.md)** · 2 offers
+- **[Universidad Nacional de Avellaneda](AR/universidad-nacional-de-avellaneda.md)** · 3 offers
 - **[Universidad Nacional de Catamarca](AR/universidad-nacional-de-catamarca.md)** · 1 offer
-- **[Universidad Nacional de Cuyo](AR/universidad-nacional-de-cuyo.md)** · 1 offer, 1 software and subscriptions
+- **[Universidad Nacional de Cuyo](AR/universidad-nacional-de-cuyo.md)** · 3 offers, 1 software and subscriptions
 - **[Universidad Nacional de Córdoba](AR/universidad-nacional-de-cordoba.md)** · 1 offer
 - **[Universidad Nacional de General Sarmiento](AR/universidad-nacional-de-general-sarmiento.md)** · 2 offers
 - **[Universidad Nacional de La Plata](AR/universidad-nacional-de-la-plata.md)** · 3 offers
 - **[Universidad Nacional de Mar del Plata](AR/universidad-nacional-de-mar-del-plata.md)** · 1 offer
 - **[Universidad Nacional de Misiones](AR/universidad-nacional-de-misiones.md)** · 1 offer
-- **[Universidad Nacional de Río Cuarto](AR/universidad-nacional-de-rio-cuarto.md)** · 1 offer
+- **[Universidad Nacional de Río Cuarto](AR/universidad-nacional-de-rio-cuarto.md)** · 2 offers
 - **[Universidad Nacional de Río Negro](AR/universidad-nacional-de-rio-negro.md)** · 4 offers
 - **[Universidad Nacional de Salta](AR/universidad-nacional-de-salta.md)** · 1 offer
 - **[Universidad Nacional de San Luis](AR/universidad-nacional-de-san-luis.md)** · 1 offer

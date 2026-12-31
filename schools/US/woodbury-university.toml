@@ -32,3 +32,14 @@ limits = "Foundational courses only."
 source = "https://woodbury.edu/news/aws-cloud-computing-curriculum-comes-to-woodbury/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Interlibrary loan"
+category = "library"
+summary = "Borrow books, articles, and videos from other libraries with postage paid by Woodbury Library."
+who = "Woodbury University library borrowers"
+how = "Submit an interlibrary loan request through the library."
+limits = "Up to 10 requests/week; no textbooks or entire journal issues; lender fees (if any) require prior approval; 2-3 weeks typical loan."
+source = "https://library.woodbury.edu/loan"
+checked = 2027-01-01
+found_by = "script"

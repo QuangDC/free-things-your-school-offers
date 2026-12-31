@@ -42,3 +42,14 @@ how = "Get access keys and download packages from the MyCentury page"
 source = "https://www.century.edu/support-services/campus-technology-resources/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Outdoor and recreation equipment loans"
+category = "other"
+summary = "Free loans of outdoor camping/fishing/paddling gear (5-day term), athletic equipment and backyard games (24-hour term), and board/card games."
+who = "Century College students, staff, and faculty"
+how = "Check out with your student ID at The Connection; call 651-444-2180 or email studentlife@century.edu."
+limits = "5-day (outdoor) or 24-hour (athletic/games) term; $5/day late fee; after 1 week overdue, full item cost is charged and account held."
+source = "https://www.century.edu/campus-life/student-life/connection/"
+checked = 2027-01-01
+found_by = "script"

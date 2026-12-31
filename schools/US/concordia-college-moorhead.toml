@@ -71,3 +71,25 @@ limits = "Cannot be installed on Chromebooks"
 source = "https://www.concordiacollege.edu/its"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Printing (grayscale)"
+category = "printing"
+summary = "Free grayscale printing via PaperCut in many campus locations, including all residence halls."
+who = "Concordia College students"
+how = "Print via PaperCut; get setup instructions on CobberNet or call ITS at 218-299-3375."
+limits = "Grayscale only; color printing is available in the library and Parke Student Leadership Center."
+source = "https://www.concordiacollege.edu/directories/offices-departments-directory/information-technology-services/"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free counseling services by qualified mental health professionals and graduate student interns."
+who = "All Concordia College students"
+how = "Visit Counseling Services in Old Main 109A or call 299-3514."
+limits = "Office hours weekdays 8 a.m. to 5 p.m."
+source = "https://www.concordiacollege.edu/directories/offices-departments-directory/center-for-holistic-health-chh/counseling-services/"
+checked = 2027-01-01
+found_by = "script"

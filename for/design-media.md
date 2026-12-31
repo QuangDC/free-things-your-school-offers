@@ -3,7 +3,7 @@
 
 **Good for:** Editing photos and video, drawing screens, filming, building a portfolio.
 
-331 offers · 275 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+332 offers · 276 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -19,7 +19,7 @@
 - [Lumion Student](https://lumion.com/product/students): Turn 3D building models into images and video. Same tools as Lumion Pro.
 - [Axure RP for students](https://www.axure.com/edu): Make clickable prototypes of apps and websites.
 
-## United States · 198 schools
+## United States · 199 schools
 
 - **Alamo Colleges District**: [3 for Free museum admission](https://www.alamo.edu/3forfree)
 - **Albert Einstein College of Medicine**: [Adobe Creative Cloud](https://it.einsteinmed.edu/about/) 🤖
@@ -75,6 +75,7 @@
 - **Georgetown University**: [Camera and equipment loans](https://library.georgetown.edu:443/equipment) 🤖
 - **Georgia College & State University**: [Adobe Express](https://www.gcsu.edu/technology/student-technology-resources) 🤖
 - **Georgia Gwinnett College**: [Adobe Express](https://itservices.ggc.edu/adobe-express/) 🤖
+- **Gustavus Adolphus College**: [Canva Pro](https://gustavus.edu/about/administrative-offices/print-and-mail/printing-print-and-mail) 🤖
 - **Hobart and William Smith Colleges**: [Adobe Creative Cloud](https://hws.teamdynamix.com/TDClient/1889/Portal/Requests/ServiceCatalog/Category/10785/Software) 🤖
 - **Houston Community College**: [Software (Microsoft, Adobe and more)](https://www.hccs.edu/paying-for-college/financial-aid--scholarships/grants/emergency-help/) 🤖
 - **Howard University**: [Free software bundle](https://technology.howard.edu/articles/unlock-your-free-tech-tools-today)

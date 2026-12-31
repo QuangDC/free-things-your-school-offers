@@ -29,3 +29,12 @@ how = "Sign in to the Microsoft 365 portal with your Bond Student IT Account, ap
 limits = "Up to 5 personal devices."
 source = "https://bond.edu.au/current-students/services-support/computing-support"
 checked = 2026-12-30
+
+[[offers]]
+name = "Academic Skills Centre"
+category = "learning"
+summary = "Free one-on-one personalised help with assignment organisation, study strategies, academic writing, referencing, maths, statistics, and Excel."
+who = "Bond University students"
+source = "https://bond.edu.au/current-students/study-information/academic-integrity/academic-misconduct-and-how-to-avoid-it"
+checked = 2027-01-01
+found_by = "script"

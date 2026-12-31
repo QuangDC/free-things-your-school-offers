@@ -22,3 +22,13 @@ how = "Sign in to Kaplan through Handshake with your H-SC login, choosing Sign i
 source = "https://www.hsc.edu/news-index/kaplan-partnership"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free, confidential individual counseling and group opportunities, plus immediate crisis walk-in support during business hours."
+who = "Currently enrolled Hampden-Sydney College students"
+how = "Schedule an appointment with Counseling Services (200 College Road)."
+source = "https://www.hsc.edu/student-well-being/counseling/counseling-appointment"
+checked = 2027-01-01
+found_by = "script"

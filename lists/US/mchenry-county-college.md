@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # McHenry County College
 
-**4 offers** · [School website](https://www.mchenry.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/mchenry-county-college.toml)
+**5 offers** · [School website](https://www.mchenry.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/mchenry-county-college.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -22,6 +22,10 @@ Details for each one are under its field below.
 ## Laptops and equipment to borrow · 1
 
 - **[Laptops for students](https://libguides.mchenry.edu/techloan/laptop)**: Laptops provided by the school. Limited, first come first served, for one semester; must be enrolled; $500 fee if not returned. Go to the Library desk with a library card or photo ID and your student email login. *For: Students.* Checked 2026-12-30 ❔ 🤖
+
+## Printing · 1
+
+- **[Printing (25 pages/day)](https://libguides.mchenry.edu/library-cards)**: Free black-and-white printing (plus color copier and scanner) in the library up to 25 pages per day. Limited to 25 printed pages per day. Use the printers in the Learning Commons with your MCC login (no library card needed). *For: MCC students and employees.* Checked 2027-01-01 ❔ 🤖
 
 ## Health, counselling and gym · 1
 

@@ -11,3 +11,14 @@ how = "Visit Block 13, Student Welfare Wing"
 source = "https://www.lpu.in/campus-life/art-and-culture.php"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "OPD medical consultation"
+category = "health"
+summary = "No-charge outpatient (OPD) medical consultation at the university health centre."
+who = "Lovely Professional University students and patients"
+how = "Visit the campus health centre OPD."
+limits = "Patients must pay for medicines and recommended tests."
+source = "https://www.lpu.in/student-services/healthcare.php"
+checked = 2027-01-01
+found_by = "script"

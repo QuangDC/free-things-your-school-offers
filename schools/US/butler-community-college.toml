@@ -28,3 +28,56 @@ who = "Students."
 source = "https://www.butlercc.edu/student-experience/student-services/health-counseling/togetherall"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "College Health Services"
+category = "health"
+summary = "Free office visits, blood pressure checks, STD testing and treatment, and pregnancy tests for students."
+who = "Butler Community College students"
+how = "Visit College Health Services."
+limits = "Staff pay $20 for office visits; students pay for other care (e.g. immunizations, medications, exams) at student-friendly rates."
+source = "https://www.butlercc.edu/student-experience/student-services/health-counseling"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free, confidential mental health counseling sessions, brief single-session consultations, and crisis intervention appointments."
+who = "Butler Community College students"
+how = "Call during office hours, email counseling@butlercc.edu, or walk in."
+source = "https://www.butlercc.edu/student-experience/student-services/health-counseling"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "QPR suicide prevention training"
+category = "health"
+summary = "Free 1-hour Question, Persuade, Refer (QPR) suicide prevention training on recognizing and responding to warning signs."
+who = "Any Butler Community College student, staff, department, or group"
+how = "Contact Alison Trammell at atrammell2@butlercc.edu to request training."
+source = "https://www.butlercc.edu/student-experience/student-services/health-counseling"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Victim advocate services"
+category = "health"
+summary = "Free, confidential support counseling and crisis intervention for survivors of sexual assault, intimate partner violence, stalking, and human trafficking."
+who = "Butler Community College students, faculty, and staff"
+how = "Contact Butler's campus victim advocate."
+limits = "Available during the fall and spring semesters."
+source = "https://www.butlercc.edu/student-experience/student-services/health-counseling"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "NoodleTools"
+category = "software"
+summary = "Citation manager software to help students format and organize research citations."
+who = "Current Butler Community College students enrolled in at least one class"
+how = "Access through the Butler Community College Libraries & Archives page."
+limits = "Must be currently enrolled in at least one class."
+source = "https://www.butlercc.edu/academics/libraries-archives"
+checked = 2027-01-01
+found_by = "script"

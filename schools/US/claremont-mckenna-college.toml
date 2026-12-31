@@ -84,3 +84,33 @@ limits = "Microsoft 365 licenses cover up to five PCs or Macs, plus tablets and 
 source = "https://its.cmc.edu/guides/install-office.html"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Monsour Counseling and Psychological Services (MCAPS)"
+category = "health"
+summary = "Counseling and psychological services through The Claremont Colleges' MCAPS regardless of insurance status."
+who = "All Claremont McKenna College students"
+source = "https://www.cmc.edu/student-life/health-and-wellbeing/health-insurance/health-insurance-faq"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Student Health Services (SHS) appointments"
+category = "health"
+summary = "Advance-scheduled medical appointments at The Claremont Colleges' Student Health Services regardless of insurance status."
+who = "All Claremont McKenna College students"
+how = "Schedule appointments in advance with SHS."
+limits = "Fees may be charged for services depending on the type of treatment."
+source = "https://www.cmc.edu/student-life/health-and-wellbeing/health-insurance/health-insurance-faq"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "HIV and pregnancy testing"
+category = "health"
+summary = "Free HIV and pregnancy testing and education at Health Education Outreach (330 E. 8th St., Telephone Building)."
+who = "Claremont Colleges students"
+how = "Visit Health Education Outreach at 330 E. 8th St. (Telephone Building)."
+source = "https://www.cmc.edu/student-life/health-and-wellbeing/community-resources"
+checked = 2027-01-01
+found_by = "script"

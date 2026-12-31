@@ -33,3 +33,12 @@ limits = "Free rides end when a student graduates or is no longer actively enrol
 source = "https://valenciacollege.edu/lynx"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Counselling (BayCare Student Assistance Program)"
+category = "health"
+summary = "Comprehensive support services and access to free mental health counseling."
+who = "Valencia College students"
+source = "https://valenciacollege.edu/students/counseling/resources.php"
+checked = 2027-01-01
+found_by = "script"

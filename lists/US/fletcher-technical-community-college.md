@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Fletcher Technical Community College
 
-**3 offers** · [School website](https://www.fletcher.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/fletcher-technical-community-college.toml)
+**4 offers** · [School website](https://www.fletcher.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/fletcher-technical-community-college.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -16,3 +16,7 @@
 ## Help with classes · 1
 
 - **[Tutoring](https://www.fletcher.edu/student-services/tutoring)**: Free tutoring in person or online, including 24/7 Tutor.com. Book through ConexED, visit Room 128-D, or open Tutor.com in Canvas. *For: Students enrolled in Fletcher courses.* Checked 2026-12-30 ✅ 🤖
+
+## Health, counselling and gym · 1
+
+- **[Uwill](https://www.fletcher.edu/student-services/emergency-fund)**: Virtual mental health counseling sessions through Uwill. Up to 6 free virtual sessions. *For: Fletcher students.* Checked 2027-01-01 ✅ 🤖

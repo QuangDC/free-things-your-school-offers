@@ -12,3 +12,13 @@ limits = "Free for use on campus only."
 source = "https://www.khu.ac.kr/kor/user/contents/view.do?menuNo=200169"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Counselling (심리상담센터)"
+category = "health"
+summary = "Confidential individual counseling, psychological testing, group counseling, and programs by trained counselors."
+who = "Kyung Hee University enrolled students and students on leave of absence"
+how = "Contact the Student Counseling Center (심리상담센터)."
+source = "https://counsel.khu.ac.kr/counsel/user/contents/view.do?menuNo=14100005"
+checked = 2027-01-01
+found_by = "script"

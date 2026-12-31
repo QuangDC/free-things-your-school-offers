@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Flinders University
 
-**7 offers** · [School website](https://www.flinders.edu.au) · [All schools in Australia](../AU.md) · [Edit this school](../../schools/AU/flinders-university.toml)
+**8 offers** · [School website](https://www.flinders.edu.au) · [All schools in Australia](../AU.md) · [Edit this school](../../schools/AU/flinders-university.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -14,6 +14,10 @@ Details for each one are under its field below.
 ## Papers, notes and storage · 1
 
 - **[Microsoft 365](https://students.flinders.edu.au/support/computing)**: Microsoft Office apps such as Word, Excel and PowerPoint. Up to 5 PCs or Macs and 5 tablets; ends when you graduate. *For: Students.* Checked 2026-12-30 ❔ 🤖
+
+## Printing · 1
+
+- **[Printing (standalone Masters, PG & HDR)](https://students.flinders.edu.au/support/computing/it-on-campus)**: Free campus printing for postgraduate, HDR, and standalone Masters degree students. Students in combined Bachelor and Masters degrees do not receive free printing. For printing enquiries, contact Flinders IT Service Desk on 82012345 (option 3) or submit an IT help form. *For: Flinders Postgraduate, HDR, and standalone Masters students.* Checked 2027-01-01 ✅ 🤖
 
 ## Getting around · 2
 

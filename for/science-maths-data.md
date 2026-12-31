@@ -3,7 +3,7 @@
 
 **Good for:** Statistics, modelling, maps, chemistry drawings, thesis data.
 
-516 offers · 285 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+519 offers · 287 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -20,7 +20,7 @@
 - [PopSQL Premium](https://education.github.com/pack): Write and share database queries.
 - [Appfigures](https://education.github.com/pack): Statistics about apps in the app stores.
 
-## United States · 168 schools
+## United States · 169 schools
 
 - **American River College**: [Calculator and Chromebook loans](https://arc.losrios.edu/student-resources/library/about-the-library/computers-printing-scanning-and-wifi) 🤖
 - **Anne Arundel Community College**: [SASP textbook and calculator loans](https://www.aacc.edu/resources/student-success/) 🤖
@@ -30,6 +30,7 @@
 - **Bradley University**: [Qualtrics](https://www.bradley.edu/about/admin-offices/information-technology/it-service-desk/) 🤖, [MATLAB](https://www.bradley.edu/about/admin-offices/information-technology/it-service-desk/) 🤖
 - **Butte College**: [Veterans laptop and calculator loans](https://www.butte.edu/student-resources/support-programs/veterans-services/) 🤖
 - **Cabrillo College**: [Calculator loans](https://www.cabrillo.edu/learning-centers/) 🤖
+- **California Baptist University**: [IBM SPSS Statistics 29](https://calbaptist.edu/academics/library/) 🤖
 - **California State University, Long Beach**: [Student Virtual Lab](https://www.csulb.edu/academic-technology-services/academic-technology-resources-for-students), [Qualtrics](https://www.csulb.edu/academic-technology-services/campus-software/qualtrics-surveys) 🤖
 - **California State University, Northridge**: [MATLAB](https://www.csun.edu/it/software-services/software/all-software/matlab) 🤖
 - **California State University, Sacramento**: [Virtual computer lab](https://www.csus.edu/information-resources-technology/campus-tech-resources/student-tech-resources.html), [MATLAB](https://www.csus.edu/information-resources-technology/software-catalog/index.html) 🤖
@@ -143,7 +144,7 @@
 - **Sweet Briar College**: [JMP](https://www.sbc.edu/technology-services/resources/) 🤖
 - **The University of Arizona**: [ChemDraw](https://lib.arizona.edu/study/tech/software) 🤖, [MATLAB](https://lib.arizona.edu/study/tech/software) 🤖
 - **The University of Memphis**: [McWherter Library technology checkout](https://www.memphis.edu/libraries/technology/checkouttech.php)
-- **The University of New Mexico**: [MATLAB](https://it.unm.edu/get-software/download.html) 🤖
+- **The University of New Mexico**: [MATLAB](https://it.unm.edu/get-software/download.html) 🤖, [Qualtrics Research Core](https://qualtrics.unm.edu) 🤖
 - **The University of Texas at Dallas**: [MATLAB](https://oit.utdallas.edu/technologyinitiative/software/) 🤖, [Mathematica](https://oit.utdallas.edu/technologyinitiative/software/) 🤖, [JMP](https://oit.utdallas.edu/technologyinitiative/software/) 🤖
 - **The University of Texas at San Antonio**: [MATLAB and ChemDraw](https://www.utsa.edu/techsolutions/students/software/)
 - **The University of Utah**: [MATLAB](https://attheu.utah.edu/announcements/save-on-software-get-it-from-the-u-for-free-or-close-to-it/) 🤖
@@ -235,6 +236,10 @@
 ## Austria · 1 school
 
 - **University of Graz**: [IBM SPSS Statistics](https://it.uni-graz.at/en/it-services/working/software-for-students/) 🤖, [IBM SPSS Amos Graphics](https://it.uni-graz.at/en/it-services/working/software-for-students/) 🤖
+
+## Bahrain · 1 school
+
+- **University of Bahrain**: [MATLAB](https://www.uob.edu.bh/students/current-students/it-resources-ar/?lang=ar) 🤖
 
 ## Canada · 14 schools
 

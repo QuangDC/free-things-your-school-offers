@@ -70,3 +70,24 @@ how = "Log in with your NetID through the university's Wellness Portal."
 source = "https://experience.syracuse.edu/new-students/be-involved/digital-resources/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "24-hour crisis and urgent care line"
+category = "health"
+summary = "Free confidential 24/7 support for mental health crises, sexual assault or relationship violence, and urgent medical consultation."
+who = "Syracuse University students"
+how = "Call 315.443.8000 (Barnes Center at The Arch)."
+limits = "Routine consultations should wait until the next business day."
+source = "https://experience.syracuse.edu/bewell/mental-health/counseling/"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "VMock"
+category = "career"
+summary = "24/7 online resume review platform giving personalized, nearly instant resume feedback."
+who = "Syracuse University students"
+how = "Log in to VMock via the Syracuse University career services page."
+source = "https://www.syracuse.edu/campus-life/student-services/career-services/"
+checked = 2027-01-01
+found_by = "script"

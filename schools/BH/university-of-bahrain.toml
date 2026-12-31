@@ -21,3 +21,13 @@ how = "Use your university student email (StudentID@stu.uob.edu.bh)."
 source = "https://www.uob.edu.bh/students/current-students/uob-it-resources/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "MATLAB"
+category = "software"
+summary = "Free MATLAB (and Simulink) software download for students using their university email."
+who = "All University of Bahrain students"
+how = "Download using your university email account (StudentID@stu.uob.edu.bh)."
+source = "https://www.uob.edu.bh/students/current-students/it-resources-ar/?lang=ar"
+checked = 2027-01-01
+found_by = "script"

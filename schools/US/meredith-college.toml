@@ -31,3 +31,13 @@ how = "Use your Google education account"
 source = "https://www.meredith.edu/technology-services/campus-software/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Hygiene products (Campbell Corner)"
+category = "other"
+summary = "Free hygiene products provided to students through Campbell Corner."
+who = "Meredith College students"
+how = "Visit Campbell Corner."
+source = "https://infotogo.meredith.edu/home/"
+checked = 2027-01-01
+found_by = "script"

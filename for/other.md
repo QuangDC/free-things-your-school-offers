@@ -3,9 +3,9 @@
 
 **Good for:** Wi-Fi, laundry, child care and other things that fit nowhere else.
 
-581 offers · 437 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+592 offers · 445 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
-## United States · 165 schools
+## United States · 172 schools
 
 - **Abraham Baldwin Agricultural College**: [Intramural sports](https://studenthandbook.catalog.abac.edu/studentlife/recreation) 🤖, [Lake Baldwin fishing permit](https://studenthandbook.catalog.abac.edu/studentlife/recreation) 🤖
 - **Alamance Community College**: [OrbitNote](https://www.alamancecc.edu/campus-it/technology-tools.php) 🤖, [EquatIO](https://www.alamancecc.edu/campus-it/technology-tools.php) 🤖
@@ -24,6 +24,7 @@
 - **Black Hawk College**: [MS Office for BHC students](https://www.bhc.edu/academics/online-learning/online-learning-tech-requirements/) 🤖
 - **Bluefield State University**: [Exam proctoring](https://bluefieldstate.edu/student-affairs/counseling-advising-center/) 🤖
 - **Boston College**: [Windows 11 Education](https://www.bc.edu/content/bc-web/offices/its/support/software-hardware/os-mobile.html) 🤖
+- **Butler Community College**: [NoodleTools](https://www.butlercc.edu/academics/libraries-archives) 🤖
 - **Cabrillo College**: [Google Workspace](https://www.cabrillo.edu/computer-technology-center/student-technology-how-to-guide/) 🤖
 - **California State Polytechnic University, Pomona**: [Bentley Products](https://www.cpp.edu/it/software-list.shtml) 🤖, [Fusion](https://www.cpp.edu/it/software-list.shtml) 🤖
 - **California State University Stanislaus**: [VoiceThread](https://www.csustan.edu/oit/contact-support/licensed-software-tools) 🤖, [Zoom](https://www.csustan.edu/oit/zoom-support) 🤖
@@ -46,6 +47,7 @@
 - **Culver–Stockton College**: [Sled rentals](https://culver.edu/campus-life/wildcat-traditions/) 🤖
 - **CUNY Borough of Manhattan Community College**: [VoiceThread](https://www.bmcc.cuny.edu/academics/digitaleducation/student-support/software-for-students/) 🤖
 - **CUNY Kingsborough Community College**: [RefWorks](https://www.kbcc.cuny.edu/its/services.html) 🤖
+- **Cypress College**: [Personal and household care items](https://www.cypresscollege.edu/student-life/student-activities/food-bank/) 🤖
 - **Daemen University**: [ScreenPal](https://howdoi.daemen.edu/article-categories/software-apps/) 🤖
 - **Dawson Community College**: [Student loan repayment help](https://www.dawson.edu/cost-affordability/financial-aid.html/title/loan-counseling) 🤖
 - **Delaware County Community College**: [Google Workspace](https://www.dccc.edu/about-dccc/office-of-information-technology/college-account-lifecycle/) 🤖
@@ -53,6 +55,7 @@
 - **Dominican University**: [Kurzweil](https://www.dom.edu/student-support/sse/create-academic-plan) 🤖
 - **Earlham College**: [Computer help and virus removal](https://earlham.edu/information-technology-services/) 🤖
 - **Eckerd College**: [Computer support for students](https://www.eckerd.edu/its/) 🤖, [Seed Library](https://seeds.eckerd.edu/) 🤖
+- **El Camino College-Compton Center**: [Exam supplies (Scantrons, blue books, pencils)](https://www.compton.edu/library/student-services/supplies.aspx) 🤖
 - **Florida Polytechnic University**: [Property marking to deter theft (Operation Identification)](https://floridapoly.edu/studentlife/safety-security/) 🤖, [Women's self-defense class (S.A.F.E.)](https://floridapoly.edu/studentlife/safety-security/) 🤖
 - **Florida State University**: [Zoom](https://its.fsu.edu/help/it-support/students) 🤖, [Mplus](https://its.fsu.edu/services/it-professional-services/myfsuvlab) 🤖, [IRTPRO](https://its.fsu.edu/services/it-professional-services/myfsuvlab) 🤖, [Visual Studio Pro](https://its.fsu.edu/services/it-professional-services/myfsuvlab) 🤖
 - **Foothill College**: [Vet clinic for students' pets](https://www.foothill.edu/veterinary-technology/vet-tech-clinic.html) 🤖
@@ -78,10 +81,11 @@
 - **Louisiana State University**: [Zoom](https://itservice.lsu.edu/TDClient/30/Portal/Requests/ServiceCatalog?CategoryID=18) 🤖, [Lighthouse advocacy](https://www.lsu.edu/student-affairs/student-life/wellbeing/index.php) 🤖
 - **Macalester College**: [Zoom](https://www.macalester.edu/its/student-technology-checklist/) 🤖
 - **Manhattan Christian College**: [Computer diagnostics and repair labor](https://mccks.edu/campus-life/campus-facilities-safety-technology/technology-it-support/) 🤖
+- **Marshall University**: [Cameyo](https://www.marshall.edu/it/recommendations/) 🤖
 - **Martin Luther College**: [Google Workspace for Education (web-based)](https://help.mlc-wels.edu/books/it-services/page/mlc-student-owned-devices-policy) 🤖
 - **Massachusetts College of Art and Design**: [Google Workspace](https://massart.edu/academics/technology/services/) 🤖, [Zoom](https://massart.edu/academics/technology/services/) 🤖
 - **Mayo Clinic College of Medicine and Science**: [WellConnect financial consultation](https://college.mayo.edu/academics/academic-support-and-wellness/counseling-services/) 🤖
-- **Meredith College**: [Google Workspace](https://www.meredith.edu/technology-services/campus-software/) 🤖
+- **Meredith College**: [Google Workspace](https://www.meredith.edu/technology-services/campus-software/) 🤖, [Hygiene products (Campbell Corner)](https://infotogo.meredith.edu/home/) 🤖
 - **Methodist University**: [3DSSPP](https://www.methodist.edu/offices-services/its/laptops/) 🤖
 - **Metropolitan State College of Denver**: [Genio](https://www.msudenver.edu/access/current-students/technology-corner/) 🤖
 - **Mid Michigan College**: [Google Workspace](https://midmich.edu/services/tech/home) 🤖
@@ -102,6 +106,7 @@
 - **Park University**: [Sage 50](https://www.park.edu/current-students/information-technology-services/virtual-desktops-apps/) 🤖
 - **Pasadena City College**: [Windows 11 Education and Visual Studio](https://pasadena.edu/business-administrative-services/its/free-windows-for-students.php) 🤖, [AppStream 2.0](https://pasadena.edu/business-administrative-services/its/appstream.php) 🤖
 - **Pennsylvania State University**: [Google Workspace](http://it.psu.edu/students) 🤖
+- **Phillips Community College of the University of Arkansas**: [TRIO Student Support Services (SSS)](https://www.pccua.edu/student-support-services-trio/) 🤖
 - **Pima Community College**: [Google Workspace](https://pima.edu/student-resources/support-services/computing-resources/software-purchase.html) 🤖
 - **Pomona College**: [Free Room (clothing and dorm supplies)](https://www.pomona.edu/administration/sustainability/resources-programs/free-room) 🤖
 - **Randolph Community College**: [Palo Alto Networks virtual firewall](https://www.randolph.edu/academics/it-academy/pan-cybersecurity.aspx) 🤖
@@ -129,7 +134,7 @@
 - **Transylvania University**: [Google Workspace: Drive, Docs, Calendar, Sites](https://www.transy.edu/campus/technology-services/) 🤖
 - **Union County College**: [YMCA membership](https://www.ucc.edu/campus-life/college-life/campus-recreation-fitness/) 🤖
 - **United States Military Academy**: [Official transcripts at no cost](https://www.westpoint.edu/about/academy-leadership/office-of-the-dean/registrar) 🤖
-- **University of Alaska Southeast**: [Assistive text-to-speech software](https://uas.alaska.edu/dss/resources/assistive_technology.html) 🤖
+- **University of Alaska Southeast**: [Assistive text-to-speech software](https://uas.alaska.edu/dss/resources/assistive_technology.html) 🤖, [Foxit PDF Editor Pro](https://uas.alaska.edu/helpdesk/software/foxit.html) 🤖
 - **University of California, Irvine**: [AWS Credits Portal for cloud computing](https://www.oit.uci.edu/tag/aws/) 🤖
 - **University of California, Riverside**: [COMSOL](https://its.ucr.edu/blog/2024/09/20/student-technology-fee-offers-tech-tools-and-services-all-highlanders) 🤖
 - **University of Central Arkansas**: [ReadSpeaker text-to-speech software](https://uca.edu/oars/understanding-accessibility/assistive-technology/) 🤖
@@ -144,6 +149,7 @@
 - **University of Massachusetts Lowell**: [Multisim](https://www.uml.edu/it/software/) 🤖
 - **University of Missouri**: [Software Anywhere (online university software)](https://doit.missouri.edu/services/software/supported-software/) 🤖
 - **University of Missouri - Saint Louis**: [TritonApps](https://www.umsl.edu/technology/student-technology-guide/index.html) 🤖
+- **University of Montana**: [Audio and video studio (Studio 1)](https://www.umt.edu/library/tech-spaces/studios/default.php) 🤖
 - **University of Nebraska-Lincoln**: [Cortex XDR](https://huskertech.unl.edu/college-architecture-software-help-sheet/) 🤖
 - **University of Nevada, Las Vegas**: [Basic Needs Program, including graduation regalia](https://www.unlv.edu/students)
 - **University of North Carolina Wilmington**: [Percipio](https://www.uncw.edu/news/business-affairs/its/2026/09/cio-update) 🤖
@@ -169,6 +175,7 @@
 - **Washtenaw Community College**: [OneNote for current students](https://sites.wccnet.edu/succeed/disability/services/assistive-technology.php) 🤖
 - **Webb Institute**: [Yacht Club boat access](https://www.webb.edu/campus-life/athletics-and-recreation/sailing/) 🤖
 - **Whittier College**: [Symantec Endpoint Protection](https://www.whittier.edu/it/userguides) 🤖
+- **Williamsburg Technical College**: [BodyViz](https://www.wiltech.edu/current-students/mis-help-desk/support-bodyviz/) 🤖
 - **Yale University**: [Free laundry machines](https://college.yale.edu/welcome-yale-college/new-student-faqs)
 - **Yavapai College**: [Zoom](https://www.yc.edu/v6/information-technology-services/) 🤖
 - **York University**: [York Community Center](https://www.york.edu/student-life/) 🤖
@@ -229,7 +236,7 @@
 
 - **Universidad Católica de La Plata**: [Sports facilities (Campo de Deportes)](https://www.ucalp.edu.ar/la-universidad/depto-de-deportes/) 🤖
 - **Universidad de Flores - Buenos Aires**: [Club UFLO membership](https://www.uflouniversidad.edu.ar/clubuflo/) 🤖
-- **Universidad Nacional de Avellaneda**: [Sport and recreation (Deportes y Recreación)](https://undav.edu.ar/secretarias/bienestar-universitario/deportes-recreacion) 🤖
+- **Universidad Nacional de Avellaneda**: [Sport and recreation (Deportes y Recreación)](https://undav.edu.ar/secretarias/bienestar-universitario/deportes-recreacion) 🤖, [Childcare playroom (Ludoteca)](https://undav.edu.ar/secretarias/bienestar-universitario/ludoteca) 🤖
 - **Universidad Nacional de General Sarmiento**: [Sports workshops (Talleres de Iniciación Deportiva)](https://www.ungs.edu.ar/bienestar/deportes/actividad-fisica-recreacion-y-deportes) 🤖
 - **Universidad Nacional de La Plata**: [Student housing (Albergue Universitario)](https://unlp.edu.ar/estudiantes/) 🤖
 - **Universidad Nacional de Mar del Plata**: [Gender violence support (violencia de género)](https://www.mdp.edu.ar/index.php/gestion/secretaria-de-bienestar/54-protocolo-de-actuacion-en-caso-de-violencia-de-genero-en-la-universidad) 🤖
@@ -486,8 +493,9 @@
 - **Radboud University**: [Student counsellor](https://www.ru.nl/en/students/wellbeing/student-support/counsellors) 🤖, [Student advisor](https://www.ru.nl/en/students/wellbeing/student-support/counsellors/student-advisor) 🤖, [Confidential advisor](https://www.ru.nl/en/students/wellbeing/student-support/counsellors/confidential-advisor) 🤖
 - **University of Twente**: [BMS Lab research facilities](https://www.utwente.nl/en/bmslab/facilities-equipment-and-software/) 🤖
 
-## New Zealand · 2 schools
+## New Zealand · 3 schools
 
+- **Massey University**: [Mendeley](https://www.massey.ac.nz/study/library/referencing-software-and-tools/compare-referencing-software/) 🤖
 - **Open Polytechnic**: [Helperbird assistive technology browser tool](https://www.openpolytechnic.ac.nz/current-students/open-polytechnic-online/assistive-technology-tools/) 🤖, [Financial wellbeing](https://www.openpolytechnic.ac.nz/current-students/wellbeing/free-health-and-wellbeing-services/) 🤖
 - **University of Auckland**: [Google Workspace](https://www.auckland.ac.nz/en/students/digital-tools-support/software-storage/software-applications-students.html) 🤖
 

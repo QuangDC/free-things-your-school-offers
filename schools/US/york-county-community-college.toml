@@ -22,3 +22,14 @@ how = "Access the online therapy sessions through the college's BetterMynd partn
 source = "https://virtual.yccc.edu/studentsuccesscommons/counseling"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Maine Trust for Local News"
+category = "news"
+summary = "One-year digital subscription to Portland Press Herald, Lewiston Sun Journal, Times Record, and CentralMaine.com."
+who = "All YCCC students and employees"
+how = "Use the link on the YCCC library welcome page or ask the library for help setting it up."
+limits = "One-year digital subscription (sponsored by Bangor Savings Bank)."
+source = "https://virtual.yccc.edu/library/Welcome"
+checked = 2027-01-01
+found_by = "script"

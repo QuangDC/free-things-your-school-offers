@@ -51,3 +51,22 @@ how = "Get it through MIT Information Systems and Technology (IS&T)."
 limits = "The overview page gives no per-product terms, so check each licence."
 source = "https://ist.mit.edu/start-students"
 checked = 2026-12-30
+
+[[offers]]
+name = "Let's Chat counselling consultations"
+category = "health"
+summary = "Free, confidential drop-in or virtual consultations with MIT Health clinicians."
+who = "MIT students"
+how = "Access through MIT Health Mental Health & Counseling services."
+source = "https://health.mit.edu/services/mental-health-counseling"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Togetherall"
+category = "health"
+summary = "24/7 anonymous peer support service for MIT students with trained undergraduate and graduate peers."
+who = "MIT students"
+source = "https://health.mit.edu/services/mental-health-counseling"
+checked = 2027-01-01
+found_by = "script"

@@ -1,9 +1,19 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Montana State University
 
-**4 offers** · [School website](https://www.montana.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/montana-state-university.toml)
+**5 offers** · [School website](https://www.montana.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/montana-state-university.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
+
+## Software and subscriptions · 1
+
+[Microsoft 365](https://www.montana.edu/students/)
+
+Details for each one are under its field below.
+
+## Papers, notes and storage · 1
+
+- **[Microsoft 365](https://www.montana.edu/students/)**: Free Microsoft Office 365 listed among Montana State University student IT resources. Access via the MSU student resources portal. *For: Montana State University students.* Checked 2027-01-01 ✅ 🤖
 
 ## Getting around · 1
 

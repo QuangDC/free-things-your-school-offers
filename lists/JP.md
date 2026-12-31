@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Japan
 
-**313 offers · 200 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**316 offers · 200 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
@@ -80,7 +80,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[Komazawa Women's University](JP/komazawa-women-s-university.md)** · 1 offer, 1 software and subscriptions
 - **[Kurashiki University of Science and the Arts](JP/kurashiki-university-of-science-and-the-arts.md)** · 1 offer
 - **[Kure National College of Technology](JP/kure-national-college-of-technology.md)** · 1 offer, 1 software and subscriptions
-- **[Kwansei Gakuin University](JP/kwansei-gakuin-university.md)** · 14 offers, 9 software and subscriptions
+- **[Kwansei Gakuin University](JP/kwansei-gakuin-university.md)** · 16 offers, 9 software and subscriptions
 - **[Kyoritsu Women's University](JP/kyoritsu-women-s-university.md)** · 4 offers, 2 software and subscriptions
 - **[Kyoto City University of Arts](JP/kyoto-city-university-of-arts.md)** · 1 offer
 - **[Kyoto College of Economics](JP/kyoto-college-of-economics.md)** · 1 offer
@@ -127,7 +127,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[Nippon Bunri University](JP/nippon-bunri-university.md)** · 1 offer
 - **[Oita University](JP/oita-university.md)** · 1 offer, 1 software and subscriptions
 - **[Okayama Healthcare Professional University](JP/okayama-healthcare-professional-university.md)** · 1 offer
-- **[Okayama University](JP/okayama-university.md)** · 2 offers, 2 software and subscriptions
+- **[Okayama University](JP/okayama-university.md)** · 3 offers, 2 software and subscriptions
 - **[Okinawa Christian University](JP/okinawa-christian-university.md)** · 1 offer
 - **[Osaka Gakuin University](JP/osaka-gakuin-university.md)** · 1 offer
 - **[Osaka Institute of Technology](JP/osaka-institute-of-technology.md)** · 1 offer

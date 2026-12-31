@@ -50,3 +50,25 @@ limits = "Installs on no more than three computers per download; only for Massey
 source = "https://www.massey.ac.nz/study/library/referencing-software-and-tools/download-and-use-endnote/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Mendeley"
+category = "software"
+summary = "Institutional Mendeley Reference Manager account with 100 GB cloud storage and sharing up to 100 people (vs 2 GB free public accounts)."
+who = "Massey University users (students and staff)"
+how = "Register via Massey's institutional subscription."
+limits = "No library support or training; storage drops to 2 GB after leaving Massey. AI features are paid."
+source = "https://www.massey.ac.nz/study/library/referencing-software-and-tools/compare-referencing-software/"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "TalkCampus"
+category = "health"
+summary = "Free 24/7 international peer-support and counselling platform in multiple languages for offshore students."
+who = "Massey University students residing outside New Zealand"
+how = "Sign in using your Massey email address, or select the off-shore option on the counselling request form."
+limits = "For offshore/overseas students who cannot use New Zealand-registered counsellors."
+source = "https://www.massey.ac.nz/student-life/services-and-support-for-students/counselling-services/counselling-support-services/"
+checked = 2027-01-01
+found_by = "script"

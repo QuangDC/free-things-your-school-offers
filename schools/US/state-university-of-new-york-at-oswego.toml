@@ -12,3 +12,12 @@ limits = "City routes need a paid SA sticker. Syracuse trips cost $2 each way."
 source = "https://ww1.oswego.edu/transportation"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft 365 For Education apps provided free under the Microsoft Campus Agreement."
+who = "Registered SUNY Oswego students, faculty, and staff"
+source = "https://oswego.teamdynamix.com/TDClient/277/Portal/KB/Search?SearchText=%2523software"
+checked = 2027-01-01
+found_by = "script"

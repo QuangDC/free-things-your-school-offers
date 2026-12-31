@@ -152,3 +152,24 @@ limits = "Up to 250 generative AI credits per user per month. Only while enrolle
 source = "https://ict.kwansei.ac.jp/guide/site_license/3215564/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Kyoto National Museum (京都国立博物館)"
+category = "culture"
+summary = "Free admission to the Heisei Chishinkan permanent gallery via the Campus Members program."
+who = "Kwansei Gakuin University students (including international students) and faculty/staff"
+how = "Show your student ID card at the Kyoto National Museum."
+limits = "Heisei Chishinkan permanent gallery only; special exhibitions are discounted."
+source = "https://www.kwansei.ac.jp/campuslife/student_merit.html"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "National Museum of Ethnology (国立民族学博物館)"
+category = "culture"
+summary = "Free admission to main and special exhibitions plus free research performances and film screenings."
+who = "Kwansei Gakuin University students (including international students) and faculty/staff"
+how = "Present your student ID card at the ticket counter."
+source = "https://www.kwansei.ac.jp/campuslife/student_merit.html"
+checked = 2027-01-01
+found_by = "script"

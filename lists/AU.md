@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Australia
 
-**315 offers · 42 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**317 offers · 42 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
@@ -11,13 +11,13 @@ Press a school to see what it offers, sorted by field of study.
 - **[Australian National University](AU/australian-national-university.md)** · 6 offers, 3 software and subscriptions
 - **[Avondale University](AU/avondale-university.md)** · 6 offers, 6 software and subscriptions
 - **[Bendigo TAFE](AU/bendigo-tafe.md)** · 4 offers, 1 software and subscriptions
-- **[Bond University](AU/bond-university.md)** · 3 offers, 2 software and subscriptions
+- **[Bond University](AU/bond-university.md)** · 4 offers, 2 software and subscriptions
 - **[Charles Darwin University](AU/charles-darwin-university.md)** · 8 offers, 2 software and subscriptions
 - **[Christian Heritage College, Brisbane, Australia](AU/christian-heritage-college-brisbane-australia.md)** · 3 offers
 - **[Crossway College](AU/crossway-college.md)** · 1 offer
 - **[Curtin University](AU/curtin-university.md)** · 12 offers, 7 software and subscriptions
 - **[Federation University Australia](AU/federation-university-australia.md)** · 6 offers, 2 software and subscriptions
-- **[Flinders University](AU/flinders-university.md)** · 7 offers, 1 software and subscriptions
+- **[Flinders University](AU/flinders-university.md)** · 8 offers, 1 software and subscriptions
 - **[Gordon TAFE](AU/gordon-tafe.md)** · 4 offers, 2 software and subscriptions
 - **[Holmesglen Institute](AU/holmesglen-institute.md)** · 3 offers, 1 software and subscriptions
 - **[Marcus Oldham College](AU/marcus-oldham-college.md)** · 2 offers

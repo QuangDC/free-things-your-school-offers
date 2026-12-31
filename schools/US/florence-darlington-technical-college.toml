@@ -33,3 +33,25 @@ limits = "Calculators and hotspots: one semester. Models: 3 weeks. Loss is charg
 source = "https://www.fdtc.edu/library/services/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Counselling (2 free sessions)"
+category = "health"
+summary = "Two free counseling sessions through Wellspring Psychology Group with priority scheduling for students."
+who = "Florence Darlington Technical College students"
+how = "Call Wellspring Psychology Group at (843) 536-1182 (ask for Ms. Liz Roseman) or (843) 536-1180 / 1181."
+limits = "Two sessions free of charge; appointment required (no walk-ins)."
+source = "https://www.fdtc.edu/personal-counseling/"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Food pantry (Stinger's Nest)"
+category = "food"
+summary = "Grab-and-go breakfast and lunch items, beverages, and personal hygiene products in Building 300, Room 308A."
+who = "Florence Darlington Technical College students"
+how = "Visit Building 300, Room 308A with your student ID (Mon–Thu, 8:00 a.m.–1:00 p.m.)."
+limits = "Student ID required; once daily and up to four items per visit."
+source = "https://www.fdtc.edu/campus-life/"
+checked = 2027-01-01
+found_by = "script"

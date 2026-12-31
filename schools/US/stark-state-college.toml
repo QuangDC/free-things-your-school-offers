@@ -19,3 +19,14 @@ who = "Stark State College students"
 source = "https://estudent.starkstate.edu/tech-support/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Individual and group counseling, psychoeducational programs, and intervention services in person (main campus or Akron), by Zoom, or by phone."
+who = "Registered Stark State College students"
+how = "Submit the online appointment request form on the Counseling Support Services page."
+limits = "Generally short-term (6 appointments), although longer-term services are available."
+source = "https://www.starkstate.edu/student-experience/campus-support-and-resources/counseling-support-services/request-appointment-form/"
+checked = 2027-01-01
+found_by = "script"

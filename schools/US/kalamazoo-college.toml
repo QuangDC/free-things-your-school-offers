@@ -21,3 +21,24 @@ how = "Log in at office.com with your long-form kzoo.edu email address."
 source = "https://is.kzoo.edu/personalcomputing/office-365/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Student Health Center medical visits"
+category = "health"
+summary = "Most medical visits at the Student Health and Counseling Center are free for students without requiring College Health Insurance."
+who = "All Kalamazoo College students"
+how = "Visit the Kalamazoo College Student Health and Counseling Center."
+limits = "Charges apply for in-house diagnostic tests, sports/employment exams, some immunizations, annual gynecology exams, and some medications/treatments."
+source = "https://healthcenter.kzoo.edu"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Health and self-care supplies"
+category = "health"
+summary = "Free waiting-room Self Care station stocked with sore throat kits, cough drops, band-aids, condoms, menstrual supplies, and mental health tools."
+who = "Kalamazoo College students"
+how = "Visit the Self Care station in the Student Health and Counseling Center waiting room."
+source = "https://healthcenter.kzoo.edu"
+checked = 2027-01-01
+found_by = "script"

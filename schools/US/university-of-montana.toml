@@ -42,3 +42,13 @@ limits = "Limited number of network licenses."
 source = "https://umt.teamdynamix.com/TDClient/2032/Portal/Requests/ServiceCatalog?CategoryID=8394"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Audio and video studio (Studio 1)"
+category = "other"
+summary = "Mansfield Library studio with One Button Studio and a Podcast/Video station for recording podcasts, lectures, livestreams, speeches, and auditions."
+who = "University of Montana patrons (including students)"
+how = "Reserve Studio 1 (Level One, Room 102) via the library website."
+source = "https://www.umt.edu/library/tech-spaces/studios/default.php"
+checked = 2027-01-01
+found_by = "script"

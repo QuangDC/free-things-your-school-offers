@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # South Korea
 
-**50 offers · 27 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**51 offers · 27 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
@@ -24,7 +24,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[Kangwon National University](KR/kangwon-national-university.md)** · 1 offer, 1 software and subscriptions
 - **[Kookje College](KR/kookje-college.md)** · 2 offers
 - **[Korea University](KR/korea-university.md)** · 1 offer
-- **[Kyung Hee University](KR/kyung-hee-university.md)** · 1 offer, 1 software and subscriptions
+- **[Kyung Hee University](KR/kyung-hee-university.md)** · 2 offers, 1 software and subscriptions
 - **[Seojeong University](KR/seojeong-university.md)** · 2 offers
 - **[Seoul National University](KR/seoul-national-university.md)** · 13 offers, 10 software and subscriptions
 - **[Songwon University](KR/songwon-university.md)** · 1 offer

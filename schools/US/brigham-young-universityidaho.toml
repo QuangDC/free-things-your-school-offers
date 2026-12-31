@@ -31,3 +31,12 @@ limits = "Some advanced tools and models have separate usage limits or monthly c
 source = "https://www.byui.edu/ai/tools/chatgpt"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Fitness classes"
+category = "health"
+summary = "Diverse range of free fitness classes from high-energy cardio sessions to calming yoga practices."
+who = "BYU-Idaho students"
+source = "https://www.byui.edu/student-activities/"
+checked = 2027-01-01
+found_by = "script"

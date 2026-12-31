@@ -58,3 +58,14 @@ how = "Use your Buccaneer email account."
 source = "https://library.atlanticcape.edu/TechnologyFacilities/Software"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Printing"
+category = "printing"
+summary = "Free library printing for current class assignments; color printing available by request at the Circulation Desk."
+who = "Current Atlantic Cape students (and faculty/staff for color)"
+how = "Print from library computers; for color, email the file to circdesk@atlanticcape.edu and ask at the Circulation Desk."
+limits = "Coursework only; print jobs must be sent from library computers (no wireless printing)."
+source = "https://library.atlanticcape.edu/TechnologyFacilities/Saving"
+checked = 2027-01-01
+found_by = "script"

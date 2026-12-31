@@ -22,3 +22,14 @@ how = "Visit a Learning and Tutoring Center"
 source = "https://www.mccneb.edu/student-resources/academic-support-and-tutoring/learning-and-tutoring-center"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Interlibrary loan"
+category = "library"
+summary = "Borrow books, articles, and DVDs from other U.S. libraries via Clio or WorldCat with fees paid by MCC."
+who = "MCC students and employees"
+how = "Submit requests through Clio or WorldCat using your MCC username and password."
+limits = "About 2 weeks delivery; ~4-week loan period set by lending library. Late returns may incur $1.00/day."
+source = "https://www.mccneb.edu/student-resources/library-research/requesting-library-materials"
+checked = 2027-01-01
+found_by = "script"

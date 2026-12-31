@@ -51,3 +51,14 @@ limits = "Tuesdays and Wednesdays, 11:00 am to 2:00 pm, during the semester."
 source = "https://ridgewater.edu/student-services-activities/basic-needs/food/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "FitOn Pro"
+category = "health"
+summary = "Free Pro membership to the FitOn fitness and wellness app with workouts, personalized meal plans, and mindfulness classes."
+who = "Ridgewater College students"
+how = "Sign up via the Student Life online form."
+limits = "Each membership lasts through July 31 and must be renewed each school year."
+source = "https://ridgewater.edu/student-services-activities/student-health-counseling/health-resources/"
+checked = 2027-01-01
+found_by = "script"

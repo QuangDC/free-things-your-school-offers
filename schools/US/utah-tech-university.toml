@@ -23,3 +23,22 @@ limits = "Only for current students."
 source = "https://help.utahtech.edu/kb/article/179-access-to-adobe-creative-cloud-software/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Booth Wellness Center"
+category = "health"
+summary = "Integrated medical and mental health clinic offering sick visits, wound care, testing, lab work, exams, and brief mental health services."
+who = "Currently enrolled Utah Tech University students"
+how = "Call 435-652-7755 or visit 1037 E. 100 S."
+source = "https://studentaffairs.utahtech.edu/student-support/"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Legal Clinic"
+category = "other"
+summary = "Free one-on-one instruction and assistance on a variety of legal topics."
+who = "Utah Tech University students"
+source = "https://studentaffairs.utahtech.edu/student-support/"
+checked = 2027-01-01
+found_by = "script"

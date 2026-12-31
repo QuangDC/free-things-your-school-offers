@@ -22,3 +22,13 @@ limits = "For students in need or with technology problems."
 source = "https://www.cccc.edu/support-success/library"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Printing"
+category = "printing"
+summary = "Free printing service available in the library."
+who = "CCCC students"
+how = "Use the library printer."
+source = "https://www.cccc.edu/support-success/library/library-services/computers-technology"
+checked = 2027-01-01
+found_by = "script"

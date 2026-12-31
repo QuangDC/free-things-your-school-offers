@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Royal College of Art
 
-**5 offers** · [School website](https://www.rca.ac.uk/) · [All schools in United Kingdom](../GB.md) · [Edit this school](../../schools/GB/royal-college-of-art.toml)
+**6 offers** · [School website](https://www.rca.ac.uk/) · [All schools in United Kingdom](../GB.md) · [Edit this school](../../schools/GB/royal-college-of-art.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -22,6 +22,10 @@ Details for each one are under its field below.
 ## Food · 1
 
 - **[Cost of Living Fund food vouchers](https://www.rca.ac.uk/study/the-rca-experience/living-costs/)**: Supermarket vouchers and other practical help for students in financial need, run with the RCA Students' Union. Not stated on the page. *For: RCA students in financial need.* Checked 2026-12-30 ✅
+
+## Health, counselling and gym · 1
+
+- **[Counselling](https://www.rca.ac.uk/study/the-rca-experience/student-wellbeing/)**: Confidential consultations and short-term counselling up to 6 sessions under BACP ethical codes. Short-term counselling, up to 6 sessions. *For: All Royal College of Art students.* Checked 2027-01-01 ✅ 🤖
 
 ## Everything else · 2
 

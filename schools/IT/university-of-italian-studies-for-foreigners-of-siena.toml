@@ -12,3 +12,22 @@ limits = "Exceptions are announced in advance; some requests may be paid with IF
 source = "https://www.unistrasi.it/1/109/299/Biblioteca_di_Ateneo.htm"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Counselling (Counseling psicologico)"
+category = "health"
+summary = "Free psychological counselling by appointment with a university psychologist for study method, anxiety, stress, and self-esteem."
+who = "University of Italian Studies for Foreigners of Siena students"
+how = "By appointment with the university psychologist/psychotherapist."
+source = "https://www.unistrasi.it/1/727/7641/Counseling_psicologico.htm"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Siena FC match tickets (Ingressi gratuiti)"
+category = "culture"
+summary = "Free entry to Siena FC football matches and student discounts under a university partnership."
+who = "University of Italian Studies for Foreigners of Siena students"
+source = "https://www.unistrasi.it/1/9/Avvisi.htm"
+checked = 2027-01-01
+found_by = "script"

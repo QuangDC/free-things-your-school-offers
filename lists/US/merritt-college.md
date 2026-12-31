@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Merritt College
 
-**5 offers** · [School website](https://merritt.edu/home) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/merritt-college.toml)
+**6 offers** · [School website](https://merritt.edu/home) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/merritt-college.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -12,6 +12,10 @@
 ## Help with classes · 1
 
 - **[Tutoring](https://merritt.edu/learning-center-tutoring)**: Tutoring outside class to help with your courses. You must be enrolled in the zero-unit course LRNRE 501. Enroll in the zero-unit course LRNRE 501, then drop in at L121 or join on Zoom, or book an appointment. *For: Students.* Checked 2026-12-30 ✅ 🤖
+
+## Printing · 1
+
+- **[Printing (20 pages)](https://merritt.edu/library)**: Free Wi-Fi printing for up to 20 pages at the Merritt College Library. Up to 20 pages. Email documents to peralta@goprint.cloud or contact ask@merritt.libanswers.com. *For: Registered Merritt College students.* Checked 2027-01-01 ✅ 🤖
 
 ## Food · 1
 

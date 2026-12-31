@@ -83,3 +83,13 @@ how = "Print at the Learning Commons during open building hours."
 source = "https://www.mctc.edu/academics/academic-services/library/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "E-ZStart introductory course"
+category = "learning"
+summary = "Free 3-hour introductory course guiding first-time adult students through the college process."
+who = "First-time adult students"
+limits = "3-hour introductory course."
+source = "https://www.mctc.edu/student-services/"
+checked = 2027-01-01
+found_by = "script"

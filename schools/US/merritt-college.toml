@@ -55,3 +55,14 @@ how = "Make a career counselor appointment (R-109) or use the online tools on th
 source = "https://merritt.edu/career-center"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Printing (20 pages)"
+category = "printing"
+summary = "Free Wi-Fi printing for up to 20 pages at the Merritt College Library."
+who = "Registered Merritt College students"
+how = "Email documents to peralta@goprint.cloud or contact ask@merritt.libanswers.com."
+limits = "Up to 20 pages."
+source = "https://merritt.edu/library"
+checked = 2027-01-01
+found_by = "script"

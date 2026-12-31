@@ -3,9 +3,9 @@
 
 **Good for:** Groceries and meals when money is short.
 
-478 offers · 456 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+480 offers · 458 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
-## United States · 343 schools
+## United States · 345 schools
 
 - **Abraham Baldwin Agricultural College**: [Food pantry](https://www.abac.edu/campus_life/pantry.html) 🤖
 - **Adelphi University**: [Food pantry](https://www.adelphi.edu/student-life/health-wellness-safety/) 🤖
@@ -98,6 +98,7 @@
 - **Feather River Community College District**: [Food pantry](https://www.frc.edu/student-success-programs/basic-needs/food-services-and-resources) 🤖
 - **Ferris State University**: [Food pantry](https://www.ferris.edu/student-life/deanofstudents/bulldog-pantry.htm) 🤖
 - **Flathead Valley Community College**: [Food pantry](https://www.fvcc.edu/student-services/health-wellness/food-pantry) 🤖
+- **Florence Darlington Technical College**: [Food pantry (Stinger's Nest)](https://www.fdtc.edu/campus-life/) 🤖
 - **Florida International University**: [Student Food Pantry](https://dasa.fiu.edu/all-departments/student-food-pantry/)
 - **Florida State College at Jacksonville**: [Food pantry](https://www.fscj.edu/saem/student-life/food-pantry) 🤖
 - **Fond du Lac Tribal and Community College**: [Food pantry](https://fdltcc.edu/student-support/basic-needs-resources/) 🤖
@@ -324,6 +325,7 @@
 - **University of Maryland, Baltimore County**: [Retriever Essentials food and care items](https://campuslife.umbc.edu/belonging/commuters/)
 - **University of Missouri-Kansas City**: [Kangaroo Pantry](https://www.umkc.edu/financial-wellness/resources/emergency-resources.php)
 - **University of Montana**: [Food pantry](https://www.umt.edu/asum/agencies/food-pantry/default.php) 🤖
+- **University of Nebraska at Omaha**: [Maverick Meals](https://www.unomaha.edu/student-life/spirit-tradition-signature-events/index.php) 🤖
 - **University of New Orleans**: [Food pantry](https://www.lsuneworleans.edu/privateerpantry) 🤖
 - **University of Pittsburgh at Johnstown**: [Food pantry](https://www.johnstown.pitt.edu/student-life/living/student-food-pantry) 🤖
 - **University of Rio Grande and Rio Grande Community College**: [Food pantry](https://www.rio.edu/campus-life/redzone/grab-and-go) 🤖

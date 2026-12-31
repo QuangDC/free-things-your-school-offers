@@ -78,3 +78,23 @@ who = "Faculty, staff, and students"
 source = "https://www.marshall.edu/it/software"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Microsoft 365 including Outlook, Teams, Word, Excel, PowerPoint, OneNote, OneDrive (1 TB storage), SharePoint, and Exchange email."
+who = "Marshall University students, faculty, and staff"
+how = "Log in with your Marshall University credentials."
+source = "https://www.marshall.edu/it/recommendations/"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Cameyo"
+category = "cloud"
+summary = "Free cloud-based virtual access to university software across devices."
+who = "Marshall University students, faculty, and staff"
+how = "Access through Marshall University IT services."
+source = "https://www.marshall.edu/it/recommendations/"
+checked = 2027-01-01
+found_by = "script"

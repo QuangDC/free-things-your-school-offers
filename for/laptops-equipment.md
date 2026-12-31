@@ -3,9 +3,9 @@
 
 **Good for:** When yours breaks, or you never had one.
 
-682 offers · 562 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+684 offers · 564 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
-## United States · 452 schools
+## United States · 454 schools
 
 - **Adelphi University**: [Laptops for students](https://www.adelphi.edu/library-services/) 🤖
 - **Alamance Community College**: [Laptops for students](https://library.alamancecc.edu/library/laptops) 🤖
@@ -63,6 +63,7 @@
 - **Central Texas College**: [Laptops for students](https://www.ctcd.edu/academics/library/multimedia-lab/) 🤖
 - **Central Wyoming College**: [Laptop, calculator and equipment loans](https://libguides.cwc.edu/library/collection_info) 🤖
 - **Centre College**: [Laptops for students](https://library.centre.edu/howdoi) 🤖, [Camera and equipment loans](https://library.centre.edu/howdoi) 🤖
+- **Century College**: [Outdoor and recreation equipment loans](https://www.century.edu/campus-life/student-life/connection/) 🤖
 - **Cerro Coso Community College**: [Laptops for students](https://www.cerrocoso.edu/services-and-resources/basic-needs/laptops-hotspots.html) 🤖
 - **Chemeketa Community College**: [Laptops for students](https://libraryguides.chemeketa.edu/laptops) 🤖, [Laptop, calculator and equipment loans](https://www.library.chemeketa.edu:443/library-services/equipment-and-facilities/) 🤖
 - **Chippewa Valley Technical College**: [Laptops for students](https://libguides.cvtc.edu/home) 🤖, [Personal computer repair](https://servicedesk.cvtc.edu/) 🤖
@@ -399,6 +400,7 @@
 - **University of Houston-Downtown**: [Laptops for students](https://www.uhd.edu/computing/uss/laptop-checkout.html) 🤖
 - **University of Illinois Springfield**: [Laptops for students](https://www.uis.edu/its/services-uis/equipment-check-out) 🤖, [Camera and equipment loans](https://www.uis.edu/its/services-uis/equipment-check-out) 🤖
 - **University of Louisville**: [Recreation center equipment loans](https://student.louisville.edu/campus-recreation/play/campus-recreation-sport-equipment-availability) 🤖
+- **University of Maine at Fort Kent**: [Outdoor equipment loans](https://www.umfk.edu/student-life/) 🤖
 - **University of Maryland, Baltimore County**: [Laptop and Chromebook loans](https://library.umbc.edu/) 🤖
 - **University of Missouri-Kansas City**: [Headphone, calculator and charger loans](https://library.umkc.edu/mnl/) 🤖
 - **University of Nebraska at Kearney**: [Laptops for students](https://library.unk.edu/about_us/about_us.php) 🤖

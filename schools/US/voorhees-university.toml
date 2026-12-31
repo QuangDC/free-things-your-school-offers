@@ -11,3 +11,14 @@ how = "Apply to TRIO SSS, then use its Self-Help Lab or book free tutoring."
 source = "https://voorhees.edu/division-of-academic-affairs/trio-student-support-services/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Printing (B&W academic)"
+category = "printing"
+summary = "Free black-and-white printing for academic work on the 28 student-use computers in Wright-Potts Library."
+who = "Voorhees University students"
+how = "Present your college ID card and sign in at the Wright-Potts Library front desk."
+limits = "Black and white printing only, for academic work; computers are first come, first served."
+source = "https://voorhees.edu/division-of-academic-affairs/library/"
+checked = 2027-01-01
+found_by = "script"

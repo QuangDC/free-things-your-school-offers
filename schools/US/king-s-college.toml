@@ -23,3 +23,13 @@ limits = "Short-term counselling; part-time undergraduates considered case by ca
 source = "https://www.kings.edu/life_at_kings/wellness-on-campus/counseling_center/index.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "The Wall Street Journal"
+category = "news"
+summary = "School-sponsored digital WSJ membership via WSJ.com and the app, including students.wsj.com, The Journal podcast, virtual events, and a monthly free e-book."
+who = "All King's College students, faculty, and staff"
+how = "Activate your membership through the Corgan Library A–Z Databases page."
+source = "https://www.kings.edu/academics/library/Articles_and_Databases/A_Z_DB.html"
+checked = 2027-01-01
+found_by = "script"

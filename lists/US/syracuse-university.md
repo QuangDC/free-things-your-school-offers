@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Syracuse University
 
-**7 offers** · [School website](https://www.syracuse.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/syracuse-university.toml)
+**9 offers** · [School website](https://www.syracuse.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/syracuse-university.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -27,10 +27,15 @@ Details for each one are under its field below.
 
 - **[Food pantry](https://chapel.syracuse.edu/student-support/food-pantry/)**: Groceries from the school's food pantry. Bring your student ID to the lower level of Hendricks Chapel. *For: Syracuse University and SUNY ESF students.* Checked 2026-12-30 ✅ 🤖
 
-## Health, counselling and gym · 2
+## Health, counselling and gym · 3
 
+- **[24-hour crisis and urgent care line](https://experience.syracuse.edu/bewell/mental-health/counseling/)**: Free confidential 24/7 support for mental health crises, sexual assault or relationship violence, and urgent medical consultation. Routine consultations should wait until the next business day. Call 315.443.8000 (Barnes Center at The Arch). *For: Syracuse University students.* Checked 2027-01-01 ✅ 🤖
 - **[Headspace](https://experience.syracuse.edu/bewell/mental-health/headspace/)**: Meditation, sleep and stress app. Offered first come, first served; first sign-up must be on the web. Enrol on the Syracuse Headspace webpage and verify with your @syr.edu email. *For: Students.* Checked 2026-12-30 ✅ 🤖
 - **[Wellness Portal app](https://experience.syracuse.edu/new-students/be-involved/digital-resources/)**: Digital platform and app to register for wellness activities, fitness classes and reservations. Log in with your NetID through the university's Wellness Portal. *For: Syracuse students and campus community members, signed in with their NetID.* Checked 2026-12-31 ✅ 🤖
+
+## Finding a job · 1
+
+- **[VMock](https://www.syracuse.edu/campus-life/student-services/career-services/)**: 24/7 online resume review platform giving personalized, nearly instant resume feedback. Log in to VMock via the Syracuse University career services page. *For: Syracuse University students.* Checked 2027-01-01 ✅ 🤖
 
 ## Legal, tax and money help · 1
 

@@ -30,3 +30,25 @@ who = "Students."
 source = "https://hope.edu/library/services/information-literacy/online-tutorials.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Printing (B&W)"
+category = "printing"
+summary = "Free black-and-white laserjet printing on the 1st and 2nd floors of the library from lab computers or linked laptops."
+who = "Hope College students"
+how = "Print from library lab computers or linked laptops on the 1st and 2nd floors."
+limits = "Black and white only; guests are charged; color printing costs extra."
+source = "https://hope.edu/library/find-borrow/technology.html"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Counselling (CAPS)"
+category = "health"
+summary = "Free counseling and psychological services from professional staff."
+who = "Any degree-seeking Hope College student"
+how = "Visit CAPS Monday–Friday, 9 a.m.–12 p.m. and 1–5 p.m."
+limits = "For degree-seeking students."
+source = "https://hope.edu/offices/counseling-psychological-services/index.html"
+checked = 2027-01-01
+found_by = "script"

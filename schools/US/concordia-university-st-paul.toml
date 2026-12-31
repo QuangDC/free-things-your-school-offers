@@ -23,3 +23,23 @@ limits = "20 hours per month."
 source = "https://library.csp.edu/tutor/brainfuse"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Ignite leadership certificate program"
+category = "career"
+summary = "Free certificate program helping undergraduate students build workforce-ready leadership skills."
+who = "All Concordia University, St. Paul undergraduate students"
+limits = "Open to undergraduate students."
+source = "https://www.csp.edu/student-life/"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "StrengthsFinder assessment"
+category = "career"
+summary = "Free StrengthsFinder assessment included in the Embrace workshop of the Ignite Leadership program."
+who = "Concordia University, St. Paul students participating in Ignite"
+how = "Participate in the Ignite Leadership Embrace workshop."
+source = "https://www.csp.edu/student-life/ignite-leadership-scholars/"
+checked = 2027-01-01
+found_by = "script"

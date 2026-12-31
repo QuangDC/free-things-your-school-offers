@@ -23,3 +23,13 @@ limits = "Up to 3 devices; free while enrolled"
 source = "http://www.okayama-u.ac.jp/tp/life/softwareteikyo.html"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Counselling (学生相談室)"
+category = "health"
+summary = "Confidential free counselling with counsellors at the Student Counselling Room (also by Zoom, phone, or email)."
+who = "Okayama University students"
+how = "Call 086-251-7169 or email nayami@okayama-u.ac.jp (Tsushima) or nayami-2@okayama-u.ac.jp (Shikata)."
+source = "https://www.ipec.okayama-u.ac.jp/shien/soudan/"
+checked = 2027-01-01
+found_by = "script"

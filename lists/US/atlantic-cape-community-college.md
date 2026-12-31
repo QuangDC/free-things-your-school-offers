@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Atlantic Cape Community College
 
-**6 offers** · [School website](https://atlanticcape.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/atlantic-cape-community-college.toml)
+**7 offers** · [School website](https://atlanticcape.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/atlantic-cape-community-college.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -27,6 +27,10 @@ Details for each one are under its field below.
 
 - **[Brainfuse](https://library.atlanticcape.edu/Tutoring4Students)**: Live online tutoring. *For: Students.* Checked 2026-12-30 ✅ 🤖
 - **[Tutoring](https://atlanticcape.edu/student-life/index.php)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+
+## Printing · 1
+
+- **[Printing](https://library.atlanticcape.edu/TechnologyFacilities/Saving)**: Free library printing for current class assignments; color printing available by request at the Circulation Desk. Coursework only; print jobs must be sent from library computers (no wireless printing). Print from library computers; for color, email the file to circdesk@atlanticcape.edu and ask at the Circulation Desk. *For: Current Atlantic Cape students (and faculty/staff for color).* Checked 2027-01-01 ✅ 🤖
 
 ## Everything else · 1
 

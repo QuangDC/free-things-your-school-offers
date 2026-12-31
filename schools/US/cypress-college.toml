@@ -54,3 +54,14 @@ how = "Click Download Software (Get SPSS v29) on My Software Hub"
 source = "https://www.cypresscollege.edu/my-software-hub/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Personal and household care items"
+category = "other"
+summary = "Free essential personal hygiene and household care items exclusively for Cypress College students."
+who = "Currently enrolled students assigned to Cypress College"
+how = "Sign up by completing the form on the food bank page."
+limits = "Must be assigned to Cypress College as your campus and currently enrolled in units."
+source = "https://www.cypresscollege.edu/student-life/student-activities/food-bank/"
+checked = 2027-01-01
+found_by = "script"

@@ -21,3 +21,14 @@ how = "Ask at the Library Services Desk, first floor."
 source = "https://resources.library.lemoyne.edu/library-services"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Counselling (Counseling Center)"
+category = "health"
+summary = "In-person and telehealth counseling sessions (45–50 minutes) with licensed professionals, plus 24/7/365 support via the TELUS Health app."
+who = "Eligible enrolled Le Moyne College students"
+how = "Call 315-445-4195 or email counselingservices@lemoyne.edu to schedule an appointment."
+limits = "Zoom telehealth requires being physically in New York State; reduced hours in summer and breaks. Insurance used for off-campus referrals."
+source = "https://www.lemoyne.edu/college-offices/counseling-center/"
+checked = 2027-01-01
+found_by = "script"

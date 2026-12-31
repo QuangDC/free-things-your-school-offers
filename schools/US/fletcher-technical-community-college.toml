@@ -33,3 +33,13 @@ limits = "Subject to the library circulation policy."
 source = "https://library.fletcher.edu/students"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Uwill"
+category = "health"
+summary = "Virtual mental health counseling sessions through Uwill."
+who = "Fletcher students"
+limits = "Up to 6 free virtual sessions."
+source = "https://www.fletcher.edu/student-services/emergency-fund"
+checked = 2027-01-01
+found_by = "script"

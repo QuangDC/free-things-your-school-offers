@@ -3,14 +3,14 @@
 
 **Good for:** Reading the news, checking your writing, citing sources, learning a language.
 
-382 offers · 310 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+388 offers · 314 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
 - [Xojo Pro](https://education.github.com/pack): Build desktop, web and mobile apps with one language.
 - [POEditor Plus](https://education.github.com/pack): Translate your app into other languages.
 
-## United States · 171 schools
+## United States · 173 schools
 
 - **Adelphi University**: [Wall Street Journal](https://www.adelphi.edu/library-services/) 🤖
 - **Alamance Community College**: [Read&Write](https://www.alamancecc.edu/campus-it/technology-tools.php) 🤖
@@ -77,6 +77,7 @@
 - **James Madison University**: [NVivo](https://help.jmu.edu/TDClient/277/Portal/Requests/ServiceOffering/20/General-Software-Assistance) 🤖
 - **Jefferson Community and Technical College**: [Read & Write literary software](https://jefferson.kctcs.edu/current-students/academic-resources/student-downloads.aspx) 🤖
 - **Kansas State University**: [Read&Write](https://www.k-state.edu/it/resources/access-software/applications/read-write/) 🤖
+- **King's College**: [The Wall Street Journal](https://www.kings.edu/academics/library/Articles_and_Databases/A_Z_DB.html) 🤖
 - **Lane Community College**: [New York Times](https://library.lanecc.edu/nytimes) 🤖
 - **Laney College**: [New York Times](https://laney.edu/library/library-services) 🤖
 - **Lansing Community College**: [New York Times digital subscription](https://libguides.lcc.edu/nytdigitaled)
@@ -113,6 +114,7 @@
 - **Purdue University Fort Wayne**: [New York Times](https://library.pfw.edu/NYTimesAccess) 🤖, [EndNote](https://www.pfw.edu/purdue-information-technology/services) 🤖
 - **Quincy College**: [New York Times](https://quincycollege.edu/student-services/student-life/) 🤖, [Wall Street Journal](https://quincycollege.edu/student-services/student-life/) 🤖
 - **Quinsigamond Community College**: [Worcester Art Museum admission](https://www.qcc.edu/news/2026/02/04/free-admission-worcester-art-museum-dont-miss-out)
+- **Raritan Valley Community College**: [The New York Times](https://library.raritanval.edu/blogs/newsletter) 🤖
 - **Rensselaer Polytechnic Institute**: [New York Times](https://library.rpi.edu/announcements/new-york-times-site-license-through-rpi-libraries) 🤖
 - **Roger Williams University**: [New York Times](https://www.rwu.edu/library) 🤖
 - **Rogers State University**: [New York Times](https://libguides.rsu.edu/az/databases) 🤖, [The Athletic](https://libguides.rsu.edu/az/databases) 🤖
@@ -182,7 +184,7 @@
 - **Yale University**: [Online news subscriptions](https://studenttechnology.yale.edu/new-students/free-and-discounted-software) 🤖
 - **Yavapai College**: [Grammarly](https://www.yc.edu/v6/information-technology-services/) 🤖
 - **Yeshiva University**: [Wall Street Journal](https://library.yu.edu/wsj) 🤖
-- **York County Community College**: [New York Times](https://virtual.yccc.edu/library) 🤖
+- **York County Community College**: [New York Times](https://virtual.yccc.edu/library) 🤖, [Maine Trust for Local News](https://virtual.yccc.edu/library/Welcome) 🤖
 
 ## Australia · 16 schools
 
@@ -236,9 +238,10 @@
 
 - **Medizinische Universität Innsbruck**: [EndNote Web](https://www.i-med.ac.at/de/it/it-services/studierende/endnote_web/) 🤖
 
-## Belgium · 3 schools
+## Belgium · 4 schools
 
 - **Arts²**: [French language courses](https://www.artsaucarre.be/renseignements-pratiques/services-aux-etudiants/cours-de-francais-langue-etrangere-fle/) 🤖
+- **University of Liège**: [Europresse](https://www.student.uliege.be/cms/c_20325397/fr/accedez-gratuitement-a-la-presse-belge-et-internationale-avec-europress) 🤖
 - **University of Mons**: [MUMONS museum and activities](https://web.umons.ac.be/fr/nos-missions/vie-du-campus/) 🤖
 - **Université Libre de Bruxelles**: [French language courses (cours de français gratuits)](https://www.ulb.be/fr/international/etudiants-internationaux) 🤖
 
@@ -322,13 +325,14 @@
 - **University of Campania Luigi Vanvitelli**: [Rosetta Stone language courses](https://unina2.it/index.php/en/international/services-for-foreign-students/language-courses-rosetta-stone-platform) 🤖
 - **University of Catania**: [Language courses (CLA)](https://www.unict.it/it/internazionale) 🤖
 
-## Japan · 19 schools
+## Japan · 20 schools
 
 - **Bunka Gakuen University**: [Bunka Gakuen Costume Museum (文化学園服飾博物館)](https://bwu.bunka.ac.jp/campus-life/facility.php) 🤖
 - **Chukyo University**: [Tokugawa Art Museum (徳川美術館)](https://www.chukyo-u.ac.jp/support/studentlife/a12.html) 🤖, [Nagoya City Museum (名古屋市博物館)](https://www.chukyo-u.ac.jp/support/studentlife/a12.html) 🤖
 - **Hiroshima International University**: [Yamato Museum (大和ミュージアム)](https://www.hirokoku-u.ac.jp:443/student/support/museum.html) 🤖
 - **Japan Institute of the Moving Image**: [Language tutoring](https://www.eiga.ac.jp/en) 🤖
 - **Kobe Design University**: [National art museums entry (国立近代美術館・国立国際美術館)](https://www.kobe-du.ac.jp/support/campuslife/discount/) 🤖, [Hyogo Prefectural Museum entry (兵庫県立美術館)](https://www.kobe-du.ac.jp/support/campuslife/discount/) 🤖
+- **Kwansei Gakuin University**: [Kyoto National Museum (京都国立博物館)](https://www.kwansei.ac.jp/campuslife/student_merit.html) 🤖, [National Museum of Ethnology (国立民族学博物館)](https://www.kwansei.ac.jp/campuslife/student_merit.html) 🤖
 - **Meikai University**: [National Museum of Nature and Science (国立科学博物館大学パートナーシップ)](https://www.meikai.ac.jp/campuslife/partnership/) 🤖
 - **Miyagi Gakuin Women's University**: [Miyagi Museum of Art (campus members)](https://www.mgu.ac.jp/campus/campuslife/campus_members/) 🤖
 - **Nagoya City University**: [Tokugawa Art Museum free entry (徳川美術館)](https://www.nagoya-cu.ac.jp/education/campus-life/museum/) 🤖, [Nagoya City Art Museum free entry (名古屋市美術館)](https://www.nagoya-cu.ac.jp/education/campus-life/museum/) 🤖

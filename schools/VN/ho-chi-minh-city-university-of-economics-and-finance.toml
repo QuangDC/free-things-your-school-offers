@@ -12,3 +12,13 @@ how = "Request a session in the Student Portal under psychological and legal adv
 limits = "Registration goes through the Student Portal; no session cap is stated."
 source = "https://www.uef.edu.vn/tttvtl_htpl/quy-trinh-dang-ky-tham-van/dang-ky-16144"
 checked = 2026-12-30
+
+[[offers]]
+name = "Extra English classes (Anh văn dự bị)"
+category = "learning"
+summary = "Free preparatory and supplemental English classes for students who have not yet met the English entry standard."
+who = "Software Engineering students below entry English level"
+limits = "For students who have not met the entry English standard."
+source = "https://www.uef.edu.vn/nganh/ky-thuat-phan-mem-22034"
+checked = 2027-01-01
+found_by = "script"

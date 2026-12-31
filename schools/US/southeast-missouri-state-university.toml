@@ -51,3 +51,14 @@ limits = "Install on personal machines only, not campus PCs. Access ends about o
 source = "https://it.semo.edu/TDClient/93/IT/KB/ArticleDet?ID=862"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential individual counseling (in-person and telehealth) and crisis intervention by licensed counselors."
+who = "SEMO students enrolled in the current semester"
+how = "Contact the Center for Behavioral Health and Accessibility at (573) 986-6191 or cbha@semo.edu."
+limits = "$25 no-show/late-cancel fee (<24 hours notice). Small fee may apply for testing or group services."
+source = "https://semo.edu/student-support/health-wellness/counseling/"
+checked = 2027-01-01
+found_by = "script"

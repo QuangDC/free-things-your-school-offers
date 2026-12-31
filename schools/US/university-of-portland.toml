@@ -21,3 +21,46 @@ how = "Call the Counseling Center at 503-943-7134."
 source = "https://www.up.edu/student-life/health-wellness/care-team/resources/resources-for-students.html"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Registered Nurse visits"
+category = "health"
+summary = "Certain Health & Counseling Center appointments, including Registered Nurse visits, are free."
+who = "Active full-time or part-time University of Portland students"
+how = "Call 503-943-7134 or email hcc@up.edu to schedule and ask which visits are free."
+limits = "Only selected visit types; other visits and lab work are billed to insurance."
+source = "https://www.up.edu/student-life/health-wellness/health-and-counseling-center/health-services/health-services-faqs.html"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "STI testing (Chlamydia, Gonorrhea, Rapid HIV)"
+category = "health"
+summary = "Confidential free testing for chlamydia, gonorrhea, and rapid HIV at the Health & Counseling Center."
+who = "Enrolled University of Portland students"
+how = "Call 503-943-7134 to schedule an appointment at the Health & Counseling Center."
+limits = "Only Chlamydia, Gonorrhea, and Rapid HIV are listed as free."
+source = "https://www.up.edu/student-life/health-wellness/health-and-counseling-center/health-services/sexual-and-lgbtqia-health-resources.html"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Pregnancy testing"
+category = "health"
+summary = "Free and confidential pregnancy testing with referrals to off-campus resources."
+who = "Enrolled University of Portland students"
+how = "Contact the Health & Counseling Center at 503-943-7134."
+source = "https://www.up.edu/student-life/health-wellness/health-and-counseling-center/health-services/sexual-and-lgbtqia-health-resources.html"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "BetterMynd"
+category = "health"
+summary = "50-minute confidential live video teletherapy sessions available days, nights, and weekends."
+who = "Eligible University of Portland students"
+how = "Register at BetterMynd with your up.edu email; request more credits via 503-943-7134 or hcc@up.edu."
+limits = "Credit-based sessions; two late cancels (<24h) or no-shows forfeit remaining credits."
+source = "https://www.up.edu/student-life/health-wellness/health-and-counseling-center/counseling-services/bettermynd-teletherapy.html"
+checked = 2027-01-01
+found_by = "script"

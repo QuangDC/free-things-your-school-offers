@@ -1,15 +1,19 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # California Baptist University
 
-**3 offers** · [School website](https://calbaptist.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/california-baptist-university.toml)
+**4 offers** · [School website](https://calbaptist.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/california-baptist-university.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 1
+## Software and subscriptions · 2
 
-[Grammarly](https://calbaptist.edu/life-at-cbu/student-support-services/writing-center/grammarly)
+[Grammarly](https://calbaptist.edu/life-at-cbu/student-support-services/writing-center/grammarly), [IBM SPSS Statistics 29](https://calbaptist.edu/academics/library/)
 
 Details for each one are under its field below.
+
+## Science, maths and data · 1
+
+- **[IBM SPSS Statistics 29](https://calbaptist.edu/academics/library/)**: IBM SPSS 29 statistical software available to download for free through CBU ITS. Follow the ITS Help article link on the library page and log in with SSO CBU credentials. *For: California Baptist University students and faculty.* Checked 2027-01-01 ✅ 🤖
 
 ## Writing, languages, journalism and humanities · 1
 

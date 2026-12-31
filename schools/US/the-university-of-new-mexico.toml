@@ -31,3 +31,14 @@ how = "Go to timelycare.unm.edu or open it from UNM Canvas."
 source = "https://canvasinfo.unm.edu/updates/index.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Qualtrics Research Core"
+category = "software"
+summary = "Online survey and research platform with branching logic, triggers, and analysis tools for class projects and research."
+who = "UNM faculty, staff, graduate and undergraduate students"
+how = "Log in using UNM NetID."
+limits = "Data collected must comply with UNM's Qualtrics Platform Support Matrix and IRB standards."
+source = "https://qualtrics.unm.edu"
+checked = 2027-01-01
+found_by = "script"

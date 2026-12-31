@@ -40,3 +40,13 @@ limits = "Tutoring is offered for many undergraduate classes."
 source = "https://aurora.edu/academics/resources/academic-support-center/index.html"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Mantra Health"
+category = "health"
+summary = "Free 24/7 after-hours connection to a licensed clinician by phone, video, or text."
+who = "Currently enrolled Aurora University students"
+how = "Access Mantra Health via phone, video, or text when after-hours support is needed."
+source = "https://aurora.edu/student-life/campus-services/wellness/counseling-services/index.html"
+checked = 2027-01-01
+found_by = "script"

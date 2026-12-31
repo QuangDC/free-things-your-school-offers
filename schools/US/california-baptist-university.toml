@@ -30,3 +30,13 @@ who = "Students."
 source = "https://calbaptist.edu/life-at-cbu/student-support-services/writing-center/grammarly"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "IBM SPSS Statistics 29"
+category = "software"
+summary = "IBM SPSS 29 statistical software available to download for free through CBU ITS."
+who = "California Baptist University students and faculty"
+how = "Follow the ITS Help article link on the library page and log in with SSO CBU credentials."
+source = "https://calbaptist.edu/academics/library/"
+checked = 2027-01-01
+found_by = "script"

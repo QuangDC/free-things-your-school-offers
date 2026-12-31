@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # India
 
-**124 offers · 99 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**125 offers · 99 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
@@ -53,7 +53,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[Kishan Pyari Shukla College, Mathura](IN/kishan-pyari-shukla-college-mathura.md)** · 1 offer
 - **[KLS institute Of Management Education & Research](IN/kls-institute-of-management-education-research.md)** · 1 offer
 - **[L. D. Arts College](IN/l-d-arts-college.md)** · 1 offer
-- **[Lovely Professional University](IN/lovely-professional-university.md)** · 1 offer
+- **[Lovely Professional University](IN/lovely-professional-university.md)** · 2 offers
 - **[M.K. H.S. Gujarati Girls Commerce College, Indore](IN/m-k-h-s-gujarati-girls-commerce-college-indore.md)** · 1 offer
 - **[Madras Institute of Technology](IN/madras-institute-of-technology.md)** · 1 offer
 - **[Mahadevappa Rampure Medical College](IN/mahadevappa-rampure-medical-college.md)** · 1 offer

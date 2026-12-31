@@ -12,3 +12,24 @@ limits = "A1 licence: web and cloud apps only, no desktop app installs"
 source = "https://www.uncuyo.edu.ar/prensa/microsoft-365-education-ya-disponible-para-toda-la-comunidad-uncuyo"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Health care (Atención en Salud Estudiantil)"
+category = "health"
+summary = "Free primary health care including individual and group consultations, workshops, and urgent guidance."
+who = "UNCUYO undergraduate and pre-degree (grado y pregrado) students"
+how = "Visit next to Comedor Universitario (Mendoza), message via WhatsApp (text only), or email contacto.saluduncuyo@gmail.com."
+limits = "Monday to Friday, 8:00 to 19:00."
+source = "https://www.uncuyo.edu.ar/bienestar/salud"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Preventive health checkup (Examen Preventivo)"
+category = "health"
+summary = "Free, confidential comprehensive health diagnosis for mid-degree UNCUYO students."
+who = "3rd-year degree (grado) and 2nd-year technical program students at UNCUYO"
+limits = "Only 3rd-year degree and 2nd-year technical students."
+source = "https://www.uncuyo.edu.ar/bienestar/"
+checked = 2027-01-01
+found_by = "script"

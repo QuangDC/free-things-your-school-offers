@@ -11,3 +11,14 @@ how = "Log in to the student mail with your assigned account and open the Office
 source = "https://www.academia.cl/servicios-al-estudiante/correo-electronico-institucional-y-uso-de-teams/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Health insurance (seguro de salud estudiantil gratuito)"
+category = "health"
+summary = "Free student health insurance used for emergency referrals coordinated by the Physical Health Unit."
+who = "Enrolled students at Universidad Academia de Humanismo Cristiano"
+how = "Through referrals from the Physical Health Unit (Unidad de Salud Física)."
+limits = "Page mentions emergency referrals only."
+source = "https://www.academia.cl/programa/direccion-de-asuntos-estudiantiles/"
+checked = 2027-01-01
+found_by = "script"

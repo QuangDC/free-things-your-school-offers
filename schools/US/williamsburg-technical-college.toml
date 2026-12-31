@@ -12,3 +12,14 @@ limits = "Other subjects depend on demand and tutor availability."
 source = "https://www.wiltech.edu/current-students/student-success-center/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "BodyViz"
+category = "software"
+summary = "3D anatomy visualization software provided at no cost via an instructor-supplied coupon code."
+who = "Williamsburg Technical College students with an instructor coupon code"
+how = "Create an account at BodyVizStore and apply the coupon code provided by your instructor."
+limits = "Windows or Mac only; Chromebooks are not supported. Requires instructor coupon code."
+source = "https://www.wiltech.edu/current-students/mis-help-desk/support-bodyviz/"
+checked = 2027-01-01
+found_by = "script"

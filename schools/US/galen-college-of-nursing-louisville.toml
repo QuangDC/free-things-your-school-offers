@@ -20,3 +20,13 @@ how = "Schedule a virtual session through the Student Resource Center"
 source = "https://galencollege.edu/experience/student-experience/first-quarter-experience"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Student loan repayment counseling (Inceptia)"
+category = "other"
+summary = "Free student loan grace-period and repayment counseling through nonprofit partner Inceptia."
+who = "Galen College students and borrowers in grace period or repayment"
+how = "Inceptia counselors reach out by phone, letter, or email; resources at HeroKnowl.org."
+source = "https://galencollege.edu/get-started/paying-for-college/inceptia-grace-repayment-counseling"
+checked = 2027-01-01
+found_by = "script"

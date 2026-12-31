@@ -20,3 +20,13 @@ limits = "The licence covers personal computers."
 source = "https://ssts.uwo.ca/students/software-for-students.html"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Anti-Indigenous Racism online module"
+category = "learning"
+summary = "Asynchronous ~2-hour online module on addressing anti-Indigenous racism, counting toward the Anti-Oppression Certificate."
+who = "All Western University students and employees"
+how = "Register through Western's Office of Equity, Diversity & Inclusion webpage."
+source = "https://indigenous.uwo.ca/knowledge-building/online-learning-resources.html"
+checked = 2027-01-01
+found_by = "script"

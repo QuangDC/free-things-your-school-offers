@@ -22,3 +22,25 @@ limits = "Students keep access through their graduation year."
 source = "https://library.stevens.edu/WSJ"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Uwill"
+category = "health"
+summary = "Free, unlimited teletherapy with a licensed mental health professional, funded by NJ OSHE."
+who = "All currently enrolled Stevens students"
+how = "Enroll at app.uwill.com."
+limits = "Guaranteed funded through June 30, 2027."
+source = "https://www.stevens.edu/student-life/counseling-psychological-services"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Counselling (CAPS)"
+category = "health"
+summary = "Confidential individual, group, and crisis mental health counseling without needing insurance."
+who = "All enrolled Stevens undergraduate and graduate students"
+how = "Call 201-216-5177 or schedule online through the Healthy Stevens Portal."
+limits = "Short-term counseling; in-person or teletherapy for students in campus or greater NJ/NY area."
+source = "https://www.stevens.edu/student-life/counseling-psychological-services/about-student-counseling-and-psychological-services"
+checked = 2027-01-01
+found_by = "script"

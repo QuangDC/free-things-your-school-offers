@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # United Kingdom
 
-**579 offers · 172 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**582 offers · 172 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
@@ -90,7 +90,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[Roehampton University of Surrey](GB/roehampton-university-of-surrey.md)** · 6 offers, 4 software and subscriptions
 - **[Rose Bruford College](GB/rose-bruford-college.md)** · 1 offer
 - **[Royal Agricultural University](GB/royal-agricultural-university.md)** · 3 offers, 1 software and subscriptions
-- **[Royal College of Art](GB/royal-college-of-art.md)** · 5 offers, 1 software and subscriptions
+- **[Royal College of Art](GB/royal-college-of-art.md)** · 6 offers, 1 software and subscriptions
 - **[Royal College of Music, University of London](GB/royal-college-of-music-university-of-london.md)** · 5 offers, 3 software and subscriptions
 - **[Royal Holloway and Bedford New College](GB/royal-holloway-and-bedford-new-college.md)** · 2 offers, 1 software and subscriptions
 - **[Royal Northern College of Music](GB/royal-northern-college-of-music.md)** · 3 offers, 1 software and subscriptions
@@ -128,7 +128,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[University of Brighton](GB/university-of-brighton.md)** · 2 offers, 1 software and subscriptions
 - **[University of Bristol](GB/university-of-bristol.md)** · 4 offers, 3 software and subscriptions
 - **[University of Cambridge](GB/university-of-cambridge.md)** · 7 offers, 3 software and subscriptions
-- **[University of Chester](GB/university-of-chester.md)** · 7 offers, 4 software and subscriptions
+- **[University of Chester](GB/university-of-chester.md)** · 9 offers, 4 software and subscriptions
 - **[University of Cumbria](GB/university-of-cumbria.md)** · 8 offers, 8 software and subscriptions
 - **[University of Derby](GB/university-of-derby.md)** · 2 offers, 2 software and subscriptions
 - **[University of Edinburgh](GB/university-of-edinburgh.md)** · 8 offers, 4 software and subscriptions

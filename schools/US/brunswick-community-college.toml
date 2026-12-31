@@ -10,3 +10,14 @@ who = "Students."
 source = "https://brunswickcc.edu/student-life/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "TalkCampus"
+category = "health"
+summary = "24/7 anonymous peer and counselor mental health support app for students."
+who = "Brunswick Community College students"
+how = "Download TalkCampus from the app store and sign up with your student email address."
+limits = "Not a replacement for professional counseling."
+source = "https://brunswickcc.edu/resources/personal-counseling/"
+checked = 2027-01-01
+found_by = "script"

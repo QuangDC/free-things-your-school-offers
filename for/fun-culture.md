@@ -3,9 +3,9 @@
 
 **Good for:** Cheap ways to have a good weekend.
 
-202 offers · 171 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+210 offers · 176 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
-## United States · 89 schools
+## United States · 91 schools
 
 - **Abraham Baldwin Agricultural College**: [Home athletic events](https://catalog.abac.edu/student-services/athletic-programs) 🤖
 - **Alamo Colleges District**: [3 for Free museum admission](https://www.alamo.edu/3forfree)
@@ -43,6 +43,7 @@
 - **Hobart and William Smith Colleges**: [SpectrumU TV streaming](https://hws.teamdynamix.com/TDClient/1889/Portal/Requests/ServiceCatalog/Category/10785/Software) 🤖
 - **Huntingdon College**: [Athletic and college events](https://www.huntingdon.edu/campus-life/student-services/security/student-identification/) 🤖
 - **Kaskaskia College**: [Home sports games admission](https://www.kaskaskia.edu/campus-life/) 🤖
+- **Kodiak College**: [Athletics game tickets](https://www.uaa.alaska.edu/about/administrative-services/departments/information-technology-services/our-services/hardware-software/software/) 🤖
 - **Lake Region State College**: [Kanopy](https://www.lrsc.edu/library-learning-commons) 🤖
 - **Life Pacific University**: [Monthly arts field trips](https://lifepacific.edu/student-life/residence-life/arts/) 🤖
 - **Lincoln Land Community College**: [Campus events](https://www.llcc.edu/new-returning-transfer/student-services/office-student-success/student-engagement-wellbeing/logger-activities-board) 🤖
@@ -78,9 +79,10 @@
 - **University of Louisiana at Lafeyette**: [Hilliard Art Museum admission](https://louisiana.edu/student-experience) 🤖, [Athletic event admission](https://louisiana.edu/student-experience) 🤖
 - **University of Louisville**: [Free entry to the Speed Art Museum](https://louisville.edu/news/key-perks-city-your-cardinal-card)
 - **University of Maine**: [Wednesday movie tickets](https://umaine.edu/mainecard/use/)
+- **University of Maine at Fort Kent**: [Skiing at Lonesome Pines Trails](https://www.umfk.edu/student-life/) 🤖
 - **University of Maryland, College Park**: [Home athletics game tickets](https://umd.edu/student-life/athletics-and-recreation) 🤖
 - **University of Missouri-Kansas City**: [National Museum of Toys and Miniatures entry](https://www.umkc.edu/get-involved/events/stress-less-fest.php), [Billiards and table tennis](https://www.umkc.edu/campus/student-union/) 🤖
-- **University of Nebraska at Omaha**: [Home sports tickets](https://www.unomaha.edu/milo-bail-student-center/mavcard/index.php)
+- **University of Nebraska at Omaha**: [Home sports tickets](https://www.unomaha.edu/milo-bail-student-center/mavcard/index.php), [Discover with Durango](https://www.unomaha.edu/student-life/spirit-tradition-signature-events/index.php) 🤖, [Fontenelle Forest day passes](https://www.unomaha.edu/criss-library/about-us/service-learning.php) 🤖
 - **University of Nevada, Las Vegas**: [Student sports tickets](https://www.unlv.edu/gpsa/recreational-resources)
 - **University of New England**: [Park and botanical garden passes](https://library.une.edu/) 🤖
 - **University of New Orleans**: [Athletic event tickets](https://www.lsuneworleans.edu/it/id-cards) 🤖
@@ -150,7 +152,7 @@
 
 - **Universidad Salvadorena "Alberto Masferrer"**: [Arts workshops (espacios formativos gratuitos)](https://www.usam.edu.sv/experiencia) 🤖
 
-## France · 15 schools
+## France · 16 schools
 
 - **Conservatoire National des Arts et Métiers**: [Arts et Métiers museum (Musée des Arts et Métiers)](https://culture.cnam.fr/) 🤖
 - **Ecole des Ingénieurs de la Ville de Paris**: [Theatre and museum outings (sorties gratuites)](http://www.eivp-paris.fr/campus-eivp/vie-etudiante-et-associative) 🤖
@@ -159,6 +161,7 @@
 - **Université Claude Bernard Lyon 1**: [Cultural season at Astrée theatre (saison culturelle)](https://www.univ-lyon1.fr/campus/vie-etudiante) 🤖
 - **Université d'Orléans**: [Shows at the Bouillon](https://www.univ-orleans.fr/en/univ/campus-life/student-life-and-campus-contribution-cvec) 🤖
 - **Université de La Rochelle**: [Artistic and Cultural Workshops (Ateliers artistiques)](https://www.univ-larochelle.fr/vie-etudiante/culture/) 🤖
+- **Université de Montpellier**: [Movie screenings (projections ciné gratuites)](https://www.umontpellier.fr/campus/vie-etudiante/lieux-de-vie-etudiante) 🤖
 - **Université de Pau et des Pays de l'Adour**: [Cinema tickets (places de cinéma gratuites)](https://www.univ-pau.fr/fr/agenda/ve-2025-11-05-distribution-de-places-gratuites-pour-les-etudiants-cinema-melies.html) 🤖
 - **Université de Toulon**: [Student activities (Vie étudiante)](https://www.univ-tln.fr/profil-etudiant/) 🤖
 - **Université de Toulouse**: [Winter events (Les Parenthèses d'Hiver)](https://www.utoulouse.fr/vie-etudiante-et-associative/les-parentheses-dhiver-animations-gratuites) 🤖
@@ -196,11 +199,12 @@
 
 - **Universitas Pradita**: [Scientia Square Park pass](https://lookaround.pradita.ac.id/) 🤖
 
-## Italy · 1 school
+## Italy · 2 schools
 
 - **Istituto Superiore di Scienze Religiose Metropolitano "Don Tonino Bello"**: [LeccEcclesiae](https://www.issrm-dontoninobello.org/agevolazioni-e-convenzioni/) 🤖, [Museum admission (Museo Diocesano Otranto)](https://www.issrm-dontoninobello.org/agevolazioni-e-convenzioni/) 🤖
+- **University of Italian Studies for Foreigners of Siena**: [Siena FC match tickets (Ingressi gratuiti)](https://www.unistrasi.it/1/9/Avvisi.htm) 🤖
 
-## Japan · 18 schools
+## Japan · 19 schools
 
 - **Bunka Gakuen University**: [Bunka Gakuen Costume Museum (文化学園服飾博物館)](https://bwu.bunka.ac.jp/campus-life/facility.php) 🤖
 - **Chukyo University**: [Tokugawa Art Museum (徳川美術館)](https://www.chukyo-u.ac.jp/support/studentlife/a12.html) 🤖, [Nagoya City Museum (名古屋市博物館)](https://www.chukyo-u.ac.jp/support/studentlife/a12.html) 🤖
@@ -208,6 +212,7 @@
 - **Fukuyama Heisei University**: [Fukuyama City Campus Members (福山市キャンパスメンバーズ制度)](https://www.heisei-u.ac.jp/campuslife/campusmembers/) 🤖
 - **Hiroshima International University**: [Yamato Museum (大和ミュージアム)](https://www.hirokoku-u.ac.jp:443/student/support/museum.html) 🤖
 - **Kobe Design University**: [National art museums entry (国立近代美術館・国立国際美術館)](https://www.kobe-du.ac.jp/support/campuslife/discount/) 🤖, [Hyogo Prefectural Museum entry (兵庫県立美術館)](https://www.kobe-du.ac.jp/support/campuslife/discount/) 🤖
+- **Kwansei Gakuin University**: [Kyoto National Museum (京都国立博物館)](https://www.kwansei.ac.jp/campuslife/student_merit.html) 🤖, [National Museum of Ethnology (国立民族学博物館)](https://www.kwansei.ac.jp/campuslife/student_merit.html) 🤖
 - **Meikai University**: [National Museum of Nature and Science (国立科学博物館大学パートナーシップ)](https://www.meikai.ac.jp/campuslife/partnership/) 🤖
 - **Miyagi Gakuin Women's University**: [Miyagi Museum of Art (campus members)](https://www.mgu.ac.jp/campus/campuslife/campus_members/) 🤖
 - **Nagoya City University**: [Tokugawa Art Museum free entry (徳川美術館)](https://www.nagoya-cu.ac.jp/education/campus-life/museum/) 🤖, [Nagoya City Art Museum free entry (名古屋市美術館)](https://www.nagoya-cu.ac.jp/education/campus-life/museum/) 🤖

@@ -12,3 +12,13 @@ limits = "Covers the CD-ROM databases on the library network"
 source = "https://www.juanfilloy.bib.unrc.edu.ar/servicios"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Swimming classes (Clases gratuitas de natación)"
+category = "health"
+summary = "Free swimming classes offered by university student welfare sports programs."
+who = "Universidad Nacional de Río Cuarto students"
+limits = "Available in December, January, and February."
+source = "https://www.unrc.edu.ar/unrc/bienestar/deportes-actividades.php"
+checked = 2027-01-01
+found_by = "script"

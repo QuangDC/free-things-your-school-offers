@@ -3,13 +3,13 @@
 
 **Good for:** Trouble with a landlord, a contract, a tax form or a bill.
 
-156 offers · 145 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+158 offers · 147 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
 - [YNAB for college students](https://www.ynab.com/college): Plan your budget and follow what you spend.
 
-## United States · 89 schools
+## United States · 91 schools
 
 - **Allan Hancock College**: [Legal help](https://www.hancockcollege.edu/studentservices/index.php) 🤖
 - **Antelope Valley College**: [Legal help](https://www.avc.edu/dreamcenter/services) 🤖
@@ -27,6 +27,7 @@
 - **Diablo Valley College**: [Legal help](https://www.dvc.edu/life-dvc/inclusivity-and-wellness) 🤖
 - **Eastern Illinois University**: [Legal help](https://www.eiu.edu/sls/) 🤖
 - **Eastern Shore Community College**: [Single Stop benefits help](https://es.vccs.edu/student-services/single-stop/) 🤖
+- **El Camino College-Compton Center**: [Immigration legal services (CHIRLA)](https://www.compton.edu/library/student-services/support-services.aspx) 🤖
 - **Folsom Lake College**: [Immigration legal consultations](https://flc.losrios.edu/student-resources/support-services/undocu-falcons-center/legal-services-for-undocumented-students) 🤖
 - **Foothill College**: [Free immigration legal services](https://www.foothill.edu/dreamers/legal-services.html) 🤖
 - **Fox Valley Technical College**: [Legal help](https://www.fvtc.edu/students) 🤖
@@ -98,6 +99,7 @@
 - **University of Wisconsin-Whitewater**: [Legal help](https://www.uww.edu/students) 🤖
 - **University of Wisconsin–Parkside**: [Legal help](https://www.uwp.edu/currentstudent/onlinestudentresources/) 🤖
 - **University of Wyoming**: [Student Legal Services](https://www.uwyo.edu/studentatty/index.html)
+- **Utah Tech University**: [Legal Clinic](https://studentaffairs.utahtech.edu/student-support/) 🤖
 - **Washington State University**: [Student Legal Services consultations](https://sls.wsu.edu/services/free-consultations/)
 - **Yuba College**: [Immigration legal services](https://yc.yccd.edu/student/undocumented-students/) 🤖
 

@@ -3,7 +3,7 @@
 
 **Good for:** Writing essays, making slides, keeping files safe. Useful in every field.
 
-1428 offers · 1202 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+1434 offers · 1205 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -17,7 +17,7 @@
 - [PomoDone Lite](https://education.github.com/pack): A timer for studying in short blocks.
 - [Lucidchart Education account](https://lucid.co/lucidchart/use-cases/education): Draw flowcharts and diagrams, also together.
 
-## United States · 763 schools
+## United States · 765 schools
 
 - **Abraham Baldwin Agricultural College**: [Microsoft 365](https://www.abac.edu/campus_life/technology.html) 🤖
 - **Adelphi University**: [Microsoft 365](https://www.adelphi.edu/it-services/) 🤖
@@ -316,7 +316,7 @@
 - **Kentucky State University**: [Microsoft 365](https://www.kysu.edu/president/information-technology/Microsoft-365-faq.php) 🤖
 - **King University**: [Microsoft 365](https://www.king.edu/about/offices/information-technology-services/microsoft-365-installation/install-instructions-for-pc) 🤖
 - **Kirtland Community College**: [Microsoft 365](https://www.kirtland.edu/its/) 🤖
-- **Kodiak College**: [Microsoft 365](https://koc.alaska.edu/student-support/technology-support/software-resources.cshtml) 🤖
+- **Kodiak College**: [Microsoft 365](https://koc.alaska.edu/student-support/technology-support/software-resources.cshtml) 🤖, [OneDrive](https://www.uaa.alaska.edu/about/administrative-services/departments/information-technology-services/our-services/hardware-software/software/) 🤖
 - **Lafayette College**: [Microsoft 365](https://help.lafayette.edu/technology-guide-for-students/) 🤖
 - **Lake Superior State University**: [Microsoft 365](https://www.lssu.edu/it/students/office-365-for-lssu-students/) 🤖, [OneDrive](https://www.lssu.edu/it/students/office-365-for-lssu-students/) 🤖
 - **Lakeland Community College**: [Microsoft 365](https://lakelandcc.teamdynamix.com/TDClient/2001/Portal/KB/Search?SearchText=%2523Office365) 🤖
@@ -354,7 +354,7 @@
 - **Mansfield University of Pennsylvania**: [Microsoft 365](https://helpdesk.commonwealthu.edu/TDClient/66/Portal/KB/Article/3452/Personal-Computer-Software-Purchasing-Info) 🤖
 - **Marion Military Institute**: [Microsoft 365](https://marionmilitary.edu/microsoft-office-365/) 🤖
 - **Marquette University**: [Microsoft 365](https://www.marquette.edu/its/help/softwarediscounts.shtml) 🤖
-- **Marshall University**: [Microsoft Copilot Chat](https://www.marshall.edu/it/software) 🤖
+- **Marshall University**: [Microsoft Copilot Chat](https://www.marshall.edu/it/software) 🤖, [Microsoft 365](https://www.marshall.edu/it/recommendations/) 🤖
 - **Marshalltown Community College**: [Microsoft OneDrive (1 TB)](https://www.iavalley.edu/resources/resources-for-current-students/technology-services.html) 🤖, [Microsoft 365](https://www.iavalley.edu/resources/resources-for-current-students/technology-services.html) 🤖
 - **Marymount University**: [Microsoft 365](https://marymount.edu/academics/college-of-business-innovation-leadership-and-technology/school-of-design-and-art/graduate-programs/interior-design-ma/technology/) 🤖
 - **Maryville University**: [Microsoft 365](https://www.maryville.edu/technology-requirements/) 🤖
@@ -399,6 +399,7 @@
 - **Monroe Community College**: [Read&Write](https://www.monroecc.edu/student-services/disability-services/assistive-technology/reading-programs.html) 🤖, [Fusion, ZoomText, or JAWS](https://www.monroecc.edu/student-services/disability-services/assistive-technology/screen-readers.html) 🤖
 - **Monroe County Community College**: [Microsoft 365](https://www.monroeccc.edu/husky-portal-microsoft-365-how-to) 🤖
 - **Monroe University**: [Microsoft 365](https://www.monroeu.edu/right-know/it-department-frequently-asked-questions) 🤖
+- **Montana State University**: [Microsoft 365](https://www.montana.edu/students/) 🤖
 - **Montana State University - Northern**: [Microsoft 365](https://www.msun.edu/its/o365/students/index.aspx) 🤖
 - **Montana State University Billings**: [Microsoft 365](https://www.msubillings.edu/it/software/office365/index.htm) 🤖, [Read&Write text-to-speech toolbar](https://www.msubillings.edu/dss/current-students.htm) 🤖
 - **Montclair State University**: [Microsoft 365](https://inside.montclair.edu/news/free-microsoft-office) 🤖
@@ -606,6 +607,7 @@
 - **St. Petersburg College**: [Microsoft 365](https://www.spcollege.edu/current-students/learning-resources/microsoft-free-for-students) 🤖
 - **Stark State College**: [Microsoft 365](https://estudent.starkstate.edu/tech-support/) 🤖
 - **State University of New York at Oneonta**: [Microsoft 365](https://suny.oneonta.edu/its) 🤖
+- **State University of New York at Oswego**: [Microsoft 365](https://oswego.teamdynamix.com/TDClient/277/Portal/KB/Search?SearchText=%2523software) 🤖
 - **State University of New York at Plattsburgh**: [Microsoft 365](https://www.plattsburgh.edu/academics/resources/technology/new-student-guide.html) 🤖
 - **State University of New York College at Potsdam**: [Microsoft 365](https://www.potsdam.edu/about/administrative-offices/computing-technology-services/services/office-365) 🤖
 - **State University of New York College of Environmental Science and Forestry**: [Microsoft 365](https://www.esf.edu/computing/services/software.php) 🤖
@@ -1039,12 +1041,13 @@
 - **Turku University of Applied Sciences**: [Microsoft 365](https://www.turkuamk.fi/en/about-us/contact-us/it-services/) 🤖
 - **University of Helsinki**: [Microsoft 365 Apps for your own devices](https://helpdesk.it.helsinki.fi/en/information-security-and-cloud-services/cloud-services/microsoft-365-services)
 
-## France · 10 schools
+## France · 11 schools
 
 - **American Business School of Paris**: [Microsoft 365](https://www.american-business-college-paris.com/student-life/student-services) 🤖
 - **American University of Paris**: [OneDrive](https://www.aup.edu/it-services/get-started/student) 🤖, [Microsoft 365](https://www.aup.edu/it-services/get-started/student) 🤖
 - **Esmod**: [Microsoft 365](https://www.esmod.com/en/schools/student-life/) 🤖, [OneDrive](https://www.esmod.com/en/schools/student-life/) 🤖
 - **Université d'Orléans**: [Microsoft 365](https://www.univ-orleans.fr/fr/numerique/assistance/etudiant) 🤖
+- **Université de Montpellier**: [Microsoft 365](https://www.umontpellier.fr/campus/sante-social-et-handicap/accompagnement-social-et-financier-des-etudiants) 🤖
 - **Université de Pau et des Pays de l'Adour**: [Microsoft 365](https://formation.univ-pau.fr/fr/vie-etudiante/outils-numeriques-adresse-mail-etudiante/suite-office-365-gratuite.html) 🤖
 - **Université de Toulon**: [Microsoft 365](https://ent.univ-tln.fr/compte-et-services-numeriques-pour-les-etudiants/) 🤖
 - **Université de Versailles Saint-Quentin-en-Yvelines**: [Microsoft 365](https://www.uvsq.fr/office-365) 🤖
@@ -1237,7 +1240,7 @@
 - **Ara Institute of Canterbury**: [Microsoft 365](https://subjectguides.ara.ac.nz/getsetupforstudy/howdoi) 🤖
 - **Massey University**: [Microsoft 365](https://www.massey.ac.nz/student-life/starting-university/get-set-up-on-masseys-systems/) 🤖
 - **Open Polytechnic**: [Microsoft 365](https://www.openpolytechnic.ac.nz/current-students/open-polytechnic-online/accessing-your-student-email-and-free-office-365/) 🤖
-- **University of Auckland**: [Microsoft 365 apps](https://www.auckland.ac.nz/en/students/digital-tools-support/software-storage/365-apps/365apps-introduction.html)
+- **University of Auckland**: [Microsoft 365 apps](https://www.auckland.ac.nz/en/students/digital-tools-support/software-storage/365-apps/365apps-introduction.html), [OneDrive](https://www.auckland.ac.nz/en/students/digital-tools-support/software-storage/onedrive.html) 🤖
 - **University of Canterbury**: [Read & Write support software](https://www.canterbury.ac.nz/study/study-support-info/study-support/assistive-technology/assistive-technologies), [One terabyte of OneDrive storage](https://www.canterbury.ac.nz/life/it-logins-and-tools), [Microsoft Azure dev tools (CSSE papers)](https://www.canterbury.ac.nz/study/academic-study/engineering/schools-and-departments-engineering-forestry-product-design/computer-science-and-software-engineering-department/additional-resources/resources-for-students/microsoft-azure-dev-tools-for-teaching) 🤖
 - **University of Otago**: [EndNote and Microsoft 365](https://ask.otago.ac.nz/knowledgebase/article/KA-10001984/en-us)
 

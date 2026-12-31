@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Claremont McKenna College
 
-**8 offers** · [School website](https://www.cmc.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/claremont-mckenna-college.toml)
+**11 offers** · [School website](https://www.cmc.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/claremont-mckenna-college.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -36,6 +36,9 @@ Details for each one are under its field below.
 
 - **[Bus, shuttle or transit rides](https://www.cmc.edu/human-resources/foothill-transit-class-pass)**: Free rides on Foothill Transit local and Silver Streak buses with the Class Pass. Foothill Transit local and Silver Streak buses only. Bring your student ID to TCCS Connection (Honnold/Mudd Library) to get a Class Pass. *For: CMC students enrolled in at least one unit; faculty and staff.* Checked 2026-12-30 ✅ 🤖
 
-## Health, counselling and gym · 1
+## Health, counselling and gym · 4
 
+- **[HIV and pregnancy testing](https://www.cmc.edu/student-life/health-and-wellbeing/community-resources)**: Free HIV and pregnancy testing and education at Health Education Outreach (330 E. 8th St., Telephone Building). Visit Health Education Outreach at 330 E. 8th St. (Telephone Building). *For: Claremont Colleges students.* Checked 2027-01-01 ✅ 🤖
+- **[Monsour Counseling and Psychological Services (MCAPS)](https://www.cmc.edu/student-life/health-and-wellbeing/health-insurance/health-insurance-faq)**: Counseling and psychological services through The Claremont Colleges' MCAPS regardless of insurance status. *For: All Claremont McKenna College students.* Checked 2027-01-01 ✅ 🤖
+- **[Student Health Services (SHS) appointments](https://www.cmc.edu/student-life/health-and-wellbeing/health-insurance/health-insurance-faq)**: Advance-scheduled medical appointments at The Claremont Colleges' Student Health Services regardless of insurance status. Fees may be charged for services depending on the type of treatment. Schedule appointments in advance with SHS. *For: All Claremont McKenna College students.* Checked 2027-01-01 ✅ 🤖
 - **[TimelyCare](https://www.cmc.edu/student-life/health-and-wellbeing/mental-health)**: Online counselling and health support. Register for TimelyCare with your short @cmc.edu address. *For: CMC students.* Checked 2026-12-30 ✅ 🤖

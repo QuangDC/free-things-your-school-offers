@@ -23,3 +23,12 @@ limits = "Online only; no psychiatric care provided"
 source = "https://cityu.edu/student-services/counseling-center/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Global Mentorship Initiative (GMI)"
+category = "career"
+summary = "Matching with a corporate mentor for guidance on career planning, networking, leadership development, and workplace skills."
+who = "City University of Seattle students"
+source = "https://cityu.edu/student-services/career-services/"
+checked = 2027-01-01
+found_by = "script"

@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Mountwest Community and Technical College
 
-**8 offers** · [School website](https://www.mctc.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/mountwest-community-and-technical-college.toml)
+**9 offers** · [School website](https://www.mctc.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/mountwest-community-and-technical-college.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -23,9 +23,10 @@ Details for each one are under its field below.
 
 - **[Laptops for students](https://www.mctc.edu/laptop-program/)**: Apply for a laptop through the college's laptop loaner program. Terms and conditions apply. Log in to the student portal and select the laptop request tile. *For: Currently enrolled students.* Checked 2026-12-30 ❔ 🤖
 
-## Help with classes · 1
+## Help with classes · 2
 
 - **[Brainfuse](https://www.mctc.edu/academics/online-learning/)**: Free 24/7 live online tutoring. In a Blackboard course, open Resources, Support & Policies and click Brainfuse HelpNow. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[E-ZStart introductory course](https://www.mctc.edu/student-services/)**: Free 3-hour introductory course guiding first-time adult students through the college process. 3-hour introductory course. *For: First-time adult students.* Checked 2027-01-01 ✅ 🤖
 
 ## Printing · 1
 

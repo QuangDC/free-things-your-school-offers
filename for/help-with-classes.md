@@ -3,7 +3,7 @@
 
 **Good for:** Someone to explain a hard subject, free courses, exam practice.
 
-1339 offers · 1159 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+1345 offers · 1164 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -20,7 +20,7 @@
 - [AlgoExpert questions](https://education.github.com/pack): Practice questions for programming job interviews.
 - [AWS Educate](https://aws.amazon.com/education/awseducate/): Free cloud and AI lessons with hands-on labs from Amazon.
 
-## United States · 880 schools
+## United States · 882 schools
 
 - **Academy of Art University**: [Amber Book ARE test prep](https://architecture.academyart.edu/portfolio-item/ipal-shorter-path-to-licensure/) 🤖
 - **Adelphi University**: [LinkedIn Learning video courses](https://www.adelphi.edu/it-services/linkedin-learning/) 🤖
@@ -200,6 +200,7 @@
 - **CUNY College of Staten Island**: [Tutoring](https://www.csi.cuny.edu/students/academic-assistance/tutoring) 🤖, [LinkedIn Learning](https://www.csi.cuny.edu/online-resources/linkedin-learning/linkedin-learning-faqs) 🤖
 - **CUNY John Jay College of Criminal Justice**: [Tutoring](https://www.jjay.cuny.edu/student-life/student-resources) 🤖
 - **CUNY York College**: [LinkedIn Learning](https://www.york.cuny.edu/ctlet/teaching-and-learning-tools/linkedin-learning) 🤖
+- **Curry College**: [Tutoring](https://www.curry.edu/academics/academic-student-resources/academic-success) 🤖
 - **Cuyahoga Community College District**: [Tutoring](https://www.tri-c.edu/tutoring/index.html) 🤖
 - **Cuyamaca College**: [Tutoring](https://www.cuyamaca.edu/student-support/tutoring-center/index.php) 🤖
 - **Cypress College**: [Math, physics and statistics tutoring](https://www.cypresscollege.edu/academics/divisions-special-programs/librarylrc/library-learning-resource-center/learning-resource-center/mathematics-learning-center/) 🤖
@@ -326,6 +327,7 @@
 - **Heartland Community College**: [LinkedIn Learning](https://www.heartland.edu/success/) 🤖
 - **Heidelberg University**: [Academic support and peer tutoring](https://inside.heidelberg.edu/departments-offices/owen-center/academic-support) 🤖
 - **Heritage University**: [Academic Skills Center](https://heritage.edu/student-resources/) 🤖
+- **Highland Community College (highlandcc.edu)**: [Tutoring](https://www.highlandcc.edu/studentlife/tutoring/) 🤖
 - **Hill College**: [Brainfuse](https://www.hillcollege.edu/Student/Advising/Brainfuse.html) 🤖, [In-person peer tutoring](https://hillcollege.edu/Student/Advising/Tutoring.html) 🤖
 - **Hinds Community College**: [Tutoring](https://www.hindscc.edu/student-services) 🤖
 - **Hocking College**: [Tutoring](https://www.hocking.edu/academic-support) 🤖
@@ -488,7 +490,7 @@
 - **Mount Mary University**: [Tutoring](https://mtmary.edu/student-experience/student-success-center/student-success-center) 🤖
 - **Mount Saint Mary College**: [Tutoring](https://www.msmc.edu/life-at-the-mount/center-for-academic-and-career-services/tutoring-services-and-writing-center/) 🤖
 - **Mount St. Mary's University**: [Tutoring](https://msmary.edu/academics/student-success/learning-services.html) 🤖
-- **Mountwest Community and Technical College**: [Brainfuse](https://www.mctc.edu/academics/online-learning/) 🤖
+- **Mountwest Community and Technical College**: [Brainfuse](https://www.mctc.edu/academics/online-learning/) 🤖, [E-ZStart introductory course](https://www.mctc.edu/student-services/) 🤖
 - **Muskingum University**: [Tutoring](https://www.muskingum.edu/academics/tutoring) 🤖
 - **Napa Valley College**: [Tutoring](https://www.napavalley.edu/student-services-and-resources/academic-support-programs/index.html) 🤖
 - **Nash Community College**: [Tutor.com](https://www.nashcc.edu/campus-life/student-resources/early-intervention/) 🤖
@@ -903,11 +905,12 @@
 - **Yuba College**: [Tutoring](https://yc.yccd.edu/student/tutoring/) 🤖
 - **Zane State College**: [Tutoring](https://www.zanestate.edu/tutoring-facts/) 🤖
 
-## Australia · 21 schools
+## Australia · 22 schools
 
 - **Adelaide University**: [Assignment feedback and study help](https://adelaide.edu.au/students/student-services/academic-support/), [Peer Assisted Study Sessions](https://adelaide.edu.au/students/student-services/academic-support/)
 - **Avondale University**: [Studiosity](https://www.avondale.edu.au/library/resources/) 🤖
 - **Bendigo TAFE**: [Study Support](https://www.bendigotafe.edu.au/study-with-us/student-support/BT-Learning-Support) 🤖
+- **Bond University**: [Academic Skills Centre](https://bond.edu.au/current-students/study-information/academic-integrity/academic-misconduct-and-how-to-avoid-it) 🤖
 - **Charles Darwin University**: [Tutoring](https://www.cdu.edu.au/current-students/life-health-wellbeing) 🤖
 - **Christian Heritage College, Brisbane, Australia**: [Study support](https://www.chc.edu.au/community/student-services) 🤖
 - **Crossway College**: [Tutoring](https://bst.qld.edu.au/study/faqs/) 🤖
@@ -1011,7 +1014,7 @@
 - **UNINOVE**: [Voxy](https://www.uninove.br/beneficios-ao-aluno) 🤖
 - **Universidade Municipal de São Caetano do Sul**: [Altissia language courses](https://uscs.edu.br/vantagens-uscs/) 🤖
 
-## Canada · 31 schools
+## Canada · 32 schools
 
 - **Algonquin College**: [Coaching Lab individual and group coaching](https://www.algonquincollege.com/slc/?p=1957) 🤖, [Academic skills workshops](https://www.algonquincollege.com/slc/?p=1957) 🤖, [LinkedIn Learning](https://www.algonquincollege.com/studentsupportservices/career-online-resources/) 🤖
 - **British Columbia Institute of Technology**: [Tutoring](https://www.bcit.ca/learning-commons/peer-tutoring/) 🤖, [BCIT free online courses](https://www.bcit.ca/current-students/) 🤖
@@ -1043,6 +1046,7 @@
 - **University of Saskatchewan**: [Tutoring](https://admissions.usask.ca/campus-life/housing.php) 🤖
 - **University of Victoria**: [Software and making workshops](https://www.uvic.ca/library/rooms-technology/media-and-making/index.php) 🤖
 - **University of Waterloo**: [LinkedIn Learning](https://uwaterloo.atlassian.net/wiki/spaces/ISTSERV/pages/42582769897/LinkedIn+Learning), [Tutoring](https://uwaterloo.ca/students/academic-success/learning-support/tutoring) 🤖
+- **University of Western Ontario**: [Anti-Indigenous Racism online module](https://indigenous.uwo.ca/knowledge-building/online-learning-resources.html) 🤖
 - **Vanguard College**: [Assignment and proofreading help](https://www.vanguardcollege.com/current-students/academic-success-centre) 🤖
 
 ## Chile · 4 schools
@@ -1354,7 +1358,8 @@
 - **IT Park University**: [Online courses](https://itpu.uz/en/master) 🤖
 - **TEAM University Tashkent**: [Online courses and certifications](https://teamuni.uz/en/student-support) 🤖
 
-## Vietnam · 2 schools
+## Vietnam · 3 schools
 
+- **Ho Chi Minh City University of Economics and Finance**: [Extra English classes (Anh văn dự bị)](https://www.uef.edu.vn/nganh/ky-thuat-phan-mem-22034) 🤖
 - **Posts and Telecommunications Institute of Technology**: [English Presentation Skills course for CLC students](https://clc.ptit.edu.vn/en/khoa-hoc-english-presentation-skills-mien-phi-danh-cho-sinh-vien-clc-ptit-noi-su-tu-tin-duoc-bat-mic/) 🤖
 - **Thai Binh Duong University**: [Second foreign language courses (Học ngoại ngữ 2)](https://tbd.edu.vn/nganh-hoc/ky-thuat-phan-mem/) 🤖

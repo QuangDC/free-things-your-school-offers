@@ -49,3 +49,13 @@ who = "RCA students"
 how = "Not stated on the page."
 source = "https://www.rca.ac.uk/study/the-rca-experience/living-costs/"
 checked = 2026-12-30
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential consultations and short-term counselling up to 6 sessions under BACP ethical codes."
+who = "All Royal College of Art students"
+limits = "Short-term counselling, up to 6 sessions."
+source = "https://www.rca.ac.uk/study/the-rca-experience/student-wellbeing/"
+checked = 2027-01-01
+found_by = "script"

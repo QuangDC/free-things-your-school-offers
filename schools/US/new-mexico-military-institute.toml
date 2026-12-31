@@ -23,3 +23,14 @@ limits = "Scheduled counseling is 6 visits per year; TalkNow is 24/7."
 source = "https://www.nmmi.edu/cadet-counseling-center/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Marshall Infirmary visits"
+category = "health"
+summary = "No-charge office visits and confinement for minor illnesses and injuries at the 38-bed campus Marshall Infirmary (nurse on duty 24/7)."
+who = "NMMI cadets"
+how = "Call (575) 624-8235 or attend sick call Monday–Friday starting at 7:00 a.m."
+limits = "Billed separately for lab tests or prescribed drugs; no hospitalization, dental, or sub-specialty care."
+source = "https://www.nmmi.edu/campus-life/cadet-life/"
+checked = 2027-01-01
+found_by = "script"

@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Canada
 
-**311 offers · 116 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**313 offers · 116 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
@@ -101,13 +101,13 @@ Press a school to see what it offers, sorted by field of study.
 - **[University of New Brunswick](CA/university-of-new-brunswick.md)** · 3 offers, 1 software and subscriptions
 - **[University of Northern British Columbia](CA/university-of-northern-british-columbia.md)** · 1 offer
 - **[University of Ottawa](CA/university-of-ottawa.md)** · 1 offer
-- **[University of Regina](CA/university-of-regina.md)** · 5 offers, 5 software and subscriptions
+- **[University of Regina](CA/university-of-regina.md)** · 6 offers, 5 software and subscriptions
 - **[University of Saskatchewan](CA/university-of-saskatchewan.md)** · 1 offer
 - **[University of the Fraser Valley](CA/university-of-the-fraser-valley.md)** · 5 offers
 - **[University of Toronto](CA/university-of-toronto.md)** · 16 offers, 9 software and subscriptions
 - **[University of Victoria](CA/university-of-victoria.md)** · 4 offers, 1 software and subscriptions
 - **[University of Waterloo](CA/university-of-waterloo.md)** · 5 offers, 2 software and subscriptions
-- **[University of Western Ontario](CA/university-of-western-ontario.md)** · 2 offers, 2 software and subscriptions
+- **[University of Western Ontario](CA/university-of-western-ontario.md)** · 3 offers, 2 software and subscriptions
 - **[Université de Hearst](CA/universite-de-hearst.md)** · 1 offer, 1 software and subscriptions
 - **[Université de Montréal](CA/universite-de-montreal.md)** · 2 offers, 2 software and subscriptions
 - **[Université du Québec à Chicoutimi](CA/universite-du-quebec-a-chicoutimi.md)** · 1 offer

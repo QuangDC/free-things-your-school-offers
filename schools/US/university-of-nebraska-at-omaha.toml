@@ -42,3 +42,34 @@ limits = "No walk-in appointments at this time; enrolled students only."
 source = "https://www.unomaha.edu/student-life/student-safety/student-legal-services/index.php"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Discover with Durango"
+category = "culture"
+summary = "Monthly program offering free Omaha metro arts, culture, music, entertainment, and sports experiences."
+who = "University of Nebraska at Omaha students"
+how = "Check the Discover with Durango Schedule on the UNO website."
+limits = "Monthly program."
+source = "https://www.unomaha.edu/student-life/spirit-tradition-signature-events/index.php"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Maverick Meals"
+category = "food"
+summary = "Monthly free meal event on or off campus for lunch, dinner, or late night to encourage student socializing."
+who = "University of Nebraska at Omaha students"
+how = "Check the Maverick Meals Schedule on the UNO website."
+limits = "One meal event each month."
+source = "https://www.unomaha.edu/student-life/spirit-tradition-signature-events/index.php"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Fontenelle Forest day passes"
+category = "culture"
+summary = "Free day passes to Fontenelle Forest through a partnership with Criss Library."
+who = "UNO students, faculty, and staff"
+source = "https://www.unomaha.edu/criss-library/about-us/service-learning.php"
+checked = 2027-01-01
+found_by = "script"

@@ -3,7 +3,7 @@
 
 **Good for:** Drawing and testing parts and buildings, making prototypes.
 
-278 offers · 193 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+279 offers · 194 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -154,6 +154,10 @@
 ## Austria · 1 school
 
 - **University of Art and Design Linz**: [ArchiCAD](https://www.kunstuni-linz.at/en/universitaet/organisation/zentrale-verwaltung/zentraler-informatikdienst/software-ueberblick) 🤖, [Vectorworks](https://www.kunstuni-linz.at/en/universitaet/organisation/zentrale-verwaltung/zentraler-informatikdienst/software-ueberblick) 🤖, [Autodesk](https://www.kunstuni-linz.at/en/universitaet/organisation/zentrale-verwaltung/zentraler-informatikdienst/software-ueberblick) 🤖
+
+## Bahrain · 1 school
+
+- **University of Bahrain**: [MATLAB](https://www.uob.edu.bh/students/current-students/it-resources-ar/?lang=ar) 🤖
 
 ## Canada · 10 schools
 

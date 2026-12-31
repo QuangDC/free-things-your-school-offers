@@ -22,3 +22,23 @@ how = "Join the activities offered by the student life office (BVE)"
 source = "https://www.umontpellier.fr/campus/vie-etudiante"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "University-funded Microsoft 365 license available free of charge to all UM students."
+who = "All Université de Montpellier students"
+source = "https://www.umontpellier.fr/campus/sante-social-et-handicap/accompagnement-social-et-financier-des-etudiants"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Movie screenings (projections ciné gratuites)"
+category = "culture"
+summary = "Free movie screenings hosted twice a month on Wednesdays at the Maison des étudiants (MDE) Richter."
+who = "Université de Montpellier students"
+how = "Attend at the Maison des étudiants (MDE) Richter."
+limits = "Two Wednesdays per month."
+source = "https://www.umontpellier.fr/campus/vie-etudiante/lieux-de-vie-etudiante"
+checked = 2027-01-01
+found_by = "script"

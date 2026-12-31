@@ -11,3 +11,24 @@ how = "Make an appointment with Student Legal Services."
 source = "https://studentlife.tamu.edu/program-areas/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "TELUS Health Student Support"
+category = "health"
+summary = "24/7 confidential virtual counseling by phone and chat in multiple languages, plus wellbeing content."
+who = "Texas A&M students"
+how = "Download the TELUS Health Student Support app from the App Store or Google Play."
+limits = "Short-term counseling by telehealth; extra languages depend on availability."
+source = "https://uhs.tamu.edu/mental-health/student-support.html"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "LIFT app"
+category = "health"
+summary = "Virtual fitness sessions included through the TELUS Health Student Support app."
+who = "Texas A&M students"
+how = "Access through the TELUS Health Student Support app."
+source = "https://uhs.tamu.edu/mental-health/student-support.html"
+checked = 2027-01-01
+found_by = "script"

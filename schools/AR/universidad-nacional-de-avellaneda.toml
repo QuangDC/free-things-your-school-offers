@@ -22,3 +22,14 @@ how = "Join through the university's sports area"
 source = "https://undav.edu.ar/secretarias/bienestar-universitario/deportes-recreacion"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Childcare playroom (Ludoteca)"
+category = "other"
+summary = "Free early-childhood care and playroom (Ludoteca 'María Elena Walsh') for children while parents study or work."
+who = "UNDAV students, faculty, and non-teaching staff"
+how = "Complete the pre-registration form (downloaded online or picked up at the Ludoteca) and submit with documents for an interview."
+limits = "Children aged 2 to 6; Mon–Fri, 8:00 a.m.–10:00 p.m., Sede Piñeyro (Mario Bravo 1460)."
+source = "https://undav.edu.ar/secretarias/bienestar-universitario/ludoteca"
+checked = 2027-01-01
+found_by = "script"

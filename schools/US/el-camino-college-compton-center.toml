@@ -42,3 +42,23 @@ how = "Go to timelycare.com/comptoncollege."
 source = "https://www.compton.edu/student-support/student-equity/resources.aspx"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Exam supplies (Scantrons, blue books, pencils)"
+category = "other"
+summary = "Free Scantrons, blue books, and pencils at the Emily B. Hart-Holifield Library."
+who = "Currently registered Compton College students"
+how = "Visit the Emily B. Hart-Holifield Library."
+source = "https://www.compton.edu/library/student-services/supplies.aspx"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Immigration legal services (CHIRLA)"
+category = "other"
+summary = "Free immigration consultations, DACA renewal, naturalization, family-based immigration, and know-your-rights sessions through CHIRLA."
+who = "Compton College / community college students"
+how = "Schedule an appointment via CHIRLA's Higher Education Legal Services page or email studentlegalservices@chirla.org."
+source = "https://www.compton.edu/library/student-services/support-services.aspx"
+checked = 2027-01-01
+found_by = "script"

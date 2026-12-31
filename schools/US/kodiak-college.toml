@@ -32,3 +32,23 @@ how = "Use the UAA Microsoft Office 365 page for access and training."
 source = "https://koc.alaska.edu/student-support/technology-support/software-resources.cshtml"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Athletics game tickets"
+category = "culture"
+summary = "Free student tickets to many University of Alaska Anchorage SeawolfNation games."
+who = "UAA students (including Kodiak College)"
+limits = "Applies to many games at Alaska Airlines Center and Seawolf Sports Complex in Anchorage."
+source = "https://www.uaa.alaska.edu/about/administrative-services/departments/information-technology-services/our-services/hardware-software/software/"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "OneDrive"
+category = "storage"
+summary = "Unlimited OneDrive cloud storage provided through Office 365."
+who = "University of Alaska students"
+how = "Access through your University of Alaska Office 365 account."
+source = "https://www.uaa.alaska.edu/about/administrative-services/departments/information-technology-services/our-services/hardware-software/software/"
+checked = 2027-01-01
+found_by = "script"

@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # University of Chester
 
-**7 offers** · [School website](https://www.chester.ac.uk) · [All schools in United Kingdom](../GB.md) · [Edit this school](../../schools/GB/university-of-chester.toml)
+**9 offers** · [School website](https://www.chester.ac.uk) · [All schools in United Kingdom](../GB.md) · [Edit this school](../../schools/GB/university-of-chester.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -35,6 +35,8 @@ Details for each one are under its field below.
 
 - **[Chester Credentials short courses](https://www.chester.ac.uk/about/news/articles/free-services-for-all-students/)**: Bite-sized courses that build a specific skill and add to a skills portfolio for your career. No limits are stated on the page. Follow the Chester Credentials link on the student services page. *For: University of Chester students.* Checked 2026-12-30 ✅
 
-## Health, counselling and gym · 1
+## Health, counselling and gym · 3
 
+- **[Counselling (Student Assistance Programme)](https://www.chester.ac.uk/student-life/student-support/wellbeing-and-mental-health/)**: Therapy sessions plus access to legal advisers, medical professionals, and an interpreter language line. Up to six counselling sessions per issue, per academic year. Access through the university's Student Assistance Programme. *For: All University of Chester students.* Checked 2027-01-01 ❔ 🤖
 - **[Free fitness classes, activity sessions and courts](https://www.chester.ac.uk/about/news/articles/free-services-for-all-students/)**: Fitness classes, casual activity sessions, and use of tennis and squash courts at Exton Park. Class places are limited; clubs get priority on courts in term time. The 7-a-side football league costs extra. Book your place on the online timetable before you go. *For: All University of Chester students.* Checked 2026-12-30 ✅
+- **[Wisdom app](https://www.chester.ac.uk/student-life/student-support/wellbeing-and-mental-health/)**: Live Chat support with counsellors plus wellbeing trackers and mini health checks. Use the Live Chat feature on the Wisdom app when a counsellor is online. *For: All current University of Chester students.* Checked 2027-01-01 ✅ 🤖

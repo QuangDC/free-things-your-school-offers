@@ -11,3 +11,13 @@ limits = "Up to 12 counselling visits per year; outside the US only TalkNow."
 source = "https://www.curry.edu/student-life/health-and-wellness/timelycare"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Free peer tutoring appointments booked through the myCurry portal."
+who = "Curry College students"
+how = "Book via the myCurry portal on the 'Academic Support' tab under 'Academic Tutoring'."
+source = "https://www.curry.edu/academics/academic-student-resources/academic-success"
+checked = 2027-01-01
+found_by = "script"

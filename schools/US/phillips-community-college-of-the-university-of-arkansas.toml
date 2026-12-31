@@ -12,3 +12,34 @@ limits = "SSS peer/professional tutoring is limited to SSS-qualified students; o
 source = "https://www.pccua.edu/study-labs-tutoring/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Career closet"
+category = "career"
+summary = "Lightly worn professional men's and women's clothing for interviews and job-related meetings."
+who = "PCCUA students"
+how = "Contact Shawndus Gregory at sgregory@pccua.edu."
+source = "https://www.pccua.edu/student-support/"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Rowdy Ride campus shuttle"
+category = "transport"
+summary = "Free transportation to and from the PCCUA campus for enrolled Helena campus students."
+who = "Enrolled students on the Helena campus"
+how = "See https://www.pccua.edu/rowdy-ride/ for details."
+limits = "Helena campus students only."
+source = "https://www.pccua.edu/student-support/"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "TRIO Student Support Services (SSS)"
+category = "other"
+summary = "Academic advising, course selection, cultural enrichment, and financial aid counseling and assistance."
+who = "Eligible low-income, first-generation, or disabled students"
+limits = "Must meet TRIO SSS eligibility requirements."
+source = "https://www.pccua.edu/student-support-services-trio/"
+checked = 2027-01-01
+found_by = "script"

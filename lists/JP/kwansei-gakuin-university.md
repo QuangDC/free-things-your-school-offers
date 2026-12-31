@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Kwansei Gakuin University
 
-**14 offers** · [School website](http://www.kwansei.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/kwansei-gakuin-university.toml)
+**16 offers** · [School website](http://www.kwansei.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/kwansei-gakuin-university.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -27,6 +27,11 @@ Details for each one are under its field below.
 - **[SPSS Amos](https://ict.kwansei.ac.jp/guide/site_license/1906292/)**: Software for structural equation modelling and path analysis. Licence runs per school year. Only while enrolled. Apply through the site-licence request form for SPSS, Amos and Maple. *For: Enrolled regular students of Kwansei Gakuin University and junior college.* Checked 2026-12-31 ❔ 🤖
 - **[SPSS Statistics](https://ict.kwansei.ac.jp/guide/site_license/1906292/)**: Statistical analysis software for surveys and data. Licence runs per school year; a new key and re-application are needed each year. Only while enrolled. Apply through the site-licence request form for SPSS, Amos and Maple. *For: Enrolled regular students of Kwansei Gakuin University and junior college.* Checked 2026-12-31 ❔ 🤖
 - **[Stata](https://ict.kwansei.ac.jp/guide/site_license/1906292/)**: Statistics and data analysis software (Stata/SE). Licence runs per school year and needs re-application; only while enrolled. Apply through the Stata site-licence request form. *For: Enrolled regular students of Kwansei Gakuin University.* Checked 2026-12-31 ❔ 🤖
+
+## Writing, languages, journalism and humanities · 2
+
+- **[Kyoto National Museum (京都国立博物館)](https://www.kwansei.ac.jp/campuslife/student_merit.html)**: Free admission to the Heisei Chishinkan permanent gallery via the Campus Members program. Heisei Chishinkan permanent gallery only; special exhibitions are discounted. Show your student ID card at the Kyoto National Museum. *For: Kwansei Gakuin University students (including international students) and faculty/staff.* Also for: Museums, films, sport and fun. Checked 2027-01-01 ✅ 🤖
+- **[National Museum of Ethnology (国立民族学博物館)](https://www.kwansei.ac.jp/campuslife/student_merit.html)**: Free admission to main and special exhibitions plus free research performances and film screenings. Present your student ID card at the ticket counter. *For: Kwansei Gakuin University students (including international students) and faculty/staff.* Also for: Museums, films, sport and fun. Checked 2027-01-01 ✅ 🤖
 
 ## Papers, notes and storage · 1
 

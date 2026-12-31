@@ -23,3 +23,23 @@ limits = "You need your University of Maine login credentials"
 source = "https://www.umfk.edu/offices/distance-education/technical-support/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Outdoor equipment loans"
+category = "other"
+summary = "Free outdoor gear for kayaking, hiking, hunting, fishing, biking, snowmobiling, and snowshoeing."
+who = "University of Maine at Fort Kent students"
+limits = "Much of the needed equipment is available."
+source = "https://www.umfk.edu/student-life/"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Skiing at Lonesome Pines Trails"
+category = "culture"
+summary = "Free skiing for students at nearby Lonesome Pines Trails."
+who = "University of Maine at Fort Kent students"
+limits = "At nearby Lonesome Pines Trails."
+source = "https://www.umfk.edu/student-life/"
+checked = 2027-01-01
+found_by = "script"

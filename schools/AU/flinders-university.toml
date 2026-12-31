@@ -71,3 +71,14 @@ limits = "Up to 5 PCs or Macs and 5 tablets; ends when you graduate"
 source = "https://students.flinders.edu.au/support/computing"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Printing (standalone Masters, PG & HDR)"
+category = "printing"
+summary = "Free campus printing for postgraduate, HDR, and standalone Masters degree students."
+who = "Flinders Postgraduate, HDR, and standalone Masters students"
+how = "For printing enquiries, contact Flinders IT Service Desk on 82012345 (option 3) or submit an IT help form."
+limits = "Students in combined Bachelor and Masters degrees do not receive free printing."
+source = "https://students.flinders.edu.au/support/computing/it-on-campus"
+checked = 2027-01-01
+found_by = "script"

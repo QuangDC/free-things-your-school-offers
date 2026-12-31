@@ -3,13 +3,13 @@
 
 **Good for:** Following markets and companies, learning job skills. For Excel and PowerPoint, see Papers, notes and storage.
 
-284 offers · 259 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+287 offers · 261 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
 - [JMP Student Edition](https://www.jmp.com/en/academic/jmp-student-edition): Menu-driven statistics and data visualization software for Windows and macOS.
 
-## United States · 190 schools
+## United States · 192 schools
 
 - **Adelphi University**: [Wall Street Journal](https://www.adelphi.edu/library-services/) 🤖, [LinkedIn Learning video courses](https://www.adelphi.edu/it-services/linkedin-learning/) 🤖
 - **Angelo State University**: [Coursera](https://www.angelo.edu/academics/coursera.php) 🤖
@@ -69,7 +69,7 @@
 - **Green River College**: [LinkedIn Learning for students](https://libguides.greenriver.edu/logon/lynda) 🤖
 - **Greensboro College**: [LinkedIn Learning](https://www.greensboro.edu/academics/student-success/career-personal-development/linkedin-learning/) 🤖
 - **Grinnell College**: [LinkedIn Learning](https://www.grinnell.edu/about/leadership/offices-services/its/access-linkedin-learning) 🤖
-- **Gustavus Adolphus College**: [Coursera guided projects](https://career.gustavus.edu/experiences/coursera-guided-projects/) 🤖
+- **Gustavus Adolphus College**: [Coursera guided projects](https://career.gustavus.edu/experiences/coursera-guided-projects/) 🤖, [Canva Pro](https://gustavus.edu/about/administrative-offices/print-and-mail/printing-print-and-mail) 🤖
 - **Harvard University**: [Four major newspaper subscriptions](https://guides.library.harvard.edu/uraf/relax)
 - **Heartland Community College**: [LinkedIn Learning](https://www.heartland.edu/success/) 🤖
 - **Hope College**: [Wall Street Journal](https://hope.edu/library/services/information-literacy/online-tutorials.html) 🤖
@@ -81,6 +81,7 @@
 - **Jackson State Community College**: [Canva Pro](https://jscc.edu/campus-life-services/resources/) 🤖
 - **Jacksonville State University**: [LinkedIn Learning](https://www.jsu.edu/it/linkedin-learning/index.html) 🤖
 - **Jamestown Community College**: [LinkedIn Learning](https://www.sunyjcc.edu/support/career-services/toolkit) 🤖
+- **King's College**: [The Wall Street Journal](https://www.kings.edu/academics/library/Articles_and_Databases/A_Z_DB.html) 🤖
 - **Lindenwood University**: [LinkedIn Learning](https://www.lindenwood.edu/information-technology/it-applications/linkedin-learning/) 🤖
 - **Linfield University**: [Canva Pro personal account](https://news.linfield.edu/free-canva-pro-for-linfield-students/) 🤖
 - **Loyola Marymount University**: [LinkedIn Learning](https://careers.lmu.edu/) 🤖
@@ -148,6 +149,7 @@
 - **Texas State University**: [Canva Pro](https://brand.txst.edu/resources/templates/canva.html) 🤖, [LinkedIn Learning online courses](https://services.txst.edu/TDClient/39/ITAC/Requests/ServiceDet?ID=138) 🤖
 - **Texas Woman's University**: [LinkedIn Learning](https://twu.edu/technology/features-updates/) 🤖
 - **The University of Iowa**: [LinkedIn Learning](https://its.uiowa.edu/news/2024/07/boost-skills-linkedin-learning-free) 🤖
+- **The University of New Mexico**: [Qualtrics Research Core](https://qualtrics.unm.edu) 🤖
 - **The University of North Carolina at Greensboro**: [LinkedIn Learning](https://learningtech.uncg.edu/resources/instructional-resources/) 🤖
 - **the University of South Florida**: [LinkedIn Learning](https://www.usf.edu/student-affairs/student-government/tampa-sg/tampa-services-involvement/academic-toolbox.aspx) 🤖
 - **The University of Southern Mississippi**: [Coursera Career Academy courses](https://www.usm.edu/provost/coursera.php) 🤖

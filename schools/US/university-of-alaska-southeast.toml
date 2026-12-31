@@ -31,3 +31,13 @@ limits = "Download requires alaska.edu login credentials."
 source = "https://uas.alaska.edu/dss/resources/assistive_technology.html"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Foxit PDF Editor Pro"
+category = "software"
+summary = "PDF editor comparable to Adobe Acrobat Pro for Mac and Windows, activated with your UA login."
+who = "University of Alaska students, staff, and faculty"
+how = "Download from Statewide's Foxit PDF Editor page, choose SSO Login, and sign in with your UA email and passphrase."
+source = "https://uas.alaska.edu/helpdesk/software/foxit.html"
+checked = 2027-01-01
+found_by = "script"
