@@ -1,0 +1,23 @@
+name = "Buckinghamshire College Group"
+country = "GB"
+website = "https://www.buckscollegegroup.ac.uk/"
+
+[[offers]]
+name = "Campus gym"
+category = "health"
+summary = "Free access to fully equipped gyms with free weights, strength machines, cardio machines, and functional gear."
+who = "Buckinghamshire College Group students"
+limits = "Available at Aylesbury and Wycombe campuses."
+source = "https://www.buckscollegegroup.ac.uk/student-life/facilities/gym"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential advice and listening support from a trained college counsellor."
+who = "Buckinghamshire College Group students"
+how = "Visit Student Services or ask your tutor to make a referral."
+source = "https://www.buckscollegegroup.ac.uk/student-life/student-learning-support/student-services/college-counsellor"
+checked = 2026-12-31
+found_by = "script"

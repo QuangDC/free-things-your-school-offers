@@ -1,0 +1,36 @@
+name = "Washburn University"
+country = "US"
+website = "http://www.washburn.edu"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft 365 desktop apps (Word, Excel, PowerPoint, Outlook) installable on up to 5 devices."
+who = "Faculty, staff, and students"
+how = "Sign in at portal.office.com/account with your Washburn email, approve Duo, and click Install Office."
+limits = "Up to 5 devices; complimentary access lasts 1 year after graduation or last class attended."
+source = "https://www.washburn.edu/its/software-training/office-365.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Printing"
+category = "printing"
+summary = "Free semester printing credit usable at campus release stations (including Bennett 104 and Lincoln Hall)."
+who = "All students"
+how = "Print from campus computers or add the Student-Printing printer from personal/mobile devices."
+limits = "$17.50 credit per semester; no rollover or refunds; overages charged at end of semester."
+source = "https://www.washburn.edu/its/services/student-printing-services.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential short-term campus counselling (CBT, solution-focused, biofeedback, interpersonal) plus urgent care sessions."
+who = "All currently enrolled Washburn and Washburn Tech students"
+how = "Call or email to schedule (Mon–Fri, 8am–5pm) or visit Kuehne 200 for urgent care sessions."
+limits = "Short-term only; excludes ongoing court cases including disability petitions."
+source = "https://www.washburn.edu/student-life/services/counseling/index.html"
+checked = 2026-12-31
+found_by = "script"

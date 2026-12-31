@@ -1,0 +1,13 @@
+name = "California University of Science and Medicine"
+country = "US"
+website = "https://www.cusm.edu/"
+
+[[offers]]
+name = "MYgroup Student Assistance Plan"
+category = "health"
+summary = "Confidential wellbeing help, referrals, and 24-hour emergency coverage for personal, work, or school concerns."
+who = "Students and household members"
+how = "Sign into Canvas for access details."
+source = "https://cusm.edu/student/wellness_counseling"
+checked = 2026-12-31
+found_by = "script"

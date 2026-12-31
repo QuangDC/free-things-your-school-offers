@@ -1,0 +1,24 @@
+name = "Alphacrucis College"
+country = "AU"
+website = "http://ac.edu.au"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft 365 Productivity Apps including Word, PowerPoint, Excel, and Teams."
+who = "All Alphacrucis University College students"
+how = "Follow the account setup steps on the Microsoft Account and Teams page."
+source = "https://www.ac.edu.au/microsoft-account-and-teams/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Counselling and professional supervision delivered online via Microsoft Teams by supervised intern practitioners."
+who = "Alphacrucis University College students"
+how = "Complete the Counselling Intake Form on the Wellbeing Centre page."
+limits = "Subject to intern counsellor availability; not a crisis service."
+source = "https://www.ac.edu.au/current-students/wellbeing-centre/"
+checked = 2026-12-31
+found_by = "script"

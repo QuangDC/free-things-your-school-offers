@@ -1,0 +1,13 @@
+name = "The City of Liverpool College"
+country = "GB"
+website = "http://www.liv-coll.ac.uk/"
+
+[[offers]]
+name = "Campus gym and sports programme"
+category = "other"
+summary = "Free sports programme through the Students' Union with gym access, futsal, badminton, cricket, and basketball sessions."
+who = "All City of Liverpool College students."
+how = "Join automatically on enrolment via the Students' Union (COLCSU)."
+source = "https://liv-coll.ac.uk/students-union/"
+checked = 2026-12-31
+found_by = "script"

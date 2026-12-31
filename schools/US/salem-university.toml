@@ -1,0 +1,24 @@
+name = "Salem University"
+country = "US"
+website = "https://www.salemu.edu/"
+
+[[offers]]
+name = "Tutor.com"
+category = "learning"
+summary = "Individual online tutoring and 24/7 access to resources across 150+ topics via Tutor.com."
+who = "Salem University students"
+how = "Access via the Organization page in Blackboard or the tutor.com link in courses."
+limits = "Up to 5 hours per week of free individual tutoring."
+source = "https://www.salemu.edu/student-support"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "StudentLife (counselling and legal advice)"
+category = "health"
+summary = "24/7 mental health and wellness support system including counselling, financial assistance, and legal consultation."
+who = "Salem University students"
+how = "Call 1-855-695-2818 or visit StudentLifeservices.com using password SALEMSAP."
+source = "https://www.salemu.edu/student-support"
+checked = 2026-12-31
+found_by = "script"

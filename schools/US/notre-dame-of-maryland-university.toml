@@ -1,0 +1,55 @@
+name = "Notre Dame of Maryland University"
+country = "US"
+website = "https://ndm.edu"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free access to Microsoft Office (M365) including Word, Excel, PowerPoint, OneNote, Teams, and OneDrive."
+who = "Notre Dame of Maryland University students enrolled for the semester."
+how = "Sign in with your NDMU student account."
+limits = "Enrolled for the semester."
+source = "https://ndm.edu/about-us/information-technology/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Teletherapy (BetterMynd)"
+category = "health"
+summary = "Confidential virtual counseling with licensed mental health professionals available from anywhere in the U.S."
+who = "Currently enrolled Notre Dame of Maryland University students."
+how = "Schedule appointments directly through BetterMynd."
+limits = "Available anywhere in the United States."
+source = "https://ndm.edu/student-experience/counseling-center/resources-for-virtual-students/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "BetterMynd 24/7 Support Line"
+category = "health"
+summary = "24/7 phone support line connecting students directly with a licensed mental health professional with no appointment needed."
+who = "All currently enrolled Notre Dame of Maryland University students."
+how = "Call 1-844-BTR-MYND (1-844-287-6963) anytime."
+source = "https://ndm.edu/student-experience/counseling-center/resources-for-virtual-students/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "BetterMynd wellness workshops"
+category = "health"
+summary = "Virtual workshops led by licensed mental health professionals covering stress management, anxiety, relationships, self-care, and academic success."
+who = "All currently enrolled Notre Dame of Maryland University students."
+how = "Join online via BetterMynd from a computer or mobile device."
+source = "https://ndm.edu/student-experience/counseling-center/resources-for-virtual-students/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential short-term or ongoing individual counseling on campus, plus Chat with a Counselor appointments."
+who = "All currently enrolled Notre Dame of Maryland University students."
+how = "Complete the online request form on the Counseling Center page."
+source = "https://ndm.edu/student-experience/counseling-center/resources-for-on-campus-students/"
+checked = 2026-12-31
+found_by = "script"

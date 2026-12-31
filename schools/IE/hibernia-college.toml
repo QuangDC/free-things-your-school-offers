@@ -1,0 +1,13 @@
+name = "Hibernia College"
+country = "IE"
+website = "http://www.hiberniacollege.com/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential student counselling service separate from faculty for stress, anxiety, depression, family/relationship issues, and exam nerves."
+who = "All Hibernia College students."
+how = "Access through Hibernia College Student Support."
+source = "https://hiberniacollege.com/student-support/"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,13 @@
+name = "Bedford College"
+country = "GB"
+website = "https://www.bedfordcollegegroup.ac.uk/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential counselling service with appointments available throughout the week."
+who = "All Bedford College Group students"
+how = "Book directly with a counsellor, by email or text, or via Student Services."
+source = "https://bedfordcollegegroup.ac.uk/student-life/faqs/"
+checked = 2026-12-31
+found_by = "script"

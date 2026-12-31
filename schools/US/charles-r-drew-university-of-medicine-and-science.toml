@@ -1,0 +1,13 @@
+name = "Charles R. Drew University of Medicine and Science"
+country = "US"
+website = "https://www.cdrewu.edu/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Individual therapy at the Student Health and Wellness Office (SHAW) inside the Avis and Mark Ridley Thomas Wellness Center."
+who = "All enrolled Charles R. Drew University students."
+how = "Visit or contact the Student Health and Wellness Office (SHAW)."
+source = "https://www.cdrewu.edu/student-services/health-and-wellness/"
+checked = 2026-12-31
+found_by = "script"

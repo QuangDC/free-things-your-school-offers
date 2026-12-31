@@ -1,0 +1,13 @@
+name = "Cégep de Thetford"
+country = "CA"
+website = "http://www.cegepthetford.ca/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft 365 suite (Word, Excel, PowerPoint, Teams, Outlook, OneNote, etc.) online or downloadable."
+who = "Cégep de Thetford students"
+how = "Access online or download to computer, tablet, or phone using your @cegepthetford.ca account."
+source = "https://www.cegepthetford.ca/zone-etudiante/environnement-numerique/"
+checked = 2026-12-31
+found_by = "script"

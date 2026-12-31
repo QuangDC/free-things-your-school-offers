@@ -1,0 +1,31 @@
+name = "Victoria University Uganda"
+country = "UG"
+website = "https://vu.ac.ug/"
+
+[[offers]]
+name = "Digital textbooks"
+category = "library"
+summary = "Digital textbooks provided to support students' courses and study completion."
+who = "All interested Victoria University Uganda students"
+source = "https://vu.ac.ug/students"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Education data"
+category = "other"
+summary = "Internet data allowance provided to students who need support for online learning."
+who = "Victoria University Uganda students needing online study support"
+limits = "For students needing online study support."
+source = "https://vu.ac.ug/students"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Basic computer training"
+category = "learning"
+summary = "Foundational computer and digital literacy training for students who are not yet tech savvy."
+who = "Victoria University Uganda students who need basic computer skills"
+source = "https://vu.ac.ug/students"
+checked = 2026-12-31
+found_by = "script"

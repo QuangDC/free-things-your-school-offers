@@ -1,0 +1,23 @@
+name = "NorQuest College"
+country = "CA"
+website = "http://www.norquest.ca/"
+
+[[offers]]
+name = "Makerspace"
+category = "other"
+summary = "Access to creative technology and training at the library Makerspace."
+who = "NorQuest College students"
+how = "Visit the Makerspace at the library."
+source = "https://www.norquest.ca/student-services/library/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Edmonton Public Library L-Pass"
+category = "library"
+summary = "Access to Edmonton Public Library digital resources, books, music, audiobooks, and services."
+who = "NorQuest College students"
+how = "Register for an EPL L-Pass through the library website."
+source = "https://www.norquest.ca/student-services/library/my-library-account/"
+checked = 2026-12-31
+found_by = "script"

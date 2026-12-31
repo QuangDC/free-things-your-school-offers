@@ -1,0 +1,34 @@
+name = "Southern Baptist Theological Seminary"
+country = "US"
+website = "https://www.sbts.edu/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Word, PowerPoint, Excel, and OneNote online or downloadable on up to 5 devices."
+who = "SBTS and Boyce students, faculty, and staff"
+how = "Sign up using your @students.sbts.edu email address."
+limits = "Up to 5 devices; new sign-up was temporarily disabled after migration (email Campus Tech)."
+source = "https://inside.sbts.edu/campus-technology/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Logos Bible Software"
+category = "software"
+summary = "Free access to Logos Bible Software for SBTS students."
+who = "SBTS students"
+how = "Sign up using the link on the Campus Technology page with your @students.sbts.edu email."
+source = "https://inside.sbts.edu/campus-technology/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "In-person and virtual biblical counselling and mentoring at The Center for Biblical Living (CBL)."
+who = "Southern Seminary students and their spouses"
+how = "Submit the Student Care Request Form on the student care page."
+source = "https://inside.sbts.edu/student-life/student-care/"
+checked = 2026-12-31
+found_by = "script"

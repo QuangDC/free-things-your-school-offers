@@ -1,0 +1,13 @@
+name = "Calvary University"
+country = "US"
+website = "http://www.calvary.edu"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Academic tutoring services provided by The Clark Academic Center for students at every level."
+who = "Calvary University students at every level."
+how = "Visit or contact The Clark Academic Center."
+source = "https://www.calvary.edu/student-affairs/resources/"
+checked = 2026-12-31
+found_by = "script"

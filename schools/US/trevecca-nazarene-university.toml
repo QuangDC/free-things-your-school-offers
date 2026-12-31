@@ -1,0 +1,14 @@
+name = "Trevecca Nazarene University"
+country = "US"
+website = "http://www.trevecca.edu"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Individual, couples, pre-marital, and group counselling sessions at the Counseling Center."
+who = "Currently enrolled Trevecca Nazarene University undergraduate students"
+how = "Contact the Counseling Center."
+limits = "First 8 sessions per academic year are free; $5 per session after."
+source = "https://www.trevecca.edu/offices-services/counseling-center"
+checked = 2026-12-31
+found_by = "script"

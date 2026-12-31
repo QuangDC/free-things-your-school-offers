@@ -1,0 +1,13 @@
+name = "City College Norwich"
+country = "GB"
+website = "https://www.ccn.ac.uk/"
+
+[[offers]]
+name = "Wellbeing and counselling"
+category = "health"
+summary = "Confidential help and guidance covering counselling, mental health, housing, debt, sexual health (C-card condoms), and more."
+who = "Students"
+how = "Contact the Wellbeing Team in Student Services."
+source = "https://www.ccn.ac.uk/support-and-advice/students/student-services/wellbeing/"
+checked = 2026-12-31
+found_by = "script"

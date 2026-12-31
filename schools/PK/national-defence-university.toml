@@ -1,0 +1,13 @@
+name = "National Defence University"
+country = "PK"
+website = "https://www.ndu.edu.pk/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential professional guidance and counselling for personal and professional development."
+who = "NDU students, employees, and teachers"
+how = "Contact PRSA&IT."
+source = "https://www.ndu.edu.pk/prsait.php"
+checked = 2026-12-31
+found_by = "script"

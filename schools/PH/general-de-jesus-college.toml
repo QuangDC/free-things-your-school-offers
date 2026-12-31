@@ -1,0 +1,13 @@
+name = "General de Jesus College"
+country = "PH"
+website = "http://gendejesus.edu.ph/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential one-on-one or group counselling, psychological testing, and career guidance in person or online."
+who = "All General de Jesus College students"
+how = "Visit the Guidance and Counseling Office or call (044) 940-6181."
+source = "https://gendejesus.edu.ph/guidance-office/"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,46 @@
+name = "University of Birmingham"
+country = "GB"
+website = "https://birmingham.ac.uk/"
+
+[[offers]]
+name = "Counselling (UBHeard)"
+category = "health"
+summary = "24/7 confidential listening and mental health support via helpline, portal, and Wisdom App, plus a legal/financial/medical helpline (9am-9pm)."
+who = "All registered University of Birmingham students (undergraduate and postgraduate)."
+how = "Call 0800 917 9379 in the UK, or use the Wisdom App/online portal with code MHA323213."
+limits = "Legal, financial, and medical helpline operates 9am-9pm. Some phone providers may charge for freephone numbers."
+source = "https://intranet.birmingham.ac.uk/student/your-wellbeing/mental-health/ubheard.aspx"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Guild Advice"
+category = "other"
+summary = "Impartial, confidential advice service covering academic issues, wellbeing, student housing, and student life."
+who = "All University of Birmingham students."
+how = "Reach out to Guild Advice through the student wellbeing portal."
+source = "https://intranet.birmingham.ac.uk/student/your-wellbeing/time-to-talk.aspx"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Addiction recovery support"
+category = "health"
+summary = "Confidential monthly drop-in support sessions on campus delivered by local charity Aquarius for alcohol, drugs, gambling, and related challenges."
+who = "All University of Birmingham students."
+how = "Attend a monthly drop-in session on campus; no appointment mentioned."
+limits = "Monthly drop-in sessions (from October 2026)."
+source = "https://intranet.birmingham.ac.uk/student/your-wellbeing/time-to-talk.aspx"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Active Residences fitness classes"
+category = "other"
+summary = "Weekly fitness classes, yoga, indoor and outdoor sports, safe evening runs, and social activities for all abilities."
+who = "Students living in UoB or partner-owned accommodation."
+how = "Join sessions from the Active Residences timetable."
+limits = "Only for students living in UoB or partner-owned accommodation."
+source = "https://intranet.birmingham.ac.uk/student/your-wellbeing/time-to-talk.aspx"
+checked = 2026-12-31
+found_by = "script"

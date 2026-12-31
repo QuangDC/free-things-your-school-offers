@@ -1,0 +1,25 @@
+name = "New Orleans Baptist Theological Seminary"
+country = "US"
+website = "http://www.nobts.edu"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Cloud-based version of Microsoft Office 365 for Education."
+who = "Students"
+how = "Sign in at office.com using your @students.nobts.edu account."
+limits = "Available while enrolled at NOBTS & Leavell College."
+source = "https://www.nobts.edu/itc/default.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential Christian counseling for anxiety, depression, trauma, grief, marriage, family, and life transitions."
+who = "NOBTS students, faculty, staff, and immediate family members"
+how = "Call 504-816-8004 to schedule an appointment at Leeke Magee Christian Counseling Center."
+limits = "Staffed by supervised master's and doctoral counseling students."
+source = "https://www.nobts.edu/student-services/counseling-services.html"
+checked = 2026-12-31
+found_by = "script"

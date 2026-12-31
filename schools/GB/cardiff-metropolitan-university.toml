@@ -1,0 +1,24 @@
+name = "Cardiff Metropolitan University"
+country = "GB"
+website = "https://www.cardiffmet.ac.uk/artanddesign/Pages/default.aspx"
+
+[[offers]]
+name = "Adobe Express"
+category = "software"
+summary = "Adobe Express (with premium assets and Adobe Stock images) for creating graphics, videos, webpages, and portfolios."
+who = "All Cardiff Metropolitan University students and staff"
+how = "Sign in with your Cardiff Met single sign-on via browser or mobile/tablet app."
+source = "https://www.cardiffmet.ac.uk/study/new-students/using-adobe-express/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Mental health and wellbeing support"
+category = "health"
+summary = "Confidential mental health and wellbeing support to help students manage university life."
+who = "Cardiff Metropolitan University students"
+how = "Contact Student Services (Disability, Mental Health and Dyslexia team)."
+limits = "Not an emergency or crisis service."
+source = "https://www.cardiffmet.ac.uk/support/student-services/disability-mental-health-and-dyslexia/mental-health-and-wellbeing/"
+checked = 2026-12-31
+found_by = "script"

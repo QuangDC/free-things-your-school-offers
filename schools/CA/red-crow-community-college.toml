@@ -1,0 +1,13 @@
+name = "Red Crow Community College"
+country = "CA"
+website = "http://www.redcrowcollege.com/"
+
+[[offers]]
+name = "Photocopying"
+category = "printing"
+summary = "Black and white photocopying/printing for school-related material at the library."
+who = "Students"
+how = "Use the library photocopying services."
+source = "https://www.redcrowcollege.com/students/library"
+checked = 2026-12-31
+found_by = "script"

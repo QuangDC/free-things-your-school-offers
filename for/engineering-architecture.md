@@ -3,7 +3,7 @@
 
 **Good for:** Drawing and testing parts and buildings, making prototypes.
 
-235 offers · 164 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+242 offers · 168 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -17,7 +17,7 @@
 - [Shapr3D education licence](https://www.shapr3d.com/education): 3D modelling on iPad, Mac and Windows.
 - [PTC Creo for students](https://www.ptc.com/en/education/free-software): CAD software for designing parts and machines.
 
-## United States · 90 schools
+## United States · 91 schools
 
 - **Arizona State University**: [Library Makerspace](https://heysunny.asu.edu/blog/free-tuition)
 - **Boston College**: [ArcGIS](https://www.bc.edu/content/bc-web/offices/its/services/research-services/software.html) 🤖, [MATLAB](https://www.bc.edu/content/bc-web/offices/its/services/research-services/software.html) 🤖
@@ -48,6 +48,7 @@
 - **Marquette University**: [Autodesk software for engineering](https://www.marquette.edu/engineering/coetech/autodesk-software.php) 🤖, [MATLAB and Simulink](https://www.marquette.edu/engineering/coetech/engineering-software.php) 🤖
 - **Marshall University**: [MATLAB](https://www.marshall.edu/it/software) 🤖
 - **Massachusetts Institute of Technology**: [Adobe Creative Cloud, MATLAB, SolidWorks and other software](https://ist.mit.edu/start-students)
+- **Methodist University**: [MATLAB](https://www.methodist.edu/offices-services/its/laptops/) 🤖, [SOLIDWORKS](https://www.methodist.edu/offices-services/its/laptops/) 🤖
 - **Middle Tennessee State University**: [Makerspace and 3D printing](https://library.mtsu.edu/technology/printing) 🤖
 - **Mississippi State University**: [Autodesk, Camtasia and Microsoft Office](https://catalog.msstate.edu/graduate/student-life/information-technology/)
 - **North Carolina Agricultural and Technical State University**: [Creative and engineering software by remote access](https://www.ncat.edu/library/computing.php)
@@ -123,7 +124,7 @@
 - **UNSW Sydney**: [Autodesk education software](https://www.unsw.edu.au/myit/services/software-applications/software-study), [LabVIEW](https://www.unsw.edu.au/myit/services/software-applications/software-study) 🤖, [ArcGIS Pro](https://www.unsw.edu.au/myit/services/software-applications/software-study) 🤖
 - **Victoria University**: [MATLAB and Simulink](https://www.vu.edu.au/about-vu/facilities-services-retail/services-retail/it-services/download-apps-software)
 
-## United Kingdom · 13 schools
+## United Kingdom · 14 schools
 
 - **Edinburgh Napier University**: [Autodesk software (Inventor, AutoCAD and more)](https://my.napier.ac.uk/it-support/how-do-i/software)
 - **Goldsmiths, University of London**: [MATLAB](https://www.gold.ac.uk/it/apps/) 🤖
@@ -137,10 +138,16 @@
 - **University of Exeter**: [MATLAB and Simulink on personal PC](https://www.exeter.ac.uk/departments/it/help/new/softwarecatalogue/) 🤖
 - **University of Leeds**: [Library Makerspace and Library of Things](https://library.leeds.ac.uk/news/article/1000/library/328/fresh-start-2026-at-your-libraries)
 - **University of Sussex**: [MATLAB](http://www.sussex.ac.uk/its/services/software/owncomputer/matlab) 🤖
+- **University of the Highlands and Islands**: [MATLAB](https://www.uhi.ac.uk/en/lis/software-downloads/) 🤖
 - **University of Wales Trinity Saint David**: [Microsoft 365, Windows 11 and Autodesk tools](https://digitalservices.uwtsd.ac.uk/itsd/student-technology-offers/)
 
-## Canada · 6 schools
+## Austria · 1 school
 
+- **University of Art and Design Linz**: [ArchiCAD](https://www.kunstuni-linz.at/en/universitaet/organisation/zentrale-verwaltung/zentraler-informatikdienst/software-ueberblick) 🤖, [Vectorworks](https://www.kunstuni-linz.at/en/universitaet/organisation/zentrale-verwaltung/zentraler-informatikdienst/software-ueberblick) 🤖, [Autodesk](https://www.kunstuni-linz.at/en/universitaet/organisation/zentrale-verwaltung/zentraler-informatikdienst/software-ueberblick) 🤖
+
+## Canada · 7 schools
+
+- **NorQuest College**: [Makerspace](https://www.norquest.ca/student-services/library/) 🤖
 - **Simon Fraser University**: [Surrey fabricommons makerspace](https://www.sfu.ca/surrey/news-and-events/news-all/campus-news-and-updates/stitching-together-sustainability-and-innovation-at-sfu-surrey-s/)
 - **Southern Alberta Institute of Technology**: [AutoCAD](https://www.sait.ca/student-life/tech-tools-and-accounts/online-learning-tools-and-software) 🤖
 - **Toronto Metropolitan University**: [Makerspace and 3D printing](https://library.torontomu.ca/dmelab/home/3dprinting/) 🤖

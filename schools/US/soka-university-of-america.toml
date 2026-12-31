@@ -1,0 +1,35 @@
+name = "Soka University of America"
+country = "US"
+website = "http://www.soka.edu"
+
+[[offers]]
+name = "On-campus health clinic"
+category = "health"
+summary = "On-campus medical care provided by a California-licensed medical practitioner at the Health Center."
+who = "All Soka students"
+how = "Visit the Health Center (bring insurance card if waived Soka insurance)."
+limits = "Labs, radiology, and outside physician visits are referred out."
+source = "https://www.soka.edu/student-life/living-sua"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential on-campus counseling plus 24/7 digital mental health support through Uwill."
+who = "Students"
+how = "Contact on-campus Counseling Services or log in to Uwill."
+source = "https://www.soka.edu/student-life/living-sua"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Shuttle service"
+category = "transport"
+summary = "Circular shuttle every 30 minutes to three nearby plazas, plus on-demand rides within a 5-mile radius."
+who = "Students"
+how = "Board at campus stops or request routes within 5 miles; seasonal airport service also available."
+limits = "Standard loop runs every 30 minutes; requests limited to 5-mile radius."
+source = "https://www.soka.edu/student-life/living-sua"
+checked = 2026-12-31
+found_by = "script"

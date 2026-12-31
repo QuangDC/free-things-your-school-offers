@@ -1,0 +1,13 @@
+name = "Bolton College"
+country = "GB"
+website = "http://www.boltoncollege.ac.uk"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Face-to-face or online counselling via Microsoft Teams (video or live chat) for anxiety, low mood, and personal issues."
+who = "All students enrolled at any Bolton College centre."
+how = "Access through Bolton College Student Support."
+source = "https://www.boltoncollege.ac.uk/about-us/student-support/counselling-for-students/"
+checked = 2026-12-31
+found_by = "script"

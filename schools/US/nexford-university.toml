@@ -1,0 +1,13 @@
+name = "Nexford University"
+country = "US"
+website = "https://www.nexford.edu/about"
+
+[[offers]]
+name = "Optional courses and certifications"
+category = "learning"
+summary = "Access to thousands of optional extra courses and certifications alongside degree coursework."
+who = "Enrolled learners"
+how = "Access through Nexford's learning platform."
+source = "https://www.nexford.edu/ms-ai-and-technology-management"
+checked = 2026-12-31
+found_by = "script"

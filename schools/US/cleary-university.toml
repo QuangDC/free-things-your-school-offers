@@ -1,0 +1,14 @@
+name = "Cleary University"
+country = "US"
+website = "http://www.cleary.edu"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential mental health and relational counselling staffed by a Licensed Professional Counselor."
+who = "Students of the Livingston Campus community"
+how = "Email counseling@cleary.edu."
+limits = "Livingston Campus community."
+source = "https://www.cleary.edu/student-life/student-ombudsman/ombudsman-resources/"
+checked = 2026-12-31
+found_by = "script"

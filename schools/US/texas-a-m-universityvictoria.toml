@@ -1,0 +1,14 @@
+name = "Texas A&M University–Victoria"
+country = "US"
+website = "https://tamuv.edu"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Office 365 for Education including Word, Excel, PowerPoint, Outlook, OneNote, Publisher, and Access on up to 5 PCs/Macs and mobile devices."
+who = "Current Texas A&M University-Victoria students (and employees)."
+how = "Log in at http://office.tamuv.edu with your A&M-Victoria username and password."
+limits = "Free while an active student; up to 5 PCs/Macs plus mobile devices."
+source = "https://www.tamuv.edu/information-technology/software-and-resources/office-365/home-software/"
+checked = 2026-12-31
+found_by = "script"

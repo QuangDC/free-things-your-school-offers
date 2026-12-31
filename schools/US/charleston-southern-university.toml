@@ -1,0 +1,14 @@
+name = "Charleston Southern University"
+country = "US"
+website = "https://www.charlestonsouthern.edu/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Short-term professional counselling services for a wide range of personal and academic concerns."
+who = "All current CSU students"
+how = "Contact CSU Counseling Services."
+limits = "Short-term only; faculty and staff excluded (referrals only)."
+source = "https://www.charlestonsouthern.edu/student-life/student-support/counseling-services/faqs/"
+checked = 2026-12-31
+found_by = "script"

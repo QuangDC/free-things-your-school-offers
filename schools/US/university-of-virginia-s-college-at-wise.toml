@@ -1,0 +1,13 @@
+name = "University of Virginia's College at Wise"
+country = "US"
+website = "https://www.uvawise.edu/"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Campus tutoring center (Tutor Connection) and Writing Center support for enrolled students."
+who = "Enrolled UVA Wise students"
+how = "Visit the Tutor Connection or Writing Center on campus."
+source = "https://www.uvawise.edu/academics/advising-support/trio-student-support-services/student-support-services-frequently-asked-questions"
+checked = 2026-12-31
+found_by = "script"

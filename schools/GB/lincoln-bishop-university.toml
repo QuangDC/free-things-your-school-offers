@@ -1,0 +1,34 @@
+name = "Lincoln Bishop University"
+country = "GB"
+website = "http://www.lincolnbishop.ac.uk"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Independent, confidential counselling service referred through Student Advice & Wellbeing."
+who = "All full-time and part-time Lincoln Bishop students"
+how = "Book an appointment with a Mental Health Adviser via Student Advice & Wellbeing."
+limits = "Up to 7 sessions per academic year (including initial assessment)."
+source = "https://www.lincolnbishop.ac.uk/counselling-sessions"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Togetherall"
+category = "health"
+summary = "Anonymous online peer support community for mental health and wellbeing."
+who = "Lincoln Bishop University students"
+how = "Create an account using your university email address."
+source = "https://www.lincolnbishop.ac.uk/student/student-advice/wellbeing"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft 365 hub, OneDrive files, apps, and downloadable copies of Microsoft Office."
+who = "Lincoln Bishop University students"
+how = "Set up your device with your university account via IT Services."
+source = "https://www.lincolnbishop.ac.uk/student/it-services/software-downloads"
+checked = 2026-12-31
+found_by = "script"

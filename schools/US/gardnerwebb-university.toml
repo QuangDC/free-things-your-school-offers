@@ -1,0 +1,35 @@
+name = "Gardner–Webb University"
+country = "US"
+website = "https://www.gardner-webb.edu"
+
+[[offers]]
+name = "Forticlient anti-virus"
+category = "software"
+summary = "Anti-virus protection provided for Windows computers on the campus network."
+who = "All students, faculty, and staff"
+how = "Download via Gardner-Webb Technology Services; call (704) 406-4647 for help."
+limits = "Windows computers (required to run only one anti-virus program)."
+source = "https://gardner-webb.edu/resources/technology-resources/policies-and-procedures/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free student edition of Microsoft Office installable on personal computers."
+who = "Gardner-Webb students"
+how = "Download and install at https://portal.office.com."
+source = "https://gardner-webb.edu/resources/technology-resources/faqs/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Laptop virus removal & tech help"
+category = "other"
+summary = "Help with internet connection, anti-virus install, virus removal, and Office 365 installation."
+who = "Students"
+how = "Visit Technology Services in Suttle Hall (Mon-Fri 8am-5pm) or call (704) 406-4647."
+limits = "No other hardware repair; computers running illegal software are not assessed."
+source = "https://gardner-webb.edu/resources/technology-resources/faqs/"
+checked = 2026-12-31
+found_by = "script"

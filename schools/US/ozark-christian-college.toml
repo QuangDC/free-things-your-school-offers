@@ -1,0 +1,34 @@
+name = "Ozark Christian College"
+country = "US"
+website = "http://www.occ.edu"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Peer academic tutoring for all Ozark Christian College courses in 30-minute or 1-hour sessions."
+who = "All students enrolled in Ozark Christian College classes."
+how = "Schedule online or stop by the Academic Resource Commons (ARC) in the upper level of Seth Wilson Library."
+source = "https://occ.edu/academics/seth-wilson-library/academic-resource-commons-arc"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Writing support"
+category = "learning"
+summary = "Writing help and academic paper support provided by peer tutors at the Academic Resource Commons."
+who = "All Ozark Christian College students."
+how = "Schedule online or visit the ARC in the upper level of Seth Wilson Library."
+source = "https://occ.edu/academics/seth-wilson-library/academic-resource-commons-arc"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Printing"
+category = "printing"
+summary = "Print school-related papers from the library computers to the copy machine near the reference section."
+who = "Ozark Christian College students."
+how = "Bring a memory stick to the library computers and print to the copier near the reference section."
+limits = "School-related papers only."
+source = "https://occ.edu/academics/seth-wilson-library/academic-resource-commons-arc"
+checked = 2026-12-31
+found_by = "script"

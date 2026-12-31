@@ -1,0 +1,13 @@
+name = "Emmaus Bible College"
+country = "US"
+website = "http://www.emmaus.edu"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Peer tutoring in writing, math, science, and other subjects through the Academic Success Center."
+who = "Emmaus students"
+how = "Seek assistance through the Academic Success Center (ASC)."
+source = "https://www.emmaus.edu/student-services"
+checked = 2026-12-31
+found_by = "script"

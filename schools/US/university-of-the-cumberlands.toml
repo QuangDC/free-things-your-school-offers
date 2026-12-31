@@ -1,0 +1,45 @@
+name = "University of the Cumberlands"
+country = "US"
+website = "http://www.ucumberlands.edu"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office 365 suite including Microsoft Teams for Cumberlands students."
+who = "University of the Cumberlands students"
+how = "Follow the download tutorial on the IT Services page via UCLogin."
+source = "https://www.ucumberlands.edu/student-life/student-services/information-technology-services"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "ChatGPT Edu"
+category = "ai"
+summary = "OpenAI ChatGPT Edu (GPT-5 and GPT-4o) with institutional privacy protections; prompts not used for AI training."
+who = "University of the Cumberlands students, faculty, and staff"
+how = "Log in via UCLogin SSO and follow the download/access instructions."
+limits = "Approved for public/non-regulated data only (not FERPA/HIPAA); 180-day data retention."
+source = "https://www.ucumberlands.edu/student-life/student-services/information-technology-services/chatgpt-edu"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential individual and group counselling for ADHD, anxiety, depression, stress, and substance use."
+who = "All University of the Cumberlands students"
+how = "Call 606.539.3566 or email counselingcenter@ucumberlands.edu."
+source = "https://www.ucumberlands.edu/student-life/student-services/health-wellness/counseling-services"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "TimelyCare"
+category = "health"
+summary = "24/7 virtual mental health care including TalkNow, scheduled counselling, health coaching, and self-care content."
+who = "All enrolled Cumberlands students, faculty, and staff"
+how = "Log in online at TimelyCare 24/7 or via the mobile app."
+limits = "6 scheduled counselling visits per year; no insurance or copays required."
+source = "https://www.ucumberlands.edu/student-life/student-services/health-wellness/counseling-services"
+checked = 2026-12-31
+found_by = "script"

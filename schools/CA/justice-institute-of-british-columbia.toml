@@ -1,0 +1,13 @@
+name = "Justice Institute of British Columbia"
+country = "CA"
+website = "https://www.jibc.ca/"
+
+[[offers]]
+name = "Library book mailing"
+category = "library"
+summary = "Free mailing of library items to students with a prepaid return label and envelope."
+who = "Justice Institute of British Columbia students"
+how = "Contact the JIBC Library to request mailed items."
+source = "https://libguides.jibc.ca/whats-new"
+checked = 2026-12-31
+found_by = "script"

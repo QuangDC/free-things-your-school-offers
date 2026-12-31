@@ -1,0 +1,23 @@
+name = "Blackburn College"
+country = "US"
+website = "https://blackburn.edu/"
+
+[[offers]]
+name = "Printing"
+category = "printing"
+summary = "Free printing and computer use at Lumpkin's Computer Lab."
+who = "Students"
+how = "Visit Lumpkin's Computer Lab on campus."
+source = "https://blackburn.edu/student-success-center/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Private, confidential counseling for anxiety, depression, trauma, stress management, and study concerns."
+who = "Currently enrolled Blackburn College students"
+how = "Contact Blackburn College Counseling Services."
+source = "https://blackburn.edu/student-life/health-wellness/counseling-services/"
+checked = 2026-12-31
+found_by = "script"

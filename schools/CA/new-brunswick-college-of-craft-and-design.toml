@@ -1,0 +1,23 @@
+name = "New Brunswick College of Craft and Design"
+country = "CA"
+website = "http://www.nbccd.ca/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential single-session or short-term counselling for mental health, crisis, and academic challenges."
+who = "All full-time and part-time credential students"
+how = "Email Kristi Clarke at kristi.clarke@gnb.ca."
+source = "https://nbccd.ca/my-nbccd/counselling-services/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Student Wellness counselling"
+category = "health"
+summary = "24/7 confidential phone and online access to professional counsellors."
+who = "Students"
+how = "Contact Student Wellness via phone or internet."
+source = "https://nbccd.ca/prospective-students/student-services/care/"
+checked = 2026-12-31
+found_by = "script"

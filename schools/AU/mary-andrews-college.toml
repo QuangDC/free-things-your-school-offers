@@ -1,0 +1,14 @@
+name = "Mary Andrews College"
+country = "AU"
+website = "http://www.mac.edu.au/"
+
+[[offers]]
+name = "Perlego"
+category = "library"
+summary = "Free access to Perlego eBooks for eligible students."
+who = "Mary Andrews College Graduate Certificate and Diploma students"
+how = "Create a free account using the link provided in the Library unit in Arca."
+limits = "Graduate Certificate and Diploma students only; others must pay for a personal subscription."
+source = "https://www.mac.edu.au/library"
+checked = 2026-12-31
+found_by = "script"

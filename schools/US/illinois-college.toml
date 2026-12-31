@@ -1,0 +1,13 @@
+name = "Illinois College"
+country = "US"
+website = "https://www.ic.edu/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office provided free for all Illinois College students."
+who = "All Illinois College students"
+how = "Access through Illinois College IT services."
+source = "https://www.ic.edu/servicedesk"
+checked = 2026-12-31
+found_by = "script"

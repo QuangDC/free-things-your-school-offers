@@ -1,0 +1,34 @@
+name = "College of Menominee Nation"
+country = "US"
+website = "http://www.menominee.edu"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Downloadable Microsoft Office 365 suite for enrolled students."
+who = "Enrolled CMN students"
+how = "Download using your CMN email account; contact IT for installation help."
+source = "https://www.menominee.edu/student-portal/online-resources"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Academic support in most subjects, test prep, computers, software, study/life skills, and financial planning."
+who = "Students"
+how = "Contact CMN Tutors / Academic Support."
+source = "https://www.menominee.edu/student-life/academic-support"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "MDOTS transit service"
+category = "transport"
+summary = "Free transit on flex routes, one fixed route, and some ADA paratransit via MDOTS partnership."
+who = "Currently enrolled CMN students"
+how = "Show your student ID card to the driver upon boarding."
+limits = "Flex routes, one fixed route, and limited ADA paratransit."
+source = "https://www.menominee.edu/student-life/academic-support/student-resources-disabilty-services"
+checked = 2026-12-31
+found_by = "script"

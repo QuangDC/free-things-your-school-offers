@@ -1,0 +1,23 @@
+name = "East–West University"
+country = "US"
+website = "http://www.eastwest.edu"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential free counselling, therapy, and success techniques through the Student Success Center."
+who = "All East-West University students"
+how = "Visit the Student Success Center (West 319) or call 312.939.0111 ext. 1301."
+source = "https://www.eastwest.edu/student-success/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Comprehensive free tutoring program available in every subject."
+who = "All East-West University students"
+how = "Contact the subject's Program Director or visit the Student Success Center."
+source = "https://www.eastwest.edu/student-success/"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,23 @@
+name = "Principia College"
+country = "US"
+website = "https://www.principiacollege.edu/"
+
+[[offers]]
+name = "Printing"
+category = "printing"
+summary = "Computer labs in campus houses equipped with free printing."
+who = "Principia College students living in campus houses."
+how = "Use the computer labs in campus housing."
+source = "https://www.principiacollege.edu/student-life/housing"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Teletherapy (Uwill)"
+category = "health"
+summary = "Flexible, confidential virtual counseling connecting students with licensed therapists based on preferences."
+who = "All Principia College students."
+how = "Access through Uwill online."
+source = "https://www.principiacollege.edu/student-life/health-and-well-being"
+checked = 2026-12-31
+found_by = "script"

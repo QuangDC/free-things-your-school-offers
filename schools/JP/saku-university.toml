@@ -1,0 +1,14 @@
+name = "Saku University"
+country = "JP"
+website = "http://www.saku.ac.jp/"
+
+[[offers]]
+name = "Photocopying (資料の複写)"
+category = "printing"
+summary = "Photocopying library materials needed for research and education using the in-library copier."
+who = "Library users / students"
+how = "Ask the library staff to use the copier inside the library."
+limits = "For research and education only; must follow copyright law; today's newspaper and latest magazine issues excluded."
+source = "https://www.saku.ac.jp/library/guide/"
+checked = 2026-12-31
+found_by = "script"

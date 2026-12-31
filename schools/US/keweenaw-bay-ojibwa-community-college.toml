@@ -1,0 +1,75 @@
+name = "Keweenaw Bay Ojibwa Community College"
+country = "US"
+website = "https://www.kbocc.edu/"
+
+[[offers]]
+name = "JSTOR"
+category = "library"
+summary = "Access to the searchable JSTOR collection of academic journals and scholarly works."
+who = "Keweenaw Bay Ojibwa Community College students."
+how = "Access through the KBOCC Library webpage."
+source = "https://www.kbocc.edu/students/library/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "ScienceDirect"
+category = "library"
+summary = "Access to Elsevier ScienceDirect's database of scientific and medical journals and e-books."
+who = "Keweenaw Bay Ojibwa Community College students."
+how = "Sign in through the KBOCC Library webpage."
+source = "https://www.kbocc.edu/students/library/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Peterson's Career Prep"
+category = "career"
+summary = "24/7 Gale online career exploration, resume writing, and cover letter creation tool."
+who = "All KBOCC students."
+how = "Open the link on the library webpage and create a free account."
+source = "https://www.kbocc.edu/students/library/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Seed lending library"
+category = "food"
+summary = "Free seeds and seed-saving education to support growing wholesome food."
+who = "KBOCC students and members."
+how = "Withdraw seeds to plant from the KBOCC Seed Lending Library."
+limits = "Operates on the honor system; members encouraged to return saved seeds or donate packets."
+source = "https://www.kbocc.edu/students/library/seed-lending-library/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "24/7 on-demand one-on-one tutoring and homework help through Tutor.com."
+who = "All KBOCC students."
+how = "Access through Tutor.com; contact 524-8111 or studentservices@kbocc.edu for info."
+source = "https://www.kbocc.edu/students/student-services/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Teletherapy (Uwill)"
+category = "health"
+summary = "24/7 personalized mental health teletherapy where students choose a therapist tailored to their needs."
+who = "KBOCC students."
+how = "Set preferences and schedule an appointment on Uwill."
+source = "https://www.kbocc.edu/students/student-services/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Campus gym"
+category = "other"
+summary = "Membership to the Rick Geroux Memorial (RGM) Fitness Center at the Wabanung Campus."
+who = "KBOCC students."
+how = "Provide a current class schedule and complete membership paperwork."
+limits = "Wabanung Campus in L'Anse; hours posted each semester."
+source = "https://www.kbocc.edu/students/student-services/"
+checked = 2026-12-31
+found_by = "script"

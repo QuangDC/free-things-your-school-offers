@@ -1,0 +1,13 @@
+name = "King Ceasor University"
+country = "UG"
+website = "https://kcu.ac.ug/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential counselling and guidance available in person or by phone through the Office of the Dean of Students."
+who = "King Ceasor University students."
+how = "Contact the Office of the Dean of Students."
+source = "https://kcu.ac.ug/students/"
+checked = 2026-12-31
+found_by = "script"

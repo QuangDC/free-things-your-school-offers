@@ -1,0 +1,14 @@
+name = "Turku University of Applied Sciences"
+country = "FI"
+website = "http://www.turkuamk.fi/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Essential basic software including Microsoft Office programs like Teams, Word, Excel, and PowerPoint."
+who = "Turku UAS students"
+how = "Access through Turku UAS IT services with your university account."
+limits = "Additional course-specific software may need to be purchased separately."
+source = "https://www.turkuamk.fi/en/about-us/contact-us/it-services/"
+checked = 2026-12-31
+found_by = "script"

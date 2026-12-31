@@ -1,0 +1,25 @@
+name = "Kentucky Christian University"
+country = "US"
+website = "http://www.kcu.edu"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Drop-in one-on-one and small-group tutoring, study skills materials, and Praxis prep at the Academic Resource Center."
+who = "Kentucky Christian University students"
+how = "Drop in at the ARC inside Young Library; no appointment necessary."
+limits = "Covers most subject areas taught at KCU."
+source = "https://www.kcu.edu/academics/library/malachi-mcdaniel-academic-resource-center/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Library book mailing"
+category = "library"
+summary = "Check out books from Young Library and have them mailed home, plus emailed article photocopies."
+who = "KCU online learning students"
+how = "Request through Young Library online learning services."
+limits = "Online learners."
+source = "https://www.kcu.edu/academics/library/online-learning/"
+checked = 2026-12-31
+found_by = "script"

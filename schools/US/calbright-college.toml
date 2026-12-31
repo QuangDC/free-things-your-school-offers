@@ -1,0 +1,35 @@
+name = "Calbright College"
+country = "US"
+website = "https://www.calbright.edu/"
+
+[[offers]]
+name = "Certification exam vouchers"
+category = "learning"
+summary = "Covered exam fees for industry-recognized certifications such as CompTIA A+, Security+, and Salesforce exams."
+who = "Enrolled Calbright College students in eligible programs"
+how = "Receive exam vouchers through your Calbright program."
+limits = "Covers exams in your program of choice."
+source = "https://www.calbright.edu/it/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "TimelyCare"
+category = "health"
+summary = "24/7 confidential on-demand mental health support, medical care with a physician, and digital self-care content."
+who = "Actively enrolled Calbright College students"
+how = "Log into the Calbright Student Portal and open the Wellness Services tab."
+limits = "Up to 12 scheduled sessions per year with a licensed counselor."
+source = "https://www.calbright.edu/student-life/support-services-and-resources"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Immigration legal services"
+category = "other"
+summary = "Free immigration legal services and DACA fee assistance through the California Community College system."
+who = "Calbright College students"
+how = "Access via the Support Services and Resources page."
+source = "https://www.calbright.edu/student-life/support-services-and-resources"
+checked = 2026-12-31
+found_by = "script"

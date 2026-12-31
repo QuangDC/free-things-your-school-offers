@@ -1,0 +1,35 @@
+name = "Cégep de Saint-Félicien"
+country = "CA"
+website = "https://www.cegepstfe.ca/"
+
+[[offers]]
+name = "Food pantry (Amigo Frigo)"
+category = "food"
+summary = "Self-service fridge and dry goods shelf restocked several times a week with unsold items from local grocery stores."
+who = "All students"
+how = "Visit near the entrance of the Centre de documentation (1st floor)."
+limits = "Subject to available donated items."
+source = "https://cegepstfe.ca/association-etudiante/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Thrift store (Friperie Fil Vert)"
+category = "other"
+summary = "Completely free thrift store offering clothing and shoes in good condition."
+who = "Students"
+how = "Visit Friperie Fil Vert on campus (run by AECSF)."
+source = "https://cegepstfe.ca/association-etudiante/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Microsoft software"
+category = "software"
+summary = "Free Microsoft software provided for students in the Techniques de l'informatique program."
+who = "Computer Science (Techniques de l'informatique) students"
+how = "Provided as part of the program."
+limits = "Listed under the Techniques de l'informatique program."
+source = "https://cegepstfe.ca/programmes/techniques-de-linformatique/"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,14 @@
+name = "Columbia Gorge Community College"
+country = "US"
+website = "http://www.cgcc.edu"
+
+[[offers]]
+name = "Printing"
+category = "printing"
+summary = "Free small print jobs at the library."
+who = "Students and library patrons"
+how = "Print via the library print system and ask the librarian at the desk to release the job."
+limits = "Currently free for small print jobs only."
+source = "https://www.cgcc.edu/library"
+checked = 2026-12-31
+found_by = "script"

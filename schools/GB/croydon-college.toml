@@ -1,0 +1,14 @@
+name = "Croydon College"
+country = "GB"
+website = "http://www.croydon.ac.uk"
+
+[[offers]]
+name = "College meals"
+category = "food"
+summary = "Daily canteen credit for breakfast and lunch loaded onto the student's college ID card."
+who = "Eligible disadvantaged 16-19 FE students, 19-24 with EHCP, or 19+ continuers"
+how = "Apply online with evidence of qualifying household benefits."
+limits = "£6 per timetabled day for breakfast and lunch in the College Canteen."
+source = "https://croydon.ac.uk/students/information-for-current-students-parents/financial-support/"
+checked = 2026-12-31
+found_by = "script"

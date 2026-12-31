@@ -1,0 +1,24 @@
+name = "Crown College"
+country = "US"
+website = "http://www.crown.edu"
+
+[[offers]]
+name = "Home athletic events"
+category = "culture"
+summary = "Free admission to all Crown College home athletic events throughout the year."
+who = "Students"
+how = "Attend home athletic events as a Crown College student."
+source = "https://www.crown.edu/campuslife/benefits/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential counseling with a licensed therapist or supervised counseling professional."
+who = "Currently enrolled Crown College undergraduates (excludes PSEO commuters and grad students)"
+how = "Contact the Crown College Counseling Center."
+limits = "Up to 6 sessions per academic year; PSEO commuting and graduate students excluded."
+source = "https://www.crown.edu/campuslife/services/"
+checked = 2026-12-31
+found_by = "script"

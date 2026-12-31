@@ -1,0 +1,14 @@
+name = "Queen Margaret University"
+country = "GB"
+website = "http://www.qmu.ac.uk"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Latest version of Microsoft Office (Windows and Mac) downloadable on up to 5 concurrent devices."
+who = "Current Queen Margaret University students and staff."
+how = "Log into webmail, click Office 365, and choose Install Office apps."
+limits = "Up to 5 concurrent devices; personal copy not supported by QMU IT."
+source = "https://www.qmu.ac.uk/study-here/learning-facilities/it-services/getting-started"
+checked = 2026-12-31
+found_by = "script"

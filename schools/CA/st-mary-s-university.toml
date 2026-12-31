@@ -1,0 +1,24 @@
+name = "St. Mary's University"
+country = "CA"
+website = "http://www.stmu.ca"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Short-term confidential mental health and wellbeing counselling for personal, emotional, or academic concerns."
+who = "All St. Mary's University students"
+how = "Contact the Mental Health & Wellbeing Counselling team."
+limits = "Short-term only; does not provide emergency response services."
+source = "https://stmu.ca/campus-life/student-clubs/counselling-advising-services/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Free one-on-one peer tutoring for coursework, assignments, and academic skills."
+who = "All domestic and international students"
+how = "Book a one-on-one appointment via the Academic Support booking calendar."
+source = "https://stmu.ca/campus-life/student-clubs/academic-support/"
+checked = 2026-12-31
+found_by = "script"

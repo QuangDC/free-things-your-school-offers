@@ -1,0 +1,13 @@
+name = "Ohio Dominican University"
+country = "US"
+website = "https://www.ohiodominican.edu/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office 365 available free for students through their university email accounts."
+who = "Students"
+how = "Follow the installation instructions in the ODU IT Help Guides."
+source = "https://www.ohiodominican.edu/campus-resources/it-helpdesk/account-setup-guide.html"
+checked = 2026-12-31
+found_by = "script"

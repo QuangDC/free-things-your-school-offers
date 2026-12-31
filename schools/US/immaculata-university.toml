@@ -1,0 +1,14 @@
+name = "Immaculata University"
+country = "US"
+website = "https://www.immaculata.edu/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Mental health and well-being counseling with trained professionals."
+who = "Undergraduate and graduate students taking at least one credit"
+how = "Visit the Bruder Center or check myIU under Student Life."
+limits = "Must be taking at least one credit."
+source = "https://www.immaculata.edu/campus-life/health-counseling-services/counseling-services/"
+checked = 2026-12-31
+found_by = "script"

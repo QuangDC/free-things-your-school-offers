@@ -1,0 +1,13 @@
+name = "University of Houston–Clear Lake"
+country = "US"
+website = "https://www.uhcl.edu/"
+
+[[offers]]
+name = "Adobe Express"
+category = "software"
+summary = "Browser-based all-in-one creative app for graphics, videos, web pages, presentations, and class projects."
+who = "UHCL students"
+how = "Sign in under Students/Teachers at Adobe Express Login using your UHCL email credentials."
+source = "https://www.uhcl.edu/about/offices/office-of-information-technology/services/adobe.php"
+checked = 2026-12-31
+found_by = "script"

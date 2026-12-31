@@ -1,0 +1,14 @@
+name = "Houghton University"
+country = "US"
+website = "http://www.houghton.edu"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Short-term confidential individual counseling (typically 3-8 sessions, ~50 min each) and consultations."
+who = "Currently enrolled Houghton University students"
+how = "Stop by the Center for Student Success (1st floor Chamberlain) or email counselingservices@Houghton.edu."
+limits = "Nominal fees may apply for special services or testing."
+source = "https://www.houghton.edu/undergraduate/student-life/student-success/counseling/services/"
+checked = 2026-12-31
+found_by = "script"

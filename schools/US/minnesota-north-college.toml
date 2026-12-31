@@ -1,0 +1,44 @@
+name = "Minnesota North College"
+country = "US"
+website = "https://minnesotanorth.edu/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential personal counseling for stress, anxiety, depression, relationships, and academic pressures."
+who = "All students"
+how = "Contact Minnesota North College Counseling Services."
+source = "https://minnesotanorth.edu/student-services/counseling-services/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Mantra Health"
+category = "health"
+summary = "Virtual mental health platform with therapy, 8-12 week wellness coaching, and Togetherall peer support."
+who = "Any Minnesota North College student"
+how = "Sign up at Mantra Health's Care Hub or mobile app using your school email address."
+limits = "Up to 12 one-on-one therapy sessions per year."
+source = "https://minnesotanorth.edu/student-services/counseling-services/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Single Stop"
+category = "other"
+summary = "Confidential benefits screener helping identify food, childcare, Medicaid, and tax preparation assistance."
+who = "All students"
+how = "Access Single Stop via the Mantra Care Hub."
+source = "https://minnesotanorth.edu/student-services/basic-needs/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "On-campus peer tutoring, plus 24/7 online tutoring via Tutor.com in D2L."
+who = "Students"
+how = "Visit the campus Tutoring and Writing Center, or open Tutor.com under the Resource Tab in D2L."
+source = "https://minnesotanorth.edu/student-services/tutoring-writing-center/"
+checked = 2026-12-31
+found_by = "script"

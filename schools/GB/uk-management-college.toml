@@ -1,0 +1,13 @@
+name = "UK Management College"
+country = "GB"
+website = "https://ukmc.ac.uk"
+
+[[offers]]
+name = "Togetherall"
+category = "health"
+summary = "Anonymous 24/7 online peer support community monitored by mental health professionals, with wellbeing courses."
+who = "UK Management College students"
+how = "Sign up via the UKMC Togetherall page."
+source = "https://ukmc.ac.uk/free-anonymous-24-7-peer-support"
+checked = 2026-12-31
+found_by = "script"

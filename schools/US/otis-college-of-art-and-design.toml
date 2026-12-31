@@ -1,0 +1,25 @@
+name = "Otis College of Art and Design"
+country = "US"
+website = "http://www.otis.edu"
+
+[[offers]]
+name = "Adobe Creative Cloud"
+category = "software"
+summary = "Adobe Creative Cloud suite including Acrobat DC, XD, and Lightroom."
+who = "Otis College BFA and MFA students"
+how = "Access through your Otis academic license."
+limits = "BFA/MFA students only; access begins 1 week before semester and ends 2 weeks after graduation."
+source = "https://www.otis.edu/life-otis/information-technology/index.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Printing"
+category = "printing"
+summary = "Black-and-white printing in computer labs, classrooms, and the library."
+who = "Otis College students"
+how = "Print using your PaperCut account."
+limits = "Black-and-white prints only; color prints and copies are charged."
+source = "https://www.otis.edu/life-otis/information-technology/printing-copying/index.html"
+checked = 2026-12-31
+found_by = "script"

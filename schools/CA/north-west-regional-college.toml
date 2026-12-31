@@ -1,0 +1,13 @@
+name = "North West Regional College"
+country = "CA"
+website = "http://www.northwestcollege.ca/"
+
+[[offers]]
+name = "Career counselling"
+category = "career"
+summary = "One-on-one confidential career planning, academic planning, and information on programs and funding."
+who = "Current NWC students (also high school students and the general public)"
+how = "Contact North West College career counselors."
+source = "https://northwestcollege.ca/students/employment-pathways/"
+checked = 2026-12-31
+found_by = "script"

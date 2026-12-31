@@ -1,0 +1,25 @@
+name = "Holy Cross College"
+country = "US"
+website = "http://www.hcc-nd.edu"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office suite available to install on up to five personal devices."
+who = "Holy Cross College students"
+how = "Sign in to Microsoft 365 with your college account to install."
+limits = "Up to 5 personal devices."
+source = "https://www.hcc-nd.edu/get-technology-help/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential mental health counselling with licensed counselors following HIPAA privacy standards."
+who = "Holy Cross College students"
+how = "Book via the counselor's Bookings page (QR code outside office) or walk into Vincent Hall."
+limits = "Up to 6 free sessions per semester."
+source = "https://www.hcc-nd.edu/counseling-services/"
+checked = 2026-12-31
+found_by = "script"

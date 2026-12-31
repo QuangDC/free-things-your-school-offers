@@ -1,0 +1,34 @@
+name = "John Paul II Institute"
+country = "US"
+website = "http://www.johnpaulii.edu"
+
+[[offers]]
+name = "Campus gym"
+category = "health"
+summary = "Memberships to the DuFour Athletic Center at CUA, including pool, weight room, and basketball courts."
+who = "Institute students"
+how = "Visit McGivney Hall, Office 312 starting at Orientation to request a pass."
+limits = "Limited number of memberships, issued first-come, first-served."
+source = "https://www.johnpaulii.edu/student-life/student-services/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Group fitness classes and personal training"
+category = "health"
+summary = "Free group fitness classes and personal training at the Kane Student Health and Fitness Center."
+who = "Institute students"
+how = "Register with your CUA email address and show your student ID card."
+source = "https://www.johnpaulii.edu/student-life/student-services/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Download Microsoft Office software for use on a personal device."
+who = "Institute students"
+how = "Sign in using your issued CUA email credentials via the Technology Services website."
+source = "https://www.johnpaulii.edu/student-life/student-services/"
+checked = 2026-12-31
+found_by = "script"

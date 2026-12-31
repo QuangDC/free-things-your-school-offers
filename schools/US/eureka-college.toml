@@ -1,0 +1,24 @@
+name = "Eureka College"
+country = "US"
+website = "https://www.eureka.edu/"
+
+[[offers]]
+name = "Counselling (Trillium Place)"
+category = "health"
+summary = "Professional counselling on campus, by phone, or by video provided by Trillium Place (Carle Health)."
+who = "Residential and commuter Eureka College students"
+how = "Call (309) 347-5522 or book online and identify yourself as a Eureka College student."
+limits = "Aug first week to May finals week; Tue/Thu 10am–2pm; up to 6 free sessions initially."
+source = "https://www.eureka.edu/current-students/resources/category/student-life-resources/resource/counseling-services"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "BetterMynd"
+category = "health"
+summary = "50-minute private live video teletherapy sessions with licensed mental health counselors (day, night, weekends)."
+who = "Eureka College students"
+how = "Sign up via the link on the counseling services page."
+source = "https://www.eureka.edu/current-students/resources/category/student-life-resources/resource/counseling-services"
+checked = 2026-12-31
+found_by = "script"

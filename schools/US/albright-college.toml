@@ -1,0 +1,34 @@
+name = "Albright College"
+country = "US"
+website = "https://www.albright.edu/home/"
+
+[[offers]]
+name = "TimelyCare"
+category = "health"
+summary = "24/7 virtual medical and mental health care including MedicalNow, TalkNow, and scheduled visits."
+who = "Albright College students"
+how = "Register at timelycare.com/Albright or in the TimelyCare app using your Albright login."
+limits = "Unlimited scheduled medical visits; up to 12 free scheduled counseling sessions per academic year."
+source = "https://www.albright.edu/campus-life/health-and-wellness"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Career closet"
+category = "career"
+summary = "Free professional clothing including suits, shoes, accessories, and jewelry for interviews or internships."
+who = "Students"
+how = "Watch for Career Closet Open Houses or contact the Career Development Center (610-921-7243)."
+source = "https://www.albright.edu/campus-life/career-development-center"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Interlibrary Loan"
+category = "library"
+summary = "Request books and journal articles not held at Gingrich Library from other libraries."
+who = "Faculty, staff, and students"
+how = "Place a request through the Gingrich Library Interlibrary Loan page."
+source = "https://library.albright.edu/interlibraryloan"
+checked = 2026-12-31
+found_by = "script"

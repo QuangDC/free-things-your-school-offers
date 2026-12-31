@@ -1,0 +1,35 @@
+name = "Kirklees College"
+country = "GB"
+website = "http://www.kirkleescollege.ac.uk"
+
+[[offers]]
+name = "Breakfast"
+category = "food"
+summary = "Free breakfast at the refectory in the student's centre of study."
+who = "All Kirklees College students"
+how = "Visit the refectory at your centre of study."
+source = "https://kirkleescollege.ac.uk/student-support/financial-support/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free, non-judgmental counselling for anxiety, depression, relationships, loneliness, and personal difficulties."
+who = "All Kirklees College students"
+how = "Visit the wellbeing area at Huddersfield Centre, email counsellingservice@kirkleescollege.ac.uk, or use the QR code."
+limits = "Face-to-face at Huddersfield and Springfield Sixth Form centres; requests accepted for other sites."
+source = "https://kirkleescollege.ac.uk/student-support/supporting-you/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Campus gym (Waterfront Gym)"
+category = "health"
+summary = "Free access to the on-site Waterfront Gym and wellbeing activities at the Huddersfield Centre."
+who = "All Kirklees College students"
+how = "Visit the Waterfront Gym at the Huddersfield Centre."
+limits = "Located at the Huddersfield Centre."
+source = "https://kirkleescollege.ac.uk/counselling-services/"
+checked = 2026-12-31
+found_by = "script"

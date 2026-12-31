@@ -1,0 +1,14 @@
+name = "Madonna University"
+country = "US"
+website = "http://www.madonna.edu"
+
+[[offers]]
+name = "Interlibrary loan"
+category = "library"
+summary = "Request books or journal articles not owned by Madonna University Library from other domestic institutions."
+who = "All current Madonna University students, staff, and faculty."
+how = "Submit requests via the Interlibrary Loan forms."
+limits = "Borrower is responsible for replacement fees if items are returned late."
+source = "https://library.madonna.edu/interlibraryloan"
+checked = 2026-12-31
+found_by = "script"

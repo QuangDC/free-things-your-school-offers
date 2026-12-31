@@ -1,0 +1,14 @@
+name = "Manhattan Christian College"
+country = "US"
+website = "http://www.mccks.edu"
+
+[[offers]]
+name = "Computer diagnostics and repair labor"
+category = "other"
+summary = "On-campus computer diagnostics, basic virus/spyware removal, and free labor for installing/replacing parts."
+who = "Enrolled students and staff"
+how = "Contact IT Services at (785) 539-3571 or IT@mccks.edu."
+limits = "Student supplies replacement parts; excludes smartphones and most tablets."
+source = "https://mccks.edu/campus-life/campus-facilities-safety-technology/technology-it-support/"
+checked = 2026-12-31
+found_by = "script"

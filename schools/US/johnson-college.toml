@@ -1,0 +1,24 @@
+name = "Johnson College"
+country = "US"
+website = "http://www.johnson.edu"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential individual and group counseling sessions and psychoeducational outreach."
+who = "Currently enrolled students"
+how = "Visit Moffat Student Center or email counseling@johnson.edu (Mon-Fri 8:30 a.m. to 4:30 p.m.)."
+limits = "Summer hours by appointment only; complex needs referred off-campus."
+source = "https://johnson.edu/counseling-services/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Campus gym"
+category = "other"
+summary = "Fitness Room in Moffat Student Center with free weights, benches, cycling bikes, and treadmills."
+who = "Students"
+how = "Sign in at the Academic Resource Center before using the fitness center."
+source = "https://johnson.edu/future-students/campus-life/recreation/"
+checked = 2026-12-31
+found_by = "script"

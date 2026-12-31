@@ -1,0 +1,23 @@
+name = "Vanguard College"
+country = "CA"
+website = "http://www.vanguardcollege.com"
+
+[[offers]]
+name = "Assignment and proofreading help"
+category = "learning"
+summary = "Peer coaching to help start, develop, and proofread assignments, plus time management coaching."
+who = "On-campus and online Vanguard College students"
+how = "Drop in, book an on-campus or virtual appointment, or email the centre."
+source = "https://www.vanguardcollege.com/current-students/academic-success-centre"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Spiritual direction"
+category = "other"
+summary = "One-on-one spiritual direction offered through the William David Spiritual Direction Centre."
+who = "Vanguard College students"
+how = "Book an appointment online."
+source = "https://www.vanguardcollege.com/current-students/the-william-david-spiritual-direction-centre"
+checked = 2026-12-31
+found_by = "script"

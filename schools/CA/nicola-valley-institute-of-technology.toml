@@ -1,0 +1,13 @@
+name = "Nicola Valley Institute of Technology"
+country = "CA"
+website = "https://nvit.ca"
+
+[[offers]]
+name = "Grammarly"
+category = "ai"
+summary = "Writing assistant checking spelling, punctuation, grammar, and clarity."
+who = "NVIT students"
+how = "Access through NVIT tech access resources."
+source = "https://www.nvit.ca/students/current-students/tech-access/"
+checked = 2026-12-31
+found_by = "script"

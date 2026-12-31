@@ -1,0 +1,13 @@
+name = "Carlos Albizu University"
+country = "US"
+website = "http://www.albizu.edu"
+
+[[offers]]
+name = "Counselling (Servicios Psicológicos)"
+category = "health"
+summary = "Confidential psychological services offered through APS to support students' emotional and mental wellbeing."
+who = "Carlos Albizu University students (San Juan campus)"
+how = "Visit the Dean of Students office (Decanato de Estudiantes) for referrals and appointment coordination."
+source = "https://www.albizu.edu/vida-estudiantil-san-juan/?lang=es"
+checked = 2026-12-31
+found_by = "script"

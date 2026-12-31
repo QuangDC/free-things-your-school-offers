@@ -1,0 +1,24 @@
+name = "John Carroll University"
+country = "US"
+website = "https://www.jcu.edu/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office 365 suite (Word, Excel, PowerPoint, etc.) to install on personal devices."
+who = "All current students, faculty, and staff"
+how = "Follow the Office 365 installation instructions on the JCU IT portal."
+limits = "For personal computers only; license valid only while currently enrolled."
+source = "https://jcu.teamdynamix.com/TDClient/398/Portal/KB/Category/1683/Software-Applications-Cloud-Services"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Adobe Express"
+category = "software"
+summary = "All-in-one content creation tool for graphic design, layout, video editing, and photo editing."
+who = "All JCU students, faculty, and staff"
+how = "Sign in on Adobe Express' website with your JCU credentials (Company or School Account)."
+source = "https://jcu.teamdynamix.com/TDClient/398/Portal/Requests/Service/12714/Adobe-Express"
+checked = 2026-12-31
+found_by = "script"

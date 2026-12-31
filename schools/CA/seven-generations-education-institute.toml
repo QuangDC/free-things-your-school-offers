@@ -1,0 +1,25 @@
+name = "Seven Generations Education Institute"
+country = "CA"
+website = "http://www.7generations.org/"
+
+[[offers]]
+name = "Breakfasts and lunches"
+category = "food"
+summary = "Freshly cooked daily breakfasts and lunches, with takeout containers for evening students."
+who = "Students at main campuses"
+how = "Available daily at SGEI main campuses."
+limits = "Main campuses only."
+source = "https://www.7generations.org/student-supports/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Food pantry"
+category = "food"
+summary = "Complimentary food pantries for students experiencing food insecurity."
+who = "Students facing food insecurity"
+how = "Visit the food pantry at any main campus."
+limits = "Main campuses only."
+source = "https://www.7generations.org/student-supports/"
+checked = 2026-12-31
+found_by = "script"

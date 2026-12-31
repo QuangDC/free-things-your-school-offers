@@ -1,0 +1,45 @@
+name = "Saint Francis University"
+country = "US"
+website = "http://francis.edu/"
+
+[[offers]]
+name = "Printing"
+category = "printing"
+summary = "Free printers available across campus for students (pre-installed on program laptops)."
+who = "Saint Francis University students"
+how = "Send print jobs to campus network printers."
+source = "https://www.francis.edu/admissions/laptop"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential individual counseling sessions through the Center for Well-Being."
+who = "Saint Francis University students, staff, and faculty"
+how = "Contact the Center for Well-Being or walk in based on availability."
+source = "https://www.francis.edu/center-for-well-being"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Shopping shuttle bus"
+category = "transport"
+summary = "Weeknight shopping shuttle from the JFK Center to local stores, malls, and plazas in Ebensburg, Johnstown, and Altoona."
+who = "Saint Francis University students"
+how = "Check the Engage activities calendar for the shuttle schedule."
+limits = "First-come, first-served; weeknights only."
+source = "https://www.francis.edu/campus-life/student-success-services/Center-for-Student-Engagement/student-transportation"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Interlibrary loan"
+category = "library"
+summary = "Basic interlibrary loan of books and electronic journal articles, with free round-trip postage for distance students."
+who = "Saint Francis University library users"
+how = "Log in with your University username and password and submit a Request via Interlibrary Loan."
+limits = "Covers basic interlibrary loan services."
+source = "https://libguides.francis.edu/c.php?g=1131657&p=8261090"
+checked = 2026-12-31
+found_by = "script"

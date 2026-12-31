@@ -1,0 +1,14 @@
+name = "Bournemouth and Poole College"
+country = "GB"
+website = "https://www.thecollege.co.uk/"
+
+[[offers]]
+name = "College meals"
+category = "food"
+summary = "Daily meal allowance loaded onto student ID card for college catering outlets."
+who = "Eligible students aged 16-18 (or 19+ with EHCP/continuing) on Universal Credit"
+how = "Apply each academic year with recent three months of Universal Credit statements."
+limits = "Applied for each academic year; valid on college attendance days."
+source = "https://www.thecollege.co.uk/college/student-life/student-support/free-meals-at-college"
+checked = 2026-12-31
+found_by = "script"

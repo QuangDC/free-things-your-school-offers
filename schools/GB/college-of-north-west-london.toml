@@ -1,0 +1,46 @@
+name = "College of North West London"
+country = "GB"
+website = "https://www.ucg.ac.uk/"
+
+[[offers]]
+name = "Condoms"
+category = "health"
+summary = "Free condoms and referrals to specialist sexual health services via Student Advice and Wellbeing."
+who = "United Colleges Group / College of North West London students."
+how = "Visit Student Advice and Wellbeing drop-in sessions."
+source = "https://ucg.ac.uk/student-life/student-support"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "TalkCampus"
+category = "health"
+summary = "24/7 anonymous online peer support app connecting students worldwide for mental health and wellbeing support."
+who = "United Colleges Group / CNWL students."
+how = "Download TalkCampus and sign up."
+limits = "Not a replacement for professional or emergency support."
+source = "https://ucg.ac.uk/student-life/student-support"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "College meals"
+category = "food"
+summary = "Daily free meal allowance of £4.50 per day of attendance loaded onto the Student ID card."
+who = "Eligible students (16-18, 19+ continuers, or EHCP) from qualifying households with approved bursary."
+how = "Submit a Bursary application via the PayMyStudent portal."
+limits = "£4.50 per day of attendance; requires approved bursary application."
+source = "https://ucg.ac.uk/student-life/student-support/financial-support"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Care-experienced gym and food support"
+category = "other"
+summary = "Free Paddington Gym membership or Willesden Sports Centre vouchers, monthly food parcel, and one haircut/blow dry per term."
+who = "Care-experienced students and care leavers."
+how = "Speak to the Student Support team."
+limits = "For care-experienced students only; one haircut per term subject to availability."
+source = "https://ucg.ac.uk/student-life/student-support/ucgs-care-leaver-covenant-commitment"
+checked = 2026-12-31
+found_by = "script"

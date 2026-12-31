@@ -1,0 +1,13 @@
+name = "Harrisburg University of Science and Technology"
+country = "US"
+website = "http://www.harrisburgu.edu"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Free tutoring and academic advising through Academic Support."
+who = "Students"
+how = "Access through Academic Support services."
+source = "https://www.harrisburgu.edu/hu-experience/it-resource-center/"
+checked = 2026-12-31
+found_by = "script"

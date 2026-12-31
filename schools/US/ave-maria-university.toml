@@ -1,0 +1,34 @@
+name = "Ave Maria University"
+country = "US"
+website = "https://www.avemaria.edu/"
+
+[[offers]]
+name = "Campus health clinic"
+category = "health"
+summary = "On-site medical care for general illnesses and infections at the Padre Pio Campus Health Clinic."
+who = "All Ave Maria University students."
+how = "Schedule an appointment (campusnurse@avemaria.edu or 239-304-7970)."
+limits = "By appointment only (Mon/Wed/Fri 9am-12pm, Tue/Thu 11am-2pm); external referrals and pharmacy medications may have fees."
+source = "https://www.avemaria.edu/campus-life/campus-health"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "New York Times"
+category = "news"
+summary = "Online access to The New York Times through the university library database list."
+who = "Ave Maria University students."
+how = "Create a free account via the Ave Maria University library databases page."
+source = "https://www.avemaria.edu/library/databases"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Intramural sports"
+category = "other"
+summary = "Campus intramural sports across a variety of sports for recreation and community."
+who = "All Ave Maria University students, faculty, and staff."
+how = "Sign up through AMU Intramurals."
+source = "https://www.avemaria.edu/campus-life/student-life"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,14 @@
+name = "Dunwoody College of Technology"
+country = "US"
+website = "http://www.dunwoody.edu"
+
+[[offers]]
+name = "Subaru SKIL training"
+category = "learning"
+summary = "24/7 online Subaru Knowledge, Information & Learning modules covering Subaru systems and maintenance."
+who = "Current Automotive Service Technology program students"
+how = "Contact Subaru Coordinator Robert Larkin at rlarkin@dunwoody.edu."
+limits = "Only available to students currently enrolled in Automotive Service Technology."
+source = "https://dunwoody.edu/subaru-knowledge-information-learning/"
+checked = 2026-12-31
+found_by = "script"

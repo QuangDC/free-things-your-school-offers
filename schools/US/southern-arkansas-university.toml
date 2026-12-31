@@ -1,0 +1,14 @@
+name = "Southern Arkansas University"
+country = "US"
+website = "https://www.saumag.edu/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Full Microsoft Office 365 apps (Word, PowerPoint, Excel, OneNote, Outlook) on up to 5 PCs/Macs and 5 mobile devices."
+who = "Current SAU students"
+how = "Log in via mySAU Portal -> University Email -> Apps -> Install apps."
+limits = "Up to 5 computers and 5 mobile devices while a student."
+source = "https://www.saumag.edu/its/information/docs/microsoft-office-365/"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,14 @@
+name = "University of Maryland (Asian Division)"
+country = "US"
+website = "https://asia.umgc.edu/locations/camp-humphreys"
+
+[[offers]]
+name = "Google Career Certificates"
+category = "learning"
+summary = "Self-paced online career certificates on Coursera covering AI, cybersecurity, and other in-demand skills."
+who = "UMGC students"
+how = "Enroll through UMGC, wait for Coursera invite, and create a Coursera account with your UMGC email."
+limits = "Must use UMGC enrollment process and email (do not use social logins)."
+source = "https://www.umgc.edu/it-computer-science/google-career-certificates"
+checked = 2026-12-31
+found_by = "script"

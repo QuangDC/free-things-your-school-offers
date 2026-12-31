@@ -1,0 +1,13 @@
+name = "Brockenhurst College"
+country = "GB"
+website = "http://www.brock.ac.uk"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential counselling sessions, emotional and mental health support, and exam stress resources."
+who = "Brockenhurst College sixth-form students"
+how = "Contact the college wellbeing team."
+source = "https://www.brock.ac.uk/sixth-form/support/wellbeing/"
+checked = 2026-12-31
+found_by = "script"

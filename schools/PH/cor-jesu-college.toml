@@ -1,0 +1,14 @@
+name = "Cor Jesu College"
+country = "PH"
+website = "https://www.cjc.edu.ph/"
+
+[[offers]]
+name = "Partner library access (DPSLA)"
+category = "library"
+summary = "Access to resources at participating DPSLA Library member schools."
+who = "Cor Jesu College faculty and students"
+how = "Visit participating DPSLA member libraries."
+limits = "Free on Saturdays; school days subject to host library rules."
+source = "https://www.cjc.edu.ph/about/offices/learning-and-information-resource-center/"
+checked = 2026-12-31
+found_by = "script"

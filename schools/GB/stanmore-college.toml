@@ -1,0 +1,14 @@
+name = "Stanmore College"
+country = "GB"
+website = "http://www.stanmore.ac.uk/"
+
+[[offers]]
+name = "College meals"
+category = "food"
+summary = "Free meal on scheduled college attendance days for eligible students."
+who = "16-18, 19+ continuing, or EHCP students on Universal Credit or asylum support"
+how = "Check eligibility at https://fsm.lgfl.net/ and upload certificate to PayMyStudent portal."
+limits = "Scheduled attendance days only; minimum 85% attendance required; £3.70/day at Stanmore (£5/day at other campuses)."
+source = "https://stanmore.ac.uk/students/financial-support/"
+checked = 2026-12-31
+found_by = "script"

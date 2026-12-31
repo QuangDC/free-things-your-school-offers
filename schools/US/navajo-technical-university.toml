@@ -1,0 +1,23 @@
+name = "Navajo Technical University"
+country = "US"
+website = "http://www.navajotech.edu"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Microsoft Office 365 access for students using their NTU email."
+who = "Navajo Technical University students."
+how = "Sign up using your NTU student email via the Microsoft Office 365 link."
+source = "https://www.navajotech.edu/about/it-dept/working-remotely/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential consultations, referrals, substance abuse prevention, mental health screening, and 24/7 campus crisis line."
+who = "Navajo Technical University students (consultations also available to family)."
+how = "Contact the NTU Counseling Center."
+source = "https://counseling-services.navajotech.edu"
+checked = 2026-12-31
+found_by = "script"

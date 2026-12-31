@@ -3,18 +3,19 @@
 
 **Good for:** Trouble with a landlord, a contract, a tax form or a bill.
 
-129 offers · 118 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+135 offers · 124 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
 - [YNAB for college students](https://www.ynab.com/college): Plan your budget and follow what you spend.
 
-## United States · 79 schools
+## United States · 84 schools
 
 - **Aquinas College**: [Tax return help](https://www.aquinas.edu/academics/accounting/volunteer-income-tax-assistance-program.html) 🤖
 - **Bakersfield College**: [Legal help](https://www.bakersfieldcollege.edu/campus-life/student-communities/undocumented-students/legal-services.html) 🤖
 - **Bryn Mawr College**: [Tax return help](https://www.brynmawr.edu/lilac/service-vita-free-campus-tax-preparation) 🤖
 - **Cabrillo College**: [Legal help](https://www.cabrillo.edu/studentequity/dream-resource-program/free-immigration-legal-services/) 🤖
+- **Calbright College**: [Immigration legal services](https://www.calbright.edu/student-life/support-services-and-resources) 🤖
 - **California State University Channel Islands**: [Legal help](https://www.csuci.edu/student-life/cultural-centers/center/free-immigration-legal-service.html) 🤖
 - **California State University, San Marcos**: [Legal help](https://www.csusm.edu/immigrationimpacted/legal/index.html) 🤖
 - **College of Marin**: [Legal help](https://ss.marin.edu/immigration-legal-services) 🤖
@@ -30,12 +31,14 @@
 - **Foothill College**: [Legal help](https://www.foothill.edu/dreamers/legal-services.html) 🤖
 - **Fox Valley Technical College**: [Legal help](https://www.fvtc.edu/students) 🤖
 - **Golden West College**: [Legal help](https://www.goldenwestcollege.edu/student-resources/undoc-src/legal-services.html) 🤖
+- **Gutenberg College**: [Legal help](https://gutenberg.edu/student-life/student-services/) 🤖
 - **Hudson Valley Community College**: [Legal help](https://www.hvcc.edu/campuslife/student-activities/index.html) 🤖
 - **Illinois State University**: [Notary services](https://deanofstudents.illinoisstate.edu/services/)
 - **Iowa State University**: [Student Legal Services](https://studentlegal.dso.iastate.edu/)
 - **James A Rhodes State College**: [Legal help](https://www.rhodesstate.edu/student-affairs/mental-health-and-wellness-services/) 🤖
 - **Kansas State University**: [Legal help](https://www.k-state.edu/legal/) 🤖
 - **Kennesaw State University**: [Tax return help](https://campus.kennesaw.edu/current-students/student-affairs/wellbeing/) 🤖
+- **Lake Forest College**: [Free store](https://www.lakeforest.edu/about-us/administration/campus-life/free-store) 🤖
 - **Lakeshore College**: [Legal help](https://lakeshore.edu/current-students/legal-help) 🤖
 - **Madison Area Technical College**: [Legal help](https://madisoncollege.edu/about/community/facilities/legal-clinic) 🤖
 - **Mayo Clinic College of Medicine and Science**: [WellConnect legal consultation](https://college.mayo.edu/academics/academic-support-and-wellness/counseling-services/) 🤖
@@ -43,6 +46,7 @@
 - **Mid-State Technical College**: [Legal help](https://www.mstc.edu/experience-mid-state/student-services-and-support) 🤖
 - **Middlebury College**: [Tax return help](https://www.middlebury.edu/finance-and-administration/controller/tax-office) 🤖
 - **Milwaukee School of Engineering**: [Legal help](https://www.msoe.edu/campus-experience/dean-of-students/student-resources/) 🤖
+- **Minnesota North College**: [Single Stop](https://minnesotanorth.edu/student-services/basic-needs/) 🤖
 - **Minnesota State University, Mankato**: [Student's Attorney](https://mankato.mnsu.edu/university-life/activities-and-organizations/nontraditional-student-Resources/Resources-on-Campus-for-Nontraditional-Students/), [Legal help](https://mankato.mnsu.edu/university-life/campus-services/student-affairs/student-emergency-resources/) 🤖
 - **Missouri State University**: [Bearisters legal advice](https://www.missouristate.edu/DOS/bearisters.htm)
 - **North Dakota State University**: [Tax return help](https://www.ndsu.edu/business/tax-prep) 🤖
@@ -56,6 +60,7 @@
 - **Portland State University**: [Student Legal Services](https://www.pdx.edu/student-legal-services/what-we-do)
 - **Quinsigamond Community College**: [Tax return help](https://www.qcc.edu/support/specialized-support/income-tax-assistance) 🤖
 - **Rutgers University**: [Legal help](https://rusls.rutgers.edu/) 🤖
+- **Salem University**: [StudentLife (counselling and legal advice)](https://www.salemu.edu/student-support) 🤖
 - **San Diego City College**: [Legal help](https://www.sdcity.edu/about/leadership/student-services/undocumented-resource-center.aspx) 🤖
 - **San Diego State University**: [Tax return help](https://business.sdsu.edu/engage/vita) 🤖
 - **Santa Barbara City College**: [Legal help](https://www.sbcc.edu/eopscare/legalinformation.php) 🤖
@@ -107,7 +112,7 @@
 - **UNSW Sydney**: [Arc legal advice](https://www.arc.unsw.edu.au/help/international-support)
 - **Western Sydney University**: [Student Legal Service](https://www.westernsydney.edu.au/schools/sol/student-legal-service)
 
-## United Kingdom · 10 schools
+## United Kingdom · 11 schools
 
 - **Birmingham City University**: [Legal help](https://www.bcu.ac.uk/subject-areas/law/law-clinic/get-free-legal-advice) 🤖
 - **Edge Hill University**: [Legal help](https://www.edgehill.ac.uk/departments/academic/law/free-legal-advice-law-clinic/) 🤖
@@ -119,6 +124,7 @@
 - **University of Portsmouth**: [General Legal Advice Clinic](https://www.port.ac.uk/about-us/our-community/clinics-and-services/legal-clinic)
 - **University of Suffolk**: [Legal help](https://www.uos.ac.uk/about/legal-advice-centre/what-we-do/) 🤖
 - **University of Westminster**: [Legal help](https://www.westminster.ac.uk/about-us/visit-us/legal-advice-clinic) 🤖
+- **University of Winchester**: [Student advice centre](https://www.winchester.ac.uk/Winchester-Student-Union/) 🤖
 
 ## Canada · 3 schools
 

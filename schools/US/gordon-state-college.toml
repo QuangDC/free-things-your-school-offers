@@ -1,0 +1,34 @@
+name = "Gordon State College"
+country = "US"
+website = "http://www.gordonstate.edu"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential personal mental health counselling, crisis intervention, and behavioral health case management."
+who = "Currently enrolled Gordon State College students (including online and satellite)"
+how = "Visit Student Center Room 212 in Barnesville or call (678) 359-5585."
+source = "https://www.gordonstate.edu/student-life/counseling-and-accessibility/index.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Uwill"
+category = "health"
+summary = "Immediate online therapy access through Highlander Help – Uwill."
+who = "Currently enrolled Gordon State College students"
+how = "Access via Counseling and Accessibility Services."
+source = "https://www.gordonstate.edu/student-life/counseling-and-accessibility/index.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Career closet"
+category = "career"
+summary = "Professional attire to take at no cost for interviews, career fairs, internships, and networking."
+who = "All current Gordon State College students"
+how = "Visit the Career Services Office (Student Success Center – SSC 218)."
+limits = "Items must be used for professional purposes."
+source = "https://www.gordonstate.edu/student-life/campus-life/career-services/students/professionalclothingcloset/index.html"
+checked = 2026-12-31
+found_by = "script"

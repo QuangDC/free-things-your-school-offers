@@ -1,0 +1,24 @@
+name = "Erskine College"
+country = "US"
+website = "https://www.erskine.edu/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Full Microsoft Office suite on up to 5 PCs/Macs, 5 tablets, and 5 phones plus 1TB OneDrive storage."
+who = "Currently enrolled students and employees"
+how = "Sign in at office.com with your Erskine credentials to download."
+limits = "5 PCs/Macs, 5 tablets, and 5 phones; free while enrolled."
+source = "https://www.erskine.edu/community/information-technology/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Individual, grief, and group counselling covering anger management, trauma, anxiety, depression, and relationships."
+who = "Full-time and part-time Erskine College students"
+how = "Visit the Erskine Counseling Center (Bowie Divinity Hall, bottom floor)."
+source = "https://www.erskine.edu/community/student-development/health-and-counseling/"
+checked = 2026-12-31
+found_by = "script"

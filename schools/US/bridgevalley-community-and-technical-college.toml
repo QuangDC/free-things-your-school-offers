@@ -1,0 +1,13 @@
+name = "BridgeValley Community and Technical College"
+country = "US"
+website = "http://www.bridgevalley.edu/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Full Microsoft Office Suite (Word, Excel, PowerPoint) and OneDrive cloud storage."
+who = "Active BridgeValley CTC students"
+how = "Sign in to your student account and install Office on personal devices."
+source = "https://www.bridgevalley.edu/offices/information-technology/account-access.html"
+checked = 2026-12-31
+found_by = "script"

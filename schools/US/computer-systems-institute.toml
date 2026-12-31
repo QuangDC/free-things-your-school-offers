@@ -1,0 +1,13 @@
+name = "Computer Systems Institute"
+country = "US"
+website = "http://www.csinow.edu"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Download and use Microsoft 365 desktop and online applications."
+who = "All CSI students"
+how = "Follow the download and install instructions linked on the Student Technology Resources page."
+source = "https://student.csinow.edu/student-resources/student-technology-resources/"
+checked = 2026-12-31
+found_by = "script"

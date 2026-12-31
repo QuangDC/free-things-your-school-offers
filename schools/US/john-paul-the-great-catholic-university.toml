@@ -1,0 +1,13 @@
+name = "John Paul the Great Catholic University"
+country = "US"
+website = "https://www.jpcatholic.edu/"
+
+[[offers]]
+name = "Peer mentoring"
+category = "learning"
+summary = "Pairs students with a trained student mentor to help with time management, class projects, campus services, and activities."
+who = "John Paul the Great Catholic University students."
+how = "Sign up through Student Services."
+source = "https://jpcatholic.edu/studentlife/student-services/"
+checked = 2026-12-31
+found_by = "script"

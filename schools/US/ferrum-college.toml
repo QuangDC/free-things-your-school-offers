@@ -1,0 +1,45 @@
+name = "Ferrum College"
+country = "US"
+website = "https://www.ferrum.edu/"
+
+[[offers]]
+name = "Teladoc Health"
+category = "health"
+summary = "24/7 confidential virtual medical and mental health care, including 1:1 licensed clinician video sessions."
+who = "Ferrum College students"
+how = "Register with your full legal name at TeladocHealth.com/Comfort/EIIA or call 866-509-8954."
+source = "https://www.ferrum.edu/student-life/health-and-wellness/counseling-services/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Short-term brief therapy and skills-based groups or workshops through FCSCC."
+who = "Currently enrolled Ferrum College students"
+how = "Contact Student Counseling at counseling@ferrum.edu or (540) 420-1976."
+limits = "No session limits; referrals off campus for more involved therapy as appropriate."
+source = "https://www.ferrum.edu/student-life/health-and-wellness/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Outdoor equipment rental"
+category = "hardware"
+summary = "Checkout of outdoor adventure equipment through Norton Outdoor Adventures in the Fitness Center."
+who = "Ferrum College students, faculty, and staff"
+how = "Visit Norton Outdoor Adventures in the Ferrum College Fitness Center."
+limits = "Monday to Friday, 2 p.m. to 5 p.m."
+source = "https://www.ferrum.edu/student-life/norton-outdoors/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Shuttle bus"
+category = "transport"
+summary = "Ferrum Express Shuttle bus service between campus and Rocky Mount and Roanoke, VA."
+who = "Ferrum College students"
+limits = "Runs when college is in session during the academic year."
+source = "https://www.ferrum.edu/student-life/"
+checked = 2026-12-31
+found_by = "script"

@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Japan
 
-**184 offers · 114 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**185 offers · 115 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
@@ -88,6 +88,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[Reitaku University](JP/reitaku-university.md)** · 1 offer
 - **[Saga University](JP/saga-university.md)** · 5 offers, 5 software and subscriptions
 - **[Saitama Prefectural University](JP/saitama-prefectural-university.md)** · 1 offer, 1 software and subscriptions
+- **[Saku University](JP/saku-university.md)** · 1 offer
 - **[Sanyo Gakuen University](JP/sanyo-gakuen-university.md)** · 3 offers
 - **[Sapporo Gakuin University](JP/sapporo-gakuin-university.md)** · 1 offer
 - **[Sapporo University](JP/sapporo-university.md)** · 1 offer

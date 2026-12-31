@@ -1,0 +1,35 @@
+name = "Carshalton College"
+country = "GB"
+website = "https://www.stcg.ac.uk/"
+
+[[offers]]
+name = "College meals"
+category = "food"
+summary = "Free meals of £5 per timetabled day accessed via the student ID card through the electronic meals system."
+who = "Successful bursary students aged 16-18 on an eligible course."
+how = "Access using your student ID card via the college's electronic meals system."
+limits = "16-18 learners only; £5 per timetabled day; requires approved bursary."
+source = "https://stcg.ac.uk/students/fees-and-finance/students-aged-16-19/free-college-meals"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Sexual health services"
+category = "health"
+summary = "Free sexual health provision and signposting or referral to specialist services through college advisers."
+who = "Carshalton College students."
+how = "Contact student support (CCStudent.Support@stcg.ac.uk)."
+source = "https://stcg.ac.uk/students/pastoral-and-wellbeing-support"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "NHS Education Wellbeing Service"
+category = "health"
+summary = "1:1 guided self-help support for stress, anxiety, low mood, sleep, and motivation from an NHS practitioner based in the college."
+who = "Students aged 16-18."
+how = "Access through the college's Wellbeing Support Services."
+limits = "Ages 16-18 only; maximum of eight or twelve sessions."
+source = "https://stcg.ac.uk/students/pastoral-and-wellbeing-support"
+checked = 2026-12-31
+found_by = "script"

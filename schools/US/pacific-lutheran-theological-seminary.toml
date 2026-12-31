@@ -1,0 +1,23 @@
+name = "Pacific Lutheran Theological Seminary"
+country = "US"
+website = "http://www.plts.edu"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office suite provided free for students through Cal Lutheran ITS."
+who = "Students"
+how = "Access through Cal Lutheran ITS."
+source = "https://www.plts.edu/students/student-services/technology.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Printing"
+category = "printing"
+summary = "Free printing via the copier in the campus Work Room."
+who = "Seminarians / students"
+how = "Use the copier in the Work Room."
+source = "https://www.plts.edu/students/student-services/technology.html"
+checked = 2026-12-31
+found_by = "script"

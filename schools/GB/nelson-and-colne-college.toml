@@ -1,0 +1,23 @@
+name = "Nelson and Colne College"
+country = "GB"
+website = "https://www.nelson.ac.uk/"
+
+[[offers]]
+name = "Microsoft OneDrive"
+category = "storage"
+summary = "Cloud file storage and backup accessible from any device with an internet connection."
+who = "Students"
+how = "Sign in to Microsoft OneDrive with your college account and MFA."
+source = "https://ncc.eastlancslearning.ac.uk/need-to-know/it-support/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Campus gym"
+category = "health"
+summary = "Free gym access, recreational sports, and fitness classes for students."
+who = "Students"
+how = "Join wellbeing and sports activities on campus."
+source = "https://ncc.eastlancslearning.ac.uk/supporting-you/health-wellbeing/"
+checked = 2026-12-31
+found_by = "script"

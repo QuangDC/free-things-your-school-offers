@@ -1,0 +1,24 @@
+name = "Texas Southmost College"
+country = "US"
+website = "http://www.tsc.edu/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft 365 ProPlus (Word, Excel, PowerPoint, Outlook, OneNote) for Windows, Mac, tablets, and phones."
+who = "Texas Southmost College students."
+how = "Download and sign in with your TSC email credentials."
+limits = "Up to 5 PCs/Macs and 5 tablets; subscription ends upon graduation."
+source = "https://www.tsc.edu/institutional-divisions/information-technology/it-technical-support/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential individual, family, couples, substance abuse, and anger management counseling plus skill-building support."
+who = "Currently enrolled Texas Southmost College students."
+how = "Call (956) 295-3417 to schedule an intake appointment with a licensed professional counselor."
+source = "https://www.tsc.edu/student-resources/student-services/office-of-civility/counseling-student-accessibility/counseling-services/"
+checked = 2026-12-31
+found_by = "script"

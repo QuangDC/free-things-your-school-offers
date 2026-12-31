@@ -1,0 +1,23 @@
+name = "Red Deer Polytechnic"
+country = "CA"
+website = "https://rdpolytech.ca/"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Academic tutoring across many subject areas at the Tutoring Centre."
+who = "RDP students"
+how = "Visit the Tutoring Centre on the second floor of the Library."
+source = "https://rdpolytech.ca/student-life/campus-services/library"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Inclusive, confidential, trauma-sensitive counselling and mental health support."
+who = "All Red Deer Polytechnic students"
+how = "Book an appointment through Counselling Services (Room 1402 or 403.343.4064)."
+source = "https://guides.rdpolytech.ca/counsellingservices/mentalhealth"
+checked = 2026-12-31
+found_by = "script"

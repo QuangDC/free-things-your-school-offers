@@ -1,0 +1,24 @@
+name = "Bishop Burton College"
+country = "GB"
+website = "https://www.bishopburton.ac.uk/"
+
+[[offers]]
+name = "Bus service"
+category = "transport"
+summary = "Network of 13 college bus routes across Yorkshire and North East Lincolnshire to and from campus."
+who = "Full-time college students"
+how = "Register in the EY Buses App and redeem the annual bus pass gift code sent to your college email."
+limits = "Full-time college students on the 13 routes."
+source = "https://www.bishopburton.ac.uk/further-education/information/getting-here"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Specialist counselling support offered through Student Services."
+who = "Students"
+how = "Contact the Student Services team."
+source = "https://www.bishopburton.ac.uk/further-education/information/student-support-services"
+checked = 2026-12-31
+found_by = "script"

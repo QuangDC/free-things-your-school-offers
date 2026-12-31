@@ -1,0 +1,13 @@
+name = "State College of Florida, Manatee–Sarasota"
+country = "US"
+website = "http://www.scf.edu"
+
+[[offers]]
+name = "Tutoring and student support"
+category = "learning"
+summary = "Student support programs including tutoring, accessibility resources, and success coaching."
+who = "State College of Florida students"
+how = "Access through SCF Student Services."
+source = "https://www.scf.edu/explore/student-services/"
+checked = 2026-12-31
+found_by = "script"

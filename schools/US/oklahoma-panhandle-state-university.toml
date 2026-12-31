@@ -1,0 +1,14 @@
+name = "Oklahoma Panhandle State University"
+country = "US"
+website = "http://www.opsu.edu"
+
+[[offers]]
+name = "IT troubleshooting"
+category = "other"
+summary = "Free network configuration, connectivity help, preliminary diagnosis, and troubleshooting for personal devices."
+who = "OPSU students (and employees, affiliates, visitors)."
+how = "Contact the OPSU IT Department during regular business hours."
+limits = "Preliminary diagnosis is free; further work requires consent form; offered as-is with no warranty."
+source = "https://opsu.edu/information-technology/it-policies-and-procedures/"
+checked = 2026-12-31
+found_by = "script"

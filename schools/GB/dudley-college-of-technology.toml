@@ -1,0 +1,13 @@
+name = "Dudley College of Technology"
+country = "GB"
+website = "http://www.dudleycol.ac.uk"
+
+[[offers]]
+name = "Career guidance"
+category = "career"
+summary = "Personal careers guidance sessions covering career planning, CV writing, job search, and interview techniques."
+who = "Dudley College current and prospective students"
+how = "Book a face-to-face or online session with the Careers Advisors."
+source = "https://dudleycol.ac.uk/student-life/careers-guidance/"
+checked = 2026-12-31
+found_by = "script"

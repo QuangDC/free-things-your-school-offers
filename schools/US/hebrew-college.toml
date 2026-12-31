@@ -1,0 +1,14 @@
+name = "Hebrew College"
+country = "US"
+website = "http://www.hebrewcollege.edu"
+
+[[offers]]
+name = "Interlibrary loan"
+category = "library"
+summary = "Request books or articles from other libraries through Gann Library interlibrary loan without cost."
+who = "Hebrew College students / patrons"
+how = "Submit the online Interlibrary Loan Request form."
+limits = "If a free copy cannot be found, the patron is asked to pay the access fee."
+source = "https://hebrewcollege.edu/resources/gann-library/interlibrary-loan-request/"
+checked = 2026-12-31
+found_by = "script"

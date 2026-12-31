@@ -1,0 +1,34 @@
+name = "University of King's College"
+country = "CA"
+website = "https://www.ukings.ca/"
+
+[[offers]]
+name = "Read&Write"
+category = "software"
+summary = "Text-to-speech assistive software that reads text out loud for better comprehension."
+who = "University of King's College students."
+how = "Download from the Read&Write website and sign in using your netID and password."
+source = "https://libguides.ukings.ca/c.php?g=740427&p=5350557"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Access to the Microsoft 365 Office Suite including Word, Outlook, OneNote, and PowerPoint."
+who = "University of King's College students, staff, and faculty."
+how = "Access through IT Services."
+source = "https://libguides.ukings.ca/c.php?g=740427&p=5350557"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Interlibrary loan"
+category = "library"
+summary = "Borrow items from outside the Novanet Consortium at no charge from participating libraries."
+who = "Current University of King's College students, faculty, and staff."
+how = "Submit the Interlibrary Loan request form with your netID and password."
+limits = "Pickup at King's Library only; loan periods and late/replacement fines follow the owning library's policies."
+source = "https://libguides.ukings.ca/homepage/ILL"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,13 @@
+name = "Spelman College"
+country = "US"
+website = "http://www.spelman.edu"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential initial consultations, single-session counselling, groups, workshops, and crisis intervention."
+who = "All currently registered Spelman College students"
+how = "Call 404-270-5293 to schedule an in-person, phone, or Zoom consultation."
+source = "https://www.spelman.edu/student-life/counseling-center/counseling-services.html"
+checked = 2026-12-31
+found_by = "script"

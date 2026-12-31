@@ -1,0 +1,14 @@
+name = "University of Redlands"
+country = "US"
+website = "https://www.redlands.edu/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential short-term mental health services including individual and group therapy, in person and via Zoom."
+who = "Registered University of Redlands undergrad and graduate students in California"
+how = "Call 909-748-8108 to schedule an appointment with the Counseling Center."
+limits = "Short-term therapy for mild-to-moderate symptoms; California residents only."
+source = "https://www.redlands.edu/student-life/student-resources/wellness-support/counseling-center/our-services"
+checked = 2026-12-31
+found_by = "script"

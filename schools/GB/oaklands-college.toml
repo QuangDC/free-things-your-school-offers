@@ -1,0 +1,23 @@
+name = "Oaklands College"
+country = "GB"
+website = "https://www.oaklands.ac.uk/"
+
+[[offers]]
+name = "Campus shuttle bus"
+category = "transport"
+summary = "Regular daytime shuttle bus operating between Oaklands College and the University of Hertfordshire campus."
+who = "Oaklands College residential students"
+how = "Follow the published shuttle timetable."
+limits = "Runs between Oaklands College and the University of Hertfordshire campus."
+source = "https://www.oaklands.ac.uk/student-experience/residential-at-oaklands/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Campus gym"
+category = "health"
+summary = "Free access to the college gym facility for students."
+who = "Oaklands College students"
+source = "https://www.oaklands.ac.uk/student-experience/"
+checked = 2026-12-31
+found_by = "script"

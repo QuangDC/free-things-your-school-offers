@@ -1,0 +1,56 @@
+name = "Manhattanville University"
+country = "US"
+website = "https://www.mville.edu/"
+
+[[offers]]
+name = "Campus health clinic"
+category = "health"
+summary = "Free sick or well office visits at Student Health and Counseling regardless of health insurance coverage."
+who = "Full-time undergraduate and residential graduate students."
+how = "Schedule through the Student Health Portal."
+limits = "Fees may apply for outside lab tests, some prescriptions, and Plan B ($20 cash). Excludes dental, X-rays, allergy shots."
+source = "https://www.mville.edu/life-at-mville/student-health-and-counseling/health-services.php"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Flu shot"
+category = "health"
+summary = "Free flu shot provided at campus Student Health Services."
+who = "Manhattanville University students eligible for Student Health Services."
+how = "Schedule through the Student Health Portal."
+source = "https://www.mville.edu/life-at-mville/student-health-and-counseling/health-services.php"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Condoms and dental dams"
+category = "health"
+summary = "Internal and external condoms and dental dams provided at no cost by Student Health Services."
+who = "Manhattanville University students."
+how = "Available at Student Health Services."
+source = "https://www.mville.edu/life-at-mville/student-health-and-counseling/health-services.php"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Mental health counseling services provided at SHAC Counseling Services."
+who = "All full-time undergraduate and residential graduate students."
+how = "Access through SHAC Counseling Services."
+limits = "Limited to full-time undergraduate and residential graduate students."
+source = "https://www.mville.edu/life-at-mville/student-health-and-counseling/shac-faq.php"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Individual and group peer tutoring sessions across a variety of subjects at all curriculum levels."
+who = "Undergraduate students at Manhattanville University."
+how = "Access through the Academic Resource Center (ARC)."
+limits = "Undergraduate students."
+source = "https://www.mville.edu/life-at-mville/international-students-and-study-abroad/international-student-services.php"
+checked = 2026-12-31
+found_by = "script"

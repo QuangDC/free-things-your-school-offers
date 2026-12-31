@@ -1,0 +1,33 @@
+name = "Arts University Plymouth"
+country = "GB"
+website = "https://www.aup.ac.uk/"
+
+[[offers]]
+name = "Condoms"
+category = "health"
+summary = "Free condoms provided by the Students' Union (AUP:SU)."
+who = "Students"
+how = "Collect from AUP:SU."
+source = "https://www.aup.ac.uk/student-life/students-union"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Period products"
+category = "health"
+summary = "Every toilet is stocked with free period products, including sustainable options, through the Period Poverty Project."
+who = "Students"
+how = "Available in campus toilets."
+source = "https://www.aup.ac.uk/student-life/students-union"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free in-house counselling, wellbeing, and learning disability support through the Student Support team."
+who = "Students"
+how = "Self-refer or be referred by a tutor through Student Support."
+source = "https://www.aup.ac.uk/student-life/health-wellbeing"
+checked = 2026-12-31
+found_by = "script"

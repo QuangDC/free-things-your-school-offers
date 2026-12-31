@@ -1,0 +1,13 @@
+name = "Alupe University"
+country = "KE"
+website = "https://www.au.ac.ke"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential guidance and counselling for academic, personal, social, and emotional concerns."
+who = "All Alupe University students"
+how = "Contact Student Welfare Services."
+source = "https://au.ac.ke/student-welfare-services/"
+checked = 2026-12-31
+found_by = "script"

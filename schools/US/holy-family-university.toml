@@ -1,0 +1,25 @@
+name = "Holy Family University"
+country = "US"
+website = "http://www.holyfamily.edu"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office 365 downloadable and installable on up to five computers while enrolled."
+who = "Current Holy Family University students."
+how = "Sign in at Microsoft Online with your HFU email and click Install Office apps."
+limits = "Up to five computers; license ends when you leave the University."
+source = "https://www.holyfamily.edu/about/administrative-services/information-technology/help-desk/new-student-tech-guide"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Printing"
+category = "printing"
+summary = "Complimentary annual printing quota usable at campus printers and copiers from July 1 through June 30."
+who = "All Holy Family University students."
+how = "Print using your Student ID card via PaperCut on shared printers/copiers."
+limits = "400 complimentary sheets per year (July 1–June 30); extra sheets require adding Flex dollars."
+source = "https://www.holyfamily.edu/about/administrative-services/information-technology/help-desk/new-student-tech-guide"
+checked = 2026-12-31
+found_by = "script"

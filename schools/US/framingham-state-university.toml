@@ -1,0 +1,34 @@
+name = "Framingham State University"
+country = "US"
+website = "https://www.framingham.edu/"
+
+[[offers]]
+name = "Museum of Fine Arts Boston"
+category = "culture"
+summary = "Free admission to the Museum of Fine Arts in Boston's Back Bay, sponsored by Arts & Ideas."
+who = "Framingham State University undergraduate students"
+how = "Complete the eligibility form linked on the Free Museum Access page."
+limits = "Undergraduate students only."
+source = "https://www.framingham.edu/campus-life/arts-ideas/free-museum-access"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Danforth Art Museum"
+category = "culture"
+summary = "Unrestricted admission to all exhibits at the campus-adjacent Danforth Art Museum."
+who = "FSU students, faculty, and staff"
+how = "Visit the Danforth Museum on Framingham Centre Common."
+source = "https://www.framingham.edu/campus-life/arts-ideas/free-museum-access"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Financial counseling"
+category = "other"
+summary = "Free financial counseling connections for students facing homelessness or food affordability issues."
+who = "Students facing housing or food affordability difficulties"
+how = "Contact the Dean of Students Office (McCarthy Center suite 504 or 508-626-4596)."
+source = "https://www.framingham.edu/campus-life/student-support-resources/financial-assistance-options"
+checked = 2026-12-31
+found_by = "script"

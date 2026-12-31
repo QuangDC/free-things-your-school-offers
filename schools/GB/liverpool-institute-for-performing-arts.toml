@@ -1,0 +1,24 @@
+name = "Liverpool Institute for Performing Arts"
+country = "GB"
+website = "http://www.lipa.ac.uk/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential counselling with qualified and registered professionals operating to BACP and NACP standards."
+who = "All Liverpool Institute for Performing Arts students."
+how = "Access through LIPA's Counselling Service."
+limits = "Requires initial wellbeing assessment; single session or block of up to 7 sessions."
+source = "http://www.lipa.ac.uk/why-lipa/student-support/counselling-service/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "ESOL classes"
+category = "learning"
+summary = "English as a Second or Other Language classes delivered in person or online, one-to-one or in open drop-in groups."
+who = "LIPA students who speak English as a second or other language."
+how = "Email wellbeing.disability@lipa.ac.uk to request support and join."
+source = "http://www.lipa.ac.uk/why-lipa/student-support/disability-support-at-lipa/"
+checked = 2026-12-31
+found_by = "script"

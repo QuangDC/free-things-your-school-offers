@@ -3,22 +3,31 @@
 
 **Good for:** Cheap ways to have a good weekend.
 
-91 offers · 78 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+103 offers · 89 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
-## United States · 26 schools
+## United States · 36 schools
 
 - **Alamo Colleges District**: [3 for Free museum admission](https://www.alamo.edu/3forfree)
+- **Allegheny College**: [Game room and board game loans](https://allegheny.edu/student-life/campus-center-and-store/) 🤖
 - **Arizona State University**: [Tickets to Sun Devil athletic events](https://heysunny.asu.edu/blog/free-tuition)
+- **Briar Cliff University**: [Regular season sports tickets](https://www.briarcliff.edu/current-chargers/get-involved/student-support-services) 🤖
 - **Bunker Hill Community College**: [Museum of Fine Arts Boston admission](https://bhcc.edu/artgallery/museumpasses/)
 - **California State University, Fresno**: [Entry to home sports games](https://studentaffairs.fresnostate.edu/mentoru/support.html)
 - **Canisius University**: [Kanopy](https://library.canisius.edu/streaming/video) 🤖
+- **Cottey College**: [Performing arts tickets](https://cottey.edu/student-life/campus-activities/) 🤖
+- **Crown College**: [Home athletic events](https://www.crown.edu/campuslife/benefits/) 🤖
+- **D'Youville University**: [Sports tickets](https://www.dyu.edu/campus-life/recreation-wellness) 🤖
 - **Drexel University**: [Philadelphia Art Museum student membership](https://drexel.edu/news/archive/2025/November/how-to-use-dragoncard), [Free Penn Museum entry on weekday afternoons](https://drexel.edu/news/archive/2025/November/how-to-use-dragoncard)
+- **Framingham State University**: [Museum of Fine Arts Boston](https://www.framingham.edu/campus-life/arts-ideas/free-museum-access) 🤖, [Danforth Art Museum](https://www.framingham.edu/campus-life/arts-ideas/free-museum-access) 🤖
 - **Harvard University**: [Harvard Museums of Science & Culture](https://hmsc.harvard.edu/visit/), [Harvard Film Archive screenings](https://guides.library.harvard.edu/perks) 🤖
+- **Life Pacific University**: [Monthly arts field trips](https://lifepacific.edu/student-life/residence-life/arts/) 🤖
 - **Massachusetts Institute of Technology**: [Student Lending Art Program](https://listart.mit.edu/exhibitions/2026-student-lending-art-program-exhibition-lottery), [Free entry to three Boston art museums](https://arts.mit.edu/opportunities/arts-access/)
 - **Minnesota State University, Mankato**: [Esports and gaming space](https://services.mnsu.edu/TDClient/30/Portal/KB/Article/1128/Getting-Started-with-Technology-for-Students-Tech-Guide)
 - **Mount Holyoke College**: [Friends of Art student membership](https://artmuseum.mtholyoke.edu/students/free-student-membership/) 🤖
+- **Mount Mercy University**: [Organ and bells music lessons](https://www.mtmercy.edu/undergraduate/campus-life/activities/music) 🤖
 - **New York Institute of Technology**: [Student tickets to the Met museum](https://www.nyit.edu/student-life/support/financial-success-and-wellness/student-freebies-and-discounts/) 🤖
 - **New York University**: [Museum Gateway](https://meet.nyu.edu/life/city-life/discover-10-museums-you-can-visit-for-free-as-an-nyu-student/)
+- **North Greenville University**: [Fine arts and theatre tickets](https://www.ngu.edu/life-at-ngu/campus-life/arts-culture/fine-arts-tickets/) 🤖
 - **Northeast Community College**: [Kanopy](https://northeast.edu/support-services/library/databases) 🤖
 - **Quinsigamond Community College**: [Worcester Art Museum admission](https://www.qcc.edu/news/2026/02/04/free-admission-worcester-art-museum-dont-miss-out)
 - **St. Clair County Community College**: [Kanopy](https://answers.sc4.edu/faq/355009) 🤖
@@ -33,14 +42,16 @@
 - **University of Missouri-Kansas City**: [National Museum of Toys and Miniatures entry](https://www.umkc.edu/get-involved/events/stress-less-fest.php)
 - **University of Nebraska at Omaha**: [Home sports tickets](https://www.unomaha.edu/milo-bail-student-center/mavcard/index.php)
 - **University of Nevada, Las Vegas**: [Student sports tickets](https://www.unlv.edu/gpsa/recreational-resources)
+- **York University**: [York Public Schools athletic events](https://www.york.edu/student-life/) 🤖
 
 ## Australia · 2 schools
 
 - **University of Canberra**: [UCX membership with a UC Capitals ticket](https://ucx.canberra.edu.au/life-at-uc/ucx-membership/)
 - **Western Sydney University**: [Western Sydney Wanderers match tickets](https://www.westernsydney.edu.au/students)
 
-## United Kingdom · 7 schools
+## United Kingdom · 8 schools
 
+- **Harlow College**: [Enrichment activities](https://www.harlow-college.ac.uk/student-life/enrichment-opportunities/) 🤖
 - **Leeds Beckett University**: [Box of Broadcasts](https://libguides.leedsbeckett.ac.uk/subject_support/public_relations_and_journalism/news_media)
 - **Loughborough University**: [Kanopy](https://www.lboro.ac.uk/services/library/resources/) 🤖
 - **Royal College of Music, University of London**: [Naxos Music Library](https://www.rcm.ac.uk/library/) 🤖, [medici.tv](https://www.rcm.ac.uk/library/) 🤖

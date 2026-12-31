@@ -1,0 +1,14 @@
+name = "Providence University College and Theological Seminary"
+country = "CA"
+website = "https://www.prov.ca/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Counselling services provided through the M.A. in Counselling program for stress, anxiety, depression, and personal growth."
+who = "All Providence University College students"
+how = "Contact Providence Counselling Services."
+limits = "Delivered through the M.A. in Counselling program; limited subsidies for external professionals."
+source = "https://my.prov.ca/student-handbooks/student-handbooks/otterburne-campus-student-handbook/campus-life/student-services/"
+checked = 2026-12-31
+found_by = "script"

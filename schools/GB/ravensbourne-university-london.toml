@@ -1,0 +1,13 @@
+name = "Ravensbourne University London"
+country = "GB"
+website = "https://www.ravensbourne.ac.uk/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Expert confidential counselling and advice for mental health and wellbeing concerns."
+who = "Ravensbourne University London students"
+how = "Contact the Student Counsellor Service."
+source = "https://www.ravensbourne.ac.uk/information/parents/your-childs-wellbeing-and-support-network"
+checked = 2026-12-31
+found_by = "script"

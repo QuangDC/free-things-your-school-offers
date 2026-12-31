@@ -1,0 +1,57 @@
+name = "Catholic University of Eichstätt-Ingolstadt"
+country = "DE"
+website = "https://www.ku.de/en/"
+
+[[offers]]
+name = "Citavi"
+category = "software"
+summary = "Reference management software under KU's campus license."
+who = "All KU members (students and staff)"
+how = "Request a free license code from Citavi using your KU email address."
+source = "https://www.ku.de/rechenzentrum/it-services/hard-und-software/software"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "MAXQDA Standard"
+category = "software"
+summary = "Qualitative data analysis software available as a network license for personal or campus devices."
+who = "All university members (students and staff)"
+how = "Follow the MAXQDA installation guide from the KU computer center."
+limits = "Network license shared by up to 40 concurrent users."
+source = "https://www.ku.de/rechenzentrum/it-services/hard-und-software/software"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "IBM SPSS Statistics"
+category = "software"
+summary = "Statistical analysis software (plus AMOS for Windows) via network license at no extra cost."
+who = "All KU members (students and staff)"
+how = "Download from the KU software page and connect to the KU network or VPN while using."
+limits = "Must be on KU network/VPN; teaching & non-commercial research only; standalone license costs €84/year."
+source = "https://www.ku.de/rechenzentrum/it-services/hard-und-software/software"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Office 365 Plus Education downloadable on up to 5 devices plus 100 GB OneDrive cloud storage."
+who = "KU students and staff"
+how = "Create a Microsoft account with your KU email via the KU portal and download from portal.office.com/account."
+limits = "Up to 5 devices; 100 GB OneDrive (reduced from 1 TB); active only during studies."
+source = "https://www.ku.de/rechenzentrum/it-services/hard-und-software/software/microsoft-office-365"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Sophos Antivirus"
+category = "software"
+summary = "Antivirus software licensed under a Bavarian state agreement for installation on private devices."
+who = "KU students and staff"
+how = "Download at www.ku.de/urz/sophos/ using your user ID and LDAP password."
+limits = "Private or study use only (not commercial)."
+source = "https://www.ku.de/en/rechenzentrum/it-services/hard-und-software/software/antivirus-software"
+checked = 2026-12-31
+found_by = "script"

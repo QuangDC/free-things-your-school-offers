@@ -1,0 +1,34 @@
+name = "Roseman University of Health Sciences"
+country = "US"
+website = "http://www.roseman.edu"
+
+[[offers]]
+name = "Professional student portraits"
+category = "other"
+summary = "Free professional portrait photography sessions (one edited photo per style) for student profiles and composites."
+who = "Roseman University students"
+how = "Book an appointment using the Microsoft Bookings link or email multimedia@roseman.edu / multimediaUT@roseman.edu."
+limits = "By appointment only, Mon–Fri 8 a.m.–4 p.m., Henderson, Summerlin, and South Jordan campuses."
+source = "https://www.roseman.edu/about/university-service-units/technology-services/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Interlibrary loan"
+category = "library"
+summary = "Request journal articles not in Roseman's collection and receive them by email at no cost."
+who = "Roseman University students"
+how = "Submit an Interlibrary Loan request through the library."
+source = "https://infoguides.roseman.edu/Access"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Talkspace"
+category = "health"
+summary = "Online therapy, psychiatry, and Talkspace Self-Guided mental health support."
+who = "Roseman University students and residents"
+how = "Access through the Student Services portal."
+source = "https://www.roseman.edu/current-students/"
+checked = 2026-12-31
+found_by = "script"

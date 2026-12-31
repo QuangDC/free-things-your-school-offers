@@ -1,0 +1,33 @@
+name = "Marshall B. Ketchum University"
+country = "US"
+website = "http://www.ketchum.edu"
+
+[[offers]]
+name = "Career Development Services"
+category = "career"
+summary = "Career development support including live and on-demand seminars and an annual Career Symposium."
+who = "All MBKU students"
+how = "Access through University Student Services."
+source = "https://www.ketchum.edu/student-life/career-resources"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Campus gym"
+category = "other"
+summary = "Main campus fitness center with cardio machines, free weights, weight machines, locker rooms, and showers."
+who = "All enrolled MBKU students"
+how = "Visit the Fitness Center on the main campus next to the parking structure."
+source = "https://www.ketchum.edu/student-life/faq"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Stress Recess programs"
+category = "health"
+summary = "Free stress-relief activities during high-stress periods including therapy dogs, yoga, walks, and crafts."
+who = "MBKU students"
+how = "Participate in events hosted by the Student Affairs Committee (SAC)."
+source = "https://www.ketchum.edu/student-life/life-mbku"
+checked = 2026-12-31
+found_by = "script"

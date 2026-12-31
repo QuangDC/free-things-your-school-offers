@@ -1,0 +1,25 @@
+name = "Mount Mercy University"
+country = "US"
+website = "http://www.mtmercy.edu"
+
+[[offers]]
+name = "Organ and bells music lessons"
+category = "culture"
+summary = "Applied music lessons for organ and bells with the Liturgical Music Coordinator."
+who = "Mount Mercy University students (Liturgical Instrumentalists)"
+how = "Contact the Liturgical Music Coordinator to participate."
+limits = "Organ and bells lessons only."
+source = "https://www.mtmercy.edu/undergraduate/campus-life/activities/music"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "OTC meds and menstrual products"
+category = "health"
+summary = "Limited selection of over-the-counter medications, ice packs, and menstrual products at campus health services."
+who = "Mount Mercy University students"
+how = "Visit campus Health Services."
+limits = "Limited selection of OTC supplies; clinic visits and labs are billed to insurance."
+source = "https://www.mtmercy.edu/undergraduate/campus-life/health-wellness/health-services"
+checked = 2026-12-31
+found_by = "script"

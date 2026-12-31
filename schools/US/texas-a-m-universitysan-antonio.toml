@@ -1,0 +1,34 @@
+name = "Texas A&M University–San Antonio"
+country = "US"
+website = "https://tamusa.edu"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential individual counseling, group therapy, crisis support, and mental health workshops."
+who = "Currently enrolled undergraduate and graduate students"
+how = "Call 210-784-1331 or visit Madla 120."
+limits = "Brief therapy model (typically bi-weekly over 1-2 semesters); funded by student fees."
+source = "https://www.tamusa.edu/student-resources/support/student-counseling-center/index.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "TELUS Student Support"
+category = "health"
+summary = "24/7 counseling and mental health resources through the TELUS app or website."
+who = "Any Texas A&M System enrolled student"
+how = "Use the TELUS Student Support app or website."
+source = "https://www.tamusa.edu/student-resources/support/student-counseling-center/index.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office 365 applications linked to your Jaguar Exchange email account."
+who = "Students"
+how = "Log in to https://jagwire.tamusa.edu/ with your Jaguar username@jaguar.tamu.edu."
+source = "https://www.tamusa.edu/Information-Technology-Services/customer-support/student-resources/jagwire-information.html"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,35 @@
+name = "Solihull College"
+country = "GB"
+website = "http://www.solihull.ac.uk"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential term-time counselling with trained professionals for life events, relationships, emotions, and personal struggles."
+who = "All students enrolled at Solihull College & University Centre."
+how = "Complete the self-referral form on the counselling page in the Student Hub."
+limits = "Term time support."
+source = "https://www.solihull.ac.uk/about-us/student-services/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Spectrum.Life helpline"
+category = "health"
+summary = "24/7 confidential mental health helpline and wellbeing content offered via the student Mental Health & Well-being Hub."
+who = "Solihull College & University Centre students."
+how = "Access through the student Mental Health & Well-being Hub."
+source = "https://www.solihull.ac.uk/about-us/student-services/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Young adult carers support"
+category = "other"
+summary = "Confidential one-to-one support, Young Adult Carers cards, and student finance help for young adult carers."
+who = "Young adult carers at Solihull College & University Centre."
+how = "Contact Student Services."
+limits = "For young adult carers."
+source = "https://www.solihull.ac.uk/about-us/student-services/"
+checked = 2026-12-31
+found_by = "script"

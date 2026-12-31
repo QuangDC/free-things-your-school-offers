@@ -1,0 +1,25 @@
+name = "South Devon College"
+country = "GB"
+website = "http://www.southdevon.ac.uk"
+
+[[offers]]
+name = "Morning toast"
+category = "food"
+summary = "Free breakfast toast (white, brown, and gluten-free options with spreads) for all students during term time."
+who = "All South Devon College students"
+how = "Available at college in the morning, no questions asked."
+limits = "8–9 a.m. on term-time mornings only."
+source = "https://www.southdevon.ac.uk/help-and-advice/wellbeing-support-for-you/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office 365 (Word, PowerPoint, Excel, Teams, and more) downloadable for free on personal devices."
+who = "University Centre South Devon students"
+how = "Log in with your student number and password to download Office 365."
+limits = "Up to 5 PC/Mac, 5 mobile, and 5 tablet devices; expires after study is completed."
+source = "https://www.southdevon.ac.uk/university-centre/student-life/information-for-current-students/it-services-2/"
+checked = 2026-12-31
+found_by = "script"

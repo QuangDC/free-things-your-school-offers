@@ -1,0 +1,14 @@
+name = "Northeast Ohio Medical University"
+country = "US"
+website = "http://www.neomed.edu/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential on-campus and 24/7 online mental health counselling and psychiatric triage services."
+who = "All enrolled Northeast Ohio Medical University students"
+how = "Access through the NEOMED Healthcare and Counseling Center (Travco on-site or Impact Solutions 24/7 online)."
+limits = "6 sessions per semester at no cost; additional sessions billed to insurance or self-pay."
+source = "https://catalog.neomed.edu/studentinformation/health-services"
+checked = 2026-12-31
+found_by = "script"

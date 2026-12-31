@@ -1,0 +1,23 @@
+name = "Starz University"
+country = "LR"
+website = "https://starzit.com/"
+
+[[offers]]
+name = "Campus health clinic"
+category = "health"
+summary = "On-campus health clinic services for students."
+who = "Starz University students."
+how = "Visit the on-campus health clinic."
+source = "https://starzit.com/bachelor-of-information-technology/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Career Development Center training"
+category = "career"
+summary = "Career advisory and free training offered through the university's Career Development Center."
+who = "Starz University students."
+how = "Contact or visit the Career Development Center."
+source = "https://starzit.com/bachelor-of-information-technology/"
+checked = 2026-12-31
+found_by = "script"

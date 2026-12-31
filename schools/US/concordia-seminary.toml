@@ -1,0 +1,14 @@
+name = "Concordia Seminary"
+country = "US"
+website = "http://www.csl.edu"
+
+[[offers]]
+name = "Food pantry"
+category = "food"
+summary = "Free groceries and household items from the Campus Food Bank, sized according to family size."
+who = "All Concordia Seminary students and their families"
+how = "Visit the lower floor of the Johann Hinrich Benidt Seminary Center (beneath Koburg Dining Hall)."
+limits = "Twice a month during the academic year; once a month during summer."
+source = "https://www.csl.edu/campus-life/food-bank/"
+checked = 2026-12-31
+found_by = "script"

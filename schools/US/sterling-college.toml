@@ -1,0 +1,25 @@
+name = "Sterling College"
+country = "US"
+website = "https://www.sterling.edu/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free individual and small-group counselling, plus clinical counselling via Pivotal Point Family Therapy."
+who = "Enrolled traditional undergraduate and graduate students (spouses for marriage counselling)"
+how = "Contact counseling@sterling.edu or studentlife@sterling.edu."
+limits = "Spouses eligible for marriage counselling with partner only, not individual sessions."
+source = "https://www.sterling.edu/student-life/counseling-services"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Campus health care"
+category = "health"
+summary = "Nurse-directed campus health center offering free treatment (with a few exceptions) and equipment loans (crutches, slings, heating pads, vaporizers)."
+who = "All Sterling College students"
+how = "Visit the Sterling Health Center (9 a.m.–3 p.m.) or schedule an appointment."
+limits = "A few exceptions apply."
+source = "https://www.sterling.edu/student-life/health-and-counseling"
+checked = 2026-12-31
+found_by = "script"

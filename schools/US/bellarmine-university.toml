@@ -1,0 +1,24 @@
+name = "Bellarmine University"
+country = "US"
+website = "http://www.bellarmine.edu"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential short-term mental health services in person and via telehealth at Swope Counseling Center."
+who = "Currently enrolled Bellarmine University students"
+how = "Make an appointment at Treece Hall Suite 225 or by phone."
+limits = "Short-term only; no more than 12 consecutive weekly sessions or more than one session per week."
+source = "https://www.bellarmine.edu/counseling-center/index.php"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Togetherall"
+category = "health"
+summary = "24/7 anonymous online peer support community for mental health topics and concerns."
+who = "All Bellarmine University students"
+how = "Create an account using your Bellarmine email address."
+source = "https://www.bellarmine.edu/counseling-center/index.php"
+checked = 2026-12-31
+found_by = "script"

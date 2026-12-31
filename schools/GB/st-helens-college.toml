@@ -1,0 +1,25 @@
+name = "St Helens College"
+country = "GB"
+website = "http://www.sthelens.ac.uk/"
+
+[[offers]]
+name = "Merseytravel Solo bus pass"
+category = "transport"
+summary = "Annual Merseytravel Solo bus pass usable every weekday during term time."
+who = "Full-time students aged 16-18"
+how = "Provided by the college; see Student Support Funds Policy."
+limits = "Aged 16-18 on a full-time course; weekdays during term time only; replacement passes cost extra."
+source = "https://www.sthelens.ac.uk/student-support/financial-support/ways-we-can-help/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Breakfast"
+category = "food"
+summary = "Toast, cereal or porridge and a hot or cold drink every weekday morning."
+who = "All students"
+how = "Pick up on campus during breakfast hours."
+limits = "8:00am to 8:50am every weekday."
+source = "https://www.sthelens.ac.uk/student-support/financial-support/ways-we-can-help/"
+checked = 2026-12-31
+found_by = "script"

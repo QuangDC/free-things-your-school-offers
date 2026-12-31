@@ -1,0 +1,35 @@
+name = "Eastern University"
+country = "US"
+website = "http://www.eastern.edu"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "In-person and virtual peer tutoring plus online tutoring via NetTutor through the Academic Resource Center."
+who = "Currently enrolled and registered Eastern University students"
+how = "Request peer tutoring via WCOnline; access NetTutor from your course's Brightspace homepage."
+limits = "Peer tutoring is limited to one weekly session per enrolled course; undergrads for peer tutoring."
+source = "https://www.eastern.edu/student-life/counseling-academic-support/tutoring-services"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Counselling and psychological services at the Cushing Center for Health & Wellness."
+who = "Currently enrolled Eastern University degree-program students"
+how = "Visit Doane Hall A, Ground Floor, St. Davids."
+limits = "Contingent on demand and staff availability; College Success Program involves a fee."
+source = "https://www.eastern.edu/student-life/student-support/cushing-center-counseling-psychological-services"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Togetherall"
+category = "health"
+summary = "24/7 anonymous online peer support community for mental health and wellbeing."
+who = "All Eastern University students"
+how = "Access Togetherall through the Counseling Services page."
+source = "https://www.eastern.edu/student-life/counseling-academic-support/counseling-services"
+checked = 2026-12-31
+found_by = "script"

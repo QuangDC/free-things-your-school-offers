@@ -1,0 +1,13 @@
+name = "Oregon State University Cascades"
+country = "US"
+website = "http://www.osucascades.edu"
+
+[[offers]]
+name = "Career services"
+category = "career"
+summary = "Career coaching including job search strategies, resume/CV/cover letter help, interview coaching, and salary negotiation."
+who = "OSU-Cascades students and graduates"
+how = "Contact the OSU-Cascades Career Development Center."
+source = "https://osucascades.edu/academics/physical-therapy/careers-and-licensure"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,45 @@
+name = "Samuel Merritt University"
+country = "US"
+website = "http://www.samuelmerritt.edu"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Short-term personal psychotherapy including individual, couples counseling, and crisis intervention."
+who = "Currently enrolled students (both partners must be SMU students for couples counseling)"
+how = "Call 510-879-9200 ext. 7320 or email asasser@samuelmerritt.edu to schedule."
+limits = "Up to 10 sessions per calendar year; telehealth requires being physically in California."
+source = "https://www.samuelmerritt.edu/student-affairs/student-health-and-counseling"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "TimelyCare"
+category = "health"
+summary = "24/7 virtual medical and mental health support from licensed physicians and counselors."
+who = "Samuel Merritt University students"
+how = "Use the TimelyCare app on your phone or device."
+limits = "Available in all 50 US states."
+source = "https://www.samuelmerritt.edu/student-affairs/student-health-and-counseling"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free download of Microsoft Office 365 for students."
+who = "Students"
+how = "Download from office.com using the IT instructions."
+source = "https://www.samuelmerritt.edu/discover/student-experience/student-affairs/tech"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Interlibrary loan delivery"
+category = "library"
+summary = "Free shipping and prepaid UPS return delivery of catalog and interlibrary loan books."
+who = "Online and distance students"
+how = "Request books through the library catalog or interlibrary loan service."
+source = "https://www.samuelmerritt.edu/library/site-and-remote-access"
+checked = 2026-12-31
+found_by = "script"

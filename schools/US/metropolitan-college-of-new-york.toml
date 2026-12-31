@@ -1,0 +1,14 @@
+name = "Metropolitan College of New York"
+country = "US"
+website = "http://www.mcny.edu"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Short-term individual and group counseling, crisis intervention, and referrals to community mental health providers."
+who = "Metropolitan College of New York students."
+how = "Contact MCNY Counseling Services."
+limits = "Short-term counseling."
+source = "https://www.mcny.edu/current-students/student-services/counseling-services/"
+checked = 2026-12-31
+found_by = "script"

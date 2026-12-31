@@ -1,0 +1,14 @@
+name = "Life Pacific University"
+country = "US"
+website = "http://www.lifepacific.edu"
+
+[[offers]]
+name = "Monthly arts field trips"
+category = "culture"
+summary = "Monthly field trip to an artistic venue, musical performance, or exhibit in the greater Los Angeles area."
+who = "Life Pacific University students."
+how = "Sign up via the WAM department's arts page."
+limits = "Space is limited for some field trips."
+source = "https://lifepacific.edu/student-life/residence-life/arts/"
+checked = 2026-12-31
+found_by = "script"

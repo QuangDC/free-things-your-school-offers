@@ -1,0 +1,13 @@
+name = "Loughborough College"
+country = "GB"
+website = "http://www.loucoll.ac.uk"
+
+[[offers]]
+name = "Sexual health drop-in"
+category = "health"
+summary = "Confidential drop-ins offering free condoms, pregnancy tests, and sexual health and relationship advice."
+who = "Loughborough College students"
+how = "Visit the on-campus sexual health drop-in."
+source = "https://helpdesk.loucoll.ac.uk/knowledgebase/learner-welfare-team/"
+checked = 2026-12-31
+found_by = "script"

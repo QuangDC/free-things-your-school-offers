@@ -1,0 +1,45 @@
+name = "Gordon TAFE"
+country = "AU"
+website = "https://www.thegordon.edu.au/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Outlook, Word, Excel, PowerPoint, OneNote, and OneDrive storage, installable on up to 5 PCs/Macs plus 5 tablets."
+who = "Current Gordon TAFE students"
+how = "Log in with your Gordon student email and password to install."
+limits = "Free while enrolled and until 3 months after completing your course; up to 5 PCs/Macs + 5 tablets."
+source = "https://www.thegordon.edu.au/student-portal/help-and-contact-us/it"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Read&Write"
+category = "software"
+summary = "Literacy support software with text-to-speech, vocabulary support, research, and proofreading tools."
+who = "All Gordon TAFE students and staff"
+how = "Use on campus computers or install via Read&Write website / Chrome or Edge extension and sign in with your Gordon account."
+source = "https://www.thegordon.edu.au/student-portal/help-and-contact-us/it"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential short-term face-to-face or online personal counselling for stress, anxiety, and personal challenges."
+who = "All currently enrolled Gordon TAFE students"
+how = "Email counsel@gordontafe.edu.au, call 5225 0963, or book online."
+limits = "Short-term; available during business hours."
+source = "https://www.thegordon.edu.au/student-portal/wellbeing-and-support/counselling_welfare_support"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Career advice"
+category = "career"
+summary = "Confidential career advice appointments and job search tools through Skills and Jobs."
+who = "Gordon TAFE students"
+how = "Access via Skills and Jobs in the Student Portal."
+source = "https://www.thegordon.edu.au/student-portal/wellbeing-and-support"
+checked = 2026-12-31
+found_by = "script"

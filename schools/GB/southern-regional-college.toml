@@ -1,0 +1,23 @@
+name = "Southern Regional College"
+country = "GB"
+website = "http://www.src.ac.uk/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential on-campus counselling service delivered through Lena Student Wellbeing (by Inspire)."
+who = "Southern Regional College students."
+how = "Access through SRC Student Services."
+source = "https://www.src.ac.uk/student-life/student-services/counselling-services"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Careers advice"
+category = "career"
+summary = "Matrix-accredited, impartial careers information and guidance on career and course choices."
+who = "All Southern Regional College students (and applicants)."
+how = "Contact the SRC careers team through Student Services."
+source = "https://www.src.ac.uk/student-life/student-services/careers-advice"
+checked = 2026-12-31
+found_by = "script"

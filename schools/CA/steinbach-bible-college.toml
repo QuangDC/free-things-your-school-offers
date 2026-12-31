@@ -1,0 +1,25 @@
+name = "Steinbach Bible College"
+country = "CA"
+website = "http://sbcollege.ca"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office 365 subscription license for the duration of your studies."
+who = "Registered Steinbach Bible College students"
+how = "Log into Populi, visit the SBC101 course, and follow the installation lesson."
+limits = "Valid for the duration of your studies."
+source = "https://sbcollege.ca/current-students"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "OneDrive"
+category = "storage"
+summary = "1 TB of cloud storage space on Microsoft OneDrive."
+who = "Registered Steinbach Bible College students"
+how = "Access through your student Microsoft Office 365 account."
+limits = "1 TB storage."
+source = "https://sbcollege.ca/current-students"
+checked = 2026-12-31
+found_by = "script"

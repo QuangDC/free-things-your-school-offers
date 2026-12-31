@@ -1,0 +1,14 @@
+name = "Georgetown College"
+country = "US"
+website = "http://www.georgetowncollege.edu"
+
+[[offers]]
+name = "Campus health clinic"
+category = "health"
+summary = "On-campus health clinic services including screenings and patient education."
+who = "Georgetown College students."
+how = "Call 502-863-8201 to schedule an appointment."
+limits = "Students are responsible for charges for any services provided outside of the clinic. Hours: Mon-Fri 9:00 AM-4:00 PM."
+source = "https://www.georgetowncollege.edu/student-life/campus-life/health-services/"
+checked = 2026-12-31
+found_by = "script"

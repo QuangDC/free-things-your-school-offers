@@ -1,0 +1,14 @@
+name = "St. Mary's Seminary and University"
+country = "US"
+website = "http://www.stmarys.edu/"
+
+[[offers]]
+name = "Interlibrary loan"
+category = "library"
+summary = "Borrow materials from other libraries through the Knott Library interlibrary loan service."
+who = "St. Mary's Seminary and University students and faculty"
+how = "Submit the online ILL form through the Knott Library."
+limits = "If the lending library charges a fee, it is passed on to the patron."
+source = "https://stmarys.edu/the-knott-library/information-policies/about-the-library-policies/"
+checked = 2026-12-31
+found_by = "script"

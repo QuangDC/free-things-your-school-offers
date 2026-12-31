@@ -1,0 +1,14 @@
+name = "Coleg Cambria"
+country = "GB"
+website = "http://www.cambria.ac.uk/"
+
+[[offers]]
+name = "Breakfast and lunch"
+category = "food"
+summary = "Daily free breakfast and lunch service at all College Main Food Courts."
+who = "All Coleg Cambria students."
+how = "Bring your student ID and lanyard to any college food outlet."
+limits = "Breakfast 8:00am-9:15am; lunch 12:00pm-1:30pm."
+source = "https://cambria.ac.uk/free-breakfast-lunch/"
+checked = 2026-12-31
+found_by = "script"

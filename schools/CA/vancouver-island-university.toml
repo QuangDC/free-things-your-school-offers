@@ -1,0 +1,14 @@
+name = "Vancouver Island University"
+country = "CA"
+website = "https://www.viu.ca"
+
+[[offers]]
+name = "Campus gym"
+category = "other"
+summary = "Free gym passes (plus reduced rates for fitness classes and intramural sports)."
+who = "VIU students"
+how = "Access through VIU Campus Recreation."
+limits = "Fitness classes are reduced rate rather than free."
+source = "https://www.viu.ca/students/student-life-and-activities"
+checked = 2026-12-31
+found_by = "script"

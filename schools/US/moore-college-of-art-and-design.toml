@@ -1,0 +1,22 @@
+name = "Moore College of Art and Design"
+country = "US"
+website = "http://www.moore.edu"
+
+[[offers]]
+name = "Adobe Creative Cloud"
+category = "software"
+summary = "Adobe Creative Cloud Pro Edition (20+ apps, Adobe Express) plus self-paced Digital Academy badge courses."
+who = "All Moore College of Art and Design students"
+how = "Submit a ticket to request your Adobe license."
+source = "https://moore.edu/accepted-students/technology-requirements/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Planet Fitness membership"
+category = "health"
+summary = "Free gym membership at Planet Fitness for students."
+who = "All Moore College of Art and Design students"
+source = "https://moore.edu/life-at-moore/campus-life/health-wellness-safety/"
+checked = 2026-12-31
+found_by = "script"

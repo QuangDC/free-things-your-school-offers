@@ -1,0 +1,24 @@
+name = "University of Taquari Valley"
+country = "BR"
+website = "http://www.univates.br"
+
+[[offers]]
+name = "Microsoft cloud services (Computação em nuvem)"
+category = "cloud"
+summary = "Microsoft cloud computing services with dev tools, AI, databases, and operating systems."
+who = "Software Engineering students"
+how = "Access through the program's Microsoft partnership."
+limits = "Listed under Software Engineering program partnerships."
+source = "https://www.univates.br/graduacao/engenharia-de-software/empresas-parceiras"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Desktop Office 365 installation on up to five different computers."
+who = "Software Engineering students"
+how = "Access through Univates' Microsoft partnership."
+source = "https://www.univates.br/graduacao/engenharia-de-software/empresas-parceiras"
+checked = 2026-12-31
+found_by = "script"

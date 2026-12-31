@@ -1,0 +1,13 @@
+name = "Southern Technical College"
+country = "US"
+website = "http://www.SouthernTech.edu"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Subscription to Microsoft Office (Word, Excel, PowerPoint, and OneDrive) through Office 365."
+who = "Southern Technical College students"
+how = "Access through your student Office 365 subscription."
+source = "https://www.southerntech.edu/student-discount-program/"
+checked = 2026-12-31
+found_by = "script"

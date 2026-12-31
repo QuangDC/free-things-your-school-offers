@@ -1,0 +1,14 @@
+name = "Maynooth University"
+country = "IE"
+website = "https://www.maynoothuniversity.ie"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Office software including Word, Excel, PowerPoint, and OneNote plus 1TB of OneDrive cloud storage."
+who = "All students and staff of Maynooth University and SPPU"
+how = "Sign in via your browser or install the desktop/mobile apps with your university account."
+limits = "Available for your term of enrolment/employment."
+source = "https://www.maynoothuniversity.ie/it-services/about/systems-services"
+checked = 2026-12-31
+found_by = "script"

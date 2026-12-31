@@ -1,0 +1,13 @@
+name = "Saint Mary-of-the-Woods College"
+country = "US"
+website = "https://www.smwc.edu/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential counseling and substance use support at the Student Counseling & Wellness Center."
+who = "Students"
+how = "Contact the Student Counseling & Wellness Center."
+source = "https://www.smwc.edu/offices-resources/offices/counseling-center/the-pomeroy-promise/"
+checked = 2026-12-31
+found_by = "script"

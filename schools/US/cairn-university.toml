@@ -1,0 +1,25 @@
+name = "Cairn University"
+country = "US"
+website = "http://www.cairn.edu"
+
+[[offers]]
+name = "Interlibrary Loan"
+category = "library"
+summary = "Borrow books and get copies of journal articles/book chapters not held by Masland Library."
+who = "Students, faculty, and staff"
+how = "Submit a request; print copies picked up at front desk or PDFs sent to Cairn email."
+limits = "Articles/chapters free up to 20 pages; A/V materials excluded; lending library may charge for theses."
+source = "https://libguides.cairn.edu/about/ILL"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential Christian counseling from licensed psychologists, therapists, and supervised interns."
+who = "Cairn University students"
+how = "Contact CCCRD (Mon-Fri 8am-9:30pm, Sat 8am-1pm)."
+limits = "First 4 sessions free; thereafter $40/session (intern) or $100/session (staff counselor)."
+source = "https://cairn.edu/cccrd/"
+checked = 2026-12-31
+found_by = "script"

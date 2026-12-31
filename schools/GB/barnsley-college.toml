@@ -1,0 +1,13 @@
+name = "Barnsley College"
+country = "GB"
+website = "http://www.barnsley.ac.uk/"
+
+[[offers]]
+name = "Health and wellbeing support"
+category = "health"
+summary = "Confidential drop-ins, workshops, and tailored advice supporting mental and physical wellbeing."
+who = "Barnsley College students."
+how = "Visit the Health and Wellbeing Team in Student Services."
+source = "https://www.barnsley.ac.uk/meet-the-health-and-wellbeing-team"
+checked = 2026-12-31
+found_by = "script"

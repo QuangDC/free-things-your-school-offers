@@ -1,0 +1,14 @@
+name = "Converse University"
+country = "US"
+website = "http://www.converse.edu"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Holistic confidential counselling, consultation, and psychoeducational services at the Wellness Center."
+who = "Currently enrolled, full-time traditional undergraduate students"
+how = "Stop by the Wellness Center to complete an Appointment Request form."
+limits = "Graduate and Converse II students excluded except for crisis/referral."
+source = "https://www.converse.edu/life-at-converse/success/wellness-center/counseling-services/"
+checked = 2026-12-31
+found_by = "script"

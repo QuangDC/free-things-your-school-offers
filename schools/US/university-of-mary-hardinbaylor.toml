@@ -1,0 +1,25 @@
+name = "University of Mary Hardin–Baylor"
+country = "US"
+website = "http://www.umhb.edu"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Latest Microsoft Office apps (Word, Excel, PowerPoint, OneNote, Outlook, Access, Publisher, OneDrive) on up to 5 devices."
+who = "All current students, faculty, and staff"
+how = "Sign in to the UMHB Portal or OneLogin and click Install Office."
+limits = "Up to 5 personal devices; reduced-functionality mode after leaving UMHB."
+source = "https://www.umhb.edu/resources/infotech/office"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Short-term clinical counseling and online mental health screenings."
+who = "Currently enrolled UMHB students"
+how = "Complete intake on MyCampus or visit Mabee Student Success Center 3rd floor (254-295-4696)."
+limits = "By appointment only; short-term basis; new intake form required each semester."
+source = "https://www.umhb.edu/resources/counseling/home"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,14 @@
+name = "Heartland Baptist Bible College"
+country = "US"
+website = "http://www.heartlandbaptist.edu/"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Evening tutors at the library to assist students with homework."
+who = "Students"
+how = "Visit the library each evening."
+limits = "Available in the evenings."
+source = "https://heartlandbaptist.edu/campus-life"
+checked = 2026-12-31
+found_by = "script"

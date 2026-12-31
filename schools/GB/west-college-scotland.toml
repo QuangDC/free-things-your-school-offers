@@ -1,0 +1,45 @@
+name = "West College Scotland"
+country = "GB"
+website = "http://www.westcollegescotland.ac.uk"
+
+[[offers]]
+name = "Time 4U support"
+category = "health"
+summary = "Confidential support service for students dealing with issues impacting their studies."
+who = "Students"
+how = "Access through West College Scotland Student Services."
+source = "https://www.westcollegescotland.ac.uk/students/support-services/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Green Room eco-larders"
+category = "food"
+summary = "Campus eco-larders providing hygiene products, food, and clothing."
+who = "Students"
+how = "Visit the Green Room eco-larder at Waterfront or Paisley campus."
+limits = "Waterfront and Paisley campuses only."
+source = "https://www.westcollegescotland.ac.uk/students/support-services/sanctuaries-nooks-and-green-rooms/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Breakfast"
+category = "food"
+summary = "Small breakfasts consisting of cereal bars and fruit."
+who = "Students"
+how = "Pick up on campus."
+limits = "Small breakfast (cereal bars and fruit)."
+source = "https://www.westcollegescotland.ac.uk/students/support-services/sanctuaries-nooks-and-green-rooms/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Period products"
+category = "health"
+summary = "Free period products stocked in campus bathrooms."
+who = "Students"
+how = "Available directly in campus bathrooms."
+source = "https://www.westcollegescotland.ac.uk/students/support-services/sanctuaries-nooks-and-green-rooms/"
+checked = 2026-12-31
+found_by = "script"

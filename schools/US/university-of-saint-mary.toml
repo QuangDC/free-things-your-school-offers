@@ -1,0 +1,13 @@
+name = "University of Saint Mary"
+country = "US"
+website = "https://www.stmary.edu/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Latest Microsoft Office Suite available to download for enrolled students."
+who = "Enrolled University of Saint Mary students"
+how = "Access through USM IT; call the Help Desk at 913-758-6188 for info."
+source = "https://www.stmary.edu/studentlifeatusm/campus-tech"
+checked = 2026-12-31
+found_by = "script"

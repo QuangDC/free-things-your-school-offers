@@ -1,0 +1,14 @@
+name = "Forman Christian College"
+country = "PK"
+website = "http://www.fccollege.edu.pk"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential individual and group psychological counseling, stress-management workshops, and self-help resources at the Campus Counseling Center."
+who = "Current Forman Christian College students (and faculty, staff, on-campus residents)."
+how = "Contact the Campus Counseling Center (CCC)."
+limits = "Not available to alumni or family members."
+source = "https://www.fccollege.edu.pk/campus-counseling-center/"
+checked = 2026-12-31
+found_by = "script"

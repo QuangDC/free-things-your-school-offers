@@ -1,0 +1,14 @@
+name = "University of Mount Union"
+country = "US"
+website = "https://www.mountunion.edu/"
+
+[[offers]]
+name = "Printing"
+category = "printing"
+summary = "Annual free printing allowance on campus printers under the Environmental Print Policy."
+who = "University of Mount Union students."
+how = "Print from campus computer labs or personal laptops via EveryonePrint."
+limits = "Up to 500 black-and-white pages per year (checklists also note a $50/year quota; $0.05 B&W, $0.30 color)."
+source = "https://www.mountunion.edu/campus-life/living-at-mount/technology/technology-faqs"
+checked = 2026-12-31
+found_by = "script"

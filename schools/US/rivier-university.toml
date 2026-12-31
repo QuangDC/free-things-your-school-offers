@@ -1,0 +1,25 @@
+name = "Rivier University"
+country = "US"
+website = "https://www.rivier.edu/"
+
+[[offers]]
+name = "City bus (Nashua Transit)"
+category = "transport"
+summary = "Free unlimited rides on Nashua Transit buses to any stop in Nashua at all operating times."
+who = "Rivier University students with a Rivier ID card."
+how = "Present your Rivier ID card to the transit driver when boarding."
+limits = "Nashua Transit routes only."
+source = "https://www.rivier.edu/student-life/commuting/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Campus counseling services at the Counseling and Wellness Center during the fall and spring semesters."
+who = "All full-time Rivier University students."
+how = "Visit the office or call (603) 897-8251 to schedule an appointment."
+limits = "Full-time students only; fall and spring semesters, 9am-5pm (evening by request)."
+source = "https://www.rivier.edu/student-life/health-and-well-being/counseling-wellness/"
+checked = 2026-12-31
+found_by = "script"

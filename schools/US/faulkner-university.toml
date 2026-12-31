@@ -1,0 +1,35 @@
+name = "Faulkner University"
+country = "US"
+website = "http://www.faulkner.edu"
+
+[[offers]]
+name = "Interlibrary loan"
+category = "library"
+summary = "Interlibrary loan borrowing of print items and electronic articles from other libraries."
+who = "Faulkner University students"
+how = "Request through Nichols Library."
+limits = "Generally free; if a fee is required, you are contacted first and may decline. No current textbooks."
+source = "https://www.faulkner.edu/nichols-library/library-policies/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Printing"
+category = "printing"
+summary = "Computer printouts for research purposes and microfiche printouts at Nichols Library."
+who = "Faulkner University library patrons/students"
+how = "Print from library computers or microfiche readers."
+limits = "Research and microfiche printouts only; public copier costs 10 cents per copy."
+source = "https://www.faulkner.edu/nichols-library/library-policies/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "TimelyCare"
+category = "health"
+summary = "24/7 online medical care, TalkNow emotional support, and scheduled counseling for common conditions."
+who = "Faulkner University students and employees"
+how = "Access TimelyCare online with an internet connection."
+source = "https://www.faulkner.edu/university-counseling-center/"
+checked = 2026-12-31
+found_by = "script"

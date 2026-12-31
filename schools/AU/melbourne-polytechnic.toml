@@ -1,0 +1,24 @@
+name = "Melbourne Polytechnic"
+country = "AU"
+website = "https://www.melbournepolytechnic.edu.au/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential short-term wellbeing support and one-to-one counselling in person, online, or by phone."
+who = "All enrolled Melbourne Polytechnic students"
+how = "Contact the Student Wellbeing & Counselling Service."
+limits = "Short-term support."
+source = "https://www.melbournepolytechnic.edu.au/students/services-and-support/counselling/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "ACS student membership"
+category = "career"
+summary = "Complimentary Student Supported Membership (SSM) with the Australian Computer Society during your studies."
+who = "Melbourne Polytechnic Bachelor of Information Technology students"
+limits = "Bachelor of IT students only; valid for the duration of studies."
+source = "https://www.melbournepolytechnic.edu.au/study/bachelor/information-technology/"
+checked = 2026-12-31
+found_by = "script"

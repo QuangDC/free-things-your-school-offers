@@ -1,0 +1,24 @@
+name = "University of Perpetual Help System JONELTA - GMA Campus"
+country = "PH"
+website = "http://uphsl.edu.ph/index.php"
+
+[[offers]]
+name = "Coffee"
+category = "food"
+summary = "Complimentary coffee at the University Library on the first day of each semester and during major exam periods."
+who = "Students"
+how = "Visit the University Library during eligible dates."
+limits = "First day of each semester and Preliminary, Midterm, and Final exam periods only."
+source = "https://uphsl.edu.ph/university-library/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Seed Library Program"
+category = "other"
+summary = "Free seeds for planting provided through the library in partnership with the Municipal Hall of Biñan."
+who = "Students, faculty, deans, and administrative staff"
+how = "Obtain seeds at the University Library."
+source = "https://uphsl.edu.ph/university-library/"
+checked = 2026-12-31
+found_by = "script"

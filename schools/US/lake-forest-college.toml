@@ -1,0 +1,34 @@
+name = "Lake Forest College"
+country = "US"
+website = "https://www.lakeforest.edu/"
+
+[[offers]]
+name = "Fitness classes"
+category = "health"
+summary = "Drop-in fitness classes at the Sports & Recreation Center, including yoga and Pilates."
+who = "Students (yoga also open to faculty and staff)"
+how = "Drop in at the aerobic studio; no registration required."
+limits = "Schedules vary by semester."
+source = "https://www.lakeforest.edu/student-life/recreation-fitness-andamp-wellbeing"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Free store"
+category = "other"
+summary = "Reusable items donated by students at the end of the school year are available to take at no cost."
+who = "Students"
+how = "Visit 21 South Campus Drive (across from Public Safety)."
+source = "https://www.lakeforest.edu/about-us/administration/campus-life/free-store"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential individual and group counselling services through Health and Wellness."
+who = "Lake Forest College students"
+how = "Contact Health and Wellness on campus."
+source = "https://www.lakeforest.edu/about-us/administration/campus-life/undocumented-student-support"
+checked = 2026-12-31
+found_by = "script"

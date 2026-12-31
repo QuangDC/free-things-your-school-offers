@@ -1,0 +1,45 @@
+name = "Texas Lutheran University"
+country = "US"
+website = "https://www.tlu.edu/"
+
+[[offers]]
+name = "Printing"
+category = "printing"
+summary = "Laser printing in campus computer labs."
+who = "Texas Lutheran University students"
+how = "Print from campus computer labs."
+limits = "Laser printing in computer labs."
+source = "https://www.tlu.edu/about-tlu/life-tlu/it-help/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office 365 software suite for current students."
+who = "All current Texas Lutheran University students"
+how = "Download through TLU IT resources."
+source = "https://www.tlu.edu/about-tlu/life-tlu/it-help/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "McAfee"
+category = "software"
+summary = "University-provided McAfee antivirus software for student computers."
+who = "Texas Lutheran University students"
+how = "Download from the IT tab on MyTLU."
+source = "https://my.tlu.edu/ICS/IT/Public/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential short-term individual and group psychological counselling."
+who = "Texas Lutheran University students"
+how = "Call/visit the Student Health and Wellness Center or schedule via MyTLU."
+limits = "Short-term, solution-focused; referrals for more than 4 sessions/month or long-term care."
+source = "https://www.tlu.edu/department/student-affairs/counseling-office/"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,25 @@
+name = "Hartpury University and College"
+country = "GB"
+website = "https://www.hartpury.ac.uk/"
+
+[[offers]]
+name = "Weekend shuttle bus"
+category = "transport"
+summary = "Weekend shuttle bus service operated by Hartpury University, no booking required."
+who = "Hartpury students"
+how = "Board using the published Saturday and Sunday timetable; no booking needed."
+limits = "Free on Saturdays and Sundays only; weekday Zeelo service requires a paid ticket or pass."
+source = "https://www.hartpury.ac.uk/college/current-students/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Wellbeing support, daily term-time drop-ins, and short-term counselling from the Wellbeing and Counselling Service."
+who = "Hartpury College students"
+how = "Drop in at the Wellbeing Centre during term time or get a referral."
+limits = "Short-term counselling; drop-in hours apply during term time."
+source = "https://www.hartpury.ac.uk/college/student-life/support-wellbeing/"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,24 @@
+name = "Holland College"
+country = "CA"
+website = "http://www.hollandcollege.com"
+
+[[offers]]
+name = "Microsoft Azure Dev Tools for Teaching"
+category = "software"
+summary = "Microsoft platform, server, and developer tools software available to download on personal computers for STEM courses and projects."
+who = "Active students (and faculty/staff) in one or more STEM courses at Holland College."
+how = "Sign in at https://azureforeducation.microsoft.com/devtools with your Holland College email."
+limits = "STEM departments only; instructional/research/personal dev use only; expires when no longer active."
+source = "https://hollandcollege.com/student-experience/its/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential mental health counselling for depression, anxiety, stress, trauma, addictions, and personal or relational struggles."
+who = "All Holland College students."
+how = "Book an appointment through Student Support Services."
+source = "https://hollandcollege.com/student-experience/student-support-services/mental-health/"
+checked = 2026-12-31
+found_by = "script"

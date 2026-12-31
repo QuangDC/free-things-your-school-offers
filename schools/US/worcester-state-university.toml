@@ -1,0 +1,14 @@
+name = "Worcester State University"
+country = "US"
+website = "https://www.worcester.edu/"
+
+[[offers]]
+name = "Microsoft Office 2016"
+category = "software"
+summary = "Free copy of Microsoft Office 2016 Professional Plus (PC) and Office 2016 (Mac) with 5 licenses per user."
+who = "Worcester State University students/users."
+how = "Download via the university IT instructions."
+limits = "5 licenses per user; Office for Mac does not include Microsoft Access."
+source = "https://www.worcester.edu/information-technology/laptop-repair-depot/"
+checked = 2026-12-31
+found_by = "script"

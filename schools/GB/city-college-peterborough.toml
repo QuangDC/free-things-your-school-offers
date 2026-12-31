@@ -1,0 +1,13 @@
+name = "City College Peterborough"
+country = "GB"
+website = "http://www.citycollegepeterborough.ac.uk/"
+
+[[offers]]
+name = "Information, advice, and guidance"
+category = "career"
+summary = "One-to-one information, advice, and guidance appointments for career direction, learning, or study support."
+who = "Students"
+how = "Call (01733) 761361 to arrange an appointment with an IAG Advisor."
+source = "https://citycollegepeterborough.ac.uk/student-information"
+checked = 2026-12-31
+found_by = "script"

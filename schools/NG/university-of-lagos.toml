@@ -1,0 +1,13 @@
+name = "University of Lagos"
+country = "NG"
+website = "http://www.unilag.edu.ng/"
+
+[[offers]]
+name = "IBM SkillsBuild"
+category = "learning"
+summary = "Online digital skills training covering AI literacy and fundamentals and cybersecurity fundamentals."
+who = "All UNILAG students"
+how = "Access through the UNILAG student portal's Free Online Digital Skills Training link."
+source = "https://unilag.edu.ng/ibm-digital-skills/"
+checked = 2026-12-31
+found_by = "script"

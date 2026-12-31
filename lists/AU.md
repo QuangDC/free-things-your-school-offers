@@ -1,19 +1,26 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Australia
 
-**265 offers · 32 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**283 offers · 40 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
 - **[Adelaide University](AU/adelaide-university.md)** · 8 offers
+- **[Alphacrucis College](AU/alphacrucis-college.md)** · 2 offers, 1 software and subscriptions
+- **[Australian Film Television and Radio School](AU/australian-film-television-and-radio-school.md)** · 1 offer
 - **[Australian National University](AU/australian-national-university.md)** · 6 offers, 3 software and subscriptions
 - **[Avondale University](AU/avondale-university.md)** · 6 offers, 6 software and subscriptions
+- **[Bendigo TAFE](AU/bendigo-tafe.md)** · 4 offers, 1 software and subscriptions
 - **[Bond University](AU/bond-university.md)** · 3 offers, 2 software and subscriptions
 - **[Charles Darwin University](AU/charles-darwin-university.md)** · 7 offers, 2 software and subscriptions
+- **[Christian Heritage College, Brisbane, Australia](AU/christian-heritage-college-brisbane-australia.md)** · 3 offers
 - **[Curtin University](AU/curtin-university.md)** · 9 offers, 7 software and subscriptions
 - **[Federation University Australia](AU/federation-university-australia.md)** · 5 offers, 2 software and subscriptions
 - **[Flinders University](AU/flinders-university.md)** · 7 offers, 1 software and subscriptions
+- **[Gordon TAFE](AU/gordon-tafe.md)** · 4 offers, 2 software and subscriptions
 - **[Holmesglen Institute](AU/holmesglen-institute.md)** · 3 offers, 1 software and subscriptions
+- **[Mary Andrews College](AU/mary-andrews-college.md)** · 1 offer
+- **[Melbourne Polytechnic](AU/melbourne-polytechnic.md)** · 2 offers
 - **[Monash University](AU/monash-university.md)** · 34 offers, 30 software and subscriptions
 - **[Murdoch University](AU/murdoch-university.md)** · 6 offers, 4 software and subscriptions
 - **[North Metropolitan TAFE](AU/north-metropolitan-tafe.md)** · 2 offers, 1 software and subscriptions
@@ -37,3 +44,4 @@ Press a school to see what it offers, sorted by field of study.
 - **[UNSW Sydney](AU/unsw-sydney.md)** · 14 offers, 9 software and subscriptions
 - **[Victoria University](AU/victoria-university.md)** · 10 offers, 4 software and subscriptions
 - **[Western Sydney University](AU/western-sydney-university.md)** · 9 offers, 2 software and subscriptions
+- **[William Angliss Institute](AU/william-angliss-institute.md)** · 1 offer

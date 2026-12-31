@@ -1,0 +1,24 @@
+name = "Bath College"
+country = "GB"
+website = "https://www.bathcollege.ac.uk/"
+
+[[offers]]
+name = "Careers advice"
+category = "career"
+summary = "Impartial 1:1 careers sessions for pathway planning, CVs, apprenticeships, and university applications."
+who = "Current Bath College students (16-19 and 19+ part-time/ESOL/community learning)"
+how = "Email careers@bathcollege.ac.uk to book a 1:1 session."
+source = "https://www.bathcollege.ac.uk/student-information/careers-service"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "College meals"
+category = "food"
+summary = "Meal credit at college cafés using student ID card on attendance days."
+who = "Eligible students whose parent/guardian receives Universal Credit or qualifying asylum support"
+how = "Submit a bursary application to be assessed (not awarded automatically)."
+limits = "Must attend college on those days; subject to bursary assessment."
+source = "https://www.bathcollege.ac.uk/student-information/financial-support-and-bursaries"
+checked = 2026-12-31
+found_by = "script"

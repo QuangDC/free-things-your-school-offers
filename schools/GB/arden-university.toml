@@ -1,0 +1,43 @@
+name = "Arden University"
+country = "GB"
+website = "http://arden.ac.uk/"
+
+[[offers]]
+name = "Neurodiversity and mental health support portal"
+category = "health"
+summary = "Online portal developed by the School of Psychology with practical tools, guides, and resources for mental health and neurodiversity."
+who = "All Arden University students"
+how = "Access via the link on the student support knowledge base page."
+source = "https://arden.ac.uk/knowledge-base/student-life/what-support-can-you-expect-at-arden"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Study skills workshops"
+category = "learning"
+summary = "Workshops from the Learning Success Hub covering essay writing, referencing, and dissertation preparation."
+who = "All Arden University students"
+how = "Join workshops through the Learning Success Hub."
+source = "https://arden.ac.uk/knowledge-base/student-life/what-support-can-you-expect-at-arden"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Academic English programme"
+category = "learning"
+summary = "Free academic English programme to support students whose first language is not English with written work."
+who = "Arden students for whom English is not a first language"
+how = "Access via Arden's Learning Success Hub."
+source = "https://arden.ac.uk/knowledge-base/student-life/what-support-can-you-expect-at-arden"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Togetherall"
+category = "health"
+summary = "24/7 online mental health community and professional support portal for anxiety, depression, stress, and isolation."
+who = "All Arden University students"
+how = "Access online via Arden's Togetherall partnership."
+source = "https://arden.ac.uk/knowledge-base/student-life/food-health-lifestyle/5-top-tips-students-worried-about-mental-health"
+checked = 2026-12-31
+found_by = "script"

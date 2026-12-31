@@ -1,0 +1,14 @@
+name = "Mid-America Christian University"
+country = "US"
+website = "http://www.macu.edu"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential individual counseling and group therapy through the Scraper Counseling Center."
+who = "MACU students in Oklahoma"
+how = "Schedule an on-campus or virtual appointment with the Scraper Counseling Center."
+limits = "Only Oklahoma students can be accepted at this time."
+source = "https://www.macu.edu/student-affairs/"
+checked = 2026-12-31
+found_by = "script"

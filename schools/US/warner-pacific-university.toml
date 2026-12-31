@@ -1,0 +1,14 @@
+name = "Warner Pacific University"
+country = "US"
+website = "http://www.warnerpacific.edu/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential individual and group therapy, mediation, crisis management, and referrals at the Counseling Center."
+who = "Currently enrolled Warner Pacific students in Oregon or Washington, or attending on campus"
+how = "Email counseling@warnerpacific.edu with your name, phone number, and available times."
+limits = "Only for students residing in Oregon or Washington or physically attending campus."
+source = "http://www.warnerpacific.edu/student-success-engagement/health-wellness/counseling-services/"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,13 @@
+name = "University of Antwerp"
+country = "BE"
+website = "https://www.uantwerpen.be/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Students can install Microsoft 365 on their personal devices at no cost."
+who = "University of Antwerp students."
+how = "Check the software section under 'ICT' in the student portal."
+source = "https://www.uantwerpen.be/en/life-in-antwerp/starting-uantwerp/computers-and-software/"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,14 @@
+name = "Seminole State College of Florida"
+country = "US"
+website = "http://www.seminolestate.edu/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Downloadable Microsoft Office 365 suite (Word, Excel, PowerPoint)."
+who = "Seminole State students"
+how = "Follow the download and install instructions from home."
+limits = "Instructions do not work on campus on a personal laptop; install at home."
+source = "https://www.seminolestate.edu/online/tech-101"
+checked = 2026-12-31
+found_by = "script"

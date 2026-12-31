@@ -1,0 +1,34 @@
+name = "Royal Agricultural University"
+country = "GB"
+website = "http://www.rau.ac.uk"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Install Microsoft Office 365 on up to five personal devices after completing registration."
+who = "Registered Royal Agricultural University students."
+how = "Access Microsoft Office 365 instructions in Gateway after completing registration."
+limits = "Up to five personal devices."
+source = "https://www.rau.ac.uk/student-life/accommodation-and-campus/IT-services"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling and support helpline"
+category = "health"
+summary = "24/7 Student Assistance Programme by Health Assured covering mental health to legal information, plus the Wisdom app."
+who = "All Royal Agricultural University students."
+how = "Call 0800 028 3766 or register on the Wisdom app using the RAU code from Gateway."
+source = "https://www.rau.ac.uk/student-life/support-and-wellbeing/support-wellbeing-and-counselling"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Farm491 High Growth membership"
+category = "career"
+summary = "Free High Growth membership to the university's agrifood/rural business incubator with events, growth clinics, and investor networking."
+who = "Royal Agricultural University students."
+how = "Sign up via Farm491 innovation membership."
+source = "https://www.rau.ac.uk/student-life/enterprise-and-entrepreneurship"
+checked = 2026-12-31
+found_by = "script"

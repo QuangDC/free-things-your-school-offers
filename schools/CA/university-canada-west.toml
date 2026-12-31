@@ -1,0 +1,24 @@
+name = "University Canada West"
+country = "CA"
+website = "https://www.ucanwest.ca/"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "60-minute one-on-one or group tutoring sessions led by trained UCW tutors, online or in person."
+who = "University Canada West students"
+how = "Book a session through the UCW Learning Commons."
+limits = "60-minute sessions."
+source = "https://www.ucanwest.ca/academics/library/learning-commons"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "SAGE Business Cases"
+category = "library"
+summary = "Unlimited access to 4,850+ business case studies from 120+ countries on entrepreneurship, accounting, and leadership."
+who = "All UCW faculty, staff, and students"
+how = "Access via UCW Library resources."
+source = "https://www.ucanwest.ca/academics/library/resources"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,14 @@
+name = "University of Law"
+country = "GB"
+website = "https://law.ac.uk"
+
+[[offers]]
+name = "Period products"
+category = "health"
+summary = "Free period products available at the university's main campuses."
+who = "Students"
+how = "Available on campus at main campus locations."
+limits = "Main campuses only."
+source = "https://www.law.ac.uk/students/cost-of-living/"
+checked = 2026-12-31
+found_by = "script"

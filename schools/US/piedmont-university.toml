@@ -1,0 +1,25 @@
+name = "Piedmont University"
+country = "US"
+website = "https://www.piedmont.edu/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free mental health counselling with Georgia-licensed professionals via walk-in or pre-set appointments."
+who = "All current students"
+how = "Visit the Student Success Center (Lane Hall) in Demorest, or book via Zoom/Starfish."
+limits = "Zoom sessions available only if physically located in Georgia."
+source = "https://www.piedmont.edu/student-success-center/counseling-services/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Interlibrary loan"
+category = "library"
+summary = "Borrow books and request journal articles from other US libraries not held in the campus library."
+who = "Current registered students, staff, and faculty"
+how = "Request through your online ILL account."
+limits = "If an ILL book is mailed to you, you pay return postage."
+source = "https://library.piedmont.edu/ILL"
+checked = 2026-12-31
+found_by = "script"

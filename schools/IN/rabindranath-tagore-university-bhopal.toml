@@ -1,0 +1,13 @@
+name = "Rabindranath Tagore University, Bhopal"
+country = "IN"
+website = "https://rntu.ac.in"
+
+[[offers]]
+name = "Campus health care center"
+category = "health"
+summary = "Doctor consultations and medicines from the campus dispensary."
+who = "All students"
+how = "Visit the student health care center near the academic and hostel blocks."
+source = "https://rntu.ac.in/campuslife/medical-facility"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,34 @@
+name = "Bryn Athyn College"
+country = "US"
+website = "https://www.brynathyn.edu/"
+
+[[offers]]
+name = "The Chronicle of Higher Education"
+category = "news"
+summary = "Digital edition access to The Chronicle of Higher Education, including newsletters and podcasts."
+who = "All students, faculty, administration, and staff of Bryn Athyn College"
+how = "No sign-in needed on campus; create an account with your BACNC email for off-campus access."
+source = "https://brynathyn.edu/swedenborg-library/electronic-resources.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "The New York Times"
+category = "news"
+summary = "Digital edition access to The New York Times newspaper from anywhere on any device."
+who = "All students, faculty, and staff of Bryn Athyn College"
+how = "Activate a personal account at nytimes.com/activate-access/edu-access."
+source = "https://brynathyn.edu/swedenborg-library/electronic-resources.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Interlibrary loan"
+category = "library"
+summary = "Access full articles and borrow books not available in the college library from other libraries."
+who = "Students / library patrons"
+how = "Activate your ILL account using the set/reset link."
+limits = "If a lending library charges a fee, you are asked before the item is requested."
+source = "https://brynathyn.edu/swedenborg-library/interlibrary-loan.html"
+checked = 2026-12-31
+found_by = "script"

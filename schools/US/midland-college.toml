@@ -1,0 +1,13 @@
+name = "Midland College"
+country = "US"
+website = "https://www.midland.edu/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Microsoft Office 365 account (Word, Excel, Teams, Access, Publisher, OneDrive for Business) and smartphone apps."
+who = "All currently registered Midland College students."
+how = "Access via the O365 portal using your Midland College student account."
+source = "https://www.midland.edu/audiences/current-students/office365.php"
+checked = 2026-12-31
+found_by = "script"

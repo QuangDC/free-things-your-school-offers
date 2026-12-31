@@ -1,0 +1,13 @@
+name = "Centralia College"
+country = "US"
+website = "http://www.centralia.edu"
+
+[[offers]]
+name = "Food pantry"
+category = "food"
+summary = "Free campus food pantry (Trailblazer Food Pantry) in TransAlta Commons, Room 137."
+who = "Current Centralia College students experiencing food insecurity."
+how = "Visit TransAlta Commons, Room 137."
+source = "http://www.centralia.edu/resources/student-life/default.aspx"
+checked = 2026-12-31
+found_by = "script"

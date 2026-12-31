@@ -1,0 +1,14 @@
+name = "Charter Oak State College"
+country = "US"
+website = "http://www.charteroak.edu"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Download and install Microsoft Office 365 (Word, Excel, PowerPoint, OneNote, OneDrive, Outlook) on personal computers and web."
+who = "Active Charter Oak State College students and faculty."
+how = "Sign in to Microsoft 365 Apps with your Charter Oak student credentials and click Install apps."
+limits = "While an active student or faculty member."
+source = "https://www.charteroak.edu/students/microsoft-office-365-webmail-upgrade.php"
+checked = 2026-12-31
+found_by = "script"

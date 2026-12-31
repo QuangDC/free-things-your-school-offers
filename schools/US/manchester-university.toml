@@ -1,0 +1,25 @@
+name = "Manchester University"
+country = "US"
+website = "https://www.manchester.edu/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential counseling and support services at both Fort Wayne and North Manchester campuses during the academic year."
+who = "All enrolled Manchester University students."
+how = "Call 260-982-5888, email, or use Spartan Success 'raise my hand'."
+limits = "During the academic year."
+source = "https://www.manchester.edu/student-life/campus-life/health-well-being/counseling-services/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Campus health clinic"
+category = "health"
+summary = "Registered nurse and student health assistants providing care for minor illnesses and injuries."
+who = "Registered Manchester University students."
+how = "Call 260-982-5306 or email healthservices@manchester.edu to schedule an appointment."
+limits = "Nurse available Mon & Thu 10am-2pm; outside referrals are at student's expense."
+source = "https://www.manchester.edu/student-life/campus-life/health-well-being/health-services/"
+checked = 2026-12-31
+found_by = "script"

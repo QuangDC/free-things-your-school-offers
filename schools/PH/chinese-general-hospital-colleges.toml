@@ -1,0 +1,13 @@
+name = "Chinese General Hospital Colleges"
+country = "PH"
+website = "http://www.cghc.edu.ph/"
+
+[[offers]]
+name = "Medical and dental consultations"
+category = "health"
+summary = "Campus health services providing medical and dental consultations, annual physical examinations, vaccinations, and starter medication."
+who = "Chinese General Hospital Colleges students (and community)."
+how = "Visit the campus Health Services unit."
+source = "https://www.cghc.edu.ph/student-affairs"
+checked = 2026-12-31
+found_by = "script"

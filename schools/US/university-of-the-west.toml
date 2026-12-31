@@ -1,0 +1,14 @@
+name = "University of the West"
+country = "US"
+website = "http://www.uwest.edu"
+
+[[offers]]
+name = "Interlibrary loan"
+category = "library"
+summary = "Document delivery and interlibrary loan from other libraries."
+who = "UWest students / library patrons"
+how = "Log on to your library account to submit a request."
+limits = "80–90% free; if lending library charges ($15–$30), you are notified before initiating."
+source = "https://lib.uwest.edu/services-requests/document-delivery-interlibrary-loan"
+checked = 2026-12-31
+found_by = "script"

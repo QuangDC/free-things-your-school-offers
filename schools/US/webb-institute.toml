@@ -1,0 +1,13 @@
+name = "Webb Institute"
+country = "US"
+website = "https://www.webb.edu/"
+
+[[offers]]
+name = "Yacht Club boat access"
+category = "other"
+summary = "Free access to Webb Yacht Club fleet including 420s, Lasers, whalers, kayaks, a Hobie 16, water skis, and tubes."
+who = "All Webb Institute students"
+how = "Visit the Webb Yacht Club, a two-minute walk from the classrooms."
+source = "https://www.webb.edu/campus-life/athletics-and-recreation/sailing/"
+checked = 2026-12-31
+found_by = "script"

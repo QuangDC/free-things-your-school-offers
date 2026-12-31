@@ -1,0 +1,34 @@
+name = "Trinity Evangelical Divinity School"
+country = "US"
+website = "https://www.tiu.edu/"
+
+[[offers]]
+name = "Writing coaching"
+category = "learning"
+summary = "One-on-one peer writing coaching in person or via Zoom, plus an online Essential Writing Skills tutorial on Canvas."
+who = "Trinity Evangelical Divinity School students."
+how = "Book a session at https://library.tiu.edu/academicsupport."
+source = "https://www.tiu.edu/divinity/student-services/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Weekly drop-in and one-on-one academic tutoring in Hebrew grammar, Greek grammar, church history, and theology."
+who = "Trinity Evangelical Divinity School students."
+how = "Book an appointment or join drop-ins at https://library.tiu.edu/academicsupport."
+limits = "Subjects: Hebrew grammar, Greek grammar, church history, and theology."
+source = "https://www.tiu.edu/divinity/student-services/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Open Hands pantry"
+category = "food"
+summary = "Free campus 'shopping' for food, household items, and gently used clothes."
+who = "TEDS students and their families living on campus."
+how = "Access Open Hands through TEDS campus life."
+source = "https://www.tiu.edu/divinity/student-life/families/"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,55 @@
+name = "Leicester College"
+country = "GB"
+website = "http://www.leicestercollege.ac.uk/"
+
+[[offers]]
+name = "Sexual health service"
+category = "health"
+summary = "Drop-in sexual health service offering condoms, pregnancy tests, emergency contraception, screening, and advice."
+who = "All students"
+how = "Drop in at the C Card clinic at Freemen's Park Student Services or Abbey Park room 2.31."
+limits = "C Card clinic open Mondays and Thursdays, 12-1pm."
+source = "https://leicestercollege.ac.uk/student-information/student-wellbeing-and-safety"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "School meals"
+category = "food"
+summary = "Daily meal allowance for eligible full-time students from households receiving Universal Credit."
+who = "Full-time students under 19 (or 19-24 with an EHCP) in households on Universal Credit"
+how = "Apply through the Learner Support Fund."
+limits = "£3.15 per timetabled day (income under £7,400) or £2.66 (income £7,400.01+)."
+source = "https://leicestercollege.ac.uk/student-information/learner-support-funds"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential counselling and mental health support services at the college."
+who = "All students"
+how = "Access through the College's wellbeing and counselling team."
+source = "https://leicestercollege.ac.uk/student-information/student-wellbeing-and-safety/care-experienced-young-people"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Active lifestyles sport sessions"
+category = "other"
+summary = "Daily campus sport and fitness sessions including exercise to music, football, badminton, archery, and cricket."
+who = "All students"
+how = "Check student Teams channels, college email, or Moodle for session times."
+source = "https://leicestercollege.ac.uk/student-information/student-union-and-student-engagement/student-enrichment"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Careers advice"
+category = "career"
+summary = "Impartial advice on next steps, choosing training, university applications, career changes, and finding jobs."
+who = "All current students and prospective applicants"
+how = "Book a careers appointment with the careers team."
+source = "https://leicestercollege.ac.uk/student-information/careers-advice"
+checked = 2026-12-31
+found_by = "script"

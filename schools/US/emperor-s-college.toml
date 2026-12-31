@@ -1,0 +1,13 @@
+name = "Emperor's College"
+country = "US"
+website = "http://www.emperors.edu"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Free tutoring and subject review tutorials co-sponsored by the Student Council and administration."
+who = "Emperor's College students."
+how = "Available through Student Council and administration."
+source = "https://www.emperors.edu/masters-program/student-life/student-council/"
+checked = 2026-12-31
+found_by = "script"

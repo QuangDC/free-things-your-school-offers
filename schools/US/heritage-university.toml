@@ -1,0 +1,24 @@
+name = "Heritage University"
+country = "US"
+website = "http://www.heritage.edu"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Full Office 365 desktop suite for up to five personal PCs/Macs plus mobile apps."
+who = "All students enrolled in one or more credits"
+how = "Follow download instructions on MyHeritage; contact IT Help Desk (509-865-8579) for help."
+limits = "Up to 5 PCs/Macs; must launch an app online once every 30 days while enrolled."
+source = "https://heritage.edu/student-resources/microsoft-office-365/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Academic Skills Center"
+category = "learning"
+summary = "Academic support services facilitating independent learning."
+who = "Heritage University community"
+how = "Visit or contact the Academic Skills Center."
+source = "https://heritage.edu/student-resources/"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,13 @@
+name = "Oconee Fall Line Technical College"
+country = "US"
+website = "http://www.oftc.edu/"
+
+[[offers]]
+name = "Tutor.com"
+category = "learning"
+summary = "24/7 on-demand one-on-one online tutoring in more than 250 subjects."
+who = "Oconee Fall Line Technical College students"
+how = "Click the Tutor.com link inside your Blackboard courses."
+source = "https://oftc.edu/tutoring/online-resources/"
+checked = 2026-12-31
+found_by = "script"

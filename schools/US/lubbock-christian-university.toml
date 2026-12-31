@@ -1,0 +1,14 @@
+name = "Lubbock Christian University"
+country = "US"
+website = "http://www.lcu.edu"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Initial intake or consultation counseling session for personal, relational, and academic concerns."
+who = "Students, faculty, staff, and dependents"
+how = "Contact the LCU Counseling Center to schedule."
+limits = "Only the initial intake/consultation session is free; subsequent sessions cost $10 each."
+source = "https://lcu.edu/counseling-center"
+checked = 2026-12-31
+found_by = "script"

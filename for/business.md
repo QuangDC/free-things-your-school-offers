@@ -3,13 +3,13 @@
 
 **Good for:** Following markets and companies, learning job skills. For Excel and PowerPoint, see Papers, notes and storage.
 
-266 offers · 241 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+269 offers · 244 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
 - [JMP Student Edition](https://www.jmp.com/en/academic/jmp-student-edition): Menu-driven statistics and data visualization software for Windows and macOS.
 
-## United States · 179 schools
+## United States · 180 schools
 
 - **Adelphi University**: [Wall Street Journal](https://www.adelphi.edu/library-services/) 🤖, [LinkedIn Learning video courses](https://www.adelphi.edu/it-services/linkedin-learning/) 🤖
 - **Angelo State University**: [Coursera](https://www.angelo.edu/academics/coursera.php) 🤖
@@ -85,6 +85,7 @@
 - **Mansfield University of Pennsylvania**: [LinkedIn Learning](https://www.commonwealthu.edu/offices-directory/commonwealth-academic-technology-support-center/linkedin-learning) 🤖
 - **Marshall University**: [Coursera](https://www.marshall.edu/online/coursera/) 🤖, [Qualtrics](https://www.marshall.edu/it/software) 🤖
 - **Maryville University**: [LinkedIn Learning for online undergraduates](https://online.maryville.edu/?p=36191) 🤖
+- **Massachusetts College of Art and Design**: [LinkedIn Learning](https://massart.edu/academics/technology/services/) 🤖
 - **Massachusetts Institute of Technology**: [Wall Street Journal digital subscription](https://libguides.mit.edu/news/wsj)
 - **Middlebury College**: [Wall Street Journal](https://www.middlebury.edu/teaching-learning-research/ctlr-updates/rebecca-duras-19-writes-wsj-article-being-first-gen) 🤖
 - **Minnesota State University, Mankato**: [LinkedIn Learning](https://services.mnsu.edu/TDClient/30/Portal/KB/Article/1128/Getting-Started-with-Technology-for-Students-Tech-Guide)
@@ -237,12 +238,14 @@
 - **University of Warwick**: [LinkedIn Learning](https://warwick.ac.uk/services/idg/learning-resources/knowledge/student-it-induction/) 🤖
 - **University of Westminster**: [LinkedIn Learning](https://www.westminster.ac.uk/current-students/studies/study-skills-and-training/digital-skills/linkedin-learning) 🤖
 
-## Canada · 7 schools
+## Canada · 9 schools
 
+- **Cape Breton University**: [Qualtrics](https://www.cbu.ca/it-services/qualtrics/) 🤖
 - **Mohawk College**: [LinkedIn Learning](https://atf.mohawkcollege.ca/hc/en-ca/articles/25523491496340-LinkedIn-Learning-Guide) 🤖
 - **Seneca College**: [LinkedIn Learning](https://students.senecapolytechnic.ca/spaces/115/linkedin-learning/home) 🤖
 - **Simon Fraser University**: [Financial Times subscription](https://www.sfu.ca/gradstudies/life-community/guide.html)
 - **Southern Alberta Institute of Technology**: [LinkedIn Learning](https://www.sait.ca/student-life/tech-tools-and-accounts/online-learning-tools-and-software) 🤖
+- **St. Lawrence College**: [LinkedIn Learning](https://www.stlawrencecollege.ca/services/campus-services/information-technology-services-its/how-to-it-service-guides-students) 🤖
 - **the University of Lethbridge**: [LinkedIn Learning for Dhillon students](https://www.ulethbridge.ca/dhillon/linkedin-learning) 🤖
 - **University of Waterloo**: [LinkedIn Learning](https://uwaterloo.atlassian.net/wiki/spaces/ISTSERV/pages/42582769897/LinkedIn+Learning)
 - **Wilfrid Laurier University**: [Qualtrics](https://students.wlu.ca/campus-services/tech-services/software/qualtrics.html) 🤖

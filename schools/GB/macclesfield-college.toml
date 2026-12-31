@@ -1,0 +1,13 @@
+name = "Macclesfield College"
+country = "GB"
+website = "http://www.macclesfield.ac.uk/"
+
+[[offers]]
+name = "PAM Wellness support"
+category = "health"
+summary = "24/7 confidential helpline offering study, stress, money, and relationship advice."
+who = "Macclesfield College students"
+how = "Contact the PAM Wellness student assistance programme."
+source = "https://macclesfield.ac.uk/the-student-hub/safeguarding-wellbeing/"
+checked = 2026-12-31
+found_by = "script"

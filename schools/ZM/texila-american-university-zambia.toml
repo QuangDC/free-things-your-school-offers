@@ -1,0 +1,14 @@
+name = "Texila American University Zambia"
+country = "ZM"
+website = "http://www.tau.edu.zm"
+
+[[offers]]
+name = "Complimentary student accommodation"
+category = "other"
+summary = "Six months of complimentary campus-managed furnished accommodation upon arrival."
+who = "International students"
+how = "Contact the student support team for eligibility, availability, and booking."
+limits = "Six months upon arrival; subject to university policies and applicable conditions."
+source = "https://tau.edu.zm/campus-life/"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,13 @@
+name = "Henderson State University"
+country = "US"
+website = "https://www.hsu.edu/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office 365 suite including Word, Excel, PowerPoint, and more."
+who = "Students"
+how = "Sign in at office.com with your HSU email and click Install Office."
+source = "https://www.hsu.edu/about/administration/finance-and-administration/information-technology-services/technology-for-success-remotely/student-technology-resources/"
+checked = 2026-12-31
+found_by = "script"

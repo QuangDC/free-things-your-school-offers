@@ -1,0 +1,24 @@
+name = "Truett-McConnell University"
+country = "US"
+website = "https://www.tmu.edu/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Biblically centered mental health counseling services for students, currently provided through partner Northeast Georgia Christian Counseling Center."
+who = "Truett-McConnell University students (residential or commuter)."
+how = "Request an appointment via the Counseling Center page (select TMU referral option) or call 706-865-2134 ext 2428."
+limits = "On-campus center temporarily not accepting new clients; sessions determined by clinical need."
+source = "https://tmu.edu/student-life/student-services/counseling-services/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Academic coaching"
+category = "learning"
+summary = "30- to 60-minute coaching appointments focusing on learning strategies, time management, organization, and spiritual/social support."
+who = "Truett-McConnell University students."
+how = "Book an appointment through the Student Success Center."
+source = "https://tmu.edu/student-life/student-services/student-success/"
+checked = 2026-12-31
+found_by = "script"

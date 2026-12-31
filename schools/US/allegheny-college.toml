@@ -1,0 +1,24 @@
+name = "Allegheny College"
+country = "US"
+website = "http://www.allegheny.edu"
+
+[[offers]]
+name = "Interlibrary loan"
+category = "library"
+summary = "Borrow books, articles, and media not held by Allegheny's library through Interlibrary Loan."
+who = "Currently enrolled Allegheny College students and employees"
+how = "Contact Interlibrary Loan at loansrus@allegheny.edu or 814-332-2153."
+source = "https://allegheny.edu/academics/library/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Game room and board game loans"
+category = "culture"
+summary = "Free-play arcade games, pool, table tennis, Nintendo Switch stations, and 48-hour board game checkout."
+who = "Allegheny College students"
+how = "Visit the Campus Center Game Room."
+limits = "Board games may be signed out for 48 hours."
+source = "https://allegheny.edu/student-life/campus-center-and-store/"
+checked = 2026-12-31
+found_by = "script"

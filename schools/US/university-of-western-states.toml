@@ -1,0 +1,36 @@
+name = "University of Western States"
+country = "US"
+website = "https://www.uws.edu/"
+
+[[offers]]
+name = "WellConnect"
+category = "health"
+summary = "Confidential counseling (in-person, phone, video, text), BetterHelp option, and financial/legal consultations."
+who = "All UWS students and their families/household members"
+how = "Visit WellConnect with school code UWS or call 866-640-4777."
+limits = "Up to 5 visits per issue per calendar year (resets January 1)."
+source = "https://www.uws.edu/student-life/campus-and-student-safety/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Connected Whole Health Clinic"
+category = "health"
+summary = "Campus-affiliated health care clinic for students and their families."
+who = "Students and their families"
+how = "Call 971-449-9277."
+limits = "Almost all services are free of charge."
+source = "https://www.uws.edu/student-life/campus-and-student-safety/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Peer-to-peer subject-specific tutoring and writing tutoring."
+who = "Doctor of Chiropractic, Naturopathic Medicine, and Occupational Therapy students"
+how = "Contact Student Success / Tutoring Services."
+limits = "Chiropractic, Naturopathic Medicine, and Occupational Therapy students."
+source = "https://www.uws.edu/student-life/student-affairs/"
+checked = 2026-12-31
+found_by = "script"

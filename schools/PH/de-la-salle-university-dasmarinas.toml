@@ -1,0 +1,13 @@
+name = "De La Salle University – Dasmariñas"
+country = "PH"
+website = "http://www.dlsud.edu.ph/"
+
+[[offers]]
+name = "Campus health care"
+category = "health"
+summary = "On-campus medical consultations, treatment for minor illnesses and injuries, first aid, fitness assessments, and specialist referrals."
+who = "Students, faculty, and staff"
+how = "Visit the University Health Clinic (e.g. West Campus, Gregorira Montoya Hall Rm. 114)."
+source = "https://www.dlsud.edu.ph/student-life/student-support/health-wellness"
+checked = 2026-12-31
+found_by = "script"

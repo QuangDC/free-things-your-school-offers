@@ -1,0 +1,14 @@
+name = "American College, Dublin"
+country = "IE"
+website = "https://acd.iamu.edu/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Up to eight counselling appointments with certified psychologists through the Spectrum Life partnership."
+who = "American College Dublin students"
+how = "Contact Spectrum Life through the student EAP program."
+limits = "Up to 8 free appointments."
+source = "https://acd.iamu.edu/student-services/"
+checked = 2026-12-31
+found_by = "script"

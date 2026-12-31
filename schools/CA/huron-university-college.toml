@@ -1,0 +1,23 @@
+name = "Huron University College"
+country = "CA"
+website = "https://huronu.ca/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Strengths- and solution-focused counselling appointments and virtual drop-ins for stress, anxiety, low mood, and depression."
+who = "Enrolled Huron University College students."
+how = "Book an appointment through Wellness Services (alternate space or virtual available for accessibility)."
+source = "https://huronu.ca/wellness-services/counselling-support/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Campus gym"
+category = "other"
+summary = "Free membership to Western Recreation Centre with gyms, squash courts, fitness classes, and an Olympic-sized swimming pool."
+who = "All Huron University College students."
+how = "Access Western Recreation Centre with your student status."
+source = "https://huronu.ca/student-life/beyond-classroom/clubs-sports/"
+checked = 2026-12-31
+found_by = "script"

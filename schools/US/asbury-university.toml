@@ -1,0 +1,47 @@
+name = "Asbury University"
+country = "US"
+website = "http://www.asbury.edu"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office 365 desktop apps (Word, Excel, PowerPoint, Outlook) available to download free on personal computers."
+who = "Current faculty, staff, and students"
+how = "Log into office.asbury.edu, click Office 365, and click Install Office."
+limits = "Apple and Windows computers only for desktop install."
+source = "https://www.asbury.edu/offices/information-technology/hours-of-operation/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Virus and malware removal"
+category = "other"
+summary = "Basic in-person virus and malware removal service at the IT Services office."
+who = "Current students"
+how = "Visit the IT Services office in person (lower level of Kinlaw Library, room 131)."
+limits = "Basic removal only; no hardware component replacement."
+source = "https://www.asbury.edu/offices/information-technology/our-services/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Campus health care"
+category = "health"
+summary = "Health Services Clinic consultations with registered nurses and university physician for acute and chronic illness and injury."
+who = "Full-time undergraduate students (at least 9 credit hours)"
+how = "Email health.services@asbury.edu or call (859) 858-3511 x2277 to schedule an appointment."
+limits = "Undergraduate students only; minimal charge for some medications, testing, and certain physicals."
+source = "https://www.asbury.edu/undergraduate/student-support/counseling-wellness/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential Christ-centered counselling services from licensed counselors, graduate interns, and practicum counselors."
+who = "Currently enrolled undergraduate students"
+how = "Register via the Student Portal under More, or in person at the Center for Wholeness and Wellness."
+limits = "Undergraduate students only; most services are free."
+source = "https://www.asbury.edu/undergraduate/student-support/counseling-wellness/"
+checked = 2026-12-31
+found_by = "script"

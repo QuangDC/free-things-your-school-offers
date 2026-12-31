@@ -1,0 +1,34 @@
+name = "Christian Heritage College, Brisbane, Australia"
+country = "AU"
+website = "https://www.chc.edu.au"
+
+[[offers]]
+name = "Study support"
+category = "learning"
+summary = "Academic coaching, mentoring, and resources for planning, time management, writing, and research skills."
+who = "Christian Heritage College students."
+how = "Access through CHC Student Services."
+source = "https://www.chc.edu.au/community/student-services"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Student advocacy"
+category = "other"
+summary = "Confidential advocacy service helping students understand policies and navigate college-related concerns, grievances, and complaints."
+who = "All Christian Heritage College students."
+how = "Contact Student Advocacy through Student Services."
+source = "https://www.chc.edu.au/community/student-services"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential counselling by trained student counsellors at the CHC Counselling and Support Centre."
+who = "Current Christian Heritage College students."
+how = "Book an appointment through the Counselling Centre (Mon-Fri, 9am-5pm)."
+limits = "By appointment only; hours Mon-Fri 9am-5pm."
+source = "https://www.chc.edu.au/community/student-services"
+checked = 2026-12-31
+found_by = "script"

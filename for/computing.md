@@ -3,7 +3,7 @@
 
 **Good for:** Writing code, putting a site or app online, practising cloud and databases.
 
-129 offers · 57 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+130 offers · 58 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -113,9 +113,10 @@
 - **Newcastle University**: [Azure Dev Tools for Teaching](https://services.ncl.ac.uk/itservice/core-services/softwaredeals/student/) 🤖
 - **University of Westminster**: [Microsoft Azure DevTools software](https://www.westminster.ac.uk/current-students/studies/study-skills-and-training/digital-skills/microsoft-azure) 🤖
 
-## Canada · 1 school
+## Canada · 2 schools
 
 - **British Columbia Institute of Technology**: [VMware](https://www.bcit.ca/it-services/for-students/student-discounts/) 🤖
+- **Holland College**: [Microsoft Azure Dev Tools for Teaching](https://hollandcollege.com/student-experience/its/) 🤖
 
 ## Colombia · 1 school
 

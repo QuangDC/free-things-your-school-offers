@@ -1,0 +1,13 @@
+name = "Adams State University"
+country = "US"
+website = "https://www.adams.edu/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential counseling services offered by the Adams State Counseling Center."
+who = "Students"
+how = "Make an appointment or visit the Adams State Counseling office."
+source = "https://www.adams.edu/students/counseling-center/emergencies/"
+checked = 2026-12-31
+found_by = "script"

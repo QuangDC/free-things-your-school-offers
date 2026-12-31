@@ -1,0 +1,14 @@
+name = "HSDC"
+country = "GB"
+website = "https://www.hsdc.ac.uk/"
+
+[[offers]]
+name = "Student meals"
+category = "food"
+summary = "Daily meal allowance loaded onto student ID card for college refectories and shop."
+who = "Eligible full-time 16-18 students (or 19+ continuers/EHCP) in qualifying benefit households"
+how = "Check eligibility online via HC3S or submit the Student Travel & Support Application form."
+limits = "Allowance does not roll over; excludes SC/HC, HND/HNC, and Level 5 courses."
+source = "https://www.hsdc.ac.uk/life-at-hsdc/finance-and-travel-support/financial-support/free-student-meals/"
+checked = 2026-12-31
+found_by = "script"

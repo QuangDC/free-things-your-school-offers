@@ -1,0 +1,14 @@
+name = "Music and Arts University of the City of Vienna"
+country = "AT"
+website = "https://muk.ac.at"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free access to Office 365 web/mobile apps (Word, Excel, PowerPoint, Outlook, OneDrive, SharePoint, Teams, OneNote) for the duration of studies."
+who = "Registered MUK students (and employees)."
+how = "Log in at https://portal.office.com with your MUKmail address (e.g., 12345678@students.muk.ac.at)."
+limits = "Desktop installation only available for Teams; non-commercial use only; expires after studies end."
+source = "https://muk.ac.at/en/service/it-services/elearning/office365.html"
+checked = 2026-12-31
+found_by = "script"

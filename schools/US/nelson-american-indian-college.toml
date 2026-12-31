@@ -1,0 +1,14 @@
+name = "Nelson American Indian College"
+country = "US"
+website = "https://www.aicag.edu/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Subscription to Microsoft Office 365 installable on Mac or PC."
+who = "All currently enrolled students"
+how = "Log in via the IT page link with your Nelson AIC email and password."
+limits = "Valid while enrolled at Nelson AIC."
+source = "https://www.aicag.edu/services/information-technology/"
+checked = 2026-12-31
+found_by = "script"

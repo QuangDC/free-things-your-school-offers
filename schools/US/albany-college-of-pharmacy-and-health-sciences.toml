@@ -1,0 +1,34 @@
+name = "Albany College of Pharmacy and Health Sciences"
+country = "US"
+website = "http://www.acphs.edu"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential mental health counselling, consultations, and referrals through the Office of Counseling and Wellness."
+who = "All ACPHS students"
+how = "Contact the Office of Counseling and Wellness."
+source = "https://www.acphs.edu/student-life/health-safety/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Bus rides"
+category = "transport"
+summary = "Free rides on CDTA public buses during fall and spring semesters."
+who = "ACPHS students"
+how = "Show your student ID when boarding a CDTA bus."
+limits = "Available all fall and spring."
+source = "https://www.acphs.edu/student-life/student-activities/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Writing Center"
+category = "learning"
+summary = "One-on-one writing and presentation help from trained peer and professional tutors at the WCC."
+who = "ACPHS students"
+how = "Visit or book an appointment with the Writing and Communication Center."
+source = "https://www.acphs.edu/student-life/student-support/"
+checked = 2026-12-31
+found_by = "script"

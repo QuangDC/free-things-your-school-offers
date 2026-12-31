@@ -1,0 +1,13 @@
+name = "Champlain College Saint-Lambert"
+country = "CA"
+website = "https://www.champlainsaintlambert.ca/"
+
+[[offers]]
+name = "Food pantry (Banque alimentaire)"
+category = "food"
+summary = "Non-perishable food and hygiene products for students experiencing food insecurity."
+who = "All students experiencing food insecurity"
+how = "Access through the college's food bank service (partnered with Champlain Student Association and Adam's P.A.C.E.)."
+source = "https://champlainsaintlambert.ca/fr/continuing-education-student-services/"
+checked = 2026-12-31
+found_by = "script"

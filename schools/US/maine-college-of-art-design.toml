@@ -1,0 +1,14 @@
+name = "Maine College of Art & Design"
+country = "US"
+website = "http://www.meca.edu"
+
+[[offers]]
+name = "Adobe Creative Cloud"
+category = "software"
+summary = "Full Adobe Creative Cloud suite installable on up to two student-owned computers while enrolled."
+who = "Currently enrolled undergraduate students; graduate students upon request"
+how = "Install using your college Adobe account; contact helpdesk@meca.edu for help."
+limits = "Up to two student-owned computers; valid while enrolled."
+source = "https://meca.edu/student-life/technology/"
+checked = 2026-12-31
+found_by = "script"

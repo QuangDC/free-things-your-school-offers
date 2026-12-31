@@ -1,0 +1,14 @@
+name = "Naval War College"
+country = "US"
+website = "http://www.usnwc.edu"
+
+[[offers]]
+name = "iPad and course materials loan"
+category = "hardware"
+summary = "Books, readings, iPads, and course materials issued at no cost to resident course students."
+who = "Resident course students"
+how = "Issued upon enrolling in the resident course."
+limits = "Resident course only; iPads and nearly all materials must be returned at end of course."
+source = "https://usnwc.edu/Academics-and-Programs/Academic-Resources/Student-Support"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,25 @@
+name = "Concordia University Chicago"
+country = "US"
+website = "https://www.cuchicago.edu/"
+
+[[offers]]
+name = "Interlibrary loan"
+category = "library"
+summary = "Request articles, books, and other materials from other libraries through Klinck Memorial Library."
+who = "All CUC users"
+how = "Submit the Interlibrary Loan Request Form via the library catalog, EBSCO, or homepage."
+limits = "Free except in unusual circumstances."
+source = "https://catalog.cuchicago.edu/undergraduate/student-services/library-services/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Brief, confidential counselling services from licensed staff for emotional, physical, and academic wellbeing."
+who = "Enrolled Concordia University Chicago students"
+how = "Complete the intake paperwork linked on the Counseling Center page or email counseling.services@CUChicago.edu."
+limits = "Brief counselling model; external referrals provided if needed."
+source = "https://www.cuchicago.edu/concordia-experience/student-services/counseling-center/"
+checked = 2026-12-31
+found_by = "script"

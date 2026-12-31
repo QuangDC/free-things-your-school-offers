@@ -1,0 +1,13 @@
+name = "University of Charleston"
+country = "US"
+website = "http://www.ucwv.edu"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free access to the Microsoft Office 365 suite for students."
+who = "University of Charleston students."
+how = "Access through your University of Charleston student account."
+source = "https://www.ucwv.edu/uc-life/technology-services/"
+checked = 2026-12-31
+found_by = "script"

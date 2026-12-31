@@ -1,0 +1,14 @@
+name = "McKendree University"
+country = "US"
+website = "https://www.mckendree.edu/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office suite (Word, Excel, PowerPoint, OneNote) downloadable on up to 5 devices, plus 50 GB email."
+who = "McKendree University students and employees"
+how = "Sign in to your McKendree Office 365 account to download."
+limits = "Up to 5 devices; valid while enrolled/employed; Microsoft Access not included."
+source = "https://www.mckendree.edu/offices/it/Office365.php"
+checked = 2026-12-31
+found_by = "script"

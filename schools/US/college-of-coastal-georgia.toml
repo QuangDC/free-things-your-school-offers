@@ -1,0 +1,45 @@
+name = "College of Coastal Georgia"
+country = "US"
+website = "http://www.ccga.edu"
+
+[[offers]]
+name = "Campus gym"
+category = "other"
+summary = "Access to The Helm/Boom Rec Room with cardio machines, strength equipment, and free weights."
+who = "All College of Coastal Georgia students with a valid College ID."
+how = "Present a valid College ID and sign an annual liability waiver."
+limits = "Annual waiver required; closed on holidays and scheduled breaks (modified hours some breaks)."
+source = "https://www.ccga.edu/campuslife/rec/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Group fitness classes"
+category = "other"
+summary = "Instructor-led group fitness classes including Tabata, yoga, and body sculpting in the Fitness Center."
+who = "College of Coastal Georgia students with a valid CCGA ID (MAC Card)."
+how = "Present a valid CCGA ID and sign a liability waiver when signing in."
+limits = "Liability waiver required."
+source = "https://www.ccga.edu/campuslife/rec/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Teletherapy (Uwill)"
+category = "health"
+summary = "Immediate teletherapy with licensed counselors and on-demand wellness programming (yoga, meditation, mindfulness) via Uwill."
+who = "College of Coastal Georgia students."
+how = "Schedule through Uwill online or call 912-280-7800 (option 2), available 24/7/365."
+source = "https://www.ccga.edu/student-success-resources/office-of-student-well-being-and-support/counseling/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Student Health Center"
+category = "health"
+summary = "In-person and telemedicine care by a licensed Nurse Practitioner for common illnesses and minor injuries."
+who = "College of Coastal Georgia students."
+how = "Schedule through the MyCCGA Student Portal or walk in when available; Campus Center, 2nd floor."
+source = "https://www.ccga.edu/campuslife/studentlife/mariner-parents-family/"
+checked = 2026-12-31
+found_by = "script"

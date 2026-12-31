@@ -1,0 +1,13 @@
+name = "Concordia University Irvine"
+country = "US"
+website = "http://www.cui.edu"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft 365 Education account including Word, PowerPoint, and Excel for students."
+who = "Concordia University Irvine students."
+how = "Sign up on the Microsoft Office 365 Education site using your @eagles.cui.edu email."
+source = "https://www.cui.edu/about/offices/information-technology-services/"
+checked = 2026-12-31
+found_by = "script"

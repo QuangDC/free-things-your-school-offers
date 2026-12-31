@@ -1,0 +1,13 @@
+name = "New Brunswick Community College"
+country = "CA"
+website = "http://www.nbcc.ca/"
+
+[[offers]]
+name = "Read&Write"
+category = "software"
+summary = "Reading and writing support software for personal devices (Windows, Mac, Chrome)."
+who = "All NBCC students"
+how = "Download from Read&Write Student Resources (Everway Academy) and sign in with your MYNBCC email via Microsoft."
+source = "https://nbcc.ca/it-services/software"
+checked = 2026-12-31
+found_by = "script"

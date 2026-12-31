@@ -1,0 +1,13 @@
+name = "City Vision University"
+country = "US"
+website = "http://www.cityvision.edu"
+
+[[offers]]
+name = "Gale OneFile databases (LIRN)"
+category = "library"
+summary = "Subscription library databases via LIRN, including Gale OneFile collections across business, health, CS, criminal justice, and news."
+who = "City Vision University students"
+how = "Get the username and password on the library page and log in via the graduate or undergraduate portal."
+source = "https://www.cityvision.edu/library/"
+checked = 2026-12-31
+found_by = "script"

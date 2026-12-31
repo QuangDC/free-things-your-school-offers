@@ -1,0 +1,24 @@
+name = "Université Sainte-Anne"
+country = "CA"
+website = "https://www.usainteanne.ca/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free access to Microsoft Office 365 tools."
+who = "Students enrolled in university or college programs"
+how = "Follow the Office 365 link on the rentrée page."
+source = "https://www.usainteanne.ca/etudiants/rentree"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling (Services en bien-être)"
+category = "health"
+summary = "Confidential wellbeing counselling for grief, adjustment difficulties, and referrals to mental health services."
+who = "Students"
+how = "Visit the office at Pointe-de-l'Église campus or book an appointment; submit consent form first."
+limits = "Pointe-de-l'Église campus; appointments 9:00-17:00."
+source = "https://www.usainteanne.ca/etudiants/conseils-en-bien-etre"
+checked = 2026-12-31
+found_by = "script"

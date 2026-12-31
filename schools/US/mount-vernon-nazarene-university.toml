@@ -1,0 +1,45 @@
+name = "Mount Vernon Nazarene University"
+country = "US"
+website = "https://www.mvnu.edu/"
+
+[[offers]]
+name = "Outdoor equipment rentals"
+category = "hardware"
+summary = "Checkout sporting and outdoor equipment such as kayaks, bikes, and hammocks from the REC."
+who = "MVNU students"
+how = "Visit the Recreational Equipment Center on the first floor of Hyson Campus Center."
+source = "https://mvnu.edu/life-at-mvnu/campus-life/rec-equipement-rentals/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Intramural sports"
+category = "health"
+summary = "Free campus intramural athletic competitions."
+who = "MVNU students"
+how = "Sign up through Campus Life / intramurals."
+source = "https://mvnu.edu/life-at-mvnu/campus-life/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "No-cost Christian counselling services at the MVNU Counseling Center."
+who = "All full-time traditional MVNU students"
+how = "Complete the online intake forms via the Counseling Center page."
+limits = "Full-time traditional students only."
+source = "https://mvnu.edu/life-at-mvnu/campus-life/campus-services/counseling-center/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office included free with your student Microsoft Office 365 email account."
+who = "Currently attending students"
+how = "Access through your MVNU Microsoft Office 365 account."
+limits = "Valid while currently attending."
+source = "https://mvnu.edu/life-at-mvnu/campus-life/campus-services/information-technology-services/"
+checked = 2026-12-31
+found_by = "script"

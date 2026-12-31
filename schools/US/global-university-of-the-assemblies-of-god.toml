@@ -1,0 +1,14 @@
+name = "Global University of the Assemblies of God"
+country = "US"
+website = "https://globaluniversity.edu/"
+
+[[offers]]
+name = "Copying and scanning"
+category = "printing"
+summary = "Library photocopier and scanner available for small amounts of print materials at no charge."
+who = "Students / library users"
+how = "Ask a library staff member to use the copier/scanner."
+limits = "Small amounts of print materials only."
+source = "https://libguides.globaluniversity.edu/c.php?g=1563748&p=11736831"
+checked = 2026-12-31
+found_by = "script"

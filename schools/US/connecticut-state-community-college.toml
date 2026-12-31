@@ -1,0 +1,25 @@
+name = "Connecticut State Community College"
+country = "US"
+website = "https://ctstate.edu/locations/naugatuck-valley"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential short-term in-person counseling, crisis support, wellness training, and mental health screenings."
+who = "All currently enrolled CT State students (ages 16-18 need parental consent)"
+how = "Contact CT State Mental Health Counseling and Wellness Services."
+limits = "Seven individual in-person sessions per semester; must be enrolled in current term."
+source = "https://ctstate.edu/for-you/current-students"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "TimelyCare"
+category = "health"
+summary = "24/7 virtual medical and mental health care via phone or video, including unlimited scheduled counseling and Crisis Now."
+who = "Enrolled Connecticut State Community Colleges students"
+how = "Download the TimelyCare app or sign up online; Crisis Now hotline: 860-743-1477."
+limits = "Scheduled counseling available in the US; TalkNow available in most countries."
+source = "https://ctstate.edu/life-at-ct-state/wellness/timelycare"
+checked = 2026-12-31
+found_by = "script"

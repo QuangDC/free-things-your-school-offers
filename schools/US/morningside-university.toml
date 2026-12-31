@@ -1,0 +1,13 @@
+name = "Morningside University"
+country = "US"
+website = "https://www.morningside.edu/"
+
+[[offers]]
+name = "Interlibrary Loan"
+category = "library"
+summary = "Borrow books, DVDs, CDs, articles, and other materials not held locally from other libraries."
+who = "Library users / students"
+how = "Request items through the library's Interlibrary Loan service."
+source = "https://library.morningside.edu"
+checked = 2026-12-31
+found_by = "script"

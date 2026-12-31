@@ -1,0 +1,13 @@
+name = "Fashion Institute of Technology"
+country = "US"
+website = "https://fitnyc.edu"
+
+[[offers]]
+name = "Camera and media equipment loans"
+category = "hardware"
+summary = "Checkout of digital cameras, media card readers, and film/negative/slide scanning accessories."
+who = "FIT students, faculty, and staff"
+how = "Check out at the 5th Floor Library Services Desk."
+source = "https://www.fitnyc.edu/academics/library/technology/"
+checked = 2026-12-31
+found_by = "script"

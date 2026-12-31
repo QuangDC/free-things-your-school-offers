@@ -1,0 +1,13 @@
+name = "Howard Payne University"
+country = "US"
+website = "http://www.hputx.edu"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office available free of charge via the Microsoft Student Advantage program."
+who = "All enrolled HPU students"
+how = "Claim your HPU account and check myGateway for download details."
+source = "https://www.hputx.edu/university-services/information-technology-services/student-resources/"
+checked = 2026-12-31
+found_by = "script"

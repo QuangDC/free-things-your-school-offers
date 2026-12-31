@@ -1,0 +1,14 @@
+name = "Flagler College – Tallahassee Campus"
+country = "US"
+website = "http://www.flagler.edu"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office Online suite, desktop Office suite downloads, and mobile apps for students."
+who = "Flagler College students."
+how = "Sign in with your Flagler College email address and password via the Office 365 link."
+limits = "Desktop install on up to 5 PC or Mac computers; mobile apps on up to 5 phones."
+source = "https://www.flagler.edu/about/office-services/institutional-technology/institutional-technology/educational-discounts"
+checked = 2026-12-31
+found_by = "script"

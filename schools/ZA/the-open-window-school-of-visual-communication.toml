@@ -1,0 +1,14 @@
+name = "The Open Window School Of Visual Communication"
+country = "ZA"
+website = "http://www.openwindow.co.za/"
+
+[[offers]]
+name = "Interlibrary loan"
+category = "library"
+summary = "Access to South Africa's Inter-Library Loans (ILL) system through the Open Window Library."
+who = "Open Window honours students only."
+how = "Ask the OW Librarian for assistance."
+limits = "Honours students only."
+source = "https://www.openwindow.co.za/library/"
+checked = 2026-12-31
+found_by = "script"

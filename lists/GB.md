@@ -1,60 +1,123 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # United Kingdom
 
-**367 offers · 94 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**514 offers · 166 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
 - **[Abertay University Dundee](GB/abertay-university-dundee.md)** · 5 offers, 1 software and subscriptions
 - **[Anglia Ruskin University](GB/anglia-ruskin-university.md)** · 3 offers, 2 software and subscriptions
+- **[Arden University](GB/arden-university.md)** · 4 offers, 1 software and subscriptions
+- **[Arts University Plymouth](GB/arts-university-plymouth.md)** · 3 offers
 - **[Bangor University](GB/bangor-university.md)** · 2 offers, 1 software and subscriptions
+- **[Barnsley College](GB/barnsley-college.md)** · 1 offer
+- **[Bath College](GB/bath-college.md)** · 2 offers
+- **[Bedford College](GB/bedford-college.md)** · 1 offer
 - **[Birkbeck, University of London](GB/birkbeck-university-of-london.md)** · 4 offers, 3 software and subscriptions
 - **[Birmingham City University](GB/birmingham-city-university.md)** · 4 offers, 1 software and subscriptions
+- **[Bishop Burton College](GB/bishop-burton-college.md)** · 2 offers
+- **[Bolton College](GB/bolton-college.md)** · 1 offer
+- **[Bournemouth and Poole College](GB/bournemouth-and-poole-college.md)** · 1 offer
+- **[Brockenhurst College](GB/brockenhurst-college.md)** · 1 offer
+- **[Buckinghamshire College Group](GB/buckinghamshire-college-group.md)** · 2 offers
+- **[Bury College](GB/bury-college.md)** · 2 offers
 - **[Canterbury Christ Church University](GB/canterbury-christ-church-university.md)** · 2 offers
+- **[Capital City College Group](GB/capital-city-college-group.md)** · 3 offers
+- **[Cardiff Metropolitan University](GB/cardiff-metropolitan-university.md)** · 2 offers, 1 software and subscriptions
+- **[Carshalton College](GB/carshalton-college.md)** · 3 offers
+- **[City College Norwich](GB/city-college-norwich.md)** · 1 offer
+- **[City College Peterborough](GB/city-college-peterborough.md)** · 1 offer
+- **[City of Wolverhampton College](GB/city-of-wolverhampton-college.md)** · 1 offer
+- **[Coleg Cambria](GB/coleg-cambria.md)** · 1 offer
+- **[College of North West London](GB/college-of-north-west-london.md)** · 4 offers, 1 software and subscriptions
+- **[College of West Anglia](GB/college-of-west-anglia.md)** · 3 offers
 - **[Coventry University](GB/coventry-university.md)** · 3 offers, 2 software and subscriptions
+- **[Croydon College](GB/croydon-college.md)** · 1 offer
 - **[De Montfort University](GB/de-montfort-university.md)** · 4 offers, 2 software and subscriptions
+- **[Doncaster College](GB/doncaster-college.md)** · 2 offers
+- **[Dudley College of Technology](GB/dudley-college-of-technology.md)** · 1 offer
 - **[Edge Hill University](GB/edge-hill-university.md)** · 7 offers, 1 software and subscriptions
 - **[Edinburgh Napier University](GB/edinburgh-napier-university.md)** · 4 offers, 3 software and subscriptions
 - **[Falmouth University](GB/falmouth-university.md)** · 2 offers, 1 software and subscriptions
 - **[Futureworks](GB/futureworks.md)** · 2 offers, 1 software and subscriptions
 - **[Goldsmiths, University of London](GB/goldsmiths-university-of-london.md)** · 8 offers, 5 software and subscriptions
+- **[Harlow College](GB/harlow-college.md)** · 1 offer
+- **[Harper Adams University](GB/harper-adams-university.md)** · 1 offer
+- **[Hartpury University and College](GB/hartpury-university-and-college.md)** · 2 offers
 - **[Heriot-Watt University](GB/heriot-watt-university.md)** · 2 offers, 1 software and subscriptions
+- **[HSDC](GB/hsdc.md)** · 1 offer
 - **[Imperial College London](GB/imperial-college-london.md)** · 4 offers, 2 software and subscriptions
 - **[Keele University](GB/keele-university.md)** · 3 offers, 1 software and subscriptions
 - **[King's College London](GB/king-s-college-london.md)** · 4 offers, 2 software and subscriptions
+- **[Kirklees College](GB/kirklees-college.md)** · 3 offers
 - **[Lancaster University](GB/lancaster-university.md)** · 2 offers, 1 software and subscriptions
 - **[Leeds Beckett University](GB/leeds-beckett-university.md)** · 2 offers, 1 software and subscriptions
 - **[Leeds Trinity University](GB/leeds-trinity-university.md)** · 6 offers, 4 software and subscriptions
+- **[Leicester College](GB/leicester-college.md)** · 5 offers
+- **[Lincoln Bishop University](GB/lincoln-bishop-university.md)** · 3 offers, 2 software and subscriptions
 - **[Liverpool Hope University](GB/liverpool-hope-university.md)** · 3 offers, 2 software and subscriptions
+- **[Liverpool Institute for Performing Arts](GB/liverpool-institute-for-performing-arts.md)** · 2 offers
 - **[Liverpool John Moores University](GB/liverpool-john-moores-university.md)** · 5 offers, 3 software and subscriptions
+- **[London College of Contemporary Arts (LCCA)](GB/london-college-of-contemporary-arts-lcca.md)** · 1 offer
 - **[London Metropolitan University](GB/london-metropolitan-university.md)** · 6 offers, 6 software and subscriptions
+- **[Loughborough College](GB/loughborough-college.md)** · 1 offer
 - **[Loughborough University](GB/loughborough-university.md)** · 4 offers, 3 software and subscriptions
+- **[Macclesfield College](GB/macclesfield-college.md)** · 1 offer
 - **[Manchester Metropolitan University](GB/manchester-metropolitan-university.md)** · 5 offers, 4 software and subscriptions
 - **[Middlesex University - London](GB/middlesex-university-london.md)** · 5 offers
+- **[Myerscough College](GB/myerscough-college.md)** · 2 offers
+- **[Neath Port Talbot College](GB/neath-port-talbot-college.md)** · 1 offer
+- **[Nelson and Colne College](GB/nelson-and-colne-college.md)** · 2 offers, 1 software and subscriptions
 - **[Newcastle College](GB/newcastle-college.md)** · 1 offer
 - **[Newcastle University](GB/newcastle-university.md)** · 16 offers, 16 software and subscriptions
+- **[Northampton College](GB/northampton-college.md)** · 2 offers
+- **[Northern Regional College](GB/northern-regional-college.md)** · 2 offers
 - **[Northumbria University](GB/northumbria-university.md)** · 4 offers, 3 software and subscriptions
+- **[Oaklands College](GB/oaklands-college.md)** · 2 offers
 - **[Oxford Brookes University](GB/oxford-brookes-university.md)** · 1 offer
+- **[Plymouth Marjon University](GB/plymouth-marjon-university.md)** · 1 offer
+- **[Queen Alexandra College](GB/queen-alexandra-college.md)** · 1 offer
+- **[Queen Margaret University](GB/queen-margaret-university.md)** · 1 offer, 1 software and subscriptions
 - **[Queen Mary University of London](GB/queen-mary-university-of-london.md)** · 3 offers, 1 software and subscriptions
+- **[Ravensbourne University London](GB/ravensbourne-university-london.md)** · 1 offer
 - **[Richmond University - The American International University in London](GB/richmond-university-the-american-international-university-in-london.md)** · 2 offers, 1 software and subscriptions
+- **[Richmond upon Thames College](GB/richmond-upon-thames-college.md)** · 1 offer
 - **[Roehampton University of Surrey](GB/roehampton-university-of-surrey.md)** · 4 offers, 3 software and subscriptions
+- **[Rose Bruford College](GB/rose-bruford-college.md)** · 1 offer
+- **[Royal Agricultural University](GB/royal-agricultural-university.md)** · 3 offers, 1 software and subscriptions
 - **[Royal College of Art](GB/royal-college-of-art.md)** · 5 offers, 1 software and subscriptions
 - **[Royal College of Music, University of London](GB/royal-college-of-music-university-of-london.md)** · 2 offers, 2 software and subscriptions
 - **[Royal Holloway and Bedford New College](GB/royal-holloway-and-bedford-new-college.md)** · 3 offers, 1 software and subscriptions
+- **[Royal Northern College of Music](GB/royal-northern-college-of-music.md)** · 3 offers, 1 software and subscriptions
 - **[Runshaw College](GB/runshaw-college.md)** · 1 offer
 - **[Scotland's Rural College (SRUC)](GB/scotland-s-rural-college-sruc.md)** · 8 offers, 6 software and subscriptions
 - **[Sheffield Hallam University](GB/sheffield-hallam-university.md)** · 5 offers, 3 software and subscriptions
+- **[Solihull College](GB/solihull-college.md)** · 3 offers
+- **[South Devon College](GB/south-devon-college.md)** · 2 offers, 1 software and subscriptions
+- **[South Gloucestershire and Stroud College](GB/south-gloucestershire-and-stroud-college.md)** · 4 offers, 1 software and subscriptions
+- **[South Staffordshire College](GB/south-staffordshire-college.md)** · 2 offers, 1 software and subscriptions
+- **[South West College](GB/south-west-college.md)** · 3 offers
 - **[Southampton Solent University](GB/southampton-solent-university.md)** · 2 offers
+- **[Southern Regional College](GB/southern-regional-college.md)** · 2 offers
+- **[Southport College](GB/southport-college.md)** · 4 offers
+- **[St Helens College](GB/st-helens-college.md)** · 2 offers
 - **[St Mary's University](GB/st-mary-s-university.md)** · 4 offers, 2 software and subscriptions
+- **[Stanmore College](GB/stanmore-college.md)** · 1 offer
 - **[Swansea University](GB/swansea-university.md)** · 10 offers, 8 software and subscriptions
 - **[Teesside University](GB/teesside-university.md)** · 5 offers, 1 software and subscriptions
+- **[The City of Liverpool College](GB/the-city-of-liverpool-college.md)** · 1 offer
 - **[The Glasgow School of Art](GB/the-glasgow-school-of-art.md)** · 2 offers
 - **[The London School of Economics and Political Science](GB/the-london-school-of-economics-and-political-science.md)** · 1 offer
+- **[The Manchester College](GB/the-manchester-college.md)** · 2 offers, 1 software and subscriptions
 - **[The Robert Gordon University](GB/the-robert-gordon-university.md)** · 2 offers
+- **[The Sixth Form College, Solihull](GB/the-sixth-form-college-solihull.md)** · 3 offers
 - **[The University of Sunderland](GB/the-university-of-sunderland.md)** · 3 offers
+- **[UK Management College](GB/uk-management-college.md)** · 1 offer, 1 software and subscriptions
 - **[Ulster University](GB/ulster-university.md)** · 2 offers
+- **[University for the Creative Arts](GB/university-for-the-creative-arts.md)** · 2 offers, 1 software and subscriptions
 - **[University of Aberdeen](GB/university-of-aberdeen.md)** · 4 offers, 1 software and subscriptions
 - **[University of Bath](GB/university-of-bath.md)** · 7 offers, 6 software and subscriptions
+- **[University of Birmingham](GB/university-of-birmingham.md)** · 4 offers
 - **[University of Bolton](GB/university-of-bolton.md)** · 2 offers
 - **[University of Brighton](GB/university-of-brighton.md)** · 1 offer, 1 software and subscriptions
 - **[University of Bristol](GB/university-of-bristol.md)** · 4 offers, 3 software and subscriptions
@@ -70,6 +133,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[University of Hull](GB/university-of-hull.md)** · 3 offers, 1 software and subscriptions
 - **[University of Kent](GB/university-of-kent.md)** · 3 offers, 3 software and subscriptions
 - **[University of Lancashire](GB/university-of-lancashire.md)** · 3 offers, 2 software and subscriptions
+- **[University of Law](GB/university-of-law.md)** · 1 offer
 - **[University of Leeds](GB/university-of-leeds.md)** · 3 offers, 2 software and subscriptions
 - **[University of Lincoln](GB/university-of-lincoln.md)** · 5 offers, 3 software and subscriptions
 - **[University of Liverpool](GB/university-of-liverpool.md)** · 6 offers, 6 software and subscriptions
@@ -89,13 +153,21 @@ Press a school to see what it offers, sorted by field of study.
 - **[University of Suffolk](GB/university-of-suffolk.md)** · 1 offer
 - **[University of Surrey](GB/university-of-surrey.md)** · 2 offers, 1 software and subscriptions
 - **[University of Sussex](GB/university-of-sussex.md)** · 4 offers, 4 software and subscriptions
+- **[University of the Highlands and Islands](GB/university-of-the-highlands-and-islands.md)** · 6 offers, 6 software and subscriptions
 - **[University of the West of England, Bristol](GB/university-of-the-west-of-england-bristol.md)** · 5 offers, 3 software and subscriptions
+- **[University of the West of Scotland](GB/university-of-the-west-of-scotland.md)** · 4 offers, 2 software and subscriptions
 - **[University of Wales Trinity Saint David](GB/university-of-wales-trinity-saint-david.md)** · 1 offer, 1 software and subscriptions
 - **[University of Warwick](GB/university-of-warwick.md)** · 3 offers, 2 software and subscriptions
 - **[University of Westminster](GB/university-of-westminster.md)** · 7 offers, 5 software and subscriptions
+- **[University of Winchester](GB/university-of-winchester.md)** · 3 offers
 - **[University of Wolverhampton](GB/university-of-wolverhampton.md)** · 3 offers, 2 software and subscriptions
 - **[University of Worcester](GB/university-of-worcester.md)** · 1 offer
 - **[University of York](GB/university-of-york.md)** · 5 offers, 2 software and subscriptions
 - **[Wakefield College](GB/wakefield-college.md)** · 1 offer
+- **[West College Scotland](GB/west-college-scotland.md)** · 4 offers
 - **[West Herts College](GB/west-herts-college.md)** · 1 offer
+- **[Weston College](GB/weston-college.md)** · 1 offer
+- **[Wrexham University](GB/wrexham-university.md)** · 1 offer
+- **[Yeovil College](GB/yeovil-college.md)** · 2 offers
+- **[York College](GB/york-college.md)** · 2 offers
 - **[York St John University](GB/york-st-john-university.md)** · 1 offer

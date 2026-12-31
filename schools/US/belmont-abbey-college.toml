@@ -1,0 +1,14 @@
+name = "Belmont Abbey College"
+country = "US"
+website = "https://belmontabbeycollege.edu/"
+
+[[offers]]
+name = "Health and counselling services"
+category = "health"
+summary = "Confidential physical health and mental health counselling services at the campus Wellness Center."
+who = "Belmont Abbey College students"
+how = "Visit or call the Wellness Center at the rear lower level of Donoghue Theatre."
+limits = "Insurance is required for students overall, but not needed to be seen at the Wellness Center."
+source = "https://belmontabbeycollege.edu/campus-life/wellness-center/"
+checked = 2026-12-31
+found_by = "script"

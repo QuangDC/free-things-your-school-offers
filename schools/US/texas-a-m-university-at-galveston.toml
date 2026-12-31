@@ -1,0 +1,14 @@
+name = "Texas A&M University at Galveston"
+country = "US"
+website = "https://www.tamug.edu/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Voluntary, confidential personal counselling from licensed counselors at the Office of Student Counseling."
+who = "Undergraduate and graduate Texas A&M University at Galveston students"
+how = "Contact the Office of Student Counseling at (409) 740-4736, Building 3030 Suite 104."
+limits = "Funded by the mandatory Student Service fee; no additional fee."
+source = "https://www.tamug.edu/counsel/index.html"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,14 @@
+name = "Boston Baptist College"
+country = "US"
+website = "http://boston.edu"
+
+[[offers]]
+name = "Printing"
+category = "printing"
+summary = "Black and white printing on library printers using college email credentials."
+who = "All students"
+how = "Log in to library computers with your college email username and password."
+limits = "Black and white only; color printing on the library copier requires a small fee."
+source = "https://www.boston.edu/library/guidelinesandoperations"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,13 @@
+name = "University of The Bahamas"
+country = "BS"
+website = "https://www.ub.edu.bs/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential individual and other forms of therapy with master's-level or higher counsellors."
+who = "Students"
+how = "Schedule an appointment with the Counselling and Health Services Department."
+source = "https://www.ub.edu.bs/student-life/counselling-services/"
+checked = 2026-12-31
+found_by = "script"

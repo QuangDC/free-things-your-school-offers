@@ -1,0 +1,66 @@
+name = "University of Rio Grande and Rio Grande Community College"
+country = "US"
+website = "https://www.rio.edu/"
+
+[[offers]]
+name = "Printing"
+category = "printing"
+summary = "Semester allowance of free student printing at Davis Library."
+who = "All students"
+how = "Print at Davis Library; contact CC&N for additional options."
+limits = "200 free prints per semester."
+source = "https://www.rio.edu/about-rio/offices-departments/campus-computing-networking"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft 365 apps including Outlook, Teams, Word, Excel, PowerPoint, OneDrive, SharePoint, and Forms."
+who = "All current students, faculty, and staff"
+how = "Log into your Rio email, then go to Apps -> Install Microsoft 365."
+source = "https://www.rio.edu/about-rio/offices-departments/campus-computing-networking"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Health clinic"
+category = "health"
+summary = "Nurse-directed clinic offering first aid, minor illness care, BP checks, urinalysis, TB testing, free OTC meds, and nebulizer treatments."
+who = "Students"
+how = "Visit Rio Health Services in the Rhodes Center."
+limits = "Student must supply serum for allergy shots."
+source = "https://www.rio.edu/campus-life/health-services"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "HIV and STI testing"
+category = "health"
+summary = "Monthly on-campus reproductive health exams and confidential HIV/STI testing by Gallia County Health Department."
+who = "Students"
+how = "Attend monthly campus clinics (no appointment required; dates announced via campus email)."
+limits = "Once a month."
+source = "https://www.rio.edu/campus-life/health-services"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Food pantry"
+category = "food"
+summary = "Grab and Go pantry providing food items and personal hygiene products for students facing food insecurity."
+who = "Students experiencing food insecurity or missed meals"
+how = "Check in anonymously via the QR code with student ID and dorm/commuter status."
+source = "https://www.rio.edu/campus-life/redzone/grab-and-go"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Career closet"
+category = "career"
+summary = "Professional attire for job interviews, presentations, or internships via the Dress for Success Program."
+who = "Students"
+how = "Visit Rio's Grab and Go and check in anonymously via QR code."
+source = "https://www.rio.edu/campus-life/redzone/grab-and-go"
+checked = 2026-12-31
+found_by = "script"

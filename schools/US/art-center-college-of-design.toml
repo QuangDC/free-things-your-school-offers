@@ -1,0 +1,24 @@
+name = "Art Center College of Design"
+country = "US"
+website = "http://www.artcenter.edu"
+
+[[offers]]
+name = "ArtCenter Shuttle"
+category = "transport"
+summary = "Campus shuttle connecting ArtCenter campus locations with Metro A Line stations (Memorial Park, Del Mar, Fillmore)."
+who = "Students, faculty, and staff"
+how = "Show your ArtCenter ID to board."
+limits = "Mon-Fri 7:00 a.m. to 11:30 p.m.; Sat 7:15 a.m. to 8:45 p.m."
+source = "https://www.artcenter.edu/student-life/living-in-los-angeles/transportation.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Uwill"
+category = "health"
+summary = "Immediate teletherapy, direct crisis connection, and wellness programming online."
+who = "Students"
+how = "Access through ArtCenter's UWill partner online platform."
+source = "https://www.artcenter.edu/student-life/student-experience/counseling-and-wellness.html"
+checked = 2026-12-31
+found_by = "script"

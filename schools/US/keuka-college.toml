@@ -1,0 +1,35 @@
+name = "Keuka College"
+country = "US"
+website = "https://www.keuka.edu/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Brief solution-focused individual therapy in-person or via teletherapy for anxiety, depression, stress, grief, and relationships."
+who = "Students enrolled at Keuka College"
+how = "Log in to the Student Health Portal and click Appointments."
+limits = "Ongoing counseling beyond scope is referred to local providers."
+source = "https://www.keuka.edu/life-at-kc/health-counseling-center"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Prescription delivery"
+category = "health"
+summary = "Campus delivery of prescriptions and over-the-counter medications from partnering Penn Yan pharmacies."
+who = "Students"
+how = "Have Keuka Health Services call prescriptions in to participating Penn Yan pharmacies."
+limits = "Medical appointments themselves are billed to insurance."
+source = "https://www.keuka.edu/life-at-kc/health-counseling-center"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Interlibrary Loan"
+category = "library"
+summary = "Request articles, books, and book chapters not held by Lightner Library."
+who = "Currently enrolled students, faculty, and staff"
+how = "Create an account on ILLiad and submit requests."
+source = "https://libguides.keuka.edu/interlibraryloan"
+checked = 2026-12-31
+found_by = "script"

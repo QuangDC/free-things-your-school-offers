@@ -1,0 +1,14 @@
+name = "American College of Healthcare Sciences"
+country = "US"
+website = "http://www.achs.edu/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free license to the online-only version of Microsoft Office via office365.com."
+who = "All ACHS students"
+how = "Sign in at office365.com with your ACHS credentials."
+limits = "Online-only version; desktop apps require a separate account or purchase."
+source = "https://faq.achs.edu/knowledge/do-students-get-microsoft-office"
+checked = 2026-12-31
+found_by = "script"

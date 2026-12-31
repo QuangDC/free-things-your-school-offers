@@ -1,0 +1,13 @@
+name = "University of Hyderabad"
+country = "IN"
+website = "http://www.uohyd.ac.in"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Psychological counselling for personal, academic, emotional, and career-related concerns at the Health Centre."
+who = "Registered University of Hyderabad students and employees"
+how = "Visit the Health Centre counselling service."
+source = "https://www.uohyd.ac.in:443/services/health-centre"
+checked = 2026-12-31
+found_by = "script"

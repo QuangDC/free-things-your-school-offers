@@ -1,0 +1,24 @@
+name = "Point University"
+country = "US"
+website = "https://point.edu/"
+
+[[offers]]
+name = "UWill telehealth and crisis counselling"
+category = "health"
+summary = "Unlimited visits with doctors and therapists plus on-demand crisis counselling through UWill."
+who = "Traditional students, student-athletes, and online students"
+how = "Access through Point University's partnership with UWill."
+limits = "Online students get therapists and crisis counselling only (no doctor visits)."
+source = "https://point.edu/student-experience/campus-life/health-services/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free confidential counselling offered to every student."
+who = "Every Point University student"
+how = "Email counseling@point.edu to get connected."
+source = "https://point.edu/student-experience/"
+checked = 2026-12-31
+found_by = "script"

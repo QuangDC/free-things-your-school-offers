@@ -1,0 +1,35 @@
+name = "Northwestern Oklahoma State University"
+country = "US"
+website = "https://www.nwosu.edu/"
+
+[[offers]]
+name = "Telehealth (TimelyCare)"
+category = "health"
+summary = "24/7 virtual medical and emotional support (TalkNow, Medical Now, scheduled visits, health coaching, peer community) across the U.S."
+who = "All Northwestern Oklahoma State University students."
+how = "Register at Timelycare.com/nwosu or via the TimelyCare app using your NWOSU email."
+limits = "Available from anywhere in the United States."
+source = "https://www.nwosu.edu/student-services/counseling/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Campus counseling services offering short-term counseling and referrals across Alva, Enid, and Woodward campuses."
+who = "All enrolled Northwestern Oklahoma State University students."
+how = "Request an appointment online on the Counseling Services page or call (580) 327-8547."
+limits = "Average of four to six counseling sessions per semester."
+source = "https://www.nwosu.edu/student-services/counseling/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Printing"
+category = "printing"
+summary = "Free printing through Library Services at all three NWOSU campuses (including printing from personal devices at Alva)."
+who = "All NWOSU students, staff, and faculty."
+how = "Print from library computers; ask at the front desk at Alva to print from your own device."
+source = "https://library.nwosu.edu/about/services/computers"
+checked = 2026-12-31
+found_by = "script"

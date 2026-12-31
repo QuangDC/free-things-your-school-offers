@@ -1,0 +1,13 @@
+name = "Université de Hearst"
+country = "CA"
+website = "https://uhearst.ca/"
+
+[[offers]]
+name = "Google Workspace (suite Google)"
+category = "software"
+summary = "Full access to Google Workspace apps including Gmail, Drive, Docs, Sheets, Slides, and Forms."
+who = "Université de Hearst students"
+how = "Log in with your @uhearst.ca university email address."
+source = "https://uhearst.ca/etudiantes-et-etudiants/soutien-technique/"
+checked = 2026-12-31
+found_by = "script"

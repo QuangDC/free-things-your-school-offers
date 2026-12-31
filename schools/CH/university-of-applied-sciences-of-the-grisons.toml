@@ -1,0 +1,14 @@
+name = "University of Applied Sciences of the Grisons"
+country = "CH"
+website = "https://www.fhgr.ch"
+
+[[offers]]
+name = "Student workshops (Workshops)"
+category = "learning"
+summary = "Workshops on personal development, effective learning, and career entry."
+who = "FH Graubünden students"
+how = "Register via Moodle."
+limits = "Registration is usually required and binding; limited number of spots."
+source = "https://www.fhgr.ch/studium/student-services/"
+checked = 2026-12-31
+found_by = "script"

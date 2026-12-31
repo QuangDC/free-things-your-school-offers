@@ -1,0 +1,25 @@
+name = "Dean College"
+country = "US"
+website = "https://www.dean.edu/"
+
+[[offers]]
+name = "Campus health care"
+category = "health"
+summary = "Walk-in routine medical care including diagnosis and treatment of illnesses and injuries, reproductive exams, and gynecological care."
+who = "Full-time enrolled Dean College students"
+how = "Visit Health Services in Chapman House on a walk-in basis."
+limits = "Outside lab, X-ray, or specialty services may be billed to you or your insurance."
+source = "https://www.dean.edu/student-life/health-counseling-services/health-services/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Local shuttle (GATRA GO UNITED)"
+category = "transport"
+summary = "Free ride-share style shuttle service to local retail stores, restaurants, and movie theaters across five towns including Wrentham Outlets and Patriot Place."
+who = "Dean College students"
+how = "Download the GATRA GO UNITED app to request a ride."
+limits = "Maximum of 3 people per trip; five-town service area."
+source = "https://www.dean.edu/student-life/student-transportation/"
+checked = 2026-12-31
+found_by = "script"

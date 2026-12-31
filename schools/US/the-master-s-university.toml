@@ -1,0 +1,14 @@
+name = "The Master's University"
+country = "US"
+website = "https://www.masters.edu/"
+
+[[offers]]
+name = "Campus gym"
+category = "health"
+summary = "Equipped Fitness Center with cardio machines, free weights, strength machines, TVs, and storage cubbies."
+who = "The Master's University students"
+how = "Visit the campus Fitness Center."
+limits = "Open every day."
+source = "https://www.masters.edu/life-at-tmu/campus-life/"
+checked = 2026-12-31
+found_by = "script"

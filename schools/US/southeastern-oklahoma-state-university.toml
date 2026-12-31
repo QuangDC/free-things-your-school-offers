@@ -1,0 +1,13 @@
+name = "Southeastern Oklahoma State University"
+country = "US"
+website = "http://www.se.edu"
+
+[[offers]]
+name = "Interlibrary loan"
+category = "library"
+summary = "Borrow books and journal articles from libraries worldwide through the OCLC Interlibrary Loan network."
+who = "Southeastern Oklahoma State University students"
+how = "Submit an online ILL request form, visit the library, or email drainbolt@se.edu."
+source = "https://www.se.edu/library/library-faqs/"
+checked = 2026-12-31
+found_by = "script"

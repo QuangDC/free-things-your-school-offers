@@ -1,0 +1,13 @@
+name = "Government Sadiq College Women University"
+country = "PK"
+website = "http://www.gscwu.edu.pk/"
+
+[[offers]]
+name = "Career counselling"
+category = "career"
+summary = "Career counselling, employment/internship support, and soft skills guidance at the Career Counseling Center."
+who = "All enrolled students and graduates"
+how = "Contact the Career Counseling Center at GSCWU Bahawalpur."
+source = "https://www.gscwu.edu.pk/index.php?page=50"
+checked = 2026-12-31
+found_by = "script"

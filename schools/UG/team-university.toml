@@ -1,0 +1,14 @@
+name = "Team University"
+country = "UG"
+website = "http://teamuniversity.ac.ug/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential counselling from a four-person team with guaranteed same-week appointments."
+who = "Students"
+how = "Contact the counselling team on either campus."
+limits = "No waiting list; same-week appointments guaranteed across both campuses."
+source = "http://teamuniversity.ac.ug/student-life"
+checked = 2026-12-31
+found_by = "script"

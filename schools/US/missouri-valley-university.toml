@@ -1,0 +1,55 @@
+name = "Missouri Valley University"
+country = "US"
+website = "http://www.moval.edu"
+
+[[offers]]
+name = "Campus health care"
+category = "health"
+summary = "On-campus assessment and treatment of minor illnesses and injuries with no insurance required."
+who = "Students"
+how = "Visit the Student Health Center in the Malcolm Center for Student Life."
+source = "https://www.moval.edu/health-wellness/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free confidential ~50-minute individual counselling sessions in person or virtually with a licensed professional."
+who = "Students"
+how = "Visit the Counseling Center in the Malcolm Center for Student Life."
+limits = "Weekly or biweekly; long-term/specialized therapy referred out."
+source = "https://www.moval.edu/health-wellness/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Food pantry"
+category = "food"
+summary = "Thor's Pantry provides free food privately to any currently enrolled student."
+who = "All currently enrolled full-time or part-time students"
+how = "Schedule a visit; located behind MacDonald Hall next to Morris Experimental Theater."
+limits = "By appointment (Mon–Fri, 10 a.m.–2 p.m.); emergency after-hours access available."
+source = "https://www.moval.edu/health-wellness/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Academic coaching"
+category = "learning"
+summary = "Free academic coaching and supplemental instruction at the Murrell Library & Academic Support Center."
+who = "Students"
+how = "Visit the Murrell Library & Academic Support Center."
+source = "https://www.moval.edu/student-success/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Interlibrary loan"
+category = "library"
+summary = "Borrow books, articles, and other resources not held in the library from other libraries for free."
+who = "All MVU students, faculty, and staff"
+how = "Submit a request via the library's Interlibrary Loan page."
+source = "https://www.moval.edu/library/interlibrary-loans/"
+checked = 2026-12-31
+found_by = "script"

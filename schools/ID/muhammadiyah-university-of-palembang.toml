@@ -1,0 +1,14 @@
+name = "Muhammadiyah University of Palembang"
+country = "ID"
+website = "https://www.um-palembang.ac.id"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Online Microsoft Office 365 Education apps (Word, Excel, PowerPoint, Outlook, OneNote, Teams) and up to 1 TB OneDrive."
+who = "All active Muhammadiyah University of Palembang students"
+how = "Sign in at office.com using nim@um-palembang.ac.id and your assigned password."
+limits = "Online versions only; desktop installation is not available."
+source = "https://www.um-palembang.ac.id/office365mahasiswa/"
+checked = 2026-12-31
+found_by = "script"

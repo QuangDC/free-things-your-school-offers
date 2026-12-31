@@ -1,0 +1,24 @@
+name = "Northampton College"
+country = "GB"
+website = "http://www.northamptoncollege.ac.uk"
+
+[[offers]]
+name = "Meals"
+category = "food"
+summary = "Free meal from catering outlets at each study site on timetabled study days."
+who = "Students aged under 19 from households receiving Universal Credit"
+how = "Complete the Financial Support application form emailed to you."
+limits = "Timetabled study days only; eligibility based on age and household Universal Credit."
+source = "https://www.northamptoncollege.ac.uk/student-support/bursaries-and-finance"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Campus gym"
+category = "health"
+summary = "Free access to the college gym for students to work out."
+who = "Students"
+how = "Visit the college gym on campus."
+source = "https://www.northamptoncollege.ac.uk/student-life/our-social-scene"
+checked = 2026-12-31
+found_by = "script"

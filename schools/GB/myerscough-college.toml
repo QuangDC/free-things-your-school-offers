@@ -1,0 +1,25 @@
+name = "Myerscough College"
+country = "GB"
+website = "http://www.myerscough.ac.uk"
+
+[[offers]]
+name = "College meals"
+category = "food"
+summary = "Free college lunches for students meeting age and household benefit/income eligibility criteria."
+who = "Students aged 16-18 (or 19-25 with EHC plan) on qualifying benefits."
+how = "Apply through the Bursary Application via the Finance Office (bursary@myerscough.ac.uk)."
+limits = "Must meet age and qualifying benefit/income thresholds."
+source = "https://www.myerscough.ac.uk/students/bursary/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Campus gym"
+category = "other"
+summary = "Complimentary gym membership for residential students living on campus."
+who = "Myerscough College residential students."
+how = "Included with residential accommodation."
+limits = "Residential students."
+source = "https://www.myerscough.ac.uk/students/accommodation/"
+checked = 2026-12-31
+found_by = "script"

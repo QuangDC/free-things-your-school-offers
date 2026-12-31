@@ -1,0 +1,13 @@
+name = "Rose Bruford College"
+country = "GB"
+website = "http://www.bruford.ac.uk/"
+
+[[offers]]
+name = "Counselling and Spectrum Life"
+category = "health"
+summary = "In-house counselling, 24/7 Spectrum Life support, peer mentors, expressive arts, and sexual health advice/nurse visits."
+who = "Students"
+how = "Access through Rose Bruford College Student Life services."
+source = "https://www.bruford.ac.uk/life-at-the-college/student-support/"
+checked = 2026-12-31
+found_by = "script"

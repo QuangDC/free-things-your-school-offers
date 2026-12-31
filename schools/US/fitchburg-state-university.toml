@@ -1,0 +1,25 @@
+name = "Fitchburg State University"
+country = "US"
+website = "https://www.fitchburgstate.edu/"
+
+[[offers]]
+name = "Microsoft Windows upgrades"
+category = "software"
+summary = "Free Microsoft Windows upgrades via OnTheHub."
+who = "Currently enrolled students"
+how = "Visit https://fitchburgstate.onthehub.com and sign in with your Fitchburg State email and password."
+limits = "For personal use only; not for university-owned computers."
+source = "https://www.fitchburgstate.edu/campus-life/campus-services/technology/discounts-software-and-hardware"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Full Microsoft Office 365 ProPlus suite (Word, PowerPoint, Excel, OneNote, Outlook, etc.) for personal devices."
+who = "Current faculty, staff, and students"
+how = "Email helpdesk@fitchburgstate.edu from your university email with subject 'Office 365 ProPlus software request', phone number, and OS."
+limits = "Install on up to 5 personally-owned devices."
+source = "https://www.fitchburgstate.edu/campus-life/campus-services/technology/discounts-software-and-hardware"
+checked = 2026-12-31
+found_by = "script"

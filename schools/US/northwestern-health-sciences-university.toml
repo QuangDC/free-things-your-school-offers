@@ -1,0 +1,14 @@
+name = "Northwestern Health Sciences University"
+country = "US"
+website = "http://www.nwhealth.edu/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Office 365 apps (Word, Excel, PowerPoint, Teams, OneNote, Outlook) installable on up to five devices."
+who = "NWHSU students, faculty, and staff."
+how = "Log in at mail.nwhealth.edu, open Microsoft 365, and click Install apps."
+limits = "Up to five devices; must be local administrator to install."
+source = "https://www.nwhealth.edu/information-technology/office365/"
+checked = 2026-12-31
+found_by = "script"

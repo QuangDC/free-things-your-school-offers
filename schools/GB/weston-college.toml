@@ -1,0 +1,13 @@
+name = "Weston College"
+country = "GB"
+website = "http://www.weston.ac.uk/"
+
+[[offers]]
+name = "Active Weston sports"
+category = "other"
+summary = "Sports clubs and activities including boxing, football, and basketball across all campuses."
+who = "Students"
+how = "Join an Active Weston club or lunchtime session on campus."
+source = "https://www.weston.ac.uk/student-engagement?utm_source=main-menu&utm_medium=main-menu&utm_campaign=main-menu"
+checked = 2026-12-31
+found_by = "script"

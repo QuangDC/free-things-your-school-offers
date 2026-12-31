@@ -1,0 +1,25 @@
+name = "Cape Breton University"
+country = "CA"
+website = "https://www.cbu.ca/"
+
+[[offers]]
+name = "Qualtrics"
+category = "software"
+summary = "Online survey platform with survey builder, data analysis, graphics, and reporting tools."
+who = "Faculty, students supervised by a faculty member, and staff on research/academic projects"
+how = "Email IT_Services@cbu.ca to request access."
+limits = "For academic/administrative use only; students must be supervised by a faculty member; REB approval required before publishing research surveys."
+source = "https://www.cbu.ca/it-services/qualtrics/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Cloud-based Microsoft Office 365 productivity suite usable on any device."
+who = "All CBU students and faculty"
+how = "Sign in to the Office 365 portal using your @cbu.ca network ID and password."
+limits = "Full access while attending CBU; after graduation email remains but other Office 365 apps end."
+source = "https://www.cbu.ca/it-services/office-365/"
+checked = 2026-12-31
+found_by = "script"

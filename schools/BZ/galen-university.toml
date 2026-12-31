@@ -1,0 +1,13 @@
+name = "Galen University"
+country = "BZ"
+website = "http://www.galen.edu.bz/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential counseling support for sadness, anxiety, stress, and personal challenges."
+who = "All Galen University students"
+how = "Email counseling@galen.edu.bz."
+source = "https://www.galen.edu.bz/counseling/"
+checked = 2026-12-31
+found_by = "script"

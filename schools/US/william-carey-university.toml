@@ -1,0 +1,13 @@
+name = "William Carey University"
+country = "US"
+website = "http://www.wmcarey.edu"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential counselling for anxiety, depression, stress, grief, anger, and related concerns."
+who = "William Carey University students"
+how = "Call the Student Counseling Center at (601) 318-6808 to schedule an appointment."
+source = "https://www.wmcarey.edu/office/student-counseling/"
+checked = 2026-12-31
+found_by = "script"

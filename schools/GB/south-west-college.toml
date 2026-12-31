@@ -1,0 +1,34 @@
+name = "South West College"
+country = "GB"
+website = "http://www.swc.ac.uk/"
+
+[[offers]]
+name = "Health clinic services"
+category = "health"
+summary = "Free health clinic services available at the Dungannon campus."
+who = "Students"
+how = "Contact the Health & Wellbeing Officer for details."
+limits = "Dungannon campus only."
+source = "https://swc.ac.uk/college-life/support/health-wellbeing"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Condoms and sexual health advice (C-Card)"
+category = "health"
+summary = "Confidential C-Card Scheme providing free condoms and sexual health information."
+who = "Students"
+how = "Access through the Health & Wellbeing service."
+source = "https://swc.ac.uk/college-life/support/health-wellbeing"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Period products"
+category = "health"
+summary = "Free period product initiative supporting student wellbeing."
+who = "Students"
+how = "Available through the college health and wellbeing service."
+source = "https://swc.ac.uk/college-life/support/health-wellbeing"
+checked = 2026-12-31
+found_by = "script"

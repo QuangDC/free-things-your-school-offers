@@ -1,0 +1,24 @@
+name = "Yeovil College"
+country = "GB"
+website = "http://www.yeovil.ac.uk/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential weekly 50-minute counselling sessions with a BACP-registered onsite counsellor."
+who = "Yeovil College learners of all ages."
+how = "Fill in the referral form on the counselling services page or visit room D10."
+limits = "Up to approximately 10 weekly sessions of 50 minutes."
+source = "https://yeovil.ac.uk/study-with-us/student-support/counselling-services/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Condoms and period products"
+category = "health"
+summary = "Quick, discreet Click and Collect service providing condoms and sanitary products."
+who = "Yeovil College learners."
+how = "Complete an order form via MyHub or the QR code on the Student Support office."
+source = "https://yeovil.ac.uk/study-with-us/student-support/student-assistance-programme/"
+checked = 2026-12-31
+found_by = "script"

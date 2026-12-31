@@ -1,0 +1,25 @@
+name = "Ambrose University"
+country = "CA"
+website = "https://ambrose.edu/"
+
+[[offers]]
+name = "Library mail delivery"
+category = "library"
+summary = "Free Canada Post mailing of circulating library research materials to distance students outside the Calgary area."
+who = "Ambrose University students living outside Calgary but within Canada."
+how = "Contact the Ambrose Library to request mail delivery."
+limits = "Canada only; circulating materials only (excludes Reference, Course Reserves, Special Collections)."
+source = "https://ambrose.edu/library/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "On-campus counselling sessions available each semester from start of classes until final exams."
+who = "Registered Ambrose University students."
+how = "Book an appointment online; Room L2098."
+limits = "7 free sessions per academic year; must be registered in the semester."
+source = "https://ambrose.edu/student-services/counselling-services/"
+checked = 2026-12-31
+found_by = "script"

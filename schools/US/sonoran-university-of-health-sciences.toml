@@ -1,0 +1,35 @@
+name = "Sonoran University of Health Sciences"
+country = "US"
+website = "https://www.sonoran.edu/"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "One-to-one peer tutoring with upper-class students for course content, study skills, time management, and curriculum advice."
+who = "Sonoran University of Health Sciences students."
+how = "Stop by the Doctoré Development Center (DDC) tutoring center."
+limits = "Hours vary quarter to quarter."
+source = "https://www.sonoran.edu/student-life/student-resources/learning-resources/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Online medical services"
+category = "health"
+summary = "Free online medical services for currently enrolled students."
+who = "All currently enrolled Sonoran University students."
+how = "Log into MySonoran to access the service."
+source = "https://www.sonoran.edu/student-life/student-resources/student-wellness/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Campus gym and yoga studio"
+category = "other"
+summary = "Access to the on-campus Prana Yoga Studio and Chi Exercise Room (free weights, cardio equipment, power rack) in Lim Commons."
+who = "Ground (on-campus) Sonoran University students."
+how = "Visit the Lim Commons Building."
+limits = "For ground (on-campus) students."
+source = "https://www.sonoran.edu/student-life/student-resources/student-wellness/"
+checked = 2026-12-31
+found_by = "script"

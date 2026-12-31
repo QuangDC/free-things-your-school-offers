@@ -1,0 +1,13 @@
+name = "Neath Port Talbot College"
+country = "GB"
+website = "https://www.nptcgroup.ac.uk/en/"
+
+[[offers]]
+name = "Enterprise support (Centerprise)"
+category = "career"
+summary = "Student business start-up support, free office space, workshops, and webinars through Centerprise."
+who = "Current and former NPTC Group of Colleges students"
+how = "Email centerprise@nptcgroup.ac.uk."
+source = "https://www.nptcgroup.ac.uk/enrichment-activities/centerprise/"
+checked = 2026-12-31
+found_by = "script"

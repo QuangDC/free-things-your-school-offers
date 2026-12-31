@@ -1,0 +1,35 @@
+name = "Capital City College Group"
+country = "GB"
+website = "https://www.capitalccg.ac.uk/"
+
+[[offers]]
+name = "Breakfast"
+category = "food"
+summary = "Free breakfast available every weekday throughout term time."
+who = "All students"
+how = "Visit the campus canteen/café on weekday mornings."
+limits = "Weekdays during term time only."
+source = "https://www.capitalccg.ac.uk/students/college-life"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Condoms and sexual health advice (C-Card)"
+category = "health"
+summary = "Register for the C-Card scheme to get free condoms, femidoms, lube, dams, and sexual health advice."
+who = "Young people / students"
+how = "Register through the C-Card scheme on campus."
+source = "https://www.capitalccg.ac.uk/students/college-life"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Meals"
+category = "food"
+summary = "Free college meal for each day attending a study programme for eligible learners."
+who = "Eligible 16–18 learners (or 19+ continuing / EHCP) meeting benefit/residency criteria"
+how = "Apply via the PayMyStudent online bursary portal (reapply each academic year)."
+limits = "Attendance days only; must meet DfE eligibility and residency criteria."
+source = "https://www.capitalccg.ac.uk/students/course-fees-and-financial-help"
+checked = 2026-12-31
+found_by = "script"

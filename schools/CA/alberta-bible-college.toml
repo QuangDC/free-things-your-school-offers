@@ -1,0 +1,25 @@
+name = "Alberta Bible College"
+country = "CA"
+website = "https://www.abccampus.ca/"
+
+[[offers]]
+name = "Printing"
+category = "printing"
+summary = "Limited free printing at library computer stations loaded with Microsoft Office and e-book access."
+who = "Alberta Bible College students."
+how = "Use the computer stations in the library."
+limits = "Limited free printing."
+source = "https://www.abccampus.ca/current-students/library/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Community lunches"
+category = "food"
+summary = "Complimentary Community Lunches offered as part of the College program."
+who = "Alberta Bible College students (College program)."
+how = "Attend scheduled Community Lunches on campus."
+limits = "College program."
+source = "https://www.abccampus.ca/student-development/"
+checked = 2026-12-31
+found_by = "script"

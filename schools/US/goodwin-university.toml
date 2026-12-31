@@ -1,0 +1,24 @@
+name = "Goodwin University"
+country = "US"
+website = "http://www.goodwin.edu"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "On-campus mental health services, crisis intervention, and individual, family, and group counselling."
+who = "Goodwin University students"
+how = "Make an appointment by phone, email, or the Counseling Inquiry Form."
+source = "https://www.goodwin.edu/counseling/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "TimelyCare"
+category = "health"
+summary = "24/7 virtual care including TalkNow emotional support, scheduled counselling, self-care content, and peer community."
+who = "Goodwin University students"
+how = "Visit timelycare.com/goodwin or use the TimelyCare app."
+limits = "6 scheduled counselling visits per year; no insurance required."
+source = "https://www.goodwin.edu/counseling/"
+checked = 2026-12-31
+found_by = "script"

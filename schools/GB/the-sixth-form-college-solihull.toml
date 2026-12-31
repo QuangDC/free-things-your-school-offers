@@ -1,0 +1,36 @@
+name = "The Sixth Form College, Solihull"
+country = "GB"
+website = "https://www.solihullsfc.ac.uk/"
+
+[[offers]]
+name = "College meals"
+category = "food"
+summary = "Bursary Fund and Free Meals helping eligible students with meals, bus pass, and study-related costs."
+who = "Students aged 19 or under on 31 August 2026 with household income below £45,000/year."
+how = "Apply for the bursary after enrolling via the Student Portal."
+limits = "Age 19 or under and household income below £45,000 per year."
+source = "https://www.solihullsfc.ac.uk/student-life/financial-support"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Breakfast and food pantry"
+category = "food"
+summary = "Summit Base Camp provides toast breakfast (from 8:30am), a food pantry, hygiene and health care products, and mobile data SIM cards."
+who = "Students aged 19 or under on 31 Aug 2026 with household income below £45,000/year"
+how = "Access through the Summit Base Camp initiative."
+limits = "Aimed at students aged 19 or under with household income below £45,000/year; breakfast from 8:30 am."
+source = "https://www.solihullsfc.ac.uk/student-life/financial-support"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential counselling in the Malvern building for stress, relationships, anxiety, depression, or personal issues."
+who = "The Sixth Form College, Solihull students."
+how = "Book an appointment via the counselling email."
+limits = "Waiting time varies depending on the time of year."
+source = "https://www.solihullsfc.ac.uk/student-life/pastoral-support/mental-health-wellbeing"
+checked = 2026-12-31
+found_by = "script"

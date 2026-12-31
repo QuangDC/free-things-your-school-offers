@@ -1,0 +1,25 @@
+name = "Benedictine University"
+country = "US"
+website = "http://www.ben.edu"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Virtual counselling sessions through the Student Assistance Program with Catholic Charities."
+who = "Benedictine University Mesa campus students"
+how = "Call 602-749-4405 to schedule a virtual appointment."
+limits = "Mesa campus; 5 free sessions (insurance or additional university support after)."
+source = "https://ben.edu/counseling-center/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Interlibrary loan"
+category = "library"
+summary = "Borrow books and articles not available in the Benedictine University Library collection."
+who = "Benedictine University students"
+how = "Request books via I-Share or articles via Tipasa."
+limits = "Almost always free."
+source = "https://ben.edu/academics/library/interlibrary-loan/"
+checked = 2026-12-31
+found_by = "script"

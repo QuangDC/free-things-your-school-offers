@@ -1,0 +1,68 @@
+name = "Brightpoint Community College"
+country = "US"
+website = "http://www.brightpoint.edu"
+
+[[offers]]
+name = "Printing"
+category = "printing"
+summary = "Student printing available at campus libraries."
+who = "Current students"
+how = "Use printers at either campus library."
+limits = "Available at both library locations (Chester and Midlothian)."
+source = "https://www.brightpoint.edu/services/technology-support/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Laptops for students"
+category = "hardware"
+summary = "Semester-long loans of laptops, Chromebooks, calculators, webcams, and tablets with Office 365."
+who = "Current students"
+how = "Submit a Technology Loan form; contact instructor if a MacBook Pro is required."
+limits = "Based on supply; not guaranteed."
+source = "https://www.brightpoint.edu/services/technology-support/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "BrainFuse"
+category = "learning"
+summary = "Online tutoring service accessible via Canvas."
+who = "Current students"
+how = "Access through Canvas dashboard under BCC Student Resources."
+limits = "300 minutes (5 hours) per semester; available outside ARC hours (before 10 a.m./after 6 p.m. Mon-Thu, anytime Fri-Sun)."
+source = "https://www.brightpoint.edu/services/technology-support/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Downloadable copy of Microsoft Office including Word, PowerPoint, and Excel."
+who = "Brightpoint students"
+how = "Download using your college email address."
+source = "https://www.brightpoint.edu/services/technology-support/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Food pantry"
+category = "food"
+summary = "Free food items for students needing assistance with securing meals."
+who = "Current students needing meal assistance"
+how = "Visit the food pantry on campus."
+limits = "Available on both campuses."
+source = "https://www.brightpoint.edu/services/student-support/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "TimelyCare"
+category = "health"
+summary = "Virtual mental and emotional health support available 24/7."
+who = "Students"
+how = "Access TimelyCare online from anywhere in the U.S."
+limits = "Available from anywhere in the U.S."
+source = "https://www.brightpoint.edu/services/student-support/"
+checked = 2026-12-31
+found_by = "script"

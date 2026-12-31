@@ -1,0 +1,14 @@
+name = "MidAmerica Nazarene University"
+country = "US"
+website = "https://www.mnu.edu/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Counseling services provided by supervised 2nd-year graduate counseling students."
+who = "Professional and graduate MNU students"
+how = "Contact the Community Counseling Center."
+limits = "Free for Professional and Graduate MNU students only; Mon-Sat 8:30 a.m. to 8:30 p.m."
+source = "https://www.mnu.edu/community-counseling-center/"
+checked = 2026-12-31
+found_by = "script"

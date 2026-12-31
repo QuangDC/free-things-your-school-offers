@@ -1,0 +1,14 @@
+name = "Mackenzie Presbyterian University"
+country = "BR"
+website = "https://www.mackenzie.br/"
+
+[[offers]]
+name = "Bentley MicroStation"
+category = "software"
+summary = "Access to over 60 Bentley engineering/architecture software titles for home use plus over 3,000 training courses via STUDENTserver."
+who = "Enrolled Mackenzie Presbyterian University students."
+how = "Register at http://www.bentley.com/studentserver under the Mackenzie academic agreement."
+limits = "Access ends when no longer regularly enrolled."
+source = "https://www.mackenzie.br/gerti/estudantes-e-funcionarios/softwares/bentley-microstation"
+checked = 2026-12-31
+found_by = "script"

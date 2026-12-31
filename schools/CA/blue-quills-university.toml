@@ -1,0 +1,13 @@
+name = "Blue Quills University"
+country = "CA"
+website = "https://www.bluequills.ca/"
+
+[[offers]]
+name = "Campus gym"
+category = "health"
+summary = "Access to the on-campus fitness center equipped for full workouts."
+who = "Students"
+how = "Use the fitness center on campus."
+source = "https://www.bluequills.ca/StudentServices/SupportAndWellnessServices"
+checked = 2026-12-31
+found_by = "script"

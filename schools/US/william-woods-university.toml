@@ -1,0 +1,34 @@
+name = "William Woods University"
+country = "US"
+website = "https://www.williamwoods.edu/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Full Microsoft Office 365 suite included free with your student email account."
+who = "William Woods University students"
+how = "Log into your WWU email, go to Settings > Office 365 > Install and Manage Software."
+source = "https://www.williamwoods.edu/current-students/helpdesk/tech-guide/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "The Chronicle of Higher Education"
+category = "news"
+summary = "Free digital account access to The Chronicle of Higher Education."
+who = "Students with an institutional email address"
+how = "Click Sign Up on the library page and confirm your institutional email address."
+source = "https://library.williamwoods.edu/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Interlibrary loan"
+category = "library"
+summary = "Borrow books and request items from other libraries through the library."
+who = "Students / library patrons"
+how = "Submit a request via the library's Interlibrary Loan page."
+limits = "Rare or unusual items may carry a fee; you are notified before the request is placed."
+source = "https://library.williamwoods.edu/interlibrary-loan"
+checked = 2026-12-31
+found_by = "script"

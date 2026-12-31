@@ -1,0 +1,44 @@
+name = "University of the West of Scotland"
+country = "GB"
+website = "http://www.uws.ac.uk/"
+
+[[offers]]
+name = "Period products"
+category = "health"
+summary = "Sanitary towels and tampons of varying absorbency stocked around all UWS campuses."
+who = "Students in need while on campus"
+how = "Pick up from dispensers located around all UWS campuses."
+limits = "Intended for immediate campus need rather than stockpiling."
+source = "https://www.uws.ac.uk/current-students/supporting-your-health-wellbeing/sanitary-products-at-uws/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "TextAid"
+category = "software"
+summary = "Assistive tool for reading, writing, and concentration with text-to-speech and spell checking."
+who = "UWS students"
+how = "Access through UWS student disability/technology support."
+source = "https://www.uws.ac.uk/current-students/supporting-your-health-wellbeing/disability/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Inspiration"
+category = "software"
+summary = "Visual thinking and mind-mapping software to help organize ideas and improve understanding."
+who = "UWS students"
+how = "Access through UWS student disability/technology support."
+source = "https://www.uws.ac.uk/current-students/supporting-your-health-wellbeing/disability/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential counselling, wellbeing appointments, out-of-hours student helpline, and self-help resources."
+who = "All UWS students"
+how = "Contact the Counselling and Wellbeing Team."
+source = "https://www.uws.ac.uk/current-students/supporting-your-health-wellbeing/counselling/"
+checked = 2026-12-31
+found_by = "script"

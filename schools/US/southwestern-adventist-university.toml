@@ -1,0 +1,34 @@
+name = "Southwestern Adventist University"
+country = "US"
+website = "http://www.swau.edu/"
+
+[[offers]]
+name = "Outdoor equipment rental"
+category = "hardware"
+summary = "Borrow canoes, paddleboards, and disc golf equipment at no charge."
+who = "Southwestern Adventist University students"
+how = "Available through campus housing/residence life."
+source = "https://swau.edu/campus-life/housing-dining/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential personal, couple, emotional, relational, and career counselling."
+who = "Southwestern Adventist University students"
+how = "Call 817-202-6255 or email counseling@swau.edu."
+source = "https://swau.edu/academics/counseling-testing-center/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Online version of Microsoft Office 365 (OneDrive, Word, Excel, PowerPoint, Webmail)."
+who = "All SWAU students and faculty"
+how = "Access at http://office.swau.edu."
+limits = "Online version of Microsoft Office."
+source = "https://www.swau.edu/faculty-staff/information-technology-resources/"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,23 @@
+name = "Marian University"
+country = "US"
+website = "http://www.marianuniversity.edu"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential individual and group counseling, crisis intervention, and workshops offered in person and virtually."
+who = "All enrolled Marian University students."
+how = "Contact the Marian University Counseling Center (24/7 crisis line: 833-646-1526)."
+source = "https://www.marianuniversity.edu/student-life/health-wellness/counseling/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Uwill wellness platform"
+category = "health"
+summary = "On-demand online wellness programming including yoga, meditation, and mindfulness."
+who = "Marian University students."
+how = "Log into Uwill and select wellness from the left navigation."
+source = "https://www.marianuniversity.edu/student-life/health-wellness/counseling/"
+checked = 2026-12-31
+found_by = "script"

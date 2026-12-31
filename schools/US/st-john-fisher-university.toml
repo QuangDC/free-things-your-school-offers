@@ -1,0 +1,13 @@
+name = "St. John Fisher University"
+country = "US"
+website = "https://www.sjf.edu/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential mental health services including crisis support, counseling, and consultations."
+who = "All enrolled Fisher students"
+how = "Complete the Counseling Appointment Screen Form through the Health and Wellness Center."
+source = "https://www.sjf.edu/student-life/health-and-wellness-center/services/counseling-services/"
+checked = 2026-12-31
+found_by = "script"

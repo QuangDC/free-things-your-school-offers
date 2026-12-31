@@ -1,0 +1,14 @@
+name = "Maria College"
+country = "US"
+website = "http://www.mariacollege.edu"
+
+[[offers]]
+name = "TimelyCare"
+category = "health"
+summary = "24/7 virtual health and well-being platform with TalkNow, scheduled counseling, self-care content, and peer community."
+who = "Students"
+how = "Go to timelycare.com/MariaCollege or download the TimelyCare app and register with your school email."
+limits = "Available anywhere in the United States."
+source = "https://mariacollege.edu/student-support/personal-support/counseling-center"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,14 @@
+name = "Folkwang University of the Arts"
+country = "DE"
+website = "http://www.folkwang-uni.de/"
+
+[[offers]]
+name = "Period products (Periodenprodukte)"
+category = "health"
+summary = "Organic tampons and sanitary towels provided in 15 dispensers installed in campus restrooms."
+who = "Students and anyone on campus who needs them"
+how = "Use the dispensers located in campus restrooms (starting with Campus Werden library and cafeteria)."
+limits = "Initial rollout of 15 dispensers across Folkwang locations."
+source = "https://www.folkwang-uni.de/en/home/hochschule/antidiskriminierung-gleichstellung/bloody-brilliant-menstruieren-an-folkwang"
+checked = 2026-12-31
+found_by = "script"

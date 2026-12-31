@@ -1,0 +1,24 @@
+name = "Northern Marianas College"
+country = "US"
+website = "http://www.marianas.edu/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft 365 Online (A1) suite with Word, Excel, and PowerPoint in a web browser."
+who = "All NMC students and employees with @marianas.edu or @my.marianas.edu email"
+how = "Go to Office.com and log in with your NMC credentials."
+limits = "Online browser version only; desktop apps require eligible course/instructor permission; OneDrive files deleted upon leaving."
+source = "https://www.marianas.edu/technology/microsoft365/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Google Workspace (G Suite for Education)"
+category = "software"
+summary = "Free suite of Google Workspace collaboration and communication tools for learning."
+who = "Students, instructors, and staff"
+how = "Log in via the IT Services page."
+source = "https://www.marianas.edu/technology/"
+checked = 2026-12-31
+found_by = "script"

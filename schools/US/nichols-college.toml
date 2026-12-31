@@ -1,0 +1,13 @@
+name = "Nichols College"
+country = "US"
+website = "http://www.nichols.edu"
+
+[[offers]]
+name = "Group exercise classes"
+category = "health"
+summary = "Rotating schedule of instructor-led group exercise classes such as yoga and pilates."
+who = "All students"
+how = "Join scheduled sessions on campus."
+source = "https://www.nichols.edu/student-life/fitness-recreation/"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,35 @@
+name = "St. Lawrence College"
+country = "CA"
+website = "http://www.stlawrencecollege.ca/"
+
+[[offers]]
+name = "YMCA membership"
+category = "health"
+summary = "Access to the Kingston YMCA (100 Wright Crescent) and Brockville YMCA facilities."
+who = "Full-time St. Lawrence College students"
+how = "Bring your SLC student ID and/or photo ID."
+limits = "Full-time students only; Kingston and Brockville locations."
+source = "https://www.stlawrencecollege.ca/services/student-life/fitness-centre-services"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office software and apps downloadable on PC, Mac, and mobile devices."
+who = "Full-time St. Lawrence College students"
+how = "Install from your SLC email account and log in with your SLC email address."
+limits = "Up to 5 personal devices; full-time students only."
+source = "https://www.stlawrencecollege.ca/services/campus-services/information-technology-services-its/microsoft-office-software"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "LinkedIn Learning"
+category = "learning"
+summary = "Online video tutorials and courses through LinkedIn Learning."
+who = "St. Lawrence College students"
+how = "Follow the ITS how-to guide to access LinkedIn Learning."
+source = "https://www.stlawrencecollege.ca/services/campus-services/information-technology-services-its/how-to-it-service-guides-students"
+checked = 2026-12-31
+found_by = "script"

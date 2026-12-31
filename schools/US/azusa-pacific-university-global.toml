@@ -1,0 +1,23 @@
+name = "Azusa Pacific University Global"
+country = "US"
+website = "https://www.apuglobal.edu/"
+
+[[offers]]
+name = "Tutor.com"
+category = "learning"
+summary = "One-on-one online tutoring and writing support across math, science, English, business, and study skills."
+who = "APU Global students"
+how = "Access online through APU Global academic support resources."
+limits = "Available 24/7 except holidays."
+source = "https://www.apuglobal.edu/faq"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Telehealth counseling"
+category = "health"
+summary = "Virtual mental health counseling along with crisis support, wellness coaching, and group sessions."
+who = "Enrolled students"
+source = "https://www.apuglobal.edu/student-experience"
+checked = 2026-12-31
+found_by = "script"

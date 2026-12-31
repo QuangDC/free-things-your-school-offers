@@ -1,0 +1,53 @@
+name = "D'Youville University"
+country = "US"
+website = "https://www.dyu.edu/"
+
+[[offers]]
+name = "Chiropractic services"
+category = "health"
+summary = "Chiropractic services provided at no cost to D'Youville campus community members."
+who = "D'Youville students and faculty"
+how = "Access through the School of Health Professions chiropractic clinic."
+source = "https://www.dyu.edu/academics/schools-and-departments/school-health-professions/chiropractic/free-chiropractic-services"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Wellness classes and massage therapy"
+category = "health"
+summary = "Yoga, art as therapy, weekly massage therapy, mindfulness, and guided meditation workshops at The Wellness Lodge."
+who = "D'Youville students"
+how = "Visit The Wellness Lodge on the 3rd floor of the Koessler Administration Building."
+source = "https://www.dyu.edu/campus-life/support-services/wellness-lodge"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "TimelyCare (SaintsCare)"
+category = "health"
+summary = "24/7 tele-mental health platform with on-demand TalkNow, scheduled counselling, and health/nutrition coaching."
+who = "All D'Youville students"
+how = "Register with your .edu email at timelycare.com/dyouville or in the TimelyCare app."
+source = "https://www.dyu.edu/campus-life/support-services/wellness-lodge"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Food pantry (The Campus Cupboard)"
+category = "food"
+summary = "Free pantry providing food and toiletries for students in need."
+who = "All members of the D'Youville community"
+how = "Visit KAB 300 on campus."
+source = "https://www.dyu.edu/campus-life/support-services/wellness-lodge"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Sports tickets"
+category = "culture"
+summary = "Free admission to all Saints games and sporting events at Dobson Field."
+who = "Students and staff with a valid university ID"
+how = "Show your valid university-issued ID at entry."
+source = "https://www.dyu.edu/campus-life/recreation-wellness"
+checked = 2026-12-31
+found_by = "script"

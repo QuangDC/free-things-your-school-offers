@@ -1,0 +1,14 @@
+name = "Capilano University"
+country = "CA"
+website = "https://www.capilanou.ca/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Office 365 applications including Word, Excel, OneDrive, Teams, and Outlook."
+who = "Enrolled students"
+how = "Access through the Office 365 portal page with your CapU account."
+limits = "Active while enrolled plus four months after the last semester enrolled."
+source = "https://www.capilanou.ca/mycapu/it-services/students/email--office-365/"
+checked = 2026-12-31
+found_by = "script"

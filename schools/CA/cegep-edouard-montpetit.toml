@@ -1,0 +1,13 @@
+name = "Cégep Édouard-Montpetit"
+country = "CA"
+website = "https://www.cegepmontpetit.ca/"
+
+[[offers]]
+name = "Counselling (#JeVeuxEnParler)"
+category = "health"
+summary = "Free, confidential support service for students and staff (#JeVeuxEnParler)."
+who = "Cégep Édouard-Montpetit students and staff"
+how = "Contact the #JeVeuxEnParler support service."
+source = "https://www.cegepmontpetit.ca/espace-employes-etudiants"
+checked = 2026-12-31
+found_by = "script"

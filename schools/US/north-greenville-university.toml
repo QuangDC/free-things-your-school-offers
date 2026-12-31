@@ -1,0 +1,14 @@
+name = "North Greenville University"
+country = "US"
+website = "https://www.ngu.edu/"
+
+[[offers]]
+name = "Fine arts and theatre tickets"
+category = "culture"
+summary = "Free student tickets to NGU Signature Series performances, Choral Arts Society concerts, and School of Theatre productions."
+who = "North Greenville University students."
+how = "Pick up a free ticket in person at the box office in the School of Theatre Building."
+limits = "Free tickets are released at 9 a.m. on the Monday before each performance."
+source = "https://www.ngu.edu/life-at-ngu/campus-life/arts-culture/fine-arts-tickets/"
+checked = 2026-12-31
+found_by = "script"

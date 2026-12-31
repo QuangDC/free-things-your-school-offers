@@ -1,0 +1,53 @@
+name = "Cégep Garneau"
+country = "CA"
+website = "http://cegepgarneau.ca"
+
+[[offers]]
+name = "French writing help (L'Apostrophe)"
+category = "learning"
+summary = "Drop-in proofreading, tutoring, workshops, linguistic consultations, and literature support for written French."
+who = "Students"
+how = "Visit L'Apostrophe at Cégep Garneau."
+source = "https://espace-etudiant.cegepgarneau.ca"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Tutoring (Service de tutorat)"
+category = "learning"
+summary = "Peer tutoring pairing students struggling in a subject with a student tutor."
+who = "Students having difficulty in a course"
+how = "Register through the student portal."
+source = "https://espace-etudiant.cegepgarneau.ca"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling (Service psychosocial)"
+category = "health"
+summary = "Confidential psychosocial support for anxiety, isolation, conflict, bullying, relationships, and substance issues."
+who = "Students"
+how = "Contact the Service psychosocial et communautaire."
+source = "https://espace-etudiant.cegepgarneau.ca"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Course equipment loans (Prêt de matériel)"
+category = "hardware"
+summary = "Loans of lab coats, safety glasses, textbooks, dictionaries, and sports/lab clothing for courses."
+who = "Students"
+how = "Visit the student association at Local A-1198 (418-681-4134)."
+source = "https://espace-etudiant.cegepgarneau.ca/aide-et-soutien/aide-financiere-et-alimentaire/soutien-de-l-association-etudiante/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Hygiene and safer-sex supplies (Distribution de produits)"
+category = "health"
+summary = "Free menstrual pads, tampons, condoms, toothpaste, toothbrushes, and pregnancy tests."
+who = "Students"
+how = "Pick up from the student association at Local A-1198."
+source = "https://espace-etudiant.cegepgarneau.ca/aide-et-soutien/aide-financiere-et-alimentaire/soutien-de-l-association-etudiante/"
+checked = 2026-12-31
+found_by = "script"

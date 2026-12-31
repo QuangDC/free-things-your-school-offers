@@ -1,0 +1,24 @@
+name = "University for the Creative Arts"
+country = "GB"
+website = "http://www.uca.ac.uk"
+
+[[offers]]
+name = "Togetherall"
+category = "health"
+summary = "24/7 anonymous online mental health support platform monitored by trained Wall Guides."
+who = "All University for the Creative Arts students."
+how = "Access online via the UCA student services page."
+source = "https://www.uca.ac.uk/study-at-uca/student-services/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential counselling with trained, professionally qualified counsellors across Surrey and Kent campuses."
+who = "All currently registered UCA students."
+how = "Access through UCA Student Services."
+limits = "Across Surrey and Kent campuses."
+source = "https://www.uca.ac.uk/study-at-uca/student-services/"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,14 @@
+name = "Emmanuel Bible College"
+country = "CA"
+website = "https://www.ebcollege.ca/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Weekly confidential, professional on-campus counselling through partnership with Ember Counselling & Training."
+who = "All Emmanuel Bible College students."
+how = "Visit on campus Mondays and Tuesdays, 1–5 PM."
+limits = "Offered Mondays and Tuesdays from 1–5 PM."
+source = "https://www.ebcollege.ca/studentlife"
+checked = 2026-12-31
+found_by = "script"

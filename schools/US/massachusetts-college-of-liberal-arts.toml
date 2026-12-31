@@ -1,0 +1,24 @@
+name = "Massachusetts College of Liberal Arts"
+country = "US"
+website = "https://www.mcla.edu/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential brief individual and couples counselling, crisis intervention, group counselling, and psychiatric services."
+who = "All enrolled MCLA students"
+how = "Contact MCLA Counseling Services."
+limits = "Outside referrals and prescriptions may use your health insurance."
+source = "https://www.mcla.edu/student-services/wellness/counseling-services/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "MTEL exam vouchers"
+category = "learning"
+summary = "Free Massachusetts Tests for Educator Licensure (MTEL) vouchers for students in teacher licensure programs."
+who = "MCLA undergraduate and graduate teacher licensure students"
+limits = "Teacher licensure programs only."
+source = "https://www.mcla.edu/academics/graduate/med/licensure/"
+checked = 2026-12-31
+found_by = "script"

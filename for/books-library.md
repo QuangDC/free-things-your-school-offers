@@ -3,26 +3,63 @@
 
 **Good for:** Textbooks, articles and databases you would otherwise pay for.
 
-141 offers · 133 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+188 offers · 179 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
-## United States · 12 schools
+## United States · 43 schools
 
 - **Albert Einstein College of Medicine**: [Interlibrary loan](https://library.einsteinmed.edu/FAQs) 🤖
+- **Albright College**: [Interlibrary Loan](https://library.albright.edu/interlibraryloan) 🤖
+- **Allegheny College**: [Interlibrary loan](https://allegheny.edu/academics/library/) 🤖
 - **Alliant International University**: [Alliant library resources](https://studentservices.alliant.edu/alliant-student-services/student-advising/) 🤖
+- **Benedictine University**: [Interlibrary loan](https://ben.edu/academics/library/interlibrary-loan/) 🤖
+- **Bryan College**: [Interlibrary loan](https://library.bryan.edu/ill) 🤖
+- **Bryn Athyn College**: [Interlibrary loan](https://brynathyn.edu/swedenborg-library/interlibrary-loan.html) 🤖
+- **Cairn University**: [Interlibrary Loan](https://libguides.cairn.edu/about/ILL) 🤖
+- **Chowan University**: [Interlibrary loan](https://libguides.chowan.edu/ill) 🤖
+- **City Vision University**: [Gale OneFile databases (LIRN)](https://www.cityvision.edu/library/) 🤖
+- **Concordia University Chicago**: [Interlibrary loan](https://catalog.cuchicago.edu/undergraduate/student-services/library-services/) 🤖
+- **Eastern Idaho Technical College**: [Interlibrary loan](https://www.cei.edu/library) 🤖
+- **Faulkner University**: [Interlibrary loan](https://www.faulkner.edu/nichols-library/library-policies/) 🤖
 - **Gannon University**: [Interlibrary loan (ILL)](https://library.gannon.edu/ILL) 🤖
+- **Hebrew College**: [Interlibrary loan](https://hebrewcollege.edu/resources/gann-library/interlibrary-loan-request/) 🤖
+- **Kentucky Christian University**: [Library book mailing](https://www.kcu.edu/academics/library/online-learning/) 🤖
+- **Keuka College**: [Interlibrary Loan](https://libguides.keuka.edu/interlibraryloan) 🤖
+- **Keweenaw Bay Ojibwa Community College**: [JSTOR](https://www.kbocc.edu/students/library/) 🤖, [ScienceDirect](https://www.kbocc.edu/students/library/) 🤖
+- **Madonna University**: [Interlibrary loan](https://library.madonna.edu/interlibraryloan) 🤖
 - **Mendocino College**: [Textbook lending library](https://www.mendocino.edu/support-services/services/basic-needs) 🤖
+- **Missouri Valley University**: [Interlibrary loan](https://www.moval.edu/library/interlibrary-loans/) 🤖
 - **Morehead State University**: [University Press of Kentucky backlist e-books](https://www.moreheadstate.edu/academics/academic-affairs/instructional-design-online-learning/resources-software-research-tools) 🤖
+- **Morningside University**: [Interlibrary Loan](https://library.morningside.edu) 🤖
 - **North Carolina Agricultural and Technical State University**: [Interlibrary loan at Bluford Library](https://www.ncat.edu/library/services/index.php)
+- **North Central University**: [Textbook eBooks](https://libguides.northcentral.edu/c.php?g=1300106) 🤖
+- **Patrick Henry College**: [Interlibrary loan](https://www.phc.edu/library-user-guide-draft) 🤖
+- **Piedmont University**: [Interlibrary loan](https://library.piedmont.edu/ILL) 🤖
 - **Pitzer College**: [Student Success lending library](https://www.pitzer.edu/offices/student-success-initiatives-ssi/student-success-lending-library-lib) 🤖
 - **Roanoke-Chowan Community College**: [EBooks and audiobooks through Libby](https://libguides.roanokechowan.edu/home/ebooks) 🤖
+- **Roseman University of Health Sciences**: [Interlibrary loan](https://infoguides.roseman.edu/Access) 🤖
+- **Rush University**: [Interlibrary Loan](https://library.rush.edu/borrowing/ill) 🤖
+- **Saint Francis University**: [Interlibrary loan](https://libguides.francis.edu/c.php?g=1131657&p=8261090) 🤖
+- **Samuel Merritt University**: [Interlibrary loan delivery](https://www.samuelmerritt.edu/library/site-and-remote-access) 🤖
 - **South Dakota State University**: [VitalSource e-textbooks](https://help.sdstate.edu/TDClient/2744/Portal/KB/Article/147608/Free-Software) 🤖
+- **Southeastern Oklahoma State University**: [Interlibrary loan](https://www.se.edu/library/library-faqs/) 🤖
+- **Southern Wesleyan University**: [Interlibrary loan (articles)](https://www.swu.edu/academics/library/interlibrary-loan/) 🤖
+- **St. Mary's Seminary and University**: [Interlibrary loan](https://stmarys.edu/the-knott-library/information-policies/about-the-library-policies/) 🤖
 - **University of Massachusetts Lowell**: [Kanopy streaming videos](https://www.uml.edu/news/stories/2024/financial-life-hacks-for-river-hawks.aspx) 🤖
 - **University of New Hampshire**: [Library of Things, including a telescope](https://library.unh.edu/services/computers-printing/equipment)
+- **University of the West**: [Interlibrary loan](https://lib.uwest.edu/services-requests/document-delivery-interlibrary-loan) 🤖
 - **Virginia Tech**: [Equipment lending at Studios lending desk](https://lib.vt.edu/create-share/studios-tech-lending-desk.html) 🤖
+- **Waldorf University**: [Interlibrary loan](https://waldorf.edu/departments/library/interlibrary-loan/) 🤖
+- **William Woods University**: [Interlibrary loan](https://library.williamwoods.edu/interlibrary-loan) 🤖
 
-## United Kingdom · 4 schools
+## Australia · 1 school
 
+- **Mary Andrews College**: [Perlego](https://www.mac.edu.au/library) 🤖
+
+## United Kingdom · 6 schools
+
+- **Harper Adams University**: [Libby](https://www.harper-adams.ac.uk/university-life/library/9/databases/) 🤖
 - **Keele University**: [Libby eBooks and eMagazines](https://www.keele.ac.uk/library/usingthelibrary/onlineresources/atozofonlineresources/)
+- **Plymouth Marjon University**: [Interlibrary loan](https://www.marjon.ac.uk/student-life/library/interlibrary-loans-and-sconul/) 🤖
 - **University of Glasgow**: [SRC Secondhand Book Marketplace](https://uofgliving.gla.ac.uk/story/18697678/the-src-bookshop-has-gone-digital)
 - **University of Hertfordshire**: [Libby e-books, interlibrary loans and no overdue fines](https://ask.herts.ac.uk/lrc-services-and-support-to-help-reduce-costs)
 - **University of Oxford**: [Bodleian online library from anywhere](https://www.bodleian.ox.ac.uk/services/remote-access)
@@ -64,9 +101,14 @@
 
 - **Université de Yaoundé I**: [ScienceDirect](https://uy1.uninet.cm/lacces-a-sciencedirect-dorenavant-gratis-pour-etudiants-et-enseignants-de-luyi/) 🤖
 
-## Canada · 2 schools
+## Canada · 7 schools
 
+- **Ambrose University**: [Library mail delivery](https://ambrose.edu/library/) 🤖
+- **Justice Institute of British Columbia**: [Library book mailing](https://libguides.jibc.ca/whats-new) 🤖
+- **NorQuest College**: [Edmonton Public Library L-Pass](https://www.norquest.ca/student-services/library/my-library-account/) 🤖
 - **St. Paul University**: [Mango Languages online courses via library](https://ustpaul.ca/en/jean-leon-allie-library-and-archives/) 🤖
+- **University Canada West**: [SAGE Business Cases](https://www.ucanwest.ca/academics/library/resources) 🤖
+- **University of King's College**: [Interlibrary loan](https://libguides.ukings.ca/homepage/ILL) 🤖
 - **University of Toronto**: [UTSU Little Library textbook lending](https://www.utsu.ca/little-library/)
 
 ## China mainland · 5 schools
@@ -145,9 +187,10 @@
 
 - **University of Human Development (Kurdistan Region)**: [JSTOR](https://www.uhd.edu.iq/Library) 🤖
 
-## Ireland · 1 school
+## Ireland · 2 schools
 
 - **Atlantic Technological University**: [Postal library loans](https://www.atu.ie/student-life/library/help/supporting-you/online-learners) 🤖
+- **Carlow College, St. Patrick's**: [EBSCO eBooks](https://carlowcollege.ie/pj-brophy-library/collections/) 🤖
 
 ## Italy · 1 school
 
@@ -200,13 +243,19 @@
 
 - **Universidad Nicaragüense de Ciencia y Tecnología**: [ELibro digital library](https://www.ucyt.edu.ni/bienestar-universitario/) 🤖
 
-## Nigeria · 1 school
+## Nigeria · 2 schools
 
+- **Babcock University**: [Interlibrary loan](https://babcock.edu.ng/library) 🤖
 - **University of Nigeria**: [UNN e-library (online resources)](https://elibrary.unn.edu.ng/) 🤖
 
-## Philippines · 2 schools
+## Pakistan · 1 school
+
+- **Air University**: [Interlibrary loan](https://webdata.au.edu.pk/Pages/Library/library-services.aspx) 🤖
+
+## Philippines · 3 schools
 
 - **Centro Escolar University**: [Cybrary free internet hours](https://www.ceu.edu.ph/static/campus-life/10.html) 🤖
+- **Cor Jesu College**: [Partner library access (DPSLA)](https://www.cjc.edu.ph/about/offices/learning-and-information-resource-center/) 🤖
 - **Samar State University**: [E-books and e-journals (SSU Library)](https://www.ssu.edu.ph/2021/09/10/ssu-library-students-get-access-to-more-free-e-books-e-journals/) 🤖
 
 ## Poland · 4 schools
@@ -215,6 +264,10 @@
 - **Józef Tyszkiewicz College of Business and Computer Science in Bielsko-Biala**: [IBUK LIBRA e-book reading room](https://tyszkiewicz.edu.pl/biblioteki-cyfrowe/) 🤖
 - **Pawel Wlodkowic University College in Plock**: [IBUK Libra](https://www.wlodkowic.pl/jednostki/biblioteka/) 🤖, [LEX legal database (Wolters Kluwer)](https://www.wlodkowic.pl/jednostki/biblioteka/lex-wolters-kluwer/) 🤖
 - **Vistula University**: [AleBank.pl journals](https://vistula.edu.pl/student/biblioteka) 🤖
+
+## Qatar · 1 school
+
+- **University of Doha for Science and Technology**: [Gartner Campus Access](https://www.udst.edu.qa/about-udst/it-directorate/gartner-campus-access) 🤖
 
 ## Romania · 5 schools
 
@@ -237,6 +290,10 @@
 
 - **University of Novi Sad**: [Central Library Membership (Централна библиотека)](https://www.uns.ac.rs/index.php/clanice/centri/centralna-biblioteka/centralna-biblioteka-o-biblioteci) 🤖
 
+## South Africa · 1 school
+
+- **The Open Window School Of Visual Communication**: [Interlibrary loan](https://www.openwindow.co.za/library/) 🤖
+
 ## Taiwan · 1 school
 
 - **National Chiayi University**: [EBSCOhost OmniFile Full Text Select](https://website.ncyu.edu.tw/lib/) 🤖, [Nature Archive 1987-1996](https://website.ncyu.edu.tw/lib/) 🤖, [ProQuest Dissertations & Theses A&I](https://website.ncyu.edu.tw/lib/) 🤖
@@ -246,6 +303,10 @@
 - **Amasya University**: [Cep Kütüphanem (library app)](https://kutuphane.amasya.edu.tr/hizmetlerimiz/cep-kutuphanem-uygulamasi.aspx) 🤖
 - **Aydın Adnan Menderes University**: [Library services (Kütüphane hizmetleri)](https://kutuphane.adu.edu.tr/tr/adnan-menderes-universitesi-kutuphaneler-yonetmeligi-156) 🤖
 - **Mimar Sinan Fine Arts University**: [Electronic library resources (Elektronik Kaynaklar)](https://ekutuphane.msgsu.edu.tr/) 🤖
+
+## Uganda · 1 school
+
+- **Victoria University Uganda**: [Digital textbooks](https://vu.ac.ug/students) 🤖
 
 ## Ukraine · 3 schools
 

@@ -1,0 +1,25 @@
+name = "The Manchester College"
+country = "GB"
+website = "https://www.tmc.ac.uk/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office 365 (Word, Excel, PowerPoint, Publisher, Access) on up to 5 devices plus OneDrive storage."
+who = "All current Manchester College / UCEN Manchester students"
+how = "Access via Student HUB or download using your college account."
+limits = "Up to 5 devices (PC/Mac, tablet, mobile); MS Access not available on Mac."
+source = "https://library.tmc.ac.uk/c.php?g=700747&p=5034860"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "PAM Assist"
+category = "health"
+summary = "24/7 confidential support for exam stress, anxiety, counselling, substance misuse, relationships, and money matters."
+who = "The Manchester College students aged 19+"
+how = "Access PAM Assist using the college PAM Support Guide."
+limits = "Students aged 19+."
+source = "https://www.tmc.ac.uk/safeguarding-pastoral-support/emotional-health-and-wellbeing/"
+checked = 2026-12-31
+found_by = "script"

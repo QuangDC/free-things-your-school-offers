@@ -1,0 +1,14 @@
+name = "William Angliss Institute"
+country = "AU"
+website = "http://www.angliss.edu.au/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential individual counselling and wellbeing support, including Zoom consultations, referrals, and group sessions."
+who = "All William Angliss Institute students."
+how = "Contact Wellbeing and Counselling Services (WACS); Zoom consultations available."
+limits = "Up to six individual counselling sessions per year."
+source = "https://www.angliss.edu.au/current-students/learning-and-student-support/wellbeing-and-counselling-services/"
+checked = 2026-12-31
+found_by = "script"

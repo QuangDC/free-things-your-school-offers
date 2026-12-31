@@ -1,0 +1,46 @@
+name = "Cottey College"
+country = "US"
+website = "http://www.cottey.edu"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Unlimited on-campus individual counselling sessions at the Student Wellness Center."
+who = "All Cottey College students"
+how = "Call extension 2157 or visit the Counseling Office."
+source = "https://cottey.edu/student-life/counseling-services/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Uwill"
+category = "health"
+summary = "Telehealth mental health sessions, crisis line, and wellness programming via Uwill."
+who = "Cottey College students with a student email"
+how = "Sign up at uwill.com with your Cottey student email."
+limits = "Up to 6 free therapy sessions; wellness programming is free regardless."
+source = "https://cottey.edu/student-life/counseling-services/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Printing"
+category = "printing"
+summary = "Free printing in the suite residence hall computer room."
+who = "Cottey College suite residents"
+how = "Use the computer room in the residence hall."
+limits = "Located in suite living computer room."
+source = "https://cottey.edu/student-life/suite-living/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Performing arts tickets"
+category = "culture"
+summary = "Free admission to campus music, theatre, and dance performances in the Cottey Performing Arts Series."
+who = "Cottey College students"
+how = "Attend campus performances in the Performing Arts Series."
+limits = "Excludes student organization fundraisers; some performances may sell out."
+source = "https://cottey.edu/student-life/campus-activities/"
+checked = 2026-12-31
+found_by = "script"

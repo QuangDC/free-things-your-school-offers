@@ -1,0 +1,14 @@
+name = "Gutenberg College"
+country = "US"
+website = "http://www.gutenberg.edu/home"
+
+[[offers]]
+name = "Legal help"
+category = "other"
+summary = "Free legal services for students who have experienced sexual assault, via Student Survivor Legal Services at UO School of Law."
+who = "Gutenberg College students who have experienced sexual assault"
+how = "Visit law.uoregon.edu/ssls."
+limits = "For survivors of any form of sexual assault."
+source = "https://gutenberg.edu/student-life/student-services/"
+checked = 2026-12-31
+found_by = "script"

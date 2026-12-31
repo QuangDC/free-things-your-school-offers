@@ -1,0 +1,13 @@
+name = "University of Doha for Science and Technology"
+country = "QA"
+website = "https://www.udst.edu.qa/"
+
+[[offers]]
+name = "Gartner Campus Access"
+category = "library"
+summary = "Unlimited 24/7 access to the Gartner IT research and analysis library."
+who = "Students, faculty, and staff"
+how = "Log in to my Gartner using your UDST username and password."
+source = "https://www.udst.edu.qa/about-udst/it-directorate/gartner-campus-access"
+checked = 2026-12-31
+found_by = "script"

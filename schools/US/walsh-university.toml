@@ -1,0 +1,44 @@
+name = "Walsh University"
+country = "US"
+website = "http://www.walsh.edu"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free full version of Microsoft Office (Word, Excel, PowerPoint, OneNote, OneDrive) for Mac, PC, and mobile devices."
+who = "All Walsh University students (and employees)."
+how = "Log into your Walsh Office 365 account and click Install."
+source = "https://www.walsh.edu/information-technology.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Zoom"
+category = "software"
+summary = "Free Zoom videoconferencing account accessible via browser or mobile/tablet app."
+who = "Walsh University students (and employees)."
+how = "Sign up using your Walsh username and password."
+source = "https://www.walsh.edu/information-technology.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential brief counseling, testing, and referral services staffed by licensed counselors and interns."
+who = "All enrolled Walsh University students."
+how = "Contact Walsh University Counseling Services."
+limits = "Counseling typically lasts between four and eight sessions."
+source = "https://www.walsh.edu/counseling-and-health-services.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Health Services (AultmanNOW)"
+category = "health"
+summary = "Access to a menu of health services at AultmanNOW in Washington Square Plaza at no cost."
+who = "Walsh University students (and faculty and staff) with a Walsh ID."
+how = "Present your Walsh ID at AultmanNOW in Washington Square Plaza (330-636-8680)."
+source = "https://www.walsh.edu/counseling-and-health-services.html"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,23 @@
+name = "Carlow College, St. Patrick's"
+country = "IE"
+website = "http://carlowcollege.ie"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Professional, confidential one-to-one counselling for personal and academic issues."
+who = "All registered undergraduate and postgraduate students"
+how = "Call 059 9153225 or 085 7564441 (9am–5pm) to book an appointment."
+source = "https://carlowcollege.ie/student-supports/counselling/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "EBSCO eBooks"
+category = "library"
+summary = "Over 170,000 academic eBooks available to read and download from any internet-connected device."
+who = "Students with a library catalogue account"
+how = "Log on to the Library Catalogue account using your Learner ID."
+source = "https://carlowcollege.ie/pj-brophy-library/collections/"
+checked = 2026-12-31
+found_by = "script"

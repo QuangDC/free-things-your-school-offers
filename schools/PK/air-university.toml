@@ -1,0 +1,14 @@
+name = "Air University"
+country = "PK"
+website = "http://www.au.edu.pk/"
+
+[[offers]]
+name = "Interlibrary loan"
+category = "library"
+summary = "Borrow books, journal articles, or newspaper articles from other Pakistani libraries when not held by AUCL."
+who = "All AUCL library members (students, faculty, staff)"
+how = "Submit an ILL Request Form at the circulation desk."
+limits = "Initially limited to some local university libraries; may take 3+ weeks."
+source = "https://webdata.au.edu.pk/Pages/Library/library-services.aspx"
+checked = 2026-12-31
+found_by = "script"

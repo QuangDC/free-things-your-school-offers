@@ -1,0 +1,14 @@
+name = "Cégep de Lévis"
+country = "CA"
+website = "https://cegeplevis.ca/"
+
+[[offers]]
+name = "Campus gym (Activités libres)"
+category = "health"
+summary = "Free open-access sports center activities including workout room, gym court bookings (badminton, basketball, pickleball), and open swim."
+who = "Cégep de Lévis students and staff"
+how = "Use the renovated campus sports center and reserve gym courts as needed."
+limits = "Open/drop-in activities (activités libres)."
+source = "https://www.cegeplevis.ca/etudier-ici/vie-etudiante/sports/"
+checked = 2026-12-31
+found_by = "script"

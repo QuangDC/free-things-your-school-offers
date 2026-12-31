@@ -1,0 +1,14 @@
+name = "Misericordia University"
+country = "US"
+website = "https://www.misericordia.edu/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential short-term counseling at the CAPS Center (referrals provided for specialized/long-term care)."
+who = "Currently enrolled Misericordia University students."
+how = "Contact the CAPS Center to complete intake paperwork."
+limits = "Short-term counseling model; no psychiatric/medication services."
+source = "https://www.misericordia.edu/life-at-mu/student-services/caps"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,13 @@
+name = "Wrexham University"
+country = "GB"
+website = "http://www.wrexham.ac.uk/"
+
+[[offers]]
+name = "Funding and money advice"
+category = "other"
+summary = "Confidential, non-judgmental financial and money management advice from the Funding and Money Advice Team (FMAT)."
+who = "Wrexham University students."
+how = "Contact the Funding and Money Advice Team."
+source = "https://wrexham.ac.uk/student-support/student-and-campus-life/"
+checked = 2026-12-31
+found_by = "script"

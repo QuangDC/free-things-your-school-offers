@@ -1,0 +1,25 @@
+name = "University of Arkansas Grantham"
+country = "US"
+website = "http://www.uagrantham.edu/"
+
+[[offers]]
+name = "Laptops for students"
+category = "hardware"
+summary = "Eligible new or returning online degree students receive a new Lenovo Windows 11 laptop (15.6-inch, 8GB RAM, 128GB SSD) at no extra cost."
+who = "Enrolled Associate, Bachelor's, or Master's degree students (not certificate or non-degree)."
+how = "Ordering instructions are emailed in week two of classes to access the program portal."
+limits = "U.S. and eligible military addresses only; full-scholarship students may not qualify; must complete first two terms with letter grades or return/pay $450."
+source = "https://www.uagrantham.edu/student-support/laptop-offer/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Live one-on-one academic tutoring across most courses and subjects through Tutor.com."
+who = "Enrolled UA Grantham students."
+how = "Access directly through Blackboard."
+limits = "Four hours of live tutoring per month."
+source = "https://www.uagrantham.edu/student-support/"
+checked = 2026-12-31
+found_by = "script"

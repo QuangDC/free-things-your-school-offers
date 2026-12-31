@@ -1,0 +1,14 @@
+name = "Texas A&M University–Central Texas"
+country = "US"
+website = "http://www.tamuct.edu/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential individual counseling, crisis intervention, and couples counseling (when both are students)."
+who = "Currently enrolled Texas A&M University–Central Texas students"
+how = "Call 254.501.5955 or visit Suite 207L, 2nd Floor."
+limits = "Sessions up to once a week while enrolled."
+source = "https://www.tamuct.edu/student-affairs/student-wellness-counseling-center/"
+checked = 2026-12-31
+found_by = "script"

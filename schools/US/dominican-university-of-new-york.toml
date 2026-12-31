@@ -1,0 +1,13 @@
+name = "Dominican University of New York"
+country = "US"
+website = "https://www.duny.edu/"
+
+[[offers]]
+name = "Career advising"
+category = "career"
+summary = "Career advising walk-ins and appointments through the Career Development Center."
+who = "Enrolled Dominican University students and alumni"
+how = "Visit Casey Hall (Mon-Thu 8am-4pm, Fri 8am-2:30pm)."
+source = "https://www.duny.edu/campus-life/cdc/"
+checked = 2026-12-31
+found_by = "script"

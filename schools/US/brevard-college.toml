@@ -1,0 +1,13 @@
+name = "Brevard College"
+country = "US"
+website = "http://www.brevard.edu"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential counselling services provided by staff counselors and supervised master-level interns."
+who = "Any Brevard College student"
+how = "Visit the Counseling Center on the top floor of Coltrane Hall."
+source = "https://brevard.edu/counseling-services/"
+checked = 2026-12-31
+found_by = "script"

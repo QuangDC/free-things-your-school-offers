@@ -1,0 +1,24 @@
+name = "Wesleyan College"
+country = "US"
+website = "https://www.wesleyancollege.edu/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Individual sessions, group activities, expressive arts therapy, and wellness programming."
+who = "Students"
+how = "Book an appointment with Counseling Services (Tate Office 209)."
+source = "https://www.wesleyancollege.edu/studentlife/campusservices/health-services.cfm"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Health services"
+category = "health"
+summary = "Confidential on-campus care by a nurse practitioner for minor illnesses, physicals, and health education."
+who = "Full-time students"
+how = "Visit Health Services on the ground floor of the Olive Swann Porter building."
+limits = "Full-time students only; off-campus care requires health insurance."
+source = "https://www.wesleyancollege.edu/studentlife/Campus-Life-Home-Page.cfm"
+checked = 2026-12-31
+found_by = "script"

@@ -1,12 +1,13 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Germany
 
-**181 offers · 76 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**187 offers · 78 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
 - **[AKAD University](DE/akad-university.md)** · 2 offers, 1 software and subscriptions
 - **[Carl von Ossietzky Universität Oldenburg](DE/carl-von-ossietzky-universitat-oldenburg.md)** · 1 offer
+- **[Catholic University of Eichstätt-Ingolstadt](DE/catholic-university-of-eichstatt-ingolstadt.md)** · 5 offers, 5 software and subscriptions
 - **[Constructor University](DE/constructor-university.md)** · 1 offer
 - **[Duale Hochschule Baden-Württemberg Heidenheim](DE/duale-hochschule-baden-wurttemberg-heidenheim.md)** · 2 offers, 2 software and subscriptions
 - **[Duale Hochschule Baden-Württemberg Villingen-Schwenningen](DE/duale-hochschule-baden-wurttemberg-villingen-schwenningen.md)** · 5 offers, 5 software and subscriptions
@@ -19,6 +20,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[Fachhochschule Dortmund](DE/fachhochschule-dortmund.md)** · 2 offers
 - **[Fachhochschule Erfurt](DE/fachhochschule-erfurt.md)** · 6 offers, 5 software and subscriptions
 - **[Fachhochschule Potsdam](DE/fachhochschule-potsdam.md)** · 2 offers, 2 software and subscriptions
+- **[Folkwang University of the Arts](DE/folkwang-university-of-the-arts.md)** · 1 offer
 - **[Friedrich-Schiller-Universität Jena](DE/friedrich-schiller-universitat-jena.md)** · 14 offers, 14 software and subscriptions
 - **[HFH Hamburger Fern-Hochschule](DE/hfh-hamburger-fern-hochschule.md)** · 2 offers, 1 software and subscriptions
 - **[HHL Leipzig Graduate School of Management](DE/hhl-leipzig-graduate-school-of-management.md)** · 1 offer

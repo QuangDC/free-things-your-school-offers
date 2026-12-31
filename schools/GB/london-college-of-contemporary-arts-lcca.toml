@@ -1,0 +1,14 @@
+name = "London College of Contemporary Arts (LCCA)"
+country = "GB"
+website = "https://www.lcca.ac.uk/"
+
+[[offers]]
+name = "Uwill"
+category = "health"
+summary = "Confidential online counselling by video, phone, chat, or message, plus crisis support and wellness events."
+who = "All LCCA students and staff"
+how = "Register on Uwill using your college email address and book a session."
+limits = "90 credits for online counselling (additional credits can be requested); unlimited crisis connection and wellness programmes."
+source = "https://www.lcca.ac.uk/lcca-life/student-support/wellbeing/"
+checked = 2026-12-31
+found_by = "script"

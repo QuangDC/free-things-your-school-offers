@@ -1,0 +1,24 @@
+name = "Texas Tech University Health Sciences Center El Paso"
+country = "US"
+website = "https://www.ttuhscep.edu/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential mental health counselling services with no insurance required."
+who = "All Texas Tech Health El Paso students"
+how = "Access via the Texas Tech Health El Paso Portal."
+source = "https://www.ttuhscep.edu/student-services/student-counseling-services/index.aspx"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Off-campus counselling sessions"
+category = "health"
+summary = "Free counselling sessions with approved community providers (offering extended/evening hours)."
+who = "Texas Tech Health El Paso students"
+how = "Obtain a referral to an approved community provider through Student Counseling Services."
+limits = "Up to 8 sessions per academic year (September through August)."
+source = "https://ttuhscep.edu/student-services/student-counseling-services/student-counseling-services.aspx"
+checked = 2026-12-31
+found_by = "script"

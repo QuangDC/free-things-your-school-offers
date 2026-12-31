@@ -1,0 +1,14 @@
+name = "La Salle University"
+country = "PH"
+website = "https://www.lsu.edu.ph/v2/index/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential one-to-one counseling for personal growth, problem-solving, and decision-making."
+who = "All full-time students and Lasallian partners"
+how = "Contact the CCC Office at (088) 521-0342 / (088) 521-1561 local 132."
+limits = "Up to 3 sessions, each lasting up to 40 minutes."
+source = "https://lsu.edu.ph/ccc"
+checked = 2026-12-31
+found_by = "script"

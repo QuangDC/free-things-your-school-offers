@@ -1,0 +1,14 @@
+name = "Turtle Mountain Community College"
+country = "US"
+website = "http://www.tm.edu"
+
+[[offers]]
+name = "Student Support Services"
+category = "learning"
+summary = "Tutoring, academic/financial/personal counseling, and course selection advice for eligible SSS participants."
+who = "First-generation, economically disadvantaged, or disabled students"
+how = "Apply to participate in Student Support Services (SSS)."
+limits = "Requires meeting SSS eligibility criteria."
+source = "https://www.tm.edu/student-support-services/"
+checked = 2026-12-31
+found_by = "script"

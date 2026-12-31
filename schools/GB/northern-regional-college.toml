@@ -1,0 +1,23 @@
+name = "Northern Regional College"
+country = "GB"
+website = "https://www.nrc.ac.uk/"
+
+[[offers]]
+name = "Inspire Support Hub"
+category = "health"
+summary = "24/7 confidential helpline, guided self-assessment chatbot (iHelpr), self-help courses, and mood/sleep tracker."
+who = "Northern Regional College students."
+how = "Call 0800 987 4089 or sign up on Inspire Support Hub with PIN NRCHUB."
+source = "https://www.nrc.ac.uk/supporting-students/health-and-wellbeing"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Period products"
+category = "health"
+summary = "Free period products stocked in female and accessible bathrooms across all campuses."
+who = "Northern Regional College students who need them."
+how = "Take products from female and accessible bathrooms on any campus."
+source = "https://www.nrc.ac.uk/supporting-students/health-and-wellbeing"
+checked = 2026-12-31
+found_by = "script"

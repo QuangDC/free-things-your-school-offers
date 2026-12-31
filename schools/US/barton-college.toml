@@ -1,0 +1,23 @@
+name = "Barton College"
+country = "US"
+website = "https://www.barton.edu/"
+
+[[offers]]
+name = "Teletherapy (Uwill)"
+category = "health"
+summary = "Private, confidential virtual counseling with day, night, and weekend therapist availability via Uwill."
+who = "All Barton College students."
+how = "Register on Uwill with your school email and choose a therapist."
+source = "https://www.barton.edu/campus-life/health-wellness/counseling-services/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Uwill wellness platform"
+category = "health"
+summary = "On-demand online wellness programming including yoga, meditation, and mindfulness via Uwill."
+who = "Barton College students."
+how = "Log into Uwill and select wellness from the left navigation."
+source = "https://www.barton.edu/campus-life/health-wellness/counseling-services/"
+checked = 2026-12-31
+found_by = "script"

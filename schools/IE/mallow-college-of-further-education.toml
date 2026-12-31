@@ -1,0 +1,24 @@
+name = "Mallow College of Further Education"
+country = "IE"
+website = "https://www.mallowcampus.ie/"
+
+[[offers]]
+name = "Google Workspace"
+category = "software"
+summary = "Access to Google Suite apps including Docs, Sheets, Forms, and Slides while registered."
+who = "Registered students"
+how = "Register or log on via the link on the student supports page."
+limits = "Active while a registered student."
+source = "https://mallowcampus.ie/student-life/student-supports/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Guidance and career counselling"
+category = "career"
+summary = "Confidential guidance and career counselling service for learners."
+who = "Learners / students"
+how = "Access through the college's Support and Guidance service."
+source = "https://mallowcampus.ie/student-life/student-supports/"
+checked = 2026-12-31
+found_by = "script"

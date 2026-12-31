@@ -1,0 +1,13 @@
+name = "Northern Lakes College"
+country = "CA"
+website = "http://www.northernlakescollege.ca/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential counselling and 30-minute personalized Wellness Check Ups through Supported Distance Learning."
+who = "All current Northern Lakes College students"
+how = "Book an appointment via the Counselling Services page."
+source = "https://www.northernlakescollege.ca/current-students/counselling-services"
+checked = 2026-12-31
+found_by = "script"

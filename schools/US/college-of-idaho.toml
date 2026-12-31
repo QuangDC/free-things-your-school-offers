@@ -1,0 +1,13 @@
+name = "College of Idaho"
+country = "US"
+website = "https://www.collegeofidaho.edu/"
+
+[[offers]]
+name = "Uwill"
+category = "health"
+summary = "Immediate telehealth counselling, non-emergent medical care, 24/7 crisis support, and on-demand wellness courses."
+who = "College of Idaho students"
+how = "Sign up for Uwill via the Wellness Center page."
+source = "https://collegeofidaho.edu/student-life/wellness/"
+checked = 2026-12-31
+found_by = "script"

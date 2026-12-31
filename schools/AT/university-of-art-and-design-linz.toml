@@ -1,0 +1,64 @@
+name = "University of Art and Design Linz"
+country = "AT"
+website = "https://www.kunstuni-linz.at/"
+
+[[offers]]
+name = "ArchiCAD"
+category = "software"
+summary = "Free license for ArchiCAD architectural design software."
+who = "University of Art and Design Linz students and teachers"
+how = "Request a license by emailing zid.ticket@kunstuni-linz.at."
+source = "https://www.kunstuni-linz.at/en/universitaet/organisation/zentrale-verwaltung/zentraler-informatikdienst/software-ueberblick"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Vectorworks"
+category = "software"
+summary = "Free license for Vectorworks CAD and BIM software."
+who = "University of Art and Design Linz students and teachers"
+how = "Request a license by emailing zid.ticket@kunstuni-linz.at."
+source = "https://www.kunstuni-linz.at/en/universitaet/organisation/zentrale-verwaltung/zentraler-informatikdienst/software-ueberblick"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Solid Edge"
+category = "software"
+summary = "Free license for Solid Edge 3D CAD software."
+who = "University of Art and Design Linz students and teachers"
+how = "Request a license by emailing zid.ticket@kunstuni-linz.at."
+source = "https://www.kunstuni-linz.at/en/universitaet/organisation/zentrale-verwaltung/zentraler-informatikdienst/software-ueberblick"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Autodesk"
+category = "software"
+summary = "Free license for Autodesk design and engineering software."
+who = "University of Art and Design Linz students and teachers"
+how = "Request a license by emailing zid.ticket@kunstuni-linz.at."
+source = "https://www.kunstuni-linz.at/en/universitaet/organisation/zentrale-verwaltung/zentraler-informatikdienst/software-ueberblick"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office 365 suite installable on up to five devices, plus browser-based apps."
+who = "Eligible Kunstuniversität Linz students and staff"
+how = "Sign in at m365.cloud.microsoft/apps or portal.office.com/account with your university email."
+limits = "Up to 5 devices; Education license terms apply."
+source = "https://www.kunstuni-linz.at/en/university/organisational-structure/central-administration/it-services/microsoft-office"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "MindManager"
+category = "software"
+summary = "Free license for MindManager mind-mapping software."
+who = "University of Art and Design Linz students and teachers"
+how = "Request a license by emailing zid.ticket@kunstuni-linz.at."
+source = "https://www.kunstuni-linz.at/en/universitaet/organisation/zentrale-verwaltung/zentraler-informatikdienst/software-ueberblick"
+checked = 2026-12-31
+found_by = "script"

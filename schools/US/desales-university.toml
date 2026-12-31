@@ -1,0 +1,14 @@
+name = "DeSales University"
+country = "US"
+website = "https://www.desales.edu/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential campus counseling with no session fees, copays, or insurance requirements."
+who = "Currently enrolled undergraduate, graduate, and adult learner students."
+how = "Contact the DeSales University Counseling Center."
+limits = "Specialized or long-term care may be referred to community providers."
+source = "https://www.desales.edu/student-life/health-and-wellness-center/counseling-center"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,35 @@
+name = "Patrick Henry College"
+country = "US"
+website = "http://www.phc.edu/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free copy of Microsoft Office (Word, PowerPoint, Excel, OneNote, and more) during your time as a student."
+who = "All Patrick Henry College students."
+how = "Download from the home page of your Office 365 account."
+limits = "During your time as a student at PHC."
+source = "https://www.phc.edu/tech-services"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "OneDrive"
+category = "storage"
+summary = "Free Microsoft OneDrive cloud storage included with the student Office 365 account."
+who = "Patrick Henry College students."
+how = "Select OneDrive on the home screen of your Office 365 account."
+source = "https://www.phc.edu/tech-services"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Interlibrary loan"
+category = "library"
+summary = "Interlibrary loan requests with the library covering up to the first $10 in borrowing charges."
+who = "PHC students (and faculty, alumni, and staff)."
+how = "Submit the Interlibrary Loan Book Request Form."
+limits = "Library pays the first $10; patron pays any amount above $10 if approved."
+source = "https://www.phc.edu/library-user-guide-draft"
+checked = 2026-12-31
+found_by = "script"

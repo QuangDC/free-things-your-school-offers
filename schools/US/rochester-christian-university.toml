@@ -1,0 +1,14 @@
+name = "Rochester Christian University"
+country = "US"
+website = "https://rcu.edu/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Short-term psychotherapy and counselling for anxiety, depression, and related concerns at the MacKinnon Clinic."
+who = "RCU students"
+how = "Contact the MacKinnon Psychology and Counseling Clinic."
+limits = "Short-term only; no emergency or crisis care on campus."
+source = "https://rcu.edu/student-life/mackinnon-psychology-and-counseling-clinic/"
+checked = 2026-12-31
+found_by = "script"

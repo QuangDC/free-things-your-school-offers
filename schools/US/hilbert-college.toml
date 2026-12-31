@@ -1,0 +1,23 @@
+name = "Hilbert College"
+country = "US"
+website = "http://www.hilbert.edu"
+
+[[offers]]
+name = "Printing"
+category = "printing"
+summary = "Printers and a photocopier available for use in McGrath Library."
+who = "All members of the Hilbert community"
+how = "Use the printers and photocopier in McGrath Library."
+source = "https://www.hilbert.edu/academics/advising-services/library/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential individual counseling, group support, workshops, and wellness/self-help resources."
+who = "All Hilbert students (residential and commuter)"
+how = "Contact Hilbert Counseling Services."
+source = "https://www.hilbert.edu/life-at-hilbert/health-wellness/counseling/"
+checked = 2026-12-31
+found_by = "script"

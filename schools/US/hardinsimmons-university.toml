@@ -1,0 +1,35 @@
+name = "Hardin–Simmons University"
+country = "US"
+website = "https://www.hsutx.edu/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office 365 apps installable from office.com."
+who = "All current students, faculty, and staff"
+how = "Sign in at office.com with username@hsutx.edu and click Install Office."
+source = "https://www.hsutx.edu/offices/technology-services/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Printing"
+category = "printing"
+summary = "Wireless printing from personal devices to campus network printers via HSU Mobile Print."
+who = "All HSU students"
+how = "Connect to HSUWireless or MyResNet, set up HSU Mobile Print, and release jobs with HSU credentials."
+limits = "Jobs are held in queue for up to 24 hours before deletion."
+source = "https://www.hsutx.edu/offices/technology-services/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential individual, group, and short-term counseling in person or via Zoom."
+who = "All full- and part-time HSU students"
+how = "Complete the online intake form or email counseling@hsutx.edu / call 325-671-2272."
+limits = "Eligibility for campus counselor determined by severity of need; referrals provided otherwise."
+source = "https://www.hsutx.edu/student-life/student-services/counseling-services/"
+checked = 2026-12-31
+found_by = "script"

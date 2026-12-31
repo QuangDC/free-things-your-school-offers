@@ -1,0 +1,24 @@
+name = "College of Science, Technology and Applied Arts of Trinidad and Tobago"
+country = "TT"
+website = "http://www.costaatt.edu.tt/"
+
+[[offers]]
+name = "Study skills seminars"
+category = "learning"
+summary = "Seminars on time management, note-taking, textbook reading, and related academic skills."
+who = "COSTAATT students."
+how = "Attend scheduled seminars through campus student services."
+source = "https://costaatt.edu.tt/student-life/campus-facilities-at-costaatt/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Small-group or individual instructional tutoring support for pre-college and college-level courses."
+who = "COSTAATT students."
+how = "Access Tutorial Services (Mon-Sun, 8:00 a.m.-8:00 p.m., depending on tutor availability)."
+limits = "Hours depend on tutor availability."
+source = "https://costaatt.edu.tt/student-life/campus-facilities-at-costaatt/"
+checked = 2026-12-31
+found_by = "script"

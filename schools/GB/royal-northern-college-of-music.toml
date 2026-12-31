@@ -1,0 +1,33 @@
+name = "Royal Northern College of Music"
+country = "GB"
+website = "https://rncm.ac.uk"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential counselling service with college counsellors."
+who = "Registered RNCM students"
+how = "Register online on the student wellbeing page."
+source = "https://www.rncm.ac.uk/study/student-wellbeing/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Togetherall"
+category = "health"
+summary = "Anonymous 24/7 online mental health community and support monitored by trained professionals."
+who = "RNCM students"
+how = "Access online via RNCM student wellbeing page."
+source = "https://www.rncm.ac.uk/study/student-wellbeing/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Students' Union advice"
+category = "other"
+summary = "Confidential, impartial advice on academic and personal issues, procedures, and representation at hearings."
+who = "Students"
+how = "Contact the RNCM Students' Union."
+source = "https://www.rncm.ac.uk/about/rncm-raise-it/rncm-raise-it-support/"
+checked = 2026-12-31
+found_by = "script"

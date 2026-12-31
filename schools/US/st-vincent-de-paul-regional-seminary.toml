@@ -1,0 +1,14 @@
+name = "St. Vincent de Paul Regional Seminary"
+country = "US"
+website = "https://www.svdp.edu/"
+
+[[offers]]
+name = "Printing"
+category = "printing"
+summary = "Free printer/copier use in the library Computer Room."
+who = "Students / library users"
+how = "Use the printer/copier in the Computer Room."
+limits = "Computer lab printers require your own paper (or $3 per 500 sheets from the library director)."
+source = "https://www.svdp.edu/library"
+checked = 2026-12-31
+found_by = "script"

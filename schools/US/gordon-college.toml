@@ -1,0 +1,25 @@
+name = "Gordon College"
+country = "US"
+website = "https://www.gordon.edu/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Latest Microsoft Office apps (Word, Excel, PowerPoint, etc.) on up to five computers plus mobile apps and OneDrive."
+who = "Current students, faculty, and staff (alumni keep web apps only)"
+how = "Sign in to the Office 365 portal using your Gordon Technology Account."
+limits = "Up to 5 Mac/PC devices; desktop apps and OneDrive end one semester after graduation."
+source = "https://www.gordon.edu/offices-services/technology/office365"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Laptops for students"
+category = "hardware"
+summary = "Temporary loaner laptops while your personal computer is being diagnosed or repaired."
+who = "Undergraduate students"
+how = "Request a loaner through Center for Technology Services (CTS)."
+limits = "First come, first served; free for the first week, then $3/day for up to 3 weeks."
+source = "https://www.gordon.edu/offices-services/technology/technology-discounts"
+checked = 2026-12-31
+found_by = "script"

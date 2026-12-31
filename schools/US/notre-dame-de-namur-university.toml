@@ -1,0 +1,14 @@
+name = "Notre Dame de Namur University"
+country = "US"
+website = "http://www.ndnu.edu"
+
+[[offers]]
+name = "Cengage Unlimited"
+category = "learning"
+summary = "Access to Cengage Unlimited's library of eTextbooks, online learning resources, and study tools integrated with Canvas."
+who = "School of Business and Management faculty and students."
+how = "Create a Cengage account and access via Canvas."
+limits = "School of Business and Management only; non-Cengage course materials may require separate purchase."
+source = "https://www.ndnu.edu/administration/cetl/teaching-with-technology/campus-technologies.html"
+checked = 2026-12-31
+found_by = "script"

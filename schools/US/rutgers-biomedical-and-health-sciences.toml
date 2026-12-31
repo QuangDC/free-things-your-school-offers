@@ -1,0 +1,24 @@
+name = "Rutgers Biomedical and Health Sciences"
+country = "US"
+website = "https://rutgershealth.org"
+
+[[offers]]
+name = "Health and counselling services"
+category = "health"
+summary = "Confidential physical and mental health services including routine physical exams, preventative care, immunization tracking, and counseling."
+who = "Rutgers Health students in Newark and New Brunswick."
+how = "Access via the Rutgers Health student resources portal."
+limits = "Newark and New Brunswick campuses."
+source = "https://rutgershealth.org/education-training/student-resources"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Teletherapy (Uwill)"
+category = "health"
+summary = "Immediate online teletherapy with a therapist chosen by preference, available evenings and weekends."
+who = "Rutgers Health students."
+how = "Schedule through the Uwill online platform or app."
+source = "https://rutgershealth.org/education-training/student-resources/health-wellness"
+checked = 2026-12-31
+found_by = "script"

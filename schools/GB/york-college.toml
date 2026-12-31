@@ -1,0 +1,23 @@
+name = "York College"
+country = "GB"
+website = "https://www.yorkcollege.ac.uk"
+
+[[offers]]
+name = "Personal training and gym"
+category = "other"
+summary = "Access to The Athletic Suite on-site gym, exercise classes, sports timetable, and free personal training from PT students."
+who = "All York College students."
+how = "Join the Enrichment Sports & Fitness programme."
+source = "https://www.yorkcollege.ac.uk/student-life/development-centres"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential counselling service provided through the Mental Health and Well-being Service."
+who = "York College students."
+how = "Access through the Mental Health and Well-being Service."
+source = "https://www.yorkcollege.ac.uk/student-life/student-support"
+checked = 2026-12-31
+found_by = "script"

@@ -3,9 +3,9 @@
 
 **Good for:** Groceries and meals when money is short.
 
-378 offers · 368 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+419 offers · 404 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
-## United States · 306 schools
+## United States · 315 schools
 
 - **Abraham Baldwin Agricultural College**: [Food pantry](https://www.abac.edu/campus_life/pantry.html) 🤖
 - **Adelphi University**: [Food pantry](https://www.adelphi.edu/student-life/health-wellness-safety/) 🤖
@@ -29,6 +29,7 @@
 - **Bemidji State University**: [Food pantry](https://www.bemidjistate.edu/student-life/support-services/basic-needs/) 🤖
 - **Berkeley City College**: [Food pantry](https://www.berkeleycitycollege.edu/basic-needs) 🤖
 - **Bowling Green State University**: [Falcon Food Pantry](https://www.bgsu.edu/ffrc/falcon-food-pantry.html)
+- **Brightpoint Community College**: [Food pantry](https://www.brightpoint.edu/services/student-support/) 🤖
 - **Bristol Community College**: [Food pantry](https://bristolcc.edu/studentservices/resources/foodpantry.html) 🤖
 - **Brookdale Community College**: [Nutrition Hub food and essentials](https://www.brookdalecc.edu/mental-health-wellness-resources/wellness-center/feed-the-future/) 🤖
 - **Broward College**: [Seahawk Marketplace](https://www.broward.edu/students/seahawk-outreach/)
@@ -49,6 +50,7 @@
 - **Cascadia College**: [Kodiak Cave food pantry](https://www.cascadia.edu/student-resources/health-and-wellness-support/kodiak_cave.aspx) 🤖
 - **Central Alabama Community College**: [Food pantry](https://www.cacc.edu/cacc-life/food-pantry) 🤖
 - **Central Michigan University**: [Food pantry](https://ignite.cmich.edu/project/31375) 🤖
+- **Centralia College**: [Food pantry](http://www.centralia.edu/resources/student-life/default.aspx) 🤖
 - **Cerro Coso Community College**: [CC Marketplace free food and supplies](https://www.cerrocoso.edu/services-and-resources/basic-needs/cc-marketplace.html) 🤖
 - **Chadron State College**: [Food pantry](https://www.csc.edu/basic-needs/food/) 🤖
 - **Chaffey College**: [Panther Bucks farmers market vouchers](https://www.chaffey.edu/spops/panther-care/index.php) 🤖
@@ -64,6 +66,7 @@
 - **Columbia College**: [Food pantry](https://www.columbiasc.edu/koala-community/current-students/student-affairs/bookstore-koala-pantry) 🤖
 - **Community College of Aurora**: [Food pantry](https://ccaurora.edu/students/division-of-student-success/office-of-student-advocacy/) 🤖
 - **Concordia College - Moorhead**: [Cobber Food Pantry](https://www.concordiacollege.edu/news/details/concordia-cobbers-tackle-food-insecurity-with-state-grant/) 🤖
+- **Concordia Seminary**: [Food pantry](https://www.csl.edu/campus-life/food-bank/) 🤖
 - **Contra Costa College**: [Compass Market](https://www.contracosta.edu/student-support/basic-needs/), [Student meals program](https://www.contracosta.edu/student-support/basic-needs/campus-resource-guide/) 🤖
 - **CUNY Baruch College**: [Food pantry](https://studentaffairs.baruch.cuny.edu/dean-of-students/bearcat-food-pantry/) 🤖
 - **CUNY City Tech**: [Food pantry](https://www.citytech.cuny.edu/student-life/food-pantry.aspx) 🤖
@@ -71,6 +74,7 @@
 - **CUNY John Jay College of Criminal Justice**: [Food pantry](https://www.jjay.cuny.edu/student-life/wellness-center/food-pantry) 🤖
 - **CUNY Medgar Evers College**: [Cougar Country food pantry](https://www.mec.cuny.edu/student-success/transition-academy/) 🤖
 - **Cypress College**: [Campus food pantry](https://www.cypresscollege.edu/financial-aid/cypress-college-aid-programs/) 🤖
+- **D'Youville University**: [Food pantry (The Campus Cupboard)](https://www.dyu.edu/campus-life/support-services/wellness-lodge) 🤖
 - **Dakota State University**: [Food pantry](https://dsu.edu/student-life/counseling-center/trojan-pantry.html) 🤖
 - **Dallas College**: [Campus food pantries](https://www.dallascollege.edu/resources/food-pantries/) 🤖
 - **Delaware County Community College**: [Food pantry](https://www.dccc.edu/student-support-services/) 🤖
@@ -113,6 +117,7 @@
 - **Indian Hills Community College**: [Food pantry](https://indianhills.edu/life/studentlife/wallysminimarket.php) 🤖
 - **Indian River State College**: [Food pantry](https://irsc.edu/student-life/health-wellness/) 🤖
 - **Indiana University Bloomington**: [Crimson Cupboard food pantry](https://bloomington.iu.edu/admissions/orientation/orientation-steps/first-year/index.html) 🤖
+- **Indiana University Bloomington College of Arts and Sciences**: [Food pantry](https://college.indiana.edu/student-portal/support-services/index.html) 🤖
 - **Indiana University Indianapolis**: [Paws' Pantry](https://studentaffairs.indianapolis.iu.edu/care-support/paws-pantry.html)
 - **Indiana University South Bend**: [Food pantry](https://southbend.iu.edu/students/student-support-services/aes/index.html) 🤖
 - **Indiana University Southeast**: [South Eats Pantry](https://southeast.iu.edu/personal-counseling/supportive-services.html) 🤖
@@ -124,6 +129,7 @@
 - **James Madison University**: [Food pantry](https://www.jmu.edu/ssh/food/index.shtml#pantry) 🤖
 - **Jamestown Community College**: [Student Food Pantry](https://www.sunyjcc.edu/support/get-help/food-pantry)
 - **Kennesaw State University**: [KSU Campus Pantry](https://campus.kennesaw.edu/current-students/student-affairs/wellbeing/care-services/community-resources/campus-pantry.php)
+- **Keweenaw Bay Ojibwa Community College**: [Seed lending library](https://www.kbocc.edu/students/library/seed-lending-library/) 🤖
 - **King University**: [Food pantry](https://www.king.edu/student-life/resources-for-students/food-pantry/) 🤖
 - **Lamar State College Orange**: [Food pantry](https://www.lsco.edu/student-life/resources-support/gator-food-pantry-clothing-closet.php) 🤖
 - **Lamar State College-Port Arthur**: [Food pantry](https://www.lamarpa.edu/student-services/) 🤖
@@ -154,6 +160,7 @@
 - **Mission College**: [Food pantry](https://missioncollege.edu/student-services/free-meals/index.html) 🤖, [Campus meals](https://missioncollege.edu/news/mission-fall-2026-your-mission-your-way-free-tuition-support.html) 🤖
 - **Mississippi Delta Community College**: [Food pantry](https://www.msdelta.edu/student-life/trojan-stock-aid.php) 🤖
 - **Mississippi State University**: [Bully's Pantry free vending machine](https://www.students.msstate.edu/resources/msu-food-security-network)
+- **Missouri Valley University**: [Food pantry](https://www.moval.edu/health-wellness/) 🤖
 - **Moberly Area Community College**: [Food pantry](https://www.macc.edu/student-affairs/campus-community-resources-for-students/) 🤖
 - **Modesto Junior College**: [Food pantry](https://www.mjc.edu/basicneeds/calfresh.html) 🤖
 - **Mohawk Valley Community College**: [Campus Cupboard food and supplies (Rome)](https://mvcc.edu/c3/daily-living-needs.php) 🤖
@@ -274,6 +281,7 @@
 - **Tiffin University**: [Food pantry](https://www.tiffin.edu/life-at-tu/dragon-pantry/) 🤖
 - **Tougaloo College**: [Food pantry](https://www.tougaloo.edu/student-support-pantry) 🤖
 - **Tri-County Technical College**: [Food pantry](http://www.tctc.edu/life-at-tctc/student-services-and-support/student-support/student-support-food-pantry/) 🤖
+- **Trinity Evangelical Divinity School**: [Open Hands pantry](https://www.tiu.edu/divinity/student-life/families/) 🤖
 - **Tulane University**: [Food pantry](https://cmvss.tulane.edu/personal-pantry) 🤖
 - **Tulsa Community College**: [Food pantry](https://www.tulsacc.edu/support/resources/food-transportation) 🤖
 - **Tuskegee University**: [Food pantry](https://www.tuskegee.edu/student-affairs/dean-of-students.html) 🤖
@@ -292,6 +300,7 @@
 - **University of Montana**: [Food pantry](https://www.umt.edu/asum/agencies/food-pantry/default.php) 🤖
 - **University of New Orleans**: [Food pantry](https://www.lsuneworleans.edu/privateerpantry) 🤖
 - **University of Pittsburgh at Johnstown**: [Food pantry](https://www.johnstown.pitt.edu/student-life/living/student-food-pantry) 🤖
+- **University of Rio Grande and Rio Grande Community College**: [Food pantry](https://www.rio.edu/campus-life/redzone/grab-and-go) 🤖
 - **University of Southern Indiana**: [Archie's Pantry food and personal care](https://www.usi.edu/archies-pantry) 🤖
 - **University of Texas Medical Branch**: [Food pantry](https://www.utmb.edu/studentlife/student-food-pantry1) 🤖
 - **University of Wisconsin - LaCrosse**: [Food pantry](https://www.uwlax.edu/info/campus-life/) 🤖
@@ -334,14 +343,36 @@
 - **Victoria University**: [VUSU Pantry free groceries](https://www.vu.edu.au/current-students/advice-support/cost-of-living-financial-support), [SecondBite free frozen meal packs](https://www.vu.edu.au/student-experience/advice-support/cost-of-living-financial-support/free-meals-for-vu-students)
 - **Western Sydney University**: [Western Pantry food](https://www.westernsydney.edu.au/news-centre/stories/2025/western-pantry-a-lifeline-for-students), [Community Breakfasts on campus](https://www.westernsydney.edu.au/currentstudents/current_students/services_and_facilities/student_welfare_services2/financial_support)
 
-## United Kingdom · 6 schools
+## United Kingdom · 28 schools
 
+- **Bath College**: [College meals](https://www.bathcollege.ac.uk/student-information/financial-support-and-bursaries) 🤖
+- **Bournemouth and Poole College**: [College meals](https://www.thecollege.co.uk/college/student-life/student-support/free-meals-at-college) 🤖
+- **Capital City College Group**: [Breakfast](https://www.capitalccg.ac.uk/students/college-life) 🤖, [Meals](https://www.capitalccg.ac.uk/students/course-fees-and-financial-help) 🤖
+- **Carshalton College**: [College meals](https://stcg.ac.uk/students/fees-and-finance/students-aged-16-19/free-college-meals) 🤖
+- **Coleg Cambria**: [Breakfast and lunch](https://cambria.ac.uk/free-breakfast-lunch/) 🤖
+- **College of North West London**: [College meals](https://ucg.ac.uk/student-life/student-support/financial-support) 🤖
+- **College of West Anglia**: [Meals](https://cwa.ac.uk/student-life-and-support/information-for-applicants/financial-help) 🤖
+- **Croydon College**: [College meals](https://croydon.ac.uk/students/information-for-current-students-parents/financial-support/) 🤖
+- **HSDC**: [Student meals](https://www.hsdc.ac.uk/life-at-hsdc/finance-and-travel-support/financial-support/free-student-meals/) 🤖
+- **Kirklees College**: [Breakfast](https://kirkleescollege.ac.uk/student-support/financial-support/) 🤖
+- **Leicester College**: [School meals](https://leicestercollege.ac.uk/student-information/learner-support-funds) 🤖
+- **Myerscough College**: [College meals](https://www.myerscough.ac.uk/students/bursary/) 🤖
+- **Northampton College**: [Meals](https://www.northamptoncollege.ac.uk/student-support/bursaries-and-finance) 🤖
+- **Queen Alexandra College**: [School meals](https://www.qac.ac.uk/students/student-and-free-school-meals-awards/12.htm) 🤖
+- **Richmond upon Thames College**: [College meals](https://www.rutc.ac.uk/students/fees-and-financial-support) 🤖
 - **Royal College of Art**: [Cost of Living Fund food vouchers](https://www.rca.ac.uk/study/the-rca-experience/living-costs/)
 - **Runshaw College**: [Food pantry](https://runshaw.ac.uk/runshaws-food-bank-spreading-kindness-this-christmas/) 🤖
+- **South Devon College**: [Morning toast](https://www.southdevon.ac.uk/help-and-advice/wellbeing-support-for-you/) 🤖
+- **South Staffordshire College**: [Meals](https://www.southstaffs.ac.uk/learner-services/student-finance/) 🤖
+- **Southport College**: [College meals](https://www.southport.ac.uk/student-support/college-financial-support) 🤖, [Breakfast](https://www.southport.ac.uk/student-life/facilities) 🤖
+- **St Helens College**: [Breakfast](https://www.sthelens.ac.uk/student-support/financial-support/ways-we-can-help/) 🤖
+- **Stanmore College**: [College meals](https://stanmore.ac.uk/students/financial-support/) 🤖
 - **Swansea University**: [Surplus food fridge and Monday free food](https://hwb.swansea.ac.uk/support-wellbeing/cost-of-living/)
+- **The Sixth Form College, Solihull**: [College meals](https://www.solihullsfc.ac.uk/student-life/financial-support) 🤖, [Breakfast and food pantry](https://www.solihullsfc.ac.uk/student-life/financial-support) 🤖
 - **Ulster University**: [Lifestyle Hub essentials and Food Bank fridges](https://www.uusu.org/impact-25/actions-on-uu-students-basic-needs/)
 - **University of Manchester**: [Community fridge and SU Eats meal kits](https://www.studentsupport.manchester.ac.uk/finances/unexpected-financial-need/), [Free breakfasts at the Learning Commons and in exam season](https://www.studentsupport.manchester.ac.uk/finances/unexpected-financial-need/)
 - **University of York**: [Food pantry](https://www.york.ac.uk/students/support/money-housing/cost-of-living/) 🤖
+- **West College Scotland**: [Green Room eco-larders](https://www.westcollegescotland.ac.uk/students/support-services/sanctuaries-nooks-and-green-rooms/) 🤖, [Breakfast](https://www.westcollegescotland.ac.uk/students/support-services/sanctuaries-nooks-and-green-rooms/) 🤖
 
 ## Argentina · 1 school
 
@@ -358,14 +389,18 @@
 - **Universidade Federal do Rio de Janeiro**: [University restaurant meals (Auxílio Alimentação)](https://ufrj.br/ensino-e-pesquisa/assistencia-estudantil/beneficios-atuais/) 🤖
 - **University of São Paulo**: [Emergency free meals at university restaurants](https://prip.usp.br/servicos/alimentacao/)
 
-## Canada · 8 schools
+## Canada · 12 schools
 
+- **Alberta Bible College**: [Community lunches](https://www.abccampus.ca/student-development/) 🤖
+- **Champlain College Saint-Lambert**: [Food pantry (Banque alimentaire)](https://champlainsaintlambert.ca/fr/continuing-education-student-services/) 🤖
+- **Cégep de Saint-Félicien**: [Food pantry (Amigo Frigo)](https://cegepstfe.ca/association-etudiante/) 🤖
 - **Lambton College**: [Lion's Heart emergency food bank](https://www.lambtoncollege.ca/student-supports/lions-heart) 🤖
 - **Laurentian University of Sudbury**: [Food pantry](https://laurentian.ca/services/support/food-bank) 🤖
 - **McGill University**: [Happy Belly weekly vegan meals](https://www.mcgill.ca/student-accounts/tuition-fees/fee-descriptions)
 - **Mount Allison University**: [Food pantry](https://mta.ca/current-students/student-life/eating-campus/mount-allison-food-pantry) 🤖
 - **Mount Saint Vincent University**: [Food pantry](https://www.msvu.ca/academics/library/services/borrowing-services/wellness-pantry-donations/) 🤖
 - **Seneca College**: [Seneca Soup Program](https://www.senecapolytechnic.ca/student-services-and-support/financial-supports.html) 🤖
+- **Seven Generations Education Institute**: [Breakfasts and lunches](https://www.7generations.org/student-supports/) 🤖, [Food pantry](https://www.7generations.org/student-supports/) 🤖
 - **University of the Fraser Valley**: [Food pantry](https://www.ufv.ca/student-experience-office/wellness-programs/ufv-food-pantry/) 🤖
 - **University of Toronto**: [UTSU Food Bank](https://www.utsu.ca/food-bank/)
 
@@ -415,6 +450,10 @@
 ## Norway · 1 school
 
 - **University of Agder**: [Student breakfast (Gratis studentfrokost)](https://www.uia.no/studier/for-studenter/arrangementer/studentfrokost-krs-12-januar.html) 🤖
+
+## Philippines · 1 school
+
+- **University of Perpetual Help System JONELTA - GMA Campus**: [Coffee](https://uphsl.edu.ph/university-library/) 🤖
 
 ## Romania · 1 school
 

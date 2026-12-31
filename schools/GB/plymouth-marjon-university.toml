@@ -1,0 +1,14 @@
+name = "Plymouth Marjon University"
+country = "GB"
+website = "http://marjon.ac.uk"
+
+[[offers]]
+name = "Interlibrary loan"
+category = "library"
+summary = "Source study items not in stock temporarily from other institutions."
+who = "Current students"
+how = "Submit an Inter-Library Loan Request online."
+limits = "5/yr (1st/2nd yr & Foundation), 12/yr (3rd yr & PGCE), 20/course (PG/Masters), 100/course (Research); fees apply after."
+source = "https://www.marjon.ac.uk/student-life/library/interlibrary-loans-and-sconul/"
+checked = 2026-12-31
+found_by = "script"

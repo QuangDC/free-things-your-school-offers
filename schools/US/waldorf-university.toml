@@ -1,0 +1,14 @@
+name = "Waldorf University"
+country = "US"
+website = "http://www.waldorf.edu"
+
+[[offers]]
+name = "Interlibrary loan"
+category = "library"
+summary = "Borrow items from other libraries through Waldorf Library ILL (usually arrives in 5-7 days)."
+who = "Waldorf University library users/students."
+how = "Submit an interlibrary loan request through the library."
+limits = "If borrowing cost exceeds what the library can absorb, patron may be asked to cover part of the cost."
+source = "https://waldorf.edu/departments/library/interlibrary-loan/"
+checked = 2026-12-31
+found_by = "script"

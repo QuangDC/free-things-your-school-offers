@@ -1,0 +1,13 @@
+name = "Williams Baptist University"
+country = "US"
+website = "http://williamsbu.edu/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential 50–60 minute counselling sessions with a Licensed Professional Counselor (LPC)."
+who = "All students, faculty, and staff"
+how = "Contact WBU Counseling Services."
+source = "https://williamsbu.edu/counseling/"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,13 @@
+name = "Kampala International University in Tanzania"
+country = "TZ"
+website = "https://www.kiut.ac.tz"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential academic, emotional, and social counselling with no limits on session duration or frequency."
+who = "All undergraduate, postgraduate, international students, and staff"
+how = "Visit the Counseling and Guidance Unit across from the Student Loan Board Office (Mon–Fri, 8am–5pm)."
+source = "https://kiut.ac.tz/students/students_life/counseling_and_guidance_services"
+checked = 2026-12-31
+found_by = "script"

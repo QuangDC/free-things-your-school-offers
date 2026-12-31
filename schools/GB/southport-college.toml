@@ -1,0 +1,46 @@
+name = "Southport College"
+country = "GB"
+website = "https://www.southport.ac.uk/"
+
+[[offers]]
+name = "Travel pass"
+category = "transport"
+summary = "Free bus or train travel pass usable on Stagecoach, Arriva, or Merseyrail networks."
+who = "Full-time Further Education students living more than 1 mile from college."
+how = "Apply via the PayMyStudent portal after enrolling."
+limits = "16-18 living >3 miles not means tested; 16-18 living 1-2.9 miles and 19+ are means tested."
+source = "https://www.southport.ac.uk/student-support/college-financial-support"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "College meals"
+category = "food"
+summary = "Free lunches for eligible students receiving qualifying household benefits."
+who = "Students aged 16-18 (or 19 in year 2 / 19-24 with EHCP) meeting benefit eligibility."
+how = "Apply via the PayMyStudent portal after enrolling."
+limits = "Must meet benefit eligibility criteria."
+source = "https://www.southport.ac.uk/student-support/college-financial-support"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Breakfast"
+category = "food"
+summary = "Free breakfasts for students arriving early at college."
+who = "Southport College students arriving early."
+how = "Visit the college canteen area."
+limits = "For students arriving early."
+source = "https://www.southport.ac.uk/student-life/facilities"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Campus gym"
+category = "other"
+summary = "Fitness Suite with gym equipment, cardio machines, and free weights."
+who = "Southport College students."
+how = "Use the Fitness Suite in the Sports Hall."
+source = "https://www.southport.ac.uk/student-life/facilities"
+checked = 2026-12-31
+found_by = "script"

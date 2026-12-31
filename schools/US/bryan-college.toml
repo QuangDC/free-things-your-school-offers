@@ -1,0 +1,34 @@
+name = "Bryan College"
+country = "US"
+website = "https://www.bryan.edu/"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "One-on-one and group peer tutoring plus student success coaching; BCO students also have Tutor.com."
+who = "All Bryan College undergraduate, BCO, and dual enrollment students"
+how = "Schedule through the Academic Resource Center (or Tutor.com in Brightspace for BCO)."
+source = "https://www.bryan.edu/academics/student-resources/academic-resource-center/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Individual, couples, and group mental health counselling through BCCS."
+who = "Bryan College residential and commuter students enrolled in Fall or Spring"
+how = "Call 775-7450 to contact Counseling Services."
+limits = "Fall and Spring semesters only (closed in summer); no extra cost beyond the mandatory Health Service Fee."
+source = "https://www.bryan.edu/campus/campus-services/counseling-services/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Interlibrary loan"
+category = "library"
+summary = "Borrow items not owned by Bryan College Library from other libraries."
+who = "Current Bryan College students, faculty, and staff"
+how = "Click 'Request Item through Interlibrary Loan' in the Library Discovery System."
+source = "https://library.bryan.edu/ill"
+checked = 2026-12-31
+found_by = "script"

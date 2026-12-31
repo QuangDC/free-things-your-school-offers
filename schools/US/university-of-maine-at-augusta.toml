@@ -1,0 +1,14 @@
+name = "University of Maine at Augusta"
+country = "US"
+website = "http://www.uma.edu/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential mental health counselling in person (Augusta/Bangor) or virtually via Zoom, plus daily drop-in hours."
+who = "All University of Maine at Augusta students"
+how = "Call (207) 621-3344 or email umacounseling@maine.edu."
+limits = "Drop-in hours (Mon–Fri, 12–1 p.m.) require being physically in Maine during the Zoom call."
+source = "https://www.uma.edu/academics/student-services/counseling-services/"
+checked = 2026-12-31
+found_by = "script"

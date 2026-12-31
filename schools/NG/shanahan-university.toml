@@ -1,0 +1,13 @@
+name = "Shanahan University"
+country = "NG"
+website = "https://shanahanuni.edu.ng/contact/"
+
+[[offers]]
+name = "Shuttle bus"
+category = "transport"
+summary = "Free campus shuttle service taking students to the temporary site when needed."
+who = "Shanahan University students"
+limits = "Runs to the temporary site when needed."
+source = "https://shanahanuni.edu.ng/campus-life/"
+checked = 2026-12-31
+found_by = "script"

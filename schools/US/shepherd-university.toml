@@ -1,0 +1,24 @@
+name = "Shepherd University"
+country = "US"
+website = "https://www.shepherd.edu/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft 365 apps including Outlook, Excel, PowerPoint, Word, OneNote, Teams, OneDrive, and Sway."
+who = "Shepherd students, faculty, and staff"
+how = "Click Email at the top of the main Shepherd webpage to sign in."
+source = "https://www.shepherd.edu/edtech/microsoft-365"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential on-campus short-term counselling services."
+who = "All students"
+how = "Visit the campus counselling service."
+limits = "Primarily short-term; outside referrals are not paid by the university."
+source = "https://www.shepherd.edu/counseling"
+checked = 2026-12-31
+found_by = "script"

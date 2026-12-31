@@ -1,0 +1,24 @@
+name = "Lehman College"
+country = "US"
+website = "http://www.lehman.edu/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential individual and group therapy for emotional, developmental, and psychological concerns."
+who = "Lehman College students"
+how = "Contact the Counseling Center."
+limits = "No services outside office hours or on holidays."
+source = "https://www.lehman.edu/student-affairs/counseling-center/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "The 10-Minute Mind"
+category = "health"
+summary = "App-based mindfulness program that sends daily meditations."
+who = "Lehman College students with a CUNY email"
+how = "Sign up with your CUNY email."
+source = "https://www.lehman.edu/student-affairs/counseling-center/services/"
+checked = 2026-12-31
+found_by = "script"

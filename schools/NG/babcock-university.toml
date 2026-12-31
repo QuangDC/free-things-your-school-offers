@@ -1,0 +1,13 @@
+name = "Babcock University"
+country = "NG"
+website = "https://babcock.edu.ng"
+
+[[offers]]
+name = "Interlibrary loan"
+category = "library"
+summary = "Sources books and monographs from libraries worldwide when not held by Babcock's library."
+who = "Registered Babcock University students"
+how = "Request through the Babcock University Library."
+source = "https://babcock.edu.ng/library"
+checked = 2026-12-31
+found_by = "script"

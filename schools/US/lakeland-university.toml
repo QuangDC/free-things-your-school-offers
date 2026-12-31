@@ -1,0 +1,24 @@
+name = "Lakeland University"
+country = "US"
+website = "http://www.lakeland.edu"
+
+[[offers]]
+name = "Peer support counselling"
+category = "health"
+summary = "Confidential online peer support sessions with NASPA-trained Peer Support Providers via doxy.me."
+who = "Lakeland University students"
+how = "Book an appointment and join via the doxy.me link (no download required)."
+limits = "Up to four 45-minute sessions per concern."
+source = "https://lakeland.edu/student-experience/health-and-counseling/counseling-services"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Academic coaching"
+category = "learning"
+summary = "Individual and group academic coaching for subjects, writing, study skills, and time management (in person or virtual)."
+who = "All currently enrolled Lakeland students"
+how = "Book an appointment at the Hayssen Academic Resource Center (2nd floor, Esch Library)."
+source = "https://lakeland.edu/student-experience/academic-services"
+checked = 2026-12-31
+found_by = "script"

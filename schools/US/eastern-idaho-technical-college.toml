@@ -1,0 +1,35 @@
+name = "Eastern Idaho Technical College"
+country = "US"
+website = "https://cei.edu/"
+
+[[offers]]
+name = "Printing"
+category = "printing"
+summary = "On-campus printing for students via PaperCut Mobility Print."
+who = "CEI students"
+how = "Connect to CEIGUEST Wi-Fi and install the PaperCut Mobility Print client."
+limits = "On campus only."
+source = "https://www.cei.edu/it-help-desk"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Short-term, confidential individual counselling in person or via Zoom through the CEI Counseling Center."
+who = "Students enrolled in at least 1 credit hour (and upcoming Fall students in summer)"
+how = "Request an appointment or walk in at Christofferson Building 3, Room 353."
+limits = "WTCE and CCR courses excluded; max once per week; short-term only."
+source = "https://www.cei.edu/counseling-center-procedures"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Interlibrary loan"
+category = "library"
+summary = "Interlibrary loan service through the Richard and Lila J. Jordan Library."
+who = "CEI students / library patrons"
+how = "Request through the CEI Library."
+source = "https://www.cei.edu/library"
+checked = 2026-12-31
+found_by = "script"

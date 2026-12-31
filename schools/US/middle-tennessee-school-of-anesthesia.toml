@@ -1,0 +1,13 @@
+name = "Middle Tennessee School of Anesthesia"
+country = "US"
+website = "http://www.mtsa.edu"
+
+[[offers]]
+name = "Printing"
+category = "printing"
+summary = "Print and copy stations available at no cost in the Learning Resource Center."
+who = "Students"
+how = "Use the print/copy stations in the Learning Resource Center."
+source = "https://www.mtsa.edu/student-services/"
+checked = 2026-12-31
+found_by = "script"

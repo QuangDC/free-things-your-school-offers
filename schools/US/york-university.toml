@@ -1,0 +1,35 @@
+name = "York University"
+country = "US"
+website = "https://www.york.edu/"
+
+[[offers]]
+name = "York Community Center"
+category = "other"
+summary = "Free admission to the York Community Center paid for by the Office of Student Life."
+who = "Undergraduate students"
+how = "Paid by the Office of Student Life."
+limits = "Undergraduate students only; August through end of April."
+source = "https://www.york.edu/student-life/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "York Public Schools athletic events"
+category = "culture"
+summary = "Free admission to York Public Schools athletic events."
+who = "Faculty, staff, and students"
+how = "Attend events as a York University student."
+limits = "Does not include family members."
+source = "https://www.york.edu/student-life/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "On-campus mental health counseling services."
+who = "Enrolled York University students"
+how = "Contact the Director of Counseling Services at 402-363-5701."
+source = "https://www.york.edu/student-life-office/counseling-services.php"
+checked = 2026-12-31
+found_by = "script"

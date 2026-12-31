@@ -1,0 +1,13 @@
+name = "Barclay College"
+country = "US"
+website = "http://www.barclaycollege.edu"
+
+[[offers]]
+name = "Logos Bible Software"
+category = "software"
+summary = "Logos 9 Full Feature Upgrade with 445 resources/books and the ABHE Essentials Library, kept permanently after graduation."
+who = "Barclay College graduate students"
+how = "Provided through the Barclay College graduate program partnership with Logos."
+source = "https://www.barclaycollege.edu/graduate/logos-bible-software/"
+checked = 2026-12-31
+found_by = "script"

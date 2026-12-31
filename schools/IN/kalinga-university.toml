@@ -1,0 +1,24 @@
+name = "Kalinga University"
+country = "IN"
+website = "https://kalingauniversity.ac.in"
+
+[[offers]]
+name = "Campus health clinic"
+category = "health"
+summary = "On-campus health clinic staffed by a doctor and nurse providing consultation and urgent care at no charge."
+who = "Kalinga University students and staff."
+how = "Visit the on-campus health clinic."
+source = "https://kalingauniversity.ac.in/student-welfare"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Annual health checkup camps"
+category = "health"
+summary = "Annual free health checkup camps organized in collaboration with various hospitals."
+who = "Kalinga University students and faculty."
+how = "Attend the annual campus health checkup camps."
+limits = "Organized annually."
+source = "https://kalingauniversity.ac.in/student-welfare"
+checked = 2026-12-31
+found_by = "script"

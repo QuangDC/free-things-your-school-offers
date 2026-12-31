@@ -1,0 +1,14 @@
+name = "Bluefield University"
+country = "US"
+website = "https://www.bluefield.edu/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential individual and group counselling for psychological, emotional, and developmental support."
+who = "Currently enrolled undergraduate on-campus and online students"
+how = "Email the Center for Counseling & Wellness to schedule a session."
+limits = "Undergraduate students only."
+source = "https://www.bluefield.edu/experience-bluefield-university/student-life/"
+checked = 2026-12-31
+found_by = "script"

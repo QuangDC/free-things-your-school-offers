@@ -1,0 +1,24 @@
+name = "Johnson University"
+country = "US"
+website = "http://johnsonu.edu/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential personal counseling provided by faculty and supervised graduate students."
+who = "Students"
+how = "Contact the University Counseling Center in Myrtle Hall (865-251-2217)."
+limits = "Tennessee campus; Mon-Fri 8:00 a.m. to 5:00 p.m."
+source = "https://johnsonu.edu/student-life/for-parents/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Academic Support Center"
+category = "learning"
+summary = "Coaching on writing, paper reviews, tutoring (in-person and online), study skills, and time management."
+who = "All current students"
+how = "Make an appointment with the Academic Support Center."
+source = "https://johnsonu.edu/student-life/academic-support/"
+checked = 2026-12-31
+found_by = "script"

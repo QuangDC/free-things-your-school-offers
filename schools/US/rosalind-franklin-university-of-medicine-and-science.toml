@@ -1,0 +1,14 @@
+name = "Rosalind Franklin University of Medicine and Science"
+country = "US"
+website = "https://www.rosalindfranklin.edu/"
+
+[[offers]]
+name = "Campus gym"
+category = "other"
+summary = "24-hour fitness center with cardio machines, free weights, spin bikes, circuit equipment, punching bag, and floor mats."
+who = "All students and staff with a valid RFU ID"
+how = "Enter Rothstein Warden Centennial Learning Center Room L.043 with your RFU ID."
+limits = "Closed Mon/Wed/Fri 10:30pm-11:00pm for cleaning."
+source = "https://www.rosalindfranklin.edu/campus-life/fitness-recreation/fitness-center/"
+checked = 2026-12-31
+found_by = "script"

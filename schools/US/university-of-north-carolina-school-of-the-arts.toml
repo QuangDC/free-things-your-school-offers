@@ -1,0 +1,35 @@
+name = "University of North Carolina School of the Arts"
+country = "US"
+website = "https://www.uncsa.edu/"
+
+[[offers]]
+name = "Adobe Creative Cloud"
+category = "software"
+summary = "Full enterprise access to Adobe Creative Cloud apps for use on personal computers and campus labs."
+who = "All currently enrolled UNCSA students"
+how = "Use the invitation sent to your @artist.uncsa.edu email and sign in via Single Sign-On."
+limits = "Active only while enrolled; becomes inactive after leaving UNCSA."
+source = "https://www.uncsa.edu/information-technology/adobe-creative-cloud.aspx"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Uwill teletherapy"
+category = "health"
+summary = "24/7/365 online teletherapy with licensed clinical therapists and mental health crisis line."
+who = "Any UNCSA student"
+how = "Access through UNCSA's Uwill partnership page."
+source = "https://www.uncsa.edu/current-students/health-wellness/counseling-center/uwill.aspx"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential individual and group counselling with licensed counselors at the Counseling Center."
+who = "Full-time UNCSA students"
+how = "Contact the UNCSA Counseling Center."
+limits = "Full-time students; no session limit."
+source = "https://www.uncsa.edu/current-students/health-wellness/counseling-center/"
+checked = 2026-12-31
+found_by = "script"

@@ -3,9 +3,9 @@
 
 **Good for:** When yours breaks, or you never had one.
 
-666 offers · 545 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+676 offers · 555 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
-## United States · 450 schools
+## United States · 459 schools
 
 - **Adelphi University**: [Laptops for students](https://www.adelphi.edu/library-services/) 🤖
 - **Alamance Community College**: [Laptops for students](https://library.alamancecc.edu/library/laptops) 🤖
@@ -35,6 +35,7 @@
 - **Bowling Green State University**: [Laptops for students](https://www.bgsu.edu/its/students/laptop-loan/sllp-agreement) 🤖
 - **Bridgewater State University**: [Laptops for students](https://www.bridgew.edu/student-life/technology/itloaners) 🤖
 - **Brigham Young University–Hawaii**: [Laptops for students](https://academiccommons.byuh.edu/) 🤖
+- **Brightpoint Community College**: [Laptops for students](https://www.brightpoint.edu/services/technology-support/) 🤖
 - **Bristol Community College**: [Laptops for students](https://libguides.bristolcc.edu/access_services/chromebook) 🤖
 - **Broward College**: [Loaner laptops](https://www.broward.edu/students/seahawk-outreach/)
 - **Butler University**: [Laptops for students](https://www.butler.edu/library/services/equipment/) 🤖
@@ -118,6 +119,8 @@
 - **Erie Community College**: [Laptops for students](https://libanswers.ecc.edu/faq/352267) 🤖
 - **Evergreen Valley College**: [Laptops for students](https://www.evc.edu/services/it-resources/laptop-loan.html) 🤖
 - **Fairfield University**: [Laptops for students](https://www.fairfield.edu/library/services/computerprinterscopiers/) 🤖
+- **Fashion Institute of Technology**: [Camera and media equipment loans](https://www.fitnyc.edu/academics/library/technology/) 🤖
+- **Ferrum College**: [Outdoor equipment rental](https://www.ferrum.edu/student-life/norton-outdoors/) 🤖
 - **Flathead Valley Community College**: [Laptops for students](https://www.fvcc.edu/student-services/library) 🤖
 - **Fletcher Technical Community College**: [Laptops for students](https://library.fletcher.edu/services/FletcherLibraryEquipment) 🤖, [Camera and equipment loans](https://library.fletcher.edu/students) 🤖
 - **Flint Hills Technical College**: [Laptops for students](https://fhtc.edu/academics/college-resources/library/) 🤖
@@ -132,6 +135,7 @@
 - **Front Range Community College**: [Laptops for students](https://www.frontrange.edu/student-experience/support-services/index.html) 🤖
 - **Fullerton College**: [Laptops for students](https://library.fullcoll.edu/laptop-semester-loan-program/) 🤖
 - **Galveston College**: [Laptops for students](https://library.gc.edu/about/borrowing-technology) 🤖
+- **Gardner–Webb University**: [Laptop virus removal & tech help](https://gardner-webb.edu/resources/technology-resources/faqs/) 🤖
 - **Gavilan College**: [Laptops for students](https://www.gavilan.edu/library/laptopsupport.php) 🤖
 - **George C Wallace State Community College-Dothan**: [Laptops for students](https://wallace.edu/campus-life-resources/helpdesk/technology-checkout-for-students/) 🤖
 - **George C Wallace State Community College-Hanceville**: [Laptops for students](https://www.wallacestate.edu/library/laptop-loan.html) 🤖
@@ -141,6 +145,7 @@
 - **Georgia Southern University**: [Laptops for students](https://www.georgiasouthern.edu/library) 🤖, [Camera and equipment loans](https://www.georgiasouthern.edu/library) 🤖
 - **Georgia Southwestern State University**: [Laptops for students](https://www.gsw.edu/library/services) 🤖
 - **Georgian Court University**: [Laptops for students](https://georgian.edu/academics/library/) 🤖
+- **Gordon College**: [Laptops for students](https://www.gordon.edu/offices-services/technology/technology-discounts) 🤖
 - **Grand Rapids Community College**: [Laptop vending machines and semester tech loans](https://www.grcc.edu/students-resources/student-life-leadership/get-help/technology-resources)
 - **Grand Valley State University**: [Library laptop loans](https://www.gvsu.edu/library/borrow-a-laptop-7.htm)
 - **Grayson College**: [Laptops for students](https://www.grayson.edu/grayson-cares/laptop-loan-program/index.html) 🤖
@@ -234,10 +239,12 @@
 - **Morton College**: [Laptops for students](https://www.morton.edu/library-about) 🤖
 - **Mount Holyoke College**: [Laptops for students](https://lits.mtholyoke.edu/materials/borrowing-renewing) 🤖, [Camera and equipment loans](https://lits.mtholyoke.edu/about-lits/service-desks/media-services) 🤖
 - **Mount Saint Joseph College**: [Laptops for students](https://library.msj.edu/services/laptops) 🤖
+- **Mount Vernon Nazarene University**: [Outdoor equipment rentals](https://mvnu.edu/life-at-mvnu/campus-life/rec-equipement-rentals/) 🤖
 - **Mountwest Community and Technical College**: [Laptops for students](https://www.mctc.edu/laptop-program/) 🤖, [Camera and equipment loans](https://www.mctc.edu/student-services/student-support/) 🤖
 - **Muskegon Community College**: [Laptops for students](https://www.muskegoncc.edu/student-resources/jayhawk-resource-hub/) 🤖
 - **Nashua Community College**: [Laptops for students](https://nashuacc.edu/current-students/campus-resources/basic-needs-resources/) 🤖
 - **National University**: [Laptops for students](https://www.nu.edu/student-services/sas-veteran-student-success/) 🤖
+- **Naval War College**: [iPad and course materials loan](https://usnwc.edu/Academics-and-Programs/Academic-Resources/Student-Support) 🤖
 - **New Jersey City University**: [Laptops for students](https://www.kean.edu/student-support) 🤖
 - **New Mexico Junior College**: [Camera and equipment loans](https://www.nmjc.edu/resource_service/library/index.aspx) 🤖
 - **New Mexico State University**: [Laptops for students](https://library.nmsu.edu/services/computing-printing.html) 🤖
@@ -338,6 +345,7 @@
 - **Southern State Community College**: [Laptops for students](https://www.sscc.edu/library/kajeet-hotspot.shtml) 🤖
 - **Southern Utah University**: [Laptops for students](https://www.suu.edu/library/map.html) 🤖, [Camera and equipment loans](https://www.suu.edu/library/map.html) 🤖
 - **Southwest Virginia Community College**: [Laptops for students](https://www.sw.edu/resources/laptop) 🤖
+- **Southwestern Adventist University**: [Outdoor equipment rental](https://swau.edu/campus-life/housing-dining/) 🤖
 - **Southwestern College (swccd.edu)**: [Laptops for students](https://www.swccd.edu/student-life/learning-communities/index.aspx) 🤖
 - **Southwestern Community College (southwesterncc.edu)**: [Laptops for students](https://www.southwesterncc.edu/library/holt-library/) 🤖, [Camera and equipment loans](https://www.southwesterncc.edu/library/holt-library/) 🤖
 - **Southwestern Oregon Community College**: [Laptops for students](https://www.socc.edu/resources/library/) 🤖
@@ -384,6 +392,7 @@
 - **University of Arkansas**: [Student Technology Center and Digital Media Lab loans](https://librariesblog.uark.edu/free-resources-at-the-university-of-arkansas-i-wish-i-knew-about-as-a-freshman/)
 - **University of Arkansas at Little Rock**: [Laptops for students](https://ualr.edu/studentsuccess/cares-laptop-program/) 🤖
 - **University of Arkansas at Pine Bluff**: [Camera and equipment loans](https://uapb.edu/academics/john-brown-watson-memorial-library/) 🤖
+- **University of Arkansas Grantham**: [Laptops for students](https://www.uagrantham.edu/student-support/laptop-offer/) 🤖
 - **University of California, Berkeley**: [Student Technology Equity Program (STEP)](https://life.berkeley.edu/borrowing-at-berkeley/), [Jacobs Institute tool lending](https://life.berkeley.edu/borrowing-at-berkeley/)
 - **University of California, Irvine**: [Laptops for students](https://www.lib.uci.edu/locations-hours/grunigen-medical-library) 🤖, [Camera and equipment loans](https://www.lib.uci.edu/get-help/getting-started-at-the-libraries) 🤖
 - **University of California, Riverside**: [Camera and equipment loans](https://library.ucr.edu/using-the-library/technology-equipment) 🤖, [Laptops for students](https://library.ucr.edu/about/faqs) 🤖
@@ -530,11 +539,12 @@
 
 - **Katholieke Universiteit Leuven, Campus Kortrijk**: [Sports equipment loan (uitleendienst sportmateriaal)](https://kulak.kuleuven.be/nl/studeren/studentenvoorzieningen/Studentenleven/sportcultuur) 🤖
 
-## Canada · 20 schools
+## Canada · 21 schools
 
 - **Camosun College**: [Laptops for students](https://www.camosun.bc.ca/services/library/borrow) 🤖
 - **Centennial College**: [Laptops for students](https://library.centennialcollege.ca/faqs/) 🤖
 - **College of New Caledonia**: [Laptops for students](https://www.cnc.bc.ca/services/library/technology/technology-lending-services) 🤖, [Camera and equipment loans](https://www.cnc.bc.ca/services/library/technology/technology-lending-services) 🤖
+- **Cégep Garneau**: [Course equipment loans (Prêt de matériel)](https://espace-etudiant.cegepgarneau.ca/aide-et-soutien/aide-financiere-et-alimentaire/soutien-de-l-association-etudiante/) 🤖
 - **Kwantlen Polytechnic University**: [Laptops for students](https://www.kpu.ca/library/studentlaptoploans) 🤖
 - **Langara College**: [Laptops for students](https://langara.ca/library/using-library/borrowing) 🤖
 - **Laurentian University of Sudbury**: [Laptops for students](https://biblio.laurentian.ca/guides/equipment) 🤖

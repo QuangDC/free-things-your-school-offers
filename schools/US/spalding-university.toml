@@ -1,0 +1,23 @@
+name = "Spalding University"
+country = "US"
+website = "https://spalding.edu/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential mental health and psychological services offered in person, virtually, and by telehealth at CaPS."
+who = "Spalding University students"
+how = "Email caps@spalding.edu or call (502) 873-4486 to schedule."
+source = "https://spalding.edu/caps/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office suite available to install on multiple personal computers."
+who = "Spalding University students"
+how = "Access through your Spalding Office 365 account."
+source = "https://spalding.edu/campus-life/student-technology-resources/"
+checked = 2026-12-31
+found_by = "script"

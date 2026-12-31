@@ -1,0 +1,24 @@
+name = "Doncaster College"
+country = "GB"
+website = "http://www.don.ac.uk"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential counselling with trained college counsellors starting with a 30-minute assessment."
+who = "All Doncaster College students."
+how = "Call 01302 553741, email, submit the booking form, or visit room N413."
+limits = "Term time, Mon-Fri 8am-5pm (other times sometimes available on request)."
+source = "https://don.ac.uk/student-life/student-support/counselling/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Period products"
+category = "health"
+summary = "Free period products available to pick up whenever needed at the Wellbeing Centre."
+who = "Doncaster College students."
+how = "Pick up from the Wellbeing Centre (open 8:30am-4pm)."
+source = "https://don.ac.uk/student-life/student-support/wellbeing-centre/"
+checked = 2026-12-31
+found_by = "script"

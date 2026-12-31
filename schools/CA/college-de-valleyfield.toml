@@ -1,0 +1,13 @@
+name = "Collège de Valleyfield"
+country = "CA"
+website = "https://www.cegepvalleyfield.ca/"
+
+[[offers]]
+name = "Antidote Web"
+category = "software"
+summary = "Cloud edition of Antidote with grammar checker, dictionaries, and language guides in a web browser."
+who = "Students of Cégep de Valleyfield"
+how = "Go to Omnivox -> Soutien informatique pour étudiant -> Antidote section."
+source = "https://www.cegepvalleyfield.ca/soutien-technologique-et-informatique/"
+checked = 2026-12-31
+found_by = "script"

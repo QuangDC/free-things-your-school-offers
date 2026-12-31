@@ -1,0 +1,23 @@
+name = "Simpson University"
+country = "US"
+website = "https://www.simpsonu.edu"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Peer tutoring, group study sessions, academic coaching, Scholar Hours, and testing/accessibility support."
+who = "All Simpson University students"
+how = "Request an appointment through the Academic Success Center."
+source = "https://simpsonu.edu/student-development/student-success-center/academic-success-center/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Unlimited in-house mental health counselling sessions through The Well."
+who = "Simpson University students"
+how = "Contact The Well Mental Health Services on campus."
+source = "https://simpsonu.edu/student-development/student-success-center/"
+checked = 2026-12-31
+found_by = "script"

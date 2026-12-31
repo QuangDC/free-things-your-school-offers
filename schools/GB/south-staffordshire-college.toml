@@ -1,0 +1,24 @@
+name = "South Staffordshire College"
+country = "GB"
+website = "http://www.southstaffs.ac.uk"
+
+[[offers]]
+name = "Togetherall"
+category = "health"
+summary = "Anonymous 24/7 online peer mental health support community monitored by professionals."
+who = "Students with a college email address"
+how = "Register online with your college email address."
+source = "https://www.southstaffs.ac.uk/learner-services/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Meals"
+category = "food"
+summary = "Free Meals in Further Education for eligible full-time students."
+who = "16–19 year olds (or 24+ with EHCP) meeting residency and benefit criteria"
+how = "Apply through learner services / student finance."
+limits = "Must meet residency criteria and receive (or have parents receiving) Universal Credit or Immigration & Asylum Act Part VI support."
+source = "https://www.southstaffs.ac.uk/learner-services/student-finance/"
+checked = 2026-12-31
+found_by = "script"

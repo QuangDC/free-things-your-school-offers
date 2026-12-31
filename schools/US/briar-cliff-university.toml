@@ -1,0 +1,24 @@
+name = "Briar Cliff University"
+country = "US"
+website = "http://www.briarcliff.edu"
+
+[[offers]]
+name = "Regular season sports tickets"
+category = "culture"
+summary = "Free admission to all regular season campus athletic games with a student ID."
+who = "Students with a student ID"
+how = "Show your student ID at regular season games."
+limits = "Regular season games only."
+source = "https://www.briarcliff.edu/current-chargers/get-involved/student-support-services"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Career closet"
+category = "career"
+summary = "Charger Closet provides donated professional clothing (jackets, blazers, slacks, shoes, accessories) for free."
+who = "Briar Cliff University students"
+how = "Visit the Charger Closet on campus."
+source = "https://www.briarcliff.edu/current-chargers/get-involved/student-support-services/charger-closet"
+checked = 2026-12-31
+found_by = "script"

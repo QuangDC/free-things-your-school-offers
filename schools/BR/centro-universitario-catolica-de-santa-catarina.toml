@@ -1,0 +1,14 @@
+name = "Centro Universitário - Católica de Santa Catarina"
+country = "BR"
+website = "http://www.catolicasc.org.br"
+
+[[offers]]
+name = "Microsoft software (Programa Software Legal)"
+category = "software"
+summary = "Set of Microsoft software licenses and activation keys provided through Católica SC's Microsoft agreement."
+who = "Regularly enrolled Católica SC students and faculty"
+how = "Complete registration via the notification email, or contact suporte@catolicasc.org.br."
+limits = "1 computer per user; personal, non-commercial use only; annual validation required; active while enrolled. Specific titles not listed."
+source = "https://www.catolicasc.org.br/academicos/programa-software-legal/"
+checked = 2026-12-31
+found_by = "script"

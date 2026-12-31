@@ -1,0 +1,63 @@
+name = "University of the Highlands and Islands"
+country = "GB"
+website = "http://www.uhi.ac.uk"
+
+[[offers]]
+name = "National Instruments software"
+category = "software"
+summary = "Free National Instruments software license for eligible STEM students."
+who = "Eligible UHI STEM students"
+how = "Download via UHI LIS Software Downloads."
+source = "https://www.uhi.ac.uk/en/lis/software-downloads/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Microsoft 365 apps for eligible UHI students."
+who = "Eligible UHI students"
+how = "Download via UHI LIS Software Downloads."
+source = "https://www.uhi.ac.uk/en/lis/software-downloads/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "MATLAB"
+category = "software"
+summary = "MATLAB Home Use license for eligible students."
+who = "Eligible UHI students"
+how = "Download via UHI LIS Software Downloads."
+source = "https://www.uhi.ac.uk/en/lis/software-downloads/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "NVivo"
+category = "software"
+summary = "NVivo Home Use license for eligible students."
+who = "Eligible UHI students"
+how = "Download via UHI LIS Software Downloads."
+source = "https://www.uhi.ac.uk/en/lis/software-downloads/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "SPSS"
+category = "software"
+summary = "IBM SPSS Statistics Home Use license for eligible students."
+who = "Eligible UHI students"
+how = "Download via UHI LIS Software Downloads."
+source = "https://www.uhi.ac.uk/en/lis/software-downloads/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Online Surveys"
+category = "software"
+summary = "Free access to the Online Surveys tool for eligible UHI students."
+who = "Eligible UHI students"
+how = "Access via UHI LIS Software Downloads."
+source = "https://www.uhi.ac.uk/en/lis/software-downloads/"
+checked = 2026-12-31
+found_by = "script"

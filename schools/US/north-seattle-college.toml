@@ -1,0 +1,13 @@
+name = "North Seattle College"
+country = "US"
+website = "http://www.northseattle.edu"
+
+[[offers]]
+name = "Adobe Creative Cloud"
+category = "software"
+summary = "Remote access to Adobe Creative Cloud applications from home via Central computer labs."
+who = "Students"
+how = "Connect remotely through the Central computer labs linked on the software page."
+source = "https://northseattle.edu/student-media-center/software"
+checked = 2026-12-31
+found_by = "script"

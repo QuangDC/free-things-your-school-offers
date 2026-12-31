@@ -1,0 +1,35 @@
+name = "Mars Hill University"
+country = "US"
+website = "https://www.mhu.edu/"
+
+[[offers]]
+name = "Printing"
+category = "printing"
+summary = "No charge to make photocopies or print at Renfro Library (B&W) and Mindspace (color, 24/7 during school year)."
+who = "MHU students, faculty, and staff."
+how = "Print from library/campus computers; use PawPrints in Cornwell Hall for large/non-academic jobs."
+limits = "Mindspace color printer is 24/7 during the school year; PawPrints handles flyers/posters/large jobs."
+source = "http://library.mhu.edu/services/technology/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Student Health Center"
+category = "health"
+summary = "Physician, PA, or nurse practitioner care for sick and injured students at the Student Health Center."
+who = "Mars Hill University students."
+how = "Call 828-689-1243 starting at 8:00 AM for a same-day appointment."
+limits = "No physician services on the third Wednesday of each month, summer terms, holidays, or breaks."
+source = "https://www.mhu.edu/campus-life/support-resources/student-health-center/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Short- and long-term confidential counseling, couples counseling on request, consultations, and counseling groups."
+who = "All Mars Hill University students."
+how = "Contact the Mars Hill University Counseling Center."
+source = "https://www.mhu.edu/campus-life/support-resources/counseling-center/"
+checked = 2026-12-31
+found_by = "script"

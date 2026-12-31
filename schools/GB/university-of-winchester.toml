@@ -1,0 +1,33 @@
+name = "University of Winchester"
+country = "GB"
+website = "https://www.winchester.ac.uk/"
+
+[[offers]]
+name = "Period and sexual health supplies"
+category = "health"
+summary = "Reusable and single-use period products, condoms, pregnancy tests, and personal safety equipment."
+who = "All University of Winchester students"
+how = "Pick up from the Students' Union Advice Centre Freebie Bin."
+source = "https://www.winchester.ac.uk/Winchester-Student-Union/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Student advice centre"
+category = "other"
+summary = "Independent, impartial support on academic appeals, misconduct, complaints, wellbeing, money, and housing."
+who = "University of Winchester students"
+how = "Visit winchesterstudents.co.uk/advice or the Students' Union Advice Centre."
+source = "https://www.winchester.ac.uk/Winchester-Student-Union/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential one-off and ongoing counselling and mental health advice from experienced counsellors."
+who = "All University of Winchester students"
+how = "Book an appointment through the Mental Wellbeing Service (available within 24–48 hours)."
+source = "https://www.winchester.ac.uk/Student-Life/Student-Support/Wellbeing/"
+checked = 2026-12-31
+found_by = "script"

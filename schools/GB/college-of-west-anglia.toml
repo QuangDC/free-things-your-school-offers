@@ -1,0 +1,35 @@
+name = "College of West Anglia"
+country = "GB"
+website = "http://www.cwa.ac.uk/"
+
+[[offers]]
+name = "Meals"
+category = "food"
+summary = "Daily meal credit added to student ID cards for use at college food outlets on attendance days."
+who = "Eligible students receiving specified benefits or low-income households"
+how = "Apply online through the financial support portal."
+limits = "Up to £4.00 per day; days attending college only; income/benefit criteria apply."
+source = "https://cwa.ac.uk/student-life-and-support/information-for-applicants/financial-help"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Shuttle bus (Cambridge campus)"
+category = "transport"
+summary = "Daily shuttle bus running between Cambridge North railway station and the Cambridge campus."
+who = "All students studying at the Cambridge campus"
+how = "Apply for a space online; wear your CWA lanyard and show your student card."
+limits = "Cambridge campus only; first come, first served; college days only."
+source = "https://cwa.ac.uk/student-life-and-support/information-for-applicants/cambridge-shuttle-bus-cambridge-north"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Careers advice"
+category = "career"
+summary = "Impartial one-to-one careers advice and guidance from the Careers Team."
+who = "Current CWA students"
+how = "Request a one-to-one careers meeting using the online booking form."
+source = "https://cwa.ac.uk/student-life-and-support/careers/careers-advice-and-meeting"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,13 @@
+name = "City of Wolverhampton College"
+country = "GB"
+website = "http://www.wolvcoll.ac.uk"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential counselling service with qualified counsellors working to BACP ethical standards."
+who = "City of Wolverhampton College students"
+how = "Book an appointment through staff in the Student Hub."
+source = "https://www.wolvcoll.ac.uk/support/wellbeing-support/counselling-services/"
+checked = 2026-12-31
+found_by = "script"

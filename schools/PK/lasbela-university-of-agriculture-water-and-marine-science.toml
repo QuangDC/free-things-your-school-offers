@@ -1,0 +1,14 @@
+name = "Lasbela University of Agriculture, Water and Marine Science"
+country = "PK"
+website = "http://www.luawms.edu.pk/"
+
+[[offers]]
+name = "Microsoft OneDrive"
+category = "storage"
+summary = "1 TB of OneDrive cloud storage via web browser and desktop app."
+who = "Students and faculty members"
+how = "Access through LUAWMS Microsoft 365 Services."
+limits = "1 TB disk space."
+source = "https://www.luawms.edu.pk/Academics/Microsoft365"
+checked = 2026-12-31
+found_by = "script"

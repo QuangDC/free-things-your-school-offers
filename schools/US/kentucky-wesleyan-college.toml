@@ -1,0 +1,14 @@
+name = "Kentucky Wesleyan College"
+country = "US"
+website = "https://kwc.edu/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential individual, couples, and group mental health counselling through the Counseling Services Office."
+who = "All Kentucky Wesleyan College students"
+how = "Visit Administration Building Room 213 or call 270-852-3183."
+limits = "Included in Health and Wellness fees; no additional charge."
+source = "https://kwc.edu/campus-life/campus-resources/health-and-wellness/"
+checked = 2026-12-31
+found_by = "script"

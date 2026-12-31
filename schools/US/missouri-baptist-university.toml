@@ -1,0 +1,35 @@
+name = "Missouri Baptist University"
+country = "US"
+website = "http://www.mobap.edu"
+
+[[offers]]
+name = "Campus gym"
+category = "health"
+summary = "Free membership to the Sports and Recreation Complex Fitness Center with cardio equipment, machines, and free weights."
+who = "Current MBU students, faculty, and staff"
+how = "Sign the electronic waiver in MyMBU Self-Service and show a valid MBU ID at entry."
+limits = "Membership starts on first day of enrolled classes; reduced/closed schedule on breaks and summer."
+source = "https://www.mobap.edu/student-life/campus-life/fitness-center/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Group fitness classes"
+category = "health"
+summary = "Weekly instructor-led group fitness classes in the Sports and Recreation Complex; equipment provided."
+who = "Students, faculty, and staff"
+how = "Attend classes in the Group Fitness Room (SRC 304); schedules at the SRC desk."
+limits = "Offered in fall and spring semesters."
+source = "https://www.mobap.edu/student-life/campus-life/fitness-center/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Crisis counselling, after-care support, and mental health resources/referrals."
+who = "MBU students"
+how = "Contact MBU Counseling Services."
+source = "https://www.mobap.edu/student-life/student-services/counseling-services/"
+checked = 2026-12-31
+found_by = "script"

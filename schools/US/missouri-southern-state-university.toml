@@ -1,0 +1,14 @@
+name = "Missouri Southern State University"
+country = "US"
+website = "http://www.mssu.edu"
+
+[[offers]]
+name = "Printing"
+category = "printing"
+summary = "One-time preloaded PaperCut printing allowance of $16.00 (160 B&W pages or 32 color pages)."
+who = "All MSSU students"
+how = "Print from library student workstations using your PaperCut account."
+limits = "One-time $16.00 allowance; non-refundable and non-transferable."
+source = "https://www.mssu.edu/academics/library/library-devices.php"
+checked = 2026-12-31
+found_by = "script"

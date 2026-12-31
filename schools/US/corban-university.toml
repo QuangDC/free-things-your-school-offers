@@ -1,0 +1,14 @@
+name = "Corban University"
+country = "US"
+website = "https://www.corban.edu/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Short-term confidential on-campus counselling at the Corban Counseling Center."
+who = "Current undergraduate students"
+how = "Email counseling@corban.edu to schedule an appointment."
+limits = "Undergraduate students; short-term; by appointment only; external referrals at student expense."
+source = "https://www.corban.edu/students/counseling-services/"
+checked = 2026-12-31
+found_by = "script"

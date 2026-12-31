@@ -1,0 +1,14 @@
+name = "Beaconhouse National University"
+country = "PK"
+website = "https://www.bnu.edu.pk/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "On-campus personal counseling services (does not cover career advising)."
+who = "Beaconhouse National University students"
+how = "Email campuscounselor@bnu.edu.pk with your weekly availability."
+limits = "Off-campus referrals are at the student's expense."
+source = "https://www.bnu.edu.pk/counseling-center"
+checked = 2026-12-31
+found_by = "script"

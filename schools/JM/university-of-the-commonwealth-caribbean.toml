@@ -1,0 +1,13 @@
+name = "University of the Commonwealth Caribbean"
+country = "JM"
+website = "http://www.ucc.edu.jm"
+
+[[offers]]
+name = "Institutional AI tools"
+category = "ai"
+summary = "Access to artificial intelligence tools provided through UCC's institutional AI initiative."
+who = "Students, corporate learners, faculty, and staff"
+how = "Access through UCC's institutional AI initiative."
+source = "https://www.ucc.edu.jm/node/3199"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,14 @@
+name = "American National University"
+country = "US"
+website = "https://www.an.edu/"
+
+[[offers]]
+name = "ASCEND training courses"
+category = "learning"
+summary = "32 self-paced, non-credit career-ready training courses (~2 hours each) covering AI, health sciences, career, and study skills."
+who = "American National University students worldwide."
+how = "Register through Canvas and take as many courses as you like."
+limits = "Non-credit-bearing."
+source = "https://an.edu/ascend/"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,23 @@
+name = "Bermuda College"
+country = "BM"
+website = "https://www.college.bm/"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Individual tutoring (math, writing, study strategies, computing, accounting) and time-management/study-skills workshops at C.L.A.S."
+who = "All registered Bermuda College students"
+how = "Visit the Centre for Learning and Academic Success (C.L.A.S.)."
+source = "https://www.college.bm/index.php/student-resources/centre-for-learning-and-academic-success"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Tutor.com"
+category = "learning"
+summary = "24/7 online tutoring service provided by Bermuda College through Moodle."
+who = "Registered Bermuda College students"
+how = "Log into Moodle first, then open the Tutor.com link."
+source = "https://www.college.bm/index.php/student-resources/centre-for-learning-and-academic-success"
+checked = 2026-12-31
+found_by = "script"

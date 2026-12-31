@@ -1,0 +1,14 @@
+name = "Rush University"
+country = "US"
+website = "http://www.rushu.rush.edu"
+
+[[offers]]
+name = "Interlibrary Loan"
+category = "library"
+summary = "Electronic delivery of journal articles/book chapters and shipping of physical print/media items."
+who = "Students, faculty, and staff"
+how = "Log in to ILLiad with your Rush username and password to register and place requests."
+limits = "Dissertations, complete ebooks, and government documents are normally excluded."
+source = "https://library.rush.edu/borrowing/ill"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,14 @@
+name = "Naropa University"
+country = "US"
+website = "http://www.naropa.edu"
+
+[[offers]]
+name = "TimelyCare"
+category = "health"
+summary = "24/7 virtual health and well-being platform with phone or video visits with licensed providers."
+who = "Naropa University students"
+how = "Visit timelycare.com/naropa or download the TimelyCare app and register with your school email."
+limits = "Accessible from anywhere in the United States."
+source = "https://www.naropa.edu/life-at-naropa/student-support/telehealth-counseling/"
+checked = 2026-12-31
+found_by = "script"

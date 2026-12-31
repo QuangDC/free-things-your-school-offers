@@ -1,0 +1,13 @@
+name = "Haaga-Helia University of Applied Sciences"
+country = "FI"
+website = "https://www.haaga-helia.fi/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Downloadable Microsoft Office 365 apps for personal home computers."
+who = "All Haaga-Helia students"
+how = "Sign in at https://m365.cloud.microsoft/apps and click Install Apps."
+source = "https://www.haaga-helia.fi/en/study/software-use-home"
+checked = 2026-12-31
+found_by = "script"

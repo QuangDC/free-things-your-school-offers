@@ -1,0 +1,25 @@
+name = "North Central University"
+country = "US"
+website = "https://www.northcentral.edu/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential short-term personal counselling through the Student Development office."
+who = "Traditional students currently attending North Central University"
+how = "Set up an appointment through the Student Development office."
+limits = "Short-term (4–8 sessions); traditional students."
+source = "https://www.northcentral.edu/student-life/recreation-and-wellness/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Textbook eBooks"
+category = "library"
+summary = "Free eBook access to roughly 20% of required course textbooks each semester through T.J. Jones Library."
+who = "North Central University students"
+how = "Access through T.J. Jones Library."
+limits = "Approximately 20% of required textbooks each semester."
+source = "https://libguides.northcentral.edu/c.php?g=1300106"
+checked = 2026-12-31
+found_by = "script"

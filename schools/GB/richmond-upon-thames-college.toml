@@ -1,0 +1,14 @@
+name = "Richmond upon Thames College"
+country = "GB"
+website = "https://www.rutc.ac.uk/"
+
+[[offers]]
+name = "College meals"
+category = "food"
+summary = "Daily free college meal worth £5 per day (£2.66 statutory topped up by HRUC) for eligible students."
+who = "Students from households in receipt of Universal Credit (from 2026/27)."
+how = "Apply online through the PayMyStudent portal."
+limits = "Subject to available funds; Universal Credit household eligibility required."
+source = "https://www.rutc.ac.uk/students/fees-and-financial-support"
+checked = 2026-12-31
+found_by = "script"

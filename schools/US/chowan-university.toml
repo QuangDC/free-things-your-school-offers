@@ -1,0 +1,44 @@
+name = "Chowan University"
+country = "US"
+website = "https://www.chowan.edu/"
+
+[[offers]]
+name = "Teletherapy"
+category = "health"
+summary = "Private, confidential, immediate online teletherapy mental health support available anytime, anywhere."
+who = "All Chowan University students."
+how = "Access via the Student Life portal link."
+source = "https://www.chowan.edu/campus-life/student-life/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Printing"
+category = "printing"
+summary = "Cross-campus printing access and wireless printing for mobile users in select labs."
+who = "Chowan University students."
+how = "Print wirelessly from a laptop to printers in Whitaker Library and McSweeney Hall or campus labs."
+limits = "500 free pages per year."
+source = "https://www.chowan.edu/academics/academicaffairs/information-technology/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office Professional Plus 2016 available to all registered students at no cost."
+who = "All registered Chowan University students."
+how = "Go to office.com and sign in with your Chowan email and password."
+source = "https://www.chowan.edu/academics/academicaffairs/information-technology/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Interlibrary loan"
+category = "library"
+summary = "Free interlibrary loan service to request books, videos, and articles not owned by Whitaker Library."
+who = "Chowan University students."
+how = "Fill out the ILL Request Form or click 'Request Item' in the catalog."
+source = "https://libguides.chowan.edu/ill"
+checked = 2026-12-31
+found_by = "script"

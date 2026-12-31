@@ -1,0 +1,14 @@
+name = "American Jewish University"
+country = "US"
+website = "http://www.aju.edu/"
+
+[[offers]]
+name = "Telehealth (TimelyCare)"
+category = "health"
+summary = "24/7 virtual health and mental health support from licensed providers via phone or secure video from anywhere in the U.S."
+who = "Degree-seeking students in the Masor School (BA, MA, EdD) and Ziegler School (MA)."
+how = "Access through the TimelyCare mobile app or website; no insurance required."
+limits = "U.S. only; eligible degree-seeking students only; up to 12 scheduled counseling visits per year."
+source = "https://aju.edu/current-students/"
+checked = 2026-12-31
+found_by = "script"

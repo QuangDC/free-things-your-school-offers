@@ -1,0 +1,13 @@
+name = "Australian Film Television and Radio School"
+country = "AU"
+website = "http://www.aftrs.edu.au/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential counselling for mental health, stress, anxiety, conflict, and related issues."
+who = "AFTRS students"
+how = "Self-refer using the booking link on the Student Hub via the Student Centre."
+source = "https://www.aftrs.edu.au/students/current-students/student-support/"
+checked = 2026-12-31
+found_by = "script"

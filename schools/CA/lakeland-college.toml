@@ -1,0 +1,14 @@
+name = "Lakeland College"
+country = "CA"
+website = "http://www.lakelandcollege.ca/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Short-term, accessible, and compassionate confidential psychological counselling services."
+who = "Lakeland College students."
+how = "Contact Lakeland's counsellors through Health Services."
+limits = "Short-term counselling model."
+source = "https://lakelandcollege.ca/student-life-supports/other-services/health-services/counsellors.html"
+checked = 2026-12-31
+found_by = "script"

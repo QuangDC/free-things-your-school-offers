@@ -1,0 +1,89 @@
+name = "Massachusetts College of Art and Design"
+country = "US"
+website = "http://www.massart.edu"
+
+[[offers]]
+name = "Google Workspace"
+category = "cloud"
+summary = "Google Workspace collaboration tools licensed for campus and virtual access."
+who = "Students, faculty, and staff"
+how = "Access with your MassArt account."
+limits = "While attending MassArt."
+source = "https://massart.edu/academics/technology/services/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Zoom"
+category = "software"
+summary = "Zoom video conferencing licensed for campus and virtual access."
+who = "Students, faculty, and staff"
+how = "Access with your MassArt account."
+limits = "While attending MassArt."
+source = "https://massart.edu/academics/technology/services/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Adobe Creative Cloud"
+category = "software"
+summary = "Adobe Creative Cloud art and design suite provided at no extra charge."
+who = "Students, faculty, and staff"
+how = "Access through MassArt's licensing agreement."
+limits = "While attending MassArt."
+source = "https://massart.edu/academics/technology/services/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Microsoft Office"
+category = "software"
+summary = "Microsoft Office desktop applications (Word, Excel, PowerPoint)."
+who = "Students, faculty, and staff"
+how = "Access on campus computer labs or via MassArt licensing."
+limits = "Service portal notes students use it in campus computer labs; OneDrive/365 apps not supported."
+source = "https://massart.edu/academics/technology/services/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "LinkedIn Learning"
+category = "learning"
+summary = "Online video training platform covering Adobe, Autodesk, Microsoft Office, and business skills."
+who = "Students, faculty, and staff"
+how = "Sign in through MassArt's licensing access."
+limits = "While attending MassArt."
+source = "https://massart.edu/academics/technology/services/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Short-term psychotherapy, referrals, and mental health resources, in-person or virtual."
+who = "Any MassArt undergraduate or graduate student"
+how = "Email or call the Counseling Center to request a first appointment."
+limits = "Off-campus referrals are not free."
+source = "https://massart.edu/student-life/health-and-well-being/mental-health-counseling/#faqs"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "MartyAid / Uwill"
+category = "health"
+summary = "Immediate 24-hour phone support from a licensed counselor regardless of health insurance."
+who = "All students"
+how = "Call (617) 879-7760 and press 1."
+source = "https://massart.edu/student-life/health-and-well-being/mental-health-counseling/#faqs"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Headspace"
+category = "health"
+summary = "Mindful meditation and stress reduction app."
+who = "All MassArt students"
+how = "Sign up using MassArt student access."
+source = "https://massart.edu/student-life/health-and-well-being/mental-health-counseling/#faqs"
+checked = 2026-12-31
+found_by = "script"

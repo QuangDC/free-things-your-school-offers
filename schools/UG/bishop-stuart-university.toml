@@ -1,0 +1,13 @@
+name = "Bishop Stuart University"
+country = "UG"
+website = "http://www.bsu.ac.ug/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential personal, academic, and career counselling from the Counselling and Guidance office."
+who = "Bishop Stuart University students"
+how = "Visit the Counselling and Guidance Unit."
+source = "https://www.bsu.ac.ug/student-gateway/university-services/counselling-and-guidance/"
+checked = 2026-12-31
+found_by = "script"

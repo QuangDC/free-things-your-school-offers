@@ -1,0 +1,14 @@
+name = "Northeastern Illinois University"
+country = "US"
+website = "http://www.neiu.edu/"
+
+[[offers]]
+name = "ILTS Content Exam workshops"
+category = "learning"
+summary = "Zoom workshops with strategies and support for passing Illinois teacher licensure content exams."
+who = "Enrolled Goodwin College of Education students"
+how = "Sign up at the start of each semester via the GCOE Content Exam Prep site in D2L."
+limits = "Fall, spring, and summer semesters on Zoom; education teacher candidates."
+source = "https://www.neiu.edu/academics/colleges-departments/education/about-our-college/teacher-licensure-policies-information-and-entitlements-endorsements"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,24 @@
+name = "Culinary Institute of America"
+country = "US"
+website = "https://www.ciachef.edu"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential individual counseling, crisis intervention, and off-campus referrals through CAPS."
+who = "CIA students (California campus)"
+how = "Contact the CAPS office."
+source = "https://www.ciachef.edu/cia-california-counseling-and-psychological-services/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Tutoring, disability services, and mentoring at the Library Learning Commons in Greystone."
+who = "CIA California (Greystone) students"
+how = "Visit Margie Schubert Library, room 306, Greystone main building."
+limits = "California (Greystone) campus only."
+source = "https://www.ciachef.edu/cia-california-counseling-and-psychological-services/"
+checked = 2026-12-31
+found_by = "script"

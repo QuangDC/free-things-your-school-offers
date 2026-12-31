@@ -1,0 +1,14 @@
+name = "Harlow College"
+country = "GB"
+website = "https://www.harlow-college.ac.uk"
+
+[[offers]]
+name = "Enrichment activities"
+category = "culture"
+summary = "Weekly enrichment activities such as football, Brazilian Jiu-Jitsu, gaming, and cooking lessons."
+who = "Harlow College and Stansted Airport College students"
+how = "Explore and sign up at the Enrichment Fair when starting college."
+limits = "Dedicated afternoon each week."
+source = "https://www.harlow-college.ac.uk/student-life/enrichment-opportunities/"
+checked = 2026-12-31
+found_by = "script"

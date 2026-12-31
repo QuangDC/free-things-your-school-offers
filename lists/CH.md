@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Switzerland
 
-**25 offers · 11 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**26 offers · 12 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
@@ -11,6 +11,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[HES-SO : UAS Western Switzerland](CH/hes-so-uas-western-switzerland.md)** · 3 offers, 3 software and subscriptions
 - **[PHSG - Pädagogische Hochschule St.Gallen](CH/phsg-padagogische-hochschule-st-gallen.md)** · 1 offer
 - **[PHTG - Pädagogische Hochschule Thurgau](CH/phtg-padagogische-hochschule-thurgau.md)** · 2 offers
+- **[University of Applied Sciences of the Grisons](CH/university-of-applied-sciences-of-the-grisons.md)** · 1 offer
 - **[University of Teacher Education in Special Needs (HfH)](CH/university-of-teacher-education-in-special-needs-hfh.md)** · 5 offers, 5 software and subscriptions
 - **[Universität Bern](CH/universitat-bern.md)** · 1 offer
 - **[Universität Luzern](CH/universitat-luzern.md)** · 5 offers, 5 software and subscriptions

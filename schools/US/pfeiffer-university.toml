@@ -1,0 +1,13 @@
+name = "Pfeiffer University"
+country = "US"
+website = "http://www.pfeiffer.edu"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Full Office 365 suite including Word, Excel, PowerPoint, Outlook, and OneNote for desktop, web, and mobile."
+who = "All Pfeiffer University students, faculty, and staff"
+how = "Sign in at office.com with your Pfeiffer email address, username, and password, then install."
+source = "https://techsupport.pfeiffer.edu/support/solutions/articles/4000196804-how-to-install-office-365"
+checked = 2026-12-31
+found_by = "script"

@@ -3,14 +3,14 @@
 
 **Good for:** Explaining, summarising, coding help. Check your course rules first.
 
-111 offers · 102 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+114 offers · 105 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
 - [GitHub Copilot Student](https://docs.github.com/en/copilot/how-tos/copilot-on-github/set-up-copilot/enable-copilot/set-up-for-students): AI coding assistant with unlimited code completions plus a set allowance for chat and agent use.
 - [Camber Student plan](https://education.github.com/pack): An AI agent for data and scientific work.
 
-## United States · 61 schools
+## United States · 62 schools
 
 - **Alvernia University**: [Grammarly Premium](https://www.alvernia.edu/current-students/academic-success-center) 🤖
 - **Arizona State University**: [ChatGPT Edu](https://ai.asu.edu/ai-tools/chatgpt-edu)
@@ -66,6 +66,7 @@
 - **University of Louisville**: [Adobe, Gemini and Copilot software bundle](https://louisville.edu/its/its-students)
 - **University of Massachusetts Lowell**: [Copilot Chat](https://www.uml.edu/it) 🤖
 - **University of Pittsburgh at Johnstown**: [Claude for Education](https://www.digital.pitt.edu/) 🤖, [Google Gemini](https://www.digital.pitt.edu/) 🤖
+- **University of the Cumberlands**: [ChatGPT Edu](https://www.ucumberlands.edu/student-life/student-services/information-technology-services/chatgpt-edu) 🤖
 - **Utah Valley University**: [Grammarly](https://www.uvu.edu/euts/software/index.html) 🤖
 - **Valdosta State University**: [Microsoft Copilot](https://www.valdosta.edu/technology-services-resources/apps-software/m365/copilot.php) 🤖
 - **Wake Forest University**: [Microsoft Copilot](https://is.wfu.edu/software/) 🤖
@@ -95,11 +96,12 @@
 - **University of Wolverhampton**: [Microsoft Copilot](https://www.wlv.ac.uk/its/get-your-digital-on/microsoft-365/copilot-chat/) 🤖
 - **University of York**: [Google Gemini](https://www.york.ac.uk/about/ai/education/) 🤖
 
-## Canada · 5 schools
+## Canada · 6 schools
 
 - **Conestoga College**: [Grammarly](https://lib.conestogac.on.ca/grammarly) 🤖
 - **MacEwan University**: [Grammarly](https://library.macewan.ca/research-and-writing/grammarly) 🤖
 - **Mount Royal University**: [Google Gemini](https://www.mtroyal.ca/AI/index.htm) 🤖
+- **Nicola Valley Institute of Technology**: [Grammarly](https://www.nvit.ca/students/current-students/tech-access/) 🤖
 - **University of Alberta**: [Google Gemini and Gemini Notebook (NotebookLM)](https://guides.library.ualberta.ca/generative-ai/which-tool)
 - **University of Prince Edward Island**: [Grammarly](https://www.upei.ca/accessibility/adaptive-technology) 🤖
 
@@ -124,6 +126,10 @@
 ## Italy · 1 school
 
 - **Link Campus University**: [Reasy (AI study tool)](https://www.unilink.it/en/students/student-services/inclusive-didactics/study-support-tools-reasy) 🤖
+
+## Jamaica · 1 school
+
+- **University of the Commonwealth Caribbean**: [Institutional AI tools](https://www.ucc.edu.jm/node/3199) 🤖
 
 ## Japan · 2 schools
 

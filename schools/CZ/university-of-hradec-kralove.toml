@@ -1,0 +1,14 @@
+name = "University of Hradec Králové"
+country = "CZ"
+website = "http://www.uhk.cz"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Full Microsoft Office suite (Word, Excel, PowerPoint, OneNote, Outlook, Access, Publisher) for online and offline use."
+who = "All University of Hradec Králové students"
+how = "Sign in at portal.office.com with your login@uhk.cz account and install."
+limits = "Up to 5 personal devices (PC, Mac, tablets, phones); valid during studies."
+source = "https://www.uhk.cz/cs/univerzita-hradec-kralove/uhk/celouniverzitni-pracoviste/oddeleni-informacnich-technologii/it-poradna/microsoft-365/ostatni-sluzby-office-365"
+checked = 2026-12-31
+found_by = "script"

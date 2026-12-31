@@ -1,0 +1,35 @@
+name = "Southern Wesleyan University"
+country = "US"
+website = "https://www.swu.edu/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office 365 apps (Word, Excel, PowerPoint, etc.) downloadable through your SWU email account."
+who = "SWU students"
+how = "Sign in at office.com or through mySWU with your SWU email account."
+source = "https://www.swu.edu/information-technology/it-support-for-students/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling and health services"
+category = "health"
+summary = "Confidential professional mental health counselling and campus nursing health center services."
+who = "Full-time enrolled undergraduate residential and commuter students"
+how = "Call 864-644-5131 or email to schedule an appointment; located on top floor of Jennings Campus Life Center."
+limits = "By appointment only while school is in session; long-term/intensive counselling referred out."
+source = "https://www.swu.edu/student-life/counseling-health-services/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Interlibrary loan (articles)"
+category = "library"
+summary = "Request journal articles not held in the SWU library via interlibrary loan, delivered by email."
+who = "SWU students"
+how = "Submit the Articles form on the library interlibrary loan page."
+limits = "Articles only; physical items (books, DVDs, etc.) cost $3 per request."
+source = "https://www.swu.edu/academics/library/interlibrary-loan/"
+checked = 2026-12-31
+found_by = "script"

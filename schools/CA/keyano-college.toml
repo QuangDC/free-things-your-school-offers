@@ -1,0 +1,53 @@
+name = "Keyano College"
+country = "CA"
+website = "http://keyano.ca/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free access to Microsoft Office 365 online, via VDI, and on campus PCs, including accessibility tools."
+who = "Keyano College students."
+how = "Sign in with your Keyano student account."
+source = "https://www.keyano.ca/student-services/information-technology-services/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Read&Write"
+category = "software"
+summary = "Text-to-speech and literacy support software available to download with a Keyano login."
+who = "All Keyano College students."
+how = "Download and sign in using your Keyano login."
+source = "https://www.keyano.ca/student-services/our-campus/accessibility-services-and-academic-accommodations/adaptive-technology-schedule-iv-funding/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Personalized academic support, writing/math/science help, and one-on-one or group peer tutoring in person or online."
+who = "All currently enrolled Keyano College students."
+how = "Book a 30-minute appointment online, email Academic.Success@keyano.ca, or drop in at CC119."
+source = "https://www.keyano.ca/student-services/academic-support/academic-success-centre-asc/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential one-on-one professional counselling, wellness check-ins, and peer recovery support groups."
+who = "All Keyano College students."
+how = "Contact Keyano College Wellness Services."
+source = "https://www.keyano.ca/student-services/academic-support/wellness-services/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Campus health clinic"
+category = "health"
+summary = "Private, confidential health and wellness visits with a registered nurse."
+who = "Keyano College students (provincial health care not required)."
+how = "Visit Health Services on campus."
+source = "https://www.keyano.ca/student-services/"
+checked = 2026-12-31
+found_by = "script"

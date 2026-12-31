@@ -1,0 +1,44 @@
+name = "Indiana University Bloomington College of Arts and Sciences"
+country = "US"
+website = "https://college.indiana.edu/index.html"
+
+[[offers]]
+name = "TimelyCare"
+category = "health"
+summary = "24/7 virtual health and well-being care platform designed for college students, no insurance required."
+who = "Indiana University students"
+how = "Access through TimelyCare portal."
+source = "https://college.indiana.edu/student-portal/support-services/index.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Sexual Assault Crisis Service"
+category = "health"
+summary = "Specialized crisis consultation, individual and group counseling, and medical care referrals including SANE exams."
+who = "Students who have experienced sexual violence"
+how = "Contact SACS through CAPS."
+source = "https://college.indiana.edu/student-portal/support-services/index.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Food pantry"
+category = "food"
+summary = "Crimson Cupboard pantry providing healthy food to students struggling with food insecurity."
+who = "IU Bloomington students struggling with food insecurity"
+how = "Visit Crimson Cupboard on campus."
+limits = "IU Bloomington campus."
+source = "https://college.indiana.edu/student-portal/support-services/index.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Campus tutoring and academic resources plus learning-strategy support via the Student Academic Center."
+who = "All IU Bloomington students"
+how = "Visit the Academic Support Center or Student Academic Center."
+source = "https://college.indiana.edu/student-portal/support-services/index.html"
+checked = 2026-12-31
+found_by = "script"

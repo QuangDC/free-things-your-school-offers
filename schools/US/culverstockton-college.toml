@@ -1,0 +1,23 @@
+name = "Culver–Stockton College"
+country = "US"
+website = "http://www.culver.edu"
+
+[[offers]]
+name = "Sled rentals"
+category = "other"
+summary = "Sleds available to check out at no charge for winter sledding on campus."
+who = "Culver-Stockton College students."
+how = "Check out sleds through Student Life."
+source = "https://culver.edu/campus-life/wildcat-traditions/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential personal counseling for college and life experiences."
+who = "Culver-Stockton College students."
+how = "Schedule an appointment at https://bit.ly/CSC-Counseling or call 573-288-6000 ext 6720."
+source = "https://culver.edu/campus-life/counseling-wellness/"
+checked = 2026-12-31
+found_by = "script"

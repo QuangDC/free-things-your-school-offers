@@ -1,0 +1,14 @@
+name = "Lee University"
+country = "US"
+website = "https://www.leeuniversity.edu/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential individual, couples, and group therapy using goal-focused interventions."
+who = "Lee University students"
+how = "Complete online intake paperwork via the Counseling Center's Portico page."
+limits = "Goal-focused; closed in July and selected holidays; waitlist typically up to about 3 weeks."
+source = "https://www.leeuniversity.edu/counseling/"
+checked = 2026-12-31
+found_by = "script"

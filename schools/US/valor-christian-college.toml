@@ -1,0 +1,14 @@
+name = "Valor Christian College"
+country = "US"
+website = "http://www.valorcollege.edu"
+
+[[offers]]
+name = "Academic coaching and writing help"
+category = "learning"
+summary = "Free academic coaching and help with papers, written assignments, and presentations at the Valor Learning Center."
+who = "All Valor students (on campus and online)"
+how = "Email the Learning Center or request a consultation online."
+limits = "Coaching only (no editing, proofreading, formatting, or research)."
+source = "http://www.valorcollege.edu/student-life-accessibility"
+checked = 2026-12-31
+found_by = "script"

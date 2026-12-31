@@ -1,0 +1,45 @@
+name = "Bendigo TAFE"
+country = "AU"
+website = "http://www.bendigotafe.edu.au"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential face-to-face, online, or telephone counselling across all campuses."
+who = "Bendigo TAFE students"
+how = "Contact Student Counsellors at any campus."
+limits = "Confidentiality may be broken if required to prevent harm or by mandatory reporting."
+source = "https://www.bendigotafe.edu.au/study-with-us/student-support/counselling-support"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "TalkCampus"
+category = "health"
+summary = "Anonymous 24/7 peer-to-peer mental health support app plus a multi-language clinical helpline."
+who = "All Bendigo TAFE students"
+how = "Download TalkCampus and sign up with your Bendigo TAFE student email address."
+source = "https://www.bendigotafe.edu.au/study-with-us/student-support/counselling-support"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Study Support"
+category = "learning"
+summary = "In-class specialist teacher support for reading, writing, maths, and digital skills."
+who = "Students in a Skills First program at Bendigo TAFE"
+how = "Needs are assessed and recommended by Bendigo TAFE."
+limits = "Skills First program students only."
+source = "https://www.bendigotafe.edu.au/study-with-us/student-support/BT-Learning-Support"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Safer Community"
+category = "other"
+summary = "Confidential service responding to unsafe or uncomfortable behaviour on or off campus."
+who = "All Bendigo TAFE students"
+how = "Contact Safer Community."
+source = "https://www.bendigotafe.edu.au/study-with-us/student-support/safer-community"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,23 @@
+name = "University of the Southwest"
+country = "US"
+website = "http://www.usw.edu"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft applications including Word, PowerPoint, Excel, and Outlook."
+who = "USW students and employees"
+how = "Sign in with your USW account credentials."
+source = "https://www.usw.edu/student-life/technology-services"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "HealthiestYou"
+category = "health"
+summary = "Online medical services provider including telehealth counseling."
+who = "All USW students and employees"
+how = "Enroll through the link on the Counseling Services page."
+source = "https://www.usw.edu/student-life/counseling-services"
+checked = 2026-12-31
+found_by = "script"

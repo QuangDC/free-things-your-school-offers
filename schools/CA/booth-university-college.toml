@@ -1,0 +1,14 @@
+name = "Booth University College"
+country = "CA"
+website = "https://boothuc.ca"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office 365 software including Word, Excel, PowerPoint, Outlook, and OneDrive while registered."
+who = "Registered Booth University College students."
+how = "Access using your BoothUC email account."
+limits = "Available only while registered as a Booth UC student."
+source = "https://boothuc.ca/students/student-services/it-support/"
+checked = 2026-12-31
+found_by = "script"
