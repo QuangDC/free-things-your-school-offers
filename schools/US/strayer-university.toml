@@ -1,0 +1,14 @@
+name = "Strayer University"
+country = "US"
+website = "http://www.strayer.edu/"
+
+[[offers]]
+name = "Sophia Learning courses"
+category = "learning"
+summary = "No-cost general education courses through affiliate Sophia Learning transferable toward an undergraduate degree."
+who = "Strayer University undergraduate students"
+how = "Enroll through Strayer's Sophia Learning affiliate program."
+limits = "Up to two online Sophia courses at a time; eligibility rules apply."
+source = "https://www.strayer.edu/online-degrees/bachelors/bachelor-of-science-in-information-technology/software-development/"
+checked = 2026-12-31
+found_by = "script"

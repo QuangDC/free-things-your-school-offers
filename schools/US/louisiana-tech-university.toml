@@ -1,0 +1,13 @@
+name = "Louisiana Tech University"
+country = "US"
+website = "http://www.latech.edu/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft 365 productivity suite (Word, Excel, PowerPoint, OneNote, Outlook, OneDrive, Teams) for desktop and mobile."
+who = "All Louisiana Tech faculty, staff, and students"
+how = "Sign in at portal.office.com with userid@office.latech.edu and click Install Office"
+source = "https://www.latech.edu/information-technology/help-desk/knowledge-base/microsoft-365/installing-microsoft-365-apps.php"
+checked = 2026-12-31
+found_by = "script"

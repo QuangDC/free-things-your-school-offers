@@ -3,13 +3,13 @@
 
 **Good for:** Following markets and companies, learning job skills. For Excel and PowerPoint, see Papers, notes and storage.
 
-267 offers · 242 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+271 offers · 246 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
 - [JMP Student Edition](https://www.jmp.com/en/academic/jmp-student-edition): Menu-driven statistics and data visualization software for Windows and macOS.
 
-## United States · 176 schools
+## United States · 179 schools
 
 - **Adelphi University**: [Wall Street Journal](https://www.adelphi.edu/library-services/) 🤖, [LinkedIn Learning video courses](https://www.adelphi.edu/it-services/linkedin-learning/) 🤖
 - **Angelo State University**: [Coursera](https://www.angelo.edu/academics/coursera.php) 🤖
@@ -21,6 +21,7 @@
 - **Bakersfield College**: [LinkedIn Learning](https://www.bakersfieldcollege.edu/academics/career-education/linkedin-learning-for-students.html) 🤖
 - **Ball State University**: [LinkedIn Learning](https://www.bsu.edu/about/administrativeoffices/information-technology/services) 🤖
 - **Bentley University**: [The Economist](https://www.bentley.edu/library/in-the-know/new-online-subscription-economist) 🤖, [Wall Street Journal](https://www.bentley.edu/library/in-the-know/tags/wsjcom) 🤖, [Financial Times](https://www.bentley.edu/library/in-the-know/tags/financial-times) 🤖
+- **Bob Jones University**: [The Wall Street Journal](https://library.bju.edu/) 🤖
 - **Boston College**: [Qualtrics](https://www.bc.edu/content/bc-web/offices/its/services/research-services/software.html) 🤖, [LinkedIn Learning](https://www.bc.edu/bc-web/offices/its/support/teaching-learning//linkedin-learning.html) 🤖
 - **Bowdoin College**: [LinkedIn Learning](https://www.bowdoin.edu/cxd/careers/business.html) 🤖
 - **Bradley University**: [Qualtrics](https://www.bradley.edu/about/admin-offices/information-technology/it-service-desk/) 🤖
@@ -35,6 +36,7 @@
 - **Carthage College**: [LinkedIn Learning](https://www.carthage.edu/academics/library/computer-technology-services/student-software/) 🤖
 - **Centre College**: [LinkedIn Learning](https://careers.centre.edu/resources/linkedin-learning/) 🤖
 - **Cerro Coso Community College**: [LinkedIn Learning](https://www.cerrocoso.edu/services-and-resources/career-center/linkedin-learning-for-students.html) 🤖
+- **Chapman University**: [Canva Pro](https://www.chapman.edu/campus-services/information-systems/software/canva/index.aspx) 🤖
 - **Claremont McKenna College**: [LinkedIn Learning](https://its.cmc.edu/solutions/platforms/linkedin-learning.html) 🤖, [Canva](https://its.cmc.edu/solutions/platforms/canva.html) 🤖
 - **College of Charleston**: [LinkedIn Learning courses](https://charleston.edu/career-center/students.php) 🤖, [Coursera Career Academy](https://charleston.edu/it/empowering-students.php) 🤖
 - **Colorado State University**: [LinkedIn Learning](https://ascsu.colostate.edu/on-campus-benefits/)
@@ -54,6 +56,7 @@
 - **Eastern Arizona College**: [LinkedIn Learning](https://eac.edu/linkedin-learning/) 🤖
 - **Florida Atlantic University**: [Qualtrics](https://helpdesk.fau.edu/TDClient/2061/Portal/KB/Article/128343/Campus-Licensed-Software) 🤖
 - **Florida State University**: [LinkedIn Learning](https://its.fsu.edu/node/12716) 🤖, [JMP Pro](https://its.fsu.edu/services/it-professional-services/myfsuvlab) 🤖
+- **Fordham University**: [Qualtrics](https://www.fordham.edu/information-technology/standard-software/) 🤖
 - **Fox Valley Technical College**: [LinkedIn Learning](https://library.fvtc.edu/DatabaseHelp/LIL) 🤖
 - **Franklin Pierce University**: [LinkedIn Learning course access](https://franklinpierce.edu/academics/colleges-centers/ctl/LinkedInLearning%20at%20FPU.html) 🤖
 - **Furman University**: [Google career certificates on Coursera](https://www.furman.edu/career-services/career-services/coursera/) 🤖
@@ -202,10 +205,11 @@
 - **Victoria University**: [LinkedIn Learning](https://www.vu.edu.au/library/find-resources) 🤖
 - **Western Sydney University**: [LinkedIn Learning courses](https://www.westernsydney.edu.au/orientation/new-student-hub/student-services/it-survival-guide)
 
-## United Kingdom · 29 schools
+## United Kingdom · 30 schools
 
 - **Anglia Ruskin University**: [LinkedIn Learning](https://www.aru.ac.uk/student-life/support-and-facilities/careers-and-employability/find-work-and-develop-skills/gaining-graduate-employment) 🤖
 - **Birkbeck, University of London**: [LinkedIn Learning](https://www.bbk.ac.uk/professional-services/information-services/training) 🤖
+- **Brunel University of London**: [LinkedIn Learning](https://www.brunel.ac.uk/student-professional-development/entrepreneur-hub/free-resources) 🤖
 - **Coventry University**: [LinkedIn Learning](https://www.coventry.ac.uk/study-at-coventry/student-support/academic-support/linkedin-courses/)
 - **De Montfort University**: [LinkedIn Learning](https://library.dmu.ac.uk//linkedin) 🤖
 - **Edge Hill University**: [LinkedIn Learning](https://www.edgehill.ac.uk/departments/support/ls/digitalskills/linkedinlearning/) 🤖

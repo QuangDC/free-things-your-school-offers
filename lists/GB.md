@@ -1,17 +1,19 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # United Kingdom
 
-**523 offers · 167 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**536 offers · 172 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
 - **[Abertay University Dundee](GB/abertay-university-dundee.md)** · 5 offers, 1 software and subscriptions
+- **[Aberystwyth University](GB/aberystwyth-university.md)** · 1 offer, 1 software and subscriptions
 - **[Anglia Ruskin University](GB/anglia-ruskin-university.md)** · 3 offers, 2 software and subscriptions
 - **[Arden University](GB/arden-university.md)** · 3 offers
 - **[Arts University Plymouth](GB/arts-university-plymouth.md)** · 3 offers
 - **[Bangor University](GB/bangor-university.md)** · 2 offers, 1 software and subscriptions
 - **[Barnsley College](GB/barnsley-college.md)** · 1 offer
 - **[Bath College](GB/bath-college.md)** · 2 offers
+- **[Bath Spa University](GB/bath-spa-university.md)** · 7 offers, 2 software and subscriptions
 - **[Bedford College](GB/bedford-college.md)** · 2 offers
 - **[Birkbeck, University of London](GB/birkbeck-university-of-london.md)** · 4 offers, 3 software and subscriptions
 - **[Birmingham City University](GB/birmingham-city-university.md)** · 1 offer, 1 software and subscriptions
@@ -19,9 +21,11 @@ Press a school to see what it offers, sorted by field of study.
 - **[Bolton College](GB/bolton-college.md)** · 1 offer
 - **[Bournemouth and Poole College](GB/bournemouth-and-poole-college.md)** · 1 offer
 - **[Brockenhurst College](GB/brockenhurst-college.md)** · 1 offer
+- **[Brunel University of London](GB/brunel-university-of-london.md)** · 2 offers, 1 software and subscriptions
 - **[Buckinghamshire College Group](GB/buckinghamshire-college-group.md)** · 2 offers
 - **[Bury College](GB/bury-college.md)** · 2 offers
 - **[Capital City College Group](GB/capital-city-college-group.md)** · 3 offers
+- **[Cardiff and Vale College](GB/cardiff-and-vale-college.md)** · 2 offers
 - **[Cardiff Metropolitan University](GB/cardiff-metropolitan-university.md)** · 2 offers, 1 software and subscriptions
 - **[Carshalton College](GB/carshalton-college.md)** · 3 offers
 - **[City College Norwich](GB/city-college-norwich.md)** · 1 offer
@@ -30,6 +34,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[Coleg Cambria](GB/coleg-cambria.md)** · 1 offer
 - **[College of North West London](GB/college-of-north-west-london.md)** · 4 offers, 1 software and subscriptions
 - **[College of West Anglia](GB/college-of-west-anglia.md)** · 3 offers
+- **[Courtauld Institute of Art](GB/courtauld-institute-of-art.md)** · 1 offer
 - **[Coventry University](GB/coventry-university.md)** · 3 offers, 2 software and subscriptions
 - **[Croydon College](GB/croydon-college.md)** · 1 offer
 - **[De Montfort University](GB/de-montfort-university.md)** · 4 offers, 2 software and subscriptions

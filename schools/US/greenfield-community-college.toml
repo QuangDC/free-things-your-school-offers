@@ -1,0 +1,14 @@
+name = "Greenfield Community College"
+country = "US"
+website = "http://www.gcc.mass.edu/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Walk-in appointments, short-term counseling, referrals, and support groups at Morton A. Slavin Wellness Center."
+who = "All enrolled Greenfield Community College students"
+how = "Visit the Morton A. Slavin Wellness Center."
+limits = "Short-term counseling."
+source = "https://www.gcc.mass.edu/wellness/"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,47 @@
+name = "Prescott College"
+country = "US"
+website = "http://www.prescott.edu/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Access to Microsoft Office 365 software while attending Prescott College."
+who = "Current students, active faculty and staff"
+how = "Follow the links on the Prescott College IT software page and log in at office.com with school email."
+limits = "Current student status lasts about 1 to 2 months after graduation or withdrawal."
+source = "https://tech.prescott.edu/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Autodesk AutoCAD"
+category = "software"
+summary = "Renewable 1-year educational license for Autodesk AutoCAD."
+who = "Current students, active faculty and staff"
+how = "Follow the links on the Prescott College IT software page."
+limits = "1-year license, renewable while school email account is active."
+source = "https://tech.prescott.edu/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Grammarly Premium"
+category = "software"
+summary = "Grammarly Premium writing assistant activated with a Prescott College email address."
+who = "Current students, active faculty and staff"
+how = "Activate at invite.grammarly.com/uUA5Ox3P using your prescott.edu or student.prescott.edu email."
+limits = "Current student status lasts about 1 to 2 months after graduation or withdrawal."
+source = "https://tech.prescott.edu/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Weekly community lunch"
+category = "food"
+summary = "Free soup and bread lunch served every Wednesday by Crossroads Cafe."
+who = "Prescott College campus community"
+how = "Attend the Wednesday community lunch on campus."
+limits = "Wednesdays only."
+source = "https://prescott.edu/student-life/our-campus-community/"
+checked = 2026-12-31
+found_by = "script"

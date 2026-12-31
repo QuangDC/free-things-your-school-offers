@@ -1,0 +1,14 @@
+name = "Gettysburg College"
+country = "US"
+website = "http://www.gettysburg.edu/"
+
+[[offers]]
+name = "Computer tech support (G-Tech)"
+category = "other"
+summary = "Student-staffed technical help for personal computers, virus/spyware removal, email, and troubleshooting."
+who = "Gettysburg College students"
+how = "Submit a Helpdesk Ticket or call 717-337-6935 to book an appointment; located in West Building, 1st floor."
+limits = "Work is completed in the order received."
+source = "http://www.gettysburg.edu/experience/information-technology/gtech-student-computing"
+checked = 2026-12-31
+found_by = "script"

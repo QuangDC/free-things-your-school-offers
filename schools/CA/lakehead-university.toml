@@ -1,0 +1,14 @@
+name = "Lakehead University"
+country = "CA"
+website = "http://www.lakeheadu.ca/"
+
+[[offers]]
+name = "Legal help (LUCLS)"
+category = "other"
+summary = "Free legal advice and representation on tenant rights, traffic charges, minor criminal offences, and more."
+who = "Lakehead University students"
+how = "Call Lakehead University Community Legal Services at (807) 346-7871 to see if you qualify."
+limits = "Limited to low-income individuals; notarizing documents carries a fee."
+source = "https://www.lakeheadu.ca/campus-life/student-supports"
+checked = 2026-12-31
+found_by = "script"

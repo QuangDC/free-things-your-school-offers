@@ -1,0 +1,13 @@
+name = "Xavier University"
+country = "US"
+website = "https://www.xavier.edu/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Mental and behavioral health counseling from licensed psychologists and counselors at the Health United Building."
+who = "Xavier University students"
+how = "Visit the Health United Building on campus"
+source = "https://www.xavier.edu/campus-life/health-wellness"
+checked = 2026-12-31
+found_by = "script"

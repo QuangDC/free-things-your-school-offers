@@ -1,0 +1,35 @@
+name = "Albany State University"
+country = "US"
+website = "http://www.asurams.edu/"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Free tutoring and academic support services available to all ASU students."
+who = "All Albany State University students"
+how = "See the list of available resources on the University website."
+source = "https://www.asurams.edu/student-affairs/counseling-disability-services/ada-policies-procedures.php"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free and confidential on-campus counseling services and community referrals."
+who = "Currently enrolled Albany State University students"
+how = "Call (229) 500-2013 or email counselingservices@asurams.edu to schedule."
+limits = "Short-term mental health services; more intensive needs are referred to community providers."
+source = "https://www.asurams.edu/student-affairs/counseling-disability-services/counseling-center.php"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Uwill"
+category = "health"
+summary = "24/7/365 teletherapy, crisis support, virtual prescribing clinic, and on-demand wellness programming."
+who = "All Albany State University students"
+how = "Access via Uwill online platform or mobile app; prescribing clinic requires Counseling Services referral ((229) 500-2013)."
+limits = "Prescribing clinic requires referral; students pay medication costs."
+source = "https://www.asurams.edu/student-affairs/counseling-disability-services/counseling-center.php"
+checked = 2026-12-31
+found_by = "script"

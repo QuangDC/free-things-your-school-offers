@@ -1,0 +1,24 @@
+name = "Highline College"
+country = "US"
+website = "http://www.highline.edu/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office 365 software for home use on up to 5 personal PC, Mac, and mobile devices."
+who = "Highline College students and employees"
+how = "Log in to the Office 365 Portal with your student email (name@students.highline.edu) and click Install Apps."
+limits = "Up to 5 personal devices (PC, Mac, and mobile)."
+source = "https://its.highline.edu/tech-benefits/m365/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Read&Write"
+category = "software"
+summary = "Literacy support software available free for all Highline College students."
+who = "All Highline College students"
+how = "Use the Read&Write Installation Guide and Activation Guide linked on the ITS student tools page."
+source = "https://its.highline.edu/helpdesk/its-technology-student-tools/"
+checked = 2026-12-31
+found_by = "script"

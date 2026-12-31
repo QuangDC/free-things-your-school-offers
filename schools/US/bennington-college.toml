@@ -1,0 +1,34 @@
+name = "Bennington College"
+country = "US"
+website = "http://www.bennington.edu/"
+
+[[offers]]
+name = "Crisis services and support groups"
+category = "health"
+summary = "Emergency and crisis services, support groups, and outreach workshops at Counseling and Psychological Services."
+who = "All Bennington College students"
+how = "Contact CAPS at the Student Wellness Center (x4426)"
+limits = "Excludes individual therapy and medication management appointments"
+source = "https://www.bennington.edu/student-wellness-center/counseling-and-psychological-services/there-fee"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Interlibrary loan"
+category = "library"
+summary = "Borrowing service for materials not owned by Crossett Library or Jennings Library."
+who = "All current Bennington College students, faculty, and staff"
+how = "Log in to the Interlibrary Loan system to submit requests"
+source = "https://www.bennington.edu/crossett-library/using-library/interlibrary-loan"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Uwill wellness programming"
+category = "health"
+summary = "On-demand wellness programming including yoga, meditation, and mindfulness via Uwill."
+who = "Bennington College students"
+how = "Register with Uwill using your Bennington email and select Wellness"
+source = "https://www.bennington.edu/student-wellness-center/counseling-and-psychological-services"
+checked = 2026-12-31
+found_by = "script"

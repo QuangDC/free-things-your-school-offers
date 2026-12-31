@@ -1,0 +1,14 @@
+name = "Academy of Art University"
+country = "US"
+website = "https://www.academyart.edu/"
+
+[[offers]]
+name = "Amber Book ARE test prep"
+category = "learning"
+summary = "Video-based ARE architectural licensing exam preparation material."
+who = "IPAL architecture students actively taking ARE exams"
+how = "Contact the IPAL Advisor to request a seat"
+limits = "Limited to 20 IPAL students; pending annual budget approval"
+source = "https://architecture.academyart.edu/portfolio-item/ipal-shorter-path-to-licensure/"
+checked = 2026-12-31
+found_by = "script"

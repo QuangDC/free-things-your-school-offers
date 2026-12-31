@@ -1,0 +1,14 @@
+name = "Snow College"
+country = "US"
+website = "https://www.snow.edu/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Short-term individual counseling provided by state-licensed mental health professionals."
+who = "Snow College students"
+how = "Call the Snow College Wellness office to schedule an appointment"
+limits = "Short-term interventions only; no on-campus nursing or medical services"
+source = "https://snow.edu/offices/wellness/"
+checked = 2026-12-31
+found_by = "script"

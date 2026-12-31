@@ -1,0 +1,34 @@
+name = "Rose-Hulman Institute of Technology"
+country = "US"
+website = "http://www.rose-hulman.edu/"
+
+[[offers]]
+name = "Public library card (Vigo County)"
+category = "library"
+summary = "Free Vigo County Public Library card for all RHIT students."
+who = "All RHIT students"
+how = "Obtain through the Logan Library / Vigo County Public Library."
+source = "https://www.rose-hulman.edu/academics/learning-and-research-facilities/logan-library/index.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Printing"
+category = "printing"
+summary = "Free use of library printers, scanners, and photocopier for educational purposes."
+who = "RHIT students"
+how = "Use the printers on the main and upper levels of Logan Library."
+limits = "For RHIT educational purposes only."
+source = "https://www.rose-hulman.edu/academics/learning-and-research-facilities/logan-library/index.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Health care"
+category = "health"
+summary = "Confidential, HIPAA-compliant health services provided by certified campus staff."
+who = "Current RHIT students"
+how = "Visit Health Services on campus."
+source = "https://www.rose-hulman.edu/campus-life/student-services/index.html"
+checked = 2026-12-31
+found_by = "script"

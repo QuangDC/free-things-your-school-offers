@@ -1,0 +1,13 @@
+name = "Eastern Kentucky University"
+country = "US"
+website = "http://www.eku.edu/"
+
+[[offers]]
+name = "Online tutoring"
+category = "learning"
+summary = "Free online tutoring for MS Computer Science online students."
+who = "MS Computer Science online students"
+how = "Available online through the MS Computer Science program."
+source = "https://www.eku.edu/stem/computer-science-and-information-technology/ms-computer-science/"
+checked = 2026-12-31
+found_by = "script"

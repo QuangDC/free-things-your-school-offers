@@ -1,0 +1,13 @@
+name = "Colorado State University - Global Campus"
+country = "US"
+website = "http://www.csuglobal.edu/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free web-based Microsoft Office 365 including Word, Excel, and PowerPoint."
+who = "All CSU Global students"
+limits = "Web-based version."
+source = "https://csuglobal.edu/student-policies/technology-requirements"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,24 @@
+name = "Langston University"
+country = "US"
+website = "http://www.langston.edu/"
+
+[[offers]]
+name = "Student Assistance by Mercy (SAM)"
+category = "health"
+summary = "24-hour confidential counseling call center staffed with counselors for stress, anxiety, depression, and substance concerns."
+who = "Langston University students"
+how = "Call 855-225-2726 (after-hours, nights, and weekends)"
+source = "https://langston.edu/student-experience/students-services/counseling-health-services/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Health care (Health Clinic)"
+category = "health"
+summary = "Women's exams, treatment of common ailments, STI/HIV testing, flu shots, and preventative education."
+who = "Enrolled Langston University students"
+how = "Visit 1st floor of University Women building (405-466-3335); arrive by 11:30 a.m. or 4:30 p.m."
+limits = "Mon-Fri, closed for lunch; chronic illnesses referred to specialty providers"
+source = "https://langston.edu/student-experience/students-services/health-clinic/"
+checked = 2026-12-31
+found_by = "script"

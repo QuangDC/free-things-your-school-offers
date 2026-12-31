@@ -1,0 +1,23 @@
+name = "Brunel University of London"
+country = "GB"
+website = "http://www.brunel.ac.uk/"
+
+[[offers]]
+name = "LinkedIn Learning"
+category = "learning"
+summary = "Online courses to develop business, digital, leadership, and professional skills."
+who = "Brunel University of London students"
+source = "https://www.brunel.ac.uk/student-professional-development/entrepreneur-hub/free-resources"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Business and IP advice"
+category = "career"
+summary = "Free 30-minute advice from Marketing, Finance/Accounting specialists, and an IP attorney on copyright and protection."
+who = "Entrepreneurial Brunel students"
+how = "Complete the online form to book a 30-minute appointment by phone, Skype, or email."
+limits = "30-minute appointments."
+source = "https://www.brunel.ac.uk/student-professional-development/entrepreneur-hub/freelancing-or-self-employed"
+checked = 2026-12-31
+found_by = "script"

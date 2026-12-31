@@ -1,0 +1,35 @@
+name = "Oklahoma City Community College"
+country = "US"
+website = "http://www.occc.edu/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office 365 (Word, PowerPoint, Excel, OneNote, OneDrive) installable on up to 5 devices."
+who = "Active students, faculty, and staff"
+how = "Log in at portal.office.com with your OCCC email and password, click Install apps > Microsoft 365 apps."
+limits = "Up to 5 devices (PC, Mac, phones, tablets); ends upon graduation."
+source = "https://www.occc.edu/information-technology-services/office365.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "TimelyCare"
+category = "health"
+summary = "24/7 virtual health platform with MedicalNow, TalkNow emotional support, self-care, peer community, and basic needs help."
+who = "OCCC students"
+how = "Sign up via the link on OCCC's TimelyCare page."
+limits = "Up to 6 scheduled counseling visits per year."
+source = "https://www.occc.edu/student-services/support/counseling/timelycare.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free campus counseling services for OCCC students."
+who = "OCCC students"
+how = "Access through OCCC Counseling Services."
+source = "https://www.occc.edu/student-services/support/counseling/services.html"
+checked = 2026-12-31
+found_by = "script"

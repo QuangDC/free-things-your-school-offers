@@ -1,0 +1,53 @@
+name = "Palmer College of Chiropractic"
+country = "US"
+website = "https://www.palmer.edu/"
+
+[[offers]]
+name = "Clinical Compass Evidence Center"
+category = "library"
+summary = "Free access to the Clinical Compass Evidence Center through a partnership with NBCE."
+who = "Students and faculty"
+how = "Contact your campus librarian for information on creating an account."
+source = "https://www.palmer.edu/academics/library/databases/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Peer tutoring"
+category = "learning"
+summary = "Peer tutoring with upper-term students and Center for Business Development trainings at no charge."
+who = "Palmer College students"
+how = "Access through Student Academic Support Services."
+source = "https://www.palmer.edu/student-life/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Business development training"
+category = "career"
+summary = "Free business training, tools, and resources designed specifically for chiropractors."
+who = "Palmer College students"
+how = "Access through the Palmer Center for Business Development."
+source = "https://www.palmer.edu/student-life/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Complete Anatomy"
+category = "software"
+summary = "3D anatomy software provided to support anatomy education."
+who = "All Palmer College students"
+source = "https://www.palmer.edu/student-life/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Financial literacy workshops"
+category = "learning"
+summary = "Eight-part Foundations of Financial Freedom workshop series during Club Hour, including breakfast."
+who = "Palmer students on Main Campus"
+how = "Attend sessions during Club Hour on Palmer's Main Campus."
+limits = "Runs November 2026 through February 5, 2027 on Main Campus only."
+source = "https://www.palmer.edu/palmer-blog/foundations-of-financial-freedom-a-workshop-series-for-your-financial-future/"
+checked = 2026-12-31
+found_by = "script"

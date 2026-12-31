@@ -1,0 +1,34 @@
+name = "University of Alabama at Huntsville"
+country = "US"
+website = "http://www.uah.edu/"
+
+[[offers]]
+name = "Adobe Express"
+category = "software"
+summary = "Web-based Adobe Express suite including Photoshop Express, Portfolio, Stock Images, Fonts, and cloud storage."
+who = "Active students, faculty, and staff"
+how = "Visit adobe.com and sign in with your UAH credentials on a personal device, or request service if needed."
+limits = "High availability for Adobe Express; Creative Cloud All Apps is limited to computer lab shared devices."
+source = "https://uah.teamdynamix.com/TDClient/2075/Portal/Requests/Service/55487/Adobe-Campus-wide-Licensing"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "MATLAB"
+category = "software"
+summary = "MATLAB available to download for personal or university devices through Chargerware."
+who = "Students, faculty, and staff"
+how = "Log in to Chargerware to download MATLAB."
+source = "https://www.uah.edu/oit/services/hardware-and-software"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Mathematica"
+category = "software"
+summary = "Wolfram Mathematica available to download for personal or university devices through Chargerware."
+who = "Students, faculty, and staff"
+how = "Log in to Chargerware to download Mathematica."
+source = "https://www.uah.edu/oit/services/hardware-and-software"
+checked = 2026-12-31
+found_by = "script"

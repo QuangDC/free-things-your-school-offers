@@ -1,0 +1,14 @@
+name = "York College of Pennsylvania"
+country = "US"
+website = "http://www.ycp.edu/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Individual (30-60 min) and group counseling, anxiety/depression/suicide screenings, and online mental health screening."
+who = "Currently enrolled York College of Pennsylvania students"
+how = "Access through WellSpan Student Health / Counseling Services."
+limits = "Individual sessions are 30-60 minutes for brief interventions and treatment."
+source = "https://www.ycp.edu/offices-departments/student-life/counseling-services/information-for-families"
+checked = 2026-12-31
+found_by = "script"

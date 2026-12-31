@@ -1,0 +1,78 @@
+name = "Bath Spa University"
+country = "GB"
+website = "https://www.bathspa.ac.uk/"
+
+[[offers]]
+name = "Period products"
+category = "health"
+summary = "28 vending machines dispensing sustainable bamboo tampons and pads with plant-based packaging in key campus toilets."
+who = "Bath Spa University students"
+how = "Collect from vending machines in key toilets across campuses"
+limits = "Available at Newton Park, Locksbrook, and London campuses"
+source = "https://www.bathspa.ac.uk/students/student-wellbeing-services/cost-of-living/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Contraception (C-Card)"
+category = "health"
+summary = "Free contraception packets through the C-Card initiative across Bath."
+who = "Students under 25"
+how = "Collect at the Students' Union or other C-Card venues in Bath"
+limits = "Under-25s only"
+source = "https://www.bathspa.ac.uk/students/student-wellbeing-services/cost-of-living/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Weekly free meal (Bring Your Own Bowl)"
+category = "food"
+summary = "Students' Union scheme providing a free weekly meal at The Barn when students bring their own bowl."
+who = "Bath Spa University students"
+how = "Bring your own bowl to The Barn (Students' Union, Newton Park); check @bathspasu for details"
+limits = "Weekly meal at Newton Park; must bring your own bowl"
+source = "https://www.bathspa.ac.uk/students/student-wellbeing-services/cost-of-living/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Blackbullion"
+category = "learning"
+summary = "Digital financial education platform with videos, articles, quizzes, and tools to help manage money."
+who = "Bath Spa students, applicants, staff, and recent graduates"
+how = "Access via the link on the Cost of Living page"
+source = "https://www.bathspa.ac.uk/students/student-wellbeing-services/cost-of-living/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Adobe Creative Cloud"
+category = "software"
+summary = "Access to Adobe Creative Cloud Pro Edition apps (Photoshop, InDesign, Premiere Pro, Adobe Express, and more)."
+who = "Eligible Bath Spa University students"
+how = "Sign in at the Creative Cloud website with your Bath Spa email, username, and password"
+limits = "Excludes partner institution students, PGCE students, and most London-Canary Wharf courses"
+source = "https://www.bathspa.ac.uk/student-life/adobe-creative-campus/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft 365 suite accessible with a Bath Spa University login."
+who = "All Bath Spa University students"
+how = "Log in with your Bath Spa account"
+limits = "Desktop apps require Windows or macOS (not Chromebooks)"
+source = "https://www.bathspa.ac.uk/it-services/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Equipment loan service"
+category = "hardware"
+summary = "Free equipment loan service offered alongside specialist computing and library facilities."
+who = "Bath Spa University students"
+how = "Access through Bath Spa University facilities and library"
+source = "https://www.bathspa.ac.uk/student-life/undergraduate-study/computing/"
+checked = 2026-12-31
+found_by = "script"

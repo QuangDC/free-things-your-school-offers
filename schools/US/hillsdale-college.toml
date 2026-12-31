@@ -1,0 +1,24 @@
+name = "Hillsdale College"
+country = "US"
+website = "http://www.hillsdale.edu/"
+
+[[offers]]
+name = "Health care (registered nurse)"
+category = "health"
+summary = "Registered nurse services and administration of common medications at the Ambler Health and Wellness Center."
+who = "Hillsdale College students"
+how = "Call (517) 607-4368 to schedule an appointment"
+limits = "Nurse service and common medications only; seeing a doctor costs $50"
+source = "https://www.hillsdale.edu/campus-life/student-support/health-services/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Counseling for anxiety, depression, family/relationship issues, substance use, academic concerns, and more."
+who = "Hillsdale College students"
+how = "Contact Counseling Services counselors (Mon-Fri 8:30 a.m. to 4:00 p.m.); crisis line 517-607-2934"
+source = "https://www.hillsdale.edu/campus-life/student-support/health-services/"
+checked = 2026-12-31
+found_by = "script"

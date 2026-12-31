@@ -1,0 +1,24 @@
+name = "University of Maryland, College Park"
+country = "US"
+website = "http://www.umd.edu/"
+
+[[offers]]
+name = "Home athletics game tickets"
+category = "culture"
+summary = "Free student admission to University of Maryland home athletics games."
+who = "University of Maryland students"
+how = "Check UMD Athletics calendar; special ticket rules apply for football and men's basketball"
+limits = "Special rules apply for football and men's basketball events"
+source = "https://umd.edu/student-life/athletics-and-recreation"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential Counseling Center services including meetings with embedded counselors (such as Engineering)."
+who = "University of Maryland students"
+how = "Meet with your college's Embedded Counselor or visit the Counseling Center (Shoemaker Building)"
+source = "https://eng.umd.edu/academics-students/current-students/embedded-counselor"
+checked = 2026-12-31
+found_by = "script"

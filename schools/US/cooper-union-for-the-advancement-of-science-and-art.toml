@@ -1,0 +1,24 @@
+name = "Cooper Union for the Advancement of Science and Art"
+country = "US"
+website = "http://www.cooper.edu/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Short-term talk therapy with partner counselors including psychologists, social workers, art and drama therapists."
+who = "Currently enrolled Cooper Union students (including independent study)"
+how = "Contact Student Care at studentcare@cooper.edu or 212.353.4130 to schedule."
+limits = "Short-term therapy with partner counselors."
+source = "https://cooper.edu/students/student-affairs/health/counseling/services"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "TimelyCare (Telus Health)"
+category = "health"
+summary = "Free 24/7 access to telehealth and teletherapy services."
+who = "Cooper Union students"
+how = "Access at www.cooper.edu/telushealth."
+source = "https://cooper.edu/students"
+checked = 2026-12-31
+found_by = "script"

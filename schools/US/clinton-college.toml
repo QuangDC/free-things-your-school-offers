@@ -1,0 +1,13 @@
+name = "Clinton College"
+country = "US"
+website = "https://www.clintoncollege.edu/"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Free tutoring in English, math, science, history, psychology, and other subjects."
+who = "Clinton College students"
+how = "Visit the Academic Success Center (Mon-Thu 8:30 am-4:30 pm, Fri 8:30 am-3 pm)."
+source = "https://www.clintoncollege.edu/student-life/academic-success-center/"
+checked = 2026-12-31
+found_by = "script"

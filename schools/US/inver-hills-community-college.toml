@@ -1,0 +1,24 @@
+name = "Inver Hills Community College"
+country = "US"
+website = "http://www.inverhills.edu/"
+
+[[offers]]
+name = "Azure Dev Tools for Teaching"
+category = "cloud"
+summary = "Microsoft Windows, Windows Server, Access, Project, Visual Studio, SQL Server, and Azure tools."
+who = "Inver Hills Community College students"
+how = "Sign in to Azure Dev Tools using your @inverhills.edu credentials"
+source = "https://www.inverhills.edu/help-center/technology-services/getting-software/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office 365 ProPlus desktop and mobile applications via Microsoft Student Advantage."
+who = "Active Inver Hills Community College students enrolled in a class"
+how = "Sign in at the Microsoft Office portal with @go.minnstate.edu and your StarID password"
+limits = "Up to 5 devices; free while actively enrolled in a class"
+source = "https://www.inverhills.edu/help-center/technology-services/getting-software/office-365-proplus/"
+checked = 2026-12-31
+found_by = "script"

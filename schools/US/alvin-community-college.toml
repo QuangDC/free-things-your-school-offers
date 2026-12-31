@@ -1,0 +1,24 @@
+name = "Alvin Community College"
+country = "US"
+website = "http://www.alvincollege.edu/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office 365 online and desktop apps, 50 GB Outlook email, and 1 TB OneDrive cloud storage."
+who = "All current Alvin Community College students, faculty, and staff"
+how = "Sign in at portal.office.com with your ACCessID@student.alvincollege.edu account"
+limits = "Up to 5 copies on PC/Mac; ends one year after graduation or leaving"
+source = "https://www.alvincollege.edu/campus-technology/office365.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "In-person and online tutoring services offered at the Learning Lab."
+who = "Alvin Community College students"
+how = "Visit or contact the Learning Lab"
+source = "https://www.alvincollege.edu/student-information/tutoring-learninglab.html"
+checked = 2026-12-31
+found_by = "script"

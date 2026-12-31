@@ -1,0 +1,24 @@
+name = "Simmons College of Kentucky"
+country = "US"
+website = "https://simmonscollegeky.edu/"
+
+[[offers]]
+name = "Campus shuttle bus (Falcon Shuttle)"
+category = "transport"
+summary = "Complimentary campus shuttle connecting all academic buildings and Pittman Residence Hall."
+who = "All Simmons College students"
+how = "Wait at any designated shuttle stop and present your valid Falcon ID when boarding."
+limits = "Must present valid Falcon ID."
+source = "https://simmonscollegeky.edu/student-affairs/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "On-site Mental Health Counselor provided at no cost through a partnership with Spalding University."
+who = "Simmons College of Kentucky students"
+how = "Access on site through Student Services / Counseling."
+source = "https://simmonscollegeky.edu/academics/"
+checked = 2026-12-31
+found_by = "script"

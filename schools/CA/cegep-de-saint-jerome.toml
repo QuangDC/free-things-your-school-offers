@@ -1,0 +1,14 @@
+name = "Cégep de Saint-Jérôme"
+country = "CA"
+website = "https://www.cstj.qc.ca/"
+
+[[offers]]
+name = "Campus shuttle bus (La Navette)"
+category = "transport"
+summary = "Free 5-minute shuttle linking Aréna Rivière-du-Nord park-and-ride (750 rue Filion) to Cégep, UQO, and train station."
+who = "Students and commuters"
+how = "Board at the Aréna Rivière-du-Nord park-and-ride lot."
+limits = "Runs Mon-Fri 7:00-18:50 during Fall 2026 (Aug 20-Dec 23, 2026) and Winter 2027 (Jan 11-May 28, 2027)."
+source = "https://www.cstj.qc.ca/services-aux-etudiants/mobilite-et-transport/"
+checked = 2026-12-31
+found_by = "script"

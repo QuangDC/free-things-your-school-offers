@@ -1,0 +1,14 @@
+name = "Kentucky State University"
+country = "US"
+website = "https://www.kysu.edu/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft 365 Apps for Enterprise (Word, Excel, PowerPoint, Outlook, OneNote, Teams) plus 1 TB OneDrive storage."
+who = "Registered Kentucky State University students"
+how = "Sign in to your KSU email account and install from Office 365 portal"
+limits = "Up to 5 PCs, 5 tablets, and 5 mobile devices; ends upon graduation"
+source = "https://www.kysu.edu/president/information-technology/Microsoft-365-faq.php"
+checked = 2026-12-31
+found_by = "script"

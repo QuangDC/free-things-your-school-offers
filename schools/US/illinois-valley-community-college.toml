@@ -1,0 +1,24 @@
+name = "Illinois Valley Community College"
+country = "US"
+website = "http://www.ivcc.edu/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Counseling sessions with IVCC-based counselors for anxiety, depression, trauma, and other concerns."
+who = "All Illinois Valley Community College students"
+how = "Schedule through Transformative Growth Counseling / IVCC counseling page"
+limits = "Four free sessions per student; sliding scale or insurance applies afterwards"
+source = "https://www.ivcc.edu/mental_health_counseling_and_resources/index.php"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Printing"
+category = "printing"
+summary = "Free on-campus printing from any campus computer or personal laptop."
+who = "Illinois Valley Community College students"
+how = "Print from a campus computer or follow the Print from Your Own Device PDF guide"
+source = "https://libsites.ivcc.edu/campustech"
+checked = 2026-12-31
+found_by = "script"

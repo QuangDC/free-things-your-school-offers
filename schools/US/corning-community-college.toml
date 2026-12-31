@@ -1,0 +1,33 @@
+name = "Corning Community College"
+country = "US"
+website = "http://www.corning-cc.edu/"
+
+[[offers]]
+name = "Rockwell Museum admission"
+category = "culture"
+summary = "Free admission to the Rockwell Museum in downtown Corning with a student ID."
+who = "SUNY Corning Community College students"
+how = "Show your SUNY CCC student ID at the Rockwell Museum"
+source = "https://www.corning-cc.edu/campus-life/game-room.php"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Athletic events tickets"
+category = "culture"
+summary = "Free entrance to all SUNY CCC athletic events with a student ID."
+who = "SUNY Corning Community College students"
+how = "Present your student ID card at athletic events"
+source = "https://www.corning-cc.edu/campus-life/id-cards/index.php"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Campus gym (Fitness Center)"
+category = "other"
+summary = "Access to cardio machines, weights, and fitness equipment on the 2nd floor of the Gym."
+who = "All SUNY CCC students and employees"
+how = "Visit the Fitness Center on the 2nd floor of the Gym"
+source = "https://www.corning-cc.edu/campus-life/id-cards/index.php"
+checked = 2026-12-31
+found_by = "script"

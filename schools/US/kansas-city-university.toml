@@ -1,0 +1,35 @@
+name = "Kansas City University"
+country = "US"
+website = "https://www.kansascity.edu/"
+
+[[offers]]
+name = "Big Interview"
+category = "career"
+summary = "Online interview training system with virtual mock interviews (including residency) and thousands of sample questions."
+who = "KCU students"
+how = "Access through KCU Career Counseling."
+source = "https://www.kansascity.edu/student-experience/student-services/com-career-counseling/interviewing"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Careers in Medicine"
+category = "career"
+summary = "Complimentary subscription to AAMC Careers in Medicine for specialty exploration and residency planning."
+who = "Osteopathic medical students at KCU"
+how = "Access through COM Career Counseling."
+limits = "For osteopathic medical students."
+source = "https://www.kansascity.edu/student-experience/student-services/com-career-counseling/careers-in-medicine"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "TimelyCare"
+category = "health"
+summary = "24/7 virtual health and well-being platform with 12 scheduled counseling sessions annually."
+who = "KCU students, residents, and fellows"
+how = "Visit timelycare.com/KCU or download the TimelyCare app and register."
+limits = "Available in the United States; 12 scheduled counseling sessions per year."
+source = "https://www.kansascity.edu/student-experience/student-health-and-wellness/counseling-and-wellness"
+checked = 2026-12-31
+found_by = "script"

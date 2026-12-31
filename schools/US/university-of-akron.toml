@@ -1,0 +1,13 @@
+name = "University of Akron"
+country = "US"
+website = "http://www.uakron.edu/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free and confidential personal, career, group, and educational counseling for current students."
+who = "Current University of Akron students"
+how = "Contact UAkron Counseling and Testing Center in Simmons Hall 306 or call 330-972-7082."
+source = "https://www.uakron.edu/studentlife/involvement/campusprograms/alcohol-substance-free/campus-resources"
+checked = 2026-12-31
+found_by = "script"

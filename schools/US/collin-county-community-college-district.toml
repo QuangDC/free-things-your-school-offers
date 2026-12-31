@@ -1,0 +1,13 @@
+name = "Collin County Community College District"
+country = "US"
+website = "http://www.collin.edu/"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Professional tutoring services and educational resources for academic content areas."
+who = "Students and community members"
+how = "Visit the Anthony Peterson Center for Academic Assistance."
+source = "https://www.collin.edu/studentresources/personal/Onlineresources"
+checked = 2026-12-31
+found_by = "script"

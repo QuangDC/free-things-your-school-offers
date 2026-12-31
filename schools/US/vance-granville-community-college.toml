@@ -1,0 +1,14 @@
+name = "Vance-Granville Community College"
+country = "US"
+website = "http://www.vgcc.edu/"
+
+[[offers]]
+name = "Student Assistance Program (SAP)"
+category = "health"
+summary = "Confidential short-term counseling, personal consultation, plus legal and financial consultation resources."
+who = "All VGCC students and their household members"
+how = "Call (800) 633-3353 or visit mygroup.com (first-time users enter organization code vgcc)."
+limits = "Short-term counseling"
+source = "https://www.vgcc.edu/cass-department/"
+checked = 2026-12-31
+found_by = "script"

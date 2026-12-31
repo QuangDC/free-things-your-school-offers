@@ -3,9 +3,9 @@
 
 **Good for:** Wi-Fi, laundry, child care and other things that fit nowhere else.
 
-504 offers · 378 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+520 offers · 390 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
-## United States · 126 schools
+## United States · 137 schools
 
 - **Alamance Community College**: [OrbitNote](https://www.alamancecc.edu/campus-it/technology-tools.php) 🤖, [EquatIO](https://www.alamancecc.edu/campus-it/technology-tools.php) 🤖
 - **Albert Einstein College of Medicine**: [Zoom](https://it.einsteinmed.edu/about/) 🤖
@@ -17,8 +17,10 @@
 - **Ave Maria University**: [Intramural sports](https://www.avemaria.edu/campus-life/student-life) 🤖
 - **Barclay College**: [Logos Bible Software](https://www.barclaycollege.edu/graduate/logos-bible-software/) 🤖
 - **Benedictine College**: [Covenant Eyes](https://www.benedictine.edu/student-life/health/resources/breaking-free) 🤖
+- **Berea College**: [Bear Essentials Store](https://www.berea.edu/financial-aid-financial-freedom/campus-care-commitment) 🤖
 - **Binghamton University**: [Bearcat Cinema](https://www.binghamton.edu/its/new-to-bing/) 🤖
 - **Black Hawk College**: [MS Office for BHC students](https://www.bhc.edu/academics/online-learning/online-learning-tech-requirements/) 🤖
+- **Bluefield State University**: [Exam proctoring](https://bluefieldstate.edu/student-affairs/counseling-advising-center/) 🤖
 - **Boston College**: [Windows 11 Education](https://www.bc.edu/content/bc-web/offices/its/support/software-hardware/os-mobile.html) 🤖
 - **Cabrillo College**: [Google Workspace](https://www.cabrillo.edu/computer-technology-center/student-technology-how-to-guide/) 🤖
 - **California State Polytechnic University, Pomona**: [Bentley Products](https://www.cpp.edu/it/software-list.shtml) 🤖, [Fusion](https://www.cpp.edu/it/software-list.shtml) 🤖
@@ -38,20 +40,25 @@
 - **CUNY Kingsborough Community College**: [RefWorks](https://www.kbcc.cuny.edu/its/services.html) 🤖
 - **Dawson Community College**: [Student loan repayment help](https://www.dawson.edu/cost-affordability/financial-aid.html/title/loan-counseling) 🤖
 - **Delaware County Community College**: [Google Workspace](https://www.dccc.edu/about-dccc/office-of-information-technology/college-account-lifecycle/) 🤖
+- **Dickinson College**: [Windows 10 Education Edition](https://www.dickinson.edu/info/20198/technology_services/2209/student_computing_support/2) 🤖
 - **Earlham College**: [Computer help and virus removal](https://earlham.edu/information-technology-services/) 🤖
 - **Eckerd College**: [Computer support for students](https://www.eckerd.edu/its/) 🤖, [Seed Library](https://seeds.eckerd.edu/) 🤖
 - **Florida Polytechnic University**: [Property marking to deter theft (Operation Identification)](https://floridapoly.edu/studentlife/safety-security/) 🤖, [Women's self-defense class (S.A.F.E.)](https://floridapoly.edu/studentlife/safety-security/) 🤖
 - **Florida State University**: [Zoom](https://its.fsu.edu/help/it-support/students) 🤖, [Mplus](https://its.fsu.edu/services/it-professional-services/myfsuvlab) 🤖, [IRTPRO](https://its.fsu.edu/services/it-professional-services/myfsuvlab) 🤖, [Visual Studio Pro](https://its.fsu.edu/services/it-professional-services/myfsuvlab) 🤖
 - **Foothill College**: [Vet clinic for students' pets](https://www.foothill.edu/veterinary-technology/vet-tech-clinic.html) 🤖
+- **Fordham University**: [SensusAccess](https://www.fordham.edu/information-technology/standard-software/) 🤖, [Speechify](https://www.fordham.edu/information-technology/standard-software/) 🤖
 - **Georgia Institute of Technology**: [Green Goodbyes second-hand store](https://grad.gatech.edu/discounts-and-perks-grad-students)
 - **Germanna Community College**: [Zoom](https://germanna.edu/academic-center-excellence/technology-resources-students) 🤖
+- **Gettysburg College**: [Computer tech support (G-Tech)](http://www.gettysburg.edu/experience/information-technology/gtech-student-computing) 🤖
 - **Goldey-Beacom College**: [Zoom account for students](https://www.gbc.edu/academics/academic-resources/technology-services/technology-policies/) 🤖
 - **Heidelberg University**: [Google Workspace](https://www.heidelberg.edu/offices/computer-network-information-technology-cnit) 🤖
 - **Humboldt State University**: [Windows 11 Education](https://hsu-forms.humboldt.edu/software/) 🤖, [Snap 11 Professional](https://hsu-forms.humboldt.edu/software/) 🤖
+- **Illinois Wesleyan University**: [Google Workspace](https://www.iwu.edu/information-technology-services/purchasing-computer.html) 🤖
 - **Jackson State University**: [Google Education Suite](https://www.jsums.edu/informationtechnology/dit-software/) 🤖
 - **Jefferson Community and Technical College**: [Multisim](https://jefferson.kctcs.edu/current-students/academic-resources/student-downloads.aspx) 🤖
 - **Kansas State University**: [Equatio](https://www.k-state.edu/it/resources/access-software/applications/) 🤖, [Mediasite](https://www.k-state.edu/it/resources/access-software/applications/) 🤖
 - **Lafayette College**: [Google Workspace](https://help.lafayette.edu/technology-guide-for-students/) 🤖
+- **Lake Tahoe Community College**: [Basic Needs Center](https://www.ltcc.edu/i_am/freetuition.php) 🤖
 - **Laramie County Community College**: [Intramural sports](https://www.lccc.wy.edu/currentStudents_landing.aspx) 🤖
 - **Louisburg College**: [Google Workspace](https://www.louisburg.edu/information-technology/internet-wifi) 🤖
 - **Louisiana State University**: [Zoom](https://itservice.lsu.edu/TDClient/30/Portal/Requests/ServiceCatalog?CategoryID=18) 🤖, [Lighthouse advocacy](https://www.lsu.edu/student-affairs/student-life/wellbeing/index.php) 🤖
@@ -66,11 +73,14 @@
 - **Middlebury College**: [ChemBioDraw](https://www.middlebury.edu/information-technology-services/services/software/software-personally-owned-computers) 🤖
 - **Normandale \|\| Normandale Community College**: [Apporto](https://www.normandale.edu/it) 🤖
 - **Northampton Community College**: [Read and Write literacy software](https://www.northampton.edu/student-experience-and-support/technology-help/course-technology-help.html) 🤖
+- **Northeast Alabama Community College**: [Educational CAD software](https://www.nacc.edu/programs-of-study/tech-programs/advanced-design-and-manufacturing) 🤖
 - **Northern Marianas College**: [Google Workspace (G Suite for Education)](https://www.marianas.edu/technology/) 🤖
 - **Northern Virginia Community College**: [Google Docs](https://www.nvcc.edu/student-resources/technology/software.html) 🤖, [Multisim](https://www.nvcc.edu/student-resources/technology/computer-labs.html) 🤖, [MS Project](https://www.nvcc.edu/student-resources/technology/computer-labs.html) 🤖
+- **Odessa College**: [Official transcripts (3 free a year)](https://www.odessa.edu/services-resources/studentservices/records/transcripts/index.html) 🤖
 - **Oklahoma Panhandle State University**: [IT troubleshooting](https://opsu.edu/information-technology/it-policies-and-procedures/) 🤖
 - **Otterbein University**: [Windows 10 through OnTheHub](https://www.otterbein.edu/information-technology/) 🤖
 - **Palm Beach State College**: [Creating a Healthier Life workbook](https://www.pbsc.edu/wellbeing/wellbeing-groups.php) 🤖
+- **Palmer College of Chiropractic**: [Complete Anatomy](https://www.palmer.edu/student-life/) 🤖
 - **Park University**: [Sage 50](https://www.park.edu/current-students/information-technology-services/virtual-desktops-apps/) 🤖
 - **Pasadena City College**: [Windows 11 Education and Visual Studio](https://pasadena.edu/business-administrative-services/its/free-windows-for-students.php) 🤖, [AppStream 2.0](https://pasadena.edu/business-administrative-services/its/appstream.php) 🤖
 - **Pennsylvania State University**: [Google Workspace](http://it.psu.edu/students) 🤖
@@ -126,6 +136,7 @@
 - **Virginia Commonwealth University**: [App2Go virtual software](https://student-tech.vcu.edu/software/) 🤖
 - **Wabash College**: [Zoom](https://wabash.edu/technology/software) 🤖
 - **Walsh University**: [Zoom](https://www.walsh.edu/information-technology.html) 🤖
+- **Warren County Community College**: [Official transcripts (in-person)](https://www.warren.edu/student-forms/transcript-request/) 🤖
 - **Washington and Lee University**: [Wolfram Alpha Pro account](https://www.wlu.edu/information-technology-services/services/research-computing/additional-research-software) 🤖
 - **Washtenaw Community College**: [OneNote for current students](https://sites.wccnet.edu/succeed/disability/services/assistive-technology.php) 🤖
 - **Webb Institute**: [Yacht Club boat access](https://www.webb.edu/campus-life/athletics-and-recreation/sailing/) 🤖
@@ -218,7 +229,7 @@
 
 - **Virtual University of Burkina Faso**: [Student SIM card (Carte SIM étudiante)](https://uv.bf/faq/) 🤖
 
-## Canada · 14 schools
+## Canada · 15 schools
 
 - **Collège de Valleyfield**: [Antidote Web](https://www.cegepvalleyfield.ca/soutien-technologique-et-informatique/) 🤖
 - **Conestoga College**: [Bluebeam Revu](https://it.conestogac.on.ca/downloads) 🤖, [QuickBooks Online](https://it.conestogac.on.ca/downloads) 🤖
@@ -226,6 +237,7 @@
 - **Laurentian University of Sudbury**: [Google Workspace](https://laurentian.ca/academics/online-distance-education/recommended-technology) 🤖
 - **McGill University**: [Software for registered students](https://www.mcgill.ca/it/students) 🤖
 - **Ontario Tech University**: [Software installation support](https://softwaresupport.ontariotechu.ca/support/) 🤖
+- **Queen's University**: [Articulate 360](https://www.queensu.ca/its/available-tools-software) 🤖, [Overleaf](https://www.queensu.ca/its/available-tools-software) 🤖, [Snagit](https://www.queensu.ca/its/available-tools-software) 🤖, [Windows 11 Education](https://www.queensu.ca/its/available-tools-software) 🤖
 - **Southern Alberta Institute of Technology**: [ReadSpeaker text-to-speech in Brightspace](https://www.sait.ca/student-life/technical-support-and-resources/online-learning-tools-and-software) 🤖
 - **the University of Lethbridge**: [Indigenous student support (Iikaisskini)](https://www.ulethbridge.ca/campus-life/dont-go-it-alone) 🤖
 - **Télé-université, Université du Québec**: [LimeSurvey](https://bibliotheque.teluq.ca/Ressources_Logiciels) 🤖

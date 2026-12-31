@@ -1,0 +1,14 @@
+name = "Keene State College"
+country = "US"
+website = "http://www.keene.edu/"
+
+[[offers]]
+name = "Interlibrary loan"
+category = "library"
+summary = "Borrowing service for books and articles from other libraries via Mason Library."
+who = "Keene State College patrons"
+how = "Submit an Interlibrary Loan request through Mason Library"
+limits = "Must return by due date; significant lending charges require approval; lost/damaged fees apply"
+source = "https://library.keene.edu/about/policies/interlibrary-loan"
+checked = 2026-12-31
+found_by = "script"

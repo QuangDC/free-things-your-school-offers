@@ -1,0 +1,14 @@
+name = "Sofia University"
+country = "US"
+website = "https://www.sofia.edu/"
+
+[[offers]]
+name = "Statistics consulting"
+category = "learning"
+summary = "Dissertation statistics consultants reimbursed by Sofia University for quantitative or mixed-methods studies."
+who = "Doctoral students working on quantitative or mixed-methods dissertations"
+how = "Access a statistics consultant while writing your proposal via the Doctoral Research Office"
+limits = "For dissertation proposal and statistical analysis support"
+source = "https://www.sofia.edu/student-resources/doctoral-research-office/"
+checked = 2026-12-31
+found_by = "script"

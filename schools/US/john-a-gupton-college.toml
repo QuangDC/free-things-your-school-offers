@@ -1,0 +1,13 @@
+name = "John A Gupton College"
+country = "US"
+website = "http://www.guptoncollege.edu/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential personal counseling for both campus-based and online students."
+who = "Gupton College campus-based and online students"
+how = "Contact College administration in person or electronically to arrange an appointment"
+source = "https://guptoncollege.edu/student-services/student-development-services/"
+checked = 2026-12-31
+found_by = "script"

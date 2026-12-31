@@ -1,0 +1,13 @@
+name = "Manhattan Area Technical College"
+country = "US"
+website = "http://www.manhattantech.edu/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free access to Microsoft Office using Manhattan Tech credentials."
+who = "Manhattan Tech students and employees"
+how = "Log in using your Manhattan Tech credentials."
+source = "https://manhattantech.edu/student-life/technology-assistance/system-requirements"
+checked = 2026-12-31
+found_by = "script"

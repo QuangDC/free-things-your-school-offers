@@ -1,0 +1,13 @@
+name = "Carleton University"
+country = "CA"
+website = "http://www.carleton.ca/"
+
+[[offers]]
+name = "Microsoft Azure Dev Tools for Teaching"
+category = "software"
+summary = "Microsoft developer tools and educational OS versions (e.g., Windows 11 Education) free of charge."
+who = "Faculty and students in enrolled STEM departments"
+how = "Activate and download using your Carleton University email address (Microsoft account); ITS does not provide support."
+source = "https://carleton.ca/its/all-services/computers/site-licensed-software/microsoft-azure-dev-tools-for-teaching-program-information/"
+checked = 2026-12-31
+found_by = "script"

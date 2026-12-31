@@ -1,0 +1,24 @@
+name = "Harvey Mudd College"
+country = "US"
+website = "http://www.hmc.edu/"
+
+[[offers]]
+name = "TimelyCare"
+category = "health"
+summary = "24/7 virtual medical and mental health telehealth visits with student-focused physicians and counselors."
+who = "Harvey Mudd College students"
+how = "Download the TimelyMD app or visit TimelyCare and register with your HMC email"
+limits = "Virtual visits only; up to 12 scheduled counseling sessions with the same provider."
+source = "https://www.hmc.edu/wellbeing/resources/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Project Sister counseling"
+category = "health"
+summary = "On-campus confidential counseling and aftercare through Project Sister Family Services."
+who = "Harvey Mudd College students"
+how = "Contact Dr. Nancy Arzate at 909.607.0690"
+source = "https://www.hmc.edu/wellbeing/resources/"
+checked = 2026-12-31
+found_by = "script"

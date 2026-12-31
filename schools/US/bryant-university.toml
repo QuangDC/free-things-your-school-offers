@@ -1,0 +1,24 @@
+name = "Bryant University"
+country = "US"
+website = "http://www.bryant.edu/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential campus counseling services, plus referrals to off-campus professionals if longer-term care is needed."
+who = "Bryant University students"
+how = "Contact Bryant Counseling Services (bcs@bryant.edu)"
+limits = "Longer-term or specialized treatment may be referred off campus"
+source = "https://info.bryant.edu/counseling-services"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Headspace"
+category = "health"
+summary = "Guided meditations, sleep exercises, and evidence-based mental wellness programs on phone, tablet, or computer."
+who = "All Bryant University students, faculty, and staff"
+how = "Visit headspace.com or download the app and sign up with your Bryant email address"
+source = "https://info.bryant.edu/counseling-services"
+checked = 2026-12-31
+found_by = "script"

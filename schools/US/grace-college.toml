@@ -1,0 +1,35 @@
+name = "Grace College"
+country = "US"
+website = "http://www.grace.edu/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free student Microsoft Office 365 Education account for personal devices."
+who = "Enrolled Grace College students"
+how = "Sign up with your Grace email address and click Get started for institutions."
+source = "https://libguides.grace.edu/tech-items/software"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Health care"
+category = "health"
+summary = "Walk-in campus health clinic visits with no appointment needed, Mon-Fri 9 am-3 pm."
+who = "Grace College students"
+how = "Walk in Monday through Friday, 9 am to 3 pm."
+limits = "Visits are free; select lab testing costs $5 to $15."
+source = "https://www.grace.edu/campus/health-recreation-safety/health-counseling-services/how-when-to-seek-help/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Individual and group counseling for emotional, academic, social, spiritual, premarital, and family concerns."
+who = "Undergraduate students at Winona Lake campus"
+how = "Email counselingservices@grace.edu to schedule an appointment."
+limits = "8 free sessions/semester (extra $5 each); Winona Lake undergrads only. Grad students pay $35/session."
+source = "https://www.grace.edu/campus/health-recreation-safety/health-counseling-services/how-when-to-seek-help/"
+checked = 2026-12-31
+found_by = "script"

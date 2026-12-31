@@ -1,0 +1,14 @@
+name = "Capella University"
+country = "US"
+website = "http://www.capella.edu/"
+
+[[offers]]
+name = "Sophia Learning courses"
+category = "learning"
+summary = "No-cost general education courses through affiliate Sophia Learning that can transfer toward a Capella bachelor's degree."
+who = "Capella bachelor's students (listed on BS IT and BSN pages)"
+how = "Take courses through Sophia Learning and apply the credits toward your Capella degree."
+limits = "Affiliate general education courses for degree credit."
+source = "https://www.capella.edu/online-information-technology-degrees/bs-information-technology-program/bachelors-internet-of-things/"
+checked = 2026-12-31
+found_by = "script"

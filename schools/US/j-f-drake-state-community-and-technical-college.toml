@@ -1,0 +1,13 @@
+name = "J F Drake State Community and Technical College"
+country = "US"
+website = "http://www.drakestate.edu/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free access to Microsoft Office 365 through the IT department."
+who = "Drake State students"
+how = "Use the Get Office 365 FREE link on the IT Department page"
+source = "https://drakestate.edu/information-technology-department/"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,13 @@
+name = "Université du Québec à Chicoutimi"
+country = "CA"
+website = "http://www.uqac.ca/"
+
+[[offers]]
+name = "Music practice room (Local de musique P0-3100)"
+category = "culture"
+summary = "Free reservable music room equipped with instruments including piano and bass for solo or group practice."
+who = "UQAC students"
+how = "Reserve room P0-3100 through Student Life (Vie étudiante)."
+source = "https://sae.uqac.ca/vie-etudiante/"
+checked = 2026-12-31
+found_by = "script"

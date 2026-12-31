@@ -1,0 +1,35 @@
+name = "Southern Arkansas University Tech"
+country = "US"
+website = "http://www.sautech.edu/"
+
+[[offers]]
+name = "BetterMynd teletherapy"
+category = "health"
+summary = "Online therapy sessions with licensed mental health professionals through BetterMynd."
+who = "SAU Tech students"
+how = "Create a free account on BetterMynd using your SAU Tech student email"
+limits = "7 free session credits; missed appointments or cancellations within 24 hours use a credit"
+source = "https://www.sautech.edu/personal-counseling-services"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Interlibrary loan"
+category = "library"
+summary = "Requests books or articles from other libraries when SAU Tech does not own them."
+who = "SAU Tech students"
+how = "Submit requests at the Circulation Desk"
+limits = "Free unless the lending library imposes fees; average delivery up to 2 weeks"
+source = "https://www.sautech.edu/rocket-success-center"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Printing credit"
+category = "printing"
+summary = "$5.00 printing credit each semester ($0.10/page B&W, $0.25/page color)."
+who = "SAU Tech students"
+how = "Use campus printing at the Rocket Success Center; add more at the Business Office if needed"
+source = "https://www.sautech.edu/rocket-success-center"
+checked = 2026-12-31
+found_by = "script"

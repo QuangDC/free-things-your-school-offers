@@ -1,0 +1,112 @@
+name = "Fordham University"
+country = "US"
+website = "http://www.fordham.edu/"
+
+[[offers]]
+name = "Grammarly"
+category = "ai"
+summary = "Writing assistant that checks grammar, spelling, punctuation, word choice, and style."
+who = "Fordham University students, faculty, and staff"
+how = "Go to grammarly.com and log in with your Fordham email address"
+limits = "Availability may be on personal devices, University devices, campus labs, or Virtual Academic Labs depending on license"
+source = "https://www.fordham.edu/information-technology/standard-software/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Cloud-based Microsoft Office 365 suite including Word, Excel, PowerPoint, and OneDrive."
+who = "Fordham University students, faculty, and staff"
+how = "Access through Fordham IT Standard Software / Microsoft 365 portal"
+limits = "Listed as MS Office 365 Online"
+source = "https://www.fordham.edu/information-technology/standard-software/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "EndNote"
+category = "software"
+summary = "Reference management software for creating bibliographies and managing academic references."
+who = "Fordham University students, faculty, and staff"
+how = "Access through Fordham IT Standard Software"
+limits = "Availability may vary by license (personal device, University device, campus lab, or Virtual Academic Lab)"
+source = "https://www.fordham.edu/information-technology/standard-software/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Mathematica"
+category = "software"
+summary = "Computational software (and Mathematica Online) for scientific, engineering, math, and computing work."
+who = "Fordham University students, faculty, and staff"
+how = "Access through Fordham IT Standard Software"
+limits = "Availability may vary by license (personal device, University device, campus lab, or Virtual Academic Lab)"
+source = "https://www.fordham.edu/information-technology/standard-software/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "MATLAB"
+category = "software"
+summary = "Data analysis, exploration, and visualization software (integrates with Simulink)."
+who = "Fordham University students, faculty, and staff"
+how = "Access through Fordham IT Standard Software"
+limits = "Availability may vary by license (personal device, University device, campus lab, or Virtual Academic Lab)"
+source = "https://www.fordham.edu/information-technology/standard-software/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Qualtrics"
+category = "software"
+summary = "Web-based survey tool for designing, distributing, and evaluating surveys."
+who = "Fordham University students, faculty, and staff"
+how = "Access through Fordham IT Standard Software"
+limits = "Availability may vary by license (personal device, University device, campus lab, or Virtual Academic Lab)"
+source = "https://www.fordham.edu/information-technology/standard-software/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "SensusAccess"
+category = "software"
+summary = "Document conversion service for creating alternate accessible media formats."
+who = "Fordham University students, faculty, and staff"
+how = "Access via fordham.edu > My Apps > Utilities > Document Conversion Tool"
+source = "https://www.fordham.edu/information-technology/standard-software/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Speechify"
+category = "software"
+summary = "Text-to-speech tool that converts digital content into audio."
+who = "Fordham University students, faculty, and staff"
+how = "Access through Fordham IT Standard Software"
+limits = "Availability may vary by license (personal device, University device, campus lab, or Virtual Academic Lab)"
+source = "https://www.fordham.edu/information-technology/standard-software/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "SPSS"
+category = "software"
+summary = "Statistical analysis software and programming tool."
+who = "Fordham University students, faculty, and staff"
+how = "Access through Fordham IT Standard Software"
+limits = "Availability may vary by license (personal device, University device, campus lab, or Virtual Academic Lab)"
+source = "https://www.fordham.edu/information-technology/standard-software/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "SAS"
+category = "software"
+summary = "Statistical Analysis System analytical tool and programming language."
+who = "Fordham University students, faculty, and staff"
+how = "Access through Fordham IT Standard Software"
+limits = "Availability may vary by license (personal device, University device, campus lab, or Virtual Academic Lab)"
+source = "https://www.fordham.edu/information-technology/standard-software/"
+checked = 2026-12-31
+found_by = "script"

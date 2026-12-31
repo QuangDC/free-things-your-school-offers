@@ -1,0 +1,25 @@
+name = "Ohio Wesleyan University"
+country = "US"
+website = "http://www.owu.edu/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Short-term confidential mental health counseling on campus using a brief treatment model."
+who = "All currently enrolled Ohio Wesleyan students"
+how = "Call 740-368-3145 or visit R.W. Corns Building, Room 316 (Mon-Fri 8:30 am-5 pm, closed 12-1 pm)."
+limits = "Short-term counseling only; off-campus referrals for long-term therapy are student's cost."
+source = "https://www.owu.edu/about/offices-services-directory/counseling-services/frequently-asked-questions-faq/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Uwill"
+category = "health"
+summary = "Virtual mental health counseling, non-emergency medical visits, 24/7 phone support, and yoga/meditation wellness tools."
+who = "Current OWU students"
+how = "Call Uwill's 24/7 support line at 833-646-1526 or schedule virtual visits via Counseling Services."
+limits = "Additional services such as psychiatry may carry a fee."
+source = "https://www.owu.edu/about/offices-services-directory/counseling-services/how-to-get-started/"
+checked = 2026-12-31
+found_by = "script"

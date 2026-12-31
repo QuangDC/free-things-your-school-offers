@@ -1,0 +1,14 @@
+name = "Odessa College"
+country = "US"
+website = "http://www.odessa.edu/"
+
+[[offers]]
+name = "Official transcripts (3 free a year)"
+category = "other"
+summary = "Up to 3 free official copies of transcripts per year for current and former students."
+who = "Currently enrolled or former Odessa College students"
+how = "Complete a transcript request with Records Office ((432) 335-6404 or Records@odessa.edu)."
+limits = "3 free per year; financial holds must be cleared; photo ID needed for pickup."
+source = "https://www.odessa.edu/services-resources/studentservices/records/transcripts/index.html"
+checked = 2026-12-31
+found_by = "script"

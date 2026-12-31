@@ -1,0 +1,24 @@
+name = "Glendale Community College"
+country = "US"
+website = "http://www.glendale.edu/"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "In-person (AD 232), Zoom, and Canvas tutoring from the Learning Center, plus after-hours NetTutor."
+who = "Glendale Community College students"
+how = "Visit AD 232 or select After-Hours Tutoring on the Learning Center Canvas page"
+limits = "NetTutor is limited to 8 hours per semester (contact shants@glendale.edu if more hours are needed)."
+source = "https://www.glendale.edu/students/learning-center-tutoring/free-online-tutoring.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office 365 available at no cost with a valid school email address."
+who = "Glendale Community College students with a valid school email"
+how = "Sign up using your valid Glendale College email address"
+source = "https://www.glendale.edu/students/student-labs/software-discounts-for-students.html"
+checked = 2026-12-31
+found_by = "script"

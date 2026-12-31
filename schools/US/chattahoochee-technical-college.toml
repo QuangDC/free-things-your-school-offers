@@ -1,0 +1,24 @@
+name = "Chattahoochee Technical College"
+country = "US"
+website = "http://www.chattahoocheetech.edu/"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Online, on-campus, and after-hours tutoring at the Academic Success Centers."
+who = "Chattahoochee Technical College students"
+how = "Visit an Academic Success Center, use live chat (Mon-Thu 9-4:30, Fri 8-2), or text 770.872.6881"
+source = "https://libraryanswers.chattahoocheetech.edu/technology/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Full Microsoft Office 365 suite (Word, Excel, PowerPoint, OneNote, Outlook) online and offline, plus OneDrive syncing."
+who = "All current Chattahoochee Technical College students"
+how = "Log in to Okta dashboard with your student email, open O365 Students Office Portal, and install"
+limits = "Up to 5 compatible PCs/Macs plus 5 tablets (including iPad); while enrolled"
+source = "https://www.chattahoocheetech.edu/resources/free-microsoft-office-365-for-students.html"
+checked = 2026-12-31
+found_by = "script"

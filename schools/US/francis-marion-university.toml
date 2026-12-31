@@ -1,0 +1,24 @@
+name = "Francis Marion University"
+country = "US"
+website = "https://fmarion.edu/"
+
+[[offers]]
+name = "Health care"
+category = "health"
+summary = "Student Health Services offers acute care, wellness programs, birth control, STD checks, and mental health support."
+who = "FMU students, staff, and faculty"
+how = "Walk in to Smith University Center Room 217 or call 843-661-1844 (Mon-Fri 8:30 am-12:30 pm and 1:30-4:30 pm)."
+limits = "No fee to be seen, but off-site lab testing or additional diagnostic tests incur fees."
+source = "https://www.fmarion.edu/studentservices/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Campus gym"
+category = "other"
+summary = "Fitness center in Smith University Center with free weights, exercise machines, and cardio equipment."
+who = "All students, faculty, and staff"
+how = "Visit the Smith University Center (UC)."
+source = "https://www.fmarion.edu/studentlife/recreation/"
+checked = 2026-12-31
+found_by = "script"

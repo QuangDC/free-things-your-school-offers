@@ -1,0 +1,25 @@
+name = "Université de Montréal"
+country = "CA"
+website = "http://www.umontreal.ca/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Microsoft Office 365 suite (Word, Excel, PowerPoint, OneNote, Teams, Outlook) on up to 15 personal devices."
+who = "All UdeM community members (students, staff, faculty)"
+how = "Log in at o365.umontreal.ca and click Install Office."
+limits = "Max 15 personal devices (5 Windows/Mac PCs, 5 tablets, 5 smartphones)."
+source = "https://studio.bib.umontreal.ca/informatique/logiciels/office/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "IBM SPSS Statistics"
+category = "software"
+summary = "Statistical analysis software downloadable for free on personal computers, plus library and remote access."
+who = "All UdeM community members"
+how = "Download from logitheque.ti.umontreal.ca using your UdeM credentials (disconnect VPN; Mac users use Safari)."
+limits = "Version depends on OS (SPSS 29, 31, or 32)."
+source = "https://studio.bib.umontreal.ca/informatique/logiciels/spss/"
+checked = 2026-12-31
+found_by = "script"

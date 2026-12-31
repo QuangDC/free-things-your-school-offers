@@ -1,0 +1,24 @@
+name = "Savannah Technical College"
+country = "US"
+website = "http://www.savannahtech.edu/"
+
+[[offers]]
+name = "Student Care Closet"
+category = "other"
+summary = "Free household and personal items, towels, and school supplies provided through the Office of Special Populations."
+who = "Savannah Technical College students"
+how = "Contact STC's Office of Special Populations at (912) 443-5717"
+source = "https://www.savannahtech.edu/students/community-resources-referrals/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Upswing online tutoring"
+category = "learning"
+summary = "Online tutoring through Upswing for Savannah Technical College students."
+who = "Savannah Technical College students"
+how = "Access Upswing through Savannah Technical College student resources"
+limits = "Three hours per week"
+source = "https://www.savannahtech.edu/students/community-resources-referrals/"
+checked = 2026-12-31
+found_by = "script"

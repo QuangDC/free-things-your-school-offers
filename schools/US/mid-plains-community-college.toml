@@ -1,0 +1,23 @@
+name = "Mid-Plains Community College"
+country = "US"
+website = "http://www.mpcc.edu/"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Individualized and group tutoring on-site at Learning Commons and online 24/7."
+who = "Mid-Plains Community College students"
+how = "Visit the Learning Commons (McCook Von Riesen Library or North Platte McDonald-Belton) or access online 24/7"
+source = "https://www.mpcc.edu/student-experience/academic_support.php"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential counseling offered on campus, virtually (telehealth), or off campus."
+who = "All current Mid-Plains Community College students"
+how = "Schedule through Counseling Services"
+source = "https://www.mpcc.edu/student-experience/counseling-services.php"
+checked = 2026-12-31
+found_by = "script"

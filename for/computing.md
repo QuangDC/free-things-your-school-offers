@@ -3,7 +3,7 @@
 
 **Good for:** Writing code, putting a site or app online, practising cloud and databases.
 
-134 offers · 62 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+136 offers · 64 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -76,7 +76,7 @@
 - [Qt educational licence](https://www.qt.io/development/qt-educational-license): Build apps for desktop, phones and devices.
 - [AWS Educate](https://aws.amazon.com/education/awseducate/): Free cloud and AI lessons with hands-on labs from Amazon.
 
-## United States · 25 schools
+## United States · 26 schools
 
 - **California State University, Long Beach**: [Student Virtual Lab](https://www.csulb.edu/academic-technology-services/academic-technology-resources-for-students)
 - **California State University, Northridge**: [Azure Dev Tools for Teaching](https://www.csun.edu/it/software-services/learning-technologies) 🤖
@@ -84,6 +84,7 @@
 - **Carnegie Mellon University**: [Microsoft Azure Dev Tools for Teaching](https://www.cmu.edu/computing/software/titles/microsoft-office/index.html) 🤖
 - **Central Washington University**: [Azure Dev Tools for Teaching](https://www.cwu.edu/about/offices/information-services/computer-support-services/computer-software/licensed-software-for-faculty-students.php) 🤖
 - **Indiana University Indianapolis**: [UITS IT Training](https://learning.iu.edu/find-resources/resources_campus.html)
+- **Inver Hills Community College**: [Azure Dev Tools for Teaching](https://www.inverhills.edu/help-center/technology-services/getting-software/) 🤖
 - **Massasoit Community College**: [Azure Dev Tools for Teaching](https://massasoit.teamdynamix.com/TDClient/1991/CampusServices/KB/Search?SearchText=%2523microsoft) 🤖
 - **Michigan Technological University**: [Azure Dev Tools for Teaching](https://servicedesk.mtu.edu/TDClient/1801/Portal/KB/ArticleDet?ID=131964) 🤖
 - **Middlebury College**: [Azure Virtual Desktop](https://www.middlebury.edu/information-technology-services/services/software/software-personally-owned-computers) 🤖
@@ -118,9 +119,10 @@
 
 - **Centro Universitário de Lins**: [Azure Dev Tools for Teaching](https://unilins.edu.br/microsoft/) 🤖
 
-## Canada · 2 schools
+## Canada · 3 schools
 
 - **British Columbia Institute of Technology**: [VMware](https://www.bcit.ca/it-services/for-students/student-discounts/) 🤖
+- **Carleton University**: [Microsoft Azure Dev Tools for Teaching](https://carleton.ca/its/all-services/computers/site-licensed-software/microsoft-azure-dev-tools-for-teaching-program-information/) 🤖
 - **Holland College**: [Microsoft Azure Dev Tools for Teaching](https://hollandcollege.com/student-experience/its/) 🤖
 
 ## Colombia · 1 school

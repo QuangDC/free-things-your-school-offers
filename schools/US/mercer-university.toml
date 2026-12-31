@@ -1,0 +1,14 @@
+name = "Mercer University"
+country = "US"
+website = "http://www.mercer.edu/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Latest Microsoft Office suite (Access, Excel, OneNote, Outlook, PowerPoint, Word) on up to 5 devices."
+who = "All active Mercer students and employees"
+how = "Log in at www.office.com with your Mercer credentials and choose Install Office."
+limits = "Up to 5 PCs, Macs, or mobile devices."
+source = "https://it.mercer.edu/student/hardware_software/office365.htm"
+checked = 2026-12-31
+found_by = "script"

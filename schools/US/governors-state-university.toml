@@ -1,0 +1,24 @@
+name = "Governors State University"
+country = "US"
+website = "http://www.govst.edu/"
+
+[[offers]]
+name = "CareerSpring"
+category = "career"
+summary = "Free career development platform with exploration tools, mentors, networking, and job/internship listings."
+who = "GSU students and graduates (primarily FGLI students)"
+how = "Access through Governors State University Career Services."
+limits = "Designed primarily for FGLI students; non-FGLI students may have limited access to certain resources."
+source = "https://www.govst.edu/campus-life-student-support/student-support/career-services"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "LivingWell@GSU (Teletherapy)"
+category = "health"
+summary = "24/7/365 counseling services, peer-to-peer support, and mental health screeners."
+who = "Governors State University students"
+how = "Access via the Counseling & Wellness Center page."
+source = "https://www.govst.edu/cwc"
+checked = 2026-12-31
+found_by = "script"

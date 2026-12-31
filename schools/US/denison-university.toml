@@ -1,0 +1,23 @@
+name = "Denison University"
+country = "US"
+website = "http://www.denison.edu/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office downloadable for students at no charge via MyDenison."
+who = "Current Denison University students"
+how = "Download via MyDenison (my.denison.edu)"
+source = "https://denison.edu/campus/technology/tech-guide"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Workshops and certifications"
+category = "learning"
+summary = "No-cost professional workshops and certifications in analytics, communication, and AI."
+who = "Denison University students"
+how = "Access through Denison's Data and Technology career pathway"
+source = "https://denison.edu/career-pathways/data-and-technology"
+checked = 2026-12-31
+found_by = "script"

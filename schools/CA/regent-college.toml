@@ -1,0 +1,13 @@
+name = "Regent College"
+country = "CA"
+website = "http://www.regent-college.edu/"
+
+[[offers]]
+name = "Naloxone and fentanyl test strips"
+category = "health"
+summary = "Anonymous, free naloxone kits and fentanyl test strips accessible via UBC affiliation."
+who = "Regent College students (through UBC affiliation)"
+how = "Pick up at the UBC Wellness Centre and other UBC campus locations"
+source = "https://www.regent-college.edu/students/health--wellbeing/mental-health--counselling/"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,14 @@
+name = "Cowley County Community College"
+country = "US"
+website = "http://www.cowley.edu/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential individual counseling for personal, academic, emotional, and behavioral concerns."
+who = "All currently enrolled Cowley College students"
+how = "Contact Cowley College Counseling Services"
+limits = "Referrals to outside community providers may incur fees"
+source = "https://cowley.edu/life-at-cowley/campus-support/counseling-and-health-services/counseling-services/index.html"
+checked = 2026-12-31
+found_by = "script"

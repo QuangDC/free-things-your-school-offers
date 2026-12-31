@@ -3,9 +3,9 @@
 
 **Good for:** When yours breaks, or you never had one.
 
-659 offers · 544 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+663 offers · 548 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
-## United States · 440 schools
+## United States · 442 schools
 
 - **Adelphi University**: [Laptops for students](https://www.adelphi.edu/library-services/) 🤖
 - **Alamance Community College**: [Laptops for students](https://library.alamancecc.edu/library/laptops) 🤖
@@ -26,6 +26,7 @@
 - **Avila University**: [Laptops for students](https://www.avila.edu/library/help/) 🤖
 - **Bay de Noc Community College**: [Laptops and hotspots for students](https://library.baycollege.edu/c.php?g=1240965&p=9081546) 🤖
 - **Bellevue University**: [Laptops for students](https://library.bellevue.edu/about/faq/) 🤖
+- **Berea College**: [Laptops for students](https://www.berea.edu/the-berea-model) 🤖
 - **Binghamton University**: [Laptops for students](https://www.binghamton.edu/libraries/services/) 🤖
 - **Bishop State Community College**: [Laptops for students](https://www.bishop.edu/student-services/information-technology-department/) 🤖
 - **Blackhawk Technical College**: [Laptops and Wi-Fi hotspots on loan](https://catalog.blackhawk.edu/student-support-services/library/) 🤖
@@ -166,6 +167,7 @@
 - **Hunter College, City University of New York**: [Laptop, iPad and calculator loans](https://library.hunter.cuny.edu/technology-loans)
 - **Idaho State University**: [Rec Center equipment and towel loans](https://www.isu.edu/recwell/services/equipment/) 🤖
 - **Illinois State University**: [Laptops for students](https://library.illinoisstate.edu/about/) 🤖, [Camera and headphone loans](https://library.illinoisstate.edu/about/) 🤖
+- **Illinois Wesleyan University**: [Computer repair service](https://www.iwu.edu/judicial/handbook/studentlife.html) 🤖
 - **Imperial Valley College**: [Laptops for students](https://www.imperial.edu/student-support/index.html) 🤖
 - **Indiana University Bloomington**: [Laptops for students](https://bloomington.iu.edu/student-support/) 🤖
 - **Indiana University of Pennsylvania**: [Laptops for students](https://www.iup.edu/library/departments/access-services/index.html) 🤖, [Camera and equipment loans](https://www.iup.edu/library/departments/access-services/index.html) 🤖
@@ -448,11 +450,12 @@
 - **YTI Career Institute**: [Camera and equipment loans](https://yti.edu/student-life/transportation/) 🤖
 - **Yuba College**: [Laptops for students](https://yc.yccd.edu/academics/library/services/) 🤖
 
-## Australia · 11 schools
+## Australia · 12 schools
 
 - **Adelaide University**: [Self-service laptop loans](https://adelaide.edu.au/library/study/), [iPad loans for up to 12 weeks](https://adelaide.edu.au/library/study/), [Equity long-term laptop loan](https://adelaide.edu.au/students/student-services/finances/)
 - **Australian National University**: [ANU MakerSpace membership](https://makerspace.anu.edu.au/page/find_us.html)
 - **Curtin University**: [Library equipment loans](https://students.connect.curtin.edu.au/app/faq/a_id/3896)
+- **Marcus Oldham College**: [Laptop for first-year students](https://marcusoldham.vic.edu.au/current-students/information-for-incoming-students) 🤖
 - **Murdoch University**: [Semester-long laptop loans](https://www.murdoch.edu.au/library/borrow/laptop-loans)
 - **Southern Cross University**: [Audiovisual equipment loans](https://www.scu.edu.au/library/borrowing/) 🤖
 - **TAFE SA**: [Self-service laptop loan](https://www.tafesa.edu.au/services/ict-support/self-service-laptop-loan)
@@ -462,9 +465,10 @@
 - **University of Wollongong**: [24-hour laptop loans](https://www.uow.edu.au/its/support/)
 - **UNSW Sydney**: [Second Life Hub household and tech loans](https://arc.unsw.edu.au/ssaf), [Library laptop lockers](https://www.library.unsw.edu.au/using-the-library/computers)
 
-## United Kingdom · 45 schools
+## United Kingdom · 46 schools
 
 - **Abertay University Dundee**: [Laptops for students](https://www.abertay.ac.uk/life/student-support-and-services/cost-of-living/) 🤖
+- **Bath Spa University**: [Equipment loan service](https://www.bathspa.ac.uk/student-life/undergraduate-study/computing/) 🤖
 - **Coventry University**: [Free laptop loans (CU London)](https://www.coventry.ac.uk/cul/life-at-cul/student-support/) 🤖
 - **De Montfort University**: [AV equipment loans and bookable studios](https://www.dmu.ac.uk/arts-design-humanities/free-creative-essentials.aspx)
 - **Edge Hill University**: [Laptop loans](https://www.edgehill.ac.uk/departments/support/ls/library/laptop-loans/) 🤖

@@ -1,0 +1,13 @@
+name = "Linn-Benton Community College"
+country = "US"
+website = "http://www.linnbenton.edu/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office 365 online and desktop apps available to active LBCC students."
+who = "All active Linn-Benton Community College students"
+how = "Contact Student Tech Support to create your account, then sign in with your LBCC Gmail and MFA"
+source = "https://www.linnbenton.edu/current-students/student-tech-support/index.php"
+checked = 2026-12-31
+found_by = "script"

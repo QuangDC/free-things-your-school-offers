@@ -1,0 +1,13 @@
+name = "Copper Mountain Community College"
+country = "US"
+website = "http://www.cmccd.edu/"
+
+[[offers]]
+name = "Virtual Care Group telehealth"
+category = "health"
+summary = "Unlimited free telehealth access to doctors and therapists for medical and mental health care."
+who = "Copper Mountain College students"
+how = "Register at the Virtual Care Group with your name, student ID, and student email"
+source = "https://www.cmccd.edu/support/counseling/"
+checked = 2026-12-31
+found_by = "script"

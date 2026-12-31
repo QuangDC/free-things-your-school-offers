@@ -1,0 +1,36 @@
+name = "Hobart and William Smith Colleges"
+country = "US"
+website = "https://www.hws.edu/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office 365 suite including Word, Excel, PowerPoint, and OneDrive cloud storage."
+who = "All students with a valid HWS email address"
+how = "Log in at office.com with HWS credentials to use online or install Office 365 apps."
+limits = "Can be installed on up to five devices (per Service Catalog)."
+source = "https://www.hws.edu/itservices/computer_guidelines.aspx"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Adobe Creative Cloud"
+category = "software"
+summary = "Access to Adobe Creative Suite / Creative Cloud applications provided through HWS."
+who = "Students, staff, and faculty"
+how = "Sign in on an HWS-owned computer configured with Adobe Creative Cloud."
+limits = "Students can only access Adobe Creative Cloud on HWS-owned computers, not personal devices."
+source = "https://hws.teamdynamix.com/TDClient/1889/Portal/Requests/ServiceCatalog/Category/10785/Software"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "SpectrumU TV streaming"
+category = "culture"
+summary = "Free TV streaming with up to 80 TV channel apps, on-demand library, and recording up to 20 shows."
+who = "Students and employees"
+how = "Log in to SpectrumU using your HWS credentials."
+limits = "On-demand library available when watching on campus; up to 20 recorded shows."
+source = "https://hws.teamdynamix.com/TDClient/1889/Portal/Requests/ServiceCatalog/Category/10785/Software"
+checked = 2026-12-31
+found_by = "script"

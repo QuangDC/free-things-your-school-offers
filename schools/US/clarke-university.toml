@@ -1,0 +1,13 @@
+name = "Clarke University"
+country = "US"
+website = "http://www.clarke.edu/"
+
+[[offers]]
+name = "Uwill teletherapy"
+category = "health"
+summary = "Confidential virtual counseling (video, phone, chat, messaging), 24/7 crisis line, and wellness resources via Uwill."
+who = "All Clarke University students"
+how = "Create an account at Uwill with your Clarke email address; 24/7 crisis line: 833-646-1526"
+source = "https://www.clarke.edu/campus-life/health-wellness/counseling/"
+checked = 2026-12-31
+found_by = "script"

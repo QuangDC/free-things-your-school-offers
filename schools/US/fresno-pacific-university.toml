@@ -1,0 +1,24 @@
+name = "Fresno Pacific University"
+country = "US"
+website = "http://www.fresno.edu/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Up to 12 free 50-minute therapy sessions per academic year plus an ongoing care plan, in person or via telehealth."
+who = "Enrolled TUG, DC/Regional, Graduate, and Seminary students (excluding MFT graduate students)"
+how = "Submit the contact form, email Pacific.Counseling@fresno.edu, or leave a voicemail at (559) 453-8050."
+limits = "12 sessions per academic year; extra sessions $80. Covered by student fees. Excludes MFT grad students; no crisis care."
+source = "https://www.fresno.edu/departments/pacific-counseling-center"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Food pantry"
+category = "food"
+summary = "Staffed on-campus Sunbird Food Pantry offering free food to students."
+who = "All FPU students"
+how = "Visit the Sunbird Food Pantry on campus."
+source = "https://www.fresno.edu/undergraduate/student-life/housing-commuter-life/on-campus-housing-undergraduates"
+checked = 2026-12-31
+found_by = "script"

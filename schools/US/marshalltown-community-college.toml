@@ -1,0 +1,24 @@
+name = "Marshalltown Community College"
+country = "US"
+website = "http://www.iavalley.edu/"
+
+[[offers]]
+name = "Microsoft OneDrive (1 TB)"
+category = "storage"
+summary = "1 TB of Microsoft OneDrive cloud storage accessible from anywhere."
+who = "All Iowa Valley students"
+how = "Log in with your Iowa Valley email address"
+limits = "Accounts and data are purged periodically after graduation or leaving"
+source = "https://www.iavalley.edu/resources/resources-for-current-students/technology-services.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Downloadable Microsoft 365 applications provided to students."
+who = "All Iowa Valley students"
+how = "Follow the How to Download Free Microsoft 365 link on the Technology Services page"
+source = "https://www.iavalley.edu/resources/resources-for-current-students/technology-services.html"
+checked = 2026-12-31
+found_by = "script"

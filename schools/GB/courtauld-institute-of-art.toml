@@ -1,0 +1,14 @@
+name = "Courtauld Institute of Art"
+country = "GB"
+website = "http://www.courtauld.ac.uk/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential counselling accessible to all Courtauld students, including part-time and international students."
+who = "All Courtauld students (including part-time and international)"
+how = "Self-refer via the online counselling registration form on e-vision; inquiries to wellbeing@courtauld.ac.uk"
+limits = "Assessment session plus up to 6 further sessions per academic year"
+source = "https://courtauld.ac.uk/current-students/wellbeing-and-health/the-courtauld-wellbeing-team/"
+checked = 2026-12-31
+found_by = "script"

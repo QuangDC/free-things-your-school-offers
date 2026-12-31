@@ -1,0 +1,14 @@
+name = "Minerva University"
+country = "US"
+website = "https://www.minerva.edu/"
+
+[[offers]]
+name = "Telus Health Student Support"
+category = "health"
+summary = "Global 24/7 phone and chat support for urgent mental health concerns."
+who = "Minerva University students"
+how = "Access at studentsupport.telushealth.com (contact caps@minerva.edu for info)."
+limits = "For urgent mental health concerns."
+source = "https://www.minerva.edu/current-students/"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,14 @@
+name = "Millikin University"
+country = "US"
+website = "http://www.millikin.edu/"
+
+[[offers]]
+name = "Food pantry (Millikin Market)"
+category = "food"
+summary = "Free groceries and meal options at Millikin Market, plus Grab & Go stations in New Hall 2 and Gorin Hall."
+who = "Millikin students not on the All Access or 175 Meal Plan, and Millikin employees"
+how = "Visit Millikin Market (Thu 10 am-4 pm) or Grab & Go Stations (Mon-Fri 8 am-4:30 pm)."
+limits = "Excludes All Access and 175 Meal Plan students; academic year hours; posted item limits per visit."
+source = "https://millikin.edu/campus-life/campus-life/student-resources/millikin-market"
+checked = 2026-12-31
+found_by = "script"

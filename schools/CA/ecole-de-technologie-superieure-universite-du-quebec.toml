@@ -1,0 +1,14 @@
+name = "École de technologie supérieure, Université du Québec"
+country = "CA"
+website = "http://www.etsmtl.ca/"
+
+[[offers]]
+name = "MATLAB"
+category = "software"
+summary = "MathWorks license including all versions of MATLAB, Simulink, and other MathWorks products."
+who = "ÉTS student community"
+how = "Access via ÉTS IT Services learning tools"
+limits = "Non-commercial use only."
+source = "https://www.etsmtl.ca/experience-etudiante/services-informatiques"
+checked = 2026-12-31
+found_by = "script"

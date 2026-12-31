@@ -1,0 +1,14 @@
+name = "Foothill-De Anza Community College District"
+country = "US"
+website = "https://fhda.edu/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Browser-based Word, Excel, PowerPoint, OneNote, plus up to 1 TB OneDrive cloud storage."
+who = "Current De Anza students"
+how = "Log in to MyPortal with your 8-digit CWID and password and open Microsoft 365, or sign in at microsoft365.com."
+limits = "Must be registered; expires after week 2 of non-registered quarter."
+source = "https://ets.fhda.edu/help/topics/office/index.html"
+checked = 2026-12-31
+found_by = "script"

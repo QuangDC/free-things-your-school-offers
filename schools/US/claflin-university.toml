@@ -1,0 +1,13 @@
+name = "Claflin University"
+country = "US"
+website = "https://www.claflin.edu/"
+
+[[offers]]
+name = "TimelyCare"
+category = "health"
+summary = "Free same-day telehealth and 24/7 support for Claflin students."
+who = "Claflin students"
+how = "Register for TimelyCare online or call 24/7 support at 833-484-6359."
+source = "https://www.claflin.edu/student-life/services-support/counseling-services"
+checked = 2026-12-31
+found_by = "script"

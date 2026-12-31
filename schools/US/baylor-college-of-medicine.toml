@@ -1,0 +1,14 @@
+name = "Baylor College of Medicine"
+country = "US"
+website = "http://www.bcm.edu/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office 365 apps online and installable on PC, Mac, tablets, and mobile devices."
+who = "All Baylor College of Medicine students, faculty, and staff"
+how = "Sign in at the BCM Office 365 Portal with your @bcm.edu email and password"
+limits = "Up to 5 PCs/Macs, 5 tablets, and 5 mobile devices; ends when leaving the College"
+source = "https://www.bcm.edu/education/academic-faculty-affairs/faculty-resources/faculty-ed-tech/multimedia-creation-software/powerpoint"
+checked = 2026-12-31
+found_by = "script"

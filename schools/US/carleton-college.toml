@@ -1,0 +1,14 @@
+name = "Carleton College"
+country = "US"
+website = "http://www.carleton.edu/"
+
+[[offers]]
+name = "Printing ($96/year print quota)"
+category = "printing"
+summary = "Annual print quota of $96 (2,400 B&W single-sided pages at $0.04/page) via PaperCut."
+who = "All current students (on- and off-campus)"
+how = "Granted automatically; view balance and history in the PaperCut Portal."
+limits = "$96/year (2,400 B&W single-sided pages); does not carry over year to year; color/duplex vary; extra pages require added funds."
+source = "https://www.carleton.edu/its/services/accounts/print-quota/"
+checked = 2026-12-31
+found_by = "script"

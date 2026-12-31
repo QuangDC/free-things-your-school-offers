@@ -1,0 +1,12 @@
+name = "Drew University"
+country = "US"
+website = "http://www.drew.edu/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office suite provided to students free of charge."
+who = "Drew University students"
+source = "https://drew.edu/about/technology-resources/university-technology/laptop-program/"
+checked = 2026-12-31
+found_by = "script"

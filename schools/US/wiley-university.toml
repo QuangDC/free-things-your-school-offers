@@ -1,0 +1,24 @@
+name = "Wiley University"
+country = "US"
+website = "https://www.wileyc.edu/"
+
+[[offers]]
+name = "Over-the-counter medication"
+category = "health"
+summary = "Non-prescription medications provided after a brief health assessment."
+who = "Wiley University students"
+how = "Request a brief health assessment through campus counseling/health services"
+limits = "Non-prescription medications only, following a brief health assessment"
+source = "https://www.wileyc.edu/students/counseling"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "One-on-one or group peer tutoring in the Learning Center for subjects including English, languages, math, and sciences."
+who = "All Wiley University students"
+how = "Visit the Learning Center or contact Ms. Erinne Weber (Student Success and Strategic Retention)"
+source = "https://www.wileyc.edu/academics/the-office-of-student-support-services"
+checked = 2026-12-31
+found_by = "script"

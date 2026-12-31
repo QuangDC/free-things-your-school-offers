@@ -1,0 +1,13 @@
+name = "Bowie State University"
+country = "US"
+website = "http://www.bowiestate.edu/"
+
+[[offers]]
+name = "Adobe Creative Cloud"
+category = "software"
+summary = "Full suite of 20+ Adobe apps (Express, Illustrator, InDesign, Photoshop, Premiere Rush, and more) for personal devices."
+who = "All Bowie State University students, faculty, and staff"
+how = "Sign in at Adobe.com using your BSU credentials (Work or School Account) and download Creative Cloud"
+source = "https://bowiestate.edu/about/administration-and-governance/division-of-administration-and-finance/department-of-information-technology/adobe-creative-campus.php"
+checked = 2026-12-31
+found_by = "script"

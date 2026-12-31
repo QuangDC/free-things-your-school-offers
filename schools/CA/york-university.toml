@@ -1,0 +1,35 @@
+name = "York University"
+country = "CA"
+website = "http://www.yorku.ca/"
+
+[[offers]]
+name = "IBM SPSS Statistics"
+category = "software"
+summary = "Statistical analysis software available for free use via MyApps (standalone home license costs $110)."
+who = "York University students, faculty, and staff"
+how = "Launch via the MyApps portal."
+limits = "Free use via MyApps only; standalone license is $110/year (Sep 1, 2026 - Aug 31, 2027)."
+source = "https://www.yorku.ca/uit/ibm-spss-statistics/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Microsoft Copilot"
+category = "ai"
+summary = "Browser-based AI assistant with Enterprise Data Protection through students' Microsoft 365 accounts."
+who = "All York University students"
+how = "Visit copilot.cloud.microsoft.com and sign in with your Passport York ID."
+limits = "Browser-only; does not extend to desktop/web apps like Word, Excel, PowerPoint, or OneNote."
+source = "https://www.yorku.ca/uit/student-services/ai/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Antivirus software"
+category = "software"
+summary = "Antivirus software provided free of charge to York University students."
+who = "York University students"
+how = "Access through UIT student software resources."
+source = "https://www.yorku.ca/uit/student-services/internet-access/"
+checked = 2026-12-31
+found_by = "script"

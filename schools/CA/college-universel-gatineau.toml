@@ -1,0 +1,14 @@
+name = "Collège Universel Gatineau"
+country = "CA"
+website = "https://collegeuniversel.ca/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Office Online, Office ProPlus desktop apps, Office Mobile, and 1 TB of OneDrive cloud storage."
+who = "Collège Universel students"
+how = "Log in at login.microsoftonline.com with your college email and Omnivox password"
+limits = "Up to 5 devices (PC, Mac, or tablet); active until 30 days after schooling ends"
+source = "https://collegeuniversel.ca/en/student-life/office-365/"
+checked = 2026-12-31
+found_by = "script"

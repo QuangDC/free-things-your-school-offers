@@ -1,0 +1,14 @@
+name = "University of San Francisco"
+country = "US"
+website = "http://www.usfca.edu/"
+
+[[offers]]
+name = "Interlibrary loan"
+category = "library"
+summary = "ILLiad service to request books, articles, and chapters not owned by Gleeson Library from other libraries."
+who = "Currently enrolled USF students (and faculty)"
+how = "Log in to your ILLiad Interlibrary Loan account"
+limits = "Gleeson Library covers up to $15 per request for students ($35 for faculty)"
+source = "https://library.usfca.edu/delivery/ill"
+checked = 2026-12-31
+found_by = "script"

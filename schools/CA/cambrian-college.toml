@@ -1,0 +1,13 @@
+name = "Cambrian College"
+country = "CA"
+website = "https://cambriancollege.ca/"
+
+[[offers]]
+name = "TalkCampus"
+category = "health"
+summary = "Global student peer-to-peer mental health support app with free access using a student email."
+who = "Cambrian College students"
+how = "Download TalkCampus from Google Play or the App Store and sign up with your student email address."
+source = "https://cambriancollege.ca/supports-services/counselling-services/talk-campus"
+checked = 2026-12-31
+found_by = "script"

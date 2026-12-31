@@ -1,0 +1,13 @@
+name = "Blue Mountain Community College"
+country = "US"
+website = "http://www.bluecc.edu/"
+
+[[offers]]
+name = "Peer tutoring"
+category = "learning"
+summary = "Additional coursework instruction provided by trained peer tutors who earned a B or better in the course."
+who = "Blue Mountain Community College students"
+how = "Access peer tutoring through Blue Mountain Community College"
+source = "https://bluecc.edu/student-handbook/"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,24 @@
+name = "Lawrence Technological University"
+country = "US"
+website = "http://www.ltu.edu/"
+
+[[offers]]
+name = "Uwill telehealth counseling"
+category = "health"
+summary = "Mental health telehealth service providing 6 free counseling sessions per year."
+who = "All LTU students"
+how = "Create an account via the Clinical Counseling page (248.204.4100 or clinicalcounseling@ltu.edu)."
+limits = "6 free sessions per year."
+source = "https://ltu.edu/student-life/student-support/wellness/clinical-counseling/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "URise app"
+category = "health"
+summary = "Wellness app with resources for mindfulness, yoga, meditation, and more."
+who = "All LTU students"
+how = "Access through LTU's Uwill partnership."
+source = "https://ltu.edu/student-life/student-support/wellness/clinical-counseling/"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,33 @@
+name = "Community College of Beaver County"
+country = "US"
+website = "http://www.ccbc.edu/"
+
+[[offers]]
+name = "Pittsburgh Business Times"
+category = "news"
+summary = "Full digital access to Pittsburgh Business Times, including Weekly Edition, Book of Lists, and archives."
+who = "CCBC students, faculty, and staff"
+how = "Create a free account via the CCBC Library page"
+source = "https://ccbc.edu/library/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential personal counseling to support students with issues affecting academic success."
+who = "CCBC students"
+how = "Contact CCBC's counseling office and let the secretary know it is a personal issue"
+source = "https://ccbc.edu/counseling/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Beaver County Library System card"
+category = "library"
+summary = "Public library card granting access to extra databases and e-resources (AtoZ Databases, ComicsPLUS, NewsStand Magazines)."
+who = "All CCBC students, regardless of residency"
+how = "Apply through the CCBC Library partnership"
+source = "https://ccbc.edu/bclibrarys/"
+checked = 2026-12-31
+found_by = "script"

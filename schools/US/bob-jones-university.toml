@@ -1,0 +1,13 @@
+name = "Bob Jones University"
+country = "US"
+website = "http://www.bju.edu/"
+
+[[offers]]
+name = "The Wall Street Journal"
+category = "news"
+summary = "Unlimited access to WSJ.com, WSJ app, exclusive events, complimentary e-books, newsletters, and podcasts."
+who = "Bob Jones University students and members"
+how = "Sign up for a personal account at wsj.com/BJU."
+source = "https://library.bju.edu/"
+checked = 2026-12-31
+found_by = "script"

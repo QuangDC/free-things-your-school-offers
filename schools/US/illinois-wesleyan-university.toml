@@ -1,0 +1,35 @@
+name = "Illinois Wesleyan University"
+country = "US"
+website = "https://www.iwu.edu/"
+
+[[offers]]
+name = "Google Workspace"
+category = "cloud"
+summary = "Free access to Google Docs, Sheets, Slides, Sites, Calendar, and Google Drive cloud storage."
+who = "All enrolled students"
+how = "Sign in using your IWU email and password."
+source = "https://www.iwu.edu/information-technology-services/purchasing-computer.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Short-term individual and group counseling, plus the Stress-Free Zone with massage chair, biofeedback, and light therapy."
+who = "Students"
+how = "Call CCS at (309) 556-3052 to make an appointment."
+limits = "Short-term therapy model, generally 2-10 sessions."
+source = "https://www.iwu.edu/judicial/handbook/studentlife.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Computer repair service"
+category = "hardware"
+summary = "IT Services diagnoses and repairs problems with students' personally owned computers and computer accessories."
+who = "Students"
+how = "Visit the ITS House during office hours, or contact ITS by phone, email, or live chat via My.IWU."
+limits = "Covers personally owned computers and accessories."
+source = "https://www.iwu.edu/judicial/handbook/studentlife.html"
+checked = 2026-12-31
+found_by = "script"

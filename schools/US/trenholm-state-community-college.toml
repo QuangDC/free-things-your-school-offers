@@ -1,0 +1,13 @@
+name = "Trenholm State Community College"
+country = "US"
+website = "http://www.trenholmstate.edu/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free counseling and mental health visits for enrolled Trenholm State students."
+who = "Enrolled Trenholm State Community College students"
+how = "Download the app from the app store and create an account."
+source = "https://www.trenholmstate.edu/counseling-and-mental-health-resources/"
+checked = 2026-12-31
+found_by = "script"

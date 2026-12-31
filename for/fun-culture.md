@@ -3,27 +3,32 @@
 
 **Good for:** Cheap ways to have a good weekend.
 
-144 offers · 123 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+153 offers · 131 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
-## United States · 52 schools
+## United States · 59 schools
 
 - **Alamo Colleges District**: [3 for Free museum admission](https://www.alamo.edu/3forfree)
 - **Allegheny College**: [Game room and board game loans](https://allegheny.edu/student-life/campus-center-and-store/) 🤖
 - **Arizona State University**: [Tickets to Sun Devil athletic events](https://heysunny.asu.edu/blog/free-tuition)
+- **Austin Peay State University**: [Campus sports event tickets](https://www.apsu.edu/campus-life/) 🤖
 - **Briar Cliff University**: [Regular season sports tickets](https://www.briarcliff.edu/current-chargers/get-involved/student-support-services) 🤖
 - **Bunker Hill Community College**: [Museum of Fine Arts Boston admission](https://bhcc.edu/artgallery/museumpasses/)
 - **California State University, Fresno**: [Entry to home sports games](https://studentaffairs.fresnostate.edu/mentoru/support.html)
+- **California State University, Los Angeles**: [Campus sports event tickets](https://www.calstatela.edu/studentservices) 🤖
 - **Canisius University**: [Kanopy](https://library.canisius.edu/streaming/video) 🤖
+- **Corning Community College**: [Rockwell Museum admission](https://www.corning-cc.edu/campus-life/game-room.php) 🤖, [Athletic events tickets](https://www.corning-cc.edu/campus-life/id-cards/index.php) 🤖
 - **Cottey College**: [Performing arts tickets](https://cottey.edu/student-life/campus-activities/) 🤖
 - **Crown College**: [Home athletic events](https://www.crown.edu/campuslife/benefits/) 🤖
 - **D'Youville University**: [Sports tickets](https://www.dyu.edu/campus-life/recreation-wellness) 🤖
 - **Drexel University**: [Philadelphia Art Museum student membership](https://drexel.edu/news/archive/2025/November/how-to-use-dragoncard), [Free Penn Museum entry on weekday afternoons](https://drexel.edu/news/archive/2025/November/how-to-use-dragoncard)
 - **Earlham College**: [Student Activities Board events](https://earlham.edu/student-life/student-activities/) 🤖
 - **Eastern Arizona College**: [Athletic and campus events](https://eac.edu/student-life/) 🤖
+- **Eastern Mennonite University**: [Commuter meal tickets](https://emu.edu/studentlife/commuter-students) 🤖
 - **Framingham State University**: [Museum of Fine Arts Boston](https://www.framingham.edu/campus-life/arts-ideas/free-museum-access) 🤖, [Danforth Art Museum](https://www.framingham.edu/campus-life/arts-ideas/free-museum-access) 🤖
 - **Gogebic Community College**: [Mt. Zion ski lift ticket](https://www.gogebic.edu/studentlife/studentactivities/index.html) 🤖, [Outdoor gear and games loans (Samsons Outfitter)](https://www.gogebic.edu/studentlife/outfitter.html) 🤖
 - **Harvard University**: [Harvard Museums of Science & Culture](https://hmsc.harvard.edu/visit/), [Harvard Film Archive screenings](https://guides.library.harvard.edu/perks) 🤖
 - **Hill College**: [Performing Arts Series concerts](https://www.hillcollege.edu/CampusLife/PerformingArts/PASeries.html) 🤖
+- **Hobart and William Smith Colleges**: [SpectrumU TV streaming](https://hws.teamdynamix.com/TDClient/1889/Portal/Requests/ServiceCatalog/Category/10785/Software) 🤖
 - **Huntingdon College**: [Athletic and college events](https://www.huntingdon.edu/campus-life/student-services/security/student-identification/) 🤖
 - **Lake Region State College**: [Kanopy](https://www.lrsc.edu/library-learning-commons) 🤖
 - **Life Pacific University**: [Monthly arts field trips](https://lifepacific.edu/student-life/residence-life/arts/) 🤖
@@ -36,6 +41,7 @@
 - **Mount Mercy University**: [Organ and bells music lessons](https://www.mtmercy.edu/undergraduate/campus-life/activities/music) 🤖
 - **New York University**: [Museum Gateway](https://meet.nyu.edu/life/city-life/discover-10-museums-you-can-visit-for-free-as-an-nyu-student/)
 - **North Greenville University**: [Fine arts and theatre tickets](https://www.ngu.edu/life-at-ngu/campus-life/arts-culture/fine-arts-tickets/) 🤖
+- **North Iowa Area Community College**: [Athletic events tickets](https://www.niacc.edu/student-life/free-resources-services/) 🤖
 - **Northeast Community College**: [Kanopy](https://northeast.edu/support-services/library/databases) 🤖
 - **Quinsigamond Community College**: [Worcester Art Museum admission](https://www.qcc.edu/news/2026/02/04/free-admission-worcester-art-museum-dont-miss-out)
 - **Randolph-Macon College**: [Theatre productions](https://www.rmc.edu/campus-life/arts-and-events/) 🤖
@@ -50,6 +56,7 @@
 - **University of Chicago**: [ArtsPass](https://artshumanities.uchicago.edu/uchicago-arts/artspass)
 - **University of Louisville**: [Free entry to the Speed Art Museum](https://louisville.edu/news/key-perks-city-your-cardinal-card)
 - **University of Maine**: [Wednesday movie tickets](https://umaine.edu/mainecard/use/)
+- **University of Maryland, College Park**: [Home athletics game tickets](https://umd.edu/student-life/athletics-and-recreation) 🤖
 - **University of Missouri-Kansas City**: [National Museum of Toys and Miniatures entry](https://www.umkc.edu/get-involved/events/stress-less-fest.php)
 - **University of Nebraska at Omaha**: [Home sports tickets](https://www.unomaha.edu/milo-bail-student-center/mavcard/index.php)
 - **University of Nevada, Las Vegas**: [Student sports tickets](https://www.unlv.edu/gpsa/recreational-resources)
@@ -86,10 +93,11 @@
 
 - **University of Mons**: [MUMONS museum and activities](https://web.umons.ac.be/fr/nos-missions/vie-du-campus/) 🤖
 
-## Canada · 2 schools
+## Canada · 3 schools
 
 - **McGill University**: [Bookable music jam space](https://www.mcgill.ca/student-accounts/tuition-fees/fee-descriptions), [Music Library equipment loans](https://libraryguides.mcgill.ca/musicavequipment) 🤖
 - **University of British Columbia**: [Museum of Anthropology admission](https://moa.ubc.ca/faq/)
+- **Université du Québec à Chicoutimi**: [Music practice room (Local de musique P0-3100)](https://sae.uqac.ca/vie-etudiante/) 🤖
 
 ## Chile · 1 school
 

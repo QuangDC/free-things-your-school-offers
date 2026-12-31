@@ -1,0 +1,25 @@
+name = "Alcorn State University"
+country = "US"
+website = "https://www.alcorn.edu/"
+
+[[offers]]
+name = "UNITE Clinic telehealth"
+category = "health"
+summary = "Confidential online video visits for mental health care and medication management via Alcorn-UMMC partnership."
+who = "Full-time Alcorn State University students aged 18 and older"
+how = "Schedule a telehealth visit through the UNITE Clinic"
+limits = "Full-time students aged 18+ only; participants are responsible for prescription medication costs."
+source = "https://www.alcorn.edu/student-affairs/counseling-services/telehealth-mental-health-care/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "On-campus counseling and psychological assessments provided by Counseling Services."
+who = "Alcorn State University students"
+how = "Contact Alcorn State University Counseling Services"
+limits = "Referrals to outside agencies may incur fees paid by the student"
+source = "https://www.alcorn.edu/student-affairs/counseling-services/services/"
+checked = 2026-12-31
+found_by = "script"

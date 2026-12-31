@@ -3,9 +3,9 @@
 
 **Good for:** Paper pages, posters and 3D prints.
 
-241 offers · 239 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+252 offers · 250 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
-## United States · 181 schools
+## United States · 191 schools
 
 - **A.T. Still University**: [Free printing](https://guides.atsu.edu/print) 🤖
 - **Albert Einstein College of Medicine**: [Comb binding service](https://library.einsteinmed.edu/c.php?g=320741&p=7782043) 🤖
@@ -25,6 +25,7 @@
 - **Cabrillo College**: [Free printing](https://www.cabrillo.edu/watsonville-center/watsonville-computer-technology-center/) 🤖
 - **California Institute of Technology**: [Free printing](https://library.caltech.edu/tech/print) 🤖
 - **Cameron University**: [Free printing](https://www.cameron.edu/library) 🤖
+- **Carleton College**: [Printing ($96/year print quota)](https://www.carleton.edu/its/services/accounts/print-quota/) 🤖
 - **Cayuga County Community College**: [Free printing](https://www.cayuga-cc.edu/library/about/faq/) 🤖
 - **Cerro Coso Community College**: [High Tech Center printing (50 pages/day)](https://www.cerrocoso.edu/services-and-resources/access-programs/high-tech-center.html) 🤖
 - **Chabot College**: [Free printing](https://libraryguides.chabotcollege.edu/libraryinformation/studyareas) 🤖
@@ -38,6 +39,7 @@
 - **Cold Spring Harbor Laboratory**: [Library 3D printer](https://www.cshl.edu/cshl-library/services/3d-printing/) 🤖
 - **College of San Mateo**: [Makerspace and 3D printing](https://library.collegeofsanmateo.edu/makerspace/3dprinting) 🤖
 - **College of the Canyons**: [Free printing](https://www.canyons.edu/studentservices/campuslife/ssfbenefits/wepa-index.php) 🤖
+- **Columbia College (CA)**: [Printing](https://gocolumbia.edu/campuslife/student_center.html) 🤖
 - **Columbia Gorge Community College**: [Printing](https://www.cgcc.edu/library) 🤖
 - **Columbia-Greene Community College**: [Free printing](https://www.columbiagreene.edu/academics/success-center/) 🤖
 - **Cottey College**: [Printing](https://cottey.edu/student-life/suite-living/) 🤖
@@ -48,6 +50,7 @@
 - **Del Mar College**: [Free printing](https://www.delmar.edu/library/viking-print.html) 🤖
 - **Delgado Community College**: [Free printing](https://www.dcc.edu/student-services/id-card.aspx) 🤖
 - **Diablo Valley College**: [Free printing](https://www.dvc.edu/life-dvc/student-life-and-clubs) 🤖
+- **Dickinson College**: [Printing (600 B&W pages/term)](https://www.dickinson.edu/info/20198/technology_services/2209/student_computing_support) 🤖
 - **Duke University**: [Innovation Co-Lab 3D printing](https://oit.duke.edu/service/3d-printing/)
 - **East Central College**: [Free printing](https://www.eastcentral.edu/current/student-printing/) 🤖
 - **Eastern Idaho Technical College**: [Printing](https://www.cei.edu/it-help-desk) 🤖
@@ -75,6 +78,7 @@
 - **Howard Community College**: [Free printing](https://www.howardcc.edu/services--support/technology-resources/student-printing/) 🤖
 - **Huntingdon College**: [Printing](https://www.huntingdon.edu/campus-life/student-services/technology-support-services/) 🤖
 - **Hutchinson Community College**: [Grayscale printing at Rimmer LRC](https://www.hutchcc.edu/rlrc-resources) 🤖
+- **Illinois Valley Community College**: [Printing](https://libsites.ivcc.edu/campustech) 🤖
 - **Indiana University/Purdue University at Columbus**: [3D printing](https://columbus.iu.edu/campus-life/3dprinting/index.html) 🤖
 - **John A. Logan College**: [Printing](https://www.jalc.edu/it/faq/) 🤖
 - **Kapiolani Community College**: [Printing](https://www.kapiolani.hawaii.edu/support-and-campus-life/wi-fi-computers-and-printing/) 🤖
@@ -106,6 +110,7 @@
 - **North American University**: [Library scanning service](https://www.na.edu/students/it-services/) 🤖
 - **North Carolina Agricultural and Technical State University**: [Free conference poster printing](https://www.ncat.edu/library/computing.php)
 - **North Idaho College**: [Free printing](https://www.nic.edu/trio/) 🤖
+- **North Iowa Area Community College**: [Printing](https://www.niacc.edu/student-life/free-resources-services/) 🤖
 - **Northeast Community College**: [Free printing](https://northeast.edu/support-services/library/rules-guidelines) 🤖
 - **Northern Kentucky University**: [Makerspace and 3D printing](https://www.nku.edu/library/spaces/makerspace/index.html) 🤖
 - **Northwest Mississippi Community College**: [Free printing](https://www.northwestms.edu/papercut) 🤖, [Makerspace and 3D printing](https://www.northwestms.edu/l/current-students/library/3d-printing-at-the-desoto-center-library) 🤖
@@ -134,6 +139,7 @@
 - **Rock Valley College**: [Free printing](https://rockvalleycollege.edu/campus-services/technology-services/index) 🤖
 - **Roger Williams University**: [Printing in the university library](https://www.rwu.edu/undergraduate/new-hawks) 🤖, [Plotting and printing (Architecture)](https://www.rwu.edu/academics/schools/architecture/architecture-resources/software) 🤖
 - **Roosevelt University**: [Printing allowance](https://mobile.roosevelt.edu/new_student_orientation/new_student_tech_guide/index) 🤖
+- **Rose-Hulman Institute of Technology**: [Printing](https://www.rose-hulman.edu/academics/learning-and-research-facilities/logan-library/index.html) 🤖
 - **Sacramento City College**: [Makerspace and 3D printing](https://scc.losrios.edu/makerspace) 🤖
 - **Saint Edward's University**: [Free printing](https://www.stedwards.edu/campus-life/campus-services/commuter-resources) 🤖
 - **Saint Francis University**: [Printing](https://www.francis.edu/admissions/laptop) 🤖
@@ -143,6 +149,7 @@
 - **Shawnee Community College**: [Free printing](https://www.shawneecc.edu/trio/) 🤖
 - **Sierra College**: [Makerspace and 3D printing](https://www.sierracollege.edu/campus-life/things-to-do-on-campus/makerspace/) 🤖
 - **Skidmore College**: [Black-and-white printing in library](https://www.skidmore.edu/it/computingandprinting/index.php) 🤖
+- **Southern Arkansas University Tech**: [Printing credit](https://www.sautech.edu/rocket-success-center) 🤖
 - **Southern Crescent Technical College**: [Free printing](https://www.sctech.edu/library/) 🤖
 - **Southwestern Oregon Community College**: [Free printing](https://www.socc.edu/resources/tutoring/) 🤖
 - **Southwestern University**: [$30 free printing credit each semester](https://www.southwestern.edu/it/printing-and-copying/get-printers/) 🤖
@@ -178,6 +185,7 @@
 - **University of Wisconsin-Whitewater**: [Free printing](https://www.uww.edu/its/services/printing) 🤖
 - **University of Wyoming**: [Free printing](https://microlab.uwyo.edu/print/) 🤖
 - **Ursinus College**: [Makerspace and 3D printing](https://www.ursinus.edu/academics/u-imagine/makerspace/) 🤖
+- **Villanova University**: [Law Library printing credit ($100/year)](https://www.villanova.edu/university/law/about/library/student-resources.html) 🤖
 - **Virginia Military Institute**: [Preston Library printing, copying and faxing](https://libguides.vmi.edu/technology/print-copy-scan) 🤖
 - **Washburn University**: [Printing](https://www.washburn.edu/its/services/student-printing-services.html) 🤖
 - **Washtenaw Community College**: [Free printing](https://www.wccnet.edu/succeed/academic-success-center/) 🤖
@@ -187,10 +195,13 @@
 - **Western Oklahoma State College**: [Printing](https://www.wosc.edu/index.php?page=Library-print-copy-scan) 🤖
 - **Western Technical College**: [Free printing](https://www.westerntc.edu/current-students/the-space) 🤖
 - **Wharton County Junior College**: [Free printing](https://www.wcjc.edu/support/trio-student-support-services.aspx) 🤖
+- **Wofford College**: [Printing](https://www.wofford.edu/administration/information-technology-services/technology-for-students/printing) 🤖
 - **Woodland Community College**: [Free printing](https://wcc.yccd.edu/support/library/) 🤖
+- **Xavier University of Louisiana**: [Printing allowance (100 prints/semester)](https://www.xula.edu/itc/wepa-printing-kiosk.html) 🤖
 
-## Australia · 4 schools
+## Australia · 5 schools
 
+- **Marcus Oldham College**: [Printing](https://marcusoldham.vic.edu.au/current-students/college-resources) 🤖
 - **Royal Melbourne Institute of Technology**: [Free printing](https://www.rmit.edu.au/students/support-services/it-support-systems/printing) 🤖
 - **University of Southern Queensland**: [Makerspace and 3D printing](https://www.unisq.edu.au/library/unisq-libraries/makerspace) 🤖
 - **University of Sydney**: [3D printing at ThinkSpace and CreateSpace](https://www.library.sydney.edu.au/support/creative-technology/3d-printing)

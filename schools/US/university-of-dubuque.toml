@@ -1,0 +1,14 @@
+name = "University of Dubuque"
+country = "US"
+website = "http://www.dbq.edu/"
+
+[[offers]]
+name = "Health care (Student Health Center)"
+category = "health"
+summary = "Free visits to the Smeltzer-Kelly Student Health Center on campus."
+who = "Currently enrolled University of Dubuque students"
+how = "Show your UD student ID at the Smeltzer-Kelly Student Health Center"
+limits = "Outside tests (lab/x-ray), urgent care, and ER visits are the student's responsibility"
+source = "https://www.dbq.edu/CampusLife/StudentServicesResources/Smeltzer-KellyStudentHealthCenter/"
+checked = 2026-12-31
+found_by = "script"

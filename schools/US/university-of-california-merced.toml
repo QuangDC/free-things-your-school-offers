@@ -1,0 +1,13 @@
+name = "University of California, Merced"
+country = "US"
+website = "http://www.ucmerced.edu/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Downloadable Microsoft Office 365 applications and anti-virus software for students."
+who = "Current UC Merced students"
+how = "Download from the OIT Software List"
+source = "https://it.ucmerced.edu/student-laptop-recommendation"
+checked = 2026-12-31
+found_by = "script"

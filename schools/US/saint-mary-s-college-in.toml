@@ -1,0 +1,14 @@
+name = "Saint Mary's College (IN)"
+country = "US"
+website = "http://www.saintmarys.edu/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Up to 8 confidential mental health counseling sessions per semester through the Health and Counseling Center."
+who = "Saint Mary's College students"
+how = "Call the Health and Counseling Center at (574) 284-4805 for an intake appointment."
+limits = "Up to 8 sessions per semester (about 2 per month)."
+source = "https://www.saintmarys.edu/womens-health/health-and-wellbeing-resources"
+checked = 2026-12-31
+found_by = "script"

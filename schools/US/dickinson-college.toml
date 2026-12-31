@@ -1,0 +1,24 @@
+name = "Dickinson College"
+country = "US"
+website = "http://www.dickinson.edu/"
+
+[[offers]]
+name = "Printing (600 B&W pages/term)"
+category = "printing"
+summary = "Term Free Page Credit covering 600 black-and-white pages (color pages count as 2 B&W pages)."
+who = "All enrolled Dickinson students"
+how = "Check remaining credit via Dickinson Gateway Portal."
+limits = "600 B&W pages per term (color = 2 B&W); extra pages billed to Declining Balance Account."
+source = "https://www.dickinson.edu/info/20198/technology_services/2209/student_computing_support"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Windows 10 Education Edition"
+category = "software"
+summary = "Free Windows 10 Education Edition license through the Dickinson OnTheHub webstore."
+who = "Dickinson students"
+how = "Register at dickson.onthehub.com using your dickinson.edu email address."
+source = "https://www.dickinson.edu/info/20198/technology_services/2209/student_computing_support/2"
+checked = 2026-12-31
+found_by = "script"

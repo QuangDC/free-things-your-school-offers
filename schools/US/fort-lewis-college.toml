@@ -1,0 +1,14 @@
+name = "Fort Lewis College"
+country = "US"
+website = "http://www.fortlewis.edu/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Essential software including Microsoft Office 365 (Word, PowerPoint, Outlook, and other applications) via Skysoft."
+who = "Fort Lewis College students"
+how = "Download from Skysoft or sign in to Office 365 with FLC credentials"
+limits = "Free while a student at FLC"
+source = "https://www.fortlewis.edu/life-at-flc/student-services/techpack"
+checked = 2026-12-31
+found_by = "script"

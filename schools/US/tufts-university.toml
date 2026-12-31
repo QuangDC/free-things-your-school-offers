@@ -1,0 +1,35 @@
+name = "Tufts University"
+country = "US"
+website = "http://www.tufts.edu/"
+
+[[offers]]
+name = "Campus gym (Tauber Fitness Center)"
+category = "other"
+summary = "Aerobic and strength training equipment, exercise studio, locker rooms, and showers."
+who = "All registered Boston Campus students"
+how = "Swipe a valid Boston Campus student ID at the front desk (Medical Education Building, lower level)."
+limits = "Boston Campus students only; valid ID required."
+source = "https://medicine.tufts.edu/student-experience/wellness-wellbeing/office-student-wellness"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "CARE sexual misconduct support"
+category = "health"
+summary = "Confidential, trauma-informed support including academic flexibility help, reporting guidance, and accompaniment."
+who = "Any Tufts student impacted by sexual misconduct"
+how = "Visit the CARE (Center for Awareness, Resources, and Education) page."
+source = "https://healthy.tufts.edu/counseling-mental-health-services-boston-health-sciences-and-grafton-campuses"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Counseling sessions and initial psychiatry evaluation through CMHS."
+who = "Full-time students and part-time students who paid the Health and Wellness fee"
+how = "Book an initial assessment appointment through Counseling and Mental Health Service (CMHS)."
+limits = "Most psychiatry follow-up visits billed at $100/visit unless covered by Tufts Student Health Insurance."
+source = "https://students.tufts.edu/counseling-and-mental-health-service/about/cost-and-eligibility"
+checked = 2026-12-31
+found_by = "script"

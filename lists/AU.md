@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Australia
 
-**305 offers · 41 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**307 offers · 42 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
@@ -20,6 +20,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[Flinders University](AU/flinders-university.md)** · 7 offers, 1 software and subscriptions
 - **[Gordon TAFE](AU/gordon-tafe.md)** · 4 offers, 2 software and subscriptions
 - **[Holmesglen Institute](AU/holmesglen-institute.md)** · 3 offers, 1 software and subscriptions
+- **[Marcus Oldham College](AU/marcus-oldham-college.md)** · 2 offers
 - **[Mary Andrews College](AU/mary-andrews-college.md)** · 1 offer
 - **[Melbourne Polytechnic](AU/melbourne-polytechnic.md)** · 2 offers
 - **[Monash University](AU/monash-university.md)** · 34 offers, 30 software and subscriptions

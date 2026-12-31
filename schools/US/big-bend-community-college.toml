@@ -1,0 +1,14 @@
+name = "Big Bend Community College"
+country = "US"
+website = "http://www.bigbend.edu/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Full Microsoft Office 365 apps (Word, Excel, PowerPoint, OneNote, Outlook) on up to 5 PCs/Macs or tablets plus mobile apps."
+who = "Currently enrolled students and employees"
+how = "Log in at Office.com/Login with your bigbend.edu email and password and click Install Office."
+limits = "Up to 5 PCs, Macs, or tablets; ends when you graduate or leave BBCC."
+source = "https://www.bigbend.edu/student-center/office-365.html"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,13 @@
+name = "Aberystwyth University"
+country = "GB"
+website = "https://aber.ac.uk/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free download of Microsoft Office for students' own computers."
+who = "Aberystwyth University students"
+how = "Log in at portal.office.com/account/#installs with Aberystwyth credentials and click Install Office."
+source = "https://faqs.aber.ac.uk/index.php?id=1391"
+checked = 2026-12-31
+found_by = "script"

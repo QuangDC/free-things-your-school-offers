@@ -1,0 +1,14 @@
+name = "University of Ottawa"
+country = "CA"
+website = "http://www.uottawa.ca/"
+
+[[offers]]
+name = "Free Store (La Gratuiterie)"
+category = "other"
+summary = "Campus free thrift store offering clothing, shoes, school and office supplies, kitchen items, electronics, and used textbooks."
+who = "uOttawa students, employees, and alumni"
+how = "Visit Pavillon Montpetit (125 University Private), room 142, and show your uOttawa ID card"
+limits = "Maximum two bags of items per visit; closed until January"
+source = "https://www.uottawa.ca/vie-campus/campus-durable/activites-initiatives/gratuiterie"
+checked = 2026-12-31
+found_by = "script"

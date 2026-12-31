@@ -1,0 +1,14 @@
+name = "Danville Area Community College"
+country = "US"
+website = "http://www.dacc.edu/"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "In-person and online tutoring staffed by peer tutors and faculty in Business and Technology."
+who = "Business and Technology students"
+how = "Visit Tech Center Room 104B or connect to a DACC online tutor."
+limits = "For Business and Technology students only."
+source = "https://dacc.edu/business-technology-tutoring"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,43 @@
+name = "Southwestern Michigan College"
+country = "US"
+website = "http://www.swmich.edu/"
+
+[[offers]]
+name = "Tutoring and writing help"
+category = "learning"
+summary = "In-person or online tutoring and writing assistance at the Carole A. Tate Teaching and Learning Center."
+who = "Southwestern Michigan College students"
+how = "Visit the Teaching and Learning Center in person or access online"
+source = "https://www.swmich.edu/life-at-smc/student-services/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "BetterMynd teletherapy"
+category = "health"
+summary = "Online teletherapy sessions provided through BetterMynd in partnership with United Way."
+who = "Southwestern Michigan College students"
+how = "Register on BetterMynd, select a counselor, and book a session"
+source = "https://www.swmich.edu/life-at-smc/student-services/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Campus gym (Student Activity Center)"
+category = "other"
+summary = "Access to the Student Activity Center, fitness center, rock climbing room, trails, and activities."
+who = "All Southwestern Michigan College students"
+how = "Visit the Student Activity Center on campus"
+source = "https://www.swmich.edu/life-at-smc/student-life/student-activity-center/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Fitness classes"
+category = "other"
+summary = "Year-round group fitness classes held at the Student Activity Center."
+who = "All Southwestern Michigan College students"
+how = "Check class schedules at the Student Activity Center front desk"
+source = "https://www.swmich.edu/life-at-smc/student-life/student-activity-center/"
+checked = 2026-12-31
+found_by = "script"

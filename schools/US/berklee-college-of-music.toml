@@ -1,0 +1,24 @@
+name = "Berklee College of Music"
+country = "US"
+website = "http://www.berklee.edu/"
+
+[[offers]]
+name = "TELUS Health counseling"
+category = "health"
+summary = "24/7 crisis and short-term counseling by phone, chat, video, or in person, plus wellbeing resources."
+who = "Enrolled Berklee students (especially outside Massachusetts)"
+how = "Use the TELUS Health App"
+limits = "Short-term counseling; available in English, Spanish, French, Mandarin, and Cantonese"
+source = "https://www.berklee.edu/life-berklee/student-services-and-support/health-and-wellness/counseling-services/counseling-frequently-asked-questions"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential mental health and well-being counseling from licensed campus clinicians."
+who = "Berklee students"
+how = "Call 617-747-2310 or book online"
+source = "https://www.berklee.edu/life-berklee/student-services-and-support/health-and-wellness/counseling-services/meet-counseling-service-team"
+checked = 2026-12-31
+found_by = "script"

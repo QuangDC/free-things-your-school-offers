@@ -1,0 +1,25 @@
+name = "College of DuPage"
+country = "US"
+website = "http://www.cod.edu/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office 365 with 50GB email storage, 25GB OneDrive cloud storage, and web apps (Word, Excel, PowerPoint, Outlook, OneNote)."
+who = "College of DuPage students"
+how = "Access via College of DuPage IT portal / Microsoft 365 login"
+limits = "25GB OneDrive file storage; 50GB email storage"
+source = "https://cod.edu/about/campus-departments/information-technology/email.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "PeerCare mental health support"
+category = "health"
+summary = "Peer-to-peer mental health listening and support in a judgment-free space."
+who = "College of DuPage students"
+how = "Connect through the PeerCare Mental Health Support page"
+limits = "Not a substitute for confidential therapy from a licensed counselor"
+source = "https://cod.edu/student-experience/resources/counseling/peercare.html"
+checked = 2026-12-31
+found_by = "script"

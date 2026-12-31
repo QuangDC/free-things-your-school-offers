@@ -1,0 +1,23 @@
+name = "Cardiff and Vale College"
+country = "GB"
+website = "https://cavc.ac.uk/"
+
+[[offers]]
+name = "Student Assistance Programme"
+category = "health"
+summary = "24/7 wellbeing support, advice, and counselling request access in over 200 languages via mobile app."
+who = "All Cardiff and Vale College learners"
+how = "Access through CAVC's Student Assistance Programme app"
+source = "https://cavc.ac.uk/en/wellbeing"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Sexual health advice (C-Card)"
+category = "health"
+summary = "Confidential sexual health advice provided through Learning Coaches and the C-Card scheme."
+who = "Cardiff and Vale College learners"
+how = "Speak with Learning Coaches at campus drop-in Wellbeing Hubs"
+source = "https://cavc.ac.uk/en/wellbeing"
+checked = 2026-12-31
+found_by = "script"

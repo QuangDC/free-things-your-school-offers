@@ -1,0 +1,14 @@
+name = "Blue Ridge Community and Technical College"
+country = "US"
+website = "http://www.blueridgectc.edu/"
+
+[[offers]]
+name = "BetterMynd teletherapy"
+category = "health"
+summary = "Private, confidential 50-minute live video teletherapy sessions with licensed counselors, available day, night, and weekends."
+who = "Blue Ridge CTC students"
+how = "Sign up using the BetterMynd registration link on the Grief Counseling page"
+limits = "50-minute live video sessions"
+source = "https://www.blueridgectc.edu/audience/current-student/office-of-accessibility-services/grief-counseling-services/"
+checked = 2026-12-31
+found_by = "script"

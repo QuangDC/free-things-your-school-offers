@@ -1,0 +1,77 @@
+name = "North Iowa Area Community College"
+country = "US"
+website = "http://www.niacc.edu/"
+
+[[offers]]
+name = "Student Assistance Program (SAP)"
+category = "health"
+summary = "24/7 confidential phone consultations with master's-level clinicians plus virtual counseling sessions."
+who = "NIACC students"
+how = "Call 1-800-327-4692"
+limits = "Up to six free virtual counseling sessions"
+source = "https://www.niacc.edu/student-life/free-resources-services/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Health care (Student Health Clinic voucher)"
+category = "health"
+summary = "Medical and mental health consultations covered by a free Student Health Clinic voucher."
+who = "NIACC students"
+how = "Call 641-422-4207 for Student Health Services voucher details"
+limits = "Consultations only; lab testing and radiology are billed separately"
+source = "https://www.niacc.edu/student-life/free-resources-services/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Athletic events tickets"
+category = "culture"
+summary = "Free admission to all NIACC athletic events."
+who = "NIACC students with a student ID card"
+how = "Present your NIACC student identification card"
+source = "https://www.niacc.edu/student-life/free-resources-services/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Printing"
+category = "printing"
+summary = "Free printing services available in NIACC's three computer labs."
+who = "NIACC students"
+how = "Use the printers in NIACC computer labs (including McAllister Hall 110 A/B and Student Housing East Wing)"
+source = "https://www.niacc.edu/student-life/free-resources-services/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Campus gym (Recreation Center)"
+category = "other"
+summary = "Access to the Recreation Center including track, basketball court, wrestling room, batting cages, and golf range."
+who = "NIACC students"
+how = "Visit the NIACC Recreation Center"
+source = "https://www.niacc.edu/student-life/free-resources-services/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Interlibrary loan"
+category = "library"
+summary = "Borrowing of books and articles not held by NIACC Library from other libraries."
+who = "NIACC students, faculty, and staff"
+how = "Use the Book and Article Request Form on the library website or paper forms at the library desk"
+limits = "Library account must not be blocked"
+source = "https://www.niacc.edu/student-life/library/library-policies/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Full suite of Microsoft 365 applications downloadable on student devices."
+who = "NIACC students"
+how = "Sign in at m365.cloud.microsoft/apps with NIACC credentials"
+limits = "Must connect to the internet once every 30 days per device; active while a student"
+source = "https://www.niacc.edu/student-life/technology-services/computer-and-software-for-students/"
+checked = 2026-12-31
+found_by = "script"

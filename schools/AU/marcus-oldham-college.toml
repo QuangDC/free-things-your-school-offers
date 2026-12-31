@@ -1,0 +1,24 @@
+name = "Marcus Oldham College"
+country = "AU"
+website = "http://www.marcusoldham.vic.edu.au/"
+
+[[offers]]
+name = "Printing"
+category = "printing"
+summary = "Free printing and photocopying of student study materials at the Library."
+who = "Marcus Oldham College students"
+how = "Use the photocopier/printer in the Library (PowerPoint slides recommended 6 per page)"
+source = "https://marcusoldham.vic.edu.au/current-students/college-resources"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Laptop for first-year students"
+category = "hardware"
+summary = "New Windows notebook pre-configured with required software and warranty/support, kept upon graduation."
+who = "First-year undergraduates and direct-entry 2nd/3rd year on-campus students"
+how = "Supplied automatically to new first-year undergraduates"
+limits = "First-year undergraduates and direct-entry 2nd/3rd year on-campus students; retained upon course completion"
+source = "https://marcusoldham.vic.edu.au/current-students/information-for-incoming-students"
+checked = 2026-12-31
+found_by = "script"

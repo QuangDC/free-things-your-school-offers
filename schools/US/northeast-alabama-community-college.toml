@@ -1,0 +1,14 @@
+name = "Northeast Alabama Community College"
+country = "US"
+website = "http://www.nacc.edu/"
+
+[[offers]]
+name = "Educational CAD software"
+category = "software"
+summary = "Educational CAD software provided for both on-campus and home use at no cost."
+who = "Advanced Design and Manufacturing students"
+how = "Provided through the Advanced Design and Manufacturing program."
+limits = "Listed under the Advanced Design and Manufacturing program."
+source = "https://www.nacc.edu/programs-of-study/tech-programs/advanced-design-and-manufacturing"
+checked = 2026-12-31
+found_by = "script"

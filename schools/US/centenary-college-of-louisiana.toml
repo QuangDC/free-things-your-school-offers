@@ -1,0 +1,25 @@
+name = "Centenary College of Louisiana"
+country = "US"
+website = "http://www.centenary.edu/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential short-term individual and group counseling, plus alcohol/drug assistance and stress presentations."
+who = "All enrolled undergraduate students"
+how = "Complete the online appointment form on the Counseling Services page."
+limits = "Short-term counseling; undergraduate students only."
+source = "https://www.centenary.edu/student-affairs/counseling-and-health-information/counseling-services/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "TimelyCare"
+category = "health"
+summary = "24/7 telehealth medical and mental health support including TalkNow hotline via phone or secure video."
+who = "Centenary students"
+how = "Sign up at timelycare.com/Centenary using your student email address."
+limits = "Scheduled counseling limited to 6 sessions per semester or 12 per academic year; for common conditions treatable online."
+source = "https://www.centenary.edu/student-affairs/counseling-and-health-information/counseling-services/timely-care/"
+checked = 2026-12-31
+found_by = "script"

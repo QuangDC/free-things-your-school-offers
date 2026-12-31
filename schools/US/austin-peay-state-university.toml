@@ -1,0 +1,12 @@
+name = "Austin Peay State University"
+country = "US"
+website = "http://www.apsu.edu/"
+
+[[offers]]
+name = "Campus sports event tickets"
+category = "culture"
+summary = "Free student admission to all APSU varsity sports events."
+who = "APSU students"
+source = "https://www.apsu.edu/campus-life/"
+checked = 2026-12-31
+found_by = "script"

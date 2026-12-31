@@ -1,0 +1,13 @@
+name = "Covenant College"
+country = "US"
+website = "https://covenant.edu/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential individual, relationship (including pre-marital), and group counseling at Priesthill Center."
+who = "Covenant College students"
+how = "Contact Priesthill Center Counseling Services."
+source = "https://covenant.edu/students/resources/health/counseling.html"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,14 @@
+name = "St. Johns River State College"
+country = "US"
+website = "http://www.sjrstate.edu/"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Tutoring in math, writing, and science at each campus library (plus additional subjects at Academic Support Centers)."
+who = "SJR State students"
+how = "Visit your campus library or Academic Support Center"
+limits = "Available when classes are in session"
+source = "https://www.sjrstate.edu/dual-counselors"
+checked = 2026-12-31
+found_by = "script"

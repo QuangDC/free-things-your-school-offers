@@ -1,0 +1,73 @@
+name = "Berea College"
+country = "US"
+website = "http://www.berea.edu/"
+
+[[offers]]
+name = "Laptops for students"
+category = "hardware"
+summary = "New laptop issued to each accepted student at no cost, which students keep upon graduation."
+who = "Every accepted Berea College student"
+how = "Issued directly to accepted students through Berea's Premier Perks Commitment."
+source = "https://www.berea.edu/the-berea-model"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Free tutoring, academic coaching, and credentialing support as part of Berea's Premier Perks."
+who = "Berea College students"
+how = "Access through Berea's academic support / Premier Perks Commitment."
+source = "https://www.berea.edu/financial-aid-financial-freedom/premier-perks-commitment"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Health and dental care"
+category = "health"
+summary = "Free on-campus health and dental services for enrolled Berea College students."
+who = "Berea College students"
+how = "Access on campus through Berea's wellness perks."
+source = "https://www.berea.edu/financial-aid-financial-freedom/premier-perks-commitment"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free on-campus counseling services for enrolled Berea College students."
+who = "Berea College students"
+how = "Access on campus through Berea's wellness perks."
+source = "https://www.berea.edu/financial-aid-financial-freedom/premier-perks-commitment"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Campus gym"
+category = "other"
+summary = "Free wellness program and access to the campus fitness center."
+who = "Berea College students"
+how = "Access on campus through Berea's wellness perks."
+source = "https://www.berea.edu/financial-aid-financial-freedom/premier-perks-commitment"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Bear Essentials Store"
+category = "other"
+summary = "Campus store offering free everyday essentials such as notebooks, pens, umbrellas, and toiletries."
+who = "Berea College students"
+how = "Visit the Bear Essentials Store on campus."
+source = "https://www.berea.edu/financial-aid-financial-freedom/campus-care-commitment"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Graduate exam prep"
+category = "learning"
+summary = "Free graduate school exam preparation and graduate school application fees covered."
+who = "Berea College students"
+how = "Access through Berea's Premier Perks Commitment."
+source = "https://www.berea.edu/financial-aid-financial-freedom/premier-perks-commitment"
+checked = 2026-12-31
+found_by = "script"

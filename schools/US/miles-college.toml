@@ -1,0 +1,14 @@
+name = "Miles College"
+country = "US"
+website = "https://www.miles.edu/"
+
+[[offers]]
+name = "TimelyMD (BearCare)"
+category = "health"
+summary = "24/7 virtual health and well-being care platform accessible via mobile app or desktop."
+who = "Miles College students"
+how = "Use the TimelyMD (BearCare) mobile app or desktop portal"
+limits = "Accessible from anywhere in the United States"
+source = "https://www.miles.edu/it-support"
+checked = 2026-12-31
+found_by = "script"

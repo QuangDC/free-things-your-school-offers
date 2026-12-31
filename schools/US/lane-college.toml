@@ -1,0 +1,25 @@
+name = "Lane College"
+country = "US"
+website = "https://www.lanecollege.edu/"
+
+[[offers]]
+name = "Health care"
+category = "health"
+summary = "Free campus health clinic visits with a full-time nurse and college physician."
+who = "Lane College students"
+how = "Visit campus Health Services."
+limits = "Visits are free; prescriptions are discounted, not free."
+source = "https://www.lanecollege.edu/current-students"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "On-campus counseling services, seminars/workshops, and referrals to off-campus mental health providers."
+who = "Students enrolled in classes during the academic year"
+how = "Scan the QR code on the Counseling Services page to schedule an appointment."
+limits = "Available for students enrolled in classes during the academic year."
+source = "https://www.lanecollege.edu/current-students/guidance/counseling"
+checked = 2026-12-31
+found_by = "script"

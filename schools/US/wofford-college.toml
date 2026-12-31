@@ -1,0 +1,35 @@
+name = "Wofford College"
+country = "US"
+website = "http://www.wofford.edu/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft 365 applications available to download for students."
+who = "Wofford College students"
+how = "Download via Wofford ITS Technology for Students page"
+source = "https://www.wofford.edu/administration/information-technology-services/technology-for-students"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Printing"
+category = "printing"
+summary = "Free printing from campus public computers or by emailing documents to campus Find Me printers."
+who = "Wofford College students"
+how = "Print from public computers or email PDFs/Office files to stuprint@wofford.edu and release at a Find Me printer"
+limits = "Locations: Great Oaks Hall, Sandor Teszler Library, Career Center, ITS Help Center"
+source = "https://www.wofford.edu/administration/information-technology-services/technology-for-students/printing"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "On-campus counseling sessions at the Wellness Center."
+who = "Enrolled Wofford College students"
+how = "Contact or visit the Wellness Center"
+limits = "Off-campus referrals for long-term therapy incur fees; does not prescribe or refill ADHD medications"
+source = "https://www.wofford.edu/student-experiences/wellness-center/counseling/frequently-asked-questions"
+checked = 2026-12-31
+found_by = "script"

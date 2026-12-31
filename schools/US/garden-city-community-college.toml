@@ -1,0 +1,24 @@
+name = "Garden City Community College"
+country = "US"
+website = "http://www.gcccks.edu/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential counseling offered through Genesis Family Health at the Beth Tedrow Student Center."
+who = "GCCC students, faculty, and staff"
+how = "Visit Genesis Family Health in the Beth Tedrow Student Center"
+source = "https://www.gcccks.edu/student-services/counseling/drug-and-alcohol-prevention.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "On-campus tutoring services including essay reviews and weekly math help."
+who = "Garden City Community College students"
+how = "Access on-campus tutoring through Student Services"
+limits = "On-campus"
+source = "https://www.gcccks.edu/student-services.html"
+checked = 2026-12-31
+found_by = "script"

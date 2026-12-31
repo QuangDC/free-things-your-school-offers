@@ -1,0 +1,13 @@
+name = "Cochise College"
+country = "US"
+website = "http://www.cochise.edu/"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Tutoring through the Tutoring & Learning Center, including the STEM Lab and Writing Lab."
+who = "All Cochise College students"
+how = "Visit the Tutoring & Learning Center (STEM Lab or Writing Lab)."
+source = "https://www.cochise.edu/student-resources/academic-advising/index.html"
+checked = 2026-12-31
+found_by = "script"

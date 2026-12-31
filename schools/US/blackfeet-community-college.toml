@@ -1,0 +1,14 @@
+name = "Blackfeet Community College"
+country = "US"
+website = "http://bfcc.edu/"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Individual and group tutoring in math, English, reading, natural and social sciences, and study skills."
+who = "Low-income, first-generation students and students with disabilities"
+how = "Visit the AES Learning Center, Mon-Fri 8:00 am-4:30 pm during the academic year."
+limits = "Academic year only, Mon-Fri 8:00 am-4:30 pm; primarily serves TRIO-eligible students."
+source = "https://bfcc.edu/Students-with-Disabilities"
+checked = 2026-12-31
+found_by = "script"

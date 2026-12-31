@@ -1,0 +1,14 @@
+name = "Chapman University"
+country = "US"
+website = "http://www.chapman.edu/"
+
+[[offers]]
+name = "Canva Pro"
+category = "software"
+summary = "Design platform for creating presentations, graphics, and videos, automatically assigned to active students."
+who = "All active Chapman University students"
+how = "Log in with Chapman Single Sign-On (SSO); license is assigned automatically"
+limits = "Expires at the end of each semester and 30 days after graduation or leaving; no individual Brand Kits"
+source = "https://www.chapman.edu/campus-services/information-systems/software/canva/index.aspx"
+checked = 2026-12-31
+found_by = "script"

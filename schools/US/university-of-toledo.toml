@@ -1,0 +1,14 @@
+name = "University of Toledo"
+country = "US"
+website = "http://www.utoledo.edu/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office 365 (Word, Excel, PowerPoint, OneNote, Outlook, Teams) installable on up to 5 personal devices."
+who = "Registered students, active faculty and staff"
+how = "Sign in at office365.utoledo.edu with UTAD@rockets.utoledo.edu credentials."
+limits = "Up to 5 personal devices (+ 5 mobile devices per FAQ); active while registered; excludes affiliates/retirees."
+source = "https://www.utoledo.edu/it/office365/"
+checked = 2026-12-31
+found_by = "script"

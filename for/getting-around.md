@@ -3,9 +3,9 @@
 
 **Good for:** Buses, trains, shuttles, bikes and safe rides home.
 
-449 offers · 432 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+452 offers · 435 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
-## United States · 299 schools
+## United States · 301 schools
 
 - **Adirondack Community College**: [Bus, shuttle or transit rides](https://www.sunyacc.edu/campus-life/commuting-and-parking) 🤖
 - **Alamo Colleges District**: [VIA U-PASS](https://www.alamo.edu/VIA)
@@ -64,6 +64,7 @@
 - **Colorado School of Mines**: [Bus, shuttle or transit rides](https://www.mines.edu/student-experience/living-in-golden/) 🤖
 - **Colorado State University**: [RamRide](https://ascsu.colostate.edu/on-campus-benefits/)
 - **Columbia Basin College**: [Bus, shuttle or transit rides](https://www.columbiabasin.edu/live/stay/parking-transportation/index.html) 🤖
+- **Columbia College (CA)**: [Bus pass](https://gocolumbia.edu/business/studentid.html) 🤖
 - **Community College in Orange County, NY**: [Campus shuttle (Newburgh and Middletown)](https://sunyorange.edu/newburgh/shuttlebus.html) 🤖
 - **Community College of Aurora**: [Bus, shuttle or transit rides](https://ccaurora.edu/students/division-of-student-success/office-of-student-advocacy/) 🤖
 - **Concordia College - Moorhead**: [Bus, shuttle or transit rides](https://www.concordiacollege.edu/student-life/residence-life/faq/) 🤖
@@ -208,6 +209,7 @@
 - **Seton Hall University**: [Bus, shuttle or transit rides](https://www.shu.edu/graduate-affairs/student-resources.html) 🤖
 - **Shoreline Community College**: [Campus shuttle](https://www.shoreline.edu/safetyandsecurity/parking.aspx) 🤖
 - **Siena University**: [Bus, shuttle or transit rides](https://www.siena.edu/offices/student-life/transportation/) 🤖
+- **Simmons College of Kentucky**: [Campus shuttle bus (Falcon Shuttle)](https://simmonscollegeky.edu/student-affairs/) 🤖
 - **Skyline College**: [Free shuttle to Daly City BART](https://skylinecollege.edu/maps/shuttle.php) 🤖
 - **Soka University of America**: [Shuttle service](https://www.soka.edu/student-life/living-sua) 🤖
 - **Southeastern Community College**: [Campus bike loan](https://www.scciowa.edu/meet/student-life/blackhawk-bike-share.aspx) 🤖
@@ -369,11 +371,12 @@
 
 - **University of Buea**: [Campus shuttle service](https://www.ubuea.cm/index.php/student-services/transportation/) 🤖
 
-## Canada · 10 schools
+## Canada · 11 schools
 
 - **Acadia University**: [Bus, shuttle or transit rides](https://www2.acadiau.ca/safety-security/shuttle-service.html) 🤖
 - **College of New Caledonia**: [U-PASS free bus transit](https://cnc.bc.ca/current-students/campus-life/student-perks/u-pass) 🤖
 - **Concordia University**: [Free shuttle bus between campuses](https://www.concordia.ca/maps/shuttle-bus.html) 🤖
+- **Cégep de Saint-Jérôme**: [Campus shuttle bus (La Navette)](https://www.cstj.qc.ca/services-aux-etudiants/mobilite-et-transport/) 🤖
 - **McGill University**: [Free inter-campus shuttle](https://www.mcgill.ca/transport/shuttle) 🤖
 - **Seneca College**: [Free shuttle between campuses](https://www.senecapolytechnic.ca/student-services-and-support/financial-supports.html) 🤖
 - **St. Paul University**: [Bus, shuttle or transit rides](https://ustpaul.ca/en/u-pass/) 🤖

@@ -1,0 +1,13 @@
+name = "Denmark Technical College"
+country = "US"
+website = "http://www.denmarktech.edu/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential individual, personal/relationship, and group counseling, plus 24-hour crisis response."
+who = "All Denmark Technical College students"
+how = "Visit the Counseling Services office or call 24-hour crisis line (833) 364-2274."
+source = "https://www.denmarktech.edu/student-activities/counseling-services/"
+checked = 2026-12-31
+found_by = "script"

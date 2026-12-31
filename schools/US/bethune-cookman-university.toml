@@ -1,0 +1,14 @@
+name = "Bethune-Cookman University"
+country = "US"
+website = "https://www.cookman.edu/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Full Microsoft Office suite installable on personal computers and mobile devices (including iPad)."
+who = "Bethune-Cookman University students, faculty, and staff"
+how = "Log in with your full B-CU email address following the CIT instructions"
+limits = "Up to 5 personal computers plus mobile devices (including iPad)"
+source = "https://www.cookman.edu/cit/client-services/microsoft-office-365.html"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,23 @@
+name = "California State University, Los Angeles"
+country = "US"
+website = "http://www.calstatela.edu/"
+
+[[offers]]
+name = "Food pantry"
+category = "food"
+summary = "Fresh produce, perishable, and nonperishable foods for students experiencing food insecurity."
+who = "Enrolled, degree-seeking Cal State LA students experiencing food insecurity"
+how = "Schedule an appointment on PantrySoft."
+limits = "Once a week by appointment; degree-seeking students experiencing food insecurity."
+source = "https://www.calstatela.edu/students-families/students-dependents"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Campus sports event tickets"
+category = "culture"
+summary = "Free student admission to watch Golden Eagle athletic competitions."
+who = "Cal State LA students"
+source = "https://www.calstatela.edu/studentservices"
+checked = 2026-12-31
+found_by = "script"

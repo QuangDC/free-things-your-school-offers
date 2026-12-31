@@ -1,0 +1,13 @@
+name = "Purdue Global University"
+country = "US"
+website = "http://www.purdueglobal.edu/"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Individual tutoring support offered alongside online discussion boards and seminars."
+who = "Purdue Global students (listed on Ivy Tech transfer page)"
+how = "Access through Purdue Global student support"
+source = "https://www.purdueglobal.edu/transfer-students/ivy-tech-students/"
+checked = 2026-12-31
+found_by = "script"

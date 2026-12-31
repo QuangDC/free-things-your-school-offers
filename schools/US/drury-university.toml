@@ -1,0 +1,14 @@
+name = "Drury University"
+country = "US"
+website = "http://www.drury.edu/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office subscription (Word, Excel, PowerPoint, OneDrive, OneNote, SharePoint, Teams, Sway, Forms) for Mac or PC."
+who = "All Drury University students, faculty, and staff"
+how = "Sign in at office.com with Drury credentials and click Install Microsoft 365 apps"
+limits = "Valid while enrolled or employed at Drury University"
+source = "https://www.drury.edu/tech-services/computer-software/"
+checked = 2026-12-31
+found_by = "script"

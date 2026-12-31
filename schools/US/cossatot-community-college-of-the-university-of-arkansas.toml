@@ -1,0 +1,13 @@
+name = "Cossatot Community College of the University of Arkansas"
+country = "US"
+website = "http://www.cccua.edu/"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Tutoring services in subjects such as math and essay writing at each Educational Resource Center (ERC)."
+who = "UA Cossatot students"
+how = "Visit any Educational Resource Center (ERC)"
+source = "https://www.cccua.edu/student-life/educational-resource-center.html"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,25 @@
+name = "Xavier University of Louisiana"
+country = "US"
+website = "http://www.xula.edu/"
+
+[[offers]]
+name = "Printing allowance (100 prints/semester)"
+category = "printing"
+summary = "100 free prints each Fall and Spring semester via WEPA cloud-printing kiosks."
+who = "Xavier University of Louisiana students"
+how = "Print via WEPA kiosks using your XCard/email (drivers or WEPA Print app)."
+limits = "100 free prints per Fall and Spring semester."
+source = "https://www.xula.edu/itc/wepa-printing-kiosk.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free on-campus counseling, Zoom counseling (LA residents), group sessions, and phone consultations (out-of-state)."
+who = "Enrolled Xavier University of Louisiana students"
+how = "Call 504-520-7315 for an appointment (limited walk-ins available)."
+limits = "Up to 12 individual counseling sessions per academic year; outside labs/tests incur charges; Zoom sessions limited to students in Louisiana."
+source = "https://www.xula.edu/center-of-health-wellness/counseling-service/counseling-services-faqs.html"
+checked = 2026-12-31
+found_by = "script"

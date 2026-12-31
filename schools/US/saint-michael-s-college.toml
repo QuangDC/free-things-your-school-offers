@@ -1,0 +1,47 @@
+name = "Saint Michael's College"
+country = "US"
+website = "http://www.smcvt.edu/"
+
+[[offers]]
+name = "Minitab"
+category = "software"
+summary = "Free access to Minitab via VDI/web and public labs as part of SMC course applications."
+who = "Enrolled Saint Michael's College students"
+how = "Access via web/VDI or public labs (login required)."
+limits = "Via web VDI or public labs."
+source = "https://www.smcvt.edu/offices-and-services/information-technology/software/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Maple"
+category = "software"
+summary = "Free access to Maple via VDI/web and public labs as part of SMC course applications."
+who = "Enrolled Saint Michael's College students"
+how = "Access via web/VDI or public labs (login required)."
+limits = "Via web VDI or public labs."
+source = "https://www.smcvt.edu/offices-and-services/information-technology/software/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "TalkCampus"
+category = "health"
+summary = "Anonymous, moderated global peer-support app for students worried about their mental health."
+who = "Students with an SMC student email address"
+how = "Download TalkCampus from the app store and sign up with your student email address."
+limits = "Not a replacement for professional counseling."
+source = "https://www.smcvt.edu/student-life/health-and-safety/bergeron-wellness-center/personal-counseling/resources/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Short-term confidential personal counseling sessions; no insurance is billed."
+who = "Full-time undergrads, IEP/AEP students, and international graduate students"
+how = "Call Bergeron Wellness Center at 802-654-2234 or email counseling@smcvt.edu."
+limits = "Short-term intermittent basis; eligible groups only."
+source = "https://www.smcvt.edu/student-life/health-and-safety/bergeron-wellness-center/personal-counseling/faqs/"
+checked = 2026-12-31
+found_by = "script"

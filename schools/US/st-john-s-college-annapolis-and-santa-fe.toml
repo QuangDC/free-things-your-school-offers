@@ -1,0 +1,47 @@
+name = "St. John's College (Annapolis and Santa Fe)"
+country = "US"
+website = "http://www.sjc.edu/"
+
+[[offers]]
+name = "Harm reduction supplies (Narcan, test strips, condoms)"
+category = "health"
+summary = "Free Narcan nasal spray, fentanyl test strips, and sexual health products in the Health-To-Go vending machine."
+who = "St. John's College Annapolis students"
+how = "Use the Health-To-Go vending machine outside the SHWC (lower level of Fielding-Rumore Hall)"
+limits = "Annapolis campus vending machine"
+source = "https://www.sjc.edu/annapolis/campus-life/health-safety-wellness/student-services/student-health-wellness-center/health-go-vending-machine"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Health care (Student Health Office)"
+category = "health"
+summary = "Primary care office visits for acute and chronic conditions, medication management, and same-day walk-ins."
+who = "Currently enrolled St. John's College Santa Fe students"
+how = "Visit the Santa Fe on-campus Student Health Office"
+limits = "Santa Fe campus"
+source = "https://www.sjc.edu/santa-fe/campus-life/health-safety-wellness/student-services/health-services"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Individual psychotherapy, consultations, referrals, and occasional group sessions at Student Health."
+who = "All St. John's College Santa Fe students"
+how = "Access Therapy Services inside Student Health (Santa Fe)"
+limits = "Santa Fe campus"
+source = "https://www.sjc.edu/santa-fe/campus-life/health-safety-wellness/student-services/counseling-services"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Academic Live Care (ALC) telehealth"
+category = "health"
+summary = "24/7 in-the-moment counseling, individual therapy, and medical telehealth available year-round."
+who = "Currently enrolled St. John's College students"
+how = "Register at the SJC Telehealth Care Hub with your active SJC email and service/coupon codes"
+limits = "Available in the US year-round; no-shows incur ALC-determined fees"
+source = "https://www.sjc.edu/annapolis/campus-life/health-safety-wellness/student-services/student-health-wellness-center/additional-telehealth-services"
+checked = 2026-12-31
+found_by = "script"

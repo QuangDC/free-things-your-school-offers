@@ -1,0 +1,36 @@
+name = "Eastern Mennonite University"
+country = "US"
+website = "http://www.emu.edu/"
+
+[[offers]]
+name = "Food Room"
+category = "food"
+summary = "24/7 food pantry offering non-perishable food, frozen meats, and produce."
+who = "EMU students and employees"
+how = "Access Ammon Heatwole House (former upper-level garage) with approved EMU ID card swipe"
+limits = "Requires approved EMU ID card swipe access"
+source = "https://emu.edu/studentlife/free-food-room"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "On-campus counseling services with clinicians at the Harrisonburg campus."
+who = "All fully-enrolled EMU students at the Harrisonburg, VA campus"
+how = "Email counselingservices@emu.edu, call 540-432-4317, or book via the website"
+limits = "Fully-enrolled Harrisonburg, VA campus students only"
+source = "https://emu.edu/studentlife/counseling/appointments"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Commuter meal tickets"
+category = "food"
+summary = "Free Dining Hall meal tickets for commuter students (3 in first half of semester, 3 after break)."
+who = "EMU commuter students"
+how = "Pick up tickets at the Student Life Suite (2nd floor, University Commons) and present at the Dining Hall"
+limits = "Three tickets first half of semester and three after fall/spring break (6 per semester)"
+source = "https://emu.edu/studentlife/commuter-students"
+checked = 2026-12-31
+found_by = "script"

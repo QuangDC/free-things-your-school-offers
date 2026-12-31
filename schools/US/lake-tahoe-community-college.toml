@@ -1,0 +1,23 @@
+name = "Lake Tahoe Community College"
+country = "US"
+website = "http://www.ltcc.edu/"
+
+[[offers]]
+name = "Basic Needs Center"
+category = "other"
+summary = "Provides free nutrition support, textbooks, Chromebooks, and help with child care and housing."
+who = "Lake Tahoe Community College students"
+how = "Connect with LTCC's Basic Needs Center"
+source = "https://www.ltcc.edu/i_am/freetuition.php"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Mental health counseling appointments with LTCC Mental Health Counselors."
+who = "Lake Tahoe Community College students"
+how = "Visit the Mental Health & Wellness page or contact counselor@ltcc.edu"
+source = "https://www.ltcc.edu/campusresources/counseling.php"
+checked = 2026-12-31
+found_by = "script"

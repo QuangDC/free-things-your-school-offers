@@ -1,0 +1,36 @@
+name = "Hofstra University"
+country = "US"
+website = "http://www.hofstra.edu/"
+
+[[offers]]
+name = "TimelyCare"
+category = "health"
+summary = "24/7 free virtual mental health services and self-care resources anywhere in the U.S. with no insurance needed."
+who = "Hofstra University students"
+how = "Access via TimelyCare linked on the Student Counseling Services apps page."
+limits = "Available anywhere in the U.S.; no insurance needed."
+source = "https://www.hofstra.edu/student-counseling-services/apps.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Career closet (Career Boutique)"
+category = "career"
+summary = "Free professional attire and accessories for interviews, internships, networking events, and career fairs."
+who = "Hofstra University students"
+how = "Visit Weller Hall Room 219 (Mon & Wed 1-2:30 pm in fall/spring) or email careerdesign@hofstra.edu to reserve."
+limits = "Fall and spring semesters, Mondays and Wednesdays 1-2:30 pm."
+source = "https://www.hofstra.edu/campus-life/student-services-here-to-help/career-center/career-boutique/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "On-site and telehealth mental health counseling, skill-building groups, and off-campus referrals at no cost."
+who = "Hofstra University students"
+how = "Call Student Counseling Services at 516-463-CARE (2273)."
+limits = "Short-term individual therapy eligibility is evaluated case by case."
+source = "https://www.hofstra.edu/student-counseling-services/"
+checked = 2026-12-31
+found_by = "script"

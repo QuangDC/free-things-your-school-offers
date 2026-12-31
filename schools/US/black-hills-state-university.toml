@@ -1,0 +1,13 @@
+name = "Black Hills State University"
+country = "US"
+website = "http://www.bhsu.edu/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Individual counseling, success coaching, wellness programming, and select group counseling/support groups."
+who = "Registered Black Hills State University students"
+how = "Contact BHSU Student Counseling"
+source = "https://www.bhsu.edu/student-life/student-counseling.html"
+checked = 2026-12-31
+found_by = "script"

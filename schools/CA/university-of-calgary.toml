@@ -1,0 +1,14 @@
+name = "University of Calgary"
+country = "CA"
+website = "http://www.ucalgary.ca/"
+
+[[offers]]
+name = "Book loan program"
+category = "library"
+summary = "Loans required textbooks at no cost for the semester to eligible undergraduate students with financial need."
+who = "Up to 20 undergraduate students each fall with financial need"
+how = "Apply before September 10 through the Book Loan Program link on MyUCalgary."
+limits = "Up to 20 undergraduates each fall; books must be returned at end of semester; deadline Sept. 10."
+source = "https://www.ucalgary.ca/current-students/myucalgary"
+checked = 2026-12-31
+found_by = "script"

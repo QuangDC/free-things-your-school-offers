@@ -1,0 +1,25 @@
+name = "Augustana University"
+country = "US"
+website = "http://www.augie.edu/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential short-term individual counseling through Sioux Falls Psychological Services at the Welcome Center."
+who = "Full-time students and part-time students who paid the student activities fee"
+how = "Schedule through Sioux Falls Psychological Services in the University Welcome Center."
+limits = "Short-term counseling; part-time students must have paid the student activities fee."
+source = "https://www.augie.edu/student-life/health-counseling/mental-health-services"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Health care (university nurse)"
+category = "health"
+summary = "Campus Clinic visits with a university nurse in Solberg Hall at no cost."
+who = "Augustana University students"
+how = "Visit the Campus Clinic in Solberg Hall."
+limits = "University nurse visits only. Nurse practitioner, physician visits, labs, and injectable meds carry fees."
+source = "https://www.augie.edu/student-affairs/health-counseling/health-services"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,14 @@
+name = "University of Saskatchewan"
+country = "CA"
+website = "http://www.usask.ca/"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Free tutoring led by PhD students multiple nights a week in university residence."
+who = "Students living in USask residence"
+how = "Available in the student residence community multiple nights a week."
+limits = "For students living in residence."
+source = "https://admissions.usask.ca/campus-life/housing.php"
+checked = 2026-12-31
+found_by = "script"

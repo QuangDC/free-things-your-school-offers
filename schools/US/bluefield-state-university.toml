@@ -1,0 +1,25 @@
+name = "Bluefield State University"
+country = "US"
+website = "https://bluefieldstate.edu/"
+
+[[offers]]
+name = "BetterMynd"
+category = "health"
+summary = "Telehealth counseling platform offering 50-minute online sessions, Wellness Workshops, and a 24/7 support phone line."
+who = "Currently enrolled Bluefield State University students"
+how = "Schedule a BetterMynd session through the Mental Health Services page."
+limits = "Must attend or cancel 25+ hours before scheduled session (late cancels charge BSU)."
+source = "https://bluefieldstate.edu/student-affairs/counseling-advising-center/mental-health-services/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Exam proctoring"
+category = "other"
+summary = "Free proctoring for correspondence, licensure, and certification exams at the Counseling Center."
+who = "Currently enrolled and former students"
+how = "Contact the Counseling & Advising Center."
+limits = "For correspondence, licensure, and certification exams."
+source = "https://bluefieldstate.edu/student-affairs/counseling-advising-center/"
+checked = 2026-12-31
+found_by = "script"

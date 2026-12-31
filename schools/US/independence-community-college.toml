@@ -1,0 +1,25 @@
+name = "Independence Community College"
+country = "US"
+website = "http://www.indycc.edu/"
+
+[[offers]]
+name = "TimelyCare telehealth"
+category = "health"
+summary = "24/7 virtual medical and mental health care plus scheduled counseling sessions via TimelyCare."
+who = "Independence Community College students"
+how = "Use the TimelyCare mobile app or desktop site"
+limits = "Six scheduled counseling sessions per year (July 1 to June 30); available anywhere in the US"
+source = "https://www.indycc.edu/student-life/student_health.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Food pantry (Pirate Pantry)"
+category = "food"
+summary = "On-campus food pantry providing free items to students; bags provided but bringing your own is encouraged."
+who = "Currently enrolled Independence Community College students"
+how = "Visit the Pirate Pantry with your student ID number"
+limits = "Once daily Monday to Friday, up to 3 items per visit."
+source = "https://www.indycc.edu/student-life/pirate_pantry.html"
+checked = 2026-12-31
+found_by = "script"

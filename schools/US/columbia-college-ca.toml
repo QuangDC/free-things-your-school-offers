@@ -1,0 +1,54 @@
+name = "Columbia College (CA)"
+country = "US"
+website = "http://www.gocolumbia.edu/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft 365 suite for document creation, presentations, and cloud storage."
+who = "Columbia College students with a student email"
+how = "Sign in using your Columbia College student email"
+source = "https://gocolumbia.edu/online_learning/online_course_technology_requirements.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Food pantry (Ponderosa Pantry)"
+category = "food"
+summary = "On-campus groceries and basic meal necessities from Ponderosa Pantry."
+who = "Income-eligible Columbia College student applicants"
+how = "Pick up at the Student Center in the Ponderosa building"
+limits = "Income-eligible applicants only"
+source = "https://gocolumbia.edu/campuslife/student_center.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Printing"
+category = "printing"
+summary = "Free printing available at the Student Center and other campus locations."
+who = "Columbia College students"
+how = "Use the printer in the Student Center or other listed campus resources"
+source = "https://gocolumbia.edu/campuslife/student_center.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Bus pass"
+category = "transport"
+summary = "Digital or physical student ID card serves as a free bus pass."
+who = "Currently enrolled Columbia College students"
+how = "Download TouchNet 360u app for digital Student ID and show it to the bus driver"
+source = "https://gocolumbia.edu/business/studentid.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Snack baskets"
+category = "food"
+summary = "Free snack baskets placed at five campus locations."
+who = "Columbia College students"
+how = "Visit Upper Manzanita Rotunda, Academic Achievement Center (Tamarack 2nd floor), Math Lab (Sequoia), Oak Pavilion, or Student Center (Ponderosa)."
+source = "https://gocolumbia.edu/campuslife/ponderosapantry.html"
+checked = 2026-12-31
+found_by = "script"

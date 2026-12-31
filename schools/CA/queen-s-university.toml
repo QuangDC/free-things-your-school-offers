@@ -1,0 +1,156 @@
+name = "Queen's University"
+country = "CA"
+website = "http://www.queensu.ca/"
+
+[[offers]]
+name = "Adobe Acrobat Pro DC"
+category = "software"
+summary = "PDF editing and e-signing software for Windows and macOS."
+who = "Queen's University students, faculty, and staff"
+how = "Submit the Adobe Acrobat Pro DC request form"
+source = "https://www.queensu.ca/its/available-tools-software"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Adobe Creative Cloud"
+category = "software"
+summary = "Adobe Creative Cloud All Apps suite provided at no cost."
+who = "Queen's University students, faculty, and staff"
+how = "Submit an Adobe Creative Cloud request form"
+source = "https://www.queensu.ca/its/available-tools-software"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Adobe Express"
+category = "software"
+summary = "Web and mobile design app for graphics, flyers, and short videos."
+who = "Queen's University students, faculty, and staff"
+how = "Submit an Adobe Express request form"
+source = "https://www.queensu.ca/its/available-tools-software"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "ArcGIS"
+category = "software"
+summary = "Geographic information system (GIS) mapping and spatial analytics software."
+who = "Queen's University students, faculty, and staff"
+how = "Download via Queen's Software Centre / Available Tools and Software page"
+source = "https://www.queensu.ca/its/available-tools-software"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Articulate 360"
+category = "software"
+summary = "E-learning authoring software (web and desktop apps)."
+who = "Queen's University students, faculty, and staff"
+how = "Submit an Articulate 360 request form in ServiceNow and log in at id.articulate.com"
+source = "https://www.queensu.ca/its/available-tools-software"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Camtasia"
+category = "software"
+summary = "Screen recording and video editing software."
+who = "Queen's University students, faculty, and staff"
+how = "Access through Queen's Software Centre"
+source = "https://www.queensu.ca/its/available-tools-software"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "EndNote"
+category = "software"
+summary = "Reference management software for bibliographies and citations."
+who = "Queen's University students, faculty, and staff"
+how = "Download through Queen's Software Centre"
+source = "https://www.queensu.ca/its/available-tools-software"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "MATLAB"
+category = "software"
+summary = "Numerical computing software including 48 MathWorks toolboxes."
+who = "Queen's University students, faculty, and staff"
+how = "Download through Queen's Software Centre"
+limits = "Includes 48 toolboxes; additional toolboxes must be purchased from MathWorks"
+source = "https://www.queensu.ca/its/available-tools-software"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft 365 Apps for enterprise (Word, Excel, PowerPoint, Outlook, OneNote, Teams, OneDrive, Access/Publisher PC)."
+who = "Queen's University students, faculty, and staff"
+how = "Access through Queen's IT Services / Software Centre"
+limits = "Access and Publisher are PC only"
+source = "https://www.queensu.ca/its/available-tools-software"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "NVivo"
+category = "software"
+summary = "Qualitative data analysis software."
+who = "Queen's University students, faculty, and staff"
+how = "Download through Queen's Software Centre"
+source = "https://www.queensu.ca/its/available-tools-software"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Overleaf"
+category = "software"
+summary = "Collaborative cloud-based LaTeX editor via Queen's institutional login."
+who = "Queen's University students, faculty, and staff"
+how = "Log on at https://www.overleaf.com/edu/queensu with institutional login"
+source = "https://www.queensu.ca/its/available-tools-software"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "SAS"
+category = "software"
+summary = "Statistical analysis software for Windows and Unix."
+who = "Queen's University students, faculty, and staff"
+how = "Download through Queen's Software Centre"
+limits = "Windows and Unix (Sun Solaris)"
+source = "https://www.queensu.ca/its/available-tools-software"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Snagit"
+category = "software"
+summary = "Screen capture and image annotation software."
+who = "Queen's University students, faculty, and staff"
+how = "Download through Queen's Software Centre"
+source = "https://www.queensu.ca/its/available-tools-software"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "SPSS"
+category = "software"
+summary = "Statistical analysis software provided via Queen's Software Centre."
+who = "Queen's University students, faculty, and staff"
+how = "Download through Queen's Software Centre"
+source = "https://www.queensu.ca/its/available-tools-software"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Windows 11 Education"
+category = "software"
+summary = "Windows 11 Education operating system license via Azure Dev Tools for Teaching."
+who = "Queen's University students"
+how = "Download from Azure Dev Tools for Teaching via the Education Hub Store"
+source = "https://www.queensu.ca/its/available-tools-software"
+checked = 2026-12-31
+found_by = "script"

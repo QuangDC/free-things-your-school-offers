@@ -1,0 +1,14 @@
+name = "Villanova University"
+country = "US"
+website = "http://www.villanova.edu/"
+
+[[offers]]
+name = "Law Library printing credit ($100/year)"
+category = "printing"
+summary = "Annual $100 printing allowance on Wildcard-operated print/copy machines at the Law Library."
+who = "Villanova Law students"
+how = "Use Law Library print/copy machines with your Wildcard"
+limits = "$100 free printing per year; additional pages cost 6 cents per copy"
+source = "https://www.villanova.edu/university/law/about/library/student-resources.html"
+checked = 2026-12-31
+found_by = "script"

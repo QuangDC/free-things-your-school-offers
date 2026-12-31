@@ -1,0 +1,13 @@
+name = "Columbia College (MO)"
+country = "US"
+website = "http://www.ccis.edu/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Student counseling services provided through the Wellness Center."
+who = "Columbia College students"
+how = "Visit the Wellness Center"
+source = "https://www.ccis.edu/student-life/high-school-to-college-transition"
+checked = 2026-12-31
+found_by = "script"

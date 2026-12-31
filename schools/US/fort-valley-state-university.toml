@@ -1,0 +1,13 @@
+name = "Fort Valley State University"
+country = "US"
+website = "https://www.fvsu.edu/"
+
+[[offers]]
+name = "Uwill teletherapy"
+category = "health"
+summary = "Online mental health platform providing immediate teletherapy, direct crisis connection, and wellness programming."
+who = "Fort Valley State University students"
+how = "Access via the Uwill link on the Wellness Center page"
+source = "https://www.fvsu.edu/students/elementor-62057"
+checked = 2026-12-31
+found_by = "script"
