@@ -31,3 +31,14 @@ limits = "Sessions are given by supervised graduate students"
 source = "https://www.ashland.edu/wellness-resources"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Interlibrary loan"
+category = "library"
+summary = "Interlibrary Loan article requests delivered by email, typically at no cost."
+who = "Ashland University students, faculty, staff, and administrators"
+how = "Submit an ILL article request using your AU login credentials."
+limits = "Some lending libraries charge $5 to $30; users are contacted for approval first."
+source = "https://www.ashland.edu/library"
+checked = 2027-01-01
+found_by = "script"

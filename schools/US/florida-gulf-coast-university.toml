@@ -21,3 +21,33 @@ who = "Students at Florida Gulf Coast University"
 source = "https://fgcu.edu/aets/labs"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Essentials Closet"
+category = "other"
+summary = "Free access to essential items including toiletries and basic school supplies for FGCU students."
+who = "Florida Gulf Coast University students"
+how = "Submit a request via the Request Items link on the FGCU Care page."
+source = "https://www.fgcu.edu/studentlife/care/"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "QPR Suicide Prevention training"
+category = "learning"
+summary = "Free QPR Suicide Prevention certification teaching how to recognize warning signs and connect individuals to support."
+who = "FGCU students, faculty, and staff"
+how = "Sign up via the GET CERTIFIED link on the FGCU Care page."
+source = "https://www.fgcu.edu/studentlife/care/"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free counseling to help students cope with anxiety, depression, relationships, and other challenges."
+who = "Florida Gulf Coast University students"
+how = "Access through the FGCU Health & Safety page."
+source = "https://www.fgcu.edu/studentlife/healthandsafety/"
+checked = 2027-01-01
+found_by = "script"

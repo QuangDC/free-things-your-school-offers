@@ -56,3 +56,25 @@ limits = "Agents are not allowed (they cost money); no confidential or personal 
 source = "https://it-help.unilu.ch/de_DE/microsoft-365-copilot-chat/info-microsoft-365-copilot-chat"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Doctoral study desks (Arbeitsplätze für Doktorierende)"
+category = "library"
+summary = "Dedicated workspace with locker in a separate room at the library for doctoral and habilitation candidates."
+who = "Doctoral and habilitation students of Uni and PH Luzern"
+how = "Apply using the online form on the library page; assigned by email arrival date."
+limits = "24 desks (48 lockers), free for 6 months; priority to those without a staff desk."
+source = "https://www.unilu.ch/campus/bibliothek/promovierende-forschende-lehrende/"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Master's thesis desks (Arbeitsplätze für die Masterarbeit)"
+category = "library"
+summary = "Dedicated library workspaces for students writing their master's thesis."
+who = "University of Lucerne students writing their master's thesis"
+how = "Submit the signed form at the library info desk or email info.upg@zhbluzern.ch."
+limits = "24 desks, free for 10 months; assigned by application arrival date."
+source = "https://www.unilu.ch/campus/bibliothek/studierende/"
+checked = 2027-01-01
+found_by = "script"

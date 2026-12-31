@@ -22,3 +22,35 @@ how = "Book through the Center for Academic and Career Services, or use Thinking
 source = "https://www.msmc.edu/life-at-the-mount/center-for-academic-and-career-services/tutoring-services-and-writing-center/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "The New York Times"
+category = "news"
+summary = "Full online access to NYTimes.com, international editions, and NYTimes mobile apps."
+who = "Mount Saint Mary College students, faculty, staff, and administrators"
+how = "Go to nytimes.com/pass and create an account using your Mount Saint Mary College email."
+limits = "Valid for 12 months; renew annually using the same registration steps."
+source = "https://www.msmc.edu/library/find-information/digital-news-subscriptions/"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "The Wall Street Journal"
+category = "news"
+summary = "Full access to WSJ digital products, classroom tools, and college programs."
+who = "Mount Saint Mary College students, faculty, staff, and administrators"
+how = "Register at WSJ.com/MSMCNY."
+source = "https://www.msmc.edu/library/find-information/digital-news-subscriptions/"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential short-term counseling, group therapy, consultations, and crisis support in person or on Zoom."
+who = "Mount Saint Mary College students (commuter and resident)"
+how = "Call (845) 569-3152, email counseling@msmc.edu, or visit Guzman Hall Lower Level."
+limits = "Short-term model (typically 6-8 sessions per semester); Mon–Thu 9 a.m.–5 p.m., Fri 9 a.m.–4:30 p.m."
+source = "https://www.msmc.edu/life-at-the-mount/student-health-and-wellness-center/counseling-services/"
+checked = 2027-01-01
+found_by = "script"

@@ -44,3 +44,24 @@ limits = "Current subscribers must cancel their own subscription first."
 source = "https://library.mtsu.edu/newspapers"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "JAWS, ZoomText or Fusion"
+category = "software"
+summary = "Free home-use Windows copy of Freedom Scientific screen reading/magnification software (JAWS, ZoomText, or Fusion)."
+who = "MTSU students registered with DAC with documented relevant disability"
+how = "Enter your MTSU email on the Freedom Scientific webpage and register an account with your MTSU email."
+limits = "Windows only; DAC-registered students with relevant disability documentation only."
+source = "https://dac.mtsu.edu/atc/jawsandzt/"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Kurzweil 3000"
+category = "software"
+summary = "Assistive reading, writing, text-to-speech, speech-to-text, and brainstorming software with web app and browser extension."
+who = "All MTSU students"
+how = "Create an account by signing into the Kurzweil website with your MTSU credentials."
+source = "https://dac.mtsu.edu/atc/k3000/"
+checked = 2027-01-01
+found_by = "script"

@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # New York Institute of Technology
 
-**6 offers** · [School website](https://www.nyit.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/new-york-institute-of-technology.toml)
+**7 offers** · [School website](https://www.nyit.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/new-york-institute-of-technology.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -34,3 +34,7 @@ Details for each one are under its field below.
 ## Health, counselling and gym · 1
 
 - **[Counselling](https://www.nyit.edu/student-life/counseling-and-wellness/)**: Talk with a counsellor through the school. Referrals to outside providers may cost money. Email counseling@nyit.edu to book. *For: Students.* Checked 2026-12-30 ✅ 🤖
+
+## Finding a job · 1
+
+- **[Career closet (Tech Threads)](https://www.nyit.edu/student-life/support/tech-threads/)**: New and gently used professional clothing and accessories for interviews, career fairs, and networking, yours to keep. No trying on clothing beforehand (returns allowed); inventory and sizes vary by donation. Make an appointment; NYC location at 26 W. 61st St., room 021. *For: New York Tech students.* Checked 2027-01-01 ✅ 🤖

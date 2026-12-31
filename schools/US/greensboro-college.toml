@@ -52,3 +52,13 @@ how = "Use the copy, print and scan machines on the Main Floor of the James Addi
 source = "https://www.greensboro.edu/library/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Over-the-counter medication"
+category = "health"
+summary = "Over-the-counter medications available at Health Services."
+who = "Greensboro College students"
+how = "Visit Health Services."
+source = "https://www.greensboro.edu/current-students/health-services/"
+checked = 2027-01-01
+found_by = "script"

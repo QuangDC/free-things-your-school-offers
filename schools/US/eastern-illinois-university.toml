@@ -43,3 +43,12 @@ limits = "Matters outside its scope are referred elsewhere."
 source = "https://www.eiu.edu/sls/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Campus gym (Student Rec Center)"
+category = "health"
+summary = "Informal and formal recreational activities at the Student Rec Center."
+who = "All Eastern Illinois University students"
+source = "https://www.eiu.edu/studentsuccess/studentsupport.php"
+checked = 2027-01-01
+found_by = "script"

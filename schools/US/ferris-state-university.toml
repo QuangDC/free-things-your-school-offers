@@ -32,3 +32,24 @@ how = "Sign in to the Ferris Microsoft 365 portal, click Apps, then Install Apps
 source = "https://www.ferris.edu/redirects/kcad/current-students/technology.html"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Equipment loans"
+category = "hardware"
+summary = "Free equipment available to borrow from the FLITE Library Checkout Desk."
+who = "Ferris State University library users and students"
+how = "Check out from the FLITE Checkout Desk."
+source = "https://www.ferris.edu/library/technology/index.htm"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Counseling appointments with licensed counselors through the Personal Counseling Center."
+who = "Current Ferris State University students only"
+how = "Call (231) 591-5968 or email the Personal Counseling Center."
+limits = "Current students only."
+source = "https://www.ferris.edu/student-life/PersonalCounseling/index.htm"
+checked = 2027-01-01
+found_by = "script"

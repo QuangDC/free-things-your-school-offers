@@ -91,3 +91,36 @@ how = "Use your student login to access LinkedIn Learning"
 limits = "Available while you are enrolled."
 source = "https://www.westernsydney.edu.au/orientation/new-student-hub/student-services/it-survival-guide"
 checked = 2026-12-30
+
+[[offers]]
+name = "DataCamp"
+category = "learning"
+summary = "350+ courses in R, Python, SQL, and data science through an Academic Group."
+who = "HDR students enrolled in THRI at Western Sydney University"
+how = "Contact the listed THRI contact to join the Academic Group."
+limits = "HDR students enrolled in THRI only."
+source = "https://www.westernsydney.edu.au/thri/resources/software"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "REDCap"
+category = "software"
+summary = "Web application for building and managing online surveys and research databases."
+who = "Western Sydney University researchers, students, and research collaborators"
+how = "Complete the Western Sydney University Survey Platform Access Request Form."
+limits = "Non-commercial research purposes only; each user must have a separate account."
+source = "https://www.westernsydney.edu.au/thri/resources/software/redcap"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "PrintFree"
+category = "printing"
+summary = "Follow-me print service allowing students to print for free at designated PrintFree printers."
+who = "All Western Sydney University students"
+how = "Use a designated PrintFree printer at WSU Library locations."
+limits = "Designated PrintFree printers across WSU Library locations."
+source = "https://www.westernsydney.edu.au/information-technology-services/printsmart/printfree"
+checked = 2027-01-01
+found_by = "script"

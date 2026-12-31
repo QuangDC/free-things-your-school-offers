@@ -1,15 +1,20 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Central Michigan University
 
-**4 offers** · [School website](https://www.cmich.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/central-michigan-university.toml)
+**6 offers** · [School website](https://www.cmich.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/central-michigan-university.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 1
+## Software and subscriptions · 3
 
-[Adobe Creative Cloud](https://www.cmich.edu/research/cmu-library/spaces/academic-support/adobe-creative-campus)
+[Adobe Creative Cloud](https://www.cmich.edu/research/cmu-library/spaces/academic-support/adobe-creative-campus), [Microsoft Azure Dev Tools for Teaching](https://www.cmich.edu/academics/colleges/college-science-engineering/departments-schools/computer-science/resources/free-and-open-source-software/vmware-and-dreamspark), [VMware](https://www.cmich.edu/academics/colleges/college-science-engineering/departments-schools/computer-science/resources/free-and-open-source-software/vmware-and-dreamspark)
 
 Details for each one are under its field below.
+
+## Computing and IT · 2
+
+- **[Microsoft Azure Dev Tools for Teaching](https://www.cmich.edu/academics/colleges/college-science-engineering/departments-schools/computer-science/resources/free-and-open-source-software/vmware-and-dreamspark)**: Free access to Microsoft Azure Dev Tools for Teaching (formerly DreamSpark) for coursework and faculty-led research. Access must be requested each semester; software must be removed when the course or project ends. Request access through the CS Software Access Portal with course or research details. *For: CMU students (especially Computer Science), faculty, and staff.* Also for: Papers, notes and storage. Checked 2027-01-01 ✅ 🤖
+- **[VMware](https://www.cmich.edu/academics/colleges/college-science-engineering/departments-schools/computer-science/resources/free-and-open-source-software/vmware-and-dreamspark)**: Free access to VMware virtualization software for coursework and faculty-led research through the CS Software Access Portal. Access must be requested each semester; software must be removed when the course or project ends. Fill out the account request form listing the software, course or research project, and faculty member. *For: CMU students (especially Computer Science), faculty, and staff.* Checked 2027-01-01 ✅ 🤖
 
 ## Design, art, film and media · 1
 

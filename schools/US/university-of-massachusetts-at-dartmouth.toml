@@ -23,3 +23,47 @@ limits = "Only open to the UMass Dartmouth community"
 source = "https://www.umassd.edu/cits/training/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Advanced Design System"
+category = "software"
+summary = "Free download of Keysight Advanced Design System (ADS) for UMass Dartmouth ECE students."
+who = "UMass Dartmouth ECE students"
+how = "Request a license via Keysight's student license link using your umassd.edu email, or run from Corsair Desktop/Linux servers."
+limits = "ECE program students."
+source = "https://www.umassd.edu/engineering/ece/resources/software-used-in-our-programs/"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Microsoft Azure Dev Tools for Teaching"
+category = "software"
+summary = "Free Microsoft developer tools including Visual Studio through Microsoft Azure Dev Tools for Teaching."
+who = "UMass Dartmouth students (all majors)"
+how = "Access at https://azureforeducation.microsoft.com/devtools with your UMass Dartmouth account."
+limits = "One product key per product requiring keys; do not share MSDN software."
+source = "https://www.umassd.edu/engineering/ece/resources/software-used-in-our-programs/"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Multisim"
+category = "software"
+summary = "Free download and 1-year personal license of NI Multisim circuit simulation software."
+who = "UMass Dartmouth ECE / CPE / ELE majors"
+how = "Download from NI and contact asmart@umassd.edu for a serial number."
+limits = "ECE/CPE/ELE majors only; limited activations, 1-year license."
+source = "https://www.umassd.edu/engineering/ece/resources/software-used-in-our-programs/"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Microsoft Office 365 (Mac/Windows) on up to 5 devices for UMass Dartmouth students."
+who = "UMass Dartmouth students"
+how = "Register/sign in at https://portal.office.com using your umassd.edu email address."
+limits = "Up to 5 devices."
+source = "https://www.umassd.edu/engineering/ece/resources/software-available-to-students/"
+checked = 2027-01-01
+found_by = "script"

@@ -22,3 +22,14 @@ how = "Order through the university library"
 source = "https://www.w-hs.de/bibliothek/bibliotheksdienste/abschlussarbeit/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Azure Dev Tools for Teaching"
+category = "software"
+summary = "Free Microsoft software licenses for research and teaching through the Azure program."
+who = "Westfälische Hochschule FB Wirtschaft und Informationstechnik students and staff"
+how = "See details on the WHS software wiki."
+limits = "Research and teaching purposes only; listed on FB Wirtschaft und Informationstechnik page."
+source = "https://www.w-hs.de/win/service/softwarelizenzen/"
+checked = 2027-01-01
+found_by = "script"

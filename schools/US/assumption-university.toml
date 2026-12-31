@@ -39,3 +39,25 @@ who = "All students"
 source = "https://www.assumption.edu/people-and-departments/organization-listing/information-technology-media-services"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "MTEL exam prep workshop"
+category = "learning"
+summary = "Workshop preparing graduate students for the MTEL exam."
+who = "School Counseling graduate students at Assumption University"
+how = "Offered through the School Counseling graduate program."
+limits = "Offered every Fall and Spring; program students only."
+source = "https://www.assumption.edu/graduate/school-counseling"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Aaron T. Beck Institute events"
+category = "learning"
+summary = "Events featuring world-renowned CBT practitioners hosted by the Aaron T. Beck Institute for Cognitive Studies."
+who = "Clinical Counseling Psychology graduate students at Assumption University"
+how = "Attend events hosted by the Aaron T. Beck Institute on campus."
+limits = "For students in the Clinical Counseling Psychology program."
+source = "https://www.assumption.edu/graduate/clinical-counseling-psychology"
+checked = 2027-01-01
+found_by = "script"

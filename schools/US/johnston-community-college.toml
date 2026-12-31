@@ -11,3 +11,33 @@ how = "Book a session with a JCC tutor, or use ThinkingStorm online."
 source = "https://www.johnstoncc.edu/student-support/academic-support/library-and-tutoring-services.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Calm Health"
+category = "health"
+summary = "Mindfulness tools, sleep resources, and personalized wellness programs via the Calm Health app."
+who = "Currently enrolled Johnston Community College students"
+how = "Sign in or create an account with JCC student email, enter access code jcc, and verify with student ID."
+source = "https://www.johnstoncc.edu/student-support/non-academic-support/wellness-services.html"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "MYGroup (Student Assistance Program)"
+category = "health"
+summary = "Confidential counseling and support for personal, school, legal, financial, and professional concerns."
+who = "Johnston Community College students"
+how = "Visit mygroup.com > Login > Participants > Sign up using username jccsap and password guest."
+source = "https://www.johnstoncc.edu/student-support/non-academic-support/wellness-services.html"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Office 365 suite including Word, Excel, PowerPoint, and Teams."
+who = "Johnston Community College students with a JCC email"
+how = "Sign in with your JCC email."
+source = "https://www.johnstoncc.edu/student-support/academic-support/jolt.html"
+checked = 2027-01-01
+found_by = "script"

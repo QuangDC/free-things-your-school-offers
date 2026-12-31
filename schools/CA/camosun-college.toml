@@ -42,3 +42,13 @@ limits = "1 TB of storage per user."
 source = "https://camosun.teamdynamix.com/TDClient/67/Portal/KB/ArticleDet?ID=1614"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Microsoft 365 (formerly Office 365) student subscription."
+who = "Camosun College students"
+how = "Log in at office.com; chat with student tech support Mon-Fri 8 am-4 pm for help."
+source = "https://www.camosun.bc.ca/services/its/software-and-other-services"
+checked = 2027-01-01
+found_by = "script"

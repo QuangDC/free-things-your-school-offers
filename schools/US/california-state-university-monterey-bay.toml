@@ -23,3 +23,33 @@ limits = "Only when the health center is closed; medical visits need you to be i
 source = "https://csumb.edu/health/timelycare/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Food pantry (The Hub)"
+category = "food"
+summary = "On-campus hub providing free food, hygiene items, and essential resources."
+who = "CSUMB students"
+how = "Access The Hub through OtterCare on the CSUMB Student Life page."
+source = "https://csumb.edu/studentlife/"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Bike rentals and repairs (Otter Cycle Center)"
+category = "transport"
+summary = "Free bike rentals, bike repairs, and safety resources for CSUMB students."
+who = "CSUMB students"
+how = "Visit the Otter Cycle Center on campus."
+source = "https://csumb.edu/studentlife/"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free, confidential mental health care through the Personal Growth and Counseling Center."
+who = "CSUMB students"
+how = "Explore Counseling and Professional Growth Services via the CSUMB student life page."
+source = "https://csumb.edu/studentlife/"
+checked = 2027-01-01
+found_by = "script"

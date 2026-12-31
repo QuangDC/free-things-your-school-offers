@@ -21,3 +21,23 @@ how = "Download the Office suite through your Webster Microsoft 365 account."
 source = "https://www.webster.edu/online/services-online-learners.php"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "24/7 phone support with a counselor for immediate mental health needs, plus appointments with professional counselors."
+who = "Webster University students"
+how = "Call 314-246-7030 and select Option 1 for 24/7 support, or email to set up an appointment."
+source = "https://www.webster.edu/student-counseling.php"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "TogetherAll"
+category = "health"
+summary = "Anonymous online mental health and well-being platform with self-assessments, creative tools, and self-guided courses."
+who = "All Webster University students"
+how = "Register for an account or log in online."
+source = "https://www.webster.edu/student-counseling.php"
+checked = 2027-01-01
+found_by = "script"

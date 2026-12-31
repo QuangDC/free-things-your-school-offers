@@ -11,3 +11,14 @@ how = "Follow the notice on the diversity office page for where to collect them.
 source = "https://www.diversity.yamagata-u.ac.jp/archives/9543"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Food distribution (食料品支援事業)"
+category = "food"
+summary = "Free distribution of rice, canned goods, pasta, retort curry, and retort rice across four campuses."
+who = "Yamagata University students"
+how = "Offered periodically across Tsuruoka, Yonezawa, Iida, and Kojirakawa campuses."
+limits = "Periodic campaign (e.g. Nov–Dec 2026); limited supply (~4,000 sets in 2026)."
+source = "https://www.yamagata-u.ac.jp/jp/fund/information/2026120801/"
+checked = 2027-01-01
+found_by = "script"

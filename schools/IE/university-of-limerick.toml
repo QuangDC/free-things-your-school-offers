@@ -62,3 +62,14 @@ limits = "Use is subject to the vendor's terms and conditions."
 source = "https://www.ul.ie/itd/student-it-services/software-for-students"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free, confidential mental health counselling and drop-in sessions (50-minute appointments) during normal working hours."
+who = "University of Limerick students"
+how = "Visit during drop-in hours (10-11:40am Mon-Fri in semester, Tue/Thu off semester) or access online via the service page."
+limits = "Open Mon-Fri 9am-5pm; 50-minute sessions."
+source = "https://www.ul.ie/student-affairs/counselling-service"
+checked = 2027-01-01
+found_by = "script"

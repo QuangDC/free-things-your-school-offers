@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Carteret Community College
 
-**5 offers** · [School website](https://carteret.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/carteret-community-college.toml)
+**6 offers** · [School website](https://carteret.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/carteret-community-college.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -12,6 +12,10 @@
 ## Laptops and equipment to borrow · 1
 
 - **[Laptops for students](https://carteret.edu/student-support/)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+
+## Help with classes · 1
+
+- **[Tutoring](https://carteret.edu/student-support/academic-resources/)**: Free in-person and online tutoring services through the Navigation Center. Access in-person or online tutoring through the Navigation Center. *For: Carteret Community College students.* Checked 2027-01-01 ✅ 🤖
 
 ## Food · 1
 

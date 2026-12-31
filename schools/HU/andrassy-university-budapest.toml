@@ -23,3 +23,14 @@ limits = "1x2 hours per week during the semester"
 source = "https://aub.eu/angebote-fuer-studierende/universitaetssport/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Partner university library databases"
+category = "library"
+summary = "Access to databases and e-journals at partner universities such as Central European University Library under cooperation agreements."
+who = "Andrássy University Budapest students"
+how = "For CEU Library, get a written certificate from AUB Library and upload it with a photo before visiting; or visit ELTE University Library."
+limits = "CEU Library charges a 1,000 HUF fee for issuing a reader card and requires an AUB Library certificate in advance."
+source = "https://aub.eu/bibliotheken/universitaetsbibliothek/eressourcen/"
+checked = 2027-01-01
+found_by = "script"

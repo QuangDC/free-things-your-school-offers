@@ -62,3 +62,24 @@ limits = "Can be installed on up to five devices for the whole time you are a st
 source = "https://information-services.ed.ac.uk/help-consultancy/is-skills/programmes-courses-and-toolkits/tailored-courses-and-presentations/making-the-most-of-it"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "SensusAccess"
+category = "software"
+summary = "Accessible document conversion service for University of Edinburgh students and staff."
+who = "University of Edinburgh staff and students"
+how = "Use through the University of Edinburgh SensusAccess page."
+source = "https://information-services.ed.ac.uk/computing/desktop-personal/software/main-software-deals/adobe/accessibility-statements/illustrator"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Azure Dev Tools for Teaching"
+category = "software"
+summary = "Free access to selected Microsoft developer and software products through the Azure Dev Tools portal."
+who = "University of Edinburgh staff and students in all Schools"
+how = "Sign in to the Azure Dev Tools for Teaching portal with your Office 365 login."
+limits = "Teaching and research use only; not for administrative use."
+source = "https://information-services.ed.ac.uk/computing/desktop-personal/software/main-software-deals/microsoft/azure"
+checked = 2027-01-01
+found_by = "script"

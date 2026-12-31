@@ -3,7 +3,7 @@
 
 **Good for:** Editing photos and video, drawing screens, filming, building a portfolio.
 
-328 offers · 272 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+331 offers · 275 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -19,7 +19,7 @@
 - [Lumion Student](https://lumion.com/product/students): Turn 3D building models into images and video. Same tools as Lumion Pro.
 - [Axure RP for students](https://www.axure.com/edu): Make clickable prototypes of apps and websites.
 
-## United States · 196 schools
+## United States · 198 schools
 
 - **Alamo Colleges District**: [3 for Free museum admission](https://www.alamo.edu/3forfree)
 - **Albert Einstein College of Medicine**: [Adobe Creative Cloud](https://it.einsteinmed.edu/about/) 🤖
@@ -82,6 +82,7 @@
 - **Humboldt State University**: [Adobe Creative Cloud](https://hsu-forms.humboldt.edu/software/) 🤖
 - **Hunter College, City University of New York**: [Adobe Express](https://www.hunter.cuny.edu/information-technology/services/software-apps/software-availability/) 🤖
 - **Illinois State University**: [Camera and headphone loans](https://library.illinoisstate.edu/about/) 🤖
+- **Indiana University Bloomington**: [Adobe Creative Cloud](https://uits.iu.edu/get-help/) 🤖
 - **Indiana University Indianapolis**: [IUanyWare and IUware software](https://learning.iu.edu/find-resources/resources_campus.html)
 - **Indiana University of Pennsylvania**: [Camera and equipment loans](https://www.iup.edu/library/departments/access-services/index.html) 🤖
 - **Indiana University Southeast**: [Adobe Creative Cloud](https://uits.iu.edu/getting-started/student-guide/index.html) 🤖
@@ -137,6 +138,7 @@
 - **Quinnipiac University**: [Adobe Express](https://qilt.qu.edu/knowledge-resources-learnings-posts/adobe-express-how-do-i-access-adobe-express) 🤖
 - **Quinsigamond Community College**: [Worcester Art Museum admission](https://www.qcc.edu/news/2026/02/04/free-admission-worcester-art-museum-dont-miss-out)
 - **Reed College**: [Camera and equipment loans](https://library.reed.edu/hours.html) 🤖
+- **Regent University**: [AV equipment loans](https://www.regent.edu/information-technology/media-services/) 🤖
 - **Rochester Institute of Technology**: [Adobe Express](https://www.rit.edu/adobe) 🤖
 - **Rowan University**: [Adobe Express premium](https://irt.rowan.edu/service-catalog/software/downloads/)
 - **Santa Rosa Junior College**: [Adobe Creative Cloud](https://it.santarosa.edu/) 🤖
@@ -301,7 +303,7 @@
 
 - **University of Galway**: [Camera and equipment loans](https://library.universityofgalway.ie/studying/makerspace/) 🤖
 
-## Japan · 17 schools
+## Japan · 18 schools
 
 - **Chukyo University**: [Tokugawa Art Museum (徳川美術館)](https://www.chukyo-u.ac.jp/support/studentlife/a12.html) 🤖
 - **Digital Hollywood University**: [Adobe Creative Cloud](https://www.dhw.ac.jp/life/support/) 🤖
@@ -313,6 +315,7 @@
 - **Nagoya City University**: [Tokugawa Art Museum free entry (徳川美術館)](https://www.nagoya-cu.ac.jp/education/campus-life/museum/) 🤖, [Nagoya City Art Museum free entry (名古屋市美術館)](https://www.nagoya-cu.ac.jp/education/campus-life/museum/) 🤖
 - **Nagoya University**: [Tokugawa Art Museum free entry (徳川美術館)](https://www.nagoya-u.ac.jp/academics/campuslife/membership/index.html) 🤖
 - **Nagoya University of Arts and Sciences**: [Tokugawa Art Museum (徳川美術館)](http://www.nuas.ac.jp/profile/campuslife/membership/index.html) 🤖
+- **Reitaku University**: [Adobe Creative Cloud](https://www.reitaku-u.ac.jp/campuslife/leader-seminar/?grid=sp_mn) 🤖
 - **Sanyo Gakuen University**: [Okayama Prefectural Museum of Art (岡山県立美術館)](https://www.sguc.ac.jp/student/lifesupport/) 🤖
 - **Setouchi Vocational College of Tourism**: [Takamatsu Art Museum (高松市美術館)](https://web.seto.ac.jp/campuslife/campusmembers/) 🤖
 - **Surugadai University**: [Adobe Creative Cloud](https://www.surugadai.ac.jp/student.html) 🤖

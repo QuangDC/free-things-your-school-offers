@@ -52,3 +52,14 @@ who = "Students (listed under Software for Students)"
 source = "https://it.santarosa.edu/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Food pantry"
+category = "food"
+summary = "Fresh produce in the courtyard plus cold and non-perishable food at the Bailey Field Pantry Kiosk."
+who = "SRJC students and staff (produce also open to community)"
+how = "Visit the Bailey Field Pantry Kiosk between Luther Burbank Auditorium and Tauzer Gym (bring reusable bags)."
+limits = "Santa Rosa Campus; excludes closures, breaks, and holidays; typically opens week 2–3 of semester."
+source = "https://resources.santarosa.edu/food-resources"
+checked = 2027-01-01
+found_by = "script"

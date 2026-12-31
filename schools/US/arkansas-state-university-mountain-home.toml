@@ -50,3 +50,14 @@ how = "Visit Integrity First Hall Room 205, Monday to Friday, 8am-5pm"
 source = "https://asumh.edu/student-perks-support/business-boutique/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Printing (50 B/W pages)"
+category = "printing"
+summary = "First 50 black-and-white LaserJet pages free for university-related work at the Norma Wood Library."
+who = "ASUMH library patrons/students"
+how = "Print in the Norma Wood Library (1st floor of Roller Hall) and pick up at the Circulation Desk."
+limits = "University-related work only; $0.10/page after first 50 B/W pages. Color printing is $0.10/page with no free pages."
+source = "https://asumh.edu/library/library-faq/"
+checked = 2027-01-01
+found_by = "script"

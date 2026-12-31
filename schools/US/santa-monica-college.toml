@@ -31,3 +31,14 @@ how = "Ask your faculty member how to access the Azure for Education program thr
 source = "https://www.smc.edu/academics/academic-departments/csis/free-software.php"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Tutoring (Design Technology)"
+category = "learning"
+summary = "In-person and online Zoom tutoring in Design Technology subjects."
+who = "Actively registered SMC students enrolled in a related course"
+how = "Book in-person or online appointments through SMC Corsair Connect; email bus_csis_tc@smc.edu for Zoom help."
+limits = "Must be enrolled in a related SMC course; 30- or 60-minute sessions; Mon–Thu 8:30 a.m.–5 p.m. (Drescher Hall 219)."
+source = "https://www.smc.edu/student-support/academic-support/tutoring-centers/design-technology-tutoring.php"
+checked = 2027-01-01
+found_by = "script"

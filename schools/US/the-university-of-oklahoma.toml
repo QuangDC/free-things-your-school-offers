@@ -11,3 +11,58 @@ how = "Check one out at the Circulation Desk."
 source = "https://libraries.ou.edu"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "TimelyCare"
+category = "health"
+summary = "24/7 virtual health and emotional support app with on-demand medical care, scheduled visits, counseling, and self-help resources."
+who = "All OU students on all campuses (Norman, OUHSC, Tulsa, and Online)"
+how = "Use the TimelyCare Health & Well-being app."
+limits = "No insurance required; brief, solution-focused counseling, not a replacement for ongoing UCC/SCS care."
+source = "https://www.ou.edu/studentlife/campus-activities/winter-resources"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Walmart Shuttles"
+category = "transport"
+summary = "Free campus shuttle service to Walmart with no registration required."
+who = "All OU community members and their guests"
+how = "No registration required; check Campus Shuttles schedule."
+limits = "2026-2027 schedule TBA on the page."
+source = "https://www.ou.edu/studentlife/campus-activities/winter-resources"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "OU athletics tickets"
+category = "culture"
+summary = "Free student admission to home OU Men's and Women's Basketball, Men's Wrestling, and Track and Field events."
+who = "OU students with a valid OU ID"
+how = "Present a valid OU ID at the venue."
+limits = "Valid OU ID required."
+source = "https://www.ou.edu/studentlife/campus-activities/winter-resources"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Sam Noble Museum of Natural History"
+category = "culture"
+summary = "Always-free admission to the Sam Noble Museum of Natural History."
+who = "OU students with an OU ID"
+how = "Show your OU ID at the museum."
+limits = "Closed Mondays and university holidays."
+source = "https://www.ou.edu/studentlife/campus-activities/winter-resources"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "SafeRide"
+category = "transport"
+summary = "Free late-night rides in partnership with Norman On-Demand on Thursday to Saturday nights."
+who = "OU students registered with their official ou.edu email"
+how = "Create an account and register using your official ou.edu email address."
+limits = "Thursday-Saturday, 10:00 PM to 3:00 AM; must register with your ou.edu email address."
+source = "https://www.ou.edu/studentlife/campus-activities/winter-resources"
+checked = 2027-01-01
+found_by = "script"

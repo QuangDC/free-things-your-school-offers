@@ -34,3 +34,25 @@ limits = "Access depends on what is donated."
 source = "https://www.ntcmn.edu/myntc/support-services/ntc-market/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Health care and counselling"
+category = "health"
+summary = "In-person and online health and counseling appointments, plus weekend and evening availability via Mantra Health."
+who = "All enrolled Northwest Technical College students"
+how = "Call (218) 755-2053 or schedule online; visit Room 311."
+limits = "On-campus hours: Thu 9 a.m.–12 p.m.; nurse practitioner Wed 8:30 a.m.–12 p.m.; social worker Wed 12:30–4:30 p.m."
+source = "https://www.ntcmn.edu/myntc/campus-life/health-and-wellness/"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Tutor.com"
+category = "learning"
+summary = "Online tutoring service accessible through D2L."
+who = "Northwest Technical College students"
+how = "Access in D2L under resources."
+limits = "15 hours of free online tutoring."
+source = "https://www.ntcmn.edu/student-success/"
+checked = 2027-01-01
+found_by = "script"

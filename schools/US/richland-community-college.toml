@@ -51,3 +51,25 @@ limits = "Six scheduled counselling visits per year."
 source = "https://www.richland.edu/student-resources/mental-health-services/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Full Microsoft Office suite (Word, Excel, PowerPoint, Access) available free to current Richland Community College students."
+who = "Current Richland Community College students"
+how = "Log in at https://office.com with your student account."
+limits = "Access ends once you are no longer a Richland student."
+source = "https://www.richland.edu/student-support/tech-support/teaching-and-learning-center-student-resources/"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Printing"
+category = "printing"
+summary = "Free printing in the Richland Community College Library for currently enrolled students."
+who = "Currently enrolled Richland Community College students"
+how = "Print at the Richland Community College Library."
+limits = "Community patrons pay 10 cents per page."
+source = "https://www.richland.edu/student-resources/library/"
+checked = 2027-01-01
+found_by = "script"

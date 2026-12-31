@@ -12,3 +12,13 @@ limits = "Access may depend on academy IP address"
 source = "https://gnesin-academy.ru/sveden/struct/library/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "E-MUSICA (ЭБС «E-MUSICA»)"
+category = "library"
+summary = "Free access to the E-MUSICA electronic library system through the Gnesin Academy library."
+who = "Gnesin Russian Academy of Music students"
+how = "Request free access at the library individual circulation desk (ul. Povarskaya, 30-36, bldg. 1, floor 1, room 4)."
+source = "https://gnesin-academy.ru/sveden/struct/library/services/"
+checked = 2027-01-01
+found_by = "script"

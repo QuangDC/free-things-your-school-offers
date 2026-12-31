@@ -30,3 +30,13 @@ how = "Ask at the library Circulation Desk, 724-357-2340."
 source = "https://www.iup.edu/library/departments/access-services/index.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Read&Write"
+category = "software"
+summary = "Literacy-support software by Everway with text-to-speech, OCR scanning, dictation, word prediction, and talking dictionaries."
+who = "All active IUP students, faculty, and staff"
+how = "Follow the installation instructions on the Disability Access and Advising Read&Write page."
+source = "https://www.iup.edu/disabilitysupport/resources-students/read-write-literacy-software.html"
+checked = 2027-01-01
+found_by = "script"

@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Czechia
 
-**19 offers · 10 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**20 offers · 10 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
@@ -11,7 +11,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[Janáček Academy of Music and Performing Arts](CZ/janacek-academy-of-music-and-performing-arts.md)** · 1 offer
 - **[Technical University of Liberec](CZ/technical-university-of-liberec.md)** · 3 offers, 3 software and subscriptions
 - **[University of Hradec Králové](CZ/university-of-hradec-kralove.md)** · 1 offer, 1 software and subscriptions
-- **[University of New York in Prague](CZ/university-of-new-york-in-prague.md)** · 2 offers, 1 software and subscriptions
+- **[University of New York in Prague](CZ/university-of-new-york-in-prague.md)** · 3 offers, 1 software and subscriptions
 - **[University of Ostrava](CZ/university-of-ostrava.md)** · 1 offer
 - **[University of South Bohemia](CZ/university-of-south-bohemia.md)** · 1 offer, 1 software and subscriptions
 - **[Škoda Auto University](CZ/skoda-auto-university.md)** · 2 offers

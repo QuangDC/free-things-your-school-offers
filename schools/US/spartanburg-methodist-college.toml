@@ -19,3 +19,23 @@ who = "Students."
 source = "https://www.smcsc.edu/admissions/school-counselors/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Printing"
+category = "printing"
+summary = "Free on-campus printing from computer labs (Walker Building and Burgess Library) or personal devices."
+who = "Spartanburg Methodist College students"
+how = "Print from Walker Building/Burgess Library labs or personal devices following the SMC printing guide."
+source = "https://www.smcsc.edu/resources/it-student-info/"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "AcademicLiveCare"
+category = "health"
+summary = "Free 24/7 telehealth services including online doctor appointments, counseling, and psychiatric care."
+who = "Spartanburg Methodist College students"
+how = "Click the AcademicLiveCare card in mySMC to sign up or log in."
+source = "https://www.smcsc.edu/student-experience/experience-wellness/"
+checked = 2027-01-01
+found_by = "script"

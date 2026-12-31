@@ -12,3 +12,13 @@ limits = "First come, first served; must be returned at the end of the semester.
 source = "https://www.bishop.edu/student-services/information-technology-department/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Uwill teletherapy"
+category = "health"
+summary = "Free immediate access to a therapist through Uwill."
+who = "Bishop State Community College students"
+how = "Call (833) 646-1526."
+source = "https://www.bishop.edu/academics/transfer-career-counseling/"
+checked = 2027-01-01
+found_by = "script"

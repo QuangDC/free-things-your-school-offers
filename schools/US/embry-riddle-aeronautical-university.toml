@@ -42,3 +42,14 @@ how = "Use the TELUS Health app."
 source = "https://erau.edu/hub-spoke/stories/resources-available-to-embry-riddle-students"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free, confidential short-term individual and couples counseling, crisis support, and referrals at the Daytona Beach campus."
+who = "Students currently attending classes at Daytona Beach Campus"
+how = "Call 386-226-6035 or visit the Wellness Center Complex, Building 502 (Mon-Fri 8 a.m.-5 p.m.)."
+limits = "Daytona Beach Campus only; for couples counseling both must be current students. 24-hour cancellation notice requested."
+source = "https://erau.edu/student-experience/campus-community/health-and-wellness/counseling"
+checked = 2027-01-01
+found_by = "script"

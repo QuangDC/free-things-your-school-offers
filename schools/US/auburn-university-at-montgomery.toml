@@ -31,3 +31,14 @@ who = "Currently enrolled AUM students"
 source = "https://askus.library.aum.edu/Bb_ITS/faq/202858"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential individual and group counseling, assessments, and crisis intervention from licensed and graduate-level counselors."
+who = "Currently enrolled AUM students"
+how = "Submit the appointment request form on the Counseling & Health Promotion Services page."
+limits = "In-person only at this time; generally 8-10 individual sessions (~50 min every 1-2 weeks); off-campus referrals at student cost."
+source = "https://www.aum.edu/student-affairs/counseling-and-mental-health-services/"
+checked = 2027-01-01
+found_by = "script"

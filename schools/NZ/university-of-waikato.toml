@@ -32,3 +32,25 @@ limits = "About 500 pages a year; you must be fully enrolled"
 source = "https://www.waikato.ac.nz/students/support-services/student-ict/printing/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Student Health Service (free nurse & sexual health)"
+category = "health"
+summary = "Free nurse consultations, under-25 sexual health/contraception visits, and 14-day GP/ACC follow-ups at Student Health Service."
+who = "Registered domestic University of Waikato students (sexual health free under 25)"
+how = "Call (07) 838 4037 or book online via the Student Health patient portal."
+limits = "Registered domestic students only; initial GP, ACC, and medical-certificate nurse visits cost $10; non-registered and international students pay fees."
+source = "https://www.waikato.ac.nz/students/health-wellbeing/student-health/general-practice-clinic/student-health-service-fees/"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Māori and Pacific cultural support (Rongoā Māori)"
+category = "health"
+summary = "Free cultural health support delivered through Rongoā Māori by Kaupapa Māori hauora providers."
+who = "Māori and Pacific students at the University of Waikato"
+how = "Access through the University of Waikato Student Health Service."
+limits = "For Māori and Pacific students."
+source = "https://www.waikato.ac.nz/students/health-wellbeing/student-health/"
+checked = 2027-01-01
+found_by = "script"

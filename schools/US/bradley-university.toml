@@ -28,3 +28,35 @@ who = "Students and staff."
 source = "https://www.bradley.edu/about/admin-offices/information-technology/it-service-desk/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Period products"
+category = "health"
+summary = "Free period products available from dispensers across campus buildings including the Student Center, Markin Recreation Center, and Library."
+who = "Bradley University students"
+how = "Use dispensers in Westlake Hall, Bradley Hall, BECC, Michel Student Center, Markin Recreation Center, or the Library."
+source = "https://www.bradley.edu/campus/health-wellness/"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Condoms"
+category = "health"
+summary = "Free latex condoms (single or bulk pack with lubricant) available at residence hall desks, Markin Recreation Center, and Bradley HEAT."
+who = "All Bradley University students"
+how = "Pick up at residence hall front desks, Markin Recreation Center restrooms, or Bradley HEAT office 323 in Sisson Hall (bulk pack)."
+limits = "Latex options only at this time."
+source = "https://www.bradley.edu/campus/health-wellness/"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "5G iPad and unlimited data plan"
+category = "hardware"
+summary = "5G-enabled Apple iPad with keyboard case, charger, and unlimited T-Mobile data plan for the duration of study."
+who = "Bradley University students, faculty, and staff"
+how = "Provided through Bradley University's Digitally Connected Campus initiative."
+limits = "For use during your time at Bradley (including breaks)."
+source = "https://www.bradley.edu/about/admin-offices/information-technology/digitally-connected-campus/"
+checked = 2027-01-01
+found_by = "script"

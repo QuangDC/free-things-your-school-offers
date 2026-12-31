@@ -52,3 +52,36 @@ how = "Email Student Accessibility Services to set up access"
 source = "https://www.hawkeyecollege.edu/students/support/accessibility-services/apps"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Bike share"
+category = "transport"
+summary = "Free bike loans for up to seven days with a lock key and helmet from the Student Activities Desk."
+who = "Hawkeye Community College students"
+how = "Stop by the Student Activities Desk in the Brock Student Center; complete a waiver on first loan."
+limits = "Up to seven days per loan."
+source = "https://www.hawkeyecollege.edu/students/activities/recreation-fitness"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Campus gym (HESC)"
+category = "other"
+summary = "Free access to the Health Education & Services Center with indoor track, weight room, courts, group fitness classes, and intramurals."
+who = "Hawkeye Community College students"
+how = "Attend at the Health Education & Services Center (HESC); sign up for intramurals online."
+limits = "Fitness classes need at least 3 people from week 4 (WellBeats used if 1-2). Locker rental is $25/semester."
+source = "https://www.hawkeyecollege.edu/students/activities/recreation-fitness"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Health care and counselling"
+category = "health"
+summary = "Free medical care (physicals, minor illness/injury, STI testing/treatment, condoms) and mental health counseling at the Student Health Clinic."
+who = "Actively enrolled Hawkeye Community College students"
+how = "Make an appointment (preferred) or walk in as schedule allows at the Student Health Clinic."
+limits = "Off-campus urgent care and walk-in clinics are not free. Included as a benefit in tuition."
+source = "https://www.hawkeyecollege.edu/students/health-safety/student-health-clinic/"
+checked = 2027-01-01
+found_by = "script"

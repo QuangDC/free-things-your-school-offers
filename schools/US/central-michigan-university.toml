@@ -42,3 +42,25 @@ how = "Call the Counseling Center at 989-774-3381 (press 3 after hours)."
 source = "https://www.cmich.edu/student-life/student-resources"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "VMware"
+category = "software"
+summary = "Free access to VMware virtualization software for coursework and faculty-led research through the CS Software Access Portal."
+who = "CMU students (especially Computer Science), faculty, and staff"
+how = "Fill out the account request form listing the software, course or research project, and faculty member."
+limits = "Access must be requested each semester; software must be removed when the course or project ends."
+source = "https://www.cmich.edu/academics/colleges/college-science-engineering/departments-schools/computer-science/resources/free-and-open-source-software/vmware-and-dreamspark"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Microsoft Azure Dev Tools for Teaching"
+category = "software"
+summary = "Free access to Microsoft Azure Dev Tools for Teaching (formerly DreamSpark) for coursework and faculty-led research."
+who = "CMU students (especially Computer Science), faculty, and staff"
+how = "Request access through the CS Software Access Portal with course or research details."
+limits = "Access must be requested each semester; software must be removed when the course or project ends."
+source = "https://www.cmich.edu/academics/colleges/college-science-engineering/departments-schools/computer-science/resources/free-and-open-source-software/vmware-and-dreamspark"
+checked = 2027-01-01
+found_by = "script"

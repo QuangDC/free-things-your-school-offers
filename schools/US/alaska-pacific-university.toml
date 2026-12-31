@@ -11,3 +11,13 @@ how = "Go to the Effective Communication Center, run by the APU writing program"
 source = "https://www.alaskapacific.edu/student-life/student-services/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Campus gym (Moseley Sports Center)"
+category = "health"
+summary = "Individual recreation passes for the Moseley Sports Center, including swimming, fitness, pickleball, and basketball."
+who = "Alaska Pacific University students, staff, and faculty"
+limits = "Individual pass only; family passes are discounted."
+source = "https://www.alaskapacific.edu/student-life/recreation-and-fitness-centers/moseley-sports-center/"
+checked = 2027-01-01
+found_by = "script"

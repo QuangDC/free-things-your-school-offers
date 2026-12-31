@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Austria
 
-**36 offers · 14 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**37 offers · 14 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
@@ -17,5 +17,5 @@ Press a school to see what it offers, sorted by field of study.
 - **[University of Art and Design Linz](AT/university-of-art-and-design-linz.md)** · 6 offers, 6 software and subscriptions
 - **[University of Graz](AT/university-of-graz.md)** · 6 offers, 6 software and subscriptions
 - **[Universität für Musik und darstellende Kunst Graz](AT/universitat-fur-musik-und-darstellende-kunst-graz.md)** · 3 offers
-- **[Universität für Weiterbildung Krems](AT/universitat-fur-weiterbildung-krems.md)** · 2 offers, 2 software and subscriptions
+- **[Universität für Weiterbildung Krems](AT/universitat-fur-weiterbildung-krems.md)** · 3 offers, 2 software and subscriptions
 - **[Webster Vienna Private University](AT/webster-vienna-private-university.md)** · 1 offer

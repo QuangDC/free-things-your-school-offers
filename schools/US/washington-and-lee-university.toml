@@ -54,3 +54,13 @@ limits = "Installs allowed on university or personally owned computers"
 source = "https://www.wlu.edu/information-technology-services/services/research-computing/matlab-and-simulink"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Peer tutoring by upper-division students for course content in most lower-level courses."
+who = "Washington and Lee University students"
+limits = "Covers most lower-level courses."
+source = "https://www.wlu.edu/campus-life/student-services-and-support/academic-support"
+checked = 2027-01-01
+found_by = "script"

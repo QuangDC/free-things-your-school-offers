@@ -1,13 +1,13 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Carnegie Mellon University
 
-**5 offers** · [School website](https://www.cmu.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/carnegie-mellon-university.toml)
+**7 offers** · [School website](https://www.cmu.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/carnegie-mellon-university.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 3
+## Software and subscriptions · 4
 
-[Adobe Express (web version)](https://www.cmu.edu/computing/software/titles/adobe-express/index.html), [Microsoft applications (campus license)](https://www.cmu.edu/computing/software/titles/microsoft-office/index.html), [Microsoft Azure Dev Tools for Teaching](https://www.cmu.edu/computing/software/titles/microsoft-office/index.html)
+[Adobe Express (web version)](https://www.cmu.edu/computing/software/titles/adobe-express/index.html), [LinkedIn Learning](https://www.cmu.edu/computing/start/students.html), [Microsoft applications (campus license)](https://www.cmu.edu/computing/software/titles/microsoft-office/index.html), [Microsoft Azure Dev Tools for Teaching](https://www.cmu.edu/computing/software/titles/microsoft-office/index.html)
 
 Details for each one are under its field below.
 
@@ -23,6 +23,10 @@ Details for each one are under its field below.
 
 - **[Technology lending (iPads, calculators and more)](https://www.library.cmu.edu/)**: Borrow iPads, calculators, charging cables, headphones, DVD drives, music foot pedals and more. Borrow through CMU Libraries' Technology Lending. *For: Students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
 
+## Business, economics and marketing · 1
+
+- **[LinkedIn Learning](https://www.cmu.edu/computing/start/students.html)**: Online platform with thousands of short training videos on programming, strategic thinking, and other skills. Access through the CMU computing portal or software catalog. *For: Carnegie Mellon University students.* Also for: Help with classes, Finding a job. Checked 2027-01-01 ✅ 🤖
+
 ## Papers, notes and storage · 1
 
 - **[Microsoft applications (campus license)](https://www.cmu.edu/computing/software/titles/microsoft-office/index.html)**: CMU campus license gives students access to many Microsoft applications through the Microsoft Office Portal. Sign in to the Microsoft Office Portal with your CMU account. *For: Students, faculty and staff of Carnegie Mellon University.* Checked 2026-12-31 ✅ 🤖
@@ -30,3 +34,7 @@ Details for each one are under its field below.
 ## Food · 1
 
 - **[Food pantry](https://www.cmu.edu/student-affairs/resources/cmu-pantry/index.html)**: Groceries from the school's food pantry. One visit a week; walk-ins only at certain times. Complete the Pantry Registration and Shopping Form, book a time and bring your CMU ID to Residence on Fifth. *For: All CMU undergraduate and graduate students.* Checked 2026-12-30 ✅ 🤖
+
+## Museums, films, sport and fun · 1
+
+- **[CMU Arts Pass](https://www.cmu.edu/campus-life/living-in-pittsburgh)**: Free admission to Pittsburgh museums and attractions including the Andy Warhol Museum, Carnegie Museum of Art, and Carnegie Museum of Natural History. Show your CMU student ID at participating museums and attractions. *For: Carnegie Mellon University students with a student ID.* Checked 2027-01-01 ✅ 🤖

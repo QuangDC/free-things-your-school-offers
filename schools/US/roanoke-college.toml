@@ -10,3 +10,14 @@ who = "Students."
 source = "https://www.roanoke.edu/inside/it/laptops"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Qualtrics"
+category = "software"
+summary = "Free Qualtrics survey software account for college-related research and activities."
+who = "Current Roanoke College students, faculty, and staff"
+how = "Sign up via the Roanoke College Qualtrics setup page and agree to the Terms of Use."
+limits = "College-related use only; no personal/company use. Must use Roanoke email; archive data before account expires."
+source = "https://www.roanoke.edu/inside/qualtrics_software"
+checked = 2027-01-01
+found_by = "script"

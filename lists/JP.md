@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Japan
 
-**305 offers · 200 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**313 offers · 200 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
@@ -89,7 +89,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[Kyoto Prefectural University](JP/kyoto-prefectural-university.md)** · 1 offer
 - **[Kyoto Prefectural University of Medicine](JP/kyoto-prefectural-university-of-medicine.md)** · 1 offer
 - **[Kyoto Saga University of Arts](JP/kyoto-saga-university-of-arts.md)** · 1 offer
-- **[Kyoto Seika University](JP/kyoto-seika-university.md)** · 1 offer, 1 software and subscriptions
+- **[Kyoto Seika University](JP/kyoto-seika-university.md)** · 3 offers, 2 software and subscriptions
 - **[Kyoto University of Advanced Science](JP/kyoto-university-of-advanced-science.md)** · 2 offers, 1 software and subscriptions
 - **[Kyoto University of Foreign Studies](JP/kyoto-university-of-foreign-studies.md)** · 2 offers
 - **[Kyushu Dental University](JP/kyushu-dental-university.md)** · 1 offer
@@ -139,7 +139,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[Otsuma Women's University](JP/otsuma-women-s-university.md)** · 1 offer, 1 software and subscriptions
 - **[Professional College of Arts and Tourism](JP/professional-college-of-arts-and-tourism.md)** · 1 offer
 - **[Professional University of Information and Management for Innovation](JP/professional-university-of-information-and-management-for-innovation.md)** · 1 offer
-- **[Reitaku University](JP/reitaku-university.md)** · 1 offer
+- **[Reitaku University](JP/reitaku-university.md)** · 6 offers, 4 software and subscriptions
 - **[Saga University](JP/saga-university.md)** · 5 offers, 5 software and subscriptions
 - **[Saitama Prefectural University](JP/saitama-prefectural-university.md)** · 1 offer, 1 software and subscriptions
 - **[Saku University](JP/saku-university.md)** · 1 offer
@@ -196,7 +196,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[Urawa University](JP/urawa-university.md)** · 1 offer
 - **[Wako University](JP/wako-university.md)** · 3 offers, 2 software and subscriptions
 - **[Yamagata Prefectural Yonezawa University of Nutrition Sciences](JP/yamagata-prefectural-yonezawa-university-of-nutrition-sciences.md)** · 1 offer
-- **[Yamagata University](JP/yamagata-university.md)** · 1 offer
+- **[Yamagata University](JP/yamagata-university.md)** · 2 offers
 - **[Yamanashi Eiwa College](JP/yamanashi-eiwa-college.md)** · 2 offers
 - **[Yamanashi Gakuin University](JP/yamanashi-gakuin-university.md)** · 1 offer, 1 software and subscriptions
 - **[Yamanashi University](JP/yamanashi-university.md)** · 1 offer, 1 software and subscriptions

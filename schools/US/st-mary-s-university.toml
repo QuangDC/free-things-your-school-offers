@@ -11,3 +11,13 @@ how = "Drop in, or email the Rattler Success Center for an appointment (Blume Li
 source = "https://www.stmarytx.edu/academics/resources/rattler-success/writing-tutoring/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Uwill"
+category = "health"
+summary = "On-demand virtual wellness programming (mindfulness, meditation, yoga) and 24/7 crisis support via Uwill."
+who = "St. Mary's University students"
+how = "Create a new student profile on Uwill using your student email."
+source = "https://www.stmarytx.edu/campuslife/student-services/student-counseling/"
+checked = 2027-01-01
+found_by = "script"

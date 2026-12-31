@@ -3,13 +3,13 @@
 
 **Good for:** Following markets and companies, learning job skills. For Excel and PowerPoint, see Papers, notes and storage.
 
-280 offers · 255 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+284 offers · 259 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
 - [JMP Student Edition](https://www.jmp.com/en/academic/jmp-student-edition): Menu-driven statistics and data visualization software for Windows and macOS.
 
-## United States · 186 schools
+## United States · 190 schools
 
 - **Adelphi University**: [Wall Street Journal](https://www.adelphi.edu/library-services/) 🤖, [LinkedIn Learning video courses](https://www.adelphi.edu/it-services/linkedin-learning/) 🤖
 - **Angelo State University**: [Coursera](https://www.angelo.edu/academics/coursera.php) 🤖
@@ -34,6 +34,7 @@
 - **California State University Channel Islands**: [LinkedIn Learning](https://www.csuci.edu/office-departments/its/newtoci/) 🤖
 - **California State University, Long Beach**: [LinkedIn Learning](https://www.csulb.edu/academic-technology-services/academic-technology-resources-for-students), [Qualtrics](https://www.csulb.edu/academic-technology-services/campus-software/qualtrics-surveys) 🤖
 - **California State University, San Marcos**: [Coursera](https://www.csusm.edu/coba/employers/students/coursera_access.html) 🤖
+- **Carnegie Mellon University**: [LinkedIn Learning](https://www.cmu.edu/computing/start/students.html) 🤖
 - **Carthage College**: [LinkedIn Learning](https://www.carthage.edu/academics/library/computer-technology-services/student-software/) 🤖
 - **Centre College**: [LinkedIn Learning](https://careers.centre.edu/resources/linkedin-learning/) 🤖
 - **Cerro Coso Community College**: [LinkedIn Learning](https://www.cerrocoso.edu/services-and-resources/career-center/linkedin-learning-for-students.html) 🤖
@@ -89,11 +90,13 @@
 - **Maryville University**: [LinkedIn Learning for online undergraduates](https://online.maryville.edu/?p=36191) 🤖
 - **Massachusetts College of Art and Design**: [LinkedIn Learning](https://massart.edu/academics/technology/services/) 🤖
 - **Massachusetts Institute of Technology**: [Wall Street Journal digital subscription](https://libguides.mit.edu/news/wsj)
+- **Metropolitan State College of Denver**: [LinkedIn Learning](https://www.msudenver.edu/university-wide-free-resources/) 🤖
 - **Minnesota State University, Mankato**: [LinkedIn Learning](https://services.mnsu.edu/TDClient/30/Portal/KB/Article/1128/Getting-Started-with-Technology-for-Students-Tech-Guide)
 - **Mississippi State University**: [LinkedIn Learning](https://www.linkedinlearning.msstate.edu/) 🤖
 - **Missouri State University**: [LinkedIn Learning](https://www.missouristate.edu/Human/linkedin-learning.htm)
 - **Modesto Junior College**: [The Wall Street Journal](https://libguides.mjc.edu/newspapersfree) 🤖
 - **Montgomery College**: [LinkedIn Learning](https://info.montgomerycollege.edu/offices/information-technology/training/linkedin_learning.html) 🤖
+- **Mount Saint Mary College**: [The Wall Street Journal](https://www.msmc.edu/library/find-information/digital-news-subscriptions/) 🤖
 - **New Mexico State University**: [LinkedIn Learning](https://li.nmsu.edu/) 🤖
 - **New York Institute of Technology**: [LinkedIn Learning](https://www.nyit.edu/about/offices/academic-affairs/forms-and-resources/linkedin-learning/) 🤖
 - **New York Medical College**: [Wall Street Journal](https://ask.library.nymc.edu/faq/377632) 🤖
@@ -114,6 +117,7 @@
 - **Quincy College**: [Wall Street Journal](https://quincycollege.edu/student-services/student-life/) 🤖
 - **Quinnipiac University**: [Coursera](https://qilt.qu.edu/technology/explore/coursera) 🤖
 - **Rider University**: [LinkedIn Learning](https://guides.rider.edu/c.php?g=530239&p=6560788) 🤖
+- **Roanoke College**: [Qualtrics](https://www.roanoke.edu/inside/qualtrics_software) 🤖
 - **Robert Morris University**: [LinkedIn Learning](https://careercenter.rmu.edu/) 🤖
 - **Rochester Institute of Technology**: [LinkedIn Learning](https://infoguides.rit.edu/linkedinlearning), [JMP](https://www.rit.edu/its/software-personal-computers) 🤖
 - **Rockingham Community College**: [LinkedIn Learning](https://rockinghamcc.edu/student-services/eagle-assist/) 🤖

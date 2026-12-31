@@ -12,3 +12,12 @@ limits = "Campus email does not work in the Office desktop app. OneDrive storage
 source = "https://linc.xmu.edu.my/microsoft365/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential individual and group counselling with licensed counsellors for personal or emotional concerns."
+who = "Xiamen University Malaysia students"
+source = "https://www.xmu.edu.my/campus-life/counseling-centre"
+checked = 2027-01-01
+found_by = "script"

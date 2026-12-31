@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Regent University
 
-**5 offers** · [School website](https://www.regent.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/regent-university.toml)
+**6 offers** · [School website](https://www.regent.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/regent-university.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -10,6 +10,10 @@
 [Google Workspace](https://www.regent.edu/information-technology/), [Microsoft 365](https://www.regent.edu/information-technology/)
 
 Details for each one are under its field below.
+
+## Design, art, film and media · 1
+
+- **[AV equipment loans](https://www.regent.edu/information-technology/media-services/)**: Borrow projectors, cameras, and portable speakers with microphones from Media Services. A fee is charged for damaged equipment. Email avmedia@regent.edu to check out equipment. *For: Regent University community.* Also for: Laptops and equipment to borrow. Checked 2027-01-01 ✅ 🤖
 
 ## Papers, notes and storage · 1
 

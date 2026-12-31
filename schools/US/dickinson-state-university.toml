@@ -23,3 +23,14 @@ limits = "Up to 5 computers and 5 mobile devices; connect every 30 days. Access 
 source = "https://dickinsonstate.edu/academics/academic-resources/its/index.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Group fitness classes"
+category = "other"
+summary = "Free group exercise classes offered each semester through the Dickinson State University Wellness Program."
+who = "DSU students, staff, and faculty"
+how = "Check the DSU calendar for the semester schedule; no pre-registration required."
+limits = "Schedule changes each semester."
+source = "https://dickinsonstate.edu/student-life/health-and-wellness/index.html"
+checked = 2027-01-01
+found_by = "script"

@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Russia
 
-**89 offers · 63 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**90 offers · 63 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
@@ -14,7 +14,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[Chelyabinsk State University](RU/chelyabinsk-state-university.md)** · 1 offer
 - **[Dobrolyubov Linguistics University of Nizhny Novgorod](RU/dobrolyubov-linguistics-university-of-nizhny-novgorod.md)** · 1 offer
 - **[Don State Technical University](RU/don-state-technical-university.md)** · 1 offer, 1 software and subscriptions
-- **[Gnesin Russian Academy of Music](RU/gnesin-russian-academy-of-music.md)** · 1 offer
+- **[Gnesin Russian Academy of Music](RU/gnesin-russian-academy-of-music.md)** · 2 offers
 - **[Immanuel Kant Baltic Federal University](RU/immanuel-kant-baltic-federal-university.md)** · 1 offer
 - **[Innopolis University](RU/innopolis-university.md)** · 1 offer
 - **[Irkutsk National Research Technical University](RU/irkutsk-national-research-technical-university.md)** · 1 offer, 1 software and subscriptions

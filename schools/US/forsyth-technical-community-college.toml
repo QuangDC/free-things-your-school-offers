@@ -19,3 +19,14 @@ who = "Students."
 source = "https://www.forsythtech.edu/students/student-life/student-resources/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Printing (impresión gratuita)"
+category = "printing"
+summary = "Free black-and-white printing service available in the library."
+who = "Forsyth Tech library users and students"
+how = "Use the printer in the library."
+limits = "Black and white only; free for the time being; single shared printer so users are asked to be considerate."
+source = "https://www.forsythtech.edu/es/library/"
+checked = 2027-01-01
+found_by = "script"

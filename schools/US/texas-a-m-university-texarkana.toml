@@ -32,3 +32,14 @@ limits = "Two weeks, no renewal; $5 a day if overdue."
 source = "https://libanswers.tamut.edu/faq/50586"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Office 365 Education with Word, Excel, PowerPoint, OneNote, Forms, Planner, Sway, and OneDrive on up to 5 PCs/Macs plus mobile devices."
+who = "Students enrolled at Texas A&M University-Texarkana"
+how = "Sign in to office.com using eagleID@tamut.edu and your eagleID password."
+limits = "Up to 5 PCs or Macs plus mobile devices."
+source = "https://tamut.edu/information-technology/eagle-tech.html"
+checked = 2027-01-01
+found_by = "script"

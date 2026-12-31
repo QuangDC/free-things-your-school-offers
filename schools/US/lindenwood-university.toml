@@ -30,3 +30,13 @@ who = "Students and staff."
 source = "https://www.lindenwood.edu/information-technology/it-applications/linkedin-learning/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Kurzweil 3000"
+category = "software"
+summary = "Assistive literacy and study software with notetaking, annotating, brainstorming, and speech-to-text."
+who = "All Lindenwood University students, faculty, and staff"
+how = "Log in using Microsoft Single Sign-On."
+source = "https://www.lindenwood.edu/academics/support-resources/student-academic-and-support-services/"
+checked = 2027-01-01
+found_by = "script"

@@ -30,3 +30,14 @@ how = "Contact the IT Service Desk to check out a loaner laptop."
 source = "https://www.wpi.edu/library/use-library-spaces"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Campus movie streaming"
+category = "culture"
+summary = "Complimentary access to movie streaming services for students living in residence halls."
+who = "WPI residential students"
+how = "Access through the Housing & Residential Experience Center."
+limits = "Listed as a residence hall feature."
+source = "https://www.wpi.edu/student-experience/housing-dining"
+checked = 2027-01-01
+found_by = "script"

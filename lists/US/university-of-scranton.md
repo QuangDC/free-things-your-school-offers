@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # University of Scranton
 
-**3 offers** · [School website](https://www.scranton.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/university-of-scranton.toml)
+**4 offers** · [School website](https://www.scranton.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/university-of-scranton.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -22,3 +22,7 @@ Details for each one are under its field below.
 ## Getting around · 1
 
 - **[Bus, shuttle or transit rides](https://www.scranton.edu/about/community-relations/transportation.shtml)**: Rides on a campus shuttle or local public transport. COLTS buses run Monday to Saturday only. Show your Royal Card when boarding COLTS buses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+
+## Finding a job · 1
+
+- **[Career closet (Royal Threads)](https://www.scranton.edu/studentlife/studentaffairs/careers/index.shtml)**: Free business professional and business casual clothing that students can keep for career fairs, interviews, and networking. Select one complete outfit or one or two individual items. Make an appointment through Handshake or call the Center for Career Development at 570-941-7640. *For: All University of Scranton students.* Checked 2027-01-01 ✅ 🤖

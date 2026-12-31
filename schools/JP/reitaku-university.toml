@@ -12,3 +12,49 @@ limits = "Usually about 30 to 50 minutes per session; serious crisis cases may b
 source = "https://www.reitaku-u.ac.jp/campuslife/support/counselling/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Printing (1,000 sheets/yr, プリントアウト無料)"
+category = "printing"
+summary = "Free campus printing allowance of 1,000 sheets per student per year, in black-and-white or color."
+who = "Reitaku University students"
+limits = "1,000 sheets per student per year; both monochrome and color allowed."
+source = "https://www.reitaku-u.ac.jp/campuslife/leader-seminar/?grid=sp_mn"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Adobe Creative Cloud"
+category = "software"
+summary = "Professional creative software suite provided free of charge for students."
+who = "Reitaku University students"
+source = "https://www.reitaku-u.ac.jp/campuslife/leader-seminar/?grid=sp_mn"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Stata"
+category = "software"
+summary = "Statistical analysis software provided free of charge for students."
+who = "Reitaku University students"
+source = "https://www.reitaku-u.ac.jp/campuslife/leader-seminar/?grid=sp_mn"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "MATLAB"
+category = "software"
+summary = "MATLAB Campus-Wide License for scientific and technical computing, free for students."
+who = "Reitaku University students"
+source = "https://www.reitaku-u.ac.jp/campuslife/leader-seminar/?grid=sp_mn"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "SOLIDWORKS"
+category = "software"
+summary = "3D CAD design software provided free of charge for students."
+who = "Reitaku University students"
+source = "https://www.reitaku-u.ac.jp/campuslife/leader-seminar/?grid=sp_mn"
+checked = 2027-01-01
+found_by = "script"

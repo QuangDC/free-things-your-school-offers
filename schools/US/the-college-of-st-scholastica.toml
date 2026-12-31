@@ -32,3 +32,14 @@ limits = "OneDrive storage is heavily capped and not supported by campus IT."
 source = "https://www.css.edu/it"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "TRIO Student Support Services"
+category = "learning"
+summary = "Support covering academic support, career guidance, personal development, and financial literacy."
+who = "U.S. citizen CSS students with academic need who are first-gen, low-income, or have a disability"
+how = "Email sss@css.edu or call 218-723-6594."
+limits = "U.S. citizens with academic need who are first-generation, meet income guidelines, or have a documented disability; 2-step online application."
+source = "https://www.css.edu/campus-life/student-services/trio/"
+checked = 2027-01-01
+found_by = "script"

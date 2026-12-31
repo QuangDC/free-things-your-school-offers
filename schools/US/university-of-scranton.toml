@@ -33,3 +33,14 @@ limits = "Access stays active only while the student attends or works at the uni
 source = "https://www.scranton.edu/information-technology/services/office365.html"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Career closet (Royal Threads)"
+category = "career"
+summary = "Free business professional and business casual clothing that students can keep for career fairs, interviews, and networking."
+who = "All University of Scranton students"
+how = "Make an appointment through Handshake or call the Center for Career Development at 570-941-7640."
+limits = "Select one complete outfit or one or two individual items."
+source = "https://www.scranton.edu/studentlife/studentaffairs/careers/index.shtml"
+checked = 2027-01-01
+found_by = "script"

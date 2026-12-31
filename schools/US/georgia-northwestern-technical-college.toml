@@ -12,3 +12,13 @@ limits = "Up to 5 computers and 5 mobile devices; only while you are a student."
 source = "https://www.gntc.edu/technology/o365/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Uwill"
+category = "health"
+summary = "Immediate online teletherapy, 24/7 crisis connection (833-646-1526), and on-demand yoga, meditation, and mindfulness wellness programs."
+who = "Georgia Northwestern Technical College students"
+how = "Create a profile with Uwill and choose a therapist; call 833-646-1526 for 24/7 crisis help."
+source = "https://www.gntc.edu/student-assistance-program/"
+checked = 2027-01-01
+found_by = "script"

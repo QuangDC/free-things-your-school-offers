@@ -1,18 +1,19 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Camosun College
 
-**4 offers** · [School website](https://www.camosun.bc.ca/) · [All schools in Canada](../CA.md) · [Edit this school](../../schools/CA/camosun-college.toml)
+**5 offers** · [School website](https://www.camosun.bc.ca/) · [All schools in Canada](../CA.md) · [Edit this school](../../schools/CA/camosun-college.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 1
+## Software and subscriptions · 2
 
-[OneDrive](https://camosun.teamdynamix.com/TDClient/67/Portal/KB/ArticleDet?ID=1614)
+[Microsoft 365](https://www.camosun.bc.ca/services/its/software-and-other-services), [OneDrive](https://camosun.teamdynamix.com/TDClient/67/Portal/KB/ArticleDet?ID=1614)
 
 Details for each one are under its field below.
 
-## Papers, notes and storage · 1
+## Papers, notes and storage · 2
 
+- **[Microsoft 365](https://www.camosun.bc.ca/services/its/software-and-other-services)**: Free Microsoft 365 (formerly Office 365) student subscription. Log in at office.com; chat with student tech support Mon-Fri 8 am-4 pm for help. *For: Camosun College students.* Checked 2027-01-01 ✅ 🤖
 - **[OneDrive](https://camosun.teamdynamix.com/TDClient/67/Portal/KB/ArticleDet?ID=1614)**: Cloud file storage and sharing included with student Microsoft 365. 1 TB of storage per user. Sign in with your Camosun Microsoft 365 account. *For: All registered students.* Checked 2026-12-31 ❔ 🤖
 
 ## Laptops and equipment to borrow · 1

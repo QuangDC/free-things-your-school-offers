@@ -31,3 +31,14 @@ who = "All Fairfield University students"
 source = "https://www.fairfield.edu/academics/academic-support/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Uwill teletherapy"
+category = "health"
+summary = "Free, immediate teletherapy (video, chat, messaging, or phone) and crisis support for enrolled Fairfield graduate students."
+who = "Fairfield University graduate students in degree-based programs"
+how = "Register at https://app.uwill.com using your Fairfield student email address."
+limits = "Graduate students in degree-based programs only; connections typically made within 24 hours."
+source = "https://www.fairfield.edu/student-life/health-and-wellness/counseling-and-psychological-services/uwill/"
+checked = 2027-01-01
+found_by = "script"

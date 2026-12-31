@@ -1,19 +1,23 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Western Sydney University
 
-**9 offers** · [School website](https://www.westernsydney.edu.au) · [All schools in Australia](../AU.md) · [Edit this school](../../schools/AU/western-sydney-university.toml)
+**12 offers** · [School website](https://www.westernsydney.edu.au) · [All schools in Australia](../AU.md) · [Edit this school](../../schools/AU/western-sydney-university.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 2
+## Software and subscriptions · 4
 
-[Adobe apps and Microsoft Office](https://www.westernsydney.edu.au/orientation/new-student-hub/systems), [LinkedIn Learning courses](https://www.westernsydney.edu.au/orientation/new-student-hub/student-services/it-survival-guide)
+[Adobe apps and Microsoft Office](https://www.westernsydney.edu.au/orientation/new-student-hub/systems), [DataCamp](https://www.westernsydney.edu.au/thri/resources/software), [LinkedIn Learning courses](https://www.westernsydney.edu.au/orientation/new-student-hub/student-services/it-survival-guide), [REDCap](https://www.westernsydney.edu.au/thri/resources/software/redcap)
 
 Details for each one are under its field below.
 
 ## Design, art, film and media · 1
 
 - **[Adobe apps and Microsoft Office](https://www.westernsydney.edu.au/orientation/new-student-hub/systems)**: A student account opens Adobe apps, Adobe self-paced courses and Microsoft Office. Office can be put on several devices, but the page garbles the exact number. Sign in with your Western Account. *For: Western Sydney University students.* Also for: Papers, notes and storage. Checked 2026-12-30 ✅
+
+## Science, maths and data · 1
+
+- **[DataCamp](https://www.westernsydney.edu.au/thri/resources/software)**: 350+ courses in R, Python, SQL, and data science through an Academic Group. HDR students enrolled in THRI only. Contact the listed THRI contact to join the Academic Group. *For: HDR students enrolled in THRI at Western Sydney University.* Also for: Help with classes. Checked 2027-01-01 ✅ 🤖
 
 ## Business, economics and marketing · 1
 
@@ -22,6 +26,10 @@ Details for each one are under its field below.
 ## Help with classes · 1
 
 - **[Tutoring for Success (Indigenous students)](https://www.westernsydney.edu.au/badanami/tutoring)**: Free individual or group tutoring for eligible Indigenous students, plus extra exam-preparation hours. Up to 1 hour a week per subject, maximum 4 hours a week; eligibility and approval required. Apply through the online TFS application form. *For: Eligible Indigenous students at Western Sydney University or The College.* Checked 2026-12-30 ✅ 🤖
+
+## Printing · 1
+
+- **[PrintFree](https://www.westernsydney.edu.au/information-technology-services/printsmart/printfree)**: Follow-me print service allowing students to print for free at designated PrintFree printers. Designated PrintFree printers across WSU Library locations. Use a designated PrintFree printer at WSU Library locations. *For: All Western Sydney University students.* Checked 2027-01-01 ✅ 🤖
 
 ## Getting around · 1
 
@@ -43,3 +51,7 @@ Details for each one are under its field below.
 ## Museums, films, sport and fun · 1
 
 - **[Western Sydney Wanderers match tickets](https://www.westernsydney.edu.au/students)**: Students can claim tickets to the football club's home games at CommBank Stadium. Home games in the current season only; the page does not state how many tickets there are. Follow the ticket offer on the current students page. *For: Western Sydney University students.* Checked 2026-12-30 ✅
+
+## Everything else · 1
+
+- **[REDCap](https://www.westernsydney.edu.au/thri/resources/software/redcap)**: Web application for building and managing online surveys and research databases. Non-commercial research purposes only; each user must have a separate account. Complete the Western Sydney University Survey Platform Access Request Form. *For: Western Sydney University researchers, students, and research collaborators.* Checked 2027-01-01 ✅ 🤖

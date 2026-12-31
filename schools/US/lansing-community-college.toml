@@ -74,3 +74,35 @@ who = "Students enrolled in classes this semester."
 source = "https://www.lcc.edu/students/index.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Free tutoring at the West Campus Technology and Learning Center."
+who = "Lansing Community College West Campus students"
+how = "Visit the West Campus Technology and Learning Center."
+source = "https://www.lcc.edu/library/study-spaces-and-tech/wc-tlc.html"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Free 3D printing (3 prints/semester)"
+category = "printing"
+summary = "Free 3D printing in the LCC Library Technology Lab, up to three prints per person per semester."
+who = "LCC students, faculty, and staff"
+how = "Submit files to Technology Lab staff for review and processing."
+limits = "Limit of three prints per person, per semester; staff reserve the right to refuse any print."
+source = "https://www.lcc.edu/library/study-spaces-and-tech/tech-lab.html"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Poster printing"
+category = "printing"
+summary = "Free poster printing in the LCC Library Technology Lab for students."
+who = "Lansing Community College students only"
+how = "Submit poster files to the Technology Lab; processed in order received."
+limits = "Students only; failed prints are re-attempted once."
+source = "https://www.lcc.edu/library/study-spaces-and-tech/tech-lab.html"
+checked = 2027-01-01
+found_by = "script"

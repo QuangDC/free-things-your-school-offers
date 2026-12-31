@@ -23,3 +23,34 @@ limits = "Due back on the last day of the semester."
 source = "https://library.metrostate.edu/computers-and-printing/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Download and install up to five free copies of Microsoft 365 on personal devices."
+who = "Current Metropolitan State University students, faculty, and staff"
+how = "Install through the M365 portal."
+limits = "Up to five copies on personally owned devices."
+source = "https://services.metrostate.edu/TDClient/1839/Portal/KB/Category/7371/Software-and-Applications"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Togetherall"
+category = "health"
+summary = "Confidential, judgment-free online peer-to-peer mental health support community available 24/7."
+who = "Metropolitan State University students"
+how = "Sign up for free using your student email."
+source = "https://www.metrostate.edu/students/support/counseling-services"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Printing"
+category = "printing"
+summary = "Free on-campus printing for students."
+who = "All Metropolitan State University students"
+limits = "On campus."
+source = "https://www.metrostate.edu/students/support/child-care-resources"
+checked = 2027-01-01
+found_by = "script"

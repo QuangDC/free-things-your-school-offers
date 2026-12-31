@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Canada
 
-**306 offers · 116 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**311 offers · 116 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
@@ -16,7 +16,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[Bow Valley College](CA/bow-valley-college.md)** · 1 offer
 - **[British Columbia Institute of Technology](CA/british-columbia-institute-of-technology.md)** · 5 offers, 2 software and subscriptions
 - **[Cambrian College](CA/cambrian-college.md)** · 1 offer, 1 software and subscriptions
-- **[Camosun College](CA/camosun-college.md)** · 4 offers, 1 software and subscriptions
+- **[Camosun College](CA/camosun-college.md)** · 5 offers, 2 software and subscriptions
 - **[Canadian Mennonite University](CA/canadian-mennonite-university.md)** · 3 offers
 - **[Cape Breton University](CA/cape-breton-university.md)** · 2 offers, 2 software and subscriptions
 - **[Capilano University](CA/capilano-university.md)** · 1 offer, 1 software and subscriptions
@@ -38,11 +38,11 @@ Press a school to see what it offers, sorted by field of study.
 - **[Cégep de Thetford](CA/cegep-de-thetford.md)** · 1 offer, 1 software and subscriptions
 - **[Cégep Garneau](CA/cegep-garneau.md)** · 5 offers
 - **[Cégep Édouard-Montpetit](CA/cegep-edouard-montpetit.md)** · 1 offer
-- **[Dalhousie University](CA/dalhousie-university.md)** · 1 offer
+- **[Dalhousie University](CA/dalhousie-university.md)** · 2 offers, 1 software and subscriptions
 - **[Emmanuel Bible College](CA/emmanuel-bible-college.md)** · 1 offer
 - **[Fanshawe College](CA/fanshawe-college.md)** · 3 offers, 2 software and subscriptions
 - **[First Nations University of Canada](CA/first-nations-university-of-canada.md)** · 1 offer
-- **[Georgian College](CA/georgian-college.md)** · 4 offers, 2 software and subscriptions
+- **[Georgian College](CA/georgian-college.md)** · 5 offers, 2 software and subscriptions
 - **[Holland College](CA/holland-college.md)** · 2 offers, 1 software and subscriptions
 - **[Huron University College](CA/huron-university-college.md)** · 2 offers
 - **[Justice Institute of British Columbia](CA/justice-institute-of-british-columbia.md)** · 1 offer
@@ -112,12 +112,12 @@ Press a school to see what it offers, sorted by field of study.
 - **[Université de Montréal](CA/universite-de-montreal.md)** · 2 offers, 2 software and subscriptions
 - **[Université du Québec à Chicoutimi](CA/universite-du-quebec-a-chicoutimi.md)** · 1 offer
 - **[Université Sainte-Anne](CA/universite-sainte-anne.md)** · 2 offers, 1 software and subscriptions
-- **[Vancouver Community College](CA/vancouver-community-college.md)** · 3 offers, 1 software and subscriptions
+- **[Vancouver Community College](CA/vancouver-community-college.md)** · 4 offers, 2 software and subscriptions
 - **[Vancouver Island University](CA/vancouver-island-university.md)** · 1 offer
 - **[Vanguard College](CA/vanguard-college.md)** · 2 offers
 - **[Wilfrid Laurier University](CA/wilfrid-laurier-university.md)** · 4 offers, 3 software and subscriptions
 - **[York University](CA/york-university.md)** · 3 offers, 3 software and subscriptions
 - **[Yorkville University](CA/yorkville-university.md)** · 3 offers, 1 software and subscriptions
-- **[Yukon University](CA/yukon-university.md)** · 2 offers
+- **[Yukon University](CA/yukon-university.md)** · 3 offers
 - **[École de technologie supérieure, Université du Québec](CA/ecole-de-technologie-superieure-universite-du-quebec.md)** · 1 offer, 1 software and subscriptions
 - **[École des Hautes Études Commerciales](CA/ecole-des-hautes-etudes-commerciales.md)** · 1 offer

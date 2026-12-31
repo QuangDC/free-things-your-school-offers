@@ -41,3 +41,14 @@ how = "Sign in at office.com with your NMSU email and passphrase, then install f
 source = "https://help.nmsu.edu/TDClient/267/Portal/KB/ArticleDet?ID=3735"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Uwill (Alamogordo campus)"
+category = "health"
+summary = "Immediate teletherapy, crisis connection, non-emergency medical services, and wellness programming via Uwill."
+who = "NMSU Alamogordo students"
+how = "Access online via the Uwill platform."
+limits = "NMSU-A (Alamogordo) campus page."
+source = "https://alamogordo.nmsu.edu/student-services/counseling.html"
+checked = 2027-01-01
+found_by = "script"

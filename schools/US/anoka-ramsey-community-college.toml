@@ -10,3 +10,56 @@ who = "Students."
 source = "https://www.anokaramsey.edu/support/health-and-wellbeing/basic-needs-support/index.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Mantra Health"
+category = "health"
+summary = "Virtual mental health platform offering 12 one-on-one therapy sessions per year, wellness courses, coaching, and Togetherall peer support."
+who = "Anoka-Ramsey Community College students"
+how = "Visit Mantra's Care Hub linked from the health resources page."
+limits = "Up to 12 one-on-one therapy sessions each year; virtual only."
+source = "https://www.anokaramsey.edu/support/health-and-wellbeing/basic-needs-support/health-resources.html"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Kanopy"
+category = "culture"
+summary = "On-demand streaming video platform with films and documentaries available through the college library."
+who = "Anoka-Ramsey Community College students with a StarID"
+how = "Create a free Kanopy account and sign in with StarID and password from off campus."
+limits = "Requires a free personal Kanopy account."
+source = "https://www.anokaramsey.edu/support/libraries/library-resources.html"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Learning Express Library"
+category = "learning"
+summary = "Exam preparation platform with tutorials, eBooks, and practice tests for Accuplacer, ACT, NCLEX, PTA, SAT, TEAS, and more."
+who = "Anoka-Ramsey Community College students"
+how = "Create a free Learning Express Library account via the library resources page."
+source = "https://www.anokaramsey.edu/support/libraries/library-resources.html"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Food pantry (Cambridge Campus)"
+category = "food"
+summary = "Weekly free fresh food available through refrigerated pickup lockers on the Cambridge Campus."
+who = "All current Anoka-Ramsey Community College students"
+how = "Submit an online order by 11:59 pm Sunday and pick up from Cambridge Campus refrigerated lockers after 2-3 business days."
+limits = "Weekly on Cambridge Campus; orders must be submitted by 11:59 pm Sunday (2-3 business days for preparation)."
+source = "https://www.anokaramsey.edu/support/health-and-wellbeing/basic-needs-support/food-resources.html"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Metro Transit pass"
+category = "transport"
+summary = "Free pass providing unlimited rides on Metro Transit buses and trains."
+who = "Eligible Anoka-Ramsey Community College students"
+how = "Pick up a pass in the Campus Store."
+source = "https://www.anokaramsey.edu/support/health-and-wellbeing/basic-needs-support/transportation-resources.html"
+checked = 2027-01-01
+found_by = "script"

@@ -51,3 +51,13 @@ who = "Students."
 source = "https://carteret.edu/student-support/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Free in-person and online tutoring services through the Navigation Center."
+who = "Carteret Community College students"
+how = "Access in-person or online tutoring through the Navigation Center."
+source = "https://carteret.edu/student-support/academic-resources/"
+checked = 2027-01-01
+found_by = "script"

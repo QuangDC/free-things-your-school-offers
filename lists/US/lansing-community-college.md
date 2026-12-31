@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Lansing Community College
 
-**7 offers** · [School website](https://www.lcc.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/lansing-community-college.toml)
+**10 offers** · [School website](https://www.lcc.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/lansing-community-college.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -10,6 +10,10 @@
 [Microsoft 365](https://www.lcc.edu/library/study-spaces-and-tech/computers-software.html), [New York Times digital subscription](https://libguides.lcc.edu/nytdigitaled)
 
 Details for each one are under its field below.
+
+## Engineering and architecture · 1
+
+- **[Free 3D printing (3 prints/semester)](https://www.lcc.edu/library/study-spaces-and-tech/tech-lab.html)**: Free 3D printing in the LCC Library Technology Lab, up to three prints per person per semester. Limit of three prints per person, per semester; staff reserve the right to refuse any print. Submit files to Technology Lab staff for review and processing. *For: LCC students, faculty, and staff.* Also for: Printing. Checked 2027-01-01 ✅ 🤖
 
 ## Science, maths and data · 1
 
@@ -26,6 +30,14 @@ Details for each one are under its field below.
 ## Laptops and equipment to borrow · 1
 
 - **[Laptops for students](https://www.lcc.edu/library/borrow/index.html)**: Laptops provided by the school. Loans are for one semester or two hours. Check out at the 1st floor Library Checkout Desk with a photo ID. *For: LCC students, faculty and staff.* Checked 2026-12-30 ❔ 🤖
+
+## Help with classes · 1
+
+- **[Tutoring](https://www.lcc.edu/library/study-spaces-and-tech/wc-tlc.html)**: Free tutoring at the West Campus Technology and Learning Center. Visit the West Campus Technology and Learning Center. *For: Lansing Community College West Campus students.* Checked 2027-01-01 ✅ 🤖
+
+## Printing · 1
+
+- **[Poster printing](https://www.lcc.edu/library/study-spaces-and-tech/tech-lab.html)**: Free poster printing in the LCC Library Technology Lab for students. Students only; failed prints are re-attempted once. Submit poster files to the Technology Lab; processed in order received. *For: Lansing Community College students only.* Checked 2027-01-01 ✅ 🤖
 
 ## Food · 1
 

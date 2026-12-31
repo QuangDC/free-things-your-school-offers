@@ -22,3 +22,14 @@ how = "Contact the UNYP Counseling Center"
 source = "https://www.unyp.cz/counseling-center/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Form Factory gyms"
+category = "other"
+summary = "Included access to 20 Form Factory fitness and wellness gym locations across Prague at no additional cost."
+who = "University of New York in Prague (UNYP) students"
+how = "Present your UNYP student ID at participating Form Factory locations."
+limits = "20 selected Form Factory locations in Prague."
+source = "https://www.unyp.cz/sports-fitness/"
+checked = 2027-01-01
+found_by = "script"

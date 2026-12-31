@@ -3,15 +3,16 @@
 
 **Good for:** Textbooks, articles and databases you would otherwise pay for.
 
-283 offers · 268 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+294 offers · 275 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
-## United States · 77 schools
+## United States · 82 schools
 
 - **Albert Einstein College of Medicine**: [Interlibrary loan](https://library.einsteinmed.edu/FAQs) 🤖
 - **Albright College**: [Interlibrary Loan](https://library.albright.edu/interlibraryloan) 🤖
 - **Allegheny College**: [Interlibrary loan](https://allegheny.edu/academics/library/) 🤖
 - **Alliant International University**: [Alliant library resources](https://studentservices.alliant.edu/alliant-student-services/student-advising/) 🤖
 - **Anne Arundel Community College**: [SASP textbook and calculator loans](https://www.aacc.edu/resources/student-success/) 🤖
+- **Ashland University**: [Interlibrary loan](https://www.ashland.edu/library) 🤖
 - **Benedictine University**: [Interlibrary loan](https://ben.edu/academics/library/interlibrary-loan/) 🤖
 - **Bennington College**: [Interlibrary loan](https://www.bennington.edu/crossett-library/using-library/interlibrary-loan) 🤖
 - **Brigham Young University–Hawaii**: [Interlibrary loan](https://library.byuh.edu/library-policies) 🤖
@@ -28,12 +29,15 @@
 - **Community College of Beaver County**: [Beaver County Library System card](https://ccbc.edu/bclibrarys/) 🤖
 - **Concordia University Chicago**: [Interlibrary loan](https://catalog.cuchicago.edu/undergraduate/student-services/library-services/) 🤖
 - **Dakota State University**: [Interlibrary loan](https://library.dsu.edu/c.php?g=123612&p=809090) 🤖
+- **Davis & Elkins College**: [Interlibrary loan](https://library.dewv.edu/c.php?g=76053&p=491699) 🤖
 - **Eastern Idaho Technical College**: [Interlibrary loan](https://www.cei.edu/library) 🤖
 - **Faulkner University**: [Interlibrary loan](https://www.faulkner.edu/nichols-library/library-policies/) 🤖
 - **Gannon University**: [Interlibrary loan (ILL)](https://library.gannon.edu/ILL) 🤖
 - **Georgetown University**: [Book bank](https://cmea.georgetown.edu/community-scholars/cspprogramcomponents/) 🤖
 - **Hebrew College**: [Interlibrary loan](https://hebrewcollege.edu/resources/gann-library/interlibrary-loan-request/) 🤖
+- **Hollins University**: [Interlibrary loan](https://library.hollins.edu/ill/) 🤖
 - **Hutchinson Community College**: [Interlibrary loan](https://www.hutchcc.edu/jfk-library) 🤖
+- **Johnson C. Smith University**: [Interlibrary loan](https://www.library.jcsu.edu/interlibrary-loans/) 🤖
 - **Kankakee Community College**: [Interlibrary loan](https://www.kcc.edu/library/policies/) 🤖
 - **Keene State College**: [Interlibrary loan](https://library.keene.edu/about/policies/interlibrary-loan) 🤖
 - **Kentucky Christian University**: [Library book mailing](https://www.kcu.edu/academics/library/online-learning/) 🤖
@@ -53,6 +57,7 @@
 - **North Carolina Agricultural and Technical State University**: [Interlibrary loan at Bluford Library](https://www.ncat.edu/library/services/index.php)
 - **North Central University**: [Textbook eBooks](https://libguides.northcentral.edu/c.php?g=1300106) 🤖
 - **North Iowa Area Community College**: [Interlibrary loan](https://www.niacc.edu/student-life/library/library-policies/) 🤖
+- **North Shore Community College**: [Learning Ally](https://www.northshore.edu/support/accessibility/assistive-labs.html) 🤖
 - **Northampton Community College**: [Library book delivery](https://www.northampton.edu/student-experience-and-support/library/library-to-go.html) 🤖
 - **Ohio Northern University**: [Interlibrary loan](https://library.onu.edu/ill) 🤖
 - **Palmer College of Chiropractic**: [Clinical Compass Evidence Center](https://www.palmer.edu/academics/library/databases/) 🤖
@@ -90,7 +95,7 @@
 - **Charles Darwin University**: [Library books by post](https://www.cdu.edu.au/launchpad/student-life/online-student%E2%80%99s-guide-library) 🤖
 - **Mary Andrews College**: [Perlego](https://www.mac.edu.au/library) 🤖
 
-## United Kingdom · 6 schools
+## United Kingdom · 7 schools
 
 - **Harper Adams University**: [Libby](https://www.harper-adams.ac.uk/university-life/library/9/databases/) 🤖
 - **Keele University**: [Libby eBooks and eMagazines](https://www.keele.ac.uk/library/usingthelibrary/onlineresources/atozofonlineresources/)
@@ -98,6 +103,7 @@
 - **Plymouth Marjon University**: [Interlibrary loan](https://www.marjon.ac.uk/student-life/library/interlibrary-loans-and-sconul/) 🤖
 - **University of Hertfordshire**: [Libby e-books, interlibrary loans and no overdue fines](https://ask.herts.ac.uk/lrc-services-and-support-to-help-reduce-costs)
 - **University of Oxford**: [Bodleian online library from anywhere](https://www.bodleian.ox.ac.uk/services/remote-access)
+- **University of Warwick**: [Get It For Me (interlibrary loan)](https://warwick.ac.uk/services/library/using/get-it-for-me/) 🤖, [Postal loans](https://warwick.ac.uk/services/library/using/get-it-for-me/) 🤖
 
 ## Algeria · 1 school
 
@@ -208,7 +214,7 @@
 
 ## Hungary · 1 school
 
-- **Andrássy University Budapest**: [Domestic Interlibrary Loan (Fernleihe)](https://aub.eu/bibliotheken/universitaetsbibliothek/) 🤖
+- **Andrássy University Budapest**: [Domestic Interlibrary Loan (Fernleihe)](https://aub.eu/bibliotheken/universitaetsbibliothek/) 🤖, [Partner university library databases](https://aub.eu/bibliotheken/universitaetsbibliothek/eressourcen/) 🤖
 
 ## Iceland · 2 schools
 
@@ -365,7 +371,7 @@
 ## Russia · 12 schools
 
 - **Belgorod State Technological University**: [Network e-library (Сетевая электронная библиотека)](https://ntb.bstu.ru/jirbis2/) 🤖
-- **Gnesin Russian Academy of Music**: [E-library systems: Lan, Yurait, Univ. Library (ЭБС)](https://gnesin-academy.ru/sveden/struct/library/) 🤖
+- **Gnesin Russian Academy of Music**: [E-library systems: Lan, Yurait, Univ. Library (ЭБС)](https://gnesin-academy.ru/sveden/struct/library/) 🤖, [E-MUSICA (ЭБС «E-MUSICA»)](https://gnesin-academy.ru/sveden/struct/library/services/) 🤖
 - **Kaliningrad State Technical University**: [E-book library (Университетская библиотека онлайн)](https://klgtu.ru/library/elib/ebs/) 🤖
 - **Moscow Polytechnic University**: [Urait & IPR SMART e-libraries](http://www.mospolytech.ru/obuchauschimsya/biblioteka/) 🤖
 - **Northern (Arctic) Federal University**: [Basic library services (библиотечно-информационные услуги)](https://narfu.ru/agtu/www.agtu.ru/30d2f0888a37666c81b0997849fccedcpravila_polbzovaniya_bibliotekoy.html) 🤖
@@ -398,9 +404,10 @@
 
 - **Universidad de Salamanca**: [Interlibrary loan (Préstamo interbibliotecario)](https://bibliotecas.usal.es/servicios/prestamo/interbibliotecario/) 🤖
 
-## Switzerland · 1 school
+## Switzerland · 2 schools
 
 - **PHSZ - University of Teacher Education Schwyz**: [Document delivery (Dokumentenlieferung)](https://www.phsz.ch/weiterbildung-dienstleistungen/bibliothek/dienstleistungen-angebote) 🤖
+- **Universität Luzern**: [Doctoral study desks (Arbeitsplätze für Doktorierende)](https://www.unilu.ch/campus/bibliothek/promovierende-forschende-lehrende/) 🤖, [Master's thesis desks (Arbeitsplätze für die Masterarbeit)](https://www.unilu.ch/campus/bibliothek/studierende/) 🤖
 
 ## Taiwan · 3 schools
 

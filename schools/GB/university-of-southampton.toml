@@ -19,3 +19,14 @@ who = "Students living in university-owned halls in Southampton"
 source = "https://www.southampton.ac.uk/student-life/accommodation"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "English language classes"
+category = "learning"
+summary = "Free English for academic purposes classes covering academic writing, critical thinking, presentation, and seminar skills."
+who = "All international students at the University of Southampton"
+how = "Sign up via the university's English language classes link on the academic wellbeing page."
+limits = "For international students."
+source = "https://www.southampton.ac.uk/student-life/support-money/academic-wellbeing"
+checked = 2027-01-01
+found_by = "script"

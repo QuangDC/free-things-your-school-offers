@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Australia
 
-**312 offers · 42 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**315 offers · 42 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
@@ -45,5 +45,5 @@ Press a school to see what it offers, sorted by field of study.
 - **[University of Wollongong](AU/university-of-wollongong.md)** · 6 offers, 1 software and subscriptions
 - **[UNSW Sydney](AU/unsw-sydney.md)** · 15 offers, 10 software and subscriptions
 - **[Victoria University](AU/victoria-university.md)** · 12 offers, 5 software and subscriptions
-- **[Western Sydney University](AU/western-sydney-university.md)** · 9 offers, 2 software and subscriptions
+- **[Western Sydney University](AU/western-sydney-university.md)** · 12 offers, 4 software and subscriptions
 - **[William Angliss Institute](AU/william-angliss-institute.md)** · 1 offer

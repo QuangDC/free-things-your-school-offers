@@ -43,3 +43,35 @@ who = "Students and staff."
 source = "https://northeast.edu/support-services/library/databases"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Short-term counseling services provided on campus or via telehealth by state-licensed mental health therapists."
+who = "Currently enrolled Northeast Community College and UNMC students"
+how = "Call (402) 844-7641, email counseling@northeast.edu, or visit Union 73 (Mon–Fri, 8:00 a.m.–5:00 p.m.)."
+limits = "In person on Norfolk campus; online and other-site students via telehealth."
+source = "https://northeast.edu/support-services/student-health-counseling/counseling-services"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Campus Advocate"
+category = "other"
+summary = "Confidential victim advocacy offering emotional support, crime victim rights info, and help navigating the justice system."
+who = "All Northeast Community College students, staff, and faculty"
+how = "Email campusadvocate@northeast.edu or call Bright Horizons 24-hour crisis line at (877) 379-3798."
+source = "https://northeast.edu/support-services/student-health-counseling/counseling-services"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Health care (nurse)"
+category = "health"
+summary = "Part-time nurse services including OTC medications, strep/mono/flu tests, STD testing, and minor injury care."
+who = "Northeast Community College students with Student ID"
+how = "Walk in, call, or email for an appointment at Union 73, Office #219 on the Norfolk campus."
+limits = "Norfolk campus only; show Student ID; closed weekends, holidays, and breaks."
+source = "https://northeast.edu/support-services/student-health-counseling/nurse"
+checked = 2027-01-01
+found_by = "script"

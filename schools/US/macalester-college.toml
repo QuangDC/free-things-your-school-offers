@@ -43,3 +43,14 @@ limits = "Covered by the college site license; SSO sign-in required."
 source = "https://www.macalester.edu/its/student-technology-checklist/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "3D printing (DRC)"
+category = "printing"
+summary = "Free 3D printing at the Digital Resource Center (self-service for non-academic prints; request form for academic prints)."
+who = "All Macalester College students, faculty, and staff"
+how = "Complete a short training and quiz to book a printer in TechCheckout, or submit the Academic 3D Printing Request Form."
+limits = "Self-service requires DRC training and certification quiz; non-academic student prints must be done in person."
+source = "https://www.macalester.edu/its/drc/3d-printing/"
+checked = 2027-01-01
+found_by = "script"

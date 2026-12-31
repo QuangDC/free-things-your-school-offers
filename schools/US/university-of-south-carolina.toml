@@ -31,3 +31,24 @@ how = "Check out with your CarolinaCard at the Thomas Cooper Library Checkout De
 source = "https://sc.edu/about/offices_and_divisions/university_libraries/find_services/borrow/index.php"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office 365 apps (Word, Excel, PowerPoint, OneNote, OneDrive) downloadable on up to 5 compatible devices including tablets."
+who = "All University of South Carolina students"
+how = "Download via the Office 365 link or instructions on the USC IT Software Distribution page."
+limits = "Up to 5 compatible devices (including 5 tablets); active while enrolled as a student."
+source = "https://sc.edu/study/colleges_schools/cic/library_and_information_science/distributed_learning/technology_requirements.php"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Garnet AI Fluency 101"
+category = "learning"
+summary = "Blackboard course and AI prompt library for learning prompt engineering and responsible AI use."
+who = "USC students, faculty, and staff"
+how = "Join the Garnet AI Community in the Garnet AI Fluency 101 Blackboard course."
+source = "https://sc.edu/about/offices_and_divisions/division_of_information_technology/ai/prompt_library/index.php"
+checked = 2027-01-01
+found_by = "script"

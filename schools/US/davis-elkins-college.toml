@@ -11,3 +11,14 @@ how = "Register through the link on the library page with your D&E email address
 source = "https://library.dewv.edu/FormattingPaper_Bibliography"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Interlibrary loan"
+category = "library"
+summary = "Borrow items not held by Booth Library from partner libraries."
+who = "Davis & Elkins College students and employees"
+how = "Submit an ILL request through Booth Library."
+limits = "Shipping or photocopy costs may apply (discussed before ordering); may take up to 2 weeks."
+source = "https://library.dewv.edu/c.php?g=76053&p=491699"
+checked = 2027-01-01
+found_by = "script"

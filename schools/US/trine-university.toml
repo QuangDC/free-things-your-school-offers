@@ -61,3 +61,14 @@ how = "Sign in at office.com with Trine credentials, open Apps, then Install app
 source = "https://services.trine.edu/support/solutions/articles/11000017142-how-do-i-install-microsoft-office-on-my-windows-or-mac-os-device-"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Ice skating (Thunder Ice Arena)"
+category = "health"
+summary = "Free admission to Open Skate sessions at Thunder Ice Arena for Trine students."
+who = "Trine University students with ID"
+how = "Show your Trine student ID at Thunder Ice Arena."
+limits = "Open Skate on Sundays 4:45-6:45 p.m.; Trine student ID required; skate rental is $2."
+source = "https://www.trine.edu/student-affairs/campus-life/athletic-facilities/thunder-ice-arena/index.aspx"
+checked = 2027-01-01
+found_by = "script"

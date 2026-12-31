@@ -39,3 +39,13 @@ how = "Sign in at office.com with your RSU email address and password"
 source = "https://my.rsu.edu/ICS/System_Requirements.jnz"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free counseling services provided to enrolled Rogers State University students."
+who = "Enrolled Rogers State University students"
+how = "Request counseling services or a referral through RSU Counseling Services."
+source = "https://www.rsu.edu/campus-life/student-resources/accessibility-disability-resources/reasonable-accommodation/"
+checked = 2027-01-01
+found_by = "script"

@@ -11,3 +11,35 @@ how = "Visit the food pantry in duPont Chapel"
 source = "https://www.hollins.edu/student-life/campus-life/campus-map/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Health care"
+category = "health"
+summary = "On-campus medical doctor and nurse practitioner visits, including primary care and exams."
+who = "Residential students, plus full-time non-res, Adult Horizon, and grad students with forms"
+how = "Submit required medical forms to hcs@hollins.edu."
+limits = "Charge applies for lab tests, specialized tests, vaccines/immunizations, and some supplies."
+source = "https://www.hollins.edu/student-life/student-services-resources/health-counseling-resources/health-records-and-billing/"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "On-campus counselor and psychiatrist visits through Health and Counseling Services."
+who = "Residential students, plus full-time non-res, Adult Horizon, and grad students with forms"
+how = "Submit required medical forms to hcs@hollins.edu."
+source = "https://www.hollins.edu/student-life/student-services-resources/health-counseling-resources/health-records-and-billing/"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Interlibrary loan"
+category = "library"
+summary = "Borrow materials from other libraries through Hollins Library Interlibrary Loan."
+who = "Hollins University students and users"
+how = "Submit requests online via library.hollins.edu/ill."
+limits = "No limit on requests; liable for overdue, lost, or damaged item charges."
+source = "https://library.hollins.edu/ill/"
+checked = 2027-01-01
+found_by = "script"

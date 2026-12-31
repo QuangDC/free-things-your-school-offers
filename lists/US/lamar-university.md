@@ -1,15 +1,19 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Lamar University
 
-**2 offers** · [School website](https://www.lamar.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/lamar-university.toml)
+**3 offers** · [School website](https://www.lamar.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/lamar-university.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 1
+## Software and subscriptions · 2
 
-[TimelyCare](https://www.lamar.edu/students/student-affairs/student-health-center/counseling-services/timelycare-virtual.html)
+[Microsoft 365](https://www.lamar.edu/it-services-and-support/software.html), [TimelyCare](https://www.lamar.edu/students/student-affairs/student-health-center/counseling-services/timelycare-virtual.html)
 
 Details for each one are under its field below.
+
+## Papers, notes and storage · 1
+
+- **[Microsoft 365](https://www.lamar.edu/it-services-and-support/software.html)**: Download Microsoft Office 365 software free of charge. Download through the IT Services software page. *For: Lamar University students, faculty, and staff.* Checked 2027-01-01 ✅ 🤖
 
 ## Food · 1
 

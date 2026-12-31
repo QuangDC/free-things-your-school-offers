@@ -23,3 +23,13 @@ limits = "Only the 'for Business' version gives 1 TB. Access ends after studies.
 source = "https://www.donau-uni.ac.at/en/university/service/it-services/office-365-fuer-studierende.html"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Campus Culture Program"
+category = "culture"
+summary = "Free access to the Campus Culture Program included with the StudentServiceCard."
+who = "University for Continuing Education Krems students"
+how = "Use your StudentServiceCard."
+source = "https://www.donau-uni.ac.at/en/studies/study-organization/studentservicecard.html"
+checked = 2027-01-01
+found_by = "script"

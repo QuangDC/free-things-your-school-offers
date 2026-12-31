@@ -12,3 +12,24 @@ limits = "Campus route Monday to Friday in the school year; Community Route Mond
 source = "https://www.uwstout.edu/life-stout/sustainability-stout/transportation/bus"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Mantra Health"
+category = "health"
+summary = "Virtual telecounseling and short-term therapy with licensed therapists during daytime, evening, or weekend hours."
+who = "Enrolled UW-Stout students for whom telecounseling is appropriate"
+how = "Self-refer through the Mantra Health Hub."
+limits = "Short-term therapy; some conditions (bipolar, disordered eating, substance use, active self-harm) require an in-office assessment first."
+source = "https://www.uwstout.edu/life-stout/student-life-services/student-counseling-center"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Substance use counselling"
+category = "health"
+summary = "Individual counseling sessions for students wanting to address alcohol or other drug use."
+who = "UW-Stout students"
+how = "Access through the Student Counseling Center."
+source = "https://www.uwstout.edu/life-stout/student-life-services/student-counseling-center/alcohol-other-drug-education"
+checked = 2027-01-01
+found_by = "script"

@@ -11,3 +11,25 @@ how = "Submit the Tutor Request Form in Etrieve, or use ThinkingStorm from the M
 source = "https://www.randolph.edu/student-success/tutoring-services.aspx"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "VMware IT Academy software"
+category = "software"
+summary = "Curriculum material, lab access, and VMware software downloads for academic use through the VMware IT Academy."
+who = "Randolph Community College VMware IT Academy students"
+how = "Enroll through the RCC VMware IT Academy."
+limits = "VMware IT Academy students only; academic use only."
+source = "https://www.randolph.edu/academics/it-academy/vmware-it-academy.aspx"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Palo Alto Networks virtual firewall"
+category = "software"
+summary = "Free coursework, labs, and a fully licensed PAN firewall (VM-50) for class and certification prep."
+who = "Randolph Community College PAN Cybersecurity Academy students"
+how = "Enroll in RCC PAN Cybersecurity Academy courses."
+limits = "For class and certification preparation."
+source = "https://www.randolph.edu/academics/it-academy/pan-cybersecurity.aspx"
+checked = 2027-01-01
+found_by = "script"

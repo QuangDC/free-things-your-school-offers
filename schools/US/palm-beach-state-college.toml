@@ -34,3 +34,25 @@ limits = "The workbook is not required to join the group"
 source = "https://www.pbsc.edu/wellbeing/wellbeing-groups.php"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Tranquility Center"
+category = "health"
+summary = "Quiet relaxation space with comfortable seating and massage chairs for students to unwind between classes."
+who = "Palm Beach State College students"
+how = "Visit room SCA 103 at the Lake Worth Campus."
+limits = "Lake Worth Campus only (room SCA 103)."
+source = "https://www.pbsc.edu/wellbeing/blogs/index.php"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Yoga"
+category = "health"
+summary = "Weekly 30-minute yoga sessions with equipment provided."
+who = "Palm Beach State College students"
+how = "Drop in at the Tranquility Center (Lake Worth Campus, room SCA 103) on Wednesdays, 1:30 to 2 p.m."
+limits = "Wednesdays 1:30 to 2 p.m. at Lake Worth Campus."
+source = "https://www.pbsc.edu/wellbeing/blogs/index.php"
+checked = 2027-01-01
+found_by = "script"

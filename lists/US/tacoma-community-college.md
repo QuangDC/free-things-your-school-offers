@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Tacoma Community College
 
-**4 offers** · [School website](https://www.tacomacc.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/tacoma-community-college.toml)
+**5 offers** · [School website](https://www.tacomacc.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/tacoma-community-college.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -20,3 +20,7 @@
 ## Food · 1
 
 - **[Food pantry](https://www.tacomacc.edu/academics-programs/academic-support/)**: Groceries from the school's food pantry. *For: Students.* Checked 2026-12-30 ✅ 🤖
+
+## Health, counselling and gym · 1
+
+- **[Counselling](https://www.tacomacc.edu/tcc-life/life-resources/counseling)**: Free and confidential individual counseling, groups, workshops, and mental health/career support in person or via telehealth. No telehealth for students residing outside WA state; very limited basis in Summer Quarter (1 counselor Mon-Thu 10am-3pm). Book via Titanium Online Schedule; in-person sessions are in Building 7, online via Doxy.me or Zoom. *For: Enrolled Tacoma Community College students.* Checked 2027-01-01 ✅ 🤖

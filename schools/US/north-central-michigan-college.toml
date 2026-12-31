@@ -33,3 +33,13 @@ how = "Access Office 365 from your student Portal."
 source = "https://www.ncmich.edu/academics/learning-support-services/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Food pantry"
+category = "food"
+summary = "Year-round Campus Cupboard offering free food and personal care items."
+who = "North Central Michigan College students"
+how = "Visit the Campus Cupboard."
+source = "https://www.ncmich.edu/student-life/resources-for-success/campus-cupboard.html"
+checked = 2027-01-01
+found_by = "script"

@@ -3,7 +3,7 @@
 
 **Good for:** Writing code, putting a site or app online, practising cloud and databases.
 
-141 offers · 69 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+149 offers · 76 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -76,13 +76,14 @@
 - [Qt educational licence](https://www.qt.io/development/qt-educational-license): Build apps for desktop, phones and devices.
 - [AWS Educate](https://aws.amazon.com/education/awseducate/): Free cloud and AI lessons with hands-on labs from Amazon.
 
-## United States · 29 schools
+## United States · 32 schools
 
 - **California State University, Chico**: [Wildcat Lab (Azure Virtual Desktop)](https://www.csuchico.edu/about/office/information-technology/services/spaces/printing-labs.shtml) 🤖
 - **California State University, Long Beach**: [Student Virtual Lab](https://www.csulb.edu/academic-technology-services/academic-technology-resources-for-students)
 - **California State University, Northridge**: [Azure Dev Tools for Teaching](https://www.csun.edu/it/software-services/learning-technologies) 🤖
 - **California State University, Sacramento**: [Virtual computer lab](https://www.csus.edu/information-resources-technology/campus-tech-resources/student-tech-resources.html)
 - **Carnegie Mellon University**: [Microsoft Azure Dev Tools for Teaching](https://www.cmu.edu/computing/software/titles/microsoft-office/index.html) 🤖
+- **Central Michigan University**: [VMware](https://www.cmich.edu/academics/colleges/college-science-engineering/departments-schools/computer-science/resources/free-and-open-source-software/vmware-and-dreamspark) 🤖, [Microsoft Azure Dev Tools for Teaching](https://www.cmich.edu/academics/colleges/college-science-engineering/departments-schools/computer-science/resources/free-and-open-source-software/vmware-and-dreamspark) 🤖
 - **Central Washington University**: [Azure Dev Tools for Teaching](https://www.cwu.edu/about/offices/information-services/computer-support-services/computer-software/licensed-software-for-faculty-students.php) 🤖
 - **Erie Community College**: [Azure Dev Tools for Teaching](https://ecc.teamdynamix.com/TDClient/2842/Portal/KB/Category/21801/Computer-Software-and-Printing) 🤖
 - **Indiana University Indianapolis**: [UITS IT Training](https://learning.iu.edu/find-resources/resources_campus.html)
@@ -94,6 +95,7 @@
 - **Northern Virginia Community College**: [VMware Workstation Pro](https://www.nvcc.edu/student-resources/technology/computer-labs.html) 🤖
 - **Ohio University**: [Virtual desktop with licensed software](https://ohio.edu/oit/tech-ready/software-mobile-apps) 🤖
 - **Oregon State University**: [Microsoft Azure Dev Tools for Teaching](https://technology.oregonstate.edu/software/microsoft-azure-dev-tools-teaching) 🤖
+- **Randolph Community College**: [VMware IT Academy software](https://www.randolph.edu/academics/it-academy/vmware-it-academy.aspx) 🤖
 - **Saint Cloud State University**: [Azure Dev Tools for Education](https://www.stcloudstate.edu/its/services/software/default.aspx) 🤖
 - **Santa Monica College**: [Azure for Education software downloads](https://www.smc.edu/academics/academic-departments/csis/free-software.php) 🤖
 - **South Dakota State University**: [CloudApps (VMware Horizon)](https://www.sdstate.edu/information-technology/technology-support-desk/student-software) 🤖
@@ -102,6 +104,7 @@
 - **The University of Texas at Dallas**: [Azure Dev Tools for Teaching](https://oit.utdallas.edu/technologyinitiative/software/) 🤖
 - **University of California, Berkeley**: [Jacobs Institute tool lending](https://life.berkeley.edu/borrowing-at-berkeley/)
 - **University of Houston-Downtown**: [Microsoft Azure Dev Tools for Teaching](https://www.uhd.edu/computing/uss/azure-dev-tools-for-teaching.aspx) 🤖
+- **University of Massachusetts at Dartmouth**: [Microsoft Azure Dev Tools for Teaching](https://www.umassd.edu/engineering/ece/resources/software-used-in-our-programs/) 🤖
 - **University of Pittsburgh at Bradford**: [Microsoft Azure Dev Tools for Teaching](https://services.pitt.edu/TDClient/33/Portal/KB/Article/255/Getting-Started-with-Microsoft-Desktop-Software-for-Departments) 🤖
 - **University of Rochester**: [Azure Dev Tools for Teaching](https://tech.rochester.edu/software/microsoft-imagine/) 🤖
 - **University of Wyoming**: [Azure Dev Tools for Teaching](https://www.uwyo.edu/software/) 🤖
@@ -113,9 +116,10 @@
 - **Monash University**: [VMware VMAP](https://www.monash.edu/esolutions/software/catalogue), [MoVE virtual workspace](https://www.monash.edu/esolutions/software/catalogue)
 - **University of Sydney**: [Downloadable study apps (MATLAB, Mathematica, EndNote and more)](https://www.sydney.edu.au/students/student-it/apps.html), [Azure Dev Tools for Teaching](https://www.sydney.edu.au/students/student-it/apps.html) 🤖
 
-## United Kingdom · 2 schools
+## United Kingdom · 3 schools
 
 - **Newcastle University**: [Azure Dev Tools for Teaching](https://services.ncl.ac.uk/itservice/core-services/softwaredeals/student/) 🤖
+- **University of Edinburgh**: [Azure Dev Tools for Teaching](https://information-services.ed.ac.uk/computing/desktop-personal/software/main-software-deals/microsoft/azure) 🤖
 - **University of Westminster**: [Microsoft Azure DevTools software](https://www.westminster.ac.uk/current-students/studies/study-skills-and-training/digital-skills/microsoft-azure) 🤖
 
 ## Brazil · 1 school
@@ -144,16 +148,18 @@
 
 - **Université d'Angers**: [Azure Dev Tools for Teaching](https://www.univ-angers.fr/fr/vie-des-campus/numerique/materiels-et-logiciels.html) 🤖
 
-## Germany · 3 schools
+## Germany · 4 schools
 
 - **Fachhochschule Erfurt**: [Azure Dev Tools for Teaching](https://www.fh-erfurt.de/zentrale-einrichtungen/hochschulrechenzentrum/software) 🤖
 - **Hochschule Osnabrück**: [Microsoft Azure Dev Tools for Teaching](https://www.hs-osnabrueck.de/en/servicedesk/other-it-services/) 🤖, [Virtual desktops](https://www.hs-osnabrueck.de/en/servicedesk/other-it-services/) 🤖
 - **Hochschule Wismar**: [Microsoft Azure Dev Tools for Teaching](https://www.hs-wismar.de/hochschule/einrichtungen/itsmz/it-info/software-und-lizenzen/microsoft-azure-dev-tools-for-teaching/) 🤖, [VMware Horizon](https://www.hs-wismar.de/hochschule/einrichtungen/itsmz/it-info/) 🤖
+- **Westfälische Hochschule**: [Azure Dev Tools for Teaching](https://www.w-hs.de/win/service/softwarelizenzen/) 🤖
 
-## Greece · 2 schools
+## Greece · 3 schools
 
 - **American College of Greece**: [Azure Dev Tools for Teaching](https://www.acg.edu/current-students/it-acg/it-services/student-software/) 🤖
 - **Democritus University of Thrace**: [Microsoft Azure Dev Tools](https://itc.duth.gr/el/services/software/) 🤖
+- **International Hellenic University**: [Microsoft Azure Dev Tools for Teaching](https://www.ihu.gr/it-serres) 🤖
 
 ## Hungary · 1 school
 
@@ -179,9 +185,10 @@
 
 - **Universidade do Porto**: [Azure Dev Tools for Teaching](https://www.up.pt/portal/en/updigital/software/community/) 🤖
 
-## Romania · 3 schools
+## Romania · 4 schools
 
 - **Politehnica University of Bucharest**: [VMware](https://upb.ro/ghiduri-studenti/) 🤖
+- **Romanian-American University**: [Azure Dev Tools for Teaching](https://www.rau.ro/conturi-online-studenti-ura/) 🤖
 - **Transilvania University of Brasov**: [Azure Dev Tools for Teaching](https://unitbv.ro/servicii-it.html) 🤖
 - **West University of Timisoara**: [Microsoft Azure Dev Tools for Teaching](https://uvt.ro/educatie/facilitati-pentru-studenti/facilitati-it-pentru-studenti/) 🤖
 

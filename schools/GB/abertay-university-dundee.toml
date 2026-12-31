@@ -47,3 +47,14 @@ how = "Access through the university's Adobe partnership, usable on campus and a
 source = "https://www.abertay.ac.uk/news/2024/abertay-university-announces-new-partnership-with-adobe-to-become-the-first-creative-campus-in-scotland/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Campus gym (student carers)"
+category = "other"
+summary = "Free membership to the Abertay University gym for student carers."
+who = "Abertay University student carers"
+how = "Contact the Advisory team at advisory@abertay.ac.uk."
+limits = "Student carers only."
+source = "https://www.abertay.ac.uk/life/student-support-and-services/student-carers/mental-health-and-wellbeing/"
+checked = 2027-01-01
+found_by = "script"

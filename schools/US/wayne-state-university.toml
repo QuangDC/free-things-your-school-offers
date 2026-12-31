@@ -73,3 +73,34 @@ limits = "Install on up to five devices and five computers."
 source = "https://tech.wayne.edu/software-hardware/software/microsoft-office"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free, confidential mental health services, workshops, and consultations through Counseling and Psychological Services (CAPS)."
+who = "Wayne State University students"
+how = "Contact Counseling and Psychological Services (CAPS) via the WSU student portal."
+source = "https://wayne.edu/students"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Free learning support through the Academic Success Center and walk-in math tutoring at the Mathematics Resource Center."
+who = "Wayne State University students (math tutoring for WSU math course students)"
+how = "Visit the Academic Success Center or drop in to the Mathematics Resource Center."
+limits = "Math tutoring is for students enrolled in WSU math courses."
+source = "https://wayne.edu/students"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Writing Center"
+category = "learning"
+summary = "Free in-person and remote writing and tutoring support services for Wayne State students."
+who = "Wayne State University students"
+how = "Access in-person or remote support through the WSU Writing Center."
+source = "https://wayne.edu/students"
+checked = 2027-01-01
+found_by = "script"

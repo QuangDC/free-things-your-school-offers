@@ -3,21 +3,23 @@
 
 **Good for:** Buses, trains, shuttles, bikes and safe rides home.
 
-467 offers · 447 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+474 offers · 451 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
-## United States · 310 schools
+## United States · 313 schools
 
 - **Adirondack Community College**: [Bus, shuttle or transit rides](https://www.sunyacc.edu/campus-life/commuting-and-parking) 🤖
 - **Alamo Colleges District**: [VIA U-PASS](https://www.alamo.edu/VIA)
 - **Albany College of Pharmacy and Health Sciences**: [Bus rides](https://www.acphs.edu/student-life/student-activities/) 🤖
 - **Allan Hancock College**: [Bus, shuttle or transit rides](https://www.hancockcollege.edu/essentials/transportation.php) 🤖
 - **Anoka Technical College**: [Bus, shuttle or transit rides](https://www.anokatech.edu/student-services/student-basic-needs-resources/) 🤖
+- **Anoka-Ramsey Community College**: [Metro Transit pass](https://www.anokaramsey.edu/support/health-and-wellbeing/basic-needs-support/transportation-resources.html) 🤖
 - **Antelope Valley College**: [Bus, shuttle or transit rides](https://www.avc.edu/basic-needs/faq) 🤖
 - **Arizona State University**: [Bus, shuttle or transit rides](https://cfo.asu.edu/transit) 🤖
 - **Arkansas Baptist College**: [Bus, shuttle or transit rides](https://www.arkansasbaptist.edu/student-life/campus-life) 🤖
 - **Art Center College of Design**: [ArtCenter Shuttle](https://www.artcenter.edu/student-life/living-in-los-angeles/transportation.html) 🤖
 - **Auburn University**: [Bus, shuttle or transit rides](https://auburn.edu/administration/transit/) 🤖
 - **Augsburg University**: [Bus, shuttle or transit rides](https://www.augsburg.edu/campuslife/commuter-students/) 🤖
+- **Augustana College**: [Transport to medical appointments](https://www.augustana.edu/student-life/student-counseling-service/process) 🤖
 - **Austin Community College**: [Green Pass for CapMetro](https://offices.austincc.edu/energy-and-sustainability/transportation/)
 - **Averett University**: [Cougar Express shuttle](https://www.averett.edu/student-life/transportation/) 🤖
 - **Bay Path University**: [Bus, shuttle or transit rides](https://www.baypath.edu/student-life/residential-life/graduate-students/) 🤖
@@ -35,7 +37,7 @@
 - **California Baptist University**: [Bus, shuttle or transit rides](https://calbaptist.edu/life-at-cbu/student-support-services/university-card-services/transportation-programs) 🤖
 - **California State Polytechnic University, Pomona**: [Foothill Transit Class Pass](https://www.cpp.edu/transportation/classpass.shtml)
 - **California State University**: [Bus, shuttle or transit rides](https://www.csueastbay.edu/parking/alt-trans/commuter-corner.html) 🤖
-- **California State University Monterey Bay**: [Bus, shuttle or transit rides](https://csumb.edu/transportation/) 🤖
+- **California State University Monterey Bay**: [Bus, shuttle or transit rides](https://csumb.edu/transportation/) 🤖, [Bike rentals and repairs (Otter Cycle Center)](https://csumb.edu/studentlife/) 🤖
 - **California State University, Chico**: [B-Line bus pass](https://www.csuchico.edu/about/office/information-technology/services/spaces/help-desk.shtml) 🤖
 - **California State University, Long Beach**: [Bike U-lock for registering your bike](https://www.csulb.edu/university-police/bike-u-lock-program)
 - **California State University, San Bernardino**: [Bus, shuttle or transit rides](https://www.csusb.edu/parking/transportation-services) 🤖
@@ -109,7 +111,7 @@
 - **Hartnell College**: [Bus, shuttle or transit rides](https://www.hartnell.edu/support/osl/mst.html) 🤖
 - **Hartwick College**: [Bus, shuttle or transit rides](https://www.hartwick.edu/campus-life/around-oneonta/transportation-places-local-events/) 🤖
 - **Hastings College**: [Bike tune-up program (Bronco Bikes)](https://www.hastings.edu/student-life/getting-around-campus/bronco-bikes/) 🤖
-- **Hawkeye Community College**: [Bus, shuttle or transit rides](https://www.hawkeyecollege.edu/students/resources/shuttle) 🤖
+- **Hawkeye Community College**: [Bus, shuttle or transit rides](https://www.hawkeyecollege.edu/students/resources/shuttle) 🤖, [Bike share](https://www.hawkeyecollege.edu/students/activities/recreation-fitness) 🤖
 - **Heartland Community College**: [Bus, shuttle or transit rides](https://www.heartland.edu/about/transportation.html) 🤖
 - **Illinois State University**: [Connect Transit bus rides](https://deanofstudents.illinoisstate.edu/services/offcampus/resources/)
 - **Iona University**: [Gael Express shuttle](https://www.iona.edu/about-commuter-life) 🤖
@@ -241,6 +243,7 @@
 - **The University of Iowa**: [Bus, shuttle or transit rides](https://uiowa.edu/student-life/living-campus) 🤖
 - **The University of Maryland, Baltimore**: [Bus, shuttle or transit rides](https://www.umaryland.edu/shuttlebus/) 🤖
 - **The University of North Carolina at Greensboro**: [Bus, shuttle or transit rides](https://www.uncg.edu/campus-life-resources/student-community-resources/parking-transportation/) 🤖
+- **The University of Oklahoma**: [Walmart Shuttles](https://www.ou.edu/studentlife/campus-activities/winter-resources) 🤖, [SafeRide](https://www.ou.edu/studentlife/campus-activities/winter-resources) 🤖
 - **the University of South Florida**: [Campus shuttle bus](https://www.usf.edu/campus-life/campus-resources.aspx) 🤖
 - **The University of Texas at Arlington**: [Bus, shuttle or transit rides](https://www.uta.edu/pats/transportation/mav-mover-shuttles.php) 🤖
 - **The University of Texas at San Antonio**: [Bus, shuttle or transit rides](https://hcap.utsa.edu/student-success/) 🤖
@@ -447,7 +450,7 @@
 
 - **Humanitas University**: [E-bike charging (Bike Station)](https://www.hunimed.eu/it/servizi/bike-station/) 🤖
 
-## Japan · 29 schools
+## Japan · 30 schools
 
 - **Aichi Bunkyo University**: [School bus from stations (無料スクールバス)](https://www.abu.ac.jp/about/access/) 🤖
 - **Akamon College of Sendai**: [Campus shuttle bus (無料スクールバス)](https://sendai-akamon.ac.jp/school/campus/) 🤖
@@ -466,6 +469,7 @@
 - **Kokugakuin University Hokkaido Junior College**: [Campus shuttle bus (無料スクールバス)](https://www.kokugakuin-jc.ac.jp/yanushi/main.html) 🤖
 - **Kurashiki University of Science and the Arts**: [University bus (Kurashiki)](https://www.kusa.ac.jp/about-university/access/) 🤖
 - **Kyoto College of Graduate Studies for Informatics**: [Campus shuttle bus (校舎間シャトルバス)](https://www.kcg.edu/school-info/support) 🤖
+- **Kyoto Seika University**: [Campus shuttle bus (スクールバス)](https://www.kyoto-seika.ac.jp/campuslife/start.html) 🤖
 - **Mejiro University**: [Campus shuttle bus (スクールバス)](https://www.mejiro.ac.jp/library/access/) 🤖
 - **Niigata Institute of Technology**: [Bus rides](https://www.niit.ac.jp/examinees/campuslife/apartment/) 🤖
 - **Niigata University of Health and Welfare**: [Shuttle bus (無料のスクールバス)](https://www.nuhw.ac.jp/campuslife/town-guide.html) 🤖

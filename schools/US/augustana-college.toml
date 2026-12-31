@@ -39,3 +39,44 @@ limits = "Install on five desktop or laptop computers and five mobile devices. L
 source = "https://www.augustana.edu/about-us/offices/ITS/FAQ/Incoming"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Udemy"
+category = "learning"
+summary = "Free account for Udemy in-depth video tutorials through the college subscription."
+who = "Augustana College students"
+how = "Set up a free account at augustana.udemy.com."
+source = "https://www.augustana.edu/about-us/offices/ITS/resources"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Transport to medical appointments"
+category = "transport"
+summary = "Free transportation options to medical and mental health appointments."
+who = "Augustana College students"
+limits = "For medical and mental health appointments."
+source = "https://www.augustana.edu/student-life/student-counseling-service/process"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "CrisisNow"
+category = "health"
+summary = "Free crisis counseling intervention connecting students with a trained clinical therapist by phone."
+who = "All Augustana College students"
+how = "Call CrisisNow at 309-740-7507."
+source = "https://www.augustana.edu/student-life/student-counseling-service/emergencies"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Printing ($50/year)"
+category = "printing"
+summary = "Automatic complimentary printing credit of $50 per academic year for lab printers."
+who = "All Augustana College students"
+how = "Print on campus lab printers and monitor credit at printing.augustana.edu."
+limits = "$50 per academic year; per-page cost is deducted from the account."
+source = "https://www.augustana.edu/about-us/offices/ITS/Policies/Printing"
+checked = 2027-01-01
+found_by = "script"

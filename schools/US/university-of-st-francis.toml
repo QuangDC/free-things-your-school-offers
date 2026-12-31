@@ -21,3 +21,13 @@ how = "Visit Bernie's Closet; ask Dr. Donna Metlicka (dmetlicka@stfrancis.edu) w
 source = "https://stfrancis.edu/student-life/house/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office 365 download available at no cost to University of St. Francis students."
+who = "University of St. Francis students and employees"
+how = "Follow the download instructions on the Technology Support Center page or submit a TSC ticket."
+source = "https://techsupport.stfrancis.edu/downloading-microsoft-office-365/"
+checked = 2027-01-01
+found_by = "script"

@@ -12,3 +12,25 @@ limits = "Brainfuse online tutoring is limited to 900 minutes per academic year.
 source = "https://www.witcc.edu/student-resources/tutoring/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "One-on-one clinical mental health therapy in person, by phone, or via Zoom."
+who = "Western Iowa Tech Community College students (including online and satellite campuses)"
+how = "Schedule an appointment directly through WIT Counseling Services."
+limits = "Regular college operating hours."
+source = "https://www.witcc.edu/student-resources/counseling/counseling-faqs/"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Campus gym (Dunker Student Center)"
+category = "health"
+summary = "Athletic center with gymnasium, weight room, fitness equipment, walking track, sauna, steam room, and fitness classes."
+who = "Western Iowa Tech Community College students"
+how = "Scan your Western Iowa Tech ID to enter."
+limits = "Student ID required to enter."
+source = "https://www.witcc.edu/campus-life/dunker-student-center/"
+checked = 2027-01-01
+found_by = "script"

@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Eastern Illinois University
 
-**4 offers** · [School website](https://www.eiu.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/eastern-illinois-university.toml)
+**5 offers** · [School website](https://www.eiu.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/eastern-illinois-university.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -22,6 +22,10 @@ Details for each one are under its field below.
 ## Laptops and equipment to borrow · 1
 
 - **[Laptops for students](https://www.eiu.edu/studentsuccess/laptops.php)**: A free used Dell laptop to keep, for students without a reliable one. Limited supply, given by need and availability; usually one per student. Fill in the request form on the Student Success Center page. *For: Enrolled EIU students without reliable access to a working laptop.* Checked 2026-12-30 ✅ 🤖
+
+## Health, counselling and gym · 1
+
+- **[Campus gym (Student Rec Center)](https://www.eiu.edu/studentsuccess/studentsupport.php)**: Informal and formal recreational activities at the Student Rec Center. *For: All Eastern Illinois University students.* Checked 2027-01-01 ✅ 🤖
 
 ## Legal, tax and money help · 1
 

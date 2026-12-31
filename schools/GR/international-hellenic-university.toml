@@ -11,3 +11,14 @@ how = "Through the centre's website (kepsysy.ihu.gr)"
 source = "https://kepsysy.ihu.gr/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Microsoft Azure Dev Tools for Teaching"
+category = "software"
+summary = "Free Microsoft software through Azure Dev Tools for Teaching for instructional, learning, and research purposes."
+who = "IHU students and faculty with an academic Office 365 email account"
+how = "Follow the Azure Dev Tools manual using your academic Office 365 email account."
+limits = "For instructional, learning, and research purposes only."
+source = "https://www.ihu.gr/it-serres"
+checked = 2027-01-01
+found_by = "script"

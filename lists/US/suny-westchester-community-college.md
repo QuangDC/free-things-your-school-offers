@@ -1,15 +1,20 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # SUNY Westchester Community College
 
-**6 offers** · [School website](https://www.sunywcc.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/suny-westchester-community-college.toml)
+**9 offers** · [School website](https://www.sunywcc.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/suny-westchester-community-college.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 2
+## Software and subscriptions · 5
 
-[Microsoft 365](https://www.sunywcc.edu/about/offices-resources/information-technology/it-student-services/student-email-office-365/), [Togetherall](https://www.sunywcc.edu/about/offices-resources/student-affairs/student-life/department-of-mental-health-counseling-services/)
+[ArcGIS](https://www.sunywcc.edu/about/offices-resources/information-technology/free-software-for-wcc/), [MATLAB](https://www.sunywcc.edu/about/offices-resources/information-technology/free-software-for-wcc/), [Microsoft 365](https://www.sunywcc.edu/about/offices-resources/information-technology/it-student-services/student-email-office-365/), [NetTutor](https://www.sunywcc.edu/about/offices-resources/academic-affairs/learning-resources-library-media-it/academic-support-center/nettutor-online-tutoring/), [Togetherall](https://www.sunywcc.edu/about/offices-resources/student-affairs/student-life/department-of-mental-health-counseling-services/)
 
 Details for each one are under its field below.
+
+## Engineering and architecture · 2
+
+- **[ArcGIS](https://www.sunywcc.edu/about/offices-resources/information-technology/free-software-for-wcc/)**: Mapping and GIS software listed as free for students and faculty. Students and faculty only. Access via the WCC Free Software page. *For: SUNY Westchester Community College students and faculty only.* Also for: Science, maths and data. Checked 2027-01-01 ❔ 🤖
+- **[MATLAB](https://www.sunywcc.edu/about/offices-resources/information-technology/free-software-for-wcc/)**: Mathematical computing software provided free for students. Free for students; discounted rate for faculty. Access via the WCC Free Software page. *For: SUNY Westchester Community College students (faculty discounted).* Also for: Science, maths and data. Checked 2027-01-01 ❔ 🤖
 
 ## Papers, notes and storage · 1
 
@@ -19,8 +24,9 @@ Details for each one are under its field below.
 
 - **[Laptops for students](https://library.sunywcc.edu/homepage/studentlaptoploan)**: Laptops provided by the school. Fall and Spring semesters only; first come, first served. Go to the Harold L. Drimmer Library with a valid College ID. *For: Currently registered students who need a laptop for academic work.* Checked 2026-12-30 ❔ 🤖
 
-## Help with classes · 1
+## Help with classes · 2
 
+- **[NetTutor](https://www.sunywcc.edu/about/offices-resources/academic-affairs/learning-resources-library-media-it/academic-support-center/nettutor-online-tutoring/)**: Online tutoring with live tutors, a Q&A Center, and a Paper Center for writing and lab reports. Limited to courses supported by the Academic Support Center; operates around ASC hours. Access through the NetTutor Online Tutoring page. *For: WCC students enrolled in Academic Support Center-supported courses.* Checked 2027-01-01 ✅ 🤖
 - **[Tutoring](https://www.sunywcc.edu/about/offices-resources/academic-affairs/learning-resources-library-media-it/academic-support-center/)**: Tutoring outside class to help with your courses. NetTutor covers only courses supported by the Academic Support Center. Schedule an appointment with the Academic Support Center, or use NetTutor in Brightspace. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Printing · 1

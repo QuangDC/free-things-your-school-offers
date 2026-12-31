@@ -32,3 +32,14 @@ how = "Request at the ARC Library"
 source = "https://arc.losrios.edu/student-resources/library/about-the-library/computers-printing-scanning-and-wifi"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Therapy via Gender Health Center"
+category = "health"
+summary = "In-person or telehealth therapy services offered in partnership with the Gender Health Center."
+who = "Currently enrolled Los Rios students who identify as SGL/2SLGBTQIA+ or questioning"
+how = "Complete the GHC Referral Form online."
+limits = "Must be enrolled in at least one unit per semester."
+source = "https://arc.losrios.edu/campus-life/student-health-and-wellness/mental-health-services/free-therapy-with-gender-health-center"
+checked = 2027-01-01
+found_by = "script"

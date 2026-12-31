@@ -32,3 +32,24 @@ who = "Camden County College students with a student email account"
 source = "https://www.camdencc.edu/student_life/student-perks/software/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "In-person consultations, counseling, and solution-focused therapy sessions with licensed counselors."
+who = "Currently enrolled Camden County College students"
+how = "Schedule through the Center for Counseling and Wellness; telehealth available upon request."
+limits = "Initial consultation and up to six therapy sessions per semester."
+source = "https://www.camdencc.edu/student_life/mental-health-counseling-services/"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Uwill"
+category = "health"
+summary = "Online teletherapy platform with immediate access, direct crisis connection, and wellness programming."
+who = "Camden County College students"
+how = "Access through Uwill's online platform and choose a therapist by preference and focus area."
+source = "https://www.camdencc.edu/student_life/mental-health-counseling-services/"
+checked = 2027-01-01
+found_by = "script"

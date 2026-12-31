@@ -23,3 +23,14 @@ limits = "Closed over winter break."
 source = "https://www.northshore.edu/support/wellness/food-insecurities.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Learning Ally"
+category = "library"
+summary = "Free access to Learning Ally's collection of human-narrated audio textbooks and literature for eligible students."
+who = "Eligible NSCC students with low vision or vision loss"
+how = "Contact Wellness and Accessibility Services / Assistive Labs to set up access with Learning Ally."
+limits = "Limited to eligible students with low vision or vision loss."
+source = "https://www.northshore.edu/support/accessibility/assistive-labs.html"
+checked = 2027-01-01
+found_by = "script"

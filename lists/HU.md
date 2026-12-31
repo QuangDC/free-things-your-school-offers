@@ -1,11 +1,11 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Hungary
 
-**22 offers · 10 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**23 offers · 10 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
-- **[Andrássy University Budapest](HU/andrassy-university-budapest.md)** · 2 offers
+- **[Andrássy University Budapest](HU/andrassy-university-budapest.md)** · 3 offers
 - **[Budapest University of Technology and Economics](HU/budapest-university-of-technology-and-economics.md)** · 3 offers, 1 software and subscriptions
 - **[Corvinus University of Budapest](HU/corvinus-university-of-budapest.md)** · 4 offers, 2 software and subscriptions
 - **[Eötvös Loránd University](HU/eotvos-lorand-university.md)** · 2 offers

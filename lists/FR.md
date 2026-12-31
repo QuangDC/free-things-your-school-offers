@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # France
 
-**145 offers · 74 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**147 offers · 74 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
@@ -55,7 +55,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[Université de Montpellier](FR/universite-de-montpellier.md)** · 2 offers
 - **[Université de Montpellier Paul-Valéry](FR/universite-de-montpellier-paul-valery.md)** · 1 offer
 - **[Université de Nimes](FR/universite-de-nimes.md)** · 2 offers
-- **[Université de Pau et des Pays de l'Adour](FR/universite-de-pau-et-des-pays-de-l-adour.md)** · 2 offers, 1 software and subscriptions
+- **[Université de Pau et des Pays de l'Adour](FR/universite-de-pau-et-des-pays-de-l-adour.md)** · 4 offers, 1 software and subscriptions
 - **[Université de Perpignan](FR/universite-de-perpignan.md)** · 1 offer
 - **[Université de Rennes 2](FR/universite-de-rennes-2.md)** · 1 offer
 - **[Université de Rouen Normandie](FR/universite-de-rouen-normandie.md)** · 1 offer

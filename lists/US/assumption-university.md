@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Assumption University
 
-**4 offers** · [School website](https://www.assumption.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/assumption-university.toml)
+**6 offers** · [School website](https://www.assumption.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/assumption-university.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -18,6 +18,11 @@ Details for each one are under its field below.
 ## Papers, notes and storage · 1
 
 - **[Microsoft 365](https://www.assumption.edu/people-and-departments/organization-listing/information-technology-media-services)**: Cloud-based Microsoft Office apps such as Word, Excel and PowerPoint. *For: All students.* Checked 2026-12-31 ❔ 🤖
+
+## Help with classes · 2
+
+- **[Aaron T. Beck Institute events](https://www.assumption.edu/graduate/clinical-counseling-psychology)**: Events featuring world-renowned CBT practitioners hosted by the Aaron T. Beck Institute for Cognitive Studies. For students in the Clinical Counseling Psychology program. Attend events hosted by the Aaron T. Beck Institute on campus. *For: Clinical Counseling Psychology graduate students at Assumption University.* Checked 2027-01-01 ✅ 🤖
+- **[MTEL exam prep workshop](https://www.assumption.edu/graduate/school-counseling)**: Workshop preparing graduate students for the MTEL exam. Offered every Fall and Spring; program students only. Offered through the School Counseling graduate program. *For: School Counseling graduate students at Assumption University.* Checked 2027-01-01 ✅ 🤖
 
 ## Printing · 1
 

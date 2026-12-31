@@ -39,3 +39,14 @@ limits = "License covers up to 500 tests, running January 2026 to January 2027."
 source = "https://www.tacomacc.edu/about/newsroom/_summer2025_spring2026/mos-certification"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free and confidential individual counseling, groups, workshops, and mental health/career support in person or via telehealth."
+who = "Enrolled Tacoma Community College students"
+how = "Book via Titanium Online Schedule; in-person sessions are in Building 7, online via Doxy.me or Zoom."
+limits = "No telehealth for students residing outside WA state; very limited basis in Summer Quarter (1 counselor Mon-Thu 10am-3pm)."
+source = "https://www.tacomacc.edu/tcc-life/life-resources/counseling"
+checked = 2027-01-01
+found_by = "script"

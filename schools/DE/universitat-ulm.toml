@@ -11,3 +11,14 @@ how = "Book an individual session with the psychosocial counselling service (PBS
 source = "https://www.uni-ulm.de/studium/studieren-an-der-uni-ulm/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "FIT4U support (FIT4U-Projekt)"
+category = "learning"
+summary = "Free German language courses, networking events, career coaching, workshops, and seminars for international degree-seeking students."
+who = "International degree-seeking students at Ulm University"
+how = "Join the FIT community via the FIT4U-Projekt page linked from Ulm University."
+limits = "For international students intending to graduate in Germany (DAAD/BMBF funded)."
+source = "https://www.uni-ulm.de/studium/studieren-an-der-uni-ulm/studienlernwerkstatt/"
+checked = 2027-01-01
+found_by = "script"

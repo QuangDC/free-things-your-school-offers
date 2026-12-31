@@ -29,3 +29,13 @@ how = "Log in with your VCC student account."
 source = "https://www.vcc.ca/student-life/new-student-orientation/getting-set-up/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Togetherall"
+category = "health"
+summary = "Free, anonymous peer-support mental health platform available 24/7."
+who = "Vancouver Community College students"
+how = "Access via the VCC Counselling page."
+source = "https://www.vcc.ca/student-life/student-support-and-concerns/counselling/"
+checked = 2027-01-01
+found_by = "script"

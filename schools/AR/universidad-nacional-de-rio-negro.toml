@@ -33,3 +33,13 @@ limits = "Enrolment certificate must be renewed as the Students office sets"
 source = "https://www.unrn.edu.ar/section/59/bibliotecas.html"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Environmental course (curso virtual autogestionable)"
+category = "learning"
+summary = "Self-paced, certified online course Introduction to Environmental Issues offered during the first semester."
+who = "Undergraduate students at UNRN Sede Alto Valle - Valle Medio"
+limits = "Sede Alto Valle - Valle Medio only; available during the first semester."
+source = "https://www.unrn.edu.ar/noticias/La-Sede-Alto-Valle--Valle-Medio-lanza-un-curso-virtual-autogestionable-sobre-problematicas-ambientales-5060"
+checked = 2027-01-01
+found_by = "script"

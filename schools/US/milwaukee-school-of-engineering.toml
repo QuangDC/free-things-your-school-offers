@@ -11,3 +11,25 @@ how = "Visit lawforlearners.com; the Dean of Students Office (CC345) can help."
 source = "https://www.msoe.edu/campus-experience/dean-of-students/student-resources/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Health care"
+category = "health"
+summary = "Acute illness and injury care by a nurse practitioner, short-term prescriptions, and point-of-care lab tests like strep or flu."
+who = "Actively enrolled MSOE students"
+how = "Request an appointment online or email health@msoe.edu with questions."
+limits = "Business hours only; excludes non-enrolled students, alumni, faculty, and staff; limited point-of-care lab testing."
+source = "https://www.msoe.edu/campus-experience/campus-and-community-resources/counseling-health-services/health-services/"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Individual therapy services provided by Counseling Services practitioners."
+who = "All enrolled MSOE students"
+how = "First-come, first-served basis; wait time is typically about 1 week for a first appointment."
+limits = "No session limit; typically every 1-3 weeks depending on demand and need. Closed in June and July each year."
+source = "https://www.msoe.edu/campus-experience/campus-and-community-resources/counseling-health-services/counseling-services/counseling-services-faqs/"
+checked = 2027-01-01
+found_by = "script"

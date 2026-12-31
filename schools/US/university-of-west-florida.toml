@@ -33,3 +33,13 @@ limits = "Access ends after you graduate or leave UWF; save your history by link
 source = "https://uwf.edu/academic-affairs/departments/teaching-learning-and-technology/technology-resources/linkedin-learning/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Inceptia student loan help"
+category = "other"
+summary = "Free guidance and repayment assistance on federal student loan obligations through nonprofit partner Inceptia."
+who = "University of West Florida students"
+how = "Visit Inceptia's Student Knowledge HQ at HeroKnowl.org or respond to counselor outreach."
+source = "https://uwf.edu/offices/financial-aid/"
+checked = 2027-01-01
+found_by = "script"

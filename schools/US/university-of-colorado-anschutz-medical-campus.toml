@@ -31,3 +31,13 @@ how = "Board at Fitzsimons Station on the R Line."
 source = "https://library.cuanschutz.edu/about/visit"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "EndNote"
+category = "software"
+summary = "Reference and bibliography management software for university students, faculty, and staff."
+who = "University of Colorado Anschutz students, faculty, and staff"
+how = "Request through the IT Service Catalog (Classroom Software)."
+source = "https://support.cuanschutz.edu/TDClient/277/Portal/Requests/ServiceCatalog/Category/1381/Classroom-Software"
+checked = 2027-01-01
+found_by = "script"

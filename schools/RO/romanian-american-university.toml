@@ -11,3 +11,14 @@ how = "Use the RAU Library website; create your account with your @student.rau.r
 source = "https://www.rau.ro/library/?lang=en"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Azure Dev Tools for Teaching"
+category = "software"
+summary = "Free academic downloads of Microsoft software such as Windows, SQL Server, Visual Studio, and Office."
+who = "Romanian-American University students, master's students, and faculty"
+how = "Activate your @student.rau.ro email account, then sign in to the RAU Azure Dev Tools for Teaching portal with it."
+limits = "Account stays active permanently, but may be suspended after long inactivity until reactivated by the administrator."
+source = "https://www.rau.ro/conturi-online-studenti-ura/"
+checked = 2027-01-01
+found_by = "script"

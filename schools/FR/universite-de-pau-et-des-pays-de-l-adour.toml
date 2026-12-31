@@ -23,3 +23,25 @@ limits = "Offered on the Anglet, Bayonne and Pau campuses"
 source = "https://formation.univ-pau.fr/fr/vie-etudiante/sante-social-et-handicap/espace-sante-etudiant.html"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Cinema tickets (places de cinéma gratuites)"
+category = "culture"
+summary = "Monthly distribution of free tickets to Le Méliès arthouse cinema in Pau for UPPA students."
+who = "UPPA students"
+how = "Pick up tickets during the monthly distribution at La Centrifugeuse on the Pau campus."
+limits = "Monthly distribution; Pau campus / Le Méliès cinema."
+source = "https://www.univ-pau.fr/fr/agenda/ve-2025-11-05-distribution-de-places-gratuites-pour-les-etudiants-cinema-melies.html"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Vegetable baskets (paniers de légumes frais)"
+category = "food"
+summary = "Free fresh vegetable baskets distributed to enrolled UPPA students on campuses (UPPA Solidarité)."
+who = "Enrolled UPPA students"
+how = "Reserve your basket in advance and bring a bag to pick up at the designated campus point."
+limits = "Limited number of baskets; reservation required."
+source = "https://www.univ-pau.fr/fr/agenda/uppa-solidarite/archives2025-26/ve-2025-10-14-distribution-gratuite-de-legumes-frais-a-mont-de-marsan.html"
+checked = 2027-01-01
+found_by = "script"

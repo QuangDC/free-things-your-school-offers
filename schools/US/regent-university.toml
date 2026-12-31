@@ -51,3 +51,14 @@ limits = "Limited Google Drive storage. Accounts not used for 5+ years may be de
 source = "https://www.regent.edu/information-technology/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "AV equipment loans"
+category = "hardware"
+summary = "Borrow projectors, cameras, and portable speakers with microphones from Media Services."
+who = "Regent University community"
+how = "Email avmedia@regent.edu to check out equipment."
+limits = "A fee is charged for damaged equipment."
+source = "https://www.regent.edu/information-technology/media-services/"
+checked = 2027-01-01
+found_by = "script"

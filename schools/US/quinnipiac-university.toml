@@ -29,3 +29,13 @@ limits = "Quinnipiac does not provide Adobe Creative Cloud accounts to students.
 source = "https://qilt.qu.edu/knowledge-resources-learnings-posts/adobe-express-how-do-i-access-adobe-express"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Counseling services in partnership with Hartford HealthCare for mental health issues and life situations, plus 24/7 licensed provider access."
+who = "Quinnipiac University students"
+how = "Schedule an appointment online or call the 24/7 licensed mental health provider line at 203-407-4020, option #3."
+source = "https://www.qu.edu/student-life/health-and-wellness/counseling-and-mental-health-services/"
+checked = 2027-01-01
+found_by = "script"

@@ -41,3 +41,24 @@ who = "All FRCC students"
 source = "http://news.frontrange.edu/2025/08/22/wolf-welcome-at-frcc-your-questions-answered-resources-to-help-you-thrive/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "BetterMynd"
+category = "health"
+summary = "Free 50-minute live video therapy sessions on BetterMynd with a diverse network of licensed mental health counselors."
+who = "Currently enrolled Front Range Community College students"
+how = "Book video therapy sessions via the BetterMynd platform linked on the FRCC counseling page."
+limits = "Up to 6 free online therapy sessions per academic year; students 18 years and older only; day, night, and weekend availability."
+source = "https://www.frontrange.edu/student-experience/support-services/mental-health-counseling/index.html"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Math & Writing Centers"
+category = "learning"
+summary = "Free drop-in, subject-specific math and writing support offered through the Academic Success Center."
+who = "Front Range Community College students"
+how = "Drop in at any FRCC campus Academic Success Center or online."
+source = "https://www.frontrange.edu/student-experience/academic-support/academic-success-centers/academic-resources.html"
+checked = 2027-01-01
+found_by = "script"

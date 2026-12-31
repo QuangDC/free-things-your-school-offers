@@ -12,3 +12,23 @@ limits = "Ends when you graduate or leave; one university device plus up to two 
 source = "https://www.etamu.edu/adobe/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free individual, group, in-person, and online counseling appointments and workshops."
+who = "East Texas A&M University students"
+how = "Schedule an appointment or call the Counseling Center at 903.886.5145."
+source = "https://www.etamu.edu/counseling-center/get-help/"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Printing"
+category = "printing"
+summary = "Free printing and mobile printing via the Lexmark print service."
+who = "Current ETAMU students, faculty, and staff"
+how = "Set up your Lexmark account at the information desk and upload documents to print."
+source = "https://www.etamu.edu/technology-and-study-spaces/"
+checked = 2027-01-01
+found_by = "script"

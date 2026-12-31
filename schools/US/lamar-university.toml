@@ -22,3 +22,13 @@ limits = "Paid through student fees; online-only students contact the Student He
 source = "https://www.lamar.edu/students/student-affairs/student-health-center/counseling-services/timelycare-virtual.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Download Microsoft Office 365 software free of charge."
+who = "Lamar University students, faculty, and staff"
+how = "Download through the IT Services software page."
+source = "https://www.lamar.edu/it-services-and-support/software.html"
+checked = 2027-01-01
+found_by = "script"

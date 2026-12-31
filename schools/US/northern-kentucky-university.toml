@@ -43,3 +43,22 @@ limits = "Up to five Windows or Mac computers or tablets; licence ends when you 
 source = "https://servicedesk.nku.edu/TDClient/2436/Portal/KB/ArticleDet?ID=122641"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "OneDrive (unlimited)"
+category = "storage"
+summary = "Unlimited cloud storage on Microsoft OneDrive for saving, editing, and sharing files across devices."
+who = "All Northern Kentucky University students"
+how = "Access through your NKU Microsoft 365 account."
+source = "https://www.nku.edu/it/resources/student-tech-guide/index.html"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Togetherall"
+category = "health"
+summary = "Togetherall online peer mental health support platform free for NKU students."
+who = "Northern Kentucky University students"
+source = "https://www.nku.edu/student-wellness-education/index.html"
+checked = 2027-01-01
+found_by = "script"

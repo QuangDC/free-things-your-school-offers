@@ -57,3 +57,34 @@ who = "Students."
 source = "https://www.edgehill.ac.uk/departments/support/ls/digitalskills/linkedinlearning/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Download and install the full Microsoft Office suite on up to 5 devices."
+who = "Edge Hill University students and staff"
+how = "Download through the IT Services MS Office for Students page."
+limits = "Up to 5 devices."
+source = "https://www.edgehill.ac.uk/departments/support/ls/digitalskills/free-software/"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Caption.Ed"
+category = "software"
+summary = "Automatic live captions in Google Chrome for live Blackboard Collaborate sessions and pre-recorded course content."
+who = "Edge Hill University learners"
+how = "Email the Library and Learning Services address listed on the page to request a free account."
+source = "https://www.edgehill.ac.uk/departments/support/ls/digitalskills/free-software/"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Edge Well 24/7"
+category = "health"
+summary = "Confidential 24/7 support line and Wisdom App for personal, emotional, and practical challenges."
+who = "Edge Hill University students"
+how = "Call 0800 028 3766 or download the Wisdom App."
+source = "https://www.edgehill.ac.uk/departments/support/studentservices/wellbeing/self-help-resources/"
+checked = 2027-01-01
+found_by = "script"

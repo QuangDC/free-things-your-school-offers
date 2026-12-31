@@ -3,17 +3,18 @@
 
 **Good for:** Explaining, summarising, coding help. Check your course rules first.
 
-128 offers · 117 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+131 offers · 119 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
 - [GitHub Copilot Student](https://docs.github.com/en/copilot/how-tos/copilot-on-github/set-up-copilot/enable-copilot/set-up-for-students): AI coding assistant with unlimited code completions plus a set allowance for chat and agent use.
 - [Camber Student plan](https://education.github.com/pack): An AI agent for data and scientific work.
 
-## United States · 66 schools
+## United States · 68 schools
 
 - **Alvernia University**: [Grammarly Premium](https://www.alvernia.edu/current-students/academic-success-center) 🤖
 - **Arizona State University**: [ChatGPT Edu](https://ai.asu.edu/ai-tools/chatgpt-edu)
+- **Benedict College**: [Grammarly Premium](https://benedict.edu/campus-life/academic-support-student-accommodations/writing-lab/) 🤖
 - **Boise State University**: [Boisestate.ai AI platform](https://talk.confluence.boisestate.edu/wiki/spaces/LTS/pages/2821980180/boisestate.ai+FAQs) 🤖
 - **Brigham Young University**: [Microsoft Copilot Enterprise](https://genai.byu.edu/microsoft-announcement) 🤖
 - **Brigham Young University–Idaho**: [ChatGPT Edu](https://www.byui.edu/ai/tools/chatgpt) 🤖
@@ -49,6 +50,7 @@
 - **Prescott College**: [Grammarly Premium](https://tech.prescott.edu/) 🤖
 - **Ramapo College**: [Google Gemini](https://www.ramapo.edu/its/ai-tools-rcnj/) 🤖, [NotebookLM](https://www.ramapo.edu/its/ai-tools-rcnj/) 🤖
 - **Rensselaer Polytechnic Institute**: [ChatGPT](https://lally.rpi.edu/student-life) 🤖
+- **Richard Stockton College of New Jersey**: [Microsoft Copilot Chat](https://stockton.edu/information-technology/resources/index.html) 🤖, [Google Gemini](https://stockton.edu/information-technology/resources/index.html) 🤖
 - **Salt Lake Community College**: [Microsoft Copilot AI for students](https://support.slcc.edu/TDClient/105/Portal/KB/Article/5277/An-AI-for-Students-Copilot) 🤖
 - **San Diego State University**: [ChatGPT Edu](https://it.sdsu.edu/services/ai/chatgpt-edu)
 - **San José State University**: [ChatGPT](https://www.sjsu.edu/it/services/applications/chatgpt/index.php)

@@ -33,3 +33,14 @@ limits = "All OneDrive access ends when you are no longer enrolled; the account 
 source = "https://www.eh-freiburg.de/studienservices/im-studium/onlinezugaenge/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Kids' meals at Mensa (Kinderteller)"
+category = "food"
+summary = "Children under age 6 of students receive an extra free kids' plate with their parent's meal at Freiburg Studierendenwerk cafeterias."
+who = "Children under 6 of EH Freiburg students"
+how = "Order together with a parent's meal at Freiburg Studierendenwerk Mensas."
+limits = "Children under 6 only; accompanied by parent purchasing a meal."
+source = "https://www.eh-freiburg.de/studienservices/beratungsstellen/studieren-mit-kind/"
+checked = 2027-01-01
+found_by = "script"

@@ -12,3 +12,23 @@ limits = "Black and white only; only for coursework and academic research; no sy
 source = "https://benedict.edu/print-copy-scan/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Grammarly Premium"
+category = "software"
+summary = "Grammarly Premium writing and editing assistant account for desktop, Word, email, and browsers."
+who = "Benedict College students, staff, and faculty"
+how = "Go to grammarly.com/edu, select Join Your Organization, and sign up with your @my.benedict.edu email."
+source = "https://benedict.edu/campus-life/academic-support-student-accommodations/writing-lab/"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Tutoring (Student Success Center)"
+category = "learning"
+summary = "Group and personalized instructional assistance for academic and personal college skills."
+who = "All Benedict College students (first-year through graduate)"
+how = "Visit the lower level of the Learning Resource Center (Mon–Thu 8:30 a.m.–8:30 p.m., Fri 8:30 a.m.–5:00 p.m.)."
+source = "https://benedict.edu/campus-life/academic-support-student-accommodations/"
+checked = 2027-01-01
+found_by = "script"

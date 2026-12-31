@@ -12,3 +12,14 @@ limits = "Scheduled counseling up to 12 visits per year; under-18s need a parent
 source = "https://www.callutheran.edu/students/health-services/timelycare.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free, confidential counseling and mental health support (CAPS) for undergraduate and graduate students."
+who = "Degree-seeking students enrolled at Cal Lutheran"
+how = "Schedule an in-person, phone, or hybrid appointment with CAPS."
+limits = "Degree-seeking students only."
+source = "https://www.callutheran.edu/students/counseling/"
+checked = 2027-01-01
+found_by = "script"

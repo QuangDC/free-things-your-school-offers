@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # University of New Hampshire
 
-**4 offers** · [School website](https://www.unh.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/university-of-new-hampshire.toml)
+**5 offers** · [School website](https://www.unh.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/university-of-new-hampshire.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -26,3 +26,7 @@ Details for each one are under its field below.
 ## Laptops and equipment to borrow · 1
 
 - **[Semester laptop loan](https://students.unh.edu/support-advocacy/basic-needs/additional-resources)**: A loaner laptop for a full semester. Needs approval each semester; stock is low and there is a waitlist. Fill in the Loaner Laptop Request Form. *For: Undergraduate and graduate students who cannot afford the technology they need.* Checked 2026-12-30 ❔
+
+## Help with classes · 1
+
+- **[Tutoring](https://www.unh.edu/ceps/physics-astronomy/physics-assistance-resources-center)**: Academic tutoring for many University of New Hampshire courses through the Center for Academic Resources. Covers many UNH courses. Access through the Center for Academic Resources. *For: University of New Hampshire students.* Checked 2027-01-01 ✅ 🤖

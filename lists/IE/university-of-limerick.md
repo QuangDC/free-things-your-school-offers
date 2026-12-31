@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # University of Limerick
 
-**6 offers** · [School website](https://www.ul.ie/) · [All schools in Ireland](../IE.md) · [Edit this school](../../schools/IE/university-of-limerick.toml)
+**7 offers** · [School website](https://www.ul.ie/) · [All schools in Ireland](../IE.md) · [Edit this school](../../schools/IE/university-of-limerick.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -31,3 +31,7 @@ Details for each one are under its field below.
 ## Papers, notes and storage · 1
 
 - **[Microsoft 365](https://www.ul.ie/itd/student-it-services/software-for-students)**: Microsoft Office apps such as Word, Excel and PowerPoint. Available 24 hours after you complete registration. Follow the download instructions on Topdesk. *For: Students.* Checked 2026-12-30 ✅ 🤖
+
+## Health, counselling and gym · 1
+
+- **[Counselling](https://www.ul.ie/student-affairs/counselling-service)**: Free, confidential mental health counselling and drop-in sessions (50-minute appointments) during normal working hours. Open Mon-Fri 9am-5pm; 50-minute sessions. Visit during drop-in hours (10-11:40am Mon-Fri in semester, Tue/Thu off semester) or access online via the service page. *For: University of Limerick students.* Checked 2027-01-01 ✅ 🤖

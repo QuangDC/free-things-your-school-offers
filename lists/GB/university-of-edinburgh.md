@@ -1,15 +1,19 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # University of Edinburgh
 
-**6 offers** · [School website](https://www.ed.ac.uk) · [All schools in United Kingdom](../GB.md) · [Edit this school](../../schools/GB/university-of-edinburgh.toml)
+**8 offers** · [School website](https://www.ed.ac.uk) · [All schools in United Kingdom](../GB.md) · [Edit this school](../../schools/GB/university-of-edinburgh.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 2
+## Software and subscriptions · 4
 
-[LinkedIn Learning](https://information-services.ed.ac.uk/help-consultancy/is-skills/linkedin-learning/about-linkedin-learning), [Microsoft 365](https://information-services.ed.ac.uk/help-consultancy/is-skills/programmes-courses-and-toolkits/tailored-courses-and-presentations/making-the-most-of-it)
+[Azure Dev Tools for Teaching](https://information-services.ed.ac.uk/computing/desktop-personal/software/main-software-deals/microsoft/azure), [LinkedIn Learning](https://information-services.ed.ac.uk/help-consultancy/is-skills/linkedin-learning/about-linkedin-learning), [Microsoft 365](https://information-services.ed.ac.uk/help-consultancy/is-skills/programmes-courses-and-toolkits/tailored-courses-and-presentations/making-the-most-of-it), [SensusAccess](https://information-services.ed.ac.uk/computing/desktop-personal/software/main-software-deals/adobe/accessibility-statements/illustrator)
 
 Details for each one are under its field below.
+
+## Computing and IT · 1
+
+- **[Azure Dev Tools for Teaching](https://information-services.ed.ac.uk/computing/desktop-personal/software/main-software-deals/microsoft/azure)**: Free access to selected Microsoft developer and software products through the Azure Dev Tools portal. Teaching and research use only; not for administrative use. Sign in to the Azure Dev Tools for Teaching portal with your Office 365 login. *For: University of Edinburgh staff and students in all Schools.* Checked 2027-01-01 ✅ 🤖
 
 ## Engineering and architecture · 1
 
@@ -31,3 +35,7 @@ Details for each one are under its field below.
 
 - **[Period products on campus or by post](https://www.ed.ac.uk/students/finance/cost-of-living-help/free-services-and-discounts-for-students)**: Pads, tampons and Mooncups can be collected on campus or sent to your home. None stated on the overview page. Pick up at campus locations or request home delivery through the period products page. *For: University of Edinburgh students.* Checked 2026-12-30 ✅
 - **[Period products, including Mooncups and home delivery](https://www.ed.ac.uk/students/finance/cost-of-living-help/free-services-and-discounts-for-students)**: Pads, tampons and reusable menstrual cups to pick up on campus or have delivered. Scottish law also requires free provision in public places, so this partly overlaps with general entitlement. Collect from listed campus locations, or use the home delivery option. *For: University of Edinburgh students.* Checked 2026-12-30 ✅
+
+## Everything else · 1
+
+- **[SensusAccess](https://information-services.ed.ac.uk/computing/desktop-personal/software/main-software-deals/adobe/accessibility-statements/illustrator)**: Accessible document conversion service for University of Edinburgh students and staff. Use through the University of Edinburgh SensusAccess page. *For: University of Edinburgh staff and students.* Checked 2027-01-01 ✅ 🤖

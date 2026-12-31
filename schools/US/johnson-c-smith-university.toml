@@ -51,3 +51,14 @@ who = "Students."
 source = "https://www.jcsu.edu/life-jcsu/health-and-wellness"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Interlibrary loan"
+category = "library"
+summary = "Borrow books and journal articles from other libraries worldwide through the OCLC network."
+who = "Johnson C. Smith University students, staff, and faculty"
+how = "Request through the James B. Duke Memorial Library ILL page."
+limits = "Borrower may choose to pay or cancel if a lending library charges a fee; liable for loss/damage; no videos/audio/dissertations."
+source = "https://www.library.jcsu.edu/interlibrary-loans/"
+checked = 2027-01-01
+found_by = "script"

@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Evangelische Hochschule Freiburg
 
-**3 offers** · [School website](https://www.eh-freiburg.de/) · [All schools in Germany](../DE.md) · [Edit this school](../../schools/DE/evangelische-hochschule-freiburg.toml)
+**4 offers** · [School website](https://www.eh-freiburg.de/) · [All schools in Germany](../DE.md) · [Edit this school](../../schools/DE/evangelische-hochschule-freiburg.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -19,3 +19,7 @@ Details for each one are under its field below.
 ## Books and library · 1
 
 - **[Badische Landesbibliothek e-media (e-Medien der BLB)](https://www.eh-freiburg.de/bibliothek/onlinekataloge/)**: Free online access to the state library's e-media: databases, e-books and e-journals. Register online with the Badische Landesbibliothek using the link on the library page. *For: Enrolled students of EH Freiburg.* Checked 2026-12-31 ✅ 🤖
+
+## Food · 1
+
+- **[Kids' meals at Mensa (Kinderteller)](https://www.eh-freiburg.de/studienservices/beratungsstellen/studieren-mit-kind/)**: Children under age 6 of students receive an extra free kids' plate with their parent's meal at Freiburg Studierendenwerk cafeterias. Children under 6 only; accompanied by parent purchasing a meal. Order together with a parent's meal at Freiburg Studierendenwerk Mensas. *For: Children under 6 of EH Freiburg students.* Checked 2027-01-01 ✅ 🤖

@@ -30,3 +30,14 @@ who = "Students."
 source = "https://southbend.iu.edu/students/student-support-services/counseling-center/index.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Drop-in peer tutoring for writing, reading, computer science, math, sciences, and other subjects in person and on Zoom."
+who = "Indiana University South Bend students"
+how = "Download the Penji app, log in with IU credentials, and check in for Writers' Room or ACE Tutoring."
+limits = "Locations: 1st floor Schurz Library, Northside 207 (CS/Informatics), and Zoom."
+source = "https://southbend.iu.edu/students/academic-success-programs/academic-centers-for-excellence/index.html"
+checked = 2027-01-01
+found_by = "script"

@@ -1,11 +1,11 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # United Kingdom
 
-**569 offers · 172 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**579 offers · 172 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
-- **[Abertay University Dundee](GB/abertay-university-dundee.md)** · 5 offers, 1 software and subscriptions
+- **[Abertay University Dundee](GB/abertay-university-dundee.md)** · 6 offers, 1 software and subscriptions
 - **[Aberystwyth University](GB/aberystwyth-university.md)** · 1 offer, 1 software and subscriptions
 - **[Anglia Ruskin University](GB/anglia-ruskin-university.md)** · 3 offers, 2 software and subscriptions
 - **[Arden University](GB/arden-university.md)** · 3 offers
@@ -40,7 +40,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[De Montfort University](GB/de-montfort-university.md)** · 4 offers, 2 software and subscriptions
 - **[Doncaster College](GB/doncaster-college.md)** · 2 offers
 - **[Dudley College of Technology](GB/dudley-college-of-technology.md)** · 1 offer
-- **[Edge Hill University](GB/edge-hill-university.md)** · 6 offers, 1 software and subscriptions
+- **[Edge Hill University](GB/edge-hill-university.md)** · 9 offers, 3 software and subscriptions
 - **[Edinburgh Napier University](GB/edinburgh-napier-university.md)** · 3 offers, 3 software and subscriptions
 - **[Falmouth University](GB/falmouth-university.md)** · 1 offer, 1 software and subscriptions
 - **[Futureworks](GB/futureworks.md)** · 3 offers, 1 software and subscriptions
@@ -131,7 +131,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[University of Chester](GB/university-of-chester.md)** · 7 offers, 4 software and subscriptions
 - **[University of Cumbria](GB/university-of-cumbria.md)** · 8 offers, 8 software and subscriptions
 - **[University of Derby](GB/university-of-derby.md)** · 2 offers, 2 software and subscriptions
-- **[University of Edinburgh](GB/university-of-edinburgh.md)** · 6 offers, 2 software and subscriptions
+- **[University of Edinburgh](GB/university-of-edinburgh.md)** · 8 offers, 4 software and subscriptions
 - **[University of Essex](GB/university-of-essex.md)** · 3 offers, 1 software and subscriptions
 - **[University of Exeter](GB/university-of-exeter.md)** · 7 offers, 5 software and subscriptions
 - **[University of Glasgow](GB/university-of-glasgow.md)** · 5 offers
@@ -151,7 +151,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[University of Portsmouth](GB/university-of-portsmouth.md)** · 8 offers
 - **[University of Salford](GB/university-of-salford.md)** · 10 offers, 5 software and subscriptions
 - **[University of Sheffield](GB/university-of-sheffield.md)** · 4 offers, 2 software and subscriptions
-- **[University of Southampton](GB/university-of-southampton.md)** · 2 offers, 1 software and subscriptions
+- **[University of Southampton](GB/university-of-southampton.md)** · 3 offers, 1 software and subscriptions
 - **[University of St. Andrews](GB/university-of-st-andrews.md)** · 6 offers, 3 software and subscriptions
 - **[University of Staffordshire](GB/university-of-staffordshire.md)** · 4 offers, 1 software and subscriptions
 - **[University of Stirling](GB/university-of-stirling.md)** · 5 offers, 3 software and subscriptions
@@ -163,7 +163,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[University of the West of England, Bristol](GB/university-of-the-west-of-england-bristol.md)** · 5 offers, 3 software and subscriptions
 - **[University of the West of Scotland](GB/university-of-the-west-of-scotland.md)** · 4 offers, 2 software and subscriptions
 - **[University of Wales Trinity Saint David](GB/university-of-wales-trinity-saint-david.md)** · 4 offers, 2 software and subscriptions
-- **[University of Warwick](GB/university-of-warwick.md)** · 3 offers, 2 software and subscriptions
+- **[University of Warwick](GB/university-of-warwick.md)** · 6 offers, 2 software and subscriptions
 - **[University of Westminster](GB/university-of-westminster.md)** · 9 offers, 4 software and subscriptions
 - **[University of Winchester](GB/university-of-winchester.md)** · 3 offers
 - **[University of Wolverhampton](GB/university-of-wolverhampton.md)** · 3 offers, 2 software and subscriptions

@@ -30,3 +30,34 @@ who = "All University of Warwick staff and students"
 source = "https://warwick.ac.uk/services/idg/learning-resources/knowledge/student-it-induction/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Get It For Me (interlibrary loan)"
+category = "library"
+summary = "Library requests to buy items or borrow books, chapters, articles, and theses from other libraries at no cost."
+who = "Current University of Warwick staff and students"
+how = "Submit a Get It For Me request using the online request form."
+limits = "For private study and research only; electronic delivery where possible; replacement costs if lost or damaged."
+source = "https://warwick.ac.uk/services/library/using/get-it-for-me/"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Postal loans"
+category = "library"
+summary = "Postal delivery of standard loan library books for borrowers who cannot visit campus."
+who = "University of Warwick staff and students"
+how = "Submit a Request a Postal Loan form."
+limits = "Standard loan books only; allow up to 10 days; excludes requested items, special collections, archives, and fragile items."
+source = "https://warwick.ac.uk/services/library/using/get-it-for-me/"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Library online courses"
+category = "learning"
+summary = "Online library courses covering topics such as referencing support and avoiding plagiarism."
+who = "All University of Warwick students"
+source = "https://warwick.ac.uk/services/library/?location=more_links"
+checked = 2027-01-01
+found_by = "script"

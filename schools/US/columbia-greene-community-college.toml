@@ -59,3 +59,14 @@ how = "Download from the Tools for Students page (Windows or Mac)."
 source = "https://www.columbiagreene.edu/student-life/accessibility-services/tools-for-students/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Library Skills course"
+category = "learning"
+summary = "Self-paced online course covering research skills, academic integrity, and updated guidance on AI use."
+who = "Columbia-Greene Community College students"
+how = "Email reference@sunycgcc.edu or fill out the contact form on the Library Skills Courses page."
+limits = "Self-paced online; enrollment available throughout the semester."
+source = "https://www.columbiagreene.edu/academics/library/library-skills-courses/"
+checked = 2027-01-01
+found_by = "script"

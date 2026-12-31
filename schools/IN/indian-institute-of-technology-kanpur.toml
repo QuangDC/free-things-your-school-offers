@@ -11,3 +11,14 @@ how = "Sign up with your IITK email ID at yourdost.com or in the YourDOST app"
 source = "https://iitk.ac.in/cmhw/pages/external-counselling"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "One-on-one therapy with trained counsellors, including regular sessions and in-person or online Single Session Therapy."
+who = "IIT Kanpur students"
+how = "Book an appointment through IIT Kanpur Counselling Service (CMHW)."
+limits = "Single Session Therapy can be re-booked after two weeks; not recommended for severe or long-standing conditions."
+source = "https://iitk.ac.in/cmhw/pages/individual-therapy"
+checked = 2027-01-01
+found_by = "script"

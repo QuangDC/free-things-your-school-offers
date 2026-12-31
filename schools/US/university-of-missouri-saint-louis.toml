@@ -22,3 +22,24 @@ how = "Follow the library's News Resources link to activate."
 source = "https://www.umsl.edu/library/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "TritonApps"
+category = "software"
+summary = "Remote application service to use software such as Word, Excel, and SPSS from on or off campus."
+who = "University of Missouri–St. Louis students"
+how = "Access online via TritonApps."
+source = "https://www.umsl.edu/technology/student-technology-guide/index.html"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Cloud-based Microsoft 365 productivity tools and apps accessible online 24/7."
+who = "UMSL students"
+how = "Sign in to the Microsoft 365 portal with SSO@umsystem.edu and password."
+limits = "Many of the products are free of charge."
+source = "https://www.umsl.edu/technology/support/faqs/microsoft-office-365.html"
+checked = 2027-01-01
+found_by = "script"

@@ -33,3 +33,25 @@ limits = "Up to five personal devices."
 source = "https://windward.hawaii.edu/services-for-students/tutoring/ka-piko/student-tech-support/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Laptops for students"
+category = "hardware"
+summary = "Borrow a Windows or Mac laptop or Chromebook for the semester from the Windward CC Library at no cost."
+who = "Current Windward CC students"
+how = "Call 808-235-7436 or email wcclib@hawaii.edu to inquire."
+limits = "Semester loan; first-come, first-served basis."
+source = "https://windward.hawaii.edu/services-for-%20students/tutoring/ka-piko/student-tech-%20support/"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Wi-Fi hotspot loan"
+category = "hardware"
+summary = "Borrow a Wi-Fi hotspot for off-campus internet access for the semester from the Windward CC Library at no cost."
+who = "Current Windward CC students"
+how = "Call 808-235-7436 or email wcclib@hawaii.edu to inquire."
+limits = "Semester loan; first-come, first-served basis."
+source = "https://windward.hawaii.edu/services-for-%20students/tutoring/ka-piko/student-tech-%20support/"
+checked = 2027-01-01
+found_by = "script"

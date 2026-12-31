@@ -11,3 +11,14 @@ how = "Call 25 00 24 11 or visit the centre in the Tassos Papadopoulos building"
 source = "https://www.cut.ac.cy/students/advisory-and-counseling/faq/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Daily meals"
+category = "food"
+summary = "Daily lunch provided at no cost by the Christian Orthodox Bishopric of Limassol based on socioeconomic status."
+who = "Undergraduate and graduate CUT students meeting socioeconomic criteria"
+how = "Submit a statement of interest at the start of the academic year per the Student Welfare announcement."
+limits = "Linked to socioeconomic status; apply at the beginning of each academic year."
+source = "https://www.cut.ac.cy/students/student-welfare-and-support/free-meals/?languageId=1"
+checked = 2027-01-01
+found_by = "script"

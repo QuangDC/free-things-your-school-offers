@@ -34,3 +34,13 @@ limits = "Scheduled counseling is limited to 9 visits a year."
 source = "https://www.utsouthwestern.edu/education/students/wellness/timelycare.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "LabArchives"
+category = "software"
+summary = "Cloud-based Electronic Lab Notebook (ELN) with searchable, timestamped, versioned research notebooks and automatic backups."
+who = "All UT Southwestern affiliates"
+how = "Access online anywhere with an internet connection."
+source = "https://www.utsouthwestern.edu/about-us/administrative-offices/it-services/ras/systems/labarchives.html"
+checked = 2027-01-01
+found_by = "script"

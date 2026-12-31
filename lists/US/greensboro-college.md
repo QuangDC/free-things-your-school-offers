@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Greensboro College
 
-**5 offers** · [School website](https://www.greensboro.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/greensboro-college.toml)
+**6 offers** · [School website](https://www.greensboro.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/greensboro-college.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -27,6 +27,7 @@ Details for each one are under its field below.
 
 - **[Library printing, copying and scanning](https://www.greensboro.edu/library/)**: Students can copy, print and scan at the library machines on the Main Floor at no cost. Use the copy, print and scan machines on the Main Floor of the James Addison Jones Library. *For: Greensboro College students.* Checked 2026-12-31 ✅ 🤖
 
-## Health, counselling and gym · 1
+## Health, counselling and gym · 2
 
 - **[Counselling](https://www.greensboro.edu/current-students/health-services/counseling-services/)**: Talk with a counsellor through the school. Email counseling@greensboro.edu to make an appointment. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Over-the-counter medication](https://www.greensboro.edu/current-students/health-services/)**: Over-the-counter medications available at Health Services. Visit Health Services. *For: Greensboro College students.* Checked 2027-01-01 ✅ 🤖

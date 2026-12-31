@@ -22,3 +22,33 @@ limits = "Install on up to 5 devices."
 source = "https://online.norwich.edu/online/norwich-experience/technology-requirements"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Writing center"
+category = "learning"
+summary = "One-to-one peer writing coaching appointments and small-group workshops for academic, creative, and professional writing."
+who = "Norwich University community"
+how = "Book an appointment or attend workshops at the Center for Writing."
+source = "https://home.norwich.edu/on/campus-life/student-resources-services/center-writing"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Big Interview"
+category = "career"
+summary = "Online interview practice platform with video curriculum on salary negotiation, resume writing, and recording answers for review."
+who = "Norwich University students"
+how = "Log in online and optionally send recorded answers to CCR or a professor for review."
+source = "https://home.norwich.edu/on/campus-life/student-resources-services/center-career-readiness-experiential-learning/career-coaching/students/create-your-story"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Outdoor gear loans (Shaw Outdoor Center)"
+category = "other"
+summary = "Free use of outdoor recreational equipment and access to the Paine Mountain trail system."
+who = "Norwich University students"
+how = "Visit the Shaw Outdoor Center across the street from the Wise Campus Center."
+source = "https://home.norwich.edu/on/campus-life/fitness-recreation"
+checked = 2027-01-01
+found_by = "script"

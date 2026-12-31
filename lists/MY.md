@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Malaysia
 
-**26 offers · 15 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**28 offers · 15 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
@@ -16,7 +16,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[Taylor's University](MY/taylor-s-university.md)** · 1 offer
 - **[Universiti Teknologi Malaysia](MY/universiti-teknologi-malaysia.md)** · 1 offer
 - **[University of Cyberjaya](MY/university-of-cyberjaya.md)** · 4 offers, 1 software and subscriptions
-- **[University of Nottingham Malaysia](MY/university-of-nottingham-malaysia.md)** · 2 offers
+- **[University of Nottingham Malaysia](MY/university-of-nottingham-malaysia.md)** · 3 offers
 - **[University of Reading Malaysia](MY/university-of-reading-malaysia.md)** · 4 offers, 2 software and subscriptions
 - **[Wawasan Open University](MY/wawasan-open-university.md)** · 2 offers, 1 software and subscriptions
-- **[Xiamen University Malaysia](MY/xiamen-university-malaysia.md)** · 1 offer, 1 software and subscriptions
+- **[Xiamen University Malaysia](MY/xiamen-university-malaysia.md)** · 2 offers, 1 software and subscriptions

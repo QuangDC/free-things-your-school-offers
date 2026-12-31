@@ -12,3 +12,35 @@ limits = "Up to 5 free sessions; missing two scheduled appointments may end your
 source = "https://matsu.alaska.edu/offices/student-services/counseling-services.cshtml"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Food pantry"
+category = "food"
+summary = "Free Emergency Food Cache bags with shelf-stable food intended to last three days for one person."
+who = "University of Alaska Anchorage students in need of emergency food"
+how = "Visit the UAA Student Health and Counseling Center front desk (Rasmuson Hall 120), Seawolf Essentials Center, or Gorsuch Commons desk."
+limits = "Shelf-stable bags intended for 3 days for 1 person."
+source = "https://www.uaa.alaska.edu/students/health-safety/health-counseling-center/food-cache.cshtml"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Talkspace"
+category = "health"
+summary = "Online therapy website and app connecting students to a licensed therapist at no cost."
+who = "UAA students"
+how = "Call 907-786-4050 to schedule a mental health screening appointment to learn more."
+source = "https://www.uaa.alaska.edu/students/health-safety/health-counseling-center/"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Routine physical exams"
+category = "health"
+summary = "No-charge routine physical exams at the Student Health and Counseling Center."
+who = "UAA students"
+how = "Schedule an appointment with SHCC providers."
+limits = "Routine physical exams only; lab and pharmacy services are at reduced cost."
+source = "https://www.uaa.alaska.edu/students/health-safety/health-counseling-center/physical-health.cshtml"
+checked = 2027-01-01
+found_by = "script"

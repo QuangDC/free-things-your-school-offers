@@ -33,3 +33,14 @@ limits = "Personal counseling: fall and spring only; goals usually over 8-10 ses
 source = "https://www.morainevalley.edu/student-resources/counseling/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Campus gym"
+category = "other"
+summary = "Free fitness center membership for full-time Moraine Valley Community College students."
+who = "Full-time Moraine Valley Community College students"
+how = "Enroll through the campus fitness center."
+limits = "Full-time students only."
+source = "https://www.morainevalley.edu/admissions/current-student/"
+checked = 2027-01-01
+found_by = "script"

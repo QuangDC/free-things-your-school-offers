@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # India
 
-**123 offers · 99 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**124 offers · 99 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
@@ -39,7 +39,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[Indian Institute of Science Education and Research, Mohali](IN/indian-institute-of-science-education-and-research-mohali.md)** · 1 offer
 - **[Indian Institute of Science Education and Research, Thiruvananthapuram](IN/indian-institute-of-science-education-and-research-thiruvananthapuram.md)** · 2 offers, 1 software and subscriptions
 - **[Indian Institute of Technology, Jodhpur](IN/indian-institute-of-technology-jodhpur.md)** · 1 offer
-- **[Indian Institute of Technology, Kanpur](IN/indian-institute-of-technology-kanpur.md)** · 1 offer
+- **[Indian Institute of Technology, Kanpur](IN/indian-institute-of-technology-kanpur.md)** · 2 offers
 - **[Institute For Education and Technical Science, Abupur](IN/institute-for-education-and-technical-science-abupur.md)** · 2 offers
 - **[International Centre for Theoretical Sciences](IN/international-centre-for-theoretical-sciences.md)** · 1 offer
 - **[International Institute For Special Education, Lucknow](IN/international-institute-for-special-education-lucknow.md)** · 1 offer

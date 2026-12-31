@@ -51,3 +51,14 @@ who = "Indiana University students"
 source = "https://luddy.indianapolis.iu.edu/student-portal/career-services/career-prep/linkedin-learning.html"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Natatorium lap swim"
+category = "health"
+summary = "Reserve a swimming lane at no cost during IU Indianapolis Natatorium lap swim times."
+who = "IU Indianapolis students"
+how = "Reserve a lane through the Natatorium."
+limits = "During Natatorium lap swim times only."
+source = "https://indianapolis.iu.edu/campus-life/athletics-recreation/"
+checked = 2027-01-01
+found_by = "script"

@@ -53,3 +53,14 @@ how = "Log in to the OKTA portal to access Office 365 apps; download instruction
 source = "https://myrvcc.rivervalley.edu/student-services/it-helpdesk/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "BetterMynd"
+category = "health"
+summary = "Online counseling platform with three free credits and additional free credits available upon request."
+who = "River Valley Community College students"
+how = "Log in via CCSNH Okta portal or the QR code on the counseling page using EasyLogin and MFA."
+limits = "Starts with 3 free credits; request more by emailing the address on the page."
+source = "https://www.rivervalley.edu/student-support/on-campus-resources/counseling/"
+checked = 2027-01-01
+found_by = "script"

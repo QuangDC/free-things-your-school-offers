@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # New Mexico State University
 
-**4 offers** · [School website](https://www.nmsu.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/new-mexico-state-university.toml)
+**5 offers** · [School website](https://www.nmsu.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/new-mexico-state-university.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -23,6 +23,7 @@ Details for each one are under its field below.
 
 - **[Laptops for students](https://library.nmsu.edu/services/computing-printing.html)**: Laptops provided by the school. Check out at the Service Desks in Zuhl or Branson Library. *For: Students.* Checked 2026-12-30 ❔ 🤖
 
-## Health, counselling and gym · 1
+## Health, counselling and gym · 2
 
 - **[TimelyCare](https://wellness.nmsu.edu/)**: Online counselling and health support. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Uwill (Alamogordo campus)](https://alamogordo.nmsu.edu/student-services/counseling.html)**: Immediate teletherapy, crisis connection, non-emergency medical services, and wellness programming via Uwill. NMSU-A (Alamogordo) campus page. Access online via the Uwill platform. *For: NMSU Alamogordo students.* Checked 2027-01-01 ✅ 🤖

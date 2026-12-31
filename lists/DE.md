@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Germany
 
-**243 offers · 93 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**247 offers · 93 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
@@ -16,7 +16,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[Eberhard Karls Universität Tübingen](DE/eberhard-karls-universitat-tubingen.md)** · 5 offers, 4 software and subscriptions
 - **[Evangelische Hochschule Berlin](DE/evangelische-hochschule-berlin.md)** · 1 offer, 1 software and subscriptions
 - **[Evangelische Hochschule Bochum](DE/evangelische-hochschule-bochum.md)** · 4 offers, 3 software and subscriptions
-- **[Evangelische Hochschule Freiburg](DE/evangelische-hochschule-freiburg.md)** · 3 offers, 2 software and subscriptions
+- **[Evangelische Hochschule Freiburg](DE/evangelische-hochschule-freiburg.md)** · 4 offers, 2 software and subscriptions
 - **[Evangelische Hochschule Hessen](DE/evangelische-hochschule-hessen.md)** · 1 offer
 - **[Fachhochschule des Mittelstands (FHM)](DE/fachhochschule-des-mittelstands-fhm.md)** · 3 offers, 2 software and subscriptions
 - **[Fachhochschule Dortmund](DE/fachhochschule-dortmund.md)** · 2 offers
@@ -48,7 +48,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[Hochschule Osnabrück](DE/hochschule-osnabruck.md)** · 9 offers, 9 software and subscriptions
 - **[Hochschule Pforzheim](DE/hochschule-pforzheim.md)** · 1 offer
 - **[Hochschule Schmalkalden](DE/hochschule-schmalkalden.md)** · 2 offers, 2 software and subscriptions
-- **[Hochschule Stralsund](DE/hochschule-stralsund.md)** · 1 offer, 1 software and subscriptions
+- **[Hochschule Stralsund](DE/hochschule-stralsund.md)** · 2 offers, 1 software and subscriptions
 - **[Hochschule Trier](DE/hochschule-trier.md)** · 3 offers, 3 software and subscriptions
 - **[Hochschule Wismar](DE/hochschule-wismar.md)** · 8 offers, 8 software and subscriptions
 - **[Hochschule Zittau/Görlitz (FH)](DE/hochschule-zittau-gorlitz-fh.md)** · 3 offers, 3 software and subscriptions
@@ -93,8 +93,8 @@ Press a school to see what it offers, sorted by field of study.
 - **[Universität Potsdam](DE/universitat-potsdam.md)** · 2 offers, 1 software and subscriptions
 - **[Universität Rostock](DE/universitat-rostock.md)** · 3 offers, 3 software and subscriptions
 - **[Universität Stuttgart](DE/universitat-stuttgart.md)** · 9 offers, 9 software and subscriptions
-- **[Universität Ulm](DE/universitat-ulm.md)** · 1 offer
+- **[Universität Ulm](DE/universitat-ulm.md)** · 2 offers
 - **[Universität Vechta](DE/universitat-vechta.md)** · 3 offers, 3 software and subscriptions
 - **[Universität Witten/Herdecke](DE/universitat-witten-herdecke.md)** · 1 offer
 - **[Weißensee Kunsthochschule Berlin](DE/weissensee-kunsthochschule-berlin.md)** · 1 offer
-- **[Westfälische Hochschule](DE/westfalische-hochschule.md)** · 2 offers
+- **[Westfälische Hochschule](DE/westfalische-hochschule.md)** · 3 offers, 1 software and subscriptions

@@ -3,7 +3,7 @@
 
 **Good for:** Statistics, modelling, maps, chemistry drawings, thesis data.
 
-510 offers · 281 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+516 offers · 285 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -20,7 +20,7 @@
 - [PopSQL Premium](https://education.github.com/pack): Write and share database queries.
 - [Appfigures](https://education.github.com/pack): Statistics about apps in the app stores.
 
-## United States · 166 schools
+## United States · 168 schools
 
 - **American River College**: [Calculator and Chromebook loans](https://arc.losrios.edu/student-resources/library/about-the-library/computers-printing-scanning-and-wifi) 🤖
 - **Anne Arundel Community College**: [SASP textbook and calculator loans](https://www.aacc.edu/resources/student-success/) 🤖
@@ -117,6 +117,7 @@
 - **Red Rocks Community College**: [Calculator and board game loans](https://www.rrcc.edu/student-life) 🤖
 - **Reed College**: [ArcGIS copy for one year](https://www.reed.edu/it/help/software/gis.html) 🤖, [Mathematica](https://www.reed.edu/it/help/software/index.html) 🤖
 - **Richmond Community College**: [Calculator and charger loans](https://library.richmondcc.edu/services/borrow-items) 🤖
+- **Roanoke College**: [Qualtrics](https://www.roanoke.edu/inside/qualtrics_software) 🤖
 - **Rochester Institute of Technology**: [JMP](https://www.rit.edu/its/software-personal-computers) 🤖, [MATLAB](https://www.rit.edu/its/software-personal-computers) 🤖, [Minitab](https://www.rit.edu/its/software-personal-computers) 🤖, [SAS](https://www.rit.edu/its/software-personal-computers) 🤖
 - **Roosevelt University**: [SPSS and Mathematica via Remote Lab](https://mobile.roosevelt.edu/students/new_student_tech_guide/index) 🤖
 - **Rowan University**: [MATLAB, Simulink and Microsoft 365](https://irt.rowan.edu/service-catalog/software/downloads/)
@@ -138,6 +139,7 @@
 - **State University of New York at Farmingdale**: [Qualtrics](https://support.farmingdale.edu/TDClient/277/Portal/Requests/ServiceCatalog/Category/2230/Software-for-Home-Use) 🤖
 - **State University of New York College at Cortland**: [Graphing calculator loans](https://www2.cortland.edu/library/resources/) 🤖
 - **Stephen F. Austin State University**: [Calculator, laptop and tablet loans](https://www.sfasu.edu/aarc/student-resources) 🤖
+- **SUNY Westchester Community College**: [MATLAB](https://www.sunywcc.edu/about/offices-resources/information-technology/free-software-for-wcc/) 🤖, [ArcGIS](https://www.sunywcc.edu/about/offices-resources/information-technology/free-software-for-wcc/) 🤖
 - **Sweet Briar College**: [JMP](https://www.sbc.edu/technology-services/resources/) 🤖
 - **The University of Arizona**: [ChemDraw](https://lib.arizona.edu/study/tech/software) 🤖, [MATLAB](https://lib.arizona.edu/study/tech/software) 🤖
 - **The University of Memphis**: [McWherter Library technology checkout](https://www.memphis.edu/libraries/technology/checkouttech.php)
@@ -189,7 +191,7 @@
 - **Winthrop University**: [Mathematica](https://www.winthrop.edu/technology/student-laptops.aspx) 🤖
 - **Wright State University**: [MATLAB](https://www.wright.edu/information-technology/matlab-software) 🤖
 
-## Australia · 12 schools
+## Australia · 13 schools
 
 - **Curtin University**: [Library equipment loans](https://students.connect.curtin.edu.au/app/faq/a_id/3896), [NVivo home use download](https://www.curtin.edu.au/students/essentials/it/software/), [MATLAB](https://www.curtin.edu.au/news/oasis-news/five-free-softwares-you-can-access-as-a-curtin-student/)
 - **Monash University**: [ArcGIS Online](https://www.monash.edu/esolutions/software/catalogue), [ArcGIS Pro](https://www.monash.edu/esolutions/software/catalogue), [ArcGIS CityEngine](https://www.monash.edu/esolutions/software/catalogue), [ChemDraw](https://www.monash.edu/esolutions/software/catalogue), [EViews](https://www.monash.edu/esolutions/software/catalogue), [JMP Student Edition](https://www.monash.edu/esolutions/software/catalogue), [LabVIEW](https://www.monash.edu/esolutions/software/catalogue), [Mathematica](https://www.monash.edu/esolutions/software/catalogue), [MATLAB and Simulink](https://www.monash.edu/esolutions/software/catalogue), [MATLAB Online](https://www.monash.edu/esolutions/software/catalogue), [NVivo](https://www.monash.edu/esolutions/software/catalogue), [PASCO Capstone](https://www.monash.edu/esolutions/software/catalogue), [PyMOL](https://www.monash.edu/esolutions/software/catalogue), [Qualtrics](https://www.monash.edu/esolutions/software/catalogue), [RevMan Web](https://www.monash.edu/esolutions/software/catalogue), [SAS](https://www.monash.edu/esolutions/software/catalogue), [SigmaPlot](https://www.monash.edu/esolutions/software/catalogue), [SingleCrystal](https://www.monash.edu/esolutions/software/catalogue), [SPSS Statistics](https://www.monash.edu/esolutions/software/catalogue), [SPSS AMOS](https://www.monash.edu/esolutions/software/catalogue), [Stata](https://www.monash.edu/esolutions/software/catalogue), [Survey software for students](https://www.monash.edu/esolutions/software/catalogue), [SYSTAT](https://www.monash.edu/esolutions/software/catalogue)
@@ -203,6 +205,7 @@
 - **University of Western Australia**: [MATLAB](https://www.uwa.edu.au/library/help-and-support/it-and-printing-support) 🤖, [Mathematica](https://www.uwa.edu.au/library/help-and-support/it-and-printing-support) 🤖, [SPSS](https://www.uwa.edu.au/library/help-and-support/it-and-printing-support) 🤖, [NVivo](https://www.uwa.edu.au/library/help-and-support/it-and-printing-support) 🤖, [SAS](https://www.uwa.edu.au/library/help-and-support/it-and-printing-support) 🤖
 - **UNSW Sydney**: [ChemDraw](https://www.unsw.edu.au/myit/services/software-applications/software-study), [LabVIEW](https://www.unsw.edu.au/myit/services/software-applications/software-study) 🤖, [ArcGIS Pro](https://www.unsw.edu.au/myit/services/software-applications/software-study) 🤖
 - **Victoria University**: [MATLAB and Simulink](https://www.vu.edu.au/about-vu/facilities-services-retail/services-retail/it-services/download-apps-software)
+- **Western Sydney University**: [DataCamp](https://www.westernsydney.edu.au/thri/resources/software) 🤖
 
 ## United Kingdom · 22 schools
 
@@ -318,12 +321,13 @@
 
 - **University of Salerno**: [MATLAB](https://web.unisa.it/servizi-on-line/matlab-x-unisa) 🤖
 
-## Japan · 6 schools
+## Japan · 7 schools
 
 - **Kitami Institute of Technology**: [MATLAB](https://www.kitami-it.ac.jp/campuslife/kyouikukatei/byod/) 🤖
 - **Kwansei Gakuin University**: [SPSS Statistics](https://ict.kwansei.ac.jp/guide/site_license/1906292/) 🤖, [SPSS Amos](https://ict.kwansei.ac.jp/guide/site_license/1906292/) 🤖, [Maple](https://ict.kwansei.ac.jp/guide/site_license/1906292/) 🤖, [MATLAB](https://ict.kwansei.ac.jp/guide/site_license/2907510/) 🤖, [Stata](https://ict.kwansei.ac.jp/guide/site_license/1906292/) 🤖
 - **Meiji University**: [MATLAB](https://www.meiji.ac.jp/isc/matlab/index.html) 🤖
 - **Niigata University**: [MATLAB](https://www.cais.niigata-u.ac.jp/service/software/matlab/) 🤖
+- **Reitaku University**: [Stata](https://www.reitaku-u.ac.jp/campuslife/leader-seminar/?grid=sp_mn) 🤖, [MATLAB](https://www.reitaku-u.ac.jp/campuslife/leader-seminar/?grid=sp_mn) 🤖
 - **Saga University**: [JMP](https://www.cc.saga-u.ac.jp/software-download) 🤖, [MATLAB](https://www.cc.saga-u.ac.jp/software-download) 🤖
 - **The University of Tokyo**: [MATLAB campus-wide licence](https://utelecon.adm.u-tokyo.ac.jp/en/matlab/), [Stata/SE via Remote Windows Environment](https://utelecon.adm.u-tokyo.ac.jp/en/eccs/vdi-windows/) 🤖
 

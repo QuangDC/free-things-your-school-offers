@@ -1,9 +1,19 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # University of Colorado Anschutz Medical Campus
 
-**3 offers** · [School website](https://www.cuanschutz.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/university-of-colorado-anschutz-medical-campus.toml)
+**4 offers** · [School website](https://www.cuanschutz.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/university-of-colorado-anschutz-medical-campus.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
+
+## Software and subscriptions · 1
+
+[EndNote](https://support.cuanschutz.edu/TDClient/277/Portal/Requests/ServiceCatalog/Category/1381/Classroom-Software)
+
+Details for each one are under its field below.
+
+## Writing, languages, journalism and humanities · 1
+
+- **[EndNote](https://support.cuanschutz.edu/TDClient/277/Portal/Requests/ServiceCatalog/Category/1381/Classroom-Software)**: Reference and bibliography management software for university students, faculty, and staff. Request through the IT Service Catalog (Classroom Software). *For: University of Colorado Anschutz students, faculty, and staff.* Checked 2027-01-01 ✅ 🤖
 
 ## Getting around · 1
 

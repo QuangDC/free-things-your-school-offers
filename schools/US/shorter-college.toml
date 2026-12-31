@@ -11,3 +11,14 @@ limits = "Offered during fall and spring semesters."
 source = "https://www.shorter.edu/ses/tutoring-center.php"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Health care (campus nurse)"
+category = "health"
+summary = "Visits to the campus Registered Nurse for general health assessments and use of the clinic self-care area."
+who = "Shorter University students"
+how = "Visit the campus health clinic."
+limits = "$10 charge applies to see the physician and $10 for certain screenings (strep, urinalysis, pregnancy, HBG, mono, glucose)."
+source = "https://www.shorter.edu/student-life/health-services.php"
+checked = 2027-01-01
+found_by = "script"

@@ -32,3 +32,14 @@ limits = "Apps (except web Outlook) removed 120 days after last class. Not insta
 source = "https://www.bellevue.edu/student-experience/academic-services/bruin-support/bruin-support-articles/kA34z000000USzyCAG"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free counseling sessions for Bellevue University students (up to three sessions per student)."
+who = "On-campus Bellevue University students"
+how = "Complete the Counseling Services Referral form; email counseling@bellevue.edu to cancel at least 2 hours ahead."
+limits = "Up to three sessions per student; cannot accommodate distance students."
+source = "https://www.bellevue.edu/student-experience/student-services/center-for-health-and-safety/counseling-services/"
+checked = 2027-01-01
+found_by = "script"

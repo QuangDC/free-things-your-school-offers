@@ -3,9 +3,9 @@
 
 **Good for:** Groceries and meals when money is short.
 
-469 offers · 447 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+478 offers · 456 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
-## United States · 338 schools
+## United States · 343 schools
 
 - **Abraham Baldwin Agricultural College**: [Food pantry](https://www.abac.edu/campus_life/pantry.html) 🤖
 - **Adelphi University**: [Food pantry](https://www.adelphi.edu/student-life/health-wellness-safety/) 🤖
@@ -15,6 +15,7 @@
 - **Angelina College**: [Roadrunner Market food pantry](https://www.angelina.edu/roadrunner-market/) 🤖
 - **Angelo State University**: [Food pantry](https://www.angelo.edu/support/basic-needs/ram-pantry/dual-credit.php) 🤖
 - **Anoka Technical College**: [Food pantry](https://www.anokatech.edu/student-services/student-basic-needs-resources/) 🤖
+- **Anoka-Ramsey Community College**: [Food pantry (Cambridge Campus)](https://www.anokaramsey.edu/support/health-and-wellbeing/basic-needs-support/food-resources.html) 🤖
 - **Arizona Western College**: [The Cubby food pantry](https://www.azwestern.edu/student-life/the-cubby) 🤖
 - **Arkansas State University - Mountain Home**: [Food pantry](https://asumh.edu/student-perks-support/food-pantry/) 🤖
 - **Auburn University**: [Food pantry](https://studentaffairs.auburn.edu/acsc/programs-resources/campus-food-pantry/index.php) 🤖
@@ -37,6 +38,7 @@
 - **Broward College**: [Seahawk Marketplace](https://www.broward.edu/students/seahawk-outreach/)
 - **Bunker Hill Community College**: [DISH Food Pantry with pickup lockers](https://www.bhcc.edu/dishfoodpantry/usingthedish/)
 - **California State University Channel Islands**: [Dolphin Pantry food and basics](https://www.csuci.edu/student-life/basic-needs/resources.html) 🤖
+- **California State University Monterey Bay**: [Food pantry (The Hub)](https://csumb.edu/studentlife/) 🤖
 - **California State University, Chico**: [Food pantry](https://www.csuchico.edu/student-life/housing-dining/index.shtml) 🤖
 - **California State University, Fresno**: [Student Cupboard](https://studentaffairs.fresnostate.edu/mentoru/support.html)
 - **California State University, Los Angeles**: [Food pantry](https://www.calstatela.edu/students-families/students-dependents) 🤖
@@ -155,6 +157,7 @@
 - **Loyola University New Orleans**: [Food pantry](https://www.loyno.edu/campus-life/student-services/graduate-student-resources) 🤖
 - **Macalester College**: [Food pantry](https://www.macalester.edu/leadership-engagement/campus-center/open-pantry/) 🤖
 - **Massasoit Community College**: [Campus food pantry (The Pantry)](https://massasoit.edu/student-success/wellbeing/pantry.html) 🤖
+- **Mat-Su College**: [Food pantry](https://www.uaa.alaska.edu/students/health-safety/health-counseling-center/food-cache.cshtml) 🤖
 - **McDowell Technical Community College**: [Food pantry](https://www.mcdowelltech.edu/kim-ledbetter-food-pantry) 🤖
 - **Mendocino College**: [Food pantry](https://www.mendocino.edu/support-services/services/basic-needs) 🤖
 - **Mercy University**: [Mav Market campus food pantry](https://www.mercy.edu/student-support/mav-market) 🤖
@@ -190,6 +193,7 @@
 - **NHTI-Concord's Community College**: [Food pantry](https://lynx.nhti.edu/student-services/wellness-resources/) 🤖
 - **Norfolk State University**: [Spartan Food Pantry](https://www.nsu.edu/Campus-Life/Services-and-Resources/Campus-Life-and-Diversity/Spartan-Food-Pantry-Program)
 - **North Carolina Central University**: [Basic Needs Hub pantries](https://www.nccu.edu/dsa/nccu-resources/basic-needs-hub)
+- **North Central Michigan College**: [Food pantry](https://www.ncmich.edu/student-life/resources-for-success/campus-cupboard.html) 🤖
 - **North Dakota State College of Science**: [Wildcats Care Pantry hygiene products](https://ndscs.edu/student-support/wellness-belonging/) 🤖
 - **North Dakota State University**: [Food pantry](https://www.ndsu.edu/deanofstudents/basicneeds/food/little_free_pantry) 🤖
 - **North Hennepin Community College**: [Food pantry](https://www.nhcc.edu/student-resources) 🤖
@@ -255,6 +259,7 @@
 - **San Diego Mesa College**: [Food pantry](https://www.sdmesa.edu/student-support/food-dining/farmers-market-food-pantry.shtml) 🤖
 - **San Jose City College**: [Food pantry](https://www.sjcc.edu/basic_needs/on_campus_resources/jaguar-market-and-food-distribution.aspx) 🤖
 - **Santa Monica College**: [Bodega food pantry](https://www.smc.edu/student-support/food-services/)
+- **Santa Rosa Junior College**: [Food pantry](https://resources.santarosa.edu/food-resources) 🤖
 - **School of the Art Institute of Chicago**: [Food pantry](https://www.saic.edu/life-saic/mind-body/supporting-students/getting-and-giving-help) 🤖
 - **Schoolcraft College**: [Campus Cupboard food pantry](https://www.schoolcraft.edu/hinkle-center/campus-cupboard/) 🤖
 - **Seminole State College**: [Food pantry](https://www.sscok.edu/life-at-ssc/tutoring-resource-center/food-pantry/index.html) 🤖
@@ -432,15 +437,21 @@
 - **University of the Fraser Valley**: [Food pantry](https://www.ufv.ca/student-experience-office/wellness-programs/ufv-food-pantry/) 🤖, [Breakfast program](https://www.ufv.ca/student-services/) 🤖
 - **University of Toronto**: [UTSU Food Bank](https://www.utsu.ca/food-bank/)
 
-## France · 4 schools
+## Cyprus · 1 school
+
+- **Cyprus University of Technology**: [Daily meals](https://www.cut.ac.cy/students/student-welfare-and-support/free-meals/?languageId=1) 🤖
+
+## France · 5 schools
 
 - **CY Cergy Paris University**: [Food pantry (Distributions alimentaires)](https://www.cyu.fr/en/campus-life/accommodation) 🤖
 - **Université de Montpellier**: [Weekly food distribution (distributions alimentaires)](https://www.umontpellier.fr/campus/vie-etudiante/vie-quotidienne) 🤖
+- **Université de Pau et des Pays de l'Adour**: [Vegetable baskets (paniers de légumes frais)](https://www.univ-pau.fr/fr/agenda/uppa-solidarite/archives2025-26/ve-2025-10-14-distribution-gratuite-de-legumes-frais-a-mont-de-marsan.html) 🤖
 - **Université de Rennes 2**: [Grocery pantry (L'épicerie gratuite)](https://www.univ-rennes2.fr/formation/validation-engagements-etudiantes-vee) 🤖
 - **Université Paris-Saclay**: [Food distributions (distributions alimentaires)](https://www.universite-paris-saclay.fr/en/campus-life/student-support) 🤖
 
-## Germany · 2 schools
+## Germany · 3 schools
 
+- **Evangelische Hochschule Freiburg**: [Kids' meals at Mensa (Kinderteller)](https://www.eh-freiburg.de/studienservices/beratungsstellen/studieren-mit-kind/) 🤖
 - **Fachhochschule Dortmund**: [Children's lunch (Kinderteller)](https://www.fh-dortmund.de/studieren/beratung/zentrale-beratungsstellen/Studieren-mit-Kind.php) 🤖
 - **htw saar**: [Kids' meals (KIKO-Karte)](https://www.htwsaar.de/familiengerechte-hochschule/studieren-mit-familie-an-der-htw-saar-1/studienorganisation/kostenloses-kinder-essen-in-der-mensa) 🤖
 
@@ -475,10 +486,11 @@
 - **Siena Conservatory**: [Meals](https://conservatoriosiena.it/studiare-con-noi/borse-di-studio/) 🤖
 - **Vita-Salute San Raffaele University**: [Canteen meal](https://faq.unisr.it/it/borsista-mensa-gratuita) 🤖
 
-## Japan · 3 schools
+## Japan · 4 schools
 
 - **Kwansei Gakuin University**: [BiZCAFE free drinks (ビズカフェ)](https://www.kwansei.ac.jp/campuslife/dininghall_shop.html) 🤖
 - **Mimasaka University**: [Vegetable stand (無料野菜スタンド)](https://mimasaka.jp/campus/vegetable/) 🤖
+- **Yamagata University**: [Food distribution (食料品支援事業)](https://www.yamagata-u.ac.jp/jp/fund/information/2026120801/) 🤖
 - **Yasuda Women's University**: [Weekday breakfast (朝食無料サービス)](https://www.yasuda-u.ac.jp/life/support/) 🤖
 
 ## Myanmar (Burma) · 1 school

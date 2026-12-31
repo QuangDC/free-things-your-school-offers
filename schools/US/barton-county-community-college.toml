@@ -21,3 +21,14 @@ who = "Students."
 source = "https://www.bartonccc.edu/studentlife/supply-den"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Health care (Student Health Clinic)"
+category = "health"
+summary = "Basic health care and routine health checks provided by a registered nurse."
+who = "All Barton Community College students and employees"
+how = "Visit the Student Health Clinic (Mon–Fri, 8:00 a.m.–12:00 p.m. & 1:00–4:30 p.m.)."
+limits = "Operates August through May; hours subject to change."
+source = "https://www.bartonccc.edu/studentlife/health"
+checked = 2027-01-01
+found_by = "script"

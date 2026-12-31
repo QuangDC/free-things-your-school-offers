@@ -1,13 +1,13 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Lindenwood University
 
-**3 offers** · [School website](https://www.lindenwood.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/lindenwood-university.toml)
+**4 offers** · [School website](https://www.lindenwood.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/lindenwood-university.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 2
+## Software and subscriptions · 3
 
-[LinkedIn Learning](https://www.lindenwood.edu/information-technology/it-applications/linkedin-learning/), [Microsoft 365](https://www.lindenwood.edu/information-technology/help-desk-support/)
+[Kurzweil 3000](https://www.lindenwood.edu/academics/support-resources/student-academic-and-support-services/), [LinkedIn Learning](https://www.lindenwood.edu/information-technology/it-applications/linkedin-learning/), [Microsoft 365](https://www.lindenwood.edu/information-technology/help-desk-support/)
 
 Details for each one are under its field below.
 
@@ -22,3 +22,7 @@ Details for each one are under its field below.
 ## Help with classes · 1
 
 - **[Tutoring](https://www.lindenwood.edu/academics/support-resources/student-academic-and-support-services/academic-support-services/tutor-services/)**: Tutoring outside class to help with your courses. Online tutoring: 10 free hours per semester. Online tutoring through Canvas; drop in at campus centres such as the Math Success Center. *For: Students.* Checked 2026-12-30 ✅ 🤖
+
+## Everything else · 1
+
+- **[Kurzweil 3000](https://www.lindenwood.edu/academics/support-resources/student-academic-and-support-services/)**: Assistive literacy and study software with notetaking, annotating, brainstorming, and speech-to-text. Log in using Microsoft Single Sign-On. *For: All Lindenwood University students, faculty, and staff.* Checked 2027-01-01 ✅ 🤖

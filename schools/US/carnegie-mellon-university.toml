@@ -53,3 +53,23 @@ how = "Download through the OnTheHub software portal linked from the CMU softwar
 source = "https://www.cmu.edu/computing/software/titles/microsoft-office/index.html"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "LinkedIn Learning"
+category = "learning"
+summary = "Online platform with thousands of short training videos on programming, strategic thinking, and other skills."
+who = "Carnegie Mellon University students"
+how = "Access through the CMU computing portal or software catalog."
+source = "https://www.cmu.edu/computing/start/students.html"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "CMU Arts Pass"
+category = "culture"
+summary = "Free admission to Pittsburgh museums and attractions including the Andy Warhol Museum, Carnegie Museum of Art, and Carnegie Museum of Natural History."
+who = "Carnegie Mellon University students with a student ID"
+how = "Show your CMU student ID at participating museums and attractions."
+source = "https://www.cmu.edu/campus-life/living-in-pittsburgh"
+checked = 2027-01-01
+found_by = "script"

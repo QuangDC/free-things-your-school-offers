@@ -1,13 +1,14 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Andrássy University Budapest
 
-**2 offers** · [School website](https://www.aub.eu/) · [All schools in Hungary](../HU.md) · [Edit this school](../../schools/HU/andrassy-university-budapest.toml)
+**3 offers** · [School website](https://www.aub.eu/) · [All schools in Hungary](../HU.md) · [Edit this school](../../schools/HU/andrassy-university-budapest.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Books and library · 1
+## Books and library · 2
 
 - **[Domestic Interlibrary Loan (Fernleihe)](https://aub.eu/bibliotheken/universitaetsbibliothek/)**: Free interlibrary loan for documents ordered from libraries within Hungary. Hungary only; international orders cost 4,500 HUF per volume. Submit request via website form, email, or in person at the library. *For: Andrássy University Budapest students and library users.* Checked 2026-12-31 ✅ 🤖
+- **[Partner university library databases](https://aub.eu/bibliotheken/universitaetsbibliothek/eressourcen/)**: Access to databases and e-journals at partner universities such as Central European University Library under cooperation agreements. CEU Library charges a 1,000 HUF fee for issuing a reader card and requires an AUB Library certificate in advance. For CEU Library, get a written certificate from AUB Library and upload it with a photo before visiting; or visit ELTE University Library. *For: Andrássy University Budapest students.* Checked 2027-01-01 ✅ 🤖
 
 ## Museums, films, sport and fun · 1
 

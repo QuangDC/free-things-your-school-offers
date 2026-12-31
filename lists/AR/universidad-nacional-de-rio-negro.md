@@ -1,9 +1,13 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Universidad Nacional de Río Negro
 
-**3 offers** · [School website](https://www.unrn.edu.ar/) · [All schools in Argentina](../AR.md) · [Edit this school](../../schools/AR/universidad-nacional-de-rio-negro.toml)
+**4 offers** · [School website](https://www.unrn.edu.ar/) · [All schools in Argentina](../AR.md) · [Edit this school](../../schools/AR/universidad-nacional-de-rio-negro.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
+
+## Help with classes · 1
+
+- **[Environmental course (curso virtual autogestionable)](https://www.unrn.edu.ar/noticias/La-Sede-Alto-Valle--Valle-Medio-lanza-un-curso-virtual-autogestionable-sobre-problematicas-ambientales-5060)**: Self-paced, certified online course Introduction to Environmental Issues offered during the first semester. Sede Alto Valle - Valle Medio only; available during the first semester. *For: Undergraduate students at UNRN Sede Alto Valle - Valle Medio.* Checked 2027-01-01 ✅ 🤖
 
 ## Books and library · 1
 

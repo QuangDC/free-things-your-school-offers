@@ -12,3 +12,14 @@ limits = "Writing only, Wednesdays 12:20-2:00 p.m. in fall and winter."
 source = "https://www.dal.ca/life-at-dal/student-support/black-student-support.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Microsoft Office 365 web and desktop apps on up to 5 computers and 2 mobile devices (Android or iOS)."
+who = "Dalhousie University students"
+how = "Access via myDal or Microsoft 365 using your Dalhousie NetID and password."
+limits = "Up to 5 computers and up to 2 mobile devices (Android or iOS)."
+source = "https://www.dal.ca/dept/its/new.html"
+checked = 2027-01-01
+found_by = "script"

@@ -32,3 +32,25 @@ limits = "Aug 1-Oct 31, Mar 1-May 15 and Jun 1-Jul 24 only. Replacement fees if 
 source = "https://www.scciowa.edu/meet/student-life/blackhawk-bike-share.aspx"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Printing ($40/semester quota)"
+category = "printing"
+summary = "Free $40 print and copy quota per semester for registered students ($0.10/page single-sided, $0.15 double-sided)."
+who = "Registered Southeastern Community College students"
+how = "Print on campus; contact the Help Desk if you run out of funds."
+limits = "$40 per semester quota ($0.10 single-sided, $0.15 double-sided)."
+source = "https://www.scciowa.edu/meet/services/helpdesk/index.aspx"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Campus gym (Blackhawk Rec Center)"
+category = "other"
+summary = "Free access to the Blackhawk Recreation Center with basketball/volleyball courts and walking/jogging track."
+who = "SCC credit students and employees"
+how = "Visit the Blackhawk Rec Center on the West Burlington main campus."
+limits = "West Burlington main campus; credit students and employees."
+source = "https://www.scciowa.edu/meet/student-life/rec-center.aspx"
+checked = 2027-01-01
+found_by = "script"

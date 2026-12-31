@@ -22,3 +22,13 @@ how = "Activate Microsoft 365, then follow the IT Helpdesk home use instructions
 limits = "Up to five devices for home use."
 source = "https://helpdesk.it.helsinki.fi/en/information-security-and-cloud-services/cloud-services/microsoft-365-services"
 checked = 2026-12-30
+
+[[offers]]
+name = "Library courses and workshops"
+category = "learning"
+summary = "On-campus and online library training courses, including reference management and information seeking."
+who = "University of Helsinki students (including Open University) and staff"
+limits = "Availability and delivery method may vary from term to term."
+source = "https://www.helsinki.fi/en/helsinki-university-library/using-collections/courses-and-workshops/reference-management-software"
+checked = 2027-01-01
+found_by = "script"

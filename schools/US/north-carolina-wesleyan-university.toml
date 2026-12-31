@@ -57,3 +57,35 @@ who = "NCWU students"
 source = "https://ncwu.edu/campus-life/student-resources/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Student accident insurance"
+category = "health"
+summary = "Accident coverage provided at no cost to full-time day students for off-campus medical services following an accident."
+who = "Full-time day students at NCWU"
+how = "Bring a claim form for each accident visit; call 888.622.6001 for plan questions."
+limits = "Full-time day students only; covers accidents (not sick visits)."
+source = "https://ncwu.edu/campus-life/student-resources/health-services/"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Health care (Campus Physician Assistant)"
+category = "health"
+summary = "Free acute care, consultations, referrals, and health education from the on-campus Physician Assistant."
+who = "NCWU students, staff, and faculty"
+how = "Visit the Health Center (Mon-Fri 9:00 a.m.-4:00 p.m. when classes are in session), call 252.985.5186, or email jbrys-wilson@ncwu.edu."
+limits = "Available Monday-Friday 9:00 a.m.-4:00 p.m. when classes are in session."
+source = "https://ncwu.edu/campus-life/student-resources/health-services/"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "OTC pharmacy"
+category = "health"
+summary = "Self-serve pharmacy inside the Health Center hallway stocking free over-the-counter items such as Band-Aids, Chlor-Trimeton, and cough drops."
+who = "NCWU campus community / students"
+how = "Pick up items at the self-serve pharmacy just inside the Health Center."
+source = "https://ncwu.edu/campus-life/student-resources/health-services/"
+checked = 2027-01-01
+found_by = "script"

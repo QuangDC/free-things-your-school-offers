@@ -42,3 +42,14 @@ how = "Use your Georgian College OneDrive account from the Microsoft cloud."
 source = "https://www.georgiancollege.ca/student-life/campus-services/information-technology/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Laptops for students"
+category = "hardware"
+summary = "Free short-term Dell laptop loans dispensed from Tech on the Go kiosks with Microsoft Office and AppsAnywhere."
+who = "Current Georgian College students with an activated ONEcard"
+how = "Sign out a laptop from a Tech on the Go kiosk at the Barrie or Owen Sound campus."
+limits = "Barrie and Owen Sound campuses; on-campus use only, 8-hour limit (late fees apply). Charging cables not provided."
+source = "https://www.georgiancollege.ca/student-life/campus-services/information-technology/#Contact-us"
+checked = 2027-01-01
+found_by = "script"

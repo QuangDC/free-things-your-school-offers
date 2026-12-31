@@ -63,3 +63,14 @@ limits = "Depending on your major, you may need to install some items. Ask your 
 source = "https://www.nyit.edu/student-life/support/financial-success-and-wellness/student-freebies-and-discounts/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Career closet (Tech Threads)"
+category = "career"
+summary = "New and gently used professional clothing and accessories for interviews, career fairs, and networking, yours to keep."
+who = "New York Tech students"
+how = "Make an appointment; NYC location at 26 W. 61st St., room 021."
+limits = "No trying on clothing beforehand (returns allowed); inventory and sizes vary by donation."
+source = "https://www.nyit.edu/student-life/support/tech-threads/"
+checked = 2027-01-01
+found_by = "script"

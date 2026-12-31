@@ -32,3 +32,14 @@ how = "Sign in at google.com with your PCC email address (ends in @mail.pima.edu
 source = "https://pima.edu/student-resources/support-services/computing-resources/software-purchase.html"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Printing"
+category = "printing"
+summary = "Free student printing via PrinterLogic at Computer Commons stations across all Pima campuses."
+who = "Enrolled Pima Community College students"
+how = "Upload print jobs from Computer Commons computers or personal devices via PrinterLogic for Students."
+limits = "Guests limited to 15 pages per day; enrolled students free."
+source = "https://pima.edu/student-resources/support-services/computing-resources/faq"
+checked = 2027-01-01
+found_by = "script"

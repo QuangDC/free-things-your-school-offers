@@ -34,3 +34,14 @@ limits = "Sessions are 50 minutes and confidential"
 source = "https://www.umft.ro/en/psychological-counseling/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Health care (Policlinica studențească)"
+category = "health"
+summary = "Free medical care for university students through the Student Polyclinic in Timișoara (Policlinica studențească)."
+who = "UMFVBT students"
+how = "Access services at Policlinica studențească in Timișoara."
+limits = "Provided under Article 128(1) of Romania's Higher Education Law no. 199/2023."
+source = "https://www.umft.ro/ro/category/studenti-2/avizier_studenti/page/2/"
+checked = 2027-01-01
+found_by = "script"

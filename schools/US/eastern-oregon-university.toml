@@ -10,3 +10,14 @@ who = "EOU students."
 source = "https://www.eou.edu/campus-life/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Printing (bring your own paper)"
+category = "printing"
+summary = "Free black-and-white and color printing and copying at the library when you supply your own paper."
+who = "EOU students, faculty, staff, and community members"
+how = "Bring a USB drive or cloud files and your own paper to the library photocopier next to the Information Commons Desk."
+limits = "Must bring your own paper (library sells packets for $0.20 cash)."
+source = "https://library.eou.edu/index.php/borrowing-and-access/copy-print-scan/"
+checked = 2027-01-01
+found_by = "script"

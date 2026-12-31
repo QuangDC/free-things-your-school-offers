@@ -3,13 +3,13 @@
 
 **Good for:** Clothes for the interview, photos, skills for your CV.
 
-460 offers · 422 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+466 offers · 426 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
 - [Interview Cake](https://education.github.com/pack): Practice for programming job interviews.
 
-## United States · 279 schools
+## United States · 283 schools
 
 - **Adelphi University**: [LinkedIn Learning video courses](https://www.adelphi.edu/it-services/linkedin-learning/) 🤖
 - **Alabama A&M University**: [Career closet](https://www.aamu.edu/campus-life/student-activities/multicultural-affairs/career-closet.html) 🤖
@@ -45,6 +45,7 @@
 - **California State University, Long Beach**: [LinkedIn Learning](https://www.csulb.edu/academic-technology-services/academic-technology-resources-for-students)
 - **California State University, San Bernardino**: [Career closet](https://www.csusb.edu/career-center/students/career-resources/career-clothing-resources) 🤖
 - **Campbellsville University**: [Career closet](https://www.campbellsville.edu/campus-life/student-services/center-for-business-and-financial-literacy.html) 🤖
+- **Carnegie Mellon University**: [LinkedIn Learning](https://www.cmu.edu/computing/start/students.html) 🤖
 - **Carroll University**: [Orange Thread campus boutique](https://www.carrollu.edu/campus-student-life/orange-thread/) 🤖
 - **Carson-Newman University**: [Career closet](https://www.cn.edu/student-success/the-store/) 🤖
 - **Carteret Community College**: [Career closet](https://carteret.edu/dress-for-success-carteret-ccs-professional-attire-closet/) 🤖
@@ -82,6 +83,7 @@
 - **Eastern Arizona College**: [LinkedIn Learning](https://eac.edu/linkedin-learning/) 🤖
 - **Emporia State University**: [Career closet](https://www.emporia.edu/teachers-college/services-resources-centers/corkys-career-closet/) 🤖
 - **Fayetteville State University**: [Career closet](https://www.uncfsu.edu/fsus-mycareercloset-partnership-helps-broncos-dress-for-success) 🤖
+- **Florida Gulf Coast University**: [Essentials Closet](https://www.fgcu.edu/studentlife/care/) 🤖
 - **Florida State University**: [LinkedIn Learning](https://its.fsu.edu/node/12716) 🤖
 - **Fox Valley Technical College**: [LinkedIn Learning](https://library.fvtc.edu/DatabaseHelp/LIL) 🤖
 - **Franklin Pierce University**: [LinkedIn Learning course access](https://franklinpierce.edu/academics/colleges-centers/ctl/LinkedInLearning%20at%20FPU.html) 🤖
@@ -137,7 +139,7 @@
 - **Massachusetts College of Art and Design**: [LinkedIn Learning](https://massart.edu/academics/technology/services/) 🤖
 - **Merced College**: [Eureka career and major matching tool](https://www.mccd.edu/student-support/transfer-careers/career-center/) 🤖
 - **Merritt College**: [Career Center services](https://merritt.edu/career-center) 🤖
-- **Metropolitan State College of Denver**: [Career closet](https://www.msudenver.edu/veterans/) 🤖
+- **Metropolitan State College of Denver**: [Career closet](https://www.msudenver.edu/veterans/) 🤖, [LinkedIn Learning](https://www.msudenver.edu/university-wide-free-resources/) 🤖
 - **Miami Dade College**: [Career closet](https://www.mdc.edu/padron/student-life.aspx) 🤖
 - **Minnesota State University, Mankato**: [LinkedIn Learning](https://services.mnsu.edu/TDClient/30/Portal/KB/Article/1128/Getting-Started-with-Technology-for-Students-Tech-Guide)
 - **Mississippi Gulf Coast Community College**: [Clothing (Mac's Closet)](https://mgccc.edu/about/student-life/denson-hall-student-center/) 🤖
@@ -153,7 +155,7 @@
 - **Nebraska Wesleyan University**: [Career closet](https://www.nebrwesleyan.edu/inside-nwu/career-center/students-and-alumni/nwu-career-closet) 🤖
 - **New Jersey Institute of Technology**: [Career closet](https://www.njit.edu/foodpantry/careercloset) 🤖
 - **New Mexico State University**: [LinkedIn Learning](https://li.nmsu.edu/) 🤖
-- **New York Institute of Technology**: [LinkedIn Learning](https://www.nyit.edu/about/offices/academic-affairs/forms-and-resources/linkedin-learning/) 🤖
+- **New York Institute of Technology**: [LinkedIn Learning](https://www.nyit.edu/about/offices/academic-affairs/forms-and-resources/linkedin-learning/) 🤖, [Career closet (Tech Threads)](https://www.nyit.edu/student-life/support/tech-threads/) 🤖
 - **NHTI-Concord's Community College**: [Career closet](https://lynx.nhti.edu/student-services/wellness-resources/lynx-pantry-and-lynx-closet/) 🤖
 - **North Carolina Agricultural and Technical State University**: [Aggie Rack professional clothing closet](https://www.ncat.edu/campus-life/student-affairs/aggie-source/aggie-rack.php), [LinkedIn Learning](https://hub.ncat.edu/administration/its/ittd/facilities-lab-reservation.php) 🤖
 - **Northampton Community College**: [Career closet](https://www.northampton.edu/student-experience-and-support/counseling-services/) 🤖, [SkillsFirst Resume Builder](https://www.northampton.edu/student-experience-and-support/career-development/student-alumni-resources.html) 🤖, [Be Spartan Ready](https://www.northampton.edu/student-experience-and-support/career-development/student-alumni-resources.html) 🤖
@@ -162,6 +164,7 @@
 - **Northern Illinois University**: [Huskie Closet](https://www.niu.edu/student-assistance/care-support/resource-toolkit.shtml)
 - **Northwest State Community College**: [Career closet](https://northweststate.edu/student-resources/) 🤖
 - **Northwestern State University**: [Big Interview](https://www.nsula.edu/student-resources/career-center/) 🤖
+- **Norwich University**: [Big Interview](https://home.norwich.edu/on/campus-life/student-resources-services/center-career-readiness-experiential-learning/career-coaching/students/create-your-story) 🤖
 - **Nova Southeastern University**: [LinkedIn Learning](https://libguides.nova.edu/LinkedIn) 🤖
 - **Ohio Northern University**: [Career closet](https://www.onu.edu/student-life/polar-career-center) 🤖
 - **Oregon State University**: [LinkedIn Learning](https://technology.oregonstate.edu/software/linkedin-learning)
@@ -257,6 +260,7 @@
 - **University of Pittsburgh-Titusville**: [Professional development workshops](https://www.upt.pitt.edu/students/learning-center) 🤖
 - **University of Rio Grande and Rio Grande Community College**: [Career closet](https://www.rio.edu/campus-life/redzone/grab-and-go) 🤖
 - **University of Saint Thomas (TX)**: [Career closet](https://stthom.edu/campus-life/career-services/) 🤖
+- **University of Scranton**: [Career closet (Royal Threads)](https://www.scranton.edu/studentlife/studentaffairs/careers/index.shtml) 🤖
 - **University of Southern California**: [LinkedIn Learning for USC students](https://itservices.usc.edu/linkedin-learning/) 🤖
 - **University of St. Francis**: [Career closet](https://stfrancis.edu/student-life/house/) 🤖
 - **University of the Ozarks**: [FOCUS 2 Career](https://ozarks.edu/current-students/career-services/) 🤖

@@ -31,3 +31,13 @@ limits = "In-person counselor on main campus Tuesdays and Wednesdays 8am-4pm, by
 source = "https://www.kaskaskia.edu/campus-life/services--resources/health-and-wellness/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Home sports games admission"
+category = "culture"
+summary = "Free admission to KC Blue Devil and Blue Angel home athletic games with a student ID."
+who = "Kaskaskia College students"
+how = "Show your KC student ID at home athletic games."
+source = "https://www.kaskaskia.edu/campus-life/"
+checked = 2027-01-01
+found_by = "script"

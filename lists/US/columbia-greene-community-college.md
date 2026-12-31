@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Columbia-Greene Community College
 
-**6 offers** · [School website](https://www.columbiagreene.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/columbia-greene-community-college.toml)
+**7 offers** · [School website](https://www.columbiagreene.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/columbia-greene-community-college.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -27,6 +27,10 @@ Details for each one are under its field below.
 ## Laptops and equipment to borrow · 1
 
 - **[Laptops for students](https://www.columbiagreene.edu/academics/success-center/)**: Laptops provided by the school. Ask at the Student Success Center, opposite the campus library. *For: Students.* Checked 2026-12-30 ✅ 🤖
+
+## Help with classes · 1
+
+- **[Library Skills course](https://www.columbiagreene.edu/academics/library/library-skills-courses/)**: Self-paced online course covering research skills, academic integrity, and updated guidance on AI use. Self-paced online; enrollment available throughout the semester. Email reference@sunycgcc.edu or fill out the contact form on the Library Skills Courses page. *For: Columbia-Greene Community College students.* Checked 2027-01-01 ✅ 🤖
 
 ## Printing · 1
 

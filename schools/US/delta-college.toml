@@ -52,3 +52,24 @@ how = "Ask at the Delta College library."
 source = "https://www.delta.edu/services-support/library.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Printing (500 prints/semester)"
+category = "printing"
+summary = "500 free prints per semester at Delta College Library kiosk printers via PaperCut."
+who = "Delta College students"
+how = "Print wirelessly via PaperCut or from Library PCs/Macs and pick up in the Library."
+limits = "500 free prints per semester."
+source = "https://library.delta.edu/aboutus/technology"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Uwill teletherapy"
+category = "health"
+summary = "Free immediate teletherapy appointments with licensed counselors plus Urise on-demand wellness programming (yoga, meditation, mindfulness)."
+who = "Delta College students"
+how = "Register or log in to Uwill with your Delta College email address."
+source = "https://students.delta.edu/counseling/mental-health-support.html"
+checked = 2027-01-01
+found_by = "script"

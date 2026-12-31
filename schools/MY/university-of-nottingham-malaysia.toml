@@ -20,3 +20,14 @@ who = "Registered undergraduate and postgraduate students"
 source = "https://www.nottingham.edu.my/Wellbeing/Induction-for-new-Students/Induction.aspx"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Campus gym (Sports Complex)"
+category = "other"
+summary = "Free unlimited access to the campus Sports Complex including indoor facilities and a 25-metre swimming pool."
+who = "University of Nottingham Malaysia students and staff"
+how = "Pre-book activities online by signing in with your student email."
+limits = "Solo swimming is not permitted; lifeguards may not always be on duty."
+source = "https://www.nottingham.edu.my/CurrentStudents/Facilities/Sport-Complex.aspx"
+checked = 2027-01-01
+found_by = "script"

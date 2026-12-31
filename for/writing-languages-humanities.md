@@ -3,14 +3,14 @@
 
 **Good for:** Reading the news, checking your writing, citing sources, learning a language.
 
-371 offers · 301 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+382 offers · 310 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
 - [Xojo Pro](https://education.github.com/pack): Build desktop, web and mobile apps with one language.
 - [POEditor Plus](https://education.github.com/pack): Translate your app into other languages.
 
-## United States · 163 schools
+## United States · 171 schools
 
 - **Adelphi University**: [Wall Street Journal](https://www.adelphi.edu/library-services/) 🤖
 - **Alamance Community College**: [Read&Write](https://www.alamancecc.edu/campus-it/technology-tools.php) 🤖
@@ -23,6 +23,7 @@
 - **Austin College**: [New York Times](https://aclibrary.austincollege.edu/nytimespass) 🤖
 - **Ave Maria University**: [New York Times](https://www.avemaria.edu/library/databases) 🤖
 - **Averett University**: [Writing Center](https://www.averett.edu/academics/student-faqs/) 🤖
+- **Benedict College**: [Grammarly Premium](https://benedict.edu/campus-life/academic-support-student-accommodations/writing-lab/) 🤖
 - **Bentley University**: [The Economist](https://www.bentley.edu/library/in-the-know/new-online-subscription-economist) 🤖, [Wall Street Journal](https://www.bentley.edu/library/in-the-know/tags/wsjcom) 🤖, [New York Times](https://www.bentley.edu/library/in-the-know/tags/nytimescom) 🤖, [Financial Times](https://www.bentley.edu/library/in-the-know/tags/financial-times) 🤖, [Bloomberg.com online access](https://www.bentley.edu/library/in-the-know/resource-spotlight-free-online-subscriptions-nytimes-wsj-economist-financial) 🤖
 - **Berkeley City College**: [New York Times](https://www.berkeleycitycollege.edu/library/faculty-support) 🤖
 - **Bob Jones University**: [The Wall Street Journal](https://library.bju.edu/) 🤖
@@ -58,6 +59,7 @@
 - **Fond du Lac Tribal and Community College**: [New York Times](https://fdltcc.edu/academics/library-services/faculty-services/) 🤖
 - **Fordham University**: [Grammarly](https://www.fordham.edu/information-technology/standard-software/) 🤖, [EndNote](https://www.fordham.edu/information-technology/standard-software/) 🤖
 - **Framingham State University**: [Museum of Fine Arts Boston](https://www.framingham.edu/campus-life/arts-ideas/free-museum-access) 🤖, [Danforth Art Museum](https://www.framingham.edu/campus-life/arts-ideas/free-museum-access) 🤖
+- **Front Range Community College**: [Math & Writing Centers](https://www.frontrange.edu/student-experience/academic-support/academic-success-centers/academic-resources.html) 🤖
 - **Georgia Southern University**: [EndNote](https://www.georgiasouthern.edu/offices/it-services/student-services/student-guide) 🤖
 - **Georgia State University**: [Atlanta Journal-Constitution online](https://research.library.gsu.edu/news/databases)
 - **Harvard University**: [Four major newspaper subscriptions](https://guides.library.harvard.edu/uraf/relax), [Harvard Museums of Science & Culture](https://hmsc.harvard.edu/visit/)
@@ -68,6 +70,7 @@
 - **Howard University**: [Free software bundle](https://technology.howard.edu/articles/unlock-your-free-tech-tools-today)
 - **Hudson County Community College**: [Tutoring and 24/7 Brainfuse Writing Lab](https://www.hccc.edu/student-success/tutoring-services.html)
 - **Huntingdon College**: [New York Times full digital access](https://libguides.huntingdon.edu/English-105/106-Resources-LibGuide) 🤖, [Wall Street Journal digital access](https://libguides.huntingdon.edu/English-105/106-Resources-LibGuide) 🤖
+- **Indiana University of Pennsylvania**: [Read&Write](https://www.iup.edu/disabilitysupport/resources-students/read-write-literacy-software.html) 🤖
 - **Iona University**: [New York Times](https://www.iona.edu/libraries) 🤖
 - **J Sargeant Reynolds Community College**: [New York Times](https://libguides.reynolds.edu/nyt) 🤖
 - **Jackson State University**: [Grammarly Premium](https://www.jsums.edu/informationtechnology/dit-software/) 🤖
@@ -83,11 +86,13 @@
 - **Marywood University**: [Chronicle of Higher Education](https://www.marywood.edu/academics/library/) 🤖
 - **Massachusetts Institute of Technology**: [Free entry to three Boston art museums](https://arts.mit.edu/opportunities/arts-access/), [New York Times digital subscription, with The Athletic](https://libguides.mit.edu/news/NYT), [Wall Street Journal digital subscription](https://libguides.mit.edu/news/wsj)
 - **Mercer County Community College**: [Rosetta Stone](https://www.mccc.edu/student_library_online.shtml) 🤖
+- **Metropolitan State College of Denver**: [Read&Write](https://www.msudenver.edu/access/current-students/technology-corner/) 🤖
 - **Middle Tennessee State University**: [New York Times](https://library.mtsu.edu/newspapers) 🤖
 - **Millersville University of Pennsylvania**: [Writing Center tutoring](https://www.millersville.edu/onlineprograms/current-students/) 🤖
 - **Modesto Junior College**: [The New York Times](https://libguides.mjc.edu/newspapersfree) 🤖, [The Wall Street Journal](https://libguides.mjc.edu/newspapersfree) 🤖, [The Atlantic](https://libguides.mjc.edu/newspapersfree) 🤖, [The Modesto Bee](https://libguides.mjc.edu/newspapersfree) 🤖
 - **Monroe Community College**: [Read&Write](https://www.monroecc.edu/student-services/disability-services/assistive-technology/reading-programs.html) 🤖
 - **Montana State University Billings**: [Read&Write text-to-speech toolbar](https://www.msubillings.edu/dss/current-students.htm) 🤖
+- **Mount Saint Mary College**: [The New York Times](https://www.msmc.edu/library/find-information/digital-news-subscriptions/) 🤖, [The Wall Street Journal](https://www.msmc.edu/library/find-information/digital-news-subscriptions/) 🤖
 - **Muskingum University**: [New York Times](https://libguides.muskingum.edu/az.php) 🤖
 - **Nazareth University**: [Read&Write app](https://www2.naz.edu/academic-success-accessibility/resources-students/tech-corner) 🤖
 - **New York Medical College**: [Wall Street Journal](https://ask.library.nymc.edu/faq/377632) 🤖
@@ -97,7 +102,7 @@
 - **North Dakota State College of Science**: [Read&Write](https://ndscs.edu/wildcat-life/campus-buildings-services/it-service-desk-email/software-downloads/) 🤖
 - **Northern Kentucky University**: [Grammarly](https://servicedesk.nku.edu/TDClient/2436/Portal/KB/Category/20649/Software) 🤖
 - **Northwestern Michigan College**: [Wall Street Journal](https://www.nmc.edu/library/index.html) 🤖, [New York Times](https://www.nmc.edu/library/index.html) 🤖
-- **Norwich University**: [Grammarly](https://guides.norwich.edu/grammarly) 🤖
+- **Norwich University**: [Grammarly](https://guides.norwich.edu/grammarly) 🤖, [Writing center](https://home.norwich.edu/on/campus-life/student-resources-services/center-writing) 🤖
 - **Ocean County College**: [New York Times](https://www.ocean.edu/student-resources/library/databases-listed-by-subject/) 🤖
 - **Oregon State University**: [New York Times digital access](https://guides.library.oregonstate.edu/nyt)
 - **Parkland College**: [New York Times](https://library.parkland.edu/nyt) 🤖
@@ -134,6 +139,7 @@
 - **Texas A&M University-Texarkana**: [Grammarly](https://tamut.edu/tide/grammarly.html) 🤖
 - **Texas Wesleyan University**: [Grammarly](https://westlibrary.txwes.edu/research/tools/grammarly) 🤖
 - **The University of Arizona**: [EndNote](https://lib.arizona.edu/study/tech/software) 🤖, [New York Times digital access](https://www.arizona.edu/admissions/student-stories/university-arizona-student-perks-discounts-and-free-items) 🤖
+- **The University of Oklahoma**: [Sam Noble Museum of Natural History](https://www.ou.edu/studentlife/campus-activities/winter-resources) 🤖
 - **The University of Texas at San Antonio**: [EndNote](https://www.utsa.edu/techsolutions/students/software/) 🤖
 - **Trinity University**: [Online news sources](https://lib.trinity.edu) 🤖
 - **Truman State University**: [New York Times](https://library.truman.edu/) 🤖
@@ -141,6 +147,7 @@
 - **University of California, Berkeley**: [New York Times and Wall Street Journal access](https://studentaffairs.berkeley.edu/navigate-berkeley/subscriptions-software-and-technology/) 🤖
 - **University of California, Irvine**: [New York Times](https://www.lib.uci.edu/get-help/getting-started-at-the-libraries) 🤖, [Wall Street Journal](https://www.lib.uci.edu/get-help/getting-started-at-the-libraries) 🤖
 - **University of Chicago**: [ArtsPass](https://artshumanities.uchicago.edu/uchicago-arts/artspass)
+- **University of Colorado Anschutz Medical Campus**: [EndNote](https://support.cuanschutz.edu/TDClient/277/Portal/Requests/ServiceCatalog/Category/1381/Classroom-Software) 🤖
 - **University of Hartford**: [New York Times](https://www.hartford.edu/academics/library/default.aspx) 🤖
 - **University of Kentucky**: [New York Times and Wall Street Journal digital access](https://libraries.uky.edu/find-borrow/find-library-materials/find-materials-type/newspapers-microforms/digital-newspaper)
 - **University of Louisiana at Lafeyette**: [Hilliard Art Museum admission](https://louisiana.edu/student-experience) 🤖
@@ -163,6 +170,7 @@
 - **Utah State University**: [New York Times digital access](https://libguides.usu.edu/nytimes)
 - **Utah Valley University**: [NVivo](https://www.uvu.edu/euts/software/index.html) 🤖
 - **Virginia Commonwealth University**: [Personal accounts for four major newspapers](https://news.vcu.edu/article/2025/10/the-perks-of-being-a-vcucard-holder)
+- **Wayne State University**: [Writing Center](https://wayne.edu/students) 🤖
 - **Weber State University**: [New York Times](https://www.weber.edu/walkerinstitute/nyt-access.html) 🤖
 - **Wesleyan University**: [New York Times](https://libguides.wesleyan.edu/students) 🤖
 - **Western Carolina University**: [New York Times digital subscription](https://www.wcu.edu/hunter-library/) 🤖
@@ -195,7 +203,7 @@
 - **UNSW Sydney**: [EndNote reference manager](https://www.unsw.edu.au/myit/services/software-applications/software-study), [Sydney Morning Herald digital access](https://www.inside.unsw.edu.au/campus-culture/free-access-the-sydney-morning-herald-students-and-staff), [News Corp Australia digital papers](https://www.unsw.edu.au/newsroom/news/2026/09/unsw-students-and-staff-have-unlimited-access-to-the-australian)
 - **Victoria University**: [Read&Write and OrbitNote](https://www.vu.edu.au/about-vu/facilities-services-retail/services-retail/it-services/download-apps-software), [Learning Hub and English Conversation Club](https://www.vu.edu.au/student-experience/advice-support/learning-hub)
 
-## United Kingdom · 25 schools
+## United Kingdom · 26 schools
 
 - **Edinburgh Napier University**: [NVivo](https://my.napier.ac.uk/it-support/how-do-i/software) 🤖
 - **Goldsmiths, University of London**: [NVivo](https://www.gold.ac.uk/it/apps/) 🤖
@@ -221,6 +229,7 @@
 - **University of Portsmouth**: [Language classes (Institution-Wide Language Programme)](https://www.port.ac.uk/study/learn-a-foreign-language-for-free) 🤖
 - **University of Salford**: [Read&Write](https://www.salford.ac.uk/library/support/accessibility-in-the-library/software-accessibility) 🤖
 - **University of Sheffield**: [Languages for All fee waiver](https://sheffield.ac.uk/las/languages/learning/enrolment-and-fees)
+- **University of Southampton**: [English language classes](https://www.southampton.ac.uk/student-life/support-money/academic-wellbeing) 🤖
 - **University of the Highlands and Islands**: [NVivo](https://www.uhi.ac.uk/en/lis/software-downloads/) 🤖
 
 ## Austria · 1 school

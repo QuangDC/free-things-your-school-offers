@@ -41,3 +41,14 @@ limits = "The license is only to be used while you are an enrolled student at SI
 source = "https://www.siue.edu/its/labsclassrooms/vlab/autodesk.shtml"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Makerspace (MakerLab)"
+category = "other"
+summary = "Free access to Lovejoy Library MakerLab equipment including a vinyl cutter, button makers, and 3D printers for personal or academic projects."
+who = "SIUE students"
+how = "Reserve equipment times during open hours; sign a Safety Procedures and Agreement form on first visit."
+limits = "Some materials provided, but specific project materials must be supplied by the student."
+source = "https://libguides.siue.edu/makerlab"
+checked = 2027-01-01
+found_by = "script"

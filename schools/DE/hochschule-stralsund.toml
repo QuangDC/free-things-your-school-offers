@@ -12,3 +12,14 @@ limits = "Only while you are a member of the university; up to 5 devices."
 source = "https://www.hochschule-stralsund.de/host/einrichtungen-und-verwaltung/zentrum-fuer-informations-und-kommunikationstechnik/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Math prep course (Mathe-Vorkurs)"
+category = "learning"
+summary = "Free, voluntary preparatory mathematics course for incoming Bachelor's students at Stralsund University of Applied Sciences."
+who = "Incoming Bachelor's students at Hochschule Stralsund"
+how = "Register via the Mathe-Vorkurs link on the orientation page."
+limits = "Offered before semester start (2-11 September 2026)."
+source = "https://www.hochschule-stralsund.de/studium-und-lehre/mein-studium/ankommen-orientieren/"
+checked = 2027-01-01
+found_by = "script"

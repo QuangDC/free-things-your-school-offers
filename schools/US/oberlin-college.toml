@@ -22,3 +22,14 @@ limits = "Needs a valid ObieID; the activation key is requested from CIT"
 source = "https://www.oberlin.edu/cit/software-downloads"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Tobacco and nicotine cessation support"
+category = "health"
+summary = "Confidential one-on-one coaching and practical strategies to cut back or quit smoking, vaping, or nicotine."
+who = "Oberlin College and Conservatory students"
+how = "Contact Health Promotion & Prevention Services (twoods1@oberlin.edu)."
+limits = "Appointments Monday to Friday, 10:00 AM to 4:00 PM (late sessions may be available on request)."
+source = "https://www.oberlin.edu/student-health-and-wellbeing/student-wellness"
+checked = 2027-01-01
+found_by = "script"

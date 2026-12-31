@@ -64,3 +64,36 @@ limits = "Capped: students get one ream of paper per semester; a one-time replen
 source = "https://library.sunywcc.edu/newguide"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "MATLAB"
+category = "software"
+summary = "Mathematical computing software provided free for students."
+who = "SUNY Westchester Community College students (faculty discounted)"
+how = "Access via the WCC Free Software page."
+limits = "Free for students; discounted rate for faculty."
+source = "https://www.sunywcc.edu/about/offices-resources/information-technology/free-software-for-wcc/"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "ArcGIS"
+category = "software"
+summary = "Mapping and GIS software listed as free for students and faculty."
+who = "SUNY Westchester Community College students and faculty only"
+how = "Access via the WCC Free Software page."
+limits = "Students and faculty only."
+source = "https://www.sunywcc.edu/about/offices-resources/information-technology/free-software-for-wcc/"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "NetTutor"
+category = "learning"
+summary = "Online tutoring with live tutors, a Q&A Center, and a Paper Center for writing and lab reports."
+who = "WCC students enrolled in Academic Support Center-supported courses"
+how = "Access through the NetTutor Online Tutoring page."
+limits = "Limited to courses supported by the Academic Support Center; operates around ASC hours."
+source = "https://www.sunywcc.edu/about/offices-resources/academic-affairs/learning-resources-library-media-it/academic-support-center/nettutor-online-tutoring/"
+checked = 2027-01-01
+found_by = "script"

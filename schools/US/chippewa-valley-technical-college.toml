@@ -12,3 +12,25 @@ limits = "2-week loans, subject to availability."
 source = "https://libguides.cvtc.edu/home"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft 365 Copilot (formerly Office 365) with Word, OneDrive, and Teams, usable on up to five devices."
+who = "Chippewa Valley Technical College students with a CVTC account"
+how = "Download apps from your device app store or sign in online with your CVTC account."
+limits = "Up to five different devices at the same time."
+source = "https://libguides.cvtc.edu/studenttechnology"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Personal computer repair"
+category = "hardware"
+summary = "Labor-free repair service for personally owned computers run by the IT-Network Specialist Program Computer Service Center."
+who = "All CVTC students, employees, and retirees"
+how = "Contact the Computer Service Center via servicedesk.cvtc.edu."
+limits = "Labor-free only; personally owned laptops, netbooks, MacBooks, iMacs, and desktop PCs only (no tablets, phones, printers, scanners)."
+source = "https://servicedesk.cvtc.edu/"
+checked = 2027-01-01
+found_by = "script"

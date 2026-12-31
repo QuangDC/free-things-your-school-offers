@@ -19,3 +19,13 @@ who = "Students."
 source = "https://www.yukonu.ca/current-students/health-wellness/counselling-services"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Noon-hour fitness programs"
+category = "health"
+summary = "Free noon-hour fitness programs at the Whitehorse Ayamdigut Campus."
+who = "Yukon University students"
+limits = "Whitehorse Ayamdigut Campus only."
+source = "https://www.yukonu.ca/current-students/health-wellness"
+checked = 2027-01-01
+found_by = "script"

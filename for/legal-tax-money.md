@@ -3,13 +3,13 @@
 
 **Good for:** Trouble with a landlord, a contract, a tax form or a bill.
 
-154 offers · 144 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+156 offers · 145 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
 - [YNAB for college students](https://www.ynab.com/college): Plan your budget and follow what you spend.
 
-## United States · 88 schools
+## United States · 89 schools
 
 - **Allan Hancock College**: [Legal help](https://www.hancockcollege.edu/studentservices/index.php) 🤖
 - **Antelope Valley College**: [Legal help](https://www.avc.edu/dreamcenter/services) 🤖
@@ -64,6 +64,7 @@
 - **Rutgers University**: [Legal help](https://rusls.rutgers.edu/) 🤖
 - **Sacred Heart University**: [Notary service](https://www.sacredheart.edu/offices--departments-directory/information-technology/shu-pad-print-and-delivery/) 🤖
 - **Salem University**: [StudentLife (counselling and legal advice)](https://www.salemu.edu/student-support) 🤖
+- **Sampson Community College**: [Legal help (SAP)](https://sampsoncc.edu/students/student-resources/advising/student-assistance-program/) 🤖, [Financial counselling (SAP)](https://sampsoncc.edu/students/student-resources/advising/student-assistance-program/) 🤖
 - **San Diego City College**: [Legal help](https://www.sdcity.edu/about/leadership/student-services/undocumented-resource-center.aspx) 🤖
 - **San Diego State University**: [Tax return help](https://business.sdsu.edu/engage/vita) 🤖
 - **Santa Barbara City College**: [Legal help](https://www.sbcc.edu/eopscare/legalinformation.php) 🤖

@@ -41,3 +41,14 @@ how = "Create an account with your UNH email through the library's page."
 source = "https://library.unh.edu/find/newspapers-microforms"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Academic tutoring for many University of New Hampshire courses through the Center for Academic Resources."
+who = "University of New Hampshire students"
+how = "Access through the Center for Academic Resources."
+limits = "Covers many UNH courses."
+source = "https://www.unh.edu/ceps/physics-astronomy/physics-assistance-resources-center"
+checked = 2027-01-01
+found_by = "script"

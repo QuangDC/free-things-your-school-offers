@@ -41,3 +41,24 @@ who = "Students"
 source = "https://sussex.edu/current-students/canvas-online-learning/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Free tutoring in math, science, writing, and more at the Learning Commons and online via ThinkingStorm on Canvas."
+who = "Sussex County Community College students"
+how = "Visit the Learning Commons or open ThinkingStorm inside Canvas."
+source = "https://www.sussex.edu/current-students/student-handbook/welcome-to-sussex/"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Uwill teletherapy"
+category = "health"
+summary = "Free immediate access to licensed teletherapists (video, phone, chat, or message), crisis support, and wellness programming."
+who = "All enrolled Sussex County Community College students"
+how = "Register or log in to Uwill with your school email address and complete your profile."
+limits = "Day, night, and weekend availability."
+source = "https://www.sussex.edu/student-support/student-success-center/personal-counseling-services/uwill-teletherapy/"
+checked = 2027-01-01
+found_by = "script"

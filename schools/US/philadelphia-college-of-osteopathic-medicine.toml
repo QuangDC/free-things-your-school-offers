@@ -33,3 +33,13 @@ limits = "Up to 5 PCs or Macs plus mobile devices."
 source = "https://www.pcom.edu/about/departments/its/services/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Healthiest You"
+category = "health"
+summary = "Unlimited external telehealth platform including counseling services."
+who = "Currently enrolled PCOM students (including Georgia and South Georgia campuses)"
+how = "Access through PCOM Student Counseling Services."
+source = "https://www.pcom.edu:443/student-life/student-affairs/counseling/"
+checked = 2027-01-01
+found_by = "script"

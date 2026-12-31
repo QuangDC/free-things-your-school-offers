@@ -40,3 +40,22 @@ limits = "Listed for faculty and graduate students"
 source = "https://www.augusta.edu/it/software.php"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Fluid Focus"
+category = "software"
+summary = "Premium version of the Fluid Focus app to block distracting apps, build study focus habits, and earn rewards."
+who = "Augusta University students with a university email"
+how = "Download from the App Store or Google Play and sign up with your university email."
+source = "https://www.augusta.edu/student-wellbeing/"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Wellness coaching"
+category = "health"
+summary = "One-on-one coaching to navigate concerns, challenges, and life transitions and build positive behavior changes."
+who = "Augusta University students"
+source = "https://www.augusta.edu/student-wellbeing/"
+checked = 2027-01-01
+found_by = "script"

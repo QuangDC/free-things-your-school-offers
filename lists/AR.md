@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Argentina
 
-**32 offers · 21 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**33 offers · 21 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
@@ -20,7 +20,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[Universidad Nacional de Mar del Plata](AR/universidad-nacional-de-mar-del-plata.md)** · 1 offer
 - **[Universidad Nacional de Misiones](AR/universidad-nacional-de-misiones.md)** · 1 offer
 - **[Universidad Nacional de Río Cuarto](AR/universidad-nacional-de-rio-cuarto.md)** · 1 offer
-- **[Universidad Nacional de Río Negro](AR/universidad-nacional-de-rio-negro.md)** · 3 offers
+- **[Universidad Nacional de Río Negro](AR/universidad-nacional-de-rio-negro.md)** · 4 offers
 - **[Universidad Nacional de Salta](AR/universidad-nacional-de-salta.md)** · 1 offer
 - **[Universidad Nacional de San Luis](AR/universidad-nacional-de-san-luis.md)** · 1 offer
 - **[Universidad Nacional del Centro de la Provincia de Buenos Aires](AR/universidad-nacional-del-centro-de-la-provincia-de-buenos-aires.md)** · 1 offer

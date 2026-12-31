@@ -22,3 +22,14 @@ limits = "Orders take up to 48 hours; items depend on donations."
 source = "https://www.nwfsc.edu/pantry/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Counselling (Bridgeway Center)"
+category = "health"
+summary = "Initial assessment and up to five therapy sessions in person or via telehealth, plus 24/7 confidential helpline."
+who = "All actively enrolled Northwest Florida State College students"
+how = "Call Bridgeway's 24/7 Confidential Helpline at 850.833.7500."
+limits = "Initial assessment plus up to five therapeutic sessions."
+source = "https://www.nwfsc.edu/raider-central/studentcounselingservices/"
+checked = 2027-01-01
+found_by = "script"

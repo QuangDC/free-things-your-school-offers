@@ -3,7 +3,7 @@
 
 **Good for:** Drawing and testing parts and buildings, making prototypes.
 
-271 offers · 189 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+278 offers · 193 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -17,7 +17,7 @@
 - [Shapr3D education licence](https://www.shapr3d.com/education): 3D modelling on iPad, Mac and Windows.
 - [PTC Creo for students](https://www.ptc.com/en/education/free-software): CAD software for designing parts and machines.
 
-## United States · 96 schools
+## United States · 99 schools
 
 - **Arizona State University**: [Library Makerspace](https://heysunny.asu.edu/blog/free-tuition)
 - **Boston College**: [ArcGIS](https://www.bc.edu/content/bc-web/offices/its/services/research-services/software.html) 🤖, [MATLAB](https://www.bc.edu/content/bc-web/offices/its/services/research-services/software.html) 🤖
@@ -47,7 +47,9 @@
 - **Jefferson Community and Technical College**: [Autodesk Products](https://jefferson.kctcs.edu/current-students/academic-resources/student-downloads.aspx) 🤖
 - **Kansas State University**: [Autodesk products (AutoCAD, 3ds Max)](https://www.k-state.edu/it/resources/access-software/applications/) 🤖
 - **Kent State University**: [Student Multimedia Studio and 3D printing](https://www.library.kent.edu/about/departments/student-multimedia-studio/facilities-0)
+- **Lansing Community College**: [Free 3D printing (3 prints/semester)](https://www.lcc.edu/library/study-spaces-and-tech/tech-lab.html) 🤖
 - **Loyola University Chicago**: [MATLAB](https://www.luc.edu/its/learningtechnologies/academicresearchtechnologies/matlab/) 🤖
+- **Macalester College**: [3D printing (DRC)](https://www.macalester.edu/its/drc/3d-printing/) 🤖
 - **Marquette University**: [Autodesk software for engineering](https://www.marquette.edu/engineering/coetech/autodesk-software.php) 🤖, [MATLAB and Simulink](https://www.marquette.edu/engineering/coetech/engineering-software.php) 🤖
 - **Marshall University**: [MATLAB](https://www.marshall.edu/it/software) 🤖
 - **Massachusetts Institute of Technology**: [Adobe Creative Cloud, MATLAB, SolidWorks and other software](https://ist.mit.edu/start-students)
@@ -77,7 +79,8 @@
 - **Smith College**: [Autodesk software for science students](https://www.science.smith.edu/cats/autodesk-3/) 🤖
 - **South Dakota State University**: [MATLAB](https://www.sdstate.edu/information-technology/technology-support-desk/student-software) 🤖
 - **Southeast Missouri State University**: [ArcGIS](https://it.semo.edu/TDClient/93/IT/KB/Category/255/Software-Installation-Troubleshooting) 🤖
-- **Southern Illinois University Edwardsville**: [AutoCAD and Revit from Autodesk](https://www.siue.edu/its/labsclassrooms/vlab/autodesk.shtml) 🤖
+- **Southern Illinois University Edwardsville**: [AutoCAD and Revit from Autodesk](https://www.siue.edu/its/labsclassrooms/vlab/autodesk.shtml) 🤖, [Makerspace (MakerLab)](https://libguides.siue.edu/makerlab) 🤖
+- **SUNY Westchester Community College**: [MATLAB](https://www.sunywcc.edu/about/offices-resources/information-technology/free-software-for-wcc/) 🤖, [ArcGIS](https://www.sunywcc.edu/about/offices-resources/information-technology/free-software-for-wcc/) 🤖
 - **Syracuse University**: [ITS MakerSpace](https://makerspace.syr.edu/about-us/)
 - **Texas Woman's University**: [Makerspace and 3D printing](https://twu.edu/housing/resources/makerspace/) 🤖
 - **The University of Arizona**: [SOLIDWORKS](https://lib.arizona.edu/study/tech/software) 🤖, [MATLAB](https://lib.arizona.edu/study/tech/software) 🤖
@@ -228,13 +231,14 @@
 
 - **University of Salerno**: [MATLAB](https://web.unisa.it/servizi-on-line/matlab-x-unisa) 🤖, [Simulink](https://web.unisa.it/servizi-on-line/matlab-x-unisa) 🤖
 
-## Japan · 8 schools
+## Japan · 9 schools
 
 - **Kaishi Professional University**: [Makerspace (KAISHI LAB)](https://kaishi-pu.ac.jp/kaishi-lab/) 🤖
 - **Kitami Institute of Technology**: [MATLAB](https://www.kitami-it.ac.jp/campuslife/kyouikukatei/byod/) 🤖
 - **Kwansei Gakuin University**: [MATLAB](https://ict.kwansei.ac.jp/guide/site_license/2907510/) 🤖
 - **Meiji University**: [MATLAB](https://www.meiji.ac.jp/isc/matlab/index.html) 🤖
 - **Niigata University**: [MATLAB](https://www.cais.niigata-u.ac.jp/service/software/matlab/) 🤖
+- **Reitaku University**: [MATLAB](https://www.reitaku-u.ac.jp/campuslife/leader-seminar/?grid=sp_mn) 🤖, [SOLIDWORKS](https://www.reitaku-u.ac.jp/campuslife/leader-seminar/?grid=sp_mn) 🤖
 - **Saga University**: [MATLAB](https://www.cc.saga-u.ac.jp/software-download) 🤖
 - **The University of Tokyo**: [MATLAB campus-wide licence](https://utelecon.adm.u-tokyo.ac.jp/en/matlab/)
 - **Yokohama National University**: [AutoCAD](https://itsc.ynu.ac.jp/class/software_list.html) 🤖

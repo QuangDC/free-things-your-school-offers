@@ -3,13 +3,14 @@
 
 **Good for:** Cheap ways to have a good weekend.
 
-192 offers · 162 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+202 offers · 171 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
-## United States · 83 schools
+## United States · 89 schools
 
 - **Abraham Baldwin Agricultural College**: [Home athletic events](https://catalog.abac.edu/student-services/athletic-programs) 🤖
 - **Alamo Colleges District**: [3 for Free museum admission](https://www.alamo.edu/3forfree)
 - **Allegheny College**: [Game room and board game loans](https://allegheny.edu/student-life/campus-center-and-store/) 🤖
+- **Anoka-Ramsey Community College**: [Kanopy](https://www.anokaramsey.edu/support/libraries/library-resources.html) 🤖
 - **Arizona State University**: [Tickets to Sun Devil athletic events](https://heysunny.asu.edu/blog/free-tuition)
 - **Austin Peay State University**: [Campus sports event tickets](https://www.apsu.edu/campus-life/) 🤖
 - **Bluffton University**: [Campus event tickets](https://www.bluffton.edu/studentlife/involvement/index.aspx) 🤖, [Campus game room](https://www.bluffton.edu/studentlife/handbook/marbeck.aspx) 🤖
@@ -20,6 +21,7 @@
 - **California State University, Los Angeles**: [Campus sports event tickets](https://www.calstatela.edu/studentservices) 🤖
 - **Canada College**: [Entry to sporting events](https://www.canadacollege.edu/studentlife/studentid.php) 🤖
 - **Canisius University**: [Kanopy](https://library.canisius.edu/streaming/video) 🤖
+- **Carnegie Mellon University**: [CMU Arts Pass](https://www.cmu.edu/campus-life/living-in-pittsburgh) 🤖
 - **College of William and Mary**: [Sporting event tickets](https://www.wm.edu/student-life/athletics-recreation/) 🤖, [Performance tickets](https://www.wm.edu/student-life/arts-performance/) 🤖
 - **Corning Community College**: [Rockwell Museum admission](https://www.corning-cc.edu/campus-life/game-room.php) 🤖, [Athletic events tickets](https://www.corning-cc.edu/campus-life/id-cards/index.php) 🤖
 - **Cottey College**: [Performing arts tickets](https://cottey.edu/student-life/campus-activities/) 🤖
@@ -40,6 +42,7 @@
 - **Hill College**: [Performing Arts Series concerts](https://www.hillcollege.edu/CampusLife/PerformingArts/PASeries.html) 🤖
 - **Hobart and William Smith Colleges**: [SpectrumU TV streaming](https://hws.teamdynamix.com/TDClient/1889/Portal/Requests/ServiceCatalog/Category/10785/Software) 🤖
 - **Huntingdon College**: [Athletic and college events](https://www.huntingdon.edu/campus-life/student-services/security/student-identification/) 🤖
+- **Kaskaskia College**: [Home sports games admission](https://www.kaskaskia.edu/campus-life/) 🤖
 - **Lake Region State College**: [Kanopy](https://www.lrsc.edu/library-learning-commons) 🤖
 - **Life Pacific University**: [Monthly arts field trips](https://lifepacific.edu/student-life/residence-life/arts/) 🤖
 - **Lincoln Land Community College**: [Campus events](https://www.llcc.edu/new-returning-transfer/student-services/office-student-success/student-engagement-wellbeing/logger-activities-board) 🤖
@@ -65,6 +68,7 @@
 - **St. Clair County Community College**: [Kanopy](https://answers.sc4.edu/faq/355009) 🤖
 - **St. Cloud Technical & Community College**: [Athletic event admission](https://sctcc.edu/student-stuff/campus-life) 🤖
 - **St. Mary's College of Maryland**: [Cole Cinema free movies](https://www.smcm.edu/campus-life/) 🤖
+- **The University of Oklahoma**: [OU athletics tickets](https://www.ou.edu/studentlife/campus-activities/winter-resources) 🤖, [Sam Noble Museum of Natural History](https://www.ou.edu/studentlife/campus-activities/winter-resources) 🤖
 - **Towson University**: [Planetarium shows](https://www.towson.edu/news/articles/2025/tiger-perks.html)
 - **Truman State University**: [Intramural sports](https://recreation.truman.edu/intramurals-home/) 🤖
 - **University at Buffalo**: [Kayaking on Lake LaSalle](https://sa.buffalo.edu/services)
@@ -85,10 +89,12 @@
 - **Virginia Highlands Community College**: [Movies, plays and concerts (Arts Array)](https://www.vhcc.edu/student-perks-events) 🤖
 - **Wabash College**: [Visiting Artists Series](https://www.wabash.edu/studentlife/) 🤖
 - **Wagner College**: [Theatre tickets](https://wagner.edu/newsroom/wagner-college-theatre-presents-first-opera-trouble-tahiti/) 🤖
+- **West Virginia Wesleyan College**: [Naxos Music Library](https://amplibrary.wvwc.edu/c.php?g=335087&p=2254171) 🤖
 - **Western Washington University**: [On-campus athletic event tickets](https://www.wwu.edu/student-experience) 🤖
 - **Widener University**: [Athletic event tickets](https://www.widener.edu/campus-life/get-involved/athletics-club-sports) 🤖
 - **Williston State College**: [Teton athletics games](https://willistonstate.edu/students/Campus-Life/Get-Involved/) 🤖
 - **Winona State University**: [Warrior Esports Lounge](https://www.winona.edu/student-life/student-union/) 🤖
+- **Worcester Polytechnic Institute**: [Campus movie streaming](https://www.wpi.edu/student-experience/housing-dining) 🤖
 - **York University**: [York Public Schools athletic events](https://www.york.edu/student-life/) 🤖
 
 ## Australia · 2 schools
@@ -113,6 +119,10 @@
 - **Universidad Católica de Santa Fe**: [Drama workshop (Taller de Teatro)](https://www.ucsf.edu.ar/bienestar-universitario/cultura/) 🤖
 - **Universidad Nacional de La Plata**: [Student workshops (Talleres para estudiantes)](https://unlp.edu.ar/estudiantes/) 🤖
 - **Universidad Nacional de Río Negro**: [Student life activities (recreational, sport, cultural)](https://www.unrn.edu.ar/section/39/estudiantes-internacionales.html) 🤖
+
+## Austria · 1 school
+
+- **Universität für Weiterbildung Krems**: [Campus Culture Program](https://www.donau-uni.ac.at/en/studies/study-organization/studentservicecard.html) 🤖
 
 ## Belgium · 1 school
 
@@ -140,7 +150,7 @@
 
 - **Universidad Salvadorena "Alberto Masferrer"**: [Arts workshops (espacios formativos gratuitos)](https://www.usam.edu.sv/experiencia) 🤖
 
-## France · 14 schools
+## France · 15 schools
 
 - **Conservatoire National des Arts et Métiers**: [Arts et Métiers museum (Musée des Arts et Métiers)](https://culture.cnam.fr/) 🤖
 - **Ecole des Ingénieurs de la Ville de Paris**: [Theatre and museum outings (sorties gratuites)](http://www.eivp-paris.fr/campus-eivp/vie-etudiante-et-associative) 🤖
@@ -149,6 +159,7 @@
 - **Université Claude Bernard Lyon 1**: [Cultural season at Astrée theatre (saison culturelle)](https://www.univ-lyon1.fr/campus/vie-etudiante) 🤖
 - **Université d'Orléans**: [Shows at the Bouillon](https://www.univ-orleans.fr/en/univ/campus-life/student-life-and-campus-contribution-cvec) 🤖
 - **Université de La Rochelle**: [Artistic and Cultural Workshops (Ateliers artistiques)](https://www.univ-larochelle.fr/vie-etudiante/culture/) 🤖
+- **Université de Pau et des Pays de l'Adour**: [Cinema tickets (places de cinéma gratuites)](https://www.univ-pau.fr/fr/agenda/ve-2025-11-05-distribution-de-places-gratuites-pour-les-etudiants-cinema-melies.html) 🤖
 - **Université de Toulon**: [Student activities (Vie étudiante)](https://www.univ-tln.fr/profil-etudiant/) 🤖
 - **Université de Toulouse**: [Winter events (Les Parenthèses d'Hiver)](https://www.utoulouse.fr/vie-etudiante-et-associative/les-parentheses-dhiver-animations-gratuites) 🤖
 - **Université du Littoral Côte d'Opale**: [BULCO cultural events (Animation culturelle)](https://www.univ-littoral.fr/campus/vie-etudiante/bulco-bibliotheques-universitaires/) 🤖
@@ -215,9 +226,10 @@
 - **ESAN University**: [Sports and art workshops (Talleres de arte y deporte)](https://www.ue.edu.pe/pregrado/vida-en-esan/oficina-de-actividades-de-deporte-y-arte) 🤖
 - **Universidad de Lima**: [Art workshops (Talleres Artísticos)](https://www.ulima.edu.pe/internacional/para-alumnos-extranjeros) 🤖
 
-## Russia · 2 schools
+## Russia · 3 schools
 
 - **Adyghe State University**: [Museum and KVN tickets (профсоюз студентов)](https://www.adygnet.ru/zhizn-v-agu/studencheskie-obedineniya-i-podrazdeleniya/profsoyuznaya-organizatsiya-studentov/) 🤖
+- **Gnesin Russian Academy of Music**: [E-MUSICA (ЭБС «E-MUSICA»)](https://gnesin-academy.ru/sveden/struct/library/services/) 🤖
 - **Yaroslavl State Technical University**: [Student theatre tickets](https://ystu.ru/information/students/sotsialnaya-pomoshch/) 🤖
 
 ## Switzerland · 4 schools

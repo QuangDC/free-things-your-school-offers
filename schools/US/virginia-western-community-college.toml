@@ -31,3 +31,14 @@ how = "Drop in to a group class at the Fitness Center; no sign-up needed."
 source = "https://www.virginiawestern.edu/student-life/wellness/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Brainfuse"
+category = "learning"
+summary = "24/7 online tutoring accessible through the MyVWCC portal."
+who = "Currently enrolled Virginia Western Community College students"
+how = "Log in to MyVWCC and click the Brainfuse tile."
+limits = "For VWCC courses only."
+source = "https://www.virginiawestern.edu/library/academic-link/"
+checked = 2027-01-01
+found_by = "script"

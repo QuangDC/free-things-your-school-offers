@@ -21,3 +21,25 @@ limits = "No page limit for students."
 source = "https://library.waynecc.edu/dental"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "PrepSTEP"
+category = "learning"
+summary = "Practice tests, exam prep eBooks, and tutorials for certification exams through Erwin Library."
+who = "Wayne Community College students"
+how = "Register for a free personal account via the Erwin Library exam prep page to save practice results."
+limits = "Personal account login required to open items."
+source = "https://library.waynecc.edu/c.php?g=154967&p=1016901"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "BoardVitals"
+category = "learning"
+summary = "Board exam review test banks for NCLEX RN, NCLEX PN, NBDHE, NBSTSA Surgical Technology, and ARRT Radiography."
+who = "Wayne Community College students"
+how = "Register at BoardVitals using your student.waynecc.edu email account."
+limits = "Must register with a student.waynecc.edu email address."
+source = "https://library.waynecc.edu/c.php?g=154967&p=1016901"
+checked = 2027-01-01
+found_by = "script"

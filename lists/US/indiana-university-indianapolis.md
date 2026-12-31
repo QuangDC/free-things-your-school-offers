@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Indiana University Indianapolis
 
-**5 offers** · [School website](https://indianapolis.iu.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/indiana-university-indianapolis.toml)
+**6 offers** · [School website](https://indianapolis.iu.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/indiana-university-indianapolis.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -30,3 +30,7 @@ Details for each one are under its field below.
 ## Food · 1
 
 - **[Paws' Pantry](https://studentaffairs.indianapolis.iu.edu/care-support/paws-pantry.html)**: Free groceries, hygiene products and household items on campus. One 15-minute visit a week. Register on the pantry portal and book a visit at least 24 hours ahead. *For: Students, staff and faculty with a valid CrimsonCard; no income test.* Checked 2026-12-30 ✅
+
+## Health, counselling and gym · 1
+
+- **[Natatorium lap swim](https://indianapolis.iu.edu/campus-life/athletics-recreation/)**: Reserve a swimming lane at no cost during IU Indianapolis Natatorium lap swim times. During Natatorium lap swim times only. Reserve a lane through the Natatorium. *For: IU Indianapolis students.* Checked 2027-01-01 ✅ 🤖

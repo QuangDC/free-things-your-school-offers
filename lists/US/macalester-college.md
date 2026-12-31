@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Macalester College
 
-**4 offers** · [School website](https://www.macalester.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/macalester-college.toml)
+**5 offers** · [School website](https://www.macalester.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/macalester-college.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -14,6 +14,10 @@ Details for each one are under its field below.
 ## Design, art, film and media · 1
 
 - **[Camera and equipment loans](https://www.macalester.edu/library/about/spaces/)**: Borrow a camera or computer charger from the DeWitt Wallace Library. Go to TechCheckout on the Lower Level of the DeWitt Wallace Library. *For: Students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
+
+## Engineering and architecture · 1
+
+- **[3D printing (DRC)](https://www.macalester.edu/its/drc/3d-printing/)**: Free 3D printing at the Digital Resource Center (self-service for non-academic prints; request form for academic prints). Self-service requires DRC training and certification quiz; non-academic student prints must be done in person. Complete a short training and quiz to book a printer in TechCheckout, or submit the Academic 3D Printing Request Form. *For: All Macalester College students, faculty, and staff.* Also for: Printing. Checked 2027-01-01 ✅ 🤖
 
 ## Food · 1
 

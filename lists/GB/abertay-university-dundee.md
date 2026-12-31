@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Abertay University Dundee
 
-**5 offers** · [School website](https://www.abertay.ac.uk/) · [All schools in United Kingdom](../GB.md) · [Edit this school](../../schools/GB/abertay-university-dundee.toml)
+**6 offers** · [School website](https://www.abertay.ac.uk/) · [All schools in United Kingdom](../GB.md) · [Edit this school](../../schools/GB/abertay-university-dundee.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -23,7 +23,8 @@ Details for each one are under its field below.
 
 - **[Bus, shuttle or transit rides](https://www.abertay.ac.uk/life/student-support-and-services/cost-of-living/)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
-## Health, counselling and gym · 2
+## Health, counselling and gym · 3
 
+- **[Campus gym (student carers)](https://www.abertay.ac.uk/life/student-support-and-services/student-carers/mental-health-and-wellbeing/)**: Free membership to the Abertay University gym for student carers. Student carers only. Contact the Advisory team at advisory@abertay.ac.uk. *For: Abertay University student carers.* Checked 2027-01-01 ✅ 🤖
 - **[Counselling](https://www.abertay.ac.uk/life/student-support-and-services/counselling-and-mental-health/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
 - **[Period products](https://www.abertay.ac.uk/life/student-support-and-services/cost-of-living/)**: Pads and tampons on campus. *For: Students.* Checked 2026-12-30 ✅ 🤖

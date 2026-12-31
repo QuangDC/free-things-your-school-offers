@@ -31,3 +31,14 @@ limits = "Online: 10 hours per term, more on request. In-person: fall and spring
 source = "https://library.nashuacc.edu/home/tutoring"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "BetterMynd"
+category = "health"
+summary = "Online teletherapy sessions (3 x 50-minute) and 2 Wellbeing Workshops."
+who = "Nashua Community College students"
+how = "Register through the CCSNH Okta Portal (portal.ccsnh.edu) or at www.bettermynd.com."
+limits = "3 free 50-minute teletherapy sessions and 2 free Wellbeing Workshops."
+source = "https://nashuacc.edu/student-experience/student-assistance-program/"
+checked = 2027-01-01
+found_by = "script"

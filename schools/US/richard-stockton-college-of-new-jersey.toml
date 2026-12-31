@@ -11,3 +11,35 @@ how = "Call for an appointment, walk in for urgent concerns, or use Uwill online
 source = "https://www.stockton.edu/counseling/index.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Microsoft Office 365 download for Stockton University students."
+who = "Stockton University students"
+how = "Download via the Resources for Students link on the Stockton IT page."
+source = "https://stockton.edu/information-technology/instructional-continuity-planning/index.html"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Microsoft Copilot Chat"
+category = "ai"
+summary = "Protected AI chat tool through Stockton University's account that keeps chats out of AI training."
+who = "Stockton University students, faculty, and staff"
+how = "Sign in with your Stockton account via the ITS AI Chat Tools page."
+limits = "Follow university data-entry rules when entering information."
+source = "https://stockton.edu/information-technology/resources/index.html"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Google Gemini"
+category = "ai"
+summary = "Protected Google Gemini AI chat tool through Stockton University's account that keeps chats out of AI training."
+who = "Stockton University students, faculty, and staff"
+how = "Sign in with your Stockton account via the ITS AI Chat Tools page."
+limits = "Follow university data-entry rules when entering information."
+source = "https://stockton.edu/information-technology/resources/index.html"
+checked = 2027-01-01
+found_by = "script"

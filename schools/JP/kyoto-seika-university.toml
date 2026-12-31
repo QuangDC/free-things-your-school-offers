@@ -11,3 +11,25 @@ how = "Find it in the university-lent software list on the campus life page"
 source = "https://www.kyoto-seika.ac.jp/campuslife/index.html"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft 365 (Office) apps including Word, Excel, and PowerPoint for enrolled degree students."
+who = "All Kyoto Seika University regular degree students"
+how = "Follow installation instructions posted on the Seika Portal."
+limits = "Regular degree students only; valid only while enrolled."
+source = "https://www.kyoto-seika.ac.jp/campuslife/facilities/software.html"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Campus shuttle bus (スクールバス)"
+category = "transport"
+summary = "Free shuttle bus connecting Kokusaikaikan Subway Station and Kyoto Seika University."
+who = "Kyoto Seika University students"
+how = "Check the school bus timetable and board at Kokusaikaikan Station or campus."
+limits = "Does not run on Sundays, holidays, or days without classes/events; check notices for long breaks."
+source = "https://www.kyoto-seika.ac.jp/campuslife/start.html"
+checked = 2027-01-01
+found_by = "script"

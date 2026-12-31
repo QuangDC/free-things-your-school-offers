@@ -29,3 +29,14 @@ who = "University of Iowa students, faculty, and staff"
 source = "https://its.uiowa.edu/news/2024/07/boost-skills-linkedin-learning-free"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Home Drive (25 GB)"
+category = "storage"
+summary = "Private network storage space (H: drive) accessible from campus or home."
+who = "All University of Iowa students, faculty, and staff"
+how = "Connect to the Home Drive (H:) using the university instructions."
+limits = "Up to 25 GB of storage."
+source = "https://education.uiowa.edu/student-experience/education-technology-center"
+checked = 2027-01-01
+found_by = "script"

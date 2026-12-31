@@ -32,3 +32,34 @@ limits = "For personal use only."
 source = "https://www.msudenver.edu/technology/student-roadmap/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Genio"
+category = "software"
+summary = "Cloud-based note-taking platform (formerly Glean) for Access Center students."
+who = "MSU Denver Access Center students"
+how = "Complete the Genio request form linked on the Access Center Technology Corner page."
+limits = "Limited licenses available; for Access Center students only."
+source = "https://www.msudenver.edu/access/current-students/technology-corner/"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Read&Write"
+category = "software"
+summary = "Literacy support and text-to-speech software for Windows, Mac, and Google Chrome."
+who = "All MSU Denver students"
+how = "Follow the download and installation instructions on the Access Center Technology Corner page."
+source = "https://www.msudenver.edu/access/current-students/technology-corner/"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "LinkedIn Learning"
+category = "learning"
+summary = "Online video tutorials across many subjects to build skills and earn certifications."
+who = "All MSU Denver students"
+how = "Access via the LinkedIn Learning Tutorials link on the University Wide Free Resources page."
+source = "https://www.msudenver.edu/university-wide-free-resources/"
+checked = 2027-01-01
+found_by = "script"

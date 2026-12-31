@@ -12,3 +12,35 @@ limits = "One bag per week."
 source = "https://sampsoncc.edu/students/student-resources/food-pantry/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Microsoft Office 365 suite download (up to 5 installs) plus 5 TB of OneDrive cloud storage."
+who = "All Sampson Community College students and employees"
+how = "Use your @mail.sampsoncc.edu email address and follow the Office 365 install tutorial."
+limits = "Up to 5 free downloads of Office 365 apps; requires @mail.sampsoncc.edu address."
+source = "https://sampsoncc.edu/students/distance-learning/"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Legal help (SAP)"
+category = "other"
+summary = "Free phone legal advice, one free 30-minute consultation with a local attorney, downloadable legal forms, and online legal encyclopedia."
+who = "Sampson Community College students and household family members"
+how = "Call the Student Assistance Program 24/7 at (800) 633-3353."
+limits = "Does not cover disputes involving employer, SAP, or business issues. Ongoing legal services are at a 25% discount."
+source = "https://sampsoncc.edu/students/student-resources/advising/student-assistance-program/"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Financial counselling (SAP)"
+category = "other"
+summary = "Free financial counseling appointments covering budgeting, bankruptcy, college savings, home buying, and retirement, plus calculators."
+who = "Sampson Community College students and household family members"
+how = "Call the Student Assistance Program 24/7 at (800) 633-3353."
+source = "https://sampsoncc.edu/students/student-resources/advising/student-assistance-program/"
+checked = 2027-01-01
+found_by = "script"

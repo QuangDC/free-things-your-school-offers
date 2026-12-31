@@ -19,3 +19,23 @@ who = "IU Bloomington students"
 source = "https://bloomington.iu.edu/admissions/orientation/orientation-steps/first-year/index.html"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Adobe Creative Cloud"
+category = "software"
+summary = "IU-licensed Adobe Creative Cloud software accessible to students, faculty, and staff."
+who = "IU Bloomington students, faculty, and staff"
+how = "Access through IU's UITS software portal or contact the UITS Support Center for help."
+source = "https://uits.iu.edu/get-help/"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "IU-licensed Microsoft 365 software accessible to students, faculty, and staff."
+who = "IU Bloomington students, faculty, and staff"
+how = "Access through IU's Microsoft 365 portal or contact the UITS Support Center for help."
+source = "https://uits.iu.edu/get-help/"
+checked = 2027-01-01
+found_by = "script"

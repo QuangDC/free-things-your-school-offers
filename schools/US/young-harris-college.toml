@@ -22,3 +22,35 @@ limits = "On-campus counseling up to 12 sessions per school year (Mon-Fri 9 a.m.
 source = "https://www.yhc.edu/student-life/health-and-wellness/student-counseling-center/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Uwill"
+category = "health"
+summary = "24/7 virtual counseling services (short- and long-term) plus Uhelp 24/7 crisis line (833-646-1526)."
+who = "Young Harris College students"
+how = "Register on Uwill using your YHC email address; call 833-646-1526 for crisis support."
+source = "https://www.yhc.edu/student-life/health-and-wellness/student-counseling-center/?ecopen=self-care-resources"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Telehealth medical care (Uwill)"
+category = "health"
+summary = "Immediate virtual access to a physician for non-emergency medical needs through Uwill."
+who = "Young Harris College students"
+how = "Register with Uwill using your school email address and select Connect with a physician."
+limits = "Non-emergency medical needs only."
+source = "https://www.yhc.edu/student-life/health-and-wellness/student-counseling-center/?ecopen=self-care-resources"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Intramural sports"
+category = "health"
+summary = "Campus intramural sports leagues with no participation fees."
+who = "Current Young Harris College students with valid ID"
+how = "Register online on IMLeagues and show your student ID at games."
+limits = "Current students with valid ID cards only."
+source = "https://www.yhc.edu/student-life/clubs-and-activities/intramural-sports/"
+checked = 2027-01-01
+found_by = "script"

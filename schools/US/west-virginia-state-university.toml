@@ -32,3 +32,14 @@ who = "WVSU registered students"
 source = "https://wvstateu.edu/academics/wvsu-online-programs/center-for-online-learning/center-for-online-learning-student-resources/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Printing"
+category = "printing"
+summary = "Free printing, scanning, and copying on library lobby computers."
+who = "WVSU campus community / students"
+how = "Print from a library lobby computer and tell the front desk the monitor number to release the print."
+limits = "No wireless printing; must use lobby computers."
+source = "https://wvstateu.edu/students/current-students/library/library-services/computers-installed-software/"
+checked = 2027-01-01
+found_by = "script"

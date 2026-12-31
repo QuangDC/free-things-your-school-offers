@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Finland
 
-**24 offers · 12 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**25 offers · 12 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
@@ -15,5 +15,5 @@ Press a school to see what it offers, sorted by field of study.
 - **[Seinäjoki University of Applied Sciences](FI/seinajoki-university-of-applied-sciences.md)** · 2 offers, 1 software and subscriptions
 - **[South Eastern Finland University of Applied Sciences](FI/south-eastern-finland-university-of-applied-sciences.md)** · 3 offers, 3 software and subscriptions
 - **[Turku University of Applied Sciences](FI/turku-university-of-applied-sciences.md)** · 1 offer, 1 software and subscriptions
-- **[University of Helsinki](FI/university-of-helsinki.md)** (Helsingin yliopisto) · 2 offers, 1 software and subscriptions
+- **[University of Helsinki](FI/university-of-helsinki.md)** (Helsingin yliopisto) · 3 offers, 1 software and subscriptions
 - **[Åland University of Applied Sciences](FI/aland-university-of-applied-sciences.md)** · 2 offers

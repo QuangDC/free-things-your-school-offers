@@ -41,3 +41,44 @@ how = "Sign in to the university's Adobe portal with your linkblue account."
 limits = "Needs an active linkblue account; described in a February 2025 article."
 source = "https://uknow.uky.edu/student-news/resources-every-uk-student-should-know-about"
 checked = 2026-12-30
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Individual, group, and crisis counseling plus alcohol and drug assessments through the UK Counseling Center."
+who = "Enrolled University of Kentucky students (including dissertation/thesis grad students)"
+how = "Contact TRACS at (859) 218-7227 (new clients) or call (859) 257-8701 / visit C330 Gatton Student Center (current clients)."
+limits = "Limit of 10 individual/relationship therapy sessions per year; no faculty/staff counseling or court-mandated assessments."
+source = "https://studentsuccess.uky.edu/counseling-center/faq"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Headspace"
+category = "health"
+summary = "Meditation and mindfulness app to reduce stress, improve focus, and sleep better."
+who = "University of Kentucky students"
+how = "Access through the UK Counseling Center Self Care and Mental Health Apps page."
+source = "https://studentsuccess.uky.edu/counseling-center/self-care-and-mental-health-apps"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "BetterMynd"
+category = "health"
+summary = "Online therapy platform and live online wellbeing workshops."
+who = "University of Kentucky students"
+how = "Register through the UK Counseling Center Self Care and Mental Health Apps page."
+source = "https://studentsuccess.uky.edu/counseling-center/self-care-and-mental-health-apps"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Massage chairs"
+category = "health"
+summary = "Free massage chairs available for student relaxation at the Counseling Center."
+who = "University of Kentucky students"
+how = "Visit the Counseling Center."
+source = "https://studentsuccess.uky.edu/counseling-center/services"
+checked = 2027-01-01
+found_by = "script"

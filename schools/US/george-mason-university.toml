@@ -21,3 +21,13 @@ limits = "Academic posters only; 2 per week; one side at most 36 inches."
 source = "https://library.gmu.edu/research-posters"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "In-person and virtual mental health counseling through Counseling and Psychological Services (CAPS)."
+who = "Enrolled George Mason University students"
+how = "Visit SUB 1, Suite 3129 or call 703-993-2380 (press 1 for emergencies after hours)."
+source = "https://caps.gmu.edu/"
+checked = 2027-01-01
+found_by = "script"

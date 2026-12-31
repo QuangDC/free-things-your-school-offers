@@ -1,9 +1,19 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Westfälische Hochschule
 
-**2 offers** · [School website](https://www.w-hs.de/) · [All schools in Germany](../DE.md) · [Edit this school](../../schools/DE/westfalische-hochschule.toml)
+**3 offers** · [School website](https://www.w-hs.de/) · [All schools in Germany](../DE.md) · [Edit this school](../../schools/DE/westfalische-hochschule.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
+
+## Software and subscriptions · 1
+
+[Azure Dev Tools for Teaching](https://www.w-hs.de/win/service/softwarelizenzen/)
+
+Details for each one are under its field below.
+
+## Computing and IT · 1
+
+- **[Azure Dev Tools for Teaching](https://www.w-hs.de/win/service/softwarelizenzen/)**: Free Microsoft software licenses for research and teaching through the Azure program. Research and teaching purposes only; listed on FB Wirtschaft und Informationstechnik page. See details on the WHS software wiki. *For: Westfälische Hochschule FB Wirtschaft und Informationstechnik students and staff.* Checked 2027-01-01 ✅ 🤖
 
 ## Help with classes · 1
 
