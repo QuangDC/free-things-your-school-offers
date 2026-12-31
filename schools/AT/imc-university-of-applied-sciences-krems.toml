@@ -30,3 +30,12 @@ who = "Students and staff"
 source = "https://www.imc.ac.at/en/services/services-for-students/it-services/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Unipark-Questback"
+category = "software"
+summary = "Online survey software for student and staff research and course surveys."
+who = "Students and staff"
+source = "https://www.imc.ac.at/datenschutzerklaerung/"
+checked = 2026-12-31
+found_by = "script"

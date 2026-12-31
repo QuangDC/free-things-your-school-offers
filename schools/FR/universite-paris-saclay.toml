@@ -23,3 +23,25 @@ limits = "Only for students with a disability who receive study arrangements"
 source = "https://www.universite-paris-saclay.fr/campus-life/etudiantes-et-etudiants-en-situation-de-handicap"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Office apps (Word, Excel, PowerPoint, OneNote), Teams and OneDrive, free for students."
+who = "Students (offer active while enrolled)"
+how = "Sign in at portal.office.com with your university email and usual password."
+limits = "Up to 5 personal computers, tablets or phones; the university does not back up cloud data."
+source = "https://www.universite-paris-saclay.fr/vie-de-campus/services-numeriques"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "OneDrive"
+category = "storage"
+summary = "Online file storage and sharing, included in the free Microsoft 365 offer."
+who = "Students (offer active while enrolled)"
+how = "Sign in at portal.office.com with your university email and usual password."
+limits = "The university does not back up data stored in Office 365 cloud spaces."
+source = "https://www.universite-paris-saclay.fr/vie-de-campus/services-numeriques"
+checked = 2026-12-31
+found_by = "script"

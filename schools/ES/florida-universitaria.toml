@@ -23,3 +23,13 @@ limits = "Registration is required"
 source = "https://www.floridauniversitaria.es/conocenos/campus-y-vida-universitaria/localizacion-y-transporte/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Azure Dev Tools for Teaching"
+category = "software"
+summary = "Free Microsoft software downloads for teaching and research"
+who = "Florida students (page lists it under student advantages)"
+limits = "For teaching and research purposes only"
+source = "https://www.floridauniversitaria.es/conocenos/campus-y-vida-universitaria/ventajas/"
+checked = 2026-12-31
+found_by = "script"

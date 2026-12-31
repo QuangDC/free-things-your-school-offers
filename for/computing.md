@@ -3,7 +3,7 @@
 
 **Good for:** Writing code, putting a site or app online, practising cloud and databases.
 
-114 offers · 44 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+127 offers · 55 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -76,7 +76,7 @@
 - [Qt educational licence](https://www.qt.io/development/qt-educational-license): Build apps for desktop, phones and devices.
 - [AWS Educate](https://aws.amazon.com/education/awseducate/): Free cloud and AI lessons with hands-on labs from Amazon.
 
-## United States · 23 schools
+## United States · 24 schools
 
 - **California State University, Long Beach**: [Student Virtual Lab](https://www.csulb.edu/academic-technology-services/academic-technology-resources-for-students)
 - **California State University, Northridge**: [Azure Dev Tools for Teaching](https://www.csun.edu/it/software-services/learning-technologies) 🤖
@@ -84,6 +84,7 @@
 - **Carnegie Mellon University**: [Microsoft Azure Dev Tools for Teaching](https://www.cmu.edu/computing/software/titles/microsoft-office/index.html) 🤖
 - **Central Washington University**: [Azure Dev Tools for Teaching](https://www.cwu.edu/about/offices/information-services/computer-support-services/computer-software/licensed-software-for-faculty-students.php) 🤖
 - **Indiana University Indianapolis**: [UITS IT Training](https://learning.iu.edu/find-resources/resources_campus.html)
+- **Massasoit Community College**: [Azure Dev Tools for Teaching](https://massasoit.teamdynamix.com/TDClient/1991/CampusServices/KB/Search?SearchText=%2523microsoft) 🤖
 - **Michigan Technological University**: [Azure Dev Tools for Teaching](https://servicedesk.mtu.edu/TDClient/1801/Portal/KB/ArticleDet?ID=131964) 🤖
 - **Middlebury College**: [Azure Virtual Desktop](https://www.middlebury.edu/information-technology-services/services/software/software-personally-owned-computers) 🤖
 - **Northern Arizona University**: [Virtual desktop and cloud apps](https://in.nau.edu/its/software/)
@@ -120,9 +121,20 @@
 
 - **Universidad Católica del Norte**: [Azure Dev Tools for Teaching](https://ucn.edu.co/centros-y-servicios/estudiantes/alianza-academica-microsoft/) 🤖
 
-## Germany · 1 school
+## Costa Rica · 1 school
 
-- **Hochschule Wismar**: [Microsoft Azure Dev Tools for Teaching](https://www.hs-wismar.de/hochschule/einrichtungen/itsmz/it-info/software-und-lizenzen/microsoft-azure-dev-tools-for-teaching/) 🤖
+- **Universidad Fidélitas**: [Azure Dev Tools for Teaching](https://ufidelitas.ac.cr/carrera/ingenieria-desarrollo-software/) 🤖
+
+## Finland · 1 school
+
+- **Häme University of Applied Sciences**: [HAMK Virtual Desktop](https://www.hamk.fi/opiskelijalle/palvelut-opiskelijalle/opiskelijan-it-palvelut/opiskelijan-it-ohjeet/) 🤖
+
+## Germany · 4 schools
+
+- **Fachhochschule Erfurt**: [Azure Dev Tools for Teaching](https://www.fh-erfurt.de/zentrale-einrichtungen/hochschulrechenzentrum/software) 🤖
+- **Hochschule Osnabrück**: [Microsoft Azure Dev Tools for Teaching](https://www.hs-osnabrueck.de/en/servicedesk/other-it-services/) 🤖, [Virtual desktops](https://www.hs-osnabrueck.de/en/servicedesk/other-it-services/) 🤖
+- **Hochschule Wismar**: [Microsoft Azure Dev Tools for Teaching](https://www.hs-wismar.de/hochschule/einrichtungen/itsmz/it-info/software-und-lizenzen/microsoft-azure-dev-tools-for-teaching/) 🤖, [VMware Horizon](https://www.hs-wismar.de/hochschule/einrichtungen/itsmz/it-info/) 🤖
+- **Universität Stuttgart**: [Microsoft Azure Dev Tools for Teaching](https://www.tik.uni-stuttgart.de/dienste-a-z/software-und-lizenzen-fuer-studierende/) 🤖
 
 ## Greece · 2 schools
 
@@ -141,20 +153,34 @@
 
 - **University of Canterbury**: [Microsoft Azure dev tools (CSSE papers)](https://www.canterbury.ac.nz/study/academic-study/engineering/schools-and-departments-engineering-forestry-product-design/computer-science-and-software-engineering-department/additional-resources/resources-for-students/microsoft-azure-dev-tools-for-teaching) 🤖
 
-## Romania · 1 school
+## Portugal · 1 school
 
+- **Universidade do Porto**: [Azure Dev Tools for Teaching](https://www.up.pt/portal/en/updigital/software/community/) 🤖
+
+## Romania · 2 schools
+
+- **Transilvania University of Brasov**: [Azure Dev Tools for Teaching](https://unitbv.ro/servicii-it.html) 🤖
 - **West University of Timisoara**: [Microsoft Azure Dev Tools for Teaching](https://uvt.ro/educatie/facilitati-pentru-studenti/facilitati-it-pentru-studenti/) 🤖
 
 ## Slovakia · 1 school
 
 - **Slovak University of Technology in Bratislava**: [Azure DevOps Server](https://www.stuba.sk/sk/univerzita/organizacna-struktura/univerzitne-pracoviska/centrum-vypoctovej-techniky/navody/microsoft-365-education/azure-dev-tools-for-teaching) 🤖
 
+## South Africa · 1 school
+
+- **North-West University**: [Citrix Virtual Desktop](https://services.nwu.ac.za/information-technology/it-student-services) 🤖
+
+## Spain · 1 school
+
+- **Florida Universitaria**: [Azure Dev Tools for Teaching](https://www.floridauniversitaria.es/conocenos/campus-y-vida-universitaria/ventajas/) 🤖
+
 ## Sri Lanka · 1 school
 
 - **University of Colombo**: [Microsoft Azure for Education software downloads](https://cmb.ac.lk/noc/microsoft-for-education/) 🤖
 
-## Sweden · 1 school
+## Sweden · 2 schools
 
+- **Blekinge Institute of Technology**: [Azure DevTools for Education](https://www.bth.se/english/student/during-your-studies/it-tools/access-to-software) 🤖
 - **University of Gävle**: [Microsoft Azure Dev Tools for Education](https://www.hig.se/engelska/university-of-gavle/student/during-your-studies/services-and-systems/snabbguider/it-guider/free-software-for-students) 🤖
 
 ## Taiwan · 1 school

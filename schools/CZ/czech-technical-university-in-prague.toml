@@ -22,3 +22,14 @@ how = "Available via the Student use benefit (Student Education portal)."
 source = "https://ist.cvut.cz/en/our-services/microsoft-campus-licence/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "ESET Endpoint Security"
+category = "software"
+summary = "Antivirus program for computer security, covered by a CTU volume licence."
+who = "Students, Employees"
+how = "Installed by the local computer administrator under the component policy"
+limits = "Only on CTU work equipment; licences cannot be used on private devices"
+source = "https://ist.cvut.cz/en/our-services/antivirus-software/"
+checked = 2026-12-31
+found_by = "script"

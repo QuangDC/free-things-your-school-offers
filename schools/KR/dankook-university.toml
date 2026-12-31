@@ -23,3 +23,14 @@ limits = "5 GB as of April 2024; the amount may change under vendor policy"
 source = "https://cms.dankook.ac.kr/web/office/service"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "MATLAB & Simulink"
+category = "software"
+summary = "Math and engineering software for personal use on your own computer"
+who = "Enrolled students and staff (personal use)"
+how = "Create the account with your student number at dankook.ac.kr, then download and install from the MATLAB portal"
+limits = "Not for graduates, students of other schools or profit use; installs depend on use type"
+source = "https://dankook.ac.kr/web/it4u/-20"
+checked = 2026-12-31
+found_by = "script"

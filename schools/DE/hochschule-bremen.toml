@@ -45,3 +45,23 @@ limits = "Needs an HSB student e-mail address to register"
 source = "https://www.hs-bremen.de/studieren/beratung-und-unterstuetzung/studienfinanzierung/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Zoom"
+category = "cloud"
+summary = "Full-featured Zoom video conferencing for group work and student exchange, via the university licence."
+who = "Students and HSB members with an HSB account"
+how = "Log in with your HSB account"
+source = "https://www.hs-bremen.de/studieren/im-studium/zugaenge-und-portale/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "MATLAB"
+category = "software"
+summary = "MATLAB and Simulink for engineering analysis, design, modelling, simulation and testing, plus finance maths."
+who = "Members of Hochschule Bremen (university-wide licence)"
+how = "Activate the licence and download the software via the link on the page"
+source = "https://www.hs-bremen.de/studieren/im-studium/zugaenge-und-portale/"
+checked = 2026-12-31
+found_by = "script"

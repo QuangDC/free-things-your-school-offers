@@ -34,3 +34,21 @@ limits = "For practice work; on-site programme only"
 source = "https://uic.mx/licenciaturas/traduccion-localizacion-e-interpretacion/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Office 365 suite offered free to students by the university."
+who = "Students in undergraduate programmes"
+source = "https://uic.mx/licenciaturas/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "OneDrive"
+category = "storage"
+summary = "Cloud storage offered with the university student account."
+who = "Students in undergraduate programmes"
+source = "https://uic.mx/licenciaturas/"
+checked = 2026-12-31
+found_by = "script"

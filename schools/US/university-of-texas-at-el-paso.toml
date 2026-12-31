@@ -23,3 +23,101 @@ limits = "Services for students are offered onsite"
 source = "https://www.utep.edu/technologysupport/learningremotely.html"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "AutoCAD"
+category = "software"
+summary = "Computer-aided design software for precise 2D and 3D drawings."
+who = "Students, faculty and staff (personal computers)"
+how = "Listed on the UTEP Technology Support page for personal computers."
+limits = "Listed as no cost for personal computers."
+source = "https://www.utep.edu/technologysupport/learningremotely.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "SOLIDWORKS"
+category = "software"
+summary = "Solid modelling CAD and engineering simulation program."
+who = "Students, faculty and staff (personal computers)"
+how = "Listed on the UTEP Technology Support page for personal computers."
+limits = "Listed as no cost for personal computers."
+source = "https://www.utep.edu/technologysupport/learningremotely.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "ANSYS"
+category = "software"
+summary = "Engineering simulation software for design and analysis."
+who = "Students, faculty and staff (personal computers)"
+how = "Listed on the UTEP Technology Support page for personal computers."
+limits = "Listed as no cost for personal computers."
+source = "https://www.utep.edu/technologysupport/learningremotely.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "OriginPro"
+category = "software"
+summary = "Data analysis and graphing software."
+who = "Students, faculty and staff (personal computers)"
+how = "Listed on the UTEP Technology Support page for personal computers."
+limits = "Listed as no cost for personal computers."
+source = "https://www.utep.edu/technologysupport/learningremotely.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Microsoft Project"
+category = "software"
+summary = "Project planning and task management software."
+who = "Students, faculty and staff (personal computers)"
+how = "Listed on the UTEP Technology Support page for personal computers."
+limits = "Listed as no cost for personal computers."
+source = "https://www.utep.edu/technologysupport/learningremotely.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Microsoft Visio Professional"
+category = "software"
+summary = "Diagramming and vector graphics application."
+who = "Students, faculty and staff (personal computers)"
+how = "Listed on the UTEP Technology Support page for personal computers."
+limits = "Listed as no cost for personal computers."
+source = "https://www.utep.edu/technologysupport/learningremotely.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Windows Enterprise"
+category = "software"
+summary = "Microsoft Windows operating system for personal computers."
+who = "Students, faculty and staff (personal computers)"
+how = "Listed on the UTEP Technology Support page for personal computers."
+limits = "Listed as no cost for personal computers."
+source = "https://www.utep.edu/technologysupport/learningremotely.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "QuestionPro"
+category = "cloud"
+summary = "Online survey tool with unlimited surveys and responses."
+who = "Everyone at UTEP"
+how = "Access the free UTEP QuestionPro account through the login link on the page."
+limits = "Campus-wide licence; support by chat and email from the vendor."
+source = "https://www.utep.edu/technologysupport/servicecatalog/software_pages/soft_questionpro.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Microsoft OneDrive"
+category = "storage"
+summary = "Cloud storage to save, sync and share Word, Excel and PowerPoint files."
+who = "UTEP students, faculty and staff, on personal computers"
+how = "Download the OneDrive app for Mac or Windows"
+source = "https://www.utep.edu/technologysupport/learningremotely.html"
+checked = 2026-12-31
+found_by = "script"

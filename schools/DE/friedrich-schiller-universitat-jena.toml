@@ -23,3 +23,125 @@ limits = "Sign-in on up to five devices at once; no Office Store add-ins; cloud 
 source = "https://wiki.uni-jena.de/spaces/URZ010SD/pages/22453195/Software-Service"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "ArcGIS Pro"
+category = "software"
+summary = "GIS software for making maps, managing geodata and spatial analysis."
+who = "Enrolled students and PhD students (URZ order)"
+how = "Order through the URZ application form (Zum Antrag)"
+limits = "Named User licence; ordered via URZ"
+source = "https://wiki.uni-jena.de/spaces/URZ010SD/pages/22453199/Software+f%C3%BCr+Studierende+Promovenden"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Citavi"
+category = "software"
+summary = "Reference manager for literature and knowledge organisation."
+who = "Enrolled students and PhD students (URZ wiki)"
+how = "Citavi install guide and FAQ on the URZ wiki"
+source = "https://wiki.uni-jena.de/spaces/URZ010SD/pages/22453199/Software+f%C3%BCr+Studierende+Promovenden"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "EndNote"
+category = "software"
+summary = "Reference and citation manager for research writing."
+who = "Enrolled students and PhD students (URZ wiki)"
+how = "Download link on the URZ wiki; university network or VPN needed"
+limits = "Needs university network or VPN"
+source = "https://wiki.uni-jena.de/spaces/URZ010SD/pages/22453199/Software+f%C3%BCr+Studierende+Promovenden"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "LabVIEW"
+category = "software"
+summary = "Graphical programming for measurement, control and data acquisition."
+who = "Enrolled students and PhD students (URZ table)"
+how = "Request via the URZ software list"
+source = "https://wiki.uni-jena.de/spaces/URZ010SD/pages/22453199/Software+f%C3%BCr+Studierende+Promovenden"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Mathematica"
+category = "software"
+summary = "Software for complex maths, statistics and science simulations."
+who = "Enrolled students and PhD students (URZ table)"
+how = "Request via the URZ software list"
+source = "https://wiki.uni-jena.de/spaces/URZ010SD/pages/22453199/Software+f%C3%BCr+Studierende+Promovenden"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "MATLAB"
+category = "software"
+summary = "Numerical computing for simulation, data analysis and evaluation."
+who = "Enrolled students and PhD students (URZ table)"
+how = "Request via the URZ software list"
+source = "https://wiki.uni-jena.de/spaces/URZ010SD/pages/22453199/Software+f%C3%BCr+Studierende+Promovenden"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "SOLIDWORKS"
+category = "software"
+summary = "CAD software for parametric 3D models and technical drawings."
+who = "Enrolled students and PhD students (URZ table)"
+how = "Request via the URZ software list"
+source = "https://wiki.uni-jena.de/spaces/URZ010SD/pages/22453199/Software+f%C3%BCr+Studierende+Promovenden"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "SPSS Amos"
+category = "software"
+summary = "Add-on for structural equation modelling in SPSS."
+who = "Enrolled students and PhD students (URZ table)"
+how = "Request via the URZ software list"
+source = "https://wiki.uni-jena.de/spaces/URZ010SD/pages/22453199/Software+f%C3%BCr+Studierende+Promovenden"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "SPSS Statistics"
+category = "software"
+summary = "Modular package for statistical analysis of data."
+who = "Enrolled students and PhD students (URZ table)"
+how = "Request via the URZ software list"
+source = "https://wiki.uni-jena.de/spaces/URZ010SD/pages/22453199/Software+f%C3%BCr+Studierende+Promovenden"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "SigmaPlot"
+category = "software"
+summary = "Graphing and data analysis software for research publications."
+who = "Enrolled students and PhD students (URZ table)"
+how = "Request via the URZ software list"
+source = "https://wiki.uni-jena.de/spaces/URZ010SD/pages/22453199/Software+f%C3%BCr+Studierende+Promovenden"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Sketch Engine"
+category = "cloud"
+summary = "Corpus and text analysis platform for linguistic research."
+who = "Enrolled students and PhD students (institutional login)"
+how = "Use the manufacturer link and your university's institutional login"
+source = "https://wiki.uni-jena.de/spaces/URZ010SD/pages/22453199/Software+f%C3%BCr+Studierende+Promovenden"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "OriginPro"
+category = "software"
+summary = "Software for data analysis and visualisation."
+who = "Enrolled students and PhD students (URZ table)"
+how = "Request via the URZ software list"
+source = "https://wiki.uni-jena.de/spaces/URZ010SD/pages/22453199/Software+f%C3%BCr+Studierende+Promovenden"
+checked = 2026-12-31
+found_by = "script"

@@ -12,3 +12,14 @@ limits = "Available during your studies"
 source = "https://www.sh.se/student/hur-gor-jag/office-365"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Microsoft Copilot"
+category = "ai"
+summary = "AI assistant included in the Microsoft 365 package that students get for free."
+who = "Students"
+how = "Use it in Microsoft 365 by logging in at m365.cloud.microsoft with your SH account."
+limits = "Available during your studies."
+source = "https://www.sh.se/student/hur-gor-jag/office-365"
+checked = 2026-12-31
+found_by = "script"

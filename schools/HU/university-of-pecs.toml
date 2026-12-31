@@ -11,3 +11,13 @@ how = "Use the university's Canva for Education access"
 source = "https://it.pte.hu/index%2Ephp/hu/it/szolgaltatasok/szoftver-licencek"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "cloud"
+summary = "Office 365 suite (Office apps, Teams, OneDrive) available to all university members"
+who = "All university members (Egyetem minden polgára)"
+how = "Log in online with your university user ID at the Office 365 site"
+source = "https://it.pte.hu/hu/it/szolgaltatasok/teams"
+checked = 2026-12-31
+found_by = "script"

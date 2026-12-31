@@ -3,7 +3,7 @@
 
 **Good for:** Reading the news, checking your writing, citing sources, learning a language.
 
-278 offers · 223 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+283 offers · 228 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -227,9 +227,10 @@
 - **Université de Strasbourg**: [Self-access French learning (Pangloss language centre)](https://fle-iief.unistra.fr/formations/fle-en-licence-et-master/) 🤖
 - **Université Le Havre Normandie**: [French as a foreign language courses (FLE)](https://www.univ-lehavre.fr/fr/international/venir-au-havre/etudiants-internationaux/) 🤖
 
-## Germany · 3 schools
+## Germany · 4 schools
 
 - **Evangelische Hochschule Hessen**: [Online language courses (Online-Sprachkurse)](https://www.eh-hessen.de/hochschule/einrichtungen/international-office/erasmus/studierende/auslandsstudium/) 🤖
+- **Friedrich-Schiller-Universität Jena**: [EndNote](https://wiki.uni-jena.de/spaces/URZ010SD/pages/22453199/Software+f%C3%BCr+Studierende+Promovenden) 🤖
 - **Hochschule Esslingen**: [Language courses (Sprachkurse)](https://www.hs-esslingen.de/internationales/wege-ins-ausland/freemover-und-kurzaufenthalte) 🤖
 - **Technical University of Munich**: [Online German courses from the Virtual University of Bavaria](https://www.sprachenzentrum.tum.de/en/sz/languages/german/)
 
@@ -248,7 +249,7 @@
 - **University of Campania Luigi Vanvitelli**: [Rosetta Stone language courses](https://unina2.it/index.php/en/international/services-for-foreign-students/language-courses-rosetta-stone-platform) 🤖
 - **University of Catania**: [Language courses (CLA)](https://www.unict.it/it/internazionale) 🤖
 
-## Japan · 8 schools
+## Japan · 9 schools
 
 - **Chukyo University**: [Tokugawa Art Museum (徳川美術館)](https://www.chukyo-u.ac.jp/support/studentlife/a12.html) 🤖, [Nagoya City Museum (名古屋市博物館)](https://www.chukyo-u.ac.jp/support/studentlife/a12.html) 🤖
 - **Hiroshima International University**: [Yamato Museum (大和ミュージアム)](https://www.hirokoku-u.ac.jp:443/student/support/museum.html) 🤖
@@ -257,7 +258,12 @@
 - **Nagoya University**: [Tokugawa Art Museum free entry (徳川美術館)](https://www.nagoya-u.ac.jp/academics/campuslife/membership/index.html) 🤖
 - **Niigata University of International and Information Studies**: [Nikkei Asia](https://cc.nuis.ac.jp/library/) 🤖
 - **Sanyo Gakuen University**: [Okayama Prefectural Museum of Art (岡山県立美術館)](https://www.sguc.ac.jp/student/lifesupport/) 🤖, [Okayama Prefectural Museum (岡山県立博物館)](https://www.sguc.ac.jp/student/lifesupport/) 🤖
+- **Tenri University**: [EndNote Fusion](https://www.tenri-u.ac.jp/library/) 🤖
 - **The University of Tokyo**: [National museums' permanent collections](https://www.u-tokyo.ac.jp/ja/students/facility/h17.html)
+
+## Netherlands · 1 school
+
+- **Delft University of Technology**: [EndNote](https://www.tudelft.nl/en/student/my-study-me/study-tools/software) 🤖
 
 ## New Zealand · 4 schools
 
@@ -266,10 +272,18 @@
 - **University of Canterbury**: [Read & Write support software](https://www.canterbury.ac.nz/study/study-support-info/study-support/assistive-technology/assistive-technologies)
 - **University of Otago**: [EndNote and Microsoft 365](https://ask.otago.ac.nz/knowledgebase/article/KA-10001984/en-us)
 
+## Norway · 1 school
+
+- **NLA University College**: [EndNote](https://www.nla.no/en/for-students/it-services-and-tools/networking-and-software) 🤖
+
 ## Poland · 2 schools
 
 - **Polish-Japanese Academy of Information Technology**: [Language courses (Darmowe kursy językowe)](https://pja.edu.pl/dla-kandydata/) 🤖
 - **VIZJA University**: [CELI Italian language exam](https://vizja.pl/specjalizacja/italianistyka/) 🤖
+
+## Portugal · 1 school
+
+- **Universidade do Porto**: [EndNote](https://www.up.pt/portal/en/updigital/software/community/) 🤖
 
 ## Russia · 2 schools
 

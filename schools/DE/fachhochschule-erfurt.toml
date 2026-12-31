@@ -34,3 +34,36 @@ limits = "Registration is a free contract with the external provider JobTeaser."
 source = "https://www.fh-erfurt.de/karriere/career-center"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "MATLAB"
+category = "software"
+summary = "Numerical computing and programming environment with all toolboxes, for teaching and research."
+who = "Students and staff"
+how = "Install on private devices under the licence terms (home use right)"
+limits = "Teaching and non-commercial research only"
+source = "https://www.fh-erfurt.de/zentrale-einrichtungen/hochschulrechenzentrum/software"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Azure Dev Tools for Teaching"
+category = "software"
+summary = "Microsoft developer and teaching tools, licensed for students to use on their own devices."
+who = "Students and staff"
+how = "Use on private devices under the licence terms"
+limits = "Only for preparing and following up teaching; other use is not allowed"
+source = "https://www.fh-erfurt.de/zentrale-einrichtungen/hochschulrechenzentrum/software"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Latest Office desktop apps (Word, Excel, PowerPoint and more), installable on several devices."
+who = "Students and staff"
+how = "Download the latest version locally from the university offer"
+limits = "Only during the term of the state contract"
+source = "https://www.fh-erfurt.de/zentrale-einrichtungen/hochschulrechenzentrum/software"
+checked = 2026-12-31
+found_by = "script"

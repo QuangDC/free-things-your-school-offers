@@ -21,3 +21,14 @@ how = "Show your student card at the entrance"
 source = "https://www.nagoya-cu.ac.jp/education/campus-life/museum/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "cloud"
+summary = "Office apps (Word, Excel, PowerPoint) for desktop, plus OneDrive storage and online Office."
+who = "Enrolled regular students (A3 student licence); non-regular students get Office 365 A1"
+how = "Sign in with your education account, then download Microsoft 365 Apps from Microsoft 365"
+limits = "Desktop apps need an online licence check every 30 days; up to 5 devices each; access ends when you leave the university"
+source = "https://www.nagoya-cu.ac.jp/affiliate/ict/network/office365/"
+checked = 2026-12-31
+found_by = "script"

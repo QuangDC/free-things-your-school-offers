@@ -12,3 +12,13 @@ limits = "Usually four sessions of 50 minutes; the first meeting is in person"
 source = "https://www.unisob.na.it/universita/sot/b003_z.htm"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Google Workspace"
+category = "cloud"
+summary = "Google cloud suite and Meet video calls used for online lessons and class materials"
+who = "All students and teachers of the university"
+how = "Offered by the university; used for online lessons via the Unisob Community app"
+source = "https://www.unisob.na.it/ateneo/a004_d.htm"
+checked = 2026-12-31
+found_by = "script"

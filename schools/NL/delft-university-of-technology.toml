@@ -11,3 +11,102 @@ how = "Activate at portal.office.com with your TU Delft NetID."
 source = "https://www.tudelft.nl/studenten/mijn-studie-ik/studietools/software"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "MATLAB"
+category = "software"
+summary = "Software for numeric computing, programming and data analysis."
+who = "TU Delft students"
+how = "Download via the software portal software.tudelft.nl with your NetID"
+limits = "Packages are tested on Windows 10. Some packages need a separate install code."
+source = "https://www.tudelft.nl/en/student/my-study-me/study-tools/software"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Mathematica"
+category = "software"
+summary = "Software for symbolic and numeric maths, with notebooks and plots."
+who = "TU Delft students"
+how = "Download via the software portal software.tudelft.nl with your NetID"
+limits = "Packages are tested on Windows 10. Some packages need a separate install code."
+source = "https://www.tudelft.nl/en/student/my-study-me/study-tools/software"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "SPSS Statistics"
+category = "software"
+summary = "Statistics software for data analysis and reports."
+who = "TU Delft students"
+how = "Download via the software portal software.tudelft.nl with your NetID"
+limits = "Packages are tested on Windows 10. Some packages need a separate install code."
+source = "https://www.tudelft.nl/en/student/my-study-me/study-tools/software"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "LabVIEW"
+category = "software"
+summary = "Graphical software for measurement, test and control projects."
+who = "TU Delft students"
+how = "Download via the software portal software.tudelft.nl with your NetID"
+limits = "Packages are tested on Windows 10. Some packages need a separate install code."
+source = "https://www.tudelft.nl/en/student/my-study-me/study-tools/software"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Maple"
+category = "software"
+summary = "Maths software for symbolic computation and technical documents."
+who = "TU Delft students"
+how = "Download via the software portal software.tudelft.nl with your NetID"
+limits = "Packages are tested on Windows 10. Some packages need a separate install code."
+source = "https://www.tudelft.nl/en/student/my-study-me/study-tools/software"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "MathType"
+category = "software"
+summary = "Equation editor for writing maths in Word and other documents."
+who = "TU Delft students"
+how = "Download via the software portal software.tudelft.nl with your NetID"
+limits = "Packages are tested on Windows 10. Some packages need a separate install code."
+source = "https://www.tudelft.nl/en/student/my-study-me/study-tools/software"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "EndNote"
+category = "software"
+summary = "Reference manager to collect, organise and format citations and bibliographies."
+who = "TU Delft students"
+how = "Download via the software portal software.tudelft.nl with your NetID"
+limits = "Packages are tested on Windows 10. Some packages need a separate install code."
+source = "https://www.tudelft.nl/en/student/my-study-me/study-tools/software"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Spartan"
+category = "software"
+summary = "Molecular modelling and chemistry software for building and computing molecules."
+who = "Every TU Delft student (laptop project not needed)"
+how = "Download via the TU Delft software portal, software.tudelft.nl"
+limits = "Packages compiled per faculty and tested on Windows 10"
+source = "https://www.tudelft.nl/en/student/my-study-me/study-tools/software"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "MeVisLab"
+category = "software"
+summary = "Platform for medical image processing and visualisation."
+who = "Every TU Delft student (laptop project not needed)"
+how = "Download via the TU Delft software portal, software.tudelft.nl"
+limits = "Packages compiled per faculty and tested on Windows 10"
+source = "https://www.tudelft.nl/en/student/my-study-me/study-tools/software"
+checked = 2026-12-31
+found_by = "script"

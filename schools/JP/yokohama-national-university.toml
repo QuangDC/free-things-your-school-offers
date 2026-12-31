@@ -34,3 +34,43 @@ limits = "Students cannot use the user-designated licence. Includes 100GB Creati
 source = "https://itsc.ynu.ac.jp/class/adobe_apply.html"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Adobe Express"
+category = "cloud"
+summary = "Easy online design tool for making graphics and content."
+who = "Users who are eligible for Adobe Creative Cloud (students included)"
+how = "Sign in with YNU mail account; staff submit the application."
+limits = "Only for users eligible for Creative Cloud."
+source = "https://itsc.ynu.ac.jp/class/adobe_apply.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "AutoCAD"
+category = "software"
+summary = "Computer-aided design software for 2D and 3D drawings."
+who = "Staff and students"
+how = "Follow the student AUTODESK application guide on the university IT site; licence may take time to activate."
+limits = "Follow the OS version limits on the IT site."
+source = "https://itsc.ynu.ac.jp/class/software_list.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Visual Studio"
+category = "software"
+summary = "Microsoft development tool for writing and building code programs."
+who = "Staff and students (教職員及び学生) under the university licence"
+source = "https://itsc.ynu.ac.jp/class/software_list.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Visio"
+category = "software"
+summary = "Microsoft diagram tool for flowcharts and layouts."
+who = "Staff and students (教職員及び学生) under the university licence"
+source = "https://itsc.ynu.ac.jp/class/software_list.html"
+checked = 2026-12-31
+found_by = "script"

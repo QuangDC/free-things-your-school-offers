@@ -12,3 +12,34 @@ limits = "Tied to the university's Microsoft campus contract."
 source = "https://www.uni-giessen.de/de/fbz/svc/hrz/svc/services/softwarelizenzen/stud"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Citavi"
+category = "software"
+summary = "Reference manager for literature, citations and bibliographies."
+who = "All students and staff of JLU Gießen"
+how = "Create a Citavi account with your university email at citavi.com/uni-giessen."
+limits = "Rental licence running to end of each calendar year; Windows only."
+source = "https://www.uni-giessen.de/de/fbz/svc/hrz/svc/services/softwarelizenzen/citavi"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "next.hessenbox"
+category = "storage"
+summary = "University cloud storage for files."
+who = "Students of JLU Gießen"
+limits = "30 GB storage for students."
+source = "https://www.uni-giessen.de/de/fbz/svc/hrz/svc/services/softwarelizenzen/microsoft/ms365stud"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "OneDrive"
+category = "storage"
+summary = "Microsoft online file storage included in the student Office 365 subscription."
+who = "Students of JLU Gießen"
+how = "Included in the free Office 365 subscription; set up via the Microsoft portal"
+source = "https://www.uni-giessen.de/de/fbz/svc/hrz/svc/services/softwarelizenzen/microsoft/ms365stud"
+checked = 2026-12-31
+found_by = "script"

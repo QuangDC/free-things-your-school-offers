@@ -22,3 +22,14 @@ how = "Available through the university IT department"
 source = "https://www.kh-freiburg.de/de/hochschule/it-abteilung"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "think-cell"
+category = "software"
+summary = "Add-in for PowerPoint that makes charts such as waterfall and Gantt diagrams, free for teaching and research."
+who = "Universities and nonprofits; KH students through the university's licence"
+how = "Through the university's Academic/Nonprofit Partners Program (see the think-cell website)."
+limits = "Non-commercial research and teaching only; publications made with it must be marked."
+source = "https://www.kh-freiburg.de/de/hochschule/it-abteilung"
+checked = 2026-12-31
+found_by = "script"

@@ -11,3 +11,45 @@ how = "Sign in to the Microsoft 365 portal with the university account."
 source = "https://www.cc.saga-u.ac.jp/use/microsoft"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "JMP"
+category = "software"
+summary = "Statistical analysis software for data analysis and visualisation."
+who = "Staff and students"
+how = "Download from the campus-only software download site"
+limits = "Listed on the campus-only download site"
+source = "https://www.cc.saga-u.ac.jp/software-download"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "MATLAB"
+category = "software"
+summary = "Scientific computing environment software for numerical calculation and engineering work."
+who = "Staff and students"
+how = "Download from the campus-only software download site"
+limits = "Listed on the campus-only download site; MATLAB Academy course portal is linked"
+source = "https://www.cc.saga-u.ac.jp/software-download"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Visio"
+category = "software"
+summary = "Diagram and flowchart tool, available in its web version."
+who = "Staff and students"
+how = "Use the web version through the Microsoft 365 portal"
+limits = "Web version only"
+source = "https://www.cc.saga-u.ac.jp/use/microsoft"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Desktop Office apps (Word, Excel, PowerPoint and more) under the university Microsoft licence."
+who = "Staff and students"
+source = "https://www.cc.saga-u.ac.jp/use/microsoft"
+checked = 2026-12-31
+found_by = "script"

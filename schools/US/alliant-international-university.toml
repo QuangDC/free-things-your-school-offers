@@ -21,3 +21,14 @@ how = "Ask your student advisor or use the library PDF guides"
 source = "https://studentservices.alliant.edu/alliant-student-services/student-advising/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "cloud"
+summary = "Office 365 web apps for Alliant users, opened from office.com."
+who = "Alliant users (students not named); no price stated"
+how = "Open office.com and sign in with your Alliant account"
+limits = "Microsoft online services unavailable in some countries"
+source = "https://ithelp.alliant.edu/"
+checked = 2026-12-31
+found_by = "script"

@@ -23,3 +23,25 @@ limits = "Assessment services listed for the Potchefstroom Campus."
 source = "https://services.nwu.ac.za/student-counselling-and-development/career-or-study-guidance-and-counselling"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Citrix Virtual Desktop"
+category = "cloud"
+summary = "Virtual desktop with lab software (All-purpose Lab Desktop), reachable from almost any device."
+who = "Staff and students"
+how = "Connect through Citrix from almost any recent device with internet access."
+limits = "Mostly the same software as the physical PC labs."
+source = "https://services.nwu.ac.za/information-technology/it-student-services"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Installed desktop Office apps: Word, Excel, PowerPoint, OneNote, Outlook, and Access and Publisher on PC."
+who = "Staff and students (not students registered for short courses)"
+how = "Sign in at portal.office.com with your University#@mynwu.ac.za, then install Office from the portal."
+limits = "Up to 5 PCs or Macs, 5 tablets and 5 phones per user; must go online every 90 days; not on university lab PCs; students back up their own data."
+source = "https://services.nwu.ac.za/information-technology/microsoft-365"
+checked = 2026-12-31
+found_by = "script"

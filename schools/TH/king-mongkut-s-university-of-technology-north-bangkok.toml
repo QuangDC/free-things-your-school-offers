@@ -12,3 +12,81 @@ limits = "Licensed for teaching and study use"
 source = "https://icit.kmutnb.ac.th/microsoft-azure-dev-tools-for-teaching/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Windows"
+category = "software"
+summary = "Microsoft Windows 10 and 11 operating systems, offered for download and use"
+who = "Students and staff of the university"
+how = "Sign in with the university Microsoft account (@kmutnb.ac.th)"
+source = "https://icit.kmutnb.ac.th/microsoft-azure-dev-tools-for-teaching/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Visio Professional"
+category = "software"
+summary = "Microsoft Visio Professional 2021 software for diagrams and flowcharts"
+who = "Students and staff of the university"
+how = "Sign in with the university Microsoft account (@kmutnb.ac.th)"
+source = "https://icit.kmutnb.ac.th/microsoft-azure-dev-tools-for-teaching/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Visual Studio"
+category = "software"
+summary = "Microsoft development environment for building software and apps"
+who = "Students and staff of the university"
+how = "Sign in with the university Microsoft account (@kmutnb.ac.th)"
+source = "https://icit.kmutnb.ac.th/microsoft-azure-dev-tools-for-teaching/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "SQL Server 2019"
+category = "software"
+summary = "Microsoft SQL Server database software"
+who = "Students and staff of the university"
+how = "Sign in with the university Microsoft account (@kmutnb.ac.th)"
+source = "https://icit.kmutnb.ac.th/microsoft-azure-dev-tools-for-teaching/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Microsoft Access"
+category = "software"
+summary = "Microsoft Access 2021 database application software"
+who = "Students and staff of the university"
+how = "Sign in with the university Microsoft account (@kmutnb.ac.th)"
+source = "https://icit.kmutnb.ac.th/microsoft-azure-dev-tools-for-teaching/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Project Professional"
+category = "software"
+summary = "Microsoft Project Professional 2021 project planning software"
+who = "Students and staff of the university"
+how = "Sign in with the university Microsoft account (@kmutnb.ac.th)"
+source = "https://icit.kmutnb.ac.th/microsoft-azure-dev-tools-for-teaching/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Google Workspace"
+category = "cloud"
+summary = "School-provided Google Workspace for Education account with cloud storage"
+who = "Students (the storage guideline covers students)"
+source = "https://icit.kmutnb.ac.th/microsoft-azure-dev-tools-for-teaching/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "cloud"
+summary = "School-provided Microsoft 365 account with cloud storage"
+who = "Students (the storage guideline covers students)"
+source = "https://icit.kmutnb.ac.th/microsoft-azure-dev-tools-for-teaching/"
+checked = 2026-12-31
+found_by = "script"

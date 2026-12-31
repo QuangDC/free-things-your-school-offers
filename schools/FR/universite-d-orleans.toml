@@ -23,3 +23,13 @@ limits = "Funded through the CVEC student contribution"
 source = "https://www.univ-orleans.fr/en/univ/campus-life/student-life-and-campus-contribution-cvec"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Office apps (Word, PowerPoint, OneNote) and Teams in one Microsoft account"
+who = "Students (account offered by the university)"
+how = "Activate your account from the ENT home page using the student activation link"
+source = "https://www.univ-orleans.fr/fr/numerique/assistance/etudiant"
+checked = 2026-12-31
+found_by = "script"

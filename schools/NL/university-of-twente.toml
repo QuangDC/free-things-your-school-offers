@@ -12,3 +12,24 @@ limits = "Power BI Pro and Visio need a paid single-user licence. Needs an activ
 source = "https://www.utwente.nl/en/service-portal/hardware-software-network/software/microsoft-office-365-for-students-and-employees"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "MATLAB"
+category = "software"
+summary = "Campus-wide MATLAB and Simulink licence, with add-on toolboxes, for use on own computers too."
+who = "All employees and students"
+how = "Download and install on your university or personal computer"
+source = "https://www.utwente.nl/en/service-portal/hardware-software-network/software"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "OneDrive"
+category = "storage"
+summary = "Microsoft cloud file storage, up to 1 TB per user, for UT students and staff."
+who = "Students and employees of the University of Twente"
+how = "Log on with your UT email address"
+limits = "Maximum 1 TB per user, no exceptions"
+source = "https://www.utwente.nl/en/service-portal/hardware-software-network/software/microsoft-office-365-for-students-and-employees"
+checked = 2026-12-31
+found_by = "script"

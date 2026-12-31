@@ -3,7 +3,7 @@
 
 **Good for:** Editing photos and video, drawing screens, filming, building a portfolio.
 
-366 offers · 314 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+373 offers · 318 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -19,9 +19,10 @@
 - [Lumion Student](https://lumion.com/product/students): Turn 3D building models into images and video. Same tools as Lumion Pro.
 - [Axure RP for students](https://www.axure.com/edu): Make clickable prototypes of apps and websites.
 
-## United States · 248 schools
+## United States · 249 schools
 
 - **Alamo Colleges District**: [3 for Free museum admission](https://www.alamo.edu/3forfree)
+- **Albert Einstein College of Medicine**: [Adobe Creative Cloud](https://it.einsteinmed.edu/about/) 🤖
 - **American River College**: [Camera and equipment loans](https://arc.losrios.edu/student-resources/library/about-the-library/computers-printing-scanning-and-wifi) 🤖
 - **Andrews University**: [Adobe Express](https://www.andrews.edu/services/its/clientservices/adobe/index.html) 🤖
 - **Anne Arundel Community College**: [Camera and equipment loans](https://www.aacc.edu/resources/student-success/) 🤖
@@ -334,9 +335,11 @@
 
 - **Universidad Iberoamericana**: [Canva for Education](https://www.unibe.edu.do/direccion-de-tecnologias-de-la-informacion-y-la-comunicacion-tic/) 🤖
 
-## Germany · 1 school
+## Germany · 3 schools
 
+- **Fachhochschule des Mittelstands (FHM)**: [Adobe Creative Cloud](https://www.fh-mittelstand.de/dein-studium/faq/) 🤖
 - **Friedrich-Schiller-Universität Jena**: [Adobe Creative Cloud](https://wiki.uni-jena.de/spaces/URZ010SD/pages/22453199/Software+f%C3%BCr+Studierende+Promovenden) 🤖
+- **Hochschule Osnabrück**: [Adobe Creative Cloud](https://www.hs-osnabrueck.de/en/servicedesk/other-it-services/) 🤖
 
 ## Hong Kong · 1 school
 
@@ -350,9 +353,10 @@
 
 - **University of Galway**: [Camera and equipment loans](https://library.universityofgalway.ie/studying/makerspace/) 🤖
 
-## Japan · 9 schools
+## Japan · 10 schools
 
 - **Chukyo University**: [Tokugawa Art Museum (徳川美術館)](https://www.chukyo-u.ac.jp/support/studentlife/a12.html) 🤖
+- **Kwansei Gakuin University**: [Adobe Acrobat Studio for Students](https://ict.kwansei.ac.jp/guide/site_license/1906292/) 🤖, [Adobe Express](https://ict.kwansei.ac.jp/guide/site_license/3215564/) 🤖, [Adobe Firefly](https://ict.kwansei.ac.jp/guide/site_license/3215564/) 🤖
 - **Kyoto Seika University**: [Adobe software](https://www.kyoto-seika.ac.jp/campuslife/index.html) 🤖
 - **Miyagi Gakuin Women's University**: [Miyagi Museum of Art (campus members)](https://www.mgu.ac.jp/campus/campuslife/campus_members/) 🤖
 - **Nagoya City University**: [Tokugawa Art Museum free entry (徳川美術館)](https://www.nagoya-cu.ac.jp/education/campus-life/museum/) 🤖, [Nagoya City Art Museum free entry (名古屋市美術館)](https://www.nagoya-cu.ac.jp/education/campus-life/museum/) 🤖
@@ -360,7 +364,7 @@
 - **Sanyo Gakuen University**: [Okayama Prefectural Museum of Art (岡山県立美術館)](https://www.sguc.ac.jp/student/lifesupport/) 🤖
 - **Surugadai University**: [Adobe Creative Cloud](https://www.surugadai.ac.jp/student.html) 🤖
 - **The University of Tokyo**: [National museums' permanent collections](https://www.u-tokyo.ac.jp/ja/students/facility/h17.html)
-- **Yokohama National University**: [Adobe Creative Cloud](https://itsc.ynu.ac.jp/class/adobe_apply.html) 🤖
+- **Yokohama National University**: [Adobe Creative Cloud](https://itsc.ynu.ac.jp/class/adobe_apply.html) 🤖, [Adobe Express](https://itsc.ynu.ac.jp/class/adobe_apply.html) 🤖
 
 ## Peru · 1 school
 

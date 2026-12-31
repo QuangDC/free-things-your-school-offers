@@ -12,3 +12,34 @@ limits = "Up to 5 devices (Windows or macOS, plus mobile). Former students and a
 source = "https://vti.uchile.cl/software-y-aplicaciones/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Zoom"
+category = "cloud"
+summary = "Video meetings; the university provides Zoom Pro accounts to its community."
+who = "All members of the university community"
+how = "Log in with your UChile account at zoom.uchile.cl"
+limits = "Up to 300 participants per meeting; Zoom Webinars up to 5,000 on request by email"
+source = "https://vti.uchile.cl/software-y-aplicaciones/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "MATLAB"
+category = "software"
+summary = "Programming and numeric computing platform for data analysis, algorithms and models."
+who = "Students, academics and staff with a @uchile.cl or @ug.uchile.cl email"
+how = "Sign in to the MathWorks portal for Universidad de Chile with your uchile email"
+source = "https://vti.uchile.cl/software-y-aplicaciones/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Google Workspace for Education"
+category = "cloud"
+summary = "Email, Drive, Docs, Meet and Calendar tools provided by the university."
+who = "Students with a Cuenta UChile"
+how = "Log in with your Cuenta Uchile"
+source = "https://vti.uchile.cl/software-y-aplicaciones/"
+checked = 2026-12-31
+found_by = "script"

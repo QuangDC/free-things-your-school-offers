@@ -22,3 +22,35 @@ limits = "Login required for some courses."
 source = "https://www.thu.de/studium/im-studium/it-dienste"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "LabVIEW"
+category = "software"
+summary = "National Instruments LabVIEW student version, installed on the student's own computer under the school licence."
+who = "Students"
+how = "Set up a National Instruments user profile; get the Student Option serial number from department sysadmins."
+source = "https://www.thu.de/en/studies/at-university/it-services"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "MATLAB"
+category = "software"
+summary = "MATLAB and Simulink with toolboxes under the university campus licence, for personal computers."
+who = "Students, professors and staff"
+how = "Activate via the Ulm University MATLAB portal with a university account and a MathWorks account."
+limits = "Non-commercial use only; no commercial use or paid contract research."
+source = "https://www.thu.de/en/studies/at-university/it-services"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Simulink"
+category = "software"
+summary = "Model and simulate dynamic systems; included in the MATLAB campus license."
+who = "All students, professors and staff"
+how = "Download through the MATLAB Portal of Ulm University of Applied Sciences"
+limits = "Study use only; commercial use and paid contract research not permitted"
+source = "https://www.thu.de/en/studies/at-university/it-services"
+checked = 2026-12-31
+found_by = "script"

@@ -32,3 +32,14 @@ how = "Use the Career Events or Career Resources pages"
 source = "https://www.reading.edu.my/student-life/support-wellbeing/career-support"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Office apps (Word, Excel, PowerPoint, OneNote) and online Office 365 services for students."
+who = "All current students"
+how = "Log in at office.com or outlook.com with your university student email"
+limits = "Available throughout the period of study"
+source = "https://www.reading.edu.my/student-life/student-resources/it-services"
+checked = 2026-12-31
+found_by = "script"

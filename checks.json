@@ -117,6 +117,10 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"AT/hwg-wien.toml#Microsoft 365": {
+"result": "listed",
+"day": "2026-12-31"
+},
 "AT/hwg-wien.toml#Psychological counselling (Psychologische Beratung)": {
 "result": "free",
 "day": "2026-12-31"
@@ -131,6 +135,10 @@
 },
 "AT/imc-university-of-applied-sciences-krems.toml#Microsoft Windows": {
 "result": "free",
+"day": "2026-12-31"
+},
+"AT/imc-university-of-applied-sciences-krems.toml#Unipark-Questback": {
+"result": "listed",
 "day": "2026-12-31"
 },
 "AT/medizinische-universitat-innsbruck.toml#Microsoft 365": {
@@ -1037,6 +1045,10 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"AU/university-of-the-sunshine-coast.toml#Microsoft 365": {
+"result": "listed",
+"day": "2026-12-31"
+},
 "AU/university-of-western-australia.toml#Academic Skills Centre advice": {
 "result": "free",
 "day": "2026-12-30"
@@ -1346,6 +1358,10 @@
 "day": "2026-12-31"
 },
 "BR/universidade-do-estado-de-santa-catarina.toml#Microsoft 365": {
+"result": "free",
+"day": "2026-12-31"
+},
+"BR/universidade-do-estado-de-santa-catarina.toml#OneDrive": {
 "result": "free",
 "day": "2026-12-31"
 },
@@ -2166,7 +2182,31 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"CH/universitat-luzern.toml#Microsoft 365 Copilot Chat": {
+"result": "free",
+"day": "2026-12-31"
+},
+"CH/universitat-luzern.toml#Qualtrics": {
+"result": "listed",
+"day": "2026-12-31"
+},
+"CH/universitat-luzern.toml#SWITCHfilesender": {
+"result": "free",
+"day": "2026-12-31"
+},
+"CH/universitat-luzern.toml#Zoom": {
+"result": "free",
+"day": "2026-12-31"
+},
 "CH/universitat-st-gallen-hsg.toml#Free 7-day pre-semester German course": {
+"result": "listed",
+"day": "2026-12-31"
+},
+"CH/university-of-teacher-education-in-special-needs-hfh.toml#f4 transcription software (Transkriptionssoftware)": {
+"result": "listed",
+"day": "2026-12-31"
+},
+"CH/university-of-teacher-education-in-special-needs-hfh.toml#LimeSurvey": {
 "result": "listed",
 "day": "2026-12-31"
 },
@@ -2178,6 +2218,10 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"CH/university-of-teacher-education-in-special-needs-hfh.toml#SPSS Statistics": {
+"result": "listed",
+"day": "2026-12-31"
+},
 "CL/universidad-academia-de-humanismo-cristiano.toml#Microsoft 365": {
 "result": "free",
 "day": "2026-12-31"
@@ -2186,8 +2230,20 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"CL/universidad-de-chile.toml#Google Workspace for Education": {
+"result": "free",
+"day": "2026-12-31"
+},
+"CL/universidad-de-chile.toml#MATLAB": {
+"result": "listed",
+"day": "2026-12-31"
+},
 "CL/universidad-de-chile.toml#Microsoft 365": {
 "result": "free",
+"day": "2026-12-31"
+},
+"CL/universidad-de-chile.toml#Zoom": {
+"result": "listed",
 "day": "2026-12-31"
 },
 "CL/universidad-de-los-andes-chile.toml#Psychological counselling (Orientaciones Psicológicas)": {
@@ -2298,6 +2354,10 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"CN/northeastern-university-china.toml#Foxit PDF Editor": {
+"result": "listed",
+"day": "2026-12-31"
+},
 "CN/northeastern-university-china.toml#WPS 365 (education edition)": {
 "result": "free",
 "day": "2026-12-31"
@@ -2382,7 +2442,15 @@
 "result": "listed",
 "day": "2026-12-31"
 },
+"CR/universidad-fidelitas.toml#Azure Dev Tools for Teaching": {
+"result": "free",
+"day": "2026-12-31"
+},
 "CR/universidad-fidelitas.toml#Microsoft 365": {
+"result": "free",
+"day": "2026-12-31"
+},
+"CR/universidad-fidelitas.toml#OneDrive": {
 "result": "free",
 "day": "2026-12-31"
 },
@@ -2422,6 +2490,10 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"CZ/anglo-american-university.toml#Microsoft 365": {
+"result": "listed",
+"day": "2026-12-31"
+},
 "CZ/anglo-american-university.toml#Psychological counselling (AAU Counseling Center)": {
 "result": "free",
 "day": "2026-12-31"
@@ -2432,6 +2504,10 @@
 },
 "CZ/brno-university-of-technology.toml#Career counselling": {
 "result": "free",
+"day": "2026-12-31"
+},
+"CZ/czech-technical-university-in-prague.toml#ESET Endpoint Security": {
+"result": "listed",
 "day": "2026-12-31"
 },
 "CZ/czech-technical-university-in-prague.toml#Microsoft 365": {
@@ -2466,6 +2542,10 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"DE/duale-hochschule-baden-wurttemberg-villingen-schwenningen.toml#DATEV Students Online": {
+"result": "free",
+"day": "2026-12-31"
+},
 "DE/duale-hochschule-baden-wurttemberg-villingen-schwenningen.toml#MATLAB": {
 "result": "free",
 "day": "2026-12-31"
@@ -2474,12 +2554,24 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"DE/duale-hochschule-baden-wurttemberg-villingen-schwenningen.toml#f4analyse": {
+"result": "listed",
+"day": "2026-12-31"
+},
+"DE/duale-hochschule-baden-wurttemberg-villingen-schwenningen.toml#f4tranSkript": {
+"result": "listed",
+"day": "2026-12-31"
+},
 "DE/eberhard-karls-universitat-tubingen.toml#MATLAB": {
 "result": "free",
 "day": "2026-12-31"
 },
 "DE/eberhard-karls-universitat-tubingen.toml#Microsoft 365": {
 "result": "free",
+"day": "2026-12-31"
+},
+"DE/eberhard-karls-universitat-tubingen.toml#OneDrive": {
+"result": "listed",
 "day": "2026-12-31"
 },
 "DE/eberhard-karls-universitat-tubingen.toml#PC pools": {
@@ -2498,6 +2590,10 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"DE/evangelische-hochschule-bochum.toml#Zoom X": {
+"result": "listed",
+"day": "2026-12-31"
+},
 "DE/evangelische-hochschule-freiburg.toml#Badische Landesbibliothek e-media (e-Medien der BLB)": {
 "result": "free",
 "day": "2026-12-31"
@@ -2511,6 +2607,10 @@
 "day": "2026-12-31"
 },
 "DE/evangelische-hochschule-hessen.toml#Online language courses (Online-Sprachkurse)": {
+"result": "free",
+"day": "2026-12-31"
+},
+"DE/fachhochschule-des-mittelstands-fhm.toml#Adobe Creative Cloud": {
 "result": "free",
 "day": "2026-12-31"
 },
@@ -2534,6 +2634,10 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"DE/fachhochschule-erfurt.toml#Azure Dev Tools for Teaching": {
+"result": "free",
+"day": "2026-12-31"
+},
 "DE/fachhochschule-erfurt.toml#Citavi": {
 "result": "listed",
 "day": "2026-12-31"
@@ -2542,11 +2646,67 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"DE/fachhochschule-erfurt.toml#MATLAB": {
+"result": "free",
+"day": "2026-12-31"
+},
+"DE/fachhochschule-erfurt.toml#Microsoft 365": {
+"result": "listed",
+"day": "2026-12-31"
+},
 "DE/friedrich-schiller-universitat-jena.toml#Adobe Creative Cloud": {
 "result": "free",
 "day": "2026-12-31"
 },
+"DE/friedrich-schiller-universitat-jena.toml#ArcGIS Pro": {
+"result": "listed",
+"day": "2026-12-31"
+},
+"DE/friedrich-schiller-universitat-jena.toml#Citavi": {
+"result": "listed",
+"day": "2026-12-31"
+},
+"DE/friedrich-schiller-universitat-jena.toml#EndNote": {
+"result": "listed",
+"day": "2026-12-31"
+},
+"DE/friedrich-schiller-universitat-jena.toml#LabVIEW": {
+"result": "listed",
+"day": "2026-12-31"
+},
+"DE/friedrich-schiller-universitat-jena.toml#MATLAB": {
+"result": "listed",
+"day": "2026-12-31"
+},
+"DE/friedrich-schiller-universitat-jena.toml#Mathematica": {
+"result": "listed",
+"day": "2026-12-31"
+},
 "DE/friedrich-schiller-universitat-jena.toml#Microsoft 365": {
+"result": "listed",
+"day": "2026-12-31"
+},
+"DE/friedrich-schiller-universitat-jena.toml#OriginPro": {
+"result": "listed",
+"day": "2026-12-31"
+},
+"DE/friedrich-schiller-universitat-jena.toml#SOLIDWORKS": {
+"result": "listed",
+"day": "2026-12-31"
+},
+"DE/friedrich-schiller-universitat-jena.toml#SPSS Amos": {
+"result": "listed",
+"day": "2026-12-31"
+},
+"DE/friedrich-schiller-universitat-jena.toml#SPSS Statistics": {
+"result": "listed",
+"day": "2026-12-31"
+},
+"DE/friedrich-schiller-universitat-jena.toml#SigmaPlot": {
+"result": "listed",
+"day": "2026-12-31"
+},
+"DE/friedrich-schiller-universitat-jena.toml#Sketch Engine": {
 "result": "listed",
 "day": "2026-12-31"
 },
@@ -2574,8 +2734,16 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"DE/hochschule-bremen.toml#MATLAB": {
+"result": "listed",
+"day": "2026-12-31"
+},
 "DE/hochschule-bremen.toml#Sophos Endpoint": {
 "result": "free",
+"day": "2026-12-31"
+},
+"DE/hochschule-bremen.toml#Zoom": {
+"result": "listed",
 "day": "2026-12-31"
 },
 "DE/hochschule-coburg.toml#FollowMe print system (Drucksystem)": {
@@ -2588,6 +2756,18 @@
 },
 "DE/hochschule-fulda.toml#German courses (Deutschkurse)": {
 "result": "free",
+"day": "2026-12-31"
+},
+"DE/hochschule-fulda.toml#Microsoft 365": {
+"result": "listed",
+"day": "2026-12-31"
+},
+"DE/hochschule-fulda.toml#SPSS Statistics": {
+"result": "listed",
+"day": "2026-12-31"
+},
+"DE/hochschule-fulda.toml#Sophos Home Commercial Edition": {
+"result": "listed",
 "day": "2026-12-31"
 },
 "DE/hochschule-fur-kunste-im-sozialen-ottersberg.toml#Culture semester ticket (Kultursemesterticket)": {
@@ -2638,8 +2818,40 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"DE/hochschule-osnabruck.toml#Academic Cloud": {
+"result": "free",
+"day": "2026-12-31"
+},
+"DE/hochschule-osnabruck.toml#Adobe Creative Cloud": {
+"result": "listed",
+"day": "2026-12-31"
+},
+"DE/hochschule-osnabruck.toml#MATLAB": {
+"result": "listed",
+"day": "2026-12-31"
+},
+"DE/hochschule-osnabruck.toml#Microsoft 365": {
+"result": "listed",
+"day": "2026-12-31"
+},
+"DE/hochschule-osnabruck.toml#Microsoft Azure Dev Tools for Teaching": {
+"result": "free",
+"day": "2026-12-31"
+},
 "DE/hochschule-osnabruck.toml#NetCase": {
 "result": "free",
+"day": "2026-12-31"
+},
+"DE/hochschule-osnabruck.toml#SPSS Statistics": {
+"result": "listed",
+"day": "2026-12-31"
+},
+"DE/hochschule-osnabruck.toml#Virtual desktops": {
+"result": "listed",
+"day": "2026-12-31"
+},
+"DE/hochschule-osnabruck.toml#Zoom": {
+"result": "listed",
 "day": "2026-12-31"
 },
 "DE/hochschule-pforzheim.toml#Library databases (Datenbanken)": {
@@ -2654,6 +2866,10 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"DE/hochschule-wismar.toml#CampusCloud": {
+"result": "listed",
+"day": "2026-12-31"
+},
 "DE/hochschule-wismar.toml#Citavi": {
 "result": "free",
 "day": "2026-12-31"
@@ -2662,8 +2878,24 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"DE/hochschule-wismar.toml#KI-Chat (open source)": {
+"result": "listed",
+"day": "2026-12-31"
+},
+"DE/hochschule-wismar.toml#MATLAB": {
+"result": "listed",
+"day": "2026-12-31"
+},
+"DE/hochschule-wismar.toml#Microsoft 365": {
+"result": "free",
+"day": "2026-12-31"
+},
 "DE/hochschule-wismar.toml#Microsoft Azure Dev Tools for Teaching": {
 "result": "free",
+"day": "2026-12-31"
+},
+"DE/hochschule-wismar.toml#VMware Horizon": {
+"result": "listed",
 "day": "2026-12-31"
 },
 "DE/htw-saar.toml#Tickets: Saarland State Theatre and concerts": {
@@ -2674,12 +2906,28 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"DE/htwk-leipzig.toml#Sophos Home Premium": {
+"result": "listed",
+"day": "2026-12-31"
+},
 "DE/iu-internationale-hochschule.toml#Microsoft 365": {
 "result": "free",
 "day": "2026-12-31"
 },
+"DE/justus-liebig-universitat-giessen.toml#Citavi": {
+"result": "listed",
+"day": "2026-12-31"
+},
 "DE/justus-liebig-universitat-giessen.toml#Microsoft 365": {
 "result": "free",
+"day": "2026-12-31"
+},
+"DE/justus-liebig-universitat-giessen.toml#OneDrive": {
+"result": "free",
+"day": "2026-12-31"
+},
+"DE/justus-liebig-universitat-giessen.toml#next.hessenbox": {
+"result": "listed",
 "day": "2026-12-31"
 },
 "DE/katholische-hochschule-freiburg.toml#Citavi": {
@@ -2687,6 +2935,10 @@
 "day": "2026-12-31"
 },
 "DE/katholische-hochschule-freiburg.toml#Microsoft 365": {
+"result": "free",
+"day": "2026-12-31"
+},
+"DE/katholische-hochschule-freiburg.toml#think-cell": {
 "result": "free",
 "day": "2026-12-31"
 },
@@ -2712,6 +2964,14 @@
 },
 "DE/rptu-kaiserslautern-landau.toml#MATLAB": {
 "result": "free",
+"day": "2026-12-31"
+},
+"DE/rptu-kaiserslautern-landau.toml#Microsoft 365": {
+"result": "listed",
+"day": "2026-12-31"
+},
+"DE/rptu-kaiserslautern-landau.toml#OneDrive": {
+"result": "listed",
 "day": "2026-12-31"
 },
 "DE/rwth-aachen-university.toml#Invention and patent consultation": {
@@ -2746,7 +3006,27 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"DE/technische-hochschule-mittelhessen.toml#Microsoft 365": {
+"result": "listed",
+"day": "2026-12-31"
+},
+"DE/technische-hochschule-mittelhessen.toml#OneDrive": {
+"result": "listed",
+"day": "2026-12-31"
+},
 "DE/technische-hochschule-mittelhessen.toml#SPSS": {
+"result": "free",
+"day": "2026-12-31"
+},
+"DE/technische-hochschule-mittelhessen.toml#next.Hessenbox": {
+"result": "listed",
+"day": "2026-12-31"
+},
+"DE/technische-hochschule-ulm.toml#LabVIEW": {
+"result": "listed",
+"day": "2026-12-31"
+},
+"DE/technische-hochschule-ulm.toml#MATLAB": {
 "result": "free",
 "day": "2026-12-31"
 },
@@ -2756,6 +3036,10 @@
 },
 "DE/technische-hochschule-ulm.toml#Microsoft 365": {
 "result": "free",
+"day": "2026-12-31"
+},
+"DE/technische-hochschule-ulm.toml#Simulink": {
+"result": "listed",
 "day": "2026-12-31"
 },
 "DE/technische-universitat-bergakademie-freiberg.toml#Microsoft 365": {
@@ -2772,6 +3056,10 @@
 },
 "DE/technische-universitat-dresden.toml#Microsoft 365": {
 "result": "free",
+"day": "2026-12-31"
+},
+"DE/tierarztliche-hochschule-hannover.toml#Academic Cloud Sync": {
+"result": "listed",
 "day": "2026-12-31"
 },
 "DE/tierarztliche-hochschule-hannover.toml#Chat AI": {
@@ -2806,12 +3094,44 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"DE/universitat-stuttgart.toml#ArcGIS Pro": {
+"result": "listed",
+"day": "2026-12-31"
+},
 "DE/universitat-stuttgart.toml#ChemDraw": {
 "result": "free",
 "day": "2026-12-31"
 },
 "DE/universitat-stuttgart.toml#Citavi": {
 "result": "free",
+"day": "2026-12-31"
+},
+"DE/universitat-stuttgart.toml#Creo": {
+"result": "listed",
+"day": "2026-12-31"
+},
+"DE/universitat-stuttgart.toml#FlexPro": {
+"result": "free",
+"day": "2026-12-31"
+},
+"DE/universitat-stuttgart.toml#MATLAB": {
+"result": "listed",
+"day": "2026-12-31"
+},
+"DE/universitat-stuttgart.toml#Microsoft Azure Dev Tools for Teaching": {
+"result": "free",
+"day": "2026-12-31"
+},
+"DE/universitat-stuttgart.toml#SPSS Statistics": {
+"result": "free",
+"day": "2026-12-31"
+},
+"DE/universitat-stuttgart.toml#Simulink": {
+"result": "listed",
+"day": "2026-12-31"
+},
+"DE/universitat-stuttgart.toml#SolidWorks": {
+"result": "listed",
 "day": "2026-12-31"
 },
 "DE/universitat-ulm.toml#Psychosocial counselling (Psychosoziale Beratungsstelle)": {
@@ -2862,6 +3182,10 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"DO/pontificia-universidad-catolica-madre-y-maestra.toml#Microsoft 365": {
+"result": "listed",
+"day": "2026-12-31"
+},
 "DO/universidad-apec.toml#Academic follow-up (Seguimiento Académico)": {
 "result": "free",
 "day": "2026-12-31"
@@ -2906,6 +3230,10 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"ES/florida-universitaria.toml#Azure Dev Tools for Teaching": {
+"result": "free",
+"day": "2026-12-31"
+},
 "ES/florida-universitaria.toml#Microsoft 365": {
 "result": "free",
 "day": "2026-12-31"
@@ -2938,6 +3266,10 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"ES/universidad-europea-de-madrid.toml#O'Reilly for Higher Education": {
+"result": "listed",
+"day": "2026-12-31"
+},
 "ES/universidad-internacional-de-valencia.toml#VIU Accelerate workshops": {
 "result": "free",
 "day": "2026-12-31"
@@ -2946,12 +3278,28 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"FI/aalto-university.toml#MATLAB": {
+"result": "free",
+"day": "2026-12-31"
+},
 "FI/aalto-university.toml#Microsoft 365": {
 "result": "free",
 "day": "2026-12-31"
 },
+"FI/aalto-university.toml#Zoom": {
+"result": "listed",
+"day": "2026-12-31"
+},
+"FI/hame-university-of-applied-sciences.toml#HAMK Virtual Desktop": {
+"result": "listed",
+"day": "2026-12-31"
+},
 "FI/hame-university-of-applied-sciences.toml#Microsoft 365": {
 "result": "free",
+"day": "2026-12-31"
+},
+"FI/hame-university-of-applied-sciences.toml#Webropol": {
+"result": "listed",
 "day": "2026-12-31"
 },
 "FI/university-of-helsinki.toml#Finnish language courses": {
@@ -3102,6 +3450,10 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"FR/universite-d-orleans.toml#Microsoft 365": {
+"result": "listed",
+"day": "2026-12-31"
+},
 "FR/universite-d-orleans.toml#SUAPSE sports activities": {
 "result": "free",
 "day": "2026-12-31"
@@ -3248,6 +3600,14 @@
 },
 "FR/universite-paris-saclay.toml#Food distributions (distributions alimentaires)": {
 "result": "free",
+"day": "2026-12-31"
+},
+"FR/universite-paris-saclay.toml#Microsoft 365": {
+"result": "free",
+"day": "2026-12-31"
+},
+"FR/universite-paris-saclay.toml#OneDrive": {
+"result": "listed",
 "day": "2026-12-31"
 },
 "FR/universite-paris-saclay.toml#Photocopy card (carte de photocopie)": {
@@ -4787,7 +5147,27 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"GR/american-college-of-greece.toml#LinkedIn Learning": {
+"result": "listed",
+"day": "2026-12-31"
+},
 "GR/american-college-of-greece.toml#Microsoft 365": {
+"result": "free",
+"day": "2026-12-31"
+},
+"GR/american-college-of-greece.toml#Microsoft Access": {
+"result": "free",
+"day": "2026-12-31"
+},
+"GR/american-college-of-greece.toml#Microsoft Visio": {
+"result": "free",
+"day": "2026-12-31"
+},
+"GR/american-college-of-greece.toml#OneDrive": {
+"result": "listed",
+"day": "2026-12-31"
+},
+"GR/american-college-of-greece.toml#Visual Studio Enterprise": {
 "result": "free",
 "day": "2026-12-31"
 },
@@ -4841,6 +5221,10 @@
 },
 "HK/hong-kong-baptist-university.toml#ESET Internet Security": {
 "result": "free",
+"day": "2026-12-31"
+},
+"HK/hong-kong-baptist-university.toml#MATLAB": {
+"result": "listed",
 "day": "2026-12-31"
 },
 "HK/hong-kong-baptist-university.toml#Microsoft 365": {
@@ -4927,12 +5311,20 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"HU/hungarian-university-of-agriculture-and-life-sciences-mate.toml#Microsoft 365": {
+"result": "listed",
+"day": "2026-12-31"
+},
 "HU/hungarian-university-of-agriculture-and-life-sciences-mate.toml#Student psychological counselling": {
 "result": "free",
 "day": "2026-12-31"
 },
 "HU/university-of-pecs.toml#Canva": {
 "result": "free",
+"day": "2026-12-31"
+},
+"HU/university-of-pecs.toml#Microsoft 365": {
+"result": "listed",
 "day": "2026-12-31"
 },
 "HU/university-of-szeged.toml#Coursera for SZTE": {
@@ -5127,7 +5519,19 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"IL/tel-aviv-university.toml#Maple": {
+"result": "listed",
+"day": "2026-12-31"
+},
 "IL/tel-aviv-university.toml#Microsoft 365": {
+"result": "free",
+"day": "2026-12-31"
+},
+"IL/tel-aviv-university.toml#SAS": {
+"result": "listed",
+"day": "2026-12-31"
+},
+"IL/tel-aviv-university.toml#Vgate": {
 "result": "free",
 "day": "2026-12-31"
 },
@@ -5203,6 +5607,14 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"IS/iceland-academy-of-the-arts.toml#Microsoft 365": {
+"result": "listed",
+"day": "2026-12-31"
+},
+"IS/iceland-academy-of-the-arts.toml#OneDrive": {
+"result": "listed",
+"day": "2026-12-31"
+},
 "IS/reykjavik-university.toml#Interlibrary loan (Millisafnalán)": {
 "result": "free",
 "day": "2026-12-31"
@@ -5239,6 +5651,14 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"IT/luiss-guido-carli-university.toml#Microsoft 365": {
+"result": "free",
+"day": "2026-12-31"
+},
+"IT/luiss-guido-carli-university.toml#OneDrive": {
+"result": "free",
+"day": "2026-12-31"
+},
 "IT/politecnico-di-bari.toml#Career Service": {
 "result": "free",
 "day": "2026-12-31"
@@ -5268,6 +5688,10 @@
 "day": "2026-12-31"
 },
 "IT/suor-orsola-benincasa-university-of-naples.toml#Counselling service (Servizio di Counseling)": {
+"result": "free",
+"day": "2026-12-31"
+},
+"IT/suor-orsola-benincasa-university-of-naples.toml#Google Workspace": {
 "result": "free",
 "day": "2026-12-31"
 },
@@ -5335,8 +5759,16 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"IT/university-of-salerno.toml#MATLAB": {
+"result": "listed",
+"day": "2026-12-31"
+},
 "IT/university-of-salerno.toml#Microsoft 365": {
 "result": "free",
+"day": "2026-12-31"
+},
+"IT/university-of-salerno.toml#Simulink": {
+"result": "listed",
 "day": "2026-12-31"
 },
 "IT/university-of-urbino.toml#Microsoft 365": {
@@ -5411,6 +5843,10 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"JP/daido-university.toml#Google Workspace": {
+"result": "listed",
+"day": "2026-12-31"
+},
 "JP/daido-university.toml#Microsoft software for home use": {
 "result": "free",
 "day": "2026-12-31"
@@ -5435,6 +5871,10 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"JP/fukuyama-university.toml#Microsoft 365": {
+"result": "listed",
+"day": "2026-12-31"
+},
 "JP/fukuyama-university.toml#School bus (無料スクールバス)": {
 "result": "free",
 "day": "2026-12-31"
@@ -5452,6 +5892,10 @@
 "day": "2026-12-31"
 },
 "JP/hiroshima-international-university.toml#Kurose town shuttle bus (黒瀬町内シャトルバス)": {
+"result": "free",
+"day": "2026-12-31"
+},
+"JP/hiroshima-international-university.toml#Microsoft 365": {
 "result": "free",
 "day": "2026-12-31"
 },
@@ -5473,6 +5917,10 @@
 },
 "JP/international-budo-university.toml#Health consultation (健康相談)": {
 "result": "free",
+"day": "2026-12-31"
+},
+"JP/international-budo-university.toml#Microsoft 365": {
+"result": "listed",
 "day": "2026-12-31"
 },
 "JP/international-budo-university.toml#Student counselling room (学生相談室)": {
@@ -5551,6 +5999,18 @@
 "result": "listed",
 "day": "2026-12-31"
 },
+"JP/kwansei-gakuin-university.toml#Adobe Acrobat Studio for Students": {
+"result": "listed",
+"day": "2026-12-31"
+},
+"JP/kwansei-gakuin-university.toml#Adobe Express": {
+"result": "listed",
+"day": "2026-12-31"
+},
+"JP/kwansei-gakuin-university.toml#Adobe Firefly": {
+"result": "listed",
+"day": "2026-12-31"
+},
 "JP/kwansei-gakuin-university.toml#BiZCAFE free drinks (ビズカフェ)": {
 "result": "free",
 "day": "2026-12-31"
@@ -5563,6 +6023,30 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"JP/kwansei-gakuin-university.toml#MATLAB": {
+"result": "free",
+"day": "2026-12-31"
+},
+"JP/kwansei-gakuin-university.toml#Maple": {
+"result": "listed",
+"day": "2026-12-31"
+},
+"JP/kwansei-gakuin-university.toml#Microsoft 365": {
+"result": "free",
+"day": "2026-12-31"
+},
+"JP/kwansei-gakuin-university.toml#SPSS Amos": {
+"result": "listed",
+"day": "2026-12-31"
+},
+"JP/kwansei-gakuin-university.toml#SPSS Statistics": {
+"result": "listed",
+"day": "2026-12-31"
+},
+"JP/kwansei-gakuin-university.toml#Stata": {
+"result": "listed",
+"day": "2026-12-31"
+},
 "JP/kwansei-gakuin-university.toml#Student counselling (学生支援相談室)": {
 "result": "listed",
 "day": "2026-12-31"
@@ -5573,6 +6057,14 @@
 },
 "JP/kyoritsu-women-s-university.toml#E-learning English course (e-learning 英語塾)": {
 "result": "free",
+"day": "2026-12-31"
+},
+"JP/kyoritsu-women-s-university.toml#Google Workspace for Education": {
+"result": "listed",
+"day": "2026-12-31"
+},
+"JP/kyoritsu-women-s-university.toml#Microsoft 365": {
+"result": "listed",
 "day": "2026-12-31"
 },
 "JP/kyoritsu-women-s-university.toml#Resume and envelope (履歴書・自己紹介書)": {
@@ -5615,11 +6107,27 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"JP/meiji-university.toml#MATLAB": {
+"result": "listed",
+"day": "2026-12-31"
+},
+"JP/meiji-university.toml#Microsoft 365": {
+"result": "listed",
+"day": "2026-12-31"
+},
+"JP/meiji-university.toml#OneDrive": {
+"result": "listed",
+"day": "2026-12-31"
+},
 "JP/meikai-university.toml#Student counselling (学生相談)": {
 "result": "listed",
 "day": "2026-12-31"
 },
 "JP/mejiro-university.toml#Counselling (相談)": {
+"result": "listed",
+"day": "2026-12-31"
+},
+"JP/mejiro-university.toml#Microsoft 365": {
 "result": "listed",
 "day": "2026-12-31"
 },
@@ -5632,6 +6140,10 @@
 "day": "2026-12-31"
 },
 "JP/nagano-university.toml#Student counselling (学生相談)": {
+"result": "free",
+"day": "2026-12-31"
+},
+"JP/nagoya-city-university.toml#Microsoft 365": {
 "result": "free",
 "day": "2026-12-31"
 },
@@ -5661,6 +6173,10 @@
 },
 "JP/nagoya-university-of-economics.toml#Counselling (学生相談室)": {
 "result": "free",
+"day": "2026-12-31"
+},
+"JP/nagoya-university-of-economics.toml#Google Workspace": {
+"result": "listed",
 "day": "2026-12-31"
 },
 "JP/nagoya-university-of-economics.toml#Microsoft 365": {
@@ -5711,6 +6227,10 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"JP/osaka-sangyo-university.toml#OneDrive": {
+"result": "listed",
+"day": "2026-12-31"
+},
 "JP/osaka-university-of-economics.toml#Microsoft 365": {
 "result": "free",
 "day": "2026-12-31"
@@ -5723,7 +6243,23 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"JP/saga-university.toml#JMP": {
+"result": "listed",
+"day": "2026-12-31"
+},
+"JP/saga-university.toml#MATLAB": {
+"result": "listed",
+"day": "2026-12-31"
+},
+"JP/saga-university.toml#Microsoft 365": {
+"result": "listed",
+"day": "2026-12-31"
+},
 "JP/saga-university.toml#OneDrive": {
+"result": "listed",
+"day": "2026-12-31"
+},
+"JP/saga-university.toml#Visio": {
 "result": "listed",
 "day": "2026-12-31"
 },
@@ -5791,6 +6327,10 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"JP/tenri-university.toml#EndNote Fusion": {
+"result": "free",
+"day": "2026-12-31"
+},
 "JP/tenri-university.toml#Student counselling (学生相談室)": {
 "result": "listed",
 "day": "2026-12-31"
@@ -5832,6 +6372,10 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"JP/toyama-university-of-international-studies.toml#Microsoft 365": {
+"result": "listed",
+"day": "2026-12-31"
+},
 "JP/toyama-university-of-international-studies.toml#School shuttle bus (スクールバス)": {
 "result": "free",
 "day": "2026-12-31"
@@ -5868,12 +6412,28 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"JP/yokohama-national-university.toml#Adobe Express": {
+"result": "free",
+"day": "2026-12-31"
+},
 "JP/yokohama-national-university.toml#Apex One": {
 "result": "listed",
 "day": "2026-12-31"
 },
+"JP/yokohama-national-university.toml#AutoCAD": {
+"result": "free",
+"day": "2026-12-31"
+},
 "JP/yokohama-national-university.toml#Microsoft 365": {
 "result": "free",
+"day": "2026-12-31"
+},
+"JP/yokohama-national-university.toml#Visio": {
+"result": "listed",
+"day": "2026-12-31"
+},
+"JP/yokohama-national-university.toml#Visual Studio": {
+"result": "listed",
 "day": "2026-12-31"
 },
 "KH/royal-university-of-phnom-penh.toml#RUPP library service (no annual fee)": {
@@ -5898,6 +6458,10 @@
 },
 "KR/daegu-national-university-of-education.toml#Windows": {
 "result": "free",
+"day": "2026-12-31"
+},
+"KR/dankook-university.toml#MATLAB & Simulink": {
+"result": "listed",
 "day": "2026-12-31"
 },
 "KR/dankook-university.toml#Microsoft 365": {
@@ -5933,6 +6497,10 @@
 "day": "2026-12-31"
 },
 "KR/suwon-university.toml#Microsoft 365": {
+"result": "free",
+"day": "2026-12-31"
+},
+"KR/suwon-university.toml#OneDrive": {
 "result": "free",
 "day": "2026-12-31"
 },
@@ -6024,6 +6592,14 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"MX/universidad-intercontinental.toml#Microsoft 365": {
+"result": "free",
+"day": "2026-12-31"
+},
+"MX/universidad-intercontinental.toml#OneDrive": {
+"result": "listed",
+"day": "2026-12-31"
+},
 "MX/universidad-intercontinental.toml#Wordfast Pro": {
 "result": "free",
 "day": "2026-12-31"
@@ -6092,6 +6668,10 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"MY/university-of-cyberjaya.toml#SPSS Statistics": {
+"result": "listed",
+"day": "2026-12-31"
+},
 "MY/university-of-cyberjaya.toml#University shuttle": {
 "result": "free",
 "day": "2026-12-31"
@@ -6105,6 +6685,10 @@
 "day": "2026-12-31"
 },
 "MY/university-of-reading-malaysia.toml#Career Support": {
+"result": "free",
+"day": "2026-12-31"
+},
+"MY/university-of-reading-malaysia.toml#Microsoft 365": {
 "result": "free",
 "day": "2026-12-31"
 },
@@ -6136,6 +6720,10 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"NG/university-of-nigeria.toml#MATLAB": {
+"result": "free",
+"day": "2026-12-31"
+},
 "NG/university-of-nigeria.toml#UNN e-library (online resources)": {
 "result": "free",
 "day": "2026-12-31"
@@ -6148,8 +6736,44 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"NL/delft-university-of-technology.toml#EndNote": {
+"result": "listed",
+"day": "2026-12-31"
+},
+"NL/delft-university-of-technology.toml#LabVIEW": {
+"result": "listed",
+"day": "2026-12-31"
+},
+"NL/delft-university-of-technology.toml#MATLAB": {
+"result": "listed",
+"day": "2026-12-31"
+},
+"NL/delft-university-of-technology.toml#Maple": {
+"result": "listed",
+"day": "2026-12-31"
+},
+"NL/delft-university-of-technology.toml#MathType": {
+"result": "listed",
+"day": "2026-12-31"
+},
+"NL/delft-university-of-technology.toml#Mathematica": {
+"result": "listed",
+"day": "2026-12-31"
+},
+"NL/delft-university-of-technology.toml#MeVisLab": {
+"result": "listed",
+"day": "2026-12-31"
+},
 "NL/delft-university-of-technology.toml#Microsoft 365": {
 "result": "free",
+"day": "2026-12-31"
+},
+"NL/delft-university-of-technology.toml#SPSS Statistics": {
+"result": "listed",
+"day": "2026-12-31"
+},
+"NL/delft-university-of-technology.toml#Spartan": {
+"result": "listed",
 "day": "2026-12-31"
 },
 "NL/radboud-university.toml#Career officer advice": {
@@ -6188,20 +6812,60 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"NL/university-of-twente.toml#MATLAB": {
+"result": "listed",
+"day": "2026-12-31"
+},
 "NL/university-of-twente.toml#Microsoft 365": {
 "result": "free",
+"day": "2026-12-31"
+},
+"NL/university-of-twente.toml#OneDrive": {
+"result": "listed",
+"day": "2026-12-31"
+},
+"NO/nla-university-college.toml#EndNote": {
+"result": "listed",
 "day": "2026-12-31"
 },
 "NO/nla-university-college.toml#Microsoft 365": {
 "result": "free",
 "day": "2026-12-31"
 },
+"NO/nla-university-college.toml#Microsoft Copilot": {
+"result": "listed",
+"day": "2026-12-31"
+},
+"NO/nla-university-college.toml#Nettskjema": {
+"result": "listed",
+"day": "2026-12-31"
+},
 "NO/nla-university-college.toml#OneDrive cloud storage": {
 "result": "free",
 "day": "2026-12-31"
 },
+"NO/nla-university-college.toml#SPSS Statistics": {
+"result": "listed",
+"day": "2026-12-31"
+},
+"NO/nla-university-college.toml#Sikt KI": {
+"result": "listed",
+"day": "2026-12-31"
+},
 "NO/oslo-national-academy-of-the-arts.toml#Printing quota (gratiskvota)": {
 "result": "free",
+"day": "2026-12-31"
+},
+"NO/university-of-agder.toml#AppsAnywhere": {
+"result": "listed",
+"day": "2026-12-31"
+},
+"NO/university-of-agder.toml#Microsoft 365": {
+"result": "listed",
+"day": "2026-12-31"
+},
+"NO/university-of-agder.toml#OneDrive": {
+"result": "listed",
 "day": "2026-12-31"
 },
 "NO/university-of-agder.toml#Student breakfast (Gratis studentfrokost)": {
@@ -6424,6 +7088,18 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"PL/physical-education-academy-in-katowice.toml#Microsoft 365": {
+"result": "listed",
+"day": "2026-12-31"
+},
+"PL/physical-education-academy-in-katowice.toml#OneDrive": {
+"result": "listed",
+"day": "2026-12-31"
+},
+"PL/physical-education-academy-in-katowice.toml#Statistica": {
+"result": "listed",
+"day": "2026-12-31"
+},
 "PL/physical-education-academy-in-katowice.toml#Strefa Komfortu PSRP online psychological help": {
 "result": "free",
 "day": "2026-12-31"
@@ -6496,11 +7172,59 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"PT/universidade-do-algarve.toml#Zoom": {
+"result": "listed",
+"day": "2026-12-31"
+},
+"PT/universidade-do-porto.toml#ArcGIS": {
+"result": "listed",
+"day": "2026-12-31"
+},
+"PT/universidade-do-porto.toml#Azure Dev Tools for Teaching": {
+"result": "free",
+"day": "2026-12-31"
+},
+"PT/universidade-do-porto.toml#EndNote": {
+"result": "listed",
+"day": "2026-12-31"
+},
 "PT/universidade-do-porto.toml#Google Gemini for Education": {
 "result": "free",
 "day": "2026-12-31"
 },
+"PT/universidade-do-porto.toml#Google Workspace Education": {
+"result": "listed",
+"day": "2026-12-31"
+},
+"PT/universidade-do-porto.toml#IAedu": {
+"result": "free",
+"day": "2026-12-31"
+},
 "PT/universidade-do-porto.toml#MATLAB": {
+"result": "listed",
+"day": "2026-12-31"
+},
+"PT/universidade-do-porto.toml#Microsoft 365": {
+"result": "listed",
+"day": "2026-12-31"
+},
+"PT/universidade-do-porto.toml#Microsoft Copilot": {
+"result": "free",
+"day": "2026-12-31"
+},
+"PT/universidade-do-porto.toml#OneDrive": {
+"result": "listed",
+"day": "2026-12-31"
+},
+"PT/universidade-do-porto.toml#SPSS Statistics": {
+"result": "listed",
+"day": "2026-12-31"
+},
+"PT/universidade-lusofona.toml#Microsoft 365": {
+"result": "listed",
+"day": "2026-12-31"
+},
+"PT/universidade-lusofona.toml#OneDrive": {
 "result": "listed",
 "day": "2026-12-31"
 },
@@ -6540,8 +7264,16 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"RO/transilvania-university-of-brasov.toml#Azure Dev Tools for Teaching": {
+"result": "free",
+"day": "2026-12-31"
+},
 "RO/transilvania-university-of-brasov.toml#Library card": {
 "result": "free",
+"day": "2026-12-31"
+},
+"RO/transilvania-university-of-brasov.toml#MATLAB": {
+"result": "listed",
 "day": "2026-12-31"
 },
 "RO/transilvania-university-of-brasov.toml#Microsoft 365": {
@@ -6796,8 +7528,32 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"SE/blekinge-institute-of-technology.toml#Azure DevTools for Education": {
+"result": "free",
+"day": "2026-12-31"
+},
+"SE/blekinge-institute-of-technology.toml#BTHSurvey": {
+"result": "listed",
+"day": "2026-12-31"
+},
+"SE/blekinge-institute-of-technology.toml#Claro Read Plus": {
+"result": "listed",
+"day": "2026-12-31"
+},
+"SE/blekinge-institute-of-technology.toml#Claro Spell": {
+"result": "listed",
+"day": "2026-12-31"
+},
+"SE/blekinge-institute-of-technology.toml#MATLAB": {
+"result": "free",
+"day": "2026-12-31"
+},
 "SE/blekinge-institute-of-technology.toml#Microsoft 365": {
 "result": "free",
+"day": "2026-12-31"
+},
+"SE/blekinge-institute-of-technology.toml#Overleaf": {
+"result": "listed",
 "day": "2026-12-31"
 },
 "SE/blekinge-institute-of-technology.toml#STATA": {
@@ -6822,6 +7578,10 @@
 },
 "SE/sodertorn-university.toml#Microsoft 365": {
 "result": "free",
+"day": "2026-12-31"
+},
+"SE/sodertorn-university.toml#Microsoft Copilot": {
+"result": "listed",
 "day": "2026-12-31"
 },
 "SE/swedish-university-of-agricultural-sciences.toml#Affinity": {
@@ -6852,7 +7612,15 @@
 "result": "listed",
 "day": "2026-12-31"
 },
+"SE/university-of-gavle.toml#Microsoft Copilot Chat": {
+"result": "listed",
+"day": "2026-12-31"
+},
 "SE/university-of-gavle.toml#Simulink": {
+"result": "listed",
+"day": "2026-12-31"
+},
+"SE/university-of-gavle.toml#Sunet Survey": {
 "result": "listed",
 "day": "2026-12-31"
 },
@@ -6928,8 +7696,40 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"TH/king-mongkut-s-university-of-technology-north-bangkok.toml#Google Workspace": {
+"result": "listed",
+"day": "2026-12-31"
+},
+"TH/king-mongkut-s-university-of-technology-north-bangkok.toml#Microsoft 365": {
+"result": "listed",
+"day": "2026-12-31"
+},
+"TH/king-mongkut-s-university-of-technology-north-bangkok.toml#Microsoft Access": {
+"result": "free",
+"day": "2026-12-31"
+},
 "TH/king-mongkut-s-university-of-technology-north-bangkok.toml#Microsoft Azure Dev Tools for Teaching": {
 "result": "free",
+"day": "2026-12-31"
+},
+"TH/king-mongkut-s-university-of-technology-north-bangkok.toml#Project Professional": {
+"result": "listed",
+"day": "2026-12-31"
+},
+"TH/king-mongkut-s-university-of-technology-north-bangkok.toml#SQL Server 2019": {
+"result": "listed",
+"day": "2026-12-31"
+},
+"TH/king-mongkut-s-university-of-technology-north-bangkok.toml#Visio Professional": {
+"result": "listed",
+"day": "2026-12-31"
+},
+"TH/king-mongkut-s-university-of-technology-north-bangkok.toml#Visual Studio": {
+"result": "listed",
+"day": "2026-12-31"
+},
+"TH/king-mongkut-s-university-of-technology-north-bangkok.toml#Windows": {
+"result": "listed",
 "day": "2026-12-31"
 },
 "TH/sripatum-university.toml#Psychologist consultation (Counseling Center)": {
@@ -7020,12 +7820,32 @@
 "result": "listed",
 "day": "2026-12-31"
 },
+"TW/feng-chia-university.toml#Copilot Chat": {
+"result": "free",
+"day": "2026-12-31"
+},
 "TW/feng-chia-university.toml#Dorm for low-income students (免費住宿)": {
 "result": "free",
 "day": "2026-12-31"
 },
+"TW/feng-chia-university.toml#Microsoft 365": {
+"result": "listed",
+"day": "2026-12-31"
+},
+"TW/feng-chia-university.toml#OneDrive": {
+"result": "listed",
+"day": "2026-12-31"
+},
 "TW/national-chiayi-university.toml#EBSCOhost OmniFile Full Text Select": {
 "result": "free",
+"day": "2026-12-31"
+},
+"TW/national-chiayi-university.toml#Kaspersky": {
+"result": "listed",
+"day": "2026-12-31"
+},
+"TW/national-chiayi-university.toml#Microsoft 365": {
+"result": "listed",
 "day": "2026-12-31"
 },
 "TW/national-chiayi-university.toml#Nature Archive 1987-1996": {
@@ -7037,6 +7857,10 @@
 "day": "2026-12-31"
 },
 "TW/national-chiayi-university.toml#The New York Times": {
+"result": "free",
+"day": "2026-12-31"
+},
+"TW/national-yunlin-university-of-science-and-technology.toml#Microsoft 365": {
 "result": "free",
 "day": "2026-12-31"
 },
@@ -7052,6 +7876,10 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"UA/krok-economics-and-law-university.toml#OneDrive": {
+"result": "listed",
+"day": "2026-12-31"
+},
 "UA/kyiv-national-university-of-construction-and-architecture.toml#Interlibrary loan via Clarivate RapidILL": {
 "result": "free",
 "day": "2026-12-31"
@@ -7062,6 +7890,10 @@
 },
 "UA/vasyl-stus-donetsk-national-university.toml#Microsoft 365": {
 "result": "free",
+"day": "2026-12-31"
+},
+"UA/vasyl-stus-donetsk-national-university.toml#OneDrive": {
+"result": "listed",
 "day": "2026-12-31"
 },
 "UG/kampala-international-university.toml#Trainings: workshops and seminars (counselling)": {
@@ -7188,12 +8020,24 @@
 "result": "free",
 "day": "2026-12-30"
 },
+"US/albert-einstein-college-of-medicine.toml#Adobe Creative Cloud": {
+"result": "listed",
+"day": "2026-12-31"
+},
 "US/albert-einstein-college-of-medicine.toml#Comb binding service": {
 "result": "free",
 "day": "2026-12-31"
 },
+"US/albert-einstein-college-of-medicine.toml#Dropbox": {
+"result": "listed",
+"day": "2026-12-31"
+},
 "US/albert-einstein-college-of-medicine.toml#Interlibrary loan": {
 "result": "free",
+"day": "2026-12-31"
+},
+"US/albert-einstein-college-of-medicine.toml#Zoom": {
+"result": "listed",
 "day": "2026-12-31"
 },
 "US/albion-college.toml#Counselling": {
@@ -7266,6 +8110,10 @@
 },
 "US/alliant-international-university.toml#Alliant library resources": {
 "result": "free",
+"day": "2026-12-31"
+},
+"US/alliant-international-university.toml#Microsoft 365": {
+"result": "listed",
 "day": "2026-12-31"
 },
 "US/alliant-international-university.toml#StudentLinc free interpretation": {
@@ -15027,6 +15875,10 @@
 "US/massachusetts-institute-of-technology.toml#Wall Street Journal digital subscription": {
 "result": "listed",
 "day": "2026-12-30"
+},
+"US/massasoit-community-college.toml#Azure Dev Tools for Teaching": {
+"result": "listed",
+"day": "2026-12-31"
 },
 "US/massasoit-community-college.toml#Campus food pantry (The Pantry)": {
 "result": "free",
@@ -23404,11 +24256,47 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"US/university-of-texas-at-el-paso.toml#ANSYS": {
+"result": "listed",
+"day": "2026-12-31"
+},
+"US/university-of-texas-at-el-paso.toml#AutoCAD": {
+"result": "listed",
+"day": "2026-12-31"
+},
 "US/university-of-texas-at-el-paso.toml#Computer Clinic tech support": {
 "result": "free",
 "day": "2026-12-31"
 },
 "US/university-of-texas-at-el-paso.toml#Microsoft 365": {
+"result": "listed",
+"day": "2026-12-31"
+},
+"US/university-of-texas-at-el-paso.toml#Microsoft OneDrive": {
+"result": "listed",
+"day": "2026-12-31"
+},
+"US/university-of-texas-at-el-paso.toml#Microsoft Project": {
+"result": "listed",
+"day": "2026-12-31"
+},
+"US/university-of-texas-at-el-paso.toml#Microsoft Visio Professional": {
+"result": "listed",
+"day": "2026-12-31"
+},
+"US/university-of-texas-at-el-paso.toml#OriginPro": {
+"result": "listed",
+"day": "2026-12-31"
+},
+"US/university-of-texas-at-el-paso.toml#QuestionPro": {
+"result": "listed",
+"day": "2026-12-31"
+},
+"US/university-of-texas-at-el-paso.toml#SOLIDWORKS": {
+"result": "listed",
+"day": "2026-12-31"
+},
+"US/university-of-texas-at-el-paso.toml#Windows Enterprise": {
 "result": "listed",
 "day": "2026-12-31"
 },
@@ -25374,7 +26262,15 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"ZA/north-west-university.toml#Citrix Virtual Desktop": {
+"result": "listed",
+"day": "2026-12-31"
+},
 "ZA/north-west-university.toml#Course and career guidance assessment": {
+"result": "free",
+"day": "2026-12-31"
+},
+"ZA/north-west-university.toml#Microsoft 365": {
 "result": "free",
 "day": "2026-12-31"
 },

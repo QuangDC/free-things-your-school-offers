@@ -33,3 +33,14 @@ how = "Use the university PC pools on campus."
 source = "https://uni-tuebingen.de/einrichtungen/zentrum-fuer-datenverarbeitung/dienstleistungen/clients/software/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "OneDrive"
+category = "storage"
+summary = "Online file storage and sharing, included in the free Office 365 Plus package for students."
+who = "Students of the University of Tübingen"
+how = "Register and log in via bildung365.de (Shibboleth), then activate OneDrive under 'Onlinedienste Aktivieren' in the portal."
+limits = "Only 5 to max 50 GB storage, because of a Microsoft restriction."
+source = "https://uni-tuebingen.de/einrichtungen/zentrum-fuer-datenverarbeitung/dienstleistungen/clients/software/microsoft-office-365-plus/"
+checked = 2026-12-31
+found_by = "script"

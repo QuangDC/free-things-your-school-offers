@@ -10,3 +10,13 @@ who = "Students"
 source = "https://bienestar-estudiantil.pucmm.edu.do/servicios/beneficios-estudiantiles/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Office apps such as Word, PowerPoint and Excel for students."
+who = "Students (services for students)"
+limits = "Up to 5 devices."
+source = "https://bienestar-estudiantil.pucmm.edu.do/servicios/beneficios-estudiantiles/"
+checked = 2026-12-31
+found_by = "script"

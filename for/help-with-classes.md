@@ -3,7 +3,7 @@
 
 **Good for:** Someone to explain a hard subject, free courses, exam practice.
 
-1049 offers · 920 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+1050 offers · 921 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -949,6 +949,10 @@
 - **Technische Hochschule Ulm**: [MathWorks free online courses (Kostenlose Online-Kurse)](https://www.thu.de/studium/im-studium/it-dienste) 🤖
 - **Universität Potsdam**: [MathWorks free workshops](https://www.uni-potsdam.de/de/zim/angebote-loesungen/software-campuslizenzen/matlab) 🤖
 - **Westfälische Hochschule**: [Courses and workshops (Kurse und Workshops)](https://www.w-hs.de/studium) 🤖
+
+## Greece · 1 school
+
+- **American College of Greece**: [LinkedIn Learning](https://www.acg.edu/current-students/it-acg/linkedin-learning/) 🤖
 
 ## Honduras · 1 school
 

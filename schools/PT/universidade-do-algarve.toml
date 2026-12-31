@@ -23,3 +23,14 @@ limits = "Must activate online with UAlg credentials; classroom use needs the In
 source = "https://www.ualg.pt/en/software-and-applications"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Zoom"
+category = "cloud"
+summary = "Video conferencing for online classes, through the national Colibri-Zoom service."
+who = "Students and teachers"
+how = "Join through the link your teacher sends; students do not need to log in to Colibri"
+limits = "Some Colibri sessions are limited to forty minutes"
+source = "https://www.ualg.pt/en/it-support"
+checked = 2026-12-31
+found_by = "script"

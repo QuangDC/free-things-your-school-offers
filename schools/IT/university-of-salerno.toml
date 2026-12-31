@@ -12,3 +12,25 @@ limits = "Downloads are for install on your own devices; cloud storage space is 
 source = "https://web.unisa.it/servizi-on-line/office-365"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "MATLAB"
+category = "software"
+summary = "Campus-wide MATLAB and Simulink licence for analysis, modelling and simulation"
+who = "All students, teachers and researchers"
+how = "Open the university MATLAB portal, click Accedi per Iniziare, log in and install"
+limits = "Licence must be renewed when the portal warns that it will expire; support by helpdesk ticket"
+source = "https://web.unisa.it/servizi-on-line/matlab-x-unisa"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Simulink"
+category = "software"
+summary = "Model and simulate dynamic systems; included in the MATLAB campus licence."
+who = "All students, teachers and researchers"
+how = "Log in to the university MATLAB portal and follow the install steps"
+limits = "Licence must be updated when it expires"
+source = "https://web.unisa.it/servizi-on-line/matlab-x-unisa"
+checked = 2026-12-31
+found_by = "script"

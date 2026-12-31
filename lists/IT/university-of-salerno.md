@@ -1,15 +1,20 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # University of Salerno
 
-**1 offer** · [School website](http://www.unisa.it/) · [All schools in Italy](../IT.md) · [Edit this school](../../schools/IT/university-of-salerno.toml)
+**3 offers** · [School website](http://www.unisa.it/) · [All schools in Italy](../IT.md) · [Edit this school](../../schools/IT/university-of-salerno.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 1
+## Software and subscriptions · 3
 
-[Microsoft 365](https://web.unisa.it/servizi-on-line/office-365)
+[MATLAB](https://web.unisa.it/servizi-on-line/matlab-x-unisa), [Microsoft 365](https://web.unisa.it/servizi-on-line/office-365), [Simulink](https://web.unisa.it/servizi-on-line/matlab-x-unisa)
 
 Details for each one are under its field below.
+
+## Engineering and architecture · 2
+
+- **[MATLAB](https://web.unisa.it/servizi-on-line/matlab-x-unisa)**: Campus-wide MATLAB and Simulink licence for analysis, modelling and simulation. Licence must be renewed when the portal warns that it will expire; support by helpdesk ticket. Open the university MATLAB portal, click Accedi per Iniziare, log in and install. *For: All students, teachers and researchers.* Also for: Science, maths and data. Checked 2026-12-31 ❔ 🤖
+- **[Simulink](https://web.unisa.it/servizi-on-line/matlab-x-unisa)**: Model and simulate dynamic systems; included in the MATLAB campus licence. Licence must be updated when it expires. Log in to the university MATLAB portal and follow the install steps. *For: All students, teachers and researchers.* Checked 2026-12-31 ❔ 🤖
 
 ## Papers, notes and storage · 1
 

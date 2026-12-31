@@ -12,3 +12,13 @@ limits = "Open Mon-Fri 9:45-17:45 at Sonouchi campus."
 source = "https://www.tenri-u.ac.jp/life/support/counseling/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "EndNote Fusion"
+category = "software"
+summary = "Web-based reference manager for collecting and organising research papers."
+who = "Users of the Tenri University library (students included, page does not say which)"
+how = "Open the Tenri University library page and use the EndNote Fusion link"
+source = "https://www.tenri-u.ac.jp/library/"
+checked = 2026-12-31
+found_by = "script"

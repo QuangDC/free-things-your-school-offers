@@ -1,9 +1,19 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # University of Cyberjaya
 
-**2 offers** · [School website](https://www.cyberjaya.edu.my/) · [All schools in Malaysia](../MY.md) · [Edit this school](../../schools/MY/university-of-cyberjaya.toml)
+**3 offers** · [School website](https://www.cyberjaya.edu.my/) · [All schools in Malaysia](../MY.md) · [Edit this school](../../schools/MY/university-of-cyberjaya.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
+
+## Software and subscriptions · 1
+
+[SPSS Statistics](https://www.cyberjaya.edu.my/campus-life/library-digital-learning)
+
+Details for each one are under its field below.
+
+## Science, maths and data · 1
+
+- **[SPSS Statistics](https://www.cyberjaya.edu.my/campus-life/library-digital-learning)**: Statistical analysis software for research and coursework. Access by request; no price stated. Request access through the IT service desk (Jira). *For: Students (request via IT service desk).* Checked 2026-12-31 ❔ 🤖
 
 ## Getting around · 1
 

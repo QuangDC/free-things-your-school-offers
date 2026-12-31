@@ -12,3 +12,25 @@ limits = "External users pay an annual fee of ISK 2,000."
 source = "https://www.lhi.is/en/library/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Office apps (Word, Excel, PowerPoint) and school email for students."
+who = "Students (assigned an lhi.is email account)"
+how = "Students are assigned an lhi.is email account; IT helps with setup"
+limits = "Office licence for up to five devices"
+source = "https://www.lhi.is/en/about-iua/it-and-web-services/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "OneDrive"
+category = "storage"
+summary = "Cloud file storage that comes with the student mailbox."
+who = "Students"
+how = "Included with the lhi.is student email account"
+limits = "100 GB"
+source = "https://www.lhi.is/en/about-iua/it-and-web-services/"
+checked = 2026-12-31
+found_by = "script"

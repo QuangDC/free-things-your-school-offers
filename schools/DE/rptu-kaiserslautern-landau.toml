@@ -12,3 +12,24 @@ limits = "Only for university members. Single-user activation runs until 30 Nov 
 source = "https://rz.rptu.de/dienstleistungen/software-lizenzen/matlab"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Office apps (Word, Excel, PowerPoint, Outlook) and cloud services such as Teams under the university licence."
+who = "Students and staff of RPTU"
+how = "Create the account in the RHRZ ServicePortal under Microsoft 365 Apps or Microsoft 365 Cloud."
+source = "https://rz.rptu.de/dienstleistungen/software-lizenzen/microsoft"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "OneDrive"
+category = "storage"
+summary = "Cloud file storage in Microsoft 365 Cloud, used with the school account."
+who = "Staff, teachers and students (Microsoft 365 Cloud account)"
+how = "Create a Microsoft 365 Cloud account in the RHRZ ServicePortal"
+limits = "Not usable with the pseudonymised Microsoft 365 Apps account"
+source = "https://rz.rptu.de/dienstleistungen/software-lizenzen/microsoft"
+checked = 2026-12-31
+found_by = "script"

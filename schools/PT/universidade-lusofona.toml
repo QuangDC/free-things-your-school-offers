@@ -12,3 +12,22 @@ limits = "Not a health insurance policy"
 source = "https://bemvindo.ulusofona.pt/pt/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Office apps (Word, Excel, PowerPoint, Outlook, OneNote) for PC or Mac"
+who = "Students (account created with student email)"
+how = "Automatic student email gives access to the Office365 account"
+source = "https://bemvindo.ulusofona.pt/pt/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "OneDrive"
+category = "storage"
+summary = "Cloud file storage, provided with Office 365"
+who = "Students"
+source = "https://bemvindo.ulusofona.pt/pt/"
+checked = 2026-12-31
+found_by = "script"

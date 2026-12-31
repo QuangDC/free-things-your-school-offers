@@ -1,15 +1,19 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Massasoit Community College
 
-**5 offers** · [School website](https://www.massasoit.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/massasoit-community-college.toml)
+**6 offers** · [School website](https://www.massasoit.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/massasoit-community-college.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 1
+## Software and subscriptions · 2
 
-[Microsoft 365](https://massasoit.teamdynamix.com/TDClient/1991/CampusServices/KB/Search?SearchText=%2523microsoft)
+[Azure Dev Tools for Teaching](https://massasoit.teamdynamix.com/TDClient/1991/CampusServices/KB/Search?SearchText=%2523microsoft), [Microsoft 365](https://massasoit.teamdynamix.com/TDClient/1991/CampusServices/KB/Search?SearchText=%2523microsoft)
 
 Details for each one are under its field below.
+
+## Computing and IT · 1
+
+- **[Azure Dev Tools for Teaching](https://massasoit.teamdynamix.com/TDClient/1991/CampusServices/KB/Search?SearchText=%2523microsoft)**: Microsoft developer and cloud tools for coursework, reached through the college's student access guide. Follow the IT knowledge base article 'Accessing Azure Dev Tools for Teaching'. *For: Students.* Checked 2026-12-31 ❔ 🤖
 
 ## Papers, notes and storage · 1
 

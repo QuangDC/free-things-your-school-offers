@@ -12,3 +12,13 @@ limits = "Interviews are by appointment in principle"
 source = "https://www.mejiro.ac.jp/univ/campuslife/shinjuku/support/counselling/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft 365 apps; install steps are on the IT centre's BYOD support site."
+who = "Students using their own laptops (BYOD), per site purpose"
+how = "Follow the install method on the IT centre's special site"
+source = "https://www.mejiro.ac.jp/medai/"
+checked = 2026-12-31
+found_by = "script"

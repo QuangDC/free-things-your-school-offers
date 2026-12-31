@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # France
 
-**82 offers · 46 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**85 offers · 46 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
@@ -30,7 +30,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[Université Catholique de l' Ouest](FR/universite-catholique-de-l-ouest.md)** · 1 offer
 - **[Université Claude Bernard Lyon 1](FR/universite-claude-bernard-lyon-1.md)** · 3 offers
 - **[Université d'Angers](FR/universite-d-angers.md)** · 1 offer
-- **[Université d'Orléans](FR/universite-d-orleans.md)** · 2 offers
+- **[Université d'Orléans](FR/universite-d-orleans.md)** · 3 offers, 1 software and subscriptions
 - **[Université de Montpellier](FR/universite-de-montpellier.md)** · 2 offers
 - **[Université de Montpellier Paul-Valéry](FR/universite-de-montpellier-paul-valery.md)** · 1 offer
 - **[Université de Nimes](FR/universite-de-nimes.md)** · 2 offers
@@ -45,7 +45,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[Université Le Havre Normandie](FR/universite-le-havre-normandie.md)** · 3 offers
 - **[Université Marie et Louis Pasteur](FR/universite-marie-et-louis-pasteur.md)** · 6 offers
 - **[Université Paris 8 Vincennes-Saint-Denis](FR/universite-paris-8-vincennes-saint-denis.md)** · 5 offers
-- **[Université Paris-Saclay](FR/universite-paris-saclay.md)** · 2 offers
+- **[Université Paris-Saclay](FR/universite-paris-saclay.md)** · 4 offers, 2 software and subscriptions
 - **[Université Polytechnique Hauts-de-France](FR/universite-polytechnique-hauts-de-france.md)** · 1 offer
 - **[Université Savoie Mont Blanc](FR/universite-savoie-mont-blanc.md)** · 3 offers, 1 software and subscriptions
 - **[Université Sorbonne Nouvelle](FR/universite-sorbonne-nouvelle.md)** · 4 offers

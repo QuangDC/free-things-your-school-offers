@@ -23,3 +23,14 @@ limits = "One personally owned computer per student."
 source = "https://ito.hkbu.edu.hk/services/software-licensing/eset-for-student.html"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "MATLAB"
+category = "software"
+summary = "Numerical computing and programming software, with Simulink for model-based simulation."
+who = "Students, faculty members and researchers"
+how = "Request it through the [IT017] Software Installation / Upgrade / Removal Request Form on HKBU ServiceNow."
+limits = "University subscription expires each Nov 30; users must deactivate and reactivate to extend a year."
+source = "https://ito.hkbu.edu.hk/services/software-licensing/matlab.html"
+checked = 2026-12-31
+found_by = "script"

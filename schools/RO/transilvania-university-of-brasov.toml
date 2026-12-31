@@ -23,3 +23,25 @@ limits = "Available for the period of studies"
 source = "https://unitbv.ro/servicii-it.html"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Azure Dev Tools for Teaching"
+category = "software"
+summary = "Free subscriptions to many Microsoft products, including Windows and MS Office, for personal computers."
+who = "Students, during their studies"
+how = "Register on the Intranet under Servicii IT > Subscriptii Microsoft."
+limits = "Available only during studies."
+source = "https://unitbv.ro/servicii-it.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "MATLAB"
+category = "software"
+summary = "MATLAB, Simulink and related toolboxes under a campus-wide licence."
+who = "Users with a university email account (student IT page)"
+how = "Create an account with your university email on the MathWorks academia portal; online version also available."
+limits = "Campus-wide licence; individual licence name is MATLAB (Individual)."
+source = "https://unitbv.ro/servicii-it.html"
+checked = 2026-12-31
+found_by = "script"

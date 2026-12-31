@@ -12,3 +12,47 @@ limits = "Only while actively enrolled or employed; access ends when you leave; 
 source = "https://it-help.unilu.ch/de_DE/m365/license-terms"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Zoom"
+category = "cloud"
+summary = "Video meeting and online teaching tool."
+who = "Members of the University of Lucerne"
+how = "Log in at unilu.zoom.us with your SWITCH edu-ID; the account is created automatically."
+limits = "Only for University of Lucerne purposes; no commercial use."
+source = "https://it-help.unilu.ch/de_DE/software-catalog"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Qualtrics"
+category = "cloud"
+summary = "Online survey and experience management platform."
+who = "All students, lecturers and staff"
+how = "Log in with your SWITCH edu-ID; the account is created automatically."
+limits = "Only for teaching, research and university-related surveys; no commercial use."
+source = "https://it-help.unilu.ch/de_DE/software-catalog"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "SWITCHfilesender"
+category = "storage"
+summary = "Web service for sending large files up to 50 GB."
+who = "University members with AAI or voucher login"
+how = "Open SWITCHfilesender in your browser, log in, upload the file and enter the recipient email."
+limits = "Files up to 50 GB."
+source = "https://it-help.unilu.ch/de_DE/software-catalog"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Microsoft 365 Copilot Chat"
+category = "ai"
+summary = "Microsoft AI chat assistant based on GPT-4o for questions and text."
+who = "Staff and students"
+how = "Sign in at copilot.cloud.microsoft with your university M365 account."
+limits = "Agents are not allowed (they cost money); no confidential or personal data in prompts."
+source = "https://it-help.unilu.ch/de_DE/microsoft-365-copilot-chat/info-microsoft-365-copilot-chat"
+checked = 2026-12-31
+found_by = "script"

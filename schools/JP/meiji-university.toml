@@ -12,3 +12,34 @@ limits = "Valid only within the fiscal year of issue"
 source = "https://www.meiji.ac.jp/library/use/otherlibraries.html"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "MATLAB"
+category = "software"
+summary = "MATLAB and Simulink under a campus-wide licence, for non-profit study and research."
+who = "Undergraduate and graduate students"
+how = "Follow the student steps on the Meiji MATLAB page (学生向けライセンスの利用方法)."
+limits = "Non-profit education and research only; the university gives no MathWorks support."
+source = "https://www.meiji.ac.jp/isc/matlab/index.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "OneDrive"
+category = "storage"
+summary = "Cloud file storage in the Microsoft 365 account provided to students."
+who = "Students"
+source = "https://www.meiji.ac.jp/isc/msca/microsoft.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Word, Excel, PowerPoint, plus OneDrive and Office Online for students."
+who = "Students"
+how = "Via the university's Microsoft page (student usage link there)"
+limits = "Delete the software when no longer eligible, e.g. after graduation"
+source = "https://www.meiji.ac.jp/isc/msca/microsoft.html"
+checked = 2026-12-31
+found_by = "script"

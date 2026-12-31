@@ -23,3 +23,13 @@ limits = "Privacy is kept, except where keeping it would clearly harm the person
 source = "http://www.nagoya-ku.ac.jp/support/counseling/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Google Workspace"
+category = "cloud"
+summary = "School Google account for Gmail, Google Classroom and Google Drive."
+who = "Students with the school-issued Google account"
+how = "Use the Google account given at the orientation"
+source = "http://www.nagoya-ku.ac.jp/visitor/students/online/"
+checked = 2026-12-31
+found_by = "script"

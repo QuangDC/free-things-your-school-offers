@@ -11,3 +11,13 @@ how = "Create a free account on the e-library site"
 source = "https://elibrary.unn.edu.ng/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "MATLAB"
+category = "software"
+summary = "Free academic access to MATLAB and Simulink through a MathWorks viewer link."
+who = "Nigerian university members (page does not name students)"
+how = "Use the MathWorks link on the UNN library online resources page"
+source = "https://www.unn.edu.ng/libraries/online-resources-2/"
+checked = 2026-12-31
+found_by = "script"

@@ -11,3 +11,12 @@ how = "Included with enrolment in the master"
 source = "https://universidadeuropea.com/it/master-bisogni-educativi-speciali-online/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "O'Reilly for Higher Education"
+category = "cloud"
+summary = "Online library of tech books, courses and sandbox labs for learning."
+who = "Students in the ASIR online course"
+source = "https://universidadeuropea.com/tecnico-superior-sistemas-informaticos-online/"
+checked = 2026-12-31
+found_by = "script"

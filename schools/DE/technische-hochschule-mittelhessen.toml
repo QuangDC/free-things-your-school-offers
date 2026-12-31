@@ -12,3 +12,35 @@ limits = "Non-commercial use only; up to two installs; no use by third parties."
 source = "https://www.thm.de/its/it-lizenzmanagement/softwareangebot/ibm-spss.html"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Office apps such as Word and Excel, installable on private devices."
+who = "Members of THM, students included"
+how = "Log in with your THM user ID, see the THM instructions"
+limits = "Study or work use only; ends when you leave THM"
+source = "https://www.thm.de/its/it-lizenzmanagement/softwareangebot/microsoft-365.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "OneDrive"
+category = "storage"
+summary = "Personal cloud storage for study and work files."
+who = "Members of THM, students included"
+how = "Use your THM Microsoft 365 account"
+limits = "Small fixed quota per person; only for study or work use"
+source = "https://www.thm.de/its/it-lizenzmanagement/softwareangebot/microsoft-365/faq-zu-ms-365.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "next.Hessenbox"
+category = "storage"
+summary = "University file storage service for study and work data."
+who = "Members of THM, students included"
+limits = "Only for study or work use"
+source = "https://www.thm.de/its/it-lizenzmanagement/softwareangebot/microsoft-365/faq-zu-ms-365.html"
+checked = 2026-12-31
+found_by = "script"

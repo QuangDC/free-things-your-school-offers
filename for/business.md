@@ -3,7 +3,7 @@
 
 **Good for:** Following markets and companies, learning job skills. For Excel and PowerPoint, see Papers, notes and storage.
 
-261 offers · 236 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+264 offers · 239 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -256,6 +256,10 @@
 
 - **American University of Paris**: [LinkedIn Learning](https://www.aup.edu/it-services/get-started/student) 🤖
 
+## Greece · 1 school
+
+- **American College of Greece**: [LinkedIn Learning](https://www.acg.edu/current-students/it-acg/linkedin-learning/) 🤖
+
 ## Hungary · 2 schools
 
 - **University of Pecs**: [Canva](https://it.pte.hu/index%2Ephp/hu/it/szolgaltatasok/szoftver-licencek) 🤖
@@ -266,9 +270,17 @@
 - **Griffith College**: [LinkedIn Learning](https://www.griffith.ie/offices/it-services/information-technology-training) 🤖
 - **University of Limerick**: [LinkedIn Learning](https://www.ul.ie/brightspace/articles/sharing-linkedin-learning-content-on-your-brightspace-courses) 🤖
 
+## Japan · 1 school
+
+- **Saga University**: [JMP](https://www.cc.saga-u.ac.jp/software-download) 🤖
+
 ## Romania · 1 school
 
 - **Academia de Studii Economice din Bucuresti**: [Maths and Microeconomics courses (Cursuri gratuite)](https://ase.ro/comunicare/noutati/cursuri-suplimentare-gratuite-la-matematica-si-microeconomie/) 🤖
+
+## Switzerland · 1 school
+
+- **Universität Luzern**: [Qualtrics](https://it-help.unilu.ch/de_DE/software-catalog) 🤖
 
 ## Thailand · 1 school
 

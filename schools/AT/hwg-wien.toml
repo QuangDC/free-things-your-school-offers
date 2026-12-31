@@ -10,3 +10,13 @@ who = "Students of HWG Wien"
 source = "https://www.fh-vie.ac.at/de/seite/fuerstudierende"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "cloud"
+summary = "Office 365 web access (webmail) for students with the school login."
+who = "Students of HWG Wien"
+how = "Sign in with the Microsoft button and your school email address"
+source = "https://www.fh-vie.ac.at/de/seite/fuerstudierende"
+checked = 2026-12-31
+found_by = "script"

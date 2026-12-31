@@ -1,9 +1,19 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Mejiro University
 
-**1 offer** · [School website](http://www.mejiro.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/mejiro-university.toml)
+**2 offers** · [School website](http://www.mejiro.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/mejiro-university.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
+
+## Software and subscriptions · 1
+
+[Microsoft 365](https://www.mejiro.ac.jp/medai/)
+
+Details for each one are under its field below.
+
+## Papers, notes and storage · 1
+
+- **[Microsoft 365](https://www.mejiro.ac.jp/medai/)**: Microsoft 365 apps; install steps are on the IT centre's BYOD support site. Follow the install method on the IT centre's special site. *For: Students using their own laptops (BYOD), per site purpose.* Checked 2026-12-31 ❔ 🤖
 
 ## Health, counselling and gym · 1
 

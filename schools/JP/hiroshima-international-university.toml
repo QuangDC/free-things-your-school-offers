@@ -23,3 +23,14 @@ limits = "Limited seats; you may not be able to board if the bus is full"
 source = "https://www.hirokoku-u.ac.jp:443/student/support/freebus/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office apps (Word, Excel, PowerPoint, Outlook, OneNote, OneDrive) for students' personal PCs."
+who = "Hiroshima International University students (not non-degree, special or exchange students)"
+how = "After enrolment, log in to the Office365 page with the account issued to you and install it yourself."
+limits = "Up to 5 PCs per person; usable only while a student, licence ends after graduation; Microsoft may change or stop the service."
+source = "https://www.hirokoku-u.ac.jp:443/profile/facility/education/pre-entrance/it-must.html"
+checked = 2026-12-31
+found_by = "script"

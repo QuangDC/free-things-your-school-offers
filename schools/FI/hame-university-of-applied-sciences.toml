@@ -11,3 +11,24 @@ how = "Install on your own computer using the HAMK student IT instructions."
 source = "https://www.hamk.fi/en/student-pages/it-services-for-students/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Webropol"
+category = "cloud"
+summary = "Online survey tool for making surveys and reporting their results."
+who = "HAMK user accounts (listed under student tools)"
+how = "Log in with your HAMK username at webropol.hamk.fi."
+source = "https://www.hamk.fi/opiskelijalle/palvelut-opiskelijalle/opiskelijan-it-palvelut/opiskelijan-it-ohjeet/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "HAMK Virtual Desktop"
+category = "cloud"
+summary = "Remote Windows desktop that gives access to school apps from your own device."
+who = "HAMK students (remote access for studies)"
+how = "Install the Windows app from your device's app store and connect to HAMK Virtual Desktop."
+limits = "Some apps cannot be installed locally and are only available through this service."
+source = "https://www.hamk.fi/opiskelijalle/palvelut-opiskelijalle/opiskelijan-it-palvelut/opiskelijan-it-ohjeet/"
+checked = 2026-12-31
+found_by = "script"

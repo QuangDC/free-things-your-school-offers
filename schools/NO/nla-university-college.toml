@@ -23,3 +23,54 @@ limits = "1 TB. Access is removed 60 days after graduation, so download importan
 source = "https://www.nla.no/en/for-students/it-services-and-tools/networking-and-software"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "EndNote"
+category = "software"
+summary = "Tool for organising references and citations in academic writing."
+who = "Students of NLA University College"
+how = "Install files are on SharePoint; log in with your Feide account."
+source = "https://www.nla.no/en/for-students/it-services-and-tools/networking-and-software"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Nettskjema"
+category = "cloud"
+summary = "Online service for creating surveys and collecting research data."
+who = "Students of NLA University College"
+how = "Log in via Nettskjema.no with Feide."
+source = "https://www.nla.no/en/for-students/it-services-and-tools/networking-and-software"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "SPSS Statistics"
+category = "software"
+summary = "Software for statistical analysis and data management."
+who = "Students and employees on relevant research projects"
+how = "Contact the IT department at IThjelp@nla.no."
+limits = "Access only for students working on relevant research projects."
+source = "https://www.nla.no/en/for-students/it-services-and-tools/networking-and-software"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Microsoft Copilot"
+category = "ai"
+summary = "Microsoft AI chat assistant for study questions."
+who = "Students of NLA University College"
+how = "Open m365.cloud.microsoft/chat/ and sign in with your school account."
+source = "https://www.nla.no/en/for-students/it-services-and-tools/tools-in-student-life"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Sikt KI"
+category = "ai"
+summary = "AI tool from Sikt for support in study work."
+who = "Students of NLA University College"
+how = "Visit ki.sikt.no."
+source = "https://www.nla.no/en/for-students/it-services-and-tools/tools-in-student-life"
+checked = 2026-12-31
+found_by = "script"

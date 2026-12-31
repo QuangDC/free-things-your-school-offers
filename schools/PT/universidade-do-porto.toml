@@ -23,3 +23,101 @@ limits = "Only for users aged 18 or over."
 source = "https://www.up.pt/portal/pt/updigital/software/sistemas-inteligencia-artificial-generativa/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "EndNote"
+category = "software"
+summary = "Reference manager to store, organise and cite sources in papers and theses."
+who = "U.Porto academic community"
+how = "Desktop version via atlas.up.pt; web version by registering at myendnoteweb.com with institutional email."
+limits = "Web version requires registration with the institutional email address."
+source = "https://www.up.pt/portal/en/updigital/software/community/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Azure Dev Tools for Teaching"
+category = "software"
+summary = "Microsoft developer tools and software for teaching, learning and student projects, installable on own PCs."
+who = "Students and staff"
+how = "Register on Azure Dev Tools for Teaching and accept the terms; needs a U.Porto Office 365 account. Joining is not automatic."
+limits = "Only for teaching, learning and research; cannot support departmental infrastructure."
+source = "https://www.up.pt/portal/en/updigital/software/community/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "ArcGIS"
+category = "software"
+summary = "GIS software to capture, analyse and map geospatial data; ArcGIS Online cloud also available."
+who = "Students (request through their lecturer)"
+how = "Ask your lecturer to fill in the ArcGIS registration form; ArcGIS Online sign-up via IT contacts."
+limits = "Limited to the number of individual licences bought, allocated by each faculty."
+source = "https://www.up.pt/portal/en/updigital/software/licensed/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "SPSS Statistics"
+category = "software"
+summary = "Statistical software for data preparation, analysis and exact tests."
+who = "Students enrolled in a course or cycle of studies"
+how = "Install from atlas.up.pt after institutional login (AAI)."
+limits = "Only while enrolled in a course or cycle of studies."
+source = "https://www.up.pt/portal/en/updigital/software/community/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Office apps such as Word and Excel, run in the cloud or downloaded to your computer."
+who = "Students and staff with a U.Porto Office 365 account"
+how = "Sign in with your U.Porto account to use Office 365 in the cloud or download it."
+limits = "Downloads limited to 5 per PC or Mac per account."
+source = "https://www.up.pt/portal/en/updigital/software/community/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "OneDrive"
+category = "storage"
+summary = "Cloud file storage linked to the U.Porto Office 365 account."
+who = "Students and staff with a U.Porto Office 365 account"
+how = "Included with the U.Porto Office 365 account."
+limits = "Storage size differs between pages: 1 TB in English, 15 GB for students in Portuguese."
+source = "https://www.up.pt/portal/en/updigital/software/community/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Microsoft Copilot"
+category = "ai"
+summary = "AI chat assistant for writing and everyday tasks, with U.Porto data protection."
+who = "U.Porto academic community, using U.Porto institutional login"
+how = "Sign in with your U.Porto institutional credentials in a browser or the app."
+limits = "Full Office 365 integration (Copilot for Microsoft 365) is a paid add-on, not included."
+source = "https://www.up.pt/portal/en/updigital/software/generative-artificial-intelligence-systems/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Google Workspace Education"
+category = "cloud"
+summary = "School suite of Google apps such as Drive, Docs and Sheets, for U.Porto Google accounts."
+who = "Students with U.Porto Google accounts (student number based)"
+how = "Use your U.Porto Google account (up number @g.uporto.pt)."
+source = "https://www.up.pt/portal/en/updigital/software/licensed/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "IAedu"
+category = "ai"
+summary = "Single portal with chat access to several advanced AI language models."
+who = "RCTS network members, including the U.Porto academic community"
+how = "Use the chat in a web browser. API access to some models is also possible."
+limits = "Only some Pro models are included; API access is for users who need it."
+source = "https://www.up.pt/portal/en/updigital/software/generative-artificial-intelligence-systems/"
+checked = 2026-12-31
+found_by = "script"

@@ -1,9 +1,19 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Université d'Orléans
 
-**2 offers** · [School website](http://www.univ-orleans.fr/) · [All schools in France](../FR.md) · [Edit this school](../../schools/FR/universite-d-orleans.toml)
+**3 offers** · [School website](http://www.univ-orleans.fr/) · [All schools in France](../FR.md) · [Edit this school](../../schools/FR/universite-d-orleans.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
+
+## Software and subscriptions · 1
+
+[Microsoft 365](https://www.univ-orleans.fr/fr/numerique/assistance/etudiant)
+
+Details for each one are under its field below.
+
+## Papers, notes and storage · 1
+
+- **[Microsoft 365](https://www.univ-orleans.fr/fr/numerique/assistance/etudiant)**: Office apps (Word, PowerPoint, OneNote) and Teams in one Microsoft account. Activate your account from the ENT home page using the student activation link. *For: Students (account offered by the university).* Checked 2026-12-31 ❔ 🤖
 
 ## Museums, films, sport and fun · 1
 

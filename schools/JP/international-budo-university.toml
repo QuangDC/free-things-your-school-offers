@@ -23,3 +23,14 @@ limits = "Family members and staff may consult only about a student."
 source = "http://www.budo-u.ac.jp/campuslife/health.html"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "cloud"
+summary = "Microsoft 365 apps under the university's campus-wide agreement with Microsoft."
+who = "Enrolled students and staff"
+how = "Download and install yourself using the install manual in the IBU portal Web folder"
+limits = "Only while enrolled (or employed)"
+source = "http://www.budo-u.ac.jp/campuslife/library/"
+checked = 2026-12-31
+found_by = "script"

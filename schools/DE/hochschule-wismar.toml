@@ -33,3 +33,54 @@ limits = "Only for academic training and research. Only @hs-wismar.de or @stud.h
 source = "https://www.hs-wismar.de/hochschule/einrichtungen/itsmz/it-info/software-und-lizenzen/microsoft-azure-dev-tools-for-teaching/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "MATLAB"
+category = "software"
+summary = "Mathematics and engineering software, available as floating licences."
+who = "Students and staff of the Faculty of Engineering"
+limits = "Floating licences, for the engineering faculty"
+source = "https://www.hs-wismar.de/hochschule/einrichtungen/itsmz/it-info/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "VMware Horizon"
+category = "cloud"
+summary = "Remote Windows 10 desktops with the licensed software for the course."
+who = "Students of IT-Forensik, IT-Sicherheit und Forensik and Wirtschaftsingenieurwesen"
+how = "Use the virtual computers on the VMware Horizon platform"
+limits = "Only for the listed degree programmes"
+source = "https://www.hs-wismar.de/hochschule/einrichtungen/itsmz/it-info/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "CampusCloud"
+category = "storage"
+summary = "Network drive H: for personal files, stored on university servers."
+who = "Students and staff of the Faculty of Economics"
+how = "Automatic after logging in on a Windows computer"
+limits = "Daily backup"
+source = "https://www.hs-wismar.de/hochschule/einrichtungen/itsmz/it-info/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office desktop apps (Word, Excel, PowerPoint) under the campus contract."
+who = "Students of Hochschule Wismar"
+limits = "Can be installed on up to 5 devices"
+source = "https://www.hs-wismar.de/hochschule/einrichtungen/itsmz/it-info/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "KI-Chat (open source)"
+category = "ai"
+summary = "Privacy-friendly open source chat program that works with several AI language models."
+who = "All university members (Hochschulangehörige), including students"
+source = "https://www.hs-wismar.de/hochschule/einrichtungen/itsmz/it-info/"
+checked = 2026-12-31
+found_by = "script"

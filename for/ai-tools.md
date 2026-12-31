@@ -3,7 +3,7 @@
 
 **Good for:** Explaining, summarising, coding help. Check your course rules first.
 
-99 offers · 93 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+109 offers · 100 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -107,8 +107,9 @@
 
 - **Shanghai Jiao Tong University**: [Qwen Office AI credits (千问办公)](https://net.sjtu.edu.cn/) 🤖
 
-## Germany · 1 school
+## Germany · 2 schools
 
+- **Hochschule Wismar**: [KI-Chat (open source)](https://www.hs-wismar.de/hochschule/einrichtungen/itsmz/it-info/) 🤖
 - **Tierärztliche Hochschule Hannover**: [Chat AI](https://www.tiho-hannover.de/universitaet/verwaltung/it-service/academic-cloud) 🤖
 
 ## Ireland · 2 schools
@@ -120,9 +121,10 @@
 
 - **Link Campus University**: [Reasy (AI study tool)](https://www.unilink.it/en/students/student-services/inclusive-didactics/study-support-tools-reasy) 🤖
 
-## Japan · 1 school
+## Japan · 2 schools
 
 - **Baika Women's University**: [Generative AI tools (生成AIツール)](http://www.baika.ac.jp/campuslife/support/study.html) 🤖
+- **Kwansei Gakuin University**: [Adobe Firefly](https://ict.kwansei.ac.jp/guide/site_license/3215564/) 🤖
 
 ## Mexico · 1 school
 
@@ -132,13 +134,27 @@
 
 - **University of Auckland**: [Grammarly Pro](https://www.auckland.ac.nz/en/students/digital-tools-support/software-storage/software-applications-students.html)
 
+## Norway · 1 school
+
+- **NLA University College**: [Microsoft Copilot](https://www.nla.no/en/for-students/it-services-and-tools/tools-in-student-life) 🤖, [Sikt KI](https://www.nla.no/en/for-students/it-services-and-tools/tools-in-student-life) 🤖
+
 ## Portugal · 1 school
 
-- **Universidade do Porto**: [Google Gemini for Education](https://www.up.pt/portal/pt/updigital/software/sistemas-inteligencia-artificial-generativa/) 🤖
+- **Universidade do Porto**: [Google Gemini for Education](https://www.up.pt/portal/pt/updigital/software/sistemas-inteligencia-artificial-generativa/) 🤖, [Microsoft Copilot](https://www.up.pt/portal/en/updigital/software/generative-artificial-intelligence-systems/) 🤖, [IAedu](https://www.up.pt/portal/en/updigital/software/generative-artificial-intelligence-systems/) 🤖
 
-## Sweden · 1 school
+## Sweden · 3 schools
 
+- **Södertörn University**: [Microsoft Copilot](https://www.sh.se/student/hur-gor-jag/office-365) 🤖
+- **University of Gävle**: [Microsoft Copilot Chat](https://www.hig.se/engelska/university-of-gavle/student/during-your-studies/services-and-systems/snabbguider/it-guider/free-software-for-students) 🤖
 - **Uppsala University**: [Copilot (Microsoft AI assistant)](https://www.uu.se/student/it-for-studenter/generativ-ai-och-studier) 🤖
+
+## Switzerland · 1 school
+
+- **Universität Luzern**: [Microsoft 365 Copilot Chat](https://it-help.unilu.ch/de_DE/microsoft-365-copilot-chat/info-microsoft-365-copilot-chat) 🤖
+
+## Taiwan · 1 school
+
+- **Feng Chia University**: [Copilot Chat](https://its.fcu.edu.tw/m365o365) 🤖
 
 ## Thailand · 1 school
 

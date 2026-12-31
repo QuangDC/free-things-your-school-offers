@@ -12,3 +12,14 @@ limits = "Only current students and staff; the account is tied to the university
 source = "https://ici.suwon.ac.kr/index.html?menuno=341"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "OneDrive"
+category = "storage"
+summary = "Unlimited personal cloud storage included in the Office 365 Education service."
+who = "Current faculty and students"
+how = "Register through the Office 365 Education sign-up page on the university IT site."
+limits = "Only for faculty and students who are currently at the university."
+source = "https://ici.suwon.ac.kr/index.html?menuno=341"
+checked = 2026-12-31
+found_by = "script"

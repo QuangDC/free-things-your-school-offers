@@ -21,3 +21,33 @@ who = "Students and library users"
 source = "https://library.einsteinmed.edu/c.php?g=320741&p=7782043"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Adobe Creative Cloud"
+category = "software"
+summary = "Adobe creative software that the school licenses for use across campus."
+who = "Everyone at Einstein, per the IT page"
+how = "Check the licensed software list on the Einstein intranet."
+source = "https://it.einsteinmed.edu/about/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Zoom"
+category = "cloud"
+summary = "Video meeting and online conferencing tool under a school licence."
+who = "Everyone at Einstein (licensed software list)"
+how = "See the complete licensed software list on the Einstein intranet"
+source = "https://it.einsteinmed.edu/about/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Dropbox"
+category = "storage"
+summary = "Cloud file storage and sharing under a school licence."
+who = "Everyone at Einstein (licensed software list)"
+how = "See the complete licensed software list on the Einstein intranet"
+source = "https://it.einsteinmed.edu/about/"
+checked = 2026-12-31
+found_by = "script"

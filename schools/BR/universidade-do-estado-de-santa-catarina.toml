@@ -12,3 +12,14 @@ limits = "Up to 5 personal computers (Windows or Mac); licence lasts only while 
 source = "https://www.udesc.br/sistemas/office365"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "OneDrive"
+category = "storage"
+summary = "Cloud file storage in the free Office 365 package; students get 5 GB."
+who = "Students and other university members (5 GB each for students)"
+how = "Access the Office 365 package at office.udesc.br."
+limits = "Students get 5 GB; staff get 25 GB."
+source = "https://www.udesc.br/sistemas/office365"
+checked = 2026-12-31
+found_by = "script"

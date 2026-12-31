@@ -52,3 +52,13 @@ limits = "Groceries once a month. Lunch daily Monday to Thursday, 9:30 am to 2:3
 source = "https://massasoit.edu/student-success/wellbeing/pantry.html"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Azure Dev Tools for Teaching"
+category = "software"
+summary = "Microsoft developer and cloud tools for coursework, reached through the college's student access guide."
+who = "Students"
+how = "Follow the IT knowledge base article 'Accessing Azure Dev Tools for Teaching'."
+source = "https://massasoit.teamdynamix.com/TDClient/1991/CampusServices/KB/Search?SearchText=%2523microsoft"
+checked = 2026-12-31
+found_by = "script"

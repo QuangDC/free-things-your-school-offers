@@ -1,9 +1,23 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # North-West University
 
-**2 offers** · [School website](http://www.nwu.ac.za/) · [All schools in South Africa](../ZA.md) · [Edit this school](../../schools/ZA/north-west-university.toml)
+**4 offers** · [School website](http://www.nwu.ac.za/) · [All schools in South Africa](../ZA.md) · [Edit this school](../../schools/ZA/north-west-university.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
+
+## Software and subscriptions · 2
+
+[Citrix Virtual Desktop](https://services.nwu.ac.za/information-technology/it-student-services), [Microsoft 365](https://services.nwu.ac.za/information-technology/microsoft-365)
+
+Details for each one are under its field below.
+
+## Computing and IT · 1
+
+- **[Citrix Virtual Desktop](https://services.nwu.ac.za/information-technology/it-student-services)**: Virtual desktop with lab software (All-purpose Lab Desktop), reachable from almost any device. Mostly the same software as the physical PC labs. Connect through Citrix from almost any recent device with internet access. *For: Staff and students.* Checked 2026-12-31 ❔ 🤖
+
+## Papers, notes and storage · 1
+
+- **[Microsoft 365](https://services.nwu.ac.za/information-technology/microsoft-365)**: Installed desktop Office apps: Word, Excel, PowerPoint, OneNote, Outlook, and Access and Publisher on PC. Up to 5 PCs or Macs, 5 tablets and 5 phones per user; must go online every 90 days; not on university lab PCs; students back up their own data. Sign in at portal.office.com with your University\#@mynwu.ac.za, then install Office from the portal. *For: Staff and students (not students registered for short courses).* Checked 2026-12-31 ✅ 🤖
 
 ## Health, counselling and gym · 1
 

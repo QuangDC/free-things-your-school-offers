@@ -23,3 +23,13 @@ limits = "Only while you study or work at EvH Bochum."
 source = "https://www.evh-bochum.de/hochschulrechenzentrum.html"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Zoom X"
+category = "cloud"
+summary = "Video conferencing system; the IT centre provides a full licence to university members."
+who = "Members of the university (Angehörige)"
+how = "Log in at the Zoom X portal of the EvH with your EvH user ID"
+source = "https://www.evh-bochum.de/hochschulrechenzentrum.html"
+checked = 2026-12-31
+found_by = "script"

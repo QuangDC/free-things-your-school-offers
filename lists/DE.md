@@ -1,28 +1,28 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Germany
 
-**97 offers · 64 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**158 offers · 64 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
 - **[Constructor University](DE/constructor-university.md)** · 1 offer
 - **[Duale Hochschule Baden-Württemberg Heidenheim](DE/duale-hochschule-baden-wurttemberg-heidenheim.md)** · 2 offers, 2 software and subscriptions
-- **[Duale Hochschule Baden-Württemberg Villingen-Schwenningen](DE/duale-hochschule-baden-wurttemberg-villingen-schwenningen.md)** · 2 offers, 2 software and subscriptions
-- **[Eberhard Karls Universität Tübingen](DE/eberhard-karls-universitat-tubingen.md)** · 3 offers, 2 software and subscriptions
+- **[Duale Hochschule Baden-Württemberg Villingen-Schwenningen](DE/duale-hochschule-baden-wurttemberg-villingen-schwenningen.md)** · 5 offers, 5 software and subscriptions
+- **[Eberhard Karls Universität Tübingen](DE/eberhard-karls-universitat-tubingen.md)** · 4 offers, 3 software and subscriptions
 - **[Evangelische Hochschule Berlin](DE/evangelische-hochschule-berlin.md)** · 1 offer, 1 software and subscriptions
-- **[Evangelische Hochschule Bochum](DE/evangelische-hochschule-bochum.md)** · 2 offers, 2 software and subscriptions
+- **[Evangelische Hochschule Bochum](DE/evangelische-hochschule-bochum.md)** · 3 offers, 3 software and subscriptions
 - **[Evangelische Hochschule Freiburg](DE/evangelische-hochschule-freiburg.md)** · 3 offers, 2 software and subscriptions
 - **[Evangelische Hochschule Hessen](DE/evangelische-hochschule-hessen.md)** · 1 offer
-- **[Fachhochschule des Mittelstands (FHM)](DE/fachhochschule-des-mittelstands-fhm.md)** · 2 offers, 1 software and subscriptions
+- **[Fachhochschule des Mittelstands (FHM)](DE/fachhochschule-des-mittelstands-fhm.md)** · 3 offers, 2 software and subscriptions
 - **[Fachhochschule Dortmund](DE/fachhochschule-dortmund.md)** · 2 offers
-- **[Fachhochschule Erfurt](DE/fachhochschule-erfurt.md)** · 3 offers, 2 software and subscriptions
-- **[Friedrich-Schiller-Universität Jena](DE/friedrich-schiller-universitat-jena.md)** · 2 offers, 2 software and subscriptions
+- **[Fachhochschule Erfurt](DE/fachhochschule-erfurt.md)** · 6 offers, 5 software and subscriptions
+- **[Friedrich-Schiller-Universität Jena](DE/friedrich-schiller-universitat-jena.md)** · 14 offers, 14 software and subscriptions
 - **[HHL Leipzig Graduate School of Management](DE/hhl-leipzig-graduate-school-of-management.md)** · 1 offer
 - **[Hochschule Biberach](DE/hochschule-biberach.md)** · 2 offers
-- **[Hochschule Bremen](DE/hochschule-bremen.md)** · 4 offers, 2 software and subscriptions
+- **[Hochschule Bremen](DE/hochschule-bremen.md)** · 6 offers, 4 software and subscriptions
 - **[Hochschule Coburg](DE/hochschule-coburg.md)** · 1 offer
 - **[Hochschule Esslingen](DE/hochschule-esslingen.md)** · 1 offer
-- **[Hochschule Fulda](DE/hochschule-fulda.md)** · 1 offer
+- **[Hochschule Fulda](DE/hochschule-fulda.md)** · 4 offers, 3 software and subscriptions
 - **[Hochschule für Künste im Sozialen, Ottersberg](DE/hochschule-fur-kunste-im-sozialen-ottersberg.md)** · 1 offer
 - **[Hochschule für Musik Detmold](DE/hochschule-fur-musik-detmold.md)** · 1 offer
 - **[Hochschule für Musik Trossingen](DE/hochschule-fur-musik-trossingen.md)** · 1 offer
@@ -32,38 +32,38 @@ Press a school to see what it offers, sorted by field of study.
 - **[Hochschule Landshut](DE/hochschule-landshut.md)** · 2 offers, 1 software and subscriptions
 - **[Hochschule Mittweida](DE/hochschule-mittweida.md)** · 1 offer
 - **[Hochschule Neubrandenburg](DE/hochschule-neubrandenburg.md)** · 1 offer, 1 software and subscriptions
-- **[Hochschule Osnabrück](DE/hochschule-osnabruck.md)** · 1 offer, 1 software and subscriptions
+- **[Hochschule Osnabrück](DE/hochschule-osnabruck.md)** · 9 offers, 9 software and subscriptions
 - **[Hochschule Pforzheim](DE/hochschule-pforzheim.md)** · 1 offer
 - **[Hochschule Schmalkalden](DE/hochschule-schmalkalden.md)** · 1 offer, 1 software and subscriptions
 - **[Hochschule Stralsund](DE/hochschule-stralsund.md)** · 1 offer, 1 software and subscriptions
-- **[Hochschule Wismar](DE/hochschule-wismar.md)** · 3 offers, 3 software and subscriptions
+- **[Hochschule Wismar](DE/hochschule-wismar.md)** · 8 offers, 8 software and subscriptions
 - **[htw saar](DE/htw-saar.md)** · 1 offer
-- **[HTWK Leipzig](DE/htwk-leipzig.md)** · 1 offer, 1 software and subscriptions
+- **[HTWK Leipzig](DE/htwk-leipzig.md)** · 2 offers, 2 software and subscriptions
 - **[IU Internationale Hochschule](DE/iu-internationale-hochschule.md)** · 1 offer, 1 software and subscriptions
-- **[Justus Liebig Universität Gießen](DE/justus-liebig-universitat-giessen.md)** · 1 offer, 1 software and subscriptions
-- **[Katholische Hochschule Freiburg](DE/katholische-hochschule-freiburg.md)** · 2 offers, 2 software and subscriptions
+- **[Justus Liebig Universität Gießen](DE/justus-liebig-universitat-giessen.md)** · 4 offers, 4 software and subscriptions
+- **[Katholische Hochschule Freiburg](DE/katholische-hochschule-freiburg.md)** · 3 offers, 3 software and subscriptions
 - **[Leibniz Universität Hannover](DE/leibniz-universitat-hannover.md)** · 1 offer
 - **[Ludwig-Maximilians-Universität München](DE/ludwig-maximilians-universitat-munchen.md)** · 1 offer
 - **[Nordakademie](DE/nordakademie.md)** · 1 offer, 1 software and subscriptions
 - **[Pädagogische Hochschule Weingarten](DE/padagogische-hochschule-weingarten.md)** · 1 offer
 - **[Rheinische Hochschule Köln](DE/rheinische-hochschule-koln.md)** · 1 offer
-- **[RPTU Kaiserslautern-Landau](DE/rptu-kaiserslautern-landau.md)** · 1 offer, 1 software and subscriptions
+- **[RPTU Kaiserslautern-Landau](DE/rptu-kaiserslautern-landau.md)** · 3 offers, 3 software and subscriptions
 - **[RWTH Aachen University](DE/rwth-aachen-university.md)** · 1 offer
 - **[RWU Hochschule Ravensburg-Weingarten](DE/rwu-hochschule-ravensburg-weingarten.md)** · 2 offers
 - **[Technical University of Munich](DE/technical-university-of-munich.md)** (Technische Universität München) · 4 offers, 2 software and subscriptions
 - **[Technische Hochschule Deggendorf](DE/technische-hochschule-deggendorf.md)** · 1 offer
-- **[Technische Hochschule Mittelhessen](DE/technische-hochschule-mittelhessen.md)** · 1 offer, 1 software and subscriptions
-- **[Technische Hochschule Ulm](DE/technische-hochschule-ulm.md)** · 2 offers, 1 software and subscriptions
+- **[Technische Hochschule Mittelhessen](DE/technische-hochschule-mittelhessen.md)** · 4 offers, 4 software and subscriptions
+- **[Technische Hochschule Ulm](DE/technische-hochschule-ulm.md)** · 5 offers, 4 software and subscriptions
 - **[Technische Universität Bergakademie Freiberg](DE/technische-universitat-bergakademie-freiberg.md)** · 1 offer, 1 software and subscriptions
 - **[Technische Universität Berlin](DE/technische-universitat-berlin.md)** · 1 offer, 1 software and subscriptions
 - **[Technische Universität Dresden](DE/technische-universitat-dresden.md)** · 2 offers, 1 software and subscriptions
-- **[Tierärztliche Hochschule Hannover](DE/tierarztliche-hochschule-hannover.md)** · 1 offer, 1 software and subscriptions
+- **[Tierärztliche Hochschule Hannover](DE/tierarztliche-hochschule-hannover.md)** · 2 offers, 2 software and subscriptions
 - **[Universität Bayreuth](DE/universitat-bayreuth.md)** · 1 offer
 - **[Universität Bielefeld](DE/universitat-bielefeld.md)** · 1 offer
 - **[Universität Bonn](DE/universitat-bonn.md)** · 1 offer
 - **[Universität Potsdam](DE/universitat-potsdam.md)** · 1 offer
 - **[Universität Rostock](DE/universitat-rostock.md)** · 3 offers, 3 software and subscriptions
-- **[Universität Stuttgart](DE/universitat-stuttgart.md)** · 2 offers, 2 software and subscriptions
+- **[Universität Stuttgart](DE/universitat-stuttgart.md)** · 10 offers, 10 software and subscriptions
 - **[Universität Ulm](DE/universitat-ulm.md)** · 1 offer
 - **[Universität Vechta](DE/universitat-vechta.md)** · 2 offers, 2 software and subscriptions
 - **[Universität Witten/Herdecke](DE/universitat-witten-herdecke.md)** · 1 offer

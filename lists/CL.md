@@ -1,13 +1,13 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Chile
 
-**14 offers · 8 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**17 offers · 8 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
 - **[Universidad Academia de Humanismo Cristiano](CL/universidad-academia-de-humanismo-cristiano.md)** · 1 offer, 1 software and subscriptions
 - **[Universidad de Antofagasta](CL/universidad-de-antofagasta.md)** · 1 offer
-- **[Universidad de Chile](CL/universidad-de-chile.md)** · 1 offer, 1 software and subscriptions
+- **[Universidad de Chile](CL/universidad-de-chile.md)** · 4 offers, 4 software and subscriptions
 - **[Universidad de los Andes, Chile](CL/universidad-de-los-andes-chile.md)** · 2 offers
 - **[Universidad de Talca](CL/universidad-de-talca.md)** · 1 offer
 - **[Universidad de Tarapacá](CL/universidad-de-tarapaca.md)** · 2 offers

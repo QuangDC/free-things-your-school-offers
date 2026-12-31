@@ -45,3 +45,22 @@ limits = "Personal free account; use the international site after registering."
 source = "https://website.ncyu.edu.tw/lib/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Kaspersky"
+category = "software"
+summary = "Antivirus software that the school has licensed for student computers."
+who = "Students (school licence for student computers)"
+source = "https://website.ncyu.edu.tw/lib/Contents?nodeId=63064"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office under a school licence; students can download and install it using the school's guide."
+who = "Students (school licence, listed for student computers)"
+how = "Follow the school's Office download and install guide linked on the page."
+source = "https://website.ncyu.edu.tw/lib/Contents?nodeId=63064"
+checked = 2026-12-31
+found_by = "script"

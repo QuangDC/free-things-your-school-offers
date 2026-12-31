@@ -11,3 +11,14 @@ how = "Sign in at aka.ms/devtoolsforteaching with your school account and downlo
 source = "https://tcx.yuntech.edu.tw/index.php/school-software/item/153-microsoft-azure-dev-tools-for-teaching"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Office apps and cloud documents, with university campus accounts."
+who = "Students, staff and faculty with campus accounts"
+how = "Log in at portal.office.com with your student ID @live.yuntech.edu.tw"
+limits = "Students get 1 GB of OneDrive storage"
+source = "https://tcx.yuntech.edu.tw/index.php/school-software/item/152-office-365"
+checked = 2026-12-31
+found_by = "script"

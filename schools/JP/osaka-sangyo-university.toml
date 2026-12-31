@@ -12,3 +12,13 @@ limits = "Only while enrolled; uninstall after graduation. Access works on Windo
 source = "http://wr19.osaka-sandai.ac.jp/cnt/soft/MS27_EESoffice365.html"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "OneDrive"
+category = "storage"
+summary = "Cloud storage for files, shared through the school Office 365 account."
+who = "Enrolled students and staff"
+limits = "100GB per user after change; read-only and no uploads when over 100GB."
+source = "http://wr19.osaka-sandai.ac.jp/cnt/soft/MS27_EES00top.html"
+checked = 2026-12-31
+found_by = "script"

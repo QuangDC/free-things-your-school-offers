@@ -12,3 +12,34 @@ limits = "Courses in German need B1 German; English courses need B2 English"
 source = "https://www.hs-fulda.de/international/internationale-studierende/austauschstudierende-incoming"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office 365 apps, registered with the university email."
+who = "Students with a university email address"
+how = "Register with the university email address at Microsoft."
+limits = "Up to 5 devices."
+source = "https://www.hs-fulda.de/hochschule/zentrale-einheiten/rechenzentrum/service-desk-fuer-studierende/infos-fuer-erstis"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Sophos Home Commercial Edition"
+category = "software"
+summary = "Antivirus protection for personal devices."
+who = "All students"
+limits = "Provided under the Hessian state Sophos licence."
+source = "https://www.hs-fulda.de/hochschule/zentrale-einheiten/rechenzentrum/service-desk-fuer-studierende/infos-fuer-erstis"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "SPSS Statistics"
+category = "software"
+summary = "Statistical analysis and survey software."
+who = "Students (campus licence)"
+how = "Offered by the computing centre (Rechenzentrum) for use."
+source = "https://www.hs-fulda.de/hochschule/zentrale-einheiten/rechenzentrum/service-desk-fuer-studierende/infos-fuer-erstis"
+checked = 2026-12-31
+found_by = "script"

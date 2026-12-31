@@ -1,9 +1,36 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Kwansei Gakuin University
 
-**5 offers** · [School website](http://www.kwansei.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/kwansei-gakuin-university.toml)
+**14 offers** · [School website](http://www.kwansei.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/kwansei-gakuin-university.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
+
+## Software and subscriptions · 9
+
+[Adobe Acrobat Studio for Students](https://ict.kwansei.ac.jp/guide/site_license/1906292/), [Adobe Express](https://ict.kwansei.ac.jp/guide/site_license/3215564/), [Adobe Firefly](https://ict.kwansei.ac.jp/guide/site_license/3215564/), [Maple](https://ict.kwansei.ac.jp/guide/site_license/1906292/), [MATLAB](https://ict.kwansei.ac.jp/guide/site_license/2907510/), [Microsoft 365](https://ict.kwansei.ac.jp/guide/site_license/1906294/), [SPSS Amos](https://ict.kwansei.ac.jp/guide/site_license/1906292/), [SPSS Statistics](https://ict.kwansei.ac.jp/guide/site_license/1906292/), [Stata](https://ict.kwansei.ac.jp/guide/site_license/1906292/)
+
+Details for each one are under its field below.
+
+## Design, art, film and media · 3
+
+- **[Adobe Acrobat Studio for Students](https://ict.kwansei.ac.jp/guide/site_license/1906292/)**: PDF editing, conversion, signing and AI summary tools. Only while enrolled; remove installed software after leaving. Log in with KG ID on the Adobe services page. *For: Students enrolled at the university.* Also for: Papers, notes and storage. Checked 2026-12-31 ❔ 🤖
+- **[Adobe Express](https://ict.kwansei.ac.jp/guide/site_license/3215564/)**: Browser-based design tool for reports, slides and social posts. Only while enrolled. Log in with KG ID to the Adobe services. *For: Enrolled students and staff with KG ID login.* Checked 2026-12-31 ❔ 🤖
+- **[Adobe Firefly](https://ict.kwansei.ac.jp/guide/site_license/3215564/)**: Generative AI tool for ideas and visual drafts. Up to 250 generative AI credits per user per month. Only while enrolled. Log in with KG ID to the Adobe services. *For: Enrolled students and staff with KG ID login.* Also for: AI tools. Checked 2026-12-31 ❔ 🤖
+
+## Engineering and architecture · 1
+
+- **[MATLAB](https://ict.kwansei.ac.jp/guide/site_license/2907510/)**: Numerical computing software with Simulink and all toolboxes. Only while enrolled or employed. Create a MathWorks account with the KG university email, then install from the MathWorks portal for the university. *For: Students and staff of the university.* Also for: Science, maths and data. Checked 2026-12-31 ✅ 🤖
+
+## Science, maths and data · 4
+
+- **[Maple](https://ict.kwansei.ac.jp/guide/site_license/1906292/)**: Mathematics software for symbolic and numeric computing. Licence runs per school year. Only while enrolled. Apply through the site-licence request form for SPSS, Amos and Maple. *For: Enrolled regular students of Kwansei Gakuin University and junior college.* Checked 2026-12-31 ❔ 🤖
+- **[SPSS Amos](https://ict.kwansei.ac.jp/guide/site_license/1906292/)**: Software for structural equation modelling and path analysis. Licence runs per school year. Only while enrolled. Apply through the site-licence request form for SPSS, Amos and Maple. *For: Enrolled regular students of Kwansei Gakuin University and junior college.* Checked 2026-12-31 ❔ 🤖
+- **[SPSS Statistics](https://ict.kwansei.ac.jp/guide/site_license/1906292/)**: Statistical analysis software for surveys and data. Licence runs per school year; a new key and re-application are needed each year. Only while enrolled. Apply through the site-licence request form for SPSS, Amos and Maple. *For: Enrolled regular students of Kwansei Gakuin University and junior college.* Checked 2026-12-31 ❔ 🤖
+- **[Stata](https://ict.kwansei.ac.jp/guide/site_license/1906292/)**: Statistics and data analysis software (Stata/SE). Media loan is normally for one week. Only while enrolled. Borrow the install media from an ICT Support Desk on campus. *For: Enrolled regular students of Kwansei Gakuin University.* Checked 2026-12-31 ❔ 🤖
+
+## Papers, notes and storage · 1
+
+- **[Microsoft 365](https://ict.kwansei.ac.jp/guide/site_license/1906294/)**: Latest Office apps (Word, Excel, PowerPoint and more) for desktop, web and mobile. Up to 15 devices (5 PC/Mac, 5 tablets, 5 phones); only while enrolled. Log in with KG ID; install link is in the kwic portal under IT Katsuyo. *For: Enrolled regular students.* Checked 2026-12-31 ✅ 🤖
 
 ## Help with classes · 3
 

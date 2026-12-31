@@ -21,3 +21,12 @@ limits = "Stated for Hannover site; proof of entitlement valid one trimester"
 source = "https://www.fh-mittelstand.de/dein-studium/faq/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Adobe Creative Cloud"
+category = "software"
+summary = "Adobe creative apps for students in the media area."
+who = "Students in the media area (Medienbereich)"
+source = "https://www.fh-mittelstand.de/dein-studium/faq/"
+checked = 2026-12-31
+found_by = "script"

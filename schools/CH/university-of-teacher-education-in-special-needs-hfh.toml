@@ -22,3 +22,36 @@ how = "Register on Lucidspark with your HfH or learnhfh e-mail address and choos
 source = "https://www.hfh.ch/studierendenportal/werkzeuge/software"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "f4 transcription software (Transkriptionssoftware)"
+category = "software"
+summary = "Transcription software that turns audio and video recordings into written text."
+who = "HfH students"
+how = "Order a free licence key by email from the IT service desk, then download the software."
+limits = "HfH gives no support for F4/F5; manuals are in the free Praxisbuch."
+source = "https://www.hfh.ch/studierendenportal/werkzeuge/software"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "LimeSurvey"
+category = "cloud"
+summary = "Open-source online survey tool for self-evaluations, research surveys and thesis surveys."
+who = "HfH students and staff"
+how = "Log in with your Switch edu-ID."
+limits = "Only for the listed uses; thesis surveys need a request from the mentor."
+source = "https://www.hfh.ch/studierendenportal/werkzeuge/software"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "SPSS Statistics"
+category = "software"
+summary = "Statistics analysis software; IT services installs it on your device."
+who = "HfH students (page is for students)"
+how = "Bring your device to IT-Services office 101a for installation"
+limits = "Installation in person; versions 29, 30 and 31 listed"
+source = "https://www.hfh.ch/studierendenportal/werkzeuge/software"
+checked = 2026-12-31
+found_by = "script"

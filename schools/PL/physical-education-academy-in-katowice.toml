@@ -12,3 +12,34 @@ limits = "Online only; project funded by the Ministry of Science."
 source = "https://awf.katowice.pl/student/wsparcie-psychologiczne"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "cloud"
+summary = "University Microsoft 365 account giving students Outlook, Teams, OneDrive and Forms."
+who = "Students"
+how = "Students already have an account set up by the university; password help goes through the IT admin."
+source = "https://awf.katowice.pl/uczelnia/wsparcie-it"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "OneDrive"
+category = "storage"
+summary = "Cloud file storage inside the university Microsoft 365 account."
+who = "Students"
+how = "Open it from the student Microsoft 365 account at portal.office.com."
+source = "https://awf.katowice.pl/uczelnia/wsparcie-it"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Statistica"
+category = "software"
+summary = "Statistical analysis software covered by a university licence."
+who = "Every student and employee of AWF Katowice"
+how = "Submit an electronic application to the IT and scientific research equipment department."
+limits = "Licence is renewed every year around February and March."
+source = "https://awf.katowice.pl/uczelnia/wsparcie-it"
+checked = 2026-12-31
+found_by = "script"

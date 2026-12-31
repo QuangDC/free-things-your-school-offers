@@ -22,3 +22,35 @@ how = "Follow the licence guide from the computing department"
 source = "https://www.tau.ac.il/students/free-digital-tools"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "SAS"
+category = "software"
+summary = "Statistics software."
+who = "Graduate (advanced degree) students and researchers"
+how = "Open a service request at the support centre from a university email address"
+limits = "Free for graduate students and researchers only"
+source = "https://www.tau.ac.il/students/free-digital-tools"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Maple"
+category = "software"
+summary = "Mathematics software."
+who = "Graduate (advanced degree) students and researchers"
+how = "Open a service request at the support centre from a university email address"
+limits = "Free for graduate students and researchers only"
+source = "https://www.tau.ac.il/students/free-digital-tools"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Vgate"
+category = "cloud"
+summary = "Access to statistics and maths software through the Vgate system."
+who = "All students"
+how = "Access the programs through the Vgate system"
+source = "https://www.tau.ac.il/students/free-digital-tools"
+checked = 2026-12-31
+found_by = "script"

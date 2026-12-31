@@ -1,15 +1,19 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Dankook University
 
-**2 offers** · [School website](http://www.dankook.ac.kr/) · [All schools in South Korea](../KR.md) · [Edit this school](../../schools/KR/dankook-university.toml)
+**3 offers** · [School website](http://www.dankook.ac.kr/) · [All schools in South Korea](../KR.md) · [Edit this school](../../schools/KR/dankook-university.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 2
+## Software and subscriptions · 3
 
-[Microsoft 365](https://cms.dankook.ac.kr/web/office/service), [OneDrive (5 GB)](https://cms.dankook.ac.kr/web/office/service)
+[MATLAB & Simulink](https://dankook.ac.kr/web/it4u/-20), [Microsoft 365](https://cms.dankook.ac.kr/web/office/service), [OneDrive (5 GB)](https://cms.dankook.ac.kr/web/office/service)
 
 Details for each one are under its field below.
+
+## Engineering and architecture · 1
+
+- **[MATLAB & Simulink](https://dankook.ac.kr/web/it4u/-20)**: Math and engineering software for personal use on your own computer. Not for graduates, students of other schools or profit use; installs depend on use type. Create the account with your student number at dankook.ac.kr, then download and install from the MATLAB portal. *For: Enrolled students and staff (personal use).* Also for: Science, maths and data. Checked 2026-12-31 ❔ 🤖
 
 ## Papers, notes and storage · 2
 

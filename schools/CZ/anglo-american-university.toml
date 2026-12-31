@@ -34,3 +34,13 @@ limits = "Up to four sessions in the obligatory semester; extra only if counsell
 source = "https://www.aauni.edu/student-life/student-services-support/psychological-counseling/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Office apps and email suite linked from the student page"
+who = "Current students"
+how = "Link on the For current students page"
+source = "https://www.aauni.edu/for-current-students/"
+checked = 2026-12-31
+found_by = "script"

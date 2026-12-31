@@ -10,3 +10,21 @@ who = "Students of the software development degree"
 source = "https://ufidelitas.ac.cr/carrera/ingenieria-desarrollo-software/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Azure Dev Tools for Teaching"
+category = "software"
+summary = "Microsoft developer tools and software licences that the university gives its students access to."
+who = "Students"
+source = "https://ufidelitas.ac.cr/carrera/ingenieria-desarrollo-software/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "OneDrive"
+category = "storage"
+summary = "Cloud file storage that the school gives students with its free Office licences."
+who = "Students"
+source = "https://ufidelitas.ac.cr/carrera/ingenieria-desarrollo-software/"
+checked = 2026-12-31
+found_by = "script"

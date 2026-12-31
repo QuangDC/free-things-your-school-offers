@@ -33,3 +33,64 @@ how = "Download through the link on the BTH access-to-software page"
 source = "https://www.bth.se/english/student/during-your-studies/it-tools/access-to-software"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Azure DevTools for Education"
+category = "software"
+summary = "Microsoft programs for education, downloadable for teaching use."
+who = "Students with a BTH account"
+how = "Log in with your BTH account"
+source = "https://www.bth.se/english/student/during-your-studies/it-tools/access-to-software"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "MATLAB"
+category = "software"
+summary = "Mathematics and programming software, online or as a download."
+who = "Students at BTH, per the page intro"
+how = "Use MatLab Online through MathWorks or download the program"
+limits = "Versions older than R2023b will not work"
+source = "https://www.bth.se/english/student/during-your-studies/it-tools/access-to-software"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Claro Read Plus"
+category = "software"
+summary = "Speech synthesis program that reads text aloud."
+who = "Students at BTH, per the page"
+how = "Contact ithelpdesk@bth.se for instructions and license key"
+source = "https://www.bth.se/english/student/during-your-studies/it-tools/access-to-software"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Claro Spell"
+category = "software"
+summary = "Spelling support program."
+who = "Students at BTH, per the page"
+how = "Contact ithelpdesk@bth.se for instructions and license key"
+source = "https://www.bth.se/english/student/during-your-studies/it-tools/access-to-software"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "BTHSurvey"
+category = "software"
+summary = "Online tool for creating surveys."
+who = "Students with a student account"
+how = "Log in to BTHSurvey with your student account"
+source = "https://www.bth.se/english/student/during-your-studies/it-tools/access-to-software"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Overleaf"
+category = "cloud"
+summary = "Online LaTeX editor for writing academic documents, offered through the BTH account."
+who = "BTH students"
+how = "Use the OverLeaf BTH link on the access-to-software page."
+source = "https://www.bth.se/english/student/during-your-studies/it-tools/access-to-software"
+checked = 2026-12-31
+found_by = "script"

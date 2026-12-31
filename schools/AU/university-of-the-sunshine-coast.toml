@@ -11,3 +11,13 @@ how = "Included in your program."
 source = "https://www.unisc.edu.au/study/courses-and-programs/technology"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "cloud"
+summary = "Student email and calendar via Microsoft Outlook web app."
+who = "Every UniSC student"
+how = "Log in with full UniSC email address and current password"
+source = "https://www.unisc.edu.au/study/student-support/technology-and-it-support/unisc-email"
+checked = 2026-12-31
+found_by = "script"

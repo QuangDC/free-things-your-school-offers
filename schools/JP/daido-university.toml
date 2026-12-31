@@ -11,3 +11,13 @@ how = "Ask the Information Center (情報センター) about access"
 source = "https://www.daido-it.ac.jp/center/information/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Google Workspace"
+category = "cloud"
+summary = "Google cloud apps for school work; the IT centre lets students link them with home computers."
+who = "Students (IT centre student services)"
+how = "Listed under IT Centre student services; no sign-up steps given."
+source = "https://www.daido-it.ac.jp/center/information/"
+checked = 2026-12-31
+found_by = "script"

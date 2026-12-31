@@ -3,7 +3,7 @@
 
 **Good for:** Drawing and testing parts and buildings, making prototypes.
 
-194 offers · 139 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+230 offers · 160 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -17,7 +17,7 @@
 - [Shapr3D education licence](https://www.shapr3d.com/education): 3D modelling on iPad, Mac and Windows.
 - [PTC Creo for students](https://www.ptc.com/en/education/free-software): CAD software for designing parts and machines.
 
-## United States · 89 schools
+## United States · 90 schools
 
 - **Arizona State University**: [Library Makerspace](https://heysunny.asu.edu/blog/free-tuition)
 - **Boston College**: [ArcGIS](https://www.bc.edu/content/bc-web/offices/its/services/research-services/software.html) 🤖, [MATLAB](https://www.bc.edu/content/bc-web/offices/its/services/research-services/software.html) 🤖
@@ -95,6 +95,7 @@
 - **University of Rhode Island**: [Engineering printing allowance](https://web.uri.edu/ecc/guide-to-services/)
 - **University of Rochester**: [ArcGIS](https://tech.rochester.edu/software/arcgis/) 🤖
 - **University of Southern California**: [MATLAB](https://software.usc.edu/free-to-campus/) 🤖
+- **University of Texas at El Paso**: [AutoCAD](https://www.utep.edu/technologysupport/learningremotely.html) 🤖, [SOLIDWORKS](https://www.utep.edu/technologysupport/learningremotely.html) 🤖, [ANSYS](https://www.utep.edu/technologysupport/learningremotely.html) 🤖
 - **University of Wisconsin - Green Bay**: [MATLAB for personal computers](https://www.uwgb.edu/it/student-resources/discounts/) 🤖
 - **University of Wisconsin-Madison**: [Specialized software in InfoLabs](https://it.wisc.edu/user-services/departmental-support/free-access-to-computers-printing-equipment-on-campus-infolabs-explained/)
 - **University of Wisconsin-Milwaukee**: [Student software for personal devices](https://uwm.edu/information-technology/software/student/), [Autodesk software](https://uwm.edu/information-technology/software/student/) 🤖
@@ -147,20 +148,38 @@
 - **University of Toronto**: [Autodesk engineering software](https://orientation.engsci.utoronto.ca/free-software-from-u-of-t/) 🤖, [ArcGIS](https://www.dlsph.utoronto.ca/students/current-students/student-resources/software-for-students/) 🤖
 - **University of Western Ontario**: [MATLAB for personal computers](https://ssts.uwo.ca/students/software-for-students.html) 🤖
 
+## Chile · 1 school
+
+- **Universidad de Chile**: [MATLAB](https://vti.uchile.cl/software-y-aplicaciones/) 🤖
+
 ## China mainland · 2 schools
 
 - **Huazhong University of Science and Technology**: [MATLAB](http://ncc.hust.edu.cn/sjyyyfw/fwlb/rjzbh.htm) 🤖
 - **Xi'an Jiaotong University**: [MATLAB](https://nic.xjtu.edu.cn/xxhjs/jcyyfw/xyzbhfwpt.htm) 🤖
 
-## Germany · 7 schools
+## Finland · 1 school
+
+- **Aalto University**: [MATLAB](https://www.aalto.fi/en/services/free-software-for-home-computers) 🤖
+
+## Germany · 13 schools
 
 - **Duale Hochschule Baden-Württemberg Heidenheim**: [MATLAB](https://www.heidenheim.dhbw.de/service-einrichtungen/it-service-center) 🤖
 - **Duale Hochschule Baden-Württemberg Villingen-Schwenningen**: [MATLAB](https://www.dhbw-vs.de/en/about-us/central-departments/it-service-center/software-24610139.html) 🤖
 - **Eberhard Karls Universität Tübingen**: [MATLAB](https://uni-tuebingen.de/einrichtungen/zentrum-fuer-datenverarbeitung/dienstleistungen/clients/software/matlab-einzelplatzlizenz/) 🤖
-- **Fachhochschule Erfurt**: [ArcGIS](https://www.fh-erfurt.de/zentrale-einrichtungen/hochschulrechenzentrum/software-fuer-studierende) 🤖
+- **Fachhochschule Erfurt**: [ArcGIS](https://www.fh-erfurt.de/zentrale-einrichtungen/hochschulrechenzentrum/software-fuer-studierende) 🤖, [MATLAB](https://www.fh-erfurt.de/zentrale-einrichtungen/hochschulrechenzentrum/software) 🤖
+- **Friedrich-Schiller-Universität Jena**: [ArcGIS Pro](https://wiki.uni-jena.de/spaces/URZ010SD/pages/22453199/Software+f%C3%BCr+Studierende+Promovenden) 🤖, [LabVIEW](https://wiki.uni-jena.de/spaces/URZ010SD/pages/22453199/Software+f%C3%BCr+Studierende+Promovenden) 🤖, [MATLAB](https://wiki.uni-jena.de/spaces/URZ010SD/pages/22453199/Software+f%C3%BCr+Studierende+Promovenden) 🤖, [SOLIDWORKS](https://wiki.uni-jena.de/spaces/URZ010SD/pages/22453199/Software+f%C3%BCr+Studierende+Promovenden) 🤖
+- **Hochschule Bremen**: [MATLAB](https://www.hs-bremen.de/studieren/im-studium/zugaenge-und-portale/) 🤖
+- **Hochschule Osnabrück**: [MATLAB](https://www.hs-osnabrueck.de/en/servicedesk/other-it-services/) 🤖
+- **Hochschule Wismar**: [MATLAB](https://www.hs-wismar.de/hochschule/einrichtungen/itsmz/it-info/) 🤖
 - **RPTU Kaiserslautern-Landau**: [MATLAB](https://rz.rptu.de/dienstleistungen/software-lizenzen/matlab) 🤖
 - **Technical University of Munich**: [Campus-licensed software (Microsoft, MATLAB, anti-virus)](https://www.tum.de/en/news-and-events/all-news/press-releases/details/34279) 🤖
+- **Technische Hochschule Ulm**: [LabVIEW](https://www.thu.de/en/studies/at-university/it-services) 🤖, [MATLAB](https://www.thu.de/en/studies/at-university/it-services) 🤖, [Simulink](https://www.thu.de/en/studies/at-university/it-services) 🤖
 - **Universität Rostock**: [MATLAB](https://www.itmz.uni-rostock.de/anwendungen/software/rahmenvertraege/matlab-/-simulink/) 🤖
+- **Universität Stuttgart**: [ArcGIS Pro](https://www.tik.uni-stuttgart.de/dienste-a-z/software-und-lizenzen-fuer-studierende/) 🤖, [SolidWorks](https://www.tik.uni-stuttgart.de/dienste-a-z/software-und-lizenzen-fuer-studierende/) 🤖, [Creo](https://www.tik.uni-stuttgart.de/en/services-a-z/software-for-students/) 🤖, [MATLAB](https://www.tik.uni-stuttgart.de/en/services-a-z/software-for-students/) 🤖, [Simulink](https://www.tik.uni-stuttgart.de/en/services-a-z/software-for-students/) 🤖
+
+## Hong Kong · 1 school
+
+- **Hong Kong Baptist University**: [MATLAB](https://ito.hkbu.edu.hk/services/software-licensing/matlab.html) 🤖
 
 ## Ireland · 3 schools
 
@@ -172,28 +191,51 @@
 
 - **Tel Aviv University**: [MATLAB](https://www.tau.ac.il/students/free-digital-tools) 🤖
 
-## Japan · 2 schools
+## Italy · 1 school
 
+- **University of Salerno**: [MATLAB](https://web.unisa.it/servizi-on-line/matlab-x-unisa) 🤖, [Simulink](https://web.unisa.it/servizi-on-line/matlab-x-unisa) 🤖
+
+## Japan · 6 schools
+
+- **Kwansei Gakuin University**: [MATLAB](https://ict.kwansei.ac.jp/guide/site_license/2907510/) 🤖
+- **Meiji University**: [MATLAB](https://www.meiji.ac.jp/isc/matlab/index.html) 🤖
 - **Niigata University**: [MATLAB](https://www.cais.niigata-u.ac.jp/service/software/matlab/) 🤖
+- **Saga University**: [MATLAB](https://www.cc.saga-u.ac.jp/software-download) 🤖
 - **The University of Tokyo**: [MATLAB campus-wide licence](https://utelecon.adm.u-tokyo.ac.jp/en/matlab/)
+- **Yokohama National University**: [AutoCAD](https://itsc.ynu.ac.jp/class/software_list.html) 🤖
 
 ## Mexico · 1 school
 
 - **National Autonomous University of Mexico**: [MATLAB for the UNAM community](https://www.tic.unam.mx/2019/08/26/matlab-disponible-para-comunidad-unam/)
 
+## Netherlands · 2 schools
+
+- **Delft University of Technology**: [MATLAB](https://www.tudelft.nl/en/student/my-study-me/study-tools/software) 🤖, [LabVIEW](https://www.tudelft.nl/en/student/my-study-me/study-tools/software) 🤖
+- **University of Twente**: [MATLAB](https://www.utwente.nl/en/service-portal/hardware-software-network/software) 🤖
+
+## Nigeria · 1 school
+
+- **University of Nigeria**: [MATLAB](https://www.unn.edu.ng/libraries/online-resources-2/) 🤖
+
 ## Portugal · 2 schools
 
 - **Universidade do Algarve**: [MATLAB](https://www.ualg.pt/en/software-and-applications) 🤖
-- **Universidade do Porto**: [MATLAB](https://www.up.pt/portal/en/updigital/software/community/) 🤖
+- **Universidade do Porto**: [MATLAB](https://www.up.pt/portal/en/updigital/software/community/) 🤖, [ArcGIS](https://www.up.pt/portal/en/updigital/software/licensed/) 🤖
 
-## Romania · 1 school
+## Romania · 2 schools
 
 - **Technical University of Iasi**: [MATLAB](https://dicd.tuiasi.ro/ro/) 🤖
+- **Transilvania University of Brasov**: [MATLAB](https://unitbv.ro/servicii-it.html) 🤖
 
 ## Singapore · 1 school
 
 - **Ngee Ann Polytechnic**: [Makers' Academy makerspace](https://www.np.edu.sg/student-life/the-sandbox-technology-innovation-entrepreneurship/makers-academy) 🤖
 
-## Sweden · 1 school
+## South Korea · 1 school
 
+- **Dankook University**: [MATLAB & Simulink](https://dankook.ac.kr/web/it4u/-20) 🤖
+
+## Sweden · 2 schools
+
+- **Blekinge Institute of Technology**: [MATLAB](https://www.bth.se/english/student/during-your-studies/it-tools/access-to-software) 🤖
 - **University of Gävle**: [MATLAB](https://www.hig.se/engelska/university-of-gavle/student/during-your-studies/services-and-systems/snabbguider/it-guider/free-software-for-students) 🤖, [Simulink](https://www.hig.se/engelska/university-of-gavle/student/during-your-studies/services-and-systems/snabbguider/it-guider/free-software-for-students) 🤖

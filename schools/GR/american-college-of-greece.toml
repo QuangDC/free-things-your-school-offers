@@ -23,3 +23,58 @@ limits = "Non-commercial use only; login credentials are updated every semester"
 source = "https://www.acg.edu/current-students/it-acg/it-services/student-software/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "OneDrive"
+category = "storage"
+summary = "Online file storage and sharing for work documents, with Office apps in the cloud."
+who = "Students with an acg.edu account"
+how = "Use your acg.edu college email account"
+limits = "Up to 1 TB storage; 10 GB maximum file size"
+source = "https://www.acg.edu/current-students/it-acg/it-services/student-software/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "LinkedIn Learning"
+category = "cloud"
+summary = "Online video courses on business, technology and creative skills."
+who = "Active students, faculty and staff; alumni with an invitation"
+how = "Connect via the college link linkedin.acg.edu"
+limits = "Alumni need the invitation email"
+source = "https://www.acg.edu/current-students/it-acg/linkedin-learning/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Microsoft Visio"
+category = "software"
+summary = "Diagram and flowchart software, given through the school's Azure Dev Tools licence"
+who = "Active students with an acg.edu account"
+how = "Use your acg.edu account; links and login are sent there"
+limits = "Non-commercial use only; login renewed each semester"
+source = "https://www.acg.edu/current-students/it-acg/it-services/student-software/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Microsoft Access"
+category = "software"
+summary = "Microsoft database software for building data apps"
+who = "Active students with an acg.edu account"
+how = "Use your acg.edu account; links and login are sent there"
+limits = "Non-commercial use only; login renewed each semester"
+source = "https://www.acg.edu/current-students/it-acg/it-services/student-software/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Visual Studio Enterprise"
+category = "software"
+summary = "Full Microsoft developer tool for coding projects"
+who = "Active students with an acg.edu account"
+how = "Use your acg.edu account; links and login are sent there"
+limits = "Non-commercial use only; login renewed each semester"
+source = "https://www.acg.edu/current-students/it-acg/it-services/student-software/"
+checked = 2026-12-31
+found_by = "script"

@@ -21,3 +21,34 @@ limits = "Online version."
 source = "https://www.dhbw-vs.de/en/about-us/central-departments/it-service-center/software-24610139.html"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "f4tranSkript"
+category = "software"
+summary = "Audio transcription program for student research projects, under the university licence."
+who = "Students"
+how = "Get the programs and instructions from the IT Service course on Moodle (audio transcription section)"
+limits = "10 simultaneous users; can also be used off campus via VPN"
+source = "https://www.dhbw-vs.de/en/about-us/central-departments/it-service-center/software-24610139.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "f4analyse"
+category = "software"
+summary = "Audio analysis program for student research projects, under the university licence."
+who = "Students"
+how = "Get the programs and instructions from the IT Service course on Moodle (audio transcription section)"
+limits = "10 simultaneous users; can also be used off campus via VPN"
+source = "https://www.dhbw-vs.de/en/about-us/central-departments/it-service-center/software-24610139.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "DATEV Students Online"
+category = "cloud"
+summary = "Online offer from DATEV for accounting and business software practice."
+who = "Students and lecturers of DHBW Villingen-Schwenningen"
+source = "https://www.dhbw-vs.de/en/about-us/central-departments/it-service-center/software-24610139.html"
+checked = 2026-12-31
+found_by = "script"

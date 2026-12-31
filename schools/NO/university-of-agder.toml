@@ -12,3 +12,30 @@ limits = "Sign-up needed; limited seats; Kristiansand 12 and 19 Jan, Grimstad 13
 source = "https://www.uia.no/studier/for-studenter/arrangementer/studentfrokost-krs-12-januar.html"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "AppsAnywhere"
+category = "software"
+summary = "Streams licensed school software to your PC or Mac, like a streaming service for programs."
+who = "Students"
+source = "https://www.uia.no/english/studies/for-students/uia-help/systemer-og-programvare/index.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Word, PowerPoint, Teams and OneDrive suite granted to students"
+who = "Students"
+source = "https://www.uia.no/english/studies/for-students/uia-help/systemer-og-programvare/index.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "OneDrive"
+category = "storage"
+summary = "Cloud file storage for study and work files"
+who = "Students"
+source = "https://www.uia.no/english/studies/for-students/uia-help/systemer-og-programvare/index.html"
+checked = 2026-12-31
+found_by = "script"

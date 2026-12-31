@@ -12,3 +12,13 @@ limits = "Chats are not saved and inputs are not used for training, according to
 source = "https://www.tiho-hannover.de/universitaet/verwaltung/it-service/academic-cloud"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Academic Cloud Sync"
+category = "storage"
+summary = "Cloud file storage to store, share and sync files across devices."
+who = "All students, teachers and staff at Lower Saxony universities"
+limits = "50 GB; the storage is not connected to the TiHo storage systems"
+source = "https://www.tiho-hannover.de/universitaet/verwaltung/it-service/academic-cloud"
+checked = 2026-12-31
+found_by = "script"

@@ -23,3 +23,88 @@ limits = "Campus licence"
 source = "https://www.tik.uni-stuttgart.de/en/services-a-z/software-for-students/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "ArcGIS Pro"
+category = "software"
+summary = "Desktop GIS software for working with maps and spatial data."
+who = "All students of the University of Stuttgart"
+how = "Download and installation guide is linked from the TIK software page."
+source = "https://www.tik.uni-stuttgart.de/dienste-a-z/software-und-lizenzen-fuer-studierende/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Microsoft Azure Dev Tools for Teaching"
+category = "software"
+summary = "Microsoft developer and IT tools for students in STEM subjects."
+who = "All students; Premium tools only for STEM faculties"
+how = "Obtained through the Azure Dev Tools for Teaching website."
+source = "https://www.tik.uni-stuttgart.de/dienste-a-z/software-und-lizenzen-fuer-studierende/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "SolidWorks"
+category = "software"
+summary = "CAD software for 3D mechanical design and technical drawings."
+who = "All students of the University of Stuttgart"
+how = "Follow the SolidWorks instructions with serial key on the TIK page, then download."
+limits = "Not allowed for PhD research; may be installed on any number of private computers."
+source = "https://www.tik.uni-stuttgart.de/dienste-a-z/software-und-lizenzen-fuer-studierende/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "SPSS Statistics"
+category = "software"
+summary = "Software for statistical analysis of data."
+who = "All students of the University of Stuttgart"
+how = "Read the installation and licence information on the TIK page, then download."
+limits = "Campus licence; may be used on any number of private computers."
+source = "https://www.tik.uni-stuttgart.de/dienste-a-z/software-und-lizenzen-fuer-studierende/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Creo"
+category = "software"
+summary = "Parametric 3D CAD, CAM and CAE software for design work."
+who = "Students of all faculties of the University of Stuttgart"
+how = "Download files are listed on the TIK page; read the licensing information first."
+limits = "Campus licence includes Creo for Windows only."
+source = "https://www.tik.uni-stuttgart.de/en/services-a-z/software-for-students/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "FlexPro"
+category = "software"
+summary = "Software for analysing data and making 2D and 3D graphs."
+who = "Students of the University of Stuttgart"
+how = "Register on the FlexPro website with your student email; download directly from the maker."
+limits = "Free practice (Übungs) licences only; must be obtained from the manufacturer."
+source = "https://www.tik.uni-stuttgart.de/dienste-a-z/software-und-lizenzen-fuer-studierende/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "MATLAB"
+category = "software"
+summary = "Software for maths, data analysis and graphical plots."
+who = "All students of the University of Stuttgart"
+how = "Create a MathWorks account with your student email, then install and activate with the activation key."
+limits = "Licence year runs 1 April to 31 March; reactivate with the activation key after one year."
+source = "https://www.tik.uni-stuttgart.de/en/services-a-z/software-for-students/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Simulink"
+category = "software"
+summary = "Graphical tool for designing and simulating technical systems."
+who = "All students of the University of Stuttgart"
+how = "Included in the MATLAB campus licence; see the detailed list on your MATLAB account."
+source = "https://www.tik.uni-stuttgart.de/en/services-a-z/software-for-students/"
+checked = 2026-12-31
+found_by = "script"

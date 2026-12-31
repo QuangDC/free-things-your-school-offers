@@ -3,7 +3,7 @@
 
 **Good for:** Statistics, modelling, maps, chemistry drawings, thesis data.
 
-327 offers · 158 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+376 offers · 181 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -165,24 +165,42 @@
 - **University of Western Ontario**: [MATLAB for personal computers](https://ssts.uwo.ca/students/software-for-students.html) 🤖
 - **Wilfrid Laurier University**: [Qualtrics](https://students.wlu.ca/campus-services/tech-services/software/qualtrics.html) 🤖
 
+## Chile · 1 school
+
+- **Universidad de Chile**: [MATLAB](https://vti.uchile.cl/software-y-aplicaciones/) 🤖
+
 ## China mainland · 3 schools
 
 - **Fudan University**: [SPSS](https://ecampus.fudan.edu.cn/15/67/c31356a398695/page.htm) 🤖
 - **Huazhong University of Science and Technology**: [SAS](http://ncc.hust.edu.cn/sjyyyfw/fwlb/rjzbh.htm) 🤖, [MATLAB](http://ncc.hust.edu.cn/sjyyyfw/fwlb/rjzbh.htm) 🤖
 - **Xi'an Jiaotong University**: [MATLAB](https://nic.xjtu.edu.cn/xxhjs/jcyyfw/xyzbhfwpt.htm) 🤖
 
-## Germany · 10 schools
+## Finland · 1 school
+
+- **Aalto University**: [MATLAB](https://www.aalto.fi/en/services/free-software-for-home-computers) 🤖
+
+## Germany · 16 schools
 
 - **Duale Hochschule Baden-Württemberg Heidenheim**: [MATLAB](https://www.heidenheim.dhbw.de/service-einrichtungen/it-service-center) 🤖
 - **Duale Hochschule Baden-Württemberg Villingen-Schwenningen**: [MATLAB](https://www.dhbw-vs.de/en/about-us/central-departments/it-service-center/software-24610139.html) 🤖
 - **Eberhard Karls Universität Tübingen**: [MATLAB](https://uni-tuebingen.de/einrichtungen/zentrum-fuer-datenverarbeitung/dienstleistungen/clients/software/matlab-einzelplatzlizenz/) 🤖
-- **Fachhochschule Erfurt**: [ArcGIS](https://www.fh-erfurt.de/zentrale-einrichtungen/hochschulrechenzentrum/software-fuer-studierende) 🤖
+- **Fachhochschule Erfurt**: [ArcGIS](https://www.fh-erfurt.de/zentrale-einrichtungen/hochschulrechenzentrum/software-fuer-studierende) 🤖, [MATLAB](https://www.fh-erfurt.de/zentrale-einrichtungen/hochschulrechenzentrum/software) 🤖
+- **Friedrich-Schiller-Universität Jena**: [ArcGIS Pro](https://wiki.uni-jena.de/spaces/URZ010SD/pages/22453199/Software+f%C3%BCr+Studierende+Promovenden) 🤖, [LabVIEW](https://wiki.uni-jena.de/spaces/URZ010SD/pages/22453199/Software+f%C3%BCr+Studierende+Promovenden) 🤖, [Mathematica](https://wiki.uni-jena.de/spaces/URZ010SD/pages/22453199/Software+f%C3%BCr+Studierende+Promovenden) 🤖, [MATLAB](https://wiki.uni-jena.de/spaces/URZ010SD/pages/22453199/Software+f%C3%BCr+Studierende+Promovenden) 🤖, [SPSS Amos](https://wiki.uni-jena.de/spaces/URZ010SD/pages/22453199/Software+f%C3%BCr+Studierende+Promovenden) 🤖, [SPSS Statistics](https://wiki.uni-jena.de/spaces/URZ010SD/pages/22453199/Software+f%C3%BCr+Studierende+Promovenden) 🤖, [SigmaPlot](https://wiki.uni-jena.de/spaces/URZ010SD/pages/22453199/Software+f%C3%BCr+Studierende+Promovenden) 🤖
+- **Hochschule Bremen**: [MATLAB](https://www.hs-bremen.de/studieren/im-studium/zugaenge-und-portale/) 🤖
+- **Hochschule Fulda**: [SPSS Statistics](https://www.hs-fulda.de/hochschule/zentrale-einheiten/rechenzentrum/service-desk-fuer-studierende/infos-fuer-erstis) 🤖
+- **Hochschule Osnabrück**: [MATLAB](https://www.hs-osnabrueck.de/en/servicedesk/other-it-services/) 🤖, [SPSS Statistics](https://www.hs-osnabrueck.de/en/servicedesk/other-it-services/) 🤖
+- **Hochschule Wismar**: [MATLAB](https://www.hs-wismar.de/hochschule/einrichtungen/itsmz/it-info/) 🤖
 - **RPTU Kaiserslautern-Landau**: [MATLAB](https://rz.rptu.de/dienstleistungen/software-lizenzen/matlab) 🤖
 - **Technical University of Munich**: [Campus-licensed software (Microsoft, MATLAB, anti-virus)](https://www.tum.de/en/news-and-events/all-news/press-releases/details/34279) 🤖
 - **Technische Hochschule Mittelhessen**: [SPSS](https://www.thm.de/its/it-lizenzmanagement/softwareangebot/ibm-spss.html) 🤖
+- **Technische Hochschule Ulm**: [LabVIEW](https://www.thu.de/en/studies/at-university/it-services) 🤖, [MATLAB](https://www.thu.de/en/studies/at-university/it-services) 🤖
 - **Universität Rostock**: [MATLAB](https://www.itmz.uni-rostock.de/anwendungen/software/rahmenvertraege/matlab-/-simulink/) 🤖, [SPSS](https://www.itmz.uni-rostock.de/anwendungen/software/rahmenvertraege/spss/) 🤖
-- **Universität Stuttgart**: [ChemDraw](https://www.tik.uni-stuttgart.de/dienste-a-z/software-und-lizenzen-fuer-studierende/) 🤖
+- **Universität Stuttgart**: [ChemDraw](https://www.tik.uni-stuttgart.de/dienste-a-z/software-und-lizenzen-fuer-studierende/) 🤖, [ArcGIS Pro](https://www.tik.uni-stuttgart.de/dienste-a-z/software-und-lizenzen-fuer-studierende/) 🤖, [SPSS Statistics](https://www.tik.uni-stuttgart.de/dienste-a-z/software-und-lizenzen-fuer-studierende/) 🤖, [MATLAB](https://www.tik.uni-stuttgart.de/en/services-a-z/software-for-students/) 🤖
 - **Universität Vechta**: [SPSS](https://www.uni-vechta.de/rechenzentrum/it-dienste/statistik-software-spss/) 🤖
+
+## Hong Kong · 1 school
+
+- **Hong Kong Baptist University**: [MATLAB](https://ito.hkbu.edu.hk/services/software-licensing/matlab.html) 🤖
 
 ## Ireland · 2 schools
 
@@ -191,28 +209,66 @@
 
 ## Israel · 1 school
 
-- **Tel Aviv University**: [MATLAB](https://www.tau.ac.il/students/free-digital-tools) 🤖
+- **Tel Aviv University**: [MATLAB](https://www.tau.ac.il/students/free-digital-tools) 🤖, [SAS](https://www.tau.ac.il/students/free-digital-tools) 🤖, [Maple](https://www.tau.ac.il/students/free-digital-tools) 🤖
 
-## Japan · 2 schools
+## Italy · 1 school
 
+- **University of Salerno**: [MATLAB](https://web.unisa.it/servizi-on-line/matlab-x-unisa) 🤖
+
+## Japan · 5 schools
+
+- **Kwansei Gakuin University**: [SPSS Statistics](https://ict.kwansei.ac.jp/guide/site_license/1906292/) 🤖, [SPSS Amos](https://ict.kwansei.ac.jp/guide/site_license/1906292/) 🤖, [Maple](https://ict.kwansei.ac.jp/guide/site_license/1906292/) 🤖, [MATLAB](https://ict.kwansei.ac.jp/guide/site_license/2907510/) 🤖, [Stata](https://ict.kwansei.ac.jp/guide/site_license/1906292/) 🤖
+- **Meiji University**: [MATLAB](https://www.meiji.ac.jp/isc/matlab/index.html) 🤖
 - **Niigata University**: [MATLAB](https://www.cais.niigata-u.ac.jp/service/software/matlab/) 🤖
+- **Saga University**: [JMP](https://www.cc.saga-u.ac.jp/software-download) 🤖, [MATLAB](https://www.cc.saga-u.ac.jp/software-download) 🤖
 - **The University of Tokyo**: [MATLAB campus-wide licence](https://utelecon.adm.u-tokyo.ac.jp/en/matlab/), [Stata/SE via Remote Windows Environment](https://utelecon.adm.u-tokyo.ac.jp/en/eccs/vdi-windows/) 🤖
+
+## Malaysia · 1 school
+
+- **University of Cyberjaya**: [SPSS Statistics](https://www.cyberjaya.edu.my/campus-life/library-digital-learning) 🤖
 
 ## Mexico · 2 schools
 
 - **National Autonomous University of Mexico**: [MATLAB for the UNAM community](https://www.tic.unam.mx/2019/08/26/matlab-disponible-para-comunidad-unam/), [Mathematica (Wolfram) licence](https://docencia.tic.unam.mx/wordpress/wolfram-academy/) 🤖
 - **Universidad la Concordia**: [Mathematica](https://www.universidadlaconcordia.edu.mx/laboratorios-virtuales) 🤖
 
+## Netherlands · 2 schools
+
+- **Delft University of Technology**: [MATLAB](https://www.tudelft.nl/en/student/my-study-me/study-tools/software) 🤖, [Mathematica](https://www.tudelft.nl/en/student/my-study-me/study-tools/software) 🤖, [SPSS Statistics](https://www.tudelft.nl/en/student/my-study-me/study-tools/software) 🤖, [LabVIEW](https://www.tudelft.nl/en/student/my-study-me/study-tools/software) 🤖, [Maple](https://www.tudelft.nl/en/student/my-study-me/study-tools/software) 🤖
+- **University of Twente**: [MATLAB](https://www.utwente.nl/en/service-portal/hardware-software-network/software) 🤖
+
+## Nigeria · 1 school
+
+- **University of Nigeria**: [MATLAB](https://www.unn.edu.ng/libraries/online-resources-2/) 🤖
+
+## Norway · 1 school
+
+- **NLA University College**: [SPSS Statistics](https://www.nla.no/en/for-students/it-services-and-tools/networking-and-software) 🤖
+
+## Poland · 1 school
+
+- **Physical Education Academy in Katowice**: [Statistica](https://awf.katowice.pl/uczelnia/wsparcie-it) 🤖
+
 ## Portugal · 2 schools
 
 - **Universidade do Algarve**: [MATLAB](https://www.ualg.pt/en/software-and-applications) 🤖
-- **Universidade do Porto**: [MATLAB](https://www.up.pt/portal/en/updigital/software/community/) 🤖
+- **Universidade do Porto**: [MATLAB](https://www.up.pt/portal/en/updigital/software/community/) 🤖, [ArcGIS](https://www.up.pt/portal/en/updigital/software/licensed/) 🤖, [SPSS Statistics](https://www.up.pt/portal/en/updigital/software/community/) 🤖
 
-## Romania · 1 school
+## Romania · 2 schools
 
 - **Technical University of Iasi**: [MATLAB](https://dicd.tuiasi.ro/ro/) 🤖
+- **Transilvania University of Brasov**: [MATLAB](https://unitbv.ro/servicii-it.html) 🤖
+
+## South Korea · 1 school
+
+- **Dankook University**: [MATLAB & Simulink](https://dankook.ac.kr/web/it4u/-20) 🤖
 
 ## Sweden · 2 schools
 
-- **Blekinge Institute of Technology**: [STATA](https://www.bth.se/english/student/during-your-studies/it-tools/access-to-software) 🤖
+- **Blekinge Institute of Technology**: [STATA](https://www.bth.se/english/student/during-your-studies/it-tools/access-to-software) 🤖, [MATLAB](https://www.bth.se/english/student/during-your-studies/it-tools/access-to-software) 🤖
 - **University of Gävle**: [MATLAB](https://www.hig.se/engelska/university-of-gavle/student/during-your-studies/services-and-systems/snabbguider/it-guider/free-software-for-students) 🤖
+
+## Switzerland · 2 schools
+
+- **University of Teacher Education in Special Needs (HfH)**: [SPSS Statistics](https://www.hfh.ch/studierendenportal/werkzeuge/software) 🤖
+- **Universität Luzern**: [Qualtrics](https://it-help.unilu.ch/de_DE/software-catalog) 🤖

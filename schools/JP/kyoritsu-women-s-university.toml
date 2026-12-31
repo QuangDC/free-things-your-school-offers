@@ -23,3 +23,21 @@ limits = "Other documents such as certificates cost money."
 source = "http://www.kyoritsu-wu.ac.jp/career/message/students/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Google Workspace for Education"
+category = "cloud"
+summary = "School-provided Google suite used for class materials and assignment submission."
+who = "Students (used for classes and assignment submission)"
+source = "http://www.kyoritsu-wu.ac.jp/about/effort/it-support.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "cloud"
+summary = "Microsoft 365 suite provided to students by the university IT centre."
+who = "Students (provided by the IT centre)"
+source = "http://www.kyoritsu-wu.ac.jp/about/effort/it-support.html"
+checked = 2026-12-31
+found_by = "script"

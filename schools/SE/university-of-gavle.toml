@@ -53,3 +53,24 @@ limits = "Licence agreement applies"
 source = "https://www.hig.se/engelska/university-of-gavle/student/during-your-studies/services-and-systems/snabbguider/it-guider/free-software-for-students"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Microsoft Copilot Chat"
+category = "ai"
+summary = "AI chat assistant for questions, ideas, text editing and simple AI agents"
+who = "Students at the University of Gävle"
+how = "Sign in with your HiG student account"
+limits = "AI can give wrong or incomplete answers; follow your course rules on AI use"
+source = "https://www.hig.se/engelska/university-of-gavle/student/during-your-studies/services-and-systems/snabbguider/it-guider/free-software-for-students"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Sunet Survey"
+category = "cloud"
+summary = "Web tool to create online or paper surveys for essays and other work"
+who = "Students at the University of Gävle"
+how = "Log in to Sunet Survey with your university account"
+source = "https://www.hig.se/engelska/university-of-gavle/student/during-your-studies/services-and-systems/snabbguider/it-guider/free-software-for-students"
+checked = 2026-12-31
+found_by = "script"

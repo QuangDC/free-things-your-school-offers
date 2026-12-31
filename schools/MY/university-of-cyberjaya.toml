@@ -22,3 +22,14 @@ how = "Contact the counselling service listed on the students page."
 source = "https://www.cyberjaya.edu.my/students"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "SPSS Statistics"
+category = "software"
+summary = "Statistical analysis software for research and coursework."
+who = "Students (request via IT service desk)"
+how = "Request access through the IT service desk (Jira)"
+limits = "Access by request; no price stated"
+source = "https://www.cyberjaya.edu.my/campus-life/library-digital-learning"
+checked = 2026-12-31
+found_by = "script"

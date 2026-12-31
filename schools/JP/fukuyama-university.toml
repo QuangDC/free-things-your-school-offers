@@ -11,3 +11,13 @@ how = "See the school bus timetable linked from the page."
 source = "https://www.fukuyama-u.ac.jp/campuslife/student-affairs/attending-school/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "cloud"
+summary = "Office 365 and other ICT services that students can use, with help from the ICT service centre."
+who = "Students"
+how = "Ask the ICT Service Center (共同利用センター) for help with these services."
+source = "https://www.fukuyama-u.ac.jp/campuslife/campus/"
+checked = 2026-12-31
+found_by = "script"

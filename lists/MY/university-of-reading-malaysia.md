@@ -1,18 +1,19 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # University of Reading Malaysia
 
-**3 offers** · [School website](https://www.reading.edu.my/) · [All schools in Malaysia](../MY.md) · [Edit this school](../../schools/MY/university-of-reading-malaysia.toml)
+**4 offers** · [School website](https://www.reading.edu.my/) · [All schools in Malaysia](../MY.md) · [Edit this school](../../schools/MY/university-of-reading-malaysia.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 1
+## Software and subscriptions · 2
 
-[OneDrive for Business](https://www.reading.edu.my/student-life/student-resources/it-services)
+[Microsoft 365](https://www.reading.edu.my/student-life/student-resources/it-services), [OneDrive for Business](https://www.reading.edu.my/student-life/student-resources/it-services)
 
 Details for each one are under its field below.
 
-## Papers, notes and storage · 1
+## Papers, notes and storage · 2
 
+- **[Microsoft 365](https://www.reading.edu.my/student-life/student-resources/it-services)**: Office apps (Word, Excel, PowerPoint, OneNote) and online Office 365 services for students. Available throughout the period of study. Log in at office.com or outlook.com with your university student email. *For: All current students.* Checked 2026-12-31 ✅ 🤖
 - **[OneDrive for Business](https://www.reading.edu.my/student-life/student-resources/it-services)**: Free Microsoft cloud storage to store and share your files, on campus or at home. Log in at office.com with your student username. *For: All current students.* Checked 2026-12-31 ✅ 🤖
 
 ## Printing · 1

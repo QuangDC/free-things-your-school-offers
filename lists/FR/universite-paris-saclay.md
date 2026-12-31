@@ -1,9 +1,20 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Université Paris-Saclay
 
-**2 offers** · [School website](https://www.universite-paris-saclay.fr/) · [All schools in France](../FR.md) · [Edit this school](../../schools/FR/universite-paris-saclay.toml)
+**4 offers** · [School website](https://www.universite-paris-saclay.fr/) · [All schools in France](../FR.md) · [Edit this school](../../schools/FR/universite-paris-saclay.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
+
+## Software and subscriptions · 2
+
+[Microsoft 365](https://www.universite-paris-saclay.fr/vie-de-campus/services-numeriques), [OneDrive](https://www.universite-paris-saclay.fr/vie-de-campus/services-numeriques)
+
+Details for each one are under its field below.
+
+## Papers, notes and storage · 2
+
+- **[Microsoft 365](https://www.universite-paris-saclay.fr/vie-de-campus/services-numeriques)**: Office apps (Word, Excel, PowerPoint, OneNote), Teams and OneDrive, free for students. Up to 5 personal computers, tablets or phones; the university does not back up cloud data. Sign in at portal.office.com with your university email and usual password. *For: Students (offer active while enrolled).* Checked 2026-12-31 ✅ 🤖
+- **[OneDrive](https://www.universite-paris-saclay.fr/vie-de-campus/services-numeriques)**: Online file storage and sharing, included in the free Microsoft 365 offer. The university does not back up data stored in Office 365 cloud spaces. Sign in at portal.office.com with your university email and usual password. *For: Students (offer active while enrolled).* Checked 2026-12-31 ❔ 🤖
 
 ## Printing · 1
 

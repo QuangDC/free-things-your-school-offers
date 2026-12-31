@@ -12,3 +12,14 @@ limits = "Desktop installation only, without cloud services; up to five devices;
 source = "https://itsz.htwk-leipzig.de/dienste/software/microsoft-office-365-fuer-studierende"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Sophos Home Premium"
+category = "software"
+summary = "Antivirus software for private computers and devices."
+who = "Students and staff, on private devices"
+how = "Register on the Sophos site with your HTWK email, get a code, then download and install"
+limits = "Private devices only"
+source = "https://itsz.htwk-leipzig.de/dienste/software/antiviren-software"
+checked = 2026-12-31
+found_by = "script"

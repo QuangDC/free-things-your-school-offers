@@ -707,6 +707,23 @@
     "groups": [
      "health"
     ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "cloud",
+    "summary": "Office 365 web access (webmail) for students with the school login.",
+    "who": "Students of HWG Wien",
+    "how": "Sign in with the Microsoft button and your school email address",
+    "source": "https://www.fh-vie.ac.at/de/seite/fuerstudierende",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
    }
   ]
  },
@@ -764,6 +781,22 @@
     },
     "groups": [
      "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Unipark-Questback",
+    "category": "software",
+    "summary": "Online survey software for student and staff research and course surveys.",
+    "who": "Students and staff",
+    "source": "https://www.imc.ac.at/datenschutzerklaerung/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
     ]
    }
   ]
@@ -4908,6 +4941,23 @@
      "office-notes-storage",
      "help-with-classes"
     ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "cloud",
+    "summary": "Student email and calendar via Microsoft Outlook web app.",
+    "who": "Every UniSC student",
+    "how": "Log in with full UniSC email address and current password",
+    "source": "https://www.unisc.edu.au/study/student-support/technology-and-it-support/unisc-email",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
    }
   ]
  },
@@ -6478,6 +6528,24 @@
     "who": "Students (undergraduate and postgraduate) enrolled and active in SIGA",
     "how": "Log in at office.udesc.br with your institutional account and click Install Office.",
     "limits": "Up to 5 personal computers (Windows or Mac); licence lasts only while you are enrolled.",
+    "source": "https://www.udesc.br/sistemas/office365",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "OneDrive",
+    "category": "storage",
+    "summary": "Cloud file storage in the free Office 365 package; students get 5 GB.",
+    "who": "Students and other university members (5 GB each for students)",
+    "how": "Access the Office 365 package at office.udesc.br.",
+    "limits": "Students get 5 GB; staff get 25 GB.",
     "source": "https://www.udesc.br/sistemas/office365",
     "checked": "2026-12-31",
     "found_by": "script",
@@ -10503,6 +10571,80 @@
     "groups": [
      "office-notes-storage"
     ]
+   },
+   {
+    "name": "Zoom",
+    "category": "cloud",
+    "summary": "Video meeting and online teaching tool.",
+    "who": "Members of the University of Lucerne",
+    "how": "Log in at unilu.zoom.us with your SWITCH edu-ID; the account is created automatically.",
+    "limits": "Only for University of Lucerne purposes; no commercial use.",
+    "source": "https://it-help.unilu.ch/de_DE/software-catalog",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
+   },
+   {
+    "name": "Qualtrics",
+    "category": "cloud",
+    "summary": "Online survey and experience management platform.",
+    "who": "All students, lecturers and staff",
+    "how": "Log in with your SWITCH edu-ID; the account is created automatically.",
+    "limits": "Only for teaching, research and university-related surveys; no commercial use.",
+    "source": "https://it-help.unilu.ch/de_DE/software-catalog",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "science-maths-data",
+     "business"
+    ]
+   },
+   {
+    "name": "SWITCHfilesender",
+    "category": "storage",
+    "summary": "Web service for sending large files up to 50 GB.",
+    "who": "University members with AAI or voucher login",
+    "how": "Open SWITCHfilesender in your browser, log in, upload the file and enter the recipient email.",
+    "limits": "Files up to 50 GB.",
+    "source": "https://it-help.unilu.ch/de_DE/software-catalog",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Microsoft 365 Copilot Chat",
+    "category": "ai",
+    "summary": "Microsoft AI chat assistant based on GPT-4o for questions and text.",
+    "who": "Staff and students",
+    "how": "Sign in at copilot.cloud.microsoft with your university M365 account.",
+    "limits": "Agents are not allowed (they cost money); no confidential or personal data in prompts.",
+    "source": "https://it-help.unilu.ch/de_DE/microsoft-365-copilot-chat/info-microsoft-365-copilot-chat",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage",
+     "ai-tools"
+    ]
    }
   ]
  },
@@ -10571,6 +10713,60 @@
     },
     "groups": [
      "other"
+    ]
+   },
+   {
+    "name": "f4 transcription software (Transkriptionssoftware)",
+    "category": "software",
+    "summary": "Transcription software that turns audio and video recordings into written text.",
+    "who": "HfH students",
+    "how": "Order a free licence key by email from the IT service desk, then download the software.",
+    "limits": "HfH gives no support for F4/F5; manuals are in the free Praxisbuch.",
+    "source": "https://www.hfh.ch/studierendenportal/werkzeuge/software",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
+   },
+   {
+    "name": "LimeSurvey",
+    "category": "cloud",
+    "summary": "Open-source online survey tool for self-evaluations, research surveys and thesis surveys.",
+    "who": "HfH students and staff",
+    "how": "Log in with your Switch edu-ID.",
+    "limits": "Only for the listed uses; thesis surveys need a request from the mentor.",
+    "source": "https://www.hfh.ch/studierendenportal/werkzeuge/software",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
+   },
+   {
+    "name": "SPSS Statistics",
+    "category": "software",
+    "summary": "Statistics analysis software; IT services installs it on your device.",
+    "who": "HfH students (page is for students)",
+    "how": "Bring your device to IT-Services office 101a for installation",
+    "limits": "Installation in person; versions 29, 30 and 31 listed",
+    "source": "https://www.hfh.ch/studierendenportal/werkzeuge/software",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "science-maths-data"
     ]
    }
   ]
@@ -10647,6 +10843,59 @@
     },
     "groups": [
      "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Zoom",
+    "category": "cloud",
+    "summary": "Video meetings; the university provides Zoom Pro accounts to its community.",
+    "who": "All members of the university community",
+    "how": "Log in with your UChile account at zoom.uchile.cl",
+    "limits": "Up to 300 participants per meeting; Zoom Webinars up to 5,000 on request by email",
+    "source": "https://vti.uchile.cl/software-y-aplicaciones/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
+   },
+   {
+    "name": "MATLAB",
+    "category": "software",
+    "summary": "Programming and numeric computing platform for data analysis, algorithms and models.",
+    "who": "Students, academics and staff with a @uchile.cl or @ug.uchile.cl email",
+    "how": "Sign in to the MathWorks portal for Universidad de Chile with your uchile email",
+    "source": "https://vti.uchile.cl/software-y-aplicaciones/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "Google Workspace for Education",
+    "category": "cloud",
+    "summary": "Email, Drive, Docs, Meet and Calendar tools provided by the university.",
+    "who": "Students with a Cuenta UChile",
+    "how": "Log in with your Cuenta Uchile",
+    "source": "https://vti.uchile.cl/software-y-aplicaciones/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
     ]
    }
   ]
@@ -11262,6 +11511,24 @@
     "groups": [
      "other"
     ]
+   },
+   {
+    "name": "Foxit PDF Editor",
+    "category": "software",
+    "summary": "Advanced PDF editor for creating, converting, editing, OCR and printing PDF files.",
+    "who": "All students and teachers of Northeastern University",
+    "how": "Download the education version from Foxit's site, then activate with the university CARSI login.",
+    "limits": "Activation needed on first use; CARSI login works on Windows only; Mac version needs the January release.",
+    "source": "http://software.neu.edu.cn/2020/1202/c8248a200780/page.htm",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
    }
   ]
  },
@@ -11739,6 +12006,38 @@
     "groups": [
      "office-notes-storage"
     ]
+   },
+   {
+    "name": "Azure Dev Tools for Teaching",
+    "category": "software",
+    "summary": "Microsoft developer tools and software licences that the university gives its students access to.",
+    "who": "Students",
+    "source": "https://ufidelitas.ac.cr/carrera/ingenieria-desarrollo-software/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "computing"
+    ]
+   },
+   {
+    "name": "OneDrive",
+    "category": "storage",
+    "summary": "Cloud file storage that the school gives students with its free Office licences.",
+    "who": "Students",
+    "source": "https://ufidelitas.ac.cr/carrera/ingenieria-desarrollo-software/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
    }
   ]
  },
@@ -11991,6 +12290,23 @@
     "groups": [
      "health"
     ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Office apps and email suite linked from the student page",
+    "who": "Current students",
+    "how": "Link on the For current students page",
+    "source": "https://www.aauni.edu/for-current-students/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
    }
   ]
  },
@@ -12056,6 +12372,24 @@
     "found_by": "script",
     "link": {
      "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
+   },
+   {
+    "name": "ESET Endpoint Security",
+    "category": "software",
+    "summary": "Antivirus program for computer security, covered by a CTU volume licence.",
+    "who": "Students, Employees",
+    "how": "Installed by the local computer administrator under the component policy",
+    "limits": "Only on CTU work equipment; licences cannot be used on private devices",
+    "source": "https://ist.cvut.cz/en/our-services/antivirus-software/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
      "day": "2026-12-31"
     },
     "groups": [
@@ -12242,6 +12576,58 @@
     "groups": [
      "office-notes-storage"
     ]
+   },
+   {
+    "name": "f4tranSkript",
+    "category": "software",
+    "summary": "Audio transcription program for student research projects, under the university licence.",
+    "who": "Students",
+    "how": "Get the programs and instructions from the IT Service course on Moodle (audio transcription section)",
+    "limits": "10 simultaneous users; can also be used off campus via VPN",
+    "source": "https://www.dhbw-vs.de/en/about-us/central-departments/it-service-center/software-24610139.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
+   },
+   {
+    "name": "f4analyse",
+    "category": "software",
+    "summary": "Audio analysis program for student research projects, under the university licence.",
+    "who": "Students",
+    "how": "Get the programs and instructions from the IT Service course on Moodle (audio transcription section)",
+    "limits": "10 simultaneous users; can also be used off campus via VPN",
+    "source": "https://www.dhbw-vs.de/en/about-us/central-departments/it-service-center/software-24610139.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
+   },
+   {
+    "name": "DATEV Students Online",
+    "category": "cloud",
+    "summary": "Online offer from DATEV for accounting and business software practice.",
+    "who": "Students and lecturers of DHBW Villingen-Schwenningen",
+    "source": "https://www.dhbw-vs.de/en/about-us/central-departments/it-service-center/software-24610139.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
    }
   ]
  },
@@ -12303,6 +12689,24 @@
     },
     "groups": [
      "laptops-equipment"
+    ]
+   },
+   {
+    "name": "OneDrive",
+    "category": "storage",
+    "summary": "Online file storage and sharing, included in the free Office 365 Plus package for students.",
+    "who": "Students of the University of Tübingen",
+    "how": "Register and log in via bildung365.de (Shibboleth), then activate OneDrive under 'Onlinedienste Aktivieren' in the portal.",
+    "limits": "Only 5 to max 50 GB storage, because of a Microsoft restriction.",
+    "source": "https://uni-tuebingen.de/einrichtungen/zentrum-fuer-datenverarbeitung/dienstleistungen/clients/software/microsoft-office-365-plus/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
     ]
    }
   ]
@@ -12369,6 +12773,23 @@
     "found_by": "script",
     "link": {
      "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
+   },
+   {
+    "name": "Zoom X",
+    "category": "cloud",
+    "summary": "Video conferencing system; the IT centre provides a full licence to university members.",
+    "who": "Members of the university (Angehörige)",
+    "how": "Log in at the Zoom X portal of the EvH with your EvH user ID",
+    "source": "https://www.evh-bochum.de/hochschulrechenzentrum.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
      "day": "2026-12-31"
     },
     "groups": [
@@ -12505,6 +12926,22 @@
      "getting-around",
      "fun-culture"
     ]
+   },
+   {
+    "name": "Adobe Creative Cloud",
+    "category": "software",
+    "summary": "Adobe creative apps for students in the media area.",
+    "who": "Students in the media area (Medienbereich)",
+    "source": "https://www.fh-mittelstand.de/dein-studium/faq/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "design-media"
+    ]
    }
   ]
  },
@@ -12612,6 +13049,61 @@
     "groups": [
      "job-hunting"
     ]
+   },
+   {
+    "name": "MATLAB",
+    "category": "software",
+    "summary": "Numerical computing and programming environment with all toolboxes, for teaching and research.",
+    "who": "Students and staff",
+    "how": "Install on private devices under the licence terms (home use right)",
+    "limits": "Teaching and non-commercial research only",
+    "source": "https://www.fh-erfurt.de/zentrale-einrichtungen/hochschulrechenzentrum/software",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "Azure Dev Tools for Teaching",
+    "category": "software",
+    "summary": "Microsoft developer and teaching tools, licensed for students to use on their own devices.",
+    "who": "Students and staff",
+    "how": "Use on private devices under the licence terms",
+    "limits": "Only for preparing and following up teaching; other use is not allowed",
+    "source": "https://www.fh-erfurt.de/zentrale-einrichtungen/hochschulrechenzentrum/software",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "computing"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Latest Office desktop apps (Word, Excel, PowerPoint and more), installable on several devices.",
+    "who": "Students and staff",
+    "how": "Download the latest version locally from the university offer",
+    "limits": "Only during the term of the state contract",
+    "source": "https://www.fh-erfurt.de/zentrale-einrichtungen/hochschulrechenzentrum/software",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
    }
   ]
  },
@@ -12655,6 +13147,215 @@
     },
     "groups": [
      "office-notes-storage"
+    ]
+   },
+   {
+    "name": "ArcGIS Pro",
+    "category": "software",
+    "summary": "GIS software for making maps, managing geodata and spatial analysis.",
+    "who": "Enrolled students and PhD students (URZ order)",
+    "how": "Order through the URZ application form (Zum Antrag)",
+    "limits": "Named User licence; ordered via URZ",
+    "source": "https://wiki.uni-jena.de/spaces/URZ010SD/pages/22453199/Software+f%C3%BCr+Studierende+Promovenden",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "Citavi",
+    "category": "software",
+    "summary": "Reference manager for literature and knowledge organisation.",
+    "who": "Enrolled students and PhD students (URZ wiki)",
+    "how": "Citavi install guide and FAQ on the URZ wiki",
+    "source": "https://wiki.uni-jena.de/spaces/URZ010SD/pages/22453199/Software+f%C3%BCr+Studierende+Promovenden",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
+   },
+   {
+    "name": "EndNote",
+    "category": "software",
+    "summary": "Reference and citation manager for research writing.",
+    "who": "Enrolled students and PhD students (URZ wiki)",
+    "how": "Download link on the URZ wiki; university network or VPN needed",
+    "limits": "Needs university network or VPN",
+    "source": "https://wiki.uni-jena.de/spaces/URZ010SD/pages/22453199/Software+f%C3%BCr+Studierende+Promovenden",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "writing-languages-humanities"
+    ]
+   },
+   {
+    "name": "LabVIEW",
+    "category": "software",
+    "summary": "Graphical programming for measurement, control and data acquisition.",
+    "who": "Enrolled students and PhD students (URZ table)",
+    "how": "Request via the URZ software list",
+    "source": "https://wiki.uni-jena.de/spaces/URZ010SD/pages/22453199/Software+f%C3%BCr+Studierende+Promovenden",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "Mathematica",
+    "category": "software",
+    "summary": "Software for complex maths, statistics and science simulations.",
+    "who": "Enrolled students and PhD students (URZ table)",
+    "how": "Request via the URZ software list",
+    "source": "https://wiki.uni-jena.de/spaces/URZ010SD/pages/22453199/Software+f%C3%BCr+Studierende+Promovenden",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "MATLAB",
+    "category": "software",
+    "summary": "Numerical computing for simulation, data analysis and evaluation.",
+    "who": "Enrolled students and PhD students (URZ table)",
+    "how": "Request via the URZ software list",
+    "source": "https://wiki.uni-jena.de/spaces/URZ010SD/pages/22453199/Software+f%C3%BCr+Studierende+Promovenden",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "SOLIDWORKS",
+    "category": "software",
+    "summary": "CAD software for parametric 3D models and technical drawings.",
+    "who": "Enrolled students and PhD students (URZ table)",
+    "how": "Request via the URZ software list",
+    "source": "https://wiki.uni-jena.de/spaces/URZ010SD/pages/22453199/Software+f%C3%BCr+Studierende+Promovenden",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "engineering-architecture"
+    ]
+   },
+   {
+    "name": "SPSS Amos",
+    "category": "software",
+    "summary": "Add-on for structural equation modelling in SPSS.",
+    "who": "Enrolled students and PhD students (URZ table)",
+    "how": "Request via the URZ software list",
+    "source": "https://wiki.uni-jena.de/spaces/URZ010SD/pages/22453199/Software+f%C3%BCr+Studierende+Promovenden",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "SPSS Statistics",
+    "category": "software",
+    "summary": "Modular package for statistical analysis of data.",
+    "who": "Enrolled students and PhD students (URZ table)",
+    "how": "Request via the URZ software list",
+    "source": "https://wiki.uni-jena.de/spaces/URZ010SD/pages/22453199/Software+f%C3%BCr+Studierende+Promovenden",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "SigmaPlot",
+    "category": "software",
+    "summary": "Graphing and data analysis software for research publications.",
+    "who": "Enrolled students and PhD students (URZ table)",
+    "how": "Request via the URZ software list",
+    "source": "https://wiki.uni-jena.de/spaces/URZ010SD/pages/22453199/Software+f%C3%BCr+Studierende+Promovenden",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "Sketch Engine",
+    "category": "cloud",
+    "summary": "Corpus and text analysis platform for linguistic research.",
+    "who": "Enrolled students and PhD students (institutional login)",
+    "how": "Use the manufacturer link and your university's institutional login",
+    "source": "https://wiki.uni-jena.de/spaces/URZ010SD/pages/22453199/Software+f%C3%BCr+Studierende+Promovenden",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
+   },
+   {
+    "name": "OriginPro",
+    "category": "software",
+    "summary": "Software for data analysis and visualisation.",
+    "who": "Enrolled students and PhD students (URZ table)",
+    "how": "Request via the URZ software list",
+    "source": "https://wiki.uni-jena.de/spaces/URZ010SD/pages/22453199/Software+f%C3%BCr+Studierende+Promovenden",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
     ]
    }
   ]
@@ -12804,6 +13505,41 @@
     "groups": [
      "job-hunting"
     ]
+   },
+   {
+    "name": "Zoom",
+    "category": "cloud",
+    "summary": "Full-featured Zoom video conferencing for group work and student exchange, via the university licence.",
+    "who": "Students and HSB members with an HSB account",
+    "how": "Log in with your HSB account",
+    "source": "https://www.hs-bremen.de/studieren/im-studium/zugaenge-und-portale/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
+   },
+   {
+    "name": "MATLAB",
+    "category": "software",
+    "summary": "MATLAB and Simulink for engineering analysis, design, modelling, simulation and testing, plus finance maths.",
+    "who": "Members of Hochschule Bremen (university-wide licence)",
+    "how": "Activate the licence and download the software via the link on the page",
+    "source": "https://www.hs-bremen.de/studieren/im-studium/zugaenge-und-portale/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data"
+    ]
    }
   ]
  },
@@ -12880,6 +13616,58 @@
     },
     "groups": [
      "help-with-classes"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft Office 365 apps, registered with the university email.",
+    "who": "Students with a university email address",
+    "how": "Register with the university email address at Microsoft.",
+    "limits": "Up to 5 devices.",
+    "source": "https://www.hs-fulda.de/hochschule/zentrale-einheiten/rechenzentrum/service-desk-fuer-studierende/infos-fuer-erstis",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Sophos Home Commercial Edition",
+    "category": "software",
+    "summary": "Antivirus protection for personal devices.",
+    "who": "All students",
+    "limits": "Provided under the Hessian state Sophos licence.",
+    "source": "https://www.hs-fulda.de/hochschule/zentrale-einheiten/rechenzentrum/service-desk-fuer-studierende/infos-fuer-erstis",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
+   },
+   {
+    "name": "SPSS Statistics",
+    "category": "software",
+    "summary": "Statistical analysis and survey software.",
+    "who": "Students (campus licence)",
+    "how": "Offered by the computing centre (Rechenzentrum) for use.",
+    "source": "https://www.hs-fulda.de/hochschule/zentrale-einheiten/rechenzentrum/service-desk-fuer-studierende/infos-fuer-erstis",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "science-maths-data"
     ]
    }
   ]
@@ -13192,6 +13980,137 @@
     "groups": [
      "other"
     ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft Office apps and cloud services for study work.",
+    "who": "Students",
+    "source": "https://www.hs-osnabrueck.de/en/servicedesk/other-it-services/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Microsoft Azure Dev Tools for Teaching",
+    "category": "software",
+    "summary": "Microsoft developer tools and cloud access for learning and teaching.",
+    "who": "Students",
+    "source": "https://www.hs-osnabrueck.de/en/servicedesk/other-it-services/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "computing",
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Adobe Creative Cloud",
+    "category": "software",
+    "summary": "Creative apps for design, photo and video editing.",
+    "who": "Students",
+    "source": "https://www.hs-osnabrueck.de/en/servicedesk/other-it-services/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "design-media"
+    ]
+   },
+   {
+    "name": "MATLAB",
+    "category": "software",
+    "summary": "Software for maths, programming and data analysis.",
+    "who": "Students",
+    "source": "https://www.hs-osnabrueck.de/en/servicedesk/other-it-services/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "SPSS Statistics",
+    "category": "software",
+    "summary": "Statistics software for analysing data.",
+    "who": "Students",
+    "source": "https://www.hs-osnabrueck.de/en/servicedesk/other-it-services/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "Academic Cloud",
+    "category": "cloud",
+    "summary": "Cloud service offered by the university for students.",
+    "who": "Students",
+    "source": "https://www.hs-osnabrueck.de/en/servicedesk/other-it-services/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
+   },
+   {
+    "name": "Zoom",
+    "category": "cloud",
+    "summary": "Video meeting software with a licence offered to students.",
+    "who": "Students",
+    "source": "https://www.hs-osnabrueck.de/en/servicedesk/other-it-services/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
+   },
+   {
+    "name": "Virtual desktops",
+    "category": "software",
+    "summary": "Faculty software reached remotely through the faculty's virtual desktops.",
+    "who": "Students",
+    "how": "Through your faculty's virtual desktops",
+    "source": "https://www.hs-osnabrueck.de/en/servicedesk/other-it-services/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "computing"
+    ]
    }
   ]
  },
@@ -13331,6 +14250,93 @@
      "computing",
      "office-notes-storage"
     ]
+   },
+   {
+    "name": "MATLAB",
+    "category": "software",
+    "summary": "Mathematics and engineering software, available as floating licences.",
+    "who": "Students and staff of the Faculty of Engineering",
+    "limits": "Floating licences, for the engineering faculty",
+    "source": "https://www.hs-wismar.de/hochschule/einrichtungen/itsmz/it-info/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "VMware Horizon",
+    "category": "cloud",
+    "summary": "Remote Windows 10 desktops with the licensed software for the course.",
+    "who": "Students of IT-Forensik, IT-Sicherheit und Forensik and Wirtschaftsingenieurwesen",
+    "how": "Use the virtual computers on the VMware Horizon platform",
+    "limits": "Only for the listed degree programmes",
+    "source": "https://www.hs-wismar.de/hochschule/einrichtungen/itsmz/it-info/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "computing"
+    ]
+   },
+   {
+    "name": "CampusCloud",
+    "category": "storage",
+    "summary": "Network drive H: for personal files, stored on university servers.",
+    "who": "Students and staff of the Faculty of Economics",
+    "how": "Automatic after logging in on a Windows computer",
+    "limits": "Daily backup",
+    "source": "https://www.hs-wismar.de/hochschule/einrichtungen/itsmz/it-info/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft Office desktop apps (Word, Excel, PowerPoint) under the campus contract.",
+    "who": "Students of Hochschule Wismar",
+    "limits": "Can be installed on up to 5 devices",
+    "source": "https://www.hs-wismar.de/hochschule/einrichtungen/itsmz/it-info/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "KI-Chat (open source)",
+    "category": "ai",
+    "summary": "Privacy-friendly open source chat program that works with several AI language models.",
+    "who": "All university members (Hochschulangehörige), including students",
+    "source": "https://www.hs-wismar.de/hochschule/einrichtungen/itsmz/it-info/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "ai-tools"
+    ]
    }
   ]
  },
@@ -13381,6 +14387,24 @@
     },
     "groups": [
      "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Sophos Home Premium",
+    "category": "software",
+    "summary": "Antivirus software for private computers and devices.",
+    "who": "Students and staff, on private devices",
+    "how": "Register on the Sophos site with your HTWK email, get a code, then download and install",
+    "limits": "Private devices only",
+    "source": "https://itsz.htwk-leipzig.de/dienste/software/antiviren-software",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
     ]
    }
   ]
@@ -13433,6 +14457,58 @@
     "groups": [
      "office-notes-storage"
     ]
+   },
+   {
+    "name": "Citavi",
+    "category": "software",
+    "summary": "Reference manager for literature, citations and bibliographies.",
+    "who": "All students and staff of JLU Gießen",
+    "how": "Create a Citavi account with your university email at citavi.com/uni-giessen.",
+    "limits": "Rental licence running to end of each calendar year; Windows only.",
+    "source": "https://www.uni-giessen.de/de/fbz/svc/hrz/svc/services/softwarelizenzen/citavi",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
+   },
+   {
+    "name": "next.hessenbox",
+    "category": "storage",
+    "summary": "University cloud storage for files.",
+    "who": "Students of JLU Gießen",
+    "limits": "30 GB storage for students.",
+    "source": "https://www.uni-giessen.de/de/fbz/svc/hrz/svc/services/softwarelizenzen/microsoft/ms365stud",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "OneDrive",
+    "category": "storage",
+    "summary": "Microsoft online file storage included in the student Office 365 subscription.",
+    "who": "Students of JLU Gießen",
+    "how": "Included in the free Office 365 subscription; set up via the Microsoft portal",
+    "source": "https://www.uni-giessen.de/de/fbz/svc/hrz/svc/services/softwarelizenzen/microsoft/ms365stud",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
    }
   ]
  },
@@ -13466,6 +14542,24 @@
     "summary": "Reference and literature management tool that also helps plan and organise a scientific thesis.",
     "who": "All students of KH Freiburg",
     "how": "Available through the university IT department",
+    "source": "https://www.kh-freiburg.de/de/hochschule/it-abteilung",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
+   },
+   {
+    "name": "think-cell",
+    "category": "software",
+    "summary": "Add-in for PowerPoint that makes charts such as waterfall and Gantt diagrams, free for teaching and research.",
+    "who": "Universities and nonprofits; KH students through the university's licence",
+    "how": "Through the university's Academic/Nonprofit Partners Program (see the think-cell website).",
+    "limits": "Non-commercial research and teaching only; publications made with it must be marked.",
     "source": "https://www.kh-freiburg.de/de/hochschule/it-abteilung",
     "checked": "2026-12-31",
     "found_by": "script",
@@ -13629,6 +14723,41 @@
     "groups": [
      "engineering-architecture",
      "science-maths-data"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Office apps (Word, Excel, PowerPoint, Outlook) and cloud services such as Teams under the university licence.",
+    "who": "Students and staff of RPTU",
+    "how": "Create the account in the RHRZ ServicePortal under Microsoft 365 Apps or Microsoft 365 Cloud.",
+    "source": "https://rz.rptu.de/dienstleistungen/software-lizenzen/microsoft",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "OneDrive",
+    "category": "storage",
+    "summary": "Cloud file storage in Microsoft 365 Cloud, used with the school account.",
+    "who": "Staff, teachers and students (Microsoft 365 Cloud account)",
+    "how": "Create a Microsoft 365 Cloud account in the RHRZ ServicePortal",
+    "limits": "Not usable with the pseudonymised Microsoft 365 Apps account",
+    "source": "https://rz.rptu.de/dienstleistungen/software-lizenzen/microsoft",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
     ]
    }
   ]
@@ -13830,6 +14959,59 @@
     "groups": [
      "science-maths-data"
     ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Office apps such as Word and Excel, installable on private devices.",
+    "who": "Members of THM, students included",
+    "how": "Log in with your THM user ID, see the THM instructions",
+    "limits": "Study or work use only; ends when you leave THM",
+    "source": "https://www.thm.de/its/it-lizenzmanagement/softwareangebot/microsoft-365.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "OneDrive",
+    "category": "storage",
+    "summary": "Personal cloud storage for study and work files.",
+    "who": "Members of THM, students included",
+    "how": "Use your THM Microsoft 365 account",
+    "limits": "Small fixed quota per person; only for study or work use",
+    "source": "https://www.thm.de/its/it-lizenzmanagement/softwareangebot/microsoft-365/faq-zu-ms-365.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "next.Hessenbox",
+    "category": "storage",
+    "summary": "University file storage service for study and work data.",
+    "who": "Members of THM, students included",
+    "limits": "Only for study or work use",
+    "source": "https://www.thm.de/its/it-lizenzmanagement/softwareangebot/microsoft-365/faq-zu-ms-365.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
    }
   ]
  },
@@ -13872,6 +15054,61 @@
     },
     "groups": [
      "help-with-classes"
+    ]
+   },
+   {
+    "name": "LabVIEW",
+    "category": "software",
+    "summary": "National Instruments LabVIEW student version, installed on the student's own computer under the school licence.",
+    "who": "Students",
+    "how": "Set up a National Instruments user profile; get the Student Option serial number from department sysadmins.",
+    "source": "https://www.thu.de/en/studies/at-university/it-services",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "MATLAB",
+    "category": "software",
+    "summary": "MATLAB and Simulink with toolboxes under the university campus licence, for personal computers.",
+    "who": "Students, professors and staff",
+    "how": "Activate via the Ulm University MATLAB portal with a university account and a MathWorks account.",
+    "limits": "Non-commercial use only; no commercial use or paid contract research.",
+    "source": "https://www.thu.de/en/studies/at-university/it-services",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "Simulink",
+    "category": "software",
+    "summary": "Model and simulate dynamic systems; included in the MATLAB campus license.",
+    "who": "All students, professors and staff",
+    "how": "Download through the MATLAB Portal of Ulm University of Applied Sciences",
+    "limits": "Study use only; commercial use and paid contract research not permitted",
+    "source": "https://www.thu.de/en/studies/at-university/it-services",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "engineering-architecture"
     ]
    }
   ]
@@ -13993,6 +15230,23 @@
     },
     "groups": [
      "ai-tools"
+    ]
+   },
+   {
+    "name": "Academic Cloud Sync",
+    "category": "storage",
+    "summary": "Cloud file storage to store, share and sync files across devices.",
+    "who": "All students, teachers and staff at Lower Saxony universities",
+    "limits": "50 GB; the storage is not connected to the TiHo storage systems",
+    "source": "https://www.tiho-hannover.de/universitaet/verwaltung/it-service/academic-cloud",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
     ]
    }
   ]
@@ -14202,6 +15456,150 @@
     },
     "groups": [
      "other"
+    ]
+   },
+   {
+    "name": "ArcGIS Pro",
+    "category": "software",
+    "summary": "Desktop GIS software for working with maps and spatial data.",
+    "who": "All students of the University of Stuttgart",
+    "how": "Download and installation guide is linked from the TIK software page.",
+    "source": "https://www.tik.uni-stuttgart.de/dienste-a-z/software-und-lizenzen-fuer-studierende/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "Microsoft Azure Dev Tools for Teaching",
+    "category": "software",
+    "summary": "Microsoft developer and IT tools for students in STEM subjects.",
+    "who": "All students; Premium tools only for STEM faculties",
+    "how": "Obtained through the Azure Dev Tools for Teaching website.",
+    "source": "https://www.tik.uni-stuttgart.de/dienste-a-z/software-und-lizenzen-fuer-studierende/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "computing",
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "SolidWorks",
+    "category": "software",
+    "summary": "CAD software for 3D mechanical design and technical drawings.",
+    "who": "All students of the University of Stuttgart",
+    "how": "Follow the SolidWorks instructions with serial key on the TIK page, then download.",
+    "limits": "Not allowed for PhD research; may be installed on any number of private computers.",
+    "source": "https://www.tik.uni-stuttgart.de/dienste-a-z/software-und-lizenzen-fuer-studierende/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "engineering-architecture"
+    ]
+   },
+   {
+    "name": "SPSS Statistics",
+    "category": "software",
+    "summary": "Software for statistical analysis of data.",
+    "who": "All students of the University of Stuttgart",
+    "how": "Read the installation and licence information on the TIK page, then download.",
+    "limits": "Campus licence; may be used on any number of private computers.",
+    "source": "https://www.tik.uni-stuttgart.de/dienste-a-z/software-und-lizenzen-fuer-studierende/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "Creo",
+    "category": "software",
+    "summary": "Parametric 3D CAD, CAM and CAE software for design work.",
+    "who": "Students of all faculties of the University of Stuttgart",
+    "how": "Download files are listed on the TIK page; read the licensing information first.",
+    "limits": "Campus licence includes Creo for Windows only.",
+    "source": "https://www.tik.uni-stuttgart.de/en/services-a-z/software-for-students/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "engineering-architecture"
+    ]
+   },
+   {
+    "name": "FlexPro",
+    "category": "software",
+    "summary": "Software for analysing data and making 2D and 3D graphs.",
+    "who": "Students of the University of Stuttgart",
+    "how": "Register on the FlexPro website with your student email; download directly from the maker.",
+    "limits": "Free practice (Übungs) licences only; must be obtained from the manufacturer.",
+    "source": "https://www.tik.uni-stuttgart.de/dienste-a-z/software-und-lizenzen-fuer-studierende/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
+   },
+   {
+    "name": "MATLAB",
+    "category": "software",
+    "summary": "Software for maths, data analysis and graphical plots.",
+    "who": "All students of the University of Stuttgart",
+    "how": "Create a MathWorks account with your student email, then install and activate with the activation key.",
+    "limits": "Licence year runs 1 April to 31 March; reactivate with the activation key after one year.",
+    "source": "https://www.tik.uni-stuttgart.de/en/services-a-z/software-for-students/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "Simulink",
+    "category": "software",
+    "summary": "Graphical tool for designing and simulating technical systems.",
+    "who": "All students of the University of Stuttgart",
+    "how": "Included in the MATLAB campus licence; see the detailed list on your MATLAB account.",
+    "source": "https://www.tik.uni-stuttgart.de/en/services-a-z/software-for-students/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "engineering-architecture"
     ]
    }
   ]
@@ -14482,6 +15880,23 @@
     "groups": [
      "business",
      "help-with-classes"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Office apps such as Word, PowerPoint and Excel for students.",
+    "who": "Students (services for students)",
+    "limits": "Up to 5 devices.",
+    "source": "https://bienestar-estudiantil.pucmm.edu.do/servicios/beneficios-estudiantiles/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
     ]
    }
   ]
@@ -14770,6 +16185,23 @@
     "groups": [
      "getting-around"
     ]
+   },
+   {
+    "name": "Azure Dev Tools for Teaching",
+    "category": "software",
+    "summary": "Free Microsoft software downloads for teaching and research",
+    "who": "Florida students (page lists it under student advantages)",
+    "limits": "For teaching and research purposes only",
+    "source": "https://www.floridauniversitaria.es/conocenos/campus-y-vida-universitaria/ventajas/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "computing"
+    ]
    }
   ]
  },
@@ -14907,6 +16339,22 @@
     "groups": [
      "help-with-classes"
     ]
+   },
+   {
+    "name": "O'Reilly for Higher Education",
+    "category": "cloud",
+    "summary": "Online library of tech books, courses and sandbox labs for learning.",
+    "who": "Students in the ASIR online course",
+    "source": "https://universidadeuropea.com/tecnico-superior-sistemas-informaticos-online/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
    }
   ]
  },
@@ -14980,6 +16428,42 @@
     "groups": [
      "office-notes-storage"
     ]
+   },
+   {
+    "name": "MATLAB",
+    "category": "software",
+    "summary": "Software for numeric computing, programming and data analysis, installed on your own computer.",
+    "who": "Aalto students (enrolled attending students with an Aalto ID) and staff",
+    "how": "Download via download.aalto.fi or Aalto Onthehub, with Aalto login",
+    "limits": "Needs an Aalto login. Students must be enrolled attending students with an Aalto ID.",
+    "source": "https://www.aalto.fi/en/services/free-software-for-home-computers",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "Zoom",
+    "category": "cloud",
+    "summary": "Video meetings, online chat and mobile collaboration tool.",
+    "who": "Staff and students at Aalto University",
+    "how": "Supported by Aalto IT Services; see the Zoom quick guide",
+    "source": "https://www.aalto.fi/en/services/it-services-for-research",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
    }
   ]
  },
@@ -15004,6 +16488,41 @@
     },
     "groups": [
      "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Webropol",
+    "category": "cloud",
+    "summary": "Online survey tool for making surveys and reporting their results.",
+    "who": "HAMK user accounts (listed under student tools)",
+    "how": "Log in with your HAMK username at webropol.hamk.fi.",
+    "source": "https://www.hamk.fi/opiskelijalle/palvelut-opiskelijalle/opiskelijan-it-palvelut/opiskelijan-it-ohjeet/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
+   },
+   {
+    "name": "HAMK Virtual Desktop",
+    "category": "cloud",
+    "summary": "Remote Windows desktop that gives access to school apps from your own device.",
+    "who": "HAMK students (remote access for studies)",
+    "how": "Install the Windows app from your device's app store and connect to HAMK Virtual Desktop.",
+    "limits": "Some apps cannot be installed locally and are only available through this service.",
+    "source": "https://www.hamk.fi/opiskelijalle/palvelut-opiskelijalle/opiskelijan-it-palvelut/opiskelijan-it-ohjeet/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "computing"
     ]
    }
   ]
@@ -15909,6 +17428,23 @@
     "groups": [
      "fun-culture"
     ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Office apps (Word, PowerPoint, OneNote) and Teams in one Microsoft account",
+    "who": "Students (account offered by the university)",
+    "how": "Activate your account from the ENT home page using the student activation link",
+    "source": "https://www.univ-orleans.fr/fr/numerique/assistance/etudiant",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
    }
   ]
  },
@@ -16661,6 +18197,42 @@
     },
     "groups": [
      "printing"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Office apps (Word, Excel, PowerPoint, OneNote), Teams and OneDrive, free for students.",
+    "who": "Students (offer active while enrolled)",
+    "how": "Sign in at portal.office.com with your university email and usual password.",
+    "limits": "Up to 5 personal computers, tablets or phones; the university does not back up cloud data.",
+    "source": "https://www.universite-paris-saclay.fr/vie-de-campus/services-numeriques",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "OneDrive",
+    "category": "storage",
+    "summary": "Online file storage and sharing, included in the free Microsoft 365 offer.",
+    "who": "Students (offer active while enrolled)",
+    "how": "Sign in at portal.office.com with your university email and usual password.",
+    "limits": "The university does not back up data stored in Office 365 cloud spaces.",
+    "source": "https://www.universite-paris-saclay.fr/vie-de-campus/services-numeriques",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
     ]
    }
   ]
@@ -23974,6 +25546,98 @@
     "groups": [
      "computing"
     ]
+   },
+   {
+    "name": "OneDrive",
+    "category": "storage",
+    "summary": "Online file storage and sharing for work documents, with Office apps in the cloud.",
+    "who": "Students with an acg.edu account",
+    "how": "Use your acg.edu college email account",
+    "limits": "Up to 1 TB storage; 10 GB maximum file size",
+    "source": "https://www.acg.edu/current-students/it-acg/it-services/student-software/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "LinkedIn Learning",
+    "category": "cloud",
+    "summary": "Online video courses on business, technology and creative skills.",
+    "who": "Active students, faculty and staff; alumni with an invitation",
+    "how": "Connect via the college link linkedin.acg.edu",
+    "limits": "Alumni need the invitation email",
+    "source": "https://www.acg.edu/current-students/it-acg/linkedin-learning/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "business",
+     "help-with-classes",
+     "job-hunting"
+    ]
+   },
+   {
+    "name": "Microsoft Visio",
+    "category": "software",
+    "summary": "Diagram and flowchart software, given through the school's Azure Dev Tools licence",
+    "who": "Active students with an acg.edu account",
+    "how": "Use your acg.edu account; links and login are sent there",
+    "limits": "Non-commercial use only; login renewed each semester",
+    "source": "https://www.acg.edu/current-students/it-acg/it-services/student-software/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Microsoft Access",
+    "category": "software",
+    "summary": "Microsoft database software for building data apps",
+    "who": "Active students with an acg.edu account",
+    "how": "Use your acg.edu account; links and login are sent there",
+    "limits": "Non-commercial use only; login renewed each semester",
+    "source": "https://www.acg.edu/current-students/it-acg/it-services/student-software/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Visual Studio Enterprise",
+    "category": "software",
+    "summary": "Full Microsoft developer tool for coding projects",
+    "who": "Active students with an acg.edu account",
+    "how": "Use your acg.edu account; links and login are sent there",
+    "limits": "Non-commercial use only; login renewed each semester",
+    "source": "https://www.acg.edu/current-students/it-acg/it-services/student-software/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
    }
   ]
  },
@@ -24288,6 +25952,25 @@
     },
     "groups": [
      "other"
+    ]
+   },
+   {
+    "name": "MATLAB",
+    "category": "software",
+    "summary": "Numerical computing and programming software, with Simulink for model-based simulation.",
+    "who": "Students, faculty members and researchers",
+    "how": "Request it through the [IT017] Software Installation / Upgrade / Removal Request Form on HKBU ServiceNow.",
+    "limits": "University subscription expires each Nov 30; users must deactivate and reactivate to extend a year.",
+    "source": "https://ito.hkbu.edu.hk/services/software-licensing/matlab.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data"
     ]
    }
   ]
@@ -24735,6 +26418,24 @@
     "groups": [
      "health"
     ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Web and desktop Office apps such as Word, Excel and PowerPoint.",
+    "who": "Students and staff during their active status",
+    "how": "Sign in at microsoft365.com with MATE ID (Neptun code for students) plus @uni-mate.hu; desktop version via the IT page.",
+    "limits": "Only during active enrolment or employment.",
+    "source": "https://it.uni-mate.hu/microsoft-365-application",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
    }
   ]
  },
@@ -24760,6 +26461,23 @@
     "groups": [
      "design-media",
      "business"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "cloud",
+    "summary": "Office 365 suite (Office apps, Teams, OneDrive) available to all university members",
+    "who": "All university members (Egyetem minden polgára)",
+    "how": "Log in online with your university user ID at the Office 365 site",
+    "source": "https://it.pte.hu/hu/it/szolgaltatasok/teams",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
     ]
    }
   ]
@@ -25744,6 +27462,59 @@
      "engineering-architecture",
      "science-maths-data"
     ]
+   },
+   {
+    "name": "SAS",
+    "category": "software",
+    "summary": "Statistics software.",
+    "who": "Graduate (advanced degree) students and researchers",
+    "how": "Open a service request at the support centre from a university email address",
+    "limits": "Free for graduate students and researchers only",
+    "source": "https://www.tau.ac.il/students/free-digital-tools",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "Maple",
+    "category": "software",
+    "summary": "Mathematics software.",
+    "who": "Graduate (advanced degree) students and researchers",
+    "how": "Open a service request at the support centre from a university email address",
+    "limits": "Free for graduate students and researchers only",
+    "source": "https://www.tau.ac.il/students/free-digital-tools",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "Vgate",
+    "category": "cloud",
+    "summary": "Access to statistics and maths software through the Vgate system.",
+    "who": "All students",
+    "how": "Access the programs through the Vgate system",
+    "source": "https://www.tau.ac.il/students/free-digital-tools",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
    }
   ]
  },
@@ -26190,6 +27961,42 @@
     "groups": [
      "books-library"
     ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Office apps (Word, Excel, PowerPoint) and school email for students.",
+    "who": "Students (assigned an lhi.is email account)",
+    "how": "Students are assigned an lhi.is email account; IT helps with setup",
+    "limits": "Office licence for up to five devices",
+    "source": "https://www.lhi.is/en/about-iua/it-and-web-services/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "OneDrive",
+    "category": "storage",
+    "summary": "Cloud file storage that comes with the student mailbox.",
+    "who": "Students",
+    "how": "Included with the lhi.is student email account",
+    "limits": "100 GB",
+    "source": "https://www.lhi.is/en/about-iua/it-and-web-services/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
    }
   ]
  },
@@ -26395,6 +28202,40 @@
     "groups": [
      "health"
     ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Latest Microsoft Office suite (Word, Excel, PowerPoint and more), free to download for Luiss students.",
+    "who": "Students with a Luiss account",
+    "how": "Log in at cloudmail.luiss.it and open the options menu at the top left",
+    "source": "https://www.luiss.it/en/university/luiss-life/enrolled-students/digital-learning",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "OneDrive",
+    "category": "storage",
+    "summary": "Cloud storage for documents, photos and videos, available with the Luiss account.",
+    "who": "Students with a Luiss account",
+    "how": "Available through your Luiss Microsoft 365 account",
+    "source": "https://www.luiss.it/en/university/luiss-life/enrolled-students/digital-learning",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
    }
   ]
  },
@@ -26573,6 +28414,23 @@
     },
     "groups": [
      "health"
+    ]
+   },
+   {
+    "name": "Google Workspace",
+    "category": "cloud",
+    "summary": "Google cloud suite and Meet video calls used for online lessons and class materials",
+    "who": "All students and teachers of the university",
+    "how": "Offered by the university; used for online lessons via the Unisob Community app",
+    "source": "https://www.unisob.na.it/ateneo/a004_d.htm",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
     ]
    }
   ]
@@ -26954,6 +28812,43 @@
     },
     "groups": [
      "office-notes-storage"
+    ]
+   },
+   {
+    "name": "MATLAB",
+    "category": "software",
+    "summary": "Campus-wide MATLAB and Simulink licence for analysis, modelling and simulation",
+    "who": "All students, teachers and researchers",
+    "how": "Open the university MATLAB portal, click Accedi per Iniziare, log in and install",
+    "limits": "Licence must be renewed when the portal warns that it will expire; support by helpdesk ticket",
+    "source": "https://web.unisa.it/servizi-on-line/matlab-x-unisa",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "Simulink",
+    "category": "software",
+    "summary": "Model and simulate dynamic systems; included in the MATLAB campus licence.",
+    "who": "All students, teachers and researchers",
+    "how": "Log in to the university MATLAB portal and follow the install steps",
+    "limits": "Licence must be updated when it expires",
+    "source": "https://web.unisa.it/servizi-on-line/matlab-x-unisa",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "engineering-architecture"
     ]
    }
   ]
@@ -27387,6 +29282,23 @@
     "groups": [
      "office-notes-storage"
     ]
+   },
+   {
+    "name": "Google Workspace",
+    "category": "cloud",
+    "summary": "Google cloud apps for school work; the IT centre lets students link them with home computers.",
+    "who": "Students (IT centre student services)",
+    "how": "Listed under IT Centre student services; no sign-up steps given.",
+    "source": "https://www.daido-it.ac.jp/center/information/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
    }
   ]
  },
@@ -27542,6 +29454,23 @@
     "groups": [
      "getting-around"
     ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "cloud",
+    "summary": "Office 365 and other ICT services that students can use, with help from the ICT service centre.",
+    "who": "Students",
+    "how": "Ask the ICT Service Center (共同利用センター) for help with these services.",
+    "source": "https://www.fukuyama-u.ac.jp/campuslife/campus/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
    }
   ]
  },
@@ -27665,6 +29594,24 @@
     "groups": [
      "getting-around"
     ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft Office apps (Word, Excel, PowerPoint, Outlook, OneNote, OneDrive) for students' personal PCs.",
+    "who": "Hiroshima International University students (not non-degree, special or exchange students)",
+    "how": "After enrolment, log in to the Office365 page with the account issued to you and install it yourself.",
+    "limits": "Up to 5 PCs per person; usable only while a student, licence ends after graduation; Microsoft may change or stop the service.",
+    "source": "https://www.hirokoku-u.ac.jp:443/profile/facility/education/pre-entrance/it-must.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
    }
   ]
  },
@@ -27777,6 +29724,24 @@
     },
     "groups": [
      "health"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "cloud",
+    "summary": "Microsoft 365 apps under the university's campus-wide agreement with Microsoft.",
+    "who": "Enrolled students and staff",
+    "how": "Download and install yourself using the install manual in the IBU portal Web folder",
+    "limits": "Only while enrolled (or employed)",
+    "source": "http://www.budo-u.ac.jp/campuslife/library/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
     ]
    }
   ]
@@ -28308,6 +30273,171 @@
     "groups": [
      "help-with-classes"
     ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Latest Office apps (Word, Excel, PowerPoint and more) for desktop, web and mobile.",
+    "who": "Enrolled regular students",
+    "how": "Log in with KG ID; install link is in the kwic portal under IT Katsuyo.",
+    "limits": "Up to 15 devices (5 PC/Mac, 5 tablets, 5 phones); only while enrolled.",
+    "source": "https://ict.kwansei.ac.jp/guide/site_license/1906294/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "SPSS Statistics",
+    "category": "software",
+    "summary": "Statistical analysis software for surveys and data.",
+    "who": "Enrolled regular students of Kwansei Gakuin University and junior college",
+    "how": "Apply through the site-licence request form for SPSS, Amos and Maple.",
+    "limits": "Licence runs per school year; a new key and re-application are needed each year. Only while enrolled.",
+    "source": "https://ict.kwansei.ac.jp/guide/site_license/1906292/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "SPSS Amos",
+    "category": "software",
+    "summary": "Software for structural equation modelling and path analysis.",
+    "who": "Enrolled regular students of Kwansei Gakuin University and junior college",
+    "how": "Apply through the site-licence request form for SPSS, Amos and Maple.",
+    "limits": "Licence runs per school year. Only while enrolled.",
+    "source": "https://ict.kwansei.ac.jp/guide/site_license/1906292/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "Maple",
+    "category": "software",
+    "summary": "Mathematics software for symbolic and numeric computing.",
+    "who": "Enrolled regular students of Kwansei Gakuin University and junior college",
+    "how": "Apply through the site-licence request form for SPSS, Amos and Maple.",
+    "limits": "Licence runs per school year. Only while enrolled.",
+    "source": "https://ict.kwansei.ac.jp/guide/site_license/1906292/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "MATLAB",
+    "category": "software",
+    "summary": "Numerical computing software with Simulink and all toolboxes.",
+    "who": "Students and staff of the university",
+    "how": "Create a MathWorks account with the KG university email, then install from the MathWorks portal for the university.",
+    "limits": "Only while enrolled or employed.",
+    "source": "https://ict.kwansei.ac.jp/guide/site_license/2907510/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "Stata",
+    "category": "software",
+    "summary": "Statistics and data analysis software (Stata/SE).",
+    "who": "Enrolled regular students of Kwansei Gakuin University",
+    "how": "Borrow the install media from an ICT Support Desk on campus.",
+    "limits": "Media loan is normally for one week. Only while enrolled.",
+    "source": "https://ict.kwansei.ac.jp/guide/site_license/1906292/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "Adobe Acrobat Studio for Students",
+    "category": "software",
+    "summary": "PDF editing, conversion, signing and AI summary tools.",
+    "who": "Students enrolled at the university",
+    "how": "Log in with KG ID on the Adobe services page.",
+    "limits": "Only while enrolled; remove installed software after leaving.",
+    "source": "https://ict.kwansei.ac.jp/guide/site_license/1906292/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "design-media",
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Adobe Express",
+    "category": "cloud",
+    "summary": "Browser-based design tool for reports, slides and social posts.",
+    "who": "Enrolled students and staff with KG ID login",
+    "how": "Log in with KG ID to the Adobe services.",
+    "limits": "Only while enrolled.",
+    "source": "https://ict.kwansei.ac.jp/guide/site_license/3215564/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "design-media"
+    ]
+   },
+   {
+    "name": "Adobe Firefly",
+    "category": "ai",
+    "summary": "Generative AI tool for ideas and visual drafts.",
+    "who": "Enrolled students and staff with KG ID login",
+    "how": "Log in with KG ID to the Adobe services.",
+    "limits": "Up to 250 generative AI credits per user per month. Only while enrolled.",
+    "source": "https://ict.kwansei.ac.jp/guide/site_license/3215564/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "design-media",
+     "ai-tools"
+    ]
    }
   ]
  },
@@ -28351,6 +30481,38 @@
     },
     "groups": [
      "job-hunting"
+    ]
+   },
+   {
+    "name": "Google Workspace for Education",
+    "category": "cloud",
+    "summary": "School-provided Google suite used for class materials and assignment submission.",
+    "who": "Students (used for classes and assignment submission)",
+    "source": "http://www.kyoritsu-wu.ac.jp/about/effort/it-support.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "cloud",
+    "summary": "Microsoft 365 suite provided to students by the university IT centre.",
+    "who": "Students (provided by the IT centre)",
+    "source": "http://www.kyoritsu-wu.ac.jp/about/effort/it-support.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
     ]
    }
   ]
@@ -28573,6 +30735,59 @@
     "groups": [
      "books-library"
     ]
+   },
+   {
+    "name": "MATLAB",
+    "category": "software",
+    "summary": "MATLAB and Simulink under a campus-wide licence, for non-profit study and research.",
+    "who": "Undergraduate and graduate students",
+    "how": "Follow the student steps on the Meiji MATLAB page (学生向けライセンスの利用方法).",
+    "limits": "Non-profit education and research only; the university gives no MathWorks support.",
+    "source": "https://www.meiji.ac.jp/isc/matlab/index.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "OneDrive",
+    "category": "storage",
+    "summary": "Cloud file storage in the Microsoft 365 account provided to students.",
+    "who": "Students",
+    "source": "https://www.meiji.ac.jp/isc/msca/microsoft.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Word, Excel, PowerPoint, plus OneDrive and Office Online for students.",
+    "who": "Students",
+    "how": "Via the university's Microsoft page (student usage link there)",
+    "limits": "Delete the software when no longer eligible, e.g. after graduation",
+    "source": "https://www.meiji.ac.jp/isc/msca/microsoft.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
    }
   ]
  },
@@ -28624,6 +30839,23 @@
     },
     "groups": [
      "health"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft 365 apps; install steps are on the IT centre's BYOD support site.",
+    "who": "Students using their own laptops (BYOD), per site purpose",
+    "how": "Follow the install method on the IT centre's special site",
+    "source": "https://www.mejiro.ac.jp/medai/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
     ]
    }
   ]
@@ -28750,6 +30982,24 @@
      "design-media",
      "writing-languages-humanities",
      "fun-culture"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "cloud",
+    "summary": "Office apps (Word, Excel, PowerPoint) for desktop, plus OneDrive storage and online Office.",
+    "who": "Enrolled regular students (A3 student licence); non-regular students get Office 365 A1",
+    "how": "Sign in with your education account, then download Microsoft 365 Apps from Microsoft 365",
+    "limits": "Desktop apps need an online licence check every 30 days; up to 5 devices each; access ends when you leave the university",
+    "source": "https://www.nagoya-cu.ac.jp/affiliate/ict/network/office365/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
     ]
    }
   ]
@@ -28881,6 +31131,23 @@
     },
     "groups": [
      "health"
+    ]
+   },
+   {
+    "name": "Google Workspace",
+    "category": "cloud",
+    "summary": "School Google account for Gmail, Google Classroom and Google Drive.",
+    "who": "Students with the school-issued Google account",
+    "how": "Use the Google account given at the orientation",
+    "source": "http://www.nagoya-ku.ac.jp/visitor/students/online/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
     ]
    }
   ]
@@ -29153,6 +31420,23 @@
     "groups": [
      "office-notes-storage"
     ]
+   },
+   {
+    "name": "OneDrive",
+    "category": "storage",
+    "summary": "Cloud storage for files, shared through the school Office 365 account.",
+    "who": "Enrolled students and staff",
+    "limits": "100GB per user after change; read-only and no uploads when over 100GB.",
+    "source": "http://wr19.osaka-sandai.ac.jp/cnt/soft/MS27_EES00top.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
    }
   ]
  },
@@ -29246,6 +31530,78 @@
     "summary": "Microsoft cloud file storage, free for students and staff through the university Microsoft 365 account.",
     "who": "Students and staff",
     "how": "Sign in to the Microsoft 365 portal with the university account.",
+    "source": "https://www.cc.saga-u.ac.jp/use/microsoft",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "JMP",
+    "category": "software",
+    "summary": "Statistical analysis software for data analysis and visualisation.",
+    "who": "Staff and students",
+    "how": "Download from the campus-only software download site",
+    "limits": "Listed on the campus-only download site",
+    "source": "https://www.cc.saga-u.ac.jp/software-download",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "science-maths-data",
+     "business"
+    ]
+   },
+   {
+    "name": "MATLAB",
+    "category": "software",
+    "summary": "Scientific computing environment software for numerical calculation and engineering work.",
+    "who": "Staff and students",
+    "how": "Download from the campus-only software download site",
+    "limits": "Listed on the campus-only download site; MATLAB Academy course portal is linked",
+    "source": "https://www.cc.saga-u.ac.jp/software-download",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "Visio",
+    "category": "software",
+    "summary": "Diagram and flowchart tool, available in its web version.",
+    "who": "Staff and students",
+    "how": "Use the web version through the Microsoft 365 portal",
+    "limits": "Web version only",
+    "source": "https://www.cc.saga-u.ac.jp/use/microsoft",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Desktop Office apps (Word, Excel, PowerPoint and more) under the university Microsoft licence.",
+    "who": "Staff and students",
     "source": "https://www.cc.saga-u.ac.jp/use/microsoft",
     "checked": "2026-12-31",
     "found_by": "script",
@@ -29652,6 +32008,23 @@
     "groups": [
      "health"
     ]
+   },
+   {
+    "name": "EndNote Fusion",
+    "category": "software",
+    "summary": "Web-based reference manager for collecting and organising research papers.",
+    "who": "Users of the Tenri University library (students included, page does not say which)",
+    "how": "Open the Tenri University library page and use the EndNote Fusion link",
+    "source": "https://www.tenri-u.ac.jp/library/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "writing-languages-humanities"
+    ]
    }
   ]
  },
@@ -29880,6 +32253,23 @@
     },
     "groups": [
      "health"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft Office apps such as Word and Excel, installed on own computers.",
+    "who": "Enrolled students (在学生)",
+    "how": "Contact the information centre (情報センター) for details.",
+    "source": "https://www.tuins.ac.jp/campuslife/insc/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
     ]
    }
   ]
@@ -30124,6 +32514,74 @@
     "groups": [
      "design-media"
     ]
+   },
+   {
+    "name": "Adobe Express",
+    "category": "cloud",
+    "summary": "Easy online design tool for making graphics and content.",
+    "who": "Users who are eligible for Adobe Creative Cloud (students included)",
+    "how": "Sign in with YNU mail account; staff submit the application.",
+    "limits": "Only for users eligible for Creative Cloud.",
+    "source": "https://itsc.ynu.ac.jp/class/adobe_apply.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "design-media"
+    ]
+   },
+   {
+    "name": "AutoCAD",
+    "category": "software",
+    "summary": "Computer-aided design software for 2D and 3D drawings.",
+    "who": "Staff and students",
+    "how": "Follow the student AUTODESK application guide on the university IT site; licence may take time to activate.",
+    "limits": "Follow the OS version limits on the IT site.",
+    "source": "https://itsc.ynu.ac.jp/class/software_list.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "engineering-architecture"
+    ]
+   },
+   {
+    "name": "Visual Studio",
+    "category": "software",
+    "summary": "Microsoft development tool for writing and building code programs.",
+    "who": "Staff and students (教職員及び学生) under the university licence",
+    "source": "https://itsc.ynu.ac.jp/class/software_list.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
+   },
+   {
+    "name": "Visio",
+    "category": "software",
+    "summary": "Microsoft diagram tool for flowcharts and layouts.",
+    "who": "Staff and students (教職員及び学生) under the university licence",
+    "source": "https://itsc.ynu.ac.jp/class/software_list.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
    }
   ]
  },
@@ -30316,6 +32774,25 @@
     "groups": [
      "office-notes-storage"
     ]
+   },
+   {
+    "name": "MATLAB & Simulink",
+    "category": "software",
+    "summary": "Math and engineering software for personal use on your own computer",
+    "who": "Enrolled students and staff (personal use)",
+    "how": "Create the account with your student number at dankook.ac.kr, then download and install from the MATLAB portal",
+    "limits": "Not for graduates, students of other schools or profit use; installs depend on use type",
+    "source": "https://dankook.ac.kr/web/it4u/-20",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data"
+    ]
    }
   ]
  },
@@ -30471,6 +32948,24 @@
     "who": "Enrolled students and faculty",
     "how": "Register through the Office 365 sign-up link on the ICI site; account uses @office.suwon.ac.kr.",
     "limits": "Only current students and staff; the account is tied to the university.",
+    "source": "https://ici.suwon.ac.kr/index.html?menuno=341",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "OneDrive",
+    "category": "storage",
+    "summary": "Unlimited personal cloud storage included in the Office 365 Education service.",
+    "who": "Current faculty and students",
+    "how": "Register through the Office 365 Education sign-up page on the university IT site.",
+    "limits": "Only for faculty and students who are currently at the university.",
     "source": "https://ici.suwon.ac.kr/index.html?menuno=341",
     "checked": "2026-12-31",
     "found_by": "script",
@@ -31023,6 +33518,38 @@
     "groups": [
      "other"
     ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Office 365 suite offered free to students by the university.",
+    "who": "Students in undergraduate programmes",
+    "source": "https://uic.mx/licenciaturas/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "OneDrive",
+    "category": "storage",
+    "summary": "Cloud storage offered with the university student account.",
+    "who": "Students in undergraduate programmes",
+    "source": "https://uic.mx/licenciaturas/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
    }
   ]
  },
@@ -31387,6 +33914,24 @@
     "groups": [
      "health"
     ]
+   },
+   {
+    "name": "SPSS Statistics",
+    "category": "software",
+    "summary": "Statistical analysis software for research and coursework.",
+    "who": "Students (request via IT service desk)",
+    "how": "Request access through the IT service desk (Jira)",
+    "limits": "Access by request; no price stated",
+    "source": "https://www.cyberjaya.edu.my/campus-life/library-digital-learning",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "science-maths-data"
+    ]
    }
   ]
  },
@@ -31487,6 +34032,24 @@
     },
     "groups": [
      "job-hunting"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Office apps (Word, Excel, PowerPoint, OneNote) and online Office 365 services for students.",
+    "who": "All current students",
+    "how": "Log in at office.com or outlook.com with your university student email",
+    "limits": "Available throughout the period of study",
+    "source": "https://www.reading.edu.my/student-life/student-resources/it-services",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
     ]
    }
   ]
@@ -31630,6 +34193,24 @@
     "groups": [
      "books-library"
     ]
+   },
+   {
+    "name": "MATLAB",
+    "category": "software",
+    "summary": "Free academic access to MATLAB and Simulink through a MathWorks viewer link.",
+    "who": "Nigerian university members (page does not name students)",
+    "how": "Use the MathWorks link on the UNN library online resources page",
+    "source": "https://www.unn.edu.ng/libraries/online-resources-2/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data"
+    ]
    }
   ]
  },
@@ -31704,6 +34285,170 @@
     },
     "groups": [
      "office-notes-storage"
+    ]
+   },
+   {
+    "name": "MATLAB",
+    "category": "software",
+    "summary": "Software for numeric computing, programming and data analysis.",
+    "who": "TU Delft students",
+    "how": "Download via the software portal software.tudelft.nl with your NetID",
+    "limits": "Packages are tested on Windows 10. Some packages need a separate install code.",
+    "source": "https://www.tudelft.nl/en/student/my-study-me/study-tools/software",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "Mathematica",
+    "category": "software",
+    "summary": "Software for symbolic and numeric maths, with notebooks and plots.",
+    "who": "TU Delft students",
+    "how": "Download via the software portal software.tudelft.nl with your NetID",
+    "limits": "Packages are tested on Windows 10. Some packages need a separate install code.",
+    "source": "https://www.tudelft.nl/en/student/my-study-me/study-tools/software",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "SPSS Statistics",
+    "category": "software",
+    "summary": "Statistics software for data analysis and reports.",
+    "who": "TU Delft students",
+    "how": "Download via the software portal software.tudelft.nl with your NetID",
+    "limits": "Packages are tested on Windows 10. Some packages need a separate install code.",
+    "source": "https://www.tudelft.nl/en/student/my-study-me/study-tools/software",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "LabVIEW",
+    "category": "software",
+    "summary": "Graphical software for measurement, test and control projects.",
+    "who": "TU Delft students",
+    "how": "Download via the software portal software.tudelft.nl with your NetID",
+    "limits": "Packages are tested on Windows 10. Some packages need a separate install code.",
+    "source": "https://www.tudelft.nl/en/student/my-study-me/study-tools/software",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "Maple",
+    "category": "software",
+    "summary": "Maths software for symbolic computation and technical documents.",
+    "who": "TU Delft students",
+    "how": "Download via the software portal software.tudelft.nl with your NetID",
+    "limits": "Packages are tested on Windows 10. Some packages need a separate install code.",
+    "source": "https://www.tudelft.nl/en/student/my-study-me/study-tools/software",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "MathType",
+    "category": "software",
+    "summary": "Equation editor for writing maths in Word and other documents.",
+    "who": "TU Delft students",
+    "how": "Download via the software portal software.tudelft.nl with your NetID",
+    "limits": "Packages are tested on Windows 10. Some packages need a separate install code.",
+    "source": "https://www.tudelft.nl/en/student/my-study-me/study-tools/software",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
+   },
+   {
+    "name": "EndNote",
+    "category": "software",
+    "summary": "Reference manager to collect, organise and format citations and bibliographies.",
+    "who": "TU Delft students",
+    "how": "Download via the software portal software.tudelft.nl with your NetID",
+    "limits": "Packages are tested on Windows 10. Some packages need a separate install code.",
+    "source": "https://www.tudelft.nl/en/student/my-study-me/study-tools/software",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "writing-languages-humanities"
+    ]
+   },
+   {
+    "name": "Spartan",
+    "category": "software",
+    "summary": "Molecular modelling and chemistry software for building and computing molecules.",
+    "who": "Every TU Delft student (laptop project not needed)",
+    "how": "Download via the TU Delft software portal, software.tudelft.nl",
+    "limits": "Packages compiled per faculty and tested on Windows 10",
+    "source": "https://www.tudelft.nl/en/student/my-study-me/study-tools/software",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
+   },
+   {
+    "name": "MeVisLab",
+    "category": "software",
+    "summary": "Platform for medical image processing and visualisation.",
+    "who": "Every TU Delft student (laptop project not needed)",
+    "how": "Download via the TU Delft software portal, software.tudelft.nl",
+    "limits": "Packages compiled per faculty and tested on Windows 10",
+    "source": "https://www.tudelft.nl/en/student/my-study-me/study-tools/software",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
     ]
    }
   ]
@@ -31902,6 +34647,42 @@
     "groups": [
      "office-notes-storage"
     ]
+   },
+   {
+    "name": "MATLAB",
+    "category": "software",
+    "summary": "Campus-wide MATLAB and Simulink licence, with add-on toolboxes, for use on own computers too.",
+    "who": "All employees and students",
+    "how": "Download and install on your university or personal computer",
+    "source": "https://www.utwente.nl/en/service-portal/hardware-software-network/software",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "OneDrive",
+    "category": "storage",
+    "summary": "Microsoft cloud file storage, up to 1 TB per user, for UT students and staff.",
+    "who": "Students and employees of the University of Twente",
+    "how": "Log on with your UT email address",
+    "limits": "Maximum 1 TB per user, no exceptions",
+    "source": "https://www.utwente.nl/en/service-portal/hardware-software-network/software/microsoft-office-365-for-students-and-employees",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
    }
   ]
  },
@@ -31945,6 +34726,93 @@
     },
     "groups": [
      "office-notes-storage"
+    ]
+   },
+   {
+    "name": "EndNote",
+    "category": "software",
+    "summary": "Tool for organising references and citations in academic writing.",
+    "who": "Students of NLA University College",
+    "how": "Install files are on SharePoint; log in with your Feide account.",
+    "source": "https://www.nla.no/en/for-students/it-services-and-tools/networking-and-software",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "writing-languages-humanities"
+    ]
+   },
+   {
+    "name": "Nettskjema",
+    "category": "cloud",
+    "summary": "Online service for creating surveys and collecting research data.",
+    "who": "Students of NLA University College",
+    "how": "Log in via Nettskjema.no with Feide.",
+    "source": "https://www.nla.no/en/for-students/it-services-and-tools/networking-and-software",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
+   },
+   {
+    "name": "SPSS Statistics",
+    "category": "software",
+    "summary": "Software for statistical analysis and data management.",
+    "who": "Students and employees on relevant research projects",
+    "how": "Contact the IT department at IThjelp@nla.no.",
+    "limits": "Access only for students working on relevant research projects.",
+    "source": "https://www.nla.no/en/for-students/it-services-and-tools/networking-and-software",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "Microsoft Copilot",
+    "category": "ai",
+    "summary": "Microsoft AI chat assistant for study questions.",
+    "who": "Students of NLA University College",
+    "how": "Open m365.cloud.microsoft/chat/ and sign in with your school account.",
+    "source": "https://www.nla.no/en/for-students/it-services-and-tools/tools-in-student-life",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage",
+     "ai-tools"
+    ]
+   },
+   {
+    "name": "Sikt KI",
+    "category": "ai",
+    "summary": "AI tool from Sikt for support in study work.",
+    "who": "Students of NLA University College",
+    "how": "Visit ki.sikt.no.",
+    "source": "https://www.nla.no/en/for-students/it-services-and-tools/tools-in-student-life",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "ai-tools"
     ]
    }
   ]
@@ -31997,6 +34865,54 @@
     },
     "groups": [
      "food"
+    ]
+   },
+   {
+    "name": "AppsAnywhere",
+    "category": "software",
+    "summary": "Streams licensed school software to your PC or Mac, like a streaming service for programs.",
+    "who": "Students",
+    "source": "https://www.uia.no/english/studies/for-students/uia-help/systemer-og-programvare/index.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Word, PowerPoint, Teams and OneDrive suite granted to students",
+    "who": "Students",
+    "source": "https://www.uia.no/english/studies/for-students/uia-help/systemer-og-programvare/index.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "OneDrive",
+    "category": "storage",
+    "summary": "Cloud file storage for study and work files",
+    "who": "Students",
+    "source": "https://www.uia.no/english/studies/for-students/uia-help/systemer-og-programvare/index.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
     ]
    }
   ]
@@ -33168,6 +36084,58 @@
     "groups": [
      "health"
     ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "cloud",
+    "summary": "University Microsoft 365 account giving students Outlook, Teams, OneDrive and Forms.",
+    "who": "Students",
+    "how": "Students already have an account set up by the university; password help goes through the IT admin.",
+    "source": "https://awf.katowice.pl/uczelnia/wsparcie-it",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "OneDrive",
+    "category": "storage",
+    "summary": "Cloud file storage inside the university Microsoft 365 account.",
+    "who": "Students",
+    "how": "Open it from the student Microsoft 365 account at portal.office.com.",
+    "source": "https://awf.katowice.pl/uczelnia/wsparcie-it",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Statistica",
+    "category": "software",
+    "summary": "Statistical analysis software covered by a university licence.",
+    "who": "Every student and employee of AWF Katowice",
+    "how": "Submit an electronic application to the IT and scientific research equipment department.",
+    "limits": "Licence is renewed every year around February and March.",
+    "source": "https://awf.katowice.pl/uczelnia/wsparcie-it",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "science-maths-data"
+    ]
    }
   ]
  },
@@ -33572,6 +36540,24 @@
      "engineering-architecture",
      "science-maths-data"
     ]
+   },
+   {
+    "name": "Zoom",
+    "category": "cloud",
+    "summary": "Video conferencing for online classes, through the national Colibri-Zoom service.",
+    "who": "Students and teachers",
+    "how": "Join through the link your teacher sends; students do not need to log in to Colibri",
+    "limits": "Some Colibri sessions are limited to forty minutes",
+    "source": "https://www.ualg.pt/en/it-support",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
    }
   ]
  },
@@ -33617,6 +36603,169 @@
     "groups": [
      "ai-tools"
     ]
+   },
+   {
+    "name": "EndNote",
+    "category": "software",
+    "summary": "Reference manager to store, organise and cite sources in papers and theses.",
+    "who": "U.Porto academic community",
+    "how": "Desktop version via atlas.up.pt; web version by registering at myendnoteweb.com with institutional email.",
+    "limits": "Web version requires registration with the institutional email address.",
+    "source": "https://www.up.pt/portal/en/updigital/software/community/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "writing-languages-humanities"
+    ]
+   },
+   {
+    "name": "Azure Dev Tools for Teaching",
+    "category": "software",
+    "summary": "Microsoft developer tools and software for teaching, learning and student projects, installable on own PCs.",
+    "who": "Students and staff",
+    "how": "Register on Azure Dev Tools for Teaching and accept the terms; needs a U.Porto Office 365 account. Joining is not automatic.",
+    "limits": "Only for teaching, learning and research; cannot support departmental infrastructure.",
+    "source": "https://www.up.pt/portal/en/updigital/software/community/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "computing"
+    ]
+   },
+   {
+    "name": "ArcGIS",
+    "category": "software",
+    "summary": "GIS software to capture, analyse and map geospatial data; ArcGIS Online cloud also available.",
+    "who": "Students (request through their lecturer)",
+    "how": "Ask your lecturer to fill in the ArcGIS registration form; ArcGIS Online sign-up via IT contacts.",
+    "limits": "Limited to the number of individual licences bought, allocated by each faculty.",
+    "source": "https://www.up.pt/portal/en/updigital/software/licensed/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "SPSS Statistics",
+    "category": "software",
+    "summary": "Statistical software for data preparation, analysis and exact tests.",
+    "who": "Students enrolled in a course or cycle of studies",
+    "how": "Install from atlas.up.pt after institutional login (AAI).",
+    "limits": "Only while enrolled in a course or cycle of studies.",
+    "source": "https://www.up.pt/portal/en/updigital/software/community/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Office apps such as Word and Excel, run in the cloud or downloaded to your computer.",
+    "who": "Students and staff with a U.Porto Office 365 account",
+    "how": "Sign in with your U.Porto account to use Office 365 in the cloud or download it.",
+    "limits": "Downloads limited to 5 per PC or Mac per account.",
+    "source": "https://www.up.pt/portal/en/updigital/software/community/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "OneDrive",
+    "category": "storage",
+    "summary": "Cloud file storage linked to the U.Porto Office 365 account.",
+    "who": "Students and staff with a U.Porto Office 365 account",
+    "how": "Included with the U.Porto Office 365 account.",
+    "limits": "Storage size differs between pages: 1 TB in English, 15 GB for students in Portuguese.",
+    "source": "https://www.up.pt/portal/en/updigital/software/community/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Microsoft Copilot",
+    "category": "ai",
+    "summary": "AI chat assistant for writing and everyday tasks, with U.Porto data protection.",
+    "who": "U.Porto academic community, using U.Porto institutional login",
+    "how": "Sign in with your U.Porto institutional credentials in a browser or the app.",
+    "limits": "Full Office 365 integration (Copilot for Microsoft 365) is a paid add-on, not included.",
+    "source": "https://www.up.pt/portal/en/updigital/software/generative-artificial-intelligence-systems/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage",
+     "ai-tools"
+    ]
+   },
+   {
+    "name": "Google Workspace Education",
+    "category": "cloud",
+    "summary": "School suite of Google apps such as Drive, Docs and Sheets, for U.Porto Google accounts.",
+    "who": "Students with U.Porto Google accounts (student number based)",
+    "how": "Use your U.Porto Google account (up number @g.uporto.pt).",
+    "source": "https://www.up.pt/portal/en/updigital/software/licensed/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
+   },
+   {
+    "name": "IAedu",
+    "category": "ai",
+    "summary": "Single portal with chat access to several advanced AI language models.",
+    "who": "RCTS network members, including the U.Porto academic community",
+    "how": "Use the chat in a web browser. API access to some models is also possible.",
+    "limits": "Only some Pro models are included; API access is for users who need it.",
+    "source": "https://www.up.pt/portal/en/updigital/software/generative-artificial-intelligence-systems/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "ai-tools"
+    ]
    }
   ]
  },
@@ -33642,6 +36791,39 @@
     },
     "groups": [
      "health"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Office apps (Word, Excel, PowerPoint, Outlook, OneNote) for PC or Mac",
+    "who": "Students (account created with student email)",
+    "how": "Automatic student email gives access to the Office365 account",
+    "source": "https://bemvindo.ulusofona.pt/pt/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "OneDrive",
+    "category": "storage",
+    "summary": "Cloud file storage, provided with Office 365",
+    "who": "Students",
+    "source": "https://bemvindo.ulusofona.pt/pt/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
     ]
    }
   ]
@@ -33880,6 +37062,43 @@
     },
     "groups": [
      "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Azure Dev Tools for Teaching",
+    "category": "software",
+    "summary": "Free subscriptions to many Microsoft products, including Windows and MS Office, for personal computers.",
+    "who": "Students, during their studies",
+    "how": "Register on the Intranet under Servicii IT > Subscriptii Microsoft.",
+    "limits": "Available only during studies.",
+    "source": "https://unitbv.ro/servicii-it.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "computing"
+    ]
+   },
+   {
+    "name": "MATLAB",
+    "category": "software",
+    "summary": "MATLAB, Simulink and related toolboxes under a campus-wide licence.",
+    "who": "Users with a university email account (student IT page)",
+    "how": "Create an account with your university email on the MathWorks academia portal; online version also available.",
+    "limits": "Campus-wide licence; individual licence name is MATLAB (Individual).",
+    "source": "https://unitbv.ro/servicii-it.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data"
     ]
    }
   ]
@@ -35314,6 +38533,110 @@
     "groups": [
      "science-maths-data"
     ]
+   },
+   {
+    "name": "Azure DevTools for Education",
+    "category": "software",
+    "summary": "Microsoft programs for education, downloadable for teaching use.",
+    "who": "Students with a BTH account",
+    "how": "Log in with your BTH account",
+    "source": "https://www.bth.se/english/student/during-your-studies/it-tools/access-to-software",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "computing"
+    ]
+   },
+   {
+    "name": "MATLAB",
+    "category": "software",
+    "summary": "Mathematics and programming software, online or as a download.",
+    "who": "Students at BTH, per the page intro",
+    "how": "Use MatLab Online through MathWorks or download the program",
+    "limits": "Versions older than R2023b will not work",
+    "source": "https://www.bth.se/english/student/during-your-studies/it-tools/access-to-software",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "Claro Read Plus",
+    "category": "software",
+    "summary": "Speech synthesis program that reads text aloud.",
+    "who": "Students at BTH, per the page",
+    "how": "Contact ithelpdesk@bth.se for instructions and license key",
+    "source": "https://www.bth.se/english/student/during-your-studies/it-tools/access-to-software",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
+   },
+   {
+    "name": "Claro Spell",
+    "category": "software",
+    "summary": "Spelling support program.",
+    "who": "Students at BTH, per the page",
+    "how": "Contact ithelpdesk@bth.se for instructions and license key",
+    "source": "https://www.bth.se/english/student/during-your-studies/it-tools/access-to-software",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
+   },
+   {
+    "name": "BTHSurvey",
+    "category": "software",
+    "summary": "Online tool for creating surveys.",
+    "who": "Students with a student account",
+    "how": "Log in to BTHSurvey with your student account",
+    "source": "https://www.bth.se/english/student/during-your-studies/it-tools/access-to-software",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
+   },
+   {
+    "name": "Overleaf",
+    "category": "cloud",
+    "summary": "Online LaTeX editor for writing academic documents, offered through the BTH account.",
+    "who": "BTH students",
+    "how": "Use the OverLeaf BTH link on the access-to-software page.",
+    "source": "https://www.bth.se/english/student/during-your-studies/it-tools/access-to-software",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
    }
   ]
  },
@@ -35435,6 +38758,25 @@
     },
     "groups": [
      "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Microsoft Copilot",
+    "category": "ai",
+    "summary": "AI assistant included in the Microsoft 365 package that students get for free.",
+    "who": "Students",
+    "how": "Use it in Microsoft 365 by logging in at m365.cloud.microsoft with your SH account.",
+    "limits": "Available during your studies.",
+    "source": "https://www.sh.se/student/hur-gor-jag/office-365",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage",
+     "ai-tools"
     ]
    }
   ]
@@ -35601,6 +38943,42 @@
     "groups": [
      "computing",
      "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Microsoft Copilot Chat",
+    "category": "ai",
+    "summary": "AI chat assistant for questions, ideas, text editing and simple AI agents",
+    "who": "Students at the University of Gävle",
+    "how": "Sign in with your HiG student account",
+    "limits": "AI can give wrong or incomplete answers; follow your course rules on AI use",
+    "source": "https://www.hig.se/engelska/university-of-gavle/student/during-your-studies/services-and-systems/snabbguider/it-guider/free-software-for-students",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage",
+     "ai-tools"
+    ]
+   },
+   {
+    "name": "Sunet Survey",
+    "category": "cloud",
+    "summary": "Web tool to create online or paper surveys for essays and other work",
+    "who": "Students at the University of Gävle",
+    "how": "Log in to Sunet Survey with your university account",
+    "source": "https://www.hig.se/engelska/university-of-gavle/student/during-your-studies/services-and-systems/snabbguider/it-guider/free-software-for-students",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
     ]
    }
   ]
@@ -36018,6 +39396,140 @@
     },
     "groups": [
      "computing",
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Windows",
+    "category": "software",
+    "summary": "Microsoft Windows 10 and 11 operating systems, offered for download and use",
+    "who": "Students and staff of the university",
+    "how": "Sign in with the university Microsoft account (@kmutnb.ac.th)",
+    "source": "https://icit.kmutnb.ac.th/microsoft-azure-dev-tools-for-teaching/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
+   },
+   {
+    "name": "Visio Professional",
+    "category": "software",
+    "summary": "Microsoft Visio Professional 2021 software for diagrams and flowcharts",
+    "who": "Students and staff of the university",
+    "how": "Sign in with the university Microsoft account (@kmutnb.ac.th)",
+    "source": "https://icit.kmutnb.ac.th/microsoft-azure-dev-tools-for-teaching/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
+   },
+   {
+    "name": "Visual Studio",
+    "category": "software",
+    "summary": "Microsoft development environment for building software and apps",
+    "who": "Students and staff of the university",
+    "how": "Sign in with the university Microsoft account (@kmutnb.ac.th)",
+    "source": "https://icit.kmutnb.ac.th/microsoft-azure-dev-tools-for-teaching/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
+   },
+   {
+    "name": "SQL Server 2019",
+    "category": "software",
+    "summary": "Microsoft SQL Server database software",
+    "who": "Students and staff of the university",
+    "how": "Sign in with the university Microsoft account (@kmutnb.ac.th)",
+    "source": "https://icit.kmutnb.ac.th/microsoft-azure-dev-tools-for-teaching/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
+   },
+   {
+    "name": "Microsoft Access",
+    "category": "software",
+    "summary": "Microsoft Access 2021 database application software",
+    "who": "Students and staff of the university",
+    "how": "Sign in with the university Microsoft account (@kmutnb.ac.th)",
+    "source": "https://icit.kmutnb.ac.th/microsoft-azure-dev-tools-for-teaching/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Project Professional",
+    "category": "software",
+    "summary": "Microsoft Project Professional 2021 project planning software",
+    "who": "Students and staff of the university",
+    "how": "Sign in with the university Microsoft account (@kmutnb.ac.th)",
+    "source": "https://icit.kmutnb.ac.th/microsoft-azure-dev-tools-for-teaching/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
+   },
+   {
+    "name": "Google Workspace",
+    "category": "cloud",
+    "summary": "School-provided Google Workspace for Education account with cloud storage",
+    "who": "Students (the storage guideline covers students)",
+    "source": "https://icit.kmutnb.ac.th/microsoft-azure-dev-tools-for-teaching/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "cloud",
+    "summary": "School-provided Microsoft 365 account with cloud storage",
+    "who": "Students (the storage guideline covers students)",
+    "source": "https://icit.kmutnb.ac.th/microsoft-azure-dev-tools-for-teaching/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
      "office-notes-storage"
     ]
    }
@@ -36563,6 +40075,58 @@
     "groups": [
      "other"
     ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Cloud office suite with Office apps, Teams, SharePoint and OneDrive storage, provided by the school.",
+    "who": "Students and staff with a school account",
+    "how": "Log in with the school o365 account and NID password",
+    "limits": "Turn on multi-factor authentication (MFA) before first use",
+    "source": "https://its.fcu.edu.tw/m365o365",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Copilot Chat",
+    "category": "ai",
+    "summary": "AI chat assistant for writing, translating, summarizing and analysing uploaded files.",
+    "who": "Students and staff",
+    "how": "Sign in with the school account",
+    "source": "https://its.fcu.edu.tw/m365o365",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "ai-tools"
+    ]
+   },
+   {
+    "name": "OneDrive",
+    "category": "storage",
+    "summary": "Personal cloud storage with file sharing and desktop file sync.",
+    "who": "Campus staff and students with a school account",
+    "how": "Log in with the school o365 account and NID password",
+    "source": "https://its.fcu.edu.tw/m365o365",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
    }
   ]
  },
@@ -36643,6 +40207,39 @@
     "groups": [
      "writing-languages-humanities"
     ]
+   },
+   {
+    "name": "Kaspersky",
+    "category": "software",
+    "summary": "Antivirus software that the school has licensed for student computers.",
+    "who": "Students (school licence for student computers)",
+    "source": "https://website.ncyu.edu.tw/lib/Contents?nodeId=63064",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft Office under a school licence; students can download and install it using the school's guide.",
+    "who": "Students (school licence, listed for student computers)",
+    "how": "Follow the school's Office download and install guide linked on the page.",
+    "source": "https://website.ncyu.edu.tw/lib/Contents?nodeId=63064",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
    }
   ]
  },
@@ -36667,6 +40264,24 @@
     },
     "groups": [
      "computing",
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Office apps and cloud documents, with university campus accounts.",
+    "who": "Students, staff and faculty with campus accounts",
+    "how": "Log in at portal.office.com with your student ID @live.yuntech.edu.tw",
+    "limits": "Students get 1 GB of OneDrive storage",
+    "source": "https://tcx.yuntech.edu.tw/index.php/school-software/item/152-office-365",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
      "office-notes-storage"
     ]
    }
@@ -36715,6 +40330,24 @@
     "found_by": "script",
     "link": {
      "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "OneDrive",
+    "category": "storage",
+    "summary": "Personal cloud storage for files, with 1 TB space.",
+    "who": "Students and staff of KROK University",
+    "how": "Get the university account from the IT centre (room 002)",
+    "limits": "1 TB storage",
+    "source": "https://www.krok.edu.ua/ua/office-365",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
      "day": "2026-12-31"
     },
     "groups": [
@@ -36792,6 +40425,22 @@
     "found_by": "script",
     "link": {
      "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "OneDrive",
+    "category": "storage",
+    "summary": "Course materials are stored on OneDrive and shared with students.",
+    "who": "Students (access given by the university)",
+    "source": "https://www.donnu.edu.ua/uk/mag-tsyfrovi-finansy-23/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
      "day": "2026-12-31"
     },
     "groups": [
@@ -37439,6 +41088,57 @@
     "groups": [
      "printing"
     ]
+   },
+   {
+    "name": "Adobe Creative Cloud",
+    "category": "software",
+    "summary": "Adobe creative software that the school licenses for use across campus.",
+    "who": "Everyone at Einstein, per the IT page",
+    "how": "Check the licensed software list on the Einstein intranet.",
+    "source": "https://it.einsteinmed.edu/about/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "design-media"
+    ]
+   },
+   {
+    "name": "Zoom",
+    "category": "cloud",
+    "summary": "Video meeting and online conferencing tool under a school licence.",
+    "who": "Everyone at Einstein (licensed software list)",
+    "how": "See the complete licensed software list on the Einstein intranet",
+    "source": "https://it.einsteinmed.edu/about/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
+   },
+   {
+    "name": "Dropbox",
+    "category": "storage",
+    "summary": "Cloud file storage and sharing under a school licence.",
+    "who": "Everyone at Einstein (licensed software list)",
+    "how": "See the complete licensed software list on the Einstein intranet",
+    "source": "https://it.einsteinmed.edu/about/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
    }
   ]
  },
@@ -37806,6 +41506,24 @@
     },
     "groups": [
      "books-library"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "cloud",
+    "summary": "Office 365 web apps for Alliant users, opened from office.com.",
+    "who": "Alliant users (students not named); no price stated",
+    "how": "Open office.com and sign in with your Alliant account",
+    "limits": "Microsoft online services unavailable in some countries",
+    "source": "https://ithelp.alliant.edu/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
     ]
    }
   ]
@@ -74664,6 +78382,23 @@
     },
     "groups": [
      "food"
+    ]
+   },
+   {
+    "name": "Azure Dev Tools for Teaching",
+    "category": "software",
+    "summary": "Microsoft developer and cloud tools for coursework, reached through the college's student access guide.",
+    "who": "Students",
+    "how": "Follow the IT knowledge base article 'Accessing Azure Dev Tools for Teaching'.",
+    "source": "https://massasoit.teamdynamix.com/TDClient/1991/CampusServices/KB/Search?SearchText=%2523microsoft",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "computing"
     ]
    }
   ]
@@ -114212,6 +117947,167 @@
     "groups": [
      "other"
     ]
+   },
+   {
+    "name": "AutoCAD",
+    "category": "software",
+    "summary": "Computer-aided design software for precise 2D and 3D drawings.",
+    "who": "Students, faculty and staff (personal computers)",
+    "how": "Listed on the UTEP Technology Support page for personal computers.",
+    "limits": "Listed as no cost for personal computers.",
+    "source": "https://www.utep.edu/technologysupport/learningremotely.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "engineering-architecture"
+    ]
+   },
+   {
+    "name": "SOLIDWORKS",
+    "category": "software",
+    "summary": "Solid modelling CAD and engineering simulation program.",
+    "who": "Students, faculty and staff (personal computers)",
+    "how": "Listed on the UTEP Technology Support page for personal computers.",
+    "limits": "Listed as no cost for personal computers.",
+    "source": "https://www.utep.edu/technologysupport/learningremotely.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "engineering-architecture"
+    ]
+   },
+   {
+    "name": "ANSYS",
+    "category": "software",
+    "summary": "Engineering simulation software for design and analysis.",
+    "who": "Students, faculty and staff (personal computers)",
+    "how": "Listed on the UTEP Technology Support page for personal computers.",
+    "limits": "Listed as no cost for personal computers.",
+    "source": "https://www.utep.edu/technologysupport/learningremotely.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "engineering-architecture"
+    ]
+   },
+   {
+    "name": "OriginPro",
+    "category": "software",
+    "summary": "Data analysis and graphing software.",
+    "who": "Students, faculty and staff (personal computers)",
+    "how": "Listed on the UTEP Technology Support page for personal computers.",
+    "limits": "Listed as no cost for personal computers.",
+    "source": "https://www.utep.edu/technologysupport/learningremotely.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
+   },
+   {
+    "name": "Microsoft Project",
+    "category": "software",
+    "summary": "Project planning and task management software.",
+    "who": "Students, faculty and staff (personal computers)",
+    "how": "Listed on the UTEP Technology Support page for personal computers.",
+    "limits": "Listed as no cost for personal computers.",
+    "source": "https://www.utep.edu/technologysupport/learningremotely.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Microsoft Visio Professional",
+    "category": "software",
+    "summary": "Diagramming and vector graphics application.",
+    "who": "Students, faculty and staff (personal computers)",
+    "how": "Listed on the UTEP Technology Support page for personal computers.",
+    "limits": "Listed as no cost for personal computers.",
+    "source": "https://www.utep.edu/technologysupport/learningremotely.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Windows Enterprise",
+    "category": "software",
+    "summary": "Microsoft Windows operating system for personal computers.",
+    "who": "Students, faculty and staff (personal computers)",
+    "how": "Listed on the UTEP Technology Support page for personal computers.",
+    "limits": "Listed as no cost for personal computers.",
+    "source": "https://www.utep.edu/technologysupport/learningremotely.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
+   },
+   {
+    "name": "QuestionPro",
+    "category": "cloud",
+    "summary": "Online survey tool with unlimited surveys and responses.",
+    "who": "Everyone at UTEP",
+    "how": "Access the free UTEP QuestionPro account through the login link on the page.",
+    "limits": "Campus-wide licence; support by chat and email from the vendor.",
+    "source": "https://www.utep.edu/technologysupport/servicecatalog/software_pages/soft_questionpro.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
+   },
+   {
+    "name": "Microsoft OneDrive",
+    "category": "storage",
+    "summary": "Cloud storage to save, sync and share Word, Excel and PowerPoint files.",
+    "who": "UTEP students, faculty and staff, on personal computers",
+    "how": "Download the OneDrive app for Mac or Windows",
+    "source": "https://www.utep.edu/technologysupport/learningremotely.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
    }
   ]
  },
@@ -123669,6 +127565,42 @@
     },
     "groups": [
      "job-hunting"
+    ]
+   },
+   {
+    "name": "Citrix Virtual Desktop",
+    "category": "cloud",
+    "summary": "Virtual desktop with lab software (All-purpose Lab Desktop), reachable from almost any device.",
+    "who": "Staff and students",
+    "how": "Connect through Citrix from almost any recent device with internet access.",
+    "limits": "Mostly the same software as the physical PC labs.",
+    "source": "https://services.nwu.ac.za/information-technology/it-student-services",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "computing"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Installed desktop Office apps: Word, Excel, PowerPoint, OneNote, Outlook, and Access and Publisher on PC.",
+    "who": "Staff and students (not students registered for short courses)",
+    "how": "Sign in at portal.office.com with your University#@mynwu.ac.za, then install Office from the portal.",
+    "limits": "Up to 5 PCs or Macs, 5 tablets and 5 phones per user; must go online every 90 days; not on university lab PCs; students back up their own data.",
+    "source": "https://services.nwu.ac.za/information-technology/microsoft-365",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
     ]
    }
   ]

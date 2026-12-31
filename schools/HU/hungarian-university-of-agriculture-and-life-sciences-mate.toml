@@ -22,3 +22,14 @@ limits = "Service is offered in English."
 source = "https://en.uni-mate.hu/faq-student-life"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Web and desktop Office apps such as Word, Excel and PowerPoint."
+who = "Students and staff during their active status"
+how = "Sign in at microsoft365.com with MATE ID (Neptun code for students) plus @uni-mate.hu; desktop version via the IT page."
+limits = "Only during active enrolment or employment."
+source = "https://it.uni-mate.hu/microsoft-365-application"
+checked = 2026-12-31
+found_by = "script"

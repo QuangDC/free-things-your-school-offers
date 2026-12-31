@@ -11,3 +11,76 @@ how = "Log in with your central user ID; see the service portal knowledge base."
 source = "https://www.hs-osnabrueck.de/servicedesk/weitere-it-dienste/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office apps and cloud services for study work."
+who = "Students"
+source = "https://www.hs-osnabrueck.de/en/servicedesk/other-it-services/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Microsoft Azure Dev Tools for Teaching"
+category = "software"
+summary = "Microsoft developer tools and cloud access for learning and teaching."
+who = "Students"
+source = "https://www.hs-osnabrueck.de/en/servicedesk/other-it-services/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Adobe Creative Cloud"
+category = "software"
+summary = "Creative apps for design, photo and video editing."
+who = "Students"
+source = "https://www.hs-osnabrueck.de/en/servicedesk/other-it-services/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "MATLAB"
+category = "software"
+summary = "Software for maths, programming and data analysis."
+who = "Students"
+source = "https://www.hs-osnabrueck.de/en/servicedesk/other-it-services/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "SPSS Statistics"
+category = "software"
+summary = "Statistics software for analysing data."
+who = "Students"
+source = "https://www.hs-osnabrueck.de/en/servicedesk/other-it-services/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Academic Cloud"
+category = "cloud"
+summary = "Cloud service offered by the university for students."
+who = "Students"
+source = "https://www.hs-osnabrueck.de/en/servicedesk/other-it-services/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Zoom"
+category = "cloud"
+summary = "Video meeting software with a licence offered to students."
+who = "Students"
+source = "https://www.hs-osnabrueck.de/en/servicedesk/other-it-services/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Virtual desktops"
+category = "software"
+summary = "Faculty software reached remotely through the faculty's virtual desktops."
+who = "Students"
+how = "Through your faculty's virtual desktops"
+source = "https://www.hs-osnabrueck.de/en/servicedesk/other-it-services/"
+checked = 2026-12-31
+found_by = "script"

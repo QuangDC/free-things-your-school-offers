@@ -3,7 +3,7 @@
 
 **Good for:** Clothes for the interview, photos, skills for your CV.
 
-332 offers · 306 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+333 offers · 307 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -323,6 +323,10 @@
 - **Fachhochschule Erfurt**: [JobTeaser (Career Center)](https://www.fh-erfurt.de/karriere/career-center) 🤖
 - **Hochschule Bremen**: [Career Gate](https://www.hs-bremen.de/studieren/beratung-und-unterstuetzung/studienfinanzierung/) 🤖
 - **Leibniz Universität Hannover**: [Start-up support (Gründungsservice)](https://www.uni-hannover.de/studium/nach-dem-studium) 🤖
+
+## Greece · 1 school
+
+- **American College of Greece**: [LinkedIn Learning](https://www.acg.edu/current-students/it-acg/linkedin-learning/) 🤖
 
 ## Hungary · 2 schools
 

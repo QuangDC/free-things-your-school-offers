@@ -12,3 +12,14 @@ limits = "Install on up to 5 PCs or Macs."
 source = "https://www.krok.edu.ua/ua/office-365"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "OneDrive"
+category = "storage"
+summary = "Personal cloud storage for files, with 1 TB space."
+who = "Students and staff of KROK University"
+how = "Get the university account from the IT centre (room 002)"
+limits = "1 TB storage"
+source = "https://www.krok.edu.ua/ua/office-365"
+checked = 2026-12-31
+found_by = "script"

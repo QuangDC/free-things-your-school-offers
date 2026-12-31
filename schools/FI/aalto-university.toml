@@ -10,3 +10,24 @@ who = "Aalto students"
 source = "https://www.aalto.fi/en/it-services"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "MATLAB"
+category = "software"
+summary = "Software for numeric computing, programming and data analysis, installed on your own computer."
+who = "Aalto students (enrolled attending students with an Aalto ID) and staff"
+how = "Download via download.aalto.fi or Aalto Onthehub, with Aalto login"
+limits = "Needs an Aalto login. Students must be enrolled attending students with an Aalto ID."
+source = "https://www.aalto.fi/en/services/free-software-for-home-computers"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Zoom"
+category = "cloud"
+summary = "Video meetings, online chat and mobile collaboration tool."
+who = "Staff and students at Aalto University"
+how = "Supported by Aalto IT Services; see the Zoom quick guide"
+source = "https://www.aalto.fi/en/services/it-services-for-research"
+checked = 2026-12-31
+found_by = "script"

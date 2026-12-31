@@ -12,3 +12,14 @@ limits = "Requires the school's unified identity login"
 source = "http://software.neu.edu.cn/2026/1013/c12125a480501/page.htm"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Foxit PDF Editor"
+category = "software"
+summary = "Advanced PDF editor for creating, converting, editing, OCR and printing PDF files."
+who = "All students and teachers of Northeastern University"
+how = "Download the education version from Foxit's site, then activate with the university CARSI login."
+limits = "Activation needed on first use; CARSI login works on Windows only; Mac version needs the January release."
+source = "http://software.neu.edu.cn/2020/1202/c8248a200780/page.htm"
+checked = 2026-12-31
+found_by = "script"

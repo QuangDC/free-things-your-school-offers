@@ -23,3 +23,13 @@ limits = "Any medical treatment needed after the check-up or counselling is paid
 source = "https://www.tuins.ac.jp/campuslife/health/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office apps such as Word and Excel, installed on own computers."
+who = "Enrolled students (在学生)"
+how = "Contact the information centre (情報センター) for details."
+source = "https://www.tuins.ac.jp/campuslife/insc/"
+checked = 2026-12-31
+found_by = "script"

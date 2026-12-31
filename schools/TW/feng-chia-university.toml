@@ -12,3 +12,34 @@ limits = "Only for students who meet the low-income household requirement."
 source = "http://www.fcu.edu.tw/finance/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Cloud office suite with Office apps, Teams, SharePoint and OneDrive storage, provided by the school."
+who = "Students and staff with a school account"
+how = "Log in with the school o365 account and NID password"
+limits = "Turn on multi-factor authentication (MFA) before first use"
+source = "https://its.fcu.edu.tw/m365o365"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Copilot Chat"
+category = "ai"
+summary = "AI chat assistant for writing, translating, summarizing and analysing uploaded files."
+who = "Students and staff"
+how = "Sign in with the school account"
+source = "https://its.fcu.edu.tw/m365o365"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "OneDrive"
+category = "storage"
+summary = "Personal cloud storage with file sharing and desktop file sync."
+who = "Campus staff and students with a school account"
+how = "Log in with the school o365 account and NID password"
+source = "https://its.fcu.edu.tw/m365o365"
+checked = 2026-12-31
+found_by = "script"

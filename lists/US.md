@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # United States
 
-**4525 offers · 1375 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**4539 offers · 1375 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
@@ -15,14 +15,14 @@ Press a school to see what it offers, sorted by field of study.
 - **[Alamance Community College](US/alamance-community-college.md)** · 3 offers, 2 software and subscriptions
 - **[Alamo Colleges District](US/alamo-colleges-district.md)** · 7 offers, 2 software and subscriptions
 - **[Alaska Pacific University](US/alaska-pacific-university.md)** · 1 offer
-- **[Albert Einstein College of Medicine](US/albert-einstein-college-of-medicine.md)** · 2 offers
+- **[Albert Einstein College of Medicine](US/albert-einstein-college-of-medicine.md)** · 5 offers, 3 software and subscriptions
 - **[Albion College](US/albion-college.md)** · 4 offers, 2 software and subscriptions
 - **[Alexandria Technical & Community College](US/alexandria-technical-community-college.md)** · 4 offers, 1 software and subscriptions
 - **[Alfred University](US/alfred-university.md)** · 4 offers, 1 software and subscriptions
 - **[Allan Hancock College](US/allan-hancock-college.md)** · 3 offers
 - **[Allen College](US/allen-college.md)** · 1 offer
 - **[Allen University](US/allen-university.md)** · 1 offer
-- **[Alliant International University](US/alliant-international-university.md)** · 2 offers
+- **[Alliant International University](US/alliant-international-university.md)** · 3 offers, 1 software and subscriptions
 - **[Alma College](US/alma-college.md)** · 3 offers
 - **[Alvernia University](US/alvernia-university.md)** · 3 offers, 1 software and subscriptions
 - **[Alverno College](US/alverno-college.md)** · 2 offers, 1 software and subscriptions
@@ -631,7 +631,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[Marywood University](US/marywood-university.md)** · 3 offers, 2 software and subscriptions
 - **[Massachusetts Bay Community College](US/massachusetts-bay-community-college.md)** · 4 offers, 2 software and subscriptions
 - **[Massachusetts Institute of Technology](US/massachusetts-institute-of-technology.md)** · 5 offers, 3 software and subscriptions
-- **[Massasoit Community College](US/massasoit-community-college.md)** · 5 offers, 1 software and subscriptions
+- **[Massasoit Community College](US/massasoit-community-college.md)** · 6 offers, 2 software and subscriptions
 - **[Mat-Su College](US/mat-su-college.md)** · 1 offer
 - **[Mayland Community College](US/mayland-community-college.md)** · 3 offers, 1 software and subscriptions
 - **[Mayo Clinic College of Medicine and Science](US/mayo-clinic-college-of-medicine-and-science.md)** · 3 offers
@@ -1248,7 +1248,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[University of Tampa](US/university-of-tampa.md)** · 2 offers
 - **[University of Tennessee at Chattanooga](US/university-of-tennessee-at-chattanooga.md)** · 2 offers
 - **[University of Tennessee, Knoxville](US/university-of-tennessee-knoxville.md)** · 5 offers, 2 software and subscriptions
-- **[University of Texas at El Paso](US/university-of-texas-at-el-paso.md)** · 2 offers, 1 software and subscriptions
+- **[University of Texas at El Paso](US/university-of-texas-at-el-paso.md)** · 11 offers, 10 software and subscriptions
 - **[University of Texas at Rio Grande Valley](US/university-of-texas-at-rio-grande-valley.md)** · 3 offers, 1 software and subscriptions
 - **[University of Texas Medical Branch](US/university-of-texas-medical-branch.md)** · 2 offers
 - **[University of Texas Southwestern Medical Center](US/university-of-texas-southwestern-medical-center.md)** · 3 offers, 1 software and subscriptions

@@ -11,3 +11,23 @@ limits = "Recent graduates are also included."
 source = "https://www.luiss.it/en/university/luiss-life/services-and-opportunities"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Latest Microsoft Office suite (Word, Excel, PowerPoint and more), free to download for Luiss students."
+who = "Students with a Luiss account"
+how = "Log in at cloudmail.luiss.it and open the options menu at the top left"
+source = "https://www.luiss.it/en/university/luiss-life/enrolled-students/digital-learning"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "OneDrive"
+category = "storage"
+summary = "Cloud storage for documents, photos and videos, available with the Luiss account."
+who = "Students with a Luiss account"
+how = "Available through your Luiss Microsoft 365 account"
+source = "https://www.luiss.it/en/university/luiss-life/enrolled-students/digital-learning"
+checked = 2026-12-31
+found_by = "script"
