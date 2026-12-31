@@ -31,3 +31,14 @@ limits = "Six free counseling sessions."
 source = "https://www.carrollcc.edu/resources/health-wellness-safety/student-care-and-integrity/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Virtual Reality Lab"
+category = "other"
+summary = "Free access to an extensive catalog of virtual reality experiences in the campus VR Lab."
+who = "Carroll Community College students (also faculty and staff)"
+how = "Visit room A132C in the Great Hall with your Carroll ID, or email VR@carrollcc.edu."
+limits = "Carroll ID and advance appointment required."
+source = "https://www.carrollcc.edu/resources/online-learning-technology/virtual-reality-lab/"
+checked = 2026-12-31
+found_by = "script"

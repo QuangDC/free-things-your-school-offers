@@ -71,3 +71,13 @@ limits = "Offered during fall and spring semesters only. Breakfast and lunch run
 source = "https://www.contracosta.edu/student-support/basic-needs/campus-resource-guide/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Microsoft Office 365 software download for Contra Costa College students."
+who = "Contra Costa College students"
+how = "Download through the link on the CCC Library technology loans page."
+source = "https://libguides.contracosta.edu/students/tech"
+checked = 2026-12-31
+found_by = "script"

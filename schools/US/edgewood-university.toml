@@ -11,3 +11,13 @@ how = "Ride the remote-parking shuttle; contact Campus Security for information.
 source = "https://www.edgewood.edu/student-life/parking-and-safety/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential mental health services including individual counselling through Personal Counseling Services."
+who = "Edgewood University students"
+how = "Contact Personal Counseling Services in the Wellness Center."
+source = "https://www.edgewood.edu/student-life/wellness/counseling/mental-health-resources/"
+checked = 2026-12-31
+found_by = "script"

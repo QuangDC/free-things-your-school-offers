@@ -76,3 +76,14 @@ who = "UniSQ students"
 limits = "Up to 10 sessions per year."
 source = "https://www.unisq.edu.au/current-students/services-and-support/accessibility-wellbeing-and-equity/mental-health-and-wellbeing"
 checked = 2026-12-30
+
+[[offers]]
+name = "Student Guild Free Breakfast"
+category = "food"
+summary = "Recurring weekly free breakfast hosted by UniSQ Student Guild and Students as Partners."
+who = "UniSQ students"
+how = "Register to attend via the UniSQ event page and go to Challinor Court, UniSQ Ipswich."
+limits = "Registration is required; alternating weekly on Tuesdays and Wednesdays, 9:00–11:00am at UniSQ Ipswich."
+source = "https://www.unisq.edu.au/current-students/student-life-and-opportunities/student-events/2026/12/sg-free-breakfast/sg-free-breakfast-9-dec-ipswich"
+checked = 2026-12-31
+found_by = "script"

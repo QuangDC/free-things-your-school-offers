@@ -22,3 +22,24 @@ how = "Join one of the 18 student associations."
 source = "https://unibuc.ro/student-ub/asociatii-studentesti/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Learning support (Centrul de Învățare UB)"
+category = "learning"
+summary = "Free coaching, counselling, and specialized training to build critical thinking, collaboration, and academic skills."
+who = "All University of Bucharest students"
+how = "Access through Centrul de Învățare UB."
+source = "https://unibuc.ro/student-ub/servicii-de-suport-studenti/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Peer psychological support (CAIPE)"
+category = "health"
+summary = "Online peer psychological support delivered by clinical psychology master's students for emotional or adjustment issues."
+who = "All University of Bucharest students"
+how = "Access through the CAIPE university clinic."
+limits = "Maximum 10 one-hour sessions, held online."
+source = "https://unibuc.ro/student-ub/servicii-de-suport-studenti/"
+checked = 2026-12-31
+found_by = "script"

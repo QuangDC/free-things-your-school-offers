@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Brigham Young University–Hawaii
 
-**4 offers** · [School website](https://www.byuh.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/brigham-young-universityhawaii.toml)
+**5 offers** · [School website](https://www.byuh.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/brigham-young-universityhawaii.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -19,6 +19,10 @@ Details for each one are under its field below.
 ## Laptops and equipment to borrow · 1
 
 - **[Laptops for students](https://academiccommons.byuh.edu/)**: Laptops provided by the school. Check out with a valid student ID at the Academic Commons. *For: Students.* Checked 2026-12-30 ❔ 🤖
+
+## Books and library · 1
+
+- **[Interlibrary loan](https://library.byuh.edu/library-policies)**: Borrow books or get journal articles from other libraries when BYUH Library does not own them. Create an ILL account at illiad.lib.byu.edu/illiad/HWI/Logon.html with your BYUH email and pick up books at the Circulation Desk. *For: Current students and employees.* Checked 2026-12-31 ✅ 🤖
 
 ## Health, counselling and gym · 1
 

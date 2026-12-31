@@ -72,3 +72,14 @@ limits = "Needed only when your instructor asks for it"
 source = "https://www.udel.edu/content/udel/en/home/it/ask-it/for-students/technology-resources"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Ride Safe Program"
+category = "transport"
+summary = "Free campus safety escort ride service from any UD location and specific off-campus areas."
+who = "UD students, employees, and campus community"
+how = "Call (302) 831-RIDE, use the LiveSafe app, or use a blue light emergency phone."
+limits = "University locations and specific off-campus areas only."
+source = "https://www.udel.edu/students/safety/"
+checked = 2026-12-31
+found_by = "script"

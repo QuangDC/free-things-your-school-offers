@@ -22,3 +22,13 @@ how = "Visit the Dolphin Pantry in Arroyo Hall, room 114"
 source = "https://www.csuci.edu/student-life/basic-needs/resources.html"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "LinkedIn Learning"
+category = "learning"
+summary = "Self-paced video-based training covering Microsoft Office, Adobe Creative Suite, SPSS, and hundreds of other subjects."
+who = "CSUCI students"
+how = "Access LinkedIn Learning through the myCI portal."
+source = "https://www.csuci.edu/office-departments/its/newtoci/"
+checked = 2026-12-31
+found_by = "script"

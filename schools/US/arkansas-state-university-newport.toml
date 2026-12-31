@@ -10,3 +10,23 @@ who = "Students."
 source = "https://www.asun.edu/student-services/library.php"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free campus counseling services, including emergency consultations."
+who = "ASU-Newport students"
+how = "Contact ASUN campus counselors."
+source = "https://www.asun.edu/student-services/TitleIX.php"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Career closet"
+category = "career"
+summary = "Free professional attire for campus events, community engagements, and job interviews."
+who = "ASUN students"
+how = "Visit Walton Hall on the Newport campus, or request on-site access at other ASUN locations."
+source = "https://www.asun.edu/student-services/career_services.php"
+checked = 2026-12-31
+found_by = "script"

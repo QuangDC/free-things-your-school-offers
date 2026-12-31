@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Coventry University
 
-**3 offers** · [School website](https://www.coventry.ac.uk) · [All schools in United Kingdom](../GB.md) · [Edit this school](../../schools/GB/coventry-university.toml)
+**4 offers** · [School website](https://www.coventry.ac.uk) · [All schools in United Kingdom](../GB.md) · [Edit this school](../../schools/GB/coventry-university.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -22,3 +22,7 @@ Details for each one are under its field below.
 ## Laptops and equipment to borrow · 1
 
 - **[Free laptop loans (CU London)](https://www.coventry.ac.uk/cul/life-at-cul/student-support/)**: CU London students can borrow laptops from the library free of charge. Loans only; CU London campuses (Dagenham, Greenwich) only. *For: Students.* Checked 2026-12-30 ✅ 🤖
+
+## Health, counselling and gym · 1
+
+- **[Spectrum.Life](https://www.coventry.ac.uk/student-central/coventry/student-wellbeing/spectrum-life/)**: 24/7 confidential wellbeing platform offering counselling in 35+ languages, live chat/phone support, fitness, nutrition, and sleep tools. Register on the Spectrum.Life website using organisation code CovUni, or call 0800 0318227 (UK) to book counselling. *For: All Coventry University students.* Checked 2026-12-31 ✅ 🤖

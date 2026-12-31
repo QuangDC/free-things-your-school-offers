@@ -22,3 +22,14 @@ limits = "Must be actively enrolled in the current academic term."
 source = "https://libanswers.plymouth.edu/faq/26443"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Ice Arena public skating"
+category = "culture"
+summary = "Free admission to all public skating sessions at the Plymouth State University Ice Arena."
+who = "Plymouth State University students with a valid PSU ID"
+how = "Show your valid PSU ID at the PSU Ice Arena during public skating sessions."
+limits = "Skate rental costs $4.00. Excludes hockey hours and Friday Night House Party."
+source = "https://www.plymouth.edu/campus-life/ice-arena"
+checked = 2026-12-31
+found_by = "script"

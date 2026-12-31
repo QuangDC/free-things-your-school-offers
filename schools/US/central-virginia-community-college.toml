@@ -30,3 +30,25 @@ who = "VCCS students"
 source = "https://centralvirginia.edu/technology-support"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Printing (5 pages/day)"
+category = "printing"
+summary = "First five pages printed from Library computers each day are free; additional pages cost $0.05 each."
+who = "Library users / students"
+how = "Print from any CVCC Library computer."
+limits = "First 5 pages per day are free; $0.05/page after that. Blank or header-only pages are not charged."
+source = "https://centralvirginia.edu/library-policies"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Interlibrary loan"
+category = "library"
+summary = "Borrow books and periodical articles from other libraries, including mail/shipping for distance students."
+who = "Current CVCC faculty, staff, and students (including distance students)"
+how = "Submit an Interlibrary Loan Request form online or at the circulation desk."
+limits = "Strives to fill requests for free; if a fee applies, you may pay or cancel. Not for alumni or community."
+source = "https://centralvirginia.edu/library-policies"
+checked = 2026-12-31
+found_by = "script"

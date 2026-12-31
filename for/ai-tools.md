@@ -3,7 +3,7 @@
 
 **Good for:** Explaining, summarising, coding help. Check your course rules first.
 
-124 offers · 113 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+125 offers · 114 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -101,13 +101,14 @@
 
 - **University of Graz**: [StudiGPT](https://www.uni-graz.at/de/studium/rund-ums-studium/it-services/) 🤖
 
-## Canada · 6 schools
+## Canada · 7 schools
 
 - **Conestoga College**: [Grammarly](https://lib.conestogac.on.ca/grammarly) 🤖
 - **MacEwan University**: [Grammarly](https://library.macewan.ca/research-and-writing/grammarly) 🤖
 - **Mount Royal University**: [Google Gemini](https://www.mtroyal.ca/AI/index.htm) 🤖
 - **Nicola Valley Institute of Technology**: [Grammarly](https://www.nvit.ca/students/current-students/tech-access/) 🤖
 - **University of Alberta**: [Google Gemini and Gemini Notebook (NotebookLM)](https://guides.library.ualberta.ca/generative-ai/which-tool)
+- **University of Toronto**: [Microsoft 365 Copilot Chat](https://easi.its.utoronto.ca/shared-services/office365/m365-copilot/) 🤖
 - **York University**: [Microsoft Copilot](https://www.yorku.ca/uit/student-services/ai/) 🤖
 
 ## China mainland · 2 schools

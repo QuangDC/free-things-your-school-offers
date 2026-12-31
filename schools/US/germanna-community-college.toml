@@ -42,3 +42,14 @@ who = "All Germanna students"
 source = "https://germanna.edu/academic-center-excellence/technology-resources-students"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Laptops for students"
+category = "hardware"
+summary = "Free loan of Windows laptops from the Germanna Community College libraries."
+who = "Students"
+how = "Borrow from the Germanna libraries under their Equipment Guidelines."
+limits = "Subject to availability; follow library borrowing rules and time limits."
+source = "https://germanna.edu/student-experience/personal-support/technology-resources"
+checked = 2026-12-31
+found_by = "script"

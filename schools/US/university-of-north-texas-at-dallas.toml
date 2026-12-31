@@ -32,3 +32,13 @@ how = "Use the View Resource link on the career center page and log in."
 source = "https://celcs.untdallas.edu/resources/linkedin-learning/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Office productivity suite including Word, Excel, PowerPoint, and related apps."
+who = "Currently enrolled UNT Dallas students"
+how = "Access via your UNT Dallas student Microsoft 365 account."
+source = "https://www.untdallas.edu/dlit/for-students/software.php"
+checked = 2026-12-31
+found_by = "script"

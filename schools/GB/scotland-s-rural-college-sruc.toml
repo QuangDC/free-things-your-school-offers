@@ -86,3 +86,14 @@ limits = "Only through the Virtual PC."
 source = "https://www.sruc.ac.uk/study-with-us/student-life/student-support/it-support/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Period products"
+category = "health"
+summary = "Single-use, reusable, and bulk sanitary products available on campus across toilets, residences, and student services."
+who = "All students"
+how = "Collect in toilets or residences, or order via the mySRUC app or student welfare services."
+limits = "Provided under the Scottish Government period products requirement."
+source = "https://www.sruc.ac.uk/study-with-us/student-life/student-support/health-safety-wellbeing/keeping-on-top-of-your-general-health/"
+checked = 2026-12-31
+found_by = "script"

@@ -23,3 +23,13 @@ limits = "Only through the college portal link; going to LinkedIn Learning direc
 source = "https://indianhills.edu/online/linkedinlearning.php"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential counseling and prevention resources for personal, academic, or athletic concerns."
+who = "All currently enrolled IHCC students"
+how = "Call the Counseling & Prevention Resource Center (CPRC) at (641) 683-5152."
+source = "https://indianhills.edu/life/cprc/index.php"
+checked = 2026-12-31
+found_by = "script"

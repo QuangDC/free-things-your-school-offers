@@ -22,3 +22,14 @@ how = "Stop by the Office of Student Life."
 source = "https://www.utmb.edu/studentlife/home"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Campus shuttle bus"
+category = "transport"
+summary = "Wheelchair-accessible campus shuttle buses free to ride with a current UTMB ID."
+who = "All UTMB students"
+how = "Show your current UTMB ID when boarding."
+limits = "Current UTMB ID required."
+source = "https://www.utmb.edu/studentservices/students-with-disabilities"
+checked = 2026-12-31
+found_by = "script"

@@ -42,3 +42,36 @@ limits = "Over 3,000 free courses; other courses are paid."
 source = "https://careereducation.rochester.edu/resources/coursera/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "MATLAB"
+category = "software"
+summary = "Technical computing platform for data analysis, modeling, and simulation, including all toolboxes and self-paced training."
+who = "SAS, Hajim, Simon School, Warner School, and LLE students (also faculty and staff)"
+how = "Access through the University of Rochester MATLAB Portal (login required)."
+limits = "Free only for listed schools/units; others pay $330/year."
+source = "https://tech.rochester.edu/software/matlab/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "SPSS"
+category = "software"
+summary = "Statistical analysis and data management software (SPSS 32; AMOS 32 for Windows)."
+who = "SAS, Hajim, SMD, Warner School, and School of Nursing students (also eligible faculty/staff)"
+how = "Download via the IT software page and request an activation key from the UR Tech Store."
+limits = "Free only for listed schools; others pay $285 (SPSS) or $185 (AMOS). AMOS is Windows only."
+source = "https://tech.rochester.edu/software/spss-amos/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Azure Dev Tools for Teaching"
+category = "software"
+summary = "Microsoft development tools and server technologies such as Visual Studio for coursework and research."
+who = "Eligible University of Rochester students (also faculty)"
+how = "Log in to the Azure Dev Tools for Teaching portal, view your key, and download the installer."
+limits = "Educational use only (coursework, instruction, research, skill development)."
+source = "https://tech.rochester.edu/software/microsoft-imagine/"
+checked = 2026-12-31
+found_by = "script"

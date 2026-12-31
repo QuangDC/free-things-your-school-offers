@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # University of Wisconsin-Stevens Point
 
-**6 offers** · [School website](https://www.uwsp.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/university-of-wisconsin-stevens-point.toml)
+**8 offers** · [School website](https://www.uwsp.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/university-of-wisconsin-stevens-point.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -31,3 +31,8 @@ Details for each one are under its field below.
 ## Legal, tax and money help · 1
 
 - **[Legal help](https://www.uwsp.edu/dean-of-students/sls/)**: Basic legal advice or help. For legal problems in Wisconsin; advice comes from an independent provider, not the university. Get started with Law for Learners from the Student Legal Services page. *For: Registered students at all UW-Stevens Point campuses.* Checked 2026-12-30 ✅ 🤖
+
+## Museums, films, sport and fun · 2
+
+- **[Athletic event admission](https://www.uwsp.edu/dean-of-students/student-resources/campus-life-resources/)**: Free student admission to UWSP athletic events with a student ID. Show your UWSP student ID at athletic events. *For: UWSP students.* Checked 2026-12-31 ✅ 🤖
+- **[Campus event admission](https://www.uwsp.edu/dean-of-students/student-resources/campus-life-resources/)**: Most Campus Activities & Student Engagement events are free for students with a UWSP ID. Most events are free; not all events. Show your UWSP student ID at campus events. *For: UWSP students.* Checked 2026-12-31 ✅ 🤖

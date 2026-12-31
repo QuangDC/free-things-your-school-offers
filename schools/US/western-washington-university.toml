@@ -11,3 +11,14 @@ how = "Ask at the Student Technology Center (STC) in Haggard Hall."
 source = "https://library.wwu.edu/computers-wifi-and-printing"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "On-campus athletic event tickets"
+category = "culture"
+summary = "Free admission to on-campus WWU Vikings athletic events."
+who = "All current Western Washington University students"
+how = "Attend on-campus athletic events as a current student."
+limits = "On-campus athletic events only."
+source = "https://www.wwu.edu/student-experience"
+checked = 2026-12-31
+found_by = "script"

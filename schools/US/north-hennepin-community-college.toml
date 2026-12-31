@@ -31,3 +31,13 @@ how = "Follow the article \"Microsoft Office for Personal Use\" in the NHCC know
 source = "https://services.nhcc.edu/TDClient/2201/Portal/KB/Category/18595/Microsoft-Office-365"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential personal counseling and consultation to support personal development and well-being."
+who = "NHCC students"
+how = "Contact NHCC Counseling Services."
+source = "https://www.nhcc.edu/student-resources/counseling-and-basic-needs/student-basic-needs-resources"
+checked = 2026-12-31
+found_by = "script"

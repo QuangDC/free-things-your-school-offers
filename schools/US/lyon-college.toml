@@ -10,3 +10,14 @@ who = "Students and staff."
 source = "https://www.lyon.edu/campus-life-old"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Free Store (clothing & career attire)"
+category = "career"
+summary = "Free shop stocked with casual clothing, winter wear, and formal/business attire for jobs and internships."
+who = "Lyon College students (also staff and faculty)"
+how = "Visit the Campus Ministry House at 22nd and Highland Street, or contact chaplain@lyon.edu."
+limits = "Inventory rotates with seasons."
+source = "https://www.lyon.edu/free-store"
+checked = 2026-12-31
+found_by = "script"

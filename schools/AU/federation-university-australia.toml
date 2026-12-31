@@ -49,3 +49,14 @@ who = "Students with appeals, complaints or difficult situations at university."
 limits = "Staff cannot give legal advice; they can point you to outside free legal services."
 source = "https://www.federation.edu.au/students/wellbeing/student-advocacy/"
 checked = 2026-12-30
+
+[[offers]]
+name = "Oracle MyLearn"
+category = "learning"
+summary = "Free online training, digital badges, and Oracle certification exam preparation via Oracle MyLearn."
+who = "Federation University IT students"
+how = "Access through Federation University's Information Technology resources page."
+limits = "IT students only."
+source = "https://www.federation.edu.au/students/student-essentials/your-course-resources/information-technology-resources/"
+checked = 2026-12-31
+found_by = "script"

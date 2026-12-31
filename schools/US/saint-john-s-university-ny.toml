@@ -11,3 +11,13 @@ limits = "Full services need 6+ credits; others get consultation and referral."
 source = "https://www.stjohns.edu/life-st-johns/health-and-wellness/counseling-and-psychological-services"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free download of Microsoft Office 365 for Mac and Windows via the student Microsoft 365 account."
+who = "St. John's University students"
+how = "Download through your SJU Microsoft Office 365 account."
+source = "https://www.stjohns.edu/office-information-technology/technology-labs-and-resources/partnering-technology-webstores-personal-purchases"
+checked = 2026-12-31
+found_by = "script"

@@ -1,13 +1,13 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Boston University
 
-**4 offers** · [School website](https://www.bu.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/boston-university.toml)
+**5 offers** · [School website](https://www.bu.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/boston-university.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 3
+## Software and subscriptions · 4
 
-[Adobe Creative Cloud (university license)](https://www.bu.edu/tech/services/teaching/digital-multimedia-production/adobe-creative-cloud/), [MATLAB (no charge for students)](https://www.bu.edu/tech/support/software/), [New York Times](https://www.bu.edu/library/find-access/searching-online/news-newspapers/)
+[Adobe Creative Cloud (university license)](https://www.bu.edu/tech/services/teaching/digital-multimedia-production/adobe-creative-cloud/), [MATLAB (no charge for students)](https://www.bu.edu/tech/support/software/), [Microsoft 365](https://www.bu.edu/tech/services/cccs/desktop/distribution/microsoft/), [New York Times](https://www.bu.edu/library/find-access/searching-online/news-newspapers/)
 
 Details for each one are under its field below.
 
@@ -22,6 +22,10 @@ Details for each one are under its field below.
 ## Writing, languages, journalism and humanities · 1
 
 - **[New York Times](https://www.bu.edu/library/find-access/searching-online/news-newspapers/)**: Digital access to the New York Times. *For: Students and staff.* Checked 2026-12-30 ❔ 🤖
+
+## Papers, notes and storage · 1
+
+- **[Microsoft 365](https://www.bu.edu/tech/services/cccs/desktop/distribution/microsoft/)**: Most up-to-date version of Microsoft Office available for students to download at no cost. Download from bu.edu/tech/studentoffice using your BU login name and Kerberos password. *For: Currently enrolled Boston University students.* Checked 2026-12-31 ✅ 🤖
 
 ## Laptops and equipment to borrow · 1
 

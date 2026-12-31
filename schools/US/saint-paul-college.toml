@@ -41,3 +41,35 @@ limits = "Web-only access at admission; desktop app access comes after registeri
 source = "https://services.saintpaul.edu/TDClient/117/Portal/KB/Category/914/Office-365-for-Students"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Mantra Health"
+category = "health"
+summary = "Virtual mental health platform offering self-care courses, emotional wellness coaching, peer support, 24/7 crisis line, and therapy."
+who = "Saint Paul College students"
+how = "Sign up at Mantra Health's Care Hub or mobile app with your school email."
+limits = "Up to 12 therapy sessions per year; coaching is 8–12 weeks of sessions."
+source = "https://www.saintpaul.edu/student-services/mental-health-counseling/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Togetherall"
+category = "health"
+summary = "Anonymous 24/7 online peer-to-peer mental health support community monitored by professionals."
+who = "Saint Paul College students"
+how = "Join through the Mantra Health Care Hub / mental health counseling page with your school email."
+source = "https://www.saintpaul.edu/student-services/mental-health-counseling/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "OneDrive (1TB)"
+category = "storage"
+summary = "1 TB of online cloud storage through Microsoft 365 OneDrive."
+who = "Saint Paul College students"
+how = "Access via your Microsoft 365 student account."
+limits = "1 TB storage."
+source = "https://services.saintpaul.edu/TDClient/117/Portal/KB/Category/678/Office-365"
+checked = 2026-12-31
+found_by = "script"

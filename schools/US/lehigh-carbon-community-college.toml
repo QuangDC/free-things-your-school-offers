@@ -23,3 +23,13 @@ limits = "Subject to availability."
 source = "https://www.lccc.edu/academics/library/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential on-campus counseling services to help students manage stress, transitions, and personal challenges."
+who = "All LCCC students"
+how = "Visit Counseling Services (first-come, first-served; same-day emergency help often available)."
+source = "https://www.lccc.edu/student-experience/student-services/counseling-center-services/"
+checked = 2026-12-31
+found_by = "script"

@@ -61,3 +61,13 @@ how = "Visit the Fitzsimons Credit Union Success Station."
 source = "https://ccaurora.edu/news-press/press-release/fitzsimons-credit-union-success-station-opens/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "TimelyCare"
+category = "health"
+summary = "Virtual mental health care and therapy platform including 24/7 TalkNow emotional support."
+who = "Currently enrolled CCA students"
+how = "Visit TimelyCare or download the app and register with your CCA school email."
+source = "https://ccaurora.edu/students/division-of-student-success/student-support-services/mental-health-counseling/"
+checked = 2026-12-31
+found_by = "script"

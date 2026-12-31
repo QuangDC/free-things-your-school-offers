@@ -12,3 +12,25 @@ limits = "Used only when the publication is not openly available"
 source = "https://library.knuba.edu.ua/acm-digital-library/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Coursera"
+category = "learning"
+summary = "Free one-year access to over 5,200 paid courses and 2,200 projects on Coursera for KNUCA students."
+who = "KNUCA students"
+how = "Register via the KNUCA Coursera program link or email courceraknuba@knuba.edu.ua from a knuba.edu.ua address."
+limits = "One-year access; requires a knuba.edu.ua corporate email."
+source = "https://www.knuba.edu.ua/bezkoshtovni-osvitni-kursi-dlya-studentiv-knuba-pid-chas-vijni"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "EdX"
+category = "learning"
+summary = "Free one-year access to over 1,600 online courses and programs on edX Online Campus."
+who = "KNUCA students"
+how = "Email edxknuba@knuba.edu.ua from your knuba.edu.ua address with your full name."
+limits = "One-year access; requires a knuba.edu.ua corporate email."
+source = "https://www.knuba.edu.ua/bezkoshtovni-osvitni-kursi-dlya-studentiv-knuba-pid-chas-vijni"
+checked = 2026-12-31
+found_by = "script"

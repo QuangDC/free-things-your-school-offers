@@ -42,3 +42,13 @@ how = "See the BU TechWeb software list for the MATLAB entry"
 source = "https://www.bu.edu/tech/support/software/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Most up-to-date version of Microsoft Office available for students to download at no cost."
+who = "Currently enrolled Boston University students"
+how = "Download from bu.edu/tech/studentoffice using your BU login name and Kerberos password."
+source = "https://www.bu.edu/tech/services/cccs/desktop/distribution/microsoft/"
+checked = 2026-12-31
+found_by = "script"

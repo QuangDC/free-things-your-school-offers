@@ -23,3 +23,25 @@ limits = "Valid FCC ID; item limits apply; one pantry locker and one refrigerate
 source = "https://www.frederick.edu/student-life/live-well.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential short-term, solution-focused personal counseling for stress and personal concerns."
+who = "Current FCC students"
+how = "Walk in or schedule an appointment via FCC Counseling & Wellness."
+limits = "Up to 8 sessions per academic year (in person or virtual); dual-enrolled students must take classes on FCC's campus."
+source = "https://www.frederick.edu/student-life/counseling-wellness.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Community event tickets"
+category = "culture"
+summary = "Student Life purchases tickets to select community events and distributes them to students at no charge."
+who = "FCC students"
+how = "Obtain tickets through FCC Student Life."
+limits = "Selected community events only."
+source = "https://www.frederick.edu/student-life/campus-amenities.html"
+checked = 2026-12-31
+found_by = "script"

@@ -21,3 +21,24 @@ limits = "The computer must have the authorized anti-virus installed and updated
 source = "https://www.sjcme.edu/academics/oncampus/student-resources/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Interlibrary loan"
+category = "library"
+summary = "Borrow books or articles from other libraries for on-campus and online students."
+who = "Currently enrolled on-campus and online students, faculty, and staff"
+how = "Request through Wellehan Library; contact ill@sjcme.edu or 207-893-7725 for renewals."
+limits = "Most materials are free; occasional lending-library charges require your approval first."
+source = "https://www.sjcme.edu/academics/library/interlibrary-loan/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential individual psychotherapy and counseling with a psychologist or social worker."
+who = "Students currently enrolled in courses"
+how = "Contact the Counseling Center; alternate accessible arrangements available on request."
+source = "https://www.sjcme.edu/life-at-sjc/health-wellness/counseling-center/"
+checked = 2026-12-31
+found_by = "script"

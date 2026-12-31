@@ -20,3 +20,14 @@ how = "Visit the campus food pantry, or the mobile food pantry when it is on cam
 source = "https://citruscollege.edu/stdntsrv/studentaffairs/Pages/ResourcesInNeed.aspx"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "MyCareerCloset"
+category = "career"
+summary = "Online rental partnership allowing students to borrow professional attire for interviews and career events at no cost."
+who = "Currently enrolled Citrus College students"
+how = "Borrow through the Career/Transfer Center partnership with MyCareerCloset."
+limits = "Eligibility questionnaire required; up to 6 items for up to 30 days (prepaid return shipping; no laundering needed; optional purchase)."
+source = "https://www.citruscollege.edu/studentservices/articles/citrusview-mycareercloset26.html"
+checked = 2026-12-31
+found_by = "script"

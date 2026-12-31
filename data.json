@@ -166,6 +166,23 @@
     "groups": [
      "books-library"
     ]
+   },
+   {
+    "name": "Tutoring (وحدة دعم التعلم الطلابي)",
+    "category": "learning",
+    "summary": "Free academic support services through the Student Learning Support Unit (SLSU) from admission through graduate studies.",
+    "who": "United Arab Emirates University students (undergraduate and graduate)",
+    "how": "Access via the Student Learning Support Unit (SLSU) on the student services page.",
+    "source": "https://www.uaeu.ac.ae/ar/student-services/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "help-with-classes"
+    ]
    }
   ]
  },
@@ -2784,6 +2801,24 @@
     "groups": [
      "other"
     ]
+   },
+   {
+    "name": "Oracle MyLearn",
+    "category": "learning",
+    "summary": "Free online training, digital badges, and Oracle certification exam preparation via Oracle MyLearn.",
+    "who": "Federation University IT students",
+    "how": "Access through Federation University's Information Technology resources page.",
+    "limits": "IT students only.",
+    "source": "https://www.federation.edu.au/students/student-essentials/your-course-resources/information-technology-resources/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "help-with-classes"
+    ]
    }
   ]
  },
@@ -5264,6 +5299,24 @@
     },
     "groups": [
      "health"
+    ]
+   },
+   {
+    "name": "Student Guild Free Breakfast",
+    "category": "food",
+    "summary": "Recurring weekly free breakfast hosted by UniSQ Student Guild and Students as Partners.",
+    "who": "UniSQ students",
+    "how": "Register to attend via the UniSQ event page and go to Challinor Court, UniSQ Ipswich.",
+    "limits": "Registration is required; alternating weekly on Tuesdays and Wednesdays, 9:00–11:00am at UniSQ Ipswich.",
+    "source": "https://www.unisq.edu.au/current-students/student-life-and-opportunities/student-events/2026/12/sg-free-breakfast/sg-free-breakfast-9-dec-ipswich",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "food"
     ]
    }
   ]
@@ -10218,6 +10271,24 @@
     "groups": [
      "help-with-classes"
     ]
+   },
+   {
+    "name": "First-year dorm housing",
+    "category": "other",
+    "summary": "Free double-occupancy dormitory housing in Poettcker Hall for first-year undergraduate students' first two semesters.",
+    "who": "First-year undergrad CMU students aged 21 or younger (domestic or international; no after-degree)",
+    "how": "Apply through CMU housing (Fall 2027 applications open March 1, 2027).",
+    "limits": "Must take 12 credit hours/semester and participate in the full-board meal plan; space is limited.",
+    "source": "https://www.cmu.ca/student-life/residence-life/free-dorm",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
    }
   ]
  },
@@ -10860,6 +10931,40 @@
     },
     "groups": [
      "help-with-classes"
+    ]
+   },
+   {
+    "name": "Health care",
+    "category": "health",
+    "summary": "First Aid Room and on-campus nurses for current Columbia College students.",
+    "who": "Current Columbia College students",
+    "how": "Visit the First Aid Room / on-campus nurses via Student Services.",
+    "source": "https://www.columbiacollege.ca/student-services",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "In-person and online mental health counsellors for current students.",
+    "who": "Current Columbia College students",
+    "how": "Access through Columbia College Student Services.",
+    "source": "https://www.columbiacollege.ca/student-services",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -15193,6 +15298,25 @@
     "groups": [
      "science-maths-data"
     ]
+   },
+   {
+    "name": "Microsoft 365 Copilot Chat",
+    "category": "ai",
+    "summary": "Browser-based AI assistant with enterprise-grade data protection for answering questions, generating content, and summarizing.",
+    "who": "U of T faculty, staff, and students",
+    "how": "Sign in to the Microsoft 365 portal with your UTORid and select Copilot Chat from the app launcher.",
+    "limits": "Basic browser version only (Premium in-app Copilot is a paid license for employees only).",
+    "source": "https://easi.its.utoronto.ca/shared-services/office365/m365-copilot/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage",
+     "ai-tools"
+    ]
    }
   ]
  },
@@ -16219,6 +16343,24 @@
     },
     "groups": [
      "other"
+    ]
+   },
+   {
+    "name": "Counselling (Psychosoziale Beratung)",
+    "category": "health",
+    "summary": "Confidential psychosocial counselling for anxiety, health impacts on study, and study or career doubts.",
+    "who": "PHSG students (also staff)",
+    "how": "Email beratung.mitarbeitende.studierende@phsg.ch or contact a counsellor directly.",
+    "limits": "Year-round online, phone, email, or in person in Gossau, Rorschach, or St.Gallen.",
+    "source": "https://www.phsg.ch/de/ueber-uns/die-phsg/beratung-und-unterstuetzung/psychosoziale-beratung",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -20908,6 +21050,43 @@
     "groups": [
      "legal-tax-money"
     ]
+   },
+   {
+    "name": "Musicians' Health",
+    "category": "health",
+    "summary": "Confidential medical consultations and courses for music-related physical or mental health complaints.",
+    "who": "HfM Detmold students",
+    "how": "Contact Prof. Dr. Addicks or book via Musicians' Health services.",
+    "limits": "Focused on music-related complaints and university matters; does not replace a family doctor.",
+    "source": "https://www.hfm-detmold.de/en/study/musicians-health/qa/downloads/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health",
+     "fun-culture"
+    ]
+   },
+   {
+    "name": "German courses (Deutschkurse)",
+    "category": "learning",
+    "summary": "Small-group German language courses (A2, B1, B2), including a pre-semester intensive course and music terminology courses.",
+    "who": "Enrolled HfM Detmold students",
+    "how": "Register for semester courses via the course catalogue (Vorlesungsverzeichnis).",
+    "limits": "Levels A2, B1, and B2; intensive pre-semester course is for international students without B1.",
+    "source": "https://www.hfm-detmold.de/studium/deutschkurse/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "help-with-classes"
+    ]
    }
   ]
  },
@@ -21504,6 +21683,41 @@
     "groups": [
      "other"
     ]
+   },
+   {
+    "name": "Seafile",
+    "category": "storage",
+    "summary": "Cloud storage platform to back up, sync across devices, and share personal files with other users.",
+    "who": "All Trier University of Applied Sciences students",
+    "how": "Register with Seafile via the university software page.",
+    "source": "https://www.hochschule-trier.de/en/main-campus/wirtschaft/study/advice-service/software-for-students",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Unipark",
+    "category": "software",
+    "summary": "Online survey platform for seminar papers and theses.",
+    "who": "Business School students at Trier University of Applied Sciences",
+    "how": "Email Michael Ziegelmayer with your project and project supervisor to request a free temporary ID.",
+    "limits": "Business School students only; temporary identifier.",
+    "source": "https://www.hochschule-trier.de/en/main-campus/wirtschaft/study/advice-service/software-for-students",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
    }
   ]
  },
@@ -21740,6 +21954,95 @@
     },
     "groups": [
      "fun-culture"
+    ]
+   },
+   {
+    "name": "HERDT Publishing House e-books",
+    "category": "library",
+    "summary": "All-you-can-read access to e-books from HERDT Publishing House, downloadable as PDFs.",
+    "who": "All htw saar students (also employees)",
+    "how": "Register once at herdt-campus.de from a campus computer or university network.",
+    "limits": "IP-restricted login (campus computer or university network required to log in).",
+    "source": "https://www.htwsaar.de/english/welcome/software-and-literature-resources-for-university-employees",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "books-library"
+    ]
+   },
+   {
+    "name": "Colourbox Educational",
+    "category": "other",
+    "summary": "Access to over 15 million stock images, illustrations, and videos.",
+    "who": "htw saar students (also employees)",
+    "how": "Go to colorbox.com/education, enter the institutional code under 'Dein Ausbildungs-Code?', and submit.",
+    "limits": "30 free downloads per month; for study and coursework only (no commercial use, private purposes, or public sharing).",
+    "source": "https://www.htwsaar.de/english/welcome/software-and-literature-resources-for-university-employees",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
+   },
+   {
+    "name": "Think-cell",
+    "category": "software",
+    "summary": "Microsoft PowerPoint add-in for creating complex charts (waterfall, Mekko, Gantt) and managing agendas.",
+    "who": "htw saar students (also employees)",
+    "how": "Download from think-cell.com/downloads with your htw saar email and request a license key from itteam-wiwi@htwsaar.de.",
+    "source": "https://www.htwsaar.de/english/welcome/software-and-literature-resources-for-university-employees",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
+   },
+   {
+    "name": "Kids' meals (KIKO-Karte)",
+    "category": "food",
+    "summary": "Free meal in Studentenwerk Mensa dining halls for children of enrolled students.",
+    "who": "Children of enrolled htw saar students",
+    "how": "Apply for the KIKO-Karte each semester at the Familienbüro (Goebenstraße 40, Bldg 2, Room 2220) with enrollment certificate and child's birth certificate/ID.",
+    "limits": "Requires a parent to buy/eat a meal in the Mensa that day. Not valid in cafeterias.",
+    "source": "https://www.htwsaar.de/familiengerechte-hochschule/studieren-mit-familie-an-der-htw-saar-1/studienorganisation/kostenloses-kinder-essen-in-der-mensa",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "food"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft Office apps (Word, Excel, PowerPoint, OneNote, Outlook), OneDrive cloud storage, and Teams.",
+    "who": "htw saar students",
+    "how": "Download through the htw saar Microsoft EES campus agreement.",
+    "limits": "Up to 5 PCs/Macs, 5 smartphones, and 5 tablets simultaneously.",
+    "source": "https://www.htwsaar.de/studium-und-lehre/service-und-beratung/rund-ums-studium/software-und-literatur-angebote/microsoft",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
     ]
    }
   ]
@@ -22818,6 +23121,78 @@
     "groups": [
      "office-notes-storage"
     ]
+   },
+   {
+    "name": "Citavi",
+    "category": "software",
+    "summary": "Reference management software (Citavi for Windows and Citavi Web for all operating systems) to organize and cite sources.",
+    "who": "THM members (students and staff)",
+    "how": "Create a Citavi account using your THM credentials via the library link.",
+    "limits": "Citavi desktop is Windows only; Citavi Web works on all operating systems.",
+    "source": "https://www.thm.de/bibliothek/lernortplus/software/literaturverwaltung",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
+   },
+   {
+    "name": "EndNote",
+    "category": "software",
+    "summary": "Reference management software for searching catalogs, organizing literature, and creating citations on Windows and macOS.",
+    "who": "THM members (students and staff)",
+    "how": "Download EndNote25 from the library page while connected to the THM campus network.",
+    "limits": "Download requires the THM campus network; Windows and macOS only.",
+    "source": "https://www.thm.de/bibliothek/lernortplus/software/literaturverwaltung",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "writing-languages-humanities"
+    ]
+   },
+   {
+    "name": "Overleaf",
+    "category": "software",
+    "summary": "Cloud-based collaborative LaTeX editor with a university-provided Premium license.",
+    "who": "THM members (students and staff)",
+    "how": "MNI members use overleaf.mni.thm.de/login; others email the library with subject 'Overleaf' from a THM email.",
+    "limits": "Limited license quota (waitlist if full); 6-month term extendable up to 6 more months.",
+    "source": "https://www.thm.de/bibliothek/lernortplus/software/latex",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
+   },
+   {
+    "name": "Anaconda Academic",
+    "category": "software",
+    "summary": "Data science and machine learning platform for Python and R under THM's academic license.",
+    "who": "THM students and staff",
+    "how": "Register at anaconda.com/industries/education using your THM email address.",
+    "limits": "Academic, research, and educational use only; term 2026-07-09 to 2027-07-08.",
+    "source": "https://www.thm.de/its/it-lizenzmanagement/softwareangebot/anaconda.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
    }
   ]
  },
@@ -22958,6 +23333,96 @@
     "who": "Students",
     "how": "Log in with your TUB account via the tubCloud link on the TU Berlin IT services page.",
     "source": "https://www.tu.berlin/en/studying/organizing-your-studies/it-services",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "MATLAB",
+    "category": "software",
+    "summary": "MATLAB and all toolboxes for technical computing, available on university and personal devices.",
+    "who": "TU Berlin students and staff (not non-university members or guest auditors)",
+    "how": "Sign in via Shibboleth with your TUB account at mathworks.com/academia/tah-portal/tu-berlin-31461245.html.",
+    "limits": "Teaching and non-commercial research only (no third-party funded projects); annual reactivation required.",
+    "source": "https://www.tu.berlin/en/campusmanagement/about/legal-provisions/framework-contracts-software-licensing-conditions/mathworks-campus-license",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "Simulink",
+    "category": "software",
+    "summary": "System modeling and simulation software included in the TU Berlin MathWorks campus license.",
+    "who": "TU Berlin students and staff (not non-university members or guest auditors)",
+    "how": "Sign in via Shibboleth with your TUB account at mathworks.com/academia/tah-portal/tu-berlin-31461245.html.",
+    "limits": "Teaching and non-commercial research only; annual reactivation required.",
+    "source": "https://www.tu.berlin/en/campusmanagement/about/legal-provisions/framework-contracts-software-licensing-conditions/mathworks-campus-license",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "engineering-architecture"
+    ]
+   },
+   {
+    "name": "Polyspace",
+    "category": "software",
+    "summary": "Code analysis software checking coding rules, security vulnerabilities, metrics, and bugs.",
+    "who": "TU Berlin students and staff (not non-university members or guest auditors)",
+    "how": "Request a license through the ZECM ticketing system.",
+    "limits": "Single-user license; teaching and non-commercial research only.",
+    "source": "https://www.tu.berlin/en/campusmanagement/about/legal-provisions/framework-contracts-software-licensing-conditions/mathworks-campus-license",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
+   },
+   {
+    "name": "RoadRunner",
+    "category": "software",
+    "summary": "MathWorks software included in the TU Berlin campus license.",
+    "who": "TU Berlin students and staff (not non-university members or guest auditors)",
+    "how": "Request a license through the ZECM ticketing system.",
+    "limits": "Single-user license; teaching and non-commercial research only.",
+    "source": "https://www.tu.berlin/en/campusmanagement/about/legal-provisions/framework-contracts-software-licensing-conditions/mathworks-campus-license",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Free Microsoft 365 license provided under TU Berlin's Microsoft EES campus agreement.",
+    "who": "TU Berlin students and employees",
+    "how": "Access through ZECM / TU Berlin campus management.",
+    "source": "https://www.tu.berlin/campusmanagement/angebot",
     "checked": "2026-12-31",
     "found_by": "script",
     "link": {
@@ -23709,6 +24174,24 @@
     },
     "groups": [
      "other"
+    ]
+   },
+   {
+    "name": "Academiccloud (50 GB)",
+    "category": "storage",
+    "summary": "Free 50 GB ownCloud storage service provided by GWDG Göttingen via Lower Saxony's Academiccloud.",
+    "who": "All University of Vechta members (students and staff)",
+    "how": "Access through Academiccloud via University of Vechta IT services.",
+    "limits": "50 GB cloud storage.",
+    "source": "https://www.uni-vechta.de/rechenzentrum/it-dienste/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
     ]
    }
   ]
@@ -27313,6 +27796,24 @@
      "writing-languages-humanities",
      "help-with-classes"
     ]
+   },
+   {
+    "name": "Azure Dev Tools for Teaching",
+    "category": "software",
+    "summary": "Microsoft developer software and tools for STEM coursework (excluding office apps).",
+    "who": "Students in eligible STEM programmes at Université d'Angers",
+    "how": "Sign in at aka.ms/devtoolsforteaching.",
+    "limits": "Strictly for coursework in eligible STEM programmes; no personal or commercial use.",
+    "source": "https://www.univ-angers.fr/fr/vie-des-campus/numerique/materiels-et-logiciels.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "computing"
+    ]
    }
   ]
  },
@@ -27780,6 +28281,24 @@
     },
     "groups": [
      "fun-culture"
+    ]
+   },
+   {
+    "name": "Counselling (BAPU83)",
+    "category": "health",
+    "summary": "Free psychological consultations with BAPU83 psychologists by appointment.",
+    "who": "University of Toulon students",
+    "how": "Email bapu83@univ-tln.fr to schedule an appointment.",
+    "limits": "By appointment, Monday to Friday.",
+    "source": "https://www.univ-tln.fr/service-de-sante-etudiante-sse/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -30157,6 +30676,23 @@
     "groups": [
      "office-notes-storage"
     ]
+   },
+   {
+    "name": "Spectrum.Life",
+    "category": "health",
+    "summary": "24/7 confidential wellbeing platform offering counselling in 35+ languages, live chat/phone support, fitness, nutrition, and sleep tools.",
+    "who": "All Coventry University students",
+    "how": "Register on the Spectrum.Life website using organisation code CovUni, or call 0800 0318227 (UK) to book counselling.",
+    "source": "https://www.coventry.ac.uk/student-central/coventry/student-wellbeing/spectrum-life/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
    }
   ]
  },
@@ -31076,6 +31612,24 @@
     },
     "groups": [
      "office-notes-storage"
+    ]
+   },
+   {
+    "name": "FutureLearn",
+    "category": "learning",
+    "summary": "Free access to a collection of short online courses on FutureLearn.",
+    "who": "King's College London students (also staff)",
+    "how": "Access via KCL Digital Education / IT resources.",
+    "limits": "Applies to a selected collection of short courses.",
+    "source": "https://www.kcl.ac.uk/it",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "help-with-classes"
     ]
    }
   ]
@@ -33297,6 +33851,58 @@
     "groups": [
      "fun-culture"
     ]
+   },
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Confidential short-term in-house counselling for personal or academic issues.",
+    "who": "All RCM students",
+    "how": "Contact the RCM Student Services team to book an in-person or online appointment.",
+    "limits": "Short-term support.",
+    "source": "https://www.rcm.ac.uk/life/studentsupport/studentservices/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "Meditation and yoga sessions",
+    "category": "health",
+    "summary": "Weekly meditation and yoga sessions to support student wellbeing.",
+    "who": "All RCM students",
+    "how": "Contact the Student Services team for schedule and access details.",
+    "source": "https://www.rcm.ac.uk/life/studentsupport/studentservices/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "Togetherall",
+    "category": "health",
+    "summary": "24/7 online mental health service offering advice, resources, and peer support for depression, anxiety, and other concerns.",
+    "who": "All RCM students",
+    "how": "Access through the Royal College of Music partnership with Togetherall.",
+    "source": "https://www.rcm.ac.uk/life/studentsupport/healthwellbeing/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
    }
   ]
  },
@@ -33423,6 +34029,23 @@
     },
     "groups": [
      "food"
+    ]
+   },
+   {
+    "name": "Wisdom wellbeing helpline",
+    "category": "health",
+    "summary": "Free wellbeing helpline and app offering advice, webinars, podcasts, and mini health checks.",
+    "who": "Runshaw College students",
+    "how": "Download the Wisdom app using code MHA284566, or call 0800 028 3766.",
+    "source": "https://runshaw.ac.uk/life-at-runshaw/safeguarding-wellbeing/runshaw-student-access-programme/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -33574,6 +34197,24 @@
     },
     "groups": [
      "other"
+    ]
+   },
+   {
+    "name": "Period products",
+    "category": "health",
+    "summary": "Single-use, reusable, and bulk sanitary products available on campus across toilets, residences, and student services.",
+    "who": "All students",
+    "how": "Collect in toilets or residences, or order via the mySRUC app or student welfare services.",
+    "limits": "Provided under the Scottish Government period products requirement.",
+    "source": "https://www.sruc.ac.uk/study-with-us/student-life/student-support/health-safety-wellbeing/keeping-on-top-of-your-general-health/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -34091,6 +34732,24 @@
     "who": "Southport College students.",
     "how": "Use the Fitness Suite in the Sports Hall.",
     "source": "https://www.southport.ac.uk/student-life/facilities",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "One-to-one confidential counselling, solution-focused time-limited counselling, and crisis drop-in support.",
+    "who": "All Southport College students",
+    "how": "Speak to your Progress Tutor or email studentcounsellingservice@southport.ac.uk for a referral to a Tuesday drop-in.",
+    "limits": "Usually allocated a 6-session block of appointments; drop-ins are Tuesdays 8:30am–12:00pm.",
+    "source": "https://www.southport.ac.uk/student-support/personal-support/counselling",
     "checked": "2026-12-31",
     "found_by": "script",
     "link": {
@@ -35013,6 +35672,41 @@
     "groups": [
      "health"
     ]
+   },
+   {
+    "name": "SNAP Surveys",
+    "category": "software",
+    "summary": "Survey software to design, run, and analyze online and offline surveys on a personal PC.",
+    "who": "Students",
+    "how": "Download through the University of Aberdeen Software Download Service.",
+    "limits": "Student version is limited to 35 variables and 100 responses.",
+    "source": "https://www.abdn.ac.uk/it/student/pcs/software-download-service/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
+   },
+   {
+    "name": "SPSS Statistics",
+    "category": "software",
+    "summary": "Statistical analysis software that students can install on a personal PC.",
+    "who": "Students",
+    "how": "Download from the SPSS folder via the Software Download Service.",
+    "source": "https://www.abdn.ac.uk/it/student/pcs/software-download-service/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "science-maths-data"
+    ]
    }
   ]
  },
@@ -35337,6 +36031,24 @@
     },
     "groups": [
      "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Students' Union advice and support",
+    "category": "other",
+    "summary": "Confidential advice service provided by Brighton Students' Union.",
+    "who": "All University of Brighton students",
+    "how": "Contact Brighton Students' Union advice and support.",
+    "limits": "Monday to Friday, all year round.",
+    "source": "https://www.brighton.ac.uk/brighton-students/your-student-life/my-wellbeing/index.aspx",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
     ]
    }
   ]
@@ -37705,6 +38417,23 @@
     "groups": [
      "other"
     ]
+   },
+   {
+    "name": "Photo and video equipment hire",
+    "category": "hardware",
+    "summary": "Creative Media Service providing free photo, video, and equipment hire plus support and access to media booths, edit suites, and a TV studio.",
+    "who": "Students and staff",
+    "how": "Use the University of Sheffield Creative Media Service.",
+    "source": "https://sheffield.ac.uk/it-services/about/who-we-are-and-what-we-do",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "laptops-equipment"
+    ]
    }
   ]
  },
@@ -37836,6 +38565,25 @@
     },
     "groups": [
      "ai-tools"
+    ]
+   },
+   {
+    "name": "Microsoft Office Specialist certification",
+    "category": "learning",
+    "summary": "Free MOS certification exams, GMetrix practice tests, and Microsoft Imagine Academy courseware.",
+    "who": "University of St Andrews students (also staff)",
+    "how": "Register for the MOS programme through IT Training to receive the certification pack and book an exam date.",
+    "limits": "Based on Microsoft 365 Apps for Windows. In-person 50-minute invigilated exams.",
+    "source": "https://www.st-andrews.ac.uk/it-support/services/it-training/microsoft-office-specialist-certification/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage",
+     "help-with-classes"
     ]
    }
   ]
@@ -37987,6 +38735,23 @@
     },
     "groups": [
      "office-notes-storage"
+    ]
+   },
+   {
+    "name": "MindGenius",
+    "category": "software",
+    "summary": "Mind mapping software for brainstorming, structuring essays and presentations, and managing tasks.",
+    "who": "All University of Stirling students",
+    "how": "Download via the MindGenius website using the University of Stirling subscription, or use on campus PCs.",
+    "source": "https://www.stir.ac.uk/student-life/support-wellbeing/student-support-services/accessibility-and-inclusion/assistive-technology/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
     ]
    }
   ]
@@ -38224,6 +38989,43 @@
     },
     "groups": [
      "other"
+    ]
+   },
+   {
+    "name": "LinkedIn Learning",
+    "category": "learning",
+    "summary": "Free account with access to over 16,000 online courses to develop IT, study, and career skills.",
+    "who": "University of Sussex students",
+    "how": "Activate your LinkedIn Learning account through the IT Services student page.",
+    "source": "https://www.sussex.ac.uk/its/student",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "business",
+     "help-with-classes",
+     "job-hunting"
+    ]
+   },
+   {
+    "name": "OneDrive (1TB)",
+    "category": "storage",
+    "summary": "1 TB of free online cloud storage for university work through OneDrive.",
+    "who": "Current University of Sussex students (also staff)",
+    "how": "Sign in to Office 365 / OneDrive with your @sussex.ac.uk username and password.",
+    "limits": "1 TB storage.",
+    "source": "https://www.sussex.ac.uk/its/student",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
     ]
    }
   ]
@@ -41825,6 +42627,25 @@
     "groups": [
      "health"
     ]
+   },
+   {
+    "name": "Writing Centre & Learning Skills",
+    "category": "learning",
+    "summary": "Free 1:1 academic writing coaching (30 min), study skills advising, 45-minute workshops, and a Virtual Writing and Study Room.",
+    "who": "All DCU undergraduate and postgraduate students",
+    "how": "Book in-person (Glasnevin/St Patrick's) or Zoom appointments 2 weeks ahead; register for workshops on MyEventsHub.",
+    "limits": "Max 1 writing appointment per week and 5 per semester; not a proofreading/editing service.",
+    "source": "https://www.dcu.ie/studentsupport/build-your-learning-confidence",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "writing-languages-humanities",
+     "help-with-classes"
+    ]
    }
   ]
  },
@@ -42010,6 +42831,42 @@
     "link": {
      "result": "free",
      "day": "2026-12-30"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "Mental health GP appointment",
+    "category": "health",
+    "summary": "Free mental health-based appointment with a Hanover Medical doctor (while the counselling service is at capacity).",
+    "who": "National College of Ireland students",
+    "how": "Email counselling@ncirl.ie.",
+    "limits": "Not an emergency service.",
+    "source": "https://www.ncirl.ie/Students/Student-Services/Support-Services/Student-Counselling-Wellness-Service",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "Wellness workshops",
+    "category": "health",
+    "summary": "Free student wellness information sessions and workshops run by the Student Counselling and Wellness Service.",
+    "who": "National College of Ireland students",
+    "how": "Check the Student Wellness Workshops & Resources page for upcoming dates.",
+    "limits": "Dates TBC.",
+    "source": "https://www.ncirl.ie/Students/Student-Services/Support-Services/Student-Counselling-Wellness-Service/Student-Wellness-Workshops-Resources",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
     },
     "groups": [
      "health"
@@ -46019,6 +46876,24 @@
     "groups": [
      "books-library"
     ]
+   },
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Short-term individual consultations and group courses with licensed psychologists and supervised graduate trainees.",
+    "who": "All enrolled students",
+    "how": "Register for advertised courses or book an appointment at The Student Counselling Centre.",
+    "limits": "Short-term support only; does not offer long-term psychotherapy.",
+    "source": "https://www.ru.is/en/namid/nemandinn/student-counselling-centre",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
    }
   ]
  },
@@ -46796,6 +47671,24 @@
      "writing-languages-humanities",
      "help-with-classes"
     ]
+   },
+   {
+    "name": "Soft skills training (Poliba Soft Skill Training Academy)",
+    "category": "learning",
+    "summary": "40-hour in-person transversal skills training program (about 2 months) worth 3 CFU.",
+    "who": "Students, graduates, specialists, and PhD candidates",
+    "how": "Register via the enrollment link on the Poliba students and graduates page.",
+    "limits": "In person on campus; 40 hours over ~2 months; selection required (40 student, 10 graduate, and 10 PhD/specialist spots).",
+    "source": "https://www.poliba.it/it/studenti-e-laureati",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "help-with-classes"
+    ]
    }
   ]
  },
@@ -47299,6 +48192,23 @@
     },
     "groups": [
      "health"
+    ]
+   },
+   {
+    "name": "Anti-violence desk (Sportello antiviolenza)",
+    "category": "other",
+    "summary": "Confidential listening, legal advice, and guidance desk for harassment, discrimination, mobbing, or violence.",
+    "who": "University of Palermo students (also staff and faculty)",
+    "how": "Contact the Sportello antiviolenza per le pari opportunità coordinated by the university's Consigliera di fiducia.",
+    "source": "https://www.unipa.it/La-violenza-comincia-anche-dalle-parole-UniPa-d-voce-a-studentesse-e-studenti-contro-stereotipi-e-discriminazioni-/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
     ]
    }
   ]
@@ -50788,6 +51698,24 @@
     "groups": [
      "office-notes-storage"
     ]
+   },
+   {
+    "name": "Period products (生理用品の無料提供)",
+    "category": "health",
+    "summary": "Free sanitary napkins provided for students who experience an unexpected period or run out on campus.",
+    "who": "Meiji University students",
+    "how": "Pick up at the Student Support Office or Clinic on Surugadai, Izumi, Ikuta, or Nakano campus (student ID may be requested).",
+    "limits": "Limited to once per person per day; may be restricted or suspended without notice.",
+    "source": "https://www.meiji.ac.jp/campus/sanitary.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
    }
   ]
  },
@@ -50813,6 +51741,25 @@
     },
     "groups": [
      "health"
+    ]
+   },
+   {
+    "name": "National Museum of Nature and Science (国立科学博物館大学パートナーシップ)",
+    "category": "culture",
+    "summary": "Free admission to the National Museum of Nature and Science permanent exhibit, Nature Study Park, and Tsukuba Botanical Garden.",
+    "who": "Meikai University students (incl. graduate, research, special course, and auditing students)",
+    "how": "Show your student ID at the ticket window.",
+    "limits": "Started academic year 2026. Special exhibitions are discounted (630 yen off), not free.",
+    "source": "https://www.meikai.ac.jp/campuslife/partnership/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "writing-languages-humanities",
+     "fun-culture"
     ]
    }
   ]
@@ -57071,6 +58018,23 @@
     "groups": [
      "science-maths-data"
     ]
+   },
+   {
+    "name": "Little Free Library",
+    "category": "library",
+    "summary": "Community shelf in the library where you can pick up a free book to read, borrow, or keep.",
+    "who": "University of Cyberjaya students and library visitors",
+    "how": "Pick up a book directly at the library; no registration required.",
+    "source": "https://www.cyberjaya.edu.my/campus-life/library-facilities-services",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "books-library"
+    ]
    }
   ]
  },
@@ -59372,6 +60336,24 @@
     },
     "groups": [
      "getting-around"
+    ]
+   },
+   {
+    "name": "College clinic (علاج مجاني)",
+    "category": "health",
+    "summary": "Free medical treatment for common illnesses at the Majan University College clinic.",
+    "who": "Majan University College students",
+    "how": "Visit the college clinic on campus.",
+    "limits": "Common illnesses only. International students are still required to have health insurance.",
+    "source": "https://majancollege.edu.om/ar/students-ar/international-students-ar",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -61772,6 +62754,25 @@
     "groups": [
      "other"
     ]
+   },
+   {
+    "name": "Portuguese language course (PLE)",
+    "category": "learning",
+    "summary": "Semester-long Portuguese as a Foreign Language (PLE) course (5 ECTS) free for exchange students.",
+    "who": "Mobility/exchange students at the University of Algarve",
+    "how": "Include PLE in your Learning Agreement; see ualg.pt/centro-de-linguas.",
+    "limits": "Free only for mobility/exchange students when included in the Learning Agreement.",
+    "source": "https://www.ualg.pt/estudante",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "writing-languages-humanities",
+     "help-with-classes"
+    ]
    }
   ]
  },
@@ -62835,6 +63836,41 @@
     },
     "groups": [
      "job-hunting"
+    ]
+   },
+   {
+    "name": "Learning support (Centrul de Învățare UB)",
+    "category": "learning",
+    "summary": "Free coaching, counselling, and specialized training to build critical thinking, collaboration, and academic skills.",
+    "who": "All University of Bucharest students",
+    "how": "Access through Centrul de Învățare UB.",
+    "source": "https://unibuc.ro/student-ub/servicii-de-suport-studenti/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "help-with-classes"
+    ]
+   },
+   {
+    "name": "Peer psychological support (CAIPE)",
+    "category": "health",
+    "summary": "Online peer psychological support delivered by clinical psychology master's students for emotional or adjustment issues.",
+    "who": "All University of Bucharest students",
+    "how": "Access through the CAIPE university clinic.",
+    "limits": "Maximum 10 one-hour sessions, held online.",
+    "source": "https://unibuc.ro/student-ub/servicii-de-suport-studenti/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -67448,6 +68484,23 @@
     "groups": [
      "books-library"
     ]
+   },
+   {
+    "name": "Counselling (Psikolojik danışmanlık)",
+    "category": "health",
+    "summary": "Confidential individual psychological counselling for personal, social, academic, and family issues.",
+    "who": "Students",
+    "how": "Submit the application form to the psychologist via the Student Support Service page.",
+    "source": "http://www.amasya.edu.tr/ogrenci/universitede-yasam/ogrenci-destek-hizmeti/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
    }
   ]
  },
@@ -68884,6 +69937,43 @@
     },
     "groups": [
      "books-library"
+    ]
+   },
+   {
+    "name": "Coursera",
+    "category": "learning",
+    "summary": "Free one-year access to over 5,200 paid courses and 2,200 projects on Coursera for KNUCA students.",
+    "who": "KNUCA students",
+    "how": "Register via the KNUCA Coursera program link or email courceraknuba@knuba.edu.ua from a knuba.edu.ua address.",
+    "limits": "One-year access; requires a knuba.edu.ua corporate email.",
+    "source": "https://www.knuba.edu.ua/bezkoshtovni-osvitni-kursi-dlya-studentiv-knuba-pid-chas-vijni",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "business",
+     "help-with-classes"
+    ]
+   },
+   {
+    "name": "EdX",
+    "category": "learning",
+    "summary": "Free one-year access to over 1,600 online courses and programs on edX Online Campus.",
+    "who": "KNUCA students",
+    "how": "Email edxknuba@knuba.edu.ua from your knuba.edu.ua address with your full name.",
+    "limits": "One-year access; requires a knuba.edu.ua corporate email.",
+    "source": "https://www.knuba.edu.ua/bezkoshtovni-osvitni-kursi-dlya-studentiv-knuba-pid-chas-vijni",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "help-with-classes"
     ]
    }
   ]
@@ -70583,6 +71673,24 @@
     "groups": [
      "food"
     ]
+   },
+   {
+    "name": "Tutor.com (15 hours)",
+    "category": "learning",
+    "summary": "24/7 online tutoring and drop-off paper review services through Tutor.com.",
+    "who": "All Alexandria Technical & Community College students",
+    "how": "Access Tutor.com through the Resources section in your Brightspace courses.",
+    "limits": "15 free hours per student.",
+    "source": "https://www.alextech.edu/student-success/tutoring",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "help-with-classes"
+    ]
    }
   ]
  },
@@ -72020,6 +73128,23 @@
      "help-with-classes",
      "job-hunting"
     ]
+   },
+   {
+    "name": "Printing",
+    "category": "printing",
+    "summary": "On-campus free printing amenity for Arcadia University students.",
+    "who": "Arcadia University students",
+    "limits": "Not supported from Chromebooks.",
+    "source": "https://www.arcadia.edu/life-arcadia/campus-life-resources/information-technology/student-it-information/computer-recommendations/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "printing"
+    ]
    }
   ]
  },
@@ -72450,6 +73575,40 @@
     },
     "groups": [
      "help-with-classes"
+    ]
+   },
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Free campus counseling services, including emergency consultations.",
+    "who": "ASU-Newport students",
+    "how": "Contact ASUN campus counselors.",
+    "source": "https://www.asun.edu/student-services/TitleIX.php",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "Career closet",
+    "category": "career",
+    "summary": "Free professional attire for campus events, community engagements, and job interviews.",
+    "who": "ASUN students",
+    "how": "Visit Walton Hall on the Newport campus, or request on-site access at other ASUN locations.",
+    "source": "https://www.asun.edu/student-services/career_services.php",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "job-hunting"
     ]
    }
   ]
@@ -76906,6 +78065,23 @@
     "groups": [
      "printing"
     ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Free license of Microsoft Office 365 applications for all KCTCS students.",
+    "who": "All KCTCS students",
+    "how": "Access through KCTCS student academic technology resources.",
+    "source": "https://kctcs.edu/current-students/academic-resources/technology-recommendations.aspx",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
    }
   ]
  },
@@ -76946,6 +78122,41 @@
     },
     "groups": [
      "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Campus event tickets",
+    "category": "culture",
+    "summary": "Free admission to athletics, music, theatre, and other campus events.",
+    "who": "Current Bluffton University students",
+    "how": "Use the passcode supplied to current students to obtain complimentary tickets.",
+    "limits": "Tickets may be required for athletics, music, and theatre performances.",
+    "source": "https://www.bluffton.edu/studentlife/involvement/index.aspx",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "fun-culture"
+    ]
+   },
+   {
+    "name": "Campus game room",
+    "category": "culture",
+    "summary": "Free pool, table tennis, air hockey, foosball, darts, and carpet ball at Bob's in Marbeck.",
+    "who": "Bluffton students",
+    "how": "Check out equipment at the snack shop.",
+    "source": "https://www.bluffton.edu/studentlife/handbook/marbeck.aspx",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "fun-culture"
     ]
    }
   ]
@@ -77335,6 +78546,23 @@
     "groups": [
      "engineering-architecture",
      "science-maths-data"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Most up-to-date version of Microsoft Office available for students to download at no cost.",
+    "who": "Currently enrolled Boston University students",
+    "how": "Download from bu.edu/tech/studentoffice using your BU login name and Kerberos password.",
+    "source": "https://www.bu.edu/tech/services/cccs/desktop/distribution/microsoft/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
     ]
    }
   ]
@@ -77904,6 +79132,23 @@
     "groups": [
      "design-media",
      "business"
+    ]
+   },
+   {
+    "name": "Interlibrary loan",
+    "category": "library",
+    "summary": "Borrow books or get journal articles from other libraries when BYUH Library does not own them.",
+    "who": "Current students and employees",
+    "how": "Create an ILL account at illiad.lib.byu.edu/illiad/HWI/Logon.html with your BYUH email and pick up books at the Circulation Desk.",
+    "source": "https://library.byuh.edu/library-policies",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "books-library"
     ]
    }
   ]
@@ -78779,6 +80024,24 @@
     },
     "groups": [
      "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Printing (20 pages/job)",
+    "category": "printing",
+    "summary": "Free academic printing, scanning, and copying on campus multi-function printers.",
+    "who": "BHCC students",
+    "how": "Print from any BHCC computer using your BHCC account; contact the IT Helpdesk (helpdesk@bhcc.edu) to print from a personal laptop.",
+    "limits": "20-page limit per print job.",
+    "source": "https://www.bhcc.edu/currentstudents/technologyresources/campusprinting/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "printing"
     ]
    }
   ]
@@ -79820,6 +81083,25 @@
     },
     "groups": [
      "food"
+    ]
+   },
+   {
+    "name": "LinkedIn Learning",
+    "category": "learning",
+    "summary": "Self-paced video-based training covering Microsoft Office, Adobe Creative Suite, SPSS, and hundreds of other subjects.",
+    "who": "CSUCI students",
+    "how": "Access LinkedIn Learning through the myCI portal.",
+    "source": "https://www.csuci.edu/office-departments/its/newtoci/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "business",
+     "help-with-classes",
+     "job-hunting"
     ]
    }
   ]
@@ -81994,6 +83276,24 @@
     "groups": [
      "health"
     ]
+   },
+   {
+    "name": "Virtual Reality Lab",
+    "category": "other",
+    "summary": "Free access to an extensive catalog of virtual reality experiences in the campus VR Lab.",
+    "who": "Carroll Community College students (also faculty and staff)",
+    "how": "Visit room A132C in the Great Hall with your Carroll ID, or email VR@carrollcc.edu.",
+    "limits": "Carroll ID and advance appointment required.",
+    "source": "https://www.carrollcc.edu/resources/online-learning-technology/virtual-reality-lab/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
    }
   ]
  },
@@ -83027,6 +84327,24 @@
     "groups": [
      "health"
     ]
+   },
+   {
+    "name": "Drop-In Child Care Center",
+    "category": "other",
+    "summary": "Free on-site drop-in childcare for children ages 3 to 12 of enrolled students.",
+    "who": "All enrolled Central Connecticut State University students with children ages 3 to 12",
+    "how": "Visit the Drop-In Child Care Center on campus.",
+    "limits": "Children ages 3 to 12 only.",
+    "source": "https://www.ccsu.edu/making-it-possible",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
    }
   ]
  },
@@ -83465,6 +84783,42 @@
     },
     "groups": [
      "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Printing (5 pages/day)",
+    "category": "printing",
+    "summary": "First five pages printed from Library computers each day are free; additional pages cost $0.05 each.",
+    "who": "Library users / students",
+    "how": "Print from any CVCC Library computer.",
+    "limits": "First 5 pages per day are free; $0.05/page after that. Blank or header-only pages are not charged.",
+    "source": "https://centralvirginia.edu/library-policies",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "printing"
+    ]
+   },
+   {
+    "name": "Interlibrary loan",
+    "category": "library",
+    "summary": "Borrow books and periodical articles from other libraries, including mail/shipping for distance students.",
+    "who": "Current CVCC faculty, staff, and students (including distance students)",
+    "how": "Submit an Interlibrary Loan Request form online or at the circulation desk.",
+    "limits": "Strives to fill requests for free; if a fee applies, you may pay or cancel. Not for alumni or community.",
+    "source": "https://centralvirginia.edu/library-policies",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "books-library"
     ]
    }
   ]
@@ -84758,6 +86112,24 @@
     "groups": [
      "food"
     ]
+   },
+   {
+    "name": "MyCareerCloset",
+    "category": "career",
+    "summary": "Online rental partnership allowing students to borrow professional attire for interviews and career events at no cost.",
+    "who": "Currently enrolled Citrus College students",
+    "how": "Borrow through the Career/Transfer Center partnership with MyCareerCloset.",
+    "limits": "Eligibility questionnaire required; up to 6 items for up to 30 days (prepaid return shipping; no laundering needed; optional purchase).",
+    "source": "https://www.citruscollege.edu/studentservices/articles/citrusview-mycareercloset26.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "job-hunting"
+    ]
    }
   ]
  },
@@ -85051,6 +86423,40 @@
     "groups": [
      "engineering-architecture",
      "science-maths-data"
+    ]
+   },
+   {
+    "name": "EmPOWER Center",
+    "category": "health",
+    "summary": "Confidential advocacy and support for students impacted by sexual violence, dating/domestic violence, or stalking.",
+    "who": "Claremont Colleges (7-C) students",
+    "how": "Contact the EmPOWER Center via Claremont Graduate University campus safety resources.",
+    "source": "https://www.cgu.edu/student-life/campus-safety/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "7C.Health (TimelyMD)",
+    "category": "health",
+    "summary": "24/7 online medical and mental health support anywhere with an internet connection.",
+    "who": "Claremont Colleges students",
+    "how": "Connect online via 7C.Health (TimelyMD).",
+    "source": "https://www.cgu.edu/student-life/health-wellness/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -86680,6 +88086,24 @@
      "business",
      "help-with-classes",
      "job-hunting"
+    ]
+   },
+   {
+    "name": "Thriving Campus",
+    "category": "health",
+    "summary": "Referral service listing local in-person therapists and teletherapy clinicians licensed in South Carolina.",
+    "who": "All College of Charleston students",
+    "how": "Access through the Counseling Center referral services page.",
+    "limits": "Lists clinicians licensed to practice in South Carolina.",
+    "source": "https://charleston.edu/counseling/services-provided/index.php",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -89031,6 +90455,23 @@
     "groups": [
      "other"
     ]
+   },
+   {
+    "name": "TimelyCare",
+    "category": "health",
+    "summary": "Virtual mental health care and therapy platform including 24/7 TalkNow emotional support.",
+    "who": "Currently enrolled CCA students",
+    "how": "Visit TimelyCare or download the app and register with your CCA school email.",
+    "source": "https://ccaurora.edu/students/division-of-student-success/student-support-services/mental-health-counseling/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
    }
   ]
  },
@@ -89286,6 +90727,24 @@
     },
     "groups": [
      "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Printing ($50/semester)",
+    "category": "printing",
+    "summary": "Free print allowance each semester on CCRI student multi-function printers.",
+    "who": "CCRI students",
+    "how": "Print at any student MFD; add funds via TouchNet on your KnightCard+ if you exceed $50.",
+    "limits": "$50 per semester; unused balance resets each semester and is non-refundable.",
+    "source": "https://www.ccri.edu/it/services/printing/printing_allowance.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "printing"
     ]
    }
   ]
@@ -89853,6 +91312,23 @@
     },
     "groups": [
      "food"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Free Microsoft Office 365 software download for Contra Costa College students.",
+    "who": "Contra Costa College students",
+    "how": "Download through the link on the CCC Library technology loans page.",
+    "source": "https://libguides.contracosta.edu/students/tech",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
     ]
    }
   ]
@@ -91811,6 +93287,23 @@
     "groups": [
      "health"
     ]
+   },
+   {
+    "name": "ScreenPal",
+    "category": "software",
+    "summary": "Screen recording and video editing web-based tool (formerly Screencast-O-Matic).",
+    "who": "Daemen University students",
+    "how": "Log in to ScreenPal with your Daemen account.",
+    "source": "https://howdoi.daemen.edu/article-categories/software-apps/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
    }
   ]
  },
@@ -91993,6 +93486,41 @@
     },
     "groups": [
      "job-hunting"
+    ]
+   },
+   {
+    "name": "Interlibrary loan",
+    "category": "library",
+    "summary": "Borrow books, DVDs, and articles not held by DSU's Mundt Library from other libraries.",
+    "who": "DSU students",
+    "how": "Submit a request via Mundt Library Interlibrary Loan; email ill@dsu.edu with questions.",
+    "limits": "Usually free; distance students pay return postage for mailed items and any lender fees (with notice).",
+    "source": "https://library.dsu.edu/c.php?g=123612&p=809090",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "books-library"
+    ]
+   },
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Personal and confidential on-campus counseling assistance through the DSU Counseling Center.",
+    "who": "DSU students",
+    "how": "Contact the Counseling Center at (605) 256-5121.",
+    "source": "https://dsu.edu/student-life/counseling-center/suicide-prevention/assisting-students-distress.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -94249,6 +95777,23 @@
     "groups": [
      "health"
     ]
+   },
+   {
+    "name": "Campus gym",
+    "category": "health",
+    "summary": "Free access to the Fitness Center in Falcon Hall.",
+    "who": "DCC students",
+    "how": "Show your DCC ID at the Fitness Center in Falcon Hall.",
+    "source": "https://www.sunydutchess.edu/around-campus/student-services/health-wellbeing/wellness/index.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
    }
   ]
  },
@@ -95880,6 +97425,23 @@
     "groups": [
      "getting-around"
     ]
+   },
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Confidential mental health services including individual counselling through Personal Counseling Services.",
+    "who": "Edgewood University students",
+    "how": "Contact Personal Counseling Services in the Wellness Center.",
+    "source": "https://www.edgewood.edu/student-life/wellness/counseling/mental-health-resources/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
    }
   ]
  },
@@ -95938,6 +97500,23 @@
     },
     "groups": [
      "help-with-classes"
+    ]
+   },
+   {
+    "name": "Snacks",
+    "category": "food",
+    "summary": "Quick free snacks available at Charger Stations across campus locations.",
+    "who": "Students",
+    "how": "Visit a Charger Station at any Edison State campus location.",
+    "source": "https://www.edisonohio.edu/student-life",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "missing",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "food"
     ]
    }
   ]
@@ -98111,6 +99690,24 @@
     "groups": [
      "help-with-classes"
     ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Full Microsoft Office 365 ProPlus suite including Word, Excel, PowerPoint, OneNote, and Outlook.",
+    "who": "FSW faculty, staff, and students",
+    "how": "Download and install using FSW credentials via the Software knowledge base guide.",
+    "limits": "Can be installed on up to five devices.",
+    "source": "https://fsw.teamdynamix.com/TDClient/2031/Portal/KB/Category/10025/Software",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
    }
   ]
  },
@@ -98486,6 +100083,23 @@
     },
     "groups": [
      "other"
+    ]
+   },
+   {
+    "name": "Google AI for Education Accelerator",
+    "category": "learning",
+    "summary": "Free AI training provided through Google's AI for Education Accelerator program.",
+    "who": "FSU students (also faculty and staff)",
+    "how": "Access through FSU ITS.",
+    "source": "https://its.fsu.edu/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "help-with-classes"
     ]
    }
   ]
@@ -99171,6 +100785,24 @@
     "groups": [
      "help-with-classes"
     ]
+   },
+   {
+    "name": "OneDrive",
+    "category": "storage",
+    "summary": "Microsoft OneDrive for Business cloud file storage with Office Online integration.",
+    "who": "All FHSU faculty, staff, and students",
+    "how": "Sign in at portal.office.com, open the App Launcher, and select OneDrive.",
+    "limits": "5 TB storage quota, 2 GB max file size, 20,000 file and folder limit.",
+    "source": "https://www.fhsu.edu/technology/software-onedrive/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
    }
   ]
  },
@@ -99674,6 +101306,42 @@
     },
     "groups": [
      "food"
+    ]
+   },
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Confidential short-term, solution-focused personal counseling for stress and personal concerns.",
+    "who": "Current FCC students",
+    "how": "Walk in or schedule an appointment via FCC Counseling & Wellness.",
+    "limits": "Up to 8 sessions per academic year (in person or virtual); dual-enrolled students must take classes on FCC's campus.",
+    "source": "https://www.frederick.edu/student-life/counseling-wellness.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "Community event tickets",
+    "category": "culture",
+    "summary": "Student Life purchases tickets to select community events and distributes them to students at no charge.",
+    "who": "FCC students",
+    "how": "Obtain tickets through FCC Student Life.",
+    "limits": "Selected community events only.",
+    "source": "https://www.frederick.edu/student-life/campus-amenities.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "fun-culture"
     ]
    }
   ]
@@ -100487,6 +102155,23 @@
     },
     "groups": [
      "help-with-classes"
+    ]
+   },
+   {
+    "name": "COVID-19 home test kits",
+    "category": "health",
+    "summary": "Free COVID-19 home test kits provided by the Health Services Center.",
+    "who": "Gavilan College students",
+    "how": "Pick up from the Health Services Center.",
+    "source": "https://www.gavilan.edu:443/counseling/index.php",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -101644,6 +103329,24 @@
     "groups": [
      "laptops-equipment"
     ]
+   },
+   {
+    "name": "Printing",
+    "category": "printing",
+    "summary": "Free black-and-white printing on four printers in the SMJC Library.",
+    "who": "Georgian Court University students (also faculty and staff)",
+    "how": "Log in to a library computer and print to the B&W printers (main floor reference area or lower level).",
+    "limits": "Black-and-white only; cannot print from personal devices. Color printing costs $0.25/page.",
+    "source": "https://georgian.edu/academics/library/policies/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "printing"
+    ]
    }
   ]
  },
@@ -101720,6 +103423,24 @@
     },
     "groups": [
      "other"
+    ]
+   },
+   {
+    "name": "Laptops for students",
+    "category": "hardware",
+    "summary": "Free loan of Windows laptops from the Germanna Community College libraries.",
+    "who": "Students",
+    "how": "Borrow from the Germanna libraries under their Equipment Guidelines.",
+    "limits": "Subject to availability; follow library borrowing rules and time limits.",
+    "source": "https://germanna.edu/student-experience/personal-support/technology-resources",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "laptops-equipment"
     ]
    }
   ]
@@ -103346,6 +105067,23 @@
     "groups": [
      "office-notes-storage"
     ]
+   },
+   {
+    "name": "Titan Assistance Program (TAP)",
+    "category": "health",
+    "summary": "24/7 confidential student assistance helpline for substance use, stress, anxiety, depression, and family challenges.",
+    "who": "GTCC students",
+    "how": "Call 866-329-4148 with student access code gtccsap.",
+    "source": "https://www.gtcc.edu/student-life/counseling-center/drug-and-alcohol-abuse-and-prevention.php",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
    }
   ]
  },
@@ -104282,6 +106020,23 @@
     },
     "groups": [
      "fun-culture"
+    ]
+   },
+   {
+    "name": "Cabot Sewing Station",
+    "category": "other",
+    "summary": "Free-to-use sewing station with sewing machines, tools, basic supplies for mending and simple textile projects, and workshops.",
+    "who": "Harvard Library users / students",
+    "how": "Visit the Sewing Station at Cabot Library.",
+    "source": "https://library.harvard.edu/libraries/cabot",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
     ]
    }
   ]
@@ -105292,6 +107047,23 @@
     "groups": [
      "health"
     ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft Office productivity applications including Word, PowerPoint, Excel, and OneNote.",
+    "who": "HCC students",
+    "how": "Access through the college Microsoft Office resources.",
+    "source": "https://www.hcfl.edu/academics/hc-online/online-technology-requirements.php",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
    }
   ]
  },
@@ -105537,6 +107309,24 @@
     },
     "groups": [
      "office-notes-storage"
+    ]
+   },
+   {
+    "name": "The Care Closet",
+    "category": "food",
+    "summary": "Free toiletries, hygiene products, and non-perishable food items for students in need.",
+    "who": "Hocking College students in need",
+    "how": "Visit John Light Hall, room 241 (Nelsonville campus), Monday–Friday 8:00am–5:00pm (confidential, no questions asked).",
+    "source": "https://www.hocking.edu/campus-health-wellness",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "food",
+     "job-hunting"
     ]
    }
   ]
@@ -105815,6 +107605,41 @@
     "groups": [
      "help-with-classes"
     ]
+   },
+   {
+    "name": "Printing",
+    "category": "printing",
+    "summary": "Black and white printing in the Honolulu Community College library is free. Color printing costs 50 cents per page.",
+    "who": "Current HonCC and UH Hawaii System students (also faculty and staff)",
+    "how": "Log in to library workstations with your 8-digit UH ID number.",
+    "limits": "Black and white only; color prints cost 50 cents. Double-sided printing is not available.",
+    "source": "https://library.honolulu.hawaii.edu/c.php?g=680915&p=11501398",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "printing"
+    ]
+   },
+   {
+    "name": "The Atlantic",
+    "category": "news",
+    "summary": "Unlimited online access to The Atlantic through the Honolulu Community College library.",
+    "who": "All HonCC students (also faculty and staff)",
+    "how": "Go to theatlantic.com/hcc-login/ and sign in with your UH credentials.",
+    "source": "https://library.honolulu.hawaii.edu/home",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "writing-languages-humanities"
+    ]
    }
   ]
  },
@@ -106008,6 +107833,23 @@
     "link": {
      "result": "free",
      "day": "2026-12-30"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "BetterMynd",
+    "category": "health",
+    "summary": "Virtual counseling platform connecting students with licensed mental health professionals, including evenings and weekends.",
+    "who": "Currently enrolled HGTC students",
+    "how": "Access BetterMynd through HGTC Counseling Services.",
+    "source": "https://www.hgtc.edu/current_students/counseling/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
     },
     "groups": [
      "health"
@@ -106716,6 +108558,23 @@
      "science-maths-data",
      "laptops-equipment"
     ]
+   },
+   {
+    "name": "Adobe Express",
+    "category": "software",
+    "summary": "Online design platform for creating visuals for assignments and projects, rolled out in Spring 2026.",
+    "who": "All Hunter College students",
+    "how": "Log in to Adobe Express with your CUNYfirst credentials and MFA codes.",
+    "source": "https://www.hunter.cuny.edu/information-technology/services/software-apps/software-availability/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "design-media"
+    ]
    }
   ]
  },
@@ -106929,6 +108788,24 @@
     },
     "groups": [
      "printing"
+    ]
+   },
+   {
+    "name": "Interlibrary loan",
+    "category": "library",
+    "summary": "Request books and materials not held by JFK Library from other libraries.",
+    "who": "HutchCC students and library users",
+    "how": "Request through JFK Library; call (620) 665-3449 for help.",
+    "limits": "No charge unless the lending library charges JFK Library; typically takes 7 to 10 days.",
+    "source": "https://www.hutchcc.edu/jfk-library",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "books-library"
     ]
    }
   ]
@@ -107462,6 +109339,23 @@
      "help-with-classes",
      "job-hunting"
     ]
+   },
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Confidential counseling and prevention resources for personal, academic, or athletic concerns.",
+    "who": "All currently enrolled IHCC students",
+    "how": "Call the Counseling & Prevention Resource Center (CPRC) at (641) 683-5152.",
+    "source": "https://indianhills.edu/life/cprc/index.php",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
    }
   ]
  },
@@ -107962,6 +109856,40 @@
     },
     "groups": [
      "food"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Full Microsoft 365 suite including Teams, Exchange, Word, Excel, OneNote, Forms, and OneDrive cloud storage.",
+    "who": "IU faculty, staff, and students",
+    "how": "Access Microsoft 365 through IU's UITS portal or One.IU.edu.",
+    "source": "https://uits.iu.edu/initiatives/microsoft-365/index.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Adobe Creative Cloud",
+    "category": "software",
+    "summary": "IU-licensed Adobe Creative Cloud software available to download via IUware or stream via IUanyWare.",
+    "who": "IU students",
+    "how": "Download through IUware or stream through IUanyWare.",
+    "source": "https://uits.iu.edu/getting-started/student-guide/index.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "design-media"
     ]
    }
   ]
@@ -109448,6 +111376,24 @@
     "groups": [
      "help-with-classes"
     ]
+   },
+   {
+    "name": "Bus, shuttle or transit rides",
+    "category": "transport",
+    "summary": "Free scheduled transportation to James Sprunt Community College with automated pickup reminders.",
+    "who": "Enrolled JSCC students residing in Duplin County",
+    "how": "Submit the Transportation Request Form on the JSCC transportation services page.",
+    "limits": "Must reside in Duplin County; drivers wait only 2 minutes after arrival.",
+    "source": "https://jamessprunt.edu/student-services/transportation-services/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "getting-around"
+    ]
    }
   ]
  },
@@ -110572,6 +112518,24 @@
     },
     "groups": [
      "help-with-classes"
+    ]
+   },
+   {
+    "name": "Interlibrary loan",
+    "category": "library",
+    "summary": "Borrow books or get articles unavailable at KCC or I-Share libraries from other libraries.",
+    "who": "Current KCC students, faculty, and staff",
+    "how": "Request via WorldCat/Primo or email bcastillo@kcc.edu with item details and your KCC ID barcode.",
+    "limits": "Max 5 item and 5 article requests at a time; takes 4-10 days. Strives for free; fees may apply for rare items.",
+    "source": "https://www.kcc.edu/library/policies/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "books-library"
     ]
    }
   ]
@@ -112026,6 +113990,24 @@
     },
     "groups": [
      "health"
+    ]
+   },
+   {
+    "name": "Printing (300 pages/semester)",
+    "category": "printing",
+    "summary": "Semester printing quota at no cost, with additional free pages available on request from a campus computer.",
+    "who": "Kutztown University students",
+    "how": "Use campus printing; request extra free pages from a campus computer if you run out.",
+    "limits": "300 pages/semester base allocation; adding more pages only works on a campus computer.",
+    "source": "https://itsolutions.kutztown.edu/support/solutions/articles/9000202553",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "printing"
     ]
    }
   ]
@@ -114319,6 +116301,23 @@
     "groups": [
      "laptops-equipment"
     ]
+   },
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Confidential on-campus counseling services to help students manage stress, transitions, and personal challenges.",
+    "who": "All LCCC students",
+    "how": "Visit Counseling Services (first-come, first-served; same-day emergency help often available).",
+    "source": "https://www.lccc.edu/student-experience/student-services/counseling-center-services/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
    }
   ]
  },
@@ -115037,6 +117036,23 @@
     "groups": [
      "health"
     ]
+   },
+   {
+    "name": "Printing",
+    "category": "printing",
+    "summary": "Print, copy, and scanning services at the library are free.",
+    "who": "Linfield students (also faculty and staff)",
+    "how": "Use the printing and copying services in the library.",
+    "source": "https://www.linfield.edu/library/about/loans.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "printing"
+    ]
    }
   ]
  },
@@ -115397,6 +117413,23 @@
     "groups": [
      "office-notes-storage"
     ]
+   },
+   {
+    "name": "Interlibrary loan",
+    "category": "library",
+    "summary": "Request books and articles not owned by the Longwood Library through ILLiad.",
+    "who": "Currently enrolled students, current and retired faculty, and staff",
+    "how": "Log in to ILLiad with your LancerNet ID and password to submit requests.",
+    "source": "https://libguides.longwood.edu/home/interlibraryloan",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "books-library"
+    ]
    }
   ]
  },
@@ -115612,6 +117645,23 @@
     },
     "groups": [
      "other"
+    ]
+   },
+   {
+    "name": "Career closet",
+    "category": "career",
+    "summary": "Polished and Prepared professional development program featuring a free professional clothing closet for students.",
+    "who": "Louisburg College students",
+    "how": "Access through Louisburg College Student Life.",
+    "source": "https://www.louisburg.edu/alumna-lilly-zimmerman-builds-career-in-student-life",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "job-hunting"
     ]
    }
   ]
@@ -116452,6 +118502,25 @@
     "groups": [
      "health"
     ]
+   },
+   {
+    "name": "Free Store (clothing & career attire)",
+    "category": "career",
+    "summary": "Free shop stocked with casual clothing, winter wear, and formal/business attire for jobs and internships.",
+    "who": "Lyon College students (also staff and faculty)",
+    "how": "Visit the Campus Ministry House at 22nd and Highland Street, or contact chaplain@lyon.edu.",
+    "limits": "Inventory rotates with seasons.",
+    "source": "https://www.lyon.edu/free-store",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "job-hunting",
+     "legal-tax-money"
+    ]
    }
   ]
  },
@@ -117154,6 +119223,41 @@
     "groups": [
      "help-with-classes"
     ]
+   },
+   {
+    "name": "PC repair service",
+    "category": "hardware",
+    "summary": "Basic PC diagnostics and repair service provided by the Manor IT department.",
+    "who": "Currently enrolled students",
+    "how": "Contact the Manor IT Help Desk at helpdesk@manor.edu.",
+    "limits": "Student pays only the cost of any required replacement parts.",
+    "source": "https://manor.edu/helpdesk/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "laptops-equipment"
+    ]
+   },
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Confidential supportive personal counseling, information, and referrals.",
+    "who": "Manor College students",
+    "how": "Drop in during office hours at Mother of Perpetual Help Hall, second floor.",
+    "source": "https://manor.edu/student-life/counseling/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
    }
   ]
  },
@@ -117390,6 +119494,23 @@
     },
     "groups": [
      "job-hunting"
+    ]
+   },
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Confidential counselling services offered at no charge to Marist students.",
+    "who": "Marist University students",
+    "how": "Students 18+ call or email Counseling Services to make an appointment.",
+    "source": "https://www.marist.edu/student-life/services/counseling/faqs",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -118876,6 +120997,42 @@
     "groups": [
      "help-with-classes"
     ]
+   },
+   {
+    "name": "Student Assistance Program (MYgroup)",
+    "category": "health",
+    "summary": "Confidential professional counselling for grief, stress, anxiety, depression, or substance use via MYgroup McLaughlin Young, LLC.",
+    "who": "McDowell Tech students",
+    "how": "Access through the Student Assistance Program listed on the Student Care page.",
+    "limits": "Up to 3 free sessions per topic; available 24/7/365.",
+    "source": "https://mcdowelltech.edu/student-care",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "Printing",
+    "category": "printing",
+    "summary": "Black and white printing services in the McDowell Tech library.",
+    "who": "McDowell Tech students",
+    "how": "Use the printing service in the library.",
+    "limits": "Black and white printing.",
+    "source": "https://mcdowelltech.edu/library/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "printing"
+    ]
    }
   ]
  },
@@ -119280,6 +121437,25 @@
     },
     "groups": [
      "health"
+    ]
+   },
+   {
+    "name": "Rosetta Stone",
+    "category": "learning",
+    "summary": "Online language-learning platform covering over 30 languages with reading, writing, speaking, and listening lessons.",
+    "who": "MCCC library users / students",
+    "how": "Access via the MCCC online library page and create a free account.",
+    "limits": "Requires creating your own account and having a computer microphone.",
+    "source": "https://www.mccc.edu/student_library_online.shtml",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "writing-languages-humanities",
+     "help-with-classes"
     ]
    }
   ]
@@ -121195,6 +123371,24 @@
     "groups": [
      "health"
     ]
+   },
+   {
+    "name": "Campus gym",
+    "category": "health",
+    "summary": "Free access to the Centra Fitness Facility, all-weather track, and group fitness classes.",
+    "who": "Full-time students",
+    "how": "Access through Miles Community College Student Life / Centra Fitness Facility.",
+    "limits": "Full-time students only.",
+    "source": "https://www.milescc.edu/MCCStudents/StudentLife.aspx",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
    }
   ]
  },
@@ -122623,6 +124817,24 @@
      "help-with-classes",
      "job-hunting"
     ]
+   },
+   {
+    "name": "Adobe Express",
+    "category": "software",
+    "summary": "Content creation app for social posts, images, videos, and flyers.",
+    "who": "Mississippi State University students (faculty and staff must purchase)",
+    "how": "Access through MSU ITS-provided software / adobe.msstate.edu.",
+    "limits": "Free for students only.",
+    "source": "https://servicedesk.its.msstate.edu/TDClient/45/Portal/KB/Article/1210/List-of-ITS-provided-software",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "design-media"
+    ]
    }
   ]
  },
@@ -123252,6 +125464,93 @@
     "groups": [
      "office-notes-storage"
     ]
+   },
+   {
+    "name": "The New York Times",
+    "category": "news",
+    "summary": "Free digital subscription to The New York Times through MJC Library.",
+    "who": "MJC students (also staff and faculty)",
+    "how": "Create your NYTimes account via the MJC Library Free Digital Subscriptions guide.",
+    "source": "https://libguides.mjc.edu/newspapersfree",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "writing-languages-humanities"
+    ]
+   },
+   {
+    "name": "The Wall Street Journal",
+    "category": "news",
+    "summary": "Free digital subscription to The Wall Street Journal through MJC Library.",
+    "who": "MJC students (also staff and faculty)",
+    "how": "Sign up via the MJC Library Free Digital Subscriptions guide.",
+    "source": "https://libguides.mjc.edu/newspapersfree",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "business",
+     "writing-languages-humanities"
+    ]
+   },
+   {
+    "name": "The Atlantic",
+    "category": "news",
+    "summary": "Free digital subscription to The Atlantic through MJC Library.",
+    "who": "MJC students (also staff and faculty)",
+    "how": "Sign up via the MJC Library Free Digital Subscriptions guide.",
+    "source": "https://libguides.mjc.edu/newspapersfree",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "writing-languages-humanities"
+    ]
+   },
+   {
+    "name": "The Modesto Bee",
+    "category": "news",
+    "summary": "Free digital access to the daily Modesto Bee and its print-replica digital edition.",
+    "who": "MJC students (also staff and faculty)",
+    "how": "Log in with your student email/Canvas credentials from off campus via the MJC Library guide.",
+    "limits": "Print-replica edition is Sunday, Wednesday, and Friday only.",
+    "source": "https://libguides.mjc.edu/newspapersfree",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "writing-languages-humanities"
+    ]
+   },
+   {
+    "name": "Lunch on Wednesdays (FLOW)",
+    "category": "food",
+    "summary": "Weekly free lunch plan loaded onto your Mobile Student ID in partnership with MJC Pirates Pantry.",
+    "who": "Modesto Junior College students",
+    "how": "Access via the Free Lunch on Wednesdays (FLOW) link and your Mobile Student ID (TouchNet 360u app).",
+    "source": "https://www.mjc.edu/campuslife/index.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "food"
+    ]
    }
   ]
  },
@@ -123442,6 +125741,41 @@
     "groups": [
      "laptops-equipment"
     ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Free copy of the Microsoft Office suite through student Office 365 accounts.",
+    "who": "Currently enrolled Monmouth University students",
+    "how": "Install via your Office 365 account following the IT Install Office guide.",
+    "source": "https://www.monmouth.edu/technology/new-to-mu/recommended-hardware-and-software/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Free brief, episodic counseling through Counseling and Prevention Services (CPS) for eligible Monmouth University students.",
+    "who": "Currently enrolled students attending classes, or eligible athletes/student employees",
+    "how": "Visit the CPS Office (3rd floor, Stafford Student Center) or use the Student Health Portal.",
+    "limits": "Must be physically present in New Jersey during sessions; student-employees who are university employees must use EAP.",
+    "source": "https://www.monmouth.edu/counseling/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
    }
   ]
  },
@@ -123467,6 +125801,42 @@
     },
     "groups": [
      "help-with-classes"
+    ]
+   },
+   {
+    "name": "Read&Write",
+    "category": "software",
+    "summary": "Text-to-speech, spell check, and dictation software downloadable as a Chrome extension, Windows, or Mac app.",
+    "who": "Monroe Community College students",
+    "how": "Log in to MyMCC, select Student Resources, Disability Services, then Read&Write & Equatio Directions.",
+    "source": "https://www.monroecc.edu/student-services/disability-services/assistive-technology/reading-programs.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "writing-languages-humanities",
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Fusion, ZoomText, or JAWS",
+    "category": "software",
+    "summary": "Freedom Scientific screen reader and magnification software for personal computers.",
+    "who": "Current Monroe Community College students",
+    "how": "Enter your MCC student email account to download the selected program.",
+    "limits": "Users can download only one of the three programs (Fusion, ZoomText, or JAWS) on their computer.",
+    "source": "https://www.monroecc.edu/student-services/disability-services/assistive-technology/screen-readers.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
     ]
    }
   ]
@@ -123528,6 +125898,23 @@
     },
     "groups": [
      "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Blueprint for College Success Workshop",
+    "category": "learning",
+    "summary": "Asynchronous 24/7 online workshop covering first-day survival and academic demands.",
+    "who": "All Monroe County Community College students",
+    "how": "Email bmauter@monroeccc.edu (with Name, Student ID, and phone number) or call 734-384-4167 to register.",
+    "source": "https://www.monroeccc.edu/blueprint-for-success-workshop",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "help-with-classes"
     ]
    }
   ]
@@ -126670,6 +129057,59 @@
     "groups": [
      "job-hunting"
     ]
+   },
+   {
+    "name": "Tutoring",
+    "category": "learning",
+    "summary": "Free tutoring labs including Math Lab, Writing Center, Biology open lab, peer tutoring, and group study.",
+    "who": "NHTI students",
+    "how": "Visit or book an appointment with the Academic Center for Excellence (ACE) in the Learning Commons Library.",
+    "source": "https://lynx.nhti.edu/academics/academic-center-for-excellence/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "help-with-classes"
+    ]
+   },
+   {
+    "name": "Brainfuse 24/7 Tutoring",
+    "category": "learning",
+    "summary": "Online 24/7 tutoring and writing lab feedback within 24 hours via Brainfuse.",
+    "who": "NHTI students in credit-bearing courses",
+    "how": "Log in via the 24/7 Tutoring button in your Canvas courses.",
+    "limits": "700 minutes per semester; more time can be requested on a student's behalf.",
+    "source": "https://lynx.nhti.edu/academics/academic-center-for-excellence/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "help-with-classes"
+    ]
+   },
+   {
+    "name": "Laptops for students",
+    "category": "hardware",
+    "summary": "Semester loans of laptops and webcams at no cost.",
+    "who": "Eligible NHTI students",
+    "how": "Email the Academic Center for Excellence (ACE) to apply.",
+    "limits": "Based on eligibility, availability, and first-come, first-served basis.",
+    "source": "https://lynx.nhti.edu/academics/academic-center-for-excellence/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "laptops-equipment"
+    ]
    }
   ]
  },
@@ -127316,6 +129756,23 @@
     "groups": [
      "office-notes-storage"
     ]
+   },
+   {
+    "name": "Mathematica",
+    "category": "software",
+    "summary": "Wolfram Mathematica desktop software for personal computers and Mathematica Online for computation and visualization.",
+    "who": "NCCU students (also faculty and staff)",
+    "how": "Request and download Mathematica for Students through the Wolfram User Portal using your NCCU email address.",
+    "source": "https://myeol.nccu.edu/node/9111",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "science-maths-data"
+    ]
    }
   ]
  },
@@ -127543,6 +130000,24 @@
     },
     "groups": [
      "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Confidential evaluation, brief counseling, and referral services through the Student Assistance Program (New Directions).",
+    "who": "Students currently enrolled in North Central State College credit classes",
+    "how": "Contact a Student Success Coach/Advisor in the Student Success Center or call New Directions at 419-529-9941.",
+    "limits": "Some limitations may apply to certain services or number of sessions.",
+    "source": "https://ncstatecollege.edu/student-services/personal-counseling/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -127801,6 +130276,24 @@
     "groups": [
      "office-notes-storage"
     ]
+   },
+   {
+    "name": "Campus safety escort service",
+    "category": "other",
+    "summary": "24-hour escort service to help students feel safe moving around campus.",
+    "who": "NDSCS students",
+    "how": "Contact NDSCS Police in the Hektner Student Center.",
+    "limits": "Available at NDSCS Wahpeton and NDSCS-Fargo.",
+    "source": "https://ndscs.edu/current-students/family-counselors/frequently-asked-questions/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "getting-around"
+    ]
    }
   ]
  },
@@ -128041,6 +130534,23 @@
     },
     "groups": [
      "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Confidential personal counseling and consultation to support personal development and well-being.",
+    "who": "NHCC students",
+    "how": "Contact NHCC Counseling Services.",
+    "source": "https://www.nhcc.edu/student-resources/counseling-and-basic-needs/student-basic-needs-resources",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -128433,6 +130943,58 @@
     "groups": [
      "other"
     ]
+   },
+   {
+    "name": "SkillsFirst Resume Builder",
+    "category": "career",
+    "summary": "Online resume builder for organizing skills, qualifications, and work history with many resume styles.",
+    "who": "NCC students and alumni",
+    "how": "Access through the NCC Center for Career Development student and alumni resources page.",
+    "source": "https://www.northampton.edu/student-experience-and-support/career-development/student-alumni-resources.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "job-hunting"
+    ]
+   },
+   {
+    "name": "Be Spartan Ready",
+    "category": "career",
+    "summary": "Self-paced career readiness certificate program with four short recorded modules and brief assignments.",
+    "who": "All NCC students",
+    "how": "Access Be Spartan Ready through Brightspace.",
+    "source": "https://www.northampton.edu/student-experience-and-support/career-development/student-alumni-resources.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "job-hunting"
+    ]
+   },
+   {
+    "name": "Library book delivery",
+    "category": "library",
+    "summary": "Library to Go service for campus pickup or free UPS delivery of library materials.",
+    "who": "NCC students and library users",
+    "how": "Submit the Library to Go online form or contact askthelibrarian@northampton.edu.",
+    "limits": "Items may take 24-72 hours to be available depending on the item.",
+    "source": "https://www.northampton.edu/student-experience-and-support/library/library-to-go.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "books-library"
+    ]
    }
   ]
  },
@@ -128561,6 +131123,24 @@
     },
     "groups": [
      "health"
+    ]
+   },
+   {
+    "name": "PC repair clinic",
+    "category": "hardware",
+    "summary": "Student-run PC Clinic troubleshooting hardware/software issues, virus removal, maintenance, and upgrades.",
+    "who": "NICC students",
+    "how": "Bring your PC to the NICC PC Clinic on Peosta or Calmar campus.",
+    "limits": "Offered every spring semester.",
+    "source": "https://www.nicc.edu/academic-support/campus-technology/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "laptops-equipment"
     ]
    }
   ]
@@ -130843,6 +133423,41 @@
      "office-notes-storage",
      "ai-tools"
     ]
+   },
+   {
+    "name": "TimelyCare",
+    "category": "health",
+    "summary": "Mental health app offering virtual well-being resources for students.",
+    "who": "Northwestern University students",
+    "how": "Access via Northwestern's student resources page.",
+    "source": "https://www.northwestern.edu/students/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "Safe Ride",
+    "category": "transport",
+    "summary": "Free campus rides after dark.",
+    "who": "Northwestern University students",
+    "how": "Access through University Police / Northwestern student services.",
+    "limits": "Available after dark.",
+    "source": "https://www.northwestern.edu/students/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "getting-around"
+    ]
    }
   ]
  },
@@ -131562,6 +134177,23 @@
     "groups": [
      "office-notes-storage"
     ]
+   },
+   {
+    "name": "New York Times",
+    "category": "news",
+    "summary": "Free digital access to The New York Times via New York Times InEducation.",
+    "who": "OCC students and library users",
+    "how": "Go to the library databases page and click register under New York Times InEducation.",
+    "source": "https://www.ocean.edu/student-resources/library/databases-listed-by-subject/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "writing-languages-humanities"
+    ]
    }
   ]
  },
@@ -131785,6 +134417,24 @@
     },
     "groups": [
      "job-hunting"
+    ]
+   },
+   {
+    "name": "Interlibrary loan",
+    "category": "library",
+    "summary": "Borrow books and journal articles not available at Heterick Memorial Library or OhioLINK/SearchOhio.",
+    "who": "Ohio Northern University faculty, staff, and students",
+    "how": "Submit a request through Heterick Memorial Library Interlibrary Loan.",
+    "limits": "Community users must use their local public library.",
+    "source": "https://library.onu.edu/ill",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "books-library"
     ]
    }
   ]
@@ -133783,6 +136433,23 @@
     "groups": [
      "other"
     ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Free copy of Microsoft Office 365 ProPlus (including Access) and online apps for PC or Mac.",
+    "who": "Park University students",
+    "how": "Sign in at login.microsoftonline.com with your @park.edu email and choose 'Work or school account'.",
+    "source": "https://support.park.edu/support/solutions/articles/6000171164-how-to-get-office-365-for-students",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
    }
   ]
  },
@@ -133974,6 +136641,77 @@
      "business",
      "help-with-classes",
      "job-hunting"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft Word, Excel, PowerPoint, OneNote, Teams, and OneDrive desktop and web apps for personal devices.",
+    "who": "Students and employees with an active Parkland email account",
+    "how": "Sign in at go.parkland.edu/office with ParklandOne credentials and choose Install apps.",
+    "limits": "Up to five personal devices; ends when your Parkland email account is no longer active.",
+    "source": "https://kb.parkland.edu/50138",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "OneDrive",
+    "category": "storage",
+    "summary": "Cloud file storage included with the student Microsoft 365 license.",
+    "who": "Students and employees with an active Parkland email account",
+    "how": "Sign in at go.parkland.edu/office with ParklandOne credentials and open OneDrive.",
+    "limits": "Includes 1 TB of storage; ends when your Parkland email account is no longer active.",
+    "source": "https://kb.parkland.edu/50138",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Career closet",
+    "category": "career",
+    "summary": "Work Wardrobe program giving students a free professional outfit for interviews or work.",
+    "who": "Parkland College students",
+    "how": "Access through the Office of Student Life, Community Engagement, Career Services, and Phi Theta Kappa.",
+    "limits": "One free outfit.",
+    "source": "https://www.parkland.edu/Main/About-Parkland/Department-Office-Directory/Student-Life/Student-Life-Resources",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "missing",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "job-hunting"
+    ]
+   },
+   {
+    "name": "Athletic event admission",
+    "category": "culture",
+    "summary": "Free entry to Parkland College sports games and athletic events with a student ID.",
+    "who": "Parkland College students",
+    "how": "Show your Parkland Student ID card at the event.",
+    "source": "https://www.parkland.edu/Main/About-Parkland/Department-Office-Directory/Student-Life/Student-Life-Resources",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "fun-culture"
     ]
    }
   ]
@@ -134764,6 +137502,24 @@
     "link": {
      "result": "free",
      "day": "2026-12-30"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "OneDrive",
+    "category": "storage",
+    "summary": "1 TB of Microsoft OneDrive cloud storage included with the free student Office 365 subscription.",
+    "who": "Current PCC students",
+    "how": "Access through your free PCC Office 365 account.",
+    "limits": "1 TB storage quota; available while attending PCC.",
+    "source": "https://www.pcci.edu/current-students/microsoft365-info.aspx",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
     },
     "groups": [
      "office-notes-storage"
@@ -135565,6 +138321,24 @@
     },
     "groups": [
      "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Ice Arena public skating",
+    "category": "culture",
+    "summary": "Free admission to all public skating sessions at the Plymouth State University Ice Arena.",
+    "who": "Plymouth State University students with a valid PSU ID",
+    "how": "Show your valid PSU ID at the PSU Ice Arena during public skating sessions.",
+    "limits": "Skate rental costs $4.00. Excludes hockey hours and Friday Night House Party.",
+    "source": "https://www.plymouth.edu/campus-life/ice-arena",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "fun-culture"
     ]
    }
   ]
@@ -137278,6 +140052,24 @@
     "groups": [
      "science-maths-data",
      "laptops-equipment"
+    ]
+   },
+   {
+    "name": "METAteletherapy",
+    "category": "health",
+    "summary": "Online teletherapy sessions with a mental health professional through META Health.",
+    "who": "Ranger College students",
+    "how": "Set up an account on META Health, select your concerns, and choose a provider.",
+    "limits": "Up to 3 free services.",
+    "source": "https://www.rangercollege.edu/student-services/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -141361,6 +144153,114 @@
     "groups": [
      "science-maths-data"
     ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Free access to Microsoft Office apps using your St. Edward's University email.",
+    "who": "St. Edward's University students",
+    "how": "Sign in to Microsoft Office with your SEU email address.",
+    "source": "https://support.stedwards.edu/TDClient/96/Portal/KB/Article/1125/Technology-Discounts",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "1Password",
+    "category": "software",
+    "summary": "Four years of free 1Password password manager subscription for students.",
+    "who": "St. Edward's University students only",
+    "how": "Access via St. Edward's Technology Discounts KB article.",
+    "limits": "Four years free; students only.",
+    "source": "https://support.stedwards.edu/TDClient/96/Portal/KB/Article/1125/Technology-Discounts",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
+   },
+   {
+    "name": "Self-defense courses",
+    "category": "other",
+    "summary": "Free self-defense courses offered throughout the academic year by the University Police Department.",
+    "who": "Female St. Edward's University students (also faculty and staff)",
+    "how": "Contact the University Police Department (512-448-8444).",
+    "limits": "For female students, faculty, and staff.",
+    "source": "https://www.stedwards.edu/campus-life/student-support/campus-safety/university-police",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
+   },
+   {
+    "name": "Campus vehicle jump-starts",
+    "category": "transport",
+    "summary": "Free on-campus vehicle jump-starts provided by the University Police Department.",
+    "who": "St. Edward's University students (also faculty and staff)",
+    "how": "Call the University Police Department at 512-448-8444 and show your SEU ID or driver's license.",
+    "limits": "On campus only; valid SEU ID or driver's license required.",
+    "source": "https://www.stedwards.edu/campus-life/student-support/campus-safety/university-police",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "getting-around"
+    ]
+   },
+   {
+    "name": "St. Ignatius Food Pantry",
+    "category": "food",
+    "summary": "Partnered food pantry providing fresh food, non-perishables, hygiene supplies, and prescription assistance.",
+    "who": "St. Edward's University students",
+    "how": "Visit St. Ignatius Food Pantry at 2303 Euclid Ave., Monday–Wednesday 9 AM–1 PM.",
+    "limits": "Open Monday–Wednesday, 9 AM–1 PM.",
+    "source": "https://www.stedwards.edu/campus-life/student-support/dean-students/student-emergency-support-resources",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "food"
+    ]
+   },
+   {
+    "name": "LinkedIn Learning",
+    "category": "learning",
+    "summary": "Free access to thousands of online training courses on LinkedIn Learning.",
+    "who": "All St. Edward's University students (also faculty and staff)",
+    "how": "Sign in to LinkedIn Learning with your university username and password.",
+    "source": "https://www.stedwards.edu/campus-life/campus-services/information-technology/teams",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "business",
+     "help-with-classes",
+     "job-hunting"
+    ]
    }
   ]
  },
@@ -141463,6 +144363,23 @@
     },
     "groups": [
      "health"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Free download of Microsoft Office 365 for Mac and Windows via the student Microsoft 365 account.",
+    "who": "St. John's University students",
+    "how": "Download through your SJU Microsoft Office 365 account.",
+    "source": "https://www.stjohns.edu/office-information-technology/technology-labs-and-resources/partnering-technology-webstores-personal-purchases",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
     ]
    }
   ]
@@ -141893,6 +144810,59 @@
     "how": "Sign in with your StarID-based student account to activate Microsoft 365 apps",
     "limits": "Web-only access at admission; desktop app access comes after registering for classes",
     "source": "https://services.saintpaul.edu/TDClient/117/Portal/KB/Category/914/Office-365-for-Students",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Mantra Health",
+    "category": "health",
+    "summary": "Virtual mental health platform offering self-care courses, emotional wellness coaching, peer support, 24/7 crisis line, and therapy.",
+    "who": "Saint Paul College students",
+    "how": "Sign up at Mantra Health's Care Hub or mobile app with your school email.",
+    "limits": "Up to 12 therapy sessions per year; coaching is 8–12 weeks of sessions.",
+    "source": "https://www.saintpaul.edu/student-services/mental-health-counseling/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "Togetherall",
+    "category": "health",
+    "summary": "Anonymous 24/7 online peer-to-peer mental health support community monitored by professionals.",
+    "who": "Saint Paul College students",
+    "how": "Join through the Mantra Health Care Hub / mental health counseling page with your school email.",
+    "source": "https://www.saintpaul.edu/student-services/mental-health-counseling/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "OneDrive (1TB)",
+    "category": "storage",
+    "summary": "1 TB of online cloud storage through Microsoft 365 OneDrive.",
+    "who": "Saint Paul College students",
+    "how": "Access via your Microsoft 365 student account.",
+    "limits": "1 TB storage.",
+    "source": "https://services.saintpaul.edu/TDClient/117/Portal/KB/Category/678/Office-365",
     "checked": "2026-12-31",
     "found_by": "script",
     "link": {
@@ -146198,6 +149168,23 @@
     "groups": [
      "help-with-classes"
     ]
+   },
+   {
+    "name": "StudentLingo",
+    "category": "learning",
+    "summary": "Free online student success workshops with completion certificates.",
+    "who": "SEARK students",
+    "how": "Register or sign in at studentlingo.com/adhe.",
+    "source": "https://www.seark.edu/student-lingo",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "help-with-classes"
+    ]
    }
   ]
  },
@@ -147060,6 +150047,40 @@
     "groups": [
      "computing"
     ]
+   },
+   {
+    "name": "Tobacco cessation support",
+    "category": "health",
+    "summary": "Free quit kits, phone or in-person cessation meetings, and nicotine replacement therapy information.",
+    "who": "SCSU students, faculty, and staff",
+    "how": "Contact the Tobacco Program Coordinator for confidential support.",
+    "source": "https://inside.southernct.edu/tobacco-free/resources",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Free installations of the Microsoft Office suite for SCSU students, faculty, and staff.",
+    "who": "SCSU faculty, staff, and students",
+    "how": "Follow the Office 365 installation instructions from the IT Help Desk page.",
+    "source": "https://inside.southernct.edu/helpdesk/technical-support/office-365",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
    }
   ]
  },
@@ -147433,6 +150454,24 @@
     },
     "groups": [
      "other"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Free download of Microsoft 365 apps for active students.",
+    "who": "Active SMU students",
+    "how": "Sign in with your @smu.edu email at smu.edu/microsoft365 or office.com and select Install Apps.",
+    "limits": "Install on up to 10 devices; reverts to read-only after graduation or withdrawal.",
+    "source": "https://www.smu.edu/oit/services/technology-purchases/student-purchases",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
     ]
    }
   ]
@@ -147886,6 +150925,24 @@
     },
     "groups": [
      "health"
+    ]
+   },
+   {
+    "name": "Copies",
+    "category": "printing",
+    "summary": "Library copies for personal use (within fair-use guidelines) are free for students.",
+    "who": "Southern West Virginia Community and Technical College students",
+    "how": "Use the library copying service.",
+    "limits": "Copies are free for students (community patrons pay $0.20/page); computer printouts cost $0.05/page.",
+    "source": "https://www.southernwv.edu/library-services/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "printing"
     ]
    }
   ]
@@ -148390,6 +151447,23 @@
     },
     "groups": [
      "other"
+    ]
+   },
+   {
+    "name": "TalkCampus",
+    "category": "health",
+    "summary": "Anonymous 24/7 moderated peer-support mental health app with chat, groups, journaling, and crisis access.",
+    "who": "SWCC students",
+    "how": "Sign up for TalkCampus using your normal student email address.",
+    "source": "https://www.swcciowa.edu/student-life/campus-health",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -149013,6 +152087,23 @@
     "groups": [
      "help-with-classes"
     ]
+   },
+   {
+    "name": "YWCA campus advocate",
+    "category": "health",
+    "summary": "Free and confidential advocacy, counseling, safety planning, crisis response, and resource referrals.",
+    "who": "STCC students",
+    "how": "Call or text the STCC-YWCA Campus Advocate at 413-319-2368.",
+    "source": "https://www.stcc.edu/campus-life/safety/domestic-violence/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
    }
   ]
  },
@@ -149297,6 +152388,42 @@
     "groups": [
      "computing"
     ]
+   },
+   {
+    "name": "OneDrive",
+    "category": "storage",
+    "summary": "Microsoft cloud file storage accessible from any device with Office Online integration.",
+    "who": "SCTCC students and employees",
+    "how": "Log into Office 365 with your StarID and password and select OneDrive.",
+    "limits": "1 TB of storage space.",
+    "source": "https://sctcc.edu/office365",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Athletic event admission",
+    "category": "culture",
+    "summary": "Free student admission to Cyclones home athletic games at the Whitney Center.",
+    "who": "SCTCC students",
+    "how": "Show your Cyclone ID at home games at the Whitney Center.",
+    "limits": "Home games at the Whitney Center.",
+    "source": "https://sctcc.edu/student-stuff/campus-life",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "fun-culture"
+    ]
    }
   ]
  },
@@ -149513,6 +152640,41 @@
     "groups": [
      "office-notes-storage"
     ]
+   },
+   {
+    "name": "Interlibrary loan",
+    "category": "library",
+    "summary": "Borrow books or articles from other libraries for on-campus and online students.",
+    "who": "Currently enrolled on-campus and online students, faculty, and staff",
+    "how": "Request through Wellehan Library; contact ill@sjcme.edu or 207-893-7725 for renewals.",
+    "limits": "Most materials are free; occasional lending-library charges require your approval first.",
+    "source": "https://www.sjcme.edu/academics/library/interlibrary-loan/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "books-library"
+    ]
+   },
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Confidential individual psychotherapy and counseling with a psychologist or social worker.",
+    "who": "Students currently enrolled in courses",
+    "how": "Contact the Counseling Center; alternate accessible arrangements available on request.",
+    "source": "https://www.sjcme.edu/life-at-sjc/health-wellness/counseling-center/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
    }
   ]
  },
@@ -149667,6 +152829,41 @@
     },
     "groups": [
      "writing-languages-humanities"
+    ]
+   },
+   {
+    "name": "Cole Cinema free movies",
+    "category": "culture",
+    "summary": "Free weekend movie screenings at the campus Cole Cinema.",
+    "who": "St. Mary's College of Maryland students",
+    "how": "Attend screenings at Cole Cinema on weekends.",
+    "limits": "Weekends.",
+    "source": "https://www.smcm.edu/campus-life/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "fun-culture"
+    ]
+   },
+   {
+    "name": "Caring Corner hygiene products",
+    "category": "health",
+    "summary": "Free hygiene and health care products including dental care, shampoo, deodorant, menstrual products, and tea bags.",
+    "who": "Members of the SMCM community (students, faculty, staff)",
+    "how": "Pick up items at the Caring Corner in the Wellness Center.",
+    "source": "https://www.smcm.edu/campus-life/make-a-difference/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -150403,6 +153600,40 @@
      "science-maths-data",
      "laptops-equipment"
     ]
+   },
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Confidential, accredited counselling for personal, social, and educational stress through the Counseling Center.",
+    "who": "SUNY Cortland students",
+    "how": "Contact the SUNY Cortland Counseling Center.",
+    "source": "https://www2.cortland.edu/student-life/health-wellness/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "Campus shuttle bus",
+    "category": "transport",
+    "summary": "Free on-campus and downtown bus shuttle service.",
+    "who": "SUNY Cortland community (students)",
+    "how": "Board the on-campus or downtown shuttle buses.",
+    "source": "https://www2.cortland.edu/student-life/health-wellness/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "getting-around"
+    ]
    }
   ]
  },
@@ -150520,6 +153751,41 @@
     },
     "groups": [
      "design-media"
+    ]
+   },
+   {
+    "name": "Google AI Fundamentals course",
+    "category": "learning",
+    "summary": "Free Google AI Fundamentals course offered through a partnership between SUNY and Google.",
+    "who": "SUNY ESF students (also faculty and staff)",
+    "how": "Access through the SUNY ESF Artificial Intelligence computing page.",
+    "source": "https://www.esf.edu/computing/artificial-intelligence.php",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "help-with-classes"
+    ]
+   },
+   {
+    "name": "Telepsychiatry (SUNY Upstate)",
+    "category": "health",
+    "summary": "Remote telepsychiatry evaluations and medication management via a partnership with SUNY Upstate Psychiatry.",
+    "who": "SUNY ESF students",
+    "how": "Call the Counseling Center at 315-470-4716 to set up an appointment.",
+    "limits": "Evaluation and management are free; students pay only for prescribed medication.",
+    "source": "https://www.esf.edu/student-life/counseling/faq.php",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -150806,6 +154072,24 @@
     },
     "groups": [
      "health"
+    ]
+   },
+   {
+    "name": "Career closet",
+    "category": "career",
+    "summary": "Free professional clothing and accessories from the Center for Service Learning and Community Service.",
+    "who": "Stony Brook students",
+    "how": "Shop the Career Closet through the Student Support Team / Center for Service Learning.",
+    "limits": "One professional outfit to keep per semester.",
+    "source": "https://www.stonybrook.edu/studentsupport/how-we-can-help/basic-needs.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "job-hunting"
     ]
    }
   ]
@@ -151985,6 +155269,24 @@
     },
     "groups": [
      "help-with-classes"
+    ]
+   },
+   {
+    "name": "Campus gym (Lifetime Sports Complex)",
+    "category": "health",
+    "summary": "Access to the 60,000 sq. ft. Eagle Fitness Center, Recreation Gym, cardio equipment, basketball courts, and group classes.",
+    "who": "Tallahassee State College students (also faculty and staff) with a valid TSC ID",
+    "how": "Bring your valid TSC ID to the Lifetime Sports Complex.",
+    "limits": "Closed during holidays, spring break, and winter break.",
+    "source": "https://www.tsc.fl.edu/student-life/campus-recreation/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -153715,6 +157017,24 @@
     "groups": [
      "office-notes-storage"
     ]
+   },
+   {
+    "name": "Dell laptop repair service",
+    "category": "hardware",
+    "summary": "On-campus technician labor to repair Dell student laptops at no charge.",
+    "who": "Enrolled students living in the barracks with a current Dell accidental coverage warranty",
+    "how": "Bring the laptop to the ITS Help Center in Bond Hall 253 or call (843) 953-HELP.",
+    "limits": "Dell laptops only; requires active accidental coverage warranty; parts cost extra without warranty.",
+    "source": "https://www.citadel.edu/its/computer-recommendations/computer-faqs/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "laptops-equipment"
+    ]
    }
   ]
  },
@@ -154576,6 +157896,75 @@
      "business",
      "help-with-classes",
      "job-hunting"
+    ]
+   },
+   {
+    "name": "Togetherall",
+    "category": "health",
+    "summary": "Anonymous 24/7 online peer mental health support community monitored by trained clinicians.",
+    "who": "UNC Greensboro students",
+    "how": "Sign up on Togetherall with your UNCG student email address and verify via email.",
+    "source": "https://shs.uncg.edu/student-health-services/mental-health-well-being/counseling-psychological-services/counseling-services/mental-health-resources-referrals/togetherall/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "WellTrack",
+    "category": "health",
+    "summary": "Online self-directed therapy and self-help tool for managing depression and anxiety.",
+    "who": "All enrolled UNC Greensboro students",
+    "how": "Access through UNCG Student Health Services mental health resources.",
+    "source": "https://shs.uncg.edu/student-health-services/mental-health-well-being/counseling-psychological-services/alcohol-other-drugs-and-behavior-health-support/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "Let's Talk counselling",
+    "category": "health",
+    "summary": "Drop-in informal, private consultations with a CAPS counsellor (20–25 minutes).",
+    "who": "UNC Greensboro students",
+    "how": "Drop in during Let's Talk hours; no appointment necessary.",
+    "limits": "First-come, first-served; 20–25 minutes; informal and not a substitute for ongoing counselling.",
+    "source": "https://shs.uncg.edu/student-health-services/mental-health-well-being/counseling-psychological-services/counseling-services/5918-2/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "Naloxone (Narcan)",
+    "category": "health",
+    "summary": "Free naloxone (Narcan) opioid overdose reversal medication for students.",
+    "who": "UNC Greensboro students",
+    "how": "Use the Narcan Access Map linked from UNCG Student Health Services.",
+    "source": "https://shs.uncg.edu/student-health-services/mental-health-well-being/counseling-psychological-services/alcohol-other-drugs-and-behavior-health-support/opioid-overdose-response/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -156544,6 +159933,41 @@
     "groups": [
      "office-notes-storage"
     ]
+   },
+   {
+    "name": "Printing ($30/semester)",
+    "category": "printing",
+    "summary": "$30.00 in Free Printing Dollars each semester for campus printing.",
+    "who": "Trinity College students",
+    "how": "Use your Bantam ID card at campus public printers.",
+    "limits": "$30.00 per semester; extra printing is deducted from Bantam Bucks (color available only on library printers).",
+    "source": "https://www.trincoll.edu/tdi/support-center/printing/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "printing"
+    ]
+   },
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Confidential counselling and psychological services through the Counseling and Wellness Center.",
+    "who": "All Trinity College students",
+    "how": "Contact the Counseling and Wellness Center.",
+    "source": "https://www.trincoll.edu/studentlife/healthwellness/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
    }
   ]
  },
@@ -156721,6 +160145,23 @@
     },
     "groups": [
      "writing-languages-humanities"
+    ]
+   },
+   {
+    "name": "Intramural sports",
+    "category": "culture",
+    "summary": "Free intramural team sports and single-day tournaments offered each semester; no experience needed.",
+    "who": "Truman students, faculty, and staff",
+    "how": "Join or create a team via IMLeagues / Campus Recreation.",
+    "source": "https://recreation.truman.edu/intramurals-home/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "fun-culture"
     ]
    }
   ]
@@ -157020,6 +160461,24 @@
     },
     "groups": [
      "health"
+    ]
+   },
+   {
+    "name": "PATHway to Comfort Food Pantry",
+    "category": "food",
+    "summary": "Free food pantry run in partnership with PATH for students on an as-needed basis.",
+    "who": "All Tyler Junior College students",
+    "how": "Drop in on Wednesdays, 10:30 a.m. to 2 p.m., no appointment or pre-order needed; phone 903-510-2526.",
+    "limits": "Open Wednesdays 10:30 a.m. to 2 p.m.",
+    "source": "https://tjc.edu/campus-life/student-support-services/pathway-to-comfort-food-pantry/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "food"
     ]
    }
   ]
@@ -157620,6 +161079,41 @@
     },
     "groups": [
      "fun-culture"
+    ]
+   },
+   {
+    "name": "Emergency Food Cache",
+    "category": "food",
+    "summary": "Free 3-day shelf-stable emergency food bags for students in need.",
+    "who": "UAA students in need of emergency food",
+    "how": "Request a bag at the SHCC front desk in Rasmuson Hall 120, Seawolf Essentials Center, or Gorsuch Commons Information Desk.",
+    "limits": "Bags are intended to last 3 days for one person.",
+    "source": "https://www.uaa.alaska.edu/students/health-safety/health-counseling-center/food-cache.cshtml",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "food"
+    ]
+   },
+   {
+    "name": "Talkspace",
+    "category": "health",
+    "summary": "Online therapy website and app connecting students to a licensed therapist with no fees.",
+    "who": "UAA students",
+    "how": "Schedule a mental health screening appointment at 907-786-4050 to learn more.",
+    "source": "https://www.uaa.alaska.edu/students/health-safety/health-counseling-center/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -159790,6 +163284,24 @@
      "science-maths-data",
      "business"
     ]
+   },
+   {
+    "name": "Ride Safe Program",
+    "category": "transport",
+    "summary": "Free campus safety escort ride service from any UD location and specific off-campus areas.",
+    "who": "UD students, employees, and campus community",
+    "how": "Call (302) 831-RIDE, use the LiveSafe app, or use a blue light emergency phone.",
+    "limits": "University locations and specific off-campus areas only.",
+    "source": "https://www.udel.edu/students/safety/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "getting-around"
+    ]
    }
   ]
  },
@@ -161057,6 +164569,41 @@
     },
     "groups": [
      "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Hilliard Art Museum admission",
+    "category": "culture",
+    "summary": "Free admission to the on-campus Hilliard Art Museum exhibitions and lectures.",
+    "who": "Students, faculty, and staff",
+    "how": "Visit the Hilliard Art Museum on campus.",
+    "source": "https://louisiana.edu/student-experience",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "design-media",
+     "writing-languages-humanities",
+     "fun-culture"
+    ]
+   },
+   {
+    "name": "Athletic event admission",
+    "category": "culture",
+    "summary": "Free student admission to Ragin' Cajuns NCAA Division I athletic games.",
+    "who": "Students",
+    "source": "https://louisiana.edu/student-experience",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "fun-culture"
     ]
    }
   ]
@@ -162333,6 +165880,24 @@
     "groups": [
      "job-hunting"
     ]
+   },
+   {
+    "name": "Billiards and table tennis",
+    "category": "culture",
+    "summary": "Free access to billiards tables and table tennis on Level 2 of the Student Union.",
+    "who": "UMKC students",
+    "how": "Show your UMKC ID card at the Welcome Desk to check out pool balls, cue sticks, and table tennis accessories.",
+    "limits": "During operating hours; ID held until equipment is returned.",
+    "source": "https://www.umkc.edu/campus/student-union/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "fun-culture"
+    ]
    }
   ]
  },
@@ -163089,6 +166654,92 @@
     },
     "groups": [
      "getting-around"
+    ]
+   },
+   {
+    "name": "Maine Trust for Local News",
+    "category": "news",
+    "summary": "Free one-year digital subscription to Maine Trust for Local News publications.",
+    "who": "UNE library users / students",
+    "how": "Access via the UNE Library homepage.",
+    "limits": "One-year subscription; supported by Bangor Savings Bank.",
+    "source": "https://library.une.edu/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "writing-languages-humanities"
+    ]
+   },
+   {
+    "name": "Park and botanical garden passes",
+    "category": "culture",
+    "summary": "Free passes to Maine State Parks and the Coastal Maine Botanical Gardens through the library.",
+    "who": "UNE library users / students",
+    "how": "Check out passes through the UNE Library homepage.",
+    "source": "https://library.une.edu/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "fun-culture"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Downloadable Microsoft Office software including Word, Excel, and PowerPoint.",
+    "who": "Current UNE students",
+    "how": "Log in to UNE Okta, open the Office 365 Portal, and click Install Office.",
+    "source": "https://library.une.edu/services-help/get-help/faqs/how-can-i-download-microsoft-office-programs/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Welltrack HelpNow",
+    "category": "health",
+    "summary": "24/7 crisis support line staffed by trained mental health professionals.",
+    "who": "UNE students",
+    "how": "Call (207) 602-2549 and press option 6.",
+    "source": "https://www.une.edu/student-affairs/student-counseling-center/mental-health-resources",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "Welltrack Boost",
+    "category": "health",
+    "summary": "Digital self-help platform with assessments, wellness modules, mood tracking, and problem-solving skills.",
+    "who": "UNE students and community",
+    "how": "Access through the UNE Student Counseling Center mental health resources page.",
+    "source": "https://www.une.edu/student-affairs/student-counseling-center/mental-health-resources",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -163875,6 +167526,23 @@
      "business",
      "help-with-classes",
      "job-hunting"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Office productivity suite including Word, Excel, PowerPoint, and related apps.",
+    "who": "Currently enrolled UNT Dallas students",
+    "how": "Access via your UNT Dallas student Microsoft 365 account.",
+    "source": "https://www.untdallas.edu/dlit/for-students/software.php",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
     ]
    }
   ]
@@ -164696,6 +168364,40 @@
     "groups": [
      "ai-tools"
     ]
+   },
+   {
+    "name": "Adobe Express",
+    "category": "software",
+    "summary": "Adobe Express creative app provided at no cost through Pitt's Software Download Service.",
+    "who": "University of Pittsburgh students (also faculty and staff)",
+    "how": "Download via software.pitt.edu.",
+    "source": "https://services.pitt.edu/TDClient/33/Portal/KB/Category/78/Software-Download-Service",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "design-media"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft Office desktop/online apps and OneDrive storage downloaded at no cost via Pitt's Software Download Service.",
+    "who": "University of Pittsburgh students",
+    "how": "Log in to myPitt (my.pitt.edu) and download from the Software Download Service.",
+    "source": "https://services.pitt.edu/TDClient/33/Portal/KB/Article/387/Options-for-Purchasing-Software-and-Free-Software-Downloads",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
    }
   ]
  },
@@ -165190,6 +168892,61 @@
      "business",
      "help-with-classes"
     ]
+   },
+   {
+    "name": "MATLAB",
+    "category": "software",
+    "summary": "Technical computing platform for data analysis, modeling, and simulation, including all toolboxes and self-paced training.",
+    "who": "SAS, Hajim, Simon School, Warner School, and LLE students (also faculty and staff)",
+    "how": "Access through the University of Rochester MATLAB Portal (login required).",
+    "limits": "Free only for listed schools/units; others pay $330/year.",
+    "source": "https://tech.rochester.edu/software/matlab/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "SPSS",
+    "category": "software",
+    "summary": "Statistical analysis and data management software (SPSS 32; AMOS 32 for Windows).",
+    "who": "SAS, Hajim, SMD, Warner School, and School of Nursing students (also eligible faculty/staff)",
+    "how": "Download via the IT software page and request an activation key from the UR Tech Store.",
+    "limits": "Free only for listed schools; others pay $285 (SPSS) or $185 (AMOS). AMOS is Windows only.",
+    "source": "https://tech.rochester.edu/software/spss-amos/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "Azure Dev Tools for Teaching",
+    "category": "software",
+    "summary": "Microsoft development tools and server technologies such as Visual Studio for coursework and research.",
+    "who": "Eligible University of Rochester students (also faculty)",
+    "how": "Log in to the Azure Dev Tools for Teaching portal, view your key, and download the installer.",
+    "limits": "Educational use only (coursework, instruction, research, skill development).",
+    "source": "https://tech.rochester.edu/software/microsoft-imagine/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "computing"
+    ]
    }
   ]
  },
@@ -165316,6 +169073,23 @@
     "groups": [
      "job-hunting"
     ]
+   },
+   {
+    "name": "Tutoring",
+    "category": "learning",
+    "summary": "Peer tutoring in person or online through Knack, funded by the University of St. Thomas.",
+    "who": "University of St. Thomas students",
+    "how": "Request a tutor through Knack or contact the Tutorial Services Center.",
+    "source": "https://stthom.edu/campus-life/tutorial-services-center/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "help-with-classes"
+    ]
    }
   ]
  },
@@ -165380,6 +169154,23 @@
     "found_by": "script",
     "link": {
      "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "In-person and virtual campus counseling, psychoeducational resources, and assessments for mental health and well-being.",
+    "who": "All USAO students, faculty, and staff",
+    "how": "Access through USAO Counseling Services.",
+    "source": "https://usao.edu/student-life/student-services/counseling-services/index.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
      "day": "2026-12-31"
     },
     "groups": [
@@ -166260,6 +170051,23 @@
     "groups": [
      "laptops-equipment"
     ]
+   },
+   {
+    "name": "Peer Nutrition Coaching",
+    "category": "health",
+    "summary": "One-on-one nutrition coaching with a Certified Nutrition Specialist to discuss nutrition goals.",
+    "who": "University of Tampa students",
+    "how": "Sign up through the Wellness Programs page.",
+    "source": "https://www.ut.edu/campus-life/student-services/wellness-services/wellness-programs",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
    }
   ]
  },
@@ -166304,6 +170112,24 @@
     },
     "groups": [
      "health"
+    ]
+   },
+   {
+    "name": "ChemDraw Prime",
+    "category": "software",
+    "summary": "PerkinElmer ChemDraw Prime site license for university-owned and personal Windows or macOS computers.",
+    "who": "All UTC students, faculty, and staff",
+    "how": "Register on the PerkinElmer Download Center using your @utc.edu email address.",
+    "limits": "For university-related academic purposes only.",
+    "source": "https://www.utc.edu/arts-and-sciences/departments-and-programs/chemistry/software",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "science-maths-data"
     ]
    }
   ]
@@ -166707,6 +170533,24 @@
     "groups": [
      "printing"
     ]
+   },
+   {
+    "name": "Campus shuttle bus",
+    "category": "transport",
+    "summary": "Wheelchair-accessible campus shuttle buses free to ride with a current UTMB ID.",
+    "who": "All UTMB students",
+    "how": "Show your current UTMB ID when boarding.",
+    "limits": "Current UTMB ID required.",
+    "source": "https://www.utmb.edu/studentservices/students-with-disabilities",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "getting-around"
+    ]
    }
   ]
  },
@@ -166965,6 +170809,42 @@
     },
     "groups": [
      "help-with-classes"
+    ]
+   },
+   {
+    "name": "McNay Museum admission",
+    "category": "culture",
+    "summary": "Free admission to the McNay Museum (6000 N New Braunfels Ave, San Antonio).",
+    "who": "UIW students, faculty, and staff",
+    "how": "Present your UIW ID at the McNay Museum.",
+    "source": "https://www.uiw.edu/studentlife/student-discounts.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "writing-languages-humanities",
+     "fun-culture"
+    ]
+   },
+   {
+    "name": "Witte Museum admission",
+    "category": "culture",
+    "summary": "Free admission to the Witte Museum (3801 Broadway, San Antonio).",
+    "who": "UIW students, faculty, and staff with valid ID",
+    "how": "Present your valid UIW ID at the Witte Museum.",
+    "source": "https://www.uiw.edu/studentlife/student-discounts.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "writing-languages-humanities",
+     "fun-culture"
     ]
    }
   ]
@@ -168471,6 +172351,41 @@
     },
     "groups": [
      "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Athletic event admission",
+    "category": "culture",
+    "summary": "Free student admission to UWSP athletic events with a student ID.",
+    "who": "UWSP students",
+    "how": "Show your UWSP student ID at athletic events.",
+    "source": "https://www.uwsp.edu/dean-of-students/student-resources/campus-life-resources/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "fun-culture"
+    ]
+   },
+   {
+    "name": "Campus event admission",
+    "category": "culture",
+    "summary": "Most Campus Activities & Student Engagement events are free for students with a UWSP ID.",
+    "who": "UWSP students",
+    "how": "Show your UWSP student ID at campus events.",
+    "limits": "Most events are free; not all events.",
+    "source": "https://www.uwsp.edu/dean-of-students/student-resources/campus-life-resources/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "fun-culture"
     ]
    }
   ]
@@ -171016,6 +174931,24 @@
     "groups": [
      "design-media"
     ]
+   },
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Short-term confidential individual counseling within a brief therapy model for personal and mental health concerns.",
+    "who": "Reynolda Campus students",
+    "how": "Call the University Counseling Center at (336) 758-5273; same-day scheduling during office hours.",
+    "limits": "Short-term/brief therapy model.",
+    "source": "https://counselingcenter.wfu.edu/individual-counseling/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
    }
   ]
  },
@@ -171160,6 +175093,24 @@
     },
     "groups": [
      "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Tutoring",
+    "category": "learning",
+    "summary": "Peer tutoring in Math, Engineering, Physics, CS, Business, Bio, Chem, Greek, Spanish, Writing, and code reviews.",
+    "who": "Current Walla Walla University students",
+    "how": "Drop in at the Student Development Center (Sun 7-9 PM, Mon-Thu 3-9 PM) or book appointments for Writing/Spanish.",
+    "limits": "Not offered during summer quarter; Writing and Spanish require appointments.",
+    "source": "https://www.wallawalla.edu/resources/student-support-services/student-development-center/peer-tutoring",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "help-with-classes"
     ]
    }
   ]
@@ -173782,6 +177733,24 @@
     "groups": [
      "laptops-equipment"
     ]
+   },
+   {
+    "name": "On-campus athletic event tickets",
+    "category": "culture",
+    "summary": "Free admission to on-campus WWU Vikings athletic events.",
+    "who": "All current Western Washington University students",
+    "how": "Attend on-campus athletic events as a current student.",
+    "limits": "On-campus athletic events only.",
+    "source": "https://www.wwu.edu/student-experience",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "fun-culture"
+    ]
    }
   ]
  },
@@ -173979,6 +177948,24 @@
     "groups": [
      "food"
     ]
+   },
+   {
+    "name": "BetterMynd",
+    "category": "health",
+    "summary": "Online 1-on-1 teletherapy counselling over Zoom with licensed mental health counsellors, plus workshops and resources.",
+    "who": "White Mountains Community College students",
+    "how": "Log in via the BetterMynd tile on the Student Portal or register at bettermynd.com with your student email.",
+    "limits": "3 free 50-minute teletherapy sessions.",
+    "source": "https://www.wmcc.edu/bettermynd-counseling-services/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
    }
   ]
  },
@@ -174113,6 +178100,60 @@
     },
     "groups": [
      "other"
+    ]
+   },
+   {
+    "name": "Uwill",
+    "category": "health",
+    "summary": "Virtual telehealth counseling and crisis support platform for Whittier College students.",
+    "who": "Currently enrolled Whittier College students",
+    "how": "Register on Uwill using zip code 90602 or follow the invitation in your Poets email.",
+    "limits": "6 virtual counseling sessions at no cost, plus unlimited crisis access.",
+    "source": "https://www.whittier.edu/counseling",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "Printing (Veteran Resource Center)",
+    "category": "printing",
+    "summary": "Free printing along with computers and a complimentary coffee and snack station inside the Veteran Resource Center.",
+    "who": "Veteran and military-connected students",
+    "how": "Visit the Veteran Resource Center on campus.",
+    "limits": "For veteran and military-connected students only.",
+    "source": "https://www.whittier.edu/campuslife/studentsupport/veterans",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "printing"
+    ]
+   },
+   {
+    "name": "Meal vouchers (Veteran Resource Center)",
+    "category": "food",
+    "summary": "Free meal vouchers for the Campus Inn offered through the Veteran Resource Center.",
+    "who": "Veteran and military-connected students",
+    "how": "Access through the Veteran Resource Center.",
+    "limits": "For veteran and military-connected students only.",
+    "source": "https://www.whittier.edu/campuslife/studentsupport/veterans",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "food"
     ]
    }
   ]

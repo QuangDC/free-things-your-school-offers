@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # College of Charleston
 
-**7 offers** · [School website](https://charleston.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/college-of-charleston.toml)
+**8 offers** · [School website](https://charleston.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/college-of-charleston.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -28,9 +28,10 @@ Details for each one are under its field below.
 
 - **[Food pantry](https://charleston.edu/student-life/student-support/cougar-pantry.php)**: Groceries from the school's food pantry. Visit 26 Coming Street, Monday to Friday, 9 a.m. to 4 p.m. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
-## Health, counselling and gym · 1
+## Health, counselling and gym · 2
 
 - **[Counselling](https://charleston.edu/counseling/index.php)**: Talk with a counsellor through the school. Call 843.953.5640 or email counseling@cofc.edu; walk in during office hours if urgent. *For: Currently enrolled College of Charleston students.* Checked 2026-12-30 ✅ 🤖
+- **[Thriving Campus](https://charleston.edu/counseling/services-provided/index.php)**: Referral service listing local in-person therapists and teletherapy clinicians licensed in South Carolina. Lists clinicians licensed to practice in South Carolina. Access through the Counseling Center referral services page. *For: All College of Charleston students.* Checked 2026-12-31 ✅ 🤖
 
 ## Everything else · 1
 

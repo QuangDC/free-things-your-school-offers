@@ -43,3 +43,13 @@ limits = "No usage limit stated in the article."
 source = "https://news.linfield.edu/free-access-to-betteryou/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Printing"
+category = "printing"
+summary = "Print, copy, and scanning services at the library are free."
+who = "Linfield students (also faculty and staff)"
+how = "Use the printing and copying services in the library."
+source = "https://www.linfield.edu/library/about/loans.html"
+checked = 2026-12-31
+found_by = "script"

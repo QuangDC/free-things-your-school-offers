@@ -44,3 +44,46 @@ how = "Go to go.parkland.edu/linkedinlearning and sign in with your ParklandOne 
 source = "https://www.parkland.edu/Main/About-Parkland/Administration/Dean-of-Students/Student-Handbook/Technology"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Word, Excel, PowerPoint, OneNote, Teams, and OneDrive desktop and web apps for personal devices."
+who = "Students and employees with an active Parkland email account"
+how = "Sign in at go.parkland.edu/office with ParklandOne credentials and choose Install apps."
+limits = "Up to five personal devices; ends when your Parkland email account is no longer active."
+source = "https://kb.parkland.edu/50138"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "OneDrive"
+category = "storage"
+summary = "Cloud file storage included with the student Microsoft 365 license."
+who = "Students and employees with an active Parkland email account"
+how = "Sign in at go.parkland.edu/office with ParklandOne credentials and open OneDrive."
+limits = "Includes 1 TB of storage; ends when your Parkland email account is no longer active."
+source = "https://kb.parkland.edu/50138"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Career closet"
+category = "career"
+summary = "Work Wardrobe program giving students a free professional outfit for interviews or work."
+who = "Parkland College students"
+how = "Access through the Office of Student Life, Community Engagement, Career Services, and Phi Theta Kappa."
+limits = "One free outfit."
+source = "https://www.parkland.edu/Main/About-Parkland/Department-Office-Directory/Student-Life/Student-Life-Resources"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Athletic event admission"
+category = "culture"
+summary = "Free entry to Parkland College sports games and athletic events with a student ID."
+who = "Parkland College students"
+how = "Show your Parkland Student ID card at the event."
+source = "https://www.parkland.edu/Main/About-Parkland/Department-Office-Directory/Student-Life/Student-Life-Resources"
+checked = 2026-12-31
+found_by = "script"

@@ -11,3 +11,13 @@ how = "Request through the link on the page; a consultation is then arranged"
 source = "https://www.unipa.it/ateneo/pari-opportunita/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Anti-violence desk (Sportello antiviolenza)"
+category = "other"
+summary = "Confidential listening, legal advice, and guidance desk for harassment, discrimination, mobbing, or violence."
+who = "University of Palermo students (also staff and faculty)"
+how = "Contact the Sportello antiviolenza per le pari opportunità coordinated by the university's Consigliera di fiducia."
+source = "https://www.unipa.it/La-violenza-comincia-anche-dalle-parole-UniPa-d-voce-a-studentesse-e-studenti-contro-stereotipi-e-discriminazioni-/"
+checked = 2026-12-31
+found_by = "script"

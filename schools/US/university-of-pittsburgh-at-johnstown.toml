@@ -60,3 +60,23 @@ who = "Students."
 source = "https://www.digital.pitt.edu/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Adobe Express"
+category = "software"
+summary = "Adobe Express creative app provided at no cost through Pitt's Software Download Service."
+who = "University of Pittsburgh students (also faculty and staff)"
+how = "Download via software.pitt.edu."
+source = "https://services.pitt.edu/TDClient/33/Portal/KB/Category/78/Software-Download-Service"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office desktop/online apps and OneDrive storage downloaded at no cost via Pitt's Software Download Service."
+who = "University of Pittsburgh students"
+how = "Log in to myPitt (my.pitt.edu) and download from the Software Download Service."
+source = "https://services.pitt.edu/TDClient/33/Portal/KB/Article/387/Options-for-Purchasing-Software-and-Free-Software-Downloads"
+checked = 2026-12-31
+found_by = "script"

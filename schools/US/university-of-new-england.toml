@@ -21,3 +21,54 @@ how = "Show or swipe your UNE ID card on campus shuttles and Portland-area buses
 source = "https://www.une.edu/studentlife/security/transportation"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Maine Trust for Local News"
+category = "news"
+summary = "Free one-year digital subscription to Maine Trust for Local News publications."
+who = "UNE library users / students"
+how = "Access via the UNE Library homepage."
+limits = "One-year subscription; supported by Bangor Savings Bank."
+source = "https://library.une.edu/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Park and botanical garden passes"
+category = "culture"
+summary = "Free passes to Maine State Parks and the Coastal Maine Botanical Gardens through the library."
+who = "UNE library users / students"
+how = "Check out passes through the UNE Library homepage."
+source = "https://library.une.edu/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Downloadable Microsoft Office software including Word, Excel, and PowerPoint."
+who = "Current UNE students"
+how = "Log in to UNE Okta, open the Office 365 Portal, and click Install Office."
+source = "https://library.une.edu/services-help/get-help/faqs/how-can-i-download-microsoft-office-programs/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Welltrack HelpNow"
+category = "health"
+summary = "24/7 crisis support line staffed by trained mental health professionals."
+who = "UNE students"
+how = "Call (207) 602-2549 and press option 6."
+source = "https://www.une.edu/student-affairs/student-counseling-center/mental-health-resources"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Welltrack Boost"
+category = "health"
+summary = "Digital self-help platform with assessments, wellness modules, mood tracking, and problem-solving skills."
+who = "UNE students and community"
+how = "Access through the UNE Student Counseling Center mental health resources page."
+source = "https://www.une.edu/student-affairs/student-counseling-center/mental-health-resources"
+checked = 2026-12-31
+found_by = "script"

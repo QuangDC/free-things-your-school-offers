@@ -43,3 +43,14 @@ how = "Get them at the Student Wellness Center."
 source = "https://www.ccsu.edu/student-wellness-services"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Drop-In Child Care Center"
+category = "other"
+summary = "Free on-site drop-in childcare for children ages 3 to 12 of enrolled students."
+who = "All enrolled Central Connecticut State University students with children ages 3 to 12"
+how = "Visit the Drop-In Child Care Center on campus."
+limits = "Children ages 3 to 12 only."
+source = "https://www.ccsu.edu/making-it-possible"
+checked = 2026-12-31
+found_by = "script"

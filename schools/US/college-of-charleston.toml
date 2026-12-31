@@ -68,3 +68,14 @@ who = "Students"
 source = "https://charleston.edu/it/empowering-students.php"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Thriving Campus"
+category = "health"
+summary = "Referral service listing local in-person therapists and teletherapy clinicians licensed in South Carolina."
+who = "All College of Charleston students"
+how = "Access through the Counseling Center referral services page."
+limits = "Lists clinicians licensed to practice in South Carolina."
+source = "https://charleston.edu/counseling/services-provided/index.php"
+checked = 2026-12-31
+found_by = "script"

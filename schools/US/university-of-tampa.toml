@@ -23,3 +23,13 @@ limits = "One week, first come, first served; $10 a day late fee."
 source = "https://utopia.ut.edu/about/checkout"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Peer Nutrition Coaching"
+category = "health"
+summary = "One-on-one nutrition coaching with a Certified Nutrition Specialist to discuss nutrition goals."
+who = "University of Tampa students"
+how = "Sign up through the Wellness Programs page."
+source = "https://www.ut.edu/campus-life/student-services/wellness-services/wellness-programs"
+checked = 2026-12-31
+found_by = "script"

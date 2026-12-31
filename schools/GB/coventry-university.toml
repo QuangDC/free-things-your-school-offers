@@ -31,3 +31,13 @@ how = "Create your student account and register for IT; Office 365 access comes 
 source = "https://www.coventry.ac.uk/student-central/coventry/before-you-start/create-your-student-account/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Spectrum.Life"
+category = "health"
+summary = "24/7 confidential wellbeing platform offering counselling in 35+ languages, live chat/phone support, fitness, nutrition, and sleep tools."
+who = "All Coventry University students"
+how = "Register on the Spectrum.Life website using organisation code CovUni, or call 0800 0318227 (UK) to book counselling."
+source = "https://www.coventry.ac.uk/student-central/coventry/student-wellbeing/spectrum-life/"
+checked = 2026-12-31
+found_by = "script"

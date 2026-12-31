@@ -40,3 +40,14 @@ limits = "Current ATCC student ID required. Hours: Mon-Thu 10 AM-6 PM, Fri 10 AM
 source = "https://www.alextech.edu/campus-amenities/jennies-cupboard"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Tutor.com (15 hours)"
+category = "learning"
+summary = "24/7 online tutoring and drop-off paper review services through Tutor.com."
+who = "All Alexandria Technical & Community College students"
+how = "Access Tutor.com through the Resources section in your Brightspace courses."
+limits = "15 free hours per student."
+source = "https://www.alextech.edu/student-success/tutoring"
+checked = 2026-12-31
+found_by = "script"

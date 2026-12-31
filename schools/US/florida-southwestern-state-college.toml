@@ -10,3 +10,14 @@ who = "Students."
 source = "https://researchguides.fsw.edu/tutoring"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Full Microsoft Office 365 ProPlus suite including Word, Excel, PowerPoint, OneNote, and Outlook."
+who = "FSW faculty, staff, and students"
+how = "Download and install using FSW credentials via the Software knowledge base guide."
+limits = "Can be installed on up to five devices."
+source = "https://fsw.teamdynamix.com/TDClient/2031/Portal/KB/Category/10025/Software"
+checked = 2026-12-31
+found_by = "script"

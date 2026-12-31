@@ -52,3 +52,34 @@ how = "Download it, then choose sign in with Microsoft and use your NCC email."
 source = "https://www.northampton.edu/student-experience-and-support/technology-help/course-technology-help.html"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "SkillsFirst Resume Builder"
+category = "career"
+summary = "Online resume builder for organizing skills, qualifications, and work history with many resume styles."
+who = "NCC students and alumni"
+how = "Access through the NCC Center for Career Development student and alumni resources page."
+source = "https://www.northampton.edu/student-experience-and-support/career-development/student-alumni-resources.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Be Spartan Ready"
+category = "career"
+summary = "Self-paced career readiness certificate program with four short recorded modules and brief assignments."
+who = "All NCC students"
+how = "Access Be Spartan Ready through Brightspace."
+source = "https://www.northampton.edu/student-experience-and-support/career-development/student-alumni-resources.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Library book delivery"
+category = "library"
+summary = "Library to Go service for campus pickup or free UPS delivery of library materials."
+who = "NCC students and library users"
+how = "Submit the Library to Go online form or contact askthelibrarian@northampton.edu."
+limits = "Items may take 24-72 hours to be available depending on the item."
+source = "https://www.northampton.edu/student-experience-and-support/library/library-to-go.html"
+checked = 2026-12-31
+found_by = "script"

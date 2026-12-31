@@ -1,11 +1,11 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Türkiye
 
-**32 offers · 21 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**33 offers · 21 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
-- **[Amasya University](TR/amasya-university.md)** · 1 offer
+- **[Amasya University](TR/amasya-university.md)** · 2 offers
 - **[Aydın Adnan Menderes University](TR/aydn-adnan-menderes-university.md)** · 1 offer
 - **[Beykent University](TR/beykent-university.md)** · 1 offer, 1 software and subscriptions
 - **[Bilecik University](TR/bilecik-university.md)** · 2 offers

@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # North Dakota State College of Science
 
-**4 offers** · [School website](https://ndscs.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/north-dakota-state-college-of-science.toml)
+**5 offers** · [School website](https://ndscs.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/north-dakota-state-college-of-science.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -18,6 +18,10 @@ Details for each one are under its field below.
 ## Papers, notes and storage · 1
 
 - **[Microsoft 365](https://ndscs.edu/wildcat-life/campus-buildings-services/it-service-desk-email/software-downloads/)**: Microsoft Office apps (such as Word, Excel and PowerPoint) can be installed on a student's own computers and phones at no cost. Up to five computers and five mobile devices; must be online once every 30 days to verify eligibility. Sign in to your NDSCS email, open your account page and choose Install Microsoft 365 apps. *For: NDSCS students and employees.* Checked 2026-12-31 ✅ 🤖
+
+## Getting around · 1
+
+- **[Campus safety escort service](https://ndscs.edu/current-students/family-counselors/frequently-asked-questions/)**: 24-hour escort service to help students feel safe moving around campus. Available at NDSCS Wahpeton and NDSCS-Fargo. Contact NDSCS Police in the Hektner Student Center. *For: NDSCS students.* Checked 2026-12-31 ✅ 🤖
 
 ## Food · 1
 

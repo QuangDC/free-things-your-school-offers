@@ -33,3 +33,14 @@ limits = "Only enrolled students; West Windsor and James Kerney campuses have se
 source = "https://www.mccc.edu/student_services_counseling.shtml"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Rosetta Stone"
+category = "learning"
+summary = "Online language-learning platform covering over 30 languages with reading, writing, speaking, and listening lessons."
+who = "MCCC library users / students"
+how = "Access via the MCCC online library page and create a free account."
+limits = "Requires creating your own account and having a computer microphone."
+source = "https://www.mccc.edu/student_library_online.shtml"
+checked = 2026-12-31
+found_by = "script"

@@ -30,3 +30,24 @@ who = "Northwestern students, faculty and staff"
 source = "https://www.northwestern.edu/it"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "TimelyCare"
+category = "health"
+summary = "Mental health app offering virtual well-being resources for students."
+who = "Northwestern University students"
+how = "Access via Northwestern's student resources page."
+source = "https://www.northwestern.edu/students/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Safe Ride"
+category = "transport"
+summary = "Free campus rides after dark."
+who = "Northwestern University students"
+how = "Access through University Police / Northwestern student services."
+limits = "Available after dark."
+source = "https://www.northwestern.edu/students/"
+checked = 2026-12-31
+found_by = "script"

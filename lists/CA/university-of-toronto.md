@@ -1,13 +1,13 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # University of Toronto
 
-**15 offers** · [School website](https://www.utoronto.ca) · [All schools in Canada](../CA.md) · [Edit this school](../../schools/CA/university-of-toronto.toml)
+**16 offers** · [School website](https://www.utoronto.ca) · [All schools in Canada](../CA.md) · [Edit this school](../../schools/CA/university-of-toronto.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 8
+## Software and subscriptions · 9
 
-[ArcGIS](https://www.dlsph.utoronto.ca/students/current-students/student-resources/software-for-students/), [Autodesk engineering software](https://orientation.engsci.utoronto.ca/free-software-from-u-of-t/), [Kurzweil 3000](https://www.dlsph.utoronto.ca/students/current-students/student-resources/software-for-students/), [Mathematica](https://orientation.engsci.utoronto.ca/free-software-from-u-of-t/), [Microsoft Office apps](https://www.viceprovoststudents.utoronto.ca/faq/where-can-i-access-downloads-of-productivity-software-such-as-microsoft-office/), [New York Times digital access](https://guides.library.utoronto.ca/az/nyt), [NVivo qualitative analysis software](https://www.dlsph.utoronto.ca/students/current-students/student-resources/software-for-students/), [SAS](https://www.dlsph.utoronto.ca/students/current-students/student-resources/software-for-students/)
+[ArcGIS](https://www.dlsph.utoronto.ca/students/current-students/student-resources/software-for-students/), [Autodesk engineering software](https://orientation.engsci.utoronto.ca/free-software-from-u-of-t/), [Kurzweil 3000](https://www.dlsph.utoronto.ca/students/current-students/student-resources/software-for-students/), [Mathematica](https://orientation.engsci.utoronto.ca/free-software-from-u-of-t/), [Microsoft 365 Copilot Chat](https://easi.its.utoronto.ca/shared-services/office365/m365-copilot/), [Microsoft Office apps](https://www.viceprovoststudents.utoronto.ca/faq/where-can-i-access-downloads-of-productivity-software-such-as-microsoft-office/), [New York Times digital access](https://guides.library.utoronto.ca/az/nyt), [NVivo qualitative analysis software](https://www.dlsph.utoronto.ca/students/current-students/student-resources/software-for-students/), [SAS](https://www.dlsph.utoronto.ca/students/current-students/student-resources/software-for-students/)
 
 Details for each one are under its field below.
 
@@ -26,8 +26,9 @@ Details for each one are under its field below.
 
 - **[New York Times digital access](https://guides.library.utoronto.ca/az/nyt)**: Library-paid access to The New York Times online, on or off campus. The library warns of intermittent sign-in errors, and NYT collects some personal data. Use the library's New York Times link and create an NYT account with your U of T email. *For: All current students, staff and faculty.* Checked 2026-12-30 ❔
 
-## Papers, notes and storage · 1
+## Papers, notes and storage · 2
 
+- **[Microsoft 365 Copilot Chat](https://easi.its.utoronto.ca/shared-services/office365/m365-copilot/)**: Browser-based AI assistant with enterprise-grade data protection for answering questions, generating content, and summarizing. Basic browser version only (Premium in-app Copilot is a paid license for employees only). Sign in to the Microsoft 365 portal with your UTORid and select Copilot Chat from the app launcher. *For: U of T faculty, staff, and students.* Also for: AI tools. Checked 2026-12-31 ✅ 🤖
 - **[Microsoft Office apps](https://www.viceprovoststudents.utoronto.ca/faq/where-can-i-access-downloads-of-productivity-software-such-as-microsoft-office/)**: Word, Excel, PowerPoint and other Office apps, online or installed on your computer. Needs an active UTORid and U of T email address. Sign in to your U of T email with your UTORid, open the Office 365 page and choose Install Office. *For: University of Toronto students.* Checked 2026-12-30 ✅
 
 ## Laptops and equipment to borrow · 1

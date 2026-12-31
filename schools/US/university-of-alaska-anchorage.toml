@@ -21,3 +21,24 @@ limits = "Only for many games, not all."
 source = "https://www.uaa.alaska.edu/students/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Emergency Food Cache"
+category = "food"
+summary = "Free 3-day shelf-stable emergency food bags for students in need."
+who = "UAA students in need of emergency food"
+how = "Request a bag at the SHCC front desk in Rasmuson Hall 120, Seawolf Essentials Center, or Gorsuch Commons Information Desk."
+limits = "Bags are intended to last 3 days for one person."
+source = "https://www.uaa.alaska.edu/students/health-safety/health-counseling-center/food-cache.cshtml"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Talkspace"
+category = "health"
+summary = "Online therapy website and app connecting students to a licensed therapist with no fees."
+who = "UAA students"
+how = "Schedule a mental health screening appointment at 907-786-4050 to learn more."
+source = "https://www.uaa.alaska.edu/students/health-safety/health-counseling-center/"
+checked = 2026-12-31
+found_by = "script"

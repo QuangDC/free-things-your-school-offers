@@ -3,13 +3,13 @@
 
 **Good for:** Following markets and companies, learning job skills. For Excel and PowerPoint, see Papers, notes and storage.
 
-271 offers · 246 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+276 offers · 251 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
 - [JMP Student Edition](https://www.jmp.com/en/academic/jmp-student-edition): Menu-driven statistics and data visualization software for Windows and macOS.
 
-## United States · 179 schools
+## United States · 182 schools
 
 - **Adelphi University**: [Wall Street Journal](https://www.adelphi.edu/library-services/) 🤖, [LinkedIn Learning video courses](https://www.adelphi.edu/it-services/linkedin-learning/) 🤖
 - **Angelo State University**: [Coursera](https://www.angelo.edu/academics/coursera.php) 🤖
@@ -31,6 +31,7 @@
 - **Butte College**: [Wall Street Journal](https://www.butte.edu/student-resources/library/) 🤖
 - **California Institute of the Arts**: [Coursera](https://calarts.edu/extended-studies/coursera-calarts) 🤖
 - **California State University**: [LinkedIn Learning courses](https://careercenter.csueastbay.edu/linkedin-learning/) 🤖
+- **California State University Channel Islands**: [LinkedIn Learning](https://www.csuci.edu/office-departments/its/newtoci/) 🤖
 - **California State University, Long Beach**: [LinkedIn Learning](https://www.csulb.edu/academic-technology-services/academic-technology-resources-for-students), [Qualtrics](https://www.csulb.edu/academic-technology-services/campus-software/qualtrics-surveys) 🤖
 - **California State University, San Marcos**: [Coursera](https://www.csusm.edu/coba/employers/students/coursera_access.html) 🤖
 - **Carthage College**: [LinkedIn Learning](https://www.carthage.edu/academics/library/computer-technology-services/student-software/) 🤖
@@ -91,6 +92,7 @@
 - **Minnesota State University, Mankato**: [LinkedIn Learning](https://services.mnsu.edu/TDClient/30/Portal/KB/Article/1128/Getting-Started-with-Technology-for-Students-Tech-Guide)
 - **Mississippi State University**: [LinkedIn Learning](https://www.linkedinlearning.msstate.edu/) 🤖
 - **Missouri State University**: [LinkedIn Learning](https://www.missouristate.edu/Human/linkedin-learning.htm)
+- **Modesto Junior College**: [The Wall Street Journal](https://libguides.mjc.edu/newspapersfree) 🤖
 - **Montgomery College**: [LinkedIn Learning](https://info.montgomerycollege.edu/offices/information-technology/training/linkedin_learning.html) 🤖
 - **New Mexico State University**: [LinkedIn Learning](https://li.nmsu.edu/) 🤖
 - **New York Institute of Technology**: [LinkedIn Learning](https://www.nyit.edu/about/offices/academic-affairs/forms-and-resources/linkedin-learning/) 🤖
@@ -117,6 +119,7 @@
 - **Rockland Community College**: [LinkedIn Learning courses](https://sunyrockland.edu/about/human-resources/linkedin-learning/) 🤖
 - **Rutgers University**: [LinkedIn Learning](https://it.rutgers.edu/linkedin-learning/) 🤖
 - **Saint Cloud State University**: [JMP Pro](https://www.stcloudstate.edu/its/services/software/default.aspx) 🤖
+- **Saint Edward's University**: [LinkedIn Learning](https://www.stedwards.edu/campus-life/campus-services/information-technology/teams) 🤖
 - **Saint Louis University**: [Wall Street Journal](https://www.slu.edu/business/current-students/wall-street-journal.php) 🤖
 - **School of the Art Institute of Chicago**: [LinkedIn Learning](https://www.saic.edu/crit/resources/linkedin-learning-online-training) 🤖
 - **Seattle University**: [Economics Tutoring Lab](https://www.seattleu.edu/business/departments/economics/tutoring/) 🤖
@@ -205,7 +208,7 @@
 - **Victoria University**: [LinkedIn Learning](https://www.vu.edu.au/library/find-resources) 🤖
 - **Western Sydney University**: [LinkedIn Learning courses](https://www.westernsydney.edu.au/orientation/new-student-hub/student-services/it-survival-guide)
 
-## United Kingdom · 30 schools
+## United Kingdom · 31 schools
 
 - **Anglia Ruskin University**: [LinkedIn Learning](https://www.aru.ac.uk/student-life/support-and-facilities/careers-and-employability/find-work-and-develop-skills/gaining-graduate-employment) 🤖
 - **Birkbeck, University of London**: [LinkedIn Learning](https://www.bbk.ac.uk/professional-services/information-services/training) 🤖
@@ -234,6 +237,7 @@
 - **University of Sheffield**: [LinkedIn Learning](https://su.sheffield.ac.uk/advice-and-support/work-and-employability/developing-your-employability)
 - **University of Stirling**: [LinkedIn Learning](https://www.stir.ac.uk/about/professional-services/information-services-and-library/current-students-and-staff/it-support-and-resources/linkedin-learning/) 🤖
 - **University of Surrey**: [LinkedIn Learning](https://my.surrey.ac.uk/employability) 🤖
+- **University of Sussex**: [LinkedIn Learning](https://www.sussex.ac.uk/its/student) 🤖
 - **University of the West of England, Bristol**: [LinkedIn Learning](https://www.uwe.ac.uk/study/library/browse-resources-a-z/linkedin-learning) 🤖
 - **University of Warwick**: [LinkedIn Learning](https://warwick.ac.uk/services/idg/learning-resources/knowledge/student-it-induction/) 🤖
 - **University of Westminster**: [LinkedIn Learning](https://www.westminster.ac.uk/current-students/studies/study-skills-and-training/digital-skills/linkedin-learning) 🤖
@@ -301,6 +305,10 @@
 ## Thailand · 1 school
 
 - **University of the Thai Chamber of Commerce**: [Canva Pro](https://www.utcc.ac.th/get-canva-pro-ai-copilot-utcc/) 🤖
+
+## Ukraine · 1 school
+
+- **Kyiv National University of Construction and Architecture**: [Coursera](https://www.knuba.edu.ua/bezkoshtovni-osvitni-kursi-dlya-studentiv-knuba-pid-chas-vijni) 🤖
 
 ## Vietnam · 1 school
 

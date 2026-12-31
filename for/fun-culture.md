@@ -3,14 +3,15 @@
 
 **Good for:** Cheap ways to have a good weekend.
 
-153 offers · 131 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+172 offers · 145 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
-## United States · 59 schools
+## United States · 71 schools
 
 - **Alamo Colleges District**: [3 for Free museum admission](https://www.alamo.edu/3forfree)
 - **Allegheny College**: [Game room and board game loans](https://allegheny.edu/student-life/campus-center-and-store/) 🤖
 - **Arizona State University**: [Tickets to Sun Devil athletic events](https://heysunny.asu.edu/blog/free-tuition)
 - **Austin Peay State University**: [Campus sports event tickets](https://www.apsu.edu/campus-life/) 🤖
+- **Bluffton University**: [Campus event tickets](https://www.bluffton.edu/studentlife/involvement/index.aspx) 🤖, [Campus game room](https://www.bluffton.edu/studentlife/handbook/marbeck.aspx) 🤖
 - **Briar Cliff University**: [Regular season sports tickets](https://www.briarcliff.edu/current-chargers/get-involved/student-support-services) 🤖
 - **Bunker Hill Community College**: [Museum of Fine Arts Boston admission](https://bhcc.edu/artgallery/museumpasses/)
 - **California State University, Fresno**: [Entry to home sports games](https://studentaffairs.fresnostate.edu/mentoru/support.html)
@@ -25,6 +26,7 @@
 - **Eastern Arizona College**: [Athletic and campus events](https://eac.edu/student-life/) 🤖
 - **Eastern Mennonite University**: [Commuter meal tickets](https://emu.edu/studentlife/commuter-students) 🤖
 - **Framingham State University**: [Museum of Fine Arts Boston](https://www.framingham.edu/campus-life/arts-ideas/free-museum-access) 🤖, [Danforth Art Museum](https://www.framingham.edu/campus-life/arts-ideas/free-museum-access) 🤖
+- **Frederick Community College**: [Community event tickets](https://www.frederick.edu/student-life/campus-amenities.html) 🤖
 - **Gogebic Community College**: [Mt. Zion ski lift ticket](https://www.gogebic.edu/studentlife/studentactivities/index.html) 🤖, [Outdoor gear and games loans (Samsons Outfitter)](https://www.gogebic.edu/studentlife/outfitter.html) 🤖
 - **Harvard University**: [Harvard Museums of Science & Culture](https://hmsc.harvard.edu/visit/), [Harvard Film Archive screenings](https://guides.library.harvard.edu/perks) 🤖
 - **Hill College**: [Performing Arts Series concerts](https://www.hillcollege.edu/CampusLife/PerformingArts/PASeries.html) 🤖
@@ -43,27 +45,37 @@
 - **North Greenville University**: [Fine arts and theatre tickets](https://www.ngu.edu/life-at-ngu/campus-life/arts-culture/fine-arts-tickets/) 🤖
 - **North Iowa Area Community College**: [Athletic events tickets](https://www.niacc.edu/student-life/free-resources-services/) 🤖
 - **Northeast Community College**: [Kanopy](https://northeast.edu/support-services/library/databases) 🤖
+- **Parkland College**: [Athletic event admission](https://www.parkland.edu/Main/About-Parkland/Department-Office-Directory/Student-Life/Student-Life-Resources) 🤖
+- **Plymouth State University**: [Ice Arena public skating](https://www.plymouth.edu/campus-life/ice-arena) 🤖
 - **Quinsigamond Community College**: [Worcester Art Museum admission](https://www.qcc.edu/news/2026/02/04/free-admission-worcester-art-museum-dont-miss-out)
 - **Randolph-Macon College**: [Theatre productions](https://www.rmc.edu/campus-life/arts-and-events/) 🤖
 - **Red Rocks Community College**: [Calculator and board game loans](https://www.rrcc.edu/student-life) 🤖
 - **Rochester Community and Technical College**: [Athletics game tickets](https://www.rctc.edu/studentlife/student-life-events/) 🤖
 - **Rose State College**: [Theatre tickets](https://rose.edu/student-life/the-arts/) 🤖
 - **St. Clair County Community College**: [Kanopy](https://answers.sc4.edu/faq/355009) 🤖
+- **St. Cloud Technical & Community College**: [Athletic event admission](https://sctcc.edu/student-stuff/campus-life) 🤖
+- **St. Mary's College of Maryland**: [Cole Cinema free movies](https://www.smcm.edu/campus-life/) 🤖
 - **Towson University**: [Planetarium shows](https://www.towson.edu/news/articles/2025/tiger-perks.html)
+- **Truman State University**: [Intramural sports](https://recreation.truman.edu/intramurals-home/) 🤖
 - **University at Buffalo**: [Kayaking on Lake LaSalle](https://sa.buffalo.edu/services)
 - **University of Alaska Anchorage**: [Tickets to SeawolfNation games](https://www.uaa.alaska.edu/students/) 🤖
 - **University of California, Berkeley**: [Graphic Arts Loan Collection (borrow framed art)](https://life.berkeley.edu/borrowing-at-berkeley/)
 - **University of Chicago**: [ArtsPass](https://artshumanities.uchicago.edu/uchicago-arts/artspass)
+- **University of Louisiana at Lafeyette**: [Hilliard Art Museum admission](https://louisiana.edu/student-experience) 🤖, [Athletic event admission](https://louisiana.edu/student-experience) 🤖
 - **University of Louisville**: [Free entry to the Speed Art Museum](https://louisville.edu/news/key-perks-city-your-cardinal-card)
 - **University of Maine**: [Wednesday movie tickets](https://umaine.edu/mainecard/use/)
 - **University of Maryland, College Park**: [Home athletics game tickets](https://umd.edu/student-life/athletics-and-recreation) 🤖
-- **University of Missouri-Kansas City**: [National Museum of Toys and Miniatures entry](https://www.umkc.edu/get-involved/events/stress-less-fest.php)
+- **University of Missouri-Kansas City**: [National Museum of Toys and Miniatures entry](https://www.umkc.edu/get-involved/events/stress-less-fest.php), [Billiards and table tennis](https://www.umkc.edu/campus/student-union/) 🤖
 - **University of Nebraska at Omaha**: [Home sports tickets](https://www.unomaha.edu/milo-bail-student-center/mavcard/index.php)
 - **University of Nevada, Las Vegas**: [Student sports tickets](https://www.unlv.edu/gpsa/recreational-resources)
+- **University of New England**: [Park and botanical garden passes](https://library.une.edu/) 🤖
 - **University of New Orleans**: [Athletic event tickets](https://www.lsuneworleans.edu/it/id-cards) 🤖
+- **University of the Incarnate Word**: [McNay Museum admission](https://www.uiw.edu/studentlife/student-discounts.html) 🤖, [Witte Museum admission](https://www.uiw.edu/studentlife/student-discounts.html) 🤖
+- **University of Wisconsin-Stevens Point**: [Athletic event admission](https://www.uwsp.edu/dean-of-students/student-resources/campus-life-resources/) 🤖, [Campus event admission](https://www.uwsp.edu/dean-of-students/student-resources/campus-life-resources/) 🤖
 - **Virginia Highlands Community College**: [Movies, plays and concerts (Arts Array)](https://www.vhcc.edu/student-perks-events) 🤖
 - **Wabash College**: [Visiting Artists Series](https://www.wabash.edu/studentlife/) 🤖
 - **Wagner College**: [Theatre tickets](https://wagner.edu/newsroom/wagner-college-theatre-presents-first-opera-trouble-tahiti/) 🤖
+- **Western Washington University**: [On-campus athletic event tickets](https://www.wwu.edu/student-experience) 🤖
 - **Williston State College**: [Teton athletics games](https://willistonstate.edu/students/Campus-Life/Get-Involved/) 🤖
 - **York University**: [York Public Schools athletic events](https://www.york.edu/student-life/) 🤖
 
@@ -131,10 +143,11 @@
 - **Université Marie et Louis Pasteur**: [Cultural workshops (ateliers artistiques et culturels)](https://www.umlp.fr/vie-etudiante/la-culture/rencontres-visites-et-ateliers-artistiques-et-culturels) 🤖
 - **École nationale supérieure d'architecture de La Réunion**: [Médiathèque Numérique](https://www.lareunion-archi.fr/lecole/ressources-documentaires/) 🤖, [MusicMe](https://www.lareunion-archi.fr/lecole/ressources-documentaires/) 🤖
 
-## Germany · 8 schools
+## Germany · 9 schools
 
 - **Fachhochschule des Mittelstands (FHM)**: [Deutschlandsemesterticket (Germany semester ticket)](https://www.fh-mittelstand.de/dein-studium/faq/) 🤖
 - **Hochschule für Künste im Sozialen, Ottersberg**: [Culture semester ticket (Kultursemesterticket)](https://www.hks-ottersberg.de/studium/Arts-and-community/) 🤖
+- **Hochschule für Musik Detmold**: [Musicians' Health](https://www.hfm-detmold.de/en/study/musicians-health/qa/downloads/) 🤖
 - **Hochschule für Musik und Tanz Köln**: [Music health consultation (Musikermedizin)](https://www.hfmt-koeln.de/informationen-fuer/studierende/service-beratung/psychische-und-physische-gesundheit/) 🤖
 - **Hochschule für Musik, Theater und Medien Hannover**: [Digital Concert Hall](https://www.hmtm-hannover.de/de/studium/hochschulbibliothek/datenbanken-und-andere-informationsquellen/) 🤖
 - **htw saar**: [Tickets: Saarland State Theatre and concerts](https://www.htwsaar.de/studium-und-lehre/im-studium/organisation/htw-card) 🤖
@@ -162,13 +175,14 @@
 
 - **Istituto Superiore di Scienze Religiose Metropolitano "Don Tonino Bello"**: [LeccEcclesiae](https://www.issrm-dontoninobello.org/agevolazioni-e-convenzioni/) 🤖, [Museum admission (Museo Diocesano Otranto)](https://www.issrm-dontoninobello.org/agevolazioni-e-convenzioni/) 🤖
 
-## Japan · 16 schools
+## Japan · 17 schools
 
 - **Bunka Gakuen University**: [Bunka Gakuen Costume Museum (文化学園服飾博物館)](https://bwu.bunka.ac.jp/campus-life/facility.php) 🤖
 - **Chukyo University**: [Tokugawa Art Museum (徳川美術館)](https://www.chukyo-u.ac.jp/support/studentlife/a12.html) 🤖, [Nagoya City Museum (名古屋市博物館)](https://www.chukyo-u.ac.jp/support/studentlife/a12.html) 🤖
 - **Fuji University**: [Hanamaki cultural facilities pass (花巻フリーパス)](http://www.fuji-u.ac.jp/life/support.html) 🤖
 - **Fukuyama Heisei University**: [Fukuyama City Campus Members (福山市キャンパスメンバーズ制度)](https://www.heisei-u.ac.jp/campuslife/campusmembers/) 🤖
 - **Hiroshima International University**: [Yamato Museum (大和ミュージアム)](https://www.hirokoku-u.ac.jp:443/student/support/museum.html) 🤖
+- **Meikai University**: [National Museum of Nature and Science (国立科学博物館大学パートナーシップ)](https://www.meikai.ac.jp/campuslife/partnership/) 🤖
 - **Miyagi Gakuin Women's University**: [Miyagi Museum of Art (campus members)](https://www.mgu.ac.jp/campus/campuslife/campus_members/) 🤖
 - **Nagoya City University**: [Tokugawa Art Museum free entry (徳川美術館)](https://www.nagoya-cu.ac.jp/education/campus-life/museum/) 🤖, [Nagoya City Art Museum free entry (名古屋市美術館)](https://www.nagoya-cu.ac.jp/education/campus-life/museum/) 🤖
 - **Nagoya University**: [Tokugawa Art Museum free entry (徳川美術館)](https://www.nagoya-u.ac.jp/academics/campuslife/membership/index.html) 🤖

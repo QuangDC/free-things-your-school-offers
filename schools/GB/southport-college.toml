@@ -44,3 +44,14 @@ how = "Use the Fitness Suite in the Sports Hall."
 source = "https://www.southport.ac.uk/student-life/facilities"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "One-to-one confidential counselling, solution-focused time-limited counselling, and crisis drop-in support."
+who = "All Southport College students"
+how = "Speak to your Progress Tutor or email studentcounsellingservice@southport.ac.uk for a referral to a Tuesday drop-in."
+limits = "Usually allocated a 6-session block of appointments; drop-ins are Tuesdays 8:30am–12:00pm."
+source = "https://www.southport.ac.uk/student-support/personal-support/counselling"
+checked = 2026-12-31
+found_by = "script"

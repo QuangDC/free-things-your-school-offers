@@ -34,3 +34,13 @@ limits = "Available to current students only; access removed upon graduation."
 source = "https://www.longwood.edu/usersupport/student-resources/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Interlibrary loan"
+category = "library"
+summary = "Request books and articles not owned by the Longwood Library through ILLiad."
+who = "Currently enrolled students, current and retired faculty, and staff"
+how = "Log in to ILLiad with your LancerNet ID and password to submit requests."
+source = "https://libguides.longwood.edu/home/interlibraryloan"
+checked = 2026-12-31
+found_by = "script"

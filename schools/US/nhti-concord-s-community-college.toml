@@ -21,3 +21,35 @@ how = "Visit the Lynx Closet, first floor of Little Hall, when the building is o
 source = "https://lynx.nhti.edu/student-services/wellness-resources/lynx-pantry-and-lynx-closet/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Free tutoring labs including Math Lab, Writing Center, Biology open lab, peer tutoring, and group study."
+who = "NHTI students"
+how = "Visit or book an appointment with the Academic Center for Excellence (ACE) in the Learning Commons Library."
+source = "https://lynx.nhti.edu/academics/academic-center-for-excellence/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Brainfuse 24/7 Tutoring"
+category = "learning"
+summary = "Online 24/7 tutoring and writing lab feedback within 24 hours via Brainfuse."
+who = "NHTI students in credit-bearing courses"
+how = "Log in via the 24/7 Tutoring button in your Canvas courses."
+limits = "700 minutes per semester; more time can be requested on a student's behalf."
+source = "https://lynx.nhti.edu/academics/academic-center-for-excellence/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Laptops for students"
+category = "hardware"
+summary = "Semester loans of laptops and webcams at no cost."
+who = "Eligible NHTI students"
+how = "Email the Academic Center for Excellence (ACE) to apply."
+limits = "Based on eligibility, availability, and first-come, first-served basis."
+source = "https://lynx.nhti.edu/academics/academic-center-for-excellence/"
+checked = 2026-12-31
+found_by = "script"

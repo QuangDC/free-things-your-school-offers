@@ -22,3 +22,14 @@ limits = "Shows and concerts are 1 euro each, not free"
 source = "https://www.univ-tln.fr/profil-etudiant/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Counselling (BAPU83)"
+category = "health"
+summary = "Free psychological consultations with BAPU83 psychologists by appointment."
+who = "University of Toulon students"
+how = "Email bapu83@univ-tln.fr to schedule an appointment."
+limits = "By appointment, Monday to Friday."
+source = "https://www.univ-tln.fr/service-de-sante-etudiante-sse/"
+checked = 2026-12-31
+found_by = "script"

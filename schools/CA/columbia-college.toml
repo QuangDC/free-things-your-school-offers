@@ -12,3 +12,23 @@ limits = "Tutors cannot edit papers or generate ideas; drop-in help is not guara
 source = "https://www.columbiacollege.ca/student-services/learning-commons"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Health care"
+category = "health"
+summary = "First Aid Room and on-campus nurses for current Columbia College students."
+who = "Current Columbia College students"
+how = "Visit the First Aid Room / on-campus nurses via Student Services."
+source = "https://www.columbiacollege.ca/student-services"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "In-person and online mental health counsellors for current students."
+who = "Current Columbia College students"
+how = "Access through Columbia College Student Services."
+source = "https://www.columbiacollege.ca/student-services"
+checked = 2026-12-31
+found_by = "script"

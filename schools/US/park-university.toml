@@ -56,3 +56,13 @@ limits = "Only apps for your major or coursework. Access depends on class attend
 source = "https://www.park.edu/current-students/information-technology-services/virtual-desktops-apps/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free copy of Microsoft Office 365 ProPlus (including Access) and online apps for PC or Mac."
+who = "Park University students"
+how = "Sign in at login.microsoftonline.com with your @park.edu email and choose 'Work or school account'."
+source = "https://support.park.edu/support/solutions/articles/6000171164-how-to-get-office-365-for-students"
+checked = 2026-12-31
+found_by = "script"

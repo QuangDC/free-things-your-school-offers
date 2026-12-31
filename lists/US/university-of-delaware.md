@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # University of Delaware
 
-**7 offers** · [School website](https://www.udel.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/university-of-delaware.toml)
+**8 offers** · [School website](https://www.udel.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/university-of-delaware.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -31,6 +31,10 @@ Details for each one are under its field below.
 ## Printing · 1
 
 - **[Free printing allowance](https://www.udel.edu/home/it/ask-it/for-students/printing/)**: A starter amount of free campus printing. Limited amount; further prints are charged to your FLEX account. Print through Papercut from a campus or personal device. *For: UD students.* Checked 2026-12-30 ✅
+
+## Getting around · 1
+
+- **[Ride Safe Program](https://www.udel.edu/students/safety/)**: Free campus safety escort ride service from any UD location and specific off-campus areas. University locations and specific off-campus areas only. Call (302) 831-RIDE, use the LiveSafe app, or use a blue light emergency phone. *For: UD students, employees, and campus community.* Checked 2026-12-31 ✅ 🤖
 
 ## Health, counselling and gym · 1
 

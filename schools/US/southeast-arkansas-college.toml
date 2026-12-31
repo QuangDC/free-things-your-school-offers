@@ -11,3 +11,13 @@ limits = "You must be enrolled in and attending the class."
 source = "https://www.seark.edu/tutoring"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "StudentLingo"
+category = "learning"
+summary = "Free online student success workshops with completion certificates."
+who = "SEARK students"
+how = "Register or sign in at studentlingo.com/adhe."
+source = "https://www.seark.edu/student-lingo"
+checked = 2026-12-31
+found_by = "script"

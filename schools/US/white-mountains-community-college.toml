@@ -44,3 +44,14 @@ limits = "Food staples for home preparation only"
 source = "https://www.wmcc.edu/student-experience/services-at-a-glance/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "BetterMynd"
+category = "health"
+summary = "Online 1-on-1 teletherapy counselling over Zoom with licensed mental health counsellors, plus workshops and resources."
+who = "White Mountains Community College students"
+how = "Log in via the BetterMynd tile on the Student Portal or register at bettermynd.com with your student email."
+limits = "3 free 50-minute teletherapy sessions."
+source = "https://www.wmcc.edu/bettermynd-counseling-services/"
+checked = 2026-12-31
+found_by = "script"

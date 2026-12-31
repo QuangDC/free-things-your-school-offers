@@ -3,13 +3,13 @@
 
 **Good for:** Trouble with a landlord, a contract, a tax form or a bill.
 
-148 offers · 138 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+149 offers · 139 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
 - [YNAB for college students](https://www.ynab.com/college): Plan your budget and follow what you spend.
 
-## United States · 83 schools
+## United States · 84 schools
 
 - **Aquinas College**: [Tax return help](https://www.aquinas.edu/academics/accounting/volunteer-income-tax-assistance-program.html) 🤖
 - **Bakersfield College**: [Immigration legal services](https://www.bakersfieldcollege.edu/campus-life/student-communities/undocumented-students/legal-services.html) 🤖
@@ -36,6 +36,7 @@
 - **Kennesaw State University**: [Tax return help](https://campus.kennesaw.edu/current-students/student-affairs/wellbeing/) 🤖
 - **Lake Forest College**: [Free store](https://www.lakeforest.edu/about-us/administration/campus-life/free-store) 🤖
 - **Lakeshore College**: [Legal help](https://lakeshore.edu/current-students/legal-help) 🤖
+- **Lyon College**: [Free Store (clothing & career attire)](https://www.lyon.edu/free-store) 🤖
 - **Madison Area Technical College**: [Legal help](https://madisoncollege.edu/about/community/facilities/legal-clinic) 🤖
 - **Mayo Clinic College of Medicine and Science**: [WellConnect legal consultation](https://college.mayo.edu/academics/academic-support-and-wellness/counseling-services/) 🤖
 - **Miami Dade College**: [Single Stop financial and tax help](https://mdc.edu/singlestop/), [Single Stop support services](https://www.mdc.edu/singlestop/), [Free tax preparation](https://www.mdc.edu/singlestop/services/tax-preparation/)

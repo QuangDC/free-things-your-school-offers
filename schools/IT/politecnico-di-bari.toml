@@ -33,3 +33,14 @@ limits = "Small groups with a fixed number of places; available for foreign stud
 source = "https://www.poliba.it/it/centro-linguistico-di-ateneo"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Soft skills training (Poliba Soft Skill Training Academy)"
+category = "learning"
+summary = "40-hour in-person transversal skills training program (about 2 months) worth 3 CFU."
+who = "Students, graduates, specialists, and PhD candidates"
+how = "Register via the enrollment link on the Poliba students and graduates page."
+limits = "In person on campus; 40 hours over ~2 months; selection required (40 student, 10 graduate, and 10 PhD/specialist spots)."
+source = "https://www.poliba.it/it/studenti-e-laureati"
+checked = 2026-12-31
+found_by = "script"

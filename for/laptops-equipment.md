@@ -3,9 +3,9 @@
 
 **Good for:** When yours breaks, or you never had one.
 
-660 offers · 545 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+666 offers · 550 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
-## United States · 439 schools
+## United States · 443 schools
 
 - **Adelphi University**: [Laptops for students](https://www.adelphi.edu/library-services/) 🤖
 - **Alamance Community College**: [Laptops for students](https://library.alamancecc.edu/library/laptops) 🤖
@@ -142,6 +142,7 @@
 - **Georgia Southern University**: [Laptops for students](https://www.georgiasouthern.edu/library) 🤖, [Calculator loans at East Georgia Library](https://www.georgiasouthern.edu/library) 🤖
 - **Georgia Southwestern State University**: [Laptops for students](https://www.gsw.edu/library/services) 🤖
 - **Georgian Court University**: [Laptops for students](https://georgian.edu/academics/library/) 🤖
+- **Germanna Community College**: [Laptops for students](https://germanna.edu/student-experience/personal-support/technology-resources) 🤖
 - **Gogebic Community College**: [Outdoor gear and games loans (Samsons Outfitter)](https://www.gogebic.edu/studentlife/outfitter.html) 🤖
 - **Gordon College**: [Laptops for students](https://www.gordon.edu/offices-services/technology/technology-discounts) 🤖
 - **Grand Rapids Community College**: [Laptop vending machines and semester tech loans](https://www.grcc.edu/students-resources/student-life-leadership/get-help/technology-resources)
@@ -209,6 +210,7 @@
 - **Lurleen B. Wallace Community College**: [Laptops for students](https://www.lbwcc.edu/current-students/library) 🤖
 - **Macalester College**: [Camera and equipment loans](https://www.macalester.edu/library/about/spaces/) 🤖
 - **Madison Area Technical College**: [Laptop and hotspot loans for any registered student](https://madisoncollege.edu/student-experience/support/tools-technology)
+- **Manor College**: [PC repair service](https://manor.edu/helpdesk/) 🤖
 - **Marion Military Institute**: [Laptops for students](https://marionmilitary.edu/cadets/mmi-laptop-loaner-program/) 🤖
 - **Marquette University**: [Laptops for students](https://www.marquette.edu/library/resources/equipment/) 🤖, [Camera and equipment loans](https://www.marquette.edu/library/resources/equipment/) 🤖
 - **Maryville University**: [Laptops for students](https://www.maryville.edu/technology-requirements/) 🤖
@@ -244,11 +246,13 @@
 - **New Mexico State University**: [Laptops for students](https://library.nmsu.edu/services/computing-printing.html) 🤖
 - **New River Community College**: [Laptops for students](https://www.nr.edu/here4u/) 🤖
 - **New York Institute of Technology**: [Laptops for students](https://www.nyit.edu/library/print-borrow-create/) 🤖, [Camera and equipment loans](https://www.nyit.edu/library/print-borrow-create/) 🤖
+- **NHTI-Concord's Community College**: [Laptops for students](https://lynx.nhti.edu/academics/academic-center-for-excellence/) 🤖
 - **Normandale \|\| Normandale Community College**: [Laptops for students](https://www.normandale.edu/student-experience/health.html) 🤖
 - **North Arkansas College**: [Laptop checkout for a full semester](https://www.northark.edu/learning-resource-center/) 🤖
 - **North Dakota State University**: [Technology equipment checkout](https://kb.ndsu.edu/it/page.php?id=100615)
 - **North Idaho College**: [Laptops for students](https://www.nic.edu/it/) 🤖
 - **Northampton Community College**: [Laptops for students](https://www.northampton.edu/student-experience-and-support/technology-help/) 🤖
+- **Northeast Iowa Community College**: [PC repair clinic](https://www.nicc.edu/academic-support/campus-technology/) 🤖
 - **Northeastern University**: [Laptops for students](https://library.northeastern.edu/undergraduate-student/) 🤖
 - **Northern Arizona University**: [Cline Library technology and craft kit loans](https://in.nau.edu/library-cline/laptops-equipment/)
 - **Northern Illinois University**: [Laptops for students](https://library.niu.edu/university-libraries/rooms/technology.shtml) 🤖
@@ -353,7 +357,7 @@
 - **Texas Southern University**: [Laptops for students](https://tsu.edu/academics/library/libspace.php) 🤖
 - **Texas State University**: [Alkek Library long-term laptop loan](https://www.dos.txst.edu/services/care-team/sm-rr-resources/resource-menu.html)
 - **Texas Woman's University**: [Laptops for students](https://twu.edu/firstgen/first-gen-laptop-loaner-program/) 🤖, [Makerspace and 3D printing](https://twu.edu/housing/resources/makerspace/) 🤖
-- **The Citadel**: [Presentation laptop loans](https://www.citadel.edu/its/multimedia-services/multimedia-equipment-for-checkout/) 🤖, [Multimedia equipment loans](https://www.citadel.edu/its/multimedia-services/multimedia-equipment-for-checkout/) 🤖
+- **The Citadel**: [Presentation laptop loans](https://www.citadel.edu/its/multimedia-services/multimedia-equipment-for-checkout/) 🤖, [Multimedia equipment loans](https://www.citadel.edu/its/multimedia-services/multimedia-equipment-for-checkout/) 🤖, [Dell laptop repair service](https://www.citadel.edu/its/computer-recommendations/computer-faqs/) 🤖
 - **The Medical University of South Carolina**: [Laptops for students](https://www.library.musc.edu/) 🤖, [Camera and equipment loans](https://www.library.musc.edu/) 🤖
 - **The University of Alabama**: [Laptops for students](https://www.lib.ua.edu/using-the-library/equipment/) 🤖
 - **The University of Arizona**: [Laptops for students](https://lib.arizona.edu/borrow/tech) 🤖, [Camera and equipment loans](https://lib.arizona.edu/borrow/tech) 🤖
@@ -462,7 +466,7 @@
 - **University of Wollongong**: [24-hour laptop loans](https://www.uow.edu.au/its/support/)
 - **UNSW Sydney**: [Second Life Hub household and tech loans](https://arc.unsw.edu.au/ssaf), [Library laptop lockers](https://www.library.unsw.edu.au/using-the-library/computers)
 
-## United Kingdom · 46 schools
+## United Kingdom · 47 schools
 
 - **Abertay University Dundee**: [Laptops for students](https://www.abertay.ac.uk/life/student-support-and-services/cost-of-living/) 🤖
 - **Bath Spa University**: [Equipment loan service](https://www.bathspa.ac.uk/student-life/undergraduate-study/computing/) 🤖
@@ -499,6 +503,7 @@
 - **University of Nottingham**: [Laptops for students](https://www.nottingham.ac.uk/library/using/it/index.aspx) 🤖
 - **University of Portsmouth**: [Laptops for students](https://myport.port.ac.uk/it-support/student-it-support/university-computers-and-laptop-borrowing) 🤖
 - **University of Salford**: [Laptops for students](https://www.salford.ac.uk/library/know-how/laptop-loans) 🤖
+- **University of Sheffield**: [Photo and video equipment hire](https://sheffield.ac.uk/it-services/about/who-we-are-and-what-we-do) 🤖
 - **University of St. Andrews**: [Laptops for students](https://www.st-andrews.ac.uk/it-support/services/facilities/short-loan-laptops/) 🤖
 - **University of Staffordshire**: [Laptops for students](https://www.staffs.ac.uk/student-life/student-support/academic-support) 🤖
 - **University of Stirling**: [Laptop loans from 4 hours to 4 weeks](https://www.stir.ac.uk/about/professional-services/information-services-and-library/current-students-and-staff/it-support-and-resources/borrowing-laptops/)

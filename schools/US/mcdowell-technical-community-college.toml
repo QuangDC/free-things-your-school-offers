@@ -21,3 +21,25 @@ how = "Drop in at set times (no appointment), or open the Brainfuse link in Open
 source = "https://www.mcdowelltech.edu/tutoring"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Student Assistance Program (MYgroup)"
+category = "health"
+summary = "Confidential professional counselling for grief, stress, anxiety, depression, or substance use via MYgroup McLaughlin Young, LLC."
+who = "McDowell Tech students"
+how = "Access through the Student Assistance Program listed on the Student Care page."
+limits = "Up to 3 free sessions per topic; available 24/7/365."
+source = "https://mcdowelltech.edu/student-care"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Printing"
+category = "printing"
+summary = "Black and white printing services in the McDowell Tech library."
+who = "McDowell Tech students"
+how = "Use the printing service in the library."
+limits = "Black and white printing."
+source = "https://mcdowelltech.edu/library/"
+checked = 2026-12-31
+found_by = "script"

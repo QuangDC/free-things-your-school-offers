@@ -151,3 +151,14 @@ how = "Create an account with your U of T email to get Mathematica Desktop and O
 source = "https://orientation.engsci.utoronto.ca/free-software-from-u-of-t/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365 Copilot Chat"
+category = "ai"
+summary = "Browser-based AI assistant with enterprise-grade data protection for answering questions, generating content, and summarizing."
+who = "U of T faculty, staff, and students"
+how = "Sign in to the Microsoft 365 portal with your UTORid and select Copilot Chat from the app launcher."
+limits = "Basic browser version only (Premium in-app Copilot is a paid license for employees only)."
+source = "https://easi.its.utoronto.ca/shared-services/office365/m365-copilot/"
+checked = 2026-12-31
+found_by = "script"

@@ -29,6 +29,10 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"AE/united-arab-emirates-university.toml#Tutoring (وحدة دعم التعلم الطلابي)": {
+"result": "free",
+"day": "2026-12-31"
+},
 "AE/university-of-dubai.toml#Printing quota": {
 "result": "free",
 "day": "2026-12-31"
@@ -528,6 +532,10 @@
 "AU/federation-university-australia.toml#Microsoft 365": {
 "result": "free",
 "day": "2026-12-30"
+},
+"AU/federation-university-australia.toml#Oracle MyLearn": {
+"result": "free",
+"day": "2026-12-31"
 },
 "AU/federation-university-australia.toml#Short-term counselling": {
 "result": "free",
@@ -1072,6 +1080,10 @@
 "AU/university-of-southern-queensland.toml#Sophos Home security software": {
 "result": "free",
 "day": "2026-12-30"
+},
+"AU/university-of-southern-queensland.toml#Student Guild Free Breakfast": {
+"result": "free",
+"day": "2026-12-31"
 },
 "AU/university-of-southern-queensland.toml#Studiosity": {
 "result": "free",
@@ -2034,6 +2046,10 @@
 "result": "free",
 "day": "2026-12-30"
 },
+"CA/canadian-mennonite-university.toml#First-year dorm housing": {
+"result": "free",
+"day": "2026-12-31"
+},
 "CA/canadian-mennonite-university.toml#Tutoring": {
 "result": "free",
 "day": "2026-12-30"
@@ -2150,7 +2166,15 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"CA/columbia-college.toml#Counselling": {
+"result": "free",
+"day": "2026-12-31"
+},
 "CA/columbia-college.toml#Free 30-minute tutoring (Learning Commons)": {
+"result": "free",
+"day": "2026-12-31"
+},
+"CA/columbia-college.toml#Health care": {
 "result": "free",
 "day": "2026-12-31"
 },
@@ -2978,6 +3002,10 @@
 "result": "listed",
 "day": "2026-12-31"
 },
+"CA/university-of-toronto.toml#Microsoft 365 Copilot Chat": {
+"result": "free",
+"day": "2026-12-31"
+},
 "CA/university-of-toronto.toml#Microsoft Office apps": {
 "result": "free",
 "day": "2026-12-30"
@@ -3207,6 +3235,10 @@
 "day": "2026-12-31"
 },
 "CH/hes-so-uas-western-switzerland.toml#Microsoft 365": {
+"result": "free",
+"day": "2026-12-31"
+},
+"CH/phsg-padagogische-hochschule-st-gallen.toml#Counselling (Psychosoziale Beratung)": {
 "result": "free",
 "day": "2026-12-31"
 },
@@ -4074,8 +4106,16 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"DE/hochschule-fur-musik-detmold.toml#German courses (Deutschkurse)": {
+"result": "free",
+"day": "2026-12-31"
+},
 "DE/hochschule-fur-musik-detmold.toml#Legal advice on abuse of power": {
 "result": "listed",
+"day": "2026-12-31"
+},
+"DE/hochschule-fur-musik-detmold.toml#Musicians' Health": {
+"result": "free",
 "day": "2026-12-31"
 },
 "DE/hochschule-fur-musik-theater-und-medien-hannover.toml#Digital Concert Hall": {
@@ -4190,6 +4230,14 @@
 "result": "listed",
 "day": "2026-12-31"
 },
+"DE/hochschule-trier.toml#Seafile": {
+"result": "free",
+"day": "2026-12-31"
+},
+"DE/hochschule-trier.toml#Unipark": {
+"result": "free",
+"day": "2026-12-31"
+},
 "DE/hochschule-wismar.toml#Citavi": {
 "result": "free",
 "day": "2026-12-31"
@@ -4231,6 +4279,26 @@
 "day": "2026-12-31"
 },
 "DE/hochschule-zittau-gorlitz-fh.toml#Microsoft 365": {
+"result": "free",
+"day": "2026-12-31"
+},
+"DE/htw-saar.toml#Colourbox Educational": {
+"result": "free",
+"day": "2026-12-31"
+},
+"DE/htw-saar.toml#HERDT Publishing House e-books": {
+"result": "free",
+"day": "2026-12-31"
+},
+"DE/htw-saar.toml#Kids' meals (KIKO-Karte)": {
+"result": "free",
+"day": "2026-12-31"
+},
+"DE/htw-saar.toml#Microsoft 365": {
+"result": "listed",
+"day": "2026-12-31"
+},
+"DE/htw-saar.toml#Think-cell": {
 "result": "free",
 "day": "2026-12-31"
 },
@@ -4426,12 +4494,28 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"DE/technische-hochschule-mittelhessen.toml#Anaconda Academic": {
+"result": "free",
+"day": "2026-12-31"
+},
+"DE/technische-hochschule-mittelhessen.toml#Citavi": {
+"result": "free",
+"day": "2026-12-31"
+},
+"DE/technische-hochschule-mittelhessen.toml#EndNote": {
+"result": "free",
+"day": "2026-12-31"
+},
 "DE/technische-hochschule-mittelhessen.toml#Microsoft 365": {
 "result": "listed",
 "day": "2026-12-31"
 },
 "DE/technische-hochschule-mittelhessen.toml#OneDrive": {
 "result": "listed",
+"day": "2026-12-31"
+},
+"DE/technische-hochschule-mittelhessen.toml#Overleaf": {
+"result": "free",
 "day": "2026-12-31"
 },
 "DE/technische-hochschule-mittelhessen.toml#SPSS": {
@@ -4464,6 +4548,26 @@
 },
 "DE/technische-universitat-bergakademie-freiberg.toml#Microsoft 365": {
 "result": "free",
+"day": "2026-12-31"
+},
+"DE/technische-universitat-berlin.toml#MATLAB": {
+"result": "listed",
+"day": "2026-12-31"
+},
+"DE/technische-universitat-berlin.toml#Microsoft 365": {
+"result": "free",
+"day": "2026-12-31"
+},
+"DE/technische-universitat-berlin.toml#Polyspace": {
+"result": "listed",
+"day": "2026-12-31"
+},
+"DE/technische-universitat-berlin.toml#RoadRunner": {
+"result": "listed",
+"day": "2026-12-31"
+},
+"DE/technische-universitat-berlin.toml#Simulink": {
+"result": "listed",
 "day": "2026-12-31"
 },
 "DE/technische-universitat-berlin.toml#TubCloud": {
@@ -4600,6 +4704,10 @@
 },
 "DE/universitat-ulm.toml#Psychosocial counselling (Psychosoziale Beratungsstelle)": {
 "result": "listed",
+"day": "2026-12-31"
+},
+"DE/universitat-vechta.toml#Academiccloud (50 GB)": {
+"result": "free",
 "day": "2026-12-31"
 },
 "DE/universitat-vechta.toml#MaxQDA": {
@@ -5258,6 +5366,10 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"FR/universite-d-angers.toml#Azure Dev Tools for Teaching": {
+"result": "free",
+"day": "2026-12-31"
+},
 "FR/universite-d-artois.toml#Student Health Service (Service de Santé Étudiante)": {
 "result": "free",
 "day": "2026-12-31"
@@ -5331,6 +5443,10 @@
 "day": "2026-12-31"
 },
 "FR/universite-de-strasbourg.toml#Self-access French learning (Pangloss language centre)": {
+"result": "free",
+"day": "2026-12-31"
+},
+"FR/universite-de-toulon.toml#Counselling (BAPU83)": {
 "result": "free",
 "day": "2026-12-31"
 },
@@ -5798,6 +5914,10 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"GB/coventry-university.toml#Spectrum.Life": {
+"result": "free",
+"day": "2026-12-31"
+},
 "GB/croydon-college.toml#College meals": {
 "result": "free",
 "day": "2026-12-31"
@@ -5973,6 +6093,10 @@
 "GB/king-s-college-london.toml#Counselling": {
 "result": "free",
 "day": "2026-12-30"
+},
+"GB/king-s-college-london.toml#FutureLearn": {
+"result": "free",
+"day": "2026-12-31"
 },
 "GB/king-s-college-london.toml#LinkedIn Learning": {
 "result": "free",
@@ -6422,9 +6546,21 @@
 "result": "free",
 "day": "2026-12-30"
 },
+"GB/royal-college-of-music-university-of-london.toml#Counselling": {
+"result": "free",
+"day": "2026-12-31"
+},
+"GB/royal-college-of-music-university-of-london.toml#Meditation and yoga sessions": {
+"result": "free",
+"day": "2026-12-31"
+},
 "GB/royal-college-of-music-university-of-london.toml#Naxos Music Library": {
 "result": "listed",
 "day": "2026-12-30"
+},
+"GB/royal-college-of-music-university-of-london.toml#Togetherall": {
+"result": "free",
+"day": "2026-12-31"
 },
 "GB/royal-college-of-music-university-of-london.toml#medici.tv": {
 "result": "listed",
@@ -6454,6 +6590,10 @@
 "result": "listed",
 "day": "2026-12-30"
 },
+"GB/runshaw-college.toml#Wisdom wellbeing helpline": {
+"result": "free",
+"day": "2026-12-31"
+},
 "GB/scotland-s-rural-college-sruc.toml#ArcGIS": {
 "result": "free",
 "day": "2026-12-31"
@@ -6473,6 +6613,10 @@
 "GB/scotland-s-rural-college-sruc.toml#Microsoft 365": {
 "result": "free",
 "day": "2026-12-30"
+},
+"GB/scotland-s-rural-college-sruc.toml#Period products": {
+"result": "free",
+"day": "2026-12-31"
 },
 "GB/scotland-s-rural-college-sruc.toml#Read&Write": {
 "result": "free",
@@ -6583,6 +6727,10 @@
 "day": "2026-12-31"
 },
 "GB/southport-college.toml#College meals": {
+"result": "free",
+"day": "2026-12-31"
+},
+"GB/southport-college.toml#Counselling": {
 "result": "free",
 "day": "2026-12-31"
 },
@@ -6771,6 +6919,14 @@
 "result": "free",
 "day": "2026-12-30"
 },
+"GB/university-of-aberdeen.toml#SNAP Surveys": {
+"result": "listed",
+"day": "2026-12-31"
+},
+"GB/university-of-aberdeen.toml#SPSS Statistics": {
+"result": "listed",
+"day": "2026-12-31"
+},
 "GB/university-of-bath.toml#EndNote": {
 "result": "free",
 "day": "2026-12-31"
@@ -6836,6 +6992,10 @@
 "day": "2026-12-31"
 },
 "GB/university-of-brighton.toml#Microsoft 365": {
+"result": "free",
+"day": "2026-12-31"
+},
+"GB/university-of-brighton.toml#Students' Union advice and support": {
 "result": "free",
 "day": "2026-12-31"
 },
@@ -7335,6 +7495,10 @@
 "result": "blocked",
 "day": "2026-12-30"
 },
+"GB/university-of-sheffield.toml#Photo and video equipment hire": {
+"result": "free",
+"day": "2026-12-31"
+},
 "GB/university-of-sheffield.toml#Professional and academic software access": {
 "result": "free",
 "day": "2026-12-31"
@@ -7362,6 +7526,10 @@
 "GB/university-of-st-andrews.toml#Microsoft 365": {
 "result": "free",
 "day": "2026-12-30"
+},
+"GB/university-of-st-andrews.toml#Microsoft Office Specialist certification": {
+"result": "free",
+"day": "2026-12-31"
 },
 "GB/university-of-st-andrews.toml#Period products": {
 "result": "free",
@@ -7392,6 +7560,10 @@
 "day": "2026-12-30"
 },
 "GB/university-of-stirling.toml#Microsoft 365": {
+"result": "free",
+"day": "2026-12-31"
+},
+"GB/university-of-stirling.toml#MindGenius": {
 "result": "free",
 "day": "2026-12-31"
 },
@@ -7431,6 +7603,10 @@
 "result": "free",
 "day": "2026-12-30"
 },
+"GB/university-of-sussex.toml#LinkedIn Learning": {
+"result": "free",
+"day": "2026-12-31"
+},
 "GB/university-of-sussex.toml#MATLAB": {
 "result": "listed",
 "day": "2026-12-31"
@@ -7438,6 +7614,10 @@
 "GB/university-of-sussex.toml#Microsoft 365": {
 "result": "free",
 "day": "2026-12-30"
+},
+"GB/university-of-sussex.toml#OneDrive (1TB)": {
+"result": "free",
+"day": "2026-12-31"
 },
 "GB/university-of-sussex.toml#SPSS statistics software": {
 "result": "free",
@@ -8107,6 +8287,10 @@
 "result": "free",
 "day": "2026-12-30"
 },
+"IE/dublin-city-university.toml#Writing Centre & Learning Skills": {
+"result": "free",
+"day": "2026-12-31"
+},
 "IE/griffith-college.toml#Counselling": {
 "result": "free",
 "day": "2026-12-30"
@@ -8135,9 +8319,17 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"IE/national-college-of-ireland.toml#Mental health GP appointment": {
+"result": "free",
+"day": "2026-12-31"
+},
 "IE/national-college-of-ireland.toml#SilverCloud": {
 "result": "free",
 "day": "2026-12-30"
+},
+"IE/national-college-of-ireland.toml#Wellness workshops": {
+"result": "free",
+"day": "2026-12-31"
 },
 "IE/technological-university-dublin.toml#Laptops for students": {
 "result": "listed",
@@ -8843,6 +9035,10 @@
 "result": "listed",
 "day": "2026-12-31"
 },
+"IS/reykjavik-university.toml#Counselling": {
+"result": "free",
+"day": "2026-12-31"
+},
 "IS/reykjavik-university.toml#Interlibrary loan (Millisafnalán)": {
 "result": "free",
 "day": "2026-12-31"
@@ -8991,6 +9187,10 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"IT/politecnico-di-bari.toml#Soft skills training (Poliba Soft Skill Training Academy)": {
+"result": "free",
+"day": "2026-12-31"
+},
 "IT/politecnico-di-milano.toml#Uno spazio con te (Sportello di ascolto psicologico)": {
 "result": "free",
 "day": "2026-12-31"
@@ -9073,6 +9273,10 @@
 },
 "IT/university-of-italian-studies-for-foreigners-of-siena.toml#Interlibrary loan (Prestito interbibliotecario)": {
 "result": "listed",
+"day": "2026-12-31"
+},
+"IT/university-of-palermo.toml#Anti-violence desk (Sportello antiviolenza)": {
+"result": "free",
 "day": "2026-12-31"
 },
 "IT/university-of-palermo.toml#Psychological support (Supporto Psicologico SIASP)": {
@@ -9689,6 +9893,14 @@
 },
 "JP/meiji-university.toml#OneDrive": {
 "result": "listed",
+"day": "2026-12-31"
+},
+"JP/meiji-university.toml#Period products (生理用品の無料提供)": {
+"result": "free",
+"day": "2026-12-31"
+},
+"JP/meikai-university.toml#National Museum of Nature and Science (国立科学博物館大学パートナーシップ)": {
+"result": "free",
 "day": "2026-12-31"
 },
 "JP/meikai-university.toml#Student counselling (学生相談)": {
@@ -10780,6 +10992,10 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"MY/university-of-cyberjaya.toml#Little Free Library": {
+"result": "free",
+"day": "2026-12-31"
+},
 "MY/university-of-cyberjaya.toml#SPSS Statistics": {
 "result": "listed",
 "day": "2026-12-31"
@@ -11240,6 +11456,10 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"OM/majan-university-college.toml#College clinic (علاج مجاني)": {
+"result": "free",
+"day": "2026-12-31"
+},
 "OM/majan-university-college.toml#Transport (النقل المجاني)": {
 "result": "free",
 "day": "2026-12-31"
@@ -11648,6 +11868,10 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"PT/universidade-do-algarve.toml#Portuguese language course (PLE)": {
+"result": "free",
+"day": "2026-12-31"
+},
 "PT/universidade-do-algarve.toml#Zoom": {
 "result": "listed",
 "day": "2026-12-31"
@@ -11848,7 +12072,15 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"RO/university-of-bucharest.toml#Learning support (Centrul de Învățare UB)": {
+"result": "free",
+"day": "2026-12-31"
+},
 "RO/university-of-bucharest.toml#Medical service (Asistență Medicală Gratuită)": {
+"result": "free",
+"day": "2026-12-31"
+},
+"RO/university-of-bucharest.toml#Peer psychological support (CAIPE)": {
 "result": "free",
 "day": "2026-12-31"
 },
@@ -12680,6 +12912,10 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"TR/amasya-university.toml#Counselling (Psikolojik danışmanlık)": {
+"result": "free",
+"day": "2026-12-31"
+},
 "TR/aydn-adnan-menderes-university.toml#Library services (Kütüphane hizmetleri)": {
 "result": "free",
 "day": "2026-12-31"
@@ -12925,6 +13161,14 @@
 "day": "2026-12-31"
 },
 "UA/kyiv-national-economic-university-named-after-vadym-hetman.toml#Microsoft 365": {
+"result": "free",
+"day": "2026-12-31"
+},
+"UA/kyiv-national-university-of-construction-and-architecture.toml#Coursera": {
+"result": "free",
+"day": "2026-12-31"
+},
+"UA/kyiv-national-university-of-construction-and-architecture.toml#EdX": {
 "result": "free",
 "day": "2026-12-31"
 },
@@ -13260,6 +13504,10 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"US/alexandria-technical-community-college.toml#Tutor.com (15 hours)": {
+"result": "free",
+"day": "2026-12-31"
+},
 "US/alexandria-technical-community-college.toml#Tutoring": {
 "result": "free",
 "day": "2026-12-30"
@@ -13540,6 +13788,10 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"US/arcadia-university.toml#Printing": {
+"result": "free",
+"day": "2026-12-31"
+},
 "US/arcadia-university.toml#Tutoring": {
 "result": "free",
 "day": "2026-12-30"
@@ -13627,6 +13879,14 @@
 "US/arkansas-state-university-mountain-home.toml#Tutoring": {
 "result": "free",
 "day": "2026-12-30"
+},
+"US/arkansas-state-university-newport.toml#Career closet": {
+"result": "free",
+"day": "2026-12-31"
+},
+"US/arkansas-state-university-newport.toml#Counselling": {
+"result": "free",
+"day": "2026-12-31"
 },
 "US/arkansas-state-university-newport.toml#Tutoring": {
 "result": "free",
@@ -14516,6 +14776,18 @@
 "result": "listed",
 "day": "2026-12-30"
 },
+"US/bluegrass-community-and-technical-college.toml#Microsoft 365": {
+"result": "free",
+"day": "2026-12-31"
+},
+"US/bluffton-university.toml#Campus event tickets": {
+"result": "free",
+"day": "2026-12-31"
+},
+"US/bluffton-university.toml#Campus game room": {
+"result": "free",
+"day": "2026-12-31"
+},
 "US/bluffton-university.toml#Counselling": {
 "result": "free",
 "day": "2026-12-30"
@@ -14597,6 +14869,10 @@
 "day": "2026-12-30"
 },
 "US/boston-university.toml#MATLAB (no charge for students)": {
+"result": "free",
+"day": "2026-12-31"
+},
+"US/boston-university.toml#Microsoft 365": {
 "result": "free",
 "day": "2026-12-31"
 },
@@ -14705,6 +14981,10 @@
 "day": "2026-12-31"
 },
 "US/brigham-young-universityhawaii.toml#Canva Premium for students": {
+"result": "free",
+"day": "2026-12-31"
+},
+"US/brigham-young-universityhawaii.toml#Interlibrary loan": {
 "result": "free",
 "day": "2026-12-31"
 },
@@ -14891,6 +15171,10 @@
 "US/bunker-hill-community-college.toml#Museum of Fine Arts Boston admission": {
 "result": "free",
 "day": "2026-12-30"
+},
+"US/bunker-hill-community-college.toml#Printing (20 pages/job)": {
+"result": "free",
+"day": "2026-12-31"
 },
 "US/butler-community-college.toml#Microsoft 365": {
 "result": "free",
@@ -15103,6 +15387,10 @@
 "US/california-state-university-channel-islands.toml#Immigration legal services": {
 "result": "free",
 "day": "2026-12-30"
+},
+"US/california-state-university-channel-islands.toml#LinkedIn Learning": {
+"result": "free",
+"day": "2026-12-31"
 },
 "US/california-state-university-chico.toml#Camera and equipment loans": {
 "result": "listed",
@@ -15544,6 +15832,10 @@
 "result": "free",
 "day": "2026-12-30"
 },
+"US/carroll-community-college.toml#Virtual Reality Lab": {
+"result": "listed",
+"day": "2026-12-31"
+},
 "US/carroll-university.toml#Counselling": {
 "result": "free",
 "day": "2026-12-30"
@@ -15732,6 +16024,10 @@
 "result": "free",
 "day": "2026-12-30"
 },
+"US/central-connecticut-state-university.toml#Drop-In Child Care Center": {
+"result": "free",
+"day": "2026-12-31"
+},
 "US/central-connecticut-state-university.toml#Laptops for students": {
 "result": "free",
 "day": "2026-12-30"
@@ -15828,8 +16124,16 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"US/central-virginia-community-college.toml#Interlibrary loan": {
+"result": "free",
+"day": "2026-12-31"
+},
 "US/central-virginia-community-college.toml#Microsoft 365": {
 "result": "listed",
+"day": "2026-12-31"
+},
+"US/central-virginia-community-college.toml#Printing (5 pages/day)": {
+"result": "free",
 "day": "2026-12-31"
 },
 "US/central-virginia-community-college.toml#Tutoring": {
@@ -16084,6 +16388,10 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"US/citrus-college.toml#MyCareerCloset": {
+"result": "free",
+"day": "2026-12-31"
+},
 "US/citrus-college.toml#Tutoring": {
 "result": "blocked",
 "day": "2026-12-30"
@@ -16128,9 +16436,17 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"US/claremont-graduate-university.toml#7C.Health (TimelyMD)": {
+"result": "free",
+"day": "2026-12-31"
+},
 "US/claremont-graduate-university.toml#Bus, shuttle or transit rides": {
 "result": "free",
 "day": "2026-12-30"
+},
+"US/claremont-graduate-university.toml#EmPOWER Center": {
+"result": "free",
+"day": "2026-12-31"
 },
 "US/claremont-graduate-university.toml#MATLAB": {
 "result": "listed",
@@ -16473,6 +16789,10 @@
 "day": "2026-12-31"
 },
 "US/college-of-charleston.toml#LinkedIn Learning courses": {
+"result": "free",
+"day": "2026-12-31"
+},
+"US/college-of-charleston.toml#Thriving Campus": {
 "result": "free",
 "day": "2026-12-31"
 },
@@ -16948,6 +17268,10 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"US/community-college-of-aurora.toml#TimelyCare": {
+"result": "free",
+"day": "2026-12-31"
+},
 "US/community-college-of-beaver-county.toml#Beaver County Library System card": {
 "result": "free",
 "day": "2026-12-31"
@@ -16993,6 +17317,10 @@
 "day": "2026-12-30"
 },
 "US/community-college-rhode-island.toml#Microsoft 365": {
+"result": "free",
+"day": "2026-12-31"
+},
+"US/community-college-rhode-island.toml#Printing ($50/semester)": {
 "result": "free",
 "day": "2026-12-31"
 },
@@ -17095,6 +17423,10 @@
 "US/contra-costa-college.toml#Counselling": {
 "result": "free",
 "day": "2026-12-30"
+},
+"US/contra-costa-college.toml#Microsoft 365": {
+"result": "free",
+"day": "2026-12-31"
 },
 "US/contra-costa-college.toml#Semester-long Chromebook, hotspot and calculator loans": {
 "result": "free",
@@ -17496,6 +17828,10 @@
 "result": "free",
 "day": "2026-12-30"
 },
+"US/daemen-university.toml#ScreenPal": {
+"result": "free",
+"day": "2026-12-31"
+},
 "US/dakota-college-at-bottineau.toml#Academic support and online tutoring": {
 "result": "free",
 "day": "2026-12-31"
@@ -17524,9 +17860,17 @@
 "result": "free",
 "day": "2026-12-30"
 },
+"US/dakota-state-university.toml#Counselling": {
+"result": "free",
+"day": "2026-12-31"
+},
 "US/dakota-state-university.toml#Food pantry": {
 "result": "free",
 "day": "2026-12-30"
+},
+"US/dakota-state-university.toml#Interlibrary loan": {
+"result": "free",
+"day": "2026-12-31"
 },
 "US/dakota-state-university.toml#Tutoring": {
 "result": "free",
@@ -17972,6 +18316,10 @@
 "result": "free",
 "day": "2026-12-30"
 },
+"US/dutchess-community-college.toml#Campus gym": {
+"result": "free",
+"day": "2026-12-31"
+},
 "US/dutchess-community-college.toml#Counselling": {
 "result": "free",
 "day": "2026-12-30"
@@ -18308,12 +18656,20 @@
 "result": "free",
 "day": "2026-12-30"
 },
+"US/edgewood-university.toml#Counselling": {
+"result": "free",
+"day": "2026-12-31"
+},
 "US/edison-state-community-college.toml#Campus gym": {
 "result": "free",
 "day": "2026-12-30"
 },
 "US/edison-state-community-college.toml#Level All free digital platform": {
 "result": "free",
+"day": "2026-12-31"
+},
+"US/edison-state-community-college.toml#Snacks": {
+"result": "missing",
 "day": "2026-12-31"
 },
 "US/edison-state-community-college.toml#Tutoring": {
@@ -18736,6 +19092,10 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"US/florida-southwestern-state-college.toml#Microsoft 365": {
+"result": "free",
+"day": "2026-12-31"
+},
 "US/florida-southwestern-state-college.toml#Tutoring": {
 "result": "blocked",
 "day": "2026-12-30"
@@ -18759,6 +19119,10 @@
 "US/florida-state-university.toml#Bus, shuttle or transit rides": {
 "result": "free",
 "day": "2026-12-30"
+},
+"US/florida-state-university.toml#Google AI for Education Accelerator": {
+"result": "free",
+"day": "2026-12-31"
 },
 "US/florida-state-university.toml#IRTPRO": {
 "result": "listed",
@@ -18960,6 +19324,10 @@
 "result": "free",
 "day": "2026-12-30"
 },
+"US/fort-hays-state-university.toml#OneDrive": {
+"result": "free",
+"day": "2026-12-31"
+},
 "US/fort-hays-state-university.toml#Peer tutoring": {
 "result": "free",
 "day": "2026-12-31"
@@ -19055,6 +19423,14 @@
 "US/franklin-university.toml#Tutoring": {
 "result": "free",
 "day": "2026-12-30"
+},
+"US/frederick-community-college.toml#Community event tickets": {
+"result": "free",
+"day": "2026-12-31"
+},
+"US/frederick-community-college.toml#Counselling": {
+"result": "free",
+"day": "2026-12-31"
 },
 "US/frederick-community-college.toml#Food pantry": {
 "result": "free",
@@ -19211,6 +19587,10 @@
 "US/gateway-community-and-technical-college.toml#Tutoring": {
 "result": "free",
 "day": "2026-12-30"
+},
+"US/gavilan-college.toml#COVID-19 home test kits": {
+"result": "free",
+"day": "2026-12-31"
 },
 "US/gavilan-college.toml#Counselling": {
 "result": "free",
@@ -19452,6 +19832,10 @@
 "result": "listed",
 "day": "2026-12-30"
 },
+"US/georgian-court-university.toml#Printing": {
+"result": "free",
+"day": "2026-12-31"
+},
 "US/georgian-court-university.toml#Tutoring": {
 "result": "free",
 "day": "2026-12-30"
@@ -19459,6 +19843,10 @@
 "US/germanna-community-college.toml#Free FRED Bus rides": {
 "result": "free",
 "day": "2026-12-30"
+},
+"US/germanna-community-college.toml#Laptops for students": {
+"result": "free",
+"day": "2026-12-31"
 },
 "US/germanna-community-college.toml#Microsoft 365": {
 "result": "free",
@@ -19790,6 +20178,10 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"US/guilford-technical-community-college.toml#Titan Assistance Program (TAP)": {
+"result": "free",
+"day": "2026-12-31"
+},
 "US/guilford-technical-community-college.toml#Tutoring": {
 "result": "free",
 "day": "2026-12-30"
@@ -19961,6 +20353,10 @@
 "US/hartwick-college.toml#Free printing": {
 "result": "free",
 "day": "2026-12-30"
+},
+"US/harvard-university.toml#Cabot Sewing Station": {
+"result": "free",
+"day": "2026-12-31"
 },
 "US/harvard-university.toml#Four major newspaper subscriptions": {
 "result": "missing",
@@ -20167,6 +20563,10 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"US/hillsborough-college.toml#Microsoft 365": {
+"result": "free",
+"day": "2026-12-31"
+},
 "US/hillsborough-college.toml#Personal counselling": {
 "result": "listed",
 "day": "2026-12-31"
@@ -20212,6 +20612,10 @@
 "day": "2026-12-31"
 },
 "US/hocking-college.toml#Microsoft 365": {
+"result": "free",
+"day": "2026-12-31"
+},
+"US/hocking-college.toml#The Care Closet": {
 "result": "free",
 "day": "2026-12-31"
 },
@@ -20267,6 +20671,14 @@
 "result": "free",
 "day": "2026-12-30"
 },
+"US/honolulu-community-college.toml#Printing": {
+"result": "free",
+"day": "2026-12-31"
+},
+"US/honolulu-community-college.toml#The Atlantic": {
+"result": "free",
+"day": "2026-12-31"
+},
 "US/honolulu-community-college.toml#Tutor.com online tutoring": {
 "result": "free",
 "day": "2026-12-31"
@@ -20298,6 +20710,10 @@
 "US/hope-college.toml#Wall Street Journal": {
 "result": "free",
 "day": "2026-12-30"
+},
+"US/horry-georgetown-technical-college.toml#BetterMynd": {
+"result": "free",
+"day": "2026-12-31"
 },
 "US/horry-georgetown-technical-college.toml#Counselling": {
 "result": "free",
@@ -20452,6 +20868,10 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"US/hunter-college-city-university-of-new-york.toml#Adobe Express": {
+"result": "free",
+"day": "2026-12-31"
+},
 "US/hunter-college-city-university-of-new-york.toml#Laptop, iPad and calculator loans": {
 "result": "listed",
 "day": "2026-12-30"
@@ -20493,6 +20913,10 @@
 "day": "2026-12-31"
 },
 "US/hutchinson-community-college.toml#Grayscale printing at Rimmer LRC": {
+"result": "free",
+"day": "2026-12-31"
+},
+"US/hutchinson-community-college.toml#Interlibrary loan": {
 "result": "free",
 "day": "2026-12-31"
 },
@@ -20596,6 +21020,10 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"US/indian-hills-community-college.toml#Counselling": {
+"result": "listed",
+"day": "2026-12-31"
+},
 "US/indian-hills-community-college.toml#Food pantry": {
 "result": "listed",
 "day": "2026-12-30"
@@ -20696,9 +21124,17 @@
 "result": "free",
 "day": "2026-12-30"
 },
+"US/indiana-university-southeast.toml#Adobe Creative Cloud": {
+"result": "free",
+"day": "2026-12-31"
+},
 "US/indiana-university-southeast.toml#Counselling": {
 "result": "free",
 "day": "2026-12-30"
+},
+"US/indiana-university-southeast.toml#Microsoft 365": {
+"result": "free",
+"day": "2026-12-31"
 },
 "US/indiana-university-southeast.toml#South Eats Pantry": {
 "result": "free",
@@ -21008,6 +21444,10 @@
 "result": "listed",
 "day": "2026-12-31"
 },
+"US/james-sprunt-community-college.toml#Bus, shuttle or transit rides": {
+"result": "listed",
+"day": "2026-12-31"
+},
 "US/james-sprunt-community-college.toml#Tutoring": {
 "result": "free",
 "day": "2026-12-30"
@@ -21227,6 +21667,10 @@
 "US/kalamazoo-valley-community-college.toml#Laptops for students": {
 "result": "listed",
 "day": "2026-12-30"
+},
+"US/kankakee-community-college.toml#Interlibrary loan": {
+"result": "listed",
+"day": "2026-12-31"
 },
 "US/kankakee-community-college.toml#Tutoring": {
 "result": "free",
@@ -21515,6 +21959,10 @@
 "US/kutztown-university-of-pennsylvania.toml#Counselling": {
 "result": "free",
 "day": "2026-12-30"
+},
+"US/kutztown-university-of-pennsylvania.toml#Printing (300 pages/semester)": {
+"result": "free",
+"day": "2026-12-31"
 },
 "US/la-sierra-university.toml#Laptops for students": {
 "result": "free",
@@ -21964,6 +22412,10 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"US/lehigh-carbon-community-college.toml#Counselling": {
+"result": "free",
+"day": "2026-12-31"
+},
 "US/lehigh-carbon-community-college.toml#Laptops for students": {
 "result": "listed",
 "day": "2026-12-30"
@@ -22112,6 +22564,10 @@
 "result": "free",
 "day": "2026-12-30"
 },
+"US/linfield-university.toml#Printing": {
+"result": "free",
+"day": "2026-12-31"
+},
 "US/linn-benton-community-college.toml#Microsoft 365": {
 "result": "free",
 "day": "2026-12-31"
@@ -22172,6 +22628,10 @@
 "result": "listed",
 "day": "2026-12-30"
 },
+"US/longwood-university.toml#Interlibrary loan": {
+"result": "free",
+"day": "2026-12-31"
+},
 "US/longwood-university.toml#Laptops for students": {
 "result": "listed",
 "day": "2026-12-30"
@@ -22207,6 +22667,10 @@
 "US/los-medanos-college.toml#Tutoring": {
 "result": "free",
 "day": "2026-12-30"
+},
+"US/louisburg-college.toml#Career closet": {
+"result": "free",
+"day": "2026-12-31"
 },
 "US/louisburg-college.toml#Counselling": {
 "result": "free",
@@ -22392,6 +22856,10 @@
 "result": "free",
 "day": "2026-12-30"
 },
+"US/lyon-college.toml#Free Store (clothing & career attire)": {
+"result": "free",
+"day": "2026-12-31"
+},
 "US/macalester-college.toml#Camera and equipment loans": {
 "result": "listed",
 "day": "2026-12-30"
@@ -22524,6 +22992,14 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"US/manor-college.toml#Counselling": {
+"result": "free",
+"day": "2026-12-31"
+},
+"US/manor-college.toml#PC repair service": {
+"result": "free",
+"day": "2026-12-31"
+},
 "US/manor-college.toml#Tutoring": {
 "result": "free",
 "day": "2026-12-30"
@@ -22571,6 +23047,10 @@
 "US/marist-university.toml#Career closet": {
 "result": "free",
 "day": "2026-12-30"
+},
+"US/marist-university.toml#Counselling": {
+"result": "free",
+"day": "2026-12-31"
 },
 "US/marquette-university.toml#Autodesk software for engineering": {
 "result": "free",
@@ -22868,6 +23348,14 @@
 "result": "free",
 "day": "2026-12-30"
 },
+"US/mcdowell-technical-community-college.toml#Printing": {
+"result": "free",
+"day": "2026-12-31"
+},
+"US/mcdowell-technical-community-college.toml#Student Assistance Program (MYgroup)": {
+"result": "free",
+"day": "2026-12-31"
+},
 "US/mcdowell-technical-community-college.toml#Tutoring": {
 "result": "free",
 "day": "2026-12-30"
@@ -22945,6 +23433,10 @@
 "day": "2026-12-30"
 },
 "US/mercer-county-community-college.toml#Counselling for enrolled students": {
+"result": "free",
+"day": "2026-12-31"
+},
+"US/mercer-county-community-college.toml#Rosetta Stone": {
 "result": "free",
 "day": "2026-12-31"
 },
@@ -23328,6 +23820,10 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"US/miles-community-college.toml#Campus gym": {
+"result": "free",
+"day": "2026-12-31"
+},
 "US/miles-community-college.toml#Counselling": {
 "result": "free",
 "day": "2026-12-30"
@@ -23600,6 +24096,10 @@
 "result": "free",
 "day": "2026-12-30"
 },
+"US/mississippi-state-university.toml#Adobe Express": {
+"result": "free",
+"day": "2026-12-31"
+},
 "US/mississippi-state-university.toml#Autodesk, Camtasia and Microsoft Office": {
 "result": "free",
 "day": "2026-12-30"
@@ -23744,7 +24244,27 @@
 "result": "free",
 "day": "2026-12-30"
 },
+"US/modesto-junior-college.toml#Lunch on Wednesdays (FLOW)": {
+"result": "free",
+"day": "2026-12-31"
+},
 "US/modesto-junior-college.toml#Microsoft 365": {
+"result": "free",
+"day": "2026-12-31"
+},
+"US/modesto-junior-college.toml#The Atlantic": {
+"result": "free",
+"day": "2026-12-31"
+},
+"US/modesto-junior-college.toml#The Modesto Bee": {
+"result": "free",
+"day": "2026-12-31"
+},
+"US/modesto-junior-college.toml#The New York Times": {
+"result": "free",
+"day": "2026-12-31"
+},
+"US/modesto-junior-college.toml#The Wall Street Journal": {
 "result": "free",
 "day": "2026-12-31"
 },
@@ -23780,17 +24300,37 @@
 "result": "free",
 "day": "2026-12-30"
 },
+"US/monmouth-university.toml#Counselling": {
+"result": "listed",
+"day": "2026-12-31"
+},
 "US/monmouth-university.toml#Laptops for students": {
 "result": "listed",
 "day": "2026-12-30"
+},
+"US/monmouth-university.toml#Microsoft 365": {
+"result": "free",
+"day": "2026-12-31"
 },
 "US/monmouth-university.toml#Tutoring": {
 "result": "free",
 "day": "2026-12-30"
 },
+"US/monroe-community-college.toml#Fusion, ZoomText, or JAWS": {
+"result": "free",
+"day": "2026-12-31"
+},
+"US/monroe-community-college.toml#Read&Write": {
+"result": "listed",
+"day": "2026-12-31"
+},
 "US/monroe-community-college.toml#Tutoring": {
 "result": "free",
 "day": "2026-12-30"
+},
+"US/monroe-county-community-college.toml#Blueprint for College Success Workshop": {
+"result": "free",
+"day": "2026-12-31"
 },
 "US/monroe-county-community-college.toml#Campus gym": {
 "result": "free",
@@ -24412,6 +24952,10 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"US/nhti-concord-s-community-college.toml#Brainfuse 24/7 Tutoring": {
+"result": "free",
+"day": "2026-12-31"
+},
 "US/nhti-concord-s-community-college.toml#Career closet": {
 "result": "free",
 "day": "2026-12-30"
@@ -24419,6 +24963,14 @@
 "US/nhti-concord-s-community-college.toml#Food pantry": {
 "result": "free",
 "day": "2026-12-30"
+},
+"US/nhti-concord-s-community-college.toml#Laptops for students": {
+"result": "free",
+"day": "2026-12-31"
+},
+"US/nhti-concord-s-community-college.toml#Tutoring": {
+"result": "free",
+"day": "2026-12-31"
 },
 "US/niagara-county-community-college.toml#Counselling": {
 "result": "free",
@@ -24536,6 +25088,10 @@
 "result": "free",
 "day": "2026-12-30"
 },
+"US/north-carolina-central-university.toml#Mathematica": {
+"result": "free",
+"day": "2026-12-31"
+},
 "US/north-carolina-central-university.toml#Microsoft 365": {
 "result": "free",
 "day": "2026-12-31"
@@ -24573,6 +25129,10 @@
 "day": "2026-12-30"
 },
 "US/north-central-michigan-college.toml#Microsoft 365": {
+"result": "free",
+"day": "2026-12-31"
+},
+"US/north-central-state-college.toml#Counselling": {
 "result": "free",
 "day": "2026-12-31"
 },
@@ -24621,6 +25181,10 @@
 "day": "2026-12-31"
 },
 "US/north-country-community-college.toml#Online tutoring (STAR-NY evening sessions)": {
+"result": "free",
+"day": "2026-12-31"
+},
+"US/north-dakota-state-college-of-science.toml#Campus safety escort service": {
 "result": "free",
 "day": "2026-12-31"
 },
@@ -24673,6 +25237,10 @@
 "day": "2026-12-30"
 },
 "US/north-greenville-university.toml#Fine arts and theatre tickets": {
+"result": "free",
+"day": "2026-12-31"
+},
+"US/north-hennepin-community-college.toml#Counselling": {
 "result": "free",
 "day": "2026-12-31"
 },
@@ -24748,6 +25316,10 @@
 "result": "free",
 "day": "2026-12-30"
 },
+"US/northampton-community-college.toml#Be Spartan Ready": {
+"result": "free",
+"day": "2026-12-31"
+},
 "US/northampton-community-college.toml#Career closet": {
 "result": "free",
 "day": "2026-12-30"
@@ -24760,11 +25332,19 @@
 "result": "listed",
 "day": "2026-12-30"
 },
+"US/northampton-community-college.toml#Library book delivery": {
+"result": "free",
+"day": "2026-12-31"
+},
 "US/northampton-community-college.toml#Microsoft 365": {
 "result": "free",
 "day": "2026-12-31"
 },
 "US/northampton-community-college.toml#Read and Write literacy software": {
+"result": "free",
+"day": "2026-12-31"
+},
+"US/northampton-community-college.toml#SkillsFirst Resume Builder": {
 "result": "free",
 "day": "2026-12-31"
 },
@@ -24791,6 +25371,10 @@
 "US/northeast-iowa-community-college.toml#Counselling": {
 "result": "free",
 "day": "2026-12-30"
+},
+"US/northeast-iowa-community-college.toml#PC repair clinic": {
+"result": "free",
+"day": "2026-12-31"
 },
 "US/northeast-ohio-medical-university.toml#Counselling": {
 "result": "free",
@@ -25256,6 +25840,14 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"US/northwestern-university.toml#Safe Ride": {
+"result": "free",
+"day": "2026-12-31"
+},
+"US/northwestern-university.toml#TimelyCare": {
+"result": "free",
+"day": "2026-12-31"
+},
 "US/northwood-university.toml#Camera and equipment loans": {
 "result": "listed",
 "day": "2026-12-30"
@@ -25392,6 +25984,10 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"US/ocean-county-college.toml#New York Times": {
+"result": "free",
+"day": "2026-12-31"
+},
 "US/ocean-county-college.toml#Tutoring": {
 "result": "free",
 "day": "2026-12-30"
@@ -25431,6 +26027,10 @@
 "US/ohio-northern-university.toml#Career closet": {
 "result": "free",
 "day": "2026-12-30"
+},
+"US/ohio-northern-university.toml#Interlibrary loan": {
+"result": "free",
+"day": "2026-12-31"
 },
 "US/ohio-northern-university.toml#Tutoring": {
 "result": "free",
@@ -25832,6 +26432,10 @@
 "result": "listed",
 "day": "2026-12-30"
 },
+"US/park-university.toml#Microsoft 365": {
+"result": "free",
+"day": "2026-12-31"
+},
 "US/park-university.toml#SPSS Statistics": {
 "result": "listed",
 "day": "2026-12-31"
@@ -25864,6 +26468,14 @@
 "result": "free",
 "day": "2026-12-30"
 },
+"US/parkland-college.toml#Athletic event admission": {
+"result": "listed",
+"day": "2026-12-31"
+},
+"US/parkland-college.toml#Career closet": {
+"result": "missing",
+"day": "2026-12-31"
+},
 "US/parkland-college.toml#Counselling": {
 "result": "free",
 "day": "2026-12-30"
@@ -25876,9 +26488,17 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"US/parkland-college.toml#Microsoft 365": {
+"result": "free",
+"day": "2026-12-31"
+},
 "US/parkland-college.toml#New York Times": {
 "result": "free",
 "day": "2026-12-30"
+},
+"US/parkland-college.toml#OneDrive": {
+"result": "free",
+"day": "2026-12-31"
 },
 "US/pasadena-city-college.toml#AppStream 2.0": {
 "result": "free",
@@ -26040,6 +26660,10 @@
 "result": "free",
 "day": "2026-12-30"
 },
+"US/pensacola-christian-college.toml#OneDrive": {
+"result": "listed",
+"day": "2026-12-31"
+},
 "US/pensacola-state-college.toml#Microsoft 365": {
 "result": "free",
 "day": "2026-12-31"
@@ -26191,6 +26815,10 @@
 "US/plymouth-state-university.toml#Counselling": {
 "result": "free",
 "day": "2026-12-30"
+},
+"US/plymouth-state-university.toml#Ice Arena public skating": {
+"result": "free",
+"day": "2026-12-31"
 },
 "US/plymouth-state-university.toml#Microsoft 365": {
 "result": "free",
@@ -26539,6 +27167,10 @@
 "US/ranger-college.toml#Calculator and Chromebook loans": {
 "result": "listed",
 "day": "2026-12-30"
+},
+"US/ranger-college.toml#METAteletherapy": {
+"result": "free",
+"day": "2026-12-31"
 },
 "US/ranger-college.toml#Microsoft 365": {
 "result": "free",
@@ -27372,15 +28004,39 @@
 "result": "listed",
 "day": "2026-12-31"
 },
+"US/saint-edward-s-university.toml#1Password": {
+"result": "free",
+"day": "2026-12-31"
+},
 "US/saint-edward-s-university.toml#Bus, shuttle or transit rides": {
 "result": "free",
 "day": "2026-12-30"
+},
+"US/saint-edward-s-university.toml#Campus vehicle jump-starts": {
+"result": "free",
+"day": "2026-12-31"
 },
 "US/saint-edward-s-university.toml#Free printing": {
 "result": "free",
 "day": "2026-12-30"
 },
+"US/saint-edward-s-university.toml#LinkedIn Learning": {
+"result": "free",
+"day": "2026-12-31"
+},
+"US/saint-edward-s-university.toml#Microsoft 365": {
+"result": "free",
+"day": "2026-12-31"
+},
 "US/saint-edward-s-university.toml#SPSS Statistics": {
+"result": "free",
+"day": "2026-12-31"
+},
+"US/saint-edward-s-university.toml#Self-defense courses": {
+"result": "free",
+"day": "2026-12-31"
+},
+"US/saint-edward-s-university.toml#St. Ignatius Food Pantry": {
 "result": "free",
 "day": "2026-12-31"
 },
@@ -27407,6 +28063,10 @@
 "US/saint-john-s-university-ny.toml#Counselling": {
 "result": "free",
 "day": "2026-12-30"
+},
+"US/saint-john-s-university-ny.toml#Microsoft 365": {
+"result": "free",
+"day": "2026-12-31"
 },
 "US/saint-joseph-s-university.toml#Laptops for students": {
 "result": "listed",
@@ -27492,7 +28152,19 @@
 "result": "free",
 "day": "2026-12-30"
 },
+"US/saint-paul-college.toml#Mantra Health": {
+"result": "free",
+"day": "2026-12-31"
+},
 "US/saint-paul-college.toml#Microsoft 365": {
+"result": "free",
+"day": "2026-12-31"
+},
+"US/saint-paul-college.toml#OneDrive (1TB)": {
+"result": "free",
+"day": "2026-12-31"
+},
+"US/saint-paul-college.toml#Togetherall": {
 "result": "free",
 "day": "2026-12-31"
 },
@@ -28360,6 +29032,10 @@
 "result": "free",
 "day": "2026-12-30"
 },
+"US/southeast-arkansas-college.toml#StudentLingo": {
+"result": "listed",
+"day": "2026-12-31"
+},
 "US/southeast-arkansas-college.toml#Tutoring": {
 "result": "free",
 "day": "2026-12-30"
@@ -28524,6 +29200,10 @@
 "result": "free",
 "day": "2026-12-30"
 },
+"US/southern-connecticut-state-university.toml#Microsoft 365": {
+"result": "free",
+"day": "2026-12-31"
+},
 "US/southern-connecticut-state-university.toml#New York Times": {
 "result": "free",
 "day": "2026-12-30"
@@ -28531,6 +29211,10 @@
 "US/southern-connecticut-state-university.toml#Period products": {
 "result": "free",
 "day": "2026-12-30"
+},
+"US/southern-connecticut-state-university.toml#Tobacco cessation support": {
+"result": "free",
+"day": "2026-12-31"
 },
 "US/southern-connecticut-state-university.toml#Tutoring": {
 "result": "free",
@@ -28601,6 +29285,10 @@
 "day": "2026-12-30"
 },
 "US/southern-methodist-university.toml#LinkedIn Learning access": {
+"result": "free",
+"day": "2026-12-31"
+},
+"US/southern-methodist-university.toml#Microsoft 365": {
 "result": "free",
 "day": "2026-12-31"
 },
@@ -28695,6 +29383,10 @@
 "US/southern-west-virginia-community-and-technical-college.toml#Brainfuse": {
 "result": "listed",
 "day": "2026-12-30"
+},
+"US/southern-west-virginia-community-and-technical-college.toml#Copies": {
+"result": "free",
+"day": "2026-12-31"
 },
 "US/southern-west-virginia-community-and-technical-college.toml#Microsoft 365": {
 "result": "free",
@@ -28798,6 +29490,10 @@
 },
 "US/southwestern-community-college.toml#TRIO Student Support Services": {
 "result": "free",
+"day": "2026-12-31"
+},
+"US/southwestern-community-college.toml#TalkCampus": {
+"result": "listed",
 "day": "2026-12-31"
 },
 "US/southwestern-community-college.toml#Tutoring": {
@@ -28928,6 +29624,10 @@
 "result": "listed",
 "day": "2026-12-30"
 },
+"US/springfield-technical-community-college.toml#YWCA campus advocate": {
+"result": "free",
+"day": "2026-12-31"
+},
 "US/st-ambrose-university.toml#Counselling": {
 "result": "free",
 "day": "2026-12-30"
@@ -28968,6 +29668,10 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"US/st-cloud-technical-community-college.toml#Athletic event admission": {
+"result": "free",
+"day": "2026-12-31"
+},
 "US/st-cloud-technical-community-college.toml#AzureDev developer tools": {
 "result": "free",
 "day": "2026-12-31"
@@ -28983,6 +29687,10 @@
 "US/st-cloud-technical-community-college.toml#Microsoft 365": {
 "result": "free",
 "day": "2026-12-30"
+},
+"US/st-cloud-technical-community-college.toml#OneDrive": {
+"result": "free",
+"day": "2026-12-31"
 },
 "US/st-cloud-technical-community-college.toml#Tutoring": {
 "result": "free",
@@ -29024,6 +29732,14 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"US/st-joseph-s-college-me.toml#Counselling": {
+"result": "listed",
+"day": "2026-12-31"
+},
+"US/st-joseph-s-college-me.toml#Interlibrary loan": {
+"result": "listed",
+"day": "2026-12-31"
+},
 "US/st-joseph-s-college-me.toml#NetTutor": {
 "result": "free",
 "day": "2026-12-30"
@@ -29055,6 +29771,14 @@
 "US/st-mary-s-college-of-maryland.toml#Calculator, headphone and Chromebook loans": {
 "result": "listed",
 "day": "2026-12-30"
+},
+"US/st-mary-s-college-of-maryland.toml#Caring Corner hygiene products": {
+"result": "free",
+"day": "2026-12-31"
+},
+"US/st-mary-s-college-of-maryland.toml#Cole Cinema free movies": {
+"result": "free",
+"day": "2026-12-31"
 },
 "US/st-mary-s-college-of-maryland.toml#EndNote citation software": {
 "result": "free",
@@ -29188,6 +29912,14 @@
 "result": "listed",
 "day": "2026-12-30"
 },
+"US/state-university-of-new-york-college-at-cortland.toml#Campus shuttle bus": {
+"result": "free",
+"day": "2026-12-31"
+},
+"US/state-university-of-new-york-college-at-cortland.toml#Counselling": {
+"result": "free",
+"day": "2026-12-31"
+},
 "US/state-university-of-new-york-college-at-cortland.toml#Food pantry": {
 "result": "free",
 "day": "2026-12-30"
@@ -29220,9 +29952,17 @@
 "result": "free",
 "day": "2026-12-30"
 },
+"US/state-university-of-new-york-college-of-environmental-science-and-forestry.toml#Google AI Fundamentals course": {
+"result": "free",
+"day": "2026-12-31"
+},
 "US/state-university-of-new-york-college-of-environmental-science-and-forestry.toml#Microsoft 365": {
 "result": "free",
 "day": "2026-12-30"
+},
+"US/state-university-of-new-york-college-of-environmental-science-and-forestry.toml#Telepsychiatry (SUNY Upstate)": {
+"result": "free",
+"day": "2026-12-31"
 },
 "US/stephen-f-austin-state-university.toml#Calculator, laptop and tablet loans": {
 "result": "listed",
@@ -29267,6 +30007,10 @@
 "US/stonehill-college.toml#Tutoring": {
 "result": "free",
 "day": "2026-12-30"
+},
+"US/stony-brook-university.toml#Career closet": {
+"result": "free",
+"day": "2026-12-31"
 },
 "US/stony-brook-university.toml#New York Times subscription": {
 "result": "free",
@@ -29503,6 +30247,10 @@
 "US/talladega-college.toml#Counselling": {
 "result": "free",
 "day": "2026-12-30"
+},
+"US/tallahassee-state-college.toml#Campus gym (Lifetime Sports Complex)": {
+"result": "free",
+"day": "2026-12-31"
 },
 "US/tallahassee-state-college.toml#Career closet": {
 "result": "free",
@@ -29844,6 +30592,10 @@
 "result": "free",
 "day": "2026-12-30"
 },
+"US/the-citadel.toml#Dell laptop repair service": {
+"result": "free",
+"day": "2026-12-31"
+},
 "US/the-citadel.toml#Food pantry": {
 "result": "free",
 "day": "2026-12-30"
@@ -30028,13 +30780,29 @@
 "result": "listed",
 "day": "2026-12-30"
 },
+"US/the-university-of-north-carolina-at-greensboro.toml#Let's Talk counselling": {
+"result": "free",
+"day": "2026-12-31"
+},
 "US/the-university-of-north-carolina-at-greensboro.toml#LinkedIn Learning": {
+"result": "free",
+"day": "2026-12-31"
+},
+"US/the-university-of-north-carolina-at-greensboro.toml#Naloxone (Narcan)": {
+"result": "free",
+"day": "2026-12-31"
+},
+"US/the-university-of-north-carolina-at-greensboro.toml#Togetherall": {
 "result": "free",
 "day": "2026-12-31"
 },
 "US/the-university-of-north-carolina-at-greensboro.toml#Tutoring": {
 "result": "free",
 "day": "2026-12-30"
+},
+"US/the-university-of-north-carolina-at-greensboro.toml#WellTrack": {
+"result": "free",
+"day": "2026-12-31"
 },
 "US/the-university-of-oklahoma.toml#Laptops for students": {
 "result": "listed",
@@ -30432,7 +31200,15 @@
 "result": "free",
 "day": "2026-12-30"
 },
+"US/trinity-college.toml#Counselling": {
+"result": "free",
+"day": "2026-12-31"
+},
 "US/trinity-college.toml#Microsoft 365": {
+"result": "free",
+"day": "2026-12-31"
+},
+"US/trinity-college.toml#Printing ($30/semester)": {
 "result": "free",
 "day": "2026-12-31"
 },
@@ -30465,6 +31241,10 @@
 "day": "2026-12-31"
 },
 "US/truett-mcconnell-university.toml#Counselling": {
+"result": "free",
+"day": "2026-12-31"
+},
+"US/truman-state-university.toml#Intramural sports": {
 "result": "free",
 "day": "2026-12-31"
 },
@@ -30523,6 +31303,10 @@
 "US/tyler-junior-college.toml#Counselling": {
 "result": "free",
 "day": "2026-12-30"
+},
+"US/tyler-junior-college.toml#PATHway to Comfort Food Pantry": {
+"result": "free",
+"day": "2026-12-31"
 },
 "US/tyler-junior-college.toml#Tutoring": {
 "result": "free",
@@ -30636,9 +31420,17 @@
 "result": "listed",
 "day": "2026-12-31"
 },
+"US/university-of-alaska-anchorage.toml#Emergency Food Cache": {
+"result": "free",
+"day": "2026-12-31"
+},
 "US/university-of-alaska-anchorage.toml#Semester laptop loan": {
 "result": "free",
 "day": "2026-12-30"
+},
+"US/university-of-alaska-anchorage.toml#Talkspace": {
+"result": "free",
+"day": "2026-12-31"
 },
 "US/university-of-alaska-anchorage.toml#Tickets to SeawolfNation games": {
 "result": "free",
@@ -31084,6 +31876,10 @@
 "result": "listed",
 "day": "2026-12-31"
 },
+"US/university-of-delaware.toml#Ride Safe Program": {
+"result": "free",
+"day": "2026-12-31"
+},
 "US/university-of-delaware.toml#TimelyCare": {
 "result": "free",
 "day": "2026-12-30"
@@ -31344,9 +32140,17 @@
 "result": "free",
 "day": "2026-12-30"
 },
+"US/university-of-louisiana-at-lafeyette.toml#Athletic event admission": {
+"result": "free",
+"day": "2026-12-31"
+},
 "US/university-of-louisiana-at-lafeyette.toml#Counselling": {
 "result": "free",
 "day": "2026-12-30"
+},
+"US/university-of-louisiana-at-lafeyette.toml#Hilliard Art Museum admission": {
+"result": "free",
+"day": "2026-12-31"
 },
 "US/university-of-louisiana-at-lafeyette.toml#Microsoft 365": {
 "result": "free",
@@ -31588,6 +32392,10 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"US/university-of-missouri-kansas-city.toml#Billiards and table tennis": {
+"result": "free",
+"day": "2026-12-31"
+},
 "US/university-of-missouri-kansas-city.toml#Career guidance": {
 "result": "free",
 "day": "2026-12-31"
@@ -31768,9 +32576,29 @@
 "result": "free",
 "day": "2026-12-30"
 },
+"US/university-of-new-england.toml#Maine Trust for Local News": {
+"result": "free",
+"day": "2026-12-31"
+},
+"US/university-of-new-england.toml#Microsoft 365": {
+"result": "free",
+"day": "2026-12-31"
+},
+"US/university-of-new-england.toml#Park and botanical garden passes": {
+"result": "free",
+"day": "2026-12-31"
+},
 "US/university-of-new-england.toml#Tutoring": {
 "result": "free",
 "day": "2026-12-30"
+},
+"US/university-of-new-england.toml#Welltrack Boost": {
+"result": "free",
+"day": "2026-12-31"
+},
+"US/university-of-new-england.toml#Welltrack HelpNow": {
+"result": "free",
+"day": "2026-12-31"
 },
 "US/university-of-new-hampshire.toml#Library of Things, including a telescope": {
 "result": "listed",
@@ -31932,6 +32760,10 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"US/university-of-north-texas-at-dallas.toml#Microsoft 365": {
+"result": "free",
+"day": "2026-12-31"
+},
 "US/university-of-north-texas-health-science-center.toml#TimelyCare": {
 "result": "free",
 "day": "2026-12-30"
@@ -32084,6 +32916,10 @@
 "result": "free",
 "day": "2026-12-30"
 },
+"US/university-of-pittsburgh-at-johnstown.toml#Adobe Express": {
+"result": "free",
+"day": "2026-12-31"
+},
 "US/university-of-pittsburgh-at-johnstown.toml#Claude for Education": {
 "result": "free",
 "day": "2026-12-30"
@@ -32099,6 +32935,10 @@
 "US/university-of-pittsburgh-at-johnstown.toml#Google Gemini": {
 "result": "free",
 "day": "2026-12-30"
+},
+"US/university-of-pittsburgh-at-johnstown.toml#Microsoft 365": {
+"result": "free",
+"day": "2026-12-31"
 },
 "US/university-of-pittsburgh-at-johnstown.toml#Tutoring": {
 "result": "free",
@@ -32192,13 +33032,25 @@
 "result": "listed",
 "day": "2026-12-30"
 },
+"US/university-of-rochester.toml#Azure Dev Tools for Teaching": {
+"result": "free",
+"day": "2026-12-31"
+},
 "US/university-of-rochester.toml#Coursera for Campus courses": {
+"result": "free",
+"day": "2026-12-31"
+},
+"US/university-of-rochester.toml#MATLAB": {
 "result": "free",
 "day": "2026-12-31"
 },
 "US/university-of-rochester.toml#Microsoft 365": {
 "result": "free",
 "day": "2026-12-30"
+},
+"US/university-of-rochester.toml#SPSS": {
+"result": "listed",
+"day": "2026-12-31"
 },
 "US/university-of-rochester.toml#Safe Ride late-night transportation": {
 "result": "free",
@@ -32228,8 +33080,16 @@
 "result": "free",
 "day": "2026-12-30"
 },
+"US/university-of-saint-thomas-tx.toml#Tutoring": {
+"result": "free",
+"day": "2026-12-31"
+},
 "US/university-of-san-francisco.toml#Interlibrary loan": {
 "result": "free",
+"day": "2026-12-31"
+},
+"US/university-of-science-and-arts-of-oklahoma.toml#Counselling": {
+"result": "listed",
 "day": "2026-12-31"
 },
 "US/university-of-science-and-arts-of-oklahoma.toml#TimelyCare 24/7 virtual care": {
@@ -32420,9 +33280,17 @@
 "result": "free",
 "day": "2026-12-30"
 },
+"US/university-of-tampa.toml#Peer Nutrition Coaching": {
+"result": "free",
+"day": "2026-12-31"
+},
 "US/university-of-tennessee-at-chattanooga.toml#Camera and equipment loans": {
 "result": "listed",
 "day": "2026-12-30"
+},
+"US/university-of-tennessee-at-chattanooga.toml#ChemDraw Prime": {
+"result": "free",
+"day": "2026-12-31"
 },
 "US/university-of-tennessee-at-chattanooga.toml#Counselling": {
 "result": "free",
@@ -32504,6 +33372,10 @@
 "result": "free",
 "day": "2026-12-30"
 },
+"US/university-of-texas-medical-branch.toml#Campus shuttle bus": {
+"result": "free",
+"day": "2026-12-31"
+},
 "US/university-of-texas-medical-branch.toml#Faxing and scanning at Student Life": {
 "result": "free",
 "day": "2026-12-31"
@@ -32560,7 +33432,15 @@
 "result": "free",
 "day": "2026-12-30"
 },
+"US/university-of-the-incarnate-word.toml#McNay Museum admission": {
+"result": "free",
+"day": "2026-12-31"
+},
 "US/university-of-the-incarnate-word.toml#Tutoring included with tuition": {
+"result": "free",
+"day": "2026-12-31"
+},
+"US/university-of-the-incarnate-word.toml#Witte Museum admission": {
 "result": "free",
 "day": "2026-12-31"
 },
@@ -32848,9 +33728,17 @@
 "result": "free",
 "day": "2026-12-30"
 },
+"US/university-of-wisconsin-stevens-point.toml#Athletic event admission": {
+"result": "free",
+"day": "2026-12-31"
+},
 "US/university-of-wisconsin-stevens-point.toml#Bus, shuttle or transit rides": {
 "result": "free",
 "day": "2026-12-30"
+},
+"US/university-of-wisconsin-stevens-point.toml#Campus event admission": {
+"result": "free",
+"day": "2026-12-31"
 },
 "US/university-of-wisconsin-stevens-point.toml#Campus gym": {
 "result": "free",
@@ -33384,6 +34272,10 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"US/wake-forest-university.toml#Counselling": {
+"result": "free",
+"day": "2026-12-31"
+},
 "US/wake-forest-university.toml#Microsoft 365": {
 "result": "listed",
 "day": "2026-12-30"
@@ -33419,6 +34311,10 @@
 "US/walla-walla-university.toml#Microsoft 365": {
 "result": "free",
 "day": "2026-12-30"
+},
+"US/walla-walla-university.toml#Tutoring": {
+"result": "free",
+"day": "2026-12-31"
 },
 "US/walsh-college.toml#Microsoft 365": {
 "result": "free",
@@ -33940,6 +34836,10 @@
 "result": "listed",
 "day": "2026-12-30"
 },
+"US/western-washington-university.toml#On-campus athletic event tickets": {
+"result": "free",
+"day": "2026-12-31"
+},
 "US/westminster-university.toml#Bike rentals (Bike Collective)": {
 "result": "free",
 "day": "2026-12-31"
@@ -33963,6 +34863,10 @@
 "US/wharton-county-junior-college.toml#Free printing": {
 "result": "free",
 "day": "2026-12-30"
+},
+"US/white-mountains-community-college.toml#BetterMynd": {
+"result": "free",
+"day": "2026-12-31"
 },
 "US/white-mountains-community-college.toml#Campus gym": {
 "result": "free",
@@ -34004,8 +34908,20 @@
 "result": "listed",
 "day": "2026-12-30"
 },
+"US/whittier-college.toml#Meal vouchers (Veteran Resource Center)": {
+"result": "free",
+"day": "2026-12-31"
+},
+"US/whittier-college.toml#Printing (Veteran Resource Center)": {
+"result": "free",
+"day": "2026-12-31"
+},
 "US/whittier-college.toml#Symantec Endpoint Protection": {
 "result": "listed",
+"day": "2026-12-31"
+},
+"US/whittier-college.toml#Uwill": {
+"result": "free",
 "day": "2026-12-31"
 },
 "US/whitworth-university.toml#Counselling": {

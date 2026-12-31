@@ -42,3 +42,13 @@ how = "Sign in with your @louisburg.edu account."
 source = "https://www.louisburg.edu/information-technology/internet-wifi"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Career closet"
+category = "career"
+summary = "Polished and Prepared professional development program featuring a free professional clothing closet for students."
+who = "Louisburg College students"
+how = "Access through Louisburg College Student Life."
+source = "https://www.louisburg.edu/alumna-lilly-zimmerman-builds-career-in-student-life"
+checked = 2026-12-31
+found_by = "script"

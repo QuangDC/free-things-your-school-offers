@@ -12,3 +12,24 @@ limits = "ThinkingStorm online tutoring: up to 5 hours per year."
 source = "https://www.monroecc.edu/academics/academic-support/tutoring/index.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Read&Write"
+category = "software"
+summary = "Text-to-speech, spell check, and dictation software downloadable as a Chrome extension, Windows, or Mac app."
+who = "Monroe Community College students"
+how = "Log in to MyMCC, select Student Resources, Disability Services, then Read&Write & Equatio Directions."
+source = "https://www.monroecc.edu/student-services/disability-services/assistive-technology/reading-programs.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Fusion, ZoomText, or JAWS"
+category = "software"
+summary = "Freedom Scientific screen reader and magnification software for personal computers."
+who = "Current Monroe Community College students"
+how = "Enter your MCC student email account to download the selected program."
+limits = "Users can download only one of the three programs (Fusion, ZoomText, or JAWS) on their computer."
+source = "https://www.monroecc.edu/student-services/disability-services/assistive-technology/screen-readers.html"
+checked = 2026-12-31
+found_by = "script"

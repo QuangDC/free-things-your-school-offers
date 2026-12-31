@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Bluffton University
 
-**2 offers** · [School website](https://www.bluffton.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/bluffton-university.toml)
+**4 offers** · [School website](https://www.bluffton.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/bluffton-university.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -18,3 +18,8 @@ Details for each one are under its field below.
 ## Health, counselling and gym · 1
 
 - **[Counselling](https://www.bluffton.edu/studentlife/wellness/index.aspx)**: Talk with a counsellor through the school. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
+
+## Museums, films, sport and fun · 2
+
+- **[Campus event tickets](https://www.bluffton.edu/studentlife/involvement/index.aspx)**: Free admission to athletics, music, theatre, and other campus events. Tickets may be required for athletics, music, and theatre performances. Use the passcode supplied to current students to obtain complimentary tickets. *For: Current Bluffton University students.* Checked 2026-12-31 ✅ 🤖
+- **[Campus game room](https://www.bluffton.edu/studentlife/handbook/marbeck.aspx)**: Free pool, table tennis, air hockey, foosball, darts, and carpet ball at Bob's in Marbeck. Check out equipment at the snack shop. *For: Bluffton students.* Checked 2026-12-31 ✅ 🤖

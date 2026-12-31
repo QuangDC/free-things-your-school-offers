@@ -1,9 +1,15 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Community College of Aurora
 
-**6 offers** · [School website](https://ccaurora.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/community-college-of-aurora.toml)
+**7 offers** · [School website](https://ccaurora.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/community-college-of-aurora.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
+
+## Software and subscriptions · 1
+
+[TimelyCare](https://ccaurora.edu/students/division-of-student-success/student-support-services/mental-health-counseling/)
+
+Details for each one are under its field below.
 
 ## Science, maths and data · 1
 
@@ -21,9 +27,10 @@
 
 - **[Food pantry](https://ccaurora.edu/students/division-of-student-success/office-of-student-advocacy/)**: Free bi-weekly mobile grocery market, monthly mini-marts and free grab-and-go snacks. Mobile market every two weeks; mini-marts monthly, until food runs out. Bring your S number and reusable bags to the CentreTech parking lot, 10:30 a.m.-1:30 p.m. *For: CCA students, staff and faculty.* Checked 2026-12-30 ✅ 🤖
 
-## Health, counselling and gym · 1
+## Health, counselling and gym · 2
 
 - **[Counselling](https://ccaurora.edu/students/division-of-student-success/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[TimelyCare](https://ccaurora.edu/students/division-of-student-success/student-support-services/mental-health-counseling/)**: Virtual mental health care and therapy platform including 24/7 TalkNow emotional support. Visit TimelyCare or download the app and register with your CCA school email. *For: Currently enrolled CCA students.* Checked 2026-12-31 ✅ 🤖
 
 ## Everything else · 1
 

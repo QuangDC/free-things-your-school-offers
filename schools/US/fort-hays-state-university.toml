@@ -70,3 +70,14 @@ limits = "Available courses vary by department. Some departments need to be cont
 source = "http://www.fhsu.edu/success/asp/free-tutoring/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "OneDrive"
+category = "storage"
+summary = "Microsoft OneDrive for Business cloud file storage with Office Online integration."
+who = "All FHSU faculty, staff, and students"
+how = "Sign in at portal.office.com, open the App Launcher, and select OneDrive."
+limits = "5 TB storage quota, 2 GB max file size, 20,000 file and folder limit."
+source = "https://www.fhsu.edu/technology/software-onedrive/"
+checked = 2026-12-31
+found_by = "script"

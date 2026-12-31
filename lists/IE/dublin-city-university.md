@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Dublin City University
 
-**4 offers** · [School website](https://www.dcu.ie) · [All schools in Ireland](../IE.md) · [Edit this school](../../schools/IE/dublin-city-university.toml)
+**5 offers** · [School website](https://www.dcu.ie) · [All schools in Ireland](../IE.md) · [Edit this school](../../schools/IE/dublin-city-university.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -10,6 +10,10 @@
 [Microsoft Office 365](https://www.dcu.ie/dts/news/2026/sep/welcome-new-students)
 
 Details for each one are under its field below.
+
+## Writing, languages, journalism and humanities · 1
+
+- **[Writing Centre & Learning Skills](https://www.dcu.ie/studentsupport/build-your-learning-confidence)**: Free 1:1 academic writing coaching (30 min), study skills advising, 45-minute workshops, and a Virtual Writing and Study Room. Max 1 writing appointment per week and 5 per semester; not a proofreading/editing service. Book in-person (Glasnevin/St Patrick's) or Zoom appointments 2 weeks ahead; register for workshops on MyEventsHub. *For: All DCU undergraduate and postgraduate students.* Also for: Help with classes. Checked 2026-12-31 ✅ 🤖
 
 ## Papers, notes and storage · 1
 

@@ -41,3 +41,14 @@ limits = "Sessions are 50 minutes long."
 source = "https://www.southernwv.edu/current-students/mental-health-wellness/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Copies"
+category = "printing"
+summary = "Library copies for personal use (within fair-use guidelines) are free for students."
+who = "Southern West Virginia Community and Technical College students"
+how = "Use the library copying service."
+limits = "Copies are free for students (community patrons pay $0.20/page); computer printouts cost $0.05/page."
+source = "https://www.southernwv.edu/library-services/"
+checked = 2026-12-31
+found_by = "script"

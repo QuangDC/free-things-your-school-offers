@@ -40,3 +40,14 @@ who = "Students."
 source = "https://www.dcu.ie/studentsupport/international"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Writing Centre & Learning Skills"
+category = "learning"
+summary = "Free 1:1 academic writing coaching (30 min), study skills advising, 45-minute workshops, and a Virtual Writing and Study Room."
+who = "All DCU undergraduate and postgraduate students"
+how = "Book in-person (Glasnevin/St Patrick's) or Zoom appointments 2 weeks ahead; register for workshops on MyEventsHub."
+limits = "Max 1 writing appointment per week and 5 per semester; not a proofreading/editing service."
+source = "https://www.dcu.ie/studentsupport/build-your-learning-confidence"
+checked = 2026-12-31
+found_by = "script"

@@ -12,3 +12,14 @@ limits = "Short-term and group counselling, or referral off campus."
 source = "https://www.kutztown.edu/about-ku/administrative-offices/health-and-wellness-services/counseling-center"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Printing (300 pages/semester)"
+category = "printing"
+summary = "Semester printing quota at no cost, with additional free pages available on request from a campus computer."
+who = "Kutztown University students"
+how = "Use campus printing; request extra free pages from a campus computer if you run out."
+limits = "300 pages/semester base allocation; adding more pages only works on a campus computer."
+source = "https://itsolutions.kutztown.edu/support/solutions/articles/9000202553"
+checked = 2026-12-31
+found_by = "script"

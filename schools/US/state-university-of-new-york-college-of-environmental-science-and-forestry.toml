@@ -30,3 +30,24 @@ who = "ESF students, staff and faculty"
 source = "https://www.esf.edu/computing/services/software.php"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Google AI Fundamentals course"
+category = "learning"
+summary = "Free Google AI Fundamentals course offered through a partnership between SUNY and Google."
+who = "SUNY ESF students (also faculty and staff)"
+how = "Access through the SUNY ESF Artificial Intelligence computing page."
+source = "https://www.esf.edu/computing/artificial-intelligence.php"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Telepsychiatry (SUNY Upstate)"
+category = "health"
+summary = "Remote telepsychiatry evaluations and medication management via a partnership with SUNY Upstate Psychiatry."
+who = "SUNY ESF students"
+how = "Call the Counseling Center at 315-470-4716 to set up an appointment."
+limits = "Evaluation and management are free; students pay only for prescribed medication."
+source = "https://www.esf.edu/student-life/counseling/faq.php"
+checked = 2026-12-31
+found_by = "script"

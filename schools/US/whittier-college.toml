@@ -40,3 +40,36 @@ who = "Students, faculty and staff"
 source = "https://www.whittier.edu/it/userguides"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Uwill"
+category = "health"
+summary = "Virtual telehealth counseling and crisis support platform for Whittier College students."
+who = "Currently enrolled Whittier College students"
+how = "Register on Uwill using zip code 90602 or follow the invitation in your Poets email."
+limits = "6 virtual counseling sessions at no cost, plus unlimited crisis access."
+source = "https://www.whittier.edu/counseling"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Printing (Veteran Resource Center)"
+category = "printing"
+summary = "Free printing along with computers and a complimentary coffee and snack station inside the Veteran Resource Center."
+who = "Veteran and military-connected students"
+how = "Visit the Veteran Resource Center on campus."
+limits = "For veteran and military-connected students only."
+source = "https://www.whittier.edu/campuslife/studentsupport/veterans"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Meal vouchers (Veteran Resource Center)"
+category = "food"
+summary = "Free meal vouchers for the Campus Inn offered through the Veteran Resource Center."
+who = "Veteran and military-connected students"
+how = "Access through the Veteran Resource Center."
+limits = "For veteran and military-connected students only."
+source = "https://www.whittier.edu/campuslife/studentsupport/veterans"
+checked = 2026-12-31
+found_by = "script"

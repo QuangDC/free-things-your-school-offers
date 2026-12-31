@@ -31,3 +31,14 @@ how = "Use your BHCC account at www.office.com on a computer, tablet or phone."
 source = "https://www.bhcc.edu/currentstudents/technologyresources/newstudents/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Printing (20 pages/job)"
+category = "printing"
+summary = "Free academic printing, scanning, and copying on campus multi-function printers."
+who = "BHCC students"
+how = "Print from any BHCC computer using your BHCC account; contact the IT Helpdesk (helpdesk@bhcc.edu) to print from a personal laptop."
+limits = "20-page limit per print job."
+source = "https://www.bhcc.edu/currentstudents/technologyresources/campusprinting/"
+checked = 2026-12-31
+found_by = "script"

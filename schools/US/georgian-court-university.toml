@@ -29,3 +29,14 @@ who = "Students."
 source = "https://georgian.edu/academics/library/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Printing"
+category = "printing"
+summary = "Free black-and-white printing on four printers in the SMJC Library."
+who = "Georgian Court University students (also faculty and staff)"
+how = "Log in to a library computer and print to the B&W printers (main floor reference area or lower level)."
+limits = "Black-and-white only; cannot print from personal devices. Color printing costs $0.25/page."
+source = "https://georgian.edu/academics/library/policies/"
+checked = 2026-12-31
+found_by = "script"

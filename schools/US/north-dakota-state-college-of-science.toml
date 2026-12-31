@@ -41,3 +41,14 @@ limits = "Up to five computers and five mobile devices; must be online once ever
 source = "https://ndscs.edu/wildcat-life/campus-buildings-services/it-service-desk-email/software-downloads/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Campus safety escort service"
+category = "other"
+summary = "24-hour escort service to help students feel safe moving around campus."
+who = "NDSCS students"
+how = "Contact NDSCS Police in the Hektner Student Center."
+limits = "Available at NDSCS Wahpeton and NDSCS-Fargo."
+source = "https://ndscs.edu/current-students/family-counselors/frequently-asked-questions/"
+checked = 2026-12-31
+found_by = "script"

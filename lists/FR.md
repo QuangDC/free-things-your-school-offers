@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # France
 
-**137 offers · 74 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**139 offers · 74 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
@@ -48,7 +48,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[Université Bourgogne Europe](FR/universite-bourgogne-europe.md)** · 2 offers
 - **[Université Catholique de l' Ouest](FR/universite-catholique-de-l-ouest.md)** · 1 offer
 - **[Université Claude Bernard Lyon 1](FR/universite-claude-bernard-lyon-1.md)** · 3 offers
-- **[Université d'Angers](FR/universite-d-angers.md)** · 1 offer
+- **[Université d'Angers](FR/universite-d-angers.md)** · 2 offers, 1 software and subscriptions
 - **[Université d'Artois](FR/universite-d-artois.md)** · 2 offers
 - **[Université d'Orléans](FR/universite-d-orleans.md)** · 3 offers, 1 software and subscriptions
 - **[Université de La Rochelle](FR/universite-de-la-rochelle.md)** · 1 offer
@@ -60,7 +60,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[Université de Rennes 2](FR/universite-de-rennes-2.md)** · 1 offer
 - **[Université de Rouen Normandie](FR/universite-de-rouen-normandie.md)** · 1 offer
 - **[Université de Strasbourg](FR/universite-de-strasbourg.md)** · 3 offers
-- **[Université de Toulon](FR/universite-de-toulon.md)** · 2 offers, 1 software and subscriptions
+- **[Université de Toulon](FR/universite-de-toulon.md)** · 3 offers, 1 software and subscriptions
 - **[Université de Toulouse](FR/universite-de-toulouse.md)** · 2 offers
 - **[Université de Versailles Saint-Quentin-en-Yvelines](FR/universite-de-versailles-saint-quentin-en-yvelines.md)** · 1 offer, 1 software and subscriptions
 - **[Université du Littoral Côte d'Opale](FR/universite-du-littoral-cote-d-opale.md)** · 3 offers

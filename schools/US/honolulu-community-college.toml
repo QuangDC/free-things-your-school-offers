@@ -32,3 +32,24 @@ how = "Access it 24/7 through MyUH Services"
 source = "https://www.honolulu.hawaii.edu/services/tutoring/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Printing"
+category = "printing"
+summary = "Black and white printing in the Honolulu Community College library is free. Color printing costs 50 cents per page."
+who = "Current HonCC and UH Hawaii System students (also faculty and staff)"
+how = "Log in to library workstations with your 8-digit UH ID number."
+limits = "Black and white only; color prints cost 50 cents. Double-sided printing is not available."
+source = "https://library.honolulu.hawaii.edu/c.php?g=680915&p=11501398"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "The Atlantic"
+category = "news"
+summary = "Unlimited online access to The Atlantic through the Honolulu Community College library."
+who = "All HonCC students (also faculty and staff)"
+how = "Go to theatlantic.com/hcc-login/ and sign in with your UH credentials."
+source = "https://library.honolulu.hawaii.edu/home"
+checked = 2026-12-31
+found_by = "script"

@@ -1,13 +1,13 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Southern Methodist University
 
-**5 offers** · [School website](https://www.smu.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/southern-methodist-university.toml)
+**6 offers** · [School website](https://www.smu.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/southern-methodist-university.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 3
+## Software and subscriptions · 4
 
-[Apporto](https://www.smu.edu/OIT/Services/StudentSoftwareInstalls), [LinkedIn Learning access](https://www.smu.edu/oit/services/linkedin), [SAS](https://www.smu.edu/OIT/Services/StudentSoftwareInstalls)
+[Apporto](https://www.smu.edu/OIT/Services/StudentSoftwareInstalls), [LinkedIn Learning access](https://www.smu.edu/oit/services/linkedin), [Microsoft 365](https://www.smu.edu/oit/services/technology-purchases/student-purchases), [SAS](https://www.smu.edu/OIT/Services/StudentSoftwareInstalls)
 
 Details for each one are under its field below.
 
@@ -18,6 +18,10 @@ Details for each one are under its field below.
 ## Business, economics and marketing · 1
 
 - **[LinkedIn Learning access](https://www.smu.edu/oit/services/linkedin)**: Free access to LinkedIn Learning, with thousands of on-demand courses, provided by the IT office. Duo logon required. A new browser may also ask for the linked LinkedIn password. *For: All active SMU students, faculty and staff.* Also for: Help with classes, Finding a job. Checked 2026-12-31 ✅ 🤖
+
+## Papers, notes and storage · 1
+
+- **[Microsoft 365](https://www.smu.edu/oit/services/technology-purchases/student-purchases)**: Free download of Microsoft 365 apps for active students. Install on up to 10 devices; reverts to read-only after graduation or withdrawal. Sign in with your @smu.edu email at smu.edu/microsoft365 or office.com and select Install Apps. *For: Active SMU students.* Checked 2026-12-31 ✅ 🤖
 
 ## Food · 1
 

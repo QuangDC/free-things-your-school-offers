@@ -3,9 +3,9 @@
 
 **Good for:** Textbooks, articles and databases you would otherwise pay for.
 
-263 offers · 249 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+274 offers · 260 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
-## United States · 62 schools
+## United States · 71 schools
 
 - **Albert Einstein College of Medicine**: [Interlibrary loan](https://library.einsteinmed.edu/FAQs) 🤖
 - **Albright College**: [Interlibrary Loan](https://library.albright.edu/interlibraryloan) 🤖
@@ -14,19 +14,24 @@
 - **Anne Arundel Community College**: [SASP textbook and calculator loans](https://www.aacc.edu/resources/student-success/) 🤖
 - **Benedictine University**: [Interlibrary loan](https://ben.edu/academics/library/interlibrary-loan/) 🤖
 - **Bennington College**: [Interlibrary loan](https://www.bennington.edu/crossett-library/using-library/interlibrary-loan) 🤖
+- **Brigham Young University–Hawaii**: [Interlibrary loan](https://library.byuh.edu/library-policies) 🤖
 - **Bryan College**: [Interlibrary loan](https://library.bryan.edu/ill) 🤖
 - **Bryn Athyn College**: [Interlibrary loan](https://brynathyn.edu/swedenborg-library/interlibrary-loan.html) 🤖
 - **Cairn University**: [Interlibrary Loan](https://libguides.cairn.edu/about/ILL) 🤖
+- **Central Virginia Community College**: [Interlibrary loan](https://centralvirginia.edu/library-policies) 🤖
 - **Chowan University**: [Interlibrary loan](https://libguides.chowan.edu/ill) 🤖
 - **City Vision University**: [Gale OneFile databases (LIRN)](https://www.cityvision.edu/library/) 🤖
 - **Columbia College**: [PASCAL Delivers library delivery](https://libguides.columbiasc.edu/LibraryResourceSharing) 🤖
 - **Community College of Beaver County**: [Beaver County Library System card](https://ccbc.edu/bclibrarys/) 🤖
 - **Concordia University Chicago**: [Interlibrary loan](https://catalog.cuchicago.edu/undergraduate/student-services/library-services/) 🤖
+- **Dakota State University**: [Interlibrary loan](https://library.dsu.edu/c.php?g=123612&p=809090) 🤖
 - **Eastern Idaho Technical College**: [Interlibrary loan](https://www.cei.edu/library) 🤖
 - **Faulkner University**: [Interlibrary loan](https://www.faulkner.edu/nichols-library/library-policies/) 🤖
 - **Gannon University**: [Interlibrary loan (ILL)](https://library.gannon.edu/ILL) 🤖
 - **Georgetown University**: [Book bank](https://cmea.georgetown.edu/community-scholars/cspprogramcomponents/) 🤖
 - **Hebrew College**: [Interlibrary loan](https://hebrewcollege.edu/resources/gann-library/interlibrary-loan-request/) 🤖
+- **Hutchinson Community College**: [Interlibrary loan](https://www.hutchcc.edu/jfk-library) 🤖
+- **Kankakee Community College**: [Interlibrary loan](https://www.kcc.edu/library/policies/) 🤖
 - **Keene State College**: [Interlibrary loan](https://library.keene.edu/about/policies/interlibrary-loan) 🤖
 - **Kentucky Christian University**: [Library book mailing](https://www.kcu.edu/academics/library/online-learning/) 🤖
 - **Keuka College**: [Interlibrary Loan](https://libguides.keuka.edu/interlibraryloan) 🤖
@@ -34,6 +39,7 @@
 - **Lake Region State College**: [Libby eBooks and audiobooks](https://www.lrsc.edu/library-learning-commons) 🤖
 - **Lawrence University**: [Interlibrary loan](https://www.lawrence.edu/library/borrow-request/) 🤖
 - **Lee College**: [Math Lab calculator and textbook checkout](https://www.lee.edu/tutoring/math-lab/) 🤖
+- **Longwood University**: [Interlibrary loan](https://libguides.longwood.edu/home/interlibraryloan) 🤖
 - **Madonna University**: [Interlibrary loan](https://library.madonna.edu/interlibraryloan) 🤖
 - **Mendocino College**: [Textbook lending library](https://www.mendocino.edu/support-services/services/basic-needs) 🤖
 - **Missouri University of Science and Technology**: [Online course textbooks](https://libguides.mst.edu/studentservices/coursereserves) 🤖
@@ -44,6 +50,8 @@
 - **North Carolina Agricultural and Technical State University**: [Interlibrary loan at Bluford Library](https://www.ncat.edu/library/services/index.php)
 - **North Central University**: [Textbook eBooks](https://libguides.northcentral.edu/c.php?g=1300106) 🤖
 - **North Iowa Area Community College**: [Interlibrary loan](https://www.niacc.edu/student-life/library/library-policies/) 🤖
+- **Northampton Community College**: [Library book delivery](https://www.northampton.edu/student-experience-and-support/library/library-to-go.html) 🤖
+- **Ohio Northern University**: [Interlibrary loan](https://library.onu.edu/ill) 🤖
 - **Palmer College of Chiropractic**: [Clinical Compass Evidence Center](https://www.palmer.edu/academics/library/databases/) 🤖
 - **Patrick Henry College**: [Interlibrary loan](https://www.phc.edu/library-user-guide-draft) 🤖
 - **Piedmont University**: [Interlibrary loan](https://library.piedmont.edu/ILL) 🤖
@@ -59,6 +67,7 @@
 - **Southeastern Oklahoma State University**: [Interlibrary loan](https://www.se.edu/library/library-faqs/) 🤖
 - **Southern Arkansas University Tech**: [Interlibrary loan](https://www.sautech.edu/rocket-success-center) 🤖
 - **Southern Wesleyan University**: [Interlibrary loan (articles)](https://www.swu.edu/academics/library/interlibrary-loan/) 🤖
+- **St. Joseph's College (ME)**: [Interlibrary loan](https://www.sjcme.edu/academics/library/interlibrary-loan/) 🤖
 - **St. Mary's Seminary and University**: [Interlibrary loan](https://stmarys.edu/the-knott-library/information-policies/about-the-library-policies/) 🤖
 - **Tabor College**: [Rental textbooks](https://tabor.edu/undergraduate/student-life/fast-pass/) 🤖
 - **University of New Hampshire**: [Library of Things, including a telescope](https://library.unh.edu/services/computers-printing/equipment)
@@ -168,7 +177,7 @@
 - **Université Paris 8 Vincennes-Saint-Denis**: [University library (Bibliothèque universitaire)](https://www.univ-paris8.fr/-DU-Passerelle-de-FLE-pour-etudiant-e-s-en-exil-en-insertion-universitaire-) 🤖
 - **Université Sorbonne Paris Nord**: [Online library resources (ressources électroniques)](https://www.univ-spn.fr/bibliotheques-universitaires/) 🤖
 
-## Germany · 13 schools
+## Germany · 14 schools
 
 - **AKAD University**: [SpringerLink and EBSCO virtual library](https://www.akad.de/der-ausgezeichnete-ecampus/) 🤖
 - **Evangelische Hochschule Freiburg**: [Badische Landesbibliothek e-media (e-Medien der BLB)](https://www.eh-freiburg.de/bibliothek/onlinekataloge/) 🤖
@@ -178,6 +187,7 @@
 - **Hochschule für Musik und Tanz Köln**: [Henle Library](https://www.hfmt-koeln.de/bibliothek/digitale-angebote/) 🤖
 - **Hochschule Hannover**: [IT-Handbücher (IT handbooks)](https://www.hs-hannover.de/ueber-uns/organisation/bibliothek/services/it-handbuecher) 🤖
 - **Hochschule Pforzheim**: [Library databases (Datenbanken)](https://www.hs-pforzheim.de/hochschule/organisation/bibliothek/a_z) 🤖
+- **htw saar**: [HERDT Publishing House e-books](https://www.htwsaar.de/english/welcome/software-and-literature-resources-for-university-employees) 🤖
 - **Kunsthochschule Kassel**: [Prometheus image archive](https://kunsthochschulekassel.de/studium/kunstwissenschaft/studienangebot/digithek.html) 🤖
 - **Ludwig-Maximilians-Universität München**: [University library e-media (UB E-Medien)](https://www.lmu.de/de/workspace-fuer-studierende/) 🤖
 - **Lutheran University of Applied Sciences Nuremberg**: [Document delivery (Kopienbestellung)](https://www.evhn.de/de/bibliothek/service-und-info) 🤖
@@ -280,10 +290,11 @@
 - **ISM University of Management and Economics**: [ISM library and its resources](https://www.ism.lt/en/library/) 🤖
 - **Mykolas Romeris University**: [Interlibrary loan from Lithuanian libraries](https://www.mruni.eu/en/library/services/) 🤖
 
-## Malaysia · 3 schools
+## Malaysia · 4 schools
 
 - **Albukhary International University**: [Inter-library loan](https://library.aiu.edu.my/pages?p=interloan) 🤖
 - **Universiti Teknologi Malaysia**: [Friends of UTM Library (FOLY) membership](https://library.utm.my/friends-of-the-utm-library/) 🤖
+- **University of Cyberjaya**: [Little Free Library](https://www.cyberjaya.edu.my/campus-life/library-facilities-services) 🤖
 - **Wawasan Open University**: [Document delivery service](https://lib.wou.edu.my/cgi-bin/koha/opac-page.pl?page_id=16) 🤖
 
 ## Mexico · 1 school

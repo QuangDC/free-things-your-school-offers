@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Canada
 
-**298 offers · 116 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**302 offers · 116 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
@@ -17,7 +17,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[British Columbia Institute of Technology](CA/british-columbia-institute-of-technology.md)** · 4 offers, 2 software and subscriptions
 - **[Cambrian College](CA/cambrian-college.md)** · 1 offer, 1 software and subscriptions
 - **[Camosun College](CA/camosun-college.md)** · 4 offers, 1 software and subscriptions
-- **[Canadian Mennonite University](CA/canadian-mennonite-university.md)** · 2 offers
+- **[Canadian Mennonite University](CA/canadian-mennonite-university.md)** · 3 offers
 - **[Cape Breton University](CA/cape-breton-university.md)** · 2 offers, 2 software and subscriptions
 - **[Capilano University](CA/capilano-university.md)** · 1 offer, 1 software and subscriptions
 - **[Carleton University](CA/carleton-university.md)** · 1 offer, 1 software and subscriptions
@@ -27,7 +27,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[College of the Rockies](CA/college-of-the-rockies.md)** · 2 offers, 1 software and subscriptions
 - **[Collège de Valleyfield](CA/college-de-valleyfield.md)** · 1 offer, 1 software and subscriptions
 - **[Collège Universel Gatineau](CA/college-universel-gatineau.md)** · 1 offer, 1 software and subscriptions
-- **[Columbia College](CA/columbia-college.md)** · 1 offer
+- **[Columbia College](CA/columbia-college.md)** · 3 offers
 - **[Concordia University](CA/concordia-university.md)** · 1 offer
 - **[Concordia University College of Alberta](CA/concordia-university-college-of-alberta.md)** · 2 offers
 - **[Conestoga College](CA/conestoga-college.md)** · 6 offers, 4 software and subscriptions
@@ -104,7 +104,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[University of Regina](CA/university-of-regina.md)** · 5 offers, 5 software and subscriptions
 - **[University of Saskatchewan](CA/university-of-saskatchewan.md)** · 1 offer
 - **[University of the Fraser Valley](CA/university-of-the-fraser-valley.md)** · 5 offers
-- **[University of Toronto](CA/university-of-toronto.md)** · 15 offers, 8 software and subscriptions
+- **[University of Toronto](CA/university-of-toronto.md)** · 16 offers, 9 software and subscriptions
 - **[University of Victoria](CA/university-of-victoria.md)** · 4 offers, 1 software and subscriptions
 - **[University of Waterloo](CA/university-of-waterloo.md)** · 5 offers, 2 software and subscriptions
 - **[University of Western Ontario](CA/university-of-western-ontario.md)** · 2 offers, 2 software and subscriptions

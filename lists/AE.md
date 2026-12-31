@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # United Arab Emirates
 
-**9 offers · 8 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**10 offers · 8 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
@@ -10,6 +10,6 @@ Press a school to see what it offers, sorted by field of study.
 - **[Gulf Medical University](AE/gulf-medical-university.md)** · 1 offer
 - **[Murdoch University Dubai](AE/murdoch-university-dubai.md)** · 1 offer
 - **[Sorbonne University Abu Dhabi](AE/sorbonne-university-abu-dhabi.md)** · 1 offer
-- **[United Arab Emirates University](AE/united-arab-emirates-university.md)** · 1 offer
+- **[United Arab Emirates University](AE/united-arab-emirates-university.md)** · 2 offers
 - **[University of Dubai](AE/university-of-dubai.md)** · 1 offer
 - **[University of Khorfakkan](AE/university-of-khorfakkan.md)** · 1 offer

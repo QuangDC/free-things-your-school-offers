@@ -10,3 +10,13 @@ who = "Students."
 source = "https://www.marist.edu/academic-resources/alc"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential counselling services offered at no charge to Marist students."
+who = "Marist University students"
+how = "Students 18+ call or email Counseling Services to make an appointment."
+source = "https://www.marist.edu/student-life/services/counseling/faqs"
+checked = 2026-12-31
+found_by = "script"

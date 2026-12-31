@@ -44,3 +44,47 @@ limits = "50 GB of storage per person; for study or work use only."
 source = "https://www.thm.de/its/it-lizenzmanagement/softwareangebot/microsoft-365/faq-zu-ms-365.html"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Citavi"
+category = "software"
+summary = "Reference management software (Citavi for Windows and Citavi Web for all operating systems) to organize and cite sources."
+who = "THM members (students and staff)"
+how = "Create a Citavi account using your THM credentials via the library link."
+limits = "Citavi desktop is Windows only; Citavi Web works on all operating systems."
+source = "https://www.thm.de/bibliothek/lernortplus/software/literaturverwaltung"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "EndNote"
+category = "software"
+summary = "Reference management software for searching catalogs, organizing literature, and creating citations on Windows and macOS."
+who = "THM members (students and staff)"
+how = "Download EndNote25 from the library page while connected to the THM campus network."
+limits = "Download requires the THM campus network; Windows and macOS only."
+source = "https://www.thm.de/bibliothek/lernortplus/software/literaturverwaltung"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Overleaf"
+category = "software"
+summary = "Cloud-based collaborative LaTeX editor with a university-provided Premium license."
+who = "THM members (students and staff)"
+how = "MNI members use overleaf.mni.thm.de/login; others email the library with subject 'Overleaf' from a THM email."
+limits = "Limited license quota (waitlist if full); 6-month term extendable up to 6 more months."
+source = "https://www.thm.de/bibliothek/lernortplus/software/latex"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Anaconda Academic"
+category = "software"
+summary = "Data science and machine learning platform for Python and R under THM's academic license."
+who = "THM students and staff"
+how = "Register at anaconda.com/industries/education using your THM email address."
+limits = "Academic, research, and educational use only; term 2026-07-09 to 2027-07-08."
+source = "https://www.thm.de/its/it-lizenzmanagement/softwareangebot/anaconda.html"
+checked = 2026-12-31
+found_by = "script"

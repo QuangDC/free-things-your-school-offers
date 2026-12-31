@@ -22,3 +22,13 @@ limits = "Up to 5 desktops or laptops, 5 tablets and 5 smartphones; annual subsc
 source = "https://nccu.edu/administration/its/microsoftatnccu.cfm"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Mathematica"
+category = "software"
+summary = "Wolfram Mathematica desktop software for personal computers and Mathematica Online for computation and visualization."
+who = "NCCU students (also faculty and staff)"
+how = "Request and download Mathematica for Students through the Wolfram User Portal using your NCCU email address."
+source = "https://myeol.nccu.edu/node/9111"
+checked = 2026-12-31
+found_by = "script"

@@ -12,3 +12,13 @@ limits = "Needs your library member code (ID number) and password to log in."
 source = "https://kutuphane.amasya.edu.tr/hizmetlerimiz/cep-kutuphanem-uygulamasi.aspx"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Counselling (Psikolojik danışmanlık)"
+category = "health"
+summary = "Confidential individual psychological counselling for personal, social, academic, and family issues."
+who = "Students"
+how = "Submit the application form to the psychologist via the Student Support Service page."
+source = "http://www.amasya.edu.tr/ogrenci/universitede-yasam/ogrenci-destek-hizmeti/"
+checked = 2026-12-31
+found_by = "script"

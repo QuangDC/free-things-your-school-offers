@@ -1,9 +1,19 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Mercer County Community College
 
-**3 offers** · [School website](https://www.mccc.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/mercer-county-community-college.toml)
+**4 offers** · [School website](https://www.mccc.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/mercer-county-community-college.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
+
+## Software and subscriptions · 1
+
+[Rosetta Stone](https://www.mccc.edu/student_library_online.shtml)
+
+Details for each one are under its field below.
+
+## Writing, languages, journalism and humanities · 1
+
+- **[Rosetta Stone](https://www.mccc.edu/student_library_online.shtml)**: Online language-learning platform covering over 30 languages with reading, writing, speaking, and listening lessons. Requires creating your own account and having a computer microphone. Access via the MCCC online library page and create a free account. *For: MCCC library users / students.* Also for: Help with classes. Checked 2026-12-31 ✅ 🤖
 
 ## Help with classes · 1
 

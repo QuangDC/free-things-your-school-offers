@@ -22,3 +22,14 @@ limits = "Scheduled counselling: up to 12 visits per year. Included in the healt
 source = "https://www.stonybrook.edu/commcms/studentaffairs/shs/TimelyCareSBU.php"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Career closet"
+category = "career"
+summary = "Free professional clothing and accessories from the Center for Service Learning and Community Service."
+who = "Stony Brook students"
+how = "Shop the Career Closet through the Student Support Team / Center for Service Learning."
+limits = "One professional outfit to keep per semester."
+source = "https://www.stonybrook.edu/studentsupport/how-we-can-help/basic-needs.html"
+checked = 2026-12-31
+found_by = "script"

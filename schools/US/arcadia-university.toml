@@ -32,3 +32,13 @@ who = "Arcadia faculty and students"
 source = "https://www.arcadia.edu/library/library-support-teaching-learning-and-research/ebooks-streaming-media-and-more"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Printing"
+category = "printing"
+summary = "On-campus free printing amenity for Arcadia University students."
+who = "Arcadia University students"
+limits = "Not supported from Chromebooks."
+source = "https://www.arcadia.edu/life-arcadia/campus-life-resources/information-technology/student-it-information/computer-recommendations/"
+checked = 2026-12-31
+found_by = "script"

@@ -1,15 +1,19 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Ocean County College
 
-**4 offers** · [School website](https://www.ocean.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/ocean-county-college.toml)
+**5 offers** · [School website](https://www.ocean.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/ocean-county-college.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 1
+## Software and subscriptions · 2
 
-[Microsoft 365](https://www.ocean.edu/programs-courses/welcome-to-e-learning-and-learning-enterprises/student-resources/)
+[Microsoft 365](https://www.ocean.edu/programs-courses/welcome-to-e-learning-and-learning-enterprises/student-resources/), [New York Times](https://www.ocean.edu/student-resources/library/databases-listed-by-subject/)
 
 Details for each one are under its field below.
+
+## Writing, languages, journalism and humanities · 1
+
+- **[New York Times](https://www.ocean.edu/student-resources/library/databases-listed-by-subject/)**: Free digital access to The New York Times via New York Times InEducation. Go to the library databases page and click register under New York Times InEducation. *For: OCC students and library users.* Checked 2026-12-31 ✅ 🤖
 
 ## Papers, notes and storage · 1
 

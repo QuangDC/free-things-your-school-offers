@@ -1,18 +1,19 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Mississippi State University
 
-**6 offers** · [School website](https://www.msstate.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/mississippi-state-university.toml)
+**7 offers** · [School website](https://www.msstate.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/mississippi-state-university.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 2
+## Software and subscriptions · 3
 
-[Autodesk, Camtasia and Microsoft Office](https://catalog.msstate.edu/graduate/student-life/information-technology/), [LinkedIn Learning](https://www.linkedinlearning.msstate.edu/)
+[Adobe Express](https://servicedesk.its.msstate.edu/TDClient/45/Portal/KB/Article/1210/List-of-ITS-provided-software), [Autodesk, Camtasia and Microsoft Office](https://catalog.msstate.edu/graduate/student-life/information-technology/), [LinkedIn Learning](https://www.linkedinlearning.msstate.edu/)
 
 Details for each one are under its field below.
 
-## Design, art, film and media · 1
+## Design, art, film and media · 2
 
+- **[Adobe Express](https://servicedesk.its.msstate.edu/TDClient/45/Portal/KB/Article/1210/List-of-ITS-provided-software)**: Content creation app for social posts, images, videos, and flyers. Free for students only. Access through MSU ITS-provided software / adobe.msstate.edu. *For: Mississippi State University students (faculty and staff must purchase).* Checked 2026-12-31 ✅ 🤖
 - **[Autodesk, Camtasia and Microsoft Office](https://catalog.msstate.edu/graduate/student-life/information-technology/)**: Install design, screen-recording and office software on your own computer. For personally owned desktops and laptops. Get the software through the ITS website. *For: Students, faculty and staff.* Also for: Engineering and architecture, Papers, notes and storage. Checked 2026-12-30 ✅
 
 ## Business, economics and marketing · 1

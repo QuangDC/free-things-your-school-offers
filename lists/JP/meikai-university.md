@@ -1,9 +1,13 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Meikai University
 
-**1 offer** · [School website](http://www.meikai.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/meikai-university.toml)
+**2 offers** · [School website](http://www.meikai.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/meikai-university.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
+
+## Writing, languages, journalism and humanities · 1
+
+- **[National Museum of Nature and Science (国立科学博物館大学パートナーシップ)](https://www.meikai.ac.jp/campuslife/partnership/)**: Free admission to the National Museum of Nature and Science permanent exhibit, Nature Study Park, and Tsukuba Botanical Garden. Started academic year 2026. Special exhibitions are discounted (630 yen off), not free. Show your student ID at the ticket window. *For: Meikai University students (incl. graduate, research, special course, and auditing students).* Also for: Museums, films, sport and fun. Checked 2026-12-31 ✅ 🤖
 
 ## Health, counselling and gym · 1
 

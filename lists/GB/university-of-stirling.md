@@ -1,13 +1,13 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # University of Stirling
 
-**4 offers** · [School website](https://www.stir.ac.uk) · [All schools in United Kingdom](../GB.md) · [Edit this school](../../schools/GB/university-of-stirling.toml)
+**5 offers** · [School website](https://www.stir.ac.uk) · [All schools in United Kingdom](../GB.md) · [Edit this school](../../schools/GB/university-of-stirling.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 2
+## Software and subscriptions · 3
 
-[LinkedIn Learning](https://www.stir.ac.uk/about/professional-services/information-services-and-library/current-students-and-staff/it-support-and-resources/linkedin-learning/), [Microsoft 365](https://www.stir.ac.uk/about/professional-services/information-services-and-library/current-students-and-staff/information-services-a-z/)
+[LinkedIn Learning](https://www.stir.ac.uk/about/professional-services/information-services-and-library/current-students-and-staff/it-support-and-resources/linkedin-learning/), [Microsoft 365](https://www.stir.ac.uk/about/professional-services/information-services-and-library/current-students-and-staff/information-services-a-z/), [MindGenius](https://www.stir.ac.uk/student-life/support-wellbeing/student-support-services/accessibility-and-inclusion/assistive-technology/)
 
 Details for each one are under its field below.
 
@@ -26,3 +26,7 @@ Details for each one are under its field below.
 ## Health, counselling and gym · 1
 
 - **[Period products](https://www.stir.ac.uk/student-life/support-wellbeing/student-support-services/period-products/)**: Pads and tampons on campus. Free posting only if you live over four miles from campus within the UK. Pick up around campus or order online from the Students' Union shop. *For: Students.* Checked 2026-12-30 ✅ 🤖
+
+## Everything else · 1
+
+- **[MindGenius](https://www.stir.ac.uk/student-life/support-wellbeing/student-support-services/accessibility-and-inclusion/assistive-technology/)**: Mind mapping software for brainstorming, structuring essays and presentations, and managing tasks. Download via the MindGenius website using the University of Stirling subscription, or use on campus PCs. *For: All University of Stirling students.* Checked 2026-12-31 ✅ 🤖

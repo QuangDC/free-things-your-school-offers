@@ -11,3 +11,14 @@ how = "Register for college housing"
 source = "https://majancollege.edu.om/ar/students-ar/student-support-ar/student-services-and-guidance-department-ar"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "College clinic (علاج مجاني)"
+category = "health"
+summary = "Free medical treatment for common illnesses at the Majan University College clinic."
+who = "Majan University College students"
+how = "Visit the college clinic on campus."
+limits = "Common illnesses only. International students are still required to have health insurance."
+source = "https://majancollege.edu.om/ar/students-ar/international-students-ar"
+checked = 2026-12-31
+found_by = "script"

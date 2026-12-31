@@ -21,3 +21,14 @@ who = "Students and staff."
 source = "https://www.milescc.edu/Counseling/Counseling.aspx"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Campus gym"
+category = "health"
+summary = "Free access to the Centra Fitness Facility, all-weather track, and group fitness classes."
+who = "Full-time students"
+how = "Access through Miles Community College Student Life / Centra Fitness Facility."
+limits = "Full-time students only."
+source = "https://www.milescc.edu/MCCStudents/StudentLife.aspx"
+checked = 2026-12-31
+found_by = "script"

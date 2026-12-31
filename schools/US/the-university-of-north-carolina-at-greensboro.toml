@@ -42,3 +42,44 @@ who = "UNCG students, faculty and staff"
 source = "https://learningtech.uncg.edu/resources/instructional-resources/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Togetherall"
+category = "health"
+summary = "Anonymous 24/7 online peer mental health support community monitored by trained clinicians."
+who = "UNC Greensboro students"
+how = "Sign up on Togetherall with your UNCG student email address and verify via email."
+source = "https://shs.uncg.edu/student-health-services/mental-health-well-being/counseling-psychological-services/counseling-services/mental-health-resources-referrals/togetherall/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "WellTrack"
+category = "health"
+summary = "Online self-directed therapy and self-help tool for managing depression and anxiety."
+who = "All enrolled UNC Greensboro students"
+how = "Access through UNCG Student Health Services mental health resources."
+source = "https://shs.uncg.edu/student-health-services/mental-health-well-being/counseling-psychological-services/alcohol-other-drugs-and-behavior-health-support/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Let's Talk counselling"
+category = "health"
+summary = "Drop-in informal, private consultations with a CAPS counsellor (20–25 minutes)."
+who = "UNC Greensboro students"
+how = "Drop in during Let's Talk hours; no appointment necessary."
+limits = "First-come, first-served; 20–25 minutes; informal and not a substitute for ongoing counselling."
+source = "https://shs.uncg.edu/student-health-services/mental-health-well-being/counseling-psychological-services/counseling-services/5918-2/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Naloxone (Narcan)"
+category = "health"
+summary = "Free naloxone (Narcan) opioid overdose reversal medication for students."
+who = "UNC Greensboro students"
+how = "Use the Narcan Access Map linked from UNCG Student Health Services."
+source = "https://shs.uncg.edu/student-health-services/mental-health-well-being/counseling-psychological-services/alcohol-other-drugs-and-behavior-health-support/opioid-overdose-response/"
+checked = 2026-12-31
+found_by = "script"

@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # St. Joseph's College (ME)
 
-**2 offers** · [School website](https://www.sjcme.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/st-joseph-s-college-me.toml)
+**4 offers** · [School website](https://www.sjcme.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/st-joseph-s-college-me.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -18,3 +18,11 @@ Details for each one are under its field below.
 ## Help with classes · 1
 
 - **[NetTutor](https://www.sjcme.edu/academics/oncampus/student-resources/academic-center/)**: Live online tutoring. *For: Students.* Checked 2026-12-30 ✅ 🤖
+
+## Books and library · 1
+
+- **[Interlibrary loan](https://www.sjcme.edu/academics/library/interlibrary-loan/)**: Borrow books or articles from other libraries for on-campus and online students. Most materials are free; occasional lending-library charges require your approval first. Request through Wellehan Library; contact ill@sjcme.edu or 207-893-7725 for renewals. *For: Currently enrolled on-campus and online students, faculty, and staff.* Checked 2026-12-31 ❔ 🤖
+
+## Health, counselling and gym · 1
+
+- **[Counselling](https://www.sjcme.edu/life-at-sjc/health-wellness/counseling-center/)**: Confidential individual psychotherapy and counseling with a psychologist or social worker. Contact the Counseling Center; alternate accessible arrangements available on request. *For: Students currently enrolled in courses.* Checked 2026-12-31 ❔ 🤖

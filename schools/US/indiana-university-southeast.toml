@@ -22,3 +22,23 @@ limits = "Meant for those in need"
 source = "https://southeast.iu.edu/personal-counseling/supportive-services.html"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Full Microsoft 365 suite including Teams, Exchange, Word, Excel, OneNote, Forms, and OneDrive cloud storage."
+who = "IU faculty, staff, and students"
+how = "Access Microsoft 365 through IU's UITS portal or One.IU.edu."
+source = "https://uits.iu.edu/initiatives/microsoft-365/index.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Adobe Creative Cloud"
+category = "software"
+summary = "IU-licensed Adobe Creative Cloud software available to download via IUware or stream via IUanyWare."
+who = "IU students"
+how = "Download through IUware or stream through IUanyWare."
+source = "https://uits.iu.edu/getting-started/student-guide/index.html"
+checked = 2026-12-31
+found_by = "script"

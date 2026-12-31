@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Italy
 
-**67 offers · 39 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**69 offers · 39 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
@@ -24,7 +24,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[Link Campus University](IT/link-campus-university.md)** · 1 offer, 1 software and subscriptions
 - **[Luiss Guido Carli University](IT/luiss-guido-carli-university.md)** · 3 offers, 2 software and subscriptions
 - **[Polimoda](IT/polimoda.md)** · 2 offers
-- **[Politecnico di Bari](IT/politecnico-di-bari.md)** · 3 offers
+- **[Politecnico di Bari](IT/politecnico-di-bari.md)** · 4 offers
 - **[Politecnico di Milano](IT/politecnico-di-milano.md)** · 1 offer
 - **[Pontifical University of Saint Thomas Aquinas](IT/pontifical-university-of-saint-thomas-aquinas.md)** · 1 offer
 - **[Roma Tre University](IT/roma-tre-university.md)** · 1 offer
@@ -38,7 +38,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[University of Cassino](IT/university-of-cassino.md)** · 1 offer
 - **[University of Catania](IT/university-of-catania.md)** · 3 offers
 - **[University of Italian Studies for Foreigners of Siena](IT/university-of-italian-studies-for-foreigners-of-siena.md)** · 1 offer
-- **[University of Palermo](IT/university-of-palermo.md)** · 1 offer
+- **[University of Palermo](IT/university-of-palermo.md)** · 2 offers
 - **[University of Perugia](IT/university-of-perugia.md)** · 2 offers
 - **[University of Salerno](IT/university-of-salerno.md)** · 3 offers, 3 software and subscriptions
 - **[University of Urbino](IT/university-of-urbino.md)** · 2 offers, 1 software and subscriptions

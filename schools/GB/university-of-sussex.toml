@@ -41,3 +41,24 @@ limits = "Students only; for use at home."
 source = "https://www.sussex.ac.uk/its/services/software"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "LinkedIn Learning"
+category = "learning"
+summary = "Free account with access to over 16,000 online courses to develop IT, study, and career skills."
+who = "University of Sussex students"
+how = "Activate your LinkedIn Learning account through the IT Services student page."
+source = "https://www.sussex.ac.uk/its/student"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "OneDrive (1TB)"
+category = "storage"
+summary = "1 TB of free online cloud storage for university work through OneDrive."
+who = "Current University of Sussex students (also staff)"
+how = "Sign in to Office 365 / OneDrive with your @sussex.ac.uk username and password."
+limits = "1 TB storage."
+source = "https://www.sussex.ac.uk/its/student"
+checked = 2026-12-31
+found_by = "script"

@@ -22,3 +22,13 @@ limits = "Short-term counseling."
 source = "https://www.sunydutchess.edu/around-campus/student-services/health-wellbeing/counseling/index.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Campus gym"
+category = "health"
+summary = "Free access to the Fitness Center in Falcon Hall."
+who = "DCC students"
+how = "Show your DCC ID at the Fitness Center in Falcon Hall."
+source = "https://www.sunydutchess.edu/around-campus/student-services/health-wellbeing/wellness/index.html"
+checked = 2026-12-31
+found_by = "script"

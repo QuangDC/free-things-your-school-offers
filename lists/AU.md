@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Australia
 
-**307 offers · 42 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**309 offers · 42 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
@@ -16,7 +16,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[Christian Heritage College, Brisbane, Australia](AU/christian-heritage-college-brisbane-australia.md)** · 3 offers
 - **[Crossway College](AU/crossway-college.md)** · 1 offer
 - **[Curtin University](AU/curtin-university.md)** · 9 offers, 7 software and subscriptions
-- **[Federation University Australia](AU/federation-university-australia.md)** · 5 offers, 2 software and subscriptions
+- **[Federation University Australia](AU/federation-university-australia.md)** · 6 offers, 2 software and subscriptions
 - **[Flinders University](AU/flinders-university.md)** · 7 offers, 1 software and subscriptions
 - **[Gordon TAFE](AU/gordon-tafe.md)** · 4 offers, 2 software and subscriptions
 - **[Holmesglen Institute](AU/holmesglen-institute.md)** · 3 offers, 1 software and subscriptions
@@ -36,7 +36,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[University of Canberra](AU/university-of-canberra.md)** · 6 offers, 2 software and subscriptions
 - **[University of Melbourne](AU/university-of-melbourne.md)** · 4 offers, 2 software and subscriptions
 - **[University of Queensland](AU/university-of-queensland.md)** · 10 offers, 5 software and subscriptions
-- **[University of Southern Queensland](AU/university-of-southern-queensland.md)** · 8 offers, 6 software and subscriptions
+- **[University of Southern Queensland](AU/university-of-southern-queensland.md)** · 9 offers, 6 software and subscriptions
 - **[University of Sydney](AU/university-of-sydney.md)** · 10 offers, 6 software and subscriptions
 - **[University of Tasmania](AU/university-of-tasmania.md)** · 3 offers
 - **[University of Technology Sydney](AU/university-of-technology-sydney.md)** · 41 offers, 37 software and subscriptions

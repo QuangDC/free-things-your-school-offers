@@ -3,7 +3,7 @@
 
 **Good for:** Statistics, modelling, maps, chemistry drawings, thesis data.
 
-497 offers · 272 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+503 offers · 276 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -20,7 +20,7 @@
 - [PopSQL Premium](https://education.github.com/pack): Write and share database queries.
 - [Appfigures](https://education.github.com/pack): Statistics about apps in the app stores.
 
-## United States · 161 schools
+## United States · 163 schools
 
 - **American River College**: [Calculator and Chromebook loans](https://arc.losrios.edu/student-resources/library/about-the-library/computers-printing-scanning-and-wifi) 🤖
 - **Anne Arundel Community College**: [SASP textbook and calculator loans](https://www.aacc.edu/resources/student-success/) 🤖
@@ -94,6 +94,7 @@
 - **Montgomery County Community College**: [Calculator and headphone loans](https://library.mc3.edu/about/borrowing) 🤖
 - **Mountwest Community and Technical College**: [Free calculators and school supplies](https://www.mctc.edu/student-services/student-support/) 🤖
 - **North Carolina Agricultural and Technical State University**: [Creative and engineering software by remote access](https://www.ncat.edu/library/computing.php)
+- **North Carolina Central University**: [Mathematica](https://myeol.nccu.edu/node/9111) 🤖
 - **Northern Arizona University**: [MATLAB](https://in.nau.edu/its/software/) 🤖
 - **Northern Michigan University**: [MATLAB](https://it.nmu.edu/downloads) 🤖
 - **Northern Virginia Community College**: [Maple](https://www.nvcc.edu/student-resources/technology/computer-labs.html) 🤖
@@ -162,9 +163,10 @@
 - **University of Pennsylvania**: [Penn Software Licensing (MATLAB, SPSS, Qualtrics)](https://www.med.upenn.edu/bgs/research-resources-and-policies.html) 🤖
 - **University of Pikeville**: [Calculator loans for ACE students](https://www.upike.edu/undergraduate/student-success/ace-program/) 🤖
 - **University of Pittsburgh at Bradford**: [Qualtrics](https://teaching.pitt.edu/educational-software-consulting/how-to-resources/) 🤖
-- **University of Rochester**: [ArcGIS](https://tech.rochester.edu/software/arcgis/) 🤖
+- **University of Rochester**: [ArcGIS](https://tech.rochester.edu/software/arcgis/) 🤖, [MATLAB](https://tech.rochester.edu/software/matlab/) 🤖, [SPSS](https://tech.rochester.edu/software/spss-amos/) 🤖
 - **University of Southern California**: [JMP Pro](https://software.usc.edu/free-to-campus/) 🤖, [SAS](https://software.usc.edu/free-to-campus/) 🤖, [Mathematica](https://software.usc.edu/free-to-campus/) 🤖, [MATLAB](https://software.usc.edu/free-to-campus/) 🤖, [Qualtrics](https://software.usc.edu/free-to-campus/) 🤖
 - **University of Tampa**: [Calculator, media and podcast equipment loans](https://utopia.ut.edu/about/checkout) 🤖
+- **University of Tennessee at Chattanooga**: [ChemDraw Prime](https://www.utc.edu/arts-and-sciences/departments-and-programs/chemistry/software) 🤖
 - **University of Vermont**: [Qualtrics](https://www.uvm.edu/it/recommended-software) 🤖
 - **University of Wisconsin - Green Bay**: [MATLAB for personal computers](https://www.uwgb.edu/it/student-resources/discounts/) 🤖, [SPSS Statistics](https://www.uwgb.edu/it/student-resources/discounts/) 🤖
 - **University of Wisconsin-Madison**: [Specialized software in InfoLabs](https://it.wisc.edu/user-services/departmental-support/free-access-to-computers-printing-equipment-on-campus-infolabs-explained/)
@@ -199,7 +201,7 @@
 - **UNSW Sydney**: [ChemDraw](https://www.unsw.edu.au/myit/services/software-applications/software-study), [LabVIEW](https://www.unsw.edu.au/myit/services/software-applications/software-study) 🤖, [ArcGIS Pro](https://www.unsw.edu.au/myit/services/software-applications/software-study) 🤖
 - **Victoria University**: [MATLAB and Simulink](https://www.vu.edu.au/about-vu/facilities-services-retail/services-retail/it-services/download-apps-software)
 
-## United Kingdom · 20 schools
+## United Kingdom · 21 schools
 
 - **Edinburgh Napier University**: [NVivo](https://my.napier.ac.uk/it-support/how-do-i/software) 🤖
 - **Goldsmiths, University of London**: [NVivo](https://www.gold.ac.uk/it/apps/) 🤖, [SPSS Statistics](https://www.gold.ac.uk/it/apps/) 🤖, [MATLAB](https://www.gold.ac.uk/it/apps/) 🤖
@@ -211,6 +213,7 @@
 - **Roehampton University of Surrey**: [SPSS statistics software](https://libraryfaqs.roehampton.ac.uk/faq/229568)
 - **Scotland's Rural College (SRUC)**: [ArcGIS](https://www.sruc.ac.uk/study-with-us/student-life/student-support/it-support/) 🤖
 - **Swansea University**: [SPSS Statistics](https://hwb.swansea.ac.uk/it-services/software-enquiry/) 🤖, [SPSS Amos](https://hwb.swansea.ac.uk/it-services/software-enquiry/) 🤖, [NVivo](https://hwb.swansea.ac.uk/it-services/software-enquiry/) 🤖, [Mathematica](https://hwb.swansea.ac.uk/it-services/software-enquiry/) 🤖, [MATLAB](https://hwb.swansea.ac.uk/it-services/software-enquiry/) 🤖
+- **University of Aberdeen**: [SPSS Statistics](https://www.abdn.ac.uk/it/student/pcs/software-download-service/) 🤖
 - **University of Bath**: [SPSS Statistics](https://www.bath.ac.uk/guides/getting-it-software) 🤖
 - **University of Bristol**: [MATLAB](https://www.bristol.ac.uk/cmm/software/realcom/) 🤖, [NVivo qualitative analysis](http://www.bristol.ac.uk/doctoral-college/ppd/working-with-data/)
 - **University of Cambridge**: [MATLAB, ArcGIS and JMP licences](https://www.it.cam.ac.uk/software-and-services/get-software)
@@ -270,7 +273,7 @@
 - **Aalto University**: [MATLAB](https://www.aalto.fi/en/services/free-software-for-home-computers) 🤖
 - **South Eastern Finland University of Applied Sciences**: [IBM SPSS](https://www.xamk.fi/koulutus/opiskelijalle/uusi-opiskelija/oman-tietokoneen-laitesuositus/) 🤖
 
-## Germany · 20 schools
+## Germany · 21 schools
 
 - **Catholic University of Eichstätt-Ingolstadt**: [IBM SPSS Statistics](https://www.ku.de/rechenzentrum/it-services/hard-und-software/software) 🤖
 - **Duale Hochschule Baden-Württemberg Heidenheim**: [MATLAB](https://www.heidenheim.dhbw.de/service-einrichtungen/it-service-center) 🤖
@@ -287,6 +290,7 @@
 - **RPTU Kaiserslautern-Landau**: [MATLAB](https://rz.rptu.de/dienstleistungen/software-lizenzen/matlab) 🤖, [SPSS](https://rz.rptu.de/en/dienstleistungen/software-lizenzen/spss) 🤖
 - **Technische Hochschule Mittelhessen**: [SPSS](https://www.thm.de/its/it-lizenzmanagement/softwareangebot/ibm-spss.html) 🤖
 - **Technische Hochschule Ulm**: [LabVIEW](https://www.thu.de/en/studies/at-university/it-services) 🤖, [MATLAB](https://www.thu.de/en/studies/at-university/it-services) 🤖
+- **Technische Universität Berlin**: [MATLAB](https://www.tu.berlin/en/campusmanagement/about/legal-provisions/framework-contracts-software-licensing-conditions/mathworks-campus-license) 🤖
 - **Universität des Saarlandes**: [IBM SPSS Statistics](https://www.uni-saarland.de/lehrstuhl/popp/service-software/software-zur-datenauswertung.html) 🤖
 - **Universität Köln**: [ChemOffice](https://itcc.uni-koeln.de/services/accounts-kommunikation/accounts/studierenden-account/ueberblick-angebote) 🤖
 - **Universität Rostock**: [MATLAB](https://www.itmz.uni-rostock.de/anwendungen/software/rahmenvertraege/matlab-/-simulink/) 🤖, [SPSS](https://www.itmz.uni-rostock.de/anwendungen/software/rahmenvertraege/spss/) 🤖

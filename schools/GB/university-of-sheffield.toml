@@ -30,3 +30,13 @@ who = "Students studying at the University of Sheffield"
 source = "https://sheffield.ac.uk/it-services/prospective-students"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Photo and video equipment hire"
+category = "hardware"
+summary = "Creative Media Service providing free photo, video, and equipment hire plus support and access to media booths, edit suites, and a TV studio."
+who = "Students and staff"
+how = "Use the University of Sheffield Creative Media Service."
+source = "https://sheffield.ac.uk/it-services/about/who-we-are-and-what-we-do"
+checked = 2026-12-31
+found_by = "script"

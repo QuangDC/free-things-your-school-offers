@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Federation University Australia
 
-**5 offers** · [School website](https://www.federation.edu.au/) · [All schools in Australia](../AU.md) · [Edit this school](../../schools/AU/federation-university-australia.toml)
+**6 offers** · [School website](https://www.federation.edu.au/) · [All schools in Australia](../AU.md) · [Edit this school](../../schools/AU/federation-university-australia.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -14,6 +14,10 @@ Details for each one are under its field below.
 ## Papers, notes and storage · 1
 
 - **[Microsoft 365](https://www.federation.edu.au/students/study-skills/study-resources/online-learning/)**: Free Microsoft Office 365 apps, including Word, Excel, PowerPoint and Outlook, for enrolled students. Activate your student account, then download Office for Mac or Windows. *For: Enrolled students with an active student account.* Checked 2026-12-30 ✅
+
+## Help with classes · 1
+
+- **[Oracle MyLearn](https://www.federation.edu.au/students/student-essentials/your-course-resources/information-technology-resources/)**: Free online training, digital badges, and Oracle certification exam preparation via Oracle MyLearn. IT students only. Access through Federation University's Information Technology resources page. *For: Federation University IT students.* Checked 2026-12-31 ✅ 🤖
 
 ## Food · 1
 

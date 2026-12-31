@@ -11,3 +11,14 @@ how = "Contact a counselor at the Calmar or Peosta campus, in person or by phone
 source = "https://www.nicc.edu/counseling/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "PC repair clinic"
+category = "hardware"
+summary = "Student-run PC Clinic troubleshooting hardware/software issues, virus removal, maintenance, and upgrades."
+who = "NICC students"
+how = "Bring your PC to the NICC PC Clinic on Peosta or Calmar campus."
+limits = "Offered every spring semester."
+source = "https://www.nicc.edu/academic-support/campus-technology/"
+checked = 2026-12-31
+found_by = "script"

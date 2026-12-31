@@ -22,3 +22,14 @@ limits = "One-on-one tutoring is free for 3 hours for first-year students only; 
 source = "https://www.cmu.ca/student-life/services/advising"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "First-year dorm housing"
+category = "other"
+summary = "Free double-occupancy dormitory housing in Poettcker Hall for first-year undergraduate students' first two semesters."
+who = "First-year undergrad CMU students aged 21 or younger (domestic or international; no after-degree)"
+how = "Apply through CMU housing (Fall 2027 applications open March 1, 2027)."
+limits = "Must take 12 credit hours/semester and participate in the full-board meal plan; space is limited."
+source = "https://www.cmu.ca/student-life/residence-life/free-dorm"
+checked = 2026-12-31
+found_by = "script"

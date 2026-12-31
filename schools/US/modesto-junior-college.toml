@@ -65,3 +65,54 @@ limits = "Only for currently enrolled students."
 source = "https://www.mjc.edu/asc/alternatemedia.html"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "The New York Times"
+category = "news"
+summary = "Free digital subscription to The New York Times through MJC Library."
+who = "MJC students (also staff and faculty)"
+how = "Create your NYTimes account via the MJC Library Free Digital Subscriptions guide."
+source = "https://libguides.mjc.edu/newspapersfree"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "The Wall Street Journal"
+category = "news"
+summary = "Free digital subscription to The Wall Street Journal through MJC Library."
+who = "MJC students (also staff and faculty)"
+how = "Sign up via the MJC Library Free Digital Subscriptions guide."
+source = "https://libguides.mjc.edu/newspapersfree"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "The Atlantic"
+category = "news"
+summary = "Free digital subscription to The Atlantic through MJC Library."
+who = "MJC students (also staff and faculty)"
+how = "Sign up via the MJC Library Free Digital Subscriptions guide."
+source = "https://libguides.mjc.edu/newspapersfree"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "The Modesto Bee"
+category = "news"
+summary = "Free digital access to the daily Modesto Bee and its print-replica digital edition."
+who = "MJC students (also staff and faculty)"
+how = "Log in with your student email/Canvas credentials from off campus via the MJC Library guide."
+limits = "Print-replica edition is Sunday, Wednesday, and Friday only."
+source = "https://libguides.mjc.edu/newspapersfree"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Lunch on Wednesdays (FLOW)"
+category = "food"
+summary = "Weekly free lunch plan loaded onto your Mobile Student ID in partnership with MJC Pirates Pantry."
+who = "Modesto Junior College students"
+how = "Access via the Free Lunch on Wednesdays (FLOW) link and your Mobile Student ID (TouchNet 360u app)."
+source = "https://www.mjc.edu/campuslife/index.html"
+checked = 2026-12-31
+found_by = "script"

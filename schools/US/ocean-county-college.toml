@@ -43,3 +43,13 @@ how = "Sign in to Ocean Connect with your OCC email address and open OneDrive to
 source = "https://www.ocean.edu/programs-courses/welcome-to-e-learning-and-learning-enterprises/student-resources/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "New York Times"
+category = "news"
+summary = "Free digital access to The New York Times via New York Times InEducation."
+who = "OCC students and library users"
+how = "Go to the library databases page and click register under New York Times InEducation."
+source = "https://www.ocean.edu/student-resources/library/databases-listed-by-subject/"
+checked = 2026-12-31
+found_by = "script"

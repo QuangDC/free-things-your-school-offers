@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Community College Rhode Island
 
-**5 offers** · [School website](https://www.ccri.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/community-college-rhode-island.toml)
+**6 offers** · [School website](https://www.ccri.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/community-college-rhode-island.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -26,6 +26,10 @@ Details for each one are under its field below.
 ## Help with classes · 1
 
 - **[Tutoring](https://www.ccri.edu/tutoring/)**: Tutoring outside class to help with your courses. Visit a Tutoring Center or schedule an appointment; Brainfuse is under Tools in Blackboard. *For: Students.* Checked 2026-12-30 ✅ 🤖
+
+## Printing · 1
+
+- **[Printing ($50/semester)](https://www.ccri.edu/it/services/printing/printing_allowance.html)**: Free print allowance each semester on CCRI student multi-function printers. $50 per semester; unused balance resets each semester and is non-refundable. Print at any student MFD; add funds via TouchNet on your KnightCard+ if you exceed $50. *For: CCRI students.* Checked 2026-12-31 ✅ 🤖
 
 ## Health, counselling and gym · 1
 

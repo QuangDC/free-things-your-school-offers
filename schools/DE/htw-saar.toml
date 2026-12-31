@@ -11,3 +11,57 @@ how = "Get the tickets using the htw saar-Card; details are on the linked cultur
 source = "https://www.htwsaar.de/studium-und-lehre/im-studium/organisation/htw-card"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "HERDT Publishing House e-books"
+category = "library"
+summary = "All-you-can-read access to e-books from HERDT Publishing House, downloadable as PDFs."
+who = "All htw saar students (also employees)"
+how = "Register once at herdt-campus.de from a campus computer or university network."
+limits = "IP-restricted login (campus computer or university network required to log in)."
+source = "https://www.htwsaar.de/english/welcome/software-and-literature-resources-for-university-employees"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Colourbox Educational"
+category = "other"
+summary = "Access to over 15 million stock images, illustrations, and videos."
+who = "htw saar students (also employees)"
+how = "Go to colorbox.com/education, enter the institutional code under 'Dein Ausbildungs-Code?', and submit."
+limits = "30 free downloads per month; for study and coursework only (no commercial use, private purposes, or public sharing)."
+source = "https://www.htwsaar.de/english/welcome/software-and-literature-resources-for-university-employees"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Think-cell"
+category = "software"
+summary = "Microsoft PowerPoint add-in for creating complex charts (waterfall, Mekko, Gantt) and managing agendas."
+who = "htw saar students (also employees)"
+how = "Download from think-cell.com/downloads with your htw saar email and request a license key from itteam-wiwi@htwsaar.de."
+source = "https://www.htwsaar.de/english/welcome/software-and-literature-resources-for-university-employees"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Kids' meals (KIKO-Karte)"
+category = "food"
+summary = "Free meal in Studentenwerk Mensa dining halls for children of enrolled students."
+who = "Children of enrolled htw saar students"
+how = "Apply for the KIKO-Karte each semester at the Familienbüro (Goebenstraße 40, Bldg 2, Room 2220) with enrollment certificate and child's birth certificate/ID."
+limits = "Requires a parent to buy/eat a meal in the Mensa that day. Not valid in cafeterias."
+source = "https://www.htwsaar.de/familiengerechte-hochschule/studieren-mit-familie-an-der-htw-saar-1/studienorganisation/kostenloses-kinder-essen-in-der-mensa"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office apps (Word, Excel, PowerPoint, OneNote, Outlook), OneDrive cloud storage, and Teams."
+who = "htw saar students"
+how = "Download through the htw saar Microsoft EES campus agreement."
+limits = "Up to 5 PCs/Macs, 5 smartphones, and 5 tablets simultaneously."
+source = "https://www.htwsaar.de/studium-und-lehre/service-und-beratung/rund-ums-studium/software-und-literatur-angebote/microsoft"
+checked = 2026-12-31
+found_by = "script"

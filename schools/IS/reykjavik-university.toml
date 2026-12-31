@@ -12,3 +12,14 @@ limits = "Master's: 5 free loans per semester, then the price list applies. Doct
 source = "https://bokasafn.ru.is/c.php?g=1048383"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Short-term individual consultations and group courses with licensed psychologists and supervised graduate trainees."
+who = "All enrolled students"
+how = "Register for advertised courses or book an appointment at The Student Counselling Centre."
+limits = "Short-term support only; does not offer long-term psychotherapy."
+source = "https://www.ru.is/en/namid/nemandinn/student-counselling-centre"
+checked = 2026-12-31
+found_by = "script"

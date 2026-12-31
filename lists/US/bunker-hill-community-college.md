@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Bunker Hill Community College
 
-**3 offers** · [School website](https://www.bhcc.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/bunker-hill-community-college.toml)
+**4 offers** · [School website](https://www.bhcc.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/bunker-hill-community-college.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -18,6 +18,10 @@ Details for each one are under its field below.
 ## Papers, notes and storage · 1
 
 - **[Microsoft 365](https://www.bhcc.edu/currentstudents/technologyresources/newstudents/)**: Word, Excel, PowerPoint, Outlook, OneDrive and Teams for school work. Use your BHCC account at www.office.com on a computer, tablet or phone. *For: BHCC students.* Checked 2026-12-31 ✅ 🤖
+
+## Printing · 1
+
+- **[Printing (20 pages/job)](https://www.bhcc.edu/currentstudents/technologyresources/campusprinting/)**: Free academic printing, scanning, and copying on campus multi-function printers. 20-page limit per print job. Print from any BHCC computer using your BHCC account; contact the IT Helpdesk (helpdesk@bhcc.edu) to print from a personal laptop. *For: BHCC students.* Checked 2026-12-31 ✅ 🤖
 
 ## Food · 1
 

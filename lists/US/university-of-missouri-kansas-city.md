@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # University of Missouri-Kansas City
 
-**7 offers** · [School website](https://www.umkc.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/university-of-missouri-kansas-city.toml)
+**8 offers** · [School website](https://www.umkc.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/university-of-missouri-kansas-city.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -32,3 +32,7 @@
 ## Legal, tax and money help · 1
 
 - **[Financial coaching](https://www.umkc.edu/students/)**: Free, private one-on-one financial coaching sessions from the Financial Wellness Center. Contact the Financial Wellness Center at UMKC. *For: UMKC students.* Checked 2026-12-31 ✅ 🤖
+
+## Museums, films, sport and fun · 1
+
+- **[Billiards and table tennis](https://www.umkc.edu/campus/student-union/)**: Free access to billiards tables and table tennis on Level 2 of the Student Union. During operating hours; ID held until equipment is returned. Show your UMKC ID card at the Welcome Desk to check out pool balls, cue sticks, and table tennis accessories. *For: UMKC students.* Checked 2026-12-31 ✅ 🤖

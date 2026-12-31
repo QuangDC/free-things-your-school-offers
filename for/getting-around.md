@@ -3,9 +3,9 @@
 
 **Good for:** Buses, trains, shuttles, bikes and safe rides home.
 
-451 offers · 434 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+458 offers · 440 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
-## United States · 300 schools
+## United States · 306 schools
 
 - **Adirondack Community College**: [Bus, shuttle or transit rides](https://www.sunyacc.edu/campus-life/commuting-and-parking) 🤖
 - **Alamo Colleges District**: [VIA U-PASS](https://www.alamo.edu/VIA)
@@ -114,6 +114,7 @@
 - **Iowa State University**: [CyRide bus access](https://www.registrar.iastate.edu/mandatory-fees)
 - **Irvine Valley College**: [Free OC Bus pass](https://www.ivc.edu/student-life/buspass/archive) 🤖
 - **Jacksonville State University**: [Jax Transit bus service](https://www.jsu.edu/transit/bus/index.html) 🤖
+- **James Sprunt Community College**: [Bus, shuttle or transit rides](https://jamessprunt.edu/student-services/transportation-services/) 🤖
 - **Kansas State University**: [Free on-campus bus rides](https://www.k-state.edu/isss/resources/transportation.html) 🤖
 - **Kent State University**: [PARTA bus rides](https://www.kent.edu/fosterstudents/other-resources)
 - **Kenyon College**: [Bus, shuttle or transit rides](https://www.kenyon.edu/offices-and-services/office-of-residential-life/moving/shuttle-information/) 🤖
@@ -164,11 +165,13 @@
 - **New York Institute of Technology**: [Bus, shuttle or transit rides](https://www.nyit.edu/student-life/long-island/commuting/) 🤖
 - **Normandale \|\| Normandale Community College**: [Bus, shuttle or transit rides](https://www.normandale.edu/current-students/get-involved/kopp-center.html) 🤖
 - **North Carolina Wesleyan University**: [Bus, shuttle or transit rides](https://ncwu.edu/campus-life/student-resources/transit/) 🤖
+- **North Dakota State College of Science**: [Campus safety escort service](https://ndscs.edu/current-students/family-counselors/frequently-asked-questions/) 🤖
 - **North Dakota State University**: [MATBUS U-Pass and evening on-demand bus](https://www.ndsu.edu/parking/matbus_transit)
 - **Northern Arizona University**: [Bus, shuttle or transit rides](https://nau.edu/flagstaff-campus/transportation/) 🤖
 - **Northern Essex Community College**: [Bus, shuttle or transit rides](https://necc.edu/contact-us/directions-maps/inter-campus-public-transportation/) 🤖
 - **Northern Illinois University**: [Elburn train station shuttle](https://www.niu.edu/about/maps/bus.shtml)
 - **Northwestern Michigan College**: [Bus, shuttle or transit rides](https://www.nmc.edu/about/maps/public-transportation.html) 🤖
+- **Northwestern University**: [Safe Ride](https://www.northwestern.edu/students/) 🤖
 - **Occidental College**: [Bus, shuttle or transit rides](https://www.oxy.edu/about-oxy/sustainability/sustainable-operations/transportation) 🤖
 - **Oglethorpe University**: [Bus, shuttle or transit rides](https://oglethorpe.edu/life/things-to-do/things-to-do-around-atlanta/transportation/) 🤖
 - **Orange Coast College**: [Bus, shuttle or transit rides](https://orangecoastcollege.edu/services-support/basic-needs/transportation-resources/index.html) 🤖
@@ -197,7 +200,7 @@
 - **Sacred Heart University**: [Bus, shuttle or transit rides](https://www.sacredheart.edu/about-shu/transportation-information/) 🤖
 - **Saddleback College**: [Bus, shuttle or transit rides](https://www.saddleback.edu/student-support/basic-needs-center) 🤖
 - **Saint Cloud State University**: [Bus, shuttle or transit rides](https://www.stcloudstate.edu/campuslife/getting-around-campus.aspx) 🤖
-- **Saint Edward's University**: [Bus, shuttle or transit rides](https://www.stedwards.edu/campus-life/student-support/campus-safety/parking-commute-options) 🤖
+- **Saint Edward's University**: [Bus, shuttle or transit rides](https://www.stedwards.edu/campus-life/student-support/campus-safety/parking-commute-options) 🤖, [Campus vehicle jump-starts](https://www.stedwards.edu/campus-life/student-support/campus-safety/university-police) 🤖
 - **Saint Francis University**: [Shopping shuttle bus](https://www.francis.edu/campus-life/student-success-services/Center-for-Student-Engagement/student-transportation) 🤖
 - **Saint Paul College**: [Bus, shuttle or transit rides](https://www.saintpaul.edu/putting-student-basic-needs-at-the-forefront-a-top-priority-at-spc/) 🤖
 - **San Juan College**: [Bus, shuttle or transit rides](https://www.sanjuancollege.edu/support/public-transportation/) 🤖
@@ -221,6 +224,7 @@
 - **State University of New York at Albany**: [CDTA bus rides](https://www.albany.edu/ualbany-connects-undergrads-to-government-and-tech-valley-careers) 🤖
 - **State University of New York at Oswego**: [Bus, shuttle or transit rides](https://ww1.oswego.edu/transportation) 🤖
 - **State University of New York at Plattsburgh**: [Bus, shuttle or transit rides](https://www.plattsburgh.edu/counselors/index.html) 🤖
+- **State University of New York College at Cortland**: [Campus shuttle bus](https://www2.cortland.edu/student-life/health-wellness/) 🤖
 - **State University of New York College at Potsdam**: [Bus, shuttle or transit rides](https://www.potsdam.edu/current/bear-shuttle) 🤖
 - **State University of New York College of Environmental Science and Forestry**: [Bus, shuttle or transit rides](https://www.esf.edu/graduate/life/transportation.php) 🤖
 - **Suffolk County Community College**: [Bus, shuttle or transit rides](https://www.sunysuffolk.edu/about-suffolk/campus-information/transportation.jsp) 🤖
@@ -253,6 +257,7 @@
 - **University of Colorado Boulder**: [Bus, shuttle or transit rides](https://www.colorado.edu/pts/transportation-options/bus-routes-schedules-and-passes) 🤖
 - **University of Colorado Colorado Springs**: [Bus, shuttle or transit rides](https://pts.uccs.edu/) 🤖
 - **University of Connecticut**: [U-Pass for buses and trains](https://transpo.uconn.edu/alternative-bus-service/)
+- **University of Delaware**: [Ride Safe Program](https://www.udel.edu/students/safety/) 🤖
 - **University of Hawaiʻi at Mānoa**: [U-Pass for city buses](https://manoa.hawaii.edu/commuter/u-pass-and-holo-card/)
 - **University of Idaho**: [Bus, shuttle or transit rides](https://www.uidaho.edu/parking/alternative-transportation) 🤖
 - **University of Kentucky**: [Free Lextran city buses](https://transportation.uky.edu/bus/freecitytransit)
@@ -275,6 +280,7 @@
 - **University of South Alabama**: [Shuttle buses (JagTran)](https://www.southalabama.edu/campuslife/) 🤖
 - **University of Southern California**: [Bus, shuttle or transit rides](https://transnet.usc.edu/) 🤖
 - **University of Southern Maine**: [Bus, shuttle or transit rides](https://usm.maine.edu/parking-transportation/husky-line/) 🤖
+- **University of Texas Medical Branch**: [Campus shuttle bus](https://www.utmb.edu/studentservices/students-with-disabilities) 🤖
 - **University of the Incarnate Word**: [Free VIA semester bus pass (limited)](https://www.uiw.edu/studentlife/via-u-pass-benefit.html) 🤖
 - **University of the Ozarks**: [Bus, shuttle or transit rides](https://ozarks.edu/life-at-ozarks/shuttle-services/) 🤖
 - **University of Vermont**: [Green Mountain Transit fare-free pass](https://www.uvm.edu/transportation/green-mountain-transit)

@@ -19,3 +19,34 @@ who = "Students."
 source = "https://www.rcm.ac.uk/library/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential short-term in-house counselling for personal or academic issues."
+who = "All RCM students"
+how = "Contact the RCM Student Services team to book an in-person or online appointment."
+limits = "Short-term support."
+source = "https://www.rcm.ac.uk/life/studentsupport/studentservices/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Meditation and yoga sessions"
+category = "health"
+summary = "Weekly meditation and yoga sessions to support student wellbeing."
+who = "All RCM students"
+how = "Contact the Student Services team for schedule and access details."
+source = "https://www.rcm.ac.uk/life/studentsupport/studentservices/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Togetherall"
+category = "health"
+summary = "24/7 online mental health service offering advice, resources, and peer support for depression, anxiety, and other concerns."
+who = "All RCM students"
+how = "Access through the Royal College of Music partnership with Togetherall."
+source = "https://www.rcm.ac.uk/life/studentsupport/healthwellbeing/"
+checked = 2026-12-31
+found_by = "script"

@@ -47,3 +47,25 @@ who = "SCTCC students and faculty"
 source = "https://sctcc.edu/technology-services"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "OneDrive"
+category = "storage"
+summary = "Microsoft cloud file storage accessible from any device with Office Online integration."
+who = "SCTCC students and employees"
+how = "Log into Office 365 with your StarID and password and select OneDrive."
+limits = "1 TB of storage space."
+source = "https://sctcc.edu/office365"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Athletic event admission"
+category = "culture"
+summary = "Free student admission to Cyclones home athletic games at the Whitney Center."
+who = "SCTCC students"
+how = "Show your Cyclone ID at home games at the Whitney Center."
+limits = "Home games at the Whitney Center."
+source = "https://sctcc.edu/student-stuff/campus-life"
+checked = 2026-12-31
+found_by = "script"

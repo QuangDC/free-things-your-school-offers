@@ -22,3 +22,14 @@ limits = "Open during library hours."
 source = "https://www.onu.edu/student-life/polar-career-center"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Interlibrary loan"
+category = "library"
+summary = "Borrow books and journal articles not available at Heterick Memorial Library or OhioLINK/SearchOhio."
+who = "Ohio Northern University faculty, staff, and students"
+how = "Submit a request through Heterick Memorial Library Interlibrary Loan."
+limits = "Community users must use their local public library."
+source = "https://library.onu.edu/ill"
+checked = 2026-12-31
+found_by = "script"

@@ -32,3 +32,23 @@ how = "Ask at the Help Center in Memorial Library."
 source = "https://www2.cortland.edu/library/resources/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential, accredited counselling for personal, social, and educational stress through the Counseling Center."
+who = "SUNY Cortland students"
+how = "Contact the SUNY Cortland Counseling Center."
+source = "https://www2.cortland.edu/student-life/health-wellness/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Campus shuttle bus"
+category = "transport"
+summary = "Free on-campus and downtown bus shuttle service."
+who = "SUNY Cortland community (students)"
+how = "Board the on-campus or downtown shuttle buses."
+source = "https://www2.cortland.edu/student-life/health-wellness/"
+checked = 2026-12-31
+found_by = "script"

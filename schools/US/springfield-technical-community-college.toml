@@ -30,3 +30,13 @@ who = "Students."
 source = "https://www.stcc.edu/explore/online-learning/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "YWCA campus advocate"
+category = "health"
+summary = "Free and confidential advocacy, counseling, safety planning, crisis response, and resource referrals."
+who = "STCC students"
+how = "Call or text the STCC-YWCA Campus Advocate at 413-319-2368."
+source = "https://www.stcc.edu/campus-life/safety/domestic-violence/"
+checked = 2026-12-31
+found_by = "script"

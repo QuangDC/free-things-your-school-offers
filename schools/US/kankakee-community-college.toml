@@ -12,3 +12,14 @@ limits = "Most core courses; not guaranteed for every subject."
 source = "https://www.kcc.edu/library/tutoring/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Interlibrary loan"
+category = "library"
+summary = "Borrow books or get articles unavailable at KCC or I-Share libraries from other libraries."
+who = "Current KCC students, faculty, and staff"
+how = "Request via WorldCat/Primo or email bcastillo@kcc.edu with item details and your KCC ID barcode."
+limits = "Max 5 item and 5 article requests at a time; takes 4-10 days. Strives for free; fees may apply for rare items."
+source = "https://www.kcc.edu/library/policies/"
+checked = 2026-12-31
+found_by = "script"

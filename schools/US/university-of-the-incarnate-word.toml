@@ -23,3 +23,23 @@ limits = "Covers undergraduate courses at the Broadway campus only; graduate cou
 source = "https://my.uiw.edu/wlc/frequently-asked-questions.html"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "McNay Museum admission"
+category = "culture"
+summary = "Free admission to the McNay Museum (6000 N New Braunfels Ave, San Antonio)."
+who = "UIW students, faculty, and staff"
+how = "Present your UIW ID at the McNay Museum."
+source = "https://www.uiw.edu/studentlife/student-discounts.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Witte Museum admission"
+category = "culture"
+summary = "Free admission to the Witte Museum (3801 Broadway, San Antonio)."
+who = "UIW students, faculty, and staff with valid ID"
+how = "Present your valid UIW ID at the Witte Museum."
+source = "https://www.uiw.edu/studentlife/student-discounts.html"
+checked = 2026-12-31
+found_by = "script"

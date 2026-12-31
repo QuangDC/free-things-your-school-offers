@@ -11,3 +11,13 @@ limits = "Page describes it as open in the lead-up to Christmas; food bank stock
 source = "https://runshaw.ac.uk/runshaws-food-bank-spreading-kindness-this-christmas/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Wisdom wellbeing helpline"
+category = "health"
+summary = "Free wellbeing helpline and app offering advice, webinars, podcasts, and mini health checks."
+who = "Runshaw College students"
+how = "Download the Wisdom app using code MHA284566, or call 0800 028 3766."
+source = "https://runshaw.ac.uk/life-at-runshaw/safeguarding-wellbeing/runshaw-student-access-programme/"
+checked = 2026-12-31
+found_by = "script"

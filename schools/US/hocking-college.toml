@@ -21,3 +21,13 @@ limits = "The plan ends when enrollment ends."
 source = "https://www.hocking.edu/the-computer-helpdesk"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "The Care Closet"
+category = "food"
+summary = "Free toiletries, hygiene products, and non-perishable food items for students in need."
+who = "Hocking College students in need"
+how = "Visit John Light Hall, room 241 (Nelsonville campus), Monday–Friday 8:00am–5:00pm (confidential, no questions asked)."
+source = "https://www.hocking.edu/campus-health-wellness"
+checked = 2026-12-31
+found_by = "script"

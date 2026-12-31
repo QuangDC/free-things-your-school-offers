@@ -22,3 +22,14 @@ limits = "Brief, solution-focused counseling for personal difficulties affecting
 source = "https://tjc.edu/current-students/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "PATHway to Comfort Food Pantry"
+category = "food"
+summary = "Free food pantry run in partnership with PATH for students on an as-needed basis."
+who = "All Tyler Junior College students"
+how = "Drop in on Wednesdays, 10:30 a.m. to 2 p.m., no appointment or pre-order needed; phone 903-510-2526."
+limits = "Open Wednesdays 10:30 a.m. to 2 p.m."
+source = "https://tjc.edu/campus-life/student-support-services/pathway-to-comfort-food-pantry/"
+checked = 2026-12-31
+found_by = "script"

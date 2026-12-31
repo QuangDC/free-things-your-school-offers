@@ -32,3 +32,13 @@ how = "Ask Career Services in Crooker 208 or email career.services@stthom.edu."
 source = "https://stthom.edu/campus-life/career-services/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Peer tutoring in person or online through Knack, funded by the University of St. Thomas."
+who = "University of St. Thomas students"
+how = "Request a tutor through Knack or contact the Tutorial Services Center."
+source = "https://stthom.edu/campus-life/tutorial-services-center/"
+checked = 2026-12-31
+found_by = "script"

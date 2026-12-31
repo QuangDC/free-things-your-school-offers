@@ -22,3 +22,14 @@ how = "Ask at the Golemon Library."
 source = "https://library.rangercollege.edu/homepage/aboutus"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "METAteletherapy"
+category = "health"
+summary = "Online teletherapy sessions with a mental health professional through META Health."
+who = "Ranger College students"
+how = "Set up an account on META Health, select your concerns, and choose a provider."
+limits = "Up to 3 free services."
+source = "https://www.rangercollege.edu/student-services/"
+checked = 2026-12-31
+found_by = "script"

@@ -63,3 +63,24 @@ how = "Install from the UWSP IT support page after completing the account set-up
 source = "https://www.uwsp.edu/information-technology/information-technology-home/it-support-and-services-for-uwsp-students/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Athletic event admission"
+category = "culture"
+summary = "Free student admission to UWSP athletic events with a student ID."
+who = "UWSP students"
+how = "Show your UWSP student ID at athletic events."
+source = "https://www.uwsp.edu/dean-of-students/student-resources/campus-life-resources/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Campus event admission"
+category = "culture"
+summary = "Most Campus Activities & Student Engagement events are free for students with a UWSP ID."
+who = "UWSP students"
+how = "Show your UWSP student ID at campus events."
+limits = "Most events are free; not all events."
+source = "https://www.uwsp.edu/dean-of-students/student-resources/campus-life-resources/"
+checked = 2026-12-31
+found_by = "script"

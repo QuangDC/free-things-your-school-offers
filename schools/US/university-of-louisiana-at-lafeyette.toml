@@ -32,3 +32,22 @@ how = "Sign in at m365.louisiana.edu to access your Microsoft 365 subscription."
 source = "https://servicedesk.louisiana.edu/TDClient/277/Portal/KB/Article/20182/Microsoft-365-Software"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Hilliard Art Museum admission"
+category = "culture"
+summary = "Free admission to the on-campus Hilliard Art Museum exhibitions and lectures."
+who = "Students, faculty, and staff"
+how = "Visit the Hilliard Art Museum on campus."
+source = "https://louisiana.edu/student-experience"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Athletic event admission"
+category = "culture"
+summary = "Free student admission to Ragin' Cajuns NCAA Division I athletic games."
+who = "Students"
+source = "https://louisiana.edu/student-experience"
+checked = 2026-12-31
+found_by = "script"

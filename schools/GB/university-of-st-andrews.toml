@@ -50,3 +50,14 @@ how = "Log in to Microsoft 365 with your University username and password to use
 source = "https://www.st-andrews.ac.uk/guides/download-microsoft-apps/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Microsoft Office Specialist certification"
+category = "learning"
+summary = "Free MOS certification exams, GMetrix practice tests, and Microsoft Imagine Academy courseware."
+who = "University of St Andrews students (also staff)"
+how = "Register for the MOS programme through IT Training to receive the certification pack and book an exam date."
+limits = "Based on Microsoft 365 Apps for Windows. In-person 50-minute invigilated exams."
+source = "https://www.st-andrews.ac.uk/it-support/services/it-training/microsoft-office-specialist-certification/"
+checked = 2026-12-31
+found_by = "script"

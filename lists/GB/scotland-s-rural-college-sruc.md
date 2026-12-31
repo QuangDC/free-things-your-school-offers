@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Scotland's Rural College (SRUC)
 
-**8 offers** · [School website](https://www.sruc.ac.uk/) · [All schools in United Kingdom](../GB.md) · [Edit this school](../../schools/GB/scotland-s-rural-college-sruc.toml)
+**9 offers** · [School website](https://www.sruc.ac.uk/) · [All schools in United Kingdom](../GB.md) · [Edit this school](../../schools/GB/scotland-s-rural-college-sruc.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -31,6 +31,10 @@ Details for each one are under its field below.
 ## Getting around · 1
 
 - **[Free buses to Barony campus](https://www.sruc.ac.uk/study-with-us/student-life/campuses/sruc-barony-dumfries/)**: The morning 101 bus from Dumfries and the afternoon coach from campus are free with a student card. Only the 8:45am 101 service and the 4:15pm McCalls coach. Show a valid student card. *For: SRUC students.* Checked 2026-12-30 ✅ 🤖
+
+## Health, counselling and gym · 1
+
+- **[Period products](https://www.sruc.ac.uk/study-with-us/student-life/student-support/health-safety-wellbeing/keeping-on-top-of-your-general-health/)**: Single-use, reusable, and bulk sanitary products available on campus across toilets, residences, and student services. Provided under the Scottish Government period products requirement. Collect in toilets or residences, or order via the mySRUC app or student welfare services. *For: All students.* Checked 2026-12-31 ✅ 🤖
 
 ## Everything else · 2
 

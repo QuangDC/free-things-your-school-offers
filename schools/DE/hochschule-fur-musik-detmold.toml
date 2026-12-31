@@ -12,3 +12,25 @@ limits = "Offered to people affected; anonymous on request."
 source = "https://www.hfm-detmold.de/beratung/hilfe/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Musicians' Health"
+category = "health"
+summary = "Confidential medical consultations and courses for music-related physical or mental health complaints."
+who = "HfM Detmold students"
+how = "Contact Prof. Dr. Addicks or book via Musicians' Health services."
+limits = "Focused on music-related complaints and university matters; does not replace a family doctor."
+source = "https://www.hfm-detmold.de/en/study/musicians-health/qa/downloads/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "German courses (Deutschkurse)"
+category = "learning"
+summary = "Small-group German language courses (A2, B1, B2), including a pre-semester intensive course and music terminology courses."
+who = "Enrolled HfM Detmold students"
+how = "Register for semester courses via the course catalogue (Vorlesungsverzeichnis)."
+limits = "Levels A2, B1, and B2; intensive pre-semester course is for international students without B1."
+source = "https://www.hfm-detmold.de/studium/deutschkurse/"
+checked = 2026-12-31
+found_by = "script"

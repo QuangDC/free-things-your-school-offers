@@ -12,3 +12,13 @@ limits = "Only postgraduate students, faculty and staff; not undergraduates"
 source = "https://www.uaeu.ac.ae/ar/library/faqs.shtml"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Tutoring (وحدة دعم التعلم الطلابي)"
+category = "learning"
+summary = "Free academic support services through the Student Learning Support Unit (SLSU) from admission through graduate studies."
+who = "United Arab Emirates University students (undergraduate and graduate)"
+how = "Access via the Student Learning Support Unit (SLSU) on the student services page."
+source = "https://www.uaeu.ac.ae/ar/student-services/"
+checked = 2026-12-31
+found_by = "script"

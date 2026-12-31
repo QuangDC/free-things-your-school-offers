@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Linfield University
 
-**4 offers** · [School website](https://www.linfield.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/linfield-university.toml)
+**5 offers** · [School website](https://www.linfield.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/linfield-university.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -22,6 +22,10 @@ Details for each one are under its field below.
 ## Laptops and equipment to borrow · 1
 
 - **[Laptops for students](https://www.linfield.edu/library/about/index.html)**: Laptops provided by the school. Borrow at the Circulation Desk at either campus with your Linfield ID. *For: Currently enrolled students and employees.* Checked 2026-12-30 ❔ 🤖
+
+## Printing · 1
+
+- **[Printing](https://www.linfield.edu/library/about/loans.html)**: Print, copy, and scanning services at the library are free. Use the printing and copying services in the library. *For: Linfield students (also faculty and staff).* Checked 2026-12-31 ✅ 🤖
 
 ## Health, counselling and gym · 1
 

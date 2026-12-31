@@ -40,3 +40,13 @@ how = "Log in to Canva with your BYUH account"
 source = "https://oit.byuh.edu/student-it-resources"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Interlibrary loan"
+category = "library"
+summary = "Borrow books or get journal articles from other libraries when BYUH Library does not own them."
+who = "Current students and employees"
+how = "Create an ILL account at illiad.lib.byu.edu/illiad/HWI/Logon.html with your BYUH email and pick up books at the Circulation Desk."
+source = "https://library.byuh.edu/library-policies"
+checked = 2026-12-31
+found_by = "script"

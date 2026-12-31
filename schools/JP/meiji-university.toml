@@ -43,3 +43,14 @@ limits = "Delete the software when no longer eligible, e.g. after graduation"
 source = "https://www.meiji.ac.jp/isc/msca/microsoft.html"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Period products (生理用品の無料提供)"
+category = "health"
+summary = "Free sanitary napkins provided for students who experience an unexpected period or run out on campus."
+who = "Meiji University students"
+how = "Pick up at the Student Support Office or Clinic on Surugadai, Izumi, Ikuta, or Nakano campus (student ID may be requested)."
+limits = "Limited to once per person per day; may be restricted or suspended without notice."
+source = "https://www.meiji.ac.jp/campus/sanitary.html"
+checked = 2026-12-31
+found_by = "script"

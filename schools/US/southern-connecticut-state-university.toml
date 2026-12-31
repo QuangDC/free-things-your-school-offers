@@ -60,3 +60,23 @@ limits = "Meant for instructional use on personal devices."
 source = "https://inside.southernct.edu/helpdesk/technical-support/software-support"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Tobacco cessation support"
+category = "health"
+summary = "Free quit kits, phone or in-person cessation meetings, and nicotine replacement therapy information."
+who = "SCSU students, faculty, and staff"
+how = "Contact the Tobacco Program Coordinator for confidential support."
+source = "https://inside.southernct.edu/tobacco-free/resources"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free installations of the Microsoft Office suite for SCSU students, faculty, and staff."
+who = "SCSU faculty, staff, and students"
+how = "Follow the Office 365 installation instructions from the IT Help Desk page."
+source = "https://inside.southernct.edu/helpdesk/technical-support/office-365"
+checked = 2026-12-31
+found_by = "script"

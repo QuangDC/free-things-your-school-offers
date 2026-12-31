@@ -33,3 +33,13 @@ limits = "Only enrolled students during session have access to the Microsoft Off
 source = "https://www.monroeccc.edu/husky-portal-microsoft-365-how-to"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Blueprint for College Success Workshop"
+category = "learning"
+summary = "Asynchronous 24/7 online workshop covering first-day survival and academic demands."
+who = "All Monroe County Community College students"
+how = "Email bmauter@monroeccc.edu (with Name, Student ID, and phone number) or call 734-384-4167 to register."
+source = "https://www.monroeccc.edu/blueprint-for-success-workshop"
+checked = 2026-12-31
+found_by = "script"

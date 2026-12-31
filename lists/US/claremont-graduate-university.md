@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Claremont Graduate University
 
-**4 offers** · [School website](https://www.cgu.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/claremont-graduate-university.toml)
+**6 offers** · [School website](https://www.cgu.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/claremont-graduate-university.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -23,3 +23,8 @@ Details for each one are under its field below.
 ## Getting around · 1
 
 - **[Bus, shuttle or transit rides](https://my.cgu.edu/dean-of-students/for-students/)**: Free public transportation on Foothill Transit and Metrolink. *For: CGU students.* Checked 2026-12-30 ✅ 🤖
+
+## Health, counselling and gym · 2
+
+- **[7C.Health (TimelyMD)](https://www.cgu.edu/student-life/health-wellness/)**: 24/7 online medical and mental health support anywhere with an internet connection. Connect online via 7C.Health (TimelyMD). *For: Claremont Colleges students.* Checked 2026-12-31 ✅ 🤖
+- **[EmPOWER Center](https://www.cgu.edu/student-life/campus-safety/)**: Confidential advocacy and support for students impacted by sexual violence, dating/domestic violence, or stalking. Contact the EmPOWER Center via Claremont Graduate University campus safety resources. *For: Claremont Colleges (7-C) students.* Checked 2026-12-31 ✅ 🤖

@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Longwood University
 
-**3 offers** · [School website](https://www.longwood.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/longwood-university.toml)
+**4 offers** · [School website](https://www.longwood.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/longwood-university.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -22,3 +22,7 @@ Details for each one are under its field below.
 ## Laptops and equipment to borrow · 1
 
 - **[Laptops for students](https://libguides.longwood.edu/home/borrowing)**: Laptops provided by the school. 7-day loan, not renewable; up to 2 pieces of technology; late fees possible. Borrow at Greenwood Library with your Lancer Card. *For: Students.* Checked 2026-12-30 ❔ 🤖
+
+## Books and library · 1
+
+- **[Interlibrary loan](https://libguides.longwood.edu/home/interlibraryloan)**: Request books and articles not owned by the Longwood Library through ILLiad. Log in to ILLiad with your LancerNet ID and password to submit requests. *For: Currently enrolled students, current and retired faculty, and staff.* Checked 2026-12-31 ✅ 🤖

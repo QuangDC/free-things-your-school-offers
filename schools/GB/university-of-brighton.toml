@@ -12,3 +12,14 @@ limits = "Up to five devices."
 source = "https://www.brighton.ac.uk/brighton-students/your-learning/study-resources/libraries-and-computing/index.aspx"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Students' Union advice and support"
+category = "other"
+summary = "Confidential advice service provided by Brighton Students' Union."
+who = "All University of Brighton students"
+how = "Contact Brighton Students' Union advice and support."
+limits = "Monday to Friday, all year round."
+source = "https://www.brighton.ac.uk/brighton-students/your-student-life/my-wellbeing/index.aspx"
+checked = 2026-12-31
+found_by = "script"

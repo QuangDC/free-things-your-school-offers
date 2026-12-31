@@ -22,3 +22,13 @@ limits = "Visits are only available from inside the United States."
 source = "https://www.usao.edu/student-life/timely-care.html"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "In-person and virtual campus counseling, psychoeducational resources, and assessments for mental health and well-being."
+who = "All USAO students, faculty, and staff"
+how = "Access through USAO Counseling Services."
+source = "https://usao.edu/student-life/student-services/counseling-services/index.html"
+checked = 2026-12-31
+found_by = "script"

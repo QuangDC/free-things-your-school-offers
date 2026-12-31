@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # North Central State College
 
-**3 offers** · [School website](https://ncstatecollege.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/north-central-state-college.toml)
+**4 offers** · [School website](https://ncstatecollege.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/north-central-state-college.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -19,3 +19,7 @@ Details for each one are under its field below.
 ## Help with classes · 1
 
 - **[Tutoring](https://ncstatecollege.edu/student-services/tutoring/)**: Tutoring outside class to help with your courses. Book in TracCloud, drop in at Fallerius 119 or other sites, or use the Zoom room in Canvas. *For: North Central State College students.* Checked 2026-12-30 ✅ 🤖
+
+## Health, counselling and gym · 1
+
+- **[Counselling](https://ncstatecollege.edu/student-services/personal-counseling/)**: Confidential evaluation, brief counseling, and referral services through the Student Assistance Program (New Directions). Some limitations may apply to certain services or number of sessions. Contact a Student Success Coach/Advisor in the Student Success Center or call New Directions at 419-529-9941. *For: Students currently enrolled in North Central State College credit classes.* Checked 2026-12-31 ✅ 🤖

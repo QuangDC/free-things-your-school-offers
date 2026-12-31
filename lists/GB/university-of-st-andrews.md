@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # University of St. Andrews
 
-**5 offers** · [School website](https://www.st-andrews.ac.uk/) · [All schools in United Kingdom](../GB.md) · [Edit this school](../../schools/GB/university-of-st-andrews.toml)
+**6 offers** · [School website](https://www.st-andrews.ac.uk/) · [All schools in United Kingdom](../GB.md) · [Edit this school](../../schools/GB/university-of-st-andrews.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -15,9 +15,10 @@ Details for each one are under its field below.
 
 - **[Adobe Creative Cloud](https://www.st-andrews.ac.uk/it-support/services/software/)**: Adobe apps for design, photo and video. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
 
-## Papers, notes and storage · 1
+## Papers, notes and storage · 2
 
 - **[Microsoft 365](https://www.st-andrews.ac.uk/guides/download-microsoft-apps/)**: Microsoft Office apps such as Word, Excel and PowerPoint. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
+- **[Microsoft Office Specialist certification](https://www.st-andrews.ac.uk/it-support/services/it-training/microsoft-office-specialist-certification/)**: Free MOS certification exams, GMetrix practice tests, and Microsoft Imagine Academy courseware. Based on Microsoft 365 Apps for Windows. In-person 50-minute invigilated exams. Register for the MOS programme through IT Training to receive the certification pack and book an exam date. *For: University of St Andrews students (also staff).* Also for: Help with classes. Checked 2026-12-31 ✅ 🤖
 
 ## AI tools · 1
 

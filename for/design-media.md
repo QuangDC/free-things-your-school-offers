@@ -3,7 +3,7 @@
 
 **Good for:** Editing photos and video, drawing screens, filming, building a portfolio.
 
-322 offers · 268 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+327 offers · 271 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -19,7 +19,7 @@
 - [Lumion Student](https://lumion.com/product/students): Turn 3D building models into images and video. Same tools as Lumion Pro.
 - [Axure RP for students](https://www.axure.com/edu): Make clickable prototypes of apps and websites.
 
-## United States · 193 schools
+## United States · 196 schools
 
 - **Alamo Colleges District**: [3 for Free museum admission](https://www.alamo.edu/3forfree)
 - **Albert Einstein College of Medicine**: [Adobe Creative Cloud](https://it.einsteinmed.edu/about/) 🤖
@@ -80,9 +80,11 @@
 - **Howard University**: [Free software bundle](https://technology.howard.edu/articles/unlock-your-free-tech-tools-today)
 - **Hudson Valley Community College**: [GoPro camera, calculator and hotspot loans](https://libguides.hvcc.edu/equipment) 🤖
 - **Humboldt State University**: [Adobe Creative Cloud](https://hsu-forms.humboldt.edu/software/) 🤖
+- **Hunter College, City University of New York**: [Adobe Express](https://www.hunter.cuny.edu/information-technology/services/software-apps/software-availability/) 🤖
 - **Illinois State University**: [Camera and headphone loans](https://library.illinoisstate.edu/about/) 🤖
 - **Indiana University Indianapolis**: [IUanyWare and IUware software](https://learning.iu.edu/find-resources/resources_campus.html)
 - **Indiana University of Pennsylvania**: [Camera and equipment loans](https://www.iup.edu/library/departments/access-services/index.html) 🤖
+- **Indiana University Southeast**: [Adobe Creative Cloud](https://uits.iu.edu/getting-started/student-guide/index.html) 🤖
 - **Iowa State University**: [Camera and equipment loans](https://www.lib.iastate.edu/visit-and-study/library-locations/parks-library) 🤖
 - **Jackson State Community College**: [Canva Pro](https://jscc.edu/campus-life-services/resources/) 🤖
 - **Jackson State University**: [Adobe Express](https://www.jsums.edu/informationtechnology/dit-software/) 🤖, [Adobe Creative Cloud](https://www.jsums.edu/informationtechnology/dit-software/) 🤖
@@ -109,7 +111,7 @@
 - **Middle Tennessee State University**: [Camera and equipment loans](https://library.mtsu.edu/home/) 🤖
 - **Millersville University of Pennsylvania**: [Adobe Creative Cloud](https://wiki.millersville.edu/spaces/ittac/pages/17957467/Adobe+Creative+Cloud+Suite) 🤖
 - **Minneapolis College of Art and Design**: [Adobe Creative Cloud for degree students](https://intranet.mcad.edu/tags/adobe) 🤖
-- **Mississippi State University**: [Autodesk, Camtasia and Microsoft Office](https://catalog.msstate.edu/graduate/student-life/information-technology/)
+- **Mississippi State University**: [Autodesk, Camtasia and Microsoft Office](https://catalog.msstate.edu/graduate/student-life/information-technology/), [Adobe Express](https://servicedesk.its.msstate.edu/TDClient/45/Portal/KB/Article/1210/List-of-ITS-provided-software) 🤖
 - **Monmouth College**: [Adobe Creative Cloud](https://www.monmouthcollege.edu/offices/information-services/services/software/) 🤖
 - **Montclair State University**: [Adobe Express and Adobe Firefly](https://inside.montclair.edu/administration/information-technology-division/software-enterprise-applications/adobe-products)
 - **Moore College of Art and Design**: [Adobe Creative Cloud](https://moore.edu/accepted-students/technology-requirements/) 🤖
@@ -174,6 +176,7 @@
 - **University of Houston–Clear Lake**: [Adobe Express](https://www.uhcl.edu/about/offices/office-of-information-technology/services/adobe.php) 🤖
 - **University of Illinois Springfield**: [Camera and equipment loans](https://www.uis.edu/its/services-uis/equipment-check-out) 🤖
 - **University of Kentucky**: [Adobe Creative Cloud](https://uknow.uky.edu/student-news/resources-every-uk-student-should-know-about)
+- **University of Louisiana at Lafeyette**: [Hilliard Art Museum admission](https://louisiana.edu/student-experience) 🤖
 - **University of Louisville**: [Free entry to the Speed Art Museum](https://louisville.edu/news/key-perks-city-your-cardinal-card), [Adobe, Gemini and Copilot software bundle](https://louisville.edu/its/its-students)
 - **University of Massachusetts at Dartmouth**: [Adobe Creative Cloud in computer labs](https://www.umassd.edu/cits/software/) 🤖
 - **University of Nebraska-Lincoln**: [Adobe Creative Cloud](https://gsa.unl.edu/services-resources/)
@@ -186,7 +189,7 @@
 - **University of North Dakota**: [Adobe Acrobat Pro and Adobe Express](https://campus.und.edu/campus-services/uit/cio/adobe-rollout.html)
 - **University of North Florida**: [Adobe Express](https://www.unf.edu/its/adobe-creative-campus.html) 🤖
 - **University of Pittsburgh at Bradford**: [Camera and audio equipment loans (Pittsburgh)](https://library.pitt.edu/media-services) 🤖
-- **University of Pittsburgh at Johnstown**: [Adobe Creative Cloud](https://www.digital.pitt.edu/) 🤖
+- **University of Pittsburgh at Johnstown**: [Adobe Creative Cloud](https://www.digital.pitt.edu/) 🤖, [Adobe Express](https://services.pitt.edu/TDClient/33/Portal/KB/Category/78/Software-Download-Service) 🤖
 - **University of Scranton**: [Camera and equipment loans](https://www.scranton.edu/information-technology/about-us/tsc.shtml) 🤖
 - **University of Southern California**: [Adobe Creative Cloud apps for USC students](https://software.usc.edu/adobecc/) 🤖
 - **University of Tennessee at Chattanooga**: [Camera and equipment loans](https://www.utc.edu/arts-and-sciences/communication/equipment) 🤖

@@ -34,3 +34,14 @@ limits = "Some Colibri sessions are limited to forty minutes"
 source = "https://www.ualg.pt/en/it-support"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Portuguese language course (PLE)"
+category = "learning"
+summary = "Semester-long Portuguese as a Foreign Language (PLE) course (5 ECTS) free for exchange students."
+who = "Mobility/exchange students at the University of Algarve"
+how = "Include PLE in your Learning Agreement; see ualg.pt/centro-de-linguas."
+limits = "Free only for mobility/exchange students when included in the Learning Agreement."
+source = "https://www.ualg.pt/estudante"
+checked = 2026-12-31
+found_by = "script"

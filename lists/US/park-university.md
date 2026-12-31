@@ -1,19 +1,23 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Park University
 
-**5 offers** · [School website](https://www.park.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/park-university.toml)
+**6 offers** · [School website](https://www.park.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/park-university.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 2
+## Software and subscriptions · 3
 
-[Sage 50](https://www.park.edu/current-students/information-technology-services/virtual-desktops-apps/), [SPSS Statistics](https://www.park.edu/current-students/information-technology-services/virtual-desktops-apps/)
+[Microsoft 365](https://support.park.edu/support/solutions/articles/6000171164-how-to-get-office-365-for-students), [Sage 50](https://www.park.edu/current-students/information-technology-services/virtual-desktops-apps/), [SPSS Statistics](https://www.park.edu/current-students/information-technology-services/virtual-desktops-apps/)
 
 Details for each one are under its field below.
 
 ## Science, maths and data · 1
 
 - **[SPSS Statistics](https://www.park.edu/current-students/information-technology-services/virtual-desktops-apps/)**: Statistics software you open remotely through Park's virtual apps. Only apps for your major or coursework. Access depends on class attendance. Save work locally. Connect to Virtual Applications via Citrix Workspace with your Park username. *For: Students with a Park username, for their course apps.* Checked 2026-12-31 ❔ 🤖
+
+## Papers, notes and storage · 1
+
+- **[Microsoft 365](https://support.park.edu/support/solutions/articles/6000171164-how-to-get-office-365-for-students)**: Free copy of Microsoft Office 365 ProPlus (including Access) and online apps for PC or Mac. Sign in at login.microsoftonline.com with your @park.edu email and choose 'Work or school account'. *For: Park University students.* Checked 2026-12-31 ✅ 🤖
 
 ## Laptops and equipment to borrow · 1
 

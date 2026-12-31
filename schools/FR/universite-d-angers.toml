@@ -12,3 +12,14 @@ limits = "2026 courses start Monday 14 September."
 source = "https://www.univ-angers.fr/fr/vous-etes/etudiant-e/enseignements-d-ouverture-optionnels-2.html"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Azure Dev Tools for Teaching"
+category = "software"
+summary = "Microsoft developer software and tools for STEM coursework (excluding office apps)."
+who = "Students in eligible STEM programmes at Université d'Angers"
+how = "Sign in at aka.ms/devtoolsforteaching."
+limits = "Strictly for coursework in eligible STEM programmes; no personal or commercial use."
+source = "https://www.univ-angers.fr/fr/vie-des-campus/numerique/materiels-et-logiciels.html"
+checked = 2026-12-31
+found_by = "script"

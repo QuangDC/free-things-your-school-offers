@@ -34,3 +34,14 @@ limits = "Conferences, except reading, last up to 30 minutes."
 source = "https://www.tsc.fl.edu/academics/academic-divisions/learning-commons/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Campus gym (Lifetime Sports Complex)"
+category = "health"
+summary = "Access to the 60,000 sq. ft. Eagle Fitness Center, Recreation Gym, cardio equipment, basketball courts, and group classes."
+who = "Tallahassee State College students (also faculty and staff) with a valid TSC ID"
+how = "Bring your valid TSC ID to the Lifetime Sports Complex."
+limits = "Closed during holidays, spring break, and winter break."
+source = "https://www.tsc.fl.edu/student-life/campus-recreation/"
+checked = 2026-12-31
+found_by = "script"

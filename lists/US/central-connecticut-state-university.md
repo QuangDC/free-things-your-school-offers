@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Central Connecticut State University
 
-**4 offers** · [School website](https://www.ccsu.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/central-connecticut-state-university.toml)
+**5 offers** · [School website](https://www.ccsu.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/central-connecticut-state-university.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -26,3 +26,7 @@ Details for each one are under its field below.
 ## Health, counselling and gym · 1
 
 - **[Period products](https://www.ccsu.edu/student-wellness-services)**: Pads and tampons on campus. Get them at the Student Wellness Center. *For: Students.* Checked 2026-12-30 ✅ 🤖
+
+## Everything else · 1
+
+- **[Drop-In Child Care Center](https://www.ccsu.edu/making-it-possible)**: Free on-site drop-in childcare for children ages 3 to 12 of enrolled students. Children ages 3 to 12 only. Visit the Drop-In Child Care Center on campus. *For: All enrolled Central Connecticut State University students with children ages 3 to 12.* Checked 2026-12-31 ✅ 🤖

@@ -1,15 +1,19 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # North Carolina Central University
 
-**2 offers** · [School website](https://www.nccu.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/north-carolina-central-university.toml)
+**3 offers** · [School website](https://www.nccu.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/north-carolina-central-university.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 1
+## Software and subscriptions · 2
 
-[Microsoft 365](https://nccu.edu/administration/its/microsoftatnccu.cfm)
+[Mathematica](https://myeol.nccu.edu/node/9111), [Microsoft 365](https://nccu.edu/administration/its/microsoftatnccu.cfm)
 
 Details for each one are under its field below.
+
+## Science, maths and data · 1
+
+- **[Mathematica](https://myeol.nccu.edu/node/9111)**: Wolfram Mathematica desktop software for personal computers and Mathematica Online for computation and visualization. Request and download Mathematica for Students through the Wolfram User Portal using your NCCU email address. *For: NCCU students (also faculty and staff).* Checked 2026-12-31 ✅ 🤖
 
 ## Papers, notes and storage · 1
 

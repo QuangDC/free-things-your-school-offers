@@ -22,3 +22,24 @@ how = "Get it for PC or Mac from the student Portal under the My Academics tab"
 source = "https://libguides.smcm.edu/newstudent"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Cole Cinema free movies"
+category = "culture"
+summary = "Free weekend movie screenings at the campus Cole Cinema."
+who = "St. Mary's College of Maryland students"
+how = "Attend screenings at Cole Cinema on weekends."
+limits = "Weekends."
+source = "https://www.smcm.edu/campus-life/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Caring Corner hygiene products"
+category = "health"
+summary = "Free hygiene and health care products including dental care, shampoo, deodorant, menstrual products, and tea bags."
+who = "Members of the SMCM community (students, faculty, staff)"
+how = "Pick up items at the Caring Corner in the Wellness Center."
+source = "https://www.smcm.edu/campus-life/make-a-difference/"
+checked = 2026-12-31
+found_by = "script"

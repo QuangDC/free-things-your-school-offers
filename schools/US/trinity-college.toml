@@ -31,3 +31,24 @@ limits = "Access ends when you graduate or leave the college, including OneDrive
 source = "https://www.trincoll.edu/tdi/technology/software/office365/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Printing ($30/semester)"
+category = "printing"
+summary = "$30.00 in Free Printing Dollars each semester for campus printing."
+who = "Trinity College students"
+how = "Use your Bantam ID card at campus public printers."
+limits = "$30.00 per semester; extra printing is deducted from Bantam Bucks (color available only on library printers)."
+source = "https://www.trincoll.edu/tdi/support-center/printing/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential counselling and psychological services through the Counseling and Wellness Center."
+who = "All Trinity College students"
+how = "Contact the Counseling and Wellness Center."
+source = "https://www.trincoll.edu/studentlife/healthwellness/"
+checked = 2026-12-31
+found_by = "script"

@@ -20,3 +20,24 @@ limits = "Meant for use on the student's personal computers."
 source = "https://www.bluffton.edu/tech/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Campus event tickets"
+category = "culture"
+summary = "Free admission to athletics, music, theatre, and other campus events."
+who = "Current Bluffton University students"
+how = "Use the passcode supplied to current students to obtain complimentary tickets."
+limits = "Tickets may be required for athletics, music, and theatre performances."
+source = "https://www.bluffton.edu/studentlife/involvement/index.aspx"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Campus game room"
+category = "culture"
+summary = "Free pool, table tennis, air hockey, foosball, darts, and carpet ball at Bob's in Marbeck."
+who = "Bluffton students"
+how = "Check out equipment at the snack shop."
+source = "https://www.bluffton.edu/studentlife/handbook/marbeck.aspx"
+checked = 2026-12-31
+found_by = "script"

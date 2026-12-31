@@ -44,3 +44,14 @@ limits = "Only while the person keeps an active Citadel status."
 source = "https://www.citadel.edu/its/office-365-faq/microsoft-office-for-personal-devices-faq/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Dell laptop repair service"
+category = "hardware"
+summary = "On-campus technician labor to repair Dell student laptops at no charge."
+who = "Enrolled students living in the barracks with a current Dell accidental coverage warranty"
+how = "Bring the laptop to the ITS Help Center in Bond Hall 253 or call (843) 953-HELP."
+limits = "Dell laptops only; requires active accidental coverage warranty; parts cost extra without warranty."
+source = "https://www.citadel.edu/its/computer-recommendations/computer-faqs/"
+checked = 2026-12-31
+found_by = "script"

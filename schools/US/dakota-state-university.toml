@@ -33,3 +33,24 @@ limits = "Five items per year."
 source = "https://dsu.edu/student-life/career-professional-development/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Interlibrary loan"
+category = "library"
+summary = "Borrow books, DVDs, and articles not held by DSU's Mundt Library from other libraries."
+who = "DSU students"
+how = "Submit a request via Mundt Library Interlibrary Loan; email ill@dsu.edu with questions."
+limits = "Usually free; distance students pay return postage for mailed items and any lender fees (with notice)."
+source = "https://library.dsu.edu/c.php?g=123612&p=809090"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Personal and confidential on-campus counseling assistance through the DSU Counseling Center."
+who = "DSU students"
+how = "Contact the Counseling Center at (605) 256-5121."
+source = "https://dsu.edu/student-life/counseling-center/suicide-prevention/assisting-students-distress.html"
+checked = 2026-12-31
+found_by = "script"

@@ -41,3 +41,24 @@ limits = "One booking at a time, at least two weeks apart; you must be in the UK
 source = "https://www.abdn.ac.uk/students/support/services/counselling/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "SNAP Surveys"
+category = "software"
+summary = "Survey software to design, run, and analyze online and offline surveys on a personal PC."
+who = "Students"
+how = "Download through the University of Aberdeen Software Download Service."
+limits = "Student version is limited to 35 variables and 100 responses."
+source = "https://www.abdn.ac.uk/it/student/pcs/software-download-service/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "SPSS Statistics"
+category = "software"
+summary = "Statistical analysis software that students can install on a personal PC."
+who = "Students"
+how = "Download from the SPSS folder via the Software Download Service."
+source = "https://www.abdn.ac.uk/it/student/pcs/software-download-service/"
+checked = 2026-12-31
+found_by = "script"

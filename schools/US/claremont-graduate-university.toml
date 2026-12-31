@@ -41,3 +41,23 @@ limits = "A CGU email address is required to complete the steps."
 source = "https://my.cgu.edu/it/academic-support/software-applications/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "EmPOWER Center"
+category = "health"
+summary = "Confidential advocacy and support for students impacted by sexual violence, dating/domestic violence, or stalking."
+who = "Claremont Colleges (7-C) students"
+how = "Contact the EmPOWER Center via Claremont Graduate University campus safety resources."
+source = "https://www.cgu.edu/student-life/campus-safety/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "7C.Health (TimelyMD)"
+category = "health"
+summary = "24/7 online medical and mental health support anywhere with an internet connection."
+who = "Claremont Colleges students"
+how = "Connect online via 7C.Health (TimelyMD)."
+source = "https://www.cgu.edu/student-life/health-wellness/"
+checked = 2026-12-31
+found_by = "script"

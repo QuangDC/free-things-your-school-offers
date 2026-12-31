@@ -23,3 +23,14 @@ limits = "Up to 100 users at once"
 source = "https://www.uni-vechta.de/rechenzentrum/it-dienste/analyse-software-maxqda/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Academiccloud (50 GB)"
+category = "storage"
+summary = "Free 50 GB ownCloud storage service provided by GWDG Göttingen via Lower Saxony's Academiccloud."
+who = "All University of Vechta members (students and staff)"
+how = "Access through Academiccloud via University of Vechta IT services."
+limits = "50 GB cloud storage."
+source = "https://www.uni-vechta.de/rechenzentrum/it-dienste/"
+checked = 2026-12-31
+found_by = "script"

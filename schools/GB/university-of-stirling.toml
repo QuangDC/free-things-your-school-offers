@@ -40,3 +40,13 @@ who = "Current students (the same page also covers staff)"
 source = "https://www.stir.ac.uk/about/professional-services/information-services-and-library/current-students-and-staff/information-services-a-z/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "MindGenius"
+category = "software"
+summary = "Mind mapping software for brainstorming, structuring essays and presentations, and managing tasks."
+who = "All University of Stirling students"
+how = "Download via the MindGenius website using the University of Stirling subscription, or use on campus PCs."
+source = "https://www.stir.ac.uk/student-life/support-wellbeing/student-support-services/accessibility-and-inclusion/assistive-technology/"
+checked = 2026-12-31
+found_by = "script"

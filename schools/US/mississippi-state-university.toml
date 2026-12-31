@@ -61,3 +61,14 @@ how = "Go to linkedin.com/learning/login and sign in with netid@msstate.edu."
 source = "https://www.linkedinlearning.msstate.edu/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Adobe Express"
+category = "software"
+summary = "Content creation app for social posts, images, videos, and flyers."
+who = "Mississippi State University students (faculty and staff must purchase)"
+how = "Access through MSU ITS-provided software / adobe.msstate.edu."
+limits = "Free for students only."
+source = "https://servicedesk.its.msstate.edu/TDClient/45/Portal/KB/Article/1210/List-of-ITS-provided-software"
+checked = 2026-12-31
+found_by = "script"

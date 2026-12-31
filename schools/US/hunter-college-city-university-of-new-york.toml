@@ -11,3 +11,13 @@ how = "Go to a library technology loan desk with two photo IDs, or just a Hunter
 limits = "First come, first served; loans run from 3 hours to a semester, and late fines are steep."
 source = "https://library.hunter.cuny.edu/technology-loans"
 checked = 2026-12-30
+
+[[offers]]
+name = "Adobe Express"
+category = "software"
+summary = "Online design platform for creating visuals for assignments and projects, rolled out in Spring 2026."
+who = "All Hunter College students"
+how = "Log in to Adobe Express with your CUNYfirst credentials and MFA codes."
+source = "https://www.hunter.cuny.edu/information-technology/services/software-apps/software-availability/"
+checked = 2026-12-31
+found_by = "script"

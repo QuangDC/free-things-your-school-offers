@@ -12,3 +12,14 @@ limits = "Opening hours are 9:00-17:00 in holidays and the room opens on irregul
 source = "https://www.meikai.ac.jp/campuslife/urayasu-support/gakuseisoudan/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "National Museum of Nature and Science (国立科学博物館大学パートナーシップ)"
+category = "culture"
+summary = "Free admission to the National Museum of Nature and Science permanent exhibit, Nature Study Park, and Tsukuba Botanical Garden."
+who = "Meikai University students (incl. graduate, research, special course, and auditing students)"
+how = "Show your student ID at the ticket window."
+limits = "Started academic year 2026. Special exhibitions are discounted (630 yen off), not free."
+source = "https://www.meikai.ac.jp/campuslife/partnership/"
+checked = 2026-12-31
+found_by = "script"

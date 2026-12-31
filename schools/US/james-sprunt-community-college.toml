@@ -11,3 +11,14 @@ how = "In your Moodle course page, click 'Request an Online Tutor' (NetTutor)."
 source = "https://jamessprunt.edu/student-services/nettutor/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Bus, shuttle or transit rides"
+category = "transport"
+summary = "Free scheduled transportation to James Sprunt Community College with automated pickup reminders."
+who = "Enrolled JSCC students residing in Duplin County"
+how = "Submit the Transportation Request Form on the JSCC transportation services page."
+limits = "Must reside in Duplin County; drivers wait only 2 minutes after arrival."
+source = "https://jamessprunt.edu/student-services/transportation-services/"
+checked = 2026-12-31
+found_by = "script"

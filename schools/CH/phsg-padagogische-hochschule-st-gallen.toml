@@ -10,3 +10,14 @@ who = "Students of the PHSG"
 source = "https://www.phsg.ch/de/studium/studieren-der-phsg"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Counselling (Psychosoziale Beratung)"
+category = "health"
+summary = "Confidential psychosocial counselling for anxiety, health impacts on study, and study or career doubts."
+who = "PHSG students (also staff)"
+how = "Email beratung.mitarbeitende.studierende@phsg.ch or contact a counsellor directly."
+limits = "Year-round online, phone, email, or in person in Gossau, Rorschach, or St.Gallen."
+source = "https://www.phsg.ch/de/ueber-uns/die-phsg/beratung-und-unterstuetzung/psychosoziale-beratung"
+checked = 2026-12-31
+found_by = "script"

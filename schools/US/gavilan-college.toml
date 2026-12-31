@@ -32,3 +32,13 @@ how = "Go to the Tutoring & Writing Center, or the Math Lab for math"
 source = "https://www.gavilan.edu/counseling/index.php"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "COVID-19 home test kits"
+category = "health"
+summary = "Free COVID-19 home test kits provided by the Health Services Center."
+who = "Gavilan College students"
+how = "Pick up from the Health Services Center."
+source = "https://www.gavilan.edu:443/counseling/index.php"
+checked = 2026-12-31
+found_by = "script"

@@ -10,3 +10,24 @@ who = "Students."
 source = "https://manor.edu/student-life/soar/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "PC repair service"
+category = "hardware"
+summary = "Basic PC diagnostics and repair service provided by the Manor IT department."
+who = "Currently enrolled students"
+how = "Contact the Manor IT Help Desk at helpdesk@manor.edu."
+limits = "Student pays only the cost of any required replacement parts."
+source = "https://manor.edu/helpdesk/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential supportive personal counseling, information, and referrals."
+who = "Manor College students"
+how = "Drop in during office hours at Mother of Perpetual Help Hall, second floor."
+source = "https://manor.edu/student-life/counseling/"
+checked = 2026-12-31
+found_by = "script"

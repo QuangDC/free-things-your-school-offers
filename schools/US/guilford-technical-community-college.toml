@@ -32,3 +32,13 @@ limits = "Once your account with GTCC is disabled, your MS Office license will e
 source = "https://www.gtcc.edu/help-center/faculty-staff-tech-support.php"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Titan Assistance Program (TAP)"
+category = "health"
+summary = "24/7 confidential student assistance helpline for substance use, stress, anxiety, depression, and family challenges."
+who = "GTCC students"
+how = "Call 866-329-4148 with student access code gtccsap."
+source = "https://www.gtcc.edu/student-life/counseling-center/drug-and-alcohol-abuse-and-prevention.php"
+checked = 2026-12-31
+found_by = "script"

@@ -23,3 +23,14 @@ limits = "Psychiatric medication appointments have a fee."
 source = "https://www.utc.edu/enrollment-management-and-student-affairs/counseling-center/faq"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "ChemDraw Prime"
+category = "software"
+summary = "PerkinElmer ChemDraw Prime site license for university-owned and personal Windows or macOS computers."
+who = "All UTC students, faculty, and staff"
+how = "Register on the PerkinElmer Download Center using your @utc.edu email address."
+limits = "For university-related academic purposes only."
+source = "https://www.utc.edu/arts-and-sciences/departments-and-programs/chemistry/software"
+checked = 2026-12-31
+found_by = "script"

@@ -11,3 +11,13 @@ how = "Contact HC Student Services counselling"
 source = "https://www.hcfl.edu/student-services/counseling/counselors.php"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office productivity applications including Word, PowerPoint, Excel, and OneNote."
+who = "HCC students"
+how = "Access through the college Microsoft Office resources."
+source = "https://www.hcfl.edu/academics/hc-online/online-technology-requirements.php"
+checked = 2026-12-31
+found_by = "script"

@@ -1,13 +1,13 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Fort Hays State University
 
-**7 offers** · [School website](https://www.fhsu.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/fort-hays-state-university.toml)
+**8 offers** · [School website](https://www.fhsu.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/fort-hays-state-university.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 3
+## Software and subscriptions · 4
 
-[Autodesk software](https://www.fhsu.edu/tigertech/software/), [Microsoft 365](https://www.fhsu.edu/tigertech/software/), [SPSS Statistics](https://www.fhsu.edu/tigertech/software/)
+[Autodesk software](https://www.fhsu.edu/tigertech/software/), [Microsoft 365](https://www.fhsu.edu/tigertech/software/), [OneDrive](https://www.fhsu.edu/technology/software-onedrive/), [SPSS Statistics](https://www.fhsu.edu/tigertech/software/)
 
 Details for each one are under its field below.
 
@@ -23,9 +23,10 @@ Details for each one are under its field below.
 
 - **[SPSS Statistics](https://www.fhsu.edu/tigertech/software/)**: Statistics software for surveys, experiments and reports. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
 
-## Papers, notes and storage · 1
+## Papers, notes and storage · 2
 
 - **[Microsoft 365](https://www.fhsu.edu/tigertech/software/)**: Microsoft Office apps such as Word, Excel and PowerPoint. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
+- **[OneDrive](https://www.fhsu.edu/technology/software-onedrive/)**: Microsoft OneDrive for Business cloud file storage with Office Online integration. 5 TB storage quota, 2 GB max file size, 20,000 file and folder limit. Sign in at portal.office.com, open the App Launcher, and select OneDrive. *For: All FHSU faculty, staff, and students.* Checked 2026-12-31 ✅ 🤖
 
 ## Laptops and equipment to borrow · 1
 

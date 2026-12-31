@@ -51,3 +51,13 @@ how = "Attend a scheduled Recreation group fitness class."
 source = "https://www.daemen.edu/student-life/recreation"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "ScreenPal"
+category = "software"
+summary = "Screen recording and video editing web-based tool (formerly Screencast-O-Matic)."
+who = "Daemen University students"
+how = "Log in to ScreenPal with your Daemen account."
+source = "https://howdoi.daemen.edu/article-categories/software-apps/"
+checked = 2026-12-31
+found_by = "script"

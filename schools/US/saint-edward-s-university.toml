@@ -42,3 +42,67 @@ limits = "Offered for students only."
 source = "https://support.stedwards.edu/TDClient/96/Portal/KB/ArticleDet?ID=1125"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free access to Microsoft Office apps using your St. Edward's University email."
+who = "St. Edward's University students"
+how = "Sign in to Microsoft Office with your SEU email address."
+source = "https://support.stedwards.edu/TDClient/96/Portal/KB/Article/1125/Technology-Discounts"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "1Password"
+category = "software"
+summary = "Four years of free 1Password password manager subscription for students."
+who = "St. Edward's University students only"
+how = "Access via St. Edward's Technology Discounts KB article."
+limits = "Four years free; students only."
+source = "https://support.stedwards.edu/TDClient/96/Portal/KB/Article/1125/Technology-Discounts"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Self-defense courses"
+category = "other"
+summary = "Free self-defense courses offered throughout the academic year by the University Police Department."
+who = "Female St. Edward's University students (also faculty and staff)"
+how = "Contact the University Police Department (512-448-8444)."
+limits = "For female students, faculty, and staff."
+source = "https://www.stedwards.edu/campus-life/student-support/campus-safety/university-police"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Campus vehicle jump-starts"
+category = "transport"
+summary = "Free on-campus vehicle jump-starts provided by the University Police Department."
+who = "St. Edward's University students (also faculty and staff)"
+how = "Call the University Police Department at 512-448-8444 and show your SEU ID or driver's license."
+limits = "On campus only; valid SEU ID or driver's license required."
+source = "https://www.stedwards.edu/campus-life/student-support/campus-safety/university-police"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "St. Ignatius Food Pantry"
+category = "food"
+summary = "Partnered food pantry providing fresh food, non-perishables, hygiene supplies, and prescription assistance."
+who = "St. Edward's University students"
+how = "Visit St. Ignatius Food Pantry at 2303 Euclid Ave., Monday–Wednesday 9 AM–1 PM."
+limits = "Open Monday–Wednesday, 9 AM–1 PM."
+source = "https://www.stedwards.edu/campus-life/student-support/dean-students/student-emergency-support-resources"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "LinkedIn Learning"
+category = "learning"
+summary = "Free access to thousands of online training courses on LinkedIn Learning."
+who = "All St. Edward's University students (also faculty and staff)"
+how = "Sign in to LinkedIn Learning with your university username and password."
+source = "https://www.stedwards.edu/campus-life/campus-services/information-technology/teams"
+checked = 2026-12-31
+found_by = "script"

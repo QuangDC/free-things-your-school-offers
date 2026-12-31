@@ -38,3 +38,14 @@ how = "Sign in with your King's details and download the apps from the Office 36
 source = "https://www.kcl.ac.uk/it/services-and-software"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "FutureLearn"
+category = "learning"
+summary = "Free access to a collection of short online courses on FutureLearn."
+who = "King's College London students (also staff)"
+how = "Access via KCL Digital Education / IT resources."
+limits = "Applies to a selected collection of short courses."
+source = "https://www.kcl.ac.uk/it"
+checked = 2026-12-31
+found_by = "script"

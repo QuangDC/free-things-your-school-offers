@@ -32,3 +32,13 @@ limits = "Only for students who meet at least one eligibility rule"
 source = "https://www.swcciowa.edu/campus-services/trio-sss"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "TalkCampus"
+category = "health"
+summary = "Anonymous 24/7 moderated peer-support mental health app with chat, groups, journaling, and crisis access."
+who = "SWCC students"
+how = "Sign up for TalkCampus using your normal student email address."
+source = "https://www.swcciowa.edu/student-life/campus-health"
+checked = 2026-12-31
+found_by = "script"

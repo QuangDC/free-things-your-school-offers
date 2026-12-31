@@ -11,3 +11,14 @@ limits = "Available during enrollment at PCC."
 source = "https://www.pcci.edu/current-students/computer-requirements.aspx"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "OneDrive"
+category = "storage"
+summary = "1 TB of Microsoft OneDrive cloud storage included with the free student Office 365 subscription."
+who = "Current PCC students"
+how = "Access through your free PCC Office 365 account."
+limits = "1 TB storage quota; available while attending PCC."
+source = "https://www.pcci.edu/current-students/microsoft365-info.aspx"
+checked = 2026-12-31
+found_by = "script"

@@ -51,3 +51,14 @@ limits = "Free only while you are enrolled at CCRI"
 source = "https://www.ccri.edu/online/techcorner/techservices.html"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Printing ($50/semester)"
+category = "printing"
+summary = "Free print allowance each semester on CCRI student multi-function printers."
+who = "CCRI students"
+how = "Print at any student MFD; add funds via TouchNet on your KnightCard+ if you exceed $50."
+limits = "$50 per semester; unused balance resets each semester and is non-refundable."
+source = "https://www.ccri.edu/it/services/printing/printing_allowance.html"
+checked = 2026-12-31
+found_by = "script"

@@ -20,3 +20,14 @@ who = "Students."
 source = "https://www.wallawalla.edu/resources/information-technology/enterprise-software/web-applications/office-365"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Peer tutoring in Math, Engineering, Physics, CS, Business, Bio, Chem, Greek, Spanish, Writing, and code reviews."
+who = "Current Walla Walla University students"
+how = "Drop in at the Student Development Center (Sun 7-9 PM, Mon-Thu 3-9 PM) or book appointments for Writing/Spanish."
+limits = "Not offered during summer quarter; Writing and Spanish require appointments."
+source = "https://www.wallawalla.edu/resources/student-support-services/student-development-center/peer-tutoring"
+checked = 2026-12-31
+found_by = "script"

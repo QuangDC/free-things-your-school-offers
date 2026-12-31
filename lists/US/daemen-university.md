@@ -1,13 +1,13 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Daemen University
 
-**5 offers** · [School website](https://www.daemen.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/daemen-university.toml)
+**6 offers** · [School website](https://www.daemen.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/daemen-university.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 1
+## Software and subscriptions · 2
 
-[Microsoft 365](https://www.daemen.edu/student-life/student-services/technology-services/student-parent-information)
+[Microsoft 365](https://www.daemen.edu/student-life/student-services/technology-services/student-parent-information), [ScreenPal](https://howdoi.daemen.edu/article-categories/software-apps/)
 
 Details for each one are under its field below.
 
@@ -27,3 +27,7 @@ Details for each one are under its field below.
 
 - **[Group fitness classes](https://www.daemen.edu/student-life/recreation)**: Free group fitness classes for beginners and more experienced students, run several times a week. Attend a scheduled Recreation group fitness class. *For: All Daemen students.* Checked 2026-12-31 ✅ 🤖
 - **[Period products](https://www.daemen.edu/student-life/hope-center)**: Pads and tampons on campus. Visit the Campus Care Cupboard at the HOPE center. *For: Students.* Checked 2026-12-30 ✅ 🤖
+
+## Everything else · 1
+
+- **[ScreenPal](https://howdoi.daemen.edu/article-categories/software-apps/)**: Screen recording and video editing web-based tool (formerly Screencast-O-Matic). Log in to ScreenPal with your Daemen account. *For: Daemen University students.* Checked 2026-12-31 ✅ 🤖

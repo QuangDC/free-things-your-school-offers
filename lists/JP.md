@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Japan
 
-**294 offers · 200 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**296 offers · 200 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
@@ -94,9 +94,9 @@ Press a school to see what it offers, sorted by field of study.
 - **[Kyoto University of Foreign Studies](JP/kyoto-university-of-foreign-studies.md)** · 2 offers
 - **[Kyushu Dental University](JP/kyushu-dental-university.md)** · 1 offer
 - **[Matsumoto University](JP/matsumoto-university.md)** · 2 offers, 1 software and subscriptions
-- **[Meiji University](JP/meiji-university.md)** · 4 offers, 3 software and subscriptions
+- **[Meiji University](JP/meiji-university.md)** · 5 offers, 3 software and subscriptions
 - **[Meiji University of Integrative Medicine](JP/meiji-university-of-integrative-medicine.md)** · 1 offer, 1 software and subscriptions
-- **[Meikai University](JP/meikai-university.md)** · 1 offer
+- **[Meikai University](JP/meikai-university.md)** · 2 offers
 - **[Meirin College](JP/meirin-college.md)** · 1 offer
 - **[Mejiro University](JP/mejiro-university.md)** · 3 offers, 1 software and subscriptions
 - **[Mimasaka University](JP/mimasaka-university.md)** · 1 offer

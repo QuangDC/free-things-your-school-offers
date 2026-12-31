@@ -32,3 +32,13 @@ how = "Book online through BetterMynd, or email counseling@hgtc.edu"
 source = "https://www.hgtc.edu/current_students/counseling/index.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "BetterMynd"
+category = "health"
+summary = "Virtual counseling platform connecting students with licensed mental health professionals, including evenings and weekends."
+who = "Currently enrolled HGTC students"
+how = "Access BetterMynd through HGTC Counseling Services."
+source = "https://www.hgtc.edu/current_students/counseling/"
+checked = 2026-12-31
+found_by = "script"

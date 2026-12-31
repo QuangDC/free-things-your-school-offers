@@ -71,3 +71,14 @@ how = "Contact UMKC Career Services."
 source = "https://www.umkc.edu/students/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Billiards and table tennis"
+category = "culture"
+summary = "Free access to billiards tables and table tennis on Level 2 of the Student Union."
+who = "UMKC students"
+how = "Show your UMKC ID card at the Welcome Desk to check out pool balls, cue sticks, and table tennis accessories."
+limits = "During operating hours; ID held until equipment is returned."
+source = "https://www.umkc.edu/campus/student-union/"
+checked = 2026-12-31
+found_by = "script"

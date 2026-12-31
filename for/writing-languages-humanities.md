@@ -3,14 +3,14 @@
 
 **Good for:** Reading the news, checking your writing, citing sources, learning a language.
 
-345 offers · 280 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+361 offers · 292 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
 - [Xojo Pro](https://education.github.com/pack): Build desktop, web and mobile apps with one language.
 - [POEditor Plus](https://education.github.com/pack): Translate your app into other languages.
 
-## United States · 151 schools
+## United States · 159 schools
 
 - **Adelphi University**: [Wall Street Journal](https://www.adelphi.edu/library-services/) 🤖
 - **Alamance Community College**: [Read&Write](https://www.alamancecc.edu/campus-it/technology-tools.php) 🤖
@@ -61,6 +61,7 @@
 - **Georgia State University**: [Atlanta Journal-Constitution online](https://research.library.gsu.edu/news/databases)
 - **Harvard University**: [Four major newspaper subscriptions](https://guides.library.harvard.edu/uraf/relax), [Harvard Museums of Science & Culture](https://hmsc.harvard.edu/visit/)
 - **Highline College**: [Read&Write](https://its.highline.edu/helpdesk/its-technology-student-tools/) 🤖
+- **Honolulu Community College**: [The Atlantic](https://library.honolulu.hawaii.edu/home) 🤖
 - **Hood College**: [Writing Center tutoring](https://www.hood.edu/academics/josephine-steiner-student-success-center/tutoring/writing-center) 🤖
 - **Hope College**: [New York Times](https://hope.edu/library/services/information-literacy/online-tutorials.html) 🤖, [Wall Street Journal](https://hope.edu/library/services/information-literacy/online-tutorials.html) 🤖
 - **Howard University**: [Free software bundle](https://technology.howard.edu/articles/unlock-your-free-tech-tools-today)
@@ -79,8 +80,11 @@
 - **Linfield University**: [New York Times](https://www.linfield.edu/library/about/index.html) 🤖
 - **Marywood University**: [Chronicle of Higher Education](https://www.marywood.edu/academics/library/) 🤖
 - **Massachusetts Institute of Technology**: [Free entry to three Boston art museums](https://arts.mit.edu/opportunities/arts-access/), [New York Times digital subscription, with The Athletic](https://libguides.mit.edu/news/NYT), [Wall Street Journal digital subscription](https://libguides.mit.edu/news/wsj)
+- **Mercer County Community College**: [Rosetta Stone](https://www.mccc.edu/student_library_online.shtml) 🤖
 - **Middle Tennessee State University**: [New York Times](https://library.mtsu.edu/newspapers) 🤖
 - **Millersville University of Pennsylvania**: [Writing Center tutoring](https://www.millersville.edu/onlineprograms/current-students/) 🤖
+- **Modesto Junior College**: [The New York Times](https://libguides.mjc.edu/newspapersfree) 🤖, [The Wall Street Journal](https://libguides.mjc.edu/newspapersfree) 🤖, [The Atlantic](https://libguides.mjc.edu/newspapersfree) 🤖, [The Modesto Bee](https://libguides.mjc.edu/newspapersfree) 🤖
+- **Monroe Community College**: [Read&Write](https://www.monroecc.edu/student-services/disability-services/assistive-technology/reading-programs.html) 🤖
 - **Montana State University Billings**: [Read&Write text-to-speech toolbar](https://www.msubillings.edu/dss/current-students.htm) 🤖
 - **Muskingum University**: [New York Times](https://libguides.muskingum.edu/az.php) 🤖
 - **Nazareth University**: [Read&Write app](https://www2.naz.edu/academic-success-accessibility/resources-students/tech-corner) 🤖
@@ -92,6 +96,7 @@
 - **Northern Kentucky University**: [Grammarly](https://servicedesk.nku.edu/TDClient/2436/Portal/KB/Category/20649/Software) 🤖
 - **Northwestern Michigan College**: [Wall Street Journal](https://www.nmc.edu/library/index.html) 🤖, [New York Times](https://www.nmc.edu/library/index.html) 🤖
 - **Norwich University**: [Grammarly](https://guides.norwich.edu/grammarly) 🤖
+- **Ocean County College**: [New York Times](https://www.ocean.edu/student-resources/library/databases-listed-by-subject/) 🤖
 - **Oregon State University**: [New York Times digital access](https://guides.library.oregonstate.edu/nyt)
 - **Parkland College**: [New York Times](https://library.parkland.edu/nyt) 🤖
 - **Pennsylvania State University**: [Student News Readership Program](https://studentaffairs.psu.edu/student-life/civic-engagement/student-news-readership)
@@ -134,6 +139,7 @@
 - **University of Chicago**: [ArtsPass](https://artshumanities.uchicago.edu/uchicago-arts/artspass)
 - **University of Hartford**: [New York Times](https://www.hartford.edu/academics/library/default.aspx) 🤖
 - **University of Kentucky**: [New York Times and Wall Street Journal digital access](https://libraries.uky.edu/find-borrow/find-library-materials/find-materials-type/newspapers-microforms/digital-newspaper)
+- **University of Louisiana at Lafeyette**: [Hilliard Art Museum admission](https://louisiana.edu/student-experience) 🤖
 - **University of Louisville**: [Free entry to the Speed Art Museum](https://louisville.edu/news/key-perks-city-your-cardinal-card)
 - **University of Lynchburg**: [New York Times](https://libraryguides.lynchburg.edu/printpubs) 🤖
 - **University of Massachusetts Boston**: [NVivo](http://www.umb.edu/it/software-systems/student-it-discounts/) 🤖
@@ -141,11 +147,13 @@
 - **University of Missouri - Saint Louis**: [New York Times](https://www.umsl.edu/library/) 🤖
 - **University of Missouri-Kansas City**: [National Museum of Toys and Miniatures entry](https://www.umkc.edu/get-involved/events/stress-less-fest.php)
 - **University of Nevada, Las Vegas**: [New York Times academic pass](https://guides.library.unlv.edu/today/nytpass)
+- **University of New England**: [Maine Trust for Local News](https://library.une.edu/) 🤖
 - **University of New Hampshire**: [New York Times](https://library.unh.edu/find/newspapers-microforms) 🤖, [The Economist](https://library.unh.edu/find/newspapers-microforms) 🤖
 - **University of Northern Colorado**: [New York Times](https://www.unco.edu/library/) 🤖
 - **University of Northern Iowa**: [New York Times](https://library.uni.edu) 🤖
 - **University of South Carolina**: [Wall Street Journal](https://guides.library.sc.edu/az/databases) 🤖, [New York Times](https://sc.edu/about/offices_and_divisions/university_libraries/index.php) 🤖
 - **University of Southern California**: [EndNote](https://software.usc.edu/free-to-campus/) 🤖
+- **University of the Incarnate Word**: [McNay Museum admission](https://www.uiw.edu/studentlife/student-discounts.html) 🤖, [Witte Museum admission](https://www.uiw.edu/studentlife/student-discounts.html) 🤖
 - **University of Wisconsin–Parkside**: [New York Times](https://www.uwp.edu/currentstudent/onlinestudentresources/) 🤖
 - **University of Wyoming**: [New York Times All Access](https://www.uwyo.edu/news/2026/10/uw-libraries-upgrades-new-york-times-access-to-include-games-cooking-wirecutter-and-the-athletic.html)
 - **Utah State University**: [New York Times digital access](https://libguides.usu.edu/nytimes)
@@ -256,7 +264,7 @@
 - **Université Le Havre Normandie**: [French as a foreign language courses (FLE)](https://www.univ-lehavre.fr/fr/international/venir-au-havre/etudiants-internationaux/) 🤖
 - **École nationale supérieure d'architecture de La Réunion**: [Cafeyn](https://www.lareunion-archi.fr/lecole/ressources-documentaires/) 🤖
 
-## Germany · 8 schools
+## Germany · 9 schools
 
 - **Cologne University of Catholic Theology**: [German language support (Sprachenförderung)](https://www.khkt.de/campusleben/sprachenfoerderung) 🤖
 - **Evangelische Hochschule Hessen**: [Online language courses (Online-Sprachkurse)](https://www.eh-hessen.de/hochschule/einrichtungen/international-office/erasmus/studierende/auslandsstudium/) 🤖
@@ -266,6 +274,7 @@
 - **Ludwig-Maximilians-Universität München**: [Grammarly](https://www.lmu.de/de/die-lmu/struktur/zentrale-universitaetsverwaltung/it-services-division/it-servicedesk/zentrale-it-angebote/grammarly/) 🤖
 - **Technical University of Munich**: [Online German courses from the Virtual University of Bavaria](https://www.sprachenzentrum.tum.de/en/sz/languages/german/)
 - **Technische Hochschule Deggendorf**: [DAAD language certificate (DAAD Sprachzeugnis)](https://www.th-deg.de/de/studierende/awp-und-sprachenzentrum) 🤖
+- **Technische Hochschule Mittelhessen**: [EndNote](https://www.thm.de/bibliothek/lernortplus/software/literaturverwaltung) 🤖
 
 ## Hungary · 2 schools
 
@@ -280,8 +289,9 @@
 
 - **Urmia University**: [Grammarly](https://cl.urmia.ac.ir/fa) 🤖
 
-## Ireland · 2 schools
+## Ireland · 3 schools
 
+- **Dublin City University**: [Writing Centre & Learning Skills](https://www.dcu.ie/studentsupport/build-your-learning-confidence) 🤖
 - **University of Galway**: [NVivo](https://www.universityofgalway.ie/information-solutions-services/services-for-students/software/) 🤖, [EndNote](https://www.universityofgalway.ie/information-solutions-services/services-for-students/software/) 🤖
 - **University of Limerick**: [EndNote](https://www.ul.ie/itd/student-it-services/software-for-students) 🤖, [Regional Writing Centre tutoring](https://ul.ie/regional-writing-centre/faqs) 🤖
 
@@ -293,12 +303,13 @@
 - **University of Campania Luigi Vanvitelli**: [Rosetta Stone language courses](https://unina2.it/index.php/en/international/services-for-foreign-students/language-courses-rosetta-stone-platform) 🤖
 - **University of Catania**: [Language courses (CLA)](https://www.unict.it/it/internazionale) 🤖
 
-## Japan · 17 schools
+## Japan · 18 schools
 
 - **Bunka Gakuen University**: [Bunka Gakuen Costume Museum (文化学園服飾博物館)](https://bwu.bunka.ac.jp/campus-life/facility.php) 🤖
 - **Chukyo University**: [Tokugawa Art Museum (徳川美術館)](https://www.chukyo-u.ac.jp/support/studentlife/a12.html) 🤖, [Nagoya City Museum (名古屋市博物館)](https://www.chukyo-u.ac.jp/support/studentlife/a12.html) 🤖
 - **Hiroshima International University**: [Yamato Museum (大和ミュージアム)](https://www.hirokoku-u.ac.jp:443/student/support/museum.html) 🤖
 - **Japan Institute of the Moving Image**: [Language tutoring](https://www.eiga.ac.jp/en) 🤖
+- **Meikai University**: [National Museum of Nature and Science (国立科学博物館大学パートナーシップ)](https://www.meikai.ac.jp/campuslife/partnership/) 🤖
 - **Miyagi Gakuin Women's University**: [Miyagi Museum of Art (campus members)](https://www.mgu.ac.jp/campus/campuslife/campus_members/) 🤖
 - **Nagoya City University**: [Tokugawa Art Museum free entry (徳川美術館)](https://www.nagoya-cu.ac.jp/education/campus-life/museum/) 🤖, [Nagoya City Art Museum free entry (名古屋市美術館)](https://www.nagoya-cu.ac.jp/education/campus-life/museum/) 🤖
 - **Nagoya University**: [Tokugawa Art Museum free entry (徳川美術館)](https://www.nagoya-u.ac.jp/academics/campuslife/membership/index.html) 🤖
@@ -338,8 +349,9 @@
 - **Polish-Japanese Academy of Information Technology**: [Language courses (Darmowe kursy językowe)](https://pja.edu.pl/dla-kandydata/) 🤖
 - **VIZJA University**: [CELI Italian language exam](https://vizja.pl/specjalizacja/italianistyka/) 🤖
 
-## Portugal · 1 school
+## Portugal · 2 schools
 
+- **Universidade do Algarve**: [Portuguese language course (PLE)](https://www.ualg.pt/estudante) 🤖
 - **Universidade do Porto**: [EndNote](https://www.up.pt/portal/en/updigital/software/community/) 🤖
 
 ## Russia · 2 schools

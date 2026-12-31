@@ -170,3 +170,13 @@ how = "Sign in to myFSUVLab with your FSUID and password"
 source = "https://its.fsu.edu/services/it-professional-services/myfsuvlab"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Google AI for Education Accelerator"
+category = "learning"
+summary = "Free AI training provided through Google's AI for Education Accelerator program."
+who = "FSU students (also faculty and staff)"
+how = "Access through FSU ITS."
+source = "https://its.fsu.edu/"
+checked = 2026-12-31
+found_by = "script"

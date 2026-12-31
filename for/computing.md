@@ -3,7 +3,7 @@
 
 **Good for:** Writing code, putting a site or app online, practising cloud and databases.
 
-136 offers · 64 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+138 offers · 66 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -76,7 +76,7 @@
 - [Qt educational licence](https://www.qt.io/development/qt-educational-license): Build apps for desktop, phones and devices.
 - [AWS Educate](https://aws.amazon.com/education/awseducate/): Free cloud and AI lessons with hands-on labs from Amazon.
 
-## United States · 26 schools
+## United States · 27 schools
 
 - **California State University, Long Beach**: [Student Virtual Lab](https://www.csulb.edu/academic-technology-services/academic-technology-resources-for-students)
 - **California State University, Northridge**: [Azure Dev Tools for Teaching](https://www.csun.edu/it/software-services/learning-technologies) 🤖
@@ -101,6 +101,7 @@
 - **University of California, Berkeley**: [Jacobs Institute tool lending](https://life.berkeley.edu/borrowing-at-berkeley/)
 - **University of Houston-Downtown**: [Microsoft Azure Dev Tools for Teaching](https://www.uhd.edu/computing/uss/azure-dev-tools-for-teaching.aspx) 🤖
 - **University of Pittsburgh at Bradford**: [Microsoft Azure Dev Tools for Teaching](https://services.pitt.edu/TDClient/33/Portal/KB/Article/255/Getting-Started-with-Microsoft-Desktop-Software-for-Departments) 🤖
+- **University of Rochester**: [Azure Dev Tools for Teaching](https://tech.rochester.edu/software/microsoft-imagine/) 🤖
 - **University of Wyoming**: [Azure Dev Tools for Teaching](https://www.uwyo.edu/software/) 🤖
 - **Wilmington University**: [Adobe Creative Suite and SPSS virtual lab](https://www.wilmu.edu/techres/online-software-access-for-students.aspx) 🤖
 - **Winona State University**: [Azure Dev Tools for Teaching](https://www.winona.edu/student-life/support/tech-support/campus-software/) 🤖
@@ -136,6 +137,10 @@
 ## Finland · 1 school
 
 - **Häme University of Applied Sciences**: [HAMK Virtual Desktop](https://www.hamk.fi/opiskelijalle/palvelut-opiskelijalle/opiskelijan-it-palvelut/opiskelijan-it-ohjeet/) 🤖
+
+## France · 1 school
+
+- **Université d'Angers**: [Azure Dev Tools for Teaching](https://www.univ-angers.fr/fr/vie-des-campus/numerique/materiels-et-logiciels.html) 🤖
 
 ## Germany · 3 schools
 

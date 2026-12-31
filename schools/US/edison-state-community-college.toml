@@ -31,3 +31,13 @@ who = "All Edison State students"
 source = "https://www.edisonohio.edu/services-support/student-resources"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Snacks"
+category = "food"
+summary = "Quick free snacks available at Charger Stations across campus locations."
+who = "Students"
+how = "Visit a Charger Station at any Edison State campus location."
+source = "https://www.edisonohio.edu/student-life"
+checked = 2026-12-31
+found_by = "script"

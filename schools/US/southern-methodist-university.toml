@@ -54,3 +54,14 @@ limits = "Only a limited number of users can use it at once due to license restr
 source = "https://www.smu.edu/OIT/Services/StudentSoftwareInstalls"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free download of Microsoft 365 apps for active students."
+who = "Active SMU students"
+how = "Sign in with your @smu.edu email at smu.edu/microsoft365 or office.com and select Install Apps."
+limits = "Install on up to 10 devices; reverts to read-only after graduation or withdrawal."
+source = "https://www.smu.edu/oit/services/technology-purchases/student-purchases"
+checked = 2026-12-31
+found_by = "script"

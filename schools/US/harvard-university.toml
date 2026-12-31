@@ -32,3 +32,13 @@ limits = "Students must check the online calendar for screenings."
 source = "https://guides.library.harvard.edu/perks"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Cabot Sewing Station"
+category = "other"
+summary = "Free-to-use sewing station with sewing machines, tools, basic supplies for mending and simple textile projects, and workshops."
+who = "Harvard Library users / students"
+how = "Visit the Sewing Station at Cabot Library."
+source = "https://library.harvard.edu/libraries/cabot"
+checked = 2026-12-31
+found_by = "script"

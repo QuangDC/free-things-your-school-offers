@@ -11,3 +11,13 @@ how = "Subscribe via the library's New York Times link using your Truman email."
 source = "https://library.truman.edu/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Intramural sports"
+category = "culture"
+summary = "Free intramural team sports and single-day tournaments offered each semester; no experience needed."
+who = "Truman students, faculty, and staff"
+how = "Join or create a team via IMLeagues / Campus Recreation."
+source = "https://recreation.truman.edu/intramurals-home/"
+checked = 2026-12-31
+found_by = "script"

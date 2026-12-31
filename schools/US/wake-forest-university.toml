@@ -28,3 +28,14 @@ who = "Wake Forest students, faculty and staff with university accounts"
 source = "https://thestudio.wfu.edu/find-software/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Short-term confidential individual counseling within a brief therapy model for personal and mental health concerns."
+who = "Reynolda Campus students"
+how = "Call the University Counseling Center at (336) 758-5273; same-day scheduling during office hours."
+limits = "Short-term/brief therapy model."
+source = "https://counselingcenter.wfu.edu/individual-counseling/"
+checked = 2026-12-31
+found_by = "script"

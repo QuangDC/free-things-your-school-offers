@@ -3,9 +3,9 @@
 
 **Good for:** Wi-Fi, laundry, child care and other things that fit nowhere else.
 
-520 offers · 390 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+539 offers · 402 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
-## United States · 137 schools
+## United States · 141 schools
 
 - **Alamance Community College**: [OrbitNote](https://www.alamancecc.edu/campus-it/technology-tools.php) 🤖, [EquatIO](https://www.alamancecc.edu/campus-it/technology-tools.php) 🤖
 - **Albert Einstein College of Medicine**: [Zoom](https://it.einsteinmed.edu/about/) 🤖
@@ -27,7 +27,9 @@
 - **California State University Stanislaus**: [VoiceThread](https://www.csustan.edu/oit/contact-support/licensed-software-tools) 🤖, [Zoom](https://www.csustan.edu/oit/zoom-support) 🤖
 - **California State University, Long Beach**: [Dedoose](https://www.csulb.edu/information-technology/technology-deployment-services/campus-software) 🤖
 - **California State University, Northridge**: [Zoom](https://www.csun.edu/it/software-services/learning-technologies) 🤖
+- **Carroll Community College**: [Virtual Reality Lab](https://www.carrollcc.edu/resources/online-learning-technology/virtual-reality-lab/) 🤖
 - **Carthage College**: [Zoom](https://www.carthage.edu/academics/library/computer-technology-services/student-software/) 🤖
+- **Central Connecticut State University**: [Drop-In Child Care Center](https://www.ccsu.edu/making-it-possible) 🤖
 - **Central New Mexico Community College**: [Software access at Studio G](https://www.cnm.edu/depts/business-development/studio-g) 🤖
 - **Central Ohio Technical College**: [Zoom](https://www.cotc.edu/it-helpdesk) 🤖
 - **Clarkson University**: [Abaqus](https://bookstack.clarkson.edu/books/general-knowledge-base/page/software-for-home-use) 🤖, [Isight](https://bookstack.clarkson.edu/books/general-knowledge-base/page/software-for-home-use) 🤖, [Origin](https://bookstack.clarkson.edu/books/general-knowledge-base/page/software-for-home-use) 🤖, [Visio](https://bookstack.clarkson.edu/books/general-knowledge-base/page/software-for-home-use) 🤖
@@ -38,6 +40,7 @@
 - **Culver–Stockton College**: [Sled rentals](https://culver.edu/campus-life/wildcat-traditions/) 🤖
 - **CUNY Borough of Manhattan Community College**: [VoiceThread](https://www.bmcc.cuny.edu/academics/digitaleducation/student-support/software-for-students/) 🤖
 - **CUNY Kingsborough Community College**: [RefWorks](https://www.kbcc.cuny.edu/its/services.html) 🤖
+- **Daemen University**: [ScreenPal](https://howdoi.daemen.edu/article-categories/software-apps/) 🤖
 - **Dawson Community College**: [Student loan repayment help](https://www.dawson.edu/cost-affordability/financial-aid.html/title/loan-counseling) 🤖
 - **Delaware County Community College**: [Google Workspace](https://www.dccc.edu/about-dccc/office-of-information-technology/college-account-lifecycle/) 🤖
 - **Dickinson College**: [Windows 10 Education Edition](https://www.dickinson.edu/info/20198/technology_services/2209/student_computing_support/2) 🤖
@@ -51,6 +54,7 @@
 - **Germanna Community College**: [Zoom](https://germanna.edu/academic-center-excellence/technology-resources-students) 🤖
 - **Gettysburg College**: [Computer tech support (G-Tech)](http://www.gettysburg.edu/experience/information-technology/gtech-student-computing) 🤖
 - **Goldey-Beacom College**: [Zoom account for students](https://www.gbc.edu/academics/academic-resources/technology-services/technology-policies/) 🤖
+- **Harvard University**: [Cabot Sewing Station](https://library.harvard.edu/libraries/cabot) 🤖
 - **Heidelberg University**: [Google Workspace](https://www.heidelberg.edu/offices/computer-network-information-technology-cnit) 🤖
 - **Humboldt State University**: [Windows 11 Education](https://hsu-forms.humboldt.edu/software/) 🤖, [Snap 11 Professional](https://hsu-forms.humboldt.edu/software/) 🤖
 - **Illinois Wesleyan University**: [Google Workspace](https://www.iwu.edu/information-technology-services/purchasing-computer.html) 🤖
@@ -89,7 +93,7 @@
 - **Regent University**: [Google Workspace](https://www.regent.edu/information-technology/) 🤖
 - **Roger Williams University**: [Coursework software (Architecture School)](https://www.rwu.edu/academics/schools/architecture/architecture-resources/software) 🤖
 - **Roseman University of Health Sciences**: [Professional student portraits](https://www.roseman.edu/about/university-service-units/technology-services/) 🤖
-- **Saint Edward's University**: [Zoom](https://support.stedwards.edu/TDClient/96/Portal/KB/ArticleDet?ID=1101) 🤖
+- **Saint Edward's University**: [Zoom](https://support.stedwards.edu/TDClient/96/Portal/KB/ArticleDet?ID=1101) 🤖, [1Password](https://support.stedwards.edu/TDClient/96/Portal/KB/Article/1125/Technology-Discounts) 🤖, [Self-defense courses](https://www.stedwards.edu/campus-life/student-support/campus-safety/university-police) 🤖
 - **Saint Leo University**: [Zoom](https://www.saintleo.edu/student-experience/support/department-of-information-technology/new-student) 🤖
 - **Saint Vincent College**: [Computer repair and tech support](https://www.stvincent.edu/student-life/student-services/campus-technology.html) 🤖
 - **San Juan College**: [Technology coaching](https://mysjc.sanjuancollege.edu/techguide/) 🤖
@@ -159,7 +163,7 @@
 - **University of Western Australia**: [SOS Emergency Grant](https://www.uwa.edu.au/students/support/financial-assistance)
 - **UNSW Sydney**: [Gartner](https://www.unsw.edu.au/myit/services/software-applications/software-study) 🤖
 
-## United Kingdom · 26 schools
+## United Kingdom · 29 schools
 
 - **Futureworks**: [Avid Media Composer home licence](https://futureworks.ac.uk/course/film-editing-degree-manchester/)
 - **Imperial College London**: [Software Hub](https://www.imperial.ac.uk/admin-services/ict/new-to-imperial/students/software-for-your-course/) 🤖
@@ -171,15 +175,18 @@
 - **Royal Northern College of Music**: [Students' Union advice](https://www.rncm.ac.uk/about/rncm-raise-it/rncm-raise-it-support/) 🤖
 - **Scotland's Rural College (SRUC)**: [Virtual PC](https://www.sruc.ac.uk/study-with-us/student-life/student-support/it-support/) 🤖, [SketchUp](https://www.sruc.ac.uk/study-with-us/student-life/student-support/it-support/) 🤖
 - **Solihull College**: [Young adult carers support](https://www.solihull.ac.uk/about-us/student-services/) 🤖
+- **University of Aberdeen**: [SNAP Surveys](https://www.abdn.ac.uk/it/student/pcs/software-download-service/) 🤖
 - **University of Bath**: [Secure Downloads software area](https://www.bath.ac.uk/services/secure-downloads/)
 - **University of Birmingham**: [Guild Advice](https://intranet.birmingham.ac.uk/student/your-wellbeing/time-to-talk.aspx) 🤖
 - **University of Bolton**: [Chaplaincy support](https://greatermanchester.ac.uk/student-area/student-safety/dignity-at-study) 🤖
+- **University of Brighton**: [Students' Union advice and support](https://www.brighton.ac.uk/brighton-students/your-student-life/my-wellbeing/index.aspx) 🤖
 - **University of Cambridge**: [Trellix](https://www.it.cam.ac.uk/software-and-services/get-software) 🤖
 - **University of Cumbria**: [ATLAS.ti](https://my.cumbria.ac.uk/Student-Life/it-media/Computers-and-Software/Free-Software/) 🤖, [GMetrix](https://my.cumbria.ac.uk/Student-Life/it-media/Computers-and-Software/Free-Software/) 🤖, [Student Remote Desktop Service](https://my.cumbria.ac.uk/Student-Life/it-media/Computers-and-Software/Free-Software/) 🤖, [Sophos Home](https://my.cumbria.ac.uk/Student-Life/it-media/Computers-and-Software/Free-Software/) 🤖
 - **University of Exeter**: [ERDAS Imagine](https://www.exeter.ac.uk/departments/it/help/new/softwarecatalogue/erdas/) 🤖
 - **University of Kent**: [1TB cloud storage](https://student.kent.ac.uk/studies/tech-and-software-for-online-study)
 - **University of Salford**: [ClaroRead](https://www.salford.ac.uk/library/support/accessibility-in-the-library/software-accessibility) 🤖, [AutoCorrect](https://www.salford.ac.uk/library/support/accessibility-in-the-library/software-accessibility) 🤖
 - **University of Sheffield**: [Professional and academic software access](https://sheffield.ac.uk/it-services/prospective-students) 🤖
+- **University of Stirling**: [MindGenius](https://www.stir.ac.uk/student-life/support-wellbeing/student-support-services/accessibility-and-inclusion/assistive-technology/) 🤖
 - **University of Suffolk**: [Assistive software (ReadWriteGold)](https://www.uos.ac.uk/life-at-suffolk/student-life/disability--wellbeing/support-and-advice-for-current-students/) 🤖
 - **University of Sussex**: [Windows 10 Education](https://www.sussex.ac.uk/its/services/software) 🤖
 - **University of the Highlands and Islands**: [National Instruments software](https://www.uhi.ac.uk/en/lis/software-downloads/) 🤖, [Online Surveys](https://www.uhi.ac.uk/en/lis/software-downloads/) 🤖
@@ -229,8 +236,9 @@
 
 - **Virtual University of Burkina Faso**: [Student SIM card (Carte SIM étudiante)](https://uv.bf/faq/) 🤖
 
-## Canada · 15 schools
+## Canada · 16 schools
 
+- **Canadian Mennonite University**: [First-year dorm housing](https://www.cmu.ca/student-life/residence-life/free-dorm) 🤖
 - **Collège de Valleyfield**: [Antidote Web](https://www.cegepvalleyfield.ca/soutien-technologique-et-informatique/) 🤖
 - **Conestoga College**: [Bluebeam Revu](https://it.conestogac.on.ca/downloads) 🤖, [QuickBooks Online](https://it.conestogac.on.ca/downloads) 🤖
 - **Cégep de Saint-Félicien**: [Thrift store (Friperie Fil Vert)](https://cegepstfe.ca/association-etudiante/) 🤖
@@ -314,7 +322,7 @@
 - **Université Paris 8 Vincennes-Saint-Denis**: [Sports hall (Salle des sports)](https://www.univ-paris8.fr/-DU-Passerelle-de-FLE-pour-etudiant-e-s-en-exil-en-insertion-universitaire-) 🤖, [Student house (Maison de l’étudiant)](https://www.univ-paris8.fr/-DU-Passerelle-de-FLE-pour-etudiant-e-s-en-exil-en-insertion-universitaire-) 🤖
 - **Université Savoie Mont Blanc**: [Educational software (logiciels gratuits)](https://www.univ-smb.fr/vie-etudiante-campus/) 🤖
 
-## Germany · 32 schools
+## Germany · 35 schools
 
 - **Catholic University of Eichstätt-Ingolstadt**: [Citavi](https://www.ku.de/rechenzentrum/it-services/hard-und-software/software) 🤖, [MAXQDA Standard](https://www.ku.de/rechenzentrum/it-services/hard-und-software/software) 🤖
 - **Duale Hochschule Baden-Württemberg Villingen-Schwenningen**: [f4tranSkript](https://www.dhbw-vs.de/en/about-us/central-departments/it-service-center/software-24610139.html) 🤖, [f4analyse](https://www.dhbw-vs.de/en/about-us/central-departments/it-service-center/software-24610139.html) 🤖, [DATEV Students Online](https://www.dhbw-vs.de/en/about-us/central-departments/it-service-center/software-24610139.html) 🤖
@@ -329,9 +337,10 @@
 - **Hochschule Fulda**: [Sophos Home Commercial Edition](https://www.hs-fulda.de/hochschule/zentrale-einheiten/rechenzentrum/service-desk-fuer-studierende/infos-fuer-erstis) 🤖
 - **Hochschule für Musik und Theater Leipzig**: [Speicherwolke Uni Leipzig](https://www.hmt-leipzig.de/service/it/datenaustausch) 🤖
 - **Hochschule Osnabrück**: [NetCase](https://www.hs-osnabrueck.de/servicedesk/weitere-it-dienste/) 🤖, [Academic Cloud](https://www.hs-osnabrueck.de/en/servicedesk/other-it-services/) 🤖, [Zoom](https://www.hs-osnabrueck.de/en/servicedesk/other-it-services/) 🤖
-- **Hochschule Trier**: [3DEXPERIENCE](https://www.hochschule-trier.de/hauptcampus/technik/labor-fuer-digitale-produktentwicklung-und-fertigung-ldpf/laborausstattung/software) 🤖
+- **Hochschule Trier**: [3DEXPERIENCE](https://www.hochschule-trier.de/hauptcampus/technik/labor-fuer-digitale-produktentwicklung-und-fertigung-ldpf/laborausstattung/software) 🤖, [Unipark](https://www.hochschule-trier.de/en/main-campus/wirtschaft/study/advice-service/software-for-students) 🤖
 - **Hochschule Wismar**: [DATEV Students online](https://www.hs-wismar.de/hochschule/einrichtungen/itsmz/it-info/) 🤖, [Citavi](https://www.hs-wismar.de/hochschule/einrichtungen/itsmz/it-info/) 🤖
 - **Hochschule Zittau/Görlitz (FH)**: [Mathcad](https://hrz.hszg.de/hard-software/software-fuer-studierende) 🤖
+- **htw saar**: [Colourbox Educational](https://www.htwsaar.de/english/welcome/software-and-literature-resources-for-university-employees) 🤖, [Think-cell](https://www.htwsaar.de/english/welcome/software-and-literature-resources-for-university-employees) 🤖
 - **HTWK Leipzig**: [Sophos Home Premium](https://itsz.htwk-leipzig.de/dienste/software/antiviren-software) 🤖
 - **Justus Liebig Universität Gießen**: [Citavi](https://www.uni-giessen.de/de/fbz/svc/hrz/svc/services/softwarelizenzen/citavi) 🤖
 - **Katholische Hochschule Freiburg**: [Citavi](https://www.kh-freiburg.de/de/hochschule/it-abteilung) 🤖, [think-cell](https://www.kh-freiburg.de/de/hochschule/it-abteilung) 🤖
@@ -341,6 +350,8 @@
 - **Munich School of Philosophy**: [Citavi](https://hfph.de/studierende/infohub/it-fuer-studierende/) 🤖
 - **Nordakademie**: [Citavi](https://www.nordakademie.de/deine-nordakademie/bibliothek/) 🤖
 - **RWTH Aachen University**: [Invention and patent consultation](https://www.rwth-aachen.de/cms/root/transfer/Intellectual-Property/~bpgsvq/Erfindung-oder-Software-melden/lidx/1/) 🤖
+- **Technische Hochschule Mittelhessen**: [Citavi](https://www.thm.de/bibliothek/lernortplus/software/literaturverwaltung) 🤖, [Overleaf](https://www.thm.de/bibliothek/lernortplus/software/latex) 🤖, [Anaconda Academic](https://www.thm.de/its/it-lizenzmanagement/softwareangebot/anaconda.html) 🤖
+- **Technische Universität Berlin**: [Polyspace](https://www.tu.berlin/en/campusmanagement/about/legal-provisions/framework-contracts-software-licensing-conditions/mathworks-campus-license) 🤖, [RoadRunner](https://www.tu.berlin/en/campusmanagement/about/legal-provisions/framework-contracts-software-licensing-conditions/mathworks-campus-license) 🤖
 - **Technische Universität Dortmund**: [Think-cell](https://service.tu-dortmund.de/software) 🤖
 - **Theologische Hochschule Elstal**: [Citavi](https://www.th-elstal.de/im-studium/studium/unterrichtsmaterialien/literaturverwaltung-citavi) 🤖
 - **Universität des Saarlandes**: [University sports courses (UNISPORT)](https://www.uni-saarland.de/einrichtung/unisport.html) 🤖
@@ -389,7 +400,7 @@
 
 - **Tel Aviv University**: [Vgate](https://www.tau.ac.il/students/free-digital-tools) 🤖
 
-## Italy · 8 schools
+## Italy · 9 schools
 
 - **Academy of Fine Arts, Florence**: [EPico!](https://www.accademia.firenze.it/it/studenti-2/studenti-dsa) 🤖
 - **Accademia italiana**: [Housing search help](http://www.accademiaitaliana.com/en/services/housing) 🤖, [Residence permit help](http://www.accademiaitaliana.com/en/services) 🤖
@@ -399,6 +410,7 @@
 - **Scuola Normale Superiore**: [Accommodation (alloggio)](https://www.sns.it/it/5x1000-alla-normale) 🤖
 - **Siena Conservatory**: [Student housing](https://conservatoriosiena.it/studiare-con-noi/borse-di-studio/) 🤖
 - **Suor Orsola Benincasa University of Naples**: [Google Workspace](https://www.unisob.na.it/ateneo/a004_d.htm) 🤖
+- **University of Palermo**: [Anti-violence desk (Sportello antiviolenza)](https://www.unipa.it/La-violenza-comincia-anche-dalle-parole-UniPa-d-voce-a-studentesse-e-studenti-contro-stereotipi-e-discriminazioni-/) 🤖
 
 ## Japan · 15 schools
 

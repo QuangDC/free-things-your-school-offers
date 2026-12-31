@@ -32,3 +32,13 @@ limits = "$5 in fall, spring and summer (color costs more); unused allotment exp
 source = "https://bluegrass.kctcs.edu/current-students/academic-resources/printing.aspx"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free license of Microsoft Office 365 applications for all KCTCS students."
+who = "All KCTCS students"
+how = "Access through KCTCS student academic technology resources."
+source = "https://kctcs.edu/current-students/academic-resources/technology-recommendations.aspx"
+checked = 2026-12-31
+found_by = "script"

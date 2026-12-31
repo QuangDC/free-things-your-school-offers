@@ -1,13 +1,13 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # University of Sussex
 
-**4 offers** · [School website](https://www.sussex.ac.uk/) · [All schools in United Kingdom](../GB.md) · [Edit this school](../../schools/GB/university-of-sussex.toml)
+**6 offers** · [School website](https://www.sussex.ac.uk/) · [All schools in United Kingdom](../GB.md) · [Edit this school](../../schools/GB/university-of-sussex.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 4
+## Software and subscriptions · 6
 
-[MATLAB](http://www.sussex.ac.uk/its/services/software/owncomputer/matlab), [Microsoft 365](https://www.sussex.ac.uk/study/student-life/studying/academic-facilities), [SPSS statistics software](https://www.sussex.ac.uk/study/student-life/studying/academic-facilities), [Windows 10 Education](https://www.sussex.ac.uk/its/services/software)
+[LinkedIn Learning](https://www.sussex.ac.uk/its/student), [MATLAB](http://www.sussex.ac.uk/its/services/software/owncomputer/matlab), [Microsoft 365](https://www.sussex.ac.uk/study/student-life/studying/academic-facilities), [OneDrive (1TB)](https://www.sussex.ac.uk/its/student), [SPSS statistics software](https://www.sussex.ac.uk/study/student-life/studying/academic-facilities), [Windows 10 Education](https://www.sussex.ac.uk/its/services/software)
 
 Details for each one are under its field below.
 
@@ -19,9 +19,14 @@ Details for each one are under its field below.
 
 - **[SPSS statistics software](https://www.sussex.ac.uk/study/student-life/studying/academic-facilities)**: SPSS for statistics and data analysis. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
-## Papers, notes and storage · 1
+## Business, economics and marketing · 1
+
+- **[LinkedIn Learning](https://www.sussex.ac.uk/its/student)**: Free account with access to over 16,000 online courses to develop IT, study, and career skills. Activate your LinkedIn Learning account through the IT Services student page. *For: University of Sussex students.* Also for: Help with classes, Finding a job. Checked 2026-12-31 ✅ 🤖
+
+## Papers, notes and storage · 2
 
 - **[Microsoft 365](https://www.sussex.ac.uk/study/student-life/studying/academic-facilities)**: Microsoft Office apps such as Word, Excel and PowerPoint. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[OneDrive (1TB)](https://www.sussex.ac.uk/its/student)**: 1 TB of free online cloud storage for university work through OneDrive. 1 TB storage. Sign in to Office 365 / OneDrive with your @sussex.ac.uk username and password. *For: Current University of Sussex students (also staff).* Checked 2026-12-31 ✅ 🤖
 
 ## Everything else · 1
 

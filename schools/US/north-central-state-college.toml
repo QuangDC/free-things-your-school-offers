@@ -33,3 +33,14 @@ limits = "Installable on up to 5 personal devices."
 source = "https://ncstatecollege.edu/help-desk/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential evaluation, brief counseling, and referral services through the Student Assistance Program (New Directions)."
+who = "Students currently enrolled in North Central State College credit classes"
+how = "Contact a Student Success Coach/Advisor in the Student Success Center or call New Directions at 419-529-9941."
+limits = "Some limitations may apply to certain services or number of sessions."
+source = "https://ncstatecollege.edu/student-services/personal-counseling/"
+checked = 2026-12-31
+found_by = "script"

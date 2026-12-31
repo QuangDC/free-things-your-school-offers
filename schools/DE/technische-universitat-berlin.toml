@@ -11,3 +11,57 @@ how = "Log in with your TUB account via the tubCloud link on the TU Berlin IT se
 source = "https://www.tu.berlin/en/studying/organizing-your-studies/it-services"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "MATLAB"
+category = "software"
+summary = "MATLAB and all toolboxes for technical computing, available on university and personal devices."
+who = "TU Berlin students and staff (not non-university members or guest auditors)"
+how = "Sign in via Shibboleth with your TUB account at mathworks.com/academia/tah-portal/tu-berlin-31461245.html."
+limits = "Teaching and non-commercial research only (no third-party funded projects); annual reactivation required."
+source = "https://www.tu.berlin/en/campusmanagement/about/legal-provisions/framework-contracts-software-licensing-conditions/mathworks-campus-license"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Simulink"
+category = "software"
+summary = "System modeling and simulation software included in the TU Berlin MathWorks campus license."
+who = "TU Berlin students and staff (not non-university members or guest auditors)"
+how = "Sign in via Shibboleth with your TUB account at mathworks.com/academia/tah-portal/tu-berlin-31461245.html."
+limits = "Teaching and non-commercial research only; annual reactivation required."
+source = "https://www.tu.berlin/en/campusmanagement/about/legal-provisions/framework-contracts-software-licensing-conditions/mathworks-campus-license"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Polyspace"
+category = "software"
+summary = "Code analysis software checking coding rules, security vulnerabilities, metrics, and bugs."
+who = "TU Berlin students and staff (not non-university members or guest auditors)"
+how = "Request a license through the ZECM ticketing system."
+limits = "Single-user license; teaching and non-commercial research only."
+source = "https://www.tu.berlin/en/campusmanagement/about/legal-provisions/framework-contracts-software-licensing-conditions/mathworks-campus-license"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "RoadRunner"
+category = "software"
+summary = "MathWorks software included in the TU Berlin campus license."
+who = "TU Berlin students and staff (not non-university members or guest auditors)"
+how = "Request a license through the ZECM ticketing system."
+limits = "Single-user license; teaching and non-commercial research only."
+source = "https://www.tu.berlin/en/campusmanagement/about/legal-provisions/framework-contracts-software-licensing-conditions/mathworks-campus-license"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Microsoft 365 license provided under TU Berlin's Microsoft EES campus agreement."
+who = "TU Berlin students and employees"
+how = "Access through ZECM / TU Berlin campus management."
+source = "https://www.tu.berlin/campusmanagement/angebot"
+checked = 2026-12-31
+found_by = "script"

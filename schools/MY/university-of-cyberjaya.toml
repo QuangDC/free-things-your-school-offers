@@ -33,3 +33,13 @@ limits = "Access by request; no price stated"
 source = "https://www.cyberjaya.edu.my/campus-life/library-digital-learning"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Little Free Library"
+category = "library"
+summary = "Community shelf in the library where you can pick up a free book to read, borrow, or keep."
+who = "University of Cyberjaya students and library visitors"
+how = "Pick up a book directly at the library; no registration required."
+source = "https://www.cyberjaya.edu.my/campus-life/library-facilities-services"
+checked = 2026-12-31
+found_by = "script"

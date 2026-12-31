@@ -12,3 +12,24 @@ limits = "Study and basic research use only; valid until exmatriculation."
 source = "https://www.hochschule-trier.de/hauptcampus/technik/labor-fuer-digitale-produktentwicklung-und-fertigung-ldpf/laborausstattung/software"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Seafile"
+category = "storage"
+summary = "Cloud storage platform to back up, sync across devices, and share personal files with other users."
+who = "All Trier University of Applied Sciences students"
+how = "Register with Seafile via the university software page."
+source = "https://www.hochschule-trier.de/en/main-campus/wirtschaft/study/advice-service/software-for-students"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Unipark"
+category = "software"
+summary = "Online survey platform for seminar papers and theses."
+who = "Business School students at Trier University of Applied Sciences"
+how = "Email Michael Ziegelmayer with your project and project supervisor to request a free temporary ID."
+limits = "Business School students only; temporary identifier."
+source = "https://www.hochschule-trier.de/en/main-campus/wirtschaft/study/advice-service/software-for-students"
+checked = 2026-12-31
+found_by = "script"

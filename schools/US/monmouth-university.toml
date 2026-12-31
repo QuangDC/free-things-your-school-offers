@@ -21,3 +21,24 @@ how = "Borrow one at the Monmouth University Library."
 source = "https://library.monmouth.edu/about/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free copy of the Microsoft Office suite through student Office 365 accounts."
+who = "Currently enrolled Monmouth University students"
+how = "Install via your Office 365 account following the IT Install Office guide."
+source = "https://www.monmouth.edu/technology/new-to-mu/recommended-hardware-and-software/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free brief, episodic counseling through Counseling and Prevention Services (CPS) for eligible Monmouth University students."
+who = "Currently enrolled students attending classes, or eligible athletes/student employees"
+how = "Visit the CPS Office (3rd floor, Stafford Student Center) or use the Student Health Portal."
+limits = "Must be physically present in New Jersey during sessions; student-employees who are university employees must use EAP."
+source = "https://www.monmouth.edu/counseling/"
+checked = 2026-12-31
+found_by = "script"
