@@ -13,7 +13,7 @@ Details for each one are under its field below.
 
 ## Writing, languages, journalism and humanities · 1
 
-- **[New York Times](https://libraryhelp.emoryhenry.edu/faq/271351)**: Digital access to the New York Times. *For: Students and staff.* Checked 2026-12-30 ❔ 🤖
+- **[New York Times](https://libraryhelp.emoryhenry.edu/faq/271351)**: Digital access to the New York Times. On the library's New York Times guide, click 'Set Up or New Pass'. *For: Students and staff.* Checked 2026-12-30 ❔ 🤖
 
 ## Papers, notes and storage · 1
 
@@ -21,4 +21,4 @@ Details for each one are under its field below.
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.emoryhenry.edu/counseling-services/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.emoryhenry.edu/counseling-services/)**: Free, confidential counseling. No session cap, but services are mainly short-term. Call, stop by 220 Wiley Hall (Marion: Suite B136) or fill in the online referral form. *For: All Emory & Henry students.* Checked 2026-12-30 ✅ 🤖

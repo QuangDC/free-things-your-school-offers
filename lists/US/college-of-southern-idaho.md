@@ -17,12 +17,12 @@ Details for each one are under its field below.
 
 ## Help with classes · 1
 
-- **[Brainfuse](https://www.csi.edu/apps/default.aspx)**: Live online tutoring. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Brainfuse](https://www.csi.edu/apps/default.aspx)**: Live online tutoring. Follow the login instructions on the CSI apps page, or open Brainfuse in the CSI App. *For: Current CSI students.* Checked 2026-12-30 ✅ 🤖
 
 ## Food · 1
 
-- **[Food pantry](https://www.csi.edu/gilberts-pantry/default.aspx)**: Groceries from the school's food pantry. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
+- **[Food pantry](https://www.csi.edu/gilberts-pantry/default.aspx)**: Groceries from the school's food pantry. Submit the Gilbert Pantry Food Request with your CSI login and pick up in Taylor 235. *For: Current CSI students, faculty and staff.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.csi.edu/counseling-services/default.aspx)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.csi.edu/counseling-services/default.aspx)**: Talk with a counsellor through the school. Online BetterMynd sessions are free only after an assessment by CSI Counseling. Call (208) 732-6260 or drop by Taylor Building 202. *For: Students.* Checked 2026-12-30 ✅ 🤖

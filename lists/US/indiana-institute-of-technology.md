@@ -7,4 +7,4 @@
 
 ## Help with classes · 1
 
-- **[Tutoring](https://studentsuccess.indianatech.edu/traditional/services/tutoring/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://studentsuccess.indianatech.edu/traditional/services/tutoring/)**: Peer tutoring in the Tutoring Center and online tutoring through Tutor.com. Peer tutoring is free for traditional undergraduates; Tutor.com is 500 minutes per student and only for listed courses. Book a peer tutor on the Peer Tutor Bookings page, or open Tutor.com from a Canvas course. *For: Students.* Checked 2026-12-30 ✅ 🤖

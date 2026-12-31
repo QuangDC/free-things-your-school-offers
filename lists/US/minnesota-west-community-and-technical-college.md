@@ -17,12 +17,12 @@ Details for each one are under its field below.
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.mnwest.edu/student-services/tutoring.php)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.mnwest.edu/student-services/tutoring.php)**: Free in-person and online tutoring, plus 24/7 Tutor.com. Peer tutors are unavailable in summer; in-person times vary by campus. In Navigate360 click Appointments, then Schedule an Appointment and choose Tutoring; Tutor.com is in D2L. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Getting around · 1
 
-- **[Intercampus shuttle](https://www.mnwest.edu/student-life/intercampus-shuttle.php)**: A free shuttle service that moves students between the college's campuses. Limited number of seats. If the shuttle is full, students go on a waitlist and are notified when a seat opens. *For: Current registered students.* Checked 2026-12-31 ✅ 🤖
+- **[Intercampus shuttle](https://www.mnwest.edu/student-life/intercampus-shuttle.php)**: Free shuttle between the Worthington, Jackson and Luverne campuses. Monday-Thursday in fall and spring, based on need; limited seats with a waitlist. Fill out the shuttle form on the college's page. *For: Current registered students.* Checked 2026-12-31 ✅ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[Togetherall](https://www.mnwest.edu/student-services/health-safety/mental-health-and-wellness/togetherall-peer-to-peer-support.php)**: Anonymous online peer support for mental health. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Togetherall](https://www.mnwest.edu/student-services/health-safety/mental-health-and-wellness/togetherall-peer-to-peer-support.php)**: Free 24/7 anonymous online peer support, moderated by clinicians. Go to Togetherall.com, choose Join for free and use your student email. *For: Students.* Checked 2026-12-30 ✅ 🤖

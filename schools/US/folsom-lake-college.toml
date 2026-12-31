@@ -6,25 +6,28 @@ website = "https://flc.losrios.edu/"
 name = "Tutoring"
 category = "learning"
 summary = "Tutoring outside class to help with your courses."
-who = "Students."
+who = "Currently enrolled Folsom Lake College students"
+limits = "Only for subjects you are taking now; online tutoring is limited to certain courses."
 source = "https://flc.losrios.edu/student-resources/tutoring-and-academic-assistance"
 checked = 2026-12-30
 found_by = "script"
 
 [[offers]]
-name = "Bus, shuttle or transit rides"
+name = "Transit pass and free El Dorado County bus rides"
 category = "transport"
 summary = "Rides on a campus shuttle or local public transport."
-who = "Students."
+who = "Students with 1+ units in spring or fall, and all summer students"
+limits = "Pass is paid through a student fee; not for dual enrollment, apprenticeship, study abroad and some other groups."
 source = "https://flc.losrios.edu/student-resources/technology-resources/apps-and-software-for-students/sacramento-regional-transit-transit-connect-and-universal-transit-pass"
 checked = 2026-12-30
 found_by = "script"
 
 [[offers]]
-name = "Legal help"
+name = "Immigration legal consultations"
 category = "other"
-summary = "Basic legal advice or help."
-who = "Students."
+summary = "Free virtual and in-person immigration consultations through CHIRLA, including DACA renewals and naturalization."
+who = "Currently enrolled Los Rios students (also staff and faculty)"
+how = "Book a CHIRLA appointment through Find Your Ally; drop-ins are also welcome."
 source = "https://flc.losrios.edu/student-resources/support-services/undocu-falcons-center/legal-services-for-undocumented-students"
 checked = 2026-12-30
 found_by = "script"

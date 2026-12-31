@@ -11,4 +11,4 @@
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.bw.edu/about/offices/counseling/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.bw.edu/about/offices/counseling/)**: Talk with a counsellor through the school. Individual, group and urgent counseling are free; psychiatry services cost a fee. Call (440) 826-2180 or stop in at the BW Health Center. *For: Students.* Checked 2026-12-30 ✅ 🤖

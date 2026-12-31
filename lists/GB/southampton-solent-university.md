@@ -7,7 +7,7 @@
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://www.solent.ac.uk/facilities/library)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://www.solent.ac.uk/facilities/library)**: Laptops provided by the school. One week per loan; over 100 laptops. *For: Students.* Checked 2026-12-30 ❔ 🤖
 
 ## Health, counselling and gym · 1
 

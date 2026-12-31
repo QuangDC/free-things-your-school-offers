@@ -21,7 +21,7 @@ Details for each one are under its field below.
 
 ## Papers, notes and storage · 1
 
-- **[Microsoft 365](https://information-services.ed.ac.uk/help-consultancy/is-skills/programmes-courses-and-toolkits/tailored-courses-and-presentations/making-the-most-of-it)**: Full Microsoft Office software, including Word, Excel and PowerPoint, free for enrolled students. Can be installed on up to five devices for the whole time you are a student. *For: Current University of Edinburgh students.* Checked 2026-12-31 ✅ 🤖
+- **[Microsoft 365](https://information-services.ed.ac.uk/help-consultancy/is-skills/programmes-courses-and-toolkits/tailored-courses-and-presentations/making-the-most-of-it)**: Full Microsoft Office software, including Word, Excel and PowerPoint, free for enrolled students. Can be installed on up to five devices for the whole time you are a student. Use 'Download Microsoft Office', signing in with your University account. *For: Current University of Edinburgh students.* Checked 2026-12-31 ✅ 🤖
 
 ## Getting around · 1
 

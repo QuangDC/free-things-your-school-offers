@@ -13,7 +13,7 @@ Details for each one are under its field below.
 
 ## Papers, notes and storage · 2
 
-- **[Microsoft 365](https://www.dakotacollege.edu/student-life/computer-services/microsoft-office-365)**: Microsoft Office apps such as Word, Excel and PowerPoint. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Microsoft 365](https://www.dakotacollege.edu/student-life/computer-services/microsoft-office-365)**: Microsoft Office apps such as Word, Excel and PowerPoint. While enrolled; up to 5 devices. Log in to the NDUS Office 365 site with your NDUS credentials and click Install Office. *For: Students.* Checked 2026-12-30 ✅ 🤖
 - **[OneDrive](https://www.dakotacollege.edu/student-life/computer-services/microsoft-office-365)**: Cloud storage for your documents, included with Microsoft 365. 1 TB; usable while enrolled; Microsoft 365 on up to 5 devices. Comes with Microsoft 365; download through your student email account. *For: DCB students.* Checked 2026-12-31 ❔ 🤖
 
 ## Help with classes · 1
@@ -22,4 +22,4 @@ Details for each one are under its field below.
 
 ## Health, counselling and gym · 1
 
-- **[Mental health counseling](https://www.dakotacollege.edu/student-life/counseling)**: Mental health counseling services run by the college for its students. *For: DCB students.* Checked 2026-12-31 ✅ 🤖
+- **[Mental health counseling](https://www.dakotacollege.edu/student-life/counseling)**: Mental health counseling services run by the college for its students. Book through the counselling page or call 701-228-5636 (Thatcher Hall 1109). *For: DCB students.* Checked 2026-12-31 ✅ 🤖

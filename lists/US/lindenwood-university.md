@@ -21,4 +21,4 @@ Details for each one are under its field below.
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.lindenwood.edu/academics/support-resources/student-academic-and-support-services/academic-support-services/tutor-services/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.lindenwood.edu/academics/support-resources/student-academic-and-support-services/academic-support-services/tutor-services/)**: Tutoring outside class to help with your courses. Online tutoring: 10 free hours per semester. Online tutoring through Canvas; drop in at campus centres such as the Math Success Center. *For: Students.* Checked 2026-12-30 ✅ 🤖

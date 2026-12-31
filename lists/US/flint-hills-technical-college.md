@@ -7,4 +7,4 @@
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://fhtc.edu/academics/college-resources/library/)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://fhtc.edu/academics/college-resources/library/)**: Check out a laptop through the Academic Resource Center. Call 620-341-1357 or Student Services at 620-341-1300. *For: Students.* Checked 2026-12-30 ❔ 🤖

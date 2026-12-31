@@ -7,6 +7,7 @@ name = "Tutoring"
 category = "learning"
 summary = "Tutoring outside class to help with your courses."
 who = "Students."
+how = "Check in at the TLC front desk with your COC ID; staff register you in the free course NC.TUTR-94."
 source = "https://www.canyons.edu/academics/tlc/"
 checked = 2026-12-30
 found_by = "script"
@@ -14,17 +15,21 @@ found_by = "script"
 [[offers]]
 name = "Free printing"
 category = "printing"
-summary = "A number of free printed pages or free printing on campus."
-who = "Students."
+summary = "$16 of free black-and-white or color printing each month at Wepa stations."
+who = "Currently enrolled students who have paid the Student Support Fee"
+how = "Download the Wepa app, create an account and send jobs to any Wepa station."
+limits = "$16 per month; unused amount does not roll over."
 source = "https://www.canyons.edu/studentservices/campuslife/ssfbenefits/wepa-index.php"
 checked = 2026-12-30
 found_by = "script"
 
 [[offers]]
-name = "Legal help"
+name = "Immigration legal services"
 category = "other"
-summary = "Basic legal advice or help."
+summary = "Free virtual immigration legal services from Immigrant Legal Defense, such as DACA and citizenship."
 who = "Students."
+how = "Make an appointment from the college immigration page, entering College of the Canyons."
+limits = "Immigration matters only; virtual appointments."
 source = "https://www.canyons.edu/studentservices/immigration/"
 checked = 2026-12-30
 found_by = "script"

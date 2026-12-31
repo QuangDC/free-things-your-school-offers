@@ -7,7 +7,7 @@
 
 ## Printing · 1
 
-- **[Free printing](https://library.gmu.edu/research-posters)**: A number of free printed pages or free printing on campus. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
+- **[Free research poster printing](https://library.gmu.edu/research-posters)**: Free wide-format printing of research posters at Fenwick Library, with design consultations. Academic posters only; 2 per week; one side at most 36 inches. Submit a poster request with your @gmu.edu email at least 3 business days ahead. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
 
 ## Getting around · 1
 

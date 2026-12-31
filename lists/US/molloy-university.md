@@ -7,4 +7,4 @@
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.molloy.edu/student-life/student-affairs/health-and-wellness/scc/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.molloy.edu/student-life/student-affairs/health-and-wellness/scc/)**: Free individual, couples and group counseling. Short-term; longer care is referred off campus. Call 516-323-3484, stop by Public Square 030, or walk in weekdays 3-4 pm. *For: Currently enrolled Molloy students.* Checked 2026-12-30 ✅ 🤖

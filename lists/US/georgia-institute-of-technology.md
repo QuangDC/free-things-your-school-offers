@@ -11,7 +11,7 @@
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://library.gatech.edu/spaces-technology/gadgets)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://library.gatech.edu/spaces-technology/gadgets)**: Laptops provided by the school. 24-hour loan, no renewals, one at a time; overdue fines apply. Request at the Library INFODesk (instant checkout). *For: Students.* Checked 2026-12-30 ❔ 🤖
 
 ## Finding a job · 1
 

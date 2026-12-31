@@ -14,11 +14,11 @@ Details for each one are under its field below.
 ## Papers, notes and storage · 2
 
 - **[Google Drive storage for students](https://www.angelina.edu/technology-tools/)**: Students get a Google Drive storage allowance from the college. Storage limit for students is 20 GB. *For: Students.* Checked 2026-12-31 ✅ 🤖
-- **[Microsoft 365](https://www.angelina.edu/technology-tools/)**: Microsoft Office apps such as Word, Excel and PowerPoint. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Microsoft 365](https://www.angelina.edu/technology-tools/)**: Microsoft Office apps such as Word, Excel and PowerPoint. Create an account with your AC email. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.angelina.edu/tutoring/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.angelina.edu/tutoring/)**: Tutoring outside class to help with your courses. Current AC students; Tutor.com limited to five hours per semester. Visit Library Room 202 or email tutoring@angelina.edu. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Food · 1
 

@@ -3,15 +3,6 @@ country = "US"
 website = "https://www.coa.edu/"
 
 [[offers]]
-name = "Bus, shuttle or transit rides"
-category = "transport"
-summary = "Rides on a campus shuttle or local public transport."
-who = "Students."
-source = "https://www.coa.edu/about/dorr-museum/"
-checked = 2026-12-30
-found_by = "script"
-
-[[offers]]
 name = "Counselling"
 category = "health"
 summary = "Talk with a counsellor through the school."
@@ -21,10 +12,10 @@ checked = 2026-12-30
 found_by = "script"
 
 [[offers]]
-name = "Campus gym"
+name = "Free YMCA membership"
 category = "health"
-summary = "Use of the campus fitness or recreation center."
-who = "Students."
+summary = "Membership at the local YMCA with fitness classes, pool, weight room and indoor track."
+who = "All College of the Atlantic students"
 source = "https://www.coa.edu/student-life/student-activities/"
 checked = 2026-12-30
 found_by = "script"
@@ -33,7 +24,9 @@ found_by = "script"
 name = "TimelyCare"
 category = "health"
 summary = "Online counselling and health support."
-who = "Students."
+who = "Enrolled College of the Atlantic students"
+how = "Go to timelycare.com/COA or download the TimelyCare app."
+limits = "Scheduled counselling: 12 visits per year; ends with your last day of classes."
 source = "https://www.coa.edu/student-life/health-wellness/timelycare/"
 checked = 2026-12-30
 found_by = "script"
@@ -43,6 +36,7 @@ name = "Microsoft 365"
 category = "software"
 summary = "Word, Excel, PowerPoint and other Office apps, provided to enrolled students through the college."
 who = "Enrolled College of the Atlantic students"
+how = "Sign in to Office 365 with your COA network credentials."
 limits = "Install on up to five personal devices"
 source = "https://www.coa.edu/resources/computer-services/"
 checked = 2026-12-31
@@ -53,6 +47,7 @@ name = "Adobe Creative Cloud apps"
 category = "software"
 summary = "Photoshop, Illustrator, InDesign and related Adobe creative apps, available to students at no cost."
 who = "Enrolled College of the Atlantic students"
+how = "Go to adobe.com and sign in with your COA credentials."
 limits = "Install on up to three personal devices"
 source = "https://www.coa.edu/resources/computer-services/"
 checked = 2026-12-31

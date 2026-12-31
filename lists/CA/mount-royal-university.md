@@ -17,8 +17,8 @@ Details for each one are under its field below.
 
 ## AI tools · 1
 
-- **[Google Gemini](https://www.mtroyal.ca/AI/index.htm)**: Google's AI assistant through your school account. *For: Students and staff.* Checked 2026-12-30 ❔ 🤖
+- **[Google Gemini](https://www.mtroyal.ca/AI/index.htm)**: Google's AI assistant through your school account. Sign in to Gemini with your mtroyal.ca Google account. *For: Students and staff.* Checked 2026-12-30 ❔ 🤖
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://library.mtroyal.ca/borrowing)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://library.mtroyal.ca/borrowing)**: Laptops provided by the school. Loans 1 day to 3 weeks; late laptops cost $10 a day, up to $180. Borrow from the library's Equipment Catalogue. *For: Students.* Checked 2026-12-30 ❔ 🤖

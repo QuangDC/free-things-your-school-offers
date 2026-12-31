@@ -17,21 +17,21 @@ Details for each one are under its field below.
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.goldenwestcollege.edu/tlc/index.html)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.goldenwestcollege.edu/tlc/index.html)**: Tutoring outside class to help with your courses. Drop in or book at the Learning Resources Center, first floor, or use the Virtual Front Desk. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://www.goldenwestcollege.edu/student-resources/index.html)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Free OCTA bus pass](https://www.goldenwestcollege.edu/student-resources/index.html)**: A free OCTA bus pass for Golden West College students. Ask through the OCTA Free Bus Program or GWC Basic Needs. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Food · 1
 
-- **[Food pantry](https://www.goldenwestcollege.edu/basic-needs/index.html)**: Groceries from the school's food pantry. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Food pantry](https://www.goldenwestcollege.edu/basic-needs/index.html)**: Groceries from the school's food pantry. Visit The Stand, or contact Basic Needs in the Recreation Building, Room 100. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 2
 
-- **[Counselling](https://www.goldenwestcollege.edu/student-health-center/mental-health/index.html)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
-- **[TimelyCare](https://www.goldenwestcollege.edu/student-health-center/timelycare/index.html)**: Online counselling and health support. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.goldenwestcollege.edu/student-health-center/mental-health/index.html)**: Talk with a counsellor through the school. Brief therapy, about 8 sessions; refundable $10 deposit for in-person visits. Call 714-895-8379 or come to the Student Health Center. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[TimelyCare](https://www.goldenwestcollege.edu/student-health-center/timelycare/index.html)**: Online counselling and health support. 12 scheduled counseling visits a year; requires the Student Health Fee. Log in at timelycare.com/goldenwest or the TimelyCare app. *For: Enrolled students who paid the Student Health Fee.* Checked 2026-12-30 ✅ 🤖
 
 ## Legal, tax and money help · 1
 
-- **[Legal help](https://www.goldenwestcollege.edu/student-resources/undoc-src/legal-services.html)**: Basic legal advice or help. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Free immigration legal consultations](https://www.goldenwestcollege.edu/student-resources/undoc-src/legal-services.html)**: Free legal consultations on immigration and DACA, including CHIRLA help with renewals and fees. Schedule at findyourally.com or on the CHIRLA website (choose GWC as your school). *For: Students.* Checked 2026-12-30 ✅ 🤖

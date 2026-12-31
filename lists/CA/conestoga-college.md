@@ -13,7 +13,7 @@ Details for each one are under its field below.
 
 ## Writing, languages, journalism and humanities · 1
 
-- **[Grammarly](https://lib.conestogac.on.ca/grammarly)**: Paid version of the writing assistant. *For: Students and staff.* Also for: AI tools. Checked 2026-12-30 ✅ 🤖
+- **[Grammarly](https://lib.conestogac.on.ca/grammarly)**: Paid version of the writing assistant. Does not include GrammarlyGO, the generative AI tool. Activate your free licence through the Conestoga Grammarly portal. *For: Students and staff.* Also for: AI tools. Checked 2026-12-30 ✅ 🤖
 
 ## Papers, notes and storage · 1
 
@@ -21,7 +21,7 @@ Details for each one are under its field below.
 
 ## Help with classes · 1
 
-- **[Tutoring](https://studentsuccess.conestogac.on.ca/academic-guidance)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://studentsuccess.conestogac.on.ca/academic-guidance)**: Tutoring outside class to help with your courses. Free peer tutoring is only for eligible first-year courses. Book through Peer Tutoring in the Student Success Portal. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 

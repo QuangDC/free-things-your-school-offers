@@ -5,8 +5,9 @@ website = "https://www.concordiacollege.edu/"
 [[offers]]
 name = "Bus, shuttle or transit rides"
 category = "transport"
-summary = "Rides on a campus shuttle or local public transport."
+summary = "Free rides on Fargo-Moorhead city buses with a student ID."
 who = "Students."
+how = "Show your student ID."
 source = "https://www.concordiacollege.edu/student-life/residence-life/faq/"
 checked = 2026-12-30
 found_by = "script"

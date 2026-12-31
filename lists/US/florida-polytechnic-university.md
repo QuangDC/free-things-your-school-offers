@@ -7,4 +7,4 @@
 
 ## Help with classes · 1
 
-- **[Tutoring](https://floridapoly.edu/academics/resources/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://floridapoly.edu/academics/resources/)**: Free tutoring in person or online through the Tutoring and Learning Center and Knack. Visit the Tutoring and Learning Center or use Knack. *For: Florida Poly students.* Checked 2026-12-30 ✅ 🤖

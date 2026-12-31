@@ -21,5 +21,5 @@ Details for each one are under its field below.
 
 ## Health, counselling and gym · 2
 
-- **[Counselling](https://www.blackhawk.edu/Student-Experience/Student-Services)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.blackhawk.edu/Student-Experience/Student-Services)**: Talk with a counsellor through the school. Brief counseling; longer-term needs are referred to community providers. Walk in during office hours (call ahead if possible). *For: Students.* Checked 2026-12-30 ✅ 🤖
 - **[Headspace](https://catalog.blackhawk.edu/student-support-services/career-services/)**: Meditation, sleep and stress app. *For: Students.* Checked 2026-12-30 ❔ 🤖

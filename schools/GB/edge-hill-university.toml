@@ -31,10 +31,11 @@ checked = 2026-12-30
 found_by = "script"
 
 [[offers]]
-name = "Laptops for students"
+name = "Laptop loans"
 category = "hardware"
-summary = "Laptops provided by the school."
+summary = "Edge Hill library (Catalyst) lends laptops to students, including long loans."
 who = "Students."
+limits = "Loans only; long loan needs Stage 1 Enrolment; availability not guaranteed, use two-week or overnight loans."
 source = "https://www.edgehill.ac.uk/departments/support/ls/library/laptop-loans/"
 checked = 2026-12-30
 found_by = "script"
@@ -45,15 +46,6 @@ category = "health"
 summary = "Talk with a counsellor through the school."
 who = "Students."
 source = "https://www.edgehill.ac.uk/departments/support/studentservices/wellbeing/counselling/"
-checked = 2026-12-30
-found_by = "script"
-
-[[offers]]
-name = "Campus gym"
-category = "health"
-summary = "Use of the campus fitness or recreation center."
-who = "Students."
-source = "https://www.edgehill.ac.uk/scholarships/current-students/sports/"
 checked = 2026-12-30
 found_by = "script"
 

@@ -21,4 +21,4 @@ Details for each one are under its field below.
 
 ## Finding a job · 1
 
-- **[Career closet](https://www.aamu.edu/campus-life/student-activities/multicultural-affairs/career-closet.html)**: Professional clothes for interviews and career events. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Career closet](https://www.aamu.edu/campus-life/student-activities/multicultural-affairs/career-closet.html)**: Professional clothes for interviews and career events. Current students; stock varies with donations. Visit the Ralph Lee Student Center, across from the Mail Room, Monday to Friday 9-4; no appointment. *For: Students.* Checked 2026-12-30 ✅ 🤖

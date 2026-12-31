@@ -11,23 +11,20 @@
 
 Details for each one are under its field below.
 
-## Design, art, film and media · 1
+## Laptops and equipment to borrow · 2
 
-- **[Camera and equipment loans](https://www.anokatech.edu/student-services/student-basic-needs-resources/)**: Borrow equipment such as cameras, projectors or calculators. *For: Students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
-
-## Laptops and equipment to borrow · 1
-
-- **[Laptops for students](https://www.anokatech.edu/student-services/student-basic-needs-resources/)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Hotspot and webcam loans](https://www.anokatech.edu/student-services/student-basic-needs-resources/)**: Borrow loaner equipment such as hotspots and web cameras. Currently enrolled students. Contact the IT helpdesk at it.helpdesk@anokatech.edu or 763-433-1510. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://www.anokatech.edu/student-services/student-basic-needs-resources/)**: Laptops provided by the school. Currently enrolled students. Contact the IT helpdesk at it.helpdesk@anokatech.edu or 763-433-1510. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Help with classes · 2
 
-- **[Tutor.com](https://www.anokatech.edu/student-services/tutoring-services/)**: Live online tutoring. *For: Students.* Checked 2026-12-30 ✅ 🤖
-- **[Tutoring](https://www.anokatech.edu/student-services/tutoring-services/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutor.com](https://www.anokatech.edu/student-services/tutoring-services/)**: Live online tutoring. 15 free hours a year. Open Tutor.com from any course homepage in D2L. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.anokatech.edu/student-services/tutoring-services/)**: Tutoring outside class to help with your courses. Email a peer tutor from your student email or drop in. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://www.anokatech.edu/student-services/student-basic-needs-resources/)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Bus, shuttle or transit rides](https://www.anokatech.edu/student-services/student-basic-needs-resources/)**: Free Metro Transit pass with unlimited rides on Twin Cities buses, light rail and Northstar. Fares covered up to $3.25. Get the pass at the ATC bookstore. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Food · 1
 
-- **[Food pantry](https://www.anokatech.edu/student-services/student-basic-needs-resources/)**: Groceries from the school's food pantry. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Food pantry](https://www.anokatech.edu/student-services/student-basic-needs-resources/)**: Groceries from the school's food pantry. Visit room 190-P near the Student Success Center. *For: Students.* Checked 2026-12-30 ✅ 🤖

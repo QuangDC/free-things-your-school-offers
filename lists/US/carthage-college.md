@@ -17,15 +17,15 @@ Details for each one are under its field below.
 
 ## Writing, languages, journalism and humanities · 1
 
-- **[Grammarly](https://www.carthage.edu/academics/library/computer-technology-services/student-software/)**: Paid version of the writing assistant. *For: Students and staff.* Also for: AI tools. Checked 2026-12-30 ✅ 🤖
+- **[Grammarly](https://www.carthage.edu/academics/library/computer-technology-services/student-software/)**: Paid version of the writing assistant. Open Grammarly through OneLogin. *For: Current Carthage students, faculty and staff.* Also for: AI tools. Checked 2026-12-30 ✅ 🤖
 
 ## Papers, notes and storage · 1
 
-- **[Microsoft 365](https://www.carthage.edu/academics/library/computer-technology-services/student-software/)**: Microsoft Office software that current Carthage students can use at no cost, provided through the college. Available to active students only, not former students or alumni. Full-time undergraduate students get access automatically. *For: Active current Carthage students; not former students or alumni.* Checked 2026-12-31 ✅ 🤖
+- **[Microsoft 365](https://www.carthage.edu/academics/library/computer-technology-services/student-software/)**: Microsoft Office software that current Carthage students can use at no cost, provided through the college. Active students only; up to five devices. Full-time undergraduates get it automatically; part-time and graduate students email help@carthage.edu. *For: Active current Carthage students; not former students or alumni.* Checked 2026-12-31 ✅ 🤖
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://www.carthage.edu/life-at-carthage/health-wellness-safety/public-safety/campus-shuttle-services/)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Bus, shuttle or transit rides](https://www.carthage.edu/life-at-carthage/health-wellness-safety/public-safety/campus-shuttle-services/)**: Free shuttle rides to campus facilities and off-campus parking lots. Academic year only; no shuttles during breaks or in summer. Catch the Red, Gray or Blue Line; track shuttles in the Brickhouse Locate GPS app. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Everything else · 1
 

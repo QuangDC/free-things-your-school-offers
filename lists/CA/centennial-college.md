@@ -7,4 +7,4 @@
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://library.centennialcollege.ca/faqs/)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://library.centennialcollege.ca/faqs/)**: Laptops provided by the school. Laptop loans cannot be renewed. *For: Students.* Checked 2026-12-30 ❔ 🤖

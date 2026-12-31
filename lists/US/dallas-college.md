@@ -1,19 +1,15 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Dallas College
 
-**8 offers** · [School website](https://www.dallascollege.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/dallas-college.toml)
+**7 offers** · [School website](https://www.dallascollege.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/dallas-college.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 2
+## Software and subscriptions · 1
 
-[Microsoft and LinkedIn Learning courses](https://www.dallascollege.edu/online-learning/career-training/), [Microsoft Office download](https://www.dallascollege.edu/resources/)
+[Microsoft Office download](https://www.dallascollege.edu/resources/)
 
 Details for each one are under its field below.
-
-## Business, economics and marketing · 1
-
-- **[Microsoft and LinkedIn Learning courses](https://www.dallascollege.edu/online-learning/career-training/)**: Free online courses and certificates in AI, technology and business skills from Microsoft and LinkedIn Learning. *For: Dallas College learners using its online training page (eligibility not stated on the page).* Also for: Papers, notes and storage, Help with classes, Finding a job. Checked 2026-12-31 ✅ 🤖
 
 ## Papers, notes and storage · 1
 
@@ -21,11 +17,11 @@ Details for each one are under its field below.
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://www.dallascollege.edu/resources/basic-needs/)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://www.dallascollege.edu/resources/basic-needs/)**: Borrow a laptop or other device from a college library if you need it for your classes. A loan, and only if you are eligible. Use the device loan program (student login) or the Student Care Form. *For: Students who need technology for classes and are eligible.* Checked 2026-12-30 ❔ 🤖
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.dallascollege.edu/resources/tutoring/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.dallascollege.edu/resources/tutoring/)**: Free tutoring in person on every campus and live online. Walk in at any campus Learning Commons, book in TracCloud, or click General Tutoring in your eCampus course. *For: Eligible Dallas College students.* Checked 2026-12-30 ✅ 🤖
 
 ## Getting around · 2
 

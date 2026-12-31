@@ -13,7 +13,7 @@ Details for each one are under its field below.
 
 ## Business, economics and marketing · 1
 
-- **[LinkedIn Learning](https://www.sunyjcc.edu/support/career-services/toolkit)**: Online video courses on business, software and creative skills. *For: Students.* Also for: Help with classes, Finding a job. Checked 2026-12-30 ✅ 🤖
+- **[LinkedIn Learning](https://www.sunyjcc.edu/support/career-services/toolkit)**: Online video courses on business, software and creative skills. Sign in with your MyJCC login. *For: JCC students.* Also for: Help with classes, Finding a job. Checked 2026-12-30 ✅ 🤖
 
 ## Food · 1
 
@@ -21,7 +21,7 @@ Details for each one are under its field below.
 
 ## Health, counselling and gym · 1
 
-- **[BetterMynd online counselling](https://www.sunyjcc.edu/news-note/suny-jcc-partnering-bettermynd-deliver-free-online-mental-health-counseling-students)**: Online therapy sessions with licensed counsellors, offered to JCC students at no cost through BetterMynd. Follow the BetterMynd link from the JCC news item. *For: JCC students.* Checked 2026-12-31 ✅ 🤖
+- **[BetterMynd online counselling](https://www.sunyjcc.edu/news-note/suny-jcc-partnering-bettermynd-deliver-free-online-mental-health-counseling-students)**: Online therapy sessions with licensed counsellors, offered to JCC students at no cost through BetterMynd. Register at bettermynd.com with your JCC email address. *For: JCC students.* Checked 2026-12-31 ✅ 🤖
 
 ## Finding a job · 1
 

@@ -28,7 +28,7 @@ category = "health"
 summary = "Appointments with the counselling team at the UC Health Centre."
 who = "All domestic students; international students are usually covered by insurance."
 how = "Book through Health Centre reception."
-limits = "International students depend on their insurance policy, and there can be a wait. Cancelling with less than 24 hours notice may cost a fee of $10."
+limits = "Short-term only; international students rely on insurance; $10 for late cancellation, $20 if missed"
 source = "https://www.canterbury.ac.nz/life/support-and-wellbeing/uc-health-centre/health-centre-services/counselling"
 checked = 2026-12-30
 
@@ -46,6 +46,7 @@ name = "Academic Skills Centre advice"
 category = "learning"
 summary = "Free help with writing and study skills, including one-to-one consultations and workshops."
 who = "UC students at all levels, including distance students"
+how = "Email academicskills@canterbury.ac.nz or phone 03 369 3900, or visit Level 3 of the Central Library"
 limits = "Appointments run 9 am to 4:30 pm, Monday to Friday."
 source = "https://canterbury.ac.nz/support/asc"
 checked = 2026-12-31

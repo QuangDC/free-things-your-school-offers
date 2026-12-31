@@ -16,6 +16,7 @@ name = "Laptops for students"
 category = "hardware"
 summary = "Laptops provided by the school."
 who = "Students."
+how = "Borrow one at the Brynmor Jones Library."
 source = "https://www.hull.ac.uk/life-at-hull/our-campus/library"
 checked = 2026-12-30
 found_by = "script"

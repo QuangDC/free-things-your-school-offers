@@ -7,4 +7,4 @@
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.marietta.edu/student-support-information)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.marietta.edu/student-support-information)**: Free peer tutoring, plus 24/7 online tutoring through NetTutor. Book in the Navigate app, or open NetTutor from any Canvas course. *For: Students.* Checked 2026-12-30 ✅ 🤖

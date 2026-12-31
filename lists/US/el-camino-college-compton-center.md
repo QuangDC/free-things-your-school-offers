@@ -13,13 +13,13 @@ Details for each one are under its field below.
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.compton.edu/student-life/index.aspx)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.compton.edu/student-life/index.aspx)**: Free tutoring, including drop-in math, science, reading and writing help. Drop in at the Math & Science or Reading & Writing Center, or schedule academic tutoring. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://www.compton.edu/student-life/index.aspx)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Bus, shuttle or transit rides](https://www.compton.edu/student-life/index.aspx)**: Free GoPass with unlimited rides on Metro, city and local bus and rail lines. Get the Metro GoPass through Compton College. *For: Compton College students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 2
 
-- **[Counselling](https://www.compton.edu/student-support/health-center/index.aspx)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
-- **[TimelyCare](https://www.compton.edu/student-support/student-equity/resources.aspx)**: Online counselling and health support. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.compton.edu/student-support/health-center/index.aspx)**: Counseling at the Student Health Center and free virtual care through TimelyCare. Health Center services are covered by the student health fee. Call 213-226-7480 for the health center, or go to timelycare.com/comptoncollege. *For: Currently enrolled students.* Checked 2026-12-30 ✅ 🤖
+- **[TimelyCare](https://www.compton.edu/student-support/student-equity/resources.aspx)**: Free 24/7 virtual mental health and medical care through TimelyCare. Go to timelycare.com/comptoncollege. *For: Currently enrolled Compton College students.* Checked 2026-12-30 ✅ 🤖

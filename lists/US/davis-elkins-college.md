@@ -13,4 +13,4 @@ Details for each one are under its field below.
 
 ## Writing, languages, journalism and humanities · 1
 
-- **[Grammarly](https://library.dewv.edu/FormattingPaper_Bibliography)**: Paid version of the writing assistant. *For: Students.* Also for: AI tools. Checked 2026-12-30 ✅ 🤖
+- **[Grammarly](https://library.dewv.edu/FormattingPaper_Bibliography)**: Grammarly writing tool to check grammar, punctuation and spelling. Register through the link on the library page with your D&E email address. *For: All current Davis & Elkins students.* Also for: AI tools. Checked 2026-12-30 ✅ 🤖

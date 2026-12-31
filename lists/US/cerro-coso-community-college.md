@@ -13,16 +13,16 @@ Details for each one are under its field below.
 
 ## Business, economics and marketing · 1
 
-- **[LinkedIn Learning](https://www.cerrocoso.edu/services-and-resources/career-center/linkedin-learning-for-students.html)**: Online video courses on business, software and creative skills. *For: Students and staff.* Also for: Help with classes, Finding a job. Checked 2026-12-30 ✅ 🤖
+- **[LinkedIn Learning](https://www.cerrocoso.edu/services-and-resources/career-center/linkedin-learning-for-students.html)**: Online video courses on business, software and creative skills. Activate your account and sign in with your CC email and password (SSO). *For: Current Cerro Coso students, faculty and staff.* Also for: Help with classes, Finding a job. Checked 2026-12-30 ✅ 🤖
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://www.cerrocoso.edu/services-and-resources/basic-needs/laptops-hotspots.html)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://www.cerrocoso.edu/services-and-resources/basic-needs/laptops-hotspots.html)**: Laptops provided by the school. Fill in the Laptop Lending Program form; after your registration is verified you get pickup instructions. *For: Enrolled Cerro Coso students.* Checked 2026-12-30 ❔ 🤖
 
 ## Food · 1
 
-- **[CC Marketplace free food and supplies](https://www.cerrocoso.edu/services-and-resources/basic-needs/cc-marketplace.html)**: Campus marketplace that gives out free nutritious food, snacks, clothing, household and baby items, and travel kits. *For: Students using the CC Marketplace (eligibility not stated in the text checked).* Checked 2026-12-31 ✅ 🤖
+- **[CC Marketplace free food and supplies](https://www.cerrocoso.edu/services-and-resources/basic-needs/cc-marketplace.html)**: Campus marketplace that gives out free nutritious food, snacks, clothing, household and baby items, and travel kits. Visit the Student Center marketplace at Ridgecrest/IWV, or the Bishop, Mammoth or Tehachapi marketplaces. *For: Cerro Coso students.* Checked 2026-12-31 ✅ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[Uwill mental health and medical support](https://www.cerrocoso.edu/services-and-resources/health-wellness/index.html)**: Online mental health, medical and wellness visits, including 24/7 crisis support, provided free by the college through Uwill. Only for regularly admitted students enrolled in the college. *For: Regularly admitted, enrolled Cerro Coso students.* Checked 2026-12-31 ✅ 🤖
+- **[Uwill mental health and medical support](https://www.cerrocoso.edu/services-and-resources/health-wellness/index.html)**: Online mental health, medical and wellness visits, including 24/7 crisis support, provided free by the college through Uwill. Register and log in to Uwill from the college's Health & Wellness page. *For: Cerro Coso Community College students.* Checked 2026-12-31 ✅ 🤖

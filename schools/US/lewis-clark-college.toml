@@ -15,17 +15,10 @@ found_by = "script"
 name = "Food pantry"
 category = "food"
 summary = "Groceries from the school's food pantry."
-who = "Students."
+who = "Lewis & Clark graduate students."
+how = "Visit the SUN lounge, first floor of Rogers Hall on the graduate campus."
+limits = "Graduate school pantry; rotating selection."
 source = "https://graduate.lclark.edu/student_life/resources/graduate-student-food-pantry/"
-checked = 2026-12-30
-found_by = "script"
-
-[[offers]]
-name = "Laptops for students"
-category = "hardware"
-summary = "Laptops provided by the school."
-who = "Students."
-source = "https://www.lclark.edu/live/profiles/23183-libraries"
 checked = 2026-12-30
 found_by = "script"
 

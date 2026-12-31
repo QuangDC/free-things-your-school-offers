@@ -17,4 +17,4 @@ Details for each one are under its field below.
 
 ## Health, counselling and gym · 1
 
-- **[TimelyCare](https://www.agnesscott.edu/wellnesscenter/timelycare.html)**: Online counselling and health support. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[TimelyCare](https://www.agnesscott.edu/wellnesscenter/timelycare.html)**: Online counselling and health support. Psychiatry appointments need a referral. Use the TimelyCare website or app with your Agnes Scott email. *For: Students.* Checked 2026-12-30 ✅ 🤖

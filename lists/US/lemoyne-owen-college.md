@@ -7,8 +7,8 @@
 
 ## Design, art, film and media · 1
 
-- **[Camera and equipment loans](https://loc.edu/academics/library/)**: Borrow equipment such as cameras, projectors or calculators. *For: Students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
+- **[Camera and equipment loans](https://loc.edu/academics/library/)**: Borrow digital cameras, video recorders or scientific calculators. Loan periods vary; ask the library. Ask at the Library Information Desk with a valid Student ID. *For: Students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://loc.edu/academics/library/)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://loc.edu/academics/library/)**: Laptops provided by the school. Ask at the Hollis F. Price Library Information Desk with a valid Student ID. *For: Students.* Checked 2026-12-30 ❔ 🤖

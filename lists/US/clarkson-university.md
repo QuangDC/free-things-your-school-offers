@@ -24,23 +24,23 @@ Details for each one are under its field below.
 ## Papers, notes and storage · 2
 
 - **[Microsoft 365](https://bookstack.clarkson.edu/books/general-knowledge-base/page/microsoft-office-365-for-education-create-account)**: Free Office 365 for Education account with OneDrive, Word, Excel, PowerPoint and OneNote. To store or share OneNote notebooks online, you need a Microsoft account tied to your clarkson.edu email. Create the account with your clarkson.edu email, following the Office 365 for Education guide. *For: Clarkson students and teachers.* Checked 2026-12-31 ✅ 🤖
-- **[Microsoft Project](https://bookstack.clarkson.edu/books/general-knowledge-base/page/software-for-home-use)**: Project planning and scheduling software. Current students and teachers only. Windows-only, no Mac version. To get started with Microsoft Azure, enter your clarkson.edu email address here. *For: Current Clarkson students and teachers.* Checked 2026-12-31 ❔ 🤖
+- **[Microsoft Project](https://bookstack.clarkson.edu/books/general-knowledge-base/page/software-for-home-use)**: Project planning and scheduling software. Current students and teachers only. Windows-only, no Mac version. Sign up for the Microsoft Azure program with your clarkson.edu email address. *For: Current Clarkson students and teachers.* Checked 2026-12-31 ❔ 🤖
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://www.clarkson.edu/oit)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Loaner laptop during repairs](https://www.clarkson.edu/oit)**: Borrow a temporary computer while your broken laptop is out for repair. Short-term loan of a few weeks while your laptop is being repaired. Ask the OIT Help Desk, 2nd floor of the Educational Resources Center. *For: Students.* Checked 2026-12-30 ❔ 🤖
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.clarkson.edu/student-life/student-support-services/commuter-student-resources)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.clarkson.edu/student-life/student-support-services/commuter-student-resources)**: Tutoring outside class to help with your courses. Attend drop-in or small group tutoring through the Student Success Center. *For: Potsdam commuter students (per this page).* Checked 2026-12-30 ✅ 🤖
 
 ## Food · 1
 
-- **[Food pantry](https://www.clarkson.edu/index%2ephp/student-life/dean-students/cu-pantry)**: Groceries from the school's food pantry. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Food pantry](https://www.clarkson.edu/index%2ephp/student-life/dean-students/cu-pantry)**: Groceries from the school's food pantry. Academic year only (closed in breaks); locker orders up to 10 items a week. Visit Student Center 044 during pantry hours, or order ahead for the Smart Lockers in the ERC. *For: Current Clarkson students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.clarkson.edu/student-life/student-health-and-counseling-services)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.clarkson.edu/student-life/student-health-and-counseling-services)**: Talk with a counsellor through the school. Call 315-268-6633, email shac@clarkson.edu or stop by SHAC (ERC Suite 1300); Mantra Health is online. *For: All undergraduate and graduate students.* Checked 2026-12-30 ✅ 🤖
 
 ## Everything else · 4
 

@@ -13,7 +13,7 @@ Details for each one are under its field below.
 
 ## Engineering and architecture · 1
 
-- **[MATLAB](https://www.luc.edu/its/learningtechnologies/academicresearchtechnologies/matlab/)**: MATLAB technical computing software. *For: Students.* Also for: Science, maths and data. Checked 2026-12-30 ✅ 🤖
+- **[MATLAB](https://www.luc.edu/its/learningtechnologies/academicresearchtechnologies/matlab/)**: MATLAB technical computing software. Download from the Loyola MATLAB Portal (see the ITS Matlab page); also in open access labs and via Apporto. *For: Students.* Also for: Science, maths and data. Checked 2026-12-30 ✅ 🤖
 
 ## Papers, notes and storage · 1
 
@@ -21,4 +21,4 @@ Details for each one are under its field below.
 
 ## Health, counselling and gym · 1
 
-- **[Period products](https://www.luc.edu/facilities/resources/menstrualequityproject/)**: Pads and tampons on campus. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Period products](https://www.luc.edu/facilities/resources/menstrualequityproject/)**: Pads and tampons on campus. Restrooms on the ground floor of all buildings, and gender-neutral facilities outside residence halls. *For: Students.* Checked 2026-12-30 ✅ 🤖

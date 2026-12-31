@@ -12,9 +12,9 @@ checked = 2026-12-30
 found_by = "script"
 
 [[offers]]
-name = "Bus, shuttle or transit rides"
+name = "Free campus minibus"
 category = "transport"
-summary = "Rides on a campus shuttle or local public transport."
+summary = "Free minibus between Orlando Village halls, Senate House, the Business School and Queens Campus."
 who = "Students."
 source = "https://greatermanchester.ac.uk/cost-of-living"
 checked = 2026-12-30

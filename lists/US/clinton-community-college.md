@@ -18,4 +18,4 @@ Details for each one are under its field below.
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://www.clinton.edu/student-life/additional-resources/transportation.php)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Bus, shuttle or transit rides](https://www.clinton.edu/student-life/additional-resources/transportation.php)**: Free rides on Clinton County Public Transit buses, including the SUNY Shuttle to local stores. SUNY Shuttle runs daily in fall and spring; during breaks only Tuesday and Friday evenings. Show your current CCC ID. *For: Students.* Checked 2026-12-30 ✅ 🤖

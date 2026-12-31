@@ -3,10 +3,12 @@ country = "US"
 website = "https://www.brooklyn.edu/"
 
 [[offers]]
-name = "Legal help"
+name = "Immigration legal help"
 category = "other"
-summary = "Basic legal advice or help."
+summary = "Free immigration legal consultations with an attorney through the Immigrant Student Success Office."
 who = "Students."
+how = "Call 646.664.9400 (leave a message) or request a callback."
+limits = "Immigration matters only."
 source = "https://www.brooklyn.edu/dosa/isso/free-legal-assistance/"
 checked = 2026-12-30
 found_by = "script"

@@ -7,8 +7,8 @@
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.msdelta.edu/student-success/index.php)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.msdelta.edu/student-success/index.php)**: Tutoring outside class to help with your courses. Visit the Student Success Center in Stanny Sanders Library, Moorhead; 662-246-6483. *For: All MDCC students.* Checked 2026-12-30 ✅ 🤖
 
 ## Food · 1
 
-- **[Food pantry](https://www.msdelta.edu/student-life/trojan-stock-aid.php)**: Groceries from the school's food pantry. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Food pantry](https://www.msdelta.edu/student-life/trojan-stock-aid.php)**: Groceries from the school's food pantry. Open Tuesdays and Thursdays, 8 am-5 pm. Fill out the Trojan Stock Aid application and bring your MDCC ID to Stanny Sanders Library. *For: All MDCC students.* Checked 2026-12-30 ❔ 🤖

@@ -7,4 +7,4 @@
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.martincc.edu/student-resources/tutoring/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.martincc.edu/student-resources/tutoring/)**: Tutoring outside class to help with your courses. Fill in the Request a Peer Tutor form, or call the MCC Library at (252) 789-0238. *For: Current MCC students.* Checked 2026-12-30 ✅ 🤖

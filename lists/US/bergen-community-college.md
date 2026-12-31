@@ -17,4 +17,4 @@ Details for each one are under its field below.
 
 ## Help with classes · 1
 
-- **[Tutoring](https://bergen.edu/tutoring/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://bergen.edu/tutoring/)**: Tutoring outside class to help with your courses. Book in TutorTrac with your Bergen login, call, email or walk in. *For: Students.* Checked 2026-12-30 ✅ 🤖

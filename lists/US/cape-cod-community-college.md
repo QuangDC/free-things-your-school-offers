@@ -11,4 +11,4 @@
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://capecod.edu/student-services/wellness/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://capecod.edu/student-services/wellness/)**: Talk with a counsellor through the school. Short-term, solution-focused counseling. Book an appointment in person (all three campuses) or by Zoom through Student Wellness. *For: Students.* Checked 2026-12-30 ✅ 🤖

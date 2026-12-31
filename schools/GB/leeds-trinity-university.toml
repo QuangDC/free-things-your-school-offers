@@ -7,16 +7,8 @@ name = "Bus, shuttle or transit rides"
 category = "transport"
 summary = "Rides on a campus shuttle or local public transport."
 who = "Students and staff."
+limits = "Mon-Fri in term time only, 3pm-7pm; runs between campus and Horsforth Train Station."
 source = "https://www.leedstrinity.ac.uk/contact/shuttle-bus/"
-checked = 2026-12-30
-found_by = "script"
-
-[[offers]]
-name = "Campus gym"
-category = "health"
-summary = "Use of the campus fitness or recreation center."
-who = "Students."
-source = "https://www.leedstrinity.ac.uk/student-life/our-campuses/leeds-city-campus/"
 checked = 2026-12-30
 found_by = "script"
 

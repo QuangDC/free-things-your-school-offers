@@ -29,7 +29,7 @@ Details for each one are under its field below.
 
 ## Health, counselling and gym · 1
 
-- **[Period products](https://www.uow.edu.au/library/students/)**: Pads and tampons on campus. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Period products](https://www.uow.edu.au/library/students/)**: Free pads and tampons in the Wollongong and Shoalhaven campus libraries. Wollongong and Shoalhaven libraries only; page confirms funding only for Spring Session 2025. Take them from the library; see the page for exact spots. *For: UOW students.* Checked 2026-12-30 ✅ 🤖
 
 ## Legal, tax and money help · 1
 

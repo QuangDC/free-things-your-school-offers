@@ -5,17 +5,20 @@ website = "https://www.mctc.edu/"
 [[offers]]
 name = "Laptops for students"
 category = "hardware"
-summary = "Laptops provided by the school."
-who = "Students."
+summary = "Apply for a laptop through the college's laptop loaner program."
+who = "Currently enrolled students."
+how = "Log in to the student portal and select the laptop request tile."
+limits = "Terms and conditions apply."
 source = "https://www.mctc.edu/laptop-program/"
 checked = 2026-12-30
 found_by = "script"
 
 [[offers]]
-name = "Bus, shuttle or transit rides"
+name = "Free bus passes"
 category = "transport"
-summary = "Rides on a campus shuttle or local public transport."
-who = "Students."
+summary = "Free bus passes for students who need transportation."
+who = "Students in need of transportation."
+how = "Contact the Accessibility & Wellness Office, 304-710-3508 or 304-710-3417."
 source = "https://www.mctc.edu/student-services/student-support/"
 checked = 2026-12-30
 found_by = "script"
@@ -23,26 +26,30 @@ found_by = "script"
 [[offers]]
 name = "Food pantry"
 category = "food"
-summary = "Groceries from the school's food pantry."
+summary = "Free food and hygiene items from the campus pantry."
 who = "Students."
+how = "Schedule online and check in at the One Stop Desk; walk-ins are helped if possible."
 source = "https://www.mctc.edu/student-services/student-support/"
 checked = 2026-12-30
 found_by = "script"
 
 [[offers]]
-name = "Camera and equipment loans"
+name = "Free calculators and school supplies"
 category = "hardware"
-summary = "Borrow equipment such as cameras, projectors or calculators."
+summary = "Free school supplies, including calculators."
 who = "Students."
+how = "Use the calculator request form or visit Room 342, Room 304 or Office 103."
 source = "https://www.mctc.edu/student-services/student-support/"
 checked = 2026-12-30
 found_by = "script"
 
 [[offers]]
-name = "Counselling"
+name = "BetterMynd virtual counseling"
 category = "health"
-summary = "Talk with a counsellor through the school."
-who = "Students."
+summary = "Free confidential virtual counseling and wellbeing workshops."
+who = "Mountwest students age 18 and older."
+how = "Register with your Mountwest student email."
+limits = "Age 18 or older."
 source = "https://www.mctc.edu/student-services/mental-health-services/"
 checked = 2026-12-30
 found_by = "script"
@@ -52,6 +59,7 @@ name = "Microsoft 365"
 category = "software"
 summary = "Microsoft Office apps such as Word, Excel and PowerPoint."
 who = "Students."
+how = "See 'Accessing FREE Microsoft Office Software' on the IT Service Desk page."
 source = "https://www.mctc.edu/it/it-services/"
 checked = 2026-12-30
 found_by = "script"
@@ -59,8 +67,9 @@ found_by = "script"
 [[offers]]
 name = "Brainfuse"
 category = "learning"
-summary = "Live online tutoring."
+summary = "Free 24/7 live online tutoring."
 who = "Students."
+how = "In a Blackboard course, open Resources, Support & Policies and click Brainfuse HelpNow."
 source = "https://www.mctc.edu/academics/online-learning/"
 checked = 2026-12-30
 found_by = "script"

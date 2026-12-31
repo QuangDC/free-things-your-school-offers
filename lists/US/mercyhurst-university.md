@@ -18,4 +18,4 @@ Details for each one are under its field below.
 ## Health, counselling and gym · 2
 
 - **[Cohen Student Health Center services](https://www.mercyhurst.edu/campus-life/cohen-student-health-center)**: Care at the Cohen Student Health Center, with no charge for the services themselves. Access is limited to registered students who have health forms on file. Register with the Health Center and file your health forms. *For: Registered students with health forms on file.* Checked 2026-12-31 ✅ 🤖
-- **[Counselling](https://www.mercyhurst.edu/student-life/commuters)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.mercyhurst.edu/student-life/commuters)**: Talk with a counsellor through the school. Open Monday-Friday, 8:30 a.m.-4:30 p.m., while classes are in session. Visit the Counseling Center; walk in without an appointment 2:30-3:30 p.m. for urgent needs. *For: Students.* Checked 2026-12-30 ✅ 🤖

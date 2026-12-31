@@ -3,10 +3,12 @@ country = "US"
 website = "https://www.mccneb.edu/"
 
 [[offers]]
-name = "Bus, shuttle or transit rides"
+name = "Pass to Class free transit"
 category = "transport"
-summary = "Rides on a campus shuttle or local public transport."
-who = "Students."
+summary = "Free Metro transit rides to class and education-related trips."
+who = "Credit, GAP, ESL and GED students and Veterans Upward Bound members."
+how = "Get a pass from Student Services at any MCC location, or call 531-622-2272."
+limits = "Only for class and education-related trips during the quarter."
 source = "https://www.mccneb.edu/about-mcc/mission-vision-values/mission-strategic-focus-and-budget/sustainability-plan/goals-and-resources/transportation"
 checked = 2026-12-30
 found_by = "script"

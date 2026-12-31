@@ -42,7 +42,7 @@ Details for each one are under its field below.
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.unsw.edu.au/student/support/health-wellbeing/mental-health/counselling)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.unsw.edu.au/student/support/health-wellbeing/mental-health/counselling)**: Free, confidential short-term counselling and wellbeing services from UNSW Psychology & Wellness. Short-term counselling only; follow-up sessions depend on your needs. Book an appointment with Psychology & Wellness. *For: Currently enrolled UNSW students.* Checked 2026-12-30 ✅ 🤖
 
 ## Legal, tax and money help · 1
 

@@ -16,6 +16,7 @@ name = "LinkedIn Learning"
 category = "learning"
 summary = "Online video courses on software and professional skills, free for current University of Liverpool staff and students."
 who = "All current University of Liverpool staff and students"
+how = "Sign up on LinkedIn Learning with your mwsusername@liverpool.ac.uk address."
 limits = "Free access ends after you graduate. Connect a personal LinkedIn profile to keep your learning history."
 source = "https://libguides.liverpool.ac.uk/knowhow/linkedinlearning"
 checked = 2026-12-30

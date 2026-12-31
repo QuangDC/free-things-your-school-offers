@@ -11,9 +11,9 @@
 
 Details for each one are under its field below.
 
-## Design, art, film and media · 1
+## Science, maths and data · 1
 
-- **[Camera and equipment loans](https://libguides.mjc.edu/BorrowRenew)**: Borrow equipment such as cameras, projectors or calculators. *For: Students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
+- **[Calculator loans](https://libguides.mjc.edu/BorrowRenew)**: Borrow calculators from the library Checkout Desk. Ask at the library Checkout Desk with your MJC student ID. *For: MJC students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
 
 ## Papers, notes and storage · 1
 
@@ -21,13 +21,13 @@ Details for each one are under its field below.
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://www.mjc.edu/basicneeds/)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Free bus rides with student ID](https://www.mjc.edu/basicneeds/)**: Ride the bus free with your mobile student ID. Download the TouchNet 360u app and show your mobile student ID to the driver. *For: All currently enrolled MJC students.* Checked 2026-12-30 ✅ 🤖
 
 ## Food · 1
 
-- **[Food pantry](https://www.mjc.edu/basicneeds/calfresh.html)**: Groceries from the school's food pantry. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Food pantry](https://www.mjc.edu/basicneeds/calfresh.html)**: Groceries from the school's food pantry. Groceries twice a month; East Campus pantry closed until spring 2027. Fill out the Basic Needs Welcome Form, then show your welcome email at the Pirates' Pantry. *For: Currently enrolled MJC students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 2
 
-- **[Counselling](https://www.mjc.edu/basicneeds/food.html)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
-- **[TimelyCare](https://www.mjc.edu/health/mentalhealth.html)**: Online counselling and health support. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.mjc.edu/basicneeds/food.html)**: Free counseling sessions, plus 24/7 TimelyCare. Six in-person sessions per semester. Call Health Services at (209) 575-6038 or 575-6281, or use TimelyCare. *For: MJC students.* Checked 2026-12-30 ✅ 🤖
+- **[TimelyCare](https://www.mjc.edu/health/mentalhealth.html)**: Free 24/7 emotional support, counseling, self-care tools and peer community. Scheduled counseling: 12 visits per year. Get the TimelyCare app or website and create an account with your school email. *For: MJC students.* Checked 2026-12-30 ✅ 🤖

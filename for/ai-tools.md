@@ -3,14 +3,14 @@
 
 **Good for:** Explaining, summarising, coding help. Check your course rules first.
 
-122 offers · 111 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+119 offers · 108 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
 - [GitHub Copilot Student](https://docs.github.com/en/copilot/how-tos/copilot-on-github/set-up-copilot/enable-copilot/set-up-for-students): AI coding assistant with unlimited code completions plus a set allowance for chat and agent use.
 - [Camber Student plan](https://education.github.com/pack): An AI agent for data and scientific work.
 
-## United States · 62 schools
+## United States · 61 schools
 
 - **Alvernia University**: [Grammarly Premium](https://www.alvernia.edu/current-students/academic-success-center) 🤖
 - **Arizona State University**: [ChatGPT Edu](https://ai.asu.edu/ai-tools/chatgpt-edu)
@@ -27,10 +27,9 @@
 - **Claremont McKenna College**: [Google Gemini](https://its.cmc.edu/solutions/ai/gemini.html) 🤖
 - **Dalton State College**: [Grammarly](https://www.daltonstate.edu/academics/student-support/peer-education/) 🤖
 - **Davis & Elkins College**: [Grammarly](https://library.dewv.edu/FormattingPaper_Bibliography) 🤖
-- **Dodge City Community College**: [Grammarly](https://dc3.edu/library-resources/) 🤖
 - **Florida Atlantic University**: [Grammarly](https://helpdesk.fau.edu/TDClient/2061/Portal/KB/Article/128343/Campus-Licensed-Software) 🤖
 - **Georgia Southern University**: [Copilot](https://www.georgiasouthern.edu/offices/it-services/campus-wide-services/software-downloads) 🤖
-- **Jackson State University**: [Grammarly](https://www.jsums.edu/informationtechnology/dit-software/) 🤖
+- **Jackson State University**: [Grammarly Premium](https://www.jsums.edu/informationtechnology/dit-software/) 🤖
 - **Las Positas College**: [Grammarly](https://libraryguides.laspositascollege.edu/grammarlypremiumaccess) 🤖
 - **Loyola Marymount University**: [Microsoft Copilot](https://its.lmu.edu/whatwedo/computingsoftware/microsoft/microsoftcopilot/) 🤖
 - **Marshall University**: [Microsoft Copilot Chat](https://www.marshall.edu/it/software) 🤖
@@ -86,13 +85,12 @@
 - **University of Sydney**: [Microsoft Copilot (university version)](http://www.sydney.edu.au/students/it-support/student-it/apps.html)
 - **UNSW Sydney**: [ChatGPT Edu](https://www.unsw.edu.au/myit/services/software-applications/using-chat-gpt) 🤖
 
-## United Kingdom · 7 schools
+## United Kingdom · 6 schools
 
 - **Birkbeck, University of London**: [Copilot Chat](https://www.bbk.ac.uk/about-us/policies/freedom-of-information-disclosure-log) 🤖
 - **Northumbria University**: [Claude for Education access](https://www.northumbria.ac.uk/about-us/news-events/news/results-day-2026/)
 - **University of Kent**: [ChatGPT Edu](https://student.kent.ac.uk/studies/using-generative-ai-in-your-studies/chatgpt-edu-onboarding)
 - **University of St. Andrews**: [Copilot](https://www.st-andrews.ac.uk/guides/download-microsoft-apps/) 🤖
-- **University of Westminster**: [Grammarly Premium](https://www.westminster.ac.uk/current-students/news/hitting-snooze-on-revision-download-grammarly-premium-for-free) 🤖
 - **University of Wolverhampton**: [Microsoft Copilot](https://www.wlv.ac.uk/its/get-your-digital-on/microsoft-365/copilot-chat/) 🤖
 - **University of York**: [Google Gemini](https://www.york.ac.uk/about/ai/education/) 🤖
 
@@ -100,14 +98,13 @@
 
 - **University of Graz**: [StudiGPT](https://www.uni-graz.at/de/studium/rund-ums-studium/it-services/) 🤖
 
-## Canada · 6 schools
+## Canada · 5 schools
 
 - **Conestoga College**: [Grammarly](https://lib.conestogac.on.ca/grammarly) 🤖
 - **MacEwan University**: [Grammarly](https://library.macewan.ca/research-and-writing/grammarly) 🤖
 - **Mount Royal University**: [Google Gemini](https://www.mtroyal.ca/AI/index.htm) 🤖
 - **Nicola Valley Institute of Technology**: [Grammarly](https://www.nvit.ca/students/current-students/tech-access/) 🤖
 - **University of Alberta**: [Google Gemini and Gemini Notebook (NotebookLM)](https://guides.library.ualberta.ca/generative-ai/which-tool)
-- **University of Prince Edward Island**: [Grammarly](https://www.upei.ca/accessibility/adaptive-technology) 🤖
 
 ## China mainland · 2 schools
 

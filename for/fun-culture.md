@@ -3,7 +3,7 @@
 
 **Good for:** Cheap ways to have a good weekend.
 
-123 offers · 105 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+124 offers · 105 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## United States · 36 schools
 
@@ -72,7 +72,7 @@
 
 ## Canada · 2 schools
 
-- **McGill University**: [Bookable music jam space](https://www.mcgill.ca/student-accounts/tuition-fees/fee-descriptions)
+- **McGill University**: [Bookable music jam space](https://www.mcgill.ca/student-accounts/tuition-fees/fee-descriptions), [Music Library equipment loans](https://libraryguides.mcgill.ca/musicavequipment) 🤖
 - **University of British Columbia**: [Museum of Anthropology admission](https://moa.ubc.ca/faq/)
 
 ## Chile · 1 school

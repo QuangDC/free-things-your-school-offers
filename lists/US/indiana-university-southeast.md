@@ -11,4 +11,4 @@
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://southeast.iu.edu/personal-counseling/index.html)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://southeast.iu.edu/personal-counseling/index.html)**: Talk with a counsellor through the school. Call (812) 941-2244 or email secaps@iu.edu for an in-person or virtual appointment. *For: Students.* Checked 2026-12-30 ✅ 🤖

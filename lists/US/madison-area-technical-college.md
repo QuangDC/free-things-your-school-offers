@@ -14,7 +14,7 @@ Details for each one are under its field below.
 ## Design, art, film and media · 2
 
 - **[Adobe Acrobat Pro DC](https://libguides.madisoncollege.edu/technology/software)**: PDF program for editing PDFs, used through the college virtual desktop. Use the college virtual desktop to run it. *For: Current students.* Also for: Papers, notes and storage. Checked 2026-12-31 ✅ 🤖
-- **[Adobe Creative Cloud for required classes](https://libguides.madisoncollege.edu/technology/software)**: Adobe Creative Cloud software, free for students who are enrolled in a class that needs it. Only for students in a class that requires Adobe Creative Cloud. *For: Current students enrolled in a class that requires Adobe Creative Cloud.* Checked 2026-12-31 ✅ 🤖
+- **[Adobe Creative Cloud for required classes](https://libguides.madisoncollege.edu/technology/software)**: Adobe Creative Cloud software, free for students who are enrolled in a class that needs it. Only for students in a class that requires Adobe CC; installs on one work and one personal computer. Sign in at adobe.com with your Madison College email, then install the software you need. *For: Current students enrolled in a class that requires Adobe Creative Cloud.* Checked 2026-12-31 ✅ 🤖
 
 ## Business, economics and marketing · 1
 
@@ -43,4 +43,4 @@ Details for each one are under its field below.
 
 ## Legal, tax and money help · 1
 
-- **[Legal help](https://madisoncollege.edu/about/community/facilities/legal-clinic)**: Basic legal advice or help. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Legal help](https://madisoncollege.edu/about/community/facilities/legal-clinic)**: Basic legal advice or help. Given by outside providers, who cannot act for you against Madison College or where it has a legal interest. Use 'Request Legal Assistance' on the Madison College Legal Clinic page. *For: Students.* Checked 2026-12-30 ✅ 🤖

@@ -5,7 +5,7 @@ website = "https://marymount.edu/"
 [[offers]]
 name = "Bus, shuttle or transit rides"
 category = "transport"
-summary = "Rides on a campus shuttle or local public transport."
+summary = "Free MU Shuttle between Main Campus, the Ballston Center and Ballston Metro."
 who = "Students."
 source = "https://marymount.edu/student-life/auxiliary-services/transportation/"
 checked = 2026-12-30

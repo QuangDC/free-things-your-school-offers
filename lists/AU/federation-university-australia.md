@@ -17,7 +17,7 @@ Details for each one are under its field below.
 
 ## Food · 1
 
-- **[Food pantry](https://www.federation.edu.au/students/wellbeing/cost-of-living-and-housing-support/pantry/)**: Groceries from the school's food pantry. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Food pantry](https://www.federation.edu.au/students/wellbeing/cost-of-living-and-housing-support/pantry/)**: Groceries from the school's food pantry. Booking is required; items depend on availability and may be near best-before date. Book a visit online to the Nourishment Nook food pantry. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 2
 

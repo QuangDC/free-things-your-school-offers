@@ -3,19 +3,11 @@ country = "US"
 website = "https://www.bakersfieldcollege.edu/"
 
 [[offers]]
-name = "Bus, shuttle or transit rides"
-category = "transport"
-summary = "Rides on a campus shuttle or local public transport."
-who = "Students."
-source = "https://www.bakersfieldcollege.edu/campus-life/transportation.html"
-checked = 2026-12-30
-found_by = "script"
-
-[[offers]]
 name = "Tutoring"
 category = "learning"
 summary = "Tutoring outside class to help with your courses."
 who = "Students."
+how = "Book an appointment or drop in at a tutoring center or lab."
 source = "https://www.bakersfieldcollege.edu/services-and-resources/tutoring-labs/index.html"
 checked = 2026-12-30
 found_by = "script"
@@ -30,10 +22,12 @@ checked = 2026-12-30
 found_by = "script"
 
 [[offers]]
-name = "Legal help"
+name = "Immigration legal services"
 category = "other"
-summary = "Basic legal advice or help."
+summary = "Free immigration legal services through the United Farm Workers Foundation."
 who = "Students."
+how = "Make an appointment at the #FINDYOURALLY website."
+limits = "Immigration matters only; appointments are remote."
 source = "https://www.bakersfieldcollege.edu/campus-life/student-communities/undocumented-students/legal-services.html"
 checked = 2026-12-30
 found_by = "script"

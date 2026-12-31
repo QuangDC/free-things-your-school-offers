@@ -17,8 +17,8 @@ Details for each one are under its field below.
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://www.ara.ac.nz/student-services/transport/by-bus/)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Bus, shuttle or transit rides](https://www.ara.ac.nz/student-services/transport/by-bus/)**: Free daily bus from Ashburton and Oamaru to the Timaru campus. Only from Ashburton and Oamaru (via Geraldine and Waimate); city buses are paid. *For: Students travelling to the Timaru campus.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.ara.ac.nz/student-services/health-and-wellbeing/counselling/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.ara.ac.nz/student-services/health-and-wellbeing/counselling/)**: Talk with a counsellor through the school. By appointment, about 50 minutes, Monday to Friday. Christchurch: phone or visit the Health Centre reception; Timaru: contact Vitae on 0508 664 981. *For: Students.* Checked 2026-12-30 ✅ 🤖

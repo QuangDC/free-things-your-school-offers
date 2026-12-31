@@ -13,12 +13,12 @@ Details for each one are under its field below.
 
 ## Papers, notes and storage · 1
 
-- **[Microsoft 365](https://www.gtcc.edu/help-center/faculty-staff-tech-support.php)**: A limited copy of Office 365 that GTCC provides to students, faculty and staff. Once your account with GTCC is disabled, your MS Office license will end. *For: Students, faculty and staff at GTCC.* Checked 2026-12-31 ✅ 🤖
+- **[Microsoft 365](https://www.gtcc.edu/help-center/faculty-staff-tech-support.php)**: A limited copy of Office 365 that GTCC provides to students, faculty and staff. Once your account with GTCC is disabled, your MS Office license will end. Sign in at titanlive.gtcc.edu, open Office 365 and click Install now. *For: Students, faculty and staff at GTCC.* Checked 2026-12-31 ✅ 🤖
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.gtcc.edu/student-life/tutoring-center-for-academic-engagement/index.php)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.gtcc.edu/student-life/tutoring-center-for-academic-engagement/index.php)**: Tutoring outside class to help with your courses. Walk in or book at the Center for Academic Engagement, or use Teams or Tutor.com. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.gtcc.edu/student-life/counseling-center/index.php)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.gtcc.edu/student-life/counseling-center/index.php)**: Talk with a counsellor through the school. Email counselingcenter@gtcc.edu, call 336-334-4822 ext. 50038, or walk in. *For: Students.* Checked 2026-12-30 ✅ 🤖

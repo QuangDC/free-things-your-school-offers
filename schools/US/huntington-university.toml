@@ -12,16 +12,6 @@ checked = 2026-12-30
 found_by = "script"
 
 [[offers]]
-name = "Autodesk free student license"
-category = "software"
-summary = "Free 36-month student license for Autodesk design software such as Maya and Mudbox, listed on the university IT page."
-who = "Students"
-limits = "License lasts 36 months."
-source = "https://www.huntington.edu/information-and-technology-services/software-discounts"
-checked = 2026-12-31
-found_by = "script"
-
-[[offers]]
 name = "Peer tutoring by appointment"
 category = "learning"
 summary = "Trained peer tutors offer free tutoring for many courses, in person or online, through the Academic Center for Excellence."

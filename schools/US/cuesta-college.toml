@@ -3,10 +3,12 @@ country = "US"
 website = "https://www.cuesta.edu/"
 
 [[offers]]
-name = "Laptops for students"
+name = "Chromebook and hotspot loans"
 category = "hardware"
-summary = "Laptops provided by the school."
+summary = "Borrow a Chromebook or internet hotspot for a whole semester."
 who = "Students."
+how = "Email circulation@cuesta.edu to reserve; bring photo ID or schedule and student ID number."
+limits = "Limited supply; semester checkout."
 source = "https://www.cuesta.edu/student-support/library/using-library/Borrow-Chromebook-Hotspot.html"
 checked = 2026-12-30
 found_by = "script"
@@ -16,6 +18,7 @@ name = "Microsoft 365"
 category = "software"
 summary = "Microsoft Office apps such as Word, Excel and PowerPoint."
 who = "Students."
+how = "Submit the request form linked on the Cuesta Office 365 page."
 source = "https://www.cuesta.edu/about/college-resources/Information-technology/tips-how-to-materials/office-365-onedrive-apps.html"
 checked = 2026-12-30
 found_by = "script"

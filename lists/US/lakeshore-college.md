@@ -7,8 +7,8 @@
 
 ## Finding a job · 1
 
-- **[StudentSHARE Closet clothing](https://lakeshore.edu/career-employment-services)**: Free casual and interview clothing borrowed from the StudentSHARE Closet for job interviews and work events. *For: Lakeshore students.* Checked 2026-12-31 ✅ 🤖
+- **[StudentSHARE Closet clothing](https://lakeshore.edu/career-employment-services)**: Free casual and interview clothing from the StudentSHARE Closet. *For: Lakeshore students.* Checked 2026-12-31 ✅ 🤖
 
 ## Legal, tax and money help · 1
 
-- **[Legal help](https://lakeshore.edu/current-students/legal-help)**: Basic legal advice or help. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Legal help](https://lakeshore.edu/current-students/legal-help)**: Basic legal advice or help. The form of help depends on the legal matter. Click the Lawyers for Learners button on the Legal Help page. *For: Students.* Checked 2026-12-30 ✅ 🤖

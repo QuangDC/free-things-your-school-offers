@@ -5,8 +5,9 @@ website = "https://www.emporia.edu/"
 [[offers]]
 name = "Career closet"
 category = "career"
-summary = "Professional clothes for interviews and career events."
-who = "Students."
+summary = "Free professional clothing for interviews, internships and career fairs."
+who = "All ESU students."
+how = "Visit Corky's Career Closet on the third floor of Visser Hall."
 source = "https://www.emporia.edu/teachers-college/services-resources-centers/corkys-career-closet/"
 checked = 2026-12-30
 found_by = "script"

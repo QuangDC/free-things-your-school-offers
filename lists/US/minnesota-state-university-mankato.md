@@ -29,12 +29,12 @@ Details for each one are under its field below.
 
 ## Health, counselling and gym · 2
 
-- **[Counselling](https://mankato.mnsu.edu/university-life/campus-services/student-affairs/student-emergency-resources/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://mankato.mnsu.edu/university-life/campus-services/student-affairs/student-emergency-resources/)**: Free, confidential individual and group counseling and referrals. Contact the campus Counseling Center. *For: Students.* Checked 2026-12-30 ✅ 🤖
 - **[Mantra Health online therapy](https://mankato.mnsu.edu/university-life/campus-services/student-affairs/student-emergency-resources/)**: Virtual mental health care, including crisis support at any hour. 12 free sessions per academic year. Create an account with Mantra Health. *For: Minnesota State students.* Checked 2026-12-30 ✅
 
 ## Legal, tax and money help · 2
 
-- **[Legal help](https://mankato.mnsu.edu/university-life/campus-services/student-affairs/student-emergency-resources/)**: Basic legal advice or help. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Legal help](https://mankato.mnsu.edu/university-life/campus-services/student-affairs/student-emergency-resources/)**: Free legal advice from a licensed attorney on housing, work, family and more. Part-time attorney, funded by student fees; none scheduled in summer. Book through the Student Government office: 507-389-2611. *For: Minnesota State Mankato students.* Checked 2026-12-30 ✅ 🤖
 - **[Student's Attorney](https://mankato.mnsu.edu/university-life/activities-and-organizations/nontraditional-student-Resources/Resources-on-Campus-for-Nontraditional-Students/)**: Legal advice from a licensed, practising attorney. Paid from student activity fees; the attorney works part-time. No consultations are scheduled during the summer months. Ask the student government office for an appointment. *For: All Minnesota State Mankato students.* Checked 2026-12-30 ✅
 
 ## Museums, films, sport and fun · 1

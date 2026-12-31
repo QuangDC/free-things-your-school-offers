@@ -7,6 +7,7 @@ name = "Free printing"
 category = "printing"
 summary = "A number of free printed pages or free printing on campus."
 who = "Students and staff."
+limits = "Free for academic use on the Missouri campus; Arizona library copies cost $0.05-0.10 a page"
 source = "https://guides.atsu.edu/print"
 checked = 2026-12-30
 found_by = "script"

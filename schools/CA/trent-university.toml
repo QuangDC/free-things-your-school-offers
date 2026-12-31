@@ -6,18 +6,9 @@ website = "https://www.trentu.ca/"
 name = "Counselling"
 category = "health"
 summary = "Talk with a counsellor through the school."
-who = "Students."
+who = "All registered Trent students."
+how = "Complete online registration, then book with a Medeo account using your trentu.ca email."
+limits = "Short-term support."
 source = "https://www.trentu.ca/wellness/counselling"
 checked = 2026-12-30
-found_by = "script"
-
-[[offers]]
-name = "Microsoft 365"
-category = "software"
-summary = "Office 365 ProPlus apps such as Word, Excel and PowerPoint, given free to registered Trent students."
-who = "Registered Trent University students"
-how = "Check the Trent IT pages or myTrent for the current install steps."
-limits = "Up to five devices."
-source = "https://www.trentu.ca/news/story/15/07/24/microsoft-office-now-freely-available-to-all-trent-students"
-checked = 2026-12-31
 found_by = "script"

@@ -13,4 +13,4 @@ Details for each one are under its field below.
 
 ## Health, counselling and gym · 1
 
-- **[TimelyCare](https://www.lit.edu/information/timelycare)**: Online counselling and health support. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[TimelyCare](https://www.lit.edu/information/timelycare)**: Online counselling and health support. Scheduled counselling is limited to 9 visits per year. Visit timelycare.com/LIT or use the TimelyCare app with your school email. *For: Students.* Checked 2026-12-30 ✅ 🤖

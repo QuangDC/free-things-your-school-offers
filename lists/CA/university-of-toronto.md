@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # University of Toronto
 
-**16 offers** · [School website](https://www.utoronto.ca) · [All schools in Canada](../CA.md) · [Edit this school](../../schools/CA/university-of-toronto.toml)
+**15 offers** · [School website](https://www.utoronto.ca) · [All schools in Canada](../CA.md) · [Edit this school](../../schools/CA/university-of-toronto.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -40,7 +40,7 @@ Details for each one are under its field below.
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://www.utm.utoronto.ca/shuttle/)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Free UTM shuttle for UTM students](https://www.utm.utoronto.ca/shuttle/)**: Shuttle between U of T Mississauga, St. George and Sheridan. Other students pay $7 a ride; no service December 24 to January 5. Show your TCard each time you board. *For: Students whose home college is U of T Mississauga.* Checked 2026-12-30 ✅ 🤖
 
 ## Food · 1
 
@@ -48,11 +48,10 @@ Details for each one are under its field below.
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.utsc.utoronto.ca/hwc/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.utsc.utoronto.ca/hwc/)**: Talk with a counsellor through the school. *For: U of T Scarborough (UTSC) students.* Checked 2026-12-30 ✅ 🤖
 
-## Legal, tax and money help · 3
+## Legal, tax and money help · 2
 
-- **[Downtown Legal Services](https://jackmanlaw.utoronto.ca/dls/about-us)**: Legal clinic where supervised law students help with cases, including academic offences and appeals. Eight areas of law; students pay for it through a levy. Contact the clinic, run by the Jackman Faculty of Law. *For: Full-time U of T students living in Toronto who have not opted out of the levy, and low-income Toronto residents.* Checked 2026-12-30 ✅
 - **[U of T Free Store](https://www.fs.utoronto.ca/sustainability/free-store/)**: A campus reuse shop where you can take clothes, shoes, furniture, books and office supplies without paying. Closed in reading weeks, exam periods and holidays; entry requires using stairs. Go to the store at 487 Spadina Crescent during opening hours and show your TCard. *For: Current U of T students, staff and faculty from all three campuses.* Checked 2026-12-30 ✅
 - **[UTSU tax clinics](https://www.utsu.ca/)**: Volunteers help students prepare and submit their tax returns. Clinics are annual rather than always open. Look for the Tax Clinics and Workshops section on the UTSU site. *For: U of T students served by the UTSU.* Checked 2026-12-30
 

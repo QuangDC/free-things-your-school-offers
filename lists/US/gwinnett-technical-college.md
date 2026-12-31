@@ -13,15 +13,15 @@ Details for each one are under its field below.
 
 ## Papers, notes and storage · 1
 
-- **[Microsoft 365](https://gwinnetttech.edu/student-services/student-it-help-desk/)**: Microsoft Office apps such as Word, Excel and PowerPoint. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Microsoft 365](https://gwinnetttech.edu/student-services/student-it-help-desk/)**: Microsoft Office apps such as Word, Excel and PowerPoint. Log in at gwinnetttech.edu/dashboard, open Office 365 and select Install Office. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Printing · 1
 
-- **[Free printing](https://gwinnetttech.edu/student-services/student-it-help-desk/)**: A number of free printed pages or free printing on campus. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Free printing](https://gwinnetttech.edu/student-services/student-it-help-desk/)**: 300 free prints each semester for students. 300 free prints each semester. Print through Uniflow; check your budget from the student dashboard. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Food · 1
 
-- **[Food pantry](https://gwinnetttech.edu/student-services/gryphon-care-pantry/)**: Groceries from the school's food pantry. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Food pantry](https://gwinnetttech.edu/student-services/gryphon-care-pantry/)**: Groceries from the school's food pantry. What is available depends on inventory. Walk in during business hours or email the pantry (Room 515B Lawrenceville, Room 152 Alpharetta). *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 

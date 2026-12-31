@@ -13,5 +13,5 @@ Details for each one are under its field below.
 
 ## Help with classes · 2
 
-- **[Brainfuse](https://www.hillcollege.edu/Student/Advising/Brainfuse.html)**: Live online tutoring. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Brainfuse](https://www.hillcollege.edu/Student/Advising/Brainfuse.html)**: Live online tutoring. 16 hours of live tutoring or writing help a month; unused hours do not roll over. Sign in to Brightspace and click Brainfuse Online Tutoring. *For: Students.* Checked 2026-12-30 ❔ 🤖
 - **[In-person peer tutoring](https://hillcollege.edu/Student/Advising/Tutoring.html)**: Free in-person peer tutoring, with a tutor assigned for each course a student needs help with. Depends on tutor availability and funding. Students must keep weekly appointments. Submit a Tutor Request Application through the Advising and Success Center. *For: All Hill College students enrolled in the course.* Checked 2026-12-31 ✅ 🤖

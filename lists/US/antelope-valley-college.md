@@ -7,4 +7,4 @@
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://www.avc.edu/basic-needs/faq)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Bus, shuttle or transit rides](https://www.avc.edu/basic-needs/faq)**: Rides on a campus shuttle or local public transport. The digital bus pass needs an approved Basic Needs application. Apply to the Basic Needs Center for a digital bus pass; on Kern Transit show your student ID. *For: Students.* Checked 2026-12-30 ✅ 🤖

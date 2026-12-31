@@ -11,7 +11,7 @@
 
 ## Help with classes · 1
 
-- **[Tutoring](https://georgian.edu/student-success/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://georgian.edu/student-success/)**: Tutoring outside class to help with your courses. Book an appointment with The Learning Connection, or walk in to the Math Lounge. *For: Undergraduate students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 

@@ -13,8 +13,8 @@ Details for each one are under its field below.
 
 ## Business, economics and marketing · 1
 
-- **[LinkedIn Learning](https://indianhills.edu/online/linkedinlearning.php)**: Online video courses on business, software and creative skills. *For: Students and staff.* Also for: Help with classes, Finding a job. Checked 2026-12-30 ✅ 🤖
+- **[LinkedIn Learning](https://indianhills.edu/online/linkedinlearning.php)**: Online video courses on business, software and creative skills. Only through the college portal link; going to LinkedIn Learning directly needs a paid subscription. Log in with your MyHills account at indianhills.edu/linkedinlearning. *For: Current students, faculty and staff.* Also for: Help with classes, Finding a job. Checked 2026-12-30 ✅ 🤖
 
 ## Food · 1
 
-- **[Food pantry](https://indianhills.edu/life/studentlife/wallysminimarket.php)**: Groceries from the school's food pantry. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Food pantry](https://indianhills.edu/life/studentlife/wallysminimarket.php)**: Groceries from the school's food pantry. One grocery bag per week; no fresh or refrigerated food. Visit Trustee Hall (Ottumwa) or the administrative offices (Centerville), Monday-Thursday 8am-4pm. *For: Registered IHCC students.* Checked 2026-12-30 ❔ 🤖

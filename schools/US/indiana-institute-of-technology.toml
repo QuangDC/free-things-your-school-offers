@@ -5,8 +5,10 @@ website = "https://www.indianatech.edu/"
 [[offers]]
 name = "Tutoring"
 category = "learning"
-summary = "Tutoring outside class to help with your courses."
+summary = "Peer tutoring in the Tutoring Center and online tutoring through Tutor.com."
 who = "Students."
+how = "Book a peer tutor on the Peer Tutor Bookings page, or open Tutor.com from a Canvas course."
+limits = "Peer tutoring is free for traditional undergraduates; Tutor.com is 500 minutes per student and only for listed courses."
 source = "https://studentsuccess.indianatech.edu/traditional/services/tutoring/"
 checked = 2026-12-30
 found_by = "script"

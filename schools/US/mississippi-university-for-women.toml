@@ -3,10 +3,12 @@ country = "US"
 website = "https://www.muw.edu/"
 
 [[offers]]
-name = "Tutoring"
+name = "Brainfuse online tutoring"
 category = "learning"
-summary = "Tutoring outside class to help with your courses."
-who = "Students."
+summary = "Free 24/7 online tutoring and writing lab through Brainfuse."
+who = "MUW students."
+how = "In Canvas, open a course, choose Online Brainfuse Tutoring, then Launch Brainfuse."
+limits = "Only through Canvas."
 source = "https://www.muw.edu/ssc/academics/tutoring/"
 checked = 2026-12-30
 found_by = "script"

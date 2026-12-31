@@ -5,8 +5,10 @@ website = "https://www.mcad.edu/"
 [[offers]]
 name = "Counselling"
 category = "health"
-summary = "Talk with a counsellor through the school."
-who = "Students."
+summary = "Free individual and group counseling and crisis support."
+who = "Undergraduate and MFA graduate students."
+how = "Make an appointment with Student Counseling and Wellness."
+limits = "Monday-Friday during fall and spring semesters."
 source = "https://www.mcad.edu/student-life/health-and-wellness"
 checked = 2026-12-30
 found_by = "script"

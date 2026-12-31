@@ -5,8 +5,9 @@ website = "https://floridapoly.edu/"
 [[offers]]
 name = "Tutoring"
 category = "learning"
-summary = "Tutoring outside class to help with your courses."
-who = "Students."
+summary = "Free tutoring in person or online through the Tutoring and Learning Center and Knack."
+who = "Florida Poly students."
+how = "Visit the Tutoring and Learning Center or use Knack."
 source = "https://floridapoly.edu/academics/resources/"
 checked = 2026-12-30
 found_by = "script"

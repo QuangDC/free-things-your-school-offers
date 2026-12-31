@@ -7,13 +7,13 @@
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://www.avila.edu/library/help/)**: Laptops provided by the school. *For: Students and staff.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://www.avila.edu/library/help/)**: Borrow a laptop from the library. Loan is 6 hours or 14 days, with up to 1 renewal. Borrow at the library and return it directly to library staff. *For: Students and staff.* Checked 2026-12-30 ❔ 🤖
 
 ## Health, counselling and gym · 2
 
 - **[Campus gym](https://www.avila.edu/avila-life/student-experience/)**: Use of the campus fitness or recreation center. *For: Students.* Checked 2026-12-30 ✅ 🤖
-- **[Counselling](https://www.avila.edu/avila-life/sleptiza-center-for-student-excellence/online-student-resources/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.avila.edu/avila-life/sleptiza-center-for-student-excellence/online-student-resources/)**: Talk with a counsellor through the school. See linktr.ee/avilacounseling for the counseling services. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Finding a job · 1
 
-- **[Career closet](https://www.avila.edu/career-services/career-closet/)**: Professional clothes for interviews and career events. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Career closet](https://www.avila.edu/career-services/career-closet/)**: Professional clothes for interviews and career events. Up to 4 items per month; first come, first served, depending on stock. Stop by the Career Closet and check out with the store coordinator before leaving. *For: Students.* Checked 2026-12-30 ✅ 🤖

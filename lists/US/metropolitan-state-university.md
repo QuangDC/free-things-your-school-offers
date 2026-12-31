@@ -7,8 +7,8 @@
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://library.metrostate.edu/computers-and-printing/)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Laptops for students](https://library.metrostate.edu/computers-and-printing/)**: Borrow a Dell laptop from the library for the semester. Due back on the last day of the semester. Fill in the student laptop loaner request form; you are emailed when it is processed. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Food · 1
 
-- **[Food pantry](https://www.metrostate.edu/students/support/food-pantry)**: Groceries from the school's food pantry. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Food pantry](https://www.metrostate.edu/students/support/food-pantry)**: Groceries from the school's food pantry. Paper intake form once a year; closed over winter break. Drop in at Student Center 106 during open hours; no appointment needed. *For: All Metro State students, staff and community members.* Checked 2026-12-30 ✅ 🤖

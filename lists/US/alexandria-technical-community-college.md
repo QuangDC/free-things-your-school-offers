@@ -25,4 +25,4 @@ Details for each one are under its field below.
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.alextech.edu/college-services/counseling/basic-needs)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.alextech.edu/college-services/counseling/basic-needs)**: Talk with a counsellor through the school. Email counseling@alextech.edu or visit Room 113, Monday to Friday 8AM-4PM. *For: Students.* Checked 2026-12-30 ✅ 🤖

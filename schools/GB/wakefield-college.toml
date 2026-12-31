@@ -7,6 +7,7 @@ name = "Counselling"
 category = "health"
 summary = "Talk with a counsellor through the school."
 who = "Students."
+how = "Speak to a tutor, Student Group Leader or the Student Experience Team"
 source = "https://www.heartofyorkshire.ac.uk/students/information-for-current-students/safeguarding"
 checked = 2026-12-30
 found_by = "script"

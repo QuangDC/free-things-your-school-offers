@@ -5,8 +5,10 @@ website = "https://www.monroecc.edu/"
 [[offers]]
 name = "Tutoring"
 category = "learning"
-summary = "Tutoring outside class to help with your courses."
-who = "Students."
+summary = "Free in-person and virtual tutoring for over 300 courses."
+who = "Monroe Community College students."
+how = "Visit the TAAC (Brighton 11-106 or Downtown 4th floor), book in TracCloud, or use ThinkingStorm."
+limits = "ThinkingStorm online tutoring: up to 5 hours per year."
 source = "https://www.monroecc.edu/academics/academic-support/tutoring/index.html"
 checked = 2026-12-30
 found_by = "script"

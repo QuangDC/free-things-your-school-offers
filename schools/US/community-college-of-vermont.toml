@@ -7,6 +7,8 @@ name = "Microsoft 365"
 category = "software"
 summary = "Microsoft Office apps such as Word, Excel and PowerPoint."
 who = "Students."
+how = "Log in at ccv.edu/mail, open the app launcher, choose Office 365 and click Install Office."
+limits = "Up to five computers at once."
 source = "https://ccv.edu/current-students/student-materials/"
 checked = 2026-12-30
 found_by = "script"
@@ -14,17 +16,20 @@ found_by = "script"
 [[offers]]
 name = "Tutoring"
 category = "learning"
-summary = "Tutoring outside class to help with your courses."
+summary = "Free 24/7 online tutoring in any subject through tutor.com, plus academic mentors at CCV centers."
 who = "Students."
+how = "Use tutor.com, or see an academic mentor at your nearest CCV center."
 source = "https://ccv.edu/current-students/academic-support-and-advising/"
 checked = 2026-12-30
 found_by = "script"
 
 [[offers]]
-name = "Laptops for students"
+name = "Free new laptop (Laptop Request Program)"
 category = "hardware"
-summary = "Laptops provided by the school."
-who = "Students."
+summary = "Eligible students can apply before fall semester for a new free laptop."
+who = "Students at least half-time who meet 802 Opportunity eligibility"
+how = "Apply in August before fall semester; selection by credits, income and GPA 2.5+."
+limits = "Income and eligibility rules; short application window; fall 2026 round has closed."
 source = "https://ccv.edu/current-students/general-resources-for-students/"
 checked = 2026-12-30
 found_by = "script"

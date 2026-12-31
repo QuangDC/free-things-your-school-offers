@@ -5,9 +5,9 @@
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Design, art, film and media · 1
+## Science, maths and data · 1
 
-- **[Camera and equipment loans](https://ccaurora.edu/academics/tutoring-and-academic-support/)**: Borrow equipment such as cameras, projectors or calculators. *For: Students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
+- **[Calculator checkout](https://ccaurora.edu/academics/tutoring-and-academic-support/)**: Check out a calculator at The Hub, which also has computers, printing and study space. Visit The Hub at the CentreTech campus. *For: Students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
 
 ## Laptops and equipment to borrow · 1
 
@@ -15,11 +15,11 @@
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://ccaurora.edu/students/division-of-student-success/office-of-student-advocacy/)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Bus, shuttle or transit rides](https://ccaurora.edu/students/division-of-student-success/office-of-student-advocacy/)**: Free RTD bus and light rail passes to help you get to class. For getting to class; while supplies last. Ask the Office of Student Advocacy. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Food · 1
 
-- **[Food pantry](https://ccaurora.edu/students/division-of-student-success/office-of-student-advocacy/)**: Groceries from the school's food pantry. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Food pantry](https://ccaurora.edu/students/division-of-student-success/office-of-student-advocacy/)**: Free bi-weekly mobile grocery market, monthly mini-marts and free grab-and-go snacks. Mobile market every two weeks; mini-marts monthly, until food runs out. Bring your S number and reusable bags to the CentreTech parking lot, 10:30 a.m.-1:30 p.m. *For: CCA students, staff and faculty.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 

@@ -13,7 +13,7 @@ Details for each one are under its field below.
 
 ## Design, art, film and media · 1
 
-- **[Camera and equipment loans](https://www.uvic.ca/library/find-borrow/borrowing/index.php)**: Borrow equipment such as cameras, projectors or calculators. *For: Students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
+- **[Camera and equipment loans](https://www.uvic.ca/library/find-borrow/borrowing/index.php)**: The UVic library lends laptops, cables, cameras and other equipment to current students. Loans only; equipment loans are not auto-renewed like normal items. *For: Students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
 
 ## Papers, notes and storage · 1
 
@@ -21,4 +21,4 @@ Details for each one are under its field below.
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://www.uvic.ca/library/find-borrow/borrowing/index.php)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptop and equipment loans](https://www.uvic.ca/library/find-borrow/borrowing/index.php)**: The UVic library lends laptops, cables, cameras and more to current students. Loans only, not gifts; equipment loan rules and return dates apply. *For: Students.* Checked 2026-12-30 ❔ 🤖

@@ -11,4 +11,4 @@
 
 ## Health, counselling and gym · 1
 
-- **[Campus gym](https://www.lander.edu/campus-life/campus-recreation/index.html)**: Use of the campus fitness or recreation center. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Campus gym](https://www.lander.edu/campus-life/campus-recreation/index.html)**: Use of the campus fitness or recreation center. Show your valid Lander ID at the Joe V. Chandler Center. *For: Students.* Checked 2026-12-30 ✅ 🤖

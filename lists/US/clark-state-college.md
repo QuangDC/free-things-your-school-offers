@@ -7,12 +7,12 @@
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.clarkstate.edu/student-life/student-supports/academic-success/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.clarkstate.edu/student-life/student-supports/academic-success/)**: Tutoring outside class to help with your courses. Drop in at Rhodes Hall (Springfield) or room 226 (Beavercreek), or use Tutor.com through Blackboard. *For: Current Clark State students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.clarkstate.edu/student-life/student-supports/counseling/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.clarkstate.edu/student-life/student-supports/counseling/)**: Talk with a counsellor through the school. Walk in at Rhodes Hall room 224 (Springfield), or call 937-328-7961 for in-person or virtual appointments. *For: All current Clark State students.* Checked 2026-12-30 ✅ 🤖
 
 ## Finding a job · 1
 
-- **[Career closet](https://www.clarkstate.edu/student-life/student-supports/basic-needs/)**: Professional clothes for interviews and career events. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Career closet](https://www.clarkstate.edu/student-life/student-supports/basic-needs/)**: Free coats, everyday clothing and professional attire. Springfield Campus. Visit Rhodes Hall room 215 on the Springfield Campus; no proof of income needed. *For: All Clark State students.* Checked 2026-12-30 ✅ 🤖

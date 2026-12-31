@@ -5,8 +5,9 @@ website = "https://www.chatham.edu/"
 [[offers]]
 name = "Bus, shuttle or transit rides"
 category = "transport"
-summary = "Rides on a campus shuttle or local public transport."
-who = "Students."
+summary = "Free rides on Pittsburgh Regional Transit buses and light rail."
+who = "Chatham students"
+how = "Download the Ready2Ride app and use it to board."
 source = "https://www.chatham.edu/student-experience/transportation-and-safety/"
 checked = 2026-12-30
 found_by = "script"

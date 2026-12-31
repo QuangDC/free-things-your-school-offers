@@ -13,4 +13,4 @@ Details for each one are under its field below.
 
 ## Papers, notes and storage · 1
 
-- **[Microsoft 365](https://office365.mcmaster.ca/)**: Microsoft Office apps such as Word, Excel and PowerPoint. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
+- **[Microsoft 365](https://office365.mcmaster.ca/)**: Microsoft Office apps such as Word, Excel and PowerPoint. Log in to the Microsoft 365 portal with your MacID@mcmaster.ca account. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖

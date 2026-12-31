@@ -21,16 +21,16 @@ Details for each one are under its field below.
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.lccc.wy.edu/academics/services/Tutoring.aspx)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.lccc.wy.edu/academics/services/Tutoring.aspx)**: Tutoring outside class to help with your courses. Drop in or book at the Learning Commons; NetTutor online through Canvas. *For: LCCC students enrolled in one credit hour or more.* Checked 2026-12-30 ✅ 🤖
 
 ## Food · 1
 
-- **[Food pantry](https://www.lccc.wy.edu/life/foodPantry.aspx)**: Groceries from the school's food pantry. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Food pantry](https://www.lccc.wy.edu/life/foodPantry.aspx)**: Groceries from the school's food pantry. Up to two visits a week: 10 food items and 2 hygiene items each. Ask staff in Crossroads Room 107; pantry is in Room 108, weekdays 8am-5pm. *For: Currently registered LCCC students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.lccc.wy.edu/services/counseling/index.aspx)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.lccc.wy.edu/services/counseling/index.aspx)**: Talk with a counsellor through the school. Short-term basis; long-term needs are referred to community agencies. Call 307.778.4397 or walk in to Pathfinder Building Suite 207. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Finding a job · 1
 
-- **[Career closet](https://www.lccc.wy.edu/life/clothingBank.aspx)**: Professional clothes for interviews and career events. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Career closet](https://www.lccc.wy.edu/life/clothingBank.aspx)**: Professional clothes for interviews and career events. Visit College Community Center Room 110, Monday to Thursday, 11am-2pm. *For: LCCC students.* Checked 2026-12-30 ✅ 🤖

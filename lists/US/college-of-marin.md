@@ -17,13 +17,13 @@ Details for each one are under its field below.
 
 ## Help with classes · 1
 
-- **[Tutoring](https://ss.marin.edu/tlc)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://ss.marin.edu/tlc)**: Tutoring outside class to help with your courses. A new tutoring application is needed each semester. Complete the online Tutoring Request Application in MyCOM and see the schedule on Canvas. *For: Registered College of Marin students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 2
 
-- **[Psychological services](https://ss.marin.edu/counseling/psychological-services)**: Confidential psychological services at College of Marin, including consultation, mental health support and individual therapy. Contact the Psychological Services office through the student services site. *For: College of Marin students.* Checked 2026-12-31 ✅ 🤖
+- **[Psychological services](https://ss.marin.edu/counseling/psychological-services)**: Confidential psychological services at College of Marin, including consultation, mental health support and individual therapy. Must be enrolled in at least two classes. Call (628) 234-7350 to ask about an appointment. *For: College of Marin students enrolled in at least two classes.* Checked 2026-12-31 ✅ 🤖
 - **[TimelyCare free telehealth](https://ss.marin.edu/our-services)**: 24/7 virtual health care from TimelyCare, offered free to College of Marin students for medical and wellbeing concerns. For currently enrolled students only. *For: All currently enrolled College of Marin students.* Checked 2026-12-31 ✅ 🤖
 
 ## Legal, tax and money help · 1
 
-- **[Legal help](https://ss.marin.edu/immigration-legal-services)**: Basic legal advice or help. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
+- **[Immigration legal services](https://ss.marin.edu/immigration-legal-services)**: Free immigration consultations and help with DACA, naturalization and green cards from Immigrant Legal Defense. Immigration matters only; appointments are virtual or by phone. Book at findyourally.com, choosing College of Marin. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖

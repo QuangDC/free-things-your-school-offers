@@ -7,8 +7,8 @@
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.hindscc.edu/student-services)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.hindscc.edu/student-services)**: Free math lab tutoring (in person or virtual) and a free Writing Center. Visit a Math Lab or the Writing Center; find a tutor online. *For: Hinds CC students (Math Lab: those registered in a math course).* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.hindscc.edu/student-services/mental-health-services)**: Talk with a counsellor through the school. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.hindscc.edu/student-services/mental-health-services)**: Talk with a counsellor through the school. Up to 10 sessions. Call 601-857-3219, request online, or use the Tools section of your Navigator dashboard. *For: Currently enrolled students, faculty and staff.* Checked 2026-12-30 ✅ 🤖

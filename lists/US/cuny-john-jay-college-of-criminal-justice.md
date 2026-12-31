@@ -7,11 +7,11 @@
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.jjay.cuny.edu/student-life/student-resources)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.jjay.cuny.edu/student-life/student-resources)**: Tutoring outside class to help with your courses. Math and science tutoring only for courses the center covers. Book at the Math & Science Resource Center (msrc@jjay.cuny.edu) or your subject's center. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Food · 1
 
-- **[Food pantry](https://www.jjay.cuny.edu/student-life/wellness-center/food-pantry)**: Groceries from the school's food pantry. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Food pantry](https://www.jjay.cuny.edu/student-life/wellness-center/food-pantry)**: Groceries from the school's food pantry. Once per week. Bring your student ID to Wellness Center L68.00NB, Monday to Thursday, 10 a.m. to 3 p.m. *For: Currently enrolled John Jay students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 

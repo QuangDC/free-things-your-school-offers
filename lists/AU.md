@@ -1,11 +1,11 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Australia
 
-**281 offers · 41 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**280 offers · 41 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
-- **[Adelaide University](AU/adelaide-university.md)** · 7 offers
+- **[Adelaide University](AU/adelaide-university.md)** · 6 offers
 - **[Alphacrucis College](AU/alphacrucis-college.md)** · 2 offers, 1 software and subscriptions
 - **[Australian Film Television and Radio School](AU/australian-film-television-and-radio-school.md)** · 1 offer
 - **[Australian National University](AU/australian-national-university.md)** · 6 offers, 3 software and subscriptions

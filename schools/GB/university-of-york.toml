@@ -7,6 +7,8 @@ name = "Laptops for students"
 category = "hardware"
 summary = "Laptops provided by the school."
 who = "Students."
+how = "Borrow from the Library"
+limits = "Four-hour loans, with some longer-term loans available"
 source = "https://www.york.ac.uk/students/support/money-housing/cost-of-living/"
 checked = 2026-12-30
 found_by = "script"
@@ -14,17 +16,19 @@ found_by = "script"
 [[offers]]
 name = "Bus, shuttle or transit rides"
 category = "transport"
-summary = "Rides on a campus shuttle or local public transport."
+summary = "Free bus travel between York's campuses."
 who = "Students."
+limits = "Inter-campus travel only; city bus passes are only discounted"
 source = "https://www.york.ac.uk/study/student-life/commuting/"
 checked = 2026-12-30
 found_by = "script"
 
 [[offers]]
-name = "Food pantry"
+name = "Student Pantry (non-food items)"
 category = "food"
-summary = "Groceries from the school's food pantry."
+summary = "Free non-food items such as cleaning products, baby formula and stationery."
 who = "Students."
+how = "Visit the York SU Student Pantry"
 source = "https://www.york.ac.uk/students/support/money-housing/cost-of-living/"
 checked = 2026-12-30
 found_by = "script"
@@ -36,13 +40,4 @@ summary = "Google's AI assistant through your school account."
 who = "Students and staff."
 source = "https://www.york.ac.uk/about/ai/education/"
 checked = 2026-12-30
-found_by = "script"
-
-[[offers]]
-name = "Microsoft 365"
-category = "software"
-summary = "York has paid for Microsoft 365, so students can get a free copy of the Office apps for their own computer."
-who = "York students"
-source = "https://www.york.ac.uk/students/news/2024/new-device/"
-checked = 2026-12-31
 found_by = "script"

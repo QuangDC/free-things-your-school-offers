@@ -25,8 +25,9 @@ checked = 2026-12-30
 [[offers]]
 name = "Counselling"
 category = "health"
-summary = "Talk with a counsellor through the school."
-who = "Students."
+summary = "Free counseling and workshops."
+who = "Currently enrolled students."
+how = "Call (850) 599-3145 or visit Suite 304 of the CASS Building."
 source = "https://www.famu.edu/students/student-resources/health-and-wellbeing/counseling-services/index.php"
 checked = 2026-12-30
 found_by = "script"

@@ -7,4 +7,4 @@
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://ontariotechu.ca/sites/library/services/equipment-loans.php)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://ontariotechu.ca/sites/library/services/equipment-loans.php)**: Laptops provided by the school. Borrow from the North Oshawa or Social Science, Humanities and Education library. *For: Students.* Checked 2026-12-30 ❔ 🤖

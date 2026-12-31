@@ -7,24 +7,19 @@ name = "Microsoft 365"
 category = "software"
 summary = "Microsoft Office apps such as Word, Excel and PowerPoint."
 who = "Students and staff."
+how = "Sign in at outlook.com/dcc.edu with your Delgado email, then install from your account apps page."
+limits = "Up to five devices (PCs, Macs, tablets and phones)."
 source = "https://www.dcc.edu/administration/offices/information-technology/services.aspx"
-checked = 2026-12-30
-found_by = "script"
-
-[[offers]]
-name = "Adobe Creative Cloud"
-category = "software"
-summary = "Adobe apps for design, photo and video."
-who = "Students."
-source = "https://www.dcc.edu/administration/offices/information-technology/adobe-access.aspx"
 checked = 2026-12-30
 found_by = "script"
 
 [[offers]]
 name = "Free printing"
 category = "printing"
-summary = "A number of free printed pages or free printing on campus."
+summary = "$5 on your student ID card for free printing at all libraries and computer labs."
 who = "Students."
+how = "Get your Delgado student ID card and use it to print."
+limits = "The $5 is for printing only; more costs your own money."
 source = "https://www.dcc.edu/student-services/id-card.aspx"
 checked = 2026-12-30
 found_by = "script"
@@ -34,6 +29,7 @@ name = "LinkedIn Learning"
 category = "learning"
 summary = "Online video courses on business, software and creative skills."
 who = "Students and staff."
+how = "Follow the initial login instructions PDF on the Delgado LinkedIn Learning page."
 source = "https://www.dcc.edu/linkedin-learning/default.aspx"
 checked = 2026-12-30
 found_by = "script"

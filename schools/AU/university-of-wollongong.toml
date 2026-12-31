@@ -55,8 +55,10 @@ checked = 2026-12-30
 [[offers]]
 name = "Period products"
 category = "health"
-summary = "Pads and tampons on campus."
-who = "Students."
+summary = "Free pads and tampons in the Wollongong and Shoalhaven campus libraries."
+who = "UOW students"
+how = "Take them from the library; see the page for exact spots."
+limits = "Wollongong and Shoalhaven libraries only; page confirms funding only for Spring Session 2025."
 source = "https://www.uow.edu.au/library/students/"
 checked = 2026-12-30
 found_by = "script"

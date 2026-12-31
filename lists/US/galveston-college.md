@@ -18,16 +18,16 @@ Details for each one are under its field below.
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://library.gc.edu/about/borrowing-technology)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://library.gc.edu/about/borrowing-technology)**: Laptops provided by the school. 24-hour loans; students only; you pay for damage or loss. Sign the checkout agreement at the library Circulation Desk. *For: Students.* Checked 2026-12-30 ❔ 🤖
 
 ## Help with classes · 1
 
-- **[Tutoring](https://library.gc.edu/citation)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://library.gc.edu/citation)**: Tutoring outside class to help with your courses. Schedule at the Career Placement and Tutoring Center, in person or online. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Printing · 1
 
-- **[Free printing](https://library.gc.edu/about/print-copy-scan)**: A number of free printed pages or free printing on campus. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Free printing](https://library.gc.edu/about/print-copy-scan)**: A number of free printed pages or free printing on campus. Up to 25 pages a day, black and white only. Print from library or computer lab computers, or wirelessly through the Whitecaps Portal. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Finding a job · 1
 
-- **[Career closet](https://gc.edu/students/campus-resources/Professional-clothing.php)**: Professional clothes for interviews and career events. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Career closet](https://gc.edu/students/campus-resources/Professional-clothing.php)**: Professional clothes for interviews and career events. Book an appointment with the Student Activities Coordinator. *For: Students.* Checked 2026-12-30 ✅ 🤖

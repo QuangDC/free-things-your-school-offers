@@ -17,11 +17,11 @@ Details for each one are under its field below.
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.southeastmn.edu/current-students/academic-support-center/tutoring-services/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.southeastmn.edu/current-students/academic-support-center/tutoring-services/)**: Free on-campus and online tutoring. Coordinators may limit hours or how often you attend. Sign up through Starfish, or ask at the Academic Support Center front desk. *For: All enrolled students.* Checked 2026-12-30 ✅ 🤖
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://www.southeastmn.edu/current-students/basic-needs/transportation/)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Free city bus rides](https://www.southeastmn.edu/current-students/basic-needs/transportation/)**: Free Winona Transit and Red Wing Hiawathaland bus rides. Deviated routes and dial-a-ride cost a fee. Show your student ID on board. *For: Southeast students.* Checked 2026-12-30 ✅ 🤖
 
 ## Food · 1
 

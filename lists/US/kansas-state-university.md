@@ -18,7 +18,7 @@ Details for each one are under its field below.
 ## Science, maths and data · 2
 
 - **[SPSS Amos](https://www.k-state.edu/it/resources/access-software/applications/spss/)**: Statistics app for structural equation modelling and path analysis. Teaching and academic use only; up to two computers; Mac users use a lab. Submit a Software and Applications Distribution Form to request a license. *For: Currently affiliated K-State students.* Checked 2026-12-31 ✅ 🤖
-- **[SPSS statistics software](https://www.k-state.edu/it/resources/access-software/applications/spss/)**: SPSS for statistics and data analysis. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[SPSS statistics software](https://www.k-state.edu/it/resources/access-software/applications/spss/)**: SPSS for statistics and data analysis. Teaching and academic use only; up to two computers, not at the same time. Submit the license request form, or use SPSS in a university computing lab. *For: Currently affiliated K-State students.* Checked 2026-12-30 ✅ 🤖
 
 ## Papers, notes and storage · 1
 
@@ -26,15 +26,15 @@ Details for each one are under its field below.
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://www.k-state.edu/isss/resources/transportation.html)**: Rides on a campus shuttle or local public transport. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
+- **[Free on-campus bus rides](https://www.k-state.edu/isss/resources/transportation.html)**: Free aTa bus rides on campus and free parking shuttle with your K-State ID. Free only on campus; rides off campus cost the normal fare. Show your university ID when boarding. *For: K-State students, faculty and staff.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[TimelyCare](https://www.k-state.edu/lafene/well-being/timelycare/)**: Online counselling and health support. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[TimelyCare](https://www.k-state.edu/lafene/well-being/timelycare/)**: Online counselling and health support. Register at timelycare.com/kstate or in the TimelyCare app with your K-State email. *For: Enrolled K-State students.* Checked 2026-12-30 ✅ 🤖
 
 ## Legal, tax and money help · 1
 
-- **[Legal help](https://www.k-state.edu/legal/)**: Basic legal advice or help. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Legal help](https://www.k-state.edu/legal/)**: Free, confidential legal advice from Student Legal Services. Manhattan campus only; by appointment. Call Student Support & Accountability at 785-532-6432 for an appointment. *For: Students enrolled this semester at the Manhattan campus.* Checked 2026-12-30 ✅ 🤖
 
 ## Everything else · 2
 

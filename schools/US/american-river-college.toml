@@ -7,6 +7,7 @@ name = "Tutoring"
 category = "learning"
 summary = "Tutoring outside class to help with your courses."
 who = "Students."
+how = "Use the Tutorial Center: appointment, drop-in or online"
 source = "https://arc.losrios.edu/student-resources/campus-tutoring-programs"
 checked = 2026-12-30
 found_by = "script"
@@ -14,17 +15,20 @@ found_by = "script"
 [[offers]]
 name = "Laptops for students"
 category = "hardware"
-summary = "Laptops provided by the school."
+summary = "Semester-length Chromebook loans from the library."
 who = "Students."
+how = "Request a Chromebook through the ARC Library"
+limits = "Semester loans with a due date; renewal only if eligible"
 source = "https://arc.losrios.edu/student-resources/library"
 checked = 2026-12-30
 found_by = "script"
 
 [[offers]]
-name = "Camera and equipment loans"
+name = "Calculator and Chromebook loans"
 category = "hardware"
-summary = "Borrow equipment such as cameras, projectors or calculators."
+summary = "Borrow TI-84 Plus graphing calculators, TI-30XIIS scientific calculators and Chromebooks."
 who = "Students."
+how = "Request at the ARC Library"
 source = "https://arc.losrios.edu/student-resources/library/about-the-library/computers-printing-scanning-and-wifi"
 checked = 2026-12-30
 found_by = "script"

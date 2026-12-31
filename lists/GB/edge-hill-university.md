@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Edge Hill University
 
-**7 offers** · [School website](https://www.edgehill.ac.uk) · [All schools in United Kingdom](../GB.md) · [Edit this school](../../schools/GB/edge-hill-university.toml)
+**6 offers** · [School website](https://www.edgehill.ac.uk) · [All schools in United Kingdom](../GB.md) · [Edit this school](../../schools/GB/edge-hill-university.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -17,7 +17,7 @@ Details for each one are under its field below.
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://www.edgehill.ac.uk/departments/support/ls/library/laptop-loans/)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptop loans](https://www.edgehill.ac.uk/departments/support/ls/library/laptop-loans/)**: Edge Hill library (Catalyst) lends laptops to students, including long loans. Loans only; long loan needs Stage 1 Enrolment; availability not guaranteed, use two-week or overnight loans. *For: Students.* Checked 2026-12-30 ❔ 🤖
 
 ## Printing · 1
 
@@ -27,9 +27,8 @@ Details for each one are under its field below.
 
 - **[Bus, shuttle or transit rides](https://www.edgehill.ac.uk/study/student-experience/)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
-## Health, counselling and gym · 2
+## Health, counselling and gym · 1
 
-- **[Campus gym](https://www.edgehill.ac.uk/scholarships/current-students/sports/)**: Use of the campus fitness or recreation center. *For: Students.* Checked 2026-12-30 ✅ 🤖
 - **[Counselling](https://www.edgehill.ac.uk/departments/support/studentservices/wellbeing/counselling/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Legal, tax and money help · 1

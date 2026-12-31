@@ -11,8 +11,8 @@
 
 ## Help with classes · 1
 
-- **[Tutoring](https://library.nashuacc.edu/home/tutoring)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://library.nashuacc.edu/home/tutoring)**: Free drop-in tutoring in the library and 24/7 online tutoring. Online: 10 hours per term, more on request. In-person: fall and spring. Drop in at the library, or open 24/7 Tutoring (Brainfuse) in a Canvas course. *For: Nashua Community College students.* Checked 2026-12-30 ✅ 🤖
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://nashuacc.edu/current-students/campus-resources/basic-needs-resources/)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Bus, shuttle or transit rides](https://nashuacc.edu/current-students/campus-resources/basic-needs-resources/)**: Free rides on Nashua Transit System buses with your campus ID. Show your campus ID on NTS buses. *For: Nashua Community College students.* Checked 2026-12-30 ✅ 🤖

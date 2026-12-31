@@ -17,4 +17,4 @@ Details for each one are under its field below.
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://getlibraryhelp.highlands.edu/laptoplendinginstructions)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://getlibraryhelp.highlands.edu/laptoplendinginstructions)**: Laptops provided by the school. First come; up to 16 weeks; due on withdrawal; replacement $1,100. Borrow at your campus library, call to hold one, or use the online request form (GHC ID needed). *For: Currently registered GHC students.* Checked 2026-12-30 ❔ 🤖

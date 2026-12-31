@@ -5,8 +5,9 @@ website = "https://llu.edu/"
 [[offers]]
 name = "Free printing"
 category = "printing"
-summary = "A number of free printed pages or free printing on campus."
-who = "Students."
+summary = "Print at the library with free print funds, if your school assigns them."
+who = "Students whose LLU school assigns free print funds."
+limits = "Depends on your school; extra printing is paid."
 source = "https://library.llu.edu/services/printing-library"
 checked = 2026-12-30
 found_by = "script"

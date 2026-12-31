@@ -7,6 +7,7 @@ name = "Counselling"
 category = "health"
 summary = "Talk with a counsellor through the school."
 who = "Students."
+how = "Call 207-453-5150 or email cwyman1@mainecc.edu."
 source = "http://www.kvcc.me.edu/life-at-kvcc/student-services/counseling-support/"
 checked = 2026-12-30
 found_by = "script"

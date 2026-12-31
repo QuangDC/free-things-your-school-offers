@@ -17,9 +17,9 @@ Details for each one are under its field below.
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://www.frontrange.edu/student-experience/support-services/index.html)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://www.frontrange.edu/student-experience/support-services/index.html)**: Laptops provided by the school. Up to one week; currently enrolled students. Show your class schedule to a librarian and sign the agreement. *For: Students.* Checked 2026-12-30 ❔ 🤖
 
 ## Health, counselling and gym · 2
 
-- **[Campus gym](https://www.frontrange.edu/student-experience/student-life/fitness-center.html)**: Use of the campus fitness or recreation center. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Campus gym](https://www.frontrange.edu/student-experience/student-life/fitness-center.html)**: Use of the campus fitness or recreation center. Larimer campus students must buy a CSU Recreation Center membership. High Plains Fitness Center at Westminster; ask Student Life for free Longmont rec passes. *For: FRCC students at the Westminster and Boulder County campuses.* Checked 2026-12-30 ✅ 🤖
 - **[Counselling](https://www.frontrange.edu/student-experience/support-services/index.html)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖

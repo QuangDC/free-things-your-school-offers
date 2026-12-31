@@ -17,9 +17,9 @@ Details for each one are under its field below.
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://www.stmarys.ac.uk/student-life/support)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://www.stmarys.ac.uk/student-life/support)**: Laptops provided by the school. Long-term loans for eligible students only (Digital Equality IT Loan Scheme). Apply through the Student Funding Service on the Student Portal. *For: Eligible students.* Checked 2026-12-30 ❔ 🤖
 
 ## Health, counselling and gym · 2
 
-- **[Counselling](https://www.stmarys.ac.uk/student-life/support)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.stmarys.ac.uk/student-life/support)**: Talk with a counsellor through the school. Access wellbeing support on the Student Portal. *For: Students.* Checked 2026-12-30 ✅ 🤖
 - **[Togetherall online mental health support](https://www.stmarys.ac.uk/student-services/resources/wellbeing.aspx)**: Online mental health support community that St Mary's students can join for free. *For: All students at St Mary's University.* Checked 2026-12-31 ✅ 🤖

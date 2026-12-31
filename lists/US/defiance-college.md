@@ -7,8 +7,8 @@
 
 ## Help with classes · 1
 
-- **[Peer tutoring](https://library.defiance.edu/ASC/Welcome)**: Trained peer tutors offer one-to-one or group tutoring for most courses. Offered for most courses only. Schedule a tutor through the Academic Support Center. *For: Defiance College students.* Checked 2026-12-31 ✅ 🤖
+- **[Peer tutoring](https://library.defiance.edu/ASC/Welcome)**: Trained peer tutors offer one-to-one or group tutoring for most courses. Offered for most courses only. Schedule a tutor through the Academic Support Center. *For: Defiance College undergraduate students.* Checked 2026-12-31 ✅ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.defiance.edu/accessibility-counseling/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.defiance.edu/accessibility-counseling/)**: Free, confidential individual, group, couples and family counseling. Call 419-783-2562 or email counseling@defiance.edu. *For: Students.* Checked 2026-12-30 ✅ 🤖

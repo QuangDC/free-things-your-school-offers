@@ -7,6 +7,7 @@ name = "Counselling"
 category = "health"
 summary = "Talk with a counsellor through the school."
 who = "Students."
+how = "Email jose.gloria@hesston.edu, call 620-327-8238, or schedule online"
 source = "https://hesston.edu/student-life/counseling-services/"
 checked = 2026-12-30
 found_by = "script"

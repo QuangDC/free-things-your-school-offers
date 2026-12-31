@@ -7,8 +7,8 @@
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://www.cctech.edu/service-and-support/campus-life/library/services/)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://www.cctech.edu/service-and-support/campus-life/library/services/)**: Laptops to use inside the library. Library use only. Check one out at the CCTC library. *For: Students.* Checked 2026-12-30 ❔ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.cctech.edu/student-development/titan-wellness-wheel/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.cctech.edu/student-development/titan-wellness-wheel/)**: Free online counseling and behavioral health services through Virtual Counselor. Fill in the Student Self-Referral Form under Student Support Team in myCCTC. *For: Students.* Checked 2026-12-30 ✅ 🤖

@@ -55,6 +55,7 @@ name = "TimelyCare"
 category = "health"
 summary = "Online counselling and health support."
 who = "Students."
+how = "Download the TimelyCare app and register with your student email"
 source = "http://www.alamo.edu/experience-the-alamo-colleges/current-students/student-opportunities/advocacy-centers/mental-health-resources/"
 checked = 2026-12-30
 found_by = "script"

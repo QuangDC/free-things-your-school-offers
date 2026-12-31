@@ -7,4 +7,4 @@
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://www.edgewood.edu/student-life/parking-and-safety/)**: Rides on a campus shuttle or local public transport. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
+- **[Bus, shuttle or transit rides](https://www.edgewood.edu/student-life/parking-and-safety/)**: Free shuttle from remote parking. Ride the remote-parking shuttle; contact Campus Security for information. *For: All students, faculty and staff.* Checked 2026-12-30 ✅ 🤖

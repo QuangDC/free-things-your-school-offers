@@ -7,7 +7,7 @@
 
 ## Help with classes · 1
 
-- **[Tutoring](https://ewc.wy.edu/student-resources/student-success-center/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://ewc.wy.edu/student-resources/student-success-center/)**: Peer tutoring in several subjects plus free 24/7 online tutoring with NetTutor. Peer tutors: Monday to Friday, 8 AM to 8 PM, Torrington campus. Visit the Student Success Center (Tebbet T140) or open NetTutor in Canvas. *For: EWC students.* Checked 2026-12-30 ✅ 🤖
 
 ## Printing · 1
 
@@ -15,4 +15,4 @@
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://ewc.wy.edu/student-resources/lancerscare/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://ewc.wy.edu/student-resources/lancerscare/)**: Free, confidential counseling in person or by Zoom. Book with the EWC Counseling Office or walk in. *For: EWC students.* Checked 2026-12-30 ✅ 🤖

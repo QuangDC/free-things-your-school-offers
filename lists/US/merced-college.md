@@ -11,21 +11,21 @@
 
 Details for each one are under its field below.
 
-## Design, art, film and media · 1
+## Science, maths and data · 1
 
-- **[Camera and equipment loans](https://www.mccd.edu/student-support/academic-support/tutoring/)**: Borrow equipment such as cameras, projectors or calculators. *For: Students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
+- **[Calculator and battery pack loans](https://www.mccd.edu/student-support/academic-support/tutoring/)**: Borrow calculators and battery packs at the Student Success & Tutorial Center. Ask at the center, first floor of the Downey Learning Resource Center. *For: Students enrolled in credit courses.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
 
 ## Papers, notes and storage · 1
 
-- **[Microsoft 365](https://www.mccd.edu/student-support/tech-support/)**: Microsoft Office apps such as Word, Excel and PowerPoint. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Microsoft 365](https://www.mccd.edu/student-support/tech-support/)**: Microsoft Office apps such as Word, Excel and PowerPoint. Log into your student email and choose Install Office, then activate with your @campus.mccd.edu account. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.mccd.edu/student-support/academic-support/tutoring/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.mccd.edu/student-support/academic-support/tutoring/)**: Free drop-in, online and 24/7 Brainfuse tutoring. First come, first served, 30 minutes at a time if others wait; Brainfuse limited to 10 hours a semester. Drop in at the Student Success & Tutorial Center, Downey Learning Resource Center first floor. *For: Students enrolled in credit courses.* Checked 2026-12-30 ✅ 🤖
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://www.mccd.edu/about-merced-college/visit-us/parking-transportation/)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Bus, shuttle or transit rides](https://www.mccd.edu/about-merced-college/visit-us/parking-transportation/)**: Ride The Bus in Merced County with your student ID, covered by the semester transportation fee. Paid through a semester transportation fee; credit students only. Show your current Merced College ID card when boarding The Bus. *For: Currently enrolled students in credit classes.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 

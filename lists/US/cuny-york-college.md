@@ -13,8 +13,8 @@ Details for each one are under its field below.
 
 ## Business, economics and marketing · 1
 
-- **[LinkedIn Learning](https://www.york.cuny.edu/ctlet/teaching-and-learning-tools/linkedin-learning)**: Online video courses on business, software and creative skills. *For: Students and staff.* Also for: Help with classes, Finding a job. Checked 2026-12-30 ✅ 🤖
+- **[LinkedIn Learning](https://www.york.cuny.edu/ctlet/teaching-and-learning-tools/linkedin-learning)**: Online video courses on business, software and creative skills. Log in to LinkedIn Learning with your CUNY login. *For: Students and staff.* Also for: Help with classes, Finding a job. Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.york.cuny.edu/counseling-center)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.york.cuny.edu/counseling-center)**: Talk with a counsellor through the school. You must be in New York State during sessions. Call 718-262-2272, email counseling@york.cuny.edu or visit Room 1G03. *For: Enrolled York College students.* Checked 2026-12-30 ✅ 🤖

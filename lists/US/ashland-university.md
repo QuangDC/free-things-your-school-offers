@@ -11,8 +11,8 @@
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.ashland.edu/wellness-resources)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.ashland.edu/wellness-resources)**: Talk with a counsellor through the school. Sessions are given by supervised graduate students. Call Smetzer Counseling Center at 419-207-5558 (910 Center Street). *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Finding a job · 1
 
-- **[Career closet](https://www.ashland.edu/student-resources)**: Professional clothes for interviews and career events. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Career closet](https://www.ashland.edu/student-resources)**: Professional clothes for interviews and career events. Visit the first floor of Dauch College or email careercloset@ashland.edu. *For: Students.* Checked 2026-12-30 ✅ 🤖

@@ -13,4 +13,4 @@ Details for each one are under its field below.
 
 ## Papers, notes and storage · 1
 
-- **[Microsoft 365](https://home.hamptonu.edu/doit/services/office-365/)**: Microsoft Office apps such as Word, Excel and PowerPoint. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
+- **[Microsoft 365](https://home.hamptonu.edu/doit/services/office-365/)**: Microsoft Office apps such as Word, Excel and PowerPoint. Sign in to Office 365 with your Hampton student login. *For: Active students and employees.* Checked 2026-12-30 ✅ 🤖

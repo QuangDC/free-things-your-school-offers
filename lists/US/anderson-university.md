@@ -7,7 +7,7 @@
 
 ## Printing · 1
 
-- **[Free printing](https://library.andersonuniversity.edu/printing-and-copying)**: A number of free printed pages or free printing on campus. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Print allowance](https://library.andersonuniversity.edu/printing-and-copying)**: $20 of printing each semester. $0.05 per black-and-white side, $0.25 color; does not carry over. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Finding a job · 1
 

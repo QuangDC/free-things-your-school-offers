@@ -13,13 +13,13 @@ Details for each one are under its field below.
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.enmu.edu/academics/academic-resources-services/student-success-center/tutoring-services)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.enmu.edu/academics/academic-resources-services/student-success-center/tutoring-services)**: Free tutoring for all students, including online options. Some tutoring programs are only for qualifying students. Find options and book sessions in the ENMU Tutoring Portal. *For: All ENMU students.* Checked 2026-12-30 ✅ 🤖
 
 ## Food · 1
 
-- **[Food pantry](https://www.roswell.enmu.edu/food-pantry/)**: Groceries from the school's food pantry. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Food pantry](https://www.roswell.enmu.edu/food-pantry/)**: Free food pantry (Cosmo's Cupboard) with up to a week's worth of food. ENMU-Roswell campus only; one visit per month. Visit the north stairwell of the ENMU-Roswell Learning Resource Center with your ID. *For: Enrolled ENMU-Roswell students, faculty and staff.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 2
 
-- **[Counselling](https://www.enmu.edu/greyhound-life/health-wellness)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
-- **[TimelyCare](https://www.enmu.edu/greyhound-life/health-wellness/timelycare)**: Online counselling and health support. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.enmu.edu/greyhound-life/health-wellness)**: Free, confidential counseling and crisis support from licensed clinicians. Contact ENMU Counseling Services. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[TimelyCare](https://www.enmu.edu/greyhound-life/health-wellness/timelycare)**: Free 24/7 virtual medical care, emotional support, counseling and coaching. Scheduled counseling: 12 visits per year. Go to timelycare.com/enmu or download the TimelyCare app. *For: Enrolled ENMU students.* Checked 2026-12-30 ✅ 🤖

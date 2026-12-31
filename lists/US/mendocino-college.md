@@ -7,7 +7,7 @@
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.mendocino.edu/support-services/services/welcome-learning-center)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.mendocino.edu/support-services/services/welcome-learning-center)**: Tutoring outside class to help with your courses. Visit the Learning Center (LLRC lower level, room 4110) or open Online Tutoring in your class Canvas. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Books and library · 1
 
@@ -15,4 +15,4 @@
 
 ## Food · 1
 
-- **[Food pantry](https://www.mendocino.edu/support-services/services/basic-needs)**: Groceries from the school's food pantry. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Food pantry](https://www.mendocino.edu/support-services/services/basic-needs)**: Groceries from the school's food pantry. Visit room 763, Lowery Student Center (Ukiah), or call your center; 707-467-1081. *For: Currently enrolled Mendocino College students.* Checked 2026-12-30 ✅ 🤖

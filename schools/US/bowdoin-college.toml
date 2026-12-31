@@ -5,8 +5,10 @@ website = "https://www.bowdoin.edu/"
 [[offers]]
 name = "Bus, shuttle or transit rides"
 category = "transport"
-summary = "Rides on a campus shuttle or local public transport."
+summary = "Free evening Bowdoin Shuttle around campus."
 who = "Students."
+how = "Call the shuttle at (207) 725-3337."
+limits = "Within 1 mile of campus; evenings and nights while the College is in session."
 source = "https://www.bowdoin.edu/security/bowdoin-shuttle/index.html"
 checked = 2026-12-30
 found_by = "script"

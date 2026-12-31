@@ -7,4 +7,4 @@
 
 ## Food · 1
 
-- **[Food pantry](https://runshaw.ac.uk/runshaws-food-bank-spreading-kindness-this-christmas/)**: Groceries from the school's food pantry. *For: Students and staff.* Checked 2026-12-30 ❔ 🤖
+- **[Food pantry](https://runshaw.ac.uk/runshaws-food-bank-spreading-kindness-this-christmas/)**: Groceries from the school's food pantry. Page describes it as open in the lead-up to Christmas; food bank stock depends on donations. *For: Students and staff.* Checked 2026-12-30 ❔ 🤖

@@ -25,4 +25,4 @@ Details for each one are under its field below.
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.assumption.edu/campus-life/student-wellness)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.assumption.edu/campus-life/student-wellness)**: Talk with a counsellor through the school. Included in tuition for full-time undergraduates. *For: Full-time undergraduate students.* Checked 2026-12-30 ✅ 🤖

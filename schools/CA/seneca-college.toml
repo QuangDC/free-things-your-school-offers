@@ -21,18 +21,19 @@ checked = 2026-12-30
 found_by = "script"
 
 [[offers]]
-name = "Adobe Creative Cloud"
+name = "Adobe Express Premium and Creative Cloud"
 category = "software"
-summary = "Adobe apps for design, photo and video."
-who = "Students."
+summary = "Adobe Express Premium for full-time students; Creative Cloud for some programs."
+who = "Full-time students."
+limits = "Creative Cloud depends on your program."
 source = "https://www.senecapolytechnic.ca/student-services-and-support/financial-supports.html"
 checked = 2026-12-30
 found_by = "script"
 
 [[offers]]
-name = "Bus, shuttle or transit rides"
+name = "Free shuttle between campuses"
 category = "transport"
-summary = "Rides on a campus shuttle or local public transport."
+summary = "Free shuttle buses with Wi-Fi run between Seneca campuses."
 who = "Students."
 source = "https://www.senecapolytechnic.ca/student-services-and-support/financial-supports.html"
 checked = 2026-12-30
@@ -43,6 +44,8 @@ name = "LinkedIn Learning"
 category = "learning"
 summary = "Online video courses on business, software and creative skills."
 who = "Students and staff."
+how = "Log in to LinkedIn Learning with your Senecapolytechnic.ca account."
+limits = "Only while you are a current student or staff member."
 source = "https://students.senecapolytechnic.ca/spaces/115/linkedin-learning/home"
 checked = 2026-12-30
 found_by = "script"

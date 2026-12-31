@@ -15,16 +15,20 @@ found_by = "script"
 name = "Counselling"
 category = "health"
 summary = "Talk with a counsellor through the school."
-who = "Students."
+who = "Currently enrolled students."
+how = "Email scounselor@jscc.edu or call (731) 424-3520, ext. 50260."
+limits = "Fall and spring semesters only."
 source = "https://jscc.edu/campus-life-services/counseling/"
 checked = 2026-12-30
 found_by = "script"
 
 [[offers]]
-name = "Canva"
+name = "Canva Pro"
 category = "software"
 summary = "Easy online design tool."
-who = "Students."
+who = "Registered students."
+how = "Sign up at canva.com with your JSCC student email."
+limits = "Only while you attend Jackson State."
 source = "https://jscc.edu/campus-life-services/resources/"
 checked = 2026-12-30
 found_by = "script"

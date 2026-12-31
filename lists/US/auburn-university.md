@@ -17,8 +17,8 @@ Details for each one are under its field below.
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://auburn.edu/administration/transit/)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Bus, shuttle or transit rides](https://auburn.edu/administration/transit/)**: Rides on a campus shuttle or local public transport. No service on weekends, semester breaks or university holidays. Show your Auburn University ID card when boarding. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Food · 1
 
-- **[Food pantry](https://studentaffairs.auburn.edu/acsc/programs-resources/campus-food-pantry/index.php)**: Groceries from the school's food pantry. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Food pantry](https://studentaffairs.auburn.edu/acsc/programs-resources/campus-food-pantry/index.php)**: Groceries from the school's food pantry. Enrolled students experiencing food insecurity. Fill out the New User Eligibility Form, then visit the pantry in Lupton Hall. *For: Students.* Checked 2026-12-30 ✅ 🤖

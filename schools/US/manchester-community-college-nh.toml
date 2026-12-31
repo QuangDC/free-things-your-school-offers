@@ -5,8 +5,10 @@ website = "https://mccnh.edu/"
 [[offers]]
 name = "Tutoring"
 category = "learning"
-summary = "Tutoring outside class to help with your courses."
+summary = "In-person and Zoom tutoring, plus free 24/7 online tutoring through Brainfuse."
 who = "Students."
+how = "Book through Navigate, walk in to the Library Learning Commons, or open 24/7 Tutoring in Canvas."
+limits = "In summer, on-campus tutoring may cover only key subjects."
 source = "https://nighthawks.mccnh.edu/academics/academic-advising/tutoring/"
 checked = 2026-12-30
 found_by = "script"
@@ -14,8 +16,10 @@ found_by = "script"
 [[offers]]
 name = "Bus, shuttle or transit rides"
 category = "transport"
-summary = "Rides on a campus shuttle or local public transport."
+summary = "Free rides on Manchester Transit Authority buses with the UPass."
 who = "Students."
+how = "Pick up the UPass at the main reception desk each year and show it with your student ID on the bus."
+limits = "Bus service runs Monday to Friday."
 source = "https://nighthawks.mccnh.edu/student-services/other-student-services/"
 checked = 2026-12-30
 found_by = "script"

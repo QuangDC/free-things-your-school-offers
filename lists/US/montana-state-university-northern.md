@@ -13,4 +13,4 @@ Details for each one are under its field below.
 
 ## Papers, notes and storage · 1
 
-- **[Microsoft 365](https://www.msun.edu/its/o365/students/index.aspx)**: Microsoft Office apps such as Word, Excel and PowerPoint. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Microsoft 365](https://www.msun.edu/its/o365/students/index.aspx)**: Microsoft Office apps such as Word, Excel and PowerPoint. Up to 5 PCs or Macs while enrolled; open an app at least every 30 days. Sign in at login.microsoftonline.com with NetID@students.msun.edu. *For: Students.* Checked 2026-12-30 ✅ 🤖

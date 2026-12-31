@@ -17,8 +17,8 @@ Details for each one are under its field below.
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://library.alamancecc.edu/library/laptops)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Laptops for students](https://library.alamancecc.edu/library/laptops)**: Laptops provided by the school. Limited, first come, first served; not guaranteed. Fill out the request form while logged into ACC email. *For: Currently enrolled students in need.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[TimelyCare](https://library.alamancecc.edu/mentalhealth)**: Online counselling and health support. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
+- **[TimelyCare](https://library.alamancecc.edu/mentalhealth)**: Free counseling through TimelyCare, provided by ACC. *For: Alamance Community College students.* Checked 2026-12-30 ✅ 🤖

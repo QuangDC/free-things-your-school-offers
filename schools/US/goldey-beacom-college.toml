@@ -16,6 +16,7 @@ name = "Food pantry"
 category = "food"
 summary = "Groceries from the school's food pantry."
 who = "Students."
+how = "Visit the Student Affairs Office, weekdays 8:30 AM to 5:00 PM"
 source = "https://www.gbc.edu/student-life/community-service/"
 checked = 2026-12-30
 found_by = "script"

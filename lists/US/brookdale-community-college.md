@@ -17,7 +17,7 @@ Details for each one are under its field below.
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.brookdalecc.edu/academic-tutoring/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.brookdalecc.edu/academic-tutoring/)**: Tutoring outside class to help with your courses. Walk in or schedule an appointment; Tutor.com is available online 24/7. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Food · 1
 

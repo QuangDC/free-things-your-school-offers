@@ -11,4 +11,4 @@
 
 ## Legal, tax and money help · 1
 
-- **[Legal help](https://www.csuci.edu/student-life/cultural-centers/center/free-immigration-legal-service.html)**: Basic legal advice or help. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
+- **[Immigration legal services](https://www.csuci.edu/student-life/cultural-centers/center/free-immigration-legal-service.html)**: Free immigration legal services from attorneys and paralegals. Immigration matters only. Email brandon.langford@csuci.edu to schedule. *For: CSU students, employees and their immediate relatives.* Checked 2026-12-30 ✅ 🤖

@@ -11,8 +11,8 @@
 
 ## Help with classes · 1
 
-- **[Tutoring](https://cfcc.edu/learning-lab/tutoring/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://cfcc.edu/learning-lab/tutoring/)**: Tutoring outside class to help with your courses. Drop in at the Learning, Math or Writing Lab, or open Tutor.com from a Canvas course (24/7). *For: Currently enrolled CFCC students.* Checked 2026-12-30 ✅ 🤖
 
 ## Food · 1
 
-- **[Food pantry](https://cfcc.edu/food-pantry/)**: Groceries from the school's food pantry. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Food pantry](https://cfcc.edu/food-pantry/)**: Groceries from the school's food pantry. Temporary, supplemental food help. Visit Building L, Room 108 (Downtown Campus) with your CFCC student ID during drop-in hours, or contact a CFCC counselor. *For: Current CFCC students.* Checked 2026-12-30 ✅ 🤖

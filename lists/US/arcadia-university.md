@@ -17,8 +17,8 @@ Details for each one are under its field below.
 
 ## Papers, notes and storage · 1
 
-- **[Microsoft 365](https://www.arcadia.edu/life-arcadia/campus-life-resources/student-handbook/student-services-and-facilities/)**: Word, Excel, PowerPoint, OneNote and Teams for students, signed up through Office 365 Education with a school email address. Sign up for Office 365 Education using your Arcadia school email address. *For: Arcadia students and educators with a valid school email address.* Checked 2026-12-31 ✅ 🤖
+- **[Microsoft 365](https://www.arcadia.edu/life-arcadia/campus-life-resources/student-handbook/student-services-and-facilities/)**: Word, Excel, PowerPoint, OneNote and Teams for students, signed up through Office 365 Education with a school email address. Web versions only. Sign up for Office 365 Education using your Arcadia school email address. *For: Arcadia students and educators with a valid school email address.* Checked 2026-12-31 ✅ 🤖
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.arcadia.edu/academics/resources/peer-tutoring/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.arcadia.edu/academics/resources/peer-tutoring/)**: Tutoring outside class to help with your courses. Only for courses that StAAR tutors support. Book in Accudemia through the StAAR Scheduler tile in PortalGuard. *For: Students.* Checked 2026-12-30 ✅ 🤖

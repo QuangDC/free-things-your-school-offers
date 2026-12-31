@@ -17,12 +17,12 @@ Details for each one are under its field below.
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://library.daytonastate.edu/c.php?g=1263773)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://library.daytonastate.edu/c.php?g=1263773)**: Borrow a laptop for the day at an Academic Support Center (ASC). Single-day loan; return by closing time to the same ASC. Check one out at any ASC location. *For: Currently enrolled students with a valid DSC student ID.* Checked 2026-12-30 ❔ 🤖
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.daytonastate.edu/library-and-tutoring/index.html)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.daytonastate.edu/library-and-tutoring/index.html)**: Free tutoring in person or online, plus a Writing Center. Writing Center: up to 3 appointments a week, up to 45 minutes each. Walk in at any of the six ASC locations or use live chat. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.daytonastate.edu/student-service-departments/counseling-accessibility/index.html)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.daytonastate.edu/student-service-departments/counseling-accessibility/index.html)**: Free, confidential short-term counseling, face-to-face or virtual. Short-term only; students needing long-term treatment are referred elsewhere. Walk in, email CAS@DaytonaState.edu or call (386) 506-3038. *For: Currently enrolled students.* Checked 2026-12-30 ✅ 🤖

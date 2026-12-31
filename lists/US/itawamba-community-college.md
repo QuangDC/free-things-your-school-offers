@@ -13,8 +13,8 @@ Details for each one are under its field below.
 
 ## Papers, notes and storage · 1
 
-- **[Microsoft 365](https://www.iccms.edu/Technology)**: Microsoft Office apps such as Word, Excel and PowerPoint. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
+- **[Microsoft 365](https://www.iccms.edu/Technology)**: Microsoft Office apps such as Word, Excel and PowerPoint. Only during terms in which you are enrolled. Sign in to Office 365 from the Technology page with your ICC account. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[Fitness center membership](https://www.iccms.edu/FitnessCenter)**: Free membership at the college fitness center on the Fulton Campus. *For: Currently registered ICC students.* Checked 2026-12-31 ✅ 🤖
+- **[Fitness center membership](https://www.iccms.edu/FitnessCenter)**: Free fitness center membership on the Fulton and Tupelo campuses. Group exercise classes need a reservation. *For: Currently registered ICC students.* Checked 2026-12-31 ✅ 🤖

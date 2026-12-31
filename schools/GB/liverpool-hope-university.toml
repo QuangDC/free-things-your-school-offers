@@ -17,6 +17,7 @@ name = "Microsoft 365"
 category = "software"
 summary = "Microsoft Office apps such as Word, Excel and PowerPoint."
 who = "Students."
+limits = "Office 2016 on up to 5 devices while you study; not for Network of Hope students."
 source = "https://www.hope.ac.uk/gateway/students/costoflivingsupport/"
 checked = 2026-12-30
 found_by = "script"

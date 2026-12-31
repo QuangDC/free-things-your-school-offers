@@ -14,8 +14,10 @@ found_by = "script"
 [[offers]]
 name = "Laptops for students"
 category = "hardware"
-summary = "Laptops provided by the school."
+summary = "Laptops on loan for the day from the Mercy University libraries."
 who = "Students."
+how = "Borrow at a Mercy library (Dobbs Ferry, Bronx or Manhattan)."
+limits = "Day loan only; due back one hour before the library closes."
 source = "https://www.mercy.edu/academics/libraries"
 checked = 2026-12-30
 found_by = "script"

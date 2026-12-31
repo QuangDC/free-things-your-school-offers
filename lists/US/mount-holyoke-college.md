@@ -13,8 +13,8 @@ Details for each one are under its field below.
 
 ## Design, art, film and media · 2
 
-- **[Camera and equipment loans](https://lits.mtholyoke.edu/about-lits/service-desks/media-services)**: Borrow equipment such as cameras, projectors or calculators. *For: Students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
-- **[Friends of Art student membership](https://artmuseum.mtholyoke.edu/students/free-student-membership/)**: A free student membership in the art museum's Friends of Art program, with complimentary admission at participating museums. Benefit applies only at participating museums; some benefits are discounts. *For: Mount Holyoke students.* Also for: Museums, films, sport and fun. Checked 2026-12-31 ✅ 🤖
+- **[Camera and equipment loans](https://lits.mtholyoke.edu/about-lits/service-desks/media-services)**: Borrow cameras, microphones, audio recorders, tripods and more. Visit Media Services, Level 2, Williston Library. *For: Students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
+- **[Friends of Art student membership](https://artmuseum.mtholyoke.edu/students/free-student-membership/)**: A free student membership in the art museum's Friends of Art program, with complimentary admission at participating museums. Benefit applies only at participating museums; some benefits are discounts. Use the Sign Up Now link on the museum's student membership page. *For: Mount Holyoke students.* Also for: Museums, films, sport and fun. Checked 2026-12-31 ✅ 🤖
 
 ## Papers, notes and storage · 1
 
@@ -22,7 +22,7 @@ Details for each one are under its field below.
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://lits.mtholyoke.edu/materials/borrowing-renewing)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://lits.mtholyoke.edu/materials/borrowing-renewing)**: Borrow a laptop from the library for up to 7 days. One at a time for 7 days; no renewals. Borrow at the Circulation Desk in the library. *For: Students.* Checked 2026-12-30 ❔ 🤖
 
 ## Printing · 1
 
@@ -30,4 +30,4 @@ Details for each one are under its field below.
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://www.mtholyoke.edu/student-experience)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Five College free bus](https://www.mtholyoke.edu/student-experience)**: Free bus service linking the five colleges in the consortium. *For: Mount Holyoke students.* Checked 2026-12-30 ✅ 🤖

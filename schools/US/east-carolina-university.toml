@@ -5,8 +5,9 @@ website = "https://www.ecu.edu/"
 [[offers]]
 name = "Tutoring"
 category = "learning"
-summary = "Tutoring outside class to help with your courses."
-who = "Students."
+summary = "Free tutoring, study groups and academic coaching."
+who = "ECU enrolled students."
+how = "Book at ecu.accudemia.net, call 252-737-3009 or email tutoring@ecu.edu."
 source = "https://pasc.ecu.edu/"
 checked = 2026-12-30
 found_by = "script"

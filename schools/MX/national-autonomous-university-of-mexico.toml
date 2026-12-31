@@ -4,16 +4,6 @@ country = "MX"
 website = "https://www.unam.mx"
 
 [[offers]]
-name = "MATLAB for the UNAM community"
-category = "software"
-summary = "UNAM's licence lets students use MATLAB without paying."
-who = "UNAM students, teachers, researchers and staff with a unam.mx email."
-how = "Create a MathWorks account with your UNAM email via software.unam.mx/software/matlab."
-limits = "The no-cost statement dates from 2019; UNAM's current software page still offers the licence but does not mention price."
-source = "https://www.tic.unam.mx/2019/08/26/matlab-disponible-para-comunidad-unam/"
-checked = 2026-12-30
-
-[[offers]]
 name = "Pumabús campus transport"
 category = "transport"
 summary = "UNAM's own buses move people around the main campus without a fare."

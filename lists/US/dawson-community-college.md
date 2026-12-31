@@ -7,7 +7,7 @@
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.dawson.edu/current-students/academic-resources/tutoring.html)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.dawson.edu/current-students/academic-resources/tutoring.html)**: Free individual and peer tutoring, plus free 24/7 online tutoring. In-person tutoring runs fall, spring and summer semesters. Request a tutor at 406-377-9413 or tjohnson@dawson.edu; online tutoring is through CCCOnline. *For: Dawson Community College students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 

@@ -17,7 +17,7 @@ Details for each one are under its field below.
 
 ## Help with classes · 1
 
-- **[Tutoring](https://centralvirginia.edu/tutoring-services)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://centralvirginia.edu/tutoring-services)**: Tutoring outside class to help with your courses. Subjects are limited to those listed (math, science, Spanish, computer classes, writing and others). Visit the Student Success Center, Math MALL or Writing Center, or use Brainfuse through myCVCC. *For: All CVCC students.* Checked 2026-12-30 ✅ 🤖
 
 ## Finding a job · 1
 

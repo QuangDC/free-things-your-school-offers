@@ -17,12 +17,12 @@ Details for each one are under its field below.
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.colbycc.edu/student/library/index.html)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.colbycc.edu/student/library/index.html)**: Tutoring outside class to help with your courses. Book a 30-minute appointment online or email tutor@colbycc.edu; Tutor.com is in Canvas. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://www.colbycc.edu/student-life/student-transportation/index.html)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Free bus to and from Denver airport](https://www.colbycc.edu/student-life/student-transportation/index.html)**: Free college bus from Denver International Airport when each semester starts, and back when it ends. Only at the start and end of each semester, on the college schedule. Sign up with the form emailed to students each semester; contact reslife@colbycc.edu. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.colbycc.edu/student-life/counseling/index.html)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.colbycc.edu/student-life/counseling/index.html)**: Talk with a counsellor through the school. Free on campus; off-campus referrals are discounted, not free. Contact Counseling Services, e.g. mark.carlton@colbycc.edu or (785) 460-4713. *For: Students.* Checked 2026-12-30 ✅ 🤖

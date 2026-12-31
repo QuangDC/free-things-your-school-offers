@@ -17,15 +17,15 @@ Details for each one are under its field below.
 
 ## Business, economics and marketing · 1
 
-- **[LinkedIn Learning](https://www.linkedinlearning.msstate.edu/)**: Online course library for business, technology, creative skills and certification prep, linked to Canvas. *For: Current MSU students, faculty and staff with an MSU NetID login.* Also for: Help with classes, Finding a job. Checked 2026-12-31 ✅ 🤖
+- **[LinkedIn Learning](https://www.linkedinlearning.msstate.edu/)**: Online course library for business, technology, creative skills and certification prep, linked to Canvas. Go to linkedin.com/learning/login and sign in with netid@msstate.edu. *For: Current MSU students, faculty and staff with an MSU NetID login.* Also for: Help with classes, Finding a job. Checked 2026-12-31 ✅ 🤖
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.saffairs.msstate.edu/student-resources)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.saffairs.msstate.edu/student-resources)**: Free one-on-one tutoring from certified peer tutors. Use Connect with Tutoring Support on the Student Affairs resources page. *For: Mississippi State students.* Checked 2026-12-30 ✅ 🤖
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://www.saffairs.msstate.edu/student-resources)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[GTR Express airport shuttle](https://www.saffairs.msstate.edu/student-resources)**: Free shuttle between MSU and Golden Triangle Regional Airport. See the GTR Express page for the schedule. *For: Mississippi State students.* Checked 2026-12-30 ✅ 🤖
 
 ## Food · 1
 
@@ -33,4 +33,4 @@ Details for each one are under its field below.
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.saffairs.msstate.edu/student-resources)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Uwill mental health support](https://www.saffairs.msstate.edu/student-resources)**: Free 24/7 online counseling and wellness resources. Register for Uwill with your MSU email address. *For: Mississippi State students.* Checked 2026-12-30 ✅ 🤖

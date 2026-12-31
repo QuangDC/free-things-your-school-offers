@@ -17,7 +17,7 @@ Details for each one are under its field below.
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.contracosta.edu/student-support/tutoring/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.contracosta.edu/student-support/tutoring/)**: Tutoring outside class to help with your courses. Walk in to the Library and Learning Resource Center, Room 121; register for ENGL-875N or MATH-875N. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Food · 2
 
@@ -26,7 +26,7 @@ Details for each one are under its field below.
 
 ## Health, counselling and gym · 2
 
-- **[Counselling](https://www.contracosta.edu/student-support/lgbtq-support/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.contracosta.edu/student-support/lgbtq-support/)**: Talk with a counsellor through the school. Complete the Wellness Counseling intake form; you get a call to schedule an appointment. *For: Students.* Checked 2026-12-30 ✅ 🤖
 - **[TimelyCare telehealth](https://www.contracosta.edu/student-support/basic-needs/health-wellness-resources/timelycare-health-wellness/)**: Online medical and mental health care, plus group sessions such as guided meditation and yoga. Virtual care only. Register with TimelyCare using your name as on your student ID, date of birth and school email. *For: All currently enrolled students.* Checked 2026-12-30 ✅
 
 ## Finding a job · 1

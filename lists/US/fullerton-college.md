@@ -17,8 +17,8 @@ Details for each one are under its field below.
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://library.fullcoll.edu/laptop-semester-loan-program/)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Laptops for students](https://library.fullcoll.edu/laptop-semester-loan-program/)**: Laptops provided by the school. 9 units minimum (DSS waiver possible); one semester; you pay for loss or damage. Bring your Fullerton College ID and enrollment proof to the Library Circulation Desk and sign the agreement. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Food · 1
 
-- **[Food pantry](https://basicneeds.fullcoll.edu/food-pantry/)**: Groceries from the school's food pantry. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Food pantry](https://basicneeds.fullcoll.edu/food-pantry/)**: Groceries from the school's food pantry. Groceries once a week, snacks up to 3 times a week, diapers twice a month. Bring your Fullerton College ID and a bag to Student Support Center, Room 102. *For: Enrolled Fullerton College and NOCE students (no unit minimum).* Checked 2026-12-30 ✅ 🤖

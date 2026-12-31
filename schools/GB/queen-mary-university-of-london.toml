@@ -12,15 +12,6 @@ checked = 2026-12-30
 found_by = "script"
 
 [[offers]]
-name = "Free printing"
-category = "printing"
-summary = "A number of free printed pages or free printing on campus."
-who = "Students."
-source = "https://www.qmul.ac.uk/its/its-tools-for-staff-and-students/digital-tools-for-staff-and-students/printing/printing-for-students/"
-checked = 2026-12-30
-found_by = "script"
-
-[[offers]]
 name = "LinkedIn Learning"
 category = "learning"
 summary = "Large library of online courses on software, business and creative skills, offered by QMUL."

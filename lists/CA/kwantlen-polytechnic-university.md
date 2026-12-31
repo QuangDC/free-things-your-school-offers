@@ -21,8 +21,8 @@ Details for each one are under its field below.
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://www.kpu.ca/library/studentlaptoploans)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://www.kpu.ca/library/studentlaptoploans)**: Laptops provided by the school. 3 days, no renewal; first come, first served, availability not guaranteed. Ask at any campus Library Service Counter. *For: Students.* Checked 2026-12-30 ❔ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.kpu.ca/counselling)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.kpu.ca/counselling)**: Talk with a counsellor through the school. Call 604-599-2828 or email Counsellor@kpu.ca. *For: Students.* Checked 2026-12-30 ✅ 🤖

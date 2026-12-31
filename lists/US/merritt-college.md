@@ -7,20 +7,20 @@
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://merritt.edu/vpss/laptop-loan)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://merritt.edu/vpss/laptop-loan)**: Laptops provided by the school. At least 6 units, FAFSA or CA Dream Act application, and a support program; loaned each semester. Ask through your support program; laptops are handled by the library. *For: Students in 6+ units at Merritt who are in a support program or learning community.* Checked 2026-12-30 ❔ 🤖
 
 ## Help with classes · 1
 
-- **[Tutoring](https://merritt.edu/learning-center-tutoring)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://merritt.edu/learning-center-tutoring)**: Tutoring outside class to help with your courses. You must be enrolled in the zero-unit course LRNRE 501. Enroll in the zero-unit course LRNRE 501, then drop in at L121 or join on Zoom, or book an appointment. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Food · 1
 
-- **[Food pantry](https://merritt.edu/campus-life/basic-needs)**: Groceries from the school's food pantry. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Food pantry](https://merritt.edu/campus-life/basic-needs)**: Groceries from the school's food pantry. Panther Pantry runs Thursdays. Visit the Basic Needs Center in R-28; Panther Pantry is Thursdays, 12-4 pm. *For: All enrolled students, including international and undocumented.* Checked 2026-12-30 ❔ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://merritt.edu/wellness-center)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://merritt.edu/wellness-center)**: Free, short-term, confidential mental health counseling. Short-term counseling; the center closes over winter break. Request an appointment on the Wellness Center page; video or in person at R-106. *For: Merritt students.* Checked 2026-12-30 ✅ 🤖
 
 ## Finding a job · 1
 
-- **[Career Center services](https://merritt.edu/career-center)**: Career planning course, career counselor visits, resume help, job search tools and interview coaching. *For: Merritt College students.* Checked 2026-12-31 ✅ 🤖
+- **[Career Center services](https://merritt.edu/career-center)**: Career counseling, resume and interview help and job search tools. Make a career counselor appointment (R-109) or use the online tools on the Career Center page. *For: Merritt College students.* Checked 2026-12-31 ✅ 🤖

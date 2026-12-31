@@ -13,7 +13,7 @@ Details for each one are under its field below.
 
 ## Help with classes · 1
 
-- **[Tutoring](https://fmcc.edu/student-experience/academic-advisement)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://fmcc.edu/student-experience/academic-advisement)**: Tutoring outside class to help with your courses. Go to The Commons, 1st floor of the Library Building. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 

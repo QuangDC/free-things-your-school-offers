@@ -7,7 +7,7 @@
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://www.fvcc.edu/student-services/library)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://www.fvcc.edu/student-services/library)**: Request a laptop at the library circulation desk, for example for the recording studio. Ask at the circulation desk. *For: Students.* Checked 2026-12-30 ❔ 🤖
 
 ## Food · 1
 
@@ -15,4 +15,4 @@
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.fvcc.edu/student-services/mental-health-support)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.fvcc.edu/student-services/mental-health-support)**: Free, confidential in-person mental health counseling. Email counseling@fvcc.edu; offices are in the Student Center. *For: Students enrolled in credit courses.* Checked 2026-12-30 ✅ 🤖

@@ -27,8 +27,8 @@ name = "AMS Peer Support and harm reduction"
 category = "health"
 summary = "Confidential one-to-one talks with trained student volunteers, plus harm reduction services."
 who = "UBC students."
-how = "Contact AMS Peer Support through its page."
-limits = "Support comes from trained student volunteers."
+how = "Book a session through the AMS Peer Support page; Room 3125, AMS Nest."
+limits = "Up to 4 sessions per term, Monday to Friday; support is from trained student volunteers."
 source = "https://www.ams.ubc.ca/support-services/student-services/peer-support/"
 checked = 2026-12-30
 
@@ -36,16 +36,9 @@ checked = 2026-12-30
 name = "SPSS statistics software"
 category = "software"
 summary = "SPSS for statistics and data analysis."
-who = "Students."
+who = "UBC students registered in degree credit courses."
+how = "Download from the UBC IT SPSS page with your CWL login."
+limits = "Your course must show in the Student Information System."
 source = "https://www.sauder.ubc.ca/programs/real-estate/credit-programs/statistical-software"
-checked = 2026-12-30
-found_by = "script"
-
-[[offers]]
-name = "Bus, shuttle or transit rides"
-category = "transport"
-summary = "Rides on a campus shuttle or local public transport."
-who = "Students."
-source = "https://ok.ubc.ca/student-life/"
 checked = 2026-12-30
 found_by = "script"

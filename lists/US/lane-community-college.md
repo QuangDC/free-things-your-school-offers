@@ -13,16 +13,16 @@ Details for each one are under its field below.
 
 ## Writing, languages, journalism and humanities · 1
 
-- **[New York Times](https://library.lanecc.edu/nytimes)**: Digital access to the New York Times. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
+- **[New York Times](https://library.lanecc.edu/nytimes)**: Digital access to the New York Times. Students have access until graduation; Crossword and Times Insider not included. Use the on-campus or off-campus sign-up link on the library's NYT page. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
 
 ## Papers, notes and storage · 1
 
-- **[Microsoft 365](https://support.lanecc.edu/student-faqs/office365)**: Microsoft Office apps such as Word, Excel and PowerPoint. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
+- **[Microsoft 365](https://support.lanecc.edu/student-faqs/office365)**: Microsoft Office apps such as Word, Excel and PowerPoint. Must be registered for classes; 5 installs; no Office install on Chromebooks. Sign up at Office in Education with your LCC student email after setting up Google Workspace. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://library.lanecc.edu/technology)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://library.lanecc.edu/technology)**: Laptops provided by the school. Limited number; checkout at the beginning of each term. Ask at the Student Help Desk. *For: LCC students.* Checked 2026-12-30 ❔ 🤖
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://www.lanecc.edu/experience-lane/transportation-getting-around/lcc-bus-pass)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Bus, shuttle or transit rides](https://www.lanecc.edu/experience-lane/transportation-getting-around/lcc-bus-pass)**: Rides on a campus shuttle or local public transport. Covered by the $27 per term transportation fee; valid for that term. Request a benefit code with the bus pass form and enter it in the Umo app. *For: LCC students charged the $27 per term transportation fee.* Checked 2026-12-30 ✅ 🤖

@@ -7,8 +7,8 @@
 
 ## Help with classes · 1
 
-- **[Tutoring](http://www.littlepriest.edu/wyzant-tutoring-services/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](http://www.littlepriest.edu/wyzant-tutoring-services/)**: Tutoring outside class to help with your courses. Register for Wyzant through the college's Wyzant Tutoring page. *For: Little Priest Tribal College students.* Checked 2026-12-30 ✅ 🤖
 
 ## Printing · 1
 
-- **[Free printing](https://www.littlepriest.edu/lptc-winnebago-public-library/)**: A number of free printed pages or free printing on campus. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Free printing](https://www.littlepriest.edu/lptc-winnebago-public-library/)**: A number of free printed pages or free printing on campus. 10 free pages a day; more costs $0.10 black and white or $0.20 colour per page. Print at the LPTC & Winnebago Public Library. *For: LPTC & Winnebago Public Library patrons.* Checked 2026-12-30 ✅ 🤖

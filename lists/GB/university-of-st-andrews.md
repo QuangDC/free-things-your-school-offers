@@ -25,8 +25,8 @@ Details for each one are under its field below.
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://www.st-andrews.ac.uk/it-support/services/facilities/short-loan-laptops/)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Laptops for students](https://www.st-andrews.ac.uk/it-support/services/facilities/short-loan-laptops/)**: Laptops provided by the school. First come, first served during Library hours; return before the loan period ends. Sign out a laptop at the Main Library lockers with your student ID card. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[Period products](https://www.st-andrews.ac.uk/guides/period-products-sexual-reproductive-health/)**: Pads and tampons on campus. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Period products](https://www.st-andrews.ac.uk/guides/period-products-sexual-reproductive-health/)**: Pads and tampons on campus. Find them in Main Library top-floor toilets, Student Services (Eden Court), the Sports Centre, Students' Union and halls. *For: Students.* Checked 2026-12-30 ✅ 🤖

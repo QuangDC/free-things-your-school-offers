@@ -13,11 +13,11 @@ Details for each one are under its field below.
 
 ## Business, economics and marketing · 1
 
-- **[LinkedIn Learning](https://info.montgomerycollege.edu/offices/information-technology/training/linkedin_learning.html)**: Online video courses on business, software and creative skills. *For: Students.* Also for: Help with classes, Finding a job. Checked 2026-12-30 ✅ 🤖
+- **[LinkedIn Learning](https://info.montgomerycollege.edu/offices/information-technology/training/linkedin_learning.html)**: Online video courses on business, software and creative skills. Sign in to the MyMC portal and click the LinkedIn Learning icon. *For: Students.* Also for: Help with classes, Finding a job. Checked 2026-12-30 ✅ 🤖
 
 ## Papers, notes and storage · 2
 
-- **[Microsoft 365](https://info.montgomerycollege.edu/offices/information-technology/services/office_365.html)**: Microsoft Office 365 desktop apps that students can download and install on their own devices. Office can be installed on up to 5 personal devices. *For: Montgomery College students.* Checked 2026-12-31 ✅ 🤖
+- **[Microsoft 365](https://info.montgomerycollege.edu/offices/information-technology/services/office_365.html)**: Microsoft Office 365 desktop apps that students can download and install on their own devices. Up to 5 devices; only while you are an active student. Sign in at portal.office.com with your MyMC ID and install the apps. *For: Montgomery College students.* Checked 2026-12-31 ✅ 🤖
 - **[OneDrive](https://info.montgomerycollege.edu/offices/information-technology/services/office_365.html)**: Personal online storage for Word, Excel and other documents. Files are lost after you stop being a student; recycle bin keeps deleted items 90 days. Open via the email icon in MyMC or at portal.office.com. *For: Active Montgomery College students.* Checked 2026-12-31 ❔ 🤖
 
 ## Laptops and equipment to borrow · 1
@@ -26,4 +26,4 @@ Details for each one are under its field below.
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://www.montgomerycollege.edu/about-mc/campuses-and-locations/transportation-and-parking.html)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Bus, shuttle or transit rides](https://www.montgomerycollege.edu/about-mc/campuses-and-locations/transportation-and-parking.html)**: Free Ride On buses with your college ID, plus a shuttle between campuses. Ride On needs a current semester sticker; shuttle skips breaks and summer. Get your college ID and current sticker at Public Safety. *For: Montgomery College students.* Checked 2026-12-30 ✅ 🤖

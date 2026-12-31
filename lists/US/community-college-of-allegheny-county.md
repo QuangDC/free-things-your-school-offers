@@ -17,7 +17,7 @@ Details for each one are under its field below.
 
 ## Writing, languages, journalism and humanities · 1
 
-- **[New York Times](https://libguides.ccac.edu/NYTimesAccess)**: Digital access to the New York Times. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
+- **[New York Times](https://libguides.ccac.edu/NYTimesAccess)**: Digital access to the New York Times. Create a NYTimes account with your CCAC email via libguides.ccac.edu/nytimes. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
 
 ## Papers, notes and storage · 2
 

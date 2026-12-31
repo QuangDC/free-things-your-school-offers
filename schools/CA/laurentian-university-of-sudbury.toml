@@ -25,8 +25,9 @@ found_by = "script"
 [[offers]]
 name = "Laptops for students"
 category = "hardware"
-summary = "Laptops provided by the school."
+summary = "Borrow a Chromebook from the library."
 who = "Students and staff."
+how = "Ask at the J.N. Desmarais Library Services desk."
 source = "https://biblio.laurentian.ca/guides/equipment"
 checked = 2026-12-30
 found_by = "script"

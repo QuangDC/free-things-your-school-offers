@@ -7,4 +7,4 @@
 
 ## Printing · 1
 
-- **[Free printing](https://guides.atsu.edu/print)**: A number of free printed pages or free printing on campus. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
+- **[Free printing](https://guides.atsu.edu/print)**: A number of free printed pages or free printing on campus. Free for academic use on the Missouri campus; Arizona library copies cost $0.05-0.10 a page. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖

@@ -13,8 +13,8 @@ Details for each one are under its field below.
 
 ## Writing, languages, journalism and humanities · 1
 
-- **[Read&Write text-to-speech tool](https://accessibility.mines.edu/software-and-accessibility-tools/)**: Text-to-speech tool that reads websites and documents aloud, reads PDFs, and highlights text. *For: All Colorado School of Mines students, plus staff and faculty.* Also for: Papers, notes and storage. Checked 2026-12-31 ✅ 🤖
+- **[Read&Write text-to-speech tool](https://accessibility.mines.edu/software-and-accessibility-tools/)**: Text-to-speech tool that reads websites and documents aloud, reads PDFs, and highlights text. Follow the Mines IT installation articles for Windows, Mac or Chrome. *For: All Colorado School of Mines students, plus staff and faculty.* Also for: Papers, notes and storage. Checked 2026-12-31 ✅ 🤖
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://www.mines.edu/student-experience/living-in-golden/)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Bus, shuttle or transit rides](https://www.mines.edu/student-experience/living-in-golden/)**: Ride RTD light rail and buses free with the university-provided RTD pass. Use your university-provided RTD pass. *For: Students.* Checked 2026-12-30 ✅ 🤖

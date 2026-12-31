@@ -13,13 +13,13 @@ Details for each one are under its field below.
 
 ## Help with classes · 2
 
-- **[Tutor.com](https://www.bhc.edu/student-life/tutoring/)**: Live online tutoring. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutor.com](https://www.bhc.edu/student-life/tutoring/)**: Live online tutoring. In Canvas click Help then Tutor.com, or choose Tutor.com in myBHC. *For: Students.* Checked 2026-12-30 ✅ 🤖
 - **[Tutoring](https://www.bhc.edu/student-life/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 2
 
 - **[Counselling](https://www.bhc.edu/student-life/student-support-resources/bhc-food-pantry/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
-- **[TimelyCare](https://www.bhc.edu/student-life/student-support-resources/counseling-and-mental-health-support/)**: Online counselling and health support. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[TimelyCare](https://www.bhc.edu/student-life/student-support-resources/counseling-and-mental-health-support/)**: Online counselling and health support. Scheduled counseling appointments are limited to 6 per year. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Everything else · 1
 

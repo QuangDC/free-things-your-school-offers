@@ -12,12 +12,3 @@ limits = "Install on up to 5 PCs or Macs."
 source = "http://365.donnu.edu.ua"
 checked = 2026-12-31
 found_by = "script"
-
-[[offers]]
-name = "OneDrive"
-category = "storage"
-summary = "Course materials are stored on OneDrive and shared with students."
-who = "Students (access given by the university)"
-source = "https://www.donnu.edu.ua/uk/mag-tsyfrovi-finansy-23/"
-checked = 2026-12-31
-found_by = "script"

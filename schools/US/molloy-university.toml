@@ -5,8 +5,10 @@ website = "https://www.molloy.edu/"
 [[offers]]
 name = "Counselling"
 category = "health"
-summary = "Talk with a counsellor through the school."
-who = "Students."
+summary = "Free individual, couples and group counseling."
+who = "Currently enrolled Molloy students."
+how = "Call 516-323-3484, stop by Public Square 030, or walk in weekdays 3-4 pm."
+limits = "Short-term; longer care is referred off campus."
 source = "https://www.molloy.edu/student-life/student-affairs/health-and-wellness/scc/"
 checked = 2026-12-30
 found_by = "script"

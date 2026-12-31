@@ -17,8 +17,8 @@ Details for each one are under its field below.
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://www.endicott.edu/student-life/student-services/campus-transportation---shuttle-services)**: Rides on a campus shuttle or local public transport. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
+- **[Bus, shuttle or transit rides](https://www.endicott.edu/student-life/student-services/campus-transportation---shuttle-services)**: Free campus shuttle around campus and the Beverly community. Academic year only; weather or emergencies may stop service. Wait at a shuttle stop; track shuttles in the Passio GO app. *For: Students, faculty and staff.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.endicott.edu/student-life/health-wellness/counseling-center)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.endicott.edu/student-life/health-wellness/counseling-center)**: Free, confidential individual and small group counseling. Contact the Endicott Counseling Center. *For: All currently enrolled students.* Checked 2026-12-30 ✅ 🤖

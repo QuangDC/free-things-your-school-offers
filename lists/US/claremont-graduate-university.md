@@ -17,9 +17,9 @@ Details for each one are under its field below.
 
 ## Science, maths and data · 2
 
-- **[SAS](https://my.cgu.edu/it/academic-support/software-applications/discounts/)**: Statistics and data analysis software, free for currently active students. Log in at cgu.apporto.com with your CGU email (Apporto platform). *For: Currently active CGU students.* Checked 2026-12-31 ✅ 🤖
+- **[SAS](https://my.cgu.edu/it/academic-support/software-applications/discounts/)**: Statistics and data analysis software, free for currently active students. Follow the SAS information link on CGU's Software & Computer Discounts page. *For: Currently active CGU students.* Checked 2026-12-31 ✅ 🤖
 - **[SPSS Statistics](https://my.cgu.edu/it/academic-support/software-applications/discounts/)**: Statistics analysis software, free for currently active students. Email helpdesk@cgu.edu to ask for SPSS on your personal laptop. *For: Currently active CGU students.* Checked 2026-12-31 ✅ 🤖
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://my.cgu.edu/dean-of-students/for-students/)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Bus, shuttle or transit rides](https://my.cgu.edu/dean-of-students/for-students/)**: Free public transportation on Foothill Transit and Metrolink. *For: CGU students.* Checked 2026-12-30 ✅ 🤖

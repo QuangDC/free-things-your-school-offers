@@ -11,4 +11,4 @@
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://www.gulfcoast.edu/current-students/index.html)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Bus, shuttle or transit rides](https://www.gulfcoast.edu/current-students/index.html)**: Rides on a campus shuttle or local public transport. Needs 6 or more credit hours. Get the mobile pass at tokentransit.com/baycountyfl/doresonthemove (Token Transit app). *For: Students enrolled in 6 or more credit hours.* Checked 2026-12-30 ✅ 🤖

@@ -6,16 +6,20 @@ website = "https://www.cwc.edu/"
 name = "Counselling"
 category = "health"
 summary = "Talk with a counsellor through the school."
-who = "Students."
+who = "CWC students"
+how = "Contact counselor Nicole Schoening (307-855-2011, Main Hall 220E) or create an account at app.nivati.com."
+limits = "Short-term counseling; long-term therapy is referred out."
 source = "https://www.cwc.edu/counseling/"
 checked = 2026-12-30
 found_by = "script"
 
 [[offers]]
-name = "Camera and equipment loans"
+name = "Laptop, calculator and equipment loans"
 category = "hardware"
-summary = "Borrow equipment such as cameras, projectors or calculators."
+summary = "Borrow laptops, TI-83/84 calculators, webcams, headsets or iPads from the library."
 who = "Students."
+how = "Check out at the CWC Library circulation desk."
+limits = "Laptops for a semester as available; calculators for one week."
 source = "https://libguides.cwc.edu/library/collection_info"
 checked = 2026-12-30
 found_by = "script"

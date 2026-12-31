@@ -7,4 +7,4 @@
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.bccc.edu/current-students/student-support/services)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.bccc.edu/current-students/student-support/services)**: Talk with a counsellor through the school. Short-term counseling; teletherapy only while in Maryland. Some serious conditions are referred to community providers. Contact Student Support and Wellness Services to book; sessions are in person or by teletherapy. *For: Currently enrolled BCCC students.* Checked 2026-12-30 ✅ 🤖

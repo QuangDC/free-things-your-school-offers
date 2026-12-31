@@ -17,8 +17,8 @@ Details for each one are under its field below.
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.gfcmsu.edu/current-students/asc/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.gfcmsu.edu/current-students/asc/)**: Tutoring outside class to help with your courses. Visit the Academic Success Center in Weaver Library or use online tutoring. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[TimelyCare](https://www.gfcmsu.edu/timelycare/)**: Online counselling and health support. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[TimelyCare](https://www.gfcmsu.edu/timelycare/)**: Online counselling and health support. Sign up at timelycare.com/gfcmsu or in the TimelyCare app. *For: Students.* Checked 2026-12-30 ✅ 🤖

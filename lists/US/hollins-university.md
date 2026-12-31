@@ -7,4 +7,4 @@
 
 ## Food · 1
 
-- **[Food pantry](https://www.hollins.edu/student-life/campus-life/campus-map/)**: Groceries from the school's food pantry. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Food pantry](https://www.hollins.edu/student-life/campus-life/campus-map/)**: Groceries from the school's food pantry. Visit the food pantry in duPont Chapel. *For: Students.* Checked 2026-12-30 ✅ 🤖

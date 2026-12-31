@@ -6,7 +6,9 @@ website = "https://www.lmu.edu/"
 name = "Camera and equipment loans"
 category = "hardware"
 summary = "Borrow equipment such as cameras, projectors or calculators."
-who = "Students."
+who = "LMU and Loyola Law School students."
+how = "Go to the Circulation Desk on Level 1 of the library."
+limits = "Calculators and projector: 4 hours in library; cameras: 7 days. Late and replacement fees."
 source = "https://library.lmu.edu/equipmentcheckout/"
 checked = 2026-12-30
 found_by = "script"
@@ -14,8 +16,10 @@ found_by = "script"
 [[offers]]
 name = "Laptops for students"
 category = "hardware"
-summary = "Laptops provided by the school."
-who = "Students."
+summary = "Borrow Chromebooks and MacBooks from the library."
+who = "LMU and Loyola Law School students."
+how = "Go to the Circulation Desk on Level 1 of the library."
+limits = "First come, first served; 4-hour or 7-day loans; late and replacement fees."
 source = "https://library.lmu.edu/equipmentcheckout/"
 checked = 2026-12-30
 found_by = "script"
@@ -27,17 +31,6 @@ summary = "Online video courses on business, software and creative skills."
 who = "Students."
 source = "https://careers.lmu.edu/"
 checked = 2026-12-30
-found_by = "script"
-
-[[offers]]
-name = "New York Times access"
-category = "news"
-summary = "Free New York Times access for LMU students, provided through the student government (ASLMU)."
-who = "LMU students"
-how = "Provided through ASLMU."
-limits = "The article is dated 2019."
-source = "https://newsroom.lmu.edu/campusnews/10-free-services-you-didnt-know-you-had-access-to-at-lmu/"
-checked = 2026-12-31
 found_by = "script"
 
 [[offers]]

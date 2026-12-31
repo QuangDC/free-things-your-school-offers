@@ -3,15 +3,6 @@ country = "CA"
 website = "https://www.twu.ca/"
 
 [[offers]]
-name = "Counselling"
-category = "health"
-summary = "Talk with a counsellor through the school."
-who = "Students."
-source = "https://www.twu.ca/life-twu/health-wellness/mental-health-services"
-checked = 2026-12-30
-found_by = "script"
-
-[[offers]]
 name = "Microsoft 365"
 category = "software"
 summary = "Microsoft 365 desktop apps such as Word and Excel, which current TWU students can download at no cost."

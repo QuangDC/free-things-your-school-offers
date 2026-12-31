@@ -3,10 +3,12 @@ country = "US"
 website = "https://www.frederick.edu/"
 
 [[offers]]
-name = "Bus, shuttle or transit rides"
+name = "Free TransIT bus rides in Frederick County"
 category = "transport"
 summary = "Rides on a campus shuttle or local public transport."
 who = "Students."
+how = "Show a valid FCC student ID on any TransIT bus"
+limits = "TransIT routes within Frederick County only."
 source = "https://www.frederick.edu/student-life/live-well.html"
 checked = 2026-12-30
 found_by = "script"
@@ -16,6 +18,8 @@ name = "Food pantry"
 category = "food"
 summary = "Groceries from the school's food pantry."
 who = "Students."
+how = "Make a PantrySoft account, then shop CougarMart (Student Center H-106C) or reserve a food locker"
+limits = "Valid FCC ID; item limits apply; one pantry locker and one refrigerated locker per week."
 source = "https://www.frederick.edu/student-life/live-well.html"
 checked = 2026-12-30
 found_by = "script"

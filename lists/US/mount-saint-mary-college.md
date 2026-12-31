@@ -7,8 +7,8 @@
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.msmc.edu/life-at-the-mount/center-for-academic-and-career-services/tutoring-services-and-writing-center/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.msmc.edu/life-at-the-mount/center-for-academic-and-career-services/tutoring-services-and-writing-center/)**: Free peer tutoring, writing consultations and 24/7 online tutoring. Book through the Center for Academic and Career Services, or use ThinkingStorm. *For: All Mount Saint Mary students.* Checked 2026-12-30 ✅ 🤖
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://www.msmc.edu/life-at-the-mount/living-dining/explore-the-hudson-valley/shuttle-schedule/)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Bus, shuttle or transit rides](https://www.msmc.edu/life-at-the-mount/living-dining/explore-the-hudson-valley/shuttle-schedule/)**: Free shuttle to shopping, downtown Newburgh and Beacon train station. Runs Wednesday to Sunday while the college is in session. Board in front of Hudson Hall. *For: All Mount students.* Checked 2026-12-30 ✅ 🤖

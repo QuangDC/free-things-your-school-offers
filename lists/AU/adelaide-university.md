@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Adelaide University
 
-**7 offers** · [School website](https://adelaide.edu.au) · [All schools in Australia](../AU.md) · [Edit this school](../../schools/AU/adelaide-university.toml)
+**6 offers** · [School website](https://adelaide.edu.au) · [All schools in Australia](../AU.md) · [Edit this school](../../schools/AU/adelaide-university.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -15,10 +15,6 @@
 
 - **[Assignment feedback and study help](https://adelaide.edu.au/students/student-services/academic-support/)**: Quick written feedback on drafts via Studiosity at any hour, plus maths and academic writing help. The 24/7 Study Assist chat is AI-powered; the page states no submission cap. Start from the Academic support page and choose Studiosity or a learning hub. *For: Adelaide University students.* Checked 2026-12-30 ✅
 - **[Peer Assisted Study Sessions](https://adelaide.edu.au/students/student-services/academic-support/)**: Weekly revision sessions led by students who have already done well in the subject. Depends on whether your subject has a session. Find Peer Assisted Study Sessions on the Academic support page. *For: Students in subjects that have sessions.* Checked 2026-12-30 ✅
-
-## Printing · 1
-
-- **[Free printing](https://adelaide.edu.au/about/aura/The-rise-of-3D-printed-guns-and-sovereign-citizens-create-explosive-mix/)**: A number of free printed pages or free printing on campus. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 

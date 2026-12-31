@@ -7,8 +7,8 @@
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.campbellsville.edu/academics/academic-affairs/basc/tutoring-writing-center.html)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.campbellsville.edu/academics/academic-affairs/basc/tutoring-writing-center.html)**: Tutoring outside class to help with your courses. Book through the Tutoring and Writing Center scheduler, or call 270-789-5450 for other subjects. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://www.campbellsville.edu/academics/academic-affairs/basc/student-success-and-retention/index.html)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Campus shuttle](https://www.campbellsville.edu/academics/academic-affairs/basc/student-success-and-retention/index.html)**: Free shuttle for students around campus and to nearby places in Campbellsville. Check the schedules and routes with the student services office or the university website. *For: Students.* Checked 2026-12-30 ✅ 🤖

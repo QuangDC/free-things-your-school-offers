@@ -7,9 +7,9 @@
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://library.lmunet.edu/about)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://library.lmunet.edu/about)**: Laptops provided by the school. Harrogate has 28 laptops and Cedar Bluff ten; other sites not listed. Ask at the library circulation desk. *For: Students.* Checked 2026-12-30 ❔ 🤖
 
 ## Health, counselling and gym · 2
 
-- **[Counselling](https://www.lmunet.edu/counseling/faqs)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.lmunet.edu/counseling/faqs)**: Talk with a counsellor through the school. Outside provider referrals are not free. Book through the online calendar or call the counseling center. *For: Students.* Checked 2026-12-30 ✅ 🤖
 - **[TextCare virtual health care](https://www.lmunet.edu/news/2025/08/LMUTextCare)**: 24/7 text-based virtual health care service offered by Lincoln Memorial University to eligible students. Students must be actively enrolled at the end of each month to stay eligible; exclusions apply. *For: Eligible students whose programs do not require separate health insurance.* Checked 2026-12-31 ✅ 🤖

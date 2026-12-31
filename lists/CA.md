@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Canada
 
-**258 offers · 104 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**247 offers · 102 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
@@ -25,7 +25,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[College of the Rockies](CA/college-of-the-rockies.md)** · 2 offers, 1 software and subscriptions
 - **[Collège de Valleyfield](CA/college-de-valleyfield.md)** · 1 offer, 1 software and subscriptions
 - **[Columbia College](CA/columbia-college.md)** · 1 offer
-- **[Concordia University](CA/concordia-university.md)** · 3 offers, 1 software and subscriptions
+- **[Concordia University](CA/concordia-university.md)** · 1 offer
 - **[Concordia University College of Alberta](CA/concordia-university-college-of-alberta.md)** · 2 offers
 - **[Conestoga College](CA/conestoga-college.md)** · 6 offers, 4 software and subscriptions
 - **[Cégep de Drummondville](CA/cegep-de-drummondville.md)** · 1 offer
@@ -34,9 +34,9 @@ Press a school to see what it offers, sorted by field of study.
 - **[Cégep de Thetford](CA/cegep-de-thetford.md)** · 1 offer, 1 software and subscriptions
 - **[Cégep Garneau](CA/cegep-garneau.md)** · 5 offers
 - **[Cégep Édouard-Montpetit](CA/cegep-edouard-montpetit.md)** · 1 offer
-- **[Dalhousie University](CA/dalhousie-university.md)** · 2 offers
+- **[Dalhousie University](CA/dalhousie-university.md)** · 1 offer
 - **[Emmanuel Bible College](CA/emmanuel-bible-college.md)** · 1 offer
-- **[Fanshawe College](CA/fanshawe-college.md)** · 2 offers
+- **[Fanshawe College](CA/fanshawe-college.md)** · 1 offer
 - **[First Nations University of Canada](CA/first-nations-university-of-canada.md)** · 1 offer
 - **[Georgian College](CA/georgian-college.md)** · 4 offers, 2 software and subscriptions
 - **[Holland College](CA/holland-college.md)** · 2 offers, 1 software and subscriptions
@@ -62,7 +62,6 @@ Press a school to see what it offers, sorted by field of study.
 - **[NorQuest College](CA/norquest-college.md)** · 2 offers
 - **[North Island College](CA/north-island-college.md)** · 1 offer
 - **[North West Regional College](CA/north-west-regional-college.md)** · 1 offer
-- **[Northern Alberta Institute of Technology](CA/northern-alberta-institute-of-technology.md)** · 1 offer
 - **[Northern Lakes College](CA/northern-lakes-college.md)** · 1 offer
 - **[Okanagan College](CA/okanagan-college.md)** · 3 offers
 - **[Ontario College of Art and Design](CA/ontario-college-of-art-and-design.md)** · 1 offer
@@ -83,20 +82,19 @@ Press a school to see what it offers, sorted by field of study.
 - **[Steinbach Bible College](CA/steinbach-bible-college.md)** · 2 offers, 2 software and subscriptions
 - **[the University of Lethbridge](CA/the-university-of-lethbridge.md)** · 2 offers, 1 software and subscriptions
 - **[Toronto Metropolitan University](CA/toronto-metropolitan-university.md)** · 2 offers
-- **[Trent University](CA/trent-university.md)** · 2 offers, 1 software and subscriptions
-- **[Trinity Western University](CA/trinity-western-university.md)** · 2 offers, 1 software and subscriptions
+- **[Trent University](CA/trent-university.md)** · 1 offer
+- **[Trinity Western University](CA/trinity-western-university.md)** · 1 offer, 1 software and subscriptions
 - **[Télé-université, Université du Québec](CA/tele-universite-universite-du-quebec.md)** · 2 offers, 2 software and subscriptions
 - **[University Canada West](CA/university-canada-west.md)** · 2 offers
 - **[University of Alberta](CA/university-of-alberta.md)** · 2 offers, 1 software and subscriptions
-- **[University of British Columbia](CA/university-of-british-columbia.md)** · 5 offers, 1 software and subscriptions
+- **[University of British Columbia](CA/university-of-british-columbia.md)** · 4 offers, 1 software and subscriptions
 - **[University of King's College](CA/university-of-king-s-college.md)** · 3 offers, 2 software and subscriptions
 - **[University of Manitoba](CA/university-of-manitoba.md)** · 4 offers
 - **[University of New Brunswick](CA/university-of-new-brunswick.md)** · 3 offers, 1 software and subscriptions
-- **[University of Northern British Columbia](CA/university-of-northern-british-columbia.md)** · 2 offers
-- **[University of Prince Edward Island](CA/university-of-prince-edward-island.md)** · 1 offer, 1 software and subscriptions
+- **[University of Northern British Columbia](CA/university-of-northern-british-columbia.md)** · 1 offer
 - **[University of Regina](CA/university-of-regina.md)** · 5 offers, 5 software and subscriptions
 - **[University of the Fraser Valley](CA/university-of-the-fraser-valley.md)** · 3 offers
-- **[University of Toronto](CA/university-of-toronto.md)** · 16 offers, 8 software and subscriptions
+- **[University of Toronto](CA/university-of-toronto.md)** · 15 offers, 8 software and subscriptions
 - **[University of Victoria](CA/university-of-victoria.md)** · 3 offers, 1 software and subscriptions
 - **[University of Waterloo](CA/university-of-waterloo.md)** · 5 offers, 2 software and subscriptions
 - **[University of Western Ontario](CA/university-of-western-ontario.md)** · 2 offers, 2 software and subscriptions

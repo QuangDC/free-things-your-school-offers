@@ -29,24 +29,16 @@ category = "health"
 summary = "Doctor and nurse consultations on campus."
 who = "University of Galway students."
 how = "Book first with the online appointment request form."
-limits = "Usually free, but some services on the price list are charged."
+limits = "Full-time students; usually free, but some services on the price list are charged"
 source = "https://www.universityofgalway.ie/health_unit/servicesfees/"
 checked = 2026-12-30
-
-[[offers]]
-name = "Free printing"
-category = "printing"
-summary = "A number of free printed pages or free printing on campus."
-who = "Students and staff."
-source = "https://library.universityofgalway.ie/studying/makerspace/"
-checked = 2026-12-30
-found_by = "script"
 
 [[offers]]
 name = "Makerspace and 3D printing"
 category = "hardware"
 summary = "Use of a makerspace or 3D printers."
 who = "Students and staff."
+limits = "3D prints in PLA up to 200x200x200 mm, printed for you; bring your own materials for laser and vinyl cutting"
 source = "https://library.universityofgalway.ie/studying/makerspace/"
 checked = 2026-12-30
 found_by = "script"
@@ -54,8 +46,10 @@ found_by = "script"
 [[offers]]
 name = "Camera and equipment loans"
 category = "hardware"
-summary = "Borrow equipment such as cameras, projectors or calculators."
+summary = "Free loans of drones, VR headsets, camera equipment, Raspberry Pis, Arduinos and more."
 who = "Students."
+how = "Collect from the Library & IT Service Desk"
+limits = "A licence is required for drones"
 source = "https://library.universityofgalway.ie/studying/makerspace/"
 checked = 2026-12-30
 found_by = "script"
@@ -65,17 +59,9 @@ name = "Counselling"
 category = "health"
 summary = "Talk with a counsellor through the school."
 who = "Students."
+how = "Email counselling@universityofgalway.ie from your university email or phone 091 492484"
 source = "https://www.universityofgalway.ie/counsellors/"
 checked = 2026-12-30
-found_by = "script"
-
-[[offers]]
-name = "Autodesk student software"
-category = "software"
-summary = "Free student versions of Autodesk design and engineering software."
-who = "Students of the University of Galway"
-source = "https://www.universityofgalway.ie/information-solutions-services/services-for-students/software/"
-checked = 2026-12-31
 found_by = "script"
 
 [[offers]]

@@ -7,21 +7,21 @@
 
 ## Help with classes · 1
 
-- **[Tutoring](https://missioncollege.edu/academics/tutoring/index.html)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://missioncollege.edu/academics/tutoring/index.html)**: Free peer tutoring, plus 24/7 online tutoring with NetTutor. Drop in or book at the Academic Support Center (Library), or open NetTutor in Canvas. *For: Mission College students.* Checked 2026-12-30 ✅ 🤖
 
 ## Printing · 1
 
-- **[Free printing](https://missioncollege.edu/student-services/mesa/)**: A number of free printed pages or free printing on campus. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Free printing for MESA members](https://missioncollege.edu/student-services/mesa/)**: Free printing at the MESA Study Center. MESA members only: calculus-based STEM major and at least 6 units per semester. Join MESA (welcome meeting, orientation, counselor), then use the center in SEC 157. *For: Students in the MESA STEM program.* Checked 2026-12-30 ✅ 🤖
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://missioncollege.edu/about/directions-public-transportation/smartpass.html)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[VTA SmartPass transit](https://missioncollege.edu/about/directions-public-transportation/smartpass.html)**: Unlimited VTA bus and light rail rides all semester. A small fee is charged each term; not for winter-only or dual enrollment students. Request a SmartPass card, or get it at the Campus Center Information Desk. *For: Enrolled Mission College students, including noncredit.* Checked 2026-12-30 ✅ 🤖
 
 ## Food · 2
 
-- **[Campus meals](https://missioncollege.edu/news/mission-fall-2026-your-mission-your-way-free-tuition-support.html)**: Free meals on campus for eligible students as part of the fall 2026 basic needs support. *For: Eligible Mission College students this term; eligibility rules are not defined on the page.* Checked 2026-12-31 ✅ 🤖
-- **[Food pantry](https://missioncollege.edu/student-services/free-meals/index.html)**: Groceries from the school's food pantry. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Campus meals](https://missioncollege.edu/news/mission-fall-2026-your-mission-your-way-free-tuition-support.html)**: $50 a week in free campus meal funds during fall and spring. Fall and spring only; yearly opt-in; funds expire weekly. In the Student Portal click Meal Plan Eligibility and activate your meal plan. *For: Students with 6 or more in-person units in fall or spring.* Checked 2026-12-31 ✅ 🤖
+- **[Food pantry](https://missioncollege.edu/student-services/free-meals/index.html)**: Groceries from the school's food pantry. Contact the Office of Basic Needs at (408) 855-5210 for food pantry access. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://missioncollege.edu/student-services/basic-needs/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://missioncollege.edu/student-services/basic-needs/)**: Free mental health counseling sessions. Up to 8 free sessions per semester. Contact Student Health Services for Mental Health Counseling. *For: Mission College students.* Checked 2026-12-30 ✅ 🤖

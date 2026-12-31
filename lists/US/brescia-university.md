@@ -17,8 +17,8 @@ Details for each one are under its field below.
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.brescia.edu/tutoring-services/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.brescia.edu/tutoring-services/)**: Tutoring outside class to help with your courses. Depends on tutor availability; math, writing and study skills are always available. Complete the tutoring request form or visit the tutoring center in BT111. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.brescia.edu/counseling/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.brescia.edu/counseling/)**: Talk with a counsellor through the school. Graduate and online students must ask Student Affairs. Use Uwill, Brescia's telehealth and virtual counseling partner. *For: Undergraduate students taking classes on campus.* Checked 2026-12-30 ✅ 🤖

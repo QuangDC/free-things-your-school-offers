@@ -7,4 +7,4 @@
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://www.eou.edu/campus-life/)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Bus, shuttle or transit rides](https://www.eou.edu/campus-life/)**: Free rides on La Grande public transit for students. *For: EOU students.* Checked 2026-12-30 ✅ 🤖

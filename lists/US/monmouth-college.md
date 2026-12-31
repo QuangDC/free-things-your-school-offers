@@ -17,7 +17,7 @@ Details for each one are under its field below.
 
 ## Papers, notes and storage · 1
 
-- **[Microsoft 365](https://www.monmouthcollege.edu/offices/information-services/get-help/office-365/)**: Microsoft Office apps such as Word, Excel and PowerPoint. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
+- **[Microsoft 365](https://www.monmouthcollege.edu/offices/information-services/get-help/office-365/)**: Microsoft Office apps such as Word, Excel and PowerPoint. Up to five devices; ends when you graduate or leave. On MyMC open College Email, then the Microsoft 365 app and Install Microsoft 365 apps. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
 
 ## Printing · 1
 

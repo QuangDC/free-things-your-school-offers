@@ -13,7 +13,7 @@ Details for each one are under its field below.
 
 ## Design, art, film and media · 1
 
-- **[Adobe Creative Cloud](https://www.bsu.edu/about/administrativeoffices/information-technology/services)**: The full set of Adobe Creative Cloud apps. Students must request access again every semester. Get it through the university's Information Technology digital tools page. *For: Students currently enrolled in courses, and employees.* Checked 2026-12-30 ✅
+- **[Adobe Creative Cloud](https://www.bsu.edu/about/administrativeoffices/information-technology/services)**: The full set of Adobe Creative Cloud apps. Only while you are a current Ball State student or employee. Get it through the university's Information Technology digital tools page. *For: Students currently enrolled in courses, and employees.* Checked 2026-12-30 ✅
 
 ## Business, economics and marketing · 1
 

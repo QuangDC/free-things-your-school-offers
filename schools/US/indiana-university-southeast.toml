@@ -7,6 +7,7 @@ name = "Counselling"
 category = "health"
 summary = "Talk with a counsellor through the school."
 who = "Students."
+how = "Call (812) 941-2244 or email secaps@iu.edu for an in-person or virtual appointment."
 source = "https://southeast.iu.edu/personal-counseling/index.html"
 checked = 2026-12-30
 found_by = "script"

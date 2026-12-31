@@ -21,7 +21,7 @@ Details for each one are under its field below.
 
 ## Writing, languages, journalism and humanities · 1
 
-- **[One-to-one writing advice from a professional author](https://stories.libraries.cam.ac.uk/new-guide-to-university-of-cambridge-libraries-and-archives-michaelmas-term-2026/)**: A Royal Literary Fund Fellow at the University Library gives individual advice on academic writing. The current Fellow is in post for two years. See the University Library's Michaelmas 2026 guide for details. *For: All current students and staff, any subject or level.* Also for: Help with classes. Checked 2026-12-30 ✅
+- **[One-to-one writing advice from a professional author](https://stories.libraries.cam.ac.uk/new-guide-to-university-of-cambridge-libraries-and-archives-michaelmas-term-2026/)**: A Royal Literary Fund Fellow at the University Library gives individual advice on academic writing. The current Fellow is in post for two years. Email kaddy.benyon@rlfeducation.org.uk to book a 50-minute meeting, in person or online. *For: All current students and staff, any subject or level.* Also for: Help with classes. Checked 2026-12-30 ✅
 
 ## Papers, notes and storage · 1
 

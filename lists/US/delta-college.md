@@ -11,22 +11,22 @@
 
 Details for each one are under its field below.
 
-## Design, art, film and media · 1
+## Science, maths and data · 1
 
-- **[Camera and equipment loans](https://www.delta.edu/services-support/library.html)**: Borrow equipment such as cameras, projectors or calculators. *For: Students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
+- **[Laptop, calculator and charger loans](https://www.delta.edu/services-support/library.html)**: Borrow laptops, calculators, phone chargers, textbooks or anatomy models from the library. Ask at the Delta College library. *For: Students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
 
 ## Papers, notes and storage · 1
 
-- **[Microsoft 365](https://students.delta.edu/index.html)**: Microsoft Office apps such as Word, Excel and PowerPoint. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Microsoft 365](https://students.delta.edu/index.html)**: Microsoft Office apps such as Word, Excel and PowerPoint. Contact Technology Services for help downloading it. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.delta.edu/services-support/tutoring.html)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.delta.edu/services-support/tutoring.html)**: Free one-on-one or small group tutoring, on campus or online. By appointment; general education subjects. Make an appointment with the Teaching and Learning Center. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://students.delta.edu/counseling/index.html)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://students.delta.edu/counseling/index.html)**: Free, confidential brief and crisis counseling. Short-term. You must be in Michigan; students elsewhere get one consultation and a referral. *For: Current Delta College students.* Checked 2026-12-30 ✅ 🤖
 
 ## Finding a job · 1
 
-- **[Career closet](https://students.delta.edu/index.html)**: Professional clothes for interviews and career events. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Career closet](https://students.delta.edu/index.html)**: Free professional clothing, shoes and accessories from an on-campus shop. Visit Delta's Closet on campus. *For: Delta College students.* Checked 2026-12-30 ✅ 🤖

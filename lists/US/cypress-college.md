@@ -11,13 +11,10 @@
 
 Details for each one are under its field below.
 
-## Science, maths and data · 1
+## Science, maths and data · 2
 
+- **[Math, physics and statistics tutoring](https://www.cypresscollege.edu/academics/divisions-special-programs/librarylrc/library-learning-resource-center/learning-resource-center/mathematics-learning-center/)**: Free tutoring in math, physics and statistics at the Mathematics Learning Center. Math, physics and statistics only. Register for the free course LAR N01, then visit LLRC-127. *For: Currently enrolled students.* Also for: Help with classes. Checked 2026-12-30 ✅ 🤖
 - **[SPSS Statistics](https://www.cypresscollege.edu/my-software-hub/)**: Statistics software that students can download from the college software hub. Click Download Software (Get SPSS v29) on My Software Hub. *For: Students (Cypress Student Software).* Checked 2026-12-31 ❔ 🤖
-
-## Help with classes · 1
-
-- **[Tutoring](https://www.cypresscollege.edu/academics/divisions-special-programs/librarylrc/library-learning-resource-center/learning-resource-center/mathematics-learning-center/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Food · 1
 
@@ -25,5 +22,5 @@ Details for each one are under its field below.
 
 ## Health, counselling and gym · 2
 
-- **[Counselling](https://www.cypresscollege.edu/academics/divisions-special-programs/services/health-center/health-center-faqs/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
-- **[Period products](https://www.cypresscollege.edu/academics/divisions-special-programs/services/health-center/wellness-vending-machine/)**: Pads and tampons on campus. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.cypresscollege.edu/academics/divisions-special-programs/services/health-center/health-center-faqs/)**: Talk with a counsellor through the school. Make an appointment at the Student Health & Wellness Center. *For: Currently enrolled, registered Cypress College students.* Checked 2026-12-30 ✅ 🤖
+- **[Period products](https://www.cypresscollege.edu/academics/divisions-special-programs/services/health-center/wellness-vending-machine/)**: Pads and tampons on campus. Vending machine items cost at least $1; take no more than two of one kind. Get them free at the Health & Wellness Center, Temporary Building 17, Lot 4. *For: Students.* Checked 2026-12-30 ✅ 🤖

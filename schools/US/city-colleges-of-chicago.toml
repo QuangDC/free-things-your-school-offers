@@ -6,25 +6,9 @@ website = "https://www.ccc.edu/"
 name = "Laptops for students"
 category = "hardware"
 summary = "Laptops provided by the school."
-who = "Students."
+who = "Credit students (6+ credits; 3+ in summer) and Adult Education students"
+how = "Request via Loaner Laptop Request at my.ccc.edu; pick up at your home campus within 2 days."
+limits = "Return to the pickup campus; keep it 60 days while enrolled; no delinquencies or past violations."
 source = "https://www.ccc.edu/services/borrow-a-laptop/"
-checked = 2026-12-30
-found_by = "script"
-
-[[offers]]
-name = "Bus, shuttle or transit rides"
-category = "transport"
-summary = "Rides on a campus shuttle or local public transport."
-who = "Students."
-source = "https://www.ccc.edu/services/Get-Your-U-Pass/"
-checked = 2026-12-30
-found_by = "script"
-
-[[offers]]
-name = "Microsoft 365"
-category = "software"
-summary = "Microsoft Office apps such as Word, Excel and PowerPoint."
-who = "Students."
-source = "https://www.ccc.edu/services/get-a-copy-of-microsoft-office/"
 checked = 2026-12-30
 found_by = "script"

@@ -21,7 +21,7 @@ Details for each one are under its field below.
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.westernsydney.edu.au/badanami/tutoring)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring for Success (Indigenous students)](https://www.westernsydney.edu.au/badanami/tutoring)**: Free individual or group tutoring for eligible Indigenous students, plus extra exam-preparation hours. Up to 1 hour a week per subject, maximum 4 hours a week; eligibility and approval required. Apply through the online TFS application form. *For: Eligible Indigenous students at Western Sydney University or The College.* Checked 2026-12-30 ✅ 🤖
 
 ## Getting around · 1
 

@@ -11,9 +11,9 @@
 
 Details for each one are under its field below.
 
-## Design, art, film and media · 1
+## Science, maths and data · 1
 
-- **[Camera and equipment loans](https://www.butte.edu/student-resources/support-programs/veterans-services/)**: Borrow equipment such as cameras, projectors or calculators. *For: Students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
+- **[Veterans laptop and calculator loans](https://www.butte.edu/student-resources/support-programs/veterans-services/)**: Borrow laptops and calculators through Veterans Services. First come, first served each semester. *For: Military-connected students served by Veterans Services.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
 
 ## Business, economics and marketing · 1
 
@@ -29,7 +29,7 @@ Details for each one are under its field below.
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://www.butte.edu/student-resources/academic-resources/online-learning/)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://www.butte.edu/student-resources/academic-resources/online-learning/)**: Laptops provided by the school. Limited number of laptops. Email bclibcirc@butte.edu or call 530-879-4017 to ask about availability. *For: Students.* Checked 2026-12-30 ❔ 🤖
 
 ## Help with classes · 1
 
@@ -41,4 +41,4 @@ Details for each one are under its field below.
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.butte.edu/student-resources/health-and-wellness/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.butte.edu/student-resources/health-and-wellness/)**: Talk with a counsellor through the school. Short-term counseling, about 3–5 sessions per semester. Visit the Student Health Center on a drop-in or appointment basis. *For: Students.* Checked 2026-12-30 ✅ 🤖

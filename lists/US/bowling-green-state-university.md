@@ -13,11 +13,11 @@ Details for each one are under its field below.
 
 ## Papers, notes and storage · 1
 
-- **[Microsoft 365](https://www.bgsu.edu/its/support/software)**: Microsoft Office apps such as Word, Excel and PowerPoint. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Microsoft 365](https://www.bgsu.edu/its/support/software)**: Microsoft Office apps such as Word, Excel and PowerPoint. Up to five devices. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://www.bgsu.edu/its/students/laptop-loan/sllp-agreement)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://www.bgsu.edu/its/students/laptop-loan/sllp-agreement)**: Laptops provided by the school. Return at end of the academic year ($50 a day late); you pay for damage or loss; may not leave the US. Sign the Student Laptop Loan Agreement with ITS. *For: Students enrolled in at least one BGSU course.* Checked 2026-12-30 ❔ 🤖
 
 ## Food · 1
 

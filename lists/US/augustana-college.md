@@ -17,7 +17,7 @@ Details for each one are under its field below.
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.augustana.edu/arc/tutoring)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.augustana.edu/arc/tutoring)**: Tutoring outside class to help with your courses. Book an individual appointment in Starfish, or come to the scheduled drop-in tutoring. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 2
 

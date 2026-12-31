@@ -7,6 +7,7 @@ name = "Counselling"
 category = "health"
 summary = "Talk with a counsellor through the school."
 who = "Students."
+how = "Email counseling@highland.edu from your student account, call/text 608-352-3195, or walk in (H-116B)"
 source = "https://highland.edu/additional-services/counseling/"
 checked = 2026-12-30
 found_by = "script"
@@ -16,15 +17,7 @@ name = "Microsoft 365"
 category = "software"
 summary = "Microsoft Office apps such as Word, Excel and PowerPoint."
 who = "Students and staff."
+how = "Log in at Microsoft 365 with your highland.edu email; use \"Install and more\" to install"
 source = "https://highland.edu/online-student-services/office-365-help/"
-checked = 2026-12-30
-found_by = "script"
-
-[[offers]]
-name = "Laptops for students"
-category = "hardware"
-summary = "Laptops provided by the school."
-who = "Students."
-source = "https://highland.edu/archived-content/highland-loans-students-laptops-through-foundation-donation/"
 checked = 2026-12-30
 found_by = "script"

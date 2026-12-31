@@ -13,7 +13,7 @@ Details for each one are under its field below.
 
 ## Design, art, film and media · 1
 
-- **[Camera and equipment loans](https://www.cascadia.edu/student-resources/academic-support/learning-center/default.aspx)**: Borrow equipment such as cameras, projectors or calculators. *For: Students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ✅ 🤖
+- **[Camera and equipment loans](https://www.cascadia.edu/student-resources/academic-support/learning-center/default.aspx)**: Borrow video cameras, still cameras, webcams or laptops from the college. Media equipment has short loan periods and limited supply; no unpaid equipment fees. *For: Students enrolled in the current or upcoming quarter.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ✅ 🤖
 
 ## Papers, notes and storage · 1
 
@@ -21,16 +21,16 @@ Details for each one are under its field below.
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://www.cascadia.edu/student-resources/computing-services/default.aspx)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://www.cascadia.edu/student-resources/computing-services/default.aspx)**: Laptops provided by the school. One quarter, while supplies last; usually extendable while enrolled; no unpaid equipment fees. Log in with your Kodiak Account and select 'Quarterly Laptop Checkout'. *For: Students enrolled in the current or upcoming quarter.* Checked 2026-12-30 ❔ 🤖
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.cascadia.edu/student-resources/academic-support/learning-center/default.aspx)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.cascadia.edu/student-resources/academic-support/learning-center/default.aspx)**: Tutoring outside class to help with your courses. First-come, first-served with a waitlist; no tutoring by phone or email. Visit the Bock Learning Center (CC2-060) or use Western eTutoring online. *For: All currently enrolled Cascadia students.* Checked 2026-12-30 ✅ 🤖
 
 ## Food · 1
 
-- **[Kodiak Cave food pantry](https://www.cascadia.edu/student-resources/health-and-wellness-support/kodiak_cave.aspx)**: Campus food pantry where enrolled students can get food at no cost, paid for by tuition and fees. Not open to faculty, staff, or friends and family who are not enrolled. Show a photo ID and your student ID number to verify enrollment. *For: Currently enrolled Cascadia students.* Checked 2026-12-31 ✅ 🤖
+- **[Kodiak Cave food pantry](https://www.cascadia.edu/student-resources/health-and-wellness-support/kodiak_cave.aspx)**: Campus food pantry where enrolled students can get food at no cost, paid for by tuition and fees. Up to four shopping trips per quarter; not for faculty, staff or non-enrolled family and friends. Show a photo ID and your student ID number to verify enrollment. *For: Currently enrolled Cascadia students.* Checked 2026-12-31 ✅ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.cascadia.edu/student-resources/academic-support/accessibility.aspx)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.cascadia.edu/student-resources/academic-support/accessibility.aspx)**: Talk with a counsellor through the school. Short-term counseling only. Visit UW1-080, call 425-352-3183 or email uwbcc@uw.edu. *For: Students registered in the current quarter.* Checked 2026-12-30 ✅ 🤖

@@ -13,7 +13,7 @@ Details for each one are under its field below.
 
 ## Writing, languages, journalism and humanities · 1
 
-- **[Mango Languages online courses via library](https://ustpaul.ca/en/jean-leon-allie-library-and-archives/)**: Online language courses in over 70 languages, free through the university library. *For: Saint Paul University library users, including students.* Also for: Books and library. Checked 2026-12-31 ✅ 🤖
+- **[Mango Languages online courses via library](https://ustpaul.ca/en/jean-leon-allie-library-and-archives/)**: Online language courses in over 70 languages, free through the university library. Create a free Mango account following the steps linked on the library page. *For: Saint Paul University library users, including students.* Also for: Books and library. Checked 2026-12-31 ✅ 🤖
 
 ## Getting around · 1
 

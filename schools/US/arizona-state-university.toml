@@ -54,18 +54,10 @@ found_by = "script"
 [[offers]]
 name = "Bus, shuttle or transit rides"
 category = "transport"
-summary = "Rides on a campus shuttle or local public transport."
+summary = "Free FLASH shuttle routes on the Tempe campus."
 who = "Students."
+how = "Board a FLASH shuttle on the Tempe campus"
+limits = "Tempe only, weekdays; bus and light rail passes are discounted, not free"
 source = "https://cfo.asu.edu/transit"
 checked = 2026-12-30
-found_by = "script"
-
-[[offers]]
-name = "Microsoft 365"
-category = "software"
-summary = "Microsoft Office apps for currently enrolled ASU students, installable on personal computers and tablets."
-who = "Currently enrolled ASU students"
-limits = "Install on up to 5 PCs or Macs and 5 tablets; license covers personally owned devices only."
-source = "https://tech.asu.edu/asu-providing-microsoft-office-365-all-students-faculty-staff"
-checked = 2026-12-31
 found_by = "script"

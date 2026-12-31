@@ -5,8 +5,10 @@ website = "https://www.dawson.edu/"
 [[offers]]
 name = "Tutoring"
 category = "learning"
-summary = "Tutoring outside class to help with your courses."
-who = "Students."
+summary = "Free individual and peer tutoring, plus free 24/7 online tutoring."
+who = "Dawson Community College students."
+how = "Request a tutor at 406-377-9413 or tjohnson@dawson.edu; online tutoring is through CCCOnline."
+limits = "In-person tutoring runs fall, spring and summer semesters."
 source = "https://www.dawson.edu/current-students/academic-resources/tutoring.html"
 checked = 2026-12-30
 found_by = "script"

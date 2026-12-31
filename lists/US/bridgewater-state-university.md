@@ -7,7 +7,7 @@
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://www.bridgew.edu/student-life/technology/itloaners)**: Laptops provided by the school. *For: Students and staff.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://www.bridgew.edu/student-life/technology/itloaners)**: Laptops provided by the school. Borrow at the IT Service Desk in Maxwell Library. *For: Students, faculty and staff.* Checked 2026-12-30 ❔ 🤖
 
 ## Getting around · 1
 

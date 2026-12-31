@@ -22,15 +22,15 @@ Details for each one are under its field below.
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://charleston.edu/parking-transportation/index.php)**: Rides on a campus shuttle or local public transport. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
+- **[Bus, shuttle or transit rides](https://charleston.edu/parking-transportation/index.php)**: Rides on a campus shuttle or local public transport. Show your valid Cougar Card when you board. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
 
 ## Food · 1
 
-- **[Food pantry](https://charleston.edu/student-life/student-support/cougar-pantry.php)**: Groceries from the school's food pantry. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Food pantry](https://charleston.edu/student-life/student-support/cougar-pantry.php)**: Groceries from the school's food pantry. Visit 26 Coming Street, Monday to Friday, 9 a.m. to 4 p.m. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://charleston.edu/counseling/index.php)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://charleston.edu/counseling/index.php)**: Talk with a counsellor through the school. Call 843.953.5640 or email counseling@cofc.edu; walk in during office hours if urgent. *For: Currently enrolled College of Charleston students.* Checked 2026-12-30 ✅ 🤖
 
 ## Everything else · 1
 

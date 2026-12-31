@@ -11,9 +11,9 @@
 
 Details for each one are under its field below.
 
-## Design, art, film and media · 1
+## Science, maths and data · 1
 
-- **[Camera and equipment loans](https://www.lee.edu/tutoring/math-lab/)**: Borrow equipment such as cameras, projectors or calculators. *For: Students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
+- **[Math Lab calculator and textbook checkout](https://www.lee.edu/tutoring/math-lab/)**: Check out calculators and textbooks at the Math Lab. Visit the Math Lab, Bonner Hall Room 113. *For: Students.* Also for: Laptops and equipment to borrow, Books and library. Checked 2026-12-30 ❔ 🤖
 
 ## Papers, notes and storage · 1
 
@@ -21,12 +21,12 @@ Details for each one are under its field below.
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://www.lee.edu/library/)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://www.lee.edu/library/)**: Laptops provided by the school. Semester loans need the eligibility form; other laptop checkouts are in-library only. Fill out the Laptop Eligibility form on the library page for a semester loan. *For: Students.* Checked 2026-12-30 ❔ 🤖
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.lee.edu/tutoring/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.lee.edu/tutoring/)**: Tutoring outside class to help with your courses. Book a session on Penji or join walk-in hours. *For: Lee College students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[TimelyCare](https://www.lee.edu/cares-team/timelycare/)**: Online counselling and health support. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[TimelyCare](https://www.lee.edu/cares-team/timelycare/)**: Online counselling and health support. Funded by student fees and college funds; minors need parent consent. Go to timelycare.com/lee or download the TimelyCare app. *For: Enrolled Lee College students, except dual credit students.* Checked 2026-12-30 ✅ 🤖

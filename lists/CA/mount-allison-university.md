@@ -11,9 +11,9 @@
 
 Details for each one are under its field below.
 
-## Design, art, film and media · 1
+## Science, maths and data · 1
 
-- **[Camera and equipment loans](https://libraryguides.mta.ca/faq)**: Borrow equipment such as cameras, projectors or calculators. *For: Students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
+- **[Calculator, headphone and other loans](https://libraryguides.mta.ca/faq)**: Borrow calculators, headphones, a chemistry kit, chargers, adapters and a portable whiteboard. Contact circ@mta.ca or 364-2568. *For: Students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
 
 ## Papers, notes and storage · 2
 
@@ -22,11 +22,11 @@ Details for each one are under its field below.
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://libraryguides.mta.ca/faq)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://libraryguides.mta.ca/faq)**: Laptops provided by the school. Contact Access Services at circ@mta.ca. *For: Students.* Checked 2026-12-30 ❔ 🤖
 
 ## Food · 1
 
-- **[Food pantry](https://mta.ca/current-students/student-life/eating-campus/mount-allison-food-pantry)**: Groceries from the school's food pantry. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Food pantry](https://mta.ca/current-students/student-life/eating-campus/mount-allison-food-pantry)**: Groceries from the school's food pantry. One visit every two weeks, with limits on items. Register with the online form, then visit Room 282, Wallace McCain Student Centre. *For: Enrolled students experiencing food insecurity.* Checked 2026-12-30 ❔ 🤖
 
 ## Health, counselling and gym · 1
 

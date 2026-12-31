@@ -5,8 +5,10 @@ website = "https://www.elms.edu/"
 [[offers]]
 name = "Tutoring"
 category = "learning"
-summary = "Tutoring outside class to help with your courses."
+summary = "Peer tutoring on a drop-in or appointment basis, plus free Brainfuse online tutoring."
 who = "Students."
+how = "Drop in or book through the Tutoring Services appointment website; Brainfuse is in Moodle."
+limits = "Brainfuse: 5 free hours a semester. Peer tutoring: keep to 5 hours a week."
 source = "https://www.elms.edu/academics/center-for-student-success/tutoring-services-for-students/"
 checked = 2026-12-30
 found_by = "script"
@@ -14,8 +16,10 @@ found_by = "script"
 [[offers]]
 name = "Laptops for students"
 category = "hardware"
-summary = "Laptops provided by the school."
+summary = "Borrow a laptop for use in the library."
 who = "Students."
+how = "Ask at the Learning Commons Service Desk."
+limits = "For use in the library only."
 source = "https://www.elms.edu/about-elms/administrative-offices/information-technology/"
 checked = 2026-12-30
 found_by = "script"

@@ -7,4 +7,4 @@
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://www.hec.ca/en/library/services/borrowing-ill)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://www.hec.ca/en/library/services/borrowing-ill)**: Laptops provided by the school. 7 days with one renewal; 24 hours and no renewal during mid-term and final exams. *For: Students.* Checked 2026-12-30 ❔ 🤖

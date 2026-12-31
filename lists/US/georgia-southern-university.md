@@ -11,9 +11,9 @@
 
 Details for each one are under its field below.
 
-## Design, art, film and media · 1
+## Science, maths and data · 1
 
-- **[Camera and equipment loans](https://www.georgiasouthern.edu/library)**: Borrow equipment such as cameras, projectors or calculators. *For: Students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
+- **[Calculator loans at East Georgia Library](https://www.georgiasouthern.edu/library)**: Calculators can be checked out at the East Georgia Library in Swainsboro. East Georgia (Swainsboro) library. Check out at the East Georgia Library. *For: Students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
 
 ## Writing, languages, journalism and humanities · 1
 
@@ -29,11 +29,11 @@ Details for each one are under its field below.
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://www.georgiasouthern.edu/library)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://www.georgiasouthern.edu/library)**: Laptops provided by the school. Page mentions laptops for the East Georgia (Swainsboro) and Armstrong libraries. Check out at the library (Armstrong or East Georgia). *For: Students.* Checked 2026-12-30 ❔ 🤖
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.georgiasouthern.edu/academics/student-success/success-center/services/tutoring)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.georgiasouthern.edu/academics/student-success/success-center/services/tutoring)**: Tutoring outside class to help with your courses. Book in Penji or walk in; Tutor.com is free online 24/7. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Getting around · 1
 
@@ -41,4 +41,4 @@ Details for each one are under its field below.
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.georgiasouthern.edu/student-life/counseling/about)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.georgiasouthern.edu/student-life/counseling/about)**: Talk with a counsellor through the school. Up to 16 sessions a year; counseling is for students 18 and older. Call 912-478-5541 or book in person (no online or email booking). *For: Students.* Checked 2026-12-30 ✅ 🤖

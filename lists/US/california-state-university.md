@@ -17,8 +17,8 @@ Details for each one are under its field below.
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://www.csueastbay.edu/parking/alt-trans/commuter-corner.html)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://www.csueastbay.edu/parking/alt-trans/commuter-corner.html)**: Laptops provided by the school. Borrow at the University Libraries in the CORE building. *For: Cal State East Bay students.* Checked 2026-12-30 ❔ 🤖
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://www.csueastbay.edu/parking/alt-trans/commuter-corner.html)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Bus, shuttle or transit rides](https://www.csueastbay.edu/parking/alt-trans/commuter-corner.html)**: Free rides on all AC Transit bus lines with the EasyPass. AC Transit only. *For: Cal State East Bay students.* Checked 2026-12-30 ✅ 🤖

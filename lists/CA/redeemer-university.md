@@ -7,4 +7,4 @@
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.redeemer.ca/academics/learning-services/tutoring/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.redeemer.ca/academics/learning-services/tutoring/)**: Tutoring outside class to help with your courses. Book on the Tutoring page of the Redeemer App. *For: Students.* Checked 2026-12-30 ✅ 🤖

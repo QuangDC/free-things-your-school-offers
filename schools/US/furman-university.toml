@@ -3,10 +3,12 @@ country = "US"
 website = "https://www.furman.edu/"
 
 [[offers]]
-name = "Coursera"
+name = "Google career certificates on Coursera"
 category = "learning"
-summary = "Online courses and career certificates."
+summary = "Google certificates on Coursera in cybersecurity, data analytics, digital marketing, IT support, project management and UX design."
 who = "Students."
+how = "Register from the Coursera page of Furman Career Services"
+limits = "Only the listed Google certificate programs."
 source = "https://www.furman.edu/career-services/career-services/coursera/"
 checked = 2026-12-30
 found_by = "script"

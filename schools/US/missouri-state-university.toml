@@ -26,16 +26,9 @@ checked = 2026-12-30
 name = "Tutoring"
 category = "learning"
 summary = "Tutoring outside class to help with your courses."
-who = "Students."
+who = "Students at the West Plains campus."
+how = "Visit the Grizzly tutoring lab in Hass-Darr Hall, call 417-255-7277, or use Chat Central."
+limits = "This offer is for Missouri State University-West Plains."
 source = "https://wp.MissouriState.edu/CurrentStudents/FAQs.htm"
-checked = 2026-12-30
-found_by = "script"
-
-[[offers]]
-name = "Bus, shuttle or transit rides"
-category = "transport"
-summary = "Rides on a campus shuttle or local public transport."
-who = "Students."
-source = "https://wp.MissouriState.edu/StudentLife/welcome-week.htm"
 checked = 2026-12-30
 found_by = "script"

@@ -21,4 +21,4 @@ Details for each one are under its field below.
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://studenthub.torrens.edu.au/Hub/Support/Counselling)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://studenthub.torrens.edu.au/Hub/Support/Counselling)**: Talk with a counsellor through the school. Up to 6 sessions with the same counsellor; the page does not state a price. Register with the counselling service by completing a CARE form. *For: Students.* Checked 2026-12-30 ✅ 🤖

@@ -13,7 +13,7 @@ Details for each one are under its field below.
 
 ## Business, economics and marketing · 1
 
-- **[LinkedIn Learning training videos](https://www.dom.edu/information-technology/software)**: Online training library of video courses from LinkedIn Learning, provided through the university's agreement with the vendor. *For: Faculty, staff and students.* Also for: Help with classes, Finding a job. Checked 2026-12-31 ✅ 🤖
+- **[LinkedIn Learning training videos](https://www.dom.edu/information-technology/software)**: Online training library of video courses from LinkedIn Learning, provided through the university's agreement with the vendor. Use the Access LinkedIn Learning link on the university software page. *For: Faculty, staff and students.* Also for: Help with classes, Finding a job. Checked 2026-12-31 ✅ 🤖
 
 ## Papers, notes and storage · 1
 
@@ -21,8 +21,8 @@ Details for each one are under its field below.
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.dom.edu/academics/academic-success-center/aspire-program)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.dom.edu/academics/academic-success-center/aspire-program)**: Individual tutoring in English, math and other subjects at the Academic Success Center. The page says it is at no extra charge for Aspire Program students. *For: Students; the page is about the Aspire Program.* Checked 2026-12-30 ✅ 🤖
 
 ## Food · 1
 
-- **[Food pantry](https://www.dom.edu/student-support/sse/support-your-health)**: Groceries from the school's food pantry. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Food pantry](https://www.dom.edu/student-support/sse/support-your-health)**: Free healthy food from the DU Feeds on-campus pantry. Visit DU Feeds in Mazzuchelli 276. *For: Students experiencing food insecurity.* Checked 2026-12-30 ✅ 🤖

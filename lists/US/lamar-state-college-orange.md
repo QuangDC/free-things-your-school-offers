@@ -17,12 +17,12 @@ Details for each one are under its field below.
 
 ## Food · 1
 
-- **[Food pantry](https://www.lsco.edu/student-life/resources-support/gator-food-pantry-clothing-closet.php)**: Groceries from the school's food pantry. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Food pantry](https://www.lsco.edu/student-life/resources-support/gator-food-pantry-clothing-closet.php)**: Groceries from the school's food pantry. Joe Ben Welch Student Center, 2nd floor, Tuesdays 11:30-2:30, or contact Student Care. *For: Currently enrolled LSCO students.* Checked 2026-12-30 ❔ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[TimelyCare](https://www.lsco.edu/student-life/resources-support/timelycare-virtual-mental-health-services.php)**: Online counselling and health support. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[TimelyCare](https://www.lsco.edu/student-life/resources-support/timelycare-virtual-mental-health-services.php)**: Online counselling and health support. Scheduled counselling is limited to 9 visits per year; no high school dual credit students. Go to timelycare.com/LSCO or download the TimelyCare app. *For: Enrolled LSCO students, except high school dual credit students.* Checked 2026-12-30 ✅ 🤖
 
 ## Finding a job · 1
 
-- **[Career closet](https://www.lsco.edu/student-life/resources-support/gator-food-pantry-clothing-closet.php)**: Professional clothes for interviews and career events. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Career closet](https://www.lsco.edu/student-life/resources-support/gator-food-pantry-clothing-closet.php)**: Professional clothes for interviews and career events. Joe Ben Welch Student Center, 2nd floor, Tuesdays 11:30-2:30, or contact Student Care. *For: LSCO students.* Checked 2026-12-30 ✅ 🤖

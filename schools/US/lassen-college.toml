@@ -5,8 +5,10 @@ website = "https://www.lassencollege.edu/"
 [[offers]]
 name = "Bus, shuttle or transit rides"
 category = "transport"
-summary = "Rides on a campus shuttle or local public transport."
-who = "Students."
+summary = "Free bus pass for Lassen Rural Bus."
+who = "Every Lassen Community College student."
+how = "Visit the Student Resource Center."
+limits = "Lassen Rural Bus only."
 source = "https://www.lassencollege.edu/student-services/financial-aid/student-resources-and-basic-needs/"
 checked = 2026-12-30
 found_by = "script"
@@ -14,8 +16,9 @@ found_by = "script"
 [[offers]]
 name = "Tutoring"
 category = "learning"
-summary = "Tutoring outside class to help with your courses."
+summary = "Free peer tutoring, at least two hours per subject."
 who = "Students."
+how = "Sign up through the Tutoring section of the Current Students page, or call Base Camp."
 source = "https://www.lassencollege.edu/current-students/"
 checked = 2026-12-30
 found_by = "script"

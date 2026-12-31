@@ -17,8 +17,8 @@ Details for each one are under its field below.
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://koc.alaska.edu/student-support/technology-support/equipment-loan.cshtml)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://koc.alaska.edu/student-support/technology-support/equipment-loan.cshtml)**: Laptops provided by the school. Limited number; case by case, first come, first served, subject to approval. Visit the Kodiak College library to check one out. *For: Students.* Checked 2026-12-30 ❔ 🤖
 
 ## Help with classes · 1
 
-- **[Tutoring](https://koc.alaska.edu/academic-resources/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://koc.alaska.edu/academic-resources/)**: Tutoring outside class to help with your courses. Visit The Learning Center page; meet a tutor on campus or virtually. *For: Kodiak College students.* Checked 2026-12-30 ✅ 🤖

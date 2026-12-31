@@ -23,16 +23,6 @@ source = "https://www.viceprovoststudents.utoronto.ca/faq/where-can-i-access-dow
 checked = 2026-12-30
 
 [[offers]]
-name = "Downtown Legal Services"
-category = "other"
-summary = "Legal clinic where supervised law students help with cases, including academic offences and appeals."
-who = "Full-time U of T students living in Toronto who have not opted out of the levy, and low-income Toronto residents."
-how = "Contact the clinic, run by the Jackman Faculty of Law."
-limits = "Eight areas of law; students pay for it through a levy."
-source = "https://jackmanlaw.utoronto.ca/dls/about-us"
-checked = 2026-12-30
-
-[[offers]]
 name = "U of T Free Store"
 category = "other"
 summary = "A campus reuse shop where you can take clothes, shoes, furniture, books and office supplies without paying."
@@ -73,10 +63,12 @@ source = "https://www.utsu.ca/"
 checked = 2026-12-30
 
 [[offers]]
-name = "Bus, shuttle or transit rides"
+name = "Free UTM shuttle for UTM students"
 category = "transport"
-summary = "Rides on a campus shuttle or local public transport."
-who = "Students."
+summary = "Shuttle between U of T Mississauga, St. George and Sheridan."
+who = "Students whose home college is U of T Mississauga."
+how = "Show your TCard each time you board."
+limits = "Other students pay $7 a ride; no service December 24 to January 5."
 source = "https://www.utm.utoronto.ca/shuttle/"
 checked = 2026-12-30
 found_by = "script"
@@ -94,7 +86,7 @@ found_by = "script"
 name = "Counselling"
 category = "health"
 summary = "Talk with a counsellor through the school."
-who = "Students."
+who = "U of T Scarborough (UTSC) students."
 source = "https://www.utsc.utoronto.ca/hwc/"
 checked = 2026-12-30
 found_by = "script"

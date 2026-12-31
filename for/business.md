@@ -3,13 +3,13 @@
 
 **Good for:** Following markets and companies, learning job skills. For Excel and PowerPoint, see Papers, notes and storage.
 
-270 offers · 245 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+267 offers · 242 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
 - [JMP Student Edition](https://www.jmp.com/en/academic/jmp-student-edition): Menu-driven statistics and data visualization software for Windows and macOS.
 
-## United States · 180 schools
+## United States · 177 schools
 
 - **Adelphi University**: [Wall Street Journal](https://www.adelphi.edu/library-services/) 🤖, [LinkedIn Learning video courses](https://www.adelphi.edu/it-services/linkedin-learning/) 🤖
 - **Angelo State University**: [Coursera](https://www.angelo.edu/academics/coursera.php) 🤖
@@ -45,7 +45,6 @@
 - **CUNY Brooklyn College**: [LinkedIn Learning](https://students.brooklyn.edu/article-categories/linkedin-learning/) 🤖
 - **CUNY College of Staten Island**: [LinkedIn Learning](https://www.csi.cuny.edu/online-resources/linkedin-learning/linkedin-learning-faqs) 🤖
 - **CUNY York College**: [LinkedIn Learning](https://www.york.cuny.edu/ctlet/teaching-and-learning-tools/linkedin-learning) 🤖
-- **Dallas College**: [Microsoft and LinkedIn Learning courses](https://www.dallascollege.edu/online-learning/career-training/) 🤖
 - **Delgado Community College**: [LinkedIn Learning](https://www.dcc.edu/linkedin-learning/default.aspx) 🤖
 - **DePaul University**: [LinkedIn Learning](https://offices.depaul.edu/information-services/getting-started/Pages/free-software-current-students.aspx) 🤖
 - **DePauw University**: [LinkedIn Learning](https://kb.depauw.edu/?page_id=14713) 🤖
@@ -57,7 +56,7 @@
 - **Florida State University**: [LinkedIn Learning](https://its.fsu.edu/node/12716) 🤖, [JMP Pro](https://its.fsu.edu/services/it-professional-services/myfsuvlab) 🤖
 - **Fox Valley Technical College**: [LinkedIn Learning](https://library.fvtc.edu/DatabaseHelp/LIL) 🤖
 - **Franklin Pierce University**: [LinkedIn Learning course access](https://franklinpierce.edu/academics/colleges-centers/ctl/LinkedInLearning%20at%20FPU.html) 🤖
-- **Furman University**: [Coursera](https://www.furman.edu/career-services/career-services/coursera/) 🤖
+- **Furman University**: [Google career certificates on Coursera](https://www.furman.edu/career-services/career-services/coursera/) 🤖
 - **Georgetown University**: [LinkedIn Learning](https://library.georgetown.edu/linkedin-learning) 🤖
 - **Georgia College & State University**: [LinkedIn Learning](https://www.gcsu.edu/technology/student-technology-resources) 🤖
 - **Georgia Gwinnett College**: [LinkedIn Learning](https://itservices.ggc.edu/software-and-online-services/linkedin-learning/) 🤖
@@ -67,7 +66,6 @@
 - **Grinnell College**: [LinkedIn Learning](https://www.grinnell.edu/about/leadership/offices-services/its/access-linkedin-learning) 🤖
 - **Gustavus Adolphus College**: [Coursera guided projects](https://career.gustavus.edu/experiences/coursera-guided-projects/) 🤖
 - **Harvard University**: [Four major newspaper subscriptions](https://guides.library.harvard.edu/uraf/relax)
-- **Hawaii Pacific University**: [Coursera](https://www.hpu.edu/career-development-center/coursera.html) 🤖
 - **Heartland Community College**: [LinkedIn Learning](https://www.heartland.edu/success/) 🤖
 - **Hope College**: [Wall Street Journal](https://hope.edu/library/services/information-literacy/online-tutorials.html) 🤖
 - **Howard University**: [Coursera premium access for Howard students](https://provost.howard.edu/oai/coursera-hu) 🤖
@@ -75,7 +73,7 @@
 - **Indian Hills Community College**: [LinkedIn Learning](https://indianhills.edu/online/linkedinlearning.php) 🤖
 - **Indiana University Indianapolis**: [LinkedIn Learning](https://luddy.indianapolis.iu.edu/student-portal/career-services/career-prep/linkedin-learning.html) 🤖
 - **Ithaca College**: [LinkedIn Learning](https://help.ithaca.edu/TDClient/34/Portal/KB/Article/535/Setting-up-Your-Linkedin-Learning-Account) 🤖
-- **Jackson State Community College**: [Canva](https://jscc.edu/campus-life-services/resources/) 🤖
+- **Jackson State Community College**: [Canva Pro](https://jscc.edu/campus-life-services/resources/) 🤖
 - **Jacksonville State University**: [LinkedIn Learning](https://www.jsu.edu/it/linkedin-learning/index.html) 🤖
 - **Jamestown Community College**: [LinkedIn Learning](https://www.sunyjcc.edu/support/career-services/toolkit) 🤖
 - **Lindenwood University**: [LinkedIn Learning](https://www.lindenwood.edu/information-technology/it-applications/linkedin-learning/) 🤖
@@ -87,7 +85,6 @@
 - **Maryville University**: [LinkedIn Learning for online undergraduates](https://online.maryville.edu/?p=36191) 🤖
 - **Massachusetts College of Art and Design**: [LinkedIn Learning](https://massart.edu/academics/technology/services/) 🤖
 - **Massachusetts Institute of Technology**: [Wall Street Journal digital subscription](https://libguides.mit.edu/news/wsj)
-- **Middlebury College**: [Wall Street Journal](https://www.middlebury.edu/teaching-learning-research/ctlr-updates/rebecca-duras-19-writes-wsj-article-being-first-gen) 🤖
 - **Minnesota State University, Mankato**: [LinkedIn Learning](https://services.mnsu.edu/TDClient/30/Portal/KB/Article/1128/Getting-Started-with-Technology-for-Students-Tech-Guide)
 - **Mississippi State University**: [LinkedIn Learning](https://www.linkedinlearning.msstate.edu/) 🤖
 - **Missouri State University**: [LinkedIn Learning](https://www.missouristate.edu/Human/linkedin-learning.htm)

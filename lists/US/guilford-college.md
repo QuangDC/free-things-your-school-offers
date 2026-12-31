@@ -7,8 +7,8 @@
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://library.guilford.edu/for-borrowers)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://library.guilford.edu/for-borrowers)**: Laptops provided by the school. Overdue technology is billed at $5 per hour. Borrow at Hege Library with your Quaker Card. *For: Currently enrolled students.* Checked 2026-12-30 ❔ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.guilford.edu/StudentHealth)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.guilford.edu/StudentHealth)**: Talk with a counsellor through the school. Short-term counseling; weekdays 8:30 a.m. to 5 p.m. Call 336-316-2163 for an appointment (Hege Academic Commons, 2nd floor). *For: Students.* Checked 2026-12-30 ✅ 🤖

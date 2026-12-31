@@ -17,4 +17,4 @@ Details for each one are under its field below.
 
 ## Getting around · 1
 
-- **[Safewalk](https://su.ualberta.ca/these-are-your-resources/this-is-your-wellness/safewalk/)**: Two volunteers walk you home or across campus at night, once or on a weekly schedule. Covers campus and up to about 20 minutes from nearly any LRT station, during operating hours. Call, use the online form, or ask a patrolling team on campus. *For: Any student, staff member or community member.* Checked 2026-12-30 ✅
+- **[Safewalk](https://su.ualberta.ca/these-are-your-resources/this-is-your-wellness/safewalk/)**: Two volunteers walk you home or across campus at night, once or on a weekly schedule. Fall and winter only, not below -30C; covers campus and about 20 minutes from nearly any LRT station. Call, use the online form, or ask a patrolling team on campus. *For: Any student, staff member or community member.* Checked 2026-12-30 ✅

@@ -13,4 +13,4 @@ Details for each one are under its field below.
 
 ## Papers, notes and storage · 1
 
-- **[Microsoft 365](https://www.law.cuny.edu/it/tools-services-support/)**: Microsoft Office apps such as Word, Excel and PowerPoint. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Microsoft 365](https://www.law.cuny.edu/it/tools-services-support/)**: Online Office 365: email, web versions of Word, Excel, PowerPoint and OneNote, and 25 GB storage. Online versions of select apps; no desktop install stated for students. *For: Students.* Checked 2026-12-30 ✅ 🤖

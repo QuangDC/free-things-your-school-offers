@@ -21,4 +21,4 @@ Details for each one are under its field below.
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://warwick.ac.uk/services/library/using/laptop-loan-lockers/)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Laptops for students](https://warwick.ac.uk/services/library/using/laptop-loan-lockers/)**: Laptops provided by the school. Up to 7 days; current students only. Swipe your student ID card at the lockers in the Floor 1 Lobby of the Main Library. *For: Students.* Checked 2026-12-30 ✅ 🤖

@@ -25,4 +25,4 @@ Details for each one are under its field below.
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://sustainability.byu.edu/transportation)**: Rides on a campus shuttle or local public transport. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
+- **[Bus, shuttle or transit rides](https://sustainability.byu.edu/transportation)**: Free Ryde shuttle to off-campus housing and free UTA buses and rail. The Ryde runs only in fall and winter semesters. Ride the Ryde; use your BYU ID card as your UTA pass. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖

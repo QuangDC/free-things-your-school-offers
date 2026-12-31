@@ -11,9 +11,9 @@
 
 Details for each one are under its field below.
 
-## Design, art, film and media · 1
+## Science, maths and data · 1
 
-- **[Camera and equipment loans](https://www.msubillings.edu/asc/faq.htm)**: Borrow equipment such as cameras, projectors or calculators. *For: Students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
+- **[In-center calculator loans](https://www.msubillings.edu/asc/faq.htm)**: Borrow a calculator to use inside the Academic Support Center. Limited number; calculators may not leave the center. Ask at the Academic Support Center front desk and leave your campus ID. *For: MSU Billings students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
 
 ## Writing, languages, journalism and humanities · 1
 
@@ -21,8 +21,8 @@ Details for each one are under its field below.
 
 ## Papers, notes and storage · 1
 
-- **[Microsoft 365](https://www.msubillings.edu/it/software/office365/index.htm)**: Microsoft Office apps such as Word, Excel and PowerPoint. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
+- **[Microsoft 365](https://www.msubillings.edu/it/software/office365/index.htm)**: Microsoft Office apps such as Word, Excel and PowerPoint. Up to 5 Macs, 5 PCs and 5 mobile devices while you are a current student or employee. Log in with your MSUB email address and password. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://www.msubillings.edu/it/loanerlaptop.htm)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://www.msubillings.edu/it/loanerlaptop.htm)**: Borrow a Windows laptop for schoolwork. Up to one semester; limited supply; academic use only. Apply at least 3 days ahead; pick up at the Library Information Commons with photo ID. *For: Currently enrolled students.* Checked 2026-12-30 ❔ 🤖

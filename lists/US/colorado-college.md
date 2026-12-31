@@ -17,5 +17,5 @@ Details for each one are under its field below.
 
 ## Health, counselling and gym · 2
 
-- **[Counselling](https://www.coloradocollege.edu/offices/counseling/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
-- **[TimelyCare](https://www.coloradocollege.edu/offices/counseling/)**: Online counselling and health support. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.coloradocollege.edu/offices/counseling/)**: Talk with a counsellor through the school. First eight sessions free; psychiatric medication services cost a fee. Request an appointment or call (719) 389-6093. *For: Enrolled Colorado College students.* Checked 2026-12-30 ✅ 🤖
+- **[TimelyCare](https://www.coloradocollege.edu/offices/counseling/)**: Online counselling and health support. Open TimelyCare in Banner SSO under mental health 24/7, or call 1-833-484-6359. *For: Students.* Checked 2026-12-30 ✅ 🤖

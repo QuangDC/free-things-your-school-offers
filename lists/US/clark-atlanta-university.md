@@ -7,4 +7,4 @@
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.cau.edu/student-life/student-services/counseling-and-accessibility-services)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.cau.edu/student-life/student-services/counseling-and-accessibility-services)**: Talk with a counsellor through the school. Call 404-880-8044, Monday to Friday, 9 a.m.-5 p.m. *For: CAU students.* Checked 2026-12-30 ✅ 🤖

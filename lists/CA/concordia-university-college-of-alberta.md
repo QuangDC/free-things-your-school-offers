@@ -7,8 +7,8 @@
 
 ## Help with classes · 1
 
-- **[Tutoring](https://concordia.ab.ca/student-services/student-life-learning/learning-services/tutoring-and-registry/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://concordia.ab.ca/student-services/student-life-learning/learning-services/tutoring-and-registry/)**: Tutoring outside class to help with your courses. Up to 5 free hours per semester in Fall and Winter, subject to tutor availability; registry tutors charge. Book an appointment in Online Services. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://concordia.ab.ca/student-services/student-life-learning/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://concordia.ab.ca/student-services/student-life-learning/)**: Talk with a counsellor through the school. Book through the Counselling 'Book Now' link on the page. *For: Students.* Checked 2026-12-30 ✅ 🤖

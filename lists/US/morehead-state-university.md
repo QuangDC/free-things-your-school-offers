@@ -7,12 +7,12 @@
 
 ## Books and library · 1
 
-- **[University Press of Kentucky backlist e-books](https://www.moreheadstate.edu/academics/academic-affairs/instructional-design-online-learning/resources-software-research-tools)**: Free online reading of older University Press of Kentucky book titles, offered through the Kentucky university consortium. Only backlist titles (older books) are covered. *For: Students, faculty and staff at consortium universities, including Morehead State.* Checked 2026-12-31 ✅ 🤖
+- **[University Press of Kentucky backlist e-books](https://www.moreheadstate.edu/academics/academic-affairs/instructional-design-online-learning/resources-software-research-tools)**: Free online reading of older University Press of Kentucky book titles, offered through the Kentucky university consortium. Backlist titles only; automatic access requires a university IP address. Browse from a Morehead State network connection; no login needed. *For: Students, faculty and staff at consortium universities, including Morehead State.* Checked 2026-12-31 ✅ 🤖
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://www.moreheadstate.edu/about-msu/campus-map/transportation-services)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Bus, shuttle or transit rides](https://www.moreheadstate.edu/about-msu/campus-map/transportation-services)**: Free daytime campus shuttle for students attending class. Weekdays during the semester, 7 am-3:15 pm; no service 10:45-11:45 am. Board at a route stop, starting at the US 60 overflow lot. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Food · 1
 
-- **[Food pantry](https://www.moreheadstate.edu/student-life/wellness-safety/student-emergency-resources/)**: Groceries from the school's food pantry. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Eagle Essentials pantry](https://www.moreheadstate.edu/student-life/wellness-safety/student-emergency-resources/)**: Free pantry with food, personal care items and school supplies. *For: Students.* Checked 2026-12-30 ✅ 🤖

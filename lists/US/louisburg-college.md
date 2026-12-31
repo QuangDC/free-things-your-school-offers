@@ -17,11 +17,11 @@ Details for each one are under its field below.
 
 ## Printing · 1
 
-- **[Free printing](https://www.louisburg.edu/academics/library)**: A number of free printed pages or free printing on campus. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Free printing](https://www.louisburg.edu/academics/library)**: A number of free printed pages or free printing on campus. Free for college work. Use the printer and copier in front of the Robbins Library computer lab. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.louisburg.edu/campus-life/health-wellness/counseling-center)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.louisburg.edu/campus-life/health-wellness/counseling-center)**: Talk with a counsellor through the school. Short-term counselling; outside referrals are at your own cost. Call (919) 497-3420 or visit 104 Davis Hall. *For: All currently enrolled students.* Checked 2026-12-30 ✅ 🤖
 
 ## Everything else · 1
 

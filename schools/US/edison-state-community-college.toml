@@ -5,26 +5,20 @@ website = "https://www.edisonohio.edu/"
 [[offers]]
 name = "Tutoring"
 category = "learning"
-summary = "Tutoring outside class to help with your courses."
-who = "Students."
+summary = "Free tutoring in person or virtual, including writing review."
+who = "All Edison State students."
+how = "Visit the Tutoring Center in the library or join virtually, or call 937.778.7959."
+limits = "Subjects follow the term's tutoring schedule."
 source = "https://www.edisonohio.edu/services-support/tutoring-center"
-checked = 2026-12-30
-found_by = "script"
-
-[[offers]]
-name = "Tax return help"
-category = "other"
-summary = "Help with preparing a tax return."
-who = "Students."
-source = "https://www.edisonohio.edu/student-life/service-learning"
 checked = 2026-12-30
 found_by = "script"
 
 [[offers]]
 name = "Campus gym"
 category = "health"
-summary = "Use of the campus fitness or recreation center."
-who = "Students and staff."
+summary = "Free fitness center and weight room."
+who = "Students, staff and faculty."
+limits = "Aerobics classes cost extra (discounted)."
 source = "https://www.edisonohio.edu/student-life/student-wellness-center"
 checked = 2026-12-30
 found_by = "script"

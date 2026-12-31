@@ -7,6 +7,7 @@ name = "Tutoring"
 category = "learning"
 summary = "Tutoring outside class to help with your courses."
 who = "Students."
+how = "Visit the Library or call (806) 457-4200 ext. 787; virtual tutoring for off-campus students"
 source = "https://fpctx.edu/tutoring/"
 checked = 2026-12-30
 found_by = "script"

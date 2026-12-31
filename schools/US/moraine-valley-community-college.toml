@@ -5,8 +5,10 @@ website = "https://www.morainevalley.edu/"
 [[offers]]
 name = "Tutoring"
 category = "learning"
-summary = "Tutoring outside class to help with your courses."
-who = "Students."
+summary = "Free drop-in tutoring on campus, with online options."
+who = "Students enrolled in Moraine Valley courses."
+how = "Drop in (Palos Hills or Blue Island), or book through the Tutoring Center on MVConnect."
+limits = "First-come, first-served; one-on-one at quieter times."
 source = "https://www.morainevalley.edu/student-resources/academic-help/tutoring-center/"
 checked = 2026-12-30
 found_by = "script"
@@ -14,8 +16,9 @@ found_by = "script"
 [[offers]]
 name = "Laptops for students"
 category = "hardware"
-summary = "Laptops provided by the school."
-who = "Students and staff."
+summary = "Borrow a laptop from the college library."
+who = "Students and employees."
+how = "Check one out at the library Circulation Desk; see the laptop use policy."
 source = "https://lib.morainevalley.edu/printing/"
 checked = 2026-12-30
 found_by = "script"
@@ -23,18 +26,10 @@ found_by = "script"
 [[offers]]
 name = "Counselling"
 category = "health"
-summary = "Talk with a counsellor through the school."
-who = "Students."
+summary = "Free short-term personal, career and educational counseling."
+who = "Currently enrolled students."
+how = "Call (708) 974-5722, visit Room S202 or email counseling@morainevalley.edu from student email."
+limits = "Personal counseling: fall and spring only; goals usually over 8-10 sessions."
 source = "https://www.morainevalley.edu/student-resources/counseling/"
 checked = 2026-12-30
-found_by = "script"
-
-[[offers]]
-name = "Microsoft 365"
-category = "software"
-summary = "Microsoft Office 365 apps that Moraine Valley students can open in a web browser."
-who = "Moraine Valley students with student email"
-how = "Log in to student email and open the app menu in the top left corner."
-source = "https://searchtips.lib.morainevalley.edu/free-office-365/"
-checked = 2026-12-31
 found_by = "script"

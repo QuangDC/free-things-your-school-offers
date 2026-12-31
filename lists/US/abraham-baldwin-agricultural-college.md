@@ -17,4 +17,4 @@ Details for each one are under its field below.
 
 ## Food · 1
 
-- **[Food pantry](https://www.abac.edu/campus_life/pantry.html)**: Groceries from the school's food pantry. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Food pantry](https://www.abac.edu/campus_life/pantry.html)**: Groceries from the school's food pantry. For students in need; products depend on availability. Use the pantry access link; a staff member contacts you to set a time. *For: Students.* Checked 2026-12-30 ❔ 🤖

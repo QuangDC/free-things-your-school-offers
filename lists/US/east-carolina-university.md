@@ -7,4 +7,4 @@
 
 ## Help with classes · 1
 
-- **[Tutoring](https://pasc.ecu.edu/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://pasc.ecu.edu/)**: Free tutoring, study groups and academic coaching. Book at ecu.accudemia.net, call 252-737-3009 or email tutoring@ecu.edu. *For: ECU enrolled students.* Checked 2026-12-30 ✅ 🤖

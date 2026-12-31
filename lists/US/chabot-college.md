@@ -7,8 +7,8 @@
 
 ## Help with classes · 1
 
-- **[Study resources at Learning Connection](https://www.chabotcollege.edu/academics/learning-connection/index.php)**: Free study resources at the Learning Connection tutoring centers, which also have study computers. Current students only. Visit the Learning Connection tutoring centers (Building 600, STEM Center, WRAC Center). *For: Current Chabot College students.* Checked 2026-12-31 ✅ 🤖
+- **[Study resources at Learning Connection](https://www.chabotcollege.edu/academics/learning-connection/index.php)**: Free study resources at the Learning Connection tutoring centers, which also have study computers. Current students only; drop-in peer tutoring up to 20 minutes; centers close over winter recess. Visit the Learning Connection tutoring centers (Building 600, STEM Center, WRAC Center). *For: Current Chabot College students.* Checked 2026-12-31 ✅ 🤖
 
 ## Printing · 1
 
-- **[Free printing](https://libraryguides.chabotcollege.edu/libraryinformation/studyareas)**: A number of free printed pages or free printing on campus. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Free printing](https://libraryguides.chabotcollege.edu/libraryinformation/studyareas)**: Free printing from library computers. Limited to 20 pages; photocopies are not free. Print from a library computer, or by mobile printing at chabot.goprint.cloud. *For: Students.* Checked 2026-12-30 ✅ 🤖

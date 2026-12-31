@@ -5,8 +5,9 @@ website = "https://www.dewv.edu/"
 [[offers]]
 name = "Grammarly"
 category = "software"
-summary = "Paid version of the writing assistant."
-who = "Students."
+summary = "Grammarly writing tool to check grammar, punctuation and spelling."
+who = "All current Davis & Elkins students."
+how = "Register through the link on the library page with your D&E email address."
 source = "https://library.dewv.edu/FormattingPaper_Bibliography"
 checked = 2026-12-30
 found_by = "script"

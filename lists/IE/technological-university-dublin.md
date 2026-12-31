@@ -7,4 +7,4 @@
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://www.tudublin.ie/library/using-the-library/laptop-loans/)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://www.tudublin.ie/library/using-the-library/laptop-loans/)**: Laptops provided by the school. Up to 3 hours, inside the library only. Ask at the desk in Aungier Street Library or the Grangegorman Academic Hub. *For: Students.* Checked 2026-12-30 ❔ 🤖

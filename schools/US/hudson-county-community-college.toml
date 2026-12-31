@@ -43,12 +43,12 @@ source = "https://www.hccc.edu/student-success/personal-support/mental-health-co
 checked = 2026-12-30
 
 [[offers]]
-name = "Microsoft 365"
+name = "Microsoft 365 web apps"
 category = "software"
-summary = "Full Microsoft Office suite for home use, plus web apps."
+summary = "Word, Excel and PowerPoint online, a 50 GB email inbox and 1 TB of OneDrive storage."
 who = "All HCCC students"
-how = "Install from the Office 365 section of the ITS Guides page."
-limits = "Students may only use the web version; full version valid only while a current student"
+how = "Sign in to your HCCC Office 365 account"
+limits = "Web versions only for students; no desktop install."
 source = "https://www.hccc.edu/administration/its/office-365.html"
 checked = 2026-12-31
 found_by = "script"

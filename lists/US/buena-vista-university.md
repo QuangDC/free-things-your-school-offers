@@ -7,4 +7,4 @@
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.bvu.edu/en/online-undergraduate/the-bvu-experience/online-resources/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.bvu.edu/en/online-undergraduate/the-bvu-experience/online-resources/)**: Talk with a counsellor through the school. Up to 6 free virtual sessions. Access EFR Counseling Services. *For: BVU online undergraduate students.* Checked 2026-12-30 ✅ 🤖

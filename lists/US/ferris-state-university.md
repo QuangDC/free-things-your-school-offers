@@ -13,12 +13,12 @@ Details for each one are under its field below.
 
 ## Papers, notes and storage · 1
 
-- **[Microsoft products for KCAD students](https://www.ferris.edu/redirects/kcad/current-students/technology.html)**: Free Microsoft Office products offered by KCAD, the Ferris art and design college. *For: Current KCAD students.* Checked 2026-12-31 ✅ 🤖
+- **[Microsoft products for KCAD students](https://www.ferris.edu/redirects/kcad/current-students/technology.html)**: Free Microsoft Office products offered by KCAD, the Ferris art and design college. Sign in to the Ferris Microsoft 365 portal, click Apps, then Install Apps. *For: Current KCAD students.* Checked 2026-12-31 ✅ 🤖
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.ferris.edu/university-college/asc/index.htm)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.ferris.edu/university-college/asc/index.htm)**: Free tutoring for all Ferris students. Sign up in Navigate. *For: All Ferris students.* Checked 2026-12-30 ✅ 🤖
 
 ## Food · 1
 
-- **[Food pantry](https://www.ferris.edu/student-life/deanofstudents/bulldog-pantry.htm)**: Groceries from the school's food pantry. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Food pantry](https://www.ferris.edu/student-life/deanofstudents/bulldog-pantry.htm)**: Free food, hygiene and household items from the Bulldog Pantry. Open set hours only; items change week to week. Visit David L. Eisler Center Room 115, or the West Campus Community Center. *For: All currently enrolled students.* Checked 2026-12-30 ✅ 🤖

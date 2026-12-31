@@ -17,4 +17,4 @@ Details for each one are under its field below.
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://www.fgcu.edu/studentlife/gettingaround)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Bus, shuttle or transit rides](https://www.fgcu.edu/studentlife/gettingaround)**: Free Town Center shuttle for students, plus the Eagle Express between campus and housing. Fall and spring only; no Town Center shuttle in finals week. LeeTran buses cost a reduced fare. Board at Palmetto Hall in SoVi or the Ackert Community Center in NLV. *For: FGCU students.* Checked 2026-12-30 ✅ 🤖

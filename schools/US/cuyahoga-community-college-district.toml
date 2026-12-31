@@ -7,6 +7,8 @@ name = "Tutoring"
 category = "learning"
 summary = "Tutoring outside class to help with your courses."
 who = "Students."
+how = "Book or drop in through TutorOcean; Brainfuse for on-demand online tutoring."
+limits = "Only for classes you are currently taking."
 source = "https://www.tri-c.edu/tutoring/index.html"
 checked = 2026-12-30
 found_by = "script"
@@ -14,26 +16,21 @@ found_by = "script"
 [[offers]]
 name = "Bus, shuttle or transit rides"
 category = "transport"
-summary = "Rides on a campus shuttle or local public transport."
-who = "Students."
+summary = "Free U-Pass for unlimited RTA rides throughout Cuyahoga County during each semester."
+who = "Credit students with 1+ credit hour and payment arrangements"
+how = "Pick up the U-Pass at a Campus Enrollment Center and stick it on your Stomp Card."
+limits = "Not for non-credit students; valid only during the semester dates."
 source = "https://www.tri-c.edu/parking/rta-u-pass.html"
-checked = 2026-12-30
-found_by = "script"
-
-[[offers]]
-name = "Laptops for students"
-category = "hardware"
-summary = "Laptops provided by the school."
-who = "Students."
-source = "https://www.tri-c.edu/student-resources/student-laptop-program.html"
 checked = 2026-12-30
 found_by = "script"
 
 [[offers]]
 name = "Free printing"
 category = "printing"
-summary = "A number of free printed pages or free printing on campus."
-who = "Students."
+summary = "250 free black-and-white printed pages each semester at campus libraries."
+who = "Registered Tri-C students"
+how = "Print at the campus Learning Commons or libraries with your Stomp Card."
+limits = "250 black-and-white sides per semester, then $0.05 per page."
 source = "https://www.tri-c.edu/stomp-card/student-printing.html"
 checked = 2026-12-30
 found_by = "script"

@@ -5,18 +5,9 @@ website = "https://www.mscc.edu/"
 [[offers]]
 name = "Tutoring"
 category = "learning"
-summary = "Tutoring outside class to help with your courses."
-who = "Students."
+summary = "Free tutoring on all four campuses and online."
+who = "Motlow State students."
+how = "Visit a campus tutoring center or open NetTutor in D2L or MotlowHub."
 source = "https://www.mscc.edu/academics/programs/tutoring/index.html"
 checked = 2026-12-30
-found_by = "script"
-
-[[offers]]
-name = "Microsoft 365"
-category = "software"
-summary = "Microsoft Office installed free of charge on up to five of a student's devices."
-who = "Motlow State students"
-limits = "Up to five devices"
-source = "https://www.mscc.edu/students/great-start.html"
-checked = 2026-12-31
 found_by = "script"

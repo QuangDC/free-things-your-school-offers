@@ -7,12 +7,12 @@
 
 ## Help with classes · 1
 
-- **[Tutoring](https://flc.losrios.edu/student-resources/tutoring-and-academic-assistance)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://flc.losrios.edu/student-resources/tutoring-and-academic-assistance)**: Tutoring outside class to help with your courses. Only for subjects you are taking now; online tutoring is limited to certain courses. *For: Currently enrolled Folsom Lake College students.* Checked 2026-12-30 ✅ 🤖
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://flc.losrios.edu/student-resources/technology-resources/apps-and-software-for-students/sacramento-regional-transit-transit-connect-and-universal-transit-pass)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Transit pass and free El Dorado County bus rides](https://flc.losrios.edu/student-resources/technology-resources/apps-and-software-for-students/sacramento-regional-transit-transit-connect-and-universal-transit-pass)**: Rides on a campus shuttle or local public transport. Pass is paid through a student fee; not for dual enrollment, apprenticeship, study abroad and some other groups. *For: Students with 1+ units in spring or fall, and all summer students.* Checked 2026-12-30 ✅ 🤖
 
 ## Legal, tax and money help · 1
 
-- **[Legal help](https://flc.losrios.edu/student-resources/support-services/undocu-falcons-center/legal-services-for-undocumented-students)**: Basic legal advice or help. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Immigration legal consultations](https://flc.losrios.edu/student-resources/support-services/undocu-falcons-center/legal-services-for-undocumented-students)**: Free virtual and in-person immigration consultations through CHIRLA, including DACA renewals and naturalization. Book a CHIRLA appointment through Find Your Ally; drop-ins are also welcome. *For: Currently enrolled Los Rios students (also staff and faculty).* Checked 2026-12-30 ✅ 🤖

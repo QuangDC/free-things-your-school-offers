@@ -7,8 +7,8 @@
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.labette.edu/ssc/index.html)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.labette.edu/ssc/index.html)**: Tutoring outside class to help with your courses. Contact the Student Success Center at 620-820-1142. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Printing · 1
 
-- **[Free printing](https://www.labette.edu/studentlife/index.html)**: A number of free printed pages or free printing on campus. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Free printing](https://www.labette.edu/studentlife/index.html)**: A number of free printed pages or free printing on campus. Use the computers in the Student Life Office, Student Union first floor. *For: LCC students.* Checked 2026-12-30 ✅ 🤖

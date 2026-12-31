@@ -5,8 +5,9 @@ website = "https://www.marietta.edu/"
 [[offers]]
 name = "Tutoring"
 category = "learning"
-summary = "Tutoring outside class to help with your courses."
+summary = "Free peer tutoring, plus 24/7 online tutoring through NetTutor."
 who = "Students."
+how = "Book in the Navigate app, or open NetTutor from any Canvas course."
 source = "https://www.marietta.edu/student-support-information"
 checked = 2026-12-30
 found_by = "script"

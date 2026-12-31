@@ -15,7 +15,7 @@ Details for each one are under its field below.
 
 - **[Financial Times](https://www.bentley.edu/library/in-the-know/tags/financial-times)**: Digital access to the Financial Times. *For: Students and staff.* Also for: Writing, languages, journalism and humanities. Checked 2026-12-30 ✅ 🤖
 - **[The Economist](https://www.bentley.edu/library/in-the-know/new-online-subscription-economist)**: Digital access to The Economist. *For: Students and staff.* Also for: Writing, languages, journalism and humanities. Checked 2026-12-30 ✅ 🤖
-- **[Wall Street Journal](https://www.bentley.edu/library/in-the-know/tags/wsjcom)**: Digital access to the Wall Street Journal. *For: Students and staff.* Also for: Writing, languages, journalism and humanities. Checked 2026-12-30 ✅ 🤖
+- **[Wall Street Journal](https://www.bentley.edu/library/in-the-know/tags/wsjcom)**: Digital access to the Wall Street Journal. Accounts expire one year after you register. Register for a WSJ.com account through the Bentley library's group subscription. *For: Students and staff.* Also for: Writing, languages, journalism and humanities. Checked 2026-12-30 ✅ 🤖
 
 ## Writing, languages, journalism and humanities · 2
 
@@ -24,8 +24,8 @@ Details for each one are under its field below.
 
 ## Papers, notes and storage · 1
 
-- **[Microsoft 365](https://www.bentley.edu/offices/it/microsoft-365)**: Microsoft Office apps such as Word, Excel and PowerPoint. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Microsoft 365](https://www.bentley.edu/offices/it/microsoft-365)**: Microsoft Office apps such as Word, Excel and PowerPoint. Up to 5 installs on computers and tablets/Android devices; 1TB cloud storage. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://www.bentley.edu/offices/procurement/Shuttle)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Bus, shuttle or transit rides](https://www.bentley.edu/offices/procurement/Shuttle)**: Rides on a campus shuttle or local public transport. Show your Bentley ID when boarding. *For: Students.* Checked 2026-12-30 ✅ 🤖

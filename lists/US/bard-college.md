@@ -17,4 +17,4 @@ Details for each one are under its field below.
 
 ## Health, counselling and gym · 1
 
-- **[Campus gym](https://www.bard.edu/bardabroad/berlin/student-life/)**: Use of the campus fitness or recreation center. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[SPOK Fitness Center (Bard College Berlin)](https://www.bard.edu/bardabroad/berlin/student-life/)**: Free use of the SPOK Fitness Center near the Berlin campus. Only for the Berlin campus. *For: Students at Bard College Berlin, including Bard Abroad Berlin.* Checked 2026-12-30 ✅ 🤖

@@ -7,8 +7,8 @@
 
 ## Health, counselling and gym · 1
 
-- **[Counseling Services](https://www.atu.edu/hwc/counselingservices/services.php)**: Professional counseling for enrolled students, run by the Health and Wellness Center. *For: Enrolled ATU students.* Checked 2026-12-31 ✅ 🤖
+- **[Counseling Services](https://www.atu.edu/hwc/counselingservices/services.php)**: Professional counseling for enrolled students, run by the Health and Wellness Center. Short-term counseling; longer-term needs are referred off campus. Walk in at Doc Bryan 119 or call 479-968-0329. *For: Enrolled ATU students.* Checked 2026-12-31 ✅ 🤖
 
 ## Finding a job · 1
 
-- **[Career closet](https://www.atu.edu/career/careercloset.php)**: Professional clothes for interviews and career events. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Career closet](https://www.atu.edu/career/careercloset.php)**: Professional clothes for interviews and career events. Walk in at Energy Center Room 139 (Tue, Thu, Fri) or schedule an appointment. *For: Students.* Checked 2026-12-30 ✅ 🤖

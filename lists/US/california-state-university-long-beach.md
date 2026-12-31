@@ -21,7 +21,7 @@ Details for each one are under its field below.
 
 ## Science, maths and data · 1
 
-- **[Qualtrics](https://www.csulb.edu/academic-technology-services/campus-software/qualtrics-surveys)**: Web-based survey tool for research, evaluations and data collection. 10 active surveys, 300 responses per survey, 1,000 responses in total, 50 outgoing emails a week, 100 questions per survey. Log in with your CSULB ID number on the Qualtrics account page. *For: Students (campus license agreement).* Also for: Business, economics and marketing. Checked 2026-12-31 ❔ 🤖
+- **[Qualtrics](https://www.csulb.edu/academic-technology-services/campus-software/qualtrics-surveys)**: Web-based survey tool for research, evaluations and data collection. 10 active surveys (20 total), 300 responses each, 1,000 in all, 100 questions per survey, 50 emails a week (300 in total). Log in with your CSULB ID number on the Qualtrics account page. *For: Students (campus license agreement).* Also for: Business, economics and marketing. Checked 2026-12-31 ❔ 🤖
 
 ## Business, economics and marketing · 1
 
@@ -37,4 +37,4 @@ Details for each one are under its field below.
 
 ## Everything else · 1
 
-- **[Dedoose](https://www.csulb.edu/information-technology/technology-deployment-services/campus-software)**: Cloud tool to code and analyze qualitative research data such as interviews, audio and video. Open Campus Software on CSULB SSO, add Dedoose to your cart and complete the no-cost checkout. *For: Students (listed as available to students).* Checked 2026-12-31 ❔ 🤖
+- **[Dedoose](https://www.csulb.edu/information-technology/technology-deployment-services/campus-software)**: Cloud tool to code and analyze qualitative research data such as interviews, audio and video. Open Campus Software on the CSULB single sign-on. *For: Students (listed as available to students).* Checked 2026-12-31 ❔ 🤖

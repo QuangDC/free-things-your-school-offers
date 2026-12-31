@@ -13,7 +13,7 @@ Details for each one are under its field below.
 
 ## Design, art, film and media · 1
 
-- **[Camera and equipment loans](https://www.ccri.edu/art/artequipment.html)**: Borrow equipment such as cameras, projectors or calculators. *For: Students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
+- **[Art department camera and laptop loans](https://www.ccri.edu/art/artequipment.html)**: Borrow cameras, tripods, laptops and other equipment for art courses. Art courses only; limited, first-come, first-served. Sign the Loaner Agreement, then submit a request; cameras are handed out by the instructor. *For: Students in current-semester photography, digital art or design courses.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
 
 ## Papers, notes and storage · 1
 
@@ -25,8 +25,8 @@ Details for each one are under its field below.
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.ccri.edu/tutoring/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.ccri.edu/tutoring/)**: Tutoring outside class to help with your courses. Visit a Tutoring Center or schedule an appointment; Brainfuse is under Tools in Blackboard. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.ccri.edu/doss/deanstudents/counseling/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.ccri.edu/doss/deanstudents/counseling/)**: Talk with a counsellor through the school. Use the student counseling referral form or call Warwick 401.825.2021; TELUS Health 866-743-7732. *For: Students.* Checked 2026-12-30 ✅ 🤖

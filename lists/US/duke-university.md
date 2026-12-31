@@ -17,7 +17,7 @@ Details for each one are under its field below.
 
 ## Engineering and architecture · 1
 
-- **[Innovation Co-Lab 3D printing](https://oit.duke.edu/service/3d-printing/)**: Use the Co-Lab studios' 3D printers for class or personal projects. The Lilly studio is under construction until fall 2027; studios are closed until January 6. Use a Co-Lab Studio, such as the Technology Engagement Center or Rubenstein Arts Center. *For: All members of the Duke community.* Also for: Laptops and equipment to borrow, Printing. Checked 2026-12-30 ✅
+- **[Innovation Co-Lab 3D printing](https://oit.duke.edu/service/3d-printing/)**: Use the Co-Lab studios' 3D printers for class or personal projects. Use a Co-Lab Studio, such as the Technology Engagement Center or Rubenstein Arts Center. *For: All members of the Duke community.* Also for: Laptops and equipment to borrow, Printing. Checked 2026-12-30 ✅
 
 ## Business, economics and marketing · 1
 
@@ -25,4 +25,4 @@ Details for each one are under its field below.
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://parking.duke.edu/buses-vans/)**: Rides on a campus shuttle or local public transport. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
+- **[Bus, shuttle or transit rides](https://parking.duke.edu/buses-vans/)**: Free GoPass rides on GoDurham, GoTriangle and GoRaleigh, plus free night vans. Duke Vans run 6:30pm-2am, Monday to Saturday, in fall and spring semesters. Apply for a GoPass code and enter it in the Umo app. *For: All students; eligible faculty and staff.* Checked 2026-12-30 ✅ 🤖

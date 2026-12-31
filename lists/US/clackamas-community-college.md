@@ -7,16 +7,16 @@
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.clackamas.edu/academics/academic-support/tutoring-services)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.clackamas.edu/academics/academic-support/tutoring-services)**: Tutoring outside class to help with your courses. Brainfuse: up to 7 hours per term; hours and subjects vary by schedule. Book in WCOnline or drop in at the Dye Learning Center; use Brainfuse through Moodle. *For: Current CCC students.* Checked 2026-12-30 ✅ 🤖
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://www.clackamas.edu/student-life/campuses-buildings-hours/transportation)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Free shuttles and need-based TriMet fare](https://www.clackamas.edu/student-life/campuses-buildings-hours/transportation)**: Free county shuttles to campus; free TriMet Hop cards for students with financial need (Fare Relief). Regular TriMet and SCTD rides cost money; Fare Relief needs current credit enrolment and financial need. Ride ClackCo shuttles without a ticket; apply to Fare Relief for TriMet cards. *For: Students; TriMet fare only for those with financial need.* Checked 2026-12-30 ✅ 🤖
 
 ## Food · 1
 
-- **[Food pantry](https://www.clackamas.edu/student-resources?ResourceTypeId=c601094a-549d-6919-b64d-ff3d00ccf538&Page=1&PageSize=25)**: Groceries from the school's food pantry. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Food pantry](https://www.clackamas.edu/student-resources?ResourceTypeId=c601094a-549d-6919-b64d-ff3d00ccf538&Page=1&PageSize=25)**: Free take-home food and hygiene products from pantries on all three campuses. Visit the Free Food Pantry on any of the three campuses. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.clackamas.edu/student-life/student-services/counseling)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.clackamas.edu/student-life/student-services/counseling)**: Talk with a counsellor through the school. Short-term counseling; some concerns are referred elsewhere. Email, call 503-594-3176 or visit Wacheno Welcome Center room 200, or use the Counseling Request Form. *For: CCC students.* Checked 2026-12-30 ✅ 🤖

@@ -7,6 +7,7 @@ name = "Tutoring"
 category = "learning"
 summary = "Tutoring outside class to help with your courses."
 who = "Students."
+how = "See the peer tutor schedule at the ACES Center (T105), or use Brainfuse 24/7 through Moodle"
 source = "https://www.gogebic.edu/studentlife/studentsupport/aces.html"
 checked = 2026-12-30
 found_by = "script"

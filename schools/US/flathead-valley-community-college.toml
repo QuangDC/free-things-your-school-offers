@@ -5,8 +5,9 @@ website = "https://www.fvcc.edu/"
 [[offers]]
 name = "Laptops for students"
 category = "hardware"
-summary = "Laptops provided by the school."
+summary = "Request a laptop at the library circulation desk, for example for the recording studio."
 who = "Students."
+how = "Ask at the circulation desk."
 source = "https://www.fvcc.edu/student-services/library"
 checked = 2026-12-30
 found_by = "script"
@@ -14,8 +15,9 @@ found_by = "script"
 [[offers]]
 name = "Counselling"
 category = "health"
-summary = "Talk with a counsellor through the school."
-who = "Students."
+summary = "Free, confidential in-person mental health counseling."
+who = "Students enrolled in credit courses."
+how = "Email counseling@fvcc.edu; offices are in the Student Center."
 source = "https://www.fvcc.edu/student-services/mental-health-support"
 checked = 2026-12-30
 found_by = "script"

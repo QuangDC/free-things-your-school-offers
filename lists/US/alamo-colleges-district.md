@@ -34,4 +34,4 @@ Details for each one are under its field below.
 ## Health, counselling and gym · 2
 
 - **[Counselling](https://www.alamo.edu/nvc/experience-nvc/current-students/counseling-services/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
-- **[TimelyCare](http://www.alamo.edu/experience-the-alamo-colleges/current-students/student-opportunities/advocacy-centers/mental-health-resources/)**: Online counselling and health support. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[TimelyCare](http://www.alamo.edu/experience-the-alamo-colleges/current-students/student-opportunities/advocacy-centers/mental-health-resources/)**: Online counselling and health support. Download the TimelyCare app and register with your student email. *For: Students.* Checked 2026-12-30 ✅ 🤖

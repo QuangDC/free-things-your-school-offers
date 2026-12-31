@@ -3,7 +3,7 @@
 
 **Good for:** Drawing and testing parts and buildings, making prototypes.
 
-255 offers · 178 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+251 offers · 175 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -17,7 +17,7 @@
 - [Shapr3D education licence](https://www.shapr3d.com/education): 3D modelling on iPad, Mac and Windows.
 - [PTC Creo for students](https://www.ptc.com/en/education/free-software): CAD software for designing parts and machines.
 
-## United States · 91 schools
+## United States · 90 schools
 
 - **Arizona State University**: [Library Makerspace](https://heysunny.asu.edu/blog/free-tuition)
 - **Boston College**: [ArcGIS](https://www.bc.edu/content/bc-web/offices/its/services/research-services/software.html) 🤖, [MATLAB](https://www.bc.edu/content/bc-web/offices/its/services/research-services/software.html) 🤖
@@ -28,9 +28,9 @@
 - **Claremont Graduate University**: [MATLAB](https://my.cgu.edu/it/academic-support/software-applications/) 🤖
 - **Clarkson University**: [AutoCAD](https://bookstack.clarkson.edu/books/general-knowledge-base/page/software-for-home-use) 🤖, [ArcGIS](https://bookstack.clarkson.edu/books/general-knowledge-base/page/software-for-home-use) 🤖, [MATLAB](https://bookstack.clarkson.edu/books/general-knowledge-base/page/software-for-home-use) 🤖
 - **Clemson University**: [Adobe Studio and Makerspace](https://libraries.clemson.edu/creative-spaces/adobe-digital-studio/)
+- **Cold Spring Harbor Laboratory**: [Library 3D printer](https://www.cshl.edu/cshl-library/services/3d-printing/) 🤖
 - **Colgate University**: [MATLAB](https://www.colgate.edu/about/campus-services-and-resources/software) 🤖
 - **College of San Mateo**: [Makerspace and 3D printing](https://library.collegeofsanmateo.edu/makerspace/3dprinting) 🤖
-- **Columbia College Chicago**: [Autodesk](https://students.colum.edu/information-technology/laptop-tiers/index.html) 🤖
 - **Cornell University**: [ArcGIS](https://library.weill.cornell.edu/research-support/library-scientific-software-hub) 🤖
 - **CUNY Kingsborough Community College**: [MATLAB](https://www.kbcc.cuny.edu/its/services.html) 🤖
 - **Duke University**: [Innovation Co-Lab 3D printing](https://oit.duke.edu/service/3d-printing/)
@@ -39,7 +39,6 @@
 - **Georgia Institute of Technology**: [Invention Studio makerspace](https://inventionstudio.gatech.edu/)
 - **Howard University**: [Free software bundle](https://technology.howard.edu/articles/unlock-your-free-tech-tools-today)
 - **Humboldt State University**: [Autodesk software](https://hsu-forms.humboldt.edu/software/) 🤖
-- **Huntington University**: [Autodesk free student license](https://www.huntington.edu/information-and-technology-services/software-discounts) 🤖
 - **James Madison University**: [MATLAB](https://help.jmu.edu/TDClient/277/Portal/Requests/ServiceOffering/20/General-Software-Assistance) 🤖
 - **Jefferson Community and Technical College**: [Autodesk Products](https://jefferson.kctcs.edu/current-students/academic-resources/student-downloads.aspx) 🤖
 - **Kansas State University**: [Autodesk products (AutoCAD, 3ds Max)](https://www.k-state.edu/it/resources/access-software/applications/) 🤖
@@ -182,7 +181,7 @@
 - **Aalto University**: [MATLAB](https://www.aalto.fi/en/services/free-software-for-home-computers) 🤖
 - **South Eastern Finland University of Applied Sciences**: [Autodesk software](https://www.xamk.fi/koulutus/opiskelijalle/uusi-opiskelija/oman-tietokoneen-laitesuositus/) 🤖
 
-## Germany · 14 schools
+## Germany · 13 schools
 
 - **Duale Hochschule Baden-Württemberg Heidenheim**: [MATLAB](https://www.heidenheim.dhbw.de/service-einrichtungen/it-service-center) 🤖
 - **Duale Hochschule Baden-Württemberg Villingen-Schwenningen**: [MATLAB](https://www.dhbw-vs.de/en/about-us/central-departments/it-service-center/software-24610139.html) 🤖
@@ -194,7 +193,6 @@
 - **Hochschule Wismar**: [MATLAB](https://www.hs-wismar.de/hochschule/einrichtungen/itsmz/it-info/) 🤖
 - **Hochschule Zittau/Görlitz (FH)**: [MATLAB](https://hrz.hszg.de/hard-software/software-fuer-studierende) 🤖
 - **RPTU Kaiserslautern-Landau**: [MATLAB](https://rz.rptu.de/dienstleistungen/software-lizenzen/matlab) 🤖
-- **Technical University of Munich**: [Campus-licensed software (Microsoft, MATLAB, anti-virus)](https://www.tum.de/en/news-and-events/all-news/press-releases/details/34279) 🤖
 - **Technische Hochschule Ulm**: [LabVIEW](https://www.thu.de/en/studies/at-university/it-services) 🤖, [MATLAB](https://www.thu.de/en/studies/at-university/it-services) 🤖, [Simulink](https://www.thu.de/en/studies/at-university/it-services) 🤖
 - **Universität Rostock**: [MATLAB](https://www.itmz.uni-rostock.de/anwendungen/software/rahmenvertraege/matlab-/-simulink/) 🤖
 - **Universität Stuttgart**: [ArcGIS Pro](https://www.tik.uni-stuttgart.de/dienste-a-z/software-und-lizenzen-fuer-studierende/) 🤖, [SolidWorks](https://www.tik.uni-stuttgart.de/dienste-a-z/software-und-lizenzen-fuer-studierende/) 🤖, [Creo](https://www.tik.uni-stuttgart.de/en/services-a-z/software-for-students/) 🤖, [MATLAB](https://www.tik.uni-stuttgart.de/en/services-a-z/software-for-students/) 🤖, [Simulink](https://www.tik.uni-stuttgart.de/en/services-a-z/software-for-students/) 🤖
@@ -206,7 +204,7 @@
 ## Ireland · 3 schools
 
 - **University College Cork**: [Library 3D printing](https://libguides.ucc.ie/3D-printing)
-- **University of Galway**: [Makerspace and 3D printing](https://library.universityofgalway.ie/studying/makerspace/) 🤖, [Autodesk student software](https://www.universityofgalway.ie/information-solutions-services/services-for-students/software/) 🤖
+- **University of Galway**: [Makerspace and 3D printing](https://library.universityofgalway.ie/studying/makerspace/) 🤖
 - **University of Limerick**: [MATLAB](https://www.ul.ie/itd/student-it-services/software-for-students) 🤖
 
 ## Israel · 1 school
@@ -226,10 +224,6 @@
 - **Saga University**: [MATLAB](https://www.cc.saga-u.ac.jp/software-download) 🤖
 - **The University of Tokyo**: [MATLAB campus-wide licence](https://utelecon.adm.u-tokyo.ac.jp/en/matlab/)
 - **Yokohama National University**: [AutoCAD](https://itsc.ynu.ac.jp/class/software_list.html) 🤖
-
-## Mexico · 1 school
-
-- **National Autonomous University of Mexico**: [MATLAB for the UNAM community](https://www.tic.unam.mx/2019/08/26/matlab-disponible-para-comunidad-unam/)
 
 ## Netherlands · 2 schools
 

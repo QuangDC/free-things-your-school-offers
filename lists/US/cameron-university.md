@@ -21,8 +21,8 @@ Details for each one are under its field below.
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.cameron.edu/tutoring)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.cameron.edu/tutoring)**: Tutoring outside class to help with your courses. Appointments are about an hour; tutor.com is free for 10 hours a semester. Make an appointment with the Tutoring Center (1st floor of the Library, 580-581-2932). *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Printing · 1
 
-- **[Free printing](https://www.cameron.edu/library)**: A number of free printed pages or free printing on campus. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Free printing](https://www.cameron.edu/library)**: Free black and white printing in two library computer labs. Black and white only. *For: Students.* Checked 2026-12-30 ✅ 🤖

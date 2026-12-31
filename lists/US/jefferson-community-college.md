@@ -7,5 +7,5 @@
 
 ## Health, counselling and gym · 2
 
-- **[Campus gym](https://sunyjefferson.edu/student-life/health-wellness/fitness-center.php)**: Use of the campus fitness or recreation center. *For: Students.* Checked 2026-12-30 ✅ 🤖
-- **[Counselling](https://sunyjefferson.edu/student-life/health-wellness/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Campus gym](https://sunyjefferson.edu/student-life/health-wellness/fitness-center.php)**: Use of the campus fitness or recreation center. Visit McVean Student Center, Building 4, 2nd level; (315) 786-2468. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://sunyjefferson.edu/student-life/health-wellness/)**: Talk with a counsellor through the school. For free BetterMynd counselling, visit McVean Room 4-100 or call 315-786-2403. *For: Registered students.* Checked 2026-12-30 ✅ 🤖

@@ -13,12 +13,12 @@ Details for each one are under its field below.
 
 ## Papers, notes and storage · 1
 
-- **[Microsoft 365](https://edgecombe.edu/current-students/student-success-center/helpful-resources/)**: Office 365 apps, including Word, Excel, PowerPoint and OneNote, available to students through the Myapps portal. Open Myapps from the student portal and sign in. *For: Edgecombe Community College students and employees.* Checked 2026-12-31 ✅ 🤖
+- **[Microsoft 365](https://edgecombe.edu/current-students/student-success-center/helpful-resources/)**: Office 365 apps, including Word, Excel, PowerPoint and OneNote, available to students through the Myapps portal. Access is not included. Open Myapps from the student portal and sign in. *For: Edgecombe Community College students and employees.* Checked 2026-12-31 ✅ 🤖
 
 ## Help with classes · 1
 
-- **[Tutoring](https://edgecombe.edu/current-students/student-success-center/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://edgecombe.edu/current-students/student-success-center/)**: Free tutoring in person or online. By appointment. Book an appointment with the Student Success Center. *For: All ECC students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://edgecombe.edu/current-students/student-support/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://edgecombe.edu/current-students/student-support/)**: Free, confidential short-term counseling through the 24-hour student assistance program. Short-term counseling. Call E-SAP, the 24-hour student assistance program. *For: Edgecombe students.* Checked 2026-12-30 ✅ 🤖

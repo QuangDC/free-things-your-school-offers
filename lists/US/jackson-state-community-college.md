@@ -7,13 +7,13 @@
 
 ## Software and subscriptions · 2
 
-[Canva](https://jscc.edu/campus-life-services/resources/), [Microsoft 365](https://jscc.edu/campus-life-services/resources/)
+[Canva Pro](https://jscc.edu/campus-life-services/resources/), [Microsoft 365](https://jscc.edu/campus-life-services/resources/)
 
 Details for each one are under its field below.
 
 ## Design, art, film and media · 1
 
-- **[Canva](https://jscc.edu/campus-life-services/resources/)**: Easy online design tool. *For: Students.* Also for: Business, economics and marketing. Checked 2026-12-30 ✅ 🤖
+- **[Canva Pro](https://jscc.edu/campus-life-services/resources/)**: Easy online design tool. Only while you attend Jackson State. Sign up at canva.com with your JSCC student email. *For: Registered students.* Also for: Business, economics and marketing. Checked 2026-12-30 ✅ 🤖
 
 ## Papers, notes and storage · 1
 
@@ -22,4 +22,4 @@ Details for each one are under its field below.
 ## Health, counselling and gym · 2
 
 - **[Campus gym](https://jscc.edu/studentlife/)**: Use of the campus fitness or recreation center. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
-- **[Counselling](https://jscc.edu/campus-life-services/counseling/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://jscc.edu/campus-life-services/counseling/)**: Talk with a counsellor through the school. Fall and spring semesters only. Email scounselor@jscc.edu or call (731) 424-3520, ext. 50260. *For: Currently enrolled students.* Checked 2026-12-30 ✅ 🤖

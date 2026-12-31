@@ -11,17 +11,17 @@
 
 Details for each one are under its field below.
 
-## Design, art, film and media · 1
+## Science, maths and data · 1
 
-- **[Camera and equipment loans](https://www.cnc.bc.ca/services/library/technology/technology-lending-services)**: Borrow equipment such as cameras, projectors or calculators. *For: Students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
+- **[Calculator and tech accessory loans](https://www.cnc.bc.ca/services/library/technology/technology-lending-services)**: Borrow calculators, chargers, USB and DVD drives, a Bluetooth transmitter and digital magnifiers. Calculators up to 24 hours, DVD drives 3 days, USB drives and Bluetooth transmitter 4 hours. Ask at the Learning Commons front desk. *For: Students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
 
 ## Papers, notes and storage · 1
 
-- **[Microsoft 365](https://www.cnc.bc.ca/current-students/technology)**: Microsoft Office apps such as Word, Excel and PowerPoint. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Microsoft 365](https://www.cnc.bc.ca/current-students/technology)**: Microsoft Office apps such as Word, Excel and PowerPoint. Sign in with your CNC username and password. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://www.cnc.bc.ca/services/library/technology/technology-lending-services)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://www.cnc.bc.ca/services/library/technology/technology-lending-services)**: Laptops provided by the school. Up to three days; given out in the order people ask. Ask at the Learning Commons front desk. *For: Students.* Checked 2026-12-30 ❔ 🤖
 
 ## Getting around · 1
 

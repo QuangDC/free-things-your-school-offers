@@ -7,13 +7,13 @@
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://www.montcalm.edu/campus-life/student-services-resources/library/)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[In-library laptops](https://www.montcalm.edu/campus-life/student-services-resources/library/)**: Borrow a laptop to use inside the library. For use within the library only. Ask at the library Reference Desk. *For: Students.* Checked 2026-12-30 ❔ 🤖
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.montcalm.edu/campus-life/student-services-resources/tutoring/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.montcalm.edu/campus-life/student-services-resources/tutoring/)**: Tutoring outside class to help with your courses. One-on-one: up to one hour per week per course. Request a tutor by appointment, or use NetTutor in Canvas. *For: Currently enrolled MCC students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 2
 
-- **[Campus gym](https://www.montcalm.edu/campus-life/clubs-activities-and-programs/)**: Use of the campus fitness or recreation center. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Gym, pool and fitness center](https://www.montcalm.edu/campus-life/clubs-activities-and-programs/)**: Free use of the gym, pool and fitness center. During scheduled times. Get a student ID card from Student Services after drop-add. *For: Students enrolled in credit classes.* Checked 2026-12-30 ✅ 🤖
 - **[Uwill teletherapy and crisis support](https://www.montcalm.edu/campus-life/student-services-resources/uwill/)**: Free online teletherapy, crisis support, wellness programs and telehealth, run with the company Uwill. Register with your school email address on the Uwill platform. *For: Currently enrolled Montcalm Community College students.* Checked 2026-12-31 ✅ 🤖

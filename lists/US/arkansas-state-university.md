@@ -13,7 +13,7 @@ Details for each one are under its field below.
 
 ## Business, economics and marketing · 1
 
-- **[Coursera](https://kb.astate.edu/books/coursera/export/html)**: Online courses and career certificates. *For: Students and staff.* Also for: Help with classes. Checked 2026-12-30 🤖
+- **[Coursera](https://kb.astate.edu/books/coursera/export/html)**: Online courses and career certificates. Log in to Coursera Career Academy with A-State SSO using your A-State email. *For: Students and staff.* Also for: Help with classes. Checked 2026-12-30 🤖
 
 ## Papers, notes and storage · 1
 
@@ -21,4 +21,4 @@ Details for each one are under its field below.
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.astate.edu/student-life/student-support/tutoring-and-writing-centers/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.astate.edu/student-life/student-support/tutoring-and-writing-centers/)**: Tutoring outside class to help with your courses. Some centers serve only certain colleges or programs. Book through Penji with your A-State login. *For: Students.* Checked 2026-12-30 ✅ 🤖

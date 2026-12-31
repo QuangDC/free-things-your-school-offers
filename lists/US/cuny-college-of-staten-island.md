@@ -13,7 +13,7 @@ Details for each one are under its field below.
 
 ## Business, economics and marketing · 1
 
-- **[LinkedIn Learning](https://www.csi.cuny.edu/online-resources/linkedin-learning/linkedin-learning-faqs)**: Online video courses on business, software and creative skills. *For: Students and staff.* Also for: Help with classes, Finding a job. Checked 2026-12-30 ❔ 🤖
+- **[LinkedIn Learning](https://www.csi.cuny.edu/online-resources/linkedin-learning/linkedin-learning-faqs)**: Online video courses on business, software and creative skills. Sign in with your CUNYfirst username through CUNY single sign-on. *For: Students and staff.* Also for: Help with classes, Finding a job. Checked 2026-12-30 ❔ 🤖
 
 ## Papers, notes and storage · 1
 
@@ -25,8 +25,8 @@ Details for each one are under its field below.
 
 ## Food · 1
 
-- **[Food pantry](https://www.csi.cuny.edu/campus-life/student-services/food-pantry)**: Groceries from the school's food pantry. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Food pantry](https://www.csi.cuny.edu/campus-life/student-services/food-pantry)**: Groceries from the school's food pantry. Appointment needed, requested by 4:30pm the day before. Request an appointment (see the weekly email) for the pantry in Campus Center 1C. *For: Current CSI and CUNY students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.csi.cuny.edu/students/counseling-center)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.csi.cuny.edu/students/counseling-center)**: Talk with a counsellor through the school. Visit 1A-109, call (718) 982-2391 or email counseling@csi.cuny.edu. *For: Students.* Checked 2026-12-30 ✅ 🤖

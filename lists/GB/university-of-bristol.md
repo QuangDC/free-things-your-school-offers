@@ -25,4 +25,4 @@ Details for each one are under its field below.
 
 ## Papers, notes and storage · 1
 
-- **[Microsoft 365](https://www.bristol.ac.uk/students/support/it/software-and-online-resources/)**: Word, Excel, PowerPoint, Outlook, OneNote and OneDrive for Business desktop apps for personal devices. Installs on up to five personally owned devices. *For: University of Bristol students.* Checked 2026-12-30 ✅
+- **[Microsoft 365](https://www.bristol.ac.uk/students/support/it/software-and-online-resources/)**: Word, Excel, PowerPoint, Outlook, OneNote and OneDrive for Business desktop apps for personal devices. Installs on up to five personally owned devices. Follow the 'Install Microsoft 365' link once registered. *For: University of Bristol students.* Checked 2026-12-30 ✅

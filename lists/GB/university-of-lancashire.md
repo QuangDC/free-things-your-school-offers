@@ -21,4 +21,4 @@ Details for each one are under its field below.
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://www.lancashire.ac.uk/support)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Free night bus (Preston)](https://www.lancashire.ac.uk/support)**: Free night bus from Preston library to the PR1 and PR2 areas. Preston campus only. *For: Students.* Checked 2026-12-30 ✅ 🤖

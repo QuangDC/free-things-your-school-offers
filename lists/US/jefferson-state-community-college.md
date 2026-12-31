@@ -17,8 +17,8 @@ Details for each one are under its field below.
 
 ## Help with classes · 1
 
-- **[Tutor.com](https://library.jeffersonstate.edu/mathlab)**: Live online tutoring. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Tutor.com](https://library.jeffersonstate.edu/mathlab)**: Live online math tutoring in the Virtual Math Lab, with Tutor.com after hours. Use the Math Lab chat during its hours, or open Tutor.com through Canvas. *For: Registered Jefferson State students.* Checked 2026-12-30 ❔ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.jeffersonstate.edu/student-hub/student-services/counseling-services-for-students/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.jeffersonstate.edu/student-hub/student-services/counseling-services-for-students/)**: Talk with a counsellor through the school. Up to seven free sessions. Call Employee Assistance Services at (205) 933-7442. *For: Students.* Checked 2026-12-30 ✅ 🤖

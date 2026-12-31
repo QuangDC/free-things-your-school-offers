@@ -7,6 +7,7 @@ name = "New York Times"
 category = "news"
 summary = "Digital access to the New York Times."
 who = "Students and staff."
+how = "Create a NYTimes account with your CCAC email via libguides.ccac.edu/nytimes."
 source = "https://libguides.ccac.edu/NYTimesAccess"
 checked = 2026-12-30
 found_by = "script"

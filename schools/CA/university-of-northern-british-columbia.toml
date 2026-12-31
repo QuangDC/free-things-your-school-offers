@@ -3,21 +3,11 @@ country = "CA"
 website = "https://www.unbc.ca/"
 
 [[offers]]
-name = "Camera and equipment loans"
-category = "hardware"
-summary = "Borrow equipment such as cameras, projectors or calculators."
-who = "Students."
-source = "https://www.unbc.ca/sustainability/energy-transition-group"
-checked = 2026-12-30
-found_by = "script"
-
-[[offers]]
 name = "Academic Success Centre tutoring"
 category = "learning"
 summary = "Academic help from the Academic Success Centre, including in-person or online tutoring, drop-in help and peer-led study programs."
 who = "UNBC students"
-how = "Contact the Academic Success Centre"
-limits = "External exam invigilation costs $60."
+how = "Email asc@unbc.ca, call 250-960-6367 or visit the ASC desk in the Library."
 source = "https://www.unbc.ca/academic-success-centre"
 checked = 2026-12-31
 found_by = "script"

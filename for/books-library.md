@@ -3,14 +3,15 @@
 
 **Good for:** Textbooks, articles and databases you would otherwise pay for.
 
-243 offers · 229 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+244 offers · 230 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
-## United States · 43 schools
+## United States · 45 schools
 
 - **Albert Einstein College of Medicine**: [Interlibrary loan](https://library.einsteinmed.edu/FAQs) 🤖
 - **Albright College**: [Interlibrary Loan](https://library.albright.edu/interlibraryloan) 🤖
 - **Allegheny College**: [Interlibrary loan](https://allegheny.edu/academics/library/) 🤖
 - **Alliant International University**: [Alliant library resources](https://studentservices.alliant.edu/alliant-student-services/student-advising/) 🤖
+- **Anne Arundel Community College**: [SASP textbook and calculator loans](https://www.aacc.edu/resources/student-success/) 🤖
 - **Benedictine University**: [Interlibrary loan](https://ben.edu/academics/library/interlibrary-loan/) 🤖
 - **Bryan College**: [Interlibrary loan](https://library.bryan.edu/ill) 🤖
 - **Bryn Athyn College**: [Interlibrary loan](https://brynathyn.edu/swedenborg-library/interlibrary-loan.html) 🤖
@@ -25,6 +26,7 @@
 - **Kentucky Christian University**: [Library book mailing](https://www.kcu.edu/academics/library/online-learning/) 🤖
 - **Keuka College**: [Interlibrary Loan](https://libguides.keuka.edu/interlibraryloan) 🤖
 - **Keweenaw Bay Ojibwa Community College**: [JSTOR](https://www.kbocc.edu/students/library/) 🤖, [ScienceDirect](https://www.kbocc.edu/students/library/) 🤖
+- **Lee College**: [Math Lab calculator and textbook checkout](https://www.lee.edu/tutoring/math-lab/) 🤖
 - **Madonna University**: [Interlibrary loan](https://library.madonna.edu/interlibraryloan) 🤖
 - **Mendocino College**: [Textbook lending library](https://www.mendocino.edu/support-services/services/basic-needs) 🤖
 - **Missouri Valley University**: [Interlibrary loan](https://www.moval.edu/library/interlibrary-loans/) 🤖
@@ -55,12 +57,11 @@
 
 - **Mary Andrews College**: [Perlego](https://www.mac.edu.au/library) 🤖
 
-## United Kingdom · 6 schools
+## United Kingdom · 5 schools
 
 - **Harper Adams University**: [Libby](https://www.harper-adams.ac.uk/university-life/library/9/databases/) 🤖
 - **Keele University**: [Libby eBooks and eMagazines](https://www.keele.ac.uk/library/usingthelibrary/onlineresources/atozofonlineresources/)
 - **Plymouth Marjon University**: [Interlibrary loan](https://www.marjon.ac.uk/student-life/library/interlibrary-loans-and-sconul/) 🤖
-- **University of Glasgow**: [SRC Secondhand Book Marketplace](https://uofgliving.gla.ac.uk/story/18697678/the-src-bookshop-has-gone-digital)
 - **University of Hertfordshire**: [Libby e-books, interlibrary loans and no overdue fines](https://ask.herts.ac.uk/lrc-services-and-support-to-help-reduce-costs)
 - **University of Oxford**: [Bodleian online library from anywhere](https://www.bodleian.ox.ac.uk/services/remote-access)
 

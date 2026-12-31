@@ -7,7 +7,7 @@
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://www.middlesex.edu/campus/transportation.html)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Lowell-Bedford campus shuttle](https://www.middlesex.edu/campus/transportation.html)**: Shuttle between the Lowell and Bedford campuses. No weekends, holidays or days without day classes. Board at Cowan Center (Lowell) or Campus Center (Bedford). *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Food · 1
 

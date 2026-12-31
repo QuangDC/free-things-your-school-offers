@@ -17,4 +17,4 @@ Details for each one are under its field below.
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.duq.edu/life-at-duquesne/health-recreation-wellness/counseling-services/index.php)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.duq.edu/life-at-duquesne/health-recreation-wellness/counseling-services/index.php)**: Free, confidential counseling for all enrolled students. Call 412-396-6204 or email counselingservices@duq.edu. *For: All undergraduate, graduate and professional students.* Checked 2026-12-30 ✅ 🤖

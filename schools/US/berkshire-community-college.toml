@@ -7,16 +7,8 @@ name = "Tutoring"
 category = "learning"
 summary = "Tutoring outside class to help with your courses."
 who = "Students."
+limits = "Usually 2 hours a week, at most 3 through the Center; extra time through Tutor.com."
 source = "https://www.berkshirecc.edu/academics/academic-support/tutorial-services/index.php"
-checked = 2026-12-30
-found_by = "script"
-
-[[offers]]
-name = "Bus, shuttle or transit rides"
-category = "transport"
-summary = "Rides on a campus shuttle or local public transport."
-who = "Students."
-source = "https://www.berkshirecc.edu/about-bcc/map-directions-transportation/index.php"
 checked = 2026-12-30
 found_by = "script"
 

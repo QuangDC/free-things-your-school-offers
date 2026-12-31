@@ -7,4 +7,4 @@
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.llcc.edu/learning-center)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.llcc.edu/learning-center)**: Tutoring outside class to help with your courses. Visit The Learning Center, call 217-786-2354 or use Brainfuse in Canvas. *For: Currently enrolled LLCC students.* Checked 2026-12-30 ✅ 🤖

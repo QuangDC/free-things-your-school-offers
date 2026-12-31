@@ -7,4 +7,4 @@
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.maryvillecollege.edu/campus-life/mccares/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.maryvillecollege.edu/campus-life/mccares/)**: Free short-term counselling on campus, plus free online therapy and a 24/7 helpline through Uwill. Counseling Center: up to 8 sessions a semester, 16 per academic year. *For: Students.* Checked 2026-12-30 ✅ 🤖

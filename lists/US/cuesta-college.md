@@ -13,11 +13,11 @@ Details for each one are under its field below.
 
 ## Papers, notes and storage · 1
 
-- **[Microsoft 365](https://www.cuesta.edu/about/college-resources/Information-technology/tips-how-to-materials/office-365-onedrive-apps.html)**: Microsoft Office apps such as Word, Excel and PowerPoint. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Microsoft 365](https://www.cuesta.edu/about/college-resources/Information-technology/tips-how-to-materials/office-365-onedrive-apps.html)**: Microsoft Office apps such as Word, Excel and PowerPoint. Submit the request form linked on the Cuesta Office 365 page. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://www.cuesta.edu/student-support/library/using-library/Borrow-Chromebook-Hotspot.html)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Chromebook and hotspot loans](https://www.cuesta.edu/student-support/library/using-library/Borrow-Chromebook-Hotspot.html)**: Borrow a Chromebook or internet hotspot for a whole semester. Limited supply; semester checkout. Email circulation@cuesta.edu to reserve; bring photo ID or schedule and student ID number. *For: Students.* Checked 2026-12-30 ❔ 🤖
 
 ## Help with classes · 1
 

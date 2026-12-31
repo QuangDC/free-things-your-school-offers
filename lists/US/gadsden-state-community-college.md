@@ -7,4 +7,4 @@
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.gadsdenstate.edu/student-life/cardinal-tutoring-center)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.gadsdenstate.edu/student-life/cardinal-tutoring-center)**: Tutoring outside class to help with your courses. Walk in to the Cardinal Tutoring Center; no appointment needed. *For: Students.* Checked 2026-12-30 ✅ 🤖

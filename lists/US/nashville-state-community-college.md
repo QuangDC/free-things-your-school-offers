@@ -11,7 +11,7 @@
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://www.nscc.edu/student-experience/student-support-resources/transportation-assistance.php)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Free WeGo and Clarksville bus passes](https://www.nscc.edu/student-experience/student-support-resources/transportation-assistance.php)**: Semester-long bus passes at no cost. First-come, first-served; $10 to replace a lost pass. Apply online, then pick up the pass at your campus. *For: Associate degree and technical certificate students.* Checked 2026-12-30 ✅ 🤖
 
 ## Finding a job · 1
 

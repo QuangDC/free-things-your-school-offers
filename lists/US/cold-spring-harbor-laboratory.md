@@ -5,6 +5,6 @@
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Printing · 1
+## Engineering and architecture · 1
 
-- **[Free printing](https://www.cshl.edu/cshl-library/services/3d-printing/)**: A number of free printed pages or free printing on campus. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Library 3D printer](https://www.cshl.edu/cshl-library/services/3d-printing/)**: The CSHL Library has a PRUSA 3D printer and gives instruction so you can use it for training or prototyping. *For: Students.* Also for: Printing. Checked 2026-12-30 ✅ 🤖

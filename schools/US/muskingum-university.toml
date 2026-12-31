@@ -5,8 +5,9 @@ website = "https://www.muskingum.edu/"
 [[offers]]
 name = "Tutoring"
 category = "learning"
-summary = "Tutoring outside class to help with your courses."
-who = "Students."
+summary = "Free peer tutoring, in person or on Teams."
+who = "All Muskingum University students."
+how = "Sign up at studycenter.tutorocean.com with your Microsoft 365 login and book a tutor."
 source = "https://www.muskingum.edu/academics/tutoring"
 checked = 2026-12-30
 found_by = "script"
@@ -14,8 +15,9 @@ found_by = "script"
 [[offers]]
 name = "New York Times"
 category = "news"
-summary = "Digital access to the New York Times."
-who = "Students and staff."
+summary = "Free New York Times All Access, including games and cooking."
+who = "Students and faculty."
+how = "Use the New York Times sign-up link in the library A-Z Databases list."
 source = "https://libguides.muskingum.edu/az.php"
 checked = 2026-12-30
 found_by = "script"

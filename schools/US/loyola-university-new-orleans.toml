@@ -7,16 +7,8 @@ name = "Tutoring"
 category = "learning"
 summary = "Tutoring outside class to help with your courses."
 who = "Students."
+how = "Through OWLS tutoring at the Student Success Center, 2nd floor of Monroe Library; success@loyno.edu, 504-865-2990."
 source = "https://success.loyno.edu"
-checked = 2026-12-30
-found_by = "script"
-
-[[offers]]
-name = "Laptops for students"
-category = "hardware"
-summary = "Laptops provided by the school."
-who = "Students."
-source = "https://www.loyno.edu/coronavirus-covid-19/faqs-students/monroe-library-laptops-loan-students"
 checked = 2026-12-30
 found_by = "script"
 
@@ -34,6 +26,7 @@ name = "Microsoft 365"
 category = "software"
 summary = "Microsoft Office desktop apps such as Word, Excel and PowerPoint, installed on the student's own computer."
 who = "Currently enrolled students, faculty and staff"
+how = "Sign in with your Loyola email at the Office link on the IT page; Help Desk 504-865-2255."
 limits = "Account is removed after leaving the university; OneDrive data is deleted. Loyola-owned computers need the Help Desk."
 source = "https://it.loyno.edu/downloads/microsoft-office-365"
 checked = 2026-12-31

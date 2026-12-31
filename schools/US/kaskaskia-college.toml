@@ -6,7 +6,8 @@ website = "https://www.kaskaskia.edu/"
 name = "Tutoring"
 category = "learning"
 summary = "Tutoring outside class to help with your courses."
-who = "Students."
+who = "All Kaskaskia College students."
+how = "Call 545-3160, email ACE@kaskaskia.edu or walk in; Tutor.com is inside Canvas."
 source = "https://www.kaskaskia.edu/campus-life/services--resources/tutoring-services/"
 checked = 2026-12-30
 found_by = "script"
@@ -21,19 +22,12 @@ checked = 2026-12-30
 found_by = "script"
 
 [[offers]]
-name = "Campus gym"
-category = "health"
-summary = "Use of the campus fitness or recreation center."
-who = "Students."
-source = "https://www.kaskaskia.edu/campus-life/centralia-main-campus/fitness-center/"
-checked = 2026-12-30
-found_by = "script"
-
-[[offers]]
 name = "Counselling"
 category = "health"
 summary = "Talk with a counsellor through the school."
-who = "Students."
+who = "Current students and employees."
+how = "Email counseling@kaskaskia.edu for an appointment, or use TimelyCare 24/7."
+limits = "In-person counselor on main campus Tuesdays and Wednesdays 8am-4pm, by appointment."
 source = "https://www.kaskaskia.edu/campus-life/services--resources/health-and-wellness/"
 checked = 2026-12-30
 found_by = "script"

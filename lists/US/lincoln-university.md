@@ -17,4 +17,4 @@ Details for each one are under its field below.
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.lincoln.edu/student-life/health-and-wellness/counseling-services/index.html)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.lincoln.edu/student-life/health-and-wellness/counseling-services/index.html)**: Talk with a counsellor through the school. Brief counselling, typically 5 to 8 sessions of 50 minutes per school year. Book at lionshealth.lincoln.edu or call (484) 365-7244. *For: Students.* Checked 2026-12-30 ✅ 🤖

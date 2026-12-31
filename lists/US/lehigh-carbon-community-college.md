@@ -7,8 +7,8 @@
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://www.lccc.edu/academics/library/)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://www.lccc.edu/academics/library/)**: Laptops provided by the school. Subject to availability. Call the Rothrock Library at 610-799-1150 to check availability. *For: Students.* Checked 2026-12-30 ❔ 🤖
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.lccc.edu/student-experience/student-services/disability-educational-support-services/educational-support-services/tutoring-services/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.lccc.edu/student-experience/student-services/disability-educational-support-services/educational-support-services/tutoring-services/)**: Tutoring outside class to help with your courses. Individual and group sessions last up to an hour. Walk in to most tutoring labs or use NetTutor online. *For: Enrolled LCCC students.* Checked 2026-12-30 ✅ 🤖

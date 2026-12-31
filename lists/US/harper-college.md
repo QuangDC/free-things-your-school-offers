@@ -13,7 +13,7 @@ Details for each one are under its field below.
 
 ## Papers, notes and storage · 1
 
-- **[Microsoft 365](https://libguides.harpercollege.edu/c.php?g=1200015&p=8776303)**: Harper gives credit students a complimentary copy of Microsoft Office 365. *For: Credit students.* Checked 2026-12-31 ✅ 🤖
+- **[Microsoft 365](https://libguides.harpercollege.edu/c.php?g=1200015&p=8776303)**: Harper gives credit students a complimentary copy of Microsoft Office 365. Sign in at office.com with your MyHarper login, then click Install Office. *For: Credit students.* Checked 2026-12-31 ✅ 🤖
 
 ## Laptops and equipment to borrow · 1
 
@@ -21,4 +21,4 @@ Details for each one are under its field below.
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.harpercollege.edu/academic-support/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.harpercollege.edu/academic-support/)**: Tutoring outside class to help with your courses. You must be enrolled in the course you want help with. Drop in, call 847-925-6539, email asc@harpercollege.edu or book in the MyHarper portal. *For: Currently enrolled Harper students.* Checked 2026-12-30 ✅ 🤖

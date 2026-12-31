@@ -11,8 +11,8 @@
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.alma.edu/academic-support/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.alma.edu/academic-support/)**: Tutoring outside class to help with your courses. Contact Academic Support to schedule an appointment. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[Confidential counselling and therapy](https://www.alma.edu/wilcox-health-center/)**: Free, confidential therapy and consultation services for enrolled students at the Wilcox Health Center. *For: All currently enrolled students.* Checked 2026-12-31 ✅ 🤖
+- **[Confidential counselling and therapy](https://www.alma.edu/wilcox-health-center/)**: Free, confidential therapy and consultation services for enrolled students at the Wilcox Health Center. Contact the Wilcox Health Center; 15-minute 'Let's Talk' meetings are offered. *For: All currently enrolled students.* Checked 2026-12-31 ✅ 🤖

@@ -21,4 +21,4 @@ Details for each one are under its field below.
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.bellevue.edu/student-experience/academic-services/tutoring-services/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.bellevue.edu/student-experience/academic-services/tutoring-services/)**: Tutoring outside class to help with your courses. Peer tutoring is for numerous (not all) courses. Log in to BRUIN Connect, open Academic Support and book an appointment (on campus or online). *For: Students.* Checked 2026-12-30 ✅ 🤖

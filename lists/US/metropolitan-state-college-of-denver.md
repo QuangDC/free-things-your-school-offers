@@ -17,8 +17,8 @@ Details for each one are under its field below.
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.msudenver.edu/counseling-center/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.msudenver.edu/counseling-center/)**: Short-term counseling, groups, crisis help and no-cost virtual therapy via Uwill. Short-term, about one semester; closed over winter break. Call 303-615-9988 or schedule online; Tivoli Student Union, Suite 651. *For: MSU Denver students.* Checked 2026-12-30 ✅ 🤖
 
 ## Finding a job · 1
 
-- **[Career closet](https://www.msudenver.edu/veterans/)**: Professional clothes for interviews and career events. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Career closet](https://www.msudenver.edu/veterans/)**: Free professional clothing for interviews and careers that you keep. See the My Career Closet flyer on the Veteran and Military Student Services page. *For: Students.* Checked 2026-12-30 ✅ 🤖

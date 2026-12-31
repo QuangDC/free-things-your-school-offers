@@ -11,4 +11,4 @@
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://www.mccneb.edu/about-mcc/mission-vision-values/mission-strategic-focus-and-budget/sustainability-plan/goals-and-resources/transportation)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Pass to Class free transit](https://www.mccneb.edu/about-mcc/mission-vision-values/mission-strategic-focus-and-budget/sustainability-plan/goals-and-resources/transportation)**: Free Metro transit rides to class and education-related trips. Only for class and education-related trips during the quarter. Get a pass from Student Services at any MCC location, or call 531-622-2272. *For: Credit, GAP, ESL and GED students and Veterans Upward Bound members.* Checked 2026-12-30 ✅ 🤖

@@ -5,8 +5,9 @@ website = "https://www.aacc.edu/"
 [[offers]]
 name = "Tutoring"
 category = "learning"
-summary = "Tutoring outside class to help with your courses."
+summary = "Free writing tutoring at the Writing Center."
 who = "Students."
+how = "Drop in at Truxal Library Room 136, or book the Virtual Writing Center through Canvas"
 source = "https://www.aacc.edu/resources/academic-services/tutoring/writing-center/"
 checked = 2026-12-30
 found_by = "script"
@@ -25,15 +26,18 @@ name = "Counselling"
 category = "health"
 summary = "Talk with a counsellor through the school."
 who = "Students."
+how = "Call 410-777-7111; Student Union second floor, Arnold campus"
 source = "https://www.aacc.edu/resources/health-and-personal-counseling/"
 checked = 2026-12-30
 found_by = "script"
 
 [[offers]]
-name = "Camera and equipment loans"
+name = "SASP textbook and calculator loans"
 category = "hardware"
 summary = "Borrow equipment such as cameras, projectors or calculators."
-who = "Students."
+who = "Students connected with SASP"
+how = "Submit the SASP Lending Library Borrowing Request Form"
+limits = "Two items per course, up to two courses; use FAFSA book funds first"
 source = "https://www.aacc.edu/resources/student-success/"
 checked = 2026-12-30
 found_by = "script"

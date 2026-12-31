@@ -7,6 +7,7 @@ name = "Microsoft 365"
 category = "software"
 summary = "Microsoft Office apps such as Word, Excel and PowerPoint."
 who = "Students."
+how = "Sign in at portal.office.com with your MyGHC email and choose Install Office"
 source = "https://www.ghc.edu/student-services/microsoft-office"
 checked = 2026-12-30
 found_by = "script"

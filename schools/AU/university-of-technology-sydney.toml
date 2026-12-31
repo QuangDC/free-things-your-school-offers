@@ -5,8 +5,10 @@ website = "https://www.uts.edu.au/"
 [[offers]]
 name = "Legal help"
 category = "other"
-summary = "Basic legal advice or help."
-who = "Students."
+summary = "Free legal advice from the UTS Student Legal Service on tenancy, employment, debts and more."
+who = "Currently enrolled UTS students"
+how = "Email for an appointment or drop in during opening hours."
+limits = "Open Mon, Tue and Thu 10am-4pm; online appointments outside these times where needed."
 source = "https://www.uts.edu.au/for-students/current-students/support/when-things-go-wrong/student-legal-service"
 checked = 2026-12-30
 found_by = "script"

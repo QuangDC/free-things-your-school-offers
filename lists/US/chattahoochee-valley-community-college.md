@@ -13,5 +13,5 @@ Details for each one are under its field below.
 
 ## Help with classes · 2
 
-- **[Tutor.com](https://www.cv.edu/student-resources/tutoring-center/)**: Live online tutoring. *For: Students.* Checked 2026-12-30 ✅ 🤖
-- **[Tutoring](https://www.cv.edu/student-resources/tutoring-center/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutor.com](https://www.cv.edu/student-resources/tutoring-center/)**: Free live online tutoring, 24/7, through Tutor.com. Click the Tutor.com link in your Canvas class. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.cv.edu/student-resources/tutoring-center/)**: Tutoring outside class to help with your courses. Center hours: Mon-Thu 8 a.m.-8 p.m., Fri 8-12; email replies within 24 hours. Visit Owens Hall (2nd floor), email englishhelp/mathhelp/sciencehelp@piratemail.cv.edu, or request a Teams/Zoom session. *For: Students.* Checked 2026-12-30 ✅ 🤖

@@ -18,7 +18,7 @@ Details for each one are under its field below.
 
 ## Help with classes · 1
 
-- **[Tutoring](https://library.georgiancollege.ca/tutoring)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://library.georgiancollege.ca/tutoring)**: Tutoring outside class to help with your courses. Up to 60 minutes a day and 120 minutes a week. Book in Navigate 360 under 'Tutoring, and Math Help'. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 

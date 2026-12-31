@@ -12,19 +12,11 @@ checked = 2026-12-30
 found_by = "script"
 
 [[offers]]
-name = "Campus gym"
-category = "health"
-summary = "Use of the campus fitness or recreation center."
-who = "Students."
-source = "https://www.sunderland.ac.uk/cost-of-living/commuting-to-university/living-at-home-for-university"
-checked = 2026-12-30
-found_by = "script"
-
-[[offers]]
 name = "Laptops for students"
 category = "hardware"
 summary = "Laptops provided by the school."
 who = "Students."
+how = "Borrow with your campus card."
 source = "https://www.sunderland.ac.uk/student-life/welcome-hub/campus-card"
 checked = 2026-12-30
 found_by = "script"

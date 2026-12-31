@@ -3,10 +3,12 @@ country = "US"
 website = "https://www.monroeccc.edu/"
 
 [[offers]]
-name = "Bus, shuttle or transit rides"
+name = "Husky Shuttle"
 category = "transport"
-summary = "Rides on a campus shuttle or local public transport."
-who = "Students."
+summary = "Free home-to-campus bus shuttle for eligible students."
+who = "Income-eligible students living in Monroe City or Frenchtown Township."
+how = "Apply through the Husky Shuttle page; the Student Success Center can help."
+limits = "Eligibility is limited; only for residents of those two areas who apply."
 source = "https://www.monroeccc.edu/shuttle"
 checked = 2026-12-30
 found_by = "script"
@@ -14,8 +16,9 @@ found_by = "script"
 [[offers]]
 name = "Campus gym"
 category = "health"
-summary = "Use of the campus fitness or recreation center."
-who = "Students and staff."
+summary = "Free fitness center with cardio and weight equipment, plus open gym."
+who = "Credit students, faculty, staff and retirees."
+how = "Get an equipment tutorial, sign a waiver and bring photo ID to the Welch Health Education Building."
 source = "https://www.monroeccc.edu/fitness"
 checked = 2026-12-30
 found_by = "script"

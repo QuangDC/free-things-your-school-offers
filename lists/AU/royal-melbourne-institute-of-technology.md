@@ -35,12 +35,12 @@ Details for each one are under its field below.
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.rmit.edu.au/students/support-services/indigenous/tutoring)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Ngarara Willim tutoring (Indigenous students)](https://www.rmit.edu.au/students/support-services/indigenous/tutoring)**: Free tutoring for Aboriginal and Torres Strait Islander students: 2 hours a week per subject plus 5 exam hours. Must confirm Indigenous eligibility and have no other tutoring support; applications can take a few weeks. Apply through the Ngarara Willim Tutoring Portal. *For: Aboriginal and Torres Strait Islander RMIT students.* Checked 2026-12-30 ✅ 🤖
 
 ## Printing · 1
 
-- **[Free printing](https://www.rmit.edu.au/students/support-services/it-support-systems/printing)**: A number of free printed pages or free printing on campus. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Free printing](https://www.rmit.edu.au/students/support-services/it-support-systems/printing)**: A number of free printed pages or free printing on campus. Free print credits are given each semester; amount not stated; once used you pay by topping up. Register your RMIT student card for printing, then print at any Library printer. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.rmit.edu.au/students/support-services/international-students)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.rmit.edu.au/students/support-services/international-students)**: Free, confidential short-term counselling for students. Short-term counselling only. *For: Students.* Checked 2026-12-30 ✅ 🤖

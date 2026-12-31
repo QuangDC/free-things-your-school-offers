@@ -3,9 +3,9 @@ country = "US"
 website = "https://www.cshl.edu/"
 
 [[offers]]
-name = "Free printing"
+name = "Library 3D printer"
 category = "printing"
-summary = "A number of free printed pages or free printing on campus."
+summary = "The CSHL Library has a PRUSA 3D printer and gives instruction so you can use it for training or prototyping."
 who = "Students."
 source = "https://www.cshl.edu/cshl-library/services/3d-printing/"
 checked = 2026-12-30

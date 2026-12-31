@@ -13,13 +13,13 @@ Details for each one are under its field below.
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://www.muskegoncc.edu/student-resources/jayhawk-resource-hub/)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://www.muskegoncc.edu/student-resources/jayhawk-resource-hub/)**: Apply for an emergency loaner laptop. Emergency loans for students in need. Submit a Care & Concern Request to the Jayhawk Hub. *For: MCC students who need access to technology.* Checked 2026-12-30 ❔ 🤖
 
 ## Food · 1
 
-- **[Food pantry](https://www.muskegoncc.edu/student-resources/jayhawk-resource-hub/)**: Groceries from the school's food pantry. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Jayhawk Pantry](https://www.muskegoncc.edu/student-resources/jayhawk-resource-hub/)**: Free emergency food, school supplies and hygiene items. Visit the Jayhawk Hub, Room 2046, during open hours. *For: Currently enrolled MCC students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 2
 
-- **[Counselling](https://www.muskegoncc.edu/departments/counseling-advising/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
-- **[TimelyCare](https://www.muskegoncc.edu/departments/counseling-advising/)**: Online counselling and health support. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Counselling](https://www.muskegoncc.edu/departments/counseling-advising/)**: Short-term personal counseling with licensed counselors. Short-term counseling. Call (231) 777-0362 for an appointment. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[TimelyCare](https://www.muskegoncc.edu/departments/counseling-advising/)**: Free 24/7 virtual mental health and basic medical care. Download TimelyCare or visit timelycare.com and log in with your college email. *For: All Muskegon Community College students.* Checked 2026-12-30 ❔ 🤖

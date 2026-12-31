@@ -17,4 +17,4 @@ Details for each one are under its field below.
 
 ## Health, counselling and gym · 1
 
-- **[Campus gym](https://www.clcillinois.edu/community/athletics-and-fitness-center)**: Use of the campus fitness or recreation center. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
+- **[Campus gym](https://www.clcillinois.edu/community/athletics-and-fitness-center)**: Use of the campus fitness or recreation center. Show a valid CLC ID at the Fitness Center. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖

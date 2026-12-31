@@ -3,10 +3,11 @@ country = "US"
 website = "https://www.hood.edu/"
 
 [[offers]]
-name = "Tutoring"
+name = "Writing Center tutoring"
 category = "learning"
-summary = "Tutoring outside class to help with your courses."
-who = "Students."
+summary = "Free one-on-one help with any writing or public speaking project, in person or online."
+who = "All Hood undergraduate and graduate students"
+how = "Visit the Writing Center, or use ThinkingStorm online"
 source = "https://www.hood.edu/academics/josephine-steiner-student-success-center/tutoring/writing-center"
 checked = 2026-12-30
 found_by = "script"
@@ -15,7 +16,8 @@ found_by = "script"
 name = "Counselling"
 category = "health"
 summary = "Talk with a counsellor through the school."
-who = "Students."
+who = "Hood graduate students"
+how = "Contact Hood Counseling Services (see the GradCare page)"
 source = "https://www.hood.edu/hood-community/hood-college-health-wellness/gradcare"
 checked = 2026-12-30
 found_by = "script"
@@ -24,16 +26,8 @@ found_by = "script"
 name = "Campus gym"
 category = "health"
 summary = "Use of the campus fitness or recreation center."
-who = "Students."
-source = "https://www.hood.edu/hood-community/hood-college-health-wellness/gradcare"
-checked = 2026-12-30
-found_by = "script"
-
-[[offers]]
-name = "Bus, shuttle or transit rides"
-category = "transport"
-summary = "Rides on a campus shuttle or local public transport."
-who = "Students."
+who = "Hood graduate students"
+how = "Use the gym and pool at Hodson Fitness Center"
 source = "https://www.hood.edu/hood-community/hood-college-health-wellness/gradcare"
 checked = 2026-12-30
 found_by = "script"

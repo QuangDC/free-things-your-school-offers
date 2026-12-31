@@ -13,7 +13,7 @@ Details for each one are under its field below.
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.jccmi.edu/current-students/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.jccmi.edu/current-students/)**: Tutoring outside class to help with your courses. Go to the Student Achievement Center. *For: Jackson College students.* Checked 2026-12-30 ✅ 🤖
 
 ## Food · 1
 

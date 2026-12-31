@@ -8,7 +8,7 @@ category = "transport"
 summary = "Shuttle between the Hamilton and Tauranga campuses."
 who = "Enrolled students who need the other campus for study or a university event."
 how = "Register by email, then book a seat in advance."
-limits = "First come, first served; repeated no-shows can end your registration."
+limits = "Weekdays in teaching weeks only; first come, first served; repeated no-shows can end registration"
 source = "https://www.waikato.ac.nz/students/transport/kaimai-shuttle/"
 checked = 2026-12-30
 
@@ -25,8 +25,10 @@ checked = 2026-12-30
 [[offers]]
 name = "Free printing"
 category = "printing"
-summary = "A number of free printed pages or free printing on campus."
+summary = "About 500 pages of free printing a year."
 who = "Students."
+how = "Print via Follow Me and swipe your student ID at any campus MFD"
+limits = "About 500 pages a year; you must be fully enrolled"
 source = "https://www.waikato.ac.nz/students/support-services/student-ict/printing/"
 checked = 2026-12-30
 found_by = "script"

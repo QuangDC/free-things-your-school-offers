@@ -11,4 +11,4 @@
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://www.cecil.edu/campus-life/directions-parking-transportation)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Bus, shuttle or transit rides](https://www.cecil.edu/campus-life/directions-parking-transportation)**: Free rides on Cecil Transit. Show your Cecil College Student ID on Cecil Transit. *For: Cecil College students.* Checked 2026-12-30 ✅ 🤖

@@ -5,17 +5,18 @@ website = "https://www.mnstate.edu/"
 [[offers]]
 name = "Tutoring"
 category = "learning"
-summary = "Tutoring outside class to help with your courses."
+summary = "Free drop-in and appointment tutoring and writing support."
 who = "Students."
+how = "Check the schedule by subject, then drop in or book an appointment."
 source = "https://www.mnstate.edu/academics/support/asc/tutoring"
 checked = 2026-12-30
 found_by = "script"
 
 [[offers]]
-name = "Bus, shuttle or transit rides"
+name = "Free MAT bus rides"
 category = "transport"
-summary = "Rides on a campus shuttle or local public transport."
-who = "Students."
+summary = "Free MAT bus rides anywhere in Moorhead and Fargo."
+who = "MSUM students."
 source = "https://www.mnstate.edu/student-life"
 checked = 2026-12-30
 found_by = "script"

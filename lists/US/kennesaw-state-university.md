@@ -7,7 +7,7 @@
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://campus.kennesaw.edu/colleges-departments/ccse/labs/tutoring-lab.php)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://campus.kennesaw.edu/colleges-departments/ccse/labs/tutoring-lab.php)**: Laptops provided by the school. CCSE students only. Borrow from Svetlana Dimova, room 2119B, J Building, Marietta Campus. *For: Students of the College of Computing and Software Engineering (CCSE).* Checked 2026-12-30 ❔ 🤖
 
 ## Food · 1
 
@@ -19,4 +19,4 @@
 
 ## Legal, tax and money help · 1
 
-- **[Tax return help](https://campus.kennesaw.edu/current-students/student-affairs/wellbeing/)**: Help with preparing a tax return. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
+- **[Tax return help](https://campus.kennesaw.edu/current-students/student-affairs/wellbeing/)**: Help with preparing a tax return. Get it through Wise Wallets, KSU's financial wellness programme (IRS VITA with United Way). *For: Students and staff.* Checked 2026-12-30 ✅ 🤖

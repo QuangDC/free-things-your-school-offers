@@ -5,17 +5,20 @@ website = "https://www.mst.edu/"
 [[offers]]
 name = "Tutoring"
 category = "learning"
-summary = "Tutoring outside class to help with your courses."
-who = "Students."
+summary = "Free drop-in, group and one-on-one peer tutoring."
+who = "Missouri S&T students."
+how = "Drop in using the schedule, visit a learning center, or book through Knack."
 source = "https://ssc.mst.edu/tutoring/"
 checked = 2026-12-30
 found_by = "script"
 
 [[offers]]
-name = "Campus gym"
+name = "Student Recreation Center"
 category = "health"
-summary = "Use of the campus fitness or recreation center."
-who = "Students."
+summary = "Free fitness center, Olympic-sized pool, track and courts."
+who = "All Missouri S&T students."
+how = "Visit the Student Recreation Center."
+limits = "Closed on holidays."
 source = "https://www.mst.edu/campus-life/"
 checked = 2026-12-30
 found_by = "script"
@@ -23,8 +26,9 @@ found_by = "script"
 [[offers]]
 name = "Counselling"
 category = "health"
-summary = "Talk with a counsellor through the school."
-who = "Students."
+summary = "Free, confidential individual and group counseling."
+who = "Missouri S&T students."
+how = "Contact Student Well-Being at G1 Parker Hall, 573-341-4211."
 source = "https://wellbeing.mst.edu/counseling/"
 checked = 2026-12-30
 found_by = "script"

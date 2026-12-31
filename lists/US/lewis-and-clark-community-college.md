@@ -17,4 +17,4 @@ Details for each one are under its field below.
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.lc.edu/student-services/veteran-services.html)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.lc.edu/student-services/veteran-services.html)**: Tutoring outside class to help with your courses. Free tutoring covers many academic fields. Go to the Student Success Center. *For: Students.* Checked 2026-12-30 ✅ 🤖

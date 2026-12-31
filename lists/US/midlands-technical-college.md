@@ -13,13 +13,13 @@ Details for each one are under its field below.
 
 ## Help with classes · 2
 
-- **[Tutor.com](https://www.midlandstech.edu/student-resources/academic-success-center/asc-online-tutoring-tutorcom)**: Live online tutoring. *For: Students.* Checked 2026-12-30 ❔ 🤖
-- **[Tutoring](https://www.midlandstech.edu/student-resources/academic-success-center)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutor.com](https://www.midlandstech.edu/student-resources/academic-success-center/asc-online-tutoring-tutorcom)**: Free 24/7 live online tutoring and writing draft review. Open your course in D2L, click More, then select Tutor.com. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Tutoring](https://www.midlandstech.edu/student-resources/academic-success-center)**: Free on-campus and online tutoring. Visit the Academic Success Center (Airport AC 151 or Beltline) or use Tutor.com. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://www.midlandstech.edu/transportation-mtc-students)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Free COMET bus rides](https://www.midlandstech.edu/transportation-mtc-students)**: Ride any COMET bus route for free. Show your student ID to the driver; routes are in the COMET app. *For: MTC students.* Checked 2026-12-30 ✅ 🤖
 
 ## Food · 1
 
-- **[Maverick Market campus pantry](https://www.midlandstech.edu/maverickmarket)**: Free on-campus pantry at Midlands Tech that gives snacks and essentials to students, funded by donations. Access through the college intranet, then visit Maverick Market on campus. *For: MTC students.* Checked 2026-12-31 ✅ 🤖
+- **[Maverick Market campus pantry](https://www.midlandstech.edu/maverickmarket)**: Free on-campus pantry at Midlands Tech that gives snacks and essentials to students, funded by donations. Visit Maverick Market on campus; contact mavmarket@midlandstech.edu. *For: MTC students.* Checked 2026-12-31 ✅ 🤖

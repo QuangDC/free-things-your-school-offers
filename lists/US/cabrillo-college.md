@@ -11,9 +11,9 @@
 
 Details for each one are under its field below.
 
-## Design, art, film and media · 1
+## Science, maths and data · 1
 
-- **[Camera and equipment loans](https://www.cabrillo.edu/learning-centers/)**: Borrow equipment such as cameras, projectors or calculators. *For: Students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ✅ 🤖
+- **[Calculator loans](https://www.cabrillo.edu/learning-centers/)**: Borrow a graphing or scientific calculator for the semester. Semester loan. Pick up at the ILC, room A210. *For: Students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ✅ 🤖
 
 ## Papers, notes and storage · 1
 
@@ -21,15 +21,15 @@ Details for each one are under its field below.
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.cabrillo.edu/learning-centers/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.cabrillo.edu/learning-centers/)**: Tutoring outside class to help with your courses. Drop in for math, English or STEM tutoring, or book multi-subject tutoring. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Printing · 1
 
-- **[Free printing](https://www.cabrillo.edu/watsonville-center/watsonville-computer-technology-center/)**: A number of free printed pages or free printing on campus. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Free printing](https://www.cabrillo.edu/watsonville-center/watsonville-computer-technology-center/)**: A number of free printed pages or free printing on campus. Print at the Watsonville Computer Technology Center, room A310. *For: Currently enrolled Cabrillo students.* Checked 2026-12-30 ✅ 🤖
 
 ## Legal, tax and money help · 1
 
-- **[Legal help](https://www.cabrillo.edu/studentequity/dream-resource-program/free-immigration-legal-services/)**: Basic legal advice or help. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
+- **[Immigration legal services](https://www.cabrillo.edu/studentequity/dream-resource-program/free-immigration-legal-services/)**: Free immigration legal services from CAB's Santa Cruz Immigration Project. Immigration matters only. Book an appointment from the page. *For: Students, staff and faculty.* Checked 2026-12-30 ✅ 🤖
 
 ## Everything else · 1
 

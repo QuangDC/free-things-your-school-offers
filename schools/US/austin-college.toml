@@ -7,6 +7,7 @@ name = "New York Times"
 category = "news"
 summary = "Digital access to the New York Times."
 who = "Students."
+how = "Activate the pass at myaccount.nytimes.com/grouppass/access; first create the account on the AC network."
 source = "https://aclibrary.austincollege.edu/nytimespass"
 checked = 2026-12-30
 found_by = "script"

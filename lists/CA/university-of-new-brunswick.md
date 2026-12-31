@@ -18,4 +18,4 @@ Details for each one are under its field below.
 ## Health, counselling and gym · 2
 
 - **[Counselling](https://www.unb.ca/studentlife/support.html)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
-- **[Togetherall](https://www.unb.ca/sas/wellness/counselling/togetherall.html)**: Anonymous online peer support for mental health. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Togetherall](https://www.unb.ca/sas/wellness/counselling/togetherall.html)**: Anonymous online peer support for mental health. Age 16 or over. Create a Togetherall account with your UNB student email. *For: Students.* Checked 2026-12-30 ✅ 🤖

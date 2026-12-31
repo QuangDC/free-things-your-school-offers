@@ -13,7 +13,7 @@ Details for each one are under its field below.
 
 ## Food · 1
 
-- **[Food pantry](https://southbend.iu.edu/students/student-support-services/aes/index.html)**: Groceries from the school's food pantry. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
+- **[Food pantry](https://southbend.iu.edu/students/student-support-services/aes/index.html)**: Groceries from the school's food pantry. For those struggling with food insecurity. Northside Hall Room 020; 574-520-5541 or tft@iu.edu. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 2
 

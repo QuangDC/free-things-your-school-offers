@@ -5,8 +5,9 @@ website = "https://www.captechu.edu/"
 [[offers]]
 name = "Bus, shuttle or transit rides"
 category = "transport"
-summary = "Rides on a campus shuttle or local public transport."
+summary = "Free shuttle to the metro, grocery store and local entertainment."
 who = "Students."
+limits = "Fridays and Saturdays, noon to 8 p.m.; loops every two hours."
 source = "https://www.captechu.edu/student-experience/campus-life"
 checked = 2026-12-30
 found_by = "script"

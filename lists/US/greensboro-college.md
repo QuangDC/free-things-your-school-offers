@@ -13,15 +13,15 @@ Details for each one are under its field below.
 
 ## Business, economics and marketing · 1
 
-- **[LinkedIn Learning](https://www.greensboro.edu/academics/student-success/career-personal-development/linkedin-learning/)**: Online video courses on business, software and creative skills. *For: Students.* Also for: Help with classes, Finding a job. Checked 2026-12-30 ✅ 🤖
+- **[LinkedIn Learning](https://www.greensboro.edu/academics/student-success/career-personal-development/linkedin-learning/)**: Online video courses on business, software and creative skills. Log in to LinkedIn Learning with your Greensboro College email and password. *For: Students.* Also for: Help with classes, Finding a job. Checked 2026-12-30 ✅ 🤖
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://www.greensboro.edu/library/collection-development-plan/)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://www.greensboro.edu/library/collection-development-plan/)**: Laptops provided by the school. Up to 30 days, renewable, due at semester end; you pay for damage. Reserve with the Rental Request Form or walk in to Jones Library. *For: Students.* Checked 2026-12-30 ❔ 🤖
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.greensboro.edu/academics/student-success/sip-tutoring/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.greensboro.edu/academics/student-success/sip-tutoring/)**: Tutoring outside class to help with your courses. Check the PEAK peer tutoring schedule or email lisa.alley@greensboro.edu. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Printing · 1
 
@@ -29,4 +29,4 @@ Details for each one are under its field below.
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.greensboro.edu/current-students/health-services/counseling-services/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.greensboro.edu/current-students/health-services/counseling-services/)**: Talk with a counsellor through the school. Email counseling@greensboro.edu to make an appointment. *For: Students.* Checked 2026-12-30 ✅ 🤖

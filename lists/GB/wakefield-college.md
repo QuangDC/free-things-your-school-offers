@@ -7,4 +7,4 @@
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.heartofyorkshire.ac.uk/students/information-for-current-students/safeguarding)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.heartofyorkshire.ac.uk/students/information-for-current-students/safeguarding)**: Talk with a counsellor through the school. Speak to a tutor, Student Group Leader or the Student Experience Team. *For: Students.* Checked 2026-12-30 ✅ 🤖

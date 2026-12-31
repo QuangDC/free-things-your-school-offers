@@ -16,6 +16,7 @@ name = "Mango Languages online courses via library"
 category = "library"
 summary = "Online language courses in over 70 languages, free through the university library."
 who = "Saint Paul University library users, including students"
+how = "Create a free Mango account following the steps linked on the library page."
 source = "https://ustpaul.ca/en/jean-leon-allie-library-and-archives/"
 checked = 2026-12-31
 found_by = "script"

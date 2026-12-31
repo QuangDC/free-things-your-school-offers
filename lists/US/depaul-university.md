@@ -13,8 +13,8 @@ Details for each one are under its field below.
 
 ## Business, economics and marketing · 1
 
-- **[LinkedIn Learning](https://offices.depaul.edu/information-services/getting-started/Pages/free-software-current-students.aspx)**: Online video courses on business, software and creative skills. *For: Students and staff.* Also for: Help with classes, Finding a job. Checked 2026-12-30 ✅ 🤖
+- **[LinkedIn Learning](https://offices.depaul.edu/information-services/getting-started/Pages/free-software-current-students.aspx)**: Online video courses on business, software and creative skills. Follow the LinkedIn Learning login instructions on the DePaul software page. *For: DePaul students, faculty and staff.* Also for: Help with classes, Finding a job. Checked 2026-12-30 ✅ 🤖
 
 ## Papers, notes and storage · 1
 
-- **[Microsoft 365](https://offices.depaul.edu/information-services/getting-started/Pages/free-software-current-students.aspx)**: Microsoft Office apps such as Word, Excel and PowerPoint. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Microsoft 365](https://offices.depaul.edu/information-services/getting-started/Pages/free-software-current-students.aspx)**: Microsoft Office apps such as Word, Excel and PowerPoint. Log in at office365.depaul.edu with your BlueKey email and password, then use or install Office. *For: All current DePaul students.* Checked 2026-12-30 ❔ 🤖

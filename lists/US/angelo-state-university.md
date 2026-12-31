@@ -13,7 +13,7 @@ Details for each one are under its field below.
 
 ## Business, economics and marketing · 1
 
-- **[Coursera](https://www.angelo.edu/academics/coursera.php)**: Online courses and career certificates. *For: Students and staff.* Also for: Help with classes. Checked 2026-12-30 ✅ 🤖
+- **[Coursera](https://www.angelo.edu/academics/coursera.php)**: Online courses and career certificates. Courses outside the Career Academy programme may cost extra. Sign in with your Angelo State username and password. *For: Students and staff.* Also for: Help with classes. Checked 2026-12-30 ✅ 🤖
 
 ## Papers, notes and storage · 1
 
@@ -21,8 +21,8 @@ Details for each one are under its field below.
 
 ## Food · 1
 
-- **[Food pantry](https://www.angelo.edu/support/basic-needs/ram-pantry/dual-credit.php)**: Groceries from the school's food pantry. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Food pantry](https://www.angelo.edu/support/basic-needs/ram-pantry/dual-credit.php)**: Groceries from the school's food pantry. Currently enrolled ASU students facing a hard financial time. Visit the University Center, Multicultural Center, Room 114 C. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[TimelyCare](https://www.angelo.edu/current-students/counseling-services/timelycare.php)**: Online counselling and health support. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[TimelyCare](https://www.angelo.edu/current-students/counseling-services/timelycare.php)**: Online counselling and health support. Texas students get no medical care or scheduled counselling; services differ outside Texas. Register with your school email. *For: Students.* Checked 2026-12-30 ✅ 🤖

@@ -45,8 +45,10 @@ checked = 2026-12-30
 [[offers]]
 name = "Counselling"
 category = "health"
-summary = "Talk with a counsellor through the school."
-who = "Students."
+summary = "Free, confidential short-term counselling and wellbeing services from UNSW Psychology & Wellness."
+who = "Currently enrolled UNSW students"
+how = "Book an appointment with Psychology & Wellness."
+limits = "Short-term counselling only; follow-up sessions depend on your needs."
 source = "https://www.unsw.edu.au/student/support/health-wellbeing/mental-health/counselling"
 checked = 2026-12-30
 found_by = "script"

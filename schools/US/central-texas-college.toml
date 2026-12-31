@@ -3,19 +3,12 @@ country = "US"
 website = "https://www.ctcd.edu/"
 
 [[offers]]
-name = "Campus gym"
-category = "health"
-summary = "Use of the campus fitness or recreation center."
-who = "Students."
-source = "https://www.ctcd.edu/locations/central-campus/fitness-sports/intramurals/"
-checked = 2026-12-30
-found_by = "script"
-
-[[offers]]
 name = "Laptops for students"
 category = "hardware"
 summary = "Laptops provided by the school."
 who = "Students."
+how = "Check out at the multimedia lab, first floor of the library, east wing."
+limits = "Three hours, inside the library only; printing is charged."
 source = "https://www.ctcd.edu/academics/library/multimedia-lab/"
 checked = 2026-12-30
 found_by = "script"

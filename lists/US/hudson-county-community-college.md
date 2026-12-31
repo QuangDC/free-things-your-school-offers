@@ -7,7 +7,7 @@
 
 ## Software and subscriptions · 2
 
-[Microsoft 365](https://www.hccc.edu/administration/its/office-365.html), [Tutoring and 24/7 Brainfuse Writing Lab](https://www.hccc.edu/student-success/tutoring-services.html)
+[Microsoft 365 web apps](https://www.hccc.edu/administration/its/office-365.html), [Tutoring and 24/7 Brainfuse Writing Lab](https://www.hccc.edu/student-success/tutoring-services.html)
 
 Details for each one are under its field below.
 
@@ -17,7 +17,7 @@ Details for each one are under its field below.
 
 ## Papers, notes and storage · 1
 
-- **[Microsoft 365](https://www.hccc.edu/administration/its/office-365.html)**: Full Microsoft Office suite for home use, plus web apps. Students may only use the web version; full version valid only while a current student. Install from the Office 365 section of the ITS Guides page. *For: All HCCC students.* Checked 2026-12-31 ❔ 🤖
+- **[Microsoft 365 web apps](https://www.hccc.edu/administration/its/office-365.html)**: Word, Excel and PowerPoint online, a 50 GB email inbox and 1 TB of OneDrive storage. Web versions only for students; no desktop install. Sign in to your HCCC Office 365 account. *For: All HCCC students.* Checked 2026-12-31 ❔ 🤖
 
 ## Food · 1
 

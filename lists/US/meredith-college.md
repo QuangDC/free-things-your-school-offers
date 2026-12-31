@@ -14,7 +14,7 @@ Details for each one are under its field below.
 ## Papers, notes and storage · 2
 
 - **[Antivirus software download](https://www.meredith.edu/technology-services/campus-software/)**: Antivirus software that any student can download for free from the MyMeredith portal. Download it from the MyMeredith portal. *For: Any Meredith College student.* Checked 2026-12-31 ✅ 🤖
-- **[Microsoft 365](https://www.meredith.edu/technology-services/campus-software/)**: Microsoft Office apps such as Word, Excel and PowerPoint. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
+- **[Microsoft 365](https://www.meredith.edu/technology-services/campus-software/)**: Microsoft Office apps such as Word, Excel and PowerPoint. In MyMeredith go to Technology Services, then Campus Software. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
 
 ## Everything else · 1
 

@@ -7,8 +7,8 @@
 
 ## Help with classes · 1
 
-- **[Tutoring](https://eicc.edu/services-support/student-success/tutoring/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://eicc.edu/services-support/student-success/tutoring/)**: Free tutoring in person at each campus and online. Stop by a campus tutoring center or schedule a virtual visit. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://eicc.edu/eicc-for/current-students/)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Bus, shuttle or transit rides](https://eicc.edu/eicc-for/current-students/)**: Free bus rides to classes in the Quad Cities with your student ID. Show your Scott Community College ID; it needs a one-year valid-from/to date. *For: Scott Community College students.* Checked 2026-12-30 ✅ 🤖

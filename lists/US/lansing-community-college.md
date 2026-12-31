@@ -11,9 +11,9 @@
 
 Details for each one are under its field below.
 
-## Design, art, film and media · 1
+## Science, maths and data · 1
 
-- **[Camera and equipment loans](https://www.lcc.edu/library/borrow/index.html)**: Borrow equipment such as cameras, projectors or calculators. *For: Students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
+- **[Calculator and Library of Things loans](https://www.lcc.edu/library/borrow/index.html)**: Borrow calculators and other items from the library's Library of Things. Up to 25 items at once; lost or damaged items are charged. Take the item to the 1st floor Library Checkout Desk with a photo ID. *For: LCC students, faculty and staff.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
 
 ## Writing, languages, journalism and humanities · 1
 
@@ -21,17 +21,17 @@ Details for each one are under its field below.
 
 ## Papers, notes and storage · 1
 
-- **[Microsoft 365](https://www.lcc.edu/library/study-spaces-and-tech/computers-software.html)**: Microsoft Office apps such as Word, Excel and PowerPoint. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Microsoft 365](https://www.lcc.edu/library/study-spaces-and-tech/computers-software.html)**: Microsoft Office apps such as Word, Excel and PowerPoint. Free access is to Office 365 online. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://www.lcc.edu/library/borrow/index.html)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://www.lcc.edu/library/borrow/index.html)**: Laptops provided by the school. Loans are for one semester or two hours. Check out at the 1st floor Library Checkout Desk with a photo ID. *For: LCC students, faculty and staff.* Checked 2026-12-30 ❔ 🤖
 
 ## Food · 1
 
-- **[Food pantry](https://www.lcc.edu/students/index.html)**: Groceries from the school's food pantry. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Food pantry](https://www.lcc.edu/students/index.html)**: Groceries from the school's food pantry. *For: Students enrolled in classes this semester.* Checked 2026-12-30 ❔ 🤖
 
 ## Health, counselling and gym · 2
 
-- **[Campus gym](https://www.lcc.edu/campuslife/open-gym.html)**: Use of the campus fitness or recreation center. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
-- **[Counselling](https://www.lcc.edu/services/counseling/index.html)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Campus gym](https://www.lcc.edu/campuslife/open-gym.html)**: Open Gym basketball and walking/running at Gannon Gymnasium. Tuesdays, Thursdays and Fridays 10am-noon only. Bring your STAR Card and sign the activity waiver at Gannon Gymnasium. *For: Current LCC students, faculty and staff.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.lcc.edu/services/counseling/index.html)**: Talk with a counsellor through the school. Short-term, usually 10 sessions or less; Uwill teletherapy limited to 3 sessions. Book online, call 517-483-1924 or visit the Center for Student Support. *For: Currently enrolled LCC students.* Checked 2026-12-30 ✅ 🤖

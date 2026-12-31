@@ -3,33 +3,6 @@ country = "GB"
 website = "https://www.bcu.ac.uk/"
 
 [[offers]]
-name = "Legal help"
-category = "other"
-summary = "Basic legal advice or help."
-who = "Students."
-source = "https://www.bcu.ac.uk/subject-areas/law/law-clinic/get-free-legal-advice"
-checked = 2026-12-30
-found_by = "script"
-
-[[offers]]
-name = "Laptops for students"
-category = "hardware"
-summary = "Laptops provided by the school."
-who = "Students."
-source = "https://www.bcu.ac.uk/library/services-and-support/borrow-renew-return"
-checked = 2026-12-30
-found_by = "script"
-
-[[offers]]
-name = "Counselling"
-category = "health"
-summary = "Talk with a counsellor through the school."
-who = "Students."
-source = "https://www.bcu.ac.uk/subject-areas/psychology/counselling-clinic"
-checked = 2026-12-30
-found_by = "script"
-
-[[offers]]
 name = "Microsoft 365"
 category = "software"
 summary = "Office 365 suite (Word, Excel, PowerPoint, Teams) that BCU students can use at no charge after signing in."

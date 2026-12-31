@@ -7,6 +7,7 @@ name = "Laptops for students"
 category = "hardware"
 summary = "Laptops provided by the school."
 who = "Students."
+how = "Borrow from the North Oshawa or Social Science, Humanities and Education library."
 source = "https://ontariotechu.ca/sites/library/services/equipment-loans.php"
 checked = 2026-12-30
 found_by = "script"

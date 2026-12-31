@@ -7,7 +7,7 @@
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://myport.port.ac.uk/it-support/student-it-support/university-computers-and-laptop-borrowing)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://myport.port.ac.uk/it-support/student-it-support/university-computers-and-laptop-borrowing)**: Laptops provided by the school. Up to 12 hours; must stay in the building where borrowed; replacement fee if damaged or not returned. Use your student card at the self-service laptop lockers. *For: Students.* Checked 2026-12-30 ❔ 🤖
 
 ## Getting around · 1
 

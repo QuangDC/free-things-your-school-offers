@@ -13,7 +13,7 @@ Details for each one are under its field below.
 
 ## Writing, languages, journalism and humanities · 1
 
-- **[New York Times](https://library.albion.edu/new-york-times-albion-college)**: Digital access to the New York Times. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
+- **[New York Times](https://library.albion.edu/new-york-times-albion-college)**: Digital access to the New York Times. Renew yearly from campus; no e-reader editions or Crosswords. Activate with your albion.edu email while on the campus network. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
 
 ## Papers, notes and storage · 1
 
@@ -21,7 +21,7 @@ Details for each one are under its field below.
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://www.albion.edu/student-life/accessibility-support/)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://www.albion.edu/student-life/accessibility-support/)**: Laptops provided by the school. Ask at the Cutler Center in the Stockwell-Mudd Library. *For: Students.* Checked 2026-12-30 ❔ 🤖
 
 ## Health, counselling and gym · 1
 

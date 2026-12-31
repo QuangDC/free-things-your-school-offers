@@ -3,10 +3,12 @@ country = "US"
 website = "https://www.csuci.edu/"
 
 [[offers]]
-name = "Legal help"
+name = "Immigration legal services"
 category = "other"
-summary = "Basic legal advice or help."
-who = "Students and staff."
+summary = "Free immigration legal services from attorneys and paralegals."
+who = "CSU students, employees and their immediate relatives."
+how = "Email brandon.langford@csuci.edu to schedule."
+limits = "Immigration matters only."
 source = "https://www.csuci.edu/student-life/cultural-centers/center/free-immigration-legal-service.html"
 checked = 2026-12-30
 found_by = "script"

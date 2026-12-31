@@ -37,6 +37,7 @@ name = "Adobe Creative Cloud"
 category = "software"
 summary = "Adobe apps for design, photo and video."
 who = "Students."
+limits = "Only for students enrolled in units that require Adobe Creative Cloud; access is removed when you leave those units."
 source = "https://www.curtin.edu.au/students/essentials/it/software/"
 checked = 2026-12-30
 found_by = "script"

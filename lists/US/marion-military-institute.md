@@ -13,8 +13,8 @@ Details for each one are under its field below.
 
 ## Papers, notes and storage · 1
 
-- **[Microsoft 365](https://marionmilitary.edu/microsoft-office-365/)**: Microsoft Office apps such as Word, Excel and PowerPoint. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
+- **[Microsoft 365](https://marionmilitary.edu/microsoft-office-365/)**: Microsoft Office apps such as Word, Excel and PowerPoint. Up to 5 PCs/Macs and 5 tablets; ends when you leave MMI, so save your OneDrive files first. Sign in to Microsoft 365 with your ALABAMA.EDU email and choose Install Office. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://marionmilitary.edu/cadets/mmi-laptop-loaner-program/)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://marionmilitary.edu/cadets/mmi-laptop-loaner-program/)**: Loaner laptops for cadets with limited access to a computer. Up to one semester, first come first served, one per cadet; you pay up to $830 if lost or not returned. Fill in the Laptop Loaner Request Form; the Baer Memorial Library tells you when to pick it up. *For: Currently enrolled MMI cadets who lack computer access.* Checked 2026-12-30 ❔ 🤖

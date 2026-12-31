@@ -17,12 +17,12 @@ Details for each one are under its field below.
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.davenport.edu/tutoring)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.davenport.edu/tutoring)**: Free 24/7 online tutoring through Tutor.com in over 100 subjects. Use Davenport's online tutoring through Tutor.com. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://www.davenport.edu/campus-life/housing/housing-faq)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Bus, shuttle or transit rides](https://www.davenport.edu/campus-life/housing/housing-faq)**: Free shuttle for students to the main campus, Panther Woods and area stores. Check the shuttle schedule linked in the housing FAQ. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.davenport.edu/campus-life)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.davenport.edu/campus-life)**: Free counseling and health services at the school's Wellness Center. Contact the Klingenberg Wellness Center on the W.A. Lettinga Campus. *For: All currently enrolled students.* Checked 2026-12-30 ✅ 🤖

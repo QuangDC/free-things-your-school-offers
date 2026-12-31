@@ -13,8 +13,8 @@ Details for each one are under its field below.
 
 ## Papers, notes and storage · 1
 
-- **[Microsoft 365](https://is.kzoo.edu/personalcomputing/office-365/)**: Free Office 365 suite for K students: Word, Excel, PowerPoint, OneNote, Teams, plus OneDrive online file storage. *For: Current Kalamazoo College students (the page also covers faculty and staff).* Checked 2026-12-31 ✅ 🤖
+- **[Microsoft 365](https://is.kzoo.edu/personalcomputing/office-365/)**: Free Office 365 suite for K students: Word, Excel, PowerPoint, OneNote, Teams, plus OneDrive online file storage. Log in at office.com with your long-form kzoo.edu email address. *For: Current Kalamazoo College students (the page also covers faculty and staff).* Checked 2026-12-31 ✅ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.kzoo.edu/student-life/being-well-at-k/student-counseling-services/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.kzoo.edu/student-life/being-well-at-k/student-counseling-services/)**: Talk with a counsellor through the school. Email healthsv@kzoo.edu or visit Hicks Student Center, 1st floor, west wing. *For: Students.* Checked 2026-12-30 ✅ 🤖

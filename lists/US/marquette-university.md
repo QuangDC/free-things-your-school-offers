@@ -13,7 +13,7 @@ Details for each one are under its field below.
 
 ## Design, art, film and media · 1
 
-- **[Camera and equipment loans](https://www.marquette.edu/library/resources/equipment/)**: Borrow equipment such as cameras, projectors or calculators. *For: Students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
+- **[Camera and equipment loans](https://www.marquette.edu/library/resources/equipment/)**: Borrow cameras, tripods, microphones, ring lights, graphing calculators and more. Ask at the Library Services Desk on the first floor of Raynor Library. *For: Students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
 
 ## Engineering and architecture · 2
 
@@ -26,8 +26,8 @@ Details for each one are under its field below.
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://www.marquette.edu/library/resources/equipment/)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://www.marquette.edu/library/resources/equipment/)**: Laptops provided by the school. Eight hour loans. Check one out at a laptop kiosk on Raynor Library's first floor or in the Lemonis Center Commuter Lounge. *For: Students, faculty and staff.* Checked 2026-12-30 ❔ 🤖
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.marquette.edu/tutoring/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.marquette.edu/tutoring/)**: Free group tutoring for selected first and second year courses. Selected courses only; small groups hold up to 7 and allow one group per subject. See Courses We Support on the Marquette tutoring page and register there. *For: Students.* Checked 2026-12-30 ✅ 🤖

@@ -7,6 +7,7 @@ name = "Counselling"
 category = "health"
 summary = "Talk with a counsellor through the school."
 who = "Students."
+how = "Email therapy@jacksonville-college.edu."
 source = "https://www.jacksonvillecollege.edu/academic-advising-professional-counseling-services/"
 checked = 2026-12-30
 found_by = "script"

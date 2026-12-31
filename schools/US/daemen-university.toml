@@ -5,16 +5,17 @@ website = "https://www.daemen.edu/"
 [[offers]]
 name = "Microsoft 365"
 category = "software"
-summary = "Microsoft Office apps such as Word, Excel and PowerPoint."
+summary = "Online versions of Word, Excel and PowerPoint."
 who = "Students."
+limits = "Online version only."
 source = "https://www.daemen.edu/student-life/student-services/technology-services/student-parent-information"
 checked = 2026-12-30
 found_by = "script"
 
 [[offers]]
-name = "Bus, shuttle or transit rides"
+name = "Daemen campus shuttles"
 category = "transport"
-summary = "Rides on a campus shuttle or local public transport."
+summary = "Free Daemen shuttles; public transit NFTA passes are only reduced cost."
 who = "Students."
 source = "https://www.daemen.edu/student-life/student-activities/commuter-resources"
 checked = 2026-12-30
@@ -25,6 +26,7 @@ name = "Period products"
 category = "health"
 summary = "Pads and tampons on campus."
 who = "Students."
+how = "Visit the Campus Care Cupboard at the HOPE center."
 source = "https://www.daemen.edu/student-life/hope-center"
 checked = 2026-12-30
 found_by = "script"

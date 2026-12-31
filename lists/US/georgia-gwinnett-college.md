@@ -17,7 +17,7 @@ Details for each one are under its field below.
 
 ## Business, economics and marketing · 1
 
-- **[LinkedIn Learning](https://itservices.ggc.edu/software-and-online-services/linkedin-learning/)**: Online video courses and learning paths on many work and tech skills, open through the college IT services page. Single videos in collections give no certificate; some learning paths give one on completion. *For: Anyone with a GGC account, including students.* Also for: Help with classes, Finding a job. Checked 2026-12-31 ✅ 🤖
+- **[LinkedIn Learning](https://itservices.ggc.edu/software-and-online-services/linkedin-learning/)**: Online video courses and learning paths on many work and tech skills, open through the college IT services page. Single videos in collections give no certificate; some learning paths give one on completion. Log in to LinkedIn Learning with your GGC account. *For: Anyone with a GGC account, including students.* Also for: Help with classes, Finding a job. Checked 2026-12-31 ✅ 🤖
 
 ## Papers, notes and storage · 1
 
@@ -25,4 +25,4 @@ Details for each one are under its field below.
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.ggc.edu/student-life/bewellggc)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.ggc.edu/student-life/bewellggc)**: Talk with a counsellor through the school. Stop by the CAPS office or call 678-407-5592. *For: Students.* Checked 2026-12-30 ✅ 🤖

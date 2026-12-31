@@ -22,11 +22,11 @@ Details for each one are under its field below.
 
 ## Engineering and architecture · 1
 
-- **[MATLAB](https://www.csus.edu/information-resources-technology/software-catalog/index.html)**: Numeric computing and coding platform with Simulink and add-on toolboxes. Download from the Sac State software catalog or request an account. *For: Sac State students (virtual lab note says free for all students).* Also for: Science, maths and data. Checked 2026-12-31 ✅ 🤖
+- **[MATLAB](https://www.csus.edu/information-resources-technology/software-catalog/index.html)**: Numeric computing and coding platform with Simulink and add-on toolboxes. Download from the Sac State software catalog or request an account. *For: Sac State students, faculty and staff.* Also for: Science, maths and data. Checked 2026-12-31 ✅ 🤖
 
 ## Papers, notes and storage · 2
 
-- **[Microsoft 365](https://www.csus.edu/information-resources-technology/software-catalog/index.html)**: Office apps such as Word, Excel and PowerPoint for personal devices. Up to 5 personal devices. Download Office 365 Apps to your personal devices (see Office 365 instructions). *For: Sac State community (listed as a student course tool).* Checked 2026-12-31 ✅ 🤖
+- **[Microsoft 365](https://www.csus.edu/information-resources-technology/software-catalog/index.html)**: Office apps such as Word, Excel and PowerPoint for personal devices. Up to 5 personal devices. Download Office 365 Apps to your personal devices (see Office 365 instructions). *For: Sac State students, faculty and staff.* Checked 2026-12-31 ✅ 🤖
 - **[Microsoft Copilot](https://www.csus.edu/information-resources-technology/campus-tech-resources/student-tech-resources.html)**: Microsoft AI assistant for creating, searching and learning. Visit copilot.microsoft.com and sign in with your Sac State email. *For: Sac State users with a Sac State email.* Also for: AI tools. Checked 2026-12-31 ✅ 🤖
 
 ## AI tools · 1
@@ -35,4 +35,4 @@ Details for each one are under its field below.
 
 ## Health, counselling and gym · 1
 
-- **[TimelyCare](https://www.csus.edu/student-life/health-counseling/timely-care.html)**: Online counselling and health support. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[TimelyCare](https://www.csus.edu/student-life/health-counseling/timely-care.html)**: Online counselling and health support. For times when the on-campus health and counseling services are closed. Register with your Sac State email at timelycare.com/csus or in the TimelyCare app. *For: All currently enrolled Sac State students.* Checked 2026-12-30 ✅ 🤖

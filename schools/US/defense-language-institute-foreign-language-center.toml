@@ -5,8 +5,9 @@ website = "https://www.dliflc.edu/"
 [[offers]]
 name = "Bus, shuttle or transit rides"
 category = "transport"
-summary = "Rides on a campus shuttle or local public transport."
+summary = "Free shuttle between the Presidio of Monterey and the Ord Military Community (OMC)."
 who = "Students."
+limits = "Monday to Friday, 7:00-17:30. Mainly for people who live at OMC and work or study at the Presidio."
 source = "https://www.dliflc.edu/about/student-life/"
 checked = 2026-12-30
 found_by = "script"

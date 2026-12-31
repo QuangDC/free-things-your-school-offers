@@ -7,6 +7,7 @@ name = "Career closet"
 category = "career"
 summary = "Professional clothes for interviews and career events."
 who = "Students."
+how = "Visit Veronica Hall, Monday to Friday 8-4:30, or email SOLAR@alvernia.edu"
 source = "https://www.alvernia.edu/current-students/solar-culture-care/alvernia-university-career-closet"
 checked = 2026-12-30
 found_by = "script"

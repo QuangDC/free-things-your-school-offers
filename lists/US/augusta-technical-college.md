@@ -7,7 +7,7 @@
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://www.augustatech.edu/student-resources/stu-docs-forms.cms)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://www.augustatech.edu/student-resources/stu-docs-forms.cms)**: Laptops provided by the school. Submit the Student Laptop Lending Application (Etrieve form). *For: Students.* Checked 2026-12-30 ❔ 🤖
 
 ## Help with classes · 1
 
@@ -15,4 +15,4 @@
 
 ## Food · 1
 
-- **[Food pantry](https://www.augustatech.edu/paws-pantry.cms)**: Groceries from the school's food pantry. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Food pantry](https://www.augustatech.edu/paws-pantry.cms)**: Groceries from the school's food pantry. Currently registered students only; Augusta Campus, Building 1300. Submit the Paws Pantry Request form; a representative then arranges pickup. *For: Students.* Checked 2026-12-30 ✅ 🤖

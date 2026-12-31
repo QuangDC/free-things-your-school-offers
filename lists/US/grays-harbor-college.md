@@ -13,7 +13,7 @@ Details for each one are under its field below.
 
 ## Papers, notes and storage · 1
 
-- **[Microsoft 365](https://www.ghc.edu/student-services/microsoft-office)**: Microsoft Office apps such as Word, Excel and PowerPoint. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Microsoft 365](https://www.ghc.edu/student-services/microsoft-office)**: Microsoft Office apps such as Word, Excel and PowerPoint. Sign in at portal.office.com with your MyGHC email and choose Install Office. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Food · 1
 

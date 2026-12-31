@@ -21,19 +21,19 @@ Details for each one are under its field below.
 
 ## Help with classes · 1
 
-- **[Tutoring](https://inside.montclair.edu/resources/academic-success-and-tutoring)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://inside.montclair.edu/resources/academic-success-and-tutoring)**: Free tutoring, academic coaching and supplemental instruction. Book in Navigate or visit Sprague Library room 138. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Printing · 1
 
-- **[Free printing](https://inside.montclair.edu/campus-life-and-recreation/commuter-life-office)**: A number of free printed pages or free printing on campus. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Free printing](https://inside.montclair.edu/campus-life-and-recreation/commuter-life-office)**: A number of free printed pages or free printing on campus. Print at University Hall or Sprague Library. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://inside.montclair.edu/administration/university-facilities/parking-services/resident-commuter-parking)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Bus, shuttle or transit rides](https://inside.montclair.edu/administration/university-facilities/parking-services/resident-commuter-parking)**: Free campus shuttle from outer parking lots to the core of campus. Board the shuttle at Lot 45, 60, 61 or 62. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Food · 1
 
-- **[Food pantry](https://inside.montclair.edu/health-safety-wellness/hunger-free-campus/our-food-pantries)**: Groceries from the school's food pantry. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
+- **[Food pantry](https://inside.montclair.edu/health-safety-wellness/hunger-free-campus/our-food-pantries)**: Groceries from the school's food pantry. Items depend on current inventory. Register on PantrySoft, then visit Blanton Hall 1200 or Talbott Hall T0003 (Bloomfield). *For: Students, faculty and staff.* Checked 2026-12-30 ✅ 🤖
 
 ## Finding a job · 1
 

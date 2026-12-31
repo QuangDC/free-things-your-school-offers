@@ -13,7 +13,7 @@ Details for each one are under its field below.
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.arapahoe.edu/advising-support/tutoring-and-learning-resources)**: Tutoring outside class to help with your courses. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.arapahoe.edu/advising-support/tutoring-and-learning-resources)**: Tutoring outside class to help with your courses. One 30-minute and one 60-minute virtual appointment a day; NetTutor 5 hours a week. Drop in at Library & Learning Commons room M2570 or book in Navigate360. *For: Currently enrolled ACC students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 

@@ -45,6 +45,7 @@ name = "LinkedIn Learning"
 category = "learning"
 summary = "Online video courses on business, software and creative skills."
 who = "Students and staff."
+limits = "Access continues about a year after your course ends"
 source = "https://www.uwe.ac.uk/study/library/browse-resources-a-z/linkedin-learning"
 checked = 2026-12-30
 found_by = "script"

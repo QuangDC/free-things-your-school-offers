@@ -17,8 +17,8 @@ Details for each one are under its field below.
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.babson.edu/health-and-wellness/advising-and-support/peer-tutoring/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.babson.edu/health-and-wellness/advising-and-support/peer-tutoring/)**: Tutoring outside class to help with your courses. Core courses only: financial and managerial accounting, microeconomics, operations management, principles of finance. Email peertutoring@babson.edu or see the Peer Tutoring website. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.babson.edu/graduate/student-experience/health-and-wellness/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.babson.edu/graduate/student-experience/health-and-wellness/)**: Talk with a counsellor through the school. Only full-time graduate students who are in Massachusetts. *For: Full-time Babson graduate students located in Massachusetts.* Checked 2026-12-30 ✅ 🤖

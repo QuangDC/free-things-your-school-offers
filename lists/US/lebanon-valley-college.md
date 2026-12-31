@@ -17,4 +17,4 @@ Details for each one are under its field below.
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.lvc.edu/counseling-services/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.lvc.edu/counseling-services/)**: Talk with a counsellor through the school. Short-term counselling during the academic year. Use the Request for Appointment form, call 717-867-6692 or drop in weekdays 11am-noon. *For: Full-time LVC students.* Checked 2026-12-30 ✅ 🤖

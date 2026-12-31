@@ -13,15 +13,15 @@ Details for each one are under its field below.
 
 ## Design, art, film and media · 1
 
-- **[Canva Pro personal account](https://news.linfield.edu/free-canva-pro-for-linfield-students/)**: Free personal Canva Pro account for Linfield students, provided through the Canva for Campus licence. Only full-time students qualify; the article does not state an end date. *For: Full-time Linfield students.* Also for: Business, economics and marketing. Checked 2026-12-31 ✅ 🤖
+- **[Canva Pro personal account](https://news.linfield.edu/free-canva-pro-for-linfield-students/)**: Free personal Canva Pro account for Linfield students, provided through the Canva for Campus licence. Only full-time students qualify; the article does not state an end date. Sign in through Linfield's MyApps page (linfield.edu/myapps). *For: Full-time Linfield students.* Also for: Business, economics and marketing. Checked 2026-12-31 ✅ 🤖
 
 ## Writing, languages, journalism and humanities · 1
 
-- **[New York Times](https://www.linfield.edu/library/about/index.html)**: Digital access to the New York Times. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
+- **[New York Times](https://www.linfield.edu/library/about/index.html)**: Digital access to the New York Times. Sign in to your library account with your Catnet ID. *For: Linfield students, faculty and staff.* Checked 2026-12-30 ✅ 🤖
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://www.linfield.edu/library/about/index.html)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://www.linfield.edu/library/about/index.html)**: Laptops provided by the school. Borrow at the Circulation Desk at either campus with your Linfield ID. *For: Currently enrolled students and employees.* Checked 2026-12-30 ❔ 🤖
 
 ## Health, counselling and gym · 1
 

@@ -21,7 +21,7 @@ Details for each one are under its field below.
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://www.ucc.ie/en/build/commuting/)**: Rides on a campus shuttle or local public transport. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
+- **[Bus, shuttle or transit rides](https://www.ucc.ie/en/build/commuting/)**: Free shuttle from UCC Park and Ride sites. Park and Ride sites only; Black Ash runs in term time only. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
 
 ## Food · 1
 

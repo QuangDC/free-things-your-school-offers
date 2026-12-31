@@ -7,7 +7,7 @@
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.sunyacc.edu/student-success/academic-support/tutoring)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.sunyacc.edu/student-success/academic-support/tutoring)**: Tutoring outside class to help with your courses. Drop in at the Math Lab in Scoville Library or book by subject. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Getting around · 1
 
@@ -15,5 +15,5 @@
 
 ## Health, counselling and gym · 2
 
-- **[Campus gym](https://www.sunyacc.edu/campus-life/ways-get-involved)**: Use of the campus fitness or recreation center. *For: Students and staff.* Checked 2026-12-30 ❔ 🤖
-- **[Counselling](https://www.sunyacc.edu/campus-life/title-ix)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Campus gym](https://www.sunyacc.edu/campus-life/ways-get-involved)**: Use of the campus fitness or recreation center. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Counselling](https://www.sunyacc.edu/campus-life/title-ix)**: Talk with a counsellor through the school. Visit Counseling Services on the Queensbury campus. *For: Students.* Checked 2026-12-30 ✅ 🤖

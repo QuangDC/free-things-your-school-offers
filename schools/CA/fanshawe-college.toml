@@ -3,15 +3,6 @@ country = "CA"
 website = "https://www.fanshawec.ca/"
 
 [[offers]]
-name = "Bus, shuttle or transit rides"
-category = "transport"
-summary = "Rides on a campus shuttle or local public transport."
-who = "Students."
-source = "https://www.fanshawec.ca/why-fanshawe/campuses/london-downtown/faq"
-checked = 2026-12-30
-found_by = "script"
-
-[[offers]]
 name = "Counselling"
 category = "health"
 summary = "Talk with a counsellor through the school."

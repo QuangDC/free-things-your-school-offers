@@ -6,9 +6,9 @@ website = "https://www.austincc.edu"
 name = "Green Pass for CapMetro"
 category = "transport"
 summary = "A semester pass for free CapMetro bus and rail rides, which also covers Pickup on-demand vans."
-who = "Students in credit or Adult Education classes, faculty and staff."
+who = "ACC students."
 how = "Sign up for the Green Pass through the college's sustainable transportation page."
-limits = "Issued per semester; not for Continuing Education students."
+limits = "Issued per semester."
 source = "https://offices.austincc.edu/energy-and-sustainability/transportation/"
 checked = 2026-12-30
 
@@ -61,15 +61,6 @@ how = "Visit a campus Learning Lab or log in to the Upswing platform."
 limits = "ACC tutors are unlimited, but Upswing's own tutors are capped at 5 hours per semester."
 source = "https://catalog.austincc.edu/support-services-and-student-progress/persisting-in-college/student-support/"
 checked = 2026-12-30
-
-[[offers]]
-name = "Laptops for students"
-category = "hardware"
-summary = "Laptops provided by the school."
-who = "Students."
-source = "https://library.austincc.edu/gen-info/texshare-borrw-about.php"
-checked = 2026-12-30
-found_by = "script"
 
 [[offers]]
 name = "TimelyCare"

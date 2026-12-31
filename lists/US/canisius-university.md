@@ -13,8 +13,8 @@ Details for each one are under its field below.
 
 ## Food · 1
 
-- **[Food pantry](https://www.canisius.edu/student-experience/student-life-housing/dean-students-office/peteys-pantry)**: Groceries from the school's food pantry. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Food pantry](https://www.canisius.edu/student-experience/student-life-housing/dean-students-office/peteys-pantry)**: Free food, hygiene products and household supplies from Petey's Pantry. Visit room 201 on the second floor of the Winter Student Center during pantry hours. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Museums, films, sport and fun · 1
 
-- **[Kanopy](https://library.canisius.edu/streaming/video)**: Stream films and documentaries. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
+- **[Kanopy](https://library.canisius.edu/streaming/video)**: Stream films and documentaries. Log in to MyCanisius and open Kanopy from the library's streaming video page. *For: Canisius students, faculty and staff.* Checked 2026-12-30 ✅ 🤖

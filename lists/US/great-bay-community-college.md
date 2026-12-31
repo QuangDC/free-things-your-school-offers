@@ -7,4 +7,4 @@
 
 ## Food · 1
 
-- **[Food pantry](https://www.greatbay.edu/student-life/wellness/)**: Groceries from the school's food pantry. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Food pantry](https://www.greatbay.edu/student-life/wellness/)**: Groceries from the school's food pantry. Heron's Nest in the Student Success Center, whenever the building is open. *For: Students.* Checked 2026-12-30 ❔ 🤖

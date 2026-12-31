@@ -18,8 +18,8 @@ Details for each one are under its field below.
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://academiccommons.byuh.edu/)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://academiccommons.byuh.edu/)**: Laptops provided by the school. Check out with a valid student ID at the Academic Commons. *For: Students.* Checked 2026-12-30 ❔ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[Campus gym](https://campuslife.byuh.edu/)**: Use of the campus fitness or recreation center. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Open gym, free play and intramurals](https://campuslife.byuh.edu/)**: Campus Life runs open gym and free play, tournaments and intramural leagues. *For: Students.* Checked 2026-12-30 ✅ 🤖

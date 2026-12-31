@@ -7,12 +7,12 @@
 
 ## Design, art, film and media · 1
 
-- **[Camera and equipment loans](https://library.fletcher.edu/students)**: Borrow equipment such as cameras, projectors or calculators. *For: Students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
+- **[Camera and equipment loans](https://library.fletcher.edu/students)**: Borrow calculators, laptops, study materials and more for your courses. Subject to the library circulation policy. Ask at the Fletcher library. *For: Students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://library.fletcher.edu/services/FletcherLibraryEquipment)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Laptops for students](https://library.fletcher.edu/services/FletcherLibraryEquipment)**: Free laptop loan for one academic session. One per student, due by the last day of finals; you pay for loss or damage. Check out at the library with your student ID and LoLA number. *For: Students currently enrolled at Fletcher.* Checked 2026-12-30 ✅ 🤖
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.fletcher.edu/student-services/tutoring)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.fletcher.edu/student-services/tutoring)**: Free tutoring in person or online, including 24/7 Tutor.com. Book through ConexED, visit Room 128-D, or open Tutor.com in Canvas. *For: Students enrolled in Fletcher courses.* Checked 2026-12-30 ✅ 🤖

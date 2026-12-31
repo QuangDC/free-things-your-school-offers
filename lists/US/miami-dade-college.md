@@ -17,7 +17,7 @@ Details for each one are under its field below.
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://www.mdc.edu/learning-resources/tutoring-labs-technology/borrow-a-mobile-device/)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://www.mdc.edu/learning-resources/tutoring-labs-technology/borrow-a-mobile-device/)**: Borrow laptops, tablets and more from your campus library. Devices available vary by library. Visit your campus library to check availability; you can fill in the agreement form in advance. *For: Current MDC students.* Checked 2026-12-30 ❔ 🤖
 
 ## Food · 1
 
@@ -29,7 +29,7 @@ Details for each one are under its field below.
 
 ## Finding a job · 1
 
-- **[Career closet](https://www.mdc.edu/padron/student-life.aspx)**: Professional clothes for interviews and career events. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Career closet](https://www.mdc.edu/padron/student-life.aspx)**: Professional clothes for interviews and career events. Run by the Padrón Campus. Contact Padrón Campus Student Life at (305) 237-6163. *For: MDC students.* Checked 2026-12-30 ✅ 🤖
 
 ## Legal, tax and money help · 3
 

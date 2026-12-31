@@ -17,12 +17,12 @@ Details for each one are under its field below.
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://libguides.greenriver.edu/c.php?g=1402373&p=10376817)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://libguides.greenriver.edu/c.php?g=1402373&p=10376817)**: Laptops provided by the school. One laptop for one quarter (may extend); wait list. Submit the Holman Library Laptop Request Form and wait for an email. *For: Students.* Checked 2026-12-30 ❔ 🤖
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.greenriver.edu/students/academics/tutoring-resources/index.html)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.greenriver.edu/students/academics/tutoring-resources/index.html)**: Tutoring outside class to help with your courses. Drop in at the Tutoring Resource Center (library, 2nd floor) or the math or writing centers. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Food · 1
 
-- **[Food pantry](https://www.greenriver.edu/students/student-support-and-services/index.html)**: Groceries from the school's food pantry. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Food pantry](https://www.greenriver.edu/students/student-support-and-services/index.html)**: Groceries from the school's food pantry. Temporary help, weekdays. Call Campus Safety at 253-288-3350 for access to the Gator Pantry. *For: Students.* Checked 2026-12-30 ✅ 🤖

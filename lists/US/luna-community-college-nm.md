@@ -7,4 +7,4 @@
 
 ## Help with classes · 1
 
-- **[Tutoring](https://luna.edu/student_life/academic_support_services_library_tutoring_testing_center/ace.php)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://luna.edu/student_life/academic_support_services_library_tutoring_testing_center/ace.php)**: Tutoring outside class to help with your courses. Visit the ACE Lab, Student Services Building room 204 (Las Vegas, NM), or email a tutor for an online session. *For: Students.* Checked 2026-12-30 ✅ 🤖

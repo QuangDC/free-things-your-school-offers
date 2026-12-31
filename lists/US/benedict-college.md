@@ -7,4 +7,4 @@
 
 ## Printing · 1
 
-- **[Free printing](https://benedict.edu/print-copy-scan/)**: A number of free printed pages or free printing on campus. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
+- **[Free printing](https://benedict.edu/print-copy-scan/)**: A number of free printed pages or free printing on campus. Black and white only; only for coursework and academic research; no syllabi or lab worksheets. Print at the library's Computer Research Center. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖

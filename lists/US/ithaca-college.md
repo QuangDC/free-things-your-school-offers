@@ -21,7 +21,7 @@ Details for each one are under its field below.
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.ithaca.edu/academic-support-center)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.ithaca.edu/academic-support-center)**: Tutoring outside class to help with your courses. Stop by 106 Muller Faculty Center, call 607-274-3381 or email academicsupport@ithaca.edu. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 

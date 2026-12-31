@@ -5,8 +5,10 @@ website = "https://www.eastms.edu/"
 [[offers]]
 name = "Tutoring"
 category = "learning"
-summary = "Tutoring outside class to help with your courses."
+summary = "Free tutoring in the Student Success Centers, plus Brainfuse online tutoring."
 who = "Students."
+how = "Visit a Student Success Center or use Brainfuse."
+limits = "In-person centers are at the GT and Scooba campuses."
 source = "https://www.eastms.edu/current-students"
 checked = 2026-12-30
 found_by = "script"
@@ -14,8 +16,9 @@ found_by = "script"
 [[offers]]
 name = "Brainfuse"
 category = "learning"
-summary = "Live online tutoring."
-who = "Students."
+summary = "Free unlimited live online tutoring and a Writing Lab with replies within 24 hours."
+who = "All currently enrolled students."
+how = "Open Brainfuse from Canvas or its apps."
 source = "https://www.eastms.edu/programs/distance-learning/canvas"
 checked = 2026-12-30
 found_by = "script"

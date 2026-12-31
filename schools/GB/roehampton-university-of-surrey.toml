@@ -5,8 +5,9 @@ website = "https://www.roehampton.ac.uk/"
 [[offers]]
 name = "Laptops for students"
 category = "hardware"
-summary = "Laptops provided by the school."
+summary = "Roehampton students can borrow a laptop for short stays on campus."
 who = "Students."
+limits = "Up to six hours per loan."
 source = "https://www.roehampton.ac.uk/student-support/commuting-students/"
 checked = 2026-12-30
 found_by = "script"
@@ -18,14 +19,6 @@ summary = "Word, Excel, PowerPoint, Teams, OneDrive and more, available through 
 who = "Registered Roehampton students"
 how = "Install on your own devices as a registered student."
 source = "https://www.roehampton.ac.uk/student-support/cost-of-living/"
-checked = 2026-12-30
-
-[[offers]]
-name = "Adobe Creative Cloud"
-category = "software"
-summary = "The full Adobe Creative Cloud suite of apps, usable on campus and at home."
-who = "All Roehampton students"
-source = "https://www.roehampton.ac.uk/study/undergraduate-courses/film-production/"
 checked = 2026-12-30
 
 [[offers]]

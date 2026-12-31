@@ -3,15 +3,6 @@ country = "GB"
 website = "https://www.northumbria.ac.uk/"
 
 [[offers]]
-name = "Campus gym"
-category = "health"
-summary = "Use of the campus fitness or recreation center."
-who = "Students."
-source = "https://www.northumbria.ac.uk/study-at-northumbria/student-life/northumbria-sport/"
-checked = 2026-12-30
-found_by = "script"
-
-[[offers]]
 name = "Microsoft 365"
 category = "software"
 summary = "Office 365 apps that Northumbria students can use for free while they are studying at the university."

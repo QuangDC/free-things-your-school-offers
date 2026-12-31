@@ -7,4 +7,4 @@
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://www.bethel.edu/transportation/shuttle/)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Bus, shuttle or transit rides](https://www.bethel.edu/transportation/shuttle/)**: Rides on a campus shuttle or local public transport. Reduced in summer and breaks; off-campus service only weekday evenings and weekends. On-call: phone 651.638.6000 for a ride from an approved stop. *For: Students.* Checked 2026-12-30 ✅ 🤖

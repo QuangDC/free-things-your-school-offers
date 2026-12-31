@@ -3,10 +3,12 @@ country = "US"
 website = "https://www.southeastmn.edu/"
 
 [[offers]]
-name = "Bus, shuttle or transit rides"
+name = "Free city bus rides"
 category = "transport"
-summary = "Rides on a campus shuttle or local public transport."
-who = "Students."
+summary = "Free Winona Transit and Red Wing Hiawathaland bus rides."
+who = "Southeast students."
+how = "Show your student ID on board."
+limits = "Deviated routes and dial-a-ride cost a fee."
 source = "https://www.southeastmn.edu/current-students/basic-needs/transportation/"
 checked = 2026-12-30
 found_by = "script"
@@ -23,8 +25,10 @@ found_by = "script"
 [[offers]]
 name = "Tutoring"
 category = "learning"
-summary = "Tutoring outside class to help with your courses."
-who = "Students."
+summary = "Free on-campus and online tutoring."
+who = "All enrolled students."
+how = "Sign up through Starfish, or ask at the Academic Support Center front desk."
+limits = "Coordinators may limit hours or how often you attend."
 source = "https://www.southeastmn.edu/current-students/academic-support-center/tutoring-services/"
 checked = 2026-12-30
 found_by = "script"

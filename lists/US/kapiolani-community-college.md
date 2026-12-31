@@ -7,4 +7,4 @@
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://www.kapiolani.hawaii.edu/support-and-campus-life/trio/)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Laptops for students](https://www.kapiolani.hawaii.edu/support-and-campus-life/trio/)**: Laptops provided by the school. TRIO members only; US citizens or permanent residents. Apply to TRIO SSS; call (808) 734-9553 or visit 'Iliahi 113. *For: TRIO students (low-income, first-generation or with a disability).* Checked 2026-12-30 ✅ 🤖

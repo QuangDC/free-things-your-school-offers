@@ -7,6 +7,7 @@ name = "Tutoring"
 category = "learning"
 summary = "Tutoring outside class to help with your courses."
 who = "Students."
+how = "Walk in at a learning center or use Tutor.com through any Canvas course"
 source = "https://www.asub.edu/tutoring/"
 checked = 2026-12-30
 found_by = "script"

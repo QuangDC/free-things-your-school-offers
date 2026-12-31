@@ -6,7 +6,8 @@ website = "https://www.grossmont.edu/"
 name = "Tutoring"
 category = "learning"
 summary = "Tutoring outside class to help with your courses."
-who = "Students."
+who = "Currently enrolled students"
+how = "Schedule an appointment or join a drop-in Zoom session"
 source = "https://www.grossmont.edu/student-support/index.php"
 checked = 2026-12-30
 found_by = "script"
@@ -21,9 +22,9 @@ checked = 2026-12-30
 found_by = "script"
 
 [[offers]]
-name = "Camera and equipment loans"
+name = "Calculator and hotspot loans"
 category = "hardware"
-summary = "Borrow equipment such as cameras, projectors or calculators."
+summary = "Borrow WiFi hotspots, calculators, laptops or Chromebooks from the library."
 who = "Students."
 source = "https://www.grossmont.edu/library/for-students.php"
 checked = 2026-12-30

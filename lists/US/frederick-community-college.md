@@ -7,8 +7,8 @@
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://www.frederick.edu/student-life/live-well.html)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Free TransIT bus rides in Frederick County](https://www.frederick.edu/student-life/live-well.html)**: Rides on a campus shuttle or local public transport. TransIT routes within Frederick County only. Show a valid FCC student ID on any TransIT bus. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Food · 1
 
-- **[Food pantry](https://www.frederick.edu/student-life/live-well.html)**: Groceries from the school's food pantry. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Food pantry](https://www.frederick.edu/student-life/live-well.html)**: Groceries from the school's food pantry. Valid FCC ID; item limits apply; one pantry locker and one refrigerated locker per week. Make a PantrySoft account, then shop CougarMart (Student Center H-106C) or reserve a food locker. *For: Students.* Checked 2026-12-30 ✅ 🤖

@@ -13,8 +13,8 @@ Details for each one are under its field below.
 
 ## Food · 1
 
-- **[Food pantry](https://www.lamar.edu/students/student-affairs/service-and-leadership/civic-engagement/pantry.html)**: Groceries from the school's food pantry. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Food pantry](https://www.lamar.edu/students/student-affairs/service-and-leadership/civic-engagement/pantry.html)**: Groceries from the school's food pantry. Stop by the Wesley Foundation at LU, Monday to Wednesday, 10am-4pm. *For: All currently enrolled Lamar University students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[TimelyCare](https://www.lamar.edu/students/student-affairs/student-health-center/counseling-services/timelycare-virtual.html)**: Online counselling and health support. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[TimelyCare](https://www.lamar.edu/students/student-affairs/student-health-center/counseling-services/timelycare-virtual.html)**: Online counselling and health support. Paid through student fees; online-only students contact the Student Health Center first. Activate your account in the TimelyCare portal with your campus email. *For: Lamar University students; online-only students need activation.* Checked 2026-12-30 ✅ 🤖

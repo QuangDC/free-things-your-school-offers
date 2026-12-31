@@ -7,4 +7,4 @@
 
 ## Food · 1
 
-- **[Food pantry](https://www.cacc.edu/cacc-life/food-pantry)**: Groceries from the school's food pantry. *For: Students and staff.* Checked 2026-12-30 ❔ 🤖
+- **[Food pantry](https://www.cacc.edu/cacc-life/food-pantry)**: Groceries from the school's food pantry. Show your CACC ID and fill out a short form at the SHAC pantry (all campuses). *For: Students and staff.* Checked 2026-12-30 ❔ 🤖

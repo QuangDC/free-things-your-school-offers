@@ -17,7 +17,7 @@ Details for each one are under its field below.
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://www.mercy.edu/academics/libraries)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://www.mercy.edu/academics/libraries)**: Laptops on loan for the day from the Mercy University libraries. Day loan only; due back one hour before the library closes. Borrow at a Mercy library (Dobbs Ferry, Bronx or Manhattan). *For: Students.* Checked 2026-12-30 ❔ 🤖
 
 ## Food · 1
 

@@ -7,4 +7,4 @@
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://www.mica.edu/campus-life-and-resources/shuttles/)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Bus, shuttle or transit rides](https://www.mica.edu/campus-life-and-resources/shuttles/)**: Free evening safety shuttle, plus shopping shuttles every other Saturday. Evening shuttle only near MICA (Bolton Hill, Charles Village, Mount Vernon, Reservoir Hill); academic year only. Request rides in the TransLoc app, call (410) 462-7575 or ask a MICA building desk attendant. *For: Students.* Checked 2026-12-30 ✅ 🤖

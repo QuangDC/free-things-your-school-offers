@@ -21,7 +21,7 @@ Details for each one are under its field below.
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://www.lboro.ac.uk/services/sustainability/campaigns/campus-shuttle/)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Bus, shuttle or transit rides](https://www.lboro.ac.uk/services/sustainability/campaigns/campus-shuttle/)**: Free campus shuttle buses around the Loughborough campus, open to students, staff and visitors. Mon-Fri only, on campus; 7.30am-4pm on both bus types, 4-6pm on shuttle buses only. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Museums, films, sport and fun · 1
 

@@ -3,10 +3,11 @@ country = "CA"
 website = "https://www.uvic.ca/"
 
 [[offers]]
-name = "Laptops for students"
+name = "Laptop and equipment loans"
 category = "hardware"
-summary = "Laptops provided by the school."
+summary = "The UVic library lends laptops, cables, cameras and more to current students."
 who = "Students."
+limits = "Loans only, not gifts; equipment loan rules and return dates apply."
 source = "https://www.uvic.ca/library/find-borrow/borrowing/index.php"
 checked = 2026-12-30
 found_by = "script"
@@ -14,8 +15,9 @@ found_by = "script"
 [[offers]]
 name = "Camera and equipment loans"
 category = "hardware"
-summary = "Borrow equipment such as cameras, projectors or calculators."
+summary = "The UVic library lends laptops, cables, cameras and other equipment to current students."
 who = "Students."
+limits = "Loans only; equipment loans are not auto-renewed like normal items."
 source = "https://www.uvic.ca/library/find-borrow/borrowing/index.php"
 checked = 2026-12-30
 found_by = "script"

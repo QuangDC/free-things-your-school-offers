@@ -11,11 +11,11 @@
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://www.frostburg.edu/students/)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Free Allegany Transit bus rides](https://www.frostburg.edu/students/)**: Free student rides on Allegany County public bus routes, plus a TransLoc safe ride service. Allegany Transit free rides are on Allegany County routes. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Food · 1
 
-- **[Food pantry](https://www.frostburg.edu/student-engagement/student-life/service/paws-pantry/PAWS-Pantry.php)**: Groceries from the school's food pantry. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
+- **[Food pantry](https://www.frostburg.edu/student-engagement/student-life/service/paws-pantry/PAWS-Pantry.php)**: Groceries from the school's food pantry. Intake and liability form needed each academic year. Complete the online intake and waiver form, then visit The Braddock House, 20 Braddock Road. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 

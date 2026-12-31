@@ -17,16 +17,16 @@ Details for each one are under its field below.
 
 ## Printing · 1
 
-- **[Free printing](https://www.heartland.edu/library/index.html)**: A number of free printed pages or free printing on campus. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Free printing](https://www.heartland.edu/library/index.html)**: A number of free printed pages or free printing on campus. 50 pages per print job; no limit on the number of jobs. Log in to a Library computer lab with your Heartland credentials, or use Wi-Fi printing. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://www.heartland.edu/about/transportation.html)**: Rides on a campus shuttle or local public transport. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
+- **[Bus, shuttle or transit rides](https://www.heartland.edu/about/transportation.html)**: Rides on a campus shuttle or local public transport. Old ID cards are no longer accepted. Tap your new tap-to-ride Heartland ID card (get it at the Library) on any Connect Transit bus. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.heartland.edu/counseling/index.html)**: Talk with a counsellor through the school. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.heartland.edu/counseling/index.html)**: Talk with a counsellor through the school. Make an appointment online or email Counseling@heartland.edu (309-268-8390). *For: Heartland students.* Checked 2026-12-30 ✅ 🤖
 
 ## Finding a job · 1
 
-- **[Big Interview](https://www.heartland.edu/careerCenter/students.html)**: Practise job interviews online. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Big Interview](https://www.heartland.edu/careerCenter/students.html)**: Practise job interviews online. Use the Current Student Login for Big Interview on the Career Center page. *For: Students.* Checked 2026-12-30 ✅ 🤖

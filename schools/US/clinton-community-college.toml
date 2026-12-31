@@ -5,8 +5,10 @@ website = "https://www.clinton.edu/"
 [[offers]]
 name = "Bus, shuttle or transit rides"
 category = "transport"
-summary = "Rides on a campus shuttle or local public transport."
+summary = "Free rides on Clinton County Public Transit buses, including the SUNY Shuttle to local stores."
 who = "Students."
+how = "Show your current CCC ID."
+limits = "SUNY Shuttle runs daily in fall and spring; during breaks only Tuesday and Friday evenings."
 source = "https://www.clinton.edu/student-life/additional-resources/transportation.php"
 checked = 2026-12-30
 found_by = "script"

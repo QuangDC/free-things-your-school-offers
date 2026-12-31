@@ -7,6 +7,7 @@ name = "Tutoring"
 category = "learning"
 summary = "Tutoring outside class to help with your courses."
 who = "Students."
+how = "Book an individual appointment in Starfish, or come to the scheduled drop-in tutoring."
 source = "https://www.augustana.edu/arc/tutoring"
 checked = 2026-12-30
 found_by = "script"

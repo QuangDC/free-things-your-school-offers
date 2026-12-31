@@ -7,4 +7,4 @@
 
 ## Finding a job · 1
 
-- **[Career closet](https://www.emporia.edu/teachers-college/services-resources-centers/corkys-career-closet/)**: Professional clothes for interviews and career events. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Career closet](https://www.emporia.edu/teachers-college/services-resources-centers/corkys-career-closet/)**: Free professional clothing for interviews, internships and career fairs. Visit Corky's Career Closet on the third floor of Visser Hall. *For: All ESU students.* Checked 2026-12-30 ✅ 🤖

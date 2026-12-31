@@ -7,4 +7,4 @@
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.lasalle.edu/center-for-academic-achievement/services-for-students/writing-tutoring/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Writing tutoring](https://www.lasalle.edu/center-for-academic-achievement/services-for-students/writing-tutoring/)**: Free one-to-one writing tutoring. Sessions typically run 30 or 50 minutes. Book in Starfish through the mylasalle portal; drop-in if a tutor is free. *For: La Salle undergraduate and graduate students.* Checked 2026-12-30 ✅ 🤖

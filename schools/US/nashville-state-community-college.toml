@@ -3,10 +3,12 @@ country = "US"
 website = "https://www.nscc.edu/"
 
 [[offers]]
-name = "Bus, shuttle or transit rides"
+name = "Free WeGo and Clarksville bus passes"
 category = "transport"
-summary = "Rides on a campus shuttle or local public transport."
-who = "Students."
+summary = "Semester-long bus passes at no cost."
+who = "Associate degree and technical certificate students."
+how = "Apply online, then pick up the pass at your campus."
+limits = "First-come, first-served; $10 to replace a lost pass."
 source = "https://www.nscc.edu/student-experience/student-support-resources/transportation-assistance.php"
 checked = 2026-12-30
 found_by = "script"

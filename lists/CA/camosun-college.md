@@ -17,9 +17,9 @@ Details for each one are under its field below.
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://www.camosun.bc.ca/services/library/borrow)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Library laptop loans](https://www.camosun.bc.ca/services/library/borrow)**: Borrow a laptop from the library for 24 hours or 1 week. 24-hour or 1-week loans, no renewals; first come, first served; for individual student use. Visit the Library Services Desk in person with your Camosun ID. *For: Students.* Checked 2026-12-30 ❔ 🤖
 
 ## Health, counselling and gym · 2
 
 - **[Counselling](https://www.camosun.bc.ca/services/health-and-wellness/counselling-centre)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
-- **[Period products](https://www.camosun.bc.ca/services/health-and-wellness/going-flow)**: Pads and tampons on campus. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Period products](https://www.camosun.bc.ca/services/health-and-wellness/going-flow)**: Pads and tampons on campus. Take them from washrooms and change rooms in five buildings on the Lansdowne and Interurban campuses. *For: Students.* Checked 2026-12-30 ✅ 🤖

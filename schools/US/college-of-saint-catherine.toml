@@ -7,6 +7,7 @@ name = "Counselling"
 category = "health"
 summary = "Talk with a counsellor through the school."
 who = "Students and staff."
+limits = "Short-term counselling; referrals to community resources for more."
 source = "https://www.stkate.edu/life/health-and-wellness"
 checked = 2026-12-30
 found_by = "script"

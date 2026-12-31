@@ -5,8 +5,10 @@ website = "https://www.mica.edu/"
 [[offers]]
 name = "Bus, shuttle or transit rides"
 category = "transport"
-summary = "Rides on a campus shuttle or local public transport."
+summary = "Free evening safety shuttle, plus shopping shuttles every other Saturday."
 who = "Students."
+how = "Request rides in the TransLoc app, call (410) 462-7575 or ask a MICA building desk attendant."
+limits = "Evening shuttle only near MICA (Bolton Hill, Charles Village, Mount Vernon, Reservoir Hill); academic year only."
 source = "https://www.mica.edu/campus-life-and-resources/shuttles/"
 checked = 2026-12-30
 found_by = "script"

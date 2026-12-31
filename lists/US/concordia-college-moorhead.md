@@ -23,7 +23,7 @@ Details for each one are under its field below.
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://www.concordiacollege.edu/student-life/residence-life/faq/)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Bus, shuttle or transit rides](https://www.concordiacollege.edu/student-life/residence-life/faq/)**: Free rides on Fargo-Moorhead city buses with a student ID. Show your student ID. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Food · 1
 

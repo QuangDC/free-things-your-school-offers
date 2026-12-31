@@ -13,8 +13,8 @@ Details for each one are under its field below.
 
 ## Help with classes · 1
 
-- **[Tutor.com](https://www.clcmn.edu/library/tutoring-center/)**: Live online tutoring. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Tutor.com](https://www.clcmn.edu/library/tutoring-center/)**: Live online tutoring. Log in to D2L and open Tutor.com under the Academic Support tab (24/7). *For: CLC students.* Checked 2026-12-30 ❔ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[On-campus mental health counselling](https://www.clcmn.edu/student-basic-needs-resources/)**: Mental health services on campus at Central Lakes College, provided at no cost. On-campus services only. *For: Current CLC students.* Checked 2026-12-31 ✅ 🤖
+- **[On-campus mental health counselling](https://www.clcmn.edu/student-basic-needs-resources/)**: Mental health services on campus at Central Lakes College, provided at no cost. Free for on-campus services; in-person or virtual appointments. Email College Social Worker Kellee Rossina (kellee.rossina@clcmn.edu) or visit E204, Brainerd Campus. *For: Current CLC students.* Checked 2026-12-31 ✅ 🤖

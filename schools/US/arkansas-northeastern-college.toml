@@ -7,6 +7,7 @@ name = "Tutoring"
 category = "learning"
 summary = "Tutoring outside class to help with your courses."
 who = "Students."
+how = "Submit the Tutee Application on the Tutoring Center page"
 source = "https://www.anc.edu/tutoring"
 checked = 2026-12-30
 found_by = "script"

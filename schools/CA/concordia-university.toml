@@ -3,28 +3,12 @@ country = "CA"
 website = "https://www.concordia.ca/"
 
 [[offers]]
-name = "Bus, shuttle or transit rides"
+name = "Free shuttle bus between campuses"
 category = "transport"
-summary = "Rides on a campus shuttle or local public transport."
-who = "Students and staff."
+summary = "Free shuttle between the SGW and Loyola campuses."
+who = "Concordia students and employees."
+how = "Show your Concordia ID card to the driver."
+limits = "Monday to Friday only; no service December 24 to January 5."
 source = "https://www.concordia.ca/maps/shuttle-bus.html"
-checked = 2026-12-30
-found_by = "script"
-
-[[offers]]
-name = "Microsoft 365"
-category = "software"
-summary = "Microsoft Office apps such as Word, Excel and PowerPoint."
-who = "Students."
-source = "https://www.concordia.ca/it/services/microsoft-365.html"
-checked = 2026-12-30
-found_by = "script"
-
-[[offers]]
-name = "Campus gym"
-category = "health"
-summary = "Use of the campus fitness or recreation center."
-who = "Students."
-source = "https://www.concordia.ca/schoolofhealth/perform/gym.html"
 checked = 2026-12-30
 found_by = "script"

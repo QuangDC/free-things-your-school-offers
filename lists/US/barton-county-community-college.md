@@ -11,4 +11,4 @@
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://bartonccc.edu/supportservices/counseling)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://bartonccc.edu/supportservices/counseling)**: Talk with a counsellor through the school. Great Bend campus only; usually 6 or fewer sessions of up to 50 minutes. Self-schedule with the Schedule an Appointment button, or ask the Office of Student Services. *For: Currently enrolled students on the Great Bend campus (also employees).* Checked 2026-12-30 ✅ 🤖

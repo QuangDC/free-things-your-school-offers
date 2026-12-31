@@ -32,15 +32,6 @@ checked = 2026-12-30
 found_by = "script"
 
 [[offers]]
-name = "Microsoft 365"
-category = "software"
-summary = "Microsoft Office apps such as Word, Excel and PowerPoint."
-who = "Students."
-source = "https://library.illinoisstate.edu/services/technology/printing-scanning/"
-checked = 2026-12-30
-found_by = "script"
-
-[[offers]]
 name = "Laptops for students"
 category = "hardware"
 summary = "Laptops provided by the school."
@@ -50,9 +41,9 @@ checked = 2026-12-30
 found_by = "script"
 
 [[offers]]
-name = "Camera and equipment loans"
+name = "Camera and headphone loans"
 category = "hardware"
-summary = "Borrow equipment such as cameras, projectors or calculators."
+summary = "Check out cameras, headphones and phone chargers from Milner Library."
 who = "Students."
 source = "https://library.illinoisstate.edu/about/"
 checked = 2026-12-30

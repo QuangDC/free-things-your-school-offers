@@ -13,8 +13,8 @@ Details for each one are under its field below.
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://csumb.edu/transportation/)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Bus, shuttle or transit rides](https://csumb.edu/transportation/)**: Free Wave shuttle, and free Monterey-Salinas Transit rides with your Otter ID. Free transit rides only during the academic year. Ride the Wave shuttle; show your Otter ID on Monterey-Salinas Transit. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[TimelyCare](https://csumb.edu/health/timelycare/)**: Online counselling and health support. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[TimelyCare](https://csumb.edu/health/timelycare/)**: Virtual medical care, self-care resources and peer support when the Campus Health Center is closed. Only when the health center is closed; medical visits need you to be in the U.S. Sign in at timelycare.com/csumb or in the app with your CSUMB email. *For: Currently enrolled CSUMB students.* Checked 2026-12-30 ✅ 🤖

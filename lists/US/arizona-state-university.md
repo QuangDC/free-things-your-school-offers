@@ -1,13 +1,13 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Arizona State University
 
-**7 offers** · [School website](https://www.asu.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/arizona-state-university.toml)
+**6 offers** · [School website](https://www.asu.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/arizona-state-university.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 3
+## Software and subscriptions · 2
 
-[Adobe Express](https://tech.asu.edu/adobe), [ChatGPT Edu](https://ai.asu.edu/ai-tools/chatgpt-edu), [Microsoft 365](https://tech.asu.edu/asu-providing-microsoft-office-365-all-students-faculty-staff)
+[Adobe Express](https://tech.asu.edu/adobe), [ChatGPT Edu](https://ai.asu.edu/ai-tools/chatgpt-edu)
 
 Details for each one are under its field below.
 
@@ -19,17 +19,13 @@ Details for each one are under its field below.
 
 - **[Library Makerspace](https://heysunny.asu.edu/blog/free-tuition)**: Use 3D printers, a video and audio studio, sewing machines and other equipment. Printing rules apply; the page describes access as part of tuition and fees. Visit the Makerspace on weekdays, 9am to 6pm. *For: All ASU students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ✅
 
-## Papers, notes and storage · 1
-
-- **[Microsoft 365](https://tech.asu.edu/asu-providing-microsoft-office-365-all-students-faculty-staff)**: Microsoft Office apps for currently enrolled ASU students, installable on personal computers and tablets. Install on up to 5 PCs or Macs and 5 tablets; license covers personally owned devices only. *For: Currently enrolled ASU students.* Checked 2026-12-31 ✅ 🤖
-
 ## AI tools · 1
 
 - **[ChatGPT Edu](https://ai.asu.edu/ai-tools/chatgpt-edu)**: An ASU-provided ChatGPT account in the university's own workspace. Basic student accounts cannot use credit-based features; access ends 30 days after enrollment ends. Subscribe to ChatGPT in the ASU Self-Subscription Portal and sign in with your ASURITE login. *For: Enrolled ASU students, faculty and staff.* Checked 2026-12-30 ✅
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://cfo.asu.edu/transit)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Bus, shuttle or transit rides](https://cfo.asu.edu/transit)**: Free FLASH shuttle routes on the Tempe campus. Tempe only, weekdays; bus and light rail passes are discounted, not free. Board a FLASH shuttle on the Tempe campus. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 

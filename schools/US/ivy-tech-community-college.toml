@@ -6,7 +6,8 @@ website = "https://www.ivytech.edu/"
 name = "Tutoring"
 category = "learning"
 summary = "Tutoring outside class to help with your courses."
-who = "Students."
+who = "Ivy Tech students."
+how = "Pick your campus on the Tutoring page for on-campus or virtual hours."
 source = "https://www.ivytech.edu/student-services/support-services/tutoring/"
 checked = 2026-12-30
 found_by = "script"
@@ -14,18 +15,11 @@ found_by = "script"
 [[offers]]
 name = "Counselling"
 category = "health"
-summary = "Talk with a counsellor through the school."
-who = "Students."
+summary = "Free short-term individual counselling at Ivy Tech Muncie, in person or virtual."
+who = "Ivy Tech Muncie, Henry and Jay County students."
+how = "Fill in the Counseling Request Form; reply by email within 2-3 business days."
+limits = "Only Muncie, Henry and Jay County students; short-term care only."
 source = "https://www.ivytech.edu/locations/muncie/local-student-resources/counseling-services/"
-checked = 2026-12-30
-found_by = "script"
-
-[[offers]]
-name = "Camera and equipment loans"
-category = "hardware"
-summary = "Borrow equipment such as cameras, projectors or calculators."
-who = "Students."
-source = "https://www.ivytech.edu/student-services/advising/"
 checked = 2026-12-30
 found_by = "script"
 

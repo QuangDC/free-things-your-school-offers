@@ -13,4 +13,4 @@ Details for each one are under its field below.
 
 ## Health, counselling and gym · 1
 
-- **[TimelyCare](https://www.callutheran.edu/students/health-services/timelycare.html)**: Online counselling and health support. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[TimelyCare](https://www.callutheran.edu/students/health-services/timelycare.html)**: Online counselling and health support. Scheduled counseling up to 12 visits per year; under-18s need a parent or guardian to call. Register at timelycare.com/callutheran with your school email. *For: Enrolled students who paid the Health and Wellness fee.* Checked 2026-12-30 ✅ 🤖

@@ -17,7 +17,7 @@ Details for each one are under its field below.
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://www.heidelberg.edu/offices/computer-network-information-technology-cnit)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Laptops for students](https://www.heidelberg.edu/offices/computer-network-information-technology-cnit)**: Laptops provided by the school. Temporary loan, at most one semester. Ask the CNIT Helpdesk in Bareis Hall and fill out an agreement form. *For: Students who need a temporary laptop (e.g. during a repair).* Checked 2026-12-30 ✅ 🤖
 
 ## Help with classes · 1
 

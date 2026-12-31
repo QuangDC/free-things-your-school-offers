@@ -13,9 +13,9 @@ Details for each one are under its field below.
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://halifaxcc.edu/services-support/library/laptop-hotspot-loan/)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://halifaxcc.edu/services-support/library/laptop-hotspot-loan/)**: Laptops provided by the school. 2 days, one at a time, first come first served; you pay for loss or damage. Sign the loan agreement and show your HCC ID at the Learning Resource Center. *For: Currently enrolled HCC students.* Checked 2026-12-30 ❔ 🤖
 
 ## Help with classes · 2
 
-- **[Tutor.com](https://halifaxcc.edu/what-we-offer/distance-learning/student-resources/)**: Live online tutoring. *For: Students.* Checked 2026-12-30 ✅ 🤖
-- **[Tutoring](https://halifaxcc.edu/services-support/testing-and-tutoring/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutor.com](https://halifaxcc.edu/what-we-offer/distance-learning/student-resources/)**: Live online tutoring. In Canvas, open a course, click Online Tutoring (Tutor.com), then Connect Now. *For: Halifax Community College students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://halifaxcc.edu/services-support/testing-and-tutoring/)**: Tutoring outside class to help with your courses. Fill in the Request Tutoring form; the coordinator pairs you with a tutor. *For: Currently enrolled students.* Checked 2026-12-30 ✅ 🤖

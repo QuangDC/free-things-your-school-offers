@@ -7,8 +7,8 @@
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.jcjc.edu/library/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.jcjc.edu/library/)**: Tutoring outside class to help with your courses. Schedule a tutor (jonestutoring@jcjc.edu) or use Brainfuse inside your Canvas course. *For: Students at the Ellisville campus and the four in-district county centers.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.jcjc.edu/counseling/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.jcjc.edu/counseling/)**: Talk with a counsellor through the school. 6 sessions per semester (more only in special cases). Call 601-477-4070, email sarah.jones@jcjc.edu or visit the Administration building, first floor. *For: Currently enrolled Jones College students.* Checked 2026-12-30 ✅ 🤖

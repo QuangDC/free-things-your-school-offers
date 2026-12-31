@@ -32,13 +32,3 @@ how = "Use your registered LRZ or TUM login."
 limits = "A personal quota applies; the current size is on the LRZ quota page."
 source = "https://doku.lrz.de/cloud-storage-kurzbeschreibung-11476147.html"
 checked = 2026-12-30
-
-[[offers]]
-name = "Campus-licensed software (Microsoft, MATLAB, anti-virus)"
-category = "software"
-summary = "TUM provides software such as Microsoft Office, MATLAB and anti-virus protection through campus licences, with installation guides on the central IT wiki."
-who = "TUM students and members"
-limits = "Usage conditions apply; see the central software wiki"
-source = "https://www.tum.de/en/news-and-events/all-news/press-releases/details/34279"
-checked = 2026-12-31
-found_by = "script"

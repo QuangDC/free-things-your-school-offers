@@ -7,4 +7,4 @@
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.alaskapacific.edu/student-life/student-services/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.alaskapacific.edu/student-life/student-services/)**: Tutoring outside class to help with your courses. Go to the Effective Communication Center, run by the APU writing program. *For: Students.* Checked 2026-12-30 ✅ 🤖

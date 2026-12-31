@@ -7,7 +7,7 @@
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.hutchcc.edu/rlrc-tutoring)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.hutchcc.edu/rlrc-tutoring)**: Tutoring outside class to help with your courses. Drop in at the Rimmer LRC, request an appointment, or email tutors@hutchcc.edu. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Printing · 1
 

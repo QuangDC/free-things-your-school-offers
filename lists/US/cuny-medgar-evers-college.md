@@ -11,8 +11,8 @@
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.mec.cuny.edu/student-success/counseling-psychological-services/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.mec.cuny.edu/student-success/counseling-psychological-services/)**: Talk with a counsellor through the school. Short-term: up to six individual sessions. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Legal, tax and money help · 1
 
-- **[Legal help](https://www.mec.cuny.edu/student-success/know-your-rights/)**: Basic legal advice or help. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Immigration legal help (CUNY CIAP)](https://www.mec.cuny.edu/student-success/know-your-rights/)**: Free immigration legal services through the CUNY Immigration Assistance Program. Immigration matters only. Fill in the Consultation Request Form at cuny.edu/CIAP or email immigrationhelp@cuny.edu. *For: Students.* Checked 2026-12-30 ✅ 🤖

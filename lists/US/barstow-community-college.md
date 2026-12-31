@@ -7,4 +7,4 @@
 
 ## Food · 1
 
-- **[Food pantry](https://www.barstow.edu/academics/library)**: Groceries from the school's food pantry. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Food pantry](https://www.barstow.edu/academics/library)**: Groceries from the school's food pantry. Visit the pantry in the K Building (Main Campus) or Building 285 at Fort Irwin. *For: All enrolled students.* Checked 2026-12-30 ✅ 🤖

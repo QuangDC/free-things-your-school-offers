@@ -5,8 +5,9 @@ website = "https://www.cctech.edu/"
 [[offers]]
 name = "Counselling"
 category = "health"
-summary = "Talk with a counsellor through the school."
+summary = "Free online counseling and behavioral health services through Virtual Counselor."
 who = "Students."
+how = "Fill in the Student Self-Referral Form under Student Support Team in myCCTC."
 source = "https://www.cctech.edu/student-development/titan-wellness-wheel/"
 checked = 2026-12-30
 found_by = "script"
@@ -14,8 +15,10 @@ found_by = "script"
 [[offers]]
 name = "Laptops for students"
 category = "hardware"
-summary = "Laptops provided by the school."
+summary = "Laptops to use inside the library."
 who = "Students."
+how = "Check one out at the CCTC library."
+limits = "Library use only."
 source = "https://www.cctech.edu/service-and-support/campus-life/library/services/"
 checked = 2026-12-30
 found_by = "script"

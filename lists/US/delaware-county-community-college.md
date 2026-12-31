@@ -17,11 +17,11 @@ Details for each one are under its field below.
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://www.dccc.edu/student-support-services/)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Laptops for students](https://www.dccc.edu/student-support-services/)**: Laptop loans from the Essential Student Resource Center. A loan, not yours to keep. Visit the Essential Student Resource Center. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Food · 1
 
-- **[Food pantry](https://www.dccc.edu/student-support-services/)**: Groceries from the school's food pantry. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Food pantry](https://www.dccc.edu/student-support-services/)**: Groceries from the school's food pantry. Visit the Essential Student Resource Center. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 

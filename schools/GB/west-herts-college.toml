@@ -5,8 +5,9 @@ website = "https://www.westherts.ac.uk/"
 [[offers]]
 name = "Counselling"
 category = "health"
-summary = "Talk with a counsellor through the school."
+summary = "Student Support can signpost or refer you to free counselling."
 who = "Students."
+how = "Ask a Student Support Advisor"
 source = "https://www.westherts.ac.uk/student-life/student-support/additional-learning-support"
 checked = 2026-12-30
 found_by = "script"

@@ -7,4 +7,4 @@
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.kwu.edu/academics/academic-resources/student-success/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.kwu.edu/academics/academic-resources/student-success/)**: Tutoring outside class to help with your courses. Walk in at the Student Success Center, 1st floor of Memorial Library. *For: Students enrolled in courses at KWU.* Checked 2026-12-30 ✅ 🤖

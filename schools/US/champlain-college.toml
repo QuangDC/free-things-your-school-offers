@@ -5,8 +5,9 @@ website = "https://www.champlain.edu/"
 [[offers]]
 name = "Bus, shuttle or transit rides"
 category = "transport"
-summary = "Rides on a campus shuttle or local public transport."
-who = "Students and staff."
+summary = "Free campus shuttle, plus free rides on any GMT bus, including LINK Express."
+who = "Champlain students, faculty and staff"
+how = "Catch the shuttle at the listed stops (track it in the My Champlain app)."
 source = "https://shuttle.champlain.edu/"
 checked = 2026-12-30
 found_by = "script"
@@ -15,16 +16,9 @@ found_by = "script"
 name = "Counselling"
 category = "health"
 summary = "Talk with a counsellor through the school."
-who = "Students."
+who = "Degree-seeking students taking classes on campus"
+how = "Make an appointment with the Counseling Center (Whiting Hall, 2nd floor); walk-ins and same-day in business hours."
+limits = "Degree-seeking students on campus only."
 source = "https://www.champlain.edu/office/champlain-counseling-center/"
-checked = 2026-12-30
-found_by = "script"
-
-[[offers]]
-name = "Laptops for students"
-category = "hardware"
-summary = "Laptops provided by the school."
-who = "Students."
-source = "https://libraryblog.champlain.edu"
 checked = 2026-12-30
 found_by = "script"

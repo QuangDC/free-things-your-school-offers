@@ -12,10 +12,11 @@ checked = 2026-12-30
 found_by = "script"
 
 [[offers]]
-name = "Camera and equipment loans"
+name = "Hotspot and calculator loans"
 category = "hardware"
-summary = "Borrow equipment such as cameras, projectors or calculators."
+summary = "Borrow portable Wi-Fi hotspots, graphing calculators, Chromebooks and more from the library."
 who = "Students."
+how = "Check out in person at the Library Circulation Desk with your G number."
 source = "https://www.canadacollege.edu/library/"
 checked = 2026-12-30
 found_by = "script"
@@ -25,6 +26,8 @@ name = "Counselling"
 category = "health"
 summary = "Talk with a counsellor through the school."
 who = "Students."
+how = "Stop by Building 5, Room 303 or fill in the form on the Sign Up or Refer a Student page."
+limits = "The center is closed on weekends and holidays."
 source = "https://canadacollege.edu/pcc/"
 checked = 2026-12-30
 found_by = "script"

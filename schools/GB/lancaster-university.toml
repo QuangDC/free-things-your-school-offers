@@ -5,8 +5,9 @@ website = "https://www.lancaster.ac.uk/"
 [[offers]]
 name = "Laptops for students"
 category = "hardware"
-summary = "Laptops provided by the school."
+summary = "The Lancaster library lets students borrow laptops for short stays in the library."
 who = "Students."
+limits = "Up to 3 hours at a time."
 source = "https://www.lancaster.ac.uk/library/visit/"
 checked = 2026-12-30
 found_by = "script"

@@ -13,9 +13,9 @@ Details for each one are under its field below.
 
 ## Business, economics and marketing · 1
 
-- **[LinkedIn Learning](https://kb.depauw.edu/?page_id=14713)**: Online video courses on business, software and creative skills. *For: Students and staff.* Also for: Help with classes, Finding a job. Checked 2026-12-30 ❔ 🤖
+- **[LinkedIn Learning](https://kb.depauw.edu/?page_id=14713)**: Online video courses on business, software and creative skills. Go to linkedinlearning.depauw.edu and log in with your DePauw email and password. *For: All DePauw students, faculty and staff.* Also for: Help with classes, Finding a job. Checked 2026-12-30 ❔ 🤖
 
 ## Papers, notes and storage · 2
 
 - **[Microsoft 365](https://www.depauw.edu/it/laptop/)**: Microsoft Office apps such as Word, Excel and PowerPoint. *For: Students.* Checked 2026-12-30 ✅ 🤖
-- **[Symantec Endpoint Protection antivirus](https://www.depauw.edu/it/laptop/softwareservice/)**: University-licensed antivirus and anti-malware program that DePauw students can install on their own computers. Software and updates are free only while you are a student. *For: Currently enrolled DePauw University students.* Checked 2026-12-31 ✅ 🤖
+- **[Symantec Endpoint Protection antivirus](https://www.depauw.edu/it/laptop/softwareservice/)**: University-licensed antivirus and anti-malware program that DePauw students can install on their own computers. Software and updates are free only while you are a student. Follow the Securing Devices article on the DePauw IT KnowledgeBase. *For: Currently enrolled DePauw University students.* Checked 2026-12-31 ✅ 🤖

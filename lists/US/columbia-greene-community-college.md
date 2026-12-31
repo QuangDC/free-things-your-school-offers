@@ -11,9 +11,9 @@
 
 Details for each one are under its field below.
 
-## Design, art, film and media · 1
+## Science, maths and data · 1
 
-- **[Camera and equipment loans](https://www.columbiagreene.edu/academics/success-center/)**: Borrow equipment such as cameras, projectors or calculators. *For: Students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ✅ 🤖
+- **[Calculator loans](https://www.columbiagreene.edu/academics/success-center/)**: Borrow a calculator from the Student Success Center. Ask at the Student Success Center, opposite the campus library. *For: Students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ✅ 🤖
 
 ## Business, economics and marketing · 1
 
@@ -22,12 +22,12 @@ Details for each one are under its field below.
 ## Writing, languages, journalism and humanities · 2
 
 - **[New York Times](https://www.columbiagreene.edu/academics/library/collections/)**: Digital access to the New York Times. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
-- **[Read&Write literacy software](https://www.columbiagreene.edu/student-life/accessibility-services/tools-for-students/)**: Read&Write reading and writing support tool with Windows and Mac downloads, given free by the college. *For: C-GCC students (also faculty and staff).* Also for: Papers, notes and storage. Checked 2026-12-31 ✅ 🤖
+- **[Read&Write literacy software](https://www.columbiagreene.edu/student-life/accessibility-services/tools-for-students/)**: Read&Write reading and writing support tool with Windows and Mac downloads, given free by the college. Download from the Tools for Students page (Windows or Mac). *For: C-GCC students (also faculty and staff).* Also for: Papers, notes and storage. Checked 2026-12-31 ✅ 🤖
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://www.columbiagreene.edu/academics/success-center/)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Laptops for students](https://www.columbiagreene.edu/academics/success-center/)**: Laptops provided by the school. Ask at the Student Success Center, opposite the campus library. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Printing · 1
 
-- **[Free printing](https://www.columbiagreene.edu/academics/success-center/)**: A number of free printed pages or free printing on campus. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Free printing](https://www.columbiagreene.edu/academics/success-center/)**: A number of free printed pages or free printing on campus. Print at the Student Success Center, opposite the campus library. *For: Students.* Checked 2026-12-30 ✅ 🤖

@@ -6,16 +6,20 @@ website = "https://www.middlebury.edu/"
 name = "Tutoring"
 category = "learning"
 summary = "Tutoring outside class to help with your courses."
-who = "Students."
+who = "All Middlebury students."
+how = "Book through the CTLR Scheduler at go/appt/."
+limits = "Academic year only, ends on the last day of classes; generally none during breaks."
 source = "https://www.middlebury.edu/teaching-learning-research/student-resources/tutoring"
 checked = 2026-12-30
 found_by = "script"
 
 [[offers]]
-name = "Tax return help"
+name = "Sprintax for nonresident tax returns"
 category = "other"
-summary = "Help with preparing a tax return."
-who = "Students."
+summary = "Free software to prepare a federal tax return for nonresident aliens."
+who = "Nonresident alien students, scholars and visitors."
+how = "Use Sprintax, provided through the college's Tax Office."
+limits = "Federal return only; you pay for state returns. Not for resident aliens."
 source = "https://www.middlebury.edu/finance-and-administration/controller/tax-office"
 checked = 2026-12-30
 found_by = "script"
@@ -43,6 +47,8 @@ name = "Microsoft 365"
 category = "software"
 summary = "Microsoft Office apps such as Word, Excel and PowerPoint."
 who = "Students and staff."
+how = "Follow the installation instructions at go/getoffice/."
+limits = "Only while you are an active student or active staff member."
 source = "https://www.middlebury.edu/information-technology-services/services/software/software-personally-owned-computers"
 checked = 2026-12-30
 found_by = "script"
@@ -50,18 +56,11 @@ found_by = "script"
 [[offers]]
 name = "TimelyCare"
 category = "health"
-summary = "Online counselling and health support."
-who = "Students."
+summary = "24/7 online medical care, emotional support, counseling and health coaching."
+who = "Students enrolled in any Middlebury program."
+how = "Set up a profile at go/timelycare or in the TimelyCare app."
+limits = "Outside the US only TalkNow is available, where local rules allow."
 source = "https://www.middlebury.edu/center-health-wellness/timelycare"
-checked = 2026-12-30
-found_by = "script"
-
-[[offers]]
-name = "Wall Street Journal"
-category = "news"
-summary = "Digital access to the Wall Street Journal."
-who = "Students and staff."
-source = "https://www.middlebury.edu/teaching-learning-research/ctlr-updates/rebecca-duras-19-writes-wsj-article-being-first-gen"
 checked = 2026-12-30
 found_by = "script"
 

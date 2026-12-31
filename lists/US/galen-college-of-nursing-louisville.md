@@ -11,4 +11,4 @@
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://galencollege.edu/experience/student-experience/first-quarter-experience)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://galencollege.edu/experience/student-experience/first-quarter-experience)**: Talk with a counsellor through the school. Schedule a virtual session through the Student Resource Center. *For: Students.* Checked 2026-12-30 ✅ 🤖

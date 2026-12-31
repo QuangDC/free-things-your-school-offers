@@ -21,4 +21,4 @@ Details for each one are under its field below.
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.grandview.edu/student-life/services/student-counseling)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.grandview.edu/student-life/services/student-counseling)**: Talk with a counsellor through the school. Short-term campus counseling; Uwill up to 5 sessions per calendar year. Schedule with the Student Counseling Center, or register at Uwill for telehealth. *For: Students.* Checked 2026-12-30 ✅ 🤖

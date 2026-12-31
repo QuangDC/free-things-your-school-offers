@@ -15,8 +15,10 @@ found_by = "script"
 [[offers]]
 name = "Tutoring"
 category = "learning"
-summary = "Tutoring outside class to help with your courses."
+summary = "Drop-in academic help from upper-year volunteers, plus one-on-one tutoring."
 who = "Students."
+how = "Drop in at the CMU Library; volunteers can connect you with a one-on-one tutor."
+limits = "One-on-one tutoring is free for 3 hours for first-year students only; after that there is a fee."
 source = "https://www.cmu.ca/student-life/services/advising"
 checked = 2026-12-30
 found_by = "script"

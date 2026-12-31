@@ -7,6 +7,7 @@ name = "Tutoring"
 category = "learning"
 summary = "Tutoring outside class to help with your courses."
 who = "Students."
+how = "Walk in to the Cardinal Tutoring Center; no appointment needed"
 source = "https://www.gadsdenstate.edu/student-life/cardinal-tutoring-center"
 checked = 2026-12-30
 found_by = "script"

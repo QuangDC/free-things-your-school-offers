@@ -7,7 +7,7 @@
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://www.carlow.edu/student-life/campus-life/parking-public-transportation/)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[U-Pass public transit](https://www.carlow.edu/student-life/campus-life/parking-public-transportation/)**: Unlimited, fare-free rides on Pittsburgh Regional Transit. Use the mobile U-Pass program (see the U-Pass page). *For: Carlow students.* Checked 2026-12-30 ✅ 🤖
 
 ## Food · 1
 

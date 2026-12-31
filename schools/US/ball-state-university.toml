@@ -8,7 +8,7 @@ category = "software"
 summary = "The full set of Adobe Creative Cloud apps."
 who = "Students currently enrolled in courses, and employees."
 how = "Get it through the university's Information Technology digital tools page."
-limits = "Students must request access again every semester."
+limits = "Only while you are a current Ball State student or employee."
 source = "https://www.bsu.edu/about/administrativeoffices/information-technology/services"
 checked = 2026-12-30
 

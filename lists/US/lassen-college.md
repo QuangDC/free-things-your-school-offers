@@ -7,8 +7,8 @@
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.lassencollege.edu/current-students/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.lassencollege.edu/current-students/)**: Free peer tutoring, at least two hours per subject. Sign up through the Tutoring section of the Current Students page, or call Base Camp. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://www.lassencollege.edu/student-services/financial-aid/student-resources-and-basic-needs/)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Bus, shuttle or transit rides](https://www.lassencollege.edu/student-services/financial-aid/student-resources-and-basic-needs/)**: Free bus pass for Lassen Rural Bus. Lassen Rural Bus only. Visit the Student Resource Center. *For: Every Lassen Community College student.* Checked 2026-12-30 ✅ 🤖

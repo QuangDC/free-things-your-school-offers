@@ -7,11 +7,11 @@
 
 ## Printing · 1
 
-- **[Free printing](https://www.waikato.ac.nz/students/support-services/student-ict/printing/)**: A number of free printed pages or free printing on campus. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Free printing](https://www.waikato.ac.nz/students/support-services/student-ict/printing/)**: About 500 pages of free printing a year. About 500 pages a year; you must be fully enrolled. Print via Follow Me and swipe your student ID at any campus MFD. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Getting around · 1
 
-- **[Kaimai Shuttle between campuses](https://www.waikato.ac.nz/students/transport/kaimai-shuttle/)**: Shuttle between the Hamilton and Tauranga campuses. First come, first served; repeated no-shows can end your registration. Register by email, then book a seat in advance. *For: Enrolled students who need the other campus for study or a university event.* Checked 2026-12-30 ✅
+- **[Kaimai Shuttle between campuses](https://www.waikato.ac.nz/students/transport/kaimai-shuttle/)**: Shuttle between the Hamilton and Tauranga campuses. Weekdays in teaching weeks only; first come, first served; repeated no-shows can end registration. Register by email, then book a seat in advance. *For: Enrolled students who need the other campus for study or a university event.* Checked 2026-12-30 ✅
 
 ## Health, counselling and gym · 1
 

@@ -7,7 +7,7 @@
 
 ## Engineering and architecture · 1
 
-- **[Makerspace and 3D printing](https://library.torontomu.ca/dmelab/home/3dprinting/)**: Use of a makerspace or 3D printers. *For: Students and staff.* Also for: Laptops and equipment to borrow, Printing. Checked 2026-12-30 ✅ 🤖
+- **[Makerspace and 3D printing](https://library.torontomu.ca/dmelab/home/3dprinting/)**: Use of a makerspace or 3D printers. Free filament within limits: 2.5 hours per print and 6 hours a week. Complete a DME 3D printing workshop, then book a print. *For: Library users.* Also for: Laptops and equipment to borrow, Printing. Checked 2026-12-30 ✅ 🤖
 
 ## Legal, tax and money help · 1
 

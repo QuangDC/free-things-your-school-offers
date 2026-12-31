@@ -7,6 +7,8 @@ name = "Legal help"
 category = "other"
 summary = "Basic legal advice or help."
 who = "Students."
+how = "Click the Lawyers for Learners button on the Legal Help page."
+limits = "The form of help depends on the legal matter."
 source = "https://lakeshore.edu/current-students/legal-help"
 checked = 2026-12-30
 found_by = "script"
@@ -14,7 +16,7 @@ found_by = "script"
 [[offers]]
 name = "StudentSHARE Closet clothing"
 category = "career"
-summary = "Free casual and interview clothing borrowed from the StudentSHARE Closet for job interviews and work events."
+summary = "Free casual and interview clothing from the StudentSHARE Closet."
 who = "Lakeshore students"
 source = "https://lakeshore.edu/career-employment-services"
 checked = 2026-12-31

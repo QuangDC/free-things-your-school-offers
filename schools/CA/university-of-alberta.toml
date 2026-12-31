@@ -18,6 +18,6 @@ category = "transport"
 summary = "Two volunteers walk you home or across campus at night, once or on a weekly schedule."
 who = "Any student, staff member or community member."
 how = "Call, use the online form, or ask a patrolling team on campus."
-limits = "Covers campus and up to about 20 minutes from nearly any LRT station, during operating hours."
+limits = "Fall and winter only, not below -30C; covers campus and about 20 minutes from nearly any LRT station."
 source = "https://su.ualberta.ca/these-are-your-resources/this-is-your-wellness/safewalk/"
 checked = 2026-12-30

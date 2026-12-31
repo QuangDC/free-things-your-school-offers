@@ -5,8 +5,10 @@ website = "https://www.mvcc.edu/"
 [[offers]]
 name = "Tutoring"
 category = "learning"
-summary = "Tutoring outside class to help with your courses."
-who = "Students."
+summary = "Free tutoring for almost every credit class."
+who = "MVCC students."
+how = "Book online with your M number, call 315-792-5517, or visit a Learning Commons."
+limits = "Missing three appointments without cancelling blocks future bookings."
 source = "https://www.mvcc.edu/student-success/tutor.php"
 checked = 2026-12-30
 found_by = "script"

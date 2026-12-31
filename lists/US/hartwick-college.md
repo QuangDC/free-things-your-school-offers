@@ -7,8 +7,8 @@
 
 ## Printing · 1
 
-- **[Free printing](https://www.hartwick.edu/technology-services/technology-resource-center/uniprint/)**: A number of free printed pages or free printing on campus. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Free printing](https://www.hartwick.edu/technology-services/technology-resource-center/uniprint/)**: $7.50 of free printing each fall and spring term and $2.50 each J Term and summer. Unused balance rolls over; printing beyond it is charged. Added to your Uniprint funds; log in at the printer with Hartwick credentials. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://www.hartwick.edu/campus-life/around-oneonta/transportation-places-local-events/)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Bus, shuttle or transit rides](https://www.hartwick.edu/campus-life/around-oneonta/transportation-places-local-events/)**: Rides on a campus shuttle or local public transport. Show your Wick-It ID on the Oneonta Public Transportation bus. *For: Students.* Checked 2026-12-30 ✅ 🤖

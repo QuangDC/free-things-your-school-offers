@@ -5,17 +5,10 @@ website = "https://www.msj.edu/"
 [[offers]]
 name = "Laptops for students"
 category = "hardware"
-summary = "Laptops provided by the school."
-who = "Students."
+summary = "Borrow a laptop from the library."
+who = "Current students, employees and other Mount community members."
+how = "Show your Mount ID at the library circulation desk."
+limits = "3-hour loans, renewable if nobody is waiting; $1 per hour late fee."
 source = "https://library.msj.edu/services/laptops"
 checked = 2026-12-30
-found_by = "script"
-
-[[offers]]
-name = "Anti-virus software"
-category = "software"
-summary = "Recommended anti-virus software for students' own computers, at no charge."
-who = "Mount Saint Joseph students"
-source = "https://www.msj.edu/current-students/frequently-asked-questions.html"
-checked = 2026-12-31
 found_by = "script"

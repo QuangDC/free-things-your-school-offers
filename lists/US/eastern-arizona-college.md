@@ -13,16 +13,16 @@ Details for each one are under its field below.
 
 ## Business, economics and marketing · 1
 
-- **[LinkedIn Learning](https://eac.edu/linkedin-learning/)**: Online video courses on business, software and creative skills. *For: Students and staff.* Also for: Help with classes, Finding a job. Checked 2026-12-30 ❔ 🤖
+- **[LinkedIn Learning](https://eac.edu/linkedin-learning/)**: Online video courses on business, software and creative skills. Log in to LinkedIn Learning with your EAC email. *For: Students and staff.* Also for: Help with classes, Finding a job. Checked 2026-12-30 ❔ 🤖
 
 ## Papers, notes and storage · 1
 
-- **[Microsoft 365](https://eac.edu/information-technology-services/)**: Microsoft Office apps such as Word, Excel and PowerPoint. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Microsoft 365](https://eac.edu/information-technology-services/)**: Microsoft Office apps such as Word, Excel and PowerPoint. Up to five devices; access ends when you are no longer enrolled, except email for 3 years. Log in to Microsoft 365 with your EAC account. *For: Currently enrolled students.* Checked 2026-12-30 ✅ 🤖
 
 ## Help with classes · 1
 
-- **[Tutoring](https://eac.edu/academics/advising/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://eac.edu/academics/advising/)**: Free tutoring and study groups. Go to the Tutoring Center or the library. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://eac.edu/academics/advising/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://eac.edu/academics/advising/)**: Free, confidential counseling for mental health and well-being. Come to the Counseling department or call (928) 428-8253. *For: Students.* Checked 2026-12-30 ✅ 🤖

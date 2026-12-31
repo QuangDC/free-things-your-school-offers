@@ -7,7 +7,7 @@
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.cmu.ca/student-life/services/advising)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.cmu.ca/student-life/services/advising)**: Drop-in academic help from upper-year volunteers, plus one-on-one tutoring. One-on-one tutoring is free for 3 hours for first-year students only; after that there is a fee. Drop in at the CMU Library; volunteers can connect you with a one-on-one tutor. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 

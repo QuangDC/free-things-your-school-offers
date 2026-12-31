@@ -17,8 +17,8 @@ Details for each one are under its field below.
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://www.monroeccc.edu/shuttle)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Husky Shuttle](https://www.monroeccc.edu/shuttle)**: Free home-to-campus bus shuttle for eligible students. Eligibility is limited; only for residents of those two areas who apply. Apply through the Husky Shuttle page; the Student Success Center can help. *For: Income-eligible students living in Monroe City or Frenchtown Township.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[Campus gym](https://www.monroeccc.edu/fitness)**: Use of the campus fitness or recreation center. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
+- **[Campus gym](https://www.monroeccc.edu/fitness)**: Free fitness center with cardio and weight equipment, plus open gym. Get an equipment tutorial, sign a waiver and bring photo ID to the Welch Health Education Building. *For: Credit students, faculty, staff and retirees.* Checked 2026-12-30 ✅ 🤖

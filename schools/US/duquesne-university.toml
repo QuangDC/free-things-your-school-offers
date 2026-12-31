@@ -5,8 +5,9 @@ website = "https://www.duq.edu/"
 [[offers]]
 name = "Counselling"
 category = "health"
-summary = "Talk with a counsellor through the school."
-who = "Students."
+summary = "Free, confidential counseling for all enrolled students."
+who = "All undergraduate, graduate and professional students."
+how = "Call 412-396-6204 or email counselingservices@duq.edu."
 source = "https://www.duq.edu/life-at-duquesne/health-recreation-wellness/counseling-services/index.php"
 checked = 2026-12-30
 found_by = "script"

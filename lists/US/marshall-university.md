@@ -26,7 +26,7 @@ Details for each one are under its field below.
 
 ## Business, economics and marketing · 1
 
-- **[Coursera](https://www.marshall.edu/online/coursera/)**: Online courses and career certificates. *For: Students and staff.* Also for: Help with classes. Checked 2026-12-30 ✅ 🤖
+- **[Coursera](https://www.marshall.edu/online/coursera/)**: Online courses and career certificates. Licenses last two weeks and are reassigned; your progress is saved and you can reapply. Fill out the Coursera License Interest Form on the Marshall Online page. *For: Students and staff.* Also for: Help with classes. Checked 2026-12-30 ✅ 🤖
 
 ## Papers, notes and storage · 1
 
@@ -34,8 +34,8 @@ Details for each one are under its field below.
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.marshall.edu/tutoring/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.marshall.edu/tutoring/)**: Peer tutoring booked through Knack, plus writing and math help on campus. Sign in at marshall.joinknack.com with your Marshall student login. *For: Undergraduate students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.marshall.edu/counseling/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.marshall.edu/counseling/)**: Talk with a counsellor through the school. Up to 10 individual sessions a semester; you must be in West Virginia when you get services. First floor of Prichard Hall; call 304-696-3111 or email counselingcenter@marshall.edu. *For: Enrolled undergraduate, graduate and professional students.* Checked 2026-12-30 ✅ 🤖

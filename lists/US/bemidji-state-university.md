@@ -21,4 +21,4 @@ Details for each one are under its field below.
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.bemidjistate.edu/services/health-counseling/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.bemidjistate.edu/services/health-counseling/)**: Talk with a counsellor through the school. Needs enrollment in 3+ credits or payment of the health services fee. *For: Students with 3 or more credits, or who paid the health services fee.* Checked 2026-12-30 ✅ 🤖

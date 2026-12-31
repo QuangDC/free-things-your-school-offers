@@ -7,6 +7,7 @@ name = "Tutoring"
 category = "learning"
 summary = "Tutoring outside class to help with your courses."
 who = "Students."
+how = "Call 1-800-267-6303 or email tutors@firstnationsuniversity.ca."
 source = "https://www.fnuniv.ca/university-services/student-success-services-elder-services/student-success-services/"
 checked = 2026-12-30
 found_by = "script"

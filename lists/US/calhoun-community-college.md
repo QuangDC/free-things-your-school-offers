@@ -7,11 +7,11 @@
 
 ## Help with classes · 1
 
-- **[Tutoring](https://calhoun.edu/student-resources/tutoring/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://calhoun.edu/student-resources/tutoring/)**: Tutoring outside class to help with your courses. 50-minute sessions; up to 2 appointments per class each week. Use STAR Institute Tutor Scheduling under Student Additional Apps; on campus or online. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://calhoun.edu/student-resources/counseling-services/)**: Talk with a counsellor through the school. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://calhoun.edu/student-resources/counseling-services/)**: Talk with a counsellor through the school. Call the Center for Student Disability, Counseling & Support Services; in person, Monday to Friday. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
 
 ## Finding a job · 1
 

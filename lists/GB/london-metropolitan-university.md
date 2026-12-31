@@ -15,8 +15,8 @@ Details for each one are under its field below.
 
 - **[ChemDraw](https://student.londonmet.ac.uk/it-resources/software-for-students/)**: Draw chemical structures. *For: Students.* Checked 2026-12-30 ❔ 🤖
 - **[Maple](https://student.londonmet.ac.uk/it-resources/software-for-students/)**: Maths software for algebra, calculus and modelling. *For: Students.* Checked 2026-12-30 ❔ 🤖
-- **[NVivo](https://student.londonmet.ac.uk/it-resources/software-for-students/)**: Sort and code interviews, texts and other research data. *For: Students.* Also for: Writing, languages, journalism and humanities. Checked 2026-12-30 ❔ 🤖
-- **[SPSS Statistics](https://student.londonmet.ac.uk/it-resources/software-for-students/)**: Statistics software for surveys, experiments and reports. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[NVivo](https://student.londonmet.ac.uk/it-resources/software-for-students/)**: Sort and code interviews, texts and other research data. Academic use only on your own computer; works only in the UK; request a MyNVivo account via Freshservice. *For: Students.* Also for: Writing, languages, journalism and humanities. Checked 2026-12-30 ❔ 🤖
+- **[SPSS Statistics](https://student.londonmet.ac.uk/it-resources/software-for-students/)**: Statistics software for surveys, experiments and reports. Academic use only on your own computer; request an activation code with student ID, course and purpose. *For: Students.* Checked 2026-12-30 ❔ 🤖
 
 ## Papers, notes and storage · 1
 

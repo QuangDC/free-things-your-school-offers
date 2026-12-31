@@ -22,7 +22,7 @@ Details for each one are under its field below.
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://inside.wooster.edu/technology/knowledge-base/checking-out-equipment/)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://inside.wooster.edu/technology/knowledge-base/checking-out-equipment/)**: Laptops provided by the school. Up to two weeks; fines for late return and charges for damage or loss. Reserve by helpdesk@wooster.edu, phone or in person at the IT Help Desk, Morgan Hall. *For: Current students with a valid College ID (also faculty and staff).* Checked 2026-12-30 ❔ 🤖
 
 ## Getting around · 1
 

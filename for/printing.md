@@ -3,14 +3,14 @@
 
 **Good for:** Paper pages, posters and 3D prints.
 
-221 offers · 219 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+218 offers · 217 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## United States · 161 schools
 
 - **A.T. Still University**: [Free printing](https://guides.atsu.edu/print) 🤖
 - **Albert Einstein College of Medicine**: [Comb binding service](https://library.einsteinmed.edu/c.php?g=320741&p=7782043) 🤖
 - **Alfred University**: [Free printing](https://my.alfred.edu/information-technology-services/print/) 🤖
-- **Anderson University**: [Free printing](https://library.andersonuniversity.edu/printing-and-copying) 🤖
+- **Anderson University**: [Print allowance](https://library.andersonuniversity.edu/printing-and-copying) 🤖
 - **Assumption University**: [Free printing](https://www.assumption.edu/info-for/graduate-students/student-services/worcester-ma/buildings-facilities) 🤖
 - **Aurora University**: [Free printing](https://aurora.edu/student-life/residence/halls.html) 🤖
 - **Belhaven University**: [Printing in the Student Computer Lab](https://www.belhaven.edu/academics/resources/library/) 🤖
@@ -31,7 +31,7 @@
 - **Claremont McKenna College**: [Free printing](https://its.cmc.edu/services/printing.html) 🤖
 - **Clarendon College**: [Free printing](https://www.clarendoncollege.edu/academics/library-services/library-services-details.html) 🤖
 - **Cleveland State University**: [Free printing](https://www.csuohio.edu/services-for-students/lab-printing) 🤖
-- **Cold Spring Harbor Laboratory**: [Free printing](https://www.cshl.edu/cshl-library/services/3d-printing/) 🤖
+- **Cold Spring Harbor Laboratory**: [Library 3D printer](https://www.cshl.edu/cshl-library/services/3d-printing/) 🤖
 - **College of San Mateo**: [Makerspace and 3D printing](https://library.collegeofsanmateo.edu/makerspace/3dprinting) 🤖
 - **College of the Canyons**: [Free printing](https://www.canyons.edu/studentservices/campuslife/ssfbenefits/wepa-index.php) 🤖
 - **Columbia Gorge Community College**: [Printing](https://www.cgcc.edu/library) 🤖
@@ -54,7 +54,7 @@
 - **Finger Lakes Community College**: [Free printing](https://library.flcc.edu/services/printing/) 🤖
 - **Galveston College**: [Free printing](https://library.gc.edu/about/print-copy-scan) 🤖
 - **Gateway Community and Technical College**: [Free printing](https://gateway.kctcs.edu/current-students/student-resources/project-aspire/index.aspx) 🤖
-- **George Mason University**: [Free printing](https://library.gmu.edu/research-posters) 🤖
+- **George Mason University**: [Free research poster printing](https://library.gmu.edu/research-posters) 🤖
 - **Global University of the Assemblies of God**: [Copying and scanning](https://libguides.globaluniversity.edu/c.php?g=1563748&p=11736831) 🤖
 - **Greensboro College**: [Library printing, copying and scanning](https://www.greensboro.edu/library/) 🤖
 - **Gwinnett Technical College**: [Free printing](https://gwinnetttech.edu/student-services/student-it-help-desk/) 🤖
@@ -81,7 +81,7 @@
 - **Middle Tennessee School of Anesthesia**: [Printing](https://www.mtsa.edu/student-services/) 🤖
 - **Middle Tennessee State University**: [Makerspace and 3D printing](https://library.mtsu.edu/technology/printing) 🤖
 - **Minnesota State University, Mankato**: [MavPrint page allowance](https://services.mnsu.edu/TDClient/30/Portal/KB/Article/1128/Getting-Started-with-Technology-for-Students-Tech-Guide)
-- **Mission College**: [Free printing](https://missioncollege.edu/student-services/mesa/) 🤖
+- **Mission College**: [Free printing for MESA members](https://missioncollege.edu/student-services/mesa/) 🤖
 - **Missouri Southern State University**: [Printing](https://www.mssu.edu/academics/library/library-devices.php) 🤖
 - **Monmouth College**: [300 free printed pages each semester](https://www.monmouthcollege.edu/offices/information-services/services/printing/) 🤖
 - **Montclair State University**: [Free printing](https://inside.montclair.edu/campus-life-and-recreation/commuter-life-office) 🤖
@@ -169,18 +169,16 @@
 - **Wharton County Junior College**: [Free printing](https://www.wcjc.edu/support/trio-student-support-services.aspx) 🤖
 - **Woodland Community College**: [Free printing](https://wcc.yccd.edu/support/library/) 🤖
 
-## Australia · 4 schools
+## Australia · 3 schools
 
-- **Adelaide University**: [Free printing](https://adelaide.edu.au/about/aura/The-rise-of-3D-printed-guns-and-sovereign-citizens-create-explosive-mix/) 🤖
 - **Royal Melbourne Institute of Technology**: [Free printing](https://www.rmit.edu.au/students/support-services/it-support-systems/printing) 🤖
 - **University of Southern Queensland**: [Makerspace and 3D printing](https://www.unisq.edu.au/library/unisq-libraries/makerspace) 🤖
 - **University of Sydney**: [3D printing at ThinkSpace and CreateSpace](https://www.library.sydney.edu.au/support/creative-technology/3d-printing)
 
-## United Kingdom · 8 schools
+## United Kingdom · 7 schools
 
 - **Edge Hill University**: [Starter print credit](https://www.edgehill.ac.uk/service/printing/)
 - **Middlesex University - London**: [Free printing](https://www.mdx.ac.uk/student-life/living-costs-uni-on-a-budget/) 🤖
-- **Queen Mary University of London**: [Free printing](https://www.qmul.ac.uk/its/its-tools-for-staff-and-students/digital-tools-for-staff-and-students/printing/printing-for-students/) 🤖
 - **University of Essex**: [Yearly print credit with termly top-ups](https://www.essex.ac.uk/student/it-services/printing)
 - **University of Hertfordshire**: [Termly printing credit](https://ask.herts.ac.uk/lrc-services-and-support-to-help-reduce-costs)
 - **University of Northampton**: [Free printing](https://www.northampton.ac.uk/student-life/it-support/) 🤖
@@ -236,7 +234,7 @@
 ## Ireland · 2 schools
 
 - **University College Cork**: [Library 3D printing](https://libguides.ucc.ie/3D-printing)
-- **University of Galway**: [Free printing](https://library.universityofgalway.ie/studying/makerspace/) 🤖, [Makerspace and 3D printing](https://library.universityofgalway.ie/studying/makerspace/) 🤖
+- **University of Galway**: [Makerspace and 3D printing](https://library.universityofgalway.ie/studying/makerspace/) 🤖
 
 ## Italy · 1 school
 

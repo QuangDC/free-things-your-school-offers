@@ -7,15 +7,17 @@ name = "Tutoring"
 category = "learning"
 summary = "Tutoring outside class to help with your courses."
 who = "Students."
+how = "Book through the Tutoring and Writing Center scheduler, or call 270-789-5450 for other subjects."
 source = "https://www.campbellsville.edu/academics/academic-affairs/basc/tutoring-writing-center.html"
 checked = 2026-12-30
 found_by = "script"
 
 [[offers]]
-name = "Bus, shuttle or transit rides"
+name = "Campus shuttle"
 category = "transport"
-summary = "Rides on a campus shuttle or local public transport."
+summary = "Free shuttle for students around campus and to nearby places in Campbellsville."
 who = "Students."
+how = "Check the schedules and routes with the student services office or the university website."
 source = "https://www.campbellsville.edu/academics/academic-affairs/basc/student-success-and-retention/index.html"
 checked = 2026-12-30
 found_by = "script"

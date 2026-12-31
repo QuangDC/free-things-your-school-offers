@@ -13,12 +13,12 @@ Details for each one are under its field below.
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://library.drake.edu/about/computers-printing)**: Laptops provided by the school. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
+- **[Laptops for students](https://library.drake.edu/about/computers-printing)**: Borrow a MacBook from the self-service laptop kiosk in Midnight Hall. Loans last up to four hours. Use the laptop kiosk in Midnight Hall. *For: Drake students, faculty and staff.* Checked 2026-12-30 ✅ 🤖
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.drake.edu/academics/aess/access-success/tutoring)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.drake.edu/academics/aess/access-success/tutoring)**: Free peer tutoring, one-on-one or in small groups, in person or virtual. Book a tutor in Starfish. *For: Drake undergraduate students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[TimelyCare](https://www.drake.edu/life/health-safety/counseling-center)**: Online counselling and health support. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[TimelyCare](https://www.drake.edu/life/health-safety/counseling-center)**: 24/7 virtual mental health care through the TimelyCare app. Download the TimelyCare mobile app. *For: Every Drake student.* Checked 2026-12-30 ❔ 🤖

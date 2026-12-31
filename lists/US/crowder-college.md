@@ -7,4 +7,4 @@
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.crowder.edu/services/counseling/counseling-faqs/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.crowder.edu/services/counseling/counseling-faqs/)**: Talk with a counsellor through the school. Short-term counselling; longer care is referred to the community. Call ahead for an appointment, or walk in 10-11 a.m. Monday to Thursday. *For: Currently enrolled Crowder College students.* Checked 2026-12-30 ✅ 🤖

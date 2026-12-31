@@ -3,19 +3,12 @@ country = "US"
 website = "https://www.georgefox.edu/"
 
 [[offers]]
-name = "Food pantry"
-category = "food"
-summary = "Groceries from the school's food pantry."
-who = "Students."
-source = "https://www.georgefox.edu/journalonline/summer21/feature/bruin-community-pantry.html"
-checked = 2026-12-30
-found_by = "script"
-
-[[offers]]
 name = "TimelyCare"
 category = "health"
 summary = "Online counselling and health support."
-who = "Students."
+who = "Newberg-based undergraduates and PT, PA, OT and PsyD students"
+how = "Register with your George Fox email at timelycare.com/georgefox, via Canvas or the app"
+limits = "Up to 7 counselling sessions per academic year; covered by the comprehensive fee."
 source = "https://www.georgefox.edu/offices/hea_cou/timelycare.html"
 checked = 2026-12-30
 found_by = "script"

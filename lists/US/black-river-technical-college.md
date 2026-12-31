@@ -17,4 +17,4 @@ Details for each one are under its field below.
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.blackrivertech.edu/college-classes/academic-support/tutoring-center)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.blackrivertech.edu/college-classes/academic-support/tutoring-center)**: Tutoring outside class to help with your courses. Subjects: English, writing, math, history, business and science. Go to the Tutoring Center and sign in with your student ID. *For: Students.* Checked 2026-12-30 ✅ 🤖

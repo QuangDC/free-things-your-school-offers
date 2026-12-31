@@ -13,7 +13,7 @@ Details for each one are under its field below.
 
 ## Design, art, film and media · 1
 
-- **[Camera and equipment loans](https://www.lib.jmu.edu/)**: Borrow equipment such as cameras, projectors or calculators. *For: Students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
+- **[Camera and equipment loans](https://www.lib.jmu.edu/)**: Borrow cameras, microphones, projectors, tripods, hard drives and light kits from the Libraries. See Equipment Loans on the JMU Libraries website. *For: Students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
 
 ## Engineering and architecture · 1
 
@@ -36,8 +36,8 @@ Details for each one are under its field below.
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.jmu.edu/cise/cs/tutoring.shtml)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Computer science tutoring](https://www.jmu.edu/cise/cs/tutoring.shtml)**: Tutoring outside class to help with your courses. Only for those introductory programming courses. TA Hours Sunday-Thursday: in a CS lab 5-9pm, online 9-11pm. *For: Students enrolled in CS 149, 159, 227, 240 or 261.* Checked 2026-12-30 ✅ 🤖
 
 ## Food · 1
 
-- **[Food pantry](https://www.jmu.edu/ssh/food/index.shtml#pantry)**: Groceries from the school's food pantry. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Food pantry](https://www.jmu.edu/ssh/food/index.shtml#pantry)**: Groceries from the school's food pantry. Visit The Union room 112, EnGeo 0302 or Memorial Hall 2105, or order in the JMU Pantry app. *For: Students.* Checked 2026-12-30 ✅ 🤖

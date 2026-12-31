@@ -5,8 +5,9 @@ website = "https://www.sunydutchess.edu/"
 [[offers]]
 name = "Tutoring"
 category = "learning"
-summary = "Tutoring outside class to help with your courses."
+summary = "Free tutoring with peer and professional tutors in a variety of subjects."
 who = "Students."
+how = "Go to The Learning Commons."
 source = "https://www.sunydutchess.edu/around-campus/student-services/index.html"
 checked = 2026-12-30
 found_by = "script"
@@ -14,8 +15,10 @@ found_by = "script"
 [[offers]]
 name = "Counselling"
 category = "health"
-summary = "Talk with a counsellor through the school."
-who = "Students."
+summary = "Free short-term individual and group counseling."
+who = "DCC students."
+how = "Call (845) 431-8040 or email counselingcenter@sunydutchess.edu; Room 303."
+limits = "Short-term counseling."
 source = "https://www.sunydutchess.edu/around-campus/student-services/health-wellbeing/counseling/index.html"
 checked = 2026-12-30
 found_by = "script"

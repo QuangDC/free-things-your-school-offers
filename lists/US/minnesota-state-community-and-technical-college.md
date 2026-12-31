@@ -13,4 +13,4 @@ Details for each one are under its field below.
 
 ## Papers, notes and storage · 1
 
-- **[Microsoft 365](https://www.minnesota.edu/office365)**: Microsoft Office apps such as Word, Excel and PowerPoint. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Microsoft 365](https://www.minnesota.edu/office365)**: Microsoft Office apps such as Word, Excel and PowerPoint. Up to 5 computers and 5 mobile devices; access ends one year after graduation. Download it using your student email account. *For: Students enrolled in one or more credits.* Checked 2026-12-30 ✅ 🤖

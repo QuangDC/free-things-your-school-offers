@@ -13,9 +13,9 @@ Details for each one are under its field below.
 
 ## Papers, notes and storage · 1
 
-- **[Microsoft 365](https://www.highlandcc.edu/campus-resources/it-help-desk/)**: Microsoft Office apps such as Word, Excel and PowerPoint. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Microsoft 365](https://www.highlandcc.edu/campus-resources/it-help-desk/)**: Microsoft Office apps such as Word, Excel and PowerPoint. Up to 5 computers and 5 tablets, while you are with the college. Log in at login.microsoftonline.com with your MyHCC email and click Install Office. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 2
 
-- **[Counselling](https://www.highlandcc.edu/studentlife/student-resources/health-counseling/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
-- **[TimelyCare](https://www.highlandcc.edu/studentlife/student-resources/health-counseling/)**: Online counselling and health support. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Counselling](https://www.highlandcc.edu/studentlife/student-resources/health-counseling/)**: Talk with a counsellor through the school. Short-term counseling; long-term needs are referred elsewhere. Contact Highland Counseling Services to make an appointment. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[TimelyCare](https://www.highlandcc.edu/studentlife/student-resources/health-counseling/)**: Online counselling and health support. Only the Highland, Atchison and Baileyville campuses; high school graduates. Use TimelyCare on a phone, tablet or computer (24/7, no appointment needed). *For: Highland, Atchison and Baileyville campus students who finished high school.* Checked 2026-12-30 ❔ 🤖

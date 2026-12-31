@@ -17,8 +17,8 @@ Details for each one are under its field below.
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.camdencc.edu/student_life/student-services/tutoring-center/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.camdencc.edu/student_life/student-services/tutoring-center/)**: Tutoring outside class to help with your courses. 60-minute sessions in small groups. Book through the 'Brainfuse Online Tutoring' link in any of your Canvas courses; in person or online. *For: All currently enrolled students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[Campus gym](https://www.camdencc.edu/student_life/student-perks/fitness-center/)**: Use of the campus fitness or recreation center. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Campus gym](https://www.camdencc.edu/student_life/student-perks/fitness-center/)**: Use of the campus fitness or recreation center. Blackwood Campus only. Complete a waiver online or on site and bring your ID to the Wellspring Fitness Center in Papiano Gym. *For: Students with a current ID card (also staff and alumni).* Checked 2026-12-30 ✅ 🤖

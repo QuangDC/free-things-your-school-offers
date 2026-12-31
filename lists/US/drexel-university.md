@@ -13,7 +13,7 @@ Details for each one are under its field below.
 
 ## Design, art, film and media · 2
 
-- **[Camera and equipment loans](https://drexel.edu/law/academics/library/)**: Borrow equipment such as cameras, projectors or calculators. *For: Students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
+- **[Camera and equipment loans](https://drexel.edu/law/academics/library/)**: Borrow chargers, cables, a GoPro camera or HD webcams from the law library desk. Check them out at the Legal Research Center circulation desk. *For: Drexel law students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
 - **[Philadelphia Art Museum student membership](https://drexel.edu/news/archive/2025/November/how-to-use-dragoncard)**: A free one-year student membership at the city's main art museum. Lasts one year; terms as reported in November 2025. Show your student ID and Drexel email at the museum admissions desk. *For: Drexel students.* Also for: Writing, languages, journalism and humanities, Museums, films, sport and fun. Checked 2026-12-30 ✅
 
 ## Business, economics and marketing · 1
@@ -30,4 +30,4 @@ Details for each one are under its field below.
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://drexel.edu/counselingandhealth/counseling-center)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://drexel.edu/counselingandhealth/counseling-center)**: Free, confidential counseling in person or by telehealth, with a 24/7 crisis phone. Telehealth only for students located in Pennsylvania. Use Access Counseling Services on the center's page; crisis phone 215-416-3337. *For: Currently enrolled full-time undergraduate and graduate students.* Checked 2026-12-30 ✅ 🤖

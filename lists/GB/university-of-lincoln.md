@@ -15,7 +15,7 @@ Details for each one are under its field below.
 
 - **[Microsoft 365](https://digital.lincoln.ac.uk/on-boarding/software-requirements/)**: Free Office 365 apps including Outlook, Word, Excel, PowerPoint, OneNote and Teams, plus OneDrive storage. Sign in to the university Office 365 portal with your student email and install the apps. *For: Students at the University of Lincoln.* Checked 2026-12-31 ✅ 🤖
 - **[OneDrive](https://digital.lincoln.ac.uk/on-boarding/software-requirements/)**: Cloud file storage (1 TB) included in the Office 365 suite for students. Included with your student Microsoft Office 365 access. *For: Students.* Checked 2026-12-31 ❔ 🤖
-- **[Sophos anti-virus for personal devices](https://digital.lincoln.ac.uk/on-boarding/software-requirements/)**: Free Sophos Endpoint Security anti-virus for students' personal devices. *For: All students at the University of Lincoln.* Checked 2026-12-31 ✅ 🤖
+- **[Sophos anti-virus for personal devices](https://digital.lincoln.ac.uk/on-boarding/software-requirements/)**: Free Sophos Endpoint Security anti-virus for students' personal devices. Follow the Sophos download link on the Software requirements page. *For: All students at the University of Lincoln.* Checked 2026-12-31 ✅ 🤖
 
 ## Health, counselling and gym · 2
 

@@ -7,6 +7,7 @@ name = "Tutoring"
 category = "learning"
 summary = "Tutoring outside class to help with your courses."
 who = "Students."
+how = "Walk in or schedule an appointment; Tutor.com is available online 24/7."
 source = "https://www.brookdalecc.edu/academic-tutoring/"
 checked = 2026-12-30
 found_by = "script"

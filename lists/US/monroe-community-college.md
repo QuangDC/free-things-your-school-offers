@@ -7,4 +7,4 @@
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.monroecc.edu/academics/academic-support/tutoring/index.html)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.monroecc.edu/academics/academic-support/tutoring/index.html)**: Free in-person and virtual tutoring for over 300 courses. ThinkingStorm online tutoring: up to 5 hours per year. Visit the TAAC (Brighton 11-106 or Downtown 4th floor), book in TracCloud, or use ThinkingStorm. *For: Monroe Community College students.* Checked 2026-12-30 ✅ 🤖

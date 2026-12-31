@@ -5,8 +5,10 @@ website = "https://www.evc.edu/"
 [[offers]]
 name = "Laptops for students"
 category = "hardware"
-summary = "Laptops provided by the school."
-who = "Students."
+summary = "Borrow a loaner laptop."
+who = "EVC students enrolled in the current semester."
+how = "Submit a laptop request; short loans can be asked for at the library."
+limits = "Limited supply, first come, first served; a waitlist may apply."
 source = "https://www.evc.edu/services/it-resources/laptop-loan.html"
 checked = 2026-12-30
 found_by = "script"

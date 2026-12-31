@@ -3,10 +3,12 @@ country = "US"
 website = "https://www.millersville.edu/"
 
 [[offers]]
-name = "Tutoring"
+name = "Writing Center tutoring"
 category = "learning"
-summary = "Tutoring outside class to help with your courses."
+summary = "Free in-person and online writing tutoring."
 who = "Students."
+how = "Book a 30-minute appointment or walk in at McNairy Library, Room 106; 717-871-7389."
+limits = "Writing help; Monday-Thursday 1-9 pm and Sunday 6-9 pm."
 source = "https://www.millersville.edu/onlineprograms/current-students/"
 checked = 2026-12-30
 found_by = "script"

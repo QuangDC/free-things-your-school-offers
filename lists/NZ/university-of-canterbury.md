@@ -25,9 +25,9 @@ Details for each one are under its field below.
 
 ## Help with classes · 1
 
-- **[Academic Skills Centre advice](https://canterbury.ac.nz/support/asc)**: Free help with writing and study skills, including one-to-one consultations and workshops. Appointments run 9 am to 4:30 pm, Monday to Friday. *For: UC students at all levels, including distance students.* Checked 2026-12-31 ✅ 🤖
+- **[Academic Skills Centre advice](https://canterbury.ac.nz/support/asc)**: Free help with writing and study skills, including one-to-one consultations and workshops. Appointments run 9 am to 4:30 pm, Monday to Friday. Email academicskills@canterbury.ac.nz or phone 03 369 3900, or visit Level 3 of the Central Library. *For: UC students at all levels, including distance students.* Checked 2026-12-31 ✅ 🤖
 
 ## Health, counselling and gym · 2
 
 - **[Campus gym](https://www.canterbury.ac.nz/life/sports-fitness-and-recreation)**: Use of the campus fitness or recreation center. *For: Students.* Checked 2026-12-30 ✅ 🤖
-- **[Health Centre counselling](https://www.canterbury.ac.nz/life/support-and-wellbeing/uc-health-centre/health-centre-services/counselling)**: Appointments with the counselling team at the UC Health Centre. International students depend on their insurance policy, and there can be a wait. Cancelling with less than 24 hours notice may cost a fee of $10. Book through Health Centre reception. *For: All domestic students; international students are usually covered by insurance.* Checked 2026-12-30 ✅
+- **[Health Centre counselling](https://www.canterbury.ac.nz/life/support-and-wellbeing/uc-health-centre/health-centre-services/counselling)**: Appointments with the counselling team at the UC Health Centre. Short-term only; international students rely on insurance; $10 for late cancellation, $20 if missed. Book through Health Centre reception. *For: All domestic students; international students are usually covered by insurance.* Checked 2026-12-30 ✅

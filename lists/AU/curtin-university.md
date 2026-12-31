@@ -13,7 +13,7 @@ Details for each one are under its field below.
 
 ## Design, art, film and media · 2
 
-- **[Adobe Creative Cloud](https://www.curtin.edu.au/students/essentials/it/software/)**: Adobe apps for design, photo and video. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Adobe Creative Cloud](https://www.curtin.edu.au/students/essentials/it/software/)**: Adobe apps for design, photo and video. Only for students enrolled in units that require Adobe Creative Cloud; access is removed when you leave those units. *For: Students.* Checked 2026-12-30 ✅ 🤖
 - **[Adobe Express](https://www.curtin.edu.au/news/oasis-news/five-free-softwares-you-can-access-as-a-curtin-student/)**: Easy browser design app for posters, videos, presentations and social graphics. *For: Curtin students.* Checked 2026-12-31 ✅ 🤖
 
 ## Engineering and architecture · 1

@@ -3,10 +3,11 @@ country = "US"
 website = "https://ccaurora.edu/"
 
 [[offers]]
-name = "Camera and equipment loans"
+name = "Calculator checkout"
 category = "hardware"
-summary = "Borrow equipment such as cameras, projectors or calculators."
+summary = "Check out a calculator at The Hub, which also has computers, printing and study space."
 who = "Students."
+how = "Visit The Hub at the CentreTech campus."
 source = "https://ccaurora.edu/academics/tutoring-and-academic-support/"
 checked = 2026-12-30
 found_by = "script"
@@ -32,8 +33,10 @@ found_by = "script"
 [[offers]]
 name = "Food pantry"
 category = "food"
-summary = "Groceries from the school's food pantry."
-who = "Students."
+summary = "Free bi-weekly mobile grocery market, monthly mini-marts and free grab-and-go snacks."
+who = "CCA students, staff and faculty"
+how = "Bring your S number and reusable bags to the CentreTech parking lot, 10:30 a.m.-1:30 p.m."
+limits = "Mobile market every two weeks; mini-marts monthly, until food runs out."
 source = "https://ccaurora.edu/students/division-of-student-success/office-of-student-advocacy/"
 checked = 2026-12-30
 found_by = "script"
@@ -41,8 +44,10 @@ found_by = "script"
 [[offers]]
 name = "Bus, shuttle or transit rides"
 category = "transport"
-summary = "Rides on a campus shuttle or local public transport."
+summary = "Free RTD bus and light rail passes to help you get to class."
 who = "Students."
+how = "Ask the Office of Student Advocacy."
+limits = "For getting to class; while supplies last."
 source = "https://ccaurora.edu/students/division-of-student-success/office-of-student-advocacy/"
 checked = 2026-12-30
 found_by = "script"

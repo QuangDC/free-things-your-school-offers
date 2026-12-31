@@ -13,8 +13,8 @@ Details for each one are under its field below.
 
 ## Writing, languages, journalism and humanities · 1
 
-- **[New York Times](https://libguides.muskingum.edu/az.php)**: Digital access to the New York Times. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
+- **[New York Times](https://libguides.muskingum.edu/az.php)**: Free New York Times All Access, including games and cooking. Use the New York Times sign-up link in the library A-Z Databases list. *For: Students and faculty.* Checked 2026-12-30 ✅ 🤖
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.muskingum.edu/academics/tutoring)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.muskingum.edu/academics/tutoring)**: Free peer tutoring, in person or on Teams. Sign up at studycenter.tutorocean.com with your Microsoft 365 login and book a tutor. *For: All Muskingum University students.* Checked 2026-12-30 ✅ 🤖

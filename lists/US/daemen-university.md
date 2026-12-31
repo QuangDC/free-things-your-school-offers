@@ -13,7 +13,7 @@ Details for each one are under its field below.
 
 ## Papers, notes and storage · 1
 
-- **[Microsoft 365](https://www.daemen.edu/student-life/student-services/technology-services/student-parent-information)**: Microsoft Office apps such as Word, Excel and PowerPoint. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Microsoft 365](https://www.daemen.edu/student-life/student-services/technology-services/student-parent-information)**: Online versions of Word, Excel and PowerPoint. Online version only. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Help with classes · 1
 
@@ -21,9 +21,9 @@ Details for each one are under its field below.
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://www.daemen.edu/student-life/student-activities/commuter-resources)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Daemen campus shuttles](https://www.daemen.edu/student-life/student-activities/commuter-resources)**: Free Daemen shuttles; public transit NFTA passes are only reduced cost. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 2
 
 - **[Group fitness classes](https://www.daemen.edu/student-life/recreation)**: Free group fitness classes for beginners and more experienced students, run several times a week. Attend a scheduled Recreation group fitness class. *For: All Daemen students.* Checked 2026-12-31 ✅ 🤖
-- **[Period products](https://www.daemen.edu/student-life/hope-center)**: Pads and tampons on campus. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Period products](https://www.daemen.edu/student-life/hope-center)**: Pads and tampons on campus. Visit the Campus Care Cupboard at the HOPE center. *For: Students.* Checked 2026-12-30 ✅ 🤖

@@ -7,8 +7,8 @@
 
 ## Design, art, film and media · 1
 
-- **[Camera and equipment loans](https://emerson.edu/visit-campus/studios-stages-spaces/equipment-distribution-center/)**: Borrow equipment such as cameras, projectors or calculators. *For: Students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
+- **[Camera and equipment loans](https://emerson.edu/visit-campus/studios-stages-spaces/equipment-distribution-center/)**: Borrow cameras, lenses, lighting, audio and grip equipment. Reserve through the Equipment Distribution Center, 19 Avery Street. *For: Emerson students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://emerson.edu/life-at-emerson/health-wellness/the-emerson-wellness-center/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://emerson.edu/life-at-emerson/health-wellness/the-emerson-wellness-center/)**: Free confidential short-term therapy, groups and urgent care counseling. Short-term therapy; appointments Monday to Friday, 9am-5pm. Book at the Emerson Wellness Center, in person or telehealth. *For: Full-time undergraduates; others who paid the Student Health Fee.* Checked 2026-12-30 ✅ 🤖

@@ -19,7 +19,7 @@ Details for each one are under its field below.
 
 ## Business, economics and marketing · 1
 
-- **[LinkedIn Learning](https://libguides.liverpool.ac.uk/knowhow/linkedinlearning)**: Online video courses on software and professional skills, free for current University of Liverpool staff and students. Free access ends after you graduate. Connect a personal LinkedIn profile to keep your learning history. *For: All current University of Liverpool staff and students.* Also for: Help with classes, Finding a job. Checked 2026-12-30 ✅
+- **[LinkedIn Learning](https://libguides.liverpool.ac.uk/knowhow/linkedinlearning)**: Online video courses on software and professional skills, free for current University of Liverpool staff and students. Free access ends after you graduate. Connect a personal LinkedIn profile to keep your learning history. Sign up on LinkedIn Learning with your mwsusername@liverpool.ac.uk address. *For: All current University of Liverpool staff and students.* Also for: Help with classes, Finding a job. Checked 2026-12-30 ✅
 
 ## Writing, languages, journalism and humanities · 1
 

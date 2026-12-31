@@ -13,5 +13,5 @@ Details for each one are under its field below.
 
 ## Help with classes · 2
 
-- **[Brainfuse](https://www.eastms.edu/programs/distance-learning/canvas)**: Live online tutoring. *For: Students.* Checked 2026-12-30 ✅ 🤖
-- **[Tutoring](https://www.eastms.edu/current-students)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Brainfuse](https://www.eastms.edu/programs/distance-learning/canvas)**: Free unlimited live online tutoring and a Writing Lab with replies within 24 hours. Open Brainfuse from Canvas or its apps. *For: All currently enrolled students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.eastms.edu/current-students)**: Free tutoring in the Student Success Centers, plus Brainfuse online tutoring. In-person centers are at the GT and Scooba campuses. Visit a Student Success Center or use Brainfuse. *For: Students.* Checked 2026-12-30 ✅ 🤖

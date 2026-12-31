@@ -7,7 +7,7 @@
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://langara.ca/library/using-library/borrowing)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://langara.ca/library/using-library/borrowing)**: Laptops provided by the school. 30 laptops, lent for one term, first come first served on the first day of classes. Ask in person at the Library Check Out Desk with physical ID. *For: Regular studies students.* Checked 2026-12-30 ❔ 🤖
 
 ## Health, counselling and gym · 1
 

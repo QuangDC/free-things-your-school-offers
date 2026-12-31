@@ -7,7 +7,7 @@
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://lasierra.edu/library/services/)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Laptops for students](https://lasierra.edu/library/services/)**: Laptops provided by the school. Five laptops; two-hour loans for use inside the library. Check one out at Media Services in the library. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 

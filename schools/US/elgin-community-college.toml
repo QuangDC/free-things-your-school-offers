@@ -5,7 +5,7 @@ website = "https://elgin.edu/"
 [[offers]]
 name = "Tutoring"
 category = "learning"
-summary = "Tutoring outside class to help with your courses."
+summary = "Free tutoring in over 50 subjects."
 who = "Students."
 source = "https://elgin.edu/student-services/"
 checked = 2026-12-30

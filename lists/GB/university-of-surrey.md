@@ -17,4 +17,4 @@ Details for each one are under its field below.
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://my.surrey.ac.uk/library)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://my.surrey.ac.uk/library)**: Laptops provided by the school. Loans of four hours or seven days. Borrow from the laptop lockers on Level 1 of the Library, next to the Green lift. *For: Students.* Checked 2026-12-30 ❔ 🤖

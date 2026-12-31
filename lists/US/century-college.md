@@ -17,7 +17,7 @@ Details for each one are under its field below.
 
 ## Papers, notes and storage · 1
 
-- **[Microsoft 365](https://www.century.edu/support-services/campus-technology-resources/)**: Microsoft Office apps such as Word, Excel and PowerPoint. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Microsoft 365](https://www.century.edu/support-services/campus-technology-resources/)**: Microsoft Office apps such as Word, Excel and PowerPoint. Office apps on up to five personal devices. Sign in to Microsoft 365 with your StarID@go.minnstate.edu account and install the apps. *For: All enrolled students.* Checked 2026-12-30 ✅ 🤖
 
 ## Help with classes · 1
 
@@ -25,4 +25,4 @@ Details for each one are under its field below.
 
 ## Health, counselling and gym · 1
 
-- **[Campus gym](https://www.century.edu/campus-life/student-life/fitness-center/)**: Use of the campus fitness or recreation center. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
+- **[Campus gym](https://www.century.edu/campus-life/student-life/fitness-center/)**: Use of the campus fitness or recreation center. Only during open hours; it is closed over some holidays. Complete the health history form and waiver, then log in with your Century ID (West Campus, W1610). *For: Students and staff.* Checked 2026-12-30 ✅ 🤖

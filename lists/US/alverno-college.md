@@ -17,4 +17,4 @@ Details for each one are under its field below.
 
 ## Food · 1
 
-- **[Food pantry](https://www.alverno.edu/dean-of-students-office/food-pantry)**: Groceries from the school's food pantry. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Food pantry](https://www.alverno.edu/dean-of-students-office/food-pantry)**: Groceries from the school's food pantry. Enrolled students; on-campus residents should use up meal plans first during semesters. Visit FO119A weekdays 8:30-5 or send the pickup order form. *For: Students.* Checked 2026-12-30 ❔ 🤖

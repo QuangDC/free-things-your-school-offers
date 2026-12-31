@@ -18,12 +18,12 @@ Details for each one are under its field below.
 
 ## Help with classes · 1
 
-- **[Tutoring and computer labs](https://www.cnm.edu/depts/the-learning-and-computer-center-tlcc)**: Free tutoring, in person and online, plus computer labs at CNM. Hours vary by campus; South Valley Campus does not offer tutoring. *For: CNM students (the page also says the community).* Checked 2026-12-31 ✅ 🤖
+- **[Tutoring and computer labs](https://www.cnm.edu/depts/the-learning-and-computer-center-tlcc)**: Free tutoring, in person and online, plus computer labs at CNM. Hours vary by campus; South Valley Campus does not offer tutoring. *For: CNM students and community members.* Checked 2026-12-31 ✅ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.cnm.edu/depts/dean-of-students/wellness-cnm)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.cnm.edu/depts/dean-of-students/wellness-cnm)**: Free telehealth counseling through BetterMynd, plus free sessions with the Solutions Group. Six free in-person sessions with the Solutions Group; BetterMynd excludes dual credit and noncredit students. Use BetterMynd, or call the Solutions Group at 505-254-3555 for in-person counseling. *For: Enrolled students (not dual credit or noncredit for BetterMynd).* Checked 2026-12-30 ✅ 🤖
 
 ## Everything else · 1
 
-- **[Software access at Studio G](https://www.cnm.edu/depts/business-development/studio-g)**: Studio G membership gives free software access, including 3D modeling and 3D printing. Limited to current CNM students and recent alumni. *For: Current CNM students and recent CNM alumni.* Checked 2026-12-31 ✅ 🤖
+- **[Software access at Studio G](https://www.cnm.edu/depts/business-development/studio-g)**: Studio G membership gives free software access, including 3D modeling and 3D printing. Limited to current CNM students and recent alumni. Join Studio G for a free membership. *For: Current CNM students and recent CNM alumni.* Checked 2026-12-31 ✅ 🤖

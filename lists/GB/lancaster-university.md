@@ -17,4 +17,4 @@ Details for each one are under its field below.
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://www.lancaster.ac.uk/library/visit/)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://www.lancaster.ac.uk/library/visit/)**: The Lancaster library lets students borrow laptops for short stays in the library. Up to 3 hours at a time. *For: Students.* Checked 2026-12-30 ❔ 🤖

@@ -13,7 +13,7 @@ Details for each one are under its field below.
 
 ## Papers, notes and storage · 1
 
-- **[Microsoft 365](https://www.hope.ac.uk/gateway/students/costoflivingsupport/)**: Microsoft Office apps such as Word, Excel and PowerPoint. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Microsoft 365](https://www.hope.ac.uk/gateway/students/costoflivingsupport/)**: Microsoft Office apps such as Word, Excel and PowerPoint. Office 2016 on up to 5 devices while you study; not for Network of Hope students. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Help with classes · 1
 

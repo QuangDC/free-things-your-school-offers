@@ -13,7 +13,7 @@ Details for each one are under its field below.
 
 ## Food · 1
 
-- **[Food pantry](https://www.gbc.edu/student-life/community-service/)**: Groceries from the school's food pantry. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Food pantry](https://www.gbc.edu/student-life/community-service/)**: Groceries from the school's food pantry. Visit the Student Affairs Office, weekdays 8:30 AM to 5:00 PM. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 

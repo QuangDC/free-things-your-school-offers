@@ -13,7 +13,7 @@ Details for each one are under its field below.
 
 ## Design, art, film and media · 1
 
-- **[Adobe Creative Cloud (university license)](https://www.bu.edu/tech/services/teaching/digital-multimedia-production/adobe-creative-cloud/)**: University-sponsored Adobe Creative Cloud license for BU students, attached to their BU email as a named user. Named user license tied to a BU email address. *For: Undergraduate, graduate and professional students with a BU account.* Checked 2026-12-31 ✅ 🤖
+- **[Adobe Creative Cloud (university license)](https://www.bu.edu/tech/services/teaching/digital-multimedia-production/adobe-creative-cloud/)**: University-sponsored Adobe Creative Cloud license for BU students, attached to their BU email as a named user. Named user license tied to a BU email address. Submit a request for an Adobe Creative Cloud license through BU IS&T. *For: Undergraduate, graduate and professional students with a BU account.* Checked 2026-12-31 ✅ 🤖
 
 ## Engineering and architecture · 1
 
@@ -25,4 +25,4 @@ Details for each one are under its field below.
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://www.bu.edu/tech/services/cccs/desktop/software/student-laptop-loans/)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Laptops for students](https://www.bu.edu/tech/services/cccs/desktop/software/student-laptop-loans/)**: Laptops provided by the school. Limited number; up to 21 days; you pay for late, lost or damaged laptops. Submit a request form, then pick up at the IT Help Center with your BU ID. *For: Actively enrolled students who cannot use their own computer.* Checked 2026-12-30 ✅ 🤖

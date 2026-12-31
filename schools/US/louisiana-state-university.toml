@@ -15,8 +15,10 @@ checked = 2026-12-30
 [[offers]]
 name = "Bus, shuttle or transit rides"
 category = "transport"
-summary = "Rides on a campus shuttle or local public transport."
+summary = "Free Tiger Trails bus service on and off campus, plus Campus Transit evening rides."
 who = "Students."
+how = "See LSU Parking and Transportation for stops; call 225-578-5555 for Campus Transit."
+limits = "Campus Transit door-to-door rides run 5 pm to midnight, on campus only."
 source = "https://www.lsu.edu/police/safety/campus-transit-tiger-trails.php"
 checked = 2026-12-30
 found_by = "script"
@@ -24,7 +26,7 @@ found_by = "script"
 [[offers]]
 name = "Microsoft 365"
 category = "software"
-summary = "Microsoft Office apps, plus the Copilot 365 AI tool, provided to LSU students."
+summary = "Microsoft Office apps (listed as Copilot 365), provided free to LSU students."
 who = "LSU students"
 source = "https://www.lsu.edu/career/blog/2026/04/tech-savings-for-students.php"
 checked = 2026-12-31

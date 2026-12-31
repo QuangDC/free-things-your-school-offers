@@ -7,7 +7,7 @@
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://www.harford.edu/academics/library/borrow-and-request/index.php)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://www.harford.edu/academics/library/borrow-and-request/index.php)**: Laptops provided by the school. Loan terms vary by device. Check one out at the Harford Community College Library. *For: Students.* Checked 2026-12-30 ❔ 🤖
 
 ## Printing · 1
 

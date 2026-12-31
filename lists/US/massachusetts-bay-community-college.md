@@ -17,11 +17,11 @@ Details for each one are under its field below.
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://www.massbay.edu/technologyloaner)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://www.massbay.edu/technologyloaner)**: Laptops provided by the school. Limited number, first come first served, while supplies last; short-term or semester loans. Visit the Wellesley or Framingham Campus Library and show your OneCard. *For: Students.* Checked 2026-12-30 ❔ 🤖
 
 ## Help with classes · 1
 
-- **[Brainfuse](https://www.massbay.edu/student/support-services/online-tutors)**: Live online tutoring. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Brainfuse](https://www.massbay.edu/student/support-services/online-tutors)**: Free 24/7 online tutoring in math, science, writing, study skills and exam prep. Open Brainfuse through OneLogin. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 

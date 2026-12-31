@@ -5,9 +5,9 @@
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Help with classes · 1
+## Writing, languages, journalism and humanities · 1
 
-- **[Tutoring](https://www.millersville.edu/onlineprograms/current-students/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Writing Center tutoring](https://www.millersville.edu/onlineprograms/current-students/)**: Free in-person and online writing tutoring. Writing help; Monday-Thursday 1-9 pm and Sunday 6-9 pm. Book a 30-minute appointment or walk in at McNairy Library, Room 106; 717-871-7389. *For: Students.* Also for: Help with classes. Checked 2026-12-30 ✅ 🤖
 
 ## Food · 1
 

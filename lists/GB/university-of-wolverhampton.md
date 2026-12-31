@@ -18,4 +18,4 @@ Details for each one are under its field below.
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://www.wlv.ac.uk/lib/info/laptop-loans/)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://www.wlv.ac.uk/lib/info/laptop-loans/)**: Laptops provided by the school. Up to six hours or until the library closes, one at a time; for students studying on campus. Borrow from LapSafe cabinets at Harrison, City Campus or Walsall libraries with your Campus ID card. *For: Students.* Checked 2026-12-30 ❔ 🤖

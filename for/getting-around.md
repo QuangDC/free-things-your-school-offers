@@ -3,9 +3,9 @@
 
 **Good for:** Buses, trains, shuttles, bikes and safe rides home.
 
-457 offers · 442 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+439 offers · 424 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
-## United States · 304 schools
+## United States · 294 schools
 
 - **Adirondack Community College**: [Bus, shuttle or transit rides](https://www.sunyacc.edu/campus-life/commuting-and-parking) 🤖
 - **Alamo Colleges District**: [VIA U-PASS](https://www.alamo.edu/VIA)
@@ -13,7 +13,6 @@
 - **Allan Hancock College**: [Bus, shuttle or transit rides](https://www.hancockcollege.edu/essentials/transportation.php) 🤖
 - **Anoka Technical College**: [Bus, shuttle or transit rides](https://www.anokatech.edu/student-services/student-basic-needs-resources/) 🤖
 - **Antelope Valley College**: [Bus, shuttle or transit rides](https://www.avc.edu/basic-needs/faq) 🤖
-- **Aquinas College**: [Bus, shuttle or transit rides](https://www.aquinas.edu/life-in-grand-rapids/life-in-gr-transportation.html) 🤖
 - **Arizona State University**: [Bus, shuttle or transit rides](https://cfo.asu.edu/transit) 🤖
 - **Arkansas Baptist College**: [Bus, shuttle or transit rides](https://www.arkansasbaptist.edu/student-life/campus-life) 🤖
 - **Art Center College of Design**: [ArtCenter Shuttle](https://www.artcenter.edu/student-life/living-in-los-angeles/transportation.html) 🤖
@@ -21,10 +20,8 @@
 - **Augsburg University**: [Bus, shuttle or transit rides](https://www.augsburg.edu/campuslife/commuter-students/) 🤖
 - **Austin Community College**: [Green Pass for CapMetro](https://offices.austincc.edu/energy-and-sustainability/transportation/)
 - **Averett University**: [Cougar Express shuttle](https://www.averett.edu/student-life/transportation/) 🤖
-- **Bakersfield College**: [Bus, shuttle or transit rides](https://www.bakersfieldcollege.edu/campus-life/transportation.html) 🤖
 - **Bay Path University**: [Bus, shuttle or transit rides](https://www.baypath.edu/student-life/residential-life/graduate-students/) 🤖
 - **Bentley University**: [Bus, shuttle or transit rides](https://www.bentley.edu/offices/procurement/Shuttle) 🤖
-- **Berkshire Community College**: [Bus, shuttle or transit rides](https://www.berkshirecc.edu/about-bcc/map-directions-transportation/index.php) 🤖
 - **Bethel University**: [Bus, shuttle or transit rides](https://www.bethel.edu/transportation/shuttle/) 🤖
 - **Binghamton University**: [OCCT and Broome County Transit buses](https://www.binghamton.edu/services/transportation-and-parking/buses-and-shuttles/), [Campus bike share](https://www.binghamton.edu/student-handbook/getting-around.html)
 - **Blue Ridge Community College (brcc.edu)**: [Bus, shuttle or transit rides](https://www.brcc.edu/student/shuttle/) 🤖
@@ -32,9 +29,7 @@
 - **Bowdoin College**: [Bus, shuttle or transit rides](https://www.bowdoin.edu/security/bowdoin-shuttle/index.html) 🤖
 - **Bridgewater State University**: [Bus, shuttle or transit rides](https://www.bridgew.edu/student-life/residence-life-housing) 🤖
 - **Brigham Young University**: [Bus, shuttle or transit rides](https://sustainability.byu.edu/transportation) 🤖
-- **Bristol Community College**: [Bus, shuttle or transit rides](https://www.bristolcc.edu/locations/transportationparking.html) 🤖
 - **Brown University**: [RIPTA bus and trolley rides with Brown ID](https://transportation.brown.edu/public-transit) 🤖
-- **Bryn Mawr College**: [Bus, shuttle or transit rides](https://www.brynmawr.edu/lilac/voting-free-election-day-shuttle) 🤖
 - **Bucknell University**: [Bison Bikes semester loan](https://www.bucknell.edu/azdirectory/student-affairs/outdoor-education-leadership/rental-and-outfitting-center-bison-bikes) 🤖
 - **Butte College**: [Bus, shuttle or transit rides](https://www.butte.edu/locations/transportation-parking/) 🤖
 - **California Baptist University**: [Bus, shuttle or transit rides](https://calbaptist.edu/life-at-cbu/student-support-services/university-card-services/transportation-programs) 🤖
@@ -43,10 +38,9 @@
 - **California State University Monterey Bay**: [Bus, shuttle or transit rides](https://csumb.edu/transportation/) 🤖
 - **California State University, Long Beach**: [Bike U-lock for registering your bike](https://www.csulb.edu/university-police/bike-u-lock-program)
 - **California State University, San Bernardino**: [Bus, shuttle or transit rides](https://www.csusb.edu/parking/transportation-services) 🤖
-- **Campbellsville University**: [Bus, shuttle or transit rides](https://www.campbellsville.edu/academics/academic-affairs/basc/student-success-and-retention/index.html) 🤖
+- **Campbellsville University**: [Campus shuttle](https://www.campbellsville.edu/academics/academic-affairs/basc/student-success-and-retention/index.html) 🤖
 - **Capitol Technology University**: [Bus, shuttle or transit rides](https://www.captechu.edu/student-experience/campus-life) 🤖
-- **Carlow University**: [Bus, shuttle or transit rides](https://www.carlow.edu/student-life/campus-life/parking-public-transportation/) 🤖
-- **Carroll Community College**: [Bus, shuttle or transit rides](https://www.carrollcc.edu/resources/health-wellness-safety/student-care-and-integrity/resources-database/resources-database-transportation/) 🤖
+- **Carlow University**: [U-Pass public transit](https://www.carlow.edu/student-life/campus-life/parking-public-transportation/) 🤖
 - **Carthage College**: [Bus, shuttle or transit rides](https://www.carthage.edu/life-at-carthage/health-wellness-safety/public-safety/campus-shuttle-services/) 🤖
 - **Cayuga County Community College**: [Bus, shuttle or transit rides](https://www.cayuga-cc.edu/students/student-resources/transportation/) 🤖
 - **Cecil College**: [Bus, shuttle or transit rides](https://www.cecil.edu/campus-life/directions-parking-transportation) 🤖
@@ -54,18 +48,16 @@
 - **Chaffey College**: [Bus, shuttle or transit rides](https://www.chaffey.edu/transportation/index.php) 🤖
 - **Champlain College**: [Bus, shuttle or transit rides](https://shuttle.champlain.edu/) 🤖
 - **Chatham University**: [Bus, shuttle or transit rides](https://www.chatham.edu/student-experience/transportation-and-safety/) 🤖
-- **City Colleges of Chicago**: [Bus, shuttle or transit rides](https://www.ccc.edu/services/Get-Your-U-Pass/) 🤖
-- **Clackamas Community College**: [Bus, shuttle or transit rides](https://www.clackamas.edu/student-life/campuses-buildings-hours/transportation) 🤖
+- **Clackamas Community College**: [Free shuttles and need-based TriMet fare](https://www.clackamas.edu/student-life/campuses-buildings-hours/transportation) 🤖
 - **Claremont Graduate University**: [Bus, shuttle or transit rides](https://my.cgu.edu/dean-of-students/for-students/) 🤖
 - **Claremont McKenna College**: [Bus, shuttle or transit rides](https://www.cmc.edu/human-resources/foothill-transit-class-pass) 🤖
 - **Clinton Community College**: [Bus, shuttle or transit rides](https://www.clinton.edu/student-life/additional-resources/transportation.php) 🤖
 - **Coastline College**: [Bus, shuttle or transit rides](https://www.coastline.edu/student-services/basic-needs/index.php) 🤖
-- **Colby Community College**: [Bus, shuttle or transit rides](https://www.colbycc.edu/student-life/student-transportation/index.html) 🤖
+- **Colby Community College**: [Free bus to and from Denver airport](https://www.colbycc.edu/student-life/student-transportation/index.html) 🤖
 - **Colgate University**: [Bus, shuttle or transit rides](https://www.colgate.edu/student-life/getting-around-campus/colgate-shuttle) 🤖
 - **College of Charleston**: [Bus, shuttle or transit rides](https://charleston.edu/parking-transportation/index.php) 🤖
 - **College of Menominee Nation**: [MDOTS transit service](https://www.menominee.edu/student-life/academic-support/student-resources-disabilty-services) 🤖
 - **College of Southern Maryland**: [Bus, shuttle or transit rides](https://www.csmd.edu/student-services/health-wellness/index.html) 🤖
-- **College of the Atlantic**: [Bus, shuttle or transit rides](https://www.coa.edu/about/dorr-museum/) 🤖
 - **College of William and Mary**: [Bus, shuttle or transit rides](https://www.wm.edu/student-life/campus-beyond/) 🤖
 - **College of Wooster**: [WayGo fixed-route bus service](https://inside.wooster.edu/facilities/the-transportation-department/) 🤖
 - **Colorado College**: [Mountain Metro bus pass with Gold Card](https://www.coloradocollege.edu/offices/cce/for-students/getting-around-town.html) 🤖
@@ -78,7 +70,7 @@
 - **Connecticut College**: [Bus, shuttle or transit rides](https://www.conncoll.edu/campus-life/transportation/) 🤖
 - **CUNY Kingsborough Community College**: [Bus, shuttle or transit rides](https://www.kbcc.cuny.edu/aboutkcc/campus_info/free_shuttle.html) 🤖
 - **Cuyahoga Community College District**: [Bus, shuttle or transit rides](https://www.tri-c.edu/parking/rta-u-pass.html) 🤖
-- **Daemen University**: [Bus, shuttle or transit rides](https://www.daemen.edu/student-life/student-activities/commuter-resources) 🤖
+- **Daemen University**: [Daemen campus shuttles](https://www.daemen.edu/student-life/student-activities/commuter-resources) 🤖
 - **Dallas Baptist University**: [Bus, shuttle or transit rides](https://www.dbu.edu/international/current-students/) 🤖
 - **Dallas College**: [DART Student GoPass](https://www.dallascollege.edu/resources/dart-gopass/), [Bus, shuttle or transit rides](https://www.dallascollege.edu/resources/) 🤖
 - **Davenport University**: [Bus, shuttle or transit rides](https://www.davenport.edu/campus-life/housing/housing-faq) 🤖
@@ -97,18 +89,18 @@
 - **Ferrum College**: [Shuttle bus](https://www.ferrum.edu/student-life/) 🤖
 - **Florida Gulf Coast University**: [Bus, shuttle or transit rides](https://www.fgcu.edu/studentlife/gettingaround) 🤖
 - **Florida State University**: [Bus, shuttle or transit rides](https://admissions.fsu.edu/studentlife) 🤖
-- **Folsom Lake College**: [Bus, shuttle or transit rides](https://flc.losrios.edu/student-resources/technology-resources/apps-and-software-for-students/sacramento-regional-transit-transit-connect-and-universal-transit-pass) 🤖
-- **Fond du Lac Tribal and Community College**: [Bus, shuttle or transit rides](https://fdltcc.edu/student-support/basic-needs-resources/) 🤖
+- **Folsom Lake College**: [Transit pass and free El Dorado County bus rides](https://flc.losrios.edu/student-resources/technology-resources/apps-and-software-for-students/sacramento-regional-transit-transit-connect-and-universal-transit-pass) 🤖
+- **Fond du Lac Tribal and Community College**: [Free Arrowhead Transit passes](https://fdltcc.edu/student-support/basic-needs-resources/) 🤖
 - **Fox Valley Technical College**: [Bus, shuttle or transit rides](https://www.fvtc.edu/student-services/basic-needs-resources) 🤖
-- **Frederick Community College**: [Bus, shuttle or transit rides](https://www.frederick.edu/student-life/live-well.html) 🤖
-- **Frostburg State University**: [Bus, shuttle or transit rides](https://www.frostburg.edu/students/) 🤖
-- **Gateway Community and Technical College**: [Bus, shuttle or transit rides](https://gateway.kctcs.edu/current-students/student-life/student-id/index.aspx) 🤖
+- **Frederick Community College**: [Free TransIT bus rides in Frederick County](https://www.frederick.edu/student-life/live-well.html) 🤖
+- **Frostburg State University**: [Free Allegany Transit bus rides](https://www.frostburg.edu/students/) 🤖
+- **Gateway Community and Technical College**: [Free unlimited TANK bus rides](https://gateway.kctcs.edu/current-students/student-life/student-id/index.aspx) 🤖
 - **George Mason University**: [Bus, shuttle or transit rides](https://www.gmu.edu/student-life/transportation) 🤖
 - **Georgetown University**: [Bus, shuttle or transit rides](https://transportation.georgetown.edu/guts/) 🤖
 - **Georgia College & State University**: [Bus, shuttle or transit rides](https://www.gcsu.edu/campuslife) 🤖
 - **Georgia Southern University**: [Bus, shuttle or transit rides](https://www.georgiasouthern.edu/student-life/recreation/rac) 🤖
-- **Germanna Community College**: [Bus, shuttle or transit rides](https://germanna.edu/student-experience/personal-support/transportation-resources) 🤖
-- **Golden West College**: [Bus, shuttle or transit rides](https://www.goldenwestcollege.edu/student-resources/index.html) 🤖
+- **Germanna Community College**: [Free FRED Bus rides](https://germanna.edu/student-experience/personal-support/transportation-resources) 🤖
+- **Golden West College**: [Free OCTA bus pass](https://www.goldenwestcollege.edu/student-resources/index.html) 🤖
 - **Grand Rapids Community College**: [Free rides on The Rapid city buses](https://www.grcc.edu/students-resources/student-life-leadership/services-programs/parking-transportation/bus-services)
 - **Grand Valley State University**: [The Rapid bus rides](https://www.gvsu.edu/sustainability/transportation-188.htm)
 - **Gulf Coast State College**: [Bus, shuttle or transit rides](https://www.gulfcoast.edu/current-students/index.html) 🤖
@@ -116,13 +108,12 @@
 - **Hartwick College**: [Bus, shuttle or transit rides](https://www.hartwick.edu/campus-life/around-oneonta/transportation-places-local-events/) 🤖
 - **Hawkeye Community College**: [Bus, shuttle or transit rides](https://www.hawkeyecollege.edu/students/resources/shuttle) 🤖
 - **Heartland Community College**: [Bus, shuttle or transit rides](https://www.heartland.edu/about/transportation.html) 🤖
-- **Hood College**: [Bus, shuttle or transit rides](https://www.hood.edu/hood-community/hood-college-health-wellness/gradcare) 🤖
 - **Illinois State University**: [Connect Transit bus rides](https://deanofstudents.illinoisstate.edu/services/offcampus/resources/)
-- **Iona University**: [Bus, shuttle or transit rides](https://www.iona.edu/about-commuter-life) 🤖
+- **Iona University**: [Gael Express shuttle](https://www.iona.edu/about-commuter-life) 🤖
 - **Iowa State University**: [CyRide bus access](https://www.registrar.iastate.edu/mandatory-fees)
-- **Irvine Valley College**: [Bus, shuttle or transit rides](https://www.ivc.edu/student-life/buspass/archive) 🤖
+- **Irvine Valley College**: [Free OC Bus pass](https://www.ivc.edu/student-life/buspass/archive) 🤖
 - **Jacksonville State University**: [Jax Transit bus service](https://www.jsu.edu/transit/bus/index.html) 🤖
-- **Kansas State University**: [Bus, shuttle or transit rides](https://www.k-state.edu/isss/resources/transportation.html) 🤖
+- **Kansas State University**: [Free on-campus bus rides](https://www.k-state.edu/isss/resources/transportation.html) 🤖
 - **Kent State University**: [PARTA bus rides](https://www.kent.edu/fosterstudents/other-resources)
 - **Kenyon College**: [Bus, shuttle or transit rides](https://www.kenyon.edu/offices-and-services/office-of-residential-life/moving/shuttle-information/) 🤖
 - **KLAMATH Community College**: [Bus, shuttle or transit rides](https://www.klamathcc.edu/en-US/students/student-life/student-resources/getting-to-campus-transportation.html) 🤖
@@ -144,31 +135,30 @@
 - **Marymount University**: [Bus, shuttle or transit rides](https://marymount.edu/student-life/auxiliary-services/transportation/) 🤖
 - **Merced College**: [Bus, shuttle or transit rides](https://www.mccd.edu/about-merced-college/visit-us/parking-transportation/) 🤖
 - **Mercer County Community College**: [Bus, shuttle or transit rides](https://www.mccc.edu/student_services_shuttle.shtml) 🤖
-- **Messiah University**: [Bus, shuttle or transit rides](https://www.messiah.edu/student-engagement/transportation-services/) 🤖
-- **Metropolitan Community College (NE)**: [Bus, shuttle or transit rides](https://www.mccneb.edu/about-mcc/mission-vision-values/mission-strategic-focus-and-budget/sustainability-plan/goals-and-resources/transportation) 🤖
-- **Michigan Technological University**: [Bus, shuttle or transit rides](https://www.mtu.edu/transportation/options/shuttle/index.html) 🤖
-- **Mid-State Technical College**: [Bus, shuttle or transit rides](https://www.mstc.edu/experience-mid-state/student-services-and-support) 🤖
-- **Middlesex Community College**: [Bus, shuttle or transit rides](https://www.middlesex.edu/campus/transportation.html) 🤖
-- **Midlands Technical College**: [Bus, shuttle or transit rides](https://www.midlandstech.edu/transportation-mtc-students) 🤖
-- **Minnesota State College Southeast**: [Bus, shuttle or transit rides](https://www.southeastmn.edu/current-students/basic-needs/transportation/) 🤖
-- **Minnesota State University Moorhead**: [Bus, shuttle or transit rides](https://www.mnstate.edu/student-life) 🤖
+- **Messiah University**: [Holiday break shuttle](https://www.messiah.edu/student-engagement/transportation-services/) 🤖
+- **Metropolitan Community College (NE)**: [Pass to Class free transit](https://www.mccneb.edu/about-mcc/mission-vision-values/mission-strategic-focus-and-budget/sustainability-plan/goals-and-resources/transportation) 🤖
+- **Michigan Technological University**: [Free campus and city shuttle](https://www.mtu.edu/transportation/options/shuttle/index.html) 🤖
+- **Mid-State Technical College**: [Mid-State Shuttle](https://www.mstc.edu/experience-mid-state/student-services-and-support) 🤖
+- **Middlesex Community College**: [Lowell-Bedford campus shuttle](https://www.middlesex.edu/campus/transportation.html) 🤖
+- **Midlands Technical College**: [Free COMET bus rides](https://www.midlandstech.edu/transportation-mtc-students) 🤖
+- **Minnesota State College Southeast**: [Free city bus rides](https://www.southeastmn.edu/current-students/basic-needs/transportation/) 🤖
+- **Minnesota State University Moorhead**: [Free MAT bus rides](https://www.mnstate.edu/student-life) 🤖
 - **Minnesota West Community and Technical College**: [Intercampus shuttle](https://www.mnwest.edu/student-life/intercampus-shuttle.php) 🤖
-- **MiraCosta College**: [Bus, shuttle or transit rides](https://www.miracosta.edu/student-services/care/transportation-assistance.html) 🤖
-- **Mission College**: [Bus, shuttle or transit rides](https://missioncollege.edu/about/directions-public-transportation/smartpass.html) 🤖
-- **Mississippi State University**: [Bus, shuttle or transit rides](https://www.saffairs.msstate.edu/student-resources) 🤖
-- **Missouri State University**: [Bus, shuttle or transit rides](https://wp.MissouriState.edu/StudentLife/welcome-week.htm) 🤖
-- **Modesto Junior College**: [Bus, shuttle or transit rides](https://www.mjc.edu/basicneeds/) 🤖
-- **Monroe County Community College**: [Bus, shuttle or transit rides](https://www.monroeccc.edu/shuttle) 🤖
+- **MiraCosta College**: [CARE monthly bus pass](https://www.miracosta.edu/student-services/care/transportation-assistance.html) 🤖
+- **Mission College**: [VTA SmartPass transit](https://missioncollege.edu/about/directions-public-transportation/smartpass.html) 🤖
+- **Mississippi State University**: [GTR Express airport shuttle](https://www.saffairs.msstate.edu/student-resources) 🤖
+- **Modesto Junior College**: [Free bus rides with student ID](https://www.mjc.edu/basicneeds/) 🤖
+- **Monroe County Community College**: [Husky Shuttle](https://www.monroeccc.edu/shuttle) 🤖
 - **Montana State University**: [Airport bus and weekend ride vouchers](https://www.montana.edu/offcampusstudentlife/)
 - **Montclair State University**: [Bus, shuttle or transit rides](https://inside.montclair.edu/administration/university-facilities/parking-services/resident-commuter-parking) 🤖
 - **Montgomery College**: [Bus, shuttle or transit rides](https://www.montgomerycollege.edu/about-mc/campuses-and-locations/transportation-and-parking.html) 🤖
 - **Morehead State University**: [Bus, shuttle or transit rides](https://www.moreheadstate.edu/about-msu/campus-map/transportation-services) 🤖
-- **Mount Holyoke College**: [Bus, shuttle or transit rides](https://www.mtholyoke.edu/student-experience) 🤖
+- **Mount Holyoke College**: [Five College free bus](https://www.mtholyoke.edu/student-experience) 🤖
 - **Mount Saint Mary College**: [Bus, shuttle or transit rides](https://www.msmc.edu/life-at-the-mount/living-dining/explore-the-hudson-valley/shuttle-schedule/) 🤖
-- **Mountwest Community and Technical College**: [Bus, shuttle or transit rides](https://www.mctc.edu/student-services/student-support/) 🤖
+- **Mountwest Community and Technical College**: [Free bus passes](https://www.mctc.edu/student-services/student-support/) 🤖
 - **Napa Valley College**: [Bus, shuttle or transit rides](https://www.napavalley.edu/student-services-and-resources/basic-needs-center/transportation.html) 🤖
 - **Nashua Community College**: [Bus, shuttle or transit rides](https://nashuacc.edu/current-students/campus-resources/basic-needs-resources/) 🤖
-- **Nashville State Community College**: [Bus, shuttle or transit rides](https://www.nscc.edu/student-experience/student-support-resources/transportation-assistance.php) 🤖
+- **Nashville State Community College**: [Free WeGo and Clarksville bus passes](https://www.nscc.edu/student-experience/student-support-resources/transportation-assistance.php) 🤖
 - **New Jersey Institute of Technology**: [Bus, shuttle or transit rides](https://www.njit.edu/life/transportation-parking) 🤖
 - **New York Institute of Technology**: [Bus, shuttle or transit rides](https://www.nyit.edu/student-life/long-island/commuting/) 🤖
 - **Normandale \|\| Normandale Community College**: [Bus, shuttle or transit rides](https://www.normandale.edu/current-students/get-involved/kopp-center.html) 🤖
@@ -318,20 +308,18 @@
 - **Flinders University**: [Campus loop buses](https://students.flinders.edu.au/uni-life/bedford-park/location/campus-bus-service), [Security escort on campus](https://students.flinders.edu.au/support)
 - **Monash University**: [MSA 7-day public transport pass](https://msa.monash.edu/support/getting-around/free-travel-pass/)
 - **University of Queensland**: [St Lucia to Gatton intercampus bus](https://campuses.uq.edu.au/information-and-services/parking-transport/campus-bus/intercampus), [St Lucia after-hours safety bus](https://about.uq.edu.au/safety-and-security/keeping-safe-campus/st-lucia-after-hours-safety-bus)
-- **University of Sydney**: [Bus, shuttle or transit rides](https://www.sydney.edu.au/students/fees/materials-equipment.html) 🤖
+- **University of Sydney**: [Free Camden campus shuttle](https://www.sydney.edu.au/students/fees/materials-equipment.html) 🤖
 - **University of Wollongong**: [Electric shuttle buses](https://www.uow.edu.au/about/locations/wollongong/getting-to-campus/)
 - **Victoria University**: [Campus shuttle bus](https://www.vu.edu.au/current-students/advice-support/cost-of-living-financial-support)
 - **Western Sydney University**: [Campus shuttle buses](https://www.westernsydney.edu.au/campus-operations/security/accessibility-transport-parking/shuttle-bus-timetable)
 
-## United Kingdom · 32 schools
+## United Kingdom · 28 schools
 
 - **Abertay University Dundee**: [Bus, shuttle or transit rides](https://www.abertay.ac.uk/life/student-support-and-services/cost-of-living/) 🤖
 - **Bishop Burton College**: [Bus service](https://www.bishopburton.ac.uk/further-education/information/getting-here) 🤖
 - **Bury College**: [Return coach service](https://burycollege.ac.uk/16-18/student-information/support/free-travel-to-bury-college) 🤖
-- **Canterbury Christ Church University**: [Bus, shuttle or transit rides](https://www.canterbury.ac.uk/study-here/locations/commute-to-cccu-1) 🤖
 - **College of West Anglia**: [Shuttle bus (Cambridge campus)](https://cwa.ac.uk/student-life-and-support/information-for-applicants/cambridge-shuttle-bus-cambridge-north) 🤖
 - **Edge Hill University**: [Bus, shuttle or transit rides](https://www.edgehill.ac.uk/study/student-experience/) 🤖
-- **Edinburgh Napier University**: [Bus, shuttle or transit rides](https://www.napier.ac.uk/study-with-us/student-life/cost-of-living) 🤖
 - **Futureworks**: [Bus, shuttle or transit rides](https://futureworks.ac.uk/student-life-in-manchester/) 🤖
 - **Hartpury University and College**: [Weekend shuttle bus](https://www.hartpury.ac.uk/college/current-students/) 🤖
 - **Imperial College London**: [Bus, shuttle or transit rides](https://www.imperial.ac.uk/admin-services/property/travel/shuttle-bus/) 🤖
@@ -341,21 +329,19 @@
 - **Middlesex University - London**: [Bus, shuttle or transit rides](https://www.mdx.ac.uk/psrr-25677/london-campus-life/) 🤖
 - **Oaklands College**: [Campus shuttle bus](https://www.oaklands.ac.uk/student-experience/residential-at-oaklands/) 🤖
 - **Royal College of Art**: [Bus, shuttle or transit rides](https://www.rca.ac.uk/study/the-rca-experience/living-costs/) 🤖
-- **Scotland's Rural College (SRUC)**: [Bus, shuttle or transit rides](https://www.sruc.ac.uk/study-with-us/student-life/campuses/sruc-barony-dumfries/) 🤖
+- **Scotland's Rural College (SRUC)**: [Free buses to Barony campus](https://www.sruc.ac.uk/study-with-us/student-life/campuses/sruc-barony-dumfries/) 🤖
 - **Southport College**: [Travel pass](https://www.southport.ac.uk/student-support/college-financial-support) 🤖
 - **St Helens College**: [Merseytravel Solo bus pass](https://www.sthelens.ac.uk/student-support/financial-support/ways-we-can-help/) 🤖
-- **The Robert Gordon University**: [Bus, shuttle or transit rides](https://www.rgu.ac.uk/life-at-rgu/cost-of-living) 🤖
 - **The University of Sunderland**: [Bus, shuttle or transit rides](https://www.sunderland.ac.uk/student-life/campus-life) 🤖
-- **University of Bolton**: [Bus, shuttle or transit rides](https://greatermanchester.ac.uk/cost-of-living) 🤖
+- **University of Bolton**: [Free campus minibus](https://greatermanchester.ac.uk/cost-of-living) 🤖
 - **University of Edinburgh**: [Shuttle bus between Central Area and King's Buildings](https://transport.ed.ac.uk/public-transport/shuttle-bus)
 - **University of Glasgow**: [Bus, shuttle or transit rides](https://www.gla.ac.uk/study/studentlife/costofliving/) 🤖
-- **University of Lancashire**: [Bus, shuttle or transit rides](https://www.lancashire.ac.uk/support) 🤖
+- **University of Lancashire**: [Free night bus (Preston)](https://www.lancashire.ac.uk/support) 🤖
 - **University of Manchester**: [Free 147 and 41 buses to the city centre](https://www.manchester.ac.uk/about/social-responsibility/environmental-sustainability/sustainability-on-campus/travel-and-transport/student-travel/)
 - **University of Northampton**: [Bus, shuttle or transit rides](https://www.northampton.ac.uk/student-life/accommodation/) 🤖
 - **University of Portsmouth**: [Bus, shuttle or transit rides](https://www.port.ac.uk/student-life/why-choose-portsmouth) 🤖
 - **University of Salford**: [Bus, shuttle or transit rides](https://www.salford.ac.uk/askus/wellbeing-and-counselling) 🤖
 - **University of Southampton**: [Bus, shuttle or transit rides](https://www.southampton.ac.uk/student-life/accommodation) 🤖
-- **University of Stirling**: [Bus, shuttle or transit rides](https://www.stir.ac.uk/student-life/explore-scotland/) 🤖
 - **University of York**: [Bus, shuttle or transit rides](https://www.york.ac.uk/study/student-life/commuting/) 🤖
 
 ## Albania · 1 school
@@ -378,22 +364,18 @@
 
 - **University of Buea**: [Campus shuttle service](https://www.ubuea.cm/index.php/student-services/transportation/) 🤖
 
-## Canada · 14 schools
+## Canada · 10 schools
 
 - **Acadia University**: [Bus, shuttle or transit rides](https://www2.acadiau.ca/safety-security/shuttle-service.html) 🤖
 - **College of New Caledonia**: [U-PASS free bus transit](https://cnc.bc.ca/current-students/campus-life/student-perks/u-pass) 🤖
-- **Concordia University**: [Bus, shuttle or transit rides](https://www.concordia.ca/maps/shuttle-bus.html) 🤖
-- **Dalhousie University**: [Bus, shuttle or transit rides](https://www.dal.ca/life-at-dal/upass.html) 🤖
-- **Fanshawe College**: [Bus, shuttle or transit rides](https://www.fanshawec.ca/why-fanshawe/campuses/london-downtown/faq) 🤖
-- **McGill University**: [Bus, shuttle or transit rides](https://www.mcgill.ca/transport/shuttle) 🤖
-- **Northern Alberta Institute of Technology**: [Bus, shuttle or transit rides](https://www.nait.ca/nait/international/arriving-in-edmonton/housing) 🤖
-- **Seneca College**: [Bus, shuttle or transit rides](https://www.senecapolytechnic.ca/student-services-and-support/financial-supports.html) 🤖
+- **Concordia University**: [Free shuttle bus between campuses](https://www.concordia.ca/maps/shuttle-bus.html) 🤖
+- **McGill University**: [Free inter-campus shuttle](https://www.mcgill.ca/transport/shuttle) 🤖
+- **Seneca College**: [Free shuttle between campuses](https://www.senecapolytechnic.ca/student-services-and-support/financial-supports.html) 🤖
 - **St. Paul University**: [Bus, shuttle or transit rides](https://ustpaul.ca/en/u-pass/) 🤖
 - **St. Thomas University**: [City bus transit (Fredericton)](https://stu.ca/student-id-ucard/) 🤖
 - **University of Alberta**: [Safewalk](https://su.ualberta.ca/these-are-your-resources/this-is-your-wellness/safewalk/)
-- **University of British Columbia**: [Bus, shuttle or transit rides](https://ok.ubc.ca/student-life/) 🤖
 - **University of the Fraser Valley**: [Campus shuttlebus](https://www.ufv.ca/current-students/campus-services/) 🤖
-- **University of Toronto**: [Bus, shuttle or transit rides](https://www.utm.utoronto.ca/shuttle/) 🤖
+- **University of Toronto**: [Free UTM shuttle for UTM students](https://www.utm.utoronto.ca/shuttle/) 🤖
 
 ## Chile · 2 schools
 

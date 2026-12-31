@@ -7,14 +7,16 @@ name = "Counselling"
 category = "health"
 summary = "Talk with a counsellor through the school."
 who = "Students."
+how = "Email counseling@harding.edu, call 501-279-4347 or visit McInteer 313"
+limits = "Phone or online counseling only for students located in Arkansas."
 source = "https://www.harding.edu/life-at-harding/counseling-center/"
 checked = 2026-12-30
 found_by = "script"
 
 [[offers]]
-name = "Camera and equipment loans"
+name = "Projector, headphone and charger loans"
 category = "hardware"
-summary = "Borrow equipment such as cameras, projectors or calculators."
+summary = "Check out projectors, headphones, laptop chargers, board games and movies from Brackett Library."
 who = "Students."
 source = "https://www.harding.edu/library/"
 checked = 2026-12-30

@@ -7,8 +7,8 @@
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.mcckc.edu/student-resources/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.mcckc.edu/student-resources/)**: Tutoring outside class to help with your courses. Go to the tutoring center on your campus (Blue River, Longview, Maple Woods or Penn Valley). *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Printing · 1
 
-- **[Free printing](https://www.mcckc.edu/student-resources/)**: A number of free printed pages or free printing on campus. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Free printing](https://www.mcckc.edu/student-resources/)**: 200 free pages of printing credit each semester. 200 pages each semester. Print from computers in the libraries and computer labs. *For: Students.* Checked 2026-12-30 ✅ 🤖

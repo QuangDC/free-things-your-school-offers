@@ -7,4 +7,4 @@
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://www.bishop.edu/student-services/information-technology-department/)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://www.bishop.edu/student-services/information-technology-department/)**: Laptops provided by the school. First come, first served; must be returned at the end of the semester. Email itservices@bishop.edu with your name, student number and course schedule, then pick up by appointment. *For: Students.* Checked 2026-12-30 ❔ 🤖

@@ -32,15 +32,15 @@ Details for each one are under its field below.
 
 ## Papers, notes and storage · 1
 
-- **[Microsoft 365](https://its.fsu.edu/help/it-support/students)**: Microsoft Office apps such as Word, Excel and PowerPoint. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Microsoft 365](https://its.fsu.edu/help/it-support/students)**: Microsoft Office apps such as Word, Excel and PowerPoint. Sign in to your free FSU Microsoft 365 account and download the apps. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Help with classes · 1
 
-- **[Tutoring](https://tutoring.fsu.edu/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://tutoring.fsu.edu/)**: Free tutoring for many courses through departments, ACE, CARE and the libraries. Programs cover only certain courses; listed private tutors may charge. Find your course on the tutoring.fsu.edu page and follow that program. *For: FSU students.* Checked 2026-12-30 ✅ 🤖
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://admissions.fsu.edu/studentlife)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Bus, shuttle or transit rides](https://admissions.fsu.edu/studentlife)**: Free rides on all StarMetro city buses, plus Seminole Express campus shuttles. *For: FSU students.* Checked 2026-12-30 ✅ 🤖
 
 ## Everything else · 4
 

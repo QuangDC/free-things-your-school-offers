@@ -5,8 +5,9 @@ website = "https://eicc.edu/"
 [[offers]]
 name = "Bus, shuttle or transit rides"
 category = "transport"
-summary = "Rides on a campus shuttle or local public transport."
-who = "Students."
+summary = "Free bus rides to classes in the Quad Cities with your student ID."
+who = "Scott Community College students."
+how = "Show your Scott Community College ID; it needs a one-year valid-from/to date."
 source = "https://eicc.edu/eicc-for/current-students/"
 checked = 2026-12-30
 found_by = "script"
@@ -14,8 +15,9 @@ found_by = "script"
 [[offers]]
 name = "Tutoring"
 category = "learning"
-summary = "Tutoring outside class to help with your courses."
+summary = "Free tutoring in person at each campus and online."
 who = "Students."
+how = "Stop by a campus tutoring center or schedule a virtual visit."
 source = "https://eicc.edu/services-support/student-success/tutoring/"
 checked = 2026-12-30
 found_by = "script"

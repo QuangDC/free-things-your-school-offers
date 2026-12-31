@@ -18,7 +18,7 @@ Details for each one are under its field below.
 
 ## Papers, notes and storage · 1
 
-- **[Microsoft 365](https://www.kent.edu/it/news/free-software-downloads-softwarekentedu)**: Microsoft Office apps (Word, Excel, PowerPoint and more) that Kent State provides to its students for personal devices. Installs on up to 5 PCs or Macs, plus Office mobile apps. University-owned computers already have it installed. Sign in at portal.office.com/OLS/MySoftware.aspx with FlashLine login, then download and install Office. *For: Active full and part-time students who are registered for classes.* Checked 2026-12-31 ✅ 🤖
+- **[Microsoft 365](https://www.kent.edu/it/news/free-software-downloads-softwarekentedu)**: Free software downloads such as Microsoft Office through Kent State's software portal. Titles shown depend on your role. Download it from software.kent.edu. *For: Kent State students, faculty and staff.* Checked 2026-12-31 ✅ 🤖
 
 ## Laptops and equipment to borrow · 1
 
@@ -26,7 +26,7 @@ Details for each one are under its field below.
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.kent.edu/asc/univ-tutoring)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.kent.edu/asc/univ-tutoring)**: Tutoring outside class to help with your courses. Many but not all courses; scheduled 50-minute sessions are for select Math, Chemistry and Physics courses. Book in KSU Navigate (Appointments, Course Tutoring) or visit drop-in hours. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Getting around · 1
 

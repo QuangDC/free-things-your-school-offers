@@ -18,7 +18,6 @@ category = "hardware"
 summary = "Use the Co-Lab studios' 3D printers for class or personal projects."
 who = "All members of the Duke community."
 how = "Use a Co-Lab Studio, such as the Technology Engagement Center or Rubenstein Arts Center."
-limits = "The Lilly studio is under construction until fall 2027; studios are closed until January 6."
 source = "https://oit.duke.edu/service/3d-printing/"
 checked = 2026-12-30
 
@@ -35,8 +34,10 @@ checked = 2026-12-30
 [[offers]]
 name = "Bus, shuttle or transit rides"
 category = "transport"
-summary = "Rides on a campus shuttle or local public transport."
-who = "Students and staff."
+summary = "Free GoPass rides on GoDurham, GoTriangle and GoRaleigh, plus free night vans."
+who = "All students; eligible faculty and staff."
+how = "Apply for a GoPass code and enter it in the Umo app."
+limits = "Duke Vans run 6:30pm-2am, Monday to Saturday, in fall and spring semesters."
 source = "https://parking.duke.edu/buses-vans/"
 checked = 2026-12-30
 found_by = "script"

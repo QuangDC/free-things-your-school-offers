@@ -7,4 +7,4 @@
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://www.evc.edu/services/it-resources/laptop-loan.html)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://www.evc.edu/services/it-resources/laptop-loan.html)**: Borrow a loaner laptop. Limited supply, first come, first served; a waitlist may apply. Submit a laptop request; short loans can be asked for at the library. *For: EVC students enrolled in the current semester.* Checked 2026-12-30 ❔ 🤖

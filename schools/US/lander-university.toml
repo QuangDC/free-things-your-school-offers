@@ -16,6 +16,7 @@ name = "Campus gym"
 category = "health"
 summary = "Use of the campus fitness or recreation center."
 who = "Students."
+how = "Show your valid Lander ID at the Joe V. Chandler Center."
 source = "https://www.lander.edu/campus-life/campus-recreation/index.html"
 checked = 2026-12-30
 found_by = "script"

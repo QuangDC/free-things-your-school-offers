@@ -5,8 +5,10 @@ website = "https://www.cayuga-cc.edu/"
 [[offers]]
 name = "Bus, shuttle or transit rides"
 category = "transport"
-summary = "Rides on a campus shuttle or local public transport."
+summary = "Free Centro bus service between the Auburn and Fulton campuses."
 who = "Students."
+how = "Show your Cayuga ID card on the Centro bus; schedules at centro.org."
+limits = "Free service described for travel between the Auburn and Fulton campuses."
 source = "https://www.cayuga-cc.edu/students/student-resources/transportation/"
 checked = 2026-12-30
 found_by = "script"
@@ -24,25 +26,20 @@ found_by = "script"
 name = "Tutoring"
 category = "learning"
 summary = "Tutoring outside class to help with your courses."
-who = "Students."
+who = "Cayuga students"
+how = "Book Math or Writing tutoring in the online scheduler, request a peer tutor, or use NetTutor."
+limits = "Peer tutoring for other subjects depends on tutor availability."
 source = "https://www.cayuga-cc.edu/academics/tutoring-services/"
-checked = 2026-12-30
-found_by = "script"
-
-[[offers]]
-name = "Camera and equipment loans"
-category = "hardware"
-summary = "Borrow equipment such as cameras, projectors or calculators."
-who = "Students."
-source = "https://www.cayuga-cc.edu/library/about/faq/"
 checked = 2026-12-30
 found_by = "script"
 
 [[offers]]
 name = "Free printing"
 category = "printing"
-summary = "A number of free printed pages or free printing on campus."
+summary = "Free black-and-white printing from library computers."
 who = "Students."
+how = "Print from a library computer; log in with your myCayuga account."
+limits = "Black and white is free; laptop printing only in Auburn."
 source = "https://www.cayuga-cc.edu/library/about/faq/"
 checked = 2026-12-30
 found_by = "script"
@@ -50,8 +47,9 @@ found_by = "script"
 [[offers]]
 name = "TimelyCare"
 category = "health"
-summary = "Online counselling and health support."
-who = "Students."
+summary = "Free 24/7 virtual medical care and self-care tools."
+who = "Cayuga students"
+how = "Sign up with your Cayuga email in TimelyCare online or in the app."
 source = "https://www.cayuga-cc.edu/offices/health-services/timelycare/"
 checked = 2026-12-30
 found_by = "script"

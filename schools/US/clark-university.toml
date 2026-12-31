@@ -3,19 +3,12 @@ country = "US"
 website = "https://www.clarku.edu/"
 
 [[offers]]
-name = "Laptops for students"
+name = "Calculator and equipment loans (Library of Things)"
 category = "hardware"
-summary = "Laptops provided by the school."
+summary = "Borrow charging cords, headphones, graphing calculators, board games and a DVD player."
 who = "Students."
-source = "https://www.clarku.edu/library/student-services/"
-checked = 2026-12-30
-found_by = "script"
-
-[[offers]]
-name = "Camera and equipment loans"
-category = "hardware"
-summary = "Borrow equipment such as cameras, projectors or calculators."
-who = "Students."
+how = "Ask at the Library Service Desk."
+limits = "Most items for two hours; board games and DVD player for 48 hours."
 source = "https://www.clarku.edu/library/student-services/"
 checked = 2026-12-30
 found_by = "script"
@@ -25,6 +18,7 @@ name = "Microsoft 365"
 category = "software"
 summary = "Clark offers Microsoft Office 365 (Word, Excel, PowerPoint and more) free to current students, installable on up to five personal devices."
 who = "Current Clark University students, faculty and staff"
+how = "Install from portal.office.com/OLS/MySoftware.aspx with your Clark account."
 limits = "Installable on up to five personal Windows or Mac devices."
 source = "https://www.clarku.edu/information-technology-services/software/"
 checked = 2026-12-31

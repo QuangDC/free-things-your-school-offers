@@ -3,10 +3,11 @@ country = "US"
 website = "https://www.bard.edu/"
 
 [[offers]]
-name = "Campus gym"
+name = "SPOK Fitness Center (Bard College Berlin)"
 category = "health"
-summary = "Use of the campus fitness or recreation center."
-who = "Students."
+summary = "Free use of the SPOK Fitness Center near the Berlin campus."
+who = "Students at Bard College Berlin, including Bard Abroad Berlin."
+limits = "Only for the Berlin campus."
 source = "https://www.bard.edu/bardabroad/berlin/student-life/"
 checked = 2026-12-30
 found_by = "script"

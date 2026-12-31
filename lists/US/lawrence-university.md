@@ -13,4 +13,4 @@ Details for each one are under its field below.
 
 ## Writing, languages, journalism and humanities · 1
 
-- **[New York Times](https://www.lawrence.edu/library/)**: Digital access to the New York Times. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[New York Times](https://www.lawrence.edu/library/)**: Digital access to the New York Times. Reactivate every year. Create an account with your Lawrence email and confirm it from your inbox. *For: Anyone with a lawrence.edu email address.* Checked 2026-12-30 ✅ 🤖

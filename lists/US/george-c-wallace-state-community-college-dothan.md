@@ -7,12 +7,12 @@
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://wallace.edu/campus-life-resources/helpdesk/technology-checkout-for-students/)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://wallace.edu/campus-life-resources/helpdesk/technology-checkout-for-students/)**: Laptops provided by the school. Limited, first come; registered and paid students; due by end of semester; $550 hold if not returned. Fill out the form in person (Dothan CTC 118 or Sparks A-Building) with your student or government ID. *For: Students.* Checked 2026-12-30 ❔ 🤖
 
 ## Help with classes · 1
 
-- **[Tutoring](https://wallace.edu/campus-life-resources/advising-services/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://wallace.edu/campus-life-resources/advising-services/)**: Tutoring outside class to help with your courses. Use Homework Alabama online, or the college Math Lab and Writing Center. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://wallace.edu/uwill/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://wallace.edu/uwill/)**: Talk with a counsellor through the school. 3 free counseling sessions; 24/7 crisis support. Sign up at Uwill with your college email and book a virtual session. *For: Students.* Checked 2026-12-30 ✅ 🤖

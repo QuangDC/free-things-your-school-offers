@@ -17,7 +17,7 @@ Details for each one are under its field below.
 
 ## Design, art, film and media · 1
 
-- **[Camera and equipment loans](https://www.mtu.edu/library/about/)**: Borrow equipment such as cameras, projectors or calculators. *For: Students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
+- **[Camera and equipment loans](https://www.mtu.edu/library/about/)**: Borrow cameras, scientific calculators and other equipment from the library. Borrow at the service center in the Van Pelt and Opie Library. *For: Students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
 
 ## Papers, notes and storage · 2
 
@@ -26,16 +26,16 @@ Details for each one are under its field below.
 
 ## AI tools · 1
 
-- **[Google Gemini](https://servicedesk.mtu.edu/TDClient/1801/Portal/KB/Article/162925/Generative-Artificial-Intelligence-Key-Points-and-Common-Questions)**: Google's AI assistant through your school account. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
+- **[Google Gemini](https://servicedesk.mtu.edu/TDClient/1801/Portal/KB/Article/162925/Generative-Artificial-Intelligence-Key-Points-and-Common-Questions)**: Google's AI assistant through your school account. Only the free Gemini app; paid features must be bought. Sign in at gemini.google.com with your Michigan Tech account. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://www.mtu.edu/library/about/)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://www.mtu.edu/library/about/)**: Laptops provided by the school. Borrow at the service center in the Van Pelt and Opie Library. *For: Students.* Checked 2026-12-30 ❔ 🤖
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://www.mtu.edu/transportation/options/shuttle/index.html)**: Rides on a campus shuttle or local public transport. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
+- **[Free campus and city shuttle](https://www.mtu.edu/transportation/options/shuttle/index.html)**: Free shuttles around campus, Houghton, Hancock and Memorial Road shopping. Several routes run only on fall and spring weekdays. Track shuttles in the TripShot Rider app (service name MTU). *For: Students, faculty, staff and guests.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.mtu.edu/well-being/student-services/index.html)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.mtu.edu/well-being/student-services/index.html)**: No-cost counseling, groups, walk-in hours and 24/7 telecounseling. Contact the center (Admin Building 301, 906-487-2538) or use the Mantra Health app. *For: Currently enrolled Michigan Tech students.* Checked 2026-12-30 ✅ 🤖

@@ -7,7 +7,7 @@
 
 ## Help with classes · 1
 
-- **[Tutoring](https://fpctx.edu/tutoring/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://fpctx.edu/tutoring/)**: Tutoring outside class to help with your courses. Visit the Library or call (806) 457-4200 ext. 787; virtual tutoring for off-campus students. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 

@@ -27,6 +27,7 @@ name = "Counselling"
 category = "health"
 summary = "Talk with a counsellor through the school."
 who = "Students."
+how = "Call 1-833-398-0805 for a virtual or phone appointment (24/7)."
 source = "https://www.broward.edu/students/mental-emotional-wellness/"
 checked = 2026-12-30
 found_by = "script"

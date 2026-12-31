@@ -5,8 +5,10 @@ website = "https://www.msudenver.edu/"
 [[offers]]
 name = "Counselling"
 category = "health"
-summary = "Talk with a counsellor through the school."
-who = "Students."
+summary = "Short-term counseling, groups, crisis help and no-cost virtual therapy via Uwill."
+who = "MSU Denver students."
+how = "Call 303-615-9988 or schedule online; Tivoli Student Union, Suite 651."
+limits = "Short-term, about one semester; closed over winter break."
 source = "https://www.msudenver.edu/counseling-center/"
 checked = 2026-12-30
 found_by = "script"
@@ -14,8 +16,9 @@ found_by = "script"
 [[offers]]
 name = "Career closet"
 category = "career"
-summary = "Professional clothes for interviews and career events."
+summary = "Free professional clothing for interviews and careers that you keep."
 who = "Students."
+how = "See the My Career Closet flyer on the Veteran and Military Student Services page."
 source = "https://www.msudenver.edu/veterans/"
 checked = 2026-12-30
 found_by = "script"

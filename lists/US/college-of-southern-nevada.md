@@ -7,4 +7,4 @@
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.csn.edu/node/281)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.csn.edu/node/281)**: Talk with a counsellor through the school. Email CAPS@csn.edu or call your campus office (West Charleston 702-651-5518). *For: Currently enrolled CSN students.* Checked 2026-12-30 ✅ 🤖

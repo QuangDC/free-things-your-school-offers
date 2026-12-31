@@ -7,11 +7,11 @@
 
 ## Help with classes · 1
 
-- **[Academic Support Center tutoring](https://aurora.edu/academics/resources/academic-support-center/index.html)**: Free tutoring, study skills help and writing support from the university's Academic Support Center. Tutoring is offered for many undergraduate classes. *For: Aurora University students.* Checked 2026-12-31 ✅ 🤖
+- **[Academic Support Center tutoring](https://aurora.edu/academics/resources/academic-support-center/index.html)**: Free tutoring, study skills help and writing support from the university's Academic Support Center. Tutoring is offered for many undergraduate classes. Schedule an appointment on Academic SupportNet, found on Okta. *For: Aurora University students.* Checked 2026-12-31 ✅ 🤖
 
 ## Printing · 1
 
-- **[Free printing](https://aurora.edu/student-life/residence/halls.html)**: A number of free printed pages or free printing on campus. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Free printing](https://aurora.edu/student-life/residence/halls.html)**: Free printing in residence halls such as Centennial Hall and Davis Hall. Listed as a residence hall amenity (Centennial and Davis Hall). *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Food · 1
 

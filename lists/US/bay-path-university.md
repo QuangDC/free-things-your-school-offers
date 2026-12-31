@@ -17,8 +17,8 @@ Details for each one are under its field below.
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://www.baypath.edu/student-life/residential-life/graduate-students/)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Bus, shuttle or transit rides](https://www.baypath.edu/student-life/residential-life/graduate-students/)**: Shuttle to the Phillip H. Ryan Center for graduate residents. Only during the academic year, to the Phillip H. Ryan Center. *For: Graduate students in graduate housing.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[Campus gym](https://www.baypath.edu/student-life/health-wellness/fitness-center/)**: Use of the campus fitness or recreation center. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
+- **[Campus gym](https://www.baypath.edu/student-life/health-wellness/fitness-center/)**: Use of the campus fitness or recreation center. Fill in the fitness center paperwork and give it to the front desk to get your key tag. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖

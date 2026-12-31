@@ -7,11 +7,11 @@
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.mnstate.edu/academics/support/asc/tutoring)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.mnstate.edu/academics/support/asc/tutoring)**: Free drop-in and appointment tutoring and writing support. Check the schedule by subject, then drop in or book an appointment. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://www.mnstate.edu/student-life)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Free MAT bus rides](https://www.mnstate.edu/student-life)**: Free MAT bus rides anywhere in Moorhead and Fargo. *For: MSUM students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 

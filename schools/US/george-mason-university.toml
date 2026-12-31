@@ -12,10 +12,12 @@ checked = 2026-12-30
 found_by = "script"
 
 [[offers]]
-name = "Free printing"
+name = "Free research poster printing"
 category = "printing"
-summary = "A number of free printed pages or free printing on campus."
+summary = "Free wide-format printing of research posters at Fenwick Library, with design consultations."
 who = "Students and staff."
+how = "Submit a poster request with your @gmu.edu email at least 3 business days ahead"
+limits = "Academic posters only; 2 per week; one side at most 36 inches."
 source = "https://library.gmu.edu/research-posters"
 checked = 2026-12-30
 found_by = "script"

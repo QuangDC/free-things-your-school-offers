@@ -7,6 +7,7 @@ name = "Counselling"
 category = "health"
 summary = "Talk with a counsellor through the school."
 who = "Students."
+how = "Visit the Wellness Center, Monday to Friday, 9 a.m.-12 p.m. and 1-4 p.m.; a 24-hour hotline covers emergencies."
 source = "https://www.carroll.edu/student-life/health-wellness"
 checked = 2026-12-30
 found_by = "script"

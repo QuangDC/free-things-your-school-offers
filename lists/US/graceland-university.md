@@ -7,4 +7,4 @@
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.graceland.edu/student-life/health-and-wellness/mental-health-services/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.graceland.edu/student-life/health-and-wellness/mental-health-services/)**: Talk with a counsellor through the school. In-person on Lamoni campus only; Uwill credits are limited to 240 a year (30 per video session). Lamoni: contact 641-784-5463 for in-person; all students can register at Uwill with a school email. *For: Students.* Checked 2026-12-30 ✅ 🤖

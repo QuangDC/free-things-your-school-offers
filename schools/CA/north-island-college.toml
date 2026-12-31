@@ -7,6 +7,7 @@ name = "Tutoring"
 category = "learning"
 summary = "Tutoring outside class to help with your courses."
 who = "Students."
+limits = "1 hour per subject or skill area per week, depending on tutor availability."
 source = "https://library.nic.bc.ca/PeerTutoring"
 checked = 2026-12-30
 found_by = "script"

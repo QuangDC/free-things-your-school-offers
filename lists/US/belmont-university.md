@@ -14,4 +14,4 @@ Details for each one are under its field below.
 ## Health, counselling and gym · 2
 
 - **[Counselling](https://www.belmont.edu/counseling/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
-- **[TimelyCare](https://www.belmont.edu/counseling/timely-care.html)**: Online counselling and health support. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[TimelyCare](https://www.belmont.edu/counseling/timely-care.html)**: Online counselling and health support. Download the TimelyCare app and sign in with your MyBelmont login. *For: Students.* Checked 2026-12-30 ✅ 🤖

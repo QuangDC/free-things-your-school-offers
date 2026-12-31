@@ -13,11 +13,11 @@ Details for each one are under its field below.
 
 ## Design, art, film and media · 1
 
-- **[Adobe Express](https://it.liu.edu/adobe/)**: Adobe's online tool for quick designs and video. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Adobe Express](https://it.liu.edu/adobe/)**: Adobe's online tool for quick designs and video. Activate from the LIU IT Adobe page by signing in with your LIU credentials. *For: Currently enrolled LIU students.* Checked 2026-12-30 ❔ 🤖
 
 ## Papers, notes and storage · 1
 
-- **[Microsoft 365](https://it.liu.edu/microsoft/)**: Microsoft Office apps such as Word, Excel and PowerPoint. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
+- **[Microsoft 365](https://it.liu.edu/microsoft/)**: Microsoft Office apps such as Word, Excel and PowerPoint. Active students and staff only; alumni are not included. Log in at my.liu.edu, then click the Microsoft 365 tile. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
 
 ## Help with classes · 1
 

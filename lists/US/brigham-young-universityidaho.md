@@ -13,7 +13,7 @@ Details for each one are under its field below.
 
 ## AI tools · 1
 
-- **[ChatGPT Edu](https://www.byui.edu/ai/tools/chatgpt)**: AI chat assistant through the school. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
+- **[ChatGPT Edu](https://www.byui.edu/ai/tools/chatgpt)**: AI chat assistant through the school. Some advanced tools and models have separate usage limits or monthly credits. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
 
 ## Help with classes · 1
 
@@ -21,4 +21,4 @@ Details for each one are under its field below.
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.byui.edu/counseling-center/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.byui.edu/counseling-center/)**: Talk with a counsellor through the school. Needs 6+ credits and a track; medication management costs $10 per visit. Call (208) 496-9370 to schedule an appointment. *For: Enrolled students taking at least 6 credits and assigned to a track.* Checked 2026-12-30 ✅ 🤖

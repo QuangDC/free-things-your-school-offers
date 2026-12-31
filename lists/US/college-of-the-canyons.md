@@ -7,12 +7,12 @@
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.canyons.edu/academics/tlc/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.canyons.edu/academics/tlc/)**: Tutoring outside class to help with your courses. Check in at the TLC front desk with your COC ID; staff register you in the free course NC.TUTR-94. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Printing · 1
 
-- **[Free printing](https://www.canyons.edu/studentservices/campuslife/ssfbenefits/wepa-index.php)**: A number of free printed pages or free printing on campus. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Free printing](https://www.canyons.edu/studentservices/campuslife/ssfbenefits/wepa-index.php)**: $16 of free black-and-white or color printing each month at Wepa stations. $16 per month; unused amount does not roll over. Download the Wepa app, create an account and send jobs to any Wepa station. *For: Currently enrolled students who have paid the Student Support Fee.* Checked 2026-12-30 ✅ 🤖
 
 ## Legal, tax and money help · 1
 
-- **[Legal help](https://www.canyons.edu/studentservices/immigration/)**: Basic legal advice or help. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Immigration legal services](https://www.canyons.edu/studentservices/immigration/)**: Free virtual immigration legal services from Immigrant Legal Defense, such as DACA and citizenship. Immigration matters only; virtual appointments. Make an appointment from the college immigration page, entering College of the Canyons. *For: Students.* Checked 2026-12-30 ✅ 🤖

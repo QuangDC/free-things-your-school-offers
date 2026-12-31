@@ -17,4 +17,4 @@ Details for each one are under its field below.
 
 ## Papers, notes and storage · 1
 
-- **[Microsoft 365](https://ats.emory.edu/sdl/software/index.html)**: Microsoft Office apps such as Word, Excel and PowerPoint. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Microsoft 365](https://ats.emory.edu/sdl/software/index.html)**: Microsoft Office apps such as Word, Excel and PowerPoint. Downloads on up to 5 devices. Log in to email.emory.edu to use it online or download it. *For: Students.* Checked 2026-12-30 ❔ 🤖

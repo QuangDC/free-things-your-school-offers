@@ -13,7 +13,7 @@ Details for each one are under its field below.
 
 ## Design, art, film and media · 1
 
-- **[Camera and equipment loans](https://library.georgetown.edu:443/equipment)**: Borrow equipment such as cameras, projectors or calculators. *For: Students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
+- **[Camera and equipment loans](https://library.georgetown.edu:443/equipment)**: Borrow equipment such as cameras, projectors or calculators. Most items up to 72 hours; max 2 cameras, 20 items; late fine $1 per hour. Reserve through HoyaSearch at least 1 day ahead; pick up at Lauinger Library, 3rd floor. *For: Students with a valid Georgetown GoCard.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
 
 ## Business, economics and marketing · 1
 

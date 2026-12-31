@@ -21,4 +21,4 @@ Details for each one are under its field below.
 
 ## Food · 1
 
-- **[Nourish HU student pantry](https://studentaffairs.howard.edu/pantry)**: Free food plus hygiene items, school supplies and cleaning products. By appointment only. Book an appointment through Student Affairs. *For: Currently enrolled Howard students experiencing food insecurity.* Checked 2026-12-30 ✅
+- **[Nourish HU student pantry](https://studentaffairs.howard.edu/pantry)**: Free food plus hygiene items, school supplies and cleaning products. By appointment only, up to once a week; bring your own bags. Book an appointment through Student Affairs. *For: Currently enrolled Howard students experiencing food insecurity.* Checked 2026-12-30 ✅

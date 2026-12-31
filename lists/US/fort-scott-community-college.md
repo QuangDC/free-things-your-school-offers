@@ -7,4 +7,4 @@
 
 ## Help with classes · 1
 
-- **[Tutoring](https://fortscott.edu/academics/student-success-center/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://fortscott.edu/academics/student-success-center/)**: Tutoring outside class to help with your courses. Online tutoring is only for online students who cannot come to campus. Visit the Student Success Center in Bailey Hall. *For: Students.* Checked 2026-12-30 ✅ 🤖

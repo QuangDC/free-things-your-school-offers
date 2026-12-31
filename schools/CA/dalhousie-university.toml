@@ -3,19 +3,12 @@ country = "CA"
 website = "https://www.dal.ca/"
 
 [[offers]]
-name = "Bus, shuttle or transit rides"
-category = "transport"
-summary = "Rides on a campus shuttle or local public transport."
-who = "Students."
-source = "https://www.dal.ca/life-at-dal/upass.html"
-checked = 2026-12-30
-found_by = "script"
-
-[[offers]]
 name = "Tutoring"
 category = "learning"
-summary = "Tutoring outside class to help with your courses."
-who = "Students."
+summary = "Free drop-in writing tutoring at the Black Student Advising Centre."
+who = "Students of African descent (the Centre's students)."
+how = "Drop in at 1321 Edward St.; no appointment needed."
+limits = "Writing only, Wednesdays 12:20-2:00 p.m. in fall and winter."
 source = "https://www.dal.ca/life-at-dal/student-support/black-student-support.html"
 checked = 2026-12-30
 found_by = "script"

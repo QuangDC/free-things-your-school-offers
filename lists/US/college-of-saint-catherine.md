@@ -21,4 +21,4 @@ Details for each one are under its field below.
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.stkate.edu/life/health-and-wellness)**: Talk with a counsellor through the school. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.stkate.edu/life/health-and-wellness)**: Talk with a counsellor through the school. Short-term counselling; referrals to community resources for more. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖

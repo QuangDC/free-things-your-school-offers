@@ -7,12 +7,12 @@
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.hgtc.edu/current_students/studentsuccesscenter/index.html)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.hgtc.edu/current_students/studentsuccesscenter/index.html)**: Tutoring outside class to help with your courses. Schedule in the Penji app or at web.penjiapp.com (on campus or via Microsoft Teams). *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Printing · 1
 
-- **[Free printing](https://www.hgtc.edu/about_hgtc/library/)**: A number of free printed pages or free printing on campus. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Free printing](https://www.hgtc.edu/about_hgtc/library/)**: 300 free black-and-white prints each term from the campus library printers. 300 per term, black and white only, library printers, no rollover. Print from the printers in any HGTC campus library. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.hgtc.edu/current_students/counseling/index.html)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.hgtc.edu/current_students/counseling/index.html)**: Talk with a counsellor through the school. Book online through BetterMynd, or email counseling@hgtc.edu. *For: Currently enrolled HGTC students.* Checked 2026-12-30 ✅ 🤖

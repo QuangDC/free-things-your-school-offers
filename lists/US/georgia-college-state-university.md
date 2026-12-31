@@ -17,16 +17,16 @@ Details for each one are under its field below.
 
 ## Business, economics and marketing · 1
 
-- **[LinkedIn Learning](https://www.gcsu.edu/technology/student-technology-resources)**: Online video courses on business, software and creative skills. *For: Students and staff.* Also for: Help with classes, Finding a job. Checked 2026-12-30 ❔ 🤖
+- **[LinkedIn Learning](https://www.gcsu.edu/technology/student-technology-resources)**: Online video courses on business, software and creative skills. Use the LinkedIn Learning link in MyGCSU. *For: Students and staff.* Also for: Help with classes, Finding a job. Checked 2026-12-30 ❔ 🤖
 
 ## Papers, notes and storage · 1
 
-- **[Microsoft 365](https://www.gcsu.edu/technology/student-technology-resources)**: Microsoft Office apps such as Word, Excel and PowerPoint. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Microsoft 365](https://www.gcsu.edu/technology/student-technology-resources)**: Microsoft Office apps such as Word, Excel and PowerPoint. Log in to MyGCSU and select the Office 365 tab. *For: Students.* Checked 2026-12-30 ❔ 🤖
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://www.gcsu.edu/campuslife)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Bus, shuttle or transit rides](https://www.gcsu.edu/campuslife)**: Rides on a campus shuttle or local public transport. The free shuttle runs between West Campus and Main Campus. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.gcsu.edu/counseling)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.gcsu.edu/counseling)**: Talk with a counsellor through the school. Call 478-445-5331, email counseling.services@gcsu.edu or visit Wellness and Recreation Center Suite 210. *For: Students.* Checked 2026-12-30 ✅ 🤖

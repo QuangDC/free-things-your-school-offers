@@ -13,4 +13,4 @@ Details for each one are under its field below.
 
 ## Papers, notes and storage · 1
 
-- **[Microsoft 365](https://www.ccd.edu/docs/office-365-frequently-asked-questions)**: Microsoft Office apps such as Word, Excel and PowerPoint. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Microsoft 365](https://www.ccd.edu/docs/office-365-frequently-asked-questions)**: Microsoft Office apps such as Word, Excel and PowerPoint. Up to five devices. *For: Students.* Checked 2026-12-30 ✅ 🤖

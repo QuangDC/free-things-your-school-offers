@@ -5,8 +5,10 @@ website = "https://www.kbcc.cuny.edu/"
 [[offers]]
 name = "Bus, shuttle or transit rides"
 category = "transport"
-summary = "Rides on a campus shuttle or local public transport."
-who = "Students."
+summary = "Free shuttle between campus and the Stillwell Avenue and Brighton Beach subway stations."
+who = "KCC students, faculty and staff"
+how = "Board at Brighton Beach or Stillwell Avenue train station corners."
+limits = "Monday to Thursday only."
 source = "https://www.kbcc.cuny.edu/aboutkcc/campus_info/free_shuttle.html"
 checked = 2026-12-30
 found_by = "script"
@@ -14,8 +16,10 @@ found_by = "script"
 [[offers]]
 name = "Laptops for students"
 category = "hardware"
-summary = "Laptops provided by the school."
+summary = "Borrow a laptop from an automated kiosk for up to 4 hours."
 who = "Students."
+how = "Scan your student ID at a kiosk in the MAC building or the Library."
+limits = "Up to 4 hours; no charger provided."
 source = "https://www.kbcc.cuny.edu/its/LaptopKiosk.html"
 checked = 2026-12-30
 found_by = "script"
@@ -24,7 +28,8 @@ found_by = "script"
 name = "Counselling"
 category = "health"
 summary = "Talk with a counsellor through the school."
-who = "Students."
+who = "Currently enrolled KCC students"
+how = "Visit Room D102, call 718-368-5975 or email Counselingandhealth.services@kbcc.cuny.edu."
 source = "https://www.kbcc.cuny.edu/counselingservices/counselinghealthservices.html"
 checked = 2026-12-30
 found_by = "script"
@@ -34,16 +39,9 @@ name = "New York Times"
 category = "news"
 summary = "Digital access to the New York Times."
 who = "Students."
+how = "Use the New York Times Academic Pass link with your cuny.edu email."
+limits = "Lasts one year; renew with the same link."
 source = "https://library.kbcc.cuny.edu/az/databases"
-checked = 2026-12-30
-found_by = "script"
-
-[[offers]]
-name = "Microsoft 365"
-category = "software"
-summary = "Microsoft Office apps such as Word, Excel and PowerPoint."
-who = "Students."
-source = "https://www.kbcc.cuny.edu/its/services.html"
 checked = 2026-12-30
 found_by = "script"
 

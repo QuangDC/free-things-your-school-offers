@@ -17,5 +17,5 @@ Details for each one are under its field below.
 
 ## Help with classes · 2
 
-- **[Brainfuse](https://www.gvltec.edu/student_resources/student_support/tutoring/online-tutoring.html)**: Live online tutoring. *For: Students.* Checked 2026-12-30 ✅ 🤖
-- **[Tutoring](https://www.gvltec.edu/student_resources/student_support/tutoring/index.html)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Brainfuse](https://www.gvltec.edu/student_resources/student_support/tutoring/online-tutoring.html)**: Live online tutoring. 4 hours of live tutoring and 4 writing submissions a month; enrolled courses only. Log in via GTC4me, open the course in Blackboard and click Brainfuse. *For: Currently enrolled Greenville Tech students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.gvltec.edu/student_resources/student_support/tutoring/index.html)**: Tutoring outside class to help with your courses. Make a tutoring appointment online with Academic Coaching & Tutoring, or use Brainfuse. *For: Students.* Checked 2026-12-30 ✅ 🤖

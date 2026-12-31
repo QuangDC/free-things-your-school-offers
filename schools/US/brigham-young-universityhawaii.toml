@@ -7,14 +7,15 @@ name = "Laptops for students"
 category = "hardware"
 summary = "Laptops provided by the school."
 who = "Students."
+how = "Check out with a valid student ID at the Academic Commons."
 source = "https://academiccommons.byuh.edu/"
 checked = 2026-12-30
 found_by = "script"
 
 [[offers]]
-name = "Campus gym"
+name = "Open gym, free play and intramurals"
 category = "health"
-summary = "Use of the campus fitness or recreation center."
+summary = "Campus Life runs open gym and free play, tournaments and intramural leagues."
 who = "Students."
 source = "https://campuslife.byuh.edu/"
 checked = 2026-12-30

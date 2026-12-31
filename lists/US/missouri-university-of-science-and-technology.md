@@ -17,9 +17,9 @@ Details for each one are under its field below.
 
 ## Help with classes · 1
 
-- **[Tutoring](https://ssc.mst.edu/tutoring/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://ssc.mst.edu/tutoring/)**: Free drop-in, group and one-on-one peer tutoring. Drop in using the schedule, visit a learning center, or book through Knack. *For: Missouri S&T students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 2
 
-- **[Campus gym](https://www.mst.edu/campus-life/)**: Use of the campus fitness or recreation center. *For: Students.* Checked 2026-12-30 ✅ 🤖
-- **[Counselling](https://wellbeing.mst.edu/counseling/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://wellbeing.mst.edu/counseling/)**: Free, confidential individual and group counseling. Contact Student Well-Being at G1 Parker Hall, 573-341-4211. *For: Missouri S&T students.* Checked 2026-12-30 ✅ 🤖
+- **[Student Recreation Center](https://www.mst.edu/campus-life/)**: Free fitness center, Olympic-sized pool, track and courts. Closed on holidays. Visit the Student Recreation Center. *For: All Missouri S&T students.* Checked 2026-12-30 ✅ 🤖

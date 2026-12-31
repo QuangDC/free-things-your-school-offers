@@ -7,4 +7,4 @@
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://www.captechu.edu/student-experience/campus-life)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Bus, shuttle or transit rides](https://www.captechu.edu/student-experience/campus-life)**: Free shuttle to the metro, grocery store and local entertainment. Fridays and Saturdays, noon to 8 p.m.; loops every two hours. *For: Students.* Checked 2026-12-30 ✅ 🤖

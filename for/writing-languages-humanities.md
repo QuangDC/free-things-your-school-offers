@@ -3,14 +3,14 @@
 
 **Good for:** Reading the news, checking your writing, citing sources, learning a language.
 
-330 offers · 270 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+325 offers · 265 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
 - [Xojo Pro](https://education.github.com/pack): Build desktop, web and mobile apps with one language.
 - [POEditor Plus](https://education.github.com/pack): Translate your app into other languages.
 
-## United States · 147 schools
+## United States · 144 schools
 
 - **Adelphi University**: [Wall Street Journal](https://www.adelphi.edu/library-services/) 🤖
 - **Alamo Colleges District**: [3 for Free museum admission](https://www.alamo.edu/3forfree)
@@ -30,7 +30,6 @@
 - **Butte College**: [New York Times](https://www.butte.edu/student-resources/library/) 🤖, [Wall Street Journal](https://www.butte.edu/student-resources/library/) 🤖
 - **California Baptist University**: [Grammarly](https://calbaptist.edu/life-at-cbu/student-support-services/writing-center/grammarly) 🤖
 - **Carthage College**: [Grammarly](https://www.carthage.edu/academics/library/computer-technology-services/student-software/) 🤖
-- **Central Michigan University**: [New York Times](https://www.cmich.edu/student-life/student-media) 🤖
 - **Clark University**: [NVivo](https://www.clarku.edu/information-technology-services/software/) 🤖
 - **Colgate University**: [EndNote](https://www.colgate.edu/about/campus-services-and-resources/software) 🤖
 - **Colorado School of Mines**: [Read&Write text-to-speech tool](https://accessibility.mines.edu/software-and-accessibility-tools/) 🤖
@@ -42,7 +41,6 @@
 - **Dalton State College**: [Grammarly](https://www.daltonstate.edu/academics/student-support/peer-education/) 🤖
 - **Davidson College**: [Read&Write premium software](https://www.davidson.edu/offices-and-services/academic-access-disability-resources/academic-access/academic-success-toolkit) 🤖
 - **Davis & Elkins College**: [Grammarly](https://library.dewv.edu/FormattingPaper_Bibliography) 🤖
-- **Dodge City Community College**: [Grammarly](https://dc3.edu/library-resources/) 🤖
 - **Drexel University**: [Philadelphia Art Museum student membership](https://drexel.edu/news/archive/2025/November/how-to-use-dragoncard), [Free Penn Museum entry on weekday afternoons](https://drexel.edu/news/archive/2025/November/how-to-use-dragoncard), [Newspapers and journals online](https://drexel.edu/news/archive/2025/November/how-to-use-dragoncard)
 - **Eckerd College**: [New York Times](https://libguides.eckerd.edu/az/databases) 🤖
 - **Emory & Henry University**: [New York Times](https://libraryhelp.emoryhenry.edu/faq/271351) 🤖
@@ -52,17 +50,17 @@
 - **Florida State University**: [NVivo](https://its.fsu.edu/services/it-professional-services/myfsuvlab) 🤖
 - **Fond du Lac Tribal and Community College**: [New York Times](https://fdltcc.edu/academics/library-services/faculty-services/) 🤖
 - **Framingham State University**: [Museum of Fine Arts Boston](https://www.framingham.edu/campus-life/arts-ideas/free-museum-access) 🤖, [Danforth Art Museum](https://www.framingham.edu/campus-life/arts-ideas/free-museum-access) 🤖
-- **Gavilan College**: [New York Times](https://www.gavilan.edu/library/sites.php) 🤖
 - **Georgia Southern University**: [EndNote](https://www.georgiasouthern.edu/offices/it-services/student-services/student-guide) 🤖
 - **Georgia State University**: [Atlanta Journal-Constitution online](https://research.library.gsu.edu/news/databases)
 - **Harvard University**: [Four major newspaper subscriptions](https://guides.library.harvard.edu/uraf/relax), [Harvard Museums of Science & Culture](https://hmsc.harvard.edu/visit/)
+- **Hood College**: [Writing Center tutoring](https://www.hood.edu/academics/josephine-steiner-student-success-center/tutoring/writing-center) 🤖
 - **Hope College**: [New York Times](https://hope.edu/library/services/information-literacy/online-tutorials.html) 🤖, [Wall Street Journal](https://hope.edu/library/services/information-literacy/online-tutorials.html) 🤖
 - **Howard University**: [Free software bundle](https://technology.howard.edu/articles/unlock-your-free-tech-tools-today)
 - **Hudson County Community College**: [Tutoring and 24/7 Brainfuse Writing Lab](https://www.hccc.edu/student-success/tutoring-services.html)
 - **Huntingdon College**: [New York Times full digital access](https://libguides.huntingdon.edu/English-105/106-Resources-LibGuide) 🤖, [Wall Street Journal digital access](https://libguides.huntingdon.edu/English-105/106-Resources-LibGuide) 🤖
 - **Iona University**: [New York Times](https://www.iona.edu/libraries) 🤖
 - **J Sargeant Reynolds Community College**: [New York Times](https://libguides.reynolds.edu/nyt) 🤖
-- **Jackson State University**: [Grammarly](https://www.jsums.edu/informationtechnology/dit-software/) 🤖
+- **Jackson State University**: [Grammarly Premium](https://www.jsums.edu/informationtechnology/dit-software/) 🤖
 - **James Madison University**: [NVivo](https://help.jmu.edu/TDClient/277/Portal/Requests/ServiceOffering/20/General-Software-Assistance) 🤖
 - **Jefferson Community and Technical College**: [Read & Write literary software](https://jefferson.kctcs.edu/current-students/academic-resources/student-downloads.aspx) 🤖
 - **Lane Community College**: [New York Times](https://library.lanecc.edu/nytimes) 🤖
@@ -71,11 +69,10 @@
 - **Las Positas College**: [New York Times](https://libraryguides.laspositascollege.edu/nytpassinfo) 🤖, [Grammarly](https://libraryguides.laspositascollege.edu/grammarlypremiumaccess) 🤖
 - **Lawrence University**: [New York Times](https://www.lawrence.edu/library/) 🤖
 - **Linfield University**: [New York Times](https://www.linfield.edu/library/about/index.html) 🤖
-- **Loyola Marymount University**: [New York Times access](https://newsroom.lmu.edu/campusnews/10-free-services-you-didnt-know-you-had-access-to-at-lmu/) 🤖
 - **Marywood University**: [Chronicle of Higher Education](https://www.marywood.edu/academics/library/) 🤖
 - **Massachusetts Institute of Technology**: [Free entry to three Boston art museums](https://arts.mit.edu/opportunities/arts-access/), [New York Times digital subscription, with The Athletic](https://libguides.mit.edu/news/NYT), [Wall Street Journal digital subscription](https://libguides.mit.edu/news/wsj)
 - **Middle Tennessee State University**: [New York Times](https://library.mtsu.edu/newspapers) 🤖
-- **Middlebury College**: [Wall Street Journal](https://www.middlebury.edu/teaching-learning-research/ctlr-updates/rebecca-duras-19-writes-wsj-article-being-first-gen) 🤖
+- **Millersville University of Pennsylvania**: [Writing Center tutoring](https://www.millersville.edu/onlineprograms/current-students/) 🤖
 - **Montana State University Billings**: [Read&Write text-to-speech toolbar](https://www.msubillings.edu/dss/current-students.htm) 🤖
 - **Muskingum University**: [New York Times](https://libguides.muskingum.edu/az.php) 🤖
 - **Nazareth University**: [Read&Write app](https://www2.naz.edu/academic-success-accessibility/resources-students/tech-corner) 🤖
@@ -178,7 +175,7 @@
 - **UNSW Sydney**: [EndNote reference manager](https://www.unsw.edu.au/myit/services/software-applications/software-study), [Sydney Morning Herald digital access](https://www.inside.unsw.edu.au/campus-culture/free-access-the-sydney-morning-herald-students-and-staff), [News Corp Australia digital papers](https://www.unsw.edu.au/newsroom/news/2026/09/unsw-students-and-staff-have-unlimited-access-to-the-australian)
 - **Victoria University**: [Read&Write and OrbitNote](https://www.vu.edu.au/about-vu/facilities-services-retail/services-retail/it-services/download-apps-software), [Learning Hub and English Conversation Club](https://www.vu.edu.au/student-experience/advice-support/learning-hub)
 
-## United Kingdom · 22 schools
+## United Kingdom · 21 schools
 
 - **Edinburgh Napier University**: [NVivo](https://my.napier.ac.uk/it-support/how-do-i/software) 🤖
 - **Goldsmiths, University of London**: [NVivo](https://www.gold.ac.uk/it/apps/) 🤖
@@ -201,7 +198,6 @@
 - **University of Liverpool**: [EndNote](https://www.liverpool.ac.uk/it/software/software-downloads/) 🤖, [NVivo](https://www.liverpool.ac.uk/it/software/software-downloads/) 🤖
 - **University of Sheffield**: [Languages for All fee waiver](https://sheffield.ac.uk/las/languages/learning/enrolment-and-fees)
 - **University of the Highlands and Islands**: [NVivo](https://www.uhi.ac.uk/en/lis/software-downloads/) 🤖
-- **University of Westminster**: [Grammarly Premium](https://www.westminster.ac.uk/current-students/news/hitting-snooze-on-revision-download-grammarly-premium-for-free) 🤖
 
 ## Belgium · 3 schools
 
@@ -213,7 +209,7 @@
 
 - **Universidade Municipal de São Caetano do Sul**: [Altissia language courses](https://uscs.edu.br/vantagens-uscs/) 🤖
 
-## Canada · 13 schools
+## Canada · 12 schools
 
 - **Conestoga College**: [Grammarly](https://lib.conestogac.on.ca/grammarly) 🤖
 - **Keyano College**: [Read&Write](https://www.keyano.ca/student-services/our-campus/accessibility-services-and-academic-accommodations/adaptive-technology-schedule-iv-funding/) 🤖
@@ -226,7 +222,6 @@
 - **Télé-université, Université du Québec**: [NVivo](https://bibliotheque.teluq.ca/Ressources_Logiciels) 🤖
 - **University of British Columbia**: [Museum of Anthropology admission](https://moa.ubc.ca/faq/)
 - **University of King's College**: [Read&Write](https://libguides.ukings.ca/c.php?g=740427&p=5350557) 🤖
-- **University of Prince Edward Island**: [Grammarly](https://www.upei.ca/accessibility/adaptive-technology) 🤖
 - **University of Toronto**: [New York Times digital access](https://guides.library.utoronto.ca/az/nyt), [NVivo qualitative analysis software](https://www.dlsph.utoronto.ca/students/current-students/student-resources/software-for-students/) 🤖
 
 ## China mainland · 1 school

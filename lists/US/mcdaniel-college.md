@@ -11,4 +11,4 @@
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.mcdaniel.edu/student-life/health-wellness)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.mcdaniel.edu/student-life/health-wellness)**: Talk with a counsellor through the school. Short-term: typically 6-8 individual sessions per academic year; long-term therapy costs a fee. Call 410-857-2243 or visit the Wellness Center, Winslow Center 2nd floor, for an intake; urgent walk-ins weekdays. *For: Students.* Checked 2026-12-30 ✅ 🤖

@@ -13,4 +13,4 @@ Details for each one are under its field below.
 
 ## Health, counselling and gym · 1
 
-- **[TimelyCare](https://www.curry.edu/student-life/health-and-wellness/timelycare)**: Online counselling and health support. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[TimelyCare](https://www.curry.edu/student-life/health-and-wellness/timelycare)**: Online counselling and health support. Up to 12 counselling visits per year; outside the US only TalkNow. *For: Currently enrolled Curry College students.* Checked 2026-12-30 ✅ 🤖

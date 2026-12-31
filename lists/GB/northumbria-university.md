@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Northumbria University
 
-**4 offers** · [School website](https://www.northumbria.ac.uk/) · [All schools in United Kingdom](../GB.md) · [Edit this school](../../schools/GB/northumbria-university.toml)
+**3 offers** · [School website](https://www.northumbria.ac.uk/) · [All schools in United Kingdom](../GB.md) · [Edit this school](../../schools/GB/northumbria-university.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -22,7 +22,3 @@ Details for each one are under its field below.
 ## AI tools · 1
 
 - **[Claude for Education access](https://www.northumbria.ac.uk/about-us/news-events/news/results-day-2026/)**: Northumbria offers students free access to Claude for Education, an AI platform built by Anthropic. *For: Northumbria students.* Checked 2026-12-30 ✅
-
-## Health, counselling and gym · 1
-
-- **[Campus gym](https://www.northumbria.ac.uk/study-at-northumbria/student-life/northumbria-sport/)**: Use of the campus fitness or recreation center. *For: Students.* Checked 2026-12-30 ✅ 🤖

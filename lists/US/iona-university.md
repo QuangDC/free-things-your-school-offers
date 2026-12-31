@@ -13,16 +13,16 @@ Details for each one are under its field below.
 
 ## Writing, languages, journalism and humanities · 1
 
-- **[New York Times](https://www.iona.edu/libraries)**: Digital access to the New York Times. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[New York Times](https://www.iona.edu/libraries)**: Digital access to the New York Times. Activate the Academic Pass from the Iona Libraries page. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Papers, notes and storage · 1
 
-- **[Microsoft 365](https://www.iona.edu/offices/information-technology/it-resources/office-365)**: Microsoft Office apps such as Word, Excel and PowerPoint. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
+- **[Microsoft 365](https://www.iona.edu/offices/information-technology/it-resources/office-365)**: Microsoft Office apps such as Word, Excel and PowerPoint. Ends when you graduate or leave Iona. Sign in through the MyIona SSO page and click the Office 365 icon. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://www.iona.edu/about-commuter-life)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Gael Express shuttle](https://www.iona.edu/about-commuter-life)**: A free shuttle service for all Iona students. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.iona.edu/offices/health-wellness-safety/counseling-center)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.iona.edu/offices/health-wellness-safety/counseling-center)**: Talk with a counsellor through the school. Short-term individual care; group therapy is unlimited. Drop in at Spellman Hall, 2nd floor, or call (914) 633-2038 (answered 24/7). *For: Currently enrolled students, not students on leave.* Checked 2026-12-30 ✅ 🤖

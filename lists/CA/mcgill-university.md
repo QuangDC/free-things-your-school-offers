@@ -11,21 +11,18 @@
 
 Details for each one are under its field below.
 
-## Design, art, film and media · 1
-
-- **[Camera and equipment loans](https://libraryguides.mcgill.ca/musicavequipment)**: Borrow equipment such as cameras, projectors or calculators. *For: Students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
-
 ## Papers, notes and storage · 1
 
 - **[Microsoft Office apps](https://www.mcgill.ca/sis/resources/students/technology)**: Office apps for personal computers and mobile devices. Only while you are a current student. Sign in to Office 365 with your McGill account and install the apps. *For: Current McGill students.* Checked 2026-12-30 ✅
 
-## Laptops and equipment to borrow · 1
+## Laptops and equipment to borrow · 2
 
 - **[Laptops for students](https://www.mcgill.ca/libraries/using-libraries/computers)**: Laptops provided by the school. Short loans (1 day at Schulich Library, 12 laptops); late fines; music library laptops only for School of Music members. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Music Library equipment loans](https://libraryguides.mcgill.ca/musicavequipment)**: Borrow cameras, microphones and other audio-visual equipment from the McGill Music Library. Loans up to 3 days; Music students, faculty and staff have priority; late fines apply. Request at least 2 days ahead with the online reservation form. *For: Students.* Also for: Museums, films, sport and fun. Checked 2026-12-30 ❔ 🤖
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://www.mcgill.ca/transport/shuttle)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Free inter-campus shuttle](https://www.mcgill.ca/transport/shuttle)**: Free shuttle between the Macdonald and Downtown campuses. Monday to Friday, first come first served (48 seats). Show your physical McGill ID card to the driver. *For: Full-time McGill students.* Checked 2026-12-30 ✅ 🤖
 
 ## Food · 1
 

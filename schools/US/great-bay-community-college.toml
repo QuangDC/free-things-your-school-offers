@@ -7,6 +7,7 @@ name = "Food pantry"
 category = "food"
 summary = "Groceries from the school's food pantry."
 who = "Students."
+how = "Heron's Nest in the Student Success Center, whenever the building is open"
 source = "https://www.greatbay.edu/student-life/wellness/"
 checked = 2026-12-30
 found_by = "script"

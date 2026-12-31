@@ -13,16 +13,16 @@ Details for each one are under its field below.
 
 ## Design, art, film and media · 1
 
-- **[Camera and equipment loans](https://library.mtsu.edu/home/)**: Borrow equipment such as cameras, projectors or calculators. *For: Students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
+- **[Camera and equipment loans](https://library.mtsu.edu/home/)**: Borrow laptops, cameras or chargers from Walker Library. Use Borrow Equipment on the Walker Library site. *For: Students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
 
 ## Engineering and architecture · 1
 
-- **[Makerspace and 3D printing](https://library.mtsu.edu/technology/printing)**: Use of a makerspace or 3D printers. *For: Students and staff.* Also for: Laptops and equipment to borrow, Printing. Checked 2026-12-30 ✅ 🤖
+- **[Makerspace and 3D printing](https://library.mtsu.edu/technology/printing)**: Free self-service 3D printing in the Walker Library MakerSpace. Only self-service is free; staff-run prints cost $2 an hour. Use the printers yourself in the library MakerSpace. *For: MTSU students, faculty and staff.* Also for: Laptops and equipment to borrow, Printing. Checked 2026-12-30 ✅ 🤖
 
 ## Writing, languages, journalism and humanities · 1
 
-- **[New York Times](https://library.mtsu.edu/newspapers)**: Digital access to the New York Times. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
+- **[New York Times](https://library.mtsu.edu/newspapers)**: Digital access to the New York Times. Current subscribers must cancel their own subscription first. Create an account with your MTSU email at nytimes.com/activate-access/digitalpass/. *For: MTSU students, faculty and staff.* Checked 2026-12-30 ✅ 🤖
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://library.mtsu.edu/borrow)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://library.mtsu.edu/borrow)**: Borrow a laptop from Walker Library. 3-day or 2-week loans; $20 overdue fine; you pay for lost or damaged items. Borrow at the Technology Services Desk on the library's 1st floor. *For: All current MTSU students.* Checked 2026-12-30 ❔ 🤖

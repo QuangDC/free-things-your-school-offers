@@ -17,4 +17,4 @@ Details for each one are under its field below.
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://lethpolytech.ca/departments/wellness-services/counselling-services)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://lethpolytech.ca/departments/wellness-services/counselling-services)**: Talk with a counsellor through the school. Short-term counselling; sessions usually every two to four weeks. Book a counselling appointment through Wellness Services. *For: Students.* Checked 2026-12-30 ✅ 🤖

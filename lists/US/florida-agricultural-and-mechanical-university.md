@@ -21,4 +21,4 @@ Details for each one are under its field below.
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.famu.edu/students/student-resources/health-and-wellbeing/counseling-services/index.php)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.famu.edu/students/student-resources/health-and-wellbeing/counseling-services/index.php)**: Free counseling and workshops. Call (850) 599-3145 or visit Suite 304 of the CASS Building. *For: Currently enrolled students.* Checked 2026-12-30 ✅ 🤖

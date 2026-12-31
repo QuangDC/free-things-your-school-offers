@@ -45,8 +45,9 @@ checked = 2026-12-30
 [[offers]]
 name = "Camera and equipment loans"
 category = "hardware"
-summary = "Borrow equipment such as cameras, projectors or calculators."
-who = "Students."
+summary = "Borrow chargers, cables, a GoPro camera or HD webcams from the law library desk."
+who = "Drexel law students."
+how = "Check them out at the Legal Research Center circulation desk."
 source = "https://drexel.edu/law/academics/library/"
 checked = 2026-12-30
 found_by = "script"
@@ -54,8 +55,10 @@ found_by = "script"
 [[offers]]
 name = "Counselling"
 category = "health"
-summary = "Talk with a counsellor through the school."
-who = "Students."
+summary = "Free, confidential counseling in person or by telehealth, with a 24/7 crisis phone."
+who = "Currently enrolled full-time undergraduate and graduate students."
+how = "Use Access Counseling Services on the center's page; crisis phone 215-416-3337."
+limits = "Telehealth only for students located in Pennsylvania."
 source = "https://drexel.edu/counselingandhealth/counseling-center"
 checked = 2026-12-30
 found_by = "script"

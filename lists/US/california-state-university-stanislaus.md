@@ -13,9 +13,9 @@ Details for each one are under its field below.
 
 ## Design, art, film and media · 3
 
-- **[Adobe Creative Cloud](https://www.csustan.edu/oit/contact-support/licensed-software-tools)**: Adobe apps for design, photo and video. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Adobe Creative Cloud](https://www.csustan.edu/oit/contact-support/licensed-software-tools)**: Adobe apps for design, photo and video. Up to two personal computers during the academic year. *For: Current students with active Stan State accounts.* Checked 2026-12-30 ✅ 🤖
 - **[Adobe Express](https://www.csustan.edu/oit/adobe-creative-campus)**: Web and mobile app for presentations, resumes, posters and AI-assisted design. Log in at express.adobe.com with your Stan State email. *For: Students, faculty and staff.* Checked 2026-12-31 ✅ 🤖
-- **[Camera and equipment loans](https://library.csustan.edu/check-out-equipment)**: Borrow equipment such as cameras, projectors or calculators. *For: Students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
+- **[Camera and equipment loans](https://library.csustan.edu/check-out-equipment)**: Borrow chargers, headsets, webcams, calculators, USB disc drives, fans or laptops at the library. 4-hour loans, on campus only; some items are at just one campus library (laptops: Stockton). Ask at the library Circulation Desk. *For: Students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
 
 ## Papers, notes and storage · 1
 
@@ -23,13 +23,13 @@ Details for each one are under its field below.
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://library.csustan.edu/circ)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://library.csustan.edu/circ)**: Laptops provided by the school. For use on campus only. Ask at the library Circulation Front Desk with your campus ID. *For: Students.* Checked 2026-12-30 ❔ 🤖
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.csustan.edu/learning-commons/tutoring-center)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.csustan.edu/learning-commons/tutoring-center)**: Tutoring outside class to help with your courses. Appointments are 50 minutes; subjects depend on available tutors. Log in to StanTutor with your Warrior username and book a weekly or one-time appointment, online or in person if offered. *For: All enrolled Stan State students.* Checked 2026-12-30 ✅ 🤖
 
 ## Everything else · 2
 
 - **[VoiceThread](https://www.csustan.edu/oit/contact-support/licensed-software-tools)**: Online tool for making presentations from PowerPoint, PDF, audio, video and other files. Click Sign in at csustan.voicethread.com to get started. *For: Students.* Checked 2026-12-31 ❔ 🤖
-- **[Zoom](https://www.csustan.edu/oit/zoom-support)**: Online meetings and video conferencing, with Pro accounts for all users. Download the Zoom app and sign in with SSO using csustan. *For: All current students, faculty and staff.* Checked 2026-12-31 ✅ 🤖
+- **[Zoom](https://www.csustan.edu/oit/zoom-support)**: Online meetings and video conferencing, with Pro accounts for all users. Up to 300 participants per meeting. Download the Zoom app and sign in with SSO using csustan. *For: All current students, faculty and staff.* Checked 2026-12-31 ✅ 🤖

@@ -11,4 +11,4 @@
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.hcc.edu/student-life/caring-for-yourself/mental-health-counseling-and-stress-mgmt)**: Talk with a counsellor through the school. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.hcc.edu/student-life/caring-for-yourself/mental-health-counseling-and-stress-mgmt)**: Talk with a counsellor through the school. Outpatient counseling only; not a crisis or emergency service. Email hccreferral@chd.org, or visit CHD in Frost 232 (Mon-Fri, 9 to 4). *For: HCC students.* Checked 2026-12-30 ✅ 🤖

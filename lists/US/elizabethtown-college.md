@@ -17,8 +17,8 @@ Details for each one are under its field below.
 
 ## Papers, notes and storage · 1
 
-- **[Microsoft 365](https://www.etown.edu/offices/its/Computer_Discounts.aspx)**: Word, Excel, PowerPoint, OneNote and other Office apps. Install on up to five devices, including personal computers and mobile devices. *For: Current students, faculty and staff.* Checked 2026-12-31 ✅ 🤖
+- **[Microsoft 365](https://www.etown.edu/offices/its/Computer_Discounts.aspx)**: Word, Excel, PowerPoint, OneNote and other Office apps. Install on up to five devices, including personal computers and mobile devices. Follow the download instructions in the ITS Help Center. *For: Current students, faculty and staff.* Checked 2026-12-31 ✅ 🤖
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://www.etown.edu/library/about.aspx)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://www.etown.edu/library/about.aspx)**: Borrow a laptop from the High Library overnight. Overnight loan, renewable up to three times; a lost laptop costs $1,000. Check one out at the library. *For: Students.* Checked 2026-12-30 ❔ 🤖

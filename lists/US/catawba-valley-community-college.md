@@ -7,4 +7,4 @@
 
 ## Help with classes · 1
 
-- **[Tutoring](https://cvcc.edu/soar-commons/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://cvcc.edu/soar-commons/)**: Tutoring outside class to help with your courses. In-person or online center help is for Math, Biology and Chemistry; other subjects via ThinkingStorm. Drop in to the Tutoring Center during posted hours, or use ThinkingStorm online (24/7 in many subjects). *For: CVCC students.* Checked 2026-12-30 ✅ 🤖

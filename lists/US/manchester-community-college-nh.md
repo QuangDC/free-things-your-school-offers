@@ -7,8 +7,8 @@
 
 ## Help with classes · 1
 
-- **[Tutoring](https://nighthawks.mccnh.edu/academics/academic-advising/tutoring/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://nighthawks.mccnh.edu/academics/academic-advising/tutoring/)**: In-person and Zoom tutoring, plus free 24/7 online tutoring through Brainfuse. In summer, on-campus tutoring may cover only key subjects. Book through Navigate, walk in to the Library Learning Commons, or open 24/7 Tutoring in Canvas. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://nighthawks.mccnh.edu/student-services/other-student-services/)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Bus, shuttle or transit rides](https://nighthawks.mccnh.edu/student-services/other-student-services/)**: Free rides on Manchester Transit Authority buses with the UPass. Bus service runs Monday to Friday. Pick up the UPass at the main reception desk each year and show it with your student ID on the bus. *For: Students.* Checked 2026-12-30 ✅ 🤖

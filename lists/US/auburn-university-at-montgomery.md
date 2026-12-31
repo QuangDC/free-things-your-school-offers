@@ -17,8 +17,8 @@ Details for each one are under its field below.
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://www.aum.edu/student-affairs/)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://www.aum.edu/student-affairs/)**: Laptops provided by the school. For students who cannot access a computer off campus. *For: Students.* Checked 2026-12-30 ❔ 🤖
 
 ## Finding a job · 1
 
-- **[Career closet](https://www.aum.edu/career-development-center/student-career-services/curtiss-career-closet/)**: Professional clothes for interviews and career events. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Career closet](https://www.aum.edu/career-development-center/student-career-services/curtiss-career-closet/)**: Borrow professional clothes for interviews and career events. Loan only: up to 4 items, return within 1 week after your event. Visit the Career Development Center, Taylor Center 323, weekdays 8-5. *For: Students.* Checked 2026-12-30 ✅ 🤖

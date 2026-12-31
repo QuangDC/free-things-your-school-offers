@@ -17,8 +17,8 @@ Details for each one are under its field below.
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://library.hccs.edu/laptops)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://library.hccs.edu/laptops)**: Laptops provided by the school. One device, current term only; you pay for loss or damage. Borrow at an HCC library with your student ID (or government ID and W-number). *For: Current full- and part-time HCC students.* Checked 2026-12-30 ❔ 🤖
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.hccs.edu/student-life--services/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.hccs.edu/student-life--services/)**: Tutoring outside class to help with your courses. Get one-on-one tutoring on campus or online through Academic Support & Tutoring. *For: Students.* Checked 2026-12-30 ✅ 🤖

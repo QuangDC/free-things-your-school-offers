@@ -17,7 +17,7 @@ Details for each one are under its field below.
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://counselingcenter.lafayette.edu/faqs/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://counselingcenter.lafayette.edu/faqs/)**: Talk with a counsellor through the school. Call (610) 330-5005, email counselingcenter@lafayette.edu or drop in at Bailey Health Center. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Everything else · 1
 

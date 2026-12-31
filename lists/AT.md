@@ -1,10 +1,11 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Austria
 
-**31 offers · 13 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**33 offers · 14 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
+- **[Central European University](AT/central-european-university.md)** · 2 offers, 2 software and subscriptions
 - **[HWG Wien](AT/hwg-wien.md)** · 2 offers, 1 software and subscriptions
 - **[IMC University of Applied Sciences Krems](AT/imc-university-of-applied-sciences-krems.md)** · 4 offers, 4 software and subscriptions
 - **[Karl Landsteiner University](AT/karl-landsteiner-university.md)** · 1 offer

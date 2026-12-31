@@ -13,5 +13,5 @@ Details for each one are under its field below.
 
 ## Health, counselling and gym · 2
 
-- **[Counselling](http://www.kvcc.me.edu/life-at-kvcc/student-services/counseling-support/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](http://www.kvcc.me.edu/life-at-kvcc/student-services/counseling-support/)**: Talk with a counsellor through the school. Call 207-453-5150 or email cwyman1@mainecc.edu. *For: Students.* Checked 2026-12-30 ✅ 🤖
 - **[TalkCampus peer mental health app](https://www.kvcc.me.edu/life-at-kvcc/student-services/counseling-support/)**: A peer support app for mental health, offered to KVCC students through the college's counseling support page. *For: KVCC students.* Checked 2026-12-31 ✅ 🤖

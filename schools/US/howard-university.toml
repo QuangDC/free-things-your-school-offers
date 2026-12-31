@@ -8,7 +8,7 @@ category = "food"
 summary = "Free food plus hygiene items, school supplies and cleaning products."
 who = "Currently enrolled Howard students experiencing food insecurity."
 how = "Book an appointment through Student Affairs."
-limits = "By appointment only."
+limits = "By appointment only, up to once a week; bring your own bags."
 source = "https://studentaffairs.howard.edu/pantry"
 checked = 2026-12-30
 

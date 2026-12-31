@@ -21,11 +21,11 @@ Details for each one are under its field below.
 
 ## Help with classes · 1
 
-- **[Tutoring](https://uwaterloo.ca/students/academic-success/learning-support/tutoring)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://uwaterloo.ca/students/academic-success/learning-support/tutoring)**: Free drop-in tutoring each term on the main campus for a list of programs and courses. Only for the listed courses and terms; Tutor Connect peer tutors are separate and not stated as free. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://uwaterloo.ca/campus-wellness-resources/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://uwaterloo.ca/campus-wellness-resources/)**: Talk with a counsellor through the school. *For: Currently registered University of Waterloo students or students on a co-op term.* Checked 2026-12-30 ✅ 🤖
 
 ## Legal, tax and money help · 1
 

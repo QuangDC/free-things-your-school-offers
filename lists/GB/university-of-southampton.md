@@ -17,4 +17,4 @@ Details for each one are under its field below.
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://www.southampton.ac.uk/student-life/accommodation)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Bus, shuttle or transit rides](https://www.southampton.ac.uk/student-life/accommodation)**: Free travel on the UniLink bus network. *For: Students living in university-owned halls in Southampton.* Checked 2026-12-30 ✅ 🤖

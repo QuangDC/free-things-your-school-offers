@@ -11,17 +11,17 @@
 
 Details for each one are under its field below.
 
-## Design, art, film and media · 2
+## Design, art, film and media · 1
 
 - **[Adobe Creative Cloud](https://hsu-forms.humboldt.edu/software/)**: Creative apps for video, design, photography and the web, including Acrobat. Download from the campus software page after logging in. *For: Students, faculty and staff.* Checked 2026-12-31 ❔ 🤖
-- **[Camera and equipment loans](https://www.humboldt.edu/its/help/top-help-desk-issues)**: Borrow equipment such as cameras, projectors or calculators. *For: Students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
 
 ## Engineering and architecture · 1
 
-- **[Autodesk software](https://hsu-forms.humboldt.edu/software/)**: Design and drafting tools such as AutoCAD. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
+- **[Autodesk software](https://hsu-forms.humboldt.edu/software/)**: Design and drafting tools such as AutoCAD. *For: Students and faculty.* Checked 2026-12-30 ✅ 🤖
 
-## Science, maths and data · 1
+## Science, maths and data · 2
 
+- **[Calculator and hardware loans](https://www.humboldt.edu/its/help/top-help-desk-issues)**: Borrow calculators and other hardware from the university. *For: Students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
 - **[Minitab](https://hsu-forms.humboldt.edu/software/)**: Statistical package for data analysis, charts and statistical tests. Windows only; for home use. Log in to the campus software page to download; license and install instructions are included. *For: Humboldt employees and students.* Checked 2026-12-31 ❔ 🤖
 
 ## Laptops and equipment to borrow · 1
@@ -30,16 +30,16 @@ Details for each one are under its field below.
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.humboldt.edu/learning-center/net-tutor)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.humboldt.edu/learning-center/net-tutor)**: Tutoring outside class to help with your courses. 12 hours a month. Use the NetTutor link and log in with your Humboldt username (drop-in). *For: Matriculated Cal Poly Humboldt students.* Checked 2026-12-30 ✅ 🤖
 
 ## Food · 1
 
-- **[Food pantry](https://www.humboldt.edu/ohsnap)**: Groceries from the school's food pantry. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Food pantry](https://www.humboldt.edu/ohsnap)**: Groceries from the school's food pantry. One pantry visit a week; up to three snacks a day. Visit Recreation & Wellness Center Room 122 (Monday to Thursday). *For: Students.* Checked 2026-12-30 ❔ 🤖
 
 ## Health, counselling and gym · 2
 
-- **[Period products](https://www.humboldt.edu/basic-needs/menstrual-products)**: Pads and tampons on campus. *For: Students.* Checked 2026-12-30 ✅ 🤖
-- **[TimelyCare](https://www.humboldt.edu/wellbeing)**: Online counselling and health support. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Period products](https://www.humboldt.edu/basic-needs/menstrual-products)**: Pads and tampons on campus. Take them from restrooms in the Library, Student Activities Center or Student Health Center. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[TimelyCare](https://www.humboldt.edu/wellbeing)**: 24/7 telehealth: medical visits, health coaching and on-demand mental health support. Make an appointment with TimelyCare from the wellbeing page. *For: Regularly enrolled Cal Poly Humboldt students.* Checked 2026-12-30 ❔ 🤖
 
 ## Everything else · 2
 

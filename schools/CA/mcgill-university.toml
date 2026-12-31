@@ -43,19 +43,23 @@ checked = 2026-12-30
 found_by = "script"
 
 [[offers]]
-name = "Camera and equipment loans"
+name = "Music Library equipment loans"
 category = "hardware"
-summary = "Borrow equipment such as cameras, projectors or calculators."
+summary = "Borrow cameras, microphones and other audio-visual equipment from the McGill Music Library."
 who = "Students."
+how = "Request at least 2 days ahead with the online reservation form."
+limits = "Loans up to 3 days; Music students, faculty and staff have priority; late fines apply."
 source = "https://libraryguides.mcgill.ca/musicavequipment"
 checked = 2026-12-30
 found_by = "script"
 
 [[offers]]
-name = "Bus, shuttle or transit rides"
+name = "Free inter-campus shuttle"
 category = "transport"
-summary = "Rides on a campus shuttle or local public transport."
-who = "Students."
+summary = "Free shuttle between the Macdonald and Downtown campuses."
+who = "Full-time McGill students."
+how = "Show your physical McGill ID card to the driver."
+limits = "Monday to Friday, first come first served (48 seats)."
 source = "https://www.mcgill.ca/transport/shuttle"
 checked = 2026-12-30
 found_by = "script"

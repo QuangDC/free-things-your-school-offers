@@ -7,4 +7,4 @@
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.lehman.cuny.edu/student-affairs/counseling-center/faqs/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.lehman.cuny.edu/student-affairs/counseling-center/faqs/)**: Talk with a counsellor through the school. Mainly short-term; no set session limit; longer care is referred out. Call 718-960-8761 or visit Old Gym Building, Room 114. *For: Students.* Checked 2026-12-30 ✅ 🤖

@@ -5,8 +5,9 @@ website = "https://www.mtech.edu/"
 [[offers]]
 name = "Counselling"
 category = "health"
-summary = "Talk with a counsellor through the school."
+summary = "Free counseling services."
 who = "Students."
+how = "Use the Counseling link on the Student Services page."
 source = "https://www.mtech.edu/student-life/services/index.html"
 checked = 2026-12-30
 found_by = "script"

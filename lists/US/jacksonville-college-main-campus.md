@@ -7,4 +7,4 @@
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.jacksonvillecollege.edu/academic-advising-professional-counseling-services/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.jacksonvillecollege.edu/academic-advising-professional-counseling-services/)**: Talk with a counsellor through the school. Email therapy@jacksonville-college.edu. *For: Students.* Checked 2026-12-30 ✅ 🤖

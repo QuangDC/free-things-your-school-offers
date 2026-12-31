@@ -17,4 +17,4 @@ Details for each one are under its field below.
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://hesston.edu/student-life/counseling-services/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://hesston.edu/student-life/counseling-services/)**: Talk with a counsellor through the school. Email jose.gloria@hesston.edu, call 620-327-8238, or schedule online. *For: Students.* Checked 2026-12-30 ✅ 🤖

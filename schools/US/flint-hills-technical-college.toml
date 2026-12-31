@@ -5,8 +5,9 @@ website = "https://fhtc.edu/"
 [[offers]]
 name = "Laptops for students"
 category = "hardware"
-summary = "Laptops provided by the school."
+summary = "Check out a laptop through the Academic Resource Center."
 who = "Students."
+how = "Call 620-341-1357 or Student Services at 620-341-1300."
 source = "https://fhtc.edu/academics/college-resources/library/"
 checked = 2026-12-30
 found_by = "script"

@@ -34,4 +34,4 @@ Details for each one are under its field below.
 
 ## Legal, tax and money help · 1
 
-- **[Legal help](https://www.flinders.edu.au/engage/community/clinics/flinders-legal-centre)**: Basic legal advice or help. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Legal help](https://www.flinders.edu.au/engage/community/clinics/flinders-legal-centre)**: Basic legal advice or help. Advice-only service by appointment; the Centre confirms whether it can offer one and does not take every matter. Fill in the Flinders Legal Centre request form for a free 45-minute interview. *For: Anyone in the community, including Flinders students.* Checked 2026-12-30 ✅ 🤖

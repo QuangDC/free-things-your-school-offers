@@ -7,6 +7,7 @@ name = "Tutoring"
 category = "learning"
 summary = "Tutoring outside class to help with your courses."
 who = "Students."
+how = "Stop by 106 Muller Faculty Center, call 607-274-3381 or email academicsupport@ithaca.edu."
 source = "https://www.ithaca.edu/academic-support-center"
 checked = 2026-12-30
 found_by = "script"

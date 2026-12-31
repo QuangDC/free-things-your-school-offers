@@ -17,10 +17,10 @@ Details for each one are under its field below.
 
 ## Help with classes · 2
 
-- **[Tutor.com](https://www.library.jcsu.edu/online-tutoring/)**: Live online tutoring. *For: Students.* Checked 2026-12-30 ✅ 🤖
-- **[Tutoring](https://www.library.jcsu.edu/online-tutoring/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutor.com](https://www.library.jcsu.edu/online-tutoring/)**: Live online tutoring. Up to 10 sessions per week. Sign in to Tutor.com with account jcs+student ID and PIN (last 4 digits of the ID). *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.library.jcsu.edu/online-tutoring/)**: Online tutoring through Tutor.com. Up to 10 sessions per week. Sign in to Tutor.com with account jcs+student ID and PIN (last 4 digits of the ID). *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 2
 
-- **[Counselling](https://www.jcsu.edu/life-jcsu/health-and-wellness/office-counseling-services)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.jcsu.edu/life-jcsu/health-and-wellness/office-counseling-services)**: Talk with a counsellor through the school. Call 704.378.1044, use the referral form or walk in Monday-Friday 8am-5pm. *For: Enrolled JCSU students.* Checked 2026-12-30 ✅ 🤖
 - **[TimelyCare](https://www.jcsu.edu/life-jcsu/health-and-wellness)**: Online counselling and health support. *For: Students.* Checked 2026-12-30 ✅ 🤖

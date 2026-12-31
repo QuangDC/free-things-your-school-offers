@@ -7,8 +7,8 @@
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://library.monmouth.edu/about/)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://library.monmouth.edu/about/)**: Laptops provided by the school. Borrow one at the Monmouth University Library. *For: Students.* Checked 2026-12-30 ❔ 🤖
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.monmouth.edu/css/tutoring-services/faqs/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.monmouth.edu/css/tutoring-services/faqs/)**: Free one-on-one peer tutoring and academic coaching. Book in the Navigate360 app or email tutoringservices@monmouth.edu. *For: Monmouth University students.* Checked 2026-12-30 ✅ 🤖

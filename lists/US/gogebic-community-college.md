@@ -7,4 +7,4 @@
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.gogebic.edu/studentlife/studentsupport/aces.html)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.gogebic.edu/studentlife/studentsupport/aces.html)**: Tutoring outside class to help with your courses. See the peer tutor schedule at the ACES Center (T105), or use Brainfuse 24/7 through Moodle. *For: Students.* Checked 2026-12-30 ✅ 🤖

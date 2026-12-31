@@ -5,8 +5,10 @@ website = "https://www.milescc.edu/"
 [[offers]]
 name = "Tutoring"
 category = "learning"
-summary = "Tutoring outside class to help with your courses."
-who = "Students."
+summary = "Free peer tutoring for most courses."
+who = "Miles Community College students."
+how = "Fill out a Tutor Request Form and return it to room 208."
+limits = "Up to two hours per subject per week."
 source = "https://www.milescc.edu/CampusServices/CAS/tutoring.aspx"
 checked = 2026-12-30
 found_by = "script"

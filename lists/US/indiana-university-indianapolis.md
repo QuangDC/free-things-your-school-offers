@@ -25,7 +25,7 @@ Details for each one are under its field below.
 
 ## Help with classes · 1
 
-- **[Tutoring](https://indianapolis.iu.edu/student-support/academic-support/groups-scholars/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://indianapolis.iu.edu/student-support/academic-support/groups-scholars/)**: Tutoring outside class to help with your courses. Only for Groups Scholars, not all students. Apply to the Groups Student Support Services program. *For: Students accepted into Groups Scholars (first-generation or income-eligible).* Checked 2026-12-30 ✅ 🤖
 
 ## Food · 1
 

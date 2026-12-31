@@ -7,4 +7,4 @@
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.carroll.edu/student-life/health-wellness)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.carroll.edu/student-life/health-wellness)**: Talk with a counsellor through the school. Visit the Wellness Center, Monday to Friday, 9 a.m.-12 p.m. and 1-4 p.m.; a 24-hour hotline covers emergencies. *For: Students.* Checked 2026-12-30 ✅ 🤖

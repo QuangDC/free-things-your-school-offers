@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Germany
 
-**209 offers · 93 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**207 offers · 93 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
@@ -55,7 +55,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[htw saar](DE/htw-saar.md)** · 1 offer
 - **[HTWK Leipzig](DE/htwk-leipzig.md)** · 2 offers, 2 software and subscriptions
 - **[IU Internationale Hochschule](DE/iu-internationale-hochschule.md)** · 1 offer, 1 software and subscriptions
-- **[Justus Liebig Universität Gießen](DE/justus-liebig-universitat-giessen.md)** · 4 offers, 4 software and subscriptions
+- **[Justus Liebig Universität Gießen](DE/justus-liebig-universitat-giessen.md)** · 3 offers, 3 software and subscriptions
 - **[Katholische Hochschule Freiburg](DE/katholische-hochschule-freiburg.md)** · 3 offers, 3 software and subscriptions
 - **[Katholische Hochschule Nordrhein-Westfalen](DE/katholische-hochschule-nordrhein-westfalen.md)** · 3 offers, 3 software and subscriptions
 - **[Katholische Stiftungshochschule München](DE/katholische-stiftungshochschule-munchen.md)** · 1 offer
@@ -72,7 +72,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[RWTH Aachen University](DE/rwth-aachen-university.md)** · 1 offer
 - **[RWU Hochschule Ravensburg-Weingarten](DE/rwu-hochschule-ravensburg-weingarten.md)** · 2 offers
 - **[Staatliche Studienakademie Dresden](DE/staatliche-studienakademie-dresden.md)** · 3 offers
-- **[Technical University of Munich](DE/technical-university-of-munich.md)** (Technische Universität München) · 4 offers, 2 software and subscriptions
+- **[Technical University of Munich](DE/technical-university-of-munich.md)** (Technische Universität München) · 3 offers, 1 software and subscriptions
 - **[Technische Hochschule Deggendorf](DE/technische-hochschule-deggendorf.md)** · 1 offer
 - **[Technische Hochschule Mittelhessen](DE/technische-hochschule-mittelhessen.md)** · 4 offers, 4 software and subscriptions
 - **[Technische Hochschule Ulm](DE/technische-hochschule-ulm.md)** · 5 offers, 4 software and subscriptions

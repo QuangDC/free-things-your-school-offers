@@ -14,17 +14,20 @@ found_by = "script"
 [[offers]]
 name = "Laptops for students"
 category = "hardware"
-summary = "Laptops provided by the school."
+summary = "SRUC libraries and Learning Commons lend laptops and Chromebooks to students for the day."
 who = "Students."
+limits = "Free 8-hour loans, not to keep; at the five campus libraries or Lapsafes."
 source = "https://www.sruc.ac.uk/study-with-us/student-life/student-guides/digital-guide/"
 checked = 2026-12-30
 found_by = "script"
 
 [[offers]]
-name = "Bus, shuttle or transit rides"
+name = "Free buses to Barony campus"
 category = "transport"
-summary = "Rides on a campus shuttle or local public transport."
-who = "Students."
+summary = "The morning 101 bus from Dumfries and the afternoon coach from campus are free with a student card."
+who = "SRUC students."
+how = "Show a valid student card."
+limits = "Only the 8:45am 101 service and the 4:15pm McCalls coach."
 source = "https://www.sruc.ac.uk/study-with-us/student-life/campuses/sruc-barony-dumfries/"
 checked = 2026-12-30
 found_by = "script"

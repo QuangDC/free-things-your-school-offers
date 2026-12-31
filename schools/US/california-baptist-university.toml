@@ -5,8 +5,10 @@ website = "https://calbaptist.edu/"
 [[offers]]
 name = "Bus, shuttle or transit rides"
 category = "transport"
-summary = "Rides on a campus shuttle or local public transport."
-who = "Students."
+summary = "Free rides on Riverside Transit Agency buses with a mobile U-Pass."
+who = "Students registered for classes that semester."
+how = "Request the RTA U-Pass once, then use the RTA GoMobile app."
+limits = "RTA buses; requests take 5 to 7 business days."
 source = "https://calbaptist.edu/life-at-cbu/student-support-services/university-card-services/transportation-programs"
 checked = 2026-12-30
 found_by = "script"

@@ -17,4 +17,4 @@ Details for each one are under its field below.
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://www.bowdoin.edu/security/bowdoin-shuttle/index.html)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Bus, shuttle or transit rides](https://www.bowdoin.edu/security/bowdoin-shuttle/index.html)**: Free evening Bowdoin Shuttle around campus. Within 1 mile of campus; evenings and nights while the College is in session. Call the shuttle at (207) 725-3337. *For: Students.* Checked 2026-12-30 ✅ 🤖

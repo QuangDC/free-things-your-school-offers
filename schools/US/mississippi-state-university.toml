@@ -23,19 +23,21 @@ source = "https://catalog.msstate.edu/graduate/student-life/information-technolo
 checked = 2026-12-30
 
 [[offers]]
-name = "Bus, shuttle or transit rides"
+name = "GTR Express airport shuttle"
 category = "transport"
-summary = "Rides on a campus shuttle or local public transport."
-who = "Students."
+summary = "Free shuttle between MSU and Golden Triangle Regional Airport."
+who = "Mississippi State students."
+how = "See the GTR Express page for the schedule."
 source = "https://www.saffairs.msstate.edu/student-resources"
 checked = 2026-12-30
 found_by = "script"
 
 [[offers]]
-name = "Counselling"
+name = "Uwill mental health support"
 category = "health"
-summary = "Talk with a counsellor through the school."
-who = "Students."
+summary = "Free 24/7 online counseling and wellness resources."
+who = "Mississippi State students."
+how = "Register for Uwill with your MSU email address."
 source = "https://www.saffairs.msstate.edu/student-resources"
 checked = 2026-12-30
 found_by = "script"
@@ -43,8 +45,9 @@ found_by = "script"
 [[offers]]
 name = "Tutoring"
 category = "learning"
-summary = "Tutoring outside class to help with your courses."
-who = "Students."
+summary = "Free one-on-one tutoring from certified peer tutors."
+who = "Mississippi State students."
+how = "Use Connect with Tutoring Support on the Student Affairs resources page."
 source = "https://www.saffairs.msstate.edu/student-resources"
 checked = 2026-12-30
 found_by = "script"
@@ -54,6 +57,7 @@ name = "LinkedIn Learning"
 category = "learning"
 summary = "Online course library for business, technology, creative skills and certification prep, linked to Canvas."
 who = "Current MSU students, faculty and staff with an MSU NetID login"
+how = "Go to linkedin.com/learning/login and sign in with netid@msstate.edu."
 source = "https://www.linkedinlearning.msstate.edu/"
 checked = 2026-12-31
 found_by = "script"

@@ -3,19 +3,21 @@ country = "US"
 website = "https://www.mstc.edu/"
 
 [[offers]]
-name = "Legal help"
+name = "Law for Learners legal help"
 category = "other"
-summary = "Basic legal advice or help."
+summary = "Free online legal support for students through Law for Learners."
 who = "Students."
+how = "Open Law for Learners from the Student Services & Support page."
 source = "https://www.mstc.edu/experience-mid-state/student-services-and-support"
 checked = 2026-12-30
 found_by = "script"
 
 [[offers]]
-name = "Bus, shuttle or transit rides"
+name = "Mid-State Shuttle"
 category = "transport"
-summary = "Rides on a campus shuttle or local public transport."
+summary = "Free student shuttle between campuses and centers."
 who = "Students."
+how = "See the Mid-State Shuttle page for rides."
 source = "https://www.mstc.edu/experience-mid-state/student-services-and-support"
 checked = 2026-12-30
 found_by = "script"
@@ -24,7 +26,8 @@ found_by = "script"
 name = "Tutoring"
 category = "learning"
 summary = "Tutoring outside class to help with your courses."
-who = "Students."
+who = "Currently registered Mid-State students."
+how = "Submit a Tutor Request Form, or use Brainfuse online through Blackboard in MyMSTC."
 source = "https://www.mstc.edu/experience-mid-state/student-services-and-support/academic-learning-center"
 checked = 2026-12-30
 found_by = "script"
@@ -32,8 +35,10 @@ found_by = "script"
 [[offers]]
 name = "Laptops for students"
 category = "hardware"
-summary = "Laptops provided by the school."
-who = "Students."
+summary = "Borrow a loaner laptop with Microsoft Office for the semester."
+who = "Currently enrolled Mid-State students."
+how = "Submit the laptop request form; Mid-State contacts you to pick it up at your campus."
+limits = "Limited, first come; return at semester end; you are liable for the laptop."
 source = "https://www.mstc.edu/experience-mid-state/student-services-and-support/tools-and-technology"
 checked = 2026-12-30
 found_by = "script"

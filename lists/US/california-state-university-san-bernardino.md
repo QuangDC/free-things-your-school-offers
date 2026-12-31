@@ -21,16 +21,16 @@ Details for each one are under its field below.
 
 ## Help with classes · 1
 
-- **[Over 300 online practice exams (HETS)](https://www.csusb.edu/its/software/student-software)**: Over 300 online practice exams through the HETS Virtual Plaza. *For: CSUSB students.* Checked 2026-12-31 ✅ 🤖
+- **[Over 300 online practice exams (HETS)](https://www.csusb.edu/its/software/student-software)**: Over 300 online practice exams through the HETS Virtual Plaza. Log in at the Cengage Learning site with the code shown on the CSUSB software page, then open Testing & Education Reference Center. *For: CSUSB students.* Checked 2026-12-31 ✅ 🤖
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://www.csusb.edu/parking/transportation-services)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Bus, shuttle or transit rides](https://www.csusb.edu/parking/transportation-services)**: Free bus rides on Omnitrans, VVTA and Sunline buses. Free on Omnitrans, VVTA and Sunline; Metrolink is not listed as free. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[Period products](https://www.csusb.edu/student-affairs/student-resources/menstrual-equity-all-act)**: Pads and tampons on campus. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Period products](https://www.csusb.edu/student-affairs/student-resources/menstrual-equity-all-act)**: Pads and tampons on campus. Pick them up in women's and all-gender restrooms or at listed spots on the San Bernardino and Palm Desert campuses. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Finding a job · 1
 
-- **[Career closet](https://www.csusb.edu/career-center/students/career-resources/career-clothing-resources)**: Professional clothes for interviews and career events. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Career closet](https://www.csusb.edu/career-center/students/career-resources/career-clothing-resources)**: Professional clothes for interviews and career events. Up to three items per semester, including one accessory. Give your Student ID number or Coyote Card at the Career Center front desk (SMSU South 112; Palm Desert: Wednesdays). *For: Students.* Checked 2026-12-30 ✅ 🤖

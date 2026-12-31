@@ -7,8 +7,8 @@
 
 ## Help with classes · 1
 
-- **[Academic tutoring (CASE)](https://millsaps.edu/academics/student-success-services/)**: Subject-specific tutoring run through Millsaps Student Success Services, including the Writing Center. The free-of-charge line is a general statement about all services on the FAQ. Contact Student Success Services through the college website. *For: Millsaps students.* Checked 2026-12-31 ✅ 🤖
+- **[Academic tutoring (CASE)](https://millsaps.edu/academics/student-success-services/)**: Subject-specific tutoring run through Millsaps Student Success Services, including the Writing Center. Contact the Center for Academic Success and Excellence (CASE) or the Writing Center. *For: Millsaps students.* Checked 2026-12-31 ✅ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://millsaps.edu/campus-life/fitness-health/counseling/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://millsaps.edu/campus-life/fitness-health/counseling/)**: Free, confidential individual counseling. $25 fee if you miss an appointment without notifying the office. Call 601-974-1207 or drop by the Wesson Health Center to book. *For: Millsaps students.* Checked 2026-12-30 ✅ 🤖

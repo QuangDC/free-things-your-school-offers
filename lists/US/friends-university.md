@@ -13,4 +13,4 @@ Details for each one are under its field below.
 
 ## Papers, notes and storage · 1
 
-- **[Microsoft 365](https://www.friends.edu/technology/campus-email/)**: Microsoft Office apps such as Word, Excel and PowerPoint. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Microsoft 365](https://www.friends.edu/technology/campus-email/)**: Microsoft Office apps such as Word, Excel and PowerPoint. One free download per student. Sign in to your Friends email on the Outlook 365 page and install Office 365. *For: Students.* Checked 2026-12-30 ✅ 🤖

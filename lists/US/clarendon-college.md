@@ -17,8 +17,8 @@ Details for each one are under its field below.
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.clarendoncollege.edu/studentservices/successcenter.html)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.clarendoncollege.edu/studentservices/successcenter.html)**: Tutoring outside class to help with your courses. Closed Saturdays. Visit the Bulldog Success Center or contact coordinator Tammy Schmidt (806-874-4814). *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Printing · 1
 
-- **[Free printing](https://www.clarendoncollege.edu/academics/library-services/library-services-details.html)**: A number of free printed pages or free printing on campus. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Free printing](https://www.clarendoncollege.edu/academics/library-services/library-services-details.html)**: Free printing for coursework in the Success Center and library. For assignments only. Print from computers in the Bulldog Success Center or library. *For: Currently enrolled Clarendon College students.* Checked 2026-12-30 ✅ 🤖

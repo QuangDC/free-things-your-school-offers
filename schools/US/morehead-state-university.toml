@@ -5,16 +5,18 @@ website = "https://www.moreheadstate.edu/"
 [[offers]]
 name = "Bus, shuttle or transit rides"
 category = "transport"
-summary = "Rides on a campus shuttle or local public transport."
+summary = "Free daytime campus shuttle for students attending class."
 who = "Students."
+how = "Board at a route stop, starting at the US 60 overflow lot."
+limits = "Weekdays during the semester, 7 am-3:15 pm; no service 10:45-11:45 am."
 source = "https://www.moreheadstate.edu/about-msu/campus-map/transportation-services"
 checked = 2026-12-30
 found_by = "script"
 
 [[offers]]
-name = "Food pantry"
+name = "Eagle Essentials pantry"
 category = "food"
-summary = "Groceries from the school's food pantry."
+summary = "Free pantry with food, personal care items and school supplies."
 who = "Students."
 source = "https://www.moreheadstate.edu/student-life/wellness-safety/student-emergency-resources/"
 checked = 2026-12-30
@@ -25,7 +27,8 @@ name = "University Press of Kentucky backlist e-books"
 category = "library"
 summary = "Free online reading of older University Press of Kentucky book titles, offered through the Kentucky university consortium."
 who = "Students, faculty and staff at consortium universities, including Morehead State"
-limits = "Only backlist titles (older books) are covered."
+how = "Browse from a Morehead State network connection; no login needed."
+limits = "Backlist titles only; automatic access requires a university IP address."
 source = "https://www.moreheadstate.edu/academics/academic-affairs/instructional-design-online-learning/resources-software-research-tools"
 checked = 2026-12-31
 found_by = "script"

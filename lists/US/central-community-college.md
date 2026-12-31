@@ -7,4 +7,4 @@
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://cccneb.edu/success/wellbeing/counseling/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://cccneb.edu/success/wellbeing/counseling/)**: Talk with a counsellor through the school. Solution-focused sessions; no 24-hour access, so not for emergencies. Call central scheduling at 402-562-1244 or email Counseling Services. *For: All currently enrolled students.* Checked 2026-12-30 ✅ 🤖

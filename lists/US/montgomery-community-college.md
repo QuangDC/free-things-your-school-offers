@@ -13,8 +13,8 @@ Details for each one are under its field below.
 
 ## Papers, notes and storage · 1
 
-- **[Microsoft 365](https://www.montgomery.edu/technical-help/)**: Microsoft Office desktop apps that Montgomery Community College students can install on their own computers at no charge. Up to five devices per student. *For: MCC students with an MCC student email account.* Checked 2026-12-31 ✅ 🤖
+- **[Microsoft 365](https://www.montgomery.edu/technical-help/)**: Microsoft Office desktop apps that Montgomery Community College students can install on their own computers at no charge. Up to five devices per student. Sign in with your MCC student email to activate. *For: MCC students with an MCC student email account.* Checked 2026-12-31 ✅ 🤖
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.montgomery.edu/tutoring/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.montgomery.edu/tutoring/)**: Free online tutoring and writing feedback through ThinkingStorm. Open ThinkingStorm through Blackboard. *For: Montgomery Community College students.* Checked 2026-12-30 ✅ 🤖

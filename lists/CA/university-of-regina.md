@@ -25,7 +25,7 @@ Details for each one are under its field below.
 
 ## Health, counselling and gym · 1
 
-- **[Togetherall](https://www.uregina.ca/student-mental-health/togetherall.html)**: Anonymous online peer support for mental health. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Togetherall](https://www.uregina.ca/student-mental-health/togetherall.html)**: Anonymous online peer support for mental health. Register through the Togetherall page of the U of R. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Everything else · 1
 

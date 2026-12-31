@@ -7,18 +7,18 @@
 
 ## Software and subscriptions · 6
 
-[Adobe Creative Cloud](https://its.cmc.edu/solutions/platforms/adobe-cc.html), [Canva](https://its.cmc.edu/solutions/platforms/canva.html), [Google Gemini](https://its.cmc.edu/solutions/ai/gemini.html), [LinkedIn Learning](https://its.cmc.edu/solutions/platforms/linkedin-learning.html), [Microsoft 365](https://its.cmc.edu/guides/install-office.html), [TimelyCare](https://www.cmc.edu/student-life/health-and-wellbeing/mental-health)
+[Adobe Creative Cloud (lab computers)](https://its.cmc.edu/solutions/platforms/adobe-cc.html), [Canva](https://its.cmc.edu/solutions/platforms/canva.html), [Google Gemini](https://its.cmc.edu/solutions/ai/gemini.html), [LinkedIn Learning](https://its.cmc.edu/solutions/platforms/linkedin-learning.html), [Microsoft 365](https://its.cmc.edu/guides/install-office.html), [TimelyCare](https://www.cmc.edu/student-life/health-and-wellbeing/mental-health)
 
 Details for each one are under its field below.
 
 ## Design, art, film and media · 2
 
-- **[Adobe Creative Cloud](https://its.cmc.edu/solutions/platforms/adobe-cc.html)**: Adobe apps for design, photo and video. *For: Students.* Checked 2026-12-30 ✅ 🤖
-- **[Canva](https://its.cmc.edu/solutions/platforms/canva.html)**: Easy online design tool. *For: Students.* Also for: Business, economics and marketing. Checked 2026-12-30 ✅ 🤖
+- **[Adobe Creative Cloud (lab computers)](https://its.cmc.edu/solutions/platforms/adobe-cc.html)**: Adobe Creative Cloud on three shared workstations in the Poppa Lab; there is no personal student license. Lab only (workstations 7-9); no personal student license. Use Poppa Lab workstations 7, 8 or 9. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Canva](https://its.cmc.edu/solutions/platforms/canva.html)**: Easy online design tool. Sign in at canva.com with your CMC email through single sign-on; do not create a personal account. *For: Students.* Also for: Business, economics and marketing. Checked 2026-12-30 ✅ 🤖
 
 ## Business, economics and marketing · 1
 
-- **[LinkedIn Learning](https://its.cmc.edu/solutions/platforms/linkedin-learning.html)**: Online video courses on business, software and creative skills. *For: Students and staff.* Also for: Help with classes, Finding a job. Checked 2026-12-30 ✅ 🤖
+- **[LinkedIn Learning](https://its.cmc.edu/solutions/platforms/linkedin-learning.html)**: Online video courses on business, software and creative skills. Go to linkedin.com/learning-login and sign in with your CMC email and password. *For: Students and staff.* Also for: Help with classes, Finding a job. Checked 2026-12-30 ✅ 🤖
 
 ## Papers, notes and storage · 1
 
@@ -26,16 +26,16 @@ Details for each one are under its field below.
 
 ## AI tools · 1
 
-- **[Google Gemini](https://its.cmc.edu/solutions/ai/gemini.html)**: Google's AI assistant through your school account. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Google Gemini](https://its.cmc.edu/solutions/ai/gemini.html)**: Google's AI assistant through your school account. Sign in at gemini.google.com with your @students.claremontmckenna.edu account, not a personal Gmail. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Printing · 1
 
-- **[Free printing](https://its.cmc.edu/services/printing.html)**: A number of free printed pages or free printing on campus. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
+- **[Free printing](https://its.cmc.edu/services/printing.html)**: A number of free printed pages or free printing on campus. Print from lab or residence hall printers, or from your laptop with Mobility Print. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://www.cmc.edu/human-resources/foothill-transit-class-pass)**: Rides on a campus shuttle or local public transport. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
+- **[Bus, shuttle or transit rides](https://www.cmc.edu/human-resources/foothill-transit-class-pass)**: Free rides on Foothill Transit local and Silver Streak buses with the Class Pass. Foothill Transit local and Silver Streak buses only. Bring your student ID to TCCS Connection (Honnold/Mudd Library) to get a Class Pass. *For: CMC students enrolled in at least one unit; faculty and staff.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[TimelyCare](https://www.cmc.edu/student-life/health-and-wellbeing/mental-health)**: Online counselling and health support. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[TimelyCare](https://www.cmc.edu/student-life/health-and-wellbeing/mental-health)**: Online counselling and health support. Register for TimelyCare with your short @cmc.edu address. *For: CMC students.* Checked 2026-12-30 ✅ 🤖

@@ -14,7 +14,7 @@ Details for each one are under its field below.
 ## Design, art, film and media · 2
 
 - **[Adobe Creative Cloud](https://www.gold.ac.uk/it/apps/)**: Adobe apps for design, photo and video. *For: Students and staff.* Checked 2026-12-30 ❔ 🤖
-- **[Camera and equipment loans](https://www.gold.ac.uk/it/equipment-loans/)**: Borrow equipment such as cameras, projectors or calculators. *For: Students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ✅ 🤖
+- **[Camera and equipment loans](https://www.gold.ac.uk/it/equipment-loans/)**: Borrow equipment such as cameras, projectors or calculators. Academic or research work only; 4-day loans; book in advance and show your student ID. *For: Students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ✅ 🤖
 
 ## Engineering and architecture · 1
 
@@ -31,8 +31,8 @@ Details for each one are under its field below.
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://www.gold.ac.uk/library/using/)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://www.gold.ac.uk/library/using/)**: The Goldsmiths library lets you borrow laptops for short periods on campus. Short loans for use on campus only. *For: Students.* Checked 2026-12-30 ❔ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.gold.ac.uk/students/wellbeing/counselling/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.gold.ac.uk/students/wellbeing/counselling/)**: Talk with a counsellor through the school. Short-term counselling only; not an emergency service. *For: Students.* Checked 2026-12-30 ✅ 🤖

@@ -7,16 +7,8 @@ name = "Counselling"
 category = "health"
 summary = "Talk with a counsellor through the school."
 who = "Students."
+how = "Book an appointment online, or call the 24/7 line 855-364-7981."
 source = "https://calarts.edu/life-calarts/student-services/health-and-well-being/counseling"
-checked = 2026-12-30
-found_by = "script"
-
-[[offers]]
-name = "Laptops for students"
-category = "hardware"
-summary = "Laptops provided by the school."
-who = "Students."
-source = "https://library.calarts.edu/services/ill"
 checked = 2026-12-30
 found_by = "script"
 

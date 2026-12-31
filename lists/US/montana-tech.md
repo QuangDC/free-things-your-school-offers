@@ -7,4 +7,4 @@
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.mtech.edu/student-life/services/index.html)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.mtech.edu/student-life/services/index.html)**: Free counseling services. Use the Counseling link on the Student Services page. *For: Students.* Checked 2026-12-30 ✅ 🤖

@@ -13,8 +13,8 @@ Details for each one are under its field below.
 
 ## Papers, notes and storage · 1
 
-- **[Microsoft 365](https://loras.edu/technology/)**: Microsoft Office apps such as Word, Excel and PowerPoint. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Microsoft 365](https://loras.edu/technology/)**: Microsoft Office apps such as Word, Excel and PowerPoint. Up to five devices. *For: Current Loras students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://loras.edu/campus-services/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://loras.edu/campus-services/)**: Talk with a counsellor through the school. Referrals to outside services may cost money. Email counseling.center@loras.edu or call the Counseling Center. *For: Students.* Checked 2026-12-30 ✅ 🤖

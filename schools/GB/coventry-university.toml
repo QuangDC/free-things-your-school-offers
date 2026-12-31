@@ -13,10 +13,11 @@ source = "https://www.coventry.ac.uk/study-at-coventry/student-support/academic-
 checked = 2026-12-30
 
 [[offers]]
-name = "Laptops for students"
+name = "Free laptop loans (CU London)"
 category = "hardware"
-summary = "Laptops provided by the school."
+summary = "CU London students can borrow laptops from the library free of charge."
 who = "Students."
+limits = "Loans only; CU London campuses (Dagenham, Greenwich) only."
 source = "https://www.coventry.ac.uk/cul/life-at-cul/student-support/"
 checked = 2026-12-30
 found_by = "script"

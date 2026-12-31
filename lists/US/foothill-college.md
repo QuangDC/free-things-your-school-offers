@@ -11,23 +11,23 @@
 
 Details for each one are under its field below.
 
-## Design, art, film and media · 1
+## Science, maths and data · 1
 
-- **[Camera and equipment loans](https://www.foothill.edu/eops/laptop-loan.html)**: Borrow equipment such as cameras, projectors or calculators. *For: Students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
+- **[Laptop and calculator loans (EOPS/CARE)](https://www.foothill.edu/eops/laptop-loan.html)**: Borrow a laptop or calculator for the academic quarter. EOPS/CARE only, while enrolled that quarter; first come, first served. Submit the EOPS Laptop Loaner Request Form; contact the program coordinator for calculators. *For: Students in the EOPS or CARE programs.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
 
 ## Papers, notes and storage · 1
 
-- **[Microsoft 365](https://www.foothill.edu/online-learning/students/office365-for-students.html)**: Microsoft Office apps such as Word, Excel and PowerPoint. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Microsoft 365](https://www.foothill.edu/online-learning/students/office365-for-students.html)**: Microsoft Office apps such as Word, Excel and PowerPoint. Only while enrolled; expires after week 2 of the next quarter if you do not register. Log in to MyPortal, open the Collaboration Tools card and choose Microsoft 365. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.foothill.edu/current-students/index.html)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.foothill.edu/current-students/index.html)**: Tutoring outside class to help with your courses. Tutoring Center (building 3600): drop in or book, online or in person. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 2
 
 - **[Mental health care through Uwill](https://www.foothill.edu/mental-health-wellness/index.html)**: Virtual one-on-one mental health support available 24/7 through the Uwill service. *For: Foothill students.* Checked 2026-12-31 ✅ 🤖
-- **[Period products](https://www.foothill.edu/owls-nest/index.html)**: Pads and tampons on campus. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Period products](https://www.foothill.edu/owls-nest/index.html)**: Pads and tampons on campus. Stop by the Owls Nest, Room 2152. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Legal, tax and money help · 1
 
-- **[Legal help](https://www.foothill.edu/dreamers/legal-services.html)**: Basic legal advice or help. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Free immigration legal services](https://www.foothill.edu/dreamers/legal-services.html)**: Free immigration legal help with attorneys; DACA renewal and citizenship application fees can be covered. Book an appointment through Find Your Ally. *For: Foothill students (also faculty and staff).* Checked 2026-12-30 ✅ 🤖

@@ -31,7 +31,7 @@ Details for each one are under its field below.
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://www.sydney.edu.au/students/fees/materials-equipment.html)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Free Camden campus shuttle](https://www.sydney.edu.au/students/fees/materials-equipment.html)**: Free shuttle between Campbelltown Station, Camden CBD and the Camden Campus. Camden route only; subject to the current timetable; other transport costs are yours. Ride the shuttle on the current timetable. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 

@@ -13,11 +13,11 @@ Details for each one are under its field below.
 
 ## Help with classes · 1
 
-- **[Tutoring](https://ggu.edu/students/tutoring-resources/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://ggu.edu/students/tutoring-resources/)**: Tutoring outside class to help with your courses. Free math and writing tutoring; writing lab replies in 24-48 hours. Join math or writing tutoring on Zoom, or submit writing to the Online Writing Lab. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[TimelyCare](https://ggu.edu/student-services/)**: Online counselling and health support. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[TimelyCare](https://ggu.edu/student-services/)**: Online counselling and health support. Open TimelyCare from the myGGU student portal or the mobile app. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Finding a job · 1
 

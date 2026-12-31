@@ -7,6 +7,7 @@ name = "Microsoft 365"
 category = "software"
 summary = "Microsoft Office apps such as Word, Excel and PowerPoint."
 who = "Students and staff."
+how = "Log in to the Microsoft 365 portal with your MacID@mcmaster.ca account."
 source = "https://office365.mcmaster.ca/"
 checked = 2026-12-30
 found_by = "script"

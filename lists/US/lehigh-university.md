@@ -7,4 +7,4 @@
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://its.lehigh.edu/borrow-equipment)**: Laptops provided by the school. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
+- **[Laptops for students](https://its.lehigh.edu/borrow-equipment)**: Laptops provided by the school. Up to one week; borrowers pay for loss, theft or accidental damage. Go to the Fairchild-Martindale Library Help Desk; call 610-758-4992 first. *For: Lehigh students, faculty and staff.* Checked 2026-12-30 ✅ 🤖

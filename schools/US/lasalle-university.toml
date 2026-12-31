@@ -3,10 +3,12 @@ country = "US"
 website = "https://www.lasalle.edu/"
 
 [[offers]]
-name = "Tutoring"
+name = "Writing tutoring"
 category = "learning"
-summary = "Tutoring outside class to help with your courses."
-who = "Students."
+summary = "Free one-to-one writing tutoring."
+who = "La Salle undergraduate and graduate students."
+how = "Book in Starfish through the mylasalle portal; drop-in if a tutor is free."
+limits = "Sessions typically run 30 or 50 minutes."
 source = "https://www.lasalle.edu/center-for-academic-achievement/services-for-students/writing-tutoring/"
 checked = 2026-12-30
 found_by = "script"

@@ -7,12 +7,12 @@
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://library.augsburg.edu/equipment)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://library.augsburg.edu/equipment)**: Laptops provided by the school. Semester loan for current students; you pay overdue fines and are responsible for damage. Fill out the library's laptop request form. *For: Students.* Checked 2026-12-30 ❔ 🤖
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://www.augsburg.edu/campuslife/commuter-students/)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Bus, shuttle or transit rides](https://www.augsburg.edu/campuslife/commuter-students/)**: Free pass for unlimited rides on buses, light rail and Northstar. August 15 to June 1; adult and graduate students buy subsidized passes instead. *For: Augsburg Day students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.augsburg.edu/cwc/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.augsburg.edu/cwc/)**: Talk with a counsellor through the school. Short-term counseling. Call 612-330-1707, email cwc@augsburg.edu or stop by Anderson Residence Hall. *For: Students.* Checked 2026-12-30 ✅ 🤖

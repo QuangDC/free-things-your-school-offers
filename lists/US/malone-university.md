@@ -7,4 +7,4 @@
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.malone.edu/student-life/commuter-students/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.malone.edu/student-life/commuter-students/)**: Talk with a counsellor through the school. Short-term counselling only; needs enrollment in at least eight semester hours. Counseling Center, third level of the Barn; 330-471-8439. *For: Students enrolled in eight or more semester hours.* Checked 2026-12-30 ✅ 🤖

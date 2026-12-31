@@ -7,6 +7,7 @@ name = "Tutoring"
 category = "learning"
 summary = "Tutoring outside class to help with your courses."
 who = "Students."
+how = "Open Bartleby or Brainfuse from your course menu (24/7 online)"
 source = "https://www.wccs.edu/library/digital-library"
 checked = 2026-12-30
 found_by = "script"

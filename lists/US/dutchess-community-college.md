@@ -7,8 +7,8 @@
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.sunydutchess.edu/around-campus/student-services/index.html)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.sunydutchess.edu/around-campus/student-services/index.html)**: Free tutoring with peer and professional tutors in a variety of subjects. Go to The Learning Commons. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.sunydutchess.edu/around-campus/student-services/health-wellbeing/counseling/index.html)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.sunydutchess.edu/around-campus/student-services/health-wellbeing/counseling/index.html)**: Free short-term individual and group counseling. Short-term counseling. Call (845) 431-8040 or email counselingcenter@sunydutchess.edu; Room 303. *For: DCC students.* Checked 2026-12-30 ✅ 🤖

@@ -7,15 +7,17 @@ name = "Tutoring"
 category = "learning"
 summary = "Tutoring outside class to help with your courses."
 who = "Students."
+how = "Book through the online scheduling system of the Student Success Center."
 source = "https://www.lemoyne.edu/student-advising-support/academic-support/student-success-center/"
 checked = 2026-12-30
 found_by = "script"
 
 [[offers]]
-name = "Camera and equipment loans"
+name = "iPad, calculator and tech loans"
 category = "hardware"
-summary = "Borrow equipment such as cameras, projectors or calculators."
+summary = "Borrow iPads, graphing or financial calculators, chargers, adapters and headphones."
 who = "Students."
+how = "Ask at the Library Services Desk, first floor."
 source = "https://resources.library.lemoyne.edu/library-services"
 checked = 2026-12-30
 found_by = "script"

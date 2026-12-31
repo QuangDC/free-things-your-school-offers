@@ -17,4 +17,4 @@ Details for each one are under its field below.
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.mcad.edu/student-life/health-and-wellness)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.mcad.edu/student-life/health-and-wellness)**: Free individual and group counseling and crisis support. Monday-Friday during fall and spring semesters. Make an appointment with Student Counseling and Wellness. *For: Undergraduate and MFA graduate students.* Checked 2026-12-30 ✅ 🤖

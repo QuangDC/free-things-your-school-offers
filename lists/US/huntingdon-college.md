@@ -21,9 +21,9 @@ Details for each one are under its field below.
 
 ## Health, counselling and gym · 2
 
-- **[Counselling](https://www.huntingdon.edu/campus-life/health-wellness/counseling-services/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
-- **[TimelyCare](https://www.huntingdon.edu/campus-life/health-wellness/counseling-services/)**: Online counselling and health support. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.huntingdon.edu/campus-life/health-wellness/counseling-services/)**: Talk with a counsellor through the school. Email healthandwellness@hawks.huntingdon.edu to request an appointment. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[TimelyCare](https://www.huntingdon.edu/campus-life/health-wellness/counseling-services/)**: Online counselling and health support. Go to timelycare.com/huntingdon or the app and register with your school email. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Finding a job · 1
 
-- **[Career closet](https://www.huntingdon.edu/ccv-expands-career-closet/)**: Professional clothes for interviews and career events. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Career closet](https://www.huntingdon.edu/ccv-expands-career-closet/)**: Professional clothes for interviews and career events. By appointment. Email ccv@hawks.huntingdon.edu to book a visit. *For: Students.* Checked 2026-12-30 ✅ 🤖

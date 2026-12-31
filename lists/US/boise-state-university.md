@@ -13,7 +13,7 @@ Details for each one are under its field below.
 
 ## Design, art, film and media · 1
 
-- **[Camera and equipment loans](https://www.boisestate.edu/library/using-the-library/computers/)**: Borrow equipment such as cameras, projectors or calculators. *For: Students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
+- **[Camera and equipment loans](https://www.boisestate.edu/library/using-the-library/computers/)**: Borrow cameras, tripods, calculators and other equipment from the library. Cameras and tripods for 3 days; loan periods differ by item. Check out at Albertsons Library. *For: Students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
 
 ## Writing, languages, journalism and humanities · 1
 
@@ -25,11 +25,11 @@ Details for each one are under its field below.
 
 ## AI tools · 1
 
-- **[Boisestate.ai AI platform](https://talk.confluence.boisestate.edu/wiki/spaces/LTS/pages/2821980180/boisestate.ai+FAQs)**: Boise State's own AI platform for students, offered with a Boise State login. Access needs enrolment and active course work. It stops when you are no longer enrolled or employed. Sign in at boisestate.ai with your Boise State login. *For: Boise State students, staff and faculty who are currently enrolled or employed.* Checked 2026-12-31 ✅ 🤖
+- **[Boisestate.ai AI platform](https://talk.confluence.boisestate.edu/wiki/spaces/LTS/pages/2821980180/boisestate.ai+FAQs)**: Boise State's own AI platform for students, offered with a Boise State login. Monthly usage quota of $20 per student; access ends when you are no longer enrolled or working. Sign in at boisestate.ai with your Boise State login. *For: Boise State students, staff and faculty who are currently enrolled or employed.* Checked 2026-12-31 ✅ 🤖
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://www.boisestate.edu/library/using-the-library/computers/)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://www.boisestate.edu/library/using-the-library/computers/)**: Laptops provided by the school. Day loan, due half an hour before the library closes; first come, first served. Check one out at Albertsons Library. *For: Currently enrolled students.* Checked 2026-12-30 ❔ 🤖
 
 ## Getting around · 1
 

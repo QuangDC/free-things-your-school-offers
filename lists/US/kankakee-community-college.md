@@ -7,4 +7,4 @@
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.kcc.edu/library/tutoring/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.kcc.edu/library/tutoring/)**: Tutoring outside class to help with your courses. Most core courses; not guaranteed for every subject. Walk in to the Student Success Center (Miner Library upper level); no appointment needed. *For: KCC students.* Checked 2026-12-30 ✅ 🤖

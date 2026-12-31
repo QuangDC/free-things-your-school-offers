@@ -21,7 +21,7 @@ Details for each one are under its field below.
 
 ## Papers, notes and storage · 1
 
-- **[Microsoft 365](https://helpdesk.commonwealthu.edu/TDClient/66/Portal/KB/Article/3452/Personal-Computer-Software-Purchasing-Info)**: Office apps such as Word and Excel, which the school help desk says students can install at home. Personal use on up to five devices. *For: Students (the page says students, not staff).* Checked 2026-12-31 ✅ 🤖
+- **[Microsoft 365](https://helpdesk.commonwealthu.edu/TDClient/66/Portal/KB/Article/3452/Personal-Computer-Software-Purchasing-Info)**: Office apps such as Word and Excel, which the school help desk says students can install at home. Personal use on up to five devices. Download it from the software section of Office 365 settings in your student webmail. *For: Students; faculty and staff too.* Checked 2026-12-31 ✅ 🤖
 
 ## Health, counselling and gym · 1
 

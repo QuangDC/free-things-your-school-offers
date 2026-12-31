@@ -5,8 +5,10 @@ website = "https://www.byu.edu/"
 [[offers]]
 name = "Bus, shuttle or transit rides"
 category = "transport"
-summary = "Rides on a campus shuttle or local public transport."
+summary = "Free Ryde shuttle to off-campus housing and free UTA buses and rail."
 who = "Students and staff."
+how = "Ride the Ryde; use your BYU ID card as your UTA pass."
+limits = "The Ryde runs only in fall and winter semesters."
 source = "https://sustainability.byu.edu/transportation"
 checked = 2026-12-30
 found_by = "script"

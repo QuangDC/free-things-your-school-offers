@@ -29,4 +29,4 @@ Details for each one are under its field below.
 
 ## Legal, tax and money help · 1
 
-- **[Legal help](https://www.brooklyn.edu/dosa/isso/free-legal-assistance/)**: Basic legal advice or help. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Immigration legal help](https://www.brooklyn.edu/dosa/isso/free-legal-assistance/)**: Free immigration legal consultations with an attorney through the Immigrant Student Success Office. Immigration matters only. Call 646.664.9400 (leave a message) or request a callback. *For: Students.* Checked 2026-12-30 ✅ 🤖

@@ -13,12 +13,12 @@ Details for each one are under its field below.
 
 ## Writing, languages, journalism and humanities · 1
 
-- **[New York Times](https://libguides.eckerd.edu/az/databases)**: Digital access to the New York Times. *For: Students and staff.* Checked 2026-12-30 ❔ 🤖
+- **[New York Times](https://libguides.eckerd.edu/az/databases)**: Digital access to the New York Times. First-time registration must be done on campus. Register once from on campus using the library's New York Times link. *For: Eckerd students, faculty and staff.* Checked 2026-12-30 ❔ 🤖
 
 ## Papers, notes and storage · 1
 
-- **[Microsoft 365](https://its.eckerd.edu/for-students)**: Microsoft Office 365 suite (Word, Excel, PowerPoint and similar) provided to students by the college IT department. Log in to Office 365 with your full @eckerd.edu email address and password. *For: Eckerd College students.* Checked 2026-12-31 ✅ 🤖
+- **[Microsoft 365](https://its.eckerd.edu/for-students)**: Microsoft Office 365 suite (Word, Excel, PowerPoint and similar) provided to students by the college IT department. Ends when you graduate or your attendance status changes. Log in to Office 365 with your full @eckerd.edu email address and password. *For: Eckerd College students.* Checked 2026-12-31 ✅ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.eckerd.edu/counseling/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.eckerd.edu/counseling/)**: Free short-term individual, couples and group counseling. Short-term; most students have six or fewer individual sessions. Fill out the Appointment Request Form. *For: Students enrolled in credit courses.* Checked 2026-12-30 ✅ 🤖

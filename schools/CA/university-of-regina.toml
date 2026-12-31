@@ -25,6 +25,7 @@ name = "Togetherall"
 category = "health"
 summary = "Anonymous online peer support for mental health."
 who = "Students."
+how = "Register through the Togetherall page of the U of R."
 source = "https://www.uregina.ca/student-mental-health/togetherall.html"
 checked = 2026-12-30
 found_by = "script"

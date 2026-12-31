@@ -7,7 +7,7 @@
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://drc.fiu.edu/student-resources/student-laptop-loaner-program/index.html)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://drc.fiu.edu/student-resources/student-laptop-loaner-program/index.html)**: Semester laptop loan as a disability accommodation. One semester; limited, first come; you pay if lost or damaged. Meet a DRC access consultant for a rental card, then pick up at the FIU library. *For: Students registered with the DRC who need a laptop as an accommodation.* Checked 2026-12-30 ❔ 🤖
 
 ## Food · 1
 
@@ -15,4 +15,4 @@
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.fiu.edu/student-life/index.html)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.fiu.edu/student-life/index.html)**: Talk with a counsellor through the school. Some campus health center services are low-cost rather than free. *For: Students.* Checked 2026-12-30 ✅ 🤖

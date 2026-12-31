@@ -7,8 +7,8 @@
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.mcdowelltech.edu/tutoring)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.mcdowelltech.edu/tutoring)**: Free tutoring at the Academic Resource Center, plus free 24/7 online tutoring through Brainfuse. Drop in at set times (no appointment), or open the Brainfuse link in OpenLMS. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Food · 1
 
-- **[Food pantry](https://www.mcdowelltech.edu/kim-ledbetter-food-pantry)**: Groceries from the school's food pantry. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Food pantry](https://www.mcdowelltech.edu/kim-ledbetter-food-pantry)**: Groceries from the school's food pantry. Call 828-652-0622, visit Student Services (Building 11) or use the online form; food boxes are by Buildings 4/19 and 17. *For: Students.* Checked 2026-12-30 ✅ 🤖

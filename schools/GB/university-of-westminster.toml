@@ -7,6 +7,8 @@ name = "Laptops for students"
 category = "hardware"
 summary = "Laptops provided by the school."
 who = "Students."
+how = "Short loans at Lapsafe units with your University card; year loans requested by your academic personal tutor"
+limits = "24-hour loans, one at a time; year loans only for those without a device who cannot use short loans"
 source = "https://www.westminster.ac.uk/current-students/studies/online-learning/borrow-a-laptop"
 checked = 2026-12-30
 found_by = "script"
@@ -33,7 +35,9 @@ found_by = "script"
 name = "Legal help"
 category = "other"
 summary = "Basic legal advice or help."
-who = "Students."
+who = "Members of the public, including students"
+how = "Phone 0203 506 9626 or use the clinic's contact form"
+limits = "Housing, family, employment, personal injury, contested probate and immigration; closed for Christmas until 4 January 2027"
 source = "https://www.westminster.ac.uk/about-us/visit-us/legal-advice-clinic"
 checked = 2026-12-30
 found_by = "script"
@@ -43,19 +47,9 @@ name = "LinkedIn Learning"
 category = "learning"
 summary = "Online video courses on business, software and creative skills."
 who = "Students and staff."
+limits = "Students on UK-based programmes only; not associate colleges or overseas partners"
 source = "https://www.westminster.ac.uk/current-students/studies/study-skills-and-training/digital-skills/linkedin-learning"
 checked = 2026-12-30
-found_by = "script"
-
-[[offers]]
-name = "Grammarly Premium"
-category = "software"
-summary = "Premium writing and grammar checker that students can use with their Westminster email sign-up."
-who = "University of Westminster students"
-how = "Sign up with your Westminster email address."
-limits = "Students with a personal Grammarly account can sync it and keep Premium."
-source = "https://www.westminster.ac.uk/current-students/news/hitting-snooze-on-revision-download-grammarly-premium-for-free"
-checked = 2026-12-31
 found_by = "script"
 
 [[offers]]

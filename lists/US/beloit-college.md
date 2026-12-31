@@ -7,8 +7,8 @@
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.beloit.edu/offices/leads/tutoring/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.beloit.edu/offices/leads/tutoring/)**: Tutoring outside class to help with your courses. Come to PASS drop-in tutoring, or request a session through My Beloit. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Food · 1
 
-- **[Food pantry](https://www.beloit.edu/offices/residential-life/campus-life-community/the-pantry/)**: Groceries from the school's food pantry. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Food pantry](https://www.beloit.edu/offices/residential-life/campus-life-community/the-pantry/)**: Groceries from the school's food pantry. Visit the Residential Life office in Porter Hall in business hours and ask for The Pantry. *For: Students.* Checked 2026-12-30 ✅ 🤖

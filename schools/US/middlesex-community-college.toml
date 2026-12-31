@@ -3,10 +3,12 @@ country = "US"
 website = "https://www.middlesex.edu/"
 
 [[offers]]
-name = "Bus, shuttle or transit rides"
+name = "Lowell-Bedford campus shuttle"
 category = "transport"
-summary = "Rides on a campus shuttle or local public transport."
+summary = "Shuttle between the Lowell and Bedford campuses."
 who = "Students."
+how = "Board at Cowan Center (Lowell) or Campus Center (Bedford)."
+limits = "No weekends, holidays or days without day classes."
 source = "https://www.middlesex.edu/campus/transportation.html"
 checked = 2026-12-30
 found_by = "script"

@@ -18,5 +18,5 @@ Details for each one are under its field below.
 ## Papers, notes and storage · 3
 
 - **[Microsoft 365](https://www.thm.de/its/it-lizenzmanagement/softwareangebot/microsoft-365.html)**: Office apps such as Word and Excel, installable on private devices. Study or work use only; ends when you leave THM. Log in with your THM user ID, see the THM instructions. *For: Members of THM, students included.* Checked 2026-12-31 ❔ 🤖
-- **[next.Hessenbox](https://www.thm.de/its/it-lizenzmanagement/softwareangebot/microsoft-365/faq-zu-ms-365.html)**: University file storage service for study and work data. Only for study or work use. *For: Members of THM, students included.* Checked 2026-12-31 ❔ 🤖
+- **[next.Hessenbox](https://www.thm.de/its/it-lizenzmanagement/softwareangebot/microsoft-365/faq-zu-ms-365.html)**: University file storage service for study and work data. 50 GB of storage per person; for study or work use only. *For: Members of THM, students included.* Checked 2026-12-31 ❔ 🤖
 - **[OneDrive](https://www.thm.de/its/it-lizenzmanagement/softwareangebot/microsoft-365/faq-zu-ms-365.html)**: Personal cloud storage for study and work files. Small fixed quota per person; only for study or work use. Use your THM Microsoft 365 account. *For: Members of THM, students included.* Checked 2026-12-31 ❔ 🤖

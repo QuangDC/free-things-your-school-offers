@@ -13,8 +13,8 @@ Details for each one are under its field below.
 
 ## Papers, notes and storage · 1
 
-- **[Microsoft 365](https://www.jalc.edu/it/onedrive-office-365/)**: Microsoft Office apps such as Word, Excel and PowerPoint. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Microsoft 365](https://www.jalc.edu/it/onedrive-office-365/)**: Microsoft Office apps such as Word, Excel and PowerPoint. Up to 5 computers. Use the Install Office button from your Volmail account. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.jalc.edu/student-success-center/free-virtual-counseling/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.jalc.edu/student-success-center/free-virtual-counseling/)**: Talk with a counsellor through the school. Download the TimelyCare app and log in with your student email. *For: Students.* Checked 2026-12-30 ✅ 🤖

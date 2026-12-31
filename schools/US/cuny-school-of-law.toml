@@ -5,8 +5,9 @@ website = "https://www.law.cuny.edu/"
 [[offers]]
 name = "Microsoft 365"
 category = "software"
-summary = "Microsoft Office apps such as Word, Excel and PowerPoint."
+summary = "Online Office 365: email, web versions of Word, Excel, PowerPoint and OneNote, and 25 GB storage."
 who = "Students."
+limits = "Online versions of select apps; no desktop install stated for students."
 source = "https://www.law.cuny.edu/it/tools-services-support/"
 checked = 2026-12-30
 found_by = "script"

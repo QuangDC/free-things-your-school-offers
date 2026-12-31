@@ -17,7 +17,7 @@ Details for each one are under its field below.
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.mvcc.edu/student-success/tutor.php)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.mvcc.edu/student-success/tutor.php)**: Free tutoring for almost every credit class. Missing three appointments without cancelling blocks future bookings. Book online with your M number, call 315-792-5517, or visit a Learning Commons. *For: MVCC students.* Checked 2026-12-30 ✅ 🤖
 
 ## Food · 1
 

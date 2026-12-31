@@ -17,7 +17,7 @@ Details for each one are under its field below.
 
 ## Food · 1
 
-- **[The Pantry and student breakfast](https://www.dcu.ie/studentsupport/z-finance)**: Six non-perishable food or hygiene items a week, plus a separate breakfast service. One Pantry visit a week, six items each time. Visit the Pantry on the Glasnevin or St Patrick's campus; see the student life page for times. *For: DCU students struggling with the cost of living.* Checked 2026-12-30 ✅
+- **[The Pantry and student breakfast](https://www.dcu.ie/studentsupport/z-finance)**: Six non-perishable food or hygiene items a week, plus a separate breakfast service. One Pantry visit a week, six items each time. See the Student Life page for the Pantry; breakfasts run on the Glasnevin and St Patrick's campuses. *For: DCU students struggling with the cost of living.* Checked 2026-12-30 ✅
 
 ## Health, counselling and gym · 2
 

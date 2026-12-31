@@ -11,4 +11,4 @@
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.baker.edu/student-success-engagement/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.baker.edu/student-success-engagement/)**: Talk with a counsellor through the school. Unlimited, on demand. Use the Uwill service. *For: Registered Baker College students.* Checked 2026-12-30 ✅ 🤖

@@ -17,7 +17,7 @@ Details for each one are under its field below.
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://my.alfred.edu/information-technology-services/helpdesk/equipment-lending-student.cfm)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://my.alfred.edu/information-technology-services/helpdesk/equipment-lending-student.cfm)**: Laptops provided by the school. One-week loans; late fees, and charges for damage or loss. Show your AU ID at the ITS Helpdesk, Herrick Library lower level. *For: Students.* Checked 2026-12-30 ❔ 🤖
 
 ## Printing · 1
 

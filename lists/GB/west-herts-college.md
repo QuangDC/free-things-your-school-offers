@@ -7,4 +7,4 @@
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.westherts.ac.uk/student-life/student-support/additional-learning-support)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.westherts.ac.uk/student-life/student-support/additional-learning-support)**: Student Support can signpost or refer you to free counselling. Ask a Student Support Advisor. *For: Students.* Checked 2026-12-30 ✅ 🤖

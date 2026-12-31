@@ -15,4 +15,4 @@
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.broward.edu/students/mental-emotional-wellness/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.broward.edu/students/mental-emotional-wellness/)**: Talk with a counsellor through the school. Call 1-833-398-0805 for a virtual or phone appointment (24/7). *For: Students.* Checked 2026-12-30 ✅ 🤖

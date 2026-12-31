@@ -7,8 +7,8 @@
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.cisco.edu/student-life/academic-support/success-links)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.cisco.edu/student-life/academic-support/success-links)**: Free online tutoring with live tutors through Upswing. Use Upswing Tutoring, on demand or by appointment. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.cisco.edu/student-life/academic-support)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.cisco.edu/student-life/academic-support)**: Talk with a counsellor through the school. Short-term, limited counseling; some students are referred to community resources. Contact a counselor at the Cisco Campus or Abilene Educational Center by phone or email. *For: Cisco College students.* Checked 2026-12-30 ✅ 🤖

@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # University of Stirling
 
-**5 offers** · [School website](https://www.stir.ac.uk) · [All schools in United Kingdom](../GB.md) · [Edit this school](../../schools/GB/university-of-stirling.toml)
+**4 offers** · [School website](https://www.stir.ac.uk) · [All schools in United Kingdom](../GB.md) · [Edit this school](../../schools/GB/university-of-stirling.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -23,10 +23,6 @@ Details for each one are under its field below.
 
 - **[Laptop loans from 4 hours to 4 weeks](https://www.stir.ac.uk/about/professional-services/information-services-and-library/current-students-and-staff/it-support-and-resources/borrowing-laptops/)**: Borrow a laptop for 4 hours, 8 hours or 4 weeks, or longer if you cannot afford your own. No renewals, and late returns are fined; the long-term pool is limited. Use your student card at the library or Pathfoot cabinets; request long-term loans by online form. *For: All students; long-term loans are for those without a suitable device.* Checked 2026-12-30 ✅
 
-## Getting around · 1
-
-- **[Bus, shuttle or transit rides](https://www.stir.ac.uk/student-life/explore-scotland/)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
-
 ## Health, counselling and gym · 1
 
-- **[Period products](https://www.stir.ac.uk/student-life/support-wellbeing/student-support-services/period-products/)**: Pads and tampons on campus. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Period products](https://www.stir.ac.uk/student-life/support-wellbeing/student-support-services/period-products/)**: Pads and tampons on campus. Free posting only if you live over four miles from campus within the UK. Pick up around campus or order online from the Students' Union shop. *For: Students.* Checked 2026-12-30 ✅ 🤖

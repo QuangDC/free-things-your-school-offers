@@ -7,6 +7,7 @@ name = "Microsoft 365"
 category = "software"
 summary = "Microsoft Office apps such as Word, Excel and PowerPoint."
 who = "Students."
+limits = "Up to five devices."
 source = "https://www.ccd.edu/docs/office-365-frequently-asked-questions"
 checked = 2026-12-30
 found_by = "script"

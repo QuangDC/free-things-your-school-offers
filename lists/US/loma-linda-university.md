@@ -7,4 +7,4 @@
 
 ## Printing · 1
 
-- **[Free printing](https://library.llu.edu/services/printing-library)**: A number of free printed pages or free printing on campus. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Free printing](https://library.llu.edu/services/printing-library)**: Print at the library with free print funds, if your school assigns them. Depends on your school; extra printing is paid. *For: Students whose LLU school assigns free print funds.* Checked 2026-12-30 ✅ 🤖

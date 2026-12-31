@@ -13,9 +13,9 @@ Details for each one are under its field below.
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://www.knox.edu/about-knox/our-values/sustainability/transportation)**: Rides on a campus shuttle or local public transport. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
+- **[Bus, shuttle or transit rides](https://www.knox.edu/about-knox/our-values/sustainability/transportation)**: Rides on a campus shuttle or local public transport. Galesburg Transit, Monday to Friday. Show your Knox ID when you board. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 2
 
-- **[Counselling](https://www.knox.edu/campus-life/health-and-wellness)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
-- **[TimelyCare](https://www.knox.edu/campus-life/health-and-wellness)**: Online counselling and health support. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.knox.edu/campus-life/health-and-wellness)**: Talk with a counsellor through the school. Call 309-341-7492, email counseling@knox.edu or stop by Furrow Hall. *For: Enrolled, degree-seeking Knox students.* Checked 2026-12-30 ✅ 🤖
+- **[TimelyCare](https://www.knox.edu/campus-life/health-and-wellness)**: Online counselling and health support. Create an account at timelycare.com with your Knox email. *For: Students.* Checked 2026-12-30 ✅ 🤖

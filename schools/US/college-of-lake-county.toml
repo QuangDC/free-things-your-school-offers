@@ -7,6 +7,7 @@ name = "Campus gym"
 category = "health"
 summary = "Use of the campus fitness or recreation center."
 who = "Students and staff."
+how = "Show a valid CLC ID at the Fitness Center."
 source = "https://www.clcillinois.edu/community/athletics-and-fitness-center"
 checked = 2026-12-30
 found_by = "script"

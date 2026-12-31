@@ -7,9 +7,9 @@
 
 ## Food · 1
 
-- **[Food pantry](https://www.columbiasc.edu/koala-community/current-students/student-affairs/bookstore-koala-pantry)**: Groceries from the school's food pantry. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Food pantry](https://www.columbiasc.edu/koala-community/current-students/student-affairs/bookstore-koala-pantry)**: Free food and hygiene products from the Koala Pantry. Visit Harrelson Student Center Room 205, Monday to Friday, 8:30 a.m. to 5 p.m. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 2
 
-- **[Campus gym](https://www.columbiasc.edu/student-life/housing)**: Use of the campus fitness or recreation center. *For: Students.* Checked 2026-12-30 ✅ 🤖
-- **[Counselling](https://www.columbiasc.edu/koala-community/current-students/student-affairs/counseling-services-health-services)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Campus gym](https://www.columbiasc.edu/student-life/housing)**: Fitness centers in the McNair residence hall basement and in the Student Union. *For: Students living on campus (as described on the housing page).* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.columbiasc.edu/koala-community/current-students/student-affairs/counseling-services-health-services)**: Talk with a counsellor through the school. Stated as free for full-time students. Book at columbia-college-counseling.clientsecure.me or call 803.786.3727. *For: Full-time Columbia College students.* Checked 2026-12-30 ✅ 🤖

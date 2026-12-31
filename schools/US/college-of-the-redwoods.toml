@@ -3,10 +3,12 @@ country = "US"
 website = "https://www.redwoods.edu/"
 
 [[offers]]
-name = "Camera and equipment loans"
+name = "Adaptive equipment loans (disability services)"
 category = "hardware"
-summary = "Borrow equipment such as cameras, projectors or calculators."
-who = "Students."
+summary = "Loans of adaptive equipment and assistive software, such as digital voice recorders and smart pens."
+who = "Enrolled students approved by SASS disability services"
+how = "Meet a SASS counselor to add it to your plan, then sign an Equipment Loan Contract."
+limits = "Disability accommodation only; limited supply; you pay replacement if lost or damaged."
 source = "https://www.redwoods.edu/services/sass/alternate-media-assistive-technology.php"
 checked = 2026-12-30
 found_by = "script"

@@ -17,16 +17,16 @@ Details for each one are under its field below.
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://www.mstc.edu/experience-mid-state/student-services-and-support/tools-and-technology)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Laptops for students](https://www.mstc.edu/experience-mid-state/student-services-and-support/tools-and-technology)**: Borrow a loaner laptop with Microsoft Office for the semester. Limited, first come; return at semester end; you are liable for the laptop. Submit the laptop request form; Mid-State contacts you to pick it up at your campus. *For: Currently enrolled Mid-State students.* Checked 2026-12-30 ✅ 🤖
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.mstc.edu/experience-mid-state/student-services-and-support/academic-learning-center)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.mstc.edu/experience-mid-state/student-services-and-support/academic-learning-center)**: Tutoring outside class to help with your courses. Submit a Tutor Request Form, or use Brainfuse online through Blackboard in MyMSTC. *For: Currently registered Mid-State students.* Checked 2026-12-30 ✅ 🤖
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://www.mstc.edu/experience-mid-state/student-services-and-support)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Mid-State Shuttle](https://www.mstc.edu/experience-mid-state/student-services-and-support)**: Free student shuttle between campuses and centers. See the Mid-State Shuttle page for rides. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Legal, tax and money help · 1
 
-- **[Legal help](https://www.mstc.edu/experience-mid-state/student-services-and-support)**: Basic legal advice or help. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Law for Learners legal help](https://www.mstc.edu/experience-mid-state/student-services-and-support)**: Free online legal support for students through Law for Learners. Open Law for Learners from the Student Services & Support page. *For: Students.* Checked 2026-12-30 ✅ 🤖

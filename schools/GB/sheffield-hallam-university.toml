@@ -3,16 +3,6 @@ country = "GB"
 website = "https://www.shu.ac.uk"
 
 [[offers]]
-name = "Hallam Legal Advice Centre"
-category = "other"
-summary = "Confidential help with family, consumer, civil and small claims matters from law students supervised by solicitors."
-who = "Students, staff and members of the public."
-how = "Email the Legal Advice Centre with your issue."
-limits = "You pay expenses such as court fees; no claims against any university; the centre can decline cases."
-source = "https://www.shu.ac.uk/helena-kennedy-centre-international-justice/support-services"
-checked = 2026-12-30
-
-[[offers]]
 name = "LinkedIn Learning"
 category = "learning"
 summary = "Online video courses in business, creative and technology skills."
@@ -37,6 +27,7 @@ name = "Microsoft 365"
 category = "software"
 summary = "Office 365 apps (Word, PowerPoint, Excel, OneNote, Sway, OneDrive) that Hallam students can download and use free."
 who = "Sheffield Hallam University students"
+how = "Download from the Microsoft Apps - Office 365 page on MyHallam."
 source = "https://www.shu.ac.uk/myhallam/it-and-library/it-help/software/free-and-discounted-software/microsoft-apps---office-365"
 checked = 2026-12-31
 found_by = "script"
@@ -46,6 +37,7 @@ name = "SolidWorks Student Design Kit"
 category = "software"
 summary = "CAD design software kit for student engineering and design work."
 who = "Sheffield Hallam students"
+how = "Follow the SolidWorks Student Design Kit link on the free software page."
 source = "https://www.shu.ac.uk/myhallam/it-and-library/it-help/software/free-and-discounted-software"
 checked = 2026-12-31
 found_by = "script"

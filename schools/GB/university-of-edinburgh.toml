@@ -57,6 +57,7 @@ name = "Microsoft 365"
 category = "software"
 summary = "Full Microsoft Office software, including Word, Excel and PowerPoint, free for enrolled students."
 who = "Current University of Edinburgh students"
+how = "Use 'Download Microsoft Office', signing in with your University account."
 limits = "Can be installed on up to five devices for the whole time you are a student."
 source = "https://information-services.ed.ac.uk/help-consultancy/is-skills/programmes-courses-and-toolkits/tailored-courses-and-presentations/making-the-most-of-it"
 checked = 2026-12-31

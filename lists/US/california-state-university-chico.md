@@ -13,7 +13,7 @@ Details for each one are under its field below.
 
 ## Design, art, film and media · 1
 
-- **[Camera and equipment loans](https://library.csuchico.edu/innovation-lab)**: Borrow equipment such as cameras, projectors or calculators. *For: Students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
+- **[Camera and equipment loans](https://library.csuchico.edu/innovation-lab)**: Borrow equipment such as cameras, projectors or calculators. Check out at the Innovation Lab, second floor of Meriam Library. *For: Students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
 
 ## AI tools · 1
 
@@ -21,7 +21,7 @@ Details for each one are under its field below.
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://library.csuchico.edu/innovation-lab)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://library.csuchico.edu/innovation-lab)**: Laptops provided by the school. Check out at the Innovation Lab, second floor of Meriam Library. *For: Students.* Checked 2026-12-30 ❔ 🤖
 
 ## Help with classes · 1
 
@@ -29,4 +29,4 @@ Details for each one are under its field below.
 
 ## Food · 1
 
-- **[Food pantry](https://www.csuchico.edu/student-life/housing-dining/index.shtml)**: Groceries from the school's food pantry. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Food pantry](https://www.csuchico.edu/student-life/housing-dining/index.shtml)**: Groceries from the school's food pantry. Stop by Student Services Center room 196. *For: Students.* Checked 2026-12-30 ✅ 🤖

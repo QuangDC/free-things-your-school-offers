@@ -7,4 +7,4 @@
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.fnuniv.ca/university-services/student-success-services-elder-services/student-success-services/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.fnuniv.ca/university-services/student-success-services-elder-services/student-success-services/)**: Tutoring outside class to help with your courses. Call 1-800-267-6303 or email tutors@firstnationsuniversity.ca. *For: Students.* Checked 2026-12-30 ✅ 🤖

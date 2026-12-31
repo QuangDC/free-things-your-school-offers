@@ -25,9 +25,9 @@ Details for each one are under its field below.
 
 ## Writing, languages, journalism and humanities · 2
 
-- **[EndNote](https://www.ul.ie/itd/student-it-services/software-for-students)**: Collect references and build your bibliography. *For: Students and staff.* Checked 2026-12-30 ❔ 🤖
+- **[EndNote](https://www.ul.ie/itd/student-it-services/software-for-students)**: Collect references and build your bibliography. Contact the Library Information Desk (libinfo@ul.ie) for EndNote software. *For: Students and staff.* Checked 2026-12-30 ❔ 🤖
 - **[Regional Writing Centre tutoring](https://ul.ie/regional-writing-centre/faqs)**: Free writing support at the Regional Writing Centre, with workshops and peer tutoring sessions. One peer tutoring booking at a time. Cancel at least two hours ahead. The centre does not proofread. Drop in during opening hours or book a peer tutoring session. *For: UL students, undergraduate and postgraduate.* Also for: Help with classes. Checked 2026-12-31 ✅ 🤖
 
 ## Papers, notes and storage · 1
 
-- **[Microsoft 365](https://www.ul.ie/itd/student-it-services/software-for-students)**: Microsoft Office apps such as Word, Excel and PowerPoint. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Microsoft 365](https://www.ul.ie/itd/student-it-services/software-for-students)**: Microsoft Office apps such as Word, Excel and PowerPoint. Available 24 hours after you complete registration. Follow the download instructions on Topdesk. *For: Students.* Checked 2026-12-30 ✅ 🤖

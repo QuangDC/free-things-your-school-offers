@@ -7,6 +7,7 @@ name = "Tutoring"
 category = "learning"
 summary = "Tutoring outside class to help with your courses."
 who = "Students."
+how = "Go to the Effective Communication Center, run by the APU writing program"
 source = "https://www.alaskapacific.edu/student-life/student-services/"
 checked = 2026-12-30
 found_by = "script"

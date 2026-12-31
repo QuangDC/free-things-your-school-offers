@@ -7,16 +7,16 @@
 
 ## Getting around · 1
 
-- **[Airport bus and weekend ride vouchers](https://www.montana.edu/offcampusstudentlife/)**: Streamline buses to the airport around breaks, plus CatCab vouchers for weekend rides in Bozeman. Airport buses run around breaks; cab vouchers are for weekends. CatCab: one $20 Uber voucher per semester, Thu-Sat 5pm-5am, within 15 miles, expires at semester end. Airport: Streamline Pinkline stops there Mon-Fri since Nov 16, 2026. See the transportation section of the Off-Campus Student Life page. *For: Montana State students.* Checked 2026-12-30 ✅
+- **[Airport bus and weekend ride vouchers](https://www.montana.edu/offcampusstudentlife/)**: Streamline buses to the airport around breaks, plus CatCab vouchers for weekend rides in Bozeman. Airport buses run around breaks; CatCab vouchers are for weekends. See the transportation section of the Off-Campus Student Life page. *For: Montana State students.* Checked 2026-12-30 ✅
 
 ## Food · 1
 
-- **[Food pantry](https://www.montana.edu/wellness/health-ed-and-promotion/basic-needs/bounty-of-the-bridgers.html)**: Groceries from the school's food pantry. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Food pantry](https://www.montana.edu/wellness/health-ed-and-promotion/basic-needs/bounty-of-the-bridgers.html)**: Groceries from the school's food pantry. Once per week. Visit room 1126, Student Wellness Center, with your student ID number. *For: Students enrolled in 1 or more credits.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.montana.edu/wellness/services.html)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.montana.edu/wellness/services.html)**: Free brief individual, group and couples counseling and crisis help. Short-term; longer care is referred to community providers. Contact Counseling and Psychological Services, or use Let's Talk drop-in hours. *For: Montana State students.* Checked 2026-12-30 ✅ 🤖
 
 ## Finding a job · 1
 
-- **[Career closet](https://www.montana.edu/studentsuccess/careers/career-ready/bobcat-career-closet.html)**: Professional clothes for interviews and career events. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Career closet](https://www.montana.edu/studentsuccess/careers/career-ready/bobcat-career-closet.html)**: Free professional clothing and headshots for interviews and career events. Up to two complete outfits; sizes and items may not always be available. Walk in to SUB Room 134, Monday-Thursday 10 am-5 pm. *For: All currently enrolled MSU students.* Checked 2026-12-30 ✅ 🤖

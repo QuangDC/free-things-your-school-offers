@@ -7,8 +7,8 @@
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://www.lbwcc.edu/current-students/library)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://www.lbwcc.edu/current-students/library)**: Laptops provided by the school. Limited number, first come, first served, from the first day of the semester; school use only; you pay for loss or damage. Borrow from the LBW Library with a state-issued photo ID and accept the Laptop Loan Agreement. *For: Currently registered LBWCC students with no holds on their record.* Checked 2026-12-30 ❔ 🤖
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.lbwcc.edu/current-students/distance-education/student-resources)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.lbwcc.edu/current-students/distance-education/student-resources)**: 24/7 online tutoring through Tutor.com. Open Tutor.com from your Canvas account. *For: Students.* Checked 2026-12-30 ✅ 🤖

@@ -33,7 +33,7 @@ Details for each one are under its field below.
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://www.northampton.ac.uk/student-life/accommodation/)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Bus, shuttle or transit rides](https://www.northampton.ac.uk/student-life/accommodation/)**: Rides on a campus shuttle or local public transport. Scholars Green halls only, open to students starting in 2026/27. Use the dedicated Stagecoach bus ticket for residents. *For: Residents of Scholars Green Student Village.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 

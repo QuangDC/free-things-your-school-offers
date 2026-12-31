@@ -13,12 +13,12 @@ Details for each one are under its field below.
 
 ## Papers, notes and storage · 1
 
-- **[Microsoft 365](https://www.flcc.edu/it/student-email/)**: Microsoft 365 with Outlook email, Office apps and OneDrive storage. *For: All active FLCC students.* Checked 2026-12-31 ✅ 🤖
+- **[Microsoft 365](https://www.flcc.edu/it/student-email/)**: Microsoft 365 with Outlook email, Office apps and OneDrive storage. Sign in at outlook.office.com with your FLCC email and password. *For: All active FLCC students.* Checked 2026-12-31 ✅ 🤖
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.flcc.edu/tutoring/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.flcc.edu/tutoring/)**: Free tutoring in person, online and 24/7. Book through the online tutoring portal, or drop in at math, science or writing support. *For: All FLCC students.* Checked 2026-12-30 ✅ 🤖
 
 ## Printing · 1
 
-- **[Free printing](https://library.flcc.edu/services/printing/)**: A number of free printed pages or free printing on campus. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Free printing](https://library.flcc.edu/services/printing/)**: Free printing at the library. Suggested limit of 25 pages at a time. Print from a library computer or a laptop borrowed with your student ID. *For: Students.* Checked 2026-12-30 ✅ 🤖

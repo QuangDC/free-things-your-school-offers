@@ -3,28 +3,11 @@ country = "US"
 website = "https://www.carrollcc.edu/"
 
 [[offers]]
-name = "Bus, shuttle or transit rides"
-category = "transport"
-summary = "Rides on a campus shuttle or local public transport."
-who = "Students."
-source = "https://www.carrollcc.edu/resources/health-wellness-safety/student-care-and-integrity/resources-database/resources-database-transportation/"
-checked = 2026-12-30
-found_by = "script"
-
-[[offers]]
 name = "Food pantry"
 category = "food"
 summary = "Groceries from the school's food pantry."
-who = "Students."
-source = "https://www.carrollcc.edu/resources/health-wellness-safety/student-care-and-integrity/resources-database/resources-database-housing-food-clothing/"
-checked = 2026-12-30
-found_by = "script"
-
-[[offers]]
-name = "Laptops for students"
-category = "hardware"
-summary = "Laptops provided by the school."
-who = "Students."
+who = "Credit and non-credit students registered this semester; also staff"
+how = "Email foodlocker@carrollcc.edu to sign up; the Food Locker is in room A002 of the Great Hall."
 source = "https://www.carrollcc.edu/resources/health-wellness-safety/student-care-and-integrity/resources-database/resources-database-housing-food-clothing/"
 checked = 2026-12-30
 found_by = "script"
@@ -33,7 +16,7 @@ found_by = "script"
 name = "Campus gym"
 category = "health"
 summary = "Use of the campus fitness or recreation center."
-who = "Students."
+who = "Currently enrolled credit students"
 source = "https://www.carrollcc.edu/programs/find-whats-right-for-me/health-wellness/"
 checked = 2026-12-30
 found_by = "script"
@@ -41,8 +24,10 @@ found_by = "script"
 [[offers]]
 name = "Counselling"
 category = "health"
-summary = "Talk with a counsellor through the school."
-who = "Students."
+summary = "Free virtual counseling and wellbeing support through TimelyCare."
+who = "Current Carroll credit students"
+how = "Use TimelyCare, linked from the Student Care and Integrity page."
+limits = "Six free counseling sessions."
 source = "https://www.carrollcc.edu/resources/health-wellness-safety/student-care-and-integrity/"
 checked = 2026-12-30
 found_by = "script"

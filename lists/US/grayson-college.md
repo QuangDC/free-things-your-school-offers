@@ -13,12 +13,12 @@ Details for each one are under its field below.
 
 ## Papers, notes and storage · 1
 
-- **[Microsoft 365](https://www.grayson.edu/employment/discounts-for-employees.html)**: Full Microsoft Office suite offered by Grayson College to current students at no cost. Office365 for CWL courses (non-credit) is not offered at this time. *For: Current students, faculty and staff.* Checked 2026-12-31 ✅ 🤖
+- **[Microsoft 365](https://www.grayson.edu/employment/discounts-for-employees.html)**: Full Microsoft Office suite offered by Grayson College to current students at no cost. Office365 for CWL courses (non-credit) is not offered at this time. Log in to MyViking and click the Office 365 icon. *For: Current students, faculty and staff.* Checked 2026-12-31 ✅ 🤖
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://www.grayson.edu/grayson-cares/laptop-loan-program/index.html)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://www.grayson.edu/grayson-cares/laptop-loan-program/index.html)**: Laptops provided by the school. By referral only; limited number, not guaranteed. Start a Grayson Cares referral. *For: Registered students.* Checked 2026-12-30 ❔ 🤖
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.grayson.edu/current-students/academic-resources/student-labs/peer-tutoring.html)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.grayson.edu/current-students/academic-resources/student-labs/peer-tutoring.html)**: Tutoring outside class to help with your courses. Up to 5 hours a week, only for courses you are enrolled in. Request a tutor in Upswing (MyViking portal or Canvas). *For: Students.* Checked 2026-12-30 ✅ 🤖

@@ -7,4 +7,4 @@
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://www.dliflc.edu/about/student-life/)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Bus, shuttle or transit rides](https://www.dliflc.edu/about/student-life/)**: Free shuttle between the Presidio of Monterey and the Ord Military Community (OMC). Monday to Friday, 7:00-17:30. Mainly for people who live at OMC and work or study at the Presidio. *For: Students.* Checked 2026-12-30 ✅ 🤖

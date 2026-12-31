@@ -43,10 +43,12 @@ source = "https://www.sydney.edu.au/students/student-representation.html"
 checked = 2026-12-30
 
 [[offers]]
-name = "Bus, shuttle or transit rides"
+name = "Free Camden campus shuttle"
 category = "transport"
-summary = "Rides on a campus shuttle or local public transport."
+summary = "Free shuttle between Campbelltown Station, Camden CBD and the Camden Campus."
 who = "Students."
+how = "Ride the shuttle on the current timetable."
+limits = "Camden route only; subject to the current timetable; other transport costs are yours."
 source = "https://www.sydney.edu.au/students/fees/materials-equipment.html"
 checked = 2026-12-30
 found_by = "script"

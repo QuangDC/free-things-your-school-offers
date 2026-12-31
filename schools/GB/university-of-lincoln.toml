@@ -36,6 +36,7 @@ name = "Sophos anti-virus for personal devices"
 category = "software"
 summary = "Free Sophos Endpoint Security anti-virus for students' personal devices."
 who = "All students at the University of Lincoln"
+how = "Follow the Sophos download link on the Software requirements page."
 source = "https://digital.lincoln.ac.uk/on-boarding/software-requirements/"
 checked = 2026-12-31
 found_by = "script"

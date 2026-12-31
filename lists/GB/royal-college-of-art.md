@@ -17,7 +17,7 @@ Details for each one are under its field below.
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://www.rca.ac.uk/study/the-rca-experience/living-costs/)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Bus, shuttle or transit rides](https://www.rca.ac.uk/study/the-rca-experience/living-costs/)**: Free shuttle bus between the RCA campuses. Between RCA campuses only; not local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Food · 1
 

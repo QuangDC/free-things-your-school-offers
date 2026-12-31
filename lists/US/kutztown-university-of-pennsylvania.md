@@ -7,4 +7,4 @@
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.kutztown.edu/about-ku/administrative-offices/health-and-wellness-services/counseling-center)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.kutztown.edu/about-ku/administrative-offices/health-and-wellness-services/counseling-center)**: Talk with a counsellor through the school. Short-term and group counselling, or referral off campus. Call 610-683-4072 or visit 122 Beck Hall. *For: Students.* Checked 2026-12-30 ✅ 🤖

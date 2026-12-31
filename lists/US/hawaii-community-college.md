@@ -7,8 +7,8 @@
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.hawaii.hawaii.edu/tutor.php)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.hawaii.hawaii.edu/tutor.php)**: Tutoring outside class to help with your courses. Sign in to MyUH.hawaii.edu and open Tutor.com. *For: UH students taking a community college course this semester.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.hawaii.hawaii.edu/mental-wellness/fs-resources/referral.php)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.hawaii.hawaii.edu/mental-wellness/fs-resources/referral.php)**: Talk with a counsellor through the school. No on-call crisis service. Email mwpd@hawaii.edu or call (808) 934-2825 for an appointment. *For: Students.* Checked 2026-12-30 ✅ 🤖

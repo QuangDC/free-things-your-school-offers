@@ -16,6 +16,7 @@ name = "Microsoft 365"
 category = "software"
 summary = "Word, Excel, PowerPoint, Outlook, OneNote and OneDrive for Business desktop apps for personal devices."
 who = "University of Bristol students"
+how = "Follow the 'Install Microsoft 365' link once registered."
 limits = "Installs on up to five personally owned devices."
 source = "https://www.bristol.ac.uk/students/support/it/software-and-online-resources/"
 checked = 2026-12-30

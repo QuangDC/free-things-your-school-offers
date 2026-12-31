@@ -26,11 +26,11 @@ Details for each one are under its field below.
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://www.sruc.ac.uk/study-with-us/student-life/student-guides/digital-guide/)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Laptops for students](https://www.sruc.ac.uk/study-with-us/student-life/student-guides/digital-guide/)**: SRUC libraries and Learning Commons lend laptops and Chromebooks to students for the day. Free 8-hour loans, not to keep; at the five campus libraries or Lapsafes. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://www.sruc.ac.uk/study-with-us/student-life/campuses/sruc-barony-dumfries/)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Free buses to Barony campus](https://www.sruc.ac.uk/study-with-us/student-life/campuses/sruc-barony-dumfries/)**: The morning 101 bus from Dumfries and the afternoon coach from campus are free with a student card. Only the 8:45am 101 service and the 4:15pm McCalls coach. Show a valid student card. *For: SRUC students.* Checked 2026-12-30 ✅ 🤖
 
 ## Everything else · 2
 

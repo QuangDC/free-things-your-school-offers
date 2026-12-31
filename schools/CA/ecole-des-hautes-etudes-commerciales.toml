@@ -7,6 +7,7 @@ name = "Laptops for students"
 category = "hardware"
 summary = "Laptops provided by the school."
 who = "Students."
+limits = "7 days with one renewal; 24 hours and no renewal during mid-term and final exams."
 source = "https://www.hec.ca/en/library/services/borrowing-ill"
 checked = 2026-12-30
 found_by = "script"

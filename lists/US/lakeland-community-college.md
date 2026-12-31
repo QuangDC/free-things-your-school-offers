@@ -7,4 +7,4 @@
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.lakelandcc.edu/web/about/learning-center-departments)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.lakelandcc.edu/web/about/learning-center-departments)**: Tutoring outside class to help with your courses. Most credit classes. Log into myLakeland, Student tab, Schedule It. *For: Students.* Checked 2026-12-30 ✅ 🤖

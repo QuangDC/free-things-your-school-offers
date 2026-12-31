@@ -18,7 +18,7 @@ Details for each one are under its field below.
 ## Design, art, film and media · 2
 
 - **[Adobe Creative Cloud apps](https://news.csun.edu/faculty-and-staff/free-tech-tools-to-help-your-students-thrive/)**: Adobe Creative Cloud apps such as Photoshop and Illustrator, offered to CSUN students. *For: CSUN students.* Checked 2026-12-31 ✅ 🤖
-- **[Camera and equipment loans](https://library.csun.edu/technology/cms/equipment-checkout)**: Borrow equipment such as cameras, projectors or calculators. *For: Students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
+- **[Camera and equipment loans](https://library.csun.edu/technology/cms/equipment-checkout)**: Borrow equipment such as cameras, projectors or calculators. 2-week loans, renewable if no one is waiting; one camera at a time; late, lost or damaged items are billed. Sign the Equipment Loan Agreement and check out at the Library Technology Services desk with your CSUN ID. *For: Currently enrolled CSUN students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
 
 ## Papers, notes and storage · 1
 
@@ -30,15 +30,15 @@ Details for each one are under its field below.
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://library.csun.edu/technology/dlp)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Laptops for students](https://library.csun.edu/technology/dlp)**: Laptops provided by the school. One Windows laptop or iPad per semester, one renewal if eligible; first come, first served; no overdue library items or fees. Make a pickup appointment with the Device Loaner Program and bring your CSUN ID to the library Guest Services desk. *For: Currently enrolled CSUN students.* Checked 2026-12-30 ✅ 🤖
 
 ## Food · 1
 
-- **[CSUN Food Pantry](https://w2.csun.edu/heart/resources/food-security)**: Emergency food and basic necessities for students. One visit a week. Register in PantrySoft and book a visit at least 12 hours ahead. *For: CSUN students.* Checked 2026-12-30 ✅
+- **[CSUN Food Pantry](https://w2.csun.edu/heart/resources/food-security)**: Emergency food and basic necessities for students. See the CSUN Food Pantry page or call (818) 677-2730. *For: CSUN students.* Checked 2026-12-30 ✅
 
 ## Health, counselling and gym · 1
 
-- **[Period products](https://www.csun.edu/womens-research-resource-center/services/wrrc-food-and-toiletry-pantry)**: Pads and tampons on campus. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Period products](https://www.csun.edu/womens-research-resource-center/services/wrrc-food-and-toiletry-pantry)**: Pads and tampons on campus. Visit the WRRC Food & Toiletry Pantry during its opening hours and sign in. *For: CSUN students with a valid student ID number.* Checked 2026-12-30 ✅ 🤖
 
 ## Everything else · 1
 

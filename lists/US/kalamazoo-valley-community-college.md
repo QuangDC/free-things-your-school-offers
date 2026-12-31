@@ -7,8 +7,8 @@
 
 ## Design, art, film and media · 1
 
-- **[Camera and equipment loans](https://libguides.kvcc.edu/borrowing)**: Borrow equipment such as cameras, projectors or calculators. *For: Students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
+- **[Camera and equipment loans](https://libguides.kvcc.edu/borrowing)**: Borrow graphing calculators from the libraries; DSLR cameras for CNM and ART students. DSLR cameras only for CNM and ART students; first come, first served. Ask at a library Circulation Desk. *For: Students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://libguides.kvcc.edu/borrowing)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://libguides.kvcc.edu/borrowing)**: Laptops provided by the school. 2 weeks, renewable to 4; first come, first served. Borrow at a library Circulation Desk with your Valley ID. *For: Current Kalamazoo Valley students, faculty and staff.* Checked 2026-12-30 ❔ 🤖

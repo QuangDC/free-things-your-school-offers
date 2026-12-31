@@ -7,4 +7,4 @@
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.johnstoncc.edu/student-support/academic-support/library-and-tutoring-services.html)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.johnstoncc.edu/student-support/academic-support/library-and-tutoring-services.html)**: Tutoring outside class to help with your courses. Book a session with a JCC tutor, or use ThinkingStorm online. *For: All JCC students.* Checked 2026-12-30 ✅ 🤖

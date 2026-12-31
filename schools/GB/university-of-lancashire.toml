@@ -23,10 +23,11 @@ source = "https://www.lancashire.ac.uk/articles/advice/money-saving-tips"
 checked = 2026-12-30
 
 [[offers]]
-name = "Bus, shuttle or transit rides"
+name = "Free night bus (Preston)"
 category = "transport"
-summary = "Rides on a campus shuttle or local public transport."
+summary = "Free night bus from Preston library to the PR1 and PR2 areas."
 who = "Students."
+limits = "Preston campus only."
 source = "https://www.lancashire.ac.uk/support"
 checked = 2026-12-30
 found_by = "script"

@@ -13,7 +13,7 @@ Details for each one are under its field below.
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://www.butler.edu/library/services/equipment/)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://www.butler.edu/library/services/equipment/)**: Laptops provided by the school. 14 days, no renewal, first come first served; late fee $10 a day. Check out at the Irwin Library or Science Library. *For: Current Butler students.* Checked 2026-12-30 ❔ 🤖
 
 ## Health, counselling and gym · 1
 

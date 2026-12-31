@@ -28,18 +28,7 @@ category = "other"
 summary = "Professional advisers help with housing, money, employment and academic appeals, independently of the University."
 who = "All University of Glasgow students."
 how = "Contact or visit the SRC Advice Centre in the McIntyre Building."
-limits = "Weekday opening hours only."
 source = "https://www.gla.ac.uk/myglasgow/studentsrepresentativecouncil/"
-checked = 2026-12-30
-
-[[offers]]
-name = "SRC Secondhand Book Marketplace"
-category = "other"
-summary = "Buy and sell used course books directly with other students, with no commission taken."
-who = "All University of Glasgow students."
-how = "Log in on the SRC website or use the My SRC app."
-limits = "Using the marketplace is free, but the books are priced by the students selling them."
-source = "https://uofgliving.gla.ac.uk/story/18697678/the-src-bookshop-has-gone-digital"
 checked = 2026-12-30
 
 [[offers]]

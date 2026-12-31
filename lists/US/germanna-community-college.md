@@ -13,15 +13,15 @@ Details for each one are under its field below.
 
 ## Papers, notes and storage · 1
 
-- **[Microsoft 365](https://germanna.edu/node/755)**: Office 365 cloud subscription that Germanna students can install on their own devices using their student email. Sign in to the Office 365 portal with your VCCS student email and password, then follow Microsoft's install steps. *For: Germanna Community College students.* Checked 2026-12-31 ✅ 🤖
+- **[Microsoft 365](https://germanna.edu/node/755)**: Office 365 cloud subscription that Germanna students can install on their own devices using their student email. Up to five devices. Sign in to the Office 365 portal with your VCCS student email and password, then follow Microsoft's install steps. *For: Germanna Community College students.* Checked 2026-12-31 ✅ 🤖
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://germanna.edu/student-experience/personal-support/transportation-resources)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Free FRED Bus rides](https://germanna.edu/student-experience/personal-support/transportation-resources)**: Rides on a campus shuttle or local public transport. Show your Germanna student ID card on FRED buses. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[TimelyCare](https://germanna.edu/student-experience/personal-support/mental-health-resources)**: Online counselling and health support. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[TimelyCare](https://germanna.edu/student-experience/personal-support/mental-health-resources)**: Online counselling and health support. 6 scheduled counseling visits a year; under 18 need a consent form. Register at timelycare.com/vccs with your Germanna email. *For: Germanna students (not high school students).* Checked 2026-12-30 ✅ 🤖
 
 ## Everything else · 1
 

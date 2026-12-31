@@ -7,4 +7,4 @@
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://matsu.alaska.edu/offices/student-services/counseling-services.cshtml)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://matsu.alaska.edu/offices/student-services/counseling-services.cshtml)**: Talk with a counsellor through the school. Up to 5 free sessions; missing two scheduled appointments may end your eligibility. Call Mat-Su Health Services at 907-352-3252 and say you are a Mat-Su College student. *For: Students.* Checked 2026-12-30 ✅ 🤖

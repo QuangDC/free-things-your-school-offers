@@ -21,4 +21,4 @@ Details for each one are under its field below.
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://www.coventry.ac.uk/cul/life-at-cul/student-support/)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Free laptop loans (CU London)](https://www.coventry.ac.uk/cul/life-at-cul/student-support/)**: CU London students can borrow laptops from the library free of charge. Loans only; CU London campuses (Dagenham, Greenwich) only. *For: Students.* Checked 2026-12-30 ✅ 🤖

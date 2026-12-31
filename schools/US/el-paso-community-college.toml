@@ -5,8 +5,10 @@ website = "https://www.epcc.edu/"
 [[offers]]
 name = "TalkCampus"
 category = "health"
-summary = "Online peer support between students."
-who = "Students."
+summary = "Free anonymous 24/7 peer support app, with the option to reach a therapist."
+who = "EPCC students."
+how = "Download TalkCampus and sign up with your EPCC email."
+limits = "Not an emergency service."
 source = "https://www.epcc.edu/Services/EPCC-Cares/talkcampus"
 checked = 2026-12-30
 found_by = "script"

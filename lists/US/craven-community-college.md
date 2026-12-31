@@ -17,4 +17,4 @@ Details for each one are under its field below.
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://cravencc.edu/studenthelpdesk)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://cravencc.edu/studenthelpdesk)**: Laptops provided by the school. Eligibility rules apply; return at the end of each semester. Fill in the Loaner Laptop Request Form; program at New Bern and Havelock campuses. *For: Students in courses needing online or in-person access who meet eligibility rules.* Checked 2026-12-30 ❔ 🤖

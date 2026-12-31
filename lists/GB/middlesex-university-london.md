@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Middlesex University - London
 
-**5 offers** · [School website](https://www.mdx.ac.uk/) · [All schools in United Kingdom](../GB.md) · [Edit this school](../../schools/GB/middlesex-university-london.toml)
+**4 offers** · [School website](https://www.mdx.ac.uk/) · [All schools in United Kingdom](../GB.md) · [Edit this school](../../schools/GB/middlesex-university-london.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -11,13 +11,12 @@
 
 ## Printing · 1
 
-- **[Free printing](https://www.mdx.ac.uk/student-life/living-costs-uni-on-a-budget/)**: A number of free printed pages or free printing on campus. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Free printing](https://www.mdx.ac.uk/student-life/living-costs-uni-on-a-budget/)**: Free printing of academic study materials on campus. Academic materials only. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://www.mdx.ac.uk/psrr-25677/london-campus-life/)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Bus, shuttle or transit rides](https://www.mdx.ac.uk/psrr-25677/london-campus-life/)**: Free shuttle bus between the Hendon campus and the sports facilities at the StoneX stadium. Only to the StoneX stadium facilities; local buses are not free. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
-## Health, counselling and gym · 2
+## Health, counselling and gym · 1
 
-- **[Campus gym](https://www.mdx.ac.uk/student-life/sport-and-fitness/)**: Use of the campus fitness or recreation center. *For: Students.* Checked 2026-12-30 ✅ 🤖
 - **[Counselling](https://www.mdx.ac.uk/student-life/student-support/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖

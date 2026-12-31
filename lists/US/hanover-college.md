@@ -17,4 +17,4 @@ Details for each one are under its field below.
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.hanover.edu/studentlife/services/counseling/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.hanover.edu/studentlife/services/counseling/)**: Talk with a counsellor through the school. Request an appointment on MyHanover or call (812) 866-7074. *For: Enrolled students.* Checked 2026-12-30 ✅ 🤖

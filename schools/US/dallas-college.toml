@@ -35,8 +35,9 @@ checked = 2026-12-30
 [[offers]]
 name = "Tutoring"
 category = "learning"
-summary = "Tutoring outside class to help with your courses."
-who = "Students."
+summary = "Free tutoring in person on every campus and live online."
+who = "Eligible Dallas College students."
+how = "Walk in at any campus Learning Commons, book in TracCloud, or click General Tutoring in your eCampus course."
 source = "https://www.dallascollege.edu/resources/tutoring/"
 checked = 2026-12-30
 found_by = "script"
@@ -53,19 +54,12 @@ found_by = "script"
 [[offers]]
 name = "Laptops for students"
 category = "hardware"
-summary = "Laptops provided by the school."
-who = "Students."
+summary = "Borrow a laptop or other device from a college library if you need it for your classes."
+who = "Students who need technology for classes and are eligible."
+how = "Use the device loan program (student login) or the Student Care Form."
+limits = "A loan, and only if you are eligible."
 source = "https://www.dallascollege.edu/resources/basic-needs/"
 checked = 2026-12-30
-found_by = "script"
-
-[[offers]]
-name = "Microsoft and LinkedIn Learning courses"
-category = "learning"
-summary = "Free online courses and certificates in AI, technology and business skills from Microsoft and LinkedIn Learning."
-who = "Dallas College learners using its online training page (eligibility not stated on the page)"
-source = "https://www.dallascollege.edu/online-learning/career-training/"
-checked = 2026-12-31
 found_by = "script"
 
 [[offers]]

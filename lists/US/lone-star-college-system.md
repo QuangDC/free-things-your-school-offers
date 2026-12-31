@@ -7,4 +7,4 @@
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.lonestar.edu/college-departments/tutoring/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.lonestar.edu/college-departments/tutoring/)**: Tutoring outside class to help with your courses. Check your campus for in-person hours, or use the LSC Online tile in myLonestar (Brainfuse). *For: Lone Star College students.* Checked 2026-12-30 ✅ 🤖

@@ -17,7 +17,7 @@ Details for each one are under its field below.
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://biblio.laurentian.ca/guides/equipment)**: Laptops provided by the school. *For: Students and staff.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://biblio.laurentian.ca/guides/equipment)**: Borrow a Chromebook from the library. Ask at the J.N. Desmarais Library Services desk. *For: Students and staff.* Checked 2026-12-30 ❔ 🤖
 
 ## Food · 1
 

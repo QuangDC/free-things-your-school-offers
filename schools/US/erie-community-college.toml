@@ -5,8 +5,10 @@ website = "https://www.ecc.edu/"
 [[offers]]
 name = "Laptops for students"
 category = "hardware"
-summary = "Laptops provided by the school."
-who = "Students and staff."
+summary = "Borrow a laptop or iPad in the library, or request one for a semester."
+who = "SUNY Erie students, faculty and staff."
+how = "Borrow in the library with your SUNY Erie ID; semester loans use the form on MyECC."
+limits = "In-library loans are up to 2 hours; you need an active network account."
 source = "https://libanswers.ecc.edu/faq/352267"
 checked = 2026-12-30
 found_by = "script"

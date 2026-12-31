@@ -7,10 +7,10 @@
 
 ## Software and subscriptions · 1
 
-[Coursera](https://www.furman.edu/career-services/career-services/coursera/)
+[Google career certificates on Coursera](https://www.furman.edu/career-services/career-services/coursera/)
 
 Details for each one are under its field below.
 
 ## Business, economics and marketing · 1
 
-- **[Coursera](https://www.furman.edu/career-services/career-services/coursera/)**: Online courses and career certificates. *For: Students.* Also for: Help with classes. Checked 2026-12-30 ✅ 🤖
+- **[Google career certificates on Coursera](https://www.furman.edu/career-services/career-services/coursera/)**: Google certificates on Coursera in cybersecurity, data analytics, digital marketing, IT support, project management and UX design. Only the listed Google certificate programs. Register from the Coursera page of Furman Career Services. *For: Students.* Also for: Help with classes, Finding a job. Checked 2026-12-30 ✅ 🤖

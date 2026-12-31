@@ -17,4 +17,4 @@ Details for each one are under its field below.
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.hocking.edu/academic-support)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.hocking.edu/academic-support)**: Tutoring outside class to help with your courses. Walk in or book at the Academic Success Center, first floor of Davidson Hall. *For: Students.* Checked 2026-12-30 ✅ 🤖

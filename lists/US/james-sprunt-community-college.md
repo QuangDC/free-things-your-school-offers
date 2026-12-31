@@ -7,4 +7,4 @@
 
 ## Help with classes · 1
 
-- **[Tutoring](https://jamessprunt.edu/student-services/nettutor/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://jamessprunt.edu/student-services/nettutor/)**: Tutoring outside class to help with your courses. In your Moodle course page, click 'Request an Online Tutor' (NetTutor). *For: James Sprunt students.* Checked 2026-12-30 ✅ 🤖

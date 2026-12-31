@@ -11,14 +11,14 @@
 
 Details for each one are under its field below.
 
-## Design, art, film and media · 1
-
-- **[Camera and equipment loans](https://www.harding.edu/library/)**: Borrow equipment such as cameras, projectors or calculators. *For: Students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
-
 ## Papers, notes and storage · 1
 
 - **[Microsoft 365](https://www.harding.edu/education/graduate-programs/mental-health-wellness/)**: Microsoft Office apps such as Word, Excel and PowerPoint. *For: Students.* Checked 2026-12-30 ❔ 🤖
 
+## Laptops and equipment to borrow · 1
+
+- **[Projector, headphone and charger loans](https://www.harding.edu/library/)**: Check out projectors, headphones, laptop chargers, board games and movies from Brackett Library. *For: Students.* Checked 2026-12-30 ❔ 🤖
+
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.harding.edu/life-at-harding/counseling-center/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.harding.edu/life-at-harding/counseling-center/)**: Talk with a counsellor through the school. Phone or online counseling only for students located in Arkansas. Email counseling@harding.edu, call 501-279-4347 or visit McInteer 313. *For: Students.* Checked 2026-12-30 ✅ 🤖

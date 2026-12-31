@@ -11,18 +11,18 @@
 
 Details for each one are under its field below.
 
-## Design, art, film and media · 1
+## Science, maths and data · 1
 
-- **[Camera and equipment loans](https://library.mc3.edu/about/borrowing)**: Borrow equipment such as cameras, projectors or calculators. *For: Students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
+- **[Calculator and headphone loans](https://library.mc3.edu/about/borrowing)**: Borrow calculators and headphones from the college library. Calculators: 2 hours, return 15 minutes before the library closes. Show a current borrowing card at the library. *For: Students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
 
 ## Papers, notes and storage · 1
 
-- **[Microsoft 365](https://www.mc3.edu/knowledge-base/microsoft-office/install-office-365)**: Free access to the Microsoft Office Suite for students and staff of the college. *For: Students and staff of Montgomery County Community College.* Checked 2026-12-31 ✅ 🤖
+- **[Microsoft 365](https://www.mc3.edu/knowledge-base/microsoft-office/install-office-365)**: Free access to the Microsoft Office Suite for students and staff of the college. Log into Montco Connect, search Office, pick Office 365, then Install Office. *For: Students and staff.* Checked 2026-12-31 ✅ 🤖
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://library.mc3.edu/about/borrowing)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://library.mc3.edu/about/borrowing)**: Borrow a laptop from the college library. 4-hour loans; return 15 minutes before the library closes. Show a current borrowing card at the library. *For: Students.* Checked 2026-12-30 ❔ 🤖
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.mc3.edu/resources-for/students/tips-for-students)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.mc3.edu/resources-for/students/tips-for-students)**: Free in-person tutoring and 24/7 online tutoring through Brainfuse. Use 'Meet With a Tutor' in your Canvas course, or visit the campus libraries. *For: Students.* Checked 2026-12-30 ✅ 🤖

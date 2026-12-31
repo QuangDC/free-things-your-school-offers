@@ -3,19 +3,12 @@ country = "US"
 website = "https://www.ccsu.edu/"
 
 [[offers]]
-name = "Adobe Creative Cloud"
-category = "software"
-summary = "Adobe apps for design, photo and video."
-who = "Students."
-source = "https://www.ccsu.edu/it/adobe-home-use-licensing"
-checked = 2026-12-30
-found_by = "script"
-
-[[offers]]
 name = "Laptops for students"
 category = "hardware"
 summary = "Laptops provided by the school."
-who = "Students."
+who = "Central students"
+how = "Submit the Student Loaner Laptop request in the IT Service Request System with your Central email."
+limits = "Limited number; loaned for the academic year (August to May)."
 source = "https://www.ccsu.edu/it/student-loaner-laptop-requests"
 checked = 2026-12-30
 found_by = "script"
@@ -25,6 +18,7 @@ name = "Microsoft 365"
 category = "software"
 summary = "Microsoft Office apps such as Word, Excel and PowerPoint."
 who = "Students."
+how = "Go to office.ccsu.edu, log in with your Central student account and click Install Office."
 source = "https://www.ccsu.edu/it/student-loaner-laptop-requests"
 checked = 2026-12-30
 found_by = "script"
@@ -34,6 +28,8 @@ name = "Tutoring"
 category = "learning"
 summary = "Tutoring outside class to help with your courses."
 who = "Students."
+how = "Book on the Learning Center Bookings page with your Central email, or drop in Monday to Thursday, 11 a.m.-2 p.m."
+limits = "Mainly STEM courses listed on the Bookings page."
 source = "https://www.ccsu.edu/learning-center/tutoring"
 checked = 2026-12-30
 found_by = "script"
@@ -43,6 +39,7 @@ name = "Period products"
 category = "health"
 summary = "Pads and tampons on campus."
 who = "Students."
+how = "Get them at the Student Wellness Center."
 source = "https://www.ccsu.edu/student-wellness-services"
 checked = 2026-12-30
 found_by = "script"

@@ -7,7 +7,7 @@
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://libguides.hsc.edu/FTC/laptops)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://libguides.hsc.edu/FTC/laptops)**: Laptops provided by the school. 3 hours at a time; in the library only. Borrow at the Fuqua Technology Commons in Bortz Library. *For: Students.* Checked 2026-12-30 ❔ 🤖
 
 ## Help with classes · 1
 

@@ -7,7 +7,7 @@
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://www.chatham.edu/student-experience/transportation-and-safety/)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Bus, shuttle or transit rides](https://www.chatham.edu/student-experience/transportation-and-safety/)**: Free rides on Pittsburgh Regional Transit buses and light rail. Download the Ready2Ride app and use it to board. *For: Chatham students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 

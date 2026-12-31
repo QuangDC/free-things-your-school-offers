@@ -13,8 +13,8 @@ Details for each one are under its field below.
 
 ## Papers, notes and storage · 1
 
-- **[Microsoft 365](https://www.colin.edu/students/technology/)**: Microsoft Office apps such as Word, Excel and PowerPoint. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Microsoft 365](https://www.colin.edu/students/technology/)**: Microsoft Office apps such as Word, Excel and PowerPoint. Only while your Co-Lin account is active. In Office 365 Webmail, open the gear menu, Office 365 Settings, then Software. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[TimelyCare](https://www.colin.edu/students/student-services/timelycare/)**: Online counselling and health support. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[TimelyCare](https://www.colin.edu/students/student-services/timelycare/)**: Online counselling and health support. Outside the United States only TalkNow is available. Go to timelycare.com/colin or the app and log in with your Co-Lin email. *For: Full-time and part-time Co-Lin students.* Checked 2026-12-30 ✅ 🤖

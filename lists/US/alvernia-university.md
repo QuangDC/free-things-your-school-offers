@@ -21,4 +21,4 @@ Details for each one are under its field below.
 
 ## Finding a job · 1
 
-- **[Career closet](https://www.alvernia.edu/current-students/solar-culture-care/alvernia-university-career-closet)**: Professional clothes for interviews and career events. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Career closet](https://www.alvernia.edu/current-students/solar-culture-care/alvernia-university-career-closet)**: Professional clothes for interviews and career events. Visit Veronica Hall, Monday to Friday 8-4:30, or email SOLAR@alvernia.edu. *For: Students.* Checked 2026-12-30 ✅ 🤖

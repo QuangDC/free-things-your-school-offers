@@ -13,8 +13,8 @@ Details for each one are under its field below.
 
 ## Papers, notes and storage · 1
 
-- **[Microsoft 365](https://www.catawba.edu/it/)**: Microsoft Office apps such as Word, Excel and PowerPoint. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Microsoft 365](https://www.catawba.edu/it/)**: Microsoft Office apps such as Word, Excel and PowerPoint. Up to 5 personal devices. *For: All Catawba College students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.catawba.edu:443/counseling/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.catawba.edu:443/counseling/)**: Talk with a counsellor through the school. Book at catawbaportal.pointnclick.com, call 704.645.4500, email counseling@catawba.edu or walk in at Cannon Student Center. *For: Current students.* Checked 2026-12-30 ✅ 🤖

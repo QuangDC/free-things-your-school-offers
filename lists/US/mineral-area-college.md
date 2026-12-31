@@ -7,4 +7,4 @@
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://mineralarea.edu/counseling)**: Talk with a counsellor through the school. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://mineralarea.edu/counseling)**: Free virtual counseling through Central Methodist University's center. You must be in Missouri during sessions; fall and spring hours; counselors are interns. Email cccmac@centralmethodist.edu to schedule. *For: Mineral Area College students and employees.* Checked 2026-12-30 ✅ 🤖

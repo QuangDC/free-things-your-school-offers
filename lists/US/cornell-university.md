@@ -17,4 +17,4 @@ Details for each one are under its field below.
 
 ## Science, maths and data · 1
 
-- **[GraphPad Prism](https://library.weill.cornell.edu/research-support/library-scientific-software-hub)**: Statistics and graphs for life sciences. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[GraphPad Prism](https://library.weill.cornell.edu/research-support/library-scientific-software-hub)**: Statistics and graphs for life sciences. One free licence per year, on up to two devices. Request a free licence through the library. *For: Weill Cornell Medicine students.* Checked 2026-12-30 ✅ 🤖

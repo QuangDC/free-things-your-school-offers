@@ -7,4 +7,4 @@
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://www.yorksj.ac.uk/study/student-support/specialist-support/commuting/)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Laptops for students](https://www.yorksj.ac.uk/study/student-support/specialist-support/commuting/)**: Laptops provided by the school. For use on campus only. Borrow from laptop lockers in the Fountains building (York) or at the London campus. *For: Students.* Checked 2026-12-30 ✅ 🤖

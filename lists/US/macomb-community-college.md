@@ -17,4 +17,4 @@ Details for each one are under its field below.
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.macomb.edu/student-resources/index.html)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.macomb.edu/student-resources/index.html)**: Tutoring outside class to help with your courses. Get it at the Macomb Academic Success Center. *For: Students.* Checked 2026-12-30 ✅ 🤖

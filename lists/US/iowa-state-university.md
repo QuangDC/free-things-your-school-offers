@@ -13,7 +13,7 @@ Details for each one are under its field below.
 
 ## Design, art, film and media · 1
 
-- **[Camera and equipment loans](https://www.lib.iastate.edu/visit-and-study/library-locations/parks-library)**: Borrow equipment such as cameras, projectors or calculators. *For: Students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
+- **[Camera and equipment loans](https://www.lib.iastate.edu/visit-and-study/library-locations/parks-library)**: Borrow laptops, iPads, cameras and other equipment from the library. Use Tech Lending at the University Library (Parks Library). *For: Registered ISU students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
 
 ## Papers, notes and storage · 1
 
@@ -25,7 +25,7 @@ Details for each one are under its field below.
 
 ## Help with classes · 1
 
-- **[Tutoring](https://asc.dso.iastate.edu/tutoring)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://asc.dso.iastate.edu/tutoring)**: Tutoring outside class to help with your courses. Only listed difficult courses at scheduled hours; no graduate courses. Drop in at the Hixson-Lied Student Success Center (top floor) and check in at the front desk. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Getting around · 1
 
@@ -33,11 +33,11 @@ Details for each one are under its field below.
 
 ## Food · 1
 
-- **[Food pantry](https://cyclonehealth.iastate.edu/basic-needs-support)**: Groceries from the school's food pantry. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Food pantry](https://cyclonehealth.iastate.edu/basic-needs-support)**: Groceries from the school's food pantry. No income or need requirement. Visit SHOP at 1306 Beyer Hall (satellite pantry at Sloss House). *For: Students.* Checked 2026-12-30 ❔ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://cyclonehealth.iastate.edu/counseling)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://cyclonehealth.iastate.edu/counseling)**: Talk with a counsellor through the school. Short-term care (typically 4-8 sessions); fee for missed appointments; Uwill up to 8 sessions a year. Call Student Counseling Services at (515) 294-5056, or register at app.uwill.com with your school email. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Legal, tax and money help · 1
 

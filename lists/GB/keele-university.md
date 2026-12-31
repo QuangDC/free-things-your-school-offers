@@ -17,7 +17,7 @@ Details for each one are under its field below.
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://www.keele.ac.uk/healthlibrary/usingthehealthlibrary/laptoploans/)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://www.keele.ac.uk/healthlibrary/usingthehealthlibrary/laptoploans/)**: Laptops provided by the school. 1-day or 7-day loans; borrow only during staffed library hours; Keele login needed. *For: Students.* Checked 2026-12-30 ❔ 🤖
 
 ## Books and library · 1
 

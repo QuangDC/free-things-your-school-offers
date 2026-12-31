@@ -7,4 +7,4 @@
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://libguides.kauai.hawaii.edu/borrow_tech)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://libguides.kauai.hawaii.edu/borrow_tech)**: Laptops provided by the school. For one semester; first come, first served; the form does not guarantee a device. Fill out the Laptop/Chromebook Google Form and bring your student ID. *For: Students.* Checked 2026-12-30 ❔ 🤖

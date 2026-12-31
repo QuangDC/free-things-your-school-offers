@@ -13,8 +13,8 @@ Details for each one are under its field below.
 
 ## Writing, languages, journalism and humanities · 1
 
-- **[New York Times](https://www.berkeleycitycollege.edu/library/faculty-support)**: Digital access to the New York Times. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[New York Times](https://www.berkeleycitycollege.edu/library/faculty-support)**: Digital access to the New York Times. Go to NYTimes.com/Pass and click Create Account. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Food · 1
 
-- **[Food pantry](https://www.berkeleycitycollege.edu/basic-needs)**: Groceries from the school's food pantry. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Food pantry](https://www.berkeleycitycollege.edu/basic-needs)**: Groceries from the school's food pantry. Thursdays only; visits are limited to once a week. Visit on Thursdays with your student ID (valid semester sticker) and a reusable bag. *For: Students.* Checked 2026-12-30 ✅ 🤖

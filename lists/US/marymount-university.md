@@ -17,4 +17,4 @@ Details for each one are under its field below.
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://marymount.edu/student-life/auxiliary-services/transportation/)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Bus, shuttle or transit rides](https://marymount.edu/student-life/auxiliary-services/transportation/)**: Free MU Shuttle between Main Campus, the Ballston Center and Ballston Metro. *For: Students.* Checked 2026-12-30 ✅ 🤖

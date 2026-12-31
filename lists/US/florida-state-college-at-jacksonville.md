@@ -17,7 +17,7 @@ Details for each one are under its field below.
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://guides.fscj.edu/equipment/laptop)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://guides.fscj.edu/equipment/laptop)**: Borrow a laptop or webcam from the library for the whole term. A loan for the term; subject to availability. Contact a library location and check out in person. *For: Currently enrolled students with a library account in good standing.* Checked 2026-12-30 ❔ 🤖
 
 ## Help with classes · 1
 
@@ -25,4 +25,4 @@ Details for each one are under its field below.
 
 ## Food · 1
 
-- **[Food pantry](https://www.fscj.edu/saem/student-life/food-pantry)**: Groceries from the school's food pantry. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Food pantry](https://www.fscj.edu/saem/student-life/food-pantry)**: Free nonperishable food from the H.O.P.E. Food Pantry. Visit South Campus D-116 or Downtown Campus C-124, or fill out the Food Pantry Request form. *For: Current FSCJ students.* Checked 2026-12-30 ✅ 🤖

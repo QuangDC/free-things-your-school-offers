@@ -3,19 +3,11 @@ country = "US"
 website = "https://midmich.edu/"
 
 [[offers]]
-name = "Laptops for students"
-category = "hardware"
-summary = "Laptops provided by the school."
-who = "Students."
-source = "https://midmich.edu/services/lls/"
-checked = 2026-12-30
-found_by = "script"
-
-[[offers]]
 name = "Counselling"
 category = "health"
-summary = "Talk with a counsellor through the school."
+summary = "Counseling and wellness help, including no-cost tele-mental health."
 who = "Students."
+how = "Contact Counseling & Wellness Services at (989) 386-6622 x256 or wellness@midmich.edu."
 source = "https://midmich.edu/services/wellness/"
 checked = 2026-12-30
 found_by = "script"
@@ -25,6 +17,8 @@ name = "Tutoring"
 category = "learning"
 summary = "Tutoring outside class to help with your courses."
 who = "Students."
+how = "Fill out a Tutor Request Form at Library & Learning Services; schedule an appointment."
+limits = "Individual tutors by appointment, subject to tutor availability."
 source = "https://midmich.edu/services/lls/faqs"
 checked = 2026-12-30
 found_by = "script"
@@ -32,8 +26,10 @@ found_by = "script"
 [[offers]]
 name = "Microsoft 365"
 category = "software"
-summary = "Microsoft Office apps such as Word, Excel and PowerPoint."
+summary = "Free Word, Excel, PowerPoint and Access."
 who = "Students."
+how = "Install with your Mid username and password."
+limits = "Up to 5 devices."
 source = "https://midmich.edu/services/tech/home"
 checked = 2026-12-30
 found_by = "script"

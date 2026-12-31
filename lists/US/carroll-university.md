@@ -7,7 +7,7 @@
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://carrollu.edu/student-services/counseling/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://carrollu.edu/student-services/counseling/)**: Talk with a counsellor through the school. Up to 10 sessions per academic year. Email wyc@carrollu.edu or call 262-524-7335 to schedule a short phone consultation. *For: Currently enrolled Carroll University students.* Checked 2026-12-30 ✅ 🤖
 
 ## Finding a job · 1
 

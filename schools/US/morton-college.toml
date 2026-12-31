@@ -5,26 +5,19 @@ website = "https://www.morton.edu/"
 [[offers]]
 name = "Counselling"
 category = "health"
-summary = "Talk with a counsellor through the school."
-who = "Students."
+summary = "Free confidential counseling, in person or virtual."
+who = "Currently enrolled students."
+how = "Email PersonalCounseling@morton.edu or call 708-656-8000 ext. 2250."
 source = "https://www.morton.edu/counseling-services"
-checked = 2026-12-30
-found_by = "script"
-
-[[offers]]
-name = "Laptops for students"
-category = "hardware"
-summary = "Laptops provided by the school."
-who = "Students and staff."
-source = "https://www.morton.edu/library-about"
 checked = 2026-12-30
 found_by = "script"
 
 [[offers]]
 name = "TimelyCare"
 category = "health"
-summary = "Online counselling and health support."
-who = "Students."
+summary = "Free 24/7 online mental health care through TimelyCare."
+who = "Morton College students."
+how = "Download the app or register at timelycare.com with your college email."
 source = "https://www.morton.edu/counseling-services"
 checked = 2026-12-30
 found_by = "script"

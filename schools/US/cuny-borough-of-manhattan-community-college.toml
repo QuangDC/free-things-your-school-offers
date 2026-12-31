@@ -6,17 +6,10 @@ website = "https://www.bmcc.cuny.edu/"
 name = "Counselling"
 category = "health"
 summary = "Talk with a counsellor through the school."
-who = "Students."
+who = "Currently enrolled BMCC students"
+how = "Fill out the appointment request form on the site, or call (212) 220-8140."
+limits = "By appointment only."
 source = "https://www.bmcc.cuny.edu/student-affairs/counseling/"
-checked = 2026-12-30
-found_by = "script"
-
-[[offers]]
-name = "Tax return help"
-category = "other"
-summary = "Help with preparing a tax return."
-who = "Students."
-source = "https://www.bmcc.cuny.edu/student-affairs/arc/tax-preparation/"
 checked = 2026-12-30
 found_by = "script"
 

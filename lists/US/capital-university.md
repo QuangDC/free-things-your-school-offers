@@ -17,4 +17,4 @@ Details for each one are under its field below.
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.capital.edu/student-life/health-and-wellness/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.capital.edu/student-life/health-and-wellness/)**: Talk with a counsellor through the school. Unlimited sessions during semesters you are enrolled; mostly short-term care, with referrals for long-term care. Call 614-236-6114 or email chw@capital.edu with your name, student ID and phone number. *For: Students enrolled in at least one Capital course, all programs.* Checked 2026-12-30 ✅ 🤖

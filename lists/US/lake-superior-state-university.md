@@ -18,8 +18,8 @@ Details for each one are under its field below.
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.lssu.edu/academics/academic-services/academic-success-center/tutoring-services/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.lssu.edu/academics/academic-services/academic-success-center/tutoring-services/)**: Tutoring outside class to help with your courses. Free for many 100- and 200-level courses, not all. Schedule through your LSSU Brainfuse account with your My.LSSU login. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://www.lssu.edu/life-at-lssu/student-life/seamore-shuttle/)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Bus, shuttle or transit rides](https://www.lssu.edu/life-at-lssu/student-life/seamore-shuttle/)**: Rides on a campus shuttle or local public transport. Within Sault Ste. Marie city limits; Spring 2026 hours were Tue and Thu 10:30am-1pm; not when no classes. Call 906-630-1084. *For: Current LSSU students and staff.* Checked 2026-12-30 ✅ 🤖

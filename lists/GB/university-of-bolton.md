@@ -7,7 +7,7 @@
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://greatermanchester.ac.uk/cost-of-living)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Free campus minibus](https://greatermanchester.ac.uk/cost-of-living)**: Free minibus between Orlando Village halls, Senate House, the Business School and Queens Campus. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 

@@ -5,8 +5,10 @@ website = "https://mineralarea.edu/"
 [[offers]]
 name = "Counselling"
 category = "health"
-summary = "Talk with a counsellor through the school."
-who = "Students and staff."
+summary = "Free virtual counseling through Central Methodist University's center."
+who = "Mineral Area College students and employees."
+how = "Email cccmac@centralmethodist.edu to schedule."
+limits = "You must be in Missouri during sessions; fall and spring hours; counselors are interns."
 source = "https://mineralarea.edu/counseling"
 checked = 2026-12-30
 found_by = "script"

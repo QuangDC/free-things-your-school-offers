@@ -5,9 +5,9 @@
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Design, art, film and media · 1
+## Science, maths and data · 1
 
-- **[Camera and equipment loans](https://libguides.cwc.edu/library/collection_info)**: Borrow equipment such as cameras, projectors or calculators. *For: Students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
+- **[Laptop, calculator and equipment loans](https://libguides.cwc.edu/library/collection_info)**: Borrow laptops, TI-83/84 calculators, webcams, headsets or iPads from the library. Laptops for a semester as available; calculators for one week. Check out at the CWC Library circulation desk. *For: Students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
 
 ## Help with classes · 1
 
@@ -15,4 +15,4 @@
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.cwc.edu/counseling/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.cwc.edu/counseling/)**: Talk with a counsellor through the school. Short-term counseling; long-term therapy is referred out. Contact counselor Nicole Schoening (307-855-2011, Main Hall 220E) or create an account at app.nivati.com. *For: CWC students.* Checked 2026-12-30 ✅ 🤖

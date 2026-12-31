@@ -13,11 +13,11 @@ Details for each one are under its field below.
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.cotc.edu/tutoring-services)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.cotc.edu/tutoring-services)**: Tutoring outside class to help with your courses. Online: two sessions per class per week, one a day, 45 minutes; nursing sessions 30 minutes. Walk in to Hopewell Hall 84 (Newark) or schedule an online Zoom appointment. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[Campus gym](https://www.cotc.edu/recreational-sports)**: Use of the campus fitness or recreation center. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Campus gym](https://www.cotc.edu/recreational-sports)**: Use of the campus fitness or recreation center. Newark campus; hours vary by season and events. Show your COTC ID at the Adena Recreation Center on the Newark campus. *For: COTC students (also faculty and staff).* Checked 2026-12-30 ✅ 🤖
 
 ## Everything else · 1
 

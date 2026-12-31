@@ -8,4 +8,4 @@
 ## Health, counselling and gym · 2
 
 - **[Campus gym](https://www.lasell.edu/campus-life/activities-and-involvement/fitness-and-recreation.html)**: Use of the campus fitness or recreation center. *For: Students.* Checked 2026-12-30 ✅ 🤖
-- **[Counselling](https://www.lasell.edu/campus-life/health-and-wellness/counseling-center.html)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.lasell.edu/campus-life/health-and-wellness/counseling-center.html)**: Talk with a counsellor through the school. Short-term counselling. Call 617-243-2181 or email counselingcenter@lasell.edu. *For: Students.* Checked 2026-12-30 ✅ 🤖

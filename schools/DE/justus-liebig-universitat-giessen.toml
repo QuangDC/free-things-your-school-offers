@@ -33,13 +33,3 @@ limits = "30 GB storage for students."
 source = "https://www.uni-giessen.de/de/fbz/svc/hrz/svc/services/softwarelizenzen/microsoft/ms365stud"
 checked = 2026-12-31
 found_by = "script"
-
-[[offers]]
-name = "OneDrive"
-category = "storage"
-summary = "Microsoft online file storage included in the student Office 365 subscription."
-who = "Students of JLU Gießen"
-how = "Included in the free Office 365 subscription; set up via the Microsoft portal"
-source = "https://www.uni-giessen.de/de/fbz/svc/hrz/svc/services/softwarelizenzen/microsoft/ms365stud"
-checked = 2026-12-31
-found_by = "script"

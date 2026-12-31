@@ -13,8 +13,8 @@ Details for each one are under its field below.
 
 ## Help with classes · 1
 
-- **[NetTutor](https://www.lrsc.edu/nettutor-online-tutoring-students)**: Live online tutoring. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[NetTutor](https://www.lrsc.edu/nettutor-online-tutoring-students)**: Live online tutoring. Log in to your Blackboard course and use the NetTutor link. *For: LRSC students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.lrsc.edu/counseling)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.lrsc.edu/counseling)**: Talk with a counsellor through the school. Email lrsc.counseling@lrsc.edu or visit Student Services in the main building. *For: Students.* Checked 2026-12-30 ✅ 🤖

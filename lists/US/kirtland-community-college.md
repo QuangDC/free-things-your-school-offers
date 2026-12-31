@@ -11,18 +11,18 @@
 
 Details for each one are under its field below.
 
-## Design, art, film and media · 1
+## Science, maths and data · 1
 
-- **[Camera and equipment loans](https://www.kirtland.edu/library/)**: Borrow equipment such as cameras, projectors or calculators. *For: Students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
+- **[Calculator and science lab material loans](https://www.kirtland.edu/library/)**: Students can check out calculators and science lab materials from the Library. Fill out the online Library Card Application, then check out at the Library. *For: Students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
 
 ## Papers, notes and storage · 1
 
-- **[Microsoft 365](https://www.kirtland.edu/its/)**: Microsoft Office apps such as Word, Excel and PowerPoint. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Microsoft 365](https://www.kirtland.edu/its/)**: Microsoft Office apps such as Word, Excel and PowerPoint. Sign up at office.com/getoffice365 with your Kirtland email address. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://www.kirtland.edu/library/)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://www.kirtland.edu/library/)**: Laptops provided by the school. Fill out the online Library Card Application, then check out at the Library. *For: Students.* Checked 2026-12-30 ❔ 🤖
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.kirtland.edu/tutoring/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.kirtland.edu/tutoring/)**: Tutoring outside class to help with your courses. By appointment; a tutor is not guaranteed for every course. Use Request a Tutor online or in your Canvas course; also through Navigate. *For: Current Kirtland students.* Checked 2026-12-30 ✅ 🤖

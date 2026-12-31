@@ -21,5 +21,5 @@ Details for each one are under its field below.
 
 ## Health, counselling and gym · 2
 
-- **[Counselling](https://www.abdn.ac.uk/students/support/services/counselling/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
-- **[Period products](https://www.abdn.ac.uk/collections/visit-us/zoology-museum/)**: Pads and tampons on campus. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.abdn.ac.uk/students/support/services/counselling/)**: Talk with a counsellor through the school. One booking at a time, at least two weeks apart; you must be in the UK at the appointment. Book on the Counselling Service's Book Appointment page. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Period products](https://www.abdn.ac.uk/collections/visit-us/zoology-museum/)**: Free period products in the toilets of the Zoology building (Zoology Museum). Take them from the ground-floor toilets of the Zoology building. *For: Students.* Checked 2026-12-30 ✅ 🤖

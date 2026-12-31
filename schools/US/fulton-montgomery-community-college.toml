@@ -7,6 +7,7 @@ name = "Tutoring"
 category = "learning"
 summary = "Tutoring outside class to help with your courses."
 who = "Students."
+how = "Go to The Commons, 1st floor of the Library Building"
 source = "https://fmcc.edu/student-experience/academic-advisement"
 checked = 2026-12-30
 found_by = "script"

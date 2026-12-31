@@ -13,12 +13,12 @@ Details for each one are under its field below.
 
 ## Papers, notes and storage · 2
 
-- **[Microsoft 365](https://www.lsu.edu/career/blog/2026/04/tech-savings-for-students.php)**: Microsoft Office apps, plus the Copilot 365 AI tool, provided to LSU students. *For: LSU students.* Checked 2026-12-31 ✅ 🤖
+- **[Microsoft 365](https://www.lsu.edu/career/blog/2026/04/tech-savings-for-students.php)**: Microsoft Office apps (listed as Copilot 365), provided free to LSU students. *For: LSU students.* Checked 2026-12-31 ✅ 🤖
 - **[TigerWare](https://tigerware.lsu.edu/Help)**: LSU's own download site for licensed software. Some titles are free and others are only discounted. Sign in at tigerware.lsu.edu and pick a title. *For: Active students, faculty and staff.* Checked 2026-12-30 ✅
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://www.lsu.edu/police/safety/campus-transit-tiger-trails.php)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Bus, shuttle or transit rides](https://www.lsu.edu/police/safety/campus-transit-tiger-trails.php)**: Free Tiger Trails bus service on and off campus, plus Campus Transit evening rides. Campus Transit door-to-door rides run 5 pm to midnight, on campus only. See LSU Parking and Transportation for stops; call 225-578-5555 for Campus Transit. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Everything else · 1
 

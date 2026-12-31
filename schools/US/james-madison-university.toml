@@ -3,10 +3,12 @@ country = "US"
 website = "https://www.jmu.edu/index.shtml"
 
 [[offers]]
-name = "Tutoring"
+name = "Computer science tutoring"
 category = "learning"
 summary = "Tutoring outside class to help with your courses."
-who = "Students."
+who = "Students enrolled in CS 149, 159, 227, 240 or 261."
+how = "TA Hours Sunday-Thursday: in a CS lab 5-9pm, online 9-11pm."
+limits = "Only for those introductory programming courses."
 source = "https://www.jmu.edu/cise/cs/tutoring.shtml"
 checked = 2026-12-30
 found_by = "script"
@@ -16,6 +18,7 @@ name = "Food pantry"
 category = "food"
 summary = "Groceries from the school's food pantry."
 who = "Students."
+how = "Visit The Union room 112, EnGeo 0302 or Memorial Hall 2105, or order in the JMU Pantry app."
 source = "https://www.jmu.edu/ssh/food/index.shtml#pantry"
 checked = 2026-12-30
 found_by = "script"
@@ -32,8 +35,9 @@ found_by = "script"
 [[offers]]
 name = "Camera and equipment loans"
 category = "hardware"
-summary = "Borrow equipment such as cameras, projectors or calculators."
+summary = "Borrow cameras, microphones, projectors, tripods, hard drives and light kits from the Libraries."
 who = "Students."
+how = "See Equipment Loans on the JMU Libraries website."
 source = "https://www.lib.jmu.edu/"
 checked = 2026-12-30
 found_by = "script"

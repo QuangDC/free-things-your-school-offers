@@ -13,11 +13,11 @@ Details for each one are under its field below.
 
 ## Papers, notes and storage · 1
 
-- **[Microsoft 365](https://www.csc.edu/technology/students/free-microsoft-office/)**: Microsoft Office apps such as Word, Excel and PowerPoint. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Microsoft 365](https://www.csc.edu/technology/students/free-microsoft-office/)**: Microsoft Office apps such as Word, Excel and PowerPoint. Up to five installs on personal devices, while your account is active. Sign in to Microsoft 365 with your campus account, then Install apps. *For: Enrolled students and employees.* Checked 2026-12-30 ✅ 🤖
 
 ## Food · 1
 
-- **[Food pantry](https://www.csc.edu/basic-needs/food/)**: Groceries from the school's food pantry. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Food pantry](https://www.csc.edu/basic-needs/food/)**: Groceries from the school's food pantry. Visit the first floor of Reta King Library (Mon 3-6pm, Tue 10am-1pm, Wed 2-4pm). *For: Students.* Checked 2026-12-30 ❔ 🤖
 
 ## Health, counselling and gym · 1
 

@@ -17,7 +17,7 @@ Details for each one are under its field below.
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://www.brcc.edu/student/student-support-services/computing/)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://www.brcc.edu/student/student-support-services/computing/)**: Laptops provided by the school. For use on campus only. Check one out at the Library. *For: Students.* Checked 2026-12-30 ❔ 🤖
 
 ## Help with classes · 1
 
@@ -25,18 +25,18 @@ Details for each one are under its field below.
 
 ## Printing · 1
 
-- **[Free printing](https://www.brcc.edu/library/library-resources/wireless-printing/)**: A number of free printed pages or free printing on campus. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Free printing](https://www.brcc.edu/library/library-resources/wireless-printing/)**: All printing at the Houff Library is free, including wireless printing. Upload files at print.princh.com with printer ID 111215, or print at the Houff Library. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://www.brcc.edu/student/shuttle/)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Bus, shuttle or transit rides](https://www.brcc.edu/student/shuttle/)**: Rides on a campus shuttle or local public transport. Routes go to Harrisonburg and Staunton; schedule may change in bad weather. Board at the Houff Student Center south entrance. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 3
 
-- **[Campus gym](https://www.brcc.edu/rec/)**: Use of the campus fitness or recreation center. *For: Students.* Checked 2026-12-30 ✅ 🤖
-- **[Counselling](https://www.brcc.edu/student/student-support-services/mental-health-wellness/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
-- **[TimelyCare](https://www.brcc.edu/student/student-support-services/mental-health-wellness/)**: Online counselling and health support. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Campus gym](https://www.brcc.edu/rec/)**: Use of the campus fitness or recreation center. Download the Facility Access App to get in free. *For: BRCC credit students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.brcc.edu/student/student-support-services/mental-health-wellness/)**: Online counselling through TimelyCare; the college has no in-house counselling. 3 free scheduled counselling sessions per year. Register with your school email on TimelyCare or in the app. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[TimelyCare](https://www.brcc.edu/student/student-support-services/mental-health-wellness/)**: Online counselling and health support. 3 free scheduled counseling sessions per year. Register with your school email on TimelyCare or download the app. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Finding a job · 1
 
-- **[Career closet](https://www.brcc.edu/student/student-support-services/career-services/career-closet-3/)**: Professional clothes for interviews and career events. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Career closet](https://www.brcc.edu/student/student-support-services/career-services/career-closet-3/)**: Professional clothes for interviews and career events. Visit the Career Closet in the Student Success Center, first floor of Houff Student Center. *For: BRCC students and alumni.* Checked 2026-12-30 ✅ 🤖

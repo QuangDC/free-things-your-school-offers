@@ -7,4 +7,4 @@
 
 ## Help with classes · 1
 
-- **[Tutoring](https://elgin.edu/student-services/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://elgin.edu/student-services/)**: Free tutoring in over 50 subjects. *For: Students.* Checked 2026-12-30 ✅ 🤖

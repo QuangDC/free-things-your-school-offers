@@ -7,4 +7,4 @@
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://libguides.cvtc.edu/home)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Laptops for students](https://libguides.cvtc.edu/home)**: Laptops provided by the school. 2-week loans, subject to availability. Ask CVTC Academic Support (Technology Skills Specialist) or the library. *For: Students.* Checked 2026-12-30 ✅ 🤖

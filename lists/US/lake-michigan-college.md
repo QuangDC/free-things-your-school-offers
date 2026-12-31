@@ -5,14 +5,14 @@
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Design, art, film and media · 1
+## Science, maths and data · 1
 
-- **[Camera and equipment loans](https://www.lakemichigancollege.edu/StudentSupport)**: Borrow equipment such as cameras, projectors or calculators. *For: Students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
+- **[Calculator loans](https://www.lakemichigancollege.edu/StudentSupport)**: Registered students can borrow a calculator for classes. Pick up in person at the Benton Harbor campus. Use the loaner laptop or calculator request form. *For: Registered LMC students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://www.lakemichigancollege.edu/StudentSupport)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://www.lakemichigancollege.edu/StudentSupport)**: Laptops provided by the school. Pick up in person at the Benton Harbor campus. Use the loaner laptop request form. *For: Registered LMC students.* Checked 2026-12-30 ❔ 🤖
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.lakemichigancollege.edu/mylmc/tutoring)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.lakemichigancollege.edu/mylmc/tutoring)**: Tutoring outside class to help with your courses. Writing help is through the Writing Lab; nursing tutoring through the nursing department. Complete a Tutoring Request, or call (269) 927-8750; NetTutor is in Canvas. *For: Current Lake Michigan College students.* Checked 2026-12-30 ✅ 🤖

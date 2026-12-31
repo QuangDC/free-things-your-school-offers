@@ -5,8 +5,10 @@ website = "https://www.fgcu.edu/"
 [[offers]]
 name = "Bus, shuttle or transit rides"
 category = "transport"
-summary = "Rides on a campus shuttle or local public transport."
-who = "Students."
+summary = "Free Town Center shuttle for students, plus the Eagle Express between campus and housing."
+who = "FGCU students."
+how = "Board at Palmetto Hall in SoVi or the Ackert Community Center in NLV."
+limits = "Fall and spring only; no Town Center shuttle in finals week. LeeTran buses cost a reduced fare."
 source = "https://www.fgcu.edu/studentlife/gettingaround"
 checked = 2026-12-30
 found_by = "script"

@@ -13,7 +13,7 @@ Details for each one are under its field below.
 
 ## Papers, notes and storage · 1
 
-- **[Microsoft 365](https://www.haywood.edu/information-technology/index.php)**: Microsoft Office apps such as Word, Excel and PowerPoint. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
+- **[Microsoft 365](https://www.haywood.edu/information-technology/index.php)**: Microsoft Office apps such as Word, Excel and PowerPoint. Up to 5 personal computers. Download and install Microsoft 365; call the Help Desk at 828-565-4009 if it fails. *For: Currently enrolled students and employees.* Checked 2026-12-30 ✅ 🤖
 
 ## Finding a job · 1
 

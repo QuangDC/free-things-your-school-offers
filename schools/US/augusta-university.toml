@@ -5,8 +5,9 @@ website = "https://www.augusta.edu/"
 [[offers]]
 name = "Tutoring"
 category = "learning"
-summary = "Tutoring outside class to help with your courses."
+summary = "Free tutoring from fellow students in the SciMath Tutoring Center."
 who = "Students."
+limits = "Only for biology, chemistry, math, physics and statistics courses."
 source = "https://www.augusta.edu/scimath/scimath-tutoring-center.php"
 checked = 2026-12-30
 found_by = "script"

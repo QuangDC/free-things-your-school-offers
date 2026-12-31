@@ -14,8 +14,8 @@ found_by = "script"
 [[offers]]
 name = "Bus, shuttle or transit rides"
 category = "transport"
-summary = "Rides on a campus shuttle or local public transport."
-who = "Students."
+summary = "Free travel on the UniLink bus network."
+who = "Students living in university-owned halls in Southampton"
 source = "https://www.southampton.ac.uk/student-life/accommodation"
 checked = 2026-12-30
 found_by = "script"

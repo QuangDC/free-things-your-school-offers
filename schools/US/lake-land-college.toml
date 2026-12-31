@@ -3,19 +3,12 @@ country = "US"
 website = "https://www.lakelandcollege.edu/"
 
 [[offers]]
-name = "Microsoft 365"
-category = "software"
-summary = "Microsoft Office apps such as Word, Excel and PowerPoint."
-who = "Students."
-source = "https://www.lakelandcollege.edu/bookstore/office-365-education-software/"
-checked = 2026-12-30
-found_by = "script"
-
-[[offers]]
 name = "Tutoring"
 category = "learning"
 summary = "Tutoring outside class to help with your courses."
 who = "Students."
+how = "Call 217-234-5301, email studentsuccess@lakelandcollege.edu or walk in at Webb Hall 130."
+limits = "Online sessions through Zoom by appointment."
 source = "https://www.lakelandcollege.edu/student-success-center/tutoring/"
 checked = 2026-12-30
 found_by = "script"
@@ -24,16 +17,20 @@ found_by = "script"
 name = "Campus gym"
 category = "health"
 summary = "Use of the campus fitness or recreation center."
-who = "Students and staff."
+who = "Students, faculty and staff."
+how = "Use your Laker ID to enter the lower-level Fitness Center."
+limits = "Page describes the Effingham Technology Center fitness center; Laker ID required."
 source = "https://www.lakelandcollege.edu/effingham-technology-center-etc/"
 checked = 2026-12-30
 found_by = "script"
 
 [[offers]]
-name = "Camera and equipment loans"
+name = "Laptop, hotspot and calculator loans"
 category = "hardware"
-summary = "Borrow equipment such as cameras, projectors or calculators."
+summary = "Borrow a laptop, Mi-Fi hotspot or graphing calculator for the semester."
 who = "Students."
+how = "Bring your student ID to the Library Circulation Desk."
+limits = "First come, first served; due the same day textbooks are due."
 source = "https://www.lakelandcollege.edu/library/library-faqs/"
 checked = 2026-12-30
 found_by = "script"

@@ -17,9 +17,9 @@ Details for each one are under its field below.
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://www.coastline.edu/student-services/basic-needs/index.php)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Bus, shuttle or transit rides](https://www.coastline.edu/student-services/basic-needs/index.php)**: Free Coastline bus pass with unlimited rides on OC Bus local fixed routes. Local fixed routes only; OC Express routes cost extra. Get the Coastline Bus Pass through Basic Needs. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 2
 
 - **[Mental health services](https://www.coastline.edu/student-services/health-services/student-mental-health-services.php)**: Counselling and mental health support in person or by video for Coastline students, provided at no cost. Only for enrolled students; weekday services; no walk-ins or after-hours emergencies; winter closure. *For: Enrolled Coastline College students.* Checked 2026-12-31 ✅ 🤖
-- **[TimelyCare](https://www.coastline.edu/student-services/health-services/timelycare.php)**: Online counselling and health support. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[TimelyCare](https://www.coastline.edu/student-services/health-services/timelycare.php)**: Online counselling and health support. 12 sessions per year; visits only from within the United States. Register at TimelyCare.com using your legal name as listed in Banner. *For: Enrolled Coastline College students.* Checked 2026-12-30 ✅ 🤖

@@ -7,12 +7,12 @@
 
 ## Design, art, film and media · 1
 
-- **[Camera and equipment loans](https://www.fdtc.edu/library/services/)**: Borrow equipment such as cameras, projectors or calculators. *For: Students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
+- **[Camera and equipment loans](https://www.fdtc.edu/library/services/)**: Borrow calculators, Wi-Fi hotspots and models from the library. Calculators and hotspots: one semester. Models: 3 weeks. Loss is charged. Complete a Technology Request Form and use your FDTC ID card. *For: Students enrolled in an academic program.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://www.fdtc.edu/library/services/)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://www.fdtc.edu/library/services/)**: Borrow a laptop for a semester. 1 semester, renewable while enrolled; lost or damaged items are charged. Complete a Technology Request Form and use your FDTC ID card. *For: Students enrolled in an academic program.* Checked 2026-12-30 ❔ 🤖
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.fdtc.edu/tutoring-resources/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.fdtc.edu/tutoring-resources/)**: Free 24/7 online tutoring through Tutor.com, with writing feedback. Open Tutor.com as described on the tutoring page. *For: FDTC students.* Checked 2026-12-30 ✅ 🤖

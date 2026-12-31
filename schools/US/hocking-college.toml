@@ -7,6 +7,7 @@ name = "Tutoring"
 category = "learning"
 summary = "Tutoring outside class to help with your courses."
 who = "Students."
+how = "Walk in or book at the Academic Success Center, first floor of Davidson Hall"
 source = "https://www.hocking.edu/academic-support"
 checked = 2026-12-30
 found_by = "script"

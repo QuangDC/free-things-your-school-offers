@@ -5,8 +5,9 @@ website = "https://www.maryvillecollege.edu/"
 [[offers]]
 name = "Counselling"
 category = "health"
-summary = "Talk with a counsellor through the school."
+summary = "Free short-term counselling on campus, plus free online therapy and a 24/7 helpline through Uwill."
 who = "Students."
+limits = "Counseling Center: up to 8 sessions a semester, 16 per academic year."
 source = "https://www.maryvillecollege.edu/campus-life/mccares/"
 checked = 2026-12-30
 found_by = "script"

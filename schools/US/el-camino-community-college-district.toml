@@ -5,8 +5,10 @@ website = "https://www.elcamino.edu/"
 [[offers]]
 name = "Food pantry"
 category = "food"
-summary = "Groceries from the school's food pantry."
-who = "Students."
+summary = "Free groceries and toiletries from the Warrior Pantry."
+who = "Students enrolled in at least 1 unit."
+how = "Submit the Basic Needs Intake Form, then visit the Basic Needs Center at Parking Lot L."
+limits = "A new intake form is needed each semester."
 source = "https://www.elcamino.edu/support/resources/basics/warrior-pantry/index.php"
 checked = 2026-12-30
 found_by = "script"
@@ -14,8 +16,9 @@ found_by = "script"
 [[offers]]
 name = "Microsoft 365"
 category = "software"
-summary = "Microsoft Office apps such as Word, Excel and PowerPoint."
+summary = "Select Microsoft Office 365 online apps, including Outlook, Word, Excel and PowerPoint."
 who = "Students."
+limits = "Select online applications and services only."
 source = "https://www.elcamino.edu/departments/its/student-resources.php"
 checked = 2026-12-30
 found_by = "script"

@@ -6,25 +6,31 @@ website = "https://www.montcalm.edu/"
 name = "Tutoring"
 category = "learning"
 summary = "Tutoring outside class to help with your courses."
-who = "Students."
+who = "Currently enrolled MCC students."
+how = "Request a tutor by appointment, or use NetTutor in Canvas."
+limits = "One-on-one: up to one hour per week per course."
 source = "https://www.montcalm.edu/campus-life/student-services-resources/tutoring/"
 checked = 2026-12-30
 found_by = "script"
 
 [[offers]]
-name = "Campus gym"
+name = "Gym, pool and fitness center"
 category = "health"
-summary = "Use of the campus fitness or recreation center."
-who = "Students."
+summary = "Free use of the gym, pool and fitness center."
+who = "Students enrolled in credit classes."
+how = "Get a student ID card from Student Services after drop-add."
+limits = "During scheduled times."
 source = "https://www.montcalm.edu/campus-life/clubs-activities-and-programs/"
 checked = 2026-12-30
 found_by = "script"
 
 [[offers]]
-name = "Laptops for students"
+name = "In-library laptops"
 category = "hardware"
-summary = "Laptops provided by the school."
+summary = "Borrow a laptop to use inside the library."
 who = "Students."
+how = "Ask at the library Reference Desk."
+limits = "For use within the library only."
 source = "https://www.montcalm.edu/campus-life/student-services-resources/library/"
 checked = 2026-12-30
 found_by = "script"

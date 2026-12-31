@@ -21,4 +21,4 @@ Details for each one are under its field below.
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://calbaptist.edu/life-at-cbu/student-support-services/university-card-services/transportation-programs)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Bus, shuttle or transit rides](https://calbaptist.edu/life-at-cbu/student-support-services/university-card-services/transportation-programs)**: Free rides on Riverside Transit Agency buses with a mobile U-Pass. RTA buses; requests take 5 to 7 business days. Request the RTA U-Pass once, then use the RTA GoMobile app. *For: Students registered for classes that semester.* Checked 2026-12-30 ✅ 🤖

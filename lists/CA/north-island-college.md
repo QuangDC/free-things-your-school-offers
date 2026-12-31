@@ -7,4 +7,4 @@
 
 ## Help with classes · 1
 
-- **[Tutoring](https://library.nic.bc.ca/PeerTutoring)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://library.nic.bc.ca/PeerTutoring)**: Tutoring outside class to help with your courses. 1 hour per subject or skill area per week, depending on tutor availability. *For: Students.* Checked 2026-12-30 ✅ 🤖

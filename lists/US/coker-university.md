@@ -17,5 +17,5 @@ Details for each one are under its field below.
 
 ## Health, counselling and gym · 2
 
-- **[Campus gym](https://www.coker.edu/student-experience/student-success-center/commuter-student-resources/)**: Use of the campus fitness or recreation center. *For: Students.* Checked 2026-12-30 ✅ 🤖
-- **[Counselling](https://www.coker.edu/offices-services/campus-services/center-for-health-wellness/counseling-services/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Campus gym](https://www.coker.edu/student-experience/student-success-center/commuter-student-resources/)**: Use of the campus fitness or recreation center. Show your student ID at the DeLoach Center. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.coker.edu/offices-services/campus-services/center-for-health-wellness/counseling-services/)**: Talk with a counsellor through the school. Email healthservices@coker.edu for an appointment, or walk in (first come, first served). *For: Students.* Checked 2026-12-30 ✅ 🤖

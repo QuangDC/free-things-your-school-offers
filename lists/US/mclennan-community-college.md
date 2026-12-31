@@ -7,4 +7,4 @@
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.mclennan.edu/counseling/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.mclennan.edu/counseling/)**: Talk with a counsellor through the school. Math and Wellness Building, room 225B; 254-299-8210 or counseling@mclennan.edu. *For: Currently enrolled MCC and University Center students.* Checked 2026-12-30 ✅ 🤖

@@ -7,14 +7,14 @@
 
 ## Software and subscriptions · 6
 
-[Adobe Creative Cloud](https://www.jsums.edu/informationtechnology/dit-software/), [Adobe Express](https://www.jsums.edu/informationtechnology/dit-software/), [Google Education Suite](https://www.jsums.edu/informationtechnology/dit-software/), [Grammarly](https://www.jsums.edu/informationtechnology/dit-software/), [Microsoft 365](https://www.jsums.edu/informationtechnology/microsoft-office-365/), [SPSS Statistics](https://www.jsums.edu/informationtechnology/dit-software/)
+[Adobe Creative Cloud](https://www.jsums.edu/informationtechnology/dit-software/), [Adobe Express](https://www.jsums.edu/informationtechnology/dit-software/), [Google Education Suite](https://www.jsums.edu/informationtechnology/dit-software/), [Grammarly Premium](https://www.jsums.edu/informationtechnology/dit-software/), [Microsoft 365](https://www.jsums.edu/informationtechnology/microsoft-office-365/), [SPSS Statistics](https://www.jsums.edu/informationtechnology/dit-software/)
 
 Details for each one are under its field below.
 
 ## Design, art, film and media · 2
 
 - **[Adobe Creative Cloud](https://www.jsums.edu/informationtechnology/dit-software/)**: Adobe creative suite with Photoshop, Illustrator, Premiere Pro, InDesign and more. Access is limited to Mass Communication and Art students. Contact the JSU IT Help Desk for access instructions, installation and licensing support. *For: Mass Communication and Art students.* Checked 2026-12-31 ❔ 🤖
-- **[Adobe Express](https://www.jsums.edu/informationtechnology/dit-software/)**: Adobe's online tool for quick designs and video. *For: Students and staff.* Checked 2026-12-30 ❔ 🤖
+- **[Adobe Express](https://www.jsums.edu/informationtechnology/dit-software/)**: Adobe's online tool for quick designs and video. Log in to The JSU Experience from jsums.edu and click the Adobe Express icon. *For: Students, faculty and staff.* Checked 2026-12-30 ❔ 🤖
 
 ## Science, maths and data · 1
 
@@ -22,11 +22,11 @@ Details for each one are under its field below.
 
 ## Writing, languages, journalism and humanities · 1
 
-- **[Grammarly](https://www.jsums.edu/informationtechnology/dit-software/)**: Paid version of the writing assistant. *For: Students.* Also for: AI tools. Checked 2026-12-30 ✅ 🤖
+- **[Grammarly Premium](https://www.jsums.edu/informationtechnology/dit-software/)**: Paid version of the writing assistant. Not for undergraduates; access is limited and must be requested. Ask JSU IT Support (support@jsums.edu) for access. *For: Graduate and research students (also faculty).* Also for: AI tools. Checked 2026-12-30 ✅ 🤖
 
 ## Papers, notes and storage · 1
 
-- **[Microsoft 365](https://www.jsums.edu/informationtechnology/microsoft-office-365/)**: Microsoft Office apps such as Word, Excel and PowerPoint. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
+- **[Microsoft 365](https://www.jsums.edu/informationtechnology/microsoft-office-365/)**: Microsoft Office apps such as Word, Excel and PowerPoint. Sign in at portal.office.com with your JSU student email and NetID password. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
 
 ## Food · 1
 

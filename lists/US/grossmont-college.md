@@ -11,9 +11,9 @@
 
 Details for each one are under its field below.
 
-## Design, art, film and media · 1
+## Science, maths and data · 1
 
-- **[Camera and equipment loans](https://www.grossmont.edu/library/for-students.php)**: Borrow equipment such as cameras, projectors or calculators. *For: Students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
+- **[Calculator and hotspot loans](https://www.grossmont.edu/library/for-students.php)**: Borrow WiFi hotspots, calculators, laptops or Chromebooks from the library. *For: Students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
 
 ## Papers, notes and storage · 1
 
@@ -25,4 +25,4 @@ Details for each one are under its field below.
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.grossmont.edu/student-support/index.php)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.grossmont.edu/student-support/index.php)**: Tutoring outside class to help with your courses. Schedule an appointment or join a drop-in Zoom session. *For: Currently enrolled students.* Checked 2026-12-30 ✅ 🤖

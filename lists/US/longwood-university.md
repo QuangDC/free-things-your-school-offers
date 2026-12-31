@@ -13,7 +13,7 @@ Details for each one are under its field below.
 
 ## Design, art, film and media · 1
 
-- **[Camera and equipment loans](https://libguides.longwood.edu/home/borrowing)**: Borrow equipment such as cameras, projectors or calculators. *For: Students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
+- **[Camera and equipment loans](https://libguides.longwood.edu/home/borrowing)**: Borrow technology such as projectors and laptops from Greenwood Library. 7-day loan, not renewable; up to 2 pieces of technology; late fees possible. Borrow at Greenwood Library with your Lancer Card. *For: Students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
 
 ## Papers, notes and storage · 1
 
@@ -21,4 +21,4 @@ Details for each one are under its field below.
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://libguides.longwood.edu/home/borrowing)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://libguides.longwood.edu/home/borrowing)**: Laptops provided by the school. 7-day loan, not renewable; up to 2 pieces of technology; late fees possible. Borrow at Greenwood Library with your Lancer Card. *For: Students.* Checked 2026-12-30 ❔ 🤖

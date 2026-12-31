@@ -21,4 +21,4 @@ Details for each one are under its field below.
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://libguides.hope.edu/tech-lending)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://libguides.hope.edu/tech-lending)**: Laptops provided by the school. 24-hour loan; $0.50 per hour if overdue. Borrow at the Circulation Desk, Van Wylen Library, first floor. *For: Hope students, faculty and staff.* Checked 2026-12-30 ❔ 🤖

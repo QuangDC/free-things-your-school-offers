@@ -13,9 +13,9 @@ Details for each one are under its field below.
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://www.coastalalabama.edu/student-services/student-services-faqs/)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://www.coastalalabama.edu/student-services/student-services-faqs/)**: Borrow a laptop from the college library, for use in the library or as a month-long checkout. In-library loan or month-long checkout. Borrow from a campus library; for a long-term laptop see the Library Services Canvas page. *For: Students.* Checked 2026-12-30 ❔ 🤖
 
 ## Help with classes · 2
 
 - **[Tutor.com](https://www.coastalalabama.edu/student-services/tutoring/)**: Live online tutoring. *For: Students.* Checked 2026-12-30 ✅ 🤖
-- **[Tutoring](https://www.coastalalabama.edu/student-services/tutoring/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.coastalalabama.edu/student-services/tutoring/)**: Tutoring outside class to help with your courses. On-campus tutoring at six campuses, four days a week. *For: Students.* Checked 2026-12-30 ✅ 🤖

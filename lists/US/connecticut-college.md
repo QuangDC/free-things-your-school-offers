@@ -17,8 +17,8 @@ Details for each one are under its field below.
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.conncoll.edu/academics/office-of-academic-support/academic-resource-center/peer-tutoring/index.html)**: Tutoring outside class to help with your courses. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.conncoll.edu/academics/office-of-academic-support/academic-resource-center/peer-tutoring/index.html)**: Tutoring outside class to help with your courses. Contact the ARC (arc@conncoll.edu) for drop-in times, or send the individual tutor request form. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://www.conncoll.edu/campus-life/transportation/)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Bus, shuttle or transit rides](https://www.conncoll.edu/campus-life/transportation/)**: Free SEAT passes for all fixed-route bus services. Download a pass in the Token Transit app each time you ride. *For: Students.* Checked 2026-12-30 ✅ 🤖

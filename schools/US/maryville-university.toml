@@ -5,8 +5,9 @@ website = "https://www.maryville.edu/"
 [[offers]]
 name = "Tutoring"
 category = "learning"
-summary = "Tutoring outside class to help with your courses."
+summary = "Free 24/7 online tutoring through Tutor.com, plus Maryville peer tutors."
 who = "Students."
+how = "Use the Tutor.com dashboard; email peertutors@maryville.edu or call 314-529-9477."
 source = "https://www.maryville.edu/fye/peer-tutoring/"
 checked = 2026-12-30
 found_by = "script"
@@ -14,8 +15,10 @@ found_by = "script"
 [[offers]]
 name = "Laptops for students"
 category = "hardware"
-summary = "Laptops provided by the school."
+summary = "Loaner laptops from the University Library."
 who = "Students."
+how = "Check out in person at the University Library."
+limits = "One week (whole semester for tech majors); first come first served, no renewals or shipping."
 source = "https://www.maryville.edu/technology-requirements/"
 checked = 2026-12-30
 found_by = "script"

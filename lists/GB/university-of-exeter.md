@@ -25,12 +25,12 @@ Details for each one are under its field below.
 
 ## Papers, notes and storage · 1
 
-- **[Microsoft 365](https://www.exeter.ac.uk/departments/it/help/new/microsoftoffice/)**: Microsoft Office apps such as Word, Excel and PowerPoint. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Microsoft 365](https://www.exeter.ac.uk/departments/it/help/new/microsoftoffice/)**: Microsoft Office apps such as Word, Excel and PowerPoint. Up to 5 devices, for the length of your course. Sign in to Office 365 with your University email and click Install. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://www.exeter.ac.uk/departments/library/loanlaptops/)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Laptops for students](https://www.exeter.ac.uk/departments/library/loanlaptops/)**: Laptops provided by the school. 24 hours or 1 week, one at a time, no renewal; Penryn has a different service. Use the self-service lockers at the Forum or Haighton library with your University Card. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.exeter.ac.uk/students/wellbeing/devon/support/counselling/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.exeter.ac.uk/students/wellbeing/devon/support/counselling/)**: Talk with a counsellor through the school. Complete the short wellbeing form, then use the emailed link to book. *For: Students.* Checked 2026-12-30 ✅ 🤖

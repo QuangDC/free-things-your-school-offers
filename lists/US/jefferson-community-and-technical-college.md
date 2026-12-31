@@ -21,7 +21,7 @@ Details for each one are under its field below.
 
 ## Papers, notes and storage · 1
 
-- **[Microsoft 365](https://jefferson.kctcs.edu/current-students/faqs/technical/index.aspx)**: Full version of Microsoft Office 365 Pro Plus that students can install on their own computers and phones. Up to 5 devices. Works only while enrolled in at least one class at a KCTCS college. *For: Students currently enrolled in a course at a KCTCS college.* Checked 2026-12-31 ✅ 🤖
+- **[Microsoft 365](https://jefferson.kctcs.edu/current-students/faqs/technical/index.aspx)**: Full version of Microsoft Office 365 Pro Plus that students can install on their own computers and phones. Up to 5 devices. Works only while enrolled in at least one class at a KCTCS college. Sign in to your KCTCS student email or the Microsoft Office Portal and choose Install. *For: Students currently enrolled in a course at a KCTCS college.* Checked 2026-12-31 ✅ 🤖
 
 ## Help with classes · 1
 
@@ -29,7 +29,7 @@ Details for each one are under its field below.
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://jefferson.kctcs.edu/current-students/counseling/index.aspx)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://jefferson.kctcs.edu/current-students/counseling/index.aspx)**: Talk with a counsellor through the school. Short-term individual care. Fill out the Counseling/Wellness Form. *For: All Jefferson students.* Checked 2026-12-30 ✅ 🤖
 
 ## Everything else · 1
 

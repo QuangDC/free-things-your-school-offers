@@ -16,6 +16,7 @@ name = "Counselling"
 category = "health"
 summary = "Talk with a counsellor through the school."
 who = "Students."
+how = "Schedule a virtual session through the Student Resource Center"
 source = "https://galencollege.edu/experience/student-experience/first-quarter-experience"
 checked = 2026-12-30
 found_by = "script"

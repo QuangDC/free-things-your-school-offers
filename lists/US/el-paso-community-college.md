@@ -13,4 +13,4 @@ Details for each one are under its field below.
 
 ## Health, counselling and gym · 1
 
-- **[TalkCampus](https://www.epcc.edu/Services/EPCC-Cares/talkcampus)**: Online peer support between students. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[TalkCampus](https://www.epcc.edu/Services/EPCC-Cares/talkcampus)**: Free anonymous 24/7 peer support app, with the option to reach a therapist. Not an emergency service. Download TalkCampus and sign up with your EPCC email. *For: EPCC students.* Checked 2026-12-30 ❔ 🤖

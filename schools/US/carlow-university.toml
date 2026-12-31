@@ -3,10 +3,11 @@ country = "US"
 website = "https://www.carlow.edu/"
 
 [[offers]]
-name = "Bus, shuttle or transit rides"
+name = "U-Pass public transit"
 category = "transport"
-summary = "Rides on a campus shuttle or local public transport."
-who = "Students."
+summary = "Unlimited, fare-free rides on Pittsburgh Regional Transit."
+who = "Carlow students"
+how = "Use the mobile U-Pass program (see the U-Pass page)."
 source = "https://www.carlow.edu/student-life/campus-life/parking-public-transportation/"
 checked = 2026-12-30
 found_by = "script"

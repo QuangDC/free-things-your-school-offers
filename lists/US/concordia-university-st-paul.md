@@ -13,5 +13,5 @@ Details for each one are under its field below.
 
 ## Help with classes · 2
 
-- **[Brainfuse](https://library.csp.edu/tutor/brainfuse)**: Live online tutoring. *For: Students.* Checked 2026-12-30 ✅ 🤖
-- **[Tutoring](https://library.csp.edu/tutor/peer)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Brainfuse](https://library.csp.edu/tutor/brainfuse)**: Live online tutoring. 20 hours per month. Click Access Brainfuse on the library page and sign in with your CSP email. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://library.csp.edu/tutor/peer)**: Tutoring outside class to help with your courses. Up to 6 hours or 3 sessions per week. Book in Navigate at least 24 hours ahead under Peer Tutoring Support. *For: Students.* Checked 2026-12-30 ✅ 🤖

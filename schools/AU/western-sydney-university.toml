@@ -43,10 +43,12 @@ source = "https://www.westernsydney.edu.au/orientation/new-student-hub/systems"
 checked = 2026-12-30
 
 [[offers]]
-name = "Tutoring"
+name = "Tutoring for Success (Indigenous students)"
 category = "learning"
-summary = "Tutoring outside class to help with your courses."
-who = "Students."
+summary = "Free individual or group tutoring for eligible Indigenous students, plus extra exam-preparation hours."
+who = "Eligible Indigenous students at Western Sydney University or The College"
+how = "Apply through the online TFS application form."
+limits = "Up to 1 hour a week per subject, maximum 4 hours a week; eligibility and approval required."
 source = "https://www.westernsydney.edu.au/badanami/tutoring"
 checked = 2026-12-30
 found_by = "script"

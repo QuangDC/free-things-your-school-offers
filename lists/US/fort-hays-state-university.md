@@ -13,7 +13,7 @@ Details for each one are under its field below.
 
 ## Design, art, film and media · 1
 
-- **[Camera and equipment loans](https://www.fhsu.edu/library/tlc/technology-checkout)**: Borrow equipment such as cameras, projectors or calculators. *For: Students and staff.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
+- **[Camera and equipment loans](https://www.fhsu.edu/library/tlc/technology-checkout)**: Borrow equipment such as cameras, projectors or calculators. 72-hour loans; late returns are fined. Check out at the Tebo Library Welcome Desk with your FHSU ID; reserve up to two weeks ahead. *For: Students and staff.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
 
 ## Engineering and architecture · 1
 
@@ -29,7 +29,7 @@ Details for each one are under its field below.
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://www.fhsu.edu/library/collections/borrowing)**: Laptops provided by the school. *For: Students and staff.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://www.fhsu.edu/library/collections/borrowing)**: Laptops provided by the school. 72-hour loans; late returns are fined. Check out at the Tebo Library Welcome Desk with your Tiger Card. *For: Students and staff.* Checked 2026-12-30 ❔ 🤖
 
 ## Help with classes · 1
 

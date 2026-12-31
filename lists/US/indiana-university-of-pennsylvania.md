@@ -7,7 +7,7 @@
 
 ## Design, art, film and media · 1
 
-- **[Camera and equipment loans](https://www.iup.edu/library/departments/access-services/index.html)**: Borrow equipment such as cameras, projectors or calculators. *For: Students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
+- **[Camera and equipment loans](https://www.iup.edu/library/departments/access-services/index.html)**: Borrow cameras, laptops and other equipment from the library. Ask at the library Circulation Desk, 724-357-2340. *For: Students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
 
 ## Laptops and equipment to borrow · 1
 
@@ -15,4 +15,4 @@
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.iup.edu/university-college/success-programs/tutoring-schedules/index.html)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.iup.edu/university-college/success-programs/tutoring-schedules/index.html)**: Tutoring outside class to help with your courses. Walk in to 103 Stabley Library, or open Tutor.com from your course page on D2L. *For: Currently enrolled IUP students.* Checked 2026-12-30 ✅ 🤖

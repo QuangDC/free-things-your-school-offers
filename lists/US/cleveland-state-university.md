@@ -11,9 +11,9 @@
 
 Details for each one are under its field below.
 
-## Design, art, film and media · 1
+## Science, maths and data · 1
 
-- **[Camera and equipment loans](https://www.csuohio.edu/services-for-students/mobile-campus)**: Borrow equipment such as cameras, projectors or calculators. *For: Students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ✅ 🤖
+- **[Calculator loans](https://www.csuohio.edu/services-for-students/mobile-campus)**: Borrow TI-30XS scientific or TI-84 graphing calculators from Mobile Campus at no cost. First-come; return at semester end; no loans during breaks; fees if damaged or not returned. Sign the Mobile Campus agreement form and pick up in Student Center room SC128A. *For: Currently registered CSU students in good standing.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ✅ 🤖
 
 ## Papers, notes and storage · 1
 
@@ -21,8 +21,8 @@ Details for each one are under its field below.
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://www.csuohio.edu/services-for-students/mobile-campus)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Laptops for students](https://www.csuohio.edu/services-for-students/mobile-campus)**: Borrow HP laptops or MacBook Airs from Mobile Campus at no cost. First-come; return at semester end; no loans during breaks; fees if damaged or not returned. Sign the Mobile Campus agreement form and pick up in Student Center room SC128A. *For: Currently registered CSU students in good standing.* Checked 2026-12-30 ✅ 🤖
 
 ## Printing · 1
 
-- **[Free printing](https://www.csuohio.edu/services-for-students/lab-printing)**: A number of free printed pages or free printing on campus. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Free printing](https://www.csuohio.edu/services-for-students/lab-printing)**: A number of free printed pages or free printing on campus. 2,000 black-and-white or 160 color pages per semester; unused pages do not carry over. *For: Students.* Checked 2026-12-30 ✅ 🤖

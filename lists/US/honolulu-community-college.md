@@ -17,5 +17,5 @@ Details for each one are under its field below.
 
 ## Health, counselling and gym · 2
 
-- **[Counselling](https://www.honolulu.hawaii.edu/services/wellness-center/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
-- **[Period products](https://www.honolulu.hawaii.edu/services/family-support-basic-needs/)**: Pads and tampons on campus. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.honolulu.hawaii.edu/services/wellness-center/)**: Talk with a counsellor through the school. Short-term counseling only. Visit Building 5, Room 117, call (808) 845-9180, or book on STAR Balance. *For: Currently enrolled HonCC students.* Checked 2026-12-30 ✅ 🤖
+- **[Period products](https://www.honolulu.hawaii.edu/services/family-support-basic-needs/)**: Pads and tampons on campus. Take them from the stocked restrooms in buildings on the Dillingham Campus. *For: Students.* Checked 2026-12-30 ✅ 🤖

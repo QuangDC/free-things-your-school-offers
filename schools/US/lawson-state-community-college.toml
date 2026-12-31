@@ -5,17 +5,19 @@ website = "https://www.lawsonstate.edu/"
 [[offers]]
 name = "Tutoring"
 category = "learning"
-summary = "Tutoring outside class to help with your courses."
+summary = "Free tutoring, including Tutor.com online tutoring."
 who = "Students."
+how = "Open Support Services on the Student Resources page."
 source = "https://www.lawsonstate.edu/current_students/student_resources.aspx"
 checked = 2026-12-30
 found_by = "script"
 
 [[offers]]
-name = "Career closet"
+name = "Cougar Clothing Closet"
 category = "career"
-summary = "Professional clothes for interviews and career events."
+summary = "The college's clothing closet, one of its student support services."
 who = "Students."
+how = "See Support Services on the Student Resources page."
 source = "https://www.lawsonstate.edu/current_students/student_resources.aspx"
 checked = 2026-12-30
 found_by = "script"
@@ -24,7 +26,9 @@ found_by = "script"
 name = "Laptops for students"
 category = "hardware"
 summary = "Laptops provided by the school."
-who = "Students."
+who = "Full-time degree or certificate students with financial need and no reliable laptop."
+how = "Submit a Laptop Loaner Program application."
+limits = "Semester loan; approval needed; lost or damaged laptops can be charged."
 source = "https://www.lawsonstate.edu/current_students/student_resources.aspx"
 checked = 2026-12-30
 found_by = "script"

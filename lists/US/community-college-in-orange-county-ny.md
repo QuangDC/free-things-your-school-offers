@@ -13,7 +13,7 @@ Details for each one are under its field below.
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://sunyorange.edu/library/using/borrowing.html)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Chromebook loans](https://sunyorange.edu/library/using/borrowing.html)**: Borrow an HP Chromebook from the library for a whole semester. While supplies last; due at the end of each semester. Bring photo ID and class schedule and sign the form at a library circulation desk. *For: Currently enrolled students.* Checked 2026-12-30 ❔ 🤖
 
 ## Getting around · 1
 
@@ -21,4 +21,4 @@ Details for each one are under its field below.
 
 ## Health, counselling and gym · 1
 
-- **[TimelyCare](https://sunyorange.edu/wellness/timelycare/index.html)**: Online counselling and health support. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[TimelyCare](https://sunyorange.edu/wellness/timelycare/index.html)**: Online counselling and health support. Scheduled counselling: 6 visits per year. Visit timelycare.com/sunyorange or download the app. *For: Students.* Checked 2026-12-30 ✅ 🤖

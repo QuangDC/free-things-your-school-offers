@@ -7,4 +7,4 @@
 
 ## Food · 1
 
-- **[Food pantry](https://irsc.edu/student-life/health-wellness/)**: Groceries from the school's food pantry. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Food pantry](https://irsc.edu/student-life/health-wellness/)**: Groceries from the school's food pantry. Visit the Student Wellness Center (Massey Campus, U-Building) or Pruitt Campus J-111. *For: Currently enrolled students.* Checked 2026-12-30 ✅ 🤖

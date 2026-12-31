@@ -35,8 +35,9 @@ checked = 2026-12-30
 [[offers]]
 name = "Bus, shuttle or transit rides"
 category = "transport"
-summary = "Rides on a campus shuttle or local public transport."
+summary = "Free shuttle from UCC Park and Ride sites."
 who = "Students and staff."
+limits = "Park and Ride sites only; Black Ash runs in term time only"
 source = "https://www.ucc.ie/en/build/commuting/"
 checked = 2026-12-30
 found_by = "script"

@@ -13,7 +13,7 @@ Details for each one are under its field below.
 
 ## Writing, languages, journalism and humanities · 1
 
-- **[New York Times](https://aclibrary.austincollege.edu/nytimespass)**: Digital access to the New York Times. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[New York Times](https://aclibrary.austincollege.edu/nytimespass)**: Digital access to the New York Times. Activate the pass at myaccount.nytimes.com/grouppass/access; first create the account on the AC network. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Papers, notes and storage · 2
 

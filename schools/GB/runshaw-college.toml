@@ -7,6 +7,7 @@ name = "Food pantry"
 category = "food"
 summary = "Groceries from the school's food pantry."
 who = "Students and staff."
+limits = "Page describes it as open in the lead-up to Christmas; food bank stock depends on donations."
 source = "https://runshaw.ac.uk/runshaws-food-bank-spreading-kindness-this-christmas/"
 checked = 2026-12-30
 found_by = "script"
