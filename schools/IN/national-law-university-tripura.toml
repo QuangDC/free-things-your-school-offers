@@ -1,0 +1,12 @@
+name = "National Law University Tripura"
+country = "IN"
+website = "https://nlutripura.ac.in/"
+
+[[offers]]
+name = "DrillBit"
+category = "software"
+summary = "Use the university library’s subscription to plagiarism-checking software."
+who = "University library users"
+source = "https://nlutripura.ac.in/library/"
+checked = 2026-12-31
+found_by = "script"

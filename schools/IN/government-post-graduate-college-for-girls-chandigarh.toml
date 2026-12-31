@@ -1,0 +1,13 @@
+name = "Government Post-graduate College for Girls, Chandigarh"
+country = "IN"
+website = "http://www.gcg11.ac.in"
+
+[[offers]]
+name = "Braille sheets"
+category = "other"
+summary = "Pick up free Braille sheets at the library’s Braille corner."
+who = "Students with visual impairments"
+how = "Visit the Braille corner in the college library."
+source = "https://gcg11.ac.in/library/"
+checked = 2026-12-31
+found_by = "script"

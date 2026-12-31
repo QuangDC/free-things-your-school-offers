@@ -3,7 +3,7 @@
 
 **Good for:** Paper pages, posters and 3D prints.
 
-215 offers · 213 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+218 offers · 216 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## United States · 161 schools
 
@@ -227,6 +227,12 @@
 ## Haiti · 1 school
 
 - **Université d'Etat d'Haiti**: [Printing and copying (reprographie)](https://www.ueh.edu.ht:443/pages/vie-etudiante) 🤖
+
+## India · 3 schools
+
+- **Al-ameen College of Law, Bangalore**: [Printing](https://alameenlaw.com/college-has-frequently-updates-its-it-facilities-including-wi-fi/) 🤖
+- **Arya Vidyapeeth College**: [Printing](https://www.avcollege.ac.in/library/) 🤖
+- **Royal Global University**: [Printing](https://www.rgu.ac/library-Resources) 🤖
 
 ## Ireland · 2 schools
 

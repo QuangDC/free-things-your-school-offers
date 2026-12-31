@@ -3,7 +3,7 @@
 
 **Good for:** Someone to talk to, check-ups, a place to exercise, period products.
 
-1768 offers · 1459 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+1815 offers · 1496 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## United States · 840 schools
 
@@ -1282,23 +1282,60 @@
 - **Károli Gáspár University of the Reformed Church in Hungary**: [Counselling & support (Tanácsadási szolgáltatások)](https://btk.kre.hu/1586-kihez-fordulhatok-uj-online-kiadvanyunk-az-ingyenes-egyetemi-tanacsadasi-es-tamogato-szolgaltatasokrol) 🤖
 - **University of Szeged**: [Mental health and counselling (Diákcentrum Universitas)](https://u-szeged.hu/alapitvanyok) 🤖
 
-## India · 15 schools
+## India · 52 schools
 
+- **Ahmedabad Institute of Medical Sciences**: [Accident insurance (Student Accident Policy)](https://aimsahmedabad.org/students-welfare-scheme/) 🤖
+- **AISSMS College of Pharmacy**: [Counselling and mentoring](https://aissmscop.com/for-student/counselling-mentoring/) 🤖
+- **Anant National University**: [Health care](https://www.anu.edu.in/centre-for-wellbeing/) 🤖, [Wellbeing workshops](https://www.anu.edu.in/centre-for-wellbeing/) 🤖
 - **Anurag University**: [Counselling services](https://www.anurag.edu.in/support-faqs) 🤖
+- **Ashtavakra Institute of Rehabilitation Sciences and Research**: [Academic and career counselling](https://www.ashtavakra.in/students-services/) 🤖
+- **Bajkul Milani Mahavidyalaya**: [Health check-ups](https://www.bajkulcollege.org/student-support/medical-unit/) 🤖
 - **Christ University**: [Student counselling and health services](https://christuniversity.in/counselling-center) 🤖
+- **CMR University**: [Counselling](https://cmr.edu.in/office-of-student-affairs-osa/) 🤖, [Crisis intervention](https://cmr.edu.in/office-of-student-affairs-osa/) 🤖, [Stress management and self-care workshops](https://cmr.edu.in/office-of-student-affairs-osa/) 🤖
+- **Dinhata College**: [Health care](https://www.dinhatacollege.ac.in/student-health-home.html) 🤖
 - **Dr. C.V. Raman University**: [Student Health Care Centre](https://cvru.ac.in/campuslife/medical-support) 🤖
 - **GITAM**: [Complimentary evening doctor consultations](https://www.gitam.edu/hyderabad/campus-life/residential-life) 🤖
+- **Hislop College**: [Counselling](https://hislopcollege.ac.in/counseling-cell/) 🤖
+- **Indian Institute of Management Ahmedabad**: [Counselling](https://www.iima.ac.in/student-life/life-at-iima/Counselling-Page) 🤖
+- **Indian Institute of Science Education and Research, Mohali**: [Counselling](https://www.iisermohali.ac.in/counselling-service) 🤖
+- **Indian Institute of Science Education and Research, Thiruvananthapuram**: [YourDOST](https://www.iisertvm.ac.in/pages/counselling-center-iiser-thiruvananthapuram) 🤖
 - **Indian Institute of Technology, Jodhpur**: [Psychiatrist consultation at campus health centre](https://www.iitj.ac.in/bachelor-of-technology/en/hostels-facilities) 🤖
 - **Indian Institute of Technology, Kanpur**: [YourDOST online counselling](https://iitk.ac.in/cmhw/pages/external-counselling) 🤖
+- **International Centre for Theoretical Sciences**: [Counselling](https://www.icts.res.in/counselling-services) 🤖
+- **Jaypee University of Information Technology**: [Counselling](https://www.juit.ac.in/student-counsellor) 🤖
+- **JSS Academy of Higher Education & Research**: [Counselling](https://jssuni.edu.in/jssaher/jssaher-academics/student-support-center.html) 🤖
+- **Kalinga Institute of Social Sciences**: [Health care](https://university.kiss.ac.in/campus-life/) 🤖
 - **Kalinga University**: [Campus health clinic](https://kalingauniversity.ac.in/student-welfare) 🤖, [Annual health checkup camps](https://kalingauniversity.ac.in/student-welfare) 🤖
 - **KIET Group of Institutions**: [YourDOST online counselling](https://www.kiet.edu/student-welfare/counselling-support/) 🤖
+- **KLS institute Of Management Education & Research**: [Campus gym](http://www.klsimer.edu/students-facilities.php) 🤖
+- **L. D. Arts College**: [Counselling](https://www.ldarts.edu.in/free-psychological-counselling-and-suicide-prevention-initiative/) 🤖
 - **Madras Institute of Technology**: [Campus health centre treatment](https://www.health-centre.mitindia.edu/health_centre/) 🤖
+- **Maharaja Agrasen Institute of Management Studies**: [Counselling](https://maims.ac.in/counsellingcell/) 🤖
+- **Mehr Chand Mahajan DAV College for Women**: [Counselling](https://mcmdavcwchd.edu.in/geetanjali-helpline-students-grievances/) 🤖
+- **Mount Carmel University**: [Counselling](https://mountcarmeluniversity.edu.in/students/counselling/) 🤖
+- **Nalsar University of Law**: [Counselling](https://nalsar.ac.in/campus/student-wellbeing-and-equity/mental-health/) 🤖
+- **National Institute of Fashion Technology**: [Counselling](https://nift.ac.in/student-support) 🤖
 - **National Institute of Technology Surathkal**: [Campus Health Care Centre](https://www.nitk.ac.in/studentlife) 🤖
+- **National Law University, Delhi**: [Counselling](https://nludelhi.ac.in/mental-health-and-wellbeing/) 🤖
+- **Nirmala Institute of Education, Altinho**: [Counselling](http://www.nirmalainstitute.org/Facilities/counselling-cell) 🤖
+- **Nitte University**: [Annual health check-up](https://nitte.edu.in/student-support-services.php) 🤖, [Sexual and reproductive health counselling](https://nitte.edu.in/student-support-services.php) 🤖, [Sexual and reproductive outpatient care](https://nitte.edu.in/student-support-services.php) 🤖, [Dental care](https://nitte.edu.in/student-support-services.php) 🤖
+- **North Bengal St. Xavier’s College**: [Counselling](https://nbxc.edu.in/student-counselling-and-mentorship/) 🤖
+- **Nowrosjee Wadia College**: [Health care](https://nowrosjeewadia.mespune.org/student-development/) 🤖, [Hostel outpatient care](https://nowrosjeewadia.mespune.org/infrastructure-and-learning-resources/) 🤖
 - **Parul University**: [INSIGHT Counselling Centre](https://www.paruluniversity.ac.in/life-at-pu/student-welfare/) 🤖
 - **Punjab Engineering College**: [Student counselling cell](https://pec.ac.in/student-counselling-cell) 🤖
 - **Rabindranath Tagore University, Bhopal**: [Campus health care center](https://rntu.ac.in/campuslife/medical-facility) 🤖
+- **Rajadevi Degree College, Banda**: [Sanitary pads](https://www.rddcbanda.in/autonomous-ugc/student-life) 🤖
+- **Sree Chaitanya College**: [Health care](https://sreechaitanyacollege.in/students-health-home) 🤖
+- **Sree Kerala Varma College**: [Counselling](https://keralavarma.ac.in/index.php/index/cell_details/21) 🤖
+- **Sri Dharmasthala Manjunatheshwara College**: [Counselling](https://www.sdmcujire.in/student-support-4/) 🤖, [Health check-ups](https://www.sdmcujire.in/student-support-4/) 🤖, [Sports injury treatment](https://www.sdmcujire.in/student-support-4/) 🤖
+- **Sri Krishna Rukmini First Grade College**: [Counselling](https://srsect.edu.in/students-counseling-committee/) 🤖
 - **St. Joseph's College of Commerce**: [Student counselling](https://sjcc.edu.in/counselling_centre.php) 🤖
+- **Swarnandhra College of Engineering and Technology, Narasapur**: [Counselling](https://www.swarnandhra.ac.in/counsellingportal/) 🤖
+- **Tata Institute of Fundamental Research Hyderabad**: [YourDOST](https://www.tifrh.res.in/students-corner/yourdost/) 🤖
+- **TIFR Centre for Applicable Mathematics**: [Counselling](https://www.math.tifrbng.res.in/en/for-members/campus-life) 🤖, [Prescription medicine reimbursement](https://www.math.tifrbng.res.in/en/for-members/campus-life) 🤖
+- **Universal AI University**: [Counselling](https://www.universalai.in/campus-life/) 🤖
 - **University of Hyderabad**: [Counselling](https://www.uohyd.ac.in:443/services/health-centre) 🤖
+- **Williams International College**: [Counselling](https://williamsinternationalcollege.com/counsellingcell.html) 🤖
 
 ## Indonesia · 11 schools
 

@@ -1,0 +1,14 @@
+name = "Indian Institute of Management Ahmedabad"
+country = "IN"
+website = "https://www.iima.ac.in"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Get confidential counselling and psychotherapy through the Students’ Personal and Career Development Centre."
+who = "All registered IIMA programme participants, staff and faculty"
+how = "Contact the centre for an appointment. It is in Room 16, first floor, Academic Block, New Campus."
+limits = "Confidentiality may be broken when someone’s safety is seriously at risk, after discussion with the participant."
+source = "https://www.iima.ac.in/student-life/life-at-iima/Counselling-Page"
+checked = 2026-12-31
+found_by = "script"

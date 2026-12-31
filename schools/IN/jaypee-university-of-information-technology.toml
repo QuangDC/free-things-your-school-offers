@@ -1,0 +1,14 @@
+name = "Jaypee University of Information Technology"
+country = "IN"
+website = "https://www.juit.ac.in"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free sessions with a clinical psychologist who visits the campus three times a week."
+who = "JUIT students"
+how = "Boys: office in the Parent Lounge. Girls: Lady Warden’s office. Or use the request box outside the library."
+limits = "The psychologist is on campus three times a week."
+source = "https://www.juit.ac.in/student-counsellor"
+checked = 2026-12-31
+found_by = "script"

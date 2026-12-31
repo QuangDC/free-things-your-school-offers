@@ -3,7 +3,7 @@
 
 **Good for:** Textbooks, articles and databases you would otherwise pay for.
 
-219 offers · 206 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+237 offers · 223 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## United States · 43 schools
 
@@ -175,12 +175,29 @@
 - **Iceland Academy of the Arts**: [Library book loans](https://www.lhi.is/en/library/) 🤖
 - **Reykjavík University**: [Interlibrary loan (Millisafnalán)](https://bokasafn.ru.is/c.php?g=1048383) 🤖
 
-## India · 4 schools
+## India · 21 schools
 
+- **Ahmedabad Institute of Medical Sciences**: [Book bank (Complimentary Books)](https://aimsahmedabad.org/students-welfare-scheme/) 🤖
+- **Andhra Loyola College**: [Bookshare](https://www.andhraloyolacollege.ac.in/student-support.php?title=hepsn) 🤖
+- **Coorg Institute of Technology**: [Book bank](https://www.citcoorg.edu.in/library-2/) 🤖, [SC/ST book bank](https://www.citcoorg.edu.in/library-2/) 🤖
+- **Dev Samaj College of Education for women, Chandigarh**: [Book bank](https://www.devsamaj.org/student-support.php) 🤖
 - **Dr. Sudhir Chandra Sur Institute of Technology and Sports Complex**: [College digital library with free internet access](https://www.surtech.edu.in/about-the-library.php) 🤖
+- **Gandhi Institute for Technological Advancement, Bhubaneswar**: [Partner library access](https://gita.edu.in/workinghr.php) 🤖
+- **Geetanjali Institute Of Technical Studies, Udaipur**: [Book bank](https://gits.ac.in/student-support-and-progression/) 🤖
+- **Global Nature Care Group Sangathan Institution, Jabalpur**: [Book bank](https://www.globalengineeringcollege.com/campus/library) 🤖
+- **International Institute For Special Education, Lucknow**: [Book bank](https://iiseindia.com/library.html) 🤖
+- **Jawaharlal Nehru Architecture and Fine Arts University**: [Book bank](https://jnafau.ac.in/spa-library/) 🤖
+- **Kidderpore College**: [Book bank](https://kidderporecollege.com/library-2/) 🤖
+- **Mahadevappa Rampure Medical College**: [Book bank](https://mrmc.edu.in/central-library.php) 🤖
+- **National P. G. College, Barhalganj**: [Book bank](http://www.npgcollegebarahalganj.in/libnp.php) 🤖
 - **Parul University**: [Online Library Services](https://www.paruluniversity.ac.in/academics/pu-libraries/) 🤖
 - **Sher-e-Kashmir University of Agricultural Sciences and Technology of Kashmir**: [Library membership](https://skuastkashmir.ac.in/library/pages/information-base-annual-progress-reports.html) 🤖
 - **Singhania University**: [Public Library](https://singhaniauniversity.ac.in/student-life/) 🤖
+- **Smt. K. D. G. D. Mittal Kanya Mahavidyalaya, Churu**: [Book bank](https://mgcsrdr.com/about-library/) 🤖
+- **Sri Guru Gobind Singh College, Chandigarh**: [Interlibrary loan](https://www.sggscollege.ac.in/pages/facilities/library-e-resources.php) 🤖
+- **Sri Sathya Sai College for Women, Bhopal**: [Book bank](http://www.srisatyasaiedubpl.org/Department/zoology.php) 🤖
+- **St. Berchmans College**: [Dhwani Audio Library](https://sbcollege.ac.in/department/library-science/) 🤖
+- **Uttar Pradesh Pandit Deen Dayal Upadhyaya Pashu Chikitsa Vigyan Vishwavidyalaya Evam Go-Anusandhan Sansthan, Mathura**: [Book bank](https://upvetuniv.edu.in/library/) 🤖
 
 ## Indonesia · 5 schools
 

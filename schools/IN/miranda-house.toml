@@ -1,0 +1,14 @@
+name = "Miranda House"
+country = "IN"
+website = "http://www.mirandahouse.ac.in"
+
+[[offers]]
+name = "Legal help"
+category = "other"
+summary = "Get legal counselling and aid from a Delhi State Legal Services Authority advocate."
+who = "Miranda House students and staff"
+how = "Visit the Legal Aid Centre in MH Tech Park or email legalaidcentre@mirandahouse.ac.in for an appointment."
+limits = "In person on Fridays from 2 to 5 p.m."
+source = "https://www.mirandahouse.ac.in/studentlife/legalcounselling.php"
+checked = 2026-12-31
+found_by = "script"

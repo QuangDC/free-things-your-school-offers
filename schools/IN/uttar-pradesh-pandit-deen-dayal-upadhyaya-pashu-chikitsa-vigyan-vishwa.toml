@@ -1,0 +1,13 @@
+name = "Uttar Pradesh Pandit Deen Dayal Upadhyaya Pashu Chikitsa Vigyan Vishwavidyalaya Evam Go-Anusandhan Sansthan, Mathura"
+country = "IN"
+website = "https://www.upvetuniv.edu.in"
+
+[[offers]]
+name = "Book bank"
+category = "library"
+summary = "Borrow prescribed textbooks for a semester at no cost through the book bank."
+who = "SC/ST students"
+limits = "Prescribed textbooks only, for one semester."
+source = "https://upvetuniv.edu.in/library/"
+checked = 2026-12-31
+found_by = "script"

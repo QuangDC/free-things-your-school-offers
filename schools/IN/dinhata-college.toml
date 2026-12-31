@@ -1,0 +1,14 @@
+name = "Dinhata College"
+country = "IN"
+website = "https://dinhatacollege.ac.in/"
+
+[[offers]]
+name = "Health care"
+category = "health"
+summary = "Get free medical advice from a doctor at regular intervals."
+who = "Dinhata College students"
+how = "Use the college’s Student Health Home."
+limits = "Medicines cost extra. Partner laboratories offer discounted testing."
+source = "https://www.dinhatacollege.ac.in/student-health-home.html"
+checked = 2026-12-31
+found_by = "script"

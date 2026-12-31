@@ -1,0 +1,13 @@
+name = "Gayatri Vidya Parishad College of Engineering for Women, Madhurawada"
+country = "IN"
+website = "http://www.gvpcew.ac.in"
+
+[[offers]]
+name = "Campus shuttle bus"
+category = "transport"
+summary = "Ride a free bus to the college in the morning and back to the city in the evening."
+who = "Students who use the GVP College of Engineering for Women library."
+limits = "Daily at 6:15 am to the college and after 7 pm to the city."
+source = "http://www.gvpcew.ac.in/library.php"
+checked = 2026-12-31
+found_by = "script"

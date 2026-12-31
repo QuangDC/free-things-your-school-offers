@@ -1,0 +1,23 @@
+name = "TIFR Centre for Applicable Mathematics"
+country = "IN"
+website = "http://math.tifrbng.res.in/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Get free talk therapy at the centre."
+who = "Students"
+source = "https://www.math.tifrbng.res.in/en/for-members/campus-life"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Prescription medicine reimbursement"
+category = "health"
+summary = "Claim reimbursement for medicines prescribed by the centre’s doctor."
+who = "Students with prescriptions from the centre’s doctor"
+how = "Submit a claim for prescribed medicines."
+limits = "₹3,000 per student per year. Unused amounts can be reassigned within a ₹1,00,000 total cap for all students."
+source = "https://www.math.tifrbng.res.in/en/for-members/campus-life"
+checked = 2026-12-31
+found_by = "script"

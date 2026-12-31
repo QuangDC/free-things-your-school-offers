@@ -1,0 +1,13 @@
+name = "National Law University, Delhi"
+country = "IN"
+website = "https://www.nludelhi.ac.in"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Use YourDost for free counselling by chat, audio or video, with support available around the clock."
+who = "NLU Delhi students, faculty and staff"
+how = "Sign in to YourDost with your NLUD email address."
+source = "https://nludelhi.ac.in/mental-health-and-wellbeing/"
+checked = 2026-12-31
+found_by = "script"

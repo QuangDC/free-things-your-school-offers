@@ -1,0 +1,14 @@
+name = "Universal AI University"
+country = "IN"
+website = "https://www.universalai.in"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Meet with a counsellor in the Safe Space Room."
+who = "Universal AI University students"
+how = "Visit the Safe Space Room Monday to Saturday, noon to 8 p.m."
+limits = "A counsellor may refer you to a psychiatrist with your consent."
+source = "https://www.universalai.in/campus-life/"
+checked = 2026-12-31
+found_by = "script"

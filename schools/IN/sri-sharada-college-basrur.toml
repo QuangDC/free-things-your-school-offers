@@ -1,0 +1,13 @@
+name = "Sri Sharada College, Basrur"
+country = "IN"
+website = "http://www.sharadacollegebasrur.com"
+
+[[offers]]
+name = "Midday meal"
+category = "food"
+summary = "The college serves a midday meal to selected students in financial need."
+who = "Selected low-income students from the local area"
+limits = "Priority for SC/ST, OBC, minority, women and disabled students."
+source = "https://sharadacollegebasrur.com/student-welfare/"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,12 @@
+name = "Sage University"
+country = "IN"
+website = "https://sageuniversity.in"
+
+[[offers]]
+name = "Cloud labs"
+category = "cloud"
+summary = "Hands-on cloud labs for practising with industry tools and simulations."
+who = "SAGE University students in the training program described on the page"
+source = "https://sageuniversity.in/google_microsoft"
+checked = 2026-12-31
+found_by = "script"

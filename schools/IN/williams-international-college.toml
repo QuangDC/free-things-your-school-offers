@@ -1,0 +1,14 @@
+name = "Williams International College"
+country = "IN"
+website = "http://www.williamsinternationalcollege.com/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Get free confidential counselling through the Student Counseling Centre."
+who = "All college students"
+how = "Contact the Student Counseling Centre."
+limits = "Short-term and generally one-to-one."
+source = "https://williamsinternationalcollege.com/counsellingcell.html"
+checked = 2026-12-31
+found_by = "script"

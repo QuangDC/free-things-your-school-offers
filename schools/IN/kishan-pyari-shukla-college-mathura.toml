@@ -1,0 +1,12 @@
+name = "Kishan Pyari Shukla College, Mathura"
+country = "IN"
+website = "http://www.kpscollege.co.in"
+
+[[offers]]
+name = "Study materials"
+category = "learning"
+summary = "The college supplies study materials and a bibliography of reference materials."
+who = "All enrolled students"
+source = "http://www.kpscollege.co.in/library.html"
+checked = 2026-12-31
+found_by = "script"

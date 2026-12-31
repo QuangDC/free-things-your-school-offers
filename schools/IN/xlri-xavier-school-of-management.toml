@@ -1,0 +1,24 @@
+name = "XLRI- Xavier School of Management"
+country = "IN"
+website = "http://www.xlri.ac.in/"
+
+[[offers]]
+name = "Think-cell"
+category = "software"
+summary = "Make charts for PowerPoint and Excel with think-cell."
+who = "XLRI Jamshedpur students, researchers, staff and faculty"
+how = "Use the licence request option on the library’s think-cell page."
+limits = "For use on a personal computer or laptop."
+source = "https://xlri.ac.in/library/think-cell"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "QuestionPro"
+category = "software"
+summary = "Design, distribute and analyse surveys with the school's enterprise survey tool."
+who = "XLRI students, faculty and staff"
+limits = "For research, teaching and assessment."
+source = "https://xlri.ac.in/library/question-pro"
+checked = 2026-12-31
+found_by = "script"

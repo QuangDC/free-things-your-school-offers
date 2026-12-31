@@ -1,0 +1,12 @@
+name = "Sri Sathya Sai College for Women, Bhopal"
+country = "IN"
+website = "http://www.srisatyasaiedubpl.org"
+
+[[offers]]
+name = "Book bank"
+category = "library"
+summary = "Get books through the Zoology Department’s book bank."
+who = "Zoology students at Sri Sathya Sai College for Women"
+source = "http://www.srisatyasaiedubpl.org/Department/zoology.php"
+checked = 2026-12-31
+found_by = "script"

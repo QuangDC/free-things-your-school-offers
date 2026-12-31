@@ -1,0 +1,13 @@
+name = "National Institute of Fashion Technology"
+country = "IN"
+website = "http://www.nift.ac.in"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Get confidential psychological support through individual consultations and peer support."
+who = "Students"
+how = "Contact the Counselling Cell."
+source = "https://nift.ac.in/student-support"
+checked = 2026-12-31
+found_by = "script"

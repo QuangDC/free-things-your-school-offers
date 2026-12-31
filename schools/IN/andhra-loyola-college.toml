@@ -1,0 +1,12 @@
+name = "Andhra Loyola College"
+country = "IN"
+website = "http://www.andhraloyolacollege.ac.in"
+
+[[offers]]
+name = "Bookshare"
+category = "library"
+summary = "Free accessible e-books through the college’s partnership with Bookshare."
+who = "Students with print disabilities"
+source = "https://www.andhraloyolacollege.ac.in/student-support.php?title=hepsn"
+checked = 2026-12-31
+found_by = "script"

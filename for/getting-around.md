@@ -3,7 +3,7 @@
 
 **Good for:** Buses, trains, shuttles, bikes and safe rides home.
 
-448 offers · 433 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+453 offers · 438 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## United States · 304 schools
 
@@ -425,9 +425,14 @@
 
 - **Universidad Nacional Autónoma de Honduras**: [Student bus (Mi Bienestar UNAH)](https://www.unah.edu.hn/mibienestarunah/) 🤖
 
-## India · 1 school
+## India · 6 schools
 
+- **Ahmedabad Institute of Medical Sciences**: [Bus pass (Complimentary AMTS/ GSRTC BUS PASS)](https://aimsahmedabad.org/students-welfare-scheme/) 🤖
+- **East Point College of Nursing**: [Campus shuttle bus](https://www.eastpoint.ac.in/campus-life/) 🤖
+- **Gayatri Vidya Parishad College of Engineering for Women, Madhurawada**: [Campus shuttle bus](http://www.gvpcew.ac.in/library.php) 🤖
 - **GITAM**: [Complimentary shuttle bus to the city](https://www.gitam.edu/hyderabad/campus-life/residential-life) 🤖
+- **Padmashree College of Hospital Management**: [Campus shuttle bus](https://padmashree.org/campus-life/) 🤖
+- **Woxsen University**: [Campus shuttle bus](https://woxsen.edu.in/campus-life/lab-housing/) 🤖
 
 ## Indonesia · 1 school
 

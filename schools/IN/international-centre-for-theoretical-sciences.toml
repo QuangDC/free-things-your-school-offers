@@ -1,0 +1,13 @@
+name = "International Centre for Theoretical Sciences"
+country = "IN"
+website = "http://www.icts.res.in"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Get confidential support for academic, personal or relationship concerns."
+who = "All campus members, including graduate students"
+how = "Seek help directly or through a referral from First Aid, faculty or campus authorities."
+source = "https://www.icts.res.in/counselling-services"
+checked = 2026-12-31
+found_by = "script"

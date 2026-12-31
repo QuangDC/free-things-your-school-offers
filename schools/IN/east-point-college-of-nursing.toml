@@ -1,0 +1,14 @@
+name = "East Point College of Nursing"
+country = "IN"
+website = "http://www.eastpoint.ac.in"
+
+[[offers]]
+name = "Campus shuttle bus"
+category = "transport"
+summary = "Ride a free shuttle between East Point College and the Avalahalli bus stop."
+who = "East Point students using public transport."
+how = "Use the pickup and drop-off service at the Avalahalli bus stop."
+limits = "Morning and evening service on the Avalahalli route."
+source = "https://www.eastpoint.ac.in/campus-life/"
+checked = 2026-12-31
+found_by = "script"

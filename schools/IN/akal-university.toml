@@ -1,0 +1,14 @@
+name = "Akal University"
+country = "IN"
+website = "https://www.auts.ac.in"
+
+[[offers]]
+name = "Civil services exam coaching"
+category = "learning"
+summary = "Prepare for national and state civil service exams with classes, summer training and mock interviews."
+who = "Selected undergraduate and postgraduate students"
+how = "See the Centre for Competitive Examinations coaching and selection notices."
+limits = "Mock interviews are for students who qualify in the mains exam."
+source = "https://auts.ac.in/facilities/free-upsc-coaching/"
+checked = 2026-12-31
+found_by = "script"

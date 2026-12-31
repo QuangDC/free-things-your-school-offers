@@ -1,0 +1,33 @@
+name = "CMR University"
+country = "IN"
+website = "https://cmr.edu.in/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free, confidential individual and group counselling."
+who = "CMR University students, faculty and staff"
+how = "Walk in, email the service or book an appointment online."
+source = "https://cmr.edu.in/office-of-student-affairs-osa/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Crisis intervention"
+category = "health"
+summary = "Free, confidential crisis intervention with emergency support beyond regular hours."
+who = "CMR University students, faculty and staff"
+how = "Walk in, email the service or book an appointment online."
+source = "https://cmr.edu.in/office-of-student-affairs-osa/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Stress management and self-care workshops"
+category = "health"
+summary = "Free well-being workshops on managing stress and practising self-care."
+who = "CMR University students, faculty and staff"
+how = "Walk in, email the service or book an appointment online."
+source = "https://cmr.edu.in/office-of-student-affairs-osa/"
+checked = 2026-12-31
+found_by = "script"

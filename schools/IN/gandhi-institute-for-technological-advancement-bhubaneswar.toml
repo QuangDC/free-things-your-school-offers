@@ -1,0 +1,12 @@
+name = "Gandhi Institute for Technological Advancement, Bhubaneswar"
+country = "IN"
+website = "http://www.gita.edu.in"
+
+[[offers]]
+name = "Partner library access"
+category = "library"
+summary = "The college library provides access to a network of over 200 libraries in India and abroad."
+who = "Enrolled students"
+source = "https://gita.edu.in/workinghr.php"
+checked = 2026-12-31
+found_by = "script"

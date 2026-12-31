@@ -1,0 +1,12 @@
+name = "M.K. H.S. Gujarati Girls Commerce College, Indore"
+country = "IN"
+website = "http://www.mkhsgujaratigirlscollege.com"
+
+[[offers]]
+name = "Certificate courses"
+category = "learning"
+summary = "Free college certificate courses, for example critical thinking and maths, Tally accounting, and food and nutrition."
+who = "M.K.H.S. Gujarati Girls College students"
+source = "https://mkhsgujaratigirlscollege.com/free-certification-courses/"
+checked = 2026-12-31
+found_by = "script"

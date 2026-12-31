@@ -1,0 +1,13 @@
+name = "Moodalkatte Institute of Technology"
+country = "IN"
+website = "https://www.mitk.edu.in/"
+
+[[offers]]
+name = "UiPath RPA certification training"
+category = "learning"
+summary = "Training and a global certification programme in robotic process automation."
+who = "Underprivileged students at the institution"
+limits = "100 students; the training programme comprises 100 hours."
+source = "https://mitk.edu.in/index.php/innovation-hub/"
+checked = 2026-12-31
+found_by = "script"

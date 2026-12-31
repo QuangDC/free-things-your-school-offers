@@ -1,0 +1,13 @@
+name = "National P. G. College, Barhalganj"
+country = "IN"
+website = "http://www.npgcollegebarahalganj.in"
+
+[[offers]]
+name = "Book bank"
+category = "library"
+summary = "The library provides books for students’ courses for the full academic session."
+who = "Students in financial need"
+limits = "For the full academic session."
+source = "http://www.npgcollegebarahalganj.in/libnp.php"
+checked = 2026-12-31
+found_by = "script"

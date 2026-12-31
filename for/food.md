@@ -3,7 +3,7 @@
 
 **Good for:** Groceries and meals when money is short.
 
-427 offers · 412 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+430 offers · 415 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## United States · 315 schools
 
@@ -424,6 +424,12 @@
 - **National Technical University of Athens**: [Meals card (campus restaurant)](https://erasmus.ntua.gr/en/) 🤖
 - **University of Thessaly**: [Dining (Δωρεάν σίτιση)](https://www.uth.gr/zoi/foititiki-merimna/sitisi) 🤖
 - **University of West Attica**: [Meals (Food ID)](https://www.uniwa.gr/en/life-at-uniwa/student-services/restaurants/) 🤖
+
+## India · 3 schools
+
+- **Ahmedabad Institute of Medical Sciences**: [Midday meal (Complimentary Nutritious Mid Day Meal)](https://aimsahmedabad.org/students-welfare-scheme/) 🤖
+- **Kalinga Institute of Social Sciences**: [Hostel meals](https://university.kiss.ac.in/campus-life/) 🤖
+- **Sri Sharada College, Basrur**: [Midday meal](https://sharadacollegebasrur.com/student-welfare/) 🤖
 
 ## Indonesia · 1 school
 

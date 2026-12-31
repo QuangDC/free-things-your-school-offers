@@ -1,0 +1,25 @@
+name = "Coorg Institute of Technology"
+country = "IN"
+website = "http://www.citcoorg.edu.in"
+
+[[offers]]
+name = "Book bank"
+category = "library"
+summary = "Borrow textbooks for the semester through the general book bank."
+who = "First- and second-year students"
+how = "Join the relevant book bank through the Central Library."
+limits = "First year: 2 textbooks. Second year: 1. Return within 2 days after the theory exam to avoid a ₹5 daily fine."
+source = "https://www.citcoorg.edu.in/library-2/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "SC/ST book bank"
+category = "library"
+summary = "Borrow textbooks for the semester through the SC/ST book bank."
+who = "SC/ST students"
+how = "Join the relevant book bank through the Central Library."
+limits = "3 textbooks per semester. Return within 2 days after the theory exam."
+source = "https://www.citcoorg.edu.in/library-2/"
+checked = 2026-12-31
+found_by = "script"

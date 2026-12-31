@@ -1,0 +1,13 @@
+name = "Rajadevi Degree College, Banda"
+country = "IN"
+website = "http://www.rddcbanda.in"
+
+[[offers]]
+name = "Sanitary pads"
+category = "health"
+summary = "The college distributes sanitary pads to support menstrual hygiene."
+who = "All enrolled students"
+how = "Contact the campus nurse or visit the health care room during college hours."
+source = "https://www.rddcbanda.in/autonomous-ugc/student-life"
+checked = 2026-12-31
+found_by = "script"

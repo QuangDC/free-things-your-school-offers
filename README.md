@@ -5,11 +5,11 @@ Your school probably pays for things you never heard about: software, news subsc
 
 **Your school is missing? [Add it](CONTRIBUTING.md).** It takes about five minutes in the browser, and you do not need to know how to code.
 
-**8063 offers · 3047 schools · 126 countries**
+**8162 offers · 3126 schools · 126 countries**
 
-788 offers were read and confirmed on the official page. 7275 are marked 🤖: a script found them and they still need a reader.
+788 offers were read and confirmed on the official page. 7374 are marked 🤖: a script found them and they still need a reader.
 
-Every link was last opened by a script on **2026-12-30**: 6389 pages say in so many words that the offer is free.
+Every link was last opened by a script on **2026-12-30**: 6477 pages say in so many words that the offer is free.
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -71,7 +71,7 @@ Pick a country, then your school. Inside, everything is sorted by field of study
 | **[Hong Kong](lists/HK.md)** | 3 | 10 |
 | **[Hungary](lists/HU.md)** | 10 | 20 |
 | **[Iceland](lists/IS.md)** | 2 | 4 |
-| **[India](lists/IN.md)** | 20 | 24 |
+| **[India](lists/IN.md)** | 99 | 123 |
 | **[Indonesia](lists/ID.md)** | 26 | 27 |
 | **[Iran](lists/IR.md)** | 7 | 11 |
 | **[Iraq](lists/IQ.md)** | 4 | 4 |
@@ -290,16 +290,16 @@ Details for each one are under its field below.
 | **[Papers, notes and storage](for/office-notes-storage.md)** | Writing essays, making slides, keeping files safe. Useful in every field. | 1278 | 1094 |
 | **[AI tools](for/ai-tools.md)** | Explaining, summarising, coding help. Check your course rules first. | 120 | 110 |
 | **[Laptops and equipment to borrow](for/laptops-equipment.md)** | When yours breaks, or you never had one. | 681 | 560 |
-| **[Help with classes](for/help-with-classes.md)** | Someone to explain a hard subject, free courses, exam practice. | 1184 | 1046 |
-| **[Books and library](for/books-library.md)** | Textbooks, articles and databases you would otherwise pay for. | 219 | 206 |
-| **[Printing](for/printing.md)** | Paper pages, posters and 3D prints. | 215 | 213 |
-| **[Getting around](for/getting-around.md)** | Buses, trains, shuttles, bikes and safe rides home. | 448 | 433 |
-| **[Food](for/food.md)** | Groceries and meals when money is short. | 427 | 412 |
-| **[Health, counselling and gym](for/health.md)** | Someone to talk to, check-ups, a place to exercise, period products. | 1768 | 1459 |
-| **[Finding a job](for/job-hunting.md)** | Clothes for the interview, photos, skills for your CV. | 401 | 371 |
-| **[Legal, tax and money help](for/legal-tax-money.md)** | Trouble with a landlord, a contract, a tax form or a bill. | 146 | 135 |
+| **[Help with classes](for/help-with-classes.md)** | Someone to explain a hard subject, free courses, exam practice. | 1193 | 1055 |
+| **[Books and library](for/books-library.md)** | Textbooks, articles and databases you would otherwise pay for. | 237 | 223 |
+| **[Printing](for/printing.md)** | Paper pages, posters and 3D prints. | 218 | 216 |
+| **[Getting around](for/getting-around.md)** | Buses, trains, shuttles, bikes and safe rides home. | 453 | 438 |
+| **[Food](for/food.md)** | Groceries and meals when money is short. | 430 | 415 |
+| **[Health, counselling and gym](for/health.md)** | Someone to talk to, check-ups, a place to exercise, period products. | 1815 | 1496 |
+| **[Finding a job](for/job-hunting.md)** | Clothes for the interview, photos, skills for your CV. | 405 | 375 |
+| **[Legal, tax and money help](for/legal-tax-money.md)** | Trouble with a landlord, a contract, a tax form or a bill. | 147 | 136 |
 | **[Museums, films, sport and fun](for/fun-culture.md)** | Cheap ways to have a good weekend. | 113 | 98 |
-| **[Everything else](for/other.md)** | Wi-Fi, laundry, child care and other things that fit nowhere else. | 444 | 326 |
+| **[Everything else](for/other.md)** | Wi-Fi, laundry, child care and other things that fit nowhere else. | 454 | 335 |
 
 One offer can be in several groups.
 

@@ -1,0 +1,24 @@
+name = "Nowrosjee Wadia College"
+country = "IN"
+website = "https://nowrosjeewadia.mespune.org/"
+
+[[offers]]
+name = "Health care"
+category = "health"
+summary = "Get medical care and first aid at the college dispensary."
+who = "Nowrosjee Wadia College students and staff"
+how = "Visit the college dispensary or medical room."
+source = "https://nowrosjeewadia.mespune.org/student-development/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Hostel outpatient care"
+category = "health"
+summary = "Consult a doctor and get free medicines through the hostel outpatient service."
+who = "Nowrosjee Wadia College hostel students and staff"
+how = "Visit the hostel outpatient service."
+limits = "Doctors attend three hours daily. Inpatient care at nearby hospitals is paid."
+source = "https://nowrosjeewadia.mespune.org/infrastructure-and-learning-resources/"
+checked = 2026-12-31
+found_by = "script"

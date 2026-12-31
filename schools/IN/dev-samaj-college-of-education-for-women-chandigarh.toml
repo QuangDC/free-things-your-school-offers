@@ -1,0 +1,13 @@
+name = "Dev Samaj College of Education for women, Chandigarh"
+country = "IN"
+website = "http://www.devsamaj.org"
+
+[[offers]]
+name = "Book bank"
+category = "library"
+summary = "Borrow books for a full academic session through the college book bank."
+who = "Enrolled students"
+limits = "The college lists the book bank among its help for needy students. Books are issued for one academic session."
+source = "https://www.devsamaj.org/student-support.php"
+checked = 2026-12-31
+found_by = "script"

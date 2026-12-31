@@ -1,0 +1,14 @@
+name = "Nalsar University of Law"
+country = "IN"
+website = "https://www.nalsar.ac.in"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential counselling is available on campus and online for academic, emotional and social concerns."
+who = "Enrolled NALSAR students"
+how = "Email varudhini.k@nalsar.ac.in for personalised counselling."
+limits = "Online counselling platforms are available 24/7."
+source = "https://nalsar.ac.in/campus/student-wellbeing-and-equity/mental-health/"
+checked = 2026-12-31
+found_by = "script"

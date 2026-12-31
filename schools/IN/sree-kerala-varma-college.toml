@@ -1,0 +1,14 @@
+name = "Sree Kerala Varma College"
+country = "IN"
+website = "http://www.keralavarma.ac.in/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "The college counselling cell offers confidential sessions in the Zoology Block."
+who = "Enrolled students"
+how = "Approach a teacher in charge for a referral or book by SMS using the numbers listed by the cell."
+limits = "Thursdays, 2–4 p.m. The counsellor is made available once at least four students have approached teachers."
+source = "https://keralavarma.ac.in/index.php/index/cell_details/21"
+checked = 2026-12-31
+found_by = "script"

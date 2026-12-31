@@ -1,0 +1,13 @@
+name = "Mahadevappa Rampure Medical College"
+country = "IN"
+website = "https://www.mrmc.edu.in/"
+
+[[offers]]
+name = "Book bank"
+category = "library"
+summary = "The Central Library lends books through its SC/ST book bank."
+who = "Enrolled SC/ST students only"
+how = "Show your college ID card at the Central Library."
+source = "https://mrmc.edu.in/central-library.php"
+checked = 2026-12-31
+found_by = "script"

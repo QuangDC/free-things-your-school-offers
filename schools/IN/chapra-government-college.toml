@@ -1,0 +1,12 @@
+name = "Chapra Government College"
+country = "IN"
+website = "http://chapragovtcollege.org"
+
+[[offers]]
+name = "Competitive exam coaching"
+category = "learning"
+summary = "PRAYAS offers free classes for Indian central and state government competitive exams."
+who = "Government General Degree College, Chapra students"
+source = "https://www.chapragovtcollege.org/Free-coaching.aspx"
+checked = 2026-12-31
+found_by = "script"

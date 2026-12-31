@@ -1,0 +1,53 @@
+name = "Ahmedabad Institute of Medical Sciences"
+country = "IN"
+website = "http://www.aimsahmedabad.org"
+
+[[offers]]
+name = "Midday meal (Complimentary Nutritious Mid Day Meal)"
+category = "food"
+summary = "Get a complimentary nutritious midday meal through the college welfare scheme."
+who = "BPT, MPT and B.Sc. Nursing students in all years"
+limits = "Tuition fees must have been paid."
+source = "https://aimsahmedabad.org/students-welfare-scheme/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Accident insurance (Student Accident Policy)"
+category = "health"
+summary = "Get a college-paid student accident insurance policy with ₹500,000 of cover."
+who = "All Ahmedabad Institute of Medical Sciences students"
+how = "In a medical emergency, contact the college Accounts Department at +91 9714021786 first."
+source = "https://aimsahmedabad.org/students-welfare-scheme/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Book bank (Complimentary Books)"
+category = "library"
+summary = "Get textbooks through the college welfare scheme."
+who = "BPT and B.Sc. Nursing students"
+limits = "No deposit in year 1. Years 2–4 require a refundable deposit equal to the full book cost."
+source = "https://aimsahmedabad.org/students-welfare-scheme/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Bus pass (Complimentary AMTS/ GSRTC BUS PASS)"
+category = "transport"
+summary = "Get an AMTS or GSRTC bus pass for travel to college and hospital or clinic placements."
+who = "BPT and B.Sc. Nursing students in all years"
+limits = "Requires 75% attendance, term or semester exam attendance, paid tuition and annual income under ₹500,000."
+source = "https://aimsahmedabad.org/students-welfare-scheme/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Uniforms and aprons (Uniform)"
+category = "other"
+summary = "Two pairs of uniforms for nursing students, and two aprons for nursing and physiotherapy students."
+who = "First-year B.Sc. Nursing students. First-year BPT students get aprons only."
+limits = "Two pairs."
+source = "https://aimsahmedabad.org/students-welfare-scheme/"
+checked = 2026-12-31
+found_by = "script"

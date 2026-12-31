@@ -1,0 +1,23 @@
+name = "Indian Institute of Science Education and Research, Thiruvananthapuram"
+country = "IN"
+website = "https://www.iisertvm.ac.in"
+
+[[offers]]
+name = "High-performance computing"
+category = "cloud"
+summary = "Use the Padmanabha high-performance computing cluster for research."
+who = "IISER-TVM researchers, including undergraduate and graduate student researchers"
+limits = "Researchers can pay for long-term priority access."
+source = "https://hpc.iisertvm.ac.in"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "YourDOST"
+category = "health"
+summary = "Get free online mental wellness support around the clock."
+who = "Students, staff and alumni"
+how = "Register on the YourDOST website with your IISER TVM email address."
+source = "https://www.iisertvm.ac.in/pages/counselling-center-iiser-thiruvananthapuram"
+checked = 2026-12-31
+found_by = "script"

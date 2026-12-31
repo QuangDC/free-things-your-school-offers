@@ -3,7 +3,7 @@
 
 **Good for:** Clothes for the interview, photos, skills for your CV.
 
-401 offers · 371 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+405 offers · 375 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -380,6 +380,13 @@
 
 - **Budapest University of Technology and Economics**: [Career counselling (önismereti és karriertanácsadás)](https://www.bme.hu/BME-s-lettem) 🤖
 - **Hungarian University of Agriculture and Life Sciences (MATE)**: [Career counselling](https://en.uni-mate.hu/career-counselling) 🤖
+
+## India · 4 schools
+
+- **Ashtavakra Institute of Rehabilitation Sciences and Research**: [Academic and career counselling](https://www.ashtavakra.in/students-services/) 🤖
+- **Global Institute Of Technology, Jaipur**: [Celebal Technologies training](https://gitjaipur.com/coe-celebal-technology/) 🤖
+- **Institute For Education and Technical Science, Abupur**: [Skill development certificate programme](https://ietcollege.com/free-skill-dev-courses) 🤖
+- **R.D. Engineering College Ghaziabad**: [Placement and career training](https://rdec.ac.in/information-technology/) 🤖
 
 ## Indonesia · 2 schools
 

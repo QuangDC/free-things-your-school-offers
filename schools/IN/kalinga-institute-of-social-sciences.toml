@@ -1,0 +1,30 @@
+name = "Kalinga Institute of Social Sciences"
+country = "IN"
+website = "https://university.kiss.ac.in/"
+
+[[offers]]
+name = "Hostel accommodation"
+category = "other"
+summary = "Stay in university hostel accommodation free of charge."
+who = "Students living in university hostels"
+source = "https://university.kiss.ac.in/campus-life/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Hostel meals"
+category = "food"
+summary = "Get food at no cost in university hostels."
+who = "Students living in university hostels"
+source = "https://university.kiss.ac.in/campus-life/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Health care"
+category = "health"
+summary = "Receive free health care through the university’s hostel provision."
+who = "Students living in university hostels"
+source = "https://university.kiss.ac.in/campus-life/"
+checked = 2026-12-31
+found_by = "script"

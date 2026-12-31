@@ -1,0 +1,13 @@
+name = "International Institute For Special Education, Lucknow"
+country = "IN"
+website = "http://www.iiseindia.com"
+
+[[offers]]
+name = "Book bank"
+category = "library"
+summary = "The institute library offers a book bank."
+who = "Enrolled students"
+how = "Use the book bank at the institute library."
+source = "https://iiseindia.com/library.html"
+checked = 2026-12-31
+found_by = "script"

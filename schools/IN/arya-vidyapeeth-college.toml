@@ -1,0 +1,14 @@
+name = "Arya Vidyapeeth College"
+country = "IN"
+website = "http://avcollege.ac.in"
+
+[[offers]]
+name = "Printing"
+category = "printing"
+summary = "Free printing for course materials and research in the Central Library’s computer unit."
+who = "Arya Vidyapeeth College students"
+how = "Use the E-Resource Browsing Section of the Central Library."
+limits = "For course materials and research."
+source = "https://www.avcollege.ac.in/library/"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,13 @@
+name = "Mehr Chand Mahajan DAV College for Women"
+country = "IN"
+website = "https://mcmdavcwchd.edu.in/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "The Geetanjali committee offers short-term counselling, psychotherapy and follow-up sessions."
+who = "Enrolled college students"
+limits = "Follow-ups as needed. Severe cases needing medication are referred to a psychiatrist."
+source = "https://mcmdavcwchd.edu.in/geetanjali-helpline-students-grievances/"
+checked = 2026-12-31
+found_by = "script"

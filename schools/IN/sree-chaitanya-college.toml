@@ -1,0 +1,14 @@
+name = "Sree Chaitanya College"
+country = "IN"
+website = "http://www.sreechaitanyacollege.in"
+
+[[offers]]
+name = "Health care"
+category = "health"
+summary = "Consult general physicians and specialists for free through the Students’ Health Home."
+who = "Sree Chaitanya College students who need treatment"
+how = "Use the Students’ Health Home through the college’s universal membership."
+limits = "Medicine costs ₹2 per clinic. Standard X-rays cost ₹25 and dental X-rays cost ₹10."
+source = "https://sreechaitanyacollege.in/students-health-home"
+checked = 2026-12-31
+found_by = "script"

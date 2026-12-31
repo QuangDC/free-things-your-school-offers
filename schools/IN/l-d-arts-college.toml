@@ -1,0 +1,14 @@
+name = "L. D. Arts College"
+country = "IN"
+website = "https://www.ldarts.edu.in/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Get free one-on-one psychological counselling through the Ahmedabad Education Society."
+who = "Students at participating AES institutions, including L.D. Arts College."
+how = "Email chinmay.desai@aesahd.edu.in to book."
+limits = "Saturdays, 9 am–2 pm."
+source = "https://www.ldarts.edu.in/free-psychological-counselling-and-suicide-prevention-initiative/"
+checked = 2026-12-31
+found_by = "script"

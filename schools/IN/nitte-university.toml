@@ -1,0 +1,44 @@
+name = "Nitte University"
+country = "IN"
+website = "http://nitte.edu.in"
+
+[[offers]]
+name = "Annual health check-up"
+category = "health"
+summary = "Free annual health check-up through the university's teaching hospital."
+who = "Nitte University students"
+limits = "One check-up per year."
+source = "https://nitte.edu.in/student-support-services.php"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Sexual and reproductive health counselling"
+category = "health"
+summary = "Free confidential counselling for sexual and reproductive health concerns."
+who = "Nitte University students"
+how = "Visit the Obstetrics and Gynaecology department in the OPD Block at Justice KS Hegde Charitable Hospital, Mangalore."
+limits = "9 am to 4 pm, Monday to Saturday, except university holidays."
+source = "https://nitte.edu.in/student-support-services.php"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Sexual and reproductive outpatient care"
+category = "health"
+summary = "Free outpatient sexual and reproductive health services at the teaching hospital."
+who = "Nitte University students"
+how = "Visit the Obstetrics and Gynaecology department in the OPD Block at Justice KS Hegde Charitable Hospital, Mangalore."
+limits = "9 am to 4 pm, Monday to Saturday, except university holidays."
+source = "https://nitte.edu.in/student-support-services.php"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Dental care"
+category = "health"
+summary = "Free dental care at the teaching hospital attached to the university."
+who = "Nitte University students"
+source = "https://nitte.edu.in/student-support-services.php"
+checked = 2026-12-31
+found_by = "script"

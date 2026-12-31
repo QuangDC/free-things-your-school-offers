@@ -3,7 +3,7 @@
 
 **Good for:** Wi-Fi, laundry, child care and other things that fit nowhere else.
 
-444 offers · 326 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+454 offers · 335 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## United States · 109 schools
 
@@ -313,6 +313,18 @@
 ## Hungary · 1 school
 
 - **University of Debrecen**: [RefWorks](https://lib.unideb.hu/en/reference-manager-softwares) 🤖
+
+## India · 9 schools
+
+- **Ahmedabad Institute of Medical Sciences**: [Uniforms and aprons (Uniform)](https://aimsahmedabad.org/students-welfare-scheme/) 🤖
+- **CT University**: [Campus sports facilities](https://www.ctuniversity.in/campus-life) 🤖
+- **Government Post-graduate College for Girls, Chandigarh**: [Braille sheets](https://gcg11.ac.in/library/) 🤖
+- **Indian Institute of Science Education and Research, Thiruvananthapuram**: [High-performance computing](https://hpc.iisertvm.ac.in) 🤖
+- **Kalinga Institute of Social Sciences**: [Hostel accommodation](https://university.kiss.ac.in/campus-life/) 🤖
+- **MATS University**: [Group study rooms](https://matsuniversity.ac.in/library) 🤖
+- **National Law University Tripura**: [DrillBit](https://nlutripura.ac.in/library/) 🤖
+- **Sage University**: [Cloud labs](https://sageuniversity.in/google_microsoft) 🤖
+- **XLRI- Xavier School of Management**: [Think-cell](https://xlri.ac.in/library/think-cell) 🤖, [QuestionPro](https://xlri.ac.in/library/question-pro) 🤖
 
 ## Iran · 1 school
 

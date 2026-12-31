@@ -1,0 +1,12 @@
+name = "Kidderpore College"
+country = "IN"
+website = "http://www.kidderporecollege.com/"
+
+[[offers]]
+name = "Book bank"
+category = "library"
+summary = "Use the college library’s free book bank."
+who = "Students"
+source = "https://kidderporecollege.com/library-2/"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,13 @@
+name = "Bajkul Milani Mahavidyalaya"
+country = "IN"
+website = "http://www.bajkulcollege.org/"
+
+[[offers]]
+name = "Health check-ups"
+category = "health"
+summary = "Doctors at the college medical unit provide check-ups."
+who = "Students and staff"
+limits = "Doctors are available one day a week."
+source = "https://www.bajkulcollege.org/student-support/medical-unit/"
+checked = 2026-12-31
+found_by = "script"

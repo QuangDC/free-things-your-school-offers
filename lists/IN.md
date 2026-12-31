@@ -1,27 +1,106 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # India
 
-**24 offers · 20 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**123 offers · 99 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
+- **[Ahmedabad Institute of Medical Sciences](IN/ahmedabad-institute-of-medical-sciences.md)** · 5 offers
+- **[AISSMS College of Pharmacy](IN/aissms-college-of-pharmacy.md)** · 1 offer
+- **[Akal University](IN/akal-university.md)** · 1 offer
+- **[Al-ameen College of Law, Bangalore](IN/al-ameen-college-of-law-bangalore.md)** · 1 offer
+- **[Anant National University](IN/anant-national-university.md)** · 2 offers
+- **[Andhra Loyola College](IN/andhra-loyola-college.md)** · 1 offer
 - **[Anurag University](IN/anurag-university.md)** · 1 offer
+- **[Arya Vidyapeeth College](IN/arya-vidyapeeth-college.md)** · 1 offer
+- **[Ashtavakra Institute of Rehabilitation Sciences and Research](IN/ashtavakra-institute-of-rehabilitation-sciences-and-research.md)** · 1 offer
+- **[Bajkul Milani Mahavidyalaya](IN/bajkul-milani-mahavidyalaya.md)** · 1 offer
+- **[Biyani Girls College, Jaipur](IN/biyani-girls-college-jaipur.md)** · 1 offer
+- **[Centurion University](IN/centurion-university.md)** · 1 offer
+- **[Chapra Government College](IN/chapra-government-college.md)** · 1 offer
 - **[Christ University](IN/christ-university.md)** · 1 offer
+- **[CMR University](IN/cmr-university.md)** · 3 offers
+- **[Coorg Institute of Technology](IN/coorg-institute-of-technology.md)** · 2 offers
+- **[CT University](IN/ct-university.md)** · 1 offer
+- **[Dev Samaj College of Education for women, Chandigarh](IN/dev-samaj-college-of-education-for-women-chandigarh.md)** · 1 offer
+- **[Dinhata College](IN/dinhata-college.md)** · 1 offer
 - **[Dr. C.V. Raman University](IN/dr-c-v-raman-university.md)** · 1 offer
 - **[Dr. Sudhir Chandra Sur Institute of Technology and Sports Complex](IN/dr-sudhir-chandra-sur-institute-of-technology-and-sports-complex.md)** · 1 offer
+- **[East Point College of Nursing](IN/east-point-college-of-nursing.md)** · 1 offer
+- **[Gandhi Institute for Technological Advancement, Bhubaneswar](IN/gandhi-institute-for-technological-advancement-bhubaneswar.md)** · 1 offer
+- **[Gayatri Vidya Parishad College of Engineering for Women, Madhurawada](IN/gayatri-vidya-parishad-college-of-engineering-for-women-madhurawada.md)** · 1 offer
+- **[Geetanjali Institute Of Technical Studies, Udaipur](IN/geetanjali-institute-of-technical-studies-udaipur.md)** · 1 offer
 - **[GITAM](IN/gitam.md)** · 2 offers
+- **[Global Institute Of Technology, Jaipur](IN/global-institute-of-technology-jaipur.md)** · 1 offer
+- **[Global Nature Care Group Sangathan Institution, Jabalpur](IN/global-nature-care-group-sangathan-institution-jabalpur.md)** · 1 offer
+- **[Government Post-graduate College for Girls, Chandigarh](IN/government-post-graduate-college-for-girls-chandigarh.md)** · 1 offer
+- **[Hislop College](IN/hislop-college.md)** · 1 offer
+- **[Indian Institute of Management Ahmedabad](IN/indian-institute-of-management-ahmedabad.md)** · 1 offer
+- **[Indian Institute of Science Education and Research, Mohali](IN/indian-institute-of-science-education-and-research-mohali.md)** · 1 offer
+- **[Indian Institute of Science Education and Research, Thiruvananthapuram](IN/indian-institute-of-science-education-and-research-thiruvananthapuram.md)** · 2 offers, 1 software and subscriptions
 - **[Indian Institute of Technology, Jodhpur](IN/indian-institute-of-technology-jodhpur.md)** · 1 offer
 - **[Indian Institute of Technology, Kanpur](IN/indian-institute-of-technology-kanpur.md)** · 1 offer
+- **[Institute For Education and Technical Science, Abupur](IN/institute-for-education-and-technical-science-abupur.md)** · 2 offers
+- **[International Centre for Theoretical Sciences](IN/international-centre-for-theoretical-sciences.md)** · 1 offer
+- **[International Institute For Special Education, Lucknow](IN/international-institute-for-special-education-lucknow.md)** · 1 offer
+- **[Jawaharlal Nehru Architecture and Fine Arts University](IN/jawaharlal-nehru-architecture-and-fine-arts-university.md)** · 1 offer
+- **[Jaypee University of Information Technology](IN/jaypee-university-of-information-technology.md)** · 1 offer
+- **[JSS Academy of Higher Education & Research](IN/jss-academy-of-higher-education-research.md)** · 1 offer
+- **[Kalinga Institute of Social Sciences](IN/kalinga-institute-of-social-sciences.md)** · 3 offers
 - **[Kalinga University](IN/kalinga-university.md)** · 2 offers
+- **[Kidderpore College](IN/kidderpore-college.md)** · 1 offer
 - **[KIET Group of Institutions](IN/kiet-group-of-institutions.md)** · 1 offer
+- **[Kishan Pyari Shukla College, Mathura](IN/kishan-pyari-shukla-college-mathura.md)** · 1 offer
+- **[KLS institute Of Management Education & Research](IN/kls-institute-of-management-education-research.md)** · 1 offer
+- **[L. D. Arts College](IN/l-d-arts-college.md)** · 1 offer
 - **[Lovely Professional University](IN/lovely-professional-university.md)** · 1 offer
+- **[M.K. H.S. Gujarati Girls Commerce College, Indore](IN/m-k-h-s-gujarati-girls-commerce-college-indore.md)** · 1 offer
 - **[Madras Institute of Technology](IN/madras-institute-of-technology.md)** · 1 offer
+- **[Mahadevappa Rampure Medical College](IN/mahadevappa-rampure-medical-college.md)** · 1 offer
+- **[Maharaja Agrasen Institute of Management Studies](IN/maharaja-agrasen-institute-of-management-studies.md)** · 1 offer
+- **[MATS University](IN/mats-university.md)** · 1 offer
+- **[Mehr Chand Mahajan DAV College for Women](IN/mehr-chand-mahajan-dav-college-for-women.md)** · 1 offer
+- **[Miranda House](IN/miranda-house.md)** · 1 offer
+- **[Moodalkatte Institute of Technology](IN/moodalkatte-institute-of-technology.md)** · 1 offer
+- **[Mount Carmel University](IN/mount-carmel-university.md)** · 1 offer
+- **[Nalsar University of Law](IN/nalsar-university-of-law.md)** · 1 offer
+- **[National Institute of Fashion Technology](IN/national-institute-of-fashion-technology.md)** · 1 offer
 - **[National Institute of Technology Surathkal](IN/national-institute-of-technology-surathkal.md)** · 1 offer
+- **[National Law University Tripura](IN/national-law-university-tripura.md)** · 1 offer, 1 software and subscriptions
+- **[National Law University, Delhi](IN/national-law-university-delhi.md)** · 1 offer
+- **[National P. G. College, Barhalganj](IN/national-p-g-college-barhalganj.md)** · 1 offer
+- **[Nirmala Institute of Education, Altinho](IN/nirmala-institute-of-education-altinho.md)** · 1 offer
+- **[Nitte University](IN/nitte-university.md)** · 4 offers
+- **[North Bengal St. Xavier’s College](IN/north-bengal-st-xaviers-college.md)** · 1 offer
+- **[Nowrosjee Wadia College](IN/nowrosjee-wadia-college.md)** · 2 offers
+- **[Padmashree College of Hospital Management](IN/padmashree-college-of-hopspital-management.md)** · 1 offer
 - **[Parul University](IN/parul-university.md)** · 3 offers
 - **[Punjab Engineering College](IN/punjab-engineering-college.md)** · 1 offer
+- **[R.D. Engineering College Ghaziabad](IN/r-d-engineering-college-ghaziabad.md)** · 1 offer
 - **[Rabindranath Tagore University, Bhopal](IN/rabindranath-tagore-university-bhopal.md)** · 1 offer
+- **[Rajadevi Degree College, Banda](IN/rajadevi-degree-college-banda.md)** · 1 offer
+- **[Royal Global University](IN/royal-global-university.md)** · 1 offer
+- **[Sage University](IN/sage-university.md)** · 1 offer, 1 software and subscriptions
 - **[Sher-e-Kashmir University of Agricultural Sciences and Technology of Kashmir](IN/sher-e-kashmir-university-of-agricultural-sciences-and-technology-of-k.md)** · 1 offer
 - **[Shobhit University, Meerut](IN/shobhit-university-meerut.md)** · 1 offer
 - **[Singhania University](IN/singhania-university.md)** · 1 offer
+- **[Smt. K. D. G. D. Mittal Kanya Mahavidyalaya, Churu](IN/smt-k-d-g-d-mittal-kanya-mahavidyalaya-churu.md)** · 1 offer
+- **[Sree Chaitanya College](IN/sree-chaitanya-college.md)** · 1 offer
+- **[Sree Kerala Varma College](IN/sree-kerala-varma-college.md)** · 1 offer
+- **[Sri Dharmasthala Manjunatheshwara College](IN/sri-dharmasthala-manjunatheshwara-college.md)** · 3 offers
+- **[Sri Guru Gobind Singh College, Chandigarh](IN/sri-guru-gobind-singh-college-chandigarh.md)** · 1 offer
+- **[Sri Krishna Rukmini First Grade College](IN/sri-krishna-rukmini-first-grade-college.md)** · 1 offer
+- **[Sri Sathya Sai College for Women, Bhopal](IN/sri-sathya-sai-college-for-women-bhopal.md)** · 1 offer
+- **[Sri Sharada College, Basrur](IN/sri-sharada-college-basrur.md)** · 1 offer
+- **[St. Berchmans College](IN/st-berchmans-college.md)** · 1 offer
 - **[St. Joseph's College of Commerce](IN/st-joseph-s-college-of-commerce.md)** · 1 offer
+- **[St. Wilfred's College For Girls, Jaipur](IN/st-wilfred-s-college-for-girls-jaipur.md)** · 1 offer
+- **[Swarnandhra College of Engineering and Technology, Narasapur](IN/swarnandhra-college-of-engineering-and-technology-narasapur.md)** · 1 offer
+- **[Tata Institute of Fundamental Research Hyderabad](IN/tata-institute-of-fundamental-research-hyderabad.md)** · 1 offer
+- **[TIFR Centre for Applicable Mathematics](IN/tifr-centre-for-applicable-mathematics.md)** · 2 offers
+- **[Universal AI University](IN/universal-ai-university.md)** · 1 offer
 - **[University of Hyderabad](IN/university-of-hyderabad.md)** · 1 offer
+- **[Uttar Pradesh Pandit Deen Dayal Upadhyaya Pashu Chikitsa Vigyan Vishwavidyalaya Evam Go-Anusandhan Sansthan, Mathura](IN/uttar-pradesh-pandit-deen-dayal-upadhyaya-pashu-chikitsa-vigyan-vishwa.md)** · 1 offer
+- **[Williams International College](IN/williams-international-college.md)** · 1 offer
+- **[Woxsen University](IN/woxsen-university.md)** · 1 offer
+- **[XLRI- Xavier School of Management](IN/xlri-xavier-school-of-management.md)** · 2 offers, 2 software and subscriptions

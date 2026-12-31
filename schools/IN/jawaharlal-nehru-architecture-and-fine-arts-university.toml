@@ -1,0 +1,14 @@
+name = "Jawaharlal Nehru Architecture and Fine Arts University"
+country = "IN"
+website = "https://www.jnafau.ac.in"
+
+[[offers]]
+name = "Book bank"
+category = "library"
+summary = "Borrow textbooks and reference books from the School of Planning and Architecture library's book bank."
+who = "Scheduled Caste and Scheduled Tribe students"
+how = "Submit the prescribed application form with a recommendation from your Head of Department."
+limits = "Loans last one month or one semester. Return books immediately after exams and replace lost or damaged books."
+source = "https://jnafau.ac.in/spa-library/"
+checked = 2026-12-31
+found_by = "script"

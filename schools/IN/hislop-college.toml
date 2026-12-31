@@ -1,0 +1,12 @@
+name = "Hislop College"
+country = "IN"
+website = "https://www.hislopcollege.ac.in/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "The Vocational Guidance and Counseling Cell offers personal and educational counselling, including aptitude and IQ testing."
+who = "Enrolled students"
+source = "https://hislopcollege.ac.in/counseling-cell/"
+checked = 2026-12-31
+found_by = "script"

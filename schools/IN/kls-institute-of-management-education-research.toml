@@ -1,0 +1,13 @@
+name = "KLS institute Of Management Education & Research"
+country = "IN"
+website = "http://www.klsimer.edu"
+
+[[offers]]
+name = "Campus gym"
+category = "other"
+summary = "Free gym membership with cardio and weight-training equipment."
+who = "KLS IMER students"
+limits = "Open 6 am to 8 pm in scheduled groups, with separate groups for women."
+source = "http://www.klsimer.edu/students-facilities.php"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,13 @@
+name = "AISSMS College of Pharmacy"
+country = "IN"
+website = "https://aissmscop.com/"
+
+[[offers]]
+name = "Counselling and mentoring"
+category = "health"
+summary = "Get support from a college mentor through listening, feedback and guided reflection."
+who = "AISSMS College of Pharmacy students"
+how = "Contact a mentor through the college’s Counselling and Mentoring Cell."
+source = "https://aissmscop.com/for-student/counselling-mentoring/"
+checked = 2026-12-31
+found_by = "script"

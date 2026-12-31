@@ -1,0 +1,12 @@
+name = "R.D. Engineering College Ghaziabad"
+country = "IN"
+website = "https://www.rdec.ac.in/"
+
+[[offers]]
+name = "Placement and career training"
+category = "career"
+summary = "Free in-house training in soft skills, technical subjects and armed forces selection interviews."
+who = "Information Technology students from their second year"
+source = "https://rdec.ac.in/information-technology/"
+checked = 2026-12-31
+found_by = "script"

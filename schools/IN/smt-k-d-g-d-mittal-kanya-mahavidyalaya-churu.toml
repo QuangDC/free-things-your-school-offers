@@ -1,0 +1,13 @@
+name = "Smt. K. D. G. D. Mittal Kanya Mahavidyalaya, Churu"
+country = "IN"
+website = "http://www.mgcsrdr.com"
+
+[[offers]]
+name = "Book bank"
+category = "library"
+summary = "The college book bank provides books to students in need."
+who = "Students in financial need"
+how = "Use the Book Bank in the college library."
+source = "https://mgcsrdr.com/about-library/"
+checked = 2026-12-31
+found_by = "script"

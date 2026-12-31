@@ -1,0 +1,12 @@
+name = "St. Wilfred's College For Girls, Jaipur"
+country = "IN"
+website = "http://www.wilfredgirlscollege.com"
+
+[[offers]]
+name = "Competitive exam coaching"
+category = "learning"
+summary = "Get coaching for entrance, professional qualification and government recruitment exams."
+who = "St. Wilfred’s College for Girls students"
+source = "https://wilfredgirlscollege.com/free-coaching-classes/"
+checked = 2026-12-31
+found_by = "script"

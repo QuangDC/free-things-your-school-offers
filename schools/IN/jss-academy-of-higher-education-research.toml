@@ -1,0 +1,12 @@
+name = "JSS Academy of Higher Education & Research"
+country = "IN"
+website = "http://www.jssuni.edu.in"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free confidential individual counselling for concerns such as stress, burnout and anxiety."
+who = "JSS AHER students in Mysuru"
+source = "https://jssuni.edu.in/jssaher/jssaher-academics/student-support-center.html"
+checked = 2026-12-31
+found_by = "script"

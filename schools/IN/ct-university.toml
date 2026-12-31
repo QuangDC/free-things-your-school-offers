@@ -1,0 +1,12 @@
+name = "CT University"
+country = "IN"
+website = "https://www.ctuniversity.in"
+
+[[offers]]
+name = "Campus sports facilities"
+category = "other"
+summary = "Use the swimming pool, badminton, football and basketball facilities with coach guidance at no extra cost."
+who = "Students"
+source = "https://www.ctuniversity.in/campus-life"
+checked = 2026-12-31
+found_by = "script"

@@ -3,7 +3,7 @@
 
 **Good for:** Someone to explain a hard subject, free courses, exam practice.
 
-1184 offers · 1046 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+1193 offers · 1055 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -1045,10 +1045,19 @@
 - **University of Sopron**: [Tutoring](https://international.uni-sopron.hu/student-support-centre) 🤖
 - **University of Szeged**: [Coursera for SZTE](https://u-szeged.hu/coursera) 🤖
 
-## India · 2 schools
+## India · 11 schools
 
+- **Akal University**: [Civil services exam coaching](https://auts.ac.in/facilities/free-upsc-coaching/) 🤖
+- **Biyani Girls College, Jaipur**: [IT and business certification courses](https://www.biyanicolleges.org/department-of-information-technology/) 🤖
+- **Centurion University**: [AWS, Google Cloud and Cisco certifications](https://cutm.ac.in/schools/socds/) 🤖
+- **Chapra Government College**: [Competitive exam coaching](https://www.chapragovtcollege.org/Free-coaching.aspx) 🤖
+- **Institute For Education and Technical Science, Abupur**: [English speaking classes](https://ietcollege.com/free-english-speaking) 🤖
+- **Kishan Pyari Shukla College, Mathura**: [Study materials](http://www.kpscollege.co.in/library.html) 🤖
+- **M.K. H.S. Gujarati Girls Commerce College, Indore**: [Certificate courses](https://mkhsgujaratigirlscollege.com/free-certification-courses/) 🤖
+- **Moodalkatte Institute of Technology**: [UiPath RPA certification training](https://mitk.edu.in/index.php/innovation-hub/) 🤖
 - **Parul University**: [Apple Authorised Training Workshops](https://www.paruluniversity.ac.in/academics/apple-innovation-lab/) 🤖
 - **Shobhit University, Meerut**: [Value-added courses](https://www.shobhituniversity.ac.in/programmes/sbas/msc.php) 🤖
+- **St. Wilfred's College For Girls, Jaipur**: [Competitive exam coaching](https://wilfredgirlscollege.com/free-coaching-classes/) 🤖
 
 ## Indonesia · 2 schools
 

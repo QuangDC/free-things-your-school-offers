@@ -1,0 +1,12 @@
+name = "Nirmala Institute of Education, Altinho"
+country = "IN"
+website = "http://www.nirmalainstitute.org"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "The college provides counselling through appointed counsellors."
+who = "B.Ed. teacher trainees, M.A. Wellness Counselling students and D.El.Ed. students"
+source = "http://www.nirmalainstitute.org/Facilities/counselling-cell"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,22 @@
+name = "Anant National University"
+country = "IN"
+website = "http://www.anu.edu.in"
+
+[[offers]]
+name = "Health care"
+category = "health"
+summary = "Get free periodic health checkups and attend health camps."
+who = "Anant students, staff and faculty"
+how = "Contact the on-campus infirmary."
+source = "https://www.anu.edu.in/centre-for-wellbeing/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Wellbeing workshops"
+category = "health"
+summary = "Attend free wellbeing workshops through the university’s health services."
+who = "Anant students, staff and faculty"
+source = "https://www.anu.edu.in/centre-for-wellbeing/"
+checked = 2026-12-31
+found_by = "script"

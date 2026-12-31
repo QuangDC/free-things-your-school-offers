@@ -1,0 +1,12 @@
+name = "Padmashree College of Hospital Management"
+country = "IN"
+website = "http://www.padmashree.org"
+
+[[offers]]
+name = "Campus shuttle bus"
+category = "transport"
+summary = "The college runs buses between surrounding areas and campus."
+who = "Students and staff"
+source = "https://padmashree.org/campus-life/"
+checked = 2026-12-31
+found_by = "script"

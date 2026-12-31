@@ -1,0 +1,12 @@
+name = "Biyani Girls College, Jaipur"
+country = "IN"
+website = "http://www.biyanicolleges.org"
+
+[[offers]]
+name = "IT and business certification courses"
+category = "learning"
+summary = "Free courses such as Microsoft Office Specialist, digital marketing, AI, cloud computing and start-ups."
+who = "Students in the Department of Information Technology"
+source = "https://www.biyanicolleges.org/department-of-information-technology/"
+checked = 2026-12-31
+found_by = "script"

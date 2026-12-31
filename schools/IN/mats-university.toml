@@ -1,0 +1,13 @@
+name = "MATS University"
+country = "IN"
+website = "https://www.matsuniversity.ac.in"
+
+[[offers]]
+name = "Group study rooms"
+category = "other"
+summary = "Reserve a free group study room with a projector, whiteboard and air conditioning."
+who = "Students"
+how = "Book a room through the library."
+source = "https://matsuniversity.ac.in/library"
+checked = 2026-12-31
+found_by = "script"

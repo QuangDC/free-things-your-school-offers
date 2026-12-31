@@ -1,0 +1,13 @@
+name = "North Bengal St. Xavier’s College"
+country = "IN"
+website = "https://www.nbxc.edu.in/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Get free confidential counselling."
+who = "All students"
+limits = "Referrals are handled with consent."
+source = "https://nbxc.edu.in/student-counselling-and-mentorship/"
+checked = 2026-12-31
+found_by = "script"

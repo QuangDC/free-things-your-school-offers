@@ -1,0 +1,13 @@
+name = "Maharaja Agrasen Institute of Management Studies"
+country = "IN"
+website = "http://www.maims.ac.in"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Get free individual or group counselling for personal, social or academic concerns."
+who = "MAIMS students."
+how = "Contact the Counselling Cell."
+source = "https://maims.ac.in/counsellingcell/"
+checked = 2026-12-31
+found_by = "script"

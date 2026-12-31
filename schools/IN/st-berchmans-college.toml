@@ -1,0 +1,12 @@
+name = "St. Berchmans College"
+country = "IN"
+website = "http://www.sbcollege.ac.in/"
+
+[[offers]]
+name = "Dhwani Audio Library"
+category = "library"
+summary = "Get course reading in audio format for listening on your device."
+who = "Postgraduate students whose disability prevents them from using printed materials."
+source = "https://sbcollege.ac.in/department/library-science/"
+checked = 2026-12-31
+found_by = "script"

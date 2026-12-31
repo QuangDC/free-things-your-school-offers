@@ -1,0 +1,13 @@
+name = "Al-ameen College of Law, Bangalore"
+country = "IN"
+website = "http://www.alameenlaw.com"
+
+[[offers]]
+name = "Printing"
+category = "printing"
+summary = "Print documents through the college library’s IT facilities."
+who = "Al-ameen College of Law students"
+how = "Use the printout facility at the college library."
+source = "https://alameenlaw.com/college-has-frequently-updates-its-it-facilities-including-wi-fi/"
+checked = 2026-12-31
+found_by = "script"

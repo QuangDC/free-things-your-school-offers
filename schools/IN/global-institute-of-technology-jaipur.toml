@@ -1,0 +1,12 @@
+name = "Global Institute Of Technology, Jaipur"
+country = "IN"
+website = "http://www.gitjaipur.com"
+
+[[offers]]
+name = "Celebal Technologies training"
+category = "career"
+summary = "Free in-house training delivered annually by Celebal Technologies at the campus Centre of Excellence."
+who = "Global Institute of Technology students"
+source = "https://gitjaipur.com/coe-celebal-technology/"
+checked = 2026-12-31
+found_by = "script"

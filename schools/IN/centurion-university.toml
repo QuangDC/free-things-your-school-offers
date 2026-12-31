@@ -1,0 +1,13 @@
+name = "Centurion University"
+country = "IN"
+website = "https://www.cutm.ac.in"
+
+[[offers]]
+name = "AWS, Google Cloud and Cisco certifications"
+category = "learning"
+summary = "Earn industry certifications built into the curriculum at no extra cost."
+who = "Centurion University School of Computer and Data Sciences students"
+how = "Through the school’s Skill & Certification Hub."
+source = "https://cutm.ac.in/schools/socds/"
+checked = 2026-12-31
+found_by = "script"

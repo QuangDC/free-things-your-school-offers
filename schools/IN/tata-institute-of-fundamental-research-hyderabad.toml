@@ -1,0 +1,13 @@
+name = "Tata Institute of Fundamental Research Hyderabad"
+country = "IN"
+website = "https://www.tifrh.res.in/"
+
+[[offers]]
+name = "YourDOST"
+category = "health"
+summary = "Chat anonymously with an emotional wellness expert online at any time."
+who = "Tata Institute of Fundamental Research Hyderabad students"
+how = "Sign up with your @tifrh.res.in campus email, verify the address, then select Chat Now."
+source = "https://www.tifrh.res.in/students-corner/yourdost/"
+checked = 2026-12-31
+found_by = "script"

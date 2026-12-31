@@ -1,0 +1,13 @@
+name = "Sri Krishna Rukmini First Grade College"
+country = "IN"
+website = "http://www.srsect.edu.in"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential counselling for personal, emotional, social and academic concerns."
+who = "All enrolled college students"
+limits = "Available year-round."
+source = "https://srsect.edu.in/students-counseling-committee/"
+checked = 2026-12-31
+found_by = "script"

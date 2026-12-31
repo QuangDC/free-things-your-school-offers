@@ -7591,11 +7591,111 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"IN/ahmedabad-institute-of-medical-sciences.toml#Accident insurance (Student Accident Policy)": {
+"result": "free",
+"day": "2026-12-31"
+},
+"IN/ahmedabad-institute-of-medical-sciences.toml#Book bank (Complimentary Books)": {
+"result": "free",
+"day": "2026-12-31"
+},
+"IN/ahmedabad-institute-of-medical-sciences.toml#Bus pass (Complimentary AMTS/ GSRTC BUS PASS)": {
+"result": "free",
+"day": "2026-12-31"
+},
+"IN/ahmedabad-institute-of-medical-sciences.toml#Midday meal (Complimentary Nutritious Mid Day Meal)": {
+"result": "free",
+"day": "2026-12-31"
+},
+"IN/ahmedabad-institute-of-medical-sciences.toml#Uniforms and aprons (Uniform)": {
+"result": "free",
+"day": "2026-12-31"
+},
+"IN/aissms-college-of-pharmacy.toml#Counselling and mentoring": {
+"result": "free",
+"day": "2026-12-31"
+},
+"IN/akal-university.toml#Civil services exam coaching": {
+"result": "free",
+"day": "2026-12-31"
+},
+"IN/al-ameen-college-of-law-bangalore.toml#Printing": {
+"result": "free",
+"day": "2026-12-31"
+},
+"IN/anant-national-university.toml#Health care": {
+"result": "free",
+"day": "2026-12-31"
+},
+"IN/anant-national-university.toml#Wellbeing workshops": {
+"result": "free",
+"day": "2026-12-31"
+},
+"IN/andhra-loyola-college.toml#Bookshare": {
+"result": "free",
+"day": "2026-12-31"
+},
 "IN/anurag-university.toml#Counselling services": {
 "result": "free",
 "day": "2026-12-31"
 },
+"IN/arya-vidyapeeth-college.toml#Printing": {
+"result": "free",
+"day": "2026-12-31"
+},
+"IN/ashtavakra-institute-of-rehabilitation-sciences-and-research.toml#Academic and career counselling": {
+"result": "free",
+"day": "2026-12-31"
+},
+"IN/bajkul-milani-mahavidyalaya.toml#Health check-ups": {
+"result": "missing",
+"day": "2026-12-31"
+},
+"IN/biyani-girls-college-jaipur.toml#IT and business certification courses": {
+"result": "listed",
+"day": "2026-12-31"
+},
+"IN/centurion-university.toml#AWS, Google Cloud and Cisco certifications": {
+"result": "free",
+"day": "2026-12-31"
+},
+"IN/chapra-government-college.toml#Competitive exam coaching": {
+"result": "free",
+"day": "2026-12-31"
+},
 "IN/christ-university.toml#Student counselling and health services": {
+"result": "free",
+"day": "2026-12-31"
+},
+"IN/cmr-university.toml#Counselling": {
+"result": "free",
+"day": "2026-12-31"
+},
+"IN/cmr-university.toml#Crisis intervention": {
+"result": "free",
+"day": "2026-12-31"
+},
+"IN/cmr-university.toml#Stress management and self-care workshops": {
+"result": "free",
+"day": "2026-12-31"
+},
+"IN/coorg-institute-of-technology.toml#Book bank": {
+"result": "free",
+"day": "2026-12-31"
+},
+"IN/coorg-institute-of-technology.toml#SC/ST book bank": {
+"result": "free",
+"day": "2026-12-31"
+},
+"IN/ct-university.toml#Campus sports facilities": {
+"result": "free",
+"day": "2026-12-31"
+},
+"IN/dev-samaj-college-of-education-for-women-chandigarh.toml#Book bank": {
+"result": "free",
+"day": "2026-12-31"
+},
+"IN/dinhata-college.toml#Health care": {
 "result": "free",
 "day": "2026-12-31"
 },
@@ -7607,11 +7707,59 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"IN/east-point-college-of-nursing.toml#Campus shuttle bus": {
+"result": "missing",
+"day": "2026-12-31"
+},
+"IN/gandhi-institute-for-technological-advancement-bhubaneswar.toml#Partner library access": {
+"result": "missing",
+"day": "2026-12-31"
+},
+"IN/gayatri-vidya-parishad-college-of-engineering-for-women-madhurawada.toml#Campus shuttle bus": {
+"result": "missing",
+"day": "2026-12-31"
+},
+"IN/geetanjali-institute-of-technical-studies-udaipur.toml#Book bank": {
+"result": "free",
+"day": "2026-12-31"
+},
 "IN/gitam.toml#Complimentary evening doctor consultations": {
 "result": "free",
 "day": "2026-12-31"
 },
 "IN/gitam.toml#Complimentary shuttle bus to the city": {
+"result": "free",
+"day": "2026-12-31"
+},
+"IN/global-institute-of-technology-jaipur.toml#Celebal Technologies training": {
+"result": "free",
+"day": "2026-12-31"
+},
+"IN/global-nature-care-group-sangathan-institution-jabalpur.toml#Book bank": {
+"result": "free",
+"day": "2026-12-31"
+},
+"IN/government-post-graduate-college-for-girls-chandigarh.toml#Braille sheets": {
+"result": "free",
+"day": "2026-12-31"
+},
+"IN/hislop-college.toml#Counselling": {
+"result": "free",
+"day": "2026-12-31"
+},
+"IN/indian-institute-of-management-ahmedabad.toml#Counselling": {
+"result": "free",
+"day": "2026-12-31"
+},
+"IN/indian-institute-of-science-education-and-research-mohali.toml#Counselling": {
+"result": "free",
+"day": "2026-12-31"
+},
+"IN/indian-institute-of-science-education-and-research-thiruvananthapuram.toml#High-performance computing": {
+"result": "free",
+"day": "2026-12-31"
+},
+"IN/indian-institute-of-science-education-and-research-thiruvananthapuram.toml#YourDOST": {
 "result": "free",
 "day": "2026-12-31"
 },
@@ -7623,6 +7771,46 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"IN/institute-for-education-and-technical-science-abupur.toml#English speaking classes": {
+"result": "free",
+"day": "2026-12-31"
+},
+"IN/institute-for-education-and-technical-science-abupur.toml#Skill development certificate programme": {
+"result": "free",
+"day": "2026-12-31"
+},
+"IN/international-centre-for-theoretical-sciences.toml#Counselling": {
+"result": "free",
+"day": "2026-12-31"
+},
+"IN/international-institute-for-special-education-lucknow.toml#Book bank": {
+"result": "free",
+"day": "2026-12-31"
+},
+"IN/jawaharlal-nehru-architecture-and-fine-arts-university.toml#Book bank": {
+"result": "free",
+"day": "2026-12-31"
+},
+"IN/jaypee-university-of-information-technology.toml#Counselling": {
+"result": "free",
+"day": "2026-12-31"
+},
+"IN/jss-academy-of-higher-education-research.toml#Counselling": {
+"result": "free",
+"day": "2026-12-31"
+},
+"IN/kalinga-institute-of-social-sciences.toml#Health care": {
+"result": "free",
+"day": "2026-12-31"
+},
+"IN/kalinga-institute-of-social-sciences.toml#Hostel accommodation": {
+"result": "free",
+"day": "2026-12-31"
+},
+"IN/kalinga-institute-of-social-sciences.toml#Hostel meals": {
+"result": "free",
+"day": "2026-12-31"
+},
 "IN/kalinga-university.toml#Annual health checkup camps": {
 "result": "free",
 "day": "2026-12-31"
@@ -7631,7 +7819,23 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"IN/kidderpore-college.toml#Book bank": {
+"result": "free",
+"day": "2026-12-31"
+},
 "IN/kiet-group-of-institutions.toml#YourDOST online counselling": {
+"result": "free",
+"day": "2026-12-31"
+},
+"IN/kishan-pyari-shukla-college-mathura.toml#Study materials": {
+"result": "free",
+"day": "2026-12-31"
+},
+"IN/kls-institute-of-management-education-research.toml#Campus gym": {
+"result": "free",
+"day": "2026-12-31"
+},
+"IN/l-d-arts-college.toml#Counselling": {
 "result": "free",
 "day": "2026-12-31"
 },
@@ -7639,12 +7843,100 @@
 "result": "listed",
 "day": "2026-12-31"
 },
+"IN/m-k-h-s-gujarati-girls-commerce-college-indore.toml#Certificate courses": {
+"result": "free",
+"day": "2026-12-31"
+},
 "IN/madras-institute-of-technology.toml#Campus health centre treatment": {
+"result": "free",
+"day": "2026-12-31"
+},
+"IN/mahadevappa-rampure-medical-college.toml#Book bank": {
+"result": "free",
+"day": "2026-12-31"
+},
+"IN/maharaja-agrasen-institute-of-management-studies.toml#Counselling": {
+"result": "free",
+"day": "2026-12-31"
+},
+"IN/mats-university.toml#Group study rooms": {
+"result": "free",
+"day": "2026-12-31"
+},
+"IN/mehr-chand-mahajan-dav-college-for-women.toml#Counselling": {
+"result": "free",
+"day": "2026-12-31"
+},
+"IN/miranda-house.toml#Legal help": {
+"result": "free",
+"day": "2026-12-31"
+},
+"IN/moodalkatte-institute-of-technology.toml#UiPath RPA certification training": {
+"result": "free",
+"day": "2026-12-31"
+},
+"IN/mount-carmel-university.toml#Counselling": {
+"result": "free",
+"day": "2026-12-31"
+},
+"IN/nalsar-university-of-law.toml#Counselling": {
+"result": "listed",
+"day": "2026-12-31"
+},
+"IN/national-institute-of-fashion-technology.toml#Counselling": {
 "result": "free",
 "day": "2026-12-31"
 },
 "IN/national-institute-of-technology-surathkal.toml#Campus Health Care Centre": {
 "result": "free",
+"day": "2026-12-31"
+},
+"IN/national-law-university-delhi.toml#Counselling": {
+"result": "free",
+"day": "2026-12-31"
+},
+"IN/national-law-university-tripura.toml#DrillBit": {
+"result": "free",
+"day": "2026-12-31"
+},
+"IN/national-p-g-college-barhalganj.toml#Book bank": {
+"result": "free",
+"day": "2026-12-31"
+},
+"IN/nirmala-institute-of-education-altinho.toml#Counselling": {
+"result": "free",
+"day": "2026-12-31"
+},
+"IN/nitte-university.toml#Annual health check-up": {
+"result": "free",
+"day": "2026-12-31"
+},
+"IN/nitte-university.toml#Dental care": {
+"result": "free",
+"day": "2026-12-31"
+},
+"IN/nitte-university.toml#Sexual and reproductive health counselling": {
+"result": "free",
+"day": "2026-12-31"
+},
+"IN/nitte-university.toml#Sexual and reproductive outpatient care": {
+"result": "free",
+"day": "2026-12-31"
+},
+"IN/north-bengal-st-xaviers-college.toml#Counselling": {
+"result": "free",
+"day": "2026-12-31"
+},
+"IN/nowrosjee-wadia-college.toml#Health care": {
+"result": "free",
+"day": "2026-12-31"
+},
+"IN/nowrosjee-wadia-college.toml#Hostel outpatient care": {
+"result": "listed",
+"day": "2026-12-31"
+},
+"IN/padmashree-college-of-hopspital-management.toml#Campus shuttle bus": {
+"result": "missing",
 "day": "2026-12-31"
 },
 "IN/parul-university.toml#Apple Authorised Training Workshops": {
@@ -7663,7 +7955,23 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"IN/r-d-engineering-college-ghaziabad.toml#Placement and career training": {
+"result": "free",
+"day": "2026-12-31"
+},
 "IN/rabindranath-tagore-university-bhopal.toml#Campus health care center": {
+"result": "free",
+"day": "2026-12-31"
+},
+"IN/rajadevi-degree-college-banda.toml#Sanitary pads": {
+"result": "free",
+"day": "2026-12-31"
+},
+"IN/royal-global-university.toml#Printing": {
+"result": "listed",
+"day": "2026-12-31"
+},
+"IN/sage-university.toml#Cloud labs": {
 "result": "free",
 "day": "2026-12-31"
 },
@@ -7679,11 +7987,99 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"IN/smt-k-d-g-d-mittal-kanya-mahavidyalaya-churu.toml#Book bank": {
+"result": "free",
+"day": "2026-12-31"
+},
+"IN/sree-chaitanya-college.toml#Health care": {
+"result": "free",
+"day": "2026-12-31"
+},
+"IN/sree-kerala-varma-college.toml#Counselling": {
+"result": "free",
+"day": "2026-12-31"
+},
+"IN/sri-dharmasthala-manjunatheshwara-college.toml#Counselling": {
+"result": "free",
+"day": "2026-12-31"
+},
+"IN/sri-dharmasthala-manjunatheshwara-college.toml#Health check-ups": {
+"result": "free",
+"day": "2026-12-31"
+},
+"IN/sri-dharmasthala-manjunatheshwara-college.toml#Sports injury treatment": {
+"result": "free",
+"day": "2026-12-31"
+},
+"IN/sri-guru-gobind-singh-college-chandigarh.toml#Interlibrary loan": {
+"result": "free",
+"day": "2026-12-31"
+},
+"IN/sri-krishna-rukmini-first-grade-college.toml#Counselling": {
+"result": "free",
+"day": "2026-12-31"
+},
+"IN/sri-sathya-sai-college-for-women-bhopal.toml#Book bank": {
+"result": "free",
+"day": "2026-12-31"
+},
+"IN/sri-sharada-college-basrur.toml#Midday meal": {
+"result": "free",
+"day": "2026-12-31"
+},
+"IN/st-berchmans-college.toml#Dhwani Audio Library": {
+"result": "free",
+"day": "2026-12-31"
+},
 "IN/st-joseph-s-college-of-commerce.toml#Student counselling": {
 "result": "free",
 "day": "2026-12-31"
 },
+"IN/st-wilfred-s-college-for-girls-jaipur.toml#Competitive exam coaching": {
+"result": "free",
+"day": "2026-12-31"
+},
+"IN/swarnandhra-college-of-engineering-and-technology-narasapur.toml#Counselling": {
+"result": "listed",
+"day": "2026-12-31"
+},
+"IN/tata-institute-of-fundamental-research-hyderabad.toml#YourDOST": {
+"result": "free",
+"day": "2026-12-31"
+},
+"IN/tifr-centre-for-applicable-mathematics.toml#Counselling": {
+"result": "free",
+"day": "2026-12-31"
+},
+"IN/tifr-centre-for-applicable-mathematics.toml#Prescription medicine reimbursement": {
+"result": "listed",
+"day": "2026-12-31"
+},
+"IN/universal-ai-university.toml#Counselling": {
+"result": "free",
+"day": "2026-12-31"
+},
 "IN/university-of-hyderabad.toml#Counselling": {
+"result": "free",
+"day": "2026-12-31"
+},
+"IN/uttar-pradesh-pandit-deen-dayal-upadhyaya-pashu-chikitsa-vigyan-vishwa.toml#Book bank": {
+"result": "free",
+"day": "2026-12-31"
+},
+"IN/williams-international-college.toml#Counselling": {
+"result": "free",
+"day": "2026-12-31"
+},
+"IN/woxsen-university.toml#Campus shuttle bus": {
+"result": "free",
+"day": "2026-12-31"
+},
+"IN/xlri-xavier-school-of-management.toml#QuestionPro": {
+"result": "free",
+"day": "2026-12-31"
+},
+"IN/xlri-xavier-school-of-management.toml#Think-cell": {
 "result": "free",
 "day": "2026-12-31"
 },

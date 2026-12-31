@@ -1,0 +1,23 @@
+name = "Institute For Education and Technical Science, Abupur"
+country = "IN"
+website = "http://www.ietcollege.com"
+
+[[offers]]
+name = "Skill development certificate programme"
+category = "career"
+summary = "Free career skills training with industry experts, hands-on experience and a certificate upon successful completion."
+who = "Undergraduate students at TEMPL Group of Institutions"
+how = "Select a specialised skills course when enrolling in an undergraduate programme."
+limits = "Each course has 15 sessions. Certification requires successful completion."
+source = "https://ietcollege.com/free-skill-dev-courses"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "English speaking classes"
+category = "learning"
+summary = "Free speaking classes that start with the basics and help students build confidence communicating in English."
+who = "Undergraduates enrolled in BBA, BCA, B.Com or BA LL.B."
+source = "https://ietcollege.com/free-english-speaking"
+checked = 2026-12-31
+found_by = "script"

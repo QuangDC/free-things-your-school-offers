@@ -1,0 +1,13 @@
+name = "Global Nature Care Group Sangathan Institution, Jabalpur"
+country = "IN"
+website = "http://www.globalengineeringcollege.com"
+
+[[offers]]
+name = "Book bank"
+category = "library"
+summary = "Get a set of prescribed textbooks for each semester."
+who = "All enrolled students"
+limits = "Return the previous bundle to collect the next one."
+source = "https://www.globalengineeringcollege.com/campus/library"
+checked = 2026-12-31
+found_by = "script"

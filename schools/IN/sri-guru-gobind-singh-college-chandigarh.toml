@@ -1,0 +1,13 @@
+name = "Sri Guru Gobind Singh College, Chandigarh"
+country = "IN"
+website = "http://www.sggscollege.ac.in"
+
+[[offers]]
+name = "Interlibrary loan"
+category = "library"
+summary = "Borrow materials from partner libraries at no cost through DELNET."
+who = "Enrolled students and faculty"
+how = "Bring your college ID to the librarian or digital corner desk to get your DELNET credentials."
+source = "https://www.sggscollege.ac.in/pages/facilities/library-e-resources.php"
+checked = 2026-12-31
+found_by = "script"

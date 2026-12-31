@@ -1,0 +1,13 @@
+name = "Mount Carmel University"
+country = "IN"
+website = "https://www.mountcarmeluniversity.edu.in/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free confidential counselling at the Serenity Wellbeing Centre."
+who = "Mount Carmel University students"
+how = "Use the booking link on the counselling page. The centre is on the first and second floors of the GJB block."
+source = "https://mountcarmeluniversity.edu.in/students/counselling/"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,12 @@
+name = "Woxsen University"
+country = "IN"
+website = "https://woxsen.edu.in"
+
+[[offers]]
+name = "Campus shuttle bus"
+category = "transport"
+summary = "A complimentary shuttle connects student accommodation with key locations on campus."
+who = "Students in campus accommodation"
+source = "https://woxsen.edu.in/campus-life/lab-housing/"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,31 @@
+name = "Sri Dharmasthala Manjunatheshwara College"
+country = "IN"
+website = "http://www.sdmcujire.in"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Professional counsellors provide counselling and psychological support for emotional and mental difficulties."
+who = "Students and members of the public"
+how = "Make an appointment with a counsellor in advance."
+source = "https://www.sdmcujire.in/student-support-4/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Health check-ups"
+category = "health"
+summary = "The college arranges periodic health check-ups."
+who = "Enrolled students"
+source = "https://www.sdmcujire.in/student-support-4/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Sports injury treatment"
+category = "health"
+summary = "The SDM Yoga and Nature Cure Hospital treats sports injuries."
+who = "Sports students"
+source = "https://www.sdmcujire.in/student-support-4/"
+checked = 2026-12-31
+found_by = "script"

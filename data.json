@@ -39011,6 +39011,240 @@
   ]
  },
  {
+  "file": "schools/IN/ahmedabad-institute-of-medical-sciences.toml",
+  "name": "Ahmedabad Institute of Medical Sciences",
+  "country": "IN",
+  "website": "http://www.aimsahmedabad.org",
+  "offers": [
+   {
+    "name": "Midday meal (Complimentary Nutritious Mid Day Meal)",
+    "category": "food",
+    "summary": "Get a complimentary nutritious midday meal through the college welfare scheme.",
+    "who": "BPT, MPT and B.Sc. Nursing students in all years",
+    "limits": "Tuition fees must have been paid.",
+    "source": "https://aimsahmedabad.org/students-welfare-scheme/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "food"
+    ]
+   },
+   {
+    "name": "Accident insurance (Student Accident Policy)",
+    "category": "health",
+    "summary": "Get a college-paid student accident insurance policy with ₹500,000 of cover.",
+    "who": "All Ahmedabad Institute of Medical Sciences students",
+    "how": "In a medical emergency, contact the college Accounts Department at +91 9714021786 first.",
+    "source": "https://aimsahmedabad.org/students-welfare-scheme/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "Book bank (Complimentary Books)",
+    "category": "library",
+    "summary": "Get textbooks through the college welfare scheme.",
+    "who": "BPT and B.Sc. Nursing students",
+    "limits": "No deposit in year 1. Years 2–4 require a refundable deposit equal to the full book cost.",
+    "source": "https://aimsahmedabad.org/students-welfare-scheme/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "books-library"
+    ]
+   },
+   {
+    "name": "Bus pass (Complimentary AMTS/ GSRTC BUS PASS)",
+    "category": "transport",
+    "summary": "Get an AMTS or GSRTC bus pass for travel to college and hospital or clinic placements.",
+    "who": "BPT and B.Sc. Nursing students in all years",
+    "limits": "Requires 75% attendance, term or semester exam attendance, paid tuition and annual income under ₹500,000.",
+    "source": "https://aimsahmedabad.org/students-welfare-scheme/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "getting-around"
+    ]
+   },
+   {
+    "name": "Uniforms and aprons (Uniform)",
+    "category": "other",
+    "summary": "Two pairs of uniforms for nursing students, and two aprons for nursing and physiotherapy students.",
+    "who": "First-year B.Sc. Nursing students. First-year BPT students get aprons only.",
+    "limits": "Two pairs.",
+    "source": "https://aimsahmedabad.org/students-welfare-scheme/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/IN/aissms-college-of-pharmacy.toml",
+  "name": "AISSMS College of Pharmacy",
+  "country": "IN",
+  "website": "https://aissmscop.com/",
+  "offers": [
+   {
+    "name": "Counselling and mentoring",
+    "category": "health",
+    "summary": "Get support from a college mentor through listening, feedback and guided reflection.",
+    "who": "AISSMS College of Pharmacy students",
+    "how": "Contact a mentor through the college’s Counselling and Mentoring Cell.",
+    "source": "https://aissmscop.com/for-student/counselling-mentoring/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/IN/akal-university.toml",
+  "name": "Akal University",
+  "country": "IN",
+  "website": "https://www.auts.ac.in",
+  "offers": [
+   {
+    "name": "Civil services exam coaching",
+    "category": "learning",
+    "summary": "Prepare for national and state civil service exams with classes, summer training and mock interviews.",
+    "who": "Selected undergraduate and postgraduate students",
+    "how": "See the Centre for Competitive Examinations coaching and selection notices.",
+    "limits": "Mock interviews are for students who qualify in the mains exam.",
+    "source": "https://auts.ac.in/facilities/free-upsc-coaching/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "help-with-classes"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/IN/al-ameen-college-of-law-bangalore.toml",
+  "name": "Al-ameen College of Law, Bangalore",
+  "country": "IN",
+  "website": "http://www.alameenlaw.com",
+  "offers": [
+   {
+    "name": "Printing",
+    "category": "printing",
+    "summary": "Print documents through the college library’s IT facilities.",
+    "who": "Al-ameen College of Law students",
+    "how": "Use the printout facility at the college library.",
+    "source": "https://alameenlaw.com/college-has-frequently-updates-its-it-facilities-including-wi-fi/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "printing"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/IN/anant-national-university.toml",
+  "name": "Anant National University",
+  "country": "IN",
+  "website": "http://www.anu.edu.in",
+  "offers": [
+   {
+    "name": "Health care",
+    "category": "health",
+    "summary": "Get free periodic health checkups and attend health camps.",
+    "who": "Anant students, staff and faculty",
+    "how": "Contact the on-campus infirmary.",
+    "source": "https://www.anu.edu.in/centre-for-wellbeing/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "Wellbeing workshops",
+    "category": "health",
+    "summary": "Attend free wellbeing workshops through the university’s health services.",
+    "who": "Anant students, staff and faculty",
+    "source": "https://www.anu.edu.in/centre-for-wellbeing/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/IN/andhra-loyola-college.toml",
+  "name": "Andhra Loyola College",
+  "country": "IN",
+  "website": "http://www.andhraloyolacollege.ac.in",
+  "offers": [
+   {
+    "name": "Bookshare",
+    "category": "library",
+    "summary": "Free accessible e-books through the college’s partnership with Bookshare.",
+    "who": "Students with print disabilities",
+    "source": "https://www.andhraloyolacollege.ac.in/student-support.php?title=hepsn",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "books-library"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/IN/anurag-university.toml",
   "name": "Anurag University",
   "country": "IN",
@@ -39035,6 +39269,156 @@
   ]
  },
  {
+  "file": "schools/IN/arya-vidyapeeth-college.toml",
+  "name": "Arya Vidyapeeth College",
+  "country": "IN",
+  "website": "http://avcollege.ac.in",
+  "offers": [
+   {
+    "name": "Printing",
+    "category": "printing",
+    "summary": "Free printing for course materials and research in the Central Library’s computer unit.",
+    "who": "Arya Vidyapeeth College students",
+    "how": "Use the E-Resource Browsing Section of the Central Library.",
+    "limits": "For course materials and research.",
+    "source": "https://www.avcollege.ac.in/library/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "printing"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/IN/ashtavakra-institute-of-rehabilitation-sciences-and-research.toml",
+  "name": "Ashtavakra Institute of Rehabilitation Sciences and Research",
+  "country": "IN",
+  "website": "http://www.ashtavakra.in",
+  "offers": [
+   {
+    "name": "Academic and career counselling",
+    "category": "career",
+    "summary": "Counsellors help with choosing a specialization, exploring careers and preparing graduate school applications.",
+    "who": "Students and alumni",
+    "how": "Visit the Counselling Cell or the Training and Placement Cell.",
+    "source": "https://www.ashtavakra.in/students-services/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health",
+     "job-hunting"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/IN/bajkul-milani-mahavidyalaya.toml",
+  "name": "Bajkul Milani Mahavidyalaya",
+  "country": "IN",
+  "website": "http://www.bajkulcollege.org/",
+  "offers": [
+   {
+    "name": "Health check-ups",
+    "category": "health",
+    "summary": "Doctors at the college medical unit provide check-ups.",
+    "who": "Students and staff",
+    "limits": "Doctors are available one day a week.",
+    "source": "https://www.bajkulcollege.org/student-support/medical-unit/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "missing",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/IN/biyani-girls-college-jaipur.toml",
+  "name": "Biyani Girls College, Jaipur",
+  "country": "IN",
+  "website": "http://www.biyanicolleges.org",
+  "offers": [
+   {
+    "name": "IT and business certification courses",
+    "category": "learning",
+    "summary": "Free courses such as Microsoft Office Specialist, digital marketing, AI, cloud computing and start-ups.",
+    "who": "Students in the Department of Information Technology",
+    "source": "https://www.biyanicolleges.org/department-of-information-technology/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "help-with-classes"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/IN/centurion-university.toml",
+  "name": "Centurion University",
+  "country": "IN",
+  "website": "https://www.cutm.ac.in",
+  "offers": [
+   {
+    "name": "AWS, Google Cloud and Cisco certifications",
+    "category": "learning",
+    "summary": "Earn industry certifications built into the curriculum at no extra cost.",
+    "who": "Centurion University School of Computer and Data Sciences students",
+    "how": "Through the school’s Skill & Certification Hub.",
+    "source": "https://cutm.ac.in/schools/socds/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "help-with-classes"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/IN/chapra-government-college.toml",
+  "name": "Chapra Government College",
+  "country": "IN",
+  "website": "http://chapragovtcollege.org",
+  "offers": [
+   {
+    "name": "Competitive exam coaching",
+    "category": "learning",
+    "summary": "PRAYAS offers free classes for Indian central and state government competitive exams.",
+    "who": "Government General Degree College, Chapra students",
+    "source": "https://www.chapragovtcollege.org/Free-coaching.aspx",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "help-with-classes"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/IN/christ-university.toml",
   "name": "Christ University",
   "country": "IN",
@@ -39047,6 +39431,184 @@
     "who": "Students",
     "how": "Walk in to the Counselling Centre or get called in by your student counsellor.",
     "source": "https://christuniversity.in/counselling-center",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/IN/cmr-university.toml",
+  "name": "CMR University",
+  "country": "IN",
+  "website": "https://cmr.edu.in/",
+  "offers": [
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Free, confidential individual and group counselling.",
+    "who": "CMR University students, faculty and staff",
+    "how": "Walk in, email the service or book an appointment online.",
+    "source": "https://cmr.edu.in/office-of-student-affairs-osa/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "Crisis intervention",
+    "category": "health",
+    "summary": "Free, confidential crisis intervention with emergency support beyond regular hours.",
+    "who": "CMR University students, faculty and staff",
+    "how": "Walk in, email the service or book an appointment online.",
+    "source": "https://cmr.edu.in/office-of-student-affairs-osa/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "Stress management and self-care workshops",
+    "category": "health",
+    "summary": "Free well-being workshops on managing stress and practising self-care.",
+    "who": "CMR University students, faculty and staff",
+    "how": "Walk in, email the service or book an appointment online.",
+    "source": "https://cmr.edu.in/office-of-student-affairs-osa/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/IN/coorg-institute-of-technology.toml",
+  "name": "Coorg Institute of Technology",
+  "country": "IN",
+  "website": "http://www.citcoorg.edu.in",
+  "offers": [
+   {
+    "name": "Book bank",
+    "category": "library",
+    "summary": "Borrow textbooks for the semester through the general book bank.",
+    "who": "First- and second-year students",
+    "how": "Join the relevant book bank through the Central Library.",
+    "limits": "First year: 2 textbooks. Second year: 1. Return within 2 days after the theory exam to avoid a ₹5 daily fine.",
+    "source": "https://www.citcoorg.edu.in/library-2/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "books-library"
+    ]
+   },
+   {
+    "name": "SC/ST book bank",
+    "category": "library",
+    "summary": "Borrow textbooks for the semester through the SC/ST book bank.",
+    "who": "SC/ST students",
+    "how": "Join the relevant book bank through the Central Library.",
+    "limits": "3 textbooks per semester. Return within 2 days after the theory exam.",
+    "source": "https://www.citcoorg.edu.in/library-2/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "books-library"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/IN/ct-university.toml",
+  "name": "CT University",
+  "country": "IN",
+  "website": "https://www.ctuniversity.in",
+  "offers": [
+   {
+    "name": "Campus sports facilities",
+    "category": "other",
+    "summary": "Use the swimming pool, badminton, football and basketball facilities with coach guidance at no extra cost.",
+    "who": "Students",
+    "source": "https://www.ctuniversity.in/campus-life",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/IN/dev-samaj-college-of-education-for-women-chandigarh.toml",
+  "name": "Dev Samaj College of Education for women, Chandigarh",
+  "country": "IN",
+  "website": "http://www.devsamaj.org",
+  "offers": [
+   {
+    "name": "Book bank",
+    "category": "library",
+    "summary": "Borrow books for a full academic session through the college book bank.",
+    "who": "Enrolled students",
+    "limits": "The college lists the book bank among its help for needy students. Books are issued for one academic session.",
+    "source": "https://www.devsamaj.org/student-support.php",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "books-library"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/IN/dinhata-college.toml",
+  "name": "Dinhata College",
+  "country": "IN",
+  "website": "https://dinhatacollege.ac.in/",
+  "offers": [
+   {
+    "name": "Health care",
+    "category": "health",
+    "summary": "Get free medical advice from a doctor at regular intervals.",
+    "who": "Dinhata College students",
+    "how": "Use the college’s Student Health Home.",
+    "limits": "Medicines cost extra. Partner laboratories offer discounted testing.",
+    "source": "https://www.dinhatacollege.ac.in/student-health-home.html",
     "checked": "2026-12-31",
     "found_by": "script",
     "link": {
@@ -39110,6 +39672,105 @@
   ]
  },
  {
+  "file": "schools/IN/east-point-college-of-nursing.toml",
+  "name": "East Point College of Nursing",
+  "country": "IN",
+  "website": "http://www.eastpoint.ac.in",
+  "offers": [
+   {
+    "name": "Campus shuttle bus",
+    "category": "transport",
+    "summary": "Ride a free shuttle between East Point College and the Avalahalli bus stop.",
+    "who": "East Point students using public transport.",
+    "how": "Use the pickup and drop-off service at the Avalahalli bus stop.",
+    "limits": "Morning and evening service on the Avalahalli route.",
+    "source": "https://www.eastpoint.ac.in/campus-life/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "missing",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "getting-around"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/IN/gandhi-institute-for-technological-advancement-bhubaneswar.toml",
+  "name": "Gandhi Institute for Technological Advancement, Bhubaneswar",
+  "country": "IN",
+  "website": "http://www.gita.edu.in",
+  "offers": [
+   {
+    "name": "Partner library access",
+    "category": "library",
+    "summary": "The college library provides access to a network of over 200 libraries in India and abroad.",
+    "who": "Enrolled students",
+    "source": "https://gita.edu.in/workinghr.php",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "missing",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "books-library"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/IN/gayatri-vidya-parishad-college-of-engineering-for-women-madhurawada.toml",
+  "name": "Gayatri Vidya Parishad College of Engineering for Women, Madhurawada",
+  "country": "IN",
+  "website": "http://www.gvpcew.ac.in",
+  "offers": [
+   {
+    "name": "Campus shuttle bus",
+    "category": "transport",
+    "summary": "Ride a free bus to the college in the morning and back to the city in the evening.",
+    "who": "Students who use the GVP College of Engineering for Women library.",
+    "limits": "Daily at 6:15 am to the college and after 7 pm to the city.",
+    "source": "http://www.gvpcew.ac.in/library.php",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "missing",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "getting-around"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/IN/geetanjali-institute-of-technical-studies-udaipur.toml",
+  "name": "Geetanjali Institute Of Technical Studies, Udaipur",
+  "country": "IN",
+  "website": "http://www.gits.ac.in",
+  "offers": [
+   {
+    "name": "Book bank",
+    "category": "library",
+    "summary": "The institute offers a free book bank for students.",
+    "who": "GITS students",
+    "source": "https://gits.ac.in/student-support-and-progression/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "books-library"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/IN/gitam.toml",
   "name": "GITAM",
   "country": "IN",
@@ -39154,6 +39815,197 @@
   ]
  },
  {
+  "file": "schools/IN/global-institute-of-technology-jaipur.toml",
+  "name": "Global Institute Of Technology, Jaipur",
+  "country": "IN",
+  "website": "http://www.gitjaipur.com",
+  "offers": [
+   {
+    "name": "Celebal Technologies training",
+    "category": "career",
+    "summary": "Free in-house training delivered annually by Celebal Technologies at the campus Centre of Excellence.",
+    "who": "Global Institute of Technology students",
+    "source": "https://gitjaipur.com/coe-celebal-technology/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "job-hunting"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/IN/global-nature-care-group-sangathan-institution-jabalpur.toml",
+  "name": "Global Nature Care Group Sangathan Institution, Jabalpur",
+  "country": "IN",
+  "website": "http://www.globalengineeringcollege.com",
+  "offers": [
+   {
+    "name": "Book bank",
+    "category": "library",
+    "summary": "Get a set of prescribed textbooks for each semester.",
+    "who": "All enrolled students",
+    "limits": "Return the previous bundle to collect the next one.",
+    "source": "https://www.globalengineeringcollege.com/campus/library",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "books-library"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/IN/government-post-graduate-college-for-girls-chandigarh.toml",
+  "name": "Government Post-graduate College for Girls, Chandigarh",
+  "country": "IN",
+  "website": "http://www.gcg11.ac.in",
+  "offers": [
+   {
+    "name": "Braille sheets",
+    "category": "other",
+    "summary": "Pick up free Braille sheets at the library’s Braille corner.",
+    "who": "Students with visual impairments",
+    "how": "Visit the Braille corner in the college library.",
+    "source": "https://gcg11.ac.in/library/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/IN/hislop-college.toml",
+  "name": "Hislop College",
+  "country": "IN",
+  "website": "https://www.hislopcollege.ac.in/",
+  "offers": [
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "The Vocational Guidance and Counseling Cell offers personal and educational counselling, including aptitude and IQ testing.",
+    "who": "Enrolled students",
+    "source": "https://hislopcollege.ac.in/counseling-cell/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/IN/indian-institute-of-management-ahmedabad.toml",
+  "name": "Indian Institute of Management Ahmedabad",
+  "country": "IN",
+  "website": "https://www.iima.ac.in",
+  "offers": [
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Get confidential counselling and psychotherapy through the Students’ Personal and Career Development Centre.",
+    "who": "All registered IIMA programme participants, staff and faculty",
+    "how": "Contact the centre for an appointment. It is in Room 16, first floor, Academic Block, New Campus.",
+    "limits": "Confidentiality may be broken when someone’s safety is seriously at risk, after discussion with the participant.",
+    "source": "https://www.iima.ac.in/student-life/life-at-iima/Counselling-Page",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/IN/indian-institute-of-science-education-and-research-mohali.toml",
+  "name": "Indian Institute of Science Education and Research, Mohali",
+  "country": "IN",
+  "website": "http://www.iisermohali.ac.in",
+  "offers": [
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Confidential online counselling through TalktoAngel by audio, video or chat in multiple regional languages.",
+    "who": "IISER Mohali students",
+    "how": "Sign up with your IISER Mohali email at https://www.talktoangel.com/iiser-mohali/login or through the mobile app.",
+    "source": "https://www.iisermohali.ac.in/counselling-service",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/IN/indian-institute-of-science-education-and-research-thiruvananthapuram.toml",
+  "name": "Indian Institute of Science Education and Research, Thiruvananthapuram",
+  "country": "IN",
+  "website": "https://www.iisertvm.ac.in",
+  "offers": [
+   {
+    "name": "High-performance computing",
+    "category": "cloud",
+    "summary": "Use the Padmanabha high-performance computing cluster for research.",
+    "who": "IISER-TVM researchers, including undergraduate and graduate student researchers",
+    "limits": "Researchers can pay for long-term priority access.",
+    "source": "https://hpc.iisertvm.ac.in",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
+   },
+   {
+    "name": "YourDOST",
+    "category": "health",
+    "summary": "Get free online mental wellness support around the clock.",
+    "who": "Students, staff and alumni",
+    "how": "Register on the YourDOST website with your IISER TVM email address.",
+    "source": "https://www.iisertvm.ac.in/pages/counselling-center-iiser-thiruvananthapuram",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/IN/indian-institute-of-technology-jodhpur.toml",
   "name": "Indian Institute of Technology, Jodhpur",
   "country": "IN",
@@ -39191,6 +40043,230 @@
     "who": "IITK community, using an IITK email ID",
     "how": "Sign up with your IITK email ID at yourdost.com or in the YourDOST app",
     "source": "https://iitk.ac.in/cmhw/pages/external-counselling",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/IN/institute-for-education-and-technical-science-abupur.toml",
+  "name": "Institute For Education and Technical Science, Abupur",
+  "country": "IN",
+  "website": "http://www.ietcollege.com",
+  "offers": [
+   {
+    "name": "Skill development certificate programme",
+    "category": "career",
+    "summary": "Free career skills training with industry experts, hands-on experience and a certificate upon successful completion.",
+    "who": "Undergraduate students at TEMPL Group of Institutions",
+    "how": "Select a specialised skills course when enrolling in an undergraduate programme.",
+    "limits": "Each course has 15 sessions. Certification requires successful completion.",
+    "source": "https://ietcollege.com/free-skill-dev-courses",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "job-hunting"
+    ]
+   },
+   {
+    "name": "English speaking classes",
+    "category": "learning",
+    "summary": "Free speaking classes that start with the basics and help students build confidence communicating in English.",
+    "who": "Undergraduates enrolled in BBA, BCA, B.Com or BA LL.B.",
+    "source": "https://ietcollege.com/free-english-speaking",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "help-with-classes"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/IN/international-centre-for-theoretical-sciences.toml",
+  "name": "International Centre for Theoretical Sciences",
+  "country": "IN",
+  "website": "http://www.icts.res.in",
+  "offers": [
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Get confidential support for academic, personal or relationship concerns.",
+    "who": "All campus members, including graduate students",
+    "how": "Seek help directly or through a referral from First Aid, faculty or campus authorities.",
+    "source": "https://www.icts.res.in/counselling-services",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/IN/international-institute-for-special-education-lucknow.toml",
+  "name": "International Institute For Special Education, Lucknow",
+  "country": "IN",
+  "website": "http://www.iiseindia.com",
+  "offers": [
+   {
+    "name": "Book bank",
+    "category": "library",
+    "summary": "The institute library offers a book bank.",
+    "who": "Enrolled students",
+    "how": "Use the book bank at the institute library.",
+    "source": "https://iiseindia.com/library.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "books-library"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/IN/jawaharlal-nehru-architecture-and-fine-arts-university.toml",
+  "name": "Jawaharlal Nehru Architecture and Fine Arts University",
+  "country": "IN",
+  "website": "https://www.jnafau.ac.in",
+  "offers": [
+   {
+    "name": "Book bank",
+    "category": "library",
+    "summary": "Borrow textbooks and reference books from the School of Planning and Architecture library's book bank.",
+    "who": "Scheduled Caste and Scheduled Tribe students",
+    "how": "Submit the prescribed application form with a recommendation from your Head of Department.",
+    "limits": "Loans last one month or one semester. Return books immediately after exams and replace lost or damaged books.",
+    "source": "https://jnafau.ac.in/spa-library/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "books-library"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/IN/jaypee-university-of-information-technology.toml",
+  "name": "Jaypee University of Information Technology",
+  "country": "IN",
+  "website": "https://www.juit.ac.in",
+  "offers": [
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Free sessions with a clinical psychologist who visits the campus three times a week.",
+    "who": "JUIT students",
+    "how": "Boys: office in the Parent Lounge. Girls: Lady Warden’s office. Or use the request box outside the library.",
+    "limits": "The psychologist is on campus three times a week.",
+    "source": "https://www.juit.ac.in/student-counsellor",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/IN/jss-academy-of-higher-education-research.toml",
+  "name": "JSS Academy of Higher Education & Research",
+  "country": "IN",
+  "website": "http://www.jssuni.edu.in",
+  "offers": [
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Free confidential individual counselling for concerns such as stress, burnout and anxiety.",
+    "who": "JSS AHER students in Mysuru",
+    "source": "https://jssuni.edu.in/jssaher/jssaher-academics/student-support-center.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/IN/kalinga-institute-of-social-sciences.toml",
+  "name": "Kalinga Institute of Social Sciences",
+  "country": "IN",
+  "website": "https://university.kiss.ac.in/",
+  "offers": [
+   {
+    "name": "Hostel accommodation",
+    "category": "other",
+    "summary": "Stay in university hostel accommodation free of charge.",
+    "who": "Students living in university hostels",
+    "source": "https://university.kiss.ac.in/campus-life/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
+   },
+   {
+    "name": "Hostel meals",
+    "category": "food",
+    "summary": "Get food at no cost in university hostels.",
+    "who": "Students living in university hostels",
+    "source": "https://university.kiss.ac.in/campus-life/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "food"
+    ]
+   },
+   {
+    "name": "Health care",
+    "category": "health",
+    "summary": "Receive free health care through the university’s hostel provision.",
+    "who": "Students living in university hostels",
+    "source": "https://university.kiss.ac.in/campus-life/",
     "checked": "2026-12-31",
     "found_by": "script",
     "link": {
@@ -39247,6 +40323,30 @@
   ]
  },
  {
+  "file": "schools/IN/kidderpore-college.toml",
+  "name": "Kidderpore College",
+  "country": "IN",
+  "website": "http://www.kidderporecollege.com/",
+  "offers": [
+   {
+    "name": "Book bank",
+    "category": "library",
+    "summary": "Use the college library’s free book bank.",
+    "who": "Students",
+    "source": "https://kidderporecollege.com/library-2/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "books-library"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/IN/kiet-group-of-institutions.toml",
   "name": "KIET Group of Institutions",
   "country": "IN",
@@ -39260,6 +40360,81 @@
     "how": "Go to www.yourdost.com, sign up, verify your email, then click Chat Now.",
     "limits": "Free when you sign up with your official @kiet.edu email; a personal email must first sign up on the college or hostel network.",
     "source": "https://www.kiet.edu/student-welfare/counselling-support/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/IN/kishan-pyari-shukla-college-mathura.toml",
+  "name": "Kishan Pyari Shukla College, Mathura",
+  "country": "IN",
+  "website": "http://www.kpscollege.co.in",
+  "offers": [
+   {
+    "name": "Study materials",
+    "category": "learning",
+    "summary": "The college supplies study materials and a bibliography of reference materials.",
+    "who": "All enrolled students",
+    "source": "http://www.kpscollege.co.in/library.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "help-with-classes"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/IN/kls-institute-of-management-education-research.toml",
+  "name": "KLS institute Of Management Education & Research",
+  "country": "IN",
+  "website": "http://www.klsimer.edu",
+  "offers": [
+   {
+    "name": "Campus gym",
+    "category": "other",
+    "summary": "Free gym membership with cardio and weight-training equipment.",
+    "who": "KLS IMER students",
+    "limits": "Open 6 am to 8 pm in scheduled groups, with separate groups for women.",
+    "source": "http://www.klsimer.edu/students-facilities.php",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/IN/l-d-arts-college.toml",
+  "name": "L. D. Arts College",
+  "country": "IN",
+  "website": "https://www.ldarts.edu.in/",
+  "offers": [
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Get free one-on-one psychological counselling through the Ahmedabad Education Society.",
+    "who": "Students at participating AES institutions, including L.D. Arts College.",
+    "how": "Email chinmay.desai@aesahd.edu.in to book.",
+    "limits": "Saturdays, 9 am–2 pm.",
+    "source": "https://www.ldarts.edu.in/free-psychological-counselling-and-suicide-prevention-initiative/",
     "checked": "2026-12-31",
     "found_by": "script",
     "link": {
@@ -39298,6 +40473,30 @@
   ]
  },
  {
+  "file": "schools/IN/m-k-h-s-gujarati-girls-commerce-college-indore.toml",
+  "name": "M.K. H.S. Gujarati Girls Commerce College, Indore",
+  "country": "IN",
+  "website": "http://www.mkhsgujaratigirlscollege.com",
+  "offers": [
+   {
+    "name": "Certificate courses",
+    "category": "learning",
+    "summary": "Free college certificate courses, for example critical thinking and maths, Tally accounting, and food and nutrition.",
+    "who": "M.K.H.S. Gujarati Girls College students",
+    "source": "https://mkhsgujaratigirlscollege.com/free-certification-courses/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "help-with-classes"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/IN/madras-institute-of-technology.toml",
   "name": "Madras Institute of Technology",
   "country": "IN",
@@ -39309,6 +40508,233 @@
     "summary": "Health centre with an inpatient ward in the hostel zone. The page says it provides free treatment alongside wellness programmes.",
     "who": "Students, staff and their families",
     "source": "https://www.health-centre.mitindia.edu/health_centre/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/IN/mahadevappa-rampure-medical-college.toml",
+  "name": "Mahadevappa Rampure Medical College",
+  "country": "IN",
+  "website": "https://www.mrmc.edu.in/",
+  "offers": [
+   {
+    "name": "Book bank",
+    "category": "library",
+    "summary": "The Central Library lends books through its SC/ST book bank.",
+    "who": "Enrolled SC/ST students only",
+    "how": "Show your college ID card at the Central Library.",
+    "source": "https://mrmc.edu.in/central-library.php",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "books-library"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/IN/maharaja-agrasen-institute-of-management-studies.toml",
+  "name": "Maharaja Agrasen Institute of Management Studies",
+  "country": "IN",
+  "website": "http://www.maims.ac.in",
+  "offers": [
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Get free individual or group counselling for personal, social or academic concerns.",
+    "who": "MAIMS students.",
+    "how": "Contact the Counselling Cell.",
+    "source": "https://maims.ac.in/counsellingcell/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/IN/mats-university.toml",
+  "name": "MATS University",
+  "country": "IN",
+  "website": "https://www.matsuniversity.ac.in",
+  "offers": [
+   {
+    "name": "Group study rooms",
+    "category": "other",
+    "summary": "Reserve a free group study room with a projector, whiteboard and air conditioning.",
+    "who": "Students",
+    "how": "Book a room through the library.",
+    "source": "https://matsuniversity.ac.in/library",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/IN/mehr-chand-mahajan-dav-college-for-women.toml",
+  "name": "Mehr Chand Mahajan DAV College for Women",
+  "country": "IN",
+  "website": "https://mcmdavcwchd.edu.in/",
+  "offers": [
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "The Geetanjali committee offers short-term counselling, psychotherapy and follow-up sessions.",
+    "who": "Enrolled college students",
+    "limits": "Follow-ups as needed. Severe cases needing medication are referred to a psychiatrist.",
+    "source": "https://mcmdavcwchd.edu.in/geetanjali-helpline-students-grievances/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/IN/miranda-house.toml",
+  "name": "Miranda House",
+  "country": "IN",
+  "website": "http://www.mirandahouse.ac.in",
+  "offers": [
+   {
+    "name": "Legal help",
+    "category": "other",
+    "summary": "Get legal counselling and aid from a Delhi State Legal Services Authority advocate.",
+    "who": "Miranda House students and staff",
+    "how": "Visit the Legal Aid Centre in MH Tech Park or email legalaidcentre@mirandahouse.ac.in for an appointment.",
+    "limits": "In person on Fridays from 2 to 5 p.m.",
+    "source": "https://www.mirandahouse.ac.in/studentlife/legalcounselling.php",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "legal-tax-money"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/IN/moodalkatte-institute-of-technology.toml",
+  "name": "Moodalkatte Institute of Technology",
+  "country": "IN",
+  "website": "https://www.mitk.edu.in/",
+  "offers": [
+   {
+    "name": "UiPath RPA certification training",
+    "category": "learning",
+    "summary": "Training and a global certification programme in robotic process automation.",
+    "who": "Underprivileged students at the institution",
+    "limits": "100 students; the training programme comprises 100 hours.",
+    "source": "https://mitk.edu.in/index.php/innovation-hub/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "help-with-classes"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/IN/mount-carmel-university.toml",
+  "name": "Mount Carmel University",
+  "country": "IN",
+  "website": "https://www.mountcarmeluniversity.edu.in/",
+  "offers": [
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Free confidential counselling at the Serenity Wellbeing Centre.",
+    "who": "Mount Carmel University students",
+    "how": "Use the booking link on the counselling page. The centre is on the first and second floors of the GJB block.",
+    "source": "https://mountcarmeluniversity.edu.in/students/counselling/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/IN/nalsar-university-of-law.toml",
+  "name": "Nalsar University of Law",
+  "country": "IN",
+  "website": "https://www.nalsar.ac.in",
+  "offers": [
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Confidential counselling is available on campus and online for academic, emotional and social concerns.",
+    "who": "Enrolled NALSAR students",
+    "how": "Email varudhini.k@nalsar.ac.in for personalised counselling.",
+    "limits": "Online counselling platforms are available 24/7.",
+    "source": "https://nalsar.ac.in/campus/student-wellbeing-and-equity/mental-health/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/IN/national-institute-of-fashion-technology.toml",
+  "name": "National Institute of Fashion Technology",
+  "country": "IN",
+  "website": "http://www.nift.ac.in",
+  "offers": [
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Get confidential psychological support through individual consultations and peer support.",
+    "who": "Students",
+    "how": "Contact the Counselling Cell.",
+    "source": "https://nift.ac.in/student-support",
     "checked": "2026-12-31",
     "found_by": "script",
     "link": {
@@ -39343,6 +40769,273 @@
     },
     "groups": [
      "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/IN/national-law-university-delhi.toml",
+  "name": "National Law University, Delhi",
+  "country": "IN",
+  "website": "https://www.nludelhi.ac.in",
+  "offers": [
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Use YourDost for free counselling by chat, audio or video, with support available around the clock.",
+    "who": "NLU Delhi students, faculty and staff",
+    "how": "Sign in to YourDost with your NLUD email address.",
+    "source": "https://nludelhi.ac.in/mental-health-and-wellbeing/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/IN/national-law-university-tripura.toml",
+  "name": "National Law University Tripura",
+  "country": "IN",
+  "website": "https://nlutripura.ac.in/",
+  "offers": [
+   {
+    "name": "DrillBit",
+    "category": "software",
+    "summary": "Use the university library’s subscription to plagiarism-checking software.",
+    "who": "University library users",
+    "source": "https://nlutripura.ac.in/library/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/IN/national-p-g-college-barhalganj.toml",
+  "name": "National P. G. College, Barhalganj",
+  "country": "IN",
+  "website": "http://www.npgcollegebarahalganj.in",
+  "offers": [
+   {
+    "name": "Book bank",
+    "category": "library",
+    "summary": "The library provides books for students’ courses for the full academic session.",
+    "who": "Students in financial need",
+    "limits": "For the full academic session.",
+    "source": "http://www.npgcollegebarahalganj.in/libnp.php",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "books-library"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/IN/nirmala-institute-of-education-altinho.toml",
+  "name": "Nirmala Institute of Education, Altinho",
+  "country": "IN",
+  "website": "http://www.nirmalainstitute.org",
+  "offers": [
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "The college provides counselling through appointed counsellors.",
+    "who": "B.Ed. teacher trainees, M.A. Wellness Counselling students and D.El.Ed. students",
+    "source": "http://www.nirmalainstitute.org/Facilities/counselling-cell",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/IN/nitte-university.toml",
+  "name": "Nitte University",
+  "country": "IN",
+  "website": "http://nitte.edu.in",
+  "offers": [
+   {
+    "name": "Annual health check-up",
+    "category": "health",
+    "summary": "Free annual health check-up through the university's teaching hospital.",
+    "who": "Nitte University students",
+    "limits": "One check-up per year.",
+    "source": "https://nitte.edu.in/student-support-services.php",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "Sexual and reproductive health counselling",
+    "category": "health",
+    "summary": "Free confidential counselling for sexual and reproductive health concerns.",
+    "who": "Nitte University students",
+    "how": "Visit the Obstetrics and Gynaecology department in the OPD Block at Justice KS Hegde Charitable Hospital, Mangalore.",
+    "limits": "9 am to 4 pm, Monday to Saturday, except university holidays.",
+    "source": "https://nitte.edu.in/student-support-services.php",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "Sexual and reproductive outpatient care",
+    "category": "health",
+    "summary": "Free outpatient sexual and reproductive health services at the teaching hospital.",
+    "who": "Nitte University students",
+    "how": "Visit the Obstetrics and Gynaecology department in the OPD Block at Justice KS Hegde Charitable Hospital, Mangalore.",
+    "limits": "9 am to 4 pm, Monday to Saturday, except university holidays.",
+    "source": "https://nitte.edu.in/student-support-services.php",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "Dental care",
+    "category": "health",
+    "summary": "Free dental care at the teaching hospital attached to the university.",
+    "who": "Nitte University students",
+    "source": "https://nitte.edu.in/student-support-services.php",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/IN/north-bengal-st-xaviers-college.toml",
+  "name": "North Bengal St. Xavier’s College",
+  "country": "IN",
+  "website": "https://www.nbxc.edu.in/",
+  "offers": [
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Get free confidential counselling.",
+    "who": "All students",
+    "limits": "Referrals are handled with consent.",
+    "source": "https://nbxc.edu.in/student-counselling-and-mentorship/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/IN/nowrosjee-wadia-college.toml",
+  "name": "Nowrosjee Wadia College",
+  "country": "IN",
+  "website": "https://nowrosjeewadia.mespune.org/",
+  "offers": [
+   {
+    "name": "Health care",
+    "category": "health",
+    "summary": "Get medical care and first aid at the college dispensary.",
+    "who": "Nowrosjee Wadia College students and staff",
+    "how": "Visit the college dispensary or medical room.",
+    "source": "https://nowrosjeewadia.mespune.org/student-development/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "Hostel outpatient care",
+    "category": "health",
+    "summary": "Consult a doctor and get free medicines through the hostel outpatient service.",
+    "who": "Nowrosjee Wadia College hostel students and staff",
+    "how": "Visit the hostel outpatient service.",
+    "limits": "Doctors attend three hours daily. Inpatient care at nearby hospitals is paid.",
+    "source": "https://nowrosjeewadia.mespune.org/infrastructure-and-learning-resources/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/IN/padmashree-college-of-hopspital-management.toml",
+  "name": "Padmashree College of Hospital Management",
+  "country": "IN",
+  "website": "http://www.padmashree.org",
+  "offers": [
+   {
+    "name": "Campus shuttle bus",
+    "category": "transport",
+    "summary": "The college runs buses between surrounding areas and campus.",
+    "who": "Students and staff",
+    "source": "https://padmashree.org/campus-life/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "missing",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "getting-around"
     ]
    }
   ]
@@ -39434,6 +41127,30 @@
   ]
  },
  {
+  "file": "schools/IN/r-d-engineering-college-ghaziabad.toml",
+  "name": "R.D. Engineering College Ghaziabad",
+  "country": "IN",
+  "website": "https://www.rdec.ac.in/",
+  "offers": [
+   {
+    "name": "Placement and career training",
+    "category": "career",
+    "summary": "Free in-house training in soft skills, technical subjects and armed forces selection interviews.",
+    "who": "Information Technology students from their second year",
+    "source": "https://rdec.ac.in/information-technology/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "job-hunting"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/IN/rabindranath-tagore-university-bhopal.toml",
   "name": "Rabindranath Tagore University, Bhopal",
   "country": "IN",
@@ -39454,6 +41171,81 @@
     },
     "groups": [
      "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/IN/rajadevi-degree-college-banda.toml",
+  "name": "Rajadevi Degree College, Banda",
+  "country": "IN",
+  "website": "http://www.rddcbanda.in",
+  "offers": [
+   {
+    "name": "Sanitary pads",
+    "category": "health",
+    "summary": "The college distributes sanitary pads to support menstrual hygiene.",
+    "who": "All enrolled students",
+    "how": "Contact the campus nurse or visit the health care room during college hours.",
+    "source": "https://www.rddcbanda.in/autonomous-ugc/student-life",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/IN/royal-global-university.toml",
+  "name": "Royal Global University",
+  "country": "IN",
+  "website": "https://www.rgu.ac",
+  "offers": [
+   {
+    "name": "Printing",
+    "category": "printing",
+    "summary": "Print course materials and research documents at no cost.",
+    "who": "Students",
+    "how": "Use the library’s printing facilities.",
+    "limits": "For course materials and research.",
+    "source": "https://www.rgu.ac/library-Resources",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "printing"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/IN/sage-university.toml",
+  "name": "Sage University",
+  "country": "IN",
+  "website": "https://sageuniversity.in",
+  "offers": [
+   {
+    "name": "Cloud labs",
+    "category": "cloud",
+    "summary": "Hands-on cloud labs for practising with industry tools and simulations.",
+    "who": "SAGE University students in the training program described on the page",
+    "source": "https://sageuniversity.in/google_microsoft",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
     ]
    }
   ]
@@ -39535,6 +41327,263 @@
   ]
  },
  {
+  "file": "schools/IN/smt-k-d-g-d-mittal-kanya-mahavidyalaya-churu.toml",
+  "name": "Smt. K. D. G. D. Mittal Kanya Mahavidyalaya, Churu",
+  "country": "IN",
+  "website": "http://www.mgcsrdr.com",
+  "offers": [
+   {
+    "name": "Book bank",
+    "category": "library",
+    "summary": "The college book bank provides books to students in need.",
+    "who": "Students in financial need",
+    "how": "Use the Book Bank in the college library.",
+    "source": "https://mgcsrdr.com/about-library/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "books-library"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/IN/sree-chaitanya-college.toml",
+  "name": "Sree Chaitanya College",
+  "country": "IN",
+  "website": "http://www.sreechaitanyacollege.in",
+  "offers": [
+   {
+    "name": "Health care",
+    "category": "health",
+    "summary": "Consult general physicians and specialists for free through the Students’ Health Home.",
+    "who": "Sree Chaitanya College students who need treatment",
+    "how": "Use the Students’ Health Home through the college’s universal membership.",
+    "limits": "Medicine costs ₹2 per clinic. Standard X-rays cost ₹25 and dental X-rays cost ₹10.",
+    "source": "https://sreechaitanyacollege.in/students-health-home",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/IN/sree-kerala-varma-college.toml",
+  "name": "Sree Kerala Varma College",
+  "country": "IN",
+  "website": "http://www.keralavarma.ac.in/",
+  "offers": [
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "The college counselling cell offers confidential sessions in the Zoology Block.",
+    "who": "Enrolled students",
+    "how": "Approach a teacher in charge for a referral or book by SMS using the numbers listed by the cell.",
+    "limits": "Thursdays, 2–4 p.m. The counsellor is made available once at least four students have approached teachers.",
+    "source": "https://keralavarma.ac.in/index.php/index/cell_details/21",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/IN/sri-dharmasthala-manjunatheshwara-college.toml",
+  "name": "Sri Dharmasthala Manjunatheshwara College",
+  "country": "IN",
+  "website": "http://www.sdmcujire.in",
+  "offers": [
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Professional counsellors provide counselling and psychological support for emotional and mental difficulties.",
+    "who": "Students and members of the public",
+    "how": "Make an appointment with a counsellor in advance.",
+    "source": "https://www.sdmcujire.in/student-support-4/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "Health check-ups",
+    "category": "health",
+    "summary": "The college arranges periodic health check-ups.",
+    "who": "Enrolled students",
+    "source": "https://www.sdmcujire.in/student-support-4/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "Sports injury treatment",
+    "category": "health",
+    "summary": "The SDM Yoga and Nature Cure Hospital treats sports injuries.",
+    "who": "Sports students",
+    "source": "https://www.sdmcujire.in/student-support-4/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/IN/sri-guru-gobind-singh-college-chandigarh.toml",
+  "name": "Sri Guru Gobind Singh College, Chandigarh",
+  "country": "IN",
+  "website": "http://www.sggscollege.ac.in",
+  "offers": [
+   {
+    "name": "Interlibrary loan",
+    "category": "library",
+    "summary": "Borrow materials from partner libraries at no cost through DELNET.",
+    "who": "Enrolled students and faculty",
+    "how": "Bring your college ID to the librarian or digital corner desk to get your DELNET credentials.",
+    "source": "https://www.sggscollege.ac.in/pages/facilities/library-e-resources.php",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "books-library"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/IN/sri-krishna-rukmini-first-grade-college.toml",
+  "name": "Sri Krishna Rukmini First Grade College",
+  "country": "IN",
+  "website": "http://www.srsect.edu.in",
+  "offers": [
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Confidential counselling for personal, emotional, social and academic concerns.",
+    "who": "All enrolled college students",
+    "limits": "Available year-round.",
+    "source": "https://srsect.edu.in/students-counseling-committee/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/IN/sri-sathya-sai-college-for-women-bhopal.toml",
+  "name": "Sri Sathya Sai College for Women, Bhopal",
+  "country": "IN",
+  "website": "http://www.srisatyasaiedubpl.org",
+  "offers": [
+   {
+    "name": "Book bank",
+    "category": "library",
+    "summary": "Get books through the Zoology Department’s book bank.",
+    "who": "Zoology students at Sri Sathya Sai College for Women",
+    "source": "http://www.srisatyasaiedubpl.org/Department/zoology.php",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "books-library"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/IN/sri-sharada-college-basrur.toml",
+  "name": "Sri Sharada College, Basrur",
+  "country": "IN",
+  "website": "http://www.sharadacollegebasrur.com",
+  "offers": [
+   {
+    "name": "Midday meal",
+    "category": "food",
+    "summary": "The college serves a midday meal to selected students in financial need.",
+    "who": "Selected low-income students from the local area",
+    "limits": "Priority for SC/ST, OBC, minority, women and disabled students.",
+    "source": "https://sharadacollegebasrur.com/student-welfare/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "food"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/IN/st-berchmans-college.toml",
+  "name": "St. Berchmans College",
+  "country": "IN",
+  "website": "http://www.sbcollege.ac.in/",
+  "offers": [
+   {
+    "name": "Dhwani Audio Library",
+    "category": "library",
+    "summary": "Get course reading in audio format for listening on your device.",
+    "who": "Postgraduate students whose disability prevents them from using printed materials.",
+    "source": "https://sbcollege.ac.in/department/library-science/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "books-library"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/IN/st-joseph-s-college-of-commerce.toml",
   "name": "St. Joseph's College of Commerce",
   "country": "IN",
@@ -39548,6 +41597,148 @@
     "how": "Visit the counselling cell during its office hours.",
     "limits": "Office hours 9:00 am to 4:00 pm on weekdays and 9:00 am to 1:00 pm on Saturdays.",
     "source": "https://sjcc.edu.in/counselling_centre.php",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/IN/st-wilfred-s-college-for-girls-jaipur.toml",
+  "name": "St. Wilfred's College For Girls, Jaipur",
+  "country": "IN",
+  "website": "http://www.wilfredgirlscollege.com",
+  "offers": [
+   {
+    "name": "Competitive exam coaching",
+    "category": "learning",
+    "summary": "Get coaching for entrance, professional qualification and government recruitment exams.",
+    "who": "St. Wilfred’s College for Girls students",
+    "source": "https://wilfredgirlscollege.com/free-coaching-classes/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "help-with-classes"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/IN/swarnandhra-college-of-engineering-and-technology-narasapur.toml",
+  "name": "Swarnandhra College of Engineering and Technology, Narasapur",
+  "country": "IN",
+  "website": "http://www.swarnandhra.ac.in",
+  "offers": [
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Confidential sessions with counsellors, booked online at flexible times.",
+    "who": "Students",
+    "how": "Book a session on the counselling portal.",
+    "source": "https://www.swarnandhra.ac.in/counsellingportal/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/IN/tata-institute-of-fundamental-research-hyderabad.toml",
+  "name": "Tata Institute of Fundamental Research Hyderabad",
+  "country": "IN",
+  "website": "https://www.tifrh.res.in/",
+  "offers": [
+   {
+    "name": "YourDOST",
+    "category": "health",
+    "summary": "Chat anonymously with an emotional wellness expert online at any time.",
+    "who": "Tata Institute of Fundamental Research Hyderabad students",
+    "how": "Sign up with your @tifrh.res.in campus email, verify the address, then select Chat Now.",
+    "source": "https://www.tifrh.res.in/students-corner/yourdost/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/IN/tifr-centre-for-applicable-mathematics.toml",
+  "name": "TIFR Centre for Applicable Mathematics",
+  "country": "IN",
+  "website": "http://math.tifrbng.res.in/",
+  "offers": [
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Get free talk therapy at the centre.",
+    "who": "Students",
+    "source": "https://www.math.tifrbng.res.in/en/for-members/campus-life",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "Prescription medicine reimbursement",
+    "category": "health",
+    "summary": "Claim reimbursement for medicines prescribed by the centre’s doctor.",
+    "who": "Students with prescriptions from the centre’s doctor",
+    "how": "Submit a claim for prescribed medicines.",
+    "limits": "₹3,000 per student per year. Unused amounts can be reassigned within a ₹1,00,000 total cap for all students.",
+    "source": "https://www.math.tifrbng.res.in/en/for-members/campus-life",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/IN/universal-ai-university.toml",
+  "name": "Universal AI University",
+  "country": "IN",
+  "website": "https://www.universalai.in",
+  "offers": [
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Meet with a counsellor in the Safe Space Room.",
+    "who": "Universal AI University students",
+    "how": "Visit the Safe Space Room Monday to Saturday, noon to 8 p.m.",
+    "limits": "A counsellor may refer you to a psychiatrist with your consent.",
+    "source": "https://www.universalai.in/campus-life/",
     "checked": "2026-12-31",
     "found_by": "script",
     "link": {
@@ -39581,6 +41772,124 @@
     },
     "groups": [
      "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/IN/uttar-pradesh-pandit-deen-dayal-upadhyaya-pashu-chikitsa-vigyan-vishwa.toml",
+  "name": "Uttar Pradesh Pandit Deen Dayal Upadhyaya Pashu Chikitsa Vigyan Vishwavidyalaya Evam Go-Anusandhan Sansthan, Mathura",
+  "country": "IN",
+  "website": "https://www.upvetuniv.edu.in",
+  "offers": [
+   {
+    "name": "Book bank",
+    "category": "library",
+    "summary": "Borrow prescribed textbooks for a semester at no cost through the book bank.",
+    "who": "SC/ST students",
+    "limits": "Prescribed textbooks only, for one semester.",
+    "source": "https://upvetuniv.edu.in/library/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "books-library"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/IN/williams-international-college.toml",
+  "name": "Williams International College",
+  "country": "IN",
+  "website": "http://www.williamsinternationalcollege.com/",
+  "offers": [
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Get free confidential counselling through the Student Counseling Centre.",
+    "who": "All college students",
+    "how": "Contact the Student Counseling Centre.",
+    "limits": "Short-term and generally one-to-one.",
+    "source": "https://williamsinternationalcollege.com/counsellingcell.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/IN/woxsen-university.toml",
+  "name": "Woxsen University",
+  "country": "IN",
+  "website": "https://woxsen.edu.in",
+  "offers": [
+   {
+    "name": "Campus shuttle bus",
+    "category": "transport",
+    "summary": "A complimentary shuttle connects student accommodation with key locations on campus.",
+    "who": "Students in campus accommodation",
+    "source": "https://woxsen.edu.in/campus-life/lab-housing/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "getting-around"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/IN/xlri-xavier-school-of-management.toml",
+  "name": "XLRI- Xavier School of Management",
+  "country": "IN",
+  "website": "http://www.xlri.ac.in/",
+  "offers": [
+   {
+    "name": "Think-cell",
+    "category": "software",
+    "summary": "Make charts for PowerPoint and Excel with think-cell.",
+    "who": "XLRI Jamshedpur students, researchers, staff and faculty",
+    "how": "Use the licence request option on the library’s think-cell page.",
+    "limits": "For use on a personal computer or laptop.",
+    "source": "https://xlri.ac.in/library/think-cell",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
+   },
+   {
+    "name": "QuestionPro",
+    "category": "software",
+    "summary": "Design, distribute and analyse surveys with the school's enterprise survey tool.",
+    "who": "XLRI students, faculty and staff",
+    "limits": "For research, teaching and assessment.",
+    "source": "https://xlri.ac.in/library/question-pro",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
     ]
    }
   ]

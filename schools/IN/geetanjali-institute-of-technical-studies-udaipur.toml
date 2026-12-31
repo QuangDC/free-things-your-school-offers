@@ -1,0 +1,12 @@
+name = "Geetanjali Institute Of Technical Studies, Udaipur"
+country = "IN"
+website = "http://www.gits.ac.in"
+
+[[offers]]
+name = "Book bank"
+category = "library"
+summary = "The institute offers a free book bank for students."
+who = "GITS students"
+source = "https://gits.ac.in/student-support-and-progression/"
+checked = 2026-12-31
+found_by = "script"

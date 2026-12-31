@@ -1,0 +1,14 @@
+name = "Royal Global University"
+country = "IN"
+website = "https://www.rgu.ac"
+
+[[offers]]
+name = "Printing"
+category = "printing"
+summary = "Print course materials and research documents at no cost."
+who = "Students"
+how = "Use the library’s printing facilities."
+limits = "For course materials and research."
+source = "https://www.rgu.ac/library-Resources"
+checked = 2026-12-31
+found_by = "script"

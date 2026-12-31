@@ -1,0 +1,13 @@
+name = "Indian Institute of Science Education and Research, Mohali"
+country = "IN"
+website = "http://www.iisermohali.ac.in"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential online counselling through TalktoAngel by audio, video or chat in multiple regional languages."
+who = "IISER Mohali students"
+how = "Sign up with your IISER Mohali email at https://www.talktoangel.com/iiser-mohali/login or through the mobile app."
+source = "https://www.iisermohali.ac.in/counselling-service"
+checked = 2026-12-31
+found_by = "script"

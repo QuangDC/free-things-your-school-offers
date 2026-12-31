@@ -1,0 +1,13 @@
+name = "Swarnandhra College of Engineering and Technology, Narasapur"
+country = "IN"
+website = "http://www.swarnandhra.ac.in"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential sessions with counsellors, booked online at flexible times."
+who = "Students"
+how = "Book a session on the counselling portal."
+source = "https://www.swarnandhra.ac.in/counsellingportal/"
+checked = 2026-12-31
+found_by = "script"

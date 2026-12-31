@@ -1,0 +1,13 @@
+name = "Ashtavakra Institute of Rehabilitation Sciences and Research"
+country = "IN"
+website = "http://www.ashtavakra.in"
+
+[[offers]]
+name = "Academic and career counselling"
+category = "career"
+summary = "Counsellors help with choosing a specialization, exploring careers and preparing graduate school applications."
+who = "Students and alumni"
+how = "Visit the Counselling Cell or the Training and Placement Cell."
+source = "https://www.ashtavakra.in/students-services/"
+checked = 2026-12-31
+found_by = "script"
