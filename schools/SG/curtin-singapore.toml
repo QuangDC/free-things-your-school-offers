@@ -1,0 +1,13 @@
+name = "Curtin Singapore"
+country = "SG"
+website = "https://curtin.edu.sg/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Get complimentary access to Office apps using your Curtin Singapore student account."
+who = "Curtin Singapore students."
+how = "Sign in at office.com using your student email."
+source = "https://www.curtin.edu.sg/about/campus-facilities/"
+checked = 2026-12-31
+found_by = "script"

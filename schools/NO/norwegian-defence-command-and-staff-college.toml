@@ -1,0 +1,21 @@
+name = "Norwegian Defence Command and Staff College"
+country = "NO"
+website = "https://www.forsvaret.no/om-forsvaret/organisasjon/FHS/avdelinger-forsvarets-hogskole"
+
+[[offers]]
+name = "Meals (kosthold)"
+category = "food"
+summary = "The Norwegian Defence University College covers meals for bachelor’s students."
+who = "Norwegian Defence University College bachelor’s students"
+source = "https://www.forsvaret.no/om-forsvaret/organisasjon/FHS"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Housing (losji)"
+category = "other"
+summary = "The Norwegian Defence University College covers lodging for bachelor’s students."
+who = "Norwegian Defence University College bachelor’s students"
+source = "https://www.forsvaret.no/om-forsvaret/organisasjon/FHS"
+checked = 2026-12-31
+found_by = "script"

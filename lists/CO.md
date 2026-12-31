@@ -1,11 +1,12 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Colombia
 
-**7 offers · 7 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**8 offers · 8 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
 - **[Corporación Universitaria de la Costa (UNICOSTA)](CO/corporacion-universitaria-de-la-costa-unicosta.md)** · 1 offer
+- **[Tecnológico de Antioquia](CO/tecnologico-de-antioquia.md)** · 1 offer
 - **[Universidad Católica del Norte](CO/universidad-catolica-del-norte.md)** · 1 offer, 1 software and subscriptions
 - **[Universidad de San Buenaventura](CO/universidad-de-san-buenaventura.md)** · 1 offer
 - **[Universidad del Sinú](CO/universidad-del-sinu.md)** · 1 offer

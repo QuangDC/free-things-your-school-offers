@@ -1,0 +1,22 @@
+name = "Libera Accademia di Belle Arti"
+country = "IT"
+website = "https://laba.biz/"
+
+[[offers]]
+name = "Housing search help (accomodation)"
+category = "other"
+summary = "LABA Firenze helps students from outside Florence find rooms, apartments or residences."
+who = "LABA Firenze students coming from outside Florence"
+limits = "The help is free. Accommodation has its own costs."
+source = "https://laba.biz/servizi/accomodation/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Programme tutor (Tutor d’indirizzo)"
+category = "learning"
+summary = "A programme tutor helps students understand core subjects and organise their study."
+who = "LABA students"
+source = "https://laba.biz/servizi/supporto-didattico/tutor/"
+checked = 2026-12-31
+found_by = "script"

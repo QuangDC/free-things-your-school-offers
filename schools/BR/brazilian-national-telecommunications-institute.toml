@@ -1,0 +1,13 @@
+name = "Brazilian National Telecommunications Institute"
+country = "BR"
+website = "http://www.inatel.br"
+
+[[offers]]
+name = "Extension courses (cursos de extensão)"
+category = "learning"
+summary = "Take extension courses at no cost through the Young Talents program."
+who = "Inatel Young Talents participants with a student performance coefficient above 90."
+limits = "Student performance coefficient above 90."
+source = "https://inatel.br/estudante/"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,24 @@
+name = "Ghislieri College"
+country = "IT"
+website = "http://www.ghislieri.it"
+
+[[offers]]
+name = "Photocopying (fotocopiatrice)"
+category = "printing"
+summary = "Use the free photocopier in the college computer room."
+who = "Collegio Ghislieri students."
+how = "Use the photocopier in the computer room."
+source = "https://www.ghislieri.it/la-vita-in-ghislieri/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling (colloqui con uno psicologo)"
+category = "health"
+summary = "Get free remote sessions with a psychologist through QuraKare."
+who = "Collegio Ghislieri students."
+how = "Use the QuraKare.com telemedicine platform."
+limits = "12 sessions."
+source = "https://www.ghislieri.it/la-vita-in-ghislieri/"
+checked = 2026-12-31
+found_by = "script"

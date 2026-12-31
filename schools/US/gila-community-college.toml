@@ -1,0 +1,14 @@
+name = "Gila Community College"
+country = "US"
+website = "https://www.gila.edu/"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Online and in-person tutoring for general education and selected subjects."
+who = "All Gila Community College students; in-person tutoring is available for selected subjects."
+how = "Use Brainfuse through BrightSpace with student credentials; ask the campus Administration Office or Library about in-person tutors."
+limits = "In-person tutoring is available only for select subjects on each campus."
+source = "https://gila.edu/academics/tutoring/"
+checked = 2026-12-31
+found_by = "script"

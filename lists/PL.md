@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Poland
 
-**30 offers · 20 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**32 offers · 21 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
@@ -20,6 +20,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[Polish-Japanese Academy of Information Technology](PL/polish-japanese-academy-of-information-technology.md)** · 1 offer
 - **[Poznań University of Technology](PL/poznan-university-of-technology.md)** · 1 offer
 - **[Technical University of Koszalin](PL/technical-university-of-koszalin.md)** · 1 offer
+- **[The College of Strategic Planning in Dąbrowa Górnicza](PL/the-college-of-strategic-planning-in-dabrowa-gornicza.md)** · 2 offers
 - **[University of Gdańsk](PL/university-of-gdansk.md)** · 1 offer, 1 software and subscriptions
 - **[University of Warsaw](PL/university-of-warsaw.md)** · 3 offers
 - **[Vistula University](PL/vistula-university.md)** · 1 offer

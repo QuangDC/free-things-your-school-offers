@@ -1,0 +1,23 @@
+name = "Bahrain Polytechnic"
+country = "BH"
+website = "http://www.polytechnic.bh/"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Free peer study support in individual or group sessions with trained leaders."
+who = "Bahrain Polytechnic students"
+how = "Book a PASS session through the learning support page."
+source = "https://www.polytechnic.bh/library-learning-centre/support-and-training/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free confidential help with personal issues, stress and other concerns."
+who = "Bahrain Polytechnic students"
+how = "Drop in or make an appointment with the student counsellor."
+source = "https://www.polytechnic.bh/current-students/student-support/mentoring-and-counseling/"
+checked = 2026-12-31
+found_by = "script"

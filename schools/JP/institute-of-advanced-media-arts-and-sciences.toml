@@ -1,0 +1,23 @@
+name = "Institute of Advanced Media Arts and Sciences"
+country = "JP"
+website = "https://www.iamas.ac.jp/"
+
+[[offers]]
+name = "Laptops for students (ノートPC)"
+category = "hardware"
+summary = "The institute lends students laptops at no cost."
+who = "IAMAS students"
+limits = "Two-year loan."
+source = "https://www.iamas.ac.jp/facility/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Adobe Creative Cloud"
+category = "software"
+summary = "The institute lends students Adobe Creative Cloud software at no cost."
+who = "IAMAS students"
+limits = "Two-year loan."
+source = "https://www.iamas.ac.jp/facility/"
+checked = 2026-12-31
+found_by = "script"

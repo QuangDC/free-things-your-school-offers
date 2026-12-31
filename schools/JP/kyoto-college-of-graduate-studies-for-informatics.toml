@@ -1,0 +1,12 @@
+name = "Kyoto College of Graduate Studies for Informatics"
+country = "JP"
+website = "http://en.kcg.edu/"
+
+[[offers]]
+name = "Campus shuttle bus (校舎間シャトルバス)"
+category = "transport"
+summary = "Ride a shuttle between the Hyakumanben campus and the Kyoto Station satellite."
+who = "Kyoto College of Graduate Studies for Informatics students"
+source = "https://www.kcg.edu/school-info/support"
+checked = 2026-12-31
+found_by = "script"

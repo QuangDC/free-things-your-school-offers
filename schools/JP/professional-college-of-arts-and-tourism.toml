@@ -1,0 +1,13 @@
+name = "Professional College of Arts and Tourism"
+country = "JP"
+website = "https://www.at-hyogo.jp"
+
+[[offers]]
+name = "Health care (保健室)"
+category = "health"
+summary = "A campus nurse offers first aid and a place to rest and can refer students for medical care."
+who = "Professional College of Arts and Tourism students"
+how = "Visit the campus health room during its opening hours."
+source = "https://www.at-hyogo.jp/campus-life/counseling/"
+checked = 2026-12-31
+found_by = "script"

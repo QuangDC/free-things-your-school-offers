@@ -1,0 +1,13 @@
+name = "International School for Business and Social Studies"
+country = "SI"
+website = "http://mfdps.si/en"
+
+[[offers]]
+name = "Central Library of Celje membership"
+category = "library"
+summary = "Get membership at the Central Library of Celje through ISSBS."
+who = "ISSBS students"
+limits = "Valid for the academic year."
+source = "https://mfdps.si/en/library/"
+checked = 2026-12-31
+found_by = "script"

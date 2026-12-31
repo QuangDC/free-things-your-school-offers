@@ -1,0 +1,12 @@
+name = "Fukushima Junior College"
+country = "JP"
+website = "http://www.fukushima-college.ac.jp/"
+
+[[offers]]
+name = "Civil service exam prep (公務員試験対策講座)"
+category = "career"
+summary = "Take free faculty-led preparation courses for civil service exams."
+who = "Regional Management students at Fukushima College."
+source = "https://www.fukushima-college.ac.jp/career_support/"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,12 @@
+name = "Roman Catholic Theological Institute of Iași"
+country = "RO"
+website = "http://www.itrc.ro/"
+
+[[offers]]
+name = "Health care (asistență medicală)"
+category = "health"
+summary = "The seminary provides free medical care."
+who = "Seminarians preparing for priesthood at the Diocesan Major Seminary in Iași."
+source = "https://itrc.ro/seminarul/regulament/"
+checked = 2026-12-31
+found_by = "script"

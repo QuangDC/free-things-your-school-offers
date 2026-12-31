@@ -1,0 +1,12 @@
+name = "National Institute of Technology"
+country = "ID"
+website = "https://www.itenas.ac.id"
+
+[[offers]]
+name = "Health care (Pemeriksaan Medis)"
+category = "health"
+summary = "Get free clinic services such as medical consultations, minor procedures and colour vision testing."
+who = "Itenas students."
+source = "https://www.itenas.ac.id/fasilitas"
+checked = 2026-12-31
+found_by = "script"

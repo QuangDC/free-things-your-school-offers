@@ -1,0 +1,13 @@
+name = "Tohoku Seikatsu Bunka College"
+country = "JP"
+website = "http://www.mishima.ac.jp/univ/"
+
+[[offers]]
+name = "English conversation (イングリッシュトーク)"
+category = "learning"
+summary = "Practice beginner English conversation through games and activities."
+who = "Tohoku Seikatsu Bunka University and Junior College students"
+limits = "Beginner level. Fridays 16:30–17:20 until about January; about 40 places, shared with local people."
+source = "https://www.mishima.ac.jp/tsb/englishtalk/"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,13 @@
+name = "College of Professional Studies for Information Technologies Belgrade"
+country = "RS"
+website = "https://www.its.edu.rs/"
+
+[[offers]]
+name = "Career seminars"
+category = "career"
+summary = "Attend seminars from the Center for Career Development to build professional skills."
+who = "Information Technology School students"
+limits = "Attendance is limited by available places."
+source = "https://eng.its.edu.rs/center-for-career-development/"
+checked = 2026-12-31
+found_by = "script"

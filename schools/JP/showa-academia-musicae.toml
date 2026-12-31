@@ -1,0 +1,14 @@
+name = "Showa Academia Musicae"
+country = "JP"
+website = "https://www.tosei-showa-music.ac.jp/"
+
+[[offers]]
+name = "Music practice rooms (練習室)"
+category = "culture"
+summary = "Students can use designated instrument practice rooms and available lesson rooms free of charge."
+who = "Enrolled students. Popular music rooms are restricted to designated departments or courses."
+how = "Book designated South rooms online. Check in at the instrument room or North office with student ID where required."
+limits = "One hour per booking, or 30 minutes in North rooms. Extend if vacant. Lesson rooms are available outside lesson times."
+source = "https://www.tosei-showa-music.ac.jp/student/facility/"
+checked = 2026-12-31
+found_by = "script"

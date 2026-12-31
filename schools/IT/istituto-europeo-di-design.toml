@@ -1,0 +1,13 @@
+name = "Istituto Europeo di Design"
+country = "IT"
+website = "https://www.ied.it"
+
+[[offers]]
+name = "Counselling (Sportello Ascolto)"
+category = "health"
+summary = "Meet with a psychologist to discuss issues that come up during your studies."
+who = "All IED students"
+how = "Book an appointment."
+source = "https://www.ied.it/studenti"
+checked = 2026-12-31
+found_by = "script"

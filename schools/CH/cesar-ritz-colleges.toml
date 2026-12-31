@@ -1,0 +1,13 @@
+name = "César Ritz Colleges"
+country = "CH"
+website = "https://www.cesarritzcolleges.edu/"
+
+[[offers]]
+name = "Organized excursions"
+category = "culture"
+summary = "Join free trips to Swiss cities and destinations."
+who = "César Ritz Colleges students."
+limits = "Trips are offered each term."
+source = "https://www.cesarritzcolleges.edu/en/living-in-switzerland/"
+checked = 2026-12-31
+found_by = "script"

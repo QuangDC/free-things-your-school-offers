@@ -1,0 +1,14 @@
+name = "Daejeon Health Institute of Technology"
+country = "KR"
+website = "http://www.hit.ac.kr"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Install the latest Microsoft Office apps, including Word, Excel, PowerPoint, and OneNote."
+who = "Daejeon Health University students and staff"
+how = "Sign in to the university information system and follow the Office 365 signup link."
+limits = "Install Office on up to six personal PCs, laptops, or mobile devices."
+source = "https://www.hit.ac.kr/square_security_office365"
+checked = 2026-12-31
+found_by = "script"

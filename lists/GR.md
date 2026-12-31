@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Greece
 
-**27 offers · 12 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**28 offers · 13 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
@@ -13,6 +13,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[CITY College, University of York Europe Campus](GR/city-college-university-of-york-europe-campus.md)** · 2 offers
 - **[Democritus University of Thrace](GR/democritus-university-of-thrace.md)** · 3 offers, 3 software and subscriptions
 - **[International Hellenic University](GR/international-hellenic-university.md)** · 1 offer
+- **[Metropolitan College](GR/metropolitan-college.md)** · 1 offer
 - **[National Technical University of Athens](GR/national-technical-university-of-athens.md)** · 1 offer
 - **[University of Crete](GR/university-of-crete.md)** · 3 offers
 - **[University of Thessaly](GR/university-of-thessaly.md)** · 3 offers

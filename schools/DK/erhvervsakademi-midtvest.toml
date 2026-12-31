@@ -1,0 +1,36 @@
+name = "Erhvervsakademi MidtVest"
+country = "DK"
+website = "http://www.eamv.dk/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Use Microsoft Office programs such as Word, Excel, and PowerPoint."
+who = "Erhvervsakademi MidtVest students"
+how = "Sign in with your EAMV username and password. Set up MFA for access outside the EAMV network."
+limits = "Access lasts throughout your studies."
+source = "https://www.eamv.dk/for-studerende-1"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "College T-shirt (t-shirt)"
+category = "other"
+summary = "Pick up a T-shirt with the EAMV logo."
+who = "Erhvervsakademi MidtVest students"
+how = "Collect it from reception."
+limits = "Available while stock lasts in each size."
+source = "https://www.eamv.dk/for-studerende-1"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "College sweatshirt (sweatshirt)"
+category = "other"
+summary = "Pick up a sweatshirt with the EAMV logo."
+who = "Erhvervsakademi MidtVest students"
+how = "Collect it from reception."
+limits = "Available while stock lasts in each size."
+source = "https://www.eamv.dk/for-studerende-1"
+checked = 2026-12-31
+found_by = "script"

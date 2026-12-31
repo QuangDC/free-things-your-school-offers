@@ -1,0 +1,12 @@
+name = "École des hautes études internationales et politiques"
+country = "FR"
+website = "http://www.heip.fr/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Access Word, Excel, PowerPoint and Teams at no extra cost."
+who = "All HEIP students"
+source = "https://www.heip.fr/lecole/les-bons-plans-et-avantages-etudiants-a-heip/"
+checked = 2026-12-31
+found_by = "script"

@@ -3,7 +3,7 @@
 
 **Good for:** Editing photos and video, drawing screens, filming, building a portfolio.
 
-392 offers · 337 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+395 offers · 340 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -347,6 +347,10 @@
 
 - **Universidad Iberoamericana**: [Canva for Education](https://www.unibe.edu.do/direccion-de-tecnologias-de-la-informacion-y-la-comunicacion-tic/) 🤖
 
+## France · 1 school
+
+- **Esmod**: [Adobe Creative Cloud](https://www.esmod.com/en/schools/student-life/) 🤖
+
 ## Germany · 4 schools
 
 - **Fachhochschule des Mittelstands (FHM)**: [Adobe Creative Cloud](https://www.fh-mittelstand.de/dein-studium/faq/) 🤖
@@ -366,10 +370,11 @@
 
 - **University of Galway**: [Camera and equipment loans](https://library.universityofgalway.ie/studying/makerspace/) 🤖
 
-## Japan · 14 schools
+## Japan · 16 schools
 
 - **Chukyo University**: [Tokugawa Art Museum (徳川美術館)](https://www.chukyo-u.ac.jp/support/studentlife/a12.html) 🤖
 - **Digital Hollywood University**: [Adobe Creative Cloud](https://www.dhw.ac.jp/life/support/) 🤖
+- **Institute of Advanced Media Arts and Sciences**: [Adobe Creative Cloud](https://www.iamas.ac.jp/facility/) 🤖
 - **Kwansei Gakuin University**: [Adobe Acrobat Studio for Students](https://ict.kwansei.ac.jp/guide/site_license/1906292/) 🤖, [Adobe Express](https://ict.kwansei.ac.jp/guide/site_license/3215564/) 🤖, [Adobe Firefly](https://ict.kwansei.ac.jp/guide/site_license/3215564/) 🤖
 - **Kyoto Seika University**: [Adobe software](https://www.kyoto-seika.ac.jp/campuslife/index.html) 🤖
 - **Miyagi Gakuin Women's University**: [Miyagi Museum of Art (campus members)](https://www.mgu.ac.jp/campus/campuslife/campus_members/) 🤖
@@ -377,6 +382,7 @@
 - **Nagoya University**: [Tokugawa Art Museum free entry (徳川美術館)](https://www.nagoya-u.ac.jp/academics/campuslife/membership/index.html) 🤖
 - **Nagoya University of Arts and Sciences**: [Tokugawa Art Museum (徳川美術館)](http://www.nuas.ac.jp/profile/campuslife/membership/index.html) 🤖
 - **Sanyo Gakuen University**: [Okayama Prefectural Museum of Art (岡山県立美術館)](https://www.sguc.ac.jp/student/lifesupport/) 🤖
+- **Setouchi Vocational College of Tourism**: [Takamatsu Art Museum (高松市美術館)](https://web.seto.ac.jp/campuslife/campusmembers/) 🤖
 - **Surugadai University**: [Adobe Creative Cloud](https://www.surugadai.ac.jp/student.html) 🤖
 - **The University of Tokyo**: [National museums' permanent collections](https://www.u-tokyo.ac.jp/ja/students/facility/h17.html)
 - **Tokyo University of Marine Science and Technology**: [National Art Museums Campus Members](https://www.kaiyodai.ac.jp/campuslife/fee/) 🤖

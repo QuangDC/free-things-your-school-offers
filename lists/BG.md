@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Bulgaria
 
-**7 offers · 7 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**8 offers · 8 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
@@ -10,5 +10,6 @@ Press a school to see what it offers, sorted by field of study.
 - **[Medical University Plovdiv](BG/medical-university-plovdiv.md)** · 1 offer
 - **[Shumen University](BG/shumen-university.md)** · 1 offer
 - **[Technical University of Sofia](BG/technical-university-of-sofia.md)** · 1 offer
+- **[Todor Kableshkov Higher School of Transport](BG/todor-kableshkov-higher-school-of-transport.md)** · 1 offer
 - **[University of Ruse Angel Kanchev](BG/university-of-ruse-angel-kanchev.md)** · 1 offer, 1 software and subscriptions
 - **[Varna Free University](BG/varna-free-university.md)** · 1 offer

@@ -1,0 +1,13 @@
+name = "Kitakyushu National College of Technology"
+country = "JP"
+website = "http://www.kct.ac.jp/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Use Microsoft 365 through the college’s licensing agreement."
+who = "All National Institute of Technology, Kitakyushu College students"
+limits = "Available while enrolled."
+source = "https://www.kct.ac.jp/facilities/it-center"
+checked = 2026-12-31
+found_by = "script"

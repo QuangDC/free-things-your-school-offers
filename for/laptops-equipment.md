@@ -3,7 +3,7 @@
 
 **Good for:** When yours breaks, or you never had one.
 
-681 offers · 560 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+686 offers · 565 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## United States · 459 schools
 
@@ -563,8 +563,9 @@
 - **University of Victoria**: [Laptops for students](https://www.uvic.ca/library/find-borrow/borrowing/index.php) 🤖, [Camera and equipment loans](https://www.uvic.ca/library/find-borrow/borrowing/index.php) 🤖
 - **École des Hautes Études Commerciales**: [Laptops for students](https://www.hec.ca/en/library/services/borrowing-ill) 🤖
 
-## France · 1 school
+## France · 2 schools
 
+- **Cifacom**: [Equipment loans (matériel)](https://www.cifacom.com/etudiants-cifacom-avantages) 🤖
 - **University of Lille**: [Laptops for students](https://www.univ-lille.fr/en/campus-life/benefit-from-assistance-and-resources/grants-financial-and-material-support) 🤖
 
 ## Germany · 4 schools
@@ -588,14 +589,24 @@
 - **University College Dublin**: [Library laptop loans](https://www.ucd.ie/library/use/laptops/)
 - **University of Galway**: [Makerspace and 3D printing](https://library.universityofgalway.ie/studying/makerspace/) 🤖, [Camera and equipment loans](https://library.universityofgalway.ie/studying/makerspace/) 🤖
 
-## Japan · 6 schools
+## Italy · 1 school
 
+- **Academy of Fine Arts, Florence**: [C-Pen Exam Reader](https://www.accademia.firenze.it/it/studenti-2/studenti-dsa) 🤖
+
+## Japan · 8 schools
+
+- **Institute of Advanced Media Arts and Sciences**: [Laptops for students (ノートPC)](https://www.iamas.ac.jp/facility/) 🤖
 - **Kaishi Professional University**: [Makerspace (KAISHI LAB)](https://kaishi-pu.ac.jp/kaishi-lab/) 🤖
 - **Kyushu Dental University**: [Laptop loan for remote classes (遠隔授業のためのパソコン無償貸与制度)](https://www.kyu-dent.ac.jp/campuslife/expenses/) 🤖
 - **Matsumoto University**: [Laptops for students](http://www.matsumoto-u.ac.jp/introduction/support/information/) 🤖
 - **Nagoya Institute of Technology**: [Loan of assistive devices (Roger NeckLoop)](https://www.nitech.ac.jp/campus/counsel/all_rental.html) 🤖
 - **Nagoya University of Commerce and Business**: [MacBook Neo](https://www.nucba.ac.jp/it/it.html) 🤖
 - **Tottori University of Environmental Studies**: [Replacement laptop loan (学生用代替パソコン)](http://www.kankyo-u.ac.jp/about/media/) 🤖
+- **Yamanashi Eiwa College**: [Laptops for students (無償貸与)](https://www.yamanashi-eiwa.ac.jp/u_graduate/support/) 🤖
+
+## Poland · 1 school
+
+- **The College of Strategic Planning in Dąbrowa Górnicza**: [Electronic magnifier (przenośną lupę elektroniczną)](https://wsps.pl/strefa-studenta/biblioteka/biblioteka-bez-barier/) 🤖
 
 ## Russia · 1 school
 

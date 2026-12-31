@@ -1,0 +1,14 @@
+name = "Haute École de la Province de Liège"
+country = "BE"
+website = "https://www.hepl.be/fr"
+
+[[offers]]
+name = "Sports activities (HEPL Sports)"
+category = "other"
+summary = "Take part in recreational and competitive sports for free."
+who = "Enrolled HEPL students"
+how = "Register through the virtual school under HEPL SPORTS."
+limits = "Registration is required."
+source = "https://www.hepl.be/fr/avantages-octroyes-aux-etudiants-hepl"
+checked = 2026-12-31
+found_by = "script"

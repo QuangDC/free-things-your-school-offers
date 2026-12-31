@@ -1,0 +1,13 @@
+name = "National Institute of Technology, Kisarazu College"
+country = "JP"
+website = "http://www.kisarazu.ac.jp/"
+
+[[offers]]
+name = "Counselling (KOSEN学生相談室)"
+category = "health"
+summary = "Students and their families can use a private provider for free phone support and counselling."
+who = "Kisarazu College students and their families"
+how = "Open the KOSEN Student Counselling Room link and sign in with the credentials on the issued user card."
+source = "https://www.kisarazu.ac.jp/schoollife/soudan/"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,22 @@
+name = "University of Lübeck"
+country = "DE"
+website = "https://www.uni-luebeck.de/"
+
+[[offers]]
+name = "Counselling (Psychologische Beratung)"
+category = "health"
+summary = "Studentenwerk Schleswig-Holstein provides confidential counselling for academic and personal concerns."
+who = "Students in Lübeck"
+source = "https://www2.uni-luebeck.de/studium/beratung/psychosoziale-beratung/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Theatre tickets (Theatercard)"
+category = "culture"
+summary = "The Theatercard provides free admission to the Lübeck municipal theatre."
+who = "University of Lübeck students"
+how = "Use the Theatercard."
+source = "https://www2.uni-luebeck.de/studium/campusleben/"
+checked = 2026-12-31
+found_by = "script"

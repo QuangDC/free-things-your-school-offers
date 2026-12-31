@@ -1,0 +1,13 @@
+name = "Film Academy Baden-Württemberg"
+country = "DE"
+website = "http://www.filmakademie.de/"
+
+[[offers]]
+name = "Printing (Drucker)"
+category = "printing"
+summary = "Use the free printer in Mathildenstraße computer room M 2.21. Paper is provided."
+who = "Filmakademie students."
+how = "Use the printer in M 2.21. Pick up paper from reception in M 0.15 if needed."
+source = "https://www.filmakademie.de/de/studium/waehrend-des-studiums/filmakademie-abc"
+checked = 2026-12-31
+found_by = "script"

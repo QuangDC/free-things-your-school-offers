@@ -1,0 +1,21 @@
+name = "Accademia italiana"
+country = "IT"
+website = "http://www.accademiaitaliana.com/italian-school.php"
+
+[[offers]]
+name = "Housing search help"
+category = "other"
+summary = "Students get free help finding rooms, studios or student residences in Florence and Rome."
+who = "Accademia Italiana students"
+source = "http://www.accademiaitaliana.com/en/services/housing"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Residence permit help"
+category = "other"
+summary = "The academy helps students gather documents and complete forms for a residence permit or renewal."
+who = "Accademia Italiana students"
+source = "http://www.accademiaitaliana.com/en/services"
+checked = 2026-12-31
+found_by = "script"

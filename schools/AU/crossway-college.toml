@@ -1,0 +1,12 @@
+name = "Crossway College"
+country = "AU"
+website = "http://www.bst.qld.edu.au/"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Brisbane School of Theology offers students free tutoring."
+who = "Brisbane School of Theology students"
+source = "https://bst.qld.edu.au/study/faqs/"
+checked = 2026-12-31
+found_by = "script"

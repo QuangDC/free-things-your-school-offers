@@ -1,0 +1,14 @@
+name = "Tecnológico de Antioquia"
+country = "CO"
+website = "http://www.tdea.edu.co"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential in-person and virtual sessions with professional psychologists for students and other TdeA community members."
+who = "All members of the TdeA community."
+how = "Request an appointment; sessions are in person or virtual."
+limits = "Appointment within a maximum of 5 business days."
+source = "https://tdea.edu.co/micrositios/bienestar-universitario/"
+checked = 2026-12-31
+found_by = "script"

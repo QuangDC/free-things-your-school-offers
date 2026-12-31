@@ -1,0 +1,23 @@
+name = "École pratique des hautes études commerciales"
+country = "BE"
+website = "http://www.ephec.be"
+
+[[offers]]
+name = "Study skills workshops (ateliers du SAR)"
+category = "learning"
+summary = "The academic success service runs workshops on study methods."
+who = "EPHEC students"
+limits = "Offered throughout the academic year."
+source = "https://www.ephec.be/reussir-la-haute-ecole-ephec-avec-le-service-daide-la-reussite"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Sports activities (activités sportives)"
+category = "other"
+summary = "Take part in sports organized by EPHEC, including futsal, badminton, and yoga."
+who = "EPHEC students"
+limits = "Offered throughout the academic year."
+source = "https://www.ephec.be/ephec-sport-concilie-etudes-et-passion-sportive"
+checked = 2026-12-31
+found_by = "script"

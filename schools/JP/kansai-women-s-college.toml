@@ -1,0 +1,13 @@
+name = "Kansai Women's College"
+country = "JP"
+website = "http://www.kwc.ac.jp"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Install Word, Excel, PowerPoint and other Microsoft 365 apps on a personal computer."
+who = "Enrolled Kansai University of Welfare Sciences students"
+limits = "Available while enrolled and while the university’s license is active."
+source = "http://www.kwc.ac.jp/campuslife/ict.html"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,13 @@
+name = "Metropolitan College"
+country = "GR"
+website = "https://www.mitropolitiko.edu.gr/"
+
+[[offers]]
+name = "Campus gym"
+category = "other"
+summary = "Use the Maroussi Sports Centre's gym, indoor pool, and group exercise classes."
+who = "Metropolitan College students"
+limits = "October through June during the teaching period. Spaces are limited."
+source = "https://www.mitropolitiko.edu.gr/en/international-students/student-life/"
+checked = 2026-12-31
+found_by = "script"

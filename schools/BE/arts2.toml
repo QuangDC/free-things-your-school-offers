@@ -1,0 +1,14 @@
+name = "Arts²"
+country = "BE"
+website = "https://www.artsaucarre.be/"
+
+[[offers]]
+name = "French language courses"
+category = "learning"
+summary = "ARTS² and UMONS offer free French as a Foreign Language courses from A1 to B2."
+who = "Eligible non-French-speaking ARTS² students, including eligible international students"
+how = "Register by 11 January 2027."
+limits = "February–June 2027. Regular ARTS² students receive no academic credit."
+source = "https://www.artsaucarre.be/renseignements-pratiques/services-aux-etudiants/cours-de-francais-langue-etrangere-fle/"
+checked = 2026-12-31
+found_by = "script"

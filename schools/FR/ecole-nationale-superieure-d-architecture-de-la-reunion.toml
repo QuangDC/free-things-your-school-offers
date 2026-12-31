@@ -1,0 +1,47 @@
+name = "École nationale supérieure d'architecture de La Réunion"
+country = "FR"
+website = "https://www.lareunion-archi.fr"
+
+[[offers]]
+name = "Cafeyn"
+category = "news"
+summary = "Free digital access to newspapers and magazines via the school library."
+who = "Enrolled students who register with the library"
+how = "Register with the library using student ID or proof of enrolment."
+limits = "Library registration is valid for 12 months."
+source = "https://www.lareunion-archi.fr/lecole/ressources-documentaires/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Médiathèque Numérique"
+category = "culture"
+summary = "Free access to the Médiathèque Numérique streaming service via the school library."
+who = "Enrolled students who register with the library"
+how = "Register with the library using student ID or proof of enrolment."
+limits = "Library registration is valid for 12 months."
+source = "https://www.lareunion-archi.fr/lecole/ressources-documentaires/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "MusicMe"
+category = "culture"
+summary = "Free access to MusicMe via the school library."
+who = "Enrolled students who register with the library"
+how = "Register with the library using student ID or proof of enrolment."
+limits = "Library registration is valid for 12 months."
+source = "https://www.lareunion-archi.fr/lecole/ressources-documentaires/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "ToutApprendre"
+category = "learning"
+summary = "Free access to the ToutApprendre learning platform via the school library."
+who = "Enrolled students who register with the library"
+how = "Register with the library using student ID or proof of enrolment."
+limits = "Library registration is valid for 12 months."
+source = "https://www.lareunion-archi.fr/lecole/ressources-documentaires/"
+checked = 2026-12-31
+found_by = "script"

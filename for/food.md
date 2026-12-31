@@ -3,7 +3,7 @@
 
 **Good for:** Groceries and meals when money is short.
 
-430 offers · 415 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+433 offers · 418 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## United States · 315 schools
 
@@ -441,9 +441,10 @@
 - **University College Cork**: [Students' Union breakfast club](https://www.ucc.ie/en/sfsa/further-supports/costoflivingmeasures/)
 - **University of Galway**: [Students' Union food pantry](https://su.universityofgalway.ie/news/su-weekly-email-1-3rd-september-2026/)
 
-## Italy · 2 schools
+## Italy · 3 schools
 
 - **Scuola Normale Superiore**: [Meals (vitto)](https://www.sns.it/it/5x1000-alla-normale) 🤖
+- **Siena Conservatory**: [Meals](https://conservatoriosiena.it/studiare-con-noi/borse-di-studio/) 🤖
 - **Vita-Salute San Raffaele University**: [Canteen meal](https://faq.unisr.it/it/borsista-mensa-gratuita) 🤖
 
 ## Japan · 3 schools
@@ -460,8 +461,9 @@
 
 - **University of Otago**: [Student association breakfast](https://www.ousa.org.nz/clubsandsocs/services/cuddle-fix-2)
 
-## Norway · 1 school
+## Norway · 2 schools
 
+- **Norwegian Defence Command and Staff College**: [Meals (kosthold)](https://www.forsvaret.no/om-forsvaret/organisasjon/FHS) 🤖
 - **University of Agder**: [Student breakfast (Gratis studentfrokost)](https://www.uia.no/studier/for-studenter/arrangementer/studentfrokost-krs-12-januar.html) 🤖
 
 ## Philippines · 1 school
@@ -478,6 +480,10 @@
 - **Moscow State Technical University of Civil Aviation**: [Meals for students (бесплатное питание)](https://www.mstuca.ru/students/Nutrition/) 🤖
 - **Samara State Technical University**: [Meals (Талоны на питание)](https://samgtu.ru/social/social-politics) 🤖
 - **Ulyanovsk Institute of Civil Aviation**: [Meals for orphan cadets (бесплатным питанием)](https://uvauga.ru/2137-lgotysirotam) 🤖
+
+## Switzerland · 1 school
+
+- **Haute école de musique de Genève**: [Food pantry (distributions de denrées alimentaires)](https://www.hesge.ch/vie-etudiante/vie-culturelle-sportive-associative) 🤖
 
 ## Türkiye · 4 schools
 

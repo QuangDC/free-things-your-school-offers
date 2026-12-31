@@ -1,0 +1,13 @@
+name = "Janáček Academy of Music and Performing Arts"
+country = "CZ"
+website = "https://www.jamu.cz"
+
+[[offers]]
+name = "Czech lessons (kurzy češtiny)"
+category = "learning"
+summary = "Beginner Czech classes offered by JAMU and the South Moravian Centre for Foreigners."
+who = "Incoming Erasmus students"
+limits = "Beginner level."
+source = "https://www.jamu.cz/international/erasmus/studenti/prijizdejici_studenti/co-je-potreba/"
+checked = 2026-12-31
+found_by = "script"

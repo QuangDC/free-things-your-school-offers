@@ -1,22 +1,35 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Italy
 
-**48 offers · 26 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**69 offers · 39 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
+- **[Academy of Fine Arts, Florence](IT/academy-of-fine-arts-florence.md)** · 2 offers, 1 software and subscriptions
+- **[Accademia di Belle Arti di Venezia](IT/accademia-di-belle-arti-di-venezia.md)** · 1 offer
+- **[Accademia italiana](IT/accademia-italiana.md)** · 2 offers
 - **[American University of Rome](IT/american-university-of-rome.md)** · 3 offers, 2 software and subscriptions
+- **[Civica Scuola di Cinema «Luchino Visconti»](IT/civica-scuola-di-cinema-luchino-visconti.md)** · 1 offer
+- **[Collegio Carlo Alberto](IT/collegio-carlo-alberto.md)** · 2 offers
+- **[Domus Academy](IT/domus-academy.md)** · 1 offer
+- **[Free Academy of Fine Arts (LABA)](IT/free-academy-of-fine-arts-laba.md)** · 1 offer, 1 software and subscriptions
+- **[Ghislieri College](IT/ghislieri-college.md)** · 2 offers
 - **[Humanitas University](IT/humanitas-university.md)** · 2 offers
+- **[Istituto Europeo di Design](IT/istituto-europeo-di-design.md)** · 1 offer
+- **[Istituto Superiore di Scienze Religiose Metropolitano "Don Tonino Bello"](IT/istituto-superiore-di-scienze-religiose-metropolitano-don-tonino-bello.md)** · 2 offers
 - **[Istituto Universitario Salesiano Venezia](IT/istituto-universitario-salesiano-venezia.md)** · 2 offers
 - **[IULM University](IT/iulm-university.md)** · 2 offers
 - **[John Cabot University](IT/john-cabot-university.md)** · 1 offer
+- **[Libera Accademia di Belle Arti](IT/libera-accademia-di-belle-arti.md)** · 2 offers
 - **[Link Campus University](IT/link-campus-university.md)** · 1 offer, 1 software and subscriptions
 - **[Luiss Guido Carli University](IT/luiss-guido-carli-university.md)** · 3 offers, 2 software and subscriptions
+- **[Polimoda](IT/polimoda.md)** · 2 offers
 - **[Politecnico di Bari](IT/politecnico-di-bari.md)** · 3 offers
 - **[Politecnico di Milano](IT/politecnico-di-milano.md)** · 1 offer
 - **[Pontifical University of Saint Thomas Aquinas](IT/pontifical-university-of-saint-thomas-aquinas.md)** · 1 offer
 - **[Roma Tre University](IT/roma-tre-university.md)** · 1 offer
 - **[Scuola Normale Superiore](IT/scuola-normale-superiore.md)** · 2 offers
+- **[Siena Conservatory](IT/siena-conservatory.md)** · 2 offers
 - **[Suor Orsola Benincasa University of Naples](IT/suor-orsola-benincasa-university-of-naples.md)** · 2 offers, 1 software and subscriptions
 - **[Tuscia University](IT/tuscia-university.md)** · 1 offer, 1 software and subscriptions
 - **[University of Calabria](IT/university-of-calabria.md)** · 5 offers

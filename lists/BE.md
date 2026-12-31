@@ -1,12 +1,14 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Belgium
 
-**16 offers · 10 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**26 offers · 15 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
+- **[Arts²](BE/arts2.md)** · 1 offer
 - **[Brussels Management School (ICHEC)](BE/brussels-management-school-ichec.md)** · 1 offer, 1 software and subscriptions
 - **[ECAM - Institut Supérieur Industriel](BE/ecam-institut-superieur-industriel.md)** · 1 offer
+- **[Haute École de la Province de Liège](BE/haute-ecole-de-la-province-de-liege.md)** · 1 offer
 - **[Hogeschool Gent](BE/hogeschool-gent.md)** · 4 offers, 2 software and subscriptions
 - **[Howest University of Applied Sciences](BE/howest-university-of-applied-sciences.md)** · 1 offer
 - **[Katholieke Universiteit Leuven, Campus Kortrijk](BE/katholieke-universiteit-leuven-campus-kortrijk.md)** · 3 offers
@@ -15,3 +17,6 @@ Press a school to see what it offers, sorted by field of study.
 - **[University of Liège](BE/university-of-liege.md)** · 2 offers, 2 software and subscriptions
 - **[University of Mons](BE/university-of-mons.md)** · 1 offer
 - **[Université Libre de Bruxelles](BE/universite-libre-de-bruxelles.md)** · 1 offer
+- **[École nationale supérieure des arts visuels de La Cambre](BE/ecole-nationale-superieure-des-arts-visuels-de-la-cambre.md)** · 2 offers
+- **[École pratique des hautes études commerciales](BE/ecole-pratique-des-hautes-etudes-commerciales.md)** · 2 offers
+- **[École Supérieure des Arts de l'Image Le 75](BE/ecole-superieure-des-arts-de-l-image-le-75.md)** · 4 offers

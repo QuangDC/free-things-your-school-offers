@@ -1,0 +1,13 @@
+name = "Shiraume Gakuen College"
+country = "JP"
+website = "http://daigaku.shiraume.ac.jp/index.html"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Install current versions of the Microsoft Office apps on a personal device."
+who = "Shiraume Gakuen University and Junior College students with a school email address"
+how = "Follow the IT center’s instructions to install and activate from the Microsoft 365 portal."
+source = "https://ipc.shiraume.ac.jp/Office365/"
+checked = 2026-12-31
+found_by = "script"

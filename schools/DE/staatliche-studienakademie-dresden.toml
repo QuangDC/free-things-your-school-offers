@@ -1,0 +1,34 @@
+name = "Staatliche Studienakademie Dresden"
+country = "DE"
+website = "https://www.dhsn.de/dresden"
+
+[[offers]]
+name = "Counselling (Psychosoziale Beratung)"
+category = "health"
+summary = "Studentenwerk Dresden provides confidential support for stress, anxiety, and personal or study-related problems."
+who = "DHSN students served by Studentenwerk Dresden"
+how = "Use the psychosocial counselling link on the DHSN page."
+limits = "Anonymity is available on request."
+source = "https://www.dhsn.de/dresden/fuer-studierende/beratungsangebote-des-studentenwerks-dresden"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Legal help (Rechtsberatung)"
+category = "other"
+summary = "Studentenwerk Dresden offers an initial legal consultation about study and student life."
+who = "DHSN students served by Studentenwerk Dresden"
+how = "Use the legal advice link on the DHSN page."
+limits = "Covers an initial consultation on matters related to study or student life."
+source = "https://www.dhsn.de/dresden/fuer-studierende/beratungsangebote-des-studentenwerks-dresden"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Mental health support (Mentale Gesundheit und Prävention)"
+category = "health"
+summary = "Mind2gether provides mental health and prevention support for students in dual study programs."
+who = "DHSN students at every campus"
+source = "https://www.dhsn.de/dresden/fuer-studierende/zugaenge"
+checked = 2026-12-31
+found_by = "script"

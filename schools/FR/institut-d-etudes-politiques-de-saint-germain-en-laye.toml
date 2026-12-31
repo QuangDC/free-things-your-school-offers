@@ -1,0 +1,35 @@
+name = "Institut d'études politiques de Saint-Germain-en-Laye"
+country = "FR"
+website = "http://www.sciencespo-saintgermainenlaye.fr/"
+
+[[offers]]
+name = "Health care (service de santé étudiante)"
+category = "health"
+summary = "Book a free confidential appointment with the campus doctor for preventive care and advice."
+who = "Sciences Po Saint-Germain-en-Laye students."
+how = "Book at rdv-sante.cyu.fr or email sante@cyu.fr."
+limits = "Two Thursday afternoons a month at the campus infirmary."
+source = "https://www.sciencespo-saintgermainenlaye.fr/vie-etudiante/prevention-et-accompagnement/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Osteopathy (consultations d’ostéopathie)"
+category = "health"
+summary = "Get free osteopathy appointments on campus."
+who = "Sciences Po Saint-Germain-en-Laye students."
+how = "Book at rdv-sante.cyu.fr or email sante@cyu.fr."
+source = "https://www.sciencespo-saintgermainenlaye.fr/vie-etudiante/prevention-et-accompagnement/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling (consultations psychologiques)"
+category = "health"
+summary = "Get free confidential weekly counselling through Apsytude, with remote sessions also available."
+who = "Sciences Po Saint-Germain-en-Laye students."
+how = "Book at rdv-sante.cyu.fr or sante@cyu.fr. For remote sessions during an internship or time abroad, email rdv.apsytude@gmail.com."
+limits = "Remote sessions are for students on internships or international mobility."
+source = "https://www.sciencespo-saintgermainenlaye.fr/vie-etudiante/prevention-et-accompagnement/"
+checked = 2026-12-31
+found_by = "script"

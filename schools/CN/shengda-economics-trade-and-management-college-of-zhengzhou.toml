@@ -1,0 +1,14 @@
+name = "Shengda Economics, Trade and Management College of Zhengzhou"
+country = "CN"
+website = "http://www.shengda.edu.cn/"
+
+[[offers]]
+name = "New Oriental Online (新东方在线多媒体学习库)"
+category = "learning"
+summary = "Use New Oriental's online multimedia learning platform off campus."
+who = "Shengda students and teachers"
+how = "Open the off-campus New Oriental link on the library page. No login is required."
+limits = "Off-campus access is available during school holidays."
+source = "https://lib.shengda.edu.cn/info/1122/4031.htm"
+checked = 2026-12-31
+found_by = "script"

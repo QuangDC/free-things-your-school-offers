@@ -3,7 +3,7 @@
 
 **Good for:** Trouble with a landlord, a contract, a tax form or a bill.
 
-147 offers · 136 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+150 offers · 138 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -140,10 +140,11 @@
 
 - **Universidad Pedagógica de El Salvador**: [Legal help (Asesoría Jurídica)](https://www.pedagogica.edu.sv/beneficios/asesoria-juridica/) 🤖
 
-## Germany · 4 schools
+## Germany · 5 schools
 
 - **Hochschule für Musik Detmold**: [Legal first consultation (Rechtliche Erstberatung)](https://www.hfm-detmold.de/beratung/hilfe/) 🤖
 - **Konrad Wolf Film University of Babelsberg**: [Themis psychological & legal advice](https://www.filmuniversitaet.de/en/about-us/counseling-support/translate-to-englisch-gleichstellung-diversitaet-antidiskriminierung) 🤖
+- **Staatliche Studienakademie Dresden**: [Legal help (Rechtsberatung)](https://www.dhsn.de/dresden/fuer-studierende/beratungsangebote-des-studentenwerks-dresden) 🤖
 - **Technical University of Munich**: [Student legal advisory service](https://www.studierendenwerk-muenchen-oberbayern.de/en/advice-and-counselling/legal-advisory-service/)
 - **Universität Bayreuth**: [Legal advice (Kostenlose Rechtsberatung)](https://www.uni-bayreuth.de/services-studierende) 🤖
 
@@ -177,9 +178,10 @@
 
 - **Hanyang Cyber University**: [Legal help (재학생법률상담)](https://www.hycu.ac.kr/user/unGdLife/go/welfare/index.do) 🤖
 
-## Switzerland · 1 school
+## Switzerland · 2 schools
 
 - **ETH Zurich**: [Legal consultation for VSETH members](https://vseth.ethz.ch/organisation/legal-consultation-office/)
+- **Geneva Graduate Institute**: [Legal help (Permanence juridique des étudiants)](https://www.graduateinstitute.ch/student-life/wellbeing-support/wellbeing-resources-and-initiatives) 🤖, [Legal help (CUAE)](https://www.graduateinstitute.ch/student-life/wellbeing-support/wellbeing-resources-and-initiatives) 🤖
 
 ## Ukraine · 2 schools
 

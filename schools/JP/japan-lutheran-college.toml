@@ -1,0 +1,14 @@
+name = "Japan Lutheran College"
+country = "JP"
+website = "http://www.luther.ac.jp/"
+
+[[offers]]
+name = "Medical article copies (文献複写)"
+category = "printing"
+summary = "Get printed full-text copies of medical articles at no cost."
+who = "Luther Gakuin University students."
+how = "Submit a document-copy request to the library."
+limits = "Up to five copies per person per year."
+source = "https://www.luther.ac.jp/library/document/databases.html"
+checked = 2026-12-31
+found_by = "script"

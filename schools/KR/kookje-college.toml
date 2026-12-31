@@ -1,0 +1,25 @@
+name = "Kookje College"
+country = "KR"
+website = "http://www.kookje.ac.kr"
+
+[[offers]]
+name = "Counselling (상담)"
+category = "health"
+summary = "Get free counselling from the university."
+who = "Kookje University students"
+how = "Call 031-610-8720 to book."
+limits = "Monday to Friday, 9 a.m. to 6 p.m."
+source = "https://www.kookje.ac.kr/kor/index.php?pCode=advice"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Assessment (검사)"
+category = "health"
+summary = "Get a free assessment through the university’s counselling service."
+who = "Kookje University students"
+how = "Call 031-610-8720 to book."
+limits = "Monday to Friday, 9 a.m. to 6 p.m."
+source = "https://www.kookje.ac.kr/kor/index.php?pCode=advice"
+checked = 2026-12-31
+found_by = "script"

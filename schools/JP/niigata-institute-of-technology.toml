@@ -1,0 +1,14 @@
+name = "Niigata Institute of Technology"
+country = "JP"
+website = "http://www.niit.ac.jp/"
+
+[[offers]]
+name = "Bus rides"
+category = "transport"
+summary = "Registered riders can use designated bus services between Kashiwazaki Station South Exit and the university for free."
+who = "Students using the listed bus routes between Kashiwazaki Station South Exit and the university."
+how = "Register to use the service."
+limits = "Two morning and two evening runs are free."
+source = "https://www.niit.ac.jp/examinees/campuslife/apartment/"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,12 @@
+name = "Federal Institute of Mato Grosso"
+country = "BR"
+website = "http://www.ifmt.edu.br"
+
+[[offers]]
+name = "Menstrual pads (absorventes higiênicos)"
+category = "health"
+summary = "IFMT provides menstrual pads through its campus menstrual dignity project."
+who = "IFMT students who menstruate and have low income or face extreme social vulnerability."
+source = "https://ifmt.edu.br/diretorias-sistemicas/assistencia-estudantil-inclusao-e-diversidades/politicas/"
+checked = 2026-12-31
+found_by = "script"

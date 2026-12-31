@@ -1,0 +1,13 @@
+name = "STMIK LPKIA Bandung"
+country = "ID"
+website = "https://lpkia.ac.id"
+
+[[offers]]
+name = "Career services (Career Development Center)"
+category = "career"
+summary = "The career development center provides its activities free of charge."
+who = "LPKIA students and alumni"
+how = "Contact the Career Development Center."
+source = "https://lpkia.ac.id/page/tentang-cdc-lpkia"
+checked = 2026-12-31
+found_by = "script"

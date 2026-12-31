@@ -1,0 +1,12 @@
+name = "Kure National College of Technology"
+country = "JP"
+website = "http://www.kure-nct.ac.jp/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Use the Microsoft 365 office suite on computers or smartphones under the KOSEN agreement."
+who = "All Kure KOSEN students"
+source = "https://www.kure-nct.ac.jp/campuslife/elearning/"
+checked = 2026-12-31
+found_by = "script"

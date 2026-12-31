@@ -3,7 +3,7 @@
 
 **Good for:** Someone to explain a hard subject, free courses, exam practice.
 
-1193 offers · 1055 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+1219 offers · 1079 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -20,7 +20,7 @@
 - [AlgoExpert questions](https://education.github.com/pack): Practice questions for programming job interviews.
 - [AWS Educate](https://aws.amazon.com/education/awseducate/): Free cloud and AI lessons with hands-on labs from Amazon.
 
-## United States · 818 schools
+## United States · 823 schools
 
 - **Adelphi University**: [LinkedIn Learning video courses](https://www.adelphi.edu/it-services/linkedin-learning/) 🤖
 - **Adirondack Community College**: [Tutoring](https://www.sunyacc.edu/student-success/academic-support/tutoring) 🤖
@@ -41,6 +41,7 @@
 - **Angelo State University**: [Coursera](https://www.angelo.edu/academics/coursera.php) 🤖
 - **Anne Arundel Community College**: [Tutoring](https://www.aacc.edu/resources/academic-services/tutoring/writing-center/) 🤖
 - **Anoka Technical College**: [Tutoring](https://www.anokatech.edu/student-services/tutoring-services/) 🤖, [Tutor.com](https://www.anokatech.edu/student-services/tutoring-services/) 🤖
+- **Appalachian College of Pharmacy**: [Tutoring](https://www.acp.edu/resources/student-services/) 🤖
 - **Arapahoe Community College**: [Tutoring](https://www.arapahoe.edu/advising-support/tutoring-and-learning-resources) 🤖
 - **Arcadia University**: [Tutoring](https://www.arcadia.edu/academics/resources/peer-tutoring/) 🤖, [LinkedIn Learning courses](https://www.arcadia.edu/library/library-support-teaching-learning-and-research/ebooks-streaming-media-and-more) 🤖
 - **Arizona Western College**: [Tutoring](https://www.azwestern.edu/student-success-center) 🤖
@@ -125,6 +126,7 @@
 - **Cayuga County Community College**: [Tutoring](https://www.cayuga-cc.edu/academics/tutoring-services/) 🤖
 - **Cecil College**: [Tutoring](https://www.cecil.edu/student-resources/accessibility-services) 🤖
 - **Central Carolina Community College**: [Tutoring](https://www.cccc.edu/support-success/academic-support-tutoring/academic-assistance-center) 🤖
+- **Central Christian College of the Bible**: [Tutoring](https://centralbible.edu/academics/support) 🤖
 - **Central College**: [Tutoring](https://central.edu/campus-life/student-services/) 🤖
 - **Central Connecticut State University**: [Tutoring](https://www.ccsu.edu/learning-center/tutoring) 🤖
 - **Central Lakes College-Brainerd**: [Tutor.com](https://www.clcmn.edu/library/tutoring-center/) 🤖
@@ -267,6 +269,7 @@
 - **Georgia Southern University**: [Tutoring](https://www.georgiasouthern.edu/academics/student-success/success-center/services/tutoring) 🤖
 - **Georgia State University**: [LinkedIn Learning](https://sites.gsu.edu/assignmedia/?p=1293) 🤖
 - **Georgian Court University**: [Tutoring](https://georgian.edu/student-success/) 🤖
+- **Gila Community College**: [Tutoring](https://gila.edu/academics/tutoring/) 🤖
 - **Gogebic Community College**: [Tutoring](https://www.gogebic.edu/studentlife/studentsupport/aces.html) 🤖
 - **Golden Gate University**: [Tutoring](https://ggu.edu/students/tutoring-resources/) 🤖
 - **Golden West College**: [Tutoring](https://www.goldenwestcollege.edu/tlc/index.html) 🤖
@@ -396,6 +399,7 @@
 - **Massachusetts Bay Community College**: [Brainfuse](https://www.massbay.edu/student/support-services/online-tutors) 🤖
 - **Massachusetts College of Art and Design**: [LinkedIn Learning](https://massart.edu/academics/technology/services/) 🤖
 - **Massachusetts College of Liberal Arts**: [MTEL exam vouchers](https://www.mcla.edu/academics/graduate/med/licensure/) 🤖
+- **Massachusetts Maritime Academy**: [Learning support](https://www.maritime.edu/academic-resource-center) 🤖, [Writing support](https://www.maritime.edu/academic-resource-center) 🤖, [Tutoring](https://www.maritime.edu/academic-resource-center) 🤖
 - **Massasoit Community College**: [QPR Gatekeeper Training for Suicide Prevention](https://massasoit.edu/student-success/wellbeing/mental-health-resources.html) 🤖
 - **Mayland Community College**: [Tutoring](https://www.mayland.edu/tutoring-services/) 🤖
 - **McDaniel College**: [Infobase video training portal](https://mcdaniel.edu/online-learning/technology-support) 🤖
@@ -657,6 +661,7 @@
 - **St. Mary's University**: [Tutoring](https://www.stmarytx.edu/academics/resources/rattler-success/writing-tutoring/) 🤖
 - **St. Petersburg College**: [Tutoring](https://www.spcollege.edu/current-students/student-affairs/academic-resources) 🤖
 - **St. Thomas University**: [Tutoring](https://library.stu.edu/tutoring) 🤖
+- **Stanbridge University**: [Tutoring](https://www.stanbridge.edu/student-services) 🤖
 - **Stanford University**: [LinkedIn Learning](https://careered.stanford.edu/career-resources/xphub/self-paced-resources)
 - **Stark State College**: [Tutoring](https://www.starkstate.edu/academics/explore-all-programs/tax/) 🤖
 - **State College of Florida, Manatee–Sarasota**: [Tutoring and student support](https://www.scf.edu/explore/student-services/) 🤖
@@ -841,13 +846,14 @@
 - **Yuba College**: [Tutoring](https://yc.yccd.edu/student/tutoring/) 🤖
 - **Zane State College**: [Tutoring](https://www.zanestate.edu/tutoring-facts/) 🤖
 
-## Australia · 19 schools
+## Australia · 20 schools
 
 - **Adelaide University**: [Assignment feedback and study help](https://adelaide.edu.au/students/student-services/academic-support/), [Peer Assisted Study Sessions](https://adelaide.edu.au/students/student-services/academic-support/)
 - **Avondale University**: [Studiosity](https://www.avondale.edu.au/library/resources/) 🤖
 - **Bendigo TAFE**: [Study Support](https://www.bendigotafe.edu.au/study-with-us/student-support/BT-Learning-Support) 🤖
 - **Charles Darwin University**: [Tutoring](https://www.cdu.edu.au/current-students/life-health-wellbeing) 🤖
 - **Christian Heritage College, Brisbane, Australia**: [Study support](https://www.chc.edu.au/community/student-services) 🤖
+- **Crossway College**: [Tutoring](https://bst.qld.edu.au/study/faqs/) 🤖
 - **Holmesglen Institute**: [Learning Skills Centre](https://www.holmesglen.edu.au/current-students/course-resources/learning-skills-centre)
 - **Murdoch University**: [Studiosity study help](https://www.murdoch.edu.au/mymurdoch/support-advice/learning-study/studying-remotely/tools-apps)
 - **Royal Melbourne Institute of Technology**: [Tutoring](https://www.rmit.edu.au/students/support-services/indigenous/tutoring) 🤖
@@ -905,8 +911,9 @@
 - **Universidad Juan Agustín Maza**: [Educational advisory (Asesoría Educativa Universitaria)](http://www.umaza.edu.ar/asesoria-educativa-universitaria) 🤖
 - **Universidad Nacional de Chilecito**: [Research skills workshop (Aprender a investigar)](https://www.undec.edu.ar/biblioteca/) 🤖
 
-## Bahrain · 1 school
+## Bahrain · 2 schools
 
+- **Bahrain Polytechnic**: [Tutoring](https://www.polytechnic.bh/library-learning-centre/support-and-training/) 🤖
 - **Kingdom University**: [Oracle Academy](https://www.ku.edu.bh/college-of-information-technology/) 🤖
 
 ## Bangladesh · 2 schools
@@ -914,21 +921,25 @@
 - **People's University of Bangladesh**: [Foundation classes](https://www.pub.ac.bd/facilities/) 🤖
 - **University of Liberal Arts Bangladesh**: [Drillbit](https://library.ulab.edu.bd/library_a-z/helpdesk) 🤖
 
-## Belgium · 2 schools
+## Belgium · 4 schools
 
+- **Arts²**: [French language courses](https://www.artsaucarre.be/renseignements-pratiques/services-aux-etudiants/cours-de-francais-langue-etrangere-fle/) 🤖
 - **ECAM - Institut Supérieur Industriel**: [Boost'UP academic support (Service d'Aide à la Réussite)](https://www.ecam.be/sar/) 🤖
 - **Université Libre de Bruxelles**: [French language courses (cours de français gratuits)](https://www.ulb.be/fr/international/etudiants-internationaux) 🤖
+- **École pratique des hautes études commerciales**: [Study skills workshops (ateliers du SAR)](https://www.ephec.be/reussir-la-haute-ecole-ephec-avec-le-service-daide-la-reussite) 🤖
 
 ## Bermuda · 1 school
 
 - **Bermuda College**: [Tutoring](https://www.college.bm/index.php/student-resources/centre-for-learning-and-academic-success) 🤖, [Tutor.com](https://www.college.bm/index.php/student-resources/centre-for-learning-and-academic-success) 🤖
 
-## Brazil · 6 schools
+## Brazil · 8 schools
 
+- **Brazilian National Telecommunications Institute**: [Extension courses (cursos de extensão)](https://inatel.br/estudante/) 🤖
 - **Centro Universitário Católica de Quixadá**: [Academic & psychopedagogical support (NAP)](https://unicatolicaquixada.edu.br/nap/) 🤖
 - **Centro Universitário De Goiás - UNIGOIÁS**: [Digital skills course (Inclusão Digital)](https://unigoias.com.br/extensao/) 🤖
 - **Centro Universitário do Cerrado Patrocínio**: [Academic leveling courses](https://www.unicerp.edu.br/programa-de-apoio/) 🤖
 - **Centro Universitário Filadélfia**: [Red Hat Academy courses (RH124 & CL110)](https://unifil.br/presencial/engenharia-de-software-bacharelado/) 🤖
+- **Fundação Hermínio Ometto (FHO)**: [Study support (educacional)](https://www.fho.edu.br/nap) 🤖
 - **UNINOVE**: [Voxy](https://www.uninove.br/beneficios-ao-aluno) 🤖
 - **Universidade Municipal de São Caetano do Sul**: [Altissia language courses](https://uscs.edu.br/vantagens-uscs/) 🤖
 
@@ -970,11 +981,23 @@
 - **Universidad Mayor**: [Extra self-study courses (Curso de autoaprendizaje)](https://advance.umayor.cl/educacion-online/ingenieria-civil-informatica-plan-continuidad) 🤖
 - **Universidad Tecnológica Metropolitana**: [Complementary diplomas (Diplomados)](https://www.utem.cl/oferta-academica/pregrado/centro-de-orientacion-y-becas/beneficios-y-servicios-para-estudiantes-utem/) 🤖
 
+## China mainland · 1 school
+
+- **Shengda Economics, Trade and Management College of Zhengzhou**: [New Oriental Online (新东方在线多媒体学习库)](https://lib.shengda.edu.cn/info/1122/4031.htm) 🤖
+
 ## Colombia · 3 schools
 
 - **Corporación Universitaria de la Costa (UNICOSTA)**: [Individual and group tutoring (tutorías)](https://www.cuc.edu.co/noticias-principales/date-un-plus-con-nuestras-tutorias-individuales-o-grupales-que-la-cuc-te-ofrece-gratis) 🤖
 - **Universidad de San Buenaventura**: [MATLAB training](https://www.usbbog.edu.co/matlab/) 🤖
 - **Universidad Piloto de Colombia**: [Adobe Educa (free Adobe courses)](https://www.unipiloto.edu.co/centro-de-servicios-de-tecnologia-citius/) 🤖
+
+## Czechia · 1 school
+
+- **Janáček Academy of Music and Performing Arts**: [Czech lessons (kurzy češtiny)](https://www.jamu.cz/international/erasmus/studenti/prijizdejici_studenti/co-je-potreba/) 🤖
+
+## Denmark · 1 school
+
+- **Business Academy Aarhus**: [Danish lessons](https://www.baaa.dk/incoming-exchange/being-an-exchange-student/) 🤖
 
 ## Dominican Republic · 2 schools
 
@@ -1000,13 +1023,14 @@
 
 - **University of Helsinki**: [Finnish language courses](https://www.helsinki.fi/en/admissions-and-education/international-students/student-life-helsinki/benefits-and-services-students)
 
-## France · 13 schools
+## France · 15 schools
 
 - **American University of Paris**: [LinkedIn Learning](https://www.aup.edu/it-services/get-started/student) 🤖
 - **Ecole Nationale de la Statistique et de l'Administration Economique**: [Public speaking training (Agora)](https://www.ensae.fr/en/vie-ecole/associations-etudiantes) 🤖
 - **Ecole Nationale Supérieure de Techniques Avancées**: [Aid'ENSTA past exam papers](https://www.ensta.fr/en/campus/student-life/student-associations) 🤖
 - **ESSEC Business School**: [Science tutoring (ESSEC Club of Sciences)](https://www.essec.edu:443/fr/pages/associations-etudiantes/) 🤖
 - **Gustave Eiffel University**: [French language courses (FLE / FLS)](https://www.univ-gustave-eiffel.fr/international/etudiants-internationaux) 🤖
+- **Librarians-Documentalists School**: [English coaching (TREMPLIN English Coaching)](https://www.ebd.fr/ecole-handi-accueillante/) 🤖
 - **University of Côte d'Azur**: [Language Resource Centers (Centres de Ressources en Langues)](https://univ-cotedazur.eu/developing-your-career/finding-or-changing-your-career-path) 🤖
 - **Université Catholique de l' Ouest**: [Entrepreneur certificate (Certificat étudiant entrepreneur)](http://www.uco.fr/formation/etudiant-entrepreneur/certificat-etudiant-entrepreneur) 🤖
 - **Université Claude Bernard Lyon 1**: [Peer tutoring (tutorat)](https://www.univ-lyon1.fr/campus/vie-etudiante) 🤖
@@ -1015,6 +1039,7 @@
 - **Université de Perpignan**: [Exam-training sessions (Tutorat)](https://formations.univ-perp.fr/diplome/licences/licences-acces-sante) 🤖
 - **Université de Strasbourg**: [French courses for international students (FLE Lansad)](https://fle-iief.unistra.fr/formations/fle-en-licence-et-master/) 🤖, [Self-access French learning (Pangloss language centre)](https://fle-iief.unistra.fr/formations/fle-en-licence-et-master/) 🤖
 - **Université Le Havre Normandie**: [French as a foreign language courses (FLE)](https://www.univ-lehavre.fr/fr/international/venir-au-havre/etudiants-internationaux/) 🤖, [French support tutoring (Tutorat de soutien en français)](https://www.univ-lehavre.fr/fr/international/venir-au-havre/etudiants-internationaux/) 🤖
+- **École nationale supérieure d'architecture de La Réunion**: [ToutApprendre](https://www.lareunion-archi.fr/lecole/ressources-documentaires/) 🤖
 
 ## Germany · 12 schools
 
@@ -1059,9 +1084,10 @@
 - **Shobhit University, Meerut**: [Value-added courses](https://www.shobhituniversity.ac.in/programmes/sbas/msc.php) 🤖
 - **St. Wilfred's College For Girls, Jaipur**: [Competitive exam coaching](https://wilfredgirlscollege.com/free-coaching-classes/) 🤖
 
-## Indonesia · 2 schools
+## Indonesia · 3 schools
 
 - **Muhammadiyah University of Palangkaraya**: [Plagiarism check (Cek Plagiarisme)](https://library.umpr.ac.id/layanan/sitasi-dan-plagiarisme/) 🤖
+- **Surabaya Shipbuilding State Polytechnic**: [TOEIC](https://ppns.ac.id/upt-bahasa/) 🤖
 - **Universitas Islam Negeri Walisongo**: [TOEFL & IMKA e-learning (elearning PPB)](https://ppb.walisongo.ac.id/) 🤖
 
 ## Iraq · 1 school
@@ -1074,32 +1100,38 @@
 - **Munster Technological University**: [Academic Learning Centre (ALC)](https://www.mtu.ie/student-services/) 🤖
 - **University of Limerick**: [LinkedIn Learning](https://www.ul.ie/brightspace/articles/sharing-linkedin-learning-content-on-your-brightspace-courses) 🤖, [Regional Writing Centre tutoring](https://ul.ie/regional-writing-centre/faqs) 🤖
 
-## Italy · 6 schools
+## Italy · 9 schools
 
+- **Collegio Carlo Alberto**: [Student guidance](https://www.carloalberto.org/education/student-services/) 🤖
 - **IULM University**: [SuperReading reading course (Corso SuperReading)](https://www.iulm.it/it/vivere-in-iulm/tutorato-e-counseling/studenti-disabilita) 🤖
+- **Libera Accademia di Belle Arti**: [Programme tutor (Tutor d’indirizzo)](https://laba.biz/servizi/supporto-didattico/tutor/) 🤖
+- **Polimoda**: [Italian courses (Corsi di italiano)](https://www.polimoda.com/it/student-life/discounts/cultura-e-musei/) 🤖
 - **Politecnico di Bari**: [Language Training Labs](https://www.poliba.it/it/centro-linguistico-di-ateneo) 🤖, [Language Courses](https://www.poliba.it/it/centro-linguistico-di-ateneo) 🤖
 - **Pontifical University of Saint Thomas Aquinas**: [Writing tutoring (Tutor di scrittura)](https://angelicum.it/it/studenti/writing-tutors/) 🤖
 - **University of Campania Luigi Vanvitelli**: [Rosetta Stone language courses](https://unina2.it/index.php/en/international/services-for-foreign-students/language-courses-rosetta-stone-platform) 🤖
 - **University of Catania**: [Communication training (Comunicazione e ascolto)](https://www.unict.it/it/servizi/counseling-psicologico) 🤖, [Language courses (CLA)](https://www.unict.it/it/internazionale) 🤖
 - **University of Perugia**: [Educational counselling (counseling pedagogico-didattico)](https://www.unipg.it/servizi/counseling-psicologico-e-pedagogico-didattico) 🤖
 
-## Japan · 17 schools
+## Japan · 20 schools
 
 - **Aichi University**: [ALC NetAcademy NEXT](https://www.aichi-u.ac.jp/guide/op_student) 🤖
 - **Ashikaga Institute of Technology**: [Tutoring (学習支援室)](https://ashikaga.ac.jp/learningsupportoffice/) 🤖
 - **Globiz Professional University**: [Qualification prep courses (課外特別講座)](https://gpu.ac.jp/career/) 🤖
 - **Institute of Science Tokyo**: [Accessibility Leader course (アクセシビリティリーダー)](https://www.titech.ac.jp/english/student-support/students/counseling/barrierfree) 🤖
 - **Inter-University Center for Japanese Language Studies**: [WebKIC](http://www.iucjapan.org/html/call_e.html) 🤖
+- **Japan Institute of the Moving Image**: [Language tutoring](https://www.eiga.ac.jp/en) 🤖
 - **Kanagawa Institute of Technology**: [Drop-In Tutor Support (専属チューター)](https://www.kait.jp/campuslife/support/) 🤖
 - **Keisen University**: [Japanese teaching exam prep course (対策講座)](https://www.keisen.ac.jp/career/license/japanese/) 🤖
 - **Kwansei Gakuin University**: [IELTS preparation course (IELTS無料対策講座)](https://ciec.kwansei.ac.jp/abroad/preparation/english-support/free-courses) 🤖, [Exam practice book loan (問題集の貸出)](https://ciec.kwansei.ac.jp/abroad/preparation/english-support/free-courses) 🤖, [TOEFL ITP (free test)](https://www.kwansei.ac.jp/campuslife/) 🤖
 - **Kyoritsu Women's University**: [E-learning English course (e-learning 英語塾)](http://www.kyoritsu-wu.ac.jp/about/effort/it-support.html) 🤖
+- **Kyoto College of Economics**: [Exam preparation (ダブルスクール)](https://www.kyoto-econ.ac.jp/about/) 🤖
 - **Nagoya University of Foreign Studies**: [TOEIC L&R IP test](https://www.nufs.ac.jp/learning_support/ttss/free/) 🤖
 - **National University Corporation Tsukuba University of Technology**: [Tutoring (チューター)](https://www.tsukuba-tech.ac.jp/department/it/amakubo_environment/15280.html) 🤖
 - **Niigata University of Management**: [TAC Qualification Exam Prep (資格試験対策)](https://www.niigataum.ac.jp/qualification/) 🤖
 - **Okayama Healthcare Professional University**: [Practical English lessons (実践英語レッスン)](https://opu.ac.jp/facility/) 🤖
 - **Sapporo University**: [Learning support centre SULAC (スーラック)](https://www.sapporo-u.ac.jp/campuslife/) 🤖
 - **Senri Kinran University**: [Teacher and civil service exam courses](https://www.kinran.ac.jp/campus/facilities.html) 🤖
+- **Tohoku Seikatsu Bunka College**: [English conversation (イングリッシュトーク)](https://www.mishima.ac.jp/tsb/englishtalk/) 🤖
 - **Tokyo Management University**: [Ohara online qualification courses (資格の大原)](https://tokyomanagement-u.ac.jp/about/o-shikaku/) 🤖
 - **Toyohashi University of Technology**: [Japanese language courses](https://www.tut.ac.jp/english/student/studentlife/language.html) 🤖
 
@@ -1193,6 +1225,10 @@
 ## Sierra Leone · 1 school
 
 - **University of Sierra Leone**: [Tutoring](https://usl.edu.sl/acacsc) 🤖
+
+## South Korea · 1 school
+
+- **Tongwon College**: [Learning counselling (학습상담)](http://www.tw.ac.kr/contents/contents.do?ciIdx=506&menuId=1894) 🤖
 
 ## Spain · 4 schools
 

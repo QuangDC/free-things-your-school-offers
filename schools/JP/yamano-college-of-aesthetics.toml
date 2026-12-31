@@ -1,0 +1,13 @@
+name = "Yamano College of Aesthetics"
+country = "JP"
+website = "http://www.yamano.ac.jp/"
+
+[[offers]]
+name = "Campus shuttle bus (スクールバス)"
+category = "transport"
+summary = "A shuttle runs in line with class times."
+who = "Yamano College students"
+limits = "Service runs around class times."
+source = "https://www.yamano.ac.jp:443/faq.html"
+checked = 2026-12-31
+found_by = "script"

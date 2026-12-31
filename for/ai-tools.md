@@ -3,7 +3,7 @@
 
 **Good for:** Explaining, summarising, coding help. Check your course rules first.
 
-120 offers · 110 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+122 offers · 111 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -109,8 +109,9 @@
 - **University of Alberta**: [Google Gemini and Gemini Notebook (NotebookLM)](https://guides.library.ualberta.ca/generative-ai/which-tool)
 - **University of Prince Edward Island**: [Grammarly](https://www.upei.ca/accessibility/adaptive-technology) 🤖
 
-## China mainland · 1 school
+## China mainland · 2 schools
 
+- **Guilin College**: [Teacher education AI (师范教育AI知识库)](https://www.glc.edu.cn/tsg/info/1086/14041.htm) 🤖, [Engineering AI (工程数字技术AI知识库)](https://www.glc.edu.cn/tsg/info/1086/14041.htm) 🤖
 - **Shanghai Jiao Tong University**: [Qwen Office AI credits (千问办公)](https://net.sjtu.edu.cn/) 🤖
 
 ## Germany · 4 schools

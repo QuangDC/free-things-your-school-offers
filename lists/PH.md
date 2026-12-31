@@ -1,11 +1,12 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Philippines
 
-**18 offers · 16 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**21 offers · 17 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
 - **[Benguet State University](PH/benguet-state-university.md)** · 1 offer
+- **[Central Philippines State University](PH/central-philippines-state-university.md)** · 3 offers
 - **[Centro Escolar University](PH/centro-escolar-university.md)** · 1 offer
 - **[Chinese General Hospital Colleges](PH/chinese-general-hospital-colleges.md)** · 1 offer
 - **[Cor Jesu College](PH/cor-jesu-college.md)** · 1 offer

@@ -3,7 +3,7 @@
 
 **Good for:** Textbooks, articles and databases you would otherwise pay for.
 
-237 offers · 223 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+244 offers · 230 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## United States · 43 schools
 
@@ -115,10 +115,11 @@
 - **University of King's College**: [Interlibrary loan](https://libguides.ukings.ca/homepage/ILL) 🤖
 - **University of Toronto**: [UTSU Little Library textbook lending](https://www.utsu.ca/little-library/)
 
-## China mainland · 5 schools
+## China mainland · 6 schools
 
 - **Foshan University**: [Library e-books and journals (电子资源)](https://www.fosu.edu.cn/library/service/271.html) 🤖
 - **Huaqiao University**: [Licensed e-databases (电子文献资源)](https://lib.hqu.edu.cn/info/1021/8758.htm) 🤖
+- **Leshan Vocational & Technical College**: [Baidu Wenku](https://tsg.lszyxy.edu.cn/info/1111/2981.htm) 🤖
 - **Ocean University of China**: [Mobile library (移动图书馆)](https://library.ouc.edu.cn/Home/Detail/50) 🤖
 - **Peking University**: [CASHL article delivery (文献传递)](https://www.lib.pku.edu.cn/2xxzzfw/26xwgg/262gglb/eec87621db91453c9d4a05e53aa77d59.htm) 🤖
 - **Shanghai University of Finance and Economics**: [Inter-library loan (馆际互借)](https://lib.sufe.edu.cn/a7/c6/c8455a239558/page.htm) 🤖
@@ -136,12 +137,13 @@
 - **Savonia University of Applied Sciences**: [Interlibrary loans (Kaukolainat)](https://www.savonia.fi/opiskele-tutkinto/tietoa-opiskelusta/kirjasto-ja-tietopalvelut/) 🤖
 - **Åland University of Applied Sciences**: [Interlibrary book loans](https://bibliotek.ha.ax/en/about-the-library/lending-services/) 🤖, [Interlibrary article copies](https://bibliotek.ha.ax/en/about-the-library/lending-services/) 🤖
 
-## France · 7 schools
+## France · 8 schools
 
 - **Ecole Centrale de Lyon**: [Saint-Étienne library network borrowing](https://enise.ec-lyon.fr/en/campus/library) 🤖
 - **Ecole Nationale Supérieure de Techniques Avancées**: [Interlibrary loan](https://www.ensta.fr/en/campus/paris-saclay-campus/media-library-paris-saclay-campus) 🤖
 - **Institut d'études politiques de Bordeaux**: [Interlibrary loan (Prêt entre bibliothèques)](https://www.sciencespobordeaux.fr/fr/vie-etudiante/bibliotheque/informations-pratiques.html) 🤖
 - **Institut Textile et Chimique de Lyon**: [Libraries (bibliothèques de l'enseignement supérieur)](https://www.itech.fr/vie-etudiante/vivre-a-lyon/profiter-de-la-vie-culturelle/) 🤖
+- **Nîmes School of Fine Arts**: [Partner library access (Bibliothèque)](https://esba-nimes.fr/bibliotheque/) 🤖
 - **Université du Littoral Côte d'Opale**: [Document delivery between libraries (PEB)](https://www.univ-littoral.fr/campus/vie-etudiante/bulco-bibliotheques-universitaires/) 🤖
 - **Université Paris 8 Vincennes-Saint-Denis**: [University library (Bibliothèque universitaire)](https://www.univ-paris8.fr/-DU-Passerelle-de-FLE-pour-etudiant-e-s-en-exil-en-insertion-universitaire-) 🤖
 - **Université Sorbonne Paris Nord**: [Online library resources (ressources électroniques)](https://www.univ-spn.fr/bibliotheques-universitaires/) 🤖
@@ -227,12 +229,14 @@
 - **Istituto Universitario Salesiano Venezia**: [EBSCOhost](https://www.iusve.it/servizi/biblioteca/) 🤖
 - **University of Italian Studies for Foreigners of Siena**: [Interlibrary loan (Prestito interbibliotecario)](https://www.unistrasi.it/1/109/299/Biblioteca_di_Ateneo.htm) 🤖
 
-## Japan · 15 schools
+## Japan · 19 schools
 
+- **Aichi Medical College for Physical and Occupational Therapy**: [Medical Online](https://www.yuai.ac.jp/library/retrieval.html) 🤖
 - **Bunkyo University**: [Interlibrary loan for students (学生ILL)](https://www.bunkyo.ac.jp/library/about/lib/) 🤖
 - **Chiba Institute of Technology**: [External article photocopies (学外文献複写)](https://chibatech.ac.jp/about/library/library-topics/20240508.html) 🤖
 - **Fukuoka Jo Gakuin University**: [Interlibrary loan & copying (文献複写・貸借依頼)](https://www.fukujo.ac.jp/university/facility/library/guide) 🤖
 - **Fukuoka Women's University**: [Interlibrary article copies (文献複写)](http://www.fwu.ac.jp/lib/information/detail/i/271/) 🤖
+- **Gifu College of Nursing**: [Interlibrary loans (現物貸借)](http://www.gifu-cn.ac.jp/library/insider/services/) 🤖
 - **Gunma Mirai University**: [Interlibrary loan (無償で図書を取寄せる)](https://www.gmu.ac.jp/library/gunma-ill/) 🤖
 - **International University of Health and Welfare**: [Inter-campus book delivery (図書取寄せ)](https://lib.g.iuhw.ac.jp/%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B) 🤖
 - **International University of Japan**: [Inter-Library Loan](https://www.iuj.ac.jp/library/services/loaner/) 🤖, [MLIC e-journals and e-books](https://www.iuj.ac.jp/library/information/information.html) 🤖
@@ -241,8 +245,10 @@
 - **Kyoto University of Foreign Studies**: [K-Libnet interlibrary loan (K-Libnet)](https://www.kufs.ac.jp/toshokan/klibnet.html) 🤖
 - **Meiji University**: [Kanagawa university shared library pass (共通閲覧証)](https://www.meiji.ac.jp/library/use/otherlibraries.html) 🤖
 - **Naragakuen University**: [Loans from Nara Prefectural Library](https://www.naragakuen-u.jp/campus/library/guide.html) 🤖
+- **Niigata College of Nursing**: [Interlibrary delivery (図書館間の相互貸借)](https://lib.niigata-cn.ac.jp/page-14534/) 🤖
 - **Shibaura Institute of Technology**: [Interlibrary loan and article copies (文献複写・相互貸借)](https://www.shibaura-it.ac.jp/campus_life/facility/library.html) 🤖
 - **Suwa University of Science**: [Interlibrary document copies](https://www.sus.ac.jp/library/howto/) 🤖, [Interlibrary book loans](https://www.sus.ac.jp/library/howto/) 🤖
+- **The Japanese Red Cross Kyushu International College of Nursing**: [Municipal library loans (宗像市民図書館の図書を借りる)](https://www.jrckicn.ac.jp/library/library0201/) 🤖
 - **University of Fukui**: [Interlibrary loans from Fukui libraries](https://www.flib.u-fukui.ac.jp/sogou/use_library/) 🤖
 
 ## Kosovo · 1 school
@@ -337,8 +343,9 @@
 
 - **University of Novi Sad**: [Central Library Membership (Централна библиотека)](https://www.uns.ac.rs/index.php/clanice/centri/centralna-biblioteka/centralna-biblioteka-o-biblioteci) 🤖
 
-## Slovenia · 1 school
+## Slovenia · 2 schools
 
+- **International School for Business and Social Studies**: [Central Library of Celje membership](https://mfdps.si/en/library/) 🤖
 - **New University**: [Thesis technical review](https://www.nova-uni.si/en/library/technical-reviews/) 🤖
 
 ## South Africa · 1 school

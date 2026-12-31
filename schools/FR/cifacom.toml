@@ -1,0 +1,23 @@
+name = "Cifacom"
+country = "FR"
+website = "https://www.cifacom.com/"
+
+[[offers]]
+name = "Equipment loans (matériel)"
+category = "hardware"
+summary = "Borrow cameras, lighting and other equipment from the CIFACOM equipment store at no cost."
+who = "CIFACOM students."
+how = "Borrow from the CIFACOM equipment store."
+limits = "For personal projects outside coursework."
+source = "https://www.cifacom.com/etudiants-cifacom-avantages"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Mentoring (accompagnement gratuit d’un mentor)"
+category = "career"
+summary = "Get a free mentor through Article 1 for study support, skills development and career preparation."
+who = "CIFACOM students."
+source = "https://www.cifacom.com/etudiants-cifacom-avantages"
+checked = 2026-12-31
+found_by = "script"

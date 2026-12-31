@@ -1,0 +1,23 @@
+name = "Collegio Carlo Alberto"
+country = "IT"
+website = "http://www.carloalberto.org/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Get free psychological support through Collegio Einaudi's listening and guidance service."
+who = "Students hosted at Collegio Einaudi."
+how = "Use the Collegio Einaudi listening and guidance services page linked by the college."
+source = "https://www.carloalberto.org/education/student-services/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Student guidance"
+category = "learning"
+summary = "Get free guidance and learning support through Collegio Einaudi."
+who = "Students hosted at Collegio Einaudi."
+how = "Use the Collegio Einaudi listening and guidance services page linked by the college."
+source = "https://www.carloalberto.org/education/student-services/"
+checked = 2026-12-31
+found_by = "script"

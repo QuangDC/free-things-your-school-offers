@@ -1,0 +1,25 @@
+name = "The College of Strategic Planning in Dąbrowa Górnicza"
+country = "PL"
+website = "http://www.wsps.pl/"
+
+[[offers]]
+name = "Braille printing (drukarkę brajlowską)"
+category = "printing"
+summary = "Use the library's free Braille printer for documents, books and labels."
+who = "WSPS students, with priority for people with disabilities."
+how = "Ask the librarian at the main library. No reservation required."
+limits = "Other readers must give priority to people with disabilities."
+source = "https://wsps.pl/strefa-studenta/biblioteka/biblioteka-bez-barier/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Electronic magnifier (przenośną lupę elektroniczną)"
+category = "hardware"
+summary = "Use a portable electronic magnifier from the library in class at no cost."
+who = "WSPS students, with priority for people with disabilities."
+how = "Ask the librarian at the main library. No reservation required."
+limits = "Other readers must give priority to people with disabilities."
+source = "https://wsps.pl/strefa-studenta/biblioteka/biblioteka-bez-barier/"
+checked = 2026-12-31
+found_by = "script"

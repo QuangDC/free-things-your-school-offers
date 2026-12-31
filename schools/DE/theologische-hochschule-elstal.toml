@@ -1,0 +1,14 @@
+name = "Theologische Hochschule Elstal"
+country = "DE"
+website = "https://www.th-elstal.de/"
+
+[[offers]]
+name = "Citavi"
+category = "software"
+summary = "A free Pro licence for reference management during the campus agreement."
+who = "Elstal users with an institutional email address"
+how = "Install Citavi Free and request a licence key with your institutional email."
+limits = "Use on two computers or one USB stick; licence lasts for the campus agreement."
+source = "https://www.th-elstal.de/im-studium/studium/unterrichtsmaterialien/literaturverwaltung-citavi"
+checked = 2026-12-31
+found_by = "script"

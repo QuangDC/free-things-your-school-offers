@@ -1,0 +1,14 @@
+name = "Central Christian College of the Bible"
+country = "US"
+website = "https://www.centralbible.edu/"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Tutors help with writing, study skills, organization, and coursework."
+who = "All Central students, including online students"
+how = "Drop by the Learning Center, or contact the Academic Office or Registrar for weekly tutoring."
+limits = "Zoom sessions are available for students who live outside the Moberly area."
+source = "https://centralbible.edu/academics/support"
+checked = 2026-12-31
+found_by = "script"

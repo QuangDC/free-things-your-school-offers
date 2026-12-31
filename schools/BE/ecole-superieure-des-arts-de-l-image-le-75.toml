@@ -1,0 +1,47 @@
+name = "École Supérieure des Arts de l'Image Le 75"
+country = "BE"
+website = "http://www.leseptantecinq.be/"
+
+[[offers]]
+name = "Counselling (soutien psychologique)"
+category = "health"
+summary = "Get confidential individual psychological support from SafESA."
+who = "Students affected by harassment, discrimination, sexism or sexual violence, including witnesses."
+how = "Email safesa@poleacabruxelles.be for an appointment."
+limits = "Mondays at Quartier Molière (10 am–6 pm) and Thursdays at La Cambre (9 am–5 pm): mornings by appointment, afternoon drop-in."
+source = "https://www.leseptantecinq.be/vie-etudiante/aide-aux-etudiant-es/ressources-externes-2"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Social advice (Aide sociale individuelle)"
+category = "other"
+summary = "Get help with housing, social rights, legal and administrative questions, and personal difficulties."
+who = "ESA LE 75 students, including those outside Woluwe-Saint-Lambert."
+how = "Call +32 2 761 29 82 or +32 2 761 29 76 for an appointment at the municipal social service."
+limits = "Weekdays 8:30 am–noon and 1:30–5 pm. Drop-in weekday mornings."
+source = "https://www.leseptantecinq.be/vie-etudiante/aide-aux-etudiant-es/ressources-externes-2"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Health advice (Permanence médicale)"
+category = "health"
+summary = "Get anonymous, free appointments with a doctor for health advice, including contraception and vaccination."
+who = "ESA LE 75 students."
+how = "Book with Julia Garcia at +32 2 436 13 63 or julia.garcia@pseuclouvain.be."
+limits = "By appointment one Wednesday a month, 12:30–1:30 pm, Debecker site room 3."
+source = "https://www.leseptantecinq.be/vie-etudiante/aide-aux-etudiant-es/ressources-internes"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling (Permanence psychologique)"
+category = "health"
+summary = "See a psychologist at school for a free, anonymous appointment."
+who = "ESA LE 75 students."
+how = "Email psychologue@le75.be to book with Noemi Romero Simon."
+limits = "By appointment Mondays noon–4 pm, Debecker site room 3."
+source = "https://www.leseptantecinq.be/vie-etudiante/aide-aux-etudiant-es/ressources-internes"
+checked = 2026-12-31
+found_by = "script"

@@ -3,7 +3,7 @@
 
 **Good for:** Reading the news, checking your writing, citing sources, learning a language.
 
-324 offers · 264 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+332 offers · 272 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -203,8 +203,9 @@
 - **University of the Highlands and Islands**: [NVivo](https://www.uhi.ac.uk/en/lis/software-downloads/) 🤖
 - **University of Westminster**: [Grammarly Premium](https://www.westminster.ac.uk/current-students/news/hitting-snooze-on-revision-download-grammarly-premium-for-free) 🤖
 
-## Belgium · 2 schools
+## Belgium · 3 schools
 
+- **Arts²**: [French language courses](https://www.artsaucarre.be/renseignements-pratiques/services-aux-etudiants/cours-de-francais-langue-etrangere-fle/) 🤖
 - **University of Mons**: [MUMONS museum and activities](https://web.umons.ac.be/fr/nos-missions/vie-du-campus/) 🤖
 - **Université Libre de Bruxelles**: [French language courses (cours de français gratuits)](https://www.ulb.be/fr/international/etudiants-internationaux) 🤖
 
@@ -236,7 +237,7 @@
 
 - **University of Helsinki**: [Finnish language courses](https://www.helsinki.fi/en/admissions-and-education/international-students/student-life-helsinki/benefits-and-services-students)
 
-## France · 8 schools
+## France · 9 schools
 
 - **American Business School of Paris**: [KipUp](https://www.american-business-college-paris.com/student-life/student-services) 🤖
 - **Conservatoire National des Arts et Métiers**: [Arts et Métiers museum (Musée des Arts et Métiers)](https://culture.cnam.fr/) 🤖
@@ -246,6 +247,7 @@
 - **Université d'Angers**: [Anjou Inter Langues language courses](https://www.univ-angers.fr/fr/vous-etes/etudiant-e/enseignements-d-ouverture-optionnels-2.html) 🤖
 - **Université de Strasbourg**: [Self-access French learning (Pangloss language centre)](https://fle-iief.unistra.fr/formations/fle-en-licence-et-master/) 🤖
 - **Université Le Havre Normandie**: [French as a foreign language courses (FLE)](https://www.univ-lehavre.fr/fr/international/venir-au-havre/etudiants-internationaux/) 🤖
+- **École nationale supérieure d'architecture de La Réunion**: [Cafeyn](https://www.lareunion-archi.fr/lecole/ressources-documentaires/) 🤖
 
 ## Germany · 5 schools
 
@@ -273,25 +275,31 @@
 - **University of Galway**: [NVivo](https://www.universityofgalway.ie/information-solutions-services/services-for-students/software/) 🤖, [EndNote](https://www.universityofgalway.ie/information-solutions-services/services-for-students/software/) 🤖
 - **University of Limerick**: [EndNote](https://www.ul.ie/itd/student-it-services/software-for-students) 🤖, [Regional Writing Centre tutoring](https://ul.ie/regional-writing-centre/faqs) 🤖
 
-## Italy · 3 schools
+## Italy · 5 schools
 
+- **Free Academy of Fine Arts (LABA)**: [MLOL](https://laba.edu/en/library) 🤖
+- **Istituto Superiore di Scienze Religiose Metropolitano "Don Tonino Bello"**: [Museum admission (Museo Diocesano Otranto)](https://www.issrm-dontoninobello.org/agevolazioni-e-convenzioni/) 🤖
 - **Politecnico di Bari**: [Language Training Labs](https://www.poliba.it/it/centro-linguistico-di-ateneo) 🤖, [Language Courses](https://www.poliba.it/it/centro-linguistico-di-ateneo) 🤖
 - **University of Campania Luigi Vanvitelli**: [Rosetta Stone language courses](https://unina2.it/index.php/en/international/services-for-foreign-students/language-courses-rosetta-stone-platform) 🤖
 - **University of Catania**: [Language courses (CLA)](https://www.unict.it/it/internazionale) 🤖
 
-## Japan · 13 schools
+## Japan · 17 schools
 
 - **Bunka Gakuen University**: [Bunka Gakuen Costume Museum (文化学園服飾博物館)](https://bwu.bunka.ac.jp/campus-life/facility.php) 🤖
 - **Chukyo University**: [Tokugawa Art Museum (徳川美術館)](https://www.chukyo-u.ac.jp/support/studentlife/a12.html) 🤖, [Nagoya City Museum (名古屋市博物館)](https://www.chukyo-u.ac.jp/support/studentlife/a12.html) 🤖
 - **Hiroshima International University**: [Yamato Museum (大和ミュージアム)](https://www.hirokoku-u.ac.jp:443/student/support/museum.html) 🤖
+- **Japan Institute of the Moving Image**: [Language tutoring](https://www.eiga.ac.jp/en) 🤖
 - **Miyagi Gakuin Women's University**: [Miyagi Museum of Art (campus members)](https://www.mgu.ac.jp/campus/campuslife/campus_members/) 🤖
 - **Nagoya City University**: [Tokugawa Art Museum free entry (徳川美術館)](https://www.nagoya-cu.ac.jp/education/campus-life/museum/) 🤖, [Nagoya City Art Museum free entry (名古屋市美術館)](https://www.nagoya-cu.ac.jp/education/campus-life/museum/) 🤖
 - **Nagoya University**: [Tokugawa Art Museum free entry (徳川美術館)](https://www.nagoya-u.ac.jp/academics/campuslife/membership/index.html) 🤖
 - **Nagoya University of Arts and Sciences**: [Tokugawa Art Museum (徳川美術館)](http://www.nuas.ac.jp/profile/campuslife/membership/index.html) 🤖
 - **Niigata University of International and Information Studies**: [Nikkei Asia](https://cc.nuis.ac.jp/library/) 🤖
 - **Sanyo Gakuen University**: [Okayama Prefectural Museum of Art (岡山県立美術館)](https://www.sguc.ac.jp/student/lifesupport/) 🤖, [Okayama Prefectural Museum (岡山県立博物館)](https://www.sguc.ac.jp/student/lifesupport/) 🤖
+- **Sendai Shirayuri Women's College**: [Museum admission (キャンパスメンバーズ)](https://sendai-shirayuri.ac.jp/sslibrary) 🤖
+- **Setouchi Vocational College of Tourism**: [Takamatsu Art Museum (高松市美術館)](https://web.seto.ac.jp/campuslife/campusmembers/) 🤖
 - **Tenri University**: [EndNote Fusion](https://www.tenri-u.ac.jp/library/) 🤖
 - **The University of Tokyo**: [National museums' permanent collections](https://www.u-tokyo.ac.jp/ja/students/facility/h17.html)
+- **Tohoku Seikatsu Bunka College**: [English conversation (イングリッシュトーク)](https://www.mishima.ac.jp/tsb/englishtalk/) 🤖
 - **Tokyo University of Marine Science and Technology**: [National Museum of Nature and Science](https://www.kaiyodai.ac.jp/campuslife/fee/) 🤖, [National Art Museums Campus Members](https://www.kaiyodai.ac.jp/campuslife/fee/) 🤖
 - **Toyohashi University of Technology**: [Japanese language courses](https://www.tut.ac.jp/english/student/studentlife/language.html) 🤖
 

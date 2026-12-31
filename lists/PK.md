@@ -1,13 +1,14 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Pakistan
 
-**11 offers · 10 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**12 offers · 11 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
 - **[Air University](PK/air-university.md)** · 1 offer
 - **[Beaconhouse National University](PK/beaconhouse-national-university.md)** · 1 offer
 - **[Forman Christian College](PK/forman-christian-college.md)** · 1 offer
+- **[Government Post Graduate College Sahiwal](PK/government-post-graduate-college-sahiwal.md)** · 1 offer
 - **[Government Sadiq College Women University](PK/government-sadiq-college-women-university.md)** · 1 offer
 - **[Lasbela University of Agriculture, Water and Marine Science](PK/lasbela-university-of-agriculture-water-and-marine-science.md)** · 1 offer, 1 software and subscriptions
 - **[National Defence University](PK/national-defence-university.md)** · 1 offer

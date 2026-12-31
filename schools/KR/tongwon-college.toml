@@ -1,0 +1,33 @@
+name = "Tongwon College"
+country = "KR"
+website = "http://www.tw.ac.kr"
+
+[[offers]]
+name = "Counselling (심리상담)"
+category = "health"
+summary = "Get confidential psychological counselling through individual and group sessions at the student counselling center."
+who = "Tongwon University students"
+how = "Visit room 303 in the International Building or call 031-760-0117 to 0118."
+source = "http://www.tw.ac.kr/contents/contents.do?ciIdx=506&menuId=1894"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Learning counselling (학습상담)"
+category = "learning"
+summary = "Get support with learning from a specialist at the student counselling center."
+who = "Tongwon University students"
+how = "Visit room 303 in the International Building or call 031-760-0117 to 0118."
+source = "http://www.tw.ac.kr/contents/contents.do?ciIdx=506&menuId=1894"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Career counselling (진로상담)"
+category = "career"
+summary = "Discuss career concerns with a specialist at the student counselling center."
+who = "Tongwon University students"
+how = "Visit room 303 in the International Building or call 031-760-0117 to 0118."
+source = "http://www.tw.ac.kr/contents/contents.do?ciIdx=506&menuId=1894"
+checked = 2026-12-31
+found_by = "script"

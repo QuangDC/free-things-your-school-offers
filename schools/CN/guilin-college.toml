@@ -1,0 +1,23 @@
+name = "Guilin College"
+country = "CN"
+website = "https://www.glc.edu.cn/"
+
+[[offers]]
+name = "Teacher education AI (师范教育AI知识库)"
+category = "ai"
+summary = "Use an AI knowledge base with lesson designs, curriculum guidance, teaching practice, and interview examples."
+who = "All Guilin University students and faculty"
+how = "Open it through the library homepage, document navigator, library AI assistant, or WeChat account."
+source = "https://www.glc.edu.cn/tsg/info/1086/14041.htm"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Engineering AI (工程数字技术AI知识库)"
+category = "ai"
+summary = "Use an AI knowledge base with engineering case studies, industry standards, and technical plans."
+who = "All Guilin University students and faculty"
+how = "Open it through the library homepage, document navigator, library AI assistant, or WeChat account."
+source = "https://www.glc.edu.cn/tsg/info/1086/14041.htm"
+checked = 2026-12-31
+found_by = "script"

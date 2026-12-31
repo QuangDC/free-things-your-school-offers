@@ -1,0 +1,34 @@
+name = "Toulouse School of Economics"
+country = "FR"
+website = "https://www.tse-fr.eu/"
+
+[[offers]]
+name = "Health care (Médecine générale)"
+category = "health"
+summary = "Get confidential medical consultations, nursing care, and advice at the Student Health Service."
+who = "Toulouse School of Economics students"
+how = "Visit the fourth floor of the Rempart building at Université Toulouse Capitole."
+limits = "Monday to Friday, 8:30 a.m. to 5 p.m."
+source = "https://www.tse-fr.eu/fr/sante-bien-etre"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling (soutien psychologique)"
+category = "health"
+summary = "Get confidential mental health support through the Student Health Service."
+who = "Toulouse School of Economics students"
+how = "Contact the Student Health Service in the Rempart building at Université Toulouse Capitole."
+source = "https://www.tse-fr.eu/fr/sante-bien-etre"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Social support (accompagnement social)"
+category = "other"
+summary = "Get confidential social support through the Student Health Service."
+who = "Toulouse School of Economics students"
+how = "Contact the Student Health Service in the Rempart building at Université Toulouse Capitole."
+source = "https://www.tse-fr.eu/fr/sante-bien-etre"
+checked = 2026-12-31
+found_by = "script"

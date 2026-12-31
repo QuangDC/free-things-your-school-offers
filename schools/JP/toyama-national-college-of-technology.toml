@@ -1,0 +1,13 @@
+name = "Toyama National College of Technology"
+country = "JP"
+website = "http://www.nc-toyama.ac.jp/c5/"
+
+[[offers]]
+name = "Counselling (KOSEN健康相談室)"
+category = "health"
+summary = "The KOSEN health consultation service offers telephone advice and counselling."
+who = "Toyama College students and their families"
+how = "Follow the KOSEN consultation service link from the student support page."
+source = "https://www.nc-toyama.ac.jp/campuslife/support/"
+checked = 2026-12-31
+found_by = "script"

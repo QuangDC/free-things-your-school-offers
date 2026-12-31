@@ -1,0 +1,33 @@
+name = "Central Philippines State University"
+country = "PH"
+website = "http://www.cpsu.edu.ph"
+
+[[offers]]
+name = "Printing"
+category = "printing"
+summary = "The library and student affairs office provide printing for students who need it."
+who = "CPSU students who lack access to printing"
+how = "Use the CPSU Library or the Office of Student Services and Affairs."
+source = "https://cpsu.edu.ph/facilities"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Health consultation"
+category = "health"
+summary = "The university clinic provides health consultations."
+who = "CPSU students"
+how = "Visit the university clinic."
+source = "https://cpsu.edu.ph/facilities"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Clinic medicines"
+category = "health"
+summary = "The university clinic provides free medicines."
+who = "CPSU students"
+how = "Visit the university clinic."
+source = "https://cpsu.edu.ph/facilities"
+checked = 2026-12-31
+found_by = "script"

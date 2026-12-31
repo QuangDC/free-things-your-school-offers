@@ -1,0 +1,12 @@
+name = "Akamon College of Sendai"
+country = "JP"
+website = "https://sendai-akamon.ac.jp"
+
+[[offers]]
+name = "Campus shuttle bus (無料スクールバス)"
+category = "transport"
+summary = "A free shuttle runs between the school and Aobayama Station on the Tozai subway line."
+who = "Sendai Akamon students"
+source = "https://sendai-akamon.ac.jp/school/campus/"
+checked = 2026-12-31
+found_by = "script"

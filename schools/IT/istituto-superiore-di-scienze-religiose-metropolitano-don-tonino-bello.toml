@@ -1,0 +1,21 @@
+name = "Istituto Superiore di Scienze Religiose Metropolitano \"Don Tonino Bello\""
+country = "IT"
+website = "https://www.issrm-dontoninobello.org"
+
+[[offers]]
+name = "LeccEcclesiae"
+category = "culture"
+summary = "Get a free LeccEcclesiae ticket that includes Lecce's Diocesan Museum of Sacred Art."
+who = "ISSR students in Lecce."
+source = "https://www.issrm-dontoninobello.org/agevolazioni-e-convenzioni/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Museum admission (Museo Diocesano Otranto)"
+category = "culture"
+summary = "Visit Otranto's Diocesan Museum at no cost."
+who = "ISSR students in Lecce."
+source = "https://www.issrm-dontoninobello.org/agevolazioni-e-convenzioni/"
+checked = 2026-12-31
+found_by = "script"

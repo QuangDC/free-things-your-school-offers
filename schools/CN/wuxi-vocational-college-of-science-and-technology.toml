@@ -1,0 +1,25 @@
+name = "Wuxi Vocational College of Science and Technology"
+country = "CN"
+website = "http://www.wxstc.cn/"
+
+[[offers]]
+name = "Windows"
+category = "software"
+summary = "Download licensed Microsoft Windows under the college’s campus agreement."
+who = "Enrolled Wuxi Vocational College of Science and Technology students"
+how = "Download Windows through the college’s software page and activate on the campus network."
+limits = "Activation requires the campus network. Do not share the license or software outside the college."
+source = "http://www.wxstc.cn/zlxm/rjzbhzl.htm"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Microsoft Office"
+category = "software"
+summary = "Download licensed Microsoft Office under the college’s campus agreement."
+who = "Enrolled Wuxi Vocational College of Science and Technology students"
+how = "Download Office through the college’s software page. Activate on the campus network if required."
+limits = "Office for Mac needs no activation. Do not share the license or software outside the college."
+source = "http://www.wxstc.cn/zlxm/rjzbhzl.htm"
+checked = 2026-12-31
+found_by = "script"

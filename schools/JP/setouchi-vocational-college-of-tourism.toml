@@ -1,0 +1,25 @@
+name = "Setouchi Vocational College of Tourism"
+country = "JP"
+website = "https://web.seto.ac.jp"
+
+[[offers]]
+name = "Cultural admissions (キャンパスメンバーズ制度)"
+category = "culture"
+summary = "The college’s campus membership scheme provides free admission to selected parks and cultural venues."
+who = "Setouchi Professional Junior College of Tourism students"
+how = "Show a student ID or other identification at participating venues."
+limits = "Some venues or exhibitions charge discounted admission."
+source = "https://web.seto.ac.jp/campuslife/campusmembers/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Takamatsu Art Museum (高松市美術館)"
+category = "culture"
+summary = "Visit the Takamatsu Art Museum’s collection exhibitions for free through the campus membership scheme."
+who = "Setouchi Professional Junior College of Tourism students"
+how = "Show a student ID or other identification at the museum."
+limits = "Collection exhibitions only. Special exhibitions charge a group rate."
+source = "https://web.seto.ac.jp/campuslife/campusmembers/"
+checked = 2026-12-31
+found_by = "script"

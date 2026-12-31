@@ -1,0 +1,14 @@
+name = "Aichi Medical College for Physical and Occupational Therapy"
+country = "JP"
+website = "http://www.yuai.ac.jp"
+
+[[offers]]
+name = "Medical Online"
+category = "library"
+summary = "Access medical articles and download available full text at no cost from campus computers."
+who = "College users; outside users and alumni are excluded"
+how = "Use a campus computer; ask at the library counter for details."
+limits = "On campus only; bulk downloads can result in access being suspended."
+source = "https://www.yuai.ac.jp/library/retrieval.html"
+checked = 2026-12-31
+found_by = "script"

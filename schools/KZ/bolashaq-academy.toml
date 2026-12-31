@@ -1,0 +1,21 @@
+name = "Bolashaq Academy"
+country = "KZ"
+website = "https://bolashaq.edu.kz/"
+
+[[offers]]
+name = "Campus gym (фитнес-зал)"
+category = "other"
+summary = "Use the free fitness room offered through the Bolashaq student council."
+who = "Bolashaq Academy student council participants"
+source = "https://bolashaq.edu.kz/struktura-chu-akademija-bolashak/studencheskij-sovet-respublika-bolashaq/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Swimming pool (бассейн)"
+category = "other"
+summary = "Use the free swimming pool offered through the Bolashaq student council."
+who = "Bolashaq Academy student council participants"
+source = "https://bolashaq.edu.kz/struktura-chu-akademija-bolashak/studencheskij-sovet-respublika-bolashaq/"
+checked = 2026-12-31
+found_by = "script"

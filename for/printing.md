@@ -3,7 +3,7 @@
 
 **Good for:** Paper pages, posters and 3D prints.
 
-218 offers · 216 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+223 offers · 221 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## United States · 161 schools
 
@@ -219,8 +219,9 @@
 - **Université Savoie Mont Blanc**: [Printing quota (quota d’impression)](https://www.univ-smb.fr/vie-etudiante-campus/) 🤖
 - **Université Toulouse - Jean Jaurès**: [Photocopies (photocopies gratuites)](https://www.univ-tlse2.fr/accueil/universite/organisation/pole-etudiant-situation-handicap) 🤖
 
-## Germany · 2 schools
+## Germany · 3 schools
 
+- **Film Academy Baden-Württemberg**: [Printing (Drucker)](https://www.filmakademie.de/de/studium/waehrend-des-studiums/filmakademie-abc) 🤖
 - **Hochschule Coburg**: [FollowMe print system (Drucksystem)](https://www.hs-coburg.de/hochschule/organisation/servicestellen/it-zentrum/) 🤖
 - **RWU Hochschule Ravensburg-Weingarten**: [Thesis binding (Abschlussarbeiten binden lassen)](https://vs.rwu.de/) 🤖
 
@@ -239,9 +240,14 @@
 - **University College Cork**: [Library 3D printing](https://libguides.ucc.ie/3D-printing)
 - **University of Galway**: [Free printing](https://library.universityofgalway.ie/studying/makerspace/) 🤖, [Makerspace and 3D printing](https://library.universityofgalway.ie/studying/makerspace/) 🤖
 
-## Japan · 5 schools
+## Italy · 1 school
+
+- **Ghislieri College**: [Photocopying (fotocopiatrice)](https://www.ghislieri.it/la-vita-in-ghislieri/) 🤖
+
+## Japan · 6 schools
 
 - **Fuji University**: [Printing (A4)](http://www.fuji-u.ac.jp/about-ifu/campus-guide.html) 🤖
+- **Japan Lutheran College**: [Medical article copies (文献複写)](https://www.luther.ac.jp/library/document/databases.html) 🤖
 - **Kyoto Notre Dame University**: [Printing service (印刷サービス)](https://www.notredame.ac.jp/education/technology/dx/) 🤖
 - **Saku University**: [Photocopying (資料の複写)](https://www.saku.ac.jp/library/guide/) 🤖
 - **Tama University**: [Printing](https://mss-sgs.tama.ac.jp/) 🤖
@@ -273,9 +279,14 @@
 
 - **Sohar University**: [Printing](https://www.su.edu.om/information-technology-services/) 🤖
 
-## Poland · 1 school
+## Philippines · 1 school
+
+- **Central Philippines State University**: [Printing](https://cpsu.edu.ph/facilities) 🤖
+
+## Poland · 2 schools
 
 - **Bydgoszcz University of Science and Technology**: [Photocopying and printing](https://pbs.edu.pl/en/student/students-with-special-needs/free-photocopying) 🤖
+- **The College of Strategic Planning in Dąbrowa Górnicza**: [Braille printing (drukarkę brajlowską)](https://wsps.pl/strefa-studenta/biblioteka/biblioteka-bez-barier/) 🤖
 
 ## Qatar · 1 school
 

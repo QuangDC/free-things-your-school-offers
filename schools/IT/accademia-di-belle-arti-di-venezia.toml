@@ -1,0 +1,14 @@
+name = "Accademia di Belle Arti di Venezia"
+country = "IT"
+website = "http://www.accademiavenezia.it"
+
+[[offers]]
+name = "Student Health Service"
+category = "health"
+summary = "Free primary medical care at the former G.B. Giustinian Hospital in Venice."
+who = "Italian and international students living away from home"
+how = "Book through the link on the service page."
+limits = "Mon 5–8 pm, Wed 6–8 pm, Fri 8–10 am. Bring ID."
+source = "https://www.accademiavenezia.it/relazioni-internazionali/erasmus-studenti-incoming-281.html"
+checked = 2026-12-31
+found_by = "script"

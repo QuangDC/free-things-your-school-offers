@@ -1,0 +1,43 @@
+name = "Geneva Graduate Institute"
+country = "CH"
+website = "https://www.graduateinstitute.ch/"
+
+[[offers]]
+name = "Legal help (Permanence juridique des étudiants)"
+category = "other"
+summary = "Get legal assistance from Permanence juridique des étudiants."
+who = "Geneva Graduate Institute students seeking legal advice"
+source = "https://www.graduateinstitute.ch/student-life/wellbeing-support/wellbeing-resources-and-initiatives"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Legal help (CUAE)"
+category = "other"
+summary = "The University of Geneva student association offers confidential, independent legal assistance."
+who = "Geneva Graduate Institute students seeking legal advice"
+source = "https://www.graduateinstitute.ch/student-life/wellbeing-support/wellbeing-resources-and-initiatives"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Psychologist consultations"
+category = "health"
+summary = "Meet with an in-house psychologist for initial support and referral to further care when needed."
+who = "Geneva Graduate Institute students"
+how = "Use the appointment link on the psychological support page."
+limits = "Up to five 45-minute sessions per semester. No-shows cost CHF 20; cancel 24 hours ahead. Unavailable July, August and winter break."
+source = "https://www.graduateinstitute.ch/student-life/wellbeing-support/psychological-support"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Meet with a Student Wellbeing team counsellor about academic or personal concerns."
+who = "Geneva Graduate Institute students"
+how = "Email wellbeing-support@graduateinstitute.ch or call +41 22 908 43 84 or +41 22 908 57 45."
+limits = "Unlimited sessions. Confidentiality applies except when someone’s safety is at risk."
+source = "https://www.graduateinstitute.ch/student-life/student-wellbeing-team"
+checked = 2026-12-31
+found_by = "script"

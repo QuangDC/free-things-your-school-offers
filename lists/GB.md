@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # United Kingdom
 
-**515 offers · 167 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**517 offers · 169 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
@@ -59,6 +59,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[Liverpool Institute for Performing Arts](GB/liverpool-institute-for-performing-arts.md)** · 2 offers
 - **[Liverpool John Moores University](GB/liverpool-john-moores-university.md)** · 5 offers, 3 software and subscriptions
 - **[London College of Contemporary Arts (LCCA)](GB/london-college-of-contemporary-arts-lcca.md)** · 1 offer
+- **[London Film Academy](GB/london-film-academy.md)** · 1 offer, 1 software and subscriptions
 - **[London Metropolitan University](GB/london-metropolitan-university.md)** · 6 offers, 6 software and subscriptions
 - **[Loughborough College](GB/loughborough-college.md)** · 1 offer
 - **[Loughborough University](GB/loughborough-university.md)** · 4 offers, 3 software and subscriptions
@@ -100,6 +101,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[Southampton Solent University](GB/southampton-solent-university.md)** · 2 offers
 - **[Southern Regional College](GB/southern-regional-college.md)** · 2 offers
 - **[Southport College](GB/southport-college.md)** · 4 offers
+- **[Sparsholt College](GB/sparsholt-college.md)** · 1 offer
 - **[St Helens College](GB/st-helens-college.md)** · 2 offers
 - **[St Mary's University](GB/st-mary-s-university.md)** · 4 offers, 2 software and subscriptions
 - **[Stanmore College](GB/stanmore-college.md)** · 1 offer

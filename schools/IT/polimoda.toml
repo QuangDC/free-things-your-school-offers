@@ -1,0 +1,23 @@
+name = "Polimoda"
+country = "IT"
+website = "https://www.polimoda.com"
+
+[[offers]]
+name = "Italian courses (Corsi di italiano)"
+category = "learning"
+summary = "Take free Italian language courses through Polimoda's language school partner."
+who = "Polimoda students."
+how = "Register with the Martin Language School free-courses form linked on Polimoda’s student discounts page."
+source = "https://www.polimoda.com/it/student-life/discounts/cultura-e-musei/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Housing search assistance"
+category = "other"
+summary = "Get free help finding a room or apartment in Florence through Polimoda's housing service."
+who = "Polimoda students looking for accommodation in Florence."
+how = "Use the housing service linked on the student housing page."
+source = "https://www.polimoda.com/student-life/housing/"
+checked = 2026-12-31
+found_by = "script"

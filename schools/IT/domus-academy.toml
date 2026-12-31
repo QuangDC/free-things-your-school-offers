@@ -1,0 +1,12 @@
+name = "Domus Academy"
+country = "IT"
+website = "http://www.domusacademy.com/"
+
+[[offers]]
+name = "Counselling (counseling)"
+category = "health"
+summary = "Domus Academy offers confidential counselling for concerns such as academic stress and homesickness."
+who = "Domus Academy students"
+source = "https://www.domusacademy.com/it/domande-frequenti/"
+checked = 2026-12-31
+found_by = "script"

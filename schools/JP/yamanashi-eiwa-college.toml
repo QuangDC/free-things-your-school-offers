@@ -1,0 +1,23 @@
+name = "Yamanashi Eiwa College"
+country = "JP"
+website = "http://www.yamanashi-eiwa.ac.jp"
+
+[[offers]]
+name = "Counselling (学生相談室)"
+category = "health"
+summary = "Get free consultations through the student counselling office."
+who = "Yamanashi Eiwa College students"
+how = "Email gakusei-soudan@yamanashi-eiwa.ac.jp or call 055-222-5640 to make an appointment."
+limits = "Monday to Friday, 9 a.m. to 5 p.m."
+source = "https://www.yamanashi-eiwa.ac.jp/guide/campus/counsel/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Laptops for students (無償貸与)"
+category = "hardware"
+summary = "Borrow a MacBook for coursework, presentations, and other study tasks."
+who = "All Yamanashi Eiwa College students"
+source = "https://www.yamanashi-eiwa.ac.jp/u_graduate/support/"
+checked = 2026-12-31
+found_by = "script"

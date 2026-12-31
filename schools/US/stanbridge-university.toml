@@ -1,0 +1,22 @@
+name = "Stanbridge University"
+country = "US"
+website = "http://www.stanbridge.edu"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Get free confidential counselling through the Stanbridge Student Assistance Program, available 24/7."
+who = "Stanbridge University students."
+how = "Access the Stanbridge Student Assistance Program."
+source = "https://www.stanbridge.edu/student-services"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Get free one-on-one or group tutoring on campus or online."
+who = "Stanbridge University students."
+source = "https://www.stanbridge.edu/student-services"
+checked = 2026-12-31
+found_by = "script"

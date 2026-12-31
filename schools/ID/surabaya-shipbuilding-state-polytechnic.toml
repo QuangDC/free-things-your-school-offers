@@ -1,0 +1,12 @@
+name = "Surabaya Shipbuilding State Polytechnic"
+country = "ID"
+website = "http://ships.ppns.ac.id"
+
+[[offers]]
+name = "TOEIC"
+category = "learning"
+summary = "The language centre offers a free TOEIC test to eligible diploma students."
+who = "D3 students in semester 4 and D4 students in semester 6"
+source = "https://ppns.ac.id/upt-bahasa/"
+checked = 2026-12-31
+found_by = "script"

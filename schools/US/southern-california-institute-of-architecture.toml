@@ -1,0 +1,23 @@
+name = "Southern California Institute of Architecture"
+country = "US"
+website = "http://www.sciarc.edu"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Students can receive individual counselling from licensed professionals."
+who = "SCI-Arc students"
+limits = "Two complimentary individual sessions per year."
+source = "https://www.sciarc.edu/campus-life/campus-wellness-health-and-safety"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Sexual health resources"
+category = "health"
+summary = "Free sexual health resources are available on campus."
+who = "SCI-Arc students"
+how = "Access resources on campus."
+source = "https://www.sciarc.edu/campus-life/campus-wellness-health-and-safety"
+checked = 2026-12-31
+found_by = "script"

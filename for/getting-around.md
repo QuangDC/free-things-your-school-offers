@@ -3,7 +3,7 @@
 
 **Good for:** Buses, trains, shuttles, bikes and safe rides home.
 
-453 offers · 438 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+458 offers · 443 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## United States · 304 schools
 
@@ -447,9 +447,10 @@
 
 - **Humanitas University**: [E-bike charging (Bike Station)](https://www.hunimed.eu/it/servizi/bike-station/) 🤖
 
-## Japan · 21 schools
+## Japan · 26 schools
 
 - **Aichi Bunkyo University**: [School bus from stations (無料スクールバス)](https://www.abu.ac.jp/about/access/) 🤖
+- **Akamon College of Sendai**: [Campus shuttle bus (無料スクールバス)](https://sendai-akamon.ac.jp/school/campus/) 🤖
 - **Baika Women's University**: [Elegance Express school bus (エレガンスエクスプレス)](http://www.baika.ac.jp/campuslife/support/life.html) 🤖
 - **Chuo Gakuin University**: [School bus (スクールバス)](https://www.cgu.ac.jp/library/information/) 🤖
 - **Fuji University**: [Shuttle bus (無料スクールバス)](http://www.fuji-u.ac.jp/about-ifu/access.html) 🤖
@@ -459,9 +460,12 @@
 - **Hiroshima International University**: [Kurose town shuttle bus (黒瀬町内シャトルバス)](https://www.hirokoku-u.ac.jp:443/student/support/freebus/) 🤖
 - **Hiroshima University of Economics**: [School shuttle bus (無料スクールバス)](https://www.hue.ac.jp/school_bus/index.html) 🤖
 - **Hokuriku Gakuin University**: [Campus shuttle bus (スクールバス)](https://www.hokurikugakuin.ac.jp/univ/support/bus/) 🤖
+- **Jin-ai Women's College**: [Campus shuttle bus (無料シャトルバス)](http://www.jin-ai.ac.jp/library/campusmap.php) 🤖
 - **Kochi Professional University of Rehabilitation**: [Campus shuttle bus](https://kpur.ac.jp/campuslife/life-support/) 🤖
 - **Kokugakuin University Hokkaido Junior College**: [Campus shuttle bus (無料スクールバス)](https://www.kokugakuin-jc.ac.jp/yanushi/main.html) 🤖
 - **Kurashiki University of Science and the Arts**: [University bus (Kurashiki)](https://www.kusa.ac.jp/about-university/access/) 🤖
+- **Kyoto College of Graduate Studies for Informatics**: [Campus shuttle bus (校舎間シャトルバス)](https://www.kcg.edu/school-info/support) 🤖
+- **Niigata Institute of Technology**: [Bus rides](https://www.niit.ac.jp/examinees/campuslife/apartment/) 🤖
 - **Niigata University of Health and Welfare**: [Shuttle bus (無料のスクールバス)](https://www.nuhw.ac.jp/campuslife/town-guide.html) 🤖
 - **Niigata University of Rehabilitation**: [Shuttle bus (無料スクールバス)](https://nur.ac.jp/campus_life/school_bus/) 🤖
 - **Nippon Bunri University**: [University school bus (大学スクールバス)](https://www.nbu.ac.jp/access/) 🤖
@@ -470,6 +474,7 @@
 - **Tohoku University**: [Campus Bus & Aobayama Shuttle Bus](https://www.tohoku.ac.jp/en/about/map_directions.html) 🤖
 - **Toyama University of International Studies**: [School shuttle bus (スクールバス)](https://www.tuins.ac.jp/campuslife/higashikuromaki/bus/) 🤖
 - **Urawa University**: [Campus shuttle bus](https://www.urawa.ac.jp/access/diagram.html) 🤖
+- **Yamano College of Aesthetics**: [Campus shuttle bus (スクールバス)](https://www.yamano.ac.jp:443/faq.html) 🤖
 
 ## Kosovo · 1 school
 

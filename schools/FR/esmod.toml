@@ -1,0 +1,49 @@
+name = "Esmod"
+country = "FR"
+website = "https://www.esmod.com"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "The Listening Room offers confidential individual sessions with mental health professionals."
+who = "ESMOD students on the Paris and Pantin campuses."
+source = "https://www.esmod.com/en/schools/student-life/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Group sophrology workshops"
+category = "health"
+summary = "The Listening Room offers group relaxation and stress management workshops in French or English."
+who = "ESMOD students on the Paris and Pantin campuses."
+source = "https://www.esmod.com/en/schools/student-life/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Adobe Creative Cloud"
+category = "software"
+summary = "Get a free Adobe Creative Cloud licence through ESMOD."
+who = "All ESMOD students."
+source = "https://www.esmod.com/en/schools/student-life/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Get free access to Microsoft Office through ESMOD."
+who = "All ESMOD students."
+source = "https://www.esmod.com/en/schools/student-life/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "OneDrive"
+category = "storage"
+summary = "Get 1 TB of OneDrive storage for documents and backups."
+who = "ESMOD students."
+limits = "1 TB."
+source = "https://www.esmod.com/en/schools/student-life/"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,23 @@
+name = "Academy of Fine Arts, Florence"
+country = "IT"
+website = "http://www.accademia.firenze.it"
+
+[[offers]]
+name = "C-Pen Exam Reader"
+category = "hardware"
+summary = "Use an OCR pen that reads printed text aloud during exams and tests."
+who = "Accademia di Belle Arti di Firenze students with specific learning disorders"
+limits = "Temporary access."
+source = "https://www.accademia.firenze.it/it/studenti-2/studenti-dsa"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "EPico!"
+category = "software"
+summary = "Use assistive software to help summarize and remember study material."
+who = "Accademia di Belle Arti di Firenze students with specific learning disorders"
+limits = "Temporary license."
+source = "https://www.accademia.firenze.it/it/studenti-2/studenti-dsa"
+checked = 2026-12-31
+found_by = "script"

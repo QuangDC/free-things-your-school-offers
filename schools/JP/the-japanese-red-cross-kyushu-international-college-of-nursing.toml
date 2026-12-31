@@ -1,0 +1,24 @@
+name = "The Japanese Red Cross Kyushu International College of Nursing"
+country = "JP"
+website = "http://www.jrckicn.ac.jp/"
+
+[[offers]]
+name = "Counselling (スクール・カウンセラー)"
+category = "health"
+summary = "A qualified external counsellor offers confidential consultations in the student counselling room."
+who = "Japanese Red Cross Kyushu International College of Nursing students"
+how = "Check the student portal for dates and book by email. The student counselling room is on level 3 of the Gate Building."
+source = "https://www.jrckicn.ac.jp/students/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Municipal library loans (宗像市民図書館の図書を借りる)"
+category = "library"
+summary = "Borrow books from Munakata Municipal Library for free through the college library."
+who = "Japanese Red Cross Kyushu International College of Nursing students"
+how = "Request books in My Library and enter 宗像市民図書館 in the notes."
+limits = "Normally limited to books held by the municipal library for at least three months."
+source = "https://www.jrckicn.ac.jp/library/library0201/"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,14 @@
+name = "Sendai Shirayuri Women's College"
+country = "JP"
+website = "http://sendai-shirayuri.ac.jp/"
+
+[[offers]]
+name = "Museum admission (キャンパスメンバーズ)"
+category = "culture"
+summary = "Visit permanent exhibitions at the Miyagi Museum of Art, Sendai City Museum, and Tohoku History Museum."
+who = "Sendai Shirayuri Women’s College students"
+how = "Show your student ID at the museum entrance."
+limits = "Free for permanent exhibitions only."
+source = "https://sendai-shirayuri.ac.jp/sslibrary"
+checked = 2026-12-31
+found_by = "script"

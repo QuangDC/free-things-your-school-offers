@@ -1,0 +1,13 @@
+name = "Niigata College of Nursing"
+country = "JP"
+website = "http://www.niigata-cn.ac.jp/index.htm"
+
+[[offers]]
+name = "Interlibrary delivery (図書館間の相互貸借)"
+category = "library"
+summary = "Request books from partner libraries with no delivery charge."
+who = "Niigata College of Nursing students"
+limits = "For materials unavailable at the home library through the Joetsu library partnership."
+source = "https://lib.niigata-cn.ac.jp/page-14534/"
+checked = 2026-12-31
+found_by = "script"

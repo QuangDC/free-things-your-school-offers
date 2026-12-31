@@ -1,0 +1,14 @@
+name = "Gifu College of Nursing"
+country = "JP"
+website = "http://www.gifu-cn.ac.jp/"
+
+[[offers]]
+name = "Interlibrary loans (現物貸借)"
+category = "library"
+summary = "Request books from Gifu Prefectural Library without paying shipping costs."
+who = "Gifu College of Nursing students"
+how = "Ask at the college library counter."
+limits = "Free for books held by Gifu Prefectural Library. Other loans normally incur return shipping charges."
+source = "http://www.gifu-cn.ac.jp/library/insider/services/"
+checked = 2026-12-31
+found_by = "script"

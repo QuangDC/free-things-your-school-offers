@@ -1,0 +1,24 @@
+name = "Siena Conservatory"
+country = "IT"
+website = "https://conservatoriosiena.it/"
+
+[[offers]]
+name = "Meals"
+category = "food"
+summary = "Free access to DSU Toscana dining services for scholarship winners and eligible non-winners."
+who = "DSU Toscana scholarship winners and eligible students who did not win."
+how = "Apply for the DSU Toscana scholarship benefit."
+source = "https://conservatoriosiena.it/studiare-con-noi/borse-di-studio/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Student housing"
+category = "other"
+summary = "Housing is provided at no cost to off-site scholarship winners who requested it."
+who = "Off-site DSU Toscana scholarship winners who requested housing."
+how = "Request housing through the DSU Toscana scholarship benefit."
+limits = "Subject to DSU Toscana availability; eligible non-winners pay €250 per month."
+source = "https://conservatoriosiena.it/studiare-con-noi/borse-di-studio/"
+checked = 2026-12-31
+found_by = "script"

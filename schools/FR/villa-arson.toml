@@ -1,0 +1,14 @@
+name = "Villa Arson"
+country = "FR"
+website = "https://villa-arson.fr"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Meet a visiting psychologist for an individual, confidential session at Villa Arson."
+who = "Villa Arson students"
+how = "Drop in when the psychologist’s door is open or email permanences@bapunice.org."
+limits = "Weekly availability. No documents required."
+source = "https://villa-arson.fr/en/school-of-art/organisation-of-studies/student-life/"
+checked = 2026-12-31
+found_by = "script"

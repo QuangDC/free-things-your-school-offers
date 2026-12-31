@@ -1,0 +1,14 @@
+name = "National Institute of Technology, Kagoshima College"
+country = "JP"
+website = "http://www.kagoshima-ct.ac.jp/"
+
+[[offers]]
+name = "Counselling (学外相談室)"
+category = "health"
+summary = "An off-campus telephone service offers mental health counselling when campus counselling is unavailable."
+who = "Kagoshima College students and parents. Staff can also use the service."
+how = "Call the toll-free number 0120-792-151."
+limits = "Phone line open 15:00–24:00 every day, for times when campus counselling is unavailable."
+source = "https://www.kagoshima-ct.ac.jp/student/counseling-room/"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,13 @@
+name = "Design School Kolding"
+country = "DK"
+website = "https://www.designskolenkolding.dk/"
+
+[[offers]]
+name = "Counselling (Studenterrådgivningen)"
+category = "health"
+summary = "Speak confidentially with a psychologist in person or online."
+who = "Design School Kolding students"
+how = "Book via Studenterrådgivningen’s website. The on-campus adviser is in room 1.55 on Tuesdays."
+source = "https://www.designskolenkolding.dk/skolen/studieliv"
+checked = 2026-12-31
+found_by = "script"

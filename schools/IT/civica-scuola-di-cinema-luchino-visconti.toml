@@ -1,0 +1,12 @@
+name = "Civica Scuola di Cinema «Luchino Visconti»"
+country = "IT"
+website = "http://www.fondazionemilano.eu/cinema"
+
+[[offers]]
+name = "Housing search help (Servizi di ricerca alloggi)"
+category = "other"
+summary = "Get free information to help find housing in Milan."
+who = "Fondazione Milano students looking for housing in Milan"
+source = "https://cinema.fondazionemilano.eu/convenzioni/alloggi"
+checked = 2026-12-31
+found_by = "script"

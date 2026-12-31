@@ -1,0 +1,13 @@
+name = "Cinema and Audiovisual School of Catalonia"
+country = "ES"
+website = "https://escac.com/ca"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free psychological support by phone."
+who = "ESCAC students"
+how = "Use the request link in the psychological support section."
+source = "https://escac.com/en/community/student-services-and-support/"
+checked = 2026-12-31
+found_by = "script"

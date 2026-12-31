@@ -1,0 +1,13 @@
+name = "Instituto Superior de Engenharia de Coimbra"
+country = "PT"
+website = "http://www.isec.pt/"
+
+[[offers]]
+name = "Counselling (consultas de psicologia)"
+category = "health"
+summary = "Book free psychology appointments online or in person."
+who = "Enrolled ISEC students."
+how = "Sign in to SASocial at sasocial.ipc.pt with your IPC credentials and book a psychology appointment."
+source = "https://www.isec.pt/PT/instituto/servicos/gpsi/"
+checked = 2026-12-31
+found_by = "script"

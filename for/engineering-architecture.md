@@ -3,7 +3,7 @@
 
 **Good for:** Drawing and testing parts and buildings, making prototypes.
 
-254 offers · 177 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+255 offers · 178 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -159,8 +159,9 @@
 
 - **Universidad de Chile**: [MATLAB](https://vti.uchile.cl/software-y-aplicaciones/) 🤖
 
-## China mainland · 2 schools
+## China mainland · 3 schools
 
+- **Guilin College**: [Engineering AI (工程数字技术AI知识库)](https://www.glc.edu.cn/tsg/info/1086/14041.htm) 🤖
 - **Huazhong University of Science and Technology**: [MATLAB](http://ncc.hust.edu.cn/sjyyyfw/fwlb/rjzbh.htm) 🤖
 - **Xi'an Jiaotong University**: [MATLAB](https://nic.xjtu.edu.cn/xxhjs/jcyyfw/xyzbhfwpt.htm) 🤖
 

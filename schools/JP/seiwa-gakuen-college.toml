@@ -1,0 +1,12 @@
+name = "Seiwa Gakuen College"
+country = "JP"
+website = "http://www.seiwa.ac.jp/"
+
+[[offers]]
+name = "Certification prep courses (特別講座)"
+category = "career"
+summary = "Take free prep courses in areas such as IT, bookkeeping, financial planning and civil service exams."
+who = "Career Development students at Seiwa Gakuen College."
+source = "http://www.seiwa.ac.jp/career/free"
+checked = 2026-12-31
+found_by = "script"

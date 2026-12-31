@@ -1,0 +1,13 @@
+name = "Japan Institute of the Moving Image"
+country = "JP"
+website = "https://www.eiga.ac.jp/en"
+
+[[offers]]
+name = "Language tutoring"
+category = "learning"
+summary = "Free tutoring at the Language Support Desk."
+who = "International students."
+how = "Contact or visit the Language Support Desk."
+source = "https://www.eiga.ac.jp/en"
+checked = 2026-12-31
+found_by = "script"

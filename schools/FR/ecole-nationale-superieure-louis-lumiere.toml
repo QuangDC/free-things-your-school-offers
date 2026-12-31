@@ -1,0 +1,13 @@
+name = "École nationale supérieure Louis-Lumière"
+country = "FR"
+website = "https://www.ens-louis-lumiere.fr"
+
+[[offers]]
+name = "Preventive health care (Médecine préventive)"
+category = "health"
+summary = "Students can attend a confidential preventive health appointment through Université Paris Cité’s student health service."
+who = "All ENS Louis-Lumière students"
+how = "Make an appointment with the student health service through AppFine."
+source = "https://www.ens-louis-lumiere.fr/lecole/prevention-sante-a-lens-louis-lumiere/"
+checked = 2026-12-31
+found_by = "script"

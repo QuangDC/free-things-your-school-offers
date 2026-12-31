@@ -1,0 +1,30 @@
+name = "State Institute of Humanities and Technologies"
+country = "RU"
+website = "http://www.ggtu.ru/"
+
+[[offers]]
+name = "Counselling (психологическое консультирование)"
+category = "health"
+summary = "Get free psychological counselling through the student family support centre."
+who = "Young student families at GGTU."
+source = "https://www.ggtu.ru/students/tsentr-podderzhki-studencheskikh-semey/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Campus gym (тренажерного зала)"
+category = "other"
+summary = "Use the gym at no cost through the student family support centre."
+who = "GGTU student families."
+source = "https://www.ggtu.ru/students/tsentr-podderzhki-studencheskikh-semey/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Swimming pool (бассейна)"
+category = "other"
+summary = "Use the pool at no cost through the student family support centre."
+who = "GGTU student families."
+source = "https://www.ggtu.ru/students/tsentr-podderzhki-studencheskikh-semey/"
+checked = 2026-12-31
+found_by = "script"

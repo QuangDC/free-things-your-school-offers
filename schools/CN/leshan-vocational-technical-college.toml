@@ -1,0 +1,14 @@
+name = "Leshan Vocational & Technical College"
+country = "CN"
+website = "https://www.lszyxy.edu.cn/"
+
+[[offers]]
+name = "Baidu Wenku"
+category = "library"
+summary = "Download documents from Baidu Wenku for free through Baidu Education Cloud."
+who = "Leshan Vocational & Technical College students"
+how = "On the campus network, link your Baidu account to the school. Then sign in off campus to download."
+limits = "Link the account on campus first."
+source = "https://tsg.lszyxy.edu.cn/info/1111/2981.htm"
+checked = 2026-12-31
+found_by = "script"

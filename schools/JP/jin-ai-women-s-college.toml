@@ -1,0 +1,14 @@
+name = "Jin-ai Women's College"
+country = "JP"
+website = "http://www.jin-ai.ac.jp/"
+
+[[offers]]
+name = "Campus shuttle bus (無料シャトルバス)"
+category = "transport"
+summary = "The college runs a free winter shuttle between campus and Morita Station."
+who = "Jin-ai Women's College students"
+how = "Board at the roundabout outside the college entrance."
+limits = "Winter only."
+source = "http://www.jin-ai.ac.jp/library/campusmap.php"
+checked = 2026-12-31
+found_by = "script"

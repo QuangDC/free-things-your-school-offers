@@ -1,0 +1,33 @@
+name = "Massachusetts Maritime Academy"
+country = "US"
+website = "https://www.maritime.edu/"
+
+[[offers]]
+name = "Learning support"
+category = "learning"
+summary = "Academy staff provide free support to help students with their studies."
+who = "Massachusetts Maritime Academy students"
+how = "Visit the Academic Resource Center in ABS Commons, IC-320."
+source = "https://www.maritime.edu/academic-resource-center"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Writing support"
+category = "learning"
+summary = "The Academic Resource Center offers free help with academic writing."
+who = "Massachusetts Maritime Academy students"
+how = "Visit the Academic Resource Center in ABS Commons, IC-320."
+source = "https://www.maritime.edu/academic-resource-center"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Peer tutors provide free academic help to students."
+who = "Massachusetts Maritime Academy students"
+how = "Check the tutoring schedule or visit the Academic Resource Center in ABS Commons, IC-320."
+source = "https://www.maritime.edu/academic-resource-center"
+checked = 2026-12-31
+found_by = "script"

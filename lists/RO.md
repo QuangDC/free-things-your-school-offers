@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Romania
 
-**39 offers · 23 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**40 offers · 24 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
@@ -12,6 +12,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[Lucian Blaga University of Sibiu](RO/lucian-blaga-university-of-sibiu.md)** · 1 offer
 - **[Maritime University](RO/maritime-university.md)** · 1 offer, 1 software and subscriptions
 - **[Politehnica University of Bucharest](RO/politehnica-university-of-bucharest.md)** · 4 offers, 2 software and subscriptions
+- **[Roman Catholic Theological Institute of Iași](RO/roman-catholic-theological-institute-of-iasi.md)** · 1 offer
 - **[Romanian-American University](RO/romanian-american-university.md)** · 1 offer
 - **[Sapientia University](RO/sapientia-university.md)** · 2 offers
 - **[Technical University of Cluj-Napoca](RO/technical-university-of-cluj-napoca.md)** · 1 offer

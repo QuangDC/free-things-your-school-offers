@@ -2389,6 +2389,30 @@
   ]
  },
  {
+  "file": "schools/AU/crossway-college.toml",
+  "name": "Crossway College",
+  "country": "AU",
+  "website": "http://www.bst.qld.edu.au/",
+  "offers": [
+   {
+    "name": "Tutoring",
+    "category": "learning",
+    "summary": "Brisbane School of Theology offers students free tutoring.",
+    "who": "Brisbane School of Theology students",
+    "source": "https://bst.qld.edu.au/study/faqs/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "help-with-classes"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/AU/curtin-university.toml",
   "name": "Curtin University",
   "country": "AU",
@@ -6987,6 +7011,33 @@
   ]
  },
  {
+  "file": "schools/BE/arts2.toml",
+  "name": "Arts²",
+  "country": "BE",
+  "website": "https://www.artsaucarre.be/",
+  "offers": [
+   {
+    "name": "French language courses",
+    "category": "learning",
+    "summary": "ARTS² and UMONS offer free French as a Foreign Language courses from A1 to B2.",
+    "who": "Eligible non-French-speaking ARTS² students, including eligible international students",
+    "how": "Register by 11 January 2027.",
+    "limits": "February–June 2027. Regular ARTS² students receive no academic credit.",
+    "source": "https://www.artsaucarre.be/renseignements-pratiques/services-aux-etudiants/cours-de-francais-langue-etrangere-fle/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "writing-languages-humanities",
+     "help-with-classes"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/BE/brussels-management-school-ichec.toml",
   "name": "Brussels Management School (ICHEC)",
   "country": "BE",
@@ -7032,6 +7083,198 @@
     },
     "groups": [
      "help-with-classes"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/BE/ecole-nationale-superieure-des-arts-visuels-de-la-cambre.toml",
+  "name": "École nationale supérieure des arts visuels de La Cambre",
+  "country": "BE",
+  "website": "http://www.lacambre.be",
+  "offers": [
+   {
+    "name": "Counselling (soutien psychologique)",
+    "category": "health",
+    "summary": "Get free confidential individual counselling from SafESA.",
+    "who": "Students affected by harassment, discrimination, sexism or sexual violence, including witnesses.",
+    "how": "Email safesa@poleacabruxelles.be to request an appointment.",
+    "limits": "Thursdays at La Cambre (9 am–5 pm) and Mondays at Quartier Molière (10 am–6 pm): mornings by appointment, afternoon drop-in.",
+    "source": "http://www.lacambre.be/fr/informations/services-aux-etudiant-e-x-s/soutien-psychologique",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "Health care (Service médical)",
+    "category": "health",
+    "summary": "Get free primary care at ULB and access certain specialists when available.",
+    "who": "La Cambre students with a current student card and Belgian mutual health insurance.",
+    "how": "Visit the ULB medical service at the Solbosch campus, building M.",
+    "limits": "Card must be valid for the current academic year. Specialist visits depend on availability.",
+    "source": "http://www.lacambre.be/fr/informations/services-aux-etudiant-e-x-s/service-medical-via-ulb",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/BE/ecole-pratique-des-hautes-etudes-commerciales.toml",
+  "name": "École pratique des hautes études commerciales",
+  "country": "BE",
+  "website": "http://www.ephec.be",
+  "offers": [
+   {
+    "name": "Study skills workshops (ateliers du SAR)",
+    "category": "learning",
+    "summary": "The academic success service runs workshops on study methods.",
+    "who": "EPHEC students",
+    "limits": "Offered throughout the academic year.",
+    "source": "https://www.ephec.be/reussir-la-haute-ecole-ephec-avec-le-service-daide-la-reussite",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "help-with-classes"
+    ]
+   },
+   {
+    "name": "Sports activities (activités sportives)",
+    "category": "other",
+    "summary": "Take part in sports organized by EPHEC, including futsal, badminton, and yoga.",
+    "who": "EPHEC students",
+    "limits": "Offered throughout the academic year.",
+    "source": "https://www.ephec.be/ephec-sport-concilie-etudes-et-passion-sportive",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/BE/ecole-superieure-des-arts-de-l-image-le-75.toml",
+  "name": "École Supérieure des Arts de l'Image Le 75",
+  "country": "BE",
+  "website": "http://www.leseptantecinq.be/",
+  "offers": [
+   {
+    "name": "Counselling (soutien psychologique)",
+    "category": "health",
+    "summary": "Get confidential individual psychological support from SafESA.",
+    "who": "Students affected by harassment, discrimination, sexism or sexual violence, including witnesses.",
+    "how": "Email safesa@poleacabruxelles.be for an appointment.",
+    "limits": "Mondays at Quartier Molière (10 am–6 pm) and Thursdays at La Cambre (9 am–5 pm): mornings by appointment, afternoon drop-in.",
+    "source": "https://www.leseptantecinq.be/vie-etudiante/aide-aux-etudiant-es/ressources-externes-2",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "Social advice (Aide sociale individuelle)",
+    "category": "other",
+    "summary": "Get help with housing, social rights, legal and administrative questions, and personal difficulties.",
+    "who": "ESA LE 75 students, including those outside Woluwe-Saint-Lambert.",
+    "how": "Call +32 2 761 29 82 or +32 2 761 29 76 for an appointment at the municipal social service.",
+    "limits": "Weekdays 8:30 am–noon and 1:30–5 pm. Drop-in weekday mornings.",
+    "source": "https://www.leseptantecinq.be/vie-etudiante/aide-aux-etudiant-es/ressources-externes-2",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
+   },
+   {
+    "name": "Health advice (Permanence médicale)",
+    "category": "health",
+    "summary": "Get anonymous, free appointments with a doctor for health advice, including contraception and vaccination.",
+    "who": "ESA LE 75 students.",
+    "how": "Book with Julia Garcia at +32 2 436 13 63 or julia.garcia@pseuclouvain.be.",
+    "limits": "By appointment one Wednesday a month, 12:30–1:30 pm, Debecker site room 3.",
+    "source": "https://www.leseptantecinq.be/vie-etudiante/aide-aux-etudiant-es/ressources-internes",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "Counselling (Permanence psychologique)",
+    "category": "health",
+    "summary": "See a psychologist at school for a free, anonymous appointment.",
+    "who": "ESA LE 75 students.",
+    "how": "Email psychologue@le75.be to book with Noemi Romero Simon.",
+    "limits": "By appointment Mondays noon–4 pm, Debecker site room 3.",
+    "source": "https://www.leseptantecinq.be/vie-etudiante/aide-aux-etudiant-es/ressources-internes",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/BE/haute-ecole-de-la-province-de-liege.toml",
+  "name": "Haute École de la Province de Liège",
+  "country": "BE",
+  "website": "https://www.hepl.be/fr",
+  "offers": [
+   {
+    "name": "Sports activities (HEPL Sports)",
+    "category": "other",
+    "summary": "Take part in recreational and competitive sports for free.",
+    "who": "Enrolled HEPL students",
+    "how": "Register through the virtual school under HEPL SPORTS.",
+    "limits": "Registration is required.",
+    "source": "https://www.hepl.be/fr/avantages-octroyes-aux-etudiants-hepl",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
     ]
    }
   ]
@@ -7502,6 +7745,31 @@
   ]
  },
  {
+  "file": "schools/BG/todor-kableshkov-higher-school-of-transport.toml",
+  "name": "Todor Kableshkov Higher School of Transport",
+  "country": "BG",
+  "website": "http://www.vtu.bg/",
+  "offers": [
+   {
+    "name": "Career services (Кариерният център)",
+    "category": "career",
+    "summary": "Get help connecting with employers and recruitment agencies.",
+    "who": "Students at Todor Kableshkov University of Transport in Sofia",
+    "how": "Fill in the career center’s online registration form.",
+    "source": "https://career.vtu.bg/%d1%83%d1%81%d0%bb%d1%83%d0%b3%d0%b8-%d0%b7%d0%b0-%d1%81%d1%82%d1%83%d0%b4%d0%b5%d0%bd%d1%82%d0%b8/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "job-hunting"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/BG/university-of-ruse-angel-kanchev.toml",
   "name": "University of Ruse Angel Kanchev",
   "country": "BG",
@@ -7592,6 +7860,48 @@
     "who": "Every Applied Science University (Bahrain) student",
     "how": "Contact the Student Counselling Office through Student Affairs.",
     "source": "https://www.asu.edu.bh/student-affairs/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/BH/bahrain-polytechnic.toml",
+  "name": "Bahrain Polytechnic",
+  "country": "BH",
+  "website": "http://www.polytechnic.bh/",
+  "offers": [
+   {
+    "name": "Tutoring",
+    "category": "learning",
+    "summary": "Free peer study support in individual or group sessions with trained leaders.",
+    "who": "Bahrain Polytechnic students",
+    "how": "Book a PASS session through the learning support page.",
+    "source": "https://www.polytechnic.bh/library-learning-centre/support-and-training/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "missing",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "help-with-classes"
+    ]
+   },
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Free confidential help with personal issues, stress and other concerns.",
+    "who": "Bahrain Polytechnic students",
+    "how": "Drop in or make an appointment with the student counsellor.",
+    "source": "https://www.polytechnic.bh/current-students/student-support/mentoring-and-counseling/",
     "checked": "2026-12-31",
     "found_by": "script",
     "link": {
@@ -7787,6 +8097,31 @@
     "who": "Registered Bermuda College students",
     "how": "Log into Moodle first, then open the Tutor.com link.",
     "source": "https://www.college.bm/index.php/student-resources/centre-for-learning-and-academic-success",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "help-with-classes"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/BR/brazilian-national-telecommunications-institute.toml",
+  "name": "Brazilian National Telecommunications Institute",
+  "country": "BR",
+  "website": "http://www.inatel.br",
+  "offers": [
+   {
+    "name": "Extension courses (cursos de extensão)",
+    "category": "learning",
+    "summary": "Take extension courses at no cost through the Young Talents program.",
+    "who": "Inatel Young Talents participants with a student performance coefficient above 90.",
+    "limits": "Student performance coefficient above 90.",
+    "source": "https://inatel.br/estudante/",
     "checked": "2026-12-31",
     "found_by": "script",
     "link": {
@@ -8049,6 +8384,90 @@
     },
     "groups": [
      "job-hunting"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/BR/federal-institute-of-mato-grosso.toml",
+  "name": "Federal Institute of Mato Grosso",
+  "country": "BR",
+  "website": "http://www.ifmt.edu.br",
+  "offers": [
+   {
+    "name": "Menstrual pads (absorventes higiênicos)",
+    "category": "health",
+    "summary": "IFMT provides menstrual pads through its campus menstrual dignity project.",
+    "who": "IFMT students who menstruate and have low income or face extreme social vulnerability.",
+    "source": "https://ifmt.edu.br/diretorias-sistemicas/assistencia-estudantil-inclusao-e-diversidades/politicas/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/BR/fundacao-herminio-ometto-fho.toml",
+  "name": "Fundação Hermínio Ometto (FHO)",
+  "country": "BR",
+  "website": "https://www.fho.edu.br/",
+  "offers": [
+   {
+    "name": "Counselling (assistência psicológica)",
+    "category": "health",
+    "summary": "The NAP provides psychological support to help students adjust to college life.",
+    "who": "FHO students",
+    "how": "Contact the NAP directly or get a referral from a program coordinator, instructor, mentor, or Acolhimento em Saúde nurse.",
+    "source": "https://www.fho.edu.br/nap",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "Study support (educacional)",
+    "category": "learning",
+    "summary": "The NAP helps students build study habits and offers workshops for incoming students.",
+    "who": "FHO students",
+    "how": "Contact the NAP directly or get a referral from a program coordinator, instructor, mentor, or Acolhimento em Saúde nurse.",
+    "limits": "Study-habit workshops are for incoming students.",
+    "source": "https://www.fho.edu.br/nap",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "help-with-classes"
+    ]
+   },
+   {
+    "name": "Social support (social)",
+    "category": "other",
+    "summary": "The NAP provides social support to help students adjust to college life.",
+    "who": "FHO students",
+    "how": "Contact the NAP directly or get a referral from a program coordinator, instructor, mentor, or Acolhimento em Saúde nurse.",
+    "source": "https://www.fho.edu.br/nap",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
     ]
    }
   ]
@@ -14132,6 +14551,31 @@
   ]
  },
  {
+  "file": "schools/CH/cesar-ritz-colleges.toml",
+  "name": "César Ritz Colleges",
+  "country": "CH",
+  "website": "https://www.cesarritzcolleges.edu/",
+  "offers": [
+   {
+    "name": "Organized excursions",
+    "category": "culture",
+    "summary": "Join free trips to Swiss cities and destinations.",
+    "who": "César Ritz Colleges students.",
+    "limits": "Trips are offered each term.",
+    "source": "https://www.cesarritzcolleges.edu/en/living-in-switzerland/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "fun-culture"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/CH/ehl-hospitality-business-school.toml",
   "name": "EHL Hospitality Business School",
   "country": "CH",
@@ -14248,6 +14692,158 @@
     "how": "Contact the Campusberatung at FHNW Campus Brugg-Windisch",
     "limits": "Brugg-Windisch campus only",
     "source": "https://www.fhnw.ch/de/studium/unterstuetzung-rechtliches/beratung",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/CH/geneva-graduate-institute.toml",
+  "name": "Geneva Graduate Institute",
+  "country": "CH",
+  "website": "https://www.graduateinstitute.ch/",
+  "offers": [
+   {
+    "name": "Legal help (Permanence juridique des étudiants)",
+    "category": "other",
+    "summary": "Get legal assistance from Permanence juridique des étudiants.",
+    "who": "Geneva Graduate Institute students seeking legal advice",
+    "source": "https://www.graduateinstitute.ch/student-life/wellbeing-support/wellbeing-resources-and-initiatives",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "legal-tax-money"
+    ]
+   },
+   {
+    "name": "Legal help (CUAE)",
+    "category": "other",
+    "summary": "The University of Geneva student association offers confidential, independent legal assistance.",
+    "who": "Geneva Graduate Institute students seeking legal advice",
+    "source": "https://www.graduateinstitute.ch/student-life/wellbeing-support/wellbeing-resources-and-initiatives",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "legal-tax-money"
+    ]
+   },
+   {
+    "name": "Psychologist consultations",
+    "category": "health",
+    "summary": "Meet with an in-house psychologist for initial support and referral to further care when needed.",
+    "who": "Geneva Graduate Institute students",
+    "how": "Use the appointment link on the psychological support page.",
+    "limits": "Up to five 45-minute sessions per semester. No-shows cost CHF 20; cancel 24 hours ahead. Unavailable July, August and winter break.",
+    "source": "https://www.graduateinstitute.ch/student-life/wellbeing-support/psychological-support",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Meet with a Student Wellbeing team counsellor about academic or personal concerns.",
+    "who": "Geneva Graduate Institute students",
+    "how": "Email wellbeing-support@graduateinstitute.ch or call +41 22 908 43 84 or +41 22 908 57 45.",
+    "limits": "Unlimited sessions. Confidentiality applies except when someone’s safety is at risk.",
+    "source": "https://www.graduateinstitute.ch/student-life/student-wellbeing-team",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/CH/haute-ecole-de-musique-de-geneve.toml",
+  "name": "Haute école de musique de Genève",
+  "country": "CH",
+  "website": "https://www.hesge.ch/",
+  "offers": [
+   {
+    "name": "Show tickets (billets offerts)",
+    "category": "culture",
+    "summary": "Get free tickets to selected shows, exhibitions and concerts.",
+    "who": "HES-SO Genève students.",
+    "how": "Check the cultural activities service's weekly newsletter.",
+    "source": "https://www.hesge.ch/vie-etudiante/vie-culturelle-sportive-associative",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "fun-culture"
+    ]
+   },
+   {
+    "name": "Team sports (sports collectifs)",
+    "category": "other",
+    "summary": "Join free team sports offered by the University of Geneva.",
+    "who": "HES-SO Genève students.",
+    "how": "Register through the University of Geneva sports activities listing.",
+    "limits": "Registration required.",
+    "source": "https://www.hesge.ch/vie-etudiante/vie-culturelle-sportive-associative",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
+   },
+   {
+    "name": "Food pantry (distributions de denrées alimentaires)",
+    "category": "food",
+    "summary": "La FARCE distributes free groceries.",
+    "who": "HES-SO Genève and University of Geneva students.",
+    "how": "Register online in advance.",
+    "source": "https://www.hesge.ch/vie-etudiante/vie-culturelle-sportive-associative",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "food"
+    ]
+   },
+   {
+    "name": "Hearing tests (tests auditifs)",
+    "category": "health",
+    "summary": "Get a free hearing test through the Oui à l’Ouïe! initiative.",
+    "who": "HEM students.",
+    "source": "https://hem.hesge.ch/la-hem/vie-etudiante/sante-bien-etre",
     "checked": "2026-12-31",
     "found_by": "script",
     "link": {
@@ -15448,6 +16044,49 @@
   ]
  },
  {
+  "file": "schools/CN/guilin-college.toml",
+  "name": "Guilin College",
+  "country": "CN",
+  "website": "https://www.glc.edu.cn/",
+  "offers": [
+   {
+    "name": "Teacher education AI (师范教育AI知识库)",
+    "category": "ai",
+    "summary": "Use an AI knowledge base with lesson designs, curriculum guidance, teaching practice, and interview examples.",
+    "who": "All Guilin University students and faculty",
+    "how": "Open it through the library homepage, document navigator, library AI assistant, or WeChat account.",
+    "source": "https://www.glc.edu.cn/tsg/info/1086/14041.htm",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "ai-tools"
+    ]
+   },
+   {
+    "name": "Engineering AI (工程数字技术AI知识库)",
+    "category": "ai",
+    "summary": "Use an AI knowledge base with engineering case studies, industry standards, and technical plans.",
+    "who": "All Guilin University students and faculty",
+    "how": "Open it through the library homepage, document navigator, library AI assistant, or WeChat account.",
+    "source": "https://www.glc.edu.cn/tsg/info/1086/14041.htm",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "engineering-architecture",
+     "ai-tools"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/CN/hebei-north-university.toml",
   "name": "Hebei North University",
   "country": "CN",
@@ -15634,6 +16273,32 @@
     },
     "groups": [
      "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/CN/leshan-vocational-technical-college.toml",
+  "name": "Leshan Vocational & Technical College",
+  "country": "CN",
+  "website": "https://www.lszyxy.edu.cn/",
+  "offers": [
+   {
+    "name": "Baidu Wenku",
+    "category": "library",
+    "summary": "Download documents from Baidu Wenku for free through Baidu Education Cloud.",
+    "who": "Leshan Vocational & Technical College students",
+    "how": "On the campus network, link your Baidu account to the school. Then sign in off campus to download.",
+    "limits": "Link the account on campus first.",
+    "source": "https://tsg.lszyxy.edu.cn/info/1111/2981.htm",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "books-library"
     ]
    }
   ]
@@ -15953,6 +16618,32 @@
   ]
  },
  {
+  "file": "schools/CN/shengda-economics-trade-and-management-college-of-zhengzhou.toml",
+  "name": "Shengda Economics, Trade and Management College of Zhengzhou",
+  "country": "CN",
+  "website": "http://www.shengda.edu.cn/",
+  "offers": [
+   {
+    "name": "New Oriental Online (新东方在线多媒体学习库)",
+    "category": "learning",
+    "summary": "Use New Oriental's online multimedia learning platform off campus.",
+    "who": "Shengda students and teachers",
+    "how": "Open the off-campus New Oriental link on the library page. No login is required.",
+    "limits": "Off-campus access is available during school holidays.",
+    "source": "https://lib.shengda.edu.cn/info/1122/4031.htm",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "help-with-classes"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/CN/wenzhou-university.toml",
   "name": "Wenzhou University",
   "country": "CN",
@@ -15973,6 +16664,50 @@
     },
     "groups": [
      "other"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/CN/wuxi-vocational-college-of-science-and-technology.toml",
+  "name": "Wuxi Vocational College of Science and Technology",
+  "country": "CN",
+  "website": "http://www.wxstc.cn/",
+  "offers": [
+   {
+    "name": "Windows",
+    "category": "software",
+    "summary": "Download licensed Microsoft Windows under the college’s campus agreement.",
+    "who": "Enrolled Wuxi Vocational College of Science and Technology students",
+    "how": "Download Windows through the college’s software page and activate on the campus network.",
+    "limits": "Activation requires the campus network. Do not share the license or software outside the college.",
+    "source": "http://www.wxstc.cn/zlxm/rjzbhzl.htm",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
+   },
+   {
+    "name": "Microsoft Office",
+    "category": "software",
+    "summary": "Download licensed Microsoft Office under the college’s campus agreement.",
+    "who": "Enrolled Wuxi Vocational College of Science and Technology students",
+    "how": "Download Office through the college’s software page. Activate on the campus network if required.",
+    "limits": "Office for Mac needs no activation. Do not share the license or software outside the college.",
+    "source": "http://www.wxstc.cn/zlxm/rjzbhzl.htm",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
     ]
    }
   ]
@@ -16239,6 +16974,32 @@
     },
     "groups": [
      "help-with-classes"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/CO/tecnologico-de-antioquia.toml",
+  "name": "Tecnológico de Antioquia",
+  "country": "CO",
+  "website": "http://www.tdea.edu.co",
+  "offers": [
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Confidential in-person and virtual sessions with professional psychologists for students and other TdeA community members.",
+    "who": "All members of the TdeA community.",
+    "how": "Request an appointment; sessions are in person or virtual.",
+    "limits": "Appointment within a maximum of 5 business days.",
+    "source": "https://tdea.edu.co/micrositios/bienestar-universitario/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "missing",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -16928,6 +17689,31 @@
     },
     "groups": [
      "other"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/CZ/janacek-academy-of-music-and-performing-arts.toml",
+  "name": "Janáček Academy of Music and Performing Arts",
+  "country": "CZ",
+  "website": "https://www.jamu.cz",
+  "offers": [
+   {
+    "name": "Czech lessons (kurzy češtiny)",
+    "category": "learning",
+    "summary": "Beginner Czech classes offered by JAMU and the South Moravian Centre for Foreigners.",
+    "who": "Incoming Erasmus students",
+    "limits": "Beginner level.",
+    "source": "https://www.jamu.cz/international/erasmus/studenti/prijizdejici_studenti/co-je-potreba/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "help-with-classes"
     ]
    }
   ]
@@ -18048,6 +18834,31 @@
     },
     "groups": [
      "other"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/DE/film-academy-baden-wurttemberg.toml",
+  "name": "Film Academy Baden-Württemberg",
+  "country": "DE",
+  "website": "http://www.filmakademie.de/",
+  "offers": [
+   {
+    "name": "Printing (Drucker)",
+    "category": "printing",
+    "summary": "Use the free printer in Mathildenstraße computer room M 2.21. Paper is provided.",
+    "who": "Filmakademie students.",
+    "how": "Use the printer in M 2.21. Pick up paper from reception in M 0.15 if needed.",
+    "source": "https://www.filmakademie.de/de/studium/waehrend-des-studiums/filmakademie-abc",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "printing"
     ]
    }
   ]
@@ -20077,6 +20888,32 @@
   ]
  },
  {
+  "file": "schools/DE/munich-school-of-philosophy.toml",
+  "name": "Munich School of Philosophy",
+  "country": "DE",
+  "website": "http://www.hfph.de/",
+  "offers": [
+   {
+    "name": "Citavi",
+    "category": "software",
+    "summary": "Get a campus license for reference management software.",
+    "who": "HFPH students and teaching staff",
+    "how": "Sign in at www.citavi.com/hfph with Shibboleth. Request the campus license under Lizenzen if needed.",
+    "limits": "Campus license ends in 2027.",
+    "source": "https://hfph.de/studierende/infohub/it-fuer-studierende/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/DE/nordakademie.toml",
   "name": "Nordakademie",
   "country": "DE",
@@ -20272,6 +21109,66 @@
     "how": "Book by email at pbs-wgt@seezeit.com or call during the Monday phone hour.",
     "limits": "Phone hour Mondays 14:30-15:30.",
     "source": "https://www.rwu.de/beratungsnavigator",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/DE/staatliche-studienakademie-dresden.toml",
+  "name": "Staatliche Studienakademie Dresden",
+  "country": "DE",
+  "website": "https://www.dhsn.de/dresden",
+  "offers": [
+   {
+    "name": "Counselling (Psychosoziale Beratung)",
+    "category": "health",
+    "summary": "Studentenwerk Dresden provides confidential support for stress, anxiety, and personal or study-related problems.",
+    "who": "DHSN students served by Studentenwerk Dresden",
+    "how": "Use the psychosocial counselling link on the DHSN page.",
+    "limits": "Anonymity is available on request.",
+    "source": "https://www.dhsn.de/dresden/fuer-studierende/beratungsangebote-des-studentenwerks-dresden",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "Legal help (Rechtsberatung)",
+    "category": "other",
+    "summary": "Studentenwerk Dresden offers an initial legal consultation about study and student life.",
+    "who": "DHSN students served by Studentenwerk Dresden",
+    "how": "Use the legal advice link on the DHSN page.",
+    "limits": "Covers an initial consultation on matters related to study or student life.",
+    "source": "https://www.dhsn.de/dresden/fuer-studierende/beratungsangebote-des-studentenwerks-dresden",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "legal-tax-money"
+    ]
+   },
+   {
+    "name": "Mental health support (Mentale Gesundheit und Prävention)",
+    "category": "health",
+    "summary": "Mind2gether provides mental health and prevention support for students in dual study programs.",
+    "who": "DHSN students at every campus",
+    "source": "https://www.dhsn.de/dresden/fuer-studierende/zugaenge",
     "checked": "2026-12-31",
     "found_by": "script",
     "link": {
@@ -20709,6 +21606,32 @@
     },
     "groups": [
      "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/DE/theologische-hochschule-elstal.toml",
+  "name": "Theologische Hochschule Elstal",
+  "country": "DE",
+  "website": "https://www.th-elstal.de/",
+  "offers": [
+   {
+    "name": "Citavi",
+    "category": "software",
+    "summary": "A free Pro licence for reference management during the campus agreement.",
+    "who": "Elstal users with an institutional email address",
+    "how": "Install Citavi Free and request a licence key with your institutional email.",
+    "limits": "Use on two computers or one USB stick; licence lasts for the campus agreement.",
+    "source": "https://www.th-elstal.de/im-studium/studium/unterrichtsmaterialien/literaturverwaltung-citavi",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
     ]
    }
   ]
@@ -21368,6 +22291,47 @@
   ]
  },
  {
+  "file": "schools/DE/university-of-lubeck.toml",
+  "name": "University of Lübeck",
+  "country": "DE",
+  "website": "https://www.uni-luebeck.de/",
+  "offers": [
+   {
+    "name": "Counselling (Psychologische Beratung)",
+    "category": "health",
+    "summary": "Studentenwerk Schleswig-Holstein provides confidential counselling for academic and personal concerns.",
+    "who": "Students in Lübeck",
+    "source": "https://www2.uni-luebeck.de/studium/beratung/psychosoziale-beratung/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "Theatre tickets (Theatercard)",
+    "category": "culture",
+    "summary": "The Theatercard provides free admission to the Lübeck municipal theatre.",
+    "who": "University of Lübeck students",
+    "how": "Use the Theatercard.",
+    "source": "https://www2.uni-luebeck.de/studium/campusleben/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "fun-culture"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/DE/weissensee-kunsthochschule-berlin.toml",
   "name": "Weißensee Kunsthochschule Berlin",
   "country": "DE",
@@ -21456,6 +22420,142 @@
     },
     "groups": [
      "job-hunting"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/DK/business-academy-aarhus.toml",
+  "name": "Business Academy Aarhus",
+  "country": "DK",
+  "website": "http://www.baaa.dk/",
+  "offers": [
+   {
+    "name": "Danish lessons",
+    "category": "learning",
+    "summary": "Take Danish language lessons on campus at no cost.",
+    "who": "Incoming exchange students at Business Academy Aarhus",
+    "source": "https://www.baaa.dk/incoming-exchange/being-an-exchange-student/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "help-with-classes"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/DK/business-academy-copenhagen.toml",
+  "name": "Business Academy Copenhagen",
+  "country": "DK",
+  "website": "https://www.ek.dk",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "The academy provides an Office 365 licence under its agreement with Microsoft.",
+    "who": "EK software development students",
+    "limits": "Free while enrolled.",
+    "source": "https://www.ek.dk/videregaaende-uddannelser/softwareudvikling",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/DK/design-school-kolding.toml",
+  "name": "Design School Kolding",
+  "country": "DK",
+  "website": "https://www.designskolenkolding.dk/",
+  "offers": [
+   {
+    "name": "Counselling (Studenterrådgivningen)",
+    "category": "health",
+    "summary": "Speak confidentially with a psychologist in person or online.",
+    "who": "Design School Kolding students",
+    "how": "Book via Studenterrådgivningen’s website. The on-campus adviser is in room 1.55 on Tuesdays.",
+    "source": "https://www.designskolenkolding.dk/skolen/studieliv",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/DK/erhvervsakademi-midtvest.toml",
+  "name": "Erhvervsakademi MidtVest",
+  "country": "DK",
+  "website": "http://www.eamv.dk/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Use Microsoft Office programs such as Word, Excel, and PowerPoint.",
+    "who": "Erhvervsakademi MidtVest students",
+    "how": "Sign in with your EAMV username and password. Set up MFA for access outside the EAMV network.",
+    "limits": "Access lasts throughout your studies.",
+    "source": "https://www.eamv.dk/for-studerende-1",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "College T-shirt (t-shirt)",
+    "category": "other",
+    "summary": "Pick up a T-shirt with the EAMV logo.",
+    "who": "Erhvervsakademi MidtVest students",
+    "how": "Collect it from reception.",
+    "limits": "Available while stock lasts in each size.",
+    "source": "https://www.eamv.dk/for-studerende-1",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
+   },
+   {
+    "name": "College sweatshirt (sweatshirt)",
+    "category": "other",
+    "summary": "Pick up a sweatshirt with the EAMV logo.",
+    "who": "Erhvervsakademi MidtVest students",
+    "how": "Collect it from reception.",
+    "limits": "Available while stock lasts in each size.",
+    "source": "https://www.eamv.dk/for-studerende-1",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
     ]
    }
   ]
@@ -22056,6 +23156,32 @@
   ]
  },
  {
+  "file": "schools/EG/zewail-city-of-science-technology-and-innovation.toml",
+  "name": "Zewail City of Science, Technology and Innovation",
+  "country": "EG",
+  "website": "https://www.zewailcity.edu.eg/",
+  "offers": [
+   {
+    "name": "IThenticate",
+    "category": "software",
+    "summary": "Free originality checking for work submitted by its author.",
+    "who": "Zewail City students",
+    "how": "Email the paper to Mramadn@zewailcity.edu.eg.",
+    "limits": "Papers are not checked by self-service: send them to the library admin. Only the sole or first author may submit their work.",
+    "source": "https://www.zewailcity.edu.eg/academics/library",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/ES/ceu-san-pablo-university.toml",
   "name": "CEU San Pablo University",
   "country": "ES",
@@ -22071,6 +23197,31 @@
     "found_by": "script",
     "link": {
      "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/ES/cinema-and-audiovisual-school-of-catalonia.toml",
+  "name": "Cinema and Audiovisual School of Catalonia",
+  "country": "ES",
+  "website": "https://escac.com/ca",
+  "offers": [
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Free psychological support by phone.",
+    "who": "ESCAC students",
+    "how": "Use the request link in the psychological support section.",
+    "source": "https://escac.com/en/community/student-services-and-support/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "missing",
      "day": "2026-12-31"
     },
     "groups": [
@@ -23321,6 +24472,48 @@
   ]
  },
  {
+  "file": "schools/FR/cifacom.toml",
+  "name": "Cifacom",
+  "country": "FR",
+  "website": "https://www.cifacom.com/",
+  "offers": [
+   {
+    "name": "Equipment loans (matériel)",
+    "category": "hardware",
+    "summary": "Borrow cameras, lighting and other equipment from the CIFACOM equipment store at no cost.",
+    "who": "CIFACOM students.",
+    "how": "Borrow from the CIFACOM equipment store.",
+    "limits": "For personal projects outside coursework.",
+    "source": "https://www.cifacom.com/etudiants-cifacom-avantages",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "laptops-equipment"
+    ]
+   },
+   {
+    "name": "Mentoring (accompagnement gratuit d’un mentor)",
+    "category": "career",
+    "summary": "Get a free mentor through Article 1 for study support, skills development and career preparation.",
+    "who": "CIFACOM students.",
+    "source": "https://www.cifacom.com/etudiants-cifacom-avantages",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "job-hunting"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/FR/conservatoire-national-des-arts-et-metiers.toml",
   "name": "Conservatoire National des Arts et Métiers",
   "country": "FR",
@@ -23433,6 +24626,30 @@
   ]
  },
  {
+  "file": "schools/FR/ecole-des-hautes-etudes-internationales-et-politiques.toml",
+  "name": "École des hautes études internationales et politiques",
+  "country": "FR",
+  "website": "http://www.heip.fr/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Access Word, Excel, PowerPoint and Teams at no extra cost.",
+    "who": "All HEIP students",
+    "source": "https://www.heip.fr/lecole/les-bons-plans-et-avantages-etudiants-a-heip/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/FR/ecole-des-ingenieurs-de-la-ville-de-paris.toml",
   "name": "Ecole des Ingénieurs de la Ville de Paris",
   "country": "FR",
@@ -23521,6 +24738,86 @@
     "who": "Students of ENSAE Paris",
     "how": "Through the Agora student association (agora@ensae.fr)",
     "source": "https://www.ensae.fr/en/vie-ecole/associations-etudiantes",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "help-with-classes"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/FR/ecole-nationale-superieure-d-architecture-de-la-reunion.toml",
+  "name": "École nationale supérieure d'architecture de La Réunion",
+  "country": "FR",
+  "website": "https://www.lareunion-archi.fr",
+  "offers": [
+   {
+    "name": "Cafeyn",
+    "category": "news",
+    "summary": "Free digital access to newspapers and magazines via the school library.",
+    "who": "Enrolled students who register with the library",
+    "how": "Register with the library using student ID or proof of enrolment.",
+    "limits": "Library registration is valid for 12 months.",
+    "source": "https://www.lareunion-archi.fr/lecole/ressources-documentaires/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "writing-languages-humanities"
+    ]
+   },
+   {
+    "name": "Médiathèque Numérique",
+    "category": "culture",
+    "summary": "Free access to the Médiathèque Numérique streaming service via the school library.",
+    "who": "Enrolled students who register with the library",
+    "how": "Register with the library using student ID or proof of enrolment.",
+    "limits": "Library registration is valid for 12 months.",
+    "source": "https://www.lareunion-archi.fr/lecole/ressources-documentaires/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "fun-culture"
+    ]
+   },
+   {
+    "name": "MusicMe",
+    "category": "culture",
+    "summary": "Free access to MusicMe via the school library.",
+    "who": "Enrolled students who register with the library",
+    "how": "Register with the library using student ID or proof of enrolment.",
+    "limits": "Library registration is valid for 12 months.",
+    "source": "https://www.lareunion-archi.fr/lecole/ressources-documentaires/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "fun-culture"
+    ]
+   },
+   {
+    "name": "ToutApprendre",
+    "category": "learning",
+    "summary": "Free access to the ToutApprendre learning platform via the school library.",
+    "who": "Enrolled students who register with the library",
+    "how": "Register with the library using student ID or proof of enrolment.",
+    "limits": "Library registration is valid for 12 months.",
+    "source": "https://www.lareunion-archi.fr/lecole/ressources-documentaires/",
     "checked": "2026-12-31",
     "found_by": "script",
     "link": {
@@ -23731,6 +25028,31 @@
   ]
  },
  {
+  "file": "schools/FR/ecole-nationale-superieure-louis-lumiere.toml",
+  "name": "École nationale supérieure Louis-Lumière",
+  "country": "FR",
+  "website": "https://www.ens-louis-lumiere.fr",
+  "offers": [
+   {
+    "name": "Preventive health care (Médecine préventive)",
+    "category": "health",
+    "summary": "Students can attend a confidential preventive health appointment through Université Paris Cité’s student health service.",
+    "who": "All ENS Louis-Lumière students",
+    "how": "Make an appointment with the student health service through AppFine.",
+    "source": "https://www.ens-louis-lumiere.fr/lecole/prevention-sante-a-lens-louis-lumiere/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/FR/ecole-nationale-veterinaire-de-toulouse.toml",
   "name": "Ecole Nationale Vétérinaire de Toulouse",
   "country": "FR",
@@ -23849,6 +25171,95 @@
   ]
  },
  {
+  "file": "schools/FR/esmod.toml",
+  "name": "Esmod",
+  "country": "FR",
+  "website": "https://www.esmod.com",
+  "offers": [
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "The Listening Room offers confidential individual sessions with mental health professionals.",
+    "who": "ESMOD students on the Paris and Pantin campuses.",
+    "source": "https://www.esmod.com/en/schools/student-life/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "missing",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "Group sophrology workshops",
+    "category": "health",
+    "summary": "The Listening Room offers group relaxation and stress management workshops in French or English.",
+    "who": "ESMOD students on the Paris and Pantin campuses.",
+    "source": "https://www.esmod.com/en/schools/student-life/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "Adobe Creative Cloud",
+    "category": "software",
+    "summary": "Get a free Adobe Creative Cloud licence through ESMOD.",
+    "who": "All ESMOD students.",
+    "source": "https://www.esmod.com/en/schools/student-life/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "design-media"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Get free access to Microsoft Office through ESMOD.",
+    "who": "All ESMOD students.",
+    "source": "https://www.esmod.com/en/schools/student-life/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "OneDrive",
+    "category": "storage",
+    "summary": "Get 1 TB of OneDrive storage for documents and backups.",
+    "who": "ESMOD students.",
+    "limits": "1 TB.",
+    "source": "https://www.esmod.com/en/schools/student-life/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/FR/essec-business-school.toml",
   "name": "ESSEC Business School",
   "country": "FR",
@@ -23939,6 +25350,67 @@
     },
     "groups": [
      "books-library"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/FR/institut-d-etudes-politiques-de-saint-germain-en-laye.toml",
+  "name": "Institut d'études politiques de Saint-Germain-en-Laye",
+  "country": "FR",
+  "website": "http://www.sciencespo-saintgermainenlaye.fr/",
+  "offers": [
+   {
+    "name": "Health care (service de santé étudiante)",
+    "category": "health",
+    "summary": "Book a free confidential appointment with the campus doctor for preventive care and advice.",
+    "who": "Sciences Po Saint-Germain-en-Laye students.",
+    "how": "Book at rdv-sante.cyu.fr or email sante@cyu.fr.",
+    "limits": "Two Thursday afternoons a month at the campus infirmary.",
+    "source": "https://www.sciencespo-saintgermainenlaye.fr/vie-etudiante/prevention-et-accompagnement/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "Osteopathy (consultations d’ostéopathie)",
+    "category": "health",
+    "summary": "Get free osteopathy appointments on campus.",
+    "who": "Sciences Po Saint-Germain-en-Laye students.",
+    "how": "Book at rdv-sante.cyu.fr or email sante@cyu.fr.",
+    "source": "https://www.sciencespo-saintgermainenlaye.fr/vie-etudiante/prevention-et-accompagnement/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "Counselling (consultations psychologiques)",
+    "category": "health",
+    "summary": "Get free confidential weekly counselling through Apsytude, with remote sessions also available.",
+    "who": "Sciences Po Saint-Germain-en-Laye students.",
+    "how": "Book at rdv-sante.cyu.fr or sante@cyu.fr. For remote sessions during an internship or time abroad, email rdv.apsytude@gmail.com.",
+    "limits": "Remote sessions are for students on internships or international mobility.",
+    "source": "https://www.sciencespo-saintgermainenlaye.fr/vie-etudiante/prevention-et-accompagnement/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -24038,6 +25510,32 @@
   ]
  },
  {
+  "file": "schools/FR/librarians-documentalists-school.toml",
+  "name": "Librarians-Documentalists School",
+  "country": "FR",
+  "website": "http://www.ebd.fr/",
+  "offers": [
+   {
+    "name": "English coaching (TREMPLIN English Coaching)",
+    "category": "learning",
+    "summary": "Free one-to-one English coaching with professionals by phone or video.",
+    "who": "Students with disabilities",
+    "how": "Register for TREMPLIN English Coaching.",
+    "limits": "Sessions last 30 to 60 minutes.",
+    "source": "https://www.ebd.fr/ecole-handi-accueillante/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "help-with-classes"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/FR/nantes-universite.toml",
   "name": "Nantes Université",
   "country": "FR",
@@ -24058,6 +25556,30 @@
     },
     "groups": [
      "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/FR/nimes-school-of-fine-arts.toml",
+  "name": "Nîmes School of Fine Arts",
+  "country": "FR",
+  "website": "https://esba-nimes.fr",
+  "offers": [
+   {
+    "name": "Partner library access (Bibliothèque)",
+    "category": "library",
+    "summary": "Register for free at the University of Nîmes library through a reciprocal agreement.",
+    "who": "École supérieure des beaux-arts de Nîmes students",
+    "source": "https://esba-nimes.fr/bibliotheque/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "books-library"
     ]
    }
   ]
@@ -24134,6 +25656,66 @@
     },
     "groups": [
      "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/FR/toulouse-school-of-economics.toml",
+  "name": "Toulouse School of Economics",
+  "country": "FR",
+  "website": "https://www.tse-fr.eu/",
+  "offers": [
+   {
+    "name": "Health care (Médecine générale)",
+    "category": "health",
+    "summary": "Get confidential medical consultations, nursing care, and advice at the Student Health Service.",
+    "who": "Toulouse School of Economics students",
+    "how": "Visit the fourth floor of the Rempart building at Université Toulouse Capitole.",
+    "limits": "Monday to Friday, 8:30 a.m. to 5 p.m.",
+    "source": "https://www.tse-fr.eu/fr/sante-bien-etre",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "Counselling (soutien psychologique)",
+    "category": "health",
+    "summary": "Get confidential mental health support through the Student Health Service.",
+    "who": "Toulouse School of Economics students",
+    "how": "Contact the Student Health Service in the Rempart building at Université Toulouse Capitole.",
+    "source": "https://www.tse-fr.eu/fr/sante-bien-etre",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "Social support (accompagnement social)",
+    "category": "other",
+    "summary": "Get confidential social support through the Student Health Service.",
+    "who": "Toulouse School of Economics students",
+    "how": "Contact the Student Health Service in the Rempart building at Université Toulouse Capitole.",
+    "source": "https://www.tse-fr.eu/fr/sante-bien-etre",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
     ]
    }
   ]
@@ -25589,6 +27171,32 @@
     "found_by": "script",
     "link": {
      "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/FR/villa-arson.toml",
+  "name": "Villa Arson",
+  "country": "FR",
+  "website": "https://villa-arson.fr",
+  "offers": [
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Meet a visiting psychologist for an individual, confidential session at Villa Arson.",
+    "who": "Villa Arson students",
+    "how": "Drop in when the psychologist’s door is open or email permanences@bapunice.org.",
+    "limits": "Weekly availability. No documents required.",
+    "source": "https://villa-arson.fr/en/school-of-art/organisation-of-studies/student-life/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "missing",
      "day": "2026-12-31"
     },
     "groups": [
@@ -28461,6 +30069,31 @@
   ]
  },
  {
+  "file": "schools/GB/london-film-academy.toml",
+  "name": "London Film Academy",
+  "country": "GB",
+  "website": "http://www.londonfilmacademy.com/",
+  "offers": [
+   {
+    "name": "Togetherall",
+    "category": "health",
+    "summary": "Free confidential online peer support with students worldwide.",
+    "who": "London Film Academy students",
+    "how": "Sign up on Togetherall using your LFA email address.",
+    "source": "https://londonfilmacademy.com/studentsupport",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/GB/london-metropolitan-university.toml",
   "name": "London Metropolitan University",
   "country": "GB",
@@ -30845,6 +32478,32 @@
     "who": "Southport College students.",
     "how": "Use the Fitness Suite in the Sports Hall.",
     "source": "https://www.southport.ac.uk/student-life/facilities",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/GB/sparsholt-college.toml",
+  "name": "Sparsholt College",
+  "country": "GB",
+  "website": "http://www.sparsholt.ac.uk/",
+  "offers": [
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Use the college counselling service for personal or wellbeing support.",
+    "who": "Enrolled Sparsholt College students",
+    "how": "Open the counselling SharePoint page after enrolling.",
+    "limits": "Up to six sessions.",
+    "source": "https://www.sparsholt.ac.uk/information-support-resources/",
     "checked": "2026-12-31",
     "found_by": "script",
     "link": {
@@ -36220,6 +37879,31 @@
   ]
  },
  {
+  "file": "schools/GR/metropolitan-college.toml",
+  "name": "Metropolitan College",
+  "country": "GR",
+  "website": "https://www.mitropolitiko.edu.gr/",
+  "offers": [
+   {
+    "name": "Campus gym",
+    "category": "other",
+    "summary": "Use the Maroussi Sports Centre's gym, indoor pool, and group exercise classes.",
+    "who": "Metropolitan College students",
+    "limits": "October through June during the teaching period. Spaces are limited.",
+    "source": "https://www.mitropolitiko.edu.gr/en/international-students/student-life/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/GR/national-technical-university-of-athens.toml",
   "name": "National Technical University of Athens",
   "country": "GR",
@@ -37455,6 +39139,30 @@
   ]
  },
  {
+  "file": "schools/ID/national-institute-of-technology.toml",
+  "name": "National Institute of Technology",
+  "country": "ID",
+  "website": "https://www.itenas.ac.id",
+  "offers": [
+   {
+    "name": "Health care (Pemeriksaan Medis)",
+    "category": "health",
+    "summary": "Get free clinic services such as medical consultations, minor procedures and colour vision testing.",
+    "who": "Itenas students.",
+    "source": "https://www.itenas.ac.id/fasilitas",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/ID/sampoerna-university.toml",
   "name": "Sampoerna University",
   "country": "ID",
@@ -37493,6 +39201,55 @@
     },
     "groups": [
      "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/ID/stmik-lpkia-bandung.toml",
+  "name": "STMIK LPKIA Bandung",
+  "country": "ID",
+  "website": "https://lpkia.ac.id",
+  "offers": [
+   {
+    "name": "Career services (Career Development Center)",
+    "category": "career",
+    "summary": "The career development center provides its activities free of charge.",
+    "who": "LPKIA students and alumni",
+    "how": "Contact the Career Development Center.",
+    "source": "https://lpkia.ac.id/page/tentang-cdc-lpkia",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "job-hunting"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/ID/surabaya-shipbuilding-state-polytechnic.toml",
+  "name": "Surabaya Shipbuilding State Polytechnic",
+  "country": "ID",
+  "website": "http://ships.ppns.ac.id",
+  "offers": [
+   {
+    "name": "TOEIC",
+    "category": "learning",
+    "summary": "The language centre offers a free TOEIC test to eligible diploma students.",
+    "who": "D3 students in semester 4 and D4 students in semester 6",
+    "source": "https://ppns.ac.id/upt-bahasa/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "help-with-classes"
     ]
    }
   ]
@@ -42335,6 +44092,114 @@
   ]
  },
  {
+  "file": "schools/IT/academy-of-fine-arts-florence.toml",
+  "name": "Academy of Fine Arts, Florence",
+  "country": "IT",
+  "website": "http://www.accademia.firenze.it",
+  "offers": [
+   {
+    "name": "C-Pen Exam Reader",
+    "category": "hardware",
+    "summary": "Use an OCR pen that reads printed text aloud during exams and tests.",
+    "who": "Accademia di Belle Arti di Firenze students with specific learning disorders",
+    "limits": "Temporary access.",
+    "source": "https://www.accademia.firenze.it/it/studenti-2/studenti-dsa",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "laptops-equipment"
+    ]
+   },
+   {
+    "name": "EPico!",
+    "category": "software",
+    "summary": "Use assistive software to help summarize and remember study material.",
+    "who": "Accademia di Belle Arti di Firenze students with specific learning disorders",
+    "limits": "Temporary license.",
+    "source": "https://www.accademia.firenze.it/it/studenti-2/studenti-dsa",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/IT/accademia-di-belle-arti-di-venezia.toml",
+  "name": "Accademia di Belle Arti di Venezia",
+  "country": "IT",
+  "website": "http://www.accademiavenezia.it",
+  "offers": [
+   {
+    "name": "Student Health Service",
+    "category": "health",
+    "summary": "Free primary medical care at the former G.B. Giustinian Hospital in Venice.",
+    "who": "Italian and international students living away from home",
+    "how": "Book through the link on the service page.",
+    "limits": "Mon 5–8 pm, Wed 6–8 pm, Fri 8–10 am. Bring ID.",
+    "source": "https://www.accademiavenezia.it/relazioni-internazionali/erasmus-studenti-incoming-281.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/IT/accademia-italiana.toml",
+  "name": "Accademia italiana",
+  "country": "IT",
+  "website": "http://www.accademiaitaliana.com/italian-school.php",
+  "offers": [
+   {
+    "name": "Housing search help",
+    "category": "other",
+    "summary": "Students get free help finding rooms, studios or student residences in Florence and Rome.",
+    "who": "Accademia Italiana students",
+    "source": "http://www.accademiaitaliana.com/en/services/housing",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
+   },
+   {
+    "name": "Residence permit help",
+    "category": "other",
+    "summary": "The academy helps students gather documents and complete forms for a residence permit or renewal.",
+    "who": "Accademia Italiana students",
+    "source": "http://www.accademiaitaliana.com/en/services",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/IT/american-university-of-rome.toml",
   "name": "American University of Rome",
   "country": "IT",
@@ -42394,6 +44259,163 @@
   ]
  },
  {
+  "file": "schools/IT/civica-scuola-di-cinema-luchino-visconti.toml",
+  "name": "Civica Scuola di Cinema «Luchino Visconti»",
+  "country": "IT",
+  "website": "http://www.fondazionemilano.eu/cinema",
+  "offers": [
+   {
+    "name": "Housing search help (Servizi di ricerca alloggi)",
+    "category": "other",
+    "summary": "Get free information to help find housing in Milan.",
+    "who": "Fondazione Milano students looking for housing in Milan",
+    "source": "https://cinema.fondazionemilano.eu/convenzioni/alloggi",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/IT/collegio-carlo-alberto.toml",
+  "name": "Collegio Carlo Alberto",
+  "country": "IT",
+  "website": "http://www.carloalberto.org/",
+  "offers": [
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Get free psychological support through Collegio Einaudi's listening and guidance service.",
+    "who": "Students hosted at Collegio Einaudi.",
+    "how": "Use the Collegio Einaudi listening and guidance services page linked by the college.",
+    "source": "https://www.carloalberto.org/education/student-services/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "Student guidance",
+    "category": "learning",
+    "summary": "Get free guidance and learning support through Collegio Einaudi.",
+    "who": "Students hosted at Collegio Einaudi.",
+    "how": "Use the Collegio Einaudi listening and guidance services page linked by the college.",
+    "source": "https://www.carloalberto.org/education/student-services/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "help-with-classes"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/IT/domus-academy.toml",
+  "name": "Domus Academy",
+  "country": "IT",
+  "website": "http://www.domusacademy.com/",
+  "offers": [
+   {
+    "name": "Counselling (counseling)",
+    "category": "health",
+    "summary": "Domus Academy offers confidential counselling for concerns such as academic stress and homesickness.",
+    "who": "Domus Academy students",
+    "source": "https://www.domusacademy.com/it/domande-frequenti/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/IT/free-academy-of-fine-arts-laba.toml",
+  "name": "Free Academy of Fine Arts (LABA)",
+  "country": "IT",
+  "website": "https://laba.edu/",
+  "offers": [
+   {
+    "name": "MLOL",
+    "category": "news",
+    "summary": "Read major Italian and international newspapers online through Media Library Online.",
+    "who": "LABA students",
+    "source": "https://laba.edu/en/library",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "writing-languages-humanities"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/IT/ghislieri-college.toml",
+  "name": "Ghislieri College",
+  "country": "IT",
+  "website": "http://www.ghislieri.it",
+  "offers": [
+   {
+    "name": "Photocopying (fotocopiatrice)",
+    "category": "printing",
+    "summary": "Use the free photocopier in the college computer room.",
+    "who": "Collegio Ghislieri students.",
+    "how": "Use the photocopier in the computer room.",
+    "source": "https://www.ghislieri.it/la-vita-in-ghislieri/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "printing"
+    ]
+   },
+   {
+    "name": "Counselling (colloqui con uno psicologo)",
+    "category": "health",
+    "summary": "Get free remote sessions with a psychologist through QuraKare.",
+    "who": "Collegio Ghislieri students.",
+    "how": "Use the QuraKare.com telemedicine platform.",
+    "limits": "12 sessions.",
+    "source": "https://www.ghislieri.it/la-vita-in-ghislieri/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/IT/humanitas-university.toml",
   "name": "Humanitas University",
   "country": "IT",
@@ -42433,6 +44455,72 @@
     },
     "groups": [
      "getting-around"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/IT/istituto-europeo-di-design.toml",
+  "name": "Istituto Europeo di Design",
+  "country": "IT",
+  "website": "https://www.ied.it",
+  "offers": [
+   {
+    "name": "Counselling (Sportello Ascolto)",
+    "category": "health",
+    "summary": "Meet with a psychologist to discuss issues that come up during your studies.",
+    "who": "All IED students",
+    "how": "Book an appointment.",
+    "source": "https://www.ied.it/studenti",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/IT/istituto-superiore-di-scienze-religiose-metropolitano-don-tonino-bello.toml",
+  "name": "Istituto Superiore di Scienze Religiose Metropolitano \"Don Tonino Bello\"",
+  "country": "IT",
+  "website": "https://www.issrm-dontoninobello.org",
+  "offers": [
+   {
+    "name": "LeccEcclesiae",
+    "category": "culture",
+    "summary": "Get a free LeccEcclesiae ticket that includes Lecce's Diocesan Museum of Sacred Art.",
+    "who": "ISSR students in Lecce.",
+    "source": "https://www.issrm-dontoninobello.org/agevolazioni-e-convenzioni/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "fun-culture"
+    ]
+   },
+   {
+    "name": "Museum admission (Museo Diocesano Otranto)",
+    "category": "culture",
+    "summary": "Visit Otranto's Diocesan Museum at no cost.",
+    "who": "ISSR students in Lecce.",
+    "source": "https://www.issrm-dontoninobello.org/agevolazioni-e-convenzioni/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "writing-languages-humanities",
+     "fun-culture"
     ]
    }
   ]
@@ -42550,6 +44638,47 @@
   ]
  },
  {
+  "file": "schools/IT/libera-accademia-di-belle-arti.toml",
+  "name": "Libera Accademia di Belle Arti",
+  "country": "IT",
+  "website": "https://laba.biz/",
+  "offers": [
+   {
+    "name": "Housing search help (accomodation)",
+    "category": "other",
+    "summary": "LABA Firenze helps students from outside Florence find rooms, apartments or residences.",
+    "who": "LABA Firenze students coming from outside Florence",
+    "limits": "The help is free. Accommodation has its own costs.",
+    "source": "https://laba.biz/servizi/accomodation/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
+   },
+   {
+    "name": "Programme tutor (Tutor d’indirizzo)",
+    "category": "learning",
+    "summary": "A programme tutor helps students understand core subjects and organise their study.",
+    "who": "LABA students",
+    "source": "https://laba.biz/servizi/supporto-didattico/tutor/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "missing",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "help-with-classes"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/IT/link-campus-university.toml",
   "name": "Link Campus University",
   "country": "IT",
@@ -42630,6 +44759,48 @@
     },
     "groups": [
      "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/IT/polimoda.toml",
+  "name": "Polimoda",
+  "country": "IT",
+  "website": "https://www.polimoda.com",
+  "offers": [
+   {
+    "name": "Italian courses (Corsi di italiano)",
+    "category": "learning",
+    "summary": "Take free Italian language courses through Polimoda's language school partner.",
+    "who": "Polimoda students.",
+    "how": "Register with the Martin Language School free-courses form linked on Polimoda’s student discounts page.",
+    "source": "https://www.polimoda.com/it/student-life/discounts/cultura-e-musei/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "help-with-classes"
+    ]
+   },
+   {
+    "name": "Housing search assistance",
+    "category": "other",
+    "summary": "Get free help finding a room or apartment in Florence through Polimoda's housing service.",
+    "who": "Polimoda students looking for accommodation in Florence.",
+    "how": "Use the housing service linked on the student housing page.",
+    "source": "https://www.polimoda.com/student-life/housing/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
     ]
    }
   ]
@@ -42805,6 +44976,49 @@
     "found_by": "script",
     "link": {
      "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/IT/siena-conservatory.toml",
+  "name": "Siena Conservatory",
+  "country": "IT",
+  "website": "https://conservatoriosiena.it/",
+  "offers": [
+   {
+    "name": "Meals",
+    "category": "food",
+    "summary": "Free access to DSU Toscana dining services for scholarship winners and eligible non-winners.",
+    "who": "DSU Toscana scholarship winners and eligible students who did not win.",
+    "how": "Apply for the DSU Toscana scholarship benefit.",
+    "source": "https://conservatoriosiena.it/studiare-con-noi/borse-di-studio/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "missing",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "food"
+    ]
+   },
+   {
+    "name": "Student housing",
+    "category": "other",
+    "summary": "Housing is provided at no cost to off-site scholarship winners who requested it.",
+    "who": "Off-site DSU Toscana scholarship winners who requested housing.",
+    "how": "Request housing through the DSU Toscana scholarship benefit.",
+    "limits": "Subject to DSU Toscana availability; eligible non-winners pay €250 per month.",
+    "source": "https://conservatoriosiena.it/studiare-con-noi/borse-di-studio/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "missing",
      "day": "2026-12-31"
     },
     "groups": [
@@ -43489,6 +45703,32 @@
   ]
  },
  {
+  "file": "schools/JP/aichi-medical-college-for-physical-and-occupational-therapy.toml",
+  "name": "Aichi Medical College for Physical and Occupational Therapy",
+  "country": "JP",
+  "website": "http://www.yuai.ac.jp",
+  "offers": [
+   {
+    "name": "Medical Online",
+    "category": "library",
+    "summary": "Access medical articles and download available full text at no cost from campus computers.",
+    "who": "College users; outside users and alumni are excluded",
+    "how": "Use a campus computer; ask at the library counter for details.",
+    "limits": "On campus only; bulk downloads can result in access being suspended.",
+    "source": "https://www.yuai.ac.jp/library/retrieval.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "missing",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "books-library"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/JP/aichi-toho-university.toml",
   "name": "Aichi Toho University",
   "country": "JP",
@@ -43535,6 +45775,30 @@
     },
     "groups": [
      "help-with-classes"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/akamon-college-of-sendai.toml",
+  "name": "Akamon College of Sendai",
+  "country": "JP",
+  "website": "https://sendai-akamon.ac.jp",
+  "offers": [
+   {
+    "name": "Campus shuttle bus (無料スクールバス)",
+    "category": "transport",
+    "summary": "A free shuttle runs between the school and Aobayama Station on the Tozai subway line.",
+    "who": "Sendai Akamon students",
+    "source": "https://sendai-akamon.ac.jp/school/campus/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "getting-around"
     ]
    }
   ]
@@ -44264,6 +46528,30 @@
   ]
  },
  {
+  "file": "schools/JP/fukushima-junior-college.toml",
+  "name": "Fukushima Junior College",
+  "country": "JP",
+  "website": "http://www.fukushima-college.ac.jp/",
+  "offers": [
+   {
+    "name": "Civil service exam prep (公務員試験対策講座)",
+    "category": "career",
+    "summary": "Take free faculty-led preparation courses for civil service exams.",
+    "who": "Regional Management students at Fukushima College.",
+    "source": "https://www.fukushima-college.ac.jp/career_support/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "job-hunting"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/JP/fukuyama-heisei-university.toml",
   "name": "Fukuyama Heisei University",
   "country": "JP",
@@ -44353,6 +46641,32 @@
     },
     "groups": [
      "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/gifu-college-of-nursing.toml",
+  "name": "Gifu College of Nursing",
+  "country": "JP",
+  "website": "http://www.gifu-cn.ac.jp/",
+  "offers": [
+   {
+    "name": "Interlibrary loans (現物貸借)",
+    "category": "library",
+    "summary": "Request books from Gifu Prefectural Library without paying shipping costs.",
+    "who": "Gifu College of Nursing students",
+    "how": "Ask at the college library counter.",
+    "limits": "Free for books held by Gifu Prefectural Library. Other loans normally incur return shipping charges.",
+    "source": "http://www.gifu-cn.ac.jp/library/insider/services/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "books-library"
     ]
    }
   ]
@@ -44721,6 +47035,48 @@
   ]
  },
  {
+  "file": "schools/JP/institute-of-advanced-media-arts-and-sciences.toml",
+  "name": "Institute of Advanced Media Arts and Sciences",
+  "country": "JP",
+  "website": "https://www.iamas.ac.jp/",
+  "offers": [
+   {
+    "name": "Laptops for students (ノートPC)",
+    "category": "hardware",
+    "summary": "The institute lends students laptops at no cost.",
+    "who": "IAMAS students",
+    "limits": "Two-year loan.",
+    "source": "https://www.iamas.ac.jp/facility/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "laptops-equipment"
+    ]
+   },
+   {
+    "name": "Adobe Creative Cloud",
+    "category": "software",
+    "summary": "The institute lends students Adobe Creative Cloud software at no cost.",
+    "who": "IAMAS students",
+    "limits": "Two-year loan.",
+    "source": "https://www.iamas.ac.jp/facility/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "design-media"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/JP/institute-of-science-tokyo.toml",
   "name": "Institute of Science Tokyo",
   "country": "JP",
@@ -44966,6 +47322,58 @@
   ]
  },
  {
+  "file": "schools/JP/japan-institute-of-the-moving-image.toml",
+  "name": "Japan Institute of the Moving Image",
+  "country": "JP",
+  "website": "https://www.eiga.ac.jp/en",
+  "offers": [
+   {
+    "name": "Language tutoring",
+    "category": "learning",
+    "summary": "Free tutoring at the Language Support Desk.",
+    "who": "International students.",
+    "how": "Contact or visit the Language Support Desk.",
+    "source": "https://www.eiga.ac.jp/en",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "writing-languages-humanities",
+     "help-with-classes"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/japan-lutheran-college.toml",
+  "name": "Japan Lutheran College",
+  "country": "JP",
+  "website": "http://www.luther.ac.jp/",
+  "offers": [
+   {
+    "name": "Medical article copies (文献複写)",
+    "category": "printing",
+    "summary": "Get printed full-text copies of medical articles at no cost.",
+    "who": "Luther Gakuin University students.",
+    "how": "Submit a document-copy request to the library.",
+    "limits": "Up to five copies per person per year.",
+    "source": "https://www.luther.ac.jp/library/document/databases.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "printing"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/JP/japanese-red-cross-college-of-nursing.toml",
   "name": "Japanese Red Cross College of Nursing",
   "country": "JP",
@@ -45013,6 +47421,32 @@
     },
     "groups": [
      "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/jin-ai-women-s-college.toml",
+  "name": "Jin-ai Women's College",
+  "country": "JP",
+  "website": "http://www.jin-ai.ac.jp/",
+  "offers": [
+   {
+    "name": "Campus shuttle bus (無料シャトルバス)",
+    "category": "transport",
+    "summary": "The college runs a free winter shuttle between campus and Morita Station.",
+    "who": "Jin-ai Women's College students",
+    "how": "Board at the roundabout outside the college entrance.",
+    "limits": "Winter only.",
+    "source": "http://www.jin-ai.ac.jp/library/campusmap.php",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "getting-around"
     ]
    }
   ]
@@ -45147,6 +47581,31 @@
   ]
  },
  {
+  "file": "schools/JP/kansai-women-s-college.toml",
+  "name": "Kansai Women's College",
+  "country": "JP",
+  "website": "http://www.kwc.ac.jp",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Install Word, Excel, PowerPoint and other Microsoft 365 apps on a personal computer.",
+    "who": "Enrolled Kansai University of Welfare Sciences students",
+    "limits": "Available while enrolled and while the university’s license is active.",
+    "source": "http://www.kwc.ac.jp/campuslife/ict.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/JP/keisen-university.toml",
   "name": "Keisen University",
   "country": "JP",
@@ -45236,6 +47695,31 @@
     },
     "groups": [
      "job-hunting"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/kitakyushu-national-college-of-technology.toml",
+  "name": "Kitakyushu National College of Technology",
+  "country": "JP",
+  "website": "http://www.kct.ac.jp/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Use Microsoft 365 through the college’s licensing agreement.",
+    "who": "All National Institute of Technology, Kitakyushu College students",
+    "limits": "Available while enrolled.",
+    "source": "https://www.kct.ac.jp/facilities/it-center",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
     ]
    }
   ]
@@ -45511,6 +47995,30 @@
     },
     "groups": [
      "getting-around"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/kure-national-college-of-technology.toml",
+  "name": "Kure National College of Technology",
+  "country": "JP",
+  "website": "http://www.kure-nct.ac.jp/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Use the Microsoft 365 office suite on computers or smartphones under the KOSEN agreement.",
+    "who": "All Kure KOSEN students",
+    "source": "https://www.kure-nct.ac.jp/campuslife/elearning/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
     ]
    }
   ]
@@ -45874,6 +48382,54 @@
     },
     "groups": [
      "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/kyoto-college-of-economics.toml",
+  "name": "Kyoto College of Economics",
+  "country": "JP",
+  "website": "http://www.kyoto-econ.ac.jp/",
+  "offers": [
+   {
+    "name": "Exam preparation (ダブルスクール)",
+    "category": "learning",
+    "summary": "The college offers on-campus qualification exam preparation and special lectures during spring and summer breaks.",
+    "who": "Kyoto College of Economics students",
+    "source": "https://www.kyoto-econ.ac.jp/about/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "help-with-classes"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/kyoto-college-of-graduate-studies-for-informatics.toml",
+  "name": "Kyoto College of Graduate Studies for Informatics",
+  "country": "JP",
+  "website": "http://en.kcg.edu/",
+  "offers": [
+   {
+    "name": "Campus shuttle bus (校舎間シャトルバス)",
+    "category": "transport",
+    "summary": "Ride a shuttle between the Hyakumanben campus and the Kyoto Station satellite.",
+    "who": "Kyoto College of Graduate Studies for Informatics students",
+    "source": "https://www.kcg.edu/school-info/support",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "getting-around"
     ]
    }
   ]
@@ -46300,6 +48856,32 @@
     "found_by": "script",
     "link": {
      "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/meirin-college.toml",
+  "name": "Meirin College",
+  "country": "JP",
+  "website": "http://www.meirin-c.ac.jp/",
+  "offers": [
+   {
+    "name": "Counselling (学生相談室)",
+    "category": "health",
+    "summary": "The student counselling office offers confidential support with university or personal concerns.",
+    "who": "Meirin College students",
+    "how": "Contact the student counselling office at the Student Support Center.",
+    "limits": "Specialist counsellors are available periodically.",
+    "source": "https://meirin-c.ac.jp/campuslife/gakuseishiencenter/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
      "day": "2026-12-31"
     },
     "groups": [
@@ -46825,6 +49407,82 @@
   ]
  },
  {
+  "file": "schools/JP/national-institute-of-technology-kagoshima-college.toml",
+  "name": "National Institute of Technology, Kagoshima College",
+  "country": "JP",
+  "website": "http://www.kagoshima-ct.ac.jp/",
+  "offers": [
+   {
+    "name": "Counselling (学外相談室)",
+    "category": "health",
+    "summary": "An off-campus telephone service offers mental health counselling when campus counselling is unavailable.",
+    "who": "Kagoshima College students and parents. Staff can also use the service.",
+    "how": "Call the toll-free number 0120-792-151.",
+    "limits": "Phone line open 15:00–24:00 every day, for times when campus counselling is unavailable.",
+    "source": "https://www.kagoshima-ct.ac.jp/student/counseling-room/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/national-institute-of-technology-kisarazu-college.toml",
+  "name": "National Institute of Technology, Kisarazu College",
+  "country": "JP",
+  "website": "http://www.kisarazu.ac.jp/",
+  "offers": [
+   {
+    "name": "Counselling (KOSEN学生相談室)",
+    "category": "health",
+    "summary": "Students and their families can use a private provider for free phone support and counselling.",
+    "who": "Kisarazu College students and their families",
+    "how": "Open the KOSEN Student Counselling Room link and sign in with the credentials on the issued user card.",
+    "source": "https://www.kisarazu.ac.jp/schoollife/soudan/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/national-institute-of-technology-kosen-gunma-college.toml",
+  "name": "National Institute of Technology(KOSEN), Gunma College",
+  "country": "JP",
+  "website": "http://www.gunma-ct.ac.jp/",
+  "offers": [
+   {
+    "name": "Counselling (KOSEN健康相談室)",
+    "category": "health",
+    "summary": "Get phone consultations and mental health counselling through the KOSEN Health Consultation Office.",
+    "who": "Gunma KOSEN students and their families",
+    "how": "Follow the KOSEN Health Consultation Office link on the college’s counselling page.",
+    "source": "https://www.gunma-ct.ac.jp/facility_info/counseling_room/counter/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/JP/national-university-corporation-tsukuba-university-of-technology.toml",
   "name": "National University Corporation Tsukuba University of Technology",
   "country": "JP",
@@ -46844,6 +49502,57 @@
     },
     "groups": [
      "help-with-classes"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/niigata-college-of-nursing.toml",
+  "name": "Niigata College of Nursing",
+  "country": "JP",
+  "website": "http://www.niigata-cn.ac.jp/index.htm",
+  "offers": [
+   {
+    "name": "Interlibrary delivery (図書館間の相互貸借)",
+    "category": "library",
+    "summary": "Request books from partner libraries with no delivery charge.",
+    "who": "Niigata College of Nursing students",
+    "limits": "For materials unavailable at the home library through the Joetsu library partnership.",
+    "source": "https://lib.niigata-cn.ac.jp/page-14534/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "books-library"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/niigata-institute-of-technology.toml",
+  "name": "Niigata Institute of Technology",
+  "country": "JP",
+  "website": "http://www.niit.ac.jp/",
+  "offers": [
+   {
+    "name": "Bus rides",
+    "category": "transport",
+    "summary": "Registered riders can use designated bus services between Kashiwazaki Station South Exit and the university for free.",
+    "who": "Students using the listed bus routes between Kashiwazaki Station South Exit and the university.",
+    "how": "Register to use the service.",
+    "limits": "Two morning and two evening runs are free.",
+    "source": "https://www.niit.ac.jp/examinees/campuslife/apartment/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "missing",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "getting-around"
     ]
    }
   ]
@@ -47366,6 +50075,31 @@
   ]
  },
  {
+  "file": "schools/JP/professional-college-of-arts-and-tourism.toml",
+  "name": "Professional College of Arts and Tourism",
+  "country": "JP",
+  "website": "https://www.at-hyogo.jp",
+  "offers": [
+   {
+    "name": "Health care (保健室)",
+    "category": "health",
+    "summary": "A campus nurse offers first aid and a place to rest and can refer students for medical care.",
+    "who": "Professional College of Arts and Tourism students",
+    "how": "Visit the campus health room during its opening hours.",
+    "source": "https://www.at-hyogo.jp/campus-life/counseling/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/JP/professional-university-of-information-and-management-for-innovation.toml",
   "name": "Professional University of Information and Management for Innovation",
   "country": "JP",
@@ -47749,6 +50483,57 @@
   ]
  },
  {
+  "file": "schools/JP/seiwa-gakuen-college.toml",
+  "name": "Seiwa Gakuen College",
+  "country": "JP",
+  "website": "http://www.seiwa.ac.jp/",
+  "offers": [
+   {
+    "name": "Certification prep courses (特別講座)",
+    "category": "career",
+    "summary": "Take free prep courses in areas such as IT, bookkeeping, financial planning and civil service exams.",
+    "who": "Career Development students at Seiwa Gakuen College.",
+    "source": "http://www.seiwa.ac.jp/career/free",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "job-hunting"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/sendai-shirayuri-women-s-college.toml",
+  "name": "Sendai Shirayuri Women's College",
+  "country": "JP",
+  "website": "http://sendai-shirayuri.ac.jp/",
+  "offers": [
+   {
+    "name": "Museum admission (キャンパスメンバーズ)",
+    "category": "culture",
+    "summary": "Visit permanent exhibitions at the Miyagi Museum of Art, Sendai City Museum, and Tohoku History Museum.",
+    "who": "Sendai Shirayuri Women’s College students",
+    "how": "Show your student ID at the museum entrance.",
+    "limits": "Free for permanent exhibitions only.",
+    "source": "https://sendai-shirayuri.ac.jp/sslibrary",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "writing-languages-humanities",
+     "fun-culture"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/JP/senri-kinran-university.toml",
   "name": "Senri Kinran University",
   "country": "JP",
@@ -47769,6 +50554,52 @@
     },
     "groups": [
      "help-with-classes"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/setouchi-vocational-college-of-tourism.toml",
+  "name": "Setouchi Vocational College of Tourism",
+  "country": "JP",
+  "website": "https://web.seto.ac.jp",
+  "offers": [
+   {
+    "name": "Cultural admissions (キャンパスメンバーズ制度)",
+    "category": "culture",
+    "summary": "The college’s campus membership scheme provides free admission to selected parks and cultural venues.",
+    "who": "Setouchi Professional Junior College of Tourism students",
+    "how": "Show a student ID or other identification at participating venues.",
+    "limits": "Some venues or exhibitions charge discounted admission.",
+    "source": "https://web.seto.ac.jp/campuslife/campusmembers/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "fun-culture"
+    ]
+   },
+   {
+    "name": "Takamatsu Art Museum (高松市美術館)",
+    "category": "culture",
+    "summary": "Visit the Takamatsu Art Museum’s collection exhibitions for free through the campus membership scheme.",
+    "who": "Setouchi Professional Junior College of Tourism students",
+    "how": "Show a student ID or other identification at the museum.",
+    "limits": "Collection exhibitions only. Special exhibitions charge a group rate.",
+    "source": "https://web.seto.ac.jp/campuslife/campusmembers/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "design-media",
+     "writing-languages-humanities",
+     "fun-culture"
     ]
    }
   ]
@@ -47812,6 +50643,31 @@
     },
     "groups": [
      "books-library"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/shiraume-gakuen-college.toml",
+  "name": "Shiraume Gakuen College",
+  "country": "JP",
+  "website": "http://daigaku.shiraume.ac.jp/index.html",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Install current versions of the Microsoft Office apps on a personal device.",
+    "who": "Shiraume Gakuen University and Junior College students with a school email address",
+    "how": "Follow the IT center’s instructions to install and activate from the Microsoft 365 portal.",
+    "source": "https://ipc.shiraume.ac.jp/Office365/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
     ]
    }
   ]
@@ -47912,6 +50768,31 @@
   ]
  },
  {
+  "file": "schools/JP/shohoku-college.toml",
+  "name": "Shohoku College",
+  "country": "JP",
+  "website": "http://www.shohoku.ac.jp/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Install Microsoft Office for free on a personal computer and use it off campus.",
+    "who": "Shohoku College students",
+    "limits": "While enrolled.",
+    "source": "https://www.shohoku.ac.jp/high-school/campus/it.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/JP/shokei-gakuin-university.toml",
   "name": "Shokei Gakuin University",
   "country": "JP",
@@ -47959,6 +50840,32 @@
     },
     "groups": [
      "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/showa-academia-musicae.toml",
+  "name": "Showa Academia Musicae",
+  "country": "JP",
+  "website": "https://www.tosei-showa-music.ac.jp/",
+  "offers": [
+   {
+    "name": "Music practice rooms (練習室)",
+    "category": "culture",
+    "summary": "Students can use designated instrument practice rooms and available lesson rooms free of charge.",
+    "who": "Enrolled students. Popular music rooms are restricted to designated departments or courses.",
+    "how": "Book designated South rooms online. Check in at the instrument room or North office with student ID where required.",
+    "limits": "One hour per booking, or 30 minutes in North rooms. Extend if vacant. Lesson rooms are available outside lesson times.",
+    "source": "https://www.tosei-showa-music.ac.jp/student/facility/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "fun-culture"
     ]
    }
   ]
@@ -48368,6 +51275,49 @@
   ]
  },
  {
+  "file": "schools/JP/the-japanese-red-cross-kyushu-international-college-of-nursing.toml",
+  "name": "The Japanese Red Cross Kyushu International College of Nursing",
+  "country": "JP",
+  "website": "http://www.jrckicn.ac.jp/",
+  "offers": [
+   {
+    "name": "Counselling (スクール・カウンセラー)",
+    "category": "health",
+    "summary": "A qualified external counsellor offers confidential consultations in the student counselling room.",
+    "who": "Japanese Red Cross Kyushu International College of Nursing students",
+    "how": "Check the student portal for dates and book by email. The student counselling room is on level 3 of the Gate Building.",
+    "source": "https://www.jrckicn.ac.jp/students/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "Municipal library loans (宗像市民図書館の図書を借りる)",
+    "category": "library",
+    "summary": "Borrow books from Munakata Municipal Library for free through the college library.",
+    "who": "Japanese Red Cross Kyushu International College of Nursing students",
+    "how": "Request books in My Library and enter 宗像市民図書館 in the notes.",
+    "limits": "Normally limited to books held by the municipal library for at least three months.",
+    "source": "https://www.jrckicn.ac.jp/library/library0201/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "books-library"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/JP/the-university-of-nagano.toml",
   "name": "The University of Nagano",
   "country": "JP",
@@ -48496,6 +51446,32 @@
     },
     "groups": [
      "job-hunting"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/tohoku-seikatsu-bunka-college.toml",
+  "name": "Tohoku Seikatsu Bunka College",
+  "country": "JP",
+  "website": "http://www.mishima.ac.jp/univ/",
+  "offers": [
+   {
+    "name": "English conversation (イングリッシュトーク)",
+    "category": "learning",
+    "summary": "Practice beginner English conversation through games and activities.",
+    "who": "Tohoku Seikatsu Bunka University and Junior College students",
+    "limits": "Beginner level. Fridays 16:30–17:20 until about January; about 40 places, shared with local people.",
+    "source": "https://www.mishima.ac.jp/tsb/englishtalk/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "writing-languages-humanities",
+     "help-with-classes"
     ]
    }
   ]
@@ -48724,6 +51700,31 @@
     },
     "groups": [
      "laptops-equipment"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/toyama-national-college-of-technology.toml",
+  "name": "Toyama National College of Technology",
+  "country": "JP",
+  "website": "http://www.nc-toyama.ac.jp/c5/",
+  "offers": [
+   {
+    "name": "Counselling (KOSEN健康相談室)",
+    "category": "health",
+    "summary": "The KOSEN health consultation service offers telephone advice and counselling.",
+    "who": "Toyama College students and their families",
+    "how": "Follow the KOSEN consultation service link from the student support page.",
+    "source": "https://www.nc-toyama.ac.jp/campuslife/support/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -49022,6 +52023,48 @@
   ]
  },
  {
+  "file": "schools/JP/yamanashi-eiwa-college.toml",
+  "name": "Yamanashi Eiwa College",
+  "country": "JP",
+  "website": "http://www.yamanashi-eiwa.ac.jp",
+  "offers": [
+   {
+    "name": "Counselling (学生相談室)",
+    "category": "health",
+    "summary": "Get free consultations through the student counselling office.",
+    "who": "Yamanashi Eiwa College students",
+    "how": "Email gakusei-soudan@yamanashi-eiwa.ac.jp or call 055-222-5640 to make an appointment.",
+    "limits": "Monday to Friday, 9 a.m. to 5 p.m.",
+    "source": "https://www.yamanashi-eiwa.ac.jp/guide/campus/counsel/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "Laptops for students (無償貸与)",
+    "category": "hardware",
+    "summary": "Borrow a MacBook for coursework, presentations, and other study tasks.",
+    "who": "All Yamanashi Eiwa College students",
+    "source": "https://www.yamanashi-eiwa.ac.jp/u_graduate/support/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "laptops-equipment"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/JP/yamanashi-gakuin-university.toml",
   "name": "Yamanashi Gakuin University",
   "country": "JP",
@@ -49069,6 +52112,31 @@
     },
     "groups": [
      "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/yamano-college-of-aesthetics.toml",
+  "name": "Yamano College of Aesthetics",
+  "country": "JP",
+  "website": "http://www.yamano.ac.jp/",
+  "offers": [
+   {
+    "name": "Campus shuttle bus (スクールバス)",
+    "category": "transport",
+    "summary": "A shuttle runs in line with class times.",
+    "who": "Yamano College students",
+    "limits": "Service runs around class times.",
+    "source": "https://www.yamano.ac.jp:443/faq.html",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "getting-around"
     ]
    }
   ]
@@ -49513,6 +52581,32 @@
   ]
  },
  {
+  "file": "schools/KR/daejeon-health-institute-of-technology.toml",
+  "name": "Daejeon Health Institute of Technology",
+  "country": "KR",
+  "website": "http://www.hit.ac.kr",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Install the latest Microsoft Office apps, including Word, Excel, PowerPoint, and OneNote.",
+    "who": "Daejeon Health University students and staff",
+    "how": "Sign in to the university information system and follow the Office 365 signup link.",
+    "limits": "Install Office on up to six personal PCs, laptops, or mobile devices.",
+    "source": "https://www.hit.ac.kr/square_security_office365",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/KR/dankook-university.toml",
   "name": "Dankook University",
   "country": "KR",
@@ -49884,6 +52978,50 @@
     },
     "groups": [
      "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/KR/kookje-college.toml",
+  "name": "Kookje College",
+  "country": "KR",
+  "website": "http://www.kookje.ac.kr",
+  "offers": [
+   {
+    "name": "Counselling (상담)",
+    "category": "health",
+    "summary": "Get free counselling from the university.",
+    "who": "Kookje University students",
+    "how": "Call 031-610-8720 to book.",
+    "limits": "Monday to Friday, 9 a.m. to 6 p.m.",
+    "source": "https://www.kookje.ac.kr/kor/index.php?pCode=advice",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "missing",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "Assessment (검사)",
+    "category": "health",
+    "summary": "Get a free assessment through the university’s counselling service.",
+    "who": "Kookje University students",
+    "how": "Call 031-610-8720 to book.",
+    "limits": "Monday to Friday, 9 a.m. to 6 p.m.",
+    "source": "https://www.kookje.ac.kr/kor/index.php?pCode=advice",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "missing",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -50312,6 +53450,67 @@
   ]
  },
  {
+  "file": "schools/KR/tongwon-college.toml",
+  "name": "Tongwon College",
+  "country": "KR",
+  "website": "http://www.tw.ac.kr",
+  "offers": [
+   {
+    "name": "Counselling (심리상담)",
+    "category": "health",
+    "summary": "Get confidential psychological counselling through individual and group sessions at the student counselling center.",
+    "who": "Tongwon University students",
+    "how": "Visit room 303 in the International Building or call 031-760-0117 to 0118.",
+    "source": "http://www.tw.ac.kr/contents/contents.do?ciIdx=506&menuId=1894",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "Learning counselling (학습상담)",
+    "category": "learning",
+    "summary": "Get support with learning from a specialist at the student counselling center.",
+    "who": "Tongwon University students",
+    "how": "Visit room 303 in the International Building or call 031-760-0117 to 0118.",
+    "source": "http://www.tw.ac.kr/contents/contents.do?ciIdx=506&menuId=1894",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "help-with-classes",
+     "health"
+    ]
+   },
+   {
+    "name": "Career counselling (진로상담)",
+    "category": "career",
+    "summary": "Discuss career concerns with a specialist at the student counselling center.",
+    "who": "Tongwon University students",
+    "how": "Visit room 303 in the International Building or call 031-760-0117 to 0118.",
+    "source": "http://www.tw.ac.kr/contents/contents.do?ciIdx=506&menuId=1894",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health",
+     "job-hunting"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/KR/ulsan-national-institute-of-science-and-technology.toml",
   "name": "Ulsan National Institute of Science and Technology",
   "country": "KR",
@@ -50444,6 +53643,46 @@
     },
     "groups": [
      "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/KZ/bolashaq-academy.toml",
+  "name": "Bolashaq Academy",
+  "country": "KZ",
+  "website": "https://bolashaq.edu.kz/",
+  "offers": [
+   {
+    "name": "Campus gym (фитнес-зал)",
+    "category": "other",
+    "summary": "Use the free fitness room offered through the Bolashaq student council.",
+    "who": "Bolashaq Academy student council participants",
+    "source": "https://bolashaq.edu.kz/struktura-chu-akademija-bolashak/studencheskij-sovet-respublika-bolashaq/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "Swimming pool (бассейн)",
+    "category": "other",
+    "summary": "Use the free swimming pool offered through the Bolashaq student council.",
+    "who": "Bolashaq Academy student council participants",
+    "source": "https://bolashaq.edu.kz/struktura-chu-akademija-bolashak/studencheskij-sovet-respublika-bolashaq/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
     ]
    }
   ]
@@ -53112,6 +56351,46 @@
   ]
  },
  {
+  "file": "schools/NO/norwegian-defence-command-and-staff-college.toml",
+  "name": "Norwegian Defence Command and Staff College",
+  "country": "NO",
+  "website": "https://www.forsvaret.no/om-forsvaret/organisasjon/FHS/avdelinger-forsvarets-hogskole",
+  "offers": [
+   {
+    "name": "Meals (kosthold)",
+    "category": "food",
+    "summary": "The Norwegian Defence University College covers meals for bachelor’s students.",
+    "who": "Norwegian Defence University College bachelor’s students",
+    "source": "https://www.forsvaret.no/om-forsvaret/organisasjon/FHS",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "food"
+    ]
+   },
+   {
+    "name": "Housing (losji)",
+    "category": "other",
+    "summary": "The Norwegian Defence University College covers lodging for bachelor’s students.",
+    "who": "Norwegian Defence University College bachelor’s students",
+    "source": "https://www.forsvaret.no/om-forsvaret/organisasjon/FHS",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/NO/norwegian-university-of-life-sciences.toml",
   "name": "Norwegian University of Life Sciences",
   "country": "NO",
@@ -54710,6 +57989,65 @@
   ]
  },
  {
+  "file": "schools/PH/central-philippines-state-university.toml",
+  "name": "Central Philippines State University",
+  "country": "PH",
+  "website": "http://www.cpsu.edu.ph",
+  "offers": [
+   {
+    "name": "Printing",
+    "category": "printing",
+    "summary": "The library and student affairs office provide printing for students who need it.",
+    "who": "CPSU students who lack access to printing",
+    "how": "Use the CPSU Library or the Office of Student Services and Affairs.",
+    "source": "https://cpsu.edu.ph/facilities",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "printing"
+    ]
+   },
+   {
+    "name": "Health consultation",
+    "category": "health",
+    "summary": "The university clinic provides health consultations.",
+    "who": "CPSU students",
+    "how": "Visit the university clinic.",
+    "source": "https://cpsu.edu.ph/facilities",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "Clinic medicines",
+    "category": "health",
+    "summary": "The university clinic provides free medicines.",
+    "who": "CPSU students",
+    "how": "Visit the university clinic.",
+    "source": "https://cpsu.edu.ph/facilities",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/PH/centro-escolar-university.toml",
   "name": "Centro Escolar University",
   "country": "PH",
@@ -55193,6 +58531,32 @@
     "how": "Contact the Campus Counseling Center (CCC).",
     "limits": "Not available to alumni or family members.",
     "source": "https://www.fccollege.edu.pk/campus-counseling-center/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/PK/government-post-graduate-college-sahiwal.toml",
+  "name": "Government Post Graduate College Sahiwal",
+  "country": "PK",
+  "website": "http://gpgcs.edu.pk/",
+  "offers": [
+   {
+    "name": "Dispensary medicines",
+    "category": "health",
+    "summary": "The college dispensary provides free medicines for minor medical problems.",
+    "who": "Government Post Graduate College Sahiwal students",
+    "how": "Visit the college dispensary.",
+    "limits": "Minor medical problems only. Complex cases are referred to the District Headquarters Hospital.",
+    "source": "https://sites.google.com/gpgcs.edu.pk/home/facilities",
     "checked": "2026-12-31",
     "found_by": "script",
     "link": {
@@ -55931,6 +59295,50 @@
   ]
  },
  {
+  "file": "schools/PL/the-college-of-strategic-planning-in-dabrowa-gornicza.toml",
+  "name": "The College of Strategic Planning in Dąbrowa Górnicza",
+  "country": "PL",
+  "website": "http://www.wsps.pl/",
+  "offers": [
+   {
+    "name": "Braille printing (drukarkę brajlowską)",
+    "category": "printing",
+    "summary": "Use the library's free Braille printer for documents, books and labels.",
+    "who": "WSPS students, with priority for people with disabilities.",
+    "how": "Ask the librarian at the main library. No reservation required.",
+    "limits": "Other readers must give priority to people with disabilities.",
+    "source": "https://wsps.pl/strefa-studenta/biblioteka/biblioteka-bez-barier/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "printing"
+    ]
+   },
+   {
+    "name": "Electronic magnifier (przenośną lupę elektroniczną)",
+    "category": "hardware",
+    "summary": "Use a portable electronic magnifier from the library in class at no cost.",
+    "who": "WSPS students, with priority for people with disabilities.",
+    "how": "Ask the librarian at the main library. No reservation required.",
+    "limits": "Other readers must give priority to people with disabilities.",
+    "source": "https://wsps.pl/strefa-studenta/biblioteka/biblioteka-bez-barier/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "laptops-equipment"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/PL/university-of-gdansk.toml",
   "name": "University of Gdańsk",
   "country": "PL",
@@ -56251,6 +59659,31 @@
     "who": "Students of Lisbon Polytechnic University",
     "how": "Contact the SAPE student support service.",
     "source": "https://www.upl.pt/apoio-ao-estudante/espaco-de-apoio-a-estudantes/apoio-psicologico-e-educativo?mid=406",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/PT/instituto-superior-de-engenharia-de-coimbra.toml",
+  "name": "Instituto Superior de Engenharia de Coimbra",
+  "country": "PT",
+  "website": "http://www.isec.pt/",
+  "offers": [
+   {
+    "name": "Counselling (consultas de psicologia)",
+    "category": "health",
+    "summary": "Book free psychology appointments online or in person.",
+    "who": "Enrolled ISEC students.",
+    "how": "Sign in to SASocial at sasocial.ipc.pt with your IPC credentials and book a psychology appointment.",
+    "source": "https://www.isec.pt/PT/instituto/servicos/gpsi/",
     "checked": "2026-12-31",
     "found_by": "script",
     "link": {
@@ -57013,6 +60446,30 @@
   ]
  },
  {
+  "file": "schools/RO/roman-catholic-theological-institute-of-iasi.toml",
+  "name": "Roman Catholic Theological Institute of Iași",
+  "country": "RO",
+  "website": "http://www.itrc.ro/",
+  "offers": [
+   {
+    "name": "Health care (asistență medicală)",
+    "category": "health",
+    "summary": "The seminary provides free medical care.",
+    "who": "Seminarians preparing for priesthood at the Diocesan Major Seminary in Iași.",
+    "source": "https://itrc.ro/seminarul/regulament/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/RO/romanian-american-university.toml",
   "name": "Romanian-American University",
   "country": "RO",
@@ -57643,6 +61100,31 @@
     "groups": [
      "computing",
      "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/RS/college-of-professional-studies-for-information-technologies-belgrade.toml",
+  "name": "College of Professional Studies for Information Technologies Belgrade",
+  "country": "RS",
+  "website": "https://www.its.edu.rs/",
+  "offers": [
+   {
+    "name": "Career seminars",
+    "category": "career",
+    "summary": "Attend seminars from the Center for Career Development to build professional skills.",
+    "who": "Information Technology School students",
+    "limits": "Attendance is limited by available places.",
+    "source": "https://eng.its.edu.rs/center-for-career-development/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "job-hunting"
     ]
    }
   ]
@@ -59282,6 +62764,62 @@
   ]
  },
  {
+  "file": "schools/RU/state-institute-of-humanities-and-technologies.toml",
+  "name": "State Institute of Humanities and Technologies",
+  "country": "RU",
+  "website": "http://www.ggtu.ru/",
+  "offers": [
+   {
+    "name": "Counselling (психологическое консультирование)",
+    "category": "health",
+    "summary": "Get free psychological counselling through the student family support centre.",
+    "who": "Young student families at GGTU.",
+    "source": "https://www.ggtu.ru/students/tsentr-podderzhki-studencheskikh-semey/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "Campus gym (тренажерного зала)",
+    "category": "other",
+    "summary": "Use the gym at no cost through the student family support centre.",
+    "who": "GGTU student families.",
+    "source": "https://www.ggtu.ru/students/tsentr-podderzhki-studencheskikh-semey/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "Swimming pool (бассейна)",
+    "category": "other",
+    "summary": "Use the pool at no cost through the student family support centre.",
+    "who": "GGTU student families.",
+    "source": "https://www.ggtu.ru/students/tsentr-podderzhki-studencheskikh-semey/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "other"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/RU/state-university-of-land-use-planning.toml",
   "name": "State University of Land Use Planning",
   "country": "RU",
@@ -60583,6 +64121,31 @@
   ]
  },
  {
+  "file": "schools/SG/curtin-singapore.toml",
+  "name": "Curtin Singapore",
+  "country": "SG",
+  "website": "https://curtin.edu.sg/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Get complimentary access to Office apps using your Curtin Singapore student account.",
+    "who": "Curtin Singapore students.",
+    "how": "Sign in at office.com using your student email.",
+    "source": "https://www.curtin.edu.sg/about/campus-facilities/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/SG/national-university-of-singapore.toml",
   "name": "National University of Singapore",
   "country": "SG",
@@ -60673,6 +64236,31 @@
     },
     "groups": [
      "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/SI/international-school-for-business-and-social-studies.toml",
+  "name": "International School for Business and Social Studies",
+  "country": "SI",
+  "website": "http://mfdps.si/en",
+  "offers": [
+   {
+    "name": "Central Library of Celje membership",
+    "category": "library",
+    "summary": "Get membership at the Central Library of Celje through ISSBS.",
+    "who": "ISSBS students",
+    "limits": "Valid for the academic year.",
+    "source": "https://mfdps.si/en/library/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "books-library"
     ]
    }
   ]
@@ -61756,6 +65344,31 @@
     },
     "groups": [
      "ai-tools"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/TN/upsat.toml",
+  "name": "UPSAT",
+  "country": "TN",
+  "website": "https://upsat.tn/",
+  "offers": [
+   {
+    "name": "Counselling (Cellule d’Ecoute et d’Aide Psychologique)",
+    "category": "health",
+    "summary": "Get confidential psychological support for academic, social, relationship, or emotional concerns.",
+    "who": "UPSAT students",
+    "how": "Email cellule.ecoute@upsat.tn to make an appointment.",
+    "source": "https://upsat.tn/cellules-ecoutes/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -62928,6 +66541,32 @@
     },
     "groups": [
      "books-library"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/TZ/institute-of-rural-development-planning-dodoma.toml",
+  "name": "Institute of Rural Development Planning - Dodoma",
+  "country": "TZ",
+  "website": "https://irdp.ac.tz",
+  "offers": [
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Free confidential counselling for personal and academic challenges.",
+    "who": "IRDP students",
+    "how": "Contact the Office of Directors of Students Services.",
+    "limits": "Specialized or long-term treatment may require referral.",
+    "source": "https://irdp.ac.tz/Pages/4y1aKReQGw",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -65783,6 +69422,48 @@
     },
     "groups": [
      "getting-around"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/US/appalachian-college-of-pharmacy.toml",
+  "name": "Appalachian College of Pharmacy",
+  "country": "US",
+  "website": "http://www.acp.edu",
+  "offers": [
+   {
+    "name": "Tutoring",
+    "category": "learning",
+    "summary": "Get free individual or small-group tutoring and attend class-wide review sessions through PASS.",
+    "who": "Appalachian College of Pharmacy students.",
+    "how": "Contact Angie Mutter, Academic Success Coordinator, to request a tutor.",
+    "source": "https://www.acp.edu/resources/student-services/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "help-with-classes"
+    ]
+   },
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Get free counselling from Ted Hagen through the college referral.",
+    "who": "ACP students in Roanoke or Abingdon outside the main campus area or on APPE rotation.",
+    "how": "Email twhagenphd@counselingmail.com or call 423-765-6276.",
+    "source": "https://www.acp.edu/resources/student-services/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -75671,6 +79352,32 @@
     },
     "groups": [
      "laptops-equipment"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/US/central-christian-college-of-the-bible.toml",
+  "name": "Central Christian College of the Bible",
+  "country": "US",
+  "website": "https://www.centralbible.edu/",
+  "offers": [
+   {
+    "name": "Tutoring",
+    "category": "learning",
+    "summary": "Tutors help with writing, study skills, organization, and coursework.",
+    "who": "All Central students, including online students",
+    "how": "Drop by the Learning Center, or contact the Academic Office or Registrar for weekly tutoring.",
+    "limits": "Zoom sessions are available for students who live outside the Moberly area.",
+    "source": "https://centralbible.edu/academics/support",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "help-with-classes"
     ]
    }
   ]
@@ -92127,6 +95834,32 @@
   ]
  },
  {
+  "file": "schools/US/gila-community-college.toml",
+  "name": "Gila Community College",
+  "country": "US",
+  "website": "https://www.gila.edu/",
+  "offers": [
+   {
+    "name": "Tutoring",
+    "category": "learning",
+    "summary": "Online and in-person tutoring for general education and selected subjects.",
+    "who": "All Gila Community College students; in-person tutoring is available for selected subjects.",
+    "how": "Use Brainfuse through BrightSpace with student credentials; ask the campus Administration Office or Library about in-person tutors.",
+    "limits": "In-person tutoring is available only for select subjects on each campus.",
+    "source": "https://gila.edu/academics/tutoring/",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "help-with-classes"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/US/global-university-of-the-assemblies-of-god.toml",
   "name": "Global University of the Assemblies of God",
   "country": "US",
@@ -106716,6 +110449,65 @@
      "design-media",
      "engineering-architecture",
      "science-maths-data"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/US/massachusetts-maritime-academy.toml",
+  "name": "Massachusetts Maritime Academy",
+  "country": "US",
+  "website": "https://www.maritime.edu/",
+  "offers": [
+   {
+    "name": "Learning support",
+    "category": "learning",
+    "summary": "Academy staff provide free support to help students with their studies.",
+    "who": "Massachusetts Maritime Academy students",
+    "how": "Visit the Academic Resource Center in ABS Commons, IC-320.",
+    "source": "https://www.maritime.edu/academic-resource-center",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "help-with-classes"
+    ]
+   },
+   {
+    "name": "Writing support",
+    "category": "learning",
+    "summary": "The Academic Resource Center offers free help with academic writing.",
+    "who": "Massachusetts Maritime Academy students",
+    "how": "Visit the Academic Resource Center in ABS Commons, IC-320.",
+    "source": "https://www.maritime.edu/academic-resource-center",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "help-with-classes"
+    ]
+   },
+   {
+    "name": "Tutoring",
+    "category": "learning",
+    "summary": "Peer tutors provide free academic help to students.",
+    "who": "Massachusetts Maritime Academy students",
+    "how": "Check the tutoring schedule or visit the Academic Resource Center in ABS Commons, IC-320.",
+    "source": "https://www.maritime.edu/academic-resource-center",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "help-with-classes"
     ]
    }
   ]
@@ -132660,6 +136452,48 @@
   ]
  },
  {
+  "file": "schools/US/southern-california-institute-of-architecture.toml",
+  "name": "Southern California Institute of Architecture",
+  "country": "US",
+  "website": "http://www.sciarc.edu",
+  "offers": [
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Students can receive individual counselling from licensed professionals.",
+    "who": "SCI-Arc students",
+    "limits": "Two complimentary individual sessions per year.",
+    "source": "https://www.sciarc.edu/campus-life/campus-wellness-health-and-safety",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "Sexual health resources",
+    "category": "health",
+    "summary": "Free sexual health resources are available on campus.",
+    "who": "SCI-Arc students",
+    "how": "Access resources on campus.",
+    "source": "https://www.sciarc.edu/campus-life/campus-wellness-health-and-safety",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/US/southern-college.toml",
   "name": "Southern College",
   "country": "US",
@@ -135265,6 +139099,47 @@
     },
     "groups": [
      "printing"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/US/stanbridge-university.toml",
+  "name": "Stanbridge University",
+  "country": "US",
+  "website": "http://www.stanbridge.edu",
+  "offers": [
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Get free confidential counselling through the Stanbridge Student Assistance Program, available 24/7.",
+    "who": "Stanbridge University students.",
+    "how": "Access the Stanbridge Student Assistance Program.",
+    "source": "https://www.stanbridge.edu/student-services",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "Tutoring",
+    "category": "learning",
+    "summary": "Get free one-on-one or group tutoring on campus or online.",
+    "who": "Stanbridge University students.",
+    "source": "https://www.stanbridge.edu/student-services",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "help-with-classes"
     ]
    }
   ]
@@ -159809,6 +163684,30 @@
     },
     "groups": [
      "help-with-classes"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/VE/institute-of-advanced-studies-in-administration.toml",
+  "name": "Institute of Advanced Studies in Administration",
+  "country": "VE",
+  "website": "https://www.iesa.edu.ve/",
+  "offers": [
+   {
+    "name": "Career workshops and talks (Talleres y charlas gratuitas)",
+    "category": "career",
+    "summary": "IESA offers workshops and talks to help students build professional skills.",
+    "who": "IESA students",
+    "source": "https://www.iesa.edu.ve/postgrados/servicios-de-carreras",
+    "checked": "2026-12-31",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2026-12-31"
+    },
+    "groups": [
+     "job-hunting"
     ]
    }
   ]

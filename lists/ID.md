@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Indonesia
 
-**27 offers · 26 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**30 offers · 29 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
@@ -13,7 +13,10 @@ Press a school to see what it offers, sorted by field of study.
 - **[Muhammadiyah University of Palangkaraya](ID/muhammadiyah-university-of-palangkaraya.md)** · 1 offer
 - **[Muhammadiyah University of Palembang](ID/muhammadiyah-university-of-palembang.md)** · 1 offer, 1 software and subscriptions
 - **[Multimedia Nusantara University](ID/multimedia-nusantara-university.md)** · 1 offer, 1 software and subscriptions
+- **[National Institute of Technology](ID/national-institute-of-technology.md)** · 1 offer
 - **[Sampoerna University](ID/sampoerna-university.md)** · 2 offers
+- **[STMIK LPKIA Bandung](ID/stmik-lpkia-bandung.md)** · 1 offer
+- **[Surabaya Shipbuilding State Polytechnic](ID/surabaya-shipbuilding-state-polytechnic.md)** · 1 offer
 - **[Universitas Bina Insani](ID/universitas-bina-insani.md)** · 1 offer
 - **[Universitas Dinamika](ID/universitas-dinamika.md)** · 1 offer, 1 software and subscriptions
 - **[Universitas Islam Negeri Walisongo](ID/universitas-islam-negeri-walisongo.md)** · 1 offer

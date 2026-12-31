@@ -1,0 +1,14 @@
+name = "Zewail City of Science, Technology and Innovation"
+country = "EG"
+website = "https://www.zewailcity.edu.eg/"
+
+[[offers]]
+name = "IThenticate"
+category = "software"
+summary = "Free originality checking for work submitted by its author."
+who = "Zewail City students"
+how = "Email the paper to Mramadn@zewailcity.edu.eg."
+limits = "Papers are not checked by self-service: send them to the library admin. Only the sole or first author may submit their work."
+source = "https://www.zewailcity.edu.eg/academics/library"
+checked = 2026-12-31
+found_by = "script"

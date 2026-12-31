@@ -1,0 +1,34 @@
+name = "Fundação Hermínio Ometto (FHO)"
+country = "BR"
+website = "https://www.fho.edu.br/"
+
+[[offers]]
+name = "Counselling (assistência psicológica)"
+category = "health"
+summary = "The NAP provides psychological support to help students adjust to college life."
+who = "FHO students"
+how = "Contact the NAP directly or get a referral from a program coordinator, instructor, mentor, or Acolhimento em Saúde nurse."
+source = "https://www.fho.edu.br/nap"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Study support (educacional)"
+category = "learning"
+summary = "The NAP helps students build study habits and offers workshops for incoming students."
+who = "FHO students"
+how = "Contact the NAP directly or get a referral from a program coordinator, instructor, mentor, or Acolhimento em Saúde nurse."
+limits = "Study-habit workshops are for incoming students."
+source = "https://www.fho.edu.br/nap"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Social support (social)"
+category = "other"
+summary = "The NAP provides social support to help students adjust to college life."
+who = "FHO students"
+how = "Contact the NAP directly or get a referral from a program coordinator, instructor, mentor, or Acolhimento em Saúde nurse."
+source = "https://www.fho.edu.br/nap"
+checked = 2026-12-31
+found_by = "script"

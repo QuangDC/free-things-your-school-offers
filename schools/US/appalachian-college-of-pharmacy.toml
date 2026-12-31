@@ -1,0 +1,23 @@
+name = "Appalachian College of Pharmacy"
+country = "US"
+website = "http://www.acp.edu"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Get free individual or small-group tutoring and attend class-wide review sessions through PASS."
+who = "Appalachian College of Pharmacy students."
+how = "Contact Angie Mutter, Academic Success Coordinator, to request a tutor."
+source = "https://www.acp.edu/resources/student-services/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Get free counselling from Ted Hagen through the college referral."
+who = "ACP students in Roanoke or Abingdon outside the main campus area or on APPE rotation."
+how = "Email twhagenphd@counselingmail.com or call 423-765-6276."
+source = "https://www.acp.edu/resources/student-services/"
+checked = 2026-12-31
+found_by = "script"

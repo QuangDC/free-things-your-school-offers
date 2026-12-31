@@ -1,0 +1,25 @@
+name = "École nationale supérieure des arts visuels de La Cambre"
+country = "BE"
+website = "http://www.lacambre.be"
+
+[[offers]]
+name = "Counselling (soutien psychologique)"
+category = "health"
+summary = "Get free confidential individual counselling from SafESA."
+who = "Students affected by harassment, discrimination, sexism or sexual violence, including witnesses."
+how = "Email safesa@poleacabruxelles.be to request an appointment."
+limits = "Thursdays at La Cambre (9 am–5 pm) and Mondays at Quartier Molière (10 am–6 pm): mornings by appointment, afternoon drop-in."
+source = "http://www.lacambre.be/fr/informations/services-aux-etudiant-e-x-s/soutien-psychologique"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Health care (Service médical)"
+category = "health"
+summary = "Get free primary care at ULB and access certain specialists when available."
+who = "La Cambre students with a current student card and Belgian mutual health insurance."
+how = "Visit the ULB medical service at the Solbosch campus, building M."
+limits = "Card must be valid for the current academic year. Specialist visits depend on availability."
+source = "http://www.lacambre.be/fr/informations/services-aux-etudiant-e-x-s/service-medical-via-ulb"
+checked = 2026-12-31
+found_by = "script"

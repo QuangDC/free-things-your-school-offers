@@ -1,0 +1,43 @@
+name = "Haute école de musique de Genève"
+country = "CH"
+website = "https://www.hesge.ch/"
+
+[[offers]]
+name = "Show tickets (billets offerts)"
+category = "culture"
+summary = "Get free tickets to selected shows, exhibitions and concerts."
+who = "HES-SO Genève students."
+how = "Check the cultural activities service's weekly newsletter."
+source = "https://www.hesge.ch/vie-etudiante/vie-culturelle-sportive-associative"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Team sports (sports collectifs)"
+category = "other"
+summary = "Join free team sports offered by the University of Geneva."
+who = "HES-SO Genève students."
+how = "Register through the University of Geneva sports activities listing."
+limits = "Registration required."
+source = "https://www.hesge.ch/vie-etudiante/vie-culturelle-sportive-associative"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Food pantry (distributions de denrées alimentaires)"
+category = "food"
+summary = "La FARCE distributes free groceries."
+who = "HES-SO Genève and University of Geneva students."
+how = "Register online in advance."
+source = "https://www.hesge.ch/vie-etudiante/vie-culturelle-sportive-associative"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Hearing tests (tests auditifs)"
+category = "health"
+summary = "Get a free hearing test through the Oui à l’Ouïe! initiative."
+who = "HEM students."
+source = "https://hem.hesge.ch/la-hem/vie-etudiante/sante-bien-etre"
+checked = 2026-12-31
+found_by = "script"

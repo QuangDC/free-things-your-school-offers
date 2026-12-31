@@ -1,0 +1,14 @@
+name = "Institute of Rural Development Planning - Dodoma"
+country = "TZ"
+website = "https://irdp.ac.tz"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free confidential counselling for personal and academic challenges."
+who = "IRDP students"
+how = "Contact the Office of Directors of Students Services."
+limits = "Specialized or long-term treatment may require referral."
+source = "https://irdp.ac.tz/Pages/4y1aKReQGw"
+checked = 2026-12-31
+found_by = "script"

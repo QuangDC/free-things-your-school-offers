@@ -1,0 +1,13 @@
+name = "Business Academy Copenhagen"
+country = "DK"
+website = "https://www.ek.dk"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "The academy provides an Office 365 licence under its agreement with Microsoft."
+who = "EK software development students"
+limits = "Free while enrolled."
+source = "https://www.ek.dk/videregaaende-uddannelser/softwareudvikling"
+checked = 2026-12-31
+found_by = "script"

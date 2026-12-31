@@ -1,0 +1,14 @@
+name = "Meirin College"
+country = "JP"
+website = "http://www.meirin-c.ac.jp/"
+
+[[offers]]
+name = "Counselling (学生相談室)"
+category = "health"
+summary = "The student counselling office offers confidential support with university or personal concerns."
+who = "Meirin College students"
+how = "Contact the student counselling office at the Student Support Center."
+limits = "Specialist counsellors are available periodically."
+source = "https://meirin-c.ac.jp/campuslife/gakuseishiencenter/"
+checked = 2026-12-31
+found_by = "script"

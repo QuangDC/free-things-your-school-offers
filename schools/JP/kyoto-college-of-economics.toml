@@ -1,0 +1,12 @@
+name = "Kyoto College of Economics"
+country = "JP"
+website = "http://www.kyoto-econ.ac.jp/"
+
+[[offers]]
+name = "Exam preparation (ダブルスクール)"
+category = "learning"
+summary = "The college offers on-campus qualification exam preparation and special lectures during spring and summer breaks."
+who = "Kyoto College of Economics students"
+source = "https://www.kyoto-econ.ac.jp/about/"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,12 @@
+name = "Nîmes School of Fine Arts"
+country = "FR"
+website = "https://esba-nimes.fr"
+
+[[offers]]
+name = "Partner library access (Bibliothèque)"
+category = "library"
+summary = "Register for free at the University of Nîmes library through a reciprocal agreement."
+who = "École supérieure des beaux-arts de Nîmes students"
+source = "https://esba-nimes.fr/bibliotheque/"
+checked = 2026-12-31
+found_by = "script"

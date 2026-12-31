@@ -1,0 +1,13 @@
+name = "National Institute of Technology(KOSEN), Gunma College"
+country = "JP"
+website = "http://www.gunma-ct.ac.jp/"
+
+[[offers]]
+name = "Counselling (KOSEN健康相談室)"
+category = "health"
+summary = "Get phone consultations and mental health counselling through the KOSEN Health Consultation Office."
+who = "Gunma KOSEN students and their families"
+how = "Follow the KOSEN Health Consultation Office link on the college’s counselling page."
+source = "https://www.gunma-ct.ac.jp/facility_info/counseling_room/counter/"
+checked = 2026-12-31
+found_by = "script"

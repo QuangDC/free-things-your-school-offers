@@ -1,0 +1,12 @@
+name = "Free Academy of Fine Arts (LABA)"
+country = "IT"
+website = "https://laba.edu/"
+
+[[offers]]
+name = "MLOL"
+category = "news"
+summary = "Read major Italian and international newspapers online through Media Library Online."
+who = "LABA students"
+source = "https://laba.edu/en/library"
+checked = 2026-12-31
+found_by = "script"

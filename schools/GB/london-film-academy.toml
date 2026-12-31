@@ -1,0 +1,13 @@
+name = "London Film Academy"
+country = "GB"
+website = "http://www.londonfilmacademy.com/"
+
+[[offers]]
+name = "Togetherall"
+category = "health"
+summary = "Free confidential online peer support with students worldwide."
+who = "London Film Academy students"
+how = "Sign up on Togetherall using your LFA email address."
+source = "https://londonfilmacademy.com/studentsupport"
+checked = 2026-12-31
+found_by = "script"

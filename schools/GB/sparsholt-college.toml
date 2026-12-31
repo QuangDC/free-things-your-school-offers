@@ -1,0 +1,14 @@
+name = "Sparsholt College"
+country = "GB"
+website = "http://www.sparsholt.ac.uk/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Use the college counselling service for personal or wellbeing support."
+who = "Enrolled Sparsholt College students"
+how = "Open the counselling SharePoint page after enrolling."
+limits = "Up to six sessions."
+source = "https://www.sparsholt.ac.uk/information-support-resources/"
+checked = 2026-12-31
+found_by = "script"

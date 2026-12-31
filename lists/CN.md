@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # China mainland
 
-**44 offers · 25 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**50 offers · 29 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
@@ -11,10 +11,12 @@ Press a school to see what it offers, sorted by field of study.
 - **[Fudan University](CN/fudan-university.md)** · 3 offers, 3 software and subscriptions
 - **[Fujian University of Technology](CN/fujian-university-of-technology.md)** · 1 offer, 1 software and subscriptions
 - **[Guangdong University of Finance and Economics](CN/guangdong-university-of-finance-and-economics.md)** · 1 offer, 1 software and subscriptions
+- **[Guilin College](CN/guilin-college.md)** · 2 offers, 2 software and subscriptions
 - **[Hebei North University](CN/hebei-north-university.md)** · 2 offers, 2 software and subscriptions
 - **[Huaqiao University](CN/huaqiao-university.md)** · 1 offer
 - **[Huazhong University of Science and Technology](CN/huazhong-university-of-science-and-technology.md)** · 4 offers, 4 software and subscriptions
 - **[Jiujiang University](CN/jiujiang-university.md)** · 2 offers, 2 software and subscriptions
+- **[Leshan Vocational & Technical College](CN/leshan-vocational-technical-college.md)** · 1 offer
 - **[Minzu University of China](CN/minzu-university-of-china.md)** · 1 offer
 - **[Nanjing Audit University](CN/nanjing-audit-university.md)** · 2 offers, 2 software and subscriptions
 - **[North China University of Science and Technology](CN/north-china-university-of-science-and-technology.md)** · 1 offer
@@ -26,7 +28,9 @@ Press a school to see what it offers, sorted by field of study.
 - **[Shanghai Jiao Tong University](CN/shanghai-jiao-tong-university.md)** · 1 offer, 1 software and subscriptions
 - **[Shanghai Normal University](CN/shanghai-normal-university.md)** · 1 offer, 1 software and subscriptions
 - **[Shanghai University of Finance and Economics](CN/shanghai-university-of-finance-and-economics.md)** · 1 offer
+- **[Shengda Economics, Trade and Management College of Zhengzhou](CN/shengda-economics-trade-and-management-college-of-zhengzhou.md)** · 1 offer
 - **[Wenzhou University](CN/wenzhou-university.md)** · 1 offer, 1 software and subscriptions
+- **[Wuxi Vocational College of Science and Technology](CN/wuxi-vocational-college-of-science-and-technology.md)** · 2 offers, 2 software and subscriptions
 - **[Xi'an Jiaotong University](CN/xi-an-jiaotong-university.md)** · 9 offers, 9 software and subscriptions
 - **[Yunnan University of Finance and Economics](CN/yunnan-university-of-finance-and-economics.md)** · 1 offer, 1 software and subscriptions
 - **[Zhejiang Chinese Medical University](CN/zhejiang-chinese-medical-university.md)** · 2 offers, 2 software and subscriptions

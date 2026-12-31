@@ -1,0 +1,12 @@
+name = "Institute of Advanced Studies in Administration"
+country = "VE"
+website = "https://www.iesa.edu.ve/"
+
+[[offers]]
+name = "Career workshops and talks (Talleres y charlas gratuitas)"
+category = "career"
+summary = "IESA offers workshops and talks to help students build professional skills."
+who = "IESA students"
+source = "https://www.iesa.edu.ve/postgrados/servicios-de-carreras"
+checked = 2026-12-31
+found_by = "script"

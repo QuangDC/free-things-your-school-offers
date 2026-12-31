@@ -1,0 +1,14 @@
+name = "Librarians-Documentalists School"
+country = "FR"
+website = "http://www.ebd.fr/"
+
+[[offers]]
+name = "English coaching (TREMPLIN English Coaching)"
+category = "learning"
+summary = "Free one-to-one English coaching with professionals by phone or video."
+who = "Students with disabilities"
+how = "Register for TREMPLIN English Coaching."
+limits = "Sessions last 30 to 60 minutes."
+source = "https://www.ebd.fr/ecole-handi-accueillante/"
+checked = 2026-12-31
+found_by = "script"

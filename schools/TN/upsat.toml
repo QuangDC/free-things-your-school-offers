@@ -1,0 +1,13 @@
+name = "UPSAT"
+country = "TN"
+website = "https://upsat.tn/"
+
+[[offers]]
+name = "Counselling (Cellule d’Ecoute et d’Aide Psychologique)"
+category = "health"
+summary = "Get confidential psychological support for academic, social, relationship, or emotional concerns."
+who = "UPSAT students"
+how = "Email cellule.ecoute@upsat.tn to make an appointment."
+source = "https://upsat.tn/cellules-ecoutes/"
+checked = 2026-12-31
+found_by = "script"

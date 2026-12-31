@@ -1,0 +1,13 @@
+name = "Shohoku College"
+country = "JP"
+website = "http://www.shohoku.ac.jp/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Install Microsoft Office for free on a personal computer and use it off campus."
+who = "Shohoku College students"
+limits = "While enrolled."
+source = "https://www.shohoku.ac.jp/high-school/campus/it.html"
+checked = 2026-12-31
+found_by = "script"

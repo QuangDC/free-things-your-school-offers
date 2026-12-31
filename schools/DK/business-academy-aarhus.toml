@@ -1,0 +1,12 @@
+name = "Business Academy Aarhus"
+country = "DK"
+website = "http://www.baaa.dk/"
+
+[[offers]]
+name = "Danish lessons"
+category = "learning"
+summary = "Take Danish language lessons on campus at no cost."
+who = "Incoming exchange students at Business Academy Aarhus"
+source = "https://www.baaa.dk/incoming-exchange/being-an-exchange-student/"
+checked = 2026-12-31
+found_by = "script"

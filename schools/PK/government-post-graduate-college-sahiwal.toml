@@ -1,0 +1,14 @@
+name = "Government Post Graduate College Sahiwal"
+country = "PK"
+website = "http://gpgcs.edu.pk/"
+
+[[offers]]
+name = "Dispensary medicines"
+category = "health"
+summary = "The college dispensary provides free medicines for minor medical problems."
+who = "Government Post Graduate College Sahiwal students"
+how = "Visit the college dispensary."
+limits = "Minor medical problems only. Complex cases are referred to the District Headquarters Hospital."
+source = "https://sites.google.com/gpgcs.edu.pk/home/facilities"
+checked = 2026-12-31
+found_by = "script"

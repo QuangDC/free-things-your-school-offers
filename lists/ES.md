@@ -1,11 +1,12 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Spain
 
-**22 offers · 13 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**23 offers · 14 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
 - **[CEU San Pablo University](ES/ceu-san-pablo-university.md)** · 1 offer
+- **[Cinema and Audiovisual School of Catalonia](ES/cinema-and-audiovisual-school-of-catalonia.md)** · 1 offer
 - **[Florida Universitaria](ES/florida-universitaria.md)** · 3 offers, 2 software and subscriptions
 - **[GBSB Global Business School](ES/gbsb-global-business-school.md)** · 3 offers
 - **[Universidad Católica San Antonio](ES/universidad-catolica-san-antonio.md)** · 1 offer, 1 software and subscriptions

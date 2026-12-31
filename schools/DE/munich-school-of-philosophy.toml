@@ -1,0 +1,14 @@
+name = "Munich School of Philosophy"
+country = "DE"
+website = "http://www.hfph.de/"
+
+[[offers]]
+name = "Citavi"
+category = "software"
+summary = "Get a campus license for reference management software."
+who = "HFPH students and teaching staff"
+how = "Sign in at www.citavi.com/hfph with Shibboleth. Request the campus license under Lizenzen if needed."
+limits = "Campus license ends in 2027."
+source = "https://hfph.de/studierende/infohub/it-fuer-studierende/"
+checked = 2026-12-31
+found_by = "script"
