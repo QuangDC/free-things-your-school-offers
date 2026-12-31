@@ -1,9 +1,13 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Florida International University
 
-**3 offers** · [School website](https://www.fiu.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/florida-international-university.toml)
+**4 offers** · [School website](https://www.fiu.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/florida-international-university.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
+
+## Writing, languages, journalism and humanities · 1
+
+- **[FIU Museums Insiders (free admission +2)](https://www.fiu.edu/student-life/arts-and-culture/index.html)**: Free museum membership unlocking free admission for you plus 2 guests, swag coupon, and event invites at FIU museums. You plus 2 guests per visit. Request a membership via the FIU Arts and Culture page. *For: Currently enrolled FIU undergraduate and graduate students.* Also for: Museums, films, sport and fun. Checked 2026-12-31 ✅ 🤖
 
 ## Laptops and equipment to borrow · 1
 

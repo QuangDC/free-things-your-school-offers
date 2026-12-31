@@ -20,3 +20,14 @@ how = "Show your valid Lander ID at the Joe V. Chandler Center."
 source = "https://www.lander.edu/campus-life/campus-recreation/index.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office Pro Plus desktop and mobile applications at no additional cost for current students."
+who = "Lander University students enrolled in current term courses"
+how = "Log into Office 365 via MyLander or outlook.com/lander.edu and install Office"
+limits = "Active student status enrolled in current term courses."
+source = "https://www.lander.edu/its/student-resources/microsoft-student-advantage.html"
+checked = 2026-12-31
+found_by = "script"

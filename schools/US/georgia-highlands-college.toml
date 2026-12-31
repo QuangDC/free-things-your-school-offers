@@ -23,3 +23,25 @@ limits = "Up to five personal devices."
 source = "https://sites.highlands.edu/information-technology/ghcit/student-technology-at-ghc/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free, confidential personal and group counseling sessions for registered Georgia Highlands College students."
+who = "Currently registered GHC students (and withdrawn students for 1 term)"
+how = "Schedule an appointment via the Counseling Support page"
+limits = "Graduates from the past year are not eligible."
+source = "https://sites.highlands.edu/student-support-services/student-support-services-home/counseling-support/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Uwill"
+category = "health"
+summary = "Free immediate access to teletherapy, 24/7 crisis support line, and on-demand wellness programming (yoga, meditation, mindfulness)."
+who = "Georgia Highlands College students"
+how = "Call the 24/7 support line at 833-646-1526 or use the Uwill platform"
+limits = "Limited no-cost telehealth treatment sessions with licensed clinicians."
+source = "https://sites.highlands.edu/student-support-services/student-support-services-home/counseling-support/"
+checked = 2026-12-31
+found_by = "script"

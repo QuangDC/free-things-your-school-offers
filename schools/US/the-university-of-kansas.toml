@@ -11,3 +11,13 @@ how = "Sign in with your KU Online ID; see the Knowledge Base for setup."
 source = "https://technology.ku.edu/email"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "My SSP App"
+category = "health"
+summary = "Free, confidential emotional, mental health, and well-being support app for University of Kansas students."
+who = "University of Kansas students"
+how = "Access via KU IT catalog"
+source = "https://technology.ku.edu/catalog"
+checked = 2026-12-31
+found_by = "script"

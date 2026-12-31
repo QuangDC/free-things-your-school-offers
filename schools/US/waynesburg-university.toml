@@ -22,3 +22,13 @@ how = "Ask Career Development in the Pathways Center, Eberly Library."
 source = "https://www.waynesburg.edu/campus-life/career-development"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free, confidential personal, academic, and career counseling through the Waynesburg University Counseling Center."
+who = "Waynesburg University students"
+how = "Request counseling services through the Counseling Center page"
+source = "https://www.waynesburg.edu/campus-life/health-wellness/counseling-center"
+checked = 2026-12-31
+found_by = "script"

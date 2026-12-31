@@ -11,3 +11,34 @@ how = "Follow the steps on the Student Technology Offers page and use your stude
 limits = "Windows needs student verification with Microsoft; Adobe is only discounted. The Windows 11 key comes through Microsoft's Azure for Students and may only be available to eligible students."
 source = "https://digitalservices.uwtsd.ac.uk/itsd/student-technology-offers/"
 checked = 2026-12-30
+
+[[offers]]
+name = "Togetherall"
+category = "health"
+summary = "Free 24/7 anonymous online peer support and self-help mental health service."
+who = "All UWTSD students"
+how = "Access via UWTSD Wellbeing Support"
+source = "https://www.uwtsd.ac.uk/study/experience-and-facilities/student-support-and-wellbeing/wellbeing-support"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "24-hour confidential helpline"
+category = "health"
+summary = "Free 24/7/365 confidential helpline staffed by qualified professionals including mental health professionals."
+who = "UWTSD students"
+how = "Call 0800 028 3766 anytime"
+source = "https://www.uwtsd.ac.uk/study/experience-and-facilities/student-support-and-wellbeing/wellbeing-support"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Alcohol coaching (Alcohol Change UK)"
+category = "health"
+summary = "Free, confidential alcohol coaching sessions with counsellors from Alcohol Change UK for students meeting quiz criteria."
+who = "UWTSD students meeting the Alcohol Quiz scoring criteria"
+how = "Complete the Alcohol Quiz on the Wellbeing Support page"
+limits = "3–4 sessions; must meet scoring criteria on the Alcohol Quiz."
+source = "https://www.uwtsd.ac.uk/study/experience-and-facilities/student-support-and-wellbeing/wellbeing-support"
+checked = 2026-12-31
+found_by = "script"

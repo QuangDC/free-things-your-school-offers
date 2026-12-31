@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Porterville College
 
-**4 offers** · [School website](https://www.portervillecollege.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/porterville-college.toml)
+**5 offers** · [School website](https://www.portervillecollege.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/porterville-college.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -26,3 +26,7 @@ Details for each one are under its field below.
 ## Finding a job · 1
 
 - **[Career closet](https://www.portervillecollege.edu/student-services/basic-needs-center/index.html)**: Professional clothes for interviews and career events. One top and one bottom per month; other non-clothing items once per semester. Visit the Basic Needs Center in AC-105 or submit the Basic Needs Interest Form. *For: Currently enrolled Porterville College students.* Checked 2026-12-30 ✅ 🤖
+
+## Legal, tax and money help · 1
+
+- **[Legal help](https://www.portervillecollege.edu/student-services/dreamers-success-center/free-legal-immigration-services.html)**: Free immigration legal services (DACA renewals, citizenship, visas, FOIA, eligibility consultations) via Find Your Ally. Schedule a virtual or in-person appointment at findyourally.com. *For: Porterville College students and staff.* Checked 2026-12-31 ✅ 🤖

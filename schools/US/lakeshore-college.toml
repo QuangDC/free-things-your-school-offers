@@ -21,3 +21,14 @@ who = "Lakeshore students"
 source = "https://lakeshore.edu/career-employment-services"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "BetterMynd"
+category = "health"
+summary = "Free online video therapy sessions with licensed mental health counselors, with day, evening, and weekend slots."
+who = "Eligible Lakeshore College students"
+how = "Sign up online or call Academic Counselor at 920.693.1366 (or students@bettermynd.com)"
+limits = "Short-term personal counseling for eligible students."
+source = "https://lakeshore.edu/current-students/student-support-services/counseling/personal-counseling"
+checked = 2026-12-31
+found_by = "script"

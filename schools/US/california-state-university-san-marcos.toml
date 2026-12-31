@@ -64,3 +64,14 @@ limits = "Daily or weekly usage limits on many features; CSUSM cannot reset them
 source = "https://www.csusm.edu/iits/iitsforyou/generativeai/chatgpt/index.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "ChemDraw"
+category = "software"
+summary = "Free ChemDraw chemistry and biology drawing software (v22) for the CSUSM community."
+who = "CSUSM students, faculty, and staff"
+how = "Download via the IITS software list (requires registration)"
+limits = "Requires registration."
+source = "https://www.csusm.edu/iits/iitsforyou/software/index.html"
+checked = 2026-12-31
+found_by = "script"

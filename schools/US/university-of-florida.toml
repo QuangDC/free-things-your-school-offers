@@ -90,3 +90,23 @@ limits = "Requires active GatorLink credentials"
 source = "https://it.ufl.edu/services/for-students/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Microsoft Copilot"
+category = "ai"
+summary = "Free web- and Edge-based AI assistant with enterprise data protection when signed in with Gatorlink credentials."
+who = "All University of Florida users"
+how = "Sign in to Microsoft Copilot with Gatorlink credentials."
+limits = "Microsoft 365 Copilot embedded in Word, Excel, PowerPoint, Outlook, and Teams is a paid add-on. Restricted or sensitive data is not permitted."
+source = "https://ai.ufl.edu/ai-tools/microsoft-copilot/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Overleaf"
+category = "software"
+summary = "Free Overleaf LaTeX editor account provided by UF for academic writing and theses."
+who = "University of Florida users"
+source = "https://it.ufl.edu/helpdesk/graduate-resources/ms-word--latex-templates/"
+checked = 2026-12-31
+found_by = "script"

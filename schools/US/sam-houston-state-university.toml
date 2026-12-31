@@ -12,3 +12,14 @@ limits = "Nine scheduled counselling visits a year (Aug 1 to July 31); fees appl
 source = "https://www.shsu.edu/offices-departments/student-wellness/timelycare"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "TexShare Card"
+category = "library"
+summary = "Free library card allowing borrowing at other participating Texas libraries."
+who = "Sam Houston State University students"
+how = "Request a TexShare Card through SHSU Library."
+limits = "Participating Texas libraries only."
+source = "https://www.shsu.edu/academics/library/services/undergraduate-student-services"
+checked = 2026-12-31
+found_by = "script"

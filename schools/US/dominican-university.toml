@@ -42,3 +42,13 @@ how = "Use the Access LinkedIn Learning link on the university software page."
 source = "https://www.dom.edu/information-technology/software"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Kurzweil"
+category = "software"
+summary = "Free license for Kurzweil text-to-speech, word processing, note-taking, and translation software (120+ languages)."
+who = "Dominican University students"
+how = "Email ADA@dom.edu with your student ID number or visit the ASC front desk"
+source = "https://www.dom.edu/student-support/sse/create-academic-plan"
+checked = 2026-12-31
+found_by = "script"

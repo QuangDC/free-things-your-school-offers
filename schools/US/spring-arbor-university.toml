@@ -11,3 +11,35 @@ how = "Call ext. 1481 or visit the Academic Support Center, lower level of the S
 source = "https://springarbor.edu/about/offices-and-schools/academic-support-center/tutoring-and-academic-support-programs.php"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Campus gym"
+category = "other"
+summary = "Free access to the McDonald Athletic Center fitness center, basketball courts, and indoor track."
+who = "Spring Arbor University students with a student ID"
+how = "Show your student ID at the McDonald Athletic Center."
+limits = "Requires student ID."
+source = "https://springarbor.edu/student-life/index.php"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Athletic event tickets"
+category = "culture"
+summary = "Free admission to all regular season intercollegiate games at Spring Arbor University."
+who = "Spring Arbor University students"
+limits = "Regular season intercollegiate games."
+source = "https://springarbor.edu/student-life/index.php"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free brief personal therapy for individuals, couples, and groups, plus crisis intervention."
+who = "Spring Arbor University students"
+how = "Contact Clinical Services / Holton Health and Wellness Services."
+limits = "Brief personal therapy."
+source = "https://springarbor.edu/about/offices-and-schools/bridge-building/student-support.php"
+checked = 2026-12-31
+found_by = "script"

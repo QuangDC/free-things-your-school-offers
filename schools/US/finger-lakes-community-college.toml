@@ -32,3 +32,23 @@ how = "Sign in at outlook.office.com with your FLCC email and password."
 source = "https://www.flcc.edu/it/student-email/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Health care and counselling"
+category = "health"
+summary = "Free in-person medical care and counselling at the Center for Student Well-Being, plus 24/7 virtual care."
+who = "All Finger Lakes Community College students"
+how = "Visit the Center for Student Well-Being on campus or use the 24/7 virtual care service."
+source = "https://www.flcc.edu/freecc/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Kanopy"
+category = "culture"
+summary = "Free film streaming via Kanopy courtesy of Charles J. Meder Library."
+who = "Finger Lakes Community College students"
+how = "Log in to Kanopy using your FLCC credentials."
+source = "https://www.flcc.edu/studentlife/virtual/"
+checked = 2026-12-31
+found_by = "script"

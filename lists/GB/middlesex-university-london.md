@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Middlesex University - London
 
-**4 offers** · [School website](https://www.mdx.ac.uk/) · [All schools in United Kingdom](../GB.md) · [Edit this school](../../schools/GB/middlesex-university-london.toml)
+**5 offers** · [School website](https://www.mdx.ac.uk/) · [All schools in United Kingdom](../GB.md) · [Edit this school](../../schools/GB/middlesex-university-london.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -20,3 +20,7 @@
 ## Health, counselling and gym · 1
 
 - **[Counselling](https://www.mdx.ac.uk/student-life/student-support/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+
+## Everything else · 1
+
+- **[MDXSU advice and support](https://www.mdx.ac.uk/student-life/london-campus-life/students-union/)**: Free, confidential, and independent Students' Union advice and support for academic issues and other challenges. Contact MDXSU Advice and Support. *For: Middlesex University students.* Checked 2026-12-31 ✅ 🤖

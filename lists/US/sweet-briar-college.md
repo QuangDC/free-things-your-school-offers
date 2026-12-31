@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Sweet Briar College
 
-**5 offers** · [School website](https://www.sbc.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/sweet-briar-college.toml)
+**7 offers** · [School website](https://www.sbc.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/sweet-briar-college.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -30,3 +30,11 @@ Details for each one are under its field below.
 ## Help with classes · 1
 
 - **[Software tutorials and training courses](https://www.sbc.edu/technology-services/resources/)**: Free online software training videos and courses for students, including Canvas Guides, Infobase Learning Cloud and KnowBe4 training. Infobase requires college single sign-on. Content covers software skills and cybersecurity awareness. Use your college single sign-on to access the training resources; requests go to the help desk. *For: Current students, faculty and staff.* Checked 2026-12-31 ✅ 🤖
+
+## Printing · 1
+
+- **[Printing](https://www.sbc.edu/technology-services/services-and-support/)**: Free campus printing through uniFLOW Online Printing in academic buildings. Only print what you need; unprinted jobs are deleted after 24 hours. Submit a print job and release with your PIN at academic building printers. *For: Sweet Briar College students.* Checked 2026-12-31 ✅ 🤖
+
+## Health, counselling and gym · 1
+
+- **[Counselling](https://www.sbc.edu/office-of-student-life/health-and-wellness/counseling-services/)**: Walk-in in-person mental health counseling on campus provided by Horizon Behavioral Health, covered by Student Life. Free for walk-in appointments Tue/Thu/Fri 12–1 pm; scheduled visits may use insurance. Walk in at lower level of Mills Chapel on Tue, Thu, Fri 12–1 pm. *For: Sweet Briar College students.* Checked 2026-12-31 ✅ 🤖

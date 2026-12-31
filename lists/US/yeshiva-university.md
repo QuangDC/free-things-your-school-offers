@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Yeshiva University
 
-**3 offers** · [School website](https://www.yu.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/yeshiva-university.toml)
+**4 offers** · [School website](https://www.yu.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/yeshiva-university.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -22,3 +22,7 @@ Details for each one are under its field below.
 ## Getting around · 1
 
 - **[Bus, shuttle or transit rides](https://library.yu.edu/katz)**: Rides on a campus shuttle or local public transport. Inter-campus shuttle between Wilf and Beren Campuses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+
+## Health, counselling and gym · 1
+
+- **[Counselling](https://www.yu.edu/student-life/counseling)**: Free, confidential consultations with qualified counsellors to help address student issues or concerns. Book an appointment via the YU Counseling Center page. *For: Yeshiva University students.* Checked 2026-12-31 ✅ 🤖

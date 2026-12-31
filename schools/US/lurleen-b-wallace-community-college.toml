@@ -22,3 +22,24 @@ how = "Open Tutor.com from your Canvas account."
 source = "https://www.lbwcc.edu/current-students/distance-education/student-resources"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Uwill"
+category = "health"
+summary = "Free online teletherapy (up to 3 sessions), crisis connection, and wellness programming through Uwill."
+who = "All Lurleen B. Wallace Community College students"
+how = "Create a profile on Uwill using your college email address."
+limits = "Up to 3 free teletherapy sessions."
+source = "https://www.lbwcc.edu/current-students/saints-care-resources-for-student-success"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free, confidential counselling with full-time college counsellors for academic and personal concerns."
+who = "Lurleen B. Wallace Community College students"
+how = "Contact College Counseling Services (Andalusia and Greenville campuses: 334-493-5333)."
+source = "https://www.lbwcc.edu/current-students/counseling"
+checked = 2026-12-31
+found_by = "script"

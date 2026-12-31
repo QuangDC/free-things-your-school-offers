@@ -12,3 +12,13 @@ limits = "Only the listed Google certificate programs."
 source = "https://www.furman.edu/career-services/career-services/coursera/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Admission to athletics events"
+category = "culture"
+summary = "Free student admission to all Furman University athletics events."
+who = "Furman University students"
+how = "Attend home athletics events at campus venues"
+source = "https://www.furman.edu/campus-life/"
+checked = 2026-12-31
+found_by = "script"

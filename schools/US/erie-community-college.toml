@@ -12,3 +12,13 @@ limits = "In-library loans are up to 2 hours; you need an active network account
 source = "https://libanswers.ecc.edu/faq/352267"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Azure Dev Tools for Teaching"
+category = "software"
+summary = "Free Microsoft development tools for teaching accessed through the SUNY Erie IT portal."
+who = "SUNY Erie Community College students"
+how = "Follow the Azure Dev Tools for Learning instructions in the IT Knowledge Base"
+source = "https://ecc.teamdynamix.com/TDClient/2842/Portal/KB/Category/21801/Computer-Software-and-Printing"
+checked = 2026-12-31
+found_by = "script"

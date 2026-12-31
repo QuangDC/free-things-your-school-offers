@@ -23,3 +23,14 @@ limits = "Available for the duration of study at the university"
 source = "https://cmb.ac.lk/noc/microsoft-office/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free student counselling service for psychosocial support provided by the University of Colombo School of Computing (UCSC)."
+who = "UCSC undergraduate students"
+how = "Contact a Student Counsellor via the UCSC Student Counselling page"
+limits = "Listed for UCSC undergraduate students."
+source = "https://ucsc.cmb.ac.lk/student-counselling/"
+checked = 2026-12-31
+found_by = "script"

@@ -42,3 +42,24 @@ limits = "Up to 5TB of secure online storage."
 source = "https://www.csi.edu/apps/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "OneDrive"
+category = "storage"
+summary = "5 TB of free, secure cloud storage via Microsoft OneDrive while enrolled."
+who = "Active, currently enrolled College of Southern Idaho students"
+how = "Sign in with your CSI network account."
+limits = "5 TB storage. Available for the duration of enrollment."
+source = "https://www.csi.edu/information-technology/students/free-software-for-students.aspx"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Tobacco cessation support"
+category = "health"
+summary = "Free, accessible tobacco treatment programs on campus."
+who = "College of Southern Idaho students and employees"
+how = "Contact Student Services for program details."
+source = "https://www.csi.edu/student-handbook/smoke-free-campus.aspx"
+checked = 2026-12-31
+found_by = "script"

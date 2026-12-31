@@ -39,3 +39,13 @@ who = "Students."
 source = "https://www.gla.ac.uk/study/studentlife/costofliving/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "FutureLearn Campus"
+category = "learning"
+summary = "Free access to short online courses through FutureLearn Campus."
+who = "University of Glasgow students"
+how = "Access via IT software and online tools page"
+source = "https://www.gla.ac.uk/myglasgow/it/softwareandonlinetools/"
+checked = 2026-12-31
+found_by = "script"

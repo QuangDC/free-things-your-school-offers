@@ -51,3 +51,14 @@ how = "Log in to Upswing online; tutoring is available 24/7."
 source = "https://tsu.edu/academics/tigeradvisingandsupport/tutoring.php"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free online Office apps and downloadable desktop apps on up to 5 personal PCs, Macs, and mobile devices, plus OneDrive."
+who = "Texas Southern University students and employees"
+how = "Go to https://Office365.tsu.edu and sign in with your TSU email and password."
+limits = "Up to 5 personally owned PCs, Macs, and mobile devices."
+source = "https://tsu.edu/oit/software/index.php"
+checked = 2026-12-31
+found_by = "script"

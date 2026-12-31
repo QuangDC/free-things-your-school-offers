@@ -12,3 +12,14 @@ limits = "Up to 6 free virtual sessions."
 source = "https://www.bvu.edu/en/online-undergraduate/the-bvu-experience/online-resources/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Outdoor equipment loans (Recreation House)"
+category = "other"
+summary = "Free checkout of kayaks, canoes, paddleboats, camping/fishing supplies, lawn games, and ice skates at Storm Lake."
+who = "Buena Vista University students"
+how = "Visit the Recreation House on the shores of Storm Lake (open 7 days a week)."
+limits = "Seasonal availability (e.g., boats in fall/spring, skates when lake freezes)."
+source = "https://www.bvu.edu/en/undergraduate-on-campus/campus-life/housing--dining/"
+checked = 2026-12-31
+found_by = "script"

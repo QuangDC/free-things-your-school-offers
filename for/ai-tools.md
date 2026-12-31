@@ -3,14 +3,14 @@
 
 **Good for:** Explaining, summarising, coding help. Check your course rules first.
 
-125 offers · 114 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+128 offers · 117 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
 - [GitHub Copilot Student](https://docs.github.com/en/copilot/how-tos/copilot-on-github/set-up-copilot/enable-copilot/set-up-for-students): AI coding assistant with unlimited code completions plus a set allowance for chat and agent use.
 - [Camber Student plan](https://education.github.com/pack): An AI agent for data and scientific work.
 
-## United States · 64 schools
+## United States · 66 schools
 
 - **Alvernia University**: [Grammarly Premium](https://www.alvernia.edu/current-students/academic-success-center) 🤖
 - **Arizona State University**: [ChatGPT Edu](https://ai.asu.edu/ai-tools/chatgpt-edu)
@@ -28,6 +28,7 @@
 - **Claremont McKenna College**: [Google Gemini](https://its.cmc.edu/solutions/ai/gemini.html) 🤖
 - **Dalton State College**: [Grammarly](https://www.daltonstate.edu/academics/student-support/peer-education/) 🤖
 - **Davis & Elkins College**: [Grammarly](https://library.dewv.edu/FormattingPaper_Bibliography) 🤖
+- **Emory University**: [Microsoft Copilot Chat](https://it.emory.edu/catalog/ai_services/commercial_data_protection_for_microsoft.html) 🤖
 - **Florida Atlantic University**: [Grammarly](https://helpdesk.fau.edu/TDClient/2061/Portal/KB/Article/128343/Campus-Licensed-Software) 🤖
 - **Fordham University**: [Grammarly](https://www.fordham.edu/information-technology/standard-software/) 🤖
 - **Georgia Southern University**: [Copilot](https://www.georgiasouthern.edu/offices/it-services/campus-wide-services/software-downloads) 🤖
@@ -64,6 +65,7 @@
 - **University of Alabama at Birmingham**: [Adobe Firefly](https://www.uab.edu/it/home/tech-solutions/adobe) 🤖
 - **University of Colorado Boulder**: [ChatGPT Edu](https://oit.colorado.edu/services/messaging-collaboration/chatgpt-edu) 🤖
 - **University of Connecticut**: [Microsoft Copilot Chat](https://ai.uconn.edu/tools/)
+- **University of Florida**: [Microsoft Copilot](https://ai.ufl.edu/ai-tools/microsoft-copilot/) 🤖
 - **University of Houston**: [Microsoft Copilot](https://www.uh.edu/infotech/services/softwaresc/) 🤖, [Gemini](https://www.uh.edu/infotech/services/softwaresc/) 🤖
 - **University of Illinois Springfield**: [Microsoft Copilot with Data Protection](https://uis.edu/its/services-uis/microsoft-copilot) 🤖
 - **University of Louisville**: [Adobe, Gemini and Copilot software bundle](https://louisville.edu/its/its-students)
@@ -134,9 +136,10 @@
 - **University College Dublin**: [Gemini, NotebookLM and Copilot Chat](https://www.ucd.ie/itservices/ourservices/communicationcollaboration/officeproductivity/aiservices/)
 - **University of Galway**: [Microsoft 365 Copilot](https://www.universityofgalway.ie/copilot/)
 
-## Italy · 1 school
+## Italy · 2 schools
 
 - **Link Campus University**: [Reasy (AI study tool)](https://www.unilink.it/en/students/student-services/inclusive-didactics/study-support-tools-reasy) 🤖
+- **University of Salerno**: [NewFutures AI program (Programma NewFutures: AI)](https://web.unisa.it/) 🤖
 
 ## Jamaica · 1 school
 

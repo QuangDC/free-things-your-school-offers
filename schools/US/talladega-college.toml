@@ -10,3 +10,13 @@ who = "Students."
 source = "https://www.talladega.edu/counseling-wellness-services/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Libby"
+category = "library"
+summary = "Free access to thousands of e-books, audiobooks, and digital magazines through Savery Library's Libby app."
+who = "Talladega College students"
+how = "Download the Libby app or visit the Libby website and sign in with your library credentials."
+source = "https://library.talladega.edu/"
+checked = 2026-12-31
+found_by = "script"

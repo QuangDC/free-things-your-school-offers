@@ -34,3 +34,12 @@ limits = "Must be enrolled in credit courses working toward a degree or certific
 source = "https://www.src.edu/student-services/trio-student-support-services"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Microsoft Office 365 Suite for Spoon River College students."
+who = "Spoon River College students"
+source = "https://www.src.edu/academics/course-schedule-delivery-options/technology-requirements"
+checked = 2026-12-31
+found_by = "script"

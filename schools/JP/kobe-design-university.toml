@@ -12,3 +12,25 @@ limits = "Attendance required; no health certificate without it"
 source = "https://www.kobe-du.ac.jp/support/campuslife/health/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "National art museums entry (国立近代美術館・国立国際美術館)"
+category = "culture"
+summary = "Free admission to permanent collection exhibitions at Kyoto National Museum of Modern Art and National Museum of Art, Osaka."
+who = "Kobe Design University students"
+how = "Present student ID at museum ticket counter"
+limits = "Permanent collection exhibitions free; special/co-hosted exhibitions discounted."
+source = "https://www.kobe-du.ac.jp/support/campuslife/discount/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Hyogo Prefectural Museum entry (兵庫県立美術館)"
+category = "culture"
+summary = "Free admission to collection exhibitions at Hyogo Prefectural Museum of Art and its Oji Branch under the Campus Partner program."
+who = "Kobe Design University students"
+how = "Present student ID at the museum"
+limits = "Collection exhibitions free; special exhibitions discounted."
+source = "https://www.kobe-du.ac.jp/support/campuslife/discount/"
+checked = 2026-12-31
+found_by = "script"

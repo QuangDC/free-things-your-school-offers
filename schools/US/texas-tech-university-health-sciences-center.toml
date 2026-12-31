@@ -20,3 +20,14 @@ how = "Visit the TTUHSC Counseling Center, Room 1A300 in Lubbock, or meet virtua
 source = "https://www.ttuhsc.edu/counseling"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Bookshare"
+category = "library"
+summary = "Free individual Bookshare membership for accessible e-books and read-aloud materials."
+who = "TTUHSC students with a documented disability"
+how = "Create an account, print/send the Proof of Disability Form to Student Disability Services to finalize setup."
+limits = "Requires disability verification. Account sharing is prohibited."
+source = "https://www.ttuhsc.edu/disability/student-resources"
+checked = 2026-12-31
+found_by = "script"

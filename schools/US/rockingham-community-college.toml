@@ -39,3 +39,23 @@ limits = "Students may run Office on up to five machines. Web apps have limited 
 source = "https://rockinghamcc.edu/student-services/technology-support/faq-and-resources/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "LinkedIn Learning"
+category = "learning"
+summary = "Free LinkedIn Learning courses covering communication, Microsoft Office, study strategies, and time management."
+who = "Rockingham Community College students"
+how = "Access through the Eagle Assist student services page"
+source = "https://rockinghamcc.edu/student-services/eagle-assist/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "TimelyCare"
+category = "health"
+summary = "Free 24/7 virtual mental health care including TalkNow, scheduled counseling, self-care content, and peer community."
+who = "Rockingham Community College students"
+how = "Sign up at TimelyCare.com/Rockinghamcc or via the TimelyCare app"
+source = "https://rockinghamcc.edu/student-services/advising-counseling/personal-counseling/"
+checked = 2026-12-31
+found_by = "script"

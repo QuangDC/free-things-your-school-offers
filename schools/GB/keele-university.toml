@@ -29,3 +29,13 @@ who = "Keele students and staff with a Keele email address"
 how = "Sign in to Libby with your Keele University email address and password."
 source = "https://www.keele.ac.uk/library/usingthelibrary/onlineresources/atozofonlineresources/"
 checked = 2026-12-30
+
+[[offers]]
+name = "Spectrum.Life"
+category = "health"
+summary = "Free 24-hour confidential Student Assistance Programme helpline and app covering counselling, stress, anxiety, low mood, and bereavement."
+who = "All Keele University students"
+how = "Contact Spectrum.Life via the helpline or app listed on Welfare and Wellbeing"
+source = "https://www.keele.ac.uk/students/studentsupportandwellbeing/welfareandwellbeing/"
+checked = 2026-12-31
+found_by = "script"

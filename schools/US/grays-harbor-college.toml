@@ -20,3 +20,14 @@ who = "Students."
 source = "https://www.ghc.edu/student-success"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Theater and movie tickets"
+category = "culture"
+summary = "Free tickets to Bishop Center for Performing Arts performances and select movies at the 7th Street Theater."
+who = "Grays Harbor College students"
+how = "Go to the Bishop Center Ticket Booth at least 30 minutes before the show with a current Student ID."
+limits = "Select movies only at 7th Street Theater. Requires current Student ID."
+source = "https://www.ghc.edu/studentlife/free-student-tickets"
+checked = 2026-12-31
+found_by = "script"

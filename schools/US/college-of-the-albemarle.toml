@@ -29,3 +29,43 @@ how = "Contact the COA Cares coordinator in Student Life and Leadership, or use 
 source = "https://www.albemarle.edu/student-resources/findhelp/coa-cares/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Virtual Job Shadow"
+category = "career"
+summary = "Free video-based career exploration and career planning platform for College of The Albemarle students."
+who = "College of The Albemarle students"
+how = "Create an account on Virtual Job Shadow using your @my.albemarle.edu email"
+source = "https://www.albemarle.edu/student-resources/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Student Assistance Program"
+category = "health"
+summary = "Free, confidential assessment, counseling, legal services, and work-life resources for students and household family members."
+who = "COA students and their household family members"
+how = "Access through the Student Resources page"
+source = "https://www.albemarle.edu/student-resources/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Career closet"
+category = "career"
+summary = "Career Closet providing clothing for interviews and other employment needs through COA Cares."
+who = "College of The Albemarle students"
+how = "Access via COA Cares on the Student Resources page"
+source = "https://www.albemarle.edu/student-resources/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "School supplies"
+category = "other"
+summary = "Free school supplies provided to students through the COA Cares program."
+who = "College of The Albemarle students"
+how = "Access via COA Cares on the Student Resources page"
+source = "https://www.albemarle.edu/student-resources/"
+checked = 2026-12-31
+found_by = "script"

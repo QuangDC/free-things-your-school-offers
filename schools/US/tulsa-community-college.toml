@@ -42,3 +42,36 @@ limits = "The offer applies only to current TCC students."
 source = "https://bootcamps.tulsacc.edu/about-tcc/policies-procedures/information-technology-services/instructions"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Campus Connection free rideshare"
+category = "transport"
+summary = "Free Uber vouchers for eligible students traveling between TCC campuses for class and student support."
+who = "Eligible Tulsa Community College students"
+how = "Apply through TCC's Student Help Hub"
+limits = "Strictly for campus-to-campus, class-related travel; based on cost per ride; Uber Voucher terms apply."
+source = "https://www.tulsacc.edu/support/resources/food-transportation/campus-connection-free-campus-campus-rideshare"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Tablets and Wi-Fi hotspots loan"
+category = "hardware"
+summary = "Free loans of tablets and Wi-Fi hotspots for students demonstrating need."
+who = "TCC students who demonstrate need"
+how = "Call Metro Library at 918-595-7172 to check availability before visiting"
+limits = "Supply is extremely limited; first-come, first-served while supplies last."
+source = "https://www.tulsacc.edu/support/devices-internet-access"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free, confidential mental health counseling with a Licensed Professional Counselor, in person or virtually."
+who = "Currently enrolled Tulsa Community College students"
+how = "Schedule an appointment through TCC Wellness Services"
+limits = "Up to 6 sessions; appointment only; non-emergency."
+source = "https://www.tulsacc.edu/support/wellness-services/counseling-services"
+checked = 2026-12-31
+found_by = "script"

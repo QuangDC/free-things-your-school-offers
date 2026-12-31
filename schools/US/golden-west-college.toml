@@ -72,3 +72,14 @@ who = "Enrolled students at Golden West College"
 source = "https://www.goldenwestcollege.edu/tech-support/index.html"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Veteran counseling (Outside the Wire)"
+category = "health"
+summary = "Free mental health and case management services for student veterans transitioning to civilian life via U.S. Vets: Outside the Wire."
+who = "Golden West College student veterans"
+how = "Call (888) 556-9993 or visit the Veterans Resource Center"
+limits = "For student veterans."
+source = "https://www.goldenwestcollege.edu/vrc/vet-counseling/index.html"
+checked = 2026-12-31
+found_by = "script"

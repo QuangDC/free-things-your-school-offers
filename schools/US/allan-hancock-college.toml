@@ -34,3 +34,24 @@ limits = "One hour a week per class; AHC courses only; book 24 hours ahead"
 source = "https://www.hancockcollege.edu/tutoring/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Legal help"
+category = "other"
+summary = "Mentoring and free immigration legal services through the AIM to Dream center."
+who = "Undocumented students, mixed-status families, and allies"
+how = "Visit SMC G-101 or LVC 2-111, or call Ext. 3177 to confirm schedule"
+limits = "Services offered on a rotating schedule."
+source = "https://www.hancockcollege.edu/studentservices/index.php"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "BetterMynd"
+category = "health"
+summary = "Free, unlimited virtual therapy and on-demand crisis counseling via BetterMynd."
+who = "Allan Hancock College students"
+how = "Access through Virtual Mental Health Services on the student services page"
+source = "https://www.hancockcollege.edu/studentservices/index.php"
+checked = 2026-12-31
+found_by = "script"

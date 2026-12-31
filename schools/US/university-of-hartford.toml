@@ -31,3 +31,14 @@ limits = "Only for current students, faculty and staff. Up to 5 personal PCs or 
 source = "https://www.hartford.edu/about/offices-divisions/finance-administration/information-technology-services/office-365.aspx"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Printing"
+category = "printing"
+summary = "Free black-and-white printing and copying (including two-sided) in the Harrison Libraries."
+who = "University of Hartford students, faculty, and staff"
+how = "Print from library networked printers or via wireless printing."
+limits = "Black-and-white only. Color printing is $0.50/page in Mortensen Library (no color copying)."
+source = "https://www.hartford.edu/academics/library/technology/copy-print-scan.aspx"
+checked = 2026-12-31
+found_by = "script"

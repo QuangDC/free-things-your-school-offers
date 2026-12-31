@@ -12,3 +12,14 @@ limits = "The digital bus pass needs an approved Basic Needs application"
 source = "https://www.avc.edu/basic-needs/faq"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Legal help"
+category = "other"
+summary = "Free immigration legal services (family petitions, DACA renewals, visas, citizenship, FOIA) via UFW Foundation / Find Your Ally."
+who = "All AVC students, staff, and faculty"
+how = "Book at findyourally.com; in person first Tuesday of each month (9am–5pm) or virtual"
+limits = "Removal defense and asylum applications not funded (referrals may be provided)."
+source = "https://www.avc.edu/dreamcenter/services"
+checked = 2026-12-31
+found_by = "script"

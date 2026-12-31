@@ -32,3 +32,25 @@ who = "Enrolled Auburn University students"
 source = "https://career.auburn.edu/resources/adobe-auburn/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free individual (1-10 biweekly sessions/year) and group counselling appointments at Student Counseling & Psychological Services."
+who = "Auburn University students"
+how = "Contact Auburn Student Counseling & Psychological Services for an intake appointment."
+limits = "1-10 biweekly individual sessions/year. $50 fee for missed/late-cancelled individual/intake visits (<24h), $25 for group."
+source = "https://scps.auburn.edu/faq/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Psychiatry services"
+category = "health"
+summary = "Free medication consultation with full-time psychiatrists after evaluation and referral."
+who = "Auburn University students evaluated and referred by SCPS, AUMC, or an off-campus provider"
+how = "Be evaluated and referred by an SCPS senior staff clinician, AUMC provider, or off-campus mental health professional."
+limits = "Requires evaluation and referral. $200 fee for missed/late-cancelled (<24h) psychiatric evaluations; $75 for medication checks."
+source = "https://scps.auburn.edu/faq/"
+checked = 2026-12-31
+found_by = "script"

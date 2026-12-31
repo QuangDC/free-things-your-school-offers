@@ -21,3 +21,13 @@ how = "Download the app or register at timelycare.com with your college email."
 source = "https://www.morton.edu/counseling-services"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Food pantry"
+category = "food"
+summary = "Free food, basic groceries, and essentials for students through the Morton College Panther Pantry."
+who = "Morton College students"
+how = "Visit the Panther Pantry on campus"
+source = "https://www.morton.edu/current-students"
+checked = 2026-12-31
+found_by = "script"

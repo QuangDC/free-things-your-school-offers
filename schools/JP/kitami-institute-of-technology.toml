@@ -12,3 +12,47 @@ limits = "Office can be installed on up to 5 personal devices; all data is delet
 source = "https://www.cc.kitami-it.ac.jp/ms365edu/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Laptops for students (ノートパソコン貸与)"
+category = "hardware"
+summary = "Free short-term laptop loan for students who cannot immediately obtain a computer due to financial or other circumstances."
+who = "Kitami Institute of Technology students with financial need"
+how = "Contact the Student Support Division (学生支援課)."
+limits = "Short-term loan only; 2 laptops available."
+source = "https://www.kitami-it.ac.jp/campuslife/kyouikukatei/byod/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Anti-virus software (ウイルス対策ソフト)"
+category = "software"
+summary = "Free anti-virus software provided to students while enrolled."
+who = "Kitami Institute of Technology students"
+how = "Access through the Information Processing Center (情報処理センター) site."
+limits = "While enrolled."
+source = "https://www.kitami-it.ac.jp/campuslife/kyouikukatei/byod/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "MATLAB"
+category = "software"
+summary = "Free MATLAB numerical analysis software provided to students while enrolled."
+who = "Kitami Institute of Technology students"
+how = "Access through the Information Processing Center (情報処理センター) site."
+limits = "While enrolled."
+source = "https://www.kitami-it.ac.jp/campuslife/kyouikukatei/byod/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "KitCloud"
+category = "storage"
+summary = "Free university cloud storage service provided to students while enrolled."
+who = "Kitami Institute of Technology students"
+how = "Access through the Information Processing Center (情報処理センター) site."
+limits = "While enrolled."
+source = "https://www.kitami-it.ac.jp/campuslife/kyouikukatei/byod/"
+checked = 2026-12-31
+found_by = "script"

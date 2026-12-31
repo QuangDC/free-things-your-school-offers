@@ -11,3 +11,55 @@ how = "Walk in: Cranford, MacDonald Hall A104, or Elizabeth, Kellogg Building 11
 source = "https://www.ucc.edu/campus-life/student-services/owls-career-closet/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Flourish Plus"
+category = "health"
+summary = "Free access to Flourish Plus mental health and wellness app with self-help tools, Sunnie AI recommendations, and UCNJ community."
+who = "All UCNJ students, faculty, and eligible staff"
+how = "Download from myflourish.ai/ucc via App Store or Google Play"
+source = "https://www.ucc.edu/campus-life/student-services/FLOURISH/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Uwill"
+category = "health"
+summary = "Free immediate access to teletherapy, direct crisis connection, and wellness programming via Uwill."
+who = "Registered UCNJ students"
+how = "Register on Uwill with your school email and book a session"
+source = "https://www.ucc.edu/campus-life/student-services/mental-health-services/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "TalkCampus"
+category = "health"
+summary = "Free access to the TalkCampus mental health peer support app for registered UCNJ students."
+who = "Registered UCNJ students"
+how = "Access through UCNJ Mental Health Services"
+source = "https://www.ucc.edu/campus-life/student-services/mental-health-services/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "YMCA membership"
+category = "other"
+summary = "Free YMCA membership each semester for UCNJ Elizabeth campus students."
+who = "Current UCNJ students at the Elizabeth campus"
+how = "Show your current schedule and student ID at the YMCA to create/renew an account"
+limits = "Elizabeth campus students only; valid one semester at a time, renew with ID and schedule."
+source = "https://www.ucc.edu/campus-life/college-life/campus-recreation-fitness/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Grubpass meal vouchers"
+category = "food"
+summary = "Free on-campus meal vouchers for UCNJ students needing assistance purchasing meals."
+who = "UCNJ students in need of meal assistance"
+how = "Submit an application reviewed by the Office of Social Work Services"
+limits = "Application reviewed by Office of Social Work Services."
+source = "https://www.ucc.edu/campus-life/student-services/grubpass/"
+checked = 2026-12-31
+found_by = "script"

@@ -12,3 +12,13 @@ limits = "Amounts match the length of the treatment"
 source = "https://www.ungs.edu.ar/bienestar/salud/medicamentos-gratuitos"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Sports workshops (Talleres de Iniciación Deportiva)"
+category = "other"
+summary = "Free introductory sports workshops and recreational activities for the university community."
+who = "UNGS students, graduates, and staff"
+how = "Join via the Dirección General de Bienestar Universitario"
+source = "https://www.ungs.edu.ar/bienestar/deportes/actividad-fisica-recreacion-y-deportes"
+checked = 2026-12-31
+found_by = "script"

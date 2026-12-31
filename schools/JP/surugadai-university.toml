@@ -23,3 +23,14 @@ limits = "Personal-device use needs an application and must meet set conditions.
 source = "https://www.surugadai.ac.jp/student.html"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Campus shuttle bus (スクールバス)"
+category = "transport"
+summary = "Free school bus service between Motokaji, Higashi-Hanno (East Exit), and Kaneko stations and the campus."
+who = "Surugadai University students and anyone visiting the university"
+how = "Board at Motokaji, Higashi-Hanno (East Exit), or Kaneko stations; check timetable online."
+limits = "Hanno station route was discontinued at the end of FY2024."
+source = "https://www.surugadai.ac.jp/campuslife/bus.html"
+checked = 2026-12-31
+found_by = "script"

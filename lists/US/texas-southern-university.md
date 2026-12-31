@@ -1,19 +1,23 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Texas Southern University
 
-**5 offers** · [School website](https://www.tsu.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/texas-southern-university.toml)
+**6 offers** · [School website](https://www.tsu.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/texas-southern-university.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 1
+## Software and subscriptions · 2
 
-[LinkedIn Learning](https://cpc.tsu.edu/resources/linkedin-learning/)
+[LinkedIn Learning](https://cpc.tsu.edu/resources/linkedin-learning/), [Microsoft 365](https://tsu.edu/oit/software/index.php)
 
 Details for each one are under its field below.
 
 ## Business, economics and marketing · 1
 
 - **[LinkedIn Learning](https://cpc.tsu.edu/resources/linkedin-learning/)**: Online video courses on business, software and creative skills. Log in to LinkedIn Learning with your TSU single sign-on. *For: Students and alumni.* Also for: Help with classes, Finding a job. Checked 2026-12-30 ✅ 🤖
+
+## Papers, notes and storage · 1
+
+- **[Microsoft 365](https://tsu.edu/oit/software/index.php)**: Free online Office apps and downloadable desktop apps on up to 5 personal PCs, Macs, and mobile devices, plus OneDrive. Up to 5 personally owned PCs, Macs, and mobile devices. Go to https://Office365.tsu.edu and sign in with your TSU email and password. *For: Texas Southern University students and employees.* Checked 2026-12-31 ✅ 🤖
 
 ## Laptops and equipment to borrow · 1
 

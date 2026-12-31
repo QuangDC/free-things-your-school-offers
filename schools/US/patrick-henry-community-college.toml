@@ -12,3 +12,14 @@ limits = "Math Lab is for students enrolled in a P&HCC math class."
 source = "https://www.patrickhenry.edu/student-resources/academic-services/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Food pantry"
+category = "food"
+summary = "Free food pantry stocked with non-perishable foods and hygiene items for enrolled students."
+who = "Any currently enrolled Patrick & Henry Community College student"
+how = "Drop by Walker Building basement Room 135, or call or email first to check eligibility."
+limits = "Once every 30 days."
+source = "https://www.patrickhenry.edu/student-resources/student-success-center/patriot-pantry/"
+checked = 2026-12-31
+found_by = "script"

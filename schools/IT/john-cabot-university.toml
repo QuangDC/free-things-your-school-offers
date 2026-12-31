@@ -12,3 +12,14 @@ limits = "Short-term sessions on campus; included in tuition."
 source = "https://www.johncabot.edu/counseling-and-mental-health/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "On-campus doctor"
+category = "health"
+summary = "Free in-person consultations with an on-campus doctor during the term."
+who = "Currently enrolled John Cabot University students"
+how = "Schedule an appointment via the JCU app; email the health office with questions."
+limits = "Available starting the first week of classes (e.g. Summer II: Wed 3:00-7:00 pm); not offered when no classes are in session."
+source = "https://www.johncabot.edu/student-life/campus-services/health-wellbeing"
+checked = 2026-12-31
+found_by = "script"

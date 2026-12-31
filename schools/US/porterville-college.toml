@@ -43,3 +43,13 @@ who = "Porterville College students"
 source = "https://www.portervillecollege.edu/programs-and-classes/innovation-centers/business-innovation-center/build-business-101.html"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Legal help"
+category = "other"
+summary = "Free immigration legal services (DACA renewals, citizenship, visas, FOIA, eligibility consultations) via Find Your Ally."
+who = "Porterville College students and staff"
+how = "Schedule a virtual or in-person appointment at findyourally.com"
+source = "https://www.portervillecollege.edu/student-services/dreamers-success-center/free-legal-immigration-services.html"
+checked = 2026-12-31
+found_by = "script"

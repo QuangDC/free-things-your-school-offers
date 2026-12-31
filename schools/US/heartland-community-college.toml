@@ -52,3 +52,13 @@ who = "Heartland Community College students"
 source = "https://www.heartland.edu/success/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Tobacco cessation kit"
+category = "health"
+summary = "Free tobacco cessation kit available from Student Counseling Services."
+who = "Heartland Community College students"
+how = "Pick up a kit from Student Counseling Services in SCB 2400."
+source = "https://www.heartland.edu/tobaccoFree/index.html"
+checked = 2026-12-31
+found_by = "script"

@@ -33,3 +33,13 @@ limits = "Inter-campus shuttle between Wilf and Beren Campuses."
 source = "https://library.yu.edu/katz"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free, confidential consultations with qualified counsellors to help address student issues or concerns."
+who = "Yeshiva University students"
+how = "Book an appointment via the YU Counseling Center page."
+source = "https://www.yu.edu/student-life/counseling"
+checked = 2026-12-31
+found_by = "script"

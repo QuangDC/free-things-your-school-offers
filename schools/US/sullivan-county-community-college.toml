@@ -12,3 +12,12 @@ limits = "The Learning Commons is open September to May."
 source = "https://sunysullivan.edu/tutoring/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free, confidential personal counselling and psycho-educational workshops on stress, relationships, and coping."
+who = "SUNY Sullivan students"
+source = "https://sunysullivan.edu/personal-counseling/"
+checked = 2026-12-31
+found_by = "script"

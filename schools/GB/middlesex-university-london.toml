@@ -39,3 +39,13 @@ who = "Students."
 source = "https://www.mdx.ac.uk/student-life/london-campus-life/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "MDXSU advice and support"
+category = "other"
+summary = "Free, confidential, and independent Students' Union advice and support for academic issues and other challenges."
+who = "Middlesex University students"
+how = "Contact MDXSU Advice and Support"
+source = "https://www.mdx.ac.uk/student-life/london-campus-life/students-union/"
+checked = 2026-12-31
+found_by = "script"

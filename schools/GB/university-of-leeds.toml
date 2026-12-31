@@ -31,3 +31,13 @@ how = "Register for a free account with your University email via the Library's 
 limits = "The page says many articles, not all of them."
 source = "https://library.leeds.ac.uk/directory_record/1242/financial-times"
 checked = 2026-12-30
+
+[[offers]]
+name = "Meningitis B vaccine"
+category = "health"
+summary = "Free meningitis B vaccine booking for students."
+who = "University of Leeds students"
+how = "Book via the University of Leeds student portal link."
+source = "https://students.leeds.ac.uk/#International-students"
+checked = 2026-12-31
+found_by = "script"

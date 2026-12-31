@@ -21,3 +21,46 @@ limits = "For students in need; products depend on availability"
 source = "https://www.abac.edu/campus_life/pantry.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Intramural sports"
+category = "other"
+summary = "Free intramural sports including basketball, bowling, softball, pickleball, flag football, soccer, tennis, and more."
+who = "All current ABAC students"
+how = "Join as a group or individual through ABAC Campus Recreation."
+limits = "Voluntary participation."
+source = "https://studenthandbook.catalog.abac.edu/studentlife/recreation"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Lake Baldwin fishing permit"
+category = "other"
+summary = "Free ABAC fishing permit for bass fishing at Lake Baldwin, exclusively for enrolled students."
+who = "Enrolled ABAC students"
+how = "Obtain the ABAC fishing permit from the ABAC Wildlife Society in the Yow Building."
+limits = "State fishing license also required. Daylight to dark only."
+source = "https://studenthandbook.catalog.abac.edu/studentlife/recreation"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Uwill"
+category = "health"
+summary = "Free teletherapy, 24/7 mental health crisis line, and wellness programming online."
+who = "ABAC students"
+how = "Register with your ABAC email on Uwill or call the 24/7 crisis line at 833-646-1526."
+limits = "Up to 3 teletherapy sessions."
+source = "https://www.abac.edu/campus_life/wellness-safety/counseling-center.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Home athletic events"
+category = "culture"
+summary = "Free admission to all ABAC home intercollegiate athletic contests."
+who = "Full-time ABAC students"
+limits = "Full-time students only."
+source = "https://catalog.abac.edu/student-services/athletic-programs"
+checked = 2026-12-31
+found_by = "script"

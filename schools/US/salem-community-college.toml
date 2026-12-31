@@ -12,3 +12,56 @@ limits = "Limited quantity; in-library use or short rental."
 source = "https://www.salemcc.edu/library"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free, confidential, short-term individual and group mental health counseling in person during office hours."
+who = "Current Salem Community College students"
+how = "Book an appointment with Wendy Decker via the Student Life page"
+limits = "Typically 30–50 min sessions; in-person during office hours only (no after-hours crisis counseling)."
+source = "https://www.salemcc.edu/current-students/student-life"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Uwill"
+category = "health"
+summary = "Free mental health telehealth platform connecting students with licensed counselors, plus a crisis connection line."
+who = "Salem Community College students"
+how = "Use Uwill online or call crisis connection line 833-646-1526"
+source = "https://www.salemcc.edu/current-students/student-life"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "TalkCampus"
+category = "health"
+summary = "Free 24/7/365 worldwide peer support network connecting students experiencing challenging moments."
+who = "Salem Community College students with an SCC email"
+how = "Sign up using your SCC student email address"
+limits = "Requires SCC student email."
+source = "https://www.salemcc.edu/current-students/student-life"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Food pantry"
+category = "food"
+summary = "Free non-perishable food, toiletries, hygiene products, and essentials through Oak Essentials."
+who = "Salem Community College students in need"
+how = "Email OakEssentials@salemcc.edu or visit Student Services front desk in Donaghay Hall"
+source = "https://www.salemcc.edu/current-students/student-life"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Museum passes"
+category = "culture"
+summary = "Free check-out museum passes to Penn Museum, Delaware Art Museum, and Pennsylvania Academy of the Fine Arts."
+who = "SCC students and staff with a current ID"
+how = "Check out passes at the SCC Library with your current ID"
+limits = "Requires current SCC ID."
+source = "https://www.salemcc.edu/library/museum-pass-program"
+checked = 2026-12-31
+found_by = "script"

@@ -3,9 +3,9 @@
 
 **Good for:** Textbooks, articles and databases you would otherwise pay for.
 
-274 offers · 260 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+283 offers · 268 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
-## United States · 71 schools
+## United States · 77 schools
 
 - **Albert Einstein College of Medicine**: [Interlibrary loan](https://library.einsteinmed.edu/FAQs) 🤖
 - **Albright College**: [Interlibrary Loan](https://library.albright.edu/interlibraryloan) 🤖
@@ -18,9 +18,12 @@
 - **Bryan College**: [Interlibrary loan](https://library.bryan.edu/ill) 🤖
 - **Bryn Athyn College**: [Interlibrary loan](https://brynathyn.edu/swedenborg-library/interlibrary-loan.html) 🤖
 - **Cairn University**: [Interlibrary Loan](https://libguides.cairn.edu/about/ILL) 🤖
+- **Canada College**: [Digital textbooks](https://www.canadacollege.edu/library/index.php) 🤖
 - **Central Virginia Community College**: [Interlibrary loan](https://centralvirginia.edu/library-policies) 🤖
 - **Chowan University**: [Interlibrary loan](https://libguides.chowan.edu/ill) 🤖
 - **City Vision University**: [Gale OneFile databases (LIRN)](https://www.cityvision.edu/library/) 🤖
+- **College of the Redwoods**: [Zero Cost Textbooks](https://www.redwoods.edu/academics/library/index.php) 🤖
+- **College of the Siskiyous**: [Library book mailing](https://www.siskiyous.edu/library/faq.htm) 🤖, [Book bank](https://www.siskiyous.edu/library/textbooks.htm) 🤖
 - **Columbia College**: [PASCAL Delivers library delivery](https://libguides.columbiasc.edu/LibraryResourceSharing) 🤖
 - **Community College of Beaver County**: [Beaver County Library System card](https://ccbc.edu/bclibrarys/) 🤖
 - **Concordia University Chicago**: [Interlibrary loan](https://catalog.cuchicago.edu/undergraduate/student-services/library-services/) 🤖
@@ -63,6 +66,7 @@
 - **Roseman University of Health Sciences**: [Interlibrary loan](https://infoguides.roseman.edu/Access) 🤖
 - **Rush University**: [Interlibrary Loan](https://library.rush.edu/borrowing/ill) 🤖
 - **Saint Francis University**: [Interlibrary loan](https://libguides.francis.edu/c.php?g=1131657&p=8261090) 🤖
+- **Sam Houston State University**: [TexShare Card](https://www.shsu.edu/academics/library/services/undergraduate-student-services) 🤖
 - **Samuel Merritt University**: [Interlibrary loan delivery](https://www.samuelmerritt.edu/library/site-and-remote-access) 🤖
 - **Southeastern Oklahoma State University**: [Interlibrary loan](https://www.se.edu/library/library-faqs/) 🤖
 - **Southern Arkansas University Tech**: [Interlibrary loan](https://www.sautech.edu/rocket-success-center) 🤖
@@ -70,6 +74,8 @@
 - **St. Joseph's College (ME)**: [Interlibrary loan](https://www.sjcme.edu/academics/library/interlibrary-loan/) 🤖
 - **St. Mary's Seminary and University**: [Interlibrary loan](https://stmarys.edu/the-knott-library/information-policies/about-the-library-policies/) 🤖
 - **Tabor College**: [Rental textbooks](https://tabor.edu/undergraduate/student-life/fast-pass/) 🤖
+- **Talladega College**: [Libby](https://library.talladega.edu/) 🤖
+- **Texas Tech University-Health Sciences Center**: [Bookshare](https://www.ttuhsc.edu/disability/student-resources) 🤖
 - **University of New Hampshire**: [Library of Things, including a telescope](https://library.unh.edu/services/computers-printing/equipment)
 - **University of San Francisco**: [Interlibrary loan](https://library.usfca.edu/delivery/ill) 🤖
 - **University of the West**: [Interlibrary loan](https://lib.uwest.edu/services-requests/document-delivery-interlibrary-loan) 🤖
@@ -84,10 +90,11 @@
 - **Charles Darwin University**: [Library books by post](https://www.cdu.edu.au/launchpad/student-life/online-student%E2%80%99s-guide-library) 🤖
 - **Mary Andrews College**: [Perlego](https://www.mac.edu.au/library) 🤖
 
-## United Kingdom · 5 schools
+## United Kingdom · 6 schools
 
 - **Harper Adams University**: [Libby](https://www.harper-adams.ac.uk/university-life/library/9/databases/) 🤖
 - **Keele University**: [Libby eBooks and eMagazines](https://www.keele.ac.uk/library/usingthelibrary/onlineresources/atozofonlineresources/)
+- **Newcastle University**: [Gartner](https://www.ncl.ac.uk/itservice/) 🤖
 - **Plymouth Marjon University**: [Interlibrary loan](https://www.marjon.ac.uk/student-life/library/interlibrary-loans-and-sconul/) 🤖
 - **University of Hertfordshire**: [Libby e-books, interlibrary loans and no overdue fines](https://ask.herts.ac.uk/lrc-services-and-support-to-help-reduce-costs)
 - **University of Oxford**: [Bodleian online library from anywhere](https://www.bodleian.ox.ac.uk/services/remote-access)
@@ -133,10 +140,11 @@
 
 - **Université de Yaoundé I**: [ScienceDirect](https://uy1.uninet.cm/lacces-a-sciencedirect-dorenavant-gratis-pour-etudiants-et-enseignants-de-luyi/) 🤖
 
-## Canada · 8 schools
+## Canada · 9 schools
 
 - **Ambrose University**: [Library mail delivery](https://ambrose.edu/library/) 🤖
 - **Justice Institute of British Columbia**: [Library book mailing](https://libguides.jibc.ca/whats-new) 🤖
+- **Lethbridge College**: [Alberta Library Card](https://lethpolytech.ca/departments/buchanan-library/student-support) 🤖
 - **NorQuest College**: [Edmonton Public Library L-Pass](https://www.norquest.ca/student-services/library/my-library-account/) 🤖
 - **St. Paul University**: [Mango Languages online courses via library](https://ustpaul.ca/en/jean-leon-allie-library-and-archives/) 🤖
 - **University Canada West**: [SAGE Business Cases](https://www.ucanwest.ca/academics/library/resources) 🤖

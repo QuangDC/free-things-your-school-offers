@@ -12,3 +12,13 @@ limits = "Solution-focused sessions; no 24-hour access, so not for emergencies."
 source = "https://cccneb.edu/success/wellbeing/counseling/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Food pantry"
+category = "food"
+summary = "Four free and anonymous food and hygiene pantries for college students."
+who = "Central Community College students"
+how = "Contact your campus pantry coordinator listed on the Food & Hygiene Pantries page (e.g., Columbus: 402-562-1257; Grand Island: 308-398-7378)."
+source = "https://cccneb.edu/success/wellbeing/pantry/"
+checked = 2026-12-31
+found_by = "script"

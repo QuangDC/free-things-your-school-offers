@@ -22,3 +22,33 @@ limits = "No proof of financial need needed; stock depends on donations; visits 
 source = "https://www.sfc.edu/student-life/sfc-resource-pantry"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Free tutoring, writing coaching across all subjects, and learning support in person or online via Zoom."
+who = "Any St. Francis College student"
+how = "Book an appointment by emailing the Center for Learning and Leadership"
+source = "https://www.sfc.edu/student-life/cll/academic-resource-and-success-coaching-office"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "StudentLingo workshops"
+category = "learning"
+summary = "Free 24/7 online academic and career success workshops covering time management, study strategies, goal setting, and career exploration."
+who = "All St. Francis College students"
+how = "Access through the Undergraduate Student Hub"
+source = "https://www.sfc.edu/student-life/undergraduate-student-plaza"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "LinkedIn Learning"
+category = "learning"
+summary = "Free unlimited access to LinkedIn Learning's library of 16,000+ courses, certificates, and instructional content."
+who = "All SFC students, faculty, and staff"
+how = "Access via Center for Career Exploration"
+source = "https://www.sfc.edu/student-life/center-for-career-exploration"
+checked = 2026-12-31
+found_by = "script"

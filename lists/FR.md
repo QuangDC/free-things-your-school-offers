@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # France
 
-**139 offers · 74 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**145 offers · 74 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
@@ -70,10 +70,10 @@ Press a school to see what it offers, sorted by field of study.
 - **[Université Marie et Louis Pasteur](FR/universite-marie-et-louis-pasteur.md)** · 6 offers
 - **[Université Paris 8 Vincennes-Saint-Denis](FR/universite-paris-8-vincennes-saint-denis.md)** · 5 offers
 - **[Université Paris-Saclay](FR/universite-paris-saclay.md)** · 4 offers, 2 software and subscriptions
-- **[Université Polytechnique Hauts-de-France](FR/universite-polytechnique-hauts-de-france.md)** · 1 offer
+- **[Université Polytechnique Hauts-de-France](FR/universite-polytechnique-hauts-de-france.md)** · 2 offers
 - **[Université Savoie Mont Blanc](FR/universite-savoie-mont-blanc.md)** · 3 offers, 1 software and subscriptions
 - **[Université Sorbonne Nouvelle](FR/universite-sorbonne-nouvelle.md)** · 4 offers
-- **[Université Sorbonne Paris Nord](FR/universite-sorbonne-paris-nord.md)** · 1 offer
+- **[Université Sorbonne Paris Nord](FR/universite-sorbonne-paris-nord.md)** · 6 offers
 - **[Université Toulouse - Jean Jaurès](FR/universite-toulouse-jean-jaures.md)** · 1 offer
 - **[Villa Arson](FR/villa-arson.md)** · 1 offer
 - **[École des hautes études internationales et politiques](FR/ecole-des-hautes-etudes-internationales-et-politiques.md)** · 1 offer, 1 software and subscriptions

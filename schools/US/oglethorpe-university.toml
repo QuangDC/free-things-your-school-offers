@@ -34,3 +34,13 @@ limits = "10 pm to 6 am only; MARTA fares are not free (discounted cards at the 
 source = "https://oglethorpe.edu/life/things-to-do/things-to-do-around-atlanta/transportation/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Printing"
+category = "printing"
+summary = "Free double-sided laser printing on library networked printers."
+who = "Members of the Oglethorpe University community"
+how = "Use the library networked laser printers."
+source = "https://oglethorpe.edu/academics/library/library-policies/"
+checked = 2026-12-31
+found_by = "script"

@@ -11,3 +11,24 @@ how = "Choose a class from the sports offer linked on the page."
 source = "https://www.unibe.ch/studium/auf_einen_blick/index_ger.html"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Office 365 desktop download or online apps and OneDrive for Business via the Office Benefit Program."
+who = "University of Bern students and staff with a valid Campus Account and Mailbox"
+how = "Log in to the Microsoft Portal using your Campus Account."
+limits = "Cloud services not recommended for personal data. Students can choose download or online version."
+source = "https://www.unibe.ch/university/campus_and_infrastructure/rund_um_computer/soft_und_hardware/software/microsoft_office/index_eng.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "GitHub Enterprise"
+category = "software"
+summary = "Free centrally hosted GitHub Enterprise Cloud & Server for source code versioning and software project management."
+who = "University of Bern students and interested institutes"
+limits = "GitHub Copilot is paid (standard GitHub Pro is free separately for students)."
+source = "https://www.unibe.ch/universitaet/campus__und__infrastruktur/rund_um_computer/soft_und_hardware/software/github_enterprise/index_ger.html"
+checked = 2026-12-31
+found_by = "script"

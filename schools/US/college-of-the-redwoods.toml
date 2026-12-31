@@ -23,3 +23,13 @@ limits = "Needs a CR student account."
 source = "https://www.redwoods.edu/online/online-readiness/index.php"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Zero Cost Textbooks"
+category = "library"
+summary = "No-cost electronic textbooks (and print copies in many cases) available to College of the Redwoods students."
+who = "College of the Redwoods students"
+how = "Access electronically via the library website or check the library for print copies"
+source = "https://www.redwoods.edu/academics/library/index.php"
+checked = 2026-12-31
+found_by = "script"

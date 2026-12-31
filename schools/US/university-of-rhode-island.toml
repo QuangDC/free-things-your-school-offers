@@ -31,3 +31,13 @@ limits = "Up to five installations per user."
 source = "https://its.uri.edu/services/945d3e053d288718a2a58e4f6ea7aa62f16ca4cc45/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Teletherapy (Telus)"
+category = "health"
+summary = "Free teletherapy in over 60 languages from anywhere in the world, plus virtual fitness classes via Telus."
+who = "University of Rhode Island students"
+how = "Download the Telus app or call 844-584-1027."
+source = "https://web.uri.edu/counseling/"
+checked = 2026-12-31
+found_by = "script"

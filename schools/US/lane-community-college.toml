@@ -45,3 +45,13 @@ limits = "Limited number; checkout at the beginning of each term."
 source = "https://library.lanecc.edu/technology"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Free in-person and online tutoring for Lane Community College students."
+who = "Lane Community College students"
+how = "Access via Lane Community College tutoring services"
+source = "https://www.lanecc.edu/programs-academics/academic-departments/business-technology-and-trades/business-department"
+checked = 2026-12-31
+found_by = "script"

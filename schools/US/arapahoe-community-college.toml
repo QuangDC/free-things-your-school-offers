@@ -31,3 +31,14 @@ how = "Look for Zoom under Tips & Troubleshooting in the Training and Technology
 source = "https://www.arapahoe.edu/campus-community/technology-acc"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "BetterMynd"
+category = "health"
+summary = "Online therapy sessions, free self-help resources, and free group workshops for Arapahoe Community College students."
+who = "All Arapahoe Community College students"
+how = "Sign up for BetterMynd; contact the Dean of Students Office (303-797-5730) or counseling.services@arapahoe.edu for session credits."
+limits = "Session credits must be requested through the Dean of Students Office."
+source = "https://www.arapahoe.edu/advising-support/student-support/dean-students/counseling-services"
+checked = 2026-12-31
+found_by = "script"

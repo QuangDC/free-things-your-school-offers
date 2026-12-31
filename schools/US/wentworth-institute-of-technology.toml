@@ -21,3 +21,24 @@ limits = "One-on-one sessions need a booked time slot."
 source = "https://wit.edu/accelerate"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "LinkedIn Learning"
+category = "learning"
+summary = "Free access to over 5,000 on-demand courses on business, creative, and technology skills."
+who = "Wentworth Institute of Technology faculty, staff, and students"
+how = "Use the LinkedIn Learning sign-in link on the ATLAS technology page."
+source = "https://sites.wit.edu/atlas/technology/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free, confidential short-term mental health counselling and weekday drop-in triage consultations."
+who = "All enrolled Wentworth undergraduate and graduate students"
+how = "Call 617-989-4390 or visit the Center for Wellness in Williston Hall 202 (M-F 8:30 am-4:30 pm)."
+limits = "Short-term basis as determined by individual need. Drop-in hours 11 am-12 pm and 3-4 pm weekdays."
+source = "https://wit.edu/student-life/health-wellness/counseling"
+checked = 2026-12-31
+found_by = "script"

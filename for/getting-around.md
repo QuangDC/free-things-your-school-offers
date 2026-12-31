@@ -3,9 +3,9 @@
 
 **Good for:** Buses, trains, shuttles, bikes and safe rides home.
 
-458 offers · 440 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+467 offers · 447 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
-## United States · 306 schools
+## United States · 310 schools
 
 - **Adirondack Community College**: [Bus, shuttle or transit rides](https://www.sunyacc.edu/campus-life/commuting-and-parking) 🤖
 - **Alamo Colleges District**: [VIA U-PASS](https://www.alamo.edu/VIA)
@@ -36,6 +36,7 @@
 - **California State Polytechnic University, Pomona**: [Foothill Transit Class Pass](https://www.cpp.edu/transportation/classpass.shtml)
 - **California State University**: [Bus, shuttle or transit rides](https://www.csueastbay.edu/parking/alt-trans/commuter-corner.html) 🤖
 - **California State University Monterey Bay**: [Bus, shuttle or transit rides](https://csumb.edu/transportation/) 🤖
+- **California State University, Chico**: [B-Line bus pass](https://www.csuchico.edu/about/office/information-technology/services/spaces/help-desk.shtml) 🤖
 - **California State University, Long Beach**: [Bike U-lock for registering your bike](https://www.csulb.edu/university-police/bike-u-lock-program)
 - **California State University, San Bernardino**: [Bus, shuttle or transit rides](https://www.csusb.edu/parking/transportation-services) 🤖
 - **Campbellsville University**: [Campus shuttle](https://www.campbellsville.edu/academics/academic-affairs/basc/student-success-and-retention/index.html) 🤖
@@ -107,6 +108,7 @@
 - **Gulf Coast State College**: [Bus, shuttle or transit rides](https://www.gulfcoast.edu/current-students/index.html) 🤖
 - **Hartnell College**: [Bus, shuttle or transit rides](https://www.hartnell.edu/support/osl/mst.html) 🤖
 - **Hartwick College**: [Bus, shuttle or transit rides](https://www.hartwick.edu/campus-life/around-oneonta/transportation-places-local-events/) 🤖
+- **Hastings College**: [Bike tune-up program (Bronco Bikes)](https://www.hastings.edu/student-life/getting-around-campus/bronco-bikes/) 🤖
 - **Hawkeye Community College**: [Bus, shuttle or transit rides](https://www.hawkeyecollege.edu/students/resources/shuttle) 🤖
 - **Heartland Community College**: [Bus, shuttle or transit rides](https://www.heartland.edu/about/transportation.html) 🤖
 - **Illinois State University**: [Connect Transit bus rides](https://deanofstudents.illinoisstate.edu/services/offcampus/resources/)
@@ -246,7 +248,8 @@
 - **Tiffin University**: [Airport shuttle to Detroit (DTW)](https://www.tiffin.edu/life-at-tu/airport-shuttle-service/) 🤖
 - **Towson University**: [Bus, shuttle or transit rides](https://www.towson.edu/transportation/shuttle/) 🤖
 - **Trinity College**: [Bus, shuttle or transit rides](https://www.trincoll.edu/studentlife/transportation/) 🤖
-- **Tulsa Community College**: [Bus, shuttle or transit rides](https://www.tulsacc.edu/experience/student-life) 🤖
+- **Tulsa Community College**: [Bus, shuttle or transit rides](https://www.tulsacc.edu/experience/student-life) 🤖, [Campus Connection free rideshare](https://www.tulsacc.edu/support/resources/food-transportation/campus-connection-free-campus-campus-rideshare) 🤖
+- **Tuskegee University**: [Non-emergency medical transport](https://www.tuskegee.edu/student-affairs/student-health.html) 🤖
 - **Uniformed Services University of the Health Sciences**: [Metro rides (active duty students)](https://www.usuhs.edu/campus-life) 🤖
 - **University of Arkansas**: [Safe Ride and Razorback Transit](https://librariesblog.uark.edu/free-resources-at-the-university-of-arkansas-i-wish-i-knew-about-as-a-freshman/)
 - **University of California, Los Angeles**: [Bus, shuttle or transit rides](https://transportation.ucla.edu/getting-to-ucla/public-transit) 🤖
@@ -309,10 +312,11 @@
 - **Western Technical College**: [Bus, shuttle or transit rides](https://www.westerntc.edu/maps-and-parking/parking/alternative-transportation-options) 🤖
 - **Westminster University**: [UTA bus and TRAX access](https://westminsteru.edu/student-life/residence-life/packing-list.html) 🤖, [Bike rentals (Bike Collective)](https://westminsteru.edu/student-life/residence-life/packing-list.html) 🤖
 - **William Paterson University**: [Bus, shuttle or transit rides](https://www.wpunj.edu/commuter/) 🤖
-- **Winona State University**: [Bus, shuttle or transit rides](https://www.winona.edu/winona-campus/shuttle-service/) 🤖
+- **Winona State University**: [Bus, shuttle or transit rides](https://www.winona.edu/winona-campus/shuttle-service/) 🤖, [Bike checkout](https://www.winona.edu/student-life/student-union/) 🤖
 - **Worcester Polytechnic Institute**: [Bus, shuttle or transit rides](https://www.wpi.edu/student-experience/resources) 🤖
 - **Wright State University**: [Bus, shuttle or transit rides](https://www.wright.edu/facility-operations/transportation) 🤖
 - **Yeshiva University**: [Bus, shuttle or transit rides](https://library.yu.edu/katz) 🤖
+- **Youngstown State University**: [Campus safety escort](https://ysu.edu/student-counseling-services/get-motivated) 🤖
 
 ## Australia · 8 schools
 
@@ -366,6 +370,10 @@
 - **Universidad Nacional de Salta**: [Student bus pass (SAETA)](https://www.unsa.edu.ar/estudiantes/) 🤖
 - **Universidad Nacional del Oeste**: [Student bus trips (Boleto Estudiantil)](https://uno.edu.ar/estudiantes-uno/boleto-estudiantil.html) 🤖
 
+## Bangladesh · 1 school
+
+- **International University of Business Agriculture and Technology**: [Campus shuttle bus](https://iubat.edu/student/) 🤖
+
 ## Brazil · 3 schools
 
 - **Universidade do Extremo Sul Catarinense**: [Campus bikes (Bicicletas)](https://www.unesc.net/en/sou-estudante-graduacao) 🤖
@@ -404,9 +412,10 @@
 
 - **ESSEC Business School**: [Rabat campus shuttle (navettes)](https://www.essec.edu:443/fr/campus/rabat/) 🤖
 
-## Germany · 1 school
+## Germany · 2 schools
 
 - **Fachhochschule des Mittelstands (FHM)**: [Deutschlandsemesterticket (Germany semester ticket)](https://www.fh-mittelstand.de/dein-studium/faq/) 🤖
+- **Hochschule für Musik und Tanz Köln**: [Cargo bike loan (Lastenrad)](https://www.hfmt-koeln.de/hochschule/leitung-gremien/verfasste-studierendenschaft/) 🤖
 
 ## Greece · 1 school
 
@@ -438,7 +447,7 @@
 
 - **Humanitas University**: [E-bike charging (Bike Station)](https://www.hunimed.eu/it/servizi/bike-station/) 🤖
 
-## Japan · 28 schools
+## Japan · 29 schools
 
 - **Aichi Bunkyo University**: [School bus from stations (無料スクールバス)](https://www.abu.ac.jp/about/access/) 🤖
 - **Akamon College of Sendai**: [Campus shuttle bus (無料スクールバス)](https://sendai-akamon.ac.jp/school/campus/) 🤖
@@ -463,6 +472,7 @@
 - **Niigata University of Rehabilitation**: [Shuttle bus (無料スクールバス)](https://nur.ac.jp/campus_life/school_bus/) 🤖
 - **Nippon Bunri University**: [University school bus (大学スクールバス)](https://www.nbu.ac.jp/access/) 🤖
 - **Shukutoku University**: [Campus shuttle bus (無料スクールバス)](https://www.shukutoku.ac.jp/campuslife/chiba2/campus.html) 🤖
+- **Surugadai University**: [Campus shuttle bus (スクールバス)](https://www.surugadai.ac.jp/campuslife/bus.html) 🤖
 - **Taisei Gakuin University**: [Campus shuttle bus](https://www.tgu.ac.jp/access/) 🤖
 - **Tohoku University**: [Campus Bus & Aobayama Shuttle Bus](https://www.tohoku.ac.jp/en/about/map_directions.html) 🤖
 - **Toyama University of International Studies**: [School shuttle bus (スクールバス)](https://www.tuins.ac.jp/campuslife/higashikuromaki/bus/) 🤖

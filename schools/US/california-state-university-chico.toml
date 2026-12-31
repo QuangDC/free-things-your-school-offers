@@ -50,3 +50,56 @@ limits = "Availability may vary based on academic program."
 source = "https://support.csuchico.edu/TDClient/1984/Portal/KB/ArticleDet?ID=115134"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "B-Line bus pass"
+category = "transport"
+summary = "Free rides on Butte Regional Transit (B-Line) buses throughout the academic school year with Wildcat ID."
+who = "Chico State students with a Wildcat ID"
+how = "Show your Wildcat ID card when boarding B-Line buses"
+limits = "Free throughout the academic school year (faculty/staff year-round)."
+source = "https://www.csuchico.edu/about/office/information-technology/services/spaces/help-desk.shtml"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Admission to athletic events"
+category = "culture"
+summary = "Free student admission to Chico State athletic events using the Wildcat ID card."
+who = "Chico State students with a Wildcat ID"
+how = "Present your Wildcat ID card at athletic events"
+source = "https://www.csuchico.edu/about/office/information-technology/services/spaces/help-desk.shtml"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Overdose prevention kits"
+category = "health"
+summary = "Free overdose prevention kits and alcohol/drug harm-reduction support through WellCat Prevention."
+who = "Chico State students"
+how = "Visit WellCat Prevention on campus"
+source = "https://www.csuchico.edu/student-life/health-wellness.shtml"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Printing (CatPRINTS)"
+category = "printing"
+summary = "Students receive free prints each semester via CatPRINTS across campus printers."
+who = "Chico State students"
+how = "Print from personal devices or lab computers and release at campus printers"
+limits = "Allowance per semester (amount not specified on page); additional prints can be purchased."
+source = "https://www.csuchico.edu/about/office/information-technology/services/spaces/printing-labs.shtml"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Wildcat Lab (Azure Virtual Desktop)"
+category = "cloud"
+summary = "Cloud virtual desktop giving students free remote access to paid campus software from any device."
+who = "All Chico State students, faculty, and staff"
+how = "Connect remotely via Wildcat Lab (Azure Virtual Desktop)"
+limits = "Saves some data; back up work to Google Drive or OneDrive."
+source = "https://www.csuchico.edu/about/office/information-technology/services/spaces/printing-labs.shtml"
+checked = 2026-12-31
+found_by = "script"

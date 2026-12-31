@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Miami Dade College
 
-**8 offers** · [School website](https://www.mdc.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/miami-dade-college.toml)
+**9 offers** · [School website](https://www.mdc.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/miami-dade-college.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -23,9 +23,10 @@ Details for each one are under its field below.
 
 - **[Student Food Pantry](https://mdc.edu/pantry/)**: Non-perishable food for students going through money trouble. Supplies are limited and first come, first served. Show your college ID card at the pantry; bring your own bag if you can. *For: Students enrolled in the current semester.* Checked 2026-12-30 ❔
 
-## Health, counselling and gym · 1
+## Health, counselling and gym · 2
 
 - **[Confidential counseling sessions](https://libraryguides.mdc.edu/student-success-toolkit)**: Hour-long sessions with licensed counselors, on campus or online through Mantra Health. Up to 10 sessions. Ask through the Single Stop program at your campus. *For: Miami Dade College students.* Checked 2026-12-30 ✅
+- **[Mantra Hub](https://www.mdc.edu/student-wellness/counseling/)**: Free wellness services including emotional wellness coaching, self-care lessons, and one-on-one therapy. *For: Miami Dade College students.* Checked 2026-12-31 ✅ 🤖
 
 ## Finding a job · 1
 

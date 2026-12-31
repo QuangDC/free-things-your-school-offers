@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Heartland Community College
 
-**5 offers** · [School website](https://www.heartland.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/heartland-community-college.toml)
+**6 offers** · [School website](https://www.heartland.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/heartland-community-college.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -23,9 +23,10 @@ Details for each one are under its field below.
 
 - **[Bus, shuttle or transit rides](https://www.heartland.edu/about/transportation.html)**: Rides on a campus shuttle or local public transport. Old ID cards are no longer accepted. Tap your new tap-to-ride Heartland ID card (get it at the Library) on any Connect Transit bus. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
 
-## Health, counselling and gym · 1
+## Health, counselling and gym · 2
 
 - **[Counselling](https://www.heartland.edu/counseling/index.html)**: Talk with a counsellor through the school. Make an appointment online or email Counseling@heartland.edu (309-268-8390). *For: Heartland students.* Checked 2026-12-30 ✅ 🤖
+- **[Tobacco cessation kit](https://www.heartland.edu/tobaccoFree/index.html)**: Free tobacco cessation kit available from Student Counseling Services. Pick up a kit from Student Counseling Services in SCB 2400. *For: Heartland Community College students.* Checked 2026-12-31 ✅ 🤖
 
 ## Finding a job · 1
 

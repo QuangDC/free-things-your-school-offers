@@ -30,3 +30,24 @@ who = "Students."
 source = "https://www.uwplatt.edu/wellness"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Five free Microsoft Office licenses for installation on personally owned devices while enrolled at UW-Platteville."
+who = "Enrolled UW-Platteville students"
+how = "Access through Outlook Web App (OWA) after receiving your UW-Platteville email account"
+limits = "Up to 5 personal devices while enrolled."
+source = "https://www.uwplatt.edu/new-student-experience/email-access-technology"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Kurzweil 3000"
+category = "software"
+summary = "Free Kurzweil 3000 text-to-speech software with highlighting, voice/text notes, dictionary, and writing tools."
+who = "All UW-Platteville students"
+how = "Request a student account via the Disability Access Center assistive technology page"
+source = "https://www.uwplatt.edu/department/disability-access-center/assistive-technology"
+checked = 2026-12-31
+found_by = "script"

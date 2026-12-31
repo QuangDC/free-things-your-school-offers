@@ -44,3 +44,25 @@ limits = "Scheduled counselling: 12 visits per year; TalkNow is 24/7."
 source = "https://www.siskiyous.edu/counseling/mentalhealth.htm"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Library book mailing"
+category = "library"
+summary = "Free mailing of library books and free return shipping labels for students who cannot pick them up in person."
+who = "College of the Siskiyous students out of the area"
+how = "Contact the Library (call/text 530-938-5331 or online chat) to request mailing."
+limits = "For students unable to pick up items in person at Weed or Yreka Campus."
+source = "https://www.siskiyous.edu/library/faq.htm"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Book bank"
+category = "library"
+summary = "Free full-semester textbook checkouts from the library's textbook collection (including free mailing if out of area)."
+who = "College of the Siskiyous students"
+how = "Call or text (530) 938-5331, visit the library, or use live online chat to check availability."
+limits = "Must be returned in good condition at the end of the semester."
+source = "https://www.siskiyous.edu/library/textbooks.htm"
+checked = 2026-12-31
+found_by = "script"

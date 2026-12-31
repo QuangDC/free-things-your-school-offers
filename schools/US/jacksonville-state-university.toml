@@ -55,3 +55,24 @@ limits = "Installation is not available for Chromebook users."
 source = "https://www.jsu.edu/it/self-help/index.html"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Practice LSAT"
+category = "career"
+summary = "Free practice LSAT offered each semester by Pre-Law Honors and Special Programs."
+who = "Jacksonville State University students"
+how = "Check dates on the Pre-Law Calendar of Events page"
+limits = "Offered once each semester."
+source = "https://www.jsu.edu/special-programs/prelaw/free-resources.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Mometrix"
+category = "learning"
+summary = "Free practice test preparation database available through the Houston Cole Library."
+who = "Jacksonville State University students"
+how = "Access through the Houston Cole Library"
+source = "https://www.jsu.edu/special-programs/prelaw/free-resources.html"
+checked = 2026-12-31
+found_by = "script"

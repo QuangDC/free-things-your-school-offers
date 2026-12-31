@@ -34,3 +34,13 @@ limits = "Licence must be updated when it expires"
 source = "https://web.unisa.it/servizi-on-line/matlab-x-unisa"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "NewFutures AI program (Programma NewFutures: AI)"
+category = "ai"
+summary = "Free online training opportunity in AI and innovation for the University of Salerno student community."
+who = "University of Salerno student community"
+how = "Access through the University of Salerno homepage announcement"
+source = "https://web.unisa.it/"
+checked = 2026-12-31
+found_by = "script"

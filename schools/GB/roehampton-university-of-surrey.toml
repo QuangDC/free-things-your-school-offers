@@ -30,3 +30,33 @@ how = "Download from the SPSS download page on the Roehampton ServiceDesk, then 
 limits = "The license code is updated yearly and must be entered after installation."
 source = "https://libraryfaqs.roehampton.ac.uk/faq/229568"
 checked = 2026-12-30
+
+[[offers]]
+name = "PressReader"
+category = "news"
+summary = "Free access to over 7,000 newspapers and magazines from 120+ countries in 60 languages online or via app."
+who = "University of Roehampton students"
+how = "Access online or through the PressReader app via the library"
+source = "https://www.roehampton.ac.uk/student-support/library/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Kanopy"
+category = "culture"
+summary = "Free streaming access to thousands of films, documentaries, training courses, and educational videos."
+who = "University of Roehampton students"
+how = "Access via the library's digital platforms"
+source = "https://www.roehampton.ac.uk/student-support/library/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "BFI Player"
+category = "culture"
+summary = "Free streaming access to over 450 British and international films across multiple genres."
+who = "University of Roehampton students"
+how = "Access via the library's digital platforms"
+source = "https://www.roehampton.ac.uk/student-support/library/"
+checked = 2026-12-31
+found_by = "script"

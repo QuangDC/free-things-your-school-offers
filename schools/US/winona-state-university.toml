@@ -51,3 +51,24 @@ who = "Winona State students and staff"
 source = "https://www.winona.edu/student-life/support/tech-support/campus-software/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Warrior Esports Lounge"
+category = "culture"
+summary = "Free access to play more than two dozen video games on PCs and Nintendo Switches in the Student Union."
+who = "Winona State University students"
+how = "Visit the Warrior Esports Lounge in Kryzsko Commons Student Union."
+source = "https://www.winona.edu/student-life/student-union/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Bike checkout"
+category = "transport"
+summary = "Free bicycle and equipment borrowing for up to 5 hours per day via the Student Union Resource Center."
+who = "Winona State University students with a Warrior ID"
+how = "Stop by the Student Union Resource Center desk in Kryzsko Commons with your Warrior ID."
+limits = "March-November (weather permitting), up to 5 hours/day, before dusk. User pays for lost/damaged bikes."
+source = "https://www.winona.edu/student-life/student-union/"
+checked = 2026-12-31
+found_by = "script"

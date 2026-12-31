@@ -21,3 +21,24 @@ how = "Log in to the ACOmarket Student Shop and choose Medizinische Universität
 source = "https://www.meduniwien.ac.at/web/studierende/service-center/it-services-fuer-studierende/softwarebestellung/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "SoftMaker Office"
+category = "software"
+summary = "Free campus-licensed SoftMaker Office Standard 2024 (TextMaker, PlanMaker, Presentations) for Windows, macOS, and Linux on up to 5 devices."
+who = "Medical University of Vienna students and staff"
+how = "Order via MedUni Wien IT Services software ordering (available from Q1 2026)."
+limits = "Up to 5 devices per person."
+source = "https://www.meduniwien.ac.at/web/en/studierende/service-center/it-services-fuer-studierende/softwarebestellung/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Affinity"
+category = "software"
+summary = "Free access to selected Affinity creative apps (Designer, Photo, Publisher) for MedUni Wien students."
+who = "Medical University of Vienna students"
+how = "Register via the Affinity link on the MedUni Wien software ordering page."
+source = "https://www.meduniwien.ac.at/web/en/studierende/service-center/it-services-fuer-studierende/softwarebestellung/"
+checked = 2026-12-31
+found_by = "script"

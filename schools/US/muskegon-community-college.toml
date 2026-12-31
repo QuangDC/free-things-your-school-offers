@@ -43,3 +43,13 @@ how = "Download TimelyCare or visit timelycare.com and log in with your college 
 source = "https://www.muskegoncc.edu/departments/counseling-advising/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Campus gym"
+category = "other"
+summary = "Free access to the Health and Wellness Center (HAWC), including the Fitness Center and study spaces."
+who = "Muskegon Community College students, staff, and faculty"
+how = "Visit the Health and Wellness Center (HAWC) on campus."
+source = "https://www.muskegoncc.edu/facilities/health-wellness-center/"
+checked = 2026-12-31
+found_by = "script"

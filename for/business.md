@@ -3,13 +3,13 @@
 
 **Good for:** Following markets and companies, learning job skills. For Excel and PowerPoint, see Papers, notes and storage.
 
-276 offers · 251 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+280 offers · 255 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
 - [JMP Student Edition](https://www.jmp.com/en/academic/jmp-student-edition): Menu-driven statistics and data visualization software for Windows and macOS.
 
-## United States · 182 schools
+## United States · 186 schools
 
 - **Adelphi University**: [Wall Street Journal](https://www.adelphi.edu/library-services/) 🤖, [LinkedIn Learning video courses](https://www.adelphi.edu/it-services/linkedin-learning/) 🤖
 - **Angelo State University**: [Coursera](https://www.angelo.edu/academics/coursera.php) 🤖
@@ -116,6 +116,7 @@
 - **Rider University**: [LinkedIn Learning](https://guides.rider.edu/c.php?g=530239&p=6560788) 🤖
 - **Robert Morris University**: [LinkedIn Learning](https://careercenter.rmu.edu/) 🤖
 - **Rochester Institute of Technology**: [LinkedIn Learning](https://infoguides.rit.edu/linkedinlearning), [JMP](https://www.rit.edu/its/software-personal-computers) 🤖
+- **Rockingham Community College**: [LinkedIn Learning](https://rockinghamcc.edu/student-services/eagle-assist/) 🤖
 - **Rockland Community College**: [LinkedIn Learning courses](https://sunyrockland.edu/about/human-resources/linkedin-learning/) 🤖
 - **Rutgers University**: [LinkedIn Learning](https://it.rutgers.edu/linkedin-learning/) 🤖
 - **Saint Cloud State University**: [JMP Pro](https://www.stcloudstate.edu/its/services/software/default.aspx) 🤖
@@ -130,6 +131,7 @@
 - **South Dakota State University**: [Coursera](https://www.sdstate.edu/center-online-professional-education/continuing-education/career-academy-plus-coursera) 🤖
 - **Southern Illinois University-Carbondale**: [LinkedIn Learning access](https://oit.siu.edu/students.php) 🤖
 - **Southern Methodist University**: [LinkedIn Learning access](https://www.smu.edu/oit/services/linkedin) 🤖
+- **St. Francis College**: [LinkedIn Learning](https://www.sfc.edu/student-life/center-for-career-exploration) 🤖
 - **St. Lawrence University**: [Wall Street Journal](https://library.stlawu.edu/guide/newspapers) 🤖
 - **Stanford University**: [LinkedIn Learning](https://careered.stanford.edu/career-resources/xphub/self-paced-resources)
 - **State University of New York at Farmingdale**: [LinkedIn Learning](https://support.farmingdale.edu/TDClient/277/Portal/Requests/ServiceCatalog/Category/2230/Software-for-Home-Use) 🤖, [Qualtrics](https://support.farmingdale.edu/TDClient/277/Portal/Requests/ServiceCatalog/Category/2230/Software-for-Home-Use) 🤖
@@ -140,6 +142,7 @@
 - **Texas A&M University-Corpus Christi**: [Coursera](https://www.tamucc.edu/student-success-initiatives/coursera-career-academy.php) 🤖
 - **Texas Southern University**: [LinkedIn Learning](https://cpc.tsu.edu/resources/linkedin-learning/) 🤖
 - **Texas State University**: [Canva Pro](https://brand.txst.edu/resources/templates/canva.html) 🤖, [LinkedIn Learning online courses](https://services.txst.edu/TDClient/39/ITAC/Requests/ServiceDet?ID=138) 🤖
+- **Texas Woman's University**: [LinkedIn Learning](https://twu.edu/technology/features-updates/) 🤖
 - **The University of Iowa**: [LinkedIn Learning](https://its.uiowa.edu/news/2024/07/boost-skills-linkedin-learning-free) 🤖
 - **The University of North Carolina at Greensboro**: [LinkedIn Learning](https://learningtech.uncg.edu/resources/instructional-resources/) 🤖
 - **the University of South Florida**: [LinkedIn Learning](https://www.usf.edu/student-affairs/student-government/tampa-sg/tampa-services-involvement/academic-toolbox.aspx) 🤖
@@ -186,6 +189,7 @@
 - **University of Wisconsin-Stevens Point**: [LinkedIn Learning](https://www.uwsp.edu/tutoring-learning-center/student-resources/) 🤖
 - **University of Wisconsin-Whitewater**: [LinkedIn Learning](https://www.uww.edu/career/student-alumni-resources/linkedin-learning) 🤖
 - **Virginia Commonwealth University**: [Personal accounts for four major newspapers](https://news.vcu.edu/article/2025/10/the-perks-of-being-a-vcucard-holder)
+- **Wentworth Institute of Technology**: [LinkedIn Learning](https://sites.wit.edu/atlas/technology/) 🤖
 - **West Chester University of Pennsylvania**: [LinkedIn Learning account](https://www.wcupa.edu/hr/online-orientation/module-9.aspx) 🤖
 - **Western Governors University**: [LinkedIn Learning access](https://www.wgu.edu/student-experience/student-resources.html) 🤖
 - **Widener University**: [LinkedIn Learning](https://mysuccess.widener.edu/s/career-success/career-growth-transitions) 🤖

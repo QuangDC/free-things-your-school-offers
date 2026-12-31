@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Georgia Gwinnett College
 
-**4 offers** · [School website](https://www.ggc.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/georgia-gwinnett-college.toml)
+**5 offers** · [School website](https://www.ggc.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/georgia-gwinnett-college.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -23,6 +23,7 @@ Details for each one are under its field below.
 
 - **[Microsoft 365](https://www.ggc.edu/academics/schools/school-of-business/laptop-recommendations)**: Microsoft Office apps such as Word, Excel and PowerPoint. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
-## Health, counselling and gym · 1
+## Health, counselling and gym · 2
 
 - **[Counselling](https://www.ggc.edu/student-life/bewellggc)**: Talk with a counsellor through the school. Stop by the CAPS office or call 678-407-5592. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Uwill](https://www.ggc.edu/student-life/student-services/counseling-and-psychological-services/bewellggc-and-mental-health-resources)**: Free immediate online teletherapy, 24/7 crisis connection, and wellness programming via Uwill. Register and book sessions on Uwill using your school email. *For: Georgia Gwinnett College students.* Checked 2026-12-31 ✅ 🤖

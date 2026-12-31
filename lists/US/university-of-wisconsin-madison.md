@@ -1,13 +1,13 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # University of Wisconsin-Madison
 
-**4 offers** · [School website](https://www.wisc.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/university-of-wisconsin-madison.toml)
+**5 offers** · [School website](https://www.wisc.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/university-of-wisconsin-madison.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 2
+## Software and subscriptions · 3
 
-[LinkedIn Learning](https://it.wisc.edu/services/online-training/), [Specialized software in InfoLabs](https://it.wisc.edu/user-services/departmental-support/free-access-to-computers-printing-equipment-on-campus-infolabs-explained/)
+[CHTC high-throughput computing](https://chtc.cs.wisc.edu), [LinkedIn Learning](https://it.wisc.edu/services/online-training/), [Specialized software in InfoLabs](https://it.wisc.edu/user-services/departmental-support/free-access-to-computers-printing-equipment-on-campus-infolabs-explained/)
 
 Details for each one are under its field below.
 
@@ -23,3 +23,7 @@ Details for each one are under its field below.
 ## Getting around · 1
 
 - **[ASM student bus pass](https://transportation.wisc.edu/commuter-solutions/bus/student-bus-pass-program/)**: Unlimited rides on Madison Metro buses, BRT and paratransit. Funded by a compulsory student fee that is part of tuition. Get a pass from UW Transportation Services and keep it while you stay eligible. *For: Students enrolled for academic credit who have paid the segregated transportation fee.* Checked 2026-12-30 ❔
+
+## Everything else · 1
+
+- **[CHTC high-throughput computing](https://chtc.cs.wisc.edu)**: Free shared high-throughput computing cluster (20,000+ cores and dozens of GPUs) and research facilitation for UW-Madison researchers. Shared fair-share computing resources. Request access through the Center for High Throughput Computing (CHTC). *For: UW-Madison researchers.* Checked 2026-12-31 ✅ 🤖

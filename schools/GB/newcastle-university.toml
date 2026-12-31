@@ -159,3 +159,13 @@ how = "Full details on the Newcastle IT Service software licences page."
 source = "https://services.ncl.ac.uk/itservice/core-services/softwaredeals/student/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Gartner"
+category = "library"
+summary = "Free access to IT research, case studies, and global tech trends."
+who = "Newcastle University students and staff"
+how = "Access via NUIT IT Service portal"
+source = "https://www.ncl.ac.uk/itservice/"
+checked = 2026-12-31
+found_by = "script"

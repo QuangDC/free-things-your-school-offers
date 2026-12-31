@@ -32,3 +32,33 @@ limits = "Black-and-white only. Unused pages do not carry over to the next semes
 source = "https://www.monmouthcollege.edu/offices/information-services/services/printing/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free, confidential one-on-one and group counselling, crisis support, and outreach workshops with no session limit."
+who = "Currently enrolled, degree-seeking Monmouth College students"
+how = "Call 309-457-2351 (M-F, 9:00 am-4:30 pm), email Counseling Services, or fill out the online appointment form."
+limits = "Voluntary; degree-seeking enrolled students only. After-hours crisis calls go through Campus Safety (309-457-3456)."
+source = "https://www.monmouthcollege.edu/offices/counseling-services/counseling-services-faq-for-students/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "TimelyCare"
+category = "health"
+summary = "Free mental health and counselling services provided through TimelyCare."
+who = "Currently enrolled, degree-seeking Monmouth College students"
+limits = "Enrolled, degree-seeking students only."
+source = "https://www.monmouthcollege.edu/offices/counseling-services/counseling-services-faq-for-students/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "TalkNow"
+category = "health"
+summary = "24/7 free mental health crisis and support service provided by Monmouth College."
+who = "Currently enrolled Monmouth College students"
+source = "https://www.monmouthcollege.edu/offices/counseling-services/counseling-services-faq-for-students/"
+checked = 2026-12-31
+found_by = "script"

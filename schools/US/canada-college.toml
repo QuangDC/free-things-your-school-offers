@@ -31,3 +31,33 @@ limits = "The center is closed on weekends and holidays."
 source = "https://canadacollege.edu/pcc/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Entry to sporting events"
+category = "culture"
+summary = "Free admission to Cañada College sporting events with the Student Body Card."
+who = "Cañada College students with a Student Body Card"
+how = "Present your Student Body Card at sporting events"
+source = "https://www.canadacollege.edu/studentlife/studentid.php"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "SparkPoint financial coaching"
+category = "other"
+summary = "Free services through SparkPoint to help students achieve financial stability."
+who = "Cañada College students and community members"
+how = "Visit or contact SparkPoint via the student services page"
+source = "https://www.canadacollege.edu/studentservices/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Digital textbooks"
+category = "library"
+summary = "Collection of free digital textbooks available through the library to support coursework."
+who = "Cañada College students"
+how = "Access via the library website"
+source = "https://www.canadacollege.edu/library/index.php"
+checked = 2026-12-31
+found_by = "script"

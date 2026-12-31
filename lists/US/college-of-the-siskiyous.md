@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # College of the Siskiyous
 
-**4 offers** · [School website](https://www.siskiyous.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/college-of-the-siskiyous.toml)
+**6 offers** · [School website](https://www.siskiyous.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/college-of-the-siskiyous.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -22,6 +22,11 @@ Details for each one are under its field below.
 ## Help with classes · 1
 
 - **[Tutoring](https://www.siskiyous.edu/tutoring/)**: Tutoring outside class to help with your courses. Use Tutor.com any time, or drop in at the Academic Success Center. *For: Students.* Checked 2026-12-30 ✅ 🤖
+
+## Books and library · 2
+
+- **[Book bank](https://www.siskiyous.edu/library/textbooks.htm)**: Free full-semester textbook checkouts from the library's textbook collection (including free mailing if out of area). Must be returned in good condition at the end of the semester. Call or text (530) 938-5331, visit the library, or use live online chat to check availability. *For: College of the Siskiyous students.* Checked 2026-12-31 ✅ 🤖
+- **[Library book mailing](https://www.siskiyous.edu/library/faq.htm)**: Free mailing of library books and free return shipping labels for students who cannot pick them up in person. For students unable to pick up items in person at Weed or Yreka Campus. Contact the Library (call/text 530-938-5331 or online chat) to request mailing. *For: College of the Siskiyous students out of the area.* Checked 2026-12-31 ✅ 🤖
 
 ## Health, counselling and gym · 1
 

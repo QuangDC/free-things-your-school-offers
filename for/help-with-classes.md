@@ -3,7 +3,7 @@
 
 **Good for:** Someone to explain a hard subject, free courses, exam practice.
 
-1285 offers · 1127 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+1305 offers · 1137 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -20,7 +20,7 @@
 - [AlgoExpert questions](https://education.github.com/pack): Practice questions for programming job interviews.
 - [AWS Educate](https://aws.amazon.com/education/awseducate/): Free cloud and AI lessons with hands-on labs from Amazon.
 
-## United States · 856 schools
+## United States · 862 schools
 
 - **Academy of Art University**: [Amber Book ARE test prep](https://architecture.academyart.edu/portfolio-item/ipal-shorter-path-to-licensure/) 🤖
 - **Adelphi University**: [LinkedIn Learning video courses](https://www.adelphi.edu/it-services/linkedin-learning/) 🤖
@@ -161,7 +161,7 @@
 - **Cleveland State Community College**: [Tutoring](https://www.clevelandstatecc.edu/for-students/tutoring-and-learning-center/) 🤖
 - **Clinton College**: [Tutoring](https://www.clintoncollege.edu/student-life/academic-success-center/) 🤖
 - **Coastal Alabama Community College**: [Tutoring](https://www.coastalalabama.edu/student-services/tutoring/) 🤖, [Tutor.com](https://www.coastalalabama.edu/student-services/tutoring/) 🤖
-- **Coastline College**: [Math Center one-on-one tutoring](https://www.coastline.edu/academics/academic-support/student-success-resource-center/online-tutoring.php) 🤖
+- **Coastline College**: [Math Center one-on-one tutoring](https://www.coastline.edu/academics/academic-support/student-success-resource-center/online-tutoring.php) 🤖, [Online tutoring](https://www.coastline.edu/student-services/academic-counseling/counseling-faq.php) 🤖, [CashCourse](https://www.coastline.edu/cost-and-aid/financial-aid/index.php) 🤖
 - **Cochise College**: [Tutoring](https://www.cochise.edu/student-resources/academic-advising/index.html) 🤖
 - **Coe College**: [Tutoring](https://www.coe.edu/what-is-coe-like/learning-commons-student-support.html) 🤖
 - **Colby Community College**: [Tutoring](https://www.colbycc.edu/student/library/index.html) 🤖
@@ -173,6 +173,7 @@
 - **College of Southern Maryland**: [Tutoring](https://www.csmd.edu/student-services/learning-support/tutoring/index.html) 🤖
 - **College of The Albemarle**: [Tutoring](https://www.albemarle.edu/student-resources/technology-faq/) 🤖
 - **College of the Canyons**: [Tutoring](https://www.canyons.edu/academics/tlc/) 🤖
+- **College of the Desert**: [Tutoring](https://www.collegeofthedesert.edu/students/free-early-college/dual-enrollment/program-resources.php) 🤖
 - **College of the Siskiyous**: [Tutoring](https://www.siskiyous.edu/tutoring/) 🤖
 - **Collin County Community College District**: [Tutoring](https://www.collin.edu/studentresources/personal/Onlineresources) 🤖
 - **Colorado Mesa University**: [Tutoring at the Center for Academic Support](https://www.coloradomesa.edu/academic-support/index.html) 🤖
@@ -247,6 +248,7 @@
 - **Emmaus Bible College**: [Tutoring](https://www.emmaus.edu/student-services) 🤖
 - **Emperor's College**: [Tutoring](https://www.emperors.edu/masters-program/student-life/student-council/) 🤖
 - **Endicott College**: [Licensure test (MTEL) preparation](https://www.endicott.edu/academics/schools/science-technology/undergraduate-programs/applied-mathematics-program/secondary-education-mathematics-teacher-licensure-concentration) 🤖
+- **Evergreen Valley College**: [Tutoring](https://www.evc.edu/services/tutoring/free-tutoring-options.html) 🤖
 - **Fairfield University**: [Writing Center help](https://www.fairfield.edu/academics/academic-support/) 🤖
 - **Ferris State University**: [Tutoring](https://www.ferris.edu/university-college/asc/index.htm) 🤖
 - **Finger Lakes Community College**: [Tutoring](https://www.flcc.edu/tutoring/) 🤖
@@ -344,7 +346,7 @@
 - **Ivy Tech Community College**: [Tutoring](https://www.ivytech.edu/student-services/support-services/tutoring/) 🤖
 - **J Sargeant Reynolds Community College**: [Tutoring](https://www.reynolds.edu/student_services/tutoring-and-library-central/index.html) 🤖, [Brainfuse](https://www.reynolds.edu/student_services/tutoring-and-library-central/index.html) 🤖
 - **Jackson College**: [Tutoring](https://www.jccmi.edu/current-students/) 🤖
-- **Jacksonville State University**: [Tutoring](https://www.jsu.edu/studentsuccess/academic-support/tutoring.html) 🤖, [LinkedIn Learning](https://www.jsu.edu/it/linkedin-learning/index.html) 🤖
+- **Jacksonville State University**: [Tutoring](https://www.jsu.edu/studentsuccess/academic-support/tutoring.html) 🤖, [LinkedIn Learning](https://www.jsu.edu/it/linkedin-learning/index.html) 🤖, [Mometrix](https://www.jsu.edu/special-programs/prelaw/free-resources.html) 🤖
 - **James A Rhodes State College**: [Tutoring](https://www.rhodesstate.edu/tutoring-center/) 🤖
 - **James Madison University**: [Computer science tutoring](https://www.jmu.edu/cise/cs/tutoring.shtml) 🤖
 - **James Sprunt Community College**: [Tutoring](https://jamessprunt.edu/student-services/nettutor/) 🤖
@@ -379,6 +381,7 @@
 - **Lakeland Community College**: [Tutoring](https://www.lakelandcc.edu/web/about/learning-center-departments) 🤖
 - **Lakeland University**: [Academic coaching](https://lakeland.edu/student-experience/academic-services) 🤖
 - **Lamar State College Orange**: [Tutoring](https://www.lsco.edu/student-life/index.php) 🤖
+- **Lane Community College**: [Tutoring](https://www.lanecc.edu/programs-academics/academic-departments/business-technology-and-trades/business-department) 🤖
 - **Laramie County Community College**: [Tutoring](https://www.lccc.wy.edu/academics/services/Tutoring.aspx) 🤖
 - **Las Positas College**: [Tutoring](https://www.laspositascollege.edu/tutorialcenter/index.php) 🤖
 - **LaSalle University**: [Writing tutoring](https://www.lasalle.edu/center-for-academic-achievement/services-for-students/writing-tutoring/) 🤖
@@ -406,7 +409,7 @@
 - **Luna Community College, NM**: [Tutoring](https://luna.edu/student_life/academic_support_services_library_tutoring_testing_center/ace.php) 🤖
 - **Lurleen B. Wallace Community College**: [Tutoring](https://www.lbwcc.edu/current-students/distance-education/student-resources) 🤖
 - **Luzerne County Community College**: [Tutoring](https://www.luzerne.edu/currentstudents/) 🤖
-- **Macomb Community College**: [Tutoring](https://www.macomb.edu/student-resources/index.html) 🤖
+- **Macomb Community College**: [Tutoring](https://www.macomb.edu/student-resources/index.html) 🤖, [Cultural Competency Certificate (C3)](https://www.macomb.edu/student-life/MMII.html) 🤖
 - **Madison Area Technical College**: [Tutoring](https://madisoncollege.edu/student-experience/services/advising) 🤖, [LinkedIn Learning online courses](https://libguides.madisoncollege.edu/LiL) 🤖
 - **Manchester Community College NH**: [Tutoring](https://nighthawks.mccnh.edu/academics/academic-advising/tutoring/) 🤖
 - **Manhattanville University**: [Tutoring](https://www.mville.edu/life-at-mville/international-students-and-study-abroad/international-student-services.php) 🤖
@@ -483,7 +486,7 @@
 - **Nashville State Community College**: [Tutoring](https://www.nscc.edu/academics/online-education/d2l-resources-for-students.php) 🤖
 - **National Park College**: [Tutoring](https://np.edu/student-life-services/tutoring/) 🤖
 - **Nebraska Wesleyan University**: [Tutoring](https://www.nebrwesleyan.edu/inside-nwu/cooper-center/find-tutor) 🤖
-- **New Mexico Junior College**: [Brainfuse online tutoring](https://www.nmjc.edu/community/distance_learning/student_resources.aspx) 🤖
+- **New Mexico Junior College**: [Brainfuse online tutoring](https://www.nmjc.edu/community/distance_learning/student_resources.aspx) 🤖, [PrepStep (EBSCO Learning Express)](https://www.nmjc.edu/resource_service/library/test_prep_study_guides.aspx) 🤖
 - **New Mexico State University**: [LinkedIn Learning](https://li.nmsu.edu/) 🤖
 - **New River Community College**: [Tutoring](https://www.nr.edu/asc/) 🤖
 - **New York Institute of Technology**: [LinkedIn Learning](https://www.nyit.edu/about/offices/academic-affairs/forms-and-resources/linkedin-learning/) 🤖
@@ -598,7 +601,7 @@
 - **Rochester Community and Technical College**: [Tutoring](https://www.rctc.edu/services/student-affairs/basic-needs/hivesupply/) 🤖
 - **Rochester Institute of Technology**: [LinkedIn Learning](https://infoguides.rit.edu/linkedinlearning), [Tutoring](https://www.rit.edu/tutoring-at-rit) 🤖
 - **Rock Valley College**: [Tutoring](https://rockvalleycollege.edu/academics/academic-support-services/tutoring/index) 🤖
-- **Rockingham Community College**: [Tutoring](https://rockinghamcc.edu/student-services/academic-support/arc-tutoring-services/) 🤖, [ThinkingStorm](https://rockinghamcc.edu/student-services/academic-support/) 🤖
+- **Rockingham Community College**: [Tutoring](https://rockinghamcc.edu/student-services/academic-support/arc-tutoring-services/) 🤖, [ThinkingStorm](https://rockinghamcc.edu/student-services/academic-support/) 🤖, [LinkedIn Learning](https://rockinghamcc.edu/student-services/eagle-assist/) 🤖
 - **Rockland Community College**: [Tutoring](https://sunyrockland.edu/services/tutoring/) 🤖, [LinkedIn Learning courses](https://sunyrockland.edu/about/human-resources/linkedin-learning/) 🤖
 - **Roger Williams University**: [Tutoring](https://www.rwu.edu/academics/student-success) 🤖
 - **Roosevelt University**: [Tutoring](https://mobile.roosevelt.edu/students/student_portal_prod/_/student_dashboard) 🤖, [SensusAccess document conversion](https://www.roosevelt.edu/current-students/support-services/sensusaccess) 🤖
@@ -684,6 +687,7 @@
 - **Springfield Technical Community College**: [NetTutor](https://www.stcc.edu/explore/online-learning/) 🤖
 - **St. Ambrose University**: [Tutoring](https://sau.edu/academic-programs/bachelors/information-technology/ba-cybersecurity/) 🤖
 - **St. Cloud Technical & Community College**: [Tutoring](https://sctcc.edu/student-resources) 🤖
+- **St. Francis College**: [Tutoring](https://www.sfc.edu/student-life/cll/academic-resource-and-success-coaching-office) 🤖, [StudentLingo workshops](https://www.sfc.edu/student-life/undergraduate-student-plaza) 🤖, [LinkedIn Learning](https://www.sfc.edu/student-life/center-for-career-exploration) 🤖
 - **St. Johns River State College**: [Tutoring](https://www.sjrstate.edu/dual-counselors) 🤖
 - **St. Joseph's College (ME)**: [NetTutor](https://www.sjcme.edu/academics/oncampus/student-resources/academic-center/) 🤖
 - **St. Mary's University**: [Tutoring](https://www.stmarytx.edu/academics/resources/rattler-success/writing-tutoring/) 🤖
@@ -724,6 +728,7 @@
 - **Texas Southern University**: [LinkedIn Learning](https://cpc.tsu.edu/resources/linkedin-learning/) 🤖, [UpSwing online tutoring](https://tsu.edu/academics/tigeradvisingandsupport/tutoring.php) 🤖
 - **Texas State University**: [LinkedIn Learning online courses](https://services.txst.edu/TDClient/39/ITAC/Requests/ServiceDet?ID=138) 🤖
 - **Texas Wesleyan University**: [Tutoring](https://www.txwes.edu/academics/academic-advising-and-student-success/lyons-success-center/tutoring) 🤖
+- **Texas Woman's University**: [LinkedIn Learning](https://twu.edu/technology/features-updates/) 🤖
 - **Thaddeus Stevens College of Technology**: [Tutoring](https://www.stevenscollege.edu/student-support/) 🤖
 - **The Catholic University of America**: [Tutoring](https://www.catholic.edu/student-experience/advising-student-support) 🤖
 - **The Pennsylvania Institute of Technology**: [Tutoring](https://www.pit.edu/support-services/tutoring-services/) 🤖
@@ -815,6 +820,7 @@
 - **University of Wisconsin - Eau Claire**: [Technology training](https://www.uwec.edu/offices-services/learning-and-technology-services/it-services-for-blugolds) 🤖
 - **University of Wisconsin - LaCrosse**: [Tutoring](https://www.uwlax.edu/tutoring-and-learning-center/) 🤖
 - **University of Wisconsin-Madison**: [LinkedIn Learning](https://it.wisc.edu/services/online-training/) 🤖
+- **University of Wisconsin-Milwaukee**: [Writing support](https://uwm.edu/current-students/) 🤖
 - **University of Wisconsin-Platteville**: [Tutoring](https://www.uwplatt.edu/department/student-advising-academic-resources/tutoring-services) 🤖
 - **University of Wisconsin-River Falls**: [Tutoring](https://www.uwrf.edu/student-life/support-and-services) 🤖, [LinkedIn Learning](https://technology.uwrf.edu/TDClient/1979/Portal/KB/Article/83882/LinkedIn-Learning) 🤖
 - **University of Wisconsin-Stevens Point**: [LinkedIn Learning](https://www.uwsp.edu/tutoring-learning-center/student-resources/) 🤖
@@ -841,7 +847,7 @@
 - **Wayne State University**: [Free exam blue books and Scantrons](https://studentsenate.wayne.edu/resources)
 - **Waynesburg University**: [Tutoring](https://www.waynesburg.edu/academics/academic-resources/tutoring-center) 🤖
 - **Wenatchee Valley College**: [Tutoring](https://wvc.edu/learn/transitional-studies/student-success-center.html) 🤖
-- **Wentworth Institute of Technology**: [Tutoring](https://wit.edu/student-life/campus-services) 🤖
+- **Wentworth Institute of Technology**: [Tutoring](https://wit.edu/student-life/campus-services) 🤖, [LinkedIn Learning](https://sites.wit.edu/atlas/technology/) 🤖
 - **Wesleyan University**: [Tutoring](https://www.wesleyan.edu/academics/academic-support/peer-tutoring.html) 🤖, [BeeLine Reader reading software](https://www.wesleyan.edu/sar/technology/digital-tools.html) 🤖, [SensusAccess document conversion](https://www.wesleyan.edu/sar/technology/digital-tools.html) 🤖
 - **West Chester University of Pennsylvania**: [Tutoring](https://www.wcupa.edu/universityCollege/larc/tutor.aspx) 🤖, [LinkedIn Learning account](https://www.wcupa.edu/hr/online-orientation/module-9.aspx) 🤖
 - **West Virginia State University**: [Tutoring](https://wvstateu.edu/students/current-students/tutoring/) 🤖
@@ -903,7 +909,7 @@
 - **Victoria University**: [Learning Hub and English Conversation Club](https://www.vu.edu.au/student-experience/advice-support/learning-hub), [LinkedIn Learning](https://www.vu.edu.au/library/find-resources) 🤖
 - **Western Sydney University**: [Tutoring for Success (Indigenous students)](https://www.westernsydney.edu.au/badanami/tutoring) 🤖, [LinkedIn Learning courses](https://www.westernsydney.edu.au/orientation/new-student-hub/student-services/it-survival-guide)
 
-## United Kingdom · 40 schools
+## United Kingdom · 42 schools
 
 - **Anglia Ruskin University**: [LinkedIn Learning](https://www.aru.ac.uk/student-life/support-and-facilities/careers-and-employability/find-work-and-develop-skills/gaining-graduate-employment) 🤖
 - **Arden University**: [Study skills workshops](https://arden.ac.uk/knowledge-base/student-life/what-support-can-you-expect-at-arden) 🤖, [Academic English programme](https://arden.ac.uk/knowledge-base/student-life/what-support-can-you-expect-at-arden) 🤖
@@ -930,6 +936,7 @@
 - **University of Cumbria**: [LinkedIn Learning courses](https://www.cumbria.ac.uk/support-package/)
 - **University of Edinburgh**: [LinkedIn Learning](https://information-services.ed.ac.uk/help-consultancy/is-skills/linkedin-learning/about-linkedin-learning)
 - **University of Essex**: [Languages for All](https://www.essex.ac.uk/life/for-all/languages-for-all)
+- **University of Glasgow**: [FutureLearn Campus](https://www.gla.ac.uk/myglasgow/it/softwareandonlinetools/) 🤖
 - **University of Hertfordshire**: [LinkedIn Learning courses](https://ask.herts.ac.uk/lrc-services-and-support-to-help-reduce-costs) 🤖
 - **University of Lancashire**: [Rosetta Stone and language self-study](https://www.lancashire.ac.uk/articles/advice/money-saving-tips)
 - **University of Liverpool**: [LinkedIn Learning](https://libguides.liverpool.ac.uk/knowhow/linkedinlearning)
@@ -940,6 +947,7 @@
 - **University of Sheffield**: [Languages for All fee waiver](https://sheffield.ac.uk/las/languages/learning/enrolment-and-fees), [LinkedIn Learning](https://su.sheffield.ac.uk/advice-and-support/work-and-employability/developing-your-employability)
 - **University of St. Andrews**: [Microsoft Office Specialist certification](https://www.st-andrews.ac.uk/it-support/services/it-training/microsoft-office-specialist-certification/) 🤖
 - **University of Stirling**: [LinkedIn Learning](https://www.stir.ac.uk/about/professional-services/information-services-and-library/current-students-and-staff/it-support-and-resources/linkedin-learning/) 🤖
+- **University of Strathclyde**: [MATLAB Academic Online Training Suite](https://www.strath.ac.uk/professionalservices/is/software/matlab/) 🤖
 - **University of Surrey**: [LinkedIn Learning](https://my.surrey.ac.uk/employability) 🤖
 - **University of Sussex**: [LinkedIn Learning](https://www.sussex.ac.uk/its/student) 🤖
 - **University of the West of England, Bristol**: [LinkedIn Learning](https://www.uwe.ac.uk/study/library/browse-resources-a-z/linkedin-learning) 🤖
@@ -986,7 +994,7 @@
 ## Canada · 31 schools
 
 - **Algonquin College**: [Coaching Lab individual and group coaching](https://www.algonquincollege.com/slc/?p=1957) 🤖, [Academic skills workshops](https://www.algonquincollege.com/slc/?p=1957) 🤖, [LinkedIn Learning](https://www.algonquincollege.com/studentsupportservices/career-online-resources/) 🤖
-- **British Columbia Institute of Technology**: [Tutoring](https://www.bcit.ca/learning-commons/peer-tutoring/) 🤖
+- **British Columbia Institute of Technology**: [Tutoring](https://www.bcit.ca/learning-commons/peer-tutoring/) 🤖, [BCIT free online courses](https://www.bcit.ca/current-students/) 🤖
 - **Canadian Mennonite University**: [Tutoring](https://www.cmu.ca/student-life/services/advising) 🤖
 - **Columbia College**: [Free 30-minute tutoring (Learning Commons)](https://www.columbiacollege.ca/student-services/learning-commons) 🤖
 - **Concordia University College of Alberta**: [Tutoring](https://concordia.ab.ca/student-services/student-life-learning/learning-services/tutoring-and-registry/) 🤖
@@ -1061,7 +1069,7 @@
 
 - **University of Helsinki**: [Finnish language courses](https://www.helsinki.fi/en/admissions-and-education/international-students/student-life-helsinki/benefits-and-services-students)
 
-## France · 15 schools
+## France · 16 schools
 
 - **American University of Paris**: [LinkedIn Learning](https://www.aup.edu/it-services/get-started/student) 🤖
 - **Ecole Nationale de la Statistique et de l'Administration Economique**: [Public speaking training (Agora)](https://www.ensae.fr/en/vie-ecole/associations-etudiantes) 🤖
@@ -1077,6 +1085,7 @@
 - **Université de Perpignan**: [Exam-training sessions (Tutorat)](https://formations.univ-perp.fr/diplome/licences/licences-acces-sante) 🤖
 - **Université de Strasbourg**: [French courses for international students (FLE Lansad)](https://fle-iief.unistra.fr/formations/fle-en-licence-et-master/) 🤖, [Self-access French learning (Pangloss language centre)](https://fle-iief.unistra.fr/formations/fle-en-licence-et-master/) 🤖
 - **Université Le Havre Normandie**: [French as a foreign language courses (FLE)](https://www.univ-lehavre.fr/fr/international/venir-au-havre/etudiants-internationaux/) 🤖, [French support tutoring (Tutorat de soutien en français)](https://www.univ-lehavre.fr/fr/international/venir-au-havre/etudiants-internationaux/) 🤖
+- **Université Sorbonne Paris Nord**: [First aid training (Formations gratuites)](https://www.univ-spn.fr/service-de-sante-etudiante-sse/) 🤖
 - **École nationale supérieure d'architecture de La Réunion**: [ToutApprendre](https://www.lareunion-archi.fr/lecole/ressources-documentaires/) 🤖
 
 ## Germany · 15 schools
@@ -1142,7 +1151,7 @@
 - **Munster Technological University**: [Academic Learning Centre (ALC)](https://www.mtu.ie/student-services/) 🤖
 - **University of Limerick**: [LinkedIn Learning](https://www.ul.ie/brightspace/articles/sharing-linkedin-learning-content-on-your-brightspace-courses) 🤖, [Regional Writing Centre tutoring](https://ul.ie/regional-writing-centre/faqs) 🤖
 
-## Italy · 9 schools
+## Italy · 10 schools
 
 - **Collegio Carlo Alberto**: [Student guidance](https://www.carloalberto.org/education/student-services/) 🤖
 - **IULM University**: [SuperReading reading course (Corso SuperReading)](https://www.iulm.it/it/vivere-in-iulm/tutorato-e-counseling/studenti-disabilita) 🤖
@@ -1150,6 +1159,7 @@
 - **Polimoda**: [Italian courses (Corsi di italiano)](https://www.polimoda.com/it/student-life/discounts/cultura-e-musei/) 🤖
 - **Politecnico di Bari**: [Language Training Labs](https://www.poliba.it/it/centro-linguistico-di-ateneo) 🤖, [Language Courses](https://www.poliba.it/it/centro-linguistico-di-ateneo) 🤖, [Soft skills training (Poliba Soft Skill Training Academy)](https://www.poliba.it/it/studenti-e-laureati) 🤖
 - **Pontifical University of Saint Thomas Aquinas**: [Writing tutoring (Tutor di scrittura)](https://angelicum.it/it/studenti/writing-tutors/) 🤖
+- **Roma Tre University**: [MathWorks online courses (Corsi di formazione online)](https://www.uniroma3.it/servizi/software-in-convenzione/mathworks-campus/) 🤖
 - **University of Campania Luigi Vanvitelli**: [Rosetta Stone language courses](https://unina2.it/index.php/en/international/services-for-foreign-students/language-courses-rosetta-stone-platform) 🤖
 - **University of Catania**: [Communication training (Comunicazione e ascolto)](https://www.unict.it/it/servizi/counseling-psicologico) 🤖, [Language courses (CLA)](https://www.unict.it/it/internazionale) 🤖
 - **University of Perugia**: [Educational counselling (counseling pedagogico-didattico)](https://www.unipg.it/servizi/counseling-psicologico-e-pedagogico-didattico) 🤖

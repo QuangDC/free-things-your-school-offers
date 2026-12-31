@@ -10,3 +10,44 @@ who = "Students."
 source = "https://www.wm.edu/student-life/campus-beyond/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Sporting event tickets"
+category = "culture"
+summary = "Free student tickets to all William & Mary sporting events."
+who = "William & Mary students"
+source = "https://www.wm.edu/student-life/athletics-recreation/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "FitWell fitness classes"
+category = "other"
+summary = "Free FitWell group fitness classes offered through W&M Campus Recreation."
+who = "William & Mary students"
+how = "Sign up through Campus Recreation."
+source = "https://www.wm.edu/student-life/athletics-recreation/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Performance tickets"
+category = "culture"
+summary = "Free tickets to William & Mary arts performances at the box office with a student ID."
+who = "William & Mary students with a student ID"
+how = "Show your student ID at the box office."
+limits = "Requires student ID."
+source = "https://www.wm.edu/student-life/arts-performance/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Alternative break trips (Branch Out)"
+category = "other"
+summary = "Free service-based learning trips during school breaks through the Branch Out Alternative Breaks program."
+who = "All enrolled William & Mary students"
+how = "Sign up through the Office of Civic & Community Engagement."
+limits = "During school breaks."
+source = "https://www.wm.edu/student-life/service-leadership/"
+checked = 2026-12-31
+found_by = "script"

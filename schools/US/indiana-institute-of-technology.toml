@@ -12,3 +12,14 @@ limits = "Peer tutoring is free for traditional undergraduates; Tutor.com is 500
 source = "https://studentsuccess.indianatech.edu/traditional/services/tutoring/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Microsoft Office 365 suite for installation on up to five personally owned devices."
+who = "Current Indiana Tech students enrolled in a class"
+how = "Sign in to Office 365 from the student dashboard and install apps"
+limits = "Up to 5 personal devices; active while in a class (or within 2 weeks of start); log in every 180 days."
+source = "https://its.indianatech.edu/student-discounts/"
+checked = 2026-12-31
+found_by = "script"

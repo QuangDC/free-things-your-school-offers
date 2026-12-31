@@ -22,3 +22,24 @@ limits = "The article does not say how long the free access lasts."
 source = "https://service.macomb.edu/TDClient/1953/Portal/KB/Article/161620/Downloading-Adobe-Creative-Cloud-Application-for-Free-MACA-Students-Only"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Uwill"
+category = "health"
+summary = "Free mental health support services for students through partner provider Uwill."
+who = "Macomb Community College students"
+how = "Call 866.646.1526 or use the Uwill Quick Start Guide"
+source = "https://www.macomb.edu/student-resources/campus-community-care-team.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Cultural Competency Certificate (C3)"
+category = "learning"
+summary = "Free non-academic certificate awarded after completing 20 contact hours or 2 CEUs of multicultural/global enrichment programming."
+who = "Macomb Community College students, faculty, and staff"
+how = "Sign up through Workforce and Continuing Education (MMII)"
+limits = "Requires completing 20 contact hours or 2 CEUs."
+source = "https://www.macomb.edu/student-life/MMII.html"
+checked = 2026-12-31
+found_by = "script"

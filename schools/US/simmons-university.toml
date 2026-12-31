@@ -19,3 +19,23 @@ who = "Current students, faculty and staff"
 source = "https://internal.simmons.edu/students/technology/service-catalogue"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Antivirus software"
+category = "software"
+summary = "Free antivirus software download for personal Windows or Mac computers connecting to campus."
+who = "Simmons University students, faculty, and staff"
+how = "Log in and download from Technology Support's antivirus page"
+source = "https://internal.simmons.edu/students/technology/information-security"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Makerspace"
+category = "other"
+summary = "Free-to-use campus Makerspace with Cricut, 3D printer, laminator, sewing machine, button makers, and more."
+who = "Simmons University students"
+how = "Use via SLIS Technology Makerspace"
+source = "https://internal.simmons.edu/students/technology/slis-tech"
+checked = 2026-12-31
+found_by = "script"

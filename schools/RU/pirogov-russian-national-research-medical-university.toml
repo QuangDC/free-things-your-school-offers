@@ -10,3 +10,14 @@ who = "RNIMU students"
 source = "https://rsmu.ru/students/cnn/dpo-students"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Childcare (группе кратковременного пребывания детей)"
+category = "other"
+summary = "Free short-term childcare group supervised by a caregiver for student parents' children."
+who = "RSMU student parents with children aged 3 to 10"
+how = "Bring child to Bogorodskoye hotel (3 min walk from main building)"
+limits = "Ages 3-10; daily 7:30-19:30; up to 4 hours per session, then 1-hour break."
+source = "https://rsmu.ru/students/mery-podderzhki-studencheskikh-semei"
+checked = 2026-12-31
+found_by = "script"

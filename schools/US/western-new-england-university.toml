@@ -22,3 +22,13 @@ how = "Ask at the Circulation Desk, D'Amour Library, with your University ID."
 source = "https://library.wne.edu/circulation"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Microsoft 365 apps (Word, Excel, PowerPoint, Outlook) and cloud file storage on personal and University devices."
+who = "Active WNE students, faculty, and staff"
+how = "Access via WNE IT Teaching & Learning resources"
+source = "https://wne.edu/information-technology/teaching-learning/index"
+checked = 2026-12-31
+found_by = "script"

@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # University of Rhode Island
 
-**3 offers** · [School website](https://www.uri.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/university-of-rhode-island.toml)
+**4 offers** · [School website](https://www.uri.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/university-of-rhode-island.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -22,3 +22,7 @@ Details for each one are under its field below.
 ## Getting around · 1
 
 - **[RIPTA bus rides (U-Pass)](https://web.uri.edu/commuter-housing/)**: Free rides on RIPTA buses at any time. Show your URI ID card when boarding. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
+
+## Health, counselling and gym · 1
+
+- **[Teletherapy (Telus)](https://web.uri.edu/counseling/)**: Free teletherapy in over 60 languages from anywhere in the world, plus virtual fitness classes via Telus. Download the Telus app or call 844-584-1027. *For: University of Rhode Island students.* Checked 2026-12-31 ✅ 🤖

@@ -32,3 +32,24 @@ limits = "Semester loan; approval needed; lost or damaged laptops can be charged
 source = "https://www.lawsonstate.edu/current_students/student_resources.aspx"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Printing (5 pages/day)"
+category = "printing"
+summary = "Free printing and copying in the library for students up to 5 pages per day."
+who = "Lawson State Community College students with student ID"
+how = "Sign in at the library circulation desk with your Student ID and A#"
+limits = "Limit of 5 pages per day in the library; subject to change."
+source = "https://www.library.lawsonstate.edu/forms"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free, confidential counseling services for currently enrolled Lawson State Community College students."
+who = "Currently enrolled Lawson State Community College students"
+how = "Contact counselors by phone, email, or the college website"
+source = "https://www.lawsonstate.edu/campus_life/student_support/health_and_wellness/counseling.aspx"
+checked = 2026-12-31
+found_by = "script"

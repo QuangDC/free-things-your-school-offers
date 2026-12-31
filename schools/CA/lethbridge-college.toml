@@ -22,3 +22,14 @@ limits = "Short-term counselling; sessions usually every two to four weeks."
 source = "https://lethpolytech.ca/departments/wellness-services/counselling-services"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Alberta Library Card"
+category = "library"
+summary = "Free card to borrow materials from over 300 Alberta libraries, including Lethbridge Public Library and University of Lethbridge Library."
+who = "Lethbridge Polytechnic students with accounts in good standing"
+how = "Request the card at the Buchanan Library service desk."
+limits = "Account must be in good standing."
+source = "https://lethpolytech.ca/departments/buchanan-library/student-support"
+checked = 2026-12-31
+found_by = "script"

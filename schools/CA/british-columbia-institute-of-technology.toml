@@ -39,3 +39,13 @@ limits = "The free licence is for VMware. Parallels is not included and must be 
 source = "https://www.bcit.ca/it-services/for-students/student-discounts/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "BCIT free online courses"
+category = "learning"
+summary = "Free short self-study online courses on a variety of subjects via BCIT's free online learning portal."
+who = "BCIT students"
+how = "Access through the BCIT Current Students portal."
+source = "https://www.bcit.ca/current-students/"
+checked = 2026-12-31
+found_by = "script"

@@ -33,3 +33,24 @@ limits = "1TB of storage space."
 source = "https://www.austincollege.edu/information-technology"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Academic Student Assistance Program"
+category = "health"
+summary = "24/7 confidential support with unlimited assessment, counselling, crisis intervention, referrals, and legal or financial consultations."
+who = "Austin College students"
+how = "Call 1(855) 850-4301 with code AHP1."
+source = "https://www.austincollege.edu/campus-life/wellness/counseling"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Health care"
+category = "health"
+summary = "Free office visits with a licensed nurse at the Adams Health Center, with over-the-counter medications provided when possible."
+who = "Austin College students"
+how = "Visit Health Services in the Adams Health Center during the week."
+limits = "Physician visits (general health, dermatology, women's health) are by appointment on a monthly rotation."
+source = "https://www.austincollege.edu/campus-life/wellness"
+checked = 2026-12-31
+found_by = "script"

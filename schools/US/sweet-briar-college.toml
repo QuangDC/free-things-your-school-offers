@@ -54,3 +54,25 @@ how = "Email helpdesktickets@sbc.edu to submit a work order for a subscription."
 source = "https://www.sbc.edu/technology-services/resources/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Printing"
+category = "printing"
+summary = "Free campus printing through uniFLOW Online Printing in academic buildings."
+who = "Sweet Briar College students"
+how = "Submit a print job and release with your PIN at academic building printers"
+limits = "Only print what you need; unprinted jobs are deleted after 24 hours."
+source = "https://www.sbc.edu/technology-services/services-and-support/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Walk-in in-person mental health counseling on campus provided by Horizon Behavioral Health, covered by Student Life."
+who = "Sweet Briar College students"
+how = "Walk in at lower level of Mills Chapel on Tue, Thu, Fri 12–1 pm"
+limits = "Free for walk-in appointments Tue/Thu/Fri 12–1 pm; scheduled visits may use insurance."
+source = "https://www.sbc.edu/office-of-student-life/health-and-wellness/counseling-services/"
+checked = 2026-12-31
+found_by = "script"

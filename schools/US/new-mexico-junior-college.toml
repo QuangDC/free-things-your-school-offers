@@ -33,3 +33,24 @@ limits = "Core general education subjects; daily 2 pm to 11 pm New Mexico time."
 source = "https://www.nmjc.edu/community/distance_learning/student_resources.aspx"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "PrepStep (EBSCO Learning Express)"
+category = "learning"
+summary = "Free test prep, practice tests, and interactives for academic, occupational, and workplace skill exams."
+who = "NMJC students"
+how = "Register for free using the school's LearningExpress Hub authtoken link on the library page."
+limits = "Requires free registration."
+source = "https://www.nmjc.edu/resource_service/library/test_prep_study_guides.aspx"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "TimelyCare"
+category = "health"
+summary = "24/7 free virtual mental health services including scheduled counselling, TalkNow, Health Coaching, and Peer Support."
+who = "NMJC students and faculty"
+how = "Access 24/7 via the T-Bird web portal or Canvas."
+source = "https://www.nmjc.edu/resource_service/personal_counseling/index.aspx"
+checked = 2026-12-31
+found_by = "script"

@@ -21,3 +21,35 @@ how = "For free BetterMynd counselling, visit McVean Room 4-100 or call 315-786-
 source = "https://sunyjefferson.edu/student-life/health-wellness/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Evening childcare"
+category = "other"
+summary = "Free evening childcare (Mon-Fri, 4:30-8:00 pm) for children aged 6 weeks to 12 years."
+who = "Students enrolled in evening classes at JCC through Reconnect"
+how = "Complete the short registration form."
+limits = "Reconnect evening-class students only; Mon-Fri 4:30-8:00 pm; children 6 weeks to 12 years."
+source = "https://sunyjefferson.edu/freecc.php"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free access to Office 365 and downloads of Microsoft Office while enrolled at Jefferson."
+who = "Jefferson Community College students"
+how = "Get information from the IT Helpdesk."
+limits = "While enrolled as a student at Jefferson."
+source = "https://sunyjefferson.edu/academics/support-services/institutional-technology/computer-purchase.php"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "BetterMynd"
+category = "health"
+summary = "Free virtual counselling for registered students with no insurance required."
+who = "All registered Jefferson Community College students"
+how = "Visit the Office of Student Affairs in McVean Building Room 4-100 or call 315-786-2403."
+source = "https://sunyjefferson.edu/student-life/health-wellness/counseling.php"
+checked = 2026-12-31
+found_by = "script"

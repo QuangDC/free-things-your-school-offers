@@ -38,3 +38,13 @@ who = "Students and staff."
 source = "https://www.nmc.edu/library/index.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free personal counselling from professionals in the Student Life Office, including for survivors of sexual assault and related concerns."
+who = "Northwestern Michigan College students"
+how = "Call the Student Life Office at (231) 995-1118 to schedule an appointment."
+source = "https://www.nmc.edu/student-services/personal-counseling/recovery-and-reactions-to-sexual-assault.html"
+checked = 2026-12-31
+found_by = "script"

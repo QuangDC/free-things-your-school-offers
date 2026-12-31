@@ -40,3 +40,25 @@ how = "Use the list of free applications in the UWRF technology overview for stu
 source = "https://technology.uwrf.edu/TDClient/1979/Portal/KB/Article/148421/Students-Welcome-to-UWRF-a-technology-overview"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free, confidential mental health counseling (and non-mandated alcohol/drug assessments) for enrolled UWRF students."
+who = "Currently enrolled UW-River Falls students"
+how = "Call 715-425-3884 or visit 254 Rodli Hall"
+limits = "Alcohol/drug assessments carry a fee if court-ordered or Residence Life-mandated."
+source = "https://students.uwrf.edu/student-counseling-services/counseling-appointments"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Mantra Health"
+category = "health"
+summary = "Free virtual mental health platform offering therapy, psychiatry, self-care guides, and 24/7 crisis support."
+who = "UW-River Falls students"
+how = "Sign up on Mantra Health Care Hub with school email; 24/7 crisis line 888-531-2142"
+limits = "Up to 12 therapy sessions and 9 psychiatry sessions per year."
+source = "https://students.uwrf.edu/student-counseling-services/mantra"
+checked = 2026-12-31
+found_by = "script"

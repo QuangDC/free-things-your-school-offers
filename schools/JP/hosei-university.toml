@@ -11,3 +11,13 @@ how = "Contact the student counselling room at Ichigaya, Tama or Koganei"
 source = "https://www.hosei.ac.jp/campuslife/support/sodanmadoguchi/gakusei-sodanshitsu/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free individual counselling with licensed clinical psychologists for academic, personal, career, or health concerns."
+who = "Hosei University students"
+how = "Make an appointment by calling or visiting the Student Counseling Office during office hours."
+source = "https://www.hosei.ac.jp/gakusei-sodanshitsu/important/article-20231215165419/"
+checked = 2026-12-31
+found_by = "script"

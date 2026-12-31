@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Japan
 
-**296 offers · 200 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**305 offers · 200 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
@@ -46,7 +46,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[Hiroshima International University](JP/hiroshima-international-university.md)** · 3 offers, 1 software and subscriptions
 - **[Hiroshima University of Economics](JP/hiroshima-university-of-economics.md)** · 1 offer
 - **[Hokuriku Gakuin University](JP/hokuriku-gakuin-university.md)** · 1 offer
-- **[Hosei University](JP/hosei-university.md)** · 1 offer
+- **[Hosei University](JP/hosei-university.md)** · 2 offers
 - **[Institute of Advanced Media Arts and Sciences](JP/institute-of-advanced-media-arts-and-sciences.md)** · 2 offers, 1 software and subscriptions
 - **[Institute of Science Tokyo](JP/institute-of-science-tokyo.md)** · 2 offers
 - **[Inter-University Center for Japanese Language Studies](JP/inter-university-center-for-japanese-language-studies.md)** · 1 offer
@@ -70,9 +70,9 @@ Press a school to see what it offers, sorted by field of study.
 - **[Kio University](JP/kio-university.md)** · 1 offer
 - **[Kitakyushu National College of Technology](JP/kitakyushu-national-college-of-technology.md)** · 1 offer, 1 software and subscriptions
 - **[Kitakyushu University](JP/kitakyushu-university.md)** · 1 offer
-- **[Kitami Institute of Technology](JP/kitami-institute-of-technology.md)** · 1 offer, 1 software and subscriptions
+- **[Kitami Institute of Technology](JP/kitami-institute-of-technology.md)** · 5 offers, 4 software and subscriptions
 - **[Kobe City University of Foreign Studies](JP/kobe-city-university-of-foreign-studies.md)** · 1 offer
-- **[Kobe Design University](JP/kobe-design-university.md)** · 1 offer
+- **[Kobe Design University](JP/kobe-design-university.md)** · 3 offers
 - **[Kochi Professional University of Rehabilitation](JP/kochi-professional-university-of-rehabilitation.md)** · 1 offer
 - **[Kogakkan University](JP/kogakkan-university.md)** · 1 offer
 - **[Kokugakuin University Hokkaido Junior College](JP/kokugakuin-university-hokkaido-junior-college.md)** · 1 offer
@@ -121,7 +121,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[Niigata Institute of Technology](JP/niigata-institute-of-technology.md)** · 1 offer
 - **[Niigata University](JP/niigata-university.md)** · 2 offers, 2 software and subscriptions
 - **[Niigata University of Health and Welfare](JP/niigata-university-of-health-and-welfare.md)** · 1 offer
-- **[Niigata University of International and Information Studies](JP/niigata-university-of-international-and-information-studies.md)** · 1 offer, 1 software and subscriptions
+- **[Niigata University of International and Information Studies](JP/niigata-university-of-international-and-information-studies.md)** · 2 offers, 1 software and subscriptions
 - **[Niigata University of Management](JP/niigata-university-of-management.md)** · 1 offer
 - **[Niigata University of Rehabilitation](JP/niigata-university-of-rehabilitation.md)** · 1 offer
 - **[Nippon Bunri University](JP/nippon-bunri-university.md)** · 1 offer
@@ -165,7 +165,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[Soka University](JP/soka-university.md)** · 1 offer
 - **[Sonoda Women's University](JP/sonoda-women-s-university.md)** · 1 offer
 - **[St. Andrew's University](JP/st-andrew-s-university.md)** · 1 offer, 1 software and subscriptions
-- **[Surugadai University](JP/surugadai-university.md)** · 2 offers, 2 software and subscriptions
+- **[Surugadai University](JP/surugadai-university.md)** · 3 offers, 2 software and subscriptions
 - **[Suwa University of Science](JP/suwa-university-of-science.md)** · 2 offers
 - **[Taisei Gakuin University](JP/taisei-gakuin-university.md)** · 1 offer
 - **[Takushoku University](JP/takushoku-university.md)** · 2 offers, 2 software and subscriptions

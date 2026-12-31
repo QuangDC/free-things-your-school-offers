@@ -98,3 +98,24 @@ limits = "Teaching and academic use only; up to two computers; Mac users use a l
 source = "https://www.k-state.edu/it/resources/access-software/applications/spss/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Microsoft Power BI"
+category = "software"
+summary = "Free student license for limited access to Microsoft Power BI (Pro add-on is paid)."
+who = "Kansas State University students needing access to Power BI"
+how = "Have your department request a license through TDX."
+limits = "Limited access only; Power BI Pro costs $13/year for students. Must be requested by department."
+source = "https://www.k-state.edu/it/resources/access-software/applications/ms-power-bi/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Read&Write"
+category = "software"
+summary = "Free reading, writing, studying, and research productivity toolbar (text-to-speech, highlighter, PDF OCR) for home or office use."
+who = "Any active K-State student, faculty, or staff"
+how = "Download from the K-State Read&Write page using your eID and password; click Activate when prompted (no code needed)."
+source = "https://www.k-state.edu/it/resources/access-software/applications/read-write/"
+checked = 2026-12-31
+found_by = "script"

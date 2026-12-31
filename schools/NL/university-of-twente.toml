@@ -33,3 +33,14 @@ limits = "Maximum 1 TB per user, no exceptions"
 source = "https://www.utwente.nl/en/service-portal/hardware-software-network/software/microsoft-office-365-for-students-and-employees"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "BMS Lab research facilities"
+category = "other"
+summary = "Free access to BMS Lab research equipment, facilities, and expertise for BMS faculty education and research projects."
+who = "University of Twente BMS faculty students and staff"
+how = "Submit a project registration and reservation web form for lab team approval"
+limits = "BMS faculty only; requires project approval (up to 5 business days); most services free."
+source = "https://www.utwente.nl/en/bmslab/facilities-equipment-and-software/"
+checked = 2026-12-31
+found_by = "script"

@@ -22,3 +22,35 @@ how = "Schedule an appointment online or at Maag Library Rm 306 (330-941-7253), 
 source = "https://ysu.edu/resch-academic-success-center/tutoring-services"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Career closet"
+category = "career"
+summary = "Free professional attire available through the Office of Career Exploration and Development's career closet."
+who = "Youngstown State University students"
+how = "Contact the Office of Career Exploration and Development at 330-941-3515."
+source = "https://ysu.edu/student-counseling-services/get-motivated"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Campus safety escort"
+category = "transport"
+summary = "Free evening walking escort service between campus locations and the near North Side."
+who = "YSU students and employees"
+how = "Call Student Security Services at 330-941-1515."
+limits = "Evening hours; campus locations and near North Side."
+source = "https://ysu.edu/student-counseling-services/get-motivated"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free, confidential individual and group counselling, consultations, diagnostic intake, workshops, and referrals."
+who = "Enrolled Youngstown State University students"
+how = "Call 330-941-3737 (by appointment, M-F 8:00 am-5:00 pm school year, 7:30 am-4:00 pm summer)."
+limits = "Max 8 bi-weekly individual sessions/semester; excludes YEC, CCP, Workshops, ELI, and Sixty Plus students. By appointment only; closed over holiday breaks."
+source = "https://ysu.edu/student-counseling-services"
+checked = 2026-12-31
+found_by = "script"

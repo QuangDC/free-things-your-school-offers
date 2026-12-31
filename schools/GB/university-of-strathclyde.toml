@@ -20,3 +20,35 @@ who = "Students."
 source = "https://www.strath.ac.uk/professionalservices/is/software/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "MATLAB"
+category = "software"
+summary = "Free campus-wide license for MATLAB, Simulink, add-on toolboxes, MATLAB Online, and Parallel Server on personal or university devices."
+who = "University of Strathclyde students, faculty, and staff"
+how = "Go to the University of Strathclyde MATLAB portal and create a MathWorks account to download and activate."
+limits = "Renewed annually; no personal licence outside the site license."
+source = "https://www.strath.ac.uk/professionalservices/is/software/matlab/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "MATLAB Academic Online Training Suite"
+category = "learning"
+summary = "Free interactive self-paced MATLAB courses with instant feedback and certificates via Campus-Wide Online Training."
+who = "University of Strathclyde students linked to the Campus-Wide License"
+how = "Log in at MATLAB Academy with your university-linked MathWorks account."
+source = "https://www.strath.ac.uk/professionalservices/is/software/matlab/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "SPSS"
+category = "software"
+summary = "Free SPSS 31.0 suite (including Amos and add-on modules) to download on personal or university computers."
+who = "University of Strathclyde students and staff"
+how = "Download via Pegasus and follow the automated email instructions."
+limits = "Renewed annually. Requires Mac OS X 15 or above (Mac download page)."
+source = "https://www.strath.ac.uk/professionalservices/is/software/spss310-mac/"
+checked = 2026-12-31
+found_by = "script"

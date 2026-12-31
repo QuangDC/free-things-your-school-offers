@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Curtin University
 
-**9 offers** · [School website](https://www.curtin.edu.au) · [All schools in Australia](../AU.md) · [Edit this school](../../schools/AU/curtin-university.toml)
+**12 offers** · [School website](https://www.curtin.edu.au) · [All schools in Australia](../AU.md) · [Edit this school](../../schools/AU/curtin-university.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -37,3 +37,12 @@ Details for each one are under its field below.
 ## Getting around · 1
 
 - **[curtinlink on-demand bus](https://students.connect.curtin.edu.au/app/faq/a_id/3613)**: Book a minibus in an app to reach campus, with no fare or fixed route. Weekdays 7am to 7pm in semester, nearby suburbs only. Book a ride in the curtinlink app. *For: People travelling to the Perth Bentley campus from the local area.* Checked 2026-12-30
+
+## Health, counselling and gym · 1
+
+- **[Counselling](https://www.curtin.edu.au/students/personal-support/counselling-wellbeing/counselling/)**: Free, confidential psychological and counselling appointments for Perth, Kalgoorlie, regional, OUA, and online students. Up to 10 appointments per year (short-term therapy). Call (08) 9266 7850 or email counselling@curtin.edu.au. *For: Enrolled Curtin University students (incl. OUA and online).* Checked 2026-12-31 ✅ 🤖
+
+## Everything else · 2
+
+- **[Guild Student Assist](https://www.curtin.edu.au/students/personal-support/counselling-wellbeing/)**: Free, independent, confidential advice and advocacy on personal, legal, financial, or academic issues (appeals, misconduct, etc.). Contact Guild Student Assist via the Counselling & Wellbeing page. *For: Curtin University students.* Checked 2026-12-31 ✅ 🤖
+- **[Social workers at Curtin](https://www.curtin.edu.au/students/personal-support/counselling-wellbeing/)**: Free, confidential crisis support including emergency housing, financial support, emotional support, and referrals. Contact social workers via the Counselling & Wellbeing page. *For: Curtin University students in or facing a crisis.* Checked 2026-12-31 ✅ 🤖

@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # University of Wisconsin-Milwaukee
 
-**10 offers** · [School website](https://uwm.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/university-of-wisconsin-milwaukee.toml)
+**11 offers** · [School website](https://uwm.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/university-of-wisconsin-milwaukee.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -28,6 +28,10 @@ Details for each one are under its field below.
 ## Laptops and equipment to borrow · 1
 
 - **[Laptop loans through TRIO Student Support Services](https://uwm.edu/studentsuccess/)**: Laptops provided by the school. Join TRIO Student Support Services. *For: First-generation, low-income or disabled students in TRIO Student Support Services.* Checked 2026-12-30 ✅ 🤖
+
+## Help with classes · 1
+
+- **[Writing support](https://uwm.edu/current-students/)**: Free one-on-one writing tutoring in any subject with trained tutors, available in person or virtually. Book a session via the Current Students writing support link. *For: UWM undergraduate and graduate students.* Checked 2026-12-31 ✅ 🤖
 
 ## Finding a job · 1
 

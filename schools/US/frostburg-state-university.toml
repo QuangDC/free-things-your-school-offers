@@ -40,3 +40,25 @@ limits = "Intake and liability form needed each academic year."
 source = "https://www.frostburg.edu/student-engagement/student-life/service/paws-pantry/PAWS-Pantry.php"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Microsoft 365 suite (Word, Excel, PowerPoint, OneNote, Access, Teams) on up to 5 computers, 5 tablets, and 5 phones, plus 1 TB OneDrive."
+who = "All Frostburg State University students and employees"
+how = "Sign in through your FSU email account following the Microsoft 365 guide."
+limits = "Up to 5 computers, 5 tablets, and 5 mobile devices. Ends after graduation/leaving FSU."
+source = "https://www.frostburg.edu/information-technology/Services/cloud-services.php"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Printing"
+category = "printing"
+summary = "Free black-and-white laser printing in all university computer labs and library floors 2 and 3."
+who = "Frostburg State University students"
+how = "Print from university lab or library computers (library printers do not connect to personal devices)."
+limits = "Black-and-white only. Color printing is $0.25/page in the library."
+source = "https://www.frostburg.edu/library/services/student-services.php"
+checked = 2026-12-31
+found_by = "script"

@@ -3,20 +3,23 @@
 
 **Good for:** Trouble with a landlord, a contract, a tax form or a bill.
 
-149 offers · 139 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+154 offers · 144 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
 - [YNAB for college students](https://www.ynab.com/college): Plan your budget and follow what you spend.
 
-## United States · 84 schools
+## United States · 88 schools
 
+- **Allan Hancock College**: [Legal help](https://www.hancockcollege.edu/studentservices/index.php) 🤖
+- **Antelope Valley College**: [Legal help](https://www.avc.edu/dreamcenter/services) 🤖
 - **Aquinas College**: [Tax return help](https://www.aquinas.edu/academics/accounting/volunteer-income-tax-assistance-program.html) 🤖
 - **Bakersfield College**: [Immigration legal services](https://www.bakersfieldcollege.edu/campus-life/student-communities/undocumented-students/legal-services.html) 🤖
 - **Cabrillo College**: [Immigration legal services](https://www.cabrillo.edu/studentequity/dream-resource-program/free-immigration-legal-services/) 🤖
 - **Calbright College**: [Immigration legal services](https://www.calbright.edu/student-life/support-services-and-resources) 🤖
 - **California State University Channel Islands**: [Immigration legal services](https://www.csuci.edu/student-life/cultural-centers/center/free-immigration-legal-service.html) 🤖
 - **California State University, San Marcos**: [Immigration legal help](https://www.csusm.edu/immigrationimpacted/legal/index.html) 🤖
+- **Canada College**: [SparkPoint financial coaching](https://www.canadacollege.edu/studentservices/) 🤖
 - **College of Marin**: [Immigration legal services](https://ss.marin.edu/immigration-legal-services) 🤖
 - **College of the Canyons**: [Immigration legal services](https://www.canyons.edu/studentservices/immigration/) 🤖
 - **CUNY Brooklyn College**: [Immigration legal help](https://www.brooklyn.edu/dosa/isso/free-legal-assistance/) 🤖
@@ -55,6 +58,7 @@
 - **Pennsylvania College of Technology**: [Tax return help](https://www.pct.edu/academics/bas/volunteer-income-tax-assistance-vita) 🤖
 - **Pennsylvania State University**: [Student Legal Services and notary](https://studentaffairs.psu.edu/support-safety/legal), [Tax return help](https://studentaffairs.psu.edu/support-safety/legal) 🤖
 - **Pittsburg State University**: [Legal help](https://www.pittstate.edu/studentlife/get-help/index.html) 🤖
+- **Porterville College**: [Legal help](https://www.portervillecollege.edu/student-services/dreamers-success-center/free-legal-immigration-services.html) 🤖
 - **Portland State University**: [Student Legal Services](https://www.pdx.edu/student-legal-services/what-we-do)
 - **Quinsigamond Community College**: [Tax return help](https://www.qcc.edu/support/specialized-support/income-tax-assistance) 🤖
 - **Rutgers University**: [Legal help](https://rusls.rutgers.edu/) 🤖
@@ -144,9 +148,10 @@
 
 - **Nantes Université**: [Legal help](https://www.univ-nantes.fr/vie-de-campus/aides-sociales-financieres/consultations-gratuites-avec-des-avocates-et-avocats-specialises) 🤖
 
-## Germany · 5 schools
+## Germany · 6 schools
 
 - **Hochschule für Musik Detmold**: [Legal advice on abuse of power](https://www.hfm-detmold.de/beratung/hilfe/) 🤖
+- **Hochschule für Musik Trossingen**: [Legal help (Rechtsberatung)](https://www.hfm-trossingen.de/infothek/studierendenwerk) 🤖
 - **Konrad Wolf Film University of Babelsberg**: [Themis psychological & legal advice](https://www.filmuniversitaet.de/en/about-us/counseling-support/translate-to-englisch-gleichstellung-diversitaet-antidiskriminierung) 🤖
 - **Staatliche Studienakademie Dresden**: [Legal help (Rechtsberatung)](https://www.dhsn.de/dresden/fuer-studierende/beratungsangebote-des-studentenwerks-dresden) 🤖
 - **Technical University of Munich**: [Student legal advisory service](https://www.studierendenwerk-muenchen-oberbayern.de/en/advice-and-counselling/legal-advisory-service/)

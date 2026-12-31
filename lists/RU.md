@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Russia
 
-**88 offers · 63 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**89 offers · 63 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
@@ -36,7 +36,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[NUST MISIS](RU/nust-misis.md)** · 1 offer
 - **[Pacific National University](RU/pacific-national-university.md)** · 1 offer
 - **[Peoples' Friendship University of Russia](RU/peoples-friendship-university-of-russia.md)** · 2 offers
-- **[Pirogov Russian National Research Medical University](RU/pirogov-russian-national-research-medical-university.md)** · 1 offer
+- **[Pirogov Russian National Research Medical University](RU/pirogov-russian-national-research-medical-university.md)** · 2 offers
 - **[Privolzhsky Research Medical University](RU/privolzhsky-research-medical-university.md)** · 1 offer
 - **[Pskov State University](RU/pskov-state-university.md)** · 3 offers
 - **[Pushkin Leningrad State University](RU/pushkin-leningrad-state-university.md)** · 1 offer

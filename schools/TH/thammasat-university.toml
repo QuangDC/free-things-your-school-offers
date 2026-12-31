@@ -22,3 +22,12 @@ how = "Use the printers in Puey Ungphakorn Library"
 source = "https://tu.ac.th/en/academic/campuslife/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Football match tickets (ดูฟรีทุกนัดการแข่งขัน)"
+category = "culture"
+summary = "Free admission for Thammasat University students to all professional football matches at Thammasat Stadium (Rangsit)."
+who = "Thammasat University students"
+source = "https://tu.ac.th/academic/campuslife/"
+checked = 2026-12-31
+found_by = "script"

@@ -56,3 +56,14 @@ who = "SLU students (also faculty and staff)."
 source = "https://www.slu.edu/its/downloads-and-discounts/index.php"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Free 3D printing (PLA)"
+category = "other"
+summary = "Free 3D printing on the Lulzbot Taz 6 (and Prusa) printers using PLA filament at the Academic Technology Commons."
+who = "Saint Louis University students and faculty"
+how = "Bring your design file to the Academic Technology Commons Innovation Studio"
+limits = "Free on Lulzbot Taz 6 / Prusa using PLA filament; other printers/materials incur a fee."
+source = "https://www.slu.edu/library/services/academic-technology-commons/spaces.php"
+checked = 2026-12-31
+found_by = "script"

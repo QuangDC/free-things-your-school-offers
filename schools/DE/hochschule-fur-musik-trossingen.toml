@@ -12,3 +12,14 @@ limits = "Based in Tübingen; confidential."
 source = "https://www.hfm-trossingen.de/infothek/beratung"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Legal help (Rechtsberatung)"
+category = "other"
+summary = "Free initial legal consultation for students through Studierendenwerk Tübingen-Hohenheim."
+who = "Students of affiliated institutions including HfM Trossingen"
+how = "Book with Sabine Gehweiler by calling 07071/9697-16"
+limits = "Initial consultation only (no representation or document drafting); valid student ID required."
+source = "https://www.hfm-trossingen.de/infothek/studierendenwerk"
+checked = 2026-12-31
+found_by = "script"

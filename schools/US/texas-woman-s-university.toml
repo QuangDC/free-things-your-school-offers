@@ -74,3 +74,13 @@ limits = "Online version only since August 1, 2024; no free desktop downloads; a
 source = "https://servicecenter.twu.edu/TDClient/1956/Portal/KB/ArticleDet?ID=161403"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "LinkedIn Learning"
+category = "learning"
+summary = "Free access to LinkedIn Learning courses in technology, leadership, teaching, accessibility, AI, and professional development."
+who = "All active TWU students, faculty, and staff"
+how = "Activate your LinkedIn Learning account via Canvas or Bridge"
+source = "https://twu.edu/technology/features-updates/"
+checked = 2026-12-31
+found_by = "script"

@@ -65,3 +65,14 @@ limits = "15 free hours a year"
 source = "https://www.anokatech.edu/student-services/tutoring-services/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Mantra Health Care Hub"
+category = "health"
+summary = "Free virtual mental health platform offering self-care courses, 8–12 weeks of coaching, Togetherall peer support, and 1-on-1 therapy."
+who = "Anoka Technical College students"
+how = "Sign up on Mantra Health's Care Hub or mobile app with your school email"
+limits = "Therapy limited to 12 sessions per year."
+source = "https://www.anokatech.edu/student-services/counseling-services/virtual-mental-health-and-wellness-services/"
+checked = 2026-12-31
+found_by = "script"

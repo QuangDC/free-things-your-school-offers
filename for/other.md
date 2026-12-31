@@ -3,10 +3,11 @@
 
 **Good for:** Wi-Fi, laundry, child care and other things that fit nowhere else.
 
-539 offers · 402 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+565 offers · 422 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
-## United States · 141 schools
+## United States · 154 schools
 
+- **Abraham Baldwin Agricultural College**: [Intramural sports](https://studenthandbook.catalog.abac.edu/studentlife/recreation) 🤖, [Lake Baldwin fishing permit](https://studenthandbook.catalog.abac.edu/studentlife/recreation) 🤖
 - **Alamance Community College**: [OrbitNote](https://www.alamancecc.edu/campus-it/technology-tools.php) 🤖, [EquatIO](https://www.alamancecc.edu/campus-it/technology-tools.php) 🤖
 - **Albert Einstein College of Medicine**: [Zoom](https://it.einsteinmed.edu/about/) 🤖
 - **Alliant International University**: [StudentLinc free interpretation](https://studentservices.alliant.edu/alliant-student-services/student-support-programs/) 🤖
@@ -33,8 +34,12 @@
 - **Central New Mexico Community College**: [Software access at Studio G](https://www.cnm.edu/depts/business-development/studio-g) 🤖
 - **Central Ohio Technical College**: [Zoom](https://www.cotc.edu/it-helpdesk) 🤖
 - **Clarkson University**: [Abaqus](https://bookstack.clarkson.edu/books/general-knowledge-base/page/software-for-home-use) 🤖, [Isight](https://bookstack.clarkson.edu/books/general-knowledge-base/page/software-for-home-use) 🤖, [Origin](https://bookstack.clarkson.edu/books/general-knowledge-base/page/software-for-home-use) 🤖, [Visio](https://bookstack.clarkson.edu/books/general-knowledge-base/page/software-for-home-use) 🤖
+- **Coastline College**: [Loan repayment advising](https://www.coastline.edu/cost-and-aid/financial-aid/index.php) 🤖
 - **College of Charleston**: [Google Workspace for Education](https://charleston.edu/it/empowering-students.php) 🤖
+- **College of The Albemarle**: [School supplies](https://www.albemarle.edu/student-resources/) 🤖
+- **College of William and Mary**: [Alternative break trips (Branch Out)](https://www.wm.edu/student-life/service-leadership/) 🤖
 - **Colorado State University**: [Ram Kidz Village](https://studentcasemanagement.colostate.edu/campus-resources/)
+- **Columbus State University**: [Concert recording and streaming](https://www.columbusstate.edu/music/technology/policies.php) 🤖
 - **Community College of Aurora**: [School supplies at Success Station](https://ccaurora.edu/news-press/press-release/fitzsimons-credit-union-success-station-opens/) 🤖
 - **Concordia College - Moorhead**: [Google Workspace](https://www.concordiacollege.edu/its) 🤖
 - **Culver–Stockton College**: [Sled rentals](https://culver.edu/campus-life/wildcat-traditions/) 🤖
@@ -44,6 +49,7 @@
 - **Dawson Community College**: [Student loan repayment help](https://www.dawson.edu/cost-affordability/financial-aid.html/title/loan-counseling) 🤖
 - **Delaware County Community College**: [Google Workspace](https://www.dccc.edu/about-dccc/office-of-information-technology/college-account-lifecycle/) 🤖
 - **Dickinson College**: [Windows 10 Education Edition](https://www.dickinson.edu/info/20198/technology_services/2209/student_computing_support/2) 🤖
+- **Dominican University**: [Kurzweil](https://www.dom.edu/student-support/sse/create-academic-plan) 🤖
 - **Earlham College**: [Computer help and virus removal](https://earlham.edu/information-technology-services/) 🤖
 - **Eckerd College**: [Computer support for students](https://www.eckerd.edu/its/) 🤖, [Seed Library](https://seeds.eckerd.edu/) 🤖
 - **Florida Polytechnic University**: [Property marking to deter theft (Operation Identification)](https://floridapoly.edu/studentlife/safety-security/) 🤖, [Women's self-defense class (S.A.F.E.)](https://floridapoly.edu/studentlife/safety-security/) 🤖
@@ -55,11 +61,13 @@
 - **Gettysburg College**: [Computer tech support (G-Tech)](http://www.gettysburg.edu/experience/information-technology/gtech-student-computing) 🤖
 - **Goldey-Beacom College**: [Zoom account for students](https://www.gbc.edu/academics/academic-resources/technology-services/technology-policies/) 🤖
 - **Harvard University**: [Cabot Sewing Station](https://library.harvard.edu/libraries/cabot) 🤖
+- **Hastings College**: [Hastings Family YMCA membership](https://www.hastings.edu/student-life/health-safety-wellness/fitness-center/) 🤖
 - **Heidelberg University**: [Google Workspace](https://www.heidelberg.edu/offices/computer-network-information-technology-cnit) 🤖
 - **Humboldt State University**: [Windows 11 Education](https://hsu-forms.humboldt.edu/software/) 🤖, [Snap 11 Professional](https://hsu-forms.humboldt.edu/software/) 🤖
 - **Illinois Wesleyan University**: [Google Workspace](https://www.iwu.edu/information-technology-services/purchasing-computer.html) 🤖
 - **Jackson State University**: [Google Education Suite](https://www.jsums.edu/informationtechnology/dit-software/) 🤖
 - **Jefferson Community and Technical College**: [Multisim](https://jefferson.kctcs.edu/current-students/academic-resources/student-downloads.aspx) 🤖
+- **Jefferson Community College**: [Evening childcare](https://sunyjefferson.edu/freecc.php) 🤖
 - **Kansas State University**: [Equatio](https://www.k-state.edu/it/resources/access-software/applications/) 🤖, [Mediasite](https://www.k-state.edu/it/resources/access-software/applications/) 🤖
 - **Lafayette College**: [Google Workspace](https://help.lafayette.edu/technology-guide-for-students/) 🤖
 - **Lake Tahoe Community College**: [Basic Needs Center](https://www.ltcc.edu/i_am/freetuition.php) 🤖
@@ -98,6 +106,7 @@
 - **Saint Vincent College**: [Computer repair and tech support](https://www.stvincent.edu/student-life/student-services/campus-technology.html) 🤖
 - **San Juan College**: [Technology coaching](https://mysjc.sanjuancollege.edu/techguide/) 🤖
 - **Sinclair Community College**: [PC Repair Lab free services](https://www.sinclair.edu/student-life/wellness/resources/technology-assistance/) 🤖, [Daily living support (Impact Solutions)](https://www.sinclair.edu/services/support/counseling-services/) 🤖
+- **Smith College**: [Common Goods (free necessities shop)](https://www.smith.edu/students) 🤖
 - **South Piedmont Community College**: [Wingate athletics and library access (Road2Wingate)](https://spcc.edu/student-life-resources/transfer-services/wingate-options/) 🤖
 - **Southern Baptist Theological Seminary**: [Logos Bible Software](https://inside.sbts.edu/campus-technology/) 🤖
 - **Southern Methodist University**: [Apporto](https://www.smu.edu/OIT/Services/StudentSoftwareInstalls) 🤖
@@ -111,6 +120,7 @@
 - **The University of Utah**: [Zoom](https://attheu.utah.edu/announcements/save-on-software-get-it-from-the-u-for-free-or-close-to-it/) 🤖
 - **Tiffin University**: [IT computing support (Walkup Help Desk)](https://www.tiffin.edu/student-support/information-technology-services/walkup-help-desk/) 🤖
 - **Transylvania University**: [Google Workspace: Drive, Docs, Calendar, Sites](https://www.transy.edu/campus/technology-services/) 🤖
+- **Union County College**: [YMCA membership](https://www.ucc.edu/campus-life/college-life/campus-recreation-fitness/) 🤖
 - **United States Military Academy**: [Official transcripts at no cost](https://www.westpoint.edu/about/academy-leadership/office-of-the-dean/registrar) 🤖
 - **University of Alaska Southeast**: [Assistive text-to-speech software](https://uas.alaska.edu/dss/resources/assistive_technology.html) 🤖
 - **University of California, Irvine**: [AWS Credits Portal for cloud computing](https://www.oit.uci.edu/tag/aws/) 🤖
@@ -118,7 +128,8 @@
 - **University of Central Arkansas**: [ReadSpeaker text-to-speech software](https://uca.edu/oars/understanding-accessibility/assistive-technology/) 🤖
 - **University of Central Florida**: [Kurzweil 3000 literacy software](https://sas.sswb.ucf.edu/free-technology-resources/) 🤖
 - **University of Colorado Denver**: [Interpersonal violence support (Phoenix Center)](https://www.cudenver.edu/counseling-center/resources) 🤖
-- **University of Florida**: [UFApps software collection](https://it.ufl.edu/services/for-students/) 🤖
+- **University of Denver**: [Ritchie Center athletics facilities](https://www.du.edu/campus-life/overview) 🤖
+- **University of Florida**: [UFApps software collection](https://it.ufl.edu/services/for-students/) 🤖, [Overleaf](https://it.ufl.edu/helpdesk/graduate-resources/ms-word--latex-templates/) 🤖
 - **University of Louisville**: [Google Workspace](https://louisville.edu/its/its-students) 🤖, [One-on-one tech help (iTech Connect)](https://louisville.edu/its/support/helpdesk) 🤖
 - **University of Lynchburg**: [G Suite for Education](https://www.lynchburg.edu/about/information-technology-and-resources/student-services/) 🤖
 - **University of Massachusetts Boston**: [Windows 11 Education Edition](http://www.umb.edu/it/software-systems/student-it-discounts/) 🤖
@@ -134,7 +145,9 @@
 - **University of Southern Maine**: [IGrad financial literacy](https://usm.maine.edu/student-financial-services/) 🤖
 - **University of Texas at El Paso**: [Computer Clinic tech support](https://www.utep.edu/technologysupport/learningremotely.html) 🤖, [OriginPro](https://www.utep.edu/technologysupport/learningremotely.html) 🤖, [Windows Enterprise](https://www.utep.edu/technologysupport/learningremotely.html) 🤖, [QuestionPro](https://www.utep.edu/technologysupport/servicecatalog/software_pages/soft_questionpro.html) 🤖
 - **University of the District of Columbia**: [Kurzweil 3000 reading software](https://www.udc.edu/students/arc/resources/assistive-technology) 🤖
+- **University of Wisconsin-Madison**: [CHTC high-throughput computing](https://chtc.cs.wisc.edu) 🤖
 - **University of Wisconsin-Milwaukee**: [think-cell](https://uwm.edu/information-technology/software/student/) 🤖
+- **University of Wisconsin-Platteville**: [Kurzweil 3000](https://www.uwplatt.edu/department/disability-access-center/assistive-technology) 🤖
 - **University of Wisconsin-Superior**: [GIS software](https://uwsuper.edu/student-life/campus-resources/technology-services/tools-and-services/) 🤖
 - **Utah Valley University**: [Avid Media Composer](https://www.uvu.edu/euts/software/index.html) 🤖, [Cinema 4D](https://www.uvu.edu/euts/software/index.html) 🤖, [VEGAS Pro](https://www.uvu.edu/euts/software/index.html) 🤖, [Civil 3D](https://www.uvu.edu/euts/software/index.html) 🤖, [Navisworks Manage](https://www.uvu.edu/euts/software/index.html) 🤖, [Tekla Structures](https://www.uvu.edu/euts/software/index.html) 🤖, [Bluebeam Revu](https://www.uvu.edu/euts/software/index.html) 🤖, [Carlson Civil Suite](https://www.uvu.edu/euts/software/index.html) 🤖, [ERDAS](https://www.uvu.edu/euts/software/index.html) 🤖
 - **Virginia Commonwealth University**: [App2Go virtual software](https://student-tech.vcu.edu/software/) 🤖
@@ -149,11 +162,12 @@
 - **Yavapai College**: [Zoom](https://www.yc.edu/v6/information-technology-services/) 🤖
 - **York University**: [York Community Center](https://www.york.edu/student-life/) 🤖
 
-## Australia · 11 schools
+## Australia · 12 schools
 
 - **Avondale University**: [ClickView](https://www.avondale.edu.au/tech-services/tech-and-perks-for-students/) 🤖
 - **Bendigo TAFE**: [Safer Community](https://www.bendigotafe.edu.au/study-with-us/student-support/safer-community) 🤖
 - **Christian Heritage College, Brisbane, Australia**: [Student advocacy](https://www.chc.edu.au/community/student-services) 🤖
+- **Curtin University**: [Social workers at Curtin](https://www.curtin.edu.au/students/personal-support/counselling-wellbeing/) 🤖, [Guild Student Assist](https://www.curtin.edu.au/students/personal-support/counselling-wellbeing/) 🤖
 - **Federation University Australia**: [Student Advocacy help](https://www.federation.edu.au/students/wellbeing/student-advocacy/)
 - **Southern Cross University**: [Financial wellbeing advice service](https://www.scu.edu.au/current-students/services-and-support/financial-support/)
 - **Swinburne University of Technology**: [CES EduPack](https://www.swinburne.edu.au/life-at-swinburne/student-support-services/study-learning-support/student-systems-hardware-software/) 🤖
@@ -163,12 +177,14 @@
 - **University of Western Australia**: [SOS Emergency Grant](https://www.uwa.edu.au/students/support/financial-assistance)
 - **UNSW Sydney**: [Gartner](https://www.unsw.edu.au/myit/services/software-applications/software-study) 🤖
 
-## United Kingdom · 29 schools
+## United Kingdom · 31 schools
 
 - **Futureworks**: [Avid Media Composer home licence](https://futureworks.ac.uk/course/film-editing-degree-manchester/)
 - **Imperial College London**: [Software Hub](https://www.imperial.ac.uk/admin-services/ict/new-to-imperial/students/software-for-your-course/) 🤖
+- **Leeds Trinity University**: [Social sport (Trinity Sport)](https://www.leedstrinity.ac.uk/student-life/sports-and-activities/) 🤖
 - **Leicester College**: [Active lifestyles sport sessions](https://leicestercollege.ac.uk/student-information/student-union-and-student-engagement/student-enrichment) 🤖
 - **Liverpool John Moores University**: [MindGenius mind mapping software](https://www.ljmu.ac.uk/students/before-you-arrive/free-it-software-and-services) 🤖
+- **Middlesex University - London**: [MDXSU advice and support](https://www.mdx.ac.uk/student-life/london-campus-life/students-union/) 🤖
 - **Newcastle University**: [ClaroRead Plus](https://services.ncl.ac.uk/itservice/core-services/softwaredeals/student/) 🤖, [ERDAS](https://services.ncl.ac.uk/itservice/core-services/softwaredeals/student/) 🤖, [MindView](https://services.ncl.ac.uk/itservice/core-services/softwaredeals/student/) 🤖
 - **Oxford Brookes University**: [Bedding and kitchen packs for care leavers](https://www.brookes.ac.uk/study/student-life/support/care-experienced-students) 🤖
 - **Royal College of Art**: [Emergency Hardship Fund](https://www.rca.ac.uk/study/the-rca-experience/living-costs/), [Materials Fund](https://www.rca.ac.uk/study/the-rca-experience/living-costs/)
@@ -195,11 +211,12 @@
 - **Weston College**: [Active Weston sports](https://www.weston.ac.uk/student-engagement?utm_source=main-menu&utm_medium=main-menu&utm_campaign=main-menu) 🤖
 - **Wrexham University**: [Funding and money advice](https://wrexham.ac.uk/student-support/student-and-campus-life/) 🤖
 
-## Argentina · 7 schools
+## Argentina · 8 schools
 
 - **Universidad Católica de La Plata**: [Sports facilities (Campo de Deportes)](https://www.ucalp.edu.ar/la-universidad/depto-de-deportes/) 🤖
 - **Universidad de Flores - Buenos Aires**: [Club UFLO membership](https://www.uflouniversidad.edu.ar/clubuflo/) 🤖
 - **Universidad Nacional de Avellaneda**: [Sport and recreation (Deportes y Recreación)](https://undav.edu.ar/secretarias/bienestar-universitario/deportes-recreacion) 🤖
+- **Universidad Nacional de General Sarmiento**: [Sports workshops (Talleres de Iniciación Deportiva)](https://www.ungs.edu.ar/bienestar/deportes/actividad-fisica-recreacion-y-deportes) 🤖
 - **Universidad Nacional de La Plata**: [Student housing (Albergue Universitario)](https://unlp.edu.ar/estudiantes/) 🤖
 - **Universidad Nacional de Mar del Plata**: [Gender violence support (violencia de género)](https://www.mdp.edu.ar/index.php/gestion/secretaria-de-bienestar/54-protocolo-de-actuacion-en-caso-de-violencia-de-genero-en-la-universidad) 🤖
 - **Universidad Nacional de Río Negro**: [Sport activities at all campuses (Actividad Física)](https://www.unrn.edu.ar/section/19/guia-para-estudiantes.html) 🤖
@@ -208,7 +225,7 @@
 ## Austria · 4 schools
 
 - **IMC University of Applied Sciences Krems**: [Unipark-Questback](https://www.imc.ac.at/datenschutzerklaerung/) 🤖
-- **Medizinische Universität Wien**: [Think-cell](https://www.meduniwien.ac.at/web/studierende/service-center/it-services-fuer-studierende/softwarebestellung/) 🤖, [Eye-Able](https://www.meduniwien.ac.at/web/studierende/service-center/it-services-fuer-studierende/softwarebestellung/) 🤖
+- **Medizinische Universität Wien**: [Think-cell](https://www.meduniwien.ac.at/web/studierende/service-center/it-services-fuer-studierende/softwarebestellung/) 🤖, [Eye-Able](https://www.meduniwien.ac.at/web/studierende/service-center/it-services-fuer-studierende/softwarebestellung/) 🤖, [SoftMaker Office](https://www.meduniwien.ac.at/web/en/studierende/service-center/it-services-fuer-studierende/softwarebestellung/) 🤖, [Affinity](https://www.meduniwien.ac.at/web/en/studierende/service-center/it-services-fuer-studierende/softwarebestellung/) 🤖
 - **University of Art and Design Linz**: [Solid Edge](https://www.kunstuni-linz.at/en/universitaet/organisation/zentrale-verwaltung/zentraler-informatikdienst/software-ueberblick) 🤖, [MindManager](https://www.kunstuni-linz.at/en/universitaet/organisation/zentrale-verwaltung/zentraler-informatikdienst/software-ueberblick) 🤖
 - **University of Graz**: [MultiTermDesktop](https://it.uni-graz.at/en/it-services/working/software-for-students/) 🤖
 
@@ -236,12 +253,13 @@
 
 - **Virtual University of Burkina Faso**: [Student SIM card (Carte SIM étudiante)](https://uv.bf/faq/) 🤖
 
-## Canada · 16 schools
+## Canada · 17 schools
 
 - **Canadian Mennonite University**: [First-year dorm housing](https://www.cmu.ca/student-life/residence-life/free-dorm) 🤖
 - **Collège de Valleyfield**: [Antidote Web](https://www.cegepvalleyfield.ca/soutien-technologique-et-informatique/) 🤖
 - **Conestoga College**: [Bluebeam Revu](https://it.conestogac.on.ca/downloads) 🤖, [QuickBooks Online](https://it.conestogac.on.ca/downloads) 🤖
 - **Cégep de Saint-Félicien**: [Thrift store (Friperie Fil Vert)](https://cegepstfe.ca/association-etudiante/) 🤖
+- **Fanshawe College**: [Kurzweil 3000](https://www.fanshawec.ca/students/support/accessibility/inclusive-technology-resources) 🤖
 - **Laurentian University of Sudbury**: [Google Workspace](https://laurentian.ca/academics/online-distance-education/recommended-technology) 🤖
 - **McGill University**: [Software for registered students](https://www.mcgill.ca/it/students) 🤖
 - **Ontario Tech University**: [Software installation support](https://softwaresupport.ontariotechu.ca/support/) 🤖
@@ -447,14 +465,15 @@
 
 - **Bogdan Petriceicu Hasdeu State University**: [Sports clubs (Cluburi sportive)](https://www.usch.md/cluburi-sportive/) 🤖
 
-## Netherlands · 2 schools
+## Netherlands · 3 schools
 
 - **Delft University of Technology**: [MathType](https://www.tudelft.nl/en/student/my-study-me/study-tools/software) 🤖, [Spartan](https://www.tudelft.nl/en/student/my-study-me/study-tools/software) 🤖, [MeVisLab](https://www.tudelft.nl/en/student/my-study-me/study-tools/software) 🤖
 - **Radboud University**: [Student counsellor](https://www.ru.nl/en/students/wellbeing/student-support/counsellors) 🤖, [Student advisor](https://www.ru.nl/en/students/wellbeing/student-support/counsellors/student-advisor) 🤖, [Confidential advisor](https://www.ru.nl/en/students/wellbeing/student-support/counsellors/confidential-advisor) 🤖
+- **University of Twente**: [BMS Lab research facilities](https://www.utwente.nl/en/bmslab/facilities-equipment-and-software/) 🤖
 
 ## New Zealand · 2 schools
 
-- **Open Polytechnic**: [Helperbird assistive technology browser tool](https://www.openpolytechnic.ac.nz/current-students/open-polytechnic-online/assistive-technology-tools/) 🤖
+- **Open Polytechnic**: [Helperbird assistive technology browser tool](https://www.openpolytechnic.ac.nz/current-students/open-polytechnic-online/assistive-technology-tools/) 🤖, [Financial wellbeing](https://www.openpolytechnic.ac.nz/current-students/wellbeing/free-health-and-wellbeing-services/) 🤖
 - **University of Auckland**: [Google Workspace](https://www.auckland.ac.nz/en/students/digital-tools-support/software-storage/software-applications-students.html) 🤖
 
 ## Norway · 3 schools
@@ -486,7 +505,7 @@
 - **Technical University of Iasi**: [Windows](https://dicd.tuiasi.ro/ro/) 🤖
 - **University of Oradea**: [Individual study cabinets](https://www.uoradea.ro/en/library/services-and-fees/) 🤖
 
-## Russia · 11 schools
+## Russia · 12 schools
 
 - **Adyghe State University**: [Social help (бесплатная социальная помощь)](https://adygnet.ru/students/edinoe-okno-po-podderzhke-molodykh-semey.php) 🤖
 - **Blagoveshchensk State Pedagogical University**: [Social and educational support](https://www.bgpu.ru/pages/sotsialnoe-soprovozhdenie/) 🤖
@@ -494,6 +513,7 @@
 - **Irkutsk National Research Technical University**: [Software for home use (Программное обеспечение студентам)](https://www.istu.edu/deyatelnost/it/ui/pps/studentam) 🤖
 - **Irkutsk State Agrarian University named after A.A. Ezhevsky**: [Dorm housing for student families](https://irsau.ru/structure/student/support_student_families.php) 🤖
 - **Moscow Humanitarian Economic University**: [Campus sports sections (Спортивные секции)](https://mgei.ru/studencheskaya-zhizn/) 🤖
+- **Pirogov Russian National Research Medical University**: [Childcare (группе кратковременного пребывания детей)](https://rsmu.ru/students/mery-podderzhki-studencheskikh-semei) 🤖
 - **Saint Petersburg State Forest Technical University**: [Sambo and boxing training](https://spbftu.ru/student-life/social-security/studgorodok) 🤖
 - **State Institute of Humanities and Technologies**: [Swimming pool (бассейна)](https://www.ggtu.ru/students/tsentr-podderzhki-studencheskikh-semey/) 🤖
 - **Togliatti State University**: [Pool and bowling passes (абонементы в бассейн и боулинг)](https://www.tltsu.ru/life-outside-of-school/profkom) 🤖

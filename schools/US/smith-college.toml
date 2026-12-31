@@ -19,3 +19,24 @@ who = "Smith students, with a Smith account"
 source = "https://www.science.smith.edu/cats/autodesk-3/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Common Goods (free necessities shop)"
+category = "other"
+summary = "Free student-run shop providing everyday necessities such as winter jackets, toiletries, and laundry supplies."
+who = "Smith College students"
+how = "Visit the student-run hub in the Campus Center or order online."
+source = "https://www.smith.edu/students"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Equipment loans"
+category = "hardware"
+summary = "No-cost equipment loans from Smith College Libraries (digital media equipment can be reserved in advance)."
+who = "Current Smith College students, faculty, staff, and eligible Five College/HS students"
+how = "Reserve in person at the service point or via the Borrow Equipment form."
+limits = "Fees apply for loss, damage, or late returns. Five College/HS loans need faculty approval."
+source = "https://libraries.smith.edu/services/borrow-renew-return/equipment-loans"
+checked = 2026-12-31
+found_by = "script"

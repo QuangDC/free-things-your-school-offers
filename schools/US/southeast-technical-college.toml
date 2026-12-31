@@ -30,3 +30,14 @@ how = "Walk in at the Academic Resource Center (TC 103) or get tutoring over Mic
 source = "https://my.southeasttech.edu/ICS/Student/Student_Support__Services/Student_Success_Center/Academic_Resource_Center/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "BetterMynd"
+category = "health"
+summary = "Free, confidential 50-minute video counseling sessions with licensed therapists plus 24/7 crisis support."
+who = "Southeast Technical College students"
+how = "Access via Counseling page; crisis line 844-287-6963 (844-BTR-MYND)"
+limits = "50-minute video sessions."
+source = "https://www.southeasttech.edu/student-life/counseling/index.php"
+checked = 2026-12-31
+found_by = "script"

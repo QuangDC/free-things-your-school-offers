@@ -11,3 +11,13 @@ how = "Call 310-506-4210 or email the Counseling Center to schedule an appointme
 source = "https://community.pepperdine.edu/counselingcenter/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Microsoft Office 365 suite for students."
+who = "Pepperdine University students"
+how = "Access through Pepperdine Tech Central."
+source = "https://community.pepperdine.edu/it/students/"
+checked = 2026-12-31
+found_by = "script"

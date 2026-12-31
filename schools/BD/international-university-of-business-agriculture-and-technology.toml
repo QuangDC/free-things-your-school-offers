@@ -12,3 +12,13 @@ limits = "Weekly 1 session; no medication involved"
 source = "https://iubat.edu/student-counseling/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Campus shuttle bus"
+category = "transport"
+summary = "Free bus service for students covering major Dhaka points including Mirpur, Motijheel, New Market, Badda, Gazipur, Savar, and Uttara."
+who = "IUBAT students"
+how = "Use the university bus routes listed on the student page"
+source = "https://iubat.edu/student/"
+checked = 2026-12-31
+found_by = "script"

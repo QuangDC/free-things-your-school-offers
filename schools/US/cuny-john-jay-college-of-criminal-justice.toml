@@ -32,3 +32,25 @@ limits = "Math and science tutoring only for courses the center covers."
 source = "https://www.jjay.cuny.edu/student-life/student-resources"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free psychological and counselling support, walk-in consultations, intake evaluations, and group therapy."
+who = "Currently enrolled John Jay College students"
+how = "Call 212-237-8111 or walk in to L.68.00NB. No online or email appointments."
+limits = "No regular individual weekly counselling; psychiatric services are currently unavailable (referrals provided instead)."
+source = "https://www.jjay.cuny.edu/student-life/wellness-center/counseling-services-center/our-services"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Alcohol and Other Drug Prevention Program"
+category = "health"
+summary = "Free counselling, screenings, and referral services for alcohol and substance misuse."
+who = "John Jay College students"
+how = "Call 212-237-8180, visit Wellness Center L68.00NB / L.68.09, or email dfeierman@jjay.cuny.edu."
+limits = "Available on an appointment basis."
+source = "https://www.jjay.cuny.edu/student-life/wellness-center/counseling-services-center/our-services/alcohol-drug-prevention-program"
+checked = 2026-12-31
+found_by = "script"

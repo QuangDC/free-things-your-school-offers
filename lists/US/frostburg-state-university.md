@@ -1,13 +1,27 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Frostburg State University
 
-**4 offers** · [School website](https://www.frostburg.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/frostburg-state-university.toml)
+**6 offers** · [School website](https://www.frostburg.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/frostburg-state-university.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
+
+## Software and subscriptions · 1
+
+[Microsoft 365](https://www.frostburg.edu/information-technology/Services/cloud-services.php)
+
+Details for each one are under its field below.
+
+## Papers, notes and storage · 1
+
+- **[Microsoft 365](https://www.frostburg.edu/information-technology/Services/cloud-services.php)**: Free Microsoft 365 suite (Word, Excel, PowerPoint, OneNote, Access, Teams) on up to 5 computers, 5 tablets, and 5 phones, plus 1 TB OneDrive. Up to 5 computers, 5 tablets, and 5 mobile devices. Ends after graduation/leaving FSU. Sign in through your FSU email account following the Microsoft 365 guide. *For: All Frostburg State University students and employees.* Checked 2026-12-31 ✅ 🤖
 
 ## Help with classes · 1
 
 - **[Tutoring](https://www.frostburg.edu/students/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+
+## Printing · 1
+
+- **[Printing](https://www.frostburg.edu/library/services/student-services.php)**: Free black-and-white laser printing in all university computer labs and library floors 2 and 3. Black-and-white only. Color printing is $0.25/page in the library. Print from university lab or library computers (library printers do not connect to personal devices). *For: Frostburg State University students.* Checked 2026-12-31 ✅ 🤖
 
 ## Getting around · 1
 

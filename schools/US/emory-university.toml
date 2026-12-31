@@ -22,3 +22,25 @@ how = "Download for free at Software Express"
 source = "https://ats.emory.edu/sdl/software/index.html"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Microsoft Copilot Chat"
+category = "ai"
+summary = "Free AI chat and image generation service with commercial data protection when signed in with Emory credentials."
+who = "All Emory University and Emory Healthcare members"
+how = "Sign in to Microsoft Copilot Chat with your Emory credentials."
+limits = "Copilot Chat (basic) only, not Copilot Premium for M365. Do not enter PHI or IHI data."
+source = "https://it.emory.edu/catalog/ai_services/commercial_data_protection_for_microsoft.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "International travel loaner laptops"
+category = "hardware"
+summary = "Free loaner laptops (with carrying case and charger) for university-sponsored international travel, prioritizing high-risk destinations."
+who = "Emory faculty, staff, and students on university-sponsored international travel"
+how = "Request a loaner laptop through Emory IT."
+limits = "No travel to embargoed countries (Cuba, Iran, North Korea, Syria). Borrower/department pays for loss or damage."
+source = "https://it.emory.edu/catalog/computer-and-software/international-travel-loaner-devices-program.html"
+checked = 2026-12-31
+found_by = "script"

@@ -10,3 +10,34 @@ who = "Students."
 source = "https://www.atc.edu/student-life/student-services"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "TimelyCare"
+category = "health"
+summary = "24/7 free virtual care including MedicalNow, TalkNow, scheduled medical visits, health coaching, and self-care content."
+who = "Currently enrolled Aiken Technical College students"
+how = "Find signup instructions on the MyATC Portal."
+source = "https://www.atc.edu/student-life/support-accessibility/counseling-services"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Food pantry"
+category = "food"
+summary = "Free canned goods, grab-and-go snacks, ready-to-eat meals, and essential hygiene products at Knights Corner Food Pantry."
+who = "Current Aiken Technical College students, faculty, and staff"
+how = "Visit during scheduled shopping hours (check MyATC Portal); pre-packed bags also available."
+source = "https://www.atc.edu/student-life/support-accessibility/assistance-resources"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Campus gym"
+category = "other"
+summary = "Free access to the Wellness Center equipped with cardio and strength-training machines."
+who = "Aiken Technical College students only (not open to the public)"
+how = "Visit the back of the Student Activities Center gym."
+limits = "Not open to the public."
+source = "https://www.atc.edu/student-life/support-accessibility/wellness-center"
+checked = 2026-12-31
+found_by = "script"

@@ -11,3 +11,13 @@ limits = "100 free pages per semester; after that 10 fils per page"
 source = "https://ud.ac.ae/library/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free, strictly confidential student counselling services."
+who = "Current University of Dubai students"
+how = "Visit Room BC111, Dubai Business School (Mon-Thu, 9:00-2:00 and 12:00-5:00)."
+source = "https://ud.ac.ae/student-life/office-of-student-counseling/"
+checked = 2026-12-31
+found_by = "script"

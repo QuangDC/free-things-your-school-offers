@@ -41,3 +41,13 @@ limits = "Premium features need a GGC login; single sign-on is required."
 source = "https://itservices.ggc.edu/adobe-express/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Uwill"
+category = "health"
+summary = "Free immediate online teletherapy, 24/7 crisis connection, and wellness programming via Uwill."
+who = "Georgia Gwinnett College students"
+how = "Register and book sessions on Uwill using your school email."
+source = "https://www.ggc.edu/student-life/student-services/counseling-and-psychological-services/bewellggc-and-mental-health-resources"
+checked = 2026-12-31
+found_by = "script"

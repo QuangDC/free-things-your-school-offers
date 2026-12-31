@@ -11,3 +11,13 @@ limits = "Single taxpayers under $27,000; singles or married couples with childr
 source = "https://www.aquinas.edu/academics/accounting/volunteer-income-tax-assistance-program.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free copy of Microsoft Office for Aquinas College students."
+who = "Aquinas College students"
+how = "Install via the link on the Aquinas ITS computer recommendations or new student essentials page."
+source = "https://www.aquinas.edu/offices/information-technology-services/computer-recommendations.html"
+checked = 2026-12-31
+found_by = "script"

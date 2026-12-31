@@ -33,3 +33,14 @@ limits = "By appointment only, Monday to Thursday; sessions about 50 minutes"
 source = "https://www.hfmt-koeln.de/informationen-fuer/studierende/service-beratung/psychische-und-physische-gesundheit/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Cargo bike loan (Lastenrad)"
+category = "transport"
+summary = "Free AStA cargo bike (AnAStAsia) loan for transporting up to 100 kg or up to 4 children during the semester."
+who = "HfMT Köln students, lecturers, and staff"
+how = "Email mobilitaet@asta-hfmt-koeln.de with university email to schedule pickup/return"
+limits = "Available during the semester by appointment; up to 100 kg load."
+source = "https://www.hfmt-koeln.de/hochschule/leitung-gremien/verfasste-studierendenschaft/"
+checked = 2026-12-31
+found_by = "script"

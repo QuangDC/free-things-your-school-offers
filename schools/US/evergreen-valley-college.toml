@@ -12,3 +12,14 @@ limits = "Limited supply, first come, first served; a waitlist may apply."
 source = "https://www.evc.edu/services/it-resources/laptop-loan.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Free campus tutoring including STEM Tutoring Center, Writing Center, and non-math/science student tutors."
+who = "Evergreen Valley College students"
+how = "Visit the Campus Tutoring Center in LE-237 (Library Building)."
+limits = "LE-237 Mon-Fri 9:00 a.m.-5:00 p.m. (Fall 2026 schedule); summer hours Mon-Thu 8 a.m.-5:30 p.m."
+source = "https://www.evc.edu/services/tutoring/free-tutoring-options.html"
+checked = 2026-12-31
+found_by = "script"

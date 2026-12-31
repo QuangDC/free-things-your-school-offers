@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Canada
 
-**302 offers · 116 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**306 offers · 116 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
@@ -14,7 +14,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[Blue Quills University](CA/blue-quills-university.md)** · 1 offer
 - **[Booth University College](CA/booth-university-college.md)** · 1 offer, 1 software and subscriptions
 - **[Bow Valley College](CA/bow-valley-college.md)** · 1 offer
-- **[British Columbia Institute of Technology](CA/british-columbia-institute-of-technology.md)** · 4 offers, 2 software and subscriptions
+- **[British Columbia Institute of Technology](CA/british-columbia-institute-of-technology.md)** · 5 offers, 2 software and subscriptions
 - **[Cambrian College](CA/cambrian-college.md)** · 1 offer, 1 software and subscriptions
 - **[Camosun College](CA/camosun-college.md)** · 4 offers, 1 software and subscriptions
 - **[Canadian Mennonite University](CA/canadian-mennonite-university.md)** · 3 offers
@@ -40,7 +40,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[Cégep Édouard-Montpetit](CA/cegep-edouard-montpetit.md)** · 1 offer
 - **[Dalhousie University](CA/dalhousie-university.md)** · 1 offer
 - **[Emmanuel Bible College](CA/emmanuel-bible-college.md)** · 1 offer
-- **[Fanshawe College](CA/fanshawe-college.md)** · 1 offer
+- **[Fanshawe College](CA/fanshawe-college.md)** · 3 offers, 2 software and subscriptions
 - **[First Nations University of Canada](CA/first-nations-university-of-canada.md)** · 1 offer
 - **[Georgian College](CA/georgian-college.md)** · 4 offers, 2 software and subscriptions
 - **[Holland College](CA/holland-college.md)** · 2 offers, 1 software and subscriptions
@@ -53,7 +53,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[Lambton College](CA/lambton-college.md)** · 3 offers
 - **[Langara College](CA/langara-college.md)** · 2 offers
 - **[Laurentian University of Sudbury](CA/laurentian-university-of-sudbury.md)** · 6 offers, 2 software and subscriptions
-- **[Lethbridge College](CA/lethbridge-college.md)** · 2 offers, 1 software and subscriptions
+- **[Lethbridge College](CA/lethbridge-college.md)** · 3 offers, 1 software and subscriptions
 - **[MacEwan University](CA/macewan-university.md)** · 6 offers, 3 software and subscriptions
 - **[McGill University](CA/mcgill-university.md)** · 7 offers, 2 software and subscriptions
 - **[McMaster University](CA/mcmaster-university.md)** · 1 offer, 1 software and subscriptions

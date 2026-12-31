@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # College of the Redwoods
 
-**2 offers** · [School website](https://www.redwoods.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/college-of-the-redwoods.toml)
+**3 offers** · [School website](https://www.redwoods.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/college-of-the-redwoods.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -18,3 +18,7 @@ Details for each one are under its field below.
 ## Laptops and equipment to borrow · 1
 
 - **[Adaptive equipment loans (disability services)](https://www.redwoods.edu/services/sass/alternate-media-assistive-technology.php)**: Loans of adaptive equipment and assistive software, such as digital voice recorders and smart pens. Disability accommodation only; limited supply; you pay replacement if lost or damaged. Meet a SASS counselor to add it to your plan, then sign an Equipment Loan Contract. *For: Enrolled students approved by SASS disability services.* Checked 2026-12-30 ❔ 🤖
+
+## Books and library · 1
+
+- **[Zero Cost Textbooks](https://www.redwoods.edu/academics/library/index.php)**: No-cost electronic textbooks (and print copies in many cases) available to College of the Redwoods students. Access electronically via the library website or check the library for print copies. *For: College of the Redwoods students.* Checked 2026-12-31 ✅ 🤖

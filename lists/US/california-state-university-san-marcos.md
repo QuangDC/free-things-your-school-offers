@@ -1,15 +1,19 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # California State University, San Marcos
 
-**6 offers** · [School website](https://www.csusm.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/california-state-university-san-marcos.toml)
+**7 offers** · [School website](https://www.csusm.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/california-state-university-san-marcos.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 2
+## Software and subscriptions · 3
 
-[ChatGPT Edu](https://www.csusm.edu/iits/iitsforyou/generativeai/chatgpt/index.html), [Coursera](https://www.csusm.edu/coba/employers/students/coursera_access.html)
+[ChatGPT Edu](https://www.csusm.edu/iits/iitsforyou/generativeai/chatgpt/index.html), [ChemDraw](https://www.csusm.edu/iits/iitsforyou/software/index.html), [Coursera](https://www.csusm.edu/coba/employers/students/coursera_access.html)
 
 Details for each one are under its field below.
+
+## Science, maths and data · 1
+
+- **[ChemDraw](https://www.csusm.edu/iits/iitsforyou/software/index.html)**: Free ChemDraw chemistry and biology drawing software (v22) for the CSUSM community. Requires registration. Download via the IITS software list (requires registration). *For: CSUSM students, faculty, and staff.* Checked 2026-12-31 ❔ 🤖
 
 ## Business, economics and marketing · 1
 

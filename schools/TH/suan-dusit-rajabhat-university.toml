@@ -11,3 +11,23 @@ how = "Download via https://aka.ms/devtoolsforteaching"
 source = "https://arit.dusit.ac.th/azuredev.html"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free download of Microsoft product suite for Suan Dusit University students."
+who = "Suan Dusit University students"
+how = "Access through the student portal IT services links"
+source = "https://www.dusit.ac.th/home/student"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "OneDrive"
+category = "storage"
+summary = "Free personal cloud file storage on Microsoft OneDrive through the university Microsoft 365 account."
+who = "Suan Dusit University students"
+how = "Sign in to Microsoft 365 with your university email"
+source = "https://arit.dusit.ac.th/it.html"
+checked = 2026-12-31
+found_by = "script"

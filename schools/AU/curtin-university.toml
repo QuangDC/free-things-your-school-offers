@@ -87,3 +87,34 @@ who = "Curtin students (article lists it among free student software)"
 source = "https://www.curtin.edu.au/news/oasis-news/five-free-softwares-you-can-access-as-a-curtin-student/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free, confidential psychological and counselling appointments for Perth, Kalgoorlie, regional, OUA, and online students."
+who = "Enrolled Curtin University students (incl. OUA and online)"
+how = "Call (08) 9266 7850 or email counselling@curtin.edu.au"
+limits = "Up to 10 appointments per year (short-term therapy)."
+source = "https://www.curtin.edu.au/students/personal-support/counselling-wellbeing/counselling/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Social workers at Curtin"
+category = "other"
+summary = "Free, confidential crisis support including emergency housing, financial support, emotional support, and referrals."
+who = "Curtin University students in or facing a crisis"
+how = "Contact social workers via the Counselling & Wellbeing page"
+source = "https://www.curtin.edu.au/students/personal-support/counselling-wellbeing/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Guild Student Assist"
+category = "other"
+summary = "Free, independent, confidential advice and advocacy on personal, legal, financial, or academic issues (appeals, misconduct, etc.)."
+who = "Curtin University students"
+how = "Contact Guild Student Assist via the Counselling & Wellbeing page"
+source = "https://www.curtin.edu.au/students/personal-support/counselling-wellbeing/"
+checked = 2026-12-31
+found_by = "script"

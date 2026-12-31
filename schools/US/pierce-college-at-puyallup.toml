@@ -64,3 +64,14 @@ how = "Log in to the Microsoft 365 portal with your Pierce network login, then I
 source = "https://www.pierce.ctc.edu/student-life-support/learning-resources/stat/office.html"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free short-term campus counselling provided by licensed mental health therapists."
+who = "All current Pierce College students"
+how = "Contact Campus Counseling Services."
+limits = "Short-term counselling."
+source = "https://www.pierce.ctc.edu/student-life-support/counseling/index.html"
+checked = 2026-12-31
+found_by = "script"

@@ -23,3 +23,25 @@ limits = "In the library only; three hours with one three-hour renewal."
 source = "https://www.columbusstate.edu/uits/kb/library-laptops.php"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Concert recording and streaming"
+category = "other"
+summary = "No-charge recording, live streaming, and basic post-production for official Schwob School of Music events."
+who = "Students performing in official Schwob School of Music events"
+how = "Email recordingstudio@columbusstate.edu to confirm recording and streaming"
+limits = "Delivered as WAV files via Google Drive; kept for one semester; official events only."
+source = "https://www.columbusstate.edu/music/technology/policies.php"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Computer repairs"
+category = "hardware"
+summary = "Students receive free computer repair service at the campus repair shop each semester."
+who = "Columbus State University students"
+how = "Visit the UITS tech support repair shop"
+limits = "Three free repairs per semester; computer parts are not included."
+source = "https://www.columbusstate.edu/uits/tech-support/"
+checked = 2026-12-31
+found_by = "script"

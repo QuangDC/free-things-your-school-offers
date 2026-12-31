@@ -29,3 +29,23 @@ who = "Students."
 source = "https://www.bridgew.edu/student-life/athletics-recreation"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "WellTrack"
+category = "health"
+summary = "Free self-guided, interactive mental wellbeing app and web tool for managing stress, anxiety, and depression."
+who = "All Bridgewater State University students"
+how = "Download the WellTrack app or visit bridgew.welltrack.com and register with your @student.bridgew.edu email."
+source = "https://www.bridgew.edu/student-life/technology/mobile-apps"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Office Pro Plus desktop downloads, Office Online, and OneDrive cloud storage."
+who = "Bridgewater State University students and employees"
+how = "Install from the Office 365 portal via BSU Office 365 instructions."
+source = "https://www.bridgew.edu/student-life/technology/office365"
+checked = 2026-12-31
+found_by = "script"

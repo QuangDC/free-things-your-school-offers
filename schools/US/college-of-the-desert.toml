@@ -21,3 +21,13 @@ limits = "Install on up to 5 devices."
 source = "https://www.collegeofthedesert.edu/students/dsps/high-tech-center.php"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Free tutoring from CRLA-trained peer tutors including course review, exam prep, and writing help via TASC."
+who = "All currently enrolled College of the Desert students"
+how = "Visit the Tutoring and Academic Skills Center (TASC)"
+source = "https://www.collegeofthedesert.edu/students/free-early-college/dual-enrollment/program-resources.php"
+checked = 2026-12-31
+found_by = "script"

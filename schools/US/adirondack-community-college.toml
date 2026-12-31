@@ -39,3 +39,13 @@ who = "Students"
 source = "https://www.sunyacc.edu/campus-life/ways-get-involved"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "BOOST mental health app"
+category = "health"
+summary = "Free self-guided CBT-based mental health and wellness app with personalized recommendations and activities."
+who = "SUNY Adirondack students"
+how = "Download the app and create a free account with your SUNY Adirondack login"
+source = "https://www.sunyacc.edu/student-success/counseling-center/resources-students"
+checked = 2026-12-31
+found_by = "script"

@@ -11,3 +11,14 @@ how = "Email CAPS@csn.edu or call your campus office (West Charleston 702-651-55
 source = "https://www.csn.edu/node/281"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free online and desktop Microsoft Office applications on up to 5 PCs, Macs, tablets, or smartphones, plus 1 TB OneDrive."
+who = "College of Southern Nevada students and employees"
+how = "Sign in with your CSN email account."
+limits = "Up to 5 devices; 1 TB OneDrive storage (max 15 GB per uploaded file). Available while enrolled."
+source = "https://www.csn.edu/tech-for-going-remote-faqs"
+checked = 2026-12-31
+found_by = "script"

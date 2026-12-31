@@ -69,3 +69,24 @@ who = "Widener students"
 source = "https://widener.teamdynamix.com/TDClient/59/Portal/KB/Category/4199/Software-Licenses"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Sports equipment loans (Pride Recreation Center)"
+category = "other"
+summary = "Free checkout of sports and game equipment and open recreation hours in the field house at the Pride Recreation Center."
+who = "Widener University students"
+how = "Visit the Pride Recreation Center."
+source = "https://www.widener.edu/campus-life/get-involved/athletics-club-sports"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Athletic event tickets"
+category = "culture"
+summary = "Free admission to Widener University varsity athletic events and home club sport games."
+who = "Widener University students with student ID"
+how = "Show your student ID at the venue (first-come, first-served)."
+limits = "Student ID required. Football event parking is $5 cash."
+source = "https://www.widener.edu/campus-life/get-involved/athletics-club-sports"
+checked = 2026-12-31
+found_by = "script"

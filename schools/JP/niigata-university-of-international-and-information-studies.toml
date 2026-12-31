@@ -12,3 +12,14 @@ limits = "Personal account registration is required from 7 Sep 2026"
 source = "https://cc.nuis.ac.jp/library/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Laptop for freshmen (ノートパソコン無償配布)"
+category = "hardware"
+summary = "University provides incoming first-year students with a free laptop for classes, assignments, and job hunting."
+who = "Incoming first-year NUIS students"
+how = "Distributed by the university to new students"
+limits = "Provided to incoming freshmen."
+source = "https://www.nuis.ac.jp/student-support/"
+checked = 2026-12-31
+found_by = "script"

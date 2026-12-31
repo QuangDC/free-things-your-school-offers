@@ -12,3 +12,25 @@ limits = "Appointments are during the academic year."
 source = "https://www.uvi.edu/student-life/student-affairs/counseling-career-svc/counseling/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Mental Health First Aid training"
+category = "health"
+summary = "Free SAMHSA grant-funded Adult Mental Health First Aid training leading to a 3-year certification (normally $170)."
+who = "UVI students, faculty, staff, and USVI community members aged 18+"
+how = "Contact Dahlia Stridiron-Felix via the MHAT Program page"
+limits = "Must be 18 or older; 7.5 hours in-person or blended (2h pre-work + 6.5h live)."
+source = "https://www.uvi.edu/student-life/student-affairs/counseling-career-svc/counseling/mental-health-awareness.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "QPR suicide prevention training"
+category = "health"
+summary = "Free 1-hour self-paced Question, Persuade, Refer (QPR) suicide prevention training leading to a 2-year certification."
+who = "Matriculating UVI students, faculty, and staff"
+how = "Contact Dahlia Stridiron-Felix via the MHAT Program page"
+limits = "1-hour self-paced training; matriculating UVI students, faculty, and staff only; 2-year certification."
+source = "https://www.uvi.edu/student-life/student-affairs/counseling-career-svc/counseling/mental-health-awareness.html"
+checked = 2026-12-31
+found_by = "script"

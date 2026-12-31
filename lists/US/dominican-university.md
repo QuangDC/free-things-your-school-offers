@@ -1,13 +1,13 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Dominican University
 
-**4 offers** · [School website](https://www.dom.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/dominican-university.toml)
+**5 offers** · [School website](https://www.dom.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/dominican-university.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 2
+## Software and subscriptions · 3
 
-[LinkedIn Learning training videos](https://www.dom.edu/information-technology/software), [Microsoft 365](https://support.dom.edu/TDClient/2074/Portal/KB/ArticleDet?ID=45438)
+[Kurzweil](https://www.dom.edu/student-support/sse/create-academic-plan), [LinkedIn Learning training videos](https://www.dom.edu/information-technology/software), [Microsoft 365](https://support.dom.edu/TDClient/2074/Portal/KB/ArticleDet?ID=45438)
 
 Details for each one are under its field below.
 
@@ -26,3 +26,7 @@ Details for each one are under its field below.
 ## Food · 1
 
 - **[Food pantry](https://www.dom.edu/student-support/sse/support-your-health)**: Free healthy food from the DU Feeds on-campus pantry. Visit DU Feeds in Mazzuchelli 276. *For: Students experiencing food insecurity.* Checked 2026-12-30 ✅ 🤖
+
+## Everything else · 1
+
+- **[Kurzweil](https://www.dom.edu/student-support/sse/create-academic-plan)**: Free license for Kurzweil text-to-speech, word processing, note-taking, and translation software (120+ languages). Email ADA@dom.edu with your student ID number or visit the ASC front desk. *For: Dominican University students.* Checked 2026-12-31 ✅ 🤖

@@ -3,7 +3,7 @@
 
 **Good for:** Statistics, modelling, maps, chemistry drawings, thesis data.
 
-503 offers · 276 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+510 offers · 281 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -20,7 +20,7 @@
 - [PopSQL Premium](https://education.github.com/pack): Write and share database queries.
 - [Appfigures](https://education.github.com/pack): Statistics about apps in the app stores.
 
-## United States · 163 schools
+## United States · 166 schools
 
 - **American River College**: [Calculator and Chromebook loans](https://arc.losrios.edu/student-resources/library/about-the-library/computers-printing-scanning-and-wifi) 🤖
 - **Anne Arundel Community College**: [SASP textbook and calculator loans](https://www.aacc.edu/resources/student-success/) 🤖
@@ -31,8 +31,10 @@
 - **Butte College**: [Veterans laptop and calculator loans](https://www.butte.edu/student-resources/support-programs/veterans-services/) 🤖
 - **Cabrillo College**: [Calculator loans](https://www.cabrillo.edu/learning-centers/) 🤖
 - **California State University, Long Beach**: [Student Virtual Lab](https://www.csulb.edu/academic-technology-services/academic-technology-resources-for-students), [Qualtrics](https://www.csulb.edu/academic-technology-services/campus-software/qualtrics-surveys) 🤖
+- **California State University, Northridge**: [MATLAB](https://www.csun.edu/it/software-services/software/all-software/matlab) 🤖
 - **California State University, Sacramento**: [Virtual computer lab](https://www.csus.edu/information-resources-technology/campus-tech-resources/student-tech-resources.html), [MATLAB](https://www.csus.edu/information-resources-technology/software-catalog/index.html) 🤖
 - **California State University, San Bernardino**: [Mathematica](https://www.csusb.edu/its/software/student-software) 🤖
+- **California State University, San Marcos**: [ChemDraw](https://www.csusm.edu/iits/iitsforyou/software/index.html) 🤖
 - **Canada College**: [Hotspot and calculator loans](https://www.canadacollege.edu/library/) 🤖
 - **Carnegie Mellon University**: [Technology lending (iPads, calculators and more)](https://www.library.cmu.edu/) 🤖
 - **Carteret Community College**: [Webcam and calculator loans](https://carteret.edu/student-support/) 🤖
@@ -86,6 +88,7 @@
 - **Marshall University**: [MATLAB](https://www.marshall.edu/it/software) 🤖, [Qualtrics](https://www.marshall.edu/it/software) 🤖
 - **Massachusetts Institute of Technology**: [Adobe Creative Cloud, MATLAB, SolidWorks and other software](https://ist.mit.edu/start-students)
 - **McHenry County College**: [Calculator and webcam loans](https://www.mchenry.edu/library/index.html) 🤖
+- **Mendocino College**: [Chromebooks and calculators loan](https://www.mendocino.edu/library) 🤖
 - **Merced College**: [Calculator and battery pack loans](https://www.mccd.edu/student-support/academic-support/tutoring/) 🤖
 - **Methodist University**: [MATLAB](https://www.methodist.edu/offices-services/its/laptops/) 🤖, [Minitab](https://www.methodist.edu/offices-services/its/laptops/) 🤖
 - **Middlebury College**: [Stata](https://www.middlebury.edu/information-technology-services/services/software/software-personally-owned-computers) 🤖, [Mathematica](https://www.middlebury.edu/information-technology-services/services/software/software-personally-owned-computers) 🤖
@@ -201,7 +204,7 @@
 - **UNSW Sydney**: [ChemDraw](https://www.unsw.edu.au/myit/services/software-applications/software-study), [LabVIEW](https://www.unsw.edu.au/myit/services/software-applications/software-study) 🤖, [ArcGIS Pro](https://www.unsw.edu.au/myit/services/software-applications/software-study) 🤖
 - **Victoria University**: [MATLAB and Simulink](https://www.vu.edu.au/about-vu/facilities-services-retail/services-retail/it-services/download-apps-software)
 
-## United Kingdom · 21 schools
+## United Kingdom · 22 schools
 
 - **Edinburgh Napier University**: [NVivo](https://my.napier.ac.uk/it-support/how-do-i/software) 🤖
 - **Goldsmiths, University of London**: [NVivo](https://www.gold.ac.uk/it/apps/) 🤖, [SPSS Statistics](https://www.gold.ac.uk/it/apps/) 🤖, [MATLAB](https://www.gold.ac.uk/it/apps/) 🤖
@@ -222,6 +225,7 @@
 - **University of Hertfordshire**: [NVivo research software](https://ask.herts.ac.uk/software-availability-at-uh) 🤖, [SPSS Statistics](https://ask.herts.ac.uk/software-availability-at-uh) 🤖
 - **University of Hull**: [IBM SPSS Statistics download](https://libguides.hull.ac.uk/dataanalysis/SPSS) 🤖
 - **University of Liverpool**: [SAS statistical software](https://www.liverpool.ac.uk/it/software/software-downloads/), [SPSS Statistics](https://www.liverpool.ac.uk/it/software/software-downloads/) 🤖, [NVivo](https://www.liverpool.ac.uk/it/software/software-downloads/) 🤖
+- **University of Strathclyde**: [MATLAB](https://www.strath.ac.uk/professionalservices/is/software/matlab/) 🤖, [MATLAB Academic Online Training Suite](https://www.strath.ac.uk/professionalservices/is/software/matlab/) 🤖, [SPSS](https://www.strath.ac.uk/professionalservices/is/software/spss310-mac/) 🤖
 - **University of Sussex**: [SPSS statistics software](https://www.sussex.ac.uk/study/student-life/studying/academic-facilities) 🤖, [MATLAB](http://www.sussex.ac.uk/its/services/software/owncomputer/matlab) 🤖
 - **University of the Highlands and Islands**: [MATLAB](https://www.uhi.ac.uk/en/lis/software-downloads/) 🤖, [NVivo](https://www.uhi.ac.uk/en/lis/software-downloads/) 🤖, [SPSS](https://www.uhi.ac.uk/en/lis/software-downloads/) 🤖
 
@@ -314,8 +318,9 @@
 
 - **University of Salerno**: [MATLAB](https://web.unisa.it/servizi-on-line/matlab-x-unisa) 🤖
 
-## Japan · 5 schools
+## Japan · 6 schools
 
+- **Kitami Institute of Technology**: [MATLAB](https://www.kitami-it.ac.jp/campuslife/kyouikukatei/byod/) 🤖
 - **Kwansei Gakuin University**: [SPSS Statistics](https://ict.kwansei.ac.jp/guide/site_license/1906292/) 🤖, [SPSS Amos](https://ict.kwansei.ac.jp/guide/site_license/1906292/) 🤖, [Maple](https://ict.kwansei.ac.jp/guide/site_license/1906292/) 🤖, [MATLAB](https://ict.kwansei.ac.jp/guide/site_license/2907510/) 🤖, [Stata](https://ict.kwansei.ac.jp/guide/site_license/1906292/) 🤖
 - **Meiji University**: [MATLAB](https://www.meiji.ac.jp/isc/matlab/index.html) 🤖
 - **Niigata University**: [MATLAB](https://www.cais.niigata-u.ac.jp/service/software/matlab/) 🤖

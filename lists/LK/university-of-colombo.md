@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # University of Colombo
 
-**2 offers** · [School website](http://www.cmb.ac.lk/) · [All schools in Sri Lanka](../LK.md) · [Edit this school](../../schools/LK/university-of-colombo.toml)
+**3 offers** · [School website](http://www.cmb.ac.lk/) · [All schools in Sri Lanka](../LK.md) · [Edit this school](../../schools/LK/university-of-colombo.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -18,3 +18,7 @@ Details for each one are under its field below.
 ## Papers, notes and storage · 1
 
 - **[Microsoft 365](https://cmb.ac.lk/noc/microsoft-office/)**: Free online Word, Excel, PowerPoint, Teams and Forms through the Office 365 portal. Available for the duration of study at the university. Log in with the account given during course orientation. *For: Full-time students and permanent staff.* Checked 2026-12-31 ✅ 🤖
+
+## Health, counselling and gym · 1
+
+- **[Counselling](https://ucsc.cmb.ac.lk/student-counselling/)**: Free student counselling service for psychosocial support provided by the University of Colombo School of Computing (UCSC). Listed for UCSC undergraduate students. Contact a Student Counsellor via the UCSC Student Counselling page. *For: UCSC undergraduate students.* Checked 2026-12-31 ✅ 🤖

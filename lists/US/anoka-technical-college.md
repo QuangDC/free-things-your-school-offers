@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Anoka Technical College
 
-**6 offers** · [School website](https://www.anokatech.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/anoka-technical-college.toml)
+**7 offers** · [School website](https://www.anokatech.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/anoka-technical-college.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -28,3 +28,7 @@ Details for each one are under its field below.
 ## Food · 1
 
 - **[Food pantry](https://www.anokatech.edu/student-services/student-basic-needs-resources/)**: Groceries from the school's food pantry. Visit room 190-P near the Student Success Center. *For: Students.* Checked 2026-12-30 ✅ 🤖
+
+## Health, counselling and gym · 1
+
+- **[Mantra Health Care Hub](https://www.anokatech.edu/student-services/counseling-services/virtual-mental-health-and-wellness-services/)**: Free virtual mental health platform offering self-care courses, 8–12 weeks of coaching, Togetherall peer support, and 1-on-1 therapy. Therapy limited to 12 sessions per year. Sign up on Mantra Health's Care Hub or mobile app with your school email. *For: Anoka Technical College students.* Checked 2026-12-31 ✅ 🤖

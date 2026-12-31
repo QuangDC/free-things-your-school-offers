@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Italy
 
-**69 offers · 39 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**72 offers · 39 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
@@ -19,7 +19,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[Istituto Superiore di Scienze Religiose Metropolitano "Don Tonino Bello"](IT/istituto-superiore-di-scienze-religiose-metropolitano-don-tonino-bello.md)** · 2 offers
 - **[Istituto Universitario Salesiano Venezia](IT/istituto-universitario-salesiano-venezia.md)** · 2 offers
 - **[IULM University](IT/iulm-university.md)** · 2 offers
-- **[John Cabot University](IT/john-cabot-university.md)** · 1 offer
+- **[John Cabot University](IT/john-cabot-university.md)** · 2 offers
 - **[Libera Accademia di Belle Arti](IT/libera-accademia-di-belle-arti.md)** · 2 offers
 - **[Link Campus University](IT/link-campus-university.md)** · 1 offer, 1 software and subscriptions
 - **[Luiss Guido Carli University](IT/luiss-guido-carli-university.md)** · 3 offers, 2 software and subscriptions
@@ -27,7 +27,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[Politecnico di Bari](IT/politecnico-di-bari.md)** · 4 offers
 - **[Politecnico di Milano](IT/politecnico-di-milano.md)** · 1 offer
 - **[Pontifical University of Saint Thomas Aquinas](IT/pontifical-university-of-saint-thomas-aquinas.md)** · 1 offer
-- **[Roma Tre University](IT/roma-tre-university.md)** · 1 offer
+- **[Roma Tre University](IT/roma-tre-university.md)** · 2 offers
 - **[Scuola Normale Superiore](IT/scuola-normale-superiore.md)** · 2 offers
 - **[Siena Conservatory](IT/siena-conservatory.md)** · 2 offers
 - **[Suor Orsola Benincasa University of Naples](IT/suor-orsola-benincasa-university-of-naples.md)** · 2 offers, 1 software and subscriptions
@@ -40,7 +40,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[University of Italian Studies for Foreigners of Siena](IT/university-of-italian-studies-for-foreigners-of-siena.md)** · 1 offer
 - **[University of Palermo](IT/university-of-palermo.md)** · 2 offers
 - **[University of Perugia](IT/university-of-perugia.md)** · 2 offers
-- **[University of Salerno](IT/university-of-salerno.md)** · 3 offers, 3 software and subscriptions
+- **[University of Salerno](IT/university-of-salerno.md)** · 4 offers, 4 software and subscriptions
 - **[University of Urbino](IT/university-of-urbino.md)** · 2 offers, 1 software and subscriptions
 - **[Università eCampus](IT/universita-ecampus.md)** · 1 offer
 - **[Vita-Salute San Raffaele University](IT/vita-salute-san-raffaele-university.md)** · 2 offers

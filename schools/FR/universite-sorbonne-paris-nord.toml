@@ -12,3 +12,56 @@ limits = "Free on site; remote access needs ENT login."
 source = "https://www.univ-spn.fr/bibliotheques-universitaires/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Health care (Service de Santé Étudiante)"
+category = "health"
+summary = "Free medical, nursing, sexual health, and preventative care at the Villetaneuse, Bobigny, and Saint-Denis campuses."
+who = "All enrolled Sorbonne Paris Nord students"
+how = "Book via Doctolib for doctors, or drop in to see nurses (Mon-Fri, 9:00-13:00 and 14:00-17:00) with student card."
+limits = "Requires current-year student card."
+source = "https://www.univ-spn.fr/service-de-sante-etudiante-sse/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Period products and condoms (SSE)"
+category = "health"
+summary = "Free menstrual pads, condoms, and masks available at the student health service infirmaries."
+who = "All enrolled Sorbonne Paris Nord students"
+how = "Visit the SSE infirmaries at Villetaneuse, Bobigny, or Saint-Denis during drop-in hours."
+source = "https://www.univ-spn.fr/service-de-sante-etudiante-sse/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling (soutien psychologique)"
+category = "health"
+summary = "Free, confidential appointments with a psychologist for difficulties and distress during university studies."
+who = "All enrolled Sorbonne Paris Nord students"
+how = "Book an appointment via Doctolib with the Service de Santé Étudiante (SSE)."
+limits = "By appointment."
+source = "https://www.univ-spn.fr/service-de-sante-etudiante-sse/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Nutrition advice (Consultations diététiques)"
+category = "health"
+summary = "Free personalized nutrition advice and dietary assessments with a dietitian."
+who = "All enrolled Sorbonne Paris Nord students"
+how = "Book an appointment via Doctolib with the SSE dietitian."
+limits = "By appointment."
+source = "https://www.univ-spn.fr/service-de-sante-etudiante-sse/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "First aid training (Formations gratuites)"
+category = "learning"
+summary = "Free civic first aid (PSC) and mental health first aid (PSSM) training offered throughout the academic year."
+who = "Sorbonne Paris Nord students"
+how = "Contact the Service de Santé Étudiante (SSE) for dates during the academic year."
+source = "https://www.univ-spn.fr/service-de-sante-etudiante-sse/"
+checked = 2026-12-31
+found_by = "script"

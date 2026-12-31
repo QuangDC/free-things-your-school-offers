@@ -84,3 +84,12 @@ limits = "Desktop apps are Office 2016; cloud apps are browser and device based.
 source = "https://www.mdc.edu/remote-learning-students/tools-and-resources/free-resources-and-digital-materials/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Mantra Hub"
+category = "health"
+summary = "Free wellness services including emotional wellness coaching, self-care lessons, and one-on-one therapy."
+who = "Miami Dade College students"
+source = "https://www.mdc.edu/student-wellness/counseling/"
+checked = 2026-12-31
+found_by = "script"

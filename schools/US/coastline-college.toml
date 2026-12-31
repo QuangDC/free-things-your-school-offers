@@ -43,3 +43,33 @@ limits = "Focused on math courses."
 source = "https://www.coastline.edu/academics/academic-support/student-success-resource-center/online-tutoring.php"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Online tutoring"
+category = "learning"
+summary = "Free online tutoring for writing, math, and course-specific subjects through the Student Success Resource Center."
+who = "Coastline College students"
+how = "Access through your Canvas dashboard"
+source = "https://www.coastline.edu/student-services/academic-counseling/counseling-faq.php"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Loan repayment advising"
+category = "other"
+summary = "Free nonprofit student loan debt management advising through ECMC Solutions via chat, email, phone, and webinars."
+who = "Coastline College students"
+how = "Connect via web chat, email, or call (877) 331-3262"
+source = "https://www.coastline.edu/cost-and-aid/financial-aid/index.php"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "CashCourse"
+category = "learning"
+summary = "Free online personal finance tool covering budgeting basics and long-term financial planning."
+who = "Coastline College students"
+how = "Access via the Financial Aid page"
+source = "https://www.coastline.edu/cost-and-aid/financial-aid/index.php"
+checked = 2026-12-31
+found_by = "script"

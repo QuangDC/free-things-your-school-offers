@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Thailand
 
-**22 offers · 10 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**25 offers · 10 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
@@ -11,7 +11,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[Rangsit University](TH/rangsit-university.md)** · 1 offer, 1 software and subscriptions
 - **[Siam University](TH/siam-university.md)** · 1 offer, 1 software and subscriptions
 - **[Sripatum University](TH/sripatum-university.md)** · 2 offers
-- **[Suan Dusit Rajabhat University](TH/suan-dusit-rajabhat-university.md)** · 1 offer, 1 software and subscriptions
+- **[Suan Dusit Rajabhat University](TH/suan-dusit-rajabhat-university.md)** · 3 offers, 3 software and subscriptions
 - **[Suranaree University of Technology](TH/suranaree-university-of-technology.md)** · 1 offer
-- **[Thammasat University](TH/thammasat-university.md)** · 2 offers
+- **[Thammasat University](TH/thammasat-university.md)** · 3 offers
 - **[University of the Thai Chamber of Commerce](TH/university-of-the-thai-chamber-of-commerce.md)** · 2 offers, 2 software and subscriptions

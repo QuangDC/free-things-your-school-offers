@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # University of Hartford
 
-**3 offers** · [School website](https://www.hartford.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/university-of-hartford.toml)
+**4 offers** · [School website](https://www.hartford.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/university-of-hartford.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -22,3 +22,7 @@ Details for each one are under its field below.
 ## Help with classes · 1
 
 - **[Tutoring](https://www.hartford.edu/academics/center-for-student-success/default.aspx)**: Tutoring outside class to help with your courses. Stop by the Center for Student Success, Gengras Student Union 230, or call 860.768.4999. *For: University of Hartford students.* Checked 2026-12-30 ✅ 🤖
+
+## Printing · 1
+
+- **[Printing](https://www.hartford.edu/academics/library/technology/copy-print-scan.aspx)**: Free black-and-white printing and copying (including two-sided) in the Harrison Libraries. Black-and-white only. Color printing is $0.50/page in Mortensen Library (no color copying). Print from library networked printers or via wireless printing. *For: University of Hartford students, faculty, and staff.* Checked 2026-12-31 ✅ 🤖

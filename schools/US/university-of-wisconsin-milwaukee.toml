@@ -103,3 +103,13 @@ how = "Download from think-cell's website, then log in with UWM credentials for 
 source = "https://uwm.edu/information-technology/software/student/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Writing support"
+category = "learning"
+summary = "Free one-on-one writing tutoring in any subject with trained tutors, available in person or virtually."
+who = "UWM undergraduate and graduate students"
+how = "Book a session via the Current Students writing support link"
+source = "https://uwm.edu/current-students/"
+checked = 2026-12-31
+found_by = "script"

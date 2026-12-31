@@ -19,3 +19,13 @@ who = "Futureworks students on listed degree courses; eligibility not stated"
 limits = "One-year subscription, renewed each academic year."
 source = "https://futureworks.ac.uk/course/film-editing-degree-manchester/"
 checked = 2026-12-30
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free, in-house counselling service with a trained therapist for all Futureworks students."
+who = "All Futureworks students"
+how = "Email support@futureworks.ac.uk to book a 1-1 support meeting"
+source = "https://futureworks.ac.uk/student-wellbeing/"
+checked = 2026-12-31
+found_by = "script"

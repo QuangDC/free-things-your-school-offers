@@ -11,3 +11,13 @@ how = "Make an appointment with the Office of Counseling Services."
 source = "https://trinity.edu/counseling"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Online news sources"
+category = "news"
+summary = "Free access to online news sources through Trinity University Libraries."
+who = "Trinity University students and community"
+how = "Log in via the library website with your Trinity credentials."
+source = "https://lib.trinity.edu"
+checked = 2026-12-31
+found_by = "script"

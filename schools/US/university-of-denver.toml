@@ -52,3 +52,31 @@ who = "All students"
 source = "https://www.du.edu/it/support/students/new-students-before-arriving"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Health and Counseling Center"
+category = "health"
+summary = "Free student access to the campus Health & Counseling Center."
+who = "University of Denver students"
+source = "https://www.du.edu/campus-life/overview"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Ritchie Center athletics facilities"
+category = "other"
+summary = "Free student access to the Ritchie Center Olympic-sized pool, climbing wall, and other athletics amenities."
+who = "University of Denver students"
+source = "https://www.du.edu/campus-life/overview"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Survivor advocacy (CAPE)"
+category = "health"
+summary = "Free, confidential advocacy and support for survivors of sexual assault, relationship violence, stalking, and sexual harassment."
+who = "University of Denver community members"
+how = "Call daytime advocacy at 303-871-3853 (24/7) or Counselor on Call at 303-871-2205."
+source = "https://www.du.edu/du-report-it"
+checked = 2026-12-31
+found_by = "script"

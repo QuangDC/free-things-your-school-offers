@@ -11,3 +11,14 @@ how = "Visit the Student Wellness Center (Massey Campus, U-Building) or Pruitt C
 source = "https://irsc.edu/student-life/health-wellness/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "River Pathways leadership program"
+category = "career"
+summary = "Free student leadership program covering career readiness, community service, digital literacy, and leadership development."
+who = "Indian River State College students"
+how = "Join through Student Life and complete one or more paths"
+limits = "Complete in 2 years or less; earns graduation cord(s), certificate, and recommendation letter."
+source = "https://irsc.edu/student-life/"
+checked = 2026-12-31
+found_by = "script"

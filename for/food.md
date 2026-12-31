@@ -3,12 +3,13 @@
 
 **Good for:** Groceries and meals when money is short.
 
-462 offers · 440 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+469 offers · 447 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
-## United States · 331 schools
+## United States · 338 schools
 
 - **Abraham Baldwin Agricultural College**: [Food pantry](https://www.abac.edu/campus_life/pantry.html) 🤖
 - **Adelphi University**: [Food pantry](https://www.adelphi.edu/student-life/health-wellness-safety/) 🤖
+- **Aiken Technical College**: [Food pantry](https://www.atc.edu/student-life/support-accessibility/assistance-resources) 🤖
 - **Alexandria Technical & Community College**: [Jennie's Cupboard food pantry](https://www.alextech.edu/campus-amenities/jennies-cupboard) 🤖
 - **Alverno College**: [Food pantry](https://www.alverno.edu/dean-of-students-office/food-pantry) 🤖
 - **Angelina College**: [Roadrunner Market food pantry](https://www.angelina.edu/roadrunner-market/) 🤖
@@ -51,6 +52,7 @@
 - **Carteret Community College**: [Food pantry](https://carteret.edu/student-support/personal-resources/the-galley-food-pantry/) 🤖
 - **Cascadia College**: [Kodiak Cave food pantry](https://www.cascadia.edu/student-resources/health-and-wellness-support/kodiak_cave.aspx) 🤖
 - **Central Alabama Community College**: [Food pantry](https://www.cacc.edu/cacc-life/food-pantry) 🤖
+- **Central Community College**: [Food pantry](https://cccneb.edu/success/wellbeing/pantry/) 🤖
 - **Central Michigan University**: [Food pantry](https://ignite.cmich.edu/project/31375) 🤖
 - **Centralia College**: [Food pantry](http://www.centralia.edu/resources/student-life/default.aspx) 🤖
 - **Cerro Coso Community College**: [CC Marketplace free food and supplies](https://www.cerrocoso.edu/services-and-resources/basic-needs/cc-marketplace.html) 🤖
@@ -171,12 +173,14 @@
 - **Mississippi Gulf Coast Community College**: [Food pantry (Mac's Pantry)](https://mgccc.edu/about/student-life/food-pantry/) 🤖
 - **Mississippi State University**: [Bully's Pantry free vending machine](https://www.students.msstate.edu/resources/msu-food-security-network)
 - **Missouri Valley University**: [Food pantry](https://www.moval.edu/health-wellness/) 🤖
+- **Mitchell Community College**: [Food and clothing (Iredell COAST)](https://www.mitchellcc.edu/student-support/) 🤖
 - **Moberly Area Community College**: [Food pantry](https://www.macc.edu/student-affairs/campus-community-resources-for-students/) 🤖
 - **Modesto Junior College**: [Food pantry](https://www.mjc.edu/basicneeds/calfresh.html) 🤖, [Lunch on Wednesdays (FLOW)](https://www.mjc.edu/campuslife/index.html) 🤖
 - **Mohawk Valley Community College**: [Campus Cupboard food and supplies (Rome)](https://mvcc.edu/c3/daily-living-needs.php) 🤖
 - **Montana State University**: [Food pantry](https://www.montana.edu/wellness/health-ed-and-promotion/basic-needs/bounty-of-the-bridgers.html) 🤖
 - **Montclair State University**: [Food pantry](https://inside.montclair.edu/health-safety-wellness/hunger-free-campus/our-food-pantries) 🤖, [Food Champion Program](https://inside.montclair.edu/health-safety-wellness/hunger-free-campus) 🤖
 - **Morehead State University**: [Eagle Essentials pantry](https://www.moreheadstate.edu/student-life/wellness-safety/student-emergency-resources/) 🤖
+- **Morton College**: [Food pantry](https://www.morton.edu/current-students) 🤖
 - **Mountwest Community and Technical College**: [Food pantry](https://www.mctc.edu/student-services/student-support/) 🤖
 - **Muskegon Community College**: [Jayhawk Pantry](https://www.muskegoncc.edu/student-resources/jayhawk-resource-hub/) 🤖
 - **Nazareth University**: [Food pantry](https://www2.naz.edu/dept/social-work/oak-tree-pantry/) 🤖
@@ -214,6 +218,7 @@
 - **Parker University**: [Food pantry](https://www.parker.edu/give/) 🤖
 - **Pasadena City College**: [Food pantry](https://www.pasadena.edu/campus-life/lancer-pantry/index.php) 🤖
 - **Pasco-Hernando State College**: [Food pantry](https://phsc.edu/bobcat-pantry) 🤖
+- **Patrick & Henry Community College**: [Food pantry](https://www.patrickhenry.edu/student-resources/student-success-center/patriot-pantry/) 🤖
 - **Pierce College at Puyallup**: [Food pantry](https://www.pierce.ctc.edu/student-life-support/student-life/food-hygiene-pantry.html) 🤖
 - **Pitt Community College**: [Food pantry](https://pittcc.edu/academics/student-development-services/counseling/food-pantry/) 🤖
 - **Porterville College**: [Food pantry](https://www.portervillecollege.edu/student-services/basic-needs-center/pirate-pantry.html) 🤖
@@ -243,6 +248,7 @@
 - **Saint Cloud State University**: [Food pantry](https://www.stcloudstate.edu/huskiesfoodpantry/default.aspx) 🤖
 - **Saint Edward's University**: [St. Ignatius Food Pantry](https://www.stedwards.edu/campus-life/student-support/dean-students/student-emergency-support-resources) 🤖
 - **Saint Paul College**: [Food pantry](https://www.saintpaul.edu/campus/basic-needs/) 🤖
+- **Salem Community College**: [Food pantry](https://www.salemcc.edu/current-students/student-life) 🤖
 - **Salt Lake Community College**: [Food pantry](https://www.slcc.edu/thaynecenter/basic-needs/index.aspx) 🤖
 - **Sampson Community College**: [Food pantry](https://sampsoncc.edu/students/student-resources/food-pantry/) 🤖
 - **San Diego City College**: [Food pantry](https://www.sdcity.edu/students/services/basic-needs/index.aspx) 🤖
@@ -297,6 +303,7 @@
 - **Tulsa Community College**: [Food pantry](https://www.tulsacc.edu/support/resources/food-transportation) 🤖
 - **Tuskegee University**: [Food pantry](https://www.tuskegee.edu/student-affairs/dean-of-students.html) 🤖
 - **Tyler Junior College**: [PATHway to Comfort Food Pantry](https://tjc.edu/campus-life/student-support-services/pathway-to-comfort-food-pantry/) 🤖
+- **Union County College**: [Grubpass meal vouchers](https://www.ucc.edu/campus-life/student-services/grubpass/) 🤖
 - **University of Alaska Anchorage**: [Emergency Food Cache](https://www.uaa.alaska.edu/students/health-safety/health-counseling-center/food-cache.cshtml) 🤖
 - **University of California San Diego**: [Food pantry](https://basicneeds.ucsd.edu/food-security/pantry/index.html) 🤖
 - **University of California, Berkeley**: [Basic Needs Center Food Pantry](https://basicneeds.berkeley.edu/pantry)

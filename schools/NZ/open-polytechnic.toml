@@ -30,3 +30,47 @@ limits = "Free while you study with Open Polytechnic."
 source = "https://www.openpolytechnic.ac.nz/current-students/open-polytechnic-online/assistive-technology-tools/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Nutrition coaching"
+category = "health"
+summary = "Free nutrition coaching sessions through Vitae on balanced nutrition, energy, focus, and the body/mind connection."
+who = "Current Open Polytechnic learners (ākonga)"
+how = "Request a session through Vitae"
+limits = "Up to 3 free sessions."
+source = "https://www.openpolytechnic.ac.nz/current-students/wellbeing/free-health-and-wellbeing-services/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Financial wellbeing"
+category = "other"
+summary = "Free sessions with a certified financial advisor through Vitae covering money plans, debt, and emergency funds."
+who = "Current Open Polytechnic learners (ākonga)"
+how = "Request a session through Vitae"
+limits = "Up to 3 free sessions."
+source = "https://www.openpolytechnic.ac.nz/current-students/wellbeing/free-health-and-wellbeing-services/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Menopause support"
+category = "health"
+summary = "Free personalised assessment and treatment sessions via Vitae including CBT and cardiovascular/bone/cognitive review."
+who = "Current Open Polytechnic learners (ākonga)"
+how = "Request a session through Vitae"
+limits = "Up to 4 free sessions."
+source = "https://www.openpolytechnic.ac.nz/current-students/wellbeing/free-health-and-wellbeing-services/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Rongoā Māori"
+category = "health"
+summary = "Free traditional Māori holistic healing sessions (Mirimiri, Romiromi, Karakia, Rongoā Rākau) via Vitae."
+who = "Current Open Polytechnic learners (ākonga)"
+how = "Request a session through Vitae"
+limits = "Up to 5 free sessions; limited to local availability of mātanga Rongoā."
+source = "https://www.openpolytechnic.ac.nz/current-students/wellbeing/free-health-and-wellbeing-services/"
+checked = 2026-12-31
+found_by = "script"

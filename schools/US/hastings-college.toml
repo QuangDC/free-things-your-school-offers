@@ -10,3 +10,43 @@ who = "Students."
 source = "https://www.hastings.edu/student-life/health-safety-wellness/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Uwill"
+category = "health"
+summary = "Free immediate online teletherapy, 24/7 crisis line (833-646-1526), and on-demand wellness programming."
+who = "Hastings College students"
+how = "Create a profile on Uwill to choose a therapist and schedule a session; call 833.646.1526 for 24/7 crisis help."
+source = "https://www.hastings.edu/student-life/health-safety-wellness/student-counseling/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Hastings Family YMCA membership"
+category = "other"
+summary = "Free membership to the Hastings Family YMCA (pool, basketball/racquetball courts, track, weight room, fitness classes)."
+who = "Hastings College students"
+limits = "Located 5 minutes from campus."
+source = "https://www.hastings.edu/student-life/health-safety-wellness/fitness-center/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Bike tune-up program (Bronco Bikes)"
+category = "transport"
+summary = "Free monthly bicycle tune-up program and free air pump checkout at Perkins Library."
+who = "Hastings College students"
+how = "Email broncobikes@hastings.edu for Bronco Bikes details; check out the air pump at Perkins Library."
+source = "https://www.hastings.edu/student-life/getting-around-campus/bronco-bikes/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Uwill telehealth"
+category = "health"
+summary = "Free, unlimited access to physicians via telehealth through Uwill."
+who = "Hastings College students"
+how = "Register via the Uwill link on the Hastings College Health Services page."
+source = "https://www.hastings.edu/student-life/health-safety-wellness/health-services/"
+checked = 2026-12-31
+found_by = "script"

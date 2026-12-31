@@ -21,3 +21,14 @@ who = "Presbyterian College students, also faculty, staff and alumni"
 source = "https://www.presby.edu/coursera/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Microsoft Office 365 download for all Presbyterian College students."
+who = "All Presbyterian College students"
+how = "Register at products.office.com/getoffice365 using your Presbyterian College email"
+limits = "Must install on personal laptop or desktop computer."
+source = "https://www.presby.edu/about/offices-and-services/information-technology/"
+checked = 2026-12-31
+found_by = "script"

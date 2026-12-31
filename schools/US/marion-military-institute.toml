@@ -23,3 +23,14 @@ limits = "Up to one semester, first come first served, one per cadet; you pay up
 source = "https://marionmilitary.edu/cadets/mmi-laptop-loaner-program/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Uwill"
+category = "health"
+summary = "Free immediate virtual access to licensed counsellors for mental health support, including after hours."
+who = "All Marion Military Institute cadets"
+how = "Access Uwill via the Marion Military Institute counseling page."
+limits = "Available while enrolled as an MMI student."
+source = "https://marionmilitary.edu/cadets/counseling/"
+checked = 2026-12-31
+found_by = "script"

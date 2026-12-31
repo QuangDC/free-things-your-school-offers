@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Saint Louis University
 
-**6 offers** · [School website](https://www.slu.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/saint-louis-university.toml)
+**7 offers** · [School website](https://www.slu.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/saint-louis-university.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -10,6 +10,10 @@
 [Microsoft 365](https://www.slu.edu/its/downloads-and-discounts/index.php), [New York Times](https://libguides.slu.edu/newspapers/nyt), [TimelyCare](https://www.slu.edu/life-at-slu/campus-recreation-wellness/mental-health-resources.php), [Wall Street Journal](https://www.slu.edu/business/current-students/wall-street-journal.php)
 
 Details for each one are under its field below.
+
+## Engineering and architecture · 1
+
+- **[Free 3D printing (PLA)](https://www.slu.edu/library/services/academic-technology-commons/spaces.php)**: Free 3D printing on the Lulzbot Taz 6 (and Prusa) printers using PLA filament at the Academic Technology Commons. Free on Lulzbot Taz 6 / Prusa using PLA filament; other printers/materials incur a fee. Bring your design file to the Academic Technology Commons Innovation Studio. *For: Saint Louis University students and faculty.* Also for: Printing. Checked 2026-12-31 ✅ 🤖
 
 ## Business, economics and marketing · 1
 

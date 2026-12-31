@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Germany
 
-**241 offers · 93 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**243 offers · 93 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
@@ -36,8 +36,8 @@ Press a school to see what it offers, sorted by field of study.
 - **[Hochschule Fulda](DE/hochschule-fulda.md)** · 4 offers, 3 software and subscriptions
 - **[Hochschule für Künste im Sozialen, Ottersberg](DE/hochschule-fur-kunste-im-sozialen-ottersberg.md)** · 1 offer
 - **[Hochschule für Musik Detmold](DE/hochschule-fur-musik-detmold.md)** · 3 offers
-- **[Hochschule für Musik Trossingen](DE/hochschule-fur-musik-trossingen.md)** · 1 offer
-- **[Hochschule für Musik und Tanz Köln](DE/hochschule-fur-musik-und-tanz-koln.md)** · 3 offers
+- **[Hochschule für Musik Trossingen](DE/hochschule-fur-musik-trossingen.md)** · 2 offers
+- **[Hochschule für Musik und Tanz Köln](DE/hochschule-fur-musik-und-tanz-koln.md)** · 4 offers
 - **[Hochschule für Musik und Theater Leipzig](DE/hochschule-fur-musik-und-theater-leipzig.md)** · 1 offer, 1 software and subscriptions
 - **[Hochschule für Musik, Theater und Medien Hannover](DE/hochschule-fur-musik-theater-und-medien-hannover.md)** · 1 offer
 - **[Hochschule Hannover](DE/hochschule-hannover.md)** · 1 offer

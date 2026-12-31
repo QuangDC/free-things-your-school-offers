@@ -12,3 +12,14 @@ limits = "Only with the UPHF student card"
 source = "https://www.uphf.fr/formation/candidatures-inscriptions/etudiants-internationaux-en-echange-international"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Cultural outings (Salidas culturales)"
+category = "culture"
+summary = "Free cultural and sports outings (museums like Louvre-Lens, La Piscine, Chantilly, ice rink, paintball) paid by the university."
+who = "International exchange students at UPHF"
+how = "Register through the Polo de Relaciones Internacionales"
+limits = "For international exchange students."
+source = "https://www.uphf.fr/es/formacion/solicitudes-registros/estudiantes-internacionales-en-intercambio-internacional"
+checked = 2026-12-31
+found_by = "script"

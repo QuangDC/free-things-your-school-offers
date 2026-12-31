@@ -12,3 +12,14 @@ limits = "Online service only; covers contracts signed or about to be signed"
 source = "https://www.uniroma3.it/en/students/graduates/placement-and-career-services/certification-and-counselling/help-desk-employment-contract/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "MathWorks online courses (Corsi di formazione online)"
+category = "learning"
+summary = "Selected free distance-learning online courses on MATLAB and Simulink from MathWorks for Roma Tre students and staff."
+who = "Roma Tre students and staff"
+how = "Enroll through the MathWorks self-enrollment link on the MathWorks Campus page"
+limits = "Only selected courses are free."
+source = "https://www.uniroma3.it/servizi/software-in-convenzione/mathworks-campus/"
+checked = 2026-12-31
+found_by = "script"

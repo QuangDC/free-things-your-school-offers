@@ -3,7 +3,7 @@
 
 **Good for:** Drawing and testing parts and buildings, making prototypes.
 
-265 offers · 184 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+271 offers · 189 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -17,13 +17,14 @@
 - [Shapr3D education licence](https://www.shapr3d.com/education): 3D modelling on iPad, Mac and Windows.
 - [PTC Creo for students](https://www.ptc.com/en/education/free-software): CAD software for designing parts and machines.
 
-## United States · 93 schools
+## United States · 96 schools
 
 - **Arizona State University**: [Library Makerspace](https://heysunny.asu.edu/blog/free-tuition)
 - **Boston College**: [ArcGIS](https://www.bc.edu/content/bc-web/offices/its/services/research-services/software.html) 🤖, [MATLAB](https://www.bc.edu/content/bc-web/offices/its/services/research-services/software.html) 🤖
 - **Boston University**: [MATLAB (no charge for students)](https://www.bu.edu/tech/support/software/) 🤖
 - **Bradley University**: [MATLAB](https://www.bradley.edu/about/admin-offices/information-technology/it-service-desk/) 🤖
 - **California State University, Long Beach**: [Student Virtual Lab](https://www.csulb.edu/academic-technology-services/academic-technology-resources-for-students)
+- **California State University, Northridge**: [MATLAB](https://www.csun.edu/it/software-services/software/all-software/matlab) 🤖
 - **California State University, Sacramento**: [Virtual computer lab](https://www.csus.edu/information-resources-technology/campus-tech-resources/student-tech-resources.html), [MATLAB](https://www.csus.edu/information-resources-technology/software-catalog/index.html) 🤖
 - **Claremont Graduate University**: [MATLAB](https://my.cgu.edu/it/academic-support/software-applications/) 🤖
 - **Clarkson University**: [AutoCAD](https://bookstack.clarkson.edu/books/general-knowledge-base/page/software-for-home-use) 🤖, [ArcGIS](https://bookstack.clarkson.edu/books/general-knowledge-base/page/software-for-home-use) 🤖, [MATLAB](https://bookstack.clarkson.edu/books/general-knowledge-base/page/software-for-home-use) 🤖
@@ -68,9 +69,11 @@
 - **Rochester Institute of Technology**: [SHED Makerspace Creativity Grant](https://www.rit.edu/shed/makerspaces), [Autodesk software](https://www.rit.edu/its/software-personal-computers) 🤖, [MATLAB](https://www.rit.edu/its/software-personal-computers) 🤖
 - **Rowan University**: [MATLAB, Simulink and Microsoft 365](https://irt.rowan.edu/service-catalog/software/downloads/)
 - **Sacramento City College**: [Makerspace and 3D printing](https://scc.losrios.edu/makerspace) 🤖
+- **Saint Louis University**: [Free 3D printing (PLA)](https://www.slu.edu/library/services/academic-technology-commons/spaces.php) 🤖
 - **San Juan College**: [Autodesk software](https://mysjc.sanjuancollege.edu/software-at-sjc/) 🤖
 - **Shippensburg University of Pennsylvania**: [MATLAB](https://www.ship.edu/about/offices/technology/software2/students/) 🤖
 - **Sierra College**: [Makerspace and 3D printing](https://www.sierracollege.edu/campus-life/things-to-do-on-campus/makerspace/) 🤖
+- **Simmons University**: [Makerspace](https://internal.simmons.edu/students/technology/slis-tech) 🤖
 - **Smith College**: [Autodesk software for science students](https://www.science.smith.edu/cats/autodesk-3/) 🤖
 - **South Dakota State University**: [MATLAB](https://www.sdstate.edu/information-technology/technology-support-desk/student-software) 🤖
 - **Southeast Missouri State University**: [ArcGIS](https://it.semo.edu/TDClient/93/IT/KB/Category/255/Software-Installation-Troubleshooting) 🤖
@@ -127,7 +130,7 @@
 - **UNSW Sydney**: [Autodesk education software](https://www.unsw.edu.au/myit/services/software-applications/software-study), [LabVIEW](https://www.unsw.edu.au/myit/services/software-applications/software-study) 🤖, [ArcGIS Pro](https://www.unsw.edu.au/myit/services/software-applications/software-study) 🤖
 - **Victoria University**: [MATLAB and Simulink](https://www.vu.edu.au/about-vu/facilities-services-retail/services-retail/it-services/download-apps-software)
 
-## United Kingdom · 14 schools
+## United Kingdom · 15 schools
 
 - **Edinburgh Napier University**: [Autodesk software (Inventor, AutoCAD and more)](https://my.napier.ac.uk/it-support/how-do-i/software)
 - **Goldsmiths, University of London**: [MATLAB](https://www.gold.ac.uk/it/apps/) 🤖
@@ -140,6 +143,7 @@
 - **University of Edinburgh**: [uCreate Makerspace and equipment loans](https://library.ed.ac.uk/ucreate)
 - **University of Exeter**: [MATLAB and Simulink on personal PC](https://www.exeter.ac.uk/departments/it/help/new/softwarecatalogue/) 🤖
 - **University of Leeds**: [Library Makerspace and Library of Things](https://library.leeds.ac.uk/news/article/1000/library/328/fresh-start-2026-at-your-libraries)
+- **University of Strathclyde**: [MATLAB](https://www.strath.ac.uk/professionalservices/is/software/matlab/) 🤖, [MATLAB Academic Online Training Suite](https://www.strath.ac.uk/professionalservices/is/software/matlab/) 🤖
 - **University of Sussex**: [MATLAB](http://www.sussex.ac.uk/its/services/software/owncomputer/matlab) 🤖
 - **University of the Highlands and Islands**: [MATLAB](https://www.uhi.ac.uk/en/lis/software-downloads/) 🤖
 - **University of Wales Trinity Saint David**: [Microsoft 365, Windows 11 and Autodesk tools](https://digitalservices.uwtsd.ac.uk/itsd/student-technology-offers/)
@@ -224,9 +228,10 @@
 
 - **University of Salerno**: [MATLAB](https://web.unisa.it/servizi-on-line/matlab-x-unisa) 🤖, [Simulink](https://web.unisa.it/servizi-on-line/matlab-x-unisa) 🤖
 
-## Japan · 7 schools
+## Japan · 8 schools
 
 - **Kaishi Professional University**: [Makerspace (KAISHI LAB)](https://kaishi-pu.ac.jp/kaishi-lab/) 🤖
+- **Kitami Institute of Technology**: [MATLAB](https://www.kitami-it.ac.jp/campuslife/kyouikukatei/byod/) 🤖
 - **Kwansei Gakuin University**: [MATLAB](https://ict.kwansei.ac.jp/guide/site_license/2907510/) 🤖
 - **Meiji University**: [MATLAB](https://www.meiji.ac.jp/isc/matlab/index.html) 🤖
 - **Niigata University**: [MATLAB](https://www.cais.niigata-u.ac.jp/service/software/matlab/) 🤖

@@ -1,15 +1,19 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Spoon River College - Spoon River College
 
-**3 offers** · [School website](https://www.src.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/spoon-river-college-spoon-river-college.toml)
+**4 offers** · [School website](https://www.src.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/spoon-river-college-spoon-river-college.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 1
+## Software and subscriptions · 2
 
-[TimelyCare](https://www.src.edu/student-services/counseling-and-mental-health-support)
+[Microsoft 365](https://www.src.edu/academics/course-schedule-delivery-options/technology-requirements), [TimelyCare](https://www.src.edu/student-services/counseling-and-mental-health-support)
 
 Details for each one are under its field below.
+
+## Papers, notes and storage · 1
+
+- **[Microsoft 365](https://www.src.edu/academics/course-schedule-delivery-options/technology-requirements)**: Free Microsoft Office 365 Suite for Spoon River College students. *For: Spoon River College students.* Checked 2026-12-31 ✅ 🤖
 
 ## Help with classes · 1
 

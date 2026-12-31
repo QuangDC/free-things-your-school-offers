@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Northwestern Michigan College
 
-**4 offers** · [School website](https://www.nmc.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/northwestern-michigan-college.toml)
+**5 offers** · [School website](https://www.nmc.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/northwestern-michigan-college.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -26,3 +26,7 @@ Details for each one are under its field below.
 ## Food · 1
 
 - **[Food pantry](https://www.nmc.edu/student-services/student-life/food-pantry.html)**: Groceries from the school's food pantry. Contact the Student Life Office at (231) 995-1118. *For: NMC students.* Checked 2026-12-30 ❔ 🤖
+
+## Health, counselling and gym · 1
+
+- **[Counselling](https://www.nmc.edu/student-services/personal-counseling/recovery-and-reactions-to-sexual-assault.html)**: Free personal counselling from professionals in the Student Life Office, including for survivors of sexual assault and related concerns. Call the Student Life Office at (231) 995-1118 to schedule an appointment. *For: Northwestern Michigan College students.* Checked 2026-12-31 ✅ 🤖

@@ -21,3 +21,23 @@ how = "Check one out at the library, or use it there."
 source = "https://www.sunyulster.edu/campus-life/campus-resources/computers-internet.php"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Career closet (Start Here. Go Far Boutique)"
+category = "career"
+summary = "Free everyday, special occasion, and interview clothing and accessories for students, faculty, and friends."
+who = "SUNY Ulster students, faculty, and friends"
+how = "Visit the Start Here Go Far Boutique (open daily at noon)."
+source = "https://www.sunyulster.edu/student-support/support-programs/free-clothing-store.php"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free personal, academic, transfer, financial aid, veterans, and career counselling services."
+who = "SUNY Ulster students"
+how = "Visit the Enrollment & Success Center (VAN 119) or call 845-687-5022."
+source = "https://www.sunyulster.edu/campus-life/student-handbook/student-services.php"
+checked = 2026-12-31
+found_by = "script"

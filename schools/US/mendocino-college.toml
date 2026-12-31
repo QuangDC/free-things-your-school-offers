@@ -32,3 +32,34 @@ limits = "Only for students in the listed programs. Not open to every student."
 source = "https://www.mendocino.edu/support-services/services/basic-needs"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free, confidential psychotherapy with a therapist, available in person or by telehealth."
+who = "Enrolled Mendocino College students"
+how = "Book an appointment through Health and Wellness services"
+source = "https://www.mendocino.edu/support-services/health-and-wellness"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Chromebooks and calculators loan"
+category = "hardware"
+summary = "Free semester-long loans of Chromebooks and Texas Instruments calculators (30XS, 34, 84, 89) from the library."
+who = "Mendocino College students"
+how = "Visit the library Lending Library"
+limits = "Loaned for 1 semester; limited quantities, first-come, first-served. Must be at least 18 years old for Chromebooks."
+source = "https://www.mendocino.edu/library"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free access to Microsoft Office 365 for students using their college email address."
+who = "Mendocino College students"
+how = "Register with your student email address; contact IT Help at (707) 468-3210 for issues"
+source = "https://www.mendocino.edu/library"
+checked = 2026-12-31
+found_by = "script"

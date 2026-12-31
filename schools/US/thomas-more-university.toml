@@ -11,3 +11,13 @@ how = "Schedule online, or walk in for select subjects at the Benedictine Librar
 source = "https://www.thomasmore.edu/academics/student-success/thomas-more-success-center/icg-peer-tutoring/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Strictly confidential, free counselling services and referrals for enrolled students."
+who = "All enrolled Thomas More University students"
+how = "Call St. Elizabeth Physicians Behavioral Health intake at 859-301-5901 (Option 1) with your TMU Student ID#."
+source = "https://www.thomasmore.edu/student-affairs/health-counseling-wellness-2/"
+checked = 2026-12-31
+found_by = "script"

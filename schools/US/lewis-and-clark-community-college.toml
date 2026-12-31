@@ -23,3 +23,36 @@ limits = "Check the license agreements that come with downloads."
 source = "https://www.lc.edu/student-services/help-desk.html"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free personal counseling in person, by phone, or on Zoom, plus walk-ins for emergencies."
+who = "Lewis and Clark Community College students"
+how = "Call Terri Austin at (618) 468-4125 or Brooke Frank at (618) 468-4130"
+limits = "Monday to Friday; walk-ins for emergencies only."
+source = "https://www.lc.edu/student-services/health-services/counseling-services.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "BetterMynd"
+category = "health"
+summary = "Free 50-minute live online video therapy sessions with licensed mental health counselors."
+who = "Lewis and Clark Community College students"
+how = "Contact the Counseling Department for assistance accessing sessions"
+limits = "50-minute video sessions; available day, night, and weekends."
+source = "https://www.lc.edu/student-services/health-services/counseling-services.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Campus gym"
+category = "other"
+summary = "Free individual membership to the Trailblazer Athletic Club (fitness center, pool, tennis courts) and free sporting event admission."
+who = "Students, employees, retirees, and Alumni Association members"
+how = "Sign up for the We Are LC Team Member Bundle Package"
+limits = "Individual is free (family $100); renews every July 1st; no one under 18."
+source = "https://www.lc.edu/current-students/campus-life/rec-facilities.html"
+checked = 2026-12-31
+found_by = "script"

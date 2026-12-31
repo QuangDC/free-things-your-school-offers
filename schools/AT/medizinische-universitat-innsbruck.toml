@@ -12,3 +12,14 @@ limits = "For private devices only; IT gives no direct support for individual ap
 source = "https://www.i-med.ac.at/de/it/it-services/studierende/microsoft365/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "EndNote Web"
+category = "software"
+summary = "Free online version of EndNote reference management software for Medical University of Innsbruck students."
+who = "Medical University of Innsbruck students"
+how = "Create your personal EndNote Web account from a computer inside the MUI network (e.g., MZA room)"
+limits = "Initial account creation must be on an MUI network computer, and you must log in from an MUI computer once a year to keep it active."
+source = "https://www.i-med.ac.at/de/it/it-services/studierende/endnote_web/"
+checked = 2026-12-31
+found_by = "script"

@@ -21,3 +21,36 @@ who = "Students."
 source = "https://www.tuskegee.edu/student-affairs/counseling-center.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "In-house lab tests"
+category = "health"
+summary = "Selected free in-house lab tests at the Student Health Center including urinalysis, pregnancy, rapid strep, and rapid influenza tests."
+who = "Currently enrolled Tuskegee University students with valid ID"
+how = "Visit the TU Student Health Center with your student ID"
+limits = "Selected in-house tests only; external LabCorp tests are billed/reimbursed per insurance."
+source = "https://www.tuskegee.edu/student-affairs/student-health.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Student Health Center medications"
+category = "health"
+summary = "Selected medications and medical supplies dispensed free of charge at the Student Health Center."
+who = "Currently enrolled Tuskegee University students with valid ID"
+how = "Visit the TU Student Health Center with your student ID"
+limits = "Selected medications only; other medications and injections are billed to the student."
+source = "https://www.tuskegee.edu/student-affairs/student-health.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Non-emergency medical transport"
+category = "transport"
+summary = "Free round-trip non-emergency transportation for students referred to hospitals, specialists, clinics, and medical facilities."
+who = "Currently enrolled Tuskegee University students with valid ID"
+how = "Visit the Health Center in person with student ID 48–72 hours in advance to sign request form"
+limits = "Requires 48–72 hours advance notice for booking and cancellation; $30 fee for late cancellations."
+source = "https://www.tuskegee.edu/student-affairs/student-health.html"
+checked = 2026-12-31
+found_by = "script"

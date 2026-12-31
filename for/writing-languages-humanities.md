@@ -3,14 +3,14 @@
 
 **Good for:** Reading the news, checking your writing, citing sources, learning a language.
 
-361 offers · 292 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+371 offers · 301 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
 - [Xojo Pro](https://education.github.com/pack): Build desktop, web and mobile apps with one language.
 - [POEditor Plus](https://education.github.com/pack): Translate your app into other languages.
 
-## United States · 159 schools
+## United States · 163 schools
 
 - **Adelphi University**: [Wall Street Journal](https://www.adelphi.edu/library-services/) 🤖
 - **Alamance Community College**: [Read&Write](https://www.alamancecc.edu/campus-it/technology-tools.php) 🤖
@@ -53,6 +53,7 @@
 - **Emory University**: [EndNote](https://ats.emory.edu/sdl/software/index.html) 🤖
 - **Fairfield University**: [Writing Center help](https://www.fairfield.edu/academics/academic-support/) 🤖
 - **Florida Atlantic University**: [Grammarly](https://helpdesk.fau.edu/TDClient/2061/Portal/KB/Article/128343/Campus-Licensed-Software) 🤖
+- **Florida International University**: [FIU Museums Insiders (free admission +2)](https://www.fiu.edu/student-life/arts-and-culture/index.html) 🤖
 - **Florida State University**: [NVivo](https://its.fsu.edu/services/it-professional-services/myfsuvlab) 🤖
 - **Fond du Lac Tribal and Community College**: [New York Times](https://fdltcc.edu/academics/library-services/faculty-services/) 🤖
 - **Fordham University**: [Grammarly](https://www.fordham.edu/information-technology/standard-software/) 🤖, [EndNote](https://www.fordham.edu/information-technology/standard-software/) 🤖
@@ -72,6 +73,7 @@
 - **Jackson State University**: [Grammarly Premium](https://www.jsums.edu/informationtechnology/dit-software/) 🤖
 - **James Madison University**: [NVivo](https://help.jmu.edu/TDClient/277/Portal/Requests/ServiceOffering/20/General-Software-Assistance) 🤖
 - **Jefferson Community and Technical College**: [Read & Write literary software](https://jefferson.kctcs.edu/current-students/academic-resources/student-downloads.aspx) 🤖
+- **Kansas State University**: [Read&Write](https://www.k-state.edu/it/resources/access-software/applications/read-write/) 🤖
 - **Lane Community College**: [New York Times](https://library.lanecc.edu/nytimes) 🤖
 - **Laney College**: [New York Times](https://laney.edu/library/library-services) 🤖
 - **Lansing Community College**: [New York Times digital subscription](https://libguides.lcc.edu/nytdigitaled)
@@ -111,6 +113,7 @@
 - **Rogers State University**: [New York Times](https://libguides.rsu.edu/az/databases) 🤖, [The Athletic](https://libguides.rsu.edu/az/databases) 🤖
 - **Rowan University**: [New York Times All Access](https://libguides.rowan.edu/az/new-york-times-all-access)
 - **Saint Louis University**: [Wall Street Journal](https://www.slu.edu/business/current-students/wall-street-journal.php) 🤖, [New York Times](https://libguides.slu.edu/newspapers/nyt) 🤖
+- **Salem Community College**: [Museum passes](https://www.salemcc.edu/library/museum-pass-program) 🤖
 - **San Diego City College**: [New York Times](https://library.sdcity.edu/nytimes) 🤖
 - **Shippensburg University of Pennsylvania**: [NVivo](https://www.ship.edu/about/offices/technology/software2/students/) 🤖
 - **Skyline College**: [Wall Street Journal](https://guides.skylinecollege.edu/WSJ) 🤖
@@ -132,6 +135,7 @@
 - **Texas Wesleyan University**: [Grammarly](https://westlibrary.txwes.edu/research/tools/grammarly) 🤖
 - **The University of Arizona**: [EndNote](https://lib.arizona.edu/study/tech/software) 🤖, [New York Times digital access](https://www.arizona.edu/admissions/student-stories/university-arizona-student-perks-discounts-and-free-items) 🤖
 - **The University of Texas at San Antonio**: [EndNote](https://www.utsa.edu/techsolutions/students/software/) 🤖
+- **Trinity University**: [Online news sources](https://lib.trinity.edu) 🤖
 - **Truman State University**: [New York Times](https://library.truman.edu/) 🤖
 - **University of Arkansas**: [LinkedIn Learning, New York Times and Wall Street Journal](https://librariesblog.uark.edu/free-resources-at-the-university-of-arkansas-i-wish-i-knew-about-as-a-freshman/)
 - **University of California, Berkeley**: [New York Times and Wall Street Journal access](https://studentaffairs.berkeley.edu/navigate-berkeley/subscriptions-software-and-technology/) 🤖
@@ -191,7 +195,7 @@
 - **UNSW Sydney**: [EndNote reference manager](https://www.unsw.edu.au/myit/services/software-applications/software-study), [Sydney Morning Herald digital access](https://www.inside.unsw.edu.au/campus-culture/free-access-the-sydney-morning-herald-students-and-staff), [News Corp Australia digital papers](https://www.unsw.edu.au/newsroom/news/2026/09/unsw-students-and-staff-have-unlimited-access-to-the-australian)
 - **Victoria University**: [Read&Write and OrbitNote](https://www.vu.edu.au/about-vu/facilities-services-retail/services-retail/it-services/download-apps-software), [Learning Hub and English Conversation Club](https://www.vu.edu.au/student-experience/advice-support/learning-hub)
 
-## United Kingdom · 24 schools
+## United Kingdom · 25 schools
 
 - **Edinburgh Napier University**: [NVivo](https://my.napier.ac.uk/it-support/how-do-i/software) 🤖
 - **Goldsmiths, University of London**: [NVivo](https://www.gold.ac.uk/it/apps/) 🤖
@@ -200,6 +204,7 @@
 - **Manchester Metropolitan University**: [Self-service laptop loans (Windows and Mac)](https://www.mmu.ac.uk/about-us/professional-services/itd/devices/laptop-loans)
 - **Newcastle University**: [Site-licensed software marked free (MATLAB, SPSS, NVivo)](https://services.ncl.ac.uk/itservice/core-services/softwaredeals/student/), [EndNote](https://services.ncl.ac.uk/itservice/core-services/softwaredeals/student/) 🤖
 - **Oxford Brookes University**: [English language support](https://www.brookes.ac.uk/study/student-life/support) 🤖
+- **Roehampton University of Surrey**: [PressReader](https://www.roehampton.ac.uk/student-support/library/) 🤖
 - **Scotland's Rural College (SRUC)**: [Read&Write](https://www.sruc.ac.uk/study-with-us/student-life/student-support/it-support/) 🤖
 - **Swansea University**: [EndNote](https://hwb.swansea.ac.uk/it-services/software-enquiry/) 🤖, [NVivo](https://hwb.swansea.ac.uk/it-services/software-enquiry/) 🤖
 - **University of Bath**: [PressReader newspapers and magazines](https://www.bath.ac.uk/campaigns/considering-the-cost-of-studying-at-university/), [EndNote](https://www.bath.ac.uk/guides/getting-it-software) 🤖
@@ -218,6 +223,10 @@
 - **University of Sheffield**: [Languages for All fee waiver](https://sheffield.ac.uk/las/languages/learning/enrolment-and-fees)
 - **University of the Highlands and Islands**: [NVivo](https://www.uhi.ac.uk/en/lis/software-downloads/) 🤖
 
+## Austria · 1 school
+
+- **Medizinische Universität Innsbruck**: [EndNote Web](https://www.i-med.ac.at/de/it/it-services/studierende/endnote_web/) 🤖
+
 ## Belgium · 3 schools
 
 - **Arts²**: [French language courses](https://www.artsaucarre.be/renseignements-pratiques/services-aux-etudiants/cours-de-francais-langue-etrangere-fle/) 🤖
@@ -228,9 +237,10 @@
 
 - **Universidade Municipal de São Caetano do Sul**: [Altissia language courses](https://uscs.edu.br/vantagens-uscs/) 🤖
 
-## Canada · 13 schools
+## Canada · 14 schools
 
 - **Conestoga College**: [Grammarly](https://lib.conestogac.on.ca/grammarly) 🤖
+- **Fanshawe College**: [Read & Write](https://www.fanshawec.ca/students/support/accessibility/inclusive-technology-resources) 🤖
 - **Keyano College**: [Read&Write](https://www.keyano.ca/student-services/our-campus/accessibility-services-and-academic-accommodations/adaptive-technology-schedule-iv-funding/) 🤖
 - **MacEwan University**: [Grammarly](https://library.macewan.ca/research-and-writing/grammarly) 🤖, [Read&Write](https://library.macewan.ca/technology-and-spaces/accessibility) 🤖
 - **New Brunswick Community College**: [Read&Write](https://nbcc.ca/it-services/software) 🤖
@@ -303,12 +313,13 @@
 - **University of Campania Luigi Vanvitelli**: [Rosetta Stone language courses](https://unina2.it/index.php/en/international/services-for-foreign-students/language-courses-rosetta-stone-platform) 🤖
 - **University of Catania**: [Language courses (CLA)](https://www.unict.it/it/internazionale) 🤖
 
-## Japan · 18 schools
+## Japan · 19 schools
 
 - **Bunka Gakuen University**: [Bunka Gakuen Costume Museum (文化学園服飾博物館)](https://bwu.bunka.ac.jp/campus-life/facility.php) 🤖
 - **Chukyo University**: [Tokugawa Art Museum (徳川美術館)](https://www.chukyo-u.ac.jp/support/studentlife/a12.html) 🤖, [Nagoya City Museum (名古屋市博物館)](https://www.chukyo-u.ac.jp/support/studentlife/a12.html) 🤖
 - **Hiroshima International University**: [Yamato Museum (大和ミュージアム)](https://www.hirokoku-u.ac.jp:443/student/support/museum.html) 🤖
 - **Japan Institute of the Moving Image**: [Language tutoring](https://www.eiga.ac.jp/en) 🤖
+- **Kobe Design University**: [National art museums entry (国立近代美術館・国立国際美術館)](https://www.kobe-du.ac.jp/support/campuslife/discount/) 🤖, [Hyogo Prefectural Museum entry (兵庫県立美術館)](https://www.kobe-du.ac.jp/support/campuslife/discount/) 🤖
 - **Meikai University**: [National Museum of Nature and Science (国立科学博物館大学パートナーシップ)](https://www.meikai.ac.jp/campuslife/partnership/) 🤖
 - **Miyagi Gakuin Women's University**: [Miyagi Museum of Art (campus members)](https://www.mgu.ac.jp/campus/campuslife/campus_members/) 🤖
 - **Nagoya City University**: [Tokugawa Art Museum free entry (徳川美術館)](https://www.nagoya-cu.ac.jp/education/campus-life/museum/) 🤖, [Nagoya City Art Museum free entry (名古屋市美術館)](https://www.nagoya-cu.ac.jp/education/campus-life/museum/) 🤖
@@ -376,10 +387,11 @@
 
 - **Malmö University**: [EndNote](https://student.mau.se/stod/it-service/program-och-tjanster/) 🤖
 
-## Switzerland · 2 schools
+## Switzerland · 3 schools
 
 - **EHL Hospitality Business School**: [Writing Center](https://www.ehl.edu/en/life-at-ehl/wellbeing-and-support) 🤖
 - **HES-SO : UAS Western Switzerland**: [Hémisphères Magazine](https://www.hes-so.ch/la-hes-so/etudier-a-la-hes-so/services-aux-etudiant-es/offres-et-bons-plans) 🤖, [Bilan Campus](https://www.hes-so.ch/la-hes-so/etudier-a-la-hes-so/services-aux-etudiant-es/offres-et-bons-plans) 🤖
+- **University of Teacher Education in Special Needs (HfH)**: [Museum für Gestaltung (Freier Eintritt)](https://www.hfh.ch/studierendenportal/studium/a-z) 🤖
 
 ## Taiwan · 2 schools
 

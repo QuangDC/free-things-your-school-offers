@@ -22,3 +22,24 @@ how = "Book a meeting with the Career Services office, in person or virtually."
 source = "https://www.haywood.edu/career-services/index.php"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Lamination"
+category = "printing"
+summary = "Free work- and school-related document lamination at the HCC Library."
+who = "Haywood Community College faculty, staff, and students"
+how = "Visit the Haywood Community College Library circulation desk."
+limits = "School- or work-related lamination only (personal lamination is 25 cents per foot)."
+source = "https://www.haywood.edu/library/index.php"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "TimelyCare"
+category = "health"
+summary = "24/7 free virtual health and well-being platform via phone or secure video visits with licensed providers."
+who = "Haywood Community College students"
+how = "Access via the TimelyCare mobile app or desktop web portal."
+source = "https://www.haywood.edu/student-success/index.php"
+checked = 2026-12-31
+found_by = "script"

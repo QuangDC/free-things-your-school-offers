@@ -49,3 +49,24 @@ limits = "Free to use while you are a student."
 source = "https://www.leedstrinity.ac.uk/it-services/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Mental Health and Wellbeing Service"
+category = "health"
+summary = "Free one-to-one support sessions and resources with qualified mental health and wellbeing practitioners."
+who = "Leeds Trinity University students"
+how = "Access via Student Support and Wellbeing"
+source = "https://www.leedstrinity.ac.uk/student-support-and-wellbeing/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Social sport (Trinity Sport)"
+category = "other"
+summary = "Free weekly social sport and physical activity sessions on Horsforth Campus with all equipment provided."
+who = "All Leeds Trinity students and staff"
+how = "Join sessions on the weekly Trinity Sport timetable at Horsforth Campus"
+limits = "Horsforth Campus."
+source = "https://www.leedstrinity.ac.uk/student-life/sports-and-activities/"
+checked = 2026-12-31
+found_by = "script"

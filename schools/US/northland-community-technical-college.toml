@@ -22,3 +22,14 @@ how = "Find Office 365 in your school email account."
 source = "https://www.northlandcollege.edu/about/offices/its/faq/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Printing ($20/semester)"
+category = "printing"
+summary = "Students receive $20 of free printing credit each semester."
+who = "Northland Community & Technical College students"
+how = "Print on campus using your student account balance"
+limits = "$20 per semester; extra funds can be added at cafeteria kiosks or bookstore."
+source = "https://www.northlandcollege.edu/about/offices/its/student-resources/"
+checked = 2026-12-31
+found_by = "script"

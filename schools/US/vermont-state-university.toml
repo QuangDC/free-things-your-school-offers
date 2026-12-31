@@ -23,3 +23,25 @@ limits = "The license stays active only until the student leaves or graduates."
 source = "https://vermontstate.edu/about/governance-compliance/policies-and-handbooks/student-tech-requirements/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Personal counselling with the first three sessions free of charge."
+who = "All Vermont State University students (Vet Tech handbook)"
+how = "Contact Student Support Services in Conant Hall 2nd floor or email AcademicSupport@VermontState.edu."
+limits = "First three sessions free."
+source = "https://vermontstate.edu/about/governance-compliance/policies-and-handbooks/veterinary-technology-student-handbook/veterinary-technology-academic-and-personal-counseling/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "VVTA student membership"
+category = "career"
+summary = "Free student membership in the Vermont Veterinary Technician Association (includes job alerts, continuing education discounts, and NAVTA discounts)."
+who = "Vermont State University Veterinary Technology students"
+how = "Sign up at https://www.vtvettechs.org/student-membership."
+limits = "Veterinary Technology students."
+source = "https://vermontstate.edu/about/governance-compliance/policies-and-handbooks/veterinary-technology-student-handbook/veterinary-technology-graduation-career-and-certification-requirements/"
+checked = 2026-12-31
+found_by = "script"

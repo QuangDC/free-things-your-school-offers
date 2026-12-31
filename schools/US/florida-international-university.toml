@@ -32,3 +32,14 @@ limits = "One semester; limited, first come; you pay if lost or damaged."
 source = "https://drc.fiu.edu/student-resources/student-laptop-loaner-program/index.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "FIU Museums Insiders (free admission +2)"
+category = "culture"
+summary = "Free museum membership unlocking free admission for you plus 2 guests, swag coupon, and event invites at FIU museums."
+who = "Currently enrolled FIU undergraduate and graduate students"
+how = "Request a membership via the FIU Arts and Culture page."
+limits = "You plus 2 guests per visit."
+source = "https://www.fiu.edu/student-life/arts-and-culture/index.html"
+checked = 2026-12-31
+found_by = "script"

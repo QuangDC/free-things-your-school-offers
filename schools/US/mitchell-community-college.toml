@@ -23,3 +23,24 @@ limits = "On-campus counselor Tuesdays and Thursdays, 8 am-4 pm."
 source = "https://www.mitchellcc.edu/counseling/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Food and clothing (Iredell COAST)"
+category = "food"
+summary = "Free access to food and clothing at Iredell COAST in Statesville with a Mitchell student ID."
+who = "Mitchell Community College students with a student ID"
+how = "Visit Iredell COAST at 833 N. Center St, Statesville, NC 28677 with student ID"
+limits = "Requires student ID."
+source = "https://www.mitchellcc.edu/student-support/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Student Assistance Program"
+category = "health"
+summary = "Free, confidential 24/7/365 phone support for personal or school challenges, including alcohol/drug and child care support."
+who = "Mitchell Community College students and household family members"
+how = "Call (800) 633-3353 anytime"
+source = "https://www.mitchellcc.edu/student-support/"
+checked = 2026-12-31
+found_by = "script"

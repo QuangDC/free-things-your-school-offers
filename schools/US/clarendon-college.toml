@@ -32,3 +32,13 @@ limits = "For assignments only."
 source = "https://www.clarendoncollege.edu/academics/library-services/library-services-details.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free, confidential mental health counselling in person (Clarendon, Pampa, Amarillo) or virtually."
+who = "All currently enrolled Clarendon College students"
+how = "Contact Clarendon College Mental Health Services."
+source = "https://www.clarendoncollege.edu/studentservices/mentalhealthservices.html"
+checked = 2026-12-31
+found_by = "script"

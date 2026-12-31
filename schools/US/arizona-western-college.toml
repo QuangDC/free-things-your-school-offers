@@ -33,3 +33,14 @@ limits = "Up to 20 food or hygiene items a week"
 source = "https://www.azwestern.edu/student-life/the-cubby"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "BetterMynd"
+category = "health"
+summary = "Free online teletherapy sessions for short-term mental health support, usable from the campus Health & Wellness Nook or remotely."
+who = "Arizona Western College students"
+how = "Email Health.Wellness@azwestern.edu or call (928) 344-7602."
+limits = "3 free 50-minute sessions. Cancel/reschedule 24 hours ahead or lose a session credit."
+source = "https://www.azwestern.edu/student-life/health-and-wellness"
+checked = 2026-12-31
+found_by = "script"

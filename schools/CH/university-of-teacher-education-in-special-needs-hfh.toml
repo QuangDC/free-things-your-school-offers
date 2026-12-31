@@ -55,3 +55,13 @@ limits = "Installation in person; versions 29, 30 and 31 listed"
 source = "https://www.hfh.ch/studierendenportal/werkzeuge/software"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Museum für Gestaltung (Freier Eintritt)"
+category = "culture"
+summary = "Free admission to the Schaudepot of the Museum für Gestaltung at Toni-Areal in Zurich."
+who = "Members of Zurich universities of applied sciences, including HfH students"
+how = "Bring your CampusCard to the Museum für Gestaltung in Toni-Areal, Zurich."
+source = "https://www.hfh.ch/studierendenportal/studium/a-z"
+checked = 2026-12-31
+found_by = "script"

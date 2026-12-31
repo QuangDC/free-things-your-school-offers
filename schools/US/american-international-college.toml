@@ -19,3 +19,24 @@ who = "AIC distance and online students"
 source = "https://www.aic.edu/academics/academic-support/services-for-distance-and-online-students/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free, confidential individual and group counselling and specialized mental health workshops."
+who = "Currently enrolled American International College students"
+how = "Contact the Dexter Counseling Center."
+source = "https://www.aic.edu/student-life/dexter-counseling-center/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Health care"
+category = "health"
+summary = "Free general sick visits with a healthcare provider at Dexter Health Services."
+who = "American International College students"
+how = "Submit required healthcare forms before starting classes and visit Dexter Health Services."
+limits = "Prescriptions, lab work, COVID-19 tests, flu tests, and imaging may incur fees billed to student or insurance."
+source = "https://www.aic.edu/student-life/dexter-health-services/"
+checked = 2026-12-31
+found_by = "script"

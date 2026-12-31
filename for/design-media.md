@@ -3,7 +3,7 @@
 
 **Good for:** Editing photos and video, drawing screens, filming, building a portfolio.
 
-327 offers · 271 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+328 offers · 272 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -301,11 +301,12 @@
 
 - **University of Galway**: [Camera and equipment loans](https://library.universityofgalway.ie/studying/makerspace/) 🤖
 
-## Japan · 16 schools
+## Japan · 17 schools
 
 - **Chukyo University**: [Tokugawa Art Museum (徳川美術館)](https://www.chukyo-u.ac.jp/support/studentlife/a12.html) 🤖
 - **Digital Hollywood University**: [Adobe Creative Cloud](https://www.dhw.ac.jp/life/support/) 🤖
 - **Institute of Advanced Media Arts and Sciences**: [Adobe Creative Cloud](https://www.iamas.ac.jp/facility/) 🤖
+- **Kobe Design University**: [National art museums entry (国立近代美術館・国立国際美術館)](https://www.kobe-du.ac.jp/support/campuslife/discount/) 🤖
 - **Kwansei Gakuin University**: [Adobe Acrobat Studio for Students](https://ict.kwansei.ac.jp/guide/site_license/1906292/) 🤖, [Adobe Express](https://ict.kwansei.ac.jp/guide/site_license/3215564/) 🤖, [Adobe Firefly](https://ict.kwansei.ac.jp/guide/site_license/3215564/) 🤖
 - **Kyoto Seika University**: [Adobe software](https://www.kyoto-seika.ac.jp/campuslife/index.html) 🤖
 - **Miyagi Gakuin Women's University**: [Miyagi Museum of Art (campus members)](https://www.mgu.ac.jp/campus/campuslife/campus_members/) 🤖

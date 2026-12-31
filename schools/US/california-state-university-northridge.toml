@@ -90,3 +90,25 @@ who = "Students, faculty and staff"
 source = "https://www.csun.edu/it/software-services/learning-technologies"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "MATLAB"
+category = "software"
+summary = "Free access to MATLAB, Simulink, MATLAB Online, MATLAB Mobile, and training under a CSU system-wide agreement."
+who = "CSUN students, faculty, and staff"
+how = "Visit the CSUN MATLAB page and sign in or create a MathWorks account."
+limits = "Enrolled users must renew the license each year to continue use."
+source = "https://www.csun.edu/it/software-services/software/all-software/matlab"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Install the Microsoft Office Suite on up to five personal devices at no cost."
+who = "All CSUN students"
+how = "Visit the Microsoft Office 365 login page and sign in with your CSUN email address and password."
+limits = "Up to 5 personal devices."
+source = "https://www.csun.edu/it/software-services/software/all-software/microsoft-office"
+checked = 2026-12-31
+found_by = "script"

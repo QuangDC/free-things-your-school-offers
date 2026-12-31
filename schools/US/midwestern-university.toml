@@ -31,3 +31,13 @@ how = "Contact the learning specialist: 630-515-7153 (Downers Grove) or 623-537-
 source = "https://www.midwestern.edu/student-experience/student-services/learning-specialists"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Student Assistance Program 24/7"
+category = "health"
+summary = "Free after-hours 24/7 phone counseling with a licensed therapist via the Student Assistance Program."
+who = "Midwestern University students"
+how = "Call 866-349-5575 to reach a licensed therapist (or text 'hello' to 61295 for intake)"
+source = "https://www.midwestern.edu/student-experience/student-services/counseling-services/student-counseling-il"
+checked = 2026-12-31
+found_by = "script"

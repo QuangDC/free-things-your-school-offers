@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Lane Community College
 
-**4 offers** · [School website](https://www.lanecc.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/lane-community-college.toml)
+**5 offers** · [School website](https://www.lanecc.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/lane-community-college.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -22,6 +22,10 @@ Details for each one are under its field below.
 ## Laptops and equipment to borrow · 1
 
 - **[Laptops for students](https://library.lanecc.edu/technology)**: Laptops provided by the school. Limited number; checkout at the beginning of each term. Ask at the Student Help Desk. *For: LCC students.* Checked 2026-12-30 ❔ 🤖
+
+## Help with classes · 1
+
+- **[Tutoring](https://www.lanecc.edu/programs-academics/academic-departments/business-technology-and-trades/business-department)**: Free in-person and online tutoring for Lane Community College students. Access via Lane Community College tutoring services. *For: Lane Community College students.* Checked 2026-12-31 ✅ 🤖
 
 ## Getting around · 1
 

@@ -11,3 +11,24 @@ how = "Visit a campus tutoring center or open NetTutor in D2L or MotlowHub."
 source = "https://www.mscc.edu/academics/programs/tutoring/index.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Career closet"
+category = "career"
+summary = "Free professional attire for students through Bucks closet at Motlow State Community College."
+who = "Motlow State Community College students"
+how = "Access through adult learner / student support services"
+source = "https://www.mscc.edu/students/adults/reconnect.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free, confidential short-term mental health counseling in person or via telehealth."
+who = "Currently enrolled Motlow State students"
+how = "Schedule through Motlow Counseling Services"
+limits = "Short-term assistance; referred off campus if long-term care is needed."
+source = "https://www.mscc.edu/students/counseling/index.html"
+checked = 2026-12-31
+found_by = "script"

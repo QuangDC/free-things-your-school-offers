@@ -41,3 +41,14 @@ limits = "Only while you are a current UW-Madison student, faculty or staff memb
 source = "https://it.wisc.edu/services/online-training/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "CHTC high-throughput computing"
+category = "cloud"
+summary = "Free shared high-throughput computing cluster (20,000+ cores and dozens of GPUs) and research facilitation for UW-Madison researchers."
+who = "UW-Madison researchers"
+how = "Request access through the Center for High Throughput Computing (CHTC)."
+limits = "Shared fair-share computing resources."
+source = "https://chtc.cs.wisc.edu"
+checked = 2026-12-31
+found_by = "script"

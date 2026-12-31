@@ -11,3 +11,23 @@ limits = "Single-session or short-term counselling only; no long-term therapy"
 source = "https://www.fanshawec.ca/students/support/health-wellness/counselling"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Read & Write"
+category = "software"
+summary = "Free download of Read & Write assistive literacy software for Fanshawe College students."
+who = "Fanshawe College students"
+how = "Download via Accessibility Services Inclusive Technology Resources"
+source = "https://www.fanshawec.ca/students/support/accessibility/inclusive-technology-resources"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Kurzweil 3000"
+category = "software"
+summary = "Free download of Kurzweil 3000 assistive reading and study software for Fanshawe College students."
+who = "Fanshawe College students"
+how = "Download via Accessibility Services Inclusive Technology Resources"
+source = "https://www.fanshawec.ca/students/support/accessibility/inclusive-technology-resources"
+checked = 2026-12-31
+found_by = "script"
