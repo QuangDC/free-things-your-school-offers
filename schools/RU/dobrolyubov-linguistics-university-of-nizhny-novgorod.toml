@@ -1,0 +1,14 @@
+name = "Dobrolyubov Linguistics University of Nizhny Novgorod"
+country = "RU"
+website = "http://www.lunn.ru/"
+
+[[offers]]
+name = "Counselling (Кабинет психологической помощи)"
+category = "health"
+summary = "Free psychological consultations by appointment, available in person and via video call."
+who = "LUNN students"
+how = "Book in advance for room 4201 (Bldg 4, ul. Minina 31A) or request a video session."
+limits = "By appointment only. Hours: Mon 09:00–15:00, Tue–Fri 09:00–18:00."
+source = "https://www.lunn.ru/ru/page/kabinet-psihologicheskoy-pomoshchi"
+checked = 2026-12-31
+found_by = "script"

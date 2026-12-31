@@ -1,0 +1,13 @@
+name = "University of Eswatini"
+country = "SZ"
+website = "https://www.uneswa.ac.sz/"
+
+[[offers]]
+name = "Condoms"
+category = "health"
+summary = "Free condoms provided by the campus health clinics."
+who = "All registered University of Eswatini students"
+how = "Visit any of the three campus clinics."
+source = "https://www.uneswa.ac.sz/administration/student_welfare/"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,14 @@
+name = "Universidade Federal Rural do Semi-Árido"
+country = "BR"
+website = "https://englishversion.ufersa.edu.br/"
+
+[[offers]]
+name = "Sports complex (Parque Esportivo)"
+category = "other"
+summary = "Gymnasium (200 capacity), semi-Olympic pool, football field, and athletics track for court, aquatic, and field sports."
+who = "Entire academic community at UFERSA"
+how = "Find the monitor at the time and place your sport meets. For swimming, look for the registration form on UFERSA's website before term starts."
+limits = "Places are subject to availability. Separate facility reservations require staff supervision and approval, and are limited to 90 minutes once per month."
+source = "https://proae.ufersa.edu.br/parque-esportivo/"
+checked = 2026-12-31
+found_by = "script"

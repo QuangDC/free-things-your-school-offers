@@ -1,0 +1,14 @@
+name = "Poznań University of Technology"
+country = "PL"
+website = "http://www.put.poznan.pl/"
+
+[[offers]]
+name = "Interlibrary book loans"
+category = "library"
+summary = "Students can borrow books from Polish libraries at no cost through the interlibrary service."
+who = "Poznań University of Technology students."
+how = "Check the university and other Poznań libraries first, then submit the interlibrary loan form."
+limits = "Borrowed books are for use in the university library reading room only. Copies may carry separate fees."
+source = "https://library.put.poznan.pl/library_exchange"
+checked = 2026-12-31
+found_by = "script"

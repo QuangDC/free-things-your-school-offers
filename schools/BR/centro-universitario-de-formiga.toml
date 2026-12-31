@@ -1,0 +1,14 @@
+name = "Centro Universitário de Formiga"
+country = "BR"
+website = "http://www.uniformg.edu.br"
+
+[[offers]]
+name = "Campus sports club (Clube UNIFOR-MG)"
+category = "other"
+summary = "Free access to a semi-Olympic pool, indoor multi-sport court, society football field, kiosks, locker rooms, and leisure area."
+who = "All enrolled UNIFOR-MG students"
+how = "Present your student identification document."
+limits = "Available from enrollment."
+source = "http://www.uniformg.edu.br/servicos/clube-unifor-mg/"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,14 @@
+name = "Hokuriku Gakuin University"
+country = "JP"
+website = "https://www.hokurikugakuin.ac.jp/univ/"
+
+[[offers]]
+name = "Campus shuttle bus (スクールバス)"
+category = "transport"
+summary = "Free shuttle bus connecting Heiwa-machi in Kanazawa to the university campus."
+who = "Hokuriku Gakuin University students"
+how = "Check the school bus timetable and board beside Heiwa-machi Park or on campus."
+limits = "Runs around class start and end times. Capacity is 24. When full, use other public transport."
+source = "https://www.hokurikugakuin.ac.jp/univ/support/bus/"
+checked = 2026-12-31
+found_by = "script"

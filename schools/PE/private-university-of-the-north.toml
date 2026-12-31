@@ -1,0 +1,13 @@
+name = "Private University of the North"
+country = "PE"
+website = "http://www.upn.edu.pe"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Office 365 suite including Excel, Outlook, OneDrive, and Microsoft Teams via your university email."
+who = "UPN students"
+how = "Sign in with your UPN student email address."
+source = "https://www.upn.edu.pe/plataformas-digitales"
+checked = 2026-12-31
+found_by = "script"

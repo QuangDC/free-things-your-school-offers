@@ -1,0 +1,14 @@
+name = "Paris Cité University"
+country = "FR"
+website = "https://u-paris.fr"
+
+[[offers]]
+name = "University sports (Service des sports)"
+category = "other"
+summary = "Free registration for Université Paris Cité sports activities with proof of enrolment and CVEC payment."
+who = "Université Paris Cité students"
+how = "Register with the Service des sports (Campus des Grands Moulins) using enrolment certificate and CVEC receipt."
+limits = "Requires proof of enrolment and prior CVEC payment."
+source = "https://u-paris.fr/faire-du-sport/"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,13 @@
+name = "Universitas Teknologi Mataram"
+country = "ID"
+website = "https://utmmataram.ac.id"
+
+[[offers]]
+name = "Career services (Bimbingan Karir & CV)"
+category = "career"
+summary = "Free CV reviews and job interview preparation consultations from the UTM Career Center."
+who = "Universitas Teknologi Mataram students and community"
+how = "Contact Pusat Karir UTM via the career portal."
+source = "https://utmmataram.ac.id/karir.html"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,25 @@
+name = "Hakuoh University"
+country = "JP"
+website = "http://hakuoh.jp/"
+
+[[offers]]
+name = "Campus shuttle bus"
+category = "transport"
+summary = "A free school bus connects Oyama Station West Exit with the Daigyoji campus."
+who = "Students, prospective students, and other visitors to Hakuoh University."
+how = "Board the school bus at Oyama Station West Exit."
+limits = "Service depends on the university operating calendar and available capacity."
+source = "https://hakuoh.jp/access/access_03.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Students can book free counselling with a licensed psychologist."
+who = "Hakuoh University students."
+how = "Visit or call the Student Counselling Room for an initial conversation. Staff arrange psychologist appointments."
+limits = "Psychologist appointments require booking. The counselling office is open weekdays 09:00–16:00, closed 11:30–12:30."
+source = "https://hakuoh.jp/campuslife/campuslife_17.html"
+checked = 2026-12-31
+found_by = "script"

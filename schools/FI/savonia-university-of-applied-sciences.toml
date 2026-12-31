@@ -1,0 +1,46 @@
+name = "Savonia University of Applied Sciences"
+country = "FI"
+website = "http://www.savonia.fi"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Office 365 Pro Plus package for download on personal devices and cloud use."
+who = "Savonia students"
+how = "After studies begin, sign in with Savonia network credentials and Microsoft Authenticator to download or use Office online."
+limits = "ICT Services does not install or maintain student devices or software."
+source = "https://www.savonia.fi/opiskele-tutkinto/tietoa-opiskelusta/ohjeita-uudelle-opiskelijalle/kayttajatunnukset-ja-opiskelijan-tyovalineet/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Exercise counselling (Liikuntaneuvonta)"
+category = "health"
+summary = "Free exercise counselling provided jointly by Savonia Wellness Center and SYKETTÄ sports services."
+who = "Savonia students"
+how = "Book an appointment online via the Savonia Wellness Center page."
+limits = "Offered at the Microkatu campus Wellness Center."
+source = "https://www.savonia.fi/opiskele-tutkinto/tietoa-opiskelusta/ohjeita-uudelle-opiskelijalle/terveys-hyvinvointi-ja-liikuntapalvelut/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Interlibrary loans (Kaukolainat)"
+category = "library"
+summary = "Up to 5 free domestic interlibrary loans or article copies for thesis work."
+who = "Savonia students working on a thesis"
+how = "Request through the Savonia library."
+limits = "Maximum 5 domestic interlibrary loans or article copies for thesis work."
+source = "https://www.savonia.fi/opiskele-tutkinto/tietoa-opiskelusta/kirjasto-ja-tietopalvelut/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Chaplain counselling (Oppilaitospastorit)"
+category = "health"
+summary = "Free, strictly confidential conversations with campus chaplains on personal matters, relationships, crises, or coping."
+who = "Students and staff"
+how = "Contact Laura Tanskanen (laura.tanskanen@evl.fi, 040 4848 276) or Satu Karjalainen (satu.karjalainen@evl.fi, 040 4848 425)."
+source = "https://www.savonia.fi/opiskele-tutkinto/tietoa-opiskelusta/hyvinvointipalvelut/"
+checked = 2026-12-31
+found_by = "script"

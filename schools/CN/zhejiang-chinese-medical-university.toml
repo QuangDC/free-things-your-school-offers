@@ -1,0 +1,25 @@
+name = "Zhejiang Chinese Medical University"
+country = "CN"
+website = "https://www.zcmu.edu.cn"
+
+[[offers]]
+name = "Microsoft Windows"
+category = "software"
+summary = "Genuine Windows operating system download and activation paid for centrally by the university."
+who = "ZCMU students and faculty on the campus network"
+how = "Access the licensed software platform on the campus network and sign in via unified authentication (SSO)."
+limits = "Campus network required. Windows has 10 activations by default."
+source = "https://itc.zcmu.edu.cn/info/10061/86579.htm"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Microsoft Office"
+category = "software"
+summary = "Genuine Microsoft Office suite download and activation paid for centrally by the university."
+who = "ZCMU students and faculty on the campus network"
+how = "Access the licensed software platform on the campus network and sign in via unified authentication (SSO)."
+limits = "Campus network required. Office has 10 activations by default. Uninstall other Office versions before installing Office Professional."
+source = "https://itc.zcmu.edu.cn/info/10061/86579.htm"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,13 @@
+name = "Darul Ulum Islamic University"
+country = "ID"
+website = "http://unisda.ac.id/"
+
+[[offers]]
+name = "Campus shuttle bus (Bus Antar Jemput Kampus)"
+category = "transport"
+summary = "Free campus shuttle bus service for students living in or around the university dormitory."
+who = "Students living in or near the university dormitory (Asrama)"
+limits = "For dormitory residents and students living around the dormitory."
+source = "https://unisda.ac.id/fasilitas/asrama/"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,14 @@
+name = "Sochi State University"
+country = "RU"
+website = "https://sochi.university/"
+
+[[offers]]
+name = "Legal help for student families (Юридическая клиника)"
+category = "other"
+summary = "Free legal assistance on marriage, child residence, social benefits, and paperwork through the University Legal Clinic."
+who = "Sochi State University student families"
+how = "Contact the University Legal Clinic."
+limits = "Listed under support measures for student families."
+source = "https://sochi.university/contact/semyi.html"
+checked = 2026-12-31
+found_by = "script"

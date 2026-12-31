@@ -1,0 +1,14 @@
+name = "Abdurrab University"
+country = "ID"
+website = "http://www.univrab.ac.id/"
+
+[[offers]]
+name = "Counselling and medical support (Konseling & Kesehatan)"
+category = "health"
+summary = "Free psychological and medical support services to support mental health."
+who = "All Abdurrab University students with disabilities"
+how = "Access through the Abdurrab Disability Center (ADC)."
+limits = "For students with disabilities."
+source = "https://adc.univrab.ac.id/"
+checked = 2026-12-31
+found_by = "script"

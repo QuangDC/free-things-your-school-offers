@@ -1,0 +1,14 @@
+name = "Khmelnytskyi National University"
+country = "UA"
+website = "https://khmnu.edu.ua/"
+
+[[offers]]
+name = "SOLIDWORKS certification exams"
+category = "learning"
+summary = "Students can take international SOLIDWORKS certification exams at the university's certification center at no cost."
+who = "Khmelnytskyi National University students, postgraduate students, and faculty."
+how = "Take the exam at the university's SOLIDWORKS center."
+limits = "Exams cover specified SOLIDWORKS levels and engineering topics."
+source = "https://khmnu.edu.ua/en/nash-universytet-lider-mizhnarodnoyi-sertyfikacziyi-solidworks-sered-zvo-ukrayiny-u-grudni-studenty-otrymaly-shhe-12-mizhnarodnyh-sertyfikativ/"
+checked = 2026-12-31
+found_by = "script"

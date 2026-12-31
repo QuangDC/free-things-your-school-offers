@@ -1,0 +1,14 @@
+name = "University of Paris 1 Pantheon-Sorbonne"
+country = "FR"
+website = "https://www.pantheonsorbonne.fr"
+
+[[offers]]
+name = "Counselling (Psychologues)"
+category = "health"
+summary = "Free psychological appointments (one-off or ongoing) for personal difficulties through the Student Health Service (SSE)."
+who = "University of Paris 1 Panthéon-Sorbonne students"
+how = "Book an appointment directly via AppFine (e.g., Centre Pierre Mendès France, 31 rue Baudricourt, 75013 Paris)."
+limits = "By appointment only."
+source = "https://www.pantheonsorbonne.fr/vie-etudiante/sante"
+checked = 2026-12-31
+found_by = "script"

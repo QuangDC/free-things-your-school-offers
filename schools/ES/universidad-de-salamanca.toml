@@ -1,0 +1,14 @@
+name = "Universidad de Salamanca"
+country = "ES"
+website = "http://www.usal.es/"
+
+[[offers]]
+name = "Interlibrary loan (Préstamo interbibliotecario)"
+category = "library"
+summary = "Free PDF copies of articles and book chapters from Spanish libraries, and free book loans from Burgos, León, Valladolid, and public libraries."
+who = "University of Salamanca members, including students"
+how = "Submit a request using the electronic interlibrary loan form."
+limits = "For works outside USAL holdings. Some Spanish PDF copies carry fees, with advance notice. Other Spanish or EU book loans cost €8."
+source = "https://bibliotecas.usal.es/servicios/prestamo/interbibliotecario/"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,14 @@
+name = "Tokyo Ariake University of Medical and Health Sciences"
+country = "JP"
+website = "http://www.tau.ac.jp/"
+
+[[offers]]
+name = "Career services (無料職業紹介事業)"
+category = "career"
+summary = "Job-hunting consultations, guidance, seminars and access to career materials through the Student Support Center."
+who = "Students seeking employment"
+how = "Submit the job-search registration form (求職票) distributed at the April career guidance to the Student Support Center."
+limits = "Requires job-search registration (就職登録)."
+source = "https://www.tau.ac.jp/carriersupport/center/"
+checked = 2026-12-31
+found_by = "script"

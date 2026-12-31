@@ -1,0 +1,14 @@
+name = "Universidad Complutense de Madrid"
+country = "ES"
+website = "http://www.ucm.es/"
+
+[[offers]]
+name = "Spanish language course"
+category = "learning"
+summary = "Free Spanish language courses (levels A1 to B2) offered at the start of each semester."
+who = "Accepted incoming UCM Erasmus students in the current academic year with Spanish below C1"
+how = "Request the course in your online Erasmus application and take the compulsory placement test."
+limits = "One of two free courses at semester start, levels A1–B2. No ECTS credits. Certificate requires at least 80% attendance."
+source = "https://www.ucm.es/english/free-spanish-course"
+checked = 2026-12-31
+found_by = "script"

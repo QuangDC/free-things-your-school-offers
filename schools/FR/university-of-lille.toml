@@ -1,0 +1,14 @@
+name = "University of Lille"
+country = "FR"
+website = "https://www.univ-lille.fr/"
+
+[[offers]]
+name = "Laptops for students"
+category = "hardware"
+summary = "Free laptop loan for students who have difficulty financing a computer for their studies."
+who = "All University of Lille students, subject to financial means and availability"
+how = "Apply through the digital support services linked on the campus life page."
+limits = "Subject to means and availability; loan lasts until the end of the academic year."
+source = "https://www.univ-lille.fr/en/campus-life/benefit-from-assistance-and-resources/grants-financial-and-material-support"
+checked = 2026-12-31
+found_by = "script"

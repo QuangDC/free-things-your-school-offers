@@ -1,0 +1,25 @@
+name = "Seojeong University"
+country = "KR"
+website = "https://www.seojeong.ac.kr/"
+
+[[offers]]
+name = "Campus shuttle bus (학교버스)"
+category = "transport"
+summary = "Free commuter shuttle bus for university members with no ticket, reservation, or student ID check needed."
+who = "Seojeong University students and campus members"
+how = "Board the school bus directly during operating days."
+limits = "Runs Mon–Fri during the semester, plus Saturdays for adult and advanced major classes. Seat belts mandatory; no standing."
+source = "https://www.seojeong.ac.kr/main/campus-life/school-bus.do"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling (학생상담센터)"
+category = "health"
+summary = "Free, confidential psychological counselling and psychological tests covering personality, aptitude, learning, and career."
+who = "Seojeong University students"
+how = "Call 031-860-5055, visit the counseling center, or apply via the integrated information system."
+limits = "Psychological tests include one interpretation session."
+source = "https://www.seojeong.ac.kr/main/institution/counseling-center.do"
+checked = 2026-12-31
+found_by = "script"

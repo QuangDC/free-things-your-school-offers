@@ -1,0 +1,13 @@
+name = "Bryansk State University"
+country = "RU"
+website = "http://www.brgu.ru/"
+
+[[offers]]
+name = "Legal help (Центр правовой помощи)"
+category = "other"
+summary = "Free legal aid at the Faculty of Law's Center for Legal Assistance and Legal Information, including help for international students."
+who = "All Bryansk State University students"
+how = "Visit the Center for Legal Assistance and Legal Information at the Faculty of Law."
+source = "https://brgu.ru/student/sotsialnaya-sfera-i-ozdorovlenie-studentov/"
+checked = 2026-12-31
+found_by = "script"

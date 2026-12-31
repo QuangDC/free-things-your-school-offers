@@ -1,0 +1,33 @@
+name = "Pskov State University"
+country = "RU"
+website = "https://www.pskgu.ru/"
+
+[[offers]]
+name = "Student's Consultant"
+category = "library"
+summary = "Free online access to the Student's Consultant electronic library of medical textbooks (including English) and anatomy atlas."
+who = "All Pskov State University students and staff"
+how = "Access via your Student's Consultant account or your PskovSU Electronic Library personal account."
+source = "https://lib.pskgu.ru/foreign-students/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "IPR SMART"
+category = "library"
+summary = "Free access to IPR SMART digital library with 45,000+ textbooks/books, 700+ journals, and 1,700 audio resources."
+who = "All Pskov State University students and staff"
+how = "Access via IPR SMART account, PskovSU Electronic Library account, or campus corporate network."
+source = "https://lib.pskgu.ru/foreign-students/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Urait"
+category = "library"
+summary = "Free access to the Urait digital educational resource platform of textbooks and academic publications."
+who = "All Pskov State University students and staff"
+how = "Access via your PskovSU Electronic Library personal account."
+source = "https://lib.pskgu.ru/foreign-students/"
+checked = 2026-12-31
+found_by = "script"

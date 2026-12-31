@@ -1,0 +1,12 @@
+name = "Russian International Olympic University"
+country = "RU"
+website = "http://olympicuniversity.ru"
+
+[[offers]]
+name = "Taylor & Francis e-books"
+category = "library"
+summary = "Free access to more than 500 Taylor & Francis e-books on sports management."
+who = "Russian International Olympic University students"
+source = "https://www.olympicuniversity.ru/en/students/library/other"
+checked = 2026-12-31
+found_by = "script"

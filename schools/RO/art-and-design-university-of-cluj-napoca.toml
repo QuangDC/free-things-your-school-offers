@@ -1,0 +1,13 @@
+name = "Art and Design University of Cluj-Napoca"
+country = "RO"
+website = "http://www.uad.ro/"
+
+[[offers]]
+name = "Career counselling (CICOCA)"
+category = "career"
+summary = "Free educational and occupational information and counselling for university students."
+who = "UAD Cluj-Napoca students (and prospective applicants)"
+how = "Contact CICOCA at Str. Plopilor nr. 62, Cluj-Napoca."
+source = "https://uad.ro/studenti/consiliere/centrul_informare/index.htm"
+checked = 2026-12-31
+found_by = "script"

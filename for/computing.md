@@ -3,7 +3,7 @@
 
 **Good for:** Writing code, putting a site or app online, practising cloud and databases.
 
-130 offers · 58 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+133 offers · 61 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -113,6 +113,10 @@
 - **Newcastle University**: [Azure Dev Tools for Teaching](https://services.ncl.ac.uk/itservice/core-services/softwaredeals/student/) 🤖
 - **University of Westminster**: [Microsoft Azure DevTools software](https://www.westminster.ac.uk/current-students/studies/study-skills-and-training/digital-skills/microsoft-azure) 🤖
 
+## Brazil · 1 school
+
+- **Centro Universitário de Lins**: [Azure Dev Tools for Teaching](https://unilins.edu.br/microsoft/) 🤖
+
 ## Canada · 2 schools
 
 - **British Columbia Institute of Technology**: [VMware](https://www.bcit.ca/it-services/for-students/student-discounts/) 🤖
@@ -150,6 +154,10 @@
 
 - **Universum International College**: [Azure for Education](https://www.universum-ks.org/en/student-life) 🤖
 
+## Mexico · 1 school
+
+- **Universidad Iberoamericana León**: [Azure DevOps Server](https://www.iberoleon.mx/asistencia/descarga-software) 🤖
+
 ## New Zealand · 1 school
 
 - **University of Canterbury**: [Microsoft Azure dev tools (CSSE papers)](https://www.canterbury.ac.nz/study/academic-study/engineering/schools-and-departments-engineering-forestry-product-design/computer-science-and-software-engineering-department/additional-resources/resources-for-students/microsoft-azure-dev-tools-for-teaching) 🤖
@@ -158,8 +166,9 @@
 
 - **Universidade do Porto**: [Azure Dev Tools for Teaching](https://www.up.pt/portal/en/updigital/software/community/) 🤖
 
-## Romania · 2 schools
+## Romania · 3 schools
 
+- **Politehnica University of Bucharest**: [VMware](https://upb.ro/ghiduri-studenti/) 🤖
 - **Transilvania University of Brasov**: [Azure Dev Tools for Teaching](https://unitbv.ro/servicii-it.html) 🤖
 - **West University of Timisoara**: [Microsoft Azure Dev Tools for Teaching](https://uvt.ro/educatie/facilitati-pentru-studenti/facilitati-it-pentru-studenti/) 🤖
 

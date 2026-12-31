@@ -1,0 +1,25 @@
+name = "Nizhny Novgorod State Technical University"
+country = "RU"
+website = "http://nntu.ru/"
+
+[[offers]]
+name = "Technical interview simulator (Тренажёр собеседований)"
+category = "career"
+summary = "Online simulator for practicing technical interviews with question banks, progress tracking, and weak/strong area analytics."
+who = "All NNTU students"
+how = "Follow the Career Center on VK and either MAX or Telegram, then email ck@nntu.ru with your full name, year and group."
+limits = "Access lasts until graduation."
+source = "https://www.nntu.ru/structure/view/podrazdeleniya/centr-karery"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling (Психологическое консультирование)"
+category = "health"
+summary = "Individual consultations with university psychologists for study adaptation, stress, relationships, career guidance, and time management."
+who = "NNTU students"
+how = "Email mol@nntu.ru to be assigned a specialist."
+limits = "In-person at Academic Building 1 (ul. Minina, 24)."
+source = "https://www.nntu.ru/content/studentam/psikhologicheskoe-konsultirovanie"
+checked = 2026-12-31
+found_by = "script"

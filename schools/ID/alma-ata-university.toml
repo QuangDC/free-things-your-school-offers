@@ -1,0 +1,14 @@
+name = "Alma Ata University"
+country = "ID"
+website = "https://almaata.ac.id"
+
+[[offers]]
+name = "Campus medical clinic (Alma Ata Medical Center)"
+category = "health"
+summary = "Free outpatient healthcare, pharmacy, simple lab tests, lactation room, and standby ambulance; inpatient claim up to Rp 2.5M at partner hospitals."
+who = "Alma Ata University students"
+how = "Visit AAMC (Mon–Fri 08:00–16:00, Sat 09:00–12:00) or use the standby ambulance in the UAA hall."
+limits = "Inpatient reimbursement up to Rp 2.5M at partner hospitals. Closed Sundays and Islamic holidays. Nutrition visits Mon and Thu 09:00–16:00."
+source = "https://kemahasiswaan.almaata.ac.id/kemahasiswaan-universitas-alma-ata/layanan-kesehatan-aamc"
+checked = 2026-12-31
+found_by = "script"

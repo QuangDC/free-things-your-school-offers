@@ -3,7 +3,7 @@
 
 **Good for:** Reading the news, checking your writing, citing sources, learning a language.
 
-301 offers · 243 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+324 offers · 264 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -203,11 +203,16 @@
 - **University of the Highlands and Islands**: [NVivo](https://www.uhi.ac.uk/en/lis/software-downloads/) 🤖
 - **University of Westminster**: [Grammarly Premium](https://www.westminster.ac.uk/current-students/news/hitting-snooze-on-revision-download-grammarly-premium-for-free) 🤖
 
-## Belgium · 1 school
+## Belgium · 2 schools
 
+- **University of Mons**: [MUMONS museum and activities](https://web.umons.ac.be/fr/nos-missions/vie-du-campus/) 🤖
 - **Université Libre de Bruxelles**: [French language courses (cours de français gratuits)](https://www.ulb.be/fr/international/etudiants-internationaux) 🤖
 
-## Canada · 12 schools
+## Brazil · 1 school
+
+- **Universidade Municipal de São Caetano do Sul**: [Altissia language courses](https://uscs.edu.br/vantagens-uscs/) 🤖
+
+## Canada · 13 schools
 
 - **Conestoga College**: [Grammarly](https://lib.conestogac.on.ca/grammarly) 🤖
 - **Keyano College**: [Read&Write](https://www.keyano.ca/student-services/our-campus/accessibility-services-and-academic-accommodations/adaptive-technology-schedule-iv-funding/) 🤖
@@ -216,6 +221,7 @@
 - **Nicola Valley Institute of Technology**: [Grammarly](https://www.nvit.ca/students/current-students/tech-access/) 🤖
 - **Simon Fraser University**: [Financial Times subscription](https://www.sfu.ca/gradstudies/life-community/guide.html)
 - **St. Paul University**: [Mango Languages online courses via library](https://ustpaul.ca/en/jean-leon-allie-library-and-archives/) 🤖
+- **St. Thomas University**: [Writing help (The Writing Centre)](https://stu.ca/studentlife/student-supports/) 🤖
 - **Télé-université, Université du Québec**: [NVivo](https://bibliotheque.teluq.ca/Ressources_Logiciels) 🤖
 - **University of British Columbia**: [Museum of Anthropology admission](https://moa.ubc.ca/faq/)
 - **University of King's College**: [Read&Write](https://libguides.ukings.ca/c.php?g=740427&p=5350557) 🤖
@@ -230,17 +236,20 @@
 
 - **University of Helsinki**: [Finnish language courses](https://www.helsinki.fi/en/admissions-and-education/international-students/student-life-helsinki/benefits-and-services-students)
 
-## France · 6 schools
+## France · 8 schools
 
 - **American Business School of Paris**: [KipUp](https://www.american-business-college-paris.com/student-life/student-services) 🤖
 - **Conservatoire National des Arts et Métiers**: [Arts et Métiers museum (Musée des Arts et Métiers)](https://culture.cnam.fr/) 🤖
 - **Ecole des Ingénieurs de la Ville de Paris**: [Theatre and museum outings (sorties gratuites)](http://www.eivp-paris.fr/campus-eivp/vie-etudiante-et-associative) 🤖
+- **Gustave Eiffel University**: [French language courses (FLE / FLS)](https://www.univ-gustave-eiffel.fr/international/etudiants-internationaux) 🤖
+- **University of Côte d'Azur**: [Language Resource Centers (Centres de Ressources en Langues)](https://univ-cotedazur.eu/developing-your-career/finding-or-changing-your-career-path) 🤖
 - **Université d'Angers**: [Anjou Inter Langues language courses](https://www.univ-angers.fr/fr/vous-etes/etudiant-e/enseignements-d-ouverture-optionnels-2.html) 🤖
 - **Université de Strasbourg**: [Self-access French learning (Pangloss language centre)](https://fle-iief.unistra.fr/formations/fle-en-licence-et-master/) 🤖
 - **Université Le Havre Normandie**: [French as a foreign language courses (FLE)](https://www.univ-lehavre.fr/fr/international/venir-au-havre/etudiants-internationaux/) 🤖
 
-## Germany · 4 schools
+## Germany · 5 schools
 
+- **Cologne University of Catholic Theology**: [German language support (Sprachenförderung)](https://www.khkt.de/campusleben/sprachenfoerderung) 🤖
 - **Evangelische Hochschule Hessen**: [Online language courses (Online-Sprachkurse)](https://www.eh-hessen.de/hochschule/einrichtungen/international-office/erasmus/studierende/auslandsstudium/) 🤖
 - **Friedrich-Schiller-Universität Jena**: [EndNote](https://wiki.uni-jena.de/spaces/URZ010SD/pages/22453199/Software+f%C3%BCr+Studierende+Promovenden) 🤖
 - **Hochschule Esslingen**: [Language courses (Sprachkurse)](https://www.hs-esslingen.de/internationales/wege-ins-ausland/freemover-und-kurzaufenthalte) 🤖
@@ -250,6 +259,14 @@
 
 - **Budapest University of Technology and Economics**: [Language courses (Nyelvtanulás)](https://www.bme.hu/BME-s-lettem) 🤖, [Műhely free university newspaper](https://www.bme.hu/BME-s-lettem) 🤖
 - **University of Debrecen**: [EndNote Web](https://lib.unideb.hu/en/reference-manager-softwares) 🤖
+
+## Indonesia · 1 school
+
+- **Multimedia Nusantara University**: [Kompas Data](https://studentaffairs.umn.ac.id/organisasi-mahasiswa/) 🤖
+
+## Iran · 1 school
+
+- **Urmia University**: [Grammarly](https://cl.urmia.ac.ir/fa) 🤖
 
 ## Ireland · 2 schools
 
@@ -262,18 +279,25 @@
 - **University of Campania Luigi Vanvitelli**: [Rosetta Stone language courses](https://unina2.it/index.php/en/international/services-for-foreign-students/language-courses-rosetta-stone-platform) 🤖
 - **University of Catania**: [Language courses (CLA)](https://www.unict.it/it/internazionale) 🤖
 
-## Japan · 10 schools
+## Japan · 13 schools
 
+- **Bunka Gakuen University**: [Bunka Gakuen Costume Museum (文化学園服飾博物館)](https://bwu.bunka.ac.jp/campus-life/facility.php) 🤖
 - **Chukyo University**: [Tokugawa Art Museum (徳川美術館)](https://www.chukyo-u.ac.jp/support/studentlife/a12.html) 🤖, [Nagoya City Museum (名古屋市博物館)](https://www.chukyo-u.ac.jp/support/studentlife/a12.html) 🤖
 - **Hiroshima International University**: [Yamato Museum (大和ミュージアム)](https://www.hirokoku-u.ac.jp:443/student/support/museum.html) 🤖
 - **Miyagi Gakuin Women's University**: [Miyagi Museum of Art (campus members)](https://www.mgu.ac.jp/campus/campuslife/campus_members/) 🤖
 - **Nagoya City University**: [Tokugawa Art Museum free entry (徳川美術館)](https://www.nagoya-cu.ac.jp/education/campus-life/museum/) 🤖, [Nagoya City Art Museum free entry (名古屋市美術館)](https://www.nagoya-cu.ac.jp/education/campus-life/museum/) 🤖
 - **Nagoya University**: [Tokugawa Art Museum free entry (徳川美術館)](https://www.nagoya-u.ac.jp/academics/campuslife/membership/index.html) 🤖
+- **Nagoya University of Arts and Sciences**: [Tokugawa Art Museum (徳川美術館)](http://www.nuas.ac.jp/profile/campuslife/membership/index.html) 🤖
 - **Niigata University of International and Information Studies**: [Nikkei Asia](https://cc.nuis.ac.jp/library/) 🤖
 - **Sanyo Gakuen University**: [Okayama Prefectural Museum of Art (岡山県立美術館)](https://www.sguc.ac.jp/student/lifesupport/) 🤖, [Okayama Prefectural Museum (岡山県立博物館)](https://www.sguc.ac.jp/student/lifesupport/) 🤖
 - **Tenri University**: [EndNote Fusion](https://www.tenri-u.ac.jp/library/) 🤖
 - **The University of Tokyo**: [National museums' permanent collections](https://www.u-tokyo.ac.jp/ja/students/facility/h17.html)
+- **Tokyo University of Marine Science and Technology**: [National Museum of Nature and Science](https://www.kaiyodai.ac.jp/campuslife/fee/) 🤖, [National Art Museums Campus Members](https://www.kaiyodai.ac.jp/campuslife/fee/) 🤖
 - **Toyohashi University of Technology**: [Japanese language courses](https://www.tut.ac.jp/english/student/studentlife/language.html) 🤖
+
+## Mexico · 1 school
+
+- **Universidad Iberoamericana León**: [Language advising (Asesorías personalizadas)](https://www.iberoleon.mx/idiomas) 🤖
 
 ## Netherlands · 1 school
 
@@ -286,9 +310,10 @@
 - **University of Canterbury**: [Read & Write support software](https://www.canterbury.ac.nz/study/study-support-info/study-support/assistive-technology/assistive-technologies)
 - **University of Otago**: [EndNote and Microsoft 365](https://ask.otago.ac.nz/knowledgebase/article/KA-10001984/en-us)
 
-## Norway · 1 school
+## Norway · 2 schools
 
 - **NLA University College**: [EndNote](https://www.nla.no/en/for-students/it-services-and-tools/networking-and-software) 🤖
+- **Oslo Metropolitan University**: [EndNote](https://student.oslomet.no/programvare) 🤖, [NVivo](https://student.oslomet.no/programvare) 🤖
 
 ## Poland · 2 schools
 
@@ -299,25 +324,48 @@
 
 - **Universidade do Porto**: [EndNote](https://www.up.pt/portal/en/updigital/software/community/) 🤖
 
-## Russia · 2 schools
+## Russia · 3 schools
 
 - **Adyghe State University**: [Museum and KVN tickets (профсоюз студентов)](https://www.adygnet.ru/zhizn-v-agu/studencheskie-obedineniya-i-podrazdeleniya/profsoyuznaya-organizatsiya-studentov/) 🤖
 - **Moscow Technical University of Communications and Informatics**: [Museum visits (бесплатного посещения музеев)](https://mtuci.ru/students/) 🤖
+- **Udmurt State University**: [Russian language course (Русский как иностранный)](https://udsu.ru/international/students/studentam-iz-partnerskih-vuzov) 🤖
 
 ## Saudi Arabia · 2 schools
 
 - **Dar Al-Hekma University**: [Speech, language and hearing clinic](https://www.dah.edu.sa/en/student-life/Pages/Academic-Support-and-Wellness.aspx) 🤖
 - **Taibah University**: [EndNote](https://www.taibahu.edu.sa/campus-life/libraries) 🤖
 
+## South Africa · 1 school
+
+- **University of the Free State**: [Grammarly](https://www.ufs.ac.za/centreforgraduatesupport/postgraduate-resources) 🤖
+
+## Spain · 1 school
+
+- **Universidad Complutense de Madrid**: [Spanish language course](https://www.ucm.es/english/free-spanish-course) 🤖
+
+## Sweden · 1 school
+
+- **Malmö University**: [EndNote](https://student.mau.se/stod/it-service/program-och-tjanster/) 🤖
+
 ## Switzerland · 2 schools
 
 - **EHL Hospitality Business School**: [Writing Center](https://www.ehl.edu/en/life-at-ehl/wellbeing-and-support) 🤖
 - **HES-SO : UAS Western Switzerland**: [Hémisphères Magazine](https://www.hes-so.ch/la-hes-so/etudier-a-la-hes-so/services-aux-etudiant-es/offres-et-bons-plans) 🤖, [Bilan Campus](https://www.hes-so.ch/la-hes-so/etudier-a-la-hes-so/services-aux-etudiant-es/offres-et-bons-plans) 🤖
 
-## Taiwan · 1 school
+## Taiwan · 2 schools
 
+- **Meiho University**: [The New York Times](https://library.meiho.edu.tw/p/406-1014-67093,r11.php?Lang=zh-tw) 🤖
 - **National Chiayi University**: [The New York Times](https://website.ncyu.edu.tw/lib/) 🤖
 
 ## Türkiye · 1 school
 
 - **Yozgat Bozok University**: [Online Turkish Sign Language courses (TİD)](https://bozok.edu.tr/birim/eob) 🤖
+
+## Uzbekistan · 2 schools
+
+- **Central Asian University**: [Foreign language courses (Arabic, Korean, Russian)](https://centralasian.uz/swdd) 🤖
+- **Central Asian University of Environmental and Climate Change Studies (Green University)**: [English language courses](https://greenuniversity.uz/club-courses) 🤖
+
+## Vietnam · 1 school
+
+- **Thai Binh Duong University**: [Second foreign language courses (Học ngoại ngữ 2)](https://tbd.edu.vn/nganh-hoc/ky-thuat-phan-mem/) 🤖

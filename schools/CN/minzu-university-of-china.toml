@@ -1,0 +1,13 @@
+name = "Minzu University of China"
+country = "CN"
+website = "https://www.muc.edu.cn/"
+
+[[offers]]
+name = "Career headshot photos (免费工作照)"
+category = "career"
+summary = "Free job-application headshot photos offered alongside interview booths, suit borrowing, and mailing support."
+who = "Minzu University of China students"
+how = "Access through the university Career Services office (招生就业工作处)."
+source = "https://www.muc.edu.cn/zsjy/jy/jyfw.htm"
+checked = 2026-12-31
+found_by = "script"

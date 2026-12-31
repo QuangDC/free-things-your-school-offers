@@ -1,0 +1,14 @@
+name = "Siberian Law University"
+country = "RU"
+website = "https://siblu.ru/"
+
+[[offers]]
+name = "Virtual library reference service"
+category = "library"
+summary = "Students can submit questions to the library's virtual reference service and receive a reply by email."
+who = "Library users, including university students."
+how = "Submit a question using the virtual reference form."
+limits = "Replies within three working days. Thematic bibliographies include up to 10–15 references. Full texts are unavailable."
+source = "https://siblu.ru/structure/library/virtual-spravka"
+checked = 2026-12-31
+found_by = "script"

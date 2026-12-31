@@ -1,0 +1,135 @@
+name = "Seoul National University"
+country = "KR"
+website = "http://www.snu.ac.kr/"
+
+[[offers]]
+name = "Windows"
+category = "software"
+summary = "Campus-licensed Windows software for education, research, and administrative work."
+who = "SNU campus members, including students."
+how = "On campus, sign in to MySNU and download the campus-licensed software."
+source = "https://www.snu.ac.kr/campuslife/aid/it"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Hancom Hangul"
+category = "software"
+summary = "Campus-licensed Hancom Hangul word processor."
+who = "SNU campus members, including students."
+how = "On campus, sign in to MySNU and download the campus-licensed software."
+source = "https://www.snu.ac.kr/campuslife/aid/it"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Microsoft Office"
+category = "software"
+summary = "Campus-licensed Microsoft Office software for education, research, and administrative work."
+who = "SNU campus members, including students."
+how = "On campus, sign in to MySNU and download the campus-licensed software."
+source = "https://www.snu.ac.kr/campuslife/aid/it"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "V3"
+category = "software"
+summary = "Campus-licensed V3 software for education, research, and administrative work."
+who = "SNU campus members, including students."
+how = "On campus, sign in to MySNU and download the campus-licensed software."
+source = "https://www.snu.ac.kr/campuslife/aid/it"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "ALTools"
+category = "software"
+summary = "Campus-licensed ALTools pack, including ALZip, ALSee, and ALPDF."
+who = "SNU campus members, including students."
+how = "On campus, sign in to MySNU and download the campus-licensed software."
+source = "https://www.snu.ac.kr/campuslife/aid/it"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "SPSS"
+category = "software"
+summary = "Campus-licensed statistical software for education, research, and administrative work."
+who = "SNU campus members, including students."
+how = "On campus, sign in to MySNU and download the campus-licensed software."
+source = "https://www.snu.ac.kr/campuslife/aid/it"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "SAS"
+category = "software"
+summary = "Campus-licensed statistical software for education, research, and administrative work."
+who = "SNU campus members, including students."
+how = "On campus, sign in to MySNU and download the campus-licensed software."
+source = "https://www.snu.ac.kr/campuslife/aid/it"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Stata"
+category = "software"
+summary = "Campus-licensed statistical software for education, research, and administrative work."
+who = "SNU campus members, including students."
+how = "On campus, sign in to MySNU and download the campus-licensed software."
+source = "https://www.snu.ac.kr/campuslife/aid/it"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "MATLAB"
+category = "software"
+summary = "Campus-licensed MATLAB software for education, research, and administrative work."
+who = "SNU campus members, including students."
+how = "On campus, sign in to MySNU and download the campus-licensed software."
+source = "https://www.snu.ac.kr/campuslife/aid/it"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "ChemDraw"
+category = "software"
+summary = "Campus-licensed ChemDraw software for education, research, and administrative work."
+who = "SNU campus members, including students."
+how = "On campus, sign in to MySNU and download the campus-licensed software."
+source = "https://www.snu.ac.kr/campuslife/aid/it"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Student health screening"
+category = "health"
+summary = "Students can receive a health screening once per year."
+who = "Seoul National University students."
+how = "Book an appointment online."
+limits = "One screening per year."
+source = "https://www.snu.ac.kr/campuslife/aid/health/hospital1"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "CPR training"
+category = "health"
+summary = "Recurring CPR training with an SNU completion certificate and a Korean Association of Cardiopulmonary Resuscitation certificate."
+who = "Students and campus community members."
+how = "Book a training session online."
+limits = "One free training per year."
+source = "https://www.snu.ac.kr/campuslife/aid/health/hospital1"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Assistive learning equipment"
+category = "hardware"
+summary = "Learning aids and assistive technology devices are loaned at no cost."
+who = "Students registered with disability support services."
+how = "Request equipment through the university disability support service."
+source = "https://www.snu.ac.kr/campuslife/aid/disabled"
+checked = 2026-12-31
+found_by = "script"

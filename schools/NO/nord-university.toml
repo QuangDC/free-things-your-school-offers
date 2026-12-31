@@ -1,0 +1,14 @@
+name = "Nord University"
+country = "NO"
+website = "https://www.nord.no/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free access to the Microsoft Office suite (Word, Excel, PowerPoint, Outlook, OneNote, OneDrive, Teams) online or installed on personal devices."
+who = "Enrolled Nord University students"
+how = "Go to o365.nord.no to download and install the Office suite or access Office Online."
+limits = "Must buy your own subscription after you finish your studies."
+source = "https://www.nord.no/en/student/student-tools/it-helpdesk/how-to-access-microsoft-365"
+checked = 2026-12-31
+found_by = "script"

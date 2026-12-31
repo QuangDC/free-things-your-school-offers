@@ -1,0 +1,13 @@
+name = "University of Côte d'Azur"
+country = "FR"
+website = "https://univ-cotedazur.eu/"
+
+[[offers]]
+name = "Language Resource Centers (Centres de Ressources en Langues)"
+category = "learning"
+summary = "Free access to all language learning resources at 7 Language Resource Centers (CRL) across 7 campuses."
+who = "Université Côte d'Azur students"
+how = "Visit one of the campus Language Resource Centers (CRL)."
+source = "https://univ-cotedazur.eu/developing-your-career/finding-or-changing-your-career-path"
+checked = 2026-12-31
+found_by = "script"

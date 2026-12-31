@@ -1,0 +1,34 @@
+name = "South Eastern Finland University of Applied Sciences"
+country = "FI"
+website = "http://www.xamk.fi/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Microsoft 365 apps (Word, Excel, PowerPoint, OneDrive, etc.) for students to install on their personal computers."
+who = "Xamk students"
+how = "Sign in at portal.office.com with your long Xamk username and password, then select Apps > All Apps."
+limits = "Students are responsible for lawful licensing on their own device."
+source = "https://www.xamk.fi/koulutus/opiskelijalle/uusi-opiskelija/oman-tietokoneen-laitesuositus/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "IBM SPSS"
+category = "software"
+summary = "IBM SPSS statistical software provided free of charge for student coursework."
+who = "Xamk students"
+limits = "Students are responsible for lawful licensing on their own device."
+source = "https://www.xamk.fi/koulutus/opiskelijalle/uusi-opiskelija/oman-tietokoneen-laitesuositus/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Autodesk software"
+category = "software"
+summary = "Autodesk products provided free of charge for student coursework."
+who = "Xamk students"
+limits = "Students are responsible for lawful licensing on their own device."
+source = "https://www.xamk.fi/koulutus/opiskelijalle/uusi-opiskelija/oman-tietokoneen-laitesuositus/"
+checked = 2026-12-31
+found_by = "script"

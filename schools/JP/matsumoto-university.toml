@@ -1,0 +1,25 @@
+name = "Matsumoto University"
+country = "JP"
+website = "http://www.matsumoto-u.ac.jp/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Word, Excel, PowerPoint, and other Microsoft 365 apps usable on personal laptops, smartphones, and iPads."
+who = "Enrolled Matsumoto University students"
+how = "Sign in with the student Microsoft 365 account issued by the university."
+limits = "Valid while enrolled only."
+source = "http://www.matsumoto-u.ac.jp/introduction/support/information/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Laptops for students"
+category = "hardware"
+summary = "Loaner laptops available for same-day to 1-week borrowing (long breaks announced separately)."
+who = "Matsumoto University students"
+how = "Borrow through the university Information Center (Building 2, 1F)."
+limits = "Same day to 1 week max. Late fee 500 yen/day. Data resets on shutdown; save to OneDrive or USB. Use AC adapter."
+source = "http://www.matsumoto-u.ac.jp/introduction/support/information/"
+checked = 2026-12-31
+found_by = "script"

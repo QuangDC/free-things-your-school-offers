@@ -1,0 +1,13 @@
+name = "State University of Land Use Planning"
+country = "RU"
+website = "http://www.guz.ru/"
+
+[[offers]]
+name = "Career consultations (Карьерные консультации)"
+category = "career"
+summary = "Free individual career consultations and help with career planning and choosing study programs."
+who = "Students and graduates with disabilities (OVZ)"
+limits = "Listed under support for students and graduates with disabilities."
+source = "https://www.guz.ru/sveden/objects/"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,13 @@
+name = "Chelyabinsk State University"
+country = "RU"
+website = "http://www.csu.ru/"
+
+[[offers]]
+name = "Legal help (Бесплатная юридическая консультация)"
+category = "other"
+summary = "Free legal consultations on student life, including student rights issues such as unlawful expulsion or dormitory eviction."
+who = "Chelyabinsk State University students"
+how = "Contact the Student Union (Profkom)."
+source = "https://www.csu.ru:443/student-life/profcom/"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,13 @@
+name = "Niigata University of Rehabilitation"
+country = "JP"
+website = "http://nur.ac.jp/"
+
+[[offers]]
+name = "Shuttle bus (無料スクールバス)"
+category = "transport"
+summary = "Free school bus running morning, noon, and evening between Murakami/Sakamachi stations, nearby apartments, and campus."
+who = "Niigata University of Rehabilitation students"
+how = "Board at stops along the Murakami Station or Sakamachi Station routes."
+source = "https://nur.ac.jp/campus_life/school_bus/"
+checked = 2026-12-31
+found_by = "script"

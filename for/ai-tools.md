@@ -3,7 +3,7 @@
 
 **Good for:** Explaining, summarising, coding help. Check your course rules first.
 
-114 offers · 105 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+120 offers · 110 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -96,6 +96,10 @@
 - **University of Wolverhampton**: [Microsoft Copilot](https://www.wlv.ac.uk/its/get-your-digital-on/microsoft-365/copilot-chat/) 🤖
 - **University of York**: [Google Gemini](https://www.york.ac.uk/about/ai/education/) 🤖
 
+## Austria · 1 school
+
+- **University of Graz**: [StudiGPT](https://www.uni-graz.at/de/studium/rund-ums-studium/it-services/) 🤖
+
 ## Canada · 6 schools
 
 - **Conestoga College**: [Grammarly](https://lib.conestogac.on.ca/grammarly) 🤖
@@ -109,14 +113,17 @@
 
 - **Shanghai Jiao Tong University**: [Qwen Office AI credits (千问办公)](https://net.sjtu.edu.cn/) 🤖
 
-## Germany · 2 schools
+## Germany · 4 schools
 
+- **Catholic University of Applied Social Sciences**: [KISSKI Chat-AI](https://www.khsb-berlin.de/hochschule/service/digitale-tools-und-it/digitaler-snack.html) 🤖
 - **Hochschule Wismar**: [KI-Chat (open source)](https://www.hs-wismar.de/hochschule/einrichtungen/itsmz/it-info/) 🤖
+- **Katholische Hochschule Nordrhein-Westfalen**: [LibreChat](https://katho-nrw.de/studium/innovative-lehre/digitale-angebote) 🤖, [Transcribe](https://katho-nrw.de/studium/innovative-lehre/digitale-angebote) 🤖
 - **Tierärztliche Hochschule Hannover**: [Chat AI](https://www.tiho-hannover.de/universitaet/verwaltung/it-service/academic-cloud) 🤖
 
-## Iran · 1 school
+## Iran · 2 schools
 
 - **Tarbiat Modares University**: [SCiNiTo](https://res.modares.ac.ir/res/managements/library) 🤖
+- **Urmia University**: [Grammarly](https://cl.urmia.ac.ir/fa) 🤖
 
 ## Ireland · 2 schools
 
@@ -151,6 +158,10 @@
 ## Portugal · 1 school
 
 - **Universidade do Porto**: [Google Gemini for Education](https://www.up.pt/portal/pt/updigital/software/sistemas-inteligencia-artificial-generativa/) 🤖, [Microsoft Copilot](https://www.up.pt/portal/en/updigital/software/generative-artificial-intelligence-systems/) 🤖, [IAedu](https://www.up.pt/portal/en/updigital/software/generative-artificial-intelligence-systems/) 🤖
+
+## South Africa · 1 school
+
+- **University of the Free State**: [Grammarly](https://www.ufs.ac.za/centreforgraduatesupport/postgraduate-resources) 🤖
 
 ## Spain · 1 school
 

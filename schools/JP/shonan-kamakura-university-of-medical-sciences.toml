@@ -1,0 +1,14 @@
+name = "Shonan Kamakura University of Medical Sciences"
+country = "JP"
+website = "https://www.sku.ac.jp/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free counselling room located on the 1st floor next to the office and health room."
+who = "Shonan Kamakura University of Medical Sciences students"
+how = "Email yoyaku@sku.ac.jp to book (walk-ins accepted, appointments prioritized)."
+limits = "Appointments get priority. Tue–Wed 8:30–15:00, Thu 11:00–18:30 with last check-in at 17:30."
+source = "https://www.sku.ac.jp/counseling_room/"
+checked = 2026-12-31
+found_by = "script"

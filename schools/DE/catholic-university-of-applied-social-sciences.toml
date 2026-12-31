@@ -1,0 +1,13 @@
+name = "Catholic University of Applied Social Sciences"
+country = "DE"
+website = "https://www.khsb-berlin.de/"
+
+[[offers]]
+name = "KISSKI Chat-AI"
+category = "ai"
+summary = "Free, GDPR-compliant AI chat platform providing access to 12 open-source LLMs (including DeepSeek) without storing prompts."
+who = "KHSB students and staff"
+how = "Choose Federated Login (Föderierte Anmeldung), select KHSB, and sign in with your university email credentials."
+source = "https://www.khsb-berlin.de/hochschule/service/digitale-tools-und-it/digitaler-snack.html"
+checked = 2026-12-31
+found_by = "script"

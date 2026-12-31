@@ -1,0 +1,14 @@
+name = "Universidad María Auxiliadora"
+country = "PE"
+website = "https://uma.edu.pe/"
+
+[[offers]]
+name = "Counselling (Consejería Psicológica)"
+category = "health"
+summary = "Free, strictly confidential psychological guidance, counselling, and evaluation."
+who = "UMA students and university community members"
+how = "Contact the Office of University Welfare (OBU)."
+limits = "If specialized treatment is needed beyond OBU scope, students are referred externally."
+source = "https://uma.edu.pe/bienestar-universitario/"
+checked = 2026-12-31
+found_by = "script"

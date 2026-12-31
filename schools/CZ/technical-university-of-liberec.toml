@@ -1,0 +1,30 @@
+name = "Technical University of Liberec"
+country = "CZ"
+website = "http://www.tul.cz/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Microsoft Office 365 suite for all students."
+who = "All Technical University of Liberec students"
+source = "https://www.tul.cz/studenti/sluzby-studentum/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "MATLAB"
+category = "software"
+summary = "Free access to MATLAB software for all students."
+who = "All Technical University of Liberec students"
+source = "https://www.tul.cz/studenti/sluzby-studentum/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Simulink"
+category = "software"
+summary = "Free access to Simulink software for all students."
+who = "All Technical University of Liberec students"
+source = "https://www.tul.cz/studenti/sluzby-studentum/"
+checked = 2026-12-31
+found_by = "script"

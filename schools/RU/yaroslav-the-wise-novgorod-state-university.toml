@@ -1,0 +1,24 @@
+name = "Yaroslav-the-Wise Novgorod State University"
+country = "RU"
+website = "http://www.novsu.ru/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Microsoft Office 365 suite downloadable to personal computers."
+who = "Students and staff of Novgorod State University"
+how = "Download via the portal link and activate with your login@std.novsu.ru email and portal password."
+source = "https://portal.novsu.ru/office365/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Sanatorium-preventorium stay (Санаторий-профилакторий)"
+category = "health"
+summary = "Free stay at the university's sanatorium-preventorium health centre."
+who = "State-funded (budget) NovSU students"
+how = "Apply in room 6229 at 1 Sashi Ustinova St. Provide a passport, insurance policy, SNILS, medical certificate and sanatorium card."
+limits = "1-2 times per year; free for state-funded students only."
+source = "https://www.novsu.ru/study/medical_centers/"
+checked = 2026-12-31
+found_by = "script"

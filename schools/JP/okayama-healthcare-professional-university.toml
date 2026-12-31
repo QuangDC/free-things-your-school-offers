@@ -1,0 +1,13 @@
+name = "Okayama Healthcare Professional University"
+country = "JP"
+website = "https://opu.ac.jp"
+
+[[offers]]
+name = "Practical English lessons (実践英語レッスン)"
+category = "learning"
+summary = "Free conversational English lessons taught by native instructors."
+who = "Okayama Healthcare Professional University students who opt in"
+limits = "Optional (for interested students only)."
+source = "https://opu.ac.jp/facility/"
+checked = 2026-12-31
+found_by = "script"

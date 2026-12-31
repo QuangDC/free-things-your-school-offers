@@ -1,0 +1,13 @@
+name = "Katholische Stiftungshochschule München"
+country = "DE"
+website = "https://www.ksh-muenchen.de/"
+
+[[offers]]
+name = "Counselling (Psychosoziale Beratung)"
+category = "health"
+summary = "Free, confidential, and optionally anonymous psychosocial counselling for study stress, relationships, anxiety, depression, addiction, or integration issues."
+who = "All KSH München students"
+how = "Contact the Psychosoziale Beratung service via the university page."
+source = "https://www.ksh-muenchen.de/psychosoziale-beratung"
+checked = 2026-12-31
+found_by = "script"

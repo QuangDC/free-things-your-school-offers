@@ -1,0 +1,23 @@
+name = "Centro Universitário Filadélfia"
+country = "BR"
+website = "http://www.unifil.br"
+
+[[offers]]
+name = "Red Hat Academy courses (RH124 & CL110)"
+category = "learning"
+summary = "Free 60-hour Red Hat RH124 System Administration I and CL110 Open Stack Administration I courses; top 10 students/year may get free exam vouchers."
+who = "Undergraduate Software Engineering students at UniFil"
+limits = "60 hours per course. Availability depends on infrastructure upgrades. Up to 10 top students each year may receive certification vouchers."
+source = "https://unifil.br/presencial/engenharia-de-software-bacharelado/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "ISTQB CTFL exam nominations"
+category = "career"
+summary = "Free nominations to sit the ISTQB CTFL software testing certification exam via the ABRAMTI partnership."
+who = "UniFil Software Engineering students"
+limits = "Only 3 free nominations per exam date."
+source = "https://unifil.br/presencial/engenharia-de-software-bacharelado/"
+checked = 2026-12-31
+found_by = "script"

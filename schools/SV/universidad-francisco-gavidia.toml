@@ -1,0 +1,14 @@
+name = "Universidad Francisco Gavidia"
+country = "SV"
+website = "http://www.ufg.edu.sv/"
+
+[[offers]]
+name = "Counselling (Clínica Psicológica)"
+category = "health"
+summary = "Free psychological support, counseling, and professional treatment at the campus Psychological Clinic."
+who = "UFG educational community (students and staff) and the general public"
+how = "Visit Classroom Building D, Ground Floor, UFG Campus (Avenida Olímpica, San Salvador) or call 2279-0698."
+limits = "Monday–Friday 8 am–noon and 1–5 pm, Saturday 8 am–noon."
+source = "https://ufg.edu.sv/vida-estudiantil"
+checked = 2026-12-31
+found_by = "script"

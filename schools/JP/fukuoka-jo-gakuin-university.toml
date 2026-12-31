@@ -1,0 +1,14 @@
+name = "Fukuoka Jo Gakuin University"
+country = "JP"
+website = "http://www.fukujo.ac.jp/university/"
+
+[[offers]]
+name = "Interlibrary loan & copying (文献複写・貸借依頼)"
+category = "library"
+summary = "Free article copying and book borrowing requests from other libraries via MyLibrary."
+who = "Fukuoka Jo Gakuin University undergraduate and graduate students"
+how = "Submit a copying or loan request through MyLibrary."
+limits = "For study and research purposes only. Requests cannot be canceled once sent to the other library."
+source = "https://www.fukujo.ac.jp/university/facility/library/guide"
+checked = 2026-12-31
+found_by = "script"

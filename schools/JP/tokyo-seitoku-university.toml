@@ -1,0 +1,14 @@
+name = "Tokyo Seitoku University"
+country = "JP"
+website = "http://www.tsu.ac.jp"
+
+[[offers]]
+name = "Period products (生理用ナプキン)"
+category = "health"
+summary = "Free sanitary pads provided at the campus health room as part of sudden-illness support."
+who = "Tokyo Seitoku University students"
+how = "Ask at the Health Room (保健室) during opening hours."
+limits = "Health room opening hours only; max 2 pads per person, once per day."
+source = "https://www.tsu.ac.jp/campuslife/healthroom/"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,14 @@
+name = "Health Science University"
+country = "JP"
+website = "http://www.kenkoudai.ac.jp/"
+
+[[offers]]
+name = "Shuttle bus (無料のスクールバス)"
+category = "transport"
+summary = "Shuttle bus running between student apartments and the university on class schedules, with extra exam-period buses."
+who = "Students in the Faculty of Health Sciences"
+how = "Board according to the posted school bus timetable."
+limits = "Faculty of Health Sciences only."
+source = "https://www.kenkoudai.ac.jp/campus_life/21218/"
+checked = 2026-12-31
+found_by = "script"

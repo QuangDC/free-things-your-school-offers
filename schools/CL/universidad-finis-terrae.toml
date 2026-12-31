@@ -1,0 +1,25 @@
+name = "Universidad Finis Terrae"
+country = "CL"
+website = "https://finis.cl/"
+
+[[offers]]
+name = "Printing"
+category = "printing"
+summary = "320 free print pages per semester in the university computer labs."
+who = "All Universidad Finis Terrae students"
+how = "Use the university computer labs during operating hours (Mon–Fri 8:30–21:45, Sat 8:30–14:00)."
+limits = "320 prints per semester; unused prints do not roll over."
+source = "https://finis.cl/estudiantes/recursos-estudiantiles/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling (Consejerías en Salud Mental)"
+category = "health"
+summary = "Free mental health counselling offering emotional support, psychoeducation, and academic/personal strategies."
+who = "Universidad Finis Terrae students only"
+how = "Book an appointment via the Student Wellness page."
+limits = "Up to 4 sessions; external referral offered if continued treatment is needed."
+source = "https://finis.cl/vida-estudiantil/bienestar-estudiantil/"
+checked = 2026-12-31
+found_by = "script"

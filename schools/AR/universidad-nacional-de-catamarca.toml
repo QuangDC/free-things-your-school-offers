@@ -1,0 +1,13 @@
+name = "Universidad Nacional de Catamarca"
+country = "AR"
+website = "http://www.unca.edu.ar/"
+
+[[offers]]
+name = "Campus medical care (Atención médica gratuita)"
+category = "health"
+summary = "Free medical care alongside physical and psychological health promotion programs."
+who = "Universidad Nacional de Catamarca students"
+how = "Contact the Secretariat of Student Welfare at Av. Maximio Victoria 55, 2nd floor."
+source = "https://www.unca.edu.ar/bienestar"
+checked = 2026-12-31
+found_by = "script"

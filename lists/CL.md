@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Chile
 
-**17 offers · 8 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**20 offers · 10 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
@@ -11,5 +11,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[Universidad de los Andes, Chile](CL/universidad-de-los-andes-chile.md)** · 2 offers
 - **[Universidad de Talca](CL/universidad-de-talca.md)** · 1 offer
 - **[Universidad de Tarapacá](CL/universidad-de-tarapaca.md)** · 2 offers
+- **[Universidad Finis Terrae](CL/universidad-finis-terrae.md)** · 2 offers
 - **[Universidad Mayor](CL/universidad-mayor.md)** · 2 offers
 - **[Universidad Tecnológica Metropolitana](CL/universidad-tecnologica-metropolitana.md)** · 4 offers
+- **[University of O'Higgins](CL/university-of-o-higgins.md)** · 1 offer

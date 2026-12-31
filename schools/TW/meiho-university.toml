@@ -1,0 +1,14 @@
+name = "Meiho University"
+country = "TW"
+website = "http://www.meiho.edu.tw/"
+
+[[offers]]
+name = "The New York Times"
+category = "news"
+summary = "Students can create a free personal account through the university email pass program."
+who = "Meiho University students with a school email address."
+how = "Register at nytimes.com/passes with a school email and set a password."
+limits = "Available through December 31, 2027."
+source = "https://library.meiho.edu.tw/p/406-1014-67093,r11.php?Lang=zh-tw"
+checked = 2026-12-31
+found_by = "script"

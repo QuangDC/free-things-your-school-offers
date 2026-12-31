@@ -1,0 +1,23 @@
+name = "The Future University"
+country = "SD"
+website = "http://fu.edu.sd/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free, strictly confidential counselling for personal issues, depression, anxiety or stress."
+who = "All students of The Future University"
+how = "Contact Student Affairs at The Future University."
+source = "https://fu.edu.sd/Student-Affairs"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "English and math crash courses"
+category = "learning"
+summary = "Free crash courses in English and mathematics offered before the regular semester begins."
+who = "Students starting at The Future University"
+limits = "Held before the regular semester begins."
+source = "https://fu.edu.sd/Student-Affairs"
+checked = 2026-12-31
+found_by = "script"

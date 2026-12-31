@@ -1,0 +1,14 @@
+name = "Universitas Pancasakti Tegal"
+country = "ID"
+website = "https://upstegal.ac.id/"
+
+[[offers]]
+name = "Student health clinic"
+category = "health"
+summary = "The university polyclinic provides free health care to students."
+who = "Pancasakti University Tegal students, faculty, and staff."
+how = "Visit the university polyclinic on campus."
+limits = "The clinic also serves the general public."
+source = "https://upstegal.ac.id/akademik/fasilitas"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,14 @@
+name = "Gyeonggi University of Science and Technology"
+country = "KR"
+website = "http://www.gtec.ac.kr/"
+
+[[offers]]
+name = "Counselling & psychological testing"
+category = "health"
+summary = "Free, confidential counselling and psychological testing at the campus counselling centre."
+who = "Gyeonggi University of Science and Technology students"
+how = "Visit Student Union 3rd floor (D316) or call 031-496-4610 to book an appointment."
+limits = "Semester hours 9:30–18:00. Vacation hours 9:30–15:30."
+source = "https://www.gtec.ac.kr/cms/FrCon/index.do?MENU_ID=970"
+checked = 2026-12-31
+found_by = "script"

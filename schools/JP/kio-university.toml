@@ -1,0 +1,13 @@
+name = "Kio University"
+country = "JP"
+website = "http://www.kio.ac.jp/"
+
+[[offers]]
+name = "Aptitude test prep (適性検査対策)"
+category = "career"
+summary = "Free aptitude test preparation and practice exam to analyze weak areas for job hunting."
+who = "Kio University students"
+how = "Take it through the university career support service."
+source = "https://www.kio.ac.jp/career/support/career/"
+checked = 2026-12-31
+found_by = "script"

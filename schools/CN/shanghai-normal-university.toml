@@ -1,0 +1,14 @@
+name = "Shanghai Normal University"
+country = "CN"
+website = "http://www.shnu.edu.cn"
+
+[[offers]]
+name = "NoteExpress"
+category = "software"
+summary = "Free library group edition of NoteExpress reference management software that integrates with Microsoft Word."
+who = "Shanghai Normal University library users (students and staff)"
+how = "Download the group edition (集团版) on the site, enter 上海师范大学图书馆版, and register a personal account."
+limits = "Close antivirus software and Word before installing."
+source = "https://lib.shnu.edu.cn/a0/b2/c32823a827570/page.htm"
+checked = 2026-12-31
+found_by = "script"

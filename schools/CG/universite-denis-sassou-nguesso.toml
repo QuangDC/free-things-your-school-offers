@@ -1,0 +1,34 @@
+name = "Université Denis Sassou Nguesso"
+country = "CG"
+website = "https://www.udsn.cg/"
+
+[[offers]]
+name = "Student medical consultations"
+category = "health"
+summary = "Medical consultations are free at the university medical center."
+who = "UDSN students and staff."
+how = "Visit the university medical center."
+limits = "External patients are charged."
+source = "https://www.udsn.cg/une-antenne-medicale-a-luniversite-denis-sassou-nguesso/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Nursing care"
+category = "health"
+summary = "Nursing care is provided free at the university medical center."
+who = "UDSN students and staff."
+how = "Visit the university medical center."
+source = "https://www.udsn.cg/une-antenne-medicale-a-luniversite-denis-sassou-nguesso/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Pharmaceutical products"
+category = "health"
+summary = "Pharmaceutical products are provided free at the university medical center."
+who = "UDSN students and staff."
+how = "Visit the university medical center."
+source = "https://www.udsn.cg/une-antenne-medicale-a-luniversite-denis-sassou-nguesso/"
+checked = 2026-12-31
+found_by = "script"

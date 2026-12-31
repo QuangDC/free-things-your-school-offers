@@ -1,0 +1,13 @@
+name = "Senri Kinran University"
+country = "JP"
+website = "https://www.kinran.ac.jp/"
+
+[[offers]]
+name = "Teacher and civil service exam courses"
+category = "learning"
+summary = "The university provides free exam preparation courses and classes for teaching and public service careers."
+who = "Students interested in teaching or public service careers."
+how = "Contact the Teacher Support Office."
+source = "https://www.kinran.ac.jp/campus/facilities.html"
+checked = 2026-12-31
+found_by = "script"

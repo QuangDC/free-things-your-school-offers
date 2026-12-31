@@ -3,7 +3,7 @@
 
 **Good for:** Following markets and companies, learning job skills. For Excel and PowerPoint, see Papers, notes and storage.
 
-269 offers · 244 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+270 offers · 245 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -254,6 +254,10 @@
 
 - **Pontificia Universidad Católica Madre y Maestra**: [Coursera courses (student licence)](https://bienestar-estudiantil.pucmm.edu.do/servicios/beneficios-estudiantiles/) 🤖
 - **Universidad Iberoamericana**: [Canva for Education](https://www.unibe.edu.do/direccion-de-tecnologias-de-la-informacion-y-la-comunicacion-tic/) 🤖
+
+## Egypt · 1 school
+
+- **Alamein International University**: [Coursera](https://aiu.edu.eg/coursera-partnership/) 🤖
 
 ## France · 1 school
 

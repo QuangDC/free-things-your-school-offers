@@ -3,7 +3,7 @@
 
 **Good for:** Someone to talk to, check-ups, a place to exercise, period products.
 
-1640 offers · 1339 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+1768 offers · 1459 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## United States · 840 schools
 
@@ -881,7 +881,7 @@
 - **Western Sydney University**: [Counselling](https://www.westernsydney.edu.au/future/student-life/counselling-service) 🤖
 - **William Angliss Institute**: [Counselling](https://www.angliss.edu.au/current-students/learning-and-student-support/wellbeing-and-counselling-services/) 🤖
 
-## United Kingdom · 95 schools
+## United Kingdom · 96 schools
 
 - **Abertay University Dundee**: [Counselling](https://www.abertay.ac.uk/life/student-support-and-services/counselling-and-mental-health/) 🤖, [Period products](https://www.abertay.ac.uk/life/student-support-and-services/cost-of-living/) 🤖
 - **Anglia Ruskin University**: [Counselling](https://www.aru.ac.uk/student-life/preparing-for-study/starting-your-course) 🤖
@@ -951,6 +951,7 @@
 - **The Robert Gordon University**: [RGU SPORT free student membership](https://www.rgu.ac.uk/rgusport/free-student-membership)
 - **The Sixth Form College, Solihull**: [Counselling](https://www.solihullsfc.ac.uk/student-life/pastoral-support/mental-health-wellbeing) 🤖
 - **The University of Sunderland**: [Campus gym](https://www.sunderland.ac.uk/cost-of-living/commuting-to-university/living-at-home-for-university) 🤖
+- **Trinity Laban Conservatoire of Music and Dance**: [Counselling](https://www.trinitylaban.ac.uk/student-life/student-services-and-support/counselling/) 🤖
 - **UK Management College**: [Togetherall](https://ukmc.ac.uk/free-anonymous-24-7-peer-support) 🤖
 - **University for the Creative Arts**: [Togetherall](https://www.uca.ac.uk/study-at-uca/student-services/) 🤖, [Counselling](https://www.uca.ac.uk/study-at-uca/student-services/) 🤖
 - **University of Aberdeen**: [Period products](https://www.abdn.ac.uk/collections/visit-us/zoology-museum/) 🤖, [Counselling](https://www.abdn.ac.uk/students/support/services/counselling/) 🤖
@@ -987,17 +988,22 @@
 
 - **American University of Antigua**: [Campus fitness center](https://www.auamed.org/student-experience/studying-in-antigua/campus-life/) 🤖
 
-## Argentina · 5 schools
+## Argentina · 8 schools
 
 - **Universidad de Flores - Buenos Aires**: [BF Fitness classes (Clases gratis en BF Fitness)](https://www.uflouniversidad.edu.ar/clubuflo/categoria/actividad-fisica/) 🤖
+- **Universidad Nacional de Catamarca**: [Campus medical care (Atención médica gratuita)](https://www.unca.edu.ar/bienestar) 🤖
 - **Universidad Nacional de Córdoba**: [Medicines (Plan Remediar)](https://www.unc.edu.ar/node/396) 🤖
 - **Universidad Nacional de General Sarmiento**: [Medicines and contraceptives (Programa Remediar)](https://www.ungs.edu.ar/bienestar/salud/medicamentos-gratuitos) 🤖
 - **Universidad Nacional de Misiones**: [University gym (gimnasio)](https://www.unam.edu.ar/index.php/estudiantiles/deportes) 🤖
+- **Universidad Nacional de San Luis**: [Prescription medicines](https://saebu.unsl.edu.ar/departamentos/dpto-trabajo-social/ceseu/) 🤖
 - **Universidad Nacional del Centro de la Provincia de Buenos Aires**: [Student health services (Atenciones Bienestar UNICEN)](https://bienestar.unicen.edu.ar/tu-bienestar-a-un-click/) 🤖
+- **Universidad Nacional Guillermo Brown**: [Rights and psychological advice (Asesoramiento gratuito)](https://www.unab.edu.ar/genero/) 🤖
 
-## Austria · 3 schools
+## Austria · 5 schools
 
 - **HWG Wien**: [Psychological counselling (Psychologische Beratung)](https://www.fh-vie.ac.at/de/seite/fuerstudierende) 🤖
+- **Karl Landsteiner University**: [Counselling (Psychologische Beratung)](https://www.kl.ac.at/de/universitaet/organisation-und-struktur/serviceeinrichtungen) 🤖
+- **Mozarteum University Salzburg**: [Counselling](https://www.moz.ac.at/de/help-support) 🤖
 - **Universität für Musik und darstellende Kunst Graz**: [Artists' Health counselling (Musikphysiologische Beratung)](https://www.kug.ac.at/studium/waehrend-des-studiums/studieren-gesundheit) 🤖, [Counselling (Psychologische Studierendenberatung)](https://www.kug.ac.at/studium/waehrend-des-studiums/studieren-gesundheit) 🤖
 - **Webster Vienna Private University**: [Personal counselling](https://www.webster.ac.at/campuslife/studentservices.php) 🤖
 
@@ -1015,13 +1021,19 @@
 - **International University of Business Agriculture and Technology**: [Student counselling (free, confidential)](https://iubat.edu/student-counseling/) 🤖
 - **Noakhali Science and Technology University**: [Shaheed Mugdho Medical Center](https://nstu.edu.bd/services/viewMedicalCenter) 🤖
 
+## Belgium · 1 school
+
+- **Louvain School of Management**: [Counselling](https://uclouvain.be/fr/vie-des-campus/aides) 🤖
+
 ## Belize · 1 school
 
 - **Galen University**: [Counselling](https://www.galen.edu.bz/counseling/) 🤖
 
-## Brazil · 3 schools
+## Brazil · 5 schools
 
+- **Centro Universitário Octávio Bastos**: [Counselling (CAEP & NAP)](https://unifeob.edu.br/caep-nap/) 🤖
 - **Pontifícia Universidade Católica do Rio de Janeiro**: [Psychological guidance (PSICOM)](http://www.puc-rio.br/atendimento/) 🤖
+- **State University of Minas Gerais**: [Counselling (CENPA)](https://estudante.uemg.br/) 🤖
 - **UNINOVE**: [Health clinic (Ambulatório Integrado de Saúde)](https://digital.uninove.br/ambulatorio/) 🤖, [Mental health care (Atendimento à Saúde Mental)](https://www.uninove.br/beneficios-ao-aluno) 🤖
 - **Universidade Federal de Ouro Preto**: [Sanitary pads (absorventes)](https://www.ufop.br/noticias/assistencia-estudantil/ufop-lanca-programa-ciclo-saudavel-cuidado-e-dignidade-menstrual) 🤖
 
@@ -1033,7 +1045,7 @@
 
 - **Université de Dschang**: [Clinic visits (Consultations gratuites)](https://www.univ-dschang.org/assurance-maladie/) 🤖, [Clinic medicines (Médicaments disponibles)](https://www.univ-dschang.org/assurance-maladie/) 🤖
 
-## Canada · 56 schools
+## Canada · 57 schools
 
 - **Algonquin College**: [Counselling](https://www.algonquincollege.com/counselling/) 🤖
 - **Ambrose University**: [Counselling](https://ambrose.edu/student-services/counselling-services/) 🤖
@@ -1090,25 +1102,39 @@
 - **Vancouver Community College**: [Period products](https://www.vcc.ca/student-life/campus-amenities/) 🤖, [Counselling](https://www.vcc.ca/student-life/medical-insurance/) 🤖
 - **Vancouver Island University**: [Campus gym](https://www.viu.ca/students/student-life-and-activities) 🤖
 - **Wilfrid Laurier University**: [Period products](https://students.wlu.ca/support-and-wellness/student-wellness-centre/assets/resources/menstrual-equity-program.html) 🤖
+- **Yorkville University**: [Counselling (Homewood Health)](https://www.yorkvilleu.ca/resources/) 🤖
 - **Yukon University**: [Campus gym](https://www.yukonu.ca/current-students/health-wellness/athletics-recreation) 🤖, [Counselling](https://www.yukonu.ca/current-students/health-wellness/counselling-services) 🤖
 
-## Chile · 3 schools
+## Chile · 5 schools
 
 - **Universidad de los Andes, Chile**: [Student accident insurance (Seguro de Accidente Escolar)](https://www.uandes.cl/informacion-general/accidentes/estudiantes/) 🤖, [Psychological counselling (Orientaciones Psicológicas)](https://www.uandes.cl/universidad/campus/campus-saludable/orientaciones-psicologicas/) 🤖
 - **Universidad de Talca**: [Nursing and psychology care (Salud Estudiantil)](https://www.utalca.cl/it/experiencia-utalca/salud-estudiantil/) 🤖
+- **Universidad Finis Terrae**: [Counselling (Consejerías en Salud Mental)](https://finis.cl/vida-estudiantil/bienestar-estudiantil/) 🤖
 - **Universidad Tecnológica Metropolitana**: [Student health service (Servicio de Salud Estudiantil)](https://www.utem.cl/oferta-academica/pregrado/centro-de-orientacion-y-becas/beneficios-y-servicios-para-estudiantes-utem/) 🤖
+- **University of O'Higgins**: [Counselling (Atención en Salud Mental)](https://www.uoh.cl/universidad/vicerrectoria-academica/servicios-estudiantiles/) 🤖
+
+## China mainland · 1 school
+
+- **Beijing Normal–Hong Kong Baptist University**: [Campus gym and sports courts (免费开放时段)](https://bnbu.edu.cn/more/sports_complex.htm) 🤖
 
 ## Colombia · 2 schools
 
 - **Universidad del Sinú**: [Psychological counselling (Asesorías Psicológicas)](https://unisinucartagena.edu.co/atencion-virtual-bienestar/) 🤖
 - **Universidad Pontificia Bolivariana**: [Psychosocial support (Acompañamiento psicosocial)](https://upb.edu.co/apoyo-financiero/acompanamiento-psicosocial-para-estudiantes) 🤖
 
-## Costa Rica · 1 school
+## Congo - Brazzaville · 1 school
 
+- **Université Denis Sassou Nguesso**: [Student medical consultations](https://www.udsn.cg/une-antenne-medicale-a-luniversite-denis-sassou-nguesso/) 🤖, [Nursing care](https://www.udsn.cg/une-antenne-medicale-a-luniversite-denis-sassou-nguesso/) 🤖, [Pharmaceutical products](https://www.udsn.cg/une-antenne-medicale-a-luniversite-denis-sassou-nguesso/) 🤖
+
+## Costa Rica · 2 schools
+
+- **Universidad Latinoamericana de Ciencia y Tecnología**: [ULACIT Health Center](https://ulacit.ac.cr/accesos-rapidos/engage-ulacit/clinica-de-salud-integral/) 🤖
 - **University for Peace**: [Campus medical visit (Visita medica nel campus)](https://upeace.org/it/health-services/) 🤖
 
-## Croatia · 1 school
+## Croatia · 3 schools
 
+- **Faculty of Food Technology, University of Osijek**: [Counselling](https://www.ptfos.unios.hr/index.php/studenti/psiholosko-savjetovanje-za-studente) 🤖
+- **University of Dubrovnik**: [Psychological counselling](https://www.unidu.hr/odjelzassia/) 🤖
 - **University of Rijeka**: [University Counselling Centre](https://uniri.hr/en/university-and-community/university-counseling-center/) 🤖
 
 ## Cyprus · 6 schools
@@ -1120,11 +1146,12 @@
 - **Open University of Cyprus**: [Individual psychological counselling (Ατομική Συμβουλευτική)](https://www.ouc.ac.cy/index.php/el/students/councelling-office) 🤖
 - **University of Nicosia**: [Psychological counselling](https://www.unic.ac.cy/nicosia/life-at-unic/) 🤖
 
-## Czechia · 3 schools
+## Czechia · 4 schools
 
 - **Anglo-American University**: [Psychological counselling (AAU Counseling Center)](https://www.aauni.edu/student-life/student-services-support/psychological-counseling/) 🤖
 - **Brno University of Technology**: [Career counselling](https://www.cvp.vut.cz/career-counselling) 🤖
 - **University of New York in Prague**: [Counseling Center](https://www.unyp.cz/counseling-center/) 🤖
+- **Škoda Auto University**: [Counselling (Psychologická poradna)](https://www.savs.cz/student/podpora/psychologicka-poradna) 🤖
 
 ## Denmark · 1 school
 
@@ -1134,26 +1161,45 @@
 
 - **Universidad APEC**: [University medical clinic (Dispensario médico)](https://vidaestudiantil.unapec.edu.do/bienestar_universitario.html) 🤖
 
-## Ecuador · 1 school
+## Ecuador · 3 schools
 
+- **Universidad de las Américas**: [Dental prophylaxis and X-rays](https://www.udla.edu.ec/vida-universitaria/) 🤖
+- **Universidad Estatal de Milagro**: [Counselling (Asesoría Psicológica Gratuita)](https://vinculacion.unemi.edu.ec/sites?sistema=saludDH) 🤖
 - **Universidad San Francisco de Quito**: [Psychological counselling (Consejería Psicológica)](https://www.usfq.edu.ec/es/campus-life/bienestar-estudiantil/acompanamiento-psicologico) 🤖
 
-## El Salvador · 1 school
+## El Salvador · 4 schools
 
+- **Catholic University of El Salvador**: [Counselling and advising (Asesoría psicopedagógica)](https://catolica.edu.sv/direccion-de-servicios-estudiantiles-e-internacionalizacion-unicaes/) 🤖
 - **Universidad Evangélica de El Salvador**: [Psychological counselling (Orientación Estudiantil)](https://www.uees.edu.sv/la-unidad-de-orientacion-estudiantil/) 🤖
+- **Universidad Francisco Gavidia**: [Counselling (Clínica Psicológica)](https://ufg.edu.sv/vida-estudiantil) 🤖
+- **Universidad Pedagógica de El Salvador**: [Counselling (Orientación Psicopedagógica)](https://www.pedagogica.edu.sv/beneficios/orientacion-psicopedagogica/) 🤖
 
 ## Estonia · 1 school
 
 - **Estonian University of Life Sciences**: [Psychological counselling (Psühholoogiline nõustamine)](https://www.emu.ee/vajad-tuge) 🤖
 
+## Eswatini · 1 school
+
+- **University of Eswatini**: [Condoms](https://www.uneswa.ac.sz/administration/student_welfare/) 🤖
+
+## Ethiopia · 1 school
+
+- **Ethiopian Catholic University of Saint Thomas Aquinas**: [Counselling](https://www.ecu.edu.et/counseling) 🤖
+
 ## Fiji · 1 school
 
 - **Fiji National University**: [Counselling Services](https://www.fnu.ac.fj/study/student-support/academic-counselling/) 🤖
 
-## France · 26 schools
+## Finland · 2 schools
+
+- **Savonia University of Applied Sciences**: [Exercise counselling (Liikuntaneuvonta)](https://www.savonia.fi/opiskele-tutkinto/tietoa-opiskelusta/ohjeita-uudelle-opiskelijalle/terveys-hyvinvointi-ja-liikuntapalvelut/) 🤖, [Chaplain counselling (Oppilaitospastorit)](https://www.savonia.fi/opiskele-tutkinto/tietoa-opiskelusta/hyvinvointipalvelut/) 🤖
+- **Seinäjoki University of Applied Sciences**: [Counselling (Opintopsykologi & tukipalvelut)](https://www.seamk.fi/opiskelijalle/tietoa-uusille-opiskelijoille/) 🤖
+
+## France · 29 schools
 
 - **Aix-Marseille Université**: [Student health service (Service de santé étudiante)](https://www.univ-amu.fr/fr/mobilisations-etudiantes?utm_source=mme) 🤖
 - **CentraleSupélec**: [Student health service (Santé étudiante)](https://www.centralesupelec.fr/sante-etudiante) 🤖
+- **CY Cergy Paris University**: [Health care (Service de santé étudiante)](https://www.cyu.fr/en/campus-life/healthcare) 🤖
 - **Ecole Nationale d'Ingénieurs de Metz**: [Health consultations (consultations gratuites)](https://www.enim.fr/vie-du-campus/vie-etudiante) 🤖
 - **Ecole Nationale Supérieure des Mines de St-Etienne**: [Medical teleconsultation (Qare)](https://www.mines-stetienne.fr/programmes/ingenieur-systemes-microelectronique-et-informatique-ismin/ismin-vie-etudiante/ismin-accompagnement-et-bien-etre) 🤖, [Period products (protections menstruelles)](https://www.mines-stetienne.fr/programmes/ingenieur-systemes-microelectronique-et-informatique-ismin/ismin-vie-etudiante/ismin-accompagnement-et-bien-etre) 🤖, [Psychological support (cellule d'écoute)](https://www.mines-stetienne.fr/programmes/ingenieur-systemes-microelectronique-et-informatique-ismin/ismin-vie-etudiante/ismin-accompagnement-et-bien-etre) 🤖
 - **Ecole Nationale Vétérinaire de Toulouse**: [SIMPPS health and support services](https://envt.fr/decouvrir-campus/) 🤖
@@ -1161,7 +1207,9 @@
 - **ESIEE**: [Counselling and psychologist appointments](https://www.esiee.fr/en/campus-life/student-services/health) 🤖
 - **Institut national universitaire Champollion**: [Psychological counselling (SIMPPS)](https://www.univ-jfc.fr/vie-campus/aides-sociales-sante/beneficier-dune-aide-psychologique) 🤖
 - **Nantes Université**: [Period products (protections périodiques)](https://fondation.univ-nantes.fr/les-projets-et-thematiques-de-la-fondation/vie-etudiante) 🤖
+- **Panthéon-Assas University Paris**: [Menstrual products](https://www.assas-universite.fr/fr/campus/cvec) 🤖
 - **Sciences Po**: [Health centre consultations (pôle santé)](https://www.sciencespo.fr/students/fr/arriver/etudiants-internationaux/) 🤖
+- **University of Paris 1 Pantheon-Sorbonne**: [Counselling (Psychologues)](https://www.pantheonsorbonne.fr/vie-etudiante/sante) 🤖
 - **Université Bourgogne Europe**: [Wellbeing workshops (Cellule Bien-être)](https://www.ube.fr/espace-etudiant/cellule-bien-etre/) 🤖, [Pad dispensers (Distributeurs de protections)](https://www.ube.fr/espace-etudiant/centre-de-solidarite-etudiante/) 🤖
 - **Université d'Artois**: [Student Health Service (Service de Santé Étudiante)](https://www.univ-artois.fr/vie-etudiante/sante) 🤖
 - **Université de Montpellier Paul-Valéry**: [SUMPPS health drop-in](https://www.umpv.fr/en/campus-life/healthcare/student-healthcare) 🤖
@@ -1179,19 +1227,23 @@
 - **Université Savoie Mont Blanc**: [Student health service (service de santé étudiant)](https://www.univ-smb.fr/vie-etudiante-campus/) 🤖
 - **Université Sorbonne Nouvelle**: [Crous psychological support line](https://www.sorbonne-nouvelle.fr/dispositifs-d-aide-aux-etudiants--950293.kjsp?RH=ACCUEIL) 🤖, [Counselling (BAPU)](https://www.sorbonne-nouvelle.fr/dispositifs-d-aide-aux-etudiants--950293.kjsp?RH=ACCUEIL) 🤖, [Listening sessions (APASO)](https://www.sorbonne-nouvelle.fr/dispositifs-d-aide-aux-etudiants--950293.kjsp?RH=ACCUEIL) 🤖, [12 free psychologist sessions (santepsy)](https://www.sorbonne-nouvelle.fr/dispositifs-d-aide-aux-etudiants--950293.kjsp?RH=ACCUEIL) 🤖
 
-## Georgia · 1 school
+## Georgia · 2 schools
 
 - **Georgian Technical University**: [Student psychological counselling](https://www.gtu.edu.ge/en/research/scientific-research-centers/self-funded/it-konsaltingis-sametsniero-kvlevis-tsentri/) 🤖
+- **New Vision University**: [Counselling (Well-being Center)](https://newvision.ge/en/page/4-student/health-and-wellbeing/) 🤖
 
-## Germany · 12 schools
+## Germany · 15 schools
 
 - **Carl von Ossietzky Universität Oldenburg**: [Psychological counselling (PBS)](https://uol.de/studium/beratung-studierende) 🤖
 - **Constructor University**: [Counselling and life coaching](https://constructor.university/student-life/student-services/counseling-intercultural-services) 🤖
 - **Folkwang University of the Arts**: [Period products (Periodenprodukte)](https://www.folkwang-uni.de/en/home/hochschule/antidiskriminierung-gleichstellung/bloody-brilliant-menstruieren-an-folkwang) 🤖
+- **Freie Universität Berlin**: [Anti-discrimination counselling (Antidiskriminierungsberatung)](https://www.fu-berlin.de/sites/diversity/beratung/index.html) 🤖
 - **Hochschule für Musik Trossingen**: [Counselling (Psychotherapeutische Beratungsstelle)](https://www.hfm-trossingen.de/infothek/beratung) 🤖
 - **Hochschule für Musik und Tanz Köln**: [Music health consultation (Musikermedizin)](https://www.hfmt-koeln.de/informationen-fuer/studierende/service-beratung/psychische-und-physische-gesundheit/) 🤖, [Psychological counselling (Psychologische Beratung)](https://www.hfmt-koeln.de/informationen-fuer/studierende/service-beratung/psychische-und-physische-gesundheit/) 🤖
 - **Hochschule Landshut**: [Counselling (Beratungsangebote)](https://www.haw-landshut.de/beratung) 🤖
 - **Hochschule Mittweida**: [Psychosocial counselling](https://www.hs-mittweida.de/en/studying/campus-life/) 🤖
+- **Katholische Stiftungshochschule München**: [Counselling (Psychosoziale Beratung)](https://www.ksh-muenchen.de/psychosoziale-beratung) 🤖
+- **Konrad Wolf Film University of Babelsberg**: [Themis psychological & legal advice](https://www.filmuniversitaet.de/en/about-us/counseling-support/translate-to-englisch-gleichstellung-diversitaet-antidiskriminierung) 🤖
 - **Rheinische Hochschule Köln**: [Psychosocial counselling (Psychosoziale Beratung)](https://rh-koeln.de/rheinische-hochschule/servicebereiche/psychosoziale-beratung-und-study-coach) 🤖
 - **RWU Hochschule Ravensburg-Weingarten**: [Counselling (Psychotherapeutische Beratungsstelle)](https://www.rwu.de/beratungsnavigator) 🤖
 - **Technische Universität Dresden**: [First-aid courses (Erste-Hilfe-Kurse)](https://tu-dresden.de/studium/rund-ums-studium/studentisches-engagement/ehrenamt-insights) 🤖
@@ -1202,8 +1254,9 @@
 
 - **Central University, Ghana**: [Counselling and mental health services](https://ccsd.central.edu.gh) 🤖
 
-## Greece · 3 schools
+## Greece · 4 schools
 
+- **CITY College, University of York Europe Campus**: [Counselling](https://york.citycollege.eu/frontend/articles.php?cid=20&t=Student-support-services) 🤖
 - **International Hellenic University**: [Psychological counselling (Συμβουλευτική)](https://kepsysy.ihu.gr/) 🤖
 - **University of Crete**: [Gallos campus gym (Rethymno)](https://www.uoc.gr/en/campus-life-2/) 🤖, [Psychological and counselling support](https://www.uoc.gr/KEPSYSY/en/center/) 🤖
 - **University of Thessaly**: [Career Counselling (Πυξίδα Καριέρας)](https://www.uth.gr/zoi/diasyndesi/grafeio-diasyndesis) 🤖, [Psychological Counselling Service](https://www.uth.gr/en/life/support/counselling) 🤖
@@ -1220,12 +1273,13 @@
 
 - **The University of Hong Kong**: [Counselling and psychological services](https://www.cedars.hku.hk/mwb/mh-support/counselling), [Doctor consultations at the University Health Service](https://www.uhs.hku.hk/eligibility-student/)
 
-## Hungary · 5 schools
+## Hungary · 6 schools
 
 - **Budapest University of Technology and Economics**: [Career counselling (önismereti és karriertanácsadás)](https://www.bme.hu/BME-s-lettem) 🤖
 - **Corvinus University of Budapest**: [Psychological counselling (wellbeing centre)](https://www.uni-corvinus.hu/post/landing-page/hallgatoi-wellbeing-es-kozosseg-kozpont/?lang=en) 🤖
 - **Eötvös Loránd University**: [Psychological counselling (Faculty of Informatics)](https://dtk.elte.hu/student-counselling-2/) 🤖, [Counselling Centre (psychological support)](https://www.elte.hu/en/life-management/counseling-center) 🤖
 - **Hungarian University of Agriculture and Life Sciences (MATE)**: [Career counselling](https://en.uni-mate.hu/career-counselling) 🤖, [Student psychological counselling](https://en.uni-mate.hu/faq-student-life) 🤖
+- **Károli Gáspár University of the Reformed Church in Hungary**: [Counselling & support (Tanácsadási szolgáltatások)](https://btk.kre.hu/1586-kihez-fordulhatok-uj-online-kiadvanyunk-az-ingyenes-egyetemi-tanacsadasi-es-tamogato-szolgaltatasokrol) 🤖
 - **University of Szeged**: [Mental health and counselling (Diákcentrum Universitas)](https://u-szeged.hu/alapitvanyok) 🤖
 
 ## India · 15 schools
@@ -1246,10 +1300,30 @@
 - **St. Joseph's College of Commerce**: [Student counselling](https://sjcc.edu.in/counselling_centre.php) 🤖
 - **University of Hyderabad**: [Counselling](https://www.uohyd.ac.in:443/services/health-centre) 🤖
 
-## Indonesia · 2 schools
+## Indonesia · 11 schools
 
+- **Abdurrab University**: [Counselling and medical support (Konseling & Kesehatan)](https://adc.univrab.ac.id/) 🤖
+- **Alma Ata University**: [Campus medical clinic (Alma Ata Medical Center)](https://kemahasiswaan.almaata.ac.id/kemahasiswaan-universitas-alma-ata/layanan-kesehatan-aamc) 🤖
+- **Lamongan Islamic University**: [Campus health clinic](https://kemahasiswaan.unisla.ac.id/kesehatan) 🤖
+- **Sampoerna University**: [Health clinic (Health Services)](https://www.sampoernauniversity.ac.id/student-affairs) 🤖
+- **Universitas Bina Insani**: [Campus first aid and basic medication (Ruang Kesehatan)](https://kemahasiswaan.binainsani.ac.id/elementor-page-1362/) 🤖
+- **Universitas Muhammadiyah Bengkulu**: [Campus health clinics](https://umb.ac.id/sarana-dan-prasarana/) 🤖
 - **Universitas Muhammadiyah Palu**: [Campus clinic (Klinik Utama PKU)](https://unismuhpalu.ac.id/fasilitas/) 🤖
+- **Universitas Pancasakti Tegal**: [Student health clinic](https://upstegal.ac.id/akademik/fasilitas) 🤖
 - **Universitas Wijaya Kusuma Purwokerto**: [Health check (Cek Kesehatan Gratis)](https://unwiku.ac.id/pengumuman/cek-kesehatan-gratis-ckg-untuk-mahasiswa-baru-universitas-wijayakusuma-purwokerto/) 🤖
+- **University of National Education**: [Student health care](https://undiknas.ac.id/poliklinik-pelayanan-kesehatan/) 🤖
+- **Widya Mandala Catholic University**: [Counselling (Unit Layanan Konseling)](https://ukwms.ac.id/unit-kerja/unit-layanan-konseling/) 🤖
+
+## Iran · 4 schools
+
+- **Fasa University**: [Women's dormitory gym and sports equipment](https://fasau.ac.ir/student/fa/page/766/%D8%B3%D9%88%D8%A7%D9%84%D8%A7%D8%AA-%D9%85%D8%AA%D8%AF%D8%A7%D9%88%D9%84-%D8%AA%D8%B1%D8%A8%DB%8C%D8%AA-%D8%A8%D8%AF%D9%86%DB%8C) 🤖
+- **Salman Farsi University of Kazerun**: [Health and medical services (خدمات بهداشتی و درمانی)](https://kazerunsfu.ac.ir/fa/page/17/%D9%85%D8%B1%DA%A9%D8%B2-%D9%85%D8%B4%D8%A7%D9%88%D8%B1%D9%87-%D8%B3%D9%84%D8%A7%D9%85%D8%AA-%D9%88-%D8%B3%D8%A8%DA%A9-%D8%B2%D9%86%D8%AF%DA%AF%DB%8C) 🤖
+- **Shomal University**: [Student medical care](https://shomal.ac.ir/student/) 🤖, [Student counselling](https://shomal.ac.ir/student/) 🤖
+- **Urmia University**: [Counselling](https://urmia.ac.ir/en/page/350/counseling-services) 🤖
+
+## Iraq · 1 school
+
+- **Sumer University**: [Medical care (الخدمات الطبية)](https://uos.edu.iq/life/medic.aspx) 🤖
 
 ## Ireland · 11 schools
 
@@ -1265,9 +1339,11 @@
 - **University College Dublin**: [Campus gym membership](https://www.ucd.ie/global/currentstudents/campuslife/)
 - **University of Galway**: [Student Health Unit visits](https://www.universityofgalway.ie/health_unit/servicesfees/), [Counselling](https://www.universityofgalway.ie/counsellors/) 🤖
 
-## Italy · 14 schools
+## Italy · 17 schools
 
 - **American University of Rome**: [On-campus doctor for primary care](https://aur.edu/healthcare-counseling) 🤖
+- **Humanitas University**: [Counselling](https://www.hunimed.eu/services/) 🤖
+- **Istituto Universitario Salesiano Venezia**: [Counselling (Punto di Ascolto)](https://www.iusve.it/servizi/servizi-alla-persona/) 🤖
 - **IULM University**: [Psychological counselling (Counseling psicologico)](https://www.iulm.it/it/vivere-in-iulm/tutorato-e-counseling/counseling+psicologico) 🤖
 - **John Cabot University**: [Counseling Center](https://www.johncabot.edu/counseling-and-mental-health/) 🤖
 - **Luiss Guido Carli University**: [Luiss Listens to You](https://www.luiss.it/en/university/luiss-life/services-and-opportunities) 🤖
@@ -1281,13 +1357,15 @@
 - **University of Perugia**: [Psychological counselling (counseling psicologico)](https://www.unipg.it/servizi/counseling-psicologico-e-pedagogico-didattico) 🤖, [Educational counselling (counseling pedagogico-didattico)](https://www.unipg.it/servizi/counseling-psicologico-e-pedagogico-didattico) 🤖
 - **University of Urbino**: [Psychological counselling (Sostegno Psicologico)](https://www.uniurb.it/studiaconnoi/futuri-studenti/orientarsi-e-scegliere/counseling-e-sostegno-psicologico) 🤖
 - **Università eCampus**: [Online counselling (counseling psicologico)](https://www.uniecampus.it/studenti/counseling) 🤖
+- **Vita-Salute San Raffaele University**: [Counselling](https://faq.unisr.it/it/counseling-di-cosa-di-tratta) 🤖
 
 ## Jamaica · 1 school
 
 - **University of Technology, Jamaica**: [Short-term counselling (Counselling Unit)](https://www.utech.edu.jm/campus-life/medical-centre/counselling-unit/) 🤖
 
-## Japan · 45 schools
+## Japan · 59 schools
 
+- **Ashikaga Institute of Technology**: [Counselling (学生相談室)](https://ashikaga.ac.jp/publihhealthfacility/) 🤖
 - **Bunkyo Gakuin University**: [Student counselling room (学生相談室)](https://www.bgu.ac.jp/students/support/infirmary/) 🤖
 - **Chukyo University**: [School-doctor health consultation (校医による健康相談)](https://www.chukyo-u.ac.jp/support/studentlife/a2.html) 🤖
 - **Chuo University**: [Sanitary products (生理用品の無料配布)](http://www.chuo-u.ac.jp/campuslife/diversity/gs/sanitary/) 🤖
@@ -1296,6 +1374,8 @@
 - **Fukuoka Prefectural University**: [Student counselling (学生相談室)](http://www.fukuoka-pu.ac.jp/studentLife/consult.html) 🤖
 - **Fukuoka University**: [Student counselling (学生心理相談室)](https://www.fukuoka-u.ac.jp/support/life/counseling.html) 🤖
 - **Gakushuin University**: [Student Counselling (学生相談室)](https://www.univ.gakushuin.ac.jp/life/counseling/) 🤖
+- **Gumma Paz University**: [Counselling (学生相談室)](https://www.paz.ac.jp/counseling/) 🤖
+- **Hakuoh University**: [Counselling](https://hakuoh.jp/campuslife/campuslife_17.html) 🤖
 - **Hanazono University**: [Student counselling room (学生相談支援室)](https://www.hanazono.ac.jp/for_student/student_support/student_consultation) 🤖
 - **Institute of Science Tokyo**: [Sanitary pads in campus restrooms](https://www.titech.ac.jp/english/student-support/students/health/free-sanitarypad) 🤖
 - **International Budo University**: [Health consultation (健康相談)](http://www.budo-u.ac.jp/campuslife/health.html) 🤖, [Student counselling room (学生相談室)](http://www.budo-u.ac.jp/campuslife/health.html) 🤖
@@ -1309,27 +1389,38 @@
 - **Kwansei Gakuin University**: [Student counselling (学生支援相談室)](https://www.kwansei.ac.jp/campuslife/counseling.html) 🤖
 - **Kyoto City University of Arts**: [Student counselling room (学生相談室)](https://www.kcua.ac.jp/student/campus/advise/) 🤖
 - **Kyoto Prefectural University**: [Counselling (学生相談室)](https://www.kpu.ac.jp/campus-life/support/counseling/) 🤖
+- **Kyoto Saga University of Arts**: [Counselling (学生相談体制)](https://www.kyoto-saga.ac.jp/campus_life/advice) 🤖
+- **Kyoto University of Advanced Science**: [Health and counselling (健康支援・相談課)](https://www.kuas.ac.jp/student-support/student-health-and-counseling-division/) 🤖
 - **Meikai University**: [Student counselling (学生相談)](https://www.meikai.ac.jp/campuslife/urayasu-support/gakuseisoudan/) 🤖
 - **Mejiro University**: [Counselling (相談)](https://www.mejiro.ac.jp/univ/campuslife/shinjuku/support/counselling/) 🤖
 - **Nagano University**: [Student counselling (学生相談)](https://www.nagano.ac.jp/campus_life/support/counseling/index.php) 🤖
 - **Nagoya Institute of Technology**: [Student consultation room (学生なんでも相談室)](https://www.nitech.ac.jp/campus/counsel/all.html) 🤖
 - **Nagoya University of Economics**: [Counselling (学生相談室)](http://www.nagoya-ku.ac.jp/support/counseling/) 🤖
 - **National Institute of Fitness and Sports Kanoya**: [Counselling (Student Support Office)](https://www.nifs-k.ac.jp/campus-life/student-support/student-support-office/) 🤖
+- **Okinawa Christian University**: [Counselling (学生相談室)](https://www.ocjc.ac.jp/campuslife/soudan/) 🤖
 - **Osaka Gakuin University**: [Student Counselling Center (学生相談センター)](https://www.ogu.ac.jp/support/students/facility/mental.html) 🤖
 - **Osaka Institute of Technology**: [Psychological counselling (カウンセリング)](https://www.oit.ac.jp/gakusei/counseling.html) 🤖
+- **Osaka Ohtani University**: [Tea Hour & Lunch Hour (ティーアワー・ランチアワー)](https://www.osaka-ohtani.ac.jp/campuslife/student/) 🤖
 - **Osaka Shoin Women's University**: [Student Counselling Room (学生相談室)](https://univ.osaka-shoin.ac.jp/campuslife/counseling/) 🤖
 - **Reitaku University**: [Counselling (カウンセリング)](https://www.reitaku-u.ac.jp/campuslife/support/counselling/) 🤖
 - **Sapporo Gakuin University**: [Student counselling room (学生相談室)](https://www.sgu.ac.jp:443/campuslife/counseling-room-2.html) 🤖
 - **Seijo University**: [University health room (大学保健室)](https://www.seijo.ac.jp/students/campus-life/medical-service/) 🤖
 - **Shibaura Institute of Technology**: [Cotree online counselling](https://www.shibaura-it.ac.jp/campus_life/campus_life/counseling.html) 🤖
+- **Shizuoka Eiwa Gakuin University**: [Counselling hotline (相談窓口)](https://www.shizuoka-eiwa.ac.jp/campuslife/about/life.html) 🤖
+- **Shizuoka University of Art and Culture**: [Annual health checkup (定期健康診断)](https://www.suac.ac.jp/forstudents/studentlife/doctor-insurance/) 🤖
+- **Shokei Gakuin University**: [Counselling (学生相談室)](https://www.shokei.jp/institution/healthcare/counseling.html) 🤖
+- **Shonan Kamakura University of Medical Sciences**: [Counselling](https://www.sku.ac.jp/counseling_room/) 🤖
 - **Soka University**: [Regular student health check (定期健康診断)](https://www.soka.ac.jp/campuslife/healthcenter/) 🤖
 - **Sonoda Women's University**: [Student counselling room (学生相談室)](http://www.sonoda-u.ac.jp/campuslife/student-counseling-center.html) 🤖
 - **Teikyo Heisei University**: [Student counselling by psychologist (学生相談室)](https://www.teikyo-u.ac.jp/studentlife/life_support/counsel) 🤖
 - **Tenri University**: [Student counselling (学生相談室)](https://www.tenri-u.ac.jp/life/support/counseling/) 🤖
 - **Tezukayama University**: [Student counselling room (学生相談室)](https://www.tezukayama-u.ac.jp/campuslife/system/counselling/) 🤖
+- **The University of Nagano**: [Counselling (学生サポートセンター・健康管理室)](https://www.u-nagano.ac.jp/campuslife/support/health/) 🤖
 - **Tokiwa University**: [Student counselling room (学生相談室)](https://www.tokiwa.ac.jp/campuslife/counseling/) 🤖
+- **Tokyo Seitoku University**: [Period products (生理用ナプキン)](https://www.tsu.ac.jp/campuslife/healthroom/) 🤖
 - **Tokyo University of Foreign Studies**: [Student counselling services (学生相談)](https://www.tufs.ac.jp/student/consultation/) 🤖
 - **Toyama University of International Studies**: [Health check-ups (健康診断)](https://www.tuins.ac.jp/campuslife/health/) 🤖
+- **Tsukuba International University**: [Counselling (カウンセリングルーム)](https://tius.ac.jp/students/students.html) 🤖
 - **University of the Sacred Heart Tokyo**: [Sanitary pads (OiTr)](https://www.u-sacred-heart.ac.jp/students/) 🤖
 - **Yamagata University**: [Sanitary products (生理用品の無償配布)](https://www.diversity.yamagata-u.ac.jp/archives/9543) 🤖
 - **Yokohama City University**: [On-campus counselling (各種相談窓口)](https://www.yokohama-cu.ac.jp/students/counseling/index.html) 🤖
@@ -1367,17 +1458,19 @@
 
 - **Lilongwe University of Agriculture and Natural Resources**: [HIV counselling and testing](https://www.luanar.ac.mw/students/student_rules_and_regulations.php) 🤖
 
-## Malaysia · 5 schools
+## Malaysia · 6 schools
 
 - **AIMST University**: [Counselling Services (C.A.S.U.)](https://aimst.edu.my/student-affairs/) 🤖
 - **HELP University**: [Counselling care](https://university.help.edu.my/campus-life/) 🤖
 - **Management and Science University**: [Counselling sessions](https://www.msu.edu.my/community-wellbeing/student) 🤖
+- **New Era University College**: [Counselling (辅导中心)](https://www.newera.edu.my/counselling_centre/index.php) 🤖
 - **University of Cyberjaya**: [Counselling services](https://www.cyberjaya.edu.my/students) 🤖
 - **University of Nottingham Malaysia**: [University Counselling Service](https://www.nottingham.edu.my/Wellbeing/Counselling/UniversityCounsellingService.aspx) 🤖, [Mental Health Advisory service](https://www.nottingham.edu.my/Wellbeing/Induction-for-new-Students/Induction.aspx) 🤖
 
-## Mexico · 1 school
+## Mexico · 2 schools
 
 - **Universidad Autónoma "Benito Juárez" de Oaxaca**: [University health services (DASU)](https://www.uabjo.mx/la-uabjo-ofrece-servicios-de-salud-gratuitos-para-las-universitarias) 🤖
+- **Universidad Tecnológica Emiliano Zapata**: [Reproductive health and contraceptives](https://www.utez.edu.mx/servicios-medicos/) 🤖
 
 ## Netherlands · 3 schools
 
@@ -1401,14 +1494,20 @@
 - **Nnamdi Azikiwe University**: [Counselling](https://unizik.edu.ng/student-support) 🤖
 - **University of Maiduguri**: [Student counselling](http://www.unimaid.edu.ng/Counselling_Human_Development_Centre.php) 🤖
 
+## North Macedonia · 1 school
+
+- **University American College Skopje**: [Counselling](https://uacs.edu.mk/life-at-uacs) 🤖
+
 ## Norway · 1 school
 
 - **Molde University College**: [Student Q&A helpline (Studenter spør)](https://www.himolde.no/livet-rundt-studiene/) 🤖
 
-## Oman · 2 schools
+## Oman · 4 schools
 
 - **Dhofar University**: [On-campus clinic (free medical care)](https://www.du.edu.om/campus-life-in-du/) 🤖
 - **Muscat College**: [General health consultation](https://muscatcollege.edu.om/student-services/) 🤖
+- **National University of Science and Technology**: [Counselling](https://nu.edu.om/campus-life/) 🤖
+- **Sohar University**: [Medical consultation (Medical Services)](https://www.su.edu.om/student-services/) 🤖
 
 ## Pakistan · 7 schools
 
@@ -1420,12 +1519,19 @@
 - **Quaid-i-Azam University**: [On-site medical laboratory](https://qau.edu.pk/medical-services/) 🤖
 - **Superior University**: [Well Being Centre counselling](https://swc.superior.edu.pk/) 🤖
 
-## Papua New Guinea · 1 school
+## Panama · 1 school
 
+- **ISAE University**: [Campus nursing health services (Enfermería)](https://www.isaeuniversidad.ac.pa/enfermeria-2/) 🤖
+
+## Papua New Guinea · 2 schools
+
+- **Innovative University of Enga**: [Wellness Days health checks](https://www.iue.ac.pg/health-and-recreation/) 🤖
 - **University of Papua New Guinea**: [University Clinic health care](https://www.upng.ac.pg/about-upng/facilities-services/health-services) 🤖
 
-## Peru · 4 schools
+## Peru · 6 schools
 
+- **Universidad Continental**: [Psychological counselling](https://estudiantes.ucontinental.edu.pe/oficinas/bienestar-estudiantil/centro-de-atencion-psicologica/) 🤖
+- **Universidad María Auxiliadora**: [Counselling (Consejería Psicológica)](https://uma.edu.pe/bienestar-universitario/) 🤖
 - **Universidad Privada Antenor Orrego**: [Lab tests for new students (Análisis gratuitos)](https://upao.edu.pe/pregrado/bienestar-universitario/servicios-de-salud/) 🤖, [Medicines (Botiquín Universitario)](https://upao.edu.pe/pregrado/bienestar-universitario/servicios-de-salud/) 🤖
 - **Universidad Privada San Juan Bautista**: [Psychological counselling (Psiconet)](https://www.upsjb.edu.pe/vida-universitaria/direccion-acompanamiento-bienestar-estudiante/) 🤖
 - **Universidad Ricardo Palma**: [Medical centre care (Centro Médico URP)](https://www.urp.edu.pe/oficinas/oficina-de-bienestar-universitario/) 🤖
@@ -1442,8 +1548,9 @@
 - **University of Batangas**: [Counseling and Psychological Wellness Center (CoPWell)](https://ub.edu.ph/counseling-and-psychological-wellness-center-department/) 🤖
 - **University of Northern Philippines**: [Medical and dental services](https://unp.edu.ph/medical-services/) 🤖
 
-## Poland · 7 schools
+## Poland · 8 schools
 
+- **Agricultural University of Kraków**: [Counselling (Pomoc psychologiczna)](https://urk.edu.pl/student/pomoc-psychologiczna-dla-studentow) 🤖
 - **Bydgoszcz University of Science and Technology**: [Psychological counselling (pomoc psychologiczna)](https://pbs.edu.pl/pl/student/sprawy-studenckie/pomoc-psychologiczna) 🤖
 - **Fine Arts Academy in Gdansk**: [Psychological Consultations (Dyżur Psychologiczny)](https://asp.gda.pl/studenci/dyzur-psychologiczny-dla-studentow-doktorantow-oraz-pracownikow-asp,547) 🤖
 - **Kielce University of Technology**: [Psychological clinic (Poradnia psychologiczna)](https://tu.kielce.pl/studenci/przychodnia-studencka/) 🤖
@@ -1465,29 +1572,52 @@
 - **Universidad de Puerto Rico, Arecibo**: [Medical services (Servicios Médicos)](https://upra.edu/estudiantiles/servicios-medicos/) 🤖
 - **Universidad Interamericana de Puerto Rico, San Germán**: [Counselling Centre (Centro de Consejería Profesional)](https://sg.inter.edu/decanato-de-estudiantes/centro-de-consejeria-profesional/) 🤖, [Wellbeing and prevention (Desarrollo Humano y Prevención)](https://sg.inter.edu/decanato-de-estudiantes/desarrollo-humano-y-prevencion-2/) 🤖
 
-## Romania · 6 schools
+## Romania · 10 schools
 
+- **Art and Design University of Cluj-Napoca**: [Career counselling (CICOCA)](https://uad.ro/studenti/consiliere/centrul_informare/index.htm) 🤖
 - **Emanuel University**: [Dental clinic (Cabinet stomatologic)](https://emanuel.ro/cabinet-stomatologic/) 🤖
+- **Politehnica University of Bucharest**: [Student medical and dental clinic](https://upb.ro/asistenta-medicala/) 🤖
+- **Sapientia University**: [Counselling](https://sapientia.ro/en/education//career-counseling-center/about-us__) 🤖
 - **Technical University of Cluj-Napoca**: [Dental care (Cabinet stomatologic)](https://utcluj.ro/student/campus-si-facilitati) 🤖
+- **Tibiscus University of Timișoara**: [Medical care (Servicii Medicale)](https://tibiscus.ro/servicii-medicale/) 🤖
 - **Universitatea de Vest "Vasile Goldiş"**: [Campus medical office (Cabinet Medical UVVG)](https://www.uvvg.ro/cabinet-medical/) 🤖
 - **University of Bucharest**: [Medical service (Asistență Medicală Gratuită)](https://unibuc.ro/student-ub/campus/asistenta-medicala-gratuita/) 🤖
 - **University of Medicine and Pharmacy of Cluj-Napoca**: [Psychological counselling and career guidance](https://umfcluj.ro/en/university/didactic-prorectorate/psychological-counselling-career-guidance-centre/) 🤖
 - **University of Medicine and Pharmacy of Timisoara**: [Career counselling for foreign students (ISCO)](https://www.umft.ro/en/professional-career-counseling-and-career-guidance-for-foreign-students/) 🤖, [Psychological counselling (CCOC)](https://www.umft.ro/en/psychological-counseling/) 🤖
 
-## Russia · 12 schools
+## Russia · 31 schools
 
 - **Adyghe State University**: [Psychological help (психологическая помощь)](https://www.adygnet.ru/zhizn-v-agu/sotsialnaya-podderzhka-studentov/psikhologicheskaya-podderzhka/) 🤖
+- **Baikal State University**: [Fluorography screening (Флюорографическое обследование)](https://bgu.ru/student/health/) 🤖
+- **Dobrolyubov Linguistics University of Nizhny Novgorod**: [Counselling (Кабинет психологической помощи)](https://www.lunn.ru/ru/page/kabinet-psihologicheskoy-pomoshchi) 🤖
 - **Immanuel Kant Baltic Federal University**: [Psychological help (Психологическая помощь)](https://kantiana.ru/students/psikhologicheskaya-pomoshch-studentam/) 🤖
+- **Innopolis University**: [Campus sports center](https://innopolis.university/campus) 🤖
 - **ITMO University**: [Psychological support (Психологическая поддержка)](https://student.itmo.ru/ru/services/health/psychological_help) 🤖
+- **K.G. Razumovsky Moscow State University of Technology and Management**: [Counselling (Психологическая служба)](https://mgutm.ru/student/student-info/edinoe-okno/) 🤖
+- **Kadyrov Chechen State University**: [Pool and gym passes (Абонементы в бассейн и фитнес-зал)](https://www.chesu.ru/sotsialnaya-podderzhka) 🤖
+- **Moscow Polytechnic University**: [Counselling](http://www.mospolytech.ru/en/student-s-life/psychological-counseling-service/) 🤖
 - **Moscow State Academy of Veterinary Medicine and Biotechnology**: [Counselling (Психологическое консультирование)](https://mgavm.ru/academy/young_family_support/) 🤖
 - **Moscow University for the Humanities**: [Psychological service (Психологическая служба)](https://mosgu.ru/students/psikhologicheskaya-sluzhba/) 🤖
+- **Nizhny Novgorod State Pedagogical University**: [Counselling (Служба психологического сопровождения)](https://mininuniver.ru/sluzhba-psikhologicheskogo-soprovozhdeniya-mininskogo-universiteta) 🤖
+- **Nizhny Novgorod State Technical University**: [Counselling (Психологическое консультирование)](https://www.nntu.ru/content/studentam/psikhologicheskoe-konsultirovanie) 🤖
 - **Novosibirsk State University**: [Psychological counselling (Психологические консультации)](https://www.nsu.ru/n/life/psikhologicheskaya-podderzhka.php) 🤖
+- **Pacific National University**: [Student polyclinic (Студенческая поликлиника)](https://togudv.ru/ru/disabilities/) 🤖
+- **Peoples' Friendship University of Russia**: [Counselling (Психологическая помощь)](https://www.rudn.ru/education/students-with-disabilities) 🤖
+- **Privolzhsky Research Medical University**: [Medical point (Медицинский пункт)](https://pimunn.ru/student/student/) 🤖
+- **Russian Biotechnological University (BIOTECH)**: [Psychological support](https://rosbiotech.ru/studport/faq/) 🤖
 - **Russian State University for the Humanities**: [Psychological help (Бесплатная психологическая помощь)](https://www.rsuh.ru/student/about-department/podderzhka-studencheskih-semey/Index.php) 🤖
+- **Saint Petersburg State Agrarian University**: [Counselling (Психологическая поддержка)](https://spbgau.ru/studencheskaya-zhizn/studencheskiy-gorodok/psikhologicheskaya-podderzhka/) 🤖
+- **Saint Petersburg State Forest Technical University**: [Medical care for student families](https://spbftu.ru/student-life/pod-family) 🤖, [Campus gym](https://spbftu.ru/student-life/social-security/studgorodok) 🤖
+- **Samara State Technical University**: [Sanatorium stay (Санаторий-профилакторий)](https://samgtu.ru/bachelors/bachelors-dormitory) 🤖
+- **Samara State Transport University**: [Counselling (Психологическая помощь)](https://www.samgups.ru/education/studentam/stranichka-psikhologa/) 🤖
 - **Siberian State Transport University**: [Psychological counselling (Психологическая помощь)](https://www.stu.ru/info/index.php?page=3773) 🤖
 - **St. Petersburg State Cinema and TV University**: [Psychological support service (Психологическая служба)](https://www.gikit.ru/departments/psy/about/) 🤖
+- **Stavropol State Agrarian University**: [Counselling (Психологическая служба)](https://stgau.ru/information/faq) 🤖
 - **Tver State Technical University**: [Counselling (психологических консультаций)](https://www.tstu.tver.ru/learner/stud_family/) 🤖
 - **Tyumen State University**: [Psychological support (Центр психологической поддержки)](https://www.utmn.ru/studentam/obshchezhitiya/studencheskie-obshchezhitiya/psikhologo-pedagogicheskaya-podderzhka/) 🤖
 - **Volgograd State Technical University**: [Sanatorium voucher (санаторий-профилакторий)](https://www.vstu.ru/student/pom/) 🤖
+- **Voronezh State Medical Academy**: [Counselling (Психологическая служба)](https://moodle.vrngmu.ru/) 🤖
+- **Yaroslav-the-Wise Novgorod State University**: [Sanatorium-preventorium stay (Санаторий-профилакторий)](https://www.novsu.ru/study/medical_centers/) 🤖
 
 ## Saudi Arabia · 3 schools
 
@@ -1502,6 +1632,10 @@
 ## Seychelles · 1 school
 
 - **University of Seychelles - American Institute of Medicine**: [Student health clinic (medical care)](http://www.usaim.edu/campus-life) 🤖, [Confidential mental-health counseling](http://www.usaim.edu/campus-life) 🤖, [Year-round wellness program](http://www.usaim.edu/campus-life) 🤖
+
+## Sierra Leone · 1 school
+
+- **University of Sierra Leone**: [Annual health consultations and tests](https://usl.edu.sl/acacsc) 🤖
 
 ## Singapore · 1 school
 
@@ -1520,13 +1654,21 @@
 - **University of Limpopo**: [Counselling and mental health services (CSCD)](https://www.ul.ac.za/student-counselling/) 🤖
 - **University of the Witwatersrand**: [ICAS-Wits crisis texting app](https://www.wits.ac.za/ccdu/contact-us/) 🤖
 
-## South Korea · 2 schools
+## South Korea · 9 schools
 
+- **Baewha Women's University**: [Health room & free medicine (보건실)](https://www.baewha.ac.kr/contents/contents.do?ciIdx=1182&menuId=2974) 🤖, [Counselling (학생상담센터)](https://www.baewha.ac.kr/contents/contents.do?ciIdx=1169&menuId=3017) 🤖
 - **Chonnam National University**: [Student counselling centre (학생생활상담센터)](https://www.jnu.ac.kr/MainUniLife/StudentSupport/CounselingGC) 🤖
+- **Dongduk Women's University**: [Counselling (심리상담 및 검사)](https://counseling.dongduk.ac.kr/page/sub1_7) 🤖
+- **Gyeonggi University of Science and Technology**: [Counselling & psychological testing](https://www.gtec.ac.kr/cms/FrCon/index.do?MENU_ID=970) 🤖
+- **Hansei University**: [Counselling (상담센터)](https://hansei.ac.kr/view.do?no=11803) 🤖
+- **Seojeong University**: [Counselling (학생상담센터)](https://www.seojeong.ac.kr/main/institution/counseling-center.do) 🤖
+- **Seoul National University**: [Student health screening](https://www.snu.ac.kr/campuslife/aid/health/hospital1) 🤖, [CPR training](https://www.snu.ac.kr/campuslife/aid/health/hospital1) 🤖
 - **Songwon University**: [Student Counselling (학생상담센터)](https://sangdam.songwon.ac.kr/sb/SE_Board.asp?action=view&SEQ=1&movePage=1&pgKey=21&boardID=H0501) 🤖
+- **Sungwoon University**: [Career counselling](http://sw.ac.kr/sw/service/center.do) 🤖
 
-## Spain · 3 schools
+## Spain · 4 schools
 
+- **CEU San Pablo University**: [Counselling (Gabinete Psicológico)](https://www.uspceu.com/conocenos/campus-e-instalaciones) 🤖
 - **GBSB Global Business School**: [Entrepreneurship counselling sessions](https://www.global-business-school.org/entrepreneurship-center/) 🤖
 - **Universidad de Cádiz**: [Psychological support (Servicio de Atención Psicológica)](https://sap.uca.es/) 🤖
 - **Universidad San Jorge**: [Psychoeducational counselling (SOAP)](https://www.usj.es/vive-campus/atencion-personalizada/servicio-de-orientacion-y-atencion-psicoeducativa) 🤖
@@ -1534,6 +1676,10 @@
 ## Sri Lanka · 1 school
 
 - **Sri Lanka Institute of Information Technology (SLIIT)**: [Counselling and psychotherapy](https://www.sliit.lk/life-at-sliit/support-services/health-and-wellbeing) 🤖
+
+## Sudan · 1 school
+
+- **The Future University**: [Counselling](https://fu.edu.sd/Student-Affairs) 🤖
 
 ## Sweden · 1 school
 
@@ -1559,8 +1705,9 @@
 
 - **Sripatum University**: [University Infirmary (SPU Health Centre)](https://spuic.spu.ac.th/community/student-services/) 🤖, [Psychologist consultation (Counseling Center)](https://spuic.spu.ac.th/community/student-services/) 🤖
 
-## Türkiye · 4 schools
+## Türkiye · 5 schools
 
+- **Istanbul Kent University**: [Counselling](https://www.kent.edu.tr/psychological-counseling-and-guidance-101796) 🤖
 - **Istanbul Medipol University**: [Psychological counselling](https://www.medipol.edu.tr/en/psychological-counseling-and-guidance-unit) 🤖
 - **Karatay University**: [Guidance & Counselling (Rehberlik ve Psikolojik Danışmanlık)](https://www.karatay.edu.tr/tr/birim/karatay-rehberlik-merkezi) 🤖
 - **Nuh Naci Yazgan University**: [Campus medical care (sağlık ofisi)](https://adayogrenciler.nny.edu.tr/saglik) 🤖, [Psychological counselling (Psikolojik Danışmanlık)](https://adayogrenciler.nny.edu.tr/saglik) 🤖
@@ -1578,18 +1725,30 @@
 - **Kyambogo University**: [Guidance and counselling](https://welfare.kyu.ac.ug/) 🤖
 - **Team University**: [Counselling](http://teamuniversity.ac.ug/student-life) 🤖
 
-## Ukraine · 1 school
+## Ukraine · 6 schools
 
+- **International European University**: [Counselling (Зустрічі з психологом)](https://ieu.edu.ua/navchannia/pidtrymka-studentiv/psykholohichna-pidtrymka) 🤖
 - **Kharkiv National University**: [Psychological support](https://karazin.ua/en/universitet/structure/strukturni-pidrozdily/upravlinnia-sotsialnykh-osvitnikh-initsiatyv-ta-rozvytku-spi/psykholohichna-pidtrymka-studentiv-karazinskoho/) 🤖
+- **National University of Food Technologies**: [Campus gym](https://nuft.edu.ua/en/) 🤖
+- **National University «Yuri Kondratyuk Poltava Polytechnic»**: [Counselling](https://nupp.edu.ua/page/psiholog.html) 🤖
+- **Nizhyn Gogol State University**: [Counselling (Психологічна служба)](https://www.ndu.edu.ua/index.php/ua/psikhologichna-sluzhba/pro-nas-ps-sluzba) 🤖
+- **Polissia National University**: [Psychological support groups (Safe Space)](https://polissiauniver.edu.ua/%d0%bf%d1%81%d0%b8%d1%85%d0%be%d0%bb%d0%be%d0%b3%d1%96%d1%87%d0%bd%d0%b8%d0%b9-%d1%85%d0%b0%d0%b1-safe_space/) 🤖
 
-## United Arab Emirates · 3 schools
+## United Arab Emirates · 5 schools
 
 - **Ajman University**: [Counselling Unit support](https://www.ajman.ac.ae/en/student-life/counseling-unit) 🤖
+- **City University Ajman**: [Campus medical clinic](https://cu.ac.ae/life-at-cua/health-wellness/) 🤖, [Counselling](https://cu.ac.ae/life-at-cua/health-wellness/) 🤖
 - **Gulf Medical University**: [Counseling and psychological support](https://gmu.ac.ae/students-wellbeing-center/swc-services/) 🤖
+- **Murdoch University Dubai**: [Online peer and therapy support](https://www.murdochuniversitydubai.com/explore/student-life/student-wellbeing/) 🤖
 - **Sorbonne University Abu Dhabi**: [Counselling Services](https://www.sorbonne.ae/student-life-and-services/student-success-and-wellbeing) 🤖
 
-## Venezuela · 1 school
+## Uzbekistan · 1 school
 
+- **TEAM University Tashkent**: [Counselling (Wellbeing support)](https://teamuni.uz/en/student-support) 🤖
+
+## Venezuela · 2 schools
+
+- **Instituto Universitario de Tecnología Readic**: [Medical consultations (Servicios médicos)](https://unir.edu.ve/servicios-medicos/) 🤖
 - **Universidad José Maria Vargas**: [Medical care (Sistema Integral de Salud)](https://www.ujmv.edu/estudiantes) 🤖
 
 ## Vietnam · 8 schools

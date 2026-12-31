@@ -3,7 +3,7 @@
 
 **Good for:** Paper pages, posters and 3D prints.
 
-210 offers · 208 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+215 offers · 213 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## United States · 161 schools
 
@@ -195,6 +195,10 @@
 - **Simon Fraser University**: [Surrey fabricommons makerspace](https://www.sfu.ca/surrey/news-and-events/news-all/campus-news-and-updates/stitching-together-sustainability-and-innovation-at-sfu-surrey-s/)
 - **Toronto Metropolitan University**: [Makerspace and 3D printing](https://library.torontomu.ca/dmelab/home/3dprinting/) 🤖
 
+## Chile · 1 school
+
+- **Universidad Finis Terrae**: [Printing](https://finis.cl/estudiantes/recursos-estudiantiles/) 🤖
+
 ## Denmark · 1 school
 
 - **Technical University of Denmark**: [Black-and-white printing (DTU Databar)](https://www.bibliotek.dtu.dk/en/Use-the-library/Library/Study-environment-and-it) 🤖
@@ -202,6 +206,10 @@
 ## Estonia · 1 school
 
 - **Estonian Business School**: [Black-and-white printing](https://students.ebs.ee/it/printing/) 🤖
+
+## Finland · 1 school
+
+- **Karelia University of Applied Sciences**: [Printing](https://www.karelia.fi/en/library-faq/) 🤖
 
 ## France · 5 schools
 
@@ -225,10 +233,12 @@
 - **University College Cork**: [Library 3D printing](https://libguides.ucc.ie/3D-printing)
 - **University of Galway**: [Free printing](https://library.universityofgalway.ie/studying/makerspace/) 🤖, [Makerspace and 3D printing](https://library.universityofgalway.ie/studying/makerspace/) 🤖
 
-## Japan · 3 schools
+## Japan · 5 schools
 
+- **Fuji University**: [Printing (A4)](http://www.fuji-u.ac.jp/about-ifu/campus-guide.html) 🤖
 - **Kyoto Notre Dame University**: [Printing service (印刷サービス)](https://www.notredame.ac.jp/education/technology/dx/) 🤖
 - **Saku University**: [Photocopying (資料の複写)](https://www.saku.ac.jp/library/guide/) 🤖
+- **Tama University**: [Printing](https://mss-sgs.tama.ac.jp/) 🤖
 - **Wako University**: [Copies for note-taking (ノートテイク)](https://www.wako.ac.jp/campuslife/barrier-free/study.html) 🤖
 
 ## Kuwait · 1 school
@@ -252,6 +262,10 @@
 ## Norway · 1 school
 
 - **Oslo National Academy of the Arts**: [Printing quota (gratiskvota)](https://khio.no/intranett/for-studenter/it-for-studentar) 🤖
+
+## Oman · 1 school
+
+- **Sohar University**: [Printing](https://www.su.edu.om/information-technology-services/) 🤖
 
 ## Poland · 1 school
 

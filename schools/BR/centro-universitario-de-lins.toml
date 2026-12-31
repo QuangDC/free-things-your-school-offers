@@ -1,0 +1,25 @@
+name = "Centro Universitário de Lins"
+country = "BR"
+website = "https://www.unilins.edu.br/"
+
+[[offers]]
+name = "Azure Dev Tools for Teaching"
+category = "software"
+summary = "Free official Microsoft software licences for education, research, and entrepreneurship."
+who = "Enrolled UNILINS students and faculty"
+how = "Use the offer page form. Distance learners can use their enrolment email. If no password arrives in 48 hours, email ti@fpte.br with your name and student ID."
+limits = "Active affiliation and academic use required. Sharing is prohibited. Downloaded perpetual keys remain valid for personal, noncommercial use."
+source = "https://unilins.edu.br/microsoft/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Office 365 suite (Word, Excel, PowerPoint, Teams, email) and OneDrive cloud storage."
+who = "Enrolled UNILINS students and faculty"
+how = "Select Office 365 on the offer page form. Distance learners can use the email supplied at enrolment."
+limits = "Expires after graduation or end of academic affiliation. Works on Windows, macOS, iOS, Android, and web."
+source = "https://unilins.edu.br/microsoft/"
+checked = 2026-12-31
+found_by = "script"

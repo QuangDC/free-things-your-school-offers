@@ -1,0 +1,13 @@
+name = "Shumen University"
+country = "BG"
+website = "https://www.shu.bg/"
+
+[[offers]]
+name = "Career services (Кариерен център)"
+category = "career"
+summary = "Free career guidance services for all students of Shumen University."
+who = "All Shumen University students"
+how = "Visit the University Career Center and speak with career guidance specialists."
+source = "https://career.shu.bg/studenti/"
+checked = 2026-12-31
+found_by = "script"

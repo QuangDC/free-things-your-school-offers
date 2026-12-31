@@ -1,0 +1,14 @@
+name = "Pontifical University of Saint Thomas Aquinas"
+country = "IT"
+website = "https://angelicum.it/teologia/it/"
+
+[[offers]]
+name = "Writing tutoring (Tutor di scrittura)"
+category = "learning"
+summary = "Free English writing tutoring covering brainstorming, thesis development, organization, style, and editing skills."
+who = "Students of all faculties at the Angelicum"
+how = "Use the page form at least 48 hours ahead. For advance review, email the tutor a draft under 5 pages and assignment instructions at least 48 hours ahead."
+limits = "English writing. Up to 60 min. Drafts over 5 double-spaced pages need multiple sessions. Give 24 hours' notice to cancel. 10 min late cancels the session."
+source = "https://angelicum.it/it/studenti/writing-tutors/"
+checked = 2026-12-31
+found_by = "script"

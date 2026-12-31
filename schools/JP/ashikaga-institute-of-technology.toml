@@ -1,0 +1,24 @@
+name = "Ashikaga Institute of Technology"
+country = "JP"
+website = "https://www.ashikaga.ac.jp/"
+
+[[offers]]
+name = "Counselling (学生相談室)"
+category = "health"
+summary = "Free, confidential counselling with clinical psychologists and specialists for university life, career, or personal concerns."
+who = "Ashikaga Institute of Technology students"
+how = "Omae: visit the health room or Student Support, or call 0284-62-0950. Honjo: contact the health staff in person, at honjyojimu@g.ashikaga.ac.jp or 0284-64-8511."
+limits = "Omae counselling generally Wed–Thu 10:30–16:30. Honjo counselling Fri 11:00–18:00."
+source = "https://ashikaga.ac.jp/publihhealthfacility/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Tutoring (学習支援室)"
+category = "learning"
+summary = "Free one-on-one remedial tutoring in math, physics, chemistry, and English."
+who = "Ashikaga Institute of Technology students"
+how = "Visit the Learning Support Room (学習支援室); no registration required."
+source = "https://ashikaga.ac.jp/learningsupportoffice/"
+checked = 2026-12-31
+found_by = "script"

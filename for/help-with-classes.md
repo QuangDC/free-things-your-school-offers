@@ -3,7 +3,7 @@
 
 **Good for:** Someone to explain a hard subject, free courses, exam practice.
 
-1141 offers · 1006 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+1184 offers · 1046 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -923,12 +923,16 @@
 
 - **Bermuda College**: [Tutoring](https://www.college.bm/index.php/student-resources/centre-for-learning-and-academic-success) 🤖, [Tutor.com](https://www.college.bm/index.php/student-resources/centre-for-learning-and-academic-success) 🤖
 
-## Brazil · 2 schools
+## Brazil · 6 schools
 
+- **Centro Universitário Católica de Quixadá**: [Academic & psychopedagogical support (NAP)](https://unicatolicaquixada.edu.br/nap/) 🤖
 - **Centro Universitário De Goiás - UNIGOIÁS**: [Digital skills course (Inclusão Digital)](https://unigoias.com.br/extensao/) 🤖
+- **Centro Universitário do Cerrado Patrocínio**: [Academic leveling courses](https://www.unicerp.edu.br/programa-de-apoio/) 🤖
+- **Centro Universitário Filadélfia**: [Red Hat Academy courses (RH124 & CL110)](https://unifil.br/presencial/engenharia-de-software-bacharelado/) 🤖
 - **UNINOVE**: [Voxy](https://www.uninove.br/beneficios-ao-aluno) 🤖
+- **Universidade Municipal de São Caetano do Sul**: [Altissia language courses](https://uscs.edu.br/vantagens-uscs/) 🤖
 
-## Canada · 28 schools
+## Canada · 29 schools
 
 - **Algonquin College**: [Coaching Lab individual and group coaching](https://www.algonquincollege.com/slc/?p=1957) 🤖, [Academic skills workshops](https://www.algonquincollege.com/slc/?p=1957) 🤖
 - **British Columbia Institute of Technology**: [Tutoring](https://www.bcit.ca/learning-commons/peer-tutoring/) 🤖
@@ -950,6 +954,7 @@
 - **Southern Alberta Institute of Technology**: [LinkedIn Learning](https://www.sait.ca/student-life/tech-tools-and-accounts/online-learning-tools-and-software) 🤖
 - **St. Lawrence College**: [LinkedIn Learning](https://www.stlawrencecollege.ca/services/campus-services/information-technology-services-its/how-to-it-service-guides-students) 🤖
 - **St. Mary's University**: [Tutoring](https://stmu.ca/campus-life/student-clubs/academic-support/) 🤖
+- **St. Thomas University**: [Writing help (The Writing Centre)](https://stu.ca/studentlife/student-supports/) 🤖
 - **the University of Lethbridge**: [LinkedIn Learning for Dhillon students](https://www.ulethbridge.ca/dhillon/linkedin-learning) 🤖
 - **University Canada West**: [Tutoring](https://www.ucanwest.ca/academics/library/learning-commons) 🤖
 - **University of British Columbia**: [AMS group tutoring](https://www.ams.ubc.ca/support-services/student-services/tutoring/)
@@ -965,9 +970,10 @@
 - **Universidad Mayor**: [Extra self-study courses (Curso de autoaprendizaje)](https://advance.umayor.cl/educacion-online/ingenieria-civil-informatica-plan-continuidad) 🤖
 - **Universidad Tecnológica Metropolitana**: [Complementary diplomas (Diplomados)](https://www.utem.cl/oferta-academica/pregrado/centro-de-orientacion-y-becas/beneficios-y-servicios-para-estudiantes-utem/) 🤖
 
-## Colombia · 2 schools
+## Colombia · 3 schools
 
 - **Corporación Universitaria de la Costa (UNICOSTA)**: [Individual and group tutoring (tutorías)](https://www.cuc.edu.co/noticias-principales/date-un-plus-con-nuestras-tutorias-individuales-o-grupales-que-la-cuc-te-ofrece-gratis) 🤖
+- **Universidad de San Buenaventura**: [MATLAB training](https://www.usbbog.edu.co/matlab/) 🤖
 - **Universidad Piloto de Colombia**: [Adobe Educa (free Adobe courses)](https://www.unipiloto.edu.co/centro-de-servicios-de-tecnologia-citius/) 🤖
 
 ## Dominican Republic · 2 schools
@@ -979,10 +985,12 @@
 
 - **Universidad San Francisco de Quito**: [Academic tutoring (Learning Center)](https://www.usfq.edu.ec/es/campus-life/bienestar-estudiantil) 🤖
 
-## Egypt · 2 schools
+## Egypt · 4 schools
 
+- **Alamein International University**: [Coursera](https://aiu.edu.eg/coursera-partnership/) 🤖
 - **Assiut University**: [Digilians digital training (الرواد الرقميون)](https://aun.edu.eg/student/index.php/ar/node/35569) 🤖
 - **Benha University**: [Digilians digital skills programme (الرواد الرقميون)](https://stud.bu.edu.eg/index.php?option=com_k2&view=item&id=632:digilians&Itemid=781) 🤖
+- **British University in Egypt**: [Disability and learning support](https://www.bue.edu.eg/student-support-and-wellbeing/disability-and-specific-learning-difficulty-servicesdisability-and-specific-learning-difficulty-services-bue) 🤖
 
 ## Ethiopia · 1 school
 
@@ -992,12 +1000,14 @@
 
 - **University of Helsinki**: [Finnish language courses](https://www.helsinki.fi/en/admissions-and-education/international-students/student-life-helsinki/benefits-and-services-students)
 
-## France · 11 schools
+## France · 13 schools
 
 - **American University of Paris**: [LinkedIn Learning](https://www.aup.edu/it-services/get-started/student) 🤖
 - **Ecole Nationale de la Statistique et de l'Administration Economique**: [Public speaking training (Agora)](https://www.ensae.fr/en/vie-ecole/associations-etudiantes) 🤖
 - **Ecole Nationale Supérieure de Techniques Avancées**: [Aid'ENSTA past exam papers](https://www.ensta.fr/en/campus/student-life/student-associations) 🤖
 - **ESSEC Business School**: [Science tutoring (ESSEC Club of Sciences)](https://www.essec.edu:443/fr/pages/associations-etudiantes/) 🤖
+- **Gustave Eiffel University**: [French language courses (FLE / FLS)](https://www.univ-gustave-eiffel.fr/international/etudiants-internationaux) 🤖
+- **University of Côte d'Azur**: [Language Resource Centers (Centres de Ressources en Langues)](https://univ-cotedazur.eu/developing-your-career/finding-or-changing-your-career-path) 🤖
 - **Université Catholique de l' Ouest**: [Entrepreneur certificate (Certificat étudiant entrepreneur)](http://www.uco.fr/formation/etudiant-entrepreneur/certificat-etudiant-entrepreneur) 🤖
 - **Université Claude Bernard Lyon 1**: [Peer tutoring (tutorat)](https://www.univ-lyon1.fr/campus/vie-etudiante) 🤖
 - **Université d'Angers**: [Anjou Inter Langues language courses](https://www.univ-angers.fr/fr/vous-etes/etudiant-e/enseignements-d-ouverture-optionnels-2.html) 🤖
@@ -1006,8 +1016,9 @@
 - **Université de Strasbourg**: [French courses for international students (FLE Lansad)](https://fle-iief.unistra.fr/formations/fle-en-licence-et-master/) 🤖, [Self-access French learning (Pangloss language centre)](https://fle-iief.unistra.fr/formations/fle-en-licence-et-master/) 🤖
 - **Université Le Havre Normandie**: [French as a foreign language courses (FLE)](https://www.univ-lehavre.fr/fr/international/venir-au-havre/etudiants-internationaux/) 🤖, [French support tutoring (Tutorat de soutien en français)](https://www.univ-lehavre.fr/fr/international/venir-au-havre/etudiants-internationaux/) 🤖
 
-## Germany · 11 schools
+## Germany · 12 schools
 
+- **Cologne University of Catholic Theology**: [German language support (Sprachenförderung)](https://www.khkt.de/campusleben/sprachenfoerderung) 🤖
 - **Evangelische Hochschule Hessen**: [Online language courses (Online-Sprachkurse)](https://www.eh-hessen.de/hochschule/einrichtungen/international-office/erasmus/studierende/auslandsstudium/) 🤖
 - **HFH Hamburger Fern-Hochschule**: [Academic writing coaching (Akademische Schreibberatung)](https://www.hfh-fernstudium.de/fernstudium-studienberatung) 🤖
 - **Hochschule Biberach**: [HERDT Campus All-you-can-read](https://www.hochschule-biberach.de/hochschule/einrichtungen/rechenzentrum) 🤖
@@ -1028,9 +1039,10 @@
 
 - **Universidad José Cecilio del Valle**: [Subject tutoring (Servicio de Tutorías)](https://ujcv.edu.hn/bienestar-y-desarrollo-estudiantil/) 🤖, [Development workshops (Talleres de Desarrollo)](https://ujcv.edu.hn/bienestar-y-desarrollo-estudiantil/) 🤖
 
-## Hungary · 2 schools
+## Hungary · 3 schools
 
 - **Budapest University of Technology and Economics**: [Language courses (Nyelvtanulás)](https://www.bme.hu/BME-s-lettem) 🤖
+- **University of Sopron**: [Tutoring](https://international.uni-sopron.hu/student-support-centre) 🤖
 - **University of Szeged**: [Coursera for SZTE](https://u-szeged.hu/coursera) 🤖
 
 ## India · 2 schools
@@ -1038,30 +1050,48 @@
 - **Parul University**: [Apple Authorised Training Workshops](https://www.paruluniversity.ac.in/academics/apple-innovation-lab/) 🤖
 - **Shobhit University, Meerut**: [Value-added courses](https://www.shobhituniversity.ac.in/programmes/sbas/msc.php) 🤖
 
+## Indonesia · 2 schools
+
+- **Muhammadiyah University of Palangkaraya**: [Plagiarism check (Cek Plagiarisme)](https://library.umpr.ac.id/layanan/sitasi-dan-plagiarisme/) 🤖
+- **Universitas Islam Negeri Walisongo**: [TOEFL & IMKA e-learning (elearning PPB)](https://ppb.walisongo.ac.id/) 🤖
+
+## Iraq · 1 school
+
+- **Islamic University of Najaf**: [Training & development programs](https://iunajaf.edu.iq/en/2026/12/07/the-continuing-education-center-at-the-islamic-university-launches-a-package-of-free-training-and-development-programs/) 🤖
+
 ## Ireland · 3 schools
 
 - **Griffith College**: [LinkedIn Learning](https://www.griffith.ie/offices/it-services/information-technology-training) 🤖
 - **Munster Technological University**: [Academic Learning Centre (ALC)](https://www.mtu.ie/student-services/) 🤖
 - **University of Limerick**: [LinkedIn Learning](https://www.ul.ie/brightspace/articles/sharing-linkedin-learning-content-on-your-brightspace-courses) 🤖, [Regional Writing Centre tutoring](https://ul.ie/regional-writing-centre/faqs) 🤖
 
-## Italy · 5 schools
+## Italy · 6 schools
 
 - **IULM University**: [SuperReading reading course (Corso SuperReading)](https://www.iulm.it/it/vivere-in-iulm/tutorato-e-counseling/studenti-disabilita) 🤖
 - **Politecnico di Bari**: [Language Training Labs](https://www.poliba.it/it/centro-linguistico-di-ateneo) 🤖, [Language Courses](https://www.poliba.it/it/centro-linguistico-di-ateneo) 🤖
+- **Pontifical University of Saint Thomas Aquinas**: [Writing tutoring (Tutor di scrittura)](https://angelicum.it/it/studenti/writing-tutors/) 🤖
 - **University of Campania Luigi Vanvitelli**: [Rosetta Stone language courses](https://unina2.it/index.php/en/international/services-for-foreign-students/language-courses-rosetta-stone-platform) 🤖
 - **University of Catania**: [Communication training (Comunicazione e ascolto)](https://www.unict.it/it/servizi/counseling-psicologico) 🤖, [Language courses (CLA)](https://www.unict.it/it/internazionale) 🤖
 - **University of Perugia**: [Educational counselling (counseling pedagogico-didattico)](https://www.unipg.it/servizi/counseling-psicologico-e-pedagogico-didattico) 🤖
 
-## Japan · 9 schools
+## Japan · 17 schools
 
 - **Aichi University**: [ALC NetAcademy NEXT](https://www.aichi-u.ac.jp/guide/op_student) 🤖
+- **Ashikaga Institute of Technology**: [Tutoring (学習支援室)](https://ashikaga.ac.jp/learningsupportoffice/) 🤖
+- **Globiz Professional University**: [Qualification prep courses (課外特別講座)](https://gpu.ac.jp/career/) 🤖
 - **Institute of Science Tokyo**: [Accessibility Leader course (アクセシビリティリーダー)](https://www.titech.ac.jp/english/student-support/students/counseling/barrierfree) 🤖
+- **Inter-University Center for Japanese Language Studies**: [WebKIC](http://www.iucjapan.org/html/call_e.html) 🤖
 - **Kanagawa Institute of Technology**: [Drop-In Tutor Support (専属チューター)](https://www.kait.jp/campuslife/support/) 🤖
 - **Keisen University**: [Japanese teaching exam prep course (対策講座)](https://www.keisen.ac.jp/career/license/japanese/) 🤖
 - **Kwansei Gakuin University**: [IELTS preparation course (IELTS無料対策講座)](https://ciec.kwansei.ac.jp/abroad/preparation/english-support/free-courses) 🤖, [Exam practice book loan (問題集の貸出)](https://ciec.kwansei.ac.jp/abroad/preparation/english-support/free-courses) 🤖, [TOEFL ITP (free test)](https://www.kwansei.ac.jp/campuslife/) 🤖
 - **Kyoritsu Women's University**: [E-learning English course (e-learning 英語塾)](http://www.kyoritsu-wu.ac.jp/about/effort/it-support.html) 🤖
+- **Nagoya University of Foreign Studies**: [TOEIC L&R IP test](https://www.nufs.ac.jp/learning_support/ttss/free/) 🤖
+- **National University Corporation Tsukuba University of Technology**: [Tutoring (チューター)](https://www.tsukuba-tech.ac.jp/department/it/amakubo_environment/15280.html) 🤖
 - **Niigata University of Management**: [TAC Qualification Exam Prep (資格試験対策)](https://www.niigataum.ac.jp/qualification/) 🤖
+- **Okayama Healthcare Professional University**: [Practical English lessons (実践英語レッスン)](https://opu.ac.jp/facility/) 🤖
 - **Sapporo University**: [Learning support centre SULAC (スーラック)](https://www.sapporo-u.ac.jp/campuslife/) 🤖
+- **Senri Kinran University**: [Teacher and civil service exam courses](https://www.kinran.ac.jp/campus/facilities.html) 🤖
+- **Tokyo Management University**: [Ohara online qualification courses (資格の大原)](https://tokyomanagement-u.ac.jp/about/o-shikaku/) 🤖
 - **Toyohashi University of Technology**: [Japanese language courses](https://www.tut.ac.jp/english/student/studentlife/language.html) 🤖
 
 ## Kazakhstan · 1 school
@@ -1077,6 +1107,11 @@
 - **HELP University**: [Masterclasses and workshops](https://university.help.edu.my/campus-life/student-activities-clubs/) 🤖
 - **Quest International University**: [Enhanced Academic Support (EASY)](https://qiu.edu.my/students/) 🤖
 
+## Mexico · 2 schools
+
+- **Polytechnic University of Puebla**: [Cisco Networking Academy](https://www.uppuebla.edu.mx/academia-cisco-uppue/) 🤖
+- **Universidad Iberoamericana León**: [Language advising (Asesorías personalizadas)](https://www.iberoleon.mx/idiomas) 🤖, [English reading circles (Círculos de lectura)](https://www.iberoleon.mx/idiomas) 🤖
+
 ## Netherlands · 2 schools
 
 - **Hanze University Groningen**: [Student support courses and peer groups](https://www.hanze.nl/en/studychoice/student-support/hanze-student-support) 🤖
@@ -1091,6 +1126,10 @@
 - **Godfrey Okoye University**: [Digital literacy workshops](https://gouni.edu.ng/directorate-of-ict/) 🤖
 - **University of Lagos**: [IBM SkillsBuild](https://unilag.edu.ng/ibm-digital-skills/) 🤖
 
+## Norway · 1 school
+
+- **Norwegian University of Life Sciences**: [Crash courses (Kræsjkurs)](https://www.nmbu.no/om/sitrap/sitrap-helpdesk) 🤖
+
 ## Pakistan · 1 school
 
 - **Superior University**: [Workshops and awareness sessions](https://swc.superior.edu.pk/) 🤖
@@ -1104,9 +1143,10 @@
 - **Universidad de Lima**: [MOOC courses (Cursos gratuitos MOOC)](https://www.ulima.edu.pe/educacion-ejecutiva/mooc) 🤖
 - **Universidad Tecnológica del Peru**: [Academic workshops and tutoring (Talleres y tutorías)](https://www.utp.edu.pe/web/talleresytutorias) 🤖
 
-## Philippines · 2 schools
+## Philippines · 3 schools
 
 - **Mapúa University**: [Peer tutoring in graphics (Graphics Club)](https://www.mapua.edu.ph/zh/student-life/) 🤖
+- **University of Manila**: [Tutoring](https://www.um.edu.ph/students/) 🤖
 - **University of Southern Mindanao**: [Academic tutoring](https://www.usm.edu.ph/student/office-of-student-affairs/) 🤖
 
 ## Poland · 5 schools
@@ -1130,19 +1170,31 @@
 - **Academia de Studii Economice din Bucuresti**: [Maths and Microeconomics courses (Cursuri gratuite)](https://ase.ro/comunicare/noutati/cursuri-suplimentare-gratuite-la-matematica-si-microeconomie/) 🤖
 - **University of Petrosani**: [Course materials (suporturi de curs gratuite)](https://ghidul-studentului.upet.ro/) 🤖
 
-## Russia · 1 school
+## Russia · 4 schools
 
+- **Blagoveshchensk State Pedagogical University**: [IT retraining course](https://www.bgpu.ru/dd/) 🤖
 - **Pirogov Russian National Research Medical University**: [Second qualification (Программы вторых квалификаций)](https://rsmu.ru/students/cnn/dpo-students) 🤖
+- **Saratov State Medical University**: [Digital Department IT program (Цифровая кафедра)](https://sgmu.ru/digital-cabinet/) 🤖
+- **Udmurt State University**: [Russian language course (Русский как иностранный)](https://udsu.ru/international/students/studentam-iz-partnerskih-vuzov) 🤖
 
 ## Saudi Arabia · 1 school
 
 - **King Abdulaziz University**: [Academic writing consultation and proofreading](https://kau.edu.sa/en/announcement/consultation-proofreading-services) 🤖
 
-## Spain · 3 schools
+## Sierra Leone · 1 school
+
+- **University of Sierra Leone**: [Tutoring](https://usl.edu.sl/acacsc) 🤖
+
+## Spain · 4 schools
 
 - **GBSB Global Business School**: [Business resources and workshops](https://www.global-business-school.org/entrepreneurship-center/) 🤖
+- **Universidad Complutense de Madrid**: [Spanish language course](https://www.ucm.es/english/free-spanish-course) 🤖
 - **Universidad Europea de Madrid**: [AI Hub workshops (AI Hub esclusivo)](https://universidadeuropea.com/it/master-bisogni-educativi-speciali-online/) 🤖
 - **Universitat Oberta de Catalunya**: [Keys to Generative AI in ICT course](https://www.uoc.edu/en/studies/bachelors-degrees/bachelors-degree-software-development-testing) 🤖
+
+## Sudan · 1 school
+
+- **The Future University**: [English and math crash courses](https://fu.edu.sd/Student-Affairs) 🤖
 
 ## Switzerland · 3 schools
 
@@ -1167,14 +1219,23 @@
 - **Kampala International University**: [Trainings: workshops and seminars (counselling)](https://kiu.ac.ug/students/counselling) 🤖
 - **Victoria University Uganda**: [Basic computer training](https://vu.ac.ug/students) 🤖
 
+## Ukraine · 2 schools
+
+- **Khmelnytskyi National University**: [SOLIDWORKS certification exams](https://khmnu.edu.ua/en/nash-universytet-lider-mizhnarodnoyi-sertyfikacziyi-solidworks-sered-zvo-ukrayiny-u-grudni-studenty-otrymaly-shhe-12-mizhnarodnyh-sertyfikativ/) 🤖
+- **State University of Information and Communication Technologies**: [Digital skills training (Креатор цифрового світу)](https://duikt.edu.ua/ua/2932-cifrovi-treningi) 🤖
+
 ## Uruguay · 1 school
 
 - **Universidad Católica del Uruguay**: [Technical training (capacitaciones técnicas)](https://www.ucu.edu.uy/categoria/Beneficios-542) 🤖
 
-## Uzbekistan · 1 school
+## Uzbekistan · 4 schools
 
+- **Central Asian University**: [English Plus Course](https://centralasian.uz/swdd) 🤖, [Foreign language courses (Arabic, Korean, Russian)](https://centralasian.uz/swdd) 🤖
+- **Central Asian University of Environmental and Climate Change Studies (Green University)**: [English language courses](https://greenuniversity.uz/club-courses) 🤖, [IT courses](https://greenuniversity.uz/club-courses) 🤖
 - **IT Park University**: [Online courses](https://itpu.uz/en/master) 🤖
+- **TEAM University Tashkent**: [Online courses and certifications](https://teamuni.uz/en/student-support) 🤖
 
-## Vietnam · 1 school
+## Vietnam · 2 schools
 
 - **Posts and Telecommunications Institute of Technology**: [English Presentation Skills course for CLC students](https://clc.ptit.edu.vn/en/khoa-hoc-english-presentation-skills-mien-phi-danh-cho-sinh-vien-clc-ptit-noi-su-tu-tin-duoc-bat-mic/) 🤖
+- **Thai Binh Duong University**: [Second foreign language courses (Học ngoại ngữ 2)](https://tbd.edu.vn/nganh-hoc/ky-thuat-phan-mem/) 🤖

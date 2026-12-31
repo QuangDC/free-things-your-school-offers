@@ -1,0 +1,14 @@
+name = "Karelia University of Applied Sciences"
+country = "FI"
+website = "http://www.karelia.fi/"
+
+[[offers]]
+name = "Printing"
+category = "printing"
+summary = "Free colour printing and copying on the multifunction printer in the Tikkarinne Campus lobby."
+who = "Karelia UAS students and staff"
+how = "Use the multifunction printer in the 2nd-floor entrance lobby of Tikkarinne Campus."
+limits = "Bring your own paper; Tikkarinne Campus only."
+source = "https://www.karelia.fi/en/library-faq/"
+checked = 2026-12-31
+found_by = "script"

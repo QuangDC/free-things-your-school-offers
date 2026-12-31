@@ -1,0 +1,13 @@
+name = "Pacific National University"
+country = "RU"
+website = "https://togudv.ru/ru/"
+
+[[offers]]
+name = "Student polyclinic (Студенческая поликлиника)"
+category = "health"
+summary = "Free medical care at the campus student polyclinic, including first aid, acute/chronic care, prevention, rehab, GP visits, and referrals."
+who = "Pacific National University students"
+how = "Visit the Student Polyclinic on campus."
+source = "https://togudv.ru/ru/disabilities/"
+checked = 2026-12-31
+found_by = "script"

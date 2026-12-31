@@ -1,0 +1,13 @@
+name = "Universidad Estatal de Milagro"
+country = "EC"
+website = "https://www.unemi.edu.ec"
+
+[[offers]]
+name = "Counselling (Asesoría Psicológica Gratuita)"
+category = "health"
+summary = "Free professional psychological counseling and guidance at the Health and Human Development Unit."
+who = "UNEMI students, faculty, staff, and the general public"
+how = "UNEMI students and staff: select “Agendamiento de citas” in SGA. External users: use the unit website or bring ID to Bloque M, ground floor."
+source = "https://vinculacion.unemi.edu.ec/sites?sistema=saludDH"
+checked = 2026-12-31
+found_by = "script"

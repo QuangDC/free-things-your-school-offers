@@ -1,0 +1,14 @@
+name = "PHSZ - University of Teacher Education Schwyz"
+country = "CH"
+website = "http://www.phsz.ch/"
+
+[[offers]]
+name = "Document delivery (Dokumentenlieferung)"
+category = "library"
+summary = "Free document delivery for articles from Sage Premier Collection journals published from 2026 onward."
+who = "PHSZ students and staff"
+how = "Email requests to fernleihe@zhbluzern.ch."
+limits = "Sage Premier Collection journal articles from 2026 onward."
+source = "https://www.phsz.ch/weiterbildung-dienstleistungen/bibliothek/dienstleistungen-angebote"
+checked = 2026-12-31
+found_by = "script"

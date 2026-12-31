@@ -1,0 +1,24 @@
+name = "Seinäjoki University of Applied Sciences"
+country = "FI"
+website = "https://www.seamk.fi/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free office software suite (word processing, spreadsheets, presentation graphics) for the duration of studies."
+who = "SeAMK students"
+limits = "Free for the duration of studies."
+source = "https://www.seamk.fi/opiskelijalle/tietoa-uusille-opiskelijoille/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling (Opintopsykologi & tukipalvelut)"
+category = "health"
+summary = "Free, confidential support from vocational special needs teachers, university chaplain, and study psychologist (45-min sessions)."
+who = "SeAMK students"
+how = "Book the chaplain through SEAMK Intra and the psychologist online. Contact a special needs teacher directly for learning support."
+limits = "Study psychologist support is short-term. Sessions last 45 minutes and follow-ups are agreed at the first visit."
+source = "https://www.seamk.fi/opiskelijalle/tietoa-uusille-opiskelijoille/"
+checked = 2026-12-31
+found_by = "script"

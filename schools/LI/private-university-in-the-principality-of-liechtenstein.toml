@@ -1,0 +1,12 @@
+name = "Private University in the Principality of Liechtenstein"
+country = "LI"
+website = "https://www.ufl.li/"
+
+[[offers]]
+name = "Citavi"
+category = "software"
+summary = "Free Citavi licenses for literature research, reference management, and knowledge organization."
+who = "Students at the Private University in the Principality of Liechtenstein (UFL)"
+source = "https://www.ufl.li/studium/allgemein/campusleben"
+checked = 2026-12-31
+found_by = "script"

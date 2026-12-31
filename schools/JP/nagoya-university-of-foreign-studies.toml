@@ -1,0 +1,13 @@
+name = "Nagoya University of Foreign Studies"
+country = "JP"
+website = "http://www.nufs.ac.jp/index.html"
+
+[[offers]]
+name = "TOEIC L&R IP test"
+category = "learning"
+summary = "Free on-campus group TOEIC L&R IP exams offered three times per year (May, July, and December)."
+who = "All Nagoya University of Foreign Studies students"
+limits = "Up to 3 times per year (May, July, December)."
+source = "https://www.nufs.ac.jp/learning_support/ttss/free/"
+checked = 2026-12-31
+found_by = "script"

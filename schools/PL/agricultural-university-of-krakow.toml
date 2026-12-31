@@ -1,0 +1,35 @@
+name = "Agricultural University of Kraków"
+country = "PL"
+website = "https://urk.edu.pl/"
+
+[[offers]]
+name = "MATLAB"
+category = "software"
+summary = "MATLAB Online, mobile app, desktop installation on personal computers, and MATLAB Drive cloud storage."
+who = "All URK students and staff"
+how = "Create a MathWorks account with your @urk.edu.pl or @student.urk.edu.pl email and assign the license with the activation key."
+limits = "Requires a university domain email account."
+source = "https://urk.edu.pl/student/systemy-informatyczne-dla-studentow"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Simulink"
+category = "software"
+summary = "Graphical simulation and model-based design environment, online and installable on personal computers."
+who = "All URK students and staff"
+how = "Create a MathWorks account with your @urk.edu.pl or @student.urk.edu.pl email and assign the license with the activation key."
+limits = "Requires a university domain email account."
+source = "https://urk.edu.pl/student/systemy-informatyczne-dla-studentow"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling (Pomoc psychologiczna)"
+category = "health"
+summary = "Free psychological advice and consultations with an experienced psychologist for personal, emotional, or relationship issues."
+who = "Students"
+how = "Call +48 12 662 42 24 to book a consultation."
+source = "https://urk.edu.pl/student/pomoc-psychologiczna-dla-studentow"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,33 @@
+name = "Digital Hollywood University"
+country = "JP"
+website = "http://www.dhw.ac.jp/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free student/education version of Microsoft Office 365 available while enrolled."
+who = "Digital Hollywood University students"
+limits = "Available during enrollment period."
+source = "https://www.dhw.ac.jp/life/support/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Adobe Creative Cloud"
+category = "software"
+summary = "Free student/education version of Adobe Creative Cloud available while enrolled."
+who = "Digital Hollywood University students"
+limits = "Available during enrollment period."
+source = "https://www.dhw.ac.jp/life/support/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Google services for education"
+category = "cloud"
+summary = "Free student/education access to Google services available while enrolled."
+who = "Digital Hollywood University students"
+limits = "Available during enrollment period."
+source = "https://www.dhw.ac.jp/life/support/"
+checked = 2026-12-31
+found_by = "script"

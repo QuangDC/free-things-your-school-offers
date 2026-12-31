@@ -1,0 +1,24 @@
+name = "University of Koblenz"
+country = "DE"
+website = "https://www.uni-koblenz.de/de"
+
+[[offers]]
+name = "Adobe Express"
+category = "software"
+summary = "Free Adobe Express EDU license for students via the university Microsoft 365 account."
+who = "University of Koblenz students"
+how = "Sign in with your university ID on the Adobe Express for Students page and click the activation link."
+limits = "Until Sep 2029. Online only. 2 devices max, 250 AI credits/month. Projects unavailable. Account and data deleted on departure."
+source = "https://www.uni-koblenz.de/de/zimt/services/adobe_lizenzen"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft 365 Education license including Word, Excel, PowerPoint, Access, Outlook, Teams, SharePoint, and OneDrive."
+who = "University of Koblenz students and staff"
+how = "Use your university ID and follow the Microsoft 365 guide linked on the offer page."
+source = "https://www.uni-koblenz.de/de/zimt/services/microsoft-office-365"
+checked = 2026-12-31
+found_by = "script"

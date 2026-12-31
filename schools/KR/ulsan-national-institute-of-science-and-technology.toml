@@ -1,0 +1,14 @@
+name = "Ulsan National Institute of Science and Technology"
+country = "KR"
+website = "https://www.unist.ac.kr/"
+
+[[offers]]
+name = "Document delivery (DDS)"
+category = "library"
+summary = "Free interlibrary document delivery service; library fully covers materials costing under $100."
+who = "Enrolled UNIST students and staff"
+how = "Request through the UNIST Library Document Delivery Service."
+limits = "Under US$100 only. Print copies only. Standards excluded. No access for students on leave or alumni. Three uncollected requests can restrict access."
+source = "https://library.unist.ac.kr/libraryservice/dds/"
+checked = 2026-12-31
+found_by = "script"

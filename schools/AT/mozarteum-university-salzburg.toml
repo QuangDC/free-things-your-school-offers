@@ -1,0 +1,13 @@
+name = "Mozarteum University Salzburg"
+country = "AT"
+website = "https://www.moz.ac.at/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free, confidential counselling, help, and support for worries, anxiety, crises, and conflicts."
+who = "Mozarteum University Salzburg students"
+how = "Contact the independent Vertrauensstelle at vertrauensstelle.moz@mailbox.org or +43 676 4034986."
+source = "https://www.moz.ac.at/de/help-support"
+checked = 2026-12-31
+found_by = "script"

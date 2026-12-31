@@ -1,0 +1,13 @@
+name = "Bogdan Petriceicu Hasdeu State University"
+country = "MD"
+website = "http://www.usch.md/"
+
+[[offers]]
+name = "Sports clubs (Cluburi sportive)"
+category = "other"
+summary = "Training in 7 sports disciplines led by recognized specialists."
+who = "All students at the university center"
+how = "Email sport@usch.md to ask about joining."
+source = "https://www.usch.md/cluburi-sportive/"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,12 @@
+name = "University of Manila"
+country = "PH"
+website = "http://www.um.edu.ph/"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Free tutoring services in all subjects with 1-to-1, 1-to-4, and 1-to-8 group options plus study-skill handouts."
+who = "University of Manila students"
+source = "https://www.um.edu.ph/students/"
+checked = 2026-12-31
+found_by = "script"

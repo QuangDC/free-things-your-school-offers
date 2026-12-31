@@ -1,0 +1,14 @@
+name = "Udmurt State University"
+country = "RU"
+website = "http://udsu.ru"
+
+[[offers]]
+name = "Russian language course (Русский как иностранный)"
+category = "learning"
+summary = "Free Russian as a foreign language course for international exchange students."
+who = "International exchange students from partner universities"
+how = "Get nominated by your home university, then apply through Udmurt State University's ИИАС online exchange portal."
+limits = "Exchange students from partner universities only."
+source = "https://udsu.ru/international/students/studentam-iz-partnerskih-vuzov"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,23 @@
+name = "TEAM University Tashkent"
+country = "UZ"
+website = "https://www.teamuni.uz/"
+
+[[offers]]
+name = "Counselling (Wellbeing support)"
+category = "health"
+summary = "Free, private, non-judgmental counselling with a wellbeing specialist for stress, exam pressure, adaptation, or personal issues."
+who = "TEAM University students"
+how = "Visit the Wellbeing Office at the Student Support and Development Center (Mon–Fri, 09:00–18:00)."
+source = "https://teamuni.uz/en/student-support"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Online courses and certifications"
+category = "learning"
+summary = "Free access to online courses and certifications in business, computer science, digital marketing, and other fields."
+who = "TEAM University students and staff"
+how = "Access through the university LMS (Learning Beyond Campus)."
+source = "https://teamuni.uz/en/student-support"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,14 @@
+name = "Yamagata Prefectural Yonezawa University of Nutrition Sciences"
+country = "JP"
+website = "http://www.u.yone.ac.jp/"
+
+[[offers]]
+name = "Career courses (キャリア講座・ガイダンス)"
+category = "career"
+summary = "Lectures and guidance for private-sector, civil service, and teaching careers, business manners, and job-hunting prep."
+who = "Students"
+how = "Apply through the Career Support Center (キャリア支援センター)."
+limits = "Most courses are free (not all)."
+source = "https://www.u.yone.ac.jp/career/"
+checked = 2026-12-31
+found_by = "script"

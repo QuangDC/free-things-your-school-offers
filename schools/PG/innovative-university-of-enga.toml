@@ -1,0 +1,12 @@
+name = "Innovative University of Enga"
+country = "PG"
+website = "https://www.iue.ac.pg/"
+
+[[offers]]
+name = "Wellness Days health checks"
+category = "health"
+summary = "Free health checks, mental health workshops, and relaxation activities during campus Wellness Days."
+who = "Innovative University of Enga students"
+source = "https://www.iue.ac.pg/health-and-recreation/"
+checked = 2026-12-31
+found_by = "script"

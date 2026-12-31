@@ -1,0 +1,13 @@
+name = "Kaishi Professional University"
+country = "JP"
+website = "https://kaishi-pu.ac.jp/"
+
+[[offers]]
+name = "Makerspace (KAISHI LAB)"
+category = "hardware"
+summary = "Free access to fabrication machines, tools, paid software, 3D printers, and laser cutters."
+who = "Enrolled Kaishi Professional University students"
+how = "Use the KAISHI LAB facilities on campus."
+source = "https://kaishi-pu.ac.jp/kaishi-lab/"
+checked = 2026-12-31
+found_by = "script"

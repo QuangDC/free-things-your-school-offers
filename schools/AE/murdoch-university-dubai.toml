@@ -1,0 +1,13 @@
+name = "Murdoch University Dubai"
+country = "AE"
+website = "https://www.murdochuniversitydubai.com/"
+
+[[offers]]
+name = "Online peer and therapy support"
+category = "health"
+summary = "Free anonymous peer support with 24/7 moderation and access to professional support including therapists."
+who = "Murdoch University Dubai students"
+how = "Create a free account using your student email address."
+source = "https://www.murdochuniversitydubai.com/explore/student-life/student-wellbeing/"
+checked = 2026-12-31
+found_by = "script"

@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Hungary
 
-**18 offers · 8 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**20 offers · 10 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
@@ -10,6 +10,8 @@ Press a school to see what it offers, sorted by field of study.
 - **[Corvinus University of Budapest](HU/corvinus-university-of-budapest.md)** · 2 offers
 - **[Eötvös Loránd University](HU/eotvos-lorand-university.md)** · 2 offers
 - **[Hungarian University of Agriculture and Life Sciences (MATE)](HU/hungarian-university-of-agriculture-and-life-sciences-mate.md)** · 3 offers, 1 software and subscriptions
+- **[Károli Gáspár University of the Reformed Church in Hungary](HU/karoli-gaspar-university-of-the-reformed-church-in-hungary.md)** · 1 offer
 - **[University of Debrecen](HU/university-of-debrecen.md)** · 2 offers, 2 software and subscriptions
 - **[University of Pecs](HU/university-of-pecs.md)** · 2 offers, 2 software and subscriptions
+- **[University of Sopron](HU/university-of-sopron.md)** · 1 offer
 - **[University of Szeged](HU/university-of-szeged.md)** · 2 offers, 1 software and subscriptions

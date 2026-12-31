@@ -1,0 +1,14 @@
+name = "Trinity Laban Conservatoire of Music and Dance"
+country = "GB"
+website = "http://www.trinitylaban.ac.uk/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Professional counselling and practical study support in a confidential setting."
+who = "All Trinity Laban undergraduate and postgraduate students."
+how = "Use the Student Services page via Moodle to access the service."
+limits = "Available weekdays from 9:30 to 20:30."
+source = "https://www.trinitylaban.ac.uk/student-life/student-services-and-support/counselling/"
+checked = 2026-12-31
+found_by = "script"

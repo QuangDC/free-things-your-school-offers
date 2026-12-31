@@ -1,0 +1,14 @@
+name = "Samarkand State Architecture and Construction University"
+country = "UZ"
+website = "https://www.sdtu.uz/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free access to Word, Excel, PowerPoint, Outlook, Teams and OneDrive in the browser or on your own computer."
+who = "Students and teaching staff with a university account"
+how = "Sign in with your university email address via sdtu.uz/en/university-software."
+limits = "For study and research only, not commercial work. Usually renewed once a year."
+source = "https://sdtu.uz/en/university-software"
+checked = 2026-12-31
+found_by = "script"

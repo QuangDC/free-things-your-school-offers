@@ -1,0 +1,34 @@
+name = "Universidad Pedagógica de El Salvador"
+country = "SV"
+website = "http://www.pedagogica.edu.sv"
+
+[[offers]]
+name = "Microsoft Office"
+category = "software"
+summary = "Free access to Microsoft Office tools (Word, Excel, PowerPoint) to support student studies."
+who = "Universidad Pedagógica de El Salvador students"
+source = "https://www.pedagogica.edu.sv/recursos-tecnologicos/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling (Orientación Psicopedagógica)"
+category = "health"
+summary = "Free personalized psychopedagogical guidance, student counselling, and group activities."
+who = "Active students, faculty, and staff of UPED"
+how = "Contact the Psychopedagogical Guidance Unit."
+limits = "Active students, faculty and staff. Mon–Fri 8 am–noon and 1–5 pm, Sat 8 am–noon."
+source = "https://www.pedagogica.edu.sv/beneficios/orientacion-psicopedagogica/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Legal help (Asesoría Jurídica)"
+category = "other"
+summary = "Free professional legal advice for students on legal issues."
+who = "Universidad Pedagógica de El Salvador students"
+how = "Book with the Centro de Práctica Jurídica at bnunfio@pedagogica.edu.sv or 2205-8100 ext. 333."
+limits = "Monday–Friday 8 am–noon and 1–5 pm, Building G."
+source = "https://www.pedagogica.edu.sv/beneficios/asesoria-juridica/"
+checked = 2026-12-31
+found_by = "script"

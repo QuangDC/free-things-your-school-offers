@@ -1,0 +1,14 @@
+name = "Innopolis University"
+country = "RU"
+website = "https://innopolis.university/"
+
+[[offers]]
+name = "Campus sports center"
+category = "health"
+summary = "Students can use the campus sports and wellness center, including its gym, sauna, hammam, and pool."
+who = "Innopolis University students."
+how = "Visit the sports and wellness center during its opening hours."
+limits = "Open daily from 7:00 to 23:00."
+source = "https://innopolis.university/campus"
+checked = 2026-12-31
+found_by = "script"

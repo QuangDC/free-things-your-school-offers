@@ -1,0 +1,25 @@
+name = "Jiujiang University"
+country = "CN"
+website = "http://www.jju.edu.cn"
+
+[[offers]]
+name = "Windows"
+category = "software"
+summary = "Free genuine Microsoft Windows operating system licences via the campus genuine software platform."
+who = "All Jiujiang University students and staff"
+how = "Log in to the Genuine Software Service Platform at https://ms.jju.edu.cn/."
+limits = "Activation requires the campus network and lasts 180 days. Reconnect to the campus network to reactivate."
+source = "https://jjuitc.jju.edu.cn/info/1089/2028.htm"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Microsoft Office"
+category = "software"
+summary = "Free genuine Microsoft Office suite via the campus genuine software platform."
+who = "All Jiujiang University students and staff"
+how = "Log in to the Genuine Software Service Platform at https://ms.jju.edu.cn/."
+limits = "Activation requires the campus network and lasts 180 days. Reconnect to the campus network to reactivate."
+source = "https://jjuitc.jju.edu.cn/info/1089/2028.htm"
+checked = 2026-12-31
+found_by = "script"

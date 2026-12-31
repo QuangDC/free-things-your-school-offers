@@ -1,0 +1,14 @@
+name = "Taisei Gakuin University"
+country = "JP"
+website = "http://www.tgu.ac.jp/"
+
+[[offers]]
+name = "Campus shuttle bus"
+category = "transport"
+summary = "Free shuttle buses connect nearby railway stations with the university campus."
+who = "Students travelling to the Taisei Gakuin University campus."
+how = "Board at one of the station stops shown on the university access page."
+limits = "The posted timetable is for September 8, 2026 through January 21, 2027."
+source = "https://www.tgu.ac.jp/access/"
+checked = 2026-12-31
+found_by = "script"

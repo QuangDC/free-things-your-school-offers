@@ -1,0 +1,14 @@
+name = "Universidade Federal de Roraima"
+country = "BR"
+website = "http://www.ufrr.br"
+
+[[offers]]
+name = "Meals (Restaurante Universitário)"
+category = "food"
+summary = "Two free meals per day (lunch and dinner) at the University Restaurant for socioeconomically vulnerable students."
+who = "Low-income UFRR students in in-person undergraduate courses on the cadastro único"
+how = "Apply through PRAE/UFRR when it opens a cadastro único call."
+limits = "Take 2+ courses per term and pass 75%+ from the prior term. Maintain regular enrolment and clear any sanctions or university, military or electoral obligations."
+source = "https://ufrr.br/noticias/ufrr-amplia-o-acesso-gratuito-ao-restaurante-universitario-para-estudantes-inscritos-no-cadastro-unico/"
+checked = 2026-12-31
+found_by = "script"

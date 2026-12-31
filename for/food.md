@@ -3,7 +3,7 @@
 
 **Good for:** Groceries and meals when money is short.
 
-419 offers · 404 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+427 offers · 412 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## United States · 315 schools
 
@@ -382,10 +382,11 @@
 
 - **Katholieke Universiteit Leuven, Campus Kortrijk**: [Hot drinks (warme chocomelk, koffie of thee)](https://kulak.kuleuven.be/nl/studeren/studentenvoorzieningen/ontspannen-blok) 🤖, [Fruit (gratis stuk fruit)](https://kulak.kuleuven.be/nl/studeren/studentenvoorzieningen/ontspannen-blok) 🤖
 
-## Brazil · 4 schools
+## Brazil · 5 schools
 
 - **Universidade do Estado do Rio de Janeiro**: [University Restaurant breakfast (café da manhã)](https://www.uerj.br/noticia/restaurante-universitario-da-uerj-oferece-cafe-da-manha-gratuito-para-alunos-de-graduacao-no-campus-maracana/) 🤖
 - **Universidade Estadual do Ceará**: [University restaurant meal (Restaurante Universitário)](https://www.uece.br/espaco-do-aluno/restaurante-universitario/) 🤖
+- **Universidade Federal de Roraima**: [Meals (Restaurante Universitário)](https://ufrr.br/noticias/ufrr-amplia-o-acesso-gratuito-ao-restaurante-universitario-para-estudantes-inscritos-no-cadastro-unico/) 🤖
 - **Universidade Federal do Rio de Janeiro**: [University restaurant meals (Auxílio Alimentação)](https://ufrj.br/ensino-e-pesquisa/assistencia-estudantil/beneficios-atuais/) 🤖
 - **University of São Paulo**: [Emergency free meals at university restaurants](https://prip.usp.br/servicos/alimentacao/)
 
@@ -404,8 +405,9 @@
 - **University of the Fraser Valley**: [Food pantry](https://www.ufv.ca/student-experience-office/wellness-programs/ufv-food-pantry/) 🤖
 - **University of Toronto**: [UTSU Food Bank](https://www.utsu.ca/food-bank/)
 
-## France · 3 schools
+## France · 4 schools
 
+- **CY Cergy Paris University**: [Food pantry (Distributions alimentaires)](https://www.cyu.fr/en/campus-life/accommodation) 🤖
 - **Université de Montpellier**: [Weekly food distribution (distributions alimentaires)](https://www.umontpellier.fr/campus/vie-etudiante/vie-quotidienne) 🤖
 - **Université de Rennes 2**: [Grocery pantry (L'épicerie gratuite)](https://www.univ-rennes2.fr/formation/validation-engagements-etudiantes-vee) 🤖
 - **Université Paris-Saclay**: [Food distributions (distributions alimentaires)](https://www.universite-paris-saclay.fr/en/campus-life/student-support) 🤖
@@ -423,15 +425,20 @@
 - **University of Thessaly**: [Dining (Δωρεάν σίτιση)](https://www.uth.gr/zoi/foititiki-merimna/sitisi) 🤖
 - **University of West Attica**: [Meals (Food ID)](https://www.uniwa.gr/en/life-at-uniwa/student-services/restaurants/) 🤖
 
+## Indonesia · 1 school
+
+- **Universitas Kristen Cipta Wacana**: [Friday snacks (Camilan Jumat Gratis)](https://cwcu.ac.id/post/cj-gb-camilan-jumat-gratis-berkah-bergizi-wujud-kepedulian-kampus-terhadap-mahasiswa-cm8dr) 🤖
+
 ## Ireland · 3 schools
 
 - **Dublin City University**: [The Pantry and student breakfast](https://www.dcu.ie/studentsupport/z-finance)
 - **University College Cork**: [Students' Union breakfast club](https://www.ucc.ie/en/sfsa/further-supports/costoflivingmeasures/)
 - **University of Galway**: [Students' Union food pantry](https://su.universityofgalway.ie/news/su-weekly-email-1-3rd-september-2026/)
 
-## Italy · 1 school
+## Italy · 2 schools
 
 - **Scuola Normale Superiore**: [Meals (vitto)](https://www.sns.it/it/5x1000-alla-normale) 🤖
+- **Vita-Salute San Raffaele University**: [Canteen meal](https://faq.unisr.it/it/borsista-mensa-gratuita) 🤖
 
 ## Japan · 3 schools
 
@@ -459,12 +466,16 @@
 
 - **University of Medicine and Pharmacy of Timisoara**: [Hot meals (masă caldă gratuită)](https://www.umft.ro/ro/masa-calda-gratuita-an-universitar-2026-2027/) 🤖
 
-## Russia · 2 schools
+## Russia · 4 schools
 
+- **Blagoveshchensk State Pedagogical University**: [Meal allowance](https://www.bgpu.ru/pages/sotsialnoe-soprovozhdenie/) 🤖
 - **Moscow State Technical University of Civil Aviation**: [Meals for students (бесплатное питание)](https://www.mstuca.ru/students/Nutrition/) 🤖
+- **Samara State Technical University**: [Meals (Талоны на питание)](https://samgtu.ru/social/social-politics) 🤖
 - **Ulyanovsk Institute of Civil Aviation**: [Meals for orphan cadets (бесплатным питанием)](https://uvauga.ru/2137-lgotysirotam) 🤖
 
-## Türkiye · 2 schools
+## Türkiye · 4 schools
 
 - **Bilecik University**: [Meal Support (Yemek Bursu)](https://www.bilecik.edu.tr/main/Icerik/kampusumuz_23) 🤖
 - **Düzce University**: [Meal bursary (Ücretsiz Yemek Bursu)](https://www.duzce.edu.tr:443/sayfa/0cc5/ucretsiz-yemek-bursu-destegi) 🤖
+- **Fırat University**: [Meals (Yemek Bursu)](https://bilgiislemdb.firat.edu.tr/tr/page/20099) 🤖
+- **Nevsehir Haci Bektas Veli University**: [Exam-period soup](https://international.nevsehir.edu.tr/en/library) 🤖

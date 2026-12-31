@@ -1,0 +1,13 @@
+name = "Inter-University Center for Japanese Language Studies"
+country = "JP"
+website = "http://www.iucjapan.org"
+
+[[offers]]
+name = "WebKIC"
+category = "learning"
+summary = "Free web app for learning kanji and generating quizzes based on the book Kanji in Context."
+who = "IUC students and alumni"
+how = "Access online in Chrome, Firefox, Safari or Edge on computer, smartphone or tablet."
+source = "http://www.iucjapan.org/html/call_e.html"
+checked = 2026-12-31
+found_by = "script"

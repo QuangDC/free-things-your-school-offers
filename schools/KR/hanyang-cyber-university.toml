@@ -1,0 +1,14 @@
+name = "Hanyang Cyber University"
+country = "KR"
+website = "https://www.hycu.ac.kr"
+
+[[offers]]
+name = "Legal help (재학생법률상담)"
+category = "other"
+summary = "Free basic legal consultations on everyday legal issues with legal experts."
+who = "Enrolled Hanyang Cyber University students"
+how = "Use the student legal counselling link on the student welfare page."
+limits = "Basic legal interpretation for reference only; outcomes in court may differ."
+source = "https://www.hycu.ac.kr/user/unGdLife/go/welfare/index.do"
+checked = 2026-12-31
+found_by = "script"

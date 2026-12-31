@@ -1,0 +1,13 @@
+name = "Pushkin Leningrad State University"
+country = "RU"
+website = "https://www.lengu.ru"
+
+[[offers]]
+name = "Career services (Центр карьеры)"
+category = "career"
+summary = "Free individual career consultations on writing resumes, cover letters, and preparing for job interviews."
+who = "Pushkin Leningrad State University students"
+how = "Contact the Career Center."
+source = "https://lengu.ru/podrazdeleniya/tsentr-karyery"
+checked = 2026-12-31
+found_by = "script"

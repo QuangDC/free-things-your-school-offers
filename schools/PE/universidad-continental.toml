@@ -1,0 +1,13 @@
+name = "Universidad Continental"
+country = "PE"
+website = "https://ucontinental.edu.pe"
+
+[[offers]]
+name = "Psychological counselling"
+category = "health"
+summary = "Free psychological counselling, vocational guidance, and mental-health prevention and promotion activities."
+who = "University of Continental students."
+how = "Contact the university's Centro de Atención Psicológica."
+source = "https://estudiantes.ucontinental.edu.pe/oficinas/bienestar-estudiantil/centro-de-atencion-psicologica/"
+checked = 2026-12-31
+found_by = "script"

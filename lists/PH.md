@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Philippines
 
-**17 offers · 15 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**18 offers · 16 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
@@ -16,6 +16,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[Samar State University](PH/samar-state-university.md)** · 1 offer
 - **[Silliman University](PH/silliman-university.md)** · 1 offer
 - **[University of Batangas](PH/university-of-batangas.md)** · 1 offer
+- **[University of Manila](PH/university-of-manila.md)** · 1 offer
 - **[University of Northern Philippines](PH/university-of-northern-philippines.md)** · 1 offer
 - **[University of Perpetual Help System JONELTA - GMA Campus](PH/university-of-perpetual-help-system-jonelta-gma-campus.md)** · 2 offers
 - **[University of San Agustin](PH/university-of-san-agustin.md)** · 2 offers, 2 software and subscriptions

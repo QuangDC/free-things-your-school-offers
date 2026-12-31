@@ -1,0 +1,23 @@
+name = "CITY College, University of York Europe Campus"
+country = "GR"
+website = "https://www.citycollege.eu/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free, confidential counselling service to help students with personal or emotional problems."
+who = "CITY College students"
+how = "Follow the Counselling Service link on the Student Support Services page."
+source = "https://york.citycollege.eu/frontend/articles.php?cid=20&t=Student-support-services"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Student activities and sports"
+category = "other"
+summary = "Free participation in university-supported student activities, clubs, and sports."
+who = "CITY College students"
+how = "Contact the Department of Student Services and Alumni for details."
+source = "https://york.citycollege.eu/frontend/articles.php?cid=22&t=Student-clubs-&-activities"
+checked = 2026-12-31
+found_by = "script"

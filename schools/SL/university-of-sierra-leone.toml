@@ -1,0 +1,24 @@
+name = "University of Sierra Leone"
+country = "SL"
+website = "http://www.usl.edu.sl/"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Free academic support including advising, tutoring, planning, and skills development for coursework."
+who = "Students of the three constituent colleges of the University of Sierra Leone"
+how = "Visit the ACACSC centre, 1st floor, University House Building, Fourah Bay College Campus."
+source = "https://usl.edu.sl/acacsc"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Annual health consultations and tests"
+category = "health"
+summary = "Free medical consultations and health tests during the Annual Health Awareness week."
+who = "University of Sierra Leone students and staff"
+how = "Attend the Annual Health Awareness week organized by ACACSC."
+limits = "Held once per academic year during Health Awareness week."
+source = "https://usl.edu.sl/acacsc"
+checked = 2026-12-31
+found_by = "script"

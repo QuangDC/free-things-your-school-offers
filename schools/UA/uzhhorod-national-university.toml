@@ -1,0 +1,23 @@
+name = "Uzhhorod National University"
+country = "UA"
+website = "http://www.uzhnu.edu.ua/en/affiliations="
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Microsoft 365 for Education suite including Word, Excel, PowerPoint, and Microsoft Defender."
+who = "All Uzhhorod National University students (and staff on request)"
+how = "Assigned automatically to all students via their @uzhnu account (SSO)."
+source = "https://uzhnu.edu.ua/en/novyny/microsoft-365-dlya-koristuvachiv-uzhnu"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Power BI"
+category = "software"
+summary = "Free interactive visualization and business analytics tool included with Microsoft 365 for Education."
+who = "All Uzhhorod National University students (and staff on request)"
+how = "Sign in with your @uzhnu account via SSO."
+source = "https://uzhnu.edu.ua/en/novyny/microsoft-365-dlya-koristuvachiv-uzhnu"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,12 @@
+name = "Russian Biotechnological University (BIOTECH)"
+country = "RU"
+website = "https://rosbiotech.ru/"
+
+[[offers]]
+name = "Psychological support"
+category = "health"
+summary = "Free psychological support for university students."
+who = "University students."
+source = "https://rosbiotech.ru/studport/faq/"
+checked = 2026-12-31
+found_by = "script"

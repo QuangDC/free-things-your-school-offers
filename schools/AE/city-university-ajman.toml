@@ -1,0 +1,24 @@
+name = "City University Ajman"
+country = "AE"
+website = "https://www.cu.ac.ae/"
+
+[[offers]]
+name = "Campus medical clinic"
+category = "health"
+summary = "Free basic medical clinic services, health guidance, and referrals to local providers or hospitals."
+who = "Enrolled City University Ajman students"
+how = "Visit the campus clinic; new students must complete a medical form during their first semester."
+limits = "Basic clinic services only; additional or emergency care is referred to local providers/hospitals."
+source = "https://cu.ac.ae/life-at-cua/health-wellness/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free counselling services for all CUA students."
+who = "All City University Ajman students"
+how = "Email counsellor@cu.ac.ae, call 06 711 0000 (Ext. 1108), or visit the Counselling Office at Student Affairs."
+source = "https://cu.ac.ae/life-at-cua/health-wellness/"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,23 @@
+name = "National University of Food Technologies"
+country = "UA"
+website = "https://nuft.edu.ua/"
+
+[[offers]]
+name = "Campus gym"
+category = "other"
+summary = "Students can use the university gym at no cost."
+who = "NUFT students."
+how = "Use the university gym."
+source = "https://nuft.edu.ua/en/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Campus swimming pool"
+category = "other"
+summary = "Students can use the university swimming pool at no cost."
+who = "NUFT students."
+how = "Use the university swimming pool."
+source = "https://nuft.edu.ua/en/"
+checked = 2026-12-31
+found_by = "script"

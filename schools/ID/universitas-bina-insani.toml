@@ -1,0 +1,14 @@
+name = "Universitas Bina Insani"
+country = "ID"
+website = "https://Binainsani.ac.id"
+
+[[offers]]
+name = "Campus first aid and basic medication (Ruang Kesehatan)"
+category = "health"
+summary = "First aid clinic (P3K) with rest beds, free basic medicines for mild illness, and minor wound care."
+who = "Students on campus"
+how = "Visit the Ruang Kesehatan Kampus during class hours if feeling unwell or injured."
+limits = "Basic medicines for initial treatment of mild symptoms only."
+source = "https://kemahasiswaan.binainsani.ac.id/elementor-page-1362/"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,24 @@
+name = "K.G. Razumovsky Moscow State University of Technology and Management"
+country = "RU"
+website = "https://www.mgutm.ru/"
+
+[[offers]]
+name = "Legal help (Юридическая клиника)"
+category = "other"
+summary = "Free qualified legal advice (oral and written) and help drafting legal documents."
+who = "University students and listed eligible citizen categories"
+how = "Apply to the MGUTU Legal Clinic."
+limits = "Individual review applies for certain hardship cases."
+source = "https://mgutm.ru/about/about-university/ur_clinica/dokumenty-i-standarty/kategorii-grazhdan-imeyushhih-pravo-na-be/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling (Психологическая служба)"
+category = "health"
+summary = "Free psychological consultations in difficult life situations."
+who = "Students and staff"
+how = "Contact pomogi@mgutm.ru or visit Zemlyanoy Val 73, room 304, Moscow."
+source = "https://mgutm.ru/student/student-info/edinoe-okno/"
+checked = 2026-12-31
+found_by = "script"

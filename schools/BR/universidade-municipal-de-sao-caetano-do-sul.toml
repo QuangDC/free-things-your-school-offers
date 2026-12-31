@@ -1,0 +1,21 @@
+name = "Universidade Municipal de São Caetano do Sul"
+country = "BR"
+website = "https://www.uscs.edu.br/"
+
+[[offers]]
+name = "Altissia language courses"
+category = "learning"
+summary = "Free online courses in English, Spanish and 22 other languages through Altissia."
+who = "USCS students"
+source = "https://uscs.edu.br/vantagens-uscs/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Google Workspace for Education"
+category = "cloud"
+summary = "Free access to the Google for Education suite of productivity and collaboration tools."
+who = "USCS students"
+source = "https://uscs.edu.br/vantagens-uscs/"
+checked = 2026-12-31
+found_by = "script"

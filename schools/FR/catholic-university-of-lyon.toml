@@ -1,0 +1,12 @@
+name = "Catholic University of Lyon"
+country = "FR"
+website = "https://www.ucly.fr"
+
+[[offers]]
+name = "Social service"
+category = "other"
+summary = "Free social worker support for budgeting, housing, health, legal questions, family matters, and stress."
+who = "All UCLy students, including international students"
+source = "https://www.ucly.fr/en/student-life/campus-life/social-service/"
+checked = 2026-12-31
+found_by = "script"

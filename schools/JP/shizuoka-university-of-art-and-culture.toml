@@ -1,0 +1,14 @@
+name = "Shizuoka University of Art and Culture"
+country = "JP"
+website = "http://www.suac.ac.jp/"
+
+[[offers]]
+name = "Annual health checkup (定期健康診断)"
+category = "health"
+summary = "Free annual health checkup every April (measurements, vision, BP, urine; chest X-ray and doctor exam for 1st and 4th years)."
+who = "All Shizuoka University of Art and Culture students"
+how = "Attend the scheduled April health checkup."
+limits = "Held once a year in April; required for health certificates used in job hunting or study abroad."
+source = "https://www.suac.ac.jp/forstudents/studentlife/doctor-insurance/"
+checked = 2026-12-31
+found_by = "script"

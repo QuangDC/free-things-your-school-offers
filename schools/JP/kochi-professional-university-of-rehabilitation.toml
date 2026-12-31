@@ -1,0 +1,14 @@
+name = "Kochi Professional University of Rehabilitation"
+country = "JP"
+website = "https://kpur.ac.jp/"
+
+[[offers]]
+name = "Campus shuttle bus"
+category = "transport"
+summary = "A free school shuttle connects JR Ino Station and the university campus."
+who = "Students travelling to the university."
+how = "Board the school bus between JR Ino Station and campus."
+limits = "Seven round trips per day; schedules may change or be reduced."
+source = "https://kpur.ac.jp/campuslife/life-support/"
+checked = 2026-12-31
+found_by = "script"

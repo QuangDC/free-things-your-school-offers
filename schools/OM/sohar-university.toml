@@ -1,0 +1,56 @@
+name = "Sohar University"
+country = "OM"
+website = "https://www.su.edu.om/"
+
+[[offers]]
+name = "Printing"
+category = "printing"
+summary = "1,000 free print pages per semester via nine student photocopiers across campus, from any computer lab or campus Wi-Fi device."
+who = "Sohar University students"
+how = "Send print requests from any computer lab or device connected to campus Wi-Fi."
+limits = "1,000 free pages per semester."
+source = "https://www.su.edu.om/information-technology-services/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free full Microsoft Office 365 suite downloadable on students' personal devices."
+who = "Sohar University students"
+how = "Sign in to your university email account and click Install Office in the upper-right corner."
+source = "https://www.su.edu.om/support-its/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "OneDrive"
+category = "storage"
+summary = "Unlimited OneDrive cloud storage included with the student Microsoft 365 account."
+who = "Sohar University students"
+how = "Sign in to your university email account and open OneDrive."
+source = "https://www.su.edu.om/information-technology-services/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Airport & port shuttle"
+category = "transport"
+summary = "Free transport to and from Muscat port, Military airport, and Shinas port at the start/end of each semester and official vacations."
+who = "Female hostel students at Sohar University"
+how = "Reserve a seat via the SU Mobile App, by calling 26850100 Ext. 133, or at the Transport unit."
+limits = "Female hostel students only; start/end of each semester and official vacations only."
+source = "https://www.su.edu.om/student-services/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Medical consultation (Medical Services)"
+category = "health"
+summary = "Free general health consultations at Sohar University Clinic."
+who = "Registered Sohar University students"
+how = "Visit Sohar University Clinic in Mahatat Al Talabah. New students must complete a health history form."
+limits = "Open 8 am–4 pm. The university advises obtaining a referral before seeing an outside healthcare professional."
+source = "https://www.su.edu.om/student-services/"
+checked = 2026-12-31
+found_by = "script"

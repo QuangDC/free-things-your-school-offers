@@ -1,0 +1,25 @@
+name = "Åland University of Applied Sciences"
+country = "FI"
+website = "http://www.ha.ax/"
+
+[[offers]]
+name = "Interlibrary book loans"
+category = "library"
+summary = "The library orders books from other libraries without a loan charge for degree students."
+who = "Åland University of Applied Sciences degree students."
+how = "Order an interlibrary loan using the library's online form."
+limits = "Only for unavailable materials. The lender sets terms and may require reading-room use. Books outside the Nordic countries cost €26. Overdue: €1/book/day."
+source = "https://bibliotek.ha.ax/en/about-the-library/lending-services/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Interlibrary article copies"
+category = "library"
+summary = "The library orders copies of journal articles from other libraries without a charge for degree students."
+who = "Åland University of Applied Sciences degree students."
+how = "Order an interlibrary loan using the library's online form."
+limits = "Only for articles unavailable at bibliotek.ax or through library e-resources. Open University students pay €5 per article."
+source = "https://bibliotek.ha.ax/en/about-the-library/lending-services/"
+checked = 2026-12-31
+found_by = "script"

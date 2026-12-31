@@ -1,0 +1,13 @@
+name = "Gustave Eiffel University"
+country = "FR"
+website = "https://www.univ-gustave-eiffel.fr/"
+
+[[offers]]
+name = "French language courses (FLE / FLS)"
+category = "learning"
+summary = "Free French as a Foreign Language (FLE) and French as a Second Language (FLS) courses throughout the academic year."
+who = "Enrolled Gustave Eiffel University students"
+how = "Contact or enroll through the Pôle FLE at Université Gustave Eiffel."
+source = "https://www.univ-gustave-eiffel.fr/international/etudiants-internationaux"
+checked = 2026-12-31
+found_by = "script"

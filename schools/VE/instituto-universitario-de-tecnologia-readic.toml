@@ -1,0 +1,14 @@
+name = "Instituto Universitario de Tecnología Readic"
+country = "VE"
+website = "https://www.unir.edu.ve"
+
+[[offers]]
+name = "Medical consultations (Servicios médicos)"
+category = "health"
+summary = "Free medical consultations in occupational medicine, gynecology and obstetrics, and nutrition and dietetics."
+who = "UNIR community/students"
+how = "Visit the medical services at Sede Centro from 8 am."
+limits = "Sede Centro. Consultations are free. Laboratory services carry a charge."
+source = "https://unir.edu.ve/servicios-medicos/"
+checked = 2026-12-31
+found_by = "script"

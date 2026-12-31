@@ -1,0 +1,12 @@
+name = "Jan Kochanowski University"
+country = "PL"
+website = "http://www.ujk.edu.pl/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free access to the Microsoft 365 suite of flagship applications including Outlook, Microsoft Teams, and OneDrive."
+who = "All Jan Kochanowski University students and staff"
+source = "https://ujk.edu.pl/pracownicy/uslugi-informatyczne/microsoft-365/"
+checked = 2026-12-31
+found_by = "script"

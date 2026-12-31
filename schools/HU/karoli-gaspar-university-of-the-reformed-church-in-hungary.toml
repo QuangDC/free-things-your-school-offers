@@ -1,0 +1,14 @@
+name = "Károli Gáspár University of the Reformed Church in Hungary"
+country = "HU"
+website = "http://www.kre.hu/english/"
+
+[[offers]]
+name = "Counselling & support (Tanácsadási szolgáltatások)"
+category = "health"
+summary = "Free year-round psychological, life-coaching, career counselling, peer support, and pastoral care services."
+who = "Faculty of Humanities (BTK) students at Károli Gáspár University"
+how = "Open the online guide linked on the Faculty of Humanities news page."
+limits = "Listed for Faculty of Humanities (BTK) students."
+source = "https://btk.kre.hu/1586-kihez-fordulhatok-uj-online-kiadvanyunk-az-ingyenes-egyetemi-tanacsadasi-es-tamogato-szolgaltatasokrol"
+checked = 2026-12-31
+found_by = "script"

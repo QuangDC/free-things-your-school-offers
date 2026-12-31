@@ -1,0 +1,14 @@
+name = "Fujian University of Technology"
+country = "CN"
+website = "https://www.fjut.edu.cn"
+
+[[offers]]
+name = "OriginPro Learning Edition"
+category = "software"
+summary = "Free OriginPro Learning Edition scientific graphing and data analysis software using a campus email."
+who = "Fujian University of Technology students and faculty with @fjut.edu.cn email"
+how = "Apply at originlab.com/OriginProLearning.aspx with your @fjut.edu.cn email and verify via email to receive serial/product key."
+limits = "Requires @fjut.edu.cn campus email."
+source = "https://software.fjut.edu.cn/OriginLabxz/list.htm"
+checked = 2026-12-31
+found_by = "script"

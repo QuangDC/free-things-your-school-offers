@@ -1,0 +1,14 @@
+name = "Kyoto Saga University of Arts"
+country = "JP"
+website = "http://www.kyoto-saga.ac.jp/"
+
+[[offers]]
+name = "Counselling (学生相談体制)"
+category = "health"
+summary = "Free counselling on campus, by phone or at 100 partner counselling centres nationwide."
+who = "Kyoto Saga University of Arts students"
+how = "Follow the booking instructions in the student portal for campus or partner-centre visits. Phone counselling needs no booking."
+limits = "Campus: Wed/Thu, 50 min, some slots peak periods only. Partner centres: by appointment Mon–Sat 10:00–21:00, Sun 10:00–19:00."
+source = "https://www.kyoto-saga.ac.jp/campus_life/advice"
+checked = 2026-12-31
+found_by = "script"

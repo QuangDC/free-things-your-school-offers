@@ -1,0 +1,14 @@
+name = "Tirana Business University"
+country = "AL"
+website = "https://tbu.edu.al/"
+
+[[offers]]
+name = "Public transport"
+category = "transport"
+summary = "Free public transportation within the city of Tirana included with the TBU Student Card."
+who = "Tirana Business University students"
+how = "Use the 3-in-1 TBU Student Card."
+limits = "Within the city of Tirana."
+source = "https://tbu.edu.al/en/students/"
+checked = 2026-12-31
+found_by = "script"

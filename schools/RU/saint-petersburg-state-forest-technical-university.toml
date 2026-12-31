@@ -1,0 +1,33 @@
+name = "Saint Petersburg State Forest Technical University"
+country = "RU"
+website = "http://spbftu.ru"
+
+[[offers]]
+name = "Medical care for student families"
+category = "health"
+summary = "Free medical services for student families with children (via voluntary medical insurance or contract basis)."
+who = "Student families with children at SPbFTU"
+limits = "For student families with children."
+source = "https://spbftu.ru/student-life/pod-family"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Campus gym"
+category = "other"
+summary = "Free access to separate equipped men's and women's gyms inside the university dormitories."
+who = "SPbFTU dormitory students"
+how = "Visit the gyms in the university dormitories."
+source = "https://spbftu.ru/student-life/social-security/studgorodok"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Sambo and boxing training"
+category = "other"
+summary = "Free training sessions in combat sambo, sambo (women and men), and boxing in the dormitory martial arts hall."
+who = "SPbFTU students"
+how = "Use the wrestling and boxing hall with a separate street entrance at the dormitories."
+source = "https://spbftu.ru/student-life/social-security/studgorodok"
+checked = 2026-12-31
+found_by = "script"

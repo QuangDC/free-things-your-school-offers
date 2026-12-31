@@ -1,0 +1,12 @@
+name = "University of Mons"
+country = "BE"
+website = "https://web.umons.ac.be"
+
+[[offers]]
+name = "MUMONS museum and activities"
+category = "culture"
+summary = "Free entry to the University of Mons museum (MUMONS) and all its cultural activities, plus advice and grants for cultural projects."
+who = "UMONS students"
+source = "https://web.umons.ac.be/fr/nos-missions/vie-du-campus/"
+checked = 2026-12-31
+found_by = "script"

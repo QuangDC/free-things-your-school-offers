@@ -1,0 +1,12 @@
+name = "Globiz Professional University"
+country = "JP"
+website = "https://gpu.ac.jp/"
+
+[[offers]]
+name = "Qualification prep courses (課外特別講座)"
+category = "learning"
+summary = "Free extracurricular special courses for skill-building and qualification prep (e.g., TOEIC L&R 860+) at affiliated schools."
+who = "Globiz Professional University students"
+source = "https://gpu.ac.jp/career/"
+checked = 2026-12-31
+found_by = "script"

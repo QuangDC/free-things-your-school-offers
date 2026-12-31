@@ -1,0 +1,14 @@
+name = "Gunma Mirai University"
+country = "JP"
+website = "https://www.gmu.ac.jp/"
+
+[[offers]]
+name = "Interlibrary loan (無償で図書を取寄せる)"
+category = "library"
+summary = "Free interlibrary borrowing of books found via the Gunma Prefectural Library cross-search."
+who = "Gunma Mirai University library users"
+how = "Submit a request using the book request form linked on the library page."
+limits = "Applies to books held by Gunma Prefecture libraries via the cross-search."
+source = "https://www.gmu.ac.jp/library/gunma-ill/"
+checked = 2026-12-31
+found_by = "script"

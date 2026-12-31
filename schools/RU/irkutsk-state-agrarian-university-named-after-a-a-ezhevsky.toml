@@ -1,0 +1,14 @@
+name = "Irkutsk State Agrarian University named after A.A. Ezhevsky"
+country = "RU"
+website = "https://irsau.ru/"
+
+[[offers]]
+name = "Dorm housing for student families"
+category = "other"
+summary = "Free accommodation in university dormitories for student families with children."
+who = "Irkutsk State Agrarian University student families with children"
+how = "Contact your faculty dean's office or institute directorate."
+limits = "For eligible families with children. Both spouses, or the sole parent, must be students aged 35 or under."
+source = "https://irsau.ru/structure/student/support_student_families.php"
+checked = 2026-12-31
+found_by = "script"

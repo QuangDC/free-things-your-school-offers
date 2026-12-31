@@ -1,0 +1,14 @@
+name = "Professional University of Information and Management for Innovation"
+country = "JP"
+website = "https://www.i-u.ac.jp/"
+
+[[offers]]
+name = "Startup mailbox at Sumida Campus"
+category = "career"
+summary = "Free campus mailbox for iU students incorporating a startup at Sumida Campus."
+who = "iU students starting a business"
+how = "Use Sumida Campus as the registered company address."
+limits = "For students founding a company."
+source = "https://www.i-u.ac.jp/support/career-paths/"
+checked = 2026-12-31
+found_by = "script"

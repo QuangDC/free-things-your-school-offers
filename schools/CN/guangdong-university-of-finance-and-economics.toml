@@ -1,0 +1,14 @@
+name = "Guangdong University of Finance and Economics"
+country = "CN"
+website = "https://www.gdufe.edu.cn"
+
+[[offers]]
+name = "WPS Office"
+category = "software"
+summary = "Free licensed WPS Office desktop software for current students and faculty."
+who = "Current GDUFE students and faculty"
+how = "Download from https://365.wps.cn/edu/home and sign in via campus SSO."
+limits = "Current students and faculty only. Off-campus first-time desktop activation requires the campus VPN."
+source = "https://resource.gdufe.edu.cn/2023/0625/c10027a177101/page.htm"
+checked = 2026-12-31
+found_by = "script"

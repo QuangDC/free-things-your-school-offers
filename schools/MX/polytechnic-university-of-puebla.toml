@@ -1,0 +1,14 @@
+name = "Polytechnic University of Puebla"
+country = "MX"
+website = "http://www.uppuebla.edu.mx/"
+
+[[offers]]
+name = "Cisco Networking Academy"
+category = "learning"
+summary = "Free self-paced Cisco Networking Academy courses in technology and related topics, with digital badges and completion certificates."
+who = "UPPuebla university community"
+how = "Access via the Cisco Networking Academy link on the UPPuebla page."
+limits = "Online and self-paced. The posted course list is for January–April 2026."
+source = "https://www.uppuebla.edu.mx/academia-cisco-uppue/"
+checked = 2026-12-31
+found_by = "script"

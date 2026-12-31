@@ -1,0 +1,14 @@
+name = "Universidad Aeronáutica en Querétaro"
+country = "MX"
+website = "http://www.unaq.edu.mx/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Microsoft 365 suite installable on personal computers, tablets, and phones."
+who = "Eligible enrolled UNAQ students"
+how = "Sign in with your @soyunaq.mx / @unaq.mx Microsoft account."
+limits = "Up to 5 PCs or Macs, plus mobile devices and tablets (Windows/iPad)."
+source = "https://www.unaq.edu.mx/soyunaq/servicios-informaticos/"
+checked = 2026-12-31
+found_by = "script"

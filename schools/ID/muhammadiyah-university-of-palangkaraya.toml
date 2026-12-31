@@ -1,0 +1,14 @@
+name = "Muhammadiyah University of Palangkaraya"
+country = "ID"
+website = "https://umpr.ac.id/"
+
+[[offers]]
+name = "Plagiarism check (Cek Plagiarisme)"
+category = "learning"
+summary = "Library plagiarism checking service for papers and academic work."
+who = "UMPR academic community (students and staff)"
+how = "Email the paper to the library email listed on the page."
+limits = "Free only for UMPR academic community; external users pay an admin fee."
+source = "https://library.umpr.ac.id/layanan/sitasi-dan-plagiarisme/"
+checked = 2026-12-31
+found_by = "script"

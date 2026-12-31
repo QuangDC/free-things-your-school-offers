@@ -1,0 +1,13 @@
+name = "Yaroslavl State Technical University"
+country = "RU"
+website = "http://www.ystu.ru"
+
+[[offers]]
+name = "Student theatre tickets"
+category = "culture"
+summary = "Free tickets to the student theatre listed under social support."
+who = "Young student families at Yaroslavl State Technical University."
+how = "Contact Ekaterina Sharygina at 8 4852 44-05-41 or shariginaea@ystu.ru."
+source = "https://ystu.ru/information/students/sotsialnaya-pomoshch/"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,14 @@
+name = "Baikal State University"
+country = "RU"
+website = "http://bgu.ru"
+
+[[offers]]
+name = "Fluorography screening (Флюорографическое обследование)"
+category = "health"
+summary = "Free fluorography exam via referral from the student health post (room 5-107) to Polyclinic No. 11 or local clinic."
+who = "Baikal State University students"
+how = "Pick up a referral at the student health post (room 5-107) to visit Polyclinic No. 11, or use your local clinic."
+limits = "Bring your insurance policy and passport. The screening is valid for one calendar year."
+source = "https://bgu.ru/student/health/"
+checked = 2026-12-31
+found_by = "script"

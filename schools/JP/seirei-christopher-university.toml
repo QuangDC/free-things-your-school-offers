@@ -1,0 +1,14 @@
+name = "Seirei Christopher University"
+country = "JP"
+website = "https://www.seirei.ac.jp/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Microsoft 365 apps and OneDrive cloud storage during enrollment."
+who = "Seirei Christopher University students"
+how = "Follow the installation and OneDrive setup guides on the ICT Center page."
+limits = "Available during enrollment only; account is deleted after graduation."
+source = "https://www.seirei.ac.jp/for-students/center/ict/office365/"
+checked = 2026-12-31
+found_by = "script"

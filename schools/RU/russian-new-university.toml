@@ -1,0 +1,13 @@
+name = "Russian New University"
+country = "RU"
+website = "http://www.rosnou.ru/"
+
+[[offers]]
+name = "IPR SMART"
+category = "library"
+summary = "Free full-text access to 55,000+ licensed textbooks, academic books, ~700 journals, and 1,100 audiobooks online 24/7."
+who = "Russian New University students and faculty"
+how = "Get credentials from the library, register for a personal IPR SMART account on a university computer, then sign in at iprbookshop.ru."
+source = "https://rosnou.ru/student/biblioteka/"
+checked = 2026-12-31
+found_by = "script"

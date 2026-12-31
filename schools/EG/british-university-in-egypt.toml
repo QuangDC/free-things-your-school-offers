@@ -1,0 +1,13 @@
+name = "British University in Egypt"
+country = "EG"
+website = "https://www.bue.edu.eg/"
+
+[[offers]]
+name = "Disability and learning support"
+category = "learning"
+summary = "Free, confidential advice and academic support for students with disabilities, specific learning difficulties, or long-term health conditions."
+who = "Current (and prospective) BUE students with disabilities, SpLD, or long-term conditions"
+how = "Contact Student Services as early as possible."
+source = "https://www.bue.edu.eg/student-support-and-wellbeing/disability-and-specific-learning-difficulty-servicesdisability-and-specific-learning-difficulty-services-bue"
+checked = 2026-12-31
+found_by = "script"

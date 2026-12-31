@@ -1,0 +1,36 @@
+name = "Alamein International University"
+country = "EG"
+website = "https://aiu.edu.eg/"
+
+[[offers]]
+name = "MATLAB"
+category = "software"
+summary = "Free campus-wide MATLAB licence with 100+ toolboxes, MATLAB Online/Mobile, and 80+ hours of self-paced training."
+who = "AIU students, lecturers, and researchers"
+how = "Activate via the AIU MATLAB portal with a valid university email address and MathWorks account."
+limits = "For research, teaching, and academic purposes only; must reactivate yearly."
+source = "https://aiu.edu.eg/matlab/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Simulink"
+category = "software"
+summary = "Free campus-wide Simulink licence with Online Training Suite courses, usable on personal and university devices."
+who = "AIU students, lecturers, and researchers"
+how = "Activate via the AIU MATLAB portal with a valid university email address."
+limits = "For research, teaching, and academic purposes only; must reactivate yearly."
+source = "https://aiu.edu.eg/matlab/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Coursera"
+category = "learning"
+summary = "Free enrollment and certificates for 100 selected international Coursera courses plus all guided projects."
+who = "Alamein International University students"
+how = "Enroll through the AIU Coursera partnership catalog."
+limits = "Limited to a catalog of 100 selected courses plus all guided projects."
+source = "https://aiu.edu.eg/coursera-partnership/"
+checked = 2026-12-31
+found_by = "script"

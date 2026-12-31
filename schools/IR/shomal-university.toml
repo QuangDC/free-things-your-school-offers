@@ -1,0 +1,24 @@
+name = "Shomal University"
+country = "IR"
+website = "http://www.shomal.ac.ir/"
+
+[[offers]]
+name = "Student medical care"
+category = "health"
+summary = "The university clinic provides free medical visits and services to students."
+who = "Students."
+how = "Visit the university clinic."
+limits = "Dental services are discounted rather than free."
+source = "https://shomal.ac.ir/student/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Student counselling"
+category = "health"
+summary = "The university counselling center provides counselling services free of charge."
+who = "Students."
+how = "Contact the university counselling center."
+source = "https://shomal.ac.ir/student/"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,14 @@
+name = "ISAE University"
+country = "PA"
+website = "https://www.isaeuniversidad.ac.pa/"
+
+[[offers]]
+name = "Campus nursing health services (Enfermería)"
+category = "health"
+summary = "Free health services including blood pressure checks at the campus nursing office."
+who = "ISAE University students and professors"
+how = "Visit the fourth floor of the central campus, across from Academic Coordination."
+limits = "Central campus. Monday–Friday 4–8 pm and Saturday 9 am–3 pm."
+source = "https://www.isaeuniversidad.ac.pa/enfermeria-2/"
+checked = 2026-12-31
+found_by = "script"

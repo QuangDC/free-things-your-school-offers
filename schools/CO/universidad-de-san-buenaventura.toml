@@ -1,0 +1,13 @@
+name = "Universidad de San Buenaventura"
+country = "CO"
+website = "https://www.usbbog.edu.co/"
+
+[[offers]]
+name = "MATLAB training"
+category = "learning"
+summary = "Free MATLAB training and TAH resource kit (tutorials, webinars, teaching materials) for the USB community."
+who = "Universidad de San Buenaventura Bogotá students and faculty"
+how = "Access via the training and TAH resource kit links on usbbog.edu.co/matlab/."
+source = "https://www.usbbog.edu.co/matlab/"
+checked = 2026-12-31
+found_by = "script"

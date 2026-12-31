@@ -1,0 +1,24 @@
+name = "Shizuoka Eiwa Gakuin University"
+country = "JP"
+website = "http://www.shizuoka-eiwa.ac.jp/"
+
+[[offers]]
+name = "Free job placement (無料職業紹介)"
+category = "career"
+summary = "The Career Support Office uses the submitted career preference form to support your job search."
+who = "Shizuoka Eiwa Gakuin University undergraduates submitting the career preference form"
+how = "Submit the career preference form (進路希望票) to the Career Support Office in the second semester of 3rd year."
+limits = "Requires submitting the 進路希望票 registration form."
+source = "https://www.shizuoka-eiwa.ac.jp/career/student-info.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling hotline (相談窓口)"
+category = "health"
+summary = "Free external harassment consultations with psychological counsellors and other specialists by toll-free phone or web."
+who = "Shizuoka Eiwa Gakuin University students"
+how = "Access toll-free phone or web link through the student portal."
+source = "https://www.shizuoka-eiwa.ac.jp/campuslife/about/life.html"
+checked = 2026-12-31
+found_by = "script"

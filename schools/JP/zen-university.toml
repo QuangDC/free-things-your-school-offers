@@ -1,0 +1,21 @@
+name = "ZEN University"
+country = "JP"
+website = "https://zen.ac.jp/"
+
+[[offers]]
+name = "Google Workspace for Education"
+category = "cloud"
+summary = "Cloud suite including Gmail, Google Calendar, Google Drive, Docs, and Slides for coursework and sharing."
+who = "ZEN University students"
+source = "https://zen.ac.jp/academics/online/live"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Adobe Creative Cloud"
+category = "software"
+summary = "20+ Adobe apps including Photoshop, Illustrator, InDesign, Premiere Pro, and XD."
+who = "ZEN University students"
+source = "https://zen.ac.jp/academics/online/live"
+checked = 2026-12-31
+found_by = "script"

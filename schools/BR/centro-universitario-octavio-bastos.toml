@@ -1,0 +1,24 @@
+name = "Centro Universitário Octávio Bastos"
+country = "BR"
+website = "http://unifeob.edu.br/"
+
+[[offers]]
+name = "Counselling (CAEP & NAP)"
+category = "health"
+summary = "Free confidential psychological support, including urgent sessions and ongoing psychotherapy, provided by supervised interns."
+who = "Unifeob students and the community"
+how = "Schedule an appointment via the CAEP/NAP page."
+limits = "At Campus Mantiqueira. Urgent support: 1–4 sessions. Ongoing sessions: 50 minutes weekly. NAP is for Unifeob students."
+source = "https://unifeob.edu.br/caep-nap/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Career services (Carreiras)"
+category = "career"
+summary = "Exclusive job and internship board, CV help, interview guidance, and work-life balance support."
+who = "All Unifeob students and alumni"
+how = "Access via the Unifeob Carreiras platform."
+source = "https://unifeob.edu.br/carreiras/"
+checked = 2026-12-31
+found_by = "script"

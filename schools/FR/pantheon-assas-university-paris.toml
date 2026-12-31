@@ -1,0 +1,13 @@
+name = "Panthéon-Assas University Paris"
+country = "FR"
+website = "https://www.assas-universite.fr"
+
+[[offers]]
+name = "Menstrual products"
+category = "health"
+summary = "Free organic menstrual product dispensers installed on campus (funded by CVEC)."
+who = "Paris-Panthéon-Assas University students"
+how = "Use the free dispensers on campus."
+source = "https://www.assas-universite.fr/fr/campus/cvec"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,100 @@
+name = "Universidad Iberoamericana León"
+country = "MX"
+website = "http://www.iberoleon.mx"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Outlook, Teams, Word, Excel, PowerPoint, OneNote, Forms, and Planner on web, mobile, and desktop."
+who = "Active students and faculty at Ibero León"
+how = "Sign in at office.com or mobile app stores with your @iberoleon.edu.mx account and Office 365 password."
+limits = "Install on up to 5 personal devices (PC, Mac, tablet, or phone). Access ends after graduation with a grace period to download files."
+source = "https://www.iberoleon.mx/asistencia/office365"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Visual Studio"
+category = "software"
+summary = "Microsoft development environment via Azure for Education."
+who = "Active students and faculty at Ibero León"
+how = "Sign in to Azure for Education with your institutional @iberoleon.edu.mx Office 365 account. Complete academic verification if prompted."
+limits = "For active students and faculty. Installation terms vary by app. Paid extras are excluded."
+source = "https://www.iberoleon.mx/asistencia/descarga-software"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "SQL Server"
+category = "software"
+summary = "SQL Server Developer for development and testing via Azure for Education."
+who = "Active students and faculty at Ibero León"
+how = "Sign in to the Azure for Education portal with your @iberoleon.edu.mx Office 365 account and complete academic verification."
+limits = "Valid while actively enrolled or employed. Paid extra Microsoft services are not included."
+source = "https://www.iberoleon.mx/asistencia/descarga-software"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Microsoft Project"
+category = "software"
+summary = "Project management software via Azure for Education."
+who = "Active students and faculty at Ibero León"
+how = "Sign in to Azure for Education with your institutional @iberoleon.edu.mx Office 365 account. Complete academic verification if prompted."
+limits = "For active students and faculty. Installation terms vary by app. Paid extras are excluded."
+source = "https://www.iberoleon.mx/asistencia/descarga-software"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Microsoft Visio"
+category = "software"
+summary = "Diagramming software via Azure for Education."
+who = "Active students and faculty at Ibero León"
+how = "Sign in to Azure for Education with your institutional @iberoleon.edu.mx Office 365 account. Complete academic verification if prompted."
+limits = "For active students and faculty. Installation terms vary by app. Paid extras are excluded."
+source = "https://www.iberoleon.mx/asistencia/descarga-software"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Azure DevOps Server"
+category = "software"
+summary = "Development collaboration tools via Azure for Education."
+who = "Active students and faculty at Ibero León"
+how = "Sign in to Azure for Education with your institutional @iberoleon.edu.mx Office 365 account. Complete academic verification if prompted."
+limits = "For active students and faculty. Installation terms vary by app. Paid extras are excluded."
+source = "https://www.iberoleon.mx/asistencia/descarga-software"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Windows Server"
+category = "software"
+summary = "Server operating system via Azure for Education."
+who = "Active students and faculty at Ibero León"
+how = "Sign in to Azure for Education with your institutional @iberoleon.edu.mx Office 365 account. Complete academic verification if prompted."
+limits = "For active students and faculty. Installation terms vary by app. Paid extras are excluded."
+source = "https://www.iberoleon.mx/asistencia/descarga-software"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Language advising (Asesorías personalizadas)"
+category = "learning"
+summary = "Personalized language advising at the Centro de Autoacceso language lab."
+who = "Students and staff"
+how = "Visit the Centro de Autoacceso (Laboratorio de Lenguas)."
+source = "https://www.iberoleon.mx/idiomas"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "English reading circles (Círculos de lectura)"
+category = "learning"
+summary = "Free English reading circles at the Centro de Autoacceso language lab."
+who = "Students and staff"
+how = "Join at the Centro de Autoacceso (Laboratorio de Lenguas)."
+source = "https://www.iberoleon.mx/idiomas"
+checked = 2026-12-31
+found_by = "script"

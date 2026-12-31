@@ -1,0 +1,13 @@
+name = "Jumonji University"
+country = "JP"
+website = "https://www.jumonji-u.ac.jp/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Word, Excel, PowerPoint, and Office 365 apps free during enrollment."
+who = "Enrolled Jumonji University students"
+limits = "Available during enrolment."
+source = "https://www.jumonji-u.ac.jp/it/qanda_2016/pc/"
+checked = 2026-12-31
+found_by = "script"

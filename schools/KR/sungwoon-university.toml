@@ -1,0 +1,14 @@
+name = "Sungwoon University"
+country = "KR"
+website = "https://www.sw.ac.kr/"
+
+[[offers]]
+name = "Career counselling"
+category = "career"
+summary = "Free student counselling and career exploration assessments, including CTI and MCI tests."
+who = "Students using the student counselling center."
+how = "Contact the Student Counselling Center to arrange counselling."
+limits = "Appointment times depend on the counselling schedule."
+source = "http://sw.ac.kr/sw/service/center.do"
+checked = 2026-12-31
+found_by = "script"

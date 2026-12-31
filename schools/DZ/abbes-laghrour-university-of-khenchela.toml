@@ -1,0 +1,13 @@
+name = "Abbès Laghrour University of Khenchela"
+country = "DZ"
+website = "http://www.univ-khenchela.dz/"
+
+[[offers]]
+name = "Iqraa Digital Library"
+category = "library"
+summary = "Free registration for students to use the Iqraa Digital Library (affiliated with University Publications Office)."
+who = "Students at Abbès Laghrour University of Khenchela"
+how = "Visit the Central Library in person to complete registration."
+source = "https://www.univ-khenchela.dz/en/the-iqraa-digital-library/"
+checked = 2026-12-31
+found_by = "script"

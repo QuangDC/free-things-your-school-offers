@@ -1,0 +1,35 @@
+name = "Katholische Hochschule Nordrhein-Westfalen"
+country = "DE"
+website = "http://www.katho-nrw.de/"
+
+[[offers]]
+name = "Citavi"
+category = "software"
+summary = "Free campus license for Citavi Windows and Citavi Web reference management software."
+who = "All katho students and staff"
+how = "Create a Citavi account using your campus license access."
+limits = "Current license runs until November 30, 2027."
+source = "https://katho-nrw.de/studium/hochschulbibliothek"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "LibreChat"
+category = "ai"
+summary = "Internal, privacy-compliant, browser-based ChatGPT interface offering several current AI models with no data used for external training."
+who = "All katho students, teachers, and staff"
+how = "Optional plug-ins can be connected using a personal API key."
+limits = "No training data shared externally."
+source = "https://katho-nrw.de/studium/innovative-lehre/digitale-angebote"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Transcribe"
+category = "ai"
+summary = "AI-powered audio and video transcription tool based on WhisperAI, hosted entirely on katho's own servers."
+who = "All katho students, teachers, and staff"
+limits = "All uploaded files and transcripts stay within university servers."
+source = "https://katho-nrw.de/studium/innovative-lehre/digitale-angebote"
+checked = 2026-12-31
+found_by = "script"

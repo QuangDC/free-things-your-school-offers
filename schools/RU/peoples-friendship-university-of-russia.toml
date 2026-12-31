@@ -1,0 +1,25 @@
+name = "Peoples' Friendship University of Russia"
+country = "RU"
+website = "http://www.rudn.ru"
+
+[[offers]]
+name = "Accessible textbooks (Специальные учебники)"
+category = "library"
+summary = "Special textbooks and study literature in Russian and foreign languages via the Russian State Library for the Blind."
+who = "Students with disabilities or health impairments"
+how = "Contact the Scientific Library administration or email library@rudn.ru for help with accessible materials."
+limits = "For students with disabilities or health impairments (ОВЗ)."
+source = "https://www.rudn.ru/education/students-with-disabilities"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling (Психологическая помощь)"
+category = "health"
+summary = "Anonymous 24/7 hotline, Telegram bot, and in-person or online psychological counselling."
+who = "Students"
+how = "Call +7 (800) 600-28-02, message @PsyRUDN_bot on Telegram, or email psyhelp@rudn.ru for Dorm 15 room 107 or online sessions."
+limits = "Hotline/Telegram in Russian and English; consultations in Russian, English, and French."
+source = "https://www.rudn.ru/education/students-with-disabilities"
+checked = 2026-12-31
+found_by = "script"

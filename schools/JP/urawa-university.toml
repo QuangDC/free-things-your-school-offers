@@ -1,0 +1,14 @@
+name = "Urawa University"
+country = "JP"
+website = "http://www.urawa.ac.jp/"
+
+[[offers]]
+name = "Campus shuttle bus"
+category = "transport"
+summary = "Free school shuttle buses connect the university with Urawa-Misono and Higashi-Kawaguchi stations."
+who = "University students and campus users."
+how = "Board the school bus at either station."
+limits = "Check the timetable for weekdays, Saturdays and school breaks. Traffic can cause delays."
+source = "https://www.urawa.ac.jp/access/diagram.html"
+checked = 2026-12-31
+found_by = "script"

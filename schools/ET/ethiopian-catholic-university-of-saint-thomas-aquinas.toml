@@ -1,0 +1,14 @@
+name = "Ethiopian Catholic University of Saint Thomas Aquinas"
+country = "ET"
+website = "https://www.ecu.edu.et/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free, strictly confidential counselling services kept separate from academic records."
+who = "All currently enrolled ECUSTA students"
+how = "Call +251 11 123 4571 or email to schedule an appointment."
+limits = "Mon–Fri, 8:30 AM–5:00 PM. Records are confidential, with exceptions for imminent risk of harm."
+source = "https://www.ecu.edu.et/counseling"
+checked = 2026-12-31
+found_by = "script"

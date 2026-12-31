@@ -1,0 +1,21 @@
+name = "Central Asian University"
+country = "UZ"
+website = "https://centralasian.uz/"
+
+[[offers]]
+name = "English Plus Course"
+category = "learning"
+summary = "Free English language support course covering speaking, listening, grammar, vocabulary, and study skills."
+who = "CAU students facing academic challenges due to limited English proficiency"
+source = "https://centralasian.uz/swdd"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Foreign language courses (Arabic, Korean, Russian)"
+category = "learning"
+summary = "Free foreign language courses in Arabic, Korean, and Russian."
+who = "Central Asian University students"
+source = "https://centralasian.uz/swdd"
+checked = 2026-12-31
+found_by = "script"

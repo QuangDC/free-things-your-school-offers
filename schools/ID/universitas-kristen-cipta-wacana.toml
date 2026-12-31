@@ -1,0 +1,14 @@
+name = "Universitas Kristen Cipta Wacana"
+country = "ID"
+website = "https://cwcu.ac.id"
+
+[[offers]]
+name = "Friday snacks (Camilan Jumat Gratis)"
+category = "food"
+summary = "Free healthy snacks including fresh fruit, traditional cakes, and nutritious drinks provided every Friday at the campus Co-Working Space."
+who = "All Universitas Kristen Cipta Wacana students"
+how = "Visit the campus Co-Working Space on Fridays between 09:00 and 12:00 WIB."
+limits = "Fridays only, 09:00–12:00 WIB."
+source = "https://cwcu.ac.id/post/cj-gb-camilan-jumat-gratis-berkah-bergizi-wujud-kepedulian-kampus-terhadap-mahasiswa-cm8dr"
+checked = 2026-12-31
+found_by = "script"

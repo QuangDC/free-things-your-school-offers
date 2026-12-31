@@ -1,0 +1,14 @@
+name = "The University of Nagano"
+country = "JP"
+website = "https://www.u-nagano.ac.jp"
+
+[[offers]]
+name = "Counselling (学生サポートセンター・健康管理室)"
+category = "health"
+summary = "Free, confidential counselling for interpersonal, academic, health, disability, or future concerns."
+who = "University of Nagano students"
+how = "Book in person or by phone at the Student Support Center or Health Management Room."
+limits = "Weekdays 9:00–17:00. Same-day sessions depend on availability. Contact the service if urgent."
+source = "https://www.u-nagano.ac.jp/campuslife/support/health/"
+checked = 2026-12-31
+found_by = "script"

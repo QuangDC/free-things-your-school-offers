@@ -1,0 +1,35 @@
+name = "Blagoveshchensk State Pedagogical University"
+country = "RU"
+website = "http://www.bgpu.ru/"
+
+[[offers]]
+name = "Social and educational support"
+category = "other"
+summary = "The student social support department helps students access free medical, psychological, legal and social-educational support."
+who = "All BGPU students."
+how = "Contact the student social support department at oss@bgpu.ru."
+source = "https://www.bgpu.ru/pages/sotsialnoe-soprovozhdenie/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Meal allowance"
+category = "food"
+summary = "Eligible students receive a monthly meal allowance, calculated by the number of days in the month."
+who = "BGPU students who are orphans or were left without parental care."
+how = "Contact the student social support department to confirm eligibility."
+limits = "Part of full state support for eligible students."
+source = "https://www.bgpu.ru/pages/sotsialnoe-soprovozhdenie/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "IT retraining course"
+category = "learning"
+summary = "Students can take a free additional IT professional retraining program."
+who = "Students in the 44.00.00 Education and Pedagogical Sciences field."
+how = "Apply through the university's Digital Department project."
+limits = "Students may take part once only."
+source = "https://www.bgpu.ru/dd/"
+checked = 2026-12-31
+found_by = "script"

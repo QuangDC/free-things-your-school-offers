@@ -1,0 +1,14 @@
+name = "Universitas Pradita"
+country = "ID"
+website = "https://www.pradita.ac.id"
+
+[[offers]]
+name = "Scientia Square Park pass"
+category = "culture"
+summary = "Free pass to Scientia Square Park with workout bars, jogging track, skate park, bike trail, and animal area."
+who = "Universitas Pradita students with a student ID card"
+how = "Exchange your student ID card (KTM) for a free pass."
+limits = "Park hours Mon–Fri 08:00–20:00, Sat–Sun 06:00–20:00."
+source = "https://lookaround.pradita.ac.id/"
+checked = 2026-12-31
+found_by = "script"

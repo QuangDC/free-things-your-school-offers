@@ -1,0 +1,13 @@
+name = "Niigata University of Health and Welfare"
+country = "JP"
+website = "https://www.nuhw.ac.jp/"
+
+[[offers]]
+name = "Shuttle bus (無料のスクールバス)"
+category = "transport"
+summary = "Free shuttles to JR Toyosaka Station, the Matsuhama Namedokoro and Dayuhama area, and the shopping area."
+who = "Niigata University of Health and Welfare students. Night service is for dorm residents."
+limits = "Weekdays from the 07:00 hour through the 22:00 hour. Daily runs: JR Toyosaka 41, Matsuhama Namedokoro/Dayuhama 16, shopping area 8."
+source = "https://www.nuhw.ac.jp/campuslife/town-guide.html"
+checked = 2026-12-31
+found_by = "script"

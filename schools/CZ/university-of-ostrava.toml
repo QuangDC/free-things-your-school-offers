@@ -1,0 +1,13 @@
+name = "University of Ostrava"
+country = "CZ"
+website = "http://www.osu.eu/"
+
+[[offers]]
+name = "Coaching"
+category = "other"
+summary = "Personal coaching to explore goals, needs, options, and ways to handle life situations."
+who = "UO students and graduates."
+how = "Contact the Counselling and Career Centre."
+source = "https://www.osu.eu/counseling-and-career-centre/coaching/"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,14 @@
+name = "Ahlia University"
+country = "BH"
+website = "http://www.ahlia.edu.bh/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Web and desktop Office apps (Word, Excel, PowerPoint, OneNote, Outlook, Publisher, Access, Teams, Sway) plus OneDrive."
+who = "Ahlia University students"
+how = "Follow the university's 'How To install Office 365' guide on the offer page."
+limits = "Install on up to 5 PCs or Macs, 5 tablets, and 5 phones per user. Publisher and Access are PC only."
+source = "https://www.ahlia.edu.bh/office-365-for-students/"
+checked = 2026-12-31
+found_by = "script"

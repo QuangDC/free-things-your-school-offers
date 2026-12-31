@@ -1,0 +1,14 @@
+name = "Beijing Normal–Hong Kong Baptist University"
+country = "CN"
+website = "https://bnbu.edu.cn/"
+
+[[offers]]
+name = "Campus gym and sports courts (免费开放时段)"
+category = "other"
+summary = "Free morning access to the gym, basketball courts, badminton courts, and table tennis room."
+who = "Students and staff with campus cards"
+how = "Book badminton 1 day ahead and basketball 1 week ahead (Mon–Fri 10:00–16:00, weekends 11:30–16:00)."
+limits = "Mon–Fri 08:00–10:00 only; pool morning free slot unavailable. Bring own sports gear. Other times paid. Leave 15 min early."
+source = "https://bnbu.edu.cn/more/sports_complex.htm"
+checked = 2026-12-31
+found_by = "script"

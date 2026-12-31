@@ -1,0 +1,13 @@
+name = "Kunsthochschule Kassel"
+country = "DE"
+website = "https://www.kunsthochschulekassel.de/"
+
+[[offers]]
+name = "Prometheus image archive"
+category = "library"
+summary = "Free accounts for the Prometheus digital image archive for art history and visual studies."
+who = "Kunsthochschule Kassel students and teaching staff"
+how = "Request free account setup from the Art History examination office (kuwiba at uni-kassel.de)."
+source = "https://kunsthochschulekassel.de/studium/kunstwissenschaft/studienangebot/digithek.html"
+checked = 2026-12-31
+found_by = "script"

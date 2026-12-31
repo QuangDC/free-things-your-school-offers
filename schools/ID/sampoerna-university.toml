@@ -1,0 +1,24 @@
+name = "Sampoerna University"
+country = "ID"
+website = "https://www.sampoernauniversity.ac.id"
+
+[[offers]]
+name = "Career services"
+category = "career"
+summary = "Free career seminars, CV reviews, interview practice, job/internship sharing, and personality and job-fit assessments."
+who = "Sampoerna University students"
+how = "Watch university email and WhatsApp groups for program invitations."
+source = "https://www.sampoernauniversity.ac.id/student-affairs"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Health clinic (Health Services)"
+category = "health"
+summary = "Basic medical services provided at no charge by a doctor or medical staff on campus."
+who = "Sampoerna University students"
+how = "Visit the clinic on the 19th floor, next to the Counseling Room."
+limits = "Basic medical services only; open Monday to Friday, 10:00–15:00."
+source = "https://www.sampoernauniversity.ac.id/student-affairs"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,14 @@
+name = "Tokyo Management University"
+country = "JP"
+website = "https://tokyomanagement-u.ac.jp/"
+
+[[offers]]
+name = "Ohara online qualification courses (資格の大原)"
+category = "learning"
+summary = "Free access to 14 online qualification exam preparation courses from Ohara."
+who = "Tokyo Management University students meeting certain requirements"
+how = "Email the university office to confirm your eligibility and course choice, then submit the application form."
+limits = "14 courses. Standard entry: 106+ credits in year 3 or 120+ in year 4. Year-3 transfers: 70+ required credits in year 4. Excludes time on leave."
+source = "https://tokyomanagement-u.ac.jp/about/o-shikaku/"
+checked = 2026-12-31
+found_by = "script"

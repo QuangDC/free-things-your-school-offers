@@ -1,0 +1,21 @@
+name = "Sapientia University"
+country = "RO"
+website = "http://www.sapientia.ro"
+
+[[offers]]
+name = "Career services (Karrierközpont)"
+category = "career"
+summary = "Free career planning, strength assessment and development, and job search assistance."
+who = "All current and former Sapientia EMTE students"
+source = "https://sapientia.ro/hu/oktatas/tehetseggondozas/ptk/szolgaltatasok"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free educational and vocational counseling, psychological assessment and counseling, and career counseling."
+who = "Sapientia University students (and graduating high school students)"
+source = "https://sapientia.ro/en/education//career-counseling-center/about-us__"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,13 @@
+name = "New Vision University"
+country = "GE"
+website = "https://newvision.ge/"
+
+[[offers]]
+name = "Counselling (Well-being Center)"
+category = "health"
+summary = "Free psychological support including individual counseling, group therapy, and workshops tailored to students."
+who = "New Vision University students"
+how = "Book an appointment for Room 203 or an online session."
+source = "https://newvision.ge/en/page/4-student/health-and-wellbeing/"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,13 @@
+name = "Multimedia Nusantara University"
+country = "ID"
+website = "http://umn.ac.id/"
+
+[[offers]]
+name = "Kompas Data"
+category = "news"
+summary = "Free access to read and browse Kompas Data at Kompas Corner on campus."
+who = "Universitas Multimedia Nusantara students"
+how = "Visit Kompas Corner on campus."
+source = "https://studentaffairs.umn.ac.id/organisasi-mahasiswa/"
+checked = 2026-12-31
+found_by = "script"

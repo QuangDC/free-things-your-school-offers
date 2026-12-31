@@ -1,0 +1,13 @@
+name = "LAB University of Applied Sciences"
+country = "FI"
+website = "https://www.lab.fi/en"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Microsoft Office 365 ProPlus software package downloadable to students' personal computers."
+who = "LAB University of Applied Sciences students"
+how = "Install from https://www.lut.fi/o365proplus or via Apps > Install Apps in the Microsoft 365 portal."
+source = "https://elab.lab.fi/en/student-it-guide/microsoft-365-office-365"
+checked = 2026-12-31
+found_by = "script"

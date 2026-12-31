@@ -1,0 +1,14 @@
+name = "Widya Mandala Catholic University"
+country = "ID"
+website = "https://www.ukwms.ac.id"
+
+[[offers]]
+name = "Counselling (Unit Layanan Konseling)"
+category = "health"
+summary = "Free counselling for minor personal issues, offline (Pakuwon City/PLP campus) or online via Zoom."
+who = "UKWMS students and staff"
+how = "Register at bit.ly/daftarkonselingULKUKWMS or WhatsApp 085179979529."
+limits = "Quota of 30 people/month; max 1 hour per session; 1 session per person per month; by appointment."
+source = "https://ukwms.ac.id/unit-kerja/unit-layanan-konseling/"
+checked = 2026-12-31
+found_by = "script"

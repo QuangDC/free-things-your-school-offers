@@ -1,0 +1,13 @@
+name = "University of Sopron"
+country = "HU"
+website = "http://uni-sopron.hu/"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Free peer-to-peer tutoring by experienced students to improve learning strategies, subject knowledge, and exam prep."
+who = "University of Sopron students"
+how = "Organized through the Student Support Service (HTSZ); offered in person or online."
+source = "https://international.uni-sopron.hu/student-support-centre"
+checked = 2026-12-31
+found_by = "script"

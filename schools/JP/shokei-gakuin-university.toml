@@ -1,0 +1,14 @@
+name = "Shokei Gakuin University"
+country = "JP"
+website = "http://www.shokei.jp/"
+
+[[offers]]
+name = "Counselling (学生相談室)"
+category = "health"
+summary = "Free counselling available unlimited times while enrolled, including during leaves of absence and summer/spring breaks."
+who = "Shokei Gakuin University students. Family and staff may consult about a student."
+how = "Visit Building 2, 1F or call 022-381-3438."
+limits = "Open Monday–Friday, 9:00–17:00."
+source = "https://www.shokei.jp/institution/healthcare/counseling.html"
+checked = 2026-12-31
+found_by = "script"

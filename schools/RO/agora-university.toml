@@ -1,0 +1,14 @@
+name = "Agora University"
+country = "RO"
+website = "http://univagora.ro/"
+
+[[offers]]
+name = "O'Reilly library"
+category = "library"
+summary = "Free access to the O'Reilly digital library for Agora University students."
+who = "Agora University students"
+how = "Use computers installed inside the Agora University campus."
+limits = "On-campus computers only."
+source = "https://www.univagora.ro/en/facultati/studenti/biblioteca-uao/"
+checked = 2026-12-31
+found_by = "script"

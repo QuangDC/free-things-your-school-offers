@@ -1,0 +1,25 @@
+name = "Suwa University of Science"
+country = "JP"
+website = "https://www.sus.ac.jp/"
+
+[[offers]]
+name = "Interlibrary document copies"
+category = "library"
+summary = "The library pays copy and delivery costs to obtain copies of materials it does not hold."
+who = "Library users. Thesis students and graduate students can also apply through My Library."
+how = "Submit an interlibrary-use application at the library counter or through My Library if eligible."
+limits = "Free while the library budget lasts. Express shipping is excluded. Requests are for study or research and cannot be cancelled."
+source = "https://www.sus.ac.jp/library/howto/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Interlibrary book loans"
+category = "library"
+summary = "The library can borrow books it does not hold from other libraries and pays the shipping cost."
+who = "Library users. Thesis students and graduate students can also apply through My Library."
+how = "Submit an interlibrary-use application at the library counter or through My Library if eligible."
+limits = "Free while the library budget lasts. Express shipping is excluded. Requests are for study or research and cannot be cancelled."
+source = "https://www.sus.ac.jp/library/howto/"
+checked = 2026-12-31
+found_by = "script"

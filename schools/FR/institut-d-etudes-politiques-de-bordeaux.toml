@@ -1,0 +1,14 @@
+name = "Institut d'études politiques de Bordeaux"
+country = "FR"
+website = "https://www.sciencespobordeaux.fr/"
+
+[[offers]]
+name = "Interlibrary loan (Prêt entre bibliothèques)"
+category = "library"
+summary = "Free interlibrary loan service for requesting documents from other libraries in France or abroad."
+who = "Sciences Po Bordeaux students and staff"
+how = "Speak to library staff in office B.040 on the ground floor of the library."
+limits = "Excludes Bordeaux university libraries covered by Aquipass. Allow 1–2 weeks. The lender sets the loan period and whether use is on-site."
+source = "https://www.sciencespobordeaux.fr/fr/vie-etudiante/bibliotheque/informations-pratiques.html"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,13 @@
+name = "University of Dubrovnik"
+country = "HR"
+website = "https://www.unidu.hr/"
+
+[[offers]]
+name = "Psychological counselling"
+category = "health"
+summary = "Confidential individual psychological support and counselling."
+who = "All University of Dubrovnik students."
+how = "Email the university psychologist to arrange an appointment."
+source = "https://www.unidu.hr/odjelzassia/"
+checked = 2026-12-31
+found_by = "script"

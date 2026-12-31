@@ -1,0 +1,14 @@
+name = "Yunnan University of Finance and Economics"
+country = "CN"
+website = "http://www.ynufe.edu.cn/"
+
+[[offers]]
+name = "WPS Office"
+category = "software"
+summary = "Licensed Kingsoft WPS Office suite purchased by the university for free download and installation on personal and work computers."
+who = "All YNUFE students and faculty"
+how = "Download from ms.ynufe.edu.cn or edu.wps.cn/download. In WPS choose SSO, enter ynufe, and sign in with your university account."
+limits = "For the account holder's study, teaching, research or office work. Sharing accounts, licences and software copies is prohibited."
+source = "http://www.ynufe.edu.cn/info/1291/291802.htm"
+checked = 2026-12-31
+found_by = "script"

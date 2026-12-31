@@ -1,0 +1,14 @@
+name = "Gumma Paz University"
+country = "JP"
+website = "http://www.paz.ac.jp/"
+
+[[offers]]
+name = "Counselling (学生相談室)"
+category = "health"
+summary = "Free, confidential counselling for academic, career, relationship, or mental health concerns, in person or by phone."
+who = "Gumma Paz University students"
+how = "Book through the career and student counselling option in Active Academy Advance. Sessions are in person in Building 5, first floor, or by phone."
+limits = "Sessions usually last 50 minutes."
+source = "https://www.paz.ac.jp/counseling/"
+checked = 2026-12-31
+found_by = "script"

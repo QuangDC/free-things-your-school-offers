@@ -1,0 +1,12 @@
+name = "Bunka Gakuen University"
+country = "JP"
+website = "http://bwu.bunka.ac.jp/"
+
+[[offers]]
+name = "Bunka Gakuen Costume Museum (文化学園服飾博物館)"
+category = "culture"
+summary = "Free admission to the university's costume museum (~20,000 items from around the world and seasonal exhibitions)."
+who = "Bunka Gakuen University students"
+source = "https://bwu.bunka.ac.jp/campus-life/facility.php"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,14 @@
+name = "Muhammadiyah University of Magelang"
+country = "ID"
+website = "https://www.unimma.ac.id"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Office 365 apps (Teams, Word, Excel, PowerPoint, Outlook, OneDrive) installable on PC, Mac, tablet, and phone, plus 1 TB OneDrive storage."
+who = "All UNIMMA academic community (students and staff)"
+how = "Request an Office email account at tiket.unimma.ac.id, then sign in at office.com to download and install."
+limits = "1 TB OneDrive cloud storage."
+source = "https://ict.unimma.ac.id/layanan/layanan-office365-aktivasi-windows/"
+checked = 2026-12-31
+found_by = "script"

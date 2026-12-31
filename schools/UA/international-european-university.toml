@@ -1,0 +1,13 @@
+name = "International European University"
+country = "UA"
+website = "https://ieu.edu.ua/"
+
+[[offers]]
+name = "Counselling (Зустрічі з психологом)"
+category = "health"
+summary = "Free consultations with a psychologist providing initial help and a plan for addressing personal or stress issues."
+who = "International European University students"
+how = "Contact the university career counselor/psychologist by phone or corporate email."
+source = "https://ieu.edu.ua/navchannia/pidtrymka-studentiv/psykholohichna-pidtrymka"
+checked = 2026-12-31
+found_by = "script"

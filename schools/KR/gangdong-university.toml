@@ -1,0 +1,25 @@
+name = "Gangdong University"
+country = "KR"
+website = "http://www.gangdong.ac.kr/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free genuine Microsoft Office desktop and mobile apps under the university's Microsoft agreement."
+who = "Enrolled Gangdong University students and current staff"
+how = "Log in at stu.gangdong.ac.kr and click 메일가입 on the left menu."
+limits = "Up to 5 personal PCs/laptops and 5 mobile devices."
+source = "https://www.gangdong.ac.kr/itc/contents/IT0203.do"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "OneDrive"
+category = "storage"
+summary = "1 TB of free personal OneDrive cloud storage included with Office 365."
+who = "Enrolled Gangdong University students and current staff"
+how = "Sign up via stu.gangdong.ac.kr > 메일가입."
+limits = "1 TB personal storage."
+source = "https://www.gangdong.ac.kr/itc/contents/IT0203.do"
+checked = 2026-12-31
+found_by = "script"

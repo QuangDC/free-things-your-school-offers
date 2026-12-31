@@ -1,0 +1,108 @@
+name = "Oslo Metropolitan University"
+country = "NO"
+website = "http://www.oslomet.no"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Microsoft 365 Office apps (Word, Excel, PowerPoint, Outlook) on web, mobile, and personal computers."
+who = "All OsloMet students"
+how = "Sign in at m365.cloud.microsoft with your @oslomet.no account and two-factor authentication, then click Install apps."
+limits = "Can be installed on up to 5 personal devices."
+source = "https://student.oslomet.no/microsoft-365"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "OneDrive"
+category = "storage"
+summary = "1 TB of free cloud storage included with Microsoft 365 for uploading, sharing, and collaborating on files."
+who = "All OsloMet students"
+how = "Sign in to Microsoft 365 Copilot with your @oslomet.no account and two-factor authentication."
+limits = "1 TB free storage space while studying at OsloMet."
+source = "https://student.oslomet.no/microsoft-365"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "SPSS"
+category = "software"
+summary = "Free licence for SPSS statistical analysis, regression, data management, and documentation software."
+who = "All OsloMet students"
+how = "Log in at student.oslomet.no to download."
+limits = "Available while enrolled as a student at OsloMet."
+source = "https://student.oslomet.no/programvare"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "EndNote"
+category = "software"
+summary = "Free licence for EndNote reference management and archiving software."
+who = "All OsloMet students"
+how = "Log in at student.oslomet.no to download."
+source = "https://student.oslomet.no/programvare"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "MATLAB"
+category = "software"
+summary = "Free licence for MATLAB numerical computing, simulation, and visualization software."
+who = "All OsloMet students"
+how = "Log in at student.oslomet.no to download."
+source = "https://student.oslomet.no/programvare"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "NVivo"
+category = "software"
+summary = "Free licence for NVivo qualitative data analysis software."
+who = "All OsloMet students"
+how = "Log in at student.oslomet.no to download."
+limits = "Available while enrolled as a student at OsloMet."
+source = "https://student.oslomet.no/programvare"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "HyperResearch"
+category = "software"
+summary = "Free licence for HyperResearch qualitative data analysis software."
+who = "All OsloMet students"
+how = "Log in at student.oslomet.no to download."
+source = "https://student.oslomet.no/programvare"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "F4transkript / f5transkript"
+category = "software"
+summary = "Free licence for f4transkript (Windows) and f5transkript (Mac) audio transcription software."
+who = "All OsloMet students"
+how = "Log in at student.oslomet.no to download."
+limits = "Available while enrolled as a student at OsloMet."
+source = "https://student.oslomet.no/programvare"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Nettskjema"
+category = "software"
+summary = "Free access to Nettskjema for designing surveys and collecting data."
+who = "All OsloMet students"
+how = "Follow the Nettskjema link on OsloMet's student software page."
+source = "https://student.oslomet.no/programvare"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Stata"
+category = "software"
+summary = "Free licence for Stata statistics and data analysis software."
+who = "All OsloMet students"
+how = "Log in at student.oslomet.no to download (or contact itservicedesk@oslomet.no for Stata IC)."
+source = "https://student.oslomet.no/programvare"
+checked = 2026-12-31
+found_by = "script"

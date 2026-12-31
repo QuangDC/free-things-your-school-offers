@@ -1,0 +1,25 @@
+name = "Samara State Technical University"
+country = "RU"
+website = "http://www.samgtu.ru"
+
+[[offers]]
+name = "Meals (Талоны на питание)"
+category = "food"
+summary = "Free meals in university canteens funded by the university's non-budget funds."
+who = "Full-time students not receiving a social stipend who are in difficult life circumstances"
+how = "Submit proof of family composition, dependants and income to Building 8, room 9."
+limits = "Apply once per semester (by Sept 15 and Jan 30); approved by social commission; quota and meal value set by rector's order."
+source = "https://samgtu.ru/social/social-politics"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Sanatorium stay (Санаторий-профилакторий)"
+category = "health"
+summary = "Free voucher to stay at SamGTU's own sanatorium-preventorium."
+who = "Students studying on state-funded (budget) places"
+how = "Contact the sanatorium-preventorium at ul. Revolyutsionnaya, 42 or call 334-33-72."
+limits = "State-funded (budget) students only."
+source = "https://samgtu.ru/bachelors/bachelors-dormitory"
+checked = 2026-12-31
+found_by = "script"

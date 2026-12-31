@@ -1,0 +1,14 @@
+name = "Rudolf Steiner University College"
+country = "NO"
+website = "http://www.steinerhoyskolen.no"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free license to the latest version of Microsoft 365 for bachelor's and master's students."
+who = "Bachelor's and master's students at Rudolf Steiner University College"
+how = "Access via the student tools page."
+limits = "Bachelor's and master's students."
+source = "https://www.steinerhoyskolen.no/for-studenter/verktoy"
+checked = 2026-12-31
+found_by = "script"

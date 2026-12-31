@@ -1,0 +1,14 @@
+name = "Kajaani University of Applied Sciences"
+country = "FI"
+website = "https://www.kamk.fi/en"
+
+[[offers]]
+name = "City sports facilities"
+category = "other"
+summary = "Sports Academy members receive free access to public sessions, open training times, and gym facilities at Kajaani city sports venues."
+who = "Students who belong to the Vuokatti-Ruka Sports Academy in Kajaani."
+how = "Apply to the Sports Academy and receive an access wristband from the City of Kajaani."
+limits = "Only for Sports Academy members in Kajaani."
+source = "https://kamk.fi/en/study-at-kamk/studying-at-kamk/sports-and-studies/"
+checked = 2026-12-31
+found_by = "script"

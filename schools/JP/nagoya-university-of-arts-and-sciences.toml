@@ -1,0 +1,14 @@
+name = "Nagoya University of Arts and Sciences"
+country = "JP"
+website = "http://www.nuas.ac.jp/"
+
+[[offers]]
+name = "Tokugawa Art Museum (徳川美術館)"
+category = "culture"
+summary = "Free admission to the Tokugawa Art Museum through a university partnership agreement."
+who = "Nagoya University of Arts and Sciences students"
+how = "Show your student ID card at the entrance."
+limits = "Some facilities or special exhibitions may require a fee."
+source = "http://www.nuas.ac.jp/profile/campuslife/membership/index.html"
+checked = 2026-12-31
+found_by = "script"

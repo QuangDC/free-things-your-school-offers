@@ -1,0 +1,13 @@
+name = "University of the Free State"
+country = "ZA"
+website = "https://www.ufs.ac.za/"
+
+[[offers]]
+name = "Grammarly"
+category = "software"
+summary = "Free access to Grammarly for automated English writing assistance, revision, and plagiarism prevention."
+who = "University of the Free State postgraduate students."
+how = "Email GrammarlyLicence@ufs.ac.za for registration details."
+source = "https://www.ufs.ac.za/centreforgraduatesupport/postgraduate-resources"
+checked = 2026-12-31
+found_by = "script"

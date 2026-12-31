@@ -1,0 +1,14 @@
+name = "Saratov State Medical University"
+country = "RU"
+website = "http://www.sgmu.ru/"
+
+[[offers]]
+name = "Digital Department IT program (Цифровая кафедра)"
+category = "learning"
+summary = "Free additional IT qualification (including algorithms and programming) for medical students."
+who = "SGMU medical students whose primary degree is not IT"
+how = "Enroll through the university's Digital Department (Department of Biophysics and Digital Technologies)."
+limits = "For students whose main degree is not IT-related."
+source = "https://sgmu.ru/digital-cabinet/"
+checked = 2026-12-31
+found_by = "script"

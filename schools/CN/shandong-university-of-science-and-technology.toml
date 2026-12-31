@@ -1,0 +1,12 @@
+name = "Shandong University of Science and Technology"
+country = "CN"
+website = "http://www.sdust.edu.cn/"
+
+[[offers]]
+name = "WPS 365 Education Flagship"
+category = "software"
+summary = "Free upgrade to WPS 365 Education Flagship Edition announced for students and staff."
+who = "All Shandong University of Science and Technology students and staff"
+source = "https://tech.sdust.edu.cn/"
+checked = 2026-12-31
+found_by = "script"

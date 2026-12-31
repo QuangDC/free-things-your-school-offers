@@ -1,0 +1,14 @@
+name = "New Era University College"
+country = "MY"
+website = "https://www.newera.edu.my/"
+
+[[offers]]
+name = "Counselling (辅导中心)"
+category = "health"
+summary = "Free individual and group counselling, psychological assessments, mental health education, and peer counselling."
+who = "New Era University College students and staff"
+how = "Visit the Counselling Centre during operating hours."
+limits = "Open Monday to Friday, 8:30am–5:00pm."
+source = "https://www.newera.edu.my/counselling_centre/index.php"
+checked = 2026-12-31
+found_by = "script"

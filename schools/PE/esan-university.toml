@@ -1,0 +1,13 @@
+name = "ESAN University"
+country = "PE"
+website = "http://www.ue.edu.pe/"
+
+[[offers]]
+name = "Sports and art workshops (Talleres de arte y deporte)"
+category = "culture"
+summary = "Free art and sports workshops throughout the year."
+who = "ESAN University students"
+how = "Email mwong@esan.edu.pe for information."
+source = "https://www.ue.edu.pe/pregrado/vida-en-esan/oficina-de-actividades-de-deporte-y-arte"
+checked = 2026-12-31
+found_by = "script"

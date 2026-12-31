@@ -1,0 +1,25 @@
+name = "Vita-Salute San Raffaele University"
+country = "IT"
+website = "https://www.unisr.it"
+
+[[offers]]
+name = "Canteen meal"
+category = "food"
+summary = "Eligible scholarship beneficiaries receive one free meal each day in university canteens."
+who = "Students eligible for or receiving the scholarship."
+how = "Use the student canteen as a scholarship beneficiary."
+limits = "One meal per day."
+source = "https://faq.unisr.it/it/borsista-mensa-gratuita"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Professional psychologists provide counselling to students at no cost."
+who = "UniSR students."
+how = "Email the counselling service to request a first appointment."
+limits = "Appointments depend on psychologist availability."
+source = "https://faq.unisr.it/it/counseling-di-cosa-di-tratta"
+checked = 2026-12-31
+found_by = "script"

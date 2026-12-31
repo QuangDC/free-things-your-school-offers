@@ -1,0 +1,14 @@
+name = "Samara State Transport University"
+country = "RU"
+website = "http://www.samgups.ru/"
+
+[[offers]]
+name = "Counselling (Психологическая помощь)"
+category = "health"
+summary = "Free individual and group psychological counselling, urgent support, psychodiagnostics, hotline, and workshops."
+who = "Students and staff"
+how = "Book weekdays 10:00–16:00 in room 106 of the administrative building, by phone at +7 846 200 20 32, or at e.petrova@samgups.ru."
+limits = "Scheduled sessions last 50–60 minutes. Same-day urgent sessions may last 15–30 minutes."
+source = "https://www.samgups.ru/education/studentam/stranichka-psikhologa/"
+checked = 2026-12-31
+found_by = "script"

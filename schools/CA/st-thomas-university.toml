@@ -1,0 +1,24 @@
+name = "St. Thomas University"
+country = "CA"
+website = "https://stu.ca/"
+
+[[offers]]
+name = "City bus transit (Fredericton)"
+category = "transport"
+summary = "Free rides on Fredericton city buses using the HotSpot app."
+who = "St. Thomas University students with a STUdent ID"
+how = "Download the HotSpot App and enter your STUdent ID."
+limits = "Adding a wallet for taxis or parking is optional and separate."
+source = "https://stu.ca/student-id-ucard/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Writing help (The Writing Centre)"
+category = "learning"
+summary = "Free consultations on organizing ideas, writing styles, citations, and formatting at any stage of writing."
+who = "St. Thomas University students"
+how = "Book or visit a consultation at the Writing Centre."
+source = "https://stu.ca/studentlife/student-supports/"
+checked = 2026-12-31
+found_by = "script"

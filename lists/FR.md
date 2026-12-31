@@ -1,15 +1,17 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # France
 
-**100 offers · 55 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**111 offers · 64 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
 - **[Aix-Marseille Université](FR/aix-marseille-universite.md)** · 1 offer
 - **[American Business School of Paris](FR/american-business-school-of-paris.md)** · 2 offers, 2 software and subscriptions
 - **[American University of Paris](FR/american-university-of-paris.md)** · 3 offers, 3 software and subscriptions
+- **[Catholic University of Lyon](FR/catholic-university-of-lyon.md)** · 1 offer
 - **[CentraleSupélec](FR/centralesupelec.md)** · 1 offer
 - **[Conservatoire National des Arts et Métiers](FR/conservatoire-national-des-arts-et-metiers.md)** · 1 offer
+- **[CY Cergy Paris University](FR/cy-cergy-paris-university.md)** · 3 offers
 - **[Ecole Centrale de Lyon](FR/ecole-centrale-de-lyon.md)** · 1 offer
 - **[Ecole des Ingénieurs de la Ville de Paris](FR/ecole-des-ingenieurs-de-la-ville-de-paris.md)** · 1 offer
 - **[Ecole Nationale d'Ingénieurs de Metz](FR/ecole-nationale-d-ingenieurs-de-metz.md)** · 1 offer
@@ -25,11 +27,18 @@ Press a school to see what it offers, sorted by field of study.
 - **[Ecole Supérieure d'Ingénieurs en Génie Electrique](FR/ecole-superieure-d-ingenieurs-en-genie-electrique.md)** · 2 offers
 - **[ESIEE](FR/esiee.md)** · 1 offer
 - **[ESSEC Business School](FR/essec-business-school.md)** · 2 offers
+- **[Gustave Eiffel University](FR/gustave-eiffel-university.md)** · 1 offer
+- **[Institut d'études politiques de Bordeaux](FR/institut-d-etudes-politiques-de-bordeaux.md)** · 1 offer
 - **[Institut national universitaire Champollion](FR/institut-national-universitaire-champollion.md)** · 2 offers
 - **[Institut Supérieure d'Electronique de Paris](FR/institut-superieure-d-electronique-de-paris.md)** · 1 offer
 - **[Institut Textile et Chimique de Lyon](FR/institut-textile-et-chimique-de-lyon.md)** · 1 offer
 - **[Nantes Université](FR/nantes-universite.md)** · 1 offer
+- **[Panthéon-Assas University Paris](FR/pantheon-assas-university-paris.md)** · 1 offer
+- **[Paris Cité University](FR/paris-cite-university.md)** · 1 offer
 - **[Sciences Po](FR/sciences-po.md)** · 1 offer
+- **[University of Côte d'Azur](FR/university-of-cote-d-azur.md)** · 1 offer
+- **[University of Lille](FR/university-of-lille.md)** · 1 offer
+- **[University of Paris 1 Pantheon-Sorbonne](FR/university-of-paris-1-pantheon-sorbonne.md)** · 1 offer
 - **[Université Bourgogne Europe](FR/universite-bourgogne-europe.md)** · 2 offers
 - **[Université Catholique de l' Ouest](FR/universite-catholique-de-l-ouest.md)** · 1 offer
 - **[Université Claude Bernard Lyon 1](FR/universite-claude-bernard-lyon-1.md)** · 3 offers

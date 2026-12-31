@@ -1,0 +1,14 @@
+name = "Norwegian University of Life Sciences"
+country = "NO"
+website = "http://www.nmbu.no/"
+
+[[offers]]
+name = "Crash courses (Kræsjkurs)"
+category = "learning"
+summary = "Free crash courses on digital tools and other study topics."
+who = "Students in the LANDSAM faculty at NMBU"
+how = "Check the Helpdesk events page for upcoming crash courses."
+limits = "For LANDSAM students."
+source = "https://www.nmbu.no/om/sitrap/sitrap-helpdesk"
+checked = 2026-12-31
+found_by = "script"

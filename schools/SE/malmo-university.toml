@@ -1,0 +1,14 @@
+name = "Malmö University"
+country = "SE"
+website = "https://www.mau.se"
+
+[[offers]]
+name = "EndNote"
+category = "software"
+summary = "Reference management software for PC and Mac to import references and format bibliographies."
+who = "Malmö University students"
+how = "Log in to access.mau.se, download from N:\\Campus\\EndNote, and enter the product key from IDS."
+limits = "Can be installed on up to 3 devices."
+source = "https://student.mau.se/stod/it-service/program-och-tjanster/"
+checked = 2026-12-31
+found_by = "script"

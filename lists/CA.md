@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Canada
 
-**255 offers · 103 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**260 offers · 105 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
@@ -80,6 +80,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[St. Lawrence College](CA/st-lawrence-college.md)** · 3 offers, 2 software and subscriptions
 - **[St. Mary's University](CA/st-mary-s-university.md)** · 2 offers
 - **[St. Paul University](CA/st-paul-university.md)** · 2 offers, 1 software and subscriptions
+- **[St. Thomas University](CA/st-thomas-university.md)** · 2 offers
 - **[Steinbach Bible College](CA/steinbach-bible-college.md)** · 2 offers, 2 software and subscriptions
 - **[the University of Lethbridge](CA/the-university-of-lethbridge.md)** · 2 offers, 1 software and subscriptions
 - **[Toronto Metropolitan University](CA/toronto-metropolitan-university.md)** · 2 offers
@@ -106,5 +107,6 @@ Press a school to see what it offers, sorted by field of study.
 - **[Vancouver Island University](CA/vancouver-island-university.md)** · 1 offer
 - **[Vanguard College](CA/vanguard-college.md)** · 2 offers
 - **[Wilfrid Laurier University](CA/wilfrid-laurier-university.md)** · 4 offers, 3 software and subscriptions
+- **[Yorkville University](CA/yorkville-university.md)** · 3 offers, 1 software and subscriptions
 - **[Yukon University](CA/yukon-university.md)** · 2 offers
 - **[École des Hautes Études Commerciales](CA/ecole-des-hautes-etudes-commerciales.md)** · 1 offer

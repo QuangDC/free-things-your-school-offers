@@ -1,0 +1,14 @@
+name = "Virtual University of Burkina Faso"
+country = "BF"
+website = "https://uv.bf"
+
+[[offers]]
+name = "Student SIM card (Carte SIM étudiante)"
+category = "other"
+summary = "Orange Burkina Faso SIM card with 10 GB/month mobile data and free zero-rated access to the course platform."
+who = "UV-BF students with active enrolment who are not enrolled at another university"
+how = "Check official SIM distribution notices for dates and pickup sites. Bring proof of enrolment or your student card if you are missing from the list."
+limits = "10 GB per month; free course platform access applies on the Orange 4G/3G network."
+source = "https://uv.bf/faq/"
+checked = 2026-12-31
+found_by = "script"

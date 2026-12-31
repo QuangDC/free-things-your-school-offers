@@ -1,0 +1,13 @@
+name = "Universitas Islam Negeri Walisongo"
+country = "ID"
+website = "http://walisongo.ac.id"
+
+[[offers]]
+name = "TOEFL & IMKA e-learning (elearning PPB)"
+category = "learning"
+summary = "Free e-learning account for TOEFL and IMKA language test practice provided by the Language Development Center (PPB)."
+who = "Students / users registering via the PPB form"
+how = "Fill out the Google Form linked at https://s.id/elearningPPB3."
+source = "https://ppb.walisongo.ac.id/"
+checked = 2026-12-31
+found_by = "script"

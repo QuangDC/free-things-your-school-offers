@@ -1,0 +1,14 @@
+name = "Technische Universität Dortmund"
+country = "DE"
+website = "http://www.tu-dortmund.de/"
+
+[[offers]]
+name = "Think-cell"
+category = "software"
+summary = "PowerPoint and Excel add-in for creating complex charts such as waterfall, Mekko, and Gantt diagrams."
+who = "TU Dortmund students and staff"
+how = "Log in on the TU Dortmund service portal to obtain the license key."
+limits = "Free until the current license key expires."
+source = "https://service.tu-dortmund.de/software"
+checked = 2026-12-31
+found_by = "script"

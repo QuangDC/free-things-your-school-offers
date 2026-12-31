@@ -1,0 +1,14 @@
+name = "Komazawa Women's University"
+country = "JP"
+website = "https://www.komajo.ac.jp/uni/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Microsoft 365 A3-equivalent account with downloadable Office desktop apps."
+who = "All Komazawa Women's University students"
+how = "Check installation instructions on the KOMAJO portal after enrollment."
+limits = "Cannot be used after graduation."
+source = "https://www.komajo.ac.jp/uni/campuslife/specifications.html"
+checked = 2026-12-31
+found_by = "script"

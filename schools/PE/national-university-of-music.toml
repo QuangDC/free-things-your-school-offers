@@ -1,0 +1,14 @@
+name = "National University of Music"
+country = "PE"
+website = "http://www.unm.edu.pe"
+
+[[offers]]
+name = "Ombudsman office (Defensoría Universitaria)"
+category = "other"
+summary = "Free, confidential, impartial office protecting rights and resolving conflicts for the university community."
+who = "UNM students, faculty, and administrative staff"
+how = "Submit requests in person, via defensoria.universitaria@unm.edu.pe, or through Mesa de Partes Virtual."
+limits = "Individual rights only. Excludes labour disputes, academic evaluation, disciplinary procedures and issues with their own appeal channels."
+source = "https://www.unm.edu.pe/unm-pone-a-disposicion-de-su-comunidad-institucional-la-defensoria-universitaria/"
+checked = 2026-12-31
+found_by = "script"

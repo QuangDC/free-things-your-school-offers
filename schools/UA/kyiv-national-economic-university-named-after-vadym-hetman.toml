@@ -1,0 +1,13 @@
+name = "Kyiv National Economic University named after Vadym Hetman"
+country = "UA"
+website = "https://kneu.edu.ua/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Microsoft Office 365 for Education for creating websites, editing/storing documents online, messaging, and web conferencing."
+who = "KNEU students, faculty, and staff"
+how = "Email as.02@kneu.ua to request an account or get activation help."
+source = "https://kneu.edu.ua/ua/information_for/students/office365/dostup_365"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,12 @@
+name = "Kokugakuin University Hokkaido Junior College"
+country = "JP"
+website = "http://www.kokugakuin-jc.ac.jp/"
+
+[[offers]]
+name = "Campus shuttle bus (無料スクールバス)"
+category = "transport"
+summary = "Free school bus operating for student commuting."
+who = "Kokugakuin University Hokkaido Junior College students"
+source = "https://www.kokugakuin-jc.ac.jp/yanushi/main.html"
+checked = 2026-12-31
+found_by = "script"

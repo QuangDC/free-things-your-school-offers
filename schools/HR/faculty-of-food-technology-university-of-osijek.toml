@@ -1,0 +1,14 @@
+name = "Faculty of Food Technology, University of Osijek"
+country = "HR"
+website = "https://www.unios.hr/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free, confidential individual counselling, group sessions, and personal development workshops."
+who = "All students of the University of Osijek"
+how = "Email the counselling service to arrange an appointment at Cara Hadrijana 10c on the university campus."
+limits = "Group sessions are arranged when several students seek help with the same issue."
+source = "https://www.ptfos.unios.hr/index.php/studenti/psiholosko-savjetovanje-za-studente"
+checked = 2026-12-31
+found_by = "script"

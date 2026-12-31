@@ -3,7 +3,7 @@
 
 **Good for:** Trouble with a landlord, a contract, a tax form or a bill.
 
-135 offers · 124 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+146 offers · 135 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -136,9 +136,14 @@
 
 - **Universidad Tecnológica Metropolitana**: [Legal advice (Asesoría jurídica)](https://www.utem.cl/oferta-academica/pregrado/centro-de-orientacion-y-becas/beneficios-y-servicios-para-estudiantes-utem/) 🤖
 
-## Germany · 3 schools
+## El Salvador · 1 school
+
+- **Universidad Pedagógica de El Salvador**: [Legal help (Asesoría Jurídica)](https://www.pedagogica.edu.sv/beneficios/asesoria-juridica/) 🤖
+
+## Germany · 4 schools
 
 - **Hochschule für Musik Detmold**: [Legal first consultation (Rechtliche Erstberatung)](https://www.hfm-detmold.de/beratung/hilfe/) 🤖
+- **Konrad Wolf Film University of Babelsberg**: [Themis psychological & legal advice](https://www.filmuniversitaet.de/en/about-us/counseling-support/translate-to-englisch-gleichstellung-diversitaet-antidiskriminierung) 🤖
 - **Technical University of Munich**: [Student legal advisory service](https://www.studierendenwerk-muenchen-oberbayern.de/en/advice-and-counselling/legal-advisory-service/)
 - **Universität Bayreuth**: [Legal advice (Kostenlose Rechtsberatung)](https://www.uni-bayreuth.de/services-studierende) 🤖
 
@@ -151,16 +156,31 @@
 
 - **University of Auckland**: [AUSA independent student advice](https://ausa.org.nz/find-support/support-services/)
 
-## Russia · 4 schools
+## Russia · 10 schools
 
 - **Adyghe State University**: [Legal help (бесплатная юридическая помощь)](https://adygnet.ru/students/edinoe-okno-po-podderzhke-molodykh-semey.php) 🤖
+- **Bryansk State University**: [Legal help (Центр правовой помощи)](https://brgu.ru/student/sotsialnaya-sfera-i-ozdorovlenie-studentov/) 🤖
+- **Buryat State University**: [Legal help (Клиника бесплатной юридической помощи)](https://www.bsu.ru/university/social/mery-podderzhki-dlya-molodyh-semej/) 🤖
+- **Chelyabinsk State University**: [Legal help (Бесплатная юридическая консультация)](https://www.csu.ru:443/student-life/profcom/) 🤖
+- **K.G. Razumovsky Moscow State University of Technology and Management**: [Legal help (Юридическая клиника)](https://mgutm.ru/about/about-university/ur_clinica/dokumenty-i-standarty/kategorii-grazhdan-imeyushhih-pravo-na-be/) 🤖
 - **Moscow State Academy of Veterinary Medicine and Biotechnology**: [Legal advice (Юридическая помощь)](https://mgavm.ru/academy/young_family_support/) 🤖
 - **Russian State University for the Humanities**: [Legal help (Бесплатная юридическая помощь)](https://www.rsuh.ru/student/about-department/podderzhka-studencheskih-semey/Index.php) 🤖
+- **Sochi State University**: [Legal help for student families (Юридическая клиника)](https://sochi.university/contact/semyi.html) 🤖
 - **Ural Federal University**: [Legal consultations (юридические консультации)](https://urfu.ru/ru/students/leisure/student-union/) 🤖
+- **Ural State University of Physical Culture**: [Legal help (Бесплатная юридическая помощь)](https://www.uralgufk.ru/sitemap/Profsoyuz-studentov) 🤖
+
+## South Korea · 1 school
+
+- **Hanyang Cyber University**: [Legal help (재학생법률상담)](https://www.hycu.ac.kr/user/unGdLife/go/welfare/index.do) 🤖
 
 ## Switzerland · 1 school
 
 - **ETH Zurich**: [Legal consultation for VSETH members](https://vseth.ethz.ch/organisation/legal-consultation-office/)
+
+## Ukraine · 2 schools
+
+- **National University «Yuri Kondratyuk Poltava Polytechnic»**: [Legal help (Безкоштовні юридичні консультації)](https://nupp.edu.ua/page/stud-profkom.html) 🤖
+- **Nizhyn Gogol State University**: [Legal help (Юридична консультативна служба)](https://www.ndu.edu.ua/index.php/ua/yurydychna-konsultatyvna-sluzhba/pro-sluzhbu) 🤖
 
 ## Vietnam · 1 school
 

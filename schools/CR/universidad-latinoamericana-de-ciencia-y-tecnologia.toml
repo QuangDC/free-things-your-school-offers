@@ -1,0 +1,13 @@
+name = "Universidad Latinoamericana de Ciencia y Tecnología"
+country = "CR"
+website = "http://www.ulacit.ac.cr/"
+
+[[offers]]
+name = "ULACIT Health Center"
+category = "health"
+summary = "Free general medicine, psychology, nutrition, educational orientation, and professional guidance services."
+who = "ULACIT students"
+how = "Access through Student Life / ULACIT Health Center."
+source = "https://ulacit.ac.cr/accesos-rapidos/engage-ulacit/clinica-de-salud-integral/"
+checked = 2026-12-31
+found_by = "script"

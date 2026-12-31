@@ -1,0 +1,13 @@
+name = "Ehime Prefectural University of Health Science"
+country = "JP"
+website = "http://www.epu.ac.jp/"
+
+[[offers]]
+name = "Career services (就職斡旋)"
+category = "career"
+summary = "Free job placement, job-posting info, career guidance, consultations, and recommendation letters."
+who = "Students"
+how = "Contact the faculty/staff career advisors listed on the career page."
+source = "https://www.epu.ac.jp/career/"
+checked = 2026-12-31
+found_by = "script"

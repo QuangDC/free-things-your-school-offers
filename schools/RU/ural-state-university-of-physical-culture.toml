@@ -1,0 +1,13 @@
+name = "Ural State University of Physical Culture"
+country = "RU"
+website = "https://www.uralgufk.ru/"
+
+[[offers]]
+name = "Legal help (Бесплатная юридическая помощь)"
+category = "other"
+summary = "Free legal and consultation assistance offered through the Student Union."
+who = "Ural State University of Physical Culture student union members."
+how = "Contact the Student Union (Профсоюз студентов)."
+source = "https://www.uralgufk.ru/sitemap/Profsoyuz-studentov"
+checked = 2026-12-31
+found_by = "script"

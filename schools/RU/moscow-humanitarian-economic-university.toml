@@ -1,0 +1,13 @@
+name = "Moscow Humanitarian Economic University"
+country = "RU"
+website = "http://mgei.ru/"
+
+[[offers]]
+name = "Campus sports sections (Спортивные секции)"
+category = "other"
+summary = "Free sports sections including football, volleyball, strength training, and sambo self-defense in the university gym."
+who = "Moscow Humanitarian Economic University students"
+how = "Sign up at the Department of Physical Culture and Sports."
+source = "https://mgei.ru/studencheskaya-zhizn/"
+checked = 2026-12-31
+found_by = "script"

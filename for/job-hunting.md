@@ -3,7 +3,7 @@
 
 **Good for:** Clothes for the interview, photos, skills for your CV.
 
-379 offers · 349 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+401 offers · 371 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -316,7 +316,16 @@
 - **Technische Universität Wien**: [TU Career Center services](https://www.tuwien.at/studium/student-support) 🤖
 - **Universität für Musik und darstellende Kunst Graz**: [Career Service Center courses](https://www.kug.ac.at/studium/waehrend-des-studiums/studieren-gesundheit) 🤖
 
-## Canada · 7 schools
+## Brazil · 2 schools
+
+- **Centro Universitário Filadélfia**: [ISTQB CTFL exam nominations](https://unifil.br/presencial/engenharia-de-software-bacharelado/) 🤖
+- **Centro Universitário Octávio Bastos**: [Career services (Carreiras)](https://unifeob.edu.br/carreiras/) 🤖
+
+## Bulgaria · 1 school
+
+- **Shumen University**: [Career services (Кариерен център)](https://career.shu.bg/studenti/) 🤖
+
+## Canada · 8 schools
 
 - **Mohawk College**: [LinkedIn Learning](https://atf.mohawkcollege.ca/hc/en-ca/articles/25523491496340-LinkedIn-Learning-Guide) 🤖
 - **North West Regional College**: [Career counselling](https://northwestcollege.ca/students/employment-pathways/) 🤖
@@ -325,6 +334,11 @@
 - **St. Lawrence College**: [LinkedIn Learning](https://www.stlawrencecollege.ca/services/campus-services/information-technology-services-its/how-to-it-service-guides-students) 🤖
 - **the University of Lethbridge**: [LinkedIn Learning for Dhillon students](https://www.ulethbridge.ca/dhillon/linkedin-learning) 🤖
 - **University of Waterloo**: [LinkedIn Learning](https://uwaterloo.atlassian.net/wiki/spaces/ISTSERV/pages/42582769897/LinkedIn+Learning)
+- **Yorkville University**: [Devant career support portal](https://www.yorkvilleu.ca/resources/) 🤖
+
+## China mainland · 1 school
+
+- **Minzu University of China**: [Career headshot photos (免费工作照)](https://www.muc.edu.cn/zsjy/jy/jyfw.htm) 🤖
 
 ## Cyprus · 1 school
 
@@ -367,6 +381,11 @@
 - **Budapest University of Technology and Economics**: [Career counselling (önismereti és karriertanácsadás)](https://www.bme.hu/BME-s-lettem) 🤖
 - **Hungarian University of Agriculture and Life Sciences (MATE)**: [Career counselling](https://en.uni-mate.hu/career-counselling) 🤖
 
+## Indonesia · 2 schools
+
+- **Sampoerna University**: [Career services](https://www.sampoernauniversity.ac.id/student-affairs) 🤖
+- **Universitas Teknologi Mataram**: [Career services (Bimbingan Karir & CV)](https://utmmataram.ac.id/karir.html) 🤖
+
 ## Iraq · 1 school
 
 - **Cihan University**: [Career Center online courses](https://cihanuniversity.edu.iq/centers/career-center/) 🤖
@@ -382,10 +401,16 @@
 - **Politecnico di Bari**: [Career Service](https://www.poliba.it/it/domande-frequenti-e-contatti) 🤖
 - **Roma Tre University**: [Help Desk Employment Contract](https://www.uniroma3.it/en/students/graduates/placement-and-career-services/certification-and-counselling/help-desk-employment-contract/) 🤖
 
-## Japan · 2 schools
+## Japan · 8 schools
 
+- **Ehime Prefectural University of Health Science**: [Career services (就職斡旋)](https://www.epu.ac.jp/career/) 🤖
+- **Kio University**: [Aptitude test prep (適性検査対策)](https://www.kio.ac.jp/career/support/career/) 🤖
 - **Kyoritsu Women's University**: [Resume and envelope (履歴書・自己紹介書)](http://www.kyoritsu-wu.ac.jp/career/message/students/) 🤖
+- **Professional University of Information and Management for Innovation**: [Startup mailbox at Sumida Campus](https://www.i-u.ac.jp/support/career-paths/) 🤖
+- **Shizuoka Eiwa Gakuin University**: [Free job placement (無料職業紹介)](https://www.shizuoka-eiwa.ac.jp/career/student-info.html) 🤖
 - **Tohoku Fukushi University**: [Employment exam prep courses (就職試験対策講座)](http://www.tfu.ac.jp/career/advice.html) 🤖
+- **Tokyo Ariake University of Medical and Health Sciences**: [Career services (無料職業紹介事業)](https://www.tau.ac.jp/carriersupport/center/) 🤖
+- **Yamagata Prefectural Yonezawa University of Nutrition Sciences**: [Career courses (キャリア講座・ガイダンス)](https://www.u.yone.ac.jp/career/) 🤖
 
 ## Kuwait · 1 school
 
@@ -425,16 +450,30 @@
 - **Universidade do Minho**: [Skill UP programme](https://www.uminho.pt/PT/ensino/apoioaosestudantes/Skill_UP/) 🤖
 - **Universidade Portucalense Infante D. Henrique**: [Academic and career workshops (Workshops)](https://www.upt.pt/gabinete-de-apoio-ao-estudante/) 🤖, [Employability and career support](https://www.upt.pt/gabinete-de-apoio-ao-estudante/) 🤖
 
-## Romania · 4 schools
+## Romania · 8 schools
 
+- **Art and Design University of Cluj-Napoca**: [Career counselling (CICOCA)](https://uad.ro/studenti/consiliere/centrul_informare/index.htm) 🤖
+- **Politehnica University of Bucharest**: [Career services (PoliJOBS)](https://upb.ro/oferte-joburi-polijobs/) 🤖
+- **Sapientia University**: [Career services (Karrierközpont)](https://sapientia.ro/hu/oktatas/tehetseggondozas/ptk/szolgaltatasok) 🤖
+- **University of Agronomic Sciences and Veterinary Medicine of Bucharest**: [CV Maker USAMV](https://usamv.ro/en/centrul-de-consiliere/) 🤖
 - **University of Bucharest**: [Development trainings (Traininguri de dezvoltare)](https://unibuc.ro/student-ub/asociatii-studentesti/) 🤖
 - **University of Iasi**: [Career development workshops (ateliere gratuite)](https://www.uaic.ro/studenti/cariera/) 🤖
 - **University of Medicine and Pharmacy of Cluj-Napoca**: [Psychological counselling and career guidance](https://umfcluj.ro/en/university/didactic-prorectorate/psychological-counselling-career-guidance-centre/) 🤖
 - **University of Medicine and Pharmacy of Timisoara**: [Career counselling for foreign students (ISCO)](https://www.umft.ro/en/professional-career-counseling-and-career-guidance-for-foreign-students/) 🤖
 
+## Russia · 3 schools
+
+- **Nizhny Novgorod State Technical University**: [Technical interview simulator (Тренажёр собеседований)](https://www.nntu.ru/structure/view/podrazdeleniya/centr-karery) 🤖
+- **Pushkin Leningrad State University**: [Career services (Центр карьеры)](https://lengu.ru/podrazdeleniya/tsentr-karyery) 🤖
+- **State University of Land Use Planning**: [Career consultations (Карьерные консультации)](https://www.guz.ru/sveden/objects/) 🤖
+
 ## Saudi Arabia · 1 school
 
 - **Alfaisal University**: [CareerExplorer assessment](https://admissions.alfaisal.edu/en/counseling-and-skills-development-unit-csdu) 🤖
+
+## Serbia · 1 school
+
+- **University of Priština**: [Career services (Центар за развој каријере)](https://pr.ac.rs/univerzitet/organizacione-jedinice/centar-za-razvoj-karijere/) 🤖
 
 ## Slovakia · 3 schools
 
@@ -446,9 +485,10 @@
 
 - **North-West University**: [Course and career guidance assessment](https://services.nwu.ac.za/student-counselling-and-development/career-or-study-guidance-and-counselling) 🤖
 
-## South Korea · 1 school
+## South Korea · 2 schools
 
 - **CHA University**: [Jobplanet content (잡플래닛)](https://career.cha.ac.kr/) 🤖
+- **Sungwoon University**: [Career counselling](http://sw.ac.kr/sw/service/center.do) 🤖
 
 ## Spain · 3 schools
 

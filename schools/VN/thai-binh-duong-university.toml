@@ -1,0 +1,12 @@
+name = "Thai Binh Duong University"
+country = "VN"
+website = "https://tbd.edu.vn"
+
+[[offers]]
+name = "Second foreign language courses (Học ngoại ngữ 2)"
+category = "learning"
+summary = "Free courses in a second foreign language (Japanese, Korean, or Chinese) for Software Engineering students."
+who = "Software Engineering students at Thai Binh Duong University"
+source = "https://tbd.edu.vn/nganh-hoc/ky-thuat-phan-mem/"
+checked = 2026-12-31
+found_by = "script"

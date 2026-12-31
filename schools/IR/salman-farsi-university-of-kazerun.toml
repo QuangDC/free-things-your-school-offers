@@ -1,0 +1,13 @@
+name = "Salman Farsi University of Kazerun"
+country = "IR"
+website = "https://kazerunsfu.ac.ir/fa/page/83"
+
+[[offers]]
+name = "Health and medical services (خدمات بهداشتی و درمانی)"
+category = "health"
+summary = "Free health and medical care services at the university health centre."
+who = "Students of Salman Farsi University of Kazerun"
+how = "Visit the university Health and Treatment Centre."
+source = "https://kazerunsfu.ac.ir/fa/page/17/%D9%85%D8%B1%DA%A9%D8%B2-%D9%85%D8%B4%D8%A7%D9%88%D8%B1%D9%87-%D8%B3%D9%84%D8%A7%D9%85%D8%AA-%D9%88-%D8%B3%D8%A8%DA%A9-%D8%B2%D9%86%D8%AF%DA%AF%DB%8C"
+checked = 2026-12-31
+found_by = "script"

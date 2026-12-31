@@ -1,0 +1,14 @@
+name = "University of Fukui"
+country = "JP"
+website = "http://www.u-fukui.ac.jp/"
+
+[[offers]]
+name = "Interlibrary loans from Fukui libraries"
+category = "library"
+summary = "Borrow books for free from participating public and university libraries in Fukui Prefecture through LiBox."
+who = "Undergraduate and graduate students at University of Fukui"
+how = "Request the book in My Library and specify a Fukui Prefecture library in the notes. Pick up and return the book at the university library counter."
+limits = "Typically a two-week loan. Some materials are excluded, including journals, recent books, reference works and audiovisual items."
+source = "https://www.flib.u-fukui.ac.jp/sogou/use_library/"
+checked = 2026-12-31
+found_by = "script"

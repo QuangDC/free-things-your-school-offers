@@ -1,0 +1,12 @@
+name = "Centro Universitário Católica de Quixadá"
+country = "BR"
+website = "http://www.unicatolicaquixada.edu.br/"
+
+[[offers]]
+name = "Academic & psychopedagogical support (NAP)"
+category = "learning"
+summary = "Free individual or group academic, personal, interpersonal, and psychopedagogical support for students."
+who = "All UniCatólica Quixadá students"
+source = "https://unicatolicaquixada.edu.br/nap/"
+checked = 2026-12-31
+found_by = "script"

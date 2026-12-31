@@ -1,0 +1,14 @@
+name = "University of Niigata Prefecture"
+country = "JP"
+website = "http://www.unii.ac.jp/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free desktop Microsoft Office apps (Word, Excel, PowerPoint) under the university's Office 365 A3 license, available on Windows and Mac."
+who = "University of Niigata Prefecture students (and faculty/staff)"
+how = "Follow the setup manual available on manaba."
+limits = "Available during your period of enrollment."
+source = "https://www.unii.ac.jp/overview/facilities/base-center/"
+checked = 2026-12-31
+found_by = "script"

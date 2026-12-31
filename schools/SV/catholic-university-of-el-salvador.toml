@@ -1,0 +1,13 @@
+name = "Catholic University of El Salvador"
+country = "SV"
+website = "https://www.catolica.edu.sv"
+
+[[offers]]
+name = "Counselling and advising (Asesoría psicopedagógica)"
+category = "health"
+summary = "Free student assistance, professional advising, and psychopedagogical counselling."
+who = "UNICAES student community"
+how = "Contact the Dirección de Servicios Estudiantiles e Internacionalización."
+source = "https://catolica.edu.sv/direccion-de-servicios-estudiantiles-e-internacionalizacion-unicaes/"
+checked = 2026-12-31
+found_by = "script"

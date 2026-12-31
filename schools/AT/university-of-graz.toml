@@ -1,0 +1,68 @@
+name = "University of Graz"
+country = "AT"
+website = "https://www.uni-graz.at/de/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Microsoft 365 Office apps in the browser and downloadable on personal Windows or Apple devices."
+who = "Active University of Graz students (and staff)"
+how = "Sign in with your uniACCOUNT at portal.office.com or myapps.microsoft.com."
+limits = "Up to 5 personal devices. Private use. Limited licences. Sign in every 30 days. Access ends after graduation or lapsed enrolment."
+source = "https://it.uni-graz.at/de/it-services/arbeiten/software-fuer-studierende/microsoft-365/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "OneDrive"
+category = "storage"
+summary = "Free Microsoft cloud storage provided alongside Microsoft 365."
+who = "Active University of Graz students (and staff)"
+how = "Sign in with your university email and uniACCOUNT via Microsoft 365."
+limits = "Storage amount depends on Microsoft and may be reduced at any time; ends when uniACCOUNT expires."
+source = "https://it.uni-graz.at/de/it-services/arbeiten/software-fuer-studierende/microsoft-365/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "IBM SPSS Statistics"
+category = "software"
+summary = "Free virtual access to IBM SPSS Statistics 28 via the university RDS application server, including off campus."
+who = "Enrolled University of Graz students"
+how = "Launch virtual software via the uniIT RDS application server."
+limits = "Limited concurrent licences used for courses and exercises; teaching and research only (no commercial use)."
+source = "https://it.uni-graz.at/en/it-services/working/software-for-students/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "IBM SPSS Amos Graphics"
+category = "software"
+summary = "Free virtual access to IBM SPSS Amos Graphics via the university RDS application server, including off campus."
+who = "Enrolled University of Graz students"
+how = "Launch virtual software via the uniIT RDS application server."
+limits = "Limited concurrent licences used for courses and exercises; teaching and research only (no commercial use)."
+source = "https://it.uni-graz.at/en/it-services/working/software-for-students/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "MultiTermDesktop"
+category = "software"
+summary = "Free virtual access to MultiTermDesktop 2021 via the university RDS application server, including off campus."
+who = "Enrolled University of Graz students"
+how = "Launch virtual software via the uniIT RDS application server."
+limits = "Limited concurrent licences used for courses and exercises; teaching and research only (no commercial use)."
+source = "https://it.uni-graz.at/en/it-services/working/software-for-students/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "StudiGPT"
+category = "ai"
+summary = "Free, privacy-friendly AI chatbot hosted in the EU; prompts are not used to train external AI models."
+who = "University of Graz students"
+how = "Log in with your University of Graz student account."
+source = "https://www.uni-graz.at/de/studium/rund-ums-studium/it-services/"
+checked = 2026-12-31
+found_by = "script"

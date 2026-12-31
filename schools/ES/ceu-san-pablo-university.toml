@@ -1,0 +1,12 @@
+name = "CEU San Pablo University"
+country = "ES"
+website = "https://www.uspceu.com"
+
+[[offers]]
+name = "Counselling (Gabinete Psicológico)"
+category = "health"
+summary = "Free guidance and psychological support service for personal, relationship, academic, and career-related issues."
+who = "CEU San Pablo University students"
+source = "https://www.uspceu.com/conocenos/campus-e-instalaciones"
+checked = 2026-12-31
+found_by = "script"

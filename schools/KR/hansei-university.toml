@@ -1,0 +1,14 @@
+name = "Hansei University"
+country = "KR"
+website = "http://www.hansei.ac.kr/"
+
+[[offers]]
+name = "Counselling (상담센터)"
+category = "health"
+summary = "Free, confidential individual and group counselling plus psychological testing (MBTI, MMPI, aptitude, intelligence) with 1-on-1 interpretation."
+who = "Hansei University current students and graduates"
+how = "Apply in person, by phone, or online; group counselling is advertised 1–2 weeks ahead on campus boards and website."
+limits = "Individual sessions last about 60 minutes. Short-term counselling is about 1–10 sessions, long-term up to 1 year. Groups run in term, first come first served."
+source = "https://hansei.ac.kr/view.do?no=11803"
+checked = 2026-12-31
+found_by = "script"

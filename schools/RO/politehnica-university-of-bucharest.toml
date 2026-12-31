@@ -1,0 +1,44 @@
+name = "Politehnica University of Bucharest"
+country = "RO"
+website = "http://www.upb.ro/"
+
+[[offers]]
+name = "Microsoft Office"
+category = "software"
+summary = "Free download of the Microsoft Office suite for UPB students."
+who = "Politehnica University of Bucharest students"
+how = "Follow the download guide on the UPB student guides page."
+source = "https://upb.ro/ghiduri-studenti/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "VMware"
+category = "software"
+summary = "Free download of VMware virtualization software for UPB students."
+who = "Politehnica University of Bucharest students"
+how = "Follow the download guide on the UPB student guides page."
+source = "https://upb.ro/ghiduri-studenti/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Student medical and dental clinic"
+category = "health"
+summary = "Free student medical consultations, specialist referrals and preventive and curative dental care."
+who = "Politehnica University of Bucharest students"
+how = "Visit the general clinic in Regie Building H. For dental treatment in Regie, call +40 753 175 701 and go to the ground floor of Dorm P7."
+source = "https://upb.ro/asistenta-medicala/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Career services (PoliJOBS)"
+category = "career"
+summary = "Free university job-placement agency connecting students and graduates with employers via polijobs.upb.ro."
+who = "UPB students and graduates exclusively"
+how = "Use polijobs.upb.ro or email polijobs@upb.ro."
+limits = "Exclusively for UPB students and graduates."
+source = "https://upb.ro/oferte-joburi-polijobs/"
+checked = 2026-12-31
+found_by = "script"

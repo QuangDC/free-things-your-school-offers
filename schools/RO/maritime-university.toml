@@ -1,0 +1,14 @@
+name = "Maritime University"
+country = "RO"
+website = "https://cmu-edu.eu/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "MS Office suite including Outlook, Teams, OneDrive, Word, Excel, and PowerPoint."
+who = "Enrolled Constanța Maritime University students"
+how = "Activate at office.com using the university email instructions, then set up Microsoft Authenticator. Support: suportoffice365@cmu-edu.eu."
+limits = "First-year activation Nov 10–30. External apps restricted. Graduates entering another programme have 30 days to request continued access."
+source = "https://cmu-edu.eu/en/microsoft-365-for-students/"
+checked = 2026-12-31
+found_by = "script"

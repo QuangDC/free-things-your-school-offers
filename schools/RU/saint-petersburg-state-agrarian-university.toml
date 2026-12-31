@@ -1,0 +1,13 @@
+name = "Saint Petersburg State Agrarian University"
+country = "RU"
+website = "http://spbgau.ru/"
+
+[[offers]]
+name = "Counselling (Психологическая поддержка)"
+category = "health"
+summary = "Free appointments with university psychologists to discuss personal or study-related problems."
+who = "Saint Petersburg State Agrarian University students"
+how = "Submit a request online or message by phone/MAX to schedule an appointment."
+source = "https://spbgau.ru/studencheskaya-zhizn/studencheskiy-gorodok/psikhologicheskaya-podderzhka/"
+checked = 2026-12-31
+found_by = "script"

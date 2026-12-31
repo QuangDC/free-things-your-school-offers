@@ -1,0 +1,14 @@
+name = "Osaka Ohtani University"
+country = "JP"
+website = "https://www.osaka-ohtani.ac.jp/"
+
+[[offers]]
+name = "Tea Hour & Lunch Hour (ティーアワー・ランチアワー)"
+category = "health"
+summary = "Free relaxation/craft sessions (Tea Hour, twice/year) and Friday lunch chats with a counsellor (Lunch Hour)."
+who = "All Osaka Ohtani University students"
+how = "Watch campus posters or the university website for dates and times (about 1 month ahead)."
+limits = "Tea Hour held twice/year; Lunch Hour Fridays during class periods as scheduled."
+source = "https://www.osaka-ohtani.ac.jp/campuslife/student/"
+checked = 2026-12-31
+found_by = "script"

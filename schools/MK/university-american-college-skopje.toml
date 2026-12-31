@@ -1,0 +1,14 @@
+name = "University American College Skopje"
+country = "MK"
+website = "http://www.uacs.edu.mk/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free, confidential online psychological counselling sessions."
+who = "All University American College Skopje students"
+how = "Book an online session using your student ID."
+limits = "Up to three free confidential online sessions per student."
+source = "https://uacs.edu.mk/life-at-uacs"
+checked = 2026-12-31
+found_by = "script"

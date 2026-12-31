@@ -1,0 +1,13 @@
+name = "Kyiv National University of Culture and Arts"
+country = "UA"
+website = "http://www.knukim.edu.ua"
+
+[[offers]]
+name = "Sports clubs (Спортивні гуртки)"
+category = "other"
+summary = "Free university sports clubs including Tae-Bo, martial arts, and athletic gymnastics."
+who = "KNUKiM students"
+how = "Check schedules on campus notice boards or the Student Parliament Sports Committee Instagram."
+source = "https://knukim.edu.ua/sport/"
+checked = 2026-12-31
+found_by = "script"

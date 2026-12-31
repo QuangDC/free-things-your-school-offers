@@ -1,0 +1,25 @@
+name = "Universidad Nacional Guillermo Brown"
+country = "AR"
+website = "https://unab.edu.ar/"
+
+[[offers]]
+name = "Sports training (Área de Deportes)"
+category = "other"
+summary = "Free mixed recreational sports training sessions and inter-university team participation."
+who = "All UNAB students"
+how = "Email deportes@unab.edu.ar for inquiries."
+limits = "No prior experience required."
+source = "https://www.unab.edu.ar/deportes/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Rights and psychological advice (Asesoramiento gratuito)"
+category = "health"
+summary = "Free, confidential legal-rights advice and psychological support for people affected by gender-based violence or harassment."
+who = "Affected members of the UNAB community"
+how = "Contact the Gender and Human Rights area under Student Welfare."
+limits = "Confidential and voluntary."
+source = "https://www.unab.edu.ar/genero/"
+checked = 2026-12-31
+found_by = "script"

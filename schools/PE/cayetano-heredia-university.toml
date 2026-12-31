@@ -1,0 +1,14 @@
+name = "Cayetano Heredia University"
+country = "PE"
+website = "http://www.cayetano.edu.pe/"
+
+[[offers]]
+name = "University ombuds service"
+category = "other"
+summary = "Free consultations and intervention on complaints about individual rights within the university community."
+who = "Members of the university community who request its involvement."
+how = "Contact the Defensoría Universitaria."
+limits = "The ombuds office does not act as a lawyer for either a person or the university."
+source = "https://defensoria.cayetano.edu.pe/"
+checked = 2026-12-31
+found_by = "script"

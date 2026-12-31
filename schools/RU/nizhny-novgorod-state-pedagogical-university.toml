@@ -1,0 +1,13 @@
+name = "Nizhny Novgorod State Pedagogical University"
+country = "RU"
+website = "http://www.mininuniver.ru"
+
+[[offers]]
+name = "Counselling (Служба психологического сопровождения)"
+category = "health"
+summary = "Free psychological consultations and pedagogical support in person, remotely (Zoom/WhatsApp), or in writing (Viber/WhatsApp/Telegram)."
+who = "Minin University students and teachers"
+how = "Book in advance by phone or through the registration form in the student portal or university website."
+source = "https://mininuniver.ru/sluzhba-psikhologicheskogo-soprovozhdeniya-mininskogo-universiteta"
+checked = 2026-12-31
+found_by = "script"

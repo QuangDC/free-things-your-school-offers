@@ -1,0 +1,12 @@
+name = "National University Corporation Tsukuba University of Technology"
+country = "JP"
+website = "https://www.tsukuba-tech.ac.jp/index.html"
+
+[[offers]]
+name = "Tutoring (チューター)"
+category = "learning"
+summary = "Free one-on-one tutoring after classes for students who need extra help keeping up with coursework."
+who = "Tsukuba University of Technology Faculty of Industrial Technology students who need coursework help."
+source = "https://www.tsukuba-tech.ac.jp/department/it/amakubo_environment/15280.html"
+checked = 2026-12-31
+found_by = "script"

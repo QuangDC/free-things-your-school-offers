@@ -1,0 +1,13 @@
+name = "Tama University"
+country = "JP"
+website = "https://www.tama.ac.jp/"
+
+[[offers]]
+name = "Printing"
+category = "printing"
+summary = "Students in the Global Studies Faculty can print at no cost through the student printing service."
+who = "Tama University Global Studies Faculty students."
+how = "Follow the student printing instructions on the SGS Media Service site."
+source = "https://mss-sgs.tama.ac.jp/"
+checked = 2026-12-31
+found_by = "script"

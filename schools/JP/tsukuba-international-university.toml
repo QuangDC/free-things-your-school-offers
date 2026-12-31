@@ -1,0 +1,13 @@
+name = "Tsukuba International University"
+country = "JP"
+website = "https://www.tius.ac.jp/"
+
+[[offers]]
+name = "Counselling (カウンセリングルーム)"
+category = "health"
+summary = "Free, private counselling with mental health professionals for emotional or everyday concerns."
+who = "Tsukuba International University students"
+how = "Check details and book through the internal student portal."
+source = "https://tius.ac.jp/students/students.html"
+checked = 2026-12-31
+found_by = "script"

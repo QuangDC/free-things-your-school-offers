@@ -1,0 +1,14 @@
+name = "Lamongan Islamic University"
+country = "ID"
+website = "https://unisla.ac.id/"
+
+[[offers]]
+name = "Campus health clinic"
+category = "health"
+summary = "Free general outpatient care, clinic-prescribed medicines, check-ups and a patient card."
+who = "UNISLA students"
+how = "Bring the free clinic patient card (kartu berobat) on each visit."
+limits = "8 free visits per semester, then Rp 10,000 per visit for medicines. General outpatient care 08:00–14:00 WIB. Outside care and pharmacy purchases are excluded."
+source = "https://kemahasiswaan.unisla.ac.id/kesehatan"
+checked = 2026-12-31
+found_by = "script"

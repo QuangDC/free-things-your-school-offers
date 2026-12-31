@@ -1,0 +1,13 @@
+name = "Voronezh State Medical Academy"
+country = "RU"
+website = "http://www.vrngmu.ru/"
+
+[[offers]]
+name = "Counselling (Психологическая служба)"
+category = "health"
+summary = "Free psychological consultations from the university's psychological service."
+who = "Students and staff of Voronezh State Medical University"
+how = "Book at sok.vrngmu.ru/services/psychological-service/psychologist/, email Psy.vsmu@mail.ru, or call +7 (473) 252-47-38."
+source = "https://moodle.vrngmu.ru/"
+checked = 2026-12-31
+found_by = "script"

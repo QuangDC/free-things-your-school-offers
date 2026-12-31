@@ -1,0 +1,36 @@
+name = "Fuji University"
+country = "JP"
+website = "http://www.fuji-u.ac.jp/"
+
+[[offers]]
+name = "Hanamaki cultural facilities pass (花巻フリーパス)"
+category = "culture"
+summary = "Free entry to 12 cultural sites and the Hanamaki Citizen and Wada pools, plus the first hour at Towa B&G Marine Center."
+who = "Fuji University students"
+how = "Show your student ID at participating Hanamaki facilities."
+limits = "Generally weekends, holidays and long university breaks. At Towa B&G Marine Center only the first hour is free."
+source = "http://www.fuji-u.ac.jp/life/support.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Printing (A4)"
+category = "printing"
+summary = "Free A4 printing in the library PC workroom (39 computers)."
+who = "Fuji University students / library users"
+how = "Use the A4 printer in the library PC workroom during opening hours."
+limits = "A4 size only."
+source = "http://www.fuji-u.ac.jp/about-ifu/campus-guide.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Shuttle bus (無料スクールバス)"
+category = "transport"
+summary = "Free shuttle bus between JR Hanamaki Station, JR Kitakami Station, and Fuji University."
+who = "Fuji University students"
+how = "Board at the designated stops on the Hanamaki or Kitakami routes according to class timetables."
+limits = "Class and exam periods only (no re-exams, weekends, holidays, or breaks)."
+source = "http://www.fuji-u.ac.jp/about-ifu/access.html"
+checked = 2026-12-31
+found_by = "script"

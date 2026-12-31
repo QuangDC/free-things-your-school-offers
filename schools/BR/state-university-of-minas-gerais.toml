@@ -1,0 +1,14 @@
+name = "State University of Minas Gerais"
+country = "BR"
+website = "http://www.uemg.br"
+
+[[offers]]
+name = "Counselling (CENPA)"
+category = "health"
+summary = "Free individual psychological care using brief psychotherapy, with referrals if needed."
+who = "UEMG academic community in Belo Horizonte and metropolitan region"
+how = "Book an appointment regularly with CENPA."
+limits = "Available to Belo Horizonte and metropolitan region units only."
+source = "https://estudante.uemg.br/"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,14 @@
+name = "University of O'Higgins"
+country = "CL"
+website = "http://uoh.cl/"
+
+[[offers]]
+name = "Counselling (Atención en Salud Mental)"
+category = "health"
+summary = "Free psychological counselling provided by a team of 7 professionals."
+who = "University of O'Higgins students"
+how = "Request counselling through the Psychological Support Unit (Unidad de Apoyo Psicológico)."
+limits = "Maximum of 16 consultations per year."
+source = "https://www.uoh.cl/universidad/vicerrectoria-academica/servicios-estudiantiles/"
+checked = 2026-12-31
+found_by = "script"

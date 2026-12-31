@@ -1,0 +1,12 @@
+name = "Karl Landsteiner University"
+country = "AT"
+website = "http://www.kl.ac.at/"
+
+[[offers]]
+name = "Counselling (Psychologische Beratung)"
+category = "health"
+summary = "Free psychological counselling offered to KL students in cooperation with Hilfswerk."
+who = "Karl Landsteiner University (KL) students"
+source = "https://www.kl.ac.at/de/universitaet/organisation-und-struktur/serviceeinrichtungen"
+checked = 2026-12-31
+found_by = "script"

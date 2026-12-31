@@ -1,0 +1,25 @@
+name = "Škoda Auto University"
+country = "CZ"
+website = "http://www.savs.cz/"
+
+[[offers]]
+name = "Special-needs support advising"
+category = "other"
+summary = "Free advising during the academic year, with study or assessment adjustments based on individual needs."
+who = "Škoda Auto University students with disabilities or specific needs"
+how = "Contact the Support Centre by email, phone or in person. Students studying in a non-Czech programme may contact the International Office."
+limits = "Study adjustments are based on supporting documents and an individual assessment."
+source = "https://www.savs.cz/student/podpora/studenti-se-specifickymi-potrebami"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling (Psychologická poradna)"
+category = "health"
+summary = "Free, voluntary, and confidential individual psychosocial counselling, crisis intervention, and referrals."
+who = "Škoda Auto University students"
+how = "Book by email, phone or in person."
+limits = "1–3 sessions, about 50 minutes each. Confidential except in serious situations such as a threat to life."
+source = "https://www.savs.cz/student/podpora/psychologicka-poradna"
+checked = 2026-12-31
+found_by = "script"

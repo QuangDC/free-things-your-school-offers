@@ -3,7 +3,7 @@
 
 **Good for:** Statistics, modelling, maps, chemistry drawings, thesis data.
 
-392 offers · 193 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+408 offers · 201 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -159,6 +159,10 @@
 - **University of Sussex**: [SPSS statistics software](https://www.sussex.ac.uk/study/student-life/studying/academic-facilities) 🤖, [MATLAB](http://www.sussex.ac.uk/its/services/software/owncomputer/matlab) 🤖
 - **University of the Highlands and Islands**: [MATLAB](https://www.uhi.ac.uk/en/lis/software-downloads/) 🤖, [NVivo](https://www.uhi.ac.uk/en/lis/software-downloads/) 🤖, [SPSS](https://www.uhi.ac.uk/en/lis/software-downloads/) 🤖
 
+## Austria · 1 school
+
+- **University of Graz**: [IBM SPSS Statistics](https://it.uni-graz.at/en/it-services/working/software-for-students/) 🤖, [IBM SPSS Amos Graphics](https://it.uni-graz.at/en/it-services/working/software-for-students/) 🤖
+
 ## Canada · 7 schools
 
 - **Cape Breton University**: [Qualtrics](https://www.cbu.ca/it-services/qualtrics/) 🤖
@@ -179,9 +183,22 @@
 - **Huazhong University of Science and Technology**: [SAS](http://ncc.hust.edu.cn/sjyyyfw/fwlb/rjzbh.htm) 🤖, [MATLAB](http://ncc.hust.edu.cn/sjyyyfw/fwlb/rjzbh.htm) 🤖
 - **Xi'an Jiaotong University**: [MATLAB](https://nic.xjtu.edu.cn/xxhjs/jcyyfw/xyzbhfwpt.htm) 🤖
 
-## Finland · 1 school
+## Colombia · 1 school
+
+- **Universidad de San Buenaventura**: [MATLAB training](https://www.usbbog.edu.co/matlab/) 🤖
+
+## Czechia · 1 school
+
+- **Technical University of Liberec**: [MATLAB](https://www.tul.cz/studenti/sluzby-studentum/) 🤖
+
+## Egypt · 1 school
+
+- **Alamein International University**: [MATLAB](https://aiu.edu.eg/matlab/) 🤖
+
+## Finland · 2 schools
 
 - **Aalto University**: [MATLAB](https://www.aalto.fi/en/services/free-software-for-home-computers) 🤖
+- **South Eastern Finland University of Applied Sciences**: [IBM SPSS](https://www.xamk.fi/koulutus/opiskelijalle/uusi-opiskelija/oman-tietokoneen-laitesuositus/) 🤖
 
 ## Germany · 20 schools
 
@@ -249,12 +266,14 @@
 
 - **University of Nigeria**: [MATLAB](https://www.unn.edu.ng/libraries/online-resources-2/) 🤖
 
-## Norway · 1 school
+## Norway · 2 schools
 
 - **NLA University College**: [SPSS Statistics](https://www.nla.no/en/for-students/it-services-and-tools/networking-and-software) 🤖
+- **Oslo Metropolitan University**: [SPSS](https://student.oslomet.no/programvare) 🤖, [MATLAB](https://student.oslomet.no/programvare) 🤖, [NVivo](https://student.oslomet.no/programvare) 🤖, [Stata](https://student.oslomet.no/programvare) 🤖
 
-## Poland · 1 school
+## Poland · 2 schools
 
+- **Agricultural University of Kraków**: [MATLAB](https://urk.edu.pl/student/systemy-informatyczne-dla-studentow) 🤖
 - **Physical Education Academy in Katowice**: [Statistica](https://awf.katowice.pl/uczelnia/wsparcie-it) 🤖
 
 ## Portugal · 2 schools
@@ -267,9 +286,10 @@
 - **Technical University of Iasi**: [MATLAB](https://dicd.tuiasi.ro/ro/) 🤖
 - **Transilvania University of Brasov**: [MATLAB](https://unitbv.ro/servicii-it.html) 🤖
 
-## South Korea · 1 school
+## South Korea · 2 schools
 
 - **Dankook University**: [MATLAB & Simulink](https://dankook.ac.kr/web/it4u/-20) 🤖
+- **Seoul National University**: [SPSS](https://www.snu.ac.kr/campuslife/aid/it) 🤖, [SAS](https://www.snu.ac.kr/campuslife/aid/it) 🤖, [Stata](https://www.snu.ac.kr/campuslife/aid/it) 🤖, [MATLAB](https://www.snu.ac.kr/campuslife/aid/it) 🤖, [ChemDraw](https://www.snu.ac.kr/campuslife/aid/it) 🤖
 
 ## Spain · 1 school
 

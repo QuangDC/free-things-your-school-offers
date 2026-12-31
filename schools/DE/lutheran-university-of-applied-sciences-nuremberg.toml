@@ -1,0 +1,25 @@
+name = "Lutheran University of Applied Sciences Nuremberg"
+country = "DE"
+website = "https://www.evhn.de/"
+
+[[offers]]
+name = "Document delivery (Kopienbestellung)"
+category = "library"
+summary = "Digital copies of individual journal articles and up to 15% of printed library books not currently on loan, delivered by email."
+who = "EVHN students and staff"
+how = "Click \"Kopienbestellung\" in OPACplus for printed library items and submit the order form."
+limits = "Non-commercial scholarly use under copyright law; max 15% of a book."
+source = "https://www.evhn.de/de/bibliothek/service-und-info"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Citavi"
+category = "software"
+summary = "Reference management software (Citavi 7 for Windows and Citavi Web) under a campus license."
+who = "All EVHN students, faculty, and staff"
+how = "Download Citavi 7 or open Citavi Web. Register with your EVHN email address."
+limits = "Citavi Web has fewer features and may be slower; Citavi 7 is Windows only."
+source = "https://www.evhn.de/de/bibliothek/citavi"
+checked = 2026-12-31
+found_by = "script"

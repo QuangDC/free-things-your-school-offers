@@ -1,0 +1,35 @@
+name = "CY Cergy Paris University"
+country = "FR"
+website = "https://www.cyu.fr"
+
+[[offers]]
+name = "Food pantry (Distributions alimentaires)"
+category = "food"
+summary = "Free food distributions at three campus sites run with partner associations Linkee, COP1, and Secours populaire."
+who = "Students in financial difficulty or precarious situations"
+how = "Register using the link sent to students for Les Chênes, Saint-Martin or Neuville. Neuville distributes weekly by appointment."
+limits = "Neuville site operates weekly by appointment."
+source = "https://www.cyu.fr/en/campus-life/accommodation"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Health care (Service de santé étudiante)"
+category = "health"
+summary = "Free, confidential appointments with doctors, nurses, psychologists, addiction specialists, dietitians, gynecologists, osteopaths, and sophrologists."
+who = "CY Cergy Paris University students"
+how = "Book an individual appointment via the student health service link."
+source = "https://www.cyu.fr/en/campus-life/healthcare"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Campus sport (SUAPS)"
+category = "other"
+summary = "Free registration for over 40 supervised sports and artistic activities, with equipment loans."
+who = "CY Cergy Paris University students"
+how = "Register through SUAPS (funded by the CVEC fee)."
+limits = "September–May at Les Chênes, Saint-Martin, Neuville, Saint-Germain-en-Laye, Antony and Sarcelles."
+source = "https://www.cyu.fr/en/campus-life/sport"
+checked = 2026-12-31
+found_by = "script"

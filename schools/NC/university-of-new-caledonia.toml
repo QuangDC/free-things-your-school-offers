@@ -1,0 +1,24 @@
+name = "University of New Caledonia"
+country = "NC"
+website = "https://unc.nc/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free online Office 365 account with Microsoft Teams."
+who = "All students and staff of the University of New Caledonia"
+how = "Sign in at office.com with your university email address and password."
+source = "https://www.unc.nc/faq-informatique/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "ISTEX national archives (Licences nationales)"
+category = "library"
+summary = "Free online access to scientific journal archives, ebook collections, and digitized corpora acquired under French national licenses."
+who = "Members of the university community"
+how = "Search via the library documentary portal or browse licencesnationales.fr."
+limits = "Covers archived collections. Current subscriptions are outside the national licence programme."
+source = "https://bu.unc.nc/licences-nationales"
+checked = 2026-12-31
+found_by = "script"

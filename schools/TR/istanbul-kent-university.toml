@@ -1,0 +1,14 @@
+name = "Istanbul Kent University"
+country = "TR"
+website = "https://www.kent.edu.tr/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free, confidential psychological counselling sessions with a psychologist."
+who = "Istanbul Kent University students"
+how = "Book an appointment with the psychological counselling and guidance unit."
+limits = "Cancel at least 24 hours in advance by emailing the specialist or calling the unit."
+source = "https://www.kent.edu.tr/psychological-counseling-and-guidance-101796"
+checked = 2026-12-31
+found_by = "script"

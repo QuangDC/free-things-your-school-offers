@@ -1,0 +1,13 @@
+name = "University of Priština"
+country = "RS"
+website = "http://www.pr.ac.rs/"
+
+[[offers]]
+name = "Career services (Центар за развој каријере)"
+category = "career"
+summary = "Free career courses, lectures, workshops, and help with CVs, motivation letters, and job interviews."
+who = "University of Priština students"
+how = "Visit razvojkarijere.pr.ac.rs for current events and services."
+source = "https://pr.ac.rs/univerzitet/organizacione-jedinice/centar-za-razvoj-karijere/"
+checked = 2026-12-31
+found_by = "script"

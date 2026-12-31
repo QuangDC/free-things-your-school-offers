@@ -1,0 +1,14 @@
+name = "Okinawa Christian University"
+country = "JP"
+website = "http://www.ocjc.ac.jp/"
+
+[[offers]]
+name = "Counselling (学生相談室)"
+category = "health"
+summary = "Free, confidential counselling in person at the Admin Building 1F or via Microsoft Teams audio/video call."
+who = "Okinawa Christian University students"
+how = "Contact the health room (保健室) to request an appointment."
+limits = "Appointments during published part-day hours on Mon, Tue, Thu and Fri. Check the current term's schedule."
+source = "https://www.ocjc.ac.jp/campuslife/soudan/"
+checked = 2026-12-31
+found_by = "script"

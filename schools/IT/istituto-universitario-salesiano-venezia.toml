@@ -1,0 +1,24 @@
+name = "Istituto Universitario Salesiano Venezia"
+country = "IT"
+website = "http://iusve.it/"
+
+[[offers]]
+name = "EBSCOhost"
+category = "library"
+summary = "Access to Communication & Mass Media Complete, Education Source, Psychology & Behavioral Sciences Collection, and SocINDEX with Full Text."
+who = "IUSVE students"
+how = "Access at search.ebscohost.com on Mestre/Verona campuses; email biblioteca@iusve.it for remote access credentials."
+source = "https://www.iusve.it/servizi/biblioteca/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling (Punto di Ascolto)"
+category = "health"
+summary = "Free psychological counselling and academic/career orientation desk."
+who = "IUSVE students"
+how = "Submit a request by email to puntoascolto@iusve.it."
+limits = "October–June. Up to 3 orientation meetings, plus up to 5 individual psychological sessions or monthly group sessions. Choose one psychological format."
+source = "https://www.iusve.it/servizi/servizi-alla-persona/"
+checked = 2026-12-31
+found_by = "script"

@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Vietnam
 
-**41 offers · 23 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**42 offers · 24 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
@@ -21,6 +21,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[Phenikaa University](VN/phenikaa-university.md)** (Đại học Phenikaa) · 1 offer, 1 software and subscriptions
 - **[Posts and Telecommunications Institute of Technology](VN/posts-and-telecommunications-institute-of-technology.md)** (Học viện Công nghệ Bưu chính Viễn thông) · 2 offers, 1 software and subscriptions
 - **[RMIT University Vietnam](VN/rmit-university-vietnam.md)** (Đại học RMIT Việt Nam) · 7 offers, 3 software and subscriptions
+- **[Thai Binh Duong University](VN/thai-binh-duong-university.md)** · 1 offer
 - **[University of Economics Ho Chi Minh City](VN/university-of-economics-ho-chi-minh-city.md)** (Đại học Kinh tế TP. Hồ Chí Minh) · 4 offers
 - **[University of Information Technology, VNU-HCM](VN/university-of-information-technology-vnu-hcm.md)** (Trường Đại học Công nghệ Thông tin, ĐHQG-HCM) · 1 offer
 - **[University of Science and Technology - The University of Danang](VN/university-of-science-and-technology-the-university-of-danang.md)** (Trường Đại học Bách khoa - Đại học Đà Nẵng) · 1 offer, 1 software and subscriptions

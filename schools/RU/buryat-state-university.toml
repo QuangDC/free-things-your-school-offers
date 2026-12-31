@@ -1,0 +1,12 @@
+name = "Buryat State University"
+country = "RU"
+website = "http://www.bsu.ru/"
+
+[[offers]]
+name = "Legal help (Клиника бесплатной юридической помощи)"
+category = "other"
+summary = "Free legal aid clinic listed as a support measure for young student families."
+who = "Young student families at Buryat State University"
+source = "https://www.bsu.ru/university/social/mery-podderzhki-dlya-molodyh-semej/"
+checked = 2026-12-31
+found_by = "script"

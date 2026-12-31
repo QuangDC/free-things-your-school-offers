@@ -1,0 +1,14 @@
+name = "Tibiscus University of Timișoara"
+country = "RO"
+website = "https://tibiscus.ro/"
+
+[[offers]]
+name = "Medical care (Servicii Medicale)"
+category = "health"
+summary = "Medical consultations at partner clinic Policlinica Sănătatea in Timișoara."
+who = "Tibiscus University students with ID card and up-to-date student card"
+how = "Book online or call 0256.219.9324 / 0728.159.470 and bring ID and student card."
+limits = "Free only with a referral from a family doctor; paid without a referral."
+source = "https://tibiscus.ro/servicii-medicale/"
+checked = 2026-12-31
+found_by = "script"

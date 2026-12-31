@@ -1,0 +1,14 @@
+name = "Nevsehir Haci Bektas Veli University"
+country = "TR"
+website = "https://www.nevsehir.edu.tr/"
+
+[[offers]]
+name = "Exam-period soup"
+category = "food"
+summary = "Free hot soup, tea, and coffee served to students studying late in the Central Library during exam periods."
+who = "Nevşehir Hacı Bektaş Veli University students"
+how = "Visit the Central Library during examination periods."
+limits = "During exam periods only, between 12:00 and 01:00."
+source = "https://international.nevsehir.edu.tr/en/library"
+checked = 2026-12-31
+found_by = "script"

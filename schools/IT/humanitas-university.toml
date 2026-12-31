@@ -1,0 +1,25 @@
+name = "Humanitas University"
+country = "IT"
+website = "https://www.hunimed.eu"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Short course of psychological support with university psychologists for stress, study methods, or personal difficulties."
+who = "Humanitas University students"
+how = "Email counselingservice@hunimed.eu to book an on-campus or online appointment."
+limits = "Usually five 45-minute sessions, held every two weeks. Practitioners may extend the course if needed."
+source = "https://www.hunimed.eu/services/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "E-bike charging (Bike Station)"
+category = "transport"
+summary = "Covered, access-controlled bike station with 30 spots and free e-bike charging points."
+who = "Students and staff"
+how = "Book Bike Station in FarBooking using your Humanitas Microsoft credentials. Use the app to unlock the entrance via Bluetooth."
+limits = "30 spots in the Yellow open-air car park. Booking required and valid 08:00–22:00 on the selected day."
+source = "https://www.hunimed.eu/it/servizi/bike-station/"
+checked = 2026-12-31
+found_by = "script"

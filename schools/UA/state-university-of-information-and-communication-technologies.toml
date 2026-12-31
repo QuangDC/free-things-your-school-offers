@@ -1,0 +1,14 @@
+name = "State University of Information and Communication Technologies"
+country = "UA"
+website = "https://duikt.edu.ua/ua/"
+
+[[offers]]
+name = "Digital skills training (Креатор цифрового світу)"
+category = "learning"
+summary = "Free digital skills training including affiliate marketing, sales funnels, Telegram and social media."
+who = "DUIKT students and attendees"
+how = "Choose a course on the training page to register."
+limits = "The 2026–27 series runs from November 19, 2026 through May 6, 2027. Remaining marketing sessions are in February, March and April 2027."
+source = "https://duikt.edu.ua/ua/2932-cifrovi-treningi"
+checked = 2026-12-31
+found_by = "script"

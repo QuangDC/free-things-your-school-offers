@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # United Kingdom
 
-**514 offers · 166 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**515 offers · 167 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
@@ -112,6 +112,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[The Robert Gordon University](GB/the-robert-gordon-university.md)** · 2 offers
 - **[The Sixth Form College, Solihull](GB/the-sixth-form-college-solihull.md)** · 3 offers
 - **[The University of Sunderland](GB/the-university-of-sunderland.md)** · 3 offers
+- **[Trinity Laban Conservatoire of Music and Dance](GB/trinity-laban-conservatoire-of-music-and-dance.md)** · 1 offer
 - **[UK Management College](GB/uk-management-college.md)** · 1 offer, 1 software and subscriptions
 - **[Ulster University](GB/ulster-university.md)** · 2 offers
 - **[University for the Creative Arts](GB/university-for-the-creative-arts.md)** · 2 offers, 1 software and subscriptions

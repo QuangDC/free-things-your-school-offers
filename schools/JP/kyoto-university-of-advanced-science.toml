@@ -1,0 +1,24 @@
+name = "Kyoto University of Advanced Science"
+country = "JP"
+website = "https://www.kuas.ac.jp/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Word, Excel, PowerPoint, and Office apps for Windows, Mac, tablet, and smartphone on personal devices."
+who = "Students and staff with a @kuas.ac.jp email account"
+how = "Download and sign in via Office 365 for Education using your @kuas.ac.jp email and password."
+limits = "Up to 5 PCs, 5 tablets, and 5 smartphones (15 total). Valid while enrolled or employed."
+source = "https://www.kuas.ac.jp/student-support/mail-system/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Health and counselling (健康支援・相談課)"
+category = "health"
+summary = "Free campus health, mental health, and study consultations with doctors, nurses, psychiatric social workers, and psychologists."
+who = "KUAS students"
+how = "Visit the offices at Uzumasa or Kameoka Campus, or contact them by phone or email."
+source = "https://www.kuas.ac.jp/student-support/student-health-and-counseling-division/"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,14 @@
+name = "Universidad Nacional de San Luis"
+country = "AR"
+website = "http://www.unsl.edu.ar/"
+
+[[offers]]
+name = "Prescription medicines"
+category = "health"
+summary = "The university health program provides prescribed medicines at no cost."
+who = "UNSL students receiving care through the CeSEU program."
+how = "Ask about availability during the health service's opening hours."
+limits = "Subject to stock availability; available at both sites."
+source = "https://saebu.unsl.edu.ar/departamentos/dpto-trabajo-social/ceseu/"
+checked = 2026-12-31
+found_by = "script"

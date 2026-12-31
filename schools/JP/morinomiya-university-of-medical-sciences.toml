@@ -1,0 +1,14 @@
+name = "Morinomiya University of Medical Sciences"
+country = "JP"
+website = "https://www.morinomiya-u.ac.jp/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Students can install Microsoft 365, including Word, Excel, and PowerPoint, at no cost."
+who = "Morinomiya University of Medical Sciences students from enrollment through graduation."
+how = "Follow the installation instructions provided after enrollment."
+limits = "Access ends after graduation."
+source = "https://www.morinomiya-u.ac.jp/for_student/systemsupport.html"
+checked = 2026-12-31
+found_by = "script"

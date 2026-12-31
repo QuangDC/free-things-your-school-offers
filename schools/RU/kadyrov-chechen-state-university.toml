@@ -1,0 +1,12 @@
+name = "Kadyrov Chechen State University"
+country = "RU"
+website = "http://www.chesu.ru"
+
+[[offers]]
+name = "Pool and gym passes (Абонементы в бассейн и фитнес-зал)"
+category = "other"
+summary = "Free passes to a swimming pool and fitness gym offered as part of university social support."
+who = "Young student families at Chechen State University."
+source = "https://www.chesu.ru/sotsialnaya-podderzhka"
+checked = 2026-12-31
+found_by = "script"

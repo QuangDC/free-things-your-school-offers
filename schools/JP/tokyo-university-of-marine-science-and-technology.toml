@@ -1,0 +1,25 @@
+name = "Tokyo University of Marine Science and Technology"
+country = "JP"
+website = "https://www.kaiyodai.ac.jp/"
+
+[[offers]]
+name = "National Museum of Nature and Science"
+category = "culture"
+summary = "Free admission to the National Museum of Nature and Science's permanent exhibitions through the university partnership."
+who = "Tokyo University of Marine Science and Technology students"
+how = "Show your student ID at the ticket counter."
+limits = "Permanent exhibitions only."
+source = "https://www.kaiyodai.ac.jp/campuslife/fee/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "National Art Museums Campus Members"
+category = "culture"
+summary = "Free permanent exhibition admission at MOMAT, National Museum of Western Art, and National Art Center Tokyo."
+who = "Students, faculty, and staff"
+how = "Show your student or staff ID at the ticket counter."
+limits = "Permanent exhibitions only."
+source = "https://www.kaiyodai.ac.jp/campuslife/fee/"
+checked = 2026-12-31
+found_by = "script"

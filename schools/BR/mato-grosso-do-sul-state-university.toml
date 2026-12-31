@@ -1,0 +1,14 @@
+name = "Mato Grosso do Sul State University"
+country = "BR"
+website = "http://www.uems.br"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Microsoft 365 Educacional (A1) with web versions of Word, Excel, PowerPoint, OneNote, OneDrive, and Microsoft Teams."
+who = "UEMS students, faculty, and staff"
+how = "Email informatica@uems.br with subject 'Solicitação de conta Microsoft Educacional' to request activation."
+limits = "Online/web-only (A1 license); does not include desktop Office downloads/installations."
+source = "https://www.uems.br/diretoria/dinf/Help-Desk/SERVICOS-MICROSOFT"
+checked = 2026-12-31
+found_by = "script"

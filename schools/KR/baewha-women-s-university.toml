@@ -1,0 +1,25 @@
+name = "Baewha Women's University"
+country = "KR"
+website = "http://www.baewha.ac.kr/"
+
+[[offers]]
+name = "Health room & free medicine (보건실)"
+category = "health"
+summary = "Free basic single-dose medicine, blood pressure/blood sugar/anemia/InBody checks, and a rest room."
+who = "Baewha Women's University students"
+how = "Visit the campus health room; InBody is recommended on an empty stomach or 2 hours after eating."
+limits = "Single-dose medicine administered directly to the patient. Rest room max 2 hours per day."
+source = "https://www.baewha.ac.kr/contents/contents.do?ciIdx=1182&menuId=2974"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling (학생상담센터)"
+category = "health"
+summary = "Free, confidential 1-on-1 counselling, group counselling, and psychological tests on campus life, academics, career, and emotions."
+who = "All current Baewha Women's University students"
+how = "Apply at https://baewha.counsel.kr or contact the Student Counseling Center at 02-397-0598."
+limits = "Semester hours 9:00–18:00. Vacation hours 10:00–15:00. Closed 12:00–13:00 for lunch."
+source = "https://www.baewha.ac.kr/contents/contents.do?ciIdx=1169&menuId=3017"
+checked = 2026-12-31
+found_by = "script"

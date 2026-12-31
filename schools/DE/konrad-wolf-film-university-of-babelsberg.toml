@@ -1,0 +1,33 @@
+name = "Konrad Wolf Film University of Babelsberg"
+country = "DE"
+website = "http://www.filmuniversitaet.de/"
+
+[[offers]]
+name = "Arte Campus"
+category = "culture"
+summary = "Unlimited free access to the Arte Campus streaming and educational film platform."
+who = "All students and teaching staff at Film University Babelsberg KONRAD WOLF"
+how = "Click Register on Arte Campus, select Film University Babelsberg, and sign up with your university email address."
+source = "https://www.filmuniversitaet.de/en/about-us/translate-to-englisch-universitaetsbibliothek-1-1/library-research"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Family Office advice"
+category = "other"
+summary = "Free, strictly confidential individual advice on studying, working, or researching with family responsibilities."
+who = "Film University Babelsberg members"
+how = "Arrange a consultation in person (Room 4304), by phone (+49 331 6202 303), online, or by email."
+source = "https://www.filmuniversitaet.de/en/about-us/counseling-services/family-friendly-university-structures-1-1"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Themis psychological & legal advice"
+category = "health"
+summary = "Free, confidential psychological and legal advice against sexual harassment and violence in the cultural and media industries."
+who = "All members of Film University Babelsberg KONRAD WOLF"
+how = "Contact Themis (external confidential support service of which the university is a member)."
+source = "https://www.filmuniversitaet.de/en/about-us/counseling-support/translate-to-englisch-gleichstellung-diversitaet-antidiskriminierung"
+checked = 2026-12-31
+found_by = "script"

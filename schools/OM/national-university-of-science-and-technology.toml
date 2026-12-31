@@ -1,0 +1,12 @@
+name = "National University of Science and Technology"
+country = "OM"
+website = "https://nu.edu.om/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free counselling services across all campuses to support students throughout their university life."
+who = "National University of Science and Technology students"
+source = "https://nu.edu.om/campus-life/"
+checked = 2026-12-31
+found_by = "script"

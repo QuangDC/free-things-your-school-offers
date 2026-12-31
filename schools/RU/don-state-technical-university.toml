@@ -1,0 +1,14 @@
+name = "Don State Technical University"
+country = "RU"
+website = "https://donstu.ru/"
+
+[[offers]]
+name = "EOS Data Analytics"
+category = "software"
+summary = "Free access to EOS Data Analytics remote-sensing tools for educational and research purposes."
+who = "Don State Technical University students"
+how = "Send an email request to Anatoliy Tkachenko at an.tkachenko@sci.donstu.ru."
+limits = "For educational and research purposes only."
+source = "https://donstu.ru/employees/akadem-po/"
+checked = 2026-12-31
+found_by = "script"

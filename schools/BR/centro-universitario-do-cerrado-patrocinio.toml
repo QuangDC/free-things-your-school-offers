@@ -1,0 +1,13 @@
+name = "Centro Universitário do Cerrado Patrocínio"
+country = "BR"
+website = "http://www.unicerp.edu.br"
+
+[[offers]]
+name = "Academic leveling courses"
+category = "learning"
+summary = "Free online support courses refresh Portuguese, mathematics, statistics, and English basics."
+who = "Enrolled undergraduate students, including students in their first and second terms."
+how = "Access the leveling program in the UNICERP virtual learning environment."
+source = "https://www.unicerp.edu.br/programa-de-apoio/"
+checked = 2026-12-31
+found_by = "script"

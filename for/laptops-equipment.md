@@ -3,7 +3,7 @@
 
 **Good for:** When yours breaks, or you never had one.
 
-676 offers · 555 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+681 offers · 560 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## United States · 459 schools
 
@@ -563,6 +563,10 @@
 - **University of Victoria**: [Laptops for students](https://www.uvic.ca/library/find-borrow/borrowing/index.php) 🤖, [Camera and equipment loans](https://www.uvic.ca/library/find-borrow/borrowing/index.php) 🤖
 - **École des Hautes Études Commerciales**: [Laptops for students](https://www.hec.ca/en/library/services/borrowing-ill) 🤖
 
+## France · 1 school
+
+- **University of Lille**: [Laptops for students](https://www.univ-lille.fr/en/campus-life/benefit-from-assistance-and-resources/grants-financial-and-material-support) 🤖
+
 ## Germany · 4 schools
 
 - **Eberhard Karls Universität Tübingen**: [PC pools](https://uni-tuebingen.de/einrichtungen/zentrum-fuer-datenverarbeitung/dienstleistungen/clients/software/) 🤖
@@ -574,15 +578,21 @@
 
 - **Corvinus University of Budapest**: [Student computer labs (free use)](https://www.uni-corvinus.hu/main-page/life-at-corvinus/it-services/student-services/?lang=en) 🤖
 
+## Iran · 1 school
+
+- **Fasa University**: [Women's dormitory gym and sports equipment](https://fasau.ac.ir/student/fa/page/766/%D8%B3%D9%88%D8%A7%D9%84%D8%A7%D8%AA-%D9%85%D8%AA%D8%AF%D8%A7%D9%88%D9%84-%D8%AA%D8%B1%D8%A8%DB%8C%D8%AA-%D8%A8%D8%AF%D9%86%DB%8C) 🤖
+
 ## Ireland · 3 schools
 
 - **Technological University Dublin**: [Laptops for students](https://www.tudublin.ie/library/using-the-library/laptop-loans/) 🤖
 - **University College Dublin**: [Library laptop loans](https://www.ucd.ie/library/use/laptops/)
 - **University of Galway**: [Makerspace and 3D printing](https://library.universityofgalway.ie/studying/makerspace/) 🤖, [Camera and equipment loans](https://library.universityofgalway.ie/studying/makerspace/) 🤖
 
-## Japan · 4 schools
+## Japan · 6 schools
 
+- **Kaishi Professional University**: [Makerspace (KAISHI LAB)](https://kaishi-pu.ac.jp/kaishi-lab/) 🤖
 - **Kyushu Dental University**: [Laptop loan for remote classes (遠隔授業のためのパソコン無償貸与制度)](https://www.kyu-dent.ac.jp/campuslife/expenses/) 🤖
+- **Matsumoto University**: [Laptops for students](http://www.matsumoto-u.ac.jp/introduction/support/information/) 🤖
 - **Nagoya Institute of Technology**: [Loan of assistive devices (Roger NeckLoop)](https://www.nitech.ac.jp/campus/counsel/all_rental.html) 🤖
 - **Nagoya University of Commerce and Business**: [MacBook Neo](https://www.nucba.ac.jp/it/it.html) 🤖
 - **Tottori University of Environmental Studies**: [Replacement laptop loan (学生用代替パソコン)](http://www.kankyo-u.ac.jp/about/media/) 🤖
@@ -590,6 +600,10 @@
 ## Russia · 1 school
 
 - **Tomsk State University**: [Laptop loan (Выдача ноутбуков)](https://www.lib.tsu.ru/ru/servis) 🤖
+
+## South Korea · 1 school
+
+- **Seoul National University**: [Assistive learning equipment](https://www.snu.ac.kr/campuslife/aid/disabled) 🤖
 
 ## Switzerland · 1 school
 

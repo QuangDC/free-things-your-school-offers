@@ -1,0 +1,14 @@
+name = "Dongduk Women's University"
+country = "KR"
+website = "http://www.dongduk.ac.kr/"
+
+[[offers]]
+name = "Counselling (심리상담 및 검사)"
+category = "health"
+summary = "Free psychological counselling and psychological testing."
+who = "Dongduk Women's University students, including graduate students and students on leave."
+how = "Log in to ARETE Portfolio, go to 상담 > 심리상담 및 검사, and submit the application form (email: student@dongduk.ac.kr)."
+limits = "Weekdays 10:00–17:00 in semester and 10:00–16:00 during breaks. Closed 12:00–13:00."
+source = "https://counseling.dongduk.ac.kr/page/sub1_7"
+checked = 2026-12-31
+found_by = "script"

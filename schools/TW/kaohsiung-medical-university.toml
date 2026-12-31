@@ -1,0 +1,14 @@
+name = "Kaohsiung Medical University"
+country = "TW"
+website = "https://www.kmu.edu.tw/"
+
+[[offers]]
+name = "Rapid ILL"
+category = "library"
+summary = "Free interlibrary loan service for requesting Western journal articles not held by the university library."
+who = "Students, faculty, and staff of Kaohsiung Medical University and affiliated institutions"
+how = "Submit requests through the Rapid ILL system; processing takes about 1-3 working days."
+limits = "10/day and 20/month for students. Western journal articles with ISSN and year only. Paper pickup in 2 weeks. Two missed pickups suspend access for a month."
+source = "https://olis.kmu.edu.tw/index.php/zh-tw/library-services/interlibrary-loan-service/rapid-ill"
+checked = 2026-12-31
+found_by = "script"

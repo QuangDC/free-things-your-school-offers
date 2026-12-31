@@ -1,0 +1,14 @@
+name = "Freie Universität Berlin"
+country = "DE"
+website = "http://www.fu-berlin.de/"
+
+[[offers]]
+name = "Anti-discrimination counselling (Antidiskriminierungsberatung)"
+category = "other"
+summary = "Free, confidential, and voluntary anti-discrimination counselling in German or English."
+who = "All Freie Universität Berlin members (including students)"
+how = "Book an appointment for in-person, phone, or video counselling with Diversity and Anti-Discrimination."
+limits = "By appointment; German or English."
+source = "https://www.fu-berlin.de/sites/diversity/beratung/index.html"
+checked = 2026-12-31
+found_by = "script"

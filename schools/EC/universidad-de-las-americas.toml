@@ -1,0 +1,14 @@
+name = "Universidad de las Américas"
+country = "EC"
+website = "http://www.udla.edu.ec/"
+
+[[offers]]
+name = "Dental prophylaxis and X-rays"
+category = "health"
+summary = "One-time free dental prophylaxis for new UDLA community patients and free periapical X-rays during treatment plans."
+who = "New patients from the UDLA community"
+how = "Call 3970000 ext. 2766 or 3065, or visit Campus Colón (Av. Colón y 6 de diciembre)."
+limits = "Prophylaxis is one-time only for new patients; X-rays only during execution of a treatment plan."
+source = "https://www.udla.edu.ec/vida-universitaria/"
+checked = 2026-12-31
+found_by = "script"

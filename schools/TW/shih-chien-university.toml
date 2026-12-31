@@ -1,0 +1,14 @@
+name = "Shih Chien University"
+country = "TW"
+website = "http://www.usc.edu.tw/"
+
+[[offers]]
+name = "Interlibrary borrowing service (跨校借書服務)"
+category = "library"
+summary = "Free interlibrary borrowing cards for borrowing books from partner university libraries."
+who = "Enrolled Shih Chien University students and full-time staff."
+how = "Check the partner's holdings and show your student ID at the SCU Library circulation desk to borrow a card."
+limits = "Card valid for 30 days. Borrow and return books at the partner library in person. The partner sets loan limits."
+source = "https://lib.usc.edu.tw/p/412-1075-876.php?Lang=zh-tw"
+checked = 2026-12-31
+found_by = "script"

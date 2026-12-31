@@ -1,0 +1,13 @@
+name = "Cologne University of Catholic Theology"
+country = "DE"
+website = "https://www.khkt.de/"
+
+[[offers]]
+name = "German language support (Sprachenförderung)"
+category = "learning"
+summary = "Free, voluntary individual help with general German language skills and academic paper writing."
+who = "KHKT students whose native language is not German"
+limits = "Voluntary; tailored to individual lesson plans."
+source = "https://www.khkt.de/campusleben/sprachenfoerderung"
+checked = 2026-12-31
+found_by = "script"

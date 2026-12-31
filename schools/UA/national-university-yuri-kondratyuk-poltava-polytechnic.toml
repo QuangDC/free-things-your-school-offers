@@ -1,0 +1,25 @@
+name = "National University «Yuri Kondratyuk Poltava Polytechnic»"
+country = "UA"
+website = "https://nupp.edu.ua/"
+
+[[offers]]
+name = "Legal help (Безкоштовні юридичні консультації)"
+category = "other"
+summary = "Free legal consultations on protecting the rights and interests of student union members."
+who = "Student union members at Poltava Polytechnic"
+how = "Ask the Student Union about legal consultations."
+limits = "For union members only."
+source = "https://nupp.edu.ua/page/stud-profkom.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free, confidential psychological counselling from the university psychological service."
+who = "Poltava Polytechnic students, faculty, and staff"
+how = "Use the booking button on the service page and fill out the short form, or call the service. Online appointments use GetSession."
+limits = "Usually 45–60 minutes. Confidential unless there is a threat to life or health."
+source = "https://nupp.edu.ua/page/psiholog.html"
+checked = 2026-12-31
+found_by = "script"

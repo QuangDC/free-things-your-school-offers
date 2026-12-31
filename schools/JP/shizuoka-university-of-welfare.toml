@@ -1,0 +1,14 @@
+name = "Shizuoka University of Welfare"
+country = "JP"
+website = "http://www.suw.ac.jp/"
+
+[[offers]]
+name = "Antivirus software"
+category = "software"
+summary = "Free university-owned antivirus software for students' personal laptops used on campus."
+who = "Shizuoka University of Welfare students"
+how = "Install using the vendor PC consultation service on campus (note: other network/printer setup help may carry a fee)."
+limits = "For campus-use personal laptops while enrolled. Vendor consultations normally take place twice a month."
+source = "https://suw.ac.jp/campuslife/for-student/system/"
+checked = 2026-12-31
+found_by = "script"

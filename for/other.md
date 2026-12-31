@@ -3,7 +3,7 @@
 
 **Good for:** Wi-Fi, laundry, child care and other things that fit nowhere else.
 
-393 offers · 282 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+444 offers · 326 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## United States · 109 schools
 
@@ -155,7 +155,7 @@
 - **Weston College**: [Active Weston sports](https://www.weston.ac.uk/student-engagement?utm_source=main-menu&utm_medium=main-menu&utm_campaign=main-menu) 🤖
 - **Wrexham University**: [Funding and money advice](https://wrexham.ac.uk/student-support/student-and-campus-life/) 🤖
 
-## Argentina · 6 schools
+## Argentina · 7 schools
 
 - **Universidad Católica de La Plata**: [Sports facilities (Campo de Deportes)](https://www.ucalp.edu.ar/la-universidad/depto-de-deportes/) 🤖
 - **Universidad de Flores - Buenos Aires**: [Club UFLO membership](https://www.uflouniversidad.edu.ar/clubuflo/) 🤖
@@ -163,12 +163,14 @@
 - **Universidad Nacional de La Plata**: [Student housing (Albergue Universitario)](https://unlp.edu.ar/estudiantes/) 🤖
 - **Universidad Nacional de Mar del Plata**: [Gender violence support (violencia de género)](https://www.mdp.edu.ar/index.php/gestion/secretaria-de-bienestar/54-protocolo-de-actuacion-en-caso-de-violencia-de-genero-en-la-universidad) 🤖
 - **Universidad Nacional de Río Negro**: [Sport activities at all campuses (Actividad Física)](https://www.unrn.edu.ar/section/19/guia-para-estudiantes.html) 🤖
+- **Universidad Nacional Guillermo Brown**: [Sports training (Área de Deportes)](https://www.unab.edu.ar/deportes/) 🤖
 
-## Austria · 3 schools
+## Austria · 4 schools
 
 - **IMC University of Applied Sciences Krems**: [Unipark-Questback](https://www.imc.ac.at/datenschutzerklaerung/) 🤖
 - **Medizinische Universität Wien**: [Think-cell](https://www.meduniwien.ac.at/web/studierende/service-center/it-services-fuer-studierende/softwarebestellung/) 🤖, [Eye-Able](https://www.meduniwien.ac.at/web/studierende/service-center/it-services-fuer-studierende/softwarebestellung/) 🤖
 - **University of Art and Design Linz**: [Solid Edge](https://www.kunstuni-linz.at/en/universitaet/organisation/zentrale-verwaltung/zentraler-informatikdienst/software-ueberblick) 🤖, [MindManager](https://www.kunstuni-linz.at/en/universitaet/organisation/zentrale-verwaltung/zentraler-informatikdienst/software-ueberblick) 🤖
+- **University of Graz**: [MultiTermDesktop](https://it.uni-graz.at/en/it-services/working/software-for-students/) 🤖
 
 ## Belarus · 1 school
 
@@ -179,10 +181,17 @@
 - **Hogeschool Gent**: [Windows 11 Education](https://www.hogent.be/helpdesk/) 🤖
 - **Howest University of Applied Sciences**: [Workspace in incubator (Gratis werkruimte)](https://www.howest.be/nl/student-life/ondernemen) 🤖
 
-## Brazil · 2 schools
+## Brazil · 5 schools
 
+- **Centro Universitário de Formiga**: [Campus sports club (Clube UNIFOR-MG)](http://www.uniformg.edu.br/servicos/clube-unifor-mg/) 🤖
 - **Mackenzie Presbyterian University**: [Bentley MicroStation](https://www.mackenzie.br/gerti/estudantes-e-funcionarios/softwares/bentley-microstation) 🤖
 - **Universidade de Fortaleza**: [Educational insurance (Seguro Educacional)](https://unifor.br/web/guest/alunos) 🤖
+- **Universidade Federal Rural do Semi-Árido**: [Sports complex (Parque Esportivo)](https://proae.ufersa.edu.br/parque-esportivo/) 🤖
+- **Universidade Municipal de São Caetano do Sul**: [Google Workspace for Education](https://uscs.edu.br/vantagens-uscs/) 🤖
+
+## Burkina Faso · 1 school
+
+- **Virtual University of Burkina Faso**: [Student SIM card (Carte SIM étudiante)](https://uv.bf/faq/) 🤖
 
 ## Canada · 13 schools
 
@@ -205,37 +214,51 @@
 - **Universidad de Chile**: [Zoom](https://vti.uchile.cl/software-y-aplicaciones/) 🤖, [Google Workspace for Education](https://vti.uchile.cl/software-y-aplicaciones/) 🤖
 - **Universidad de Tarapacá**: [Sports tournaments and workshops (DAE Deportes)](https://webdae.uta.cl) 🤖
 
-## China mainland · 6 schools
+## China mainland · 14 schools
 
 - **Anhui University of Finance and Economics**: [Windows](https://txzx.aufe.edu.cn/wrzbh/list.htm) 🤖
+- **Fujian University of Technology**: [OriginPro Learning Edition](https://software.fjut.edu.cn/OriginLabxz/list.htm) 🤖
+- **Guangdong University of Finance and Economics**: [WPS Office](https://resource.gdufe.edu.cn/2023/0625/c10027a177101/page.htm) 🤖
+- **Hebei North University**: [Windows Pro](https://www.hebeinu.edu.cn/xinxizhongxin/index.php?s=/Show/index/cid/10/id/560.html) 🤖
 - **Huazhong University of Science and Technology**: [WPS](http://ncc.hust.edu.cn/sjyyyfw/fwlb/rjzbh.htm) 🤖
+- **Jiujiang University**: [Windows](https://jjuitc.jju.edu.cn/info/1089/2028.htm) 🤖
+- **Nanjing Audit University**: [Windows](https://www.nau.edu.cn:443/5821/list.htm) 🤖
 - **Northeastern University (China)**: [WPS 365 (education edition)](http://software.neu.edu.cn/2026/1013/c12125a480501/page.htm) 🤖, [Foxit PDF Editor](http://software.neu.edu.cn/2020/1202/c8248a200780/page.htm) 🤖
+- **Shandong University of Science and Technology**: [WPS 365 Education Flagship](https://tech.sdust.edu.cn/) 🤖
 - **Shanghai International Studies University**: [WPS 365 flagship edition](http://itc.shisu.edu.cn) 🤖
+- **Shanghai Normal University**: [NoteExpress](https://lib.shnu.edu.cn/a0/b2/c32823a827570/page.htm) 🤖
 - **Wenzhou University**: [Foxit PDF Editor](https://itc.wzu.edu.cn/) 🤖
 - **Xi'an Jiaotong University**: [Windows](https://nic.xjtu.edu.cn/xxhjs/jcyyfw/xyzbhfwpt.htm) 🤖, [Visio](https://nic.xjtu.edu.cn/xxhjs/jcyyfw/xyzbhfwpt.htm) 🤖, [WPS Office](https://nic.xjtu.edu.cn/xxhjs/jcyyfw/xyzbhfwpt.htm) 🤖, [Kingsoft cloud documents (金山办公云文档)](https://nic.xjtu.edu.cn/xxhjs/jcyyfw/xyzbhfwpt.htm) 🤖, [ESET NOD32](https://nic.xjtu.edu.cn/xxhjs/jcyyfw/xyzbhfwpt.htm) 🤖, [Foxit PDF Editor (福昕 PDF 文档编辑阅读器)](https://nic.xjtu.edu.cn/xxhjs/jcyyfw/xyzbhfwpt.htm) 🤖
+- **Yunnan University of Finance and Economics**: [WPS Office](http://www.ynufe.edu.cn/info/1291/291802.htm) 🤖
 
 ## Colombia · 1 school
 
 - **Universidad Libre de Colombia**: [Welfare services (Bienestar Universitario)](https://www.unilibre.edu.co/bienestar-universitario/) 🤖
 
-## Czechia · 1 school
+## Czechia · 3 schools
 
 - **Czech Technical University in Prague**: [Windows 11 Education](https://ist.cvut.cz/en/our-services/microsoft-campus-licence/) 🤖, [ESET Endpoint Security](https://ist.cvut.cz/en/our-services/antivirus-software/) 🤖
+- **University of Ostrava**: [Coaching](https://www.osu.eu/counseling-and-career-centre/coaching/) 🤖
+- **Škoda Auto University**: [Special-needs support advising](https://www.savs.cz/student/podpora/studenti-se-specifickymi-potrebami) 🤖
 
 ## Ecuador · 1 school
 
 - **Universidad Técnica de Babahoyo**: [Student welfare services (Bienestar Universitario)](http://vice-academico.utb.edu.ec/bienestar_universitario) 🤖
 
-## Finland · 2 schools
+## Finland · 3 schools
 
 - **Aalto University**: [Zoom](https://www.aalto.fi/en/services/it-services-for-research) 🤖
 - **Häme University of Applied Sciences**: [Webropol](https://www.hamk.fi/opiskelijalle/palvelut-opiskelijalle/opiskelijan-it-palvelut/opiskelijan-it-ohjeet/) 🤖
+- **Kajaani University of Applied Sciences**: [City sports facilities](https://kamk.fi/en/study-at-kamk/studying-at-kamk/sports-and-studies/) 🤖
 
-## France · 9 schools
+## France · 12 schools
 
+- **Catholic University of Lyon**: [Social service](https://www.ucly.fr/en/student-life/campus-life/social-service/) 🤖
+- **CY Cergy Paris University**: [Campus sport (SUAPS)](https://www.cyu.fr/en/campus-life/sport) 🤖
 - **Ecole Nationale Supérieure de Chimie de Rennes**: [Sanitary products (protections hygiéniques)](http://www.ensc-rennes.fr/chimie-solidaire) 🤖
 - **Ecole Polytechnique Universitaire de Lille**: [Sports classes (activités gratuites)](https://www.polytech-lille.fr/campus-de-villeneuve-dascq/) 🤖
 - **Institut national universitaire Champollion**: [University sports (SUAPS)](https://www.univ-jfc.fr/vie-campus/sport) 🤖
+- **Paris Cité University**: [University sports (Service des sports)](https://u-paris.fr/faire-du-sport/) 🤖
 - **Université d'Artois**: [University sports activities](https://www.univ-artois.fr/vie-etudiante/sport) 🤖
 - **Université d'Orléans**: [SUAPSE sports activities](https://www.univ-orleans.fr/en/univ/campus-life/student-life-and-campus-contribution-cvec) 🤖
 - **Université Jean Moulin (Lyon III)**: [Hygiene products dispenser (Take Care)](https://www.univ-lyon3.fr/take-care-le-distributeur-de-produits-dhygiene-gratuits-pour-les-etudiants) 🤖
@@ -243,7 +266,7 @@
 - **Université Paris 8 Vincennes-Saint-Denis**: [Sports hall (Salle des sports)](https://www.univ-paris8.fr/-DU-Passerelle-de-FLE-pour-etudiant-e-s-en-exil-en-insertion-universitaire-) 🤖, [Student house (Maison de l’étudiant)](https://www.univ-paris8.fr/-DU-Passerelle-de-FLE-pour-etudiant-e-s-en-exil-en-insertion-universitaire-) 🤖
 - **Université Savoie Mont Blanc**: [Educational software (logiciels gratuits)](https://www.univ-smb.fr/vie-etudiante-campus/) 🤖
 
-## Germany · 25 schools
+## Germany · 29 schools
 
 - **Catholic University of Eichstätt-Ingolstadt**: [Citavi](https://www.ku.de/rechenzentrum/it-services/hard-und-software/software) 🤖, [MAXQDA Standard](https://www.ku.de/rechenzentrum/it-services/hard-und-software/software) 🤖
 - **Duale Hochschule Baden-Württemberg Villingen-Schwenningen**: [f4tranSkript](https://www.dhbw-vs.de/en/about-us/central-departments/it-service-center/software-24610139.html) 🤖, [f4analyse](https://www.dhbw-vs.de/en/about-us/central-departments/it-service-center/software-24610139.html) 🤖, [DATEV Students Online](https://www.dhbw-vs.de/en/about-us/central-departments/it-service-center/software-24610139.html) 🤖
@@ -263,19 +286,24 @@
 - **HTWK Leipzig**: [Sophos Home Premium](https://itsz.htwk-leipzig.de/dienste/software/antiviren-software) 🤖
 - **Justus Liebig Universität Gießen**: [Citavi](https://www.uni-giessen.de/de/fbz/svc/hrz/svc/services/softwarelizenzen/citavi) 🤖
 - **Katholische Hochschule Freiburg**: [Citavi](https://www.kh-freiburg.de/de/hochschule/it-abteilung) 🤖, [think-cell](https://www.kh-freiburg.de/de/hochschule/it-abteilung) 🤖
+- **Katholische Hochschule Nordrhein-Westfalen**: [Citavi](https://katho-nrw.de/studium/hochschulbibliothek) 🤖
+- **Konrad Wolf Film University of Babelsberg**: [Family Office advice](https://www.filmuniversitaet.de/en/about-us/counseling-services/family-friendly-university-structures-1-1) 🤖
+- **Lutheran University of Applied Sciences Nuremberg**: [Citavi](https://www.evhn.de/de/bibliothek/citavi) 🤖
 - **Nordakademie**: [Citavi](https://www.nordakademie.de/deine-nordakademie/bibliothek/) 🤖
 - **RWTH Aachen University**: [Invention and patent consultation](https://www.rwth-aachen.de/cms/root/transfer/Intellectual-Property/~bpgsvq/Erfindung-oder-Software-melden/lidx/1/) 🤖
+- **Technische Universität Dortmund**: [Think-cell](https://service.tu-dortmund.de/software) 🤖
 - **Universität des Saarlandes**: [University sports courses (UNISPORT)](https://www.uni-saarland.de/einrichtung/unisport.html) 🤖
 - **Universität Köln**: [Think-cell](https://itcc.uni-koeln.de/services/accounts-kommunikation/accounts/studierenden-account/ueberblick-angebote) 🤖
 - **Universität Stuttgart**: [Citavi](https://www.tik.uni-stuttgart.de/en/services-a-z/software-for-students/) 🤖, [FlexPro](https://www.tik.uni-stuttgart.de/dienste-a-z/software-und-lizenzen-fuer-studierende/) 🤖
 - **Universität Vechta**: [MaxQDA](https://www.uni-vechta.de/rechenzentrum/it-dienste/analyse-software-maxqda/) 🤖
 - **Universität Witten/Herdecke**: [Hochschulsport (university sports programme)](https://www.uni-wh.de/campus/studierendenleben/sport) 🤖
 
-## Greece · 3 schools
+## Greece · 4 schools
 
 - **Aegean University**: [Student housing (Δωρεάν στέγαση)](https://www.aegean.gr/%CF%80%CE%B1%CF%81%CE%BF%CF%87%CE%AD%CF%82-%CE%BC%CE%AD%CF%81%CE%B9%CE%BC%CE%BD%CE%B1%CF%82) 🤖
 - **American College of Greece**: [Visual Studio Enterprise](https://www.acg.edu/current-students/it-acg/it-services/student-software/) 🤖
 - **American College of Thessaloniki**: [ACT campus tennis courts](https://www.act.edu/student-services/sports) 🤖
+- **CITY College, University of York Europe Campus**: [Student activities and sports](https://york.citycollege.eu/frontend/articles.php?cid=22&t=Student-clubs-&-activities) 🤖
 
 ## Hong Kong · 2 schools
 
@@ -285,6 +313,10 @@
 ## Hungary · 1 school
 
 - **University of Debrecen**: [RefWorks](https://lib.unideb.hu/en/reference-manager-softwares) 🤖
+
+## Iran · 1 school
+
+- **Urmia University**: [IThenticate](https://cl.urmia.ac.ir/fa) 🤖
 
 ## Ireland · 1 school
 
@@ -300,11 +332,12 @@
 - **Scuola Normale Superiore**: [Accommodation (alloggio)](https://www.sns.it/it/5x1000-alla-normale) 🤖
 - **Suor Orsola Benincasa University of Naples**: [Google Workspace](https://www.unisob.na.it/ateneo/a004_d.htm) 🤖
 
-## Japan · 11 schools
+## Japan · 13 schools
 
 - **Baika Women's University**: [Google Workspace](http://www.baika.ac.jp/campuslife/support/study.html) 🤖
 - **Chuo University**: [ESET Endpoint Security](https://itc.r.chuo-u.ac.jp/com/software/ESET/eset.html) 🤖
 - **Daido University**: [Google Workspace](https://www.daido-it.ac.jp/center/information/) 🤖
+- **Digital Hollywood University**: [Google services for education](https://www.dhw.ac.jp/life/support/) 🤖
 - **Kyoritsu Women's University**: [Google Workspace for Education](http://www.kyoritsu-wu.ac.jp/about/effort/it-support.html) 🤖
 - **Kyoto University of Foreign Studies**: [Kanzaki Training Facility lodging (神崎研修会館)](https://www.kufs.ac.jp/universitylife/facilities.html) 🤖
 - **Nagoya University of Economics**: [Google Workspace](http://www.nagoya-ku.ac.jp/visitor/students/online/) 🤖
@@ -313,10 +346,20 @@
 - **Saga University**: [Visio](https://www.cc.saga-u.ac.jp/use/microsoft) 🤖
 - **Takushoku University**: [Zoom (education licence)](https://www.takushoku-u.ac.jp/students/post-24.html) 🤖
 - **Yokohama National University**: [Apex One](https://itsc.ynu.ac.jp/security/vb_haifu.html) 🤖, [Visual Studio](https://itsc.ynu.ac.jp/class/software_list.html) 🤖, [Visio](https://itsc.ynu.ac.jp/class/software_list.html) 🤖
+- **ZEN University**: [Google Workspace for Education](https://zen.ac.jp/academics/online/live) 🤖
 
-## Mexico · 1 school
+## Liechtenstein · 1 school
 
+- **Private University in the Principality of Liechtenstein**: [Citavi](https://www.ufl.li/studium/allgemein/campusleben) 🤖
+
+## Mexico · 2 schools
+
+- **Universidad Iberoamericana León**: [Visual Studio](https://www.iberoleon.mx/asistencia/descarga-software) 🤖, [SQL Server](https://www.iberoleon.mx/asistencia/descarga-software) 🤖, [Windows Server](https://www.iberoleon.mx/asistencia/descarga-software) 🤖
 - **Universidad Intercontinental**: [MemoQ](https://uic.mx/licenciaturas/traduccion-localizacion-e-interpretacion/) 🤖, [Wordfast Pro](https://uic.mx/licenciaturas/traduccion-localizacion-e-interpretacion/) 🤖, [XTRF](https://uic.mx/licenciaturas/traduccion-localizacion-e-interpretacion/) 🤖
+
+## Moldova · 1 school
+
+- **Bogdan Petriceicu Hasdeu State University**: [Sports clubs (Cluburi sportive)](https://www.usch.md/cluburi-sportive/) 🤖
 
 ## Netherlands · 2 schools
 
@@ -328,13 +371,19 @@
 - **Open Polytechnic**: [Helperbird assistive technology browser tool](https://www.openpolytechnic.ac.nz/current-students/open-polytechnic-online/assistive-technology-tools/) 🤖
 - **University of Auckland**: [Google Workspace](https://www.auckland.ac.nz/en/students/digital-tools-support/software-storage/software-applications-students.html) 🤖
 
-## Norway · 1 school
+## Norway · 2 schools
 
 - **NLA University College**: [Nettskjema](https://www.nla.no/en/for-students/it-services-and-tools/networking-and-software) 🤖
+- **Oslo Metropolitan University**: [HyperResearch](https://student.oslomet.no/programvare) 🤖, [F4transkript / f5transkript](https://student.oslomet.no/programvare) 🤖, [Nettskjema](https://student.oslomet.no/programvare) 🤖
 
 ## Oman · 1 school
 
 - **Dhofar University**: [Accommodation for male students with disabilities](https://www.du.edu.om/campus-life-in-du/) 🤖
+
+## Peru · 2 schools
+
+- **Cayetano Heredia University**: [University ombuds service](https://defensoria.cayetano.edu.pe/) 🤖
+- **National University of Music**: [Ombudsman office (Defensoría Universitaria)](https://www.unm.edu.pe/unm-pone-a-disposicion-de-su-comunidad-institucional-la-defensoria-universitaria/) 🤖
 
 ## Philippines · 1 school
 
@@ -350,10 +399,15 @@
 - **Technical University of Iasi**: [Windows](https://dicd.tuiasi.ro/ro/) 🤖
 - **University of Oradea**: [Individual study cabinets](https://www.uoradea.ro/en/library/services-and-fees/) 🤖
 
-## Russia · 5 schools
+## Russia · 10 schools
 
 - **Adyghe State University**: [Social help (бесплатная социальная помощь)](https://adygnet.ru/students/edinoe-okno-po-podderzhke-molodykh-semey.php) 🤖
+- **Blagoveshchensk State Pedagogical University**: [Social and educational support](https://www.bgpu.ru/pages/sotsialnoe-soprovozhdenie/) 🤖
+- **Don State Technical University**: [EOS Data Analytics](https://donstu.ru/employees/akadem-po/) 🤖
 - **Irkutsk National Research Technical University**: [Software for home use (Программное обеспечение студентам)](https://www.istu.edu/deyatelnost/it/ui/pps/studentam) 🤖
+- **Irkutsk State Agrarian University named after A.A. Ezhevsky**: [Dorm housing for student families](https://irsau.ru/structure/student/support_student_families.php) 🤖
+- **Moscow Humanitarian Economic University**: [Campus sports sections (Спортивные секции)](https://mgei.ru/studencheskaya-zhizn/) 🤖
+- **Saint Petersburg State Forest Technical University**: [Sambo and boxing training](https://spbftu.ru/student-life/social-security/studgorodok) 🤖
 - **Togliatti State University**: [Pool and bowling passes (абонементы в бассейн и боулинг)](https://www.tltsu.ru/life-outside-of-school/profkom) 🤖
 - **Ulyanovsk Institute of Civil Aviation**: [Clothing kit for orphan cadets (комплект одежды)](https://uvauga.ru/2137-lgotysirotam) 🤖
 - **Volgograd State Technical University**: [Trip to university camp (СОЛ Tumak / UTL Sakharny)](https://www.vstu.ru/student/pom/) 🤖
@@ -371,12 +425,13 @@
 - **Slovak University of Technology in Bratislava**: [Visual Studio](https://www.stuba.sk/sk/univerzita/organizacna-struktura/univerzitne-pracoviska/centrum-vypoctovej-techniky/navody/microsoft-365-education/azure-dev-tools-for-teaching) 🤖, [Project Professional](https://www.stuba.sk/sk/univerzita/organizacna-struktura/univerzitne-pracoviska/centrum-vypoctovej-techniky/navody/microsoft-365-education/azure-dev-tools-for-teaching) 🤖, [Visio](https://www.stuba.sk/sk/univerzita/organizacna-struktura/univerzitne-pracoviska/centrum-vypoctovej-techniky/navody/microsoft-365-education/azure-dev-tools-for-teaching) 🤖, [Access](https://www.stuba.sk/sk/univerzita/organizacna-struktura/univerzitne-pracoviska/centrum-vypoctovej-techniky/navody/microsoft-365-education/azure-dev-tools-for-teaching) 🤖, [Windows Server](https://www.stuba.sk/sk/univerzita/organizacna-struktura/univerzitne-pracoviska/centrum-vypoctovej-techniky/navody/microsoft-365-education/azure-dev-tools-for-teaching) 🤖, [Hyper-V](https://www.stuba.sk/sk/univerzita/organizacna-struktura/univerzitne-pracoviska/centrum-vypoctovej-techniky/navody/microsoft-365-education/azure-dev-tools-for-teaching) 🤖, [Windows 11 Education (Student Use Benefit)](https://www.stuba.sk/sk/univerzita/organizacna-struktura/univerzitne-pracoviska/centrum-vypoctovej-techniky/navody/microsoft-365-education/azure-dev-tools-for-teaching) 🤖
 - **Technical Institute of Dubnica in Dubnica nad Váhom**: [Municipal sports facilities (mestské športoviská)](https://www.dti.sk/p/126-spolocenske-sportove-a-kulturne-vyzitie-pre-studentov) 🤖
 
-## South Korea · 4 schools
+## South Korea · 5 schools
 
 - **Daegu National University of Education**: [Windows](http://www.dnue.ac.kr/kor/CMS/Contents/Contents.do?mCode=MN223) 🤖
 - **Hoseo University**: [Windows 10 Education (upgrade licence)](https://www.hoseo.ac.kr/Home/Contents.mbz?action=MAPP_1912021497) 🤖
 - **Korea University**: [Domestic fax service (FAX 무료 송/수신 서비스)](https://www.korea.ac.kr/ko/514/subview.do) 🤖
 - **Kyung Hee University**: [Campus-licensed software (캠퍼스 라이센스)](https://www.khu.ac.kr/kor/user/contents/view.do?menuNo=200169) 🤖
+- **Seoul National University**: [Windows](https://www.snu.ac.kr/campuslife/aid/it) 🤖, [Hancom Hangul](https://www.snu.ac.kr/campuslife/aid/it) 🤖, [V3](https://www.snu.ac.kr/campuslife/aid/it) 🤖, [ALTools](https://www.snu.ac.kr/campuslife/aid/it) 🤖
 
 ## Spain · 2 schools
 
@@ -414,9 +469,16 @@
 
 - **Victoria University Uganda**: [Education data](https://vu.ac.ug/students) 🤖
 
-## Ukraine · 1 school
+## Ukraine · 4 schools
 
 - **Ivano-Frankivsk National University of Oil and Gas**: [Emergency cash aid (грошова допомога)](https://nung.edu.ua/department/student-union/01-osnovna-informaciya) 🤖
+- **Kyiv National University of Culture and Arts**: [Sports clubs (Спортивні гуртки)](https://knukim.edu.ua/sport/) 🤖
+- **National University of Food Technologies**: [Campus swimming pool](https://nuft.edu.ua/en/) 🤖
+- **Uzhhorod National University**: [Power BI](https://uzhnu.edu.ua/en/novyny/microsoft-365-dlya-koristuvachiv-uzhnu) 🤖
+
+## United Arab Emirates · 1 school
+
+- **University of Khorfakkan**: [Campus sports complex](https://www.ukf.ac.ae/en/faq/) 🤖
 
 ## Vietnam · 3 schools
 

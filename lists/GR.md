@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Greece
 
-**25 offers · 11 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**27 offers · 12 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
@@ -10,6 +10,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[American College of Greece](GR/american-college-of-greece.md)** · 7 offers, 7 software and subscriptions
 - **[American College of Thessaloniki](GR/american-college-of-thessaloniki.md)** · 2 offers
 - **[Athens School of Fine Arts](GR/athens-school-of-fine-arts.md)** · 1 offer
+- **[CITY College, University of York Europe Campus](GR/city-college-university-of-york-europe-campus.md)** · 2 offers
 - **[Democritus University of Thrace](GR/democritus-university-of-thrace.md)** · 3 offers, 3 software and subscriptions
 - **[International Hellenic University](GR/international-hellenic-university.md)** · 1 offer
 - **[National Technical University of Athens](GR/national-technical-university-of-athens.md)** · 1 offer

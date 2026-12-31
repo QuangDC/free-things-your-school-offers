@@ -1,0 +1,13 @@
+name = "University of Khorfakkan"
+country = "AE"
+website = "https://www.ukf.ac.ae/en/"
+
+[[offers]]
+name = "Campus sports complex"
+category = "other"
+summary = "Free access to the university sports complex for male and female students."
+who = "University of Khorfakkan students (male and female)"
+limits = "Mon–Thu: female students 8:00 AM–2:30 PM, male students 3:00–9:30 PM."
+source = "https://www.ukf.ac.ae/en/faq/"
+checked = 2026-12-31
+found_by = "script"

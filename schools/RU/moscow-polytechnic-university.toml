@@ -1,0 +1,24 @@
+name = "Moscow Polytechnic University"
+country = "RU"
+website = "http://www.mospolytech.ru/index.php?eng"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free, confidential psychological counseling offered in person and online (Zoom, Skype, messengers, phone, or email)."
+who = "Moscow Polytechnic University students"
+how = "Use Register (Записаться) at vk.com/spp_polytech and wait for a specialist to call and confirm."
+limits = "50–60 min on weekdays excluding holidays. Cancel at least a day ahead. The session is cancelled if 15 minutes late without notice."
+source = "http://www.mospolytech.ru/en/student-s-life/psychological-counseling-service/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Urait & IPR SMART e-libraries"
+category = "library"
+summary = "Free individual unlimited access to Urait educational platform and IPR SMART (Premium version) with textbooks, journals, videos, and audio."
+who = "Moscow Polytechnic University users (students and staff)"
+how = "Access through the university library digital systems."
+source = "http://www.mospolytech.ru/obuchauschimsya/biblioteka/"
+checked = 2026-12-31
+found_by = "script"

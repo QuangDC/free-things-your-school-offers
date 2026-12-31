@@ -1,0 +1,13 @@
+name = "Universitas Muhammadiyah Bengkulu"
+country = "ID"
+website = "https://www.umb.ac.id"
+
+[[offers]]
+name = "Campus health clinics"
+category = "health"
+summary = "Free healthcare services at Klinik Pratama Ibnu Sina (Campus 1) and UMB Medical Center (Campus 3)."
+who = "UMB students, lecturers, and staff (clinics also serve general public)"
+how = "Visit Klinik Pratama Ibnu Sina (Campus 1) or UMB Medical Center (Campus 3)."
+source = "https://umb.ac.id/sarana-dan-prasarana/"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,14 @@
+name = "Islamic University of Najaf"
+country = "IQ"
+website = "https://iunajaf.edu.iq"
+
+[[offers]]
+name = "Training & development programs"
+category = "learning"
+summary = "Free training package covering public speaking, scientific paper writing, self-confidence, and career readiness, with participation certificates."
+who = "Islamic University of Najaf students only"
+how = "Register by scanning the QR code on the Continuing Education Center announcement."
+limits = "Limited seats; courses start once enough participants register."
+source = "https://iunajaf.edu.iq/en/2026/12/07/the-continuing-education-center-at-the-islamic-university-launches-a-package-of-free-training-and-development-programs/"
+checked = 2026-12-31
+found_by = "script"

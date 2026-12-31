@@ -1,0 +1,12 @@
+name = "Stavropol State Agrarian University"
+country = "RU"
+website = "http://www.stgau.ru"
+
+[[offers]]
+name = "Counselling (Психологическая служба)"
+category = "health"
+summary = "Free psychological support provided by the university's Psychological Service."
+who = "Stavropol State Agrarian University students"
+source = "https://stgau.ru/information/faq"
+checked = 2026-12-31
+found_by = "script"

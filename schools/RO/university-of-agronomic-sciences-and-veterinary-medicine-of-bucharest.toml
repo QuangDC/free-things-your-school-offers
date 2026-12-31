@@ -1,0 +1,13 @@
+name = "University of Agronomic Sciences and Veterinary Medicine of Bucharest"
+country = "RO"
+website = "http://www.usamv.ro/"
+
+[[offers]]
+name = "CV Maker USAMV"
+category = "career"
+summary = "Free CV generator producing a PDF CV in an expert-reviewed format with an email link for updates."
+who = "USAMV Bucharest students and graduates"
+how = "Enter your personal details in the online CV Maker tool."
+source = "https://usamv.ro/en/centrul-de-consiliere/"
+checked = 2026-12-31
+found_by = "script"

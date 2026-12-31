@@ -1,0 +1,12 @@
+name = "Privolzhsky Research Medical University"
+country = "RU"
+website = "https://pimunn.ru/"
+
+[[offers]]
+name = "Medical point (Медицинский пункт)"
+category = "health"
+summary = "Free use of the university's on-campus medical point."
+who = "PRMU students"
+source = "https://pimunn.ru/student/student/"
+checked = 2026-12-31
+found_by = "script"

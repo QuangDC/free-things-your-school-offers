@@ -1,0 +1,14 @@
+name = "New University"
+country = "SI"
+website = "https://nova-uni.si/"
+
+[[offers]]
+name = "Thesis technical review"
+category = "library"
+summary = "Two free technical examinations of bachelor's, master's, or doctoral final theses by the library, checking citation formatting."
+who = "New University students submitting a final thesis"
+how = "Forwarded automatically by the Students' Office after mentor and committee approval."
+limits = "Two reviews are guaranteed free. If the third examination is not confirmed, the library charges for the third and further reviews."
+source = "https://www.nova-uni.si/en/library/technical-reviews/"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,13 @@
+name = "Aichi Toho University"
+country = "JP"
+website = "http://www.aichi-toho.ac.jp/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Microsoft 365 desktop apps (Word, Excel, PowerPoint, etc.) under the university's comprehensive licence."
+who = "Enrolled Aichi Toho University students"
+limits = "Free only while enrolled."
+source = "https://www.aichi-toho.ac.jp/about/institutions/learning_info"
+checked = 2026-12-31
+found_by = "script"

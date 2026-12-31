@@ -1,0 +1,13 @@
+name = "Universitas Dinamika"
+country = "ID"
+website = "https://dinamika.ac.id"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Office 365 access for students and collaborative learning."
+who = "Universitas Dinamika students"
+how = "Follow the Office 365 instructions on the library information literacy page."
+source = "https://library.dinamika.ac.id/informasi/panduan-literasi.html"
+checked = 2026-12-31
+found_by = "script"

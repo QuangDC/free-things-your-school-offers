@@ -3,7 +3,7 @@
 
 **Good for:** Buses, trains, shuttles, bikes and safe rides home.
 
-430 offers · 415 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+448 offers · 433 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## United States · 304 schools
 
@@ -358,21 +358,27 @@
 - **University of Stirling**: [Bus, shuttle or transit rides](https://www.stir.ac.uk/student-life/explore-scotland/) 🤖
 - **University of York**: [Bus, shuttle or transit rides](https://www.york.ac.uk/study/student-life/commuting/) 🤖
 
+## Albania · 1 school
+
+- **Tirana Business University**: [Public transport](https://tbu.edu.al/en/students/) 🤖
+
 ## Argentina · 3 schools
 
 - **Universidad Nacional de Avellaneda**: [Student SUBE bus card (Boleto Estudiantil)](https://undav.edu.ar/secretarias/bienestar-universitario/boleto-estudiantil) 🤖
 - **Universidad Nacional de Salta**: [Student bus pass (SAETA)](https://www.unsa.edu.ar/estudiantes/) 🤖
 - **Universidad Nacional del Oeste**: [Student bus trips (Boleto Estudiantil)](https://uno.edu.ar/estudiantes-uno/boleto-estudiantil.html) 🤖
 
-## Brazil · 1 school
+## Brazil · 3 schools
 
+- **Universidade do Extremo Sul Catarinense**: [Campus bikes (Bicicletas)](https://www.unesc.net/en/sou-estudante-graduacao) 🤖
+- **University of Caxias do Sul**: [Campus shuttle (Transporte Gratuito)](https://www.ucs.br/site/vida-academica/transporte-gratuito/) 🤖
 - **University of São Paulo**: [BUSP bus pass to the metro](https://www.fea.usp.br/fea/bilhete-unico-e-busp)
 
 ## Cameroon · 1 school
 
 - **University of Buea**: [Campus shuttle service](https://www.ubuea.cm/index.php/student-services/transportation/) 🤖
 
-## Canada · 13 schools
+## Canada · 14 schools
 
 - **Acadia University**: [Bus, shuttle or transit rides](https://www2.acadiau.ca/safety-security/shuttle-service.html) 🤖
 - **College of New Caledonia**: [U-PASS free bus transit](https://cnc.bc.ca/current-students/campus-life/student-perks/u-pass) 🤖
@@ -383,6 +389,7 @@
 - **Northern Alberta Institute of Technology**: [Bus, shuttle or transit rides](https://www.nait.ca/nait/international/arriving-in-edmonton/housing) 🤖
 - **Seneca College**: [Bus, shuttle or transit rides](https://www.senecapolytechnic.ca/student-services-and-support/financial-supports.html) 🤖
 - **St. Paul University**: [Bus, shuttle or transit rides](https://ustpaul.ca/en/u-pass/) 🤖
+- **St. Thomas University**: [City bus transit (Fredericton)](https://stu.ca/student-id-ucard/) 🤖
 - **University of Alberta**: [Safewalk](https://su.ualberta.ca/these-are-your-resources/this-is-your-wellness/safewalk/)
 - **University of British Columbia**: [Bus, shuttle or transit rides](https://ok.ubc.ca/student-life/) 🤖
 - **University of the Fraser Valley**: [Campus shuttlebus](https://www.ufv.ca/current-students/campus-services/) 🤖
@@ -422,24 +429,42 @@
 
 - **GITAM**: [Complimentary shuttle bus to the city](https://www.gitam.edu/hyderabad/campus-life/residential-life) 🤖
 
+## Indonesia · 1 school
+
+- **Darul Ulum Islamic University**: [Campus shuttle bus (Bus Antar Jemput Kampus)](https://unisda.ac.id/fasilitas/asrama/) 🤖
+
 ## Ireland · 2 schools
 
 - **Technological University of the Shannon**: [Bus, shuttle or transit rides](https://tus.ie/smarter-travel/moylish-coonagh-shuttle-bus/) 🤖
 - **University College Cork**: [Bus, shuttle or transit rides](https://www.ucc.ie/en/build/commuting/) 🤖
 
-## Japan · 11 schools
+## Italy · 1 school
+
+- **Humanitas University**: [E-bike charging (Bike Station)](https://www.hunimed.eu/it/servizi/bike-station/) 🤖
+
+## Japan · 21 schools
 
 - **Aichi Bunkyo University**: [School bus from stations (無料スクールバス)](https://www.abu.ac.jp/about/access/) 🤖
 - **Baika Women's University**: [Elegance Express school bus (エレガンスエクスプレス)](http://www.baika.ac.jp/campuslife/support/life.html) 🤖
 - **Chuo Gakuin University**: [School bus (スクールバス)](https://www.cgu.ac.jp/library/information/) 🤖
+- **Fuji University**: [Shuttle bus (無料スクールバス)](http://www.fuji-u.ac.jp/about-ifu/access.html) 🤖
 - **Fukuyama University**: [School bus (無料スクールバス)](https://www.fukuyama-u.ac.jp/campuslife/student-affairs/attending-school/) 🤖
+- **Hakuoh University**: [Campus shuttle bus](https://hakuoh.jp/access/access_03.html) 🤖
+- **Health Science University**: [Shuttle bus (無料のスクールバス)](https://www.kenkoudai.ac.jp/campus_life/21218/) 🤖
 - **Hiroshima International University**: [Kurose town shuttle bus (黒瀬町内シャトルバス)](https://www.hirokoku-u.ac.jp:443/student/support/freebus/) 🤖
 - **Hiroshima University of Economics**: [School shuttle bus (無料スクールバス)](https://www.hue.ac.jp/school_bus/index.html) 🤖
+- **Hokuriku Gakuin University**: [Campus shuttle bus (スクールバス)](https://www.hokurikugakuin.ac.jp/univ/support/bus/) 🤖
+- **Kochi Professional University of Rehabilitation**: [Campus shuttle bus](https://kpur.ac.jp/campuslife/life-support/) 🤖
+- **Kokugakuin University Hokkaido Junior College**: [Campus shuttle bus (無料スクールバス)](https://www.kokugakuin-jc.ac.jp/yanushi/main.html) 🤖
 - **Kurashiki University of Science and the Arts**: [University bus (Kurashiki)](https://www.kusa.ac.jp/about-university/access/) 🤖
+- **Niigata University of Health and Welfare**: [Shuttle bus (無料のスクールバス)](https://www.nuhw.ac.jp/campuslife/town-guide.html) 🤖
+- **Niigata University of Rehabilitation**: [Shuttle bus (無料スクールバス)](https://nur.ac.jp/campus_life/school_bus/) 🤖
 - **Nippon Bunri University**: [University school bus (大学スクールバス)](https://www.nbu.ac.jp/access/) 🤖
 - **Shukutoku University**: [Campus shuttle bus (無料スクールバス)](https://www.shukutoku.ac.jp/campuslife/chiba2/campus.html) 🤖
+- **Taisei Gakuin University**: [Campus shuttle bus](https://www.tgu.ac.jp/access/) 🤖
 - **Tohoku University**: [Campus Bus & Aobayama Shuttle Bus](https://www.tohoku.ac.jp/en/about/map_directions.html) 🤖
 - **Toyama University of International Studies**: [School shuttle bus (スクールバス)](https://www.tuins.ac.jp/campuslife/higashikuromaki/bus/) 🤖
+- **Urawa University**: [Campus shuttle bus](https://www.urawa.ac.jp/access/diagram.html) 🤖
 
 ## Kosovo · 1 school
 
@@ -470,10 +495,11 @@
 
 - **Shanahan University**: [Shuttle bus](https://shanahanuni.edu.ng/campus-life/) 🤖
 
-## Oman · 2 schools
+## Oman · 3 schools
 
 - **Dhofar University**: [Transport for male students with disabilities](https://www.du.edu.om/campus-life-in-du/) 🤖
 - **Majan University College**: [Transport (النقل المجاني)](https://majancollege.edu.om/ar/students-ar/student-support-ar/student-services-and-guidance-department-ar) 🤖
+- **Sohar University**: [Airport & port shuttle](https://www.su.edu.om/student-services/) 🤖
 
 ## Russia · 2 schools
 
@@ -488,9 +514,10 @@
 
 - **National University of Singapore**: [NUS internal shuttle bus](https://sws.comp.nus.edu.sg/Facilities.html)
 
-## South Korea · 1 school
+## South Korea · 2 schools
 
 - **Dongyang University**: [Yeongju shuttle bus (영주셔틀버스)](https://www.dyu.ac.kr/college-life/bus-2/) 🤖
+- **Seojeong University**: [Campus shuttle bus (학교버스)](https://www.seojeong.ac.kr/main/campus-life/school-bus.do) 🤖
 
 ## Spain · 1 school
 

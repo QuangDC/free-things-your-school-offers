@@ -1,0 +1,13 @@
+name = "Louvain School of Management"
+country = "BE"
+website = "https://uclouvain.be/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free psychological support by a team of psychologists through individual sessions or group activities."
+who = "UCLouvain students"
+how = "Contact the UCLouvain Student Support Service (Service d'aide)."
+source = "https://uclouvain.be/fr/vie-des-campus/aides"
+checked = 2026-12-31
+found_by = "script"

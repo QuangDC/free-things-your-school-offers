@@ -1,0 +1,13 @@
+name = "Universidade do Extremo Sul Catarinense"
+country = "BR"
+website = "http://www.unesc.net"
+
+[[offers]]
+name = "Campus bikes (Bicicletas)"
+category = "transport"
+summary = "Free shared bicycles available to pick up and return at stations around campus."
+who = "UNESC undergraduate students"
+how = "Pick up a bicycle and return it to any designated bike point on campus."
+source = "https://www.unesc.net/en/sou-estudante-graduacao"
+checked = 2026-12-31
+found_by = "script"

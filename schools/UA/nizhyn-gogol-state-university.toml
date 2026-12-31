@@ -1,0 +1,23 @@
+name = "Nizhyn Gogol State University"
+country = "UA"
+website = "http://www.ndu.edu.ua/"
+
+[[offers]]
+name = "Counselling (Психологічна служба)"
+category = "health"
+summary = "Free psychological help, consultations, and trainings for university students and staff."
+who = "Nizhyn Gogol State University students and staff"
+how = "Call (068)8052515 or (096)6887631, or visit room 321 daily."
+source = "https://www.ndu.edu.ua/index.php/ua/psikhologichna-sluzhba/pro-nas-ps-sluzba"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Legal help (Юридична консультативна служба)"
+category = "other"
+summary = "Free legal consultations from the university's Legal Advisory Service."
+who = "Nizhyn Gogol State University students and staff"
+how = "Call or message +38067 296 74 99 on Telegram or Viber."
+source = "https://www.ndu.edu.ua/index.php/ua/yurydychna-konsultatyvna-sluzhba/pro-sluzhbu"
+checked = 2026-12-31
+found_by = "script"

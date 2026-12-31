@@ -1,0 +1,34 @@
+name = "Yorkville University"
+country = "CA"
+website = "https://www.yorkvilleu.ca/"
+
+[[offers]]
+name = "Devant career support portal"
+category = "career"
+summary = "Free access to Devant with Get Hired Master Class, weekly live workshops, Q&A with immigration lawyers, AI resume builders, and mock interviews."
+who = "International students at Yorkville University"
+how = "Contact Career Services at careerservices.myyu.ca/contact/ to register."
+limits = "International students only."
+source = "https://www.yorkvilleu.ca/resources/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling (Homewood Health)"
+category = "health"
+summary = "Free, confidential 24/7 phone and online mental health support and counseling services via Homewood Health."
+who = "Yorkville University students and employees. Immediate family members can use counselling."
+how = "Call 1-800-663-1142 or register at homeweb.ca."
+source = "https://www.yorkvilleu.ca/resources/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Microsoft Office 365 license provided as part of enrollment."
+who = "Enrolled Yorkville University students"
+limits = "Included as part of program enrollment."
+source = "https://www.yorkvilleu.ca/resources/"
+checked = 2026-12-31
+found_by = "script"

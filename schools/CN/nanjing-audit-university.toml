@@ -1,0 +1,23 @@
+name = "Nanjing Audit University"
+country = "CN"
+website = "http://www.nau.edu.cn"
+
+[[offers]]
+name = "Windows"
+category = "software"
+summary = "Free genuine Microsoft Windows software for students and staff."
+who = "All enrolled Nanjing Audit University students and staff"
+how = "Access via the university IT portal (VPN required off-campus for activation)."
+source = "https://www.nau.edu.cn:443/5821/list.htm"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Microsoft Office"
+category = "software"
+summary = "Free genuine Microsoft Office suite for students and staff."
+who = "All enrolled Nanjing Audit University students and staff"
+how = "Access via the university IT portal (VPN required off-campus for activation)."
+source = "https://www.nau.edu.cn:443/5821/list.htm"
+checked = 2026-12-31
+found_by = "script"

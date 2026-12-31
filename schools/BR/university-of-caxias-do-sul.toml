@@ -1,0 +1,14 @@
+name = "University of Caxias do Sul"
+country = "BR"
+website = "http://www.ucs.br"
+
+[[offers]]
+name = "Campus shuttle (Transporte Gratuito)"
+category = "transport"
+summary = "Free shuttle bus operating within Cidade Universitária Monday through Friday from the UCS access roundabout."
+who = "University students and campus users"
+how = "Board at the UCS access roundabout (in front of the waterfall) according to posted times."
+limits = "Monday–Friday only. No service during holiday recess Dec 19, 2026–Jan 27, 2027; special holiday schedule starts Jan 28, 2027."
+source = "https://www.ucs.br/site/vida-academica/transporte-gratuito/"
+checked = 2026-12-31
+found_by = "script"

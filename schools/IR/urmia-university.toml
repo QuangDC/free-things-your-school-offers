@@ -1,0 +1,44 @@
+name = "Urmia University"
+country = "IR"
+website = "https://www.urmia.ac.ir/"
+
+[[offers]]
+name = "IThenticate"
+category = "software"
+summary = "Free off-campus access to iThenticate plagiarism checking software."
+who = "Urmia University users"
+how = "Access from outside the university via the central library portal."
+source = "https://cl.urmia.ac.ir/fa"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Grammarly"
+category = "software"
+summary = "Free off-campus access to Grammarly for English writing and editing assistance."
+who = "Urmia University users"
+how = "Access from outside the university via the central library portal."
+source = "https://cl.urmia.ac.ir/fa"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Gigalib"
+category = "library"
+summary = "Free off-campus access to the Gigalib digital library of articles, books, and theses."
+who = "Urmia University users"
+how = "Access from outside the university via the central library portal."
+source = "https://cl.urmia.ac.ir/fa"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free, private, and confidential year-round individual counselling, groups, workshops, and self-help resources."
+who = "All national and international Urmia University students"
+how = "Book an in-person appointment with the Urmia University Counselling Service."
+limits = "In-person sessions only."
+source = "https://urmia.ac.ir/en/page/350/counseling-services"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,13 @@
+name = "Chikushi Jogakuen University"
+country = "JP"
+website = "http://www.chikushi-u.ac.jp/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Microsoft 365 Office suite for use on campus and at home."
+who = "Chikushi Jogakuen University students"
+limits = "Up to 5 personal computers per student."
+source = "https://www.chikushi-u.ac.jp/life/map/it/"
+checked = 2026-12-31
+found_by = "script"

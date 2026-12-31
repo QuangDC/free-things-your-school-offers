@@ -1,0 +1,14 @@
+name = "Sumer University"
+country = "IQ"
+website = "https://uos.edu.iq/"
+
+[[offers]]
+name = "Medical care (الخدمات الطبية)"
+category = "health"
+summary = "Free medical treatment, first aid, and primary healthcare at university clinics, with referrals to local hospitals if needed."
+who = "All domestic and international Sumer University students"
+how = "For a medical appointment, email or call the main-campus health centre. First aid is available in university buildings and residences."
+limits = "No health insurance required; emergency cases are referred to Dhi Qar hospitals."
+source = "https://uos.edu.iq/life/medic.aspx"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,23 @@
+name = "Central Asian University of Environmental and Climate Change Studies (Green University)"
+country = "UZ"
+website = "https://greenuniversity.uz/"
+
+[[offers]]
+name = "English language courses"
+category = "learning"
+summary = "Free English language courses to improve students' communication skills."
+who = "Students at Green University"
+how = "Participate through the university's Clubs & Free Courses program."
+source = "https://greenuniversity.uz/club-courses"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "IT courses"
+category = "learning"
+summary = "Free Information Technology (IT) courses to improve students' digital literacy."
+who = "Students at Green University"
+how = "Participate through the university's Clubs & Free Courses program."
+source = "https://greenuniversity.uz/club-courses"
+checked = 2026-12-31
+found_by = "script"

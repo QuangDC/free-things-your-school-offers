@@ -1,10 +1,11 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Bahrain
 
-**8 offers · 5 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**9 offers · 6 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
+- **[Ahlia University](BH/ahlia-university.md)** · 1 offer, 1 software and subscriptions
 - **[Applied Science University](BH/applied-science-university.md)** · 1 offer
 - **[Gulf University](BH/gulf-university.md)** · 2 offers, 2 software and subscriptions
 - **[Kingdom University](BH/kingdom-university.md)** · 1 offer

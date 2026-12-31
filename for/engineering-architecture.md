@@ -3,7 +3,7 @@
 
 **Good for:** Drawing and testing parts and buildings, making prototypes.
 
-242 offers · 168 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+254 offers · 177 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -164,9 +164,22 @@
 - **Huazhong University of Science and Technology**: [MATLAB](http://ncc.hust.edu.cn/sjyyyfw/fwlb/rjzbh.htm) 🤖
 - **Xi'an Jiaotong University**: [MATLAB](https://nic.xjtu.edu.cn/xxhjs/jcyyfw/xyzbhfwpt.htm) 🤖
 
-## Finland · 1 school
+## Colombia · 1 school
+
+- **Universidad de San Buenaventura**: [MATLAB training](https://www.usbbog.edu.co/matlab/) 🤖
+
+## Czechia · 1 school
+
+- **Technical University of Liberec**: [MATLAB](https://www.tul.cz/studenti/sluzby-studentum/) 🤖, [Simulink](https://www.tul.cz/studenti/sluzby-studentum/) 🤖
+
+## Egypt · 1 school
+
+- **Alamein International University**: [MATLAB](https://aiu.edu.eg/matlab/) 🤖, [Simulink](https://aiu.edu.eg/matlab/) 🤖
+
+## Finland · 2 schools
 
 - **Aalto University**: [MATLAB](https://www.aalto.fi/en/services/free-software-for-home-computers) 🤖
+- **South Eastern Finland University of Applied Sciences**: [Autodesk software](https://www.xamk.fi/koulutus/opiskelijalle/uusi-opiskelija/oman-tietokoneen-laitesuositus/) 🤖
 
 ## Germany · 14 schools
 
@@ -203,8 +216,9 @@
 
 - **University of Salerno**: [MATLAB](https://web.unisa.it/servizi-on-line/matlab-x-unisa) 🤖, [Simulink](https://web.unisa.it/servizi-on-line/matlab-x-unisa) 🤖
 
-## Japan · 6 schools
+## Japan · 7 schools
 
+- **Kaishi Professional University**: [Makerspace (KAISHI LAB)](https://kaishi-pu.ac.jp/kaishi-lab/) 🤖
 - **Kwansei Gakuin University**: [MATLAB](https://ict.kwansei.ac.jp/guide/site_license/2907510/) 🤖
 - **Meiji University**: [MATLAB](https://www.meiji.ac.jp/isc/matlab/index.html) 🤖
 - **Niigata University**: [MATLAB](https://www.cais.niigata-u.ac.jp/service/software/matlab/) 🤖
@@ -225,6 +239,14 @@
 
 - **University of Nigeria**: [MATLAB](https://www.unn.edu.ng/libraries/online-resources-2/) 🤖
 
+## Norway · 1 school
+
+- **Oslo Metropolitan University**: [MATLAB](https://student.oslomet.no/programvare) 🤖
+
+## Poland · 1 school
+
+- **Agricultural University of Kraków**: [MATLAB](https://urk.edu.pl/student/systemy-informatyczne-dla-studentow) 🤖, [Simulink](https://urk.edu.pl/student/systemy-informatyczne-dla-studentow) 🤖
+
 ## Portugal · 2 schools
 
 - **Universidade do Algarve**: [MATLAB](https://www.ualg.pt/en/software-and-applications) 🤖
@@ -239,9 +261,10 @@
 
 - **Ngee Ann Polytechnic**: [Makers' Academy makerspace](https://www.np.edu.sg/student-life/the-sandbox-technology-innovation-entrepreneurship/makers-academy) 🤖
 
-## South Korea · 1 school
+## South Korea · 2 schools
 
 - **Dankook University**: [MATLAB & Simulink](https://dankook.ac.kr/web/it4u/-20) 🤖
+- **Seoul National University**: [MATLAB](https://www.snu.ac.kr/campuslife/aid/it) 🤖
 
 ## Spain · 1 school
 
@@ -256,3 +279,7 @@
 
 - **Celal Bayar University**: [MATLAB](https://www.mcbu.edu.tr:443/Sayfa/matlab) 🤖
 - **Hitit University**: [MATLAB](https://hitit.edu.tr/tr/bidb/matlab-akademik-kampus-lisansi) 🤖
+
+## Ukraine · 1 school
+
+- **Khmelnytskyi National University**: [SOLIDWORKS certification exams](https://khmnu.edu.ua/en/nash-universytet-lider-mizhnarodnoyi-sertyfikacziyi-solidworks-sered-zvo-ukrayiny-u-grudni-studenty-otrymaly-shhe-12-mizhnarodnyh-sertyfikativ/) 🤖

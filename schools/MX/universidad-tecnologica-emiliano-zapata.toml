@@ -1,0 +1,14 @@
+name = "Universidad Tecnológica Emiliano Zapata"
+country = "MX"
+website = "http://www.utez.edu.mx/"
+
+[[offers]]
+name = "Reproductive health and contraceptives"
+category = "health"
+summary = "Free contraceptives, condoms, and personalized STI/contraceptive counselling via the UTEZ/IMSS reproductive health module."
+who = "UTEZ students"
+how = "Visit the UTEZ/IMSS reproductive health module held on campus on the first Wednesday of each month."
+limits = "Module operates on the first Wednesday of each month."
+source = "https://www.utez.edu.mx/servicios-medicos/"
+checked = 2026-12-31
+found_by = "script"

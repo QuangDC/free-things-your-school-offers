@@ -1,0 +1,14 @@
+name = "Fırat University"
+country = "TR"
+website = "http://www.firat.edu.tr/"
+
+[[offers]]
+name = "Meals (Yemek Bursu)"
+category = "food"
+summary = "Free dining hall meals for students facing financial hardship, awarded each semester."
+who = "Firat University students without financial means"
+how = "Apply through the Yemek Bursu Online Application System."
+limits = "Allocated each academic term (semesterly)."
+source = "https://bilgiislemdb.firat.edu.tr/tr/page/20099"
+checked = 2026-12-31
+found_by = "script"

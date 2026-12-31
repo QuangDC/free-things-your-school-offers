@@ -1,0 +1,14 @@
+name = "University of National Education"
+country = "ID"
+website = "http://www.undiknas.ac.id/"
+
+[[offers]]
+name = "Student health care"
+category = "health"
+summary = "The campus clinic provides standard health care and treatment at no cost."
+who = "Students actively registered for the current semester."
+how = "Visit the Undiknas campus clinic during service hours."
+limits = "Clinic service is available Monday to Friday, 8:00–11:00."
+source = "https://undiknas.ac.id/poliklinik-pelayanan-kesehatan/"
+checked = 2026-12-31
+found_by = "script"
