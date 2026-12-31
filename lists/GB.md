@@ -1,13 +1,13 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # United Kingdom
 
-**517 offers · 169 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**516 offers · 169 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
 - **[Abertay University Dundee](GB/abertay-university-dundee.md)** · 5 offers, 1 software and subscriptions
 - **[Anglia Ruskin University](GB/anglia-ruskin-university.md)** · 3 offers, 2 software and subscriptions
-- **[Arden University](GB/arden-university.md)** · 4 offers, 1 software and subscriptions
+- **[Arden University](GB/arden-university.md)** · 3 offers
 - **[Arts University Plymouth](GB/arts-university-plymouth.md)** · 3 offers
 - **[Bangor University](GB/bangor-university.md)** · 2 offers, 1 software and subscriptions
 - **[Barnsley College](GB/barnsley-college.md)** · 1 offer

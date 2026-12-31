@@ -31,13 +31,3 @@ how = "Access via Arden's Learning Success Hub."
 source = "https://arden.ac.uk/knowledge-base/student-life/what-support-can-you-expect-at-arden"
 checked = 2026-12-31
 found_by = "script"
-
-[[offers]]
-name = "Togetherall"
-category = "health"
-summary = "24/7 online mental health community and professional support portal for anxiety, depression, stress, and isolation."
-who = "All Arden University students"
-how = "Access online via Arden's Togetherall partnership."
-source = "https://arden.ac.uk/knowledge-base/student-life/food-health-lifestyle/5-top-tips-students-worried-about-mental-health"
-checked = 2026-12-31
-found_by = "script"

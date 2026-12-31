@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # United States
 
-**5007 offers · 1617 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**5004 offers · 1616 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
@@ -184,7 +184,6 @@ Press a school to see what it offers, sorted by field of study.
 - **[California University of Science and Medicine](US/california-university-of-science-and-medicine.md)** · 1 offer
 - **[Calvary University](US/calvary-university.md)** · 1 offer
 - **[Calvin University](US/calvin-university.md)** · 2 offers, 1 software and subscriptions
-- **[Cambridge College](US/cambridge-college.md)** · 1 offer
 - **[Camden County College](US/camden-county-college.md)** · 3 offers, 1 software and subscriptions
 - **[Cameron University](US/cameron-university.md)** · 4 offers, 1 software and subscriptions
 - **[Campbell University](US/campbell-university.md)** · 2 offers, 1 software and subscriptions
@@ -727,7 +726,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[Madison Area Technical College](US/madison-area-technical-college.md)** (Madison College) · 10 offers, 4 software and subscriptions
 - **[Madonna University](US/madonna-university.md)** · 1 offer
 - **[Maine College of Art & Design](US/maine-college-of-art-design.md)** · 1 offer, 1 software and subscriptions
-- **[Maine Maritime Academy](US/maine-maritime-academy.md)** · 2 offers, 1 software and subscriptions
+- **[Maine Maritime Academy](US/maine-maritime-academy.md)** · 1 offer
 - **[Malone University](US/malone-university.md)** · 1 offer
 - **[Manchester Community College NH](US/manchester-community-college-nh.md)** · 2 offers
 - **[Manchester University](US/manchester-university.md)** · 2 offers
@@ -752,7 +751,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[Maryville University](US/maryville-university.md)** · 4 offers, 2 software and subscriptions
 - **[Marywood University](US/marywood-university.md)** · 3 offers, 2 software and subscriptions
 - **[Massachusetts Bay Community College](US/massachusetts-bay-community-college.md)** · 4 offers, 2 software and subscriptions
-- **[Massachusetts College of Art and Design](US/massachusetts-college-of-art-and-design.md)** · 8 offers, 6 software and subscriptions
+- **[Massachusetts College of Art and Design](US/massachusetts-college-of-art-and-design.md)** · 7 offers, 5 software and subscriptions
 - **[Massachusetts College of Liberal Arts](US/massachusetts-college-of-liberal-arts.md)** · 2 offers
 - **[Massachusetts Institute of Technology](US/massachusetts-institute-of-technology.md)** · 5 offers, 3 software and subscriptions
 - **[Massachusetts Maritime Academy](US/massachusetts-maritime-academy.md)** · 3 offers

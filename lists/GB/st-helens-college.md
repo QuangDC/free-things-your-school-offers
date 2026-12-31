@@ -7,7 +7,7 @@
 
 ## Getting around · 1
 
-- **[Merseytravel Solo bus pass](https://www.sthelens.ac.uk/student-support/financial-support/ways-we-can-help/)**: Annual Merseytravel Solo bus pass usable every weekday during term time. Aged 16-18 on a full-time course; weekdays during term time only; replacement passes cost extra. Provided by the college; see Student Support Funds Policy. *For: Full-time students aged 16-18.* Checked 2026-12-31 ✅ 🤖
+- **[Merseytravel Solo bus pass](https://www.sthelens.ac.uk/student-support/financial-support/ways-we-can-help/)**: Annual Merseytravel Solo bus pass usable every weekday during term time. Aged 16-18 on a full-time course; weekdays in term time only; conditions in the Student Support Funds Policy. Provided by the college; see Student Support Funds Policy. *For: Full-time students aged 16-18.* Checked 2026-12-31 ✅ 🤖
 
 ## Food · 1
 

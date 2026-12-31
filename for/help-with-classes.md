@@ -3,7 +3,7 @@
 
 **Good for:** Someone to explain a hard subject, free courses, exam practice.
 
-1219 offers · 1079 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+1218 offers · 1078 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -20,7 +20,7 @@
 - [AlgoExpert questions](https://education.github.com/pack): Practice questions for programming job interviews.
 - [AWS Educate](https://aws.amazon.com/education/awseducate/): Free cloud and AI lessons with hands-on labs from Amazon.
 
-## United States · 823 schools
+## United States · 822 schools
 
 - **Adelphi University**: [LinkedIn Learning video courses](https://www.adelphi.edu/it-services/linkedin-learning/) 🤖
 - **Adirondack Community College**: [Tutoring](https://www.sunyacc.edu/student-success/academic-support/tutoring) 🤖
@@ -111,7 +111,6 @@
 - **California State University, San Bernardino**: [Over 300 online practice exams (HETS)](https://www.csusb.edu/its/software/student-software) 🤖
 - **California State University, San Marcos**: [Tutoring](https://www.csusm.edu/lts/nettutor.html) 🤖, [Coursera](https://www.csusm.edu/coba/employers/students/coursera_access.html) 🤖
 - **Calvary University**: [Tutoring](https://www.calvary.edu/student-affairs/resources/) 🤖
-- **Cambridge College**: [Tutoring (tutores profesionales gratuitos)](https://www.cambridgecollege.edu/es/vida-en-cc) 🤖
 - **Camden County College**: [Tutoring](https://www.camdencc.edu/student_life/student-services/tutoring-center/) 🤖
 - **Cameron University**: [Tutoring](https://www.cameron.edu/tutoring) 🤖
 - **Campbellsville University**: [Tutoring](https://www.campbellsville.edu/academics/academic-affairs/basc/tutoring-writing-center.html) 🤖

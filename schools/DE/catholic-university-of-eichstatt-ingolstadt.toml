@@ -44,14 +44,3 @@ limits = "Up to 5 devices; 100 GB OneDrive (reduced from 1 TB); active only duri
 source = "https://www.ku.de/rechenzentrum/it-services/hard-und-software/software/microsoft-office-365"
 checked = 2026-12-31
 found_by = "script"
-
-[[offers]]
-name = "Sophos Antivirus"
-category = "software"
-summary = "Antivirus software licensed under a Bavarian state agreement for installation on private devices."
-who = "KU students and staff"
-how = "Download at www.ku.de/urz/sophos/ using your user ID and LDAP password."
-limits = "Private or study use only (not commercial)."
-source = "https://www.ku.de/en/rechenzentrum/it-services/hard-und-software/software/antivirus-software"
-checked = 2026-12-31
-found_by = "script"

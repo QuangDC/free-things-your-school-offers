@@ -11,4 +11,4 @@
 
 ## Health, counselling and gym · 1
 
-- **[Campus gym](https://www.myerscough.ac.uk/students/accommodation/)**: Complimentary gym membership for residential students living on campus. Residential students. Included with residential accommodation. *For: Myerscough College residential students.* Checked 2026-12-31 ✅ 🤖
+- **[Campus gym](https://www.myerscough.ac.uk/students/accommodation/)**: Complimentary gym membership for residential students living on campus. Only for students living in (paid) on-campus accommodation. Included with residential accommodation. *For: Myerscough College residential students.* Checked 2026-12-31 ✅ 🤖

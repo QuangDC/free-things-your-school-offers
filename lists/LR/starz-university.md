@@ -7,8 +7,8 @@
 
 ## Health, counselling and gym · 1
 
-- **[Campus health clinic](https://starzit.com/bachelor-of-information-technology/)**: On-campus health clinic services for students. Visit the on-campus health clinic. *For: Starz University students.* Checked 2026-12-31 ✅ 🤖
+- **[Campus health clinic](https://starzit.com/bachelor-of-information-technology/)**: On-campus health clinic services for students. Visit the on-campus health clinic. *For: Starz University IT degree students (listed on the BIT programme page).* Checked 2026-12-31 ✅ 🤖
 
 ## Finding a job · 1
 
-- **[Career Development Center training](https://starzit.com/bachelor-of-information-technology/)**: Career advisory and free training offered through the university's Career Development Center. Contact or visit the Career Development Center. *For: Starz University students.* Checked 2026-12-31 ✅ 🤖
+- **[Career Development Center training](https://starzit.com/bachelor-of-information-technology/)**: Career advisory and free training offered through the university's Career Development Center. Contact or visit the Career Development Center. *For: Starz University IT degree students (listed on the BIT programme page).* Checked 2026-12-31 ✅ 🤖

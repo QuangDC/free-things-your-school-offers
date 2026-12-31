@@ -7,4 +7,4 @@
 
 ## Books and library · 1
 
-- **[Libby](https://www.harper-adams.ac.uk/university-life/library/9/databases/)**: Borrow ebooks and audiobooks from the university library online or via the Libby app on multiple devices. 1-week loan period; up to 3 books at a time. Log in via OpenAthens with Harper Adams University credentials. *For: Harper Adams University students and staff.* Checked 2026-12-31 ✅ 🤖
+- **[Libby](https://www.harper-adams.ac.uk/university-life/library/9/databases/)**: Borrow ebooks and audiobooks from the university library online or via the Libby app on multiple devices. 1-week loan period; up to 3 books at a time. Borrow online or download the Libby app. *For: Harper Adams University students and staff.* Checked 2026-12-31 ✅ 🤖

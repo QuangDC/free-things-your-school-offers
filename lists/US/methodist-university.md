@@ -13,12 +13,12 @@ Details for each one are under its field below.
 
 ## Engineering and architecture · 2
 
-- **[MATLAB](https://www.methodist.edu/offices-services/its/laptops/)**: Engineering software available to download for free for students. Download via Methodist University IT Services. *For: Methodist University students.* Also for: Science, maths and data. Checked 2026-12-31 ❔ 🤖
-- **[SOLIDWORKS](https://www.methodist.edu/offices-services/its/laptops/)**: 3D CAD engineering software available to download for free for students. Windows only (or Mac with Windows installed) with approved graphics card. Download via Methodist University IT Services. *For: Methodist University students.* Checked 2026-12-31 ❔ 🤖
+- **[MATLAB](https://www.methodist.edu/offices-services/its/laptops/)**: Engineering software available to download for free for students. Download via Methodist University IT Services. *For: Methodist University engineering students.* Also for: Science, maths and data. Checked 2026-12-31 ❔ 🤖
+- **[SOLIDWORKS](https://www.methodist.edu/offices-services/its/laptops/)**: 3D CAD engineering software available to download for free for students. Windows only (or Mac with Windows installed) with approved graphics card. Download via Methodist University IT Services. *For: Methodist University engineering students.* Checked 2026-12-31 ❔ 🤖
 
 ## Science, maths and data · 1
 
-- **[Minitab](https://www.methodist.edu/offices-services/its/laptops/)**: Statistical analysis software available to download for free for students. Newest versions download on Windows only; Mac users may use online platform. Download via Methodist University IT Services. *For: Methodist University students.* Checked 2026-12-31 ❔ 🤖
+- **[Minitab](https://www.methodist.edu/offices-services/its/laptops/)**: Statistical analysis software available to download for free for students. Newest versions download on Windows only; Mac users may use online platform. Download via Methodist University IT Services. *For: Methodist University engineering students.* Checked 2026-12-31 ❔ 🤖
 
 ## Papers, notes and storage · 2
 
@@ -27,4 +27,4 @@ Details for each one are under its field below.
 
 ## Everything else · 1
 
-- **[3DSSPP](https://www.methodist.edu/offices-services/its/laptops/)**: Biomechanics engineering software available to download for free for students. Windows only (or Mac with Windows installed). Download via Methodist University IT Services. *For: Methodist University students.* Checked 2026-12-31 ❔ 🤖
+- **[3DSSPP](https://www.methodist.edu/offices-services/its/laptops/)**: Biomechanics engineering software available to download for free for students. Windows only (or Mac with Windows installed). Download via Methodist University IT Services. *For: Methodist University engineering students.* Checked 2026-12-31 ❔ 🤖

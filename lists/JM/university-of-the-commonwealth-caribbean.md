@@ -13,4 +13,4 @@ Details for each one are under its field below.
 
 ## AI tools · 1
 
-- **[Institutional AI tools](https://www.ucc.edu.jm/node/3199)**: Access to artificial intelligence tools provided through UCC's institutional AI initiative. Access through UCC's institutional AI initiative. *For: Students, corporate learners, faculty, and staff.* Checked 2026-12-31 ✅ 🤖
+- **[Institutional AI tools](https://www.ucc.edu.jm/node/3199)**: AI tools from UCC's institutional AI initiative; the university says access is being extended to students at no extra cost. Access through UCC's institutional AI initiative. *For: Students, corporate learners, faculty, and staff.* Checked 2026-12-31 ✅ 🤖

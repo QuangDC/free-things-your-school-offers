@@ -7,7 +7,7 @@
 
 ## Papers, notes and storage · 1
 
-- **[Microsoft Office Specialist exams](https://www.edmonds.edu/programs-and-degrees/areas-of-study/business-and-finance/business-information-technology/microsoft-certification.html)**: Free on-campus Certiport Microsoft Office Specialist certification exams and GMetrix practice access codes. On-campus testing; vouchers provided via 1-credit BSTEC 207 class. Enroll in the 1-credit BSTEC 207 Certification Exams class to receive exam vouchers. *For: Edmonds College students.* Also for: Help with classes. Checked 2026-12-31 ✅ 🤖
+- **[Microsoft Office Specialist exams](https://www.edmonds.edu/programs-and-degrees/areas-of-study/business-and-finance/business-information-technology/microsoft-certification.html)**: Free on-campus Certiport Microsoft Office Specialist certification exams and GMetrix practice access codes. Exam vouchers go to students who enroll in the 1-credit BSTEC 207 class, so tuition or fees for that credit may apply. Enroll in the 1-credit BSTEC 207 Certification Exams class to receive exam vouchers. *For: Edmonds College students.* Also for: Help with classes. Checked 2026-12-31 ✅ 🤖
 
 ## Printing · 1
 

@@ -5,11 +5,11 @@ Your school probably pays for things you never heard about: software, news subsc
 
 **Your school is missing? [Add it](CONTRIBUTING.md).** It takes about five minutes in the browser, and you do not need to know how to code.
 
-**8336 offers · 3240 schools · 127 countries**
+**8329 offers · 3237 schools · 127 countries**
 
-788 offers were read and confirmed on the official page. 7548 are marked 🤖: a script found them and they still need a reader.
+788 offers were read and confirmed on the official page. 7541 are marked 🤖: a script found them and they still need a reader.
 
-Every link was last opened by a script on **2026-12-30**: 6619 pages say in so many words that the offer is free.
+Every link was last opened by a script on **2026-12-30**: 6612 pages say in so many words that the offer is free.
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -19,9 +19,9 @@ Pick a country, then your school. Inside, everything is sorted by field of study
 
 | Country | Schools | Offers |
 |---|---|---|
-| **[United States](lists/US.md)** | 1617 | 5007 |
+| **[United States](lists/US.md)** | 1616 | 5004 |
 | **[Australia](lists/AU.md)** | 41 | 284 |
-| **[United Kingdom](lists/GB.md)** | 169 | 517 |
+| **[United Kingdom](lists/GB.md)** | 169 | 516 |
 | **[Albania](lists/AL.md)** | 2 | 2 |
 | **[Algeria](lists/DZ.md)** | 1 | 1 |
 | **[Antigua & Barbuda](lists/AG.md)** | 1 | 1 |
@@ -34,12 +34,12 @@ Pick a country, then your school. Inside, everything is sorted by field of study
 | **[Belgium](lists/BE.md)** | 15 | 26 |
 | **[Belize](lists/BZ.md)** | 1 | 1 |
 | **[Bermuda](lists/BM.md)** | 1 | 2 |
-| **[Brazil](lists/BR.md)** | 34 | 45 |
+| **[Brazil](lists/BR.md)** | 33 | 44 |
 | **[Bulgaria](lists/BG.md)** | 8 | 8 |
 | **[Burkina Faso](lists/BF.md)** | 1 | 1 |
 | **[Cambodia](lists/KH.md)** | 1 | 1 |
 | **[Cameroon](lists/CM.md)** | 3 | 4 |
-| **[Canada](lists/CA.md)** | 105 | 260 |
+| **[Canada](lists/CA.md)** | 104 | 259 |
 | **[Chile](lists/CL.md)** | 10 | 20 |
 | **[China mainland](lists/CN.md)** | 29 | 50 |
 | **[Colombia](lists/CO.md)** | 8 | 8 |
@@ -61,7 +61,7 @@ Pick a country, then your school. Inside, everything is sorted by field of study
 | **[France](lists/FR.md)** | 74 | 133 |
 | **[Gambia](lists/GM.md)** | 1 | 1 |
 | **[Georgia](lists/GE.md)** | 2 | 2 |
-| **[Germany](lists/DE.md)** | 93 | 211 |
+| **[Germany](lists/DE.md)** | 93 | 210 |
 | **[Ghana](lists/GH.md)** | 1 | 1 |
 | **[Greece](lists/GR.md)** | 13 | 28 |
 | **[Guadeloupe](lists/GP.md)** | 1 | 1 |
@@ -288,19 +288,19 @@ Details for each one are under its field below.
 
 | Need | Good for | Offers | Schools |
 |---|---|---|---|
-| **[Papers, notes and storage](for/office-notes-storage.md)** | Writing essays, making slides, keeping files safe. Useful in every field. | 1291 | 1106 |
+| **[Papers, notes and storage](for/office-notes-storage.md)** | Writing essays, making slides, keeping files safe. Useful in every field. | 1289 | 1105 |
 | **[AI tools](for/ai-tools.md)** | Explaining, summarising, coding help. Check your course rules first. | 122 | 111 |
 | **[Laptops and equipment to borrow](for/laptops-equipment.md)** | When yours breaks, or you never had one. | 686 | 565 |
-| **[Help with classes](for/help-with-classes.md)** | Someone to explain a hard subject, free courses, exam practice. | 1219 | 1079 |
+| **[Help with classes](for/help-with-classes.md)** | Someone to explain a hard subject, free courses, exam practice. | 1218 | 1078 |
 | **[Books and library](for/books-library.md)** | Textbooks, articles and databases you would otherwise pay for. | 244 | 230 |
 | **[Printing](for/printing.md)** | Paper pages, posters and 3D prints. | 223 | 221 |
 | **[Getting around](for/getting-around.md)** | Buses, trains, shuttles, bikes and safe rides home. | 458 | 443 |
 | **[Food](for/food.md)** | Groceries and meals when money is short. | 433 | 418 |
-| **[Health, counselling and gym](for/health.md)** | Someone to talk to, check-ups, a place to exercise, period products. | 1877 | 1543 |
+| **[Health, counselling and gym](for/health.md)** | Someone to talk to, check-ups, a place to exercise, period products. | 1875 | 1543 |
 | **[Finding a job](for/job-hunting.md)** | Clothes for the interview, photos, skills for your CV. | 413 | 383 |
 | **[Legal, tax and money help](for/legal-tax-money.md)** | Trouble with a landlord, a contract, a tax form or a bill. | 150 | 138 |
 | **[Museums, films, sport and fun](for/fun-culture.md)** | Cheap ways to have a good weekend. | 124 | 106 |
-| **[Everything else](for/other.md)** | Wi-Fi, laundry, child care and other things that fit nowhere else. | 476 | 355 |
+| **[Everything else](for/other.md)** | Wi-Fi, laundry, child care and other things that fit nowhere else. | 474 | 353 |
 
 One offer can be in several groups.
 

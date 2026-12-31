@@ -36,17 +36,6 @@ checked = 2026-12-31
 found_by = "script"
 
 [[offers]]
-name = "Microsoft Office"
-category = "software"
-summary = "Microsoft Office desktop applications (Word, Excel, PowerPoint)."
-who = "Students, faculty, and staff"
-how = "Access on campus computer labs or via MassArt licensing."
-limits = "Service portal notes students use it in campus computer labs; OneDrive/365 apps not supported."
-source = "https://massart.edu/academics/technology/services/"
-checked = 2026-12-31
-found_by = "script"
-
-[[offers]]
 name = "LinkedIn Learning"
 category = "learning"
 summary = "Online video training platform covering Adobe, Autodesk, Microsoft Office, and business skills."

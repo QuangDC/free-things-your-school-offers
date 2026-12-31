@@ -13,7 +13,7 @@ Details for each one are under its field below.
 
 ## Food · 1
 
-- **[Meals](https://www.southstaffs.ac.uk/learner-services/student-finance/)**: Free Meals in Further Education for eligible full-time students. Must meet residency criteria and receive (or have parents receiving) Universal Credit or Immigration & Asylum Act Part VI support. Apply through learner services / student finance. *For: 16–19 year olds (or 24+ with EHCP) meeting residency and benefit criteria.* Checked 2026-12-31 ✅ 🤖
+- **[Meals](https://www.southstaffs.ac.uk/learner-services/student-finance/)**: Free Meals in Further Education for eligible students. Must meet residency criteria and receive (or have parents receiving) Universal Credit or Immigration & Asylum Act Part VI support. Apply through learner services / student finance. *For: 16–19 year olds (or 24+ with EHCP) meeting residency and benefit criteria.* Checked 2026-12-31 ✅ 🤖
 
 ## Health, counselling and gym · 1
 

@@ -18,13 +18,13 @@ category = "printing"
 summary = "Cross-campus printing access and wireless printing for mobile users in select labs."
 who = "Chowan University students."
 how = "Print wirelessly from a laptop to printers in Whitaker Library and McSweeney Hall or campus labs."
-limits = "500 free pages per year."
+limits = "$40 print credit a year (500 pages at base rate); color costs extra; more credit can be bought."
 source = "https://www.chowan.edu/academics/academicaffairs/information-technology/"
 checked = 2026-12-31
 found_by = "script"
 
 [[offers]]
-name = "Microsoft 365"
+name = "Microsoft Office"
 category = "software"
 summary = "Microsoft Office Professional Plus 2016 available to all registered students at no cost."
 who = "All registered Chowan University students."

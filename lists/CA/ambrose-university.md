@@ -11,4 +11,4 @@
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://ambrose.edu/student-services/counselling-services/)**: On-campus counselling sessions available each semester from start of classes until final exams. 7 free sessions per academic year; must be registered in the semester. Book an appointment online; Room L2098. *For: Registered Ambrose University students.* Checked 2026-12-31 ✅ 🤖
+- **[Counselling](https://ambrose.edu/student-services/counselling-services/)**: On-campus counselling sessions available each semester from start of classes until final exams. 7 free sessions a year, booked every other week; must be registered that semester; late cancellations may incur a no-show fee. Book an appointment online; Room L2098. *For: Registered Ambrose University students.* Checked 2026-12-31 ✅ 🤖

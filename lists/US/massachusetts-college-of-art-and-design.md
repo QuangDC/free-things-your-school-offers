@@ -1,13 +1,13 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Massachusetts College of Art and Design
 
-**8 offers** · [School website](http://www.massart.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/massachusetts-college-of-art-and-design.toml)
+**7 offers** · [School website](http://www.massart.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/massachusetts-college-of-art-and-design.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 6
+## Software and subscriptions · 5
 
-[Adobe Creative Cloud](https://massart.edu/academics/technology/services/), [Google Workspace](https://massart.edu/academics/technology/services/), [Headspace](https://massart.edu/student-life/health-and-well-being/mental-health-counseling/#faqs), [LinkedIn Learning](https://massart.edu/academics/technology/services/), [Microsoft Office](https://massart.edu/academics/technology/services/), [Zoom](https://massart.edu/academics/technology/services/)
+[Adobe Creative Cloud](https://massart.edu/academics/technology/services/), [Google Workspace](https://massart.edu/academics/technology/services/), [Headspace](https://massart.edu/student-life/health-and-well-being/mental-health-counseling/#faqs), [LinkedIn Learning](https://massart.edu/academics/technology/services/), [Zoom](https://massart.edu/academics/technology/services/)
 
 Details for each one are under its field below.
 
@@ -18,10 +18,6 @@ Details for each one are under its field below.
 ## Business, economics and marketing · 1
 
 - **[LinkedIn Learning](https://massart.edu/academics/technology/services/)**: Online video training platform covering Adobe, Autodesk, Microsoft Office, and business skills. While attending MassArt. Sign in through MassArt's licensing access. *For: Students, faculty, and staff.* Also for: Help with classes, Finding a job. Checked 2026-12-31 ❔ 🤖
-
-## Papers, notes and storage · 1
-
-- **[Microsoft Office](https://massart.edu/academics/technology/services/)**: Microsoft Office desktop applications (Word, Excel, PowerPoint). Service portal notes students use it in campus computer labs; OneDrive/365 apps not supported. Access on campus computer labs or via MassArt licensing. *For: Students, faculty, and staff.* Checked 2026-12-31 ✅ 🤖
 
 ## Health, counselling and gym · 3
 

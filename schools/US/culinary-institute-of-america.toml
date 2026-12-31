@@ -8,6 +8,7 @@ category = "health"
 summary = "Confidential individual counseling, crisis intervention, and off-campus referrals through CAPS."
 who = "CIA students (California campus)"
 how = "Contact the CAPS office."
+limits = "California (Greystone) campus; open only when classes are in session (closed summer and winter breaks)."
 source = "https://www.ciachef.edu/cia-california-counseling-and-psychological-services/"
 checked = 2026-12-31
 found_by = "script"

@@ -1,14 +1,14 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Germany
 
-**211 offers · 93 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**210 offers · 93 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
 - **[AKAD University](DE/akad-university.md)** · 2 offers, 1 software and subscriptions
 - **[Carl von Ossietzky Universität Oldenburg](DE/carl-von-ossietzky-universitat-oldenburg.md)** · 1 offer
 - **[Catholic University of Applied Social Sciences](DE/catholic-university-of-applied-social-sciences.md)** · 1 offer, 1 software and subscriptions
-- **[Catholic University of Eichstätt-Ingolstadt](DE/catholic-university-of-eichstatt-ingolstadt.md)** · 5 offers, 5 software and subscriptions
+- **[Catholic University of Eichstätt-Ingolstadt](DE/catholic-university-of-eichstatt-ingolstadt.md)** · 4 offers, 4 software and subscriptions
 - **[Cologne University of Catholic Theology](DE/cologne-university-of-catholic-theology.md)** · 1 offer
 - **[Constructor University](DE/constructor-university.md)** · 1 offer
 - **[Duale Hochschule Baden-Württemberg Heidenheim](DE/duale-hochschule-baden-wurttemberg-heidenheim.md)** · 2 offers, 2 software and subscriptions

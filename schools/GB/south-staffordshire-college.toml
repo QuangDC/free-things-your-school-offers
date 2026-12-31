@@ -15,7 +15,7 @@ found_by = "script"
 [[offers]]
 name = "Meals"
 category = "food"
-summary = "Free Meals in Further Education for eligible full-time students."
+summary = "Free Meals in Further Education for eligible students."
 who = "16–19 year olds (or 24+ with EHCP) meeting residency and benefit criteria"
 how = "Apply through learner services / student finance."
 limits = "Must meet residency criteria and receive (or have parents receiving) Universal Credit or Immigration & Asylum Act Part VI support."

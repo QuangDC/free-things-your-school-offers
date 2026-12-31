@@ -7,4 +7,4 @@
 
 ## Health, counselling and gym · 1
 
-- **[Campus gym (Installations sportives)](https://www.cegepdrummond.ca/vie-etudiante/)**: Access to fitness room, spin room, two gyms, and organized/drop-in sports like badminton, yoga, and volleyball. Use the campus sports facilities or register for activities. *For: Students.* Checked 2026-12-31 ✅ 🤖
+- **[Campus gym (Installations sportives)](https://www.cegepdrummond.ca/vie-etudiante/)**: Free use of sports facilities, including a fitness room, spin room and two gymnasiums. Use the campus sports facilities or register for activities. *For: Students.* Checked 2026-12-31 ✅ 🤖

@@ -7,4 +7,4 @@
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.bnu.edu.pk/counseling-center)**: On-campus personal counseling services (does not cover career advising). Off-campus referrals are at the student's expense. Email campuscounselor@bnu.edu.pk with your weekly availability. *For: Beaconhouse National University students.* Checked 2026-12-31 ✅ 🤖
+- **[Counselling](https://www.bnu.edu.pk/counseling-center)**: On-campus personal counseling services (does not cover career advising). Up to one session per week; off-campus referrals are at the student's expense. Email campuscounselor@bnu.edu.pk with your weekly availability. *For: Beaconhouse National University students.* Checked 2026-12-31 ✅ 🤖

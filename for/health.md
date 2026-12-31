@@ -3,7 +3,7 @@
 
 **Good for:** Someone to talk to, check-ups, a place to exercise, period products.
 
-1877 offers · 1543 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+1875 offers · 1543 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## United States · 843 schools
 
@@ -401,7 +401,7 @@
 - **Lyon College**: [Counselling](https://www.lyon.edu/campus-life-old) 🤖
 - **Macalester College**: [Counselling](https://www.macalester.edu/health-and-well-being/counseling/) 🤖
 - **Madison Area Technical College**: [Fitness Center membership](https://madisoncollege.edu/student-experience/support/physical-health-wellness), [GHC student health clinic](https://madisoncollege.edu/student-experience/support/physical-health-wellness)
-- **Maine Maritime Academy**: [Health and Counseling Center](https://mainemaritime.edu/student-life/health-and-counseling-services/) 🤖, [SilverCloud](https://mainemaritime.edu/student-life/health-and-counseling-services/insurance-information/) 🤖
+- **Maine Maritime Academy**: [Health and Counseling Center](https://mainemaritime.edu/student-life/health-and-counseling-services/) 🤖
 - **Malone University**: [Counselling](https://www.malone.edu/student-life/commuter-students/) 🤖
 - **Manchester University**: [Counselling](https://www.manchester.edu/student-life/campus-life/health-well-being/counseling-services/) 🤖, [Campus health clinic](https://www.manchester.edu/student-life/campus-life/health-well-being/health-services/) 🤖
 - **Manhattanville University**: [Campus health clinic](https://www.mville.edu/life-at-mville/student-health-and-counseling/health-services.php) 🤖, [Flu shot](https://www.mville.edu/life-at-mville/student-health-and-counseling/health-services.php) 🤖, [Condoms and dental dams](https://www.mville.edu/life-at-mville/student-health-and-counseling/health-services.php) 🤖, [Counselling](https://www.mville.edu/life-at-mville/student-health-and-counseling/shac-faq.php) 🤖
@@ -888,7 +888,7 @@
 
 - **Abertay University Dundee**: [Counselling](https://www.abertay.ac.uk/life/student-support-and-services/counselling-and-mental-health/) 🤖, [Period products](https://www.abertay.ac.uk/life/student-support-and-services/cost-of-living/) 🤖
 - **Anglia Ruskin University**: [Counselling](https://www.aru.ac.uk/student-life/preparing-for-study/starting-your-course) 🤖
-- **Arden University**: [Neurodiversity and mental health support portal](https://arden.ac.uk/knowledge-base/student-life/what-support-can-you-expect-at-arden) 🤖, [Togetherall](https://arden.ac.uk/knowledge-base/student-life/food-health-lifestyle/5-top-tips-students-worried-about-mental-health) 🤖
+- **Arden University**: [Neurodiversity and mental health support portal](https://arden.ac.uk/knowledge-base/student-life/what-support-can-you-expect-at-arden) 🤖
 - **Arts University Plymouth**: [Condoms](https://www.aup.ac.uk/student-life/students-union) 🤖, [Period products](https://www.aup.ac.uk/student-life/students-union) 🤖, [Counselling](https://www.aup.ac.uk/student-life/health-wellbeing) 🤖
 - **Bangor University**: [Period products across campuses](https://www.bangor.ac.uk/cost-of-living-and-money-support)
 - **Barnsley College**: [Health and wellbeing support](https://www.barnsley.ac.uk/meet-the-health-and-wellbeing-team) 🤖

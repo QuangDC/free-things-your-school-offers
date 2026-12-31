@@ -21,4 +21,4 @@ Details for each one are under its field below.
 
 ## Getting around · 1
 
-- **[MDOTS transit service](https://www.menominee.edu/student-life/academic-support/student-resources-disabilty-services)**: Free transit on flex routes, one fixed route, and some ADA paratransit via MDOTS partnership. Flex routes, one fixed route, and limited ADA paratransit. Show your student ID card to the driver upon boarding. *For: Currently enrolled CMN students.* Checked 2026-12-31 ✅ 🤖
+- **[MDOTS transit service](https://www.menominee.edu/student-life/academic-support/student-resources-disabilty-services)**: Free transit on flex routes, one fixed route, and some ADA paratransit via MDOTS partnership. Flex routes, one fixed route, limited ADA paratransit. $2 charge for a flex-route deviation (not for elders or disabled riders). Show your student ID card to the driver upon boarding. *For: Currently enrolled CMN students.* Checked 2026-12-31 ✅ 🤖

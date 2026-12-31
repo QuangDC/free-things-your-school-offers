@@ -7,5 +7,5 @@
 
 ## Health, counselling and gym · 2
 
-- **[Campus gym](https://www.buckscollegegroup.ac.uk/student-life/facilities/gym)**: Free access to fully equipped gyms with free weights, strength machines, cardio machines, and functional gear. Available at Aylesbury and Wycombe campuses. *For: Buckinghamshire College Group students.* Checked 2026-12-31 ✅ 🤖
+- **[Campus gym](https://www.buckscollegegroup.ac.uk/student-life/facilities/gym)**: Free access to fully equipped gyms with free weights, strength machines, cardio machines, and functional gear. Aylesbury and Wycombe campuses; the Aylesbury gym is open to students on Tuesday afternoons as part of enrichment. *For: Buckinghamshire College Group students.* Checked 2026-12-31 ✅ 🤖
 - **[Counselling](https://www.buckscollegegroup.ac.uk/student-life/student-learning-support/student-services/college-counsellor)**: Confidential advice and listening support from a trained college counsellor. Visit Student Services or ask your tutor to make a referral. *For: Buckinghamshire College Group students.* Checked 2026-12-31 ✅ 🤖

@@ -3,7 +3,7 @@
 
 **Good for:** Writing essays, making slides, keeping files safe. Useful in every field.
 
-1291 offers · 1106 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+1289 offers · 1105 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -17,7 +17,7 @@
 - [PomoDone Lite](https://education.github.com/pack): A timer for studying in short blocks.
 - [Lucidchart Education account](https://lucid.co/lucidchart/use-cases/education): Draw flowcharts and diagrams, also together.
 
-## United States · 684 schools
+## United States · 683 schools
 
 - **Abraham Baldwin Agricultural College**: [Microsoft 365](https://www.abac.edu/campus_life/technology.html) 🤖
 - **Adelphi University**: [Microsoft 365](https://www.adelphi.edu/it-services/) 🤖
@@ -104,7 +104,7 @@
 - **Century College**: [Microsoft 365](https://www.century.edu/support-services/campus-technology-resources/) 🤖
 - **Chadron State College**: [Microsoft 365](https://www.csc.edu/technology/students/free-microsoft-office/) 🤖
 - **Charter Oak State College**: [Microsoft 365](https://www.charteroak.edu/students/microsoft-office-365-webmail-upgrade.php) 🤖
-- **Chowan University**: [Microsoft 365](https://www.chowan.edu/academics/academicaffairs/information-technology/) 🤖
+- **Chowan University**: [Microsoft Office](https://www.chowan.edu/academics/academicaffairs/information-technology/) 🤖
 - **Christopher Newport University**: [Microsoft 365](https://cnu.edu/its/laptop.html) 🤖
 - **City Colleges of Chicago**: [Microsoft 365](https://www.ccc.edu/services/get-a-copy-of-microsoft-office/) 🤖
 - **Claremont McKenna College**: [Microsoft 365](https://its.cmc.edu/guides/install-office.html) 🤖
@@ -320,7 +320,6 @@
 - **Maryville University**: [Microsoft 365](https://www.maryville.edu/technology-requirements/) 🤖
 - **Marywood University**: [Microsoft 365](https://www.marywood.edu/depts/IT/faq) 🤖
 - **Massachusetts Bay Community College**: [Microsoft 365](https://www.massbay.edu/studentresources) 🤖
-- **Massachusetts College of Art and Design**: [Microsoft Office](https://massart.edu/academics/technology/services/) 🤖
 - **Massasoit Community College**: [Microsoft 365](https://massasoit.teamdynamix.com/TDClient/1991/CampusServices/KB/Search?SearchText=%2523microsoft) 🤖
 - **McHenry County College**: [Microsoft 365](https://www.mchenry.edu/365/index.html) 🤖
 - **McKendree University**: [Microsoft 365](https://www.mckendree.edu/offices/it/Office365.php) 🤖
@@ -966,7 +965,7 @@
 ## Germany · 38 schools
 
 - **AKAD University**: [Microsoft 365](https://www.akad.de/der-ausgezeichnete-ecampus/) 🤖
-- **Catholic University of Eichstätt-Ingolstadt**: [Microsoft 365](https://www.ku.de/rechenzentrum/it-services/hard-und-software/software/microsoft-office-365) 🤖, [Sophos Antivirus](https://www.ku.de/en/rechenzentrum/it-services/hard-und-software/software/antivirus-software) 🤖
+- **Catholic University of Eichstätt-Ingolstadt**: [Microsoft 365](https://www.ku.de/rechenzentrum/it-services/hard-und-software/software/microsoft-office-365) 🤖
 - **Duale Hochschule Baden-Württemberg Heidenheim**: [Microsoft 365](https://www.heidenheim.dhbw.de/service-einrichtungen/it-service-center) 🤖
 - **Duale Hochschule Baden-Württemberg Villingen-Schwenningen**: [Microsoft 365](https://www.dhbw-vs.de/en/about-us/central-departments/it-service-center/software-24610139.html) 🤖
 - **Eberhard Karls Universität Tübingen**: [Microsoft 365](https://uni-tuebingen.de/einrichtungen/zentrum-fuer-datenverarbeitung/dienstleistungen/clients/software/microsoft-office-365-plus/) 🤖, [OneDrive](https://uni-tuebingen.de/einrichtungen/zentrum-fuer-datenverarbeitung/dienstleistungen/clients/software/microsoft-office-365-plus/) 🤖

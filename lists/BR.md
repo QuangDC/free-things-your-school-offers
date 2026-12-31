@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Brazil
 
-**45 offers · 34 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**44 offers · 33 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
@@ -16,7 +16,6 @@ Press a school to see what it offers, sorted by field of study.
 - **[Centro Universitário Octávio Bastos](BR/centro-universitario-octavio-bastos.md)** · 2 offers
 - **[Federal Institute of Mato Grosso](BR/federal-institute-of-mato-grosso.md)** · 1 offer
 - **[Fundação Hermínio Ometto (FHO)](BR/fundacao-herminio-ometto-fho.md)** · 3 offers
-- **[Mackenzie Presbyterian University](BR/mackenzie-presbyterian-university.md)** · 1 offer, 1 software and subscriptions
 - **[Mato Grosso do Sul State University](BR/mato-grosso-do-sul-state-university.md)** · 1 offer, 1 software and subscriptions
 - **[Pontifícia Universidade Católica do Rio de Janeiro](BR/pontificia-universidade-catolica-do-rio-de-janeiro.md)** · 1 offer
 - **[State University of Minas Gerais](BR/state-university-of-minas-gerais.md)** · 1 offer

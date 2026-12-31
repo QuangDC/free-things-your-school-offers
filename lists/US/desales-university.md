@@ -7,4 +7,4 @@
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.desales.edu/student-life/health-and-wellness-center/counseling-center)**: Confidential campus counseling with no session fees, copays, or insurance requirements. Specialized or long-term care may be referred to community providers. Contact the DeSales University Counseling Center. *For: Currently enrolled undergraduate, graduate, and adult learner students.* Checked 2026-12-31 ✅ 🤖
+- **[Counselling](https://www.desales.edu/student-life/health-and-wellness-center/counseling-center)**: Confidential campus counseling with no session fees, copays, or insurance requirements. Undergraduates: fall and spring only; graduate and adult learners also summer. Short-term model; specialized or long-term care is referred out. Contact the DeSales University Counseling Center. *For: Currently enrolled undergraduate, graduate, and adult learner students.* Checked 2026-12-31 ✅ 🤖

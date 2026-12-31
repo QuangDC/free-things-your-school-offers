@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Canada
 
-**260 offers · 105 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**259 offers · 104 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
@@ -65,7 +65,6 @@ Press a school to see what it offers, sorted by field of study.
 - **[Northern Alberta Institute of Technology](CA/northern-alberta-institute-of-technology.md)** · 1 offer
 - **[Northern Lakes College](CA/northern-lakes-college.md)** · 1 offer
 - **[Okanagan College](CA/okanagan-college.md)** · 3 offers
-- **[Olds College](CA/olds-college.md)** · 1 offer
 - **[Ontario College of Art and Design](CA/ontario-college-of-art-and-design.md)** · 1 offer
 - **[Ontario Tech University](CA/ontario-tech-university.md)** · 1 offer
 - **[Providence University College and Theological Seminary](CA/providence-university-college-and-theological-seminary.md)** · 1 offer

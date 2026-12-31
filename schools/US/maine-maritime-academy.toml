@@ -12,14 +12,3 @@ limits = "Fees may apply for supplies and medications; non-emergent medical tran
 source = "https://mainemaritime.edu/student-life/health-and-counseling-services/"
 checked = 2026-12-31
 found_by = "script"
-
-[[offers]]
-name = "SilverCloud"
-category = "health"
-summary = "Self-paced confidential online mental health platform for stress, anxiety, depression, and sleep."
-who = "Students enrolled in MMA's Student Health Insurance Plan (Wellfleet)"
-how = "Access at https://wellfleetstudent.com/silvercloud-landing-page-for-students/."
-limits = "Requires enrollment in the MMA Student Health Insurance Plan (Wellfleet)."
-source = "https://mainemaritime.edu/student-life/health-and-counseling-services/insurance-information/"
-checked = 2026-12-31
-found_by = "script"

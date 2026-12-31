@@ -12,7 +12,7 @@
 ## Health, counselling and gym · 2
 
 - **[Counselling](https://leicestercollege.ac.uk/student-information/student-wellbeing-and-safety/care-experienced-young-people)**: Confidential counselling and mental health support services at the college. Access through the College's wellbeing and counselling team. *For: All students.* Checked 2026-12-31 ✅ 🤖
-- **[Sexual health service](https://leicestercollege.ac.uk/student-information/student-wellbeing-and-safety)**: Drop-in sexual health service offering condoms, pregnancy tests, emergency contraception, screening, and advice. C Card clinic open Mondays and Thursdays, 12-1pm. Drop in at the C Card clinic at Freemen's Park Student Services or Abbey Park room 2.31. *For: All students.* Checked 2026-12-31 ✅ 🤖
+- **[Sexual health service](https://leicestercollege.ac.uk/student-information/student-wellbeing-and-safety)**: Drop-in sexual health service offering condoms, pregnancy tests, emergency contraception, screening, and advice. C Card: Mon and Thu 12-1pm. Choices (emergency contraception, screening): Tue 11am-1pm Freemen's Park, Wed 12.30-1.30pm Abbey Park. C Card: Freemen's Park Student Services or Abbey Park room 2.31. Choices: Freemen's Park room 3.10 or Abbey Park room 2.31. *For: All students.* Checked 2026-12-31 ✅ 🤖
 
 ## Finding a job · 1
 

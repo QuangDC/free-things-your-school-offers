@@ -7,4 +7,4 @@
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.fccollege.edu.pk/campus-counseling-center/)**: Confidential individual and group psychological counseling, stress-management workshops, and self-help resources at the Campus Counseling Center. Not available to alumni or family members. Contact the Campus Counseling Center (CCC). *For: Current Forman Christian College students (and faculty, staff, on-campus residents).* Checked 2026-12-31 ✅ 🤖
+- **[Counselling](https://www.fccollege.edu.pk/campus-counseling-center/)**: Confidential individual and group psychological counseling, stress-management workshops, and self-help resources at the Campus Counseling Center. Usually a course of 12 sessions, adjusted to need. Not for alumni; family only if living on campus. Contact the Campus Counseling Center (CCC). *For: Current Forman Christian College students (and faculty, staff, on-campus residents).* Checked 2026-12-31 ✅ 🤖

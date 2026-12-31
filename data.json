@@ -8473,32 +8473,6 @@
   ]
  },
  {
-  "file": "schools/BR/mackenzie-presbyterian-university.toml",
-  "name": "Mackenzie Presbyterian University",
-  "country": "BR",
-  "website": "https://www.mackenzie.br/",
-  "offers": [
-   {
-    "name": "Bentley MicroStation",
-    "category": "software",
-    "summary": "Access to over 60 Bentley engineering/architecture software titles for home use plus over 3,000 training courses via STUDENTserver.",
-    "who": "Enrolled Mackenzie Presbyterian University students.",
-    "how": "Register at http://www.bentley.com/studentserver under the Mackenzie academic agreement.",
-    "limits": "Access ends when no longer regularly enrolled.",
-    "source": "https://www.mackenzie.br/gerti/estudantes-e-funcionarios/softwares/bentley-microstation",
-    "checked": "2026-12-31",
-    "found_by": "script",
-    "link": {
-     "result": "free",
-     "day": "2026-12-31"
-    },
-    "groups": [
-     "other"
-    ]
-   }
-  ]
- },
- {
   "file": "schools/BR/mato-grosso-do-sul-state-university.toml",
   "name": "Mato Grosso do Sul State University",
   "country": "BR",
@@ -9421,7 +9395,7 @@
     "summary": "On-campus counselling sessions available each semester from start of classes until final exams.",
     "who": "Registered Ambrose University students.",
     "how": "Book an appointment online; Room L2098.",
-    "limits": "7 free sessions per academic year; must be registered in the semester.",
+    "limits": "7 free sessions a year, booked every other week; must be registered that semester; late cancellations may incur a no-show fee.",
     "source": "https://ambrose.edu/student-services/counselling-services/",
     "checked": "2026-12-31",
     "found_by": "script",
@@ -9842,7 +9816,7 @@
    {
     "name": "Campus gym (Installations sportives)",
     "category": "other",
-    "summary": "Access to fitness room, spin room, two gyms, and organized/drop-in sports like badminton, yoga, and volleyball.",
+    "summary": "Free use of sports facilities, including a fitness room, spin room and two gymnasiums.",
     "who": "Students",
     "how": "Use the campus sports facilities or register for activities.",
     "source": "https://www.cegepdrummond.ca/vie-etudiante/",
@@ -12037,32 +12011,6 @@
     },
     "groups": [
      "health"
-    ]
-   }
-  ]
- },
- {
-  "file": "schools/CA/olds-college.toml",
-  "name": "Olds College",
-  "country": "CA",
-  "website": "https://www.oldscollege.ca/",
-  "offers": [
-   {
-    "name": "Olds Aquatic Centre",
-    "category": "other",
-    "summary": "Access to scheduled College swim, morning/early bird swim, lane swim, public swim, and adult swim.",
-    "who": "Full-time students in eligible programs",
-    "how": "Show your Olds College ID card at the Aquatic Centre.",
-    "limits": "Funded by mandatory student user fee; excludes swimming lessons, Aqua-fit, and family swims.",
-    "source": "https://www.oldscollege.ca/student-life/athletics-recreation.html",
-    "checked": "2026-12-31",
-    "found_by": "script",
-    "link": {
-     "result": "free",
-     "day": "2026-12-31"
-    },
-    "groups": [
-     "other"
     ]
    }
   ]
@@ -18098,24 +18046,6 @@
     "how": "Create a Microsoft account with your KU email via the KU portal and download from portal.office.com/account.",
     "limits": "Up to 5 devices; 100 GB OneDrive (reduced from 1 TB); active only during studies.",
     "source": "https://www.ku.de/rechenzentrum/it-services/hard-und-software/software/microsoft-office-365",
-    "checked": "2026-12-31",
-    "found_by": "script",
-    "link": {
-     "result": "free",
-     "day": "2026-12-31"
-    },
-    "groups": [
-     "office-notes-storage"
-    ]
-   },
-   {
-    "name": "Sophos Antivirus",
-    "category": "software",
-    "summary": "Antivirus software licensed under a Bavarian state agreement for installation on private devices.",
-    "who": "KU students and staff",
-    "how": "Download at www.ku.de/urz/sophos/ using your user ID and LDAP password.",
-    "limits": "Private or study use only (not commercial).",
-    "source": "https://www.ku.de/en/rechenzentrum/it-services/hard-und-software/software/antivirus-software",
     "checked": "2026-12-31",
     "found_by": "script",
     "link": {
@@ -27408,23 +27338,6 @@
     "groups": [
      "help-with-classes"
     ]
-   },
-   {
-    "name": "Togetherall",
-    "category": "health",
-    "summary": "24/7 online mental health community and professional support portal for anxiety, depression, stress, and isolation.",
-    "who": "All Arden University students",
-    "how": "Access online via Arden's Togetherall partnership.",
-    "source": "https://arden.ac.uk/knowledge-base/student-life/food-health-lifestyle/5-top-tips-students-worried-about-mental-health",
-    "checked": "2026-12-31",
-    "found_by": "script",
-    "link": {
-     "result": "free",
-     "day": "2026-12-31"
-    },
-    "groups": [
-     "health"
-    ]
    }
   ]
  },
@@ -27899,7 +27812,7 @@
     "category": "health",
     "summary": "Free access to fully equipped gyms with free weights, strength machines, cardio machines, and functional gear.",
     "who": "Buckinghamshire College Group students",
-    "limits": "Available at Aylesbury and Wycombe campuses.",
+    "limits": "Aylesbury and Wycombe campuses; the Aylesbury gym is open to students on Tuesday afternoons as part of enrichment.",
     "source": "https://www.buckscollegegroup.ac.uk/student-life/facilities/gym",
     "checked": "2026-12-31",
     "found_by": "script",
@@ -27942,7 +27855,7 @@
     "summary": "Free return coach service to campus from Bolton, Littleborough, Moston, and Rawtenstall for students outside Greater Manchester.",
     "who": "Students living outside Greater Manchester",
     "how": "Show a valid Bury College ID badge when boarding.",
-    "limits": "Selected routes only (Bolton, Littleborough, Moston, Rawtenstall); academic year only.",
+    "limits": "Bolton, Littleborough, Moston and Rawtenstall routes only; academic year only; places are limited.",
     "source": "https://burycollege.ac.uk/16-18/student-information/support/free-travel-to-bury-college",
     "checked": "2026-12-31",
     "found_by": "script",
@@ -29108,7 +29021,7 @@
     "category": "library",
     "summary": "Borrow ebooks and audiobooks from the university library online or via the Libby app on multiple devices.",
     "who": "Harper Adams University students and staff",
-    "how": "Log in via OpenAthens with Harper Adams University credentials.",
+    "how": "Borrow online or download the Libby app.",
     "limits": "1-week loan period; up to 3 books at a time.",
     "source": "https://www.harper-adams.ac.uk/university-life/library/9/databases/",
     "checked": "2026-12-31",
@@ -29708,8 +29621,8 @@
     "category": "health",
     "summary": "Drop-in sexual health service offering condoms, pregnancy tests, emergency contraception, screening, and advice.",
     "who": "All students",
-    "how": "Drop in at the C Card clinic at Freemen's Park Student Services or Abbey Park room 2.31.",
-    "limits": "C Card clinic open Mondays and Thursdays, 12-1pm.",
+    "how": "C Card: Freemen's Park Student Services or Abbey Park room 2.31. Choices: Freemen's Park room 3.10 or Abbey Park room 2.31.",
+    "limits": "C Card: Mon and Thu 12-1pm. Choices (emergency contraception, screening): Tue 11am-1pm Freemen's Park, Wed 12.30-1.30pm Abbey Park.",
     "source": "https://leicestercollege.ac.uk/student-information/student-wellbeing-and-safety",
     "checked": "2026-12-31",
     "found_by": "script",
@@ -30535,7 +30448,7 @@
     "summary": "Complimentary gym membership for residential students living on campus.",
     "who": "Myerscough College residential students.",
     "how": "Included with residential accommodation.",
-    "limits": "Residential students.",
+    "limits": "Only for students living in (paid) on-campus accommodation.",
     "source": "https://www.myerscough.ac.uk/students/accommodation/",
     "checked": "2026-12-31",
     "found_by": "script",
@@ -31185,7 +31098,7 @@
     "summary": "Daily nutritious meal support for eligible students under government-set bursary criteria.",
     "who": "Eligible students experiencing financial hardship",
     "how": "Submit the separate Free School Meals online application form with supporting documents.",
-    "limits": "Must reapply each year; application deadline listed as Oct 9, 2026 for 2026-27.",
+    "limits": "Bursary age rule: 16–18, or 19+ continuing with an EHCP. Separate application; reapply yearly. 2026-27 deadline was 9 Oct 2026.",
     "source": "https://www.qac.ac.uk/students/student-and-free-school-meals-awards/12.htm",
     "checked": "2026-12-31",
     "found_by": "script",
@@ -32252,7 +32165,7 @@
    {
     "name": "Meals",
     "category": "food",
-    "summary": "Free Meals in Further Education for eligible full-time students.",
+    "summary": "Free Meals in Further Education for eligible students.",
     "who": "16–19 year olds (or 24+ with EHCP) meeting residency and benefit criteria",
     "how": "Apply through learner services / student finance.",
     "limits": "Must meet residency criteria and receive (or have parents receiving) Universal Credit or Immigration & Asylum Act Part VI support.",
@@ -32528,7 +32441,7 @@
     "summary": "Annual Merseytravel Solo bus pass usable every weekday during term time.",
     "who": "Full-time students aged 16-18",
     "how": "Provided by the college; see Student Support Funds Policy.",
-    "limits": "Aged 16-18 on a full-time course; weekdays during term time only; replacement passes cost extra.",
+    "limits": "Aged 16-18 on a full-time course; weekdays in term time only; conditions in the Student Support Funds Policy.",
     "source": "https://www.sthelens.ac.uk/student-support/financial-support/ways-we-can-help/",
     "checked": "2026-12-31",
     "found_by": "script",
@@ -33609,8 +33522,8 @@
     "category": "health",
     "summary": "Confidential monthly drop-in support sessions on campus delivered by local charity Aquarius for alcohol, drugs, gambling, and related challenges.",
     "who": "All University of Birmingham students.",
-    "how": "Attend a monthly drop-in session on campus; no appointment mentioned.",
-    "limits": "Monthly drop-in sessions (from October 2026).",
+    "how": "Drop in at the Wellbeing Lodge, North Gate, on the final Monday of the month, 1-4pm. No appointment needed.",
+    "limits": "Monthly drop-in only (from October 2026).",
     "source": "https://intranet.birmingham.ac.uk/student/your-wellbeing/time-to-talk.aspx",
     "checked": "2026-12-31",
     "found_by": "script",
@@ -45635,7 +45548,7 @@
    {
     "name": "Institutional AI tools",
     "category": "ai",
-    "summary": "Access to artificial intelligence tools provided through UCC's institutional AI initiative.",
+    "summary": "AI tools from UCC's institutional AI initiative; the university says access is being extended to students at no extra cost.",
     "who": "Students, corporate learners, faculty, and staff",
     "how": "Access through UCC's institutional AI initiative.",
     "source": "https://www.ucc.edu.jm/node/3199",
@@ -53843,7 +53756,7 @@
     "name": "Campus health clinic",
     "category": "health",
     "summary": "On-campus health clinic services for students.",
-    "who": "Starz University students.",
+    "who": "Starz University IT degree students (listed on the BIT programme page).",
     "how": "Visit the on-campus health clinic.",
     "source": "https://starzit.com/bachelor-of-information-technology/",
     "checked": "2026-12-31",
@@ -53860,7 +53773,7 @@
     "name": "Career Development Center training",
     "category": "career",
     "summary": "Career advisory and free training offered through the university's Career Development Center.",
-    "who": "Starz University students.",
+    "who": "Starz University IT degree students (listed on the BIT programme page).",
     "how": "Contact or visit the Career Development Center.",
     "source": "https://starzit.com/bachelor-of-information-technology/",
     "checked": "2026-12-31",
@@ -58503,7 +58416,7 @@
     "summary": "On-campus personal counseling services (does not cover career advising).",
     "who": "Beaconhouse National University students",
     "how": "Email campuscounselor@bnu.edu.pk with your weekly availability.",
-    "limits": "Off-campus referrals are at the student's expense.",
+    "limits": "Up to one session per week; off-campus referrals are at the student's expense.",
     "source": "https://www.bnu.edu.pk/counseling-center",
     "checked": "2026-12-31",
     "found_by": "script",
@@ -58529,7 +58442,7 @@
     "summary": "Confidential individual and group psychological counseling, stress-management workshops, and self-help resources at the Campus Counseling Center.",
     "who": "Current Forman Christian College students (and faculty, staff, on-campus residents).",
     "how": "Contact the Campus Counseling Center (CCC).",
-    "limits": "Not available to alumni or family members.",
+    "limits": "Usually a course of 12 sessions, adjusted to need. Not for alumni; family only if living on campus.",
     "source": "https://www.fccollege.edu.pk/campus-counseling-center/",
     "checked": "2026-12-31",
     "found_by": "script",
@@ -77702,31 +77615,6 @@
   ]
  },
  {
-  "file": "schools/US/cambridge-college.toml",
-  "name": "Cambridge College",
-  "country": "US",
-  "website": "http://www.cambridgecollege.edu",
-  "offers": [
-   {
-    "name": "Tutoring (tutores profesionales gratuitos)",
-    "category": "learning",
-    "summary": "Free professional tutors to help understand assignments, brainstorm topics, and give feedback on writing.",
-    "who": "Cambridge College students (on campus, online, or hybrid).",
-    "how": "Access tutoring support through Cambridge College student life.",
-    "source": "https://www.cambridgecollege.edu/es/vida-en-cc",
-    "checked": "2026-12-31",
-    "found_by": "script",
-    "link": {
-     "result": "free",
-     "day": "2026-12-31"
-    },
-    "groups": [
-     "help-with-classes"
-    ]
-   }
-  ]
- },
- {
   "file": "schools/US/camden-county-college.toml",
   "name": "Camden County College",
   "country": "US",
@@ -80879,7 +80767,7 @@
     "summary": "Cross-campus printing access and wireless printing for mobile users in select labs.",
     "who": "Chowan University students.",
     "how": "Print wirelessly from a laptop to printers in Whitaker Library and McSweeney Hall or campus labs.",
-    "limits": "500 free pages per year.",
+    "limits": "$40 print credit a year (500 pages at base rate); color costs extra; more credit can be bought.",
     "source": "https://www.chowan.edu/academics/academicaffairs/information-technology/",
     "checked": "2026-12-31",
     "found_by": "script",
@@ -80892,7 +80780,7 @@
     ]
    },
    {
-    "name": "Microsoft 365",
+    "name": "Microsoft Office",
     "category": "software",
     "summary": "Microsoft Office Professional Plus 2016 available to all registered students at no cost.",
     "who": "All registered Chowan University students.",
@@ -82935,7 +82823,7 @@
     "category": "health",
     "summary": "Immediate teletherapy with licensed counselors and on-demand wellness programming (yoga, meditation, mindfulness) via Uwill.",
     "who": "College of Coastal Georgia students.",
-    "how": "Schedule through Uwill online or call 912-280-7800 (option 2), available 24/7/365.",
+    "how": "Create a Uwill profile and book online; in a mental health crisis call 912-280-7800, option 2 (24/7).",
     "source": "https://www.ccga.edu/student-success-resources/office-of-student-well-being-and-support/counseling/",
     "checked": "2026-12-31",
     "found_by": "script",
@@ -83228,7 +83116,7 @@
     "summary": "Free transit on flex routes, one fixed route, and some ADA paratransit via MDOTS partnership.",
     "who": "Currently enrolled CMN students",
     "how": "Show your student ID card to the driver upon boarding.",
-    "limits": "Flex routes, one fixed route, and limited ADA paratransit.",
+    "limits": "Flex routes, one fixed route, limited ADA paratransit. $2 charge for a flex-route deviation (not for elders or disabled riders).",
     "source": "https://www.menominee.edu/student-life/academic-support/student-resources-disabilty-services",
     "checked": "2026-12-31",
     "found_by": "script",
@@ -86099,6 +85987,7 @@
     "summary": "Confidential individual counseling, crisis intervention, and off-campus referrals through CAPS.",
     "who": "CIA students (California campus)",
     "how": "Contact the CAPS office.",
+    "limits": "California (Greystone) campus; open only when classes are in session (closed summer and winter breaks).",
     "source": "https://www.ciachef.edu/cia-california-counseling-and-psychological-services/",
     "checked": "2026-12-31",
     "found_by": "script",
@@ -88764,7 +88653,7 @@
     "summary": "Confidential campus counseling with no session fees, copays, or insurance requirements.",
     "who": "Currently enrolled undergraduate, graduate, and adult learner students.",
     "how": "Contact the DeSales University Counseling Center.",
-    "limits": "Specialized or long-term care may be referred to community providers.",
+    "limits": "Undergraduates: fall and spring only; graduate and adult learners also summer. Short-term model; specialized or long-term care is referred out.",
     "source": "https://www.desales.edu/student-life/health-and-wellness-center/counseling-center",
     "checked": "2026-12-31",
     "found_by": "script",
@@ -90914,7 +90803,7 @@
     "summary": "Free on-campus Certiport Microsoft Office Specialist certification exams and GMetrix practice access codes.",
     "who": "Edmonds College students",
     "how": "Enroll in the 1-credit BSTEC 207 Certification Exams class to receive exam vouchers.",
-    "limits": "On-campus testing; vouchers provided via 1-credit BSTEC 207 class.",
+    "limits": "Exam vouchers go to students who enroll in the 1-credit BSTEC 207 class, so tuition or fees for that credit may apply.",
     "source": "https://www.edmonds.edu/programs-and-degrees/areas-of-study/business-and-finance/business-information-technology/microsoft-certification.html",
     "checked": "2026-12-31",
     "found_by": "script",
@@ -104356,7 +104245,7 @@
     "summary": "Campus delivery of prescriptions and over-the-counter medications from partnering Penn Yan pharmacies.",
     "who": "Students",
     "how": "Have Keuka Health Services call prescriptions in to participating Penn Yan pharmacies.",
-    "limits": "Medical appointments themselves are billed to insurance.",
+    "limits": "Only the delivery is free, not the medication itself. Medical appointments are billed to insurance.",
     "source": "https://www.keuka.edu/life-at-kc/health-counseling-center",
     "checked": "2026-12-31",
     "found_by": "script",
@@ -108926,24 +108815,6 @@
     "groups": [
      "health"
     ]
-   },
-   {
-    "name": "SilverCloud",
-    "category": "health",
-    "summary": "Self-paced confidential online mental health platform for stress, anxiety, depression, and sleep.",
-    "who": "Students enrolled in MMA's Student Health Insurance Plan (Wellfleet)",
-    "how": "Access at https://wellfleetstudent.com/silvercloud-landing-page-for-students/.",
-    "limits": "Requires enrollment in the MMA Student Health Insurance Plan (Wellfleet).",
-    "source": "https://mainemaritime.edu/student-life/health-and-counseling-services/insurance-information/",
-    "checked": "2026-12-31",
-    "found_by": "script",
-    "link": {
-     "result": "free",
-     "day": "2026-12-31"
-    },
-    "groups": [
-     "health"
-    ]
    }
   ]
  },
@@ -110217,24 +110088,6 @@
     },
     "groups": [
      "design-media"
-    ]
-   },
-   {
-    "name": "Microsoft Office",
-    "category": "software",
-    "summary": "Microsoft Office desktop applications (Word, Excel, PowerPoint).",
-    "who": "Students, faculty, and staff",
-    "how": "Access on campus computer labs or via MassArt licensing.",
-    "limits": "Service portal notes students use it in campus computer labs; OneDrive/365 apps not supported.",
-    "source": "https://massart.edu/academics/technology/services/",
-    "checked": "2026-12-31",
-    "found_by": "script",
-    "link": {
-     "result": "free",
-     "day": "2026-12-31"
-    },
-    "groups": [
-     "office-notes-storage"
     ]
    },
    {
@@ -111609,7 +111462,7 @@
     "name": "MATLAB",
     "category": "software",
     "summary": "Engineering software available to download for free for students.",
-    "who": "Methodist University students",
+    "who": "Methodist University engineering students",
     "how": "Download via Methodist University IT Services.",
     "source": "https://www.methodist.edu/offices-services/its/laptops/",
     "checked": "2026-12-31",
@@ -111627,7 +111480,7 @@
     "name": "SOLIDWORKS",
     "category": "software",
     "summary": "3D CAD engineering software available to download for free for students.",
-    "who": "Methodist University students",
+    "who": "Methodist University engineering students",
     "how": "Download via Methodist University IT Services.",
     "limits": "Windows only (or Mac with Windows installed) with approved graphics card.",
     "source": "https://www.methodist.edu/offices-services/its/laptops/",
@@ -111645,7 +111498,7 @@
     "name": "Minitab",
     "category": "software",
     "summary": "Statistical analysis software available to download for free for students.",
-    "who": "Methodist University students",
+    "who": "Methodist University engineering students",
     "how": "Download via Methodist University IT Services.",
     "limits": "Newest versions download on Windows only; Mac users may use online platform.",
     "source": "https://www.methodist.edu/offices-services/its/laptops/",
@@ -111663,7 +111516,7 @@
     "name": "3DSSPP",
     "category": "software",
     "summary": "Biomechanics engineering software available to download for free for students.",
-    "who": "Methodist University students",
+    "who": "Methodist University engineering students",
     "how": "Download via Methodist University IT Services.",
     "limits": "Windows only (or Mac with Windows installed).",
     "source": "https://www.methodist.edu/offices-services/its/laptops/",

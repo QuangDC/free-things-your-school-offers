@@ -7,13 +7,13 @@
 
 ## Software and subscriptions · 1
 
-[Microsoft 365](https://www.chowan.edu/academics/academicaffairs/information-technology/)
+[Microsoft Office](https://www.chowan.edu/academics/academicaffairs/information-technology/)
 
 Details for each one are under its field below.
 
 ## Papers, notes and storage · 1
 
-- **[Microsoft 365](https://www.chowan.edu/academics/academicaffairs/information-technology/)**: Microsoft Office Professional Plus 2016 available to all registered students at no cost. Go to office.com and sign in with your Chowan email and password. *For: All registered Chowan University students.* Checked 2026-12-31 ✅ 🤖
+- **[Microsoft Office](https://www.chowan.edu/academics/academicaffairs/information-technology/)**: Microsoft Office Professional Plus 2016 available to all registered students at no cost. Go to office.com and sign in with your Chowan email and password. *For: All registered Chowan University students.* Checked 2026-12-31 ✅ 🤖
 
 ## Books and library · 1
 
@@ -21,7 +21,7 @@ Details for each one are under its field below.
 
 ## Printing · 1
 
-- **[Printing](https://www.chowan.edu/academics/academicaffairs/information-technology/)**: Cross-campus printing access and wireless printing for mobile users in select labs. 500 free pages per year. Print wirelessly from a laptop to printers in Whitaker Library and McSweeney Hall or campus labs. *For: Chowan University students.* Checked 2026-12-31 ✅ 🤖
+- **[Printing](https://www.chowan.edu/academics/academicaffairs/information-technology/)**: Cross-campus printing access and wireless printing for mobile users in select labs. $40 print credit a year (500 pages at base rate); color costs extra; more credit can be bought. Print wirelessly from a laptop to printers in Whitaker Library and McSweeney Hall or campus labs. *For: Chowan University students.* Checked 2026-12-31 ✅ 🤖
 
 ## Health, counselling and gym · 1
 

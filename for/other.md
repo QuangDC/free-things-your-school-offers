@@ -3,7 +3,7 @@
 
 **Good for:** Wi-Fi, laundry, child care and other things that fit nowhere else.
 
-476 offers · 355 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+474 offers · 353 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## United States · 109 schools
 
@@ -184,11 +184,10 @@
 - **École pratique des hautes études commerciales**: [Sports activities (activités sportives)](https://www.ephec.be/ephec-sport-concilie-etudes-et-passion-sportive) 🤖
 - **École Supérieure des Arts de l'Image Le 75**: [Social advice (Aide sociale individuelle)](https://www.leseptantecinq.be/vie-etudiante/aide-aux-etudiant-es/ressources-externes-2) 🤖
 
-## Brazil · 6 schools
+## Brazil · 5 schools
 
 - **Centro Universitário de Formiga**: [Campus sports club (Clube UNIFOR-MG)](http://www.uniformg.edu.br/servicos/clube-unifor-mg/) 🤖
 - **Fundação Hermínio Ometto (FHO)**: [Social support (social)](https://www.fho.edu.br/nap) 🤖
-- **Mackenzie Presbyterian University**: [Bentley MicroStation](https://www.mackenzie.br/gerti/estudantes-e-funcionarios/softwares/bentley-microstation) 🤖
 - **Universidade de Fortaleza**: [Educational insurance (Seguro Educacional)](https://unifor.br/web/guest/alunos) 🤖
 - **Universidade Federal Rural do Semi-Árido**: [Sports complex (Parque Esportivo)](https://proae.ufersa.edu.br/parque-esportivo/) 🤖
 - **Universidade Municipal de São Caetano do Sul**: [Google Workspace for Education](https://uscs.edu.br/vantagens-uscs/) 🤖
@@ -197,14 +196,13 @@
 
 - **Virtual University of Burkina Faso**: [Student SIM card (Carte SIM étudiante)](https://uv.bf/faq/) 🤖
 
-## Canada · 13 schools
+## Canada · 12 schools
 
 - **Collège de Valleyfield**: [Antidote Web](https://www.cegepvalleyfield.ca/soutien-technologique-et-informatique/) 🤖
 - **Conestoga College**: [Bluebeam Revu](https://it.conestogac.on.ca/downloads) 🤖, [QuickBooks Online](https://it.conestogac.on.ca/downloads) 🤖
 - **Cégep de Saint-Félicien**: [Thrift store (Friperie Fil Vert)](https://cegepstfe.ca/association-etudiante/) 🤖
 - **Laurentian University of Sudbury**: [Google Workspace](https://laurentian.ca/academics/online-distance-education/recommended-technology) 🤖
 - **McGill University**: [Software for registered students](https://www.mcgill.ca/it/students) 🤖
-- **Olds College**: [Olds Aquatic Centre](https://www.oldscollege.ca/student-life/athletics-recreation.html) 🤖
 - **Southern Alberta Institute of Technology**: [ReadSpeaker text-to-speech in Brightspace](https://www.sait.ca/student-life/technical-support-and-resources/online-learning-tools-and-software) 🤖
 - **Télé-université, Université du Québec**: [LimeSurvey](https://bibliotheque.teluq.ca/Ressources_Logiciels) 🤖
 - **University of Regina**: [Solid Edge](https://www.uregina.ca/is/software-downloads.html) 🤖

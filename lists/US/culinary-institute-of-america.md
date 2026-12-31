@@ -11,4 +11,4 @@
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.ciachef.edu/cia-california-counseling-and-psychological-services/)**: Confidential individual counseling, crisis intervention, and off-campus referrals through CAPS. Contact the CAPS office. *For: CIA students (California campus).* Checked 2026-12-31 ✅ 🤖
+- **[Counselling](https://www.ciachef.edu/cia-california-counseling-and-psychological-services/)**: Confidential individual counseling, crisis intervention, and off-campus referrals through CAPS. California (Greystone) campus; open only when classes are in session (closed summer and winter breaks). Contact the CAPS office. *For: CIA students (California campus).* Checked 2026-12-31 ✅ 🤖

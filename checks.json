@@ -1709,10 +1709,6 @@
 "result": "free",
 "day": "2026-12-31"
 },
-"BR/mackenzie-presbyterian-university.toml#Bentley MicroStation": {
-"result": "free",
-"day": "2026-12-31"
-},
 "BR/mato-grosso-do-sul-state-university.toml#Microsoft 365": {
 "result": "free",
 "day": "2026-12-31"
@@ -2389,10 +2385,6 @@
 "CA/okanagan-college.toml#Laptops for students": {
 "result": "free",
 "day": "2026-12-30"
-},
-"CA/olds-college.toml#Olds Aquatic Centre": {
-"result": "free",
-"day": "2026-12-31"
 },
 "CA/ontario-college-of-art-and-design.toml#Laptops for students": {
 "result": "listed",
@@ -3535,10 +3527,6 @@
 "day": "2026-12-31"
 },
 "DE/catholic-university-of-eichstatt-ingolstadt.toml#Microsoft 365": {
-"result": "free",
-"day": "2026-12-31"
-},
-"DE/catholic-university-of-eichstatt-ingolstadt.toml#Sophos Antivirus": {
 "result": "free",
 "day": "2026-12-31"
 },
@@ -5259,10 +5247,6 @@
 "day": "2026-12-31"
 },
 "GB/arden-university.toml#Study skills workshops": {
-"result": "free",
-"day": "2026-12-31"
-},
-"GB/arden-university.toml#Togetherall": {
 "result": "free",
 "day": "2026-12-31"
 },
@@ -14772,10 +14756,6 @@
 "result": "free",
 "day": "2026-12-31"
 },
-"US/cambridge-college.toml#Tutoring (tutores profesionales gratuitos)": {
-"result": "free",
-"day": "2026-12-31"
-},
 "US/camden-county-college.toml#Campus gym": {
 "result": "free",
 "day": "2026-12-30"
@@ -15428,7 +15408,7 @@
 "result": "listed",
 "day": "2026-12-31"
 },
-"US/chowan-university.toml#Microsoft 365": {
+"US/chowan-university.toml#Microsoft Office": {
 "result": "free",
 "day": "2026-12-31"
 },
@@ -21272,10 +21252,6 @@
 "result": "free",
 "day": "2026-12-31"
 },
-"US/maine-maritime-academy.toml#SilverCloud": {
-"result": "free",
-"day": "2026-12-31"
-},
 "US/malone-university.toml#Counselling": {
 "result": "free",
 "day": "2026-12-30"
@@ -21541,10 +21517,6 @@
 "day": "2026-12-31"
 },
 "US/massachusetts-college-of-art-and-design.toml#MartyAid / Uwill": {
-"result": "free",
-"day": "2026-12-31"
-},
-"US/massachusetts-college-of-art-and-design.toml#Microsoft Office": {
 "result": "free",
 "day": "2026-12-31"
 },
