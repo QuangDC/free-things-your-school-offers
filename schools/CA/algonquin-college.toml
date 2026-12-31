@@ -30,3 +30,13 @@ limits = "Offered online and in person."
 source = "https://www.algonquincollege.com/slc/?p=1957"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "LinkedIn Learning"
+category = "learning"
+summary = "On-demand instructional videos, including a professional soft skill certificate"
+who = "Algonquin College students"
+how = "Use the link on the Career Online Resources page"
+source = "https://www.algonquincollege.com/studentsupportservices/career-online-resources/"
+checked = 2026-12-31
+found_by = "script"

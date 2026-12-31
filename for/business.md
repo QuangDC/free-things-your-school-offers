@@ -3,13 +3,13 @@
 
 **Good for:** Following markets and companies, learning job skills. For Excel and PowerPoint, see Papers, notes and storage.
 
-267 offers · 242 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+269 offers · 244 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
 - [JMP Student Edition](https://www.jmp.com/en/academic/jmp-student-edition): Menu-driven statistics and data visualization software for Windows and macOS.
 
-## United States · 177 schools
+## United States · 178 schools
 
 - **Adelphi University**: [Wall Street Journal](https://www.adelphi.edu/library-services/) 🤖, [LinkedIn Learning video courses](https://www.adelphi.edu/it-services/linkedin-learning/) 🤖
 - **Angelo State University**: [Coursera](https://www.angelo.edu/academics/coursera.php) 🤖
@@ -168,6 +168,7 @@
 - **University of North Texas at Dallas**: [LinkedIn Learning](https://celcs.untdallas.edu/resources/linkedin-learning/) 🤖
 - **University of Northern Iowa**: [LinkedIn Learning courses](https://it.uni.edu/elearning/tools/linkedin-learning) 🤖
 - **University of Pennsylvania**: [LinkedIn Learning](https://careerservices.upenn.edu/resources/linkedin-learning/) 🤖, [Penn Software Licensing (MATLAB, SPSS, Qualtrics)](https://www.med.upenn.edu/bgs/research-resources-and-policies.html) 🤖
+- **University of Pittsburgh at Bradford**: [Qualtrics](https://teaching.pitt.edu/educational-software-consulting/how-to-resources/) 🤖
 - **University of Rochester**: [Coursera for Campus courses](https://careereducation.rochester.edu/resources/coursera/) 🤖
 - **University of South Carolina**: [Wall Street Journal](https://guides.library.sc.edu/az/databases) 🤖
 - **University of Southern California**: [LinkedIn Learning for USC students](https://itservices.usc.edu/linkedin-learning/) 🤖, [JMP Pro](https://software.usc.edu/free-to-campus/) 🤖, [Qualtrics](https://software.usc.edu/free-to-campus/) 🤖
@@ -235,8 +236,9 @@
 - **University of Warwick**: [LinkedIn Learning](https://warwick.ac.uk/services/idg/learning-resources/knowledge/student-it-induction/) 🤖
 - **University of Westminster**: [LinkedIn Learning](https://www.westminster.ac.uk/current-students/studies/study-skills-and-training/digital-skills/linkedin-learning) 🤖
 
-## Canada · 9 schools
+## Canada · 10 schools
 
+- **Algonquin College**: [LinkedIn Learning](https://www.algonquincollege.com/studentsupportservices/career-online-resources/) 🤖
 - **Cape Breton University**: [Qualtrics](https://www.cbu.ca/it-services/qualtrics/) 🤖
 - **Mohawk College**: [LinkedIn Learning](https://atf.mohawkcollege.ca/hc/en-ca/articles/25523491496340-LinkedIn-Learning-Guide) 🤖
 - **Seneca College**: [LinkedIn Learning](https://students.senecapolytechnic.ca/spaces/115/linkedin-learning/home) 🤖

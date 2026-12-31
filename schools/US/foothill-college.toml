@@ -62,3 +62,24 @@ who = "Foothill students"
 source = "https://www.foothill.edu/mental-health-wellness/index.html"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Counselling (Mental Health and Wellness Office)"
+category = "health"
+summary = "Free in-person mental health appointments on campus"
+who = "Foothill students"
+how = "Make an appointment with the Mental Health and Wellness Office"
+source = "https://www.foothill.edu/welcome-center/free-speech.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Vet clinic for students' pets"
+category = "other"
+summary = "Spays, neuters and dental cleaning for dogs and cats, done by vet tech students under faculty supervision"
+who = "Foothill students, staff and faculty with a dog or cat"
+how = "Schedule with a student nurse; first-come, first-served"
+limits = "Offered during the spring anesthesia lab; pets must pass pre-anesthetic checks"
+source = "https://www.foothill.edu/veterinary-technology/vet-tech-clinic.html"
+checked = 2026-12-31
+found_by = "script"

@@ -11,3 +11,12 @@ how = "Submit the Tutee Application on the Tutoring Center page"
 source = "https://www.anc.edu/tutoring"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Campus gym"
+category = "health"
+summary = "Briggs/Sebaugh Wellness Center on the Blytheville main campus."
+who = "Current ANC students, faculty and staff"
+source = "https://www.anc.edu/es/wellness"
+checked = 2026-12-31
+found_by = "script"

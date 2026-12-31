@@ -39,3 +39,13 @@ how = "Sign in at portal.office365.com with SHU email, click Install Office, the
 source = "https://www.sacredheart.edu/offices--departments-directory/information-technology/technical-support/diy-it-support/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Notary service"
+category = "other"
+summary = "Free notarising of documents through Mail Services."
+who = "University community"
+how = "Ask Mail Services"
+source = "https://www.sacredheart.edu/offices--departments-directory/information-technology/shu-pad-print-and-delivery/"
+checked = 2026-12-31
+found_by = "script"

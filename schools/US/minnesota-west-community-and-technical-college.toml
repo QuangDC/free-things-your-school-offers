@@ -43,3 +43,25 @@ how = "Use the student Microsoft account link from the student pages; install ap
 source = "https://www.mnwest.edu/current-students/index.php"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Laptops for students"
+category = "hardware"
+summary = "Borrow a laptop (or a Chromebook if none is free) with no checkout fee."
+who = "Students without a suitable device of their own"
+how = "Check out on campus and sign the loan agreement; online students contact Student Services at the closest campus"
+limits = "First come, first served; you pay repair or replacement if damaged or not returned"
+source = "https://www.mnwest.edu/student-services/technology-support.php"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "250 free printed pages each semester"
+category = "printing"
+summary = "Print allowance of $12.50, up to 250 pages free each semester."
+who = "Students"
+how = "Print in the campus Library (LARC)"
+limits = "250 pages ($12.50) per semester; more costs $5 per increment"
+source = "https://www.mnwest.edu/student-services/technology-support.php"
+checked = 2026-12-31
+found_by = "script"

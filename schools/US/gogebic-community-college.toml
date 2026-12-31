@@ -11,3 +11,24 @@ how = "See the peer tutor schedule at the ACES Center (T105), or use Brainfuse 2
 source = "https://www.gogebic.edu/studentlife/studentsupport/aces.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Mt. Zion ski lift ticket"
+category = "culture"
+summary = "Free lift ticket for Mt. Zion Ski Hill, on the back slope of the main campus in Ironwood."
+who = "Students enrolled in six or more credits"
+limits = "Six or more credits"
+source = "https://www.gogebic.edu/studentlife/studentactivities/index.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Outdoor gear and games loans (Samsons Outfitter)"
+category = "hardware"
+summary = "Borrow outdoor gear, games and equipment free."
+who = "Current students registered in 6 credits or more"
+how = "Ask at the Welcome Desk in the LSCC; leave your student ID"
+limits = "You pay for damaged, lost or stolen items"
+source = "https://www.gogebic.edu/studentlife/outfitter.html"
+checked = 2026-12-31
+found_by = "script"

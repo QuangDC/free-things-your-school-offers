@@ -30,3 +30,14 @@ limits = "Web apps for students; installable app is for contract faculty and sta
 source = "https://sdmiramar.edu/services/tech-services/software"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "TimelyCare"
+category = "health"
+summary = "24/7 virtual care: mental health counselling, medical visits, self-care content and peer community"
+who = "Miramar College students"
+how = "Download the TimelyCare app and register with your school email"
+limits = "Virtual care from within the United States"
+source = "https://sdmiramar.edu/newsroom/2026-08-27/free-virtual-health-well-being-services-available-miramar-college-students"
+checked = 2026-12-31
+found_by = "script"

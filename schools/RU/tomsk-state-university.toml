@@ -23,3 +23,23 @@ limits = "For use inside the library only; free for up to 2 hours a day"
 source = "https://www.lib.tsu.ru/ru/servis"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Counselling (психологические консультации)"
+category = "health"
+summary = "Free psychological consultations, listed among support for student families."
+who = "Students with families"
+how = "Contact the social and youth policy office, usmp@mail.tsu.ru, 8 (3822) 785-266"
+source = "https://tsu.ru/university/social/podderzhka-studencheskikh-semey/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Sport activities (спортивные мероприятия)"
+category = "health"
+summary = "Free basketball, volleyball, football, gym and Nordic walking."
+who = "Students with families"
+how = "Contact the social and youth policy office, usmp@mail.tsu.ru"
+source = "https://tsu.ru/university/social/podderzhka-studencheskikh-semey/"
+checked = 2026-12-31
+found_by = "script"

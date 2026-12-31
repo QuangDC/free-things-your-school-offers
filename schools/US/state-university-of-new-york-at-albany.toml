@@ -19,3 +19,23 @@ who = "Students."
 source = "https://www.albany.edu/health-well-being/timelycare"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "CDTA bus rides"
+category = "transport"
+summary = "Ride CDTA buses free with the UAlbany ID, including a rapid route between campuses."
+who = "Current students"
+how = "Show your UAlbany ID"
+source = "https://www.albany.edu/ualbany-connects-undergrads-to-government-and-tech-valley-careers"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Nutrition resources for special diets"
+category = "health"
+summary = "Nutrition help for food allergies, medical or psychological conditions and dietary preferences."
+who = "Students with allergies, conditions or special dietary preferences"
+how = "See the dining Health and Wellness webpage"
+source = "https://www.albany.edu/residential-life/policies-procedures/housing-license"
+checked = 2026-12-31
+found_by = "script"

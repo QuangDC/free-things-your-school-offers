@@ -53,3 +53,24 @@ limits = "Access can be customised; newsletters can be chosen."
 source = "https://libguides.huntingdon.edu/English-105/106-Resources-LibGuide"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Printing"
+category = "printing"
+summary = "Most class-related printing is free; black ink class materials on white paper have no charge."
+who = "Students"
+how = "Use the Print and Mail Services Center in Roland Student Center"
+limits = "Class-related only; personal and colour printing are charged"
+source = "https://www.huntingdon.edu/campus-life/student-services/technology-support-services/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Athletic and college events"
+category = "culture"
+summary = "Free admission to Hawks athletic events and other College events."
+who = "Students with a Huntingdon ID card"
+how = "Show your student ID card"
+source = "https://www.huntingdon.edu/campus-life/student-services/security/student-identification/"
+checked = 2026-12-31
+found_by = "script"

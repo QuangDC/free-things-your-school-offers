@@ -19,3 +19,14 @@ who = "Students."
 source = "https://www.tougaloo.edu/office-counseling-accessibility-services-0"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Personal Wellness Closet"
+category = "other"
+summary = "Emergency supply of personal hygiene and self-care items, free and confidential"
+who = "Students facing temporary hardship"
+how = "Owens Health and Wellness Center, Administration Office"
+limits = "Limited, short-term emergency use; not a regular supply outlet"
+source = "https://www.tougaloo.edu/owens-health-and-wellness/owens-health-and-wellness-center"
+checked = 2026-12-31
+found_by = "script"

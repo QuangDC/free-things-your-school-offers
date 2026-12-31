@@ -64,3 +64,14 @@ limits = "Covered by the University site licence; home use is a loan from the Ho
 source = "https://www.exeter.ac.uk/departments/it/help/new/softwarecatalogue/endnote/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "ERDAS Imagine"
+category = "software"
+summary = "Geospatial image software that students may install on personal computers"
+who = "University of Exeter staff and students"
+how = "Register and download from Hexagon Geospatial, then email software@exeter.ac.uk for a licence file"
+limits = "Non-commercial use only"
+source = "https://www.exeter.ac.uk/departments/it/help/new/softwarecatalogue/erdas/"
+checked = 2026-12-31
+found_by = "script"

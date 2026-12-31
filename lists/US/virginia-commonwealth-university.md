@@ -1,13 +1,13 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Virginia Commonwealth University
 
-**8 offers** · [School website](https://www.vcu.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/virginia-commonwealth-university.toml)
+**11 offers** · [School website](https://www.vcu.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/virginia-commonwealth-university.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 3
+## Software and subscriptions · 6
 
-[Adobe Creative Cloud](https://news.vcu.edu/article/2025/10/the-perks-of-being-a-vcucard-holder), [Personal accounts for four major newspapers](https://news.vcu.edu/article/2025/10/the-perks-of-being-a-vcucard-holder), [TimelyCare](https://counseling.vcu.edu/students/timelycare/)
+[Adobe Creative Cloud](https://news.vcu.edu/article/2025/10/the-perks-of-being-a-vcucard-holder), [App2Go virtual software](https://student-tech.vcu.edu/software/), [Microsoft 365](https://student-tech.vcu.edu/software/), [Microsoft Windows](https://ts.som.vcu.edu/students/laptop-requirements/), [Personal accounts for four major newspapers](https://news.vcu.edu/article/2025/10/the-perks-of-being-a-vcucard-holder), [TimelyCare](https://counseling.vcu.edu/students/timelycare/)
 
 Details for each one are under its field below.
 
@@ -19,6 +19,11 @@ Details for each one are under its field below.
 ## Business, economics and marketing · 1
 
 - **[Personal accounts for four major newspapers](https://news.vcu.edu/article/2025/10/the-perks-of-being-a-vcucard-holder)**: Free online accounts for the New York Times, Washington Post, Wall Street Journal and Financial Times. Each paper needs its own account sign-up. Follow the VCU Libraries guide on creating personal news accounts. *For: Students, faculty and staff.* Also for: Writing, languages, journalism and humanities. Checked 2026-12-30 ✅
+
+## Papers, notes and storage · 2
+
+- **[Microsoft 365](https://student-tech.vcu.edu/software/)**: Microsoft Office 365 for all currently enrolled students. Access ends when you leave VCU. See the VCU Microsoft Software askIT page. *For: All currently enrolled VCU students.* Checked 2026-12-31 ✅ 🤖
+- **[Microsoft Windows](https://ts.som.vcu.edu/students/laptop-requirements/)**: Download Microsoft Windows for PC or Mac at no cost. Downgrade an upgraded licence when you leave VCU. Download through the link on the School of Medicine laptop requirements page. *For: VCU students.* Checked 2026-12-31 ✅ 🤖
 
 ## Laptops and equipment to borrow · 1
 
@@ -36,3 +41,7 @@ Details for each one are under its field below.
 ## Finding a job · 1
 
 - **[Suit Yourself Closets and free headshots](https://news.vcu.edu/article/2025/10/the-perks-of-being-a-vcucard-holder)**: Keep gently used professional clothes, get styling help, and have a professional headshot taken. Up to six items per visit and two visits a month. Visit the closet on either campus; both services are run by Career Services. *For: VCU students.* Checked 2026-12-30 ✅
+
+## Everything else · 1
+
+- **[App2Go virtual software](https://student-tech.vcu.edu/software/)**: Over a dozen high-cost software applications streamed to your own device. See go.vcu.edu/app2go. *For: Currently enrolled VCU students.* Checked 2026-12-31 ✅ 🤖

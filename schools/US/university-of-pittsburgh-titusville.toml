@@ -19,3 +19,24 @@ who = "Students."
 source = "https://www.upt.pitt.edu/students/student-life/computer-center"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "OneDrive"
+category = "cloud"
+summary = "Free Microsoft OneDrive cloud storage through your Pitt account"
+who = "All students"
+how = "Sign in with your Pitt account"
+source = "https://www.titusville.pitt.edu/students/student-life/computer-center"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Professional development workshops"
+category = "career"
+summary = "Resume and cover letter help, etiquette seminars and mock interviews"
+who = "Students"
+how = "Contact the Learning Center"
+limits = "Events are typically held at the end of the Spring semester"
+source = "https://www.upt.pitt.edu/students/learning-center"
+checked = 2026-12-31
+found_by = "script"

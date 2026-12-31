@@ -29,3 +29,25 @@ how = "Print at the Main University Library, 1st floor."
 source = "https://www.rwu.edu/undergraduate/new-hawks"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Coursework software (Architecture School)"
+category = "software"
+summary = "All coursework software provided through cloud-based computing."
+who = "Cummings School of Architecture students"
+how = "Through the school's cloud computing delivery"
+limits = "Architecture school coursework"
+source = "https://www.rwu.edu/academics/schools/architecture/architecture-resources/software"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Plotting and printing (Architecture)"
+category = "printing"
+summary = "Plotting for work in progress and presentations, plus printing in various formats."
+who = "Cummings School of Architecture students"
+how = "Through the school's print and plot facilities"
+limits = "Architecture school only"
+source = "https://www.rwu.edu/academics/schools/architecture/architecture-resources/software"
+checked = 2026-12-31
+found_by = "script"

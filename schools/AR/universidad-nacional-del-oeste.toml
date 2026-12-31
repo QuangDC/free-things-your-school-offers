@@ -12,3 +12,13 @@ limits = "45 trips a month, Mon to Sat. From year 2 you need passed courses (3 l
 source = "https://uno.edu.ar/estudiantes-uno/boleto-estudiantil.html"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Vocational guidance (orientación vocacional)"
+category = "career"
+summary = "Permanent guidance service on studies, vocation and occupation from the student guidance team"
+who = "Students, incoming students, secondary pupils and the community"
+how = "Contact the Equipo de Orientación al Estudiante at the Área de Bienestar Estudiantil"
+source = "https://uno.edu.ar/extension/orientacion-al-estudiante.html"
+checked = 2026-12-31
+found_by = "script"

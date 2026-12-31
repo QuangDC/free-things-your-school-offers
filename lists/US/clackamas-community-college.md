@@ -1,13 +1,17 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Clackamas Community College
 
-**4 offers** · [School website](https://www.clackamas.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/clackamas-community-college.toml)
+**5 offers** · [School website](https://www.clackamas.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/clackamas-community-college.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
 ## Help with classes · 1
 
 - **[Tutoring](https://www.clackamas.edu/academics/academic-support/tutoring-services)**: Tutoring outside class to help with your courses. Brainfuse: up to 7 hours per term; hours and subjects vary by schedule. Book in WCOnline or drop in at the Dye Learning Center; use Brainfuse through Moodle. *For: Current CCC students.* Checked 2026-12-30 ✅ 🤖
+
+## Printing · 1
+
+- **[$5 free printing credit each term](https://www.clackamas.edu/student-life/student-services/cougarconnect)**: $5 in free printing credit each term. $5 a term; up to 30 pages per job and 60 pages a day. Print from campus computer labs. *For: Currently enrolled students.* Checked 2026-12-31 ✅ 🤖
 
 ## Getting around · 1
 

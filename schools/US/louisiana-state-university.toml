@@ -41,3 +41,34 @@ how = "Access at zoom.lsu.edu."
 source = "https://itservice.lsu.edu/TDClient/30/Portal/Requests/ServiceCatalog?CategoryID=18"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Uwill teletherapy"
+category = "health"
+summary = "Immediate access to teletherapy, crisis support and wellness resources."
+who = "LSU students"
+how = "Through the Student Health Center's Uwill service"
+limits = "Credit limits: 150 per 365 days for online students, 90 for in-person"
+source = "https://www.lsu.edu/shc/mental-health/index.php"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Togetherall"
+category = "health"
+summary = "Anonymous online peer support community, monitored by mental health professionals 24/7."
+who = "LSU students"
+how = "Join online through the Student Health Center page"
+source = "https://www.lsu.edu/shc/mental-health/index.php"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Lighthouse advocacy"
+category = "other"
+summary = "Confidential support and advocacy for survivors of sexual assault, violence, stalking or harassment."
+who = "Student survivors"
+how = "Contact the Lighthouse Program"
+source = "https://www.lsu.edu/student-affairs/student-life/wellbeing/index.php"
+checked = 2026-12-31
+found_by = "script"

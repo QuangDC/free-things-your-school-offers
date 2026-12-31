@@ -61,3 +61,23 @@ limits = "Only while enrolled at UAB. Follow UAB AI policies and guidelines."
 source = "https://www.uab.edu/it/home/tech-solutions/adobe"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Therapy Assistance Online (TAO)"
+category = "health"
+summary = "Online tools and educational materials for depression, anxiety and other concerns."
+who = "All UAB students"
+how = "Log in to TAO from the Student Counseling Services page"
+source = "https://www.uab.edu/students/counseling/our-services/on-demand-self-help"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Togetherall"
+category = "health"
+summary = "24/7 anonymous online peer-to-peer mental health support, with tools and courses."
+who = "UAB students"
+how = "Join through UAB Student Counseling Services"
+source = "https://www.uab.edu/students/counseling/mental-health-advocate"
+checked = 2026-12-31
+found_by = "script"

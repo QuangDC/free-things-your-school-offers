@@ -19,3 +19,43 @@ who = "Students."
 source = "https://www.cudenver.edu/student-experience/an-urban-campus/health-well-being"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "TELUS Health Student Support"
+category = "health"
+summary = "Free, confidential 24/7 mental health and wellbeing support by app, phone and web."
+who = "All CU Denver students, including Extended Studies"
+how = "Use the TELUS Health Student Support app, phone or web"
+source = "https://www.cudenver.edu/counseling-center/resources/telus-health-student-support"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Virtual fitness sessions (LIFT)"
+category = "health"
+summary = "Free online fitness sessions."
+who = "CU Denver students"
+how = "Sign up through TELUS Health Student Support"
+source = "https://www.cudenver.edu/counseling-center/resources/telus-health-student-support"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Nod"
+category = "health"
+summary = "Mobile app that helps you build social connections."
+who = "CU Denver students"
+how = "Download the Nod app"
+source = "https://www.cudenver.edu/counseling-center/resources"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Interpersonal violence support (Phoenix Center)"
+category = "other"
+summary = "Free, confidential resources and help for survivors and supporters."
+who = "CU Denver students"
+how = "Contact the Phoenix Center at Auraria"
+source = "https://www.cudenver.edu/counseling-center/resources"
+checked = 2026-12-31
+found_by = "script"

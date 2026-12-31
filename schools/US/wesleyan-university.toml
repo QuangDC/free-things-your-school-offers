@@ -29,3 +29,24 @@ who = "Wesleyan users"
 source = "https://www.wesleyan.edu/sar/technology/digital-tools.html"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Counselling (CAPS)"
+category = "health"
+summary = "Bi-weekly individual psychotherapy with medication management if appropriate, covered by tuition."
+who = "Wesleyan students"
+how = "Call 860.685.2910 for urgent appointments"
+limits = "Bi-weekly only, no weekly or intensive therapy; outside therapists cost extra"
+source = "https://www.wesleyan.edu/caps/about/counseling.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "New York Times"
+category = "news"
+summary = "Read the New York Times for free through the library."
+who = "Wesleyan students"
+how = "See the Wesleyan Libraries student guide"
+source = "https://libguides.wesleyan.edu/students"
+checked = 2026-12-31
+found_by = "script"

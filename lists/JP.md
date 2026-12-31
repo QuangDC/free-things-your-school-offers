@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Japan
 
-**286 offers · 200 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**292 offers · 200 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
@@ -17,8 +17,8 @@ Press a school to see what it offers, sorted by field of study.
 - **[Bunkyo University](JP/bunkyo-university.md)** · 1 offer
 - **[Chiba Institute of Technology](JP/chiba-institute-of-technology.md)** · 1 offer
 - **[Chikushi Jogakuen University](JP/chikushi-jogakuen-university.md)** · 1 offer, 1 software and subscriptions
-- **[Chukyo University](JP/chukyo-university.md)** · 3 offers
-- **[Chuo Gakuin University](JP/chuo-gakuin-university.md)** · 1 offer
+- **[Chukyo University](JP/chukyo-university.md)** · 4 offers
+- **[Chuo Gakuin University](JP/chuo-gakuin-university.md)** · 2 offers, 1 software and subscriptions
 - **[Chuo University](JP/chuo-university.md)** · 2 offers, 1 software and subscriptions
 - **[Daido University](JP/daido-university.md)** · 2 offers, 2 software and subscriptions
 - **[Daiichi Institute of Technology](JP/daiichi-institute-of-technology.md)** · 1 offer
@@ -98,7 +98,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[Meiji University of Integrative Medicine](JP/meiji-university-of-integrative-medicine.md)** · 1 offer, 1 software and subscriptions
 - **[Meikai University](JP/meikai-university.md)** · 1 offer
 - **[Meirin College](JP/meirin-college.md)** · 1 offer
-- **[Mejiro University](JP/mejiro-university.md)** · 2 offers, 1 software and subscriptions
+- **[Mejiro University](JP/mejiro-university.md)** · 3 offers, 1 software and subscriptions
 - **[Mimasaka University](JP/mimasaka-university.md)** · 1 offer
 - **[Miyagi Gakuin Women's University](JP/miyagi-gakuin-women-s-university.md)** · 1 offer
 - **[Morinomiya University of Medical Sciences](JP/morinomiya-university-of-medical-sciences.md)** · 1 offer, 1 software and subscriptions
@@ -134,7 +134,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[Osaka Ohtani University](JP/osaka-ohtani-university.md)** · 1 offer
 - **[Osaka Sangyo University](JP/osaka-sangyo-university.md)** · 2 offers, 2 software and subscriptions
 - **[Osaka Shoin Women's University](JP/osaka-shoin-women-s-university.md)** · 1 offer
-- **[Osaka University of Economics](JP/osaka-university-of-economics.md)** · 1 offer, 1 software and subscriptions
+- **[Osaka University of Economics](JP/osaka-university-of-economics.md)** · 2 offers, 1 software and subscriptions
 - **[Otaru University of Commerce](JP/otaru-university-of-commerce.md)** · 1 offer, 1 software and subscriptions
 - **[Otsuma Women's University](JP/otsuma-women-s-university.md)** · 1 offer, 1 software and subscriptions
 - **[Professional College of Arts and Tourism](JP/professional-college-of-arts-and-tourism.md)** · 1 offer
@@ -194,7 +194,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[University of Niigata Prefecture](JP/university-of-niigata-prefecture.md)** · 1 offer, 1 software and subscriptions
 - **[University of the Sacred Heart Tokyo](JP/university-of-the-sacred-heart-tokyo.md)** · 1 offer
 - **[Urawa University](JP/urawa-university.md)** · 1 offer
-- **[Wako University](JP/wako-university.md)** · 1 offer
+- **[Wako University](JP/wako-university.md)** · 3 offers, 2 software and subscriptions
 - **[Yamagata Prefectural Yonezawa University of Nutrition Sciences](JP/yamagata-prefectural-yonezawa-university-of-nutrition-sciences.md)** · 1 offer
 - **[Yamagata University](JP/yamagata-university.md)** · 1 offer
 - **[Yamanashi Eiwa College](JP/yamanashi-eiwa-college.md)** · 2 offers

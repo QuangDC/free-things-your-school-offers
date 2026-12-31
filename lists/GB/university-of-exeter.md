@@ -1,13 +1,13 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # University of Exeter
 
-**6 offers** · [School website](https://www.exeter.ac.uk/) · [All schools in United Kingdom](../GB.md) · [Edit this school](../../schools/GB/university-of-exeter.toml)
+**7 offers** · [School website](https://www.exeter.ac.uk/) · [All schools in United Kingdom](../GB.md) · [Edit this school](../../schools/GB/university-of-exeter.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 4
+## Software and subscriptions · 5
 
-[EndNote](https://www.exeter.ac.uk/departments/it/help/new/softwarecatalogue/endnote/), [Mathematica](https://www.exeter.ac.uk/departments/it/help/new/softwarecatalogue/), [MATLAB and Simulink on personal PC](https://www.exeter.ac.uk/departments/it/help/new/softwarecatalogue/), [Microsoft 365](https://www.exeter.ac.uk/departments/it/help/new/microsoftoffice/)
+[EndNote](https://www.exeter.ac.uk/departments/it/help/new/softwarecatalogue/endnote/), [ERDAS Imagine](https://www.exeter.ac.uk/departments/it/help/new/softwarecatalogue/erdas/), [Mathematica](https://www.exeter.ac.uk/departments/it/help/new/softwarecatalogue/), [MATLAB and Simulink on personal PC](https://www.exeter.ac.uk/departments/it/help/new/softwarecatalogue/), [Microsoft 365](https://www.exeter.ac.uk/departments/it/help/new/microsoftoffice/)
 
 Details for each one are under its field below.
 
@@ -34,3 +34,7 @@ Details for each one are under its field below.
 ## Health, counselling and gym · 1
 
 - **[Counselling](https://www.exeter.ac.uk/students/wellbeing/devon/support/counselling/)**: Talk with a counsellor through the school. Complete the short wellbeing form, then use the emailed link to book. *For: Students.* Checked 2026-12-30 ✅ 🤖
+
+## Everything else · 1
+
+- **[ERDAS Imagine](https://www.exeter.ac.uk/departments/it/help/new/softwarecatalogue/erdas/)**: Geospatial image software that students may install on personal computers. Non-commercial use only. Register and download from Hexagon Geospatial, then email software@exeter.ac.uk for a licence file. *For: University of Exeter staff and students.* Checked 2026-12-31 ✅ 🤖

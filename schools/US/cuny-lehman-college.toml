@@ -12,3 +12,13 @@ limits = "Mainly short-term; no set session limit; longer care is referred out."
 source = "https://www.lehman.cuny.edu/student-affairs/counseling-center/faqs/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "The 10-Minute Mind mindfulness app"
+category = "health"
+summary = "App-based mindfulness programme that sends daily meditations."
+who = "Lehman College students"
+how = "Sign up with your CUNY email"
+source = "https://www.lehman.cuny.edu/student-affairs/counseling-center/services/"
+checked = 2026-12-31
+found_by = "script"

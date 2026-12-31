@@ -28,3 +28,25 @@ who = "All SCC students"
 source = "https://www.sccollege.edu/students/studentservices/fysc/tutoring-services"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Immigration legal services"
+category = "other"
+summary = "Free immigration legal help, such as case assessment, DACA renewals, family petitions and naturalization."
+who = "California Community College students (also staff and faculty)"
+how = "Visit findyourally.com"
+limits = "Immigration matters"
+source = "https://www.sccollege.edu/students/studentservices/dreamers/free-legal-services-for-scc-students"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "OC Bus rides (Community College Pass)"
+category = "transport"
+summary = "Free travel on OC Bus to school, work or anywhere else."
+who = "Orange County community college students"
+how = "Download the OC Bus app and register with your college email"
+limits = "OC Bus service"
+source = "https://www.sccollege.edu/students/studentservices/international/CA-DriversLicense-Transportation"
+checked = 2026-12-31
+found_by = "script"

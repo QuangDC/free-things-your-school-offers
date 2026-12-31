@@ -28,3 +28,14 @@ who = "Students."
 source = "https://www.staffs.ac.uk/student-life/student-support/academic-support"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Campus gym (exercise referral pass)"
+category = "health"
+summary = "8-week free gym pass at the Sir Stanley Matthews Sports Centre to support wellbeing"
+who = "Students in the exercise referral scheme"
+how = "Ask about the exercise referral scheme through Student Wellbeing"
+limits = "Referral only; lasts 8 weeks, then discounted membership"
+source = "https://www.staffs.ac.uk/students/support/student-wellbeing-and-safeguarding/exercise-referral-scheme"
+checked = 2026-12-31
+found_by = "script"

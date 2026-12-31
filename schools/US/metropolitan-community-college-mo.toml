@@ -22,3 +22,14 @@ how = "Go to the tutoring center on your campus (Blue River, Longview, Maple Woo
 source = "https://www.mcckc.edu/student-resources/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Microsoft Office 365 with 1TB of cloud storage."
+who = "Active MCC students"
+how = "Access it from your myMCCKC account"
+limits = "Only while you are an active student"
+source = "https://mcckc.edu/tech-support/techlineonline.aspx"
+checked = 2026-12-31
+found_by = "script"

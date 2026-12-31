@@ -34,3 +34,14 @@ limits = "By appointment; set consultation days"
 source = "https://www.chukyo-u.ac.jp/support/studentlife/a2.html"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Sports facilities (スポーツ施設)"
+category = "health"
+summary = "Use of campus sports training facilities with no registration fee"
+who = "Enrolled students"
+how = "Get the usage briefing on your first visit"
+limits = "First-visit briefing needed by 18:30 on weekdays; busy at lunch and before classes"
+source = "https://www.chukyo-u.ac.jp/support/studentlife/a9.html"
+checked = 2026-12-31
+found_by = "script"

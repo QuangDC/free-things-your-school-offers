@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Türkiye
 
-**31 offers · 21 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**32 offers · 21 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
@@ -21,7 +21,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[Karatay University](TR/karatay-university.md)** · 1 offer
 - **[Marmara University](TR/marmara-university.md)** · 4 offers, 4 software and subscriptions
 - **[Mimar Sinan Fine Arts University](TR/mimar-sinan-fine-arts-university.md)** · 1 offer
-- **[Muğla Sıtkı Koçman University](TR/mugla-stk-kocman-university.md)** · 1 offer, 1 software and subscriptions
+- **[Muğla Sıtkı Koçman University](TR/mugla-stk-kocman-university.md)** · 2 offers, 1 software and subscriptions
 - **[Nevsehir Haci Bektas Veli University](TR/nevsehir-haci-bektas-veli-university.md)** · 1 offer
 - **[Nuh Naci Yazgan University](TR/nuh-naci-yazgan-university.md)** · 2 offers
 - **[Tobb Economics and Technology University](TR/tobb-economics-and-technology-university.md)** · 4 offers, 2 software and subscriptions

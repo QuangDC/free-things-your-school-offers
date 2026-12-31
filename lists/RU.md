@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Russia
 
-**86 offers · 63 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**88 offers · 63 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
@@ -57,7 +57,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[State University of Land Use Planning](RU/state-university-of-land-use-planning.md)** · 1 offer
 - **[Stavropol State Agrarian University](RU/stavropol-state-agrarian-university.md)** · 1 offer
 - **[Togliatti State University](RU/togliatti-state-university.md)** · 1 offer
-- **[Tomsk State University](RU/tomsk-state-university.md)** · 2 offers
+- **[Tomsk State University](RU/tomsk-state-university.md)** · 4 offers
 - **[Tver State Technical University](RU/tver-state-technical-university.md)** · 1 offer
 - **[Tyumen State University](RU/tyumen-state-university.md)** · 1 offer
 - **[Udmurt State University](RU/udmurt-state-university.md)** · 1 offer

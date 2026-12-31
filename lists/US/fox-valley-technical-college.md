@@ -1,19 +1,24 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Fox Valley Technical College
 
-**7 offers** · [School website](https://www.fvtc.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/fox-valley-technical-college.toml)
+**9 offers** · [School website](https://www.fvtc.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/fox-valley-technical-college.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 1
+## Software and subscriptions · 3
 
-[LinkedIn Learning](https://library.fvtc.edu/DatabaseHelp/LIL)
+[LinkedIn Learning](https://library.fvtc.edu/DatabaseHelp/LIL), [Microsoft 365](https://www.fvtc.edu/students/technology-resources), [OneDrive](https://www.fvtc.edu/students/technology-resources)
 
 Details for each one are under its field below.
 
 ## Business, economics and marketing · 1
 
 - **[LinkedIn Learning](https://library.fvtc.edu/DatabaseHelp/LIL)**: Online video courses on business, software and creative skills. Email library@fvtc.edu with the subject LinkedIn Learning, then accept the invite. *For: Students and staff.* Also for: Help with classes, Finding a job. Checked 2026-12-30 ✅ 🤖
+
+## Papers, notes and storage · 2
+
+- **[Microsoft 365](https://www.fvtc.edu/students/technology-resources)**: Microsoft Office download for students. Free for program students. Sign in with your FVTC username and use the Download Office link. *For: FVTC program students.* Checked 2026-12-31 ✅ 🤖
+- **[OneDrive](https://www.fvtc.edu/students/technology-resources)**: 1 TB of free cloud storage, usable on and off campus. 1 TB. Sign in with your FVTC account. *For: All FVTC students.* Checked 2026-12-31 ✅ 🤖
 
 ## Help with classes · 1
 

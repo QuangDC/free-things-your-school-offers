@@ -23,3 +23,23 @@ limits = "Depends on tutor availability and funding. Students must keep weekly a
 source = "https://hillcollege.edu/Student/Advising/Tutoring.html"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Food on campus"
+category = "food"
+summary = "Free food available to students on campus"
+who = "Every Hill College student"
+how = "See the Student Support Resources page"
+source = "https://www.hillcollege.edu/Student/StudentSupportResources/Student%20Support%20Resources.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Performing Arts Series concerts"
+category = "culture"
+summary = "Free-admission programs by performing artists in Hillsboro, with receptions to meet them"
+who = "Students, faculty, staff and community"
+how = "Attend the events on the Hillsboro campus"
+source = "https://www.hillcollege.edu/CampusLife/PerformingArts/PASeries.html"
+checked = 2026-12-31
+found_by = "script"

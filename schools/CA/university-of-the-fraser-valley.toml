@@ -33,3 +33,25 @@ limits = "Students use their UFV student ID card to board"
 source = "https://www.ufv.ca/current-students/campus-services/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Naloxone kits"
+category = "health"
+summary = "Free take-home naloxone kits to reverse opioid overdoses"
+who = "Students, faculty and staff"
+how = "Do the 15-minute online training, then pick up a kit from Student Wellness"
+limits = "Training required"
+source = "https://www.ufv.ca/student-services/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Breakfast program"
+category = "food"
+summary = "Free breakfast program run by the student union food bank"
+who = "UFV students"
+how = "See the UFV-SUS Food Bank page, S Building S3117"
+limits = "Fall and Winter semesters"
+source = "https://www.ufv.ca/student-services/"
+checked = 2026-12-31
+found_by = "script"

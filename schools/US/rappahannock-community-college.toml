@@ -28,3 +28,14 @@ who = "Students and staff."
 source = "https://www.rappahannock.edu/services-and-support/support-programs/mental-health.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Office 365 through the Virginia Community College System, on up to 5 devices."
+who = "Current RCC students (also employees)"
+how = "Sign in with your VCCS email on the Microsoft Office Resources page"
+limits = "Active students; new students from the 2nd day of the semester; Chromebooks only online"
+source = "https://www.rappahannock.edu//services-and-support/academic-resources/student-help-desk/office365.html"
+checked = 2026-12-31
+found_by = "script"

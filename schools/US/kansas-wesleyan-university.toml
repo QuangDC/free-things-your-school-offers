@@ -11,3 +11,14 @@ how = "Walk in at the Student Success Center, 1st floor of Memorial Library."
 source = "https://www.kwu.edu/academics/academic-resources/student-success/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "YMCA membership"
+category = "health"
+summary = "Free membership to the Salina Family YMCA as an alternative place to work out."
+who = "KWU undergraduate students (also faculty and staff)"
+how = "Contact Student Development at (785) 833-4329"
+limits = "Undergraduates only for students"
+source = "https://www.kwu.edu/student-life/"
+checked = 2026-12-31
+found_by = "script"

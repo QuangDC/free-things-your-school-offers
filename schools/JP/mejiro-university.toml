@@ -22,3 +22,14 @@ how = "Follow the install method on the IT centre's special site"
 source = "https://www.mejiro.ac.jp/medai/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Campus shuttle bus (スクールバス)"
+category = "transport"
+summary = "Free school bus to the Iwatsuki campus from Iwatsuki and Urawa-Misono stations"
+who = "Mejiro University students"
+how = "Check the bus timetable on the university website"
+limits = "Runs only on scheduled school bus service days"
+source = "https://www.mejiro.ac.jp/library/access/"
+checked = 2026-12-31
+found_by = "script"

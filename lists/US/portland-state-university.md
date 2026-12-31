@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Portland State University
 
-**5 offers** · [School website](https://www.pdx.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/portland-state-university.toml)
+**7 offers** · [School website](https://www.pdx.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/portland-state-university.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -26,6 +26,11 @@ Details for each one are under its field below.
 ## Printing · 1
 
 - **[Free printing](https://www.pdx.edu/trio-student-support-services/)**: A number of free printed pages or free printing on campus. *For: Students.* Checked 2026-12-30 ✅ 🤖
+
+## Getting around · 2
+
+- **[Biketown bike share](https://www.pdx.edu/student-life/campus-life)**: Free use of Biketown bikes listed by Transportation Services. Ask PSU Transportation Services. *For: PSU community.* Checked 2026-12-31 ✅ 🤖
+- **[Streetcar](https://www.pdx.edu/student-life/campus-life)**: Free streetcar rides listed by Transportation Services. Ask PSU Transportation Services. *For: PSU community.* Checked 2026-12-31 ✅ 🤖
 
 ## Legal, tax and money help · 1
 

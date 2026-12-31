@@ -79,3 +79,35 @@ who = "Students."
 source = "https://counseling.vcu.edu/students/timelycare/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office 365 for all currently enrolled students."
+who = "All currently enrolled VCU students"
+how = "See the VCU Microsoft Software askIT page"
+limits = "Access ends when you leave VCU"
+source = "https://student-tech.vcu.edu/software/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Microsoft Windows"
+category = "software"
+summary = "Download Microsoft Windows for PC or Mac at no cost."
+who = "VCU students"
+how = "Download through the link on the School of Medicine laptop requirements page"
+limits = "Downgrade an upgraded licence when you leave VCU"
+source = "https://ts.som.vcu.edu/students/laptop-requirements/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "App2Go virtual software"
+category = "software"
+summary = "Over a dozen high-cost software applications streamed to your own device."
+who = "Currently enrolled VCU students"
+how = "See go.vcu.edu/app2go"
+source = "https://student-tech.vcu.edu/software/"
+checked = 2026-12-31
+found_by = "script"

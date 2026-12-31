@@ -3,9 +3,9 @@
 
 **Good for:** Cheap ways to have a good weekend.
 
-124 offers · 105 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+139 offers · 117 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
-## United States · 36 schools
+## United States · 47 schools
 
 - **Alamo Colleges District**: [3 for Free museum admission](https://www.alamo.edu/3forfree)
 - **Allegheny College**: [Game room and board game loans](https://allegheny.edu/student-life/campus-center-and-store/) 🤖
@@ -18,11 +18,18 @@
 - **Crown College**: [Home athletic events](https://www.crown.edu/campuslife/benefits/) 🤖
 - **D'Youville University**: [Sports tickets](https://www.dyu.edu/campus-life/recreation-wellness) 🤖
 - **Drexel University**: [Philadelphia Art Museum student membership](https://drexel.edu/news/archive/2025/November/how-to-use-dragoncard), [Free Penn Museum entry on weekday afternoons](https://drexel.edu/news/archive/2025/November/how-to-use-dragoncard)
+- **Earlham College**: [Student Activities Board events](https://earlham.edu/student-life/student-activities/) 🤖
+- **Eastern Arizona College**: [Athletic and campus events](https://eac.edu/student-life/) 🤖
 - **Framingham State University**: [Museum of Fine Arts Boston](https://www.framingham.edu/campus-life/arts-ideas/free-museum-access) 🤖, [Danforth Art Museum](https://www.framingham.edu/campus-life/arts-ideas/free-museum-access) 🤖
+- **Gogebic Community College**: [Mt. Zion ski lift ticket](https://www.gogebic.edu/studentlife/studentactivities/index.html) 🤖, [Outdoor gear and games loans (Samsons Outfitter)](https://www.gogebic.edu/studentlife/outfitter.html) 🤖
 - **Harvard University**: [Harvard Museums of Science & Culture](https://hmsc.harvard.edu/visit/), [Harvard Film Archive screenings](https://guides.library.harvard.edu/perks) 🤖
+- **Hill College**: [Performing Arts Series concerts](https://www.hillcollege.edu/CampusLife/PerformingArts/PASeries.html) 🤖
+- **Huntingdon College**: [Athletic and college events](https://www.huntingdon.edu/campus-life/student-services/security/student-identification/) 🤖
 - **Life Pacific University**: [Monthly arts field trips](https://lifepacific.edu/student-life/residence-life/arts/) 🤖
 - **Massachusetts Institute of Technology**: [Student Lending Art Program](https://listart.mit.edu/exhibitions/2026-student-lending-art-program-exhibition-lottery), [Free entry to three Boston art museums](https://arts.mit.edu/opportunities/arts-access/)
 - **Minnesota State University, Mankato**: [Esports and gaming space](https://services.mnsu.edu/TDClient/30/Portal/KB/Article/1128/Getting-Started-with-Technology-for-Students-Tech-Guide)
+- **Mississippi Gulf Coast Community College**: [Game, billiard and movie rooms (Denson Hall)](https://mgccc.edu/about/student-life/denson-hall-student-center/) 🤖
+- **Missouri University of Science and Technology**: [Leach Theatre shows](https://www.mst.edu/students/) 🤖
 - **Mount Holyoke College**: [Friends of Art student membership](https://artmuseum.mtholyoke.edu/students/free-student-membership/) 🤖
 - **Mount Mercy University**: [Organ and bells music lessons](https://www.mtmercy.edu/undergraduate/campus-life/activities/music) 🤖
 - **New York Institute of Technology**: [Student tickets to the Met museum](https://www.nyit.edu/student-life/support/financial-success-and-wellness/student-freebies-and-discounts/) 🤖
@@ -30,6 +37,8 @@
 - **North Greenville University**: [Fine arts and theatre tickets](https://www.ngu.edu/life-at-ngu/campus-life/arts-culture/fine-arts-tickets/) 🤖
 - **Northeast Community College**: [Kanopy](https://northeast.edu/support-services/library/databases) 🤖
 - **Quinsigamond Community College**: [Worcester Art Museum admission](https://www.qcc.edu/news/2026/02/04/free-admission-worcester-art-museum-dont-miss-out)
+- **Rochester Community and Technical College**: [Athletics game tickets](https://www.rctc.edu/studentlife/student-life-events/) 🤖
+- **Rose State College**: [Theatre tickets](https://rose.edu/student-life/the-arts/) 🤖
 - **St. Clair County Community College**: [Kanopy](https://answers.sc4.edu/faq/355009) 🤖
 - **Towson University**: [Planetarium shows](https://www.towson.edu/news/articles/2025/tiger-perks.html)
 - **University at Buffalo**: [Kayaking on Lake LaSalle](https://sa.buffalo.edu/services)
@@ -42,6 +51,8 @@
 - **University of Missouri-Kansas City**: [National Museum of Toys and Miniatures entry](https://www.umkc.edu/get-involved/events/stress-less-fest.php)
 - **University of Nebraska at Omaha**: [Home sports tickets](https://www.unomaha.edu/milo-bail-student-center/mavcard/index.php)
 - **University of Nevada, Las Vegas**: [Student sports tickets](https://www.unlv.edu/gpsa/recreational-resources)
+- **University of New Orleans**: [Athletic event tickets](https://www.lsuneworleans.edu/it/id-cards) 🤖
+- **Williston State College**: [Teton athletics games](https://willistonstate.edu/students/Campus-Life/Get-Involved/) 🤖
 - **York University**: [York Public Schools athletic events](https://www.york.edu/student-life/) 🤖
 
 ## Australia · 2 schools
@@ -91,7 +102,7 @@
 
 - **Universidad Salvadorena "Alberto Masferrer"**: [Arts workshops (espacios formativos gratuitos)](https://www.usam.edu.sv/experiencia) 🤖
 
-## France · 12 schools
+## France · 13 schools
 
 - **Conservatoire National des Arts et Métiers**: [Arts et Métiers museum (Musée des Arts et Métiers)](https://culture.cnam.fr/) 🤖
 - **Ecole des Ingénieurs de la Ville de Paris**: [Theatre and museum outings (sorties gratuites)](http://www.eivp-paris.fr/campus-eivp/vie-etudiante-et-associative) 🤖
@@ -103,6 +114,7 @@
 - **Université de Toulon**: [Student activities (Vie étudiante)](https://www.univ-tln.fr/profil-etudiant/) 🤖
 - **Université de Toulouse**: [Winter events (Les Parenthèses d'Hiver)](https://www.utoulouse.fr/vie-etudiante-et-associative/les-parentheses-dhiver-animations-gratuites) 🤖
 - **Université du Littoral Côte d'Opale**: [BULCO cultural events (Animation culturelle)](https://www.univ-littoral.fr/campus/vie-etudiante/bulco-bibliotheques-universitaires/) 🤖
+- **Université Le Havre Normandie**: [Arts workshops at lunchtime](https://www.univ-lehavre.fr/en/campus-life/cultural-life/artistic-and-cultural-workshops/) 🤖, [Music rehearsal studio](https://www.univ-lehavre.fr/en/campus-life/cultural-life/artistic-and-cultural-workshops/) 🤖, [Culture Focus performances and cinema](https://www.univ-lehavre.fr/en/campus-life/cultural-life/culture-card/) 🤖
 - **Université Marie et Louis Pasteur**: [Cultural workshops (ateliers artistiques et culturels)](https://www.umlp.fr/vie-etudiante/la-culture/rencontres-visites-et-ateliers-artistiques-et-culturels) 🤖
 - **École nationale supérieure d'architecture de La Réunion**: [Médiathèque Numérique](https://www.lareunion-archi.fr/lecole/ressources-documentaires/) 🤖, [MusicMe](https://www.lareunion-archi.fr/lecole/ressources-documentaires/) 🤖
 

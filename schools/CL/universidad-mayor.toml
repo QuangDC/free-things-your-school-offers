@@ -23,3 +23,13 @@ limits = "Only for this online degree plan."
 source = "https://advance.umayor.cl/educacion-online/ingenieria-civil-informatica-plan-continuidad"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Counselling (Atención psicológica individual)"
+category = "health"
+summary = "Brief individual psychotherapy, crisis support and vocational guidance, on site or by video"
+who = "Undergraduate, postgraduate, Tec and Advance students"
+how = "Book an initial attention hour (HAI) through the DAE psychological support page"
+source = "https://www.umayor.cl/dae-umayor/apoyo-psicologico.php"
+checked = 2026-12-31
+found_by = "script"

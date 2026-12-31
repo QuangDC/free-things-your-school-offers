@@ -23,3 +23,13 @@ limits = "Install on up to 5 devices; only while enrolled. The license cannot be
 source = "https://www.lincoln.edu/about/information-technology/lincoln-university-office-365-program.html"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Tutoring (Knack)"
+category = "learning"
+summary = "Peer tutoring by students who passed the same courses, one-to-one or in groups, online or in person"
+who = "All current Lincoln University students"
+how = "Sign up on the Knack site and search for a tutor by course"
+source = "https://www.lincoln.edu/student-success/ed-tech-training/knack-tutoring.html"
+checked = 2026-12-31
+found_by = "script"

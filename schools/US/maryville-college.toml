@@ -11,3 +11,13 @@ limits = "Counseling Center: up to 8 sessions a semester, 16 per academic year."
 source = "https://www.maryvillecollege.edu/campus-life/mccares/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Uwill teletherapy"
+category = "health"
+summary = "Virtual teletherapy with a therapist you choose, a 24/7 crisis line and wellness programmes."
+who = "All Maryville College students"
+how = "Use the Uwill online platform; crisis line 833-646-1526"
+source = "https://www.maryvillecollege.edu/campus-life/student-services/health/uwill/"
+checked = 2026-12-31
+found_by = "script"

@@ -21,3 +21,13 @@ limits = "Free access lasts for as long as you are a current student at CLC."
 source = "https://www.clcillinois.edu/why-clc/how-will-clc-help-me-to-be-successful/supporting-your-academic-journey"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Psychological counselling for students."
+who = "CLC students"
+how = "See the college's wellness options"
+source = "https://www.clcillinois.edu/why-clc/what's-it-like-to-be-a-student-at-clc"
+checked = 2026-12-31
+found_by = "script"

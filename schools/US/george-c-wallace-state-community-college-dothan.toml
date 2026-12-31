@@ -33,3 +33,13 @@ limits = "3 free counseling sessions; 24/7 crisis support."
 source = "https://wallace.edu/uwill/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Career assessment"
+category = "career"
+summary = "Free career assessment code."
+who = "Wallace students"
+how = "Schedule an Advising Center appointment or email advising@wallace.edu"
+source = "https://wallace.edu/campus-life-resources/advising-services/counseling-services/"
+checked = 2026-12-31
+found_by = "script"

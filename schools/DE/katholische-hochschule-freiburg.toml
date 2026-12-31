@@ -33,3 +33,13 @@ limits = "Non-commercial research and teaching only; publications made with it m
 source = "https://www.kh-freiburg.de/de/hochschule/it-abteilung"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "German course online (Online-Deutschkurs)"
+category = "learning"
+summary = "Free online German course to prepare for an exchange semester"
+who = "Admitted incoming exchange students"
+how = "Details are sent after admission to the exchange semester"
+source = "https://www.kh-freiburg.de/de/internationales/wege-an-die-kh/studierende"
+checked = 2026-12-31
+found_by = "script"

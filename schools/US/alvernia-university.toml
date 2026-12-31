@@ -32,3 +32,24 @@ how = "Contact the Academic Success Center"
 source = "https://www.alvernia.edu/current-students/academic-success-center"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Health care"
+category = "health"
+summary = "Medical and Counseling Center care for acute illness, minor injuries and health education."
+who = "Alvernia students"
+how = "Call 610-568-1467 for an appointment."
+limits = "Free in most cases, not all."
+source = "https://www.alvernia.edu/current-students/medical-and-counseling-center/health-services"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Online emotional health screening"
+category = "health"
+summary = "Anonymous online screening that helps decide whether to book a counsellor."
+who = "Alvernia students"
+how = "Take it online from the Counseling Services page."
+source = "https://www.alvernia.edu/current-students/medical-and-counseling-center/counseling-services"
+checked = 2026-12-31
+found_by = "script"

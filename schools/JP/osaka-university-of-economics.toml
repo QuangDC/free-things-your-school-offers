@@ -12,3 +12,13 @@ limits = "Up to 5 personal devices; latest version only; ends when you leave the
 source = "https://www.osaka-ue.ac.jp:443/profile/jyohou/jcenter/guide1/office.html"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "E-learning self-study content (e-Learning)"
+category = "learning"
+summary = "Self-study content and videos of campus events, usable from home"
+who = "Students and staff"
+how = "Log in to KVC, click the e-Learning banner and register as a member"
+source = "https://www.osaka-ue.ac.jp:443/profile/jyohou/jcenter/guide1.html"
+checked = 2026-12-31
+found_by = "script"

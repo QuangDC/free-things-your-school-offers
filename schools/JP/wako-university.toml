@@ -12,3 +12,25 @@ limits = "Covers note-taking papers and annotated handouts only."
 source = "https://www.wako.ac.jp/campuslife/barrier-free/study.html"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft 365 Apps on your own computers, tablets and phones, with OneDrive and Teams"
+who = "Undergraduate, graduate and research students, and teaching staff"
+how = "Self sign-up with your Wako University email address"
+limits = "Up to 5 computers and 5 tablets or phones; student OneDrive up to about 10 GB"
+source = "https://www.wako.ac.jp/library/icc/service/office365-freeoffer.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Minecraft Education"
+category = "software"
+summary = "Minecraft Education on your own computer"
+who = "Students and teaching staff"
+how = "Download it and log in with your Wako University email address"
+limits = "Needs an internet connection"
+source = "https://www.wako.ac.jp/library/icc/service/office365-freeoffer.html"
+checked = 2026-12-31
+found_by = "script"

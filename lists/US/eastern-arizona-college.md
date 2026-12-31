@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Eastern Arizona College
 
-**4 offers** · [School website](https://eac.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/eastern-arizona-college.toml)
+**5 offers** · [School website](https://eac.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/eastern-arizona-college.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -26,3 +26,7 @@ Details for each one are under its field below.
 ## Health, counselling and gym · 1
 
 - **[Counselling](https://eac.edu/academics/advising/)**: Free, confidential counseling for mental health and well-being. Come to the Counseling department or call (928) 428-8253. *For: Students.* Checked 2026-12-30 ✅ 🤖
+
+## Museums, films, sport and fun · 1
+
+- **[Athletic and campus events](https://eac.edu/student-life/)**: Attend campus events, music and theatre performances and athletic competitions for free. Full-time students. Check the campus calendar. *For: Full-time students.* Checked 2026-12-31 ✅ 🤖

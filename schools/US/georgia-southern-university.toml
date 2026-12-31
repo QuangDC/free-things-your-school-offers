@@ -83,3 +83,14 @@ how = "Use online with your GS login, listed under Access in MyDownloads."
 source = "https://www.georgiasouthern.edu/offices/it-services/campus-wide-services/software-downloads"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Printing (MyPrint)"
+category = "printing"
+summary = "No-cost student printing from laptop, phone or campus labs."
+who = "Students on the Statesboro, Armstrong and Liberty campuses"
+how = "Use MyPrint web login, email-to-print or lab computers, then release at a FindMe printer"
+limits = "Statesboro, Armstrong and Liberty campuses"
+source = "https://www.georgiasouthern.edu/offices/it-services/student-services/printing"
+checked = 2026-12-31
+found_by = "script"

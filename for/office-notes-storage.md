@@ -3,7 +3,7 @@
 
 **Good for:** Writing essays, making slides, keeping files safe. Useful in every field.
 
-1267 offers · 1087 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+1293 offers · 1103 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -17,7 +17,7 @@
 - [PomoDone Lite](https://education.github.com/pack): A timer for studying in short blocks.
 - [Lucidchart Education account](https://lucid.co/lucidchart/use-cases/education): Draw flowcharts and diagrams, also together.
 
-## United States · 670 schools
+## United States · 682 schools
 
 - **Abraham Baldwin Agricultural College**: [Microsoft 365](https://www.abac.edu/campus_life/technology.html) 🤖
 - **Adelphi University**: [Microsoft 365](https://www.adelphi.edu/it-services/) 🤖
@@ -68,7 +68,7 @@
 - **Bradley University**: [Microsoft 365](https://www.bradley.edu/about/admin-offices/information-technology/it-service-desk/) 🤖
 - **Brescia University**: [Microsoft 365](https://www.brescia.edu/technology-discounts/) 🤖
 - **BridgeValley Community and Technical College**: [Microsoft 365](https://www.bridgevalley.edu/offices/information-technology/account-access.html) 🤖
-- **Brigham Young University**: [Microsoft 365](https://fye.byu.edu/tech-free-software) 🤖
+- **Brigham Young University**: [Microsoft 365](https://fye.byu.edu/tech-free-software) 🤖, [Microsoft Copilot Enterprise](https://genai.byu.edu/microsoft-announcement) 🤖
 - **Brightpoint Community College**: [Microsoft 365](https://www.brightpoint.edu/services/technology-support/) 🤖
 - **Bristol Community College**: [Microsoft 365](https://bristolcc.edu/learnatbristol/prepareforcollege/digitalliteracyandtools.html) 🤖
 - **Brookdale Community College**: [Microsoft 365](https://www.brookdalecc.edu/oit/office365-for-all/) 🤖
@@ -196,6 +196,7 @@
 - **Florida State University**: [Microsoft 365](https://its.fsu.edu/help/it-support/students) 🤖
 - **Foothill College**: [Microsoft 365](https://www.foothill.edu/online-learning/students/office365-for-students.html) 🤖
 - **Fort Hays State University**: [Microsoft 365](https://www.fhsu.edu/tigertech/software/) 🤖
+- **Fox Valley Technical College**: [Microsoft 365](https://www.fvtc.edu/students/technology-resources) 🤖, [OneDrive](https://www.fvtc.edu/students/technology-resources) 🤖
 - **Friends University**: [Microsoft 365](https://www.friends.edu/technology/campus-email/) 🤖
 - **Front Range Community College**: [Microsoft 365](http://news.frontrange.edu/2025/08/22/wolf-welcome-at-frcc-your-questions-answered-resources-to-help-you-thrive/) 🤖
 - **Fullerton College**: [Microsoft 365](https://library.fullcoll.edu/laptop-semester-loan-program/) 🤖
@@ -279,7 +280,9 @@
 - **Kodiak College**: [Microsoft 365](https://koc.alaska.edu/student-support/technology-support/software-resources.cshtml) 🤖
 - **Lafayette College**: [Microsoft 365](https://help.lafayette.edu/technology-guide-for-students/) 🤖
 - **Lake Superior State University**: [Microsoft 365](https://www.lssu.edu/it/students/office-365-for-lssu-students/) 🤖, [OneDrive](https://www.lssu.edu/it/students/office-365-for-lssu-students/) 🤖
+- **Lakeland Community College**: [Microsoft 365](https://lakelandcc.teamdynamix.com/TDClient/2001/Portal/KB/Search?SearchText=%2523Office365) 🤖
 - **Lakes Region Community College**: [Microsoft 365](https://www.lrcc.edu/help-desk/it-email/) 🤖
+- **Lamar State College Orange**: [Microsoft 365](https://www.lsco.edu/offices/information-services/software-licensing.php) 🤖
 - **Lane Community College**: [Microsoft 365](https://support.lanecc.edu/student-faqs/office365) 🤖
 - **Laney College**: [Microsoft 365](https://laney.edu/tech-center/student-tech-support) 🤖
 - **Lansing Community College**: [Microsoft 365](https://www.lcc.edu/library/study-spaces-and-tech/computers-software.html) 🤖
@@ -303,6 +306,7 @@
 - **Loyola University New Orleans**: [Microsoft 365](https://it.loyno.edu/downloads/microsoft-office-365) 🤖
 - **Lycoming College**: [Microsoft 365](https://www.lycoming.edu/its/information-commons/office-365.aspx) 🤖
 - **Madison Area Technical College**: [Microsoft 365](https://libguides.madisoncollege.edu/technology/software) 🤖, [Adobe Acrobat Pro DC](https://libguides.madisoncollege.edu/technology/software) 🤖
+- **Manchester Community College NH**: [Microsoft 365](https://library.mccnh.edu/home/FAQs) 🤖
 - **Mansfield University of Pennsylvania**: [Microsoft 365](https://helpdesk.commonwealthu.edu/TDClient/66/Portal/KB/Article/3452/Personal-Computer-Software-Purchasing-Info) 🤖
 - **Marion Military Institute**: [Microsoft 365](https://marionmilitary.edu/microsoft-office-365/) 🤖
 - **Marquette University**: [Microsoft 365](https://www.marquette.edu/its/help/softwarediscounts.shtml) 🤖
@@ -320,6 +324,7 @@
 - **Meredith College**: [Microsoft 365](https://www.meredith.edu/technology-services/campus-software/) 🤖, [Antivirus software download](https://www.meredith.edu/technology-services/campus-software/) 🤖
 - **Messiah University**: [Microsoft 365](https://www.messiah.edu/its/pages/student_computer_services_scs) 🤖
 - **Methodist University**: [Microsoft 365](https://www.methodist.edu/offices-services/its/laptops/) 🤖, [Microsoft OneDrive](https://www.methodist.edu/offices-services/its/laptops/) 🤖
+- **Metropolitan Community College (MO)**: [Microsoft 365](https://mcckc.edu/tech-support/techlineonline.aspx) 🤖
 - **Metropolitan State College of Denver**: [Microsoft 365](https://www.msudenver.edu/technology/student-roadmap/) 🤖
 - **Miami Dade College**: [Microsoft 365](https://www.mdc.edu/remote-learning-students/tools-and-resources/free-resources-and-digital-materials/) 🤖
 - **Michigan Technological University**: [Microsoft 365](https://servicedesk.mtu.edu/TDClient/1801/Portal/KB/ArticleDet?ID=131964) 🤖, [OneDrive](https://servicedesk.mtu.edu/TDClient/1801/Portal/KB/ArticleDet?ID=131964) 🤖
@@ -413,6 +418,7 @@
 - **Otterbein University**: [Microsoft 365](https://www.otterbein.edu/information-technology/) 🤖
 - **Owens Community College**: [Microsoft 365](https://www.owens.edu/office365/) 🤖
 - **Owensboro Community and Technical College**: [Microsoft 365](https://owensboro.kctcs.edu/dual-credit/secondary-partner-resources/minimal-computer-requirements.aspx) 🤖
+- **Pace University**: [Microsoft 365](https://www.pace.edu/its/it-services/computing-and-software) 🤖, [OneDrive](https://www.pace.edu/its/it-services/computing-and-software) 🤖
 - **Pacific Lutheran Theological Seminary**: [Microsoft 365](https://www.plts.edu/students/student-services/technology.html) 🤖
 - **Pacific Lutheran University**: [Microsoft 365](https://kb.plu.edu/software-licenses) 🤖
 - **Palomar College**: [Microsoft 365](https://www.palomar.edu/is/studenttechnologyhelp/) 🤖
@@ -423,6 +429,7 @@
 - **Pearl River Community College**: [Microsoft 365](https://prcc.edu/about/office-of-information-technology/) 🤖
 - **Pellissippi State Community College**: [Microsoft Office Specialist exam](https://lib.pstcc.edu/itacademy) 🤖
 - **Pennsylvania College of Technology**: [OneDrive](https://www.pct.edu/student-life/information-technology-services/student-accounts-services) 🤖
+- **Pennsylvania State University**: [Antivirus software](https://www.it.psu.edu/software/) 🤖
 - **Pensacola Christian College**: [Microsoft 365](https://www.pcci.edu/current-students/computer-requirements.aspx) 🤖
 - **Pensacola State College**: [Microsoft 365](https://www.pensacolastate.edu/office-365/) 🤖
 - **Pfeiffer University**: [Microsoft 365](https://techsupport.pfeiffer.edu/support/solutions/articles/4000196804-how-to-install-office-365) 🤖
@@ -433,6 +440,7 @@
 - **Pima Community College**: [Microsoft 365](https://pima.edu/student-resources/support-services/computing-resources/software-purchase.html) 🤖
 - **Pittsburg State University**: [Microsoft 365](https://www.pittstate.edu/it/pitt-start/ms-office.html) 🤖, [Microsoft Copilot](https://www.pittstate.edu/it/pitt-start/ms-office.html) 🤖
 - **Plymouth State University**: [Microsoft 365](https://libanswers.plymouth.edu/faq/26443) 🤖
+- **Pomona College**: [Microsoft Copilot Chat](https://www.pomona.edu/administration/its/ai-resources) 🤖
 - **Portland State University**: [Microsoft Office](https://www.pdx.edu/technology/microsoft-office)
 - **Pratt Community College**: [Microsoft 365](https://prattcc.edu/student-services/) 🤖
 - **Pratt Institute**: [Microsoft 365](https://www.pratt.edu/administrative-departments/technology/technology-resources/laptop-software-guidelines/architecture-b-arch/) 🤖
@@ -444,6 +452,7 @@
 - **Quinsigamond Community College**: [Microsoft 365 Education](https://www.qcc.edu/support/it-service-desk/technical-recommendations)
 - **Radford University**: [Microsoft 365](https://www.radford.edu/information-technology-services/services/computers-and-software.html) 🤖
 - **Ranger College**: [Microsoft 365](https://www.rangercollege.edu/student-services/student-resources/office-365-for-students/office365-for-students.php) 🤖
+- **Rappahannock Community College**: [Microsoft 365](https://www.rappahannock.edu//services-and-support/academic-resources/student-help-desk/office365.html) 🤖
 - **Reed College**: [Microsoft 365](https://www.reed.edu/it/facilities/getting-equipment.html) 🤖
 - **Regent University**: [Microsoft 365](https://www.regent.edu/information-technology/) 🤖
 - **Rend Lake College**: [Microsoft 365](https://rlc.edu/experience) 🤖
@@ -520,6 +529,7 @@
 - **Southwestern Community College**: [Microsoft 365](https://www.swcciowa.edu/information-technology/links-downloads) 🤖
 - **Southwestern Community College (southwesterncc.edu)**: [Microsoft 365](https://www.southwesterncc.edu/it/how-get-copy-microsoft-office/) 🤖
 - **Southwestern Illinois College**: [Microsoft 365](https://www.swic.edu/academics/online-learning/software-faqs/) 🤖
+- **Southwestern University**: [Microsoft 365](https://www.southwestern.edu/it/computing-and-software/) 🤖
 - **SOWELA Technical Community College**: [Microsoft 365](https://libguides.sowela.edu/accounting/microsoft) 🤖
 - **Spalding University**: [Microsoft 365](https://spalding.edu/campus-life/student-technology-resources/) 🤖
 - **St. Bonaventure University**: [Microsoft 365](https://www.sbu.edu/life-at-sbu/student-services/technology-services) 🤖
@@ -559,6 +569,7 @@
 - **The College of St. Scholastica**: [Microsoft 365](https://www.css.edu/it) 🤖
 - **The University of Alabama**: [Microsoft 365](https://oit.ua.edu/software/microsoft-suite-for-students/) 🤖
 - **The University of Arizona**: [Microsoft 365](https://www.arizona.edu/admissions/student-stories/university-arizona-student-perks-discounts-and-free-items) 🤖
+- **The University of Baltimore**: [Microsoft 365](https://www.ubalt.edu/law/student-resources/student-support/tech-for-students.cfm) 🤖
 - **The University of Iowa**: [Microsoft 365](https://its.uiowa.edu/services/microsoft-office) 🤖
 - **The University of Kansas**: [Microsoft 365](https://technology.ku.edu/email) 🤖
 - **The University of Memphis**: [Microsoft 365 with Copilot](https://www.memphis.edu/umtech/solutions/software/software.php)
@@ -622,8 +633,8 @@
 - **University of North Texas**: [Microsoft 365](https://it.unt.edu/helpdesk/software-downloads.html) 🤖
 - **University of Northern Colorado**: [Microsoft 365](https://www.unco.edu/information-management-technology/services/hardware-software-printing/microsoft-office-365/) 🤖
 - **University of Oregon**: [Microsoft 365](https://basicneeds.uoregon.edu/technology) 🤖, [1 TB OneDrive storage for UO students](https://basicneeds.uoregon.edu/technology) 🤖
-- **University of Pittsburgh at Bradford**: [Microsoft 365](https://www.upb.pitt.edu/techfaq) 🤖, [OneDrive cloud storage](https://www.upb.pitt.edu/techfaq) 🤖
-- **University of Pittsburgh-Titusville**: [Microsoft 365](https://www.upt.pitt.edu/students/student-life/computer-center) 🤖
+- **University of Pittsburgh at Bradford**: [Microsoft 365](https://www.upb.pitt.edu/techfaq) 🤖, [OneDrive cloud storage](https://www.upb.pitt.edu/techfaq) 🤖, [Microsoft Azure Dev Tools for Teaching](https://services.pitt.edu/TDClient/33/Portal/KB/Article/255/Getting-Started-with-Microsoft-Desktop-Software-for-Departments) 🤖, [Microsoft Windows](https://services.pitt.edu/TDClient/33/Portal/KB/Article/387/Options-for-Purchasing-Software-and-Free-Software-Downloads) 🤖
+- **University of Pittsburgh-Titusville**: [Microsoft 365](https://www.upt.pitt.edu/students/student-life/computer-center) 🤖, [OneDrive](https://www.titusville.pitt.edu/students/student-life/computer-center) 🤖
 - **University of Rhode Island**: [Microsoft 365](https://its.uri.edu/services/945d3e053d288718a2a58e4f6ea7aa62f16ca4cc45/) 🤖
 - **University of Rio Grande and Rio Grande Community College**: [Microsoft 365](https://www.rio.edu/about-rio/offices-departments/campus-computing-networking) 🤖
 - **University of Rochester**: [Microsoft 365](https://tech.rochester.edu/services/microsoft-365/) 🤖
@@ -652,6 +663,7 @@
 - **Valdosta State University**: [Microsoft 365](https://www.valdosta.edu/technology-services-resources/microsoft365.php) 🤖, [Microsoft Copilot](https://www.valdosta.edu/technology-services-resources/apps-software/m365/copilot.php) 🤖
 - **Vanderbilt University**: [Microsoft Windows upgrade (student benefit)](https://it.vanderbilt.edu/software-store) 🤖
 - **Vermont State University**: [Microsoft 365](https://vermontstate.edu/about/governance-compliance/policies-and-handbooks/student-tech-requirements/) 🤖
+- **Virginia Commonwealth University**: [Microsoft 365](https://student-tech.vcu.edu/software/) 🤖, [Microsoft Windows](https://ts.som.vcu.edu/students/laptop-requirements/) 🤖
 - **Virginia Highlands Community College**: [Microsoft 365](https://www.vhcc.edu/student-resources) 🤖
 - **Virginia Military Institute**: [Microsoft Windows and Office for cadets](https://www.vmi.edu/?p=11843) 🤖
 - **Wabash College**: [Microsoft 365](https://wabash.edu/technology/software) 🤖
@@ -686,7 +698,7 @@
 - **Winthrop University**: [Microsoft 365](https://www.winthrop.edu/technology/student-laptops.aspx) 🤖
 - **Wisconsin Lutheran College**: [Microsoft 365](https://www.wlc.edu/about-wlc/offices-resources/information-technology/index.html) 🤖
 - **Wittenberg University**: [Microsoft 365](https://www.wittenberg.edu/administration/informationtechnology/office-365) 🤖, [OneDrive](https://www.wittenberg.edu/administration/informationtechnology/office-365) 🤖
-- **Wright State University**: [Microsoft 365](https://www.wright.edu/information-technology/microsoft-365) 🤖, [Antivirus software](https://www.wright.edu/information-technology/antivirus-software) 🤖
+- **Wright State University**: [Microsoft 365](https://www.wright.edu/information-technology/microsoft-365) 🤖, [Antivirus software](https://www.wright.edu/information-technology/antivirus-software) 🤖, [Read&Write Gold](https://www.wright.edu/information-technology/software-purchases-for-personal-use) 🤖
 - **Wytheville Community College**: [Microsoft 365](https://www.wcc.vccs.edu/microsoft-student-advantage-wcc-students) 🤖
 - **York Technical College**: [Microsoft 365](https://www.yorktech.edu/current-students/) 🤖
 
@@ -853,7 +865,7 @@
 - **Kwantlen Polytechnic University**: [Microsoft 365](https://www.kpu.ca/design/fashion/equipment-software) 🤖
 - **Laurentian University of Sudbury**: [Microsoft 365](https://laurentian.ca/academics/online-distance-education/recommended-technology) 🤖
 - **Lethbridge College**: [Microsoft 365](https://lethpolytech.ca/departments/information-technology-services/get-office-365) 🤖
-- **MacEwan University**: [Microsoft 365](https://www.macewan.ca/campus-life/news/primer/news-primer-biggest-tech-problems/) 🤖
+- **MacEwan University**: [Microsoft 365](https://www.macewan.ca/campus-life/news/primer/news-primer-biggest-tech-problems/) 🤖, [Read&Write](https://library.macewan.ca/technology-and-spaces/accessibility) 🤖
 - **McGill University**: [Microsoft Office apps](https://www.mcgill.ca/sis/resources/students/technology)
 - **McMaster University**: [Microsoft 365](https://office365.mcmaster.ca/) 🤖
 - **Mount Allison University**: [Microsoft 365](https://mta.ca/current-students/tech-help-students/e-mail-and-office-365-students) 🤖, [OneDrive](https://mta.ca/current-students/tech-help-students/email-and-office-365-students) 🤖
@@ -946,7 +958,7 @@
 - **Université Paris-Saclay**: [Microsoft 365](https://www.universite-paris-saclay.fr/vie-de-campus/services-numeriques) 🤖, [OneDrive](https://www.universite-paris-saclay.fr/vie-de-campus/services-numeriques) 🤖
 - **École des hautes études internationales et politiques**: [Microsoft 365](https://www.heip.fr/lecole/les-bons-plans-et-avantages-etudiants-a-heip/) 🤖
 
-## Germany · 37 schools
+## Germany · 38 schools
 
 - **AKAD University**: [Microsoft 365](https://www.akad.de/der-ausgezeichnete-ecampus/) 🤖
 - **Catholic University of Eichstätt-Ingolstadt**: [Microsoft 365](https://www.ku.de/rechenzentrum/it-services/hard-und-software/software/microsoft-office-365) 🤖
@@ -984,6 +996,7 @@
 - **Tierärztliche Hochschule Hannover**: [Academic Cloud Sync](https://www.tiho-hannover.de/universitaet/verwaltung/it-service/academic-cloud) 🤖
 - **University of Koblenz**: [Microsoft 365](https://www.uni-koblenz.de/de/zimt/services/microsoft-office-365) 🤖
 - **Universität Köln**: [SoFS Cloud Storage](https://itcc.uni-koeln.de/services/accounts-kommunikation/accounts/studierenden-account/ueberblick-angebote) 🤖
+- **Universität Potsdam**: [Microsoft 365](https://www.uni-potsdam.de/de/zim/angebote-loesungen/software-campuslizenzen/microsoft-campuslizenz/datenschutz) 🤖
 - **Universität Rostock**: [Microsoft 365](https://www.itmz.uni-rostock.de/anwendungen/software/microsoft-365/) 🤖
 
 ## Greece · 2 schools
@@ -1000,8 +1013,9 @@
 - **Hong Kong Baptist University**: [Microsoft 365](https://ito.hkbu.edu.hk/services/software-licensing/m365.html) 🤖
 - **The University of Hong Kong**: [Microsoft 365](https://its.hku.hk/software/microsoft-office-365/) 🤖, [OneDrive for Business](https://its.hku.hk/software/microsoft-office-365/) 🤖
 
-## Hungary · 2 schools
+## Hungary · 3 schools
 
+- **Corvinus University of Budapest**: [Microsoft Azure Dev Tools](https://www.uni-corvinus.hu/fooldal/elet-a-corvinuson/informatikai-szolgaltatasok/tovabbi-szolgaltatasok/microsoft-azure-dev-tools/) 🤖, [Microsoft 365](https://www.uni-corvinus.hu/post/get-to-know-our-it-systems/?lang=en) 🤖
 - **Hungarian University of Agriculture and Life Sciences (MATE)**: [Microsoft 365](https://it.uni-mate.hu/microsoft-365-application) 🤖
 - **University of Pecs**: [Microsoft 365](https://it.pte.hu/hu/it/szolgaltatasok/teams) 🤖
 
@@ -1036,11 +1050,12 @@
 - **University of Salerno**: [Microsoft 365](https://web.unisa.it/servizi-on-line/office-365) 🤖
 - **University of Urbino**: [Microsoft 365](https://www.uniurb.it/ateneo/servizi-ict/utilita/office-365) 🤖
 
-## Japan · 54 schools
+## Japan · 56 schools
 
 - **Aichi Toho University**: [Microsoft 365](https://www.aichi-toho.ac.jp/about/institutions/learning_info) 🤖
 - **Baika Women's University**: [Microsoft 365](http://www.baika.ac.jp/campuslife/support/study.html) 🤖
 - **Chikushi Jogakuen University**: [Microsoft 365](https://www.chikushi-u.ac.jp/life/map/it/) 🤖
+- **Chuo Gakuin University**: [Microsoft 365](https://www.cgu.ac.jp/campuslife/pc/microsoft365.html) 🤖
 - **Daido University**: [Microsoft software for home use](https://www.daido-it.ac.jp/center/information/) 🤖
 - **Digital Hollywood University**: [Microsoft 365](https://www.dhw.ac.jp/life/support/) 🤖
 - **Fukuyama University**: [Microsoft 365](https://www.fukuyama-u.ac.jp/campuslife/campus/) 🤖
@@ -1089,6 +1104,7 @@
 - **The University of Tokyo**: [UTokyo Microsoft License](https://utelecon.adm.u-tokyo.ac.jp/en/oc/)
 - **Toyama University of International Studies**: [Microsoft 365](https://www.tuins.ac.jp/campuslife/insc/) 🤖
 - **University of Niigata Prefecture**: [Microsoft 365](https://www.unii.ac.jp/overview/facilities/base-center/) 🤖
+- **Wako University**: [Microsoft 365](https://www.wako.ac.jp/library/icc/service/office365-freeoffer.html) 🤖
 - **Yamanashi Gakuin University**: [Microsoft 365](https://www.ygu.ac.jp/computer/office365/en/) 🤖
 - **Yamanashi University**: [Microsoft 365](https://sojo.yamanashi.ac.jp/en/services-en/software-en/microsoft-365-education-license-a3/) 🤖
 - **Yokohama National University**: [Microsoft 365](https://itsc.ynu.ac.jp/service/microsoft-office365.html) 🤖

@@ -58,3 +58,24 @@ how = "Join your local student association and ask about its food service."
 limits = "Only for association members. Some food is discounted rather than free."
 source = "https://www.scu.edu.au/current-students/services-and-support/financial-support/financial-hardship/"
 checked = 2026-12-30
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free, confidential short-term counselling, in person, by phone, Zoom or email; free interpreters."
+who = "Currently enrolled students"
+how = "Book through the SCU Counselling Service website."
+limits = "Short-term support."
+source = "https://www.scu.edu.au/current-students/services-and-support/counselling/appointments/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "24/7 mental health support line"
+category = "health"
+summary = "Phone or SMS line to a qualified mental health professional at any hour."
+who = "SCU students"
+how = "Phone 1300 782 676 or SMS 0488 884 143."
+source = "https://www.scu.edu.au/current-students/services-and-support/counselling/after-hours-and-crisis-support/"
+checked = 2026-12-31
+found_by = "script"

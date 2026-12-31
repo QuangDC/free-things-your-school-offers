@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Mid-State Technical College
 
-**5 offers** · [School website](https://www.mstc.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/mid-state-technical-college.toml)
+**7 offers** · [School website](https://www.mstc.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/mid-state-technical-college.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -26,6 +26,11 @@ Details for each one are under its field below.
 ## Getting around · 1
 
 - **[Mid-State Shuttle](https://www.mstc.edu/experience-mid-state/student-services-and-support)**: Free student shuttle between campuses and centers. See the Mid-State Shuttle page for rides. *For: Students.* Checked 2026-12-30 ✅ 🤖
+
+## Health, counselling and gym · 2
+
+- **[BetterMynd](https://www.mstc.edu/experience-mid-state/student-services-and-support/counseling-services)**: Free online teletherapy sessions with licensed counselors you choose. Use BetterMynd. *For: Mid-State students.* Checked 2026-12-31 ✅ 🤖
+- **[Counselling](https://www.mstc.edu/experience-mid-state/student-services-and-support/counseling-services)**: Free, confidential support from student success counselors. Call 715-422-5300 or schedule an appointment. *For: Mid-State students.* Checked 2026-12-31 ✅ 🤖
 
 ## Legal, tax and money help · 1
 

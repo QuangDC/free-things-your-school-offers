@@ -23,3 +23,12 @@ limits = "Only the first pack of 8 classes is free"
 source = "https://www.uflouniversidad.edu.ar/clubuflo/categoria/actividad-fisica/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Counselling (asistencia psicológica)"
+category = "health"
+summary = "Free psychological support as part of the healthy university programme."
+who = "UFLO students"
+source = "https://www.uflouniversidad.edu.ar/seccion/sustentabilidad/"
+checked = 2026-12-31
+found_by = "script"

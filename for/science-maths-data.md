@@ -3,7 +3,7 @@
 
 **Good for:** Statistics, modelling, maps, chemistry drawings, thesis data.
 
-443 offers · 234 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+449 offers · 237 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -20,7 +20,7 @@
 - [PopSQL Premium](https://education.github.com/pack): Write and share database queries.
 - [Appfigures](https://education.github.com/pack): Statistics about apps in the app stores.
 
-## United States · 130 schools
+## United States · 133 schools
 
 - **American River College**: [Calculator and Chromebook loans](https://arc.losrios.edu/student-resources/library/about-the-library/computers-printing-scanning-and-wifi) 🤖
 - **Anne Arundel Community College**: [SASP textbook and calculator loans](https://www.aacc.edu/resources/student-success/) 🤖
@@ -56,8 +56,10 @@
 - **CUNY Kingsborough Community College**: [MATLAB](https://www.kbcc.cuny.edu/its/services.html) 🤖, [Wolfram Mathematica](https://www.kbcc.cuny.edu/its/services.html) 🤖
 - **Cypress College**: [Math, physics and statistics tutoring](https://www.cypresscollege.edu/academics/divisions-special-programs/librarylrc/library-learning-resource-center/learning-resource-center/mathematics-learning-center/) 🤖, [SPSS Statistics](https://www.cypresscollege.edu/my-software-hub/) 🤖
 - **Delta College**: [Laptop, calculator and charger loans](https://www.delta.edu/services-support/library.html) 🤖
+- **East Carolina University**: [SAS](https://ecu.teamdynamix.com/TDClient/1409/Portal/Requests/Service/12271/SAS-Software-Licensing) 🤖
 - **Elizabethtown College**: [ChemDraw](https://www.etown.edu/offices/its/Computer_Discounts.aspx) 🤖
 - **Florida Atlantic University**: [Minitab](https://helpdesk.fau.edu/TDClient/2061/Portal/KB/Article/128343/Campus-Licensed-Software) 🤖, [SPSS Statistics](https://helpdesk.fau.edu/TDClient/2061/Portal/KB/Article/128343/Campus-Licensed-Software) 🤖, [Qualtrics](https://helpdesk.fau.edu/TDClient/2061/Portal/KB/Article/128343/Campus-Licensed-Software) 🤖, [Mathematica](https://helpdesk.fau.edu/TDClient/2061/Portal/KB/Article/128343/Campus-Licensed-Software) 🤖
+- **Florida Polytechnic University**: [MATLAB](https://floridapoly.atlassian.net/wiki/spaces/TSKB/pages/4056776705/Software) 🤖, [LabVIEW](https://floridapoly.atlassian.net/wiki/spaces/TSKB/pages/4056776705/Software) 🤖
 - **Florida State University**: [MATLAB](https://its.fsu.edu/services/it-professional-services/myfsuvlab) 🤖, [SPSS Statistics](https://its.fsu.edu/services/it-professional-services/myfsuvlab) 🤖, [SPSS Amos](https://its.fsu.edu/services/it-professional-services/myfsuvlab) 🤖, [SAS](https://its.fsu.edu/services/it-professional-services/myfsuvlab) 🤖, [Stata](https://its.fsu.edu/services/it-professional-services/myfsuvlab) 🤖, [NVivo](https://its.fsu.edu/services/it-professional-services/myfsuvlab) 🤖, [Minitab](https://its.fsu.edu/services/it-professional-services/myfsuvlab) 🤖, [JMP Pro](https://its.fsu.edu/services/it-professional-services/myfsuvlab) 🤖, [Maple](https://its.fsu.edu/services/it-professional-services/myfsuvlab) 🤖
 - **Foothill College**: [Laptop and calculator loans (EOPS/CARE)](https://www.foothill.edu/eops/laptop-loan.html) 🤖
 - **Fort Hays State University**: [SPSS Statistics](https://www.fhsu.edu/tigertech/software/) 🤖
@@ -132,6 +134,7 @@
 - **University of North Carolina Asheville**: [MATLAB](https://kb.unca.edu/kb/matlab-campus-license) 🤖
 - **University of North Texas**: [Willis Library equipment desk](https://guides.library.unt.edu/equipment-guide/checkout-info), [SPSS Statistics](https://it.unt.edu/helpdesk/software-downloads.html) 🤖, [SAS](https://it.unt.edu/helpdesk/software-downloads.html) 🤖, [MATLAB and Simulink](https://it.unt.edu/helpdesk/software-downloads.html) 🤖, [Mathematica](https://it.unt.edu/helpdesk/software-downloads.html) 🤖, [Qualtrics](https://it.unt.edu/helpdesk/software-downloads.html) 🤖
 - **University of Pennsylvania**: [Penn Software Licensing (MATLAB, SPSS, Qualtrics)](https://www.med.upenn.edu/bgs/research-resources-and-policies.html) 🤖
+- **University of Pittsburgh at Bradford**: [Qualtrics](https://teaching.pitt.edu/educational-software-consulting/how-to-resources/) 🤖
 - **University of Rochester**: [ArcGIS](https://tech.rochester.edu/software/arcgis/) 🤖
 - **University of Southern California**: [JMP Pro](https://software.usc.edu/free-to-campus/) 🤖, [SAS](https://software.usc.edu/free-to-campus/) 🤖, [Mathematica](https://software.usc.edu/free-to-campus/) 🤖, [MATLAB](https://software.usc.edu/free-to-campus/) 🤖, [Qualtrics](https://software.usc.edu/free-to-campus/) 🤖
 - **University of Vermont**: [Qualtrics](https://www.uvm.edu/it/recommended-software) 🤖
@@ -239,7 +242,7 @@
 - **Catholic University of Eichstätt-Ingolstadt**: [IBM SPSS Statistics](https://www.ku.de/rechenzentrum/it-services/hard-und-software/software) 🤖
 - **Duale Hochschule Baden-Württemberg Heidenheim**: [MATLAB](https://www.heidenheim.dhbw.de/service-einrichtungen/it-service-center) 🤖
 - **Duale Hochschule Baden-Württemberg Villingen-Schwenningen**: [MATLAB](https://www.dhbw-vs.de/en/about-us/central-departments/it-service-center/software-24610139.html) 🤖
-- **Eberhard Karls Universität Tübingen**: [MATLAB](https://uni-tuebingen.de/einrichtungen/zentrum-fuer-datenverarbeitung/dienstleistungen/clients/software/matlab-einzelplatzlizenz/) 🤖
+- **Eberhard Karls Universität Tübingen**: [MATLAB](https://uni-tuebingen.de/einrichtungen/zentrum-fuer-datenverarbeitung/dienstleistungen/clients/software/matlab-einzelplatzlizenz/) 🤖, [SPSS](https://uni-tuebingen.de/einrichtungen/zentrum-fuer-datenverarbeitung/dienstleistungen/clients/software/spss/) 🤖
 - **Fachhochschule Erfurt**: [ArcGIS](https://www.fh-erfurt.de/zentrale-einrichtungen/hochschulrechenzentrum/software-fuer-studierende) 🤖, [MATLAB](https://www.fh-erfurt.de/zentrale-einrichtungen/hochschulrechenzentrum/software) 🤖
 - **Friedrich-Schiller-Universität Jena**: [ArcGIS Pro](https://wiki.uni-jena.de/spaces/URZ010SD/pages/22453199/Software+f%C3%BCr+Studierende+Promovenden) 🤖, [LabVIEW](https://wiki.uni-jena.de/spaces/URZ010SD/pages/22453199/Software+f%C3%BCr+Studierende+Promovenden) 🤖, [Mathematica](https://wiki.uni-jena.de/spaces/URZ010SD/pages/22453199/Software+f%C3%BCr+Studierende+Promovenden) 🤖, [MATLAB](https://wiki.uni-jena.de/spaces/URZ010SD/pages/22453199/Software+f%C3%BCr+Studierende+Promovenden) 🤖, [SPSS Amos](https://wiki.uni-jena.de/spaces/URZ010SD/pages/22453199/Software+f%C3%BCr+Studierende+Promovenden) 🤖, [SPSS Statistics](https://wiki.uni-jena.de/spaces/URZ010SD/pages/22453199/Software+f%C3%BCr+Studierende+Promovenden) 🤖, [SigmaPlot](https://wiki.uni-jena.de/spaces/URZ010SD/pages/22453199/Software+f%C3%BCr+Studierende+Promovenden) 🤖
 - **Hochschule Bremen**: [MATLAB](https://www.hs-bremen.de/studieren/im-studium/zugaenge-und-portale/) 🤖
@@ -247,7 +250,7 @@
 - **Hochschule Osnabrück**: [MATLAB](https://www.hs-osnabrueck.de/en/servicedesk/other-it-services/) 🤖, [SPSS Statistics](https://www.hs-osnabrueck.de/en/servicedesk/other-it-services/) 🤖
 - **Hochschule Wismar**: [MATLAB](https://www.hs-wismar.de/hochschule/einrichtungen/itsmz/it-info/) 🤖
 - **Hochschule Zittau/Görlitz (FH)**: [MATLAB](https://hrz.hszg.de/hard-software/software-fuer-studierende) 🤖
-- **RPTU Kaiserslautern-Landau**: [MATLAB](https://rz.rptu.de/dienstleistungen/software-lizenzen/matlab) 🤖
+- **RPTU Kaiserslautern-Landau**: [MATLAB](https://rz.rptu.de/dienstleistungen/software-lizenzen/matlab) 🤖, [SPSS](https://rz.rptu.de/en/dienstleistungen/software-lizenzen/spss) 🤖
 - **Technische Hochschule Mittelhessen**: [SPSS](https://www.thm.de/its/it-lizenzmanagement/softwareangebot/ibm-spss.html) 🤖
 - **Technische Hochschule Ulm**: [LabVIEW](https://www.thu.de/en/studies/at-university/it-services) 🤖, [MATLAB](https://www.thu.de/en/studies/at-university/it-services) 🤖
 - **Universität des Saarlandes**: [IBM SPSS Statistics](https://www.uni-saarland.de/lehrstuhl/popp/service-software/software-zur-datenauswertung.html) 🤖

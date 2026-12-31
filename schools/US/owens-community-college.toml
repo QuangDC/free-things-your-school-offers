@@ -47,3 +47,34 @@ limits = "Installs on up to five personal computers plus mobile devices."
 source = "https://www.owens.edu/office365/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Yoga classes"
+category = "health"
+summary = "Professional drop-in yoga classes every week for mental and emotional well-being."
+who = "Current Owens students only"
+how = "Drop in at Room 105, Center for Fine and Performing Arts, Tuesdays and Thursdays at 4 p.m."
+limits = "Bring your own water"
+source = "https://www.owens.edu/student-support-campus-life/student-services/counseling/student-info/free-yoga/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Campus shuttle bus (Owens Shuttle)"
+category = "transport"
+summary = "Free transportation to the Toledo-area Campus."
+who = "Owens students"
+how = "See the shuttle schedule on the Student Services page"
+source = "https://www.owens.edu/student-support-campus-life/student-services/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Free Store"
+category = "other"
+summary = "A Free Store run with the Center for Campus and Community Connections."
+who = "Owens students"
+how = "Ask the Center for Campus and Community Connections"
+source = "https://www.owens.edu/student-support-campus-life/student-services/"
+checked = 2026-12-31
+found_by = "script"

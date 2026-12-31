@@ -22,3 +22,14 @@ limits = "Up to five devices per student."
 source = "https://www.montgomery.edu/technical-help/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Printing"
+category = "printing"
+summary = "No printing fee in the library for class-related printing."
+who = "Curriculum students"
+how = "Print from the library computers"
+limits = "Class-related printing only"
+source = "https://www.montgomery.edu/library/library-handbook/"
+checked = 2026-12-31
+found_by = "script"

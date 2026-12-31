@@ -48,3 +48,32 @@ how = "Log into my.pitt.edu and select 'Software Downloads' from the Resources m
 source = "https://www.upb.pitt.edu/techfaq"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Microsoft Azure Dev Tools for Teaching"
+category = "software"
+summary = "Microsoft developer tools such as Project, Visio and Visual Studio Enterprise for own computers."
+who = "University students, faculty and staff"
+how = "Get them from the Azure Dev Tools for Teaching site"
+source = "https://services.pitt.edu/TDClient/33/Portal/KB/Article/255/Getting-Started-with-Microsoft-Desktop-Software-for-Departments"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Microsoft Windows"
+category = "software"
+summary = "Windows downloadable at no cost from the Software Download Service."
+who = "Pitt students"
+how = "Download from the Software Download Service via my.pitt.edu"
+source = "https://services.pitt.edu/TDClient/33/Portal/KB/Article/387/Options-for-Purchasing-Software-and-Free-Software-Downloads"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Qualtrics"
+category = "software"
+summary = "Online survey tool to collect, store and analyse responses."
+who = "Pitt students, faculty and staff"
+source = "https://teaching.pitt.edu/educational-software-consulting/how-to-resources/"
+checked = 2026-12-31
+found_by = "script"

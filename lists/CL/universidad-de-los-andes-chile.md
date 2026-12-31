@@ -1,9 +1,13 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Universidad de los Andes, Chile
 
-**2 offers** · [School website](http://www.uandes.cl/) · [All schools in Chile](../CL.md) · [Edit this school](../../schools/CL/universidad-de-los-andes-chile.toml)
+**3 offers** · [School website](http://www.uandes.cl/) · [All schools in Chile](../CL.md) · [Edit this school](../../schools/CL/universidad-de-los-andes-chile.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
+
+## Help with classes · 1
+
+- **[Research data management training (capacitaciones)](https://www.uandes.cl/biblioteca/cienciaabierta/rdm/)**: Free training on managing research data, in person or online. Ask through the library's open science pages. *For: UANDES researchers.* Checked 2026-12-31 ✅ 🤖
 
 ## Health, counselling and gym · 2
 

@@ -86,3 +86,24 @@ limits = "Needs an active Colgate network account."
 source = "https://www.colgate.edu/about/campus-services-and-resources/software"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Psychiatric services"
+category = "health"
+summary = "Psychiatric care as part of the free counselling and psychological services."
+who = "All enrolled students"
+how = "Contact Counseling and Psychological Services"
+limits = "Outside prescriptions and insurance-billed care are separate"
+source = "https://www.colgate.edu/student-life/health-and-wellness/counseling-and-psychological-services"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Individual and group therapy, crisis and after-hours support."
+who = "Matriculated students"
+how = "Contact the Counseling Center; after hours call 315-228-7385 and dial #2"
+source = "https://www.colgate.edu/student-life/health-and-wellness/counseling-and-psychological-services/services"
+checked = 2026-12-31
+found_by = "script"

@@ -1,12 +1,13 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Dhofar University
 
-**3 offers** · [School website](http://www.du.edu.om/) · [All schools in Oman](../OM.md) · [Edit this school](../../schools/OM/dhofar-university.toml)
+**4 offers** · [School website](http://www.du.edu.om/) · [All schools in Oman](../OM.md) · [Edit this school](../../schools/OM/dhofar-university.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Getting around · 1
+## Getting around · 2
 
+- **[Transport for female hostel students](https://www.du.edu.om/ar/campus-life-in-du/)**: Free transport to shopping centres, hospital and airport, plus weekend outings. Hostel residents only. Arranged by the university. *For: Female students living in the hostel.* Checked 2026-12-31 ✅ 🤖
 - **[Transport for male students with disabilities](https://www.du.edu.om/campus-life-in-du/)**: Free transport between the accommodation and the campus for male students with disabilities. Ask the university student affairs office. *For: Male students with disabilities.* Checked 2026-12-31 ✅ 🤖
 
 ## Health, counselling and gym · 1

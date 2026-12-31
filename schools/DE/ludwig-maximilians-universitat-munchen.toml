@@ -11,3 +11,14 @@ how = "Log in with the UB E-Medien login."
 source = "https://www.lmu.de/de/workspace-fuer-studierende/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Grammarly"
+category = "ai"
+summary = "AI writing assistant that suggests grammar, spelling, punctuation and style fixes for English texts."
+who = "All LMU students"
+how = "Log in at www.lmu.de/grammarly-login"
+limits = "English only; under-16s need guardian consent; disclose use in graded work"
+source = "https://www.lmu.de/de/die-lmu/struktur/zentrale-universitaetsverwaltung/it-services-division/it-servicedesk/zentrale-it-angebote/grammarly/"
+checked = 2026-12-31
+found_by = "script"

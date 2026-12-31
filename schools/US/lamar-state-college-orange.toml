@@ -41,3 +41,25 @@ limits = "Scheduled counselling is limited to 9 visits per year; no high school 
 source = "https://www.lsco.edu/student-life/resources-support/timelycare-virtual-mental-health-services.php"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Full Microsoft 365 suite to download on your own devices."
+who = "Currently enrolled students (also faculty and staff)"
+how = "Download using your campus email account"
+limits = "Up to five personal devices"
+source = "https://www.lsco.edu/offices/information-services/software-licensing.php"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Printing"
+category = "printing"
+summary = "Printing from library computers without charge."
+who = "Library computer users, including students"
+how = "Print from computers in the college library"
+limits = "Five pages per day"
+source = "https://www.lsco.edu/student-life/library/services-policies/index.php"
+checked = 2026-12-31
+found_by = "script"

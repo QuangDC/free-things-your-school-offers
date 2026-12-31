@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # George C Wallace State Community College-Dothan
 
-**3 offers** · [School website](https://wallace.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/george-c-wallace-state-community-college-dothan.toml)
+**4 offers** · [School website](https://wallace.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/george-c-wallace-state-community-college-dothan.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -16,3 +16,7 @@
 ## Health, counselling and gym · 1
 
 - **[Counselling](https://wallace.edu/uwill/)**: Talk with a counsellor through the school. 3 free counseling sessions; 24/7 crisis support. Sign up at Uwill with your college email and book a virtual session. *For: Students.* Checked 2026-12-30 ✅ 🤖
+
+## Finding a job · 1
+
+- **[Career assessment](https://wallace.edu/campus-life-resources/advising-services/counseling-services/)**: Free career assessment code. Schedule an Advising Center appointment or email advising@wallace.edu. *For: Wallace students.* Checked 2026-12-31 ✅ 🤖

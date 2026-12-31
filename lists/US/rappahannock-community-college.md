@@ -1,15 +1,19 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Rappahannock Community College
 
-**3 offers** · [School website](https://www.rappahannock.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/rappahannock-community-college.toml)
+**4 offers** · [School website](https://www.rappahannock.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/rappahannock-community-college.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 1
+## Software and subscriptions · 2
 
-[TimelyCare](https://www.rappahannock.edu/services-and-support/support-programs/mental-health.html)
+[Microsoft 365](https://www.rappahannock.edu//services-and-support/academic-resources/student-help-desk/office365.html), [TimelyCare](https://www.rappahannock.edu/services-and-support/support-programs/mental-health.html)
 
 Details for each one are under its field below.
+
+## Papers, notes and storage · 1
+
+- **[Microsoft 365](https://www.rappahannock.edu//services-and-support/academic-resources/student-help-desk/office365.html)**: Free Office 365 through the Virginia Community College System, on up to 5 devices. Active students; new students from the 2nd day of the semester; Chromebooks only online. Sign in with your VCCS email on the Microsoft Office Resources page. *For: Current RCC students (also employees).* Checked 2026-12-31 ✅ 🤖
 
 ## Laptops and equipment to borrow · 1
 

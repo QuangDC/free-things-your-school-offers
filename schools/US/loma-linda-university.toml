@@ -11,3 +11,13 @@ limits = "Depends on your school; extra printing is paid."
 source = "https://library.llu.edu/services/printing-library"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free, confidential professional counselling for personal and academic difficulties."
+who = "Currently enrolled students (also LLUH employees and partners)"
+how = "Contact Employee and Student Counseling Services (ESCS)"
+source = "https://llu.edu/campus-spiritual-life/student-services/student-experience/employee-and-student-counseling-services-escs"
+checked = 2026-12-31
+found_by = "script"

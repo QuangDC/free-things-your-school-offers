@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Cincinnati State Technical and Community College
 
-**5 offers** · [School website](https://www.cincinnatistate.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/cincinnati-state-technical-and-community-college.toml)
+**6 offers** · [School website](https://www.cincinnatistate.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/cincinnati-state-technical-and-community-college.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -21,6 +21,7 @@
 
 - **[Surge Cupboard food pantry](https://www.cincinnatistate.edu/campus-life/surge-cupboard-food-pantry/)**: Campus pantry giving food and toiletries to registered students at no cost. One visit per month, with up to a 3-day supply of food and toiletries. Show your SurgeCard (student ID) at the Surge Cupboard. *For: Currently-registered Cincinnati State students.* Checked 2026-12-31 ✅ 🤖
 
-## Health, counselling and gym · 1
+## Health, counselling and gym · 2
 
+- **[Campus gym](https://www.cincinnatistate.edu/campus-life/)**: Free workout facilities and gym access at the Clifton campus. Described for the Clifton location. *For: Cincinnati State students.* Checked 2026-12-31 ✅ 🤖
 - **[Counselling](https://www.cincinnatistate.edu/counseling/)**: Talk with a counsellor through the school. Call 513-569-5779, email counseling@cincinnatistate.edu, use the e-form or walk in at Main Building 171 (M-F 9-5). *For: Enrolled students.* Checked 2026-12-30 ✅ 🤖

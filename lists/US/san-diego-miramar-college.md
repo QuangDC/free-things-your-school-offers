@@ -1,13 +1,13 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # San Diego Miramar College
 
-**3 offers** · [School website](https://sdmiramar.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/san-diego-miramar-college.toml)
+**4 offers** · [School website](https://sdmiramar.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/san-diego-miramar-college.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 1
+## Software and subscriptions · 2
 
-[Microsoft 365](https://sdmiramar.edu/services/tech-services/software)
+[Microsoft 365](https://sdmiramar.edu/services/tech-services/software), [TimelyCare](https://sdmiramar.edu/newsroom/2026-08-27/free-virtual-health-well-being-services-available-miramar-college-students)
 
 Details for each one are under its field below.
 
@@ -22,3 +22,7 @@ Details for each one are under its field below.
 ## Help with classes · 1
 
 - **[Tutoring](https://sdmiramar.edu/services/asc)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+
+## Health, counselling and gym · 1
+
+- **[TimelyCare](https://sdmiramar.edu/newsroom/2026-08-27/free-virtual-health-well-being-services-available-miramar-college-students)**: 24/7 virtual care: mental health counselling, medical visits, self-care content and peer community. Virtual care from within the United States. Download the TimelyCare app and register with your school email. *For: Miramar College students.* Checked 2026-12-31 ✅ 🤖

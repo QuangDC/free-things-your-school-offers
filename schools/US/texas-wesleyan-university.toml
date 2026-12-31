@@ -28,3 +28,14 @@ who = "Students."
 source = "https://westlibrary.txwes.edu/tech/printing"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free personal counselling on campus or by telehealth."
+who = "Active Texas Wesleyan students, including distance learners"
+how = "Call 817-531-4859"
+limits = "Distance learners outside travel range: up to five telehealth sessions"
+source = "https://www.txwes.edu/student-life/student-resources/counseling-services"
+checked = 2026-12-31
+found_by = "script"

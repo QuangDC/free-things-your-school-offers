@@ -40,3 +40,13 @@ who = "TAFE NSW students"
 how = "Use the Get Read&Write option on the TAFE NSW study support page."
 source = "https://www.tafensw.edu.au/course-areas/art-and-design/courses/tafe-statement-in-introduction-to-creative-writing--800-000257"
 checked = 2026-12-30
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free and confidential counselling for students."
+who = "TAFE NSW students"
+how = "See the counselling page under support services"
+source = "https://www.tafensw.edu.au/easy-read/study/support-services/counselling"
+checked = 2026-12-31
+found_by = "script"

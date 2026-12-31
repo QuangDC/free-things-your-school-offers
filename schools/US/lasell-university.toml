@@ -21,3 +21,13 @@ limits = "Short-term counselling."
 source = "https://www.lasell.edu/campus-life/health-and-wellness/counseling-center.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Tutoring (Academic Achievement Center)"
+category = "learning"
+summary = "Free academic assistance, including support for students with disability accommodations"
+who = "All Lasell students"
+how = "Visit the Academic Achievement Center"
+source = "https://www.lasell.edu/campus-life/student-support/accessibility-services/campus-accessibility-resources.html"
+checked = 2026-12-31
+found_by = "script"

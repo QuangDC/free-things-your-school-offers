@@ -3,7 +3,7 @@
 
 **Good for:** Editing photos and video, drawing screens, filming, building a portfolio.
 
-345 offers · 294 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+347 offers · 296 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -19,7 +19,7 @@
 - [Lumion Student](https://lumion.com/product/students): Turn 3D building models into images and video. Same tools as Lumion Pro.
 - [Axure RP for students](https://www.axure.com/edu): Make clickable prototypes of apps and websites.
 
-## United States · 222 schools
+## United States · 223 schools
 
 - **Alamo Colleges District**: [3 for Free museum admission](https://www.alamo.edu/3forfree)
 - **Albert Einstein College of Medicine**: [Adobe Creative Cloud](https://it.einsteinmed.edu/about/) 🤖
@@ -67,6 +67,7 @@
 - **Fashion Institute of Technology**: [Camera and media equipment loans](https://www.fitnyc.edu/academics/library/technology/) 🤖
 - **Fletcher Technical Community College**: [Camera and equipment loans](https://library.fletcher.edu/students) 🤖
 - **Florence Darlington Technical College**: [Camera and equipment loans](https://www.fdtc.edu/library/services/) 🤖
+- **Florida Polytechnic University**: [Adobe Creative Cloud](https://floridapoly.atlassian.net/wiki/spaces/TSKB/pages/4056776705/Software) 🤖
 - **Fort Hays State University**: [Camera and equipment loans](https://www.fhsu.edu/library/tlc/technology-checkout) 🤖
 - **Framingham State University**: [Danforth Art Museum](https://www.framingham.edu/campus-life/arts-ideas/free-museum-access) 🤖
 - **Georgetown University**: [Camera and equipment loans](https://library.georgetown.edu:443/equipment) 🤖
@@ -244,7 +245,7 @@
 - **Yavapai College**: [Camera and equipment loans](https://www.yc.edu/v6/library/equipment.html) 🤖
 - **YTI Career Institute**: [Camera and equipment loans](https://yti.edu/student-life/transportation/) 🤖
 
-## Australia · 14 schools
+## Australia · 15 schools
 
 - **Avondale University**: [Canva](https://www.avondale.edu.au/tech-services/tech-and-perks-for-students/) 🤖
 - **Bond University**: [Adobe Express](https://bond.edu.au/adobe) 🤖
@@ -259,6 +260,7 @@
 - **University of Sydney**: [Canva Campus premium](https://www.sydney.edu.au/students/student-it/apps.html)
 - **University of Technology Sydney**: [Adobe Creative Cloud apps](https://www.uts.edu.au/for-students/current-students/managing-your-course/using-uts-systems/software-available-students) 🤖
 - **University of Western Australia**: [Adobe Express Premium, Microsoft Office and LinkedIn Learning](https://www.uwa.edu.au/students/your-studies)
+- **UNSW Sydney**: [Adobe Creative Cloud](https://www.unsw.edu.au/myit/services/software-applications/adobe) 🤖
 - **Western Sydney University**: [Adobe apps and Microsoft Office](https://www.westernsydney.edu.au/orientation/new-student-hub/systems)
 
 ## United Kingdom · 22 schools

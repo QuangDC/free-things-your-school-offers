@@ -22,3 +22,24 @@ how = "Request an appointment, or use TimelyCare for 24/7 help"
 source = "https://www.hartnell.edu/support/crisis-counseling-emotional-wellness/index.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Laptop or book voucher (Salinas Valley Promise)"
+category = "hardware"
+summary = "A one-time free laptop or book voucher for Promise students."
+who = "Salinas Valley Promise students (first-time, full-time)"
+how = "Apply to the Salinas Valley Promise; email svp@hartnell.edu"
+limits = "Once. First-time, full-time CA residents or exempt; FAFSA/CADAA, success seminar, one workshop a semester, 2.0 GPA"
+source = "https://www.hartnell.edu/support/promise/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Basic Computer Literacy certificate"
+category = "learning"
+summary = "Certificate covering keyboarding, file management, email and cloud computing at no cost."
+who = "Students"
+how = "Ask at the Computer & Business Lab"
+source = "https://www.hartnell.edu/support/computer-lab/index.html"
+checked = 2026-12-31
+found_by = "script"

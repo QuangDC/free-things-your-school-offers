@@ -40,3 +40,14 @@ who = "UND faculty, staff and students"
 source = "https://und.edu/academics/ttada/academic-technologies/linkedin-learning.html"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "University Counseling Center with therapy groups, workshops and crisis sessions"
+who = "UND students"
+how = "Book online via UND Health Portal or call 701.777.2127"
+limits = "Most services are covered by student fees; some evaluations or treatments may cost extra"
+source = "https://und.edu/student-life/counseling-center/index.html"
+checked = 2026-12-31
+found_by = "script"

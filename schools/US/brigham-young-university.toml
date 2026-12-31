@@ -40,3 +40,14 @@ limits = "Classes run 1-2 hours a day for one to two weeks."
 source = "https://fye.byu.edu/tech-free-software"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Microsoft Copilot Enterprise"
+category = "ai"
+summary = "Generative AI chat with data protection, at no cost."
+who = "BYU students, faculty and staff"
+how = "Log in at office.byu.edu with your netid@byu.edu account"
+limits = "Do not share nonpublic institutional data in it"
+source = "https://genai.byu.edu/microsoft-announcement"
+checked = 2026-12-31
+found_by = "script"

@@ -12,3 +12,25 @@ limits = "For teaching, research and study use (for example thesis projects)."
 source = "https://www.ph-weingarten.de/de/hochschule/einrichtungen/it-und-medientechnik"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "University sport (Hochschulsport)"
+category = "health"
+summary = "Free sport from aerobics and football to swimming and Zumba, weekday evenings in lecture periods."
+who = "Students of PH Weingarten and RWU"
+how = "Come to the PH sports grounds, Monday to Thursday, 6 to 10:30 p.m."
+limits = "Lecture periods only"
+source = "https://www.ph-weingarten.de/de/studium/studierendenservice/studentisches-hochschulleben/hochschulsport"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Medical first aider training (Sanitätshelfer)"
+category = "learning"
+summary = "Free training as a medical assistant for those who join the campus First Responders."
+who = "Members of the First Responder group"
+how = "Contact FirstResponderWeingarten on Instagram or Facebook"
+limits = "For people joining the First Responders"
+source = "https://www.ph-weingarten.de/de/studium/studierendenservice/studentisches-hochschulleben"
+checked = 2026-12-31
+found_by = "script"

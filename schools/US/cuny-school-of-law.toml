@@ -11,3 +11,23 @@ limits = "Online versions of select apps; no desktop install stated for students
 source = "https://www.law.cuny.edu/it/tools-services-support/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential counselling, emergency consultations, referrals and workshops for law students."
+who = "CUNY Law students"
+how = "Email StudentWellness@law.cuny.edu"
+source = "https://www.law.cuny.edu/students/health-wellness/counseling-and-mental-health-services/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Togetherall"
+category = "health"
+summary = "Anonymous online peer community for mental health support, with no waiting list."
+who = "CUNY Law students"
+how = "Register at account.v2.togetherall.com/register/student"
+source = "https://www.law.cuny.edu/students/health-wellness/counseling-and-mental-health-services/"
+checked = 2026-12-31
+found_by = "script"

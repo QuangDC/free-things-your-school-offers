@@ -21,3 +21,13 @@ limits = "Free filament within limits: 2.5 hours per print and 6 hours a week."
 source = "https://library.torontomu.ca/dmelab/home/3dprinting/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free, confidential counselling from psychologists, social workers and psychotherapists."
+who = "TMU students eligible for the service"
+how = "Contact the Centre for Student Development and Counselling, JOR-07C"
+source = "https://www.torontomu.ca/student-wellbeing/counselling/faq/"
+checked = 2026-12-31
+found_by = "script"

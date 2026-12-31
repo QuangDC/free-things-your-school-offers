@@ -3,18 +3,19 @@
 
 **Good for:** Explaining, summarising, coding help. Check your course rules first.
 
-119 offers · 108 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+122 offers · 111 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
 - [GitHub Copilot Student](https://docs.github.com/en/copilot/how-tos/copilot-on-github/set-up-copilot/enable-copilot/set-up-for-students): AI coding assistant with unlimited code completions plus a set allowance for chat and agent use.
 - [Camber Student plan](https://education.github.com/pack): An AI agent for data and scientific work.
 
-## United States · 61 schools
+## United States · 63 schools
 
 - **Alvernia University**: [Grammarly Premium](https://www.alvernia.edu/current-students/academic-success-center) 🤖
 - **Arizona State University**: [ChatGPT Edu](https://ai.asu.edu/ai-tools/chatgpt-edu)
 - **Boise State University**: [Boisestate.ai AI platform](https://talk.confluence.boisestate.edu/wiki/spaces/LTS/pages/2821980180/boisestate.ai+FAQs) 🤖
+- **Brigham Young University**: [Microsoft Copilot Enterprise](https://genai.byu.edu/microsoft-announcement) 🤖
 - **Brigham Young University–Idaho**: [ChatGPT Edu](https://www.byui.edu/ai/tools/chatgpt) 🤖
 - **California Baptist University**: [Grammarly](https://calbaptist.edu/life-at-cbu/student-support-services/writing-center/grammarly) 🤖
 - **California State University, Chico**: [Campus software apps (MS Office, Zoom, ChatGPT Edu)](https://support.csuchico.edu/TDClient/1984/Portal/KB/ArticleDet?ID=115134) 🤖
@@ -41,6 +42,7 @@
 - **Norwich University**: [Grammarly](https://guides.norwich.edu/grammarly) 🤖
 - **Ohio State University Agricultural Technical Institute**: [Google Gemini](https://ccs.osu.edu/outreach-and-education/education/ai-and-mental-health) 🤖
 - **Pittsburg State University**: [Microsoft Copilot](https://www.pittstate.edu/it/pitt-start/ms-office.html) 🤖
+- **Pomona College**: [Microsoft Copilot Chat](https://www.pomona.edu/administration/its/ai-resources) 🤖
 - **Ramapo College**: [Google Gemini](https://www.ramapo.edu/its/ai-tools-rcnj/) 🤖, [NotebookLM](https://www.ramapo.edu/its/ai-tools-rcnj/) 🤖
 - **Rensselaer Polytechnic Institute**: [ChatGPT](https://lally.rpi.edu/student-life) 🤖
 - **Salt Lake Community College**: [Microsoft Copilot AI for students](https://support.slcc.edu/TDClient/105/Portal/KB/Article/5277/An-AI-for-Students-Copilot) 🤖
@@ -111,11 +113,12 @@
 - **Guilin College**: [Teacher education AI (师范教育AI知识库)](https://www.glc.edu.cn/tsg/info/1086/14041.htm) 🤖, [Engineering AI (工程数字技术AI知识库)](https://www.glc.edu.cn/tsg/info/1086/14041.htm) 🤖
 - **Shanghai Jiao Tong University**: [Qwen Office AI credits (千问办公)](https://net.sjtu.edu.cn/) 🤖
 
-## Germany · 4 schools
+## Germany · 5 schools
 
 - **Catholic University of Applied Social Sciences**: [KISSKI Chat-AI](https://www.khsb-berlin.de/hochschule/service/digitale-tools-und-it/digitaler-snack.html) 🤖
 - **Hochschule Wismar**: [KI-Chat (open source)](https://www.hs-wismar.de/hochschule/einrichtungen/itsmz/it-info/) 🤖
 - **Katholische Hochschule Nordrhein-Westfalen**: [LibreChat](https://katho-nrw.de/studium/innovative-lehre/digitale-angebote) 🤖, [Transcribe](https://katho-nrw.de/studium/innovative-lehre/digitale-angebote) 🤖
+- **Ludwig-Maximilians-Universität München**: [Grammarly](https://www.lmu.de/de/die-lmu/struktur/zentrale-universitaetsverwaltung/it-services-division/it-servicedesk/zentrale-it-angebote/grammarly/) 🤖
 - **Tierärztliche Hochschule Hannover**: [Chat AI](https://www.tiho-hannover.de/universitaet/verwaltung/it-service/academic-cloud) 🤖
 
 ## Iran · 2 schools

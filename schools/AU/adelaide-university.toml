@@ -61,3 +61,55 @@ how = "Book through the Student wellbeing and safety page."
 limits = "Short-term and solution focused; staff help plan longer-term options."
 source = "https://adelaideuni.edu.au/students/student-services/health-and-wellbeing/"
 checked = 2026-12-30
+
+[[offers]]
+name = "Period products"
+category = "health"
+summary = "Free organic pads and tampons from dispensers on all campuses"
+who = "Students"
+how = "Use the dispensers on campus"
+source = "https://adelaide.edu.au/students/student-services/wellbeing-safety/promotion/wellbeing-hub/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Safer sex packs"
+category = "health"
+summary = "Free condoms and lube packs"
+who = "Students"
+how = "Pick up at AUSA pantries, student hubs or Adelaide University Health Clinics"
+source = "https://adelaide.edu.au/students/student-services/wellbeing-safety/promotion/wellbeing-hub/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "HIV self-test kits"
+category = "health"
+summary = "Free HIV self-testing kits from CONNECT vending machines, or posted to you"
+who = "Students"
+how = "CONNECT points at City East, City West and Mawson Lakes, or order by post"
+source = "https://adelaide.edu.au/students/student-services/wellbeing-safety/promotion/sextember/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Physiotherapy session"
+category = "health"
+summary = "One free student-led physiotherapy session at the university health clinics"
+who = "Students"
+how = "Book online or call (08) 8302 0986"
+limits = "One free session only"
+source = "https://adelaide.edu.au/students/student-services/wellbeing-safety/promotion/wellbeing-hub/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Yoga classes"
+category = "health"
+summary = "Free weekly yoga class, no experience needed"
+who = "Students"
+how = "Book through Adelaide University Sport"
+limits = "Thursdays 12:30pm and 1:30pm during semester, City East Union House"
+source = "https://adelaide.edu.au/students/student-services/wellbeing-safety/promotion/wellbeing-hub/"
+checked = 2026-12-31
+found_by = "script"

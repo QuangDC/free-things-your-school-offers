@@ -19,3 +19,23 @@ who = "Students."
 source = "https://www.sbu.edu/life-at-sbu/student-services/technology-services"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "The Buffalo News"
+category = "news"
+summary = "Free newspaper subscription to The Buffalo News."
+who = "St. Bonaventure students"
+how = "Subscribe with your SBU e-mail address via the library's New to SBU page"
+source = "https://www.sbu.edu/academics/library/library-guides/new-to-sbu"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "The Chronicle of Higher Education"
+category = "news"
+summary = "Free access to The Chronicle of Higher Education through the university's subscription."
+who = "St. Bonaventure students"
+how = "Click LOGIN at chronicle.com using your SBU e-mail; do not click Subscribe"
+source = "https://www.sbu.edu/academics/library/library-guides/new-to-sbu"
+checked = 2026-12-31
+found_by = "script"

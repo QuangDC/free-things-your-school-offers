@@ -1,13 +1,13 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Wright State University
 
-**6 offers** · [School website](https://www.wright.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/wright-state-university.toml)
+**7 offers** · [School website](https://www.wright.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/wright-state-university.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 3
+## Software and subscriptions · 4
 
-[Antivirus software](https://www.wright.edu/information-technology/antivirus-software), [MATLAB](https://www.wright.edu/information-technology/matlab-software), [Microsoft 365](https://www.wright.edu/information-technology/microsoft-365)
+[Antivirus software](https://www.wright.edu/information-technology/antivirus-software), [MATLAB](https://www.wright.edu/information-technology/matlab-software), [Microsoft 365](https://www.wright.edu/information-technology/microsoft-365), [Read&Write Gold](https://www.wright.edu/information-technology/software-purchases-for-personal-use)
 
 Details for each one are under its field below.
 
@@ -18,6 +18,10 @@ Details for each one are under its field below.
 ## Engineering and architecture · 1
 
 - **[MATLAB](https://www.wright.edu/information-technology/matlab-software)**: MATLAB technical computing software. *For: Students and staff.* Also for: Science, maths and data. Checked 2026-12-30 ✅ 🤖
+
+## Writing, languages, journalism and humanities · 1
+
+- **[Read&Write Gold](https://www.wright.edu/information-technology/software-purchases-for-personal-use)**: Accessibility software for reading documents and web pages, free for home computers. Call the CaTS Help Desk at 937-775-4827 for installation. *For: Current faculty, staff and students.* Also for: Papers, notes and storage. Checked 2026-12-31 ✅ 🤖
 
 ## Papers, notes and storage · 2
 

@@ -21,3 +21,25 @@ limits = "Study sessions are first-come, first-served."
 source = "https://www.pomona.edu/administration/quantitative-skills-center"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Free Room (clothing and dorm supplies)"
+category = "other"
+summary = "Take gently used clothes, shoes, accessories and dorm supplies donated by others"
+who = "All 5C students"
+how = "Visit the Free Room in Walker Lounge"
+limits = "Open Sundays 6-9 p.m. and Tuesdays 7-9 p.m."
+source = "https://www.pomona.edu/administration/sustainability/resources-programs/free-room"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Microsoft Copilot Chat"
+category = "ai"
+summary = "AI chat assistant approved by the college, with enterprise data protection when signed in"
+who = "Pomona users"
+how = "Sign in with your Pomona account"
+limits = "Microsoft 365 Copilot (Premium) costs extra"
+source = "https://www.pomona.edu/administration/its/ai-resources"
+checked = 2026-12-31
+found_by = "script"

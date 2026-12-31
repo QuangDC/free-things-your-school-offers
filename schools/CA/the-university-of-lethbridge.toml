@@ -20,3 +20,23 @@ limits = "Only for Dhillon School of Business students."
 source = "https://www.ulethbridge.ca/dhillon/linkedin-learning"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Menstrual and pregnancy products"
+category = "health"
+summary = "Free pregnancy and menstrual products at the Campus Collective, a student-led space."
+who = "Students"
+how = "Visit the Campus Collective on campus"
+source = "https://www.ulethbridge.ca/campus-life/dont-go-it-alone"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Indigenous student support (Iikaisskini)"
+category = "other"
+summary = "Confidential support from Elders and others, peer support, cultural celebrations and a resource library."
+who = "First Nations, Métis and Inuit students"
+how = "Drop in at the Iikaisskini Gathering Place, W650"
+source = "https://www.ulethbridge.ca/campus-life/dont-go-it-alone"
+checked = 2026-12-31
+found_by = "script"

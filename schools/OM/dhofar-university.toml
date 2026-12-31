@@ -33,3 +33,14 @@ limits = "Clinic covers minor injuries and sickness only; serious cases are refe
 source = "https://www.du.edu.om/campus-life-in-du/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Transport for female hostel students"
+category = "transport"
+summary = "Free transport to shopping centres, hospital and airport, plus weekend outings."
+who = "Female students living in the hostel"
+how = "Arranged by the university"
+limits = "Hostel residents only"
+source = "https://www.du.edu.om/ar/campus-life-in-du/"
+checked = 2026-12-31
+found_by = "script"

@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # University of Louisville
 
-**8 offers** · [School website](https://louisville.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/university-of-louisville.toml)
+**9 offers** · [School website](https://louisville.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/university-of-louisville.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -36,6 +36,7 @@ Details for each one are under its field below.
 
 - **[Campus gym](https://student.louisville.edu/campus-recreation/play/campus-recreation-sport-equipment-availability)**: Use of the campus fitness or recreation center. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
-## Everything else · 1
+## Everything else · 2
 
 - **[Google Workspace](https://louisville.edu/its/its-students)**: Google apps such as Docs, Slides, Forms, Vids and Meet for school work. Sign in to Google with your UofL email address (userID@louisville.edu). *For: UofL students.* Checked 2026-12-31 ❔ 🤖
+- **[One-on-one tech help (iTech Connect)](https://louisville.edu/its/support/helpdesk)**: Walk-in personal help with technology questions on your own laptop or device. Drop by MITC lower level, Belknap Campus, Monday to Friday, 8 a.m. to 5 p.m. *For: Current faculty, staff and students.* Checked 2026-12-31 ✅ 🤖

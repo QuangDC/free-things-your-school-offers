@@ -28,3 +28,24 @@ who = "Rhodes students"
 source = "https://sites.rhodes.edu/academic-and-learning-resources/campus-support-services/peer-tutoring"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "ESL tutoring"
+category = "learning"
+summary = "English as a Second Language tutors for written and spoken English, by appointment."
+who = "International students"
+how = "Make an appointment with an ESL tutor through international student services"
+source = "https://www.rhodes.edu/campus-life/services-support/international-student-services"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "$100 free printing credit each year"
+category = "printing"
+summary = "$100 of free printing credit, added on August 1."
+who = "Students"
+how = "Print at the PrintHub release stations with your network account"
+limits = "$100 per year; $0.10 black and white and $0.25 colour per page"
+source = "https://handbook.rhodes.edu/student-handbook/campus-policies/information-services"
+checked = 2026-12-31
+found_by = "script"

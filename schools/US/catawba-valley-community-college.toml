@@ -12,3 +12,12 @@ limits = "In-person or online center help is for Math, Biology and Chemistry; ot
 source = "https://cvcc.edu/soar-commons/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "YMCA membership"
+category = "health"
+summary = "Free YMCA membership with access to local YMCA facilities and wellness resources."
+who = "All CVCC curriculum students"
+source = "https://cvcc.edu/student-organizations-and-clubs/"
+checked = 2026-12-31
+found_by = "script"

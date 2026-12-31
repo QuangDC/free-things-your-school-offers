@@ -65,3 +65,12 @@ limits = "Fall and spring only; yearly opt-in; funds expire weekly."
 source = "https://missioncollege.edu/news/mission-fall-2026-your-mission-your-way-free-tuition-support.html"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Health care"
+category = "health"
+summary = "Student health services with the fee waived."
+who = "All students"
+source = "https://missioncollege.edu/financial-aid/free.html"
+checked = 2026-12-31
+found_by = "script"

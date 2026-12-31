@@ -20,3 +20,35 @@ limits = "Access ends for students who are no longer active at Pace."
 source = "https://www.pace.edu/its/it-services/teaching-and-learning"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Free one-on-one professional tutoring in English and coursework from the Office of International Academic Support"
+who = "International students"
+how = "Email IAS@pace.edu to sign up"
+source = "https://www.pace.edu/its/it-services/using-technology-pace/working-remotely"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Office 365 Pro Plus apps for personal computers and mobile devices"
+who = "Current students, faculty and staff"
+how = "Log in with your Pace email and download it"
+limits = "Installs on multiple personal devices"
+source = "https://www.pace.edu/its/it-services/computing-and-software"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "OneDrive"
+category = "cloud"
+summary = "1 TB of OneDrive for Business online storage with document sharing"
+who = "Current students, faculty and staff"
+how = "Log in with Pace email and Duo, then click the OneDrive icon"
+limits = "1 TB"
+source = "https://www.pace.edu/its/it-services/computing-and-software"
+checked = 2026-12-31
+found_by = "script"

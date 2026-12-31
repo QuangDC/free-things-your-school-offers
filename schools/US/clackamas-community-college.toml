@@ -44,3 +44,14 @@ limits = "Brainfuse: up to 7 hours per term; hours and subjects vary by schedule
 source = "https://www.clackamas.edu/academics/academic-support/tutoring-services"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "$5 free printing credit each term"
+category = "printing"
+summary = "$5 in free printing credit each term."
+who = "Currently enrolled students"
+how = "Print from campus computer labs"
+limits = "$5 a term; up to 30 pages per job and 60 pages a day"
+source = "https://www.clackamas.edu/student-life/student-services/cougarconnect"
+checked = 2026-12-31
+found_by = "script"

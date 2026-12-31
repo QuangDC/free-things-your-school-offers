@@ -12,3 +12,14 @@ limits = "Most credit classes."
 source = "https://www.lakelandcc.edu/web/about/learning-center-departments"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "All Office 365 apps including Word, Excel and PowerPoint"
+who = "Lakeland students and employees"
+how = "Follow the activation article in the Lakeland knowledge base"
+limits = "Up to five devices"
+source = "https://lakelandcc.teamdynamix.com/TDClient/2001/Portal/KB/Search?SearchText=%2523Office365"
+checked = 2026-12-31
+found_by = "script"

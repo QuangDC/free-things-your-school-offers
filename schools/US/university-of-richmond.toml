@@ -21,3 +21,36 @@ limits = "Results are for UR accommodations only, not high-stakes exam documents
 source = "https://caps.richmond.edu/Appointments-and-Services/index.html"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "TimelyCare"
+category = "health"
+summary = "Virtual mental health and well-being services, including on-demand access to a professional."
+who = "All full-time students"
+how = "Use TimelyCare directly; no insurance or CAPS visit needed"
+limits = "Full-time students only"
+source = "https://law.richmond.edu/students/wellbeing.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Casebooks (FGLS bookshelf)"
+category = "learning"
+summary = "Shelf of donated casebooks and course materials that law students can take and use."
+who = "Current Richmond Law students"
+how = "Second floor of the Muse Law Library"
+limits = "Depends on donations; your course may not be on the shelf"
+source = "https://create.richmond.edu/lawlibrary/?p=7939"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Tax filing help (tax clinic)"
+category = "other"
+summary = "On-campus clinic each March that prepares tax returns."
+who = "Students, staff and faculty with household income of $60,000 or less"
+how = "Contact the Center for Civic Engagement at (804) 484-1630"
+limits = "Each March; household income $60,000 or less"
+source = "https://law.richmond.edu/students/wellbeing.html"
+checked = 2026-12-31
+found_by = "script"

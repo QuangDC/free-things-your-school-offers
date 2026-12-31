@@ -39,3 +39,34 @@ limits = "Only for LSU New Orleans research and education, not commercial use; u
 source = "https://www.lsuneworleans.edu/it/software"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "$5 free print allowance each semester"
+category = "printing"
+summary = "$5.00 free print allowance each semester ($0.05 a page)."
+who = "Students"
+how = "Added to your GoPrint account automatically"
+limits = "$5 per semester, does not carry over"
+source = "https://www.lsuneworleans.edu/it/go-print-management-system"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Career counselling and testing"
+category = "career"
+summary = "One-on-one career counselling with assessment of interests, skills and priorities."
+who = "Currently enrolled students"
+how = "Make an appointment with Counseling Services"
+source = "https://www.lsuneworleans.edu/counseling-services/student-services"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Athletic event tickets"
+category = "culture"
+summary = "Attend the university's athletic events at no cost."
+who = "Students with a university ID card"
+how = "Show your ID card"
+source = "https://www.lsuneworleans.edu/it/id-cards"
+checked = 2026-12-31
+found_by = "script"

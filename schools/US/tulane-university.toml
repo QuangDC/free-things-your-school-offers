@@ -10,3 +10,13 @@ who = "Students."
 source = "https://cmvss.tulane.edu/personal-pantry"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "CAPS Communities support groups"
+category = "health"
+summary = "Free clinician-led sessions connecting students with similar experiences."
+who = "Tulane students"
+how = "Call CAPS at 504-314-2277"
+source = "https://campushealth.tulane.edu/departments/caps/communities"
+checked = 2026-12-31
+found_by = "script"

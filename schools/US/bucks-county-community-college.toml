@@ -31,3 +31,23 @@ limits = "1TB of online storage"
 source = "https://www.bucks.edu/resources/basicneeds/technology--software.html"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free, confidential counselling in person, by phone or online, at all campuses."
+who = "Currently enrolled Bucks students"
+how = "Schedule an appointment or email counseling@bucks.edu"
+source = "https://www.bucks.edu/resources/counseling/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Naloxone (Narcan) and fentanyl test strips"
+category = "health"
+summary = "Free overdose reversal medication and test strips from recovery program and campus kits."
+who = "Students; campus emergency kits are open to anyone"
+how = "Take from the unlocked Overdose Emergency Kits on any campus"
+source = "https://www.bucks.edu/resources/counseling/collegiate-recovery-program/"
+checked = 2026-12-31
+found_by = "script"

@@ -30,3 +30,13 @@ limits = "For use across campus"
 source = "https://www2.naz.edu/academic-success-accessibility/resources-students/tech-corner"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Help to quit smoking or vaping"
+category = "health"
+summary = "Free, confidential support with resources such as nicotine replacement and therapy."
+who = "Nazareth students"
+how = "Call Health & Counseling Services at 585-389-2500"
+source = "https://www2.naz.edu/wellness-naz/tobacco-and-vape-free-campus/"
+checked = 2026-12-31
+found_by = "script"

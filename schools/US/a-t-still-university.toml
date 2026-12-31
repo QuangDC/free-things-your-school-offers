@@ -11,3 +11,36 @@ limits = "Free for academic use on the Missouri campus; Arizona library copies c
 source = "https://guides.atsu.edu/print"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential individual counselling with referral and consultation services"
+who = "ATSU students in KCOM, MOSDOH, ASHS, ASDOH, SOMA and CCPA on-site programs"
+how = "Email counseling@atsu.edu or call 660.626.2424 (Mesa campus: 480.219.6176)"
+limits = "Only the listed schools and programs with on-site requirements"
+source = "https://www.atsu.edu/student-affairs/student-services"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "TimelyCare"
+category = "health"
+summary = "Virtual 24/7 mental health support, medical visits and health coaching"
+who = "Residential students"
+how = "Create an account at timelycare.com/atsu with your school email"
+limits = "Residential students"
+source = "https://www.atsu.edu/student-affairs/student-services"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Gym membership (Ross Farnsworth YMCA)"
+category = "health"
+summary = "Free annual YMCA membership on the Arizona campus, with fitness classes and free weights"
+who = "Arizona campus-based students and employees"
+how = "Join at the Ross Farnsworth YMCA on the Arizona campus"
+limits = "Arizona only; family memberships are paid"
+source = "https://www.atsu.edu/student-affairs/student-services"
+checked = 2026-12-31
+found_by = "script"

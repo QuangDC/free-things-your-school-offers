@@ -11,3 +11,14 @@ how = "Book at ecu.accudemia.net, call 252-737-3009 or email tutoring@ecu.edu."
 source = "https://pasc.ecu.edu/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "SAS"
+category = "software"
+summary = "SAS statistical and data analysis software suite."
+who = "Faculty, staff and students"
+how = "Request it through the SAS Software Licensing service"
+limits = "Licence expires every year on December 31"
+source = "https://ecu.teamdynamix.com/TDClient/1409/Portal/Requests/Service/12271/SAS-Software-Licensing"
+checked = 2026-12-31
+found_by = "script"

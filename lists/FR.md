@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # France
 
-**132 offers · 74 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**135 offers · 74 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
@@ -66,7 +66,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[Université du Littoral Côte d'Opale](FR/universite-du-littoral-cote-d-opale.md)** · 3 offers
 - **[Université Jean Monnet](FR/universite-jean-monnet.md)** · 1 offer, 1 software and subscriptions
 - **[Université Jean Moulin (Lyon III)](FR/universite-jean-moulin-lyon-iii.md)** · 2 offers
-- **[Université Le Havre Normandie](FR/universite-le-havre-normandie.md)** · 3 offers
+- **[Université Le Havre Normandie](FR/universite-le-havre-normandie.md)** · 6 offers
 - **[Université Marie et Louis Pasteur](FR/universite-marie-et-louis-pasteur.md)** · 6 offers
 - **[Université Paris 8 Vincennes-Saint-Denis](FR/universite-paris-8-vincennes-saint-denis.md)** · 5 offers
 - **[Université Paris-Saclay](FR/universite-paris-saclay.md)** · 4 offers, 2 software and subscriptions

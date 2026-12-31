@@ -81,3 +81,55 @@ limits = "Students should contact their course co-ordinator if they cannot acces
 source = "https://www.swinburne.edu.au/life-at-swinburne/student-support-services/study-learning-support/student-systems-hardware-software/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Counsellors help with personal or emotional matters."
+who = "All Swinburne students"
+how = "Through Swinburne's health and wellbeing counselling service"
+source = "https://www.swinburne.edu.au/life-at-swinburne/student-support-services/health-wellbeing/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "TalkCampus"
+category = "health"
+summary = "Anonymous 24/7 peer support app in more than 30 languages, monitored by clinically trained staff."
+who = "Swinburne students"
+how = "Download the TalkCampus app"
+limits = "Does not replace crisis support"
+source = "https://www.swinburne.edu.au/life-at-swinburne/student-support-services/health-wellbeing/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Batyr mental health programs"
+category = "health"
+summary = "Peer-led mental health programs and on-campus events."
+who = "Swinburne students"
+how = "Take part in batyr events on campus"
+source = "https://www.swinburne.edu.au/life-at-swinburne/student-support-services/health-wellbeing/batyr-partnership/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Tax help"
+category = "other"
+summary = "Free help with tax, among Swinburne's practical supports."
+who = "Swinburne students"
+how = "See Additional supports on the health and wellbeing page"
+source = "https://www.swinburne.edu.au/life-at-swinburne/student-support-services/health-wellbeing/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "AI and cybersecurity micro-courses (AWS, Palo Alto)"
+category = "learning"
+summary = "Two self-paced mobile micro-courses with a digital badge or certificate."
+who = "Swinburne students"
+how = "Through the Quitch app"
+limits = "Two courses"
+source = "https://www.swinburne.edu.au/life-at-swinburne/student-support-services/study-learning-support/student-systems-hardware-software/mobile-apps/"
+checked = 2026-12-31
+found_by = "script"

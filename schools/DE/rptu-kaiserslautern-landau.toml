@@ -33,3 +33,14 @@ limits = "Not usable with the pseudonymised Microsoft 365 Apps account"
 source = "https://rz.rptu.de/dienstleistungen/software-lizenzen/microsoft"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "SPSS"
+category = "software"
+summary = "SPSS statistics software under a university network licence, including install on private computers."
+who = "RPTU students using it for study purposes only"
+how = "Download from the RHRZ download portal"
+limits = "Study use only (not for paid assistant work); network licence only; licence year runs 1 Oct to 30 Sep"
+source = "https://rz.rptu.de/en/dienstleistungen/software-lizenzen/spss"
+checked = 2026-12-31
+found_by = "script"

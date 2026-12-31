@@ -19,3 +19,13 @@ who = "Students."
 source = "https://www.rctc.edu/services/student-affairs/basic-needs/hivesupply/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Athletics game tickets"
+category = "culture"
+summary = "Free entry to the college's home athletics games."
+who = "RCTC students"
+limits = "Page lists the fall semester games"
+source = "https://www.rctc.edu/studentlife/student-life-events/"
+checked = 2026-12-31
+found_by = "script"

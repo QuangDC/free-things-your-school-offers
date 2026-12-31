@@ -3,9 +3,9 @@
 
 **Good for:** Textbooks, articles and databases you would otherwise pay for.
 
-244 offers · 230 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+247 offers · 233 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
-## United States · 45 schools
+## United States · 48 schools
 
 - **Albert Einstein College of Medicine**: [Interlibrary loan](https://library.einsteinmed.edu/FAQs) 🤖
 - **Albright College**: [Interlibrary Loan](https://library.albright.edu/interlibraryloan) 🤖
@@ -29,6 +29,7 @@
 - **Lee College**: [Math Lab calculator and textbook checkout](https://www.lee.edu/tutoring/math-lab/) 🤖
 - **Madonna University**: [Interlibrary loan](https://library.madonna.edu/interlibraryloan) 🤖
 - **Mendocino College**: [Textbook lending library](https://www.mendocino.edu/support-services/services/basic-needs) 🤖
+- **Missouri University of Science and Technology**: [Online course textbooks](https://libguides.mst.edu/studentservices/coursereserves) 🤖
 - **Missouri Valley University**: [Interlibrary loan](https://www.moval.edu/library/interlibrary-loans/) 🤖
 - **Morehead State University**: [University Press of Kentucky backlist e-books](https://www.moreheadstate.edu/academics/academic-affairs/instructional-design-online-learning/resources-software-research-tools) 🤖
 - **Morningside University**: [Interlibrary Loan](https://library.morningside.edu) 🤖
@@ -46,11 +47,13 @@
 - **Southeastern Oklahoma State University**: [Interlibrary loan](https://www.se.edu/library/library-faqs/) 🤖
 - **Southern Wesleyan University**: [Interlibrary loan (articles)](https://www.swu.edu/academics/library/interlibrary-loan/) 🤖
 - **St. Mary's Seminary and University**: [Interlibrary loan](https://stmarys.edu/the-knott-library/information-policies/about-the-library-policies/) 🤖
+- **Tabor College**: [Rental textbooks](https://tabor.edu/undergraduate/student-life/fast-pass/) 🤖
 - **University of Massachusetts Lowell**: [Kanopy streaming videos](https://www.uml.edu/news/stories/2024/financial-life-hacks-for-river-hawks.aspx) 🤖
 - **University of New Hampshire**: [Library of Things, including a telescope](https://library.unh.edu/services/computers-printing/equipment)
 - **University of the West**: [Interlibrary loan](https://lib.uwest.edu/services-requests/document-delivery-interlibrary-loan) 🤖
 - **Virginia Tech**: [Equipment lending at Studios lending desk](https://lib.vt.edu/create-share/studios-tech-lending-desk.html) 🤖
 - **Waldorf University**: [Interlibrary loan](https://waldorf.edu/departments/library/interlibrary-loan/) 🤖
+- **Wilkes University**: [Textbooks (Colonels are Covered)](https://www.wilkes.edu/academics/technology-teaching-learning/policies-procedures.aspx) 🤖
 - **William Woods University**: [Interlibrary loan](https://library.williamwoods.edu/interlibrary-loan) 🤖
 
 ## Australia · 1 school

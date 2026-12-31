@@ -41,3 +41,24 @@ who = "MacEwan students"
 source = "https://www.macewan.ca/campus-life/news/primer/news-primer-first-weeks-of-fall/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Read&Write"
+category = "software"
+summary = "Literacy software with text-to-speech, highlighters and study tools, free to download"
+who = "Students, faculty and staff"
+how = "Download from myPortal's Access & Disability Resources page with your MacEwan login"
+source = "https://library.macewan.ca/technology-and-spaces/accessibility"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Makerspace"
+category = "other"
+summary = "Makerspace with 3D printing, programming, VR and 360 cameras, plus tools, materials and support"
+who = "Students, faculty and staff"
+how = "Visit room 6-201V in the library"
+limits = "Fall 2026 hours: Monday to Friday 9 a.m. to 4 p.m."
+source = "https://library.macewan.ca/technology-and-spaces/makerspace"
+checked = 2026-12-31
+found_by = "script"

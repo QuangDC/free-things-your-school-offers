@@ -19,3 +19,14 @@ who = "Benedictine College students"
 source = "https://www.benedictine.edu/student-life/health/resources/breaking-free"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Health care"
+category = "health"
+summary = "Student health service: diagnosis and treatment of minor illnesses and injuries, health education and referrals."
+who = "Benedictine College students"
+how = "Use the college health services"
+limits = "Minor illnesses and injuries"
+source = "https://www.benedictine.edu/services/health?bctm_source=www-header-admission---www-nav-dropdown-admission---www-header-admission---www-home-icon-visit---www-home-icon-apply---www-header-admission---www-header-admission---www-header-admission---www-header-admission---www-header-admission---www-header-admission---www-header-admission---www-header-admission---www-header-admission---www-header-admission---www-header-admission---www-header-admission---www-header-admission---www-header-admission---www-header-admission---www-header-admission---www-header-admission---www-header-admission---www-header-admission---www-header-admission---www-header-admission---www-header-admission---www-header-admission---www-header-admission---www-header-admission---www-header-admission---www-header-admission---www-header-admission---www-header-admission---www-header-admission---www-header-admission---www-header-admission"
+checked = 2026-12-31
+found_by = "script"

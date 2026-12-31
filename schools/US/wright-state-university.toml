@@ -56,3 +56,13 @@ how = "Students keep their operating system patches and virus tools up to date."
 source = "https://www.wright.edu/information-technology/antivirus-software"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Read&Write Gold"
+category = "software"
+summary = "Accessibility software for reading documents and web pages, free for home computers."
+who = "Current faculty, staff and students"
+how = "Call the CaTS Help Desk at 937-775-4827 for installation"
+source = "https://www.wright.edu/information-technology/software-purchases-for-personal-use"
+checked = 2026-12-31
+found_by = "script"

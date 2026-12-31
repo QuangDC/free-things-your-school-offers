@@ -12,3 +12,24 @@ limits = "TRIO members only; US citizens or permanent residents."
 source = "https://www.kapiolani.hawaii.edu/support-and-campus-life/trio/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Mental health and wellness services"
+category = "health"
+summary = "Free, confidential mental health and wellness services from the Kaʻau Program office."
+who = "Students and campus community"
+how = "Call (808) 734-9585 or email kapkaau@hawaii.edu"
+source = "https://www.kapiolani.hawaii.edu/support-and-campus-life/counseling/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Printing"
+category = "printing"
+summary = "Free black and white printing for some student groups."
+who = "TRIO participants and VMRC (veteran and military) students"
+how = "TRIO Student Support Services or the Veteran & Military Resource Center"
+limits = "VMRC: 10 pages per day"
+source = "https://www.kapiolani.hawaii.edu/support-and-campus-life/wi-fi-computers-and-printing/"
+checked = 2026-12-31
+found_by = "script"

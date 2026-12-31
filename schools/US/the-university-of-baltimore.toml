@@ -10,3 +10,13 @@ who = "Students and staff."
 source = "https://www.ubalt.edu/admission-and-aid/visit-and-connect/directions/transportation/index.cfm"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free download of Office 365 apps for computers, iPhone and iPad."
+who = "Students registered for classes (page is for law students)"
+how = "Log in to the MyUB Portal and use the MS Office 365 link."
+source = "https://www.ubalt.edu/law/student-resources/student-support/tech-for-students.cfm"
+checked = 2026-12-31
+found_by = "script"

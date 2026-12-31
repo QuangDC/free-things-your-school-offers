@@ -3,13 +3,13 @@
 
 **Good for:** Trouble with a landlord, a contract, a tax form or a bill.
 
-140 offers · 129 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+147 offers · 136 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
 - [YNAB for college students](https://www.ynab.com/college): Plan your budget and follow what you spend.
 
-## United States · 80 schools
+## United States · 85 schools
 
 - **Aquinas College**: [Tax return help](https://www.aquinas.edu/academics/accounting/volunteer-income-tax-assistance-program.html) 🤖
 - **Bakersfield College**: [Immigration legal services](https://www.bakersfieldcollege.edu/campus-life/student-communities/undocumented-students/legal-services.html) 🤖
@@ -49,6 +49,7 @@
 - **Northeast Wisconsin Technical College**: [Legal help](https://www.nwtc.edu/student-experience/help-for-students) 🤖
 - **Northern Illinois University**: [Students' Legal Assistance](https://www.niu.edu/legal/about/index.shtml)
 - **Oregon State University**: [Student Legal Services and notary](https://studentlegalservices.oregonstate.edu/)
+- **Owens Community College**: [Free Store](https://www.owens.edu/student-support-campus-life/student-services/) 🤖
 - **Pace University**: [Tax return help](https://www.pace.edu/iss/legal-and-financial-resources/international-student-and-scholar-tax-obligations) 🤖
 - **Pennsylvania College of Technology**: [Tax return help](https://www.pct.edu/academics/bas/volunteer-income-tax-assistance-vita) 🤖
 - **Pennsylvania State University**: [Student Legal Services and notary](https://studentaffairs.psu.edu/support-safety/legal), [Tax return help](https://studentaffairs.psu.edu/support-safety/legal) 🤖
@@ -56,13 +57,16 @@
 - **Portland State University**: [Student Legal Services](https://www.pdx.edu/student-legal-services/what-we-do)
 - **Quinsigamond Community College**: [Tax return help](https://www.qcc.edu/support/specialized-support/income-tax-assistance) 🤖
 - **Rutgers University**: [Legal help](https://rusls.rutgers.edu/) 🤖
+- **Sacred Heart University**: [Notary service](https://www.sacredheart.edu/offices--departments-directory/information-technology/shu-pad-print-and-delivery/) 🤖
 - **Salem University**: [StudentLife (counselling and legal advice)](https://www.salemu.edu/student-support) 🤖
 - **San Diego City College**: [Legal help](https://www.sdcity.edu/about/leadership/student-services/undocumented-resource-center.aspx) 🤖
 - **San Diego State University**: [Tax return help](https://business.sdsu.edu/engage/vita) 🤖
 - **Santa Barbara City College**: [Legal help](https://www.sbcc.edu/eopscare/legalinformation.php) 🤖
+- **Santiago Canyon College**: [Immigration legal services](https://www.sccollege.edu/students/studentservices/dreamers/free-legal-services-for-scc-students) 🤖
 - **School of the Art Institute of Chicago**: [Tax return help](https://www.saic.edu/international-affairs/current-students) 🤖
 - **Shasta College**: [Legal help](https://www.shastacollege.edu/student-resources/student-services/undocually-central/legal-resources/) 🤖
 - **Simon's Rock College**: [Legal help](https://simons-rock.edu/campus-life/) 🤖
+- **Southeastern Community College (sccnc.edu)**: [Legal help](https://sccnc.edu/free-counseling/) 🤖
 - **Southwestern Oregon Community College**: [Legal help](https://www.socc.edu/resources/undocumented-student-resources/) 🤖
 - **Syracuse University**: [Student Legal Services](https://experience.syracuse.edu/living/student-legal-services/)
 - **Texas A&M University - College Station**: [Legal help](https://studentlife.tamu.edu/program-areas/) 🤖
@@ -79,6 +83,7 @@
 - **University of Nebraska at Omaha**: [Legal help](https://www.unomaha.edu/student-life/student-safety/student-legal-services/index.php) 🤖
 - **University of Nebraska-Lincoln**: [Student Legal Services](https://gsa.unl.edu/services-resources/)
 - **University of North Carolina at Charlotte**: [Student Legal Services](https://studentlegal.charlotte.edu/)
+- **University of Richmond**: [Tax filing help (tax clinic)](https://law.richmond.edu/students/wellbeing.html) 🤖
 - **University of South Carolina**: [Tax return help](https://www.sc.edu/study/colleges_schools/law/centers/taxpayer_assistance/vita/index.php) 🤖
 - **University of Washington**: [Student Legal Services consultations](https://hub.washington.edu/sls/services/consultations/)
 - **University of West Florida**: [Legal help](https://uwf.edu/offices/general-counsel/) 🤖
@@ -92,12 +97,13 @@
 - **Washington State University**: [Student Legal Services consultations](https://sls.wsu.edu/services/free-consultations/)
 - **Yuba College**: [Legal help](https://yc.yccd.edu/student/undocumented-students/) 🤖
 
-## Australia · 12 schools
+## Australia · 13 schools
 
 - **Australian National University**: [ANUSA Legal Service](https://anusa.com.au/services/legal/)
 - **Flinders University**: [Legal help](https://www.flinders.edu.au/engage/community/clinics/flinders-legal-centre) 🤖
 - **Monash University**: [Tax Help Centre](https://msa.monash.edu/support/money-and-work/tax-help/)
 - **Southern Cross University**: [Legal help](https://www.scu.edu.au/current-students/services-and-support/student-legal-service/) 🤖
+- **Swinburne University of Technology**: [Tax help](https://www.swinburne.edu.au/life-at-swinburne/student-support-services/health-wellbeing/) 🤖
 - **University of Canberra**: [Legal help](https://www.canberra.edu.au/medical-and-counselling-centre) 🤖
 - **University of Melbourne**: [UMSU Legal Service](https://umsu.unimelb.edu.au/support/legal/)
 - **University of Sydney**: [Student casework and legal help (SRC and SUPRA)](https://www.sydney.edu.au/students/student-representation.html)
@@ -117,8 +123,9 @@
 - **University of Westminster**: [Legal help](https://www.westminster.ac.uk/about-us/visit-us/legal-advice-clinic) 🤖
 - **University of Winchester**: [Student advice centre](https://www.winchester.ac.uk/Winchester-Student-Union/) 🤖
 
-## Canada · 3 schools
+## Canada · 4 schools
 
+- **Laurentian University of Sudbury**: [Free Store (clothes and household items)](https://laurentian.ca/services/support/free-store) 🤖
 - **Toronto Metropolitan University**: [Legal help](https://www.torontomu.ca/current-students/personal-information/transitioning/) 🤖
 - **University of Toronto**: [U of T Free Store](https://www.fs.utoronto.ca/sustainability/free-store/), [UTSU tax clinics](https://www.utsu.ca/)
 - **University of Waterloo**: [Student Legal Protection Program](https://wusa.ca/wusa-101-free-legal-services-for-students/)

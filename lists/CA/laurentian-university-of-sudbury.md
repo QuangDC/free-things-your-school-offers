@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Laurentian University of Sudbury
 
-**5 offers** · [School website](https://laurentian.ca/) · [All schools in Canada](../CA.md) · [Edit this school](../../schools/CA/laurentian-university-of-sudbury.toml)
+**6 offers** · [School website](https://laurentian.ca/) · [All schools in Canada](../CA.md) · [Edit this school](../../schools/CA/laurentian-university-of-sudbury.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -26,6 +26,10 @@ Details for each one are under its field below.
 ## Health, counselling and gym · 1
 
 - **[Counselling](https://laurentian.ca/services/counselling)**: Talk with a counsellor through the school. Short-term; only for enrolled students who are in Ontario at the time of the appointment. *For: Students.* Checked 2026-12-30 ✅ 🤖
+
+## Legal, tax and money help · 1
+
+- **[Free Store (clothes and household items)](https://laurentian.ca/services/support/free-store)**: Take any items you want: clothes, shoes, books, home essentials, school and office supplies. Open Wednesday to Friday, 10am-3pm. Visit room P-028, Parker Building. *For: Laurentian students (also staff and faculty).* Checked 2026-12-31 ✅ 🤖
 
 ## Everything else · 1
 

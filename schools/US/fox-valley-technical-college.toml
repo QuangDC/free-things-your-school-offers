@@ -75,3 +75,25 @@ how = "Email library@fvtc.edu with the subject LinkedIn Learning, then accept th
 source = "https://library.fvtc.edu/DatabaseHelp/LIL"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office download for students"
+who = "FVTC program students"
+how = "Sign in with your FVTC username and use the Download Office link"
+limits = "Free for program students"
+source = "https://www.fvtc.edu/students/technology-resources"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "OneDrive"
+category = "cloud"
+summary = "1 TB of free cloud storage, usable on and off campus"
+who = "All FVTC students"
+how = "Sign in with your FVTC account"
+limits = "1 TB"
+source = "https://www.fvtc.edu/students/technology-resources"
+checked = 2026-12-31
+found_by = "script"

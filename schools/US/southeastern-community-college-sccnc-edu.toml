@@ -28,3 +28,14 @@ who = "Students."
 source = "https://sccnc.edu/student-services/advising/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Legal help"
+category = "other"
+summary = "Free 30-minute phone consultation with an attorney through MyGroup, plus referrals"
+who = "SCC students"
+how = "Call MYgroup at 1-800-633-3353"
+limits = "30-minute consultation; further representation is discounted, not free"
+source = "https://sccnc.edu/free-counseling/"
+checked = 2026-12-31
+found_by = "script"

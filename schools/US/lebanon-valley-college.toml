@@ -23,3 +23,35 @@ limits = "Up to 5 PC or Mac computers plus 5 tablets; access lasts only while en
 source = "https://www.lvc.edu/offices/information-technology/technology-assistance/office-365/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Health care"
+category = "health"
+summary = "Shroyer Health Center with free appointments, common ailment care, physicals and medication management"
+who = "LVC community"
+how = "Visit Health Services"
+source = "https://www.lvc.edu/student-life/health-wellness/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Campus gym"
+category = "health"
+summary = "Fitness facility membership at the LVC Sports Center"
+who = "Full-time LVC students"
+how = "Go to the LVC Sports Center"
+limits = "Full-time students"
+source = "https://www.lvc.edu/student-life/commuter-resources/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Commuter luncheons"
+category = "food"
+summary = "Free lunch gatherings for commuting students with Student Affairs staff and student government"
+who = "Commuting students"
+how = "Attend the luncheon"
+limits = "Held each semester"
+source = "https://www.lvc.edu/student-life/commuter-resources/"
+checked = 2026-12-31
+found_by = "script"

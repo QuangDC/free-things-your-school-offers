@@ -23,3 +23,23 @@ limits = "Bus service runs Monday to Friday."
 source = "https://nighthawks.mccnh.edu/student-services/other-student-services/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office apps in the cloud or installed on your own computer at home."
+who = "MCC students"
+how = "Log into student e-mail, open the App Launcher, then More apps and Install"
+source = "https://library.mccnh.edu/home/FAQs"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "BetterMynd"
+category = "health"
+summary = "Free telehealth therapy and wellbeing workshops."
+who = "MCC students"
+how = "Open from your Apps Portal or www.bettermynd.com with your EasyLogin"
+source = "https://nighthawks.mccnh.edu/student-services/student-support-counselor/"
+checked = 2026-12-31
+found_by = "script"

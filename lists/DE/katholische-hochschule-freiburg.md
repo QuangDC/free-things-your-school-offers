@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Katholische Hochschule Freiburg
 
-**3 offers** · [School website](https://www.kh-freiburg.de/) · [All schools in Germany](../DE.md) · [Edit this school](../../schools/DE/katholische-hochschule-freiburg.toml)
+**4 offers** · [School website](https://www.kh-freiburg.de/) · [All schools in Germany](../DE.md) · [Edit this school](../../schools/DE/katholische-hochschule-freiburg.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -14,6 +14,10 @@ Details for each one are under its field below.
 ## Papers, notes and storage · 1
 
 - **[Microsoft 365](https://www.kh-freiburg.de/de/hochschule/it-abteilung)**: Free Office 365 Pro for studies, with online Microsoft services and Office installed on a private computer. Stated for the duration of your studies. Available through the IT department of the university. *For: Students of KH Freiburg.* Checked 2026-12-31 ✅ 🤖
+
+## Help with classes · 1
+
+- **[German course online (Online-Deutschkurs)](https://www.kh-freiburg.de/de/internationales/wege-an-die-kh/studierende)**: Free online German course to prepare for an exchange semester. Details are sent after admission to the exchange semester. *For: Admitted incoming exchange students.* Checked 2026-12-31 ✅ 🤖
 
 ## Everything else · 2
 

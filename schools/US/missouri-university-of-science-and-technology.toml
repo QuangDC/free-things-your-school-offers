@@ -42,3 +42,33 @@ how = "Download from AppsAnywhere after signing in with your student account."
 source = "https://it.mst.edu/resources/hardware/computer-recommendations/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Clothing closet"
+category = "other"
+summary = "Campus clothing closet among the free student resources."
+who = "Missouri S&T students"
+source = "https://studentsuccess.mst.edu/studentresources/freeresources/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Leach Theatre shows"
+category = "culture"
+summary = "Campus theatre hosting over 100 shows a year, many free to students."
+who = "Students"
+limits = "Only some shows are free."
+source = "https://www.mst.edu/students/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Online course textbooks"
+category = "library"
+summary = "Several of the current semester’s assigned textbooks can be read online free."
+who = "Missouri S&T students"
+how = "Search the library course reserves."
+limits = "Only some textbooks are available."
+source = "https://libguides.mst.edu/studentservices/coursereserves"
+checked = 2026-12-31
+found_by = "script"

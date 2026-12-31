@@ -23,3 +23,24 @@ limits = "Short-term process focused on current issues."
 source = "https://www.uni-corvinus.hu/post/landing-page/hallgatoi-wellbeing-es-kozosseg-kozpont/?lang=en"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Microsoft Azure Dev Tools"
+category = "software"
+summary = "Most Microsoft software, such as Windows, Project and Visio, free to install."
+who = "Students and employees"
+how = "Download it through the university's IT services page"
+limits = "Own devices only; one copy of each version; cannot be moved to another device"
+source = "https://www.uni-corvinus.hu/fooldal/elet-a-corvinuson/informatikai-szolgaltatasok/tovabbi-szolgaltatasok/microsoft-azure-dev-tools/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Office apps such as Word, Excel and PowerPoint, on the web or installed, with OneDrive."
+who = "Corvinus students"
+how = "Log in with your university email address and CUSMAN password"
+source = "https://www.uni-corvinus.hu/post/get-to-know-our-it-systems/?lang=en"
+checked = 2026-12-31
+found_by = "script"

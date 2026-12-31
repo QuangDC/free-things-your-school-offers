@@ -39,3 +39,34 @@ how = "Visit the PC Repair Lab in Building 8, Room 036."
 source = "https://www.sinclair.edu/student-life/wellness/resources/technology-assistance/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "TimelyCare"
+category = "health"
+summary = "Mental health app with self-care content, anonymous peer support and telepsychiatry."
+who = "Sinclair students"
+how = "Use the TimelyCare app"
+limits = "Telepsychiatry is by referral from Counseling Services only"
+source = "https://www.sinclair.edu/services/support/counseling-services/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Daily living support (Impact Solutions)"
+category = "other"
+summary = "Free therapy sessions and daily living support such as life coaching and medical advocacy."
+who = "Sinclair students"
+how = "Call 937-512-3032 or fill in the SLA Daily Living Support Request"
+source = "https://www.sinclair.edu/services/support/counseling-services/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Sinclair Talks sessions"
+category = "learning"
+summary = "Sessions on study skills, educational planning, campus resources and career development."
+who = "Sinclair students"
+how = "Call 937-512-2497; held in various locations"
+source = "https://www.sinclair.edu/student-life/parents-in-college-resources/resources-for-single-parents/"
+checked = 2026-12-31
+found_by = "script"

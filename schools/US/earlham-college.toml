@@ -33,3 +33,55 @@ limits = "Semester loans are limited, for students in need. Late short-term lapt
 source = "https://library.earlham.edu/services/laptops"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Health care"
+category = "health"
+summary = "College health services for minor illness and injuries, with referrals and medications."
+who = "Earlham students"
+how = "Call 765-983-1328"
+limits = "Most, not all, services are free"
+source = "https://earlham.edu/student-life/health-services/resource-guide/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Computer help and virus removal"
+category = "other"
+summary = "Free technology help, including virus removal and work on personal computers."
+who = "Current students"
+how = "Visit the HelpDesk in the basement of Lilly Library"
+limits = "Some services are not supported"
+source = "https://earlham.edu/information-technology-services/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "New York Times"
+category = "news"
+summary = "Free New York Times pass through the library."
+who = "Earlham students"
+how = "Activate the pass from the Lilly Library website"
+source = "https://library.earlham.edu/home"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Ask an Earlhamite career advice"
+category = "career"
+summary = "Ask alumni questions about careers, internships and graduate school."
+who = "Earlham students"
+how = "Submit a question at ask.earlham.edu"
+source = "https://earlham.edu/student-life/ask-an-earlhamite/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Student Activities Board events"
+category = "culture"
+summary = "More than 12 free, large-scale programs a year, run by the student activities board."
+who = "Earlham students"
+how = "Follow @Earlham_SAB on Instagram"
+source = "https://earlham.edu/student-life/student-activities/"
+checked = 2026-12-31
+found_by = "script"

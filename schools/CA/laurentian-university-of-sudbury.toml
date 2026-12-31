@@ -50,3 +50,14 @@ how = "Activate your student account at my.laurentian.ca/start using your studen
 source = "https://laurentian.ca/academics/online-distance-education/recommended-technology"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Free Store (clothes and household items)"
+category = "other"
+summary = "Take any items you want: clothes, shoes, books, home essentials, school and office supplies."
+who = "Laurentian students (also staff and faculty)"
+how = "Visit room P-028, Parker Building"
+limits = "Open Wednesday to Friday, 10am-3pm"
+source = "https://laurentian.ca/services/support/free-store"
+checked = 2026-12-31
+found_by = "script"

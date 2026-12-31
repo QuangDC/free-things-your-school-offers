@@ -3,13 +3,14 @@
 
 **Good for:** Paper pages, posters and 3D prints.
 
-218 offers · 217 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+235 offers · 233 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
-## United States · 161 schools
+## United States · 176 schools
 
 - **A.T. Still University**: [Free printing](https://guides.atsu.edu/print) 🤖
 - **Albert Einstein College of Medicine**: [Comb binding service](https://library.einsteinmed.edu/c.php?g=320741&p=7782043) 🤖
 - **Alfred University**: [Free printing](https://my.alfred.edu/information-technology-services/print/) 🤖
+- **Allen College**: [Printing](https://www.allencollege.edu/current-students/academic-resources/library/library-information/computer-lab) 🤖
 - **Anderson University**: [Print allowance](https://library.andersonuniversity.edu/printing-and-copying) 🤖
 - **Assumption University**: [Free printing](https://www.assumption.edu/info-for/graduate-students/student-services/worcester-ma/buildings-facilities) 🤖
 - **Aurora University**: [Free printing](https://aurora.edu/student-life/residence/halls.html) 🤖
@@ -28,6 +29,7 @@
 - **Chabot College**: [Free printing](https://libraryguides.chabotcollege.edu/libraryinformation/studyareas) 🤖
 - **Chowan University**: [Printing](https://www.chowan.edu/academics/academicaffairs/information-technology/) 🤖
 - **Cincinnati State Technical and Community College**: [Free printing](https://www.cincinnatistate.edu/campus-life/student-activities/) 🤖
+- **Clackamas Community College**: [$5 free printing credit each term](https://www.clackamas.edu/student-life/student-services/cougarconnect) 🤖
 - **Claremont McKenna College**: [Free printing](https://its.cmc.edu/services/printing.html) 🤖
 - **Clarendon College**: [Free printing](https://www.clarendoncollege.edu/academics/library-services/library-services-details.html) 🤖
 - **Cleveland State University**: [Free printing](https://www.csuohio.edu/services-for-students/lab-printing) 🤖
@@ -55,6 +57,7 @@
 - **Galveston College**: [Free printing](https://library.gc.edu/about/print-copy-scan) 🤖
 - **Gateway Community and Technical College**: [Free printing](https://gateway.kctcs.edu/current-students/student-resources/project-aspire/index.aspx) 🤖
 - **George Mason University**: [Free research poster printing](https://library.gmu.edu/research-posters) 🤖
+- **Georgia Southern University**: [Printing (MyPrint)](https://www.georgiasouthern.edu/offices/it-services/student-services/printing) 🤖
 - **Global University of the Assemblies of God**: [Copying and scanning](https://libguides.globaluniversity.edu/c.php?g=1563748&p=11736831) 🤖
 - **Greensboro College**: [Library printing, copying and scanning](https://www.greensboro.edu/library/) 🤖
 - **Gwinnett Technical College**: [Free printing](https://gwinnetttech.edu/student-services/student-it-help-desk/) 🤖
@@ -64,12 +67,17 @@
 - **Heartland Community College**: [Free printing](https://www.heartland.edu/library/index.html) 🤖
 - **Hilbert College**: [Printing](https://www.hilbert.edu/academics/advising-services/library/) 🤖
 - **Holy Family University**: [Printing](https://www.holyfamily.edu/about/administrative-services/information-technology/help-desk/new-student-tech-guide) 🤖
+- **Hood College**: [$100 free print quota each semester](https://www.hood.edu/offices-services/information-technology/printing/printing-costsquotas) 🤖
 - **Horry-Georgetown Technical College**: [Free printing](https://www.hgtc.edu/about_hgtc/library/) 🤖
 - **Howard Community College**: [Free printing](https://www.howardcc.edu/services--support/technology-resources/student-printing/) 🤖
+- **Huntingdon College**: [Printing](https://www.huntingdon.edu/campus-life/student-services/technology-support-services/) 🤖
 - **Hutchinson Community College**: [Grayscale printing at Rimmer LRC](https://www.hutchcc.edu/rlrc-resources) 🤖
+- **John A. Logan College**: [Printing](https://www.jalc.edu/it/faq/) 🤖
+- **Kapiolani Community College**: [Printing](https://www.kapiolani.hawaii.edu/support-and-campus-life/wi-fi-computers-and-printing/) 🤖
 - **Kent State University**: [Student Multimedia Studio and 3D printing](https://www.library.kent.edu/about/departments/student-multimedia-studio/facilities-0)
 - **Kilgore College**: [Computer access and printing at The Zone](https://www.kilgore.edu/academics/tutoring-labs/) 🤖
 - **Labette Community College**: [Free printing](https://www.labette.edu/studentlife/index.html) 🤖
+- **Lamar State College Orange**: [Printing](https://www.lsco.edu/student-life/library/services-policies/index.php) 🤖
 - **Laney College**: [Free printing](https://laney.edu/library/library-services) 🤖
 - **Little Priest Tribal College**: [Free printing](https://www.littlepriest.edu/lptc-winnebago-public-library/) 🤖
 - **Loma Linda University**: [Free printing](https://library.llu.edu/services/printing-library) 🤖
@@ -81,10 +89,12 @@
 - **Middle Tennessee School of Anesthesia**: [Printing](https://www.mtsa.edu/student-services/) 🤖
 - **Middle Tennessee State University**: [Makerspace and 3D printing](https://library.mtsu.edu/technology/printing) 🤖
 - **Minnesota State University, Mankato**: [MavPrint page allowance](https://services.mnsu.edu/TDClient/30/Portal/KB/Article/1128/Getting-Started-with-Technology-for-Students-Tech-Guide)
+- **Minnesota West Community and Technical College**: [250 free printed pages each semester](https://www.mnwest.edu/student-services/technology-support.php) 🤖
 - **Mission College**: [Free printing for MESA members](https://missioncollege.edu/student-services/mesa/) 🤖
 - **Missouri Southern State University**: [Printing](https://www.mssu.edu/academics/library/library-devices.php) 🤖
 - **Monmouth College**: [300 free printed pages each semester](https://www.monmouthcollege.edu/offices/information-services/services/printing/) 🤖
 - **Montclair State University**: [Free printing](https://inside.montclair.edu/campus-life-and-recreation/commuter-life-office) 🤖
+- **Montgomery Community College**: [Printing](https://www.montgomery.edu/library/library-handbook/) 🤖
 - **Mount Holyoke College**: [Printing allowance](https://asklits.mtholyoke.edu/TDClient/50/Portal/Requests/ServiceDet?ID=393) 🤖
 - **Mountwest Community and Technical College**: [Printing at the Learning Commons](https://www.mctc.edu/academics/academic-services/library/) 🤖
 - **New Jersey Institute of Technology**: [Free printing](https://askthelibrary.njit.edu/faq/195654) 🤖
@@ -114,10 +124,11 @@
 - **Principia College**: [Printing](https://www.principiacollege.edu/student-life/housing) 🤖
 - **Ramapo College**: [Free printing](https://www.ramapo.edu/its/mobile-printing/) 🤖
 - **Rhode Island College**: [Free printing](https://library.ric.edu/print-copy-scan) 🤖
+- **Rhodes College**: [$100 free printing credit each year](https://handbook.rhodes.edu/student-handbook/campus-policies/information-services) 🤖
 - **Richard Bland College of the College of William and Mary**: [Free printing](https://www.rbc.edu/library/library-services/) 🤖
 - **Richmond Community College**: [Free printing](https://library.richmondcc.edu/services/use-spaces) 🤖
 - **Rock Valley College**: [Free printing](https://rockvalleycollege.edu/campus-services/technology-services/index) 🤖
-- **Roger Williams University**: [Printing in the university library](https://www.rwu.edu/undergraduate/new-hawks) 🤖
+- **Roger Williams University**: [Printing in the university library](https://www.rwu.edu/undergraduate/new-hawks) 🤖, [Plotting and printing (Architecture)](https://www.rwu.edu/academics/schools/architecture/architecture-resources/software) 🤖
 - **Sacramento City College**: [Makerspace and 3D printing](https://scc.losrios.edu/makerspace) 🤖
 - **Saint Edward's University**: [Free printing](https://www.stedwards.edu/campus-life/campus-services/commuter-resources) 🤖
 - **Saint Francis University**: [Printing](https://www.francis.edu/admissions/laptop) 🤖
@@ -130,6 +141,7 @@
 - **Somerset Community College**: [Free printing](https://westkentucky.kctcs.edu/about/student-life/resources/index.aspx) 🤖
 - **Southern Crescent Technical College**: [Free printing](https://www.sctech.edu/library/) 🤖
 - **Southwestern Oregon Community College**: [Free printing](https://www.socc.edu/resources/tutoring/) 🤖
+- **Southwestern University**: [$30 free printing credit each semester](https://www.southwestern.edu/it/printing-and-copying/get-printers/) 🤖
 - **St. Vincent de Paul Regional Seminary**: [Printing](https://www.svdp.edu/library) 🤖
 - **Sul Ross State University**: [Free printing](https://library.sulross.edu/spaces-technology/print-copy-scan/) 🤖
 - **SUNY Westchester Community College**: [Printing in library and computer labs](https://library.sunywcc.edu/newguide) 🤖
@@ -146,10 +158,12 @@
 - **University of California, Berkeley**: [Open Computing Facility free printing](https://life.berkeley.edu/borrowing-at-berkeley/)
 - **University of California, Santa Barbara**: [Makerspace and 3D printing](https://www.library.ucsb.edu/makerspace) 🤖
 - **University of Central Florida**: [Free Scantrons and Green Books](https://studentgovernment.ucf.edu/services/academic/scantrons/)
+- **University of Chicago**: [75 free printed pages each quarter (CCSS)](https://college.uchicago.edu/student-services/center-college-student-success) 🤖
 - **University of Delaware**: [Free printing allowance](https://www.udel.edu/home/it/ask-it/for-students/printing/)
 - **University of Florida**: [Free printing](https://guides.law.ufl.edu/tech) 🤖
 - **University of Hawaii at Hilo**: [Free printing](https://hilo.hawaii.edu/sssp/) 🤖
 - **University of Mount Union**: [Printing](https://www.mountunion.edu/campus-life/living-at-mount/technology/technology-faqs) 🤖
+- **University of New Orleans**: [$5 free print allowance each semester](https://www.lsuneworleans.edu/it/go-print-management-system) 🤖
 - **University of Pikeville**: [Free printing](https://www.upike.edu/undergraduate/student-success/ace-program/) 🤖
 - **University of Pittsburgh-Titusville**: [Free printing](https://www.upt.pitt.edu/students/student-life/computer-center) 🤖
 - **University of Rhode Island**: [Engineering printing allowance](https://web.uri.edu/ecc/guide-to-services/)
@@ -165,6 +179,7 @@
 - **Washtenaw Community College**: [Free printing](https://www.wccnet.edu/succeed/academic-success-center/) 🤖
 - **Wayne Community College**: [Free printing](https://library.waynecc.edu/dental) 🤖
 - **Webster University**: [Free printing](https://library.webster.edu/library-services/computers) 🤖
+- **Western Oklahoma State College**: [Printing](https://www.wosc.edu/index.php?page=Library-print-copy-scan) 🤖
 - **Western Technical College**: [Free printing](https://www.westerntc.edu/current-students/the-space) 🤖
 - **Wharton County Junior College**: [Free printing](https://www.wcjc.edu/support/trio-student-support-services.aspx) 🤖
 - **Woodland Community College**: [Free printing](https://wcc.yccd.edu/support/library/) 🤖
@@ -303,6 +318,10 @@
 ## United Arab Emirates · 1 school
 
 - **University of Dubai**: [Printing quota](https://ud.ac.ae/library/) 🤖
+
+## Uruguay · 1 school
+
+- **Universidad ORT Uruguay**: [Printing](https://bibliotecas.ort.edu.uy/las-bibliotecas/preguntas-frecuentes) 🤖
 
 ## Vietnam · 2 schools
 

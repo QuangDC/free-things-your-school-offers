@@ -11,3 +11,88 @@ how = "Visit the Tutoring and Learning Center or use Knack."
 source = "https://floridapoly.edu/academics/resources/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Adobe Creative Cloud"
+category = "software"
+summary = "University-licensed Adobe Creative Cloud, installed from the Software Center guides."
+who = "Florida Poly community members who are eligible"
+how = "See the ITS Knowledge Base articles."
+limits = "Only for eligible members."
+source = "https://floridapoly.atlassian.net/wiki/spaces/TSKB/pages/4056776705/Software"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "MATLAB"
+category = "software"
+summary = "University-licensed MATLAB, installed from the Software Center guides."
+who = "Florida Poly community members who are eligible"
+how = "See the ITS Knowledge Base articles."
+limits = "Only for eligible members."
+source = "https://floridapoly.atlassian.net/wiki/spaces/TSKB/pages/4056776705/Software"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "SolidWorks"
+category = "software"
+summary = "University-licensed SolidWorks, installed from the Software Center guides."
+who = "Florida Poly community members who are eligible"
+how = "See the ITS Knowledge Base articles."
+limits = "Only for eligible members."
+source = "https://floridapoly.atlassian.net/wiki/spaces/TSKB/pages/4056776705/Software"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "LabVIEW"
+category = "software"
+summary = "University-licensed LabVIEW, installed from the Software Center guides."
+who = "Florida Poly community members who are eligible"
+how = "See the ITS Knowledge Base articles."
+limits = "Only for eligible members."
+source = "https://floridapoly.atlassian.net/wiki/spaces/TSKB/pages/4056776705/Software"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Health care"
+category = "health"
+summary = "On-campus clinic treating minor illness and injuries, with referrals."
+who = "Florida Poly students"
+how = "Walk in at The Perch, Monday to Friday, 8 a.m. to 12 p.m."
+limits = "Visits are free but some services may have costs."
+source = "https://floridapoly.edu/studentlife/health-wellness/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Outdoor and fitness equipment rental"
+category = "other"
+summary = "Borrow equipment such as disc golf discs, basketballs and field hockey sticks."
+who = "Students"
+limits = "Some items may have a small rental fee."
+source = "https://floridapoly.edu/studentlife/athletics-recreation/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Property marking to deter theft (Operation Identification)"
+category = "other"
+summary = "Mark laptops and other valuables with a personal ID number to help recover them if stolen."
+who = "Students and employees"
+how = "Contact the University Police Department."
+source = "https://floridapoly.edu/studentlife/safety-security/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Women's self-defense class (S.A.F.E.)"
+category = "other"
+summary = "Two-hour program on reducing the risk of violence, with basic physical self-defense."
+who = "Women"
+how = "Contact University Police at (863) 874-8472 to sign up."
+source = "https://floridapoly.edu/studentlife/safety-security/"
+checked = 2026-12-31
+found_by = "script"

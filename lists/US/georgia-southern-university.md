@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Georgia Southern University
 
-**8 offers** · [School website](https://www.georgiasouthern.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/georgia-southern-university.toml)
+**9 offers** · [School website](https://www.georgiasouthern.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/georgia-southern-university.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -34,6 +34,10 @@ Details for each one are under its field below.
 ## Help with classes · 1
 
 - **[Tutoring](https://www.georgiasouthern.edu/academics/student-success/success-center/services/tutoring)**: Tutoring outside class to help with your courses. Book in Penji or walk in; Tutor.com is free online 24/7. *For: Students.* Checked 2026-12-30 ✅ 🤖
+
+## Printing · 1
+
+- **[Printing (MyPrint)](https://www.georgiasouthern.edu/offices/it-services/student-services/printing)**: No-cost student printing from laptop, phone or campus labs. Statesboro, Armstrong and Liberty campuses. Use MyPrint web login, email-to-print or lab computers, then release at a FindMe printer. *For: Students on the Statesboro, Armstrong and Liberty campuses.* Checked 2026-12-31 ✅ 🤖
 
 ## Getting around · 1
 

@@ -10,3 +10,24 @@ who = "Students."
 source = "https://www.brookes.ac.uk/study/student-life/sport"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "English language support"
+category = "learning"
+summary = "Free English language support to help international students settle in."
+who = "International students"
+how = "Contact the International Student Advice Team (ISAT)"
+source = "https://www.brookes.ac.uk/study/student-life/support"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Bedding and kitchen packs for care leavers"
+category = "other"
+summary = "Free bedding and kitchen packs when moving in."
+who = "Care experienced students eligible for the Transition from Care Bursary"
+how = "Through your named contact"
+limits = "Only those eligible for the Transition from Care Bursary"
+source = "https://www.brookes.ac.uk/study/student-life/support/care-experienced-students"
+checked = 2026-12-31
+found_by = "script"

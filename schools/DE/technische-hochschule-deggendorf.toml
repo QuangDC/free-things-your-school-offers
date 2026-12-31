@@ -11,3 +11,24 @@ how = "Browse the vhb course programme at vhb.org."
 source = "https://www.th-deg.de/de/studierende/digitales-und-it-services"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "German course for exchange students (Deutschkurs)"
+category = "learning"
+summary = "Free German course alongside the semester, levels A1 to C1."
+who = "Students in exchange programmes"
+limits = "Exchange programmes only"
+source = "https://www.th-deg.de/de/studieninteressierte/infos-fuer-internationale-austauschstudierende"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "DAAD language certificate (DAAD Sprachzeugnis)"
+category = "learning"
+summary = "Free language interview and certificate, often needed for scholarships or study abroad."
+who = "Students"
+how = "Email sprachenzentrum@th-deg.de for an appointment"
+limits = "Not an internationally recognised exam; allow processing time"
+source = "https://www.th-deg.de/de/studierende/awp-und-sprachenzentrum"
+checked = 2026-12-31
+found_by = "script"

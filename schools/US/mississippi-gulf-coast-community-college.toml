@@ -10,3 +10,45 @@ who = "Students."
 source = "https://mgccc.edu/contact/it-helpdesk/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Food pantry (Mac's Pantry)"
+category = "food"
+summary = "Free, confidential food, snacks and hygiene products for students in need."
+who = "MGCCC students in need"
+how = "Contact the food pantry coordinator at your campus or center"
+source = "https://mgccc.edu/about/student-life/food-pantry/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Clothing (Mac's Closet)"
+category = "other"
+summary = "Free clothing resources in Denson Hall."
+who = "MGCCC students"
+how = "Visit Mac's Closet inside Denson Hall"
+limits = "Perkinston Campus"
+source = "https://mgccc.edu/about/student-life/denson-hall-student-center/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Campus gym"
+category = "health"
+summary = "Campus fitness centers with no extra charge."
+who = "MGCCC students and others with proper ID"
+how = "Show your ID at a fitness center"
+source = "https://mgccc.edu/about/student-life/fitness-centers/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Game, billiard and movie rooms (Denson Hall)"
+category = "culture"
+summary = "Free movie room, pool and ping pong, and Xbox and PlayStation 5 game room."
+who = "MGCCC students"
+how = "Go to Denson Hall Student Center"
+limits = "Perkinston Campus"
+source = "https://mgccc.edu/about/student-life/denson-hall-student-center/"
+checked = 2026-12-31
+found_by = "script"

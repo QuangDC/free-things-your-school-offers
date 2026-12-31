@@ -23,3 +23,14 @@ limits = "For use in the library only."
 source = "https://www.elms.edu/about-elms/administrative-offices/information-technology/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free, confidential professional counselling at the Elms College Counseling Center."
+who = "Traditional full-time undergraduates"
+how = "Contact the Counseling Center."
+limits = "Others only get consultation or referral."
+source = "https://www.elms.edu/student-life/health-center/counseling-center/"
+checked = 2026-12-31
+found_by = "script"

@@ -34,3 +34,35 @@ limits = "Midwife and addiction visits by appointment; for vaccines bring the pr
 source = "https://www.univ-lehavre.fr/fr/vie-de-campus/sante-handicap/sante-medecine-preventive/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Arts workshops at lunchtime"
+category = "culture"
+summary = "Drawing and visual arts workshops with artists on Tuesday lunchtimes."
+who = "Open to all"
+how = "Come to the Maison de l'Étudiant, 12pm to 1:30pm; no registration"
+source = "https://www.univ-lehavre.fr/en/campus-life/cultural-life/artistic-and-cultural-workshops/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Music rehearsal studio"
+category = "culture"
+summary = "Book a rehearsal studio with keyboard, guitar, amps, percussion, microphones and sound booth."
+who = "Students"
+how = "Email culture-artistique@univ-lehavre.fr to book with the cultural department"
+limits = "Book at least 48 hours in advance"
+source = "https://www.univ-lehavre.fr/en/campus-life/cultural-life/artistic-and-cultural-workshops/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Culture Focus performances and cinema"
+category = "culture"
+summary = "Occasional free performances or cinema screenings through the year."
+who = "Le Havre students"
+how = "Follow the Artistic Culture Office on social media"
+limits = "Only occasionally"
+source = "https://www.univ-lehavre.fr/en/campus-life/cultural-life/culture-card/"
+checked = 2026-12-31
+found_by = "script"

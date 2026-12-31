@@ -3,7 +3,7 @@
 
 **Good for:** Drawing and testing parts and buildings, making prototypes.
 
-251 offers · 175 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+255 offers · 177 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -17,7 +17,7 @@
 - [Shapr3D education licence](https://www.shapr3d.com/education): 3D modelling on iPad, Mac and Windows.
 - [PTC Creo for students](https://www.ptc.com/en/education/free-software): CAD software for designing parts and machines.
 
-## United States · 90 schools
+## United States · 91 schools
 
 - **Arizona State University**: [Library Makerspace](https://heysunny.asu.edu/blog/free-tuition)
 - **Boston College**: [ArcGIS](https://www.bc.edu/content/bc-web/offices/its/services/research-services/software.html) 🤖, [MATLAB](https://www.bc.edu/content/bc-web/offices/its/services/research-services/software.html) 🤖
@@ -34,6 +34,7 @@
 - **Cornell University**: [ArcGIS](https://library.weill.cornell.edu/research-support/library-scientific-software-hub) 🤖
 - **CUNY Kingsborough Community College**: [MATLAB](https://www.kbcc.cuny.edu/its/services.html) 🤖
 - **Duke University**: [Innovation Co-Lab 3D printing](https://oit.duke.edu/service/3d-printing/)
+- **Florida Polytechnic University**: [MATLAB](https://floridapoly.atlassian.net/wiki/spaces/TSKB/pages/4056776705/Software) 🤖, [SolidWorks](https://floridapoly.atlassian.net/wiki/spaces/TSKB/pages/4056776705/Software) 🤖, [LabVIEW](https://floridapoly.atlassian.net/wiki/spaces/TSKB/pages/4056776705/Software) 🤖
 - **Florida State University**: [MATLAB](https://its.fsu.edu/services/it-professional-services/myfsuvlab) 🤖
 - **Fort Hays State University**: [Autodesk software](https://www.fhsu.edu/tigertech/software/) 🤖
 - **Georgia Institute of Technology**: [Invention Studio makerspace](https://inventionstudio.gatech.edu/)
@@ -144,8 +145,9 @@
 
 - **University of Art and Design Linz**: [ArchiCAD](https://www.kunstuni-linz.at/en/universitaet/organisation/zentrale-verwaltung/zentraler-informatikdienst/software-ueberblick) 🤖, [Vectorworks](https://www.kunstuni-linz.at/en/universitaet/organisation/zentrale-verwaltung/zentraler-informatikdienst/software-ueberblick) 🤖, [Autodesk](https://www.kunstuni-linz.at/en/universitaet/organisation/zentrale-verwaltung/zentraler-informatikdienst/software-ueberblick) 🤖
 
-## Canada · 7 schools
+## Canada · 8 schools
 
+- **MacEwan University**: [Makerspace](https://library.macewan.ca/technology-and-spaces/makerspace) 🤖
 - **NorQuest College**: [Makerspace](https://www.norquest.ca/student-services/library/) 🤖
 - **Simon Fraser University**: [Surrey fabricommons makerspace](https://www.sfu.ca/surrey/news-and-events/news-all/campus-news-and-updates/stitching-together-sustainability-and-innovation-at-sfu-surrey-s/)
 - **Southern Alberta Institute of Technology**: [AutoCAD](https://www.sait.ca/student-life/tech-tools-and-accounts/online-learning-tools-and-software) 🤖

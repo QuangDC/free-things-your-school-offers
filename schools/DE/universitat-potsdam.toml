@@ -12,3 +12,14 @@ limits = "Held twice a year; topics change."
 source = "https://www.uni-potsdam.de/de/zim/angebote-loesungen/software-campuslizenzen/matlab"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft 365 apps and OneDrive for private, non-commercial use"
+who = "Students and staff with a valid UP email address"
+how = "Register on Microsoft's education page with your long-form uni-potsdam.de address"
+limits = "Private use only; up to 5 computers and 5 mobile devices; ends when you leave the university"
+source = "https://www.uni-potsdam.de/de/zim/angebote-loesungen/software-campuslizenzen/microsoft-campuslizenz/datenschutz"
+checked = 2026-12-31
+found_by = "script"

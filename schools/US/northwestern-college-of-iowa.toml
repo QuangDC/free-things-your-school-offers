@@ -47,3 +47,13 @@ how = "Activate or re-register your library account with your @nwciowa.edu email
 source = "https://library.nwciowa.edu/news/458/nyt--wsj-subscriptions"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Campus gym"
+category = "health"
+summary = "Fitness center with cardio machines, free weights, courts, indoor track and game zone"
+who = "Northwestern students"
+how = "Visit the DeWitt Physical Fitness Center on campus"
+source = "https://www.nwciowa.edu/campus-life/sports-and-fitness"
+checked = 2026-12-31
+found_by = "script"

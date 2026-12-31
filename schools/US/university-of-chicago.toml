@@ -41,3 +41,84 @@ limits = "Shuttles run 5 a.m. to 12 a.m. year-round, except University-observed 
 source = "https://csl.uchicago.edu/news/article/safety-and-transportation-autumn-quarter-2026/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Let's Talk drop-in consultations"
+category = "health"
+summary = "Informal, confidential drop-in sessions with Student Wellness therapists, no appointment."
+who = "UChicago students"
+how = "Drop in; no appointment needed"
+source = "https://wellness.uchicago.edu/mental-health/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Student Wellness mental health services"
+category = "health"
+summary = "Therapy and mental health services covered at no cost."
+who = "Actively enrolled students in an eligible program of study"
+how = "Call 773.834.9355 or book at my.WellnessPortal"
+source = "https://wellness.uchicago.edu/mental-health/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "BASICS alcohol education"
+category = "health"
+summary = "Non-judgmental session with a health educator to look at your alcohol and substance use."
+who = "UChicago students"
+how = "Contact UChicago Student Wellness"
+source = "https://wellness.uchicago.edu/mental-health/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Maroon Mental Health Matters training"
+category = "learning"
+summary = "Three-hour course on helping someone in a mental health challenge or crisis."
+who = "Students, staff and faculty"
+source = "https://wellness.uchicago.edu/mental-health/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Nurse Advice Line (24/7)"
+category = "health"
+summary = "Round-the-clock nurse advice by phone."
+who = "UChicago students"
+how = "Call 866.243.1242"
+source = "https://wellness.uchicago.edu/mental-health/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "75 free printed pages each quarter (CCSS)"
+category = "printing"
+summary = "Print pages at the CCSS Print Station."
+who = "College students with a CCSS account"
+how = "Use the CCSS Print Station"
+limits = "Up to 75 pages each quarter"
+source = "https://college.uchicago.edu/student-services/center-college-student-success"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Food pantry (Free Little Food Pantry)"
+category = "food"
+summary = "Small pantry to help students with food access."
+who = "College students"
+how = "Visit the CCSS"
+source = "https://college.uchicago.edu/student-services/center-college-student-success"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Laptops for students (emergency lending)"
+category = "hardware"
+summary = "Borrow a laptop in urgent situations."
+who = "College students"
+how = "Ask the CCSS"
+limits = "For urgent situations; up to 4 weeks in the academic year; subject to availability"
+source = "https://college.uchicago.edu/student-services/center-college-student-success"
+checked = 2026-12-31
+found_by = "script"

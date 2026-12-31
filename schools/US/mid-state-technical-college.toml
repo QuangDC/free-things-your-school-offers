@@ -52,3 +52,23 @@ limits = "Stops working after 180 days without enrollment."
 source = "https://www.mstc.edu/technology/software"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free, confidential support from student success counselors."
+who = "Mid-State students"
+how = "Call 715-422-5300 or schedule an appointment"
+source = "https://www.mstc.edu/experience-mid-state/student-services-and-support/counseling-services"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "BetterMynd"
+category = "health"
+summary = "Free online teletherapy sessions with licensed counselors you choose."
+who = "Mid-State students"
+how = "Use BetterMynd"
+source = "https://www.mstc.edu/experience-mid-state/student-services-and-support/counseling-services"
+checked = 2026-12-31
+found_by = "script"

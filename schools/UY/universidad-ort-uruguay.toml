@@ -12,3 +12,14 @@ limits = "Used under the current service conditions"
 source = "http://www.ort.edu.uy/en/students"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Printing"
+category = "printing"
+summary = "Free printing service in the university libraries"
+who = "Active students"
+how = "Use the printers in the libraries"
+limits = "Only for study and research"
+source = "https://bibliotecas.ort.edu.uy/las-bibliotecas/preguntas-frecuentes"
+checked = 2026-12-31
+found_by = "script"

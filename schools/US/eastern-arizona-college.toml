@@ -42,3 +42,14 @@ how = "Log in to LinkedIn Learning with your EAC email."
 source = "https://eac.edu/linkedin-learning/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Athletic and campus events"
+category = "culture"
+summary = "Attend campus events, music and theatre performances and athletic competitions for free."
+who = "Full-time students"
+how = "Check the campus calendar"
+limits = "Full-time students"
+source = "https://eac.edu/student-life/"
+checked = 2026-12-31
+found_by = "script"

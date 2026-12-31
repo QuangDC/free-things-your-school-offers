@@ -1,9 +1,17 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Hartnell College
 
-**2 offers** · [School website](https://www.hartnell.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/hartnell-college.toml)
+**4 offers** · [School website](https://www.hartnell.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/hartnell-college.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
+
+## Laptops and equipment to borrow · 1
+
+- **[Laptop or book voucher (Salinas Valley Promise)](https://www.hartnell.edu/support/promise/)**: A one-time free laptop or book voucher for Promise students. Once. First-time, full-time CA residents or exempt; FAFSA/CADAA, success seminar, one workshop a semester, 2.0 GPA. Apply to the Salinas Valley Promise; email svp@hartnell.edu. *For: Salinas Valley Promise students (first-time, full-time).* Checked 2026-12-31 ✅ 🤖
+
+## Help with classes · 1
+
+- **[Basic Computer Literacy certificate](https://www.hartnell.edu/support/computer-lab/index.html)**: Certificate covering keyboarding, file management, email and cloud computing at no cost. Ask at the Computer & Business Lab. *For: Students.* Checked 2026-12-31 ✅ 🤖
 
 ## Getting around · 1
 

@@ -29,3 +29,13 @@ who = "All Ozarks students"
 source = "https://ozarks.edu/academics/student-success-center/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "FOCUS 2 Career"
+category = "career"
+summary = "Online career and major decision tool that helps you explore occupations"
+who = "Ozarks students"
+how = "Use the access code on the Career Services page to create an account"
+source = "https://ozarks.edu/current-students/career-services/"
+checked = 2026-12-31
+found_by = "script"

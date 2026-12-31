@@ -21,3 +21,13 @@ limits = "Unlimited, on demand."
 source = "https://www.baker.edu/student-success-engagement/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Career assessments"
+category = "career"
+summary = "Free assessments of interests, skills and personality with Career Services"
+who = "Baker College students"
+how = "Schedule an appointment with Career Services"
+source = "https://www.baker.edu/student-success-engagement/career-advising/"
+checked = 2026-12-31
+found_by = "script"

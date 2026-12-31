@@ -21,3 +21,13 @@ how = "Check the schedules and routes with the student services office or the un
 source = "https://www.campbellsville.edu/academics/academic-affairs/basc/student-success-and-retention/index.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Career closet"
+category = "other"
+summary = "Professional clothes for interviews, career fairs and other events, from donations."
+who = "Campbellsville University students"
+how = "Through the Center for Business and Financial Literacy"
+source = "https://www.campbellsville.edu/campus-life/student-services/center-for-business-and-financial-literacy.html"
+checked = 2026-12-31
+found_by = "script"

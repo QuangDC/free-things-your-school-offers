@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Nazareth University
 
-**3 offers** · [School website](https://www2.naz.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/nazareth-university.toml)
+**4 offers** · [School website](https://www2.naz.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/nazareth-university.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -22,3 +22,7 @@ Details for each one are under its field below.
 ## Food · 1
 
 - **[Food pantry](https://www2.naz.edu/dept/social-work/oak-tree-pantry/)**: Groceries from the school's food pantry. *For: Students.* Checked 2026-12-30 ✅ 🤖
+
+## Health, counselling and gym · 1
+
+- **[Help to quit smoking or vaping](https://www2.naz.edu/wellness-naz/tobacco-and-vape-free-campus/)**: Free, confidential support with resources such as nicotine replacement and therapy. Call Health & Counseling Services at 585-389-2500. *For: Nazareth students.* Checked 2026-12-31 ✅ 🤖

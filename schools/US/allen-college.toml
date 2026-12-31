@@ -11,3 +11,14 @@ how = "Contact the Allen Counseling Center (EAP) office"
 source = "https://www.allencollege.edu/current-students/student-services/health-wellness-resources"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Printing"
+category = "printing"
+summary = "Free printing in the Barrett Library computer lab for coursework."
+who = "Allen College students"
+how = "Use the library computer lab, open 24 hours"
+limits = "Academic coursework only; one copy of each document"
+source = "https://www.allencollege.edu/current-students/academic-resources/library/library-information/computer-lab"
+checked = 2026-12-31
+found_by = "script"

@@ -19,3 +19,34 @@ who = "Students."
 source = "https://greatermanchester.ac.uk/cost-of-living"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Life Lounge offers confidential counselling, mental health advisers and a wellbeing team."
+who = "Students"
+how = "Self-refer online via the Life Lounge or call 01204 903566"
+source = "https://greatermanchester.ac.uk/student-area/student-safety/dignity-at-study"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Spectrum Life 24/7 student assistance"
+category = "health"
+summary = "Round-the-clock support, helpline and chat with mental health professionals."
+who = "Students"
+how = "Call 0800 031 8227 or WhatsApp 'Hi' to 07418 360 780"
+source = "https://greatermanchester.ac.uk/student-area/student-safety/dignity-at-study"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Chaplaincy support"
+category = "other"
+summary = "Pastoral support and signposting from the chaplaincy team, for any religion or none."
+who = "Students and staff"
+how = "Email chaplain@greatermanchester.ac.uk or visit Chancellors Building"
+limits = "Drop-in Tuesdays, Thursdays and Fridays 10am-1pm"
+source = "https://greatermanchester.ac.uk/student-area/student-safety/dignity-at-study"
+checked = 2026-12-31
+found_by = "script"

@@ -80,3 +80,13 @@ how = "Sign in to Google with your UofL email address (userID@louisville.edu)."
 source = "https://louisville.edu/its/its-students"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "One-on-one tech help (iTech Connect)"
+category = "other"
+summary = "Walk-in personal help with technology questions on your own laptop or device."
+who = "Current faculty, staff and students"
+how = "Drop by MITC lower level, Belknap Campus, Monday to Friday, 8 a.m. to 5 p.m."
+source = "https://louisville.edu/its/support/helpdesk"
+checked = 2026-12-31
+found_by = "script"

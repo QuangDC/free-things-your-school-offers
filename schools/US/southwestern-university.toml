@@ -10,3 +10,24 @@ who = "Students."
 source = "https://www.southwestern.edu/library/infodesk/borrower-services/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft 365 (Word, Excel, PowerPoint and more) for education, installable on your own computer."
+who = "Southwestern University students and community with an SU email"
+how = "Download the installer from the IT computing page and sign in with your SU email"
+source = "https://www.southwestern.edu/it/computing-and-software/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "$30 free printing credit each semester"
+category = "printing"
+summary = "$30 of free printing credit each semester."
+who = "All students"
+how = "Added to your Pirate Print account"
+limits = "$30 per semester ($20 extra for summer classes); unused free money does not carry over"
+source = "https://www.southwestern.edu/it/printing-and-copying/get-printers/"
+checked = 2026-12-31
+found_by = "script"

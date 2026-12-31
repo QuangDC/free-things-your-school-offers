@@ -19,3 +19,24 @@ who = "Students."
 source = "https://www.westvalley.edu/library/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Meal Plan"
+category = "food"
+summary = "$50 loaded to the student ID every Monday for meals and snacks on campus."
+who = "Students with 6+ in-person units (student workers: any 6 units)"
+how = "Opt in once a year on the Student Portal"
+limits = "Fall and spring only; unused money does not roll over; no made-to-order coffee drinks"
+source = "https://www.westvalley.edu/freemeals/index.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Food pantry"
+category = "food"
+summary = "Food pantry access and help with CalFresh."
+who = "West Valley students"
+how = "Contact the Office of Student Needs"
+source = "https://www.westvalley.edu/freemeals/index.html"
+checked = 2026-12-31
+found_by = "script"

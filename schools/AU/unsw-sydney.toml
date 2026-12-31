@@ -145,3 +145,14 @@ limits = "Listed only for research (HDR) candidates and staff; monthly credit al
 source = "https://www.unsw.edu.au/myit/services/software-applications/using-chat-gpt"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Adobe Creative Cloud"
+category = "software"
+summary = "Adobe apps on up to two personal devices for eligible students"
+who = "Students who need it for coursework or research, e.g. Arts, Design & Architecture"
+how = "Individual licence; others can request faculty review"
+limits = "Eligible students only; non-commercial study use; activation on two devices at a time"
+source = "https://www.unsw.edu.au/myit/services/software-applications/adobe"
+checked = 2026-12-31
+found_by = "script"

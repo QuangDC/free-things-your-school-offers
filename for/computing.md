@@ -3,7 +3,7 @@
 
 **Good for:** Writing code, putting a site or app online, practising cloud and databases.
 
-132 offers · 60 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+134 offers · 62 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -76,7 +76,7 @@
 - [Qt educational licence](https://www.qt.io/development/qt-educational-license): Build apps for desktop, phones and devices.
 - [AWS Educate](https://aws.amazon.com/education/awseducate/): Free cloud and AI lessons with hands-on labs from Amazon.
 
-## United States · 24 schools
+## United States · 25 schools
 
 - **California State University, Long Beach**: [Student Virtual Lab](https://www.csulb.edu/academic-technology-services/academic-technology-resources-for-students)
 - **California State University, Northridge**: [Azure Dev Tools for Teaching](https://www.csun.edu/it/software-services/learning-technologies) 🤖
@@ -99,6 +99,7 @@
 - **The University of Texas at Dallas**: [Azure Dev Tools for Teaching](https://oit.utdallas.edu/technologyinitiative/software/) 🤖
 - **University of California, Berkeley**: [Jacobs Institute tool lending](https://life.berkeley.edu/borrowing-at-berkeley/)
 - **University of Houston-Downtown**: [Microsoft Azure Dev Tools for Teaching](https://www.uhd.edu/computing/uss/azure-dev-tools-for-teaching.aspx) 🤖
+- **University of Pittsburgh at Bradford**: [Microsoft Azure Dev Tools for Teaching](https://services.pitt.edu/TDClient/33/Portal/KB/Article/255/Getting-Started-with-Microsoft-Desktop-Software-for-Departments) 🤖
 - **University of Wyoming**: [Azure Dev Tools for Teaching](https://www.uwyo.edu/software/) 🤖
 - **Wilmington University**: [Adobe Creative Suite and SPSS virtual lab](https://www.wilmu.edu/techres/online-software-access-for-students.aspx) 🤖
 - **Winona State University**: [Azure Dev Tools for Teaching](https://www.winona.edu/student-life/support/tech-support/campus-software/) 🤖
@@ -144,6 +145,10 @@
 
 - **American College of Greece**: [Azure Dev Tools for Teaching](https://www.acg.edu/current-students/it-acg/it-services/student-software/) 🤖
 - **Democritus University of Thrace**: [Microsoft Azure Dev Tools](https://itc.duth.gr/el/services/software/) 🤖
+
+## Hungary · 1 school
+
+- **Corvinus University of Budapest**: [Microsoft Azure Dev Tools](https://www.uni-corvinus.hu/fooldal/elet-a-corvinuson/informatikai-szolgaltatasok/tovabbi-szolgaltatasok/microsoft-azure-dev-tools/) 🤖
 
 ## Ireland · 1 school
 

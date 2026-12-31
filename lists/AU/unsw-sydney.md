@@ -1,15 +1,19 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # UNSW Sydney
 
-**14 offers** · [School website](https://www.unsw.edu.au) · [All schools in Australia](../AU.md) · [Edit this school](../../schools/AU/unsw-sydney.toml)
+**15 offers** · [School website](https://www.unsw.edu.au) · [All schools in Australia](../AU.md) · [Edit this school](../../schools/AU/unsw-sydney.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 9
+## Software and subscriptions · 10
 
-[ArcGIS Pro](https://www.unsw.edu.au/myit/services/software-applications/software-study), [Autodesk education software](https://www.unsw.edu.au/myit/services/software-applications/software-study), [ChatGPT Edu](https://www.unsw.edu.au/myit/services/software-applications/using-chat-gpt), [ChemDraw](https://www.unsw.edu.au/myit/services/software-applications/software-study), [EndNote reference manager](https://www.unsw.edu.au/myit/services/software-applications/software-study), [Gartner](https://www.unsw.edu.au/myit/services/software-applications/software-study), [LabVIEW](https://www.unsw.edu.au/myit/services/software-applications/software-study), [News Corp Australia digital papers](https://www.unsw.edu.au/newsroom/news/2026/09/unsw-students-and-staff-have-unlimited-access-to-the-australian), [Sydney Morning Herald digital access](https://www.inside.unsw.edu.au/campus-culture/free-access-the-sydney-morning-herald-students-and-staff)
+[Adobe Creative Cloud](https://www.unsw.edu.au/myit/services/software-applications/adobe), [ArcGIS Pro](https://www.unsw.edu.au/myit/services/software-applications/software-study), [Autodesk education software](https://www.unsw.edu.au/myit/services/software-applications/software-study), [ChatGPT Edu](https://www.unsw.edu.au/myit/services/software-applications/using-chat-gpt), [ChemDraw](https://www.unsw.edu.au/myit/services/software-applications/software-study), [EndNote reference manager](https://www.unsw.edu.au/myit/services/software-applications/software-study), [Gartner](https://www.unsw.edu.au/myit/services/software-applications/software-study), [LabVIEW](https://www.unsw.edu.au/myit/services/software-applications/software-study), [News Corp Australia digital papers](https://www.unsw.edu.au/newsroom/news/2026/09/unsw-students-and-staff-have-unlimited-access-to-the-australian), [Sydney Morning Herald digital access](https://www.inside.unsw.edu.au/campus-culture/free-access-the-sydney-morning-herald-students-and-staff)
 
 Details for each one are under its field below.
+
+## Design, art, film and media · 1
+
+- **[Adobe Creative Cloud](https://www.unsw.edu.au/myit/services/software-applications/adobe)**: Adobe apps on up to two personal devices for eligible students. Eligible students only; non-commercial study use; activation on two devices at a time. Individual licence; others can request faculty review. *For: Students who need it for coursework or research, e.g. Arts, Design & Architecture.* Checked 2026-12-31 ❔ 🤖
 
 ## Engineering and architecture · 3
 

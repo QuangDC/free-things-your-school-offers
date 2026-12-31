@@ -44,3 +44,14 @@ limits = "Only 5 to max 50 GB storage, because of a Microsoft restriction."
 source = "https://uni-tuebingen.de/einrichtungen/zentrum-fuer-datenverarbeitung/dienstleistungen/clients/software/microsoft-office-365-plus/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "SPSS"
+category = "software"
+summary = "SPSS network licence, free download from the university CampusSoftware portal, including for use at home."
+who = "All University of Tübingen students, including enrolled doctoral students"
+how = "Authenticate and download from the ZDV CampusSoftware portal."
+limits = "Research and teaching use only; needs the university network at each start; licence runs to the end of the semester."
+source = "https://uni-tuebingen.de/einrichtungen/zentrum-fuer-datenverarbeitung/dienstleistungen/clients/software/spss/"
+checked = 2026-12-31
+found_by = "script"

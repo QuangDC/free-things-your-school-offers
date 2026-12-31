@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Northwestern College of Iowa
 
-**5 offers** · [School website](https://www.nwciowa.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/northwestern-college-of-iowa.toml)
+**6 offers** · [School website](https://www.nwciowa.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/northwestern-college-of-iowa.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -27,6 +27,7 @@ Details for each one are under its field below.
 
 - **[Tutoring](https://www.nwciowa.edu/student-success)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
-## Health, counselling and gym · 1
+## Health, counselling and gym · 2
 
+- **[Campus gym](https://www.nwciowa.edu/campus-life/sports-and-fitness)**: Fitness center with cardio machines, free weights, courts, indoor track and game zone. Visit the DeWitt Physical Fitness Center on campus. *For: Northwestern students.* Checked 2026-12-31 ✅ 🤖
 - **[Counselling](https://www.nwciowa.edu/wellness)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖

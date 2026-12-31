@@ -32,3 +32,14 @@ limits = "Backlist titles only; automatic access requires a university IP addres
 source = "https://www.moreheadstate.edu/academics/academic-affairs/instructional-design-online-learning/resources-software-research-tools"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Mental health and substance abuse counselling, plus crisis services."
+who = "Enrolled MSU students"
+how = "Call the clinic at 606-783-2055 to schedule"
+limits = "Medical clinic visits and medication follow-ups are billed separately"
+source = "https://www.moreheadstate.edu/student-life/wellness-safety/counseling-health-services/fees-billing"
+checked = 2026-12-31
+found_by = "script"

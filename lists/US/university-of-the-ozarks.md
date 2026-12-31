@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # University of the Ozarks
 
-**3 offers** · [School website](https://ozarks.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/university-of-the-ozarks.toml)
+**4 offers** · [School website](https://ozarks.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/university-of-the-ozarks.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -22,3 +22,7 @@ Details for each one are under its field below.
 ## Getting around · 1
 
 - **[Bus, shuttle or transit rides](https://ozarks.edu/life-at-ozarks/shuttle-services/)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
+
+## Finding a job · 1
+
+- **[FOCUS 2 Career](https://ozarks.edu/current-students/career-services/)**: Online career and major decision tool that helps you explore occupations. Use the access code on the Career Services page to create an account. *For: Ozarks students.* Checked 2026-12-31 ✅ 🤖

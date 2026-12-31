@@ -23,3 +23,13 @@ limits = "Four sessions only; referrals afterwards are at other rates"
 source = "https://www.uandes.cl/universidad/campus/campus-saludable/orientaciones-psicologicas/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Research data management training (capacitaciones)"
+category = "learning"
+summary = "Free training on managing research data, in person or online."
+who = "UANDES researchers"
+how = "Ask through the library's open science pages"
+source = "https://www.uandes.cl/biblioteca/cienciaabierta/rdm/"
+checked = 2026-12-31
+found_by = "script"

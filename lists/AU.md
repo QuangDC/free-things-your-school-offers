@@ -1,11 +1,11 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Australia
 
-**280 offers · 41 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**294 offers · 41 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
-- **[Adelaide University](AU/adelaide-university.md)** · 6 offers
+- **[Adelaide University](AU/adelaide-university.md)** · 11 offers
 - **[Alphacrucis College](AU/alphacrucis-college.md)** · 2 offers, 1 software and subscriptions
 - **[Australian Film Television and Radio School](AU/australian-film-television-and-radio-school.md)** · 1 offer
 - **[Australian National University](AU/australian-national-university.md)** · 6 offers, 3 software and subscriptions
@@ -26,9 +26,9 @@ Press a school to see what it offers, sorted by field of study.
 - **[Murdoch University](AU/murdoch-university.md)** · 6 offers, 4 software and subscriptions
 - **[North Metropolitan TAFE](AU/north-metropolitan-tafe.md)** · 2 offers, 1 software and subscriptions
 - **[Royal Melbourne Institute of Technology](AU/royal-melbourne-institute-of-technology.md)** · 10 offers, 7 software and subscriptions
-- **[Southern Cross University](AU/southern-cross-university.md)** · 6 offers, 1 software and subscriptions
-- **[Swinburne University of Technology](AU/swinburne-university-of-technology.md)** · 8 offers, 6 software and subscriptions
-- **[TAFE NSW](AU/tafe-nsw.md)** · 4 offers, 3 software and subscriptions
+- **[Southern Cross University](AU/southern-cross-university.md)** · 8 offers, 1 software and subscriptions
+- **[Swinburne University of Technology](AU/swinburne-university-of-technology.md)** · 13 offers, 7 software and subscriptions
+- **[TAFE NSW](AU/tafe-nsw.md)** · 5 offers, 3 software and subscriptions
 - **[TAFE Queensland](AU/tafe-queensland.md)** · 4 offers, 3 software and subscriptions
 - **[TAFE SA](AU/tafe-sa.md)** · 3 offers, 2 software and subscriptions
 - **[Torrens University Australia](AU/torrens-university-australia.md)** · 3 offers, 2 software and subscriptions
@@ -42,7 +42,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[University of the Sunshine Coast](AU/university-of-the-sunshine-coast.md)** · 2 offers, 1 software and subscriptions
 - **[University of Western Australia](AU/university-of-western-australia.md)** · 6 offers, 1 software and subscriptions
 - **[University of Wollongong](AU/university-of-wollongong.md)** · 6 offers, 1 software and subscriptions
-- **[UNSW Sydney](AU/unsw-sydney.md)** · 14 offers, 9 software and subscriptions
+- **[UNSW Sydney](AU/unsw-sydney.md)** · 15 offers, 10 software and subscriptions
 - **[Victoria University](AU/victoria-university.md)** · 10 offers, 4 software and subscriptions
 - **[Western Sydney University](AU/western-sydney-university.md)** · 9 offers, 2 software and subscriptions
 - **[William Angliss Institute](AU/william-angliss-institute.md)** · 1 offer

@@ -66,3 +66,14 @@ how = "Use the download link in the Knowledge Base article"
 source = "https://www.pfw.edu/purdue-information-technology/services"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Food pantry"
+category = "food"
+summary = "Free campus pantries"
+who = "Students, staff, faculty and the Fort Wayne community"
+how = "Visit a campus pantry"
+limits = "Hours change around campus holidays"
+source = "https://www.pfw.edu/student-counseling/resources"
+checked = 2026-12-31
+found_by = "script"

@@ -3,14 +3,14 @@
 
 **Good for:** Reading the news, checking your writing, citing sources, learning a language.
 
-325 offers · 265 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+336 offers · 273 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
 - [Xojo Pro](https://education.github.com/pack): Build desktop, web and mobile apps with one language.
 - [POEditor Plus](https://education.github.com/pack): Translate your app into other languages.
 
-## United States · 144 schools
+## United States · 147 schools
 
 - **Adelphi University**: [Wall Street Journal](https://www.adelphi.edu/library-services/) 🤖
 - **Alamo Colleges District**: [3 for Free museum admission](https://www.alamo.edu/3forfree)
@@ -42,6 +42,7 @@
 - **Davidson College**: [Read&Write premium software](https://www.davidson.edu/offices-and-services/academic-access-disability-resources/academic-access/academic-success-toolkit) 🤖
 - **Davis & Elkins College**: [Grammarly](https://library.dewv.edu/FormattingPaper_Bibliography) 🤖
 - **Drexel University**: [Philadelphia Art Museum student membership](https://drexel.edu/news/archive/2025/November/how-to-use-dragoncard), [Free Penn Museum entry on weekday afternoons](https://drexel.edu/news/archive/2025/November/how-to-use-dragoncard), [Newspapers and journals online](https://drexel.edu/news/archive/2025/November/how-to-use-dragoncard)
+- **Earlham College**: [New York Times](https://library.earlham.edu/home) 🤖
 - **Eckerd College**: [New York Times](https://libguides.eckerd.edu/az/databases) 🤖
 - **Emory & Henry University**: [New York Times](https://libraryhelp.emoryhenry.edu/faq/271351) 🤖
 - **Emory University**: [EndNote](https://ats.emory.edu/sdl/software/index.html) 🤖
@@ -108,7 +109,7 @@
 - **Southern Connecticut State University**: [New York Times](https://libguides.southernct.edu/az/new-york-times-site) 🤖
 - **Southwest Tennessee Community College**: [Grammarly](https://www.southwest.tn.edu:443/infonet-library/grammarly/) 🤖
 - **Southwestern Illinois College**: [Grammarly](https://www.swic.edu/students/services/student-life/college-activities/swic-student-discounts/) 🤖
-- **St. Bonaventure University**: [New York Times](https://www.sbu.edu/academics/library) 🤖
+- **St. Bonaventure University**: [New York Times](https://www.sbu.edu/academics/library) 🤖, [The Buffalo News](https://www.sbu.edu/academics/library/library-guides/new-to-sbu) 🤖, [The Chronicle of Higher Education](https://www.sbu.edu/academics/library/library-guides/new-to-sbu) 🤖
 - **St. Lawrence University**: [New York Times](https://library.stlawu.edu/guide/newspapers) 🤖, [Wall Street Journal](https://library.stlawu.edu/guide/newspapers) 🤖, [Washington Post](https://library.stlawu.edu/guide/newspapers) 🤖
 - **St. Mary's College of Maryland**: [EndNote citation software](https://libguides.smcm.edu/newstudent) 🤖
 - **St. Thomas University**: [Grammarly](https://library.stu.edu/tutoring) 🤖
@@ -147,11 +148,13 @@
 - **Virginia Commonwealth University**: [Personal accounts for four major newspapers](https://news.vcu.edu/article/2025/10/the-perks-of-being-a-vcucard-holder)
 - **Washtenaw Community College**: [New York Times](https://www.wccnet.edu/library/library-news/nytimes.php) 🤖
 - **Weber State University**: [New York Times](https://www.weber.edu/walkerinstitute/nyt-access.html) 🤖
+- **Wesleyan University**: [New York Times](https://libguides.wesleyan.edu/students) 🤖
 - **Western Carolina University**: [New York Times digital subscription](https://www.wcu.edu/hunter-library/) 🤖
 - **Western New Mexico University**: [New York Times](https://millerlibrary.wnmu.edu/research-guides/) 🤖
 - **Whitman College**: [New York Times](https://libguides.whitman.edu/newspapers) 🤖
 - **Widener University**: [NVivo](https://widener.teamdynamix.com/TDClient/59/Portal/KB/Category/4199/Software-Licenses) 🤖
 - **William Woods University**: [The Chronicle of Higher Education](https://library.williamwoods.edu/) 🤖
+- **Wright State University**: [Read&Write Gold](https://www.wright.edu/information-technology/software-purchases-for-personal-use) 🤖
 - **Yale University**: [Online news subscriptions](https://studenttechnology.yale.edu/new-students/free-and-discounted-software) 🤖
 - **Yavapai College**: [Grammarly](https://www.yc.edu/v6/information-technology-services/) 🤖
 - **Yeshiva University**: [Wall Street Journal](https://library.yu.edu/wsj) 🤖
@@ -175,7 +178,7 @@
 - **UNSW Sydney**: [EndNote reference manager](https://www.unsw.edu.au/myit/services/software-applications/software-study), [Sydney Morning Herald digital access](https://www.inside.unsw.edu.au/campus-culture/free-access-the-sydney-morning-herald-students-and-staff), [News Corp Australia digital papers](https://www.unsw.edu.au/newsroom/news/2026/09/unsw-students-and-staff-have-unlimited-access-to-the-australian)
 - **Victoria University**: [Read&Write and OrbitNote](https://www.vu.edu.au/about-vu/facilities-services-retail/services-retail/it-services/download-apps-software), [Learning Hub and English Conversation Club](https://www.vu.edu.au/student-experience/advice-support/learning-hub)
 
-## United Kingdom · 21 schools
+## United Kingdom · 23 schools
 
 - **Edinburgh Napier University**: [NVivo](https://my.napier.ac.uk/it-support/how-do-i/software) 🤖
 - **Goldsmiths, University of London**: [NVivo](https://www.gold.ac.uk/it/apps/) 🤖
@@ -183,6 +186,7 @@
 - **London Metropolitan University**: [NVivo](https://student.londonmet.ac.uk/it-resources/software-for-students/) 🤖
 - **Manchester Metropolitan University**: [Self-service laptop loans (Windows and Mac)](https://www.mmu.ac.uk/about-us/professional-services/itd/devices/laptop-loans)
 - **Newcastle University**: [Site-licensed software marked free (MATLAB, SPSS, NVivo)](https://services.ncl.ac.uk/itservice/core-services/softwaredeals/student/), [EndNote](https://services.ncl.ac.uk/itservice/core-services/softwaredeals/student/) 🤖
+- **Oxford Brookes University**: [English language support](https://www.brookes.ac.uk/study/student-life/support) 🤖
 - **Scotland's Rural College (SRUC)**: [Read&Write](https://www.sruc.ac.uk/study-with-us/student-life/student-support/it-support/) 🤖
 - **Swansea University**: [EndNote](https://hwb.swansea.ac.uk/it-services/software-enquiry/) 🤖, [NVivo](https://hwb.swansea.ac.uk/it-services/software-enquiry/) 🤖
 - **University of Bath**: [PressReader newspapers and magazines](https://www.bath.ac.uk/campaigns/considering-the-cost-of-studying-at-university/), [EndNote](https://www.bath.ac.uk/guides/getting-it-software) 🤖
@@ -196,6 +200,7 @@
 - **University of Lancashire**: [Rosetta Stone and language self-study](https://www.lancashire.ac.uk/articles/advice/money-saving-tips)
 - **University of Leeds**: [Financial Times online](https://library.leeds.ac.uk/directory_record/1242/financial-times)
 - **University of Liverpool**: [EndNote](https://www.liverpool.ac.uk/it/software/software-downloads/) 🤖, [NVivo](https://www.liverpool.ac.uk/it/software/software-downloads/) 🤖
+- **University of Portsmouth**: [Language classes (Institution-Wide Language Programme)](https://www.port.ac.uk/study/learn-a-foreign-language-for-free) 🤖
 - **University of Sheffield**: [Languages for All fee waiver](https://sheffield.ac.uk/las/languages/learning/enrolment-and-fees)
 - **University of the Highlands and Islands**: [NVivo](https://www.uhi.ac.uk/en/lis/software-downloads/) 🤖
 
@@ -213,7 +218,7 @@
 
 - **Conestoga College**: [Grammarly](https://lib.conestogac.on.ca/grammarly) 🤖
 - **Keyano College**: [Read&Write](https://www.keyano.ca/student-services/our-campus/accessibility-services-and-academic-accommodations/adaptive-technology-schedule-iv-funding/) 🤖
-- **MacEwan University**: [Grammarly](https://library.macewan.ca/research-and-writing/grammarly) 🤖
+- **MacEwan University**: [Grammarly](https://library.macewan.ca/research-and-writing/grammarly) 🤖, [Read&Write](https://library.macewan.ca/technology-and-spaces/accessibility) 🤖
 - **New Brunswick Community College**: [Read&Write](https://nbcc.ca/it-services/software) 🤖
 - **Nicola Valley Institute of Technology**: [Grammarly](https://www.nvit.ca/students/current-students/tech-access/) 🤖
 - **Simon Fraser University**: [Financial Times subscription](https://www.sfu.ca/gradstudies/life-community/guide.html)
@@ -244,13 +249,16 @@
 - **Université Le Havre Normandie**: [French as a foreign language courses (FLE)](https://www.univ-lehavre.fr/fr/international/venir-au-havre/etudiants-internationaux/) 🤖
 - **École nationale supérieure d'architecture de La Réunion**: [Cafeyn](https://www.lareunion-archi.fr/lecole/ressources-documentaires/) 🤖
 
-## Germany · 5 schools
+## Germany · 8 schools
 
 - **Cologne University of Catholic Theology**: [German language support (Sprachenförderung)](https://www.khkt.de/campusleben/sprachenfoerderung) 🤖
 - **Evangelische Hochschule Hessen**: [Online language courses (Online-Sprachkurse)](https://www.eh-hessen.de/hochschule/einrichtungen/international-office/erasmus/studierende/auslandsstudium/) 🤖
 - **Friedrich-Schiller-Universität Jena**: [EndNote](https://wiki.uni-jena.de/spaces/URZ010SD/pages/22453199/Software+f%C3%BCr+Studierende+Promovenden) 🤖
 - **Hochschule Esslingen**: [Language courses (Sprachkurse)](https://www.hs-esslingen.de/internationales/wege-ins-ausland/freemover-und-kurzaufenthalte) 🤖
+- **Hochschule Schmalkalden**: [EndNote](https://www.hs-schmalkalden.de/hochschule/organisation/zentrale-einrichtungen/cellarius-hochschulbibliothek/service/literaturverwaltungssoftware/literaturverwaltung-mit-endnote) 🤖
+- **Ludwig-Maximilians-Universität München**: [Grammarly](https://www.lmu.de/de/die-lmu/struktur/zentrale-universitaetsverwaltung/it-services-division/it-servicedesk/zentrale-it-angebote/grammarly/) 🤖
 - **Technical University of Munich**: [Online German courses from the Virtual University of Bavaria](https://www.sprachenzentrum.tum.de/en/sz/languages/german/)
+- **Technische Hochschule Deggendorf**: [DAAD language certificate (DAAD Sprachzeugnis)](https://www.th-deg.de/de/studierende/awp-und-sprachenzentrum) 🤖
 
 ## Hungary · 2 schools
 

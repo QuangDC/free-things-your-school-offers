@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Southern Cross University
 
-**6 offers** · [School website](https://www.scu.edu.au/) · [All schools in Australia](../AU.md) · [Edit this school](../../schools/AU/southern-cross-university.toml)
+**8 offers** · [School website](https://www.scu.edu.au/) · [All schools in Australia](../AU.md) · [Edit this school](../../schools/AU/southern-cross-university.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -26,6 +26,11 @@ Details for each one are under its field below.
 ## Food · 1
 
 - **[Food through student associations](https://www.scu.edu.au/current-students/services-and-support/financial-support/financial-hardship/)**: Students near SCU campuses can get regular free and discounted food through their student association. Only for association members. Some food is discounted rather than free. Join your local student association and ask about its food service. *For: Members of CoastRs (Gold Coast), LEXSA (Lismore/Online) or CHSA (Coffs Harbour).* Checked 2026-12-30 ✅
+
+## Health, counselling and gym · 2
+
+- **[24/7 mental health support line](https://www.scu.edu.au/current-students/services-and-support/counselling/after-hours-and-crisis-support/)**: Phone or SMS line to a qualified mental health professional at any hour. Phone 1300 782 676 or SMS 0488 884 143. *For: SCU students.* Checked 2026-12-31 ✅ 🤖
+- **[Counselling](https://www.scu.edu.au/current-students/services-and-support/counselling/appointments/)**: Free, confidential short-term counselling, in person, by phone, Zoom or email; free interpreters. Short-term support. Book through the SCU Counselling Service website. *For: Currently enrolled students.* Checked 2026-12-31 ✅ 🤖
 
 ## Legal, tax and money help · 1
 

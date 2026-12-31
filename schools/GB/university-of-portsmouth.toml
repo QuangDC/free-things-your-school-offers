@@ -41,3 +41,44 @@ who = "Students."
 source = "https://www.port.ac.uk/student-life/why-choose-portsmouth"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free mental health, wellbeing and counselling support from the Student Wellbeing service."
+who = "All currently registered students, including distance learners and placement students"
+how = "Register online with Student Wellbeing"
+source = "https://myport.port.ac.uk/student-services/student-wellbeing/support-from-student-wellbeing"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Wisdom wellbeing app"
+category = "health"
+summary = "Wellbeing app with mood, sleep and relaxation tools, guided breathing and habit plans."
+who = "All students"
+how = "Download for iOS or Android, or use on desktop"
+source = "https://myport.port.ac.uk/student-services/student-wellbeing/support-from-student-wellbeing"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "24/7 wellbeing helpline"
+category = "health"
+summary = "Helpline offering emotional and practical support at any time of day."
+who = "Currently registered students"
+how = "Call 0800 028 3766"
+source = "https://myport.port.ac.uk/student-services/student-wellbeing/support-from-student-wellbeing"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Language classes (Institution-Wide Language Programme)"
+category = "learning"
+summary = "Learn a foreign language alongside your course, for interest or for degree credit."
+who = "Students studying on campus"
+how = "Apply through the Institution Wide Language Programme"
+limits = "In-person only, subject to availability; applications open in set windows"
+source = "https://www.port.ac.uk/study/learn-a-foreign-language-for-free"
+checked = 2026-12-31
+found_by = "script"

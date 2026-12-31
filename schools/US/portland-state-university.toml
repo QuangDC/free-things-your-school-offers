@@ -49,3 +49,23 @@ who = "All PSU students"
 source = "https://www.pdx.edu/student-academic-support-services/student-lingo"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Streetcar"
+category = "transport"
+summary = "Free streetcar rides listed by Transportation Services."
+who = "PSU community"
+how = "Ask PSU Transportation Services"
+source = "https://www.pdx.edu/student-life/campus-life"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Biketown bike share"
+category = "transport"
+summary = "Free use of Biketown bikes listed by Transportation Services."
+who = "PSU community"
+how = "Ask PSU Transportation Services"
+source = "https://www.pdx.edu/student-life/campus-life"
+checked = 2026-12-31
+found_by = "script"

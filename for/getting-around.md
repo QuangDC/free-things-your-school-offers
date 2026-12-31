@@ -3,9 +3,9 @@
 
 **Good for:** Buses, trains, shuttles, bikes and safe rides home.
 
-439 offers · 424 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+446 offers · 429 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
-## United States · 294 schools
+## United States · 298 schools
 
 - **Adirondack Community College**: [Bus, shuttle or transit rides](https://www.sunyacc.edu/campus-life/commuting-and-parking) 🤖
 - **Alamo Colleges District**: [VIA U-PASS](https://www.alamo.edu/VIA)
@@ -172,6 +172,7 @@
 - **Occidental College**: [Bus, shuttle or transit rides](https://www.oxy.edu/about-oxy/sustainability/sustainable-operations/transportation) 🤖
 - **Oglethorpe University**: [Bus, shuttle or transit rides](https://oglethorpe.edu/life/things-to-do/things-to-do-around-atlanta/transportation/) 🤖
 - **Orange Coast College**: [Bus, shuttle or transit rides](https://orangecoastcollege.edu/services-support/basic-needs/transportation-resources/index.html) 🤖
+- **Owens Community College**: [Campus shuttle bus (Owens Shuttle)](https://www.owens.edu/student-support-campus-life/student-services/) 🤖
 - **Owensboro Community and Technical College**: [Bus, shuttle or transit rides](https://owensboro.kctcs.edu/about/student-life/parking-transportation.aspx) 🤖
 - **Pacific University**: [Bus, shuttle or transit rides](https://www.pacificu.edu/about/campuses-locations/pacific-university-maps) 🤖
 - **Pasadena City College**: [Bus, shuttle or transit rides](https://pasadena.edu/noncredit/student-services/shuttle.php) 🤖
@@ -181,6 +182,7 @@
 - **Pitzer College**: [Bus, shuttle or transit rides](https://www.pitzer.edu/offices/campus-life/transportation) 🤖
 - **Pomona College**: [Bus, shuttle or transit rides](https://www.pomona.edu/administration/sustainability/sustainable-campus/transportation) 🤖
 - **Portland Community College**: [Bus, shuttle or transit rides](https://www.pcc.edu/transportation/alternatives/shuttles/) 🤖
+- **Portland State University**: [Streetcar](https://www.pdx.edu/student-life/campus-life) 🤖, [Biketown bike share](https://www.pdx.edu/student-life/campus-life) 🤖
 - **Pueblo Community College**: [Bus, shuttle or transit rides](https://pueblocc.edu/pueblo-campus/pueblo-transit-pcc-partner-offer-students-free-bus-access-october-16-2025) 🤖
 - **Ramapo College**: [Bus, shuttle or transit rides](https://www.ramapo.edu/about/transportation-services/) 🤖
 - **Rappahannock Community College**: [Bus, shuttle or transit rides](https://www.rappahannock.edu/services-and-support/support-programs/transportation.html) 🤖
@@ -201,6 +203,7 @@
 - **Saint Paul College**: [Bus, shuttle or transit rides](https://www.saintpaul.edu/putting-student-basic-needs-at-the-forefront-a-top-priority-at-spc/) 🤖
 - **San Juan College**: [Bus, shuttle or transit rides](https://www.sanjuancollege.edu/support/public-transportation/) 🤖
 - **Santa Rosa Junior College**: [Bus, shuttle or transit rides](https://maps.santarosa.edu/getting-to-campus) 🤖
+- **Santiago Canyon College**: [OC Bus rides (Community College Pass)](https://www.sccollege.edu/students/studentservices/international/CA-DriversLicense-Transportation) 🤖
 - **Sarah Lawrence College**: [Bus, shuttle or transit rides](https://www.sarahlawrence.edu/student-life/nyc-and-local-area.html) 🤖
 - **Savannah State University**: [Bus, shuttle or transit rides](https://savannahstate.edu/student-services/shuttle/) 🤖
 - **Seattle University**: [Bus, shuttle or transit rides](https://www.seattleu.edu/mosaic-center/commuter-students/) 🤖
@@ -218,6 +221,7 @@
 - **St. Cloud Technical & Community College**: [Bus, shuttle or transit rides](https://sctcc.edu/student-resources) 🤖
 - **St. Petersburg College**: [Bus, shuttle or transit rides](https://studentsupport.spcollege.edu/hc/en-us) 🤖
 - **Stanford University**: [Caltrain GoPass for commuting graduate students](https://transportation.stanford.edu/getting-stanford/public-transit/caltrain-gopass/caltrain-gopass-commuting-graduate-students)
+- **State University of New York at Albany**: [CDTA bus rides](https://www.albany.edu/ualbany-connects-undergrads-to-government-and-tech-valley-careers) 🤖
 - **State University of New York at Oswego**: [Bus, shuttle or transit rides](https://ww1.oswego.edu/transportation) 🤖
 - **State University of New York at Plattsburgh**: [Bus, shuttle or transit rides](https://www.plattsburgh.edu/counselors/index.html) 🤖
 - **State University of New York College at Potsdam**: [Bus, shuttle or transit rides](https://www.potsdam.edu/current/bear-shuttle) 🤖
@@ -425,7 +429,7 @@
 
 - **Humanitas University**: [E-bike charging (Bike Station)](https://www.hunimed.eu/it/servizi/bike-station/) 🤖
 
-## Japan · 26 schools
+## Japan · 27 schools
 
 - **Aichi Bunkyo University**: [School bus from stations (無料スクールバス)](https://www.abu.ac.jp/about/access/) 🤖
 - **Akamon College of Sendai**: [Campus shuttle bus (無料スクールバス)](https://sendai-akamon.ac.jp/school/campus/) 🤖
@@ -443,6 +447,7 @@
 - **Kokugakuin University Hokkaido Junior College**: [Campus shuttle bus (無料スクールバス)](https://www.kokugakuin-jc.ac.jp/yanushi/main.html) 🤖
 - **Kurashiki University of Science and the Arts**: [University bus (Kurashiki)](https://www.kusa.ac.jp/about-university/access/) 🤖
 - **Kyoto College of Graduate Studies for Informatics**: [Campus shuttle bus (校舎間シャトルバス)](https://www.kcg.edu/school-info/support) 🤖
+- **Mejiro University**: [Campus shuttle bus (スクールバス)](https://www.mejiro.ac.jp/library/access/) 🤖
 - **Niigata Institute of Technology**: [Bus rides](https://www.niit.ac.jp/examinees/campuslife/apartment/) 🤖
 - **Niigata University of Health and Welfare**: [Shuttle bus (無料のスクールバス)](https://www.nuhw.ac.jp/campuslife/town-guide.html) 🤖
 - **Niigata University of Rehabilitation**: [Shuttle bus (無料スクールバス)](https://nur.ac.jp/campus_life/school_bus/) 🤖
@@ -485,7 +490,7 @@
 
 ## Oman · 3 schools
 
-- **Dhofar University**: [Transport for male students with disabilities](https://www.du.edu.om/campus-life-in-du/) 🤖
+- **Dhofar University**: [Transport for male students with disabilities](https://www.du.edu.om/campus-life-in-du/) 🤖, [Transport for female hostel students](https://www.du.edu.om/ar/campus-life-in-du/) 🤖
 - **Majan University College**: [Transport (النقل المجاني)](https://majancollege.edu.om/ar/students-ar/student-support-ar/student-services-and-guidance-department-ar) 🤖
 - **Sohar University**: [Airport & port shuttle](https://www.su.edu.om/student-services/) 🤖
 

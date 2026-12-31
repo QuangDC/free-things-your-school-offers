@@ -10,3 +10,14 @@ who = "Students and library users"
 source = "https://www.cgu.ac.jp/library/information/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Full Microsoft 365 Apps to install on your own devices"
+who = "Enrolled students and staff"
+how = "Download the installation guide (PDF) and follow the steps"
+limits = "Up to 15 devices: 5 computers, 5 tablets, 5 smartphones"
+source = "https://www.cgu.ac.jp/campuslife/pc/microsoft365.html"
+checked = 2026-12-31
+found_by = "script"

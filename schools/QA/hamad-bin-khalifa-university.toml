@@ -11,3 +11,14 @@ how = "Use the HBKU IT printing service on campus or remotely"
 source = "https://www.hbku.edu.qa/en/its"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential one-on-one and group counselling, in person or online."
+who = "HBKU students"
+how = "Book an appointment in advance; usually within one week, or 24 hours if urgent."
+limits = "Advance booking required."
+source = "https://www.hbku.edu.qa/en/health-counseling"
+checked = 2026-12-31
+found_by = "script"

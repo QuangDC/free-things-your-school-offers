@@ -11,3 +11,14 @@ how = "Open the setup page and log in with the university email address used for
 source = "https://bidb.mu.edu.tr/tr/ogrenciler-icin-office-365-kurulumu-6314"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Lunch (Ücretsiz Yemek Bursu)"
+category = "food"
+summary = "Free lunch support for students in financial need"
+who = "Students found to be in financial hardship"
+how = "Apply with supporting documents to your department or programme head"
+limits = "Limited places set each academic year by faculty size"
+source = "https://oidb.mu.edu.tr/tr/ucretsiz-yemek-bursu-2926"
+checked = 2026-12-31
+found_by = "script"

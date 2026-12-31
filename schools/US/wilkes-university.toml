@@ -10,3 +10,25 @@ who = "Students."
 source = "https://www.wilkes.edu/campus-life/counseling-center/index.aspx"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Health care"
+category = "health"
+summary = "Routine health services at Health and Wellness with no charge."
+who = "Wilkes students"
+how = "Visit Health and Wellness"
+limits = "$10 fee for antibiotics; outside doctors, hospitals and lab tests may cost extra"
+source = "https://www.wilkes.edu/campus-life/wilkes-undergraduate-student-handbook/student-life.aspx"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Textbooks (Colonels are Covered)"
+category = "learning"
+summary = "Free textbook programme for digital resources, run with the university bookstore."
+who = "Eligible students, under university policy"
+how = "Materials appear through the course shell and bookstore"
+limits = "Eligibility set by university policy; covers digital course materials"
+source = "https://www.wilkes.edu/academics/technology-teaching-learning/policies-procedures.aspx"
+checked = 2026-12-31
+found_by = "script"

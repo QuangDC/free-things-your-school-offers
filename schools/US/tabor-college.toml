@@ -10,3 +10,13 @@ who = "Students."
 source = "https://tabor.edu/undergraduate/student-life/student-success/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Rental textbooks"
+category = "library"
+summary = "Rental course books at no charge, returned at the end of each semester."
+who = "Tabor students"
+limits = "You are charged for books not returned"
+source = "https://tabor.edu/undergraduate/student-life/fast-pass/"
+checked = 2026-12-31
+found_by = "script"

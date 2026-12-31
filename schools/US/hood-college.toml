@@ -31,3 +31,14 @@ how = "Use the gym and pool at Hodson Fitness Center"
 source = "https://www.hood.edu/hood-community/hood-college-health-wellness/gradcare"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "$100 free print quota each semester"
+category = "printing"
+summary = "$100 print quota each semester at no charge"
+who = "All enrolled students"
+how = "Contact the IT Help Desk if the quota runs out"
+limits = "$100 per semester; no carry-over; 5 cents black and white, 25 cents colour per page"
+source = "https://www.hood.edu/offices-services/information-technology/printing/printing-costsquotas"
+checked = 2026-12-31
+found_by = "script"

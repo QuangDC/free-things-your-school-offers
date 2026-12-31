@@ -37,3 +37,12 @@ who = "All currently enrolled Williston State College students"
 source = "https://willistonstate.edu/academics/Tutoring-Services/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Teton athletics games"
+category = "culture"
+summary = "Free entry to the college's intercollegiate games such as volleyball, basketball, hockey, baseball and softball"
+who = "WSC students"
+source = "https://willistonstate.edu/students/Campus-Life/Get-Involved/"
+checked = 2026-12-31
+found_by = "script"

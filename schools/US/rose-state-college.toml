@@ -19,3 +19,14 @@ who = "Students and staff."
 source = "https://rose.edu/current-students/student-services/raider-care/counseling/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Theatre tickets"
+category = "culture"
+summary = "Free admission to Rose State theatre productions."
+who = "Rose State students (also staff and seniors)"
+how = "Call the box office at (405) 733-7430 to reserve"
+limits = "Excludes Performing Arts Center pricing"
+source = "https://rose.edu/student-life/the-arts/"
+checked = 2026-12-31
+found_by = "script"

@@ -3,9 +3,9 @@
 
 **Good for:** When yours breaks, or you never had one.
 
-669 offers · 548 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+674 offers · 553 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
-## United States · 445 schools
+## United States · 450 schools
 
 - **Adelphi University**: [Laptops for students](https://www.adelphi.edu/library-services/) 🤖
 - **Alamance Community College**: [Laptops for students](https://library.alamancecc.edu/library/laptops) 🤖
@@ -120,6 +120,7 @@
 - **Florence Darlington Technical College**: [Laptops for students](https://www.fdtc.edu/library/services/) 🤖, [Camera and equipment loans](https://www.fdtc.edu/library/services/) 🤖
 - **Florida Atlantic University**: [Laptops for students](https://www.fau.edu/why-fau/first-gen/) 🤖
 - **Florida International University**: [Laptops for students](https://drc.fiu.edu/student-resources/student-laptop-loaner-program/index.html) 🤖
+- **Florida Polytechnic University**: [Outdoor and fitness equipment rental](https://floridapoly.edu/studentlife/athletics-recreation/) 🤖
 - **Florida State College at Jacksonville**: [Laptops for students](https://guides.fscj.edu/equipment/laptop) 🤖
 - **Fond du Lac Tribal and Community College**: [Laptops for students](https://fdltcc.edu/academics/library-services/faculty-services/) 🤖
 - **Foothill College**: [Laptop and calculator loans (EOPS/CARE)](https://www.foothill.edu/eops/laptop-loan.html) 🤖
@@ -137,6 +138,7 @@
 - **Georgia Southern University**: [Laptops for students](https://www.georgiasouthern.edu/library) 🤖, [Calculator loans at East Georgia Library](https://www.georgiasouthern.edu/library) 🤖
 - **Georgia Southwestern State University**: [Laptops for students](https://www.gsw.edu/library/services) 🤖
 - **Georgian Court University**: [Laptops for students](https://georgian.edu/academics/library/) 🤖
+- **Gogebic Community College**: [Outdoor gear and games loans (Samsons Outfitter)](https://www.gogebic.edu/studentlife/outfitter.html) 🤖
 - **Gordon College**: [Laptops for students](https://www.gordon.edu/offices-services/technology/technology-discounts) 🤖
 - **Grand Rapids Community College**: [Laptop vending machines and semester tech loans](https://www.grcc.edu/students-resources/student-life-leadership/get-help/technology-resources)
 - **Grand Valley State University**: [Library laptop loans](https://www.gvsu.edu/library/borrow-a-laptop-7.htm)
@@ -150,6 +152,7 @@
 - **Harding University**: [Projector, headphone and charger loans](https://www.harding.edu/library/) 🤖
 - **Harford Community College**: [Laptops for students](https://www.harford.edu/academics/library/borrow-and-request/index.php) 🤖
 - **Harper College**: [Semester loan of Chromebooks](https://www.harpercollege.edu/library/services/semester-loan-technology.php) 🤖
+- **Hartnell College**: [Laptop or book voucher (Salinas Valley Promise)](https://www.hartnell.edu/support/promise/) 🤖
 - **Hawkeye Community College**: [Laptops for students](https://www.hawkeyecollege.edu/students/resources/library/borrowing-materials) 🤖
 - **Heidelberg University**: [Laptops for students](https://www.heidelberg.edu/offices/computer-network-information-technology-cnit) 🤖
 - **Holyoke Community College**: [Laptops for students](https://www.hcc.edu/library) 🤖
@@ -215,6 +218,7 @@
 - **Mid-State Technical College**: [Laptops for students](https://www.mstc.edu/experience-mid-state/student-services-and-support/tools-and-technology) 🤖
 - **Middle Tennessee State University**: [Laptops for students](https://library.mtsu.edu/borrow) 🤖, [Camera and equipment loans](https://library.mtsu.edu/home/) 🤖, [Makerspace and 3D printing](https://library.mtsu.edu/technology/printing) 🤖
 - **Minnesota State University, Mankato**: [Laptops for students](https://library.mnsu.edu/) 🤖
+- **Minnesota West Community and Technical College**: [Laptops for students](https://www.mnwest.edu/student-services/technology-support.php) 🤖
 - **MiraCosta College**: [Laptops for students](https://library.miracosta.edu/borrow) 🤖
 - **Modesto Junior College**: [Calculator loans](https://libguides.mjc.edu/BorrowRenew) 🤖
 - **Monmouth University**: [Laptops for students](https://library.monmouth.edu/about/) 🤖
@@ -384,6 +388,7 @@
 - **University of California, Riverside**: [Camera and equipment loans](https://library.ucr.edu/using-the-library/technology-equipment) 🤖, [Laptops for students](https://library.ucr.edu/about/faqs) 🤖
 - **University of California, Santa Barbara**: [Makerspace and 3D printing](https://www.library.ucsb.edu/makerspace) 🤖, [Graduate student laptop loan](https://basicneeds.ucsb.edu/resources/technology-resources) 🤖
 - **University of Central Arkansas**: [Laptops for students](https://libanswers.uca.edu/faq/314145) 🤖
+- **University of Chicago**: [Laptops for students (emergency lending)](https://college.uchicago.edu/student-services/center-college-student-success) 🤖
 - **University of Delaware**: [Camera and equipment loans](https://library.udel.edu/equipment/) 🤖
 - **University of Findlay**: [Laptops for students](https://www.findlay.edu/campus-life/health-insurance/) 🤖, [Camera and equipment loans](https://www.findlay.edu/campus-life/health-insurance/) 🤖
 - **University of Florida**: [Camera and equipment loans](https://education.uflib.ufl.edu/) 🤖

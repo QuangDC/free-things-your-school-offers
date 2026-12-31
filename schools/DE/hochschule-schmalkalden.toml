@@ -12,3 +12,14 @@ limits = "Accounts from before 01.01.2024 are no longer valid. Self-service sign
 source = "https://www.hs-schmalkalden.de/hochschule/organisation/zentrale-einrichtungen/hochschulrechenzentrum/software/microsoft-office-365-pro-plus"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "EndNote"
+category = "software"
+summary = "Reference management software, EndNote 21 and EndNote Online."
+who = "Members of the university, including students"
+how = "Download from the Ständige Arbeitsgruppe Software download area"
+limits = "Within licence terms; download needs the university network (e.g. VPN)"
+source = "https://www.hs-schmalkalden.de/hochschule/organisation/zentrale-einrichtungen/cellarius-hochschulbibliothek/service/literaturverwaltungssoftware/literaturverwaltung-mit-endnote"
+checked = 2026-12-31
+found_by = "script"

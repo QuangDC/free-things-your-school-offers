@@ -77,3 +77,13 @@ who = "All Penn State students"
 source = "http://it.psu.edu/students"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Antivirus software"
+category = "software"
+summary = "Several free anti-virus software options are offered."
+who = "Penn State students, faculty and staff"
+how = "See the Penn State IT software pages."
+source = "https://www.it.psu.edu/software/"
+checked = 2026-12-31
+found_by = "script"

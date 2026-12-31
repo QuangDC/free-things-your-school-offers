@@ -31,3 +31,13 @@ limits = "Preston campus only."
 source = "https://www.lancashire.ac.uk/support"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Counselling and mental health advisers"
+category = "health"
+summary = "Free counselling and Mental Health Advisors, with a weekday drop-in."
+who = "Students"
+how = "Self-refer, or use the weekday drop-in without an appointment"
+source = "https://www.lancashire.ac.uk/support/wellbeing"
+checked = 2026-12-31
+found_by = "script"

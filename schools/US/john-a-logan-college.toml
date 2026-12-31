@@ -22,3 +22,14 @@ how = "Download the TimelyCare app and log in with your student email."
 source = "https://www.jalc.edu/student-success-center/free-virtual-counseling/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Printing"
+category = "printing"
+summary = "Print from any computer, tablet or phone and collect the jobs on campus; library copier printing is also free"
+who = "John A. Logan students"
+how = "Upload files online and collect them in Room C115"
+limits = "Pickup Monday to Friday, 8:00am to 4:30pm"
+source = "https://www.jalc.edu/it/faq/"
+checked = 2026-12-31
+found_by = "script"

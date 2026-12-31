@@ -37,3 +37,14 @@ who = "Western Oklahoma State College students"
 source = "https://www.wosc.edu/index.php?page=counseling"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Printing"
+category = "printing"
+summary = "Free black-and-white and colour printing and copying at the library."
+who = "Current WOSC students"
+how = "Print at the library; ask the circulation desk about colour"
+limits = "Colour is free only for current WOSC students"
+source = "https://www.wosc.edu/index.php?page=Library-print-copy-scan"
+checked = 2026-12-31
+found_by = "script"

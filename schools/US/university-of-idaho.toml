@@ -29,3 +29,14 @@ how = "Follow the Microsoft Office install steps in the new student checklist, u
 source = "https://support.uidaho.edu/TDClient/KB/ArticleDet?ID=1554"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free counselling at the Counseling and Mental Health Center."
+who = "All University of Idaho students"
+how = "Call 208-885-6716 or visit the third floor of Mary Forney Hall."
+limits = "Psychological assessments have fees."
+source = "https://www.uidaho.edu/student-resources/health-wellness/counseling-mental-health-center"
+checked = 2026-12-31
+found_by = "script"
